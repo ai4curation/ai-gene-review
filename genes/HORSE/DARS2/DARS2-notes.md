@@ -17,7 +17,7 @@ ProtNLM2 output was not opened or used. Deep research (`just deep-research HORSE
 
 - A0A9L0SB67 (616 aa) is an **alternative isoform** of horse DARS2, not the canonical product. All four horse UniProt DARS2 entries come from one Ensembl gene, ENSECAG00000004044 (chr5, 7 protein-coding transcripts). A0A9L0SB67 = ENSECAT00000125808 (16 exons); it differs from ENSECAT00000043786 (A0A3Q2HM61, 652 aa, 17 exons) only by skipping one 108-nt in-frame exon (chr5:9524240-9524347) [file:HORSE/DARS2/DARS2-bioinformatics/RESULTS-rereview.md].
 - A0A3Q2HM61 is the gene-centric canonical DARS2 entry in the horse reference proteome (UP000002281) and is 1:1 colinear with human Q6PI48 (643 paired residues, 89.9% identity). The Ensembl canonical (F6STJ2, 668 aa) carries one extra 48-nt exon absent from human. No horse DARS2 entry is Swiss-Prot reviewed.
-- The skipped exon removes human-equivalent residues 341-376, at the start of the bacterial-type insertion domain (human 337-470 [PMID:23275545 "did not enable visualization of the bacterial insertion domain (residues 337–470, Supplementary Figure S1)"]), including the acetylated K368. All ATP/aspartate-binding residues (244-247, 266-268, 535, 542, 584-587), the arginine-rich transit region and the OB-fold anticodon-binding domain are retained. Whether the isoform is stable or active is unknown.
+- The skipped exon removes human-equivalent residues 341-376, at the start of the bacterial-type insertion domain (human 337-470 [source: PMID:23275545 "did not enable visualization of the bacterial insertion domain (residues 337–470, Supplementary Figure S1)"]), including the acetylated K368. All ATP/aspartate-binding residues (244-247, 266-268, 535, 542, 584-587), the arginine-rich transit region and the OB-fold anticodon-binding domain are retained. Whether the isoform is stable or active is unknown.
 
 ### Phylogenetic grounding
 
@@ -27,9 +27,9 @@ Unpruned PANTHER 19 PTHR22594 tree: horse DARS2 leaf PTN001475968 and human PTN0
 
 - gene_symbol set to DARS2 (Ensembl/PANTHER symbol for this gene) instead of the accession.
 - nucleotide binding: KEEP_AS_NON_CORE -> TOO_GENERAL (entailed by ATP binding / ligase).
-- nucleic acid binding: KEEP_AS_NON_CORE -> MODIFY to tRNA binding (OB-fold anticodon domain; conserved tRNA-contacting residues [PMID:23275545 "Otherwise, almost all residues making direct and specific interactions with bases at both ends of the Eco tRNA are conserved in the human enzyme"]).
+- nucleic acid binding: KEEP_AS_NON_CORE -> MODIFY to tRNA binding (OB-fold anticodon domain; conserved tRNA-contacting residues [source: PMID:23275545 "Otherwise, almost all residues making direct and specific interactions with bases at both ends of the Eco tRNA are conserved in the human enzyme"]).
 - ATP binding: ACCEPT -> KEEP_AS_NON_CORE (component of the ligase reaction).
-- cytoplasm: KEEP_AS_NON_CORE -> MODIFY to mitochondrion (PAINT PTN000502598 level; human mt-AspRS in soluble and membrane mitochondrial fractions [PMID:30006346 "This experiment reveals that the mt-AspRS is distributed in both the soluble and membrane fractions"]).
+- cytoplasm: KEEP_AS_NON_CORE -> MODIFY to mitochondrion (PAINT PTN000502598 level; human mt-AspRS in soluble and membrane mitochondrial fractions [source: PMID:30006346 "This experiment reveals that the mt-AspRS is distributed in both the soluble and membrane fractions"]).
 - tRNA aminoacylation for protein translation: ACCEPT -> MODIFY to GO:0070146 mitochondrial aspartyl-tRNA aminoacylation. Beware GO:0070145 is the asparaginyl term.
 - aminoacyl-tRNA ligase activity and ligase activity: MODIFY to aspartate-tRNA ligase activity (unchanged).
 - Core function now names GO:0070146 and mitochondrion; description rewritten to state the isoform status.

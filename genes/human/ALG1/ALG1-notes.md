@@ -12,8 +12,7 @@ HGNC:18294. CAZy GT33 (glycosyltransferase group 1 family, GT33 subfamily). 464 
   [file UniProt Q9BT22 FUNCTION: "Catalyzes, on the cytoplasmic face of the endoplasmic reticulum,
   the addition of the first mannose residues to the dolichol-linked oligosaccharide chain, to produce
   Man1GlcNAc(2)-PP-dolichol core oligosaccharide."]
-  [PMID:26931382 "encodes an ER localized β1,4 mannosyltransferase that catalyzes the transfer of the
-  first of nine Man moieties onto the growing DLO"]
+  [source: PMID:26931382 "encodes an ER localized β1,4 mannosyltransferase that catalyzes the transfer of the first of nine Man moieties onto the growing DLO"]
 - Man1GlcNAc2-PP-dolichol is the substrate for ALG2, the next enzyme (UniProt FUNCTION).
 - CATALYTIC ACTIVITY (UniProt / RHEA:13865): an N,N'-diacetylchitobiosyl-diphospho-dolichol +
   GDP-alpha-D-mannose = beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-alpha-D-GlcNAc-diphospho-dolichol +

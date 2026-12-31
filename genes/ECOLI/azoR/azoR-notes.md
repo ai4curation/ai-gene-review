@@ -19,18 +19,15 @@ No deep-research file; searched PubMed directly.
 ## Key findings
 
 - AzoR (acpD gene product) is an FMN-dependent NADH-azoreductase; it reduces methyl red by a
-  ping-pong mechanism requiring 2 NADH per azo bond [PMID:11583992 "The reaction followed a
-  ping-pong mechanism requiring 2 mol of NADH to reduce 1 mol of methyl red"]. It is NADH-, not
+  ping-pong mechanism requiring 2 NADH per azo bond [source: PMID:11583992 "The reaction followed a ping-pong mechanism requiring 2 mol of NADH to reduce 1 mol of methyl red"]. It is NADH-, not
   NADPH-dependent.
 - Physiological role: a quinone reductase that provides resistance to thiol-specific stress from
   electrophilic quinones; quinones are better substrates than the model azo dye methyl red
-  [PMID:19666717 "AzoR was capable of reducing several benzo-, naphtho-, and anthraquinone
-  compounds, which were better substrates for AzoR than the model azo substrate methyl red"];
+  [source: PMID:19666717 "AzoR was capable of reducing several benzo-, naphtho-, and anthraquinone compounds, which were better substrates for AzoR than the model azo substrate methyl red"];
   azoR deletion is more sensitive to electrophilic quinones, and azoR transcription is induced by
   electrophiles [PMID:19666717].
 - Structure: FMN-dependent, acts as a homodimer forming two identical catalytic sites to which
-  both monomers contribute; flavodoxin-like fold [PMID:16684776 "AzoR acts in a homodimeric state
-  forming the two identical catalytic sites to which both monomers contribute"].
+  both monomers contribute; flavodoxin-like fold [source: PMID:16684776 "AzoR acts in a homodimeric state forming the two identical catalytic sites to which both monomers contribute"].
 - Substrate specificity governed by Arg59; cannot reduce sulfonated azo dyes; also a
   nitroreductase (PMID:18337254, PMID:23795903).
 

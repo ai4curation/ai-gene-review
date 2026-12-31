@@ -10,26 +10,18 @@ curated UniProt record.
 ## Identity and activity
 
 - IlvE is transaminase B, the branched-chain amino acid aminotransferase
-  (EC 2.6.1.42) [PMID:378964 "Transaminase B (branched-chain amino acid
-  aminotransferase, EC 2.6.1.42), the ilvE gene product, was purified to
-  apparent homogeneity"].
+  (EC 2.6.1.42) [source: PMID:378964 "Transaminase B (branched-chain amino acid aminotransferase, EC 2.6.1.42), the ilvE gene product, was purified to apparent homogeneity"].
 - Purified enzyme transaminates all three branched-chain amino acids with
-  2-oxoglutarate, and aromatic amino acids only weakly [PMID:378964 "Purified
-  transaminase B catalyzed transamination between alpha-ketoglutarate and
-  l-isoleucine, l-leucine, l-valine, and, to a lesser extent, l-phenylalanine
-  and l-tyrosine, the latter reacting very sluggishly."]. This directly
+  2-oxoglutarate, and aromatic amino acids only weakly [source: PMID:378964 "Purified transaminase B catalyzed transamination between alpha-ketoglutarate and l-isoleucine, l-leucine, l-valine, and, to a lesser extent, l-phenylalanine and l-tyrosine, the latter reacting very sluggishly."]. This directly
   supports the substrate-specific children GO:0052654 (Leu), GO:0052655 (Val)
   and GO:0052656 (Ile) as well as the parent GO:0004084; all three Rhea
   reactions are on the UniProt record.
 - There is no separate valine transaminase in E. coli: valine and isoleucine
   activities co-purify and are both removed by anti-IlvE antibody
-  [PMID:378964 "These observations argue against the existence of a separate
-  valine-alpha-ketoglutarate transaminase."].
-- The purified enzyme lacks aspartate transaminase activity [PMID:378964 "The
-  enzyme was free of aspartate transaminase and of transaminase C."].
+  [source: PMID:378964 "These observations argue against the existence of a separate valine-alpha-ketoglutarate transaminase."].
+- The purified enzyme lacks aspartate transaminase activity [source: PMID:378964 "The enzyme was free of aspartate transaminase and of transaminase C."].
 - Quaternary structure: hexamer of identical subunits, double-trimer
-  arrangement [PMID:378964 "was confirmed to be that of a hexamer with a
-  molecular weight of about 182,000 and apparently identical subunits"].
+  arrangement [source: PMID:378964 "was confirmed to be that of a hexamer with a molecular weight of about 182,000 and apparently identical subunits"].
   UniProt: "SUBUNIT: Homohexamer."
 - Cofactor: PLP, Lys160 Schiff base (UniProt COFACTOR and MOD_RES
   N6-(pyridoxal phosphate)lysine; class-IV PLP aminotransferase family,
@@ -42,9 +34,7 @@ curated UniProt record.
   L-isoleucine biosynthetic process row; added as NEW.
 - The tyrosine-repressible aromatic aminotransferase TyrB also contributes to
   leucine biosynthesis, and IlvE alone can satisfy a phenylalanine requirement
-  [PMID:15983 "the tyrosine-repressible enzyme is also active in leucine
-  biosynthesis. The ilvE gene product alone can reverse a phenylalanine
-  requirement."].
+  [source: PMID:15983 "the tyrosine-repressible enzyme is also active in leucine biosynthesis. The ilvE gene product alone can reverse a phenylalanine requirement."].
 
 ## L-aspartate biosynthesis rows
 

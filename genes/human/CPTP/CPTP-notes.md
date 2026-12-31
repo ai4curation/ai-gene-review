@@ -9,26 +9,20 @@ Perplexity fallback were not available in this checkout, so no provider
 GLTPD1/CPTP is the C1P-specific soluble carrier of the GLTP-fold family. The
 discovery paper shows purified GLTPD1 transferring AV-C1P between POPC donor
 and acceptor vesicles, with no transfer of glycolipids, sphingomyelin,
-phosphatidylcholine, phosphatidic acid or ceramide [PMID:23863933, "Testing of
-lipid specificity revealed no transfer of galactosylceramide"].
+phosphatidylcholine, phosphatidic acid or ceramide [source: PMID:23863933 "Testing of lipid specificity revealed no transfer of galactosylceramide"].
 
 CPTP directly binds the C1P headgroup. Crystal structures placed the C1P
 phosphate in a cationic surface cavity formed by K60, R106 and R110, and K60A or
-R106L nearly abolished C1P transfer [PMID:23863933, "K60A and R106L showing
-almost no C1P transfer"].
+R106L nearly abolished C1P transfer [source: PMID:23863933 "K60A and R106L showing almost no C1P transfer"].
 
 In cells, CPTP is a cytosolic protein that also associates with TGN/endosomal,
-nuclear and plasma-membrane pools [PMID:23863933, "CPTP resides in the cell
-cytosol but associates with the trans-Golgi network, nucleus and plasma
-membrane"]. CPTP knockdown raised C1P in heavy membranes and nuclear fractions
-and lowered it in plasma membranes [PMID:23863933, "decreased levels in plasma
-membranes"], consistent with transfer away from the TGN toward the plasma
+nuclear and plasma-membrane pools [source: PMID:23863933 "CPTP resides in the cell cytosol but associates with the trans-Golgi network, nucleus and plasma membrane"]. CPTP knockdown raised C1P in heavy membranes and nuclear fractions
+and lowered it in plasma membranes [source: PMID:23863933 "decreased levels in plasma membranes"], consistent with transfer away from the TGN toward the plasma
 membrane and other acceptors.
 
 Mishra et al. support real but secondary regulatory outcomes of C1P handling:
 CPTP knockdown or C1P-binding mutants induce autophagy and increase
-NLRP3-dependent IL1B/IL18 release [PMID:29164996, "via a NLRP3 (but not NLRC4)
-inflammasome-based mechanism"]. These rows are kept as non-core because CPTP
+NLRP3-dependent IL1B/IL18 release [source: PMID:29164996 "via a NLRP3 (but not NLRC4) inflammasome-based mechanism"]. These rows are kept as non-core because CPTP
 does not assemble autophagosomes or inflammasomes directly.
 
 ## Curation decisions

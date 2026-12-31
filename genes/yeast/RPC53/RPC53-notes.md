@@ -30,33 +30,23 @@ review is built from cached primary literature and the UniProt record.
   established in yeast only.
 - UniProt: "Belongs to the eukaryotic RPC4/POLR3D RNA polymerase subunit family."
   The conserved part is the C-terminal ~136 aa (similar to human BN51/POLR3D,
-  [PMID:1406624 "The carboxy-terminal 136 amino acids of C53 are significantly
-  similar (25% identical amino acid residues) to the same region of the human
-  BN51 protein"]). That region is the heterodimerization domain that binds C37.
+  [source: PMID:1406624 "The carboxy-terminal 136 amino acids of C53 are significantly similar (25% identical amino acid residues) to the same region of the human BN51 protein"]). That region is the heterodimerization domain that binds C37.
 
 ### What is experimentally established in yeast
 
 1. Stable, specific Pol III subunit. It co-immunopurifies with Pol III
-   [PMID:3905793 "C160, C128, C82, C53, C40, C37, C34, C31, C27, C25, C23, C19,
-   C14.5, C12.5, and C10"]. Cryo-EM places it on Pol III: [PMID:26605533 "C53 is
-   located below the lobe and extension 2 and its C-terminal dimerization domain is
-   indeed tightly associated with the C37 dimerization domain"]. The N-terminal
+   [source: PMID:3905793 "C160, C128, C82, C53, C40, C37, C34, C31, C27, C25, C23, C19, C14.5, C12.5, and C10"]. Cryo-EM places it on Pol III: [source: PMID:26605533 "C53 is located below the lobe and extension 2 and its C-terminal dimerization domain is indeed tightly associated with the C37 dimerization domain"]. The N-terminal
    ~270 residues are flexible; crosslinks place parts of the N-terminus in the
    cleft and funnel.
 2. Essential gene. Temperature-sensitive alleles quickly block tRNA synthesis
-   [PMID:1406624 "Temperature-sensitive rpc53 mutants were generated and showed a
-   rapid inhibition of tRNA synthesis after transfer to the restrictive
-   temperature"]. The G1 arrest is a downstream organismal phenotype, so I do not
+   [source: PMID:1406624 "Temperature-sensitive rpc53 mutants were generated and showed a rapid inhibition of tRNA synthesis after transfer to the restrictive temperature"]. The G1 arrest is a downstream organismal phenotype, so I do not
    annotate a cell-cycle process.
 3. Termination. Pol III lacking C11/C37/C53 (Pol IIIΔ) fails to recognise the
    terminator. Adding back recombinant C37–C53 restores it
-   [PMID:16362040 "The specific requirement for the C37-C53 complex in terminator
-   recognition was determined"]. The complex also slows elongation.
+   [source: PMID:16362040 "The specific requirement for the C37-C53 complex in terminator recognition was determined"]. The complex also slows elongation.
 4. Reinitiation (facilitated recycling). This needs C37–C53 together with C11
    [PMID:16362040].
-5. Promoter opening / open complex formation [PMID:19940126 "the C53/C37
-   subcomplex additionally plays a role in formation of the initiation-ready open
-   promoter complex"]. Photo-crosslinking puts a segment of C53 next to the RNA 3'
+5. Promoter opening / open complex formation [source: PMID:19940126 "the C53/C37 subcomplex additionally plays a role in formation of the initiation-ready open promoter complex"]. Photo-crosslinking puts a segment of C53 next to the RNA 3'
    end and the template strand at the active centre.
 6. In vitro, anti-C53 antibodies inhibit specific tRNA gene transcription but
    inhibit nonspecific transcription much less [PMID:3905793]. So C53 is not part

@@ -58,21 +58,16 @@
   responses kept as non-core). The only extra item was a citation, PMID:9790978, attached to the
   contractile-ring removal; it was never verified, so it was not carried forward.
 - MAP kinase scaffold activity (GO:0005078) is correct and core for S. cerevisiae Spa2
-  [PMID:12361575 "Spa2p functions as a scaffold-like protein to recruit the Mpk1p MAP kinase
-  module to sites of polarized growth"]. The motif-level basis is now known
-  [PMID:41527849 "We identified a conserved short linear motif in the Rab GTPase-activating
-  proteins (RabGAPs) Msb3 and Msb4, and the MAP kinase kinases Ste7 and Mkk1, which mediates
-  their interaction with Spa2."].
+  "Spa2p functions as a scaffold-like protein to recruit the Mpk1p MAP kinase module to sites of polarized growth" (PMID:12361575). The motif-level basis is now known
+  [source: PMID:41527849 "We identified a conserved short linear motif in the Rab GTPase-activating proteins (RabGAPs) Msb3 and Msb4, and the MAP kinase kinases Ste7 and Mkk1, which mediates their interaction with Spa2."].
 - The current PAINT IBD for GO:0005078 sits on the Eukaryota root node PTN004550576 with SPA2 as
   its only seed. That is too deep: S. pombe Spa2 has negative data
-  [PMID:25428987 "We did not detect physical or genetic interactions between Spa2 and the S.
-  pombe homologues of Bni1, Bud6, or MAP kinases"]. The node should probably be moved down to
+  [source: PMID:25428987 "We did not detect physical or genetic interactions between Spa2 and the S. pombe homologues of Bni1, Bud6, or MAP kinases"]. The node should probably be moved down to
   the Saccharomycetaceae Spa2/Sph1 clade. Sph1 binds Mkk1/Mkk2/Ste7 by two-hybrid
   [PMID:9443897].
 - Added a NEW GO:0030674 protein-macromolecule adaptor activity row so the existing second core
   function is reflected in existing_annotations. Support: Aip5 localization
-  [PMID:31362951 "Both interactions collaborate to localize Aip5 at bud tip and neck, and are
-  required to stimulate the formation of actin cables."] and Msb3/Msb4 binding [PMID:16166638].
+  [source: PMID:31362951 "Both interactions collaborate to localize Aip5 at bud tip and neck, and are required to stimulate the formation of actin cables."] and Msb3/Msb4 binding [PMID:16166638].
   The S. pombe ortholog already carries this term by PomBase EXP (PMID:40931936).
 - Corrected the description: SPA2 is nonessential (deletion is viable; PMID:9214378), so
   "essential for" was replaced with "required for normal".

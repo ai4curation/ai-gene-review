@@ -22,7 +22,7 @@ abstracts are available for PMID:18439406, 16920632, 22939627, 23390136, 1205683
 From `Ank2__M9MRX4-bioinformatics/analysis-output.txt`:
 - 13,559 aa. Its first 11,629 aa are identical to X2JCM1 (isoform AA, 11,634 aa). That
   matches the 11,640-aa Ank2-XL of Stephan et al. 2015
-  [PMID:25800091 "Ank2-XL encodes one of the largest neuronal proteins in Drosophila with an open reading frame of 11,640 aa"].
+  [source: PMID:25800091 "Ank2-XL encodes one of the largest neuronal proteins in Drosophila with an open reading frame of 11,640 aa"].
 - It also ends with the last 1,662 aa of Ank2-L (Q7KU92). The Ank2-L microtubule-binding
   segment 1682-2089 (PMID:18439405) sits at the same coordinates in M9MRX4.
 - So M9MRX4 contains both giant-isoform C-terminal regions that have been shown
@@ -43,7 +43,7 @@ From `Ank2__M9MRX4-bioinformatics/analysis-output.txt`:
   none go to any Ank2 accession. M9MRX4 has no IBA rows.
 - Jegla et al. 2016 built a maximum-likelihood ankyrin phylogeny on the ANK repeats plus
   the ZU5-ZU5-UPA cassette. It treats Ank2 as a true bilaterian ankyrin with giant
-  isoforms [PMID:27911898 "Drosophila Ank2 and mouse AnkG share 64.4% amino acid identity across the Ank-UPA core"].
+  isoforms [source: PMID:27911898 "Drosophila Ank2 and mouse AnkG share 64.4% amino acid identity across the Ank-UPA core"].
   The PANTHER split is therefore probably an artefact, but this is not settled.
 - Decision: no PAINT terms from ANK1/2/3 are transferred. Every NEW term rests on fly
   Ank2 experiments. The placement problem is raised as a suggested question.
@@ -64,7 +64,7 @@ From `Ank2__M9MRX4-bioinformatics/analysis-output.txt`:
   that paper ank2 is the degeneration background, and egr/wgn/Dcp-1/Debcl/Dark are the
   genes that carry the findings. QuickGO shows the same rows on egr, wgn, Debcl and Dark
   with WITH = FBgn0261788, while the Ank2 IGI row names Ank2 as its own interactor. Loss
-  of ank2 *reduces* EPSPs [PMID:22153373 "Next, we confirmed that the loss of ank2 results in impaired average EPSP amplitudes"].
+  of ank2 *reduces* EPSPs [source: PMID:22153373 "Next, we confirmed that the loss of ank2 results in impaired average EPSP amplitudes"].
 - NEW (fly experimental):
   - microtubule binding (IDA, PMID:25800091 and PMID:18439405)
   - cell adhesion molecule binding (IPI, Nrg180 co-IP, PMID:23610557)

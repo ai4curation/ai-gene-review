@@ -19,62 +19,39 @@ cached in `publications/`.
 ### Function: APA ureohydrolase in the CAPA spermidine pathway (Xi et al. 2023)
 - Pathway: agmatine + aspartate semialdehyde -> carboxyaminopropylagmatine (CAPA,
   by CAPADH Slr0049) -> APA (by CAPADC Sll0873) -> spermidine + urea (by APAUH
-  Sll0228) [PMID:37878710 "a CAPA dehydrogenase (CAPADH) that catalyzes the
-  reductive condensation of agmatine and ASA into CAPA, a CAPA decarboxylase
-  (CAPADC) that decarboxylates CAPA to form APA, and an APA ureohydrolase (APAUH)
-  that converts APA to spermidine"].
+  Sll0228) [source: PMID:37878710 "a CAPA dehydrogenase (CAPADH) that catalyzes the reductive condensation of agmatine and ASA into CAPA, a CAPA decarboxylase (CAPADC) that decarboxylates CAPA to form APA, and an APA ureohydrolase (APAUH) that converts APA to spermidine"].
 - Genetics: deletion of sll0228 causes APA accumulation and spermidine loss; rescued
-  by complementation [PMID:37878710 "a 200-fold increase in the APA level was
-  observed in the sll0228-knockout mutant compared to the wild type"];
-  [PMID:37878710 "Complementation of the individual gene-deletion mutants by
-  expressing the respective genes fully restored the spermidine biosynthesis"].
-- Biochemistry with purified protein: APA -> spermidine + urea [PMID:37878710
-  "Incubation of the purified Sll0228 with APA resulted in the formation of
-  spermidine"]; [PMID:37878710 "Complete conversion of APA to spermidine and urea
-  was achieved after 1 hour of incubation of the reaction mixture"].
-- Kinetics kcat 70.8 s-1, Km 1.78 mM for APA [PMID:37878710 "Kinetic
-  characterization of Synechocystis APAUH toward APA shows a kcat of 70.8"].
-- Manganese: [PMID:37878710 "the purified APAUH contains 1.34 Mn2+ per subunit"].
+  by complementation [source: PMID:37878710 "a 200-fold increase in the APA level was observed in the sll0228-knockout mutant compared to the wild type"];
+  [source: PMID:37878710 "Complementation of the individual gene-deletion mutants by expressing the respective genes fully restored the spermidine biosynthesis"].
+- Biochemistry with purified protein: APA -> spermidine + urea [source: PMID:37878710 "Incubation of the purified Sll0228 with APA resulted in the formation of spermidine"]; [source: PMID:37878710 "Complete conversion of APA to spermidine and urea was achieved after 1 hour of incubation of the reaction mixture"].
+- Kinetics kcat 70.8 s-1, Km 1.78 mM for APA [source: PMID:37878710 "Kinetic characterization of Synechocystis APAUH toward APA shows a kcat of 70.8"].
+- Manganese: [source: PMID:37878710 "the purified APAUH contains 1.34 Mn2+ per subunit"].
   Mn ligands predicted from PROSITE ProRule PRU00742 (H121, D145, H147, D149, D228,
   D230 in UniProt FT lines).
 - Mutagenesis: E60 (from neighbouring subunit) and R151 are APAUH-specific residues
   that interact with the diaminopropane moiety; E60A/Q, R151A/N retain only 1-6%
-  activity [PMID:37878710 "E60 and R151 are only conserved in the APAUH orthologs"].
+  activity [source: PMID:37878710 "E60 and R151 are only conserved in the APAUH orthologs"].
   The intersubunit E60 contact implies an oligomer, but no complex term is
   warranted from this alone.
 
 ### Key question: agmatinase activity?
-- **Direct biochemistry says no.** [PMID:37878710 "Putrescine was not detectable in
-  the assay mixture containing the APAUH and agmatine"]; [PMID:37878710 "The APAUH
-  is highly specific to APA and incapable of releasing measurable urea from CAPA,
-  agmatine, arginine, guanidine, guanidinobutyrate, and guanidinopropionate"].
-- **Phylogeny says it is a distinct subfamily.** [PMID:37878710 "Phylogenetic
-  analysis revealed that APAUH and its orthologs are clustered as a separate group
-  from arginase and agmatine ureohydrolase and form a distinct clade within the
-  ureohydrolase superfamily"].
+- **Direct biochemistry says no.** [source: PMID:37878710 "Putrescine was not detectable in the assay mixture containing the APAUH and agmatine"]; [source: PMID:37878710 "The APAUH is highly specific to APA and incapable of releasing measurable urea from CAPA, agmatine, arginine, guanidine, guanidinobutyrate, and guanidinopropionate"].
+- **Phylogeny says it is a distinct subfamily.** [source: PMID:37878710 "Phylogenetic analysis revealed that APAUH and its orthologs are clustered as a separate group from arginase and agmatine ureohydrolase and form a distinct clade within the ureohydrolase superfamily"].
 - **Precedent from thermophiles.** The T. thermophilus SpeB homologue hydrolyzes APA
-  but not agmatine [PMID:15983049 "the enzyme hydrolyzes N1-aminopropylagmatine to
-  spermidine but does not act on agmatine"]. In T. kodakarensis spermidine is made
-  mainly via APA [PMID:20675472 "In T. kodakarensis, spermidine is produced mainly
-  from agmatine via N1-aminopropylagmatine"].
+  but not agmatine [source: PMID:15983049 "the enzyme hydrolyzes N1-aminopropylagmatine to spermidine but does not act on agmatine"]. In T. kodakarensis spermidine is made
+  mainly via APA [source: PMID:20675472 "In T. kodakarensis, spermidine is produced mainly from agmatine via N1-aminopropylagmatine"].
 - **Conflicting older evidence.** Quintero et al. 2000 measured a very low
   "agmatinase" activity in crude extracts (about 0.28 nmol/min/mg protein) that was
   absent from the sll0228 insertion mutant and concluded that sll0228 encodes an
-  agmatinase [PMID:10648527 "Strain CSMJ3, however, lacked any agmatinase activity,
-  while strain CSMJ4 showed about 69% of the agmatinase activity found in the wild
-  type"]; [PMID:10648527 "ORF sll0228 clearly encodes an agmatinase and, therefore,
-  represents an speB gene"]. This was an extract assay, before APA/CAPA were known
+  agmatinase [source: PMID:10648527 "Strain CSMJ3, however, lacked any agmatinase activity, while strain CSMJ4 showed about 69% of the agmatinase activity found in the wild type"]; [source: PMID:10648527 "ORF sll0228 clearly encodes an agmatinase and, therefore, represents an speB gene"]. This was an extract assay, before APA/CAPA were known
   to exist in Synechocystis; it did not show that the purified protein acts on
   agmatine. The 2023 purified-enzyme data supersede the 2000 inference. The
   residual extract activity may reflect an indirect route or a minor activity below
   the 2023 detection limit; this is noted as an open question rather than resolved.
-  Quintero et al. also showed sll0228 is not the arginase [PMID:10648527 "exhibited
-  arginase activities, as determined in cell extracts, identical to that found in
-  the wild-type strain"].
+  Quintero et al. also showed sll0228 is not the arginase [source: PMID:10648527 "exhibited arginase activities, as determined in cell extracts, identical to that found in the wild-type strain"].
 - **Paralog sll1077 is not an agmatinase either.** The other Synechocystis
   arginase-family paralog, once annotated agmatinase, is a guanidinase
-  [PMID:34446715 "We posit that Sll1077 is more likely a guanidinase because it
-  degrades guanidine rather than agmatine into urea and ammonium"]. So the
+  [source: PMID:34446715 "We posit that Sll1077 is more likely a guanidinase because it degrades guanidine rather than agmatine into urea and ammonium"]. So the
   "agmatinase" label in Synechocystis has been wrong for both paralogs.
 - **Conclusion:** GO:0008783 agmatinase activity (and TIGR01230's EC 3.5.3.11) is a
   paralog-type over-annotation for this enzyme. The IBA row (PTN000144486, seeded by
@@ -83,9 +60,7 @@ cached in `publications/`.
   on agmatine, i.e. functional divergence within the clade.
 
 ### Putrescine
-- The CAPA route bypasses putrescine [PMID:37878710 "The CAPA pathway does not
-  involve putrescine and uses ASA rather than decarboxylated AdoMet as the
-  aminopropyl group donor"]. APAUH produces no putrescine from agmatine (above). So
+- The CAPA route bypasses putrescine [source: PMID:37878710 "The CAPA pathway does not involve putrescine and uses ASA rather than decarboxylated AdoMet as the aminopropyl group donor"]. APAUH produces no putrescine from agmatine (above). So
   GO:0009446 putrescine biosynthetic process (IBA) is unsupported for speB1.
 
 ### Context

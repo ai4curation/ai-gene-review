@@ -7,8 +7,8 @@ cached abstract only; the PMC article page was read through a fetch summary
 ## Literature
 
 - pauA1-pauA7 encode PuuA homologues of the gamma-glutamylation pathway
-  [PMID:21622750 "encode enzymes homologous to Escherichia coli PuuABCD of the γ-glutamylation pathway in converting Put into GABA"].
-- pauA3B2 participate in DAP catabolism [PMID:21622750 "Mutation analysis led to the conclusion that pauA3B2 participate in catabolism of DAP, which is related to the aminopropyl moiety of Spd"].
+  [source: PMID:21622750 "encode enzymes homologous to Escherichia coli PuuABCD of the γ-glutamylation pathway in converting Put into GABA"].
+- pauA3B2 participate in DAP catabolism [source: PMID:21622750 "Mutation analysis led to the conclusion that pauA3B2 participate in catabolism of DAP, which is related to the aminopropyl moiety of Spd"].
 - PMC full text (fetch summary): pauA3 = PA1566; the pauA3 mutant's growth on
   DAP is retarded; growth on Put, Cad, Spd normal. No purified-enzyme assay.
 - PANTHER PTHR43785 "GAMMA-GLUTAMYLPUTRESCINE SYNTHETASE" (UniProt DR line).

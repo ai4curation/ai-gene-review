@@ -86,9 +86,7 @@ The consequence is that the defining functions of the 51 kDa flavoprotein — NA
 dehydrogenase activity, FMN binding, NAD binding, electron transfer activity — reach the
 human protein only as InterPro2GO and keyword-derived IEAs, with no phylogenetic
 assertion behind any of them, even though they are conserved from *E. coli* to human and
-are what the family is named for [PMID:8288251, "plays an important role in the formation
-of the NADH-binding site and is believed to be the principal site of entry for electrons
-donated by NADH into the respiratory chain"].
+are what the family is named for [source: PMID:8288251 "plays an important role in the formation of the NADH-binding site and is believed to be the principal site of entry for electrons donated by NADH into the respiratory chain"].
 
 Recommendation recorded in the family review: raising `GO:0003954` (and, on the strength
 of the invariant sites, `GO:0010181`, `GO:0051287` and `GO:0009055`) to a node above the

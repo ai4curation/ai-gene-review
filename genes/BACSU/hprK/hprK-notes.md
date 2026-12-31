@@ -15,19 +15,14 @@
 
 - HPrK/P (PtsK) of B. subtilis is a novel-family Ser/Thr protein kinase that
   phosphorylates HPr; allosterically activated by FBP, inhibited by Pi; ptsK mutant
-  loses catabolite repression [PMID:9570401 "In contrast to wild-type B. subtilis, the
-  ptsK mutant is insensitive to transcriptional regulation by catabolite repression."].
+  loses catabolite repression [source: PMID:9570401 "In contrast to wild-type B. subtilis, the ptsK mutant is insensitive to transcriptional regulation by catabolite repression."].
 - Dephosphorylation of P-Ser-HPr is a phosphorolysis producing PPi, not hydrolysis;
-  reversible [PMID:12359880 "We demonstrate here that P-Ser-HPr dephosphorylation
-  leads to the formation of HPr and pyrophosphate."].
+  reversible [source: PMID:12359880 "We demonstrate here that P-Ser-HPr dephosphorylation leads to the formation of HPr and pyrophosphate."].
 - B. subtilis HprK/P has three activities (ATP-kinase, PPi-kinase, phosphorylase), all
-  mediated by the P-loop [PMID:12779331 "participate in the three enzymatic activities
-  of HprK/Ps (ATP-kinase, PP(i)-kinase, and phosphorylase)"].
+  mediated by the P-loop [source: PMID:12779331 "participate in the three enzymatic activities of HprK/Ps (ATP-kinase, PP(i)-kinase, and phosphorylase)"].
 - Divalent cations essential for both activities; hexamer at physiological pH; also
   acts on Crh [PMID:12411438, PMID:12009882].
-- Kinase+phosphatase-dead mutant abolishes CCR [PMID:12055300 "Carbon catabolite
-  repression was abolished in a B. subtilis strain expressing a mutant form of HPrK/P
-  deficient in kinase and phosphatase activities."].
+- Kinase+phosphatase-dead mutant abolishes CCR [source: PMID:12055300 "Carbon catabolite repression was abolished in a B. subtilis strain expressing a mutant form of HPrK/P deficient in kinase and phosphatase activities."].
 
 ## Staged RHEA rows
 
@@ -52,5 +47,5 @@
 
 ## Review follow-up (PR review)
 
-- PMID:25278935 is full text, not just an interaction screen. HPrK/P did not interact with other kinases in the two-hybrid assay, but in vitro it phosphorylated the Hanks-type kinase PrkD (YbdM, O31435) on Ser148 in the activation loop [PMID:25278935 "HprK/P phosphorylated PrkD on the residue S148 (Figure 5A) in the activation loop"]. PrkD is therefore a candidate protein substrate of the HPrK/P serine kinase beyond HPr and Crh; this is raised as a suggested question. The protein binding rows are still REMOVEd under the protein-binding policy, and their reasons now describe the paper correctly.
-- Correction: PrkD, which phosphorylates HPrK/P on Ser160 and Thr296, does affect HPrK/P in vitro: the presence of PrkD reduces HPrK/P's HPr kinase activity [PMID:25278935 "The presence of PrkD in the phosphorylation assay significantly diminished the capacity of HprK/P to phosphorylate HPr"]; the His-tag artifact only limited visualising the added phosphate. The in vivo relevance is open.
+- PMID:25278935 is full text, not just an interaction screen. HPrK/P did not interact with other kinases in the two-hybrid assay, but in vitro it phosphorylated the Hanks-type kinase PrkD (YbdM, O31435) on Ser148 in the activation loop [source: PMID:25278935 "HprK/P phosphorylated PrkD on the residue S148 (Figure 5A) in the activation loop"]. PrkD is therefore a candidate protein substrate of the HPrK/P serine kinase beyond HPr and Crh; this is raised as a suggested question. The protein binding rows are still REMOVEd under the protein-binding policy, and their reasons now describe the paper correctly.
+- Correction: PrkD, which phosphorylates HPrK/P on Ser160 and Thr296, does affect HPrK/P in vitro: the presence of PrkD reduces HPrK/P's HPr kinase activity [source: PMID:25278935 "The presence of PrkD in the phosphorylation assay significantly diminished the capacity of HprK/P to phosphorylate HPr"]; the His-tag artifact only limited visualising the added phosphate. The in vivo relevance is open.

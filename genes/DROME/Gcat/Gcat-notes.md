@@ -9,10 +9,10 @@
 - UniProt: "2-amino-3-ketobutyrate coenzyme A ligase, mitochondrial", EC 2.3.1.29,
   "Reaction=glycine + acetyl-CoA = (2S)-2-amino-3-oxobutanoate + CoA" with
   "PhysiologicalDirection=right-to-left", i.e. glycine-forming
-  [file:DROME/Gcat/Gcat-uniprot.txt "PhysiologicalDirection=right-to-left"].
+  [source: file:DROME/Gcat/Gcat-uniprot.txt "PhysiologicalDirection=right-to-left"].
 - PANTHER PTHR13693:SF102 (mitochondrial GCAT subfamily); PLP cofactor.
 - Pathway partner: Tdh (CG5955) makes 2-amino-3-oxobutanoate from threonine
-  [PMID:31313987 "CG5955 is a fly homolog of threonine 3-dehydrogenase that converts threonine and NAD+ into L-2-amino-acetoacetate, NADH, and H+"].
+  [source: PMID:31313987 "CG5955 is a fly homolog of threonine 3-dehydrogenase that converts threonine and NAD+ into L-2-amino-acetoacetate, NADH, and H+"].
 
 ## Decisions
 - All annotations accepted except generic `transferase activity` (MODIFY -> GO:0008890).

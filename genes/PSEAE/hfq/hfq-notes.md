@@ -10,14 +10,11 @@
 - RNA chaperone that binds sRNAs and mRNAs [UniProt CC FUNCTION, HAMAP MF_00436].
 - Hfq affects about 5% of PAO1 transcripts; it stimulates rhlI translation indirectly by binding and
   stabilising the regulatory RNA RsmY, which sequesters the translational repressor RsmA
-  [PMID:16468994 abstract "We demonstrate that Hfq binds to and stabilizes the regulatory RNA RsmY"; "an
-  alleviation of the negative effect of RsmA accounts for the observed stimulation of rhlI expression by
-  Hfq"]. Abstract only in the cache.
+  [source: PMID:16468994 "We demonstrate that Hfq binds to and stabilizes the regulatory RNA RsmY"] (abstract) [source: PMID:16468994 "an alleviation of the negative effect of RsmA accounts for the observed stimulation of rhlI expression by Hfq"]. Abstract only in the cache.
 - Hfq is the principal post-transcriptional regulator of carbon catabolite repression in PAO1: it binds
   A-rich sequences in the amiE ribosome binding site and represses translation in vitro and in vivo; the
   regulatory RNA CrcZ binds Hfq with high affinity and acts as a decoy that relieves repression
-  [PMID:24945892 "Hfq is shown to bind to A-rich sequences within the ribosome binding site of the model
-  mRNA amiE, and to repress translation in vitro and in vivo"; "CrcZ RNA acts as a decoy for Hfq"].
+  [source: PMID:24945892 "Hfq is shown to bind to A-rich sequences within the ribosome binding site of the model mRNA amiE, and to repress translation in vitro and in vivo"] [source: PMID:24945892 "CrcZ RNA acts as a decoy for Hfq"].
 
 ## Annotation decisions
 

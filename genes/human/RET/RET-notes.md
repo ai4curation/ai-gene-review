@@ -15,22 +15,13 @@ established and the GOA rows already cite the key primary papers.
 
 - RET is a receptor tyrosine kinase activated by GDNF-family ligands only together
   with GPI-anchored co-receptors: GDNF/GFRalpha1, NRTN/GFRalpha2, ARTN/GFRalpha3 and
-  GDF15/GFRAL [PMID:31535977 "Here, we report cryo-EM structures of the
-  extracellular region ternary complexes of GDF15/GFRAL/RET, GDNF/GFRα1/RET,
-  NRTN/GFRα2/RET and ARTN/GFRα3/RET."].
+  GDF15/GFRAL [source: PMID:31535977 "Here, we report cryo-EM structures of the extracellular region ternary complexes of GDF15/GFRAL/RET, GDNF/GFRα1/RET, NRTN/GFRα2/RET and ARTN/GFRα3/RET."].
 - Ligand recognition is composite: GFRalpha1 makes the key contacts and GDNF only a
-  few direct ones [PMID:25242331 "The GFRα1-mediated contacts are crucial,
-  particularly close to the invariant RET calcium-binding site, whereas few direct
-  contacts are made by GDNF"]. So the ligand-binding claim belongs mainly to the
-  co-receptor, but RET does contact GDNF directly [PMID:10545102 "several GDNF
-  mutants deficient in GFRalpha1 binding retained the ability to bind and activate
-  c-Ret at normal levels"].
+  few direct ones [source: PMID:25242331 "The GFRα1-mediated contacts are crucial, particularly close to the invariant RET calcium-binding site, whereas few direct contacts are made by GDNF"]. So the ligand-binding claim belongs mainly to the
+  co-receptor, but RET does contact GDNF directly [source: PMID:10545102 "several GDNF mutants deficient in GFRalpha1 binding retained the ability to bind and activate c-Ret at normal levels"].
 - RET binds Ca2+ directly in its cadherin-like domains, needed for folding and GDNF
-  binding [PMID:11445581 "RET, but not GFRalpha1, was found to bind Ca(2+)
-  directly."].
-- GDF15 signalling requires GFRAL plus RET [PMID:28846099 "GFRAL requires
-  association with the coreceptor RET to elicit intracellular signaling in response
-  to GDF15 stimulation"].
+  binding [source: PMID:11445581 "RET, but not GFRalpha1, was found to bind Ca(2+) directly."].
+- GDF15 signalling requires GFRAL plus RET [source: PMID:28846099 "GFRAL requires association with the coreceptor RET to elicit intracellular signaling in response to GDF15 stimulation"].
 - Other roles: enteric nervous system (Hirschsprung disease loss-of-function
   mutations [PMID:8114939]), MEN2 gain of function [PMID:7824936], Peyer's patch
   organogenesis in mouse [PMID:17322904], nociceptor survival in mouse

@@ -24,18 +24,18 @@ piceatannol), yielding aromatic aldehyde products.
 
 ### PMID:23893079 (Díaz-Sánchez et al. 2013, Eukaryot Cell) — functional characterization
 - CAO-1 was originally hypothesized to make retinal by cleaving β-carotene, but this was disproven:
-  [PMID:23893079 "we tested CAO-1 activity with carotenoid substrates that were, however, not converted"]
-- [PMID:23893079 "Here, we show that CAO-1 is not a carotenoid or apocarotenoid cleavage enzyme."]
-- [PMID:23893079 "it efficiently cleaved resveratrol and its derivative piceatannol"]
-- Substrate specificity is narrow: [PMID:23893079 "CAO-1 did not convert five other similar stilbenes, indicating a requirement for a minimal number of unmodified hydroxyl groups in the stilbene background"]
-- Regulation opposite to carotenoid genes: [PMID:23893079 "adding resveratrol led to a pronounced increase in cao-1 mRNA levels, while light, a key regulator of carotenoid metabolism, did not alter them"]
+  [source: PMID:23893079 "we tested CAO-1 activity with carotenoid substrates that were, however, not converted"]
+- [source: PMID:23893079 "Here, we show that CAO-1 is not a carotenoid or apocarotenoid cleavage enzyme."]
+- [source: PMID:23893079 "it efficiently cleaved resveratrol and its derivative piceatannol"]
+- Substrate specificity is narrow: [source: PMID:23893079 "CAO-1 did not convert five other similar stilbenes, indicating a requirement for a minimal number of unmodified hydroxyl groups in the stilbene background"]
+- Regulation opposite to carotenoid genes: [source: PMID:23893079 "adding resveratrol led to a pronounced increase in cao-1 mRNA levels, while light, a key regulator of carotenoid metabolism, did not alter them"]
 - Δcao-1 mutants are not more sensitive to resveratrol; instead cleavage products may be mildly toxic (faster growth of Δcao-1 under sorbose + resveratrol). Basis for the NOT carotenoid-metabolism annotation.
 
 ### PMID:28493664 (Sui et al. 2017, Biochemistry) — structure & spectroscopy
 - Crystal structures (PDB 5U8X/5U8Y/5U8Z/5U90/5U97) of CAO1 with iron and stilbenoid ligands.
-- [PMID:28493664 "The crystal structure of a fungal stilbenoid-cleaving CCO, CAO1, reveals strong similarity between its iron center and those of carotenoid-cleaving CCOs, but with a markedly different substrate-binding cleft"]
-- Iron center: [PMID:28493664 "Carotenoid cleavage oxygenases (CCOs) are non-heme iron enzymes that catalyze"] and four-His coordination: [PMID:28493664 "three to four His-derived imidazole units bound to the iron center in each enzyme, consistent with the known four-His coordination motif of CCOs"]
-- Substrate (resveratrol/piceatannol) co-crystallized: [PMID:28493664 "Crystals of Co-CAO1 in complex with resveratrol and piceatannol were obtained"]; activity confirmed [PMID:28493664 "The enzymatic activity of CAO1 and NOV2 was assessed as previously described using either resveratrol or piceatannol as a substrate."]
+- [source: PMID:28493664 "The crystal structure of a fungal stilbenoid-cleaving CCO, CAO1, reveals strong similarity between its iron center and those of carotenoid-cleaving CCOs, but with a markedly different substrate-binding cleft"]
+- Iron center: [source: PMID:28493664 "Carotenoid cleavage oxygenases (CCOs) are non-heme iron enzymes that catalyze"] and four-His coordination: [source: PMID:28493664 "three to four His-derived imidazole units bound to the iron center in each enzyme, consistent with the known four-His coordination motif of CCOs"]
+- Substrate (resveratrol/piceatannol) co-crystallized: [source: PMID:28493664 "Crystals of Co-CAO1 in complex with resveratrol and piceatannol were obtained"]; activity confirmed [source: PMID:28493664 "The enzymatic activity of CAO1 and NOV2 was assessed as previously described using either resveratrol or piceatannol as a substrate."]
 - UniProt binding residues from this structure: resveratrol/piceatannol contacts at His133, His164, His383; catalytic Fe ligands His197, His248, His313, His510.
 
 ### PMID:29946976 (Sui et al. 2018) — metal-substituted CCOs; further cofactor characterization (referenced in UniProt COFACTOR, not in GOA).

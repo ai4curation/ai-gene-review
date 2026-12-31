@@ -21,15 +21,12 @@ primary literature retrieved directly from PubMed/PMC and cached under
   other M. tuberculosis ECF41 sigma factor, SigJ (L0TCG5), is in a *different*
   subfamily, `PTHR30173:SF36`.
 - Group assignment: SigI is an **ECF41** sigma factor
-  [PMID:28934483 "tuberculosis has two ECF41 σ factors σI and σJ (11)."],
-  [PMID:32180013 "Mtb-SigI belongs to the ECF41 family of sigma factor"].
+  [source: PMID:28934483 "tuberculosis has two ECF41 σ factors σI and σJ (11)."],
+  [source: PMID:32180013 "Mtb-SigI belongs to the ECF41 family of sigma factor"].
   ECF41 members have no cognate anti-sigma factor; the fused C-terminal
   extension appears to take over that regulatory role
-  [PMID:22950025 "Based on our data, ECF41-dependent signal transduction does
-  not seem to involve a second protein that functions as an anti-σ factor."],
-  [PMID:30990934 "In a number of highly abundant ECF groups, including ECF41
-  and ECF42, σ-factors contain fused C-terminal protein domains, which provide
-  the necessary regulatory function instead."].
+  [source: PMID:22950025 "Based on our data, ECF41-dependent signal transduction does not seem to involve a second protein that functions as an anti-σ factor."],
+  [source: PMID:30990934 "In a number of highly abundant ECF groups, including ECF41 and ECF42, σ-factors contain fused C-terminal protein domains, which provide the necessary regulatory function instead."].
 
 ### Experimentally established in M. tuberculosis (this species)
 
@@ -64,17 +61,14 @@ every function claim in the review that is not purely domain-based:
   losing a transcription factor and are not annotated as process participation.
 
 Upstream regulation: sigI is transcribed from a sigma-J-dependent promoter
-[PMID:18248429 abstract: "The only positive clone revealed a promoter directing
-expression of the sigI gene encoding ECF sigma factor sigma(I)."], confirmed
-biochemically in [PMID:28934483 "σJ recognizes the promoter of another ECF41 σ
-factor, σI, thereby controlling the expression of this σ factor (19)."]. This
+[source: PMID:18248429 "The only positive clone revealed a promoter directing expression of the sigI gene encoding ECF sigma factor sigma(I)."] (abstract), confirmed
+biochemically in [source: PMID:28934483 "σJ recognizes the promoter of another ECF41 σ factor, σI, thereby controlling the expression of this σ factor (19)."]. This
 is regulation *of* sigI, not a function *of* SigI, so it is background, not an
 annotation.
 
 Recent CRISPRi/overexpression work adds that SigI level modulates rifampicin
 susceptibility and that knocking it down impairs growth
-[PMID:41392072 "We noted that CRISPRi-mediated repression of SigI resulted in a
-growth-defective phenotype (in the absence of rifampicin exposure)"], with the
+[source: PMID:41392072 "We noted that CRISPRi-mediated repression of SigI resulted in a growth-defective phenotype (in the absence of rifampicin exposure)"], with the
 mechanism explicitly unresolved by the authors. Not annotated.
 
 ### The cold-shock annotation
@@ -103,8 +97,7 @@ GO:0006352). Nothing subfamily-specific (SigJ's regulon, its H2O2 phenotype) is
 transferred, and nothing needs to be: SigI has its own direct in vitro
 transcription evidence. Note also that M. bovis BCG Pasteur has deleted the
 sigI locus and M. avium/M. paratuberculosis lack a clear ortholog
-[PMID:14761983 "However, M. bovis BCG Pasteur lacks sigI as this locus is
-deleted, while in its genome, the sigH and sigM loci are duplicated ( 11 )."],
+[source: PMID:14761983 "However, M. bovis BCG Pasteur lacks sigI as this locus is deleted, while in its genome, the sigH and sigM loci are duplicated ( 11 )."],
 so the gene is not universally retained even within mycobacteria.
 
 ### Decisions

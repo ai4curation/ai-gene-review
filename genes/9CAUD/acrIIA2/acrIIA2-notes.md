@@ -12,7 +12,7 @@ the review has been corrected to that.
 
 **The published AcrIIA2 work was done on a different, closely related sequence.** Rauch et
 al. name their reference sequence explicitly
-[PMID:28041849 "AcrIIA2- (AEO04363.1), AcrIIA3- (CBY03209.1) and AcrIIA4- (AEO04689.1) homologous protein sequences were acquired by BLASTp searches"].
+[source: PMID:28041849 "AcrIIA2- (AEO04363.1), AcrIIA3- (CBY03209.1) and AcrIIA4- (AEO04689.1) homologous protein sequences were acquired by BLASTp searches"].
 NCBI `efetch` of AEO04363.1 returns `gp29 [Listeria monocytogenes J0161]`, 123 aa:
 
 ```
@@ -41,33 +41,33 @@ Listeria inhibitor that attacks the same Cas9 surface as AcrIIA4. **The assignme
 correct, and the structural paper states it in almost those words.**
 
 Liu et al. solved the AcrIIA2–SpyCas9–sgRNA complex at 3.3 Å
-[PMID:30606466 "We show that AcrIIA2 binds SpyCas9 at a position similar to the target DNA binding region."],
+[source: PMID:30606466 "We show that AcrIIA2 binds SpyCas9 at a position similar to the target DNA binding region."],
 identified the occluded residues
-[PMID:30606466 "AcrIIA2 interacts with the protospacer adjacent motif (PAM) recognition residues of Cas9, preventing target double-stranded DNA (dsDNA) detection."],
+[source: PMID:30606466 "AcrIIA2 interacts with the protospacer adjacent motif (PAM) recognition residues of Cas9, preventing target double-stranded DNA (dsDNA) detection."],
 and drew the mimicry conclusion together with the explicit statement that the binding
 motif differs from AcrIIA4's
-[PMID:30606466 "phage-encoded AcrIIA2 appears to act as a DNA mimic that blocks subsequent dsDNA binding by virtue of its highly acidic residues, disabling bacterial Cas9 by competing with target dsDNA binding with a binding motif distinct from AcrIIA4"].
+[source: PMID:30606466 "phage-encoded AcrIIA2 appears to act as a DNA mimic that blocks subsequent dsDNA binding by virtue of its highly acidic residues, disabling bacterial Cas9 by competing with target dsDNA binding with a binding motif distinct from AcrIIA4"].
 That last clause is the whole point of the module's convergence claim: same enzyme, same
 surface, same mimicry strategy, **different** binding motif and no sequence relationship.
 Cached record is abstract-only, so these are abstract quotes and are marked as such.
 
 AcrIIA2's guide dependence is also on record
-[PMID:28448066 "Our data show that AcrIIA2 and AcrIIA4 interact with SpyCas9 in a sgRNA-dependent manner."],
+[source: PMID:28448066 "Our data show that AcrIIA2 and AcrIIA4 interact with SpyCas9 in a sgRNA-dependent manner."],
 as is the in vivo inhibition of both Lmo Cas9 and SpyCas9
-[PMID:28448066 "Recently, two anti-CRISPR proteins (AcrIIA2 and AcrIIA4 from Listeria monocytogenes prophages) were identified, both of which inhibit Streptococcus pyogenes Cas9 (SpyCas9) and L. monocytogenes Cas9 activity in bacteria and human cells."],
-[PMID:28041849 "these data demonstrate the utility of the AcrIIA2 and AcrIIA4 proteins to inhibit the function of an orthologous Cas9 in heterologous hosts"].
+[source: PMID:28448066 "Recently, two anti-CRISPR proteins (AcrIIA2 and AcrIIA4 from Listeria monocytogenes prophages) were identified, both of which inhibit Streptococcus pyogenes Cas9 (SpyCas9) and L. monocytogenes Cas9 activity in bacteria and human cells."],
+[source: PMID:28041849 "these data demonstrate the utility of the AcrIIA2 and AcrIIA4 proteins to inhibit the function of an orthologous Cas9 in heterologous hosts"].
 
 One mechanistic subtlety from the genetics is worth keeping: AcrIIA2 was more effective in
 the cleavage assay than in the dCas9 binding assay, which the authors read as partial
 inhibition of binding plus inhibition of cleavage
-[PMID:28041849 "The enhanced efficacy of acrIIA2 in the cleavage-based Cas9 assay relative to the dCas9 based assay suggests that it may inhibit both binding and cleavage to some degree"].
+[source: PMID:28041849 "The enhanced efficacy of acrIIA2 in the cleavage-based Cas9 assay relative to the dCas9 based assay suggests that it may inhibit both binding and cleavage to some degree"].
 Pure PAM-site occlusion predicts equal effects on binding and cleavage, so this is a hint
 that AcrIIA2 may be doing something at the catalytic step as well. It is a single
 qualitative observation in a heterologous system and is recorded as a knowledge gap rather
 than annotated.
 
 Breadth across orthologues is attributed to a conserved target surface
-[PMID:28041849 "Using the orthologous Spy Cas9, it is clear that AcrIIA2 and AcrIIA4 have broad specificity, given that Lmo Cas9 and Spy Cas9 only share 53% sequence identity."].
+[source: PMID:28041849 "Using the orthologous Spy Cas9, it is clear that AcrIIA2 and AcrIIA4 have broad specificity, given that Lmo Cas9 and Spy Cas9 only share 53% sequence identity."].
 
 ## GOA state and the curation gap
 

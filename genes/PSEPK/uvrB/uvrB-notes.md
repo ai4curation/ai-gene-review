@@ -16,7 +16,7 @@ Reviewer: Claude (AI-assisted). Session date: 2026-11-10.
 - PubMed search "Pseudomonas putida lexA regulon" returned PMID:17933893 (KT2440 LexA1/LexA2
   regulons; cached text is abstract-level and does not list uvrB). PMID:8808952 shows the
   P. aeruginosa uvrB lacks a LexA box and is not DNA-damage inducible
-  [PMID:8808952 "contrary to what happens with the homologous gene of E. coli, the P. aeruginosa uvrB gene is not DNA damage inducible"].
+  [source: PMID:8808952 "contrary to what happens with the homologous gene of E. coli, the P. aeruginosa uvrB gene is not DNA damage inducible"].
 
 ## Verdict changes from the earlier draft
 

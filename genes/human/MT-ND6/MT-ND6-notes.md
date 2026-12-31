@@ -8,7 +8,7 @@ retrieved through the PubMed MCP and cached with `just fetch-pmid`.
 
 ## Function
 
-- MT-ND6 encodes a core subunit of Complex I [file:human/MT-ND6/MT-ND6-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
+- MT-ND6 encodes a core subunit of Complex I [source: file:human/MT-ND6/MT-ND6-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
 - ND3, ND6 and ND4L "form, together with part of ND1, the E-channel containing key glutamates" [PMID:36920092].
 - Each pumping unit has "a proton-uptake and a proton-exit half-channel" [PMID:32747785].
 - ND6 also controls the active/deactive transition: "In the induced deactive state, the open conformation is arrested by the ND6 subunit." [PMID:32972993]

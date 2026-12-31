@@ -24,8 +24,7 @@ determinant of chemosensitivity in leukemic/testicular tumor cells.
   `MFS_SLC22A16_CT2`; PANTHER PTHR24064 SOLUTE CARRIER FAMILY 22 MEMBER.
 - Phylogenetically CT2 "is phylogenetically located between the organic cation
   transporter (OCT/OCTN) and anion transporter (OAT) families" and "represents a
-  novel transporter family" [PMID:12089149 "phylogenetically located between the
-  organic cation transporter (OCT/OCTN) and anion transporter (OAT) families"].
+  novel transporter family" [source: PMID:12089149 "phylogenetically located between the organic cation transporter (OCT/OCTN) and anion transporter (OAT) families"].
 - Three alternative-splicing isoforms (Q86VW1-1 displayed; -2; -3). Common
   variant M409T (rs12210538).
 
@@ -35,8 +34,7 @@ determinant of chemosensitivity in leukemic/testicular tumor cells.
 - CT2 is "a novel carnitine transporter (CT2) specifically located in human
   testis" that "mediates the high affinity transport of l-carnitine but does not
   accept mainstream OCT/OCTN cationic or OAT anionic substrates"
-  [PMID:12089149 "mediates the high affinity transport of l-carnitine but does
-  not accept mainstream OCT/OCTN cationic or OAT anionic substrates"].
+  [source: PMID:12089149 "mediates the high affinity transport of l-carnitine but does not accept mainstream OCT/OCTN cationic or OAT anionic substrates"].
 - UniProt: "Facilitative organic cation transporter that mediates the transport
   of carnitine as well as the polyamine spermidine ... Mediates the partially
   Na(+)-dependent bidirectional transport of carnitine" (CC:FUNCTION). KM = 20.3
@@ -49,8 +47,7 @@ determinant of chemosensitivity in leukemic/testicular tumor cells.
   epididymal epithelium secretes l-carnitine into the lumen by an active
   transport mechanism" [PMID:12089149]. Protein "located in the luminal membrane
   of epididymal epithelium and within the Sertoli cells of the testis"
-  [PMID:12089149 "located in the luminal membrane of epididymal epithelium and
-  within the Sertoli cells of the testis"].
+  [source: PMID:12089149 "located in the luminal membrane of epididymal epithelium and within the Sertoli cells of the testis"].
 
 ### Spermidine / polyamine (high-affinity secondary)
 - "the human l-carnitine transporter hCT2 encoded by the SLC22A16 gene is

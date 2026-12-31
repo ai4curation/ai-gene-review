@@ -32,10 +32,7 @@ Dent et al. is full text in the local cache and is the main evidence source. It
 cloned `avr-14`, identified it with the previously cloned `gbr-2` GluCl gene,
 showed that the AVR-14B splice form produces robust glutamate and ivermectin
 responses in Xenopus oocytes, and placed `avr-14`, `avr-15` and `glc-1` in
-parallel ivermectin-sensitivity pathways [PMID:10716995, "Oocytes expressing
-transcript B gave a robust response to both ivermectin and glutamate";
-PMID:10716995, "simultaneous mutation of three genes, avr-14, avr-15, and
-glc-1"].
+parallel ivermectin-sensitivity pathways [source: PMID:10716995 "Oocytes expressing transcript B gave a robust response to both ivermectin and glutamate"] [source: PMID:10716995 "simultaneous mutation of three genes, avr-14, avr-15, and glc-1"].
 
 The same paper is enough for the generic transport and membrane rows. The
 direct IDA `GO:0006811` and `GO:0016020` rows are refined to chloride

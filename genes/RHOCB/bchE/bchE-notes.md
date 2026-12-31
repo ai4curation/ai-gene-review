@@ -22,10 +22,7 @@ biosynthesis.
 
 The chemistry is a cobalamin-dependent radical-SAM six-electron oxidation that
 takes its oxygen from water, EC 1.21.98.3 / RHEA:49096
-[file:RHOCB/bchE/bchE-uniprot.txt "Catalyzes the anaerobic formation of the
-isocyclic ring (E-ring) in Mg-protoporphyrin monomethyl ester (MPE) to yield
-protochlorophyllide a (PChlide a) via a six-electron oxidation and the
-formation of an oxo group at position C13 using oxygen from a water molecule"].
+[source: file:RHOCB/bchE/bchE-uniprot.txt "Catalyzes the anaerobic formation of the isocyclic ring (E-ring) in Mg-protoporphyrin monomethyl ester (MPE) to yield protochlorophyllide a (PChlide a) via a six-electron oxidation and the formation of an oxo group at position C13 using oxygen from a water molecule"].
 
 **This is the step where misassignment has historically happened.** The same
 overall conversion is performed in oxygenic and aerobic organisms by the
@@ -46,23 +43,14 @@ gap shows up as a bare `GO:0003824 catalytic activity` row, and this review
 proposes the missing term.
 
 *R. capsulatus* has no AcsF at all, which is why BchE is the sole route to
-PChlide in this organism [PMID:42748141 "R. capsulatus does not utilize AcsF,
-so all production of PChlide must originate through the action of BchE"].
+PChlide in this organism [source: PMID:42748141 "R. capsulatus does not utilize AcsF, so all production of PChlide must originate through the action of BchE"].
 
 ## Evidence that bchE is the MPE cyclase in *R. capsulatus*
 
 - Yang & Bauer 1990 disrupted three PGC reading frames; F1025 (later named
-  bchE) blocked the MPE → PChlide step [PMID:2203738 "Three open reading
-  frames in the Rhodobacter capsulatus photosynthesis gene cluster, designated
-  F0, F108, and F1025, were disrupted by site-directed mutagenesis. Mutants
-  bearing insertions in these reading frames were defective in converting
-  protoporphyrin IX to magnesium-protoporphyrin monomethyl ester,
-  protochlorophyllide to chlorophyllide a, and magnesium-protoporphyrin
-  monomethyl ester to protochlorophyllide, respectively."]. The abstract names
+  bchE) blocked the MPE → PChlide step [source: PMID:2203738 "Three open reading frames in the Rhodobacter capsulatus photosynthesis gene cluster, designated F0, F108, and F1025, were disrupted by site-directed mutagenesis. Mutants bearing insertions in these reading frames were defective in converting protoporphyrin IX to magnesium-protoporphyrin monomethyl ester, protochlorophyllide to chlorophyllide a, and magnesium-protoporphyrin monomethyl ester to protochlorophyllide, respectively."]. The abstract names
   the ORF, not the gene symbol; the identification of that lesion as *bchE* is
-  stated independently by Gough et al. [PMID:10841582 "MPE accumulates in
-  transposon mutants of the Rhodobacter capsulatus bchE gene, suggesting that
-  the encoded protein is required for MPE-cyclase activity"].
+  stated independently by Gough et al. [source: PMID:10841582 "MPE accumulates in transposon mutants of the Rhodobacter capsulatus bchE gene, suggesting that the encoded protein is required for MPE-cyclase activity"].
 - Bollivar et al. 1994 (the CACAO reference) is a **cluster-wide** directed
   mutational analysis: "we have undertaken a systematic directed mutational
   analysis of 12 open reading frames in the photosynthesis gene cluster to
@@ -73,9 +61,7 @@ so all production of PChlide must originate through the action of BchE"].
   pathway" [PMID:8158642]. Cached abstract only (`full_text_available: false`).
 - Gough et al. 2000 showed the cyclase reaction itself has an absolute
   cobalamin requirement, using B12-auxotroph *bluE*/*bluB* mutants and an in
-  vivo assay [PMID:10841582 "Fig. 5 C shows that mutant MPE cyclase activity
-  has an absolute demand for exogenous B 12 or AdCob. This experiment shows
-  that a cobalamin cofactor acts directly on the cyclase reaction."]. Note
+  vivo assay [source: PMID:10841582 "Fig. 5 C shows that mutant MPE cyclase activity has an absolute demand for exogenous B 12 or AdCob. This experiment shows that a cobalamin cofactor acts directly on the cyclase reaction."]. Note
   this paper worked in *R. capsulatus* **37b4** ("Cell growth of capsule-less
   wild-type R. capsulatus 37b4"), not SB1003, and it never touched purified
   BchE protein. Its [4Fe-4S] statement is explicitly a proposal: "This
@@ -116,8 +102,7 @@ so a cytosol default is the expected machine output — but direct subcellular
 fractionation of *R. capsulatus* says otherwise: "Subcellular fractionation
 experiments revealed that membrane-localized BchE requires an additional,
 heat-sensitive cytosolic component for activity" [PMID:33211085]. The protein
-is also notoriously insoluble when expressed recombinantly [PMID:42748141 "the
-inability to obtain soluble, catalytically active enzyme"]. The honest reading
+is also notoriously insoluble when expressed recombinantly [source: PMID:42748141 "the inability to obtain soluble, catalytically active enzyme"]. The honest reading
 is that BchE is membrane-associated in its native host and partners with a
 small (3-10 kDa) soluble component; asserting `cytosol` as the location
 overstates what is known, and asserting a membrane term would overstate it in

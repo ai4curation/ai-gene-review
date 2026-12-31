@@ -17,25 +17,20 @@ primary papers, the UniProt record, PANTHER membership, the ZP1 review, and
 The key direct human paper for ZP2 is Dai et al. 2019. It reports biallelic ZP2
 variants in infertile women whose oocytes had a thin zona pellucida, lacked
 detectable ZP2 by immunostaining, and were defective for sperm binding
-[PMID:29895852, "All oocytes carrying PV were surrounded by a thin ZP that was
-defective for sperm-binding. Immunostaining indicated a lack of ZP2 protein in
-the thin ZP."]. This is the primary receipt for accepting the
+[source: PMID:29895852 "All oocytes carrying PV were surrounded by a thin ZP that was defective for sperm-binding. Immunostaining indicated a lack of ZP2 protein in the thin ZP."]. This is the primary receipt for accepting the
 `structural constituent of egg coat`, `egg coat`, and `binding of sperm to zona
 pellucida` rows.
 
 The post-fertilization block to polyspermy is ZP2-specific in mouse: ovastacin
 cleaves ZP2 in the zona after gamete fusion, and the null experiment showed that
 uncleaved zonae continue to bind sperm
-[PMID:22472438, "Recombinant ovastacin cleaved ZP2 in native zonae pellucidae,
-documenting that ZP2 was a direct substrate of this metalloendoprotease."]. The
+[source: PMID:22472438 "Recombinant ovastacin cleaved ZP2 in native zonae pellucidae, documenting that ZP2 was a direct substrate of this metalloendoprotease."]. The
 ZP2 row is therefore accepted, while the same IBA on ZP4 is marked
 over-annotated because it is propagated from the mouse Zp2 seed across the deep
 ZP2/ZP4 duplication node.
 
 Human ZP2/ZPA and ZP4/ZPB both bind recombinant proacrosin/acrosin in vitro, but
-ZP2 was the strongest ligand in that assay [PMID:15950651, "Of all ZP proteins,
-rec-hZPA demonstrated the highest binding activity toward acrosin (Rec-30)
-(rec-hZPB: 42% of rec-hZPA; rec-hZPC: 39% of rec-hZPA; P<.0005)."]. The
+ZP2 was the strongest ligand in that assay [source: PMID:15950651 "Of all ZP proteins, rec-hZPA demonstrated the highest binding activity toward acrosin (Rec-30) (rec-hZPB: 42% of rec-hZPA; rec-hZPC: 39% of rec-hZPA; P<.0005)."]. The
 acrosin-binding rows are kept as secondary molecular functions; the paired bare
 `protein binding` IPI rows are removed under the repository protein-binding
 policy.

@@ -1,0 +1,5 @@
+# PP_4428 in the predicted ectoine importer
+
+PP_4428, PP_4427, PP_4426 and PP_4425 occur consecutively on the reverse strand and encode a substrate-binding protein, two permeases and an ATPase, respectively. PP_4428 (Q88EM6) vs EhuB (Q92WC8): 106 identical of 281 aligned residue pairs, score 452.0. PP_4428 matches the EhuB receptor signature IPR014337. PP_4427 matches EhuC (IPR014342), and PP_4426 matches EhuD (IPR014341). [Native locus and subunit comparisons](PP_4428-bioinformatics/RESULTS.md)
+
+Jebbar et al. identified EhuABCD components in *S. meliloti* and reported homologs in the KT2440 genome. Their uptake and binding experiments were performed on the rhizobial system. The EhuB structures identify ectoine and hydroxyectoine in its binding site. The matched native subunits favor ectoine as cargo. Substrate binding, uptake kinetics and the relative preference for hydroxyectoine remain unmeasured for these KT2440 gene products in the papers examined. [Jebbar et al., PMID 15687193](https://pubmed.ncbi.nlm.nih.gov/15687193/) and [PMID 17996893](https://pubmed.ncbi.nlm.nih.gov/17996893/)

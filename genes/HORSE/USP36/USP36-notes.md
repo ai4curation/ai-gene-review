@@ -14,11 +14,11 @@ Cohort: DONKEY40 + DONKEY40_HORSE_PARTNER (horse partner of donkey USP36 A0A9L0J
 - IBA nodes: PTN002541993 (family-wide; DUB activity, nucleus, cytosol, regulation of protein stability; human USP36 is a donor for the last) and PTN002541928 (regulation of apoptotic process; seeds FBgn0260936 and Q0WX57).
 
 ### Biology (human/mouse/yeast ortholog evidence)
-- Nucleolar DUB of nucleophosmin and fibrillarin; depletion lowers rRNA transcription/processing [PMID:19208757 "USP36 deubiquitylated the nucleolar proteins nucleophosmin/B23 and fibrillarin, and stabilized them by counteracting ubiquitylation-mediated proteasomal degradation"].
-- Nucleolar targeting by C-terminal basic stretches [PMID:19208757 "USP36 localized to nucleoli via the C-terminal region, which contains basic amino acid stretches"].
-- DHX33 stabilization; mouse knockout preimplantation lethal [PMID:29273634 "USP36 reduces the ubiquitination levels and increases the stability of the DEAH-box RNA helicase DHX33"].
-- Yeast Ubp10 ortholog; human USP36 complements ubp10 deletion [PMID:22902402 "USP36, the human ortholog of Ubp10, complements the ubp10Δ allele for RNAPI stability, pre-rRNA processing, and cell growth in yeast"].
-- MYC deubiquitination in nucleolus [PMID:25775507]; H2Bub1 deubiquitinase [PMID:29274341 "USP36 interacts with H2B and deubiquitinates H2Bub1 in cells and in vitro"]; K48 deubiquitination of CEP63 [PMID:35989368]; restrains p62-dependent selective autophagy [PMID:22622177]; cytoplasmic pool regulating NEDD4L/TrkA [PMID:27445338]; SUMO ligase for EXOSC10 [PMID:36912080, not in GOA; raised as question, not added as NEW].
+- Nucleolar DUB of nucleophosmin and fibrillarin; depletion lowers rRNA transcription/processing [source: PMID:19208757 "USP36 deubiquitylated the nucleolar proteins nucleophosmin/B23 and fibrillarin, and stabilized them by counteracting ubiquitylation-mediated proteasomal degradation"].
+- Nucleolar targeting by C-terminal basic stretches [source: PMID:19208757 "USP36 localized to nucleoli via the C-terminal region, which contains basic amino acid stretches"].
+- DHX33 stabilization; mouse knockout preimplantation lethal [source: PMID:29273634 "USP36 reduces the ubiquitination levels and increases the stability of the DEAH-box RNA helicase DHX33"].
+- Yeast Ubp10 ortholog; human USP36 complements ubp10 deletion [source: PMID:22902402 "USP36, the human ortholog of Ubp10, complements the ubp10Δ allele for RNAPI stability, pre-rRNA processing, and cell growth in yeast"].
+- MYC deubiquitination in nucleolus [PMID:25775507]; H2Bub1 deubiquitinase [source: PMID:29274341 "USP36 interacts with H2B and deubiquitinates H2Bub1 in cells and in vitro"]; K48 deubiquitination of CEP63 [PMID:35989368]; restrains p62-dependent selective autophagy [PMID:22622177]; cytoplasmic pool regulating NEDD4L/TrkA [PMID:27445338]; SUMO ligase for EXOSC10 [PMID:36912080, not in GOA; raised as question, not added as NEW].
 
 ### Decisions (20 rows)
 - ACCEPT (8): DUB activity (IBA, IEA), nucleolus, protein deubiquitination, protein stabilization, H2B DUB, K48-linked DUB, regulation of rRNA processing.

@@ -27,23 +27,15 @@ primary literature below and the UniProt record.
 
 ### Experimentally established in Drosophila (usable for transfer)
 
-- NDPK activity of the native, purified homohexamer [PMID:1320004 "Both proteins are purified
-  as hexamers in their native state."], [PMID:2175255 "the awd gene codes for a nucleoside
-  diphosphate kinase (NDP kinase)"].
-- N-delta phosphohistidine intermediate, seen in the crystal structure [PMID:7669763 "the
-  active site histidine was phosphorylated on N delta, and it was the only site of
-  phosphorylation"].
-- Catalysis is required in vivo: an H119A transgene does not rescue [PMID:8806830 "cannot be
-  rescued at all by a transgene ... with a mutation that eliminates NDP kinase activity by
-  replacement of the active site histidine with alanine"]. Human nm23-H2 rescues, but nm23-H1
+- NDPK activity of the native, purified homohexamer [source: PMID:1320004 "Both proteins are purified as hexamers in their native state."], [source: PMID:2175255 "the awd gene codes for a nucleoside diphosphate kinase (NDP kinase)"].
+- N-delta phosphohistidine intermediate, seen in the crystal structure [source: PMID:7669763 "the active site histidine was phosphorylated on N delta, and it was the only site of phosphorylation"].
+- Catalysis is required in vivo: an H119A transgene does not rescue [source: PMID:8806830 "cannot be rescued at all by a transgene ... with a mutation that eliminates NDP kinase activity by replacement of the active site histidine with alanine"]. Human nm23-H2 rescues, but nm23-H1
   does not.
 - Microtubule association and cytoplasmic location [PMID:2175255].
-- Genetic requirement in dynamin-dependent endocytosis [PMID:11343655 "NDK regulates synaptic
-  vesicle internalization at the stage where function of the dynamin GTPase is required"].
+- Genetic requirement in dynamin-dependent endocytosis [source: PMID:11343655 "NDK regulates synaptic vesicle internalization at the stage where function of the dynamin GTPase is required"].
   The same requirement shows up in Btl/FGFR turnover in trachea [PMID:14630942], in
   Rab5-dependent adherens-junction turnover in follicle cells [PMID:19581292], and in Notch
-  progression through early endosomes [PMID:24528630 "Notch accumulates in enlarged early
-  endosomes"].
+  progression through early endosomes [source: PMID:24528630 "Notch accumulates in enlarged early endosomes"].
 
 ### Not established
 

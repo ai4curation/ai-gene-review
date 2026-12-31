@@ -32,10 +32,7 @@ A0A3Q2GS26 510 aa); there is no reviewed horse entry. Against human Q4G0N4
   present in canonical mouse NADK2 Q8C5H8, i.e. a conserved alternative exon.
 - all catalytic motifs conserved: GGDG (horse 253), NE/D (horse 370), and the
   NADK2-specific Ser/Lys/Trp NAD-site substitutions (human S306/K317/W319 →
-  horse S424/K435/W437) [PMID:23212377 "In the structure of the C5orf33
-  protein, although the GGDG motif and NE/D short motif were completely
-  conserved, the Asp, Thr and Tyr residues were not, corresponding instead to
-  Ser-306, Lys-317 and Trp-319"].
+  horse S424/K435/W437) [source: PMID:23212377 "In the structure of the C5orf33 protein, although the GGDG motif and NE/D short motif were completely conserved, the Asp, Thr and Tyr residues were not, corresponding instead to Ser-306, Lys-317 and Trp-319"].
 Not a fragment; an alternative gene model of the full-length enzyme.
 
 ### Evolutionary grounding
@@ -51,13 +48,8 @@ mitochondrion; they did not propagate homodimerization. Horse is in the
 subfamily, so the catalytic and localisation transfers are well grounded.
 
 Human NADK2 experimental basis: purified protein forms NADP+ from NAD+ using ATP
-or polyphosphate [PMID:23212377 "we detected the formation of NADP+ from NAD+ and
-of ADP from ATP"]; localised to mitochondria by fractionation [PMID:23212377
-"C5orf33 protein was localized in the mitochondrial fraction but not in the
-cytosolic fraction"]; patient loss of function lowers mitochondrial NADP(H)
-[PMID:24847004 "NADK2 encodes the mitochondrial NAD kinase, which is crucial for
-NADP biosynthesis evidenced by decreased mitochondrial NADP(H) levels in patient
-fibroblasts"].
+or polyphosphate [source: PMID:23212377 "we detected the formation of NADP+ from NAD+ and of ADP from ATP"]; localised to mitochondria by fractionation [source: PMID:23212377 "C5orf33 protein was localized in the mitochondrial fraction but not in the cytosolic fraction"]; patient loss of function lowers mitochondrial NADP(H)
+[source: PMID:24847004 "NADK2 encodes the mitochondrial NAD kinase, which is crucial for NADP biosynthesis evidenced by decreased mitochondrial NADP(H) levels in patient fibroblasts"].
 
 ### Decisions
 

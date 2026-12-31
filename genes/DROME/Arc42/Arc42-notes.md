@@ -10,8 +10,7 @@ FlyBase FBgn0038742; GeneID 42364; chromosome 3R. 405 aa, MW 43654.
   mitochondrial short-chain acyl-CoA dehydrogenase (SCAD family), not a transcriptional
   Mediator/ARC subunit. The paper below explicitly lists the "Fly name" for Arc42 as
   "Activator-recruited cofactor subunit 42" while its "Closest human symbol" is ACADS
-  [PMID:40519079 Table 1 "Arc42 / Activator-recruited cofactor subunit 42"; Table 4 "Arc42 /
-  ACADS"].
+  [source: PMID:40519079 "Arc42 / Activator-recruited cofactor subunit 42"] (Table 1) [source: PMID:40519079 "Arc42 / ACADS"] (Table 4).
 - UniProt names it "Short-chain specific acyl-CoA dehydrogenase, mitochondrial" (RecName,
   ARBA), AltName "Butyryl-CoA dehydrogenase", EC 1.3.8.1
   [Arc42-uniprot.txt "RecName: Full=Short-chain specific acyl-CoA dehydrogenase, mitochondrial";
@@ -25,9 +24,7 @@ FlyBase FBgn0038742; GeneID 42364; chromosome 3R. 405 aa, MW 43654.
   genes/human/ACADS/ACADS-ai-review.yaml for full grounding).
 - Drosophila has TWO predicted ACADS orthologs: Arc42 (CG4703) and CG4860. DIOPT predicts both;
   Arc42 has the higher score, and only Arc42 loss of function reproduces the SCAD-deficiency
-  metabolite signature [PMID:40519079 "Two different fly genes were predicted by DIOPT to be
-  orthologs of human ACADS: Arc42 and CG4860"; "Arc42 received a higher score, but both are
-  annotated on FlyBase as orthologous to ACADS"].
+  metabolite signature [source: PMID:40519079 "Two different fly genes were predicted by DIOPT to be orthologs of human ACADS: Arc42 and CG4860"] [source: PMID:40519079 "Arc42 received a higher score, but both are annotated on FlyBase as orthologous to ACADS"].
 
 ## Domain architecture (UniProt / InterPro)
 
@@ -62,16 +59,12 @@ PMID:40519079 (Geronazzo et al. 2025, G3 Bethesda; "Characterizing fatty acid ox
 Drosophila"; full text available):
 
 - CRISPR-Cas9 frameshift knockout of Arc42 (8 bp deletion, exon 2, predicted loss of function)
-  [PMID:40519079 Table 4 "Arc42 / ACADS / 8 bp deletion, predicted frameshift / Elevated C4
-  acylcarnitine"].
+  [source: PMID:40519079 "Arc42 ACADS 8 bp deletion, predicted frameshiftElevated C4 acylcarnitine"] (Table 4).
 - Homozygous Arc42 mutants show elevated C4 (butyrylcarnitine), the SCAD-deficiency signature,
-  exacerbated by starvation [PMID:40519079 "C4 was elevated in the homozygous Arc42 mutant flies,
-  and this elevation was exacerbated in the starved condition, as expected"].
+  exacerbated by starvation [source: PMID:40519079 "C4 was elevated in the homozygous Arc42 mutant flies, and this elevation was exacerbated in the starved condition, as expected"].
 - Interpreted as functional conservation of the ACADS/SCAD role
-  [PMID:40519079 "Arc42 knockout flies exhibited the C4 elevation characteristic of humans and
-  mice lacking functional SCAD, while CG4860 knockout flies did not"].
-- Summary statement [PMID:40519079 "only Arc42 loss of function mirrors the acylcarnitine profile
-  of ACADS loss of function"].
+  [source: PMID:40519079 "Arc42 knockout flies exhibited the C4 elevation characteristic of humans and mice lacking functional SCAD, while CG4860 knockout flies did not"].
+- Summary statement [source: PMID:40519079 "only Arc42 loss of function mirrors the acylcarnitine profile of ACADS loss of function"].
 - This IMP evidence supports involvement in mitochondrial fatty acid beta-oxidation (the
   FlyBase IMP annotation GO:0033539 cites this PMID). C4 (butyryl/butanoyl) is the C4 short-chain
   substrate, so this in-vivo data specifically supports short-chain / butyrate-level FAO.

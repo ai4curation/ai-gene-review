@@ -29,22 +29,15 @@ Key primary support:
 - Wang et al. 2002 identified S. cerevisiae `mon1Delta` and `ccz1Delta` as
   mutants defective in Ape1 import by Cvt, autophagy, pexophagy, and multiple
   vacuole-terminal routes, and showed that Mon1 and Ccz1 form a stable
-  peripheral membrane complex [PMID:12364329, "Subcellular fractionation and
-  co-immunoprecipitation experiments confirm that Mon1 and Ccz1 physically
-  interact as a stable protein complex termed the Ccz1-Mon1 complex."].
+  peripheral membrane complex [source: PMID:12364329 "Subcellular fractionation and co-immunoprecipitation experiments confirm that Mon1 and Ccz1 physically interact as a stable protein complex termed the Ccz1-Mon1 complex."].
 - Wang et al. 2003 placed S. cerevisiae Mon1-Ccz1 at the Ypt7-dependent
-  tethering/docking step of homotypic vacuole fusion [PMID:14662743, "Analysis
-  of homotypic vacuole fusion demonstrated that vacuoles from strains defective
-  in the CCZ1 and MON1 genes could not fuse."].
+  tethering/docking step of homotypic vacuole fusion [source: PMID:14662743 "Analysis of homotypic vacuole fusion demonstrated that vacuoles from strains defective in the CCZ1 and MON1 genes could not fuse."].
 - Nordmann et al. 2010 established that the dimeric S. cerevisiae Mon1-Ccz1
   complex is the Rab7/Ypt7 GEF, with neither subunit active alone
-  [PMID:20797862, "We now provide evidence that the dimeric Mon1-Ccz1 complex is
-  the Rab7/Ypt7 GEF."].
+  [source: PMID:20797862 "We now provide evidence that the dimeric Mon1-Ccz1 complex is the Rab7/Ypt7 GEF."].
 - Kiontke et al. 2017 combined Chaetomium thermophilum structural work with
   S. cerevisiae mutational analysis and showed that a Mon1-Ccz1 longin-domain
-  interface drives Ypt7 exchange [PMID:28051187, "The crystal structure of a
-  catalytic MC1 core complex bound to Ypt7 provides mechanistic insight into its
-  function."].
+  interface drives Ypt7 exchange [source: PMID:28051187 "The crystal structure of a catalytic MC1 core complex bound to Ypt7 provides mechanistic insight into its function."].
 
 Review decisions:
 

@@ -40,37 +40,37 @@ contains "insertase".
 
 **The decisive evidence is the reconstitution.** Purified Bam complex in
 proteoliposomes folds and inserts OmpT
-[PMID:20378773 "We purified the components that fold and insert Escherichia coli outer membrane proteins and reconstituted beta-barrel protein assembly in proteoliposomes using the enzymatic activity of a protein substrate to report on its folding state."],
+[source: PMID:20378773 "We purified the components that fold and insert Escherichia coli outer membrane proteins and reconstituted beta-barrel protein assembly in proteoliposomes using the enzymatic activity of a protein substrate to report on its folding state."],
 and the product is genuinely in the bilayer rather than merely stuck to it
-[PMID:20378773 "The folded OmpT was resistant to extraction from the pellet by incubation in 100 mM sodium carbonate for 30 minutes, suggesting that the folded protein had been integrated into the membrane."].
+[source: PMID:20378773 "The folded OmpT was resistant to extraction from the pellet by incubation in 100 mM sodium carbonate for 30 minutes, suggesting that the folded protein had been integrated into the membrane."].
 The reaction needs no energy source
-[PMID:20378773 "The assembly of this protein occurred without an energy source but required a soluble chaperone in addition to the multi-protein assembly complex."],
+[source: PMID:20378773 "The assembly of this protein occurred without an energy source but required a soluble chaperone in addition to the multi-protein assembly complex."],
 which matters because it rules out a model in which some other ATPase does the
 insertion and BamA only presents the substrate.
 
 **BamA, not a partner, is where the substrate enters the membrane.** The barrel
 lumen binds and partly folds substrate
-[PMID:24914988 "The 16-stranded barrel surrounds a large cavity which implies a function in OMP substrate binding and partial folding."],
+[source: PMID:24914988 "The 16-stranded barrel surrounds a large cavity which implies a function in OMP substrate binding and partial folding."],
 and release is lateral, through the seam of BamA's own barrel
-[PMID:24914988 "These findings strongly support a mechanism of OMP biogenesis in which substrates are partially folded inside the barrel cavity and are subsequently released laterally into the lipid bilayer."]
-[PMID:24619089 "the transmembrane β strands of OMP substrates may integrate into the outer membrane at the interface of the first and last β strands of the EcBamA barrel"].
+[source: PMID:24914988 "These findings strongly support a mechanism of OMP biogenesis in which substrates are partially folded inside the barrel cavity and are subsequently released laterally into the lipid bilayer."]
+[source: PMID:24619089 "the transmembrane β strands of OMP substrates may integrate into the outer membrane at the interface of the first and last β strands of the EcBamA barrel"].
 A cryoEM structure of a late folding intermediate shows the substrate strand
 hydrogen-bonded into BamA's gate directly
-[PMID:39218969 "BamA lateral gate forms a continuous β-sheet with residues in the C-terminal region of OmpX"].
+[source: PMID:39218969 "BamA lateral gate forms a continuous β-sheet with residues in the C-terminal region of OmpX"].
 Even the isolated BamA barrel conducts
-[PMID:16829683 "The full length YaeT and the isolated membrane domain induce pores when reconstituted in planar lipid membranes."],
+[source: PMID:16829683 "The full length YaeT and the isolated membrane domain induce pores when reconstituted in planar lipid membranes."],
 with the conductance variability read as the signature of the gate
-[PMID:16829683 "which could be an essential property of a lateral opening channel releasing proteins into the bacterial outer membrane"].
+[source: PMID:16829683 "which could be an essential property of a lateral opening channel releasing proteins into the bacterial outer membrane"].
 
 **The lipoproteins modulate; they do not supply the activity.** Only BamA and
 BamD are essential
-[PMID:26749448 "Of the five BAM subunits, only BamA and BamD are essential for cell viability."],
+[source: PMID:26749448 "Of the five BAM subunits, only BamA and BamD are essential for cell viability."],
 BamA is explicitly the central component whose conformation the others tune
-[PMID:26744406 "binding of BamCDE modulates the conformation of BamA, the central component, which may serve to regulate the BAM complex"],
+[source: PMID:26744406 "binding of BamCDE modulates the conformation of BamA, the central component, which may serve to regulate the BAM complex"],
 including by rotating against the barrel to drive the gate
-[PMID:26901871 "these subunits rotate with respect to the integral membrane β-barrel of BamA to induce movement of the β-strands of the barrel and promote insertion of the nascent OMP"],
+[source: PMID:26901871 "these subunits rotate with respect to the integral membrane β-barrel of BamA to induce movement of the β-strands of the barrel and promote insertion of the nascent OMP"],
 and BamE acts on BamA's conformation only indirectly, through BamD
-[PMID:22178970 "our findings suggest that BamE modulates the conformation of BamA, likely through its interactions with BamD"].
+[source: PMID:22178970 "our findings suggest that BamE modulates the conformation of BamA, likely through its interactions with BamD"].
 In the reconstitution the four-protein BamACDE complex retained activity and
 BamB improved it, i.e. the lipoproteins set efficiency.
 
@@ -115,22 +115,22 @@ Three substrate classes are documented, and they argue for one general activity
 rather than three.
 
 1. **β-barrel OMPs**, the canonical class
-   [PMID:26901871 "The OMPs in Gram-negative bacteria are inserted and folded into the outer membrane by the β-barrel assembly machinery (BAM)."].
+   [source: PMID:26901871 "The OMPs in Gram-negative bacteria are inserted and folded into the outer membrane by the β-barrel assembly machinery (BAM)."].
 2. **Autotransporter passenger domains.** A stalled EspP translocation
    intermediate crosslinks to BamA, and the authors conclude BAM does both jobs
-   [PMID:19850876 "the Bam complex catalyzes both the integration of the beta domain into the OM and the translocation of the passenger domain across the OM in a C- to N-terminal direction"]
-   [PMID:19850876 "we found that residues adjacent to the stall point interact with BamA, a component of a heterooligomeric complex (Bam complex) that catalyzes OM protein assembly"].
+   [source: PMID:19850876 "the Bam complex catalyzes both the integration of the beta domain into the OM and the translocation of the passenger domain across the OM in a C- to N-terminal direction"]
+   [source: PMID:19850876 "we found that residues adjacent to the stall point interact with BamA, a component of a heterooligomeric complex (Bam complex) that catalyzes OM protein assembly"].
    Noted independently in the BAM structural literature
-   [PMID:21586578 "Because the BAM complex has also implications in folding and export of autotransporters"].
+   [source: PMID:21586578 "Because the BAM complex has also implications in folding and export of autotransporters"].
 3. **The lipoprotein RcsF**, which is not a β-barrel at all. BAM threads it
    through a partner barrel to the surface
-   [PMID:32572278 "BAM also mediates export of the stress sensor lipoprotein RcsF to the cell surface by assembling RcsF-OMP complexes."],
+   [source: PMID:32572278 "BAM also mediates export of the stress sensor lipoprotein RcsF to the cell surface by assembling RcsF-OMP complexes."],
    using the same gate regions
-   [PMID:32572278 "RcsF is lodged deep within the lumen of the BamA barrel, binding regions proposed to undergo outward and lateral opening during OMP insertion."],
+   [source: PMID:32572278 "RcsF is lodged deep within the lumen of the BamA barrel, binding regions proposed to undergo outward and lateral opening during OMP insertion."],
    and the funnelling is continuous in growing cells
-   [PMID:25525882 "In growing cells, BamA continuously funnels RcsF through the β-barrel OmpA, displaying RcsF on the cell surface."].
+   [source: PMID:25525882 "In growing cells, BamA continuously funnels RcsF through the β-barrel OmpA, displaying RcsF on the cell surface."].
    The dependency is what makes RcsF a sensor
-   [PMID:25525882 "Thus RcsF senses envelope damage by monitoring the activity of the Bam machinery."].
+   [source: PMID:25525882 "Thus RcsF senses envelope damage by monitoring the activity of the Bam machinery."].
 
 The RcsF case is the one place where `GO:0032977` does not quite fit — RcsF has
 no transmembrane domain — so the review records that as an ontology gap rather
@@ -147,9 +147,9 @@ What can be recorded is the following, and no more:
 
 - The two machines are framed as **parallel modules of one system**, not as
   alternatives: the TAM is "a further module of the β-barrel assembly machinery"
-  [PMID:25341963 "The BAM complex and a further module of the β-barrel assembly machinery, the translocation and assembly module (TAM), catalyze the insertion and assembly of nascent membrane proteins into the plane of the outer membrane"].
+  [source: PMID:25341963 "The BAM complex and a further module of the β-barrel assembly machinery, the translocation and assembly module (TAM), catalyze the insertion and assembly of nascent membrane proteins into the plane of the outer membrane"].
 - TamA is in BamA's protein family
-  [PMID:22466966 "it consists of an Omp85-family protein, TamA, in the outer membrane and TamB in the inner membrane of diverse bacterial species"],
+  [source: PMID:22466966 "it consists of an Omp85-family protein, TamA, in the outer membrane and TamB in the inner membrane of diverse bacterial species"],
   and InterPro makes the shared architecture explicit: `IPR010827` is named
   "POTRA domain, BamA/TamA-like" and is one of the two entries behind BamA's
   InterPro2GO annotations.
@@ -174,9 +174,9 @@ for including the BAM route.
 
 UniProt carries a second FUNCTION block, "(Microbial infection) Acts as a
 receptor for CdiA-EC93". The evidence is good
-[PMID:23882017 "The CdiAEC93 effector protein recognizes the widely conserved BamA protein as a receptor, yet E. coli EC93 does not inhibit other enterobacterial species."],
+[source: PMID:23882017 "The CdiAEC93 effector protein recognizes the widely conserved BamA protein as a receptor, yet E. coli EC93 does not inhibit other enterobacterial species."],
 and mapped to specific surface loops
-[PMID:23882017 "Our data indicate that BamA loops 6 and 7 form the CdiAEC93-binding epitope and their variation between species restricts CDIEC93 target cell selection."],
+[source: PMID:23882017 "Our data indicate that BamA loops 6 and 7 form the CdiAEC93-binding epitope and their variation between species restricts CDIEC93 target cell selection."],
 which also independently establishes that those loops face outward — the reason
 GOA uses this paper for an EXP `cell outer membrane` row.
 
@@ -213,13 +213,13 @@ They are not 27 independent findings. By interactor:
 
 - **BamB (P77774)** — 11 rows, plus the EcoliWiki `yfgL` row inside the
   three-partner 15851030 annotation. Direct, mapped to POTRA 1-3
-  [PMID:22948914 "Pull-down and Western blotting assays indicate that BamB interacts directly with the POTRA 1-3 domain of BamA"]
+  [source: PMID:22948914 "Pull-down and Western blotting assays indicate that BamB interacts directly with the POTRA 1-3 domain of BamA"]
   and to a specific BamB surface
-  [PMID:18165306 "Cysteine-directed cross-linking data show that the region encompassing L173, L175, and R176 makes direct contact with YaeT."].
+  [source: PMID:18165306 "Cysteine-directed cross-linking data show that the region encompassing L173, L175, and R176 makes direct contact with YaeT."].
 - **BamD (P0AC02)** — 10 rows. Direct
-  [PMID:16824102 "We demonstrate that YfiO and YfgL directly interact with YaeT in vitro, while NlpB interacts directly with YfiO."],
+  [source: PMID:16824102 "We demonstrate that YfiO and YfgL directly interact with YaeT in vitro, while NlpB interacts directly with YfiO."],
   and localised to POTRA5
-  [PMID:26749448 "The POTRA5 domain binds BamD between its tetratricopeptide repeats 3 and 4."].
+  [source: PMID:26749448 "The POTRA5 domain binds BamD between its tetratricopeptide repeats 3 and 4."].
 - **BamC (P0A903), BamE (P0A937)** — within the two multi-partner structural
   rows; both sit peripherally, BamE reaching BamA via BamD (PMID:22178970 above).
 - **RcsF (P69411)** — 2 rows, substrate handling, discussed above.

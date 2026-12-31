@@ -20,15 +20,15 @@ No ProtNLM2 files or prediction-evidence folders were opened for this review.
   cell wall biogenesis to AtCSLD3 (QuickGO, GO_REF:0000033). The peanut entry has no IBA rows.
 
 ### Literature on the closest characterised relative, AtCSLD3/KOJAK
-- [PMID:11156607 "KOJAK encodes a cellulose synthase-like protein, AtCSLD3"]: the gene is needed
+- [source: PMID:11156607 "KOJAK encodes a cellulose synthase-like protein, AtCSLD3"]: the gene is needed
   for root hairs, which rupture at the tip in the mutant. The GFP fusion was seen in the ER.
-- [PMID:21765420 "eYFP-CSLD3 proteins, but not CESA cellulose synthases, localize to a polarized plasma-membrane domain in root hairs"],
+- [source: PMID:21765420 "eYFP-CSLD3 proteins, but not CESA cellulose synthases, localize to a polarized plasma-membrane domain in root hairs"],
   and ["CSLD3 represents a distinct (1→4)-β-glucan synthase activity in apical plasma membranes"].
-- [PMID:32169960 "CSLD3 is a UDP-glucose-dependent β-1,4-glucan synthase"]: shown by
+- [source: PMID:32169960 "CSLD3 is a UDP-glucose-dependent β-1,4-glucan synthase"]: shown by
   reconstitution. Abstract only.
-- [PMID:21904114 "CSLD2, CSLD3 and CSLD5 are involved in mannan synthesis"] and PMID:21471331:
+- [source: PMID:21904114 "CSLD2, CSLD3 and CSLD5 are involved in mannan synthesis"] and PMID:21471331:
   mutant and microsomal evidence for mannan. This conflicts with PMID:32169960.
-- [PMID:18768911 "the expression of both CSLD2 and CSLD3 is elevated at reduced temperatures"]:
+- [source: PMID:18768911 "the expression of both CSLD2 and CSLD3 is elevated at reduced temperatures"]:
   the probable basis of the cold-response ARBA rule.
 
 ### Changes from the previous review

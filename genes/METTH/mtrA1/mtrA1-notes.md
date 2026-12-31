@@ -26,41 +26,28 @@ confidence, but annotations are ISS, not IDA, for Delta H.
 ## Name caution: "MtrA1" in PMID:8898900 is not the locus mtrA1
 
 Harms & Thauer 1996 call their soluble deletion construct "MtrA1"
-[PMID:8898900 "MtrA1 [des-(214-239)-MtrA], which is a deletion mutant of MtrA that lacks the
-last 25 C-terminal hydrophobic amino acids"]. This is a construct name for the Marburg
+[source: PMID:8898900 "MtrA1 [des-(214-239)-MtrA], which is a deletion mutant of MtrA that lacks the last 25 C-terminal hydrophobic amino acids"]. This is a construct name for the Marburg
 operon MtrA, not the Delta H locus name mtrA1 (which UniProt uses to distinguish the operon
 copy from the paralog mtrA2).
 
 ## Biology
 
-- Eight subunits, operon mtrEDCBAFGH in strain Marburg [PMID:7737157 "the eight mtr genes
-  organized in a 4.9-kbp gene cluster in the order mtrEDCBAFGH"]. In Delta H the mtr operon
-  is immediately downstream of mcr [PMID:7929010 "The MRI-encoding mcr operon (mcrBDCGA) has
-  been located immediately upstream from the mtr operon (mtrEDCBA)"]. MTH_1159 (mtrA1) lies
+- Eight subunits, operon mtrEDCBAFGH in strain Marburg [source: PMID:7737157 "the eight mtr genes organized in a 4.9-kbp gene cluster in the order mtrEDCBAFGH"]. In Delta H the mtr operon
+  is immediately downstream of mcr [source: PMID:7929010 "The MRI-encoding mcr operon (mcrBDCGA) has been located immediately upstream from the mtr operon (mtrEDCBA)"]. MTH_1159 (mtrA1) lies
   in the MTH_1156-1163 mtr cluster.
 - MtrA carries the corrinoid that is methylated and demethylated; MtrH does the methylation
-  [PMID:10338124 "The 23 kDa subunit MtrA harbors a corrinoid prosthetic group which is
-  methylated and demethylated in the catalytic cycle."].
+  [source: PMID:10338124 "The 23 kDa subunit MtrA harbors a corrinoid prosthetic group which is methylated and demethylated in the catalytic cycle."].
 - Catalytic mechanism: cob(I)amide attacks the N5-methyl of methyl-H4MPT; enzyme-bound
-  methyl-cob(III)amide is the intermediate; Na+ stimulates [PMID:8001564 "methyl transfer
-  from CH3-H4MPT to coenzyme M proceeds via nucleophilic attack of the cobalt(I) on the
-  N5-methyl substituent of CH3-H4MPT, forming an enzyme-bound CH3-corrinoid as
-  intermediate"].
-- Demethylation is the Na+-dependent step [PMID:11248186 "demethylation being sodium
-  ion-dependent"].
+  methyl-cob(III)amide is the intermediate; Na+ stimulates [source: PMID:8001564 "methyl transfer from CH3-H4MPT to coenzyme M proceeds via nucleophilic attack of the cobalt(I) on the N5-methyl substituent of CH3-H4MPT, forming an enzyme-bound CH3-corrinoid as intermediate"].
+- Demethylation is the Na+-dependent step [source: PMID:11248186 "demethylation being sodium ion-dependent"].
 - Native cofactor 5-hydroxybenzimidazolyl cobamide (factor III)
-  [PMID:8001564 "enzyme-bound Co-methyl-5'-hydroxybenzimidazolyl cob(III)amide was formed"];
-  base-off/His-on [PMID:8898900 "the corrinoid is bound to MtrA1 in the base-off form and
-  that the Co(II) of the prosthetic group is coordinated by a histidine residue of the
-  apoprotein"]; His84 by mutagenesis [PMID:9461302 "This active site histidine was now
-  identified by site-directed mutagenesis to be His84"; PMID:9801157 "His84 rather than His35
-  is the axial ligand to the cobamide in MtrA"]. O27227 residue 84 is His.
+  [source: PMID:8001564 "enzyme-bound Co-methyl-5'-hydroxybenzimidazolyl cob(III)amide was formed"];
+  base-off/His-on [source: PMID:8898900 "the corrinoid is bound to MtrA1 in the base-off form and that the Co(II) of the prosthetic group is coordinated by a histidine residue of the apoprotein"]; His84 by mutagenesis [source: PMID:9461302 "This active site histidine was now identified by site-directed mutagenesis to be His84"] [source: PMID:9801157 "His84 rather than His35 is the axial ligand to the cobamide in MtrA"]. O27227 residue 84 is His.
 - Membrane anchor: C-terminal single TM helix (UniProt FT TRANSMEM 219..237; deletion of the
   C-terminal 25 hydrophobic residues makes it soluble, PMID:8898900). Stupperich et al. 1993
   predicted the helix "near the N-terminus" [PMID:8223548], which was superseded; their
   immunogold localisation at the cytoplasmic face of the membrane is consistent with later
-  topology [PMID:8223548 "the corrinoid-dependent membrane protein was detectable at the
-  cytoplasmic face of the membranes"].
+  topology [source: PMID:8223548 "the corrinoid-dependent membrane protein was detectable at the cytoplasmic face of the membranes"].
 - Cryo-EM of M. marburgensis Mtr (PMID:38530900): MtrA C-terminal helix in the Mtr(ABFG)3
   stalk; soluble B12 domain mobile and unresolved; Na+ and CoM in MtrCDE; MtrAs proposed to
   shuttle between MtrH and MtrCDE.
@@ -70,8 +57,7 @@ copy from the paralog mtrA2).
 183 aa, outside the mtr operon. Aligns to mtrA1 only over the soluble cobamide domain,
 ~60% identity, no C-terminal juxtamembrane/TM segment
 [file:METTH/mtrA1/mtrA1-bioinformatics/RESULTS.md]. It belongs to the "cytoplasmic MtrA
-homologue" class [PMID:27324530 "These cytoplasmic MtrA homologues consist only of a soluble
-cobalamin-binding domain of 170–180 amino acids"], which M. marburgensis also has. No paper
+homologue" class [source: PMID:27324530 "These cytoplasmic MtrA homologues consist only of a soluble cobalamin-binding domain of 170–180 amino acids"], which M. marburgensis also has. No paper
 on MTH_1062 itself was found; its function is unknown. Its UniProt entry nevertheless
 carries the HAMAP MF_01093 MtrA-subunit annotations (cell membrane, single-pass, EC 7.2.1.4,
 complex membership) with a TRANSMEM at 102..118 inside the soluble domain; these look like

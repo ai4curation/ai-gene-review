@@ -15,12 +15,12 @@
 ## Zebrafish literature
 
 - Growth/Akt study of both copies (abstract only)
-  [PMID:24362258 "Here, we show that zebrafish Aspp2a and Aspp2b negatively regulate embryonic growth without affecting developmental rate."]
-  [PMID:24362258 "Zebrafish Aspp2a and Aspp2b physically bound with Irs-1, and the growth inhibitory effects of ASPP2/Aspp2 depend on the presence of their ankyrin repeats and SH3 domains."]
+  [source: PMID:24362258 "Here, we show that zebrafish Aspp2a and Aspp2b negatively regulate embryonic growth without affecting developmental rate."]
+  [source: PMID:24362258 "Zebrafish Aspp2a and Aspp2b physically bound with Irs-1, and the growth inhibitory effects of ASPP2/Aspp2 depend on the presence of their ankyrin repeats and SH3 domains."]
 - Foxj1-target morpholino screen (full text cached, but tp53bp2b's own data are only in
   supplementary Table S3, not cached). The screen picked 50 Foxj1-induced genes at random, tested
   GFP-fusion localization and morpholino phenotypes; KV cilia motility was measured for ten genes
-  [PMID:25139857 "We selected the ten morpholinos that exhibited the most severe left-right asymmetry abnormalities (excluding the genes that gave ciliary shortening phenotypes) for examining ciliary motility in KV."].
+  [source: PMID:25139857 "We selected the ten morpholinos that exhibited the most severe left-right asymmetry abnormalities (excluding the genes that gave ciliary shortening phenotypes) for examining ciliary motility in KV."].
   GOA's IMP "cilium movement" and IDA "cytoplasm" for tp53bp2b come from this screen. I cannot
   see the gene-specific numbers, so the cilium row is UNDECIDED.
 

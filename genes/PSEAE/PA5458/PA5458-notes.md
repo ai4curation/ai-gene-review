@@ -16,25 +16,12 @@ Only one paper studies PA5458: Hao et al. 2013 mBio, PMID:23341552 (full text ca
 
 - PA5458 is in the pa5455-pa5459 cluster adjacent to the CPA (common polysaccharide
   antigen, D-rhamnan O antigen) locus pa5447-pa5454; the 5-gene cluster is an operon
-  and is required for CPA biosynthesis [PMID:23341552 "Here we demonstrate that an
-  adjacent five-gene cluster pa5455-pa5459 is also involved"].
-- Domain: [PMID:23341552 "The pa5458 gene encodes a protein with a conserved
-  acetyltransferase domain."]
-- In-frame deletion: CPA still made but altered. [PMID:23341552 "Mutation of the
-  putative acetyltransferase-encoding gene pa5458 did not abrogate polysaccharide
-  production"]; [PMID:23341552 "When the run time of SDS-PAGE was increased, it was
-  clear that the bands produced by the mutant were shifted relative to the positions
-  of bands produced by the wild type, and the bands also appeared to be more diffuse"];
-  weaker MAb N1F10 binding to the mutant polymer [PMID:23341552 "Therefore, the fainter
-  bands on the Western blot indicate weaker binding of MAb N1F10 to the mutant
-  polymer."]. Complementation partly restored it.
-- Overexpression: [PMID:23341552 "Overexpression of the putative acetyltransferase
-  resulted in a modest reduction in the amount of CPA produced and a subtle shift in
-  the chain length distribution"].
-- Authors' interpretation: [PMID:23341552 "its function is clearly not required for
-  assembly and processing of the polysaccharide, although the mutant produces CPA with
-  a different structure, which is consistent with previous reports of the presence of
-  acetylation substitutions in the sugars of CPA"].
+  and is required for CPA biosynthesis [source: PMID:23341552 "Here we demonstrate that an adjacent five-gene cluster pa5455-pa5459 is also involved"].
+- Domain: [source: PMID:23341552 "The pa5458 gene encodes a protein with a conserved acetyltransferase domain."]
+- In-frame deletion: CPA still made but altered. [source: PMID:23341552 "Mutation of the putative acetyltransferase-encoding gene pa5458 did not abrogate polysaccharide production"]; [source: PMID:23341552 "When the run time of SDS-PAGE was increased, it was clear that the bands produced by the mutant were shifted relative to the positions of bands produced by the wild type, and the bands also appeared to be more diffuse"];
+  weaker MAb N1F10 binding to the mutant polymer [source: PMID:23341552 "Therefore, the fainter bands on the Western blot indicate weaker binding of MAb N1F10 to the mutant polymer."]. Complementation partly restored it.
+- Overexpression: [source: PMID:23341552 "Overexpression of the putative acetyltransferase resulted in a modest reduction in the amount of CPA produced and a subtle shift in the chain length distribution"].
+- Authors' interpretation: [source: PMID:23341552 "its function is clearly not required for assembly and processing of the polysaccharide, although the mutant produces CPA with a different structure, which is consistent with previous reports of the presence of acetylation substitutions in the sugars of CPA"].
 - No chemical analysis of acetylation, no enzyme assay, no localisation experiment.
   Acetyltransferase activity is a domain-based prediction.
 
@@ -51,7 +38,7 @@ analysis, not a direct assay.
 Acyltransferase-3 (AT3, PF01757) proteins are polytopic inner-membrane
 acyltransferases that O-acylate cell-surface glycans, with different substrates in
 different lineages: S. aureus OatA O-acetylates peptidoglycan muramic acid
-[PMID:15661003 "the muramic acid of the oatA mutant lacked this modification"], and
+[source: PMID:15661003 "the muramic acid of the oatA mutant lacked this modification"], and
 Salmonella OafA acetylates O antigen. Both sit in the same PAINT node as PA5458
 (see bioinformatics).
 

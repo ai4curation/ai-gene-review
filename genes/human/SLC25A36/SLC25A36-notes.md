@@ -4,7 +4,7 @@
 - UniProt: Q96CQ1 (S2536_HUMAN), 311 aa, "Solute carrier family 25 member 36" [file:human/SLC25A36/SLC25A36-uniprot.txt].
 - Gene: HGNC:25554, GeneID 55186, chromosome 3 (GLC1C region).
 - Also called PNC2 in the disease literature (the mitochondrial pyrimidine nucleotide carrier PNC1 was originally the yeast/related activity; human SLC25A36 is designated PNC2 by Shahroor et al.). UniProt title: "PNC2 (SLC25A36) deficiency" [PMID:34971397].
-- Member of the mitochondrial carrier (SLC25 / TC 2.A.29) family: three Solcar repeats, six predicted transmembrane helices (TM 7-27, 41-57, 111-131, 180-200, 226-246, 291-311) [file:human/SLC25A36/SLC25A36-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
+- Member of the mitochondrial carrier (SLC25 / TC 2.A.29) family: three Solcar repeats, six predicted transmembrane helices (TM 7-27, 41-57, 111-131, 180-200, 226-246, 291-311) [source: file:human/SLC25A36/SLC25A36-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
 
 ## Core molecular function — mitochondrial pyrimidine nucleotide carrier
 - UniProt FUNCTION: "Mitochondrial transporter that imports/exports pyrimidine nucleotides into and from mitochondria. Selectively transports cytosine, guanosine, inosine and uridine (deoxy)nucleoside mono-, di-, and triphosphates by antiport mechanism. Catalyzes uniport at much lower rate" [file:human/SLC25A36/SLC25A36-uniprot.txt].

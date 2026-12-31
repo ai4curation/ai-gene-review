@@ -13,6 +13,6 @@ Key family reading:
 
 SNAP47-specific cached evidence:
 
-- PMID:38182888 shows that SNAP47 is recruited to autophagosomes through ATG8 plus PI(4,5)P2 detection and forms the autophagy STX17-SNAP47-VAMP7/VAMP8 complex [PMID:38182888 "SNAP47 is recruited to autophagosomes following concurrent detection of ATG8s and PI(4,5)P2 via its Pleckstrin homology domain."].
-- PMID:26359495 supports a generic VAMP7 exocytic-trafficking role for SNAP47, without localizing SNAP47 itself to the plasma membrane [PMID:26359495 "WT and mutant SNAP-47 overexpression impaired VAMP7 exocytic activity."].
-- PMID:19546860 supports BLOC-1 binding as a non-core association, not BLOC-1 membership [PMID:19546860 "both alternatively spliced variants of SNAP-25 (a and b) robustly interacted with BLOC-1, like SNAP-47 and unlike the related proteins SNAP-23 and -29."].
+- PMID:38182888 shows that SNAP47 is recruited to autophagosomes through ATG8 plus PI(4,5)P2 detection and forms the autophagy STX17-SNAP47-VAMP7/VAMP8 complex [source: PMID:38182888 "SNAP47 is recruited to autophagosomes following concurrent detection of ATG8s and PI(4,5)P2 via its Pleckstrin homology domain."].
+- PMID:26359495 supports a generic VAMP7 exocytic-trafficking role for SNAP47, without localizing SNAP47 itself to the plasma membrane [source: PMID:26359495 "WT and mutant SNAP-47 overexpression impaired VAMP7 exocytic activity."].
+- PMID:19546860 supports BLOC-1 binding as a non-core association, not BLOC-1 membership [source: PMID:19546860 "both alternatively spliced variants of SNAP-25 (a and b) robustly interacted with BLOC-1, like SNAP-47 and unlike the related proteins SNAP-23 and -29."].

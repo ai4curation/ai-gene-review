@@ -3,7 +3,7 @@
 Q88EI9 is a reviewed UniProt entry and the strongest PSEPK anchor in this
 module. UniProt attributes the reaction, feedback inhibition by lysine and
 threonine, kinetic values, and methionine repression to the direct P. putida
-study [PMID:5441401, "The aspartate kinase of Pseudomonas putida. Regulation of synthesis and activity."].
+study "The aspartate kinase of Pseudomonas putida. Regulation of synthesis and activity." (PMID:5441401).
 The local publication cache is bibliographic only, so claims were anchored to
 the curated UniProt record and the experimental GOA was not second-guessed.
 

@@ -11,9 +11,9 @@ symporter of neutral (aliphatic/branched/aromatic) L-amino acids. This is the de
 distinction from the Cl--dependent SLC6 neurotransmitter symporters (GAT1, SERT, DAT, GlyT, etc.):
 B0AT1 couples uptake to the inward Na+ gradient only, with no Cl- cotransport.
 
-- [PMID:15286788 "SLC6A19 is a sodium-dependent and chloride-independent neutral amino acid transporter, expressed predominately in kidney and intestine, with properties of system B(0)."]
-- [PMID:15286787 "results from impaired transport of neutral amino acids across epithelial cells in renal proximal tubules and intestinal mucosa"]
-- [PMID:26240152 "B 0 AT1 (SLC6A19) catalyzes the secondary active transport of neutral amino acids across the apical membrane in the small intestine and kidney"]
+- [source: PMID:15286788 "SLC6A19 is a sodium-dependent and chloride-independent neutral amino acid transporter, expressed predominately in kidney and intestine, with properties of system B(0)."]
+- [source: PMID:15286787 "results from impaired transport of neutral amino acids across epithelial cells in renal proximal tubules and intestinal mucosa"]
+- [source: PMID:26240152 "B 0 AT1 (SLC6A19) catalyzes the secondary active transport of neutral amino acids across the apical membrane in the small intestine and kidney"]
 
 Loss-of-function mutations in SLC6A19 cause **Hartnup disorder** (autosomal recessive neutral
 hyperaminoaciduria; OMIM 234500), and SLC6A19 deficiency also contributes to hyperglycinuria and
@@ -40,11 +40,11 @@ SLC7 system, disulfide-linked to 4F2hc/rBAT). Instead B0AT1 requires a tissue-sp
 
 This is a genuine, obligate functional partnership, not a bystander co-purification:
 
-- [PMID:26240152 "require the ancillary protein collectrin or ACE2 for plasma membrane expression"]
-- [PMID:26240152 "Both transporters require collectrin or angiotensin-converting enzyme 2 (ACE2) as an essential subunit for trafficking to the plasma membrane in all in vitro and in vivo expression systems tested to date"]
-- [PMID:26240152 "collectrin is also necessary for B 0 AT1 and B 0 AT3 catalytic function"]
-- [PMID:19185582 "B0AT1 requires association with collectrin for luminal surface expression in the kidney proximal tubule, whereas collectrin is nearly absent in the small intestine"]
-- [PMID:18424768 "Addition of a peptide containing a carboxyterminal leucine residue to ACE2- and B(0)AT1-coexpressing oocytes caused inward currents due to Na(+)-leucine cotransport, demonstrating the formation of a metabolic complex."]
+- [source: PMID:26240152 "require the ancillary protein collectrin or ACE2 for plasma membrane expression"]
+- [source: PMID:26240152 "Both transporters require collectrin or angiotensin-converting enzyme 2 (ACE2) as an essential subunit for trafficking to the plasma membrane in all in vitro and in vivo expression systems tested to date"]
+- [source: PMID:26240152 "collectrin is also necessary for B 0 AT1 and B 0 AT3 catalytic function"]
+- [source: PMID:19185582 "B0AT1 requires association with collectrin for luminal surface expression in the kidney proximal tubule, whereas collectrin is nearly absent in the small intestine"]
+- [source: PMID:18424768 "Addition of a peptide containing a carboxyterminal leucine residue to ACE2- and B(0)AT1-coexpressing oocytes caused inward currents due to Na(+)-leucine cotransport, demonstrating the formation of a metabolic complex."]
 
 UniProt SUBUNIT also records a positive regulatory interaction with ANPEP (aminopeptidase N) in
 intestine. The cryo-EM B0AT1–ACE2 complex (PMID:32132184; PDB 6M17/6M18/6M1D and many later entries)

@@ -14,7 +14,7 @@ by hand from the cached publications, PubMed/Europe PMC queries and web search.
 - UniProt I6P9Q0, `SubName: Full=Holin {ECO:0000313|EMBL:AFF28544.1}`, 167 aa,
   `GN ORFNames=GH15_072`. No `GN Name=`, protein existence `PE 4: Predicted`.
 - The sequencing paper is the GH15 genome announcement
-  [PMID:22843868 "Complete Genome Sequence of Staphylococcus aureus Bacteriophage GH15."],
+  "Complete Genome Sequence of Staphylococcus aureus Bacteriophage GH15." (PMID:22843868),
   EMBL JQ686190 / RefSeq YP_007002195.1.
 - **Gene symbol.** The review stub was seeded `gene_symbol: I6P9Q0`, the bare
   accession. That is not the right symbol: GOA's own SYMBOL column for this row
@@ -23,7 +23,7 @@ by hand from the cached publications, PubMed/Europe PMC queries and web search.
   The corpus convention for phage ORFs with no assigned gene name is the ORF name
   (`JBD30_035`, `PHIKZ144`, `GH15_072`), not the accession. Set to `GH15_072`.
   The literature name for the protein is **HolGH15**
-  [PMID:26873847 "The ORF72 gene (also designated HolGH15) derived from the genome of the Staphylococcus aureus phage GH15 was predicted to encode a membrane protein"];
+  [source: PMID:26873847 "The ORF72 gene (also designated HolGH15) derived from the genome of the Staphylococcus aureus phage GH15 was predicted to encode a membrane protein"];
   that is a protein name, not an HGNC-style gene symbol, so it belongs in the
   description rather than in `gene_symbol`.
 - **Taxon naming quirk, not a defect.** NCBI taxid 760530 is named

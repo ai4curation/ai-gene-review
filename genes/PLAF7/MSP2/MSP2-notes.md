@@ -16,22 +16,16 @@ records, and the open PMC manuscript of Zhang et al. 2008.
 - Smythe et al. 1988 cloned Ag513, the 45 kDa merozoite surface antigen that
   became MSP2, from an integral-membrane antigen preparation and noted
   glucosamine and myristic-acid labeling consistent with a GPI anchor
-  [PMID:3293051, "Clone Ag513 corresponds to a Mr 45,000 merozoite surface
-  antigen"].
+  [source: PMID:3293051 "Clone Ag513 corresponds to a Mr 45,000 merozoite surface antigen"].
 - Gerold et al. 1996 confirmed the GPI anchors of MSP1 and MSP2 biochemically
-  by metabolic labeling plus enzymatic and chemical treatments [PMID:8992312,
-  "the identity of these GPI-anchors is confirmed by labelling with tritiated
-  precursors"].
+  by metabolic labeling plus enzymatic and chemical treatments [source: PMID:8992312 "the identity of these GPI-anchors is confirmed by labelling with tritiated precursors"].
 - Wickham et al. 2003 showed that the MSP2 promoter could drive heterologous
   FC27-family MSP2 in 3D7 parasites and that endogenous 3D7-family and
   transgenic FC27-family proteins were both on the merozoite surface
-  [PMID:12850259, "co-express both 3D7 and FC27 allelic forms of MSP-2 at the
-  merozoite surface"].
+  [source: PMID:12850259 "co-express both 3D7 and FC27 allelic forms of MSP-2 at the merozoite surface"].
 - Boyle et al. 2014 found that GPI-anchored MSP2 and MSP4 enter newly invaded
   erythrocytes without detectable processing; MSP2 is then degraded within
-  10 min, whereas MSP4 persists for hours [PMID:24218484,
-  "(GPI)-anchored proteins MSP2 and MSP4 are carried into the erythrocyte
-  without detectable processing"].
+  10 min, whereas MSP4 persists for hours [source: PMID:24218484 "(GPI)-anchored proteins MSP2 and MSP4 are carried into the erythrocyte without detectable processing"].
 - Boyle et al. also reported that anti-MSP2 antibodies were carried into invaded
   erythrocytes for about 20 h without necessarily blocking invasion. This is
   compatible with UniProt's immune-evasion interpretation, so the stronger

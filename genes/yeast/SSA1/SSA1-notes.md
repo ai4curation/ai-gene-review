@@ -11,23 +11,16 @@
   (GO:0140662), supported by direct Ssa1 ATPase regulation and Ssa1/2 folding
   and refolding experiments. The broader GO:0044183 IBA is modified to this
   mechanistically precise child, and generic nucleotide binding is marked
-  over-annotated. [PMID:7737974 "Polypeptide substrates and Ydj1p both serve to
-  stimulate ATPase activity of Ssa1p."] [PMID:8947547 "had a dramatic effect on
-  the ability of the lysate to refold chemically denatured luciferase"]
+  over-annotated. [source: PMID:7737974 "Polypeptide substrates and Ydj1p both serve to stimulate ATPase activity of Ssa1p."] [source: PMID:8947547 "had a dramatic effect on the ability of the lysate to refold chemically denatured luciferase"]
 - The two GO:0006616 annotations are modified to GO:0031204 because the
   SSA/Ydj1 evidence concerns post-translational precursor import rather than
   SRP-dependent cotranslational targeting. The negative cell-free result from
-  PMID:8947547 is retained as a scope limitation. [PMID:8754838 "The processing
-  of prepro-alpha-factor was inhibited within 2 min ... suggesting a direct
-  effect ... on translocation."]
+  PMID:8947547 is retained as a scope limitation. [source: PMID:8754838 "The processing of prepro-alpha-factor was inhibited within 2 min ... suggesting a direct effect ... on translocation."]
 - Nuclear, vacuolar-membrane, and cell-wall localizations are retained as
   non-core because they have experimental support but are secondary to the
   predominant cytosolic chaperone function. The cell-wall evidence includes
   intact-cell immunofluorescence and extracellular biotinylation; the
-  vacuolar-membrane evidence is tied to Ape1 transport. [PMID:8755907 "A cell
-  wall location was further confirmed by indirect immunofluorescence with
-  intact cells and biotinylation of extracellular Hsp70."] [PMID:10745074
-  "Ssa1/2p was prominently localized to the vacuolar membrane"]
+  vacuolar-membrane evidence is tied to Ape1 transport. [source: PMID:8755907 "A cell wall location was further confirmed by indirect immunofluorescence with intact cells and biotinylation of extracellular Hsp70."] [source: PMID:10745074 "Ssa1/2p was prominently localized to the vacuolar membrane"]
 - The plasma-membrane IBA and HDA rows are now separated by evidence source.
   The pinned IBA cites PTN002500132, but the current local PTHR19375 PAINT
   snapshot has nucleus and cytosol at that node and no GO:0005886; the IBA is
@@ -42,9 +35,7 @@
   claim that P10591 has no plasma-membrane IBA conflicts with the pinned SSA1
   GOA snapshot, which still contains GO:0005886 IBA from GO_Central dated
   2025-09-03. That claim is marked DISPUTED and is not used to alter the source
-  evidence code. [file:yeast/SSA1/SSA1-hypotheses/existing-go-0005886-keep-as-non-core/openscientist.md
-  "treating plasma membrane as non-core is the correct handling of the evidence
-  weight"]
+  evidence code. [source: file:yeast/SSA1/SSA1-hypotheses/existing-go-0005886-keep-as-non-core/openscientist.md "treating plasma membrane as non-core is the correct handling of the evidence weight"]
 - The inherited review collapsed 242 pinned GOA rows to 70 review records,
   chiefly by representing eight high-throughput IPI datasets once each. The
   2026-08-27 audit expands every repeated dataset row with its exact WITH/FROM
@@ -58,10 +49,7 @@
   generic protein binding to heat shock protein binding, whereas partner
   identity alone does not. The GO:0031072 IBA rationale is now anchored to
   PAINT node PTN000452648 and those targeted studies rather than to discounted
-  high-throughput IPI rows. [PMID:16688211 "that the yeast homologue, Sse1p,
-  acts as an efficient nucleotide exchange factor"] [PMID:18555782 "Here we
-  present the crystal structure of the yeast NEF Sse1p (Hsp110) in complex with
-  the nucleotide-binding domain (NBD) of Hsp70."]
+  high-throughput IPI rows. [source: PMID:16688211 "that the yeast homologue, Sse1p, acts as an efficient nucleotide exchange factor"] [source: PMID:18555782 "Here we present the crystal structure of the yeast NEF Sse1p (Hsp110) in complex with the nucleotide-binding domain (NBD) of Hsp70."]
 - The UNFOLDED_PROTEIN_BINDING project row now uses GO:0140662 for SSA1 and
   describes its constitutive cytosolic Hsp70 role. SSA1 is also part of the
   BIOREASON_COMPARISON benchmark, but that project consumes the review through

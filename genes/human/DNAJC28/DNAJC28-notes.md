@@ -7,7 +7,7 @@
 
 ## Function (very limited)
 - UniProt FUNCTION: "May have a role in protein folding or as a chaperone." — speculative/uncharacterized.
-  [file:human/DNAJC28/DNAJC28-uniprot.txt "May have a role in protein folding or as a chaperone."]
+  [source: file:human/DNAJC28/DNAJC28-uniprot.txt "May have a role in protein folding or as a chaperone."]
 - No experimental characterization of co-chaperone (HSP70 ATPase-stimulating) activity, substrate, or compartment of action.
 - Phosphorylated at Thr-347 (large-scale phosphoproteomics, PMID:17693683).
 - Tissue enhanced in testis (HPA); expressed in brain, testis, uterus, spleen, liver.

@@ -16,13 +16,13 @@
   (Complex I) which catalyzes electron transfer from NADH through the respiratory chain,
   using ubiquinone as an electron acceptor" [UniProt O75489 FUNCTION].
   One of the 7 conserved nuclear-encoded core subunits (14 core subunits total: 7 mtDNA +
-  7 nuclear). [PMID:14729820 abstract: "seventh and last subunit of complex I core"].
+  7 nuclear). [source: PMID:14729820 "seventh and last subunit of complex I core"] (abstract).
 - **Essential for catalytic activity AND assembly of Complex I** [UniProt: "Essential for
   the catalytic activity and assembly of complex I"; PMID:14729820, PMID:30140060].
 - **Disease:** biallelic NDUFS3 variants cause Mitochondrial complex I deficiency nuclear
   type 8 (MC1DN8, MIM:618230), presenting as Leigh syndrome / optic atrophy. Patient
   variants (T145I, R199W, R140W) decrease enzyme activity and impair complex I assembly
-  [PMID:14729820; PMID:30140060 "decreased amount of NDUFS3 and complex I assembly"].
+  [source: PMID:30140060 "decreased amount of NDUFS3 and complex I assembly"] (PMID:14729820).
 
 ## Localization / topology
 - Mitochondrial inner membrane, peripheral membrane protein, matrix side [UniProt

@@ -9,8 +9,7 @@ type I membrane protein (lumenal 45-322, TM 323-345, cytoplasmic 346-356).
 
 VIP36/LMAN2 is a type I transmembrane **leguminous-type (L-type) lectin** of the early
 secretory pathway. Its lumenal L-type lectin-like domain (52-276) binds carbohydrate in a
-Ca2+-dependent manner [file:human/LMAN2/LMAN2-uniprot.txt "L-type lectin-like"; UniProt COFACTOR
-"Binds 2 calcium ions per subunit"]. UniProt FUNCTION: "Plays a role as an intracellular lectin
+Ca2+-dependent manner [source: file:human/LMAN2/LMAN2-uniprot.txt "L-type lectin-like"] [source: file:human/LMAN2/LMAN2-uniprot.txt "Binds 2 calcium ions per subunit"] (UniProt COFACTOR). UniProt FUNCTION: "Plays a role as an intracellular lectin
 in the early secretory pathway. Interacts with N-acetyl-D-galactosamine and high-mannose type
 glycans and may also bind to O-linked glycans. Involved in the transport and sorting of
 glycoproteins carrying high mannose-type glycans" [file:human/LMAN2/LMAN2-uniprot.txt].
@@ -27,39 +26,26 @@ early secretory pathway"): "Endoplasmic reticulum-Golgi intermediate compartment
 Golgi apparatus membrane ... Endoplasmic reticulum membrane" [file:human/LMAN2/LMAN2-uniprot.txt].
 It cycles early in the secretory pathway between ER/ERGIC and Golgi.
 
-- ERGIC IDA: [PMID:20477988 "The VIP36/alpha1-AT complex localized to Golgi and endoplasmic
-  reticulum (ER)"] and the localization of VIP36 to Golgi/ER cycling.
+- ERGIC IDA: [source: PMID:20477988 "The VIP36/alpha1-AT complex localized to Golgi and endoplasmic reticulum (ER)"] and the localization of VIP36 to Golgi/ER cycling.
 - ERGIC IDA: [PMID:15308636] ERGIC membrane proteomics from BFA-treated HepG2 cells —
   "purification of ERGIC membranes ... enriched 110-fold over the homogenate for ERGIC-53";
   VIP36 was among the cycling/cargo-receptor proteins in this ERGIC-enriched fraction.
-- Golgi apparatus IDA: HPA immunofluorescence (GO_REF:0000052) and [PMID:20477988
-  "VIP36 localizes to the Golgi apparatus and cycles early in the secretory pathway"].
+- Golgi apparatus IDA: HPA immunofluorescence (GO_REF:0000052) and [source: PMID:20477988 "VIP36 localizes to the Golgi apparatus and cycles early in the secretory pathway"].
 
 ## Carbohydrate / D-mannose binding (core MF)
 
-- In vitro VIP36 binds high-mannose glycans with a pH optimum ~6.5: [PMID:20477988 "In vitro,
-  VIP36 binds high-mannose glycans with a pH optimum of 6.5, a value similar to the luminal pH
-  of the Golgi apparatus"].
-- In the living cell VIP36 bound exclusively the high-mannose form of its cargo: [PMID:20477988
-  "In the living cell, VIP36 bound exclusively to the high-mannose form of alpha1-AT. The binding
-  was increased when complex glycosylation was prevented by kifunensine and abolished when the
-  glycosylation sites of alpha1-AT were inactivated by mutagenesis"]. This is the basis for the
+- In vitro VIP36 binds high-mannose glycans with a pH optimum ~6.5: [source: PMID:20477988 "In vitro, VIP36 binds high-mannose glycans with a pH optimum of 6.5, a value similar to the luminal pH of the Golgi apparatus"].
+- In the living cell VIP36 bound exclusively the high-mannose form of its cargo: [source: PMID:20477988 "In the living cell, VIP36 bound exclusively to the high-mannose form of alpha1-AT. The binding was increased when complex glycosylation was prevented by kifunensine and abolished when the glycosylation sites of alpha1-AT were inactivated by mutagenesis"]. This is the basis for the
   D-mannose binding IMP.
-- Quantitative lectin-glycan binding (carbohydrate binding IDA): [PMID:23701871 "Estimated Ka
-  values of malectin and VIP36 were in good agreement indeed with those evaluated by conventional
-  methods such as isothermal titration calorimetry (ITC) or frontal affinity chromatography
-  (FAC)"] using "fluorescently labeled high-mannose-type glycans and recombinant intracellular
+- Quantitative lectin-glycan binding (carbohydrate binding IDA): [source: PMID:23701871 "Estimated Ka values of malectin and VIP36 were in good agreement indeed with those evaluated by conventional methods such as isothermal titration calorimetry (ITC) or frontal affinity chromatography (FAC)"] using "fluorescently labeled high-mannose-type glycans and recombinant intracellular
   lectins."
 
 ## Transport / sorting / quality control (core BP)
 
 VIP36 functions in post-ER quality control and ER<->Golgi cycling of high-mannose glycoproteins:
 - Silencing VIP36 accelerated cargo transport, arguing against a pure anterograde role and
-  consistent with a quality-control / retrograde recycling role: [PMID:20477988 "Silencing VIP36
-  accelerated alpha1-AT transport, arguing against a role of VIP36 in anterograde traffic"].
-- Retrograde Golgi-to-ER recycling (basis for GO:0006890 IMP): [PMID:20477988 "The complex
-  formed by VIP36 and alpha1-AT in the Golgi recycled back to the ER. The combined data are most
-  consistent with a function of VIP36 in post-ER quality control of alpha1-AT"].
+  consistent with a quality-control / retrograde recycling role: [source: PMID:20477988 "Silencing VIP36 accelerated alpha1-AT transport, arguing against a role of VIP36 in anterograde traffic"].
+- Retrograde Golgi-to-ER recycling (basis for GO:0006890 IMP): [source: PMID:20477988 "The complex formed by VIP36 and alpha1-AT in the Golgi recycled back to the ER. The combined data are most consistent with a function of VIP36 in post-ER quality control of alpha1-AT"].
 - VIP36 is "postulated as a cargo receptor for Golgi-to-endoplasmic reticulum transport"
   [PMID:22016386].
 - Reactome: COPII-mediated vesicle transport (R-HSA-204005); Cargo concentration in the ER
@@ -69,8 +55,7 @@ VIP36 functions in post-ER quality control and ER<->Golgi cycling of high-mannos
 ## Interactions
 
 - alpha1-antitrypsin (SERPINA1, P01009) is a glycoprotein cargo identified by YFP-fragment
-  complementation: source of the protein binding IPI (WITH P01009). [PMID:20477988 "we identified
-  the glycoprotein alpha1-antitrypsin (alpha1-AT) as a cargo of VIP36"]. This is a lectin-cargo
+  complementation: source of the protein binding IPI (WITH P01009). [source: PMID:20477988 "we identified the glycoprotein alpha1-antitrypsin (alpha1-AT) as a cargo of VIP36"]. This is a lectin-cargo
   (sugar-dependent) interaction; the bare "protein binding" GO term is uninformative and the real
   informative MF is the mannose/carbohydrate binding.
 - heat shock protein binding IPI (GO:0031072), WITH UniProtKB:P11021 (BiP / HSPA5 / GRP78):
@@ -83,15 +68,13 @@ VIP36 functions in post-ER quality control and ER<->Golgi cycling of high-mannos
 
 A minor pool of Endo-H-resistant (late-Golgi / cell-surface) VIP36 reaches the plasma membrane
 and is shed; the shed/cell-surface VIP36 regulates phagocytosis in macrophages:
-- [PMID:22016386 "the shedding of VIP36 occurs mainly on the cell surface"]
-- [PMID:22016386 "VIP36 significantly accumulates on the cell surface upon inhibition of shedding"]
-- [PMID:22016386 "the amount of VIP36 precisely regulates phagocytosis in macrophages and that
-  the shedding of VIP36 is required for this regulation"]
+- [source: PMID:22016386 "the shedding of VIP36 occurs mainly on the cell surface"]
+- [source: PMID:22016386 "VIP36 significantly accumulates on the cell surface upon inhibition of shedding"]
+- [source: PMID:22016386 "the amount of VIP36 precisely regulates phagocytosis in macrophages and that the shedding of VIP36 is required for this regulation"]
 This is the basis for the extracellular region / plasma membrane / cell surface IDA and the
 positive regulation of phagocytosis IMP/IEA. These are genuine but secondary to the core
 ER-Golgi lectin/sorting function, which dominates the protein's biology. Notably the lectin
-activity is dispensable for phagocytosis enhancement [PMID:22016386 "the lectin activity is
-dispensable for the enhancement of phagocytosis"], underscoring that this is a separate moonlighting
+activity is dispensable for phagocytosis enhancement [source: PMID:22016386 "the lectin activity is dispensable for the enhancement of phagocytosis"], underscoring that this is a separate moonlighting
 role rather than the core function.
 
 ## Proteomics-only localizations (non-core / over-annotation)
@@ -105,7 +88,7 @@ role rather than the core function.
 ## Cofactor / metal
 
 Lectin domain binds 2 Ca2+ per subunit as a structural cofactor required for carbohydrate
-binding [file:human/LMAN2/LMAN2-uniprot.txt COFACTOR "Binds 2 calcium ions per subunit"]; multiple
+binding [source: file:human/LMAN2/LMAN2-uniprot.txt "Binds 2 calcium ions per subunit"] (COFACTOR); multiple
 Ca2+-binding residues (162, 164, 166, 193). UniProt keyword "Metal-binding" / GO:0046872 metal ion
 binding (IEA) is a structural attribute, not the core function. (No metal/calcium binding row is
 present in the GOA TSV stub, so no annotation is reviewed for it.)
@@ -128,9 +111,7 @@ present in the GOA TSV stub, so no annotation is reviewed for it.)
 - Specific ectodomain-shedding cleavage site (mechanism for the existing cell-surface/shedding role):
   quantitative protein terminomics maps VIP36/LMAN2 as a metalloprotease-regulated shedding substrate
   cleaved at **F298 down-arrow L299 (SVNF/LKSP)**, reproducible across multiple cell lines and
-  suppressed by the broad-spectrum metalloprotease inhibitor BB-94 [PMID:33796845 (Tsumagari et al.,
-  iScience 2021) "Exploring the landscape of ectodomain shedding by quantitative protein terminomics";
-  DOI 10.1016/j.isci.2021.102476]. This refines the mechanistic basis of the previously curated
+  suppressed by the broad-spectrum metalloprotease inhibitor BB-94 "Exploring the landscape of ectodomain shedding by quantitative protein terminomics" (PMID:33796845) (Tsumagari et al., iScience 2021) (DOI 10.1016/j.isci.2021.102476). This refines the mechanistic basis of the previously curated
   cell-surface/plasma-membrane/extracellular-region IDA and the shedding-dependent phagocytosis role
   (PMID:22016386). Added as MEDIUM-relevance reference; no annotation change (shedding already
   KEEP_AS_NON_CORE).

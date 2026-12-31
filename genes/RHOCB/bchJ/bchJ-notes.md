@@ -6,7 +6,7 @@
 `just deep-research` was not run and no `-deep-research-<provider>.md` file exists for this
 gene. The literature below was assembled directly: from the cached publications, from PubMed
 via NCBI E-utilities (`esearch`/`efetch`), from Europe PMC availability queries, from PMC full
-text where open, and from web search. Every assertion carries a `[PMID:n "quote"]` or a
+text where open, and from web search. Every assertion carries a `[source: PMID:n "quote"]` or a
 UniProt-record pointer.
 
 Papers newly cached for this review with `just fetch-pmid`: 7876113, 17148453, 23252506,
@@ -29,16 +29,10 @@ as a `source_defects` entry against UniProt in the review.
 ## The CACAO-cited paper: PMID:8158642 (Bollivar, Suzuki, Beatty, Dobrowolski, Bauer 1994)
 
 A cluster-wide mutational survey, not a single-gene paper:
-[PMID:8158642 "In this study we have undertaken a systematic directed mutational analysis of 12
-open reading frames in the photosynthesis gene cluster to evaluate whether individual open
-reading frames have a role in photopigment biosynthesis."] Its readouts are exactly loss of
+[source: PMID:8158642 "In this study we have undertaken a systematic directed mutational analysis of 12 open reading frames in the photosynthesis gene cluster to evaluate whether individual open reading frames have a role in photopigment biosynthesis."] Its readouts are exactly loss of
 BChl and accumulation of pathway intermediates:
-[PMID:8158642 "mutations constructed in seven open reading frames resulted in a loss of
-bacteriochlorophyll biosynthesis, concomitant with the accumulation of specific intermediates
-in the Mg-tetrapyrrole biosynthetic pathway"] and
-[PMID:8158642 "One mutation was observed to result in partial disruption of bacteriochlorophyll
-biosynthesis, leading to the accumulation of bacteriochlorophyll as well as an intermediate in
-the biosynthetic pathway."]
+[source: PMID:8158642 "mutations constructed in seven open reading frames resulted in a loss of bacteriochlorophyll biosynthesis, concomitant with the accumulation of specific intermediates in the Mg-tetrapyrrole biosynthetic pathway"] and
+[source: PMID:8158642 "One mutation was observed to result in partial disruption of bacteriochlorophyll biosynthesis, leading to the accumulation of bacteriochlorophyll as well as an intermediate in the biosynthetic pathway."]
 
 The cache is abstract-only and the abstract does not name the 12 ORFs, so I cannot read off
 which category bchJ fell into. The partial-disruption phenotype is, however, precisely what the
@@ -48,17 +42,13 @@ partial mutant. I state this as an inference, not as a quotation from the 1994 p
 
 ## bchJ-specific mutant phenotype
 
-[PMID:7876113 "we also observed that directed insertion and deletion mutations in bchJ, a gene
-located in the photosynthesis gene cluster, affected the ratio of monovinyl and divinyl
-protochlorophyllide"] and, decisively for the process claim,
-[PMID:7876113 "bchJ-disrupted strains accumulate reduced levels of bacteriochlorophyll
-concomitant with the accumulation of divinyl protochlorophyllide"]. Note that *both* an
+[source: PMID:7876113 "we also observed that directed insertion and deletion mutations in bchJ, a gene located in the photosynthesis gene cluster, affected the ratio of monovinyl and divinyl protochlorophyllide"] and, decisively for the process claim,
+[source: PMID:7876113 "bchJ-disrupted strains accumulate reduced levels of bacteriochlorophyll concomitant with the accumulation of divinyl protochlorophyllide"]. Note that *both* an
 insertion and a deletion allele were used, which weakens (though does not exclude) a purely
 polar explanation.
 
 Confirmed from the *R. capsulatus* literature by a later group:
-[PMID:25978726 "Previous study demonstrated that ΔbchJ mutant of the purple bacterium
-R. capsulatus accumulated 8V-PChlide a16, and therefore BchJ was first thought to work as DVR."]
+[source: PMID:25978726 "Previous study demonstrated that ΔbchJ mutant of the purple bacterium R. capsulatus accumulated 8V-PChlide a16, and therefore BchJ was first thought to work as DVR."]
 
 ## The contested chemistry: BchJ is not the C8-vinyl (4-vinyl) reductase
 
@@ -67,27 +57,17 @@ The divinyl-protochlorophyllide accumulation above was read as BchJ *being* the 
 
 1. **Green sulfur bacteria.** Insertional inactivation of both candidate genes in
    *Chlorobium tepidum* put the activity on CT1063, not bchJ:
-   [PMID:17148453 "These data demonstrate that CT1063, renamed bciA, encodes a C-8 divinyl
-   reductase in C. tepidum."] The bchJ mutant still made C8-reduced pigments:
-   [PMID:17148453 "The bchJ mutant produces detectable amounts of Chl a(PD), BChl a(P), and
-   BChl c(F), all of which have reduced C-8 substituents, but the mutant cells secrete large
-   amounts of 3,8-divinyl-protochlorophyllide a into the growth medium and have a greatly
-   reduced BChl c(F) content."] Their conclusion:
-   [PMID:17148453 "The results suggest that BchJ may play an important role in substrate
-   channeling and/or regulation of Chl biosynthesis but show that it is not a vinyl reductase."]
+   [source: PMID:17148453 "These data demonstrate that CT1063, renamed bciA, encodes a C-8 divinyl reductase in C. tepidum."] The bchJ mutant still made C8-reduced pigments:
+   [source: PMID:17148453 "The bchJ mutant produces detectable amounts of Chl a(PD), BChl a(P), and BChl c(F), all of which have reduced C-8 substituents, but the mutant cells secrete large amounts of 3,8-divinyl-protochlorophyllide a into the growth medium and have a greatly reduced BChl c(F) content."] Their conclusion:
+   [source: PMID:17148453 "The results suggest that BchJ may play an important role in substrate channeling and/or regulation of Chl biosynthesis but show that it is not a vinyl reductase."]
 2. **A heterologous complementation test.** In *R. sphaeroides*,
-   [PMID:23252506 "mutants in which one or both genes were deleted still retained the ability
-   to synthesize C8-ethyl bacteriochlorophyll"], and in a cyanobacterial vinyl-reductase mutant
-   [PMID:23252506 "R. sphaeroides rsp_3070 was able to restore synthesis of the WT (wild-type)
-   C8-ethyl chlorophyll a in the mutant, whereas bchJ did not."] Hence
-   [PMID:23252506 "there remains no direct evidence for the activity of BchJ as a C8-vinyl
-   reductase"].
+   [source: PMID:23252506 "mutants in which one or both genes were deleted still retained the ability to synthesize C8-ethyl bacteriochlorophyll"], and in a cyanobacterial vinyl-reductase mutant
+   [source: PMID:23252506 "R. sphaeroides rsp_3070 was able to restore synthesis of the WT (wild-type) C8-ethyl chlorophyll a in the mutant, whereas bchJ did not."] Hence
+   [source: PMID:23252506 "there remains no direct evidence for the activity of BchJ as a C8-vinyl reductase"].
 3. **Who does it in *Rhodobacter*.** The C8-vinyl reduction in *Rhodobacter* is carried by
    chlorophyllide a oxidoreductase (COR, BchXYZ) and by BciA where present:
-   [PMID:25978726 "COR of R. capsulatus can work like DVR, i.e., it has the 8-vinyl-reduction
-   ability912."] and in the *R. sphaeroides* ΔbchJ/bciA double mutant
-   [PMID:25978726 "This suggests that the intrinsic a-COR present in the double mutant works as
-   DVR, as previously reported912, instead of the deleted BciA."]
+   [source: PMID:25978726 "COR of R. capsulatus can work like DVR, i.e., it has the 8-vinyl-reduction ability912."] and in the *R. sphaeroides* ΔbchJ/bciA double mutant
+   [source: PMID:25978726 "This suggests that the intrinsic a-COR present in the double mutant works as DVR, as previously reported912, instead of the deleted BciA."]
 
 The **polar-mutation hypothesis** named in this review's brief — that the original 4-vinyl
 reductase assignment rested on an insertion that was polar on downstream genes — I could not
@@ -101,27 +81,17 @@ the review.
 ## What BchJ positively does (still unresolved)
 
 - **Binds a Mg-tetrapyrrole, on the *R. capsulatus* protein itself.**
-  [PMID:20955518 "Purified recombinant Rhodobacter capsulatus BchJ and BchM were found to cause
-  a shift in the equilibrium amount of Mg-protoporphyrin IX formed in a magnesium chelatase
-  assay."] and [PMID:20955518 "BchJ bound magnesium-protoporphyrin IX or formed a ternary
-  complex with BchH and magnesium-protoporphyrin IX."] Stoichiometry:
-  [PMID:20955518 "Analysis of this shift revealed that it was always in a 1 : 1 ratio with
-  either of these proteins and the BchH subunit of the magnesium chelatase."] Proposed role:
-  [PMID:20955518 "These results suggest that BchJ may play a role as a general magnesium
-  porphyrin carrier, similar to one of the roles of GUN4 in oxygenic organisms."] Note the
-  authors' framing: [PMID:20955518 "BchJ may play a similar role to Gun4 in Rhodobacter, as it
-  has no currently assigned function in the established pathway."]
+  [source: PMID:20955518 "Purified recombinant Rhodobacter capsulatus BchJ and BchM were found to cause a shift in the equilibrium amount of Mg-protoporphyrin IX formed in a magnesium chelatase assay."] and [source: PMID:20955518 "BchJ bound magnesium-protoporphyrin IX or formed a ternary complex with BchH and magnesium-protoporphyrin IX."] Stoichiometry:
+  [source: PMID:20955518 "Analysis of this shift revealed that it was always in a 1 : 1 ratio with either of these proteins and the BchH subunit of the magnesium chelatase."] Proposed role:
+  [source: PMID:20955518 "These results suggest that BchJ may play a role as a general magnesium porphyrin carrier, similar to one of the roles of GUN4 in oxygenic organisms."] Note the
+  authors' framing: [source: PMID:20955518 "BchJ may play a similar role to Gun4 in Rhodobacter, as it has no currently assigned function in the established pathway."]
 - **Raises the effective throughput of the intrinsic COR.** In *R. sphaeroides*, an exogenous
   B. viridis BchYZ competes with the intrinsic enzyme only once BchJ is gone:
-  [PMID:25978726 "These results from the two mutants suggest that BchJ in R. sphaeroides
-  facilitates the catalytic activity of only the intrinsic a-COR."] The mechanism is explicitly
-  open: [PMID:25978726 "Further investigation is still needed to learn whether the exact
-  function of BchJ is as a substrate carrier, a scaffold protein to form tertiary complexes, or
-  a chaperon for pigment biosynthesis proteins."] and
-  [PMID:25978726 "Thus, the function of BchJ in BChl biosynthesis has been enigmatic."]
+  [source: PMID:25978726 "These results from the two mutants suggest that BchJ in R. sphaeroides facilitates the catalytic activity of only the intrinsic a-COR."] The mechanism is explicitly
+  open: [source: PMID:25978726 "Further investigation is still needed to learn whether the exact function of BchJ is as a substrate carrier, a scaffold protein to form tertiary complexes, or a chaperon for pigment biosynthesis proteins."] and
+  [source: PMID:25978726 "Thus, the function of BchJ in BChl biosynthesis has been enigmatic."]
 - The pathway-level membership is not in doubt:
-  [PMID:25978726 "BchJ is known to be involved in BChl biosynthesis, although how is still
-  unclear."]
+  [source: PMID:25978726 "BchJ is known to be involved in BChl biosynthesis, although how is still unclear."]
 
 ## GO term checks (QuickGO, 2026-11-01)
 

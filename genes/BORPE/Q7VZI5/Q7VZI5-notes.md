@@ -53,15 +53,13 @@ from the earlier ProtNLM-era deep research.
    rationale is recorded here instead. The activity is unresolved, not refuted.
 2. **GO:0019543 propionate catabolic process (NEW): withdrawn.** The
    methylcitrate-cycle isomerase role belongs to the paralog BP2370
-   [PMID:17567742 "Bacteria that use AcnD also require the function of the PrpF
-   protein"]. BP0922 is not in the prp cluster. Proposing the term would be a
+   [source: PMID:17567742 "Bacteria that use AcnD also require the function of the PrpF protein"]. BP0922 is not in the prp cluster. Proposing the term would be a
    paralog over-annotation.
 3. **GO:0005737 cytoplasm (NEW): kept.** I now support it with a hydropathy screen
    (no signal peptide or TM segment) rather than with deep-research prose.
 4. **GO:0016853 isomerase activity (NEW): added.** This activity is shared by
    every characterised member of the family, and Q7VZI5 retains the catalytic
-   residues [PMID:17567742 "Results from in vitro studies show that PrpF isomerizes
-   trans -aconitate to cis -aconitate."]. A narrower class is not warranted,
+   residues [source: PMID:17567742 "Results from in vitro studies show that PrpF isomerizes trans -aconitate to cis -aconitate."]. A narrower class is not warranted,
    because the family spans C=C delta-isomerases (5.3.3.x) and a keto-enol
    tautomerase (GalD, 5.3.2.x).
 

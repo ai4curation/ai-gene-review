@@ -15,14 +15,12 @@ Literature residue numbers are usually on the mature chain (His-223 = His420).
 
 ## What is established
 
-- Zinc metalloprotease with the thermolysin fold [PMID:1899664 "Pseudomonas
-  aeruginosa elastase (PAE) is a zinc metalloprotease with 301 amino acids."],
+- Zinc metalloprotease with the thermolysin fold [source: PMID:1899664 "Pseudomonas aeruginosa elastase (PAE) is a zinc metalloprotease with 301 amino acids."],
   28% identity to thermolysin, "the active site cleft is significantly more
   'open' in PAE than in thermolysin". UniProt: 1 Zn(2+) and 1 Ca(2+) per
   subunit; monomer; inhibited by phosphoramidon.
 - Catalysis and autoprocessing. Active-site His substitutions abolish activity
-  [PMID:1744034 "No proteolytic or elastolytic activities were detected in
-  extracts of E. coli cells containing the lasB mutant alleles."] and block
+  [source: PMID:1744034 "No proteolytic or elastolytic activities were detected in extracts of E. coli cells containing the lasB mutant alleles."] and block
   maturation, while mature elastase processes the mutant pro-enzymes in trans;
   "The present results confirm that His-223 is essential for elastase activity
   and provide evidence for autoproteolytic processing of proelastase."
@@ -31,7 +29,7 @@ Literature residue numbers are usually on the mature chain (His-223 = His420).
   CC:CATALYTIC ACTIVITY: "Hydrolysis of proteins including elastin, collagen
   types III and IV, fibronectin and immunoglobulin A, generally with bulky
   hydrophobic group at P1'." Maturation of pro-PaAP depends on LasB
-  [PMID:11533066 "a reaction that depended on elastase (LasB)"]; LasB also
+  [source: PMID:11533066 "a reaction that depended on elastase (LasB)"]; LasB also
   processes pro-CbpD [PMID:9642203 per UniProt].
 - Export and location. Secreted; "We demonstrate that the propeptide and the
   mature elastase are both secreted but that the propeptide is degraded
@@ -39,10 +37,7 @@ Literature residue numbers are usually on the mature chain (His-223 = His420).
   transport across the inner membrane and, in the periplasm, proelastase is
   further processed." UniProt: "Secreted in an Xcp-dependent fashion (a type II
   secretion pathway)."
-- Metal requirement for production. [PMID:1597429 "High levels of proteolytic
-  and elastolytic activity were exhibited by all strains when cultured in the
-  presence of both zinc and calcium, and this was associated with the
-  production of mature 33-kDa elastase and 21-kDa LasA."]
+- Metal requirement for production. [source: PMID:1597429 "High levels of proteolytic and elastolytic activity were exhibited by all strains when cultured in the presence of both zinc and calcium, and this was associated with the production of mature 33-kDa elastase and 21-kDa LasA."]
 - Virulence. Deletion in an early-persistence CF isolate reduces burden in a
   murine persistent-pneumonia model; "The zinc metalloprotease elastase B (also
   called LasB or pseudolysin) is the most abundant protease in the P."

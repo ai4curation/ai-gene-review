@@ -23,7 +23,7 @@ are copied verbatim from it. Chen & Beattie 2008 (PMID:18156257) full text could
 ### PseudoCAP rows on PA3933 citing PMID:21478341
 
 All four (GO:0005275, GO:0033265, GO:0042426, GO:0071475) describe BetT3 data: choline uptake, growth on
-choline, and the role at high osmolarity [PMID:21478341 "BetT3 was the major choline transporter under hyperosmolar conditions"].
+choline, and the role at high osmolarity [source: PMID:21478341 "BetT3 was the major choline transporter under hyperosmolar conditions"].
 They were attached to PA3933 instead of PA5291, apparently by a PA14-to-PAO1 locus mismapping. Verdict
 WRONG, CONFIRMED (full text read; sequence identity checked). Each row gets a PSEUDOCAP
 WRONG_GENE_PRODUCT defect (REPOINT to Q9HTR3). The mirror error, glycine betaine rows from PMID:18156257

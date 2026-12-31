@@ -10,7 +10,7 @@
   7-TM topology, periplasmic active site, Glu21/Ser27/Arg174), PMID:15919996
   (inner-membrane topology proteome).
 - Core: GO:0050380 in plasma membrane; process GO:0016094 added as NEW to match the
-  UppS step [PMID:15778224 "The enzyme function is to synthesize the carrier lipid"].
+  UppS step [source: PMID:15778224 "The enzyme function is to synthesize the carrier lipid"].
 - PAINT: PTN001255889 in PTHR30622 (GO:0050380, GO:0005886, GO:0000270), seeded only by
   P60932. P60932 is the reference protein of the PTHR30622 family review.
 - Open question: periplasm-facing active site vs. cytoplasmic de novo C55-PP; possible

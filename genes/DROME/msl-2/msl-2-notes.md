@@ -1,21 +1,21 @@
 # msl-2 (P50534) review notes
 
 ## Identity and regulation
-- RING-finger protein; male-specific; ectopic expression assembles MSL on female X. [PMID:7781064 "Ectopic expression of msl-2 in females results in the appearance of the other MSL dosage compensation regulators on the female X chromosomes and decreased female viability."]
+- RING-finger protein; male-specific; ectopic expression assembles MSL on female X. [source: PMID:7781064 "Ectopic expression of msl-2 in females results in the appearance of the other MSL dosage compensation regulators on the female X chromosomes and decreased female viability."]
 
 ## DNA recognition / targeting
-- CXC domain binds DNA [PMID:20139418 "We now show that recombinant MSL2, through its CXC domain, directly binds DNA with low nanomolar affinity."]
-- CXC recognizes MRE [PMID:25452275 "we identified the CXC domain of MSL2 specifically recognizing the MRE motif"]; PionX [PMID:27580037 "Specificity is provided by the CXC domain, which binds a novel motif defined by DNA sequence and shape."]
-- CLAMP interaction redundancy [PMID:31320325 "proper MSL2 positioning requires an interaction with either CLAMP or DNA to initiate dosage compensation in Drosophila males"]
+- CXC domain binds DNA [source: PMID:20139418 "We now show that recombinant MSL2, through its CXC domain, directly binds DNA with low nanomolar affinity."]
+- CXC recognizes MRE [source: PMID:25452275 "we identified the CXC domain of MSL2 specifically recognizing the MRE motif"]; PionX [source: PMID:27580037 "Specificity is provided by the CXC domain, which binds a novel motif defined by DNA sequence and shape."]
+- CLAMP interaction redundancy [source: PMID:31320325 "proper MSL2 positioning requires an interaction with either CLAMP or DNA to initiate dosage compensation in Drosophila males"]
 
 ## roX binding / condensates
-- [PMID:33208948 "roX non-coding RNAs and the MSL2 CTD form a stably condensed state"]
-- [PMID:23870142 "MLE RNA helicase and MSL2 ubiquitin ligase, bind evolutionarily conserved domains containing tandem stem-loops in roX1 and roX2 RNAs in vivo"]
+- [source: PMID:33208948 "roX non-coding RNAs and the MSL2 CTD form a stably condensed state"]
+- [source: PMID:23870142 "MLE RNA helicase and MSL2 ubiquitin ligase, bind evolutionarily conserved domains containing tandem stem-loops in roX1 and roX2 RNAs in vivo"]
 
 ## E3 ligase
-- [PMID:23084834 "MSL2 is an E3 ligase that ubiquitylates itself and the other associated components when their stoichiometry is unbalanced"]
-- H2B K34 [PMID:21726816 "MSL2, together with MSL1, has robust histone ubiquitylation activity that mainly targets nucleosomal H2B on lysine 34 (H2B K34ub)"]
-- MOF substrate [PMID:28510597 "MSL2 ubiquitylates itself as well as MOF, MSL1 and MSL3."]
+- [source: PMID:23084834 "MSL2 is an E3 ligase that ubiquitylates itself and the other associated components when their stoichiometry is unbalanced"]
+- H2B K34 [source: PMID:21726816 "MSL2, together with MSL1, has robust histone ubiquitylation activity that mainly targets nucleosomal H2B on lysine 34 (H2B K34ub)"]
+- MOF substrate [source: PMID:28510597 "MSL2 ubiquitylates itself as well as MOF, MSL1 and MSL3."]
 
 ## Curation decisions
 - DNA binding rows MODIFY -> GO:1990837 (already IDA).

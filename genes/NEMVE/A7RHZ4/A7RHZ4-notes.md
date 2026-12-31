@@ -13,25 +13,25 @@
 
 ## What is known
 
-- Nematostella has a single MyD88 homologue and a single TLR [PMID:17437634 "These include a single MyD88 homolog (NvMyD88) and a protein (NvTLR-1) clearly related to members of the Toll/TLR family (Figure 2)"];
-  confirmed across actiniarians [PMID:27806695 "vectensis and confirmed single copies of TLR and MyD88."].
+- Nematostella has a single MyD88 homologue and a single TLR [source: PMID:17437634 "These include a single MyD88 homolog (NvMyD88) and a protein (NvTLR-1) clearly related to members of the Toll/TLR family (Figure 2)"];
+  confirmed across actiniarians [source: PMID:27806695 "vectensis and confirmed single copies of TLR and MyD88."].
   MyD88 in these surveys is defined by death domain + TIR architecture
-  [PMID:27806695 "MyD88 was identified by searching for a TIR (or TIR_2) domain, along with a death domain (DD)."].
+  [source: PMID:27806695 "MyD88 was identified by searching for a TIR (or TIR_2) domain, along with a death domain (DD)."].
 - Nematostella also has IL-1R-like TIR proteins, which form a clade distinct from vertebrate IL-1Rs
-  [PMID:17437634 "In the phylogenetic analysis based on TIR domains the Nematostella IL-1R-like proteins form a clade distinct from both the MyD88 and Toll/TLR types (Figure 3)"].
+  [source: PMID:17437634 "In the phylogenetic analysis based on TIR domains the Nematostella IL-1R-like proteins form a clade distinct from both the MyD88 and Toll/TLR types (Figure 3)"].
   There is no IL-1 cytokine in cnidarians to my knowledge (not sourced; not used for any annotation), so
   IL-1-mediated signalling terms should not transfer.
 - The Nv-TLR TIR domain binds human MYD88 and MAL, and Nv-TLR activates NEMO-dependent NF-kappaB in
   HEK293 cells, responding to heat-killed Vibrio coralliilyticus and flagellin
-  [PMID:29109290 "we show that the intracellular Toll/IL-1 receptor (TIR) domain of Nv-TLR can interact with the human TLR adapter proteins MAL and MYD88"],
-  [PMID:29109290 "Neither Nv-TLR nor Hu-TLR4 activated the NF-κB–site luciferase reporter in 293 cells in which NEMO expression was genetically ablated"].
+  [source: PMID:29109290 "we show that the intracellular Toll/IL-1 receptor (TIR) domain of Nv-TLR can interact with the human TLR adapter proteins MAL and MYD88"],
+  [source: PMID:29109290 "Neither Nv-TLR nor Hu-TLR4 activated the NF-κB–site luciferase reporter in 293 cells in which NEMO expression was genetically ablated"].
   This is evidence about the receptor with human adaptors; NvMyD88 itself was not tested.
-- Coral (Orbicella) TLR TIR binds human MYD88 [PMID:29080785 "it can interact in vitro with the human TLR4 adapter MYD88"].
+- Coral (Orbicella) TLR TIR binds human MYD88 [source: PMID:29080785 "it can interact in vitro with the human TLR4 adapter MYD88"].
 - Hydra MyD88 knockdown: role in bacterial colonisation and defence against Pseudomonas - the only
   in vivo cnidarian MyD88 loss-of-function evidence
-  [PMID:23112184 "we use a MyD88 loss-of-function approach in Hydra to demonstrate that recognition of bacteria is an ancestral function of TLR signaling"].
+  [source: PMID:23112184 "we use a MyD88 loss-of-function approach in Hydra to demonstrate that recognition of bacteria is an ancestral function of TLR signaling"].
 - Nv-NF-kappaB is p50/p52-like, lacks C-terminal IkappaB-like repeats; separate IkappaB genes exist
-  [PMID:17120026 "Nv-NF-kappaB lacks the C-terminal IkappaB-like sequences present in all other NF-kappaB proteins"].
+  [source: PMID:17120026 "Nv-NF-kappaB lacks the C-terminal IkappaB-like sequences present in all other NF-kappaB proteins"].
   Nematostella NF-kappaB linked to immunity (starvation reduces NF-kappaB and increases P. aeruginosa
   susceptibility, PMID:37420095).
 

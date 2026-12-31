@@ -4,8 +4,7 @@
 
 ERG8 is Candida albicans phosphomevalonate kinase, the GHMP-family enzyme that
 phosphorylates 5-phosphomevalonate to 5-diphosphomevalonate in the mevalonate
-pathway [PMID:11243736 "Phosphomevalonate kinase (PMK; EC 2.7.4.2) catalyzes
-the phosphorylation of 5-phosphomevalonate into 5-diphosphomevalonate"].
+pathway [source: PMID:11243736 "Phosphomevalonate kinase (PMK; EC 2.7.4.2) catalyzes the phosphorylation of 5-phosphomevalonate into 5-diphosphomevalonate"].
 
 The PTHR31814 family review is the right frame for the IBA rows. PTN001274235
 places phosphomevalonate kinase activity and IPP biosynthesis on the

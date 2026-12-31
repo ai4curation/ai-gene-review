@@ -16,11 +16,11 @@ biochemistry is on strain Marburg (now *M. marburgensis*) and *M. wolfeii*.
 
 ## CO2-reducing half: FwdB(D) is a W-formate dehydrogenase module
 
-- [PMID:27846502 "Catalysis is separately performed by subunits FwdBD (FwdB and FwdD), which are related to tungsten-containing formate dehydrogenase, and subunit FwdA, a binuclear metal center carrying amidohydrolase."]
-- [PMID:27846502 "CO2 is first reduced to formate in FwdBD, which then diffuses through a 43-angstrom-long tunnel to FwdA, where it condenses with methanofuran to formyl-methanofuran."]
-- FwdD is the "cap" domain, separate from FwdB: [PMID:30120799 "The most important variation in these structures is that the contiguous C‐terminal “cap” domain (in blue ) found in the first three proteins exists as a separate FwdD subunit in the T. wolfeii enzyme."]
-- Sequence motifs: [PMID:8575452 "FwdB was found to contain sequence motifs characteristic for molybdopterin-dinucleotide-containing enzymes indicating that this subunit harbors the active site."]
-- Fmd counterpart: [PMID:8954165 "The fmdB gene was found to encode the molybdopterin-dinucleotide-binding subunit harboring the enzyme's active site; FmdB is thus functionally equivalent to FwdB."] (Mo isoenzyme FmdB is a separate gene, MTH_917-919 cluster; not this entry.)
+- [source: PMID:27846502 "Catalysis is separately performed by subunits FwdBD (FwdB and FwdD), which are related to tungsten-containing formate dehydrogenase, and subunit FwdA, a binuclear metal center carrying amidohydrolase."]
+- [source: PMID:27846502 "CO2 is first reduced to formate in FwdBD, which then diffuses through a 43-angstrom-long tunnel to FwdA, where it condenses with methanofuran to formyl-methanofuran."]
+- FwdD is the "cap" domain, separate from FwdB: [source: PMID:30120799 "The most important variation in these structures is that the contiguous C‐terminal ... cap ... domain (in blue ) found in the first three proteins exists as a separate FwdD subunit in the T. wolfeii enzyme."]
+- Sequence motifs: [source: PMID:8575452 "FwdB was found to contain sequence motifs characteristic for molybdopterin-dinucleotide-containing enzymes indicating that this subunit harbors the active site."]
+- Fmd counterpart: [source: PMID:8954165 "The fmdB gene was found to encode the molybdopterin-dinucleotide-binding subunit harboring the enzyme's active site; FmdB is thus functionally equivalent to FwdB."] (Mo isoenzyme FmdB is a separate gene, MTH_917-919 cluster; not this entry.)
 
 So FwdB enables the formate dehydrogenase-type reaction (CO2 + 2e- + 2H+ = formate) and
 contributes_to the overall EC 1.2.7.12 activity (pattern 16), which needs FwdA. GO has only
@@ -30,8 +30,8 @@ generic "formate dehydrogenase activity" term is proposed.
 
 ## Metal / cofactor (pattern 17)
 
-- Tungsten is held by a pterin cofactor, not as a free ion: [PMID:8161283 "to contain per mol 0.4 mol tungsten, < 0.05 mol molybdenum, 8 mol non-heme iron, 8 mol acid-labile sulfur and molybdopterin guanine dinucleotide."] (W isoenzyme, strain Marburg).
-- Review: [PMID:30120799 "the metal coordinated to two equivalents of a pyranopterin‐containing cofactor that chelates the metal via an enedithiolate side chain."] and [PMID:30120799 "both Mo‐ and W‐containing enzymes have cysteine coordinated to the metal."]
+- Tungsten is held by a pterin cofactor, not as a free ion: [source: PMID:8161283 "to contain per mol 0.4 mol tungsten, < 0.05 mol molybdenum, 8 mol non-heme iron, 8 mol acid-labile sulfur and molybdopterin guanine dinucleotide."] (W isoenzyme, strain Marburg).
+- Review: [source: PMID:30120799 "the metal coordinated to two equivalents of a pyranopterin‐containing cofactor that chelates the metal via an enedithiolate side chain."] and [source: PMID:30120799 "both Mo‐ and W‐containing enzymes have cysteine coordinated to the metal."]
 - Bioinformatics (file:METTH/MTH_1559/MTH_1559-bioinformatics/RESULTS.md): M. wolfeii FwdB
   (5T5I chain B) 97.9% identical to O27601; W ligand Cys118 maps to Cys123 of O27601; the
   single [4Fe-4S] cluster ligands Cys9/12/16/35 map to Cys14/17/21/40.

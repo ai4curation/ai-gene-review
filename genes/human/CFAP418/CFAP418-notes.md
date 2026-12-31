@@ -21,28 +21,28 @@
 3. **Bardet-Biedl syndrome 21 (BBS21)** [MIM:617406]
    - Syndromic ciliopathy
    - Features: retinal degeneration, obesity, polydactyly, renal malformations, intellectual disability
-   - First functional evidence from zebrafish studies [PMID:27008867 "C8orf37 knockdown reproduced cardinal BBS phenotypes"]
+   - First functional evidence from zebrafish studies [source: file:human/CFAP418/CFAP418-deep-research.md "C8orf37 knockdown reproduced cardinal BBS phenotypes"] (PMID:27008867)
 
 ## Key Pathogenic Variants
-- **R177W**: Associated with CORD16 and BBS21 [PMID:22177090 "c.529C>T [p.Arg177Trp]"; PMID:36233334 "does not affect interaction with FAM161A"]
-- **Q182R**: Associated with RP64 [PMID:22177090 "c.545A>G [p.Gln182Arg]"; PMID:36233334 "does not affect interaction with FAM161A"]
-- **L166***: Nonsense mutation in RP patient [PMID:22177090 "c.497T>A [p.Leu166(∗)]"]
-- **c.156-2A>G**: Splice site mutation, associated with postaxial polydactyly [PMID:22177090 "two CRD siblings with the c.156−2A>G mutation also showed unilateral postaxial polydactyly"]
+- **R177W**: Associated with CORD16 and BBS21 [source: PMID:22177090 "c.529C>T [p.Arg177Trp]"] [source: file:human/CFAP418/CFAP418-uniprot.txt "does not affect interaction with FAM161A"] (PMID:36233334)
+- **Q182R**: Associated with RP64 [source: PMID:22177090 "c.545A>G [p.Gln182Arg]"] [source: file:human/CFAP418/CFAP418-uniprot.txt "does not affect interaction with FAM161A"] (PMID:36233334)
+- **L166***: Nonsense mutation in RP patient [source: PMID:22177090 "c.497T>A [p.Leu166(∗)]"]
+- **c.156-2A>G**: Splice site mutation, associated with postaxial polydactyly [source: PMID:22177090 "two CRD siblings with the c.156−2A>G mutation also showed unilateral postaxial polydactyly"]
 
 ## Protein Localization
-- **Primary cilium base**: Localized at basal body/transition zone in RPE1 cells [PMID:22177090 "C8orf37 localization at the base of the primary cilium of human retinal pigment epithelium cells"]
-- **Photoreceptor connecting cilium**: Enriched at junction between inner and outer segments [PMID:22177090 "at the base of connecting cilia of mouse photoreceptors"]
-- **Photoreceptor inner segment**: Present throughout inner segment [PMID:36233334 "C8orf37 immunoreactivity was enriched at the inner segment, including the ciliary base"]
+- **Primary cilium base**: Localized at basal body/transition zone in RPE1 cells [source: PMID:22177090 "C8orf37 localization at the base of the primary cilium of human retinal pigment epithelium cells"]
+- **Photoreceptor connecting cilium**: Enriched at junction between inner and outer segments [source: PMID:22177090 "at the base of connecting cilia of mouse photoreceptors"]
+- **Photoreceptor inner segment**: Present throughout inner segment [source: PMID:36233334 "C8orf37 immunoreactivity was enriched at the inner segment, including the ciliary base"]
 - **Cytoplasm**: Diffuse cytoplasmic localization also observed
 - **NOT in outer segment**: Absent from photoreceptor outer segment itself
 
 ## Protein Interactions
 ### FAM161A Interaction
-- **Direct interaction confirmed**: Y2H, co-IP, proximity ligation assays [PMID:36233334 "C8orf37 interacted with FAM161A"]
+- **Direct interaction confirmed**: Y2H, co-IP, proximity ligation assays [source: PMID:36233334 "C8orf37 interacted with FAM161A"]
 - **Interaction domains**:
-  - CFAP418 N-terminus (aa 1-75) required for binding [PMID:36233334 "N-terminal aa 1–75 region on C8orf37 was sufficient and required for its interaction with FAM161A"]
-  - FAM161A UPF0564 domain (aa 341-517) [PMID:36233334 "aa 341–517 of FAM161A were sufficient for interaction with C8orf37"]
-- **Pathogenic mutations do not disrupt interaction**: R177W and Q182R maintain FAM161A binding [PMID:36233334 "these mutations did not affect interactions between C8orf37 and FAM161A"]
+  - CFAP418 N-terminus (aa 1-75) required for binding [source: PMID:36233334 "N-terminal aa 1–75 region on C8orf37 was sufficient and required for its interaction with FAM161A"]
+  - FAM161A UPF0564 domain (aa 341-517) [source: PMID:36233334 "aa 341–517 of FAM161A were sufficient for interaction with C8orf37"]
+- **Pathogenic mutations do not disrupt interaction**: R177W and Q182R maintain FAM161A binding [source: PMID:36233334 "these mutations did not affect interactions between C8orf37 and FAM161A"]
 
 ### Other Interactions
 - **CAPNS1**: Calpain small subunit 1 (IntAct database)
@@ -58,7 +58,7 @@
 ### Zebrafish Knockdown
 - Visual impairment
 - Kupffer's vesicle defects (ciliary organ)
-- Delayed retrograde intraflagellar transport [PMID:27008867 "defects in retrograde melanosome transport"]
+- Delayed retrograde intraflagellar transport [PMID:27008867; not found word for word in our copy: defects in retrograde melanosome transport]
 - Left-right asymmetry defects
 
 ## Molecular Function

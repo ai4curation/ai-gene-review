@@ -46,7 +46,7 @@ hydrolase or a urea amidolyase. Those names come from domain homology (Pfam CT_A
   - PxpB/PxpC are homologous to the "allophanate hydrolase subunit 1/2" domains.
   - Allophanate hydrolase activity has been shown only for a fused PxpBC homolog that clusters with
     urea carboxylase (as stated in PMID:28830929).
-  - The fused PxpBC TTHA0988 was "incorrectly annotated as an allophanate hydrolase" (PMID:21245531).
+  - The fused PxpBC TTHA0988 was [source: PMID:21245531 "incorrectly annotated as an allophanate hydrolase"].
   - PP_4575 has no biotin carboxylase or biotin-carrier domain.
   - The context (pxpA neighbour, pyroglutamate phenotype, no urea phenotype, no urea carboxylase in
     KT2440) all points to 5-oxoprolinase.

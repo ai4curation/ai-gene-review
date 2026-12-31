@@ -27,7 +27,7 @@ PMID:22214848 abstract only, PMID:18614015), the UniProt record and the GOA rows
 
 Mouse (experimental):
 - Pnkd is neuronal and widely expressed in brain; one isoform is membrane-associated
-  [PMID:22214848 "One PNKD isoform is a membrane-associated protein."] (abstract only).
+  [source: PMID:22214848 "One PNKD isoform is a membrane-associated protein."] (abstract only).
 - Pnkd mutant knock-in/transgenic mice show reduced striatal extracellular dopamine and
   enhanced dopamine release on caffeine/ethanol [PMID:22214848]. These are organismal/circuit
   phenotypes; the IMP rows (regulation of dopaminergic transmission, dopamine metabolism,
@@ -35,20 +35,14 @@ Mouse (experimental):
 - Pnkd-L co-immunoprecipitates RIM1 and RIM2 from mouse frontal cortex; Pnkd localises to
   presynaptic terminals by immunogold EM, absent in Pnkd-/-; RIM1/2 levels reduced in Pnkd-/-
   cortex; Pnkd-/- has weaker synaptic strength and increased paired-pulse facilitation
-  [PMID:25730884 "We then used a nonspecific anti-RIM antibody and confirmed that both RIM1 and
-  RIM2 were pulled down by Pnkd from wild-type but not Pnkd −/− mouse frontal cortex
-  homogenates"].
+  [source: PMID:25730884 "We then used a nonspecific anti-RIM antibody and confirmed that both RIM1 and RIM2 were pulled down by Pnkd from wild-type but not Pnkd −/− mouse frontal cortex homogenates"].
 - Overexpressed (human) PNKD suppresses synaptic vesicle exocytosis in cultured hippocampal
-  neurons [PMID:25730884 "Overexpressed PNKD protein suppresses release, and mutant PNKD protein
-  is less effective than wild-type at inhibiting exocytosis."]. Note the tension with the KO,
+  neurons [source: PMID:25730884 "Overexpressed PNKD protein suppresses release, and mutant PNKD protein is less effective than wild-type at inhibiting exocytosis."]. Note the tension with the KO,
   which also weakens synaptic strength; the authors attribute the KO effect to RIM
   destabilisation.
-- Pnkd KO and mutant transgenic cortex have ~20% lower glutathione [PMID:21487022 "Figure 6B
-  shows that KO and mut-Tg mice have significantly lower glutathione levels (∼20% lower) in the
-  frontal cortex compared with WT littermates"].
+- Pnkd KO and mutant transgenic cortex have ~20% lower glutathione [source: PMID:21487022 "Figure 6B shows that KO and mut-Tg mice have significantly lower glutathione levels (∼20% lower) in the frontal cortex compared with WT littermates"].
 - MitoCarta mass-spec (mouse tissues) detects Pnkd in mitochondria; per PMID:21487022 the
-  peptides support the short isoform [PMID:21487022 "there was strong support for the short
-  isoform to be localized to mitochondria"].
+  peptides support the short isoform [source: PMID:21487022 "there was strong support for the short isoform to be localized to mitochondria"].
 
 Human (experimental, transferable via 1:1 orthology in the same PANTHER subfamily):
 - Purified human PNKD-L hydrolyses S-D-lactoylglutathione at an "extremely low but consistent"

@@ -10,35 +10,21 @@
 - `just deep-research-openscientist human GRIN1` was run as a substitute and finished after the verdicts
   were drafted (`GRIN1-deep-research-openscientist.md`). It was read as a cross-check. It agrees with the
   review on every point compared and changed no verdict. It supplied one extra citation for the glutamate
-  binding removal [PMID:12805203 "NMDA receptors require both glycine and glutamate for activation with NR1
-  and NR2 forming glycine and glutamate sites, respectively"]. Its quote attributed to PMID:9089692 is not in
+  binding removal [source: PMID:12805203 "NMDA receptors require both glycine and glutamate for activation with NR1 and NR2 forming glycine and glutamate sites, respectively"]. Its quote attributed to PMID:9089692 is not in
   that paper's abstract, so it was not used; its other citations were not checked.
 - No provider deep-research file was written by hand.
 
 ### What the gene does
 
-- Human NMDAR1 expressed in oocytes has the properties of the NMDA receptor [PMID:7679115 "Expression in
-  Xenopus oocytes demonstrated that the single protein encoded by the cloned cDNA possesses the
-  electrophysiological and pharmacological properties characteristic of the NMDA receptor, including Ca2+
-  permeability, voltage-dependent Mg2+ block, and inhibition by selective antagonists such as Zn2+ and
-  channel blockers"].
-- Currents need glycine [PMID:7685113 "Oocytes injected with cRNA synthesized from the hNR1 cDNA express
-  glutamate and NMDA-activated currents in the presence of glycine"].
+- Human NMDAR1 expressed in oocytes has the properties of the NMDA receptor [source: PMID:7679115 "Expression in Xenopus oocytes demonstrated that the single protein encoded by the cloned cDNA possesses the electrophysiological and pharmacological properties characteristic of the NMDA receptor, including Ca2+ permeability, voltage-dependent Mg2+ block, and inhibition by selective antagonists such as Zn2+ and channel blockers"].
+- Currents need glycine [source: PMID:7685113 "Oocytes injected with cRNA synthesized from the hNR1 cDNA express glutamate and NMDA-activated currents in the presence of glycine"].
 - GluN1 carries the glycine site, GluN2 the glutamate site [UniProt Q05586 DOMAIN, "The ligand-binding
   domain (LBD) binds to glycine (GluN1 and GluN3 subunits) and glutamate (GluN2 subunits) and control
   opening of the channel gate"].
-- Receptors are heterotetramers [PMID:36309015 "NMDARs are glycine- and glutamate-gated ion channels that
-  exist as heterotetramers composed of obligatory GluN1 and GluN2(A-D) and/or GluN3(A-B)"].
-- With GluN3, GluN1 forms glycine-gated channels [PMID:38598639 "Uniquely, NMDARs composed of GluN1 and
-  GluN3 are activated exclusively by glycine"; PMID:11823786 "NR3A or NR3B co-assembles with NR1 to form
-  excitatory glycine receptors that are unaffected by glutamate or NMDA"].
-- GluN1 is needed for GluN2 ER exit and depends on GluN2 for synaptic accumulation [PMID:15317856
-  "GluRepsilon/NR2 subunits strictly require the GluRzeta1/NR1 subunit to exit from endoplasmic reticulum
-  (ER) to the cell surface in vitro and to the postsynapse in vivo"; "the GluRzeta1 subunit, by itself, is
-  virtually unable to accumulate at postsynaptic sites, regardless of C-terminal forms"].
-- CA1-specific deletion in mouse removes NMDA currents, LTP and spatial memory [PMID:8980238 "Adult mice
-  lack NMDA receptor-mediated synaptic currents and long-term potentiation in the CA1 synapses and exhibit
-  impaired spatial memory but unimpaired nonspatial learning"].
+- Receptors are heterotetramers [source: PMID:36309015 "NMDARs are glycine- and glutamate-gated ion channels that exist as heterotetramers composed of obligatory GluN1 and GluN2(A-D) and/or GluN3(A-B)"].
+- With GluN3, GluN1 forms glycine-gated channels [source: PMID:38598639 "Uniquely, NMDARs composed of GluN1 and GluN3 are activated exclusively by glycine"] [source: PMID:11823786 "NR3A or NR3B co-assembles with NR1 to form excitatory glycine receptors that are unaffected by glutamate or NMDA"].
+- GluN1 is needed for GluN2 ER exit and depends on GluN2 for synaptic accumulation [source: PMID:15317856 "GluRepsilon/NR2 subunits strictly require the GluRzeta1/NR1 subunit to exit from endoplasmic reticulum (ER) to the cell surface in vitro and to the postsynapse in vivo"] [source: PMID:15317856 "the GluRzeta1 subunit, by itself, is virtually unable to accumulate at postsynaptic sites, regardless of C-terminal forms"].
+- CA1-specific deletion in mouse removes NMDA currents, LTP and spatial memory [source: PMID:8980238 "Adult mice lack NMDA receptor-mediated synaptic currents and long-term potentiation in the CA1 synapses and exhibit impaired spatial memory but unimpaired nonspatial learning"].
 
 ### Decisions worth a second look
 
@@ -52,9 +38,7 @@
    same paper is also functional (glycine EC50 0.45 uM, block by 7-chlorokynurenate) but is kept, because
    glycine binding by GluN1 is confirmed structurally.
    An OpenScientist hypothesis run (2026-11-11, `GRIN1-hypotheses/homomeric-glun1-oocyte-currents-need-xenopus-glun2/`)
-   confirmed the removal with direct evidence [PMID:16641235 "binding of glutamate to NR1 was not detectable
-   even at a 300 mm concentration"; PMID:16214956 "In HEK293 cells, we did not get receptor response unless
-   an NR2 subunit was coexpressed"]. It also refuted my first-draft explanation that the GluN1-alone oocyte
+   confirmed the removal with direct evidence [source: PMID:16641235 "binding of glutamate to NR1 was not detectable even at a 300 mm concentration"] [source: PMID:16214956 "In HEK293 cells, we did not get receptor response unless an NR2 subunit was coexpressed"]. It also refuted my first-draft explanation that the GluN1-alone oocyte
    currents come from an endogenous Xenopus GluN2 partner: the named candidate XenU1 was experimentally
    excluded [PMID:11809857] and is a kainate-binding protein, not a GluN2. The reason text was corrected to
    drop that mechanism; the origin of those currents is left as unresolved.
@@ -62,10 +46,9 @@
    ARUK-UCL/BHF-UCL. The mouse IDA cites PMID:21795692 (Shank3 and mGluR5); the full text does not contain
    the word propylene.
 3. **NOT cellular response to amyloid-beta (IGI, PMID:21883149): MARK_AS_OVER_ANNOTATED.** The negative
-   result is real [PMID:21883149 "Also globulomer Aβ had no effect on glutamate-induced NMDA currents"] but
+   result is real [source: PMID:21883149 "Also globulomer Aβ had no effect on glutamate-induced NMDA currents"] but
    comes from one oligomer preparation on recombinant receptors in oocytes.
-4. **amyloid-beta binding (ISS from rat): MARK_AS_OVER_ANNOTATED** [PMID:17308309 "ADDLs bind to or in close
-   proximity to NMDA-Rs, triggering neuronal damage through NMDA-R-dependent calcium flux"].
+4. **amyloid-beta binding (ISS from rat): MARK_AS_OVER_ANNOTATED** [source: PMID:17308309 "ADDLs bind to or in close proximity to NMDA-Rs, triggering neuronal damage through NMDA-R-dependent calcium flux"].
 5. **calcium ion binding (ISS from mouse): UNDECIDED.** Donor PMID:15663482 is abstract-only and shows a
    Ca2+/calmodulin dependence, not Ca2+ binding by NR1.
 
@@ -96,8 +79,7 @@ cited as `file:` references with `reference_review`, and most of their other cit
 8. **ER membrane (Reactome TAS x4): MARK_AS_OVER_ANNOTATED** (changed from KEEP_AS_NON_CORE on 2026-11-10
    after review by the user). GluN1 does not function in the ER; the rows describe assembly and transit.
    No checked source shows endogenous GluN1 residing in neuronal ER, and unassembled GluN1 did not
-   accumulate there in GluN2-deficient cerebellum [PMID:15317856 "The loss was not accompanied by decreased
-   transcription and translation levels, increased extrasynaptic labeling, or ER accumulation"]. Not REMOVE,
+   accumulate there in GluN2-deficient cerebellum [source: PMID:15317856 "The loss was not accompanied by decreased transcription and translation levels, increased extrasynaptic labeling, or ER accumulation"]. Not REMOVE,
    because the location is true during biosynthesis and the Reactome statements are not wrong
    (projects/ORGANELLES.md rule 7). A primary paper showing an endogenous ER pool would justify
    KEEP_AS_NON_CORE.

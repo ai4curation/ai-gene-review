@@ -122,6 +122,10 @@ class OakGoProcessGraph:
     )
     _PARENTS = f"SELECT object FROM edge WHERE subject = :term AND predicate = '{IS_A}'"
 
+    _SUBSET = (
+        "SELECT subject FROM statements WHERE predicate = 'oio:inSubset' "
+        "AND object = :term"
+    )
     _LABEL = "SELECT value FROM rdfs_label_statement WHERE subject = :term"
 
     def __init__(self, adapter_string: str | None):
@@ -170,6 +174,11 @@ class OakGoProcessGraph:
     def parents(self, curie: str) -> frozenset[str]:
         """Direct is-a parents."""
         return self._objects(self._PARENTS, curie)
+
+    @lru_cache(maxsize=8)
+    def subset_members(self, subset: str) -> frozenset[str]:
+        """Terms tagged with a GO subset such as ``goslim_generic``."""
+        return self._objects(self._SUBSET, f"obo:go#{subset}")
 
     @lru_cache(maxsize=65536)
     def label(self, curie: str) -> str | None:

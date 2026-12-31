@@ -15,11 +15,7 @@ generic hydrolase term, and UniProt-SubCell nucleus. UniProt has no PANTHER
 family for this entry.
 
 Aswale, Kashyap and Deshmukh characterized the Toxoplasma capping apparatus and
-identified the three separate enzymes as TgCet, TgCeg and TgCmt [PMID:40595475
-RNA triphosphatase-mediated mRNA capping is essential for maintaining
-transcript homeostasis and the survival of Toxoplasma gondii., "The identified
-candidate Toxoplasma RNA triphosphatase, guanylyltransferase, and guanine-N7
-methyltransferase were named TgCet"]. The recombinant TgCet assays support the
+identified the three separate enzymes as TgCet, TgCeg and TgCmt [source: PMID:40595475 "The identified candidate Toxoplasma RNA triphosphatase, guanylyltransferase, and guanine-N7 methyltransferase were named TgCet"] (RNA triphosphatase-mediated mRNA capping is essential for maintaining transcript homeostasis and the survival of Toxoplasma gondii). The recombinant TgCet assays support the
 EC-derived `mRNA 5'-triphosphate monophosphatase activity`: full-length TgCet
 released phosphate from NTPs in a manganese-dependent assay that was ineffective
 at 5 mM magnesium, lost most ATPase activity after E366A/E726A mutation of

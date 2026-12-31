@@ -8,10 +8,10 @@ retrieved through the PubMed MCP and cached with `just fetch-pmid`.
 
 ## Function
 
-- MT-ND5 encodes a core subunit of Complex I [file:human/MT-ND5/MT-ND5-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
+- MT-ND5 encodes a core subunit of Complex I [source: file:human/MT-ND5/MT-ND5-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
 - The membrane arm includes "three homologous antiporter-like subunits (ALS), ND2/NuoN, ND4/NuoM and ND5/NuoL, containing 14 conserved transmembrane helices (TM) each" [PMID:36920092]. The proposed mechanism ends in "proton expulsion from the distal antiporter-like subunit" [PMID:36920092].
 - Each of the four pumping units has "a proton-uptake and a proton-exit half-channel" [PMID:32747785].
-- Human cell lines lacking ND5 lose membrane association of the 24 kDa subunit [PMID:15250827 "However, in cells lacking ND4 or ND5, very low amounts of 24 kDa subunit were found associated with the membranes"], and the ND subunits "are essential for NADH:ubiquinone oxidoreductase activity" [PMID:15250827].
+- Human cell lines lacking ND5 lose membrane association of the 24 kDa subunit [source: PMID:15250827 "However, in cells lacking ND4 or ND5, very low amounts of 24 kDa subunit were found associated with the membranes"], and the ND subunits "are essential for NADH:ubiquinone oxidoreductase activity" [PMID:15250827].
 
 ## Curation decisions
 

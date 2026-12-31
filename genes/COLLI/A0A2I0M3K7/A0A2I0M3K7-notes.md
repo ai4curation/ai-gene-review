@@ -9,10 +9,10 @@ ProtNLM2 output was not opened or used. Evidence used: UniProt record, PANTHER/P
 ### Identity: truncated gene model
 - 142 aa, unreviewed TrEMBL, from unassembled WGS contig AKCR02000043 (PE 3).
 - Aligns to human TRUB2 (331 aa) residues 178-307 at 72.7% identity; pigeon Met1 = human Met178
-  [file:COLLI/A0A2I0M3K7/A0A2I0M3K7-bioinformatics/RESULTS.md "Pigeon Met1 corresponds to human TRUB2 Met178"].
+  [source: file:COLLI/A0A2I0M3K7/A0A2I0M3K7-bioinformatics/RESULTS.md "Pigeon Met1 corresponds to human TRUB2 Met178"].
 - Missing human residues 1-177, which include the catalytic nucleophile D98 (UniProt O95900
   ACT_SITE 98; maps to E. coli TruB D48) and the predicted transit peptide (1-10)
-  [file:COLLI/A0A2I0M3K7/A0A2I0M3K7-bioinformatics/RESULTS.md "so A0A2I0M3K7 lacks the catalytic aspartate"].
+  [source: file:COLLI/A0A2I0M3K7/A0A2I0M3K7-bioinformatics/RESULTS.md "so A0A2I0M3K7 lacks the catalytic aspartate"].
 - No full-length pigeon TRUB2 entry exists in UniProt (gene:TRUB2 AND organism_id:8932 returns
   only this accession), so there is no same-gene canonical product to review.
 

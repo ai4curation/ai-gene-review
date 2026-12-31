@@ -5,9 +5,9 @@
 Q88IT6 (PP_2913) is one of two KT2440 ALAD-family proteins assigned EC 4.2.1.24.
 UniProt supports porphobilinogen synthase activity, two predicted Schiff-base
 lysines, a predicted catalytic zinc triad, and a separate magnesium-binding site
-[file:PSEPK/hemB/hemB-uniprot.txt "RecName: Full=Delta-aminolevulinic acid dehydratase"]
-[file:PSEPK/hemB/hemB-uniprot.txt 'ligand_note="catalytic"']
-[file:PSEPK/hemB/hemB-uniprot.txt 'ligand="Mg(2+)"'].
+[source: file:PSEPK/hemB/hemB-uniprot.txt "RecName: Full=Delta-aminolevulinic acid dehydratase"]
+[source: file:PSEPK/hemB/hemB-uniprot.txt "catalytic"] ('ligand_note=)
+[source: file:PSEPK/hemB/hemB-uniprot.txt "Mg(2+)"] ('ligand=).
 These are sequence/rule-based assignments rather than direct KT2440 biochemistry.
 
 ## OpenScientist assessment

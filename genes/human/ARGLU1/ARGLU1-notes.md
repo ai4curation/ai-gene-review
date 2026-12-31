@@ -1,7 +1,7 @@
 # ARGLU1 (human, Q9NWB6) — review notes
 
 Working notes for the GO annotation review. Provenance is inline as
-`[PMID:xxxxxx "verbatim supporting text"]`. Computed claims point at
+`[source: PMID:xxxxxx "verbatim supporting text"]`. Computed claims point at
 [`ARGLU1-bioinformatics/RESULTS.md`](ARGLU1-bioinformatics/RESULTS.md) and the
 JSON artefacts beside it.
 

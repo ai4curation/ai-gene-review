@@ -36,11 +36,10 @@ and facilitates the movement of preproteins into the translocation pore"*
 - **Presequence (targeting-sequence) receptor.** TOM20 and TOM22 recognize the N-terminal
   amphipathic targeting presequences of preproteins; TOM22 has both a *cis* (cytosolic) and
   a higher-affinity *trans* (IMS) presequence-binding site, and hands substrates to the
-  TIM23 inner-membrane translocase. [PMID:35733257 "Tom20 and Tom22 are involved in
-  targeting signal recognition during protein import"] (human TOM cryo-EM, Su et al. 2022).
+  TIM23 inner-membrane translocase. [source: PMID:35733257 "Tom20 and Tom22 are involved in targeting signal recognition during protein import"] (human TOM cryo-EM, Su et al. 2022).
 - **Chaperone-like activity.** The cytosolic domain of mammalian Tom20/Tom22 suppresses
   aggregation of unfolded preprotein substrates, keeping them import-competent.
-  [PMID:14699115 "Tom20 and Tom22 have chaperone-like activity"] (Yano et al. 2004).
+  [source: PMID:14699115 "Tom20 and Tom22 have chaperone-like activity"] (Yano et al. 2004).
 - **Structural organizer / scaffold.** Two TOM22 molecules sit between the two TOM40
   β-barrels in the dimeric TOM core, tethering and stabilizing the complex (structural work
   in yeast/human; falcon report). TOM22 is one of the most ancient TOM subunits — the
@@ -58,45 +57,33 @@ no characterized null allele exist.
 1. **Billing, Kao & Naredi 2011 (PMID:21264209)** — the primary functional paper. RNAi of
    *tomm-22* (as well as *tomm-20*) induces the mitochondrial unfolded protein response and
    causes a DAF-28/insulin secretion defect, but is milder than *tomm-40*:
-   - [PMID:21264209 "RNAi against either tomm-20 or tomm-22 induced the mitochondrial
-     unfolded protein response, indicating a perturbed mitochondrial protein handling"]
-   - [PMID:21264209 "inactivation of tomm-20 or tomm-22 caused a defect in DAF-28 secretion"]
-   - [PMID:21264209 "did not produce the highly penetrant larval arrest phenotype seen in
-     tomm-40(RNAi) worms"]
+   - [source: PMID:21264209 "RNAi against either tomm-20 or tomm-22 induced the mitochondrial unfolded protein response, indicating a perturbed mitochondrial protein handling"]
+   - [source: PMID:21264209 "inactivation of tomm-20 or tomm-22 caused a defect in DAF-28 secretion"]
+   - [source: PMID:21264209 "did not produce the highly penetrant larval arrest phenotype seen in tomm-40(RNAi) worms"]
    - The secretion defect is specific: ANF::GFP and INS-22::VENUS are secreted normally,
      and coelomocyte endocytosis is intact.
-   - Framing of TOM receptor biology: [PMID:21264209 "TOM20 and TOM22, are receptors that
-     recognize different subgroups of mitochondria-destined preproteins"] and
-     [PMID:21264209 "it acts along with other components, such as Tom20 and Tom22, to import
-     proteins into the mitochondria"].
+   - Framing of TOM receptor biology: [source: PMID:21264209 "TOM20 and TOM22, are receptors that recognize different subgroups of mitochondria-destined preproteins"] and
+     [source: PMID:21264209 "it acts along with other components, such as Tom20 and Tom22, to import proteins into the mitochondria"].
    - The authors explicitly note how little is known in worm:
-     [PMID:21264209 "In C. elegans, there are few reports describing functions of putative
-     TOM-complex subunit homologues"].
+     [source: PMID:21264209 "In C. elegans, there are few reports describing functions of putative TOM-complex subunit homologues"].
 
 2. **Bennett et al. 2014 (PMID:24662282)** — genome-scale *hsp-6p::gfp* UPRmt RNAi screen.
    *tomm-22* is a UPRmt inducer, classed as a protein-import gene:
-   [PMID:24662282 "These included tomm-22, a component of the TOM complex which functions as
-   a translocase in the outer mitochondrial membrane"] and grouped with
-   [PMID:24662282 "a subset of RNAi clones related to mitochondrial protein import (tomm-22,
-   E04A4.5, T09B4.9, F45G2.8, F15D3.7, and dnj-21)"]. Note the paper's thesis: UPRmt
+   [source: PMID:24662282 "These included tomm-22, a component of the TOM complex which functions as a translocase in the outer mitochondrial membrane"] and grouped with
+   [source: PMID:24662282 "a subset of RNAi clones related to mitochondrial protein import (tomm-22, E04A4.5, T09B4.9, F45G2.8, F15D3.7, and dnj-21)"]. Note the paper's thesis: UPRmt
    activation does not predict longevity — lifespan effects of import-gene RNAi are
    context-dependent, not a core function.
 
 3. **Xin et al. 2022 (PMID:35608535)** — the strongest worm evidence that *tomm-22* is
-   functionally required for import: [PMID:35608535 "knocking down TOM complex component
-   tomm-22 abolished the effect of cco-1 RNAi on improving import capacity"]. TOM genes are
+   functionally required for import: [source: PMID:35608535 "knocking down TOM complex component tomm-22 abolished the effect of cco-1 RNAi on improving import capacity"]. TOM genes are
    themselves upregulated during UPRmt as an adaptive response:
-   [PMID:35608535 "Genes encoding TOM complex proteins, including tomm-20, tomm-22, and
-   tomm-40, were enhanced one- to twofold"].
+   [source: PMID:35608535 "Genes encoding TOM complex proteins, including tomm-20, tomm-22, and tomm-40, were enhanced one- to twofold"].
 
 4. **Tan et al. 2025 (PMID:40522955)** — uses *tomm-22(RNAi)* as the canonical
    "import-associated UPRmt" background for a metformin/aging study. Important for
    separating core function from downstream stress phenotype:
-   [PMID:40522955 "the primary role of tomm-22 is a mitochondrial outer membrane transporter
-   rather than a mitochondrial UPR stress regulator"] and
-   [PMID:40522955 "The activation of hsp-6 response in tomm-22 RNAi worms in our study was
-   likely a response to changes in the mitochondrial import machinery instead of a direct
-   regulatory response to mitochondrial stress."].
+   [source: PMID:40522955 "the primary role of tomm-22 is a mitochondrial outer membrane transporter rather than a mitochondrial UPR stress regulator"] and
+   [source: PMID:40522955 "The activation of hsp-6 response in tomm-22 RNAi worms in our study was likely a response to changes in the mitochondrial import machinery instead of a direct regulatory response to mitochondrial stress."].
 
 Mechanistic UPRmt link (why an import defect activates UPRmt): the weak-MTS transcription
 factor ATFS-1 fails to be imported when TOM/TIM capacity drops and instead goes to the

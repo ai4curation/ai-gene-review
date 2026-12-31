@@ -6,8 +6,8 @@ Generated from the pinned inputs in [build_manifest.json](build_manifest.json). 
 
 - Reference metadata: **5527 proteins**.
 - Candidate union: **647 proteins**.
-- Existing review files cover **64 candidates**; **583 candidates** have no accession-matched review.
-- **27 ambiguous aliases** are retained in [ambiguous_aliases.tsv](ambiguous_aliases.tsv).
+- Existing review files cover **67 candidates**; **580 candidates** have no accession-matched review.
+- **28 ambiguous aliases** are retained in [ambiguous_aliases.tsv](ambiguous_aliases.tsv).
 - Unresolved external records: **1**; see [source_mappings.tsv](source_mappings.tsv).
 
 ## Provisional role queues
@@ -15,11 +15,11 @@ Generated from the pinned inputs in [build_manifest.json](build_manifest.json). 
 | Candidate class | Total | With review file | Without review file |
 |---|---:|---:|---:|
 | ambiguous_candidate | 141 | 18 | 123 |
-| dbtf_candidate | 376 | 22 | 354 |
+| dbtf_candidate | 376 | 24 | 352 |
 | nonregulatory_candidate | 18 | 6 | 12 |
 | nucleoid_associated_candidate | 12 | 1 | 11 |
 | other_signaling_candidate | 7 | 2 | 5 |
-| post_transcriptional_regulator_candidate | 5 | 1 | 4 |
+| post_transcriptional_regulator_candidate | 5 | 2 | 3 |
 | sigma_factor_candidate | 25 | 6 | 19 |
 | transcription_machinery_or_cofactor_candidate | 17 | 2 | 15 |
 | transcriptional_response_regulator_candidate | 46 | 6 | 40 |
@@ -35,7 +35,7 @@ Counts overlap and do not represent independent lines of evidence. PRECISE321_TR
 | PRECISE321_TRN | 93 |
 | Pfam | 434 |
 | RegPrecise | 51 |
-| existing_review_tf_row | 31 |
+| existing_review_tf_row | 33 |
 | go_sigma | 25 |
 | go_tf | 300 |
 | go_transcription_regulation | 434 |
@@ -60,11 +60,11 @@ Explicitly listed multiple source loci contribute candidates for each resolved p
 
 ## Existing review coverage
 
-Inspected **1071 review files**. Full-file mapping results are in [review_coverage.tsv](review_coverage.tsv). No gene validators were run for this inventory; `validation_status` is `not_run`. A declared COMPLETE status, zero PENDING rows, or a core-function section does not certify biological accuracy.
+Inspected **1131 review files**. Full-file mapping results are in [review_coverage.tsv](review_coverage.tsv). No gene validators were run for this inventory; `validation_status` is `not_run`. A declared COMPLETE status, zero PENDING rows, or a core-function section does not certify biological accuracy.
 
 - Candidates with PENDING rows: 0.
-- Candidates with UNDECIDED rows: 4.
-- Candidates with at least one core-function section: 64.
+- Candidates with UNDECIDED rows: 5.
+- Candidates with at least one core-function section: 67.
 
 ### Reviews outside the accession/taxon join
 
@@ -72,7 +72,7 @@ Inspected **1071 review files**. Full-file mapping results are in [review_covera
 
 ## Prioritized calibration worklist
 
-Scoped identity/evidence and importer assessments are tracked separately from full GO reviews; see [calibration assessment](../calibration-review.md). The rsmA negative control and out-of-proteome XylR control are excluded from the candidate denominator. Full rationale and paths are in [calibration.tsv](calibration.tsv). 15 cases have a recorded full GO re-review and validation in this workstream.
+Scoped identity/evidence and importer assessments are tracked separately from full GO reviews; see [calibration assessment](../calibration-review.md). The rsmA negative control and out-of-proteome XylR control are excluded from the candidate denominator. Full rationale and paths are in [calibration.tsv](calibration.tsv). 20 cases have a recorded full GO re-review and validation in this workstream.
 
 | Order | Accession | Display name | Locus | Candidate class |
 |---:|---|---|---|---|

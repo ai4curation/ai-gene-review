@@ -9,8 +9,8 @@ control (RQC) complex. It poly-ubiquitinates nascent polypeptides that remain ho
 the 60S large ribosomal subunit after a stalled 80S ribosome is split, marking them for
 proteasomal degradation (via VCP/p97 extraction).
 
-- [PMID:25578875 "the 60S-housed nascent polypeptides are poly-ubiquitinated by Listerin"]
-- [PMID:25578875 "its mammalian homolog Listerin was both necessary and sufficient for ubiquitination of stalled translation products"]
+- [source: PMID:25578875 "the 60S-housed nascent polypeptides are poly-ubiquitinated by Listerin"]
+- [source: PMID:25578875 "its mammalian homolog Listerin was both necessary and sufficient for ubiquitination of stalled translation products"]
 - UniProt FUNCTION: "E3 ubiquitin-protein ligase component of the ribosome quality control complex (RQC) ... mediates ubiquitination and extraction of incompletely synthesized nascent chains for proteasomal degradation"
 - CATALYTIC ACTIVITY EC=2.3.2.27.
 
@@ -20,8 +20,8 @@ structure of a nascent chain–60S–Listerin–NEMF complex shows NEMF contacts
 peptidyl-tRNA to sense nascent-chain occupancy; ribosome-bound NEMF recruits and stabilizes
 Listerin's N-terminal domain, and Listerin's C-terminal RWD domain contacts the ribosome to
 position the ligase (RING) domain near the nascent polypeptide exit tunnel.
-- [PMID:25578875 "Listerin specificity for nascent chain-60S complexes depends on nuclear export mediator factor (NEMF)"]
-- [PMID:25578875 "ribosome-bound NEMF recruits and stabilizes Listerin's N-terminal domain, while Listerin's C-terminal RWD domain directly contacts the ribosome to position the adjacent ligase domain near the nascent polypeptide exit tunnel"]
+- [source: PMID:25578875 "Listerin specificity for nascent chain-60S complexes depends on nuclear export mediator factor (NEMF)"]
+- [source: PMID:25578875 "ribosome-bound NEMF recruits and stabilizes Listerin's N-terminal domain, while Listerin's C-terminal RWD domain directly contacts the ribosome to position the adjacent ligase domain near the nascent polypeptide exit tunnel"]
 
 ## Domain architecture
 N-terminal HEAT/ARM repeats (16 HEAT repeats) form a ring that wraps the 60S; C-terminal

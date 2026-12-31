@@ -3,11 +3,10 @@
 ## Identity and reaction
 GlgB is the 1,4-alpha-glucan branching enzyme of *Mycobacterium tuberculosis*
 H37Rv, EC 2.4.1.18, GH13 family (GlgB subfamily), PANTHER PTHR43651:SF3
-[file:MYCTU/glgB/glgB-uniprot.txt "Belongs to the glycosyl hydrolase 13 family. GlgB"].
+[source: file:MYCTU/glgB/glgB-uniprot.txt "Belongs to the glycosyl hydrolase 13 family. GlgB"].
 It forms alpha-1,6 branch points by cleaving an alpha-1,4 linkage in a growing
 alpha-1,4-glucan chain and transferring the excised oligosaccharide to a new
-alpha-1,6 position [file:MYCTU/glgB/glgB-uniprot.txt "Essential enzyme that
-catalyzes the formation of the"]. It is a monomer (PMID:17005418) with a
+alpha-1,6 position [source: file:MYCTU/glgB/glgB-uniprot.txt "Essential enzyme that catalyzes the formation of the"]. It is a monomer (PMID:17005418) with a
 four-domain architecture solved by X-ray crystallography (PDB 3K1D;
 PMID:20444687 "catalyzes the branching of a linear glucose chain during
 glycogenesis by cleaving a 1-->4 bond and making a new 1-->6 bond").
@@ -16,16 +15,12 @@ glycogenesis by cleaving a 1-->4 bond and making a new 1-->6 bond").
 GlgB is the fourth, branching step of the TreS-Pep2-GlgE-GlgB route, acting on
 the linear alpha-1,4-glucan built by GlgE. It is required for biosynthesis of
 both intracellular glycogen and the surface-exposed capsular alpha-glucan
-[PMID:18808383 "the synthesis of glucan and glycogen involves the
-alpha-1,4-glucosyltransferases Rv3032 and GlgA (Rv1212c), the ADP-glucose
-pyrophosphorylase GlgC (Rv1213) and the branching enzyme GlgB (Rv1326c)."], and
-is essential in vitro [PMID:18808383 "Unexpectedly, GlgB was found to be an
-essential enzyme."].
+[source: PMID:18808383 "the synthesis of glucan and glycogen involves the alpha-1,4-glucosyltransferases Rv3032 and GlgA (Rv1212c), the ADP-glucose pyrophosphorylase GlgC (Rv1213) and the branching enzyme GlgB (Rv1326c)."], and
+is essential in vitro [source: PMID:18808383 "Unexpectedly, GlgB was found to be an essential enzyme."].
 
 ## WhiB1 redox interaction
 GlgB is a specific substrate of the thioredoxin-like redox regulator WhiB1,
-which reduces a GlgB intramolecular disulfide [PMID:19121228 "branching enzyme
-(GlgB) of M. tuberculosis as a interaction partner of WhiB1"]. The disulfide
+which reduces a GlgB intramolecular disulfide [source: PMID:19121228 "branching enzyme (GlgB) of M. tuberculosis as a interaction partner of WhiB1"]. The disulfide
 state does not alter branching activity, but may couple GlgB to the redox state
 of the cell. GOA annotates this only as bare protein binding (GO:0005515, IPI),
 which is removed under the protein-binding policy; the interaction itself is

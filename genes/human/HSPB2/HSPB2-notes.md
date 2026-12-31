@@ -6,13 +6,13 @@
 
 ## Function
 - ATP-independent small HSP (holdase-type chaperone). Identified as MKBP, binds and activates myotonic dystrophy protein kinase (DMPK) and protects it from heat-induced inactivation.
-  [PMID:9490724 "In vitro, MKBP enhances the kinase activity of DMPK and protects it from heat-induced inactivation."]
+  [source: PMID:9490724 "In vitro, MKBP enhances the kinase activity of DMPK and protects it from heat-induced inactivation."]
   [UniProt FUNCTION "May regulate the kinase DMPK." SUBUNIT "Interacts with DMPK; may enhance its kinase activity."]
 - Forms its own oligomeric complex in muscle cytosol, separate from the alphaB-crystallin/HSP27 complex; not heat-inducible but redistributes to insoluble fraction under stress.
-  [PMID:9490724 "In muscle cytosol, MKBP exists as an oligomeric complex separate from the complex formed by alphaB-crystallin and HSP27." / "The expression of MKBP is not induced by heat shock"]
+  [source: PMID:9490724 "In muscle cytosol, MKBP exists as an oligomeric complex separate from the complex formed by alphaB-crystallin and HSP27."] [source: PMID:9490724 "The expression of MKBP is not induced by heat shock"]
 - Localizes to the Z-membrane of myofibrils and the neuromuscular junction (where DMPK concentrates).
 - Cardiac overexpression is cardioprotective in ischemia (reduced infarct size, maintained ATP); has a mitochondrial-leaning "cardiac interactome"; validated client GAPDH via chaperone assays.
-  [PMID:26465331 "exhibited ischemic cardioprotection in transgenic overexpressing mice including reduced infarct size and maintenance of ATP levels" / "validated as a potential client protein of HspB2 through chaperone assays"]
+  [source: PMID:26465331 "exhibited ischemic cardioprotection in transgenic overexpressing mice including reduced infarct size and maintenance of ATP levels"] [source: PMID:26465331 "validated as a potential client protein of HspB2 through chaperone assays"]
 
 ## Localization
 - Cytoplasm and nucleus (nuclear foci) (IDA, PMID:19464326). HPA nucleoplasm IDA. TAS cytosol (PMID:9490724).

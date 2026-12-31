@@ -7,20 +7,14 @@ interaction, Reactome, and phenotype annotation.
 
 Core molecular function: MAPK1 is ERK2, an ATP-dependent serine/threonine MAP
 kinase. Falcon summarizes the core enzymology as direct ATP-dependent
-phosphotransfer [file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK2 is a
-Ser/Thr MAPK that transfers the γ-phosphate of ATP to Ser/Thr-Pro motifs; like
-other protein kinases it binds ATP in an active-site cleft, with MgATP2−
-serving as the relevant phosphoryl donor in vitro."]. I therefore accepted MAP
+phosphotransfer [source: file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK2 is a Ser/Thr MAPK that transfers the γ-phosphate of ATP to Ser/Thr-Pro motifs; like other protein kinases it binds ATP in an active-site cleft, with MgATP2− serving as the relevant phosphoryl donor in vitro."]. I therefore accepted MAP
 kinase activity, protein serine/threonine kinase activity, ATP binding, and
 protein phosphorylation, while modifying broader or incomplete kinase terms to
 the specific MAP kinase/serine-threonine kinase terms.
 
 Core process: the most defensible biological process is canonical ERK/MAPK
 cascade signal transduction. Falcon places ERK2 downstream of Ras-RAF-MEK and
-growth-factor inputs [file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK2 is
-consistently positioned as a downstream effector in the Ras–Raf–MEK–ERK signal
-transduction cascade, converting extracellular cues (including growth
-factors/serum) into intracellular phosphorylation events and responses."]. I
+growth-factor inputs [source: file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK2 is consistently positioned as a downstream effector in the Ras–Raf–MEK–ERK signal transduction cascade, converting extracellular cues (including growth factors/serum) into intracellular phosphorylation events and responses."]. I
 accepted ERK1 and ERK2 cascade, MAPK cascade, and intracellular signal
 transduction, and kept receptor-specific contexts such as EGFR/ERBB/insulin
 signaling as non-core.
@@ -29,10 +23,7 @@ Core localization: the best-supported localizations are cytoplasmic/cytosolic
 localization in unstimulated cells plus stimulus-dependent nuclear
 accumulation. Falcon states that ERK is mainly cytoplasmic in quiescent cells
 and accumulates in the nucleus after activation
-[file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK is predominantly
-cytoplasmic in quiescent cells and accumulates in the nucleus after activation
-by certain stimuli; nuclear ERK phosphorylates nuclear targets and contributes
-to induced gene expression programs."]. Cytosol and nucleus are the core locations.
+[source: file:human/MAPK1/MAPK1-deep-research-falcon.md "ERK is predominantly cytoplasmic in quiescent cells and accumulates in the nucleus after activation by certain stimuli; nuclear ERK phosphorylates nuclear targets and contributes to induced gene expression programs."]. Cytosol and nucleus are the core locations.
 The cytoplasm rows are TOO_GENERAL because cytosol entails cytoplasm. Nuclear
 and nucleoplasm localization carry the stimulus-dependent caveat. Most repetitive
 Reactome cytosol/nucleoplasm rows and more specific compartments remain pending
@@ -41,10 +32,7 @@ unless later primary-source review supports a stronger decision.
 Over-annotation cautions: Falcon explicitly warns that downstream proliferation,
 differentiation, apoptosis, migration, developmental, transcriptional, and
 disease terms are often ERK pathway outcomes rather than direct MAPK1
-functions [file:human/MAPK1/MAPK1-deep-research-falcon.md "Many sources link
-ERK signaling to proliferation/differentiation and disease contexts, but these
-are typically emergent outcomes of the pathway rather than direct MAPK1
-enzymatic functions."]. I marked a small set of automated broad developmental
+functions [source: file:human/MAPK1/MAPK1-deep-research-falcon.md "Many sources link ERK signaling to proliferation/differentiation and disease contexts, but these are typically emergent outcomes of the pathway rather than direct MAPK1 enzymatic functions."]. I marked a small set of automated broad developmental
 or transcriptional annotations as over-annotated and retained some source-backed
 downstream processes as non-core.
 
@@ -57,9 +45,7 @@ UNDECIDED pending source-level review.
 Protein binding: MAPK1 has many reported interacting partners, but the generic
 GO:0005515 term is not useful for this gene. Falcon notes that ERK docking is
 motif/exosite-mediated and that generic protein binding risks over-annotation
-[file:human/MAPK1/MAPK1-deep-research-falcon.md "Because docking is
-motif-driven and structurally/biochemically dissectable, using only “protein
-binding” is typically uninformative and risks over-annotation."]. I left the
+[source: file:human/MAPK1/MAPK1-deep-research-falcon.md "Because docking is motif-driven and structurally/biochemically dissectable, using only ... protein binding ... is typically uninformative and risks over-annotation."]. I left the
 generic protein-binding rows pending for partner-specific follow-up, while
 keeping the more informative phosphatase-binding term as non-core.
 
@@ -90,15 +76,14 @@ MAPK1's primary conserved function.
 
 Both GO:0005925 focal-adhesion rows are KEEP_AS_NON_CORE. The IEA location is
 transferred from mouse Mapk1 (P63085). The TAS cites a review whose cached
-abstract describes ERK signaling across compartments [PMID:19565474
-"targets at distinct subcellular compartments"].
+abstract describes ERK signaling across compartments [source: PMID:19565474 "targets at distinct subcellular compartments"].
 Yin et al. detected both activated ERKs together at focal adhesions after EGF
-stimulation [PMID:15923189 "Immunofluorescence showed that GIT1 co-localized with phospho-ERK1/2 in focal adhesions after epidermal growth factor stimulation."].
-GIT1 knockdown reduced that local pool [PMID:15923189 "GIT1 small interfering RNA significantly inhibited ERK1/2 recruitment to and activation in focal adhesions."].
+stimulation [source: PMID:15923189 "Immunofluorescence showed that GIT1 co-localized with phospho-ERK1/2 in focal adhesions after epidermal growth factor stimulation."].
+GIT1 knockdown reduced that local pool [source: PMID:15923189 "GIT1 small interfering RNA significantly inhibited ERK1/2 recruitment to and activation in focal adhesions."].
 This supports stimulus-dependent recruitment. The imaging does not resolve the two kinases.
 
 Hu et al. measured ERK1/2 phosphorylation downstream of MEK in stretched human
-umbilical vein endothelial cells (Fig. 3C) [PMID:23977025 "PD98059, a selective inhibitor of MEK1/2, inhibited stretch-induced phosphorylation of Erk1/2 in a dose-dependent manner"].
+umbilical vein endothelial cells (Fig. 3C) [source: PMID:23977025 "PD98059, a selective inhibitor of MEK1/2, inhibited stretch-induced phosphorylation of Erk1/2 in a dose-dependent manner"].
 This experiment does not establish a force-detection role for ERK2.
 
 ## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
@@ -108,13 +93,12 @@ both located_in, both MARK_AS_OVER_ANNOTATED before. No sub-compartment rows.
 
 Checks:
 - QuickGO (2026-11-03): mouse Mapk1 mitochondrion rows are MGI IDA PMID:11884367 and UniProt TAS PMID:19565474.
-  The IDA is Baines et al. 2002, abstract-only [PMID:11884367 "MAPK co-localized with cardiac mitochondria"];
+  The IDA is Baines et al. 2002, abstract-only [source: PMID:11884367 "MAPK co-localized with cardiac mitochondria"];
   projection not circular, ER control of the fraction not checkable.
 - TAS review PMID:19565474 is abstract-only and does not mention mitochondria.
-- Primary studies: PMID:18545666 (full text, mouse LP07) [PMID:18545666 "caused ERK2 retention in mitochondria"],
-  subfractionation to OMM and IMS (no ER marker); PMID:15030409 (rat brain, abstract-only) [PMID:15030409 "outer
-  membrane/intermembrane space fraction"]; PMID:19847302 (HeLa, ERK1, full text) with ER contamination indexes
-  [PMID:19847302 "5′ nucleotidase and glucose-6-phosphatase were determined in mitochondria from HeLa cells"].
+- Primary studies: PMID:18545666 (full text, mouse LP07) [source: PMID:18545666 "caused ERK2 retention in mitochondria"],
+  subfractionation to OMM and IMS (no ER marker); PMID:15030409 (rat brain, abstract-only) [source: PMID:15030409 "outer membrane/intermembrane space fraction"]; PMID:19847302 (HeLa, ERK1, full text) with ER contamination indexes
+  [source: PMID:19847302 "5′ nucleotidase and glucose-6-phosphatase were determined in mitochondria from HeLa cells"].
 
 Outcome: both rows MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE (minor stimulus-dependent pool; the earlier
 action read the term as a core-location claim). Stays at root: transient trafficking (TRAF3/BRAF precedent), no

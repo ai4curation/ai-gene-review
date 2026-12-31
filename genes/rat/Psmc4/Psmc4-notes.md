@@ -5,10 +5,10 @@
 - Fetched with `just fetch-gene rat Psmc4`; UniProt Q63570 (PRS6B_RAT) confirmed; 25 GOA rows.
 - No deep-research API; literature summary in `Psmc4-deep-research-manual.md`.
 - Psmc4 = Rpt3 = TBP7 = S6b. Base AAA ATPase of the 19S regulatory particle.
-  [PMID:8607789 "rat TBP1, TBP7, MSS1, S4, and SUG1"]
+  [source: PMID:8607789 "rat TBP1, TBP7, MSS1, S4, and SUG1"]
 - PMID:18986984 (full text): rat evidence is endogenous Rpt3 immunostaining at Htt
   inclusions in rat hippocampal neurons; the gradient/APIS work is in human 293T.
-  [PMID:18986984 "Rpt4 and Rpt3 co-localize with poly(Q) inclusions."]
+  [source: PMID:18986984 "Rpt4 and Rpt3 co-localize with poly(Q) inclusions."]
 - PMID:37228199 abstract-only; free 19S near synapses, DUB-dependent AMPAR effects.
   Synaptic vesicle and AMPAR-regulation rows left UNDECIDED (cannot verify; the DUB
   activity is not a base-ATPase activity).

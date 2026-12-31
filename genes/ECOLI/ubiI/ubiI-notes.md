@@ -14,15 +14,12 @@ Reviewed for the ubiquinone_biosynthesis module (UbiH/VisC-family
 
 - UbiI is the C5 hydroxylase, the first of the three ring hydroxylations
   (2-octaprenylphenol to 2-octaprenyl-6-hydroxyphenol; GO:0019168).
-  [PMID:23709220 "Based on genetic and biochemical experiments, we establish
-  that the UbiI protein functions in the C5-hydroxylation reaction."]
+  [source: PMID:23709220 "Based on genetic and biochemical experiments, we establish that the UbiI protein functions in the C5-hydroxylation reaction."]
 - UbiH is the C1 hydroxylase (2-octaprenyl-6-methoxyphenol to the
   1,4-benzoquinol; GO:0008681) and UbiF the C6 hydroxylase
   (2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol to 3-demethylubiquinol;
   GO:0008682). The module's assignments agree.
-- UbiI acts only aerobically. [PMID:23709220 "We also demonstrate that UbiI is
-  only implicated in aerobic Q biosynthesis and that an alternative enzyme
-  catalyzes the C5-hydroxylation reaction in the absence of oxygen."]
+- UbiI acts only aerobically. [source: PMID:23709220 "We also demonstrate that UbiI is only implicated in aerobic Q biosynthesis and that an alternative enzyme catalyzes the C5-hydroxylation reaction in the absence of oxygen."]
 
 ## Decisions
 

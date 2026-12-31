@@ -15,10 +15,10 @@ glucosamine of lipid A (or its precursors), producing hepta-acylated lipid A. Th
 palmitoylation modifies LPS so the bacterium resists cationic antimicrobial peptides
 (CAMPs) and dampens TLR4 signalling.
 
-- [PMID:11013210 "pagP and its Escherichia coli homolog (crcA) encode an unusual enzyme of lipid A biosynthesis localized in the outer membrane. PagP transfers a palmitate residue from the sn-1 position of a phospholipid to the N-linked hydroxymyristate on the proximal unit of lipid A (or its precursors)"].
+- [source: PMID:11013210 "pagP and its Escherichia coli homolog (crcA) encode an unusual enzyme of lipid A biosynthesis localized in the outer membrane. PagP transfers a palmitate residue from the sn-1 position of a phospholipid to the N-linked hydroxymyristate on the proximal unit of lipid A (or its precursors)"].
   The protein is the first outer-membrane enzyme of lipid A biosynthesis, purified with
   full activity, and behaves as a homodimer by cross-linking.
-- [PMID:9790526 "The PhoP-PhoQ activated gene, pagP, was identified as important to inducible CAMP resistance and increased acylation of lipid A"];
+- [source: PMID:9790526 "The PhoP-PhoQ activated gene, pagP, was identified as important to inducible CAMP resistance and increased acylation of lipid A"];
   pagP mutants show increased outer-membrane permeability in response to CAMP.
 
 So the core molecular function is lipid A palmitoyltransferase activity in the outer

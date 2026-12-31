@@ -8,9 +8,9 @@ the cached primary paper. No new provider file was created.
 
 ### Evidence
 
-- KT2440 genetics: [PMID:37891428 "As expected, the content of 4-thiouridine in bulk tRNA was drastically reduced in the ΔthiI knockout strain (negative control)."] (full text cached; delta-thiI n = 1, used as a negative control).
-- Mechanism (E. coli ortholog): [PMID:15037613 "IscS catalyzes sulfur transfer from l-cysteine to ThiI, which utilizes Mg-ATP to activate uridine 8 in tRNA and transfers sulfur to give s4U"]; [PMID:10595545 "ThiI catalyzes the adenylation of a substrate at the expense of ATP"].
-- Thiazole role (orthologs): [PMID:9632726 "ThiS isolated from a thiI- strain does not contain this modification"]; [PMID:21724998 "the C-terminal rhodanese domain of ThiI was sufficient for thiazole synthesis in vivo"].
+- KT2440 genetics: [source: PMID:37891428 "As expected, the content of 4-thiouridine in bulk tRNA was drastically reduced in the ΔthiI knockout strain (negative control)."] (full text cached; delta-thiI n = 1, used as a negative control).
+- Mechanism (E. coli ortholog): [source: PMID:15037613 "IscS catalyzes sulfur transfer from l-cysteine to ThiI, which utilizes Mg-ATP to activate uridine 8 in tRNA and transfers sulfur to give s4U"]; [source: PMID:10595545 "ThiI catalyzes the adenylation of a substrate at the expense of ATP"].
+- Thiazole role (orthologs): [source: PMID:9632726 "ThiS isolated from a thiI- strain does not contain this modification"]; [source: PMID:21724998 "the C-terminal rhodanese domain of ThiI was sufficient for thiazole synthesis in vivo"].
 - KT2440 ThiI is 484 aa with THUMP (63-167), PP-loop AANH, and C-terminal rhodanese (405-483) domains, active-site Cys457, and the thiazole-specific signatures IPR026340 / TIGR04271 (UniProt Q88CY4). So it is the E. coli-type bifunctional ThiI, not the rhodanese-less Firmicute type (B. subtilis).
 - The module notes PP_5105 as the KT2440 ThiS sulfur carrier (modules/thiamine_diphosphate_biosynthesis.yaml).
 

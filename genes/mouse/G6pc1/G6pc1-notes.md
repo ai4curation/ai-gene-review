@@ -4,9 +4,9 @@ Deep-research status: the Falcon and Perplexity providers were unavailable on 20
 
 ## Core role
 
-- G6pc1 is the mouse liver/kidney/intestine glucose-6-phosphatase catalytic subunit. The cloned murine cDNA encodes a membrane-bound enzyme whose in-vitro expression matched liver microsomal G6Pase [PMID:8407995, "the in vitro expressed enzyme is indistinguishable from mouse liver microsomal glucose-6-phosphatase"].
-- It couples to Slc37a4/G6PT in the ER glucose-6-phosphatase system: Slc37a4 transports G6P into the ER lumen and G6pc1 hydrolyzes it to glucose plus phosphate [PMID:11121425, "G6PT translocates G6P from the cytoplasm to the lumen of the endoplasmic reticulum where it is metabolized by G6Pase to glucose and phosphate."].
-- G6pc1 loss blocks the terminal glucose-production step shared by gluconeogenesis and glycogenolysis. G6pc1-null mice model GSD1a, and adenoviral G6pc1 replacement restores hepatic G6Pase activity, normalizes plasma glucose/lipid/urate values and reduces liver/kidney glycogen accumulation [PMID:10625614, "Hepatic G6Pase activity in Ad-mG6Pase-infused mice was restored to 19% of that in G6Pase(+/+) mice at 7-14 days post-infusion"].
+- G6pc1 is the mouse liver/kidney/intestine glucose-6-phosphatase catalytic subunit. The cloned murine cDNA encodes a membrane-bound enzyme whose in-vitro expression matched liver microsomal G6Pase [source: PMID:8407995 "the in vitro expressed enzyme is indistinguishable from mouse liver microsomal glucose-6-phosphatase"].
+- It couples to Slc37a4/G6PT in the ER glucose-6-phosphatase system: Slc37a4 transports G6P into the ER lumen and G6pc1 hydrolyzes it to glucose plus phosphate [source: PMID:11121425 "G6PT translocates G6P from the cytoplasm to the lumen of the endoplasmic reticulum where it is metabolized by G6Pase to glucose and phosphate."].
+- G6pc1 loss blocks the terminal glucose-production step shared by gluconeogenesis and glycogenolysis. G6pc1-null mice model GSD1a, and adenoviral G6pc1 replacement restores hepatic G6Pase activity, normalizes plasma glucose/lipid/urate values and reduces liver/kidney glycogen accumulation [source: PMID:10625614 "Hepatic G6Pase activity in Ad-mG6Pase-infused mice was restored to 19% of that in G6Pase(+/+) mice at 7-14 days post-infusion"].
 - Later liver-specific mRNA and CRISPR repair models support the same assignment in adult liver: liver-specific G6PC-null mice lose hepatic G6Pase and cannot maintain fasting glucose, and corrected G6Pase activity restores fasting tolerance [PMID:29428299; PMID:33359667].
 
 ## Peripheral rows

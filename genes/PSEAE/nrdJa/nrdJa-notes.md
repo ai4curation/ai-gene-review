@@ -12,7 +12,7 @@
   PANTHER PTHR43371 / PTHR43371:SF1.
 - PA5497 (`nrdJa`) and PA5496 (`nrdJb`) are consecutive genes separated by 16 bp
   and co-transcribed as the `nrdJab` operon
-  [PMID:15722359, "Class II RNR of P. aeruginosa differs"].
+  [source: PMID:15722359 "Class II RNR of P. aeruginosa differs"].
 
 ## Biology
 
@@ -20,10 +20,10 @@
 class I (`nrdAB`), class II (`nrdJab`) and class III (`nrdDG`). Class II RNRs
 use adenosylcobalamin (AdoCbl, coenzyme B12) as the radical generator and are
 oxygen-indifferent
-[PMID:26225432, "Class II RNRs utilize the B12 coenzyme adenosylcobalamin (AdoCbl) as a radical generator."].
+[source: PMID:26225432 "Class II RNRs utilize the B12 coenzyme adenosylcobalamin (AdoCbl) as a radical generator."].
 
 Unusually, the *P. aeruginosa* class II RNR is split into two polypeptides:
-[PMID:26225432, "The nrdJ gene in these species is split at a specific site into two genes, nrdJa and nrdJb, of a single operon that encodes the two polypeptides NrdJa (734 residues in PA) and NrdJb (229 residues in PA)"].
+[source: PMID:26225432 "The nrdJ gene in these species is split at a specific site into two genes, nrdJa and nrdJb, of a single operon that encodes the two polypeptides NrdJa (734 residues in PA) and NrdJb (229 residues in PA)"].
 
 ### What each subunit does
 
@@ -32,26 +32,26 @@ the roles explicitly:
 
 - NrdJa carries the catalytic machinery, the AdoCbl site and the
   substrate/allosteric-effector sites:
-  [PMID:26225432, "the full catalytic machinery for NTP reduction, including AdoCbl cofactor binding, resides within the NrdJa subunit, and that the main role of NrdJb is to provide thiol-disulfide exchange"].
+  [source: PMID:26225432 "the full catalytic machinery for NTP reduction, including AdoCbl cofactor binding, resides within the NrdJa subunit, and that the main role of NrdJb is to provide thiol-disulfide exchange"].
 - NrdJb supplies the C-terminal redox-active cysteine pair that normally sits on
   the C-terminal tail of an intact class II RNR:
-  [PMID:26225432, "NrdJa-NrdJb complex formation probably facilitates access between the active site and the redox active cysteines at the C-terminal end of NrdJb"].
+  [source: PMID:26225432 "NrdJa-NrdJb complex formation probably facilitates access between the active site and the redox active cysteines at the C-terminal end of NrdJb"].
 - NrdJa alone has measurable but low activity with the artificial reductant DTT;
   both subunits are needed for an efficient enzyme and for B12-dependent growth
-  [PMID:15722359, "showed for the first time that presence of both NrdJa and NrdJb subunits were"].
+  [source: PMID:15722359 "showed for the first time that presence of both NrdJa and NrdJb subunits were"].
 - The active species is a dimer of heterodimers, (NrdJa-NrdJb)2.
 - PA NrdJ lacks the overall-activity (dATP) allosteric site:
-  [PMID:26225432, "PA NrdJ, as well as more than 90% of all class II RNRs, lacks this latter allosteric site"].
+  [source: PMID:26225432 "PA NrdJ, as well as more than 90% of all class II RNRs, lacks this latter allosteric site"].
 
 ### Substrate: triphosphate, not diphosphate
 
 This matters for the GO term on the PseudoCAP seed. With purified subunits,
 the enzyme is a ribonucleoside *tri*phosphate reductase for practical purposes:
 
-- [PMID:26225432, "The results revealed that CTP is the preferred substrate with a >60-fold higher activity compared to CDP"]
-- [PMID:26225432, "For NrdJa-NrdJb from PA we found that NTP was the favored substrate."]
-- Standard assay: [PMID:26225432, "50 mM Tris-HCl buffer at pH 7.5, 30 mM DTT, 10 mM MgCl2, 100 μM AdoCbl, 1 mM ATP, 1 mM CTP, and 2 μM of NrdJa and NrdJb"],
-  giving [PMID:26225432, "the specific activity of the enzyme was determined to be 1.5 nmol/min/mg (with respect to the NrdJa subunit)"].
+- [source: PMID:26225432 "The results revealed that CTP is the preferred substrate with a >60-fold higher activity compared to CDP"]
+- [source: PMID:26225432 "For NrdJa-NrdJb from PA we found that NTP was the favored substrate."]
+- Standard assay: [source: PMID:26225432 "50 mM Tris-HCl buffer at pH 7.5, 30 mM DTT, 10 mM MgCl2, 100 μM AdoCbl, 1 mM ATP, 1 mM CTP, and 2 μM of NrdJa and NrdJb"],
+  giving [source: PMID:26225432 "the specific activity of the enzyme was determined to be 1.5 nmol/min/mg (with respect to the NrdJa subunit)"].
 
 CDP reduction is real but ~60-fold slower, so GO:0004748 (diphosphate substrate)
 is not false, merely the minor reaction. No GO term describes a
@@ -70,11 +70,11 @@ glutaredoxins, so the assumption is reasonable but untested here.
 ### Physiological role
 
 - `nrdJa` transcript rises 6-7 fold on entry to stationary phase while `nrdA`
-  falls [PMID:15722359, "Upon entry to stationary phase, the relative amount of nrdJa transcript"].
+  falls [source: PMID:15722359 "Upon entry to stationary phase, the relative amount of nrdJa transcript"].
 - AdoCbl rescues hydroxyurea-poisoned cells (HU inactivates class I RNR), which
   shows the class II enzyme can supply dNTPs in vivo
-  [PMID:15722359, "Hydroxyurea treatment known to knock out the activity" ... "class II RNRs, was added to the rich medium."].
-- The authors' interpretation: [PMID:15722359, "aeruginosa is primarily used for DNA repair and/or possibly DNA replication at"].
+  [source: PMID:15722359 "Hydroxyurea treatment known to knock out the activity"] [source: PMID:15722359 "class II RNRs, was added to the rich medium."].
+- The authors' interpretation: [source: PMID:15722359 "aeruginosa is primarily used for DNA repair and/or possibly DNA replication at"].
 
 ## PseudoCAP IBA-seed assessment
 

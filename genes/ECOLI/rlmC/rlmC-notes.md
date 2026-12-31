@@ -20,9 +20,9 @@ RlmC catalyzes the formation of 5-methyluridine at position 747 (m5U747) in 23S 
 
 This is the definitive paper establishing the function of RlmC (then called YbjF). Key findings:
 - Three m5U sites in E. coli stable RNAs: U54 in tRNA (TrmA), U747 in 23S rRNA (YbjF/RumB/RlmC), and U1939 in 23S rRNA (YgcA/RumA/RlmD)
-- YbjF function was defined in vivo by engineering a ybjF knockout strain [PMID:12907714 "the function of this enzyme was defined in vivo by engineering a ybjF knockout strain"]
-- YbjF(-) strains showed ONLY the loss of m5U747 modification [PMID:12907714 "Comparison of the methylation patterns in 23S rRNAs from YbjF(+) and YbjF(-) strains showed that the latter differed only in the lack of the m(5)U747 modification"]
-- Could not get recombinant YbjF to retain in vitro activity [PMID:12907714 "We were unable to generate a recombinant version of YbjF that retained in vitro activity"]
+- YbjF function was defined in vivo by engineering a ybjF knockout strain [source: PMID:12907714 "the function of this enzyme was defined in vivo by engineering a ybjF knockout strain"]
+- YbjF(-) strains showed ONLY the loss of m5U747 modification [source: PMID:12907714 "Comparison of the methylation patterns in 23S rRNAs from YbjF(+) and YbjF(-) strains showed that the latter differed only in the lack of the m(5)U747 modification"]
+- Could not get recombinant YbjF to retain in vitro activity [source: PMID:12907714 "We were unable to generate a recombinant version of YbjF that retained in vitro activity"]
 - Proposed the name RumB (RNA uridine methyltransferase B)
 
 ### PMID:21824914 - Desmolaize et al. 2011, Nucleic Acids Res 39:9368-75
@@ -31,15 +31,15 @@ This is the definitive paper establishing the function of RlmC (then called YbjF
 Key comparative finding:
 - In E. coli: three separate COG2265 paralogs (TrmA, RlmC, RlmD) for three m5U sites
 - In B. subtilis: a single enzyme YefA/RlmCD handles both m5U747 and m5U1939
-- [PMID:21824914 "methylation of U747 and U1939 in B. subtilis rRNA is catalysed by a single enzyme, YefA that is a COG2265 member"]
-- [PMID:21824914 "These enzymes belong to the COG2265 cluster, and the Gram-negative bacterium Escherichia coli possesses three paralogues"]
+- [source: PMID:21824914 "methylation of U747 and U1939 in B. subtilis rRNA is catalysed by a single enzyme, YefA that is a COG2265 member"]
+- [source: PMID:21824914 "These enzymes belong to the COG2265 cluster, and the Gram-negative bacterium Escherichia coli possesses three paralogues"]
 - Suggests evolutionary specialization of COG2265 paralogs
 
 ### PMID:21051506 - Auxilien et al. 2011, RNA 17:45-53
 "Specificity shifts in the rRNA and tRNA nucleotide targets of archaeal and bacterial m5U methyltransferases."
 
 Key evolutionary findings:
-- [PMID:21051506 "The RNA m(5)U methyltransferases appear to have arisen in Bacteria and were then dispersed by horizontal transfer of an rlmD-type gene to the Archaea and Eukaryota"]
+- [source: PMID:21051506 "The RNA m(5)U methyltransferases appear to have arisen in Bacteria and were then dispersed by horizontal transfer of an rlmD-type gene to the Archaea and Eukaryota"]
 - RlmC (formerly RumB) specifically modifies m5U747 in 23S rRNA
 - In Pyrococcus abyssi, PAB0760 has RlmC-like activity despite being more closely related to RlmD in sequence
 
@@ -47,7 +47,7 @@ Key evolutionary findings:
 "Unveiling the structural features that determine the dual methyltransferase activities of Streptococcus pneumoniae RlmCD."
 
 - Structure of S. pneumoniae RlmCD in complex with RNA substrate containing U747 or U1939
-- [PMID:30388185 "RlmC is the dedicated enzyme for m5U747 in Escherichia coli"]
+- [source: PMID:30388185 "RlmC is the dedicated enzyme for m5U747 in Escherichia coli"]
 - F145 side-chain rearrangement discriminates between U747- and U1939-containing substrates
 
 ### PMID:15016356 - Lee et al. 2004, Structure 12:397-407
@@ -61,7 +61,7 @@ Key evolutionary findings:
 "Redox reactions of the iron-sulfur cluster in a ribosomal RNA methyltransferase, RumA."
 
 - The [4Fe-4S] cluster in RumA/RlmD is redox-active but the methyltransferase reaction does not involve a redox step
-- [PMID:15181002 "Sequence data base searches revealed that RumA homologs are widespread in various kingdoms of life and contain a conserved and unique iron-sulfur cluster binding motif, CX(5)CGGC"]
+- [source: PMID:15181002 "Sequence data base searches revealed that RumA homologs are widespread in various kingdoms of life and contain a conserved and unique iron-sulfur cluster binding motif, CX(5)CGGC"]
 - Oxidation of the cluster leads to decomposition -- potential regulatory mechanism under oxidative stress
 
 ### PMID:12003490 - Agarwalla et al. 2002, J Biol Chem 277:8835-8840
@@ -71,14 +71,14 @@ Initial characterization of RumA, establishing the presence of a [4Fe-4S] cluste
 "Erythromycin resistance mutations in ribosomal proteins L22 and L4 perturb the higher order structure of 23 S ribosomal RNA."
 
 - L22 mutation influences modification at m5U747 position
-- [PMID:10369764 "The L22 mutation influences modification in domain II at positions m5U747, G748, and A1268"]
+- [source: PMID:10369764 "The L22 mutation influences modification in domain II at positions m5U747, G748, and A1268"]
 - This indicates that m5U747 is in domain II of 23S rRNA and its accessibility is influenced by ribosomal protein L22
 
 ### PMID:17459887 - Urbonavicius et al. 2007, Nucleic Acids Res 35:3297-305
 "Amino acid residues of the E. coli tRNA(m5U54)methyltransferase (TrmA) critical for stability, covalent binding of tRNA and enzymatic activity."
 
 - Establishes conserved residues across COG2265 family (TrmA, RumA/RlmD, RumB/RlmC)
-- [PMID:17459887 "the amino acids F188, Q190, G220, D299, R302, C324 and E358, conserved in the C-terminal catalytic domain of several RNA(m5U)methyltransferases of the COG2265 family"]
+- [source: PMID:17459887 "the amino acids F188, Q190, G220, D299, R302, C324 and E358, conserved in the C-terminal catalytic domain of several RNA(m5U)methyltransferases of the COG2265 family"]
 - Supports modular evolution model: conserved catalytic domain + different RNA-binding domains
 
 ## Domain Architecture (from UniProt and InterPro)

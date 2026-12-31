@@ -6,10 +6,10 @@
 
 ## Function (well-supported)
 - Mitochondrial inner-membrane protein; auxiliary component of the ATP synthase machinery; facilitates ATP synthesis.
-  [PMID:30318146 "we identify DNAJC30 as an auxiliary component of ATP-synthase machinery"; "the 7q11.23 protein DNAJC30, which interacts with mitochondrial ATP-synthase machinery."]
+  [source: PMID:30318146 "we identify DNAJC30 as an auxiliary component of ATP-synthase machinery"] [source: PMID:30318146 "the 7q11.23 protein DNAJC30, which interacts with mitochondrial ATP-synthase machinery."]
   [UniProt FUNCTION "Associates with the ATP synthase complex and facilitates ATP synthesis (By similarity)."]
 - Chaperone in complex I (NADH:ubiquinone oxidoreductase) "repair": facilitates the efficient exchange/turnover of complex I N-module subunits damaged by reactive oxygen species, integral to a complex I repair mechanism; contributes to complex I functional efficiency.
-  [PMID:33465056 "DNAJC30 is a chaperone protein needed for the efficient exchange of complex I subunits exposed to reactive oxygen species and integral to a mitochondrial complex I repair mechanism"]
+  [source: PMID:33465056 "DNAJC30 is a chaperone protein needed for the efficient exchange of complex I subunits exposed to reactive oxygen species and integral to a mitochondrial complex I repair mechanism"]
   [UniProt FUNCTION "May be a chaperone protein involved in the turnover of the subunits of mitochondrial complex I N-module. It facilitates the degradation of N-module subunits damaged by oxidative stress, and contributes to complex I functional efficiency (PubMed:33465056)."]
 
 ## Interactions
@@ -23,7 +23,7 @@
 
 ## Disease
 - Autosomal-recessive Leber hereditary optic neuropathy (LHONAR1/arLHON, MIM:619382): biallelic DNAJC30 mutations (e.g. Y51C, P78S, L101Q) recapitulate all hallmarks of mtDNA LHON (incomplete penetrance, male predominance, idebenone responsivity). Variants reduce turnover of complex I N-module subunits and impair complex I function.
-  [PMID:33465056 "We describe biallelic mutations in a nuclear encoded gene, DNAJC30, in 33 unsolved patients from 29 families and establish an autosomal recessive mode of inheritance for LHON (arLHON)"]
+  [source: PMID:33465056 "We describe biallelic mutations in a nuclear encoded gene, DNAJC30, in 33 unsolved patients from 29 families and establish an autosomal recessive mode of inheritance for LHON (arLHON)"]
 - DNAJC30 deletion contributes to mitochondrial dysfunction in Williams-Beuren syndrome neurodevelopmental phenotypes (PMID:30318146).
 
 ## GO annotation review reasoning

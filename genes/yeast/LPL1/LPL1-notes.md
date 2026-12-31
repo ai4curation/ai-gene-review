@@ -6,7 +6,7 @@ LPL1 encodes a lipid droplet phospholipase B with dual roles in lipid metabolism
 ## Key Findings
 
 ### Molecular Function
-- **Phospholipase B activity** - cleaves both sn-1 and sn-2 positions [PMID:25014274 "The purified Lpl1p showed phospholipase activity with broader substrate specificity, acting on all glycerophospholipids primarily at sn-2 position and later at sn-1 position"]
+- **Phospholipase B activity** - cleaves both sn-1 and sn-2 positions [source: PMID:25014274 "The purified Lpl1p showed phospholipase activity with broader substrate specificity, acting on all glycerophospholipids primarily at sn-2 position and later at sn-1 position"]
 - Broad substrate specificity: PE, PC, PS, PA, PG
 - Contains conserved GXSXG lipase motif essential for activity
 
@@ -18,7 +18,7 @@ LPL1 encodes a lipid droplet phospholipase B with dual roles in lipid metabolism
 ### Biological Roles
 
 #### 1. Lipid Droplet Homeostasis
-- Deletion causes enlarged/aberrant lipid droplets [PMID:25014274 "deletion of LPL1 resulted in altered morphology of LDs"]
+- Deletion causes enlarged/aberrant lipid droplets [source: PMID:25014274 "deletion of LPL1 resulted in altered morphology of LDs"]
 - Regulates droplet phospholipid composition through hydrolysis
 - Overexpression decreases glycerophospholipids and increases free fatty acids
 

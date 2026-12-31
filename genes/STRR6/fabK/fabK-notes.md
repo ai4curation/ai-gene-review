@@ -20,17 +20,17 @@ protein itself is a well-characterized enzyme with a different activity.
 
 FabK is the enoyl-ACP reductase that completes each elongation cycle of type II
 fatty-acid synthesis in *S. pneumoniae*
-[PMID:12487627 "The enoyl-(acyl-carrier protein) (ACP) reductase catalyses the last step in each cycle of fatty acid elongation in the type II fatty acid synthase systems."].
+[source: PMID:12487627 "The enoyl-(acyl-carrier protein) (ACP) reductase catalyses the last step in each cycle of fatty acid elongation in the type II fatty acid synthase systems."].
 It is the organism's only such enzyme — the gene could not be deleted
-[PMID:12487627 "We were unable to delete the fabK gene from Strep. pneumoniae, suggesting that this is the only enoyl-ACP reductase in this organism."] —
+[source: PMID:12487627 "We were unable to delete the fabK gene from Strep. pneumoniae, suggesting that this is the only enoyl-ACP reductase in this organism."] —
 and it specifically requires NADH
-[PMID:12487627 "FabK specifically required NADH and the protein activity was stimulated by ammonium ions."].
+[source: PMID:12487627 "FabK specifically required NADH and the protein activity was stimulated by ammonium ions."].
 It is a flavoprotein with one FMN per subunit, identified by MS
-[PMID:12487627 "The visible absorption spectrum of the purified protein indicated the presence of a flavin cofactor that was identified as FMN by MS, and was present in a 1:1 molar ratio with protein."],
+[source: PMID:12487627 "The visible absorption spectrum of the purified protein indicated the presence of a flavin cofactor that was identified as FMN by MS, and was present in a 1:1 molar ratio with protein."],
 and the 1.7 Å structure shows that FMN sits in the active site of a TIM barrel
-[PMID:18305197 "Each subunit formed a triose phosphate isomerase (TIM) barrel structure, and flavin mononucleotide (FMN) was bound as a cofactor in the active site."].
+[source: PMID:18305197 "Each subunit formed a triose phosphate isomerase (TIM) barrel structure, and flavin mononucleotide (FMN) was bound as a cofactor in the active site."].
 An inhibitor binds competitively with respect to NADH
-[PMID:18305197 "Lineweaver-Burk plots indicate that the inhibitor binds competitively with respect to NADH, and uncompetitively with respect to crotonoyl coenzyme A."].
+[source: PMID:18305197 "Lineweaver-Burk plots indicate that the inhibitor binds competitively with respect to NADH, and uncompetitively with respect to crotonoyl coenzyme A."].
 
 This fold and cofactor are what make FabK a separate module variant rather than a
 FabI orthologue: it is triclosan-resistant, and FabI/FabL are Rossmann-fold
@@ -40,7 +40,7 @@ Tyr-(Xaa)6-Lys enzymes with no flavin.
 
 The structure paper states directly that FabK resembles 2-nitropropane
 dioxygenase
-[PMID:18305197 "The overall structure was similar to the enoyl-ACP reductase (ER) of fungal fatty acid synthase and to 2-nitropropane dioxygenase (2-ND) from Pseudomonas aeruginosa"].
+[source: PMID:18305197 "The overall structure was similar to the enoyl-ACP reductase (ER) of fungal fatty acid synthase and to 2-nitropropane dioxygenase (2-ND) from Pseudomonas aeruginosa"].
 That shared FMN/TIM-barrel fold is why the NMO-family signature IPR004136
 matches, and the InterPro2GO mapping then asserts nitronate monooxygenase
 activity. The entry also matches IPR017569 (putative type-II enoyl-ACP
@@ -71,7 +71,7 @@ factor.
 
 Marrakchi et al. also show that FabK-*related* flavoproteins of *S. aureus* and
 *B. subtilis* are **not** enoyl-ACP reductases
-[PMID:12487627 "However, the genes did not complement a fabI (Ts) mutant and the purified flavoproteins were unable to reduce enoyl-ACP in vitro and did not exhibit NAD(P)H oxidase activity, indicating they were not enoyl-ACP reductases."].
+[source: PMID:12487627 "However, the genes did not complement a fabI (Ts) mutant and the purified flavoproteins were unable to reduce enoyl-ACP in vitro and did not exhibit NAD(P)H oxidase activity, indicating they were not enoyl-ACP reductases."].
 So FabK membership in this broad family must not be propagated as enoyl-ACP
 reductase activity; the module keeps experimentally characterized accessions as
 exemplars and does not use PANTHER's PTHR32332 grouping to delimit the variant.

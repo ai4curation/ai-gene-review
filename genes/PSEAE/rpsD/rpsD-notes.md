@@ -7,7 +7,7 @@ Organism: Pseudomonas aeruginosa PAO1
 
 ## Gene identification
 
-The rpsD gene of P. aeruginosa PAO1 was identified through the complete genome sequencing project [PMID:10984043, "Complete genome sequence of Pseudomonas aeruginosa PAO1, an opportunistic pathogen"]. The gene is designated PA4239 in the PAO1 genome.
+The rpsD gene of P. aeruginosa PAO1 was identified through the complete genome sequencing project "Complete genome sequence of Pseudomonas aeruginosa PAO1, an opportunistic pathogen" (PMID:10984043). The gene is designated PA4239 in the PAO1 genome.
 
 ## Protein function overview
 

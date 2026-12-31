@@ -3,11 +3,11 @@
 DONKEY40 cohort. 6 IEA GOA rows (4 TreeGrafter, 2 InterPro/combined). No cached RBM41 literature was available; NCBI E-utilities could not be reached from this session, so no primary RBM41 paper was consulted.
 
 ## Sequence
-- [file:EQUAS/RBM41/RBM41-bioinformatics/RESULTS.md "95.83% identity over 408 paired residues"]; RRM: ["78 of 79 human residues in this span are identical"]. Donkey has a 24-residue insertion (175-198) in a non-domain region.
+- [source: file:EQUAS/RBM41/RBM41-bioinformatics/RESULTS.md "95.83% identity over 408 paired residues"]; RRM: ["78 of 79 human residues in this span are identical"]. Donkey has a 24-residue insertion (175-198) in a non-domain region.
 
 ## Family
-- [file:EQUAS/RBM41/RBM41-bioinformatics/interpro-IPR045164.md "It binds to the U11-associated 59K protein via its RRM1 and employs the RRM2 to bind hairpin III of the U12 small nuclear RNA (snRNA)."] (about RNPC3) and ["RBM41 contains only one RRM. Its biological function remains unclear."]
-- Human UniProt: [file:EQUAS/RBM41/RBM41-bioinformatics/human-Q96IZ5-uniprot.txt "May bind RNA."]
+- [source: file:EQUAS/RBM41/RBM41-bioinformatics/interpro-IPR045164.md "It binds to the U11-associated 59K protein via its RRM1 and employs the RRM2 to bind hairpin III of the U12 small nuclear RNA (snRNA)."] (about RNPC3) and ["RBM41 contains only one RRM. Its biological function remains unclear."]
+- Human UniProt: [source: file:EQUAS/RBM41/RBM41-bioinformatics/human-Q96IZ5-uniprot.txt "May bind RNA."]
 - Human RBM41 carries the same IBAs (U12 snRNA binding, U12-type spliceosomal complex, mRNA splicing via spliceosome, pre-mRNA intronic binding) from PTN000413238.
 
 ## Decisions
@@ -19,7 +19,7 @@ DONKEY40 cohort. 6 IEA GOA rows (4 TreeGrafter, 2 InterPro/combined). No cached 
 ProtNLM2 output was not consulted for this section.
 
 ### Identity
-- A0A9L0IK51 (432 aa, TrEMBL, PE 4) is the full-length donkey RBM41 gene model (Ensembl ENSEASP00005041268, chromosome X). It is not a fragment or isoform. Compared with human Q96IZ5 (413 aa) it has a 24-residue insertion (175-198) in the N-terminal non-domain region and lacks the last 5 human residues. The RRM (333-411) is 78/79 identical to human [file:EQUAS/RBM41/RBM41-bioinformatics/RESULTS.md "78 of 79 human residues in this span are identical"].
+- A0A9L0IK51 (432 aa, TrEMBL, PE 4) is the full-length donkey RBM41 gene model (Ensembl ENSEASP00005041268, chromosome X). It is not a fragment or isoform. Compared with human Q96IZ5 (413 aa) it has a 24-residue insertion (175-198) in the N-terminal non-domain region and lacks the last 5 human residues. The RRM (333-411) is 78/79 identical to human [source: file:EQUAS/RBM41/RBM41-bioinformatics/RESULTS.md "78 of 79 human residues in this span are identical"].
 
 ### Evolutionary grounding
 - Donkey: PANTHER PTHR16105:SF2 "RNA-BINDING PROTEIN 41" [file:EQUAS/RBM41/RBM41-uniprot.txt]. Human RBM41 Q96IZ5 and mouse Rbm41 Q8JZV4 are in SF2. The RNPC3/U11-U12-65K paralogs (human Q96LT9, mouse, Arabidopsis SNRNP65) are in SF0 [file:interpro/panther/PTHR16105/PTHR16105-entries.csv]. Human RBM41 is therefore the characterized ortholog; RNPC3 is a paralog in a different subfamily.

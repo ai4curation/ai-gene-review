@@ -7,13 +7,12 @@ HGNC:13721. Chromosome 11. 329 aa.
 
 - RecName in UniProt is "CAAX prenyl protease 2"; also "Farnesylated
   proteins-converting enzyme 2 (FACE-2)", "Prenyl protein-specific endoprotease 2",
-  "RCE1 homolog / hRCE1" [file:human/RCE1/RCE1-uniprot.txt "RecName: Full=CAAX prenyl protease 2"].
-- EC=3.4.26.1 [file:human/RCE1/RCE1-uniprot.txt "EC=3.4.26.1 {ECO:0000269|PubMed:10085068}"].
+  "RCE1 homolog / hRCE1" [source: file:human/RCE1/RCE1-uniprot.txt "RecName: Full=CAAX prenyl protease 2"].
+- EC=3.4.26.1 [source: file:human/RCE1/RCE1-uniprot.txt "EC=3.4.26.1 {ECO:0000269|PubMed:10085068}"].
   EC subclass 3.4.26 in the IUBMB peptidase nomenclature = **glutamic-type
   endopeptidases**. So EC alone already tells us this is an ENDOpeptidase of the
   glutamic mechanistic class, not a metallo- or cysteine-type protease.
-- MEROPS: G05.002; peptidase family/clan **U48** [file:human/RCE1/RCE1-uniprot.txt
-  "MEROPS; G05.002"] / [file:human/RCE1/RCE1-uniprot.txt "Belongs to the peptidase U48 family."].
+- MEROPS: G05.002; peptidase family/clan **U48** [source: file:human/RCE1/RCE1-uniprot.txt "MEROPS; G05.002"] / [source: file:human/RCE1/RCE1-uniprot.txt "Belongs to the peptidase U48 family."].
 - Pfam PF02517 (Rce1-like); InterPro IPR039731 (Rce1), IPR003675 (Rce1/LyrA-like_dom);
   PANTHER PTHR13046 "PROTEASE U48 CAAX PRENYL PROTEASE RCE1" / SF0 "CAAX PRENYL PROTEASE 2".
 
@@ -30,7 +29,7 @@ HGNC:13721. Chromosome 11. 329 aa.
 - Consistent with this, the UniProt feature table lists two catalytic residues as
   "Proton donor/acceptor" (ACT_SITE 175 and 208, by similarity to Q6LZY8) plus two
   transition-state-stabilizer SITE residues (261, 265)
-  [file:human/RCE1/RCE1-uniprot.txt "Proton donor/acceptor"] — i.e. general acid/base
+  [source: file:human/RCE1/RCE1-uniprot.txt "Proton donor/acceptor"] — i.e. general acid/base
   chemistry, not a metal-coordinating HEXXH-type motif.
 - Implication for GO MF: the specific mechanistic MF is **glutamic-type peptidase
   activity (GO:0070002)**. (The historically used specific terms — GO:0008319 "prenyl
@@ -47,15 +46,12 @@ HGNC:13721. Chromosome 11. 329 aa.
 - Second of the three sequential CAAX post-translational processing steps:
   (1) prenylation of the cysteine (FTase/GGTase-I), (2) **RCE1 proteolysis of the
   C-terminal -AAX tripeptide**, (3) carboxymethylation of the new C-terminal
-  prenylcysteine (ICMT) [PMID:10085068 "modification of the cysteine with either a
-  15-carbon farnesyl or 20-carbon geranylgeranyl isoprenyl lipid, proteolysis of the
-  C-terminal -AAX tripeptide, and methylation of the carboxyl group of the now
-  C-terminal prenylcysteine"].
+  prenylcysteine (ICMT) [source: PMID:10085068 "modification of the cysteine with either a 15-carbon farnesyl or 20-carbon geranylgeranyl isoprenyl lipid, proteolysis of the C-terminal -AAX tripeptide, and methylation of the carboxyl group of the now C-terminal prenylcysteine"].
 - UniProt FUNCTION: "Proteolytically removes the C-terminal three residues of
   farnesylated and geranylated proteins, leaving the prenylated cysteine as the new
   C-terminus. Is able to process K-Ras, N-Ras, H-Ras, RAP1B and G-gamma-1"
-  [file:human/RCE1/RCE1-uniprot.txt "leaving the prenylated cysteine as the new C-"] /
-  [file:human/RCE1/RCE1-uniprot.txt "process K-Ras, N-Ras, H-Ras, RAP1B and G-gamma-1"].
+  [source: file:human/RCE1/RCE1-uniprot.txt "leaving the prenylated cysteine as the new C-"] /
+  [source: file:human/RCE1/RCE1-uniprot.txt "process K-Ras, N-Ras, H-Ras, RAP1B and G-gamma-1"].
 - Substrate specificity is for PRENYLATED substrates only: "The protease activity of
   hRCE1 activity was specific for prenylated proteins, because unprenylated peptides
   did not compete for enzyme activity" [PMID:10085068].
@@ -64,13 +60,13 @@ HGNC:13721. Chromosome 11. 329 aa.
   heterotrimeric G protein Ggamma1 subunit, as well as geranylgeranyl-Ki-Ras and
   geranylgeranyl-Rap1b" [PMID:10085068].
 - Kinetics: KM = 0.5 uM for farnesyl-Ki-Ras and 0.5 uM for geranylgeranyl-Ki-Ras
-  [file:human/RCE1/RCE1-uniprot.txt "KM=0.5 uM for farnesyl-Ki-Ras"].
+  [source: file:human/RCE1/RCE1-uniprot.txt "KM=0.5 uM for farnesyl-Ki-Ras"].
 
 ## Localization
 
 - Endoplasmic reticulum membrane; multi-pass (polytopic) membrane protein
-  [file:human/RCE1/RCE1-uniprot.txt "Endoplasmic reticulum membrane"] /
-  [file:human/RCE1/RCE1-uniprot.txt "Multi-pass membrane protein"]. UniProt lists 7
+  [source: file:human/RCE1/RCE1-uniprot.txt "Endoplasmic reticulum membrane"] /
+  [source: file:human/RCE1/RCE1-uniprot.txt "Multi-pass membrane protein"]. UniProt lists 7
   TRANSMEM helices (structural work indicates 8 TMs).
 - USP17 and RCE1 co-localize at the ER: "USP17 and RCE1 co-localize at the endoplasmic
   reticulum" [PMID:19188362].
@@ -86,10 +82,7 @@ HGNC:13721. Chromosome 11. 329 aa.
 
 - Ubiquitinated (K48 and K63 linkages); K48 ubiquitination drives degradation.
   Deubiquitination by USP17L2/USP17 (which removes K63 chains) ABROGATES RCE1
-  proteolytic activity toward Ras GTPases [file:human/RCE1/RCE1-uniprot.txt
-  "Deubiquitination by USP17L2/USP17 negatively"] and [PMID:19188362 "this effect is
-  caused by the loss of RCE1 catalytic activity as a result of its deubiquitination by
-  USP17"].
+  proteolytic activity toward Ras GTPases [source: file:human/RCE1/RCE1-uniprot.txt "Deubiquitination by USP17L2/USP17 negatively"] and [source: PMID:19188362 "this effect is caused by the loss of RCE1 catalytic activity as a result of its deubiquitination by USP17"].
 - Because RCE1 processing is required for correct Ras membrane localization and
   activation, loss of RCE1 activity blocks Ras-driven MEK/ERK (RAF/MAP kinase) signaling:
   "USP17 expression blocks Ras membrane localization and activation, thereby inhibiting

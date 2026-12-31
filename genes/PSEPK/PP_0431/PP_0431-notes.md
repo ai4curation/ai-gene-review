@@ -5,8 +5,8 @@
 Q88QQ7 (PP_0431) is a predicted HemJ-family, four-pass cell-membrane
 protoporphyrinogen IX oxidase. UniProt assigns the acceptor-dependent RHEA:62000
 reaction, one heme-b cofactor per subunit, and four transmembrane segments
-[file:PSEPK/PP_0431/PP_0431-uniprot.txt "Catalyzes the oxidation of protoporphyrinogen IX to"]
-[file:PSEPK/PP_0431/PP_0431-uniprot.txt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per subunit."].
+[source: file:PSEPK/PP_0431/PP_0431-uniprot.txt "Catalyzes the oxidation of protoporphyrinogen IX to"]
+[source: file:PSEPK/PP_0431/PP_0431-uniprot.txt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per subunit."].
 These are family/rule-based predictions rather than direct KT2440 biochemistry.
 
 ## OpenScientist assessment

@@ -12,18 +12,13 @@ transit peptide 1..19; mature chain 20..333.
   one FAD and one AMP per dimer"; PMID:8962055 "Mammalian electron transfer flavoproteins
   (ETF) are heterodimers containing a single equivalent of flavin adenine dinucleotide (FAD)"].
 - Most of the FAD binds in the C-terminal (Domain II) portion of the alpha subunit
-  [PMID:8962055 "most of the FAD molecule residing in the C-terminal portion of the alpha
-  subunit"]. UniProt lists ~16 FAD BINDING residues on ETFA (223..319).
+  [source: PMID:8962055 "most of the FAD molecule residing in the C-terminal portion of the alpha subunit"]. UniProt lists ~16 FAD BINDING residues on ETFA (223..319).
 - ETF is the common electron acceptor for at least a dozen mitochondrial matrix FAD-dependent
   acyl-CoA dehydrogenases of fatty-acid beta-oxidation (ACADM/MCAD, ACADVL, etc.) and of
   amino-acid catabolism (IVD, GCDH), plus choline-pathway dehydrogenases (DMGDH, SARDH); it
   passes electrons to ETF-ubiquinone oxidoreductase (ETFDH / ETF-QO), funneling them to the
   respiratory-chain ubiquinone pool
-  [PMID:25416781 full text "ETF acts as a mobile electron carrier that shuttles electrons
-  between several FAD-containing dehydrogenases present in the mitochondrial matrix and the
-  membrane-bound ETF:quinone oxidoreductase ... Altogether, there are 13 human dehydrogenases
-  that interact with ETF ... it is the third major provider of electrons to the ubiquinone
-  pool of the mitochondrial respiratory chain"].
+  [source: PMID:25416781 "ETF acts as a mobile electron carrier that shuttles electrons between several FAD-containing dehydrogenases present in the mitochondrial matrix and the membrane-bound ETF:quinone oxidoreductase ... Altogether, there are 13 human dehydrogenases that interact with ETF ... it is the third major provider of electrons to the ubiquinone pool of the mitochondrial respiratory chain"] (full text).
 - UniProt FUNCTION: "Heterodimeric electron transfer flavoprotein that accepts electrons from
   several mitochondrial dehydrogenases, including acyl-CoA dehydrogenases, glutaryl-CoA and
   sarcosine dehydrogenase ... transfers the electrons to the main mitochondrial respiratory

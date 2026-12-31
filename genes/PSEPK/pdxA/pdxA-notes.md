@@ -9,21 +9,15 @@ Step 4 of the DXP-dependent de novo PLP module
   MF_00536-derived, PE 3), the OpenScientist deep-research file, and the
   E. coli ortholog literature (PMID:12896974, PMID:15026039; abstract-only).
 - No experimental study of PP_0402 itself was found by the deep-research run
-  [file:PSEPK/pdxA/pdxA-deep-research-openscientist.md "A directed PubMed
-  search during this investigation returned **no experimental study of the
-  *P. putida* PP_0402 protein specifically**"].
+  [source: file:PSEPK/pdxA/pdxA-deep-research-openscientist.md "A directed PubMed search during this investigation returned **no experimental study of the *P. putida* PP_0402 protein specifically**"].
 - No IBA rows: QuickGO shows PAINT IBA only on PANTHER reference proteomes
   (E. coli P19624 carries the PTN002408757 IBAs), so their absence here says
   nothing about node placement.
 
 ## Function
 
-- Reaction: [file:PSEPK/pdxA/pdxA-uniprot.txt "Catalyzes the NAD(P)-dependent
-  oxidation of 4-(phosphooxy)-L-threonine (HTP) into
-  2-amino-3-oxo-4-(phosphooxy)butyric acid which spontaneously decarboxylates
-  to form 3-amino-2-oxopropyl phosphate (AHAP)."]
-- Orthology: [file:PSEPK/pdxA/pdxA-deep-research-openscientist.md "Q88QT5 is
-  **61.9 % identical (gap-free in the core)** to the *E. coli* PdxA"]
+- Reaction: [source: file:PSEPK/pdxA/pdxA-uniprot.txt "Catalyzes the NAD(P)-dependent oxidation of 4-(phosphooxy)-L-threonine (HTP) into 2-amino-3-oxo-4-(phosphooxy)butyric acid which spontaneously decarboxylates to form 3-amino-2-oxopropyl phosphate (AHAP)."]
+- Orthology: [source: file:PSEPK/pdxA/pdxA-deep-research-openscientist.md "Q88QT5 is **61.9 % identical (gap-free in the core)** to the *E. coli* PdxA"]
   (provider's alignment; not re-run).
 
 ## Curation decisions (2026-11 completion)

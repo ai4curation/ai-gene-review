@@ -9,7 +9,7 @@
   ASK1/PP5 complex in rat hippocampus (PMID:12786973, abstract only); FBI1 repressor complex
   (PMID:18460465, abstract only).
 - PMID:21454690 (full text): beta binds phospho-AS160 in rat adipocyte lysates, weaker than gamma
-  [PMID:21454690 "Both 14-3-3β and 14-3-3γ precipitated AS160, but the γ isoform was much more effective and precipitated higher amounts"].
+  [source: PMID:21454690 "Both 14-3-3β and 14-3-3γ precipitated AS160, but the γ isoform was much more effective and precipitated higher amounts"].
   No beta-specific vesicle enrichment; no NEW annotation proposed (binding to a specific client
   is already covered by the phosphorylation-dependent binding core MF).
 - Human source checks via QuickGO (P31946):

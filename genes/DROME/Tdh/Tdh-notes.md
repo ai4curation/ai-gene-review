@@ -4,14 +4,14 @@
 
 - Deep research (falcon, with perplexity-lite fallback) timed out / failed; no deep-research file.
 - UniProt: mitochondrial L-threonine 3-dehydrogenase, EC 1.1.1.103, "glycine from L-threonine: step 1/2"
-  [file:DROME/Tdh/Tdh-uniprot.txt "glycine from L-threonine: step 1/2."].
+  [source: file:DROME/Tdh/Tdh-uniprot.txt "glycine from L-threonine: step 1/2."].
 - Ki & Lim 2019: hypomorphic CG5955 allele raises threonine and increases sleep drive
-  [PMID:31313987 "CG5955 mutants trans-heterozygous for the hypomorphic allele over chromosomal deficiency displayed a higher ratio of threonine to total protein levels than heterozygous controls"];
-  [PMID:31313987 "Loss-of-function mutations in CG5955 promoted sleep."]. Authors note indirect effects
+  [source: PMID:31313987 "CG5955 mutants trans-heterozygous for the hypomorphic allele over chromosomal deficiency displayed a higher ratio of threonine to total protein levels than heterozygous controls"];
+  [source: PMID:31313987 "Loss-of-function mutations in CG5955 promoted sleep."]. Authors note indirect effects
   possible.
 - Livelo et al. 2023: CG5955 upregulated by time-restricted feeding; IFM knockdown causes muscle
   dysfunction and lipid accumulation
-  [PMID:36810287 "genes related to glycine production (Sardh and CG5955)"].
+  [source: PMID:36810287 "genes related to glycine production (Sardh and CG5955)"].
 
 ## Decisions
 - All 8 annotations accepted (MF 1.1.1.103, threonine catabolism, glycine biosynthesis step 1,

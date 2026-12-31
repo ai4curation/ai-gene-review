@@ -12,7 +12,7 @@
   (CFTR-inhibitory-factor_Cif), PANTHER PTHR43329 "EPOXIDE HYDROLASE".
 - The signal peptide and the ESTHER/secretion data fit a secreted protein; Cif
   is found in outer-membrane vesicles
-  [PMID:17502391, "is a secreted protein and is found associated with outer membrane-derived"].
+  [source: PMID:17502391 "is a secreted protein and is found associated with outer membrane-derived"].
 
 ## Function
 
@@ -21,32 +21,32 @@
 Cif was named from its effect on host CFTR, but it is an enzyme in its own
 right, and the enzymology is direct and on purified protein:
 
-- Catalytic triad: [PMID:20118260, "Cif has a catalytic triad consisting of residues Asp129, His297, and Glu153"],
-  with [PMID:20118260, "Asp129 serves as the nucleophile responsible for the initial attack on a carbon of the substrate epoxide ring"].
+- Catalytic triad: [source: PMID:20118260 "Cif has a catalytic triad consisting of residues Asp129, His297, and Glu153"],
+  with [source: PMID:20118260 "Asp129 serves as the nucleophile responsible for the initial attack on a carbon of the substrate epoxide ring"].
 - Activity confirmed against two classical epoxide substrates:
-  [PMID:20118260, "detailed enzymatic analysis confirms that Cif catalyzes the hydrolysis of epoxide compounds, with specific activity against both epibromohydrin and cis"],
-  with [PMID:20118260, "We measured a specific activity of EBH hydrolysis of 0.25 U/mg (1 U = 1 μmol substrate hydrolyzed per minute) for Cif-WT."].
+  [source: PMID:20118260 "detailed enzymatic analysis confirms that Cif catalyzes the hydrolysis of epoxide compounds, with specific activity against both epibromohydrin and cis"],
+  with [source: PMID:20118260 "We measured a specific activity of EBH hydrolysis of 0.25 U/mg (1 U = 1 μmol substrate hydrolyzed per minute) for Cif-WT."].
 - Specificity is narrow and *not* that of the neighbouring alpha/beta hydrolase
-  classes: [PMID:20118260, "Cif does not exhibit activity as either a haloacetate dehalogenase or a haloalkane dehalogenase"].
+  classes: [source: PMID:20118260 "Cif does not exhibit activity as either a haloacetate dehalogenase or a haloalkane dehalogenase"].
   This is a tested negative, so the epoxide-hydrolase assignment within the
   Asp-nucleophile alpha/beta hydrolases is not a default.
 - Earlier work had already seen the activity and shown it is required for the
-  host effect: [PMID:17502391, "epoxide hydrolase activity in vitro and requires a highly conserved histidine"].
+  host effect: [source: PMID:17502391 "epoxide hydrolase activity in vitro and requires a highly conserved histidine"].
 - Cif is a homodimer in solution (gel filtration Mr ~60 kDa vs 34 kDa monomer).
 
 ### Host CFTR / chloride secretion
 
 - Cif is the secreted factor responsible for the filtrate activity on CFTR, and
   purified Cif is sufficient:
-  [PMID:17502391, "sufficient to mediate the reduction in apical membrane expression of CFTR and a"] and
-  [PMID:17502391, "concomitant reduction in CFTR-mediated Cl(-) ion secretion. Cif demonstrates"].
-- Mechanism: [PMID:21455491, "Cif redirected endocytosed CFTR from recycling endosomes to lysosomes by"]
-  [PMID:21455491, "stabilizing an inhibitory effect of G3BP1 on the deubiquitinating enzyme (DUB),"]
-  [PMID:21455491, "USP10, thereby reducing USP10-mediated deubiquitination of CFTR and increasing"]
-  [PMID:21455491, "the degradation of CFTR in lysosomes. This is the first example of a bacterial"].
+  [source: PMID:17502391 "sufficient to mediate the reduction in apical membrane expression of CFTR and a"] and
+  [source: PMID:17502391 "concomitant reduction in CFTR-mediated Cl(-) ion secretion. Cif demonstrates"].
+- Mechanism: [source: PMID:21455491 "Cif redirected endocytosed CFTR from recycling endosomes to lysosomes by"]
+  [source: PMID:21455491 "stabilizing an inhibitory effect of G3BP1 on the deubiquitinating enzyme (DUB),"]
+  [source: PMID:21455491 "USP10, thereby reducing USP10-mediated deubiquitination of CFTR and increasing"]
+  [source: PMID:21455491 "the degradation of CFTR in lysosomes. This is the first example of a bacterial"].
 - The catalytic histidine is needed for the host effect, and the structure paper
   concludes the host effect needs turnover of a real substrate:
-  [PMID:20118260, "Cif's effect on host-cell CFTR expression requires the hydrolysis of an extended endogenous epoxide substrate"].
+  [source: PMID:20118260 "Cif's effect on host-cell CFTR expression requires the hydrolysis of an extended endogenous epoxide substrate"].
   The physiological epoxide is still unidentified.
 
 ### Note on the reference behind the GOA chloride-transport row
@@ -54,7 +54,7 @@ right, and the enzymology is direct and on purified protein:
 The PseudoCAP `negative regulation of chloride transport` row cites
 PMID:16236828 (Swiatecka-Urban et al. 2006). That paper precedes the
 identification of Cif and works with unfractionated secretions:
-[PMID:16236828, "report herein that a cell-free filtrate of P. aeruginosa reduced CFTR-mediated"]
+[source: PMID:16236828 "report herein that a cell-free filtrate of P. aeruginosa reduced CFTR-mediated"]
 (the abstract names no protein). The claim is nevertheless correct for this gene,
 established with purified Cif two years later [PMID:17502391]. Recorded as a
 `PSEUDOCAP` `WRONG_REFERENCE` / `CHECK` defect, not as a reason to drop the row.

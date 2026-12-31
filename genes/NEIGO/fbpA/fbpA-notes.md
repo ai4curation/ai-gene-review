@@ -6,8 +6,7 @@ Grounded from the CMMMech critical-minerals corpus: `data/records/hafnium.yaml`
 lists `UniProtKB:Q50964` as a protein example for a hafnium record, because
 purified *N. gonorrhoeae* ferric ion-binding protein (nFbp/FbpA) binds
 multinuclear oxo-Hf(IV) clusters in its interdomain cleft
-[PMID:12598891 "We show that the ferric ion-binding protein from Neisseria gonorrhoeae (nFbp) readily binds
-clusters of Fe3+, Ti4+, Zr4+ or Hf4+ in solution."].
+[source: PMID:12598891 "We show that the ferric ion-binding protein from Neisseria gonorrhoeae (nFbp) readily binds clusters of Fe3+, Ti4+, Zr4+ or Hf4+ in solution."].
 
 ## Identity
 
@@ -35,64 +34,42 @@ to the FbpB permease for FbpC-powered, ATP-dependent transport into the
 cytosol.
 
 - Periplasmic binding-protein role, pulse-chase:
-  [PMID:7934822 "Predictive of a
-periplasmic-binding protein, which functions in the high-affinity acquisition of
-iron, is that Fbp is a transient participant in the process of iron acquisition
-from human transferrin."]
+  [source: PMID:7934822 "Predictive of a periplasmic-binding protein, which functions in the high-affinity acquisition of iron, is that Fbp is a transient participant in the process of iron acquisition from human transferrin."]
 - The operon and its architecture:
-  [PMID:8606197 "The fpbABC operon composes an iron transport system
-that is homologous to the sfu and hit operons previously reported for Serratia
-marcescens and Haemophilus influenzae, respectively, and displays elements
-characteristic of ATP binding cassette transporters."]
+  [source: PMID:8606197 "The fpbABC operon composes an iron transport system that is homologous to the sfu and hit operons previously reported for Serratia marcescens and Haemophilus influenzae, respectively, and displays elements characteristic of ATP binding cassette transporters."]
   (note the typo `fpbABC` in the source abstract — quoted verbatim).
 - Periplasm-to-cytosol direction is in that paper's title
-  [PMID:8606197 "The fbpABC locus of Neisseria gonorrhoeae functions in the periplasm-to-cytosol
-transport of iron."]
+  "The fbpABC locus of Neisseria gonorrhoeae functions in the periplasm-to-cytosol transport of iron." (PMID:8606197)
 - Conditional-expression mutants in strain FA19 show the operon is required for
   iron acquisition, here from catecholate xenosiderophores:
-  [PMID:21041493 "We determined that expression of FbpABC was required for growth of
-gonococcal strain FA19 in the presence of enterobactin and salmochelin."], and
-  [PMID:21041493 "The fbpABC operon encodes a periplasmic-binding-protein-dependent ABC transport system that enables the gonococcus to transport iron into the cell subsequent to outer membrane translocation."]
+  [source: PMID:21041493 "We determined that expression of FbpABC was required for growth of gonococcal strain FA19 in the presence of enterobactin and salmochelin."], and
+  [source: PMID:21041493 "The fbpABC operon encodes a periplasmic-binding-protein-dependent ABC transport system that enables the gonococcus to transport iron into the cell subsequent to outer membrane translocation."]
 
 ## Iron binding and the synergistic anion
 
 FbpA is a structural and functional analogue of a single transferrin lobe —
 "bacterial transferrin":
 
-- [PMID:7947682 "Fbp reversibly binds a single ferric ion per molecule of protein with
-high affinity."]
+- [source: PMID:7947682 "Fbp reversibly binds a single ferric ion per molecule of protein with high affinity."]
 - Ligand set and the synergistic anion requirement:
-  [PMID:7947682 "Chemical modification of purified Fbp in the presence and
-absence of iron using the Tyr-specific modifier tetranitromethane demonstrates
-that between two and three Tyr residues are implicated in iron binding."] and
-  [PMID:7947682 "In addition, like the transferrins, a bicarbonate anion is required for the
-efficient coordination of iron by Fbp."]
+  [source: PMID:7947682 "Chemical modification of purified Fbp in the presence and absence of iron using the Tyr-specific modifier tetranitromethane demonstrates that between two and three Tyr residues are implicated in iron binding."] and
+  [source: PMID:7947682 "In addition, like the transferrins, a bicarbonate anion is required for the efficient coordination of iron by Fbp."]
 - The physiological synergistic anion is phosphate, but FbpA is anion-promiscuous;
   the anion sets both affinity and redox potential, i.e. it gates release:
-  [PMID:17630737 "The sequestration of iron by FbpA is facilitated by the presence of a
-synergistic anion, such as phosphate or sulfate."],
-  [PMID:17630737 "The iron affinity of the FeFbpA-SO4 protein assembly is 2 orders of magnitude lower than when bound with phosphate and is the lowest of any of the FeFbpA-X assemblies yet reported."]
+  [source: PMID:17630737 "The sequestration of iron by FbpA is facilitated by the presence of a synergistic anion, such as phosphate or sulfate."],
+  [source: PMID:17630737 "The iron affinity of the FeFbpA-SO4 protein assembly is 2 orders of magnitude lower than when bound with phosphate and is the lowest of any of the FeFbpA-X assemblies yet reported."]
 - Release kinetics and the anion "gatekeeper":
-  [PMID:16008346 "These results reaffirm the contribution of the
-synergistic anion to the FbpA iron transport process as the anion, in addition
-to playing a facilitative role in iron binding, appears to have a \"gatekeeper\"
-role, thereby modulating the Fe(3+) release process."]
-- Review framing: [PMID:21933698 "Here we establish that FbpA may be considered a bacterial
-transferrin on structural and functional grounds."]
+  [source: PMID:16008346 "These results reaffirm the contribution of the synergistic anion to the FbpA iron transport process as the anion, in addition to playing a facilitative role in iron binding, appears to have a ... gatekeeper ... role, thereby modulating the Fe(3+) release process."]
+- Review framing: [source: PMID:21933698 "Here we establish that FbpA may be considered a bacterial transferrin on structural and functional grounds."]
 
 ## Non-ferric metals (the CMMMech angle)
 
 The di-tyrosyl motif at the bottom of the open cleft nucleates polynuclear
 oxo-metal clusters of hard, highly charged cations:
 
-- [PMID:12598891 "A di-tyrosyl cluster nucleation motif (Tyr195-Tyr196) is situated at the bottom of this cleft
-and binds either a trinuclear oxo-Hf cluster, which is capped by phosphate, or a
-pentanuclear cluster, which in turn can be capped with phosphate."]
+- [source: PMID:12598891 "A di-tyrosyl cluster nucleation motif (Tyr195-Tyr196) is situated at the bottom of this cleft and binds either a trinuclear oxo-Hf cluster, which is capped by phosphate, or a pentanuclear cluster, which in turn can be capped with phosphate."]
 - Cu(II) binds the same two tyrosines but as a dinuclear oxo-Cu2 centre:
-  [PMID:23884152 "The crystal structure of recombinant Cu-NgFbpA at 2.1 Å
-revealed that the oxo-Cu2 clusters (dinuclear centres) assembled in the iron
-binding cleft and were bound to the two adjacent tyrosine residues (Y195 and
-Y196) of the protein"]
+  [source: PMID:23884152 "The crystal structure of recombinant Cu-NgFbpA at 2.1 Å revealed that the oxo-Cu2 clusters (dinuclear centres) assembled in the iron binding cleft and were bound to the two adjacent tyrosine residues (Y195 and Y196) of the protein"]
 
 **This is cell-free chemistry on purified protein.** No whole-cell Hf (or Zr,
 Ti) uptake, no FbpABC-dependent transport of those metals, and no mutagenesis
@@ -188,15 +165,10 @@ asserting both is not double-counting), although they share `GO:0006826`,
 `GO:0033214` siderophore-iron import into cell is live but is deliberately not
 used for the `GO:0033212` row, and is recorded in that row's `reason` as a
 term a later curator should not "refine" to. The gonococcus makes no
-siderophores of its own [PMID:21041493 "Neisseria gonorrhoeae produces no
-known siderophores but can employ host-derived, iron-binding proteins,
-including transferrin and lactoferrin, as iron sources."], and even in the
+siderophores of its own [source: PMID:21041493 "Neisseria gonorrhoeae produces no known siderophores but can employ host-derived, iron-binding proteins, including transferrin and lactoferrin, as iron sources."], and even in the
 xenosiderophore experiments the authors' model has the iron removed from the
 siderophore outside the cell, with free Fe(3+) entering through porins
-[PMID:21041493 "Thus, our favored model at present involves the extracellular
-removal of iron from xenosiderophores and passage of the ferric iron through
-porins into the periplasm where FbpA can bind and shuttle the ferric ion to
-the cytoplasmic permease and ATPase components FbpB and FbpC."]. FbpA binds a
+[source: PMID:21041493 "Thus, our favored model at present involves the extracellular removal of iron from xenosiderophores and passage of the ferric iron through porins into the periplasm where FbpA can bind and shuttle the ferric ion to the cytoplasmic permease and ATPase components FbpB and FbpC."]. FbpA binds a
 free ferric ion, not a ferric-siderophore chelate, so the siderophore term
 would be positively wrong rather than more specific.
 

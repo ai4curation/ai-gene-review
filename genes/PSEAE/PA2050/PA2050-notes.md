@@ -17,7 +17,7 @@ and FoxI/FiuI/PA0472/PA2468 variants) and PubMed MCP.
 
 Seed paper PMID:18086184: abstract only (not in PMC).
 
-[PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]; [PMID:18086184 "two sigma factors, PA2050 and PA2093, regulate the synthesis of a second transducer"]. Europe PMC search for PA2050 found only transcriptomic mentions besides this paper.
+[source: PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]; [source: PMID:18086184 "two sigma factors, PA2050 and PA2093, regulate the synthesis of a second transducer"]. Europe PMC search for PA2050 found only transcriptomic mentions besides this paper.
 
 ### Annotation decisions
 

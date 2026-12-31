@@ -11,13 +11,11 @@
 
 ### Decisions
 - Core MF: GO:0060072 large conductance calcium-activated potassium channel activity
-  [PMID:1497890 "The
-  single-channel conductance was 126 pS with symmetrical potassium concentrations."]. All
+  [source: PMID:1497890 "The single-channel conductance was 126 pS with symmetrical potassium concentrations."]. All
   GO:0015269 and GO:0005216 rows MODIFY to it.
 - K+ transport rows (GO:0006813, GO:0006811, GO:0055085) MODIFY to GO:0071805 potassium ion
   transmembrane transport (carried by IBA).
-- membrane -> plasma membrane (MODIFY); plasma membrane NAS ACCEPT [PMID:9502797 "reducing the number of BK channels in the
-  plasma membrane"].
+- membrane -> plasma membrane (MODIFY); plasma membrane NAS ACCEPT [source: PMID:9502797 "reducing the number of BK channels in the plasma membrane"].
 - Protein binding IPI rows REMOVE (policy); NEW GO:0019901 protein kinase binding (IPI, PMID:10234050) as non-core,
   since PKAc binds a 172-aa C-terminal region directly.
 - circadian rhythm / circadian behavior IMP -> MODIFY to GO:0045475 locomotor rhythm (is_a circadian behavior);

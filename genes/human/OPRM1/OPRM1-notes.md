@@ -30,67 +30,42 @@ against their cached titles: PMID:8893006 (Oprm1 knockout), PMID:10617462
 ## Molecular function: opioid receptor activity
 
 - Human MOR was cloned and shown to bind opiates and opioid peptides in a
-  G protein-sensitive way [PMID:7905839 "The expressed mu OR1 recognized tested
-  opiate drugs and opioid peptides in a sodium- and GTP-sensitive fashion"].
-- Mu-selective high-affinity binding [PMID:7891175 "Transient expression of this
-  cDNA in COS-7 cells produced high-affinity binding sites to mu-selective
-  agonists and antagonists"]; splice variants hMOR-1O/1X keep mu selectivity
-  [PMID:12589820 "both variants showed high selectivity for mu opioids in binding
-  assays"].
+  G protein-sensitive way [source: PMID:7905839 "The expressed mu OR1 recognized tested opiate drugs and opioid peptides in a sodium- and GTP-sensitive fashion"].
+- Mu-selective high-affinity binding [source: PMID:7891175 "Transient expression of this cDNA in COS-7 cells produced high-affinity binding sites to mu-selective agonists and antagonists"]; splice variants hMOR-1O/1X keep mu selectivity
+  [source: PMID:12589820 "both variants showed high selectivity for mu opioids in binding assays"].
 - Endogenous ligand beta-endorphin: the A118G (N40D) variant changes
-  beta-endorphin binding and potency [PMID:9689128 "the A118G variant receptor
-  binds beta-endorphin, an endogenous opioid that activates the mu opioid
-  receptor, approximately three times more tightly than the most common allelic
-  form of the receptor"].
+  beta-endorphin binding and potency [source: PMID:9689128 "the A118G variant receptor binds beta-endorphin, an endogenous opioid that activates the mu opioid receptor, approximately three times more tightly than the most common allelic form of the receptor"].
 - UniProt FUNCTION: "Receptor for endogenous opioids such as beta-endorphin and
   endomorphin" and "Receptor for natural and synthetic opioids including morphine,
   heroin, DAMGO, fentanyl, etorphine, buprenorphin and methadone"; enkephalins
   "By similarity".
-- In vivo, MOR is the mandatory target of morphine [PMID:8893006 "a lack of mu
-  receptors abolishes the analgesic effect of morphine, as well as
-  place-preference activity and physical dependence"; "the mu-opioid-receptor
-  gene product is the molecular target of morphine in vivo"].
+- In vivo, MOR is the mandatory target of morphine [source: PMID:8893006 "a lack of mu receptors abolishes the analgesic effect of morphine, as well as place-preference activity and physical dependence"] [source: PMID:8893006 "the mu-opioid-receptor gene product is the molecular target of morphine in vivo"].
 - Structures (mouse receptor): antagonist-bound crystal [PMID:22437502],
   agonist + G protein mimetic nanobody [PMID:26245379], DAMGO-MOR-Gi cryo-EM
-  [PMID:29899455 "mediated by μOR signalling through the adenylyl
-  cyclase-inhibiting heterotrimeric G protein Gi"].
+  [source: PMID:29899455 "mediated by μOR signalling through the adenylyl cyclase-inhibiting heterotrimeric G protein Gi"].
 
 ## Signaling (Gi/o arm)
 
 - Adenylyl cyclase inhibition by human MOR in heterologous cells
-  [PMID:14573758 "DAMGO inhibition of forskolin-stimulated adenylyl cyclase"]
-  [PMID:19788913 "RanBPM had no effect on MOP-mediated inhibition of adenylyl
-  cyclase"] [PMID:7957926 "Both receptors show similar ligand binding and coupling
-  to cAMP in CHO-K1 cells"].
-- G beta-gamma effectors: GIRK activation [PMID:7891175 "This receptor displays
-  functional coupling to a recently cloned G-protein-activated K+ channel"];
+  [source: PMID:14573758 "DAMGO inhibition of forskolin-stimulated adenylyl cyclase"]
+  [source: PMID:19788913 "RanBPM had no effect on MOP-mediated inhibition of adenylyl cyclase"] [source: PMID:7957926 "Both receptors show similar ligand binding and coupling to cAMP in CHO-K1 cells"].
+- G beta-gamma effectors: GIRK activation [source: PMID:7891175 "This receptor displays functional coupling to a recently cloned G-protein-activated K+ channel"];
   UniProt also lists inhibition of N- and L-type Ca channels, PLC, MAPK (mostly By
   similarity). MOR does not itself have channel activity; the ISS "voltage-gated
   calcium channel activity" row confuses an effector with the receptor.
 - Canonical MOR1 couples to Gi/o, whereas the 6TM MOR1K isoform couples to Gs
-  and is retained intracellularly [PMID:20525224 "unlike MOR1, which couples to
-  the inhibitory Galphai/o complex, MOR1K couples to the stimulatory Galphas
-  complex"].
+  and is retained intracellularly [source: PMID:20525224 "unlike MOR1, which couples to the inhibitory Galphai/o complex, MOR1K couples to the stimulatory Galphas complex"].
 
 ## Regulation: GRK / beta-arrestin, desensitization, bias
 
-- Kinase-modulated desensitization of human MOR [PMID:7891175 "The extent of
-  desensitization was potentiated by both the multifunctional
-  calcium/calmodulin-dependent protein kinase and protein kinase C"].
-- beta-arrestin 2 limits morphine analgesia in vivo [PMID:10617462 "Functional
-  deletion of the beta-arrestin 2 gene in mice resulted in remarkable
-  potentiation and prolongation of the analgesic effect of morphine"].
-- Biased ligands: [PMID:27533032 "PZM21-a potent Gi activator with exceptional
-  selectivity for μOR and minimal β-arrestin-2 recruitment"]. Whether arrestin
+- Kinase-modulated desensitization of human MOR [source: PMID:7891175 "The extent of desensitization was potentiated by both the multifunctional calcium/calmodulin-dependent protein kinase and protein kinase C"].
+- beta-arrestin 2 limits morphine analgesia in vivo [source: PMID:10617462 "Functional deletion of the beta-arrestin 2 gene in mice resulted in remarkable potentiation and prolongation of the analgesic effect of morphine"].
+- Biased ligands: [source: PMID:27533032 "PZM21-a potent Gi activator with exceptional selectivity for μOR and minimal β-arrestin-2 recruitment"]. Whether arrestin
   vs G protein signaling separates analgesia from respiratory depression is
   contested in later literature (not cached here); GO currently has no way to
   distinguish G protein-biased from arrestin-dependent MOR signaling.
-- Interactors modulating trafficking: filamin A [PMID:14573758
-  "agonist-induced receptor down-regulation and functional desensitization were
-  virtually abolished in cells lacking filamin A"], RanBPM [PMID:19788913],
-  WLS/GPR177 [PMID:20214800 "morphine treatment promotes formation of MOR/GPR177
-  complexes. This in turn results in sequestration of GPR177 and inhibition of
-  Wnt protein secretion."].
+- Interactors modulating trafficking: filamin A [source: PMID:14573758 "agonist-induced receptor down-regulation and functional desensitization were virtually abolished in cells lacking filamin A"], RanBPM [PMID:19788913],
+  WLS/GPR177 [source: PMID:20214800 "morphine treatment promotes formation of MOR/GPR177 complexes. This in turn results in sequestration of GPR177 and inhibition of Wnt protein secretion."].
 
 ## Location
 
@@ -122,18 +97,15 @@ against their cached titles: PMID:8893006 (Oprm1 knockout), PMID:10617462
   [P01210]: PENK; NbExp=3"; MODIFY to GO:0004985 (endogenous opioid peptide
   ligand), not REMOVE.
 - Mouse sources traced via QuickGO for P42866: GO:0050769 IMP
-  [PMID:16682964 "implicating a role for receptor-receptor interactions in
-  modulating neuritogenesis"]; GO:0098982 SynGO [PMID:31818459 "this release was
-  attenuated by presynaptic mu opioid receptors (MORs) activation"].
-- Ethanol: [PMID:10869404 "In no case did knockout mice show evidence of
-  ethanol self-administration"].
+  [source: PMID:16682964 "implicating a role for receptor-receptor interactions in modulating neuritogenesis"]; GO:0098982 SynGO [source: PMID:31818459 "this release was attenuated by presynaptic mu opioid receptors (MORs) activation"].
+- Ethanol: [source: PMID:10869404 "In no case did knockout mice show evidence of ethanol self-administration"].
 
 ## 2026-10-31: merge with parallel review (PR #5350)
 
 A second, independent review of OPRM1 was made in PR #5350. This review (#5042) is kept
 as the base. Ported from #5350: PMID:42870023 (Deutsch et al. 2026, Nat Struct Mol
 Biol), which used mouse μOR coupled to human Gαi1β1γ2 and shows that agonist efficacy
-is encoded in how fast the Gi α-helical domain opens for GDP release [PMID:42870023 "Mean dwell times in this high-FRET state (τhigh) depended strongly on ligand efficacy"]. Added as a reference, with two suggested questions and one suggested
+is encoded in how fast the Gi α-helical domain opens for GDP release [source: PMID:42870023 "Mean dwell times in this high-FRET state (τhigh) depended strongly on ligand efficacy"]. Added as a reference, with two suggested questions and one suggested
 experiment on whether this holds for human OPRM1 and its N40D variant.
 
 ## 2026-11-23 ORGANELLES endosome batch 1

@@ -38,22 +38,22 @@ primary evidence base is one abstract.
 
 ### The decisive finding — sign reversal of the HR-repair role
 
-[PMID:41066557 "A cGAS-mediated mechanism in naked mole-rats potentiates DNA repair and delays aging.", "naked mole-rat cyclic guanosine monophosphate-adenosine monophosphate synthase (cGAS) lacks the suppressive function of human or mouse homologs in homologous recombination repair through the alteration of four amino acids during evolution"]
+"A cGAS-mediated mechanism in naked mole-rats potentiates DNA repair and delays aging." (PMID:41066557) [source: PMID:41066557 "naked mole-rat cyclic guanosine monophosphate-adenosine monophosphate synthase (cGAS) lacks the suppressive function of human or mouse homologs in homologous recombination repair through the alteration of four amino acids during evolution"]
 
 This is a direct, species-specific contradiction of one propagated term,
 `GO:2000042 negative regulation of double-strand break repair via homologous recombination`.
 The mechanism given is:
 
-[PMID:41066557 "The changes enable cGAS to retain chromatin longer upon DNA damage by weakening TRIM41-mediated ubiquitination and interaction with the segregase P97."]
+[source: PMID:41066557 "The changes enable cGAS to retain chromatin longer upon DNA damage by weakening TRIM41-mediated ubiquitination and interaction with the segregase P97."]
 
-[PMID:41066557 "Prolonged chromatin binding of cGAS enhanced the interaction between repair factors FANCI and RAD50 to facilitate RAD50 recruitment to damage sites, thereby potentiating homologous recombination repair."]
+[source: PMID:41066557 "Prolonged chromatin binding of cGAS enhanced the interaction between repair factors FANCI and RAD50 to facilitate RAD50 recruitment to damage sites, thereby potentiating homologous recombination repair."]
 
 and the organismal consequence:
 
-[PMID:41066557 "Moreover, the four amino acids mediate the function of cGAS in antagonizing cellular and tissue aging and extending life span."]
+[source: PMID:41066557 "Moreover, the four amino acids mediate the function of cGAS in antagonizing cellular and tissue aging and extending life span."]
 
 The Science commentary agrees on the framing but adds no independent data:
-[PMID:41066590 "A DNA repair function in a cytosolic sensor demonstrates a potential role in naked mole-rat longevity."]
+[source: PMID:41066590 "A DNA repair function in a cytosolic sensor demonstrates a potential role in naked mole-rat longevity."]
 
 PMID:41935903 (Sci Bull) and PMID:41198971 (Nat Aging) are cached with **no abstract body
 at all** — title and metadata only. Nothing can be quoted from them, and neither is
@@ -86,7 +86,7 @@ feature through the alignment. Full write-up in `Cgas-bioinformatics/RESULTS.md`
 Two results matter.
 
 **(a) No pseudoenzyme signature.**
-[file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "Every catalytically important residue that UniProt annotates on human cGAS is present and identical in the naked mole-rat protein"]
+[source: file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "Every catalytically important residue that UniProt annotates on human cGAS is present and identical in the naked mole-rat protein"]
 The catalytic Mg(2+) triad transfers as human E225/D227/D319 → **E257/D259/D351**; the
 zinc thumb H390/C396/C397/C404 → **H422/C428/C429/C436**; the ATP/GTP/cGAMP contacts and
 the nucleosome acidic-patch arginine anchor R255 → **R287** are all conserved. 12 of 15
@@ -94,7 +94,7 @@ annotated single-residue human sites are identical, 0 gapped; against mouse, 13 
 The three substitutions are a GTP contact (T211→A243) and two N-terminal DNA-curvature
 residues in the poorly conserved disordered arm — none catalytic. Overall identity is
 ordinary orthologue-level:
-[file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "Global identity to human cGAS is 58.2% over aligned columns (55.2% to mouse)"]
+[source: file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "Global identity to human cGAS is 58.2% over aligned columns (55.2% to mouse)"]
 
 The conserved arginine anchor is worth flagging separately: R287 is the residue that docks
 cGAS onto the nucleosome acidic patch, so its retention is independently consistent with
@@ -108,15 +108,15 @@ numbering the wild-type residues are exactly S463, E511, Y527, T530, and the ali
 residues are exactly D431, K479, L495, K498 (mouse: D416, K464, L480, R483). So the named
 series is a *humanising* one, which is self-consistent with the abstract's account of four
 amino acids altered during evolution. And:
-[file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "All four positions fall inside the C-terminal Mab-21-like HhH/H2TH-like domain that UniProt annotates at 437-541 on A0AAX6RS70."]
-[file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "The divergence that reverses the HR phenotype sits in a C-terminal regulatory surface, not in the active site."]
+[source: file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "All four positions fall inside the C-terminal Mab-21-like HhH/H2TH-like domain that UniProt annotates at 437-541 on A0AAX6RS70."]
+[source: file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "The divergence that reverses the HR phenotype sits in a C-terminal regulatory surface, not in the active site."]
 
 This is the pivot of the whole review. It separates *what the protein can do* (unchanged)
 from *how it is regulated on chromatin* (changed) — which is exactly why a single
 propagated term flips sign while the rest of the set survives.
 
 Limits are recorded honestly in RESULTS.md:
-[file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "it does not demonstrate that the naked mole-rat enzyme actually produces cGAMP, and no naked mole-rat biochemical assay of cGAMP synthesis was found in the cached literature"]
+[source: file:HETGA/Cgas/Cgas-bioinformatics/RESULTS.md "it does not demonstrate that the naked mole-rat enzyme actually produces cGAMP, and no naked mole-rat biochemical assay of cGAMP synthesis was found in the cached literature"]
 
 ## 4. How each annotation was decided
 
@@ -153,7 +153,7 @@ Final counts: ACCEPT 7 · UNDECIDED 4 · KEEP_AS_NON_CORE 1 · REMOVE 1 · NEW 1
 ### Why no `NEW` annotation for the ageing phenotype
 
 The abstract does support an anti-ageing role
-([PMID:41066557 "Moreover, the four amino acids mediate the function of cGAS in antagonizing cellular and tissue aging and extending life span."]),
+([source: PMID:41066557 "Moreover, the four amino acids mediate the function of cGAS in antagonizing cellular and tissue aging and extending life span."]),
 and terms such as `GO:2000773 negative regulation of cellular senescence` exist. I did not
 propose one. Lifespan extension and reduced senescence here are the downstream, indirect
 consequence of better HR repair, demonstrated by a gain-of-function substitution series;
@@ -170,8 +170,8 @@ careful and well disciplined: it verifies gene identity, separates "direct other
 from "inference" in a per-claim table, and refuses to attribute naked-mole-rat longevity to
 this protein without evidence. It contributes one thing nothing else in the folder does —
 quantitative grounding for the claim that chromatin-bound cGAS is the *restrained* pool:
-[file:HETGA/Cgas/Cgas-deep-research-falcon.md "A 2024 authoritative review reports that nuclear cGAS can constitute approximately **85–95%** of total cGAS in some cell types."]
-[file:HETGA/Cgas/Cgas-deep-research-falcon.md "mouse R241E generated about **300-fold** more basal cGAMP than wild type, and human R255E generated over **100-fold** more"]
+[source: file:HETGA/Cgas/Cgas-deep-research-falcon.md "A 2024 authoritative review reports that nuclear cGAS can constitute approximately **85–95%** of total cGAS in some cell types."]
+[source: file:HETGA/Cgas/Cgas-deep-research-falcon.md "mouse R241E generated about **300-fold** more basal cGAMP than wild type, and human R255E generated over **100-fold** more"]
 
 That second number is directly load-bearing here, because R255 is the arginine anchor I had
 already shown to be conserved as **R287** in the naked-mole-rat protein. So the residue that
@@ -180,8 +180,8 @@ caveat on the interferon arm from a hand-wave into a specific mechanistic worry:
 naked-mole-rat adaptation makes the protein spend *longer* in the restrained state.
 
 **But falcon missed the decisive paper entirely.** It states:
-[file:HETGA/Cgas/Cgas-deep-research-falcon.md "the literature search found **no direct biochemical, localization, structural, knockout, or substrate-specificity study of A0AAX6RS70 or XP_021099394.1 itself**"]
-[file:HETGA/Cgas/Cgas-deep-research-falcon.md "There is no verified naked-mole-rat kinetic constant, catalytic rate, DNA-length response curve, product measurement, structure, tissue-expression map, or subcellular localization for this accession."]
+[source: file:HETGA/Cgas/Cgas-deep-research-falcon.md "the literature search found **no direct biochemical, localization, structural, knockout, or substrate-specificity study of A0AAX6RS70 or XP_021099394.1 itself**"]
+[source: file:HETGA/Cgas/Cgas-deep-research-falcon.md "There is no verified naked-mole-rat kinetic constant, catalytic rate, DNA-length response curve, product measurement, structure, tissue-expression map, or subcellular localization for this accession."]
 
 PMID:41066557 is exactly such a study, is in *Science*, and is **already cached in this
 repository**. Falcon's whole section 8 ("Naked-mole-rat-specific interpretation") is built on

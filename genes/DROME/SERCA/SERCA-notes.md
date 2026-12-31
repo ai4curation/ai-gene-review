@@ -12,11 +12,11 @@
 ### Key points
 
 - Core function: P-type Ca2+-ATPase pumping cytosolic Ca2+ into the ER/SR lumen
-  [PMID:24807223 "SERCA, an endoplasmic reticulum (ER) calcium pump, is solely responsible for transporting cytosolic calcium into the ER lumen."].
-- Only SERCA in the fly [PMID:23434461 "knockdown of Ca-P60A, the only SERCA expressed in Drosophila"].
+  [source: PMID:24807223 "SERCA, an endoplasmic reticulum (ER) calcium pump, is solely responsible for transporting cytosolic calcium into the ER lumen."].
+- Only SERCA in the fly [source: PMID:23434461 "knockdown of Ca-P60A, the only SERCA expressed in Drosophila"].
 - PMID:22952921 (photoreceptor lamina, Astorga et al. 2012): thapsigargin and sercaTS at 41 C reduce
   depolarization-induced FM dye labelling of photoreceptor boutons by about half/64%
-  [PMID:22952921 "These results support the notion that Ca2+ released from the ER contributes to synaptic activity in the lamina."].
+  [source: PMID:22952921 "These results support the notion that Ca2+ released from the ER contributes to synaptic activity in the lamina."].
   This is a downstream (store-filling) role; it does not justify a NEW process annotation on SERCA by
   the NEW bar (SERCA does not perform exocytosis), so it is used only as background.
 

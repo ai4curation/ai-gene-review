@@ -16,14 +16,10 @@ single paper (PMID:28524228), which is abstract-only in the cache and has no PMC
 
 ## Literature
 
-- Li et al. 2017 solved the structure and assayed activity [PMID:28524228 "we determined its crystal
-  structure and confirmed it to be a NAD(P)-dependent short-chain dehydrogenase/reductase"]; the activity
-  spectrum indicates a carbonyl reductase [PMID:28524228 "Structural similarity and activity for a broad
-  range of substrates indicate that PA4079 functions as a carbonyl reductase."]. NADP binding orders the
-  substrate-specificity loop [PMID:28524228 "NADP stabilizes the active site specificity loop"]. Expression
-  stays high under antibiotic exposure [PMID:28524228 "pa4079 maintains high expression levels during
-  antibiotic exposure"], and the authors only speculate about drug reduction [PMID:28524228 "its possible
-  reduction of antimicrobial drugs"].
+- Li et al. 2017 solved the structure and assayed activity [source: PMID:28524228 "we determined its crystal structure and confirmed it to be a NAD(P)-dependent short-chain dehydrogenase/reductase"]; the activity
+  spectrum indicates a carbonyl reductase [source: PMID:28524228 "Structural similarity and activity for a broad range of substrates indicate that PA4079 functions as a carbonyl reductase."]. NADP binding orders the
+  substrate-specificity loop [source: PMID:28524228 "NADP stabilizes the active site specificity loop"]. Expression
+  stays high under antibiotic exposure [source: PMID:28524228 "pa4079 maintains high expression levels during antibiotic exposure"], and the authors only speculate about drug reduction [source: PMID:28524228 "its possible reduction of antimicrobial drugs"].
 - The physiological substrate is unknown; no mutant phenotype has been reported. I therefore propose no
   biological process term.
 

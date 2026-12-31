@@ -1,0 +1,9 @@
+# LACTB2 and related metalloenzymes
+
+The reference tree has 116 leaves from 95 species. SF0 contributes 97 leaves, but its common ancestor PTN000566095 also contains eight leaves assigned to other subfamilies. PANTHER 19.0 names the family ENDORIBONUCLEASE LACTB2. The InterPro family metadata emphasizes secondary-metabolite thioesterases. Human LACTB2 has experimentally demonstrated RNA hydrolysis. The fungal process evidence comes from a different branch. A family name alone cannot identify the substrate for an uncharacterized member. [Human LACTB2 biochemical and structural study](https://pubmed.ncbi.nlm.nih.gov/26826708/) · [InterPro PTHR23131](https://www.ebi.ac.uk/interpro/entry/panther/PTHR23131/)
+
+The coordinate analysis distinguishes zinc contacts within a single LACTB2 chain from proximity to an adjacent molecule. The family alignment compares the eight human UniProt feature positions across the descendants of PTN001138588. Per-chain atom distances, per-leaf residue calls, and the reproduction recipe are in the [LACTB2 analysis](../../../genes/human/LACTB2/LACTB2-bioinformatics/RESULTS.md).
+
+The human donor falls within the bilaterian child of the animal gain. The two other children cover a cnidarian and placozoan sequences. The sole experimental donor for the three animal annotations is human LACTB2. Bovine liver matrix protein was also separated by gel filtration in the same paper. Both observations come from mammals. Neither the presence of the metal ligands nor the size of the family determines a mitochondrial targeting signal. [Levy et al., Figure 1](https://pubmed.ncbi.nlm.nih.gov/26826708/)
+
+All five seeds for secondary metabolite biosynthesis lie below PTN001898571. This ten-leaf subtree sits four steps below the 19-leaf fungal gain. Other fungal members could participate in secondary metabolism, but their placement alone does not establish that process. The fungal GO term does not propagate to the human protein.

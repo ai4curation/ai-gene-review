@@ -16,8 +16,8 @@ step of ketogenesis. The product HMG-CoA is cleaved by HMG-CoA lyase (Hmgcl) to
 yield acetoacetate (the first ketone body) and acetyl-CoA.
 
 Key references:
-- [PMID:1971108 "We report the isolation and characterization of a 1994-base-pair cDNA that encompasses the entire transcription unit of the mitochondrial 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) synthase (EC 4.1.3.5.) gene from rat"]
-- [PMID:8097464 "Mitochondrial 3-hydroxy-3-methylglutaryl-coenzyme-A (HMG-CoA) synthase, a liver-specific enzyme, is a constituent of the HMG-CoA cycle responsible for ketone-body synthesis"]
+- [source: PMID:1971108 "We report the isolation and characterization of a 1994-base-pair cDNA that encompasses the entire transcription unit of the mitochondrial 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) synthase (EC 4.1.3.5.) gene from rat"]
+- [source: PMID:8097464 "Mitochondrial 3-hydroxy-3-methylglutaryl-coenzyme-A (HMG-CoA) synthase, a liver-specific enzyme, is a constituent of the HMG-CoA cycle responsible for ketone-body synthesis"]
 
 ## Regulation
 
@@ -25,24 +25,24 @@ Key references:
 Glucagon activates HMG-CoA synthase by decreasing succinylation. In fed rats,
 the enzyme is ~40% succinylated and inactive; glucagon lowers succinyl-CoA and
 decreases succinylation to <10%, activating the enzyme.
-- [PMID:1967579 "mitochondrial HMG-CoA synthase in fed rats is normally substantially succinylated (about 40%) and inactivated, and that glucagon increases the activity of HMG-CoA synthase by lowering the concentration of succinyl-CoA"]
+- [source: PMID:1967579 "mitochondrial HMG-CoA synthase in fed rats is normally substantially succinylated (about 40%) and inactivated, and that glucagon increases the activity of HMG-CoA synthase by lowering the concentration of succinyl-CoA"]
 
 ### Insulin repression via FKHRL1
 Insulin inhibits HMGCS2 gene expression through the forkhead transcription
 factor FKHRL1 (FOXO3a). An FKHRL1-responsive element (AAAAATA) at -211 bp
 mediates transcriptional repression.
-- [PMID:12027802 "FKHRL1 stimulates transcription from transfected 3-hydroxy-3-methylglutaryl-CoA synthase promoter-luciferase reporter constructs, and that this stimulation is repressed by insulin"]
+- [source: PMID:12027802 "(FKHR) subclass of the Fox family of transcription factors, stimulates transcription from transfected 3-hydroxy-3-methylglutaryl-CoA synthase promoter-luciferase reporter constructs, and that this stimulation is repressed by insulin."]
 
 ### Starvation, fat feeding, diabetes
 Protein rapidly increases in response to cAMP, dexamethasone, starvation, fat
 feeding, and diabetes; decreased by insulin and refeeding.
-- [PMID:7902069 "The amount of mitochondrial HMG-CoA synthase protein rapidly increased in response to cyclic AMP, dexamethasone, starvation, fat feeding, and diabetes, whereas it was decreased by insulin and refeeding"]
+- [source: PMID:7902069 "The amount of mitochondrial HMG-CoA synthase protein rapidly increased in response to cyclic AMP, dexamethasone, starvation, fat feeding, and diabetes, whereas it was decreased by insulin and refeeding"]
 
 ### Glucocorticoid regulation
 Dexamethasone effects: decreases mit. HMG-CoA synthase activity in suckling
 rat liver and intestine.
-- [PMID:9546617 "Dexamethasone produced a 2 fold increase in mRNA and activity of CPT I in intestine, but led to a decrease in mit. HMG-CoA synthase"]
-- [PMID:9798904 "glucocorticoid hydrocortisone effects a selective fourfold increase in mHS mRNA abundances in both neonatal meningeal fibroblasts and neonatal cortical astrocytes"]
+- [source: PMID:9546617 "Dexamethasone produced a 2 fold increase in mRNA and activity of CPT I in intestine, but led to a decrease in mit. HMG-CoA synthase"]
+- [source: PMID:9798904 "glucocorticoid hydrocortisone effects a selective fourfold increase in mHS mRNA abundances in both neonatal meningeal fibroblasts and neonatal cortical astrocytes"]
 
 ### Succinylation/desuccinylation (post-translational)
 UniProt notes that SIRT5 desuccinylates HMGCS2; succinylation at Lys-83 and
@@ -54,18 +54,18 @@ Lys-310 inhibits activity.
 Expressed in liver, intestine, and kidney of suckling rats. Postnatal increase
 correlates with glucagon levels. Expression disappears from intestine and kidney
 upon weaning to high-carbohydrate diet but is re-induced by high-fat diet.
-- [PMID:8099282 "Hepatic, intestinal and renal HMG-CoA synthase mRNA levels increased slowly during foetal life and markedly after birth"]
-- [PMID:8620869 "The expression of mitochondrial 3-hydroxy-3-methylglutaryl-coenzyme-A synthase in neonatal rat intestine and liver is under transcriptional control"]
+- [source: PMID:8099282 "Hepatic, intestinal and renal HMG-CoA synthase mRNA levels increased slowly during foetal life and markedly after birth"]
+- "The expression of mitochondrial 3-hydroxy-3-methylglutaryl-coenzyme-A synthase in neonatal rat intestine and liver is under transcriptional control" (PMID:8620869)
 
 ### Adipose tissue expression
 Atypical expression in subcutaneous adipose tissue of male rats, dependent on
 age (from 9 weeks) and sex (higher in males). Testosterone-dependent.
-- [PMID:10357839 "The expression of mtHMG-CoA synthase is suppressed in SC fat pads of castrated male rats whereas treatment of castrated rats with testosterone restores a normal level of expression"]
+- [source: PMID:10357839 "The expression of mtHMG-CoA synthase is suppressed in SC fat pads of castrated male rats whereas treatment of castrated rats with testosterone restores a normal level of expression"]
 
 ### Colonic mucosa
 Expression modulated by bacterial species, particularly butyrate-producing
 bacteria (Clostridium paraputrificum).
-- [PMID:14686922 "the intestinal flora, through butyrate production, could control the expression of colonic mHMGCoA synthase and glutaminase"]
+- [source: PMID:14686922 "the intestinal flora, through butyrate production, could control the expression of colonic mHMGCoA synthase and glutaminase"]
 
 ## Response Annotations Assessment
 
@@ -135,7 +135,7 @@ Live QuickGO returned 55 P22791 annotations, including GO:0008299 IEA (InterPro 
 ## Re-review 2026-10-10
 
 GOA refresh (commit a3cf70b6d) changes:
-- 2 new rows, both HMG-CoA synthase activity (GO:0004421) from human HMGCS2 (UniProtKB:P54868): one ISO (a donor-split duplicate of the mouse-donor ISO row) and one ISS. Both ACCEPT, matching the direct rat evidence [PMID:1971108 "The expression product of the cDNA in Escherichia coli has HMG-CoA synthase activity"].
+- 2 new rows, both HMG-CoA synthase activity (GO:0004421) from human HMGCS2 (UniProtKB:P54868): one ISO (a donor-split duplicate of the mouse-donor ISO row) and one ISS. Both ACCEPT, matching the direct rat evidence [source: PMID:1971108 "The expression product of the cDNA in Escherichia coli has HMG-CoA synthase activity"].
 - 2 rows retired: the GO:0010142 (farnesyl diphosphate biosynthetic process, mevalonate pathway) IBA and IEA rows. GO:0010142 is obsolete (see projects/MEVALONATE_PATHWAY_OBSOLETION.md). Both stay UNDECIDED as set in the 2026-09 reviews; a sentence was added confirming that GOA has withdrawn them.
 
 Other changes:

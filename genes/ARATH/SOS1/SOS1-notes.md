@@ -23,17 +23,17 @@ the regulatory/autoinhibitory machinery [UniProt FT TOPO_DOM/TRANSMEM].
 - Na+ specificity demonstrated functionally: when expressed in a yeast mutant lacking
   endogenous Na+ transporters, SOS1 reduced Na+ accumulation and improved salt tolerance,
   but was "inefficient for K+ efflux or uptake in vivo"
-  [PMID:11884687 "SOS1 activity was specific for Na+ because the plant protein was inefficient for K+ efflux or uptake in vivo"].
+  [source: PMID:11884687 "SOS1 activity was specific for Na+ because the plant protein was inefficient for K+ efflux or uptake in vivo"].
 - KM ≈ 22.8 mM for Na+ [UniProt BIOPHYSICOCHEMICAL PROPERTIES; ECO:0000269|PubMed:12805632].
 - A K+/H+ antiporter catalytic activity is also curated (RHEA:29467) with the same
   evidence (PubMed:12239394), but the in vivo data argue SOS1 is Na+-specific and the
   sos1 K+ phenotype is indirect (linked Na+/K+ exchange at the xylem/symplast boundary)
-  [PMID:11884687 "net Na+/K+ exchange was achieved by coupling Na+/H+ and K+/H+ antiport activities at the xylem/symplast boundary"; "Perhaps under low K+ availability, a functional SOS1 is required to enable K+ loading to the xylem"].
+  [source: PMID:11884687 "net Na+/K+ exchange was achieved by coupling Na+/H+ and K+/H+ antiport activities at the xylem/symplast boundary"] [source: PMID:11884687 "Perhaps under low K+ availability, a functional SOS1 is required to enable K+ loading to the xylem"].
 
 ## Localization
 
 - Plasma membrane, multi-pass. SOS1-GFP fusion localizes to the plasma membrane in
-  transgenic Arabidopsis [PMID:11884687 "confocal imaging of the SOS1-GFP fusion protein indicated a plasma membrane localization of SOS1"].
+  transgenic Arabidopsis [source: PMID:11884687 "confocal imaging of the SOS1-GFP fusion protein indicated a plasma membrane localization of SOS1"].
   Also IDA in PMID:10823923 (TAIR) and consistent with the predicted topology.
 - A single proteomic study reports SOS1 in a "mixed" chloroplast envelope preparation
   [PMID:12938931]; this is a large-scale organelle proteomics dataset (392 nonredundant
@@ -49,21 +49,21 @@ the regulatory/autoinhibitory machinery [UniProt FT TOPO_DOM/TRANSMEM].
   sos1 mutants are >20x more sensitive to NaCl [PMID:12239394 abstract].
 - Long-distance Na+ transport (root-to-shoot) and control of xylem Na+ load. SOS1 is
   expressed in parenchyma cells at the xylem/symplast boundary and regulates xylem sap
-  Na+ content [PMID:11884687 "SOS1 is critical for controlling long-distance Na+ transport from root to shoot"; "Regulates Na(+) content of the xylem sap" — UniProt FUNCTION].
+  Na+ content [source: PMID:11884687 "SOS1 is critical for controlling long-distance Na+ transport from root to shoot"] [source: file:ARATH/SOS1/SOS1-uniprot.txt "Regulates Na(+) content of the xylem sap"] (PMID:11884687) — UniProt FUNCTION.
 - Response to salt stress (IMP/IEP in multiple papers; SOS1 transcript induced by Na+ in
-  a SOS-pathway-dependent manner) [PMID:10823923 "SOS1 gene expression in plants is up-regulated in response to NaCl stress"].
+  a SOS-pathway-dependent manner) [source: PMID:10823923 "SOS1 gene expression in plants is up-regulated in response to NaCl stress"].
 - Oxidative-stress / ROS modulation: SOS1 C-terminal tail interacts with RCD1 and SOS1
   influences ROS-related gene expression; sos1 mutants over-accumulate ROS under salt but
   are MORE tolerant to chloroplastic ROS (methyl viologen) — SOS1 plays a "negative role"
   in oxidative-stress tolerance via apoplastic pH/NADPH-oxidase
-  [PMID:17023541 "SOS1 interacts through its predicted cytoplasmic tail with RCD1, a regulator of oxidative-stress responses"]
-  [PMID:17996020 "mutations in the SOS1 gene render sos1 mutants more tolerant to paraquat ... indicating that SOS1 plays negative roles in tolerance of oxidative stress"].
+  [source: PMID:17023541 "SOS1 interacts through its predicted cytoplasmic tail with RCD1, a regulator of oxidative-stress responses"]
+  [source: PMID:17996020 "mutations in the SOS1 gene render sos1 mutants more tolerant to paraquat ... indicating that SOS1 plays negative roles in tolerance of oxidative stress"].
   These ROS roles are real but secondary/indirect to the core Na+/H+ antiport function.
 
 ## Regulation
 
 - SOS2-SOS3 phosphorylation relieves C-terminal autoinhibition.
-  [PMID:21262798 "SOS1 is maintained in a resting state by a C-terminal auto-inhibitory domain that is the target of SOS2-SOS3"; "SOS1 is relieved from auto-inhibition upon phosphorylation of the auto-inhibitory domain by SOS2-SOS3"]
+  [source: PMID:21262798 "SOS1 is maintained in a resting state by a C-terminal auto-inhibitory domain that is the target of SOS2-SOS3"] [source: PMID:21262798 "SOS1 is relieved from auto-inhibition upon phosphorylation of the auto-inhibitory domain by SOS2-SOS3"]
   Phosphosite Ser1138 (recognition Ser1136) [PMID:21262798 Discussion].
 - Interactors (IntAct): CIPK24/SOS2 (Q9LDI3) and RCD1 (Q8RY59) [UniProt INTERACTION].
 

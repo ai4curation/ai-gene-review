@@ -14,8 +14,7 @@ negative regulator of skeletal-muscle mass.
   [file:human/MSTN/MSTN-uniprot.txt CC:FUNCTION].
 - Loss of function causes muscle overgrowth across species: double-muscled cattle
   (McPherron & Lee 1997), and a human child homozygous for a splice mutation with gross
-  muscle hypertrophy [PMID:15215484 "Myostatin mutation associated with gross muscle
-  hypertrophy in a child"]. This is the basis for the MSLHP disease link
+  muscle hypertrophy "Myostatin mutation associated with gross muscle hypertrophy in a child" (PMID:15215484). This is the basis for the MSLHP disease link
   [file:human/MSTN/MSTN-uniprot.txt CC:DISEASE] and for the core BP
   negative regulation of skeletal muscle tissue growth (GO:0048632).
 
@@ -23,7 +22,7 @@ negative regulator of skeletal-muscle mass.
 
 MSTN is made as a precursor: signal peptide 1-23, propeptide 24-266, mature chain
 267-375 [file:human/MSTN/MSTN-uniprot.txt FT]. The mature protein is a disulfide-linked
-homodimer [file:human/MSTN/MSTN-uniprot.txt CC:SUBUNIT "Homodimer; disulfide-linked"].
+homodimer [source: file:human/MSTN/MSTN-uniprot.txt "Homodimer; disulfide-linked"] (CC:SUBUNIT).
 
 - "Synthesized as large precursor molecule that undergoes proteolytic cleavage to generate
   an N-terminal propeptide and a disulfide linked C-terminal dimer, which is the
@@ -33,15 +32,10 @@ homodimer [file:human/MSTN/MSTN-uniprot.txt CC:SUBUNIT "Homodimer; disulfide-lin
   cleavage of the prodomain by a tolloid-like metalloproteinase."
   [file:human/MSTN/MSTN-uniprot.txt CC:PTM].
 - Furin (P09958) cleaves promyostatin at the RSRR site (98-99 SITE); BMP1/tolloid (P13497)
-  cleaves the propeptide to liberate the active dimer [PMID:23829672 "After cleavage by a
-  furin-type protease, the propeptide and growth factor domains remain associated, forming
-  a noncovalent complex, the latent myostatin complex. Mature myostatin is liberated from
-  latent myostatin by bone morphogenetic protein 1/tolloid proteases."].
+  cleaves the propeptide to liberate the active dimer [source: PMID:23829672 "After cleavage by a furin-type protease, the propeptide and growth factor domains remain associated, forming a noncovalent complex, the latent myostatin complex. Mature myostatin is liberated from latent myostatin by bone morphogenetic protein 1/tolloid proteases."].
 - The K153R polymorphism increases the rate of promyostatin activation by furin
   [PMID:25543063 title].
-- Structure of the human pro-myostatin and the basis of latency: [PMID:29330193 "Myostatin,
-  a key regulator of muscle mass in vertebrates, is biosynthesised as a latent precursor in
-  muscle and is activated by sequential proteolysis of the pro-domain"]. The latency
+- Structure of the human pro-myostatin and the basis of latency: [source: PMID:29330193 "Myostatin, a key regulator of muscle mass in vertebrates, is biosynthesised as a latent precursor in muscle and is activated by sequential proteolysis of the pro-domain"]. The latency
   mechanism is distinct from pro-TGF-beta1.
 
 The GOA GO:0005515 protein-binding IPI rows capture these processing/regulatory partners
@@ -66,9 +60,7 @@ pathway.
   TGFBR1/ALK5, Q13705 ACVR2B/ActRIIB) and of the GO:0045893 positive-regulation-of-
   transcription IDA row.
 - Downstream in myoblasts MSTN inhibits the Akt/mTOR/p70S6K pathway and blocks differentiation
-  [PMID:19357233 "Myostatin requires both Smad2 and Smad3 downstream of the activin receptor II
-  (ActRII)/activin receptor-like kinase (ALK) receptor complex", "Myostatin inhibits activation
-  of the Akt/mammalian target of rapamycin (mTOR)/p70S6 protein synthesis pathway"]. This grounds
+  [source: PMID:19357233 "Myostatin requires both Smad2 and Smad3 downstream of the activin receptor II (ActRII)/activin receptor-like kinase (ALK) receptor complex"] [source: PMID:19357233 "Myostatin inhibits activation of the Akt/mammalian target of rapamycin (mTOR)/p70S6 protein synthesis pathway"]. This grounds
   the GO:0045662 (neg reg myoblast differentiation), GO:0046716 (muscle cell homeostasis) and
   GO:0051898 (neg reg PI3K/Akt) IDA rows.
 

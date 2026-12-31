@@ -9,16 +9,14 @@
   `PTN000093963`.
 - Checked newer literature for Candida Eaf3 and the Rpd3/Rpd31/Rco1 branch. No
   newer Candida EAF3-specific experiment superseded the 2008 NuA4 curation
-  [PMID:18685084, "Based on the Candida Genome Database, orthologues of all but
-  one of the subunits of the S. cerevisiae NuA4 complex exist in C. albicans"].
+  [source: PMID:18685084 "Based on the Candida Genome Database, orthologues of all but one of the subunits of the S. cerevisiae NuA4 complex exist in C. albicans"].
   The local cache drops the rows of Table 4, so I checked the PMC rendering;
   the table lists `EAF3`/`orf19.2660` as the Candida ortholog of budding-yeast
   `EAF3`.
 - The 2016 Rpd3/Rpd31 paper is relevant but not enough to remove the Rpd3S PAINT
   inference. Xie et al. did not recover Eaf3/Rco1 in their initial Rpd3/Rpd31
   purifications, then used targeted co-IP to show that Rco1 interacts with
-  Rpd31 rather than Rpd3 [PMID:27935838, "Rpd31 but not Rpd3 represents the HDAC
-  component of the CaRpd31S regulatory complex"]. This supports a divergent
+  Rpd31 rather than Rpd3 [source: PMID:27935838 "Rpd31 but not Rpd3 represents the HDAC component of the CaRpd31S regulatory complex"]. This supports a divergent
   Candida Rpd31S-like complex, not a demonstrated Eaf3 loss from the complex.
 - `PTN000853816` is a fungal PAINT node for `GO:0032221 Rpd3S complex` seeded by
   direct PomBase alp13 and SGD EAF3 evidence. The donor list is short but

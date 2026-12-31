@@ -3,9 +3,9 @@
 Fetch: `just fetch-gene SCHPO fas2` fetched the correct accession (FAS2_SCHPO, Q10289, 1842 aa).
 
 ## Naming
-- Synonym lsd1 (large and small daughter). [PMID:11470243 "The lsd1(+) gene is the homologue of the budding yeast FAS2 gene encoding the fatty acid synthase alpha-subunit"].
+- Synonym lsd1 (large and small daughter). [source: PMID:11470243 "The lsd1(+) gene is the homologue of the budding yeast FAS2 gene encoding the fatty acid synthase alpha-subunit"].
   Alpha subunit as in S. cerevisiae FAS2 - composition congruent with budding yeast.
-- UniProt AltName p190/210: the protein purified as a DNA strand-exchange stimulating activity [PMID:8188691 "we report the purification of p190/210 from S. pombe cells and its identification as fatty acid synthase (FAS)"];
+- UniProt AltName p190/210: the protein purified as a DNA strand-exchange stimulating activity [source: PMID:8188691 "we report the purification of p190/210 from S. pombe cells and its identification as fatty acid synthase (FAS)"];
   the authors consider an in vivo recombination role "highly unlikely". No GO annotation; not used.
 
 ## Evidence

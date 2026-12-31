@@ -1,0 +1,17 @@
+# HspY in Pseudomonas putida KT2440
+
+## Identity and expression
+
+UniProt Q88HP0 identifies PP_3313 as a 123-residue Hsp20-family protein and places its SHSP domain at residues 12–123. Krajewski et al. give the experimentally studied locus a gene name. “We discovered an entirely unexplored tricistronic small heat shock gene cluster in Pseudomonas putida.” [PMID:24612349](https://pubmed.ncbi.nlm.nih.gov/24612349/) “The genes pp3314, pp3313 and pp3312 (renamed to hspX, hspY and hspZ respectively) are transcribed in a single transcript.” [PMID:24612349](https://pubmed.ncbi.nlm.nih.gov/24612349/)
+
+The published KT2440 ribosome-footprint count matrix links PP_3313 to PP_RS17275. Its [PP_3313 row](PP_3313-bioinformatics/RS-counts.csv), reproduced with its header from the [authors’ archived revision](https://github.com/jdtibochab/pputidame/blob/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv), reads `PP_3313,2083,2318,1332,PP_RS17275,,Hsp20/alpha crystallin family protein,CDS,372`. The three nonzero counts establish expression under the sampled growth condition. “P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed.” [PMID:40413180](https://pubmed.ncbi.nlm.nih.gov/40413180/)
+
+## Client protection and heat response
+
+“Biochemical analysis of HspY, HspZ and P. putida IbpA demonstrated that they assemble into homo-oligomers of different sizes whose quaternary structures alter in a temperature-dependent manner.” [PMID:24612349](https://pubmed.ncbi.nlm.nih.gov/24612349/) “IbpA and HspY are able to prevent the model substrate citrate synthase from thermal aggregation in vitro.” [PMID:24612349](https://pubmed.ncbi.nlm.nih.gov/24612349/) The HspY assay measures protection from aggregation. It leaves refolding, delivery to a defined acceptor, and the identities of endogenous clients unresolved. “Increased stress sensitivity of a P. putida strain lacking HspX, HspY and HspZ revealed an important role of these sHsps in stress adaptation.” [PMID:24612349](https://pubmed.ncbi.nlm.nih.gov/24612349/) This phenotype applies to loss of all three products. The biochemical client assay resolves HspY’s own contribution.
+
+The imported InterPro2GO line is `InterPro:IPR044587 Heat shock protein 21-like > GO:response to heat ; GO:0009408`. The temperature-dependent biochemical observations above independently support its transfer. E. coli IbpA (P0C054) and IbpB (P0C058) each carry GO:0050821 by IEA and GO:0009408 by IMP and IEP in the [exact-term QuickGO comparator search](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P0C054,P0C058&goId=GO:0050821,GO:0009408,GO:0044183&goUsage=exact). Neither carries GO:0044183 in this search. Human HSPB1 gives a [positive control for that term](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=P04792&goId=GO:0044183&goUsage=exact). The proposed activity follows the project’s existing holdase definition. PTHR46733 has no reviewed family record on the base branch.
+
+Literature searches used HspY, PP_3313, pp3313, hspXYZ, small heat shock protein, Pseudomonas putida and KT2440. The biochemical findings above are stated in the cached primary abstract. It does not specify a tag on the assayed HspY.
+
+The literature and source data were checked manually. The Perplexity provider was unavailable, and the Claude Code fallback reported a missing login.

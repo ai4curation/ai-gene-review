@@ -51,8 +51,7 @@ change. `Reactome:R-HSA-2213210` ("Collagen IX is cross-linked to the surface of
 fibrils") *does* resolve the compartment on its own evidence — the cached event states that
 "Collagen IX cross-linked to the surface of collagen type II fibrils is thought to both regulate
 fibril diameter and stabilize interfibrillar connections", and the human cross-link paper
-[PMID:8660302 "in human cartilage, type IX collagen is covalently cross-linked to type II collagen
-and to other molecules of type IX collagen"] independently places alpha3(IX)-containing molecules
+[source: PMID:8660302 "in human cartilage, type IX collagen is covalently cross-linked to type II collagen and to other molecules of type IX collagen"] independently places alpha3(IX)-containing molecules
 in the fibrillar matrix. That is the condition the 2026-11-14 maintainer ruling sets for `MODIFY`.
 
 **Request to Reactome / GOA:** the `located_in GO:0005576` row derived from R-HSA-2213210 should be

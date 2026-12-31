@@ -6,9 +6,9 @@
 
 ## Key conclusions
 - Core MF: sequence-specific single-stranded RNA binding to atpH 5'-UTR and psaJ 3'-UTR elements
-  [PMID:21173259 "the minimal PPR10-binding site spans 17 nt"]. The IBA mRNA binding row is refined to
+  [source: PMID:21173259 "the minimal PPR10-binding site spans 17 nt"]. The IBA mRNA binding row is refined to
   GO:1990825 sequence-specific mRNA binding (is_a mRNA binding, checked with OAK).
-- Core BP: mRNA stabilization (barrier to 5'->3' and 3'->5' exonucleases) [PMID:19424177 "PPR10 serves as a barrier to RNA decay from either the 5' or 3' direction"].
+- Core BP: mRNA stabilization (barrier to 5'->3' and 3'->5' exonucleases) [source: PMID:19424177 "PPR10 serves as a barrier to RNA decay from either the 5' or 3' direction"].
 - Second BP: positive regulation of translation of atpH via RBS remodelling [PMID:21173259]. PPR10 itself does
   the work (it sequesters the RNA segment that would pair with the Shine-Dalgarno-like element), so this passes
   the NEW bar; it is not merely a mutant phenotype.

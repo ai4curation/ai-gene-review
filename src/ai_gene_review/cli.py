@@ -1,10 +1,13 @@
 """CLI interface for ai-gene-review."""
 
+import multiprocessing
 import re
 import shlex
 import shutil
 import subprocess
+import sys
 import time
+from functools import partial
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, List, Optional
@@ -39,6 +42,7 @@ from ai_gene_review.validation import (
     validate_gene_review,
     ValidationSeverity,
 )
+from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
@@ -46,6 +50,7 @@ from aigr_benchmark.cli import benchmark_app
 from ai_gene_review.litscan.cli import litscan_app
 from ai_gene_review.shadow_issues.cli import shadow_issues_app
 from ai_gene_review.sequence_read.cli import sequence_read_app
+from ai_gene_review.alphafold.cli import alphafold_app
 from ai_gene_review.tools.full_text_requests import app as full_text_requests_app
 from ai_gene_review.history_effort.cli import history_effort_app
 
@@ -54,6 +59,7 @@ app.add_typer(litscan_app, name="litscan")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(shadow_issues_app, name="shadow-issues")
 app.add_typer(sequence_read_app, name="sequence-read")
+app.add_typer(alphafold_app, name="alphafold")
 app.add_typer(full_text_requests_app, name="full-text-requests")
 app.add_typer(history_effort_app, name="history-effort")
 
@@ -727,6 +733,15 @@ def _validate_rule_review_cli(
     return report
 
 
+def _prepare_gene_review_worker(check_ontology: bool) -> None:
+    """In a worker process, open the GO database afresh instead of sharing the parent's handle."""
+    from ai_gene_review.validation.action_consistency import go_ancestors
+
+    if check_ontology and multiprocessing.parent_process() is not None:
+        go_ancestors.cache_clear()
+        go_ancestors().load()
+
+
 def _validate_multiple_files_cli(
     yaml_files: list[Path],
     schema_path: Path,
@@ -739,61 +754,35 @@ def _validate_multiple_files_cli(
     show_timing: bool = False,
     check_ontology: bool = False,
 ) -> BatchValidationReport:
-    batch_report = BatchValidationReport()
+    """Validate every file, split over processes when there are many, in input order."""
+    from rich.progress import track
 
-    if show_progress and len(yaml_files) > 1:
-        from rich.progress import (
-            BarColumn,
-            Progress,
-            SpinnerColumn,
-            TaskProgressColumn,
-            TextColumn,
-            TimeElapsedColumn,
-        )
+    from ai_gene_review.validation.parallel import ordered_map
 
-        with Progress(
-            SpinnerColumn(),
-            TextColumn("[progress.description]{task.description}"),
-            BarColumn(),
-            TaskProgressColumn(),
-            TimeElapsedColumn(),
-            console=None,
-        ) as progress:
-            main_task = progress.add_task("Validating files...", total=len(yaml_files))
-
-            for yaml_file in yaml_files:
-                progress.update(main_task, description=f"Validating {yaml_file.name}")
-                batch_report.reports.append(
-                    _validate_gene_review_cli(
-                        yaml_file,
-                        schema_path,
-                        check_best_practices,
-                        check_goa,
-                        check_references,
-                        check_schema,
-                        check_terms,
-                        show_timing=show_timing,
-                        check_ontology=check_ontology,
-                    )
-                )
-                progress.advance(main_task)
-    else:
-        for yaml_file in yaml_files:
-            batch_report.reports.append(
-                _validate_gene_review_cli(
-                    yaml_file,
-                    schema_path,
-                    check_best_practices,
-                    check_goa,
-                    check_references,
-                    check_schema,
-                    check_terms,
-                    show_timing=show_timing,
-                    check_ontology=check_ontology,
-                )
+    validate_one = partial(
+        _validate_gene_review_cli,
+        schema_path=schema_path,
+        check_best_practices=check_best_practices,
+        check_goa=check_goa,
+        check_references=check_references,
+        check_schema=check_schema,
+        check_terms=check_terms,
+        show_timing=show_timing,
+        check_ontology=check_ontology,
+    )
+    reports = ordered_map(
+        validate_one, yaml_files, _prepare_gene_review_worker, (check_ontology and check_best_practices,)
+    )
+    return BatchValidationReport(
+        reports=list(
+            track(
+                reports,
+                description="Validating files...",
+                total=len(yaml_files),
+                disable=not show_progress or len(yaml_files) < 2,
             )
-
-    return batch_report
+        )
+    )
 
 
 @app.command("cafa-evaluate")
@@ -4532,6 +4521,54 @@ def gocam_compartments(
 
 
 @app.command()
+def rank_gocams(
+    gocams_dir: Annotated[
+        Path,
+        typer.Option(
+            "--gocams-dir",
+            help="Directory of cached GO-CAM models and reviews",
+            exists=True,
+            file_okay=False,
+        ),
+    ] = Path("gocams"),
+    min_activities: Annotated[
+        int,
+        typer.Option("--min-activities", min=1, help="Skip models with fewer assessed activities"),
+    ] = 1,
+    limit: Annotated[
+        Optional[int],
+        typer.Option("--limit", "-n", min=1, help="Only report the N worst models"),
+    ] = None,
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the TSV to this file instead of stdout"),
+    ] = None,
+):
+    """Rank reviewed GO-CAM models from worst to best, as TSV.
+
+    The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5
+    and WRONG = 0. Ties go to the model with more WRONG activities, then more
+    conflicts with gene reviews, then more QC flags. Models without a review
+    are not ranked.
+
+    Examples:
+        ai-gene-review rank-gocams --min-activities 3 --limit 20
+        ai-gene-review rank-gocams -o reports/gocam-ranking.tsv
+    """
+    from ai_gene_review.gocam_rank import rank_gocams as _rank
+    from ai_gene_review.gocam_rank import write_ranking_tsv
+
+    rows = _rank(gocams_dir, min_activities=min_activities)[:limit]
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("w", encoding="utf-8", newline="") as handle:
+            write_ranking_tsv(rows, handle)
+        typer.echo(f"✓ Wrote {len(rows)} ranked models to {output}")
+    else:
+        write_ranking_tsv(rows, sys.stdout)
+
+
+@app.command()
 def gocam_lint(
     model_ids: Annotated[
         Optional[List[str]],
@@ -6223,6 +6260,122 @@ def check_annotation_review_template(
     if problems:
         raise typer.Exit(1)
     typer.echo("template matches the exporter")
+
+
+@app.command("export-defense-prediction-review")
+def export_defense_prediction_review(
+    accession: Annotated[
+        str, typer.Argument(help="UniProt accession of the gene product (e.g. Q46896).")
+    ],
+    gene_symbol: Annotated[str, typer.Argument(help="Gene symbol (e.g. ygbT).")],
+    taxon_id: Annotated[
+        str, typer.Option("--taxon-id", help="NCBITaxon CURIE, e.g. NCBITaxon:83333.")
+    ],
+    taxon_label: Annotated[
+        str,
+        typer.Option(
+            "--taxon-label",
+            help="Verbatim NCBITaxon label for --taxon-id (it is term-validated).",
+        ),
+    ],
+    family: Annotated[
+        List[str],
+        typer.Option(
+            "--family",
+            help="Defense-family call, as ID, label or alias (repeatable). Append "
+            "'=CONFIDENCE' to record the predictor's score, e.g. 'CRISPR-Cas=0.94'.",
+        ),
+    ],
+    output: Annotated[
+        Optional[Path],
+        typer.Option("--output", "-o", help="Write the YAML here instead of stdout."),
+    ] = None,
+    locus_tag: Annotated[
+        Optional[str], typer.Option(help="Locus tag for the gene, e.g. b2755.")
+    ] = None,
+    source_method: Annotated[
+        str,
+        typer.Option(help="Predictor name recorded as source_method on each row."),
+    ] = DEFENSE_DEFAULT_SOURCE_METHOD,
+    source_version: Annotated[
+        Optional[str], typer.Option(help="Predictor version or date.")
+    ] = None,
+    source_reference_id: Annotated[
+        Optional[str], typer.Option(help="Citation for the predictor, e.g. PMID:12345.")
+    ] = None,
+    source_document: Annotated[
+        Optional[List[str]],
+        typer.Option(help="Further provenance path, e.g. the raw predictor output."),
+    ] = None,
+    registry: Annotated[
+        Optional[Path],
+        typer.Option(help="Defense-family registry YAML; defaults to the packaged one."),
+    ] = None,
+):
+    """Export defense-family calls as a reviewable PredictionReview document.
+
+    Resolves each --family through the defense-family registry, emits every
+    automatic GO mapping as an unadjudicated UNC (CS=1) prediction row, and
+    names review-only and unmapped families in the document description rather
+    than dropping them. Nothing here judges a suggestion: a curator still has to
+    assess each row against gene-level evidence. An unregistered family is an
+    error, not a silent omission.
+    """
+    import yaml
+
+    from ai_gene_review.defense_go import (
+        DefenseFamilyPrediction,
+        DefensePredictionTarget,
+        build_prediction_review,
+        load_registry,
+        write_prediction_review,
+    )
+
+    calls: list[DefenseFamilyPrediction] = []
+    for raw_family in family:
+        name, separator, raw_confidence = raw_family.rpartition("=")
+        if separator and not name:
+            typer.echo(f"Error: no family name in --family {raw_family!r}", err=True)
+            raise typer.Exit(code=1)
+        if separator:
+            try:
+                confidence = float(raw_confidence)
+            except ValueError:
+                typer.echo(
+                    f"Error: confidence {raw_confidence!r} in --family {raw_family!r} "
+                    "is not a number",
+                    err=True,
+                )
+                raise typer.Exit(code=1)
+        else:
+            name, confidence = raw_family, None
+        calls.append(
+            DefenseFamilyPrediction(
+                family=name, confidence=confidence, source=source_method
+            )
+        )
+
+    document = build_prediction_review(
+        DefensePredictionTarget(
+            id=accession,
+            gene_symbol=gene_symbol,
+            taxon_id=taxon_id,
+            taxon_label=taxon_label,
+            locus_tag=locus_tag,
+        ),
+        calls,
+        registry=load_registry(registry) if registry is not None else None,
+        default_source_method=source_method,
+        source_version=source_version,
+        source_reference_id=source_reference_id,
+        source_documents=source_document or [],
+    )
+
+    if output is None:
+        typer.echo(yaml.safe_dump(document, sort_keys=False, allow_unicode=True, width=100))
+        return
+    write_prediction_review(output, document)
+    typer.echo(f"Wrote {output} ({len(document['predictions'])} prediction rows)")
 
 
 def main():

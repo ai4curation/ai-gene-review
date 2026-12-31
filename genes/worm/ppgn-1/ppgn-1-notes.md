@@ -1,7 +1,7 @@
 # ppgn-1 (Y38F2AR.7 / WBGene00021425 / UniProt G5EDB6) — research notes
 
 Research journal for the AI GO-annotation review. Provenance is recorded inline as
-`[PMID:xxxx "verbatim quote"]`. This is a **dark gene**: the deliverable is a precise,
+`[source: PMID:xxxx "verbatim quote"]`. This is a **dark gene**: the deliverable is a precise,
 defensible statement of what is and is not known.
 
 ## 1. Identity (verified from the UniProt record)
@@ -36,21 +36,21 @@ IBA/IEA propagations from these orthologues.
 
 - m-AAA proteases are a conserved, membrane-bound, ATP-dependent proteolytic machine of
   the mitochondrial inner membrane that performs protein quality control:
-  [PMID:16239145 "AAA proteases comprise a conserved family of membrane bound ATP-dependent proteases that ensures the quality control of mitochondrial inner-membrane proteins"].
+  [source: PMID:16239145 "AAA proteases comprise a conserved family of membrane bound ATP-dependent proteases that ensures the quality control of mitochondrial inner-membrane proteins"].
 - Human **paraplegin** (SPG7) is a bona fide subunit of this complex, and the complex is
-  ATP-dependent: [PMID:16647881 "paraplegin, which is a conserved subunit of the ubiquitous and ATP-dependent m-AAA protease in mitochondria"]
-  and [PMID:16647881 "The m-AAA protease carries out protein quality control in the inner membrane of the mitochondria"].
+  ATP-dependent: [source: PMID:16647881 "paraplegin, which is a conserved subunit of the ubiquitous and ATP-dependent m-AAA protease in mitochondria"]
+  and [source: PMID:16647881 "The m-AAA protease carries out protein quality control in the inner membrane of the mitochondria"].
 - The founding paper established paraplegin as a nuclear-encoded mitochondrial
   metalloprotease homologous to the yeast AAA ATPases with dual proteolytic + chaperone
-  activity: [PMID:9635427 "Paraplegin is highly homologous to the yeast mitochondrial ATPases, AFG3, RCA1, and YME1, which have both proteolytic and chaperon-like activities at the inner mitochondrial membrane"]
-  and localises to mitochondria: [PMID:9635427 "Immunofluorescence analysis and import experiments showed that Paraplegin localizes to mitochondria"].
+  activity: [source: PMID:9635427 "Paraplegin is highly homologous to the yeast mitochondrial ATPases, AFG3, RCA1, and YME1, which have both proteolytic and chaperon-like activities at the inner mitochondrial membrane"]
+  and localises to mitochondria: [source: PMID:9635427 "Immunofluorescence analysis and import experiments showed that Paraplegin localizes to mitochondria"].
 - Besides bulk degradation, the m-AAA protease has a **regulated processing** role: it
   matures specific substrates. The conserved paradigm is maturation of the ribosomal
-  protein MrpL32: [PMID:16239145 "The mitochondrial ribosomal protein MrpL32 is processed by the m-AAA protease, allowing its association with preassembled ribosomal particles and completion of ribosome assembly in close proximity to the inner membrane"].
+  protein MrpL32: [source: PMID:16239145 "The mitochondrial ribosomal protein MrpL32 is processed by the m-AAA protease, allowing its association with preassembled ribosomal particles and completion of ribosome assembly in close proximity to the inner membrane"].
   This dual degrade-vs-process behaviour is explicit in the literature:
-  [PMID:21610694 "m-AAA proteases exert dual functions in the mitochondrial inner membrane: they mediate the processing of specific regulatory proteins and ensure protein quality control degrading misfolded polypeptides to peptides"].
+  [source: PMID:21610694 "m-AAA proteases exert dual functions in the mitochondrial inner membrane: they mediate the processing of specific regulatory proteins and ensure protein quality control degrading misfolded polypeptides to peptides"].
 - Loss of function is pleiotropic across organisms (respiration, mito morphology, axon
-  degeneration): [PMID:16239145 "Inactivation of AAA proteases causes pleiotropic phenotypes in various organisms, including respiratory deficiencies, mitochondrial morphology defects, and axonal degeneration in hereditary spastic paraplegia (HSP)"].
+  degeneration): [source: PMID:16239145 "Inactivation of AAA proteases causes pleiotropic phenotypes in various organisms, including respiratory deficiencies, mitochondrial morphology defects, and axonal degeneration in hereditary spastic paraplegia (HSP)"].
 - In mammals the physiological complex is a hetero-/homo-hexamer of paraplegin (SPG7)
   and/or AFG3L2 (WITH/FROM of the ppgn-1 IBA annotations lists human SPG7 = UniProtKB
   Q9UQ90 and AFG3L2 = UniProtKB Q9Y4W6, plus mouse Afg3l1/Afg3l2 and yeast Yta10/Yta12).

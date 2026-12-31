@@ -16,25 +16,17 @@
 - AdiC (YjdE) is the arginine:agmatine antiporter of the arginine-dependent acid
   resistance system (AR3) of E. coli. Deletion abolishes arginine-dependent acid
   resistance and arginine/agmatine exchange, without affecting AdiA decarboxylase
-  [PMID:12867448 "An adiC mutant proved incapable of exchanging extracellular
-  arginine for intracellular agmatine but maintained wild-type levels of arginine
-  decarboxylase protein and activity."] [PMID:14594828 "Strains from which this gene
-  is deleted fail to mount arginine-dependent XAR, and they cannot perform coupled
-  transport of arginine and agmatine."]
+  [source: PMID:12867448 "An adiC mutant proved incapable of exchanging extracellular arginine for intracellular agmatine but maintained wild-type levels of arginine decarboxylase protein and activity."] [source: PMID:14594828 "Strains from which this gene is deleted fail to mount arginine-dependent XAR, and they cannot perform coupled transport of arginine and agmatine."]
 - Purified AdiC reconstituted in liposomes performs strictly coupled, electrogenic
-  Arg/Agm exchange; homodimer [PMID:17099215 "Purified AdiC reconstituted into
-  liposomes exchanges arginine and agmatine in a strictly coupled, electrogenic
-  fashion."]
+  Arg/Agm exchange; homodimer [source: PMID:17099215 "Purified AdiC reconstituted into liposomes exchanges arginine and agmatine in a strictly coupled, electrogenic fashion."]
 - Mechanism of acid resistance: a "virtual proton pump" — AdiA decarboxylation
   consumes a cytoplasmic proton, AdiC exports agmatine and imports fresh arginine
-  [PMID:19578361 "At the heart of the process is a 'virtual proton pump' in the
-  inner membrane, called AdiC, that imports L-arginine from the gastric juice and
-  exports its decarboxylation product agmatine."]. Each subunit of the dimer is a
+  [source: PMID:19578361 "At the heart of the process is a 'virtual proton pump' in the inner membrane, called AdiC, that imports L-arginine from the gastric juice and exports its decarboxylation product agmatine."]. Each subunit of the dimer is a
   self-contained transporter (tandem WT-W293L construct, PMID:19578361).
 - Structures: outward-open apo (PMID:19578361), Arg-bound N101A (PMID:21368142),
   wild-type with/without agmatine (PMID:27582465). AdiC is the main structural
   paradigm of the APC superfamily (5+5 inverted repeat, LeuT fold)
-  [PMID:21368142 "AdiC, is the main APC structural paradigm"].
+  [source: PMID:21368142 "AdiC, is the main APC structural paradigm"].
 
 ## Localization
 

@@ -11,17 +11,12 @@
 
 ### Key evidence
 
-- Cell-surface multipass protein: [PMID:23028562 "NijA protein is redistributed to the
-  cell surface in larval immune tissues after septic injury and is upregulated by the Toll
-  pathway"]; [PMID:16815999 "the endogenous proteins were found to colocalize at the
-  tracheal cell surface in larvae"].
+- Cell-surface multipass protein: [source: PMID:23028562 "NijA protein is redistributed to the cell surface in larval immune tissues after septic injury and is upregulated by the Toll pathway"]; [source: PMID:16815999 "the endogenous proteins were found to colocalize at the tracheal cell surface in larvae"].
 - Overexpression kills cells nonapoptotically and cell-autonomously; needs surface
   localization; ectodomain alone does not kill [PMID:23028562].
-- Null mutant has no phenotype [PMID:23028562 "NijAD3 homozygous mutants were viable and
-  fertile with no obvious developmental abnormalities"].
+- Null mutant has no phenotype [source: PMID:23028562 "NijAD3 homozygous mutants were viable and fertile with no obvious developmental abnormalities"].
 - Mmp1 cleaves NijA; the released ectodomain causes loss of S2 cell adhesion to surfaces,
-  nonautonomously [PMID:16815999 "This liberated ectodomain promotes the loss of cell
-  adhesion in a cell-nonautonomous manner."].
+  nonautonomously [source: PMID:16815999 "This liberated ectodomain promotes the loss of cell adhesion in a cell-nonautonomous manner."].
 - Family mechanism (NINJ1): membrane-inserting amphipathic helices drive oligomerization
   and plasma membrane rupture [PMID:33472215].
 

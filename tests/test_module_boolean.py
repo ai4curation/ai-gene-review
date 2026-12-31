@@ -32,10 +32,11 @@ from ai_gene_review.module_boolean import (
     project_edges,
     signor_signed_edges,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).resolve().parents[1]
-ERK = ROOT / "modules/erk_cascade.yaml"
-JAK_STAT = ROOT / "modules/jak_stat_signaling.yaml"
+ERK = FROZEN_REPO / "modules/erk_cascade.yaml"
+JAK_STAT = FROZEN_REPO / "modules/jak_stat_signaling.yaml"
 BBM070 = ROOT / "models/boolean/bbm-070-mapk-cancer-cell-fate/model.bnet"
 BBM070_MAPPING = (
     ROOT / "models/boolean/bbm-070-mapk-cancer-cell-fate/mapping_to_modules.yaml"

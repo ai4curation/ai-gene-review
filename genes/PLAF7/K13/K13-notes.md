@@ -26,23 +26,14 @@
 The most direct functional evidence is that K13 is required for endocytosis of host
 erythrocyte cytosol:
 
-- [PMID:31896710 Birnbaum et al. 2020 Science, "we identified proteins located
- at a Kelch13-defined compartment. Inactivation of eight of these proteins,
- including Kelch13, rendered parasites resistant to ART, revealing a pathway
- critical for resistance. Functional analysis showed that these proteins are
- required for endocytosis of hemoglobin from the host cell. Parasites with
- inactivated Kelch13 or a resistance-conferring Kelch13 mutation displayed
- reduced hemoglobin endocytosis."]. Only the abstract is cached for this paper
+- [source: PMID:31896710 "we identified proteins located at a Kelch13-defined compartment. Inactivation of eight of these proteins, including Kelch13, rendered parasites resistant to ART, revealing a pathway critical for resistance. Functional analysis showed that these proteins are required for endocytosis of hemoglobin from the host cell. Parasites with inactivated Kelch13 or a resistance-conferring Kelch13 mutation displayed reduced hemoglobin endocytosis."] (Birnbaum et al. 2020 Science). Only the abstract is cached for this paper
  (`full_text_available: false`).
-- [PMID:38700363 Behrens et al. 2024 mBio, "K13 and its compartment neighbors (KICs),
- including UBP1, are involved in endocytosis of host cell cytosol."] and, in the
+- [source: PMID:38700363 "K13 and its compartment neighbors (KICs), including UBP1, are involved in endocytosis of host cell cytosol."] (Behrens et al. 2024 mBio) and, in the
  same paper, "Titration of K13 and KIC7 indicated that the cellular levels of these
  proteins determined resistance through the rate of endocytosis." — i.e. resistance
  tracks quantitatively with how much endocytosis K13 supports, and
  "we found correlations between K13 protein amount, resistance, and fitness cost."
-- [PMID:38039338 Schmidt et al. 2023 PLoS Pathogens, "vesicle trafficking and
- endocytosis domains were frequent in proteins involved in resistance or endocytosis
- (or both), comprising one group of K13 compartment proteins"]. The same paper states
+- [source: PMID:38039338 "vesicle trafficking and endocytosis domains were frequent in proteins involved in resistance or endocytosis (or both), comprising one group of K13 compartment proteins"] (Schmidt et al. 2023 PLoS Pathogens). The same paper states
  the route the cargo takes: "Hemoglobin trafficking to the parasite food vacuole is
  believed to be initiated at membrane invaginations called cytostomes [30,42,48,49]
  followed by vesicular transport from the parasite plasma membrane (PPM) to the food
@@ -55,8 +46,7 @@ the heme that activates artemisinins.
 
 ## Localization
 
-- [PMID:32310999 Gnädig et al. 2020 PLoS Pathogens, "we localize K13 to the parasite
- endoplasmic reticulum, Rab-positive vesicles, and sites adjacent to cytostomes."]
+- [source: PMID:32310999 "we localize K13 to the parasite endoplasmic reticulum, Rab-positive vesicles, and sites adjacent to cytostomes."] (Gnädig et al. 2020 PLoS Pathogens)
  and "We also saw evidence of K13 associating with cytostomes that traffic
  host-endocytosed hemoglobin from the parasitophorous vacuolar space to the DV".
 - The same study's co-IPs recovered "endoplasmic reticulum-resident molecules,
@@ -71,23 +61,15 @@ the heme that activates artemisinins.
 
 ## Artemisinin resistance
 
-- [PMID:24352242 Ariey et al. 2014 Nature, "Strong correlations between the presence of a mutant
- allele, in vitro parasite survival rates and in vivo parasite clearance rates
- indicate that K13-propeller mutations are important determinants of artemisinin
- resistance."] This paper is the `original_reference_id` for the GOA
+- [source: PMID:24352242 "Strong correlations between the presence of a mutant allele, in vitro parasite survival rates and in vivo parasite clearance rates indicate that K13-propeller mutations are important determinants of artemisinin resistance."] (Ariey et al. 2014 Nature) This paper is the `original_reference_id` for the GOA
  `GO:0009410 response to xenobiotic stimulus` IDA. Its experimental content is the
  selection of the F32-ART5 line and allele association: "These data indicate that the
  PF3D7_1343700 M476I mutation increased the resistance of F32-Tanzania to DHA in the
  RSA0–3h."
-- [PMID:25502314 Straimer et al. 2015 Science, "With isolates from Cambodia, where
- resistance first emerged, survival rates decreased from 13 to 49% to 0.3 to 2.4%
- after the removal of K13 mutations."] — gene editing establishes causality of the
+- [source: PMID:25502314 "With isolates from Cambodia, where resistance first emerged, survival rates decreased from 13 to 49% to 0.3 to 2.4% after the removal of K13 mutations."] (Straimer et al. 2015 Science) — gene editing establishes causality of the
  propeller mutations.
 - Mechanistically, resistance is a *loss* of K13 activity: less hemoglobin is taken up,
- so less heme is released to activate the drug [PMID:31896710 "ARTs are activated by
- degradation products of hemoglobin. Hence, reduced activity of Kelch13 and its
- interactors diminishes hemoglobin endocytosis and thereby ART activation, resulting
- in parasite resistance."]. Nothing in this describes an induced parasite *response*
+ so less heme is released to activate the drug [source: PMID:31896710 "ARTs are activated by degradation products of hemoglobin. Hence, reduced activity of Kelch13 and its interactors diminishes hemoglobin endocytosis and thereby ART activation, resulting in parasite resistance."]. Nothing in this describes an induced parasite *response*
  to the drug; the wild-type protein is not a xenobiotic-response factor, which is why
  I marked the GOA `GO:0009410` row as over-annotated rather than accepting it.
 
@@ -95,9 +77,7 @@ the heme that activates artemisinins.
 
 - The IntAct partner is UniProtKB:Q8I3V5 = PF3D7_0515300, annotated by UniProt as
  "phosphatidylinositol 3-kinase" (EC 2.7.1.137), i.e. PfPI3K.
-- [PMID:25874676 Mbengue et al. 2015 Nature, "Further analysis revealed that
- immunopurified (IP) PfPI3K was bound to PfKelch13WT and this was reduced by the C580Y
- mutation (Fig. 2e)."] The paper frames K13 as a CRL3-type substrate adaptor by analogy:
+- [source: PMID:25874676 "Further analysis revealed that immunopurified (IP) PfPI3K was bound to PfKelch13WT and this was reduced by the C580Y mutation (Fig. 2e)."] (Mbengue et al. 2015 Nature) The paper frames K13 as a CRL3-type substrate adaptor by analogy:
  "The mammalian orthologue of PfKelch13 functions is a substrate adapter for an E3
  ubiquitin ligase18." — explicitly an inference from the mammalian KEAP1 paralogy plus
  the observation that "K48-linked and atypical ubiquitination, both signals for
@@ -115,8 +95,7 @@ the heme that activates artemisinins.
 
 - The InterPro2GO call from the T1-type BTB domain is supported by direct structural
  data: PDB 4ZGC is a BTB+propeller dimer, and
- [PMID:35092154 Sharma et al. 2022 FEBS J, "(a) PfKelch13 forms a stable hexamer in P6
- symmetry, (b) interactions of the N-termini drive the hexameric assembly"]. The same
+ [source: PMID:35092154 "(a) PfKelch13 forms a stable hexamer in P6 symmetry, (b) interactions of the N-termini drive the hexameric assembly"] (Sharma et al. 2022 FEBS J). The same
  study notes "To date, only two crystal structures of the BTB/POZ-KRP domains as
  tight dimers are available". Self-assembly is a real property but a structural
  prerequisite rather than the gene's core biological role, so it is kept as non-core.

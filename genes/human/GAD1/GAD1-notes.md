@@ -16,9 +16,7 @@ record (`GAD1-uniprot.txt`), the seeded GOA (`GAD1-goa.tsv`), and cached
   [GAD1-uniprot.txt CATALYTIC ACTIVITY].
 - GAD67 is the **constitutively active** isoform responsible for basal GABA production;
   the paralog GAD2/GAD65 is the synaptic-vesicle-associated form that is transiently
-  activated on demand [PMID:17384644 abstract: "GAD67 is constitutively active and is
-  responsible for basal GABA production. In contrast, GAD65 ... is transiently
-  activated"].
+  activated on demand [source: PMID:17384644 "GAD67 is constitutively active and is responsible for basal GABA production. In contrast, GAD65 ... is transiently activated"] (abstract).
 - Homodimer [GAD1-uniprot.txt SUBUNIT; PMID:17384644].
 - Localization: cytosolic (neuronal). Note GOA cytoplasm (IBA) and Reactome CC terms
   (plasma membrane, clathrin-sculpted GABA transport vesicle membrane, vesicle

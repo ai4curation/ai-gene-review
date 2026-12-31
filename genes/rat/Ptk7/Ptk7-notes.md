@@ -96,7 +96,7 @@ PMID:17910947 is a kinase RNAi screen whose accessible abstract highlights twinf
 
 GOA refresh: no new rows, no retired rows (37 rows). Pure re-audit; no action changed.
 
-- Kinase-activity rows checked against the pseudokinase evidence. The three NOT rows (GO:0004714, GO:0016301 from mouse MGI:1918711; GO:0005524 from human Q13308) stay ACCEPT. Added the donors' own primary evidence: [PMID:15019986 "Mouse PTK7 was shown to be phosphorylated neither by itself nor by other protein tyrosine kinases."] (source of the MGI NOT IDA rows) and [PMID:24107129 "CCK4 (colon carcinoma kinase 4)/PTK7 (protein tyrosine kinase 7) [56], BubR1 [35], IRAK3/IRAK-M [57] and MviN [28] were not catalytically active in vitro in previously published studies, consistent with our observations that they do not bind ATP."] (source of the human NOT ATP binding IDA row).
+- Kinase-activity rows checked against the pseudokinase evidence. The three NOT rows (GO:0004714, GO:0016301 from mouse MGI:1918711; GO:0005524 from human Q13308) stay ACCEPT. Added the donors' own primary evidence: [source: PMID:15019986 "Mouse PTK7 was shown to be phosphorylated neither by itself nor by other protein tyrosine kinases."] (source of the MGI NOT IDA rows) and [source: PMID:24107129 "CCK4 (colon carcinoma kinase 4)/PTK7 (protein tyrosine kinase 7) [56], BubR1 [35], IRAK3/IRAK-M [57] and MviN [28] were not catalytically active in vitro in previously published studies, consistent with our observations that they do not bind ATP."] (source of the human NOT ATP binding IDA row).
 - GO:0004715 IBA (REMOVE) and GO:0016740 IEA (REMOVE) retained: the objection is target-lineage catalytic loss, not donor count. Added a propagation_review (PROPAGATION_BAD / PSEUDO_OR_SUBACTIVITY_LOSS) naming PANTHER:PTN001231168 and FB:FBgn0262081, plus the falcon statement that PTK7 "is a **pseudokinase**, not an active tyrosine kinase".
 - GO:0060976 coronary vasculature development (ISO, UNDECIDED): confirmed via QuickGO that the mouse donor row is MGI IMP from PMID:25807483; the cached full text does not mention Ptk7, so it stays UNDECIDED. Added the reference and a quote describing the screen.
 - Added propagation_review blocks to the remaining UNDECIDED/MODIFY ISO rows (GO:0010976, GO:0071300 from human PMID:17910947 screen; GO:0045198 from mouse PMID:15229603; GO:0016020 granularity).
@@ -114,7 +114,7 @@ donor GOA snapshots, the PANTHER family files and a new sequence analysis. ProtN
 - Rat Ptk7 (RGD:1310472, ENSRNOG00000039976) has two unreviewed UniProt products and no Swiss-Prot entry:
   A0A8I6ALM9 (1079 aa; Ensembl canonical transcript Ptk7-202, ENSRNOT00000118183; the product RGD/GOA annotate) and
   A0A8I6AKN3 (1062 aa; Ptk7-201, ENSRNOT00000108486).
-- New analysis [file:rat/Ptk7/Ptk7-bioinformatics/RESULTS-rereview.md "A0A8I6ALM9 36-1079 aligns to A0A8I6AKN3 19-1062 with 1044 identities (identical over the whole block)."]:
+- New analysis [source: file:rat/Ptk7/Ptk7-bioinformatics/RESULTS-rereview.md "A0A8I6ALM9 36-1079 aligns to A0A8I6AKN3 19-1062 with 1044 identities (identical over the whole block)."]:
   the two rat products differ only at the N-terminus. A0A8I6AKN3 starts with the conserved PTK7 signal peptide
   (SignalP 1..22, same as mouse Q8BKG3 1..22); A0A8I6ALM9 instead begins with an unrelated arginine-rich 35-residue
   segment and has no signal peptide call. A0A8I6ALM9 is therefore an alternative 5' gene model of the same gene; it
@@ -127,7 +127,7 @@ donor GOA snapshots, the PANTHER family files and a new sequence analysis. ProtN
 - Current UniProt record: PTHR45080:SF21 (INACTIVE TYROSINE-PROTEIN KINASE 7), the subfamily of human Q13308, mouse
   Q8BKG3 and chicken Q91048 (interpro/panther/PTHR45080/PTHR45080-entries.csv).
 - Official PANTHER 19.0 rat classification file (fetched by the new script): A0A8I6ALM9 -> PTHR24418:SF399
-  (MEGAKARYOCYTE-ASSOCIATED TYROSINE-PROTEIN KINASE) [file:rat/Ptk7/Ptk7-bioinformatics/RESULTS-rereview.md "Column 4 assignment for A0A8I6ALM9 in PTHR19.0_rat: PTHR24418:SF399 (MEGAKARYOCYTE-ASSOCIATED TYROSINE-PROTEIN KINASE)."].
+  (MEGAKARYOCYTE-ASSOCIATED TYROSINE-PROTEIN KINASE) [source: file:rat/Ptk7/Ptk7-bioinformatics/RESULTS-rereview.md "Column 4 assignment for A0A8I6ALM9 in PTHR19.0_rat: PTHR24418:SF399 (MEGAKARYOCYTE-ASSOCIATED TYROSINE-PROTEIN KINASE)."].
   This confirms the conflict already recorded in projects/PROTNLM_EVALUATION/family-curation/PANTHER-classification-conflicts-2026-10-02.md.
   MATK/Csk-family kinases are SH3-SH2-kinase proteins; rat Ptk7 has no SH2/SH3 domain. The placement is wrong.
 - This explains both rat IBA rows, which come from PTHR24418 nodes rather than the PTK7 lineage:
@@ -149,13 +149,13 @@ donor GOA snapshots, the PANTHER family files and a new sequence analysis. ProtN
   wrong route (PTN002521457).
 - GO:0003401 axis elongation, GO:0060026 convergent extension, GO:0090103 cochlea morphogenesis, GO:0001736 planar
   polarity: support switched/added to the actual MGI source PMID:20704721 (chuzhoi) with verbatim quotes, e.g.
-  [PMID:20704721 "We demonstrate that the phenotype of chuzhoi mutant embryos is consistent with a defect in convergent extension"]
-  and [PMID:20704721 "chuzhoi mutants exhibit disruption of planar cell polarity in the inner ear"]; previously these
+  [source: PMID:20704721 "We demonstrate that the phenotype of chuzhoi mutant embryos is consistent with a defect in convergent extension"]
+  and [source: PMID:20704721 "chuzhoi mutants exhibit disruption of planar cell polarity in the inner ear"]; previously these
   rested only on the MDCK/auditory Src paper. Convergent extension also cites
-  [PMID:15229603 "the Xenopus homologue of PTK7 is required for neural convergent extension and neural tube closure"].
+  [source: PMID:15229603 "the Xenopus homologue of PTK7 is required for neural convergent extension and neural tube closure"].
 - GO:0007507 heart development and GO:0003281 ventricular septum development: the MGI source is PMID:25807483 (not
   chuzhoi). Correction of the 2026-10-10 entry: the cached full text DOES name Ptk7
-  [PMID:25807483 "WNT/planar cell polarity (Ptk7,Prickle 1,Fuz)"]. Both rows stay KEEP_AS_NON_CORE with this quote
+  [source: PMID:25807483 "WNT/planar cell polarity (Ptk7,Prickle 1,Fuz)"]. Both rows stay KEEP_AS_NON_CORE with this quote
   added; reference_review for PMID:25807483 updated (VERIFIED, MEDIUM).
 - GO:0060976 coronary vasculature development: stays UNDECIDED; the paper assays Ptk7 but the coronary phenotype is
   not in the cached text.

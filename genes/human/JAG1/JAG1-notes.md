@@ -6,9 +6,9 @@
 
 ## Key findings
 - Binds NOTCH1/NOTCH3 directly, Ca2+-dependent [PMID:11006133].
-- DSL-EGF3 crystal structure; same DSL face for cis and trans interactions [PMID:18660822 "this surface is required for both cis- and trans-regulatory interactions with Notch"].
+- DSL-EGF3 crystal structure; same DSL face for cis and trans interactions [source: PMID:18660822 "this surface is required for both cis- and trans-regulatory interactions with Notch"].
 - MIB1 recognises two epitopes (N-box, C-box) in the JAG1 tail [PMID:25747658].
-- JAG1 is a ligand for CD46 on T cells [PMID:23086448 "Here we identified the Notch family member Jagged1 as a physiological ligand for CD46."]
+- JAG1 is a ligand for CD46 on T cells [source: PMID:23086448 "Here we identified the Notch family member Jagged1 as a physiological ligand for CD46."]
 - Alagille syndrome by haploinsufficiency [PMID:9207787]; TOF/PS variants lose Notch activation [PMID:20437614]; CMT2HH variants impair glycosylation/surface expression [PMID:32065591].
 - Soluble JAG1 ectodomain antagonises endogenous JAG1 signaling [PMID:11427524] -> adhesion/migration phenotypes from sJ1 (PMID:11549580) treated as over-annotation.
 - LFNG/MFNG reduce JAG1-triggered NOTCH2 signaling [PMID:11346656].

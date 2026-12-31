@@ -20,7 +20,7 @@ Title: "Caenorhabditis elegans has two isozymic forms, CE-1 and CE-2, of fructos
 - CE-2 is more similar to vertebrate aldolase C, while CE-1 has unique characteristics
 - Highest sequence diversity between CE-1 and CE-2 is in the C-terminal region (isozyme-specific)
 - EC assigned: 4.1.2.13 (IDA evidence)
-[PMID:9056253 "CE-1 evolved to act as an intrinsic enzyme that exhibits a much broader substrate specificity than does CE-2"]
+[source: PMID:9056253 "CE-1 evolved to act as an intrinsic enzyme that exhibits a much broader substrate specificity than dose CE-2."]
 
 ### PMID:21611156 - Meissner et al. 2011 (PLoS One)
 Title: "Determining the sub-cellular localization of proteins within Caenorhabditis elegans body wall muscle."
@@ -30,7 +30,7 @@ Title: "Determining the sub-cellular localization of proteins within Caenorhabdi
 - T05D4.1::GFP was one of 3 proteins used to validate the Gateway approach vs. genomic clones (Figure 3A,B) -- localization was confirmed with both methods
 - The study identified 227 GFP-tagged proteins with localized expression in body wall muscle
 - This is high-quality HDA evidence for sarcomere, dense body, and ER localization
-[PMID:21611156 "The sub-cellular localization for the T05D4.1::GFP (A, B)... proteins expressed from gateway clones using a muscle-specific promoter (A, B and C) or from genomic clones using endogenous promoters (B, D and F)"]
+[source: PMID:21611156 "The sub-cellular localization for the T05D4.1::GFP (A, B)... proteins expressed from gateway clones using a muscle-specific promoter (A, B and C) or from genomic clones using endogenous promoters (B, D and F)"]
 
 ### PMID:14704431 - Li et al. 2004 (Science)
 Title: "A map of the interactome network of the metazoan C. elegans."
@@ -38,7 +38,7 @@ Title: "A map of the interactome network of the metazoan C. elegans."
 - High-throughput Y2H screen identified >4000 interactions in C. elegans
 - aldo-1 (P54216) self-interaction detected (identical protein binding)
 - Part of the Worm Interactome WI5 map
-[PMID:14704431 "more than 4000 interactions were identified from high-throughput, yeast two-hybrid (HT=Y2H) screens"]
+[source: PMID:14704431 "more than 4000 interactions were identified from high-throughput, yeast two-hybrid (HT=Y2H) screens"]
 
 ### PMID:19123269 - Simonis et al. 2009 (Nat Methods)
 Title: "Empirically controlled mapping of the Caenorhabditis elegans protein-protein interactome network."
@@ -46,7 +46,7 @@ Title: "Empirically controlled mapping of the Caenorhabditis elegans protein-pro
 - Expanded C. elegans interactome (WI-2007/WI8)
 - aldo-1 self-interaction replicated/confirmed
 - Quality-controlled dataset comparable to low-throughput literature data
-[PMID:19123269 "the resulting dataset (Worm Interactome 2007 or WI-2007) is similar in quality to low-throughput data curated from the literature"]
+[source: PMID:19123269 "the resulting dataset (Worm Interactome 2007 or WI-2007) is similar in quality to low-throughput data curated from the literature"]
 
 ## Expression and Tissue Distribution
 

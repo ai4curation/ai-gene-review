@@ -1,7 +1,7 @@
 # MYO7A (human, Q13402, USH1B) — curation notes
 
 Journal of research done while reviewing the GOA annotations. Provenance is given inline
-as [PMID:NNNN "verbatim quote"] or [file:...] where a quote comes from a cached
+as `[source: PMID:NNNN "verbatim quote"]` or [file:...] where a quote comes from a cached
 publication or the deep-research report.
 
 ## 1. Identity and architecture
@@ -10,12 +10,9 @@ Unconventional myosin-VIIa, HGNC:7606, disease alias USH1B. Domain layout: N-ter
 motor domain, neck with five IQ motifs, a single-alpha-helix (SAH) lever-arm extension,
 then a long tail of two MyTH4-FERM modules separated by an SH3 domain.
 
-[PMID:21687988 "The human myosin-7a heavy chain is composed of the N-terminal motor
-domain, a neck region with 5 IQ motifs, and a complex tail region."]
+[source: PMID:21687988 "The human myosin-7a heavy chain is composed of the N-terminal motor domain, a neck region with 5 IQ motifs, and a complex tail region."]
 
-[PMID:11964381 "The tail begins with a dimerization domain, followed by two large repeats
-of ∼460 aa, each containing a myosin tail homology 4 (MyTH4) and a 4.1, ezrin, radixin,
-moesin (FERM) domain, separated by a src homology type 3 (SH3) domain"]
+[source: PMID:11964381 "The tail begins with a dimerization domain, followed by two large repeats of ∼460 aa, each containing a myosin tail homology 4 (MyTH4) and a 4.1, ezrin, radixin, moesin (FERM) domain, separated by a src homology type 3 (SH3) domain"]
 
 The InterPro FERM/Band-4.1 signatures on this entry therefore describe the cargo-binding
 tail, not an acyl-CoA-binding enzyme — worth noting because the deep-research prompt
@@ -27,20 +24,13 @@ Heissler & Manstein characterised the isolated human motor domain fused to an ar
 lever arm. The key facts for annotation are a rate-limiting ADP release step, high duty
 ratio, and high F-actin affinity:
 
-[PMID:21687988 "A rate-limiting, slow ADP release step causes long lifetimes of strong
-actin-binding intermediates and results in a high duty ratio."]
+[source: PMID:21687988 "A rate-limiting, slow ADP release step causes long lifetimes of strong actin-binding intermediates and results in a high duty ratio."]
 
-[PMID:21687988 "Our results show that human myosin-7a is a slow motor with a
-rate-limiting ADP release step from actomyosin and a high affinity for F-actin, even in
-the presence of ATP."]
+[source: PMID:21687988 "Our results show that human myosin-7a is a slow motor with a rate-limiting ADP release step from actomyosin and a high affinity for F-actin, even in the presence of ATP."]
 
-[PMID:21687988 "These specific kinetic adaptations indicate that human myosin-7a is a slow
-molecular motor with a high duty ratio, suitable for moving cargoes and mediating tension
-in the cytoskeleton."]
+[source: PMID:21687988 "These specific kinetic adaptations indicate that human myosin-7a is a slow molecular motor with a high duty ratio, suitable for moving cargoes and mediating tension in the cytoskeleton."]
 
-[PMID:21687988 "Under the assumption that human myosin-7a has a load-dependent ADP
-release, the kinetic properties are compatible with myosin-7a acting as tension sensor,
-as defined by Nyitrai and Geeves"]
+[source: PMID:21687988 "Under the assumption that human myosin-7a has a load-dependent ADP release, the kinetic properties are compatible with myosin-7a acting as tension sensor, as defined by Nyitrai and Geeves"]
 
 Free Mg2+ in the physiological range switches the motor between cargo-moving and
 tension-bearing modes. This is the biochemical basis for treating MYO7A as a
@@ -56,15 +46,11 @@ molecule. Full-length human MYO7A is monomeric and folded until cargo adaptors o
 
 The functionally decisive site is the UTLD of mature stereocilia, not the base:
 
-[PMID:21709241 "we now show that MYO7A and sans, a MYO7A-interacting protein, cluster at
-the UTLD"]
+[source: PMID:21709241 "we now show that MYO7A and sans, a MYO7A-interacting protein, cluster at the UTLD"]
 
-[PMID:21709241 "Analysis of the immunofluorescence intensity indicates that eight or more
-MYO7A molecules are present at each UTLD, consistent with a direct role for MYO7A in
-maintaining tip-link tension."]
+[source: PMID:21709241 "Analysis of the immunofluorescence intensity indicates that eight or more MYO7A molecules are present at each UTLD, consistent with a direct role for MYO7A in maintaining tip-link tension."]
 
-[PMID:21709241 "In this complex, MYO7A is likely the motor element that pulls on CDH23 to
-exert tension on the tip-link."]
+[source: PMID:21709241 "In this complex, MYO7A is likely the motor element that pulls on CDH23 to exert tension on the tip-link."]
 
 The tripartite MYO7A–sans(USH1G)–harmonin-b(USH1C) complex was demonstrated by
 co-transfection in COS7 cells; the hair-cell localisation is rodent. Hence the new
@@ -82,24 +68,18 @@ MYO7A that mediates mechanotransduction in cochlear hair cells."
 
 MYRIP is the RAB27A effector that couples melanosomes to the motor:
 
-[PMID:11964381 "Taken together, these results demonstrate that MyRIP specifically binds to
-myosin VIIa."]
+[source: PMID:11964381 "Taken together, these results demonstrate that MyRIP specifically binds to myosin VIIa."]
 
-[PMID:11964381 "In the retinal pigment epithelium cells, MyRIP, myosin VIIa and Rab27A are
-associated with melanosomes."]
+[source: PMID:11964381 "In the retinal pigment epithelium cells, MyRIP, myosin VIIa and Rab27A are associated with melanosomes."]
 
-[PMID:11964381 "We propose that a molecular complex composed of Rab27A, MyRIP and myosin
-VIIa bridges retinal melanosomes to the actin cytoskeleton and thereby mediates the local
-trafficking of these organelles."]
+[source: PMID:11964381 "We propose that a molecular complex composed of Rab27A, MyRIP and myosin VIIa bridges retinal melanosomes to the actin cytoskeleton and thereby mediates the local trafficking of these organelles."]
 
 Human loss-of-function evidence for the melanosome role (basis for the NEW GO:0032400
 annotation, IMP):
 
-[PMID:19643958 "RNAi knockdown studies showed that MYO7A functions to constrain rapid,
-long-range movements of melanosomes."]
+[source: PMID:19643958 "RNAi knockdown studies showed that MYO7A functions to constrain rapid, long-range movements of melanosomes."]
 
-[PMID:19643958 "Melanosome motility was also comparable, and, after RNAi knockdown,
-consisted of longer-range fast movements characteristic of melanosomes in shaker1 RPE."]
+[source: PMID:19643958 "Melanosome motility was also comparable, and, after RNAi knockdown, consisted of longer-range fast movements characteristic of melanosomes in shaker1 RPE."]
 
 Note the direction of the effect: the motor *constrains* long-range (microtubule-driven)
 movement, i.e. it captures and retains melanosomes on apical cortical actin. That is why
@@ -107,18 +87,14 @@ GO:0032400 melanosome localization was preferred over GO:0032402 melanosome tran
 
 Lysosomes:
 
-[PMID:16001398 "Myosin-VIIa copurified with lysosomes on density gradients, and
-fractionation and extraction experiments suggested that it was tightly associated with the
-lysosome surface."]
+[source: PMID:16001398 "Myosin-VIIa copurified with lysosomes on density gradients, and fractionation and extraction experiments suggested that it was tightly associated with the lysosome surface."]
 
-[PMID:16001398 "These studies suggest that myosin-VIIa is a lysosome motor."]
+[source: PMID:16001398 "These studies suggest that myosin-VIIa is a lysosome motor."]
 
 The same paper summarises the phagosome literature: myosin-VIIa is not needed for ROS
 binding or ingestion, only for later steps —
-[PMID:16001398 "both in vivo and in primary culture, the RPE lacking myosin-VIIa exhibited
-normal adhesion and ingestion of ROS"] and
-[PMID:16001398 "The transport of the ingested ROS out of the apical region of the cell was
-inhibited in shaker-1 mice"].
+[source: PMID:16001398 "both in vivo and in primary culture, the RPE lacking myosin-VIIa exhibited normal adhesion and ingestion of ROS"] and
+[source: PMID:16001398 "The transport of the ingested ROS out of the apical region of the cell was inhibited in shaker-1 mice"].
 
 This is the reason GO:0007040 *lysosome organization* was MODIFYed to GO:0032418 *lysosome
 localization* on both the IDA and the ARBA IEA: the demonstrated activity is positioning
@@ -126,23 +102,17 @@ of the organelle, not biogenesis.
 
 ## 5. Photoreceptors, connecting cilium and opsin transport
 
-[PMID:8842737 "In the adult human retina, myosin VIIA was present in both cell types."]
+[source: PMID:8842737 "In the adult human retina, myosin VIIA was present in both cell types."]
 (pigment epithelium and photoreceptors) — and crucially the species difference that
 explains why shaker-1 mice have no retinal phenotype:
-[PMID:8842737 "in mouse, only pigment epithelium cells expressed the protein throughout
-development and adult life"].
+[source: PMID:8842737 "in mouse, only pigment epithelium cells expressed the protein throughout development and adult life"].
 
 Sub-cellular distribution in human photoreceptors:
-[PMID:8842737 "in the photoreceptor cells, myosin VIIA is mainly localized in the inner and
-base of outer segments as well as in the synaptic ending region where it is co-localized
-with the synaptic vesicles"]
+[source: PMID:8842737 "in the photoreceptor cells, myosin VIIA is mainly localized in the inner and base of outer segments as well as in the synaptic ending region where it is co-localized with the synaptic vesicles"]
 
 Opsin transport and the spectrin betaV scaffold:
-[PMID:23704327 "We identified spectrin βV, the mammalian β-heavy spectrin, as a myosin
-VIIa- and rhodopsin-interacting partner in photoreceptor cells."]
-[PMID:23704327 "A failure of the spectrin βV-mediated coupling between myosin VIIa and
-opsin molecules thus probably accounts for the opsin transport delay in myosin
-VIIa-deficient mice."]
+[source: PMID:23704327 "We identified spectrin βV, the mammalian β-heavy spectrin, as a myosin VIIa- and rhodopsin-interacting partner in photoreceptor cells."]
+[source: PMID:23704327 "A failure of the spectrin βV-mediated coupling between myosin VIIa and opsin molecules thus probably accounts for the opsin transport delay in myosin VIIa-deficient mice."]
 
 Both of the vague "intracellular protein localization" (GO:0008104) annotations — the
 Ensembl IEA and the curator ISS, both from mouse P97479 — were MODIFYed to GO:0036372
@@ -154,15 +124,12 @@ opsin transport on this basis.
   GO:0001917 (inner segment localisation). Presence of a protein in a developing cell does
   not establish a developmental role, and the paper's own interpretation is about renewal
   and trafficking:
-  [PMID:8842737 "we suggest that myosin VIIA might play a role in the trafficking of
-  ribbon-synaptic vesicle complexes and the renewal processes of the outer photoreceptor
-  disks"]. USH1B retinopathy is progressive and post-developmental. MODIFY →
+  [source: PMID:8842737 "we suggest that myosin VIIA might play a role in the trafficking of ribbon-synaptic vesicle complexes and the renewal processes of the outer photoreceptor disks"]. USH1B retinopathy is progressive and post-developmental. MODIFY →
   GO:0045494 photoreceptor cell maintenance.
 
 - **PMID:11398101 cited for two MYO7A IMP annotations.** Full text is cached and is
   entirely an experimental study of PCDH15/USH1F; MYO7A appears only as background:
-  [PMID:11398101 "Mutations in MYO7A / Myo7a are found in patients with DFNB2 , USH1B ,
-  DFNA11 , and in shaker-1 ( sh1 ) mice"]. The *claims* (hearing, light perception) are
+  [source: PMID:11398101 "Mutations in MYO7A / Myo7a are found in patients with DFNB2 , USH1B , DFNA11 , and in shaker-1 ( sh1 ) mice"]. The *claims* (hearing, light perception) are
   correct and independently supported by PMID:7870171, so both annotations were ACCEPTed
   rather than removed, per the "do not overrule curators" rule, and the citation problem
   was recorded in `reference_review` as MISCITED / LOW relevance instead.
@@ -170,8 +137,7 @@ opsin transport on this basis.
 - **Bare GO:0005515 protein binding (×2, CIB2 and MYRIP)** → MARK_AS_OVER_ANNOTATED.
   Both interactions are real and well demonstrated, but the term carries no functional
   information. Interesting detail for the CIB2 one: MYO7A is *not* required for CIB2
-  targeting — [PMID:23023331 "We observe no mislocalization of CIB2 in stereocilia of
-  homozygous Myo7a and whrn mutant mice"] — so this is not a recruitment relationship.
+  targeting — [source: PMID:23023331 "We observe no mislocalization of CIB2 in stereocilia of homozygous Myo7a and whrn mutant mice"] — so this is not a recruitment relationship.
 
 - **GO:0019904 protein domain specific binding** → MARK_AS_OVER_ANNOTATED for the same
   reason (uninformative binding term).
@@ -200,14 +166,9 @@ opsin transport on this basis.
 
 ## 7. Calmodulin / light chains
 
-[PMID:15300860 "We identified a novel heterozygous missense mutation (c.2557C>T; p.R853C)
-in a family with autosomal dominant non-syndromic hearing loss that changes an
-evolutionarily invariant residue of the fifth IQ motif (IQ5), a putative calmodulin (CaM)
-binding domain, of MYO7A."]
+[source: PMID:15300860 "We identified a novel heterozygous missense mutation (c.2557C>T; p.R853C) in a family with autosomal dominant non-syndromic hearing loss that changes an evolutionarily invariant residue of the fifth IQ motif (IQ5), a putative calmodulin (CaM) binding domain, of MYO7A."]
 
-[PMID:15300860 "analysis of calmodulin-dependent vasoconstriction suggests constitutive
-binding of CaM to the wildtype, but not the p.R853C-mutated IQ5 motif at all
-physiologically relevant Ca2+ concentrations"]
+[source: PMID:15300860 "analysis of calmodulin-dependent vasoconstriction suggests constitutive binding of CaM to the wildtype, but not the p.R853C-mutated IQ5 motif at all physiologically relevant Ca2+ concentrations"]
 
 GO:0005516 calmodulin binding accepted as core: the IQ-bound light chains are the lever
 arm, and Ca2+-dependent CaM dissociation is how the motor is switched off. UniProt also

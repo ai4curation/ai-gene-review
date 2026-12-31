@@ -22,48 +22,29 @@ No `-deep-research-*.md` file was created.
 ## Biochemistry (Hawkins et al. 2013)
 
 - Identified as the missing 4HB-CoA ligase of the 3HP/4HB cycle
-  [PMID:23258541 "Recombinant versions of these enzymes catalyzed the ligation of
-  CoA to 4HB"]; product confirmed by HPLC [PMID:23258541 "For both enzymes, the
-  production of 4HB-CoA from 4HB and CoA was confirmed using reversed-phase HPLC."]
-- Paralog comparison: similar Km for 4HB, different rates [PMID:23258541 "K m values
-  of 1.9 and 1.5 m m for Msed_0406 and Msed_0394, respectively"]. Conclusion:
-  [PMID:23258541 "Conclusion: Msed_0406 is likely the physiologically relevant enzyme
-  in the cycle."] and [PMID:23258541 "It is likely that Msed_0406 is more effective at
-  catalyzing the ligation of CoA to 4HB in vivo than Msed_0394."]
+  [source: PMID:23258541 "Recombinant versions of these enzymes catalyzed the ligation of CoA to 4HB"]; product confirmed by HPLC [source: PMID:23258541 "For both enzymes, the production of 4HB-CoA from 4HB and CoA was confirmed using reversed-phase HPLC."]
+- Paralog comparison: similar Km for 4HB, different rates [source: PMID:23258541 "K m values of 1.9 and 1.5 m m for Msed_0406 and Msed_0394, respectively"]. Conclusion:
+  [source: PMID:23258541 "Conclusion: Msed_0406 is likely the physiologically relevant enzyme in the cycle."] and [source: PMID:23258541 "It is likely that Msed_0406 is more effective at catalyzing the ligation of CoA to 4HB in vivo than Msed_0394."]
 - Substrate profile of Msed_0406: kcat/Km propionate 43,000 > butyrate 26,000 >
-  valerate 7,500 > acetate/3HP 3,200 > 4HB 910 M-1 s-1 [PMID:23258541 "this enzyme
-  works best on propionate"]; the authors call it [PMID:23258541 "primarily a
-  promiscuous propionate-CoA synthetase"]. Substrate range is C2-C5 only
-  [PMID:23258541 "Both Msed_0394 and Msed_0406 were found to have activity on a broad
-  range of small organic acid substrates of up to five carbons in length."]
+  valerate 7,500 > acetate/3HP 3,200 > 4HB 910 M-1 s-1 [source: PMID:23258541 "this enzyme works best on propionate"]; the authors call it [source: PMID:23258541 "primarily a promiscuous propionate-CoA synthetase"]. Substrate range is C2-C5 only
+  [source: PMID:23258541 "Both Msed_0394 and Msed_0406 were found to have activity on a broad range of small organic acid substrates of up to five carbons in length."]
 - Msed_0394 (HBCL2) prefers butyrate (kcat/Km 3,700) and valerate; 4HB is its
   poorest substrate (160) and Vmax on 4HB is ~8x lower than Msed_0406.
 - Both genes are constitutively expressed (<2-fold change autotrophy vs heterotrophy),
-  but in the top quartile of the transcriptome [PMID:23258541 "Msed_0406 and Msed_0394
-  were both constitutively transcribed"].
-- Open question raised by the authors [PMID:23258541 "It is not clear why two
-  synthetases would be required, or whether both of them are necessary for autotrophic
-  growth."]. No knockout exists.
-- 4HB has no other known role in crenarchaeal metabolism [PMID:23258541 "it is
-  unlikely to have any other role in crenarchaeal metabolism outside of carbon
-  fixation"].
+  but in the top quartile of the transcriptome [source: PMID:23258541 "Msed_0406 and Msed_0394 were both constitutively transcribed"].
+- Open question raised by the authors [source: PMID:23258541 "It is not clear why two synthetases would be required, or whether both of them are necessary for autotrophic growth."]. No knockout exists.
+- 4HB has no other known role in crenarchaeal metabolism [source: PMID:23258541 "it is unlikely to have any other role in crenarchaeal metabolism outside of carbon fixation"].
 
 ## Pathway reconstitution (Hawkins et al. 2014)
 
 - Msed_0406, Msed_1321, Msed_0399 and Msed_0656 were combined in vitro and converted
-  4HB to acetyl-CoA [PMID:24532060 "were produced recombinantly in Escherichia coli ,
-  combined in vitro , and shown to convert 4HB to acetyl-CoA"].
-- Msed_0394 is dismissed for the cycle [PMID:24532060 "Given the kinetic properties of
-  the other enzymes of the pathway, it is unlikely that Msed_0394 plays a significant
-  role in the cycle."]
-- The 2 mM Km for 4HB makes this a rate-limiting step [PMID:24532060 "The high
-  Michaelis-Menten constant (2 mM) for Msed_0406 on 4HB indicates that intracellular
-  levels of 4HB must be high to overcome the activity barrier."]
+  4HB to acetyl-CoA [source: PMID:24532060 "were produced recombinantly in Escherichia coli , combined in vitro , and shown to convert 4HB to acetyl-CoA"].
+- Msed_0394 is dismissed for the cycle [source: PMID:24532060 "Given the kinetic properties of the other enzymes of the pathway, it is unlikely that Msed_0394 plays a significant role in the cycle."]
+- The 2 mM Km for 4HB makes this a rate-limiting step [source: PMID:24532060 "The high Michaelis-Menten constant (2 mM) for Msed_0406 on 4HB indicates that intracellular levels of 4HB must be high to overcome the activity barrier."]
 
 ## Pathway context
 
-- Cycle discovery [PMID:18079405 "This intermediate was reduced to 4-hydroxybutyrate
-  and converted into two acetyl-CoA molecules via 4-hydroxybutyryl-CoA dehydratase."]
+- Cycle discovery [source: PMID:18079405 "This intermediate was reduced to 4-hydroxybutyrate and converted into two acetyl-CoA molecules via 4-hydroxybutyryl-CoA dehydratase."]
 - In the cycle, propionyl-CoA is made from 3-hydroxypropionyl-CoA (dehydratase +
   acryloyl-CoA reductase), not from free propionate, and acetyl-CoA is regenerated by
   thiolysis. So the acetate and propionate activities are not cycle steps. They are
@@ -107,9 +88,7 @@ and both proposed terms. On merge this review was kept as the base, and two
 upstream `source_defects` were ported from the parallel one:
 
 - GO:0004321: GO_CENTRAL defect on PAINT node PTN001944787, the PTHR43605 root
-  IBD whose only seed is the RGD Acsm4 IDA [PMID:12709059 "Recombinant O-MACS
-  protein tagged with c-Myc and His6 demonstrated an acyl-CoA synthetase activity
-  for fatty acid activation"]. Reported as geneontology/go-annotation#6642; the
+  IBD whose only seed is the RGD Acsm4 IDA [source: PMID:12709059 "Recombinant O-MACS protein tagged with c-Myc and His6 demonstrated an acyl-CoA synthetase activity for fatty acid activation"]. Reported as geneontology/go-annotation#6642; the
   family is reviewed in `interpro/panther/PTHR43605/PTHR43605-review.yaml`.
 - GO:0016020: UNIPROT defect on the predicted TRANSMEM 105..125, which the
   record's own structures (PDB 8BIQ, 8BIT) place in a helix of the N-terminal
@@ -123,8 +102,7 @@ Calls where the parallel review differed, left as they are here:
   the UniProt kinetics) is highest for propionate and lowest for
   4-hydroxybutyrate, no cycle step needs free acetate or propionate activated,
   and M. sedula has a conserved acetate/propionate synthetase, Msed_1353
-  [PMID:23258541 "the acetate/propionate synthetase (Msed_1353), an enzyme that
-  is highly conserved among the Sulfolobales"]. Under the promiscuous-activity
+  [source: PMID:23258541 "the acetate/propionate synthetase (Msed_1353), an enzyme that is highly conserved among the Sulfolobales"]. Under the promiscuous-activity
   tiers in projects/ENZYME_SPECIFICITY.md this is a judgement between "genuine
   secondary activity" and "in vitro activity of unknown relevance".
 - GO:0006637 acyl-CoA metabolic process: the parallel review used ACCEPT

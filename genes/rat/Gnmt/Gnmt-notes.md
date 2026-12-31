@@ -5,7 +5,7 @@
 - `just fetch-gene rat Gnmt` resolved P13255 (GNMT_RAT, RGD:2719, GeneID 25134); 53 GOA rows.
 - PMID:19239903 cached and read (full text): liver cytosol proteomics, GNMT
   upregulated by betaine in ethanol-fed rats; expression evidence only, no GO row
-  derives from it [PMID:19239903 "resulted in the identification of this protein as glycine N-methyltransferase (GNMT) using MALDI-TOF MS and LC-MS/MS"].
+  derives from it [source: PMID:19239903 "resulted in the identification of this protein as glycine N-methyltransferase (GNMT) using MALDI-TOF MS and LC-MS/MS"].
 - No deep-research keys; manual synthesis in `Gnmt-deep-research-manual.md`.
 - Most experimental papers are abstract-only in the cache (10756111, 12054489,
   12859184, 15340920, 17158459, 3838667, 6587377, 8278367); 18501206, 22037183

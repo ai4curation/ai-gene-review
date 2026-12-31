@@ -3,12 +3,12 @@
 ## 1. Identity, Accession Selection, and Family Placement
 - **Primary gene symbol**: `Gug` (*Grunge*, synonym `Atro` / *Atrophin*, ORF `CG6964`, `FB:FBgn0010825`).
 - **Canonical PANTHER 19.0 / UniProt reference-proteome accession**: `UniProtKB:M9PHT1` (`SV 1`, 2007 aa, Grunge isoform J, leaf `PANTHER:PTN000355388` in `PANTHER:PTHR13859:SF11`). Note that Swiss-Prot `O97159` corresponds to *Drosophila* `Mi-2` (`FBgn0262519`, `PTHR45623`), not `Gug`.
-- **Single *Drosophila* Atrophin ortholog**: Unlike vertebrates, which duplicated the ancestral bilaterian Atrophin coregulator at chordate node `PANTHER:PTN001015309` into full-length `RERE` (`PTHR13859:SF12`) and N-terminally truncated `ATN1` (`PTHR13859:SF9`), *Drosophila melanogaster* retains a single Atrophin-family locus (`Gug`) [PMID:11874908, "Grunge is the only Atrophin-like protein in Drosophila, whereas several exist in humans."].
+- **Single *Drosophila* Atrophin ortholog**: Unlike vertebrates, which duplicated the ancestral bilaterian Atrophin coregulator at chordate node `PANTHER:PTN001015309` into full-length `RERE` (`PTHR13859:SF12`) and N-terminally truncated `ATN1` (`PTHR13859:SF9`), *Drosophila melanogaster* retains a single Atrophin-family locus (`Gug`) [source: PMID:11874908 "Grunge is the only Atrophin-like protein in Drosophila, whereas several exist in humans."].
 
 ## 2. Domain Architecture and Structural Determinants (`M9PHT1` `SV 1`, 2007 aa)
 - **N-terminal `ELM2 + SANT` chromatin-modifying cassette (without `BAH` or `GATA`)**:
   - `ELM2` (`7-118`, `W49` at PANTHER MSA col 77) and `SANT` (`122-174`, `W127`/`W169` at cols 163/205).
-  - Unlike vertebrate `RERE` (`Q9P2R6`) and *C. elegans* `egl-27` (`Q09228`), dipteran `Gug` lacks both the N-terminal `BAH` domain and the internal atypical `GATA` zinc finger (`N327` at MSA col 291) [PMID:16481466, "Note that the BAH domain is absent in Atro."].
+  - Unlike vertebrate `RERE` (`Q9P2R6`) and *C. elegans* `egl-27` (`Q09228`), dipteran `Gug` lacks both the N-terminal `BAH` domain and the internal atypical `GATA` zinc finger (`N327` at MSA col 291) [source: PMID:16481466 "Note that the BAH domain is absent in Atro."].
   - Recruits class I histone deacetylases `Rpd3` (`HDAC1/2`) and the H3K9 histone methyltransferase `G9a` to deacetylate H3 (including H3K27ac/H3K9ac) and methylate H3K9 at repressed target loci [PMID:16481466; PMID:18451879; PMID:24385484].
 - **C-terminal `PF03154` `Atro-box` (`1819-ALRQLSEY-1826`) and partner-binding region (`1711-1986`)**:
   - Conserves the `ALXXLXXY` `Atro-box` helix (`A1819`, `L1820`, `L1823`, `Y1826`), crystallized in complex with both human `TLX` (`NR2E1`) and *Tribolium* `TLX` ligand-binding domains (`PDB:4XAJ` at 3.55 A; `PDB:4XAI` at 2.60 A), where `L1820`/`L1823`/`Y1826` dock into the autorepressed H3/H12 pocket of repressive orphan nuclear receptors (`Tll`, `Svp`, vertebrate `TLX`/`COUP-TF`) [PMID:16481466; PMID:25691470].

@@ -9,10 +9,7 @@ could not be retrieved through Europe PMC or NCBI efetch, which returned only th
 abstract) and PMID:22675587 (genome paper, full text cached).
 
 - Recombinant DdhC is an active monomer with noncovalent FAD that uses both DMG
-  and sarcosine and NAD+ or NADP+ [PMID:32631860, "The enzyme, existing as a
-  monomer of 79 kDa with a noncovalently bound flavin adenine dinucleotide,
-  utilized both DMG and sarcosine as substrates and exhibited dual coenzyme
-  specificity, preferring NAD+ to NADP+"].
+  and sarcosine and NAD+ or NADP+ [source: PMID:32631860 "The enzyme, existing as a monomer of 79 kDa with a noncovalently bound flavin adenine dinucleotide, utilized both DMG and sarcosine as substrates and exhibited dual coenzyme specificity, preferring NAD+ to NADP+"].
 - Acceptor question. The abstract does not name ETF or ferredoxin as the DdhC
   acceptor. It says only "intermolecular electron transfer between DMGDH and
   other electron acceptors" [PMID:32631860]. UniProt (from the full text)

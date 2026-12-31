@@ -1,7 +1,7 @@
 # SQLE (Q14534) review notes
 
 Human squalene monooxygenase / squalene epoxidase. UniProt entry name ERG1_HUMAN. 574 aa.
-EC 1.14.14.17. Gene on 8q24.1 [PMID:9286711 "human SQLE to 8q24.1"].
+EC 1.14.14.17. Gene on 8q24.1 [source: PMID:9286711 "human SQLE to 8q24.1"].
 
 ## Core biology (verified)
 
@@ -11,15 +11,11 @@ EC 1.14.14.17. Gene on 8q24.1 [PMID:9286711 "human SQLE to 8q24.1"].
   - UniProt CATALYTIC ACTIVITY: squalene + reduced [NADPH--hemoprotein reductase] + O2 =
     (S)-2,3-epoxysqualene + oxidized [NADPH--hemoprotein reductase] + H2O + H(+);
     Rhea:RHEA:25282; EC=1.14.14.17.
-  - [PMID:30626872 "SQLE is a flavin adenosine dinucleotide (FAD)–dependent epoxidase that
-    catalyzes stereospecific conversion of non-sterol intermediate squalene to
-    2,3(S)-oxidosqualene"] and "the first oxygenation step in cholesterol synthesis".
+  - [source: PMID:30626872 "SQLE is a flavin adenosine dinucleotide (FAD)–dependent epoxidase that catalyzes stereospecific conversion of non-sterol intermediate squalene to 2,3(S)-oxidosqualene"] and "the first oxygenation step in cholesterol synthesis".
 - Second rate-limiting enzyme of cholesterol biosynthesis, downstream of HMGCR.
-  - [PMID:30626872 "SQLE is proposed to be the second rate-limiting enzyme of the cholesterol
-    biosynthesis downstream of HMGCR"].
+  - [source: PMID:30626872 "SQLE is proposed to be the second rate-limiting enzyme of the cholesterol biosynthesis downstream of HMGCR"].
 - Requires external NADPH-cytochrome P450 reductase as electron donor (Group E FAD
-  monooxygenase). [PMID:30626872 "requires external NADPH-cytochrome P450 reductase (P450R)
-  as an electron donor for squalene epoxidation"]. Also confirmed biochemically in
+  monooxygenase). [source: PMID:30626872 "requires external NADPH-cytochrome P450 reductase (P450R) as an electron donor for squalene epoxidation"]. Also confirmed biochemically in
   [PMID:10666321] (Km squalene 7.7 uM; Km FAD 0.3 uM; NADPH-cytochrome P450 reductase is the
   requisite electron transfer partner).
 - Cofactor: FAD (loosely bound). UniProt COFACTOR Name=FAD; ChEBI:57692. Structural FAD
@@ -44,8 +40,7 @@ EC 1.14.14.17. Gene on 8q24.1 [PMID:9286711 "human SQLE to 8q24.1"].
   ubiquitin-proteasome degradation. A 62-73 amphipathic degron is required
   (UniProt REGION 62-73; PMID:28972164, cited in UniProt but not in GOA).
 - Transcriptionally a direct SREBP2 target; also transcriptionally upregulated by MYC
-  [PMID:33791309 "Through transcriptional upregulation of SQLE ... MYC increases cholesterol
-  production and promotes tumor cell growth"].
+  [source: PMID:33791309 "Through transcriptional upregulation of SQLE ... MYC increases cholesterol production and promotes tumor cell growth"].
 
 ## Cancer / interactions (non-core)
 

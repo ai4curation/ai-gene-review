@@ -13,7 +13,7 @@ It transfers galactose from UDP-alpha-D-galactose, in an alpha-1,4 linkage, onto
 **globotriaosylceramide (Gb3Cer / CD77 / P^k antigen)** + UDP + H+.
 
 - EC and reaction from UniProt: `EC=2.4.1.228 {ECO:0000269|PubMed:10748143}`; Rhea
-  RHEA:11924 [file:human/A4GALT/A4GALT-uniprot.txt, "EC=2.4.1.228 {ECO:0000269|PubMed:10748143}"].
+  RHEA:11924 [source: file:human/A4GALT/A4GALT-uniprot.txt "EC=2.4.1.228 {ECO:0000269|PubMed:10748143}"].
 - UniProt FUNCTION: "Catalyzes the transfer of galactose from UDP-alpha-D-galactose in
   an alpha1,4 linkage to lactosylceramide ... to produce
   globotriaosylceramide/globoside Gb3Cer ... also known as P(k) antigen or CD77"
@@ -53,8 +53,7 @@ These extended activities are real but the **core** annotated MF remains Gb3/CD7
 
 Golgi apparatus membrane; single-pass **type II** membrane protein (N-terminal cytoplasmic
 tail 1-22, TM 23-43 signal-anchor, lumenal catalytic domain 44-353)
-[file:human/A4GALT/A4GALT-uniprot.txt, "SUBCELLULAR LOCATION: Golgi apparatus membrane"; and
-"Single-\nCC       pass type II membrane protein"]. Kojima et al.: "predicted a type II
+[source: file:human/A4GALT/A4GALT-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane"] [source: file:human/A4GALT/A4GALT-uniprot.txt "Single- pass type II membrane protein"]. Kojima et al.: "predicted a type II
 membrane protein with 19 amino acids of cytoplasmic domain, 26 amino acids of transmembrane
 region, and a catalytic domain" [PMID:10748143]. The GOA `GO:0016020 membrane` IDA and
 `GO:0000139 Golgi membrane` (TAS/IEA/NAS) annotations are consistent; Golgi membrane is the
@@ -133,28 +132,20 @@ Definitive, autosomal recessive (May 30, 2025). Its phenotype is the **p-null bl
 group**, with variable clinical consequences; this is not evidence that A4GALT
 is an enzyme of the general N-glycan assembly pathway. The primary genetic
 and functional evidence is consistent with loss of enzyme activity:
-[PMID:10993874, *Molecular basis for the p phenotype*, "P251L and M183K mutations
-showed complete loss of enzyme function"]. The ClinGen report was read live on
+[source: PMID:10993874 "P251L and M183K mutations showed complete loss of enzyme function"] (*Molecular basis for the p phenotype*). The ClinGen report was read live on
 2026-09-25.
 
 The **wild-type** enzyme makes both P(k) and P1. The earlier notes correctly
 mention P1 capacity but the old review description was ambiguous about whether
 P1 depended on Q211E. Direct recombinant-enzyme experiments resolve this:
-[PMID:26773500, *Human Gb3/CD77 synthase reveals specificity toward two or four
-different acceptors depending on amino acid at position 211, creating P(k), P1
-and NOR blood group antigens*, "the consensus enzyme synthesizes both the P(k)
-and P1 antigens, while its p.Q211E variant additionally synthesizes the NOR
-antigen"]. P1 synthesis modifies paragloboside in the **neolacto** series; P1 is
+[source: PMID:26773500 "the consensus enzyme synthesizes both the P(k) and P1 antigens, while its p.Q211E variant additionally synthesizes the NOR antigen"] (*Human Gb3/CD77 synthase reveals specificity toward two or four different acceptors depending on amino acid at position 211, creating P(k), P1 and NOR blood group antigens*). P1 synthesis modifies paragloboside in the **neolacto** series; P1 is
 not made by extending Gb3. The two core-function entries now describe distinct
 LacCer-to-Gb3 and paragloboside-to-P1 reactions, rather than repeating the same
 Gb3 reaction as both an activity and a pathway entry.
 
 Q211E is a separate, specificity-broadening mechanism. The original NOR study
 found the mutation in heterozygous NOR-positive donors and demonstrated NOR
-production after transfection [PMID:22965229, *A single point mutation in the
-gene encoding Gb3/CD77 synthase causes a rare inherited polyagglutination
-syndrome*, "Cells transfected with the vector encoding the Gb3/CD77 synthase
-with Glu at position 211 expressed both P1 and NOR antigens."]. It must not be
+production after transfection [source: PMID:22965229 "Cells transfected with the vector encoding the Gb3/CD77 synthase with Glu at position 211 expressed both P1 and NOR antigens."] (*A single point mutation in the gene encoding Gb3/CD77 synthase causes a rare inherited polyagglutination syndrome*). It must not be
 conflated with recessive p-null deficiency.
 
 ### N-glycan acceptors and toxin receptors
@@ -164,10 +155,7 @@ Purified catalytic domains and transfected CHO-Lec2 cells establish that
 A4GALT can modify complex N-glycan acceptors; CHO-Lec2 cells lack endogenous
 A4GALT and are deficient in CMP-sialic acid transport. The experiments establish
 capacity, while its quantitative endogenous contribution in normal human
-tissues remains a question. [PMID:33460651, *Human Gb3/CD77 synthase produces P1
-glycotope-capped N-glycans, which mediate Shiga toxin 1 but not Shiga toxin 2 cell
-entry*, "both enzymes produce P1 glycotopes on N-glycoproteins, with the mutein
-exhibiting elevated activity."] The receptors are **glycan products** of the
+tissues remains a question. [source: PMID:33460651 "both enzymes produce P1 glycotopes on N-glycoproteins, with the mutein exhibiting elevated activity."] (*Human Gb3/CD77 synthase produces P1 glycotope-capped N-glycans, which mediate Shiga toxin 1 but not Shiga toxin 2 cell entry*) The receptors are **glycan products** of the
 enzyme, so toxin binding should not be assigned to the enzyme itself.
 
 No new N-glycosylation or toxin-entry process annotation is proposed from this

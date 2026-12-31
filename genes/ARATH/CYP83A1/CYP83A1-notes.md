@@ -7,19 +7,19 @@ No falcon deep-research file was present at review time.
 ## Core function
 - Oxidizes aliphatic methylthioalkanaldoximes; product conjugated to glutathione
   (S-alkylthiohydroximate-GSH), EC 1.14.14.43 / RHEA:51992.
-  [PMID:12970475 "we show that aliphatic oximes derived from chain-elongated homologs of methionine are efficiently metabolized by CYP83A1, whereas CYP83B1 metabolizes these substrates with very low efficiency."]
-  [PMID:12970475 "The product is most likely the S -alkylthiohydroximate designated S -(4-methylthiobutylhydroximoyl)-glutathione"]
+  [source: PMID:12970475 "we show that aliphatic oximes derived from chain-elongated homologs of methionine are efficiently metabolized by CYP83A1, whereas CYP83B1 metabolizes these substrates with very low efficiency."]
+  [source: PMID:12970475 "The product is most likely the S -alkylthiohydroximate designated S -(4-methylthiobutylhydroximoyl)-glutathione"]
   Km for aliphatic oximes 20-150 uM [PMID:12970475].
 - Also metabolizes aromatic oximes with lower affinity; indole-3-acetaldoxime is the
   physiological substrate of CYP83B1, not CYP83A1.
-  [PMID:11553739 "Instead, CYP83A1 catalyzes the initial conversion of aldoximes to thiohydroximates in the synthesis of glucosinolates not derived from tryptophan."]
+  [source: PMID:11553739 "Instead, CYP83A1 catalyzes the initial conversion of aldoximes to thiohydroximates in the synthesis of glucosinolates not derived from tryptophan."]
 - Genetics: ref2 reduces all aliphatic GSLs, increases indole GSLs.
-  [PMID:12509530 "These results show that CYP83A1 is involved in the biosynthesis of both short-chain and long-chain aliphatic glucosinolates"]
+  [source: PMID:12509530 "These results show that CYP83A1 is involved in the biosynthesis of both short-chain and long-chain aliphatic glucosinolates"]
 
 ## Pleiotropic phenotype (not core)
 - ref2 phenylpropanoid defects (sinapoylmalate, sinapoylcholine, syringyl lignin) are
   attributed to aldoxime inhibition of O-methyltransferases (COMT).
-  [PMID:12509530 "the phenylpropanoid phenotypes of the mutant may be attributable to the inhibition of O -methyltransferase activities by one or more aldoximes accumulated in the mutant"]
+  [source: PMID:12509530 "the phenylpropanoid phenotypes of the mutant may be attributable to the inhibition of O -methyltransferase activities by one or more aldoximes accumulated in the mutant"]
   No phenylpropanoid GO terms proposed.
 
 ## GO term gap

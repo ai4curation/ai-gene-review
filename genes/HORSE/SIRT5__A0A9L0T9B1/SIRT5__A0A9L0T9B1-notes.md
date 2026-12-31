@@ -28,7 +28,7 @@ Evolutionary grounding:
   annotations were added and core_functions list MF + location only.
 - Sequence: 273/310 identical to human SIRT5 (88.1%); His158, Tyr102, Arg105, the four
   zinc Cys (166/169/207/212) and NAD+ motifs all conserved
-  [file:HORSE/SIRT5/SIRT5-bioinformatics/RESULTS-rereview.md "A0A9L0T9B1: 310 residues; 273/310 paired residues identical (88.1%)"].
+  [source: file:HORSE/SIRT5/SIRT5-bioinformatics/RESULTS-rereview.md "A0A9L0T9B1: 310 residues; 273/310 paired residues identical (88.1%)"].
   The canonical Ensembl product A0A9L0T6A9 diverges at the C-terminus (Trp at human
   Cys293 position).
 
@@ -37,8 +37,8 @@ Decisions (17 GOA rows):
   cytosol (IBA + IEA).
 - MODIFY: mitochondrion (IBA, IEA) -> mitochondrial matrix; histone deacetylase activity,
   NAD-dependent (IBA, deep node) -> the three acidic deacylase activities
-  [PMID:22076378 "With all three peptide sequences, the catalytic efficiencies for demalonylation and desuccinylation were much (29 to >1000 fold) higher than that for deacetylation"].
+  [source: PMID:22076378 "With all three peptide sequences, the catalytic efficiencies for demalonylation and desuccinylation were much (29 to >1000 fold) higher than that for deacetylation"].
 - KEEP_AS_NON_CORE: nucleus (IBA, IEA), zinc ion binding, NAD-dependent protein lysine
   deacetylase activity, NAD+ binding.
 - REMOVE: chromatin remodeling (IEA inferred from the deep-node HDAC IBA)
-  [PMID:23806337 "SIRT5 deficiency does not significantly impact global Lys acetylation"].
+  [source: PMID:23806337 "SIRT5 deficiency does not significantly impact global Lys acetylation"].

@@ -20,66 +20,39 @@ deep-research file (treated as a lead list), and the generated Bgee report
   C-terminal ER-retention motif 352-355 ("Prevents secretion from ER", ECO:0000255),
   N-glycosylation Asn92 in a predicted luminal loop. Active sites His115 (proton donor)
   and His174 (nucleophile) retained; the exon-IV-skipping isoform 2 (Q9Z186-2) lacks
-  His174 [PMID:10078553 "neither of which possessed His174, a residue thought to be the
-  phosphoryl acceptor"].
+  His174 [source: PMID:10078553 "neither of which possessed His174, a residue thought to be the phosphoryl acceptor"].
 - PANTHER PTHR12591:SF1 (GLUCOSE-6-PHOSPHATASE 2). No FamilyReview exists for
   PTHR12591 (only entries/metadata/paint.tsv), so no `member_exceptions` to manage.
 
 ### Catalytic activity (GO:0004346)
 
-- 1999 cloning: activity not detected in transfected cells [PMID:10078553 "the IGRP
-  failed to show glucose phosphotransferase or phosphatase activity with p-nitrophenol
-  phosphate, inorganic pyrophosphate, or a range of sugar phosphates hydrolyzed by the
-  liver enzyme"].
-- 2004: recombinant IGRP has G6Pase activity [PMID:14722102 "The K(m) and V(max) values
-  determined using glucose-6-phosphate as the substrate were 0.45 mm and 32 nmol/mg/min by
-  malachite green assay"]; a selective inhibitor exists [PMID:14722102 "this inhibitor did
-  not affect LG-6-Pase activity"]. Abstract does not state the species of the construct;
+- 1999 cloning: activity not detected in transfected cells [source: PMID:10078553 "the IGRP failed to show glucose phosphotransferase or phosphatase activity with p-nitrophenol phosphate, inorganic pyrophosphate, or a range of sugar phosphates hydrolyzed by the liver enzyme"].
+- 2004: recombinant IGRP has G6Pase activity [source: PMID:14722102 "The K(m) and V(max) values determined using glucose-6-phosphate as the substrate were 0.45 mm and 32 nmol/mg/min by malachite green assay"]; a selective inhibitor exists [source: PMID:14722102 "this inhibitor did not affect LG-6-Pase activity"]. Abstract does not state the species of the construct;
   UniProt mouse entry attributes the CATALYTIC ACTIVITY to this paper (ECO:0000269) and
   Reactome uses it for a human EXP row. Not resolvable from the abstract.
-- KO islets lose activity [PMID:23274894 "Fig. 1A shows that glucose-6-phosphatase activity
-  is reduced in islets isolated from G6pc2 KO mice"]; glucose cycling abolished
-  [PMID:25552595 "glucose cycling was abolished in G6pc2 KO mouse islets, confirming that
-  G6pc2 opposes the action of the glucose sensor glucokinase by hydrolyzing G6P"].
-- Intrinsically low turnover: [PMID:34954144 "G6PC1 exhibited much higher G6Pase activity
-  than G6PC2 in these in vitro assays"]; mouse G6PC2 microsomal activity detectable
-  [PMID:34954144 "Higher G6Pase activity was detected following transient expression of His
-  tagged mouse G6PC2 compared with His-tagged human G6PC2"]; Vmax ranking
-  [PMID:38431189 "the observed Vmax for G6P hydrolysis by G6PC1 was considerably greater than
-  that for G6PC2 and G6PC3"].
+- KO islets lose activity [source: PMID:23274894 "Fig. 1A shows that glucose-6-phosphatase activity is reduced in islets isolated from G6pc2 KO mice"]; glucose cycling abolished
+  [source: PMID:25552595 "glucose cycling was abolished in G6pc2 KO mouse islets, confirming that G6pc2 opposes the action of the glucose sensor glucokinase by hydrolyzing G6P"].
+- Intrinsically low turnover: [source: PMID:34954144 "G6PC1 exhibited much higher G6Pase activity than G6PC2 in these in vitro assays"]; mouse G6PC2 microsomal activity detectable
+  [source: PMID:34954144 "Higher G6Pase activity was detected following transient expression of His tagged mouse G6PC2 compared with His-tagged human G6PC2"]; Vmax ranking
+  [source: PMID:38431189 "the observed Vmax for G6P hydrolysis by G6PC1 was considerably greater than that for G6PC2 and G6PC3"].
 - Judgement (ENZYME_SPECIFICITY tiers): not promiscuous noise. G6P hydrolysis is the
   protein's own reaction, it owns the reaction in islets (G6pc1 not detected in islets
-  [PMID:32213654 "G6pc2 expression is much higher than G6pc3 in both pancreas and islets
-  with G6pc1 expression not detected"]), and loss of the activity has an in vivo phenotype.
+  [source: PMID:32213654 "G6pc2 expression is much higher than G6pc3 in both pancreas and islets with G6pc1 expression not detected"]), and loss of the activity has an in vivo phenotype.
   Low Vmax is the physiology (a modulator of glucokinase flux), not evidence against
   function. ACCEPT all five MF rows as core.
 
 ### Physiological role
 
-- Glucokinase/G6PC2 futile cycle sets glucose sensitivity of GSIS [PMID:23274894 "G6pc2
-  deletion resulted in a leftward shift in the dose-response curve for glucose-stimulated
-  insulin secretion (GSIS)"; "These data suggest that G6pc2 represents a novel, negative
-  regulator of basal GSIS that acts by hydrolyzing glucose-6-phosphate, thereby reducing
-  glycolytic flux."].
-- Submaximal glucose only; Vmax of GSIS unaffected [PMID:23274894 "This observation
-  suggests that the absence of G6pc2 does not affect the Vmax of GSIS."].
-- Fasting glucose lower, fasting insulin unchanged [PMID:23274894 "blood glucose levels were
-  indeed reduced in both male and female G6pc2 KO mice relative to their WT littermates (16.4
-  and 14.4%, respectively), whereas fasting insulin levels were unchanged"]; first KO
-  [PMID:17265032 "a small but significant decrease in blood glucose was observed in both male
-  (-14%) and female (-11%) G6pc2 (-/-) mice"].
-- Beta-cell-specific deletion is sufficient [PMID:32213654 "In adult mice, beta cell-specific
-  deletion of G6pc2 was sufficient to reduce FBG without changing FPI."].
-- Increased glycolytic/CAC flux in KO beta cells [PMID:35176280 "deletion of G6pc2 led to ∼60%
-  increases in glycolytic and citric acid cycle (CAC) fluxes at both 5 and 11 mM glucose
-  concentrations"].
-- Protects against hypoglycemia [PMID:32569842 "When challenged with either a ketogenic diet
-  or 24 hr fasting, blood glucose fell to 70 mg/dl or less in G6pc2 KO but not WT mice"].
+- Glucokinase/G6PC2 futile cycle sets glucose sensitivity of GSIS [source: PMID:23274894 "G6pc2 deletion resulted in a leftward shift in the dose-response curve for glucose-stimulated insulin secretion (GSIS)"] [source: PMID:23274894 "These data suggest that G6pc2 represents a novel, negative regulator of basal GSIS that acts by hydrolyzing glucose-6-phosphate, thereby reducing glycolytic flux."].
+- Submaximal glucose only; Vmax of GSIS unaffected [source: PMID:23274894 "This observation suggests that the absence of G6pc2 does not affect the Vmax of GSIS."].
+- Fasting glucose lower, fasting insulin unchanged [source: PMID:23274894 "blood glucose levels were indeed reduced in both male and female G6pc2 KO mice relative to their WT littermates (16.4 and 14.4%, respectively), whereas fasting insulin levels were unchanged"]; first KO
+  [source: PMID:17265032 "a small but significant decrease in blood glucose was observed in both male (-14%) and female (-11%) G6pc2 (-/-) mice"].
+- Beta-cell-specific deletion is sufficient [source: PMID:32213654 "In adult mice, beta cell-specific deletion of G6pc2 was sufficient to reduce FBG without changing FPI."].
+- Increased glycolytic/CAC flux in KO beta cells [source: PMID:35176280 "deletion of G6pc2 led to ∼60% increases in glycolytic and citric acid cycle (CAC) fluxes at both 5 and 11 mM glucose concentrations"].
+- Protects against hypoglycemia [source: PMID:32569842 "When challenged with either a ketogenic diet or 24 hr fasting, blood glucose fell to 70 mg/dl or less in G6pc2 KO but not WT mice"].
 - Glucocorticoid induction / stress [PMID:27300767]; dexamethasone effects [PMID:27653037].
   These are regulation of G6pc2 expression, not functions of the protein; no rows added.
-- Possible alpha-cell / glucagon role in humans [PMID:39121091 "opposes the action of
-  glucokinase in pancreatic islets, thereby modulating the sensitivity of insulin and glucagon
-  secretion to glucose"]: mouse expression is ~20-fold beta-biased, so not annotated.
+- Possible alpha-cell / glucagon role in humans [source: PMID:39121091 "opposes the action of glucokinase in pancreatic islets, thereby modulating the sensitivity of insulin and glucagon secretion to glucose"]: mouse expression is ~20-fold beta-biased, so not annotated.
 
 ### Gluconeogenesis (GO:0006094): REMOVE (IBA + IEA, consistent)
 
@@ -90,9 +63,8 @@ deep-research file (treated as a lead list), and the generated Bgee report
   clade.
 - Biology: G6pc2 is islet/beta-cell restricted, its substrate is glucokinase-derived G6P in
   a futile cycle, and its effect on fasting glucose is mediated by insulin secretion.
-  [PMID:32213654 "G6PC2 is highly unlikely to directly affect metabolism in these tissues"];
-  [PMID:23274894 "The latter explanation appears less likely since human G6PC2 (6,35) and
-  mouse G6pc2 (9,36) are only expressed in islets and not in liver."].
+  [source: PMID:32213654 "G6PC2 is highly unlikely to directly affect metabolism in these tissues"];
+  [source: PMID:23274894 "The latter explanation appears less likely since human G6PC2 (6,35) and mouse G6pc2 (9,36) are only expressed in islets and not in liver."].
 - Bgee (paralog-controlled, supporting only): in the gluconeogenic context G6pc2 has 9
   present (all low; best renal corpuscle 55.3) and 10 absent calls (left lobe of liver absent
   36; duodenum absent 27), 1/10 top tissues in context (chance 0.4); G6pc1 17 present/4
@@ -135,8 +107,7 @@ deep-research file (treated as a lead list), and the generated Bgee report
   returned 403 from both jlr.org and the OA PDF link. ACCEPT (ER location is clearly right on
   other evidence), and record a SUSPECTED WRONG_REFERENCE source defect for MGI (CHECK).
 - ER membrane (GO:0005789): IEA SubCell + ISS 10078553; human IGRP topology paper fetched
-  [PMID:15044018 "IGRP is a glycoprotein, held in the endoplasmic reticulum by nine
-  transmembrane domains"]. ACCEPT both.
+  [source: PMID:15044018 "IGRP is a glycoprotein, held in the endoplasmic reticulum by nine transmembrane domains"]. ACCEPT both.
 - membrane (GO:0016020) IBA: generic, MODIFY to GO:0005789.
 
 ### Curation gaps (not knowledge gaps)
@@ -165,19 +136,15 @@ PubMed searches combined G6pc2/IGRP/G6PC2 with clamp, tracer, isotope, glucose p
 glucose turnover, pyruvate tolerance and gluconeogenesis, plus searches for human variant studies
 of hepatic or endogenous glucose production and for extra-islet expression.
 
-- The only direct measurement found is human and nominal: [PMID:19669124 "Among elderly twins, G
-  allele carriers had higher basal hepatic glucose production (p = 0.04)."] It is a subgroup of
+- The only direct measurement found is human and nominal: [source: PMID:19669124 "Among elderly twins, G allele carriers had higher basal hepatic glucose production (p = 0.04)."] It is a subgroup of
   159 twins at the G6PC2/ABCB11 locus, and the same allele raised early insulin responses, so it is
   compatible with a higher defended glucose level and does not place G6PC2 in hepatic
-  gluconeogenesis. Pound et al. weighed exactly this alternative: [PMID:23274894 "The latter
-  explanation appears less likely since human G6PC2 (6,35) and mouse G6pc2 (9,36) are only
-  expressed in islets and not in liver."]
+  gluconeogenesis. Pound et al. weighed exactly this alternative: [source: PMID:23274894 "The latter explanation appears less likely since human G6PC2 (6,35) and mouse G6pc2 (9,36) are only expressed in islets and not in liver."]
 - No mouse study found measures glucose production in G6pc2-null mice. Added as a suggested
   experiment (tracer flux, pyruvate tolerance and clamp in global and beta-cell knockouts).
-- Extra-islet expression in mouse is trace: [PMID:16477532 "was detectable only in hypothalamus
-  tissue at increased template inputs"].
+- Extra-islet expression in mouse is trace: [source: PMID:16477532 "was detectable only in hypothalamus tissue at increased template inputs"].
 - Birds: poultry liver studies measure a nutritionally regulated hepatic G6PC2 transcript
-  [PMID:31676410 "hepatic G6PC2 mRNA levels in males"]. Bgee shows chicken G6PC1 is the liver and
+  [source: PMID:31676410 "hepatic G6PC2 mRNA levels in males"]. Bgee shows chicken G6PC1 is the liver and
   kidney paralog (scores 99) while chicken G6PC2 is low everywhere (liver 40), and no chicken
   pancreas or islet sample exists (file:mouse/G6pc2/G6pc2-bioinformatics/chicken_paralogs.md).
   So the evidence for a non-gluconeogenic, islet-restricted G6PC2 is mammalian; the suggested IRD
@@ -195,9 +162,7 @@ PMIDs cited by this review (32213654, 23274894, 10078553, 25552595); it did not 
 decision, its rationale, the Bgee report or the literature check above. Report:
 `G6pc2-hypotheses/function-hypothesis-go-0006094/openscientist.md`.
 
-- Verdict agrees: [file:mouse/G6pc2/G6pc2-hypotheses/function-hypothesis-go-0006094/openscientist.md
-  "The gluconeogenesis BP should be removed or flagged as a non-core, paralog-driven IBA
-  carry-over."] It keeps glucose-6-phosphatase activity and lists GO:0061179 among the process
+- Verdict agrees: [source: file:mouse/G6pc2/G6pc2-hypotheses/function-hypothesis-go-0006094/openscientist.md "The gluconeogenesis BP should be removed or flagged as a non-core, paralog-driven IBA carry-over."] It keeps glucose-6-phosphatase activity and lists GO:0061179 among the process
   terms that fit, as this review does.
 - It used no expression atlas. Its first proposed confirmatory test was an atlas cross-check of
   G6PC2 against G6PC1/G6PC3 in gluconeogenic tissues, which the held-out Bgee report supplies, so
@@ -216,28 +181,20 @@ evidence and belongs here.
 ### What the paper shows
 
 - New conditional allele (`G6pc2loxP/loxP`, exons 1-3 floxed) crossed to Gcg-CreERT2;
-  tamoxifen ablated G6pc2 in [PMID:39742505 "G6pc2 expression was ablated in 88% of α cells"].
-- No change in islet composition or turnover [PMID:39742505 "We observed no changes in
-  proliferation of α or β cells, nor in their relative proportions in islets of 12-week-old
-  α-G6PC2KO versus age-matched control mice"].
+  tamoxifen ablated G6pc2 in [source: PMID:39742505 "G6pc2 expression was ablated in 88% of α cells"].
+- No change in islet composition or turnover [source: PMID:39742505 "We observed no changes in proliferation of α or β cells, nor in their relative proportions in islets of 12-week-old α-G6PC2KO versus age-matched control mice"].
 - Direction and condition: glucagon was stimulated with a 4 mM amino acid mixture and then
-  suppressed by rising glucose. At zero glucose secretion was identical; [PMID:39742505 "when
-  incubated in the presence of 0.5mM, 1mM, 3mM, or 5mM glucose, α-G6PC2KO islets secreted
-  significantly (P < 0.0001) less glucagon relative to control islets, confirming a left shift
-  in the glucose response curve for glucagon release"]. So the affected process is **glucose
+  suppressed by rising glucose. At zero glucose secretion was identical; [source: PMID:39742505 "when incubated in the presence of 0.5mM, 1mM, 3mM, or 5mM glucose, α-G6PC2KO islets secreted significantly (P < 0.0001) less glucagon relative to control islets, confirming a left shift in the glucose response curve for glucagon release"]. So the affected process is **glucose
   suppression of amino-acid-stimulated glucagon secretion**, and losing G6pc2 makes suppression
   happen at lower glucose.
-- In vivo: [PMID:39742505 "revealed lower glucagon concentrations in both male and female
-  α-G6PC2KO mice relative to controls"] with insulin unchanged; slower recovery from
+- In vivo: [source: PMID:39742505 "revealed lower glucagon concentrations in both male and female α-G6PC2KO mice relative to controls"] with insulin unchanged; slower recovery from
   insulin-induced hypoglycaemia with hypoglucagonaemia at 30 min; and under 14 days of
   phloridzin, lower glucagon with unchanged insulin, which excludes increased alpha-cell
   insulin sensitivity as the cause. Males had significantly lower blood glucose after a 16 h
   fast.
 - Mechanism: 2-NBDG efflux was retained in mutant islets, consistent with loss of futile
   cycling in the mutant alpha cells; the authors' model is the same glucokinase-opposing cycle
-  as in beta cells [PMID:39742505 "The catalytic subunit of the islet-specific
-  glucose-6-phosphatase enzyme (G6PC2) opposes the action of glucokinase and creates a futile
-  substrate cycle"].
+  as in beta cells [source: PMID:39742505 "The catalytic subunit of the islet-specific glucose-6-phosphatase enzyme (G6PC2) opposes the action of glucokinase and creates a futile substrate cycle"].
 - Human arm: G6PC2 protein is detectable in human alpha cells, 2-NBDG efflux from human alpha
   cells falls on knockdown, and shRNA knockdown in sorted primary human alpha cells
   (pseudo-islets) reproduces the leftward shift with unchanged glucagon content.
@@ -265,8 +222,7 @@ evidence and belongs here.
   argued mainly for humans, so no glucagon-secretion term is proposed". That reasoning is
   superseded: the paper's prediction was right and a mouse effect is demonstrable despite the
   20-fold bias. Its inference from unchanged fasting glucagon in germline knockouts
-  [PMID:39121091 "These observations are consistent with the absence of a change in fasting
-  glucagon levels in G6pc2 KO mice"] did not hold for the conditional knockout. Relevance
+  [source: PMID:39121091 "These observations are consistent with the absence of a change in fasting glucagon levels in G6pc2 KO mice"] did not hold for the conditional knockout. Relevance
   raised LOW to MEDIUM and two findings added.
 - **Gluconeogenesis IBA reason extended.** The alpha-cell result does not weaken the REMOVE,
   it strengthens it: both arms of the fasting-glucose phenotype are islet-hormonal (insulin

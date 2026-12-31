@@ -13,8 +13,7 @@ data only (no abstract text).
 
 ## Decisions
 - Core MF: GO:0000981 (RNAPII-specific DNA-binding TF activity) and GO:0000978 (RNAPII
-  cis-regulatory sequence-specific DNA binding) [PMID:15540987 "LKLF bound to a GC-rich region
-  of the cPLA2 promoter"]. Generic DNA binding / GO:0003700 / GO:1990837 rows -> MODIFY to these
+  cis-regulatory sequence-specific DNA binding) [source: PMID:15540987 "LKLF bound to a GC-rich region of the cPLA2 promoter"]. Generic DNA binding / GO:0003700 / GO:1990837 rows -> MODIFY to these
   (ancestry checked with OAK: GO:0000978 is_a GO:1990837 is_a GO:0003677; GO:0000981 is_a GO:0003700).
 - Core BP: GO:0045944. GO:0045893 rows (incl. the rat IMP on the cPLA2 promoter) -> MODIFY to
   GO:0045944 (OAK: GO:0045944 is_a GO:0045893). GO:0006357 IBA -> MODIFY to GO:0045944 and
