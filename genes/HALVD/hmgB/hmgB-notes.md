@@ -30,26 +30,18 @@ Europe PMC queries:
 ## What the papers show
 
 - First characterised archaeal HMG-CoA synthase, as an isolated, catalytically competent
-  recombinant protein in high salt [PMID:23794621 "Kinetic characterization indicates that, under
-  optimal assay conditions, which include 4 M KCl, the enzyme exhibits catalytic efficiency and
-  substrate saturation at metabolite levels comparable to those reported for the enzyme from
-  nonhalophilic organisms."]. UniProt records Km 50 uM for acetyl-CoA, 1.4 uM for
+  recombinant protein in high salt [source: PMID:23794621 "Kinetic characterization indicates that, under optimal assay conditions, which include 4 M KCl, the enzyme exhibits catalytic efficiency and substrate saturation at metabolite levels comparable to those reported for the enzyme from nonhalophilic organisms."]. UniProt records Km 50 uM for acetyl-CoA, 1.4 uM for
   acetoacetyl-CoA, kcat 4.6 per second, pH optimum 8.5, temperature optimum 45 C
   (all ECO:0000269 to this paper).
 - Unlike the bacterial and eukaryotic enzymes it is not feedback-inhibited by acetoacetyl-CoA
-  [PMID:23794621 "This enzyme is unique in that it is the first hydroxymethylglutaryl CoA synthase
-  that is insensitive to feedback substrate inhibition by acetoacetyl-CoA."].
+  [source: PMID:23794621 "This enzyme is unique in that it is the first hydroxymethylglutaryl CoA synthase that is insensitive to feedback substrate inhibition by acetoacetyl-CoA."].
 - The pathway is essential in vivo, shown pharmacologically
-  [PMID:23794621 "In in vivo experiments, hymeglusin blocks the propagation of H. volcanii cells,
-  indicating the critical role that the mevalonate pathway plays in isoprenoid biosynthesis by
-  these archaea."].
+  [source: PMID:23794621 "In in vivo experiments, hymeglusin blocks the propagation of H. volcanii cells, indicating the critical role that the mevalonate pathway plays in isoprenoid biosynthesis by these archaea."].
 - Alone or in a complex? In the methanogen Methanothermococcus thermolithotrophicus the HMG-CoA
   synthase is natively isolated in a 380 kDa complex with acetoacetyl-CoA thiolase and a DUF35
   protein that holds the two together and fuses their CoA-binding sites
-  [PMID:29531083 "The 380-kDa crystal structure revealed that both enzymes are held together by a
-  third protein (DUF35) with so-far-unknown function."], and the authors state the arrangement is
-  general [PMID:29531083 "The tripartite complex is found in almost all archaeal genomes and in
-  some bacterial ones."]. For H. volcanii there is no such evidence: the recombinant enzyme works
+  [source: PMID:29531083 "The 380-kDa crystal structure revealed that both enzymes are held together by a third protein (DUF35) with so-far-unknown function."], and the authors state the arrangement is
+  general [source: PMID:29531083 "The tripartite complex is found in almost all archaeal genomes and in some bacterial ones."]. For H. volcanii there is no such evidence: the recombinant enzyme works
   on its own, and the gene-neighbourhood check in `hmgB-bioinformatics/` finds no thiolase or
   DUF35 gene near HVO_2419, while in S. solfataricus (SSO0531-SSO0535) and M. jannaschii
   (MJ1546/MJ1549/MJ1552) they are clustered. The two H. volcanii PF01796/DUF35 proteins pair with
@@ -58,8 +50,7 @@ Europe PMC queries:
   review annotates `enables` (not `contributes_to`) on the measured activity of the isolated
   enzyme and records the complex question as a knowledge gap.
 - Pathway context: haloarchaea use mevalonate as the sole route to isoprenoids
-  [PMID:16969709 "HMGR is a key enzyme in the mevalonate pathway of isoprenoid biosynthesis, the
-  sole route in haloarchaea for lipid and carotenoid production."], and H. volcanii reaches
+  [source: PMID:16969709 "HMGR is a key enzyme in the mevalonate pathway of isoprenoid biosynthesis, the sole route in haloarchaea for lipid and carotenoid production."], and H. volcanii reaches
   isopentenyl diphosphate through phosphomevalonate decarboxylase HVO_1412 and isopentenyl
   phosphate kinase HVO_2762 (PMID:24375100, reviewed here as genes/HALVD/mvaD).
 

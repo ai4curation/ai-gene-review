@@ -29,26 +29,16 @@ Europe PMC queries:
 
 - Reaction and pathway. UniProt gives the reaction (acetoacetyl-CoA + acetyl-CoA + H2O =
   (3S)-HMG-CoA + CoA + H+, RHEA:10188, EC 2.3.3.10) with physiological direction left-to-right,
-  and the pathway as [file:mouse/Hmgcs1/Hmgcs1-uniprot.txt "PATHWAY: Metabolic intermediate
-  biosynthesis; (R)-mevalonate biosynthesis; (R)-mevalonate from acetyl-CoA: step 2/3."]. Both
+  and the pathway as [source: file:mouse/Hmgcs1/Hmgcs1-uniprot.txt "PATHWAY: Metabolic intermediate biosynthesis; (R)-mevalonate biosynthesis; (R)-mevalonate from acetyl-CoA: step 2/3."]. Both
   are by similarity from human Q01581 and hamster P13704.
 - Catalytic residues. UniProt annotates Cys129 as the acyl-thioester intermediate and Glu95 and
   His264 as proton donor/acceptors, from the PROSITE rule. Cys129 is confirmed experimentally
   across species: hymeglusin inactivates the hamster and rat enzymes by modifying it
-  [PMID:14984735 "These findings showed that hymeglusin inhibits hamster cytosolic HMG-CoA
-  synthase by covalently modifying the active Cys 129 residue of the enzyme."], the ursolic acid
-  metabolite does the same in mouse liver [PMID:35671633 "The UA metabolite epoxy-modified UA
-  irreversibly bonds with the thiol of Cys-129 in HMGCS1, which inhibits the catalytic activity
-  of HMGCS1 and reduces the generation of precursors in cholesterol biosynthesis in vivo."], and
-  so does ligustilide [PMID:37579692 "Lig irreversibly binds to Cys129 of HMGCS1 via its
-  metabolic intermediate 6,7-epoxyligustilide, thereby reducing cholesterol synthesis and
-  improving lipid metabolism disorders."]. In mouse T cells a C129A mutant is non-functional for
-  the non-canonical role too [PMID:42616895 "we treated differentiating T cells with hymeglusin,
-  a specific irreversible inhibitor that covalently modifies the Cys129 residue"].
-- Homodimer. Human structures show the dimer [PMID:20346956 "we report high-resolution crystal
-  structures of the human cytosolic (hHMGCS1) and mitochondrial (hHMGCS2) isoforms in binary
-  product complexes"]; the human disease variants keep it [PMID:39531736 "showed that all
-  mutants maintained their dimerization state"].
+  [source: PMID:14984735 "These findings showed that hymeglusin inhibits hamster cytosolic HMG-CoA synthase by covalently modifying the active Cys 129 residue of the enzyme."], the ursolic acid
+  metabolite does the same in mouse liver [source: PMID:35671633 "The UA metabolite epoxy-modified UA irreversibly bonds with the thiol of Cys-129 in HMGCS1, which inhibits the catalytic activity of HMGCS1 and reduces the generation of precursors in cholesterol biosynthesis in vivo."], and
+  so does ligustilide [source: PMID:37579692 "Lig irreversibly binds to Cys129 of HMGCS1 via its metabolic intermediate 6,7-epoxyligustilide, thereby reducing cholesterol synthesis and improving lipid metabolism disorders."]. In mouse T cells a C129A mutant is non-functional for
+  the non-canonical role too [source: PMID:42616895 "we treated differentiating T cells with hymeglusin, a specific irreversible inhibitor that covalently modifies the Cys129 residue"].
+- Homodimer. Human structures show the dimer [source: PMID:20346956 "we report high-resolution crystal structures of the human cytosolic (hHMGCS1) and mitochondrial (hHMGCS2) isoforms in binary product complexes"]; the human disease variants keep it [source: PMID:39531736 "showed that all mutants maintained their dimerization state"].
 
 ## Mouse genetics and in vivo evidence
 
@@ -57,8 +47,7 @@ Europe PMC queries:
   cholesterol-pathway output (PMID:35671633, PMID:37579692). These are the papers behind the
   GO:0004421 IMP and GO:0019287 IMP rows, so those rows are about this gene, unlike several of
   the other MGI rows (below).
-- A T-cell conditional knockout exists [PMID:42616895 "we developed Cd4CreERT2;Hmgcs1flox/flox
-  mice in which HMGCS1 deletion in peripheral T cells is induced upon tamoxifen treatment"]. The
+- A T-cell conditional knockout exists [source: PMID:42616895 "we developed Cd4CreERT2;Hmgcs1flox/flox mice in which HMGCS1 deletion in peripheral T cells is induced upon tamoxifen treatment"]. The
   paper reports a non-canonical role: HMGCS1 binds and stabilises IRE1alpha, requiring Cys129,
   and the authors say this is "independent of its canonical function in cholesterol metabolism".
   They also report that the wild-type but not the C129A protein is "preferentially located to
@@ -67,9 +56,7 @@ Europe PMC queries:
   peptide, the assay is on overexpressed protein, and the CLAUDE.md ER rules require an
   ER-specific assay on the endogenous protein plus, for the cytoplasmic-side term, evidence that
   losing the named integral partner releases the protein. Recorded as a question instead.
-- No germline mouse knockout. The zebrafish ortholog is lethal early [PMID:39531736 "Hmgcs1
-  mutant zebrafish displayed severe early defects, including immobility at 2 days and death by
-  Day 3 post-fertilisation and were rescued by HMGCS1 mRNA."], and biallelic human HMGCS1
+- No germline mouse knockout. The zebrafish ortholog is lethal early [source: PMID:39531736 "Hmgcs1 mutant zebrafish displayed severe early defects, including immobility at 2 days and death by Day 3 post-fertilisation and were rescued by HMGCS1 mRNA."], and biallelic human HMGCS1
   variants cause rigid spine syndrome (PMID:39531736), so mouse null is likely lethal, but that
   is an inference, not data.
 
@@ -78,8 +65,7 @@ Europe PMC queries:
 Four MF/BP rows come by ISO from rat Hmgcs1 (RGD:70970) rather than from human HMGCS1:
 
 - **GO:0016853 isomerase activity.** The rat row is an RGD IDA citing PMID:17764185, whose
-  abstract is entirely about a *different* enzyme [PMID:17764185 "Selective inactivation of
-  cytosolic thiolase by 2-alkynoyl-CoA via its intrinsic isomerase activity was studied"]. The
+  abstract is entirely about a *different* enzyme [source: PMID:17764185 "Selective inactivation of cytosolic thiolase by 2-alkynoyl-CoA via its intrinsic isomerase activity was studied"]. The
   intrinsic isomerase side-activity described there belongs to the cytosolic thiolase (Acat2),
   not to HMG-CoA synthase, and a reference-level QuickGO query shows the paper supports exactly
   one annotation in the whole database, this one. It is a short Organic Letters communication
@@ -89,18 +75,13 @@ Four MF/BP rows come by ISO from rat Hmgcs1 (RGD:70970) rather than from human H
   REMOVE on the mouse row.
 - **GO:0014074 response to purine-containing compound** and **GO:0071404 cellular response to
   low-density lipoprotein particle stimulus** both come from PMID:16260. The purine compound is
-  4-aminopyrazolopyrimidine, used there only to lower plasma cholesterol [PMID:16260 "When the
-  plasma cholesterol level was lowered by administration of 4-aminopyrazolopyrimidine, a
-  treatment known to enhance cholesterol synthesis in the adrenal, synthase activity in the
-  gland rose by 14- to 29-fold"], and LDL infusion reversed the effect [PMID:16260 "The
-  subsequent intravenous infusion of low density lipoprotein restored the plasma cholesterol
-  level and suppressed synthase and reductase activities in parallel."]. The proximal stimulus
+  4-aminopyrazolopyrimidine, used there only to lower plasma cholesterol [source: PMID:16260 "When the plasma cholesterol level was lowered by administration of 4-aminopyrazolopyrimidine, a treatment known to enhance cholesterol synthesis in the adrenal, synthase activity in the gland rose by 14- to 29-fold"], and LDL infusion reversed the effect [source: PMID:16260 "The subsequent intravenous infusion of low density lipoprotein restored the plasma cholesterol level and suppressed synthase and reductase activities in parallel."]. The proximal stimulus
   the enzyme responds to is therefore sterol supply, which GO:0071404 captures; the purine
   compound is the means by which the authors changed it. GO:0014074 is marked over-annotated for
   that reason, GO:0071404 kept as non-core.
 - **GO:0036094 small molecule binding** and **GO:0043177 organic acid binding** come from the
   beta-lactone inhibitor work (PMID:14984735, PMID:8094614), where the rat enzyme was the
-  labelled protein [PMID:8094614 "This protein was identified as cytoplasmic HMG-CoA synthase."].
+  labelled protein [source: PMID:8094614 "This protein was identified as cytoplasmic HMG-CoA synthase."].
   These record inhibitor binding at the active-site cysteine. GO:0043177 is the more specific of
   the two and is kept as non-core; GO:0036094 is its ancestor and is relabelled TOO_GENERAL.
 

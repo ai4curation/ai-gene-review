@@ -7,25 +7,25 @@
 PTHR10572:SF24. It has the canonical class I architecture: seven predicted transmembrane
 helices in the N-terminal half, a PROSITE sterol-sensing domain at 106-263, a linker at
 385-498 and a catalytic region at 499-829 with the four active-site residues
-[file:DROME/Hmgcr/Hmgcr-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane; Multi-pass membrane protein."].
+[source: file:DROME/Hmgcr/Hmgcr-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane; Multi-pass membrane protein."].
 Four predicted N-glycosylation sites (N37, N342, N346, N443) place the corresponding loops
 in the ER lumen. Gertler et al. showed the enzyme is feedback-regulated
-[file:DROME/Hmgcr/Hmgcr-uniprot.txt "The activity of HMG-CoA-reductase is suppressed by exogenous mevalonate."].
+[source: file:DROME/Hmgcr/Hmgcr-uniprot.txt "The activity of HMG-CoA-reductase is suppressed by exogenous mevalonate."].
 GOA carries 29 rows, which is unusually rich for an invertebrate metabolic enzyme because
 of the germ-cell literature.
 
 ## No sterol branch in insects
 
 The key taxonomic fact for this batch: flies cannot make sterols
-[PMID:20940226 "Drosophila cannot synthesize sterols, but do require them for development."],
+[source: PMID:20940226 "Drosophila cannot synthesize sterols, but do require them for development."],
 the genome lacks the sterol-branch enzymes
-[PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol biosynthesis"],
+[source: PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol biosynthesis"],
 and the insect pathway's distinctive output is juvenile hormone
-[PMID:15355237 "The mevalonate pathway in insects has two important peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
+[source: PMID:15355237 "The mevalonate pathway in insects has two important peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
 The juvenile-hormone paper on this very gene says the same
-[PMID:17264888 "In insects, which can not synthesize cholesterol de novo, the HMGCR is implicated in the biosynthesis of juvenile hormone (JH)."].
+[source: PMID:17264888 "In insects, which can not synthesize cholesterol de novo, the HMGCR is implicated in the biosynthesis of juvenile hormone (JH)."].
 UniProt's own FUNCTION line already frames the fly enzyme correctly
-[file:DROME/Hmgcr/Hmgcr-uniprot.txt "Synthesis of mevalonate for the production of non-sterol isoprenoids, which are essential for growth differentiation."].
+[source: file:DROME/Hmgcr/Hmgcr-uniprot.txt "Synthesis of mevalonate for the production of non-sterol isoprenoids, which are essential for growth differentiation."].
 So `GO:0016126 sterol biosynthetic process`, inherited by IBA from the Archaea-Eukaryota
 node PTN000060346, is removed, exactly as the fly `Pmvk` review removed `GO:0006695` on the
 same grounds. `GO:0008299 isoprenoid biosynthetic process` is the positive claim that
@@ -41,24 +41,24 @@ This is the gene's best-known biology and it has a contested middle.
 
 - **Van Doren et al. 1998** identified *columbus* as Hmgcr and showed both necessity and
   sufficiency
-  [PMID:9853754 "We show that in Drosophila this enzyme is highly expressed in the somatic gonad and that it is necessary for primordial germ cells to migrate to this tissue."],
-  [PMID:9853754 "Misexpression of HMG-CoA reductase is sufficient to attract primordial germ cells to tissues other than the gonadal mesoderm."].
+  [source: PMID:9853754 "We show that in Drosophila this enzyme is highly expressed in the somatic gonad and that it is necessary for primordial germ cells to migrate to this tissue."],
+  [source: PMID:9853754 "Misexpression of HMG-CoA reductase is sufficient to attract primordial germ cells to tissues other than the gonadal mesoderm."].
   The screen that isolated the alleles is Moore et al.
-  [PMID:9435287 "In order to identify genes that are required for these processes, we have conducted an extensive mutagenesis of the third chromosome and screened for mutations disrupting germ cell migration at any point in embryonic development."].
+  [source: PMID:9435287 "In order to identify genes that are required for these processes, we have conducted an extensive mutagenesis of the third chromosome and screened for mutations disrupting germ cell migration at any point in embryonic development."].
 - **Deshpande & Schedl 2005** proposed a mechanism: that Hmgcr works by promoting Hedgehog
   release from the somatic gonadal precursors
-  [PMID:16256738 "These findings suggest that Hmgcr might orchestrate germ cell migration by promoting the release and/or transport of Hh from the SGPs."],
+  [source: PMID:16256738 "These findings suggest that Hmgcr might orchestrate germ cell migration by promoting the release and/or transport of Hh from the SGPs."],
   with trans-heterozygote genetics
-  [PMID:16256738 "Consistent with this model, there are substantial germ cell migration defects in trans combinations between hmgcr and mutations in different components of the hh pathway."].
+  [source: PMID:16256738 "Consistent with this model, there are substantial germ cell migration defects in trans combinations between hmgcr and mutations in different components of the hh pathway."].
   GOA's two IGI rows for `GO:0008354` come from this paper, with `hh` (FBgn0004644) and
   `disp` (FBgn0029088) as the partners.
 - **Renault et al. 2009** repeated the critical experiments and could not support the
   Hedgehog mechanism
-  [PMID:19389345 "In contrast to previously reported findings and consistent with findings in zebrafish our data do not support the notion that Hh has a direct role in the guidance of migrating germ cells in flies."],
+  [source: PMID:19389345 "In contrast to previously reported findings and consistent with findings in zebrafish our data do not support the notion that Hh has a direct role in the guidance of migrating germ cells in flies."],
   while confirming that Hmgcr itself attracts germ cells
-  [PMID:19389345 "In addition we find that the ability of hmgcr to attract germ cells does not act through Hh."],
+  [source: PMID:19389345 "In addition we find that the ability of hmgcr to attract germ cells does not act through Hh."],
   and reinterpreting the cue
-  [PMID:19389345 "These data suggest that the germ cell attractant in flies is a geranylgeranyl modified protein or that a geranylgeranyl modified protein promotes the secretion or synthesis of a germ cell attractant."].
+  [source: PMID:19389345 "These data suggest that the germ cell attractant in flies is a geranylgeranyl modified protein or that a geranylgeranyl modified protein promotes the secretion or synthesis of a germ cell attractant."].
 
 So the *term* on every germ-cell row is right and stays; what is superseded is the
 mechanism in the 2005 paper, which is recorded as a `finding_review` with
@@ -83,13 +83,13 @@ of the core metabolic function, which is what `KEEP_AS_NON_CORE` is for.
 Two papers knock HMGCR down specifically in the corpus allatum, the gland that makes
 juvenile hormone:
 
-- [PMID:17264888 "Similarly to the InR, HMGCR is expressed in the corpus allatum (ca), which is the gland where JH biosynthesis occurs."] and
-  [PMID:17264888 "Each RNAi caused disruption of sexual dimorphism and produced dwarf flies at specific rearing temperatures."] - the source of the `GO:0007626 locomotory behavior` IMP.
-- [PMID:19595690 "In this study, we have used RNAi techniques to inhibit 3-Hydroxy-3-Methylglutaryl CoA Reductase (HMGCR) expression selectively in the corpora allatal cells that produce the circulating farnesoid hormones."],
+- [source: PMID:17264888 "Similarly to the InR, HMGCR is expressed in the corpus allatum (ca), which is the gland where JH biosynthesis occurs."] and
+  [source: PMID:17264888 "Each RNAi caused disruption of sexual dimorphism and produced dwarf flies at specific rearing temperatures."] - the source of the `GO:0007626 locomotory behavior` IMP.
+- [source: PMID:19595690 "In this study, we have used RNAi techniques to inhibit 3-Hydroxy-3-Methylglutaryl CoA Reductase (HMGCR) expression selectively in the corpora allatal cells that produce the circulating farnesoid hormones."],
   with molt failure
-  [PMID:19595690 "These defects included the exhibition of an \"ultraspiracle\" death phenotype at the 1st to 2nd instar larval molt"]
+  [source: PMID:19595690 "These defects included the exhibition of an ... ultraspiracle ... death phenotype at the 1st to 2nd instar larval molt"]
   rescued by feeding the hormone precursor
-  [PMID:19595690 "Survival past the \"ultraspiracle\" lethal phenotype could be rescued by dietary provision of an endogenous dedicated precursor to the three naturally secreted methyl farnesoid hormones."].
+  [source: PMID:19595690 "Survival past the ... ultraspiracle ... lethal phenotype could be rescued by dietary provision of an endogenous dedicated precursor to the three naturally secreted methyl farnesoid hormones."].
   This is the source of the `GO:0018990 ecdysis, chitin-based cuticle` IMP.
 
 That looks like a strong case for proposing `GO:0006718 juvenile hormone biosynthetic
@@ -109,7 +109,7 @@ description and in `suggested_questions`.
 
 Two rows, an IBA from PTN000060347 with human HMGCR as the only seed, and a FlyBase ISS
 citing the fly peroxisome proteome inventory
-[PMID:22758915 "We have analyzed the proteome of Drosophila to identify the proteins involved in peroxisomal biogenesis and homeostasis as well as metabolic enzymes that function within the organelle."],
+[source: PMID:22758915 "We have analyzed the proteome of Drosophila to identify the proteins involved in peroxisomal biogenesis and homeostasis as well as metabolic enzymes that function within the organelle."],
 which is a BLAST inventory built from human proteins recorded as peroxisomal and did not
 test Hmgcr. The PTHR10572 family review already assesses that node `NEEDS_PRUNING`
 ("Peroxisomal membrane at a deep node... Human HMGCR keeps it only as non-core, since a

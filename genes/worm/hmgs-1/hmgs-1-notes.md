@@ -6,7 +6,7 @@
 (EC 2.3.3.10), 462 aa, Swiss-Prot reviewed, PANTHER PTHR43323:SF2. It catalyses the
 second step of mevalonate biosynthesis: the aldol condensation of acetyl-CoA with
 acetoacetyl-CoA to (3S)-3-hydroxy-3-methylglutaryl-CoA
-[file:worm/hmgs-1/hmgs-1-uniprot.txt "Reaction=acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-"].
+[source: file:worm/hmgs-1/hmgs-1-uniprot.txt "Reaction=acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-"].
 UniProt places it at "(R)-mevalonate from acetyl-CoA: step 2/3" and lists the catalytic
 cysteine and the two general acid/base residues from the PROSITE HMG-CoA synthase rule
 (ACT_SITE 92, 124, 257; BINDING 124 and 167 for HMG-CoA).
@@ -15,21 +15,21 @@ cysteine and the two general acid/base residues from the PROSITE HMG-CoA synthas
 
 *C. elegans* is a sterol auxotroph. It has no squalene synthase and does not use the
 mevalonate pathway to make sterols
-[PMID:22204706 "C. elegans is a cholesterol auxotroph and it has no homologue for the enzyme squalene synthase (also known as farnesyl-diphosphate farnesyltransferase 1, or FDFT1). Therefore C. elegans does not use the mevalonate pathway to synthesize squalene or its derivative, cholesterol."].
+[source: PMID:22204706 "C. elegans is a cholesterol auxotroph and it has no homologue for the enzyme squalene synthase (also known as farnesyl-diphosphate farnesyltransferase 1, or FDFT1). Therefore C. elegans does not use the mevalonate pathway to synthesize squalene or its derivative, cholesterol."].
 The pathway is nevertheless essential: RNAi of any of the eight main-trunk enzymes is
 embryonic lethal
-[PMID:22204706 "RNAi knock-down of any one of the eight enzymes that belong to the main trunk of the pathway cause embryonic lethality"],
+[source: PMID:22204706 "RNAi knock-down of any one of the eight enzymes that belong to the main trunk of the pathway cause embryonic lethality"],
 and the same review's Table 1 lists F25B4.6 (HMG-CoA synthase) as "Embryonic lethal (RNAi)".
 Mörck et al. framed the organism exactly this way
-[PMID:19826081 "The nematode Caenorhabditis elegans possesses a mevalonate pathway that lacks the branch leading to cholesterol synthesis, and thus represents an ideal organism to specifically study the noncholesterol roles of the pathway."].
+[source: PMID:19826081 "The nematode Caenorhabditis elegans possesses a mevalonate pathway that lacks the branch leading to cholesterol synthesis, and thus represents an ideal organism to specifically study the noncholesterol roles of the pathway."].
 Sterol auxotrophy is a shared invertebrate state
-[PMID:32559444 "A sterol auxothropy signature in the genomes of many invertebrates, including nematodes and most arthropods, suggests widespread cholesterol auxotrophy in animals."].
+[source: PMID:32559444 "A sterol auxothropy signature in the genomes of many invertebrates, including nematodes and most arthropods, suggests widespread cholesterol auxotrophy in animals."].
 
 Consequence for curation: no sterol or cholesterol process term should be propagated onto
 *C. elegans* mevalonate-pathway enzymes. GOA currently carries **no** such row on hmgs-1,
 so nothing had to be removed here — but UniProt's keyword block on this entry does list
 `Steroid biosynthesis`, `Sterol biosynthesis`, `Sterol metabolism`
-[file:worm/hmgs-1/hmgs-1-uniprot.txt "Steroid biosynthesis; Steroid metabolism; Sterol biosynthesis;"],
+[source: file:worm/hmgs-1/hmgs-1-uniprot.txt "Steroid biosynthesis; Steroid metabolism; Sterol biosynthesis;"],
 which is wrong for a nematode. Keywords are not GO annotations, so this is recorded as a
 UniProt source defect rather than acted on in a row.
 
@@ -37,16 +37,16 @@ UniProt source defect rather than acted on in a row.
 
 Sapir et al. identify HMGS-1 as the *C. elegans* counterpart of the cytosolic,
 mevalonate-pathway enzyme, not of the ketogenic paralog
-[PMID:25187565 "This protein is the ortholog of human HMGCS1 enzyme, which mediates the first committed step of the mevalonate pathway."],
+[source: PMID:25187565 "This protein is the ortholog of human HMGCS1 enzyme, which mediates the first committed step of the mevalonate pathway."],
 show age-dependent sumoylation of HMGS-1 balanced by the ULP-4 SUMO protease
-[PMID:25187565 "In vivo, HMGS-1 undergoes an age-dependent sumoylation that is balanced by the activity of ULP-4 small ubiquitin-like modifier protease."],
+[source: PMID:25187565 "In vivo, HMGS-1 undergoes an age-dependent sumoylation that is balanced by the activity of ULP-4 small ubiquitin-like modifier protease."],
 and additionally find proteasomal control of HMGS-1 levels. UniProt records the
 ubiquitination and the RNAi phenotype from the same paper
-[file:worm/hmgs-1/hmgs-1-uniprot.txt "RNAi-mediated knockdown results in sterility,"].
+[source: file:worm/hmgs-1/hmgs-1-uniprot.txt "RNAi-mediated knockdown results in sterility,"].
 HMGS-1 is also the node of the pathway that the mitochondrial unfolded protein response
 acts on: the UPRmt protects worms against statins by upregulating HMG-CoA synthase, through
 ATFS-1 and DVE-1, and leaves HMG-CoA reductase levels unchanged
-[PMID:29599115 "Instead, in C. elegans the UPRmt upregulates the first dedicated enzyme of the pathway, HMG-CoA synthase (HMGS-1)."].
+[source: PMID:29599115 "Instead, in C. elegans the UPRmt upregulates the first dedicated enzyme of the pathway, HMG-CoA synthase (HMGS-1)."].
 These are regulatory and organism-level findings; none of them supports a new GO process
 term for the gene product, which is the target of each response rather than a participant
 in it (see the participation test in CLAUDE.md).

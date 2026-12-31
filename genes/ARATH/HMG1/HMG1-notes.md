@@ -7,7 +7,7 @@
   (P14891-2, 50 extra N-terminal residues; seedlings, roots, inflorescences) [PMID:7496400].
 - Class I (NADPH, EC 1.1.1.34) HMG-CoA reductase, PANTHER PTHR10572:SF24. N-terminal region with two
   transmembrane helices (47-69, 97-117), a linker and a cytosolic catalytic domain (172-592), unlike
-  the 7-8 TM sterol-sensing membrane domain of yeast and animal HMGRs [PMID:2491679 "The hydropathy profile of the protein indicates the presence of two highly hydrophobic domains near the N-terminus."].
+  the 7-8 TM sterol-sensing membrane domain of yeast and animal HMGRs [source: PMID:2491679 "The hydropathy profile of the protein indicates the presence of two highly hydrophobic domains near the N-terminus."].
 - Paralog HMG2 (At2g17370) from a Brassicales-Malvales duplication (PTN008501413), 74% identity in the
   aligned region; divergent N-terminus.
 
@@ -24,20 +24,20 @@ retrieved (PMC and publisher pages blocked or paywalled from this environment).
 
 ## Activity
 
-- Yeast complementation [PMID:2649893 "Expression of the Arabidopsis gene from the yeast GAL1 promoter in a yeast mutant lacking HMG-CoA reductase activity suppresses the growth defect of the yeast mutant."].
+- Yeast complementation [source: PMID:2649893 "Expression of the Arabidopsis gene from the yeast GAL1 promoter in a yeast mutant lacking HMG-CoA reductase activity suppresses the growth defect of the yeast mutant."].
   (That abstract cites EC 1.1.1.88; the plant enzyme is the NADPH class I reductase, EC 1.1.1.34.)
-- Catalytic domain in E. coli [PMID:7588795 "The catalytic domain of 3-hydroxy-3-methylglutaryl-CoA reductase isoform 1 (HMGR1cd) from Arabidopsis thaliana has been expressed in Escherichia coli in a catalytically active form and purified."];
+- Catalytic domain in E. coli [source: PMID:7588795 "The catalytic domain of 3-hydroxy-3-methylglutaryl-CoA reductase isoform 1 (HMGR1cd) from Arabidopsis thaliana has been expressed in Escherichia coli in a catalytically active form and purified."];
   Km NADPH 71 uM, HMG-CoA 8.3 uM; inhibited by mevinolin.
 - Crystal structure of the AtHMG1 core domain (PDB 7ULI), class I tetramer; WT Km 69 uM, kcat
-  10.7 s-1 [PMID:36137996 "Without inhibitors, AtHMG1-L558T had reduced catalytic activity (WT Km 69 µM ± 19 µM and kcat 10.7 ± 1.0 s−1"].
+  10.7 s-1 [source: PMID:36137996 "Without inhibitors, AtHMG1-L558T had reduced catalytic activity (WT Km 69 µM ± 19 µM and kcat 10.7 ± 1.0 s−1"].
 - NADPH-dependent: GO:0004420 (NADPH) is the right MF, not the NAD-dependent class II term.
 
 ## Regulation
 
-- Inactivated by SnRK1 phosphorylation at Ser577 [PMID:7588795 "The site of phosphorylation is Ser577 in the complete sequence of A. thaliana HMGR1."];
-  [PMID:28263378 "The recombinant AKIN10 phosphorylates and inactivates AtHMGR1S using recombinant GRIK1 as the AKIN10 activator."].
+- Inactivated by SnRK1 phosphorylation at Ser577 [source: PMID:7588795 "The site of phosphorylation is Ser577 in the complete sequence of A. thaliana HMGR1."];
+  [source: PMID:28263378 "The recombinant AKIN10 phosphorylates and inactivates AtHMGR1S using recombinant GRIK1 as the AKIN10 activator."].
 - PP2A B'' subunits (B''alpha At5g44090, B''beta At5g28850) bind HMGR1S/1L; PP2A is a negative
-  post-translational regulator [PMID:21478440 "In unchallenged plants, PP2A is a posttranslational negative regulator of HMGR activity with the participation of B''β."].
+  post-translational regulator [source: PMID:21478440 "In unchallenged plants, PP2A is a posttranslational negative regulator of HMGR activity with the participation of B''β."].
   These are the IPI protein-binding rows: the interaction is regulatory (HMGR is the target), so the
   bare protein-binding rows are removed under the protein-binding policy.
 - Post-translational down-regulation in response to sterol and sphingolipid pathway changes
@@ -46,8 +46,8 @@ retrieved (PMC and publisher pages blocked or paywalled from this environment).
 
 ## Genetics
 
-- hmg1: [PMID:14871314 "In contrast, the hmg1 mutant exhibited dwarfing, early senescence, and sterility."];
-  [PMID:14871314 "The sterol levels in hmg1 mutants were lower than in the WT."]; squalene rescues.
+- hmg1: [source: PMID:14871314 "In contrast, the hmg1 mutant exhibited dwarfing, early senescence, and sterility."];
+  [source: PMID:14871314 "The sterol levels in hmg1 mutants were lower than in the WT."]; squalene rescues.
 - Triterpenoids 65% lower in hmg1 (PMID:17917299).
 - hmg1-1 microsomes retain about 20% of wild-type HMGR activity (from HMGR2) (PMID:19363204); HMG1
   is therefore the major activity. hmg1 hmg2 double mutants are male-gametophyte lethal (PMID:19363204).
@@ -63,7 +63,7 @@ retrieved (PMC and publisher pages blocked or paywalled from this environment).
   abstract does not mention peroxisomes or plastids; TAIR's IDA rows for peroxisome and plastid cite
   this paper, presumably from a figure, fractionation or immunogold result I cannot see. Left
   UNDECIDED with full-text requests.
-- 2021 OSER paper (full text): [PMID:34502042 "Immunochemical confocal and electron microscopy studies demonstrate that the 1S:GFP chimera co-localizes with high levels of endogenous HMGR in several ER compartments, such as the ER network, the nuclear envelope, the outer and internal membranes of HMGR vesicles and the OSER structures, which we name ER-HMGR domains."]
+- 2021 OSER paper (full text): [source: PMID:34502042 "Immunochemical confocal and electron microscopy studies demonstrate that the 1S:GFP chimera co-localizes with high levels of endogenous HMGR in several ER compartments, such as the ER network, the nuclear envelope, the outer and internal membranes of HMGR vesicles and the OSER structures, which we name ER-HMGR domains."]
 - The membrane domain of HMGR1S drives ER proliferation into OSER structures (PMID:26015445).
 - Catalytic domain faces the cytosol (consistent with the in vitro topology work and the cytosolic
   SnRK1 and PP2A regulators).

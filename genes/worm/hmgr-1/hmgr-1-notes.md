@@ -6,7 +6,7 @@
 reductase (EC 1.1.1.34), the rate-controlling enzyme of the mevalonate pathway. The entry
 is unreviewed TrEMBL, 550 aa, PANTHER PTHR10572:SF24, and all of its functional lines come
 from the UniRule RuleBase rule RU361219 rather than from curation of the nematode protein
-[file:worm/hmgr-1/hmgr-1-uniprot.txt "Belongs to the HMG-CoA reductase family."].
+[source: file:worm/hmgr-1/hmgr-1-uniprot.txt "Belongs to the HMG-CoA reductase family."].
 GOA carries ten rows, all electronic or phylogenetic: there is no experimental GO
 annotation on this gene despite a sizeable statin and RNAi literature.
 
@@ -14,28 +14,28 @@ annotation on this gene despite a sizeable statin and RNAi literature.
 
 *C. elegans* is a cholesterol auxotroph with no squalene synthase, so its mevalonate
 pathway makes no sterols
-[PMID:22204706 "C. elegans is a cholesterol auxotroph and it has no homologue for the enzyme squalene synthase (also known as farnesyl-diphosphate farnesyltransferase 1, or FDFT1). Therefore C. elegans does not use the mevalonate pathway to synthesize squalene or its derivative, cholesterol."],
+[source: PMID:22204706 "C. elegans is a cholesterol auxotroph and it has no homologue for the enzyme squalene synthase (also known as farnesyl-diphosphate farnesyltransferase 1, or FDFT1). Therefore C. elegans does not use the mevalonate pathway to synthesize squalene or its derivative, cholesterol."],
 a point Mörck et al. make the basis of their whole study
-[PMID:19826081 "The nematode Caenorhabditis elegans possesses a mevalonate pathway that lacks the branch leading to cholesterol synthesis, and thus represents an ideal organism to specifically study the noncholesterol roles of the pathway."],
+[source: PMID:19826081 "The nematode Caenorhabditis elegans possesses a mevalonate pathway that lacks the branch leading to cholesterol synthesis, and thus represents an ideal organism to specifically study the noncholesterol roles of the pathway."],
 and which Shamsuzzama et al. generalise across the phylum
-[PMID:32559444 "A sterol auxothropy signature in the genomes of many invertebrates, including nematodes and most arthropods, suggests widespread cholesterol auxotrophy in animals."].
+[source: PMID:32559444 "A sterol auxothropy signature in the genomes of many invertebrates, including nematodes and most arthropods, suggests widespread cholesterol auxotrophy in animals."].
 So `GO:0016126 sterol biosynthetic process`, inherited by IBA from the Archaea-Eukaryota
 node PTN000060346, is a lineage mismatch and is removed. Jahn et al. frame the organism
 the same way
-[PMID:32010481 "As C. elegans harbors the mevalonate pathway, but is cholesterol-auxotroph, it is particularly suitable to study cholesterol-independent effects of statins on aging-associated phenotypes."].
+[source: PMID:32010481 "As C. elegans harbors the mevalonate pathway, but is cholesterol-auxotroph, it is particularly suitable to study cholesterol-independent effects of statins on aging-associated phenotypes."].
 
 ## What the pathway does instead, and what the gene's own phenotypes are
 
 The non-sterol outputs are prenyl groups, dolichol, the coenzyme Q side chain and the
 isopentenyl moiety of modified tRNA
-[PMID:22396595 "The mevalonate pathway is highly conserved and mediates the production of isoprenoids, which feed into biosynthetic pathways for sterols, dolichol, ubiquinone, heme, isopentenyl adenine, and prenylated proteins."].
+[source: PMID:22396595 "The mevalonate pathway is highly conserved and mediates the production of isoprenoids, which feed into biosynthetic pathways for sterols, dolichol, ubiquinone, heme, isopentenyl adenine, and prenylated proteins."].
 Inhibiting the enzyme pharmacologically or by RNAi arrests development and abolishes
 membrane association of a prenylation reporter
-[PMID:19826081 "Inhibiting HMG-CoA reductase in C. elegans using statins or RNAi leads to developmental arrest and loss of membrane association of a GFP-based prenylation reporter."],
+[source: PMID:19826081 "Inhibiting HMG-CoA reductase in C. elegans using statins or RNAi leads to developmental arrest and loss of membrane association of a GFP-based prenylation reporter."],
 with the unfolded protein response induced downstream and everything rescued by mevalonate
-[PMID:22204706 "inhibiting the mevalonate pathway at the rate limiting step of HMG-CoA reductase (HMGR) using statins also causes embryonic lethality, which can be rescued by providing mevalonate exogenously"].
+[source: PMID:22204706 "inhibiting the mevalonate pathway at the rate limiting step of HMG-CoA reductase (HMGR) using statins also causes embryonic lethality, which can be rescued by providing mevalonate exogenously"].
 Partial knockdown is also enough to produce an ageing phenotype
-[PMID:32010481 "we show that low doses of lovastatin or a mild HMG-CoA reductase knockdown via hmgr-1(RNAi) in C. elegans substantially attenuate aging pigment accumulation, which is a well-established surrogate marker for biological age."].
+[source: PMID:32010481 "we show that low doses of lovastatin or a mild HMG-CoA reductase knockdown via hmgr-1(RNAi) in C. elegans substantially attenuate aging pigment accumulation, which is a well-established surrogate marker for biological age."].
 None of these support a new GO process term for the gene product: they are
 organism-level consequences of removing the pathway's product, and the entity that
 performs prenylation, glycosylation or quinone assembly is a different enzyme in each case
@@ -43,9 +43,9 @@ performs prenylation, glycosylation or quinone assembly is a different enzyme in
 
 Note also that the mitochondrial unfolded protein response, which protects worms against
 statins, does not act by changing HMG-CoA reductase levels in this animal
-[PMID:29599115 "we found that the UPRmt does not directly affect the levels of the statin target HMG-CoA reductase, the rate-controlling enzyme of the mevalonate pathway in mammals."],
+[source: PMID:29599115 "we found that the UPRmt does not directly affect the levels of the statin target HMG-CoA reductase, the rate-controlling enzyme of the mevalonate pathway in mammals."],
 which is one reason not to read mammalian HMGCR regulation onto hmgr-1. *C. elegans* also
-has no Insig gene [PMID:22204706 "it lacks an Insig gene"], so the sterol-driven
+has no Insig gene [source: PMID:22204706 "it lacks an Insig gene"], so the sterol-driven
 degradation circuit that the mammalian membrane domain serves has no counterpart here.
 
 ## The main finding: the membrane and sterol-sensing region is absent
@@ -53,7 +53,7 @@ degradation circuit that the mammalian membrane domain serves has no counterpart
 Canonical class I HMG-CoA reductases are polytopic ER membrane proteins with an
 N-terminal sterol-sensing region. HMGR-1 is not. Three independent signals agree, and a
 clade survey shows it is not a gene-model artefact; the analysis is in
-`hmgr-1-bioinformatics/` [file:worm/hmgr-1/hmgr-1-bioinformatics/RESULTS.md "The only hydrophobic segments in HMGR-1 are a pair of overlapping windows at residues"].
+`hmgr-1-bioinformatics/` [source: file:worm/hmgr-1/hmgr-1-bioinformatics/RESULTS.md "The only hydrophobic segments in HMGR-1 are a pair of overlapping windows at residues"].
 
 1. No hydrophobic segment in residues 1-400 (0 windows at mean Kyte-Doolittle >= 1.6,
    against 9 for fly Hmgcr, 11 for human HMGCR and 4 for yeast Hmg1). The one hydrophobic
@@ -65,7 +65,7 @@ clade survey shows it is not a gene-model artefact; the analysis is in
    all of which the fly, human and yeast records carry.
 3. Length: 550 aa against 888-1054 for the comparators, and the PANTHER family alignment
    covers only 46% of human HMGCR against 74% of hmgr-1
-   [file:worm/hmgr-1/hmgr-1-phylo.yaml "51% identity over 405 aligned columns, which span 74% of hmgr-1 and 46% of the seed"].
+   [source: file:worm/hmgr-1/hmgr-1-phylo.yaml "51% identity over 405 aligned columns, which span 74% of hmgr-1 and 46% of the seed"].
 
 The UniProt survey of nematode PTHR10572 members (166 entries) splits cleanly by clade:
 24 of 35 Enoplea entries (*Trichinella*, *Trichuris*) carry 3-7 transmembrane segments at

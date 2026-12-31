@@ -34,28 +34,17 @@ Europe PMC queries:
 
 ## Biochemistry
 
-- Identity of the cDNA and activity. [PMID:7911016 "In vivo expression analysis showed that
-  HCT10 encoded potassium-ion non-activated acetoacetyl-CoA thiolase with no 3-ketooctanoyl-CoA
-  thiolase activity, which is characteristic for CT."] Partial peptide sequences of the purified
-  liver enzyme matched the clone [PMID:7911016 "Partial polypeptide sequences from purified human
-  CT were present in the deduced sequence."]. So the substrate range is acetoacetyl-CoA, not
+- Identity of the cDNA and activity. [source: PMID:7911016 "In vivo expression analysis showed that HCT10 encoded potassium-ion non-activated acetoacetyl-CoA thiolase with no 3-ketooctanoyl-CoA thiolase activity, which is characteristic for CT."] Partial peptide sequences of the purified
+  liver enzyme matched the clone [source: PMID:7911016 "Partial polypeptide sequences from purified human CT were present in the deduced sequence."]. So the substrate range is acetoacetyl-CoA, not
   longer 3-oxoacyl-CoAs, and the enzyme is not potassium-activated (unlike mitochondrial T2/ACAT1).
-- Structure. Homotetramer with the classical thiolase catalytic triad [PMID:15733928 "CT is a
-  homotetramer of exact 222 symmetry."] [PMID:15733928 "the three catalytic residues Cys92, His
-  353, Cys383, and the two oxyanion holes, is highly conserved between the human and bacterial
-  Zoogloea ramigera thiolase"]. CoA-bound structure (PDB 1WL4) gives the CoA contacts in UniProt.
+- Structure. Homotetramer with the classical thiolase catalytic triad [source: PMID:15733928 "CT is a homotetramer of exact 222 symmetry."] [source: PMID:15733928 "the three catalytic residues Cys92, His 353, Cys383, and the two oxyanion holes, is highly conserved between the human and bacterial Zoogloea ramigera thiolase"]. CoA-bound structure (PDB 1WL4) gives the CoA contacts in UniProt.
 - Pathway. The structural paper and Reactome place CT at the first step of cholesterol synthesis
-  [PMID:15733928 "CT catalyses the condensation of two molecules of acetyl-CoA to acetoacetyl-CoA,
-  which is the first reaction of the metabolic pathway leading to the synthesis of cholesterol."]
-  [Reactome:R-HSA-8848215 "This is the first step in the biosynthesis of cholesterol"].
+  [source: PMID:15733928 "CT catalyses the condensation of two molecules of acetyl-CoA to acetoacetyl-CoA, which is the first reaction of the metabolic pathway leading to the synthesis of cholesterol."]
+  [source: Reactome:R-HSA-8848215 "This is the first step in the biosynthesis of cholesterol"].
 - Contribution in cells. In control fibroblasts CT is about a third of K+-independent
-  acetoacetyl-CoA thiolase activity [PMID:8725269 "In the case of AACoAT activity in the absence
-  of potassium ion, 26-38%, 40-47%, and 11-20% of the total activity derived from CT, T1, and T2,
-  respectively."].
+  acetoacetyl-CoA thiolase activity [source: PMID:8725269 "In the case of AACoAT activity in the absence of potassium ion, 26-38%, 40-47%, and 11-20% of the total activity derived from CT, T1, and T2, respectively."].
 - Direction. The thiolase equilibrium favours thiolysis; the rat liver cytosolic enzyme
-  synthesises acetoacetyl-CoA at about 5% of its thiolysis rate [PMID:4156910 "When saturated with
-  substrate the rate of acetoacetyl-CoA synthesis is 0.055 times the rate of acetoacetyl-CoA
-  thiolysis."]. Condensation in the cytosol is pulled by HMG-CoA synthase. UniProt Q9BWD1 gives
+  synthesises acetoacetyl-CoA at about 5% of its thiolysis rate [source: PMID:4156910 "When saturated with substrate the rate of acetoacetyl-CoA synthesis is 0.055 times the rate of acetoacetyl-CoA thiolysis."]. Condensation in the cytosol is pulled by HMG-CoA synthase. UniProt Q9BWD1 gives
   only the thiolytic direction as physiological ("PhysiologicalDirection=right-to-left";
   RHEA:21038, evidence ECO:0000305 citing PMID:7911016), while its FUNCTION line says the enzyme is
   involved in cholesterol biosynthesis, which needs the condensing direction. Recorded as a CHECK
@@ -72,23 +61,16 @@ Europe PMC queries:
 
 ## Disease
 
-- A putative CT deficiency was reported in 1984 [PMID:6150136 "Enzyme analysis in cultured
-  fibroblasts revealed a probable deficiency in cytosolic acetoacetyl-CoA thiolase which was about
-  half the control activity with normal mitochondrial thiolase activities."], but it was never
-  confirmed at the gene level and the cell lines were lost [PMID:8725269 "The two cell lines from
-  patients with CT deficiency have become extinct."]. No ACAT2 Mendelian disease is established.
+- A putative CT deficiency was reported in 1984 [source: PMID:6150136 "Enzyme analysis in cultured fibroblasts revealed a probable deficiency in cytosolic acetoacetyl-CoA thiolase which was about half the control activity with normal mitochondrial thiolase activities."], but it was never
+  confirmed at the gene level and the cell lines were lost [source: PMID:8725269 "The two cell lines from patients with CT deficiency have become extinct."]. No ACAT2 Mendelian disease is established.
 
 ## Cancer-cell literature (non-canonical claims)
 
 - Melanoma: knockdown lowers cellular cholesterol, rescue restores nascent sterol-pathway
-  metabolites [PMID:41694582 "ACAT2 knockdown using two independent shRNAs reduced intracellular
-  cholesterol levels (Fig. 4c)"] [PMID:41694582 "rescue expression of ACAT2 markedly increased the
-  levels of nascent metabolites in the cholesterol synthesis pathway that were suppressed by SOX10
-  depletion"]. This is the most direct human-cell evidence that ACAT2 feeds de novo sterol
+  metabolites [source: PMID:41694582 "ACAT2 knockdown using two independent shRNAs reduced intracellular cholesterol levels (Fig. 4c)"] [source: PMID:41694582 "rescue expression of ACAT2 markedly increased the levels of nascent metabolites in the cholesterol synthesis pathway that were suppressed by SOX10 depletion"]. This is the most direct human-cell evidence that ACAT2 feeds de novo sterol
   synthesis. Used for the NEW GO:0019287 row.
 - Pancreatic cancer: a claimed protein lysine acetyltransferase activity on MTCH2 K100
-  [PMID:40467104 "ACAT2 acetylates mitochondrial carrier homolog 2 (MTCH2), stabilising it and
-  disrupting oxidative phosphorylation"]. The in vitro assay used Flag-ACAT2 immunoprecipitated
+  [source: PMID:40467104 "ACAT2 acetylates mitochondrial carrier homolog 2 (MTCH2), stabilising it and disrupting oxidative phosphorylation"]. The in vitro assay used Flag-ACAT2 immunoprecipitated
   from HEK293T cells, which cannot exclude a co-precipitating acetyltransferase, and a cytosolic
   thiolase acetylating a mitochondrial outer-membrane protein is mechanistically unprecedented.
   Not annotated; raised as a question.

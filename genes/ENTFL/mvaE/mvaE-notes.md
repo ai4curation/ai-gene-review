@@ -36,32 +36,32 @@ and `NCBIfam TIGR01930 AcCoA-C-Actrans` and `TIGR00532 HMG_CoA_R_NAD`.
 ## What the protein does
 
 One polypeptide, two consecutive mevalonate-pathway reactions:
-[PMID:10894743 "Enterococci uniquely encode a bifunctional protein predicted to possess both 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase and acetyl-CoA acetyltransferase activities."],
-[PMID:11914342 "Uniquely, the enterococci possess a single open reading frame, mvaE, that appears to encode two enzymes of the mevalonate pathway, acetoacetyl-coenzyme A thiolase and 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase."],
-[PMID:11914342 "Western blotting revealed that the mvaE gene product is a single polypeptide in Enterococcus faecalis, Enterococcus faecium, and Enterococcus hirae."],
-[PMID:11914342 "As predicted, the 86.5-kDa mvaE gene product catalyzed both the acetoacetyl-CoA thiolase and HMG-CoA reductase reactions."],
-[PMID:11914342 "The mvaE gene product represents the first example of an HMG-CoA reductase fused to another enzyme."].
+[source: PMID:10894743 "Enterococci uniquely encode a bifunctional protein predicted to possess both 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase and acetyl-CoA acetyltransferase activities."],
+[source: PMID:11914342 "Uniquely, the enterococci possess a single open reading frame, mvaE, that appears to encode two enzymes of the mevalonate pathway, acetoacetyl-coenzyme A thiolase and 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase."],
+[source: PMID:11914342 "Western blotting revealed that the mvaE gene product is a single polypeptide in Enterococcus faecalis, Enterococcus faecium, and Enterococcus hirae."],
+[source: PMID:11914342 "As predicted, the 86.5-kDa mvaE gene product catalyzed both the acetoacetyl-CoA thiolase and HMG-CoA reductase reactions."],
+[source: PMID:11914342 "The mvaE gene product represents the first example of an HMG-CoA reductase fused to another enzyme."].
 
 Domain split:
-[PMID:37012403 "The N-terminal domain (1-378) harbors the Acetoacetyl-CoA thiolase activity while the C-terminal domain contains the HMG-CoA reductase activity."].
+[source: PMID:37012403 "The N-terminal domain (1-378) harbors the Acetoacetyl-CoA thiolase activity while the C-terminal domain contains the HMG-CoA reductase activity."].
 
 Thiolase half: condensation of two acetyl-CoA to acetoacetyl-CoA (EC 2.3.1.9), with a ping-pong
 mechanism and CoA competitive with acetyl-CoA
-[PMID:11914342 "Kinetic studies of acetoacetyl-CoA thiolase implicated a ping-pong mechanism. CoA acted as an inhibitor competitive with acetyl-CoA."],
-[PMID:37012403 "Acetoacetyl-CoA thiolase catalyzes the condensation of two acetyl-CoA molecules to produce acetoacetyl-CoA."].
+[source: PMID:11914342 "Kinetic studies of acetoacetyl-CoA thiolase implicated a ping-pong mechanism. CoA acted as an inhibitor competitive with acetyl-CoA."],
+[source: PMID:37012403 "Acetoacetyl-CoA thiolase catalyzes the condensation of two acetyl-CoA molecules to produce acetoacetyl-CoA."].
 UniProt places the thiolase proton acceptor at Cys372 (PROSITE-ProRule PRU10020); checked against
 the sequence with `ai-gene-review sequence-read residues` (residue 372 of Q9FD70 is Cys).
 
 Reductase half: NADPH-dependent reduction of HMG-CoA to mevalonate (EC 1.1.1.34), and *only*
 NADPH:
-[PMID:11914342 "A millimolar K(i) for a statin drug confirmed that E. faecalis HMG-CoA reductase is a class II enzyme. The oxidoreductant was NADP(H)."],
-[PMID:37012403 "In fact, efHMGR showed no activity when NADH was used and a ten-fold excess of NADH over NADPH could not inhibit the reaction"],
-[PMID:29224355 "while others use only NADPH, such as HMGR from Enterococcus faecalis"].
+[source: PMID:11914342 "A millimolar K(i) for a statin drug confirmed that E. faecalis HMG-CoA reductase is a class II enzyme. The oxidoreductant was NADP(H)."],
+[source: PMID:37012403 "In fact, efHMGR showed no activity when NADH was used and a ten-fold excess of NADH over NADPH could not inhibit the reaction"],
+[source: PMID:29224355 "while others use only NADPH, such as HMGR from Enterococcus faecalis"].
 This is the point that matters for the GO review: **class II does not mean NAD-dependent.**
-[PMID:37012403 "While the Class I eukaryotic homologs exclusively utilize NADPH, the Class II prokaryotic homologs can utilize either NADH or NADPH."].
+[source: PMID:37012403 "While the Class I eukaryotic homologs exclusively utilize NADPH, the Class II prokaryotic homologs can utilize either NADH or NADPH."].
 
 The active-site histidine predicted by sequence comparison is His756
-[PMID:11914342 "Sequence comparisons with other HMG-CoA reductases suggest that the essential active-site histidine is His756."],
+[source: PMID:11914342 "Sequence comparisons with other HMG-CoA reductases suggest that the essential active-site histidine is His756."],
 and this is confirmed independently here: a local pairwise alignment of P13702 (P. mevalonii
 mvaA) against Q9FD70 (41.6% identity over the aligned region) maps the catalytic His381 of the
 P. mevalonii enzyme onto **His756** of mvaE, and Glu83 onto Glu466 and Lys267 onto Lys643.
@@ -73,23 +73,23 @@ Cofactor-specificity residues. The same alignment maps P. mevalonii Asp146 (whic
 hydrogen-bonds the NAD 2'-OH) onto Tyr526 and Leu148 onto Ser528 of mvaE; both were checked
 against the sequence. The structural paper uses HMG-CoA-reductase-domain-local numbering,
 offset by exactly 380 from the full-length protein, and names the same pair:
-[PMID:37012403 "analogous to Ser-148 in efHMGR"] (Ser-148 + 380 = Ser528; Tyr-146 + 380 = Tyr526).
+[source: PMID:37012403 "analogous to Ser-148 in efHMGR"] (Ser-148 + 380 = Ser528; Tyr-146 + 380 = Tyr526).
 So mvaE carries the Tyr/Ser signature of NADPH-preferring class II reductases, not the
 Asp/Leu signature of the NADH-specific P. mevalonii enzyme — an independent, residue-level
 confirmation of the measured NADP(H) specificity.
 
 Structure and inhibition:
-[PMID:37012403 "we report the crystal structures of HMGR from Enterococcus faecalis (efHMGR) in the apo and liganded forms"],
-[PMID:37012403 "Previous research has shown that statins are weak inhibitors of the Class II HMG-CoA reductases, such as efHMGR, as compared to the nanomolar inhibition of Class I homologs."],
-[PMID:37012403 "At 50 μM concentration, 315 achieves 80% inhibition of efHMGR as opposed to lovastatin achieving 32% inhibition."].
+[source: PMID:37012403 "we report the crystal structures of HMGR from Enterococcus faecalis (efHMGR) in the apo and liganded forms"],
+[source: PMID:37012403 "Previous research has shown that statins are weak inhibitors of the Class II HMG-CoA reductases, such as efHMGR, as compared to the nanomolar inhibition of Class I homologs."],
+[source: PMID:37012403 "At 50 μM concentration, 315 achieves 80% inhibition of efHMGR as opposed to lovastatin achieving 32% inhibition."].
 
 ## Pathway role and the GO:0019287 proposal
 
 Gram-positive cocci have no methylerythritol-phosphate route
-[PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"],
+[source: PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"],
 so mvaE supplies steps 1 and 3 of the only route to isopentenyl diphosphate the cell has, and
 the segment was reconstituted in vitro with the two E. faecalis enzymes
-[PMID:12107122 "Coupled conversion of acetyl-CoA to mevalonate was demonstrated by using HMG-CoA synthase and acetoacetyl-CoA thiolase/HMG-CoA reductase from E. faecalis."].
+[source: PMID:12107122 "Coupled conversion of acetyl-CoA to mevalonate was demonstrated by using HMG-CoA synthase and acetoacetyl-CoA thiolase/HMG-CoA reductase from E. faecalis."].
 
 Participation test: mvaE performs the chemistry of two of the three steps — it is the catalyst,
 not a substrate or a mere requirement. Comparator check, with the query shape confirmed by

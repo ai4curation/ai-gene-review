@@ -30,33 +30,18 @@ All cached copies are abstract-only except PMID:30785396 and PMID:28542128.
 
 ## Mouse genetics: an unusually complete set
 
-- Germline null is embryonic lethal [PMID:12920113 "the embryos homozygous for the Hmgcr mutant
-  allele were recovered at the blastocyst stage, but not at E8.5, indicating that HMG-CoA
-  reductase is crucial for early development of the mouse embryos"]. Heterozygotes have reduced
-  activity in fibroblasts but normal liver activity [PMID:12920113 "Although HMG-CoA reductase
-  activities were reduced in Hmgcr+/- embryonic fibroblasts, the enzyme activities and
-  cholesterol biosynthesis remained unaffected in the liver from Hmgcr+/- mice"].
-- Liver deletion is lethal and mevalonate-rescuable [PMID:22701022 "The hepatic steatosis and
-  death were completely reversed by providing the animals with mevalonate, indicating its
-  essential role in normal liver function."]; acute AAV-Cre deletion depletes both branches
-  [PMID:33109681 "At the biochemical level, we observed decreased levels of sterols and
-  depletion of the nonsterol isoprenoids, dolichol and ubiquinone."].
-- Skeletal muscle deletion causes a mevalonate-rescuable myopathy [PMID:26381177 "Knockout mice
-  exhibited postnatal myopathy with elevated serum creatine kinase levels and necrosis."]
-  [PMID:26381177 "Myopathy in knockout mice was completely rescued by the oral administration of
-  MVA."], the mouse counterpart of the human HMGCR limb-girdle muscular dystrophy.
-- Beta-cell deletion causes overt diabetes [PMID:32796082 "Mice lacking Hmgcr in β-cells (β-KO)
-  exhibited hypoinsulinemic hyperglycemia as early as postnatal day 9 (P9) due to decreases in
-  both β-cell mass and insulin secretion."]. This matters for one of the rat-derived ISO rows
+- Germline null is embryonic lethal [source: PMID:12920113 "the embryos homozygous for the Hmgcr mutant allele were recovered at the blastocyst stage, but not at E8.5, indicating that HMG-CoA reductase is crucial for early development of the mouse embryos"]. Heterozygotes have reduced
+  activity in fibroblasts but normal liver activity [source: PMID:12920113 "Although HMG-CoA reductase activities were reduced in Hmgcr+/- embryonic fibroblasts, the enzyme activities and cholesterol biosynthesis remained unaffected in the liver from Hmgcr+/- mice"].
+- Liver deletion is lethal and mevalonate-rescuable [source: PMID:22701022 "The hepatic steatosis and death were completely reversed by providing the animals with mevalonate, indicating its essential role in normal liver function."]; acute AAV-Cre deletion depletes both branches
+  [source: PMID:33109681 "At the biochemical level, we observed decreased levels of sterols and depletion of the nonsterol isoprenoids, dolichol and ubiquinone."].
+- Skeletal muscle deletion causes a mevalonate-rescuable myopathy [source: PMID:26381177 "Knockout mice exhibited postnatal myopathy with elevated serum creatine kinase levels and necrosis."]
+  [source: PMID:26381177 "Myopathy in knockout mice was completely rescued by the oral administration of MVA."], the mouse counterpart of the human HMGCR limb-girdle muscular dystrophy.
+- Beta-cell deletion causes overt diabetes [source: PMID:32796082 "Mice lacking Hmgcr in β-cells (β-KO) exhibited hypoinsulinemic hyperglycemia as early as postnatal day 9 (P9) due to decreases in both β-cell mass and insulin secretion."]. This matters for one of the rat-derived ISO rows
   (below): the mouse genetics say Hmgcr is *required for* insulin secretion, the opposite sign
   from the rat pravastatin row.
-- Myeloid deletion reduces macrophage cholesterol synthesis and migration [PMID:30354246 "Hmgcr
-  m-/ m- macrophages and granulocytes had significantly lower Hmgcr mRNA expression and
-  cholesterol biosynthesis than Hmgcr fl/fl cells."].
+- Myeloid deletion reduces macrophage cholesterol synthesis and migration [source: PMID:30354246 "Hmgcr m-/ m- macrophages and granulocytes had significantly lower Hmgcr mRNA expression and cholesterol biosynthesis than Hmgcr fl/fl cells."].
 - T-cell deletion kills lymphocytes, and the rescue identifies the relevant output
-  [PMID:28542128 "We were able to prevent the death of HMGCR-deficient lymphocytes by the
-  addition of either the direct metabolite of HMGCR, namely mevalonate, or the downstream
-  metabolite geranylgeranyl pyrophosphate"] - prenylation, not cholesterol.
+  [source: PMID:28542128 "We were able to prevent the death of HMGCR-deficient lymphocytes by the addition of either the direct metabolite of HMGCR, namely mevalonate, or the downstream metabolite geranylgeranyl pyrophosphate"] - prenylation, not cholesterol.
 
 The pattern across all of these is the same: the gene is required, in every tissue tested, and
 the requirement is for mevalonate and its non-sterol products. That is strong evidence for the
@@ -77,8 +62,7 @@ of the mouse enzyme, whatever the paper's own subject, so all are accepted.
 ## Localization
 
 - ER membrane is the core location: UniProt annotates eight transmembrane helices with the
-  C-terminal catalytic region cytoplasmic [file:mouse/Hmgcr/Hmgcr-uniprot.txt "TOPO_DOM
-  340..887 /note="Cytoplasmic""], and the sterol-sensing domain and INSIG-binding motif sit in
+  C-terminal catalytic region cytoplasmic [source: file:mouse/Hmgcr/Hmgcr-uniprot.txt "TOPO_DOM 340..887 /note= ... Cytoplasmic"], and the sterol-sensing domain and INSIG-binding motif sit in
   the membrane region. The GO-CAM row GO:0098554 (cytoplasmic side of ER membrane,
   is_active_in) is the most informative of the location rows and matches that topology; GO's
   definition of that term covers "any protein embedded in, attached to, or peripherally
@@ -87,9 +71,7 @@ of the mouse enzyme, whatever the paper's own subject, so all are accepted.
   than a topology study, but the topology is not in doubt.
 - Peroxisomal membrane: all four rows are synthesis from human HMGCR (the Krisans-lab immuno-EM
   work behind P04035). The one mouse-specific datum argues the other way, though it is about
-  enzyme activity rather than location [PMID:11792727 "We found that all enzymes measured,
-  including putative peroxisomal enzymes, are at least as active in the peroxisome-deficient
-  Zellweger mice as in control mice"]. The IBA (PTN000060347, Eukaryota) has a single seed,
+  enzyme activity rather than location [source: PMID:11792727 "We found that all enzymes measured, including putative peroxisomal enzymes, are at least as active in the peroxisome-deficient Zellweger mice as in control mice"]. The IBA (PTN000060347, Eukaryota) has a single seed,
   human P04035, 19 steps below the node, so the node asserts peroxisomal-membrane activity for
   all eukaryotes from one contested human annotation. Kept as non-core in each case, as the
   human review does, with the single-seed placement and the Pex5 result recorded in the reason;
@@ -102,17 +84,14 @@ Four rows come from the lovastatin/NF1 study (PMID:16271875) and one from PMID:1
 
 - PMID:12409258 is "Glycogen stored in skeletal but not in cardiac muscle in acid
   alpha-glucosidase mutant (Pompe) mice is highly resistant to transgene-encoded human enzyme"
-  [PMID:12409258 "We have addressed the issue of reversibility of the disease in the Gaa(-/-)
-  mouse model."]. It has nothing to do with Nf1, Hmgcr or MAP kinase. A reference-level QuickGO
+  [source: PMID:12409258 "We have addressed the issue of reversibility of the disease in the Gaa(-/-) mouse model."]. It has nothing to do with Nf1, Hmgcr or MAP kinase. A reference-level QuickGO
   query shows it supports exactly three annotations, all from MGI on 2007-02-12: Hmgcr
   GO:0043407 IGI (WITH Nf1), Nf1 GO:0043407 IMP and Nf1 GO:0043407 IGI (WITH Hmgcr). The only
   mouse paper that pairs these two genes is the lovastatin study, from which MGI later curated
   three more Hmgcr IGI rows with Nf1, so PMID:16271875 is the obvious candidate. Recorded as a
   CONFIRMED wrong-reference defect with the replacement named as a candidate.
 - The sign is also wrong. Lovastatin, which inhibits HMGCR, *lowered* Ras-MAPK activity
-  [PMID:16271875 "We report that lovastatin decreased the enhanced brain p21Ras-MAPK activity of
-  the nf1+/- mice, rescued their LTP deficits, and reversed their spatial learning and attention
-  impairments."], so HMGCR activity supports rather than negatively regulates MAP kinase
+  [source: PMID:16271875 "We report that lovastatin decreased the enhanced brain p21Ras-MAPK activity of the nf1+/- mice, rescued their LTP deficits, and reversed their spatial learning and attention impairments."], so HMGCR activity supports rather than negatively regulates MAP kinase
   signalling. GO:0043407 negative regulation of MAP kinase activity describes neurofibromin's
   role (it is a RasGAP), and the Hmgcr row is the reciprocal half of an MGI IGI pair. Removed,
   with a second defect on the term.
