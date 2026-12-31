@@ -66,7 +66,7 @@ activity", parent GO:0016811.
 - GO:0005975 carbohydrate metabolic process (IEA, NodB/IPR011330): the substrate
   is a lipid-linked amino sugar; GO places these pathways under carbohydrate
   derivative and glycolipid metabolism, not carbohydrate metabolic process.
-  MARK_AS_OVER_ANNOTATED.
+  The kept GO:0009103 row is under it, however, so the action is TOO_GENERAL (revised 2026-12-31).
 - response to iron(III) ion (IEP, IGI): first draft KEEP_AS_NON_CORE, revised to
   MARK_AS_OVER_ANNOTATED (see revision below). Response to antibiotic (IMP):
   KEEP_AS_NON_CORE (resistance phenotype downstream of the lipid A modification).
@@ -90,3 +90,9 @@ activity", parent GO:0016811.
 - The proposal's justification now carries the caveat that the ArnD activity has
   not been assayed with purified enzyme (UniProt "Probable"; PMID:15695810
   postulated the deformylase).
+
+## 2026-12-31 audit of rejected rows
+
+GO:0005975 carbohydrate metabolic process (IEA): over-annotated -> TOO_GENERAL. The Ara4N pathway
+terms are not under carbohydrate metabolic process, as noted above, but GO:0009103 lipopolysaccharide
+biosynthetic process is (through polysaccharide biosynthesis), and this review keeps GO:0009103.

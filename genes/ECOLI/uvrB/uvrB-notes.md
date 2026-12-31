@@ -44,7 +44,7 @@ PMID:24561554 (full text), PMID:19516334 (full text), PMID:19458048, PMID:277183
   or figure interaction we cannot see. Not recorded as a source defect (full text not
   inspected for 19458048).
 - GO:0009381 excinuclease ABC activity with `enables` overstates UvrB: the hydrolysis of DNA
-  ester bonds is catalysed by UvrC; UvrB contributes. Marked over-annotated.
+  ester bonds is catalysed by UvrC; UvrB contributes. MODIFY to the same term with contributes_to.
 - Core MF: GO:0016887 ATP hydrolysis activity (module function) and GO:0003684 damaged DNA binding.
 
 
@@ -56,3 +56,10 @@ Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning,
 ## 2026-12-19 PR #8913 review follow-up
 
 Removed the contradictory qualifier disclaimer from the GO:0009381 rationale; the biochemical division of labor and retained core contribution remain unchanged.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0009381 (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

@@ -57,3 +57,11 @@ Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning,
 ## 2026-12-19 PR #8913 review follow-up
 
 Removed the contradictory qualifier disclaimer from the GO:0009381 rationale; the biochemical division of labor and retained core contribution remain unchanged.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0009381 (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`. This is a judgement call: UvrA leaves
+before the incisions, but it is the subunit that loads UvrB at the damage.

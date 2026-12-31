@@ -58,6 +58,25 @@ Tree analysis of `.cache/panther_trees/PTHR43788.json.gz` (271 leaves):
   (Q9RT63, O34481). Carries GO:0009338 and GO:0006310, seeded by P04993 only.
 
 Judgements: GO:0006261/GO:1903775/GO:2000042 are HELB (end-resection limiting,
-replication) roles placed too deep; GO:2000042 is the opposite of RecD's role.
+replication) roles placed too deep. GO:1903775 and GO:2000042 are nevertheless true of RecD on
+its own evidence (see the 2026-12-31 entry), so only GO:0006261 is removed.
 GO:0009338 is too deep (reaches RecD2, which is not a RecBCD subunit) but true for
 RecD. `just paint-losses ECOLI recD` reports no IRD/IKR on this lineage.
+
+## 2026-12-31 audit of rejected rows
+
+GO:2000042 negative regulation of double-strand break repair via homologous recombination (IBA)
+and GO:1903775 regulation of DNA double-strand break processing (IBA): over-annotated ->
+KEEP_AS_NON_CORE. The earlier entry called GO:2000042 the opposite of RecD's role. Two papers that
+had not been consulted show that it is not:
+
+- Deleting recD from the recB(D1080A)CD mutant restored recombination and repair
+  [source: PMID:10840065 "our observations support the view that RecD inhibits recombination until the enzyme acts at Chi."].
+- RecD is the regulatory subunit of the enzyme
+  [source: PMID:12072448 "RecD is essential for nuclease activity, regulation by the recombination hotspot Chi, and high affinity for DNA ends."].
+
+RecBCD as a whole starts recombinational repair, and RecD holds it back until Chi, so the two
+statements do not conflict. The placement judgement is unchanged: both seeds are mammalian HELB
+and the PAINT node is too deep, so the IBA is right for RecD but not because of HELB.
+
+GO:0006261 DNA-templated DNA replication (IBA): REMOVE kept. The row now quotes its tree summary.

@@ -49,8 +49,8 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
 - Molecular function: RecC's own activity is DNA (end) binding within RecBCD; it
   contributes to, but does not by itself enable, exodeoxyribonuclease V activity.
   The electronic and EcoCyc rows use `enables`; recorded as qualifier defects.
-- `DNA helicase activity`, `catalytic activity, acting on DNA`: over-annotation of
-  holoenzyme or motor-subunit activities on the non-motor subunit.
+- `DNA helicase activity`: MODIFY to the same term with contributes_to, because RecC has no motor but
+  splits the duplex and raises RecB processivity. `catalytic activity, acting on DNA`: TOO_GENERAL.
 - `ATP binding`: removed (no Walker A, no binding site in the record; the ATPase
   is RecB's/RecD's).
 - `DNA recombination` and `recombinational repair` are refined to
@@ -58,3 +58,15 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
   recombination rows, `homologous recombination`).
 - Chi recognition is E. coli/enteric-specific; Pseudomonas RecBCD does not act at
   E. coli Chi (see genes/PSEPK/recC).
+
+## 2026-12-31 audit of rejected rows
+
+GO:0003678 DNA helicase activity (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.
+The kept exodeoxyribonuclease V row does not state the helicase contribution, because GO does not
+place GO:0008854 under helicase activity.
+
+GO:0140097 catalytic activity, acting on DNA (IEA): over-annotated -> TOO_GENERAL. It is an
+ancestor of GO:0008854, which this review keeps as a contribution.

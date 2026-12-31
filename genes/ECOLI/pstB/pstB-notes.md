@@ -19,3 +19,10 @@ contacts PhoR in a membrane-associated phosphate-signaling complex
 `protein binding` row, but the generic GO term is uninformative for PstB. The
 review removes the row while preserving the interaction in the rationale and
 keeps the transport module centered on ATP hydrolysis plus phosphate import.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0005315 (IBA, IDA, IEA) and GO:0015415 (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

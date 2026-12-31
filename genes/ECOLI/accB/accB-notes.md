@@ -5,16 +5,16 @@ Reviewed with accA, accC and accD for the ACC part of
 protein (BCCP): its biotinylated lysine is carboxylated by AccC and then swings to
 the carboxyltransferase, so the subunit carries the activated carboxyl group
 rather than catalysing anything itself. The molecular-adaptor row was therefore
-refined to molecular carrier activity, and `GO:0003989` is marked over-annotated
-on this subunit as on the other three.
+refined to molecular carrier activity, and `GO:0003989` is moved from
+`enables` to `contributes_to` on this subunit as on the other three.
 
 ## Annotation decisions (18 GOA rows)
 
 | GO term | Evidence | Action | Rationale in brief |
 |---|---|---|---|
-| GO:0003989 acetyl-CoA carboxylase activity | IBA | MARK_AS_OVER_ANNOTATED | The holoenzyme reaction is correctly assigned to the BCCP clade, but AccB has no catalytic activity of its own: it carries the carboxyl group rathe... |
-| GO:0003989 acetyl-CoA carboxylase activity | IEA | MARK_AS_OVER_ANNOTATED | InterPro2GO mapping of the BCCP signature to the holoenzyme activity; the right complex, the wrong entity for an enables-style claim. |
-| GO:0003989 acetyl-CoA carboxylase activity | IMP | MARK_AS_OVER_ANNOTATED | Raising accB levels together with the other three subunits raises measured ACC activity, which demonstrates a requirement for AccB rather than an a... |
+| GO:0003989 acetyl-CoA carboxylase activity | IBA | MODIFY (relation: contributes_to) | The holoenzyme reaction is correctly assigned to the BCCP clade, but AccB has no catalytic activity of its own: it carries the carboxyl group rathe... |
+| GO:0003989 acetyl-CoA carboxylase activity | IEA | MODIFY (relation: contributes_to) | InterPro2GO mapping of the BCCP signature to the holoenzyme activity; the right complex, the wrong entity for an enables-style claim. |
+| GO:0003989 acetyl-CoA carboxylase activity | IMP | MODIFY (relation: contributes_to) | Raising accB levels together with the other three subunits raises measured ACC activity, which demonstrates a requirement for AccB rather than an a... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; the AccB/AccC interaction it records is real and is captured informatively elsewhere in thi... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; the AccB/AccC interaction it records is real and is captured informatively elsewhere in thi... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; here it is the generic form of the BC-BCCP crystal structure, whose content is kept as carr... |
@@ -33,3 +33,9 @@ on this subunit as on the other three.
 
 **Core function:** contributes to GO:0140104 molecular carrier activity; in GO:2001295, GO:0006633; located in GO:0005829; complex GO:0009317
 
+## 2026-12-31 audit of rejected rows
+
+GO:0003989 (IBA, IEA, IMP): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

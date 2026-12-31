@@ -3,8 +3,8 @@
 Reviewed with accA, accB and accC for the ACC part of
 `modules/type_ii_fatty_acid_synthesis.yaml`. AccD is the carboxyltransferase beta
 subunit, and its treatment mirrors accA's: `GO:0003989` and the
-carboxyl/carbamoyltransferase term are over-annotations on a single subunit of an
-alpha2beta2 enzyme whose active sites sit at the alpha-beta interfaces, so the
+carboxyl/carbamoyltransferase term are moved from `enables` to `contributes_to`, because
+AccD is one subunit of an alpha2beta2 enzyme whose active sites sit at the alpha-beta interfaces. The
 contribution is recorded in `core_functions` with `in_complex: GO:0009317`.
 
 The gene has a genuine second function. Its bacterial-specific zinc domain binds
@@ -29,8 +29,8 @@ of ACC, so it is accepted.
 |---|---|---|---|
 | GO:0003677 DNA binding | IMP | MARK_AS_OVER_ANNOTATED | Nonspecific DNA binding measured in vitro; the physiological nucleic-acid ligand of the carboxyltransferase is its own mRNA. |
 | GO:0003729 mRNA binding | IDA | ACCEPT | mRNA binding by the carboxyltransferase, mediated by the AccD zinc finger; the basis of its translational autoregulation. |
-| GO:0003989 acetyl-CoA carboxylase activity | IDA | MARK_AS_OVER_ANNOTATED | The complete acetyl-CoA carboxylase reaction, which needs all four subunits; AccD contributes one half-site of the carboxyltransferase. |
-| GO:0003989 acetyl-CoA carboxylase activity | IEA | MARK_AS_OVER_ANNOTATED | Electronic assignment of the whole-holoenzyme activity to a single subunit. |
+| GO:0003989 acetyl-CoA carboxylase activity | IDA | MODIFY (relation: contributes_to) | The complete acetyl-CoA carboxylase reaction, which needs all four subunits; AccD contributes one half-site of the carboxyltransferase. |
+| GO:0003989 acetyl-CoA carboxylase activity | IEA | MODIFY (relation: contributes_to) | Electronic assignment of the whole-holoenzyme activity to a single subunit. |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding from a genome-scale affinity-tagging survey; it names no function. |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding from a genome-scale affinity-tagging survey; it names no function. |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding from an interaction study; it names no function. |
@@ -55,7 +55,7 @@ of ACC, so it is accepted.
 | GO:0009317 acetyl-CoA carboxylase complex | IEA | ACCEPT | Electronic assignment of acetyl-CoA carboxylase complex membership. |
 | GO:0009329 acetate CoA-transferase complex | IBA | ACCEPT | Membership of the alpha2beta2 carboxyltransferase component, which is what this oddly-named term denotes. |
 | GO:0009329 acetate CoA-transferase complex | IDA | ACCEPT | Direct evidence for the alpha2beta2 carboxyltransferase: peptide mapping of the purified component. |
-| GO:0016743 carboxyl- or carbamoyltransferase activity | IEA | MARK_AS_OVER_ANNOTATED | The carboxyl-transfer activity belongs to the alpha-beta pair, not to the beta subunit alone. |
+| GO:0016743 carboxyl- or carbamoyltransferase activity | IEA | MODIFY (relation: contributes_to) | The carboxyl-transfer activity belongs to the alpha-beta pair, not to the beta subunit alone. |
 | GO:0017148 negative regulation of translation | IBA | ACCEPT | Phylogenetic assignment of translational repression, the autoregulatory role of the carboxyltransferase. |
 | GO:0017148 negative regulation of translation | IDA | ACCEPT | Direct evidence that the carboxyltransferase represses translation of its own subunit mRNAs, with acetyl-CoA relieving the repression. |
 | GO:0042759 long-chain fatty acid biosynthetic process | NAS | MARK_AS_OVER_ANNOTATED | A pathway-outcome phrase rather than an annotation: ACC supplies malonyl-CoA for every chain length, not specifically long-chain products. |
@@ -67,3 +67,9 @@ of ACC, so it is accepted.
 
 **Core function:** enables GO:0003729 mRNA binding; in GO:0017148; located in GO:0005829
 
+## 2026-12-31 audit of rejected rows
+
+GO:0003989 (IDA, IEA) and GO:0016743 (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

@@ -5,8 +5,8 @@
 - Provider deep research was not run in this pass; review based on cached publications and UniProt.
 - KdpF is a single TM helix of KdpFABC [source: PMID:28636601 "KdpF is a single transmembrane helix with a position that is distinct from transmembrane helices or accessory elements in other P-type ATPases"],
   dispensable in vivo, stabilising in vitro [source: PMID:10608856 "Although KdpF is not essential for the function of the Kdp complex in vivo, it is part of the complex and functions as a stabilizing element in vitro."].
-- No MF assigned in core_functions (no catalytic/transport activity); GO:0008556 rows marked
-  over-annotated; complex membership GO:0031004 is the core annotation.
+- KdpF has no catalytic or transport activity of its own. core_functions records that it contributes
+  to GO:0008556, and the GO:0008556 rows are MODIFY to the same term; complex membership GO:0031004 is the core annotation.
 - GO:0005198 structural molecule activity was considered (definition: contributes to structural
   integrity of a complex) but not proposed as NEW, since the stabilisation is only demonstrated
   for the detergent-solubilised complex and is replaceable by lipids.
@@ -25,3 +25,10 @@ PMID:10608856 directly distinguishes structural contribution from indispensabili
 ## 2026-11-07 PR6179 round-one adjudication
 
 Reviewed the source relation, core role and source-specific limits relevant to this gene. See `analysis/module_audits/bacterial_kdp_potassium_homeostasis/round1/evidence.md` for the full evidence and disagreement record. Original ordered annotation payloads, qualifiers and historical NEW/retired flags are preserved. GO0008556 now has a relation-specific overannotation judgment and probable source correction from enables to contributes_to; structural contribution remains core. KdpF requirement is conditional on the tested detergent-solubilized preparation, not universal native essentiality. [PMID:10608856; PMID:34272288].
+
+## 2026-12-31 audit of rejected rows
+
+GO:0008556 (IDA, IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

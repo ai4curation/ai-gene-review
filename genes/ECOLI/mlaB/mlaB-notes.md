@@ -74,3 +74,13 @@
 - Every original annotation row, source payload, qualifier, historical NEW action and lifecycle state is retained in order; no additional rows were proposed.
 - Genuine default Falcon attempt failed with HTTP403 authentication; no provider report was generated. Manual consultation used cached primary papers and current ontology snapshots.
 - Source scope and official API provenance: `analysis/module_audits/bacterial_mla_intermembrane_phospholipid_transport/existing-review-consultation/evidence.md`. Existing notes above are historical; this dated entry supersedes narrower claims corrected here.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0120014 rows: The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`. MlaB is the weakest case, because
+it neither binds lipid nor hydrolyses ATP. It is kept as a contributor because the transporter
+needs it to assemble and work
+[source: PMID:27529189 "MlaB is necessary for both the assembly and activity of the ABC transporter"].

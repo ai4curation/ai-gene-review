@@ -5,8 +5,8 @@ Reviewed as part of the acetyl-CoA carboxylase (ACC) part of
 AccA is the alpha subunit of the alpha2beta2 carboxyltransferase: it supplies half
 of each active site that transfers the carboxyl group from carboxybiotinyl-AccB to
 acetyl-CoA, giving malonyl-CoA. No isolated subunit performs the complete ACC
-reaction, which is why `GO:0003989` is marked over-annotated on every subunit of
-the complex and the subunit's share is recorded as
+reaction, which is why `GO:0003989` keeps its term but is moved from
+`enables` to `contributes_to` on every subunit of the complex and the subunit's share is recorded as
 `contributes_to_molecular_function` with `in_complex: GO:0009317`. Ligase terms
 are removed here (a carboxyltransferase performs a group transfer and no
 ATP-coupled ligation) while the same terms are kept as TOO_GENERAL on accC, which
@@ -16,7 +16,7 @@ does the ATP chemistry — the difference is deliberate.
 
 | GO term | Evidence | Action | Rationale in brief |
 |---|---|---|---|
-| GO:0003989 acetyl-CoA carboxylase activity | IEA | MARK_AS_OVER_ANNOTATED | The overall ATP-dependent carboxylation of acetyl-CoA is a holoenzyme reaction; AccA supplies only the alpha half of the carboxyltransferase active... |
+| GO:0003989 acetyl-CoA carboxylase activity | IEA | MODIFY (relation: contributes_to) | The overall ATP-dependent carboxylation of acetyl-CoA is a holoenzyme reaction; AccA supplies only the alpha half of the carboxyltransferase active... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; the AccA/AccD interaction it records is real but is captured informatively by the complex t... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; the AccA/AccD interaction it records is real but is captured informatively by the complex t... |
 | GO:0005515 protein binding | IPI | REMOVE | Bare protein binding carries no functional information; the AccA/AccD interaction it records is real but is captured informatively by the complex t... |
@@ -36,8 +36,8 @@ does the ATP chemistry — the difference is deliberate.
 | GO:0009317 acetyl-CoA carboxylase complex | IDA | ACCEPT | Direct evidence that accA encodes one of the four subunits of the E. coli acetyl-CoA carboxylase holoenzyme. |
 | GO:0009317 acetyl-CoA carboxylase complex | IEA | ACCEPT | InterPro2GO mapping of the AccA signature to the acetyl-CoA carboxylase complex; agrees with the direct evidence. |
 | GO:0009329 acetate CoA-transferase complex | IDA | ACCEPT | AccA is the 35-kDa alpha subunit of the purified two-subunit carboxyltransferase component of E. coli ACC, which is what this GO term denotes. |
-| GO:0016743 carboxyl- or carbamoyltransferase activity | IEA | MARK_AS_OVER_ANNOTATED | The right reaction class for the half-reaction AccA takes part in, but the activity belongs to the AccA/AccD heterotetramer, not to AccA alone. |
-| GO:0016874 ligase activity | IEA | REMOVE | AccA catalyses no ligation; the ATP-dependent carbon-nitrogen ligase step of ACC is the biotin carboxylase (AccC) half-reaction. |
+| GO:0016743 carboxyl- or carbamoyltransferase activity | IEA | MODIFY (relation: contributes_to) | The right reaction class for the half-reaction AccA takes part in, but the activity belongs to the AccA/AccD heterotetramer, not to AccA alone. |
+| GO:0016874 ligase activity | IEA | TOO_GENERAL | Broad class above GO:0003989, to which AccA contributes. AccA itself catalyses no ligation; the ATP-dependent carbon-nitrogen ligase step of ACC is the biotin carboxylase (AccC) half-reaction. |
 | GO:0042759 long-chain fatty acid biosynthetic process | NAS | MARK_AS_OVER_ANNOTATED | True of the end products of E. coli fatty acid synthesis, but a narrowing of the pathway role that the malonyl-CoA supply does not justify. |
 | GO:0042802 identical protein binding | IPI | KEEP_AS_NON_CORE | Two copies of AccA are present in the alpha2beta2 carboxyltransferase, so self-association is structurally real, but it is a property of complex as... |
 | GO:0042802 identical protein binding | IPI | KEEP_AS_NON_CORE | Yeast two-hybrid self-interaction of AccA, consistent with the two alpha subunits of the carboxyltransferase. |
@@ -47,3 +47,13 @@ does the ATP chemistry — the difference is deliberate.
 
 **Core function:** contributes to GO:0003989 acetyl-CoA carboxylase activity; in GO:2001295, GO:0006633; located in GO:0005829; complex GO:0009317
 
+## 2026-12-31 audit of rejected rows
+
+GO:0003989 (IEA) and GO:0016743 (IEA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.
+
+GO:0016874 ligase activity (IEA): REMOVE -> TOO_GENERAL. GO places GO:0003989 under ligase
+activity, so the class cannot be false while the review keeps GO:0003989 as a contribution. The
+same row on accC was already TOO_GENERAL.

@@ -7,13 +7,13 @@ its own measured activity and the gene's core function. Because that half-reacti
 really is an ATP-dependent carbon-nitrogen ligation, the broad ligase terms are
 kept as TOO_GENERAL here, whereas on the carboxyltransferase subunits they are
 removed as mislocating the chemistry. `GO:0003989`, the complete four-subunit
-reaction, is over-annotated on this subunit as on the others.
+reaction, is moved from `enables` to `contributes_to` on this subunit as on the others.
 
 ## Annotation decisions (32 GOA rows)
 
 | GO term | Evidence | Action | Rationale in brief |
 |---|---|---|---|
-| GO:0003989 acetyl-CoA carboxylase activity | IBA | MARK_AS_OVER_ANNOTATED | The holoenzyme reaction is correctly assigned to the biotin carboxylase clade, but AccC alone catalyses only the first half-reaction; it cannot car... |
+| GO:0003989 acetyl-CoA carboxylase activity | IBA | MODIFY (relation: contributes_to) | The holoenzyme reaction is correctly assigned to the biotin carboxylase clade, but AccC alone catalyses only the first half-reaction; it cannot car... |
 | GO:0004075 biotin carboxylase activity | EXP | ACCEPT | Biotin carboxylase activity of purified E. coli AccC and of dimer-interface mutants was measured directly; this is the protein's own catalytic func... |
 | GO:0004075 biotin carboxylase activity | EXP | ACCEPT | The structure of E. coli BC with biotin, bicarbonate and Mg-ADP bound, plus mutagenesis and kinetics, defines the biotin carboxylase mechanism. |
 | GO:0004075 biotin carboxylase activity | IDA | ACCEPT | Biotin carboxylase activity attributable to accC was assayed in the ACC overproduction study. |
@@ -48,3 +48,9 @@ reaction, is over-annotated on this subunit as on the others.
 
 **Core function:** contributes to GO:0004075 biotin carboxylase activity; in GO:2001295, GO:0006633; located in GO:0005829; complex GO:0009317
 
+## 2026-12-31 audit of rejected rows
+
+GO:0003989 (IBA): The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

@@ -11,3 +11,9 @@
 - Decisions on general terms (cytoplasm, NAD+ biosynthetic process, parent activity
   terms) follow the "correct but general is MODIFY" rule, using descendants already
   supported for this protein.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0004040 amidase activity (IEA): over-annotated -> TOO_GENERAL. It is the direct parent of the
+accepted GO:0008936 nicotinamidase activity, so it is true of PncA. The weak point is the evidence
+of the row (pyrazinamide hydrolysis), and TOO_GENERAL judges the term, not the evidence.

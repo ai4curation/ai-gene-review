@@ -22,5 +22,12 @@
   - The biological claim (`atpH` is involved in `GO:0042777`) is completely true and experimentally demonstrated by Simoni's `uncH` mutant paper `PMID:6294057` (`ACCEPT`, quoting `PMID:6294057`), so we record a `COMPLEXPORTAL` `WRONG_REFERENCE` `source_defect` (`record: ComplexPortal:CPX-4022`, `requested_change: REPOINT`, `asserted_value: PMID:2874137`, `corrected_value: PMID:6294057`, `cause: IDENTIFIER_TRANSPOSITION`), alongside a `CHECK`-strength `WRONG_REFERENCE` note on `GO:0005886` (`NAS PMID:10358096`, another subunit-`a` study applied to `atpH`, corroborated by `PMID:16079137`).
 - **Over-Strong `enables` Qualifiers on Holoenzyme Catalytic Terms**:
   - `GO:0046933` (`IEA GO_REF:0000120` via `InterPro:IPR000711|InterPro:IPR020781|UniRule:UR000076402`, and `IMP PMID:6294057` assigned by `EcoCyc`) and `GO:0046961` (`IMP PMID:6294057` assigned by `EcoCyc`) use `enables` instead of `contributes_to`. Kept (`ACCEPT` on `GO:0046933`, `KEEP_AS_NON_CORE` on `GO:0046961`) with `WRONG_QUALIFIER` `source_defects` (`REPOINT` `enables` -> `contributes_to`, `cause: SCOPE_OVER_REACH`), while adding `NEW` `GO:0005198` (`structural molecule activity`, `enables`, `IDA PMID:28001127`) for `AtpH`'s direct subunit function.
-- **Automated Process-from-Function Projection (`GO:1902600` `IEA GO_REF:0000108`)**: Inferred from `GO:0046961`; transmembrane proton conduction occurs at the `AtpB`/`AtpE` (`a`/`c10`) membrane interface ~100 Å away from cytoplasmic crown subunit `AtpH` -> `MARK_AS_OVER_ANNOTATED`.
+- **Automated Process-from-Function Projection (`GO:1902600` `IEA GO_REF:0000108`)**: Inferred from `GO:0046961`; transmembrane proton conduction occurs at the `AtpB`/`AtpE` (`a`/`c10`) membrane interface ~100 Å away from cytoplasmic crown subunit `AtpH`, whose part is the stator -> `KEEP_AS_NON_CORE` (revised 2026-12-31).
 - **UniProt `CC:FUNCTION` Defect (`file:ECOLI/atpH/atpH-uniprot.txt`)**: Lines 103–105 state `"This protein is part of the stalk that links CF(0) to CF(1). It either transmits conformational changes from CF(0) to CF(1) or is implicated in proton conduction."`, misapplying chloroplastic `CF(0)`/`CF(1)` nomenclature to *E. coli* and falsely suggesting a role in proton conduction (`UNIPROT` `WRONG_STATEMENT`).
+
+## 2026-12-31 audit of rejected rows
+
+GO:1902600 proton transmembrane transport (IEA): over-annotated -> KEEP_AS_NON_CORE. The row is
+inferred from GO:0046961, which this review keeps for AtpH, and AtpD and AtpG keep the same row.
+AtpH does not conduct protons, but it is part of the stator that coupled proton transport depends on
+[source: PMID:6294057 "ATP-dependent membrane energization was absent in membranes isolated from the uncH mutants"].

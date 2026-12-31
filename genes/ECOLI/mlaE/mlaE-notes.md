@@ -42,7 +42,7 @@
   already on the gene).
 - GO:0016020 membrane (NAS): MODIFY to GO:0005886 plasma membrane. The cited Tat paper (PMID:29358647)
   does not mention Mla at all; ComplexPortal mis-cited it (recorded as a WRONG_REFERENCE source defect).
-- GO:0120014 phospholipid transfer activity (IDA, enables): MARK_AS_OVER_ANNOTATED (revised in PR review);
+- GO:0120014 phospholipid transfer activity (IDA, enables): MODIFY to the same term (revised 2026-12-31);
   the activity belongs to the assembled MlaFEDB complex with MlaC, so the core function records it as
   contributes_to, the same reading applied to MlaB, MlaD and MlaF.
 - NEW: GO:0005543 phospholipid binding (IDA, PMID:33236984) based on cryo-EM + in vivo crosslinking.
@@ -54,3 +54,10 @@
 - Every original annotation row, source payload, qualifier, historical NEW action and lifecycle state is retained in order; no additional rows were proposed.
 - Genuine default Falcon attempt failed with HTTP403 authentication; no provider report was generated. Manual consultation used cached primary papers and current ontology snapshots.
 - Source scope and official API provenance: `analysis/module_audits/bacterial_mla_intermembrane_phospholipid_transport/existing-review-consultation/evidence.md`. Existing notes above are historical; this dated entry supersedes narrower claims corrected here.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0120014 rows: The term is right and only the GOA relation is wrong, so the action is now MODIFY to the same
+term with a `WRONG_QUALIFIER` defect (enables -> contributes_to), as for the complex I and RecBCD
+subunits. The earlier action, over-annotated, disagreed with the contribution this review
+records in `core_functions`.

@@ -77,3 +77,8 @@ So: assert the type V secretion process, which is uncontested, and record the
 molecular function as an open ontology question rather than resolving it by
 picking the older model. The term is left in the module, where it describes the
 architecture class, with the dispute recorded as a knowledge gap.
+
+## 2026-12-31 audit of rejected rows
+
+GO:0005576 extracellular region (IEA): over-annotated -> TOO_GENERAL. GO places the accepted cell
+outer membrane within the extracellular region, so the term is true and only uninformative.
