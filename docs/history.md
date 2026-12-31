@@ -39,6 +39,9 @@ just new-history --kind gene --organism human --slug CFAP300 \
   --details "One-paragraph summary of what was curated and how it was validated."
 ```
 
+Omit `--model` under Codex (read from the session log) and under Claude Code on
+the web (not allowed in committed files); see below.
+
 `--kind` is `gene`, `module`, `gocam`, `project`, `schema`, or `other`
 (`schema`/`other` require an explicit `--path`; `gene` requires `--organism`).
 `--event` is one of `CREATE`/`EDIT`/`REVIEW`/`AUDIT`/`GENERAL`; `--outcome` is
@@ -69,8 +72,11 @@ accept bare numbers (expanded to repo URLs) or full URLs and repeat.
   the record has `agent_tool: claude-code` and no `model`. This is expected,
   not an omission: do not flag it in review. The session link in the PR
   description (see "Pull request descriptions" in `CLAUDE.md`) is the trace
-  back to the session. The effort-backfill indexer reports such records as
-  `unknown`, as it already does for any session without a local transcript.
+  back to the session, and the commit that adds the record carries the
+  platform's `Co-Authored-By` trailer
+  (`git log --format=%B -1 -- <record path>`). If the record's effort could not
+  be inferred either, the effort-backfill indexer reports it as `unknown`, as
+  it does for any session without a local transcript.
 
 If no effort can be inferred the command stops and asks for the flag; use
 `unknown` only when the effort genuinely cannot be determined. Human and

@@ -66,7 +66,9 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
 - `history_record_names_model`: the record's `actors[]` name the agent tool and
   the model that actually did the work. Cite the record's path and the line of
   the `model:` entry. Under Claude Code on the web the record has no `model`:
-  cite the `agent_tool` line and say the PR description carries the session link.
+  record `verdict: pass`, with the `agent_tool` line as evidence and the session
+  link in the PR description as the trace, and no remediation. Earlier checklists
+  that recorded `fail` for this case are superseded by this rule, not defective.
 - `goa_empty_explained`: only applies when `<GENE>-goa.tsv` is empty or header-only.
 - `curated_lines_weighed`: you read the UniProt FUNCTION / CATALYTIC ACTIVITY /
   SUBUNIT / SUBCELLULAR LOCATION lines and the experimental GOA rows, and no
