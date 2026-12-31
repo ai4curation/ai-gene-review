@@ -4,8 +4,9 @@
 
 Added alongside the mab-3/dmd-3 gene reviews (PR #8473) at Chris's request to
 consider modules for the worm batch. This is the DMRT output layer downstream
-of `modules/nematode_sex_determination.yaml` (which already carries mab-3/dmd-3
-as TRA-1 targets); the new module adds what that one deliberately does not:
+of the companion `modules/nematode_sex_determination.yaml` (PR #8406, not yet
+on main and not part of this PR; it carries mab-3/dmd-3 as TRA-1 targets);
+the new module adds what that one deliberately does not:
 the paralogs' differing regulatory sign and their tissue outputs.
 
 ### Design decisions
@@ -13,7 +14,8 @@ the paralogs' differing regulatory sign and their tissue outputs.
 - **Sign asymmetry is explicit.** mab-3 = repressor (GO:0001227, direct
   vit-2/ref-1 repression); dmd-3 = unsigned GO:0000981, matching the two gene
   reviews' core functions. No family-level sign transfer between paralogs.
-- **TRA-1 as input node only**, interface to the sex-determination module;
+- **TRA-1 as input node only**, interface to the companion sex-determination
+  module (PR #8406);
   upstream cascade not duplicated.
 - **mab-23 noted, not modeled**: acts with dmd-3 in ray neurons
   (PMID:22069471) but has no gene review yet.
