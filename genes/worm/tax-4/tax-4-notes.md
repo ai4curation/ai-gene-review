@@ -73,10 +73,10 @@ to form the native heteromeric sensory channel.
   [PMID:15220933 "Avoidance of high oxygen levels by C. elegans requires the sensory cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."]
 - **O2-evoked cGMP/Ca2+ dynamics:** cGMP rise → sustained Ca2+ response that depends on
   cGMP-gated ion channels (negative-feedback architecture).
-  [PMID:23940325 "Increased cGMP leads to a sustained Ca2+ response in the neuron that depends on cGMP-gated ion channels."]
+  [source: PMID:23940325 "Increased cGMP leads to a sustained Ca(2+) response in the neuron that depends on cGMP-gated ion channels."]
 - **CO2 sensation / avoidance:** CO2-evoked Ca2+ responses in AFD and BAG neurons
   require cGMP-gated ion channels; CO2 avoidance requires channels containing TAX-2/TAX-4.
-  [PMID:21435556 "CO2-evoked Ca2+ responses in AFD and BAG neurons require cGMP-gated ion channels."]
+  [source: PMID:21435556 "CO(2)-evoked Ca(2+) responses in AFD and BAG neurons require cGMP-gated ion channels."]
   [PMID:21435556 "Avoidance requires cGMP-gated ion channels containing the TAX-2 and TAX-4 subunits"]
 - **Phototransduction (ASJ):** light → G-protein → cGMP → opening of cGMP-sensitive CNG
   channels in ASJ photoreceptor neuron.

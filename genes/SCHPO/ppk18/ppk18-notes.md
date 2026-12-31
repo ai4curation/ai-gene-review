@@ -25,10 +25,7 @@ PROTEIN KINASE GREATWALL"), 1318 aa; kinase domain 566-934, AGC C-terminal
 935-1044, CheY-like response-regulatory domain 1200-1316, PAS-like N-terminus
 (InterPro IPR000014). Paralogs: Cek1 (SPCC1450.11c, P38938; co-seed of the
 regulation-of-mitotic-cell-cycle IBA node) and the more distant Ppk31. The
-Falcon report stresses partial redundancy [file:ppk18-deep-research-falcon.md
-"Ppk18 acts partly redundantly with the related Greatwall kinases Cek1 and
-Ppk31; consequently, results from ppk18Δ cek1Δ or broader pathway mutants must
-not be attributed solely to Ppk18."]. Substrate: Igo1 (SPAC10F6.16 / mug134,
+Falcon report stresses partial redundancy [source: file:SCHPO/ppk18/ppk18-deep-research-falcon.md "Ppk18 acts partly redundantly with the related Greatwall kinases Cek1 and Ppk31; consequently, results from ppk18Δ cek1Δ or broader pathway mutants must not be attributed solely to Ppk18."]. Substrate: Igo1 (SPAC10F6.16 / mug134,
 P79058), Ser64 in the conserved endosulfine motif.
 
 ### Holistic picture

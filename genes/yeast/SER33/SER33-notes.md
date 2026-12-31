@@ -2,7 +2,7 @@
 
 Evidence journal (no paid deep research; built from UniProt and cached publications).
 
-- Paralog of SER3; both encode D-3-phosphoglycerate dehydrogenase (EC 1.1.1.95), step 1/3 of the phosphorylated serine pathway [UniProt:P40510 "Catalyzes the reversible oxidation of 3-phospho-D-glycerate"].
+- Paralog of SER3; both encode D-3-phosphoglycerate dehydrogenase (EC 1.1.1.95), step 1/3 of the phosphorylated serine pathway [source: file:yeast/SER33/SER33-uniprot.txt "Catalyzes the reversible oxidation of 3-phospho-D-glycerate"].
 - Genetics: only the double mutant lacks activity [PMID:12525494 "Unlike either single mutant, the ser3Delta ser33Delta double mutant lacks detectable phosphoglycerate dehydrogenase activity and is auxotrophic for serine or glycine for growth on glucose media"].
 - SER33 is the main isoenzyme on glucose and is co-regulated with SER1/SER2 by nitrogen source [PMID:12525494 "Ser33p is likely to be the main isoenzyme of the phosphoglycerate pathway during growth on glucose"].
 - NAD+ cofactor [PMID:12525494 "since phosphoglycerate dehydrogenase activity requires NAD(+) as cofactor"].

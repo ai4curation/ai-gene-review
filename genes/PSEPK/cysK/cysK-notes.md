@@ -4,8 +4,7 @@
 
 - Q88E95 is the KT2440 CysK-family enzyme (IPR005859). Its exact record assigns
   O-acetyl-L-serine + hydrogen sulfide to L-cysteine + acetate and identifies
-  pyridoxal 5'-phosphate as cofactor [UniProtKB:Q88E95,
-  "Reaction=O-acetyl-L-serine + hydrogen sulfide = L-cysteine + acetate;"].
+  pyridoxal 5'-phosphate as cofactor [source: file:PSEPK/cysK/cysK-uniprot.txt "Reaction=O-acetyl-L-serine + hydrogen sulfide = L-cysteine + acetate;"].
 - GO:0004124 is therefore core; generic catalytic and transferase terms are
   retained only as non-core parents. Broad GO:0019344 remains correct, while
   live route-specific GO:0006535 is used for the authored core process.

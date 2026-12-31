@@ -13,7 +13,7 @@ for this gene.
 
 ## Core functions: two, not one
 
-uPAR is [UniProtKB:Q03405 "FUNCTION: GPI-anchored receptor that recruits and activates the"]
+uPAR is [source: file:human/PLAUR/PLAUR-uniprot.txt "FUNCTION: GPI-anchored receptor that recruits and activates the"]
 urokinase-type plasminogen activator. Its three LU/Ly-6 domains form a cone whose central
 cavity binds uPA's growth-factor domain, and receptor-bound uPA generates plasmin next to
 the membrane — the localisation that makes urokinase pericellular rather than circulating,
@@ -41,7 +41,7 @@ That term is defined as the component "loosely bound to one of its surfaces, but
 integrated into the hydrophobic region" — which is precisely what a GPI anchor is not. The
 lipid moiety inserts into the outer leaflet, which is why uPAR is released by a
 GPI-specific phospholipase C rather than by salt washes; UniProt records the anchor with
-experimental support, [UniProtKB:Q03405 "Lipid-anchor, GPI-anchor"].
+experimental support, [source: file:human/PLAUR/PLAUR-uniprot.txt "Lipid-anchor, GPI-anchor"].
 
 The obvious fix is to repoint the row to an anchored-component term. **There isn't one.** I
 checked both candidates live rather than writing an id from memory:

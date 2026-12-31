@@ -4,7 +4,7 @@
 - PomBase bio2 = SPCC1235.02 = UniProt O59778; ortholog of S. cerevisiae BIO2 (P32451) and E. coli BioB.
 
 ## Function
-- Radical-SAM biotin synthase EC 2.8.1.6, conversion of dethiobiotin to biotin, final step of biotin synthesis [UniProt:O59778 "FUNCTION: Catalyzes the last step of biotin biosynthesis, the"].
+- Radical-SAM biotin synthase EC 2.8.1.6, conversion of dethiobiotin to biotin, final step of biotin synthesis [source: file:SCHPO/bio2/bio2-uniprot.txt "FUNCTION: Catalyzes the last step of biotin biosynthesis, the"].
 - Experimental: S. pombe bio2 complements a S. cerevisiae bio2 mutant [PMID:10525840 "Heterologous complementation experiment allowed the cloning and the characterization of a novel bio gene: bio2, encoding biotin synthase from Schizosaccharomyces pombe."]. This underlies PomBase IGI rows (with SGD BIO2).
 - Cofactors by similarity: [4Fe-4S] (radical SAM) and [2Fe-2S] (sulfur donor) clusters [UniProt:O59778].
 

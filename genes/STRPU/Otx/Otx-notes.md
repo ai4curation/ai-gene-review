@@ -116,9 +116,7 @@
   cis-regulatory apparatus of both the foxA and brachyury genes"]. Peter & Davidson
   2011 retain the "positive feedback circuit between blimp1b, otx and gatae"
   [PMID:21623371]. The otx/wnt8/blimp1 subcircuit drives the expanding torus of
-  endomesodermal gene expression [PMID:17975065; PMID:19104065 "the blimp1 gene
-  requires inputs from the same Wnt8/Tcf signaling system as well as from another
-  then ubiquitous factor, Otx"]. foxa also receives gatae and otx inputs
+  endomesodermal gene expression [source: PMID:19104065 "the blimp1 gene requires inputs from the same Wnt8/Tcf signaling system as well as from another then ubiquitous factor, Otx"] (PMID:17975065). foxa also receives gatae and otx inputs
   [PMID:17038513 "gatae and otx genes provide input into the pregastrular regulatory
   system of foxa"].
 - endo16: SpOtx is required for endo16 activation in the vegetal plate

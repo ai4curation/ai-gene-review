@@ -10,12 +10,12 @@ The refreshed UniProt record (P50233) is substantially expanded relative to the 
 the original review quoted: it now documents the androgen-directed activities
 (11beta-hydroxytestosterone to 11-ketotestosterone, 11beta-hydroxyandrostenedione to
 11-ketoandrostenedione), the oxysterol activity
-[UniProtKB:P50233 "Catalyzes the conversion of 7-beta-hydroxycholesterol into 7-ketocholesterol (7-oxocholesterol), a precursor of 7-keto,27-hydroxycholesterol, which activates smoothened (SMO) and the smoothened signaling pathway"],
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Catalyzes the conversion of 7-beta-hydroxycholesterol into 7-ketocholesterol (7-oxocholesterol), a precursor of 7-keto,27-hydroxycholesterol, which activates smoothened (SMO) and the smoothened signaling pathway"],
 the corresponding Rhea reaction (RHEA:68656), a KM of 10 nM for corticosterone, a
 microsome/ER subcellular location, the SAME-rat disruption phenotype
-[UniProtKB:P50233 "manifesting hypokalaemia by 15 days of age and contributing to salt sensitive hypertension"],
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "manifesting hypokalaemia by 15 days of age and contributing to salt sensitive hypertension"],
 and a CAUTION note
-[UniProtKB:P50233 "Rats and mice do not produce appreciable cortisol, because they do not express the 17-alpha hydroxylase (Cyp17a1) enzyme in the adrenals."].
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Rats and mice do not produce appreciable cortisol, because they do not express the 17-alpha hydroxylase (Cyp17a1) enzyme in the adrenals."].
 
 ### Actions changed
 
@@ -71,7 +71,7 @@ and a CAUTION note
   replaced with the SUBCELLULAR LOCATION line.
 - GO:0007565 female pregnancy (ISO): kept KEEP_AS_NON_CORE, support replaced with the
   UniProt statement that actually bears on pregnancy
-  [UniProtKB:P50233 "Plays an important role in maintaining glucocorticoids balance during preimplantation and protects the fetus from excessive maternal corticosterone exposure"],
+  [source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Plays an important role in maintaining glucocorticoids balance during preimplantation and protects the fetus from excessive maternal corticosterone exposure"],
   and a `propagation_review` added for the mouse donor.
 - GO:0034650 cortisol metabolic process (IEA, ISO): MARK_AS_OVER_ANNOTATED retained;
   the UniProt CAUTION note on Cyp17a1 and cortisol in rats and mice was added as

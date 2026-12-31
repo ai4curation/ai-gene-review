@@ -15,11 +15,7 @@ ligands and dampens the in vivo innate immune response."]
 The full text does contain a direct human experiment, but it used engineered HEK293 cells
 stably expressing TLR4/MD-2/CD14 or TLR2 rather than a native human immune-cell system.
 Endogenous human LRCH4 siRNA reduced ligand-induced IL-8 in both systems and did not reduce
-the TNF-alpha-induced response. [PMID:30523158, "HEK293 cells stably expressing either
-TLR4/MD-2/CD14 or TLR2 were transfected with Lrch4 siRNA or Scr siRNA and then exposed to
-LPS or Pam3CSK4, respectively."; "As shown in Fig. 2G, Lrch4 siRNA attenuated IL-8
-induction by both ligands in HEK293 cells"; "Lrch4 silencing did not affect induction of
-IL-8 by HEK293 cells in response to stimulation with TNFα"]
+the TNF-alpha-induced response. [source: PMID:30523158 "HEK293 cells stably expressing either TLR4/MD-2/CD14 or TLR2 were transfected with Lrch4 siRNA or Scr siRNA and then exposed to LPS or Pam3CSK4, respectively."] [source: PMID:30523158 "As shown in Fig. 2 G , Lrch4 siRNA attenuated IL-8 induction by both ligands in HEK293 cells"] [source: PMID:30523158 "Lrch4 silencing did not affect induction of IL-8 by HEK293 cells in response to stimulation with TNFα"]
 
 This species/context split supports retaining the TLR/raft biology as plausible and
 experimentally grounded, while labeling the detailed membrane-raft mechanism as chiefly
@@ -55,12 +51,9 @@ sidedness and endogenous organelle distribution should not be inferred from sequ
 The 2020 systematic Rho-regulator study supplies the strongest direct interaction evidence.
 The publisher PDF figure legend states that LRCH4 bound the C-Dock subfamily members DOCK6,
 DOCK7 and DOCK8 but not DOCK9, and that the DOCK7 DHR2 fragment was sufficient in the
-anti-tag immunoprecipitation assay. [PMID:32203420, "LRCH4 binds all C-Dock RhoGEFs, but
-not DOCK9. The DOCK-DHR2 domain is sufficient for binding."] The same study observed
+anti-tag immunoprecipitation assay. [PMID:32203420; quoted from the paper, not in our copy: LRCH4 binds all C-Dock RhoGEFs, but not DOCK9. The DOCK-DHR2 domain is sufficient for binding.] The same study observed
 LRCH4 at the endoplasmic reticulum and recruitment of DOCK8 there; deleting the putative
-LRCH4 transmembrane region moved the proteins toward the cell periphery. [PMID:32203420,
-"showing the recruitment of DOCK8 to the endoplasmic reticulum by LRCH1 and LRCH4, or to
-the cell periphery by LRCH4-ΔTMR"]
+LRCH4 transmembrane region moved the proteins toward the cell periphery. [PMID:32203420; quoted from the paper, not in our copy: showing the recruitment of DOCK8 to the endoplasmic reticulum by LRCH1 and LRCH4, or to the cell periphery by LRCH4-ΔTMR]
 
 These experiments establish reproducible binding and localization effects in transfected
 HEK293T/MDCK cells. They do **not** establish an endogenous stable LRCH4-DOCK complex, a

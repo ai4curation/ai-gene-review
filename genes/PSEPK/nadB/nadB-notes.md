@@ -3,9 +3,9 @@
 ## 2026-07-20
 
 - Target identity: PP_1426 / UniProtKB Q88MZ2, a 534-aa NadB-family protein
-  [UniProtKB:Q88MZ2, "Belongs to the FAD-dependent oxidoreductase 2 family. NadB subfamily."].
+  [source: file:PSEPK/nadB/nadB-uniprot.txt "Belongs to the FAD-dependent oxidoreductase 2 family. NadB subfamily."].
 - Reaction: L-aspartate oxidation produces iminoaspartate and hydrogen peroxide
-  [UniProtKB:Q88MZ2, "Catalyzes the oxidation of L-aspartate to iminoaspartate."]
+  [source: file:PSEPK/nadB/nadB-uniprot.txt "Catalyzes the oxidation of L-aspartate to iminoaspartate."]
   [RHEA:25876, "L-aspartate + O2 = iminosuccinate + H2O2"].
 - Family grounding: PTHR42716; PAINT node PTN000908494 carries GO:0008734 and
   GO:0034628 with experimentally characterized NadB seed P10902

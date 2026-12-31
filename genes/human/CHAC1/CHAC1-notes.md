@@ -20,7 +20,7 @@ The kinetics paper reports human ChaC1 Km = 2.2 mM and kcat = 225.2 min-1 for gl
 catalytically efficient than the constitutive paralog ChaC2, and both are specific for **reduced** GSH
 with no activity on gamma-glutamyl amino acids or oxidized glutathione
 [PMID:27913623 "Km of 2.2 ± 0.4 mm and kcat of 225.2 ± 15 min-1 toward glutathione for human ChaC1"]
-[PMID:27913623 "shared the same specificity for \nreduced glutathione, with no activity against either γ-glutamyl amino acids or \noxidized glutathione"].
+[source: PMID:27913623 "shared the same specificity for reduced glutathione, with no activity against either γ-glutamyl amino acids or oxidized glutathione"].
 Note: PMID:27913623 is abstract-only in cache (full_text_available: false), but the abstract itself
 reports the human ChaC1 kinetic constants and specificity, matching the UniProt CATALYTIC ACTIVITY and
 BIOPHYSICOCHEMICAL PROPERTIES blocks (Km 2.2 mM, kcat 225.2). GOA also has an IDA (FlyBase-assigned) to

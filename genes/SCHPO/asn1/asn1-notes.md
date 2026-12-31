@@ -2,10 +2,10 @@
 
 Glutamine-dependent asparagine synthetase (EC 6.3.5.4).
 
-- Reaction: [UniProt:P78753 "Reaction=L-aspartate + L-glutamine + ATP + H2O = L-asparagine + L-"]
-- [UniProt:P78753 "DISRUPTION PHENOTYPE: Causes asparagine auxotrophy."] (PMID:17622533)
+- Reaction: [source: file:SCHPO/asn1/asn1-uniprot.txt "Reaction=L-aspartate + L-glutamine + ATP + H2O = L-asparagine + L-"]
+- [source: file:SCHPO/asn1/asn1-uniprot.txt "DISRUPTION PHENOTYPE: Causes asparagine auxotrophy."] (PMID:17622533)
 - Ma et al. 2007 forward screen for auxotrophs (abstract only cached): [PMID:17622533 "cys2 (+) and pha2 (+) were required for biosynthesis of asparagine, cysteine and"] (asn1+ listed as one of three new genes).
-- Location: cytoplasm + nucleus by ORFeome GFP [UniProt:P78753 "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}. Nucleus"]; HDA cytosol.
+- Location: cytoplasm + nucleus by ORFeome GFP [source: file:SCHPO/asn1/asn1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}. Nucleus"]; HDA cytosol.
 - PANTHER PTHR11772:SF2.
 
 ## Difference from S. cerevisiae

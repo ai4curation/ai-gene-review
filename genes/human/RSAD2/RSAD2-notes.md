@@ -27,7 +27,7 @@ retried.)
   the same C-to-A mutations abolish antiviral activity and 55Fe incorporation in
   cells, and SAM depletion by ectopic T3 SAMase likewise abolishes antiviral
   activity
-  [PMID:24245804 "Mutation of the \ncysteine residues ligating the Fe-S cluster in the central radical SAM domain \nentirely abolished both antiviral activity and incorporation of (55) Fe"].
+  [source: PMID:24245804 "Mutation of the cysteine residues ligating the Fe-S cluster in the central radical SAM domain entirely abolished both antiviral activity and incorporation of (55) Fe"].
 - The physiological reaction was identified by Gizzi et al.: CTP is the substrate
   that activates 5'-deoxyadenosine formation ~130-fold, and the product is
   3'-deoxy-3',4'-didehydro-CTP (ddhCTP), formed by dehydration (loss of the
@@ -62,7 +62,7 @@ retried.)
 - **Mitochondrial** localization is also infection-driven: HCMV vMIA/UL37 binding
   relocalizes viperin from the ER to mitochondria, where it binds the trifunctional
   protein (HADHB) and lowers ATP
-  [PMID:21527675 "Viperin interaction with \nthe viral protein vMIA resulted in viperin relocalization from the endoplasmic \nreticulum to the mitochondria"].
+  [source: PMID:21527675 "Viperin interaction with the viral protein vMIA resulted in viperin relocalization from the endoplasmic reticulum to the mitochondria"].
   This is a virus-coopted, not a constitutive, location, and UniProt's mitochondrial
   inner/outer-membrane statements carry no publication evidence tags.
 
@@ -72,11 +72,11 @@ retried.)
   [PMID:11752458, PMID:16108059, PMID:16982913, PMID:17686841].
 - Anti-HCV activity in replicon and HCVcc systems, requiring the C-terminus; viperin
   competes with HCV NS5A for VAPA/hVAP-33 binding
-  [PMID:21957124 "viperin could \ninteract competitively with hVAP-33"], and interacts with NS5A at the LD
+  [source: PMID:21957124 "viperin could interact competitively with hVAP-33"], and interacts with NS5A at the LD
   interface [PMID:22045669].
 - TBEV: viperin inhibits viral genome RNA synthesis, requires ER localization, the
   Fe-S cluster, SAM, and the CIA factor CIAO1 for cluster maturation
-  [PMID:24245804 "acts through an enzymatic, Fe-S cluster- and \nSAM-dependent mechanism to inhibit viral RNA synthesis"].
+  [source: PMID:24245804 "acts through an enzymatic, Fe-S cluster- and SAM-dependent mechanism to inhibit viral RNA synthesis"].
 - EV-A71: viperin binds the viral 2C protein via residues 50-60 of its N-terminus
   [PMID:30587778 "viperin interacts and colocalizes with the EVA71 protein 2C in the endoplasmic reticulum"].
 - ZIKV: the conserved C-terminal K358 is required for antiviral activity
@@ -95,7 +95,7 @@ retried.)
   IRAK1 and TRAF6 to lipid bodies and facilitates K63-linked IRAK1 ubiquitination,
   driving IRF7 nuclear translocation; loss of viperin reduces TLR7/9-induced IFN but
   not nucleic-acid-sensor-induced IFN (mouse)
-  [PMID:21435586 "Viperin interacted with the signal \nmediators IRAK1 and TRAF6 to recruit them to the lipid bodies"].
+  [source: PMID:21435586 "Viperin interacted with the signal mediators IRAK1 and TRAF6 to recruit them to the lipid bodies"].
 - Human reconstitution confirms the scaffold role is a real, bidirectional coupling:
   IRAK1+TRAF6 raise viperin's CTP dehydratase activity ~10-fold, and conversely
   TRAF6-mediated IRAK1 ubiquitination requires viperin association with both — and

@@ -16,7 +16,7 @@ GPIbα is a **single-pass type I membrane protein** — one transmembrane segmen
 leucine-rich repeat family. Not a GPCR, and not cleaved by thrombin to expose a tethered ligand.
 
 What it does do is *bind* thrombin, which the record states —
-[UniProtKB:P07359 "Binding sites for vWF and thrombin are in this part of the protein."] — and which the
+[source: file:human/GP1BA/GP1BA-uniprot.txt "Binding sites for vWF and thrombin are in this part of the protein."] — and which the
 cited structural paper establishes beyond doubt:
 
 [PMID:12855810 "We have determined the structure of platelet glycoprotein Ibalpha (GpIbalpha) bound to

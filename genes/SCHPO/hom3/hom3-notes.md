@@ -2,7 +2,7 @@
 
 Aspartate kinase (EC 2.7.2.4), monofunctional (no HSD fusion), single aspartokinase in S. pombe (PTHR21499:SF59).
 
-- [UniProt:O60163 "Reaction=L-aspartate + ATP = 4-phospho-L-aspartate + ADP;"]; [UniProt:O60163 "FUNCTION: Phosphorylates aspartate, the first step in the biosynthesis"] (by similarity to S. cerevisiae Hom3 P10869).
+- [source: file:SCHPO/hom3/hom3-uniprot.txt "Reaction=L-aspartate + ATP = 4-phospho-L-aspartate + ADP;"]; [source: file:SCHPO/hom3/hom3-uniprot.txt "FUNCTION: Phosphorylates aspartate, the first step in the biosynthesis"] (by similarity to S. cerevisiae Hom3 P10869).
 - Pathways: threonine step 1/5; de novo methionine (homoserine from aspartate step 1/3).
 - HDA cytosol, PMID:16823372 (ORFeome).
 - S. cerevisiae: [PMID:2892836 "Mutations in HOM3 result in a requirement for threonine and methionine"]; [PMID:6821505 "The gene HOM3 codes for aspartokinase (aspartate kinase; EC 2.7.2.4), the"] first enzyme, feedback-inhibited by threonine.

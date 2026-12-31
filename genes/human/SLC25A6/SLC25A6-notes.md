@@ -43,8 +43,7 @@ enzyme — no catalytic/EC MF should be assigned.
 ## Localization
 
 - Mitochondrion inner membrane (GO:0005743), multi-pass membrane protein
-  [file:human/SLC25A6/SLC25A6-uniprot.txt: "SUBCELLULAR LOCATION: Mitochondrion inner
-  membrane"]. This is the authoritative, core location, supported by IBA, ISS, and
+  [source: file:human/SLC25A6/SLC25A6-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]. This is the authoritative, core location, supported by IBA, ISS, and
   Reactome TAS.
 - High-throughput proteomics place it in mitochondrion (HDA PMID:20833797 muscle
   mitochondrial phosphoproteome; HTP PMID:34800366 high-confidence mito proteome) and

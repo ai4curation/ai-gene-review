@@ -5,11 +5,11 @@
 - PANTHER PTHR11986:SF18 is named "ORNITHINE AMINOTRANSFERASE, MITOCHONDRIAL" (dominated by animal OAT), but car2 has no predicted transit peptide and is cytosolic.
 
 ## Function
-- [UniProt:Q9P7L5 "Reaction=a 2-oxocarboxylate + L-ornithine = L-glutamate 5-semialdehyde"], PLP cofactor by similarity.
+- [source: file:SCHPO/car2/car2-uniprot.txt "Reaction=a 2-oxocarboxylate + L-ornithine = L-glutamate 5-semialdehyde"], PLP cofactor by similarity.
 - car2Δ prevents arginine conversion into proline/glutamate/glutamine/lysine [PMID:20460254 "In a car2Δ single deletion strain, arginine conversion was similarly prevented"]. In wild-type cells arginine label enters all detectable proline [PMID:20460254 "Further analysis revealed incorporation of label in all detectable proline as well as in 25–30% of glutamate, glutamine, and lysine"], i.e., in S. pombe the arginase-OAT route feeds proline massively when arginine is supplied.
 
 ## Location
-- Cytoplasm and nucleus from ORFeome [UniProt:Q9P7L5 "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}. Nucleus"]; PomBase GO-CAM 678073a900003902: cytosol, part of GO:0006527.
+- Cytoplasm and nucleus from ORFeome [source: file:SCHPO/car2/car2-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000269|PubMed:16823372}. Nucleus"]; PomBase GO-CAM 678073a900003902: cytosol, part of GO:0006527.
 
 ## Curation points
 - Mitochondrion IBA (animal/plant clade trait): contradicted by cytosolic localization and absence of presequence -> REMOVE (as for yeast CAR2).

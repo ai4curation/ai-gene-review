@@ -29,3 +29,10 @@
 ## 2026-10-28 review fixes
 
 Added UniProt source_defects (A1Z8P9, CC:SUBCELLULAR LOCATION, DELETE_VALUE kinetochore citing PubMed:19273613) on the NOT kinetochore row. Removed the restating manual-file quote on the NEW adaptor row and replaced it with the manual orthology statement (TPR/Mlp1/Mlp2), which no PMID quote covers.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- Correction to the notes above: the three NOT rows (GO:0000776, GO:0032888, GO:0051983) are assigned by UniProt in
+  QuickGO, not by FlyBase. UniProt's own GO annotation therefore contradicts its subcellular location line for kinetochore.
+- `GO:0042405 nuclear inclusion body` rows: the papers describe a network in the extrachromosomal space of the
+  nucleus. They do not describe intranuclear granules.

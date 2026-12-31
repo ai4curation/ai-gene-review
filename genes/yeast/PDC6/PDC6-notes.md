@@ -5,7 +5,7 @@
 - Low sulfur amino acid content, induced under sulfur limitation [PMID:22904058 "The third PDC isoenzyme, Pdc6, has a very low content of sulfur-containing amino acids and is highly expressed in sulfur-limited cultures"].
 - Least efficient of the three isozymes [PMID:23423327 "ScPDC6 has the least decarboxylation efficiency of all three isozymes of S. cerevisiae."].
 - Active on pyruvate, linear and branched-chain 2-oxo acids, but not phenylpyruvate, when expressed alone [PMID:22904058].
-- GFP: cytoplasm only [UniProt:P26263 "SUBCELLULAR LOCATION: Cytoplasm"].
+- GFP: cytoplasm only [source: file:yeast/PDC6/PDC6-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
 
 ## Curation decisions
 - No fermentation BP asserted as core: Pdc6p cannot sustain fermentation on its own; core = pyruvate decarboxylase + branched-chain 2-oxo acid decarboxylation (valine/isoleucine Ehrlich).

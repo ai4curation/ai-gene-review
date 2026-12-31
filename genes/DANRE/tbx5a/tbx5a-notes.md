@@ -79,3 +79,13 @@
   junction remodeling, optic nerve and retina (double morphants), cardiac muscle cell differentiation (cBAF),
   pericardium morphogenesis, cardiac muscle tissue regeneration, cell fate specification, pattern specification.
 - No NEW terms. The fin-initiation and heart terms already present are enough.
+
+## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
+
+Part of a sweep over the DANRE reviews with the most REMOVE and MARK_AS_OVER_ANNOTATED actions, re-checking each call against the primary sources.
+
+- **GO:0032991 protein-containing complex (ISS): MARK -> TOO_GENERAL** (the review keeps part_of protein-DNA complex, GO:0032993).
+- **GO:0060429 epithelium development (ARBA): MARK -> TOO_GENERAL.** The stated reason, "no zebrafish evidence", cannot stand beside this review's own ACCEPTed heart looping, embryonic heart tube morphogenesis and development, and pericardium morphogenesis rows: GO places all four under epithelium development.
+- **GO:0003218 cardiac left ventricle formation (IBA): MARK upheld, tree citation added** (warning cleared). The tree supports the verdict: both seeds sit inside an Amniota clade two steps below the IBD node, and tbx5a is outside it.
+- Upheld: the bare GO:0005515 REMOVE.
+- `tbx5b` was aligned in the same pass (its GO:0060429 row said "Treated the same way in tbx5a").

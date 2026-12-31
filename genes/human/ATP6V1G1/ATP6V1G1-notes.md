@@ -17,7 +17,7 @@ V-ATPases are ATP-hydrolysis-driven proton pumps that acidify intracellular comp
 Subunit G 1 is one of three G-subunit paralogs in humans (G1, G2, G3). G1 is ubiquitously expressed.
 
 The V1 complex contains three peripheral stalks, each consisting of EG heterodimers.
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[source: file:human/ATP6V1G1/ATP6V1G1-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 The G subunit forms heterodimers with the E subunit, and these peripheral stalks link V1 to V0.
 [PMID:17360703 "This confirms that a4 and G3 are component subunits of the same proton pump and explains the observed epitope masking. This interaction was also found to be a more general feature of human H(+)-ATPases, as similar G1/a1, G3/a1, and G1/a4 interactions were also demonstrated. These interactions represent a novel link between the V(1) and V(0) domains in man, which is known to be required for H(+)-ATPase assembly and regulation."]
@@ -30,7 +30,7 @@ UniProt notes the G1 subunit has been directly identified by mass spectrometry i
 A key functional study showed that loss of ATP6V1G1 (identified in a genome-wide screen) impairs V-ATPase activity, leading to iron depletion and HIF1alpha stabilization.
 [PMID:28296633 "we identify that genetic disruption of the Vacuolar H+ ATPase (V-ATPase), the key proton pump for endo-lysosomal acidification, and two previously uncharacterised V-ATPase assembly factors, TMEM199 and CCDC115, stabilise HIF1α in aerobic conditions. Rather than preventing the lysosomal degradation of HIF1α, disrupting the V-ATPase results in intracellular iron depletion, thereby impairing PHD activity and leading to HIF activation."]
 
-[PMID:28296633 "the top ranked biological process was transferrin transport and V-ATPase function, principally relating to mutagenesis of genes encoding five V-ATPase subunits: ATP6AP1, ATP6V1A, ATP6V1G1, ATP6V0A2 and ATP6V0D1"]
+[source: PMID:28296633 "the top ranked biological process was transferrin transport and V-ATPase function (Figure 1B), principally relating to mutagenesis of genes encoding five V-ATPase subunits: ATP6AP1, ATP6V1A, ATP6V1G1, ATP6V0A2 and ATP6V0D1"]
 
 This places intracellular iron homeostasis as a downstream consequence of V-ATPase activity (proton pump function needed for endosomal acidification and iron release from transferrin).
 

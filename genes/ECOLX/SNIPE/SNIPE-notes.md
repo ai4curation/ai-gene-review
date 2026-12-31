@@ -20,14 +20,14 @@ Three domains confirmed by AlphaFold, HHpred, and DeepTMHMM:
 
 1. **N-terminal transmembrane domain** (aa 5-24): single-pass TM helix anchoring to inner membrane. N-terminus is periplasmic, rest of protein is cytoplasmic [PMID:41741653 "PhoA was functional only when inserted at the N terminus of SNIPE, and LacZalpha was functional only when inserted downstream of the transmembrane domain"]
 2. **DUF4041 domain** (aa 144-262, now IPR025280/PF13250 "SNIPE associated domain"): positively charged surface facilitates DNA binding; also interacts with phage tape measure proteins (TMPs) [PMID:41741653 "the DUF4041 domain contains a positively charged surface that might facilitate DNA binding"]
-3. **GIY-YIG nuclease domain** (aa 357-450): catalytic DNA endonuclease; E414 is catalytic residue [PMID:41741653 "Substituting a predicted catalytic residue in the nuclease domain (E414A) and deletion of the DUF4041 domain both abolished defence"]
+3. **GIY-YIG nuclease domain** (aa 357-450): catalytic DNA endonuclease; E414 is catalytic residue [source: PMID:41741653 "Substituting a predicted catalytic residue in the nuclease domain (E414A) and deletion of the DUF4041 both abolished defence"]
 
 ### Mechanism of Action
 
 SNIPE provides **direct defence** (infected cell survives), distinct from abortive infection:
 
-- SNIPE pre-associates with ManYZ (mannose permease) in the inner membrane BEFORE infection [PMID:41741653 "SNIPE interacts with ManYZ independently of SNIPE... SNIPE interacts with ManYZ before and during lambda infection"]
-- During phage genome injection through ManYZ, DUF4041 domain binds the phage tape measure protein (TMP), positioning the nuclease to cleave incoming DNA [PMID:41741653 "SNIPE associates with ManYZ before infection, positioning it to also associate with the TMP during infection, and DUF4041 binds to the TMP complex and phage DNA, positioning the nuclease domain to cleave the phage DNA"]
+- SNIPE pre-associates with ManYZ (mannose permease) in the inner membrane BEFORE infection [PMID:41741653; not found word for word in our copy: SNIPE interacts with ManYZ independently of SNIPE... SNIPE interacts with ManYZ before and during lambda infection]
+- During phage genome injection through ManYZ, DUF4041 domain binds the phage tape measure protein (TMP), positioning the nuclease to cleave incoming DNA [PMID:41741653; not found word for word in our copy: SNIPE associates with ManYZ before infection, positioning it to also associate with the TMP during infection, and DUF4041 binds to the TMP complex and phage DNA, positioning the nuclease domain to cleave the phage DNA]
 - 32P-labelled phage DNA is cleaved from ~42,000 bp down to <100 bp fragments during injection [PMID:41741653 "infection of SNIPE-containing cells yielded a smear of DNA fragment sizes ranging from more than 4,000 bp to less than 100 bp, as well as the band that probably corresponded to mononucleotides"]
 - SNIPE does NOT affect phage adsorption [PMID:41741653 "SNIPE does not affect the adsorption of phage lambda"]
 - SNIPE does NOT target pre-existing phage genomes (lysogens) [PMID:41741653 "SNIPE did not qualitatively affect the dynamics of CFP-ParB foci or cell lysis, nor did it affect the number of phage particles produced by prophage induction"]
@@ -36,7 +36,7 @@ SNIPE provides **direct defence** (infected cell survives), distinct from aborti
 ### Auto-inhibition
 
 - Membrane-localized SNIPE does NOT cleave host DNA [PMID:41741653 "SNIPE is not intrinsically toxic to cells"]
-- SNIPE(deltaTM) localizes to nucleoid and IS toxic — cleaves host DNA [PMID:41741653 "SNIPE(deltaTM) no longer localized to the cell membrane and instead associated with bacterial DNA"]
+- SNIPE(deltaTM) localizes to nucleoid and IS toxic — cleaves host DNA [source: PMID:41741653 "SNIPE(∆TM E414A)–GFP. This construct no longer localized to the cell membrane and instead associated with bacterial DNA"]
 - The TM domain prevents autoimmunity by anchoring SNIPE away from chromosomal DNA
 
 ### ManYZ Interaction
@@ -51,7 +51,7 @@ SNIPE provides **direct defence** (infected cell survives), distinct from aborti
 - DUF4041 interacts with phage tape measure proteins physically [PMID:41741653 "The only phage protein recovered across both replicates was the tape measure protein"]
 - UV crosslinking + mass spec confirms SNIPE-TMP direct contact via pBPA at residue N250 (adjacent to W257R mutation site) [PMID:41741653 "recovery of phage proteins... was dependent on the W257R I308V mutations"]
 - SNIPE gain-of-function mutations (L253H, E264K, K305N; E223K, T319A; W257R, I308V) enhance binding to Bas14 TMP [PMID:41741653 "Each of these SNIPE mutants had at least two point mutations that mapped to the DUF4041 and the downstream alpha-helix"]
-- Phage escape mutations map exclusively to TMP gene [PMID:41741653 "Strikingly, the only mutations found in escape phages mapped to the TMP"]
+- Phage escape mutations map exclusively to TMP gene [source: PMID:41741653 "Strikingly, the only mutations found in escape phages mapped to the Bas14 gene that encodes the TMP"]
 
 ### Evolutionary Diversity
 

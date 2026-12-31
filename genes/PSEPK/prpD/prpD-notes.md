@@ -6,7 +6,7 @@ Q88KF2/PP_2338 is a PrpD-family 2-methylcitrate dehydratase in the
 2-methylcitrate pathway. UniProt records the reaction
 `(2S,3S)-2-methylcitrate = 2-methyl-cis-aconitate + H2O` and places the protein
 in propanoate degradation
-[UniProtKB:Q88KF2, "Reaction=(2S,3S)-2-methylcitrate = 2-methyl-cis-aconitate + H2O;"].
+[source: file:PSEPK/prpD/prpD-uniprot.txt "Reaction=(2S,3S)-2-methylcitrate = 2-methyl-cis-aconitate + H2O;"].
 
 The direct biochemical evidence is from the Salmonella ortholog. Purified PrpD
 has 2-methylcitrate dehydratase activity but does not perform the subsequent

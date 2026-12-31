@@ -1,6 +1,6 @@
 # PRO1 (YDR300C, P32264) notes
 
-- Glutamate 5-kinase (gamma-glutamyl kinase, EC 2.7.2.11), first step of proline biosynthesis from glutamate; AA-kinase domain + C-terminal PUA domain [UniProt:P32264 "Catalyzes the transfer of a phosphate group to glutamate to"].
+- Glutamate 5-kinase (gamma-glutamyl kinase, EC 2.7.2.11), first step of proline biosynthesis from glutamate; AA-kinase domain + C-terminal PUA domain [source: file:yeast/PRO1/PRO1-uniprot.txt "Catalyzes the transfer of a phosphate group to glutamate to"].
 - Gene-enzyme identification by complementation of E. coli proline auxotrophs [PMID:2824433 "Interspecies complementation demonstrated that the S. cerevisiae PRO1 gene encoded gamma-glutamyl kinase"].
 - Enzyme activity assayed in yeast extracts; D154N allele raises gamma-GK activity, relieves proline feedback, and increases proline/freeze tolerance [PMID:12513997 "the allele of PRO1 was shown to enhance the activities of gamma-glutamyl kinase"]. Yeast GK is nearly insensitive to physiological proline [PMID:12513997 "was virtually insensitive to the physiological concentration of l -proline"]. GK and GPR (PRO2) may form a complex [PMID:12513997 "which together may form a complex in vivo"].
 - Cytosolic by native-promoter GFP [PMID:25112878 "Pro1p, Pro2p, and Pro3p were expressed exclusively in the cytosol"].

@@ -139,8 +139,7 @@ GO:0004321 is defined from EC 2.3.1.86. IUBMB's accepted name is
 alternative name, and its comment describes the fungal enzyme as "a
 multi-functional protein complex composed of two subunits" whose subunits carry
 out EC 2.3.1.38, 2.3.1.39, 2.3.1.41, 1.1.1.100, 4.2.1.59, 1.3.1.10 and
-1.1.1.279. In the fungal complex "the alpha and beta polypeptide chains form
-the six catalytic domains required for fatty acid synthesis"
+1.1.1.279. In the fungal complex [source: PMID:17431175 "the alpha and beta polypeptide chains form the six catalytic domains required for fatty acid synthesis"]
 ([PMID:17431175](https://pubmed.ncbi.nlm.nih.gov/17431175/)), and the acyl
 carrier domain shuttles intermediates between the active sites
 ([PMID:17431182](https://pubmed.ncbi.nlm.nih.gov/17431182/)). The EC

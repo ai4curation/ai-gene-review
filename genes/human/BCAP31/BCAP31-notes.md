@@ -3,7 +3,7 @@
 ## Gene Identity
 
 - Human BCAP31 encodes B-cell receptor-associated protein 31, also known as BAP31, UniProt P51572.
-- The UniProt record describes BCAP31 as a 246 aa, reviewed Swiss-Prot ER membrane protein with three transmembrane segments and a cytosolic C-terminal domain. UniProt summarizes it as a chaperone protein involved in ER export, recognition of abnormally folded proteins, ERAD targeting, and TOMM40-dependent mitochondrial complex I assembly [UniProt:P51572 "Functions as a chaperone protein"].
+- The UniProt record describes BCAP31 as a 246 aa, reviewed Swiss-Prot ER membrane protein with three transmembrane segments and a cytosolic C-terminal domain. UniProt summarizes it as a chaperone protein involved in ER export, recognition of abnormally folded proteins, ERAD targeting, and TOMM40-dependent mitochondrial complex I assembly [source: file:human/BCAP31/BCAP31-uniprot.txt "Functions as a chaperone protein"].
 
 ## Core Functional Picture
 
@@ -19,7 +19,7 @@ The ER-mitochondria contact role is supported by the Tom40 study: BAP31 forms an
 
 ## Localization Calls
 
-The primary localization is ER membrane. The early BAP31 paper identifies p28 Bap31 as a polytopic ER protein [PMID:9334338 "polytopic integral protein of the endoplasmic reticulum"], and UniProt also states ER membrane plus ERGIC/cis-Golgi shuttling [UniProt:P51572 "May shuttle between the ER and the intermediate compartment/cis-Golgi complex"].
+The primary localization is ER membrane. The early BAP31 paper identifies p28 Bap31 as a polytopic ER protein [PMID:9334338 "polytopic integral protein of the endoplasmic reticulum"], and UniProt also states ER membrane plus ERGIC/cis-Golgi shuttling [source: file:human/BCAP31/BCAP31-uniprot.txt "May shuttle between the ER and the intermediate compartment/cis-Golgi complex"].
 
 ERGIC/Golgi membrane annotations are acceptable as trafficking-related localizations, but ER membrane is the core site. Lipid droplet annotation is treated as non-core because the cited study is a lipid droplet fraction proteomics experiment in HuH7 cells, not a mechanistic BCAP31 localization paper [PMID:14741744 "a fraction enriched with lipid droplets was isolated"]. Plasma membrane remains undecided because the original surface-antigen study supports antibody-accessible surface expression [PMID:8706661 "expression of a 28-kDa surface protein"], but later work establishes ER/ERGIC residency as the primary biology.
 

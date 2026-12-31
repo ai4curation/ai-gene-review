@@ -12,8 +12,7 @@ prompt text (20 citations to generic annotation tooling, two mentions of "antipl
 
 ## Core function, and the step that distinguishes it from PAI-1
 
-Alpha-2-antiplasmin inhibits **plasmin**: [UniProtKB:P08697 "Serine protease inhibitor. The
-major targets of this inhibitor are plasmin and trypsin"] It is the fastest inhibitor in plasma, and the
+Alpha-2-antiplasmin inhibits **plasmin**: [source: file:human/SERPINF2/SERPINF2-uniprot.txt "Serine protease inhibitor. The major targets of this inhibitor are plasmin and trypsin"] It is the fastest inhibitor in plasma, and the
 batch's two serpins act at adjacent steps — PAI-1 on the plasminogen activators, α2AP on
 the product they make.
 

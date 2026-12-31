@@ -13,10 +13,7 @@ runs no synthesis step. Marked `relevance: NONE`; the research below is by hand.
 
 ## Core function
 
-tPA is the fibrin-selective activator of plasminogen: [UniProtKB:P00750 "Converts the
-abundant, but inactive, zymogen plasminogen to plasmin by hydrolyzing a single Arg-Val
-bond in plasminogen"], EC 3.4.21.68, [UniProtKB:P00750 "Reaction=Specific cleavage of
-Arg-|-Val bond in plasminogen to form plasmin."]. It is a secreted heterodimer of chains
+tPA is the fibrin-selective activator of plasminogen: [source: file:human/PLAT/PLAT-uniprot.txt "Converts the abundant, but inactive, zymogen plasminogen to plasmin by hydrolyzing a single Arg-Val bond in plasminogen"], EC 3.4.21.68, [source: file:human/PLAT/PLAT-uniprot.txt "Reaction=Specific cleavage of Arg-|-Val bond in plasminogen to form plasmin."]. It is a secreted heterodimer of chains
 A and B held by a disulfide bond, and its activation of plasminogen is accelerated by
 fibrin, which is what makes clot lysis local. UniProt also records a block-to-polyspermy
 role in the zona reaction, by similarity only (`ECO:0000250|UniProtKB:P19637`).

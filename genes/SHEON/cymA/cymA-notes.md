@@ -75,7 +75,7 @@ an inline quote from a cached publication under `publications/`.
 - V(V): the cymA mutant shows essentially no reduction
   [PMID:15006760 "MR1-CYMA (which lacks the CM cytochrome CymA) showed essentially no V(V) reduction (Fig."].
 - Selenite: rate drops to about a tenth of wild type
-  [PMID:24435070 "The selenite reduction rate of \u0394cymA was only 9.6% of that of the wild-type strain (0.096 \u03bcmol h\u22121vs. 1.000 \u03bcmol h\u22121)."].
+  [source: PMID:24435070 "The selenite reduction rate of ΔcymA was only 9.6% of that of the wild-type strain (0.096 μmol h−1vs. 1.000 μmol h−1)."].
 
 ## Review decisions worth recording
 

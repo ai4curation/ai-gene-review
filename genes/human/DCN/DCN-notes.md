@@ -1,5 +1,28 @@
 # DCN literature notes
 
+## Cartilage compression, 2026-12-30
+
+Decorin strengthens adhesion between aggrecan molecules and between aggrecan and type II collagen. In mouse cartilage, decorin loss reduced aggrecan content and the micromodulus of the pericellular matrix. The two experiments connect a molecular interaction to a local mechanical phenotype. [source: PMID:31550133 "At the molecular level, we demonstrated that decorin significantly increases the adhesion between aggrecan and aggrecan molecules and between aggrecan molecules and collagen II fibrils."] and [source: PMID:33246102 "As a result, decorin-null pericellular matrix showed a significant reduction in micromodulus, which became progressively more pronounced with maturation."]
+
+Bovine decorin increased the indentation modulus of glycosaminoglycan-depleted wild-type mouse cartilage. The authors detected no increase in untreated wild-type cartilage or in decorin-null explants. A different knockout study found increased local stiffness accompanied by increased glycosaminoglycan sulfation. These results support a secondary contribution to compression resistance that depends on the matrix and how it is measured. The human proteomic records establish where decorin was detected and leave its mechanical contribution in those tissues open. [source: PMID:42263900 "Notably, infiltration of decorin significantly increased the modulus of GAG-depleted cartilage to 0.25 ± 0.07 MPa (p < 0.05, n = 8)."] and [source: PMID:27377816 "AFM analysis revealed a strikingly higher compressive stiffness in Dcn-/- than in WT cartilage."]
+
+GO:0030020 describes resistance to longitudinal stress. The cartilage experiment measured indentation. Decorin-null mice had fragile skin with reduced tensile strength. [source: PMID:9024701 "We report that mice harboring a targeted disruption of the decorin gene are viable but have fragile skin with markedly reduced tensile strength."] Conditional loss of decorin in mature mouse patellar tendon delayed fiber realignment and preserved maximum stress. [source: PMID:35171523 "In the midsubstance and insertion, I-Dcn−/− realignment was delayed, while I-Bgn−/− realignment occurred over a larger range of strains (Fig. 6A)."] [source: PMID:35171523 "Quasistatic mechanics analysis revealed decreased maximum stress in the I-Bgn−/− group vs WT, while no changes were seen in I-Dcn−/− (Fig. 3A)."] These tissue measurements support a role in collagen fibril organization and leave open whether decorin itself bears longitudinal load.
+
+## QuickGO tissue extensions, 2026-12-30
+
+Exact-term queries for human decorin (UniProtKB:P07585) returned seven compression-resistance records and seven extracellular-matrix records. Each row below gives the returned tissue IDs in source order. Separate lines in a cell correspond to separate annotation records. AND joins fillers in one group and OR separates alternative groups on one record. [Compression-resistance query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AP07585&goId=GO%3A0030021&goUsage=exact&limit=100) and [extracellular-matrix query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AP07585&goId=GO%3A0031012&goUsage=exact&limit=100)
+
+| Source | GO:0030021 (`occurs_in`) | GO:0031012 (`part_of`) |
+| --- | --- | --- |
+| PMID:28327460 | `CL:0002540` | `CL:0002540` |
+| PMID:28675934 | `UBERON:0003688` OR `UBERON:0001911` | `UBERON:0003688` OR `UBERON:0001911` |
+| PMID:20551380 | `UBERON:0001496` | `UBERON:0001496` |
+| PMID:25037231 | `UBERON:0001155`<br>`UBERON:0002107` | `UBERON:0001155`<br>`UBERON:0002107` |
+| PMID:27559042 | `UBERON:0006618` AND `UBERON:0002302` | `UBERON:0006618` AND `UBERON:0002302` |
+| GO_REF:0000024 (function), PMID:22261194 (location) | `UBERON:0002084` | `UBERON:0002084` |
+
+For PMID:28675934, each review entry stores omentum as the first source group and names mammary gland as the alternative in its summary. The ventricular ISS record has one group, `occurs_in(UBERON:0002084)` (heart left ventricle), with pig decorin `UniProtKB:Q9XSD9` in WITH/FROM. The BHF-UCL queries on the compression rows ask a common question: what supports the activity in the stated tissue beyond detection of decorin? The record and filler identify the tissue assignment under review.
+
 ## Mechanobiology Batch E pass - 2026-11-29
 
 DCN fits Batch E as an extracellular-matrix mechanics modifier, not as a direct

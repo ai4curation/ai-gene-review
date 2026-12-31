@@ -1,0 +1,11 @@
+# GRIP2 evidence notes
+
+Human GRIP2 is assigned to SF4 in its Swiss-Prot record (Q9C0E4). Two library clones corresponded to GRIP2 in the nectin-1 screen. [PMID:26787460](https://pubmed.ncbi.nlm.nih.gov/26787460/) “We then investigated if syntenin is a preferred binding partner of nectin‐1 through Y2H experiments using the C‐terminus of nectin‐1 as bait and a human fetal brain library as prey.” “Among nine positive clones sequenced, five corresponded to syntenin, two to the adaptor molecule GRIP2 and one to PICK1, an already described nectin partner 43.”
+
+The two paralogs differed in the extent of rescue in the mouse cerebellar experiment. [PMID:18509036](https://pubmed.ncbi.nlm.nih.gov/18509036/) “In GRIP1/2 double knock-out Purkinje cells, LTD can be fully rescued by a plasmid-driving expression of GRIP1 and partially rescued by a GRIP2 plasmid.”
+
+Rat localization and mouse trafficking establish distinct aspects of the scaffold. [PMID:10436050] “Here, we report the cloning of GRIP2, a homolog of GRIP1, and the characterization of the GRIP1 and GRIP2 proteins in the rat CNS.” [PMID:10436050] “Biochemical studies show that GRIP1 and GRIP2 are enriched in synaptic plasma membrane and postsynaptic density fractions.” [PMID:20956289] “To circumvent these issues we developed a conditional targeted deletion strategy to knock out GRIP1 in postnatal neurons derived from GRIP2 KO mice.” [PMID:20956289] “Loss of GRIP1 and 2 did not affect normal AMPA-R steady-state trafficking and endocytosis, but strikingly impaired activity-dependent AMPA-R recycling.”
+
+The human domain-fragment measurements in the accompanying ProfAff extract are confined to the assayed constructs. [PMID:36115835] “We focused on minimal protein interaction fragments.”
+
+PrRP receptor association depends on its terminal sequence. [PMID:11641419] “When coexpressed in human embryonic kidney 293 cells, PrRP receptor was able to coimmunoprecipitate the three PDZ domain proteins known to interact with AMPA receptors: glutamate receptor interacting protein (GRIP), AMPA binding protein (ABP), and protein that interacts with C-kinase (PICK1), but not the PDZ domain protein PSD-95, which does not interact with AMPA receptors.” [PMID:11641419] “These interactions are sequence-selective as determined by mutagenesis.”

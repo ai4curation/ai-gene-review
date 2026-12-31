@@ -19,7 +19,7 @@ transmethylations by hydrolysing the feedback inhibitor adenosylhomocysteine (Ad
 (HCYS) and adenosine (Ade-Rib)" [Reactome:R-HSA-174401].
 
 - **Cofactor:** binds 1 NAD(+) per subunit [file:UniProt PubMed:12590576, PubMed:9586999].
-- **Quaternary structure:** homotetramer [file:UniProt SUBUNIT "Homotetramer"; PMID:19177456; PMID:28647132; PMID:9586999].
+- **Quaternary structure:** homotetramer [source: file:human/AHCY/AHCY-uniprot.txt "Homotetramer"] (SUBUNIT) (PMID:19177456; PMID:28647132; PMID:9586999).
 - **Pathway:** L-homocysteine biosynthesis; L-homocysteine from S-adenosyl-L-homocysteine, step 1/1 (UniPathway UPA00314; UER00076). Maps to GO:0071269 L-homocysteine biosynthetic process.
 - **Localization:** primarily cytosolic (IDA:HPA GO:0005829; Reactome TAS). Also reported in nucleus and ER by GFP-tagging [PMID:28647132], and in melanosome fractions [PubMed:17081065, IEA-SubCell]. Nuclear pool is thought to act at sites of AdoMet-dependent methylation [PMID:28647132 abstract].
 

@@ -37,7 +37,7 @@ meiotic roles as peripheral/context-specific rather than the core molecular func
 | PMID | Supports | How used |
 |---|---|---|
 | PMID:10517641 | DSBR-HR (GO:0000724) | Added verbatim `supported_by` to the IEA HR annotation that previously lacked supporting_text (>100-fold HR decrease, NHEJ normal); reference + reference_review HIGH/VERIFIED. |
-| PMID:11301337 | over-annotation of ATP-dependent DNA damage sensor (GO:0140664) | Added second verbatim `supported_by` ("it does not make use of ATP binding to promote this function") strengthening the MARK_AS_OVER_ANNOTATED call; reference_review HIGH/VERIFIED. |
+| PMID:11301337 | over-annotation of ATP-dependent DNA damage sensor (GO:0140664) | Added second verbatim `supported_by` ([source: PMID:11301337 "it does not make use of ATP binding to promote this function"]) strengthening the MARK_AS_OVER_ANNOTATED call; reference_review HIGH/VERIFIED. |
 | PMID:27208205 | interstrand cross-link repair (GO:0036297) | `original_reference_id` for the NEW ICL-repair annotation; verbatim `supported_by`; reference_review HIGH/VERIFIED (FANCU; corrects MMC/ICL phenotypes). |
 | PMID:30042186 | meiotic cell cycle (GO:0051321) | Added verbatim `supported_by` (p.Leu14Pro meiotic arrest/infertility in human & knockin mouse) strengthening the non-core meiotic annotation; reference_review HIGH/VERIFIED. |
 | PMID:30566856 | replication fork (GO:0005657) | Added XRCC2-specific `supported_by` to the NAS replication-fork annotation (restrains active DNA synthesis; ATR-Ser247); reference_review MEDIUM/VERIFIED. |

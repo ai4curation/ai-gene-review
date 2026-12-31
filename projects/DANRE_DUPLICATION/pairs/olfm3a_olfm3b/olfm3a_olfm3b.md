@@ -68,19 +68,19 @@ All numbers are from [RESULTS.md](../../../../genes/DANRE/olfm3a/olfm3a-bioinfor
   83.8% (olfm3a) and 81.0% (olfm3b). Both zebrafish entries share the N-terminus of that isoform,
   not of the 478-aa canonical isoform. The two entries therefore represent the same splice form.
   Human OLFM3 has alternative promoters:
-  [PMID:16115881 "There are two major splice variants of the Optimedin mRNA, Optimedin A and Optimedin B, transcribed from different promoters."]
+  [source: PMID:16115881 "There are two major splice variants of the Optimedin mRNA, Optimedin A and Optimedin B, transcribed from different promoters."]
 - **Domains.** Identity to human OLFM3 by region: coiled coil 85.1% / 82.3%, olfactomedin domain
   86.6% / 85.0%.
   - All six human cysteines are kept in both copies; olfm3b has two extra.
   - The four N-glycosylation sequons sit at identical positions in the two copies.
   - Both keep the residues matching mouse Olfm1 E404 and D453, a calcium site that the Olfm1
     structure paper says is shared with Olfm2 and Olfm3:
-    [PMID:25903135 "These residues are the same in Olfm1 paralogs Olfm2 and Olfm3, whereas Glu404 and Asp453 are both asparagine in Olfm4."]
+    [source: PMID:25903135 "These residues are the same in Olfm1 paralogs Olfm2 and Olfm3, whereas Glu404 and Asp453 are both asparagine in Olfm4."]
 - **What the domains do.** In mammals the N-terminal region mediates homodimerization and the
   olfactomedin domain binds myocilin:
-  [PMID:12019210 "The C-terminal olfactomedin domains are essential for interaction between optimedin and myocilin, while the N-terminal domains of both proteins are involved in the formation of protein homodimers."]
+  [source: PMID:12019210 "The C-terminal olfactomedin domains are essential for interaction between optimedin and myocilin, while the N-terminal domains of both proteins are involved in the formation of protein homodimers."]
   The noelins also form heteromers with one another:
-  [PMID:21228389 "Results of the present interaction study show that Olfm1, OLFM2, and Olfm3 proteins form heterodimers in the CLs and CM."]
+  [source: PMID:21228389 "Results of the present interaction study show that Olfm1, OLFM2, and Olfm3 proteins form heterodimers in the CLs and CM."]
 - **Rates.** With gar as outgroup, 21 changes are unique to olfm3a and 32 to olfm3b (chi2 = 2.28,
   not significant). The gar model is partial, so this test covers only 375 positions.
 - **Biochemistry.** No zebrafish noelin has been tested.
@@ -93,7 +93,7 @@ AMPA-receptor complexes.
 
 No published in situ and no curated ZFIN expression exists for either copy. The only zebrafish
 paper naming either gene lists olfm3a among effector genes of larval brain glutamatergic neurons:
-[PMID:34895465 "The first case was a glutamatergic pair cluster from different brain regions: tectal glutamatergic Cluster 1 and hindbrain glutamatergic Cluster 31 shared effector gene profiles including camk2n1a/stmn4/cbln2b/olfm3a/cd63, but differentially expressed TF profiles, atf5b/bhlhe41/lhx1a and ddit3/cebpb/lef1, respectively (Figure 3C)."]
+[source: PMID:34895465 "The first case was a glutamatergic pair cluster from different brain regions: tectal glutamatergic Cluster 1 and hindbrain glutamatergic Cluster 31 shared effector gene profiles including camk2n1a/stmn4/cbln2b/olfm3a/cd63, but differentially expressed TF profiles, atf5b/bhlhe41/lhx1a and ddit3/cebpb/lef1, respectively (Figure 3C)."]
 
 Public RNA-seq ([RESULTS.md](../../../../genes/DANRE/olfm3a/olfm3a-bioinformatics/RESULTS.md)):
 
@@ -106,9 +106,9 @@ Public RNA-seq ([RESULTS.md](../../../../genes/DANRE/olfm3a/olfm3a-bioinformatic
 - **Pre-duplication state.** Gar OLFM3 is highest in brain, ovary and eye, then heart, kidney,
   larva, embryo, bone, testis and muscle. In mammals OLFM3 is a brain, retina and anterior-eye
   protein:
-  [PMID:12019210 "In the human eye, optimedin is expressed in the retina and the trabecular meshwork."]
+  [source: PMID:12019210 "In the human eye, optimedin is expressed in the retina and the trabecular meshwork."]
   In mouse hippocampus it is a minor, interneuron-biased noelin:
-  [PMID:37591201 "While mRNA coding for Noe1, the most abundantly detected transcript, was present in all types of excitatory and inhibitory neurons (pyramidal cells in CA1/CA3, granule cells and mossy cells in the dentate gyrus (DG)) and, to a small extent, even in glial cells (Figures S4, S5), transcripts for Noe2, Noe3 and Brorin appeared low in abundance and were preferentially found in interneurons (Figure 2A, Gad1-high in Figure S4)."]
+  [source: PMID:37591201 "While mRNA coding for Noe1, the most abundantly detected transcript, was present in all types of excitatory and inhibitory neurons (pyramidal cells in CA1/CA3, granule cells and mossy cells in the dentate gyrus (DG)) and, to a small extent, even in glial cells (Figures S4, S5), transcripts for Noe2, Noe3 and Brorin appeared low in abundance and were preferentially found in interneurons (Figure 2A, Gad1-high in Figure S4)."]
 
 **Reading.** olfm3a carries the ancestral larval neural and eye expression. olfm3b has calls in
 ovary (ancestral) and intestine (no gar call) but not in retina. That is complementary, as a
@@ -119,9 +119,9 @@ most of its expression and is decaying toward pseudogenization would look the sa
 
 - **olfm3a and olfm3b.** None: no mutants, morphants, rescue, or protein data.
 - **Mammalian context.** The mouse Olfm3 single knockout is mild:
-  [PMID:37591201 "The behavior of Noe3 KO mice appears normal and preliminary assessment of the brain sections found no defects."]
+  [source: PMID:37591201 "The behavior of Noe3 KO mice appears normal and preliminary assessment of the brain sections found no defects."]
   The triple knockout of all three noelins is severe:
-  [PMID:37591201 "Knock out of Noelins1-3 profoundly reduced AMPARs in synapses onto excitatory and inhibitory (inter)neurons, decreased their density and clustering in dendrites, and abolished activity-dependent synaptic plasticity."]
+  [source: PMID:37591201 "Knock out of Noelins1-3 profoundly reduced AMPARs in synapses onto excitatory and inhibitory (inter)neurons, decreased their density and clustering in dendrites, and abolished activity-dependent synaptic plasticity."]
   So even a clean zebrafish olfm3a mutant might show little alone; the redundancy to test is with
   olfm1 and olfm2 as well as with the paralog.
 

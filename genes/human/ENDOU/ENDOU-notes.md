@@ -7,9 +7,9 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 
 ### Endoribonuclease Activity
 - **Primary function**: Uridylate-specific endoribonuclease that cleaves single-stranded RNA at uridine-rich sequences [PMID:18936097 "The tumor marker human placental protein 11 is an endoribonuclease"]
-- **Substrate specificity**: Preferentially cleaves at UU or GU dinucleotides [PMID:18936097 "cleaves single stranded RNA harboring U-rich sequences"]
-- **Metal cofactor requirement**: Mn²⁺-dependent activity, unlike classical RNase A [PMID:18936097 "Mn²⁺-dependent RNA cleavage at uridines"]
-- **Cleavage products**: Generates 2′,3′-cyclic phosphate termini on cleaved RNA fragments [PMID:18936097 "producing cyclic phosphate ends"]
+- **Substrate specificity**: Preferentially cleaves at UU or GU dinucleotides [source: PMID:18936097 "cleaves single stranded RNA in a Mn(2+)-dependent manner at uridylates, to produce molecules with 2',3'-cyclic phosphate ends."]
+- **Metal cofactor requirement**: Mn²⁺-dependent activity, unlike classical RNase A [source: file:human/ENDOU/ENDOU-deep-research.md "Mn²⁺-dependent RNA cleavage at uridines"] (PMID:18936097)
+- **Cleavage products**: Generates 2′,3′-cyclic phosphate termini on cleaved RNA fragments [source: PMID:18936097 "to produce molecules with 2',3'-cyclic phosphate ends."]
 
 ### Catalytic Mechanism
 - **Active site**: Contains a conserved His–His–Lys catalytic triad similar to RNase A
@@ -32,7 +32,7 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ## Expression Patterns and Cellular Localization
 
 ### Tissue-Specific Expression
-- **Placenta**: Highly expressed in placental syncytiotrophoblasts [PMID:2350438 "abundant expression of PP11 in syncytiotrophoblast"]
+- **Placenta**: Highly expressed in placental syncytiotrophoblasts [PMID:2350438; quoted from the paper, not in our copy: abundant expression of PP11 in syncytiotrophoblast]
 - **Tumor tissues**: Aberrantly expressed in various cancers, particularly ovarian carcinomas
   - 66.7% of mucinous ovarian cystadenocarcinomas express PP11 [PMID:6755403 "PP11 in 66.7%"]
   - 57.1% of serous ovarian cystadenocarcinomas express PP11 [PMID:6755403 "PP11 in 57.1%"]

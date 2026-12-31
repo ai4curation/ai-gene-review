@@ -15,7 +15,7 @@ Both clpP1 and clpP2 are essential for M. tuberculosis viability, a property tha
 
 ### Unique Heterotetradecameric ClpP1P2 Complex
 
-Unlike most bacteria that have a single ClpP forming a homocomplex, M. tuberculosis requires both ClpP1 and ClpP2 to form the active protease. Akopian et al. (2012) demonstrated: "The active ClpP protease from M. tuberculosis is a complex composed of a heptameric ClpP1 and a ClpP2 ring" [PMID:22286948, "Although each formed a tetradecameric structure in vitro, neither was active alone... only when ClpP1 and ClpP2 were mixed together did a proteolytically active complex form"]. This hetero-complex requires the dipeptide activator Z-Leu-Leu (or similar N-blocked peptides) for in vitro activation.
+Unlike most bacteria that have a single ClpP forming a homocomplex, M. tuberculosis requires both ClpP1 and ClpP2 to form the active protease. Akopian et al. (2012) demonstrated: "The active ClpP protease from M. tuberculosis is a complex composed of a heptameric ClpP1 and a ClpP2 ring" [PMID:22286948; quoted from the paper, not in our copy: Although each formed a tetradecameric structure in vitro, neither was active alone... only when ClpP1 and ClpP2 were mixed together did a proteolytically active complex form]. This hetero-complex requires the dipeptide activator Z-Leu-Leu (or similar N-blocked peptides) for in vitro activation.
 
 ### Substrate Specificity
 

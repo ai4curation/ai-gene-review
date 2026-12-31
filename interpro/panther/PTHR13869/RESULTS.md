@@ -1,0 +1,9 @@
+# PTHR13869 member placement and P0 glycosylation-site alignment
+
+Run `uv run python interpro/panther/PTHR13869/profiles.py` from the repository root with the PANTHER 19.0 release database available to `PantherRelease`. The script reads the release tree, sequences and alignment, and queries UniProtKB by accession for names, PANTHER assignments, Pfam cross-references and annotated transmembrane features. UniProtKB is a live input. The committed tables preserve the records used for this review.
+
+The tree has 155 leaves from 23 species. `members.tsv` gives each leaf's pinned placement, deepest assessed PAINT gain, current record and residue in the aligned human MPZ Asn122 column. `subfamilies.tsv` counts leaves and features and identifies both the common ancestor and the largest exclusive clades. A blank assignment denotes a record without a corresponding PANTHER subfamily cross-reference. A missing transmembrane feature is a gap in the annotation and cannot establish a soluble protein.
+
+The cell-adhesion gain at PTN002676768 includes 21 SF21 sequences and 13 mammalian SF22 sequences. The broader plasma-membrane gain covers 144 leaves. Its SF20 daughter PTN004444569 contains 18 MPZL3 proteins. The β2 gain includes all four mammalian SF41 sequences in addition to 15 SF3 proteins. The β4 gain includes 20 SF14, three SF40 and two SF42 proteins. Among the three SF40 records, A4JYP9 has a current cross-reference to PTHR25466:SF14.
+
+`anchor-features.tsv` records the 1–29 signal peptide and glycosylated precursor Asn122 on UniProtKB P25189. The human glycosylation feature is assigned by similarity. The script maps that site to the release alignment only after checking the human sequence and an unambiguous embedding. Asparagine occurs in all 22 SF7 sequences and also in all sampled SF19, SF20 and SF21 sequences. An aligned asparagine alone does not demonstrate glycosylation, extracellular exposure or homophilic adhesion.

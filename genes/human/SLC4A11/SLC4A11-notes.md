@@ -21,8 +21,7 @@ differently by different groups:
    gene name NaBC1 and the Rhea catalytic-activity line in UniProt
    (tetrahydroxoborate + 2 Na+). The human borate activity has since been
    **disputed** by other groups.
-   [PMID:31273259 "Although plant SLC4A11 orthologs can transport borate, the
-   report that human SLC4A11 can, has been disputed"].
+   [source: PMID:31273259 "Although plant SLC4A11 orthologs can transport borate27, the report that human SLC4A11 can28, has been disputed21,22."].
 
 2. **Electrogenic water-flux permease** (Casey group, 2013). SLC4A11 facilitates
    osmotic water movement at ~half the unitary rate of AQP1, uncoupled from

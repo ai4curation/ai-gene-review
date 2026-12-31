@@ -24,7 +24,6 @@ The broad signal-transduction IBA remains as non-core evidence, with its verifie
 
 The three plasma-membrane annotations are retained as non-core. This aligns the supported precursor locations with the extracellular/cell-surface core; it does not reject membrane localization. The axon source concern is a SUSPECTED UniProt CHECK, preserving the distinct rat and mouse citation chains in the evidence record. No corrected compartment or universal mapping error is asserted.
 
-[PMID:16039564, Figure 4D–H, "no gold particles were detected
-in the axon"]. Original-paper access and the abstract-only cache remain distinguished in the source guide.
+[PMID:16039564, Figure 4D–H; quoted from the paper, not in our copy: no gold particles were detected in the axon]. Original-paper access and the abstract-only cache remain distinguished in the source guide.
 
 The previous validator warning was: `Inconsistent review actions for term GO:0005886 (plasma membrane): ACCEPT (IEA, ISS); KEEP_AS_NON_CORE (IDA)`. It came from `validation/validator.py` (`inconsistent_review_actions`), separately from the action-consistency rule table. Its original output and the prior DRAFT history are preserved; status must be recomputed after applying this follow-up.

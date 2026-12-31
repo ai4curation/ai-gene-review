@@ -13,7 +13,7 @@ UniProt: P35632 (AP3_ARATH), At3g54340. 232 aa MIKC-type MADS-box transcription 
 AP3 is a B-class floral homeotic gene of the ABC model. Together with PISTILLATA (PI), it specifies petal (whorl 2) and stamen (whorl 3) identity. AP3 acts as an obligate heterodimer with PI; neither protein is functional alone.
 
 - Homeotic phenotype: [PMID:2535466 "in apetala3-1, petals to sepals and stamens to carpels"]. UniProt MISCELLANEOUS: "Mutations in AP3 cause transformation of petals into sepals and stamina into carpels."
-- AP3 acts later than AP2: [PMID:2535466 "the AP2 product acts at the time of primordium initiation; the AP3 product is active later"].
+- AP3 acts later than AP2: [PMID:2535466; quoted from the paper, not in our copy: the AP2 product acts at the time of primordium initiation; the AP3 product is active later].
 - AP3 + PI sufficient for B function: UniProt cites PubMed:8565821 (Krizek & Meyerowitz 1996) "The Arabidopsis homeotic genes APETALA3 and PISTILLATA are sufficient to provide the B class organ identity function." (title).
 
 ## Obligate heterodimerization with PI (central to function)

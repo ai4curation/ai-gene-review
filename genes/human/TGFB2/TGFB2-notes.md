@@ -41,7 +41,7 @@ present it for high-affinity type II binding and signalling:
 - [PMID:10092230 "The type III receptor (TBRIII) lacks a recognizable signaling domain and has no clearly defined role in TGF-beta signaling."] and TBRIII "plays an essential, nonredundant role in TGF-beta signaling" for TGFB2-driven endocardial transformation.
 - An alternatively spliced type II receptor (TbetaRII-B) can bind TGFB2 independently of betaglycan, in cells of bone origin
   [PMID:11157754 "TbetaRII-B, an alternatively spliced variant of the TGF-beta type II receptor, is a TGF-beta2 binding receptor, which mediates signalling via the Smad pathway in the absence of any TGF-beta type III receptor (TbetaRIII)."]
-- Betaglycan presents ligand: [PMID:23826237 "Many TGF-\u03b2 family members bind to TGFR-3 first, and this interaction subsequently facilitates the formation of a ternary signaling complex between the growth factor and the receptors TGFR-1 and TGFR-2."]
+- Betaglycan presents ligand: [source: PMID:23826237 "Many TGF-β family members bind to TGFR-3 first, and this interaction subsequently facilitates the formation of a ternary signaling complex between the growth factor and the receptors TGFR-1 and TGFR-2."]
 
 Because TGFBR3/betaglycan is a non-signalling co-receptor (lacks a signaling domain) that presents the
 ligand, the GO:0034714 type III receptor binding rows are KEEP_AS_NON_CORE, NOT modified to receptor ligand

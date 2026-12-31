@@ -54,9 +54,7 @@ are cached under `publications/`.
   ovulation and contracts the follicle wall smooth muscle through EDNRA
   [PMID:16410304 "EDN2 induces follicular rupture by constricting periovulatory
   follicles"]; global and granulosa-specific knockouts impair follicle rupture
-  [PMID:24763822; PMID:28400616 "These data demonstrate that EDN2-induced
-  intraovarian contraction is a critical trigger of normal ovulation and subsequent
-  fecundity."]; oviduct contraction via ETA in rat [PMID:17535876].
+  [source: PMID:28400616 "These data demonstrate that EDN2-induced intraovarian contraction is a critical trigger of normal ovulation and subsequent fecundity."] (PMID:24763822); oviduct contraction via ETA in rat [PMID:17535876].
 - Postnatal survival: Edn2 knockout mice show growth retardation, hypothermia,
   internal starvation and emphysema [PMID:23676500 "ET-2 is critical for the growth
   and survival of postnatal mice and plays important roles in energy homeostasis,

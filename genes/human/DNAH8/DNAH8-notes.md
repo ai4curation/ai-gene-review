@@ -13,7 +13,7 @@
 
 ## Disease / phenotype
 - SPGF46, MMAF [PMID:32619401 "Dnah8-knockout male mice also presented typical MMAF phenotypes and sterility."]; independent: PMID:32681648, PMID:33704367, PMID:33611675, PMID:36308074.
-- DNAH8 and DNAH17 are interdependent: DNAH17 lost in DNAH8-mutant sperm [PMID:32619401; PMID:36308074 "In addition, expression of DNAH17, a DNAH8-associated protein, was significantly reduced in the sperm flagella of the patients with the DNAH8 mutation."], and DNAH8 lost in DNAH17-mutant sperm [PMID:31178125; PMID:41549443].
+- DNAH8 and DNAH17 are interdependent: DNAH17 lost in DNAH8-mutant sperm [source: PMID:36308074 "In addition, expression of DNAH17, a DNAH8-associated protein, was significantly reduced in the sperm flagella of the patients with the DNAH8 mutation."] (PMID:32619401), and DNAH8 lost in DNAH17-mutant sperm [PMID:31178125; PMID:41549443].
 - Non-axonemal reports (low confidence): AR regulator in prostate cancer [PMID:27363033 "we identified Dynein Axonemal Heavy Chain 8 (DNAH8) as an AR regulator"]; fetal testosterone/hypospadias in KO mice [PMID:41463044]. Not annotated.
 
 ## Annotation review decisions

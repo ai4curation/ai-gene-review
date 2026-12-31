@@ -91,9 +91,7 @@ report. No `*-deep-research-<provider>.md` file exists for this gene.
 
 ## Downstream outputs
 
-- IL-1b/IL-18 maturation and pyroptosis via caspase-1 and gasdermin D [PMID:29196474;
-  PMID:26611636 noting "ASC is not essential for GSDMD to function" but "The induction of
-  apoptosis required NLRP3 or other inflammasome receptors and ASC"].
+- IL-1b/IL-18 maturation and pyroptosis via caspase-1 and gasdermin D [source: PMID:26611636 "ASC is not essential for GSDMD to function"] (noting) (PMID:29196474) [source: PMID:26611636 "The induction of apoptosis required NLRP3 or other inflammasome receptors and ASC"] (but) (PMID:29196474).
 
 ## Inflammasome-independent and apoptotic roles (secondary, context-dependent)
 
@@ -136,8 +134,7 @@ read).
 - Core: cytosol/cytoplasm (resting), relocating to a single perinuclear speck/inflammasome on
   activation [PMID:11103777; PMID:12191486; PMID:15030775]. Nucleus is a genuine resting
   location in monocytes [PMID:19234215]. ER/mitochondria redistribution on NLRP3 activation
-  [PMID:21124315]. Golgi membrane only under HRSV infection [PMID:23229815 "Upon HRSV
-  infection, the protein is mainly located in lipid rafts in the Golgi membrane."].
+  [PMID:21124315]. Golgi membrane only under HRSV infection [source: file:human/PYCARD/PYCARD-uniprot.txt "Upon HRSV infection, the protein is mainly located in lipid rafts in the Golgi membrane."] (PMID:23229815).
 - Extracellular region / granule-lumen annotations are Reactome neutrophil-degranulation
   pathway memberships, not a primary ASC location (secondary).
 

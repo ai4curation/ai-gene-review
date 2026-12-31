@@ -347,10 +347,38 @@ product take part in this process?
 - Argue from the biology instead. "The knockout phenotype is an indirect consequence of X" is a
   reason; "the qualifier records an indirect role" is not.
 
+**The participation test.** Ask whether the gene product itself does part of the work of the
+process. Apply it to every process row, whatever its evidence code or current action:
+
+- **It performs a step, or forms a structure a step needs: keep the row** (`ACCEPT` if core,
+  otherwise `KEEP_AS_NON_CORE`).
+- **It supplies a cofactor or carrier that the process recycles: keep the row**, normally
+  `KEEP_AS_NON_CORE`. *E. coli* GalU makes the UDP-glucose that GalT uses and the Leloir pathway
+  (`GO:0033499`) regenerates each turn. This goes further than "Do not add what curators
+  deliberately declined to add", below, where the gene product *is* the cofactor. It applies to
+  existing rows and is not grounds for a `NEW` one.
+- **It supplies a precursor or nutrient that the process uses up: `MARK_AS_OVER_ANNOTATED`.**
+  *Arabidopsis* GLCAK1 makes a sugar precursor and assembles no wall polymer, so `GO:0042546`
+  cell wall biogenesis overstates it.
+- **It only regulates the process: `MODIFY` to the "regulation of" term**, where GO has one.
+  *Arabidopsis* MAX2 limits auxin transport and moves no auxin, so `GO:0009926` auxin polar
+  transport becomes `GO:2000012`. This is a lateral correction, so the replacement need not be a
+  descendant. If GO has no suitable term, use `MARK_AS_OVER_ANNOTATED` and say which is missing.
+  A signal, receptor or transcription factor does part of the work of the signalling, response
+  or developmental process that the row's term names, and that row is kept; a downstream process
+  it only regulates is not.
+
+A phenotype that is only a distant consequence of losing the gene, or a screen hit with no
+known mechanism, shows necessity and not participation: `MARK_AS_OVER_ANNOTATED`. A direct
+defect in the process itself can support the row while the gene's exact step is still unknown;
+say in `reason` that the step is unknown. "Do not add what curators deliberately declined to
+add" works through the cases where the gene product is itself a scaffold, cofactor or substrate.
+
 `negated: true` and `qualifier: contributes_to` still change what a row claims and must be
 respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
-does not drive the action. This is a maintainer ruling (2026-12-28). Reviews merged before it are not
-retroactively defective; fix such reasoning when a review is revisited.
+does not drive the action. This is a maintainer ruling (2026-12-28; participation test added
+2026-12-30). Reviews merged before it are not retroactively defective; fix such reasoning when
+a review is revisited.
 
 ### ND annotations: reward adherence to the evidence-code guideline
 
@@ -924,7 +952,8 @@ wraps. If `just fetch-gene` or a re-run deep-research file changes a source so t
 no longer matches, re-quote the new text in the same change.
 
 **A quote nothing can check is an error**, in every kind of file, and so is a quote that
-names no source. There is no list of
+names no source. A `supported_by` entry without a quote must still name its source, and a
+`file:` or `Reactome:` source must exist. There is no list of
 known failures and no prefix that is skipped. A term definition (`GO:`), a database page
 (`HPA:`, `PDB:`, `PROSITE:`), a `PMC:` id or a bare accession has no cached text here:
 quote the paper or record behind it, or leave `supporting_text` out and keep the
@@ -933,7 +962,13 @@ checked; a reference PubMed has deleted needs a `reference_review.replacement`, 
 title is then checked against the replacement.
 
 The same checks apply to every other YAML kind that carries quotes: modules,
-family reviews, GO-CAM reviews, rules and projects. `just validate-quotes`
+family reviews, GO-CAM reviews, rules, projects, and the evidence files kept beside a
+gene or family review. A quote always goes in `supporting_text` with its `reference_id`
+(`schema/evidence.yaml`), never under a key of its own such as `quote` or `excerpt`, which
+nothing checks. The one exception is a database row or a set of fields that you joined
+yourself, which is not a run of text in any source: put it under a key that starts with
+`transcribed_` (`transcribed_record`). It is not evidence for a claim, and a sentence copied
+from a record is never one: cache the record and quote it. `just validate-quotes`
 (`src/ai_gene_review/validation/quote_check.py`) finds every `supporting_text`,
 whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
@@ -943,6 +978,17 @@ any file that others cite. It also checks that each recorded reference `title` i
 cited paper's own title: copy it from `publications/`, never write it from memory.
 Quotes from a web page (`url:`) are checked against the copy in `publications/`; commit
 that copy with the quote.
+
+**Quotes in markdown.** In project pages and gene notes, write a quote as
+`[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt
+(leave out a passage with `...`). This is the marker linkml-reference-validator uses for
+markdown reports. `just validate-quotes` checks every marker in `projects/**/*.md`, and
+there the older `[PMID:12345 "words"]` form is an error. Quoted text without a marker is not
+checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
+your own emphasis inside the quote (keep it outside), and a title that matches only because
+the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`. In
+gene notes every marker is checked too, but the older form is still allowed until all notes
+have been moved.
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
@@ -1529,7 +1575,7 @@ body file first.
 
 * NEVER guess identifiers for terms, genes, publications. Always use the relevant tools or MCPS, or look them up in derived files.
 * Use YAML, not TSV, for any structured data file you author (project tables, proposal lists, curated records). TSVs produced by deterministic pipelines (e.g. `GENE-goa.tsv`, PAINT `*-paint.tsv`) are inputs and stay as they are.
-* For files `<GENE>-notes.md`, use literature deep search, and always record provenance for assertions, e.g `[PMID:12345 "<supporting text>"]`
+* For files `<GENE>-notes.md`, use literature deep search, and always record provenance for assertions, e.g. `[source: PMID:12345 "<exact words>"]`
 
 ## Support code
 

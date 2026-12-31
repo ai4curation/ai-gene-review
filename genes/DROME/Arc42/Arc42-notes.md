@@ -62,8 +62,7 @@ PMID:40519079 (Geronazzo et al. 2025, G3 Bethesda; "Characterizing fatty acid ox
 Drosophila"; full text available):
 
 - CRISPR-Cas9 frameshift knockout of Arc42 (8 bp deletion, exon 2, predicted loss of function)
-  [PMID:40519079 Table 4 "Arc42 / ACADS / 8 bp deletion, predicted frameshift / Elevated C4
-  acylcarnitine"].
+  [source: PMID:40519079 "Arc42 ACADS 8 bp deletion, predicted frameshiftElevated C4 acylcarnitine"] (Table 4).
 - Homozygous Arc42 mutants show elevated C4 (butyrylcarnitine), the SCAD-deficiency signature,
   exacerbated by starvation [PMID:40519079 "C4 was elevated in the homozygous Arc42 mutant flies,
   and this elevation was exacerbated in the starved condition, as expected"].

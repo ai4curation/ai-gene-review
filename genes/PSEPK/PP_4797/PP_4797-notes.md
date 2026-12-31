@@ -10,8 +10,7 @@ protein as alternative ribosome-rescue factor A (ArfA)
 [file:PSEPK/PP_4797/PP_4797-uniprot.txt, "DR   Pfam; PF03889; ArfA; 1."].
 
 The sole GOA annotation, rescue of stalled cytosolic ribosome, is transferred
-from that ArfA domain [file:PSEPK/PP_4797/PP_4797-goa.tsv,
-"GO:0072344\trescue of stalled cytosolic ribosome"]. PP_4797 should therefore
+from that ArfA domain [file:PSEPK/PP_4797/PP_4797-goa.tsv: GO:0072344\trescue of stalled cytosolic ribosome]. PP_4797 should therefore
 be treated as an ArfA-like ribosome-rescue protein and excluded from the
 protein-lipoylation module. Its misleading name and proximity to lipA/lipB make
 it a useful diagnostic member of the ppu00785 batch.

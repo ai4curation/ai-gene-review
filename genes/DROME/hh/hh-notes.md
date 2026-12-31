@@ -28,10 +28,7 @@ autolysis", LIPID 85 "N-palmitoyl cysteine", LIPID 257 "Cholesterol glycine este
 The 25 kDa C-terminal domain performs an intramolecular cleavage coupled to cholesterol
 transfer:
 
-> [PMID:9335337 "The approximately 25 kDa carboxy-terminal domain of Drosophila Hedgehog
-> protein (Hh-C) possesses an autoprocessing activity that results in an intramolecular
-> cleavage of full-length Hedgehog protein and covalent attachment of a cholesterol moiety
-> to the newly generated amino-terminal fragment."]
+> [source: PMID:9335337 "The approximately 25 kDa carboxy-terminal domain of Drosophila Hedgehog protein (Hh-C) possesses an autoprocessing activity that results in an intramolecular cleavage of full-length Hedgehog protein and covalent attachment of a cholesterol moiety to the newly generated amino-terminal fragment."]
 
 That paper is a crystal structure of the *Drosophila* domain, with active-site residues
 identified and probed by mutagenesis [PMID:9335337 "Residues in the Hh-C17 active site
@@ -91,12 +88,8 @@ review asked has an answer consistent with the annotation.
 Vertebrate SHH binds PTCH1 directly. In the fly, Patched alone was never shown to bind
 Hh; the receptor is a two-component affair:
 
-> [PMID:20048000 "We demonstrate that Ihog interacts directly with Ptc, is required for
-> presentation of Ptc on the cell surface, and that Ihog and Ptc are both required for
-> high-affinity Hh binding."]
-> [PMID:20048000 "On the basis of their joint roles in ligand binding, signal
-> transduction, and receptor trafficking, we conclude that Ihog and Ptc together
-> constitute the Drosophila Hh receptor."]
+> [source: PMID:20048000 "We demonstrate that Ihog interacts directly with Ptc, is required for presentation of Ptc on the cell surface, and that Ihog and Ptc are both required for high-affinity Hh binding."]
+> [source: PMID:20048000 "On the basis of their joint roles in ligand binding, signal transduction, and receptor trafficking, we conclude that Ihog and Ptc together constitute the Drosophila Hh receptor."]
 
 Ihog binds Hh through the first of its two fibronectin type III repeats [PMID:16630821
 "The first of two extracellular fibronectin type III (FNIII) domains of the Ihog protein
@@ -133,8 +126,7 @@ inherit the same statement through the UniProt SUBCELLULAR LOCATION lines ("Nucl
 embryonic stage 10 and then at stage 11 shifts to the cytoplasm"). The paper's own
 abstract says what was observed:
 
-> [PMID:1280560 "This RNA is localized predominantly within nuclei until stage 10, when
-> the localization becomes primarily cytoplasmic."]
+> [source: PMID:1280560 "This RNA is localized predominantly within nuclei until stage 10, when the localization becomes primarily cytoplasmic."]
 
 That is the *hh transcript*, not the Hh protein; the paper is a molecular-organisation and
 in-situ expression study and reports no anti-Hh antibody data. A protein with a cleaved

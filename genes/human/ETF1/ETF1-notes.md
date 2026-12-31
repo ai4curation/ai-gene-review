@@ -16,9 +16,7 @@ recognizes UAA/UAG/UGA and induces peptidyl-tRNA hydrolysis [PMID:16777602
 "Whereas eRF1 recognizes all three termination codons and induces hydrolysis of
 peptidyl tRNA"]. Cryo-EM of mammalian termination complexes resolves eRF1 at
 each stop codon in the A site and explains the sequence-specific mRNA
-recognition [PMID:26245381 "Here we present cryo-electron microscopy (cryo-EM)
-structures at 3.5-3.8 A resolution of mammalian ribosomal complexes containing
-eRF1 interacting with each of the three stop codons in the A-site"]; older
+recognition [source: PMID:26245381 "Here we present cryo-electron microscopy (cryo-EM) structures at 3.5-3.8 Å resolution of mammalian ribosomal complexes containing eRF1 interacting with each of the three stop codons in the A-site."]; older
 photocrosslinking measured much tighter eRF1 binding at stop codons than at
 sense codons [PMID:12909007 "Considering the KD values obtained for the stop,
 s4UGG and sense codons (approximately 0.06 microM, 0.45 microM and 2.3 microM,

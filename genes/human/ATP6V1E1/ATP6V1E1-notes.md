@@ -10,7 +10,7 @@
 
 ATP6V1E1 encodes the E subunit of the V1 peripheral sector of the vacuolar-type H+-ATPase (V-ATPase). Subunit E, together with subunit G, forms the three peripheral stalks that hold the catalytic head fixed relative to the membrane-embedded V0 domain during rotation.
 
-[PMID:33065002 "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"]
+[source: file:human/ATP6V1E1/ATP6V1E1-uniprot.txt "The V1 complex consists of three catalytic AB heterodimers that form a heterohexamer, three peripheral stalks each consisting of EG heterodimers, one central rotor including subunits D and F, and the regulatory subunits C and H"] (PMID:33065002)
 
 [PMID:32001091 "V-ATPases are membrane-embedded protein complexes that function as ATP hydrolysis-driven proton pumps. V-ATPases are the primary source of organellar acidification in all eukaryotes, making them essential for many fundamental cellular processes."]
 

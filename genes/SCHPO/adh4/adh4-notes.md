@@ -1,7 +1,7 @@
 # adh4 (SPAC5H10.06c, UniProt Q09669) notes
 
 ## Identity
-- Iron-activated group III ADH family [UniProt:Q09669 "Belongs to the iron-containing alcohol dehydrogenase"], ortholog of S. cerevisiae ADH4; PANTHER PTHR11496:SF102. UniProt gives Zn2+ cofactor by similarity only.
+- Iron-activated group III ADH family [source: file:SCHPO/adh4/adh4-uniprot.txt "Belongs to the iron-containing alcohol dehydrogenase"], ortholog of S. cerevisiae ADH4; PANTHER PTHR11496:SF102. UniProt gives Zn2+ cofactor by similarity only.
 - Transcript induced by zinc deficiency (UniProt, PMID:18203864, not cached).
 
 ## Mitochondrial ethanol oxidation

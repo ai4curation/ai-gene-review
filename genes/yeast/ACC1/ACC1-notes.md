@@ -1,6 +1,6 @@
 # ACC1 (YNR016C, Q00955) notes
 
-- Cytosolic acetyl-CoA carboxylase, EC 6.4.1.2; single multifunctional polypeptide with BC, BCCP and CT domains [UniProt:Q00955 "Carries out three functions: biotin carboxyl carrier protein, biotin carboxylase and carboxyltransferase"].
+- Cytosolic acetyl-CoA carboxylase, EC 6.4.1.2; single multifunctional polypeptide with BC, BCCP and CT domains [source: file:yeast/ACC1/ACC1-uniprot.txt "Carries out three functions: biotin carboxyl carrier protein, biotin carboxylase and carboxyltransferase"].
 - acc1 mutants lack ACC activity and need saturated C14-C16 fatty acids [PMID:6103540 "The mutant is deficient in de novo biosynthesis of long-chain fatty acids and specifically requires a saturated fatty acid of chain length 14-16 C atoms for growth"]; acc1-167 is a biotin carboxylase domain lesion [PMID:6103540 "acc1-167 contains a structural gene mutation in the biotin carboxylase domain"].
 - One polypeptide carries both partial activities [PMID:6108218 "acc1 is a cluster gene coding for a multifunctional protein harboring both acetyl-CoA carboxylase component enzyme activities on the same polypeptide chain"].
 - Essential even with fatty-acid supplementation (VLCFA / nuclear envelope role) [PMID:8098706 "acetyl-CoA carboxylase activity is essential for a process other than de novo fatty acid synthesis"]; [PMID:26458104 "ScACC is crucial for the production of very-long-chain fatty acids and the maintenance of the nuclear envelope"].

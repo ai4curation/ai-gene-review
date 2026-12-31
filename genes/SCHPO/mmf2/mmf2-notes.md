@@ -43,7 +43,7 @@
    RidA proteins hydrolyze the reactive enamine 2-aminoacrylate (2AA) and related
    enamines/imines (e.g. 2-iminopropanoate/2-iminobutanoate) to the corresponding
    2-oxo (keto) acids, pre-empting metabolite damage.
-   [PMID:29487232 "RidA family proteins are deaminases that hydrolyze the reactive enamine 2-aminoacrylate (2AA), and other enamine/imine substrates, to ketoacids"]
+   [source: PMID:29487232 "RidA proteins are deaminases that hydrolyze the reactive enamine 2-aminoacrylate (2AA), and other enamine/imine substrates, to ketoacids"]
    [PMID:25975565 "The Rid1, Rid2, and Rid3 subfamilies retain the conserved arginine and glutamate residues found in RidA"]
    Direct work on human RIDA confirms that a eukaryotic ortholog deaminates reactive
    enamine-imine intermediates [PMID:33916919 "We found that hRIDA was able to deaminate reactive enamine-imine intermediates"].

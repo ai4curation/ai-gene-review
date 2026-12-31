@@ -62,9 +62,9 @@ nuclease terms.
 
 ## References
 
-- PMID:28722012 — "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."
-- PMID:28663439 — "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate its nonspecific RNA degradation."
-- PMID:26763118 — "The dimer interface of the CARF domains features a conserved electropositive pocket that may function as a ligand-binding site for allosteric control of ribonuclease activity."
+- PMID:28722012 — [source: PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
+- PMID:28663439 — [source: PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate its nonspecific RNA degradation."]
+- PMID:26763118 — [source: PMID:26763118 "The dimer interface of the CARF domains features a conserved electropositive pocket that may function as a ligand-binding site for allosteric control of ribonuclease activity."]
 
 ## Drafted in
 

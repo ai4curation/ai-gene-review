@@ -35,8 +35,7 @@
 ### KNOWN (family/ortholog level; strong homology basis)
 - **SelO is a protein AMPylase (adenylyltransferase)**: transfers AMP from ATP to Ser/Thr/Tyr
   residues of target proteins. Demonstrated experimentally for the SelO family (bacterial homolog
-  crystal structure + human/yeast enzymes) [PMID:30270044 abstract, "we show
-  that the highly conserved pseudokinase selenoprotein-O (Sel / O) transfers AMP from / ATP to Ser, Thr, and Tyr residues on protein substrates (AM / Pylation)"].
+  crystal structure + human/yeast enzymes) [source: PMID:30270044 "we show that the highly conserved pseudokinase selenoprotein-O (SelO) transfers AMP from ATP to Ser, Thr, and Tyr residues on protein substrates"] (abstract).
 - **SelO localizes to mitochondria** [PMID:30270044 abstract, "SelO pseudokinases localize / to the mitochondria"; PMID:40849408, "Selenoprotein O (SelO), which is localized in the mitochondria"].
 - **SelO AMPylates redox-homeostasis proteins and is required for the oxidative-stress response**
   [PMID:30270044 abstract, "and AMPylate proteins involved in redox homeostasis. Consequently, SelO activity / is necessary for the proper cellular response to oxidative / stress"].

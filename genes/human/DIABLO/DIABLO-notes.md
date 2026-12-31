@@ -14,8 +14,7 @@
   apoptosis by binding to IAPs and preventing them from inhibiting caspases"].
 - The molecular surface is the processed N terminus. Structural work showed
   that the SMAC AVPI motif engages IAP BIR grooves and that SMAC dimerization is
-  required for strong apoptotic activity [PMID:10972280, "the amino-terminal
-  four residues of Smac/DIABLO are indispensable for its function"]. PARL
+  required for strong apoptotic activity [source: PMID:10972280 "the amino-terminal amino acids of Smac/DIABLO are indispensable for its function"]. PARL
   cleavage in mitochondria generates the mature N-terminal IAP-binding motif;
   loss of PARL maturation leaves SMAC unable to bind XIAP, while cytosolic
   cleaved SMAC rescues apoptosis in PARL-deficient cells [PMID:28288130].

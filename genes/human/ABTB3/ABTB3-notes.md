@@ -41,8 +41,7 @@ Conservative calls:
   association, but the functional localization is better captured by
   `GO:0098978 glutamatergic synapse`.
 - Mark `GO:0046982 protein heterodimerization activity` as over-annotated. It is
-  inferred from a histone-fold InterPro signature [UniProt:A6QL63 "InterPro;
-  IPR009072; Histone-fold."], whereas the direct interaction evidence maps the
+  inferred from a histone-fold InterPro signature [source: file:human/ABTB3/ABTB3-uniprot.txt "InterPro; IPR009072; Histone-fold."], whereas the direct interaction evidence maps the
   PSD-95 interaction to the C-terminal PDZ-binding motif.
 - Keep `GO:0005654 nucleoplasm` as non-core. It is HPA immunofluorescence-derived
   and does not explain the currently supported synaptic role.

@@ -13,10 +13,7 @@ is catalytically active, and it needs a family model to exist.
 ## Method
 
 Schnoes et al. [PMID:20011109] judged an enzyme annotation correct only if the sequence
-"scored sufficiently well against hand curated hidden Markov models (HMMs) to be
-considered a member of the annotated family". They found that "The majority of
-misannotations in the NR database were found to be overpredictions of these two types
-(85%, SFA + BTC)".
+[source: PMID:20011109 "scored sufficiently well against hand curated hidden Markov models (HMMs) to be considered a member of the annotated family"]. They found that [source: PMID:20011109 "The majority of misannotations in the NR database were found to be overpredictions of these two types (85%, SFA + BTC)"].
 
 `ai_gene_review.validation.enzyme_family_cutoff` applies the same test with NCBIfam
 models (the successor to TIGRFAMs). Each model carries curated trusted (TC) and noise
@@ -125,8 +122,7 @@ read a retired row. It no longer runs on retired rows.
 ### Where they disagree, and why
 
 - **pyrC′ dihydroorotase: ABOVE_TC (864.7 / 644), but REMOVE.** PyrC′ is a pseudoenzyme
-  that "lacks specific histidyl residues thought to be critical for DHOase enzymatic
-  function" [PMID:7896697]. Family membership is real; catalysis is lost. This is
+  that [source: PMID:7896697 "lacks specific histidyl residues thought to be critical for DHOase enzymatic function"]. Family membership is real; catalysis is lost. This is
   Schnoes's step 3 (functional residues), which this check does not perform. Use
   `family_residue_validator` and the [Pseudoenzymes](../../PSEUDOENZYMES.md) workflow.
 - **metXS homoserine O-acetyltransferase: ABOVE_TC, but REMOVE.** The protein passes

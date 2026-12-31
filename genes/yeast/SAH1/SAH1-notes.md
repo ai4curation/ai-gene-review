@@ -3,7 +3,7 @@
 Evidence journal (no paid deep research; built from UniProt and cached publications).
 
 ## Identity and activity
-- S-adenosyl-L-homocysteine hydrolase, EC 3.13.2.1, NAD+-binding adenosylhomocysteinase family [UniProt:P39954 "Reaction=S-adenosyl-L-homocysteine + H2O = L-homocysteine + adenosine;"].
+- S-adenosyl-L-homocysteine hydrolase, EC 3.13.2.1, NAD+-binding adenosylhomocysteinase family [source: file:yeast/SAH1/SAH1-uniprot.txt "Reaction=S-adenosyl-L-homocysteine + H2O = L-homocysteine + adenosine;"].
 - Only route for AdoHcy degradation in eukaryotes [PMID:18591246 "In eukaryotes, S-adenosyl-L-homocysteine hydrolase (Sah1) offers a single way for degradation of S-adenosyl-L-homocysteine, a product and potent competitive inhibitor of S-adenosyl-L-methionine (AdoMet)-dependent methyltransferases."].
 - Equilibrium favours synthesis in vitro; hydrolysis driven in vivo by removal of adenosine/homocysteine [PMID:18591246 "Whereas in vitro the equilibrium of the Sah1 reaction is in the biosynthetic direction"].
 

@@ -2,7 +2,7 @@
 
 ## Identity
 - Putative pyridoxal kinase, pyridoxine kinase family (PANTHER PTHR10534; Pfam PF08543 Phos_pyr_kin; InterPro IPR004625 PyrdxlKinase) [UniProt:P39988].
-- Name derives from a bud-site-selection screen (Ni & Snyder 2001, PMID:11452010, cited in UniProt) [UniProt:P39988 "Important for bud site selection"]. No GOA annotation is based on this.
+- Name derives from a bud-site-selection screen (Ni & Snyder 2001, PMID:11452010, cited in UniProt) [source: file:yeast/BUD16/BUD16-uniprot.txt "Important for bud site selection"]. No GOA annotation is based on this.
 - Paralog BUD17 (YNR027W) is also PdxK-like (not reviewed here).
 
 ## Function
@@ -13,7 +13,7 @@
 - No purified-enzyme kinetics for yeast Bud16 found; activity is inferred from homology to human PDXK (ISA, PMID:9099727) plus in vivo PLP/vitamer data.
 
 ## Localization
-- Cytoplasm and nucleus (GFP, Huh et al. 2003) [UniProt:P39988 "SUBCELLULAR LOCATION: Cytoplasm"].
+- Cytoplasm and nucleus (GFP, Huh et al. 2003) [source: file:yeast/BUD16/BUD16-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
 - Also detected in peroxisomes in a high-content imaging screen, often dual-localized [PMID:36164978].
 
 ## Pathway context
