@@ -10,6 +10,8 @@ Selected XML elements from the [version 26 entry for ENSG00000188897](https://v2
 <proteinClass source="SignalP" id="Sb" parent_id="Se" name="SignalP predicted secreted proteins"/>
 <proteinClass source="DeepSig" id="Sg" parent_id="Se" name="DeepSig predicted secreted proteins"/>
 <predictedLocation>Intracellular</predictedLocation>
+<chain chain="A" length="3266" gene="ENSG00000188897" ensembl_peptide_id="ENSP00000470478" ensembl_transcript_id="ENST00000598234"/>
+<chain chain="A" length="46" gene="ENSG00000188897" ensembl_peptide_id="ENSP00000472593" ensembl_transcript_id="ENST00000595168"/>
 <chain chain="A" length="3320" gene="ENSG00000188897" ensembl_peptide_id="ENSP00000512464" ensembl_transcript_id="ENST00000696174"/>
 ```
 
@@ -40,3 +42,29 @@ RX   PubMed=23812557; DOI=10.1194/jlr.M037093;
 DR   PANTHER; PTHR23345:SF15; VITELLOGENIN 1-RELATED; 1.
 DR   PANTHER; PTHR23345; VITELLOGENIN-RELATED; 1.
 ```
+
+## InterPro matches on human APOLTP
+
+The InterPro protein endpoint reports these nine entries on the 3,320-residue Q6ZTK2 sequence. Coordinates are 1-based and inclusive. Separate intervals denote separate matches to the same signature. [InterPro matches for Q6ZTK2](https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6ZTK2/?page_size=100)
+
+| Entry | InterPro name | Residues in Q6ZTK2 |
+| --- | --- | --- |
+| IPR001747 | Vitellogenin, middle region | 47–654 |
+| IPR001846 | von Willebrand factor, type D domain | 3067–3237 |
+| IPR011030 | Lipovitellin-phosvitin complex, superhelical domain | 298–605 |
+| IPR015255 | Vitellinogen, open beta-sheet | 618–917 |
+| IPR015816 | Vitellinogen, beta-sheet N-terminal | 48–281 |
+| IPR015817 | Vitellinogen, open beta-sheet, subdomain 1 | 618–695 |
+| IPR015819 | Lipid transport protein, beta-sheet shell | 50–297, 632–992 |
+| IPR048484 | APOLTP domain | 1079–1605 |
+| IPR063611 | Vitellogenin, N-terminal domain | 50–267 |
+
+## PANTHER subfamily roots
+
+For each PTHR37860 subfamily in release 19.0, the root is the node that carries its label and whose parent has another label or is absent. The counts give leaves assigned to the subfamily and all leaves under its root, respectively. SF2 and SF3 are nested under the SF1-labelled family root. [PANTHER release files](https://data.pantherdb.org/ftp/sequence_classifications/)
+
+| Subfamily | Tree node | Persistent node | Assigned leaves | All descendant leaves |
+| --- | --- | --- | ---: | ---: |
+| PTHR37860:SF1 | AN0 | PTN005119214 | 2 | 18 |
+| PTHR37860:SF2 | AN3 | PTN008446388 | 14 | 14 |
+| PTHR37860:SF3 | AN30 | PTN009162240 | 2 | 2 |
