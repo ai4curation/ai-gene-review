@@ -184,11 +184,28 @@ its length in the abstract. The human, rat and rabbit apoA-I assignments
 specify amyloid-beta 40. The abstract of PMID:9211985 instead details apoE
 assays, so those three apoA-I pairs remain open.
 
+### Metal specificity and product assignments
+
+The [zinc ion binding term](https://www.ebi.ac.uk/QuickGO/term/GO:0008270)
+falls under transition metal ion binding through the is_a hierarchy. The two InterPro signatures cover the copper-binding domain. Independent
+evidence for zinc comes from UniProt P05067, reference 41, and the Zn(2+)
+features at positions 183, 186 and 187. The zinc-binding study by Bush et al.
+[J Biol Chem 268, 16109–16112 (1993)](https://europepmc.org/article/MED/8344894)
+reports saturable binding in its abstract. The two metal-specific terms
+preserve distinct observations about the same precursor.
+
+Retain UNDECIDED for the seven P3(40) rows. The evidence for antimicrobial
+effects of the longer peptides does not resolve activity of the shorter chain.
+The source checks name both candidates, PRO_0000000093 and PRO_0000000092,
+because each assay needs its own product assignment.
+
 ### Inherited bibliographic headers
 
 These cached citation lines include publication dates. They are preserved
 here for provenance only. The review uses the corresponding reference IDs,
-assay locators and results for evidence.
+assay locators and results for evidence. The titles for PMID:16286452 and
+PMID:25543257 contain double quotes that the Markdown marker cannot encode.
+Their complete headers were checked directly against the cached text.
 
 - [source: PMID:11278849 "2001 Feb 20. beta -Amyloid peptide-induced apoptosis regulated by a novel protein containing a g protein activation module."]
 - [source: PMID:11724784 "Nov 27. Jun NH2-terminal kinase (JNK) interacting protein 1 (JIP1) binds the cytoplasmic domain of the Alzheimer's beta-amyloid precursor protein (APP)."]
