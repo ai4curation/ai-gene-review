@@ -10,11 +10,13 @@ Reconstitution identified a barbed-end interaction and reduced filament elongati
 
 The reconstituted protein also promotes bundling. [source: PMID:41274547 "This activity leads to filament stabilization and bundling, suggesting a dual role in filament architecture maintenance."]
 
-The primary abstract does not report the sequence boundaries of the construct or the number of the implicated basic residue. The UniProt variant record VSP_053990 removes canonical residues 1–240 from Q9Y664-2. The experiments do not establish actin binding for that isoform.
+The published Plasmid construction section identifies Addgene 100511 as the human template and describes the 1–420 construct. The plasmid record identifies human KPTN transcript NM_007059. [source: url:https://www.addgene.org/100511/ "Gene/Insert name KPTN Species H. sapiens (human) GenBank ID NM_007059"] The UniProt variant record VSP_053990 removes canonical residues 1–240 from Q9Y664-2. The experiments do not establish actin binding for that isoform.
 
 ## Cellular localization
 
 Wild-type tagged kaptin accumulates at COS-7 lamellipodia. [source: PMID:24239382 "Consistent with this, wild-type Flag-kaptin accumulated at COS-7 cell lamellipodia (Figure S3B), the subcellular regions marked by dense arrays of dynamic actin filaments in mobile fibroblasts."]
+
+The variant comparison supports a localization difference in COS-7 cells. Filament binding and bundling were measured separately in vitro. [source: PMID:24239382 "Whereas wild-type GFP-tagged kaptin (GFP-kaptin) was found to localize at F-actin-rich lamellipodia of COS-7 cells, both altered forms of kaptin displayed no F-actin association but instead accumulated at irregular perinuclear sites (Figures 3D–3F)."]
 
 The endogenous postsynaptic localization experiment used rat neurons. [source: PMID:24239382 "Coimmunostaining of primary rat hippocampal neurons at DIV24 with anti-kaptin and anti-Shank2 (Neuromab) demonstrated that the dendritic accumulations of Flag-kaptin at F-actin-rich puncta are indeed of physiological relevance and reflect the localization of endogenous kaptin at postsynapses."]
 
