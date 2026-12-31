@@ -82,6 +82,9 @@ class Atom:
     domain_ids: tuple[str, ...] = ()
     #: PANTHER tree nodes (``family.clade_nodes``) whose descendants the selector means.
     clade_node_ids: tuple[str, ...] = ()
+    #: Taxon the participant must belong to (``participant.taxon``). It narrows the
+    #: other selectors: an oracle matching by family must also check the organism.
+    taxon_ids: tuple[str, ...] = ()
 
     @property
     def gene_symbols(self) -> tuple[str, ...]:
@@ -219,6 +222,7 @@ def _atom_from_annoton(annoton: dict, namespace: str = "") -> Atom:
         family_ids=family_ids,
         domain_ids=domain_ids,
         clade_node_ids=_term_ids([(node or {}).get("term") for node in as_list(family.get("clade_nodes"))]),
+        taxon_ids=_term_ids([(participant.get("taxon") or {}).get("term")]),
     )
 
 

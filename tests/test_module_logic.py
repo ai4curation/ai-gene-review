@@ -789,6 +789,23 @@ def test_complex_units_are_atoms_and_gaps_name_the_unit():
     assert [g.path for g in gaps] == [("step", "cx", "u2")]
 
 
+def test_participant_taxon_reaches_the_atom():
+    """Two variants naming one family stay separable by the taxon of their selectors."""
+    def variant(name, taxon):
+        return {"id": name, "annotons": [{"id": f"{name}_act", "participant": {
+            "selector_type": "FAMILY", "family": {"term": {"id": "PANTHER:PTHR1"}},
+            **({"taxon": {"term": {"id": taxon}}} if taxon else {})}}]}
+
+    doc = {"module": {"id": "m", "variant_sets": [{"id": "vs", "variants": [
+        variant("bacterial", "NCBITaxon:2"), variant("eukaryotic", "NCBITaxon:2759"), variant("any", None),
+    ]}]}}
+    atoms = {atom.node_id: atom for atom in iter_atoms(compile_module(doc))}
+    assert {a.family_ids for a in atoms.values()} == {("PANTHER:PTHR1",)}
+    assert atoms["bacterial_act"].taxon_ids == ("NCBITaxon:2",)
+    assert atoms["eukaryotic_act"].taxon_ids == ("NCBITaxon:2759",)
+    assert atoms["any_act"].taxon_ids == ()
+
+
 def test_complex_without_units_stays_one_atom():
     """A complex that lists no active units keeps compiling to a single atom."""
     doc = {"module": {"id": "m", "parts": [{"node": {"id": "step", "annotons": [
