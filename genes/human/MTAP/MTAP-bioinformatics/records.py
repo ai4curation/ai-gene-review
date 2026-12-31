@@ -12,10 +12,30 @@ def fetch(url):
     return response
 
 
+def salvage_term_history():
+    url = 'https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0019509/history'
+    term = fetch(url).json()['results'][0]
+    for event in term['history']:
+        if event['category'] == 'OBSOLETION' and event['action'] == 'Added':
+            yield 'QuickGO history', ' | '.join([term['id'], term['name'], event['timestamp'], event['text']]), url
+
+    url = 'https://data.pantherdb.org/ftp/downloads/paint/19.0/2026-01-05/IBD.gaf'
+    with requests.get(url, stream=True, timeout=60) as response:
+        response.raise_for_status()
+        for line in response.iter_lines(chunk_size=128 * 1024):
+            fields = line.decode().split('\t')
+            if len(fields) >= 15 and fields[1] == 'PTN000224684' and fields[4] == 'GO:0019509':
+                yield 'PAINT 2026-01-05', ' | '.join(fields[i] for i in (1, 4, 6, 7, 13)), url
+                return
+    raise ValueError('Archived MTA salvage assertion missing from the PAINT snapshot')
+
+
 def records():
     url = 'https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0033353,GO:0071267,GO:0004645,GO:0017061'
     for term in fetch(url).json()['results']:
         yield 'QuickGO', f"{term['id']} | {term['name']} | {term['definition']['text']}", url
+
+    yield from salvage_term_history()
 
     tables = {
         'interpro2go': {'InterPro:IPR000845', 'InterPro:IPR035994', 'InterPro:IPR018099', 'InterPro:IPR010044'},
