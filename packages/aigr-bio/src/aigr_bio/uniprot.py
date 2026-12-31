@@ -134,7 +134,8 @@ class Record:
 class NoEntry(LookupError):
     """UniProtKB has no live entry under this accession.
 
-    ``reason`` is ``NOT_FOUND``, ``MERGED``, ``DEMERGED`` or ``DELETED``. ``replaced_by``
+    ``reason`` is ``NOT_FOUND``, ``MERGED``, ``DEMERGED``, ``DELETED``, or ``NO_ISOFORMS``
+    for an isoform (``P69905-1``) of an entry that has a single sequence. ``replaced_by``
     lists the entries UniProt names instead. They are reported and never followed.
     """
 
@@ -277,17 +278,21 @@ def _why_missing(accession: str, client: PoliteClient) -> NoEntry:
         if error.response.status_code != 404:
             raise
         return NoEntry(accession, "NOT_FOUND")
-    if entry["primaryAccession"] != accession:  # UniProt sent us on to another entry
-        return NoEntry(accession, "MERGED", [entry["primaryAccession"]])
     why = entry.get("inactiveReason")
-    if why is None:
+    if why:
+        return NoEntry(
+            accession,
+            why["inactiveReasonType"],
+            why.get("mergeDemergeTo", ()),
+            why.get("deletedReason", ""),
+        )
+    answered = entry["primaryAccession"]
+    if answered == accession:
         raise ValueError(f"UniProt returned no record for {accession}, but says it is live")
-    return NoEntry(
-        accession,
-        why["inactiveReasonType"],
-        why.get("mergeDemergeTo", ()),
-        why.get("deletedReason", ""),
-    )
+    # UniProt answers for an isoform under the isoform's own accession, unless the entry
+    # lists no isoforms.
+    same_entry = answered == accession.partition("-")[0]
+    return NoEntry(accession, "NO_ISOFORMS" if same_entry else "MERGED", [answered])
 
 
 def fetch(accession: str, client: PoliteClient | None = None) -> Record:
@@ -306,8 +311,10 @@ def fetch(accession: str, client: PoliteClient | None = None) -> Record:
 def fetch_many(accessions: Iterable[str], client: PoliteClient | None = None) -> dict[str, Record]:
     """The current records of many entries or isoforms, by accession, in the order given.
 
+    Accessions must be written as UniProt writes them, in upper case.
+
     Raises :class:`MissingEntries` if any has no live entry; the exception carries the
-    records that were found.
+    records that were found. Finding out why takes one more request for each.
     """
     client = client or PoliteClient()
     wanted = list(dict.fromkeys(accessions))

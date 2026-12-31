@@ -72,7 +72,7 @@ class RetryLater(requests.HTTPError):
 
 
 class CacheMismatch(RuntimeError):
-    """A file is already at the destination, but it is not a complete copy of this URL."""
+    """A file is already at the destination, but its record does not match this URL and its size."""
 
 
 def retry_after_seconds(value: str | None) -> float | None:
@@ -275,8 +275,9 @@ class PoliteClient:
             return _reuse(dest, source)
         dest.parent.mkdir(parents=True, exist_ok=True)
         record = _record_path(dest)
-        part = dest.with_name(f"{dest.name}.{os.getpid()}.part")
-        record_part = record.with_name(f"{record.name}.{os.getpid()}.part")
+        suffix = f".{os.getpid()}-{threading.get_ident()}.part"
+        part = dest.with_name(dest.name + suffix)
+        record_part = record.with_name(record.name + suffix)
 
         def read(response: requests.Response) -> Download:
             digest, size = hashlib.sha256(), 0

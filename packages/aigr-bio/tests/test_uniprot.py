@@ -150,7 +150,9 @@ def test_a_bad_file_raises_and_names_it(tmp_path: Path, text: str, problem: str)
     assert str(path) in str(caught.value)
 
 
+#: A0A0B4J2F0 lists no isoforms, so UniProt answers for A0A0B4J2F0-1 with the entry itself.
 LIVE = {"P12345", "P12345-2", "Q9ZSD4", "A0A0B4J2F0"}
+ANSWERED_AS = {"A0A0B4J2F0-1": "A0A0B4J2F0", "P29358-1": "P29358", "C0H4F3-1": "C0H4F3"}
 INACTIVE: dict[str, dict[str, Any]] = {
     "P29358": {"inactiveReasonType": "DEMERGED", "mergeDemergeTo": ["P68250", "P68251"]},
     "C0H4F3": {"inactiveReasonType": "DELETED", "deletedReason": "Deleted from source"},
@@ -173,13 +175,14 @@ class FakeUniProt:
         if parts.path.endswith("/accessions"):
             query = parse_qs(parts.query)
             start = int(query.get("cursor", ["0"])[0])
-            asked = query["accessions"][0].split(",")
+            asked = [ANSWERED_AS.get(a, a) for a in query["accessions"][0].split(",")]
             body = "".join(flat(a) for a in asked[start : start + 2] if a in LIVE)
             if start + 2 < len(asked):
                 more = url.split("&cursor=")[0] + f"&cursor={start + 2}"
                 response.headers["Link"] = f'<{more}>; rel="next"'
         else:
             accession = parts.path.rpartition("/")[2].removesuffix(".json")
+            accession = ANSWERED_AS.get(accession, accession)
             entry: dict[str, Any] = {"primaryAccession": MERGED.get(accession, accession)}
             if accession in INACTIVE:
                 entry |= {"entryType": "Inactive", "inactiveReason": INACTIVE[accession]}
@@ -230,6 +233,10 @@ def test_fetch_many_splits_long_lists(
         ("P29358", "DEMERGED", ("P68250", "P68251")),
         ("C0H4F3", "DELETED", ()),
         ("Q00000", "NOT_FOUND", ()),
+        ("A0A0B4J2F0-1", "NO_ISOFORMS", ("A0A0B4J2F0",)),
+        ("P29358-1", "DEMERGED", ("P68250", "P68251")),
+        ("C0H4F3-1", "DELETED", ()),
+        ("P12345-9", "NOT_FOUND", ()),
     ],
 )
 def test_an_accession_without_a_live_entry_raises(
@@ -247,12 +254,13 @@ def test_fetch_many_reports_what_is_missing_and_what_was_found(client: PoliteCli
     assert list(caught.value.missing) == ["Q15086", "C0H4F3"]
 
 
+@pytest.mark.parametrize("accession", ["P12345", "P12345-2"])
 def test_a_live_entry_that_uniprot_leaves_out_is_not_called_missing(
-    site: FakeUniProt, client: PoliteClient, monkeypatch: pytest.MonkeyPatch
+    client: PoliteClient, monkeypatch: pytest.MonkeyPatch, accession: str
 ) -> None:
     monkeypatch.setattr(uniprot, "parse", lambda text: [])
-    with pytest.raises(ValueError, match="says it is live"):
-        uniprot.fetch("P12345", client)
+    with pytest.raises(ValueError, match=f"no record for {accession}, but says it is live"):
+        uniprot.fetch(accession, client)
 
 
 def test_a_malformed_accession_raises_before_any_request(

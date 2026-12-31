@@ -309,6 +309,19 @@ def test_a_record_that_cannot_be_written_keeps_the_old_file(
     assert sorted(p.name for p in tmp_path.iterdir()) == ["a.txt", "a.txt.source.json"]
 
 
+def test_threads_can_download_to_the_same_path(server: Server, tmp_path: Path) -> None:
+    dest = tmp_path / "a.txt"
+    url = server.script("/a", OK)
+
+    def download(_: int) -> None:
+        PoliteClient(default_interval=0, timeout=5).download(url, dest, refresh=True)
+
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(download, range(40)))
+    assert dest.read_bytes() == b"hello"
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["a.txt", "a.txt.source.json"]
+
+
 def test_at_least_one_attempt() -> None:
     with pytest.raises(ValueError, match="max_attempts"):
         PoliteClient(max_attempts=0)

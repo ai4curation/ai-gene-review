@@ -34,7 +34,8 @@ for site in record.features("MOD_RES"):
 - A position UniProt does not know (`?`) is `None`. `exact` is false for that and for
   positions marked `<`, `>` or `?`.
 - A merged, demerged, deleted or unknown accession raises `NoEntry`, which names the
-  entries UniProt gives instead. It does not follow them. `fetch_many` raises
+  entries UniProt gives instead. It does not follow them. The same goes for isoform 1
+  of an entry that lists no isoforms: ask for the entry. `fetch_many` raises
   `MissingEntries`, which also holds the records it did find.
 - A file that is empty, cut off or does not match its own checksum raises
   `ValueError`.
