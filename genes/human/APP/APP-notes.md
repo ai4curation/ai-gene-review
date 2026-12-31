@@ -153,3 +153,91 @@ unless independent evidence supports the same pair.
 The inherited antimicrobial quotations concern longer peptides. They
 provide context for the P3(40) questions. Likewise, the apoE passage in
 PMID:9211985 leaves the apoA-I interaction unresolved.
+
+## 2026-12-31 Evidence review following PR 11314
+
+Wang and colleagues examined mouse neuromuscular junctions using antibody
+Y188. Figure 1B–C in [PMID:19726636](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757256/)
+shows APP enrichment at receptor clusters and reduced signal after deletion
+from either motor neurons or muscle. I checked the full article through
+NCBI BioC. The local abstract covers the genetic evidence. This is ortholog
+support for synaptic localization. The MGI citation to the ASIC study still
+needs an assay check.
+
+Copper-dependent trans association of purified APP and synaptic
+differentiation in mixed cultures (PMID:25122912) connect the binding event
+to adhesion. A single core entry describes this mechanism. The E1 copper
+site explains the InterPro assignment. The transition-metal row now proposes
+copper binding as a refinement. Extracellular copper binding by itself cannot
+establish control of cytoplasmic copper. The FPR2 response (PMID:11316806)
+and amyloid fibril assembly remain peptide observations outside the core.
+
+The extracellular and endosomal assignments distinguish released products
+from membrane precursor. Source checks flag uncertain reaction links
+separately. Apolipoprotein binding remains partner-specific because an
+apoE assay cannot resolve binding to each other apolipoprotein.
+
+The inherited Falcon excerpt [source: file:human/APP/APP-deep-research-falcon.md "cell adhesion"]
+describes the process. Binding is supported by the dimerization experiments.
+The apoA-I study [PMID:11297421] describes a peptide complex without naming
+its length in the abstract. The human, rat and rabbit apoA-I assignments
+specify amyloid-beta 40. The abstract of PMID:9211985 instead details apoE
+assays, so those three apoA-I pairs remain open.
+
+### Inherited bibliographic headers
+
+These cached citation lines include publication dates. They are preserved
+here for provenance only. The review uses the corresponding reference IDs,
+assay locators and results for evidence.
+
+- [source: PMID:11278849 "2001 Feb 20. beta -Amyloid peptide-induced apoptosis regulated by a novel protein containing a g protein activation module."]
+- [source: PMID:11724784 "Nov 27. Jun NH2-terminal kinase (JNK) interacting protein 1 (JIP1) binds the cytoplasmic domain of the Alzheimer's beta-amyloid precursor protein (APP)."]
+- [source: PMID:11877420 "2002 Mar 4. Tyrosine phosphorylation of the beta-amyloid precursor protein cytoplasmic tail promotes interaction with Shc."]
+- [source: PMID:16027166 "2005 Jul 18. BRI2 interacts with amyloid precursor protein (APP) and regulates amyloid beta (Abeta) production."]
+- [PMID:16286452] Nov 10. Gerstmann-Sträussler-Scheinker disease amyloid protein polymerizes according to the "dock-and-lock" model.
+- [source: PMID:17112520 "Epub 2006 Nov 9. Aluminum inhibits proteolytic degradation of amyloid beta peptide by cathepsin D: a potential link between aluminum accumulation and neuritic plaque deposition."]
+- [source: PMID:20828565 "Epub 2010 Sep 7. An aminopeptidase from Streptomyces sp."]
+- [source: PMID:24284412 "2013 Nov 27. Amyloid beta a4 precursor protein-binding family B member 1 (FE65) interactomics revealed synaptic vesicle glycoprotein 2A (SV2A) and sarcoplasmic/endoplasmic reticulum calcium ATPase 2 (SERCA2) as new binding proteins in the human brain."]
+- [source: PMID:25241761 "Oct 9. Using an in situ proximity ligation assay to systematically profile endogenous protein-protein interactions in a pathway network."]
+- [source: PMID:25959826 "2015 May 7. Quantitative interaction proteomics of neurodegenerative disease proteins."]
+- [source: PMID:26496610 "Oct 22. A human interactome in three quantitative dimensions organized by stoichiometries and abundances."]
+- [source: PMID:33961781 "2021 May 6. Dual proteome-scale networks reveal cell-specific remodeling of the human interactome."]
+- [source: PMID:35063084 "2022 Jan 20. Tau interactome maps synaptic and mitochondrial processes associated with neurodegeneration."]
+- [source: PMID:35922511 "Aug 3. A physical wiring diagram for the human immune system."]
+- [source: PMID:40205054 "Apr 9. Multimodal cell maps as a foundation for structural and functional genomics."]
+- [source: PMID:11756426 "Dec 27. Amyloid beta binds trimers as well as monomers of the 75-kDa neurotrophin receptor and activates receptor signaling."]
+- [source: PMID:15615705 "2004 Dec 21. CLAC binds to amyloid beta peptides through the positively charged amino acid cluster within the collagenous domain 1 and inhibits formation of amyloid fibrils."]
+- [source: PMID:24931469 "2014 Jun 12. Molecular basis of substrate recognition and degradation by human presequence protease."]
+- [source: PMID:25643321 "Feb 2. Structural basis for amyloidogenic peptide recognition by sorLA."]
+- [source: PMID:25897080 "2015 Apr 20. Sequential Amyloid-β Degradation by the Matrix Metalloproteases MMP-2 and MMP-9."]
+- [source: PMID:26618561 "Epub 2015 Dec 15. Direct High Affinity Interaction between Aβ42 and GSK3α Stimulates Hyperphosphorylation of Tau."]
+- [source: PMID:18805418 "Epub 2008 Sep 19. In vitro perturbation of aggregation processes in beta-amyloid peptides: a spectroscopic study."]
+- [source: PMID:19549187 "2009 Jun 22. Quenched hydrogen/deuterium exchange NMR characterization of amyloid-beta peptide aggregates formed in the presence of Cu2+ or Zn2+."]
+- [source: PMID:19754881 "2009 Sep 15. The thioflavin T fluorescence assay for amyloid fibril detection can be biased by the presence of exogenous compounds."]
+- [source: PMID:20573181 "2010 Jun 22. Progressive accumulation of amyloid-beta oligomers in Alzheimer's disease and in amyloid precursor protein transgenic mice is accompanied by selective alterations in synaptic scaffold proteins."]
+- [source: PMID:21205198 "2011 Jan 17. Lysophosphatidylcholine modulates fibril formation of amyloid beta peptide."]
+- [source: PMID:21320494 "2011 Feb 12. Lipid matrix plays a role in Abeta fibril kinetics and morphology."]
+- [source: PMID:22200570 "2011 Dec 23. Effect of N-homocysteinylation on physicochemical and cytotoxic properties of amyloid β-peptide."]
+- [source: PMID:22584060 "Epub 2012 May 11. Dimeric structure of transmembrane domain of amyloid precursor protein in micellar environment."]
+- [source: PMID:23103738 "Epub 2012 Oct 24. A comparative analysis of the aggregation behavior of amyloid-β peptide variants."]
+- [source: PMID:23353684 "2013 Jan 23. Protease-activated alpha-2-macroglobulin can inhibit amyloid formation via two distinct mechanisms."]
+- [source: PMID:23416305 "2013 Feb 15. Interaction between soluble Aβ-(1-40) monomer and Aβ-(1-42) fibrils probed by paramagnetic relaxation enhancement."]
+- [source: PMID:23603391 "2013 Apr 18. NMR characterization of the interaction of GroEL with amyloid β as a model ligand."]
+- [source: PMID:23907009 "Epub 2013 Jul 29. Isobavachalcone and bavachinin from Psoraleae Fructus modulate Aβ42 aggregation process through different mechanisms in vitro."]
+- [source: PMID:28882996 "Sep 7. Fibril structure of amyloid-β(1-42) by cryo-electron microscopy."]
+- [PMID:25543257] Dec 24. Modeling an in-register, parallel "iowa" aβ fibril structure using solid-state NMR data from labeled samples with rosetta.
+- [source: PMID:22500019 "2012 Apr 12. Amyloid β (Aβ) peptide directly activates amylin-3 receptor subtype by triggering multiple intracellular signaling pathways."]
+- [source: PMID:19660551 "2009 Aug 4. Biochemical and immunohistochemical analysis of an Alzheimer's disease mouse model reveals the presence of multiple cerebral Abeta assembly forms throughout life."]
+- [source: PMID:18602473 "2008 Jun 17. Aggregation and catabolism of disease-associated intra-Abeta mutations: reduced proteolysis of AbetaA21G by neprilysin."]
+- [source: PMID:14527950 "2003 Oct 3. Generation of the beta-amyloid peptide and the amyloid precursor protein C-terminal fragment gamma are potentiated by FE65L1."]
+- [source: PMID:29961672 "2018 Dec 21. miR-15b reduces amyloid-β accumulation in SH-SY5Y cell line through targetting NF-κB signaling and BACE1."]
+- [source: PMID:26006083 "2015 May 26. The multidrug resistance pump ABCB1 is a substrate for the ubiquitin ligase NEDD4-1."]
+- [source: PMID:16636059 "2006 Apr 24. Neprilysin-sensitive synapse-associated amyloid-beta peptide oligomers impair neuronal plasticity and cognitive function."]
+- [source: PMID:23525105 "2013 Mar 22. Transcriptional regulation of insulin-degrading enzyme modulates mitochondrial amyloid β (Aβ) peptide catabolism and functionality."]
+- [source: PMID:20974225 "Epub 2010 Oct 23. Activation of nicotinic α(7) acetylcholine receptor enhances long term potentation in wild type mice but not in APP(swe)/PS1ΔE9 mice."]
+- [source: PMID:25620700 "2015 Jan 22. A genome-wide gene-expression analysis and database in transgenic mice during development of amyloid or tau pathology."]
+- [source: PMID:18353773 "2008 Mar 19. A novel sorting nexin modulates endocytic trafficking and alpha-secretase cleavage of the amyloid precursor protein."]
+- [source: PMID:20427278 "2010 Apr 28. The novel membrane protein TMEM59 modulates complex glycosylation, cell surface expression, and secretion of the amyloid precursor protein."]
+- [source: PMID:18468999 "2008 May 9. Regulation of FE65 nuclear translocation and function by amyloid beta-protein precursor in osmotically stressed cells."]
+- [source: PMID:12805363 "2003 Jun 12. Autosomal recessive hypercholesterolemia protein interacts with and regulates the cell surface level of Alzheimer's amyloid beta precursor protein."]
+- [source: PMID:18509662 "2008 May 29. Close association of water channel AQP1 with amyloid-beta deposition in Alzheimer disease brains."]
