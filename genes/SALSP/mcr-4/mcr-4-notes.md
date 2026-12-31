@@ -150,3 +150,10 @@ substituted phosphate groups" (EC 2.7.8.-, verified live and non-obsolete agains
 2026-12-27), replacing `proposed_molecular_function`, with the specific term request unchanged in
 `proposed_new_terms`. `GO:0016780` is genuinely true of this protein, which is what the project's
 per-gene FIT test asks. The reasoning is set out in full in `genes/ECOLX/mcr-1/mcr-1-notes.md`.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

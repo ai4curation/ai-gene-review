@@ -99,3 +99,10 @@ the *erm* entries is a gap rather than a convention, and the `NEW` rows on them 
 basis. (The reverse case is the lipid A modifiers — EptA, EptB, ArnT, all four MCR entries — where
 the term is absent across the whole cohort; see the mcr notes files for why that one is read
 differently.)
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

@@ -80,3 +80,10 @@ No metal-binding row, although FosA needs Mn2+ and a monovalent cation and the l
 Glu113 are known for the characterised enzyme. This accession's record carries no metal feature and the
 residues have not been checked against its sequence, so the point is a question and an experiment, not
 an annotation.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

@@ -143,3 +143,10 @@ other substituted phosphate groups" (EC 2.7.8.-, verified live and non-obsolete 
 every review in this slice now answers the question the same way. The deciding argument was internal
 consistency rather than the merits of either convention: `rmt` and `erm` already follow the FIT test in
 this same PR, and a slice applying two conventions to one question is worse than either alone.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

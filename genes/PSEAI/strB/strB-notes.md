@@ -115,3 +115,10 @@ the same curator rather than as a second defect claim.
 `requested_change` also moved from `DELETE_VALUE` to `CHECK`. The explanation already argued that a
 curator should confirm the family's membership split before the mapping is changed, which is a CHECK;
 and deleting the value outright would strip the term from the producer members for which it is correct.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

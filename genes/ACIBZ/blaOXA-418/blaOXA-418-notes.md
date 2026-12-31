@@ -78,3 +78,10 @@ The project's spot review flagged `GO:0008800` over-reach to distant homologs th
 generically as "Penicillin-binding protein transpeptidase domain-containing protein". These three are
 **not** that case: UniProt names them as OXA β-lactamases, and the curated NCBIfam class D model
 matches. The warning is about generic PBP-named environmental homologs, and it does not apply here.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

@@ -63,3 +63,10 @@ the metal identity, rather than `MODIFY`ing to a metal term the evidence does no
 Prokaryote, so the eukaryotic cytoplasm policy does not apply and the term is never `TOO_GENERAL` here.
 The compartment is also where the activity has to happen: fosfomycin is taken up into the cytoplasm and
 its target MurA is cytoplasmic, so the drug must be intercepted there.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.

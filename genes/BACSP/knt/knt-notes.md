@@ -94,3 +94,10 @@ fits at all. `GO:0034068` "aminoglycoside nucleotidyltransferase activity" is tr
 and non-obsolete against QuickGO on 2026-12-27. This is the `ereB`/`tetX`/`fosB` pattern and the
 corpus majority; the same flip was applied across the seven reviews in this slice that had used
 `proposed_molecular_function`, so the slice no longer answers one question two ways.
+
+## Addendum: deep research
+
+A working provider exists for this repo — `just deep-research-claude-code <organism> <GENE>` — which
+was not used when this review was finalised. Per the coordinator's call, already-pushed reviews are not
+retrofitted (CLAUDE.md says to generate *missing* research rather than regenerate over existing output),
+and backfilling is being raised separately. Recorded here so the gap is visible rather than silent.
