@@ -37,14 +37,6 @@ with compound-inactivating variants [source: PMID:27653382 "Each patient carried
 homozygous truncating PIEZO2 variant in three siblings with proprioception and
 touch-sensation deficits [source: PMID:27607563 "These siblings also displayed deficits in proprioception and touch sensation"].
 
-The renal blood-flow row is newer and context-specific. Hill et al. 2026
-localized Piezo2 to mouse juxtaglomerular and mesangial cells, showed that
-cells of the renin lineage have mechanically activated currents, and found that
-Piezo2 loss dysregulates JG-cell calcium oscillations and renin
-[source: PMID:41349545 "PIEZO2 is expressed in renin-producing juxtaglomerular granular cells"].
-This supports a kidney baroreceptor context, but it is not the conserved core
-somatosensory function.
-
 The hair-cell stereocilium and cuticular-plate rows come from Lee et al. 2024,
 which reported Pz1/Pz2 signal at stereocilia and cuticular plate membranes and
 argued that Piezo channels may be components of the hair-cell MET complex
@@ -65,3 +57,9 @@ tested proprioception [source: PMID:27653382 "the PIEZO2-deficient patients iden
 sustained-firing experiments in the module are mouse experiments.
 
 [Muscle spindle stretch module](../../../modules/piezo2_muscle_spindle_stretch.yaml)
+
+## Renal blood-flow detection
+
+Hill et al. observed smaller juxtaglomerular calcium oscillations and elevated plasma renin after renin-lineage Piezo2 deletion in mice. Ren1c-Cre also reaches efferent arteriolar cells. Their human kidney experiment detected PIEZO2 and PDGFRB transcripts in the cortex. It provides evidence for expression in the tissue. [Hill et al., Figures 3, 4 and S3](https://doi.org/10.1016/j.cell.2025.11.013)
+
+Nagalakshmi et al. found comparable basal renin in Ren1d-Cre mutants and controls. In a separate experiment, they deleted Piezo2 in adult juxtaglomerular cells with inducible Akr1b7-Cre and constricted the aorta between the renal arteries. Mutants retained the renal renin response to the pressure difference at 72 hours. That endpoint leaves open an earlier effect on calcium. The drivers and readouts differ across the studies. Neither experiment identifies the amount of arteriolar blood flow as the specific input to PIEZO2 in juxtaglomerular cells. The mouse evidence therefore falls short of the human GO:0002000 transfer. [Nagalakshmi et al., Figures 2 and 4](https://doi.org/10.1042/CS20242089) · [GO:0002000](https://www.ebi.ac.uk/QuickGO/term/GO:0002000)
