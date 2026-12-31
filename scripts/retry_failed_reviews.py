@@ -678,9 +678,9 @@ def row_group(row):
         return "PR lookup diagnostics"
     if ": skipped;" in row:
         return "Skipped"
-    if ": error (" in row or row.startswith((
+    if ": error (" in row or row.startswith(
         ("Discovery failed", "PR lookups failed", "Issue lookups failed")
-    )):
+    ):
         return "Errors"
     return "Notices"
 

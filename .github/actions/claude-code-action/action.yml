@@ -24,6 +24,10 @@ inputs:
     description: "File to save Claude Code output to (optional)"
     required: false
     default: ""
+  timeout_minutes:
+    description: "Timeout in minutes for Claude Code execution"
+    required: false
+    default: "10"
   install_github_mcp:
     description: "Whether to install the GitHub MCP server"
     required: false
@@ -121,9 +125,12 @@ runs:
           ALLOWED_TOOLS_ARG="--allowedTools ${{ inputs.allowed_tools }}"
         fi
 
+        # Set a timeout to ensure the command doesn't run indefinitely
+        timeout_seconds=$((${{ inputs.timeout_minutes }} * 60))
+
         if [ -z "${{ inputs.output_file }}" ]; then
           # Run Claude Code and output to console
-          claude \
+          timeout $timeout_seconds claude \
             -p \
             --verbose \
             --output-format stream-json \
@@ -131,7 +138,7 @@ runs:
             ${{ inputs.allowed_tools != '' && format('--allowedTools "{0}"', inputs.allowed_tools) || '' }}
         else
           # Run Claude Code and tee output to console and file
-          claude \
+          timeout $timeout_seconds claude \
             -p \
             --verbose \
             --output-format stream-json \
