@@ -29,4 +29,6 @@ QuickGO exact-term queries (2026-12-31, `goId=GO:0110136&goUsage=exact`) returne
 
 GO:0110136 includes loss of components from an existing protein–RNA complex. Its is_a/part_of ancestors in QuickGO exclude both imported process terms, GO:0000027 and GO:0000055. The GO-CAM index on main contained no row for A0ACM8F9X5, Q12019 or Q9NU22. The tick module's factor_release step independently names this process. No individual RNA–protein contact or tick-specific release order was inferred from the GO term. [GO:0110136](https://www.ebi.ac.uk/QuickGO/term/GO:0110136)
 
-The yeast reconstitution measured release from a particle containing rRNA. It did not identify an individual factor displaced directly from RNA. That distinction matters for the molecular-function term [GO:7770106](https://www.ebi.ac.uk/QuickGO/term/GO:7770106).
+The yeast reconstitution measured release from a particle containing rRNA. It did not identify an individual factor displaced directly from RNA. The suggested question therefore asks whether midasin meets the definition of GO:7770106.
+
+On 2026-12-31, QuickGO returned GO:7770106 with the exact label “ATP-dependent protein-RNA complex displacement activity” and listed it as an active molecular-function term. QuickGO records its addition on 2026-08-17, after the 2026-07-26 GO release used by the validator. The term is consequently absent from that snapshot and also has no entry in `cache/go/terms.csv`. [QuickGO term and history](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO%3A7770106/history)
