@@ -83,7 +83,7 @@ Right enzyme class, wrong substrate, cofactor, donor or reaction
 ## Status and next steps
 
 - ✅ 14/14 genes reviewed; `MODULE:fatty_acid_beta_oxidation` built.
-- ⬜ Four reviews are still `DRAFT`: HADHA, HADHB, ECHS1, HADH.
+- ⬜ Eight reviews still have validation warnings, so they compute to `DRAFT`; no row is pending.
 - ⬜ Rule on real off-length activity when a dedicated paralog exists: HADH is over-annotated; ACADM, ACADS and ACADVL are kept as non-core.
 - ⬜ Decide whether the module's hydratase step should use GO:0018812.
 - ⬜ If extended: keyword-derived substrate terms on other PPP enzymes (ZWF1); NAD vs NADP dehydrogenase pairs.

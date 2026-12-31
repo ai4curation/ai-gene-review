@@ -1,7 +1,7 @@
 ---
 title: "Enzyme Specificity Project"
 maturity: MATURE
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-31
 tags: [PIPELINE, FLAGSHIP]
 species: [CANAL, human, SACEN]
 genes: [LPL1, GND1, PHYKPL, eryCIII, ACADVL, ACAD9, ACADM, ACADS, HADHA, HADHB, ECHS1, HADH, ACAT1, ACAA2]
@@ -35,8 +35,8 @@ long-chain `GO:0016509` MARK_AS_OVER_ANNOTATED), a thiolase activity on the
 wrong subunit (HADHA `GO:0003985` REMOVE) and an activity the cited assays do
 not show (ACAT1 `cholesterol O-acyltransferase activity` REMOVE). GND1 served
 as a negative control: a coenzyme-motif script confirmed its NADP+-specific
-term. All 14 reviews exist. Ten are `COMPLETE`; HADHA, HADHB, ECHS1 and HADH
-are still marked `DRAFT`.
+term. All 14 genes are reviewed and no annotation row is pending; eight reviews
+still have validation warnings (see [Review status](#review-status)).
 
 We did this because specificity is where family-based annotation is most
 confidently wrong: the fold and even the enzyme class are right, so nothing
@@ -140,7 +140,7 @@ lost catalytic function.
 
 **UniProt**: Q5AMS2
 **Species**: CANAL
-**Status**: COMPLETE
+**Status**: reviewed
 
 **Specificity Issue**:
 - `GO:0004622` (phosphatidylcholine lysophospholipase A1) - too narrow
@@ -156,7 +156,7 @@ lost catalytic function.
 
 **UniProt**: Q8IUZ5
 **Species**: human
-**Status**: COMPLETE
+**Status**: reviewed
 
 **Specificity Issue**:
 - Classified in aminotransferase family → annotated with transaminase activity
@@ -171,7 +171,7 @@ lost catalytic function.
 
 **UniProt**: A0A1D8PFS4
 **Species**: CANAL
-**Status**: COMPLETE
+**Status**: reviewed
 
 **Specificity check (category 3, cofactor)**: `GO:0004616` (phosphogluconate
 dehydrogenase (decarboxylating) activity) is defined as the **NADP+**-dependent
@@ -207,7 +207,7 @@ biofilm-matrix proteomic detection kept as non-core.
 
 ### Mitochondrial fatty acid β-oxidation (acyl-chain-length specificity)
 
-**Species**: human · **Status**: all ten reviewed; HADHA, HADHB, ECHS1 and HADH are `DRAFT` · **Module**: `MODULE:fatty_acid_beta_oxidation`
+**Species**: human · **Status**: all ten reviewed · **Module**: `MODULE:fatty_acid_beta_oxidation`
 
 A clean, paralog-rich worked example of **substrate (acyl-chain-length)
 specificity**. The four-step β-oxidation spiral (dehydrogenase → hydratase →
@@ -284,10 +284,10 @@ The human module, its `modules/fatty_acid_beta_oxidation/RESULTS.md` and the exa
 ### Priority 1: Completed
 | Gene | Species | Issue | Status |
 |------|---------|-------|--------|
-| LPL1 | CANAL | Substrate specificity too narrow | COMPLETE |
-| PHYKPL | human | Wrong reaction mechanism | COMPLETE |
-| eryCIII | SACEN | Wrong donor: `GO:0008194` UDP-glycosyltransferase, but uses **TDP**-D-desosamine | COMPLETE |
-| GND1 | CANAL | Cofactor specificity verified (NADP+-specific `GO:0004616`, no error); keyword-derived `GO:0019521` D-gluconate over-annotation flagged | COMPLETE |
+| LPL1 | CANAL | Substrate specificity too narrow | reviewed |
+| PHYKPL | human | Wrong reaction mechanism | reviewed |
+| eryCIII | SACEN | Wrong donor: `GO:0008194` UDP-glycosyltransferase, but uses **TDP**-D-desosamine | reviewed |
+| GND1 | CANAL | Cofactor specificity verified (NADP+-specific `GO:0004616`, no error); keyword-derived `GO:0019521` D-gluconate over-annotation flagged | reviewed |
 
 **eryCIII (cofactor/donor specificity error, BGC project):** the desosaminyl transferase
 EryCIII (EC 2.4.1.278) was IEA-annotated `GO:0008194` UDP-glycosyltransferase activity, but it
@@ -298,16 +298,16 @@ would only duplicate it. See `genes/SACEN/eryCIII/`.
 ### Priority 1: Reviewed — fatty acid β-oxidation (acyl-chain-length specificity)
 | Gene | Species | Issue | Status |
 |------|---------|-------|--------|
-| ACADVL | human | Chain-length-specific MF; mouse VLCAD/P50544 regulatory transfers unresolved | COMPLETE |
-| ACAD9 | human | Long-chain dehydrogenase + complex I assembly factor | COMPLETE |
-| ACADM | human | Medium-chain-specific MF (`GO:0070991`) | COMPLETE |
-| ACADS | human | Short-chain-specific MF (`GO:0016937`) | COMPLETE |
-| HADHA | human | Generic→long-chain-specific MODIFY; C4 thiolase MF removed | DRAFT |
-| HADHB | human | Long-chain thiolase (MTP β subunit); C4 thiolase `GO:0003985` unresolved | DRAFT |
-| ECHS1 | human | General hydratase MF, with (2E)- and C4-specific child terms also accepted | DRAFT |
-| HADH | human | Short/medium MF; long-chain `GO:0016509` over-annotation flagged | DRAFT |
-| ACAT1 | human | Unsupported cholesterol O-acyltransferase and ER rows removed | COMPLETE |
-| ACAA2 | human | Straight-chain 3-ketoacyl-CoA thiolase | COMPLETE |
+| ACADVL | human | Chain-length-specific MF; mouse VLCAD/P50544 regulatory transfers unresolved | reviewed |
+| ACAD9 | human | Long-chain dehydrogenase + complex I assembly factor | reviewed |
+| ACADM | human | Medium-chain-specific MF (`GO:0070991`) | reviewed |
+| ACADS | human | Short-chain-specific MF (`GO:0016937`) | reviewed |
+| HADHA | human | Generic→long-chain-specific MODIFY; C4 thiolase MF removed | reviewed |
+| HADHB | human | Long-chain thiolase (MTP β subunit); C4 thiolase `GO:0003985` unresolved | reviewed |
+| ECHS1 | human | General hydratase MF, with (2E)- and C4-specific child terms also accepted | reviewed |
+| HADH | human | Short/medium MF; long-chain `GO:0016509` over-annotation flagged | reviewed |
+| ACAT1 | human | Unsupported cholesterol O-acyltransferase and ER rows removed | reviewed |
+| ACAA2 | human | Straight-chain 3-ketoacyl-CoA thiolase | reviewed |
 
 ### Priority 2: Pending
 | Gene | Species | Issue | Status |
@@ -371,11 +371,40 @@ Worked pair (both from the same ML-prediction paper, PMID:37963869):
 - [x] CANAL/LPL1 - Phospholipase B specificity
 - [x] human/PHYKPL - Phospho-lyase vs transaminase
 - [x] SACEN/eryCIII - TDP- vs UDP-sugar donor specificity
-- [x] human β-oxidation acyl-chain-length set, complete (ACADVL, ACAD9, ACADM, ACADS, ACAT1, ACAA2)
+- [x] human β-oxidation acyl-chain-length set (ACADVL, ACAD9, ACADM, ACADS, HADHA, HADHB, ECHS1, HADH, ACAT1, ACAA2)
 - [x] CANAL/GND1 - 6-phosphogluconate dehydrogenase (cofactor-specificity control; D-gluconate keyword over-annotation)
 
 ## Pending Reviews
-- [ ] HADHA, HADHB, ECHS1, HADH - reviewed, but `status` is still `DRAFT`
+- (none)
+
+## Review status
+
+`COMPLETE` and `DRAFT` are computed, not editorial. With no pending rows, a review is
+`COMPLETE` if validation gives no warnings and `DRAFT` if it gives any, so `DRAFT` here does
+not mean unfinished. `UNDECIDED` rows do not affect it. The result can change when a
+validation check changes. Checked on 2026-12-31:
+
+| Gene | Stored | Computed | Warnings |
+|------|--------|----------|----------|
+| ACADM, ACADVL, ACAD9, ACAT1, GND1, PHYKPL | COMPLETE | COMPLETE | none |
+| ACAA2 | COMPLETE | DRAFT | 1 protein-binding row |
+| ACADS | COMPLETE | DRAFT | 1 quote that is only an EC number |
+| eryCIII | COMPLETE | DRAFT | core process and complex terms that match no annotation row |
+| LPL1 | COMPLETE | DRAFT | 3 accepted ND rows that cite no literature search; 1 quote of an unvetted prediction |
+| ECHS1 | DRAFT | DRAFT | 3 protein-binding rows |
+| HADHA | DRAFT | DRAFT | 10 protein-binding rows; manual research file not cited |
+| HADHB | DRAFT | DRAFT | 2 protein-binding rows; 1 accepted row with no quote; a retired row whose action differs from a live row's |
+| HADH | DRAFT | DRAFT | accepted cytoplasm row; manual research file not cited; core term `GO:0004857` matches no annotation row |
+
+ECHS1, HADHA and HADHB cannot reach `COMPLETE` under the current rules. The
+[ClinGen Mendelian instructions](CLINGEN_MENDELIAN.md#curation-instructions) let them keep
+supported protein-binding rows as non-core, and validation warns about every such row.
+
+To recompute one review without changing it:
+
+```bash
+uv run ai-gene-review update-status --dry-run genes/human/HADH/HADH-ai-review.yaml
+```
 
 ## Open follow-ups
 
@@ -395,10 +424,29 @@ None of these is decided here; each needs a change to a gene review, the module 
   `core_functions` should use `GO:0018812` instead of `GO:0004300`, applying the
   bacterial module's convention. If so, also update the module's `RESULTS.md` and the
   example in `modules/README.md`, which still describe a mapping gap.
+- **Reactions listed in UniProt.** When does a listed reaction count as supported? For the
+  same (3E) hydration, the *B. subtilis* FadB review changes the electronic `GO:0004300` row
+  to `GO:0018812` and the *E. coli* FadB review accepts it. Settle this before applying the
+  bacterial convention to the human module.
+- **Stored status.** ACAA2, ACADS, eryCIII and LPL1 are stored as `COMPLETE` but compute to
+  `DRAFT`. Either clear their warnings or update the stored value.
+- **Project maturity.** Decide whether the project is `COMPLETE` once every row is reviewed,
+  or only when every review is free of warnings. It stays `MATURE` until then.
 
-Last updated: 2026-12-26
+Last updated: 2026-12-31
 
 # NOTES
+
+## 2026-12-31
+
+**Corrected how review status is described.**
+
+The 2026-12-24 correction listed HADHA, HADHB, ECHS1 and HADH as pending because their
+`status` is `DRAFT`. That was misleading: status is computed from validation warnings, and
+`DRAFT` is the right value for all four. Recomputing all 14 also showed that four reviews
+stored as `COMPLETE` have warnings. Per-gene status is now in one dated table under
+[Review status](#review-status). Three open questions were added to
+[Open follow-ups](#open-follow-ups). No review action or stored status changes.
 
 ## 2026-12-24
 
