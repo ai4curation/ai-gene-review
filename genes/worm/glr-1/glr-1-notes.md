@@ -12,3 +12,8 @@
 - GO:0007600 sensory perception (IEA/ARBA) MARK_AS_OVER_ANNOTATED: GLR-1 relays sensory input in interneurons downstream of ASH, it does not perform sensory perception.
 - Behavioral rows (learning, habituation, memory, feeding search, locomotion regulation, mechanical/osmotic responses) KEEP_AS_NON_CORE as circuit-level readouts of core synaptic function.
 - WormBase description and UniProt record verified accurate.
+
+## Revision (claude-review yellows, 2026-12-31)
+- Per-row quotes regrounded: UniProt CC SUBCELLULAR LOCATION now cited in supported_by for recycling-endosome, perikaryon, synapse, dendrite, plasma-membrane and neuron-projection rows (record_section backfilled); cell surface quotes non-permeabilized surface labelling [PMID:24356955 "Immunostaining with anti-HA-Alexa Fluor 594 antibodies of non-permeabilized neurons revealed GLR-1 puncta (surface receptors) in the cell body and neurites"]; postsynaptic density quotes the PSD sentence [PMID:22307086 "adducin is required in vivo for consolidation of changes in the PSD, and sustained increase of AMPA-type glutamate receptor (GLR-1) content in the synapses."]; ER rows quote CNI-1/GLR-1 ER colocalization; complex rows quote SOL-2 association with GLR-1 AMPAR; thigmotaxis and locomotion rows quote nose-touch/reversal assays.
+- Bitter-taste source-defect cause corrected to OVERINTERPRETED_RESULT: PMID:14988722 assayed glr-1 quinine avoidance and found no significant difference.
+- Reference findings/review_notes rewritten per paper (no boilerplate). Core locations trimmed to postsynaptic membrane + postsynaptic density membrane (plasma membrane row verdicts unchanged). No phylo run (no PANTHER cache).
