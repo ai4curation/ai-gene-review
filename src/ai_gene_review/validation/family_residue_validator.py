@@ -2060,14 +2060,30 @@ def check_control_correspondence(
     49 do not align to the site they control, and 13 of those simply repeat one of the
     anchor's own position numbers -- all five negative controls of
     ``PTHR24173#fem1_cdegron_pocket_aspartates`` are "residue 126", which is the anchor's
-    number for one of its two aspartates.
+    number for one of its two aspartates. Those five are ASB1 (S), ASB13 (M), ANKRD16
+    (H), ANKRD24 (G) and ANKRD33 (Q): five unrelated proteins at FEM1C's own 126, each
+    passing the residue check for free because anything that is not Asp "lacks the site".
+    The site's *positive* controls are sound by contrast, at 126, 131 and 133 as the site
+    description's per-protein numbers require, so the copying is specific to the negative
+    ones.
+
+    **This check does not currently catch any of those five.** Only Q9Y576 was ever
+    failed, and at a window identity of 0.43 the alignment cannot vouch for the
+    disagreement, so since ``MIN_WINDOW_IDENTITY`` rose to 0.5 it reads UNRESOLVED like
+    the other four. That is the right answer from the alignment alone -- the kelch
+    control at the same 0.43 was a false positive -- but it means the pattern above is
+    recorded here as a lead for a curator and is not something the shipped check will
+    report. Read the UNRESOLVED lines for a site whose controls all name one number.
 
     A control is compared with the site's anchor by pairwise alignment, and the outcome
     follows :mod:`residue_correspondence`: PASS when the declared position is where one
     of the site's positions lands, FAIL when it is credibly somewhere else by more than a
-    short gap explains, and UNRESOLVED when the alignment cannot place the site in this
-    protein at all -- which is a real situation for a short C-terminal motif or a SOCS
-    box, not a curation error.
+    short gap explains, and UNRESOLVED on either of two counts: the alignment cannot place
+    the site in this protein at all -- a real situation for a short C-terminal motif or a
+    SOCS box, not a curation error -- or it places it somewhere else but the window around
+    the anchor residue is too poorly aligned to vouch for that (``MIN_WINDOW_IDENTITY``).
+    The second is the commoner one, and it is why the five controls named below read
+    UNRESOLVED rather than FAIL.
 
     Both forms a control can use are checked, and ``site_residues`` is checked the more
     precisely of the two: each entry names the anchor position it answers for, so it is
@@ -2153,7 +2169,7 @@ def apply_control_baseline(
 ) -> list[ResidueCheck]:
     """Downgrade the control failures the baseline lists to UNRESOLVED.
 
-    The check is new, and four controls in the corpus already fail it. Each needs a
+    The check is new, and three controls in the corpus still fail it. Each needs a
     curator to decide what the control should say, so they are listed rather than
     rewritten to whatever one pairwise alignment suggests -- deciding a residue from a
     single alignment is the error this whole check exists to catch. Listing them keeps
@@ -2192,6 +2208,8 @@ def write_control_baseline(
         "#\n"
         "# Keyed by <family_id>#<site_id>, then <accession>:<declared position>.\n"
         "# Listed controls are reported UNRESOLVED; any other such control is a FAIL.\n"
+        "# Only a disagreement the alignment can vouch for is a failure at all, so this\n"
+        "# list holds the three that survive that test, not every disagreement.\n"
         "# Each needs a curator to decide what the control should say, which is why they\n"
         "# are listed rather than renumbered to whatever one alignment suggests.\n"
         "# This file only ever shrinks:\n"

@@ -1835,3 +1835,25 @@ def test_an_absent_region_claim_with_a_declared_position_is_reported_once():
     assert len(claimed) == 1, [str(r) for r in claimed]
     assert [r for r in _correspondence(review)
             if r.accession == "UniProtKB:LOSTC1"] == []
+
+
+def test_pruning_the_baseline_preserves_the_file_as_committed(tmp_path):
+    """The documented prune command must not quietly rewrite the file's own prose.
+
+    ``write_control_baseline`` builds the file from scratch, header included, so a
+    line hand-added to the committed copy is deleted the next time anyone runs
+    ``just residue-control-baseline --prune-control-baseline`` -- the command the
+    file itself points at, three lines below its explanation. Comparing entries
+    cannot see that; only comparing bytes can. The header carries the distinction
+    between "three disagreements exist" and "three were judged credible", which is
+    the whole point of the list, so losing it is not a cosmetic loss.
+    """
+    from ai_gene_review.validation.family_residue_validator import (
+        CONTROL_BASELINE_PATH,
+        load_control_baseline,
+        write_control_baseline,
+    )
+
+    written = tmp_path / "written.yaml"
+    write_control_baseline(load_control_baseline(), written)
+    assert written.read_text() == CONTROL_BASELINE_PATH.read_text()

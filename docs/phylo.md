@@ -212,7 +212,7 @@ In a family review, a node assessment of `TOO_DEEP`, `WRONG_NODE`, `NEEDS_PRUNIN
 | `missing_residue_evidence` | `just validate` (warning) | a propagated row is overruled as `PSEUDO_OR_SUBACTIVITY_LOSS` with neither `residue_claims` nor `residue_claims_not_applicable` |
 | `NODE_TREE_EVIDENCE` | `just validate-families` (UNRESOLVED) | a node assessment disputes a placement without quoting a tree listing |
 | `CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue claim's anchor and target positions are not opposite each other in a pairwise alignment of the two sequences. FAIL when the local alignment is credible and the discrepancy is more than a short gap explains; UNRESOLVED, with the same numbers, when it is not |
-| `CONTROL_CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue site's control declares a position that is not where the site's own positions align in that protein. UNRESOLVED when the alignment cannot place the site there at all. Pre-existing cases are listed in `conf/residue_control_baseline.yaml` |
+| `CONTROL_CORRESPONDENCE` | `just validate-families` (FAIL or UNRESOLVED) | a residue site's control declares a position that is not where the site's own positions align in that protein. UNRESOLVED when the alignment cannot place the site there at all, or when it places it elsewhere but the window around the anchor residue is too poorly aligned to vouch for that. Pre-existing cases are listed in `conf/residue_control_baseline.yaml` |
 | `CONTROL_SITE_RESIDUES` | `just validate-families` (FAIL) | a control reporting the site position by position (`site_residues`) names a position the site does not declare, states a residue that is not there, or fails what its kind claims: a positive control must carry every position it reports, a negative control must lose at least one |
 | `CONTROL_SITE_COVERAGE` | `just validate-families` (UNRESOLVED) | the positions a positive control does not declare, read off the alignment, disagree with the site or cannot be placed. Never a failure: one alignment cannot condemn a curated control |
 | `CONTROL_SITE_ABSENT` | `just validate-families` (FAIL or UNRESOLVED) | a negative control says its region is absent (`site_absent`) but the alignment places the site there: FAIL when it carries the site, UNRESOLVED when the region is present with other residues |
@@ -227,9 +227,11 @@ GOA file and has none for it.
 The rest read sequences rather than verdicts, so a failure there is a statement
 contradicted by data: `CORRESPONDENCE` on a residue claim, and `CONTROL_CORRESPONDENCE`,
 `CONTROL_SITE_RESIDUES`, `CONTROL_SITE_ABSENT` and `CONTROL_CLAIM` on a residue site's
-controls. Each falls back to UNRESOLVED wherever the alignment cannot settle the question,
-which over the committed corpus is where every disagreement sits -- 9,862 claim checks
-pass, none fail, and 75 are unresolved. `CONTROL_SITE_COVERAGE` is the exception among
+controls. Each falls back to UNRESOLVED wherever the alignment cannot settle the question, which
+over the committed corpus is where nearly every disagreement sits: 12,522 claim checks
+pass, none fail, and 94 are unresolved. On the family side three control disagreements do
+survive the credibility gate, and those are the entries in
+`conf/residue_control_baseline.yaml`. `CONTROL_SITE_COVERAGE` is the exception among
 them and is advisory by construction: it reports positions no curator declared, read off
 one alignment, which is never enough to condemn a curated control.
 

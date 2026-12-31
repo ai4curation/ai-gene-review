@@ -49,7 +49,14 @@ sits there.
 
 Both tolerances err the same way, towards "the alignment does not settle this". A
 disagreement is always reported with its numbers, so nothing is hidden by them; what they
-decide is whether it is a failure or a lead. One consequence worth knowing: a position
+decide is whether it is a failure or a lead.
+
+They are asymmetric, though, and a caller should know it: the gate is consulted only when
+the alignment *disagrees* with a declared position, so an agreement is accepted however
+poor the window is. ``PTHR46376#kelch_g248_switch1_gate``'s control O75882:470 passes on a
+window identity of 0.10, which this module would refuse to trust had it disagreed. If 0.10
+cannot refute, it should not confirm either; making a PASS require credibility would move
+many positions to UNRESOLVED and needs its own measurement before it is done. One consequence worth knowing: a position
 within ten residues of either terminus cannot reach a high window identity, because the
 window runs off the end of the protein and the missing neighbours count against it, so a
 disagreement about a terminal residue is reported rather than failed.
