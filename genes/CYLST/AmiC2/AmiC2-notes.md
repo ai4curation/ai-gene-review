@@ -23,10 +23,13 @@ Amidase_3 domains) supports transfer of the characterized AmiC2 function to K9X2
 Unlike *Nostoc/Anabaena* PCC 7120, *A. variabilis* (Q3MD47/Q3MD48) and *N. punctiforme*
 (B2J2S4/B2J2S3), which carry a **tandem AmiC1/AmiC2 amidase pair**, *C. stagnale* has this
 AmiC2 ortholog (K9X2S2) as a **standalone gene**: no adjacent AmiC1 paralog was detected, and
-**both PCC 7120 AmiC exemplars (AmiC1 and AmiC2) reciprocate to the single K9X2S2**
-[file:modules/septal_junction/RESULTS.md; not found word for word in our copy: this genome has **no tandem AmiC1** — the AmiC2 ortholog (K9X2S2) is standalone and both 7120 AmiC exemplars reciprocate to it, so the AmiC1/AmiC2 duplication appears to be a *Nostoc/Anabaena*-specific event rather than ancestral to the module]. This is an interesting comparative finding: the
-AmiC1/AmiC2 duplication appears to be a *Nostoc/Anabaena*-specific event rather than ancestral
-to the septal-junction module, and in *C. stagnale* a single AmiC likely carries out the
+**both PCC 7120 AmiC exemplars (AmiC1 and AmiC2) reciprocate to the single K9X2S2**.
+In short, this genome has **no tandem AmiC1** — the AmiC2 ortholog (K9X2S2) is standalone and both 7120 AmiC exemplars reciprocate to it.
+
+Corrected 2026-12-31: these notes first read the duplication as specific to *Nostoc/Anabaena*. *Fischerella*
+(Stigonematales) also carries both genes, so the module analysis now favours an ancestral pair with AmiC1 lost here
+[source: file:modules/septal_junction/RESULTS.md "duplication with lineage-specific AmiC1 loss** (in *Cylindrospermum* and *Chlorogloeopsis*)"].
+In *C. stagnale* a single AmiC likely carries out the
 septal-PG nanopore-drilling role that is (partly redundantly) shared between two amidases in
 PCC 7120.
 
