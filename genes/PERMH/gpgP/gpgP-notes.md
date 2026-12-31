@@ -23,16 +23,9 @@ abstract-only. The review is built from the UniProt record (fetched
 
 ### Biology
 
-- Pathway: [PMID:17189358 "The pathway for the synthesis of glucosylglycerate
-  (GG) in the thermophilic bacterium Persephonella marina is proposed based on
-  the activities of recombinant glucosyl-3-phosphoglycerate (GPG) synthase
-  (GpgS) and glucosyl-3-phosphoglycerate phosphatase (GpgP)."]
-- Substrates: [PMID:17189358 "The recombinant GpgP protein, like the M.
-  burtonii homologue, dephosphorylated GPG and mannosyl-3-phosphoglycerate (MPG)
-  to GG and mannosylglycerate, respectively, yet at high temperatures the
-  hydrolysis of GPG was more efficient than that of MPG."]
-- Quaternary structure: [PMID:17189358 "Gel filtration indicates that GpgS is a
-  dimeric protein, while GpgP is monomeric."]
+- Pathway: [source: PMID:17189358 "The pathway for the synthesis of glucosylglycerate (GG) in the thermophilic bacterium Persephonella marina is proposed based on the activities of recombinant glucosyl-3-phosphoglycerate (GPG) synthase (GpgS) and glucosyl-3-phosphoglycerate phosphatase (GpgP)."]
+- Substrates: [source: PMID:17189358 "The recombinant GpgP protein, like the M. burtonii homologue, dephosphorylated GPG and mannosyl-3-phosphoglycerate (MPG) to GG and mannosylglycerate, respectively, yet at high temperatures the hydrolysis of GPG was more efficient than that of MPG."]
+- Quaternary structure: [source: PMID:17189358 "Gel filtration indicates that GpgS is a dimeric protein, while GpgP is monomeric."]
 - UniProt kinetics (ECO:0000269): KM 0.36-0.53 mM for GPG and 0.19-0.43 mM for
   MPG; Vmax 97-294 umol/min/mg with GPG versus 15.75-19.6 with MPG (70-90 C). So
   affinity is similar, turnover about 15-fold higher with GPG at 85-90 C.

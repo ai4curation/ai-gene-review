@@ -19,19 +19,14 @@ PMC1135760 or PMC210395) and QuickGO.
 ## Literature
 
 - Donald et al. 1989 cloned and sequenced the gene and expressed it in *E. coli*
-  [PMID:2507528 "The structural gene for the allosteric citrate synthase of Pseudomonas aeruginosa has been
-  cloned from a genomic library"]. The product, purified from the *E. coli* host, was active and
-  NADH-inhibited [PMID:2507528 "the proteins were identical by immunological criteria and very similar in
-  kinetics of substrate saturation and NADH inhibition"]. Activity is therefore tied to this ORF
-  [PMID:2507528 "Because the cloned gene contained only one open reading frame large enough to encode a
-  polypeptide of such a size, the three peaks must represent different forms of the same protein"].
+  [source: PMID:2507528 "The structural gene for the allosteric citrate synthase of Pseudomonas aeruginosa has been cloned from a genomic library"]. The product, purified from the *E. coli* host, was active and
+  NADH-inhibited [source: PMID:2507528 "the proteins were identical by immunological criteria and very similar in kinetics of substrate saturation and NADH inhibition"]. Activity is therefore tied to this ORF
+  [source: PMID:2507528 "Because the cloned gene contained only one open reading frame large enough to encode a polypeptide of such a size, the three peaks must represent different forms of the same protein"].
   Note that *E. coli* has its own gltA, so the activity assignment rests on separable peaks and the P.
   aeruginosa antiserum, not on a null background; UniProt and GOA nevertheless treat it as EXP and I agree.
 - Mitchell et al. 1995 purified two citrate synthases from *P. aeruginosa* itself
-  [PMID:7626013 "Two types of citrate synthase (CS) have been purified from Pseudomonas aeruginosa, a 'large'
-  form (CSI) and a 'small' form (CSII)."]; CSI is a hexamer [PMID:7626013 "CSI is a hexamer and CSII is a
-  dimer"]. CSI matches the gltA product (type I hexamer, NADH-regulated). The paper does not identify genes
-  [PMID:7626013 "It is suggested that the CS isoenzymes are products of different structural genes."], so the
+  [source: PMID:7626013 "Two types of citrate synthase (CS) have been purified from Pseudomonas aeruginosa, a 'large' form (CSI) and a 'small' form (CSII)."]; CSI is a hexamer [source: PMID:7626013 "CSI is a hexamer and CSII is a dimer"]. CSI matches the gltA product (type I hexamer, NADH-regulated). The paper does not identify genes
+  [source: PMID:7626013 "It is suggested that the CS isoenzymes are products of different structural genes."], so the
   PseudoCAP attribution of the CSI activity to PA1580 is an inference from the type I hexamer, though a
   sound one. CSII (dimer, 36.5 kDa subunit) is probably the PrpC-type 2-methylcitrate synthase, which also
   has citrate synthase activity; I did not verify that.

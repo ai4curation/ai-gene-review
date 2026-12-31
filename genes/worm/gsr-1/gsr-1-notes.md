@@ -11,11 +11,11 @@
 
 ## Key evidence
 - Activity: recombinant GSR-1 reduces GSSG with NADPH, Km 34.1 uM GSSG / 12.9 uM NADPH
-  [PMID:23593298 "The protein catalysed the reduction of GSSG by using NADPH as an electron donor."].
+  [source: PMID:23593298 "The protein catalysed the reduction of GSSG by using NADPH as an electron donor."].
   Note that both recombinant studies expressed the GSR-1b form (Q93379-2).
-- Not a thioredoxin reductase [PMID:27117030 "GSR-1b did not function as thioredoxin reductase when using either yeast TRX3 or worm TRX-2 as substrates"].
-- Dual localization by isoform [PMID:27117030 "the C. elegans gsr-1 gene encodes both mitochondrial (GSR-1a) and cytoplasmic (GSR-1b) isoforms"].
-- Cytoplasmic isoform essential for embryogenesis [PMID:27117030 "cytoplasmic GSR-1b is essential for embryonic development"].
+- Not a thioredoxin reductase [source: PMID:27117030 "GSR-1b did not function as thioredoxin reductase when using either yeast TRX3 or worm TRX-2 as substrates"].
+- Dual localization by isoform [source: PMID:27117030 "the C. elegans gsr-1 gene encodes both mitochondrial (GSR-1a) and cytoplasmic (GSR-1b) isoforms"].
+- Cytoplasmic isoform essential for embryogenesis [source: PMID:27117030 "cytoplasmic GSR-1b is essential for embryonic development"].
 
 ## Decisions
 - MF GO:0004362: ACCEPT on all four rows. GO:0016491 and GO:0016668 (InterPro IEA) are

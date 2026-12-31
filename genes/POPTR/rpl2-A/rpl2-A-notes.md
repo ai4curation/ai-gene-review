@@ -6,6 +6,6 @@
 
 ## Chloroplast rRNA contact
 
-Ahmed et al. deposited the 3.4 Å spinach 70S model as 5X8P. [PMID:28582576 "cryo-EM structure of the 70S chloroplast ribosome from spinach resolved to 3.4 Å"]
+Ahmed et al. deposited the 3.4 Å spinach 70S model as 5X8P. [source: PMID:28582576 "cryo-EM structure of the 70S chloroplast ribosome from spinach resolved to 3.4 Å"]
 
-The [coordinate analysis](rpl2-A-bioinformatics/RESULTS.md) records the closest heavy-atom pair between spinach uL2 and 23S rRNA. The assignment to poplar is inferred from the conserved uL2 family. [PMID:28582576 "as 5X8P, 5X8R and 5X8T, respectively."] [file:POPTR/rpl2-A/rpl2-A-uniprot.txt "Belongs to the universal ribosomal protein uL2 family."]
+The [coordinate analysis](rpl2-A-bioinformatics/RESULTS.md) records the closest heavy-atom pair between spinach uL2 and 23S rRNA. The assignment to poplar is inferred from the conserved uL2 family. [source: PMID:28582576 "as 5X8P, 5X8R and 5X8T, respectively."] [source: file:POPTR/rpl2-A/rpl2-A-uniprot.txt "Belongs to the universal ribosomal protein uL2 family."]

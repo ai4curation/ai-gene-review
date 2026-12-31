@@ -9,18 +9,15 @@ read), PMID:10438759 (full text cached; abstract read), PMID:10894751 (abstract 
 
 ### Literature
 
-- PMID:22844393 (Daddaoua et al. 2012): [PMID:22844393 "PtxS operates as a repressor that binds
-  to the -10 region of the target promoters and occludes RNA polymerase access"]; PtxS regulates
+- PMID:22844393 (Daddaoua et al. 2012): [source: PMID:22844393 "PtxS operates as a repressor that binds to the -10 region of the target promoters and occludes RNA polymerase access"]; PtxS regulates
   its own promoter and Pkgu/Pgad in response to 2-ketogluconate; PtxS does not bind PtoxA but
-  [PMID:22844393 "In vitro, PtxS recognises PtxR with nanomolar affinity, but this interaction
-  does not occur in the presence of 2-ketogluconate, the specific effector of PtxS."]; DNA loop
+  [source: PMID:22844393 "In vitro, PtxS recognises PtxR with nanomolar affinity, but this interaction does not occur in the presence of 2-ketogluconate, the specific effector of PtxS."]; DNA loop
   between PtxS and PtxR operators at Pkgu/Pgad.
 - PMID:10438759 (Swanson et al. 1999): PtxS-dependent gel shift of a 52-bp ptxS upstream
   fragment, lost in PAO1::ptxS and restored by complementation; ptxS-lacZ 4-5 fold higher in
   the mutant; negative autoregulation.
 - PMID:10894751 (Swanson and Hamood 2000): 14-bp palindrome TGAAACCGGTTTCA is the PtxS operator;
-  [PMID:10894751 "PtxS binding was eliminated upon the deletion of the 14-bp palindromic sequence
-  from the 52-bp fragment."]
+  [source: PMID:10894751 "PtxS binding was eliminated upon the deletion of the 14-bp palindromic sequence from the 52-bp fragment."]
 
 ### Annotation decisions
 

@@ -11,13 +11,9 @@ B2IXC7 is the **FraE ortholog** in *Nostoc punctiforme* PCC 73102 of the well-st
 least-characterized gene of the **fraC-fraD-fraE** operon in filamentous, heterocyst-forming
 cyanobacteria. In PCC 7120 the operon is constitutively expressed, and single mutants of its
 genes fragment under nitrogen deprivation and fail to grow diazotrophically despite forming
-heterocysts [PMID:20487302 "constitutively expressed as an operon together with two downstream
-genes, alr2393 (fraD) and alr2394 (fraE)"; PMID:20487302 "Single mutants of these genes showed
-filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although
-they formed heterocysts"]. The operon partners FraC and FraD localize to the intercellular septa
+heterocysts [source: PMID:20487302 "constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"] [source: PMID:20487302 "Single mutants of these genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they formed heterocysts"]. The operon partners FraC and FraD localize to the intercellular septa
 and act as structural components of the septal junction that connects adjacent cells in the
-filament [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the
-intercellular septa"]. FraE itself has little direct functional characterization; its molecular
+filament [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa"]. FraE itself has little direct functional characterization; its molecular
 classification is essentially domain-based, and no transported substrate is known.
 
 ## Orthology evidence
@@ -105,32 +101,16 @@ FraE had "little direct functional characterization". Two papers published after
 change the picture for the *Nostoc* sp. PCC 7120 ortholog (alr2394):
 
 - A 2021 study localized FraE directly and separated its role from that of FraC and FraD
-  [PMID:33846119 "Using a superfolder-green fluorescent protein (GFP) fusion, we found in this
-  study that FraE is mainly localized to the poles of the heterocysts, consistent with the
-  requirement of FraE for constriction of the heterocyst poles to form the "heterocyst neck.""].
+  [source: PMID:33846119 "Using a superfolder-green fluorescent protein (GFP) fusion, we found in this study that FraE is mainly localized to the poles of the heterocysts, consistent with the requirement of FraE for constriction of the heterocyst poles to form the ... heterocyst neck."].
   The same study measured the fraE mutant: calcein transfer was only modestly reduced
-  [PMID:33846119 "A fraE insertional mutant was impaired by 22% to 38% in transfer of fluorescent
-  calcein from vegetative cells to heterocysts."] and heterocyst-septum nanopore number was close
-  to wild type, in contrast to the near-complete loss in the fraC fraD mutant [PMID:33846119 "The
-  number of these nanopores was 76% and 6% of the wild-type number in fraE and fraC fraD mutants,
-  respectively."]. The authors' own conclusion separates FraE from the septal-junction role
-  [PMID:33846119 "Our results show that FraE is mainly involved in heterocyst maturation, whereas
-  FraC and FraD are needed for the formation of the large nanopores of heterocyst septa, as they
-  are for vegetative cell nanopores."] and places it at a different site [PMID:33846119 "FraC and
-  FraD are components of the septal junctions along the filament, whereas here we show that FraE
-  is mainly present at the heterocyst poles."].
+  [source: PMID:33846119 "A fraE insertional mutant was impaired by 22% to 38% in transfer of fluorescent calcein from vegetative cells to heterocysts."] and heterocyst-septum nanopore number was close
+  to wild type, in contrast to the near-complete loss in the fraC fraD mutant [source: PMID:33846119 "The number of these nanopores was 76% and 6% of the wild-type number in fraE and fraC fraD mutants, respectively."]. The authors' own conclusion separates FraE from the septal-junction role
+  [source: PMID:33846119 "Our results show that FraE is mainly involved in heterocyst maturation, whereas FraC and FraD are needed for the formation of the large nanopores of heterocyst septa, as they are for vegetative cell nanopores."] and places it at a different site [source: PMID:33846119 "FraC and FraD are components of the septal junctions along the filament, whereas here we show that FraE is mainly present at the heterocyst poles."].
 - A 2011 paper states unambiguously that a fraE mutant fragments, which the 2010 abstract only
-  implied through its collective phrase "Single mutants of these genes" [PMID:21819458 "In
-  Anabaena sp. strain PCC 7120, inactivation of sepJ or genes in the fraC operon (fraC, fraD and
-  fraE) produce filament fragmentation."]. The same abstract again lists only the other three
-  proteins as septal [PMID:21819458 "SepJ, FraC and FraD are cytoplasmic membrane proteins located
-  in the filament's intercellular septa that are needed for intercellular exchange of the
-  fluorescent tracer calcein (622 Da)."].
+  implied through its collective phrase "Single mutants of these genes" [source: PMID:21819458 "In Anabaena sp. strain PCC 7120, inactivation of sepJ or genes in the fraC operon (fraC, fraD and fraE) produce filament fragmentation."]. The same abstract again lists only the other three
+  proteins as septal [source: PMID:21819458 "SepJ, FraC and FraD are cytoplasmic membrane proteins located in the filament's intercellular septa that are needed for intercellular exchange of the fluorescent tracer calcein (622 Da)."].
 - A 2018 expert review confirms the membrane topology of all three operon products and, at the
-  time it was written, recorded the absence of any FraE localization [PMID:30577420 "The three
-  proteins encoded in this operon are integral membrane proteins, and FraC and FraD are septal
-  proteins"; PMID:30577420 "(Unfortunately, no information on the subcellular localization of FraE
-  is available.)"]. That second statement is superseded by the 2021 GFP fusion above and is
+  time it was written, recorded the absence of any FraE localization [source: PMID:30577420 "The three proteins encoded in this operon are integral membrane proteins, and FraC and FraD are septal proteins"] [source: PMID:30577420 "(Unfortunately, no information on the subcellular localization of FraE is available.)"]. That second statement is superseded by the 2021 GFP fusion above and is
   recorded as OVERTURNED in the review's reference findings.
 
 All of this is evidence on the PCC 7120 ortholog. **No experiment has been performed on B2IXC7 or on

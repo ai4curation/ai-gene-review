@@ -15,21 +15,14 @@ PMID:17662947, PMID:15743965 abstracts; PMID:27362352 full text).
 - UgtP (YpfP) is a processive UDP-glucose:1,2-diacylglycerol
   3-beta-D-glucosyltransferase (GT28, MGDG-synthase-like fold). Expressed in E.
   coli it made beta-(1->6)-linked di-, tri- and tetraglucosyl-DAG, and in vitro the
-  beta-monoglucosyl-DAG [PMID:9720862 "the ypfP gene codes for a new processive
-  UDP-glucose: 1,2-diacylglycerol-3-beta-D-glucosyl transferase"] and the acceptor
-  range [PMID:9720862 "This glucosyltransferase can use diacylglycerol,
-  monoglucosyl-diacylglycerol, diglucosyl diacylglycerol or triglucosyl
-  diacylglycerol as sugar acceptor"].
-- The second and later residues are added in beta-(1->6) linkage [PMID:9720862
-  "are formed by repetitive addition of a glucopyranosyl residue in beta (1-->6)
-  linkage to the product of the preceding reaction"].
+  beta-monoglucosyl-DAG [source: PMID:9720862 "the ypfP gene codes for a new processive UDP-glucose: 1,2-diacylglycerol-3-beta-D-glucosyl transferase"] and the acceptor
+  range [source: PMID:9720862 "This glucosyltransferase can use diacylglycerol, monoglucosyl-diacylglycerol, diglucosyl diacylglycerol or triglucosyl diacylglycerol as sugar acceptor"].
+- The second and later residues are added in beta-(1->6) linkage [source: PMID:9720862 "are formed by repetitive addition of a glucopyranosyl residue in beta (1-->6) linkage to the product of the preceding reaction"].
 - UniProt FUNCTION: beta-diglucosyl-DAG is the main glycolipid and the lipoteichoic
   acid (LTA) membrane anchor; UgtP uses only UDP-glucose.
 - Moonlighting: UgtP is a nutrient (UDP-glucose) sensor that localises to the
   division site and inhibits FtsZ assembly, coupling cell size to growth rate
-  [PMID:17662947 "A key component of this sensor is an effector, UgtP, which
-  localizes to the division site in a nutrient-dependent manner and inhibits
-  assembly of the tubulin-like cell division protein FtsZ."].
+  [source: PMID:17662947 "A key component of this sensor is an effector, UgtP, which localizes to the division site in a nutrient-dependent manner and inhibits assembly of the tubulin-like cell division protein FtsZ."].
 - Pathway: PgcA, GtaB and UgtP catalyse three consecutive steps in Glc2-DAG
   synthesis (see genes/BACSU/pgcA review, PMID:15640167).
 

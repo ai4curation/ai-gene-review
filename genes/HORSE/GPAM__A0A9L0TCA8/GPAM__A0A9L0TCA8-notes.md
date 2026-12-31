@@ -31,12 +31,12 @@
 ### Donor evidence (experimental, other mammals)
 - Human GPAT1: cryo-EM + functional studies; mitochondrial outer membrane, peripheral, membrane-associated
   via amphipathic patch and N-terminal loop-helix with mitochondrial targeting signal
-  [PMID:36522428 "GPAT1 has no transmembrane regions as previously proposed"].
+  [source: PMID:36522428 "GPAT1 has no transmembrane regions as previously proposed"].
 - Mouse Gpam knockout: liver mtGPAT activity lost, hepatic TAG reduced 37%
-  [PMID:12417724 "These data confirm the important role of mtGPAT in the synthesis of triacylglycerol"].
+  [source: PMID:12417724 "These data confirm the important role of mtGPAT in the synthesis of triacylglycerol"].
 - Mouse Gpat1-/- hepatocytes cannot incorporate de novo fatty acid into TAG
-  [PMID:23908354 "demonstrate that GPAT1, but not GPAT4, is required to incorporate de novo"].
-- Palmitoyl-CoA preference [PMID:12417724 "mtGPAT has a marked preference for palmitoyl-CoA (16:0)"].
+  [source: PMID:23908354 "demonstrate that GPAT1, but not GPAT4, is required to incorporate de novo"].
+- Palmitoyl-CoA preference [source: PMID:12417724 "mtGPAT has a marked preference for palmitoyl-CoA (16:0)"].
 
 ### Decisions
 - Activity GO:0004366 ACCEPT (IBA, IEA); generic acyltransferase rows MODIFY to GO:0004366.

@@ -6,9 +6,8 @@
 - No deep-research keys; literature synthesis written by hand to `Creb1-deep-research-manual.md`.
 - Key paper PMID:21367864 (Davies et al. 2011, full text): FRA-2 represses Rgs4 at a CRE half-site
   (AP-1R tgcgtca); CREB is a constituent of both EMSA complexes on this element and binds
-  constitutively [PMID:21367864 "indicates constitutive CREB binding to this sequence"], with night
-  phosphorylation [PMID:21367864 "CREB protein binding to the Rgs4 promoter appears to be
-  phosphorylated at night"]. Supports the IDA GO:0000976 row (refined to CRE binding) and the IEP
+  constitutively [source: PMID:21367864 "indicates constitutive CREB binding to this sequence"], with night
+  phosphorylation [source: PMID:21367864 "CREB protein binding to the Rgs4 promoter appears to be phosphorylated at night"]. Supports the IDA GO:0000976 row (refined to CRE binding) and the IEP
   circadian rhythm row (day/night phospho-CREB in pineal).
 
 ## Decisions

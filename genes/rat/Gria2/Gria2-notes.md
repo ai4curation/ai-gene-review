@@ -4,8 +4,7 @@
 - `just fetch-gene rat Gria2` resolved P19491 (RGD:61862, GeneID 29627). 240 GOA rows seeded.
 - `just fetch-gene-pmids` cached 84 papers; PMID:19321442 (Dixon et al. 2009, full text) cached
   and read: OGD triggers PICK1-dependent removal of GluA2 from the cell surface (surface
-  biotinylation, Fig. 3) [PMID:19321442 "We observed a time-dependent reduction in GluR2 surface
-  expression by OGD"].
+  biotinylation, Fig. 3) [source: PMID:19321442 "We observed a time-dependent reduction in GluR2 surface expression by OGD"].
 - No deep-research API; literature synthesis in `Gria2-deep-research-manual.md`.
 
 ## Core picture

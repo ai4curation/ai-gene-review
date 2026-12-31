@@ -22,8 +22,7 @@ unavailable, not deferred.
 - UniProt A0SMP0 (`A0SMP0_9CAUD`), TrEMBL, unreviewed, 68 aa, `PE 4: Predicted`,
   `DE SubName: Full=Uncharacterized protein {ECO:0000313|EMBL:ABG66684.1}`,
   `GN ORFNames=DMS3-30`. Genome reference is the DMS3 complete sequence
-  (EMBL DQ631426, ABG66684.1) from [PMID:18952788 "Interaction between bacteriophage
-  DMS3 and host CRISPR region inhibits group behaviors of Pseudomonas aeruginosa."].
+  (EMBL DQ631426, ABG66684.1) from "Interaction between bacteriophage DMS3 and host CRISPR region inhibits group behaviors of Pseudomonas aeruginosa." (PMID:18952788).
 - Despite the "Uncharacterized protein" name, the entry already carries the family
   assignment: `DR CDD; cd22551; AcrIE3; 1.`, `DR InterPro; IPR049758; AcrIE3-like.`,
   `DR Pfam; PF28100; AcrIE3-like; 1.` So this protein is **AcrIE3**, the type I-E
@@ -52,46 +51,26 @@ Two independent experiments in that paper are about this protein:
 1. **Gain of function, plasmid expression of the DMS3 gene (Fig. 3C).** The gene was
    cloned out of DMS3 and expressed from pHERD30T in *P. aeruginosa* SMC4386, whose
    native type I-E system they had just shown to be active:
-   [PMID:24736222 "As shown in Fig. 3C, expression of putative anti-CRISPR genes from
-   phages JBD88a, DMS3, D3112, and JBD5 allowed CRISPR-sensitive phage JBD8 to form
-   plaques with 103- to 105-fold-higher efficiency than on cells containing empty
-   vector."] and
-   [PMID:24736222 "We designate the proteins encoded by these anti-CRISPR genes as
-   ACR88a-32, ACR3-30, ACR3112-31, and ACR5-34"]. The DMS3 member of that set is
+   [source: PMID:24736222 "As shown in Fig. 3C, expression of putative anti-CRISPR genes from phages JBD88a, DMS3, D3112, and JBD5 allowed CRISPR-sensitive phage JBD8 to form plaques with 103- to 105-fold-higher efficiency than on cells containing empty vector."] and
+   [source: PMID:24736222 "We designate the proteins encoded by these anti-CRISPR genes as ACR88a-32, ACR3-30, ACR3112-31, and ACR5-34"]. The DMS3 member of that set is
    ACR3-30 = gene 30 = this protein.
    Specificity controls in the same figure: five type I-F anti-CRISPR genes and
    JBD30-36 had no effect
-   [PMID:24736222 "In contrast, plasmids expressing any one of five different type I-F
-   anti-CRISPR genes, or gene JBD30-36 (homologs of which are found at the 3′ ends of
-   all anti-CRISPR regions) had no effect on JBD8 plaquing."].
+   [source: PMID:24736222 "In contrast, plasmids expressing any one of five different type I-F anti-CRISPR genes, or gene JBD30-36 (homologs of which are found at the 3′ ends of all anti-CRISPR regions) had no effect on JBD8 plaquing."].
 2. **Loss of function in the phage's own genome during lytic infection (Fig. 4).**
-   [PMID:24736222 "However, phage DMS3m also has an active type I-E anti-CRISPR gene
-   (gene 30), encoding ACR3-30 (Fig. 3C), that is expected to protect it from
-   inhibition by the CRISPR-Cas system."];
-   [PMID:24736222 "In contrast, a mutant phage in which the DMS3m type I-E
-   anti-CRISPR gene was replaced with a type I-F anti-CRISPR gene (DMS3m30-35 [9]) was
-   not able to form plaques on SMC4386."]; conclusion
-   [PMID:24736222 "These results demonstrate that gene 30, the type I-E anti-CRISPR
-   gene of phage DMS3m, functions during lytic infection to inhibit the type I-E
-   CRISPR-Cas system of SMC4386 and, thus, allow robust phage replication within this
-   strain."].
+   [source: PMID:24736222 "However, phage DMS3m also has an active type I-E anti-CRISPR gene (gene 30), encoding ACR3-30 (Fig. 3C), that is expected to protect it from inhibition by the CRISPR-Cas system."];
+   [source: PMID:24736222 "In contrast, a mutant phage in which the DMS3m type I-E anti-CRISPR gene was replaced with a type I-F anti-CRISPR gene (DMS3m30-35 [9]) was not able to form plaques on SMC4386."]; conclusion
+   [source: PMID:24736222 "These results demonstrate that gene 30, the type I-E anti-CRISPR gene of phage DMS3m, functions during lytic infection to inhibit the type I-E CRISPR-Cas system of SMC4386 and, thus, allow robust phage replication within this strain."].
 3. **Negative result, host specificity.** The four type I-E Acrs did not inhibit the
    *E. coli* K-12 type I-E system even though all four were expressed
-   [PMID:24736222 "These data show that the anti-CRISPR proteins encoded by
-   P. aeruginosa phages are not active against the type I-E system in E. coli."]. They
+   [source: PMID:24736222 "These data show that the anti-CRISPR proteins encoded by P. aeruginosa phages are not active against the type I-E system in E. coli."]. They
    also do not inhibit the *P. aeruginosa* type I-F system
-   [PMID:24736222 "Although the type I-E anti-CRISPR genes did not inhibit the
-   P. aeruginosa type I-F system as assayed in our previous study (9), we tested
-   whether they might inhibit the distantly related type I-E CRISPR system of
-   E. coli"].
+   [source: PMID:24736222 "Although the type I-E anti-CRISPR genes did not inhibit the P. aeruginosa type I-F system as assayed in our previous study (9), we tested whether they might inhibit the distantly related type I-E CRISPR system of E. coli"].
 
 Is "DMS3m" a different phage from DMS3? No — it is an isogenic point mutant of DMS3
 itself, made so that DMS3 would be CRISPR-targeted. From the cited companion paper
-[PMID:23242138 "A constructed mutant DMS3 phage (DMS3m) described previously14 as
-DMS3100%, contains five point mutations in gene 42 creating a 100% match to this
-crRNA."]. The lysogen panel in Fig. 3A used wild-type DMS3 itself
-[PMID:24736222 "the lysogens of phages JBD5, JBD24, DMS3, and JBD26 could be
-transformed with ~100% efficiency compared to the empty vector"]. So every experiment
+[source: PMID:23242138 "A constructed mutant DMS3 phage (DMS3m) described previously14 as DMS3100%, contains five point mutations in gene 42 creating a 100% match to this crRNA."]. The lysogen panel in Fig. 3A used wild-type DMS3 itself
+[source: PMID:24736222 "the lysogens of phages JBD5, JBD24, DMS3, and JBD26 could be transformed with ~100% efficiency compared to the empty vector"]. So every experiment
 behind this annotation is on phage DMS3 or an isogenic derivative of it.
 
 ## Mechanism (post-2024)
@@ -120,9 +99,7 @@ is the functionally load-bearing claim and is the one supported by mutagenesis i
 et al.
 
 A related 2025 paper on the sibling AcrIE5 states the comparison explicitly
-[PMID:41161091 — not cached, abstract only via E-utilities: "AcrIE5 may compete with
-DNA binding to the PAM recognition site of type I-E Cascade, similar to AcrIE3 and
-AcrIE4"]. Not cited in the review (not in `publications/`).
+[source: PMID:41161091 "AcrIE5 may compete with DNA binding to the PAM recognition site of type I-E Cascade, similar to AcrIE3 and AcrIE4"] (not cached, abstract only via E-utilities). Not cited in the review (not in `publications/`).
 
 ## Ontology gap: no MF term for anti-CRISPR activity
 

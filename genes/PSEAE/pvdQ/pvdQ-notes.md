@@ -10,21 +10,12 @@ PTN002151232 node.
 ### Literature
 
 - PMID:16495538 (Sio et al. 2006), full text cached and read. Purified PvdQ deacylates
-  long-chain AHLs [PMID:16495538 "In a bioassay, the purified acylase was shown to degrade AHLs
-  with side chains ranging in length from 11 to 14 carbons at physiologically relevant low
-  concentrations."]; GC/MS shows lauric acid release [PMID:16495538 "one can conclude that the
-  PA2385 protein is an AHL acylase"]. No beta-lactam activity [PMID:16495538 "No activity was
-  detected."].
-- Pyoverdine maturation: [PMID:19787431 "suggesting a role for PvdQ in the periplasmic
-  maturation of PVDI"]; [PMID:21892836 "Structural studies are also presented showing PvdQ
-  covalently acylated with the acyl moiety substrate derived from the acyl-pyoverdine
-  precursor"].
-- Location: [PMID:22498339 "Epifluorescence and TIRF imaging on cells expressing labelled PvdQ
-  showed that this enzyme was uniformly distributed in the periplasm"]. The PseudoCAP cytoplasm
+  long-chain AHLs [source: PMID:16495538 "In a bioassay, the purified acylase was shown to degrade AHLs with side chains ranging in length from 11 to 14 carbons at physiologically relevant low concentrations."]; GC/MS shows lauric acid release [source: PMID:16495538 "one can conclude that the PA2385 protein is an AHL acylase"]. No beta-lactam activity [source: PMID:16495538 "No activity was detected."].
+- Pyoverdine maturation: [source: PMID:19787431 "suggesting a role for PvdQ in the periplasmic maturation of PVDI"]; [source: PMID:21892836 "Structural studies are also presented showing PvdQ covalently acylated with the acyl moiety substrate derived from the acyl-pyoverdine precursor"].
+- Location: [source: PMID:22498339 "Epifluorescence and TIRF imaging on cells expressing labelled PvdQ showed that this enzyme was uniformly distributed in the periplasm"]. The PseudoCAP cytoplasm
   IDA from this paper is therefore wrong (it is PvdA that is cytoplasmic/membrane).
 - Phenotypes (biofilm, swarming, antibiotic resistance) are linked by the authors to pyoverdine
-  or AHL levels [PMID:19778968 "PvdQ plays a major role in swarming motility, in biofilm
-  development and in infection that is more likely to be linked to the pyoverdine pathway"].
+  or AHL levels [source: PMID:19778968 "PvdQ plays a major role in swarming motility, in biofilm development and in infection that is more likely to be linked to the pyoverdine pathway"].
   The swarming paper PMID:18245294 used a PA14 mutant.
 - GO has no AHL acylase term (EC 3.5.1.97); GO:0016811 is the most specific existing term. A
   new term is proposed.

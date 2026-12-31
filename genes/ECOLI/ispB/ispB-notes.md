@@ -11,14 +11,8 @@ synthesis part, IspB-type homomeric octaprenyl diphosphate synthase).
 
 ## Function
 
-- IspB makes all-trans-octaprenyl diphosphate. [PMID:11825609 "Octaprenyl
-  pyrophosphate synthase (OPPs) catalyzes the sequential condensation of five
-  molecules of isopentenyl pyrophosphate with farnesyl pyrophosphate to
-  generate all-trans C40-octaprenyl pyrophosphate, which constitutes the side
-  chain of ubiquinone."]
-- Chain length depends on residues and the dimer. [PMID:11108713 "this dimer
-  formation is important for the determination of the isoprenoid chain
-  length."]
+- IspB makes all-trans-octaprenyl diphosphate. [source: PMID:11825609 "Octaprenyl pyrophosphate synthase (OPPs) catalyzes the sequential condensation of five molecules of isopentenyl pyrophosphate with farnesyl pyrophosphate to generate all-trans C40-octaprenyl pyrophosphate, which constitutes the side chain of ubiquinone."]
+- Chain length depends on residues and the dimer. [source: PMID:11108713 "this dimer formation is important for the determination of the isoprenoid chain length."]
 
 ## Decisions
 

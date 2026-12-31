@@ -14,8 +14,7 @@ Arl1 is a Golgi/TGN Arf-family GTPase. Its GTP-bound form recruits peripheral pr
 trans-Golgi: the GRIP-domain golgins [PMID:19001129, PMID:24610947], the BIG1/2 ortholog Sec71
 [PMID:22291037] and Arfaptin [PMID:26116655]. Through Sec71 it promotes Arf1 activation and AP-1
 recruitment at the TGN, which the salivary gland needs for secretory granule biogenesis
-[PMID:24610947 "Taken together, these results are consistent with the model that AP-1 is recruited
-to the TGN and immature secretory granules by Sec71-dependent activation of Arf1 downstream of Arl1."].
+[source: PMID:24610947 "Taken together, these results are consistent with the model that AP-1 is recruited to the TGN and immature secretory granules by Sec71-dependent activation of Arf1 downstream of Arl1."].
 
 ## Decisions worth flagging
 

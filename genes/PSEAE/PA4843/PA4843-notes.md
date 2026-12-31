@@ -13,23 +13,16 @@ membrane" location rests on an ARBA rule only.
 
 - Jones et al. 2014 (PMID:24603766; full text cached). AmrZ directly represses
   PA4843 (adcA). Expression of PA4843 raises c-di-GMP about 30-fold
-  [PMID:24603766 "expression of PA4843 in these strains generated nearly thirty
-  fold more c-di-GMP"]; deleting adcA in a amrZ mutant restores wild-type
-  c-di-GMP and removes the hyperbiofilm phenotype [PMID:24603766 "Deletion of
-  adcA in a ΔamrZ mutant eliminated the accumulation of c-di-GMP and the hyper
-  biofilm phenotype"].
+  [source: PMID:24603766 "expression of PA4843 in these strains generated nearly thirty fold more c-di-GMP"]; deleting adcA in a amrZ mutant restores wild-type
+  c-di-GMP and removes the hyperbiofilm phenotype [source: PMID:24603766 "Deletion of adcA in a ΔamrZ mutant eliminated the accumulation of c-di-GMP and the hyper biofilm phenotype"].
 - Petrova et al. 2014 (PMID:24891445; full text cached). GcbA overexpression
   gives 228 pmol/mg c-di-GMP versus under 35 for wild type; deletion halves
   planktonic c-di-GMP. GcbA promotes initial attachment, suppresses flagellar
   reversals, and represses swimming and swarming, but does not affect later
-  biofilm formation [PMID:24891445 "promotes initial attachment to surfaces, but
-  not biofilm formation"].
+  biofilm formation [source: PMID:24891445 "promotes initial attachment to surfaces, but not biofilm formation"].
 - Petrova & Sauer 2015 (PMID:25331436; abstract only, no full text from the PMC
   API on 2026-11-05). GcbA DGC activity is needed for BdlA processing and so for
-  dispersal in response to many cues [PMID:25331436 "plays an essential role in
-  allowing biofilm cells to disperse in response to increasing concentrations of
-  a variety of substances, including carbohydrates, heavy metals, and nitric
-  oxide"]. Glutamate is not named in the abstract.
+  dispersal in response to many cues [source: PMID:25331436 "plays an essential role in allowing biofilm cells to disperse in response to increasing concentrations of a variety of substances, including carbohydrates, heavy metals, and nitric oxide"]. Glutamate is not named in the abstract.
 - Kulasakara et al. 2006 (PMID:16477007): PA4843 gave no detectable c-di-GMP in
   the PA14 screen (below detection). Not cited by a PA4843 row.
 

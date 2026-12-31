@@ -4,7 +4,7 @@ Curated from the ALLERGENS backlog (`fetch-gene FELCA CSTA -u Q8WNR9`).
 
 - **Cystatin-A (stefin A)**, type-1 cystatin family; minor cat allergen (Fel d 3), binds IgE.
 - Function: intracellular **cysteine (thiol) protease inhibitor**
-  [file:FELCA/CSTA/CSTA-uniprot.txt "This is an intracellular thiol proteinase inhibitor."];
+  [source: file:FELCA/CSTA/CSTA-uniprot.txt "This is an intracellular thiol proteinase inhibitor."];
   cytoplasmic [UniProt "SUBCELLULAR LOCATION: Cytoplasm"]; also a precursor of the
   keratinocyte **cornified envelope**.
 - Curation: ACCEPT cysteine-type endopeptidase inhibitor activity (IBA/IEA),

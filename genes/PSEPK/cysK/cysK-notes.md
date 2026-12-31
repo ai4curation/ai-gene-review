@@ -10,12 +10,10 @@
   live route-specific GO:0006535 is used for the authored core process.
 - P. putida S-313 cell extracts directly show pathway-level cysteine synthase
   activity, but the study predates KT2440 locus assignments
-  [PMID:10482527, "substantial levels of O-acetylserine sulfhydrylase
-  (cysteine synthase) activity."].
+  [source: PMID:10482527 "substantial levels of O-acetylserine sulfhydrylase (cysteine synthase) activity."].
 - P. aeruginosa genetics and biochemistry show that its CysK is the
   sulfide-oriented isoform and that single CysK or CysM loss is buffered by the
-  other enzyme [PMID:41541697, "two genes does not lead to cysteine auxotrophy,
-  which is reached only with the"]. This supports the family-level variant
+  other enzyme [source: PMID:41541697 "two genes does not lead to cysteine auxotrophy, which is reached only with the"]. This supports the family-level variant
   model but is not direct Q88E95 evidence.
 - OpenScientist independently recovered the exact Q88E95 identity and the
   CysK/CysM paralog distinction, but found no direct experimental study of the

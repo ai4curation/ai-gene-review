@@ -13,16 +13,12 @@ serine/threonine phosphorylation of downstream substrates [source: file:mouse/Ak
 BioReason report supports the same architecture-based conclusion:
 PH-domain membrane recruitment plus an AGC kinase domain explains
 ATP-dependent serine/threonine kinase activity
-[file:mouse/Akt1/Akt1-bioreason-rl-predictions.md "A cytoplasmic AGC-type
-serine/threonine kinase"].
+[source: file:mouse/Akt1/Akt1-bioreason-rl-predictions.md "A cytoplasmic AGC-type serine/threonine kinase"].
 
 Key local evidence for process calls includes insulin-stimulated GLUT4
-translocation [PMID:9415393 "Physiological role of Akt in insulin-stimulated
-translocation of GLUT4"], GSK3/CRMP2 signaling [PMID:22057101 "degrading AKT to
-induce GSK3B-dependent CRMP2 phosphorylation"], direct regulation of mTORC2
-[PMID:23684622 "Akt directly regulates mTORC2"; PMID:26235620 "positive
-feedback loop between Akt and mTORC2"], and MICU1/mitochondrial calcium control
-[PMID:30504268 "Akt-mediated phosphorylation of MICU1"].
+translocation "Physiological role of Akt in insulin-stimulated translocation of GLUT4" (PMID:9415393), GSK3/CRMP2 signaling [source: PMID:22057101 "degrading AKT to induce GSK3B-dependent CRMP2 phosphorylation"], direct regulation of mTORC2
+[source: PMID:23684622 "Akt directly regulates mTORC2"] [source: PMID:26235620 "positive feedback loop between Akt and mTORC2"], and MICU1/mitochondrial calcium control
+[source: PMID:30504268 "Akt-mediated phosphorylation of MICU1"].
 
 Curation stance: protein serine/threonine kinase activity and protein
 phosphorylation are core. PI3K/AKT, insulin, mTORC1/2, growth factor, survival,
@@ -37,21 +33,14 @@ already present.
 Refreshed the GOA snapshot and resolved 32 newly seeded source rows without
 moving any of the survival-kinase pathway rows to apoptosis terms. The
 refreshed rows include replicated MGI evidence for BMP2/PI3K/AKT control of
-osteoblast differentiation [PMID:19208758 "an intact IGF-induced
-PI3-kinase-Akt signaling cascade is essential for BMP2-activated osteoblast
-differentiation"], Cntnap2/Akt-mTOR pain and inflammatory hypersensitivity
-phenotypes [PMID:31874168 "the dorsal root ganglion (DRG) from Cntnap2-/-
-mice also showed hyperactive Akt-mTOR signaling"], TSC/IRS genetic evidence
-for PI3K/AKT pathway signaling [PMID:15249583 "TSC1-2 is required for insulin
-signaling to PI3K"], and refreshed PAINT support for broad AKT-family
+osteoblast differentiation [source: PMID:19208758 "an intact IGF-induced PI3-kinase-Akt signaling cascade is essential for BMP2-activated osteoblast differentiation"], Cntnap2/Akt-mTOR pain and inflammatory hypersensitivity
+phenotypes [source: PMID:31874168 "the dorsal root ganglion (DRG) from Cntnap2-/- mice also showed hyperactive Akt-mTOR signaling"], TSC/IRS genetic evidence
+for PI3K/AKT pathway signaling [source: PMID:15249583 "TSC1-2 is required for insulin signaling to PI3K"], and refreshed PAINT support for broad AKT-family
 serine/threonine kinase and intracellular signal-transduction assertions.
 
 Removed three newly seeded generic `GO:0005515 protein binding` rows from
 PMID:16051150 and PMID:16116448. Those papers support an Akt/beta-arrestin
-2/PP2A dopamine signaling complex [PMID:16051150 "D2 class-receptor-mediated
-Akt regulation involves the formation of signaling complexes containing
-beta-arrestin 2, PP2A, and Akt"] and a BAG1/B-Raf/Akt complex [PMID:16116448
-"a tripartite complex formed by Akt, B-Raf and Bag1"], respectively, but the
+2/PP2A dopamine signaling complex [source: PMID:16051150 "D2 class-receptor-mediated Akt regulation involves the formation of signaling complexes containing beta-arrestin 2, PP2A, and Akt"] and a BAG1/B-Raf/Akt complex [source: PMID:16116448 "a tripartite complex formed by Akt, B-Raf and Bag1"], respectively, but the
 generic molecular-function term does not identify AKT1's catalytic function or
 a specific adapter activity.
 

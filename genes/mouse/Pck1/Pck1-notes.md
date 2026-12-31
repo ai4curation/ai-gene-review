@@ -20,67 +20,34 @@
 ## Core function: PEPCK-C catalysis in gluconeogenesis, cataplerosis, glyceroneogenesis
 
 - Whole-body / hepatic knockouts (Magnuson lab).
-  [PMID:10938127 "Mice that lack this enzyme die within 3 days of birth, while mice with at
-  least a 90% global reduction of PEPCK, or a liver-specific knockout of PEPCK, are viable."]
-  [PMID:10938127 "hepatic PEPCK may function more as an integrator of hepatic energy metabolism
-  than as a determinant of gluconeogenesis."]
+  [source: PMID:10938127 "Mice that lack this enzyme die within 3 days of birth, while mice with at least a 90% global reduction of PEPCK, or a liver-specific knockout of PEPCK, are viable."]
+  [source: PMID:10938127 "hepatic PEPCK may function more as an integrator of hepatic energy metabolism than as a determinant of gluconeogenesis."]
 - Liver flux with 2H/13C: cataplerosis and gluconeogenesis from TCA intermediates require PEPCK-C.
-  [PMID:15347677 "gluconeogenesis from tricarboxylic acid (TCA) cycle intermediates was nearly
-  absent"] [PMID:15347677 "Disruption of hepatic cataplerosis due to loss of PEPCK leads to the
-  accumulation of TCA cycle intermediates and a nearly complete blockage of gluconeogenesis from
-  amino acids and lactate"]
-- Kidney compensates for hepatic loss. [PMID:34156032 "Glucose homeostasis was maintained by a
-  compensatory rise in renal glucose production and gluconeogenesis."]
+  [source: PMID:15347677 "gluconeogenesis from tricarboxylic acid (TCA) cycle intermediates was nearly absent"] [source: PMID:15347677 "Disruption of hepatic cataplerosis due to loss of PEPCK leads to the accumulation of TCA cycle intermediates and a nearly complete blockage of gluconeogenesis from amino acids and lactate"]
+- Kidney compensates for hepatic loss. [source: PMID:34156032 "Glucose homeostasis was maintained by a compensatory rise in renal glucose production and gluconeogenesis."]
 - Kidney-specific (Pax8) KO and knock-in: ammoniagenesis, acid-base, glucose/lactate.
-  [PMID:37102687 "PCK1 deletion led to hyperchloremic metabolic acidosis characterized by reduced
-  but not abolished ammoniagenesis."] [PMID:37102687 "PCK1 is essential for kidney tubular cell
-  acid-base control, mitochondrial function, and glucose/lactate homeostasis."]
+  [source: PMID:37102687 "PCK1 deletion led to hyperchloremic metabolic acidosis characterized by reduced but not abolished ammoniagenesis."] [source: PMID:37102687 "PCK1 is essential for kidney tubular cell acid-base control, mitochondrial function, and glucose/lactate homeostasis."]
 - Renal expression rises with acidosis and K+ restriction (expression readout).
-  [PMID:19458124 "SNAT3, PDG, and PEPCK mRNA abundance were elevated during MA and after 14-day
-  K(+) restriction but not during high protein intake."]
+  [source: PMID:19458124 "SNAT3, PDG, and PEPCK mRNA abundance were elevated during MA and after 14-day K(+) restriction but not during high protein intake."]
 - Adipose glyceroneogenesis: PPARE promoter mutation abolishes adipose Pck1 expression.
-  [PMID:11792850 "The mutation abolished expression of the gene in white adipose tissue and
-  considerably reduced its expression in brown adipose tissue"] [PMID:11792850 "the role of
-  PEPCK-C in the regulation of glyceroneogenesis, a pathway critical for maintaining the
-  deposition of triglycerides in adipose tissue."]
+  [source: PMID:11792850 "The mutation abolished expression of the gene in white adipose tissue and considerably reduced its expression in brown adipose tissue"] [source: PMID:11792850 "the role of PEPCK-C in the regulation of glyceroneogenesis, a pathway critical for maintaining the deposition of triglycerides in adipose tissue."]
 - Adipose overexpression increases glyceroneogenesis and FFA re-esterification.
-  [PMID:11872659 "Transgenic mice showed a chronic increase in PEPCK activity, which led to
-  increased glyceroneogenesis, re-esterification of free fatty acids (FFAs), increased adipocyte
-  size and fat mass, and higher body weight."]
-- Skeletal muscle overexpression (PEPCK-Cmus mice). [PMID:17716967 "On a mouse treadmill,
-  PEPCK-C(mus) mice ran up to 6 km at a speed of 20 m/min, whereas controls stopped at 0.2 km."]
-  [PMID:17716967 "We conclude that overexpression of PEPCK-C repatterns energy metabolism and leads
-  to greater longevity."] This is a gain-of-function phenotype in a tissue with little native
+  [source: PMID:11872659 "Transgenic mice showed a chronic increase in PEPCK activity, which led to increased glyceroneogenesis, re-esterification of free fatty acids (FFAs), increased adipocyte size and fat mass, and higher body weight."]
+- Skeletal muscle overexpression (PEPCK-Cmus mice). [source: PMID:17716967 "On a mouse treadmill, PEPCK-C(mus) mice ran up to 6 km at a speed of 20 m/min, whereas controls stopped at 0.2 km."]
+  [source: PMID:17716967 "We conclude that overexpression of PEPCK-C repatterns energy metabolism and leads to greater longevity."] This is a gain-of-function phenotype in a tissue with little native
   PEPCK-C; it supports cataplerotic capacity but is not a normal physiological role of muscle Pck1.
 - Hanson-lab review framing PEPCK-C as a cataplerotic enzyme: PMID:19636077 (abstract not
   cached; title only).
-- Acetylation toggles direction (mouse and human enzymes studied). [PMID:30193097 "dynamic
-  acetylation of PCK1 interconverts the enzyme between gluconeogenic and anaplerotic
-  activities."] [PMID:30193097 "SIRT1 deacetylates PCK1 and fully restores the gluconeogenic
-  ability of PCK1."]
-- Memory CD8+ T cells. [PMID:29230018 "CD8+ Tm cells markedly upregulate cytosolic
-  phosphoenolpyruvate carboxykinase (Pck1)"] [PMID:29230018 "Abrogation of Pck1-glycogen-PPP
-  decreases GSH/GSSG ratios and increases levels of reactive oxygen species (ROS), leading to
-  impairment of CD8+ Tm formation and maintenance."] Pck1 provides metabolic flux; it is not a
+- Acetylation toggles direction (mouse and human enzymes studied). [source: PMID:30193097 "dynamic acetylation of PCK1 interconverts the enzyme between gluconeogenic and anaplerotic activities."] [source: PMID:30193097 "SIRT1 deacetylates PCK1 and fully restores the gluconeogenic ability of PCK1."]
+- Memory CD8+ T cells. [source: PMID:29230018 "CD8+ Tm cells markedly upregulate cytosolic phosphoenolpyruvate carboxykinase (Pck1)"] [source: PMID:29230018 "Abrogation of Pck1-glycogen-PPP decreases GSH/GSSG ratios and increases levels of reactive oxygen species (ROS), leading to impairment of CD8+ Tm formation and maintenance."] Pck1 provides metabolic flux; it is not a
   differentiation regulator per se.
-- Transcriptional control (Pck1 as target): ATF3 represses the promoter. [PMID:11916968
-  "transient transfection assays indicated that ATF3 repressed the activity of the PEPCK
-  promoter."] HIF-1alpha liver KO lowers PEPCK. [PMID:19643083 "This appeared to result from
-  reduced expression of PGK-1 and PEPCK since 3-PG, PEP and malate were accumulated to greater
-  extents in the regenerated liver."]
+- Transcriptional control (Pck1 as target): ATF3 represses the promoter. [source: PMID:11916968 "transient transfection assays indicated that ATF3 repressed the activity of the PEPCK promoter."] HIF-1alpha liver KO lowers PEPCK. [source: PMID:19643083 "This appeared to result from reduced expression of PGK-1 and PEPCK since 3-PG, PEP and malate were accumulated to greater extents in the regenerated liver."]
 
 ## The PCK1 "protein kinase" / INSIG / SREBP claim (key issue)
 
-- Single primary study, human HCC cells: [PMID:32322062 "activated AKT in human hepatocellular
-  carcinoma (HCC) cells phosphorylates cytosolic phosphoenolpyruvate carboxykinase 1 (PCK1), the
-  rate-limiting enzyme in gluconeogenesis, at Ser90. Phosphorylated PCK1 translocates to the
-  endoplasmic reticulum, where it uses GTP as a phosphate donor to phosphorylate INSIG1 at Ser207
-  and INSIG2 at Ser151."] [PMID:32322062 "This phosphorylation reduces the binding of sterols to
-  INSIG1 and INSIG2 and disrupts the interaction between INSIG proteins and SCAP, leading to the
-  translocation of the SCAP-SREBP complex to the Golgi apparatus"]
+- Single primary study, human HCC cells: [source: PMID:32322062 "activated AKT in human hepatocellular carcinoma (HCC) cells phosphorylates cytosolic phosphoenolpyruvate carboxykinase 1 (PCK1), the rate-limiting enzyme in gluconeogenesis, at Ser90. Phosphorylated PCK1 translocates to the endoplasmic reticulum, where it uses GTP as a phosphate donor to phosphorylate INSIG1 at Ser207 and INSIG2 at Ser151."] [source: PMID:32322062 "This phosphorylation reduces the binding of sterols to INSIG1 and INSIG2 and disrupts the interaction between INSIG proteins and SCAP, leading to the translocation of the SCAP-SREBP complex to the Golgi apparatus"]
 - Only independent follow-up found by PubMed search ("PCK1 INSIG SREBP protein kinase" returns
-  only these two): PRRSV infection in monkey MARC-145 cells. [PMID:39433189 "Activated PCK1 then
-  phosphorylated insulin-induced genes (INSIGs), resulting in their degradation."] No mouse
+  only these two): PRRSV infection in monkey MARC-145 cells. [source: PMID:39433189 "Activated PCK1 then phosphorylated insulin-induced genes (INSIGs), resulting in their degradation."] No mouse
   biochemical or genetic experiment on Pck1 kinase activity or Ser90 was found.
 - UniProt mouse record carries the kinase activity only "By similarity" to human P35558
   (RHEA:64020, ECO:0000250).

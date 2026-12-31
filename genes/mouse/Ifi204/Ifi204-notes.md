@@ -25,18 +25,18 @@ This means Ifi204 is NOT a simple 1:1 ortholog of human IFI16 -- it is a product
 ## Core Functions from Literature
 
 ### 1. Cytosolic DNA sensor / Innate immune signaling
-- Cooperates with cGAS to sense dsDNA and activate STING-dependent type I IFN pathway [PMID:25710914, "cGAS and Ifi204 cooperate to produce type I IFNs in response to Francisella infection"]
+- Cooperates with cGAS to sense dsDNA and activate STING-dependent type I IFN pathway "cGAS and Ifi204 cooperate to produce type I IFNs in response to Francisella infection" (PMID:25710914)
 - Gets acetylated upon bacterial infection, translocates from nucleus to cytoplasm, recruits STING for TBK1-IRF3 activation and IFN-beta release "The Central Role of IFI204 in IFN-β Release and Autophagy Activation during Mycobacterium bovis Infection." (PMID:28529930)
-- IFI204 KO mice show increased susceptibility to S. aureus pulmonary infection, with decreased inflammatory cytokines, impaired STING-IRF3 and NF-kB pathways, and defective extracellular trap formation [PMID:30936875, "DNA Sensor IFI204 Contributes to Host Defense Against Staphylococcus aureus Infection in Mice"]
-- Crystal structure of HINab:dsDNA complex reveals non-sequence-specific binding mode via alpha-2 helices and linker [PMID:33619523, "Structural mechanism of DNA recognition by the p204 HIN domain"]
+- IFI204 KO mice show increased susceptibility to S. aureus pulmonary infection, with decreased inflammatory cytokines, impaired STING-IRF3 and NF-kB pathways, and defective extracellular trap formation "DNA Sensor IFI204 Contributes to Host Defense Against Staphylococcus aureus Infection in Mice" (PMID:30936875)
+- Crystal structure of HINab:dsDNA complex reveals non-sequence-specific binding mode via alpha-2 helices and linker "Structural mechanism of DNA recognition by the p204 HIN domain" (PMID:33619523)
 
 ### 2. Transcriptional regulation / rRNA transcription inhibition
-- Binds UBF1 (ribosomal RNA-specific transcription factor) and inhibits rRNA transcription, mediating interferon's growth-inhibitory effects [PMID:10329630, "The interferon-inducible nucleolar p204 protein binds the ribosomal RNA-specific UBF1 transcription factor and inhibits ribosomal RNA transcription"]
+- Binds UBF1 (ribosomal RNA-specific transcription factor) and inhibits rRNA transcription, mediating interferon's growth-inhibitory effects "The interferon-inducible nucleolar p204 protein binds the ribosomal RNA-specific UBF1 transcription factor and inhibits ribosomal RNA transcription" (PMID:10329630)
 - Interacts with Tpr protein (nuclear pore complex component), which mediates p204 translocation from cytoplasm to nucleus after IFN treatment [PMID:12513910]
 
 ### 3. Cell differentiation roles
-- **Osteoblast differentiation**: Acts as transcriptional coactivator of Cbfa1/Runx2, enhances BMP-2-induced osteoblast differentiation. Expressed in embryonic osteoblasts and hypertrophic chondrocytes [PMID:15557274, "The interferon-inducible p204 protein acts as a transcriptional coactivator of Cbfa1 and enhances osteoblast differentiation"]
-- **Myoblast differentiation**: Required for C2C12 myoblast-to-myotube fusion. Overcomes inhibition by Id proteins (Id1, Id2, Id3) by binding/sequestering them, promoting their ubiquitination and degradation [PMID:11940648, "The MyoD-inducible p204 protein overcomes the inhibition of myoblast differentiation by Id proteins"]
+- **Osteoblast differentiation**: Acts as transcriptional coactivator of Cbfa1/Runx2, enhances BMP-2-induced osteoblast differentiation. Expressed in embryonic osteoblasts and hypertrophic chondrocytes "The interferon-inducible p204 protein acts as a transcriptional coactivator of Cbfa1 and enhances osteoblast differentiation" (PMID:15557274)
+- **Myoblast differentiation**: Required for C2C12 myoblast-to-myotube fusion. Overcomes inhibition by Id proteins (Id1, Id2, Id3) by binding/sequestering them, promoting their ubiquitination and degradation "The MyoD-inducible p204 protein overcomes the inhibition of myoblast differentiation by Id proteins" (PMID:11940648)
 - **Cardiac myocyte differentiation**: Required for P19 cell differentiation to beating cardiac myocytes. Expression activated by Gata4, Nkx2.5, and Tbx5 [PMID:16556595, PMID:16556596]
 - **Macrophage differentiation**: Activated by M-CSF, favors macrophage differentiation in myeloid progenitors [PMID:16244109]
 

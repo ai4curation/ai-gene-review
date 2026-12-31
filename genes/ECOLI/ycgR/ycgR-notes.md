@@ -2,7 +2,7 @@
 
 ## 2026-11-05
 
-Direct E. coli YcgR binding was established with purified protein [PMID:16920715, “bind c-di-GMP tightly and specifically”]. That paper also reports Salmonella motility genetics; the species are distinguished. E. coli motor mechanisms are directly supported by PMID:20303158 and PMID:31836667. PMID:20346719 reports FliG/FliM interactions and includes Salmonella fluorescent basal-body localization, which is not relabeled as an E. coli localization assay.
+Direct E. coli YcgR binding was established with purified protein [source: PMID:16920715 "bind c-di-GMP tightly and specifically"]. That paper also reports Salmonella motility genetics; the species are distinguished. E. coli motor mechanisms are directly supported by PMID:20303158 and PMID:31836667. PMID:20346719 reports FliG/FliM interactions and includes Salmonella fluorescent basal-body localization, which is not relabeled as an E. coli localization assay.
 
 The early hns/yhjH suppression studies [PMID:11031114; PMID:17941710] are consistent with motor regulation. Broad motility rows are refined to GO:0071945; the original evidence payloads remain unchanged. Generic protein-binding rows are removed as uninformative, without denying motor contacts. GO:0140659 names a cytoskeletal motor regulator, so it is not used for the bacterial rotary flagellar motor.
 

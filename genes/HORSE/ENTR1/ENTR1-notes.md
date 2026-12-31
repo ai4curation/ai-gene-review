@@ -18,17 +18,17 @@ sequence analysis below.
 ### Identity of the benchmark accession
 
 - Unreviewed TrEMBL entry, 459 aa, PE 3, PANTHER PTHR31259:SF3; Pfam ENTR1 coiled-coil region
-  (PF29363) at 281-450 [file:HORSE/ENTR1/ENTR1-uniprot.txt "Belongs to the ENTR1 family."].
+  (PF29363) at 281-450 [source: file:HORSE/ENTR1/ENTR1-uniprot.txt "Belongs to the ENTR1 family."].
 - It is the Ensembl-canonical product (ENSECAT00000070964) of horse ENTR1
   (ENSECAG00000010463). Two other unreviewed models of the same gene exist: F6QT44 (448 aa)
   and A0A3Q2H8N2 (360 aa); both are 100% identical to the target where they align and differ
   only in N-terminal alternative exons
-  [file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "F6QT44 (448 aa) is identical to the target over all 410 paired residues"].
+  [source: file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "F6QT44 (448 aa) is identical to the target over all 410 paired residues"].
 - Versus human ENTR1 Q96C92 (435 aa): 85.82% identity over 409 paired residues. The target
   lacks the exon equivalent to human residues 75-97 (the segment absent in human isoform 2,
   VSP_032177) and carries a 37-residue Gly/Arg-rich insertion (24-60) inside the disordered
   N-terminus. 77 of the human 1-100 residues align, 64 identical
-  [file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "77 of 100 human residues are paired with horse residues, 64 of them identical."].
+  [source: file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "77 of 100 human residues are paired with horse residues, 64 of them identical."].
 - Conclusion: not a fragment. It is a full-length, canonical gene product whose splice pattern
   resembles human isoform 2 in the N-terminal disordered region. The conserved coiled-coil
   region is intact, and most of the human N-terminal basal-body/IFT88-binding region is
@@ -38,7 +38,7 @@ sequence analysis below.
 
 - Mammalian ENTR1 is single-copy; horse, mouse and human ENTR1 are one-to-one orthologs.
 - PANTHER places horse and mouse ENTR1 in PTHR31259:SF3 but human ENTR1 in SF6
-  [file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "Horse and mouse ENTR1 are in subfamily SF3, while human ENTR1 is assigned to SF6."].
+  [source: file:HORSE/ENTR1/ENTR1-bioinformatics/RESULTS.md "Horse and mouse ENTR1 are in subfamily SF3, while human ENTR1 is assigned to SF6."].
   The split separates orthologs (human vs other mammals), which looks like an HMM-scoring
   artifact rather than a biological paralog boundary. The IBA nodes used here sit above it:
   PTN002039065 (endosome, centrosome, midbody, cytokinesis) and PTN004793274 (basal body,
@@ -54,13 +54,13 @@ sequence analysis below.
 
 - Endosomal protein of early/recycling endosomes; midbody accumulation in cytokinesis;
   over-expression and depletion both cause multinucleate cells; complex with PTPN13 and GIT1
-  [PMID:23108400 "SDCCAG3 is a novel endosomal protein, primarily localized at the early/recycling endosomal compartment"].
+  [source: PMID:23108400 "SDCCAG3 is a novel endosomal protein, primarily localized at the early/recycling endosomal compartment"].
 - VPS35 interactome hit; colocalizes with retromer-decorated endosomes; depletion reduces
   surface GLUT1, with only minor effects on other cargo (CD97)
-  [PMID:25278552 "Suppression of SDCCAG3 led to a decrease in GLUT1 surface expression and a reduction in whole-cell levels"].
+  [source: PMID:25278552 "Suppression of SDCCAG3 led to a decrease in GLUT1 surface expression and a reduction in whole-cell levels"].
 - Basal body localization, IFT88 binding via aa 1-100, required for ciliary length/number and
   polycystin-2 ciliary localization
-  [PMID:27767179 "we demonstrate that SDCCAG3 is important for ciliary localization of the membrane protein Polycystin-2"].
+  [source: PMID:27767179 "we demonstrate that SDCCAG3 is important for ciliary localization of the membrane protein Polycystin-2"].
 - Mouse: required for TNFRSF1A surface presentation (PMID:16332174, not cached; via mouse
   UniProt only). Not used as support.
 - No molecular activity has been defined for ENTR1 in any species; it is an adaptor-like

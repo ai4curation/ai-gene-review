@@ -13,8 +13,7 @@ in `publications/`. No `-deep-research-*.md` file exists for this gene.
   Sebé-Pedrós et al. 2012.
 - InterPro: two WW domains (278-310, 340-373 in the UniProt model), IPR051583 YAP1
   family; PANTHER PTHR17616:SF8 "TRANSCRIPTIONAL COACTIVATOR YORKIE".
-- Single Yorkie/YAP/TAZ ortholog in the genome [PMID:38517944 "generating a mutant of
-  the single Yorkie/YAP/TAZ ortholog found in the genome (coYki)"].
+- Single Yorkie/YAP/TAZ ortholog in the genome [source: PMID:38517944 "generating a mutant of the single Yorkie/YAP/TAZ ortholog found in the genome (coYki)"].
 
 ### Sequence-numbering caveat (my own observation, not from a paper)
 
@@ -30,89 +29,54 @@ raised as a suggested question.
 ## Domain architecture and predicted function
 
 - Conserved WW domains, phosphoregulatory sites and N-terminal TEAD-binding domain
-  [PMID:35659869 "Protein domain architecture is conserved between Capsaspora Yorkie
-  (coYki) and animal YAP/TAZ/Yorkie proteins, including conservation of tandem WW
-  domains, phosphoregulatory sites, and an N-terminal TEAD-binding domain (TBD)"].
-- [PMID:22832104 "all these non-metazoan Yki homologs contain highly conserved
-  functional sites like the Hippo pathway responsive phosphorylation site S168/127 and
-  the N-terminal homology region that is critical for interaction with Sd/TEAD
-  transcription factor"].
+  [source: PMID:35659869 "Protein domain architecture is conserved between Capsaspora Yorkie (coYki) and animal YAP/TAZ/Yorkie proteins, including conservation of tandem WW domains, phosphoregulatory sites, and an N-terminal TEAD-binding domain (TBD)"].
+- [source: PMID:22832104 "all these non-metazoan Yki homologs contain highly conserved functional sites like the Hippo pathway responsive phosphorylation site S168/127 and the N-terminal homology region that is critical for interaction with Sd/TEAD transcription factor"].
 
 ## Heterologous activity in Drosophila (PMID:22832104) - demonstrated, but not in Capsaspora
 
 - Co-Yki alone, overexpressed in the fly eye, does not cause overgrowth (small rough
-  eye) [PMID:22832104 "overexpression of Co-Yki (GMR>Co-Yki) did not result in any
-  tissue overgrowth, but rather caused a small and rough eye phenotype"].
+  eye) [source: PMID:22832104 "overexpression of Co-Yki (GMR>Co-Yki) did not result in any tissue overgrowth, but rather caused a small and rough eye phenotype"].
 - Co-Yki + Co-Sd (Capsaspora Scalloped/TEAD) together give massive overgrowth
-  [PMID:22832104 "co-expression of Co-Yki and Co-Sd (GMR>Co-Sd+Co-Yki) resulted in
-  massive tissue overgrowth resembling that caused by co-expression of their
-  Drosophila counterparts"].
-- Target genes Diap1 and Ex induced [PMID:22832104 "showed a marked upregulation of
-  Diap1 and Ex staining posterior to the morphogenetic furrow"].
+  [source: PMID:22832104 "co-expression of Co-Yki and Co-Sd (GMR>Co-Sd+Co-Yki) resulted in massive tissue overgrowth resembling that caused by co-expression of their Drosophila counterparts"].
+- Target genes Diap1 and Ex induced [source: PMID:22832104 "showed a marked upregulation of Diap1 and Ex staining posterior to the morphogenetic furrow"].
 - Physical interaction (co-IP, epitope-tagged, S2R+ cells) and HRE-luciferase
-  activation [PMID:22832104 "epitope-tagged Co-Sd and Co-Yki immunoprecipitated with
-  each other in Drosophila S2R+ cells (Figure 4A), demonstrating their ability to form
-  a protein complex"]; [PMID:22832104 "co-expression of Co-Sd and Co-Yki stimulated the
-  transcription of the HRE-luciferase reporter in Drosophila S2R+ cells"].
-- Co-Hpo phosphorylates/inhibits Co-Yki in S2R+ [PMID:22832104 "Co-Hpo significantly
-  inhibited Co-Sd/Co-Yki-mediated activation of the diap1 HRE-luciferase reporter in
-  S2R+ cells"]; [PMID:22832104 "expression of Co-Hpo induced phosphorylation of Co-Yki
-  in S2R+ cells, and this phosphorylation was further enhanced by co-expression of
-  Dm-Wts"].
+  activation [source: PMID:22832104 "epitope-tagged Co-Sd and Co-Yki immunoprecipitated with each other in Drosophila S2R+ cells (Figure 4A), demonstrating their ability to form a protein complex"]; [source: PMID:22832104 "co-expression of Co-Sd and Co-Yki stimulated the transcription of the HRE-luciferase reporter in Drosophila S2R+ cells"].
+- Co-Hpo phosphorylates/inhibits Co-Yki in S2R+ [source: PMID:22832104 "Co-Hpo significantly inhibited Co-Sd/Co-Yki-mediated activation of the diap1 HRE-luciferase reporter in S2R+ cells"]; [source: PMID:22832104 "expression of Co-Hpo induced phosphorylation of Co-Yki in S2R+ cells, and this phosphorylation was further enhanced by co-expression of Dm-Wts"].
 - Note the "growth-regulatory activity" is a property shown in Drosophila tissue, not
   in Capsaspora, where coYki does not control proliferation (below).
 
 ## In Capsaspora (PMID:35659869, PMID:38517944) - demonstrated
 
 ### Knockout (coYki -/-, TBD replaced on both alleles by homologous recombination)
-- [PMID:35659869 "replacing the putative TBD from each allele of the coYki gene with a
-  distinct selectable antibiotic marker"].
-- No proliferation phenotype [PMID:35659869 "we observed no significant difference in
-  cell proliferation between WT and coYki -/- cells in either condition"]; EdU in
+- [source: PMID:35659869 "replacing the putative TBD from each allele of the coYki gene with a distinct selectable antibiotic marker"].
+- No proliferation phenotype [source: PMID:35659869 "we observed no significant difference in cell proliferation between WT and coYki -/- cells in either condition"]; EdU in
   aggregates also unchanged.
-- Aggregates flatter, less circular, same size [PMID:35659869 "coYki -/- aggregates
-  were asymmetric and less circular than WT aggregates"].
-- Increased cell-substrate adhesion, normal cell-cell adhesion [PMID:35659869
-  "indicating that coYki negatively regulates cell"] (the full sentence contains an
+- Aggregates flatter, less circular, same size [source: PMID:35659869 "coYki -/- aggregates were asymmetric and less circular than WT aggregates"].
+- Increased cell-substrate adhesion, normal cell-cell adhesion [source: PMID:35659869 "indicating that coYki negatively regulates cell"] (the full sentence contains an
   en dash; see paper).
 - Ectopic actin-depleted blebs, rescued by coYki transgene
-  [PMID:35659869 "a phenotype that was rescued in coYki -/- cells expressing a coYki
-  transgene"]; [PMID:35659869 "These results suggest that the protrusions observed in
-  coYki -/- cells are actin-depleted blebs"].
-- Blebbistatin suppresses blebbing and rescues aggregate shape [PMID:35659869
-  "blebbistatin also rescued the abnormal morphology of coYki -/- aggregates"].
+  [source: PMID:35659869 "a phenotype that was rescued in coYki -/- cells expressing a coYki transgene"]; [source: PMID:35659869 "These results suggest that the protrusions observed in coYki -/- cells are actin-depleted blebs"].
+- Blebbistatin suppresses blebbing and rescues aggregate shape [source: PMID:35659869 "blebbistatin also rescued the abnormal morphology of coYki -/- aggregates"].
 - RNA-seq: 1205 DE genes (397 down, 808 up in mutant); actin-binding genes enriched
-  among up-regulated; no proliferation/cell-cycle enrichment [PMID:35659869 "This
-  analysis revealed 1205 differentially expressed genes, including 397 downregulated"];
-  [PMID:35659869 "no enrichment was detected in functional categories of cell
-  proliferation or the cell cycle"]. Authors flag possible transcription-independent
-  action [PMID:35659869 "we cannot formally exclude the possibility that coYki may also
-  regulate cytoskeletal dynamics in a transcription-independent manner"].
-- Two integrin-beta genes upregulated in mutant [PMID:35659869 "two integrin-β genes
-  (CAOG_05058 and CAOG_01283) are upregulated in coYki -/- cells"].
+  among up-regulated; no proliferation/cell-cycle enrichment [source: PMID:35659869 "This analysis revealed 1205 differentially expressed genes, including 397 downregulated"];
+  [source: PMID:35659869 "no enrichment was detected in functional categories of cell proliferation or the cell cycle"]. Authors flag possible transcription-independent
+  action [source: PMID:35659869 "we cannot formally exclude the possibility that coYki may also regulate cytoskeletal dynamics in a transcription-independent manner"].
+- Two integrin-beta genes upregulated in mutant [source: PMID:35659869 "two integrin-β genes (CAOG_05058 and CAOG_01283) are upregulated in coYki -/- cells"].
 
 ### Localization
 - mScarlet-coYki (transient, WT cells) is cytoplasm-enriched; 4SA mutant uniform or
-  nuclear [PMID:35659869 "Cells transfected with mScarlet-coYki showed mScarlet
-  enriched in the cytoplasm relative to the nucleus"]; [PMID:35659869 "the majority of
-  cells transfected with mScarlet-coYki 4SA showed uniform mScarlet signal throughout
-  the cell or enriched mScarlet signal in the nucleus"].
+  nuclear [source: PMID:35659869 "Cells transfected with mScarlet-coYki showed mScarlet enriched in the cytoplasm relative to the nucleus"]; [source: PMID:35659869 "the majority of cells transfected with mScarlet-coYki 4SA showed uniform mScarlet signal throughout the cell or enriched mScarlet signal in the nucleus"].
 - In coHpo-/- and coWts-/- cells, mScarlet-coYki nuclear >= cytoplasmic
-  [PMID:38517944 "the majority of coHpo-/- and coWts-/- cells showed nuclear levels of
-  mScarlet-coYki greater than or equal to that seen in the cytoplasm"];
-  [PMID:38517944 "these results show that the Capsaspora Hippo kinase cascade regulates
-  coYki by cytoplasmic sequestration"].
+  [source: PMID:38517944 "the majority of coHpo-/- and coWts-/- cells showed nuclear levels of mScarlet-coYki greater than or equal to that seen in the cytoplasm"];
+  [source: PMID:38517944 "these results show that the Capsaspora Hippo kinase cascade regulates coYki by cytoplasmic sequestration"].
 - Density regulation of coYki localization was NOT examined in these papers (I found no
   experiment varying cell density and scoring coYki localization).
 
 ### Hyperactive coYki (PMID:38517944)
 - coYki 4SA stable transgene phenocopies coHpo/coWts loss (increased aggregate cell
-  packing, elongated adherent cells) [PMID:38517944 "stable transgenic expression of
-  coYki 4SA resulted in increased cell packing of Capsaspora aggregates"].
-- Requires the TEAD-binding residue: [PMID:38517944 "in contrast to coYki 4SA, the
-  expression of a coYki 4SA F123A mutant did not affect cell or aggregate morphology"];
-  [PMID:38517944 "This result indicates that these phenotypes are mediated by the
-  transcriptional activity of coYki."]
+  packing, elongated adherent cells) [source: PMID:38517944 "stable transgenic expression of coYki 4SA resulted in increased cell packing of Capsaspora aggregates"].
+- Requires the TEAD-binding residue: [source: PMID:38517944 "in contrast to coYki 4SA, the expression of a coYki 4SA F123A mutant did not affect cell or aggregate morphology"];
+  [source: PMID:38517944 "This result indicates that these phenotypes are mediated by the transcriptional activity of coYki."]
 - 107-gene "core Hippo pathway" DE set shared by coYki, coHpo, coWts mutants; enriched
   in membrane proteins and laminin G domain proteins.
 - No direct coYki-coSd interaction or ChIP has been done in Capsaspora itself.

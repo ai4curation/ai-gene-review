@@ -7,12 +7,9 @@ Notch signaling pathway (GO:0045747).
 
 ## Co-ligand function
 
-- Secreted, diffusible, binds LIN-12 ECD [PMID:18700817 "OSM-11 is a secreted, diffusible protein that, like
-  previously described C. elegans Delta, Serrate, and LAG-2 (DSL) ligands, can interact with the lineage
-  defective-12 (LIN-12) Notch receptor extracellular domain."]
+- Secreted, diffusible, binds LIN-12 ECD [source: PMID:18700817 "OSM-11 is a secreted, diffusible protein that, like previously described C. elegans Delta, Serrate, and LAG-2 (DSL) ligands, can interact with the lineage defective-12 (LIN-12) Notch receptor extracellular domain."]
 - Bipartite ligand model: C. elegans DSL ligands lack a DOS motif, so a DSL ligand plus a DOS protein may both be
-  required [PMID:18700817 "DSL ligands such as LAG-2 lack a DOS motif; C. elegans DSL ligands, such as LAG-2, and
-  DOS-motif proteins, such as OSM-11, may both be required to activate LIN-12 Notch receptor signaling in vivo."]
+  required [source: PMID:18700817 "DSL ligands such as LAG-2 lack a DOS motif; C. elegans DSL ligands, such as LAG-2, and DOS-motif proteins, such as OSM-11, may both be required to activate LIN-12 Notch receptor signaling in vivo."]
 - Mammalian DLK1 substitutes for OSM-11 [PMID:18700817].
 - Acts with LAG-2 on LIN-12 and GLP-1 in adult neurons (octanol avoidance, quiescence); secreted from seam
   cells into the pseudocoelom [PMID:21549604].

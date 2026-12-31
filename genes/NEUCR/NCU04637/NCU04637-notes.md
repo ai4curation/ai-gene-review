@@ -49,9 +49,7 @@ relative by subfamily: S. cerevisiae RVS167 (P39743). Note that pombe Hob1 (same
 dispensable for endocytosis (InterPro IPR046982 text), a lineage-specific divergence.
 
 New in-species evidence: PMID:22646057 (abstract only) - N. crassa rvs-161 and rvs-167 deletion
-mutants show reduced endocytic PAF26 internalization [PMID:22646057 "Deletion mutants of the
-endocytic proteins RVS-161, RVS-167 and RAB-5 exhibited reduced rates of PAF26 internalization and
-fungicidal activity."]. NCU04637 is the only SF1 protein, so this RVS-167 is presumably NCU04637.
+mutants show reduced endocytic PAF26 internalization [source: PMID:22646057 "Deletion mutants of the endocytic proteins RVS-161, RVS-167 and RAB-5 exhibited reduced rates of PAF26 internalization and fungicidal activity."]. NCU04637 is the only SF1 protein, so this RVS-167 is presumably NCU04637.
 Also cached PMID:22082017 (yeast Rvs167 SH3 binds Vps1; heterodimer disassembles Vps1 oligomers).
 
 Changes vs previous review:

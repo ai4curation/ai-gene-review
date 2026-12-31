@@ -9,23 +9,17 @@ E-utilities were returning errors) and the UniProt record (reviewed).
 
 - AruH is a class I PLP-dependent aminotransferase that catalyses the first step
   of the arginine transaminase (ATA) pathway, L-arginine + pyruvate to
-  2-ketoarginine + L-alanine [PMID:17416668 "High-performance liquid chromatography
-  and mass spectrometry (MS) analyses were employed to detect the presence of the
-  transamination products 2-ketoarginine and L-alanine, thus demonstrating the
-  proposed biochemical reaction catalyzed by AruH"]. The recombinant enzyme was
+  2-ketoarginine + L-alanine [source: PMID:17416668 "High-performance liquid chromatography and mass spectrometry (MS) analyses were employed to detect the presence of the transamination products 2-ketoarginine and L-alanine, thus demonstrating the proposed biochemical reaction catalyzed by AruH"]. The recombinant enzyme was
   purified to homogeneity; ping-pong kinetics, Km 13.9 mM for L-arginine and
   1.6 mM for pyruvate, pH optimum 9.0, homodimer.
-- Substrate range Arg > Lys > Met > Leu > Orn > Gln [PMID:17416668 "it has a novel
-  substrate specificity with an order of preference of Arg > Lys > Met > Leu > Orn >
-  Gln"].
+- Substrate range Arg > Lys > Met > Leu > Orn > Gln [source: PMID:17416668 "it has a novel substrate specificity with an order of preference of Arg > Lys > Met > Leu > Orn > Gln"].
 - Genetics: an aruH knockout abolishes the arginine-inducible
   arginine:pyruvate transaminase activity of an aruF background and its growth on
-  arginine [PMID:17416670 "This ATase activity was abolished when an aruH knockout
-  was introduced into the strain."]. The ATA pathway is the second aerobic
+  arginine [source: PMID:17416670 "This ATase activity was abolished when an aruH knockout was introduced into the strain."]. The ATA pathway is the second aerobic
   arginine catabolic route after the AST pathway; aruHI are induced by arginine
   via AruRS.
 - AruH is not the AspC aspartate transaminase it was originally annotated as
-  [PMID:17416670 "we concluded that AruH is not the homologue of E. coli AspC"].
+  [source: PMID:17416670 "we concluded that AruH is not the homologue of E. coli AspC"].
 - GO term: GO:0047635 L-alanine:oxo-acid transaminase activity has RHEA:13833
   (L-arginine + pyruvate = 5-guanidino-2-oxopentanoate + L-alanine, EC 2.6.1.84)
   as a narrowMatch xref, so it is the most specific existing GO term for the AruH

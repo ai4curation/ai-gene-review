@@ -3,7 +3,7 @@
 UniProt: **K9X2S2** (K9X2S2_9NOST; unreviewed, TrEMBL), 635 aa, MW 69,147. ORF name
 **Cylst_4888**. Taxon NCBITaxon:56107 (*Cylindrospermum stagnale* PCC 7417, a filamentous,
 heterocyst-forming Nostocaceae). UniProt SubName "N-acetylmuramoyl-L-alanine amidase"
-[file:CYLST/AmiC2/AmiC2-uniprot.txt "SubName: Full=N-acetylmuramoyl-L-alanine amidase"].
+[source: file:CYLST/AmiC2/AmiC2-uniprot.txt "SubName: Full=N-acetylmuramoyl-L-alanine amidase"].
 
 ## Orthology basis (this protein is NOT directly characterized)
 
@@ -24,10 +24,7 @@ Unlike *Nostoc/Anabaena* PCC 7120, *A. variabilis* (Q3MD47/Q3MD48) and *N. punct
 (B2J2S4/B2J2S3), which carry a **tandem AmiC1/AmiC2 amidase pair**, *C. stagnale* has this
 AmiC2 ortholog (K9X2S2) as a **standalone gene**: no adjacent AmiC1 paralog was detected, and
 **both PCC 7120 AmiC exemplars (AmiC1 and AmiC2) reciprocate to the single K9X2S2**
-[file:CYLST/AmiC2/AmiC2-notes.md; modules/septal_junction/RESULTS.md "this genome has **no
-tandem AmiC1** — the AmiC2 ortholog (K9X2S2) is standalone and both 7120 AmiC exemplars
-reciprocate to it, so the AmiC1/AmiC2 duplication appears to be a *Nostoc/Anabaena*-specific
-event rather than ancestral to the module"]. This is an interesting comparative finding: the
+[file:modules/septal_junction/RESULTS.md; not found word for word in our copy: this genome has **no tandem AmiC1** — the AmiC2 ortholog (K9X2S2) is standalone and both 7120 AmiC exemplars reciprocate to it, so the AmiC1/AmiC2 duplication appears to be a *Nostoc/Anabaena*-specific event rather than ancestral to the module]. This is an interesting comparative finding: the
 AmiC1/AmiC2 duplication appears to be a *Nostoc/Anabaena*-specific event rather than ancestral
 to the septal-junction module, and in *C. stagnale* a single AmiC likely carries out the
 septal-PG nanopore-drilling role that is (partly redundantly) shared between two amidases in
@@ -55,8 +52,7 @@ identical to that of the characterized 7120/*N. punctiforme* AmiC2.
 The characterized ortholog is a bona fide N-acetylmuramoyl-L-alanine amidase (EC 3.5.1.28)
 that hydrolyses the bond between N-acetylmuramoyl residues and L-alanine in peptidoglycan.
 The single-gene *amiC2* mutant of *N. punctiforme*
-[PMID:21244533 "mutation of a single gene, encoding cell wall amidase AmiC2, completely
-changes the morphology and abrogates cell differentiation and intercellular communication"].
+[source: PMID:21244533 "mutation of a single gene, encoding cell wall amidase AmiC2, completely changes the morphology and abrogates cell differentiation and intercellular communication"].
 The GOA IEA amidase-activity assignment (InterPro IPR002508 / PANTHER PTN002018865) for
 K9X2S2 is thus consistent with both the catalytic domain and the orthologous biochemistry.
 ACCEPT.
@@ -64,14 +60,9 @@ ACCEPT.
 ## Biological process — septal PG remodelling / nanopore array / cell–cell communication
 
 In PCC 7120 the AmiC2 ortholog perforates the septal peptidoglycan, creating the nanopore
-array [PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of
-nanopores, which may be the framework for septal junction complexes"]. Inactivation of either
+array [source: PMID:28929086 "This enzyme perforates the septal peptidoglycan creating an array of nanopores, which may be the framework for septal junction complexes"]. Inactivation of either
 amidase reduces the nanopore array and impairs FRAP tracer exchange, and the double mutant
-loses filament morphology and heterocyst differentiation [PMID:28929086 "Inactivation of
-either amidase resulted in significant reduction in nanopore count and in the rate of
-fluorescent tracer exchange between neighboring cells measured by FRAP analysis. In an amiC1
-amiC2 double mutant, filament morphology was affected and heterocyst differentiation was
-abolished"].
+loses filament morphology and heterocyst differentiation [source: PMID:28929086 "Inactivation of either amidase resulted in significant reduction in nanopore count and in the rate of fluorescent tracer exchange between neighboring cells measured by FRAP analysis. In an amiC1 amiC2 double mutant, filament morphology was affected and heterocyst differentiation was abolished"].
 
 For K9X2S2 (by orthology, ISS):
 - **GO:0009253 peptidoglycan catabolic process** — amidase cleavage of PG is PG catabolism

@@ -4,7 +4,7 @@ UniProt C8VBM8 (FLBB_EMENI). bZIP transcription factor; upstream developmental
 activator. Upstream-activation tier of the module.
 
 - bZIP TF controlling asexual development; binds DNA (IDA); dual hyphal-tip and
-  nuclear localization. [PMID:17993569 "Basic-zipper-type transcription factor FlbB controls asexual development in Aspergillus nidulans"]; [PMID:19656299 "The bZIP-type transcription factor FlbB regulates distinct morphogenetic stages of colony formation in Aspergillus nidulans"].
+  nuclear localization. "Basic-zipper-type transcription factor FlbB controls asexual development in Aspergillus nidulans" (PMID:17993569); "The bZIP-type transcription factor FlbB regulates distinct morphogenetic stages of colony formation in Aspergillus nidulans" (PMID:19656299).
 - Associates with FlbE at the hyphal tip [PMID:19007409]. Core MF GO:0003700; all
   annotations ACCEPT.
 
@@ -41,25 +41,20 @@ PMID:25701285, PMID:31065746), found by a PubMed search for "FlbB AND Aspergillu
   donors' oxidative-stress terms to this node. That omission is treated as
   deliberate, and no stress-response process is added for FlbB.
 - PMID:21423749 lists 40 Pezizomycotina FlbB orthologs, NCU07379 among them, and
-  reports that the NCU07379 knockout "conidiates normally" [PMID:21423749 "This
-  mutant conidiates normally."]. The conidiation role is therefore experimentally
+  reports that the NCU07379 knockout "conidiates normally" [source: PMID:21423749 "This mutant conidiates normally."]. The conidiation role is therefore experimentally
   established only in A. nidulans (and other Aspergillus species). It should not be
   transferred to Sordariomycetes without species-specific evidence.
 
 ### Experimentally established in A. nidulans
 - bZIP TF needed for brlA expression; the null is fluffy and aconidial
-  [PMID:17993569 "no brlA expression was detected in the flbB -null mutant"].
-- Activates flbD, then FlbB and FlbD jointly activate brlA [PMID:20132447 "Both
-  factors then jointly activate brlA"]. The ΔflbB RNA-seq confirms that FlbB
+  [source: PMID:17993569 "no brlA expression was detected in the flbB -null mutant"].
+- Activates flbD, then FlbB and FlbD jointly activate brlA [source: PMID:20132447 "Both factors then jointly activate brlA"]. The ΔflbB RNA-seq confirms that FlbB
   activates flbD and brlA [PMID:25701285].
-- ChIP: FlbB binds the brlA promoter, and needs FlbD to do so [PMID:31065746
-  "chromatin immunoprecipitation assays showed that FlbB cannot bind brlA p in the
-  absence of FlbD"].
+- ChIP: FlbB binds the brlA promoter, and needs FlbD to do so [source: PMID:31065746 "chromatin immunoprecipitation assays showed that FlbB cannot bind brlA p in the absence of FlbD"].
 - Localizes to the hyphal tip (needs FlbE, Cys382 and the bZIP domain) and to
   nuclei (needs a bipartite NLS; dynein-dependent retrograde transport;
   accumulation needs FlbD) [PMID:26256571; PMID:31065746].
-- The C382A point mutant is fluffy [PMID:21423749 "flbB-C382A exhibited a fluffy
-  phenotype with sparse conidiation"]. This confirms that PMID:21423749 contains
+- The C382A point mutant is fluffy [source: PMID:21423749 "flbB-C382A exhibited a fluffy phenotype with sparse conidiation"]. This confirms that PMID:21423749 contains
   genuine IMP evidence, not only bioinformatics.
 - Other phenotypes (branching, osmotic autolysis, the dba cluster, urdA and sexual
   repression) are downstream or pleiotropic. No process terms were added for them.

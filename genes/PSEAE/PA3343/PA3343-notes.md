@@ -26,15 +26,11 @@ Literature search (Europe PMC, 2026-11-05, mostly 503 errors; PubMed web search
    (complemented), and the ΔhptBΔhsbD mutant hyper-swarms about 9-fold. ΔhsbD is
    deficient in chemotaxis and twitching. HsbD-YFP localises to the cell periphery
    with polar foci. Note: the paper states that PA3343 made 445 pmol/mg in
-   Kulasekara's assay [PMID:27792789 "with 445 pmol of c-di-GMP produced per mg of
-   wet cell weight"]; Table 1 of PMID:16477007 gives 22 for PA3343 and 445 for the
+   Kulasekara's assay [source: PMID:27792789 "with 445 pmol of c-di-GMP produced per mg of wet cell weight"]; Table 1 of PMID:16477007 gives 22 for PA3343 and 445 for the
    next row, PA3702 (WspR). The citation misreads the table by one row; it does not
    affect the conclusion that PA3343 is active.
 3. Eilers et al. 2022 [PMID:35935233]: ΔhsbD slightly increased attachment
-   [PMID:35935233 "Three of the mutants in a putative dgc gene resulted in a slight
-   upregulation of attachment (fold change ranging between 1.2 and 1.4): PA2771
-   (dcsbis; Chen et al., 2016), PA3343 (hsbD; Valentini et al., 2016) and most
-   significantly PA4396."].
+   [source: PMID:35935233 "Three of the mutants in a putative dgc gene resulted in a slight upregulation of attachment (fold change ranging between 1.2 and 1.4): PA2771 (dcsbis; Chen et al., 2016), PA3343 (hsbD; Valentini et al., 2016) and most significantly PA4396."].
 
 The direction of HsbD's effect on biofilm differs by background: positive in ΔhptB
 (PMID:27792789), negative or neutral in single mutants (PMID:16477007,

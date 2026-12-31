@@ -10,17 +10,17 @@ full.
 ### Identity and literature
 
 - 726 aa VgrG-family spike protein. Its gene is unlinked from HSI-I
-  [PMID:20114026 "The PA0091 locus is located within HSI-I, while the PA2685 locus is found at an unlinked site that lacks other apparent T6S elements"],
+  [source: PMID:20114026 "The PA0091 locus is located within HSI-I, while the PA2685 locus is found at an unlinked site that lacks other apparent T6S elements"],
   but is co-regulated with it through RetS. Originally named vgrG4.
 - Among the most abundant proteins of the on-state H1-T6SS secretome, and
   required with vgrG1a for Hcp1 export
-  [PMID:20114026 "Western blot analysis revealed that Hcp1 secretion was abolished in both the ΔclpV1 and ΔvgrG1 ΔvgrG4 strains, however it was unaffected by tse deletion"].
+  [source: PMID:20114026 "Western blot analysis revealed that Hcp1 secretion was abolished in both the ΔclpV1 and ΔvgrG1 ΔvgrG4 strains, however it was unaffected by tse deletion"].
 - ClpV1-dependent secretion and multimerisation
-  [PMID:21325275 "We show that VgrG1a and VgrG1c form multimers, which confirmed the VgrG model predicting trimers similar to the tail spike."];
+  [source: PMID:21325275 "We show that VgrG1a and VgrG1c form multimers, which confirmed the VgrG model predicting trimers similar to the tail spike."];
   redundancy with VgrG1a
-  [PMID:21325275 "In conclusion, VgrG1a and VgrG1c are essential for efficient Hcp1 secretion but can function independently."].
+  [source: PMID:21325275 "In conclusion, VgrG1a and VgrG1c are essential for efficient Hcp1 secretion but can function independently."].
 - Carries a specific cargo, the Rhs protein RhsP1/Tse5
-  [PMID:24794869 "In this respect, VgrG1c is involved in the delivery of an Rhs protein, RhsP1"].
+  [source: PMID:24794869 "In this respect, VgrG1c is involved in the delivery of an Rhs protein, RhsP1"].
 
 ## PseudoCAP IBA-seed assessment
 

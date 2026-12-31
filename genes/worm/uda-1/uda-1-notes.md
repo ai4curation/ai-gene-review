@@ -20,7 +20,7 @@ a different family (Scan-1/CANT1 homolog), not a GDA1/CD39 paralog of uda-1.
 
 ### What is experimentally established in C. elegans (PMID:15102851, abstract only; Swiss-Prot curated text)
 
-- Activity: UDA-1 is a cation-dependent UDP/GDPase: [PMID:15102851 "UDA-1, is a UDP/GDPase encoded by the gene uda-1"].
+- Activity: UDA-1 is a cation-dependent UDP/GDPase: [source: PMID:15102851 "UDA-1, is a UDP/GDPase encoded by the gene uda-1"].
   UniProt (ECO:0000269 from PMID:15102851) says it "Hydrolyzes UDP and GDP but not any other nucleoside di-, mono- or triphosphates";
   Km 180 uM for UDP with 10 mM Ca2+; pH optimum 8.0 (UDP), 7.5 (GDP); Ca2+, Mg2+, Mn2+ cofactors.
   So, unlike fly NTPase (UDP = GDP = IDP, PMID:19467631), UniProt reports that IDP is not hydrolysed by UDA-1.
@@ -30,10 +30,9 @@ a different family (Scan-1/CANT1 homolog), not a GDA1/CD39 paralog of uda-1.
   N-glycosylated at Asn300 in vivo (glycoproteomics, PMID:12754521 / PMID:17761667 via UniProt), which
   is consistent with a luminal domain.
 - Regulation: uda-1 transcript induced up to 3.5-fold by heat, tunicamycin and ethanol, ire-1-dependent
-  [PMID:15102851 "Up-regulation of uda-1 did not occur in ire-1-deficient mutants"].
+  [source: PMID:15102851 "Up-regulation of uda-1 did not occur in ire-1-deficient mutants"].
 - Physiological role: only hypothesised. Authors propose UDP -> UMP hydrolysis relieves UGGT inhibition
-  and supplies UMP for UDP-Glc antiport [PMID:15102851 "We hypothesize that up-regulation of uda-1 favors hydrolysis
-  of the glucosyltransferase inhibitory product UDP to UMP"]. No loss-of-function data in the abstract.
+  and supplies UMP for UDP-Glc antiport [source: PMID:15102851 "We hypothesize that up-regulation of uda-1 favors hydrolysis of the glucosyltransferase inhibitory product UDP to UMP"]. No loss-of-function data in the abstract.
 
 ### Evolutionary placement
 

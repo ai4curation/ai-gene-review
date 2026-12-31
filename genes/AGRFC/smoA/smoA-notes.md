@@ -10,13 +10,13 @@
 - PMID:35074914 (Sharma et al. 2022 PNAS, full text cached) defines the sulfo-SMO cluster
   Atu3277-Atu3285 (smoA-smoI) in A. tumefaciens C58.
   - Proteomics: cluster proteins strongly increased on SQ vs glucose
-    [PMID:35074914 "The largest and most significant change we observed was an increase in the abundance of proteins encoded by a single cluster of genes (Atu3277-Atu3285) for cells grown on SQ."]
+    [source: PMID:35074914 "The largest and most significant change we observed was an increase in the abundance of proteins encoded by a single cluster of genes (Atu3277-Atu3285) for cells grown on SQ."]
   - SmoA copurifies with FMN
-    [PMID:35074914 "flavin mononucleotide (FMN) was the sole detectable flavin"]
+    [source: PMID:35074914 "flavin mononucleotide (FMN) was the sole detectable flavin"]
   - Kinetics: NADH strongly preferred over NADPH (kcat/KM 4.1e5 vs 6.8e2 M-1 s-1)
-    [PMID:35074914 "indicating that NADH is the preferred cofactor for SmoA"]
+    [source: PMID:35074914 "indicating that NADH is the preferred cofactor for SmoA"]
   - SmoA, FMN and NADH generate FMNH2 in situ for the SmoC sulfite-release assay
-    [PMID:35074914 "SmoC was incubated with SQ in the presence of SmoA, FMN, and NADH, which generate FMNH2 in situ"]
+    [source: PMID:35074914 "SmoC was incubated with SQ in the presence of SmoA, FMN, and NADH, which generate FMNH2 in situ"]
   - No structure of A. tumefaciens SmoA; homolog RoSmoA (A0A1X7D6Q3) also FMN/NADH.
 
 ## Annotation decisions

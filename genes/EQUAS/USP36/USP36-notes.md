@@ -12,10 +12,10 @@ DONKEY40 cohort review. Unreviewed TrEMBL entry, 1156 aa, "Ubiquitin carboxyl-te
 - 78.10% identity to human over 1114 aligned residues; 33-residue insertion inside USP domain (donkey 253-285); catalytic Cys131 and His415 (=human His382) conserved [file:EQUAS/USP36/USP36-bioinformatics/RESULTS.md].
 
 ## Biology
-- Nucleolar deubiquitinase that deubiquitinates and stabilizes nucleophosmin/B23 and fibrillarin; depletion reduces rRNA transcription and processing [PMID:19208757 "USP36 deubiquitylated the nucleolar proteins nucleophosmin/B23 and fibrillarin, and stabilized them by counteracting ubiquitylation-mediated proteasomal degradation"].
-- Localizes to nucleoli via C-terminal basic stretches [PMID:19208757 "USP36 localized to nucleoli via the C-terminal region"].
-- Controls selective autophagy activation [PMID:22622177 "USP36 function in p62-dependent selective autophagy is conserved in human cells"].
-- K48-linked deubiquitination of CEP63 [PMID:35989368 "USP36 is identified for stabilizing CEP63 by enhancing its K48-dependent deubiquitination"].
+- Nucleolar deubiquitinase that deubiquitinates and stabilizes nucleophosmin/B23 and fibrillarin; depletion reduces rRNA transcription and processing [source: PMID:19208757 "USP36 deubiquitylated the nucleolar proteins nucleophosmin/B23 and fibrillarin, and stabilized them by counteracting ubiquitylation-mediated proteasomal degradation"].
+- Localizes to nucleoli via C-terminal basic stretches [source: PMID:19208757 "USP36 localized to nucleoli via the C-terminal region"].
+- Controls selective autophagy activation [source: PMID:22622177 "USP36 function in p62-dependent selective autophagy is conserved in human cells"].
+- K48-linked deubiquitination of CEP63 [source: PMID:35989368 "USP36 is identified for stabilizing CEP63 by enhancing its K48-dependent deubiquitination"].
 - H2B deubiquitination at promoters (PMID:29274341, not cached; via human UniProt).
 
 ## Decisions
@@ -46,9 +46,9 @@ ProtNLM2 files were not opened or used.
 - nucleus: ACCEPT -> MODIFY to nucleolus (general term; gene carries nucleolus).
 - chromatin organization: KEEP_AS_NON_CORE -> MODIFY to chromatin remodeling (is_a child, verified OLS; gene carries it).
 - regulation of protein stability: ACCEPT -> MODIFY to protein stabilization (all evidence is stabilization).
-- H2B deubiquitinase / chromatin remodeling now quoted from PMID:29274341 [PMID:29274341 "We show that USP36 interacts with H2B and deubiquitinates H2Bub1 in cells and in vitro"]; note the p21 effect is "primarily within its gene body", not just promoters as UniProt says.
+- H2B deubiquitinase / chromatin remodeling now quoted from PMID:29274341 [source: PMID:29274341 "We show that USP36 interacts with H2B and deubiquitinates H2Bub1 in cells and in vitro"]; note the p21 effect is "primarily within its gene body", not just promoters as UniProt says.
 - cytoplasm/cytosol: quoted from PMID:27445338 (rat PC12) instead of UniProt.
-- regulation of apoptotic process: kept MARK_AS_OVER_ANNOTATED; apoptosis after knockdown is downstream of DHX33/ribosome biogenesis loss [PMID:29273634 "USP36 down-regulation alters cell proliferation in human cancer cells by inducing both apoptosis and cell cycle arrest"].
+- regulation of apoptotic process: kept MARK_AS_OVER_ANNOTATED; apoptosis after knockdown is downstream of DHX33/ribosome biogenesis loss [source: PMID:29273634 "USP36 down-regulation alters cell proliferation in human cancer cells by inducing both apoptosis and cell cycle arrest"].
 - Description rewritten (adds DHX33, RNA Pol I, c-Myc, SUMOylation, NEDD4L; corrects "promoters"; states splice-form identity).
 - SUMO ligase activity (PMID:36912080) not added as NEW: single-laboratory report, not curated for human; raised as a suggested question.
 

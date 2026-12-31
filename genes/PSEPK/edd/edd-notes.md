@@ -3,16 +3,11 @@
 - UniProt Q88P43 identifies `edd` / `PP_1010` in *Pseudomonas putida* KT2440 as
   phosphogluconate dehydratase (EC 4.2.1.12) of the IlvD/Edd family and states
   that it catalyzes dehydration of 6-phospho-D-gluconate to
-  2-dehydro-3-deoxy-6-phospho-D-gluconate. [file:PSEPK/edd/edd-uniprot.txt,
-  "RecName: Full=Phosphogluconate dehydratase"; "Catalyzes the dehydration of
-  6-phospho-D-gluconate to 2-dehydro-3-deoxy-6-phospho-D-gluconate"; "Belongs to
-  the IlvD/Edd family"]
+  2-dehydro-3-deoxy-6-phospho-D-gluconate. [source: file:PSEPK/edd/edd-uniprot.txt "RecName: Full=Phosphogluconate dehydratase"] [source: file:PSEPK/edd/edd-uniprot.txt "Catalyzes the dehydration of 6-phospho-D-gluconate to 2-dehydro-3-deoxy-6-phospho-D-gluconate"] [source: file:PSEPK/edd/edd-uniprot.txt "Belongs to the IlvD/Edd family"]
 
 - UniProt also predicts a bound [4Fe-4S] cluster with specific ligand residues,
   supporting the cofactor-binding annotation as mechanistically plausible rather
-  than the primary biological function. [file:PSEPK/edd/edd-uniprot.txt,
-  "Name=[4Fe-4S] cluster"; "Binds 1 [4Fe-4S] cluster"; "BINDING         154";
-  "BINDING         221"]
+  than the primary biological function. [source: file:PSEPK/edd/edd-uniprot.txt "Name=[4Fe-4S] cluster"] [source: file:PSEPK/edd/edd-uniprot.txt "Binds 1 [4Fe-4S] cluster"] [source: file:PSEPK/edd/edd-uniprot.txt "BINDING 154"] [source: file:PSEPK/edd/edd-uniprot.txt "BINDING 221"]
 
 - A KT2440 glucose-metabolism review/experimental study describes 6PG entering
   the ED route by conversion to KDPG through Edd and includes `edd (PP1010,
@@ -27,11 +22,7 @@
   route; pathway-level studies connect this organization to redox balance and
   oxidative-stress tolerance. This supports retaining the ED-process annotation,
   but it does not justify broad extra pathway over-annotation beyond the specific
-  ED-through-6PG term already present. [PMID:23301697 The Entner-Doudoroff
-  pathway empowers Pseudomonas putida KT2440 with a high tolerance to oxidative
-  stress, "Glucose catabolism of Pseudomonas putida is carried out exclusively
-  through the Entner-Doudoroff (ED) pathway"; "ED was essential for sugar
-  catabolism"; "required for counteracting oxidative stress"]
+  ED-through-6PG term already present. [source: PMID:23301697 "Glucose catabolism of Pseudomonas putida is carried out exclusively through the Entner-Doudoroff (ED) pathway"] (The Entner-Doudoroff pathway empowers Pseudomonas putida KT2440 with a high tolerance to oxidative stress) [source: PMID:23301697 "ED was essential for sugar catabolism"] [source: PMID:23301697 "required for counteracting oxidative stress"]
 
 - Working curation judgement:
   - `GO:0004456 phosphogluconate dehydratase activity` should be core/accepted.

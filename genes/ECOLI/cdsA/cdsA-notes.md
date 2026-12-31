@@ -49,29 +49,29 @@ second-guessing, per CLAUDE.md.
 
 CdsA is the CDP-diacylglycerol synthase of *E. coli*: it activates phosphatidic
 acid with CTP to give CDP-diacylglycerol plus pyrophosphate
-[file:ECOLI/cdsA/cdsA-uniprot.txt, CC:CATALYTIC ACTIVITY, "a 1,2-diacyl-sn-glycero-3-phosphate + CTP + H(+) = a CDP-1,2-"].
+[source: file:ECOLI/cdsA/cdsA-uniprot.txt "a 1,2-diacyl-sn-glycero-3-phosphate + CTP + H(+) = a CDP-1,2-"] (CC:CATALYTIC ACTIVITY).
 UniProt places it at "step 3/3" of CDP-diacylglycerol biosynthesis from
 sn-glycerol 3-phosphate [file:ECOLI/cdsA/cdsA-uniprot.txt, CC:PATHWAY].
 
 - **Purified enzyme.** Sparrow & Raetz purified it to ~90% homogeneity from an
-  overproducing strain [PMID:2995359, "has been purified to 90% homogeneity from Escherichia coli cells"],
+  overproducing strain [source: PMID:2995359 "has been purified to 90% homogeneity from Escherichia coli cells"],
   established a sequential (not ping-pong) mechanism and surface-dilution
-  kinetics in Triton X-100 [PMID:2995359, "The pure enzyme displays surface dilution kinetics when assayed in the presence of Triton X-100."],
+  kinetics in Triton X-100 [source: PMID:2995359 "The pure enzyme displays surface dilution kinetics when assayed in the presence of Triton X-100."],
   and matched the amino-acid composition to the *cds* gene product of the
   companion cloning paper [PMID:2995358].
 - **Earlier partial purification.** Langley & Kennedy solubilised the activity
   from the cell envelope with digitonin and purified it ~70-fold
-  [PMID:30751, "was solubilized from the cell envelope by a differential extraction procedure involving the detergent digitonin"].
+  [source: PMID:30751 "was solubilized from the cell envelope by a differential extraction procedure involving the detergent digitonin"].
   The same enzyme uses CTP and dCTP competitively, making both CDP- and
-  dCDP-diglyceride [PMID:30751, "It therefore appears that a single enzyme catalyzes synthesis of both CDP-diglyceride and"],
+  dCDP-diglyceride [source: PMID:30751 "It therefore appears that a single enzyme catalyzes synthesis of both CDP-diglyceride and"],
   and catalyses the reverse pyrophosphorolysis
-  [PMID:30751, "The enzyme also catalyzes a pyrophosphorolysis of"]. UniProt
+  [source: PMID:30751 "The enzyme also catalyzes a pyrophosphorolysis of"]. UniProt
   records the physiological direction as left-to-right (PA → CDP-DAG)
-  [file:ECOLI/cdsA/cdsA-uniprot.txt, CC:CATALYTIC ACTIVITY, "PhysiologicalDirection=left-to-right"],
+  [source: file:ECOLI/cdsA/cdsA-uniprot.txt "PhysiologicalDirection=left-to-right"] (CC:CATALYTIC ACTIVITY),
   so the reverse reaction is an in vitro property, not a second function.
 - **In vivo requirement.** Conditionally lethal *cds* mutants accumulate PA to
   ~30% of membrane lipid above pH 8 while PE and PG synthesis stops
-  [PMID:6273438, "Above pH 8, GN80 accumulates phosphatidic acid to about 30% of the total membrane lipid"],
+  [source: PMID:6273438 "Above pH 8, GN80 accumulates phosphatidic acid to about 30% of the total membrane lipid"],
   which the authors call "definitive physiological proof that CDP-diglyceride is
   an obligatory precursor for over 90% of the phosphatidylethanolamine and
   phosphatidylglycerol". The gene is essential and cannot be deleted
@@ -83,7 +83,7 @@ UniProt: "Cell inner membrane {ECO:0000269|PubMed:15919996}; Multi-pass membrane
 protein {ECO:0000255}", eight predicted helical TRANSMEM segments, and one
 experimentally determined `TOPO_DOM 285 /note="Periplasmic"
 /evidence="ECO:0000269|PubMed:15919996"` from the Daley et al. global
-C-terminal-reporter study [PMID:15919996, "we established the periplasmic or cytoplasmic locations of the C termini for 601 inner membrane proteins"].
+C-terminal-reporter study [source: PMID:15919996 "we established the periplasmic or cytoplasmic locations of the C termini for 601 inner membrane proteins"].
 
 In a diderm bacterium the inner (cytoplasmic) membrane **is** the plasma
 membrane, so `GO:0005886` is the right CC term and `GO:0016020` membrane is a
@@ -123,14 +123,14 @@ ECO:0000269, implicate CdsA in biosynthesis of MPIase, the glycolipid
 "membrane protein integrase" of the *E. coli* inner membrane.
 
 - Cytidine deprivation lowers MPIase; CdsA overproduction raises CdsA and
-  MPIase ~3-fold [PMID:30718729, "we observed a ~3-fold increase in both the CdsA and MPIase levels"].
+  MPIase ~3-fold [source: PMID:30718729 "we observed a ~3-fold increase in both the CdsA and MPIase levels"].
 - Inverted membrane vesicles from CdsA overproducers, and partially purified
   CdsA8 (Y207H), convert [14C]PA + CTP + GlcNAc-1-phosphate into compound I
   (GlcNAc-PP-DAG), identified against a synthetic reference by TLC in two
   solvent systems and by LC-MS/MS; CDP-DAG appears to stay on the enzyme
-  [PMID:30718729, "These observations strongly suggest that CDP-DAG is synthesized and then converted to compound I on CdsA."].
+  [source: PMID:30718729 "These observations strongly suggest that CDP-DAG is synthesized and then converted to compound I on CdsA."].
 - *cdsA* depletion abolishes detectable MPIase and blocks M13 procoat
-  processing [PMID:30718729, "We found that MPIase was hardly detected in both the cdsA and cdsA/ynbB knockouts"].
+  processing [source: PMID:30718729 "We found that MPIase was hardly detected in both the cdsA and cdsA/ynbB knockouts"].
 - The paralogue YnbB restores MPIase but not phospholipid synthesis under CdsA
   depletion, i.e. it is "dedicated to MPIase biosynthesis"
   [PMID:30739787]; and both genes are described as "rate-limiting enzymes for

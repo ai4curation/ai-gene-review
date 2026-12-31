@@ -30,7 +30,7 @@ Title: "Determining the sub-cellular localization of proteins within Caenorhabdi
 - T05D4.1::GFP was one of 3 proteins used to validate the Gateway approach vs. genomic clones (Figure 3A,B) -- localization was confirmed with both methods
 - The study identified 227 GFP-tagged proteins with localized expression in body wall muscle
 - This is high-quality HDA evidence for sarcomere, dense body, and ER localization
-[PMID:21611156 "The sub-cellular localization for the T05D4.1::GFP (A, B)... proteins expressed from gateway clones using a muscle-specific promoter (A, B and C) or from genomic clones using endogenous promoters (B, D and F)"]
+[source: PMID:21611156 "The sub-cellular localization for the T05D4.1::GFP (A, B)... proteins expressed from gateway clones using a muscle-specific promoter (A, B and C) or from genomic clones using endogenous promoters (B, D and F)"]
 
 ### PMID:14704431 - Li et al. 2004 (Science)
 Title: "A map of the interactome network of the metazoan C. elegans."
@@ -38,7 +38,7 @@ Title: "A map of the interactome network of the metazoan C. elegans."
 - High-throughput Y2H screen identified >4000 interactions in C. elegans
 - aldo-1 (P54216) self-interaction detected (identical protein binding)
 - Part of the Worm Interactome WI5 map
-[PMID:14704431 "more than 4000 interactions were identified from high-throughput, yeast two-hybrid (HT=Y2H) screens"]
+[source: PMID:14704431 "more than 4000 interactions were identified from high-throughput, yeast two-hybrid (HT=Y2H) screens"]
 
 ### PMID:19123269 - Simonis et al. 2009 (Nat Methods)
 Title: "Empirically controlled mapping of the Caenorhabditis elegans protein-protein interactome network."
@@ -46,7 +46,7 @@ Title: "Empirically controlled mapping of the Caenorhabditis elegans protein-pro
 - Expanded C. elegans interactome (WI-2007/WI8)
 - aldo-1 self-interaction replicated/confirmed
 - Quality-controlled dataset comparable to low-throughput literature data
-[PMID:19123269 "the resulting dataset (Worm Interactome 2007 or WI-2007) is similar in quality to low-throughput data curated from the literature"]
+[source: PMID:19123269 "the resulting dataset (Worm Interactome 2007 or WI-2007) is similar in quality to low-throughput data curated from the literature"]
 
 ## Expression and Tissue Distribution
 

@@ -8,69 +8,54 @@ DISEASE SUSCEPTIBILITY 16); Isochorismate mutase 1; menF-like protein 1.
 - Monofunctional isochorismate synthase: chorismate <=> isochorismate, near
   equilibrium (Keq = 0.89). Does NOT convert chorismate/isochorismate to SA
   itself (no isochorismate pyruvate lyase, IPL, activity).
-  [PMID:17190832 "AtICS1 acts as a monofunctional isochorismate synthase (ICS),
-  catalyzing the conversion of chorismate to isochorismate (IC) in a reaction
-  that operates near equilibrium (K(eq) = 0.89). It does not convert chorismate
-  directly to SA (via an IC intermediate)"]
+  [source: PMID:17190832 "AtICS1 acts as a monofunctional isochorismate synthase (ICS), catalyzing the conversion of chorismate to isochorismate (IC) in a reaction that operates near equilibrium (K(eq) = 0.89). It does not convert chorismate directly to SA (via an IC intermediate)"]
 - Kinetics: Km 41.5 uM for chorismate, kcat 38.7 min-1; Mg2+ cofactor (Km 193 uM);
   pH optimum 7.5-8; active at 4 C.
-  [PMID:17190832 "AtICS1 exhibits an apparent K(m) of 41.5 mum and k(cat) = 38.7
-  min(-1) for chorismate"]
+  [source: PMID:17190832 "AtICS1 exhibits an apparent K(m) of 41.5 mum and k(cat) = 38.7 min(-1) for chorismate"]
 - Monomer (UniProt SUBUNIT). RHEA:18985; UniPathway UPA00025 (salicylate
   biosynthesis). PDB 8W6V / 8W71 (X-ray, residues 46-569).
 
 ## Localization
 - Chloroplast/plastid stroma. N-terminal transit peptide 1-45.
-  [PMID:17190832 "we show that AtICS1 is a plastid-localized, stromal protein
-  using chloroplast import assays and immunolocalization"]
-  [PMID:18451262 "the ubiquitous stromal localization of both of the ICS:GFP
-  fusions"]
+  [source: PMID:17190832 "we show that AtICS1 is a plastid-localized, stromal protein using chloroplast import assays and immunolocalization"]
+  [source: PMID:18451262 "the ubiquitous stromal localization of both of the ICS:GFP fusions"]
 
 ## Core biological process — salicylic acid biosynthesis
 - Defining genetics: SID2/ICS1 required for pathogen-induced SA; committed step.
-  [PMID:11734859 "SA is synthesized from chorismate by means of ICS, and that SA
-  made by this pathway is required for LAR and SAR responses"]
+  [source: PMID:11734859 "SA is synthesized from chorismate by means of ICS, and that SA made by this pathway is required for LAR and SAR responses"]
 - ics1 single mutants retain only ~5-10% SA after induction; redundancy with ICS2
   and an ICS-independent (phenylpropanoid) route account for residual SA.
-  [PMID:18451262 "the ics1 mutant still exhibits 5% to 10% of SA compared to the
-  wild type after adequate stimulation"]
+  [source: PMID:18451262 "the ics1 mutant still exhibits 5% to 10% of SA compared to the wild type after adequate stimulation"]
 
 ## Phylloquinone biosynthesis (non-core, redundant with ICS2)
 - ICS1 supplies isochorismate, the precursor of phylloquinone; unequal redundancy
   with ICS2.
-  [PMID:18451262 "This unequal redundancy relationship was also observed for
-  phylloquinone, another isochorismate-derived end product"]
+  [source: PMID:18451262 "This unequal redundancy relationship was also observed for phylloquinone, another isochorismate-derived end product"]
 - ics1 ics2 double mutant is devoid of phylloquinone and seedling lethal
   (photosynthetic lesions; phylloquinone is a PSI electron acceptor) — from UniProt
   DISRUPTION PHENOTYPE and PMID:16617180. menF-like ICS branch separated from the
   PHYLLO locus during plant evolution.
-  [PMID:16617180 "enabled a metabolic branch from the phylloquinone biosynthetic
-  route to independently regulate the synthesis of salicylic acid required for
-  plant defense"]
+  [source: PMID:16617180 "enabled a metabolic branch from the phylloquinone biosynthetic route to independently regulate the synthesis of salicylic acid required for plant defense"]
 
 ## Downstream SA-dependent physiology (KEEP_AS_NON_CORE; acts_upstream)
 All modeled with acts_upstream_of_or_within because ICS1 acts by making SA, not by
 directly executing these processes:
 - SAR / local resistance [PMID:11734859; PMID:17419843].
 - Defense response to bacterium / Gram-negative bacterium; stomatal immunity
-  [PMID:16959575 "stomatal closure is part of a plant innate immune response to
-  restrict bacterial invasion"], [PMID:29253890 sid2 reduced DC3000 defense].
+  [source: PMID:16959575 "stomatal closure is part of a plant innate immune response to restrict bacterial invasion"], [PMID:29253890 sid2 reduced DC3000 defense].
 - Pathogen-/drought-triggered leaf abscission
-  [PMID:29253890 "plants with reduced levels of SA, NahG and sid2, had
-  quantitatively reduced abscission"]. sid2 was the LEAST compromised defense
+  [source: PMID:29253890 "plants with reduced levels of SA, NahG and sid2, had quantitatively reduced abscission"]. sid2 was the LEAST compromised defense
   mutant tested (ICS2 likely partially redundant in flowering-stage tissues).
 - Response to cold: ICS1 cold-induced (with CBP60g, SARD1); cold SA configures the
   transcriptome but not freezing tolerance.
-  [PMID:23581962 "this chilling-induced SA biosynthesis proceeds through the
-  isochorismate synthase (ICS) pathway, with cold induction of ICS1"]
+  [source: PMID:23581962 "this chilling-induced SA biosynthesis proceeds through the isochorismate synthase (ICS) pathway, with cold induction of ICS1"]
 - Response to bacterium (S. aureus): SA-mediated [PMID:15842626].
 
 ## Removed annotation
 - GO:0031348 negative regulation of defense response (IMP, PMID:16732289): the
   cited paper concerns mlo powdery-mildew resistance and explicitly shows it is
   INDEPENDENT of SA/ET/JA. No support for ICS1 negatively regulating defense.
-  [PMID:16732289 "mlo resistance in A. thaliana does not involve the signaling
-  molecules ethylene, jasmonic acid or salicylic acid"]. Action: REMOVE.
+  [source: PMID:16732289 "mlo resistance in A. thaliana does not involve the signaling molecules ethylene, jasmonic acid or salicylic acid"]. Action: REMOVE.
 
 ## Notes on a borderline term
 - GO:0050832 defense response to fungus (PMID:17513501): the actual pathogen is
@@ -131,4 +116,4 @@ UNDECIDED actions required resolution (none were present).
 
 ## 2026-12-04: re-review of REMOVE actions
 
-- GO:0031348 negative regulation of defense response (IMP, PMID:16732289) is now UNDECIDED, not REMOVE. The row is one of ten that TAIR made on 2007-08-02 from this paper for the same term, on MLO2, SYP121, ABCG36, DTX47, COI1, JAR1, EIN2, NPR1, PAD4 and ICS1 (QuickGO by reference, checked 2026-12-04). The cached record is the abstract [PMID:16732289 "mlo resistance in A. thaliana does not involve the signaling molecules ethylene, jasmonic acid or salicylic acid, but requires a syntaxin, glycosyl hydrolase and ABC transporter."]. What the mutant of this gene showed in the mlo2 background, and which phenotype the curator recorded, is in the full text, which was not read. The same row is UNDECIDED in the NPR1 review, KEEP_AS_NON_CORE in the COI1, EIN2, JAR1 and SYP121 reviews, MARK_AS_OVER_ANNOTATED in the ABCG36 review and ACCEPT in the MLO2 review. The salicylic acid, jasmonate and ethylene rows of this set need one reading of the full text.
+- GO:0031348 negative regulation of defense response (IMP, PMID:16732289) is now UNDECIDED, not REMOVE. The row is one of ten that TAIR made on 2007-08-02 from this paper for the same term, on MLO2, SYP121, ABCG36, DTX47, COI1, JAR1, EIN2, NPR1, PAD4 and ICS1 (QuickGO by reference, checked 2026-12-04). The cached record is the abstract [source: PMID:16732289 "mlo resistance in A. thaliana does not involve the signaling molecules ethylene, jasmonic acid or salicylic acid, but requires a syntaxin, glycosyl hydrolase and ABC transporter."]. What the mutant of this gene showed in the mlo2 background, and which phenotype the curator recorded, is in the full text, which was not read. The same row is UNDECIDED in the NPR1 review, KEEP_AS_NON_CORE in the COI1, EIN2, JAR1 and SYP121 reviews, MARK_AS_OVER_ANNOTATED in the ABCG36 review and ACCEPT in the MLO2 review. The salicylic acid, jasmonate and ethylene rows of this set need one reading of the full text.

@@ -4,21 +4,21 @@ The 619-residue protein A0A1S4H8D8 falls in PTHR21646:SF33, the Nonstop/USP22 su
 
 ### Evidence from orthologs
 
-Fly Nonstop controls H2B ubiquitination. [PMID:18188155, “Herein, we establish that Nonstop actually functions as an ubiquitin protease to control the levels of ubiquitinated histone H2B in flies. We further establish that Nonstop is the functional homolog of yeast Ubp8, and can substitute for Ubp8 function in yeast cells.”]
+Fly Nonstop controls H2B ubiquitination. [source: PMID:18188155 "Herein, we establish that Nonstop actually functions as an ubiquitin protease to control the levels of ubiquitinated histone H2B in flies. We further establish that Nonstop is the functional homolog of yeast Ubp8, and can substitute for Ubp8 function in yeast cells."]
 
-The human SAGA protease acts on H2B. [PMID:18206973, “We report that USP22 is a previously uncharacterized subunit of the human SAGA transcriptional cofactor complex. Within SAGA, USP22 deubiquitylates histone H2B.”]
+The human SAGA protease acts on H2B. [source: PMID:18206973 "We report that USP22 is a previously uncharacterized subunit of the human SAGA transcriptional cofactor complex. Within SAGA, USP22 deubiquitylates histone H2B."]
 
-Human USP22 also has H2A activity. Transfer of H2A specificity remains open. [PMID:18469533, “As reported here, biochemical analysis of the substrate specificity of USP22 reveals that it deubiquitylates histone H2A in addition to H2B.”]
+Human USP22 also has H2A activity. Transfer of H2A specificity remains open. [source: PMID:18469533 "As reported here, biochemical analysis of the substrate specificity of USP22 reveals that it deubiquitylates histone H2A in addition to H2B."]
 
-The metazoan complex includes USP22, ENY2 and ATXN7L3. [PMID:18206972, “Here we demonstrate that the 2 MDa GCN5 HAT-containing metazoan TFTC/STAGA complexes contain a histone H2A and H2B deubiquitinase activity. We have identified three additional subunits of TFTC/STAGA (ATXN7L3, USP22, and ENY2) that form the deubiquitination module.”]
+The metazoan complex includes USP22, ENY2 and ATXN7L3. [source: PMID:18206972 "Here we demonstrate that the 2 MDa GCN5 HAT-containing metazoan TFTC/STAGA complexes contain a histone H2A and H2B deubiquitinase activity. We have identified three additional subunits of TFTC/STAGA (ATXN7L3, USP22, and ENY2) that form the deubiquitination module."]
 
-The reconstituted fly complex retained activity in the absence of Ataxin-7. [PMID:24493646, “Indeed, the deubiquitinase module assembled in vitro from purified Non-stop, E(y)2, and Sgf11 is enzymatically active and is unaffected by the presence or absence of Ataxin-7.”]
+The reconstituted fly complex retained activity in the absence of Ataxin-7. [source: PMID:24493646 "Indeed, the deubiquitinase module assembled in vitro from purified Non-stop, E(y)2, and Sgf11 is enzymatically active and is unaffected by the presence or absence of Ataxin-7."]
 
-The recombinant substrate was ubiquitin-AMC. [PMID:24493646, “After extensive washing with high salt, the purified deubiquitinase module was assayed for activity using the ubiquitin-AMC assay.”]
+The recombinant substrate was ubiquitin-AMC. [source: PMID:24493646 "After extensive washing with high salt, the purified deubiquitinase module was assayed for activity using the ubiquitin-AMC assay."]
 
-Fly BG3 cells and larval brains support a secondary role in SCAR turnover. [PMID:31348003, “To determine whether Non-stop counters polyubiquitination of SCAR, HA-ubiquitin and SCAR-FLAG were expressed in BG3 cells and either LacZ (negative control) or non-stop were knocked down followed by a brief period of proteasomal inhibition to preserve polyubiquitinated SCAR which would otherwise be rapidly destroyed by the proteasome (Xia et al., 2012). Immunoprecipitation of SCAR followed by immunoblotting with a ubiquitin-specific antibody revealed that knock-down of Non-stop nearly tripled levels of SCAR polyubiquitination (Figure 4C).”]
+Fly BG3 cells and larval brains support a secondary role in SCAR turnover. [source: PMID:31348003 "To determine whether Non-stop counters polyubiquitination of SCAR, HA-ubiquitin and SCAR-FLAG were expressed in BG3 cells and either LacZ (negative control) or non-stop were knocked down followed by a brief period of proteasomal inhibition to preserve polyubiquitinated SCAR which would otherwise be rapidly destroyed by the proteasome (Xia et al., 2012). Immunoprecipitation of SCAR followed by immunoblotting with a ubiquitin-specific antibody revealed that knock-down of Non-stop nearly tripled levels of SCAR polyubiquitination (Figure 4C)."]
 
-[PMID:31348003, “Wandering 3rd instar larval brains were isolated from non-stop homozygous mutant larvae and cultured for 24 hr in the presence of MG132 proteasome inhibitor. Treating non-stop brains with MG132 rescued SCAR protein amounts to levels found in wild type brains (Figure 4D). Together, these data show Non-stop counters polyubiquitination and entry of SCAR into the proteasomal degradation pathway.”]
+[source: PMID:31348003 "Wandering 3rd instar larval brains were isolated from non-stop homozygous mutant larvae and cultured for 24 hr in the presence of MG132 proteasome inhibitor. Treating non-stop brains with MG132 rescued SCAR protein amounts to levels found in wild type brains (Figure 4D). Together, these data show Non-stop counters polyubiquitination and entry of SCAR into the proteasomal degradation pathway."]
 
 ### Donor and ontology checks
 

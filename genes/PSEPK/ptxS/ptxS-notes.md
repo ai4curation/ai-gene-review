@@ -9,8 +9,8 @@ PtxS is a LacI/GalR-family transcriptional repressor that negatively controls th
 2-ketogluconate (2-KG) peripheral pathway of glucose metabolism in P. putida.
 
 - [UniProt "Negatively regulates glucose metabolism by binding directly to the promoter region of the kgu and gad operons (PubMed:20581202). It also negatively regulates its own synthesis (PubMed:20581202)."]
-- [PMID:20581202 "The genes for the periplasmic and cytoplasmic set of reactions are clustered in the host chromosome and grouped within two independent operons that are under the control of the PtxS regulator, which also modulates its own synthesis."]
-- [PMID:20581202 "Footprint analysis revealed that PtxS binds to an almost perfect palindrome that is present within the three promoters and whose consensus sequence is 5'-TGAAACCGGTTTCA-3'. This palindrome overlaps with the RNA polymerase binding site."]
+- [source: PMID:20581202 "The genes for the periplasmic and cytoplasmic set of reactions are clustered in the host chromosome and grouped within two independent operons that are under the control of the PtxS regulator, which also modulates its own synthesis."]
+- [source: PMID:20581202 "Footprint analysis revealed that PtxS binds to an almost perfect palindrome that is present within the three promoters and whose consensus sequence is 5'-TGAAACCGGTTTCA-3'. This palindrome overlaps with the RNA polymerase binding site."]
 
 DNA binding is experimentally demonstrated (footprinting, EMSA-type promoter
 binding). The CollecTF-derived GOA annotations for DNA-binding transcription
@@ -26,14 +26,14 @@ LacI/GalR-family steric repression.
 de-repression (dissociation from the operator).
 
 - [UniProt "2-ketogluconate acts as a molecular effector and causes dissociation of PtxS from its target promoter."]
-- [PMID:20581202 "in vitro we found that only 2-ketogluconate binds to the regulator with an apparent K(D) (equilibrium dissociation constant) of 15 muM, as determined using isothermal titration calorimetry assays."]
+- [source: PMID:20581202 "in vitro we found that only 2-ketogluconate binds to the regulator with an apparent K(D) (equilibrium dissociation constant) of 15 muM, as determined using isothermal titration calorimetry assays."]
 
 ## SUBUNIT
 
 Homodimer in solution (IPI identical protein binding, PMID:20581202).
 
 - [UniProt "Homodimer in solution. {ECO:0000269|PubMed:20581202}."]
-- [PMID:20581202 "Purified PtxS is a dimer that binds to the target promoters with affinities in the range of 1 to 3 muM."]
+- [source: PMID:20581202 "Purified PtxS is a dimer that binds to the target promoters with affinities in the range of 1 to 3 muM."]
 
 ## DOMAIN
 

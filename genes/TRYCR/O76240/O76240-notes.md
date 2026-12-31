@@ -28,12 +28,8 @@ alpha and beta chains, and AdoMet decarboxylation stimulated by putrescine.
 PMID:19523496 was added because it directly demonstrates the feature that
 UniProt recorded only by similarity: T. cruzi AdoMetDC is allosterically
 activated by heterodimerization with the inactive AdoMetDC paralog prozyme
-[PMID:19523496 "The T. cruzi AdoMetDC/prozyme heterodimer is 110-fold more
-active than homodimeric AdoMetDC."]. That paper frames dcAdoMet as the
-aminopropyl donor for spermidine formation from putrescine [PMID:19523496
-"AdoMetDC catalyzes the decarboxylation of S-adenosylmethione to form
-dcAdoMet, which then serves as the amino propyl donor for the formation of
-spermidine from putrescine (Scheme 1)."].
+[source: PMID:19523496 "The T. cruzi AdoMetDC/prozyme heterodimer is 110-fold more active than homodimeric AdoMetDC."]. That paper frames dcAdoMet as the
+aminopropyl donor for spermidine formation from putrescine [source: PMID:19523496 "AdoMetDC catalyzes the decarboxylation of S-adenosylmethione to form dcAdoMet, which then serves as the amino propyl donor for the formation of spermidine from putrescine (Scheme 1)."].
 
 ## Process terms
 

@@ -13,12 +13,12 @@ histidine.
 
 - It is a bifunctional protein kinase / phosphatase whose structure is a novel kinase
   fold (DUF299), unlike canonical Ser/Thr kinases
-  [PMID:17996018 "reversible phosphorylation of an active-site Thr residue by the PPDK regulatory protein (RP), a most unusual bifunctional protein kinase (PK)/protein phosphatase (PP)"]
+  [source: PMID:17996018 "reversible phosphorylation of an active-site Thr residue by the PPDK regulatory protein (RP), a most unusual bifunctional protein kinase (PK)/protein phosphatase (PP)"]
   and
-  [PMID:17996018 "possess a novel, unprecedented Ser/Thr protein kinase primary structure"].
+  [source: PMID:17996018 "possess a novel, unprecedented Ser/Thr protein kinase primary structure"].
 - Both kinase and phosphotransferase (dephosphorylating) activities are confirmed, and
   extensive mutagenesis maps a single bifunctional active site
-  [PMID:21883547 "It is post-translationally modified by the PPDK regulatory protein (RP) that possesses both kinase and phosphotransferase activities."].
+  [source: PMID:21883547 "It is post-translationally modified by the PPDK regulatory protein (RP) that possesses both kinase and phosphotransferase activities."].
 
 Two mechanistic peculiarities drive the review's actions:
 
@@ -32,7 +32,7 @@ Two mechanistic peculiarities drive the review's actions:
    (transfer to inorganic phosphate, forming PPi), not hydrolysis (RHEA:43696,
    EC 2.7.4.27). The IDA/IBA `GO:0004721` phosphoprotein phosphatase rows are therefore
    MODIFY to the phosphotransferase class
-   [file:ARATH/RP1/RP1-uniprot.txt "Light exposure induces the phosphorolysis reaction that reactivates PPDK."].
+   [source: file:ARATH/RP1/RP1-uniprot.txt "Light exposure induces the phosphorolysis reaction that reactivates PPDK."].
 
 ## Gap check for the proposed term
 

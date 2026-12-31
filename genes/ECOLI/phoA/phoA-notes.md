@@ -38,7 +38,7 @@ annotation.
    `relevance: NONE, correctness: UNVERIFIED`.
 3. Three further `GO:0005515` rows (PMID:18022369, 19766568, 19924216) are **genuine**
    SecA/translocase interactions — proPhoA is the canonical SecB-independent Sec substrate
-   [PMID:19924216, "Like proOmpA5, proPhoA requires SecA as an essential receptor."] — but
+   [source: PMID:19924216 "Like proOmpA5, proPhoA requires SecA as an essential receptor."] — but
    they concern export of the *precursor*, and the signal peptide is cleaved from the
    mature enzyme. KEEP_AS_NON_CORE, not over-annotation.
 
@@ -52,8 +52,7 @@ front matter afterwards. Worth remembering: the title check is real and it works
 acting on phosphorus or arsenic in donors`, both IDA from PMID:15148399.
 
 The biology is genuine and remarkable: BAP is the phn-independent phosphite oxidase, and
-the reaction evolves H2 [PMID:15148399, "Surprisingly, BAP catalyzes the oxidation of Pt to
-phosphate and molecular H2."]. Purified enzyme, N-terminally sequenced.
+the reaction evolves H2 [source: PMID:15148399 "Surprisingly, BAP catalyzes the oxidation of Pt to phosphate and molecular H2."]. Purified enzyme, N-terminally sequenced.
 
 This row was reassessed three times, which is worth recording honestly. First draft: MODIFY,
 "directionally wrong" (definition written H2-consuming). Self-review: KEEP_AS_NON_CORE, on
@@ -68,9 +67,7 @@ written in the paper; not by synonyms, and not by a convention argument when the
 stoichiometry does not actually match.
 
 Both rows are non-core because the paper's own numbers put the side activity 2–3 orders of magnitude below the phosphatase reaction:
-[PMID:15148399, "Highly purified BAP catalyzed Pt oxidation with specific activities of
-62-242 milliunits/mg and phosphate ester hydrolysis with specific activities of 41-61
-units/mg."] I considered adding GO:1902422 hydrogen biosynthetic process and decided
+[source: PMID:15148399 "Highly purified BAP catalyzed Pt oxidation with specific activities of 62-242 milliunits/mg and phosphate ester hydrolysis with specific activities of 41-61 units/mg."] I considered adding GO:1902422 hydrogen biosynthetic process and decided
 against it — a BP term would overstate the physiological weight of a reaction that slow.
 
 ## Two NEW
@@ -78,9 +75,7 @@ against it — a BP term would overstate the physiological weight of a reaction 
 `GO:0042803 protein homodimerization activity` (IDA, PMID:3910843), for consistency with the
 family review, which records the dimer as functionally load-bearing family-wide. I first
 wrote this as ISS for want of a cached paper; the self-review found the refined crystal
-structure states it outright [PMID:3910843, "Alkaline phosphatase-phosphomonoester hydrolase
-(EC 3.1.3.1) is a metalloenzyme that forms an isologous dimer with two reactive centers 32 A
-apart."], so it was upgraded to IDA. The same abstract also gave verbatim support for the
+structure states it outright [source: PMID:3910843 "Alkaline phosphatase-phosphomonoester hydrolase (EC 3.1.3.1) is a metalloenzyme that forms an isologous dimer with two reactive centers 32 A apart."], so it was upgraded to IDA. The same abstract also gave verbatim support for the
 zinc and magnesium IDA rows, which had none.
 
 The second NEW is the phosphate-starvation term, described below.
@@ -91,9 +86,7 @@ The second NEW is the phosphate-starvation term, described below.
 held this back because no cached publication supported it and the deep research had not
 returned. It returned on a later attempt, and the gap is now closed properly rather than by
 citing the synthesis alone: I traced its claim to Torriani's Pi regulon review and cached
-it, which states the induction directly [PMID:2241934, "The repression of phoA (the gene
-encoding alkaline phosphatase) by high Pi concentrations in the medium requires the presence
-of an intact Pst operon (pstS, pstC, pstA, pstB and phoU) and phoR."]. The modern PhoBR
+it, which states the induction directly [source: PMID:2241934 "The repression of phoA (the gene encoding alkaline phosphatase) by high Pi concentrations in the medium requires the presence of an intact Pst operon (pstS, pstC, pstA, pstB and phoU) and phoR."]. The modern PhoBR
 review (PMID:31520469) is cached and cited as a secondary reference.
 
 This matters because it was the only substantive biological process missing from the gene.
@@ -102,8 +95,7 @@ explains nothing about why the cell makes the enzyme.
 
 One thing the deep research is useful for is keeping the claim narrow: phoA is a regulon
 *effector*, not a phosphate *sensor* — sensing is PhoR's job
-[file:ECOLI/phoA/phoA-deep-research-falcon.md, "PhoA is an **effector enzyme of the Pho
-phosphate-starvation regulon**."]. The annotation says phoA participates in the cell's
+[source: file:ECOLI/phoA/phoA-deep-research-falcon.md "PhoA is an **effector enzyme of the Pho phosphate-starvation regulon**."]. The annotation says phoA participates in the cell's
 response, not that it detects phosphate. IEP is the right code: the evidence is the
 expression response, not a direct assay of the protein. Precedent in the same organism is
 good — phoR carries GO:0016036 with IEP, appA with IDA.

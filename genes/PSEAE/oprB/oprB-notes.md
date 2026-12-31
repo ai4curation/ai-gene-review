@@ -16,21 +16,10 @@ provider was used.
   supplied by the user and read 2026-11-05: whole-cell radiolabelled uptake in
   oprB interposon mutant, complemented and overexpressing strains, no assay on
   purified OprB, so the PseudoCAP IDA should be IMP; defect CONFIRMED):
-  - [PMID:7768797 "Using interposon mutagenesis, we have generated strains of
-    Pseudomonas aeruginosa which lack or overexpress the substrate-selective OprB
-    porin of this species."]
-  - [PMID:7768797 "A marked decrease or increase in the initial uptake of glucose
-    by these strains verified the role of OprB in facilitating the diffusion of
-    glucose across the outer membrane of P. aeruginosa."]
-  - [PMID:7768797 "the loss or overexpression of OprB had a similar effect on the
-    uptake of three other sugars able to support the growth of this bacterium
-    (mannitol, glycerol, and fructose). This effect was restricted to
-    carbohydrate transport; arginine uptake was identical in mutant and
-    wild-type strains."]
-- UniProt curated function [file:PSEAE/oprB/oprB-uniprot.txt "Involved in the
-  transport of glucose, mannitol, fructose and glycerol (sugars able to support
-  the growth of P.aeruginosa). Facilitates glucose diffusion across the outer
-  membrane."]. UniProt also cites liposome channel specificity work (Trias et al.
+  - [source: PMID:7768797 "Using interposon mutagenesis, we have generated strains of Pseudomonas aeruginosa which lack or overexpress the substrate-selective OprB porin of this species."]
+  - [source: PMID:7768797 "A marked decrease or increase in the initial uptake of glucose by these strains verified the role of OprB in facilitating the diffusion of glucose across the outer membrane of P. aeruginosa."]
+  - [source: PMID:7768797 "the loss or overexpression of OprB had a similar effect on the uptake of three other sugars able to support the growth of this bacterium (mannitol, glycerol, and fructose). This effect was restricted to carbohydrate transport; arginine uptake was identical in mutant and wild-type strains."]
+- UniProt curated function [source: file:PSEAE/oprB/oprB-uniprot.txt "Involved in the transport of glucose, mannitol, fructose and glycerol (sugars able to support the growth of P.aeruginosa). Facilitates glucose diffusion across the outer membrane."]. UniProt also cites liposome channel specificity work (Trias et al.
   1988, PMID:2450582) and biophysical characterisation (PMID:8132494), neither
   cached.
 

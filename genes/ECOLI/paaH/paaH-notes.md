@@ -9,15 +9,15 @@ the review is built from cached literature and the UniProt record.
 ## Function
 
 - E. coli PaaH (the paper used the E. coli protein) is an NAD+-dependent 3-hydroxyadipyl-CoA dehydrogenase
-  [PMID:20660314 "Recombinant enzymes from Escherichia coli (PaaZ, PaaH) or Pseudomonas sp. strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF) were tagged"]
-  [PMID:20660314 "we added purified mbp-tagged PaaH to enzymatically produced 3-hydroxyadipyl-CoA. We observed the formation of NADH, succinyl-CoA, and acetyl-CoA in the presence of CoA, NAD + , and PaaJ"]
-  [PMID:20660314 "3-hydroxyadipyl-CoA dehydrogenase forming 3-oxoadipyl-CoA"]
+  [source: PMID:20660314 "Recombinant enzymes from Escherichia coli (PaaZ, PaaH) or Pseudomonas sp. strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF) were tagged"]
+  [source: PMID:20660314 "we added purified mbp-tagged PaaH to enzymatically produced 3-hydroxyadipyl-CoA. We observed the formation of NADH, succinyl-CoA, and acetyl-CoA in the presence of CoA, NAD + , and PaaJ"]
+  [source: PMID:20660314 "3-hydroxyadipyl-CoA dehydrogenase forming 3-oxoadipyl-CoA"]
   Stereospecificity was only inferred ("probably (S)-3-specific").
 - E. coli paaH deletion mutant cannot grow on phenylacetate and accumulates 3-hydroxyadipate
-  [PMID:12846838 "Incubation of the paaF and paaH mutants with phenylacetate yielded delta3-dehydroadipate and 3-hydroxyadipate, respectively."]
+  [source: PMID:12846838 "Incubation of the paaF and paaH mutants with phenylacetate yielded delta3-dehydroadipate and 3-hydroxyadipate, respectively."]
 - PaaH does not form a FadBA-like complex with PaaF/PaaJ
-  [PMID:22961985 "No complex between PaaF, PaaH, and PaaJ, equivalent to the fatty acid β-oxidation complex, was detected."]
-- E. coli PaaH crystal structure: PDB 3MOG [PMID:22961985 "E. coli PaaH (Protein Data Bank code 3MOG)"]
+  [source: PMID:22961985 "No complex between PaaF, PaaH, and PaaJ, equivalent to the fatty acid β-oxidation complex, was detected."]
+- E. coli PaaH crystal structure: PDB 3MOG [source: PMID:22961985 "E. coli PaaH (Protein Data Bank code 3MOG)"]
 
 ## Curation decisions
 

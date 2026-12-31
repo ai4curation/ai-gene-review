@@ -6,9 +6,9 @@ No falcon deep-research file was present at review time.
 
 ## Core function
 - Thiohydroximate S-glucosyltransferase, accessory to UGT74B1, specialized for aliphatic GSLs.
-  [PMID:24779768 "Systematic genetic analysis of this clade indicates that UGT74C1 plays a special role in the synthesis of aliphatic glucosinolates"]
-  [PMID:24779768 "the ability of UGT74C1 to complement phenotypes and chemotypes of the ugt74b1-2 knockout mutant and to express thiohydroximate UGT activity in planta"]
-  [PMID:23144921 "UGT74C1 glucosylates methionine-derived thiohydroximates; UGT74B1 metabolizes tryptophan-derived thiohydroximates"]
+  [source: PMID:24779768 "Systematic genetic analysis of this clade indicates that UGT74C1 plays a special role in the synthesis of aliphatic glucosinolates"]
+  [source: PMID:24779768 "the ability of UGT74C1 to complement phenotypes and chemotypes of the ugt74b1-2 knockout mutant and to express thiohydroximate UGT activity in planta"]
+  [source: PMID:23144921 "UGT74C1 glucosylates methionine-derived thiohydroximates; UGT74B1 metabolizes tryptophan-derived thiohydroximates"]
 - PMID:24779768 is abstract-only in the cache; kinetic data not reviewed.
 
 ## Comparator check (NEW GO:0019761)

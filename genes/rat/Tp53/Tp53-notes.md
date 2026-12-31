@@ -17,18 +17,18 @@
   CNS/cerebellum/heart development, septum morphogenesis, organismal growth, lymphocyte
   lineage/thymic differentiation) were marked over-annotated. The donor studies are
   compound mutants (Gcn5, Jmjd5, Rps6, Mdm2/Mdm4, PACT, ASPP2) in which p53 *activation*
-  causes the defect [PMID:26334721 "Genetic studies have shown that aberrant activation of p53 signaling leads to embryonic lethality."]
-  [PMID:17000767 "a p53-dependent checkpoint is activated during gastrulation in response to ribosome insufficiency"].
+  causes the defect [source: PMID:26334721 "Genetic studies have shown that aberrant activation of p53 signaling leads to embryonic lethality."]
+  [source: PMID:17000767 "a p53-dependent checkpoint is activated during gastrulation in response to ribosome insufficiency"].
 - Mitochondrial matrix rows (ISO/ISS) kept as non-core:
-  [PMID:22726440 "In response to oxidative stress and ischemia, p53 protein accumulates in the mitochondrial matrix and triggers PTP opening, mPT and necrosis by physical interaction with the critical PTP regulator CypD."]
+  [source: PMID:22726440 "In response to oxidative stress and ischemia, p53 protein accumulates in the mitochondrial matrix and triggers PTP opening, mPT and necrosis by physical interaction with the critical PTP regulator CypD."]
 - Endoplasmic reticulum rows over-annotated (p53 is a substrate of the ER ligase synoviolin)
-  [PMID:17170702 "Synoviolin sequestrated and metabolized p53 in the cytoplasm"].
+  [source: PMID:17170702 "Synoviolin sequestrated and metabolized p53 in the cytoplasm"].
 - Necroptotic process (GO:0070266) MODIFY to programmed necrotic cell death (GO:0097300): the
   p53 mechanism is cyclophilin D/permeability-transition necrosis, not death-receptor necroptosis.
 - Protein import into nucleus, protein stabilization, chromosome organization, histone
   deacetylase regulator activity, gene expression, regulation of tissue remodeling marked
   over-annotated (p53 is cargo/upstream trigger, or the term is generic)
-  [PMID:15657445 "Chromatin binding of p53 at the histone-acetylated SBE/p53RE region promotes the interaction of corepressor SnoN and HDAC complexes"].
+  [source: PMID:15657445 "Chromatin binding of p53 at the histone-acetylated SBE/p53RE region promotes the interaction of corepressor SnoN and HDAC complexes"].
 - UNDECIDED (4):
   - GO:0035861 site of double-strand break (mouse IDA PMID:24550317): the cached paper only
     mentions 53BP1 ["tumor protein P53 binding protein foci formation"]; possible Trp53bp1 confusion at MGI.
@@ -41,9 +41,9 @@
 
 ### Changed actions on existing rows (7)
 - GO:0005515 protein binding (IPI PMID:11278372, TAFII31): MARK_AS_OVER_ANNOTATED -> MODIFY to
-  GO:0001223 transcription coactivator binding [PMID:11278372 "The coactivator protein TAF(II)31 binds to p53 at the amino-terminal region"].
+  GO:0001223 transcription coactivator binding [source: PMID:11278372 "The coactivator protein TAF(II)31 binds to p53 at the amino-terminal region"].
 - GO:0005515 (IPI PMID:8389468, WT1): MARK_AS_OVER_ANNOTATED -> MODIFY to GO:0061629
-  [PMID:8389468 "WT1 encodes a transcription factor which binds to the EGR1 consensus sequence"].
+  [source: PMID:8389468 "WT1 encodes a transcription factor which binds to the EGR1 consensus sequence"].
 - GO:0005515 (IPI PMID:12464630, nucleostemin): MARK_AS_OVER_ANNOTATED -> REMOVE (generic,
   no more specific MF supported; interaction not disputed).
 - GO:0005515 (IPI PMID:15872011, nucleophosmin, retired): MARK_AS_OVER_ANNOTATED -> REMOVE.

@@ -6,9 +6,7 @@
   full-length sequence traced by UniProt to EMBL `M76491` and protein
   `AAA29168.1`. The UniProt gene name `tub12-16` corresponds to the beta 12-16
   cDNA cloned by Geary et al. in their three-cDNA H. contortus beta-tubulin
-  study [PMID:1741017 Three beta-tubulin cDNAs from the parasitic nematode
-  Haemonchus contortus., "We have cloned and sequenced three beta-tubulin cDNAs
-  from this organism, beta 12-16, beta 12-164, and beta 8-9."].
+  study [source: PMID:1741017 "We have cloned and sequenced three beta-tubulin cDNAs from this organism, beta 12-16, beta 12-164, and beta 8-9."] (Three beta-tubulin cDNAs from the parasitic nematode Haemonchus contortus).
 - `just paint-losses HAECO Q25022` reported that `Q25022` is in PANTHER
   `PTHR11588` but not as a leaf of the cached PAINT tree, and found no IRD or
   IKR loss on the gene lineage.

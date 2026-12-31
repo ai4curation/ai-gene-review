@@ -15,7 +15,7 @@
   is not among those listed in the rereview.
 - GO:0016491 and GO:0016616 changed from MARK_AS_OVER_ANNOTATED to MODIFY ->
   GO:0033711; GO:0046983 to MODIFY -> GO:0042803 (HAMAP homodimer; P. aeruginosa
-  structure). [file:PSEPK/pdxB/pdxB-uniprot.txt "SUBUNIT: Homodimer."]
+  structure). [source: file:PSEPK/pdxB/pdxB-uniprot.txt "SUBUNIT: Homodimer."]
 - GO:0033711 and GO:0036001 core; GO:0008615 accepted.
 - The two strings quoted by `interpro/panther/PTHR42938/PTHR42938-review.yaml`
   (description first sentence; GO:0033711 summary) were preserved.

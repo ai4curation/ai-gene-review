@@ -31,16 +31,12 @@ in `genes/EQUAS/GPAT2/`. ProtNLM2 output was not opened or used.
 
 ### Literature (mouse Gpat2; nothing on donkey)
 
-- [PMID:17689486 "When Cos-7 cells were transiently transfected with GPAT2, NEM-sensitive GPAT activity
-  increased 30%."] and ["Confocal microscopy confirmed a mitochondrial location."] (abstract only).
-- [PMID:22905194 "GPAT2 overexpression significantly increased both GPAT and AGPAT activities only when
-  arachidonoyl-CoA was used as a substrate"]; the authors hedge on AGPAT: ["These findings suggest that
+- [source: PMID:17689486 "When Cos-7 cells were transiently transfected with GPAT2, NEM-sensitive GPAT activity increased 30%."] and ["Confocal microscopy confirmed a mitochondrial location."] (abstract only).
+- [source: PMID:22905194 "GPAT2 overexpression significantly increased both GPAT and AGPAT activities only when arachidonoyl-CoA was used as a substrate"]; the authors hedge on AGPAT: ["These findings suggest that
   the increase in PA may be due to an AGPAT activity for this heterologously-expressed protein, but we
   cannot exclude the possibility that the protein has dual enzymatic activities."]
-- [PMID:22285183 "These results suggest that the GPAT2 protein has two transmembrane segments and that
-  the N-terminal and C-terminal regions of this protein face the cytoplasm."]
-- [PMID:23611983 "These data clearly show that GPAT2 plays a critical role in primary processing during
-  piRNA production."] and ["These data suggest that the acyltransferase activity of GPAT2 is dispensable
+- [source: PMID:22285183 "These results suggest that the GPAT2 protein has two transmembrane segments and that the N-terminal and C-terminal regions of this protein face the cytoplasm."]
+- [source: PMID:23611983 "These data clearly show that GPAT2 plays a critical role in primary processing during piRNA production."] and ["These data suggest that the acyltransferase activity of GPAT2 is dispensable
   for the biogenesis of piRNA."]
 
 ### Decisions

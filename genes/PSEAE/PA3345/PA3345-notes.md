@@ -8,18 +8,13 @@ Search (Europe PMC REST, 2026-11-05: `TITLE:HptB AND aeruginosa`,
 added for the HsbR-RpoS link.
 
 1. Lin et al. 2006 [PMID:16182517], abstract only. PA1611 signals through HptB (PA3345)
-   to PA3346 [PMID:16182517 "We herein demonstrate that the hybrid sensor PA1611 carries
-   out specific signal transduction, through HptB (PA3345), to the response regulator
-   PA3346"]. Phenotypes of an hptB deletion implicate it in flagellar activity, chemotaxis,
+   to PA3346 [source: PMID:16182517 "We herein demonstrate that the hybrid sensor PA1611 carries out specific signal transduction, through HptB (PA3345), to the response regulator PA3346"]. Phenotypes of an hptB deletion implicate it in flagellar activity, chemotaxis,
    twitching and biofilm formation; the abstract does not give the signs.
 2. Hsu et al. 2008 [PMID:18256026], abstract only. In vitro phosphorelay profiling: four
    sensors (PA1611, PA1976, PA2824, RetS) transfer phosphoryl groups to HptB, and from HptB
-   to PA3346 (HsbR) [PMID:18256026 "Among the 12 recombinant orphan sensor kinases tested,
-   4 of these sensors (PA1611, PA1976, PA2824, and RetS) transferred the phosphoryl group
-   to HptB (PA3345)."]. Bacterial two-hybrid interactions with each sensor.
+   to PA3346 (HsbR) [source: PMID:18256026 "Among the 12 recombinant orphan sensor kinases tested, 4 of these sensors (PA1611, PA1976, PA2824, and RetS) transferred the phosphoryl group to HptB (PA3345)."]. Bacterial two-hybrid interactions with each sensor.
 3. Bordi et al. 2010 [PMID:20398205], full text cached. hptB deletion is hyperbiofilm
-   (pel-dependent, via GacA and rsmY), complemented by hptB in trans [PMID:20398205 "The
-   hptB mutant has a hyperbiofilm phenotype compared with PAK (Fig."].
+   (pel-dependent, via GacA and rsmY), complemented by hptB in trans [source: PMID:20398205 "The hptB mutant has a hyperbiofilm phenotype compared with PAK (Fig."].
 4. Bhuwan et al. 2012 [PMID:22128156], abstract only. hptB mutant is non-swarming; HsbR
    (PA3346) kinase domain phosphorylates HsbA (PA3347), which partner-switches with FlgM.
 5. Valentini et al. 2016 [PMID:27792789], full text cached. hptB mutant: more EPS,

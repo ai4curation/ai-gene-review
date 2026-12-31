@@ -7,7 +7,7 @@ CDP-diacylglycerol--glycerol-3-phosphate phosphatidyltransferase reaction
 
 The KT2440 lipidomics/pathway study explicitly places `pgsA` upstream of
 `pgpA` in phosphatidylglycerol biosynthesis and detects phosphatidylglycerol
-and cardiolipin in this strain [PMID:21895997, "pgsA– CDP‐diacylglycerol‐glycerol‐3‐phosphate‐3‐phosphatidyltransferase; pgpA– phosphatidylglycerophosphatase A"].
+and cardiolipin in this strain [source: PMID:21895997 "pgsA– CDP‐diacylglycerol‐glycerol‐3‐phosphate‐3‐phosphatidyltransferase; pgpA– phosphatidylglycerophosphatase A"].
 
 The exact molecular function is well supported by current deterministic
 resources. The physiological contribution should be tested with targeted

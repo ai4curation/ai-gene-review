@@ -24,11 +24,11 @@ SepN function is transferred to K9WXR0 by **orthology** to *Nostoc* sp. PCC 7120
 - **No family model:** SepN has **no dedicated Pfam / InterPro / PANTHER / NCBIfam
   signature** — it is detectable only by exemplar homology to the representative member.
   This matches the PCC 7120 ortholog, whose InterPro query returns zero matches.
-  [PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
+  [source: PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
 - **Nostocales signature:** SepN is a signature protein of the order Nostocales and
   (with one exception) always co-occurs with FraD. *C. stagnale* PCC 7417 is a Nostocales
   member, consistent with carrying a genuine SepN ortholog.
-  [PMID:36470860 "SepN always co-occurs with FraD."]
+  [source: PMID:36470860 "SepN always co-occurs with FraD."]
 
 ## Function summary (transferred by orthology)
 
@@ -40,14 +40,14 @@ SepN is the FraD-interacting component that gates (opens/closes) molecular diffu
 through the SJ, controlling cell-cell communication along the filament.
 
 - **Structural (non-catalytic) role — GO:0005198 structural molecule activity.**
-  [PMID:36470860 "Here, we identified a second structural component of septal junctions and demonstrated its essential role in gating intercellular communication."]
+  [source: PMID:36470860 "Here, we identified a second structural component of septal junctions and demonstrated its essential role in gating intercellular communication."]
 - **Cytoplasmic (plasma) membrane location — GO:0005886 plasma membrane.**
-  [PMID:36470860 "a cytoplasmic membrane-embedded plug module"] — and the K9WXR0 Phobius
+  [source: PMID:36470860 "a cytoplasmic membrane-embedded plug module"] — and the K9WXR0 Phobius
   TM helix (residues 6–23) supports membrane anchoring.
 - **Gated cell-cell communication — GO:0007267 cell-cell signaling.**
-  [PMID:36470860 "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc."]
+  "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc." (PMID:36470860)
 - **Structural model / plug identity:**
-  [PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
+  [source: PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
 
 ## GO annotation status
 

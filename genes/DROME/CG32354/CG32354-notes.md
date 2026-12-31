@@ -57,7 +57,7 @@ This supports keeping extracellular region as a broad, non-committal IBA: the tr
 
 The cell-differentiation IBA should stay unresolved. The PAINT source node aggregates heterogeneous extracellular descendants, including identifiable FSTL3/FST seeds plus unresolved FlyBase, MGI, UniProt and ZFIN seeds, and the CG32354 branch has no direct developmental-process assay or molecular target.
 
-Exact searches for `Q9VSK1`, `CG32354`, `FBgn0052354` and `CG7159` did not recover a recent target-specific functional paper. The FlyBase/NCBI-linked full-text paper from Firth et al. reports `CG32354` among "`10 genes upregulated in GMR>sSpi: CG32354`" in the Drosophila eye-disc peripodial-epithelium screen [PMID:17553483, "Spitz from the retina regulates genes transcribed in the second mitotic wave, peripodial epithelium, glia and plasmatocytes of the Drosophila eye imaginal disc"], but this is expression-screen evidence, not a direct assay of CG32354 localization, molecular function or developmental participation.
+Exact searches for `Q9VSK1`, `CG32354`, `FBgn0052354` and `CG7159` did not recover a recent target-specific functional paper. The FlyBase/NCBI-linked full-text paper from Firth et al. reports `CG32354` among "`10 genes upregulated in GMR>sSpi: CG32354`" in the Drosophila eye-disc peripodial-epithelium screen "Spitz from the retina regulates genes transcribed in the second mitotic wave, peripodial epithelium, glia and plasmatocytes of the Drosophila eye imaginal disc" (PMID:17553483), but this is expression-screen evidence, not a direct assay of CG32354 localization, molecular function or developmental participation.
 
 ## Literature evidence
 
@@ -86,6 +86,6 @@ Genuine external literature research is requested through the repository Falcon 
 - GO:0005576 extracellular region (IBA): KEEP_AS_NON_CORE, unchanged. The source node was verified as an ancestor. Topology (signal-anchored vs secreted) is unresolved.
 - GO:0030154 cell differentiation (IBA): changed from UNDECIDED to KEEP_AS_NON_CORE. The source node is now confirmed as an ancestor, and there is no evidence of loss. The term is broad and untested for CG32354.
 
-**Literature.** A PubMed search for CG32354 OR FBgn0052354 OR CG7159 returned 0 records (2026-10-21). The only target mention is the full-text eye-disc expression screen [PMID:17553483 "10 genes upregulated in GMR>sSpi: CG32354"]. No Falcon re-run: the existing deep-research file reports no target-specific primary literature.
+**Literature.** A PubMed search for CG32354 OR FBgn0052354 OR CG7159 returned 0 records (2026-10-21). The only target mention is the full-text eye-disc expression screen [source: PMID:17553483 "10 genes upregulated in GMR>sSpi: CG32354"]. No Falcon re-run: the existing deep-research file reports no target-specific primary literature.
 
 **Relative for next review.** Human SPINK5 (Q9NQ38) is the best-characterised co-ortholog by tree (Bilateria speciation node PTN000857333) and has no review in the repo. Fs (Q86NV3) is the phylogenetically closer fly paralog and is also unreviewed. No module in `modules/` includes CG32354. `modules/dmel_activin_signaling.yaml` mentions Follistatin only as an extracellular regulator.

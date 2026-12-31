@@ -3,8 +3,7 @@
 - Fetched P08482 (ACM1_RAT), RGD:2342, GeneID 25229. GOA: 43 rows, collapsed to 40 review rows.
 - No deep-research provider available; see `Chrm1-deep-research-manual.md`.
 - Core: G protein-coupled acetylcholine receptor activity (GO:0016907) at the plasma membrane,
-  driving Gq/11-PLC signalling [PMID:2846274 "The cloned receptors mediated both adenylate
-  cyclase inhibition and phosphoinositide hydrolysis, but by different mechanisms."].
+  driving Gq/11-PLC signalling [source: PMID:2846274 "The cloned receptors mediated both adenylate cyclase inhibition and phosphoinositide hydrolysis, but by different mechanisms."].
 - Rat GOA lacks the PLC-branch pathway term; proposed NEW GO:0007207 on rat receptor data
   (PMID:2846274, PMID:1317867). The receptor initiates this pathway, so it passes the
   participation bar (it performs ligand recognition and G-protein activation).

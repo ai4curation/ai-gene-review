@@ -14,8 +14,7 @@ an adjacent putative ABC transporter, but the decisive phenotype is that a
 it as carbon or nitrogen. This establishes a role for BetC in utilization and
 shows that uptake can occur independently of BetC; it does not directly assay
 PP_0075 or establish PP_0075 as the sole choline-O-sulfate importer
-[PMID:17116241, "This mutant still accumulated intact COS but failed to use
-this compound as carbon or nitrogen source."].
+[source: PMID:17116241 "This mutant still accumulated intact COS but failed to use this compound as carbon or nitrogen source."].
 
 ## Curation position
 

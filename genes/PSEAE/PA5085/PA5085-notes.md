@@ -9,16 +9,12 @@
 
 ## Literature
 
-- [PMID:25082951 "The function of DguR as a transcriptional activator of the dguABC operon was demonstrated
-  by promoter activity measurements in vivo and by mobility shift assays with purified His-tagged DguR in
-  vitro."]
-- [PMID:25082951 "binding of DguR to a highly conserved 19 bp sequence motif was further demonstrated"] —
+- [source: PMID:25082951 "The function of DguR as a transcriptional activator of the dguABC operon was demonstrated by promoter activity measurements in vivo and by mobility shift assays with purified His-tagged DguR in vitro."]
+- [source: PMID:25082951 "binding of DguR to a highly conserved 19 bp sequence motif was further demonstrated"] —
   direct sequence-specific DNA binding by the purified protein.
-- [PMID:25082951 "Although the DNA-binding activity of DguR did not require D-Glu, the presence of D-Glu,
-  but not D-Gln, in the binding reaction was found to stabilize a preferred nucleoprotein complex."] —
+- [source: PMID:25082951 "Although the DNA-binding activity of DguR did not require D-Glu, the presence of D-Glu, but not D-Gln, in the binding reaction was found to stabilize a preferred nucleoprotein complex."] —
   D-Glu is the co-inducer.
-- [PMID:25082951 "Growth of the dguR and dguA mutants was abolished completely on D-Glu or retarded on
-  D-Gln as the sole source of carbon and/or nitrogen."] — DguR is required for D-Glu catabolism, but as
+- [source: PMID:25082951 "Growth of the dguR and dguA mutants was abolished completely on D-Glu or retarded on D-Gln as the sole source of carbon and/or nitrogen."] — DguR is required for D-Glu catabolism, but as
   a regulator, not as a catalyst.
 - Abstract only in the cache; the abstract is detailed enough to support the DNA-binding and activator
   claims.

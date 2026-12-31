@@ -11,7 +11,7 @@
 
 ### Essentiality and Drug Target Validation
 
-Both clpP1 and clpP2 are essential for M. tuberculosis viability, a property that distinguishes Mtb from organisms like E. coli where clpP deletion is tolerated. Ollinger et al. (2012) demonstrated this through genetic approaches: "ClpP1 is essential for viability in this organism in culture, since the gene could only be deleted from the chromosome when a second functional copy was provided. Overexpression of clpP1 had no effect on growth in aerobic culture... In contrast, clpP2 overexpression was toxic, suggesting different roles for the two homologs" [PMID:22123255, "clpP2 overexpression was toxic, suggesting different roles for the two homologs"]. This establishes ClpP as a validated drug target.
+Both clpP1 and clpP2 are essential for M. tuberculosis viability, a property that distinguishes Mtb from organisms like E. coli where clpP deletion is tolerated. Ollinger et al. (2012) demonstrated this through genetic approaches: "ClpP1 is essential for viability in this organism in culture, since the gene could only be deleted from the chromosome when a second functional copy was provided. Overexpression of clpP1 had no effect on growth in aerobic culture... In contrast, clpP2 overexpression was toxic, suggesting different roles for the two homologs" [source: PMID:22123255 "clpP2 overexpression was toxic, suggesting different roles for the two homologs"]. This establishes ClpP as a validated drug target.
 
 ### Unique Heterotetradecameric ClpP1P2 Complex
 
@@ -40,7 +40,7 @@ Ingvarsson et al. (2014) solved the crystal structure: "Crystal structure of Myc
 ### Specific Substrate Processing
 
 ClpP2 (in complex with ClpP1 and partner ATPases) degrades specific regulatory substrates:
-- Anti-sigma-E factor RseA: degraded by ClpC1P2 complex upon PknB-dependent phosphorylation, activating the SigE regulon under envelope stress [PMID:20025669, "PknB-dependent phosphorylation of RseA on T39 is required for its cleavage by ClpC1P2 thereby activating the SigE regulon"]
+- Anti-sigma-E factor RseA: degraded by ClpC1P2 complex upon PknB-dependent phosphorylation, activating the SigE regulon under envelope stress [source: PMID:20025669 "PknB-dependent phosphorylation of RseA on T39 is required for its cleavage by ClpC1P2 thereby activating the SigE regulon"]
 - Anti-sigma-D factor RsdA: degraded when in complex with ClpP1 and ClpX, providing selective regulation of sigma factor activity [PMID:23314154]
 - Does NOT act on anti-sigma-L factor RslA (selectivity among anti-sigma factors)
 

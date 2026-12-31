@@ -60,29 +60,21 @@ on the strength of a fold. Checking this was the single most useful thing in the
 PMID:10692150 (Walsh et al. 2000) is the source of the IMP row. Abstract-only in the cache. It
 characterises **three** putative kinase genes:
 
-[PMID:10692150 "We have used chemical and genetic techniques to characterize three putative kinase
-genes that are involved in the addition of phosphate to the inner core region of P. aeruginosa
-lipopolysaccharide. The first gene is a waaP homologue, whereas the other two (wapP and wapQ) are
-unique to P. aeruginosa."]
+[source: PMID:10692150 "We have used chemical and genetic techniques to characterize three putative kinase genes that are involved in the addition of phosphate to the inner core region of P. aeruginosa lipopolysaccharide. The first gene is a waaP homologue, whereas the other two (wapP and wapQ) are unique to P. aeruginosa."]
 
 Note "**putative** kinase genes" — the paper's own hedge.
 
 Two of the three could not be inactivated:
 
-[PMID:10692150 "Repeated attempts using a variety of membrane-stabilizing conditions to generate
-waaP:Gm (Gm, gentamicin) or wapP:Gm mutants were unsuccessful."]
+[source: PMID:10692150 "Repeated attempts using a variety of membrane-stabilizing conditions to generate waaP:Gm (Gm, gentamicin) or wapP:Gm mutants were unsuccessful."]
 
 The third could, and its phenotype was close to nothing:
 
-[PMID:10692150 "A wapQ:Gm mutant was isolated and it had an unaltered minimum inhibitory
-concentration (MIC) for novobiocin and only a small decrease in the MIC for sodium dodecyl
-sulphate (SDS), suggesting that the loss of a phosphate group transferred by WapQ may only be
-having a small impact on outer-membrane permeability."]
+[source: PMID:10692150 "A wapQ:Gm mutant was isolated and it had an unaltered minimum inhibitory concentration (MIC) for novobiocin and only a small decrease in the MIC for sodium dodecyl sulphate (SDS), suggesting that the loss of a phosphate group transferred by WapQ may only be having a small impact on outer-membrane permeability."]
 
 The only enzymology in the paper is on WaaP, not on the other two:
 
-[PMID:10692150 "Nuclear magnetic resonance and methylation linkage analysis showed that WaaPPa
-could add one phosphate to O4 of HepI in a Salmonella typhimurium waaP mutant."]
+[source: PMID:10692150 "Nuclear magnetic resonance and methylation linkage analysis showed that WaaPPa could add one phosphate to O4 of HepI in a Salmonella typhimurium waaP mutant."]
 
 So if PA5007 is *wapQ*, the IMP rests on a mutant with essentially no phenotype, and no phosphate
 transfer by that protein was ever demonstrated. If PA5007 is *wapP*, no mutant was obtained at all,
@@ -94,12 +86,9 @@ Two sources disagree, and a later paper adds a fourth gene:
 
 - The later open-access mBio paper (PMID:21810964, PMC3147165, full text read) describes the
   operon and uses gene names for three and a locus tag for the fourth:
-  [PMID:21810964 "P. aeruginosa waaP occurs within a gene cluster containing LPS sugar transferase
-  genes waaF, waaC, and wapG; two other LPS kinase genes, wapP and wapQ; and a putative LPS kinase
-  gene, PA5006"]
+  [source: PMID:21810964 "P. aeruginosa waaP occurs within a gene cluster containing LPS sugar transferase genes waaF, waaC, and wapG; two other LPS kinase genes, wapP and wapQ; and a putative LPS kinase gene, PA5006"]
   and
-  [PMID:21810964 "The four proposed LPS kinase genes waaP, wapP, wapQ, and PA5006 are annotated as
-  a single operon among other LPS synthesis genes in P. aeruginosa PAO1."]
+  [source: PMID:21810964 "The four proposed LPS kinase genes waaP, wapP, wapQ, and PA5006 are annotated as a single operon among other LPS synthesis genes in P. aeruginosa PAO1."]
   It never writes PA5007, PA5008 or PA5009, so it does not map the names to those tags.
 - A web search of the secondary literature turned up a direct conflict: the *Pseudomonas*
   Metabolome Database lists **PA5007 as wapG** — a sugar *transferase*, which the mBio paper groups

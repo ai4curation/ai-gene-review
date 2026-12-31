@@ -12,7 +12,7 @@
 - GO:0006355 IEP (PMID:17420480) MODIFIED to positive and negative regulation of DNA-templated
   transcription; IEP code flagged as a suspected wrong evidence code.
 - GO:0010438 sulfur starvation (TAS) marked over-annotated: expression responsiveness only
-  [PMID:17420480 "Under sulfur-deficiency conditions, the expression of PMG1 / Myb28 , PMG2 / Myb29 , and ATR1 / Myb34 was down-regulated, presumably to shut down GSL biosynthesis"].
+  [source: PMID:17420480 "Under sulfur-deficiency conditions, the expression of PMG1 / Myb28 , PMG2 / Myb29 , and ATR1 / Myb34 was down-regulated, presumably to shut down GSL biosynthesis"].
 - Bare protein binding (SRO5, PMID:32612234) removed per policy.
 - No NEW annotations: defence phenotypes are indirect (via glucosinolates), and expression data
   do not meet the NEW bar. Proposed an aliphatic-specific positive regulation of glucosinolate

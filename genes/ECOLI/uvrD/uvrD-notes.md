@@ -17,32 +17,21 @@ PTHR11070 PAINT table. Literature checked: every PMID cited in the GOA file
 ## Molecular function
 
 - UvrD is DNA helicase II, an SF1A helicase/ssDNA-dependent ATPase
-  [PMID:6135974 "The purified protein has single stranded DNA-dependent ATPase
-  activity and ATP-dependent DNA helicase activity"; PMID:6319401 "Thus, it is
-  concluded that the uvrD protein is identical with DNA helicase II and
-  DNA-dependent ATPase I."].
-- Polarity is 3' to 5', both for ssDNA translocation [PMID:2942537 "The
-  translocation of helicase II along single-stranded DNA is unidirectional and
-  in the 3' to 5' direction with respect to the DNA strand on which the enzyme
-  is bound."] and for duplex unwinding [PMID:2170128 "The results suggest that
-  DNA helicase II unwinds with 3'-5' polarity relative to the single strand of
-  the DNA partial duplex."].
+  [source: PMID:6135974 "The purified protein has single stranded DNA-dependent ATPase activity and ATP-dependent DNA helicase activity"] [source: PMID:6319401 "Thus, it is concluded that the uvrD protein is identical with DNA helicase II and DNA-dependent ATPase I."].
+- Polarity is 3' to 5', both for ssDNA translocation [source: PMID:2942537 "The translocation of helicase II along single-stranded DNA is unidirectional and in the 3' to 5' direction with respect to the DNA strand on which the enzyme is bound."] and for duplex unwinding [source: PMID:2170128 "The results suggest that DNA helicase II unwinds with 3'-5' polarity relative to the single strand of the DNA partial duplex."].
 - A monomer translocates on ssDNA, while processive unwinding in vitro needs a
-  dimer or a partner [PMID:12527299 "two UvrD monomers must bind the DNA
-  substrate in order to form a complex that is able to unwind short DNA
-  substrates in vitro."; PMID:25883359 single-molecule strand switching].
+  dimer or a partner [source: PMID:12527299 "two UvrD monomers must bind the DNA substrate in order to form a complex that is able to unwind short DNA substrates in vitro."] (PMID:25883359 single-molecule strand switching).
 - The Walker A mutant uvrD252 (G30D) loses ATPase and helicase activity and is UV
   sensitive [PMID:8419285].
 
 ## Biological processes
 
 - Nucleotide excision repair: after UvrBC incision, UvrD releases the excised
-  oligonucleotide and UvrC [PMID:1530937 "Helicase II releases the damaged
-  oligomer and UvrC from this complex, making repair synthesis possible"]. A
+  oligonucleotide and UvrC [source: PMID:1530937 "Helicase II releases the damaged oligomer and UvrC from this complex, making repair synthesis possible"]. A
   second, debated role is backtracking of lesion-stalled RNA polymerase
   [PMID:24402227].
 - Methyl-directed mismatch repair: required in the reconstituted system
-  [PMID:6308634, "uvrE" is a historical uvrD allele name], loaded and made
+  [source: PMID:6308634 "uvrE"] (is a historical uvrD allele name), loaded and made
   processive by MutL [PMID:9482750; PMID:31757945].
 - Replication fork processing / anti-RecA: UvrD removes RecA from blocked forks,
   allowing fork reversal [PMID:15375374; PMID:16135232; PMID:17641684].

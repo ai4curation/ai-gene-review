@@ -10,8 +10,8 @@ ManZ (P69805) is the EIID component of the mannose-specific PTS in E. coli K12. 
 - Integral inner membrane protein with multiple transmembrane helices [PMID:8774730, PMID:15919996]
 - UniProt P69805 lists 5 TRANSMEM helices (residues 101-140, 145-173, 184-209, 242-255, 262-280), derived from the cryo-EM structure
 - Cryo-EM (PMID:31209249) shows ManZ has CoreZ, VmotifZ, and ArmZ structural domains — a complex multi-domain, multi-pass architecture
-- Forms the translocation channel together with ManY (EIIC) [PMID:2951378 "Both are integral membrane proteins and most likely form the transmembrane channel"]
-- ManY/ManZ heterodimer assembles as homotrimer of protomers [PMID:31209249 "Structure of the mannose transporter"]
+- Forms the translocation channel together with ManY (EIIC) [source: PMID:2951378 "Both are integral membrane proteins and most likely form the transmembrane channel"]
+- ManY/ManZ heterodimer assembles as homotrimer of protomers [source: PMID:31209249 "Structure of the mannose transporter"]
 - Cryo-EM structures available: 3.52 A (PDB: 6K1H) and 2.28 A (PDB: 7DYR)
 - ManZ is moderately hydrophobic (31 kDa) [PMID:2951378]
 

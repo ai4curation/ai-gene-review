@@ -9,11 +9,11 @@ product is subsequently reduced by ProA to L-glutamate 5-semialdehyde, which
 cyclizes non-enzymatically to P5C (glutamate-to-P5C branch).
 
 - Reaction: L-glutamate + ATP = L-glutamyl 5-phosphate + ADP
-  [file:PSEPK/proB/proB-uniprot.txt "Reaction=L-glutamate + ATP = L-glutamyl 5-phosphate + ADP"]
+  [source: file:PSEPK/proB/proB-uniprot.txt "Reaction=L-glutamate + ATP = L-glutamyl 5-phosphate + ADP"]
 - Pathway: Amino-acid biosynthesis; L-proline biosynthesis
-  [file:PSEPK/proB/proB-uniprot.txt "PATHWAY: Amino-acid biosynthesis; L-proline biosynthesis"]
+  [source: file:PSEPK/proB/proB-uniprot.txt "PATHWAY: Amino-acid biosynthesis; L-proline biosynthesis"]
 - Localization: Cytoplasm
-  [file:PSEPK/proB/proB-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
+  [source: file:PSEPK/proB/proB-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]
 
 ## PUA domain and the RNA-binding over-annotation
 
@@ -29,7 +29,7 @@ metabolic ProB proteins, and there is no evidence that ProB binds RNA in vivo.
 Initially marked MARK_AS_OVER_ANNOTATED; changed to REMOVE (2026-11-02) so the
 row matches the same PUA-derived IEA in the E. coli proB review, which removes
 it on the basis of the E. coli ProB PUA-dissection and structure papers
-[PMID:16337196 "We propose that the PUA domain modulates the function of the AAK domain"].
+[source: PMID:16337196 "We propose that the PUA domain modulates the function of the AAK domain"].
 
 ## 2026-11-02 completion pass (module bacterial_glutamate_to_p5c_biosynthesis)
 

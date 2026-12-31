@@ -9,31 +9,31 @@ abstract only).
 
 ### Identity and structure
 - Cloned as pex22 by association genetics; recognised inside Pia rice cells
-  [PMID:19454732 "whose products are recognized inside rice cells possessing the cognate R genes"].
+  [source: PMID:19454732 "whose products are recognized inside rice cells possessing the cognate R genes"].
 - Signal-peptide-less expression in Pia rice gives faster cell death
-  [PMID:19454732 "supporting the idea that pex22 is recognized by Pia inside rice cells"].
+  [source: PMID:19454732 "supporting the idea that pex22 is recognized by Pia inside rice cells"].
 - MAX effector fold, shared with AVR1-CO39, AvrPiz-t, ToxB
-  [PMID:26506000 "Despite a lack of sequence similarity, both proteins have very similar 6 β-sandwich structures"].
+  [source: PMID:26506000 "Despite a lack of sequence similarity, both proteins have very similar 6 β-sandwich structures"].
 
 ### Expression and location
 - Infection-specific; accumulates in BIC and enters host cytosol
-  [PMID:27528510 "AVR-Pia accumulates in biotrophic interfacial complexes before being delivered to the plant cytosol"].
+  [source: PMID:27528510 "AVR-Pia accumulates in biotrophic interfacial complexes before being delivered to the plant cytosol"].
 
 ### Recognition by RGA4/RGA5
 - Direct binding to RGA5-A; inactive allele does not bind
-  [PMID:23548743 "Direct binding seems to be required for resistance as an inactive AVR-Pia allele did not bind RGA5-A."].
+  [source: PMID:23548743 "Direct binding seems to be required for resistance as an inactive AVR-Pia allele did not bind RGA5-A."].
 - AVR-Pia + RGA4 + RGA5 gives cell death in N. benthamiana and rice protoplasts; RGA4 is
   executor, RGA5 repressor/receptor
-  [PMID:25024433 "Upon recognition of the pathogen effector AVR-Pia by direct binding to RGA5, repression is relieved and cell death occurs."].
+  [source: PMID:25024433 "Upon recognition of the pathogen effector AVR-Pia by direct binding to RGA5, repression is relieved and cell death occurs."].
 - ITC Kd 7.8 uM to RGA5 RATX1; F24S abolishes binding and recognition; AVR-Pia also
   associates with RGA5 outside RATX1, but that is insufficient
-  [PMID:28087830 "binding to the RATX1 domain is necessary for pathogen recognition but can be of moderate affinity"].
+  [source: PMID:28087830 "binding to the RATX1 domain is necessary for pathogen recognition but can be of moderate affinity"].
 
 ### Virulence targets
 - Binds OsHPP09 (Kd 115 nM), OsHPP11, OsHIPP21, OsHPP10 HMA domains
-  [PMID:42441725 "AVR-Pia bound to OsHPP09-HMA with an apparent KD of 115 nM"];
+  [source: PMID:42441725 "AVR-Pia bound to OsHPP09-HMA with an apparent KD of 115 nM"];
   outcome of binding unknown
-  [PMID:42441725 "It is unknown whether the interactions of AVR-Pia, AVR-Pik, and Pwl2 with OsH(I)PPs lead to similar outcomes"].
+  [source: PMID:42441725 "It is unknown whether the interactions of AVR-Pia, AVR-Pik, and Pwl2 with OsH(I)PPs lead to similar outcomes"].
 
 ### Curation decisions
 - All three GO:0140404 rows (PHI-base, EXP/IDA) -> MODIFY to GO:0080185 effector-mediated

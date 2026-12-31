@@ -18,15 +18,12 @@ their real evidence instead of on their evidence code:
   Nature 2021) and all four are `ACCEPT`ed. The human rows stay non-core because they are
   ISS/IEA inferences; the mouse rows are the primary evidence. That asymmetry is
   deliberate and is now recorded on both sides.
-  [PMID:33981039, "Unlike in other cells, TNAP in thermogenic fat cells is localized to
-  the mitochondria, where futile creatine cycling occurs."]
+  [source: PMID:33981039 "Unlike in other cells, TNAP in thermogenic fat cells is localized to the mitochondria, where futile creatine cycling occurs."]
 - **Vitamin B6** — the knockout is lethal via seizures [PMID:7550313 title], which is the
   strongest in vivo evidence in the whole family that PLP hydrolysis matters.
 - **Bone mineralization** — 11 rows from 8 studies, including the Phospho1/Alpl compound
   ablation that separates initiation inside matrix vesicles from propagation into matrix
-  [PMID:14982838, "These data suggest that hypomineralization in TNAP-deficient mice
-  results primarily from an inability of initial mineral crystals within MVs to
-  self-nucleate and to proliferate beyond the protective confines of the MV membrane."]
+  [source: PMID:14982838 "These data suggest that hypomineralization in TNAP-deficient mice results primarily from an inability of initial mineral crystals within MVs to self-nucleate and to proliferate beyond the protective confines of the MV membrane."]
 
 ## The two REMOVEs — fixing the family's worst error at its source
 
@@ -35,12 +32,10 @@ PMID:21490328. This is the origin of the same claim in human and in 30+ other sp
 Ensembl Compara orthology.
 
 The paper shows the opposite of what the term asserts:
-[PMID:21490328, "Overexpression of TNAP increased calcification of cultured aortas."]
+[source: PMID:21490328 "Overexpression of TNAP increased calcification of cultured aortas."]
 
 The only inhibitory role it attributes is to PPi, not to the enzyme that destroys PPi:
-[PMID:21490328, "The results show that smooth muscle NPP1 and TNAP control vascular
-calcification through effects on synthesis and hydrolysis of ePP i , indicating an
-important inhibitory role of locally produced PP i ."]
+[source: PMID:21490328 "The results show that smooth muscle NPP1 and TNAP control vascular calcification through effects on synthesis and hydrolysis of ePP i , indicating an important inhibitory role of locally produced PP i ."]
 
 That closing sentence is almost certainly the origin of the error — read quickly it can be
 taken as crediting TNAP. Enpp1 and Ank, the other arms of the same study, hold GO:0140928

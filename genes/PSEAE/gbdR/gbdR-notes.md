@@ -10,26 +10,17 @@ regulator). Reviewed UniProt entry. 44% identical to CdhR (PA5389).
 - Wargo et al. 2008 (abstract only). Transposon screen for growth on glycine
   betaine (GB); gbdR identified as a predicted AraC regulator required for
   growth on GB and DMG and for induction of the GB/DMG catabolic genes
-  [PMID:17951379 "Our screen also identified a predicted AraC"; "that is
-  required for growth on GB and DMG and for the induction of gbcA, gbcB, and
-  dgcAB in response"]. The catabolic steps are performed by GbcAB (GB to DMG)
+  [source: PMID:17951379 "Our screen also identified a predicted AraC"] [source: PMID:17951379 "that is required for growth on GB and DMG and for the induction of gbcA, gbcB, and dgcAB in response"]. The catabolic steps are performed by GbcAB (GB to DMG)
   and DgcAB (DMG to sarcosine), not by GbdR.
 - Wargo et al. 2009 (full text read). GbdR is required for GB/DMG induction of
   plcH and pchP transcription; MBP-GbdR binds the plcH and pchP promoters in
   EMSA, and a 2-bp promoter mutation abolishes binding and induction
-  [PMID:19103776 "Here we report that the induction of plcH and pchP
-  transcription by glycine betaine is mediated by GbdR, an AraC family
-  transcription factor."; "In electrophoretic mobility shift assays, a
-  GbdR-maltose binding protein fusion bound specifically to both the plcH and
-  pchP promoters."]. Effects on PlcH and PchP enzyme activity are downstream of
+  [source: PMID:19103776 "Here we report that the induction of plcH and pchP transcription by glycine betaine is mediated by GbdR, an AraC family transcription factor."] [source: PMID:19103776 "In electrophoretic mobility shift assays, a GbdR-maltose binding protein fusion bound specifically to both the plcH and pchP promoters."]. Effects on PlcH and PchP enzyme activity are downstream of
   transcriptional induction; GbdR does not act on the enzymes.
 - Hampel et al. 2014 (full text read). GbdR regulon: 26 genes from 12
   promoters, 11 bound in vitro; DNase I footprint on plcH; consensus site;
-  choE added [PMID:24097953 "Here we show that GbdR activation regulates
-  transcription of 26 genes from 12 promoters, 11 of which have measureable
-  binding to GbdR in vitro ."]. Direct control of all steps from GB to
-  pyruvate [PMID:24097953 "as it directly regulates transcription of the genes
-  involved in all steps of conversion from GB to pyruvate"].
+  choE added [source: PMID:24097953 "Here we show that GbdR activation regulates transcription of 26 genes from 12 promoters, 11 of which have measureable binding to GbdR in vitro ."]. Direct control of all steps from GB to
+  pyruvate [source: PMID:24097953 "as it directly regulates transcription of the genes involved in all steps of conversion from GB to pyruvate"].
 
 ## PseudoCAP IBA-seed assessment
 

@@ -28,25 +28,17 @@ periplasmic side of the inner membrane, possibly functioning as a heterodimer"
 The lipid-linked L-Ara4N donor is synthesized on the cytoplasmic face and has to
 reach the periplasmic face before ArnT can transfer L-Ara4N to lipid A. In the
 pmrL or pmrM mutants, more than 95% of L-Ara4N-modified lipid A was missing
-[PMID:17928292 "In the pmrL or pmrM deletion mutants, over 95% of each of the
-L-Ara4N-modified lipid A species was missing"], but the donor pool itself was not
-depleted [PMID:17928292 "undecaprenyl phosphate-alpha-L-Ara4N levels were the
-same or slightly higher in the mutants than in the parent"]. The decisive
+[source: PMID:17928292 "In the pmrL or pmrM deletion mutants, over 95% of each of the L-Ara4N-modified lipid A species was missing"], but the donor pool itself was not
+depleted [source: PMID:17928292 "undecaprenyl phosphate-alpha-L-Ara4N levels were the same or slightly higher in the mutants than in the parent"]. The decisive
 labeling experiment used membrane-impermeable sulfo-NHS-biotin and found a
 4-5-fold reduction in periplasmically accessible donor in the arnE/arnF mutants
-[PMID:17928292 "At the 4-h time point, there was a 4-5-fold reduction in ratio
-of the monoisotopic peak areas for biotinylated undecaprenyl
-phosphate-alpha-L-Ara4N compared with unmodified undecaprenyl
-phosphate-alpha-L-Ara4N"].
+[source: PMID:17928292 "At the 4-h time point, there was a 4-5-fold reduction in ratio of the monoisotopic peak areas for biotinylated undecaprenyl phosphate-alpha-L-Ara4N compared with unmodified undecaprenyl phosphate-alpha-L-Ara4N"].
 
 ## Annotation decisions
 
 - `GO:0005886 plasma membrane` is accepted for all IDA/IBA/IEA rows because this
   is the GO component for the E. coli inner membrane. Daley et al. mapped 601
-  E. coli inner-membrane proteins by C-terminal PhoA/GFP tagging [PMID:15919996
-  "Using C-terminal tagging with the alkaline phosphatase and green fluorescent
-  protein, we established the periplasmic or cytoplasmic locations of the C
-  termini for 601 inner membrane proteins"].
+  E. coli inner-membrane proteins by C-terminal PhoA/GFP tagging [source: PMID:15919996 "Using C-terminal tagging with the alkaline phosphatase and green fluorescent protein, we established the periplasmic or cytoplasmic locations of the C termini for 601 inner membrane proteins"].
 - `GO:0022857 transmembrane transporter activity` is too generic for the exact
   activity. ArnE/ArnF flips a lipid-linked donor between leaflets of the same
   membrane, so the best existing molecular-function term is `GO:0140303
@@ -64,9 +56,7 @@ phosphate-alpha-L-Ara4N"].
 - The two `GO:0010041 response to iron(III) ion` rows are real regulatory
   observations but over-annotate arnE's protein function. Hagiwara et al. showed
   the yfbE/arn operon is induced by external iron in a BasS-BasR-dependent manner
-  [PMID:15322361 "First we showed that the hypothetical yfbE operon that appears
-  to be implicated in the modification of lipopolysaccharides is regulated at the
-  level of transcription in response to external iron"]; arnE itself is a lipid
+  [source: PMID:15322361 "First we showed that the hypothetical yfbE operon that appears to be implicated in the modification of lipopolysaccharides is regulated at the level of transcription in response to external iron"]; arnE itself is a lipid
   donor flippase subunit, not an Fe(III) sensor or detoxification protein.
 
 ## Ontology note

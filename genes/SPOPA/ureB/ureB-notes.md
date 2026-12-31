@@ -3,7 +3,7 @@
 ## What the protein is
 
 - Reviewed Swiss-Prot entry P41021, 126 aa, same ure operon as ureA and ureC
-  [file:SPOPA/ureB/ureB-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
+  [source: file:SPOPA/ureB/ureB-uniprot.txt "STRAIN=ATCC 11859 / DSM 33 / NCIB 8841 / NCTC 4822"].
 - Beta chain of the three-chain urease: "Heterotrimer of UreA (gamma), UreB (beta) and
   UreC (alpha) subunits. Three heterotrimers associate to form the active enzyme"
   [file:SPOPA/ureB/ureB-uniprot.txt], with ECO:0000269 evidence from the S. pasteurii
@@ -12,10 +12,8 @@
   InterPro IPR002019 / IPR036461, PANTHER PTHR33569.
 - No BINDING, MOD_RES or metal keyword on the entry; keywords are
   "3D-structure; Cytoplasm; Hydrolase." The nickel site is on the alpha subunit
-  [file:SPOPA/ureC/ureC-uniprot.txt "Note=Binds 2 nickel ions per subunit."],
-  as resolved crystallographically [PMID:10368287 "In the native enzyme, the coordination
-  sphere of each of the two nickel ions is completed by a water molecule and a bridging
-  hydroxide."].
+  [source: file:SPOPA/ureC/ureC-uniprot.txt "Note=Binds 2 nickel ions per subunit."],
+  as resolved crystallographically [source: PMID:10368287 "In the native enzyme, the coordination sphere of each of the two nickel ions is completed by a water molecule and a bridging hydroxide."].
 
 ## Review calls
 

@@ -8,10 +8,8 @@
   no `-deep-research-<provider>.md` file was created. The review rests on the cached publications cited by
   GOA (`publications/PMID_*.md`, mostly abstract-only) and the curated UniProt record.
 - Both EXP plasma-membrane rows are sound: SRP-Sec-dependent insertion of XcpT-PhoA hybrids
-  [PMID:17172336 "this transport process involves the cotranslational signal recognition particle
-  targeting route and is dependent on a functional Sec translocon"] and inner-membrane fractionation of
-  the PilD-processed protein [PMID:8331069 "the precursor forms of XcpT-W are located predominantly in the
-  bacterial inner membrane"].
+  [source: PMID:17172336 "this transport process involves the cotranslational signal recognition particle targeting route and is dependent on a functional Sec translocon"] and inner-membrane fractionation of
+  the PilD-processed protein [source: PMID:8331069 "the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane"].
 - The PAINT node PTN000764351 (PTHR30093) is seeded by XcpT, XcpU and HxcT. Its leaf composition was
   checked in `genes/PSEAE/xcpT/xcpT-bioinformatics/RESULTS.md`: 639 of 642 leaves carry T2SS names, so the
   node stops short of the type IV pilin subfamily PTHR30093:SF34 and the IBA rows are accepted.
@@ -20,7 +18,7 @@
   the GO:0015628 IDA keyed to the review PMID:9818381 should be TAS or re-keyed to a primary paper.
 - A NEW GO:0005198 structural molecule activity row was added: the GOA set gives XcpT no molecular
   function, yet XcpT alone among the Xcp pseudopilins polymerises into the pseudopilus
-  [PMID:16012171 "none of the other four pseudopilins are able to form a pseudopilus"], visualised by
+  [source: PMID:16012171 "none of the other four pseudopilins are able to form a pseudopilus"], visualised by
   electron microscopy [PMID:12700254]. The same assignment is used for KT2440 GspG.
 - The adhesive property of the overproduced hyper-pseudopilus [PMID:12700254] is left unannotated: it is
   an overexpression phenotype, raised as a suggested question instead.

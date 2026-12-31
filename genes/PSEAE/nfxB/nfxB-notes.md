@@ -2,11 +2,11 @@
 
 ## Literature
 
-- NfxB represses the divergent mexC-mexD-oprJ operon and its own gene: the cloned gene reverses OprJ overproduction in the nfxB mutant K385 and represses mexC-lacZ and nfxB-lacZ fusions in E. coli [PMID:8878035 "the cloned nfxB gene repressed synthesis of a mexC-lacZ fusion in Escherichia coli"].
-- Purified NfxB binds upstream of nfxB [PMID:7592337 "NfxB specifically binds upstream of the nfxB coding region as demonstrated by gel retardation and DNase I footprinting"].
-- The 199-residue form is the functional repressor; it binds a region with two inverted repeats upstream of mexCD-oprJ and is a tetramer [PMID:23924707 "NfxB binds upstream of the mexCD-oprJ transcription initiation site to a region containing two inverted repeats, both of which are required for binding"; "Size exclusion column chromatography demonstrated that wild-type NfxB forms tetramers in solution"].
-- Most nfxB mutant phenotypes are indirect, via pump overexpression [PMID:20373734 "suggesting that inappropriate overexpression of a functional MexCD-OprJ efflux pump causes pleiotropic changes"].
-- Original cloning: nfxB affects quinolone permeability [PMID:1330820 "The gene nfxB is one of the genes which affect the cell membrane permeability of quinolones in Pseudomonas aeruginosa PAO"].
+- NfxB represses the divergent mexC-mexD-oprJ operon and its own gene: the cloned gene reverses OprJ overproduction in the nfxB mutant K385 and represses mexC-lacZ and nfxB-lacZ fusions in E. coli [source: PMID:8878035 "the cloned nfxB gene repressed synthesis of a mexC-lacZ fusion in Escherichia coli"].
+- Purified NfxB binds upstream of nfxB [source: PMID:7592337 "NfxB specifically binds upstream of the nfxB coding region as demonstrated by gel retardation and DNase I footprinting"].
+- The 199-residue form is the functional repressor; it binds a region with two inverted repeats upstream of mexCD-oprJ and is a tetramer [source: PMID:23924707 "NfxB binds upstream of the mexCD-oprJ transcription initiation site to a region containing two inverted repeats, both of which are required for binding"] [source: PMID:23924707 "Size exclusion column chromatography demonstrated that wild-type NfxB forms tetramers in solution"].
+- Most nfxB mutant phenotypes are indirect, via pump overexpression [source: PMID:20373734 "suggesting that inappropriate overexpression of a functional MexCD-OprJ efflux pump causes pleiotropic changes"].
+- Original cloning: nfxB affects quinolone permeability [source: PMID:1330820 "The gene nfxB is one of the genes which affect the cell membrane permeability of quinolones in Pseudomonas aeruginosa PAO"].
 
 Search: PubMed metadata/abstracts for all GOA-cited PMIDs (PubMed MCP, 2026-11-05); all cached abstracts read. No deep-research provider available.
 

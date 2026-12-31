@@ -5,12 +5,11 @@
 Fetched with `just fetch-gene PSEAE liuD`. No deep-research provider file was generated.
 
 Alpha subunit of MCC, and the domain content matches the mechanism the structure paper describes
-exactly: [file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR011764; Biotin_carboxylation_dom."],
-[file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR000089; Biotin_lipoyl."] (the BCCP carrier) and
-[file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR048429; MCC_alpha_BT."] -- the BT domain the paper
+exactly: [source: file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR011764; Biotin_carboxylation_dom."],
+[source: file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR000089; Biotin_lipoyl."] (the BCCP carrier) and
+[source: file:PSEAE/liuD/liuD-uniprot.txt "InterPro; IPR048429; MCC_alpha_BT."] -- the BT domain the paper
 names as mediating the BC-CT contact. Compare
-[PMID:22158123 "The α subunit contains the biotin carboxylase (BC) and biotin carboxyl carrier
-protein (BCCP) domains"].
+[source: PMID:22158123 "The α subunit contains the biotin carboxylase (BC) and biotin carboxyl carrier protein (BCCP) domains"].
 
 So LiuD has a real molecular function of its own, GO:0004075 biotin carboxylase activity, which is
 accepted as the most informative row on the entry; the holoenzyme term is scoped with
@@ -41,8 +40,8 @@ contributes_to for the same reconstitution reason recorded in the liuB notes.
   PMID:18469096, PMID:18625020, PMID:19459965, PMID:19597963, PMID:22158123), all abstract-only except
   PMID:22158123, and on the UniProt record.
 - Acyclic terpene terms: the Atu pathway joins the Liu pathway at methylcrotonyl-CoA
-  [PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
+  [source: PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
   so enzymes downstream of that point perform steps of acyclic monoterpenoid catabolism; PseudoCAP
   isoprenoid/terpene rows are refined to GO:0016100 monoterpenoid catabolic process, matching the liuC review.
 
-- 2026-11-16: Corrected the locus tag to PA2012 in this file and in the review (description and UniProt reference title); the concurrently merged text had swapped the liuB and liuD tags. Q9I299 is PA2012 [file:PSEAE/liuD/liuD-uniprot.txt "OrderedLocusNames=PA2012"].
+- 2026-11-16: Corrected the locus tag to PA2012 in this file and in the review (description and UniProt reference title); the concurrently merged text had swapped the liuB and liuD tags. Q9I299 is PA2012 [source: file:PSEAE/liuD/liuD-uniprot.txt "OrderedLocusNames=PA2012"].

@@ -9,15 +9,13 @@
   is a Type VI secretion sheath domain`
   [file:PSEPK/puuD/puuD-deep-research-openscientist.md].
 - The authentic PuuD architecture is a COG3748 integral membrane domain fused
-  to a C-terminal cytochrome c domain [PMID:26349049 "the identified gene
-  (puuD) encodes a membrane protein with a C-terminal cytochrome c"]. In
+  to a C-terminal cytochrome c domain [source: PMID:26349049 "the identified gene (puuD) encodes a membrane protein with a C-terminal cytochrome c"]. In
   KT2440, Q88F11/PP_4289 has that architecture and lies with the downstream
   urate-oxidation genes; it is curated separately as the PuuD candidate.
 - The OpenScientist boundary report independently identifies Q88IA0 as TssC1
   and explicitly notes the absence of a PP_3099-specific structural or
   biochemical study
-  [file:PSEPK/puuD/puuD-deep-research-openscientist.md "No PP_3099-specific
-  experimental structure or biochemistry."]. Its statement that the legacy
+  [source: file:PSEPK/puuD/puuD-deep-research-openscientist.md "No PP_3099-specific experimental structure or biochemistry."]. Its statement that the legacy
   name is specifically a "pre-2017" artifact was not imported because the
   available EMBL provenance establishes the source of the annotation, not that
   date-specific history.

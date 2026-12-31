@@ -17,16 +17,11 @@ Reviewed local evidence:
   and inducible `erg6` mutants, showed severe growth/viability defects when
   `erg6` was repressed, measured ergosterol depletion with lanosterol
   accumulation after `erg6` repression, and localized native Erg6-GFP to
-  BODIPY-positive lipid droplets [PMID:38769341, "Repression of A. fumigatus
-  erg6 expression in a conditional mutant blocks ergosterol biosynthesis
-  resulting in abundant accumulation of lanosterol, the proposed substrate of
-  Erg6."]; [PMID:38769341, "This finding indicated that Erg6-GFP co-localized
-  with lipid droplets in actively growing hyphae."].
+  BODIPY-positive lipid droplets [source: PMID:38769341 "Repression of A. fumigatus erg6 expression in a conditional mutant blocks ergosterol biosynthesis resulting in abundant accumulation of lanosterol, the proposed substrate of Erg6."]; [source: PMID:38769341 "This finding indicated that Erg6-GFP co-localized with lipid droplets in actively growing hyphae."].
 - Birstonas et al. 2025 identifies the sterol/azole transcription factor RttA.
   Loss of RttA reduces `erg6` expression and accumulates lanosterol, supporting
   the same A. fumigatus pathway placement from an independent regulatory
-  perturbation [PMID:40937856, "In agreement, the lack of rttA led to a
-  substantial accumulation of the Erg6 substrate lanosterol."].
+  perturbation [source: PMID:40937856 "In agreement, the lack of rttA led to a substantial accumulation of the Erg6 substrate lanosterol."].
 - `Q4W9V1` is a reviewed `PTHR44068:SF1` member alongside S. cerevisiae ERG6,
   S. pombe erg6, C. albicans ERG6, and Neurospora erg-4. The PAINT
   `PTN002226525` sterol-SMT node supports the `GO:0003838` and ER IBAs, and

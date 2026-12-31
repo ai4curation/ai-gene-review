@@ -10,9 +10,9 @@
 
 ### Key evidence
 - Function: hypophosphorylated 4E-BP1 binds eIF4E, competes with eIF4G, represses cap-dependent
-  initiation [PMID:7939721 "Nonphosphorylated PHAS-I bound to initiation factor 4E (eIF-4E) and inhibited protein synthesis."].
+  initiation [source: PMID:7939721 "Nonphosphorylated PHAS-I bound to initiation factor 4E (eIF-4E) and inhibited protein synthesis."].
 - Rat brain IR: hierarchical Thr69 -> Thr36/45 -> Ser64 phosphorylation; Thr36/45 releases eIF4E
-  [PMID:20736160 "Our results demonstrate that Thr69 phosphorylation alone allows binding to eIF4E, and subsequent Thr36/Thr45 phosphorylation is sufficient to dissociate 4E-BP1 from eIF4E."].
+  [source: PMID:20736160 "Our results demonstrate that Thr69 phosphorylation alone allows binding to eIF4E, and subsequent Thr36/Thr45 phosphorylation is sufficient to dissociate 4E-BP1 from eIF4E."].
 
 ### Decisions
 - Core: translation repressor activity (GO:0030371) via eIF4E binding (GO:0008190); process

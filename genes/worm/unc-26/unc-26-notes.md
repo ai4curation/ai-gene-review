@@ -6,33 +6,33 @@ modules/synaptic_vesicle_endocytosis.yaml (GO:0004439 -> GO:0016191).
 
 ## Founding phenotype (Harris et al. 2000, full text)
 
-- [PMID:10931870 "Here, we demonstrate that the unc-26 gene encodes the Caenorhabditis elegans ortholog of synaptojanin."]
-- [PMID:10931870 "Specifically, we observed defects in the budding of synaptic vesicles from the plasma membrane, in the uncoating of vesicles after fission, in the recovery of vesicles from endosomes, and in the tethering of vesicles to the cytoskeleton."]
-- [PMID:10931870 "unc-26(s1710) animals contained an almost tenfold increase in the number of coated vesicles over the wild-type (Fig."]
-- [PMID:10931870 "The accumulation of coated vesicles in diverse tissues indicated that, in the absence of synaptojanin, the uncoating process is blocked or delayed for synaptic vesicle endocytosis, as well as for other trafficking events."]
-- [PMID:10931870 "Behavioral and pharmacological analyses indicate that unc-26 mutants possess a presynaptic disruption of cholinergic and GABA neurotransmission."]
+- [source: PMID:10931870 "Here, we demonstrate that the unc-26 gene encodes the Caenorhabditis elegans ortholog of synaptojanin."]
+- [source: PMID:10931870 "Specifically, we observed defects in the budding of synaptic vesicles from the plasma membrane, in the uncoating of vesicles after fission, in the recovery of vesicles from endosomes, and in the tethering of vesicles to the cytoskeleton."]
+- [source: PMID:10931870 "unc-26(s1710) animals contained an almost tenfold increase in the number of coated vesicles over the wild-type (Fig."]
+- [source: PMID:10931870 "The accumulation of coated vesicles in diverse tissues indicated that, in the absence of synaptojanin, the uncoating process is blocked or delayed for synaptic vesicle endocytosis, as well as for other trafficking events."]
+- [source: PMID:10931870 "Behavioral and pharmacological analyses indicate that unc-26 mutants possess a presynaptic disruption of cholinergic and GABA neurotransmission."]
 - Golgi and non-neuronal coated vesicles
-  [PMID:10931870 "The presence of coated vesicles at both the Golgi complex and the synapse in unc-26 mutants suggest similarities between uncoating mechanisms acting on AP1 and AP2 clathrin complexes."]
-  [PMID:10931870 "We observed defects indicating that synaptojanin functions in general trafficking events in all tissues: coated vesicles accumulated in muscles, neurons, and the hypodermis."]
-- Growth: [PMID:10931870 "By contrast, unc-26 mutants were relatively healthy with respect to body shape, brood size, and growth rate."]
+  [source: PMID:10931870 "The presence of coated vesicles at both the Golgi complex and the synapse in unc-26 mutants suggest similarities between uncoating mechanisms acting on AP1 and AP2 clathrin complexes."]
+  [source: PMID:10931870 "We observed defects indicating that synaptojanin functions in general trafficking events in all tissues: coated vesicles accumulated in muscles, neurons, and the hypodermis."]
+- Growth: [source: PMID:10931870 "By contrast, unc-26 mutants were relatively healthy with respect to body shape, brood size, and growth rate."]
 
 ## Domain function in vivo (Dong et al. 2015, full text)
 
-- [PMID:25918845 "Surprisingly, we find that truncated synaptojanin lacking the PRD domain sustains normal synaptic transmission, indicating that synaptojanin's core function in vivo resides in the remaining two domains that contain phosphoinositide-phosphatase activities: an N-terminal Sac1 phosphatase domain and a 5-phosphatase domain."]
-- [PMID:25918845 "The stimulus-evoked EPSC amplitudes were significantly reduced in worms carrying UNC-26∆PRD (D716A) mutant proteins."]
-- [PMID:25918845 "We further show that the Sac1 domain plays an unexpected role in targeting synaptojanin to synapses."]
-- [PMID:25918845 "In agreement with this notion, tethering synaptojanin 5-phosphatase to endophilin bypasses the requirement of the Sac1 domain and revives synaptojanin activity, suggesting that synaptojanin 5-phosphatase functions at sites where endophilin resides."]
+- [source: PMID:25918845 "Surprisingly, we find that truncated synaptojanin lacking the PRD domain sustains normal synaptic transmission, indicating that synaptojanin's core function in vivo resides in the remaining two domains that contain phosphoinositide-phosphatase activities: an N-terminal Sac1 phosphatase domain and a 5-phosphatase domain."]
+- [source: PMID:25918845 "The stimulus-evoked EPSC amplitudes were significantly reduced in worms carrying UNC-26∆PRD (D716A) mutant proteins."]
+- [source: PMID:25918845 "We further show that the Sac1 domain plays an unexpected role in targeting synaptojanin to synapses."]
+- [source: PMID:25918845 "In agreement with this notion, tethering synaptojanin 5-phosphatase to endophilin bypasses the requirement of the Sac1 domain and revives synaptojanin activity, suggesting that synaptojanin 5-phosphatase functions at sites where endophilin resides."]
 
 ## Relationship to endophilin and to ultrafast endocytosis
 
-- [PMID:14622579 "Finally, endophilin is required to stabilize expression of synaptojanin at the synapse."]
-- [PMID:21029864 "Expressing mutant UNC-57 proteins lacking the SH3 domain rescued the unc-57 endocytic defects but failed to rescue the UNC-26 Synaptojanin localization defects."]
-- [PMID:29962934 "Endophilin A and synaptojanin were not absolutely required for the ultrafast/bulk endocytosis step at the PM, because in unc-26 (encoding synaptojanin) and unc-57 mutants, LVs/endosomes were still formed after optogenetic stimulation."]
-- [PMID:29962934 "At the same time, the breakdown of these LVs into new SVs was strongly attenuated in both unc-26 and unc-57 mutants, arguing that the two proteins act at the step of SV formation from the endosome."]
+- [source: PMID:14622579 "Finally, endophilin is required to stabilize expression of synaptojanin at the synapse."]
+- [source: PMID:21029864 "Expressing mutant UNC-57 proteins lacking the SH3 domain rescued the unc-57 endocytic defects but failed to rescue the UNC-26 Synaptojanin localization defects."]
+- [source: PMID:29962934 "Endophilin A and synaptojanin were not absolutely required for the ultrafast/bulk endocytosis step at the PM, because in unc-26 (encoding synaptojanin) and unc-57 mutants, LVs/endosomes were still formed after optogenetic stimulation."]
+- [source: PMID:29962934 "At the same time, the breakdown of these LVs into new SVs was strongly attenuated in both unc-26 and unc-57 mutants, arguing that the two proteins act at the step of SV formation from the endosome."]
 - PUFA dependence of synaptic UNC-26
   [source: PMID:18094048 "The levels of GFP::UNC-26 fluorescence detected in the dorsal nerve cord were drastically reduced in fat-3(wa22) mutants in comparison to WT animals"]
 - PIP2 homeostasis / ttx-7 suppression
-  [PMID:22446320 "The unc-26 mutation substantially suppressed the localization defects of synaptic proteins in ttx-7 mutants (Figure 4 and Table1)."]
+  [source: PMID:22446320 "The unc-26 mutation substantially suppressed the localization defects of synaptic proteins in ttx-7 mutants (Figure 4 and Table1)."]
 
 ## Review decisions (37 rows)
 
@@ -61,7 +61,7 @@ Scope: every non-`protein binding` row that this review rejected, checked agains
 way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
 
 Changed:
-- GO:0048489 synaptic vesicle transport: over-annotated -> KEEP_AS_NON_CORE. The old reason said the paper only looked at vesicle tethering. It tested transport from the cell body [PMID:10931870 "These data suggest that in some cells, synaptic vesicle precursors are not transported as efficiently in the synaptojanin mutant. However, in most cells, transport of synaptic vesicle proteins was normal"].
+- GO:0048489 synaptic vesicle transport: over-annotated -> KEEP_AS_NON_CORE. The old reason said the paper only looked at vesicle tethering. It tested transport from the cell body [source: PMID:10931870 "These data suggest that in some cells, synaptic vesicle precursors are not transported as efficiently in the synaptojanin mutant. However, in most cells, transport of synaptic vesicle proteins was normal"].
 - GO:0052658 inositol-1,4,5-trisphosphate 5-phosphatase activity (IBA): over-annotated -> KEEP_AS_NON_CORE. All seeds are synaptojanin orthologs and unc-26 is inside their clade. Fly Synj has the same verdict.
 
 Upheld: the other six over-annotated rows.
@@ -88,11 +88,8 @@ that the previous sentence overstated its citations: PMID:33349335 was not cache
 PMID:40969890 abstract describes the domain on lipids, not on the soluble substrate the term names.
 
 PMID:33349335 is now cached, and it carries the measurement the claim needed: a steady-state kinetic
-series on the human Synj1 5-phosphatase domain [PMID:33349335 "Based on the overall specificity
-constant (kcat/KM) the following order in substrate preference is observed: diC8-PI(4,5)P2 ≈
-diC8-PI(3,4,5)P3 > IP3 >> diC8-PI(5)P ≈ diC8-PI(3,5)P2"], with IP3 at kcat/KM 171 × 10³ M⁻¹s⁻¹
-against 2171 for diC8-PI(4,5)P2 and 0.62–1.45 for the poorest substrates [PMID:33349335
-"diC8-PI(4,5)P2 has a nearly 13-fold higher kcat/KM value than IP3"]. So the soluble substrate is
+series on the human Synj1 5-phosphatase domain [source: PMID:33349335 "Based on the overall specificity constant (kcat/KM) the following order in substrate preference is observed: diC8-PI(4,5)P2 ≈ diC8-PI(3,4,5)P3 > IP3 >> diC8-PI(5)P ≈ diC8-PI(3,5)P2"], with IP3 at kcat/KM 171 × 10³ M⁻¹s⁻¹
+against 2171 for diC8-PI(4,5)P2 and 0.62–1.45 for the poorest substrates [source: PMID:33349335 "diC8-PI(4,5)P2 has a nearly 13-fold higher kcat/KM value than IP3"]. So the soluble substrate is
 genuinely turned over, about 13-fold below the preferred lipid and more than two orders of magnitude above
 the dregs (118-fold over diC8-PI(5)P and 276-fold over diC8-PI(3,5)P2). PMID:40969890 is dropped from the claim.
 

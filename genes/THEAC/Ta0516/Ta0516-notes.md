@@ -13,25 +13,25 @@ geranylgeranyl chains are hydrogenated** to give the saturated phytanyl chains o
 
 - The enzyme reduces 2,3-di-*O*-geranylgeranylglyceryl phosphate (DGGGP) to archaetidic acid
   (2,3-di-*O*-phytanyl-sn-glyceryl phosphate): UniProt FUNCTION, and
-  [PMID:16788058 "catalyzed the formation of archaetidic acid from 2,3-di-O-geranylgeranylglyceryl phosphate"].
+  [source: PMID:16788058 "catalyzed the formation of archaetidic acid from 2,3-di-O-geranylgeranylglyceryl phosphate"].
 - It is **membrane associated** and requires **FAD and NADH**:
-  [PMID:16788058 "reduction activity was found in the membrane fraction, and FAD and NADH were required for the activity"].
+  [source: PMID:16788058 "reduction activity was found in the membrane fraction, and FAD and NADH were required for the activity"].
 - A **single enzyme** performs all eight reductions:
-  [PMID:16788058 "the hydrogenation of each double bond of 2,3-digeranylgeranylglycerophospholipids is catalyzed by a single enzyme"].
+  [source: PMID:16788058 "the hydrogenation of each double bond of 2,3-digeranylgeranylglycerophospholipids is catalyzed by a single enzyme"].
 - It is the **key enzyme of archaeal membrane lipid biosynthesis**:
-  [PMID:16788058 "the key enzyme in membrane lipid biosynthesis"].
+  [source: PMID:16788058 "the key enzyme in membrane lipid biosynthesis"].
 - UniProt records that it can use **both NADH and NADPH** as electron donors
-  [file:THEAC/Ta0516/Ta0516-uniprot.txt "Can use both NADH and NADPH as electron donors"], and that it
+  [source: file:THEAC/Ta0516/Ta0516-uniprot.txt "Can use both NADH and NADPH as electron donors"], and that it
   **also probably reduces CDP-digeranylgeranylglycerol and archaetidylserine**, i.e. it acts at several
   stages of the pathway on the diphosphate-free, glycerophospholipid-esterified geranylgeranyl groups
-  [file:THEAC/Ta0516/Ta0516-uniprot.txt "Is also probably able to reduce double bonds of geranyl groups in CDP-2,3-bis-O-(geranylgeranyl)-"].
+  [source: file:THEAC/Ta0516/Ta0516-uniprot.txt "Is also probably able to reduce double bonds of geranyl groups in CDP-2,3-bis-O-(geranylgeranyl)-"].
 - Cofactor: one FAD per subunit
-  [file:THEAC/Ta0516/Ta0516-uniprot.txt "Binds 1 FAD per subunit."]; the crystal structure (PDB 3OZ2,
+  [source: file:THEAC/Ta0516/Ta0516-uniprot.txt "Binds 1 FAD per subunit."]; the crystal structure (PDB 3OZ2,
   PubMed:20869368) resolves the FAD-binding residues and the lipid substrate pocket; reaction
   stereochemistry (syn addition) established in PubMed:17275067.
 
 Not active on 2,3-di-*O*-geranylgeranylglycerol (the free glycerol, no phosphate), i.e. the phosphate
-headgroup matters [file:THEAC/Ta0516/Ta0516-uniprot.txt FUNCTION "Is not active toward 2,3-di-O-geranylgeranylglycerol (PubMed:16788058)"].
+headgroup matters [source: file:THEAC/Ta0516/Ta0516-uniprot.txt "Is not active toward 2,3-di-O-geranylgeranylglycerol (PubMed:16788058)"] (FUNCTION).
 
 ## The native GO:0102067 annotation is the wrong reaction
 

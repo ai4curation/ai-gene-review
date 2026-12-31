@@ -5,8 +5,7 @@
 KdpD is a membrane sensor kinase with large cytosolic input and transmitter
 domains. E. coli experiments establish that membrane-bound KdpD controls
 KdpE-dependent kdpFABC expression and describe four transmembrane segments plus
-cytoplasmic domains [PMID:14534307, "The membrane-bound sensor kinase KdpD
-consists of an N-terminal input domain"]. UniProt predicts the corresponding
+cytoplasmic domains [source: PMID:14534307 "The membrane-bound sensor kinase KdpD consists of an N-terminal input domain"]. UniProt predicts the corresponding
 multi-pass topology for PSEPK Q88FD9 [file:PSEPK/kdpD/kdpD-uniprot.txt].
 
 ## Curation decision

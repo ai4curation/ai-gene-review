@@ -33,30 +33,30 @@ exists for this organism.
 Vat(D) (SatA) is a plasmid-borne acetyl-CoA-dependent O-acetyltransferase that
 inactivates streptogramin A antibiotics.
 
-[PMID:8257133 "Acetylation experiments indicated that acetyl coenzyme A was necessary for SatA activity and that a single acetylated derivative of pristinamycin IIA was produced."]
-[PMID:8257133 "Other members of the streptogramin A group such as virginiamycin M and RP54476 were also substrates for the enzyme."]
-[PMID:12771141 "Inactivation of dalfopristin involves acetyl transfer from acetyl-coenzyme A to the sole (O-18) hydroxy group of the antibiotic that lies close to the side chain of the strictly conserved residue, His-82."]
-[PMID:12771141 "Replacement of residue 82 by alanine is accompanied by a fall in specific activity of >105-fold"]
+[source: PMID:8257133 "Acetylation experiments indicated that acetyl coenzyme A was necessary for SatA activity and that a single acetylated derivative of pristinamycin IIA was produced."]
+[source: PMID:8257133 "Other members of the streptogramin A group such as virginiamycin M and RP54476 were also substrates for the enzyme."]
+[source: PMID:12771141 "Inactivation of dalfopristin involves acetyl transfer from acetyl-coenzyme A to the sole (O-18) hydroxy group of the antibiotic that lies close to the side chain of the strictly conserved residue, His-82."]
+[source: PMID:12771141 "Replacement of residue 82 by alanine is accompanied by a fall in specific activity of >105-fold"]
 
 The O-18 hydroxyl is the group that hydrogen-bonds to 23S rRNA in the
 peptidyl transferase centre, so acetylation lowers ribosome affinity.
-[PMID:40945513 "acetylation results in the disruption of this hydrogen bond, which significantly decreases the affinity of group A streptogramins for PTC"]
+[source: PMID:40945513 "acetylation results in the disruption of this hydrogen bond, which significantly decreases the affinity of group A streptogramins for PTC"]
 
 Resistance: the gene confers streptogramin A resistance when cloned, and with
 vgb is needed for full quinupristin-dalfopristin (Synercid) resistance.
-[PMID:8257133 "The strain harbored a plasmid containing a gene, satA, responsible for this resistance; this gene was cloned and sequenced."]
-[PMID:10543753 "The presence of both the satA and vgb genes (regardless of the presence of an ermB gene) was necessary to confer full quinupristin-dalfopristin resistance to the host."]
+[source: PMID:8257133 "The strain harbored a plasmid containing a gene, satA, responsible for this resistance; this gene was cloned and sequenced."]
+[source: PMID:10543753 "The presence of both the satA and vgb genes (regardless of the presence of an ermB gene) was necessary to confer full quinupristin-dalfopristin resistance to the host."]
 
 Structure: left-handed beta-helix (hexapeptide repeat) fold related to the
 xenobiotic acetyltransferases; a homotrimer with three active sites at the
 subunit interfaces.
-[PMID:25223995 "The VatD enzyme forms a triangular-shaped homotrimer, with three catalytic centers to accommodate the acetyl-coenzyme A (CoA) and virginiamycin M1-dalfopristin cosubstrates, located at each of the interchain interfaces."]
+[source: PMID:25223995 "The VatD enzyme forms a triangular-shaped homotrimer, with three catalytic centers to accommodate the acetyl-coenzyme A (CoA) and virginiamycin M1-dalfopristin cosubstrates, located at each of the interchain interfaces."]
 
 ## Discrepancy: UniProt SUBUNIT says homohexamer
 
 UniProt states `SUBUNIT: Homohexamer.` with no evidence tag. Size-exclusion
 chromatography in PMID:25223995 found VatA hexameric but VatD trimeric only:
-[PMID:25223995 "In contrast, VatD formed only trimeric species."]
+[source: PMID:25223995 "In contrast, VatD formed only trimeric species."]
 The six-chain asymmetric units of several Vat(D) crystal forms (1KHR, 1MR7,
 ...) contain two trimers; 1KK6 and 1MRL have three chains. Recorded as a
 PROBABLE `WRONG_STATEMENT` source defect against the UniProt SUBUNIT comment

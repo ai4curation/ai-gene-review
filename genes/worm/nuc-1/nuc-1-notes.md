@@ -15,25 +15,18 @@ publications. All PMIDs below were verified against Europe PMC and cached with
 ## Enzyme activity
 
 - Classical biochemistry: nuc-1 mutants have <1% of the major worm DNase activity
-  [PMID:3228446 "Three independent mutations in the nuc-1 gene were shown to reduce
-  nuclease activity to less than 1% of that seen in wild-type organisms."]. The
+  [source: PMID:3228446 "Three independent mutations in the nuc-1 gene were shown to reduce nuclease activity to less than 1% of that seen in wild-type organisms."]. The
   enzyme makes nicks and double-strand breaks, prefers dsDNA, and is
   cation-independent and EDTA-insensitive (DNase II-like) [PMID:3228446].
-- Cloning: [PMID:10903446 "wild-type animals contained a potent endonuclease activity
-  with a cleavage preference similar to DNase II, while nuc-1 mutant worms
-  demonstrated a marked reduction in this nuclease activity"]; e1392 is a nonsense
+- Cloning: [source: PMID:10903446 "wild-type animals contained a potent endonuclease activity with a cleavage preference similar to DNase II, while nuc-1 mutant worms demonstrated a marked reduction in this nuclease activity"]; e1392 is a nonsense
   allele, and the C07B5.5 transgene complements it.
 - Acidic pH optimum: NUC-1 in excretory/secretory products degrades extracellular
   DNA, with maximal activity at pH 6 [source: PMID:40349596 "environmental pH specifically modulates NUC-1 activity rather than expression"] (PMID:37523858).
 
 ## Apoptotic DNA degradation
 
-- [PMID:10716942 "Mutations in nuc-1 allowed the generation of TUNEL-reactive DNA but
-  blocked the conversion of TUNEL-reactive DNA to a subsequent TUNEL-unreactive
-  state."] Completion of degradation needed engulfment in that study.
-- [PMID:19809494 "nuc-1 plays a major role, crn-6 plays an auxiliary role, and crn-7
-  plays a negligible role in resolving 3' OH DNA breaks generated in apoptotic
-  cells"]. NUC-1 is secreted and acts across its expression border; the signal
+- [source: PMID:10716942 "Mutations in nuc-1 allowed the generation of TUNEL-reactive DNA but blocked the conversion of TUNEL-reactive DNA to a subsequent TUNEL-unreactive state."] Completion of degradation needed engulfment in that study.
+- [source: PMID:19809494 "nuc-1 plays a major role, crn-6 plays an auxiliary role, and crn-7 plays a negligible role in resolving 3' OH DNA breaks generated in apoptotic cells"]. NUC-1 is secreted and acts across its expression border; the signal
   peptide is needed. Lai et al. found engulfment-defective mutants did not block
   nuc-1-mediated TUNEL resolution and argued NUC-1 can act inside apoptotic cells,
   while also allowing action in phagocytes.
@@ -55,8 +48,7 @@ publications. All PMIDs below were verified against Europe PMC and cached with
 ## Localization
 
 - Lysosome: WormBase IDA from Guo et al. 2010 [PMID:20921409] (abstract only).
-  NUC-1::mCHERRY is a standard lysosome/phagolysosome marker [PMID:22822152 "Using
-  NUC-1::mCHERRY, which labels lysosomes (8, 9)"].
+  NUC-1::mCHERRY is a standard lysosome/phagolysosome marker [source: PMID:22822152 "Using NUC-1::mCHERRY, which labels lysosomes (8, 9)"].
 - Secreted: signal peptide needed for transport out of the pharynx and for
   non-autonomous rescue [PMID:19809494]. NUC-1 is present in excretory/secretory
   products [PMID:37523858].

@@ -17,9 +17,7 @@
   not transferred here.
 - Family caution: characterized bacterial PncC proteins establish that the
   family can deamidate NMN, but the same study explicitly reports inactive
-  family members [PMID:21953451, "The PncC family also comprises a few members
-  with a nonfunctional PncC domain, bearing multiple mutations and
-  deletions."].
+  family members [source: PMID:21953451 "The PncC family also comprises a few members with a nonfunctional PncC domain, bearing multiple mutations and deletions."].
 - Curation decision: include PP_3298 in the batch and module knowledge gap as
   an unresolved CinA-C/PncC-family paralog. Do not place it in the catalytic
   module graph, assign GO:0019159, or describe it as an NMN deamidase without
@@ -33,7 +31,6 @@
   alignment or query artifact was retained. It also acknowledges that Q88HQ5
   has no direct experiment, homology is moderate, family members can be
   inactive, and substrate specificity is untested
-  [file:PSEPK/PP_3298/PP_3298-deep-research-openscientist.md, "No direct
-  experimental characterization of PP_3298."]. It does not compare Q88ME5/pncC,
+  [source: file:PSEPK/PP_3298/PP_3298-deep-research-openscientist.md "No direct experimental characterization of PP_3298."]. It does not compare Q88ME5/pncC,
   the better-annotated paralog in the same proteome. The stronger assignment is
   therefore rejected pending a direct product-forming specificity assay.

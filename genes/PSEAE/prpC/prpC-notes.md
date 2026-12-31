@@ -10,23 +10,16 @@ PDB 6S6F/6S87 (PrpC apo and oxaloacetate-bound).
 1. Mitchell et al. 1995 [PMID:7626013]. Abstract only (PMC1135760 is a scanned PDF; the
    PMC full-text call returned no text). Two native citrate synthases purified from
    P. aeruginosa: CSI, a hexamer of 42-kDa subunits, and CSII, a dimer of 36.5-kDa
-   subunits [PMID:7626013 "showed that CSI is a hexamer and CSII is a dimer"]. No gene is
-   identified [PMID:7626013 "It is suggested that the CS isoenzymes are products of
-   different structural genes."]. The paper predates the PAO1 genome (2000).
+   subunits [source: PMID:7626013 "showed that CSI is a hexamer and CSII is a dimer"]. No gene is
+   identified [source: PMID:7626013 "It is suggested that the CS isoenzymes are products of different structural genes."]. The paper predates the PAO1 genome (2000).
    PseudoCAP annotated the same IDA rows (GO:0036440, GO:0006099) to both gltA (P14165)
    and prpC (Q9I5E3) (`.cache/paint/pseudocap.tsv`).
 2. Dolan et al. 2022 [PMID:36377867], full text cached. Purified PrpC has both citrate
-   synthase and 2-methylcitrate synthase activity [PMID:36377867 "Purified PrpCPa exhibits
-   both citrate synthase activity (with acetyl-CoA as a substrate) and 2-methylcitrate
-   synthase activity (with propionyl-CoA as a substrate)."], with roughly comparable
+   synthase and 2-methylcitrate synthase activity [source: PMID:36377867 "Purified PrpCPa exhibits both citrate synthase activity (with acetyl-CoA as a substrate) and 2-methylcitrate synthase activity (with propionyl-CoA as a substrate)."], with roughly comparable
    activity toward both acyl-CoAs and higher Vmax with propionyl-CoA. PrpC is a homodimer
-   [PMID:36377867 "PrpCPa is a homodimer."], GltA a hexamer; monomer mass about 41 kDa.
-   ΔprpC cannot grow on propionate [PMID:36377867 "The 2-methylcitrate synthase mutant
-   (ΔprpC) was unable to grow on propionate as a sole carbon source but displayed no
-   detectable growth deficit on any of the other tested carbon sources."]. Basal PrpC
-   rescues ΔgltA, and a ΔgltA ΔprpC double mutant could not be made [PMID:36377867
-   "Consistent with this, and despite repeated attempts at doing so, we were unable to
-   make a ΔgltA ΔprpC double mutant."].
+   [source: PMID:36377867 "PrpCPa is a homodimer."], GltA a hexamer; monomer mass about 41 kDa.
+   ΔprpC cannot grow on propionate [source: PMID:36377867 "The 2-methylcitrate synthase mutant (ΔprpC) was unable to grow on propionate as a sole carbon source but displayed no detectable growth deficit on any of the other tested carbon sources."]. Basal PrpC
+   rescues ΔgltA, and a ΔgltA ΔprpC double mutant could not be made [source: PMID:36377867 "Consistent with this, and despite repeated attempts at doing so, we were unable to make a ΔgltA ΔprpC double mutant."].
 
 Interpretation: CSII of the 1995 paper (dimer, ~37-41 kDa subunit) matches PrpC, and CSI
 (hexamer) matches GltA, so PseudoCAP's attribution is very likely right in substance, but

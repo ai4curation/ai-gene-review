@@ -13,9 +13,7 @@ that makes 2-heptyl-4(1H)-quinolone (HHQ) in the *pqs* quorum-sensing pathway
 - PqsB **lacks the catalytic residues** (the active-site Cys-129/His-269 reside in
   PqsC) but is **tightly associated with PqsC and required for the condensation
   step**; the octanoyl group is carried on PqsC.
-  [PMID:24239007 "the decarboxylating coupling of 2-ABA to an octanoate group
-  linked to PqsC produces HHQ... PqsB is tightly associated with PqsC and required
-  for the second step."]
+  [source: PMID:24239007 "the decarboxylating coupling of 2-ABA to an octanoate group linked to PqsC produces HHQ... PqsB is tightly associated with PqsC and required for the second step."]
 - Crystal structure (PDB 5DWZ): the PqsBC complex is "unique for its heterodimeric
   arrangement" [PMID:26811339]. PqsB contributes to the structure/stability and
   activity of the assembled heterodimer — a textbook "only functional when

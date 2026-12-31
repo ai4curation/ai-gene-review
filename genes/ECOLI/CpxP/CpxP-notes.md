@@ -12,18 +12,15 @@ author-supplied NEW annotations, which are not part of the 11-row GOA reconcilia
 
 CpxP has two directly supported core roles. First, purified CpxP reduces CpxA
 phosphorylation without changing its phosphotransfer or phosphatase activities
-[PMID:17259177, "Purified tagless CpxP protein reduced the phosphorylation status
-of CpxA to 50% but had no effect on CpxA phosphotransfer or phosphatase activities."].
+[source: PMID:17259177 "Purified tagless CpxP protein reduced the phosphorylation status of CpxA to 50% but had no effect on CpxA phosphotransfer or phosphatase activities."].
 Full-text interaction experiments further show dynamic CpxP-CpxA association and
-stress-dependent release [PMID:25207645, "For the first time, we demonstrate physical
-interaction between CpxP and CpxA in unstressed cells"]. GO:0030547, *signaling receptor
+stress-dependent release [source: PMID:25207645 "For the first time, we demonstrate physical interaction between CpxP and CpxA in unstressed cells"]. GO:0030547, *signaling receptor
 inhibitor activity*, is a current molecular-function term and captures the functional
 consequence of the two generic protein-binding rows.
 
 Second, CpxP is a DegP substrate adaptor. The cached abstract explicitly states that
 it is required for effective proteolysis of a subset of misfolded substrates
-[PMID:16303867, "CpxP functions as a periplasmic adaptor protein that is required for
-the effective proteolysis of a subset of misfolded substrates by the DegP protease."].
+[source: PMID:16303867 "CpxP functions as a periplasmic adaptor protein that is required for the effective proteolysis of a subset of misfolded substrates by the DegP protease."].
 GO:0140767, *enzyme-substrate adaptor activity*, therefore provides a current and
 specific molecular-function annotation. The experimental evidence code is retained
 as EXP, matching the source GOA row rather than inferring a stronger assay type from
@@ -38,11 +35,9 @@ inhibition process represented in the core-function synthesis.
 All three GO:0051082 rows remain `MARK_AS_OVER_ANNOTATED`. GO:0051082 is obsolete,
 and CpxP's demonstrated misfolded-client recognition serves DegP proteolysis. The
 structure paper proposes a substrate-recognition cleft
-[PMID:21239493, "an extended hydrophobic cleft on the convex surface suggests a potent
-substrate recognition site for misfolded pilus subunits"], while the direct full-text
+[source: PMID:21239493 "an extended hydrophobic cleft on the convex surface suggests a potent substrate recognition site for misfolded pilus subunits"], while the direct full-text
 comparison reports only weak chaperone activity
-[PMID:21317898, "We found that CpxP has weak chaperone activity in vitro and CpxP
-overproduction causes the accumulation of Im7 in otherwise wild-type strains"].
+[source: PMID:21317898 "We found that CpxP has weak chaperone activity in vitro and CpxP overproduction causes the accumulation of Im7 in otherwise wild-type strains"].
 Neither establishes general aggregation prevention. No general holdase NTR is proposed
 for CpxP, and GO:0140309 is not appropriate because carrier-like escort to an acceptor
 or destination has not been demonstrated. This agrees with

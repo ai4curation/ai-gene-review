@@ -226,8 +226,7 @@ consequence:
   O-glycosylated spacer.
 
 **(b) Does the UniProt `CAUTION` undermine hyaluronan binding?** The entry says
-[file:HETGA/Cd44/Cd44-uniprot.txt "Lacks conserved residue(s) required for the propagation
-of"] feature annotation, cited to PROSITE-ProRule PRU00323. PRU00323 is the Link-domain
+[source: file:HETGA/Cd44/Cd44-uniprot.txt "Lacks conserved residue(s) required for the propagation of"] feature annotation, cited to PROSITE-ProRule PRU00323. PRU00323 is the Link-domain
 rule (trigger PS50963 `LINK_2`), and its only feature output is two `DISULFID` bonds
 gated on a `C-x*-C` condition — so the flag concerns automatic **feature propagation**,
 not function. Mapping the human landmarks through the alignment shows the residues that

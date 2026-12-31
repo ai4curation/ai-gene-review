@@ -6,8 +6,8 @@
 - No deep-research provider available; manual synthesis written to `crb-deep-research-manual.md`.
 - Key paper PMID:22105348 (Pocha et al. 2011) read in full: Crb complex co-IPs MyoV, Crb stabilizes MyoV
   against proteasomal degradation and is needed for Rh1 transport to the rhabdomere; Crb itself sits on the
-  stalk membrane [PMID:22105348 "Crb still localizes to the stalk membrane in MyoV mutant tissue"]. In S2R+ cells
-  Crb recruits MyoV-GFP to the plasma membrane without Sdt [PMID:22105348 "upon coexpression with Crb, MyoV-GFP is recruited to the plasma membrane, where it colocalizes with Crb"].
+  stalk membrane [source: PMID:22105348 "Crb still localizes to the stalk membrane in MyoV mutant tissue"]. In S2R+ cells
+  Crb recruits MyoV-GFP to the plasma membrane without Sdt [source: PMID:22105348 "upon coexpression with Crb, MyoV-GFP is recruited to the plasma membrane, where it colocalizes with Crb"].
 
 ### Curation decisions worth flagging
 
@@ -26,13 +26,13 @@
 ## 2026-12-26 audit of REMOVE and over-annotated calls
 
 - `GO:0005112 Notch binding`: the statement above that there is no Drosophila evidence is out of date. A direct
-  interaction is reported in [PMID:27899511 "prevents Notch endocytosis in developing wings through direct interaction between the two proteins"].
+  interaction is reported in [source: PMID:27899511 "prevents Notch endocytosis in developing wings through direct interaction between the two proteins"].
   Abstract only, so the binding assay was not checked. Now KEEP_AS_NON_CORE.
 - `GO:0005634 nucleus` (HDA, PMID:26896675): the call belongs to Dr. Supplementary file 3 gives FBgn0259685 for both
   fTRG 137 (crb, apical in follicle cells) and fTRG 85 (Dr, nuclear); supplementary file 2 lists fTRG 85 as the Dr
   fosmid. Dr is FBgn0000492. REMOVE, with a source defect asking FlyBase to move the row.
 - Apical constriction and apicomedial actomyosin are no longer overexpression-only
-  [PMID:21172808 "is required for tracheal cell apical constriction and for organising an actomyosin complex"]. Now KEEP_AS_NON_CORE.
+  [source: PMID:21172808 "is required for tracheal cell apical constriction and for organising an actomyosin complex"]. Now KEEP_AS_NON_CORE.
 - Broad ARBA parents of kept terms are now TOO_GENERAL.
 - The three supplementary rows behind the nucleus REMOVE, transcribed with cells separated by a bar (PMID:26896675):
   - Supplementary file 3, row 12: `85 | FBgn0259685 | Dr | germ cells and epithelial cells | nuclear`

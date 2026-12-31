@@ -13,11 +13,9 @@ review beyond DRAFT.
 Conserved bacterial evidence now anchors the family-level mechanism without
 being presented as KT2440-specific. A kinetic study found that Ffh and FtsY
 mutually stimulate one another's GTP hydrolysis and that 4.5S RNA accelerates
-their association [PMID:11735405, "both Ffh and FtsY act as GTPase activating
-proteins for one another"]. A separate bacterial study experimentally described
+their association [source: PMID:11735405 "both Ffh and FtsY act as GTPase activating proteins for one another"]. A separate bacterial study experimentally described
 a minimal SRP composed of Ffh and a small SRP RNA and linked it to secretory
-protein targeting [PMID:12949169, "the S. lividans SRP consists of Ffh, a
-homologue of the mammalian SRP54 protein, and scRNA"]. Direct KT2440
+protein targeting [source: PMID:12949169 "the S. lividans SRP consists of Ffh, a homologue of the mammalian SRP54 protein, and scRNA"]. Direct KT2440
 essentiality and substrate-range evidence remain open.
 
 ## 2026-11-02
@@ -35,7 +33,5 @@ mechanism comes from the E. coli ortholog (PMID:1331806, PMID:1701272,
 PMID:7612669, PMID:11735405).
 
 Provenance for the 2026-11-02 changes: the bacterial SRP is the Ffh/4.5S RNA
-particle [PMID:1701272, "An antiserum to Ffh precipitated 4.5S RNA from E. coli
-extracts"] that recognizes nascent signal sequences [PMID:1279430, "interacts
-specifically with the signal sequence of a nascent secretory protein"], which
+particle [source: PMID:1701272 "An antiserum to Ffh precipitated 4.5S RNA from E. coli extracts"] that recognizes nascent signal sequences [source: PMID:1279430 "interacts specifically with the signal sequence of a nascent secretory protein"], which
 supports the plasma-membrane-targeting SRP term GO:0048501.

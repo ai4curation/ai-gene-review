@@ -31,26 +31,19 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
 - PEPR1 was isolated as the AtPep1 binding protein: a radiolabelled AtPep1 analogue bound
   suspension cells with Kd 0.25 nM, a photoaffinity analogue labelled a ~170 kDa membrane protein,
   and tryptic peptides identified At1g73080
-  [PMID:16785433, "An (125)I-labeled AtPep1 analog interacted with suspension-cultured Arabidopsis
-  with a K(d) of 0.25 nM, and an (125)I-labeled azido-Cys-AtPep1 photoaffinity analog specifically
-  labeled a membrane-associated protein of approximately 170 kDa"]. Receptor identity was confirmed
+  [source: PMID:16785433 "An (125)I-labeled AtPep1 analog interacted with suspension-cultured Arabidopsis with a K(d) of 0.25 nM, and an (125)I-labeled azido-Cys-AtPep1 photoaffinity analog specifically labeled a membrane-associated protein of approximately 170 kDa"]. Receptor identity was confirmed
   by loss of function in two SALK insertion mutants and gain of function (alkalinisation response to
   AtPep1) in transgenic tobacco cells expressing the At1g73080 transgene.
 - Ligand range: PEPR1 is a receptor for Pep1-Pep6, whereas PEPR2 is a receptor only for Pep1 and
-  Pep2 [PMID:20179141, "Photoaffinity labeling and binding assays using transgenic tobacco
-  (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly demonstrated that PEPR1 is a
-  receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"]. PEPR1 is therefore the
+  Pep2 [source: PMID:20179141 "Photoaffinity labeling and binding assays using transgenic tobacco (Nicotiana tabacum) cells expressing PEPR1 and PEPR2 clearly demonstrated that PEPR1 is a receptor for Pep1-6 and that PEPR2 is a receptor for Pep1 and Pep2"]. PEPR1 is therefore the
   broader-specificity of the two receptors.
 - Structure: the crystal structure of the PEPR1 LRR ectodomain with AtPep1 (PDB 5GR8) shows AtPep1
   fully extended along the inner surface of the LRR superhelix, with Asn23 of AtPep1 making
   extensive contacts; AtPep1 induces PEPR1(LRR)-BAK1(LRR) heterodimerisation in vitro
-  [PMID:25475059, "The structure reveals that AtPep1 adopts a fully extended conformation and binds
-  to the inner surface of the superhelical PEPR1LRR"].
+  [source: PMID:25475059 "The structure reveals that AtPep1 adopts a fully extended conformation and binds to the inner surface of the superhelical PEPR1LRR"].
 - Genetics: single `pepr1` and `pepr2` mutants retain AtPep1 sensitivity but the `pepr1 pepr2`
   double mutant is completely insensitive, including for AtPep2 and AtPep3
-  [PMID:20200150, "wild type plants and the pepr1 and pepr2 mutants, affected in PEPR1 and in its
-  homologue PEPR2, are sensitive to AtPep1, but that the double mutant pepr1/pepr2 is completely
-  insensitive"]. Pep perception triggers receptor-dependent plasma-membrane anion-channel activation
+  [source: PMID:20200150 "wild type plants and the pepr1 and pepr2 mutants, affected in PEPR1 and in its homologue PEPR2, are sensitive to AtPep1, but that the double mutant pepr1/pepr2 is completely insensitive"]. Pep perception triggers receptor-dependent plasma-membrane anion-channel activation
   and depolarisation.
 
 ### Kinase activity and immediate substrates
@@ -68,8 +61,7 @@ from FLS2/EFR and it matters for term choice (see "Ontology notes" below).
   output, and the "Ser/Thr kinase" label understates an experimentally dual-specificity kinase.
 - Co-receptor: PEPR1 associates with BAK1/SERK3 [PMID:20018402; PMID:25475059]. BAK1 C-terminal
   tail phosphorylation is required for Pep1-induced PEPR1 internalisation and immune signalling,
-  and the two receptors are endocytosed together [PMID:41345823, "the ligand-induced PEPR1
-  endocytosis depends on its kinase activity and requires BAK1 C-terminal tail phosphorylation"].
+  and the two receptors are endocytosed together [source: PMID:41345823 "the ligand-induced PEPR1 endocytosis depends on its kinase activity and requires BAK1 C-terminal tail phosphorylation"].
 
 ### Downstream and physiological outputs
 

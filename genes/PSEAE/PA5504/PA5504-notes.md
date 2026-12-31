@@ -5,8 +5,8 @@ is cached.
 
 ## Literature
 
-- Mutant phenotype [PMID:18833300 "A PA5504 knockout affected growth on L-histidine as a carbon source (Table 2), however its expression was not induced by this compound."]; Table 2 gives "L-Histidine – C+/−" (reduced, not abolished).
-- Operon context [PMID:18833300 "PA5504 encodes a predicted membrane component of an ABC amino acid transporter, and is encoded in a putative two gene operon along with an ATP-binding component gene."].
+- Mutant phenotype [source: PMID:18833300 "A PA5504 knockout affected growth on L-histidine as a carbon source (Table 2), however its expression was not induced by this compound."]; Table 2 gives "L-Histidine – C+/−" (reduced, not abolished).
+- Operon context [source: PMID:18833300 "PA5504 encodes a predicted membrane component of an ABC amino acid transporter, and is encoded in a putative two gene operon along with an ATP-binding component gene."].
 - UniProt: NCBIfam metI; PANTHER PTHR30450:SF1 D-methionine transport system
   permease MetI-related; neighbour PA5503 is reviewed MetN2 (methionine import
   ATP-binding protein); PA5502 lipoprotein (MetQ-like).

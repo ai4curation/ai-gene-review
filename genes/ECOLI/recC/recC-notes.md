@@ -14,25 +14,15 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
   helicase-nuclease, which processes double-strand DNA ends [source: file:ECOLI/recC/recC-uniprot.txt "Heterotrimer of RecB, RecC and RecD. All subunits contribute to DNA-binding"].
 - The purified subunits reassemble into a holoenzyme indistinguishable from
   native RecBCD, but RecC alone has no detectable holoenzyme activity
-  [PMID:1618858 "The RecB, RecC, and RecD subunits can associate in vitro to give
-  nuclease, helicase, ATPase, and Chi-specific endonuclease activities which are
-  indistinguishable from those of the RecBCD holoenzyme"; "none of the individual
-  RecB, RecC, or RecD subunits have readily detectable activities of the
-  holoenzyme, except RecB protein"].
+  [source: PMID:1618858 "The RecB, RecC, and RecD subunits can associate in vitro to give nuclease, helicase, ATPase, and Chi-specific endonuclease activities which are indistinguishable from those of the RecBCD holoenzyme"] [source: PMID:1618858 "none of the individual RecB, RecC, or RecD subunits have readily detectable activities of the holoenzyme, except RecB protein"].
 
 ## Role of RecC within RecBCD
 
 - In the crystal structure the DNA duplex is split across RecC, and the 3' tail
   passes through a RecC tunnel, which provides the mechanism of Chi recognition
-  [PMID:15538360 "the DNA duplex has been split across the RecC subunit to create
-  a fork with the separated strands each heading towards different helicase motor
-  subunits"; "Passage of the 3' tail through one of these tunnels provides a
-  mechanism for the recognition of a Chi sequence by RecC within the context of
-  double-stranded DNA"].
+  [source: PMID:15538360 "the DNA duplex has been split across the RecC subunit to create a fork with the separated strands each heading towards different helicase motor subunits"] [source: PMID:15538360 "Passage of the 3' tail through one of these tunnels provides a mechanism for the recognition of a Chi sequence by RecC within the context of double-stranded DNA"].
 - RecBC and RecBCD bind duplex DNA ends and melt out about six base pairs in the
-  absence of ATP [PMID:16126227 "both RecBC and RecBCD helicases can destabilize or
-  "melt out" six base-pairs upon binding to a blunt DNA duplex end in the absence
-  of ATP"].
+  absence of ATP [source: PMID:16126227 "both RecBC and RecBCD helicases can destabilize or melt out six base-pairs upon binding to a blunt DNA duplex end in the absence of ATP"].
 - RecC is not a motor: RecB carries the slow 3'-5' helicase and nuclease, RecD the
   fast 5'-3' helicase, and RecC stimulates RecB and contributes to Chi recognition
   [source: file:ECOLI/recC/recC-uniprot.txt "RecC stimulates the ATPase and processivity of the RecB helicase and contributes to recognition of the Chi site"].
@@ -47,21 +37,12 @@ abstract-only (`full_text_available: false`); only PMID:21219465 has full text.
 
 - RecBCD initiates DSB repair by homologous recombination and degrades linear
   foreign DNA; Chi switches it to recombination mode and RecA loading
-  [PMID:19052323 "The RecBCD enzyme of Escherichia coli is a helicase-nuclease that
-  initiates the repair of double-stranded DNA breaks by homologous recombination.
-  It also degrades linear double-stranded DNA, protecting the bacteria from phages
-  and extraneous chromosomal DNA."].
+  [source: PMID:19052323 "The RecBCD enzyme of Escherichia coli is a helicase-nuclease that initiates the repair of double-stranded DNA breaks by homologous recombination. It also degrades linear double-stranded DNA, protecting the bacteria from phages and extraneous chromosomal DNA."].
 - recBC deletion mutants are viable but defective in repair and recombination
-  [PMID:6389498 "exonuclease V, is not essential for the growth of E. coli but is
-  important for DNA repair and recombination"].
-- RecBCD unwinding feeds RecA/SSB homologous pairing in vitro [PMID:2014257
-  "RecBCD enzyme initiates the process by unwinding the linear double-stranded DNA
-  to produce single-stranded DNA, which is trapped by SSB and RecA"].
-- In vivo recBC nuclease limits transfection by linear phage DNA [PMID:123277
-  "the recBC nuclease can limit transfection at several stages during the
-  production of an infective center"].
-- Cas1 (YgbT) co-purifies with RecB and RecC [PMID:21219465 "Among the proteins
-  co-purifying with YgbT (Suppl. Table 3) were RecB and RecC"].
+  [source: PMID:6389498 "exonuclease V, is not essential for the growth of E. coli but is important for DNA repair and recombination"].
+- RecBCD unwinding feeds RecA/SSB homologous pairing in vitro [source: PMID:2014257 "RecBCD enzyme initiates the process by unwinding the linear double-stranded DNA to produce single-stranded DNA, which is trapped by SSB and RecA"].
+- In vivo recBC nuclease limits transfection by linear phage DNA [source: PMID:123277 "the recBC nuclease can limit transfection at several stages during the production of an infective center"].
+- Cas1 (YgbT) co-purifies with RecB and RecC [source: PMID:21219465 "Among the proteins co-purifying with YgbT (Suppl. Table 3) were RecB and RecC"].
 
 ## Curation decisions (summary)
 

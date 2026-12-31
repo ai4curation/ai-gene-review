@@ -47,12 +47,9 @@ inference. So the catalytic assignment for this protein is a homology statement.
 
 PMID:16079332 is a quorum-sensing paper, not an enzymology paper. Its relevant content:
 
-[PMID:16079332 "The lptA gene encoding a functional homologue of PlsC, an Escherichia coli enzyme
-that catalyses the second step of the phospholipid biosynthesis pathway, was identified and
-disrupted."]
+[source: PMID:16079332 "The lptA gene encoding a functional homologue of PlsC, an Escherichia coli enzyme that catalyses the second step of the phospholipid biosynthesis pathway, was identified and disrupted."]
 
-[PMID:16079332 "Inactivation of lptA altered the fatty acid profile of phospholipids and the
-membrane properties, resulting in decreased membrane fluidity."]
+[source: PMID:16079332 "Inactivation of lptA altered the fatty acid profile of phospholipids and the membrane properties, resulting in decreased membrane fluidity."]
 
 UniProt cites it for the `DISRUPTION PHENOTYPE` only, in PAO1, and records exactly that: the
 mutant's phospholipids shift towards longer-chain (C18) fatty acids.
