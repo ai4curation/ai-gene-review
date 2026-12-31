@@ -11,7 +11,7 @@ Human APP (P05067) is the ortholog of mouse App. The biology is essentially iden
 | Isoform | UniProt | Length | Domains | Expression |
 |---------|---------|--------|---------|------------|
 | APP770 | P05067-1 | 770 AA | KPI + OX-2 | Peripheral, microglia |
-| APP751 | P05067-6 | 751 AA | KPI only | Peripheral tissues |
+| APP751 | P05067-8 | 751 AA | KPI only | Peripheral tissues |
 | APP695 | P05067-4 | 695 AA | No KPI | Neuronal (predominant in brain) |
 | L-APP677 | P05067-3 | 677 AA | No KPI | Leukocytes |
 | APP305 | P05067-2 | 305 AA | Truncated | Limited data |
@@ -20,14 +20,14 @@ Human APP (P05067) is the ortholog of mouse App. The biology is essentially iden
 
 Same as mouse - see mouse App notes for details:
 - sAPPalpha (neuroprotective)
-- sAPPbeta (less neurotrophic, DR6 binding)
+- sAPPbeta (soluble product of beta-secretase cleavage)
 - Abeta40/42 (neurotoxic, AD pathogenic)
 - AICD (nuclear signaling)
-- N-APP (axon pruning via DR6)
+- N-APP (see retraction below)
 
 ## Familial AD Mutations
 
-Human APP mutations cause familial Alzheimer's disease by increasing Abeta42/Abeta40 ratio:
+APP variants can change total peptide production, the distribution of peptide lengths or aggregation. Some variants cause prominent cerebral amyloid angiopathy.
 
 | Mutation | Position | Effect |
 |----------|----------|--------|
@@ -90,3 +90,44 @@ APP, amyloid-beta or cell proliferation. Following the rule against overruling c
 evidence, the row is now UNDECIDED rather than ACCEPT or REMOVE. A `source_defects` entry asks UniProt
 to check whether the row belongs to IAPP (P10997) or cites the wrong paper. The DONKEY40 re-review
 (PR #5309) found the problem through the horse and donkey APP rows propagated from this annotation.
+
+## 2026-12-31 — Product assignments and retraction
+
+Checked precursor coordinates against [file:human/APP/APP-uniprot.txt]. APP751
+is P05067-8. P05067-6 is APP714. In APP770 coordinates, sAPPalpha ends
+at 687 and sAPPbeta at 671. Amyloid-beta 40 starts at 672, whereas P3(40)
+starts at 688. Both end at 711. The C-terminal intracellular fragments are
+PRO_0000000097 through PRO_0000000099.
+
+The authors retracted the original N-APP model [PMID:19225519]. Their
+notice [PMID:38110576] preserves evidence that APP and DR6 participate in
+a shared pruning pathway but specifically disputes the binding model and
+the requirement for beta-secretase. Neither isolated N-APP nor sAPPbeta
+can be assigned that causal role on this evidence.
+
+## 2026-12-31 — Vascular amyloid and evidence scope
+
+The ClinGen entry concerns APP-related cerebral amyloid angiopathy. In
+APP770 numbering, the Dutch E693Q and Iowa D694N substitutions correspond
+to E22Q and D23N in amyloid-beta [file:human/APP/APP-uniprot.txt]. The Iowa
+fibril model [PMID:25543257] addresses peptide packing. Vascular deposition
+is a disease phenotype, separate from a normal molecular function.
+
+- Copper-dependent association across cell surfaces [PMID:25122912] and
+  self-assembly of released peptide [PMID:22179788] involve different products.
+  The latter study detected oligomers ranging from dimers to 50-mers.
+- The GO-CAM for GDPD5 (693b3c0900002985) places soluble APP-alpha in an
+  inhibitor role. The SORL1 model (67086be200002981) and the APP processing
+  module provide trafficking and cleavage context. APP supplies the substrate
+  for secretases. No new processing activity is inferred from cleavage.
+- The interaction map [PMID:32814053] combines yeast two-hybrid screening
+  with literature evidence. Each GOA partner remains searchable. Excluding
+  generic protein binding from the functional summary leaves the interaction
+  records intact.
+- The antimicrobial activity paper [PMID:20209079] tests peptides starting at
+  residue 1. Seven GOA rows instead name P3(40). These remain open queries.
+  The three negated colocalization records also remain product-specific.
+- The refresh yielded 833 rows and 827 distinct review keys after grouping by
+  term, evidence, reference, qualifier, negation and interacting partners.
+  The calreticulin association [PMID:23585889] covers both the precursor
+  accession and the amyloid-beta 40 chain. Superseded records are retired.
