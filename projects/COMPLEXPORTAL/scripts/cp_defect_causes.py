@@ -7,7 +7,7 @@ A defect is counted once per declaration in the YAML. A few reviews share one
 declaration between several annotation rows through a YAML anchor, so the count
 of (row, defect) pairs is higher than the count of declarations; both are
 reported, together with the number of annotation rows that carry at least one
-(lower than the pair count where one row carries two defects). A grep for the literal
+defect, which is lower than the pair count where a row carries two. A grep for the literal
 `resource: COMPLEX_PORTAL` line matches declarations, so it agrees with the
 first number and not the second.
 

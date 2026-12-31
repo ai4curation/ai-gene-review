@@ -212,7 +212,7 @@ the same 167 defects sit on 174 rows and make 177 row-and-defect pairs, while a 
 literal `resource: COMPLEX_PORTAL` line sees 167. The per-cause counts are per declaration, since
 the cause is written once per declaration. A first version of this section said 177 defects in 102
 reviews: it double-counted those five anchored declarations, and reached the file count with a grep
-that also matched four `-notes.md` files.
+that also matched five `-notes.md` files, 97 + 5 = 102.
 
 ## Rules for flagging suspect rows
 

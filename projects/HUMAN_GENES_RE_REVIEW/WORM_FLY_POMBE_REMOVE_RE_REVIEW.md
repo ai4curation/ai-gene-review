@@ -252,9 +252,9 @@ the rows read and kept without an individual entry.
 | worm/ndx-4 | 10 | apoptotic process (GO:0006915) | TAS | REMOVE to MARK_AS_OVER_ANNOTATED | A TAS needs only an author statement, and the crystal-structure paper makes one: that the Ap3A/Ap4A ratio may influence apoptosis. The claim is too indirect to keep as a process, but the row is not unsourced. |
 | worm/nud-2 | 20 | synapse (GO:0045202) | IEA | REMOVE to MARK_AS_OVER_ANNOTATED | The location is projected from the GABAergic synaptic transmission annotation, which the review keeps. A projection of a kept row is an over-annotation rather than a wrong row, the same reading this pass applied to worm/unc-26 index 18. |
 
-The other 16 changes are MARK_AS_OVER_ANNOTATED rows softened to
-KEEP_AS_NON_CORE, plus the two `ced-9` GO:0043065 rows, all outside this
-pass's REMOVE-only scope.
+The other 16 changes are 14 MARK_AS_OVER_ANNOTATED rows softened to
+KEEP_AS_NON_CORE and the two `ced-9` GO:0043065 rows, all outside this pass's
+REMOVE-only scope.
 
 **Two findings of this pass gained a structured record.** Both rows stay
 REMOVE; the prose argument is unchanged and is now machine-readable.
