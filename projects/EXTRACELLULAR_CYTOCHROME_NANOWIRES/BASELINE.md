@@ -168,7 +168,7 @@ That was an independent check on the counter against numbers nobody here chose.
 
 **It now returns 4, 4, 8, 8, and that is intended.** The `CXCH` finding below showed the
 paper's 3 for `A3MW92` counts *canonical* CXXCH while the structure shows a `CXCH` serving
-its fourth heme, so the counter deliberately exceeds the paper on that one protein. The
+its heme 3, so the counter deliberately exceeds the paper on that one protein. The
 validation claim is therefore the narrower one: the counter reproduces the paper's canonical
 CXXCH counts, and departs from them only where the record documents a non-canonical motif the
 paper did not count.
@@ -367,10 +367,10 @@ blame the filter for the one thing a sequence filter cannot be expected to do, a
 understate what the structural stage is for. An independent group needed cryo-EM to make
 exactly the discrimination this project proposes to make computationally.
 
-### The fourth heme is attached by a CXCH, and the blind spot was the patterns
+### Heme 3 is attached by a CXCH, and the blind spot was the patterns
 
 Found by review challenge on 2026-12-30, and settled entirely from files already in this
-repository. The PcECN review had concluded that its fourth heme's *covalent* attachment was
+repository. The PcECN review had concluded that its heme 3's *covalent* attachment was
 unaccounted for, since no canonical motif serves it. It is accounted for, in the cached
 UniProt record the review already leans on. Grouping that record's `BINDING` features by
 `ligand_label` gives four hemes, and heme 3 is the one in question:
@@ -455,7 +455,7 @@ not a constant.
 - **Motif counting is a proxy for heme count, and the counter's pattern list is the
   limit, not the sequence.** `A3MW92` binds four hemes through three *canonical* motifs,
   and an earlier revision of this page concluded that a heme coordinated across a subunit
-  interface "is invisible to any single-sequence rule". That was wrong: its fourth heme is
+  interface "is invisible to any single-sequence rule". That was wrong: its heme 3 is
   attached by a `CXCH` that is fully in the sequence, and only its distal axial ligand comes
   from the neighbouring subunit. The pattern set now includes `CXCH`. A counter is only as
   good as its vocabulary, and the next hole will look exactly like this one did.

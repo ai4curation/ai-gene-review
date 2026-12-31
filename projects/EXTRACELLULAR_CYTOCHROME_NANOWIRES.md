@@ -379,7 +379,7 @@ retries and fails loudly.
 
 Then the real result. **A floor of four hemes lost the PcECN entirely.** `A3MW92` binds
 four hemes through only three *canonical* CXXCH motifs. The stated cause was that motif count
-must underestimate heme count in a filament, and that was wrong: its fourth heme is attached
+must underestimate heme count in a filament, and that was wrong: its heme 3 is attached
 by a `CXCH` at 113–116, one residue shorter than canonical and fully in the sequence, with
 only the distal axial ligand coming from the neighbouring subunit. The hole was in the
 counter's pattern vocabulary, which covered everything longer than canonical and nothing
