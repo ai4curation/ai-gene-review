@@ -21,3 +21,7 @@ A Europe PMC title/abstract query for Ixodes scapularis or blacklegged tick with
 Lamtor2-family-evidence.tsv records the PANTHER 19.0 tree nodes. To reproduce the selection with the project release database, load family PTHR13323 with ai_gene_review.etl.panther_release.PantherRelease().tree('PTHR13323'). The tick placement is AN73 and the human Q9Y2Q5 leaf is AN20. tree.mrca('AN73', 'AN20') returns AN6. For each selected AN, tree.ptn_of[AN] supplies the persistent identifier and tree.nodes[AN] supplies the event, taxon and leaf label.
 
 The lysosomal membrane ISS row uses the human structural study PMID:29123114 as its donor reference. Xpress-p14 and myc-MP1 imaging in HeLa cells in PMID:11266467 provides an independent localization observation. The authors derived the MP1 construct from a mouse embryonic library.
+
+## Rag substrate and process
+
+The tick input A0ACM8DK00 is annotated with the gene name RagA-B and the RagA/B signature IPR039397. Human RagB Q5VZM2 and RagA Q7L523 share that signature. The ISS extension identifies the predicted tick substrate of the assembled Ragulator GEF and the TORC1 process supported by the fly phenotype. The nucleotide-exchange experiment in PMID:22980980 used the mammalian proteins.
