@@ -15,7 +15,7 @@
 
 - Core: extracellularly ATP-gated non-selective cation channel (GO:0004931), in the plasma
   membrane, as homo- or heterotrimers (signaling receptor complex)
-  [UniProt P49653 "ATP-gated nonselective transmembrane cation channel permeable to potassium, sodium and calcium"].
+  [source: file:rat/P2rx2/P2rx2-uniprot.txt "ATP-gated nonselective transmembrane cation channel permeable to potassium, sodium and calcium"] (UniProt P49653).
 - PMID:18616429 (key paper): cysteine scanning of pre-TM2 in rat P2X2. Surface biotinylation
   in HEK-293 cells directly supports the cell surface IDA
   ["The mutant K308A was efficiently expressed at the cell surface"]. This row is kept as

@@ -12,7 +12,7 @@
 
 ## Domain architecture (UniProt / InterPro)
 
-- N-terminal chromodomain, residues 49-110 [UniProt Q9N4L7 "FT   DOMAIN          49..110"; PROSITE PS50013, SMART SM00298].
+- N-terminal chromodomain, residues 49-110 [source: file:worm/cec-10/cec-10-uniprot.txt "DOMAIN 49..110"] (UniProt Q9N4L7) (PROSITE PS50013, SMART SM00298).
 - One ankyrin repeat, 520-552 (PROSITE PS50088), in an ankyrin superfamily region 451-589.
 - Long disordered regions (1-47, 116-135, 141-381, 814-865).
 - No KilA-N / APSES DNA-binding domain (see `cec-10-bioinformatics/RESULTS.md`).

@@ -25,8 +25,7 @@
 - Kinetics favour the reductive (biosynthetic) direction: UniProt, from
   PMID:18558723, gives KM 8.1 uM for DHAP and 16 uM for NADH, versus 1370 uM
   for G1P [source: file:BACSU/egsA/egsA-uniprot.txt "KM=1370 uM for G1P"].
-- Cofactor: prefers NADH; NADPH also used [UniProt "Prefers NADH over NADPH as
-  coenzyme."]. Ni2+ only; no activity with Zn2+, Mg2+, Mn2+ etc. Strictly G1P,
+- Cofactor: prefers NADH; NADPH also used [source: file:BACSU/egsA/egsA-uniprot.txt "Prefers NADH over NADPH as coenzyme."] (UniProt). Ni2+ only; no activity with Zn2+, Mg2+, Mn2+ etc. Strictly G1P,
   not G3P, in the reverse direction.
 - Soluble, no TM segment; UniProt cytoplasm is a curator inference
   (ECO:0000305).

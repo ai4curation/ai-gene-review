@@ -6,25 +6,25 @@ Evidence level: PE 3 (Inferred from homology). Annotations are HAMAP-Rule (MF_00
 ## FUNCTION
 Trigger factor (TF) is the ribosome-associated molecular chaperone that is the first chaperone to contact nascent polypeptides emerging from the ribosomal exit tunnel, promoting co-translational folding. It also has peptidyl-prolyl cis-trans isomerase (PPIase, FKBP-type) activity.
 
-- [UniProt "Involved in protein export. Acts as a chaperone by maintaining the newly synthesized protein in an open conformation. Functions as a peptidyl-prolyl cis-trans isomerase."]
+- [source: file:PSEPK/tig/tig-uniprot.txt "Involved in protein export. Acts as a chaperone by maintaining the newly synthesized protein in an open conformation. Functions as a peptidyl-prolyl cis-trans isomerase."] (UniProt)
 - EC 5.2.1.8; catalyzes interconversion of peptidylproline (omega=180) and peptidylproline (omega=0):
-  [UniProt "Reaction=[protein]-peptidylproline (omega=180) = [protein]-peptidylproline (omega=0)"]
+  [source: file:PSEPK/tig/tig-uniprot.txt "Reaction=[protein]-peptidylproline (omega=180) = [protein]-peptidylproline (omega=0)"] (UniProt)
 - Belongs to the FKBP-type PPIase family, Tig subfamily:
-  [UniProt "Belongs to the FKBP-type PPIase family. Tig subfamily."]
+  [source: file:PSEPK/tig/tig-uniprot.txt "Belongs to the FKBP-type PPIase family. Tig subfamily."] (UniProt)
 
 ## DOMAIN architecture
 Three-domain organization, each with a distinct activity:
-- [UniProt "Consists of 3 domains; the N-terminus binds the ribosome, the middle domain has PPIase activity, while the C-terminus has intrinsic chaperone activity on its own."]
+- [source: file:PSEPK/tig/tig-uniprot.txt "Consists of 3 domains; the N-terminus binds the ribosome, the middle domain has PPIase activity, while the C-terminus has intrinsic chaperone activity on its own."] (UniProt)
 - PPIase FKBP-type domain mapped to residues 161..246:
-  [UniProt "DOMAIN          161..246" / "PPIase FKBP-type"]
+  [source: file:PSEPK/tig/tig-uniprot.txt "DOMAIN 161..246"] (UniProt) [source: file:PSEPK/tig/tig-uniprot.txt "PPIase FKBP-type"]
 
 ## SUBUNIT / ribosome association
 About half of TF is bound to the ribosome near the polypeptide exit tunnel; the rest is free in the cytoplasm. The N-terminal domain mediates ribosome binding.
-- [UniProt "About half TF is bound to the ribosome near the polypeptide exit tunnel while the other half is free in the cytoplasm."]
+- [source: file:PSEPK/tig/tig-uniprot.txt "About half TF is bound to the ribosome near the polypeptide exit tunnel while the other half is free in the cytoplasm."] (UniProt)
 
 ## SUBCELLULAR LOCATION
 Cytoplasm.
-- [UniProt "SUBCELLULAR LOCATION: Cytoplasm."]
+- [source: file:PSEPK/tig/tig-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm."] (UniProt)
 
 ## Core function synthesis
 - MF: peptidyl-prolyl cis-trans isomerase activity (GO:0003755); ribosome binding (GO:0043022); protein folding chaperone (GO:0044183).

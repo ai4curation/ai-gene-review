@@ -27,7 +27,7 @@ NifA is a σ54-dependent transcriptional activator that is central to nitrogen f
 ### Transcriptional Activation:
 - NifA drives open complex formation by σ54-RNA polymerase through ATP hydrolysis
 - The AAA+ domain catalyzes isomerization of closed promoter complexes to transcriptionally competent open complexes
-- Interacts directly with sigma-54 (RpoN) [UniProt "Interacts with sigma-54"]
+- Interacts directly with sigma-54 (RpoN) [source: file:AZOVI/nifA/nifA-uniprot.txt "Interacts with sigma-54"] (UniProt)
 
 ### Environmental Regulation:
 NifA activity is regulated by multiple environmental signals:

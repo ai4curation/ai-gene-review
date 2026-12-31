@@ -11,25 +11,24 @@ No deep-research provider call was made.
 - 573 aa vs human 573 aa; 95.99% identity over 524 paired residues, 91.45% coverage of each
   [source: file:EQUAS/BICDL1/BICDL1-bioinformatics/RESULTS.md "with 95.99% identity across 524 paired residues"].
 - The donkey model lacks human residues 255-303 (inside the long central coiled coil) and instead contains
-  donkey 389-436, which matches the extra exon of human isoform 2 [human UniProt VAR_SEQ 436 "T ->
-  TGSRRLDDDSLEEQIRQTSEDSRALRELMEGERGKLRQSLEELQRLH SQ (in isoform 2)"; donkey alignment shows
+  donkey 389-436, which matches the extra exon of human isoform 2 [human UniProt record VAR_SEQ 436, not in our copy: T ->
+  TGSRRLDDDSLEEQIRQTSEDSRALRELMEGERGKLRQSLEELQRLH SQ (in isoform 2); donkey alignment shows
   SSRRIDDDSLEEQIRQTSEDSRALRELMEGERGKLRQSLEELQRLHSQ]. So the donkey entry is an alternative splice form;
   its effect on adaptor length/dynein recruitment is unknown.
-- CC1 box (dynein light intermediate chain binding motif) conserved [RESULTS.md "MOTIF (CC1 box): human
-  [113, 114, 115, 116, 117] AARLG -> donkey [114, 115, 116, 117, 118] AARLG."]. C-terminal BICDL1/2-like
+- CC1 box (dynein light intermediate chain binding motif) conserved [source: file:EQUAS/BICDL1/BICDL1-bioinformatics/RESULTS.md "MOTIF (CC1 box): human [113, 114, 115, 116, 117] AARLG -> donkey [114, 115, 116, 117, 118] AARLG."] (RESULTS.md). C-terminal BICDL1/2-like
   domain (Rab6-binding region in the family) present (donkey 489-541, Pfam PF27654).
 - PANTHER PTHR32123:SF12 BICD FAMILY-LIKE CARGO ADAPTER 1.
 
 ## Function (transferred)
 
 - Activating dynein adaptor: links dynein to cargo, converts dynein to a processive motor with dynactin,
-  recruits two dyneins [human UniProt "Acts as an adapter protein linking the dynein motor complex to various
+  recruits two dyneins [human UniProt record, not in our copy: Acts as an adapter protein linking the dynein motor complex to various
   cargos and converts dynein from a non-processive to a highly processive motor in the presence of
-  dynactin"].
+  dynactin].
 - Rab6 vesicles: pericentrosomal accumulation of Rab6 secretory vesicles, restricting anterograde secretion
-  in early neuronal differentiation; regulator of neurite outgrowth [human UniProt "Regulates the secretory
+  in early neuronal differentiation; regulator of neurite outgrowth [human UniProt record, not in our copy: Regulates the secretory
   vesicle transport by controlling the accumulation of Rab6-containing secretory vesicles in the
-  pericentrosomal region"].
+  pericentrosomal region].
 - Binds RAB6A/B, KIF1C; tripartite complex with dynein and dynactin.
 
 ## Decisions

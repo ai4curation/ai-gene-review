@@ -10,16 +10,16 @@
 
 ## Sequence
 
-- [RESULTS.md "The donkey CADM1 protein matches human CADM1 at 96.38% identity over 387 paired residues."]
+- [source: file:EQUAS/CADM1/CADM1-bioinformatics/RESULTS.md "The donkey CADM1 protein matches human CADM1 at 96.38% identity over 387 paired residues."] (RESULTS.md)
 - Stalk lacks the segment absent from human isoform 5 (human 333..360).
-- Cytoplasmic tail is divergent: [RESULTS.md "The donkey entry therefore lacks the human C-terminal region that binds protein 4.1 (EPB41L3) and PDZ proteins (MPP2, MPP3, PALS2)"]. Note that the donkey record's ARBA SUBUNIT text lists these C-terminal interactions; that text is an automatic transfer and does not take the divergent donkey tail into account.
+- Cytoplasmic tail is divergent: [source: file:EQUAS/CADM1/CADM1-bioinformatics/RESULTS.md "The donkey entry therefore lacks the human C-terminal region that binds protein 4.1 (EPB41L3) and PDZ proteins (MPP2, MPP3, PALS2)"] (RESULTS.md). Note that the donkey record's ARBA SUBUNIT text lists these C-terminal interactions; that text is an automatic transfer and does not take the divergent donkey tail into account.
 
 ## Function (human ortholog)
 
-- [human UniProt "Mediates homophilic cell-cell adhesion in a Ca(2+)-independent manner"]
-- [human UniProt "Interaction with CRTAM promotes natural killer (NK) cell cytotoxicity"]
-- [human UniProt "Acts as a synaptic cell adhesion molecule and plays a role in the formation of dendritic spines and in synapse assembly (By similarity)."]
-- [human UniProt "Cell membrane {ECO:0000269|PubMed:11279526"]
+- [source: file:human/CADM1/CADM1-uniprot.txt "Mediates homophilic cell-cell adhesion in a Ca(2+)-independent manner"] (human UniProt)
+- [source: file:human/CADM1/CADM1-uniprot.txt "Interaction with CRTAM promotes natural killer (NK) cell cytotoxicity"] (human UniProt)
+- [source: file:human/CADM1/CADM1-uniprot.txt "Acts as a synaptic cell adhesion molecule and plays a role in the formation of dendritic spines and in synapse assembly (By similarity)."] (human UniProt)
+- [source: file:human/CADM1/CADM1-uniprot.txt "Cell membrane {ECO:0000269|PubMed:11279526"] (human UniProt)
 
 ## Review decisions (summary)
 

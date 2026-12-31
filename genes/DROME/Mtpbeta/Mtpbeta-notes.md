@@ -17,7 +17,7 @@ C-acyltransferase, EC 2.3.1.16.
 ## Domain / family
 
 - Belongs to the thiolase-like superfamily, thiolase family
-  [uniprot.txt lines 171-172 "Belongs to the thiolase-like superfamily. Thiolase family."].
+  [source: file:DROME/Mtpbeta/Mtpbeta-uniprot.txt "Belongs to the thiolase-like superfamily. Thiolase family."] (uniprot.txt lines 171-172).
 - Thiolase N-terminal domain (PF00108, aa 44-315) + Thiolase C-terminal (PF02803, aa 322-462)
   [uniprot.txt lines 238-243]. CDD cd00751 thiolase; PROSITE THIOLASE_1/2/3.
 - 469 aa, 50.6 kDa; predicted N-terminal mitochondrial targeting extension (the mature
