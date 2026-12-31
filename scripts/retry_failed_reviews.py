@@ -1,7 +1,7 @@
-"""Retry failed review Actions independently of model and merge eligibility.
+"""Retry failed review and issue-triage Actions independently of model and merge eligibility.
 
-Only reruns existing failed jobs; never dispatches a new workflow, edits a PR,
-or changes reviews. Uses Actions attempts for persistent backoff. Ported from
+Only reruns existing failed jobs; never dispatches a new workflow, edits a PR
+or issue, or changes reviews. Uses Actions attempts for persistent backoff. Ported from
 DisMech's independent review recovery controller; no merge-queue dependency.
 The CLI is read-only unless --execute and GH_RETRY_TOKEN are both supplied.
 """
@@ -17,6 +17,11 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 WORKFLOW = "claude-code-review.yml"
+# The `issues` event cannot fire again for an open issue, so a triage run that
+# failed (typically a shared-account usage limit) is otherwise lost for good.
+# Its runs are matched to issues by the run-name it sets.
+ISSUE_WORKFLOW = "claude-issue-triage.yml"
+ISSUE_RUN_NAME = "Triage issue"
 RETRYABLE = {"failure", "timed_out"}
 RERUN_WINDOW_DAYS = 30
 STALE_JOBLESS_QUEUE_HOURS = 24
@@ -154,18 +159,25 @@ def workflow_runs(repo, since, until, status=None, event=None):
             for trigger in ("workflow_dispatch", "issue_comment")
             for run in workflow_runs(repo, since, until, "success", trigger)
         ]
-    params = {"created": f"{since.isoformat()}..{until.isoformat()}", "status": status}
+    return query_runs(repo, WORKFLOW, since, until, status, event)
+
+
+def query_runs(repo, workflow, since, until, status=None, event=None):
+    """One workflow's runs created in a window; no status filter when None."""
+    params = {"created": f"{since.isoformat()}..{until.isoformat()}"}
+    if status:
+        params["status"] = status
     if event:
         params["event"] = event
     query = urlencode(params)
-    path = f"repos/{repo}/actions/workflows/{WORKFLOW}/runs?{query}"
+    path = f"repos/{repo}/actions/workflows/{workflow}/runs?{query}"
     first = api(path + "&per_page=100&page=1")
     if first["total_count"] > 1000:
         if (until - since).total_seconds() <= 1:
-            raise RuntimeError("Too many review runs in a one-second window")
+            raise RuntimeError(f"Too many {workflow} runs in a one-second window")
         middle = since + (until - since) / 2
-        return workflow_runs(repo, since, middle, status, event) + workflow_runs(
-            repo, middle, until, status, event
+        return query_runs(repo, workflow, since, middle, status, event) + query_runs(
+            repo, workflow, middle, until, status, event
         )
     rows = object_rows(first["workflow_runs"])
     for page in range(2, (first["total_count"] + 99) // 100 + 1):
@@ -511,6 +523,136 @@ def sweep(
     return rows or ["No failed review runs need recovery."], errors
 
 
+def run_issue(run):
+    """The issue number from our run-name; never from an issue title.
+
+    Runs from before the run-name was added show the issue title instead and
+    stay unresolved.
+
+    >>> run_issue({"event": "issues", "display_title": "Triage issue #9"})
+    9
+    >>> run_issue({"event": "issues", "display_title": "Triage issue #9 again"})
+    """
+    if run["event"] not in {"issues", "workflow_dispatch"}:
+        return None
+    match = re.fullmatch(
+        rf"{re.escape(ISSUE_RUN_NAME)} #(\d+)", run.get("display_title") or ""
+    )
+    return int(match[1]) if match else None
+
+
+def issue_skip_reason(run, issue, peers, now, minimum):
+    if run["status"] != "completed" or run["conclusion"] not in RETRYABLE:
+        return "latest attempt is not a failed or timed-out run"
+    if now - timestamp(run["created_at"]) >= timedelta(days=RERUN_WINDOW_DAYS):
+        return "outside GitHub's 30-day rerun window"
+    if run.get("run_attempt", 1) >= 50:
+        return "GitHub's 50-attempt limit reached"
+    if "pull_request" in issue:
+        return "number belongs to a pull request"
+    if issue["state"] != "open":
+        return "issue is closed"
+    for peer in peers:
+        if peer["id"] == run["id"] or peer.get("conclusion") == "skipped":
+            continue
+        if peer["status"] != "completed":
+            return "another run is queued or running"
+        if timestamp(peer["created_at"]) > timestamp(run["created_at"]):
+            return "a newer run exists"
+        if peer.get("conclusion") == "success" and timestamp(
+            peer["updated_at"]
+        ) > timestamp(run["updated_at"]):
+            return "another run succeeded after this failure"
+    wait = delay_hours(run.get("run_attempt", 1), minimum)
+    if now - timestamp(run["updated_at"]) < timedelta(hours=wait):
+        return f"waiting {wait:g} hours after latest failure"
+    return None
+
+
+def sweep_issues(
+    repo, now, minimum=1, limit=5, lookback=RERUN_WINDOW_DAYS, dry_run=True
+):
+    """Rerun the latest failed triage run of each open issue.
+
+    Same backoff, budget size and newer-run guard as the review pass.
+    """
+    if limit == 0:
+        return ["Issue-triage retries disabled (budget 0)."], 0
+    rows, groups, legacy = [], {}, 0
+    for run in query_runs(repo, ISSUE_WORKFLOW, now - timedelta(days=lookback), now):
+        number = run_issue(run)
+        if number:
+            groups.setdefault(number, []).append(run)
+        elif run.get("conclusion") in RETRYABLE:
+            legacy += 1
+    # One line, not one per run: these recur on every sweep until they age out
+    # of the rerun window, and none of them can be acted on.
+    if legacy:
+        rows.append(
+            f"Failed issue-triage runs without an issue number in their name, not retried: {legacy}."
+        )
+    latest = [
+        (max(group, key=lambda run: run["created_at"]), number)
+        for number, group in groups.items()
+    ]
+    candidates = sorted(
+        (pair for pair in latest if pair[0].get("conclusion") in RETRYABLE),
+        key=lambda pair: pair[0]["updated_at"],
+    )
+    if not candidates:
+        rows.append("No failed issue-triage runs need recovery.")
+    retried = failed_lookups = errors = 0
+    for run, number in candidates:
+        prefix = f"Issue #{number}, run {run['id']}"
+        writing = False
+        try:
+            current = api(f"repos/{repo}/actions/runs/{run['id']}")
+            issue = api(f"repos/{repo}/issues/{number}")
+            reason = issue_skip_reason(current, issue, groups[number], now, minimum)
+            if reason:
+                rows.append(f"{prefix}: skipped; {reason}.")
+                continue
+            if retried >= limit:
+                rows.append(f"{prefix}: deferred; retry budget reached.")
+                continue
+            # A manual dispatch for this issue may have started since discovery.
+            peers = groups[number] + [
+                peer
+                for peer in query_runs(repo, ISSUE_WORKFLOW, now, datetime.now(UTC))
+                if run_issue(peer) == number
+            ]
+            current = api(f"repos/{repo}/actions/runs/{run['id']}")
+            reason = issue_skip_reason(current, issue, peers, now, minimum)
+            if reason:
+                rows.append(f"{prefix}: skipped; {reason}.")
+                continue
+            if not dry_run:
+                writing = True
+                gh("run", "rerun", str(run["id"]), "--failed", "--repo", repo, write=True)
+            retried += 1
+            rows.append(
+                f"{prefix}: {'would retry' if dry_run else 'retried'} failed jobs "
+                f"(attempt {current.get('run_attempt', 1) + 1})."
+            )
+        except LOOKUP_ERRORS as exc:
+            # Same split as the review pass: a failed read is retried next sweep.
+            if writing or not isinstance(exc, subprocess.SubprocessError):
+                errors += 1
+                rows.append(f"{prefix}: error ({describe(exc)}); no further action on this issue.")
+            else:
+                failed_lookups += 1
+                rows.append(
+                    f"{prefix}: warning; lookup failed ({describe(exc)}); skipped this sweep."
+                )
+    if lookup_outage(failed_lookups, len(candidates)):
+        errors += 1
+        rows.append(
+            f"Issue lookups failed for {failed_lookups} of {len(candidates)} "
+            "candidate issues; this looks like an API outage or rate limit."
+        )
+    return rows, errors
+
+
 def nonnegative(value):
     number = int(value)
     if number < 0:
@@ -524,10 +666,10 @@ WARNINGS = "Warnings"
 def row_group(row):
     """The summary section a row belongs in. Warnings are matched first, so
     nothing quoted inside one (such as a command's stderr) can reroute it."""
-    if re.match(r"PR #\d+, run \d+: warning;", row):
+    if re.match(r"(?:PR|Issue) #\d+, run \d+: warning;", row):
         return WARNINGS
     if ": retried failed jobs" in row:
-        return "Restarted reviews"
+        return "Restarted runs"
     if ": would retry failed jobs" in row:
         return "Would restart (dry run)"
     if ": deferred; retry budget reached" in row:
@@ -536,7 +678,9 @@ def row_group(row):
         return "PR lookup diagnostics"
     if ": skipped;" in row:
         return "Skipped"
-    if ": error (" in row or row.startswith(("Discovery failed", "PR lookups failed")):
+    if ": error (" in row or row.startswith((
+        ("Discovery failed", "PR lookups failed", "Issue lookups failed")
+    )):
         return "Errors"
     return "Notices"
 
@@ -552,10 +696,12 @@ def annotations(rows):
     return [f"::warning title=retry-reviews::{row}" for row in escaped]
 
 
-def render_summary(repo, rows, dry_run, limit):
+def render_summary(
+    repo, rows, dry_run, limit, heading="Review retry sweep", item="PRs"
+):
     """Make actions prominent without changing sweep decisions."""
     groups = {
-        "Restarted reviews": [],
+        "Restarted runs": [],
         "Would restart (dry run)": [],
         "Deferred at retry limit": [],
         "Errors": [],
@@ -572,26 +718,31 @@ def render_summary(repo, rows, dry_run, limit):
             row,
         )
         linked = re.sub(
+            r"\bIssue #(\d+)",
+            lambda m: f"[{m[0]}](https://github.com/{repo}/issues/{m[1]})",
+            linked,
+        )
+        linked = re.sub(
             r"\b([Rr]un) (\d+)",
             lambda m: f"[{m[0]}](https://github.com/{repo}/actions/runs/{m[2]})",
             linked,
         )
         groups[group].append(linked)
-    restarted = len(groups["Restarted reviews"])
+    restarted = len(groups["Restarted runs"])
     preview = len(groups["Would restart (dry run)"])
     if dry_run:
         lead = f"Dry run: no rerun requests issued; {preview} would restart (limit: {limit})."
     else:
         lead = f"Live run: {restarted} rerun requests accepted (limit: {limit})."
     parts = [
-        "## Review retry sweep",
+        f"## {heading}",
         lead,
         (
             "Accepted requests restart failed jobs on existing workflow runs; they do not "
-            "mean the reviews have completed or passed."
+            "mean the runs have completed or passed."
         ),
         (
-            f"{len(groups['Deferred at retry limit'])} PRs deferred at the retry limit. "
+            f"{len(groups['Deferred at retry limit'])} {item} deferred at the retry limit. "
             "They are reconsidered on the next sweep, subject to fresh eligibility checks; "
             "they have not been queued by this sweep."
         ),
@@ -599,7 +750,7 @@ def render_summary(repo, rows, dry_run, limit):
     for title, items in groups.items():
         if not items:
             continue
-        listing = "\n".join(f"- {item}" for item in items)
+        listing = "\n".join(f"- {row}" for row in items)
         if title == "PR lookup diagnostics":
             # One unresolved run can produce both an error and a deferral row.
             listing = (
@@ -651,6 +802,32 @@ def main(argv=None):
             1,
         )
     summary = render_summary(args.repo, rows, dry_run, args.max_retries)
+    # A specific-PR request is about that PR; leave issues alone.
+    if args.specific_pr is None:
+        try:
+            issue_rows, issue_errors = sweep_issues(
+                args.repo,
+                datetime.now(UTC),
+                args.min_delay_hours,
+                args.max_retries,
+                args.lookback_days,
+                dry_run,
+            )
+        except LOOKUP_ERRORS as exc:
+            issue_rows, issue_errors = (
+                [f"Discovery failed ({describe(exc)}); no retries issued."],
+                1,
+            )
+        errors += issue_errors
+        rows = rows + issue_rows
+        summary += "\n" + render_summary(
+            args.repo,
+            issue_rows,
+            dry_run,
+            args.max_retries,
+            heading="Issue-triage retry sweep",
+            item="issues",
+        )
     print(summary)
     for warning in annotations(rows):
         print(warning)

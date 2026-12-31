@@ -312,8 +312,8 @@ routine event in the repo into a red X.
   enumerate `--allowedTools` instead, so the precedent for tightening the other
   five is already in the repo.
 - **`.github/actions/claude-code-action` is a partly-unmanaged agent path.** It
-  is an older composite — `npm install -g` plus a CBORG endpoint — sitting behind
-  both steps of `claude-issue-triage`. The manifest and checkout
+  is an older composite (`npm install -g`) sitting behind the triage and summarize
+  steps of `claude-issue-triage`. The manifest and checkout
   tests do reach it, but the pinned-SHA, input-vocabulary and central-model
   guards do not: it never calls `anthropics/claude-code-action`, and it is not in
   `agent-config.yaml`, so its model and its agent version are uncontrolled.
@@ -571,6 +571,13 @@ failed Actions check still needs recovery. GitHub's
 restrict this lane to runs less than 30 days old and below the attempt limit.
 Missing/cancelled reviews, successful runs without a verdict, and expired or
 exhausted failures still need a new dispatch from the tending agent.
+
+The same job then reruns failed `claude-issue-triage` runs of open issues, with
+its own budget of the same size: the `issues` event cannot fire again for an open
+issue. Runs are matched to issues by the workflow's `run-name`
+(`Triage issue #N`), so failures from before that name was added are counted
+but not retried; dispatch the workflow with their `issue_number` instead. A sweep
+narrowed by `pr_number` leaves issues alone.
 
 A live dry run exposed an additional global stall in the copied recovery logic:
 [run 32212423440](https://github.com/ai4curation/ai-gene-review/actions/runs/32212423440)
