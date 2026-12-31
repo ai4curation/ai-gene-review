@@ -15,7 +15,7 @@ and a gene-model comparison in `ALKAL2-bioinformatics/`.
 ### Identity: alternative (over-extended) gene model
 - F6XWZ3 is 271 aa versus 152 aa for human ALKAL2 (Q6UX46). Residues 120-271 of F6XWZ3 are
   identical to horse A0A3Q2I4Q6 (152 aa, RefSeq XP_001503231.2), and that segment aligns to human
-  ALKAL2 1-149 at 86.6% identity [file:HORSE/ALKAL2/ALKAL2-bioinformatics/RESULTS.md "A0A3Q2I4Q6 found in F6XWZ3 at residue 120 (F6XWZ3 N-terminal extension = 119 residues)."].
+  ALKAL2 1-149 at 86.6% identity [source: file:HORSE/ALKAL2/ALKAL2-bioinformatics/RESULTS.md "A0A3Q2I4Q6 found in F6XWZ3 at residue 120 (F6XWZ3 N-terminal extension = 119 residues)."].
 - All four horse UniProt entries come from one Ensembl gene (ENSECAG00000029965); Ensembl calls the
   F6XWZ3 transcript (ENSECAT00000009339) canonical, but the 119-aa N-terminal extension is
   Arg/Gly/Ala/Pro-rich (65%), predicted disordered (MobiDB-lite region 1..122), has no counterpart
@@ -24,7 +24,7 @@ and a gene-model comparison in `ALKAL2-bioinformatics/`.
   the 152-aa protein (= A0A3Q2I4Q6).
 - The augmentor domain is intact: the four cysteines that form the two intramolecular disulfides in
   human ALKAL2 (C111-C147, C125-C134) are conserved (F6XWZ3 C232, C246, C255, C268). Human C66, the
-  primate-specific interchain cysteine [PMID:30061385 "a fifth, primate-specific cysteine located in the N-terminal variable region mediates dimerization"], is Tyr in horse.
+  primate-specific interchain cysteine [source: PMID:30061385 "a fifth, primate-specific cysteine located in the N-terminal variable region mediates dimerization"], is Tyr in horse.
 - ALKAL2 not ALKAL1: 86.6% identity to human ALKAL2 vs 62.4% to human ALKAL1; PANTHER PTHR28676:SF2
   (ALK AND LTK LIGAND 2), the same subfamily as human ALKAL2 (interpro/panther/PTHR28676 entries list).
 
@@ -38,9 +38,9 @@ and a gene-model comparison in `ALKAL2-bioinformatics/`.
   Treated as deliberate; no NEW annotations proposed.
 
 ### Function (human ortholog)
-- Secreted cytokine ligand of ALK and LTK [PMID:26418745 "that FAM150A and FAM150B are potent ligands for human ALK that bind to the extracellular domain of ALK"].
-- Three-helix-bundle cytokine driving receptor dimerization [PMID:34646012 "The cognate cytokines ALKAL1 and ALKAL2 are monomeric three-helix bundles, yet their binding to ALK and LTK elicits similar dimeric assemblies with two-fold symmetry"]; complex stabilized by ligand-membrane contact [PMID:34819673 "This orientation is further stabilized by an interaction between the ligand and the membrane."].
-- Downstream ERK1/2 and ERK5 [PMID:26418745 "This response was observed at the level of ALK receptor phosphorylation (pALK-Y1604), and with downstream pERK5"].
+- Secreted cytokine ligand of ALK and LTK [source: PMID:26418745 "that FAM150A and FAM150B are potent ligands for human ALK that bind to the extracellular domain of ALK"].
+- Three-helix-bundle cytokine driving receptor dimerization [source: PMID:34646012 "The cognate cytokines ALKAL1 and ALKAL2 are monomeric three-helix bundles, yet their binding to ALK and LTK elicits similar dimeric assemblies with two-fold symmetry"]; complex stabilized by ligand-membrane contact [source: PMID:34819673 "This orientation is further stabilized by an interaction between the ligand and the membrane."].
+- Downstream ERK1/2 and ERK5 [source: PMID:26418745 "This response was observed at the level of ALK receptor phosphorylation (pALK-Y1604), and with downstream pERK5"].
 
 ### Annotation decisions
 - extracellular region: ACCEPT. plasma membrane: KEEP_AS_NON_CORE.

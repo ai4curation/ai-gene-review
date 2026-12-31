@@ -12,7 +12,7 @@ transaminase with two physiologically prominent activities:
 1. **2-aminoadipate aminotransferase (AADAT; EC 2.6.1.39)** — transaminates
    L-2-aminoadipate + 2-oxoglutarate → 2-oxoadipate + L-glutamate, an intermediate step in
    **L-lysine degradation** (saccharopine/aminoadipate pathway).
-   [file:human/AADAT/AADAT-uniprot.txt "Reaction=L-2-aminoadipate + 2-oxoglutarate = 2-oxoadipate + L-"]
+   [source: file:human/AADAT/AADAT-uniprot.txt "Reaction=L-2-aminoadipate + 2-oxoglutarate = 2-oxoadipate + L-"]
    [source: PMID:12126930 "the conversion of alpha-aminoadipate to alpha-ketoadipate by alpha-aminoadipate aminotransferase (AADAT) is an intermediate step in lysine degradation"]
 
 2. **Kynurenine aminotransferase II (KAT II; EC 2.6.1.7)** — transaminates L-kynurenine +
@@ -54,7 +54,7 @@ at position 263 in UniProt FT).
 ## Subcellular location — mito vs cytosol ambiguity
 
 UniProt calls **Mitochondrion** (ECO:0000305) based on the N-terminal mitochondrial transit
-peptide (1..29) [file:human/AADAT/AADAT-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"];
+peptide (1..29) [source: file:human/AADAT/AADAT-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"];
 Reactome places the aminoadipate/kynurenine reactions in the **mitochondrial matrix**
 [Reactome:R-HSA-508561, R-HSA-70952, R-HSA-893583]. AADAT is also detected in high-confidence
 mitochondrial proteome studies (HTP) [PMID:34800366].
@@ -74,7 +74,7 @@ specificity [PMID:18620547].
 ## Tissue / disease context
 
 Highest expression in liver (also heart, brain, kidney, pancreas, prostate, testis, ovary)
-[file:human/AADAT/AADAT-uniprot.txt "TISSUE SPECIFICITY: Higher expression in the liver"].
+[source: file:human/AADAT/AADAT-uniprot.txt "TISSUE SPECIFICITY: Higher expression in the liver"].
 Directionality: hKAT II favours aminoadipate → 2-oxoadipate (Km 0.9 mM for aminoadipate vs
 20.9 mM for oxoadipate), consistent with a lysine-degradation role [PMID:18620547]; the
 kynurenine → KYNA direction is effectively irreversible because the α-oxo intermediate

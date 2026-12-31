@@ -18,16 +18,16 @@
 ## Mammalian TUSC2 / FUS1 (ancestral function)
 
 - Mitochondrial localization depends on myristoylation
-  [PMID:35181743 "Also, myristoylation-deficient FUS1/TUSC2 loses its characteristic mitochondria/ER localization and its abilities to induce apoptosis and suppress tumor cell proliferation in vitro."]
+  [source: PMID:35181743 "Also, myristoylation-deficient FUS1/TUSC2 loses its characteristic mitochondria/ER localization and its abilities to induce apoptosis and suppress tumor cell proliferation in vitro."]
 - Regulator of mitochondrial calcium uptake (mouse cells)
-  [PMID:24328503 "Fus1 loss resulted in reduced rate of mitochondrial calcium uptake in calcium-loaded epithelial cells, splenocytes, and activated CD4(+) T cells."]
-  [PMID:24328503 "Our results establish Fus1 as one of the few identified regulators of mitochondrial calcium handling."]
+  [source: PMID:24328503 "Fus1 loss resulted in reduced rate of mitochondrial calcium uptake in calcium-loaded epithelial cells, splenocytes, and activated CD4(+) T cells."]
+  [source: PMID:24328503 "Our results establish Fus1 as one of the few identified regulators of mitochondrial calcium handling."]
 - The calcium-binding domain was predicted, not measured
-  [PMID:24328503 "Based on putative calcium-binding and myristoyl-binding domains that we identified in Fus1, we explored our hypothesis that Fus1 regulates mitochondrial calcium handling and calcium-coupled processes."]
+  [source: PMID:24328503 "Based on putative calcium-binding and myristoyl-binding domains that we identified in Fus1, we explored our hypothesis that Fus1 regulates mitochondrial calcium handling and calcium-coupled processes."]
 - Knockout mice: chronic inflammation, mitochondrial parameters changed
-  [PMID:22513871 "Untreated Fus1(-/-) mice had an ~eight-fold higher proportion of peritoneal granulocytes than Fus1(+/+) mice, pointing at ongoing chronic inflammation."]
+  [source: PMID:22513871 "Untreated Fus1(-/-) mice had an ~eight-fold higher proportion of peritoneal granulocytes than Fus1(+/+) mice, pointing at ongoing chronic inflammation."]
 - Motif conservation across metazoans (with AI modeling of an OSCP interface, a hypothesis)
-  [PMID:42314984 "Because TUSC2 is a small and otherwise weakly conserved protein, searches were guided by conservation of the acidic calcium-binding motif region, including the canonical DEDGDLAHEFYEE sequence and related D-x-D-x-D-containing variants, which represent the most evolutionarily conserved region of the protein family."]
+  [source: PMID:42314984 "Because TUSC2 is a small and otherwise weakly conserved protein, searches were guided by conservation of the acidic calcium-binding motif region, including the canonical DEDGDLAHEFYEE sequence and related D-x-D-x-D-containing variants, which represent the most evolutionarily conserved region of the protein family."]
 
 ## Own analysis
 

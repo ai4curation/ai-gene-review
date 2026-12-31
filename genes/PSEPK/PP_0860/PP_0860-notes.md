@@ -10,8 +10,7 @@
   iron-regulated inner-membrane-protein-related family, not a specific CysJ
   subfamily.
 - Pseudomonas evidence supports an FprA-fed CysI pathway and explicitly
-  distinguishes it from E. coli CysJI [PMID:23794620, "pseudomonads utilize
-  sulfite reduction enzymology distinct from that of E. coli"].
+  distinguishes it from E. coli CysJI [source: PMID:23794620 "pseudomonads utilize sulfite reduction enzymology distinct from that of E. coli"].
 
 ## Curation decision
 

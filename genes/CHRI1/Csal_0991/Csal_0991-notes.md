@@ -6,9 +6,7 @@ No provider deep research was generated in this session (no API keys). Sources
 used: the cached abstract of PMID:32631860 and the reviewed UniProt record.
 
 - csal_0991 is one of four genes required for DMG degradation to sarcosine
-  [PMID:32631860, "gene disruption and complementation assays indicated that
-  the csal_0990, csal_0991, csal_0992, and csal_0993 genes are responsible for
-  DMG degradation to sarcosine"].
+  [source: PMID:32631860 "gene disruption and complementation assays indicated that the csal_0990, csal_0991, csal_0992, and csal_0993 genes are responsible for DMG degradation to sarcosine"].
 - The curated UniProt FUNCTION, from the full text, describes it as the
   electron carrier from DMGDH to EtfA-EtfB. The two [4Fe-4S] clusters come from
   the PROSITE rule (PRU00711), and the five TM helices are predicted.

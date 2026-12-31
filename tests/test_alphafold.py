@@ -26,16 +26,20 @@ from ai_gene_review.alphafold.features import (
     mean_plddt,
     ordered_spans,
     parse_pdb_confidence,
+    parse_pdb_geometry,
 )
 from ai_gene_review.alphafold.models import (
     AlphafoldEntry,
     ConfidenceBand,
+    DisulfideVerdict,
     RegionVerdict,
     StructureConfidence,
 )
 from ai_gene_review.alphafold.review import (
+    REVIEW_FEATURE_TYPES,
     build_report,
     classify_region,
+    disulfide_placement,
     feature_confidence,
     report_for_accession,
     report_for_gene,
@@ -83,6 +87,34 @@ def pdb_text(sequence: str, plddt: list[float], chain: str = "A") -> str:
     return "\n".join(lines) + "\n"
 
 
+Coordinate = tuple[float, float, float]
+
+
+def pdb_coords(
+    residues: list[tuple[str, float, Coordinate, Coordinate | None]],
+    chain: str = "A",
+) -> str:
+    """An AFDB-shaped PDB with explicit coordinates: one Cα, plus Sγ for a cysteine.
+
+    `pdb_text` puts every Cα on a line 1 Å apart and writes no side chains, which
+    is what the confidence checks need and the disulfide checks cannot use.
+    """
+    lines = []
+    serial = 1
+    for index, (residue, score, ca, sg) in enumerate(residues, start=1):
+        atoms = [("CA", ca)] + ([("SG", sg)] if sg is not None else [])
+        for name, (x, y, z) in atoms:
+            lines.append(
+                f"ATOM  {serial:>5}  {name:<3}"
+                f" {THREE_LETTER[residue]:>3} {chain}{index:>4} "
+                f"   {x:>8.3f}{y:>8.3f}{z:>8.3f}"
+                f"{1.0:>6.2f}{score:>6.2f}"
+                f"          {name[0]:>2}"
+            )
+            serial += 1
+    return "\n".join(lines) + "\nTER\nEND\n"
+
+
 def test_parse_pdb_confidence_reads_plddt_and_sequence():
     conf = parse_pdb_confidence(pdb_text("MKTA", [95.0, 93.5, 20.0, 18.25]), "P00001")
     assert conf.sequence == "MKTA"
@@ -100,7 +132,11 @@ def test_parse_pdb_confidence_ignores_other_chains():
 def test_parse_pdb_confidence_rejects_a_gap_in_numbering():
     text = pdb_text("MKTA", [90.0] * 4)
     # Drop residue 2 entirely, leaving 1, 3, 4.
-    kept = [line for line in text.splitlines() if not line.startswith("ATOM") or line[22:26].strip() != "2"]
+    kept = [
+        line
+        for line in text.splitlines()
+        if not line.startswith("ATOM") or line[22:26].strip() != "2"
+    ]
     with pytest.raises(ValueError, match="not contiguous"):
         parse_pdb_confidence("\n".join(kept), "P00001")
 
@@ -366,6 +402,265 @@ def test_report_to_dict_is_yaml_friendly():
     json.dumps(data)
 
 
+# -- Disulfide pairings: the one check read from coordinates, not confidence -----
+
+
+def cys_pair_model(
+    sg_gap: float | None, plddt: float = 95.0, ca_gap: float = 5.5
+) -> str:
+    """A five-residue model with cysteines at 2 and 5, their Sγ `sg_gap` Å apart.
+
+    Sγ is left off both cysteines when `sg_gap` is None, which is the model file
+    the Cα-Cα fallback has to cope with.
+    """
+    return pdb_coords(
+        [
+            ("M", plddt, (0.0, 0.0, 0.0), None),
+            (
+                "C",
+                plddt,
+                (10.0, 0.0, 0.0),
+                None if sg_gap is None else (11.0, 0.0, 0.0),
+            ),
+            ("K", plddt, (0.0, 10.0, 0.0), None),
+            ("K", plddt, (0.0, 20.0, 0.0), None),
+            (
+                "C",
+                plddt,
+                (10.0 + ca_gap, 0.0, 0.0),
+                None if sg_gap is None else (11.0 + sg_gap, 0.0, 0.0),
+            ),
+        ]
+    )
+
+
+def placed(
+    sg_gap: float | None,
+    *,
+    plddt: float = 95.0,
+    ca_gap: float = 5.5,
+    features: list[Feature] | None = None,
+    sequence: str = "MCKKC",
+    model: str | None = None,
+):
+    """Every DISULFID row for a model built to order."""
+    text = model if model is not None else cys_pair_model(sg_gap, plddt, ca_gap)
+    return disulfide_placement(
+        record(
+            sequence, features if features is not None else [Feature("DISULFID", 2, 5)]
+        ),
+        parse_pdb_geometry(text, "P00001"),
+        parse_pdb_confidence(text, "P00001"),
+    )
+
+
+def test_parse_pdb_geometry_keeps_ca_for_all_and_sg_for_cysteines():
+    geometry = parse_pdb_geometry(cys_pair_model(2.04), "P00001")
+    assert geometry.length == 5
+    assert geometry.cysteines() == [2, 5]
+    assert geometry.at(1).sg is None
+    assert geometry.at(3).residue == "K"
+    assert geometry.at(99) is None
+
+
+def test_parse_pdb_geometry_rejects_a_residue_with_no_ca():
+    text = cys_pair_model(2.04)
+    kept = [
+        line
+        for line in text.splitlines()
+        if not (line.startswith("ATOM") and line[22:26].strip() == "3")
+    ]
+    with pytest.raises(ValueError, match="not contiguous"):
+        parse_pdb_geometry("\n".join(kept), "P00001")
+
+
+def test_a_pairing_the_model_forms_is_bonded():
+    row = placed(2.04)[0]
+    assert (row.first, row.second) == (2, 5)
+    assert row.verdict is DisulfideVerdict.BONDED
+    assert row.sg_distance == 2.04
+    assert row.ca_distance == 5.5
+    assert row.min_plddt == 95.0
+    assert "forms this bond" in row.comment
+
+
+def test_sulfurs_short_of_bonding_distance_are_adjacent():
+    """A reduced pair: facing each other, bond not drawn."""
+    row = placed(3.6)[0]
+    assert row.verdict is DisulfideVerdict.ADJACENT
+    assert "not at bonding distance" in row.comment
+
+
+def test_a_pairing_the_model_does_not_form_is_separated():
+    row = placed(12.0, ca_gap=14.0)[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert row.sg_distance == 12.0
+    assert "confidently modelled" in row.comment
+
+
+def test_a_separated_pairing_in_a_low_confidence_region_is_not_pressed():
+    """The same geometry says nothing where the model is unsure of it."""
+    row = placed(12.0, plddt=30.0, ca_gap=14.0)[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert "says little" in row.comment
+
+
+def test_an_alternate_connectivity_is_not_pressed_when_the_model_picks_another():
+    """UniProt's `/note="Alternate"` rows are mutually exclusive by construction.
+
+    ENDOU is the case: six of its fourteen pairings are alternates, and all six
+    read `separated` against whichever connectivity the model actually formed.
+    """
+    row = placed(
+        12.0, ca_gap=14.0, features=[Feature("DISULFID", 2, 5, note="Alternate")]
+    )[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert row.alternate is True
+    assert "is not a discrepancy" in row.comment
+    assert "worth reading" not in row.comment
+
+
+def test_an_alternate_pairing_is_left_out_of_the_unformed_caveat():
+    text = cys_pair_model(12.0, ca_gap=14.0)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5, note="Alternate")]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    assert report.disulfide_placement[0].verdict is DisulfideVerdict.SEPARATED
+    assert not any("does not form" in c for c in report.caveats)
+
+
+def test_an_interchain_annotation_reports_whether_the_model_leaves_it_free():
+    """UniProt writes an interchain bond as one position; a monomer has no partner."""
+    row = placed(2.04, features=[Feature("DISULFID", 2, 2, note="Interchain")])[0]
+    assert row.verdict is DisulfideVerdict.UNPAIRED
+    assert row.interchain and row.second is None
+    assert (row.nearest_cysteine, row.nearest_sg_distance) == (5, 2.04)
+    assert row.note == "Interchain"
+    # Here the nearest cysteine is at bonding distance, so the monomer pairs it.
+    assert "bonds it to Cys5" in row.comment
+
+
+def test_an_interchain_cysteine_the_model_leaves_free_says_so():
+    row = placed(9.0, ca_gap=11.0, features=[Feature("DISULFID", 2, 2)])[0]
+    assert row.nearest_sg_distance == 9.0
+    assert "leaves this one free" in row.comment
+
+
+def test_a_pairing_outside_the_model_is_out_of_range():
+    row = placed(2.04, features=[Feature("DISULFID", 2, 99)])[0]
+    assert row.verdict is DisulfideVerdict.OUT_OF_RANGE
+    assert row.sg_distance is None and row.ca_distance is None
+
+
+def test_a_pairing_whose_positions_are_not_cysteines_is_not_placed():
+    """The model is built on another sequence version, so nothing lines up."""
+    model = pdb_coords(
+        [
+            (residue, 95.0, (float(i), 0.0, 0.0), None)
+            for i, residue in enumerate("MKKKA", start=1)
+        ]
+    )
+    row = placed(None, model=model, sequence="MCKKC")[0]
+    assert row.verdict is DisulfideVerdict.NOT_A_CYSTEINE
+    assert "K2" in row.comment and "A5" in row.comment
+
+
+@pytest.mark.parametrize(
+    "ca_gap,verdict",
+    [(5.5, DisulfideVerdict.ADJACENT), (14.0, DisulfideVerdict.SEPARATED)],
+)
+def test_without_sg_atoms_the_call_falls_back_to_ca_distance(ca_gap, verdict):
+    """And never claims a bond: the bond itself is not in the file."""
+    row = placed(None, ca_gap=ca_gap)[0]
+    assert row.verdict is verdict
+    assert row.sg_distance is None
+    assert row.ca_distance == ca_gap
+    assert "no Sγ atom" in row.comment
+
+
+def test_disulfid_is_not_placed_as_a_confidence_feature():
+    """Its span is the loop between the cysteines, whose mean pLDDT says nothing."""
+    assert "DISULFID" not in REVIEW_FEATURE_TYPES
+    text = cys_pair_model(2.04)
+    rows = feature_confidence(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+    )
+    assert rows == []
+
+
+def test_build_report_carries_the_pairings_and_the_disulfide_caveat():
+    text = cys_pair_model(2.04)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    assert [row.verdict for row in report.disulfide_placement] == [
+        DisulfideVerdict.BONDED
+    ]
+    assert any("weakest kind of corroboration" in c for c in report.caveats)
+    assert not any("does not form" in c for c in report.caveats)
+
+
+def test_build_report_without_geometry_reports_no_pairings():
+    """Confidence alone cannot judge a pairing, so the section stays empty."""
+    text = cys_pair_model(2.04)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        gene="X",
+    )
+    assert report.disulfide_placement == []
+    assert not any("weakest kind of corroboration" in c for c in report.caveats)
+
+
+def test_build_report_caveats_an_unformed_pairing_the_model_is_sure_of():
+    text = cys_pair_model(12.0, ca_gap=14.0)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    caveat = [c for c in report.caveats if "does not form" in c]
+    assert len(caveat) == 1
+    assert "2..5" in caveat[0]
+
+
+def test_report_to_dict_emits_the_pairings():
+    text = cys_pair_model(2.04)
+    data = report_to_dict(
+        build_report(
+            record(
+                "MCKKC",
+                [
+                    Feature("DISULFID", 2, 5, evidence="ECO:0000269|PubMed:1"),
+                    Feature("DISULFID", 5, 5, note="Interchain"),
+                ],
+            ),
+            parse_pdb_confidence(text, "P00001"),
+            geometry=parse_pdb_geometry(text, "P00001"),
+        )
+    )
+    bonded, interchain = data["disulfide_placement"]
+    assert bonded["first"] == 2 and bonded["second"] == 5
+    assert bonded["verdict"] == "bonded"
+    assert bonded["sg_distance"] == 2.04
+    assert bonded["evidence"] == "ECO:0000269|PubMed:1"
+    assert "interchain" not in bonded
+    # The one-sided row carries no pair distance, and says what it has instead.
+    assert interchain["interchain"] is True and "second" not in interchain
+    assert interchain["verdict"] == "unpaired"
+    assert interchain["nearest_cysteine"] == 2
+    assert "sg_distance" not in interchain
+    json.dumps(data)
+
+
 PAYLOAD = [
     {
         "entryId": "AF-P00001-F1",
@@ -540,7 +835,9 @@ def test_report_for_gene_reads_the_gene_folder(gene_folder):
         "human",
     )
     assert report.modelled_length == 6
-    assert [(row.feature_type, row.verdict.value) for row in report.feature_confidence] == [
+    assert [
+        (row.feature_type, row.verdict.value) for row in report.feature_confidence
+    ] == [
         ("ACT_SITE", "well_ordered"),
         ("DOMAIN", "well_ordered"),
     ]
@@ -870,6 +1167,48 @@ def test_afdb_round_trip_for_pten(tmp_path):
         span.start >= 340 and span.end == 403 and span.band is ConfidenceBand.VERY_LOW
         for span in report.low_confidence_spans
     )
+
+
+@pytest.mark.integration
+def test_disulfide_pairings_of_the_artn_cystine_knot(tmp_path):
+    """The real pairing case: a cystine knot plus an interchain bond.
+
+    ARTN (artemin) is the gene the pLDDT pilot named as the one a confidence-only
+    report could say nothing about. Asserts the numbers quoted in
+    `docs/alphafold.md`, so a change in how Sγ is read fails here rather than
+    against a synthetic file.
+    """
+    accession = "Q5T4W7"
+    entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
+    afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
+    record = read_uniprot(FROZEN_REPO / "genes/human/ARTN/ARTN-uniprot.txt")
+    report = build_report(
+        record,
+        afdb.load_confidence(accession, tmp_path),
+        geometry=afdb.load_geometry(accession, tmp_path),
+        entry=entry,
+        gene="ARTN",
+    )
+
+    rows = {(row.first, row.second): row for row in report.disulfide_placement}
+    # The three intrachain knot bonds, all formed at canonical geometry in a
+    # very-high-confidence region.
+    for pair in [(123, 188), (150, 216), (154, 218)]:
+        row = rows[pair]
+        assert row.verdict is DisulfideVerdict.BONDED
+        assert row.sg_distance == pytest.approx(2.04, abs=0.1)
+        assert row.ca_distance == pytest.approx(5.6, abs=0.5)
+        assert row.min_plddt > 90.0
+
+    # Cys187 is annotated as interchain, so a monomer model cannot form it; what
+    # it can show is that no intrachain partner takes its place.
+    interchain = rows[(187, None)]
+    assert interchain.verdict is DisulfideVerdict.UNPAIRED
+    assert interchain.nearest_sg_distance > 4.5
+    assert "leaves this one free" in interchain.comment
+
+    assert any("weakest kind of corroboration" in c for c in report.caveats)
+    assert not any("does not form" in c for c in report.caveats)
 
 
 @pytest.mark.integration

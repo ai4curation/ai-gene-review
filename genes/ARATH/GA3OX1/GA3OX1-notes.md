@@ -4,7 +4,7 @@
 - Falcon deep research attempted and failed (exit code 1).
 
 ## Function
-- GA9 -> GA4 (RHEA:68996) and GA20 -> GA1 (RHEA:10104); GA9 preferred [PMID:9625708 "GA9 was the preferred substrate, with a Michaelis value of 1 microm compared with 15 microm for GA20."].
+- GA9 -> GA4 (RHEA:68996) and GA20 -> GA1 (RHEA:10104); GA9 preferred [source: PMID:9625708 "GA9 was the preferred substrate, with a Michaelis value of 1 microm compared with 15 microm for GA20."].
 - ga4 semidwarf lacks 3beta-hydroxy GAs [PMID:2236013].
 - With GA3ox2 supplies bioactive GA in vegetative growth [PMID:16460513].
 

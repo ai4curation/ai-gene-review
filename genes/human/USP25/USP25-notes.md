@@ -14,7 +14,7 @@ USP25 is a cysteine (papain-like, peptidase C19 family) deubiquitinating enzyme 
 EC 3.4.19.12, with an N-terminal UBA + tandem UIM (ubiquitin-interacting motif) region,
 a catalytic USP domain (active-site Cys-178), and a C-terminal region mediating
 oligomerization (active homodimer vs. inhibited homotetramer).
-[file:human/USP21/USP21-uniprot.txt "Belongs to the peptidase C19 family"]
+[source: file:human/USP21/USP21-uniprot.txt "Belongs to the peptidase C19 family"]
 [source: file:human/USP25/USP25-uniprot.txt "ACT_SITE 178"]
 
 ## Catalytic function (well established, EXP/IDA)
@@ -37,7 +37,7 @@ C178S abrogates DUB activity. [source: file:human/USP25/USP25-uniprot.txt "C->S:
   + cholesterol flux to restrict virus (PMID:37683630).
 - **ERAD**: counteracts HRD1-mediated ubiquitination of ERAD substrates, rescuing them
   from degradation; interacts with HRD1/SYVN1 (Q86TM6) and VCP/p97 (P55072)
-  [PMID:22590560 "USP25 counteracts ubiquitination of ERAD substrates by the ubiquitin ligase HRD1, rescuing them from degradation by the proteasome"]
+  [source: PMID:22590560 "USP25 counteracts ubiquitination of ERAD substrates by the ubiquitin ligase HRD1, rescuing them from degradation by the proteasome"]
   -> GO:1904293 negative regulation of ERAD pathway (IMP), GO:0031625 (HRD1 binding),
      GO:0051117 ATPase binding (VCP).
 - **Muscle**: muscle-specific isoform USP25m stabilizes MYBPC1, interacts with ACTA1/FLNC

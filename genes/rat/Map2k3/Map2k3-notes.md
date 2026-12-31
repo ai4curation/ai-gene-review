@@ -11,7 +11,7 @@
 - Key rat paper PMID:20550965 (full text): immune-complex kinase assay of endogenous MKK3
   from perfused rat hearts with GST-p38 + GST-ATF2; MKK3 activated by ischaemia (high basal,
   sustained) and by sorbitol (positive control). Supports MAPKK activity directly for rat
-  -> wanted a NEW IDA MF row, but validation forbids NEW for a term already in GOA; the rat evidence is cited on the accepted MAPKK rows instead [PMID:20550965 "1 μg GST-p38 and 4 μg GST-ATF2 for MKK3 and MKK6"].
+  -> wanted a NEW IDA MF row, but validation forbids NEW for a term already in GOA; the rat evidence is cited on the accepted MAPKK rows instead [source: PMID:20550965 "1 μg GST-p38 and 4 μg GST-ATF2 for MKK3 and MKK6"].
 - PMID:14670949 (LPS in astrocytes) and PMID:9779826 (postnatal heart expression) are
   abstract-only.
 - Mouse ISO donors (MGI:1346868) read: PMID:10097111 (full text), PMID:10202148,

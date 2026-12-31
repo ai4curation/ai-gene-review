@@ -12,20 +12,20 @@
 
 - E. coli has two D-Ala-D-Ala ligases, both cloned by complementing the
   ligase-deficient strain ST640
-  [PMID:1993184 "Two distinct genes encoding D-alanine:D-alanine (D-Ala-D-Ala) ligase (ADP forming) activity in Escherichia coli have been cloned by complementation of E. coli strain ST640(lambda 112) deficient in D-Ala-D-Ala ligase activity"].
+  [source: PMID:1993184 "Two distinct genes encoding D-alanine:D-alanine (D-Ala-D-Ala) ligase (ADP forming) activity in Escherichia coli have been cloned by complementation of E. coli strain ST640(lambda 112) deficient in D-Ala-D-Ala ligase activity"].
   ddlA was named by similarity to Salmonella ddlA, and both enzymes were purified
   and characterised kinetically
-  [PMID:1993184 "Both DdlA and DdlB enzymes were purified to greater than 90% homogeneity and characterized kinetically."].
+  [source: PMID:1993184 "Both DdlA and DdlB enzymes were purified to greater than 90% homogeneity and characterized kinetically."].
 - UniProt reaction (from PMID:1993184): ATP-dependent ligation of two D-alanine
-  [file:ECOLI/ddlA/ddlA-uniprot.txt "2 D-alanine + ATP = D-alanyl-D-alanine + ADP + phosphate +"].
-  Cofactor (by similarity): [file:ECOLI/ddlA/ddlA-uniprot.txt "Binds 2 magnesium or manganese ions per subunit."]
+  [source: file:ECOLI/ddlA/ddlA-uniprot.txt "2 D-alanine + ATP = D-alanyl-D-alanine + ADP + phosphate +"].
+  Cofactor (by similarity): [source: file:ECOLI/ddlA/ddlA-uniprot.txt "Binds 2 magnesium or manganese ions per subunit."]
 - Localisation: detected in cytosolic fractions in two proteome studies
   (PMID:15911532 fractionation + 2-DE/MS; PMID:18304323 cytosol LC-MS/MS
-  [PMID:18304323 "We performed approximately 200 individual LC-MS/MS runs of the E. coli MC4100 cytosol"]).
+  [source: PMID:18304323 "We performed approximately 200 individual LC-MS/MS runs of the E. coli MC4100 cytosol"]).
   The gene-level hit lists are in supplements not in the cache.
 - Radiation screen (PMID:27718375): ddlA listed among 33 "uncommon" Keio hits
   with increased radiation sensitivity
-  [PMID:27718375 "Our 76 genes includes 43 common genes and 33 uncommon (potentially novel) genes"];
+  [source: PMID:27718375 "Our 76 genes includes 43 common genes and 33 uncommon (potentially novel) genes"];
   no mechanism. Treated as an indirect phenotype (MARK_AS_OVER_ANNOTATED),
   matching cysE and betB rows from the same screen.
 

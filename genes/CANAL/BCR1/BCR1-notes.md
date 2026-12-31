@@ -19,38 +19,23 @@ the paper triage used for this review.
 
 Nobile and Mitchell identified Bcr1 as a zinc-finger transcription-factor mutant
 with a strong defect in biofilm formation and little hyphal defect in their
-initial screen [PMID:15964282, "From a new library of transcription-factor
-mutants, we identify Bcr1p, a zinc finger protein required for formation of
-biofilms but not hyphae."]. They also reported that expression analysis placed
-cell-surface genes and adhesins under positive Bcr1 control [PMID:15964282,
-"Expression analysis shows that Bcr1p activates cell-surface protein and
-adhesin genes, including several induced during hyphal development."].
+initial screen [source: PMID:15964282 "From a new library of transcription-factor mutants, we identify Bcr1p, a zinc finger protein required for formation of biofilms but not hyphae."]. They also reported that expression analysis placed
+cell-surface genes and adhesins under positive Bcr1 control [source: PMID:15964282 "Expression analysis shows that Bcr1p activates cell-surface protein and adhesin genes, including several induced during hyphal development."].
 
 Nobile et al. 2006 connected the bcr1/bcr1 biofilm defect to major adhesin
 targets, especially ALS3 in the catheter model and ALS1, ECE1 and HWP1 in
-in vitro rescue assays [PMID:16839200, "ALS3 overexpression rescues the
-bcr1/bcr1 biofilm defect in vivo, thus arguing that Als3 is a pivotal Bcr1
-target in this setting."]. Dwivedi et al. then extended the bcr1/bcr1 defect to
-a mouse oral mucosal biofilm model [PMID:21283544, "We found that a bcr1/bcr1
-mutant did not form significant biofilm on the tongues of immunocompromised
-mice, in contrast to reference and reconstituted strains that formed
-pseudomembranes covering most of the tongue dorsal surface."].
+in vitro rescue assays [source: PMID:16839200 "ALS3 overexpression rescues the bcr1/bcr1 biofilm defect in vivo, thus arguing that Als3 is a pivotal Bcr1 target in this setting."]. Dwivedi et al. then extended the bcr1/bcr1 defect to
+a mouse oral mucosal biofilm model [source: PMID:21283544 "We found that a bcr1/bcr1 mutant did not form significant biofilm on the tongues of immunocompromised mice, in contrast to reference and reconstituted strains that formed pseudomembranes covering most of the tongue dorsal surface."].
 
 The strongest direct DNA-binding and nuclear/chromatin evidence is the
 Nobile/Fox 2012 circuit paper. It used ChIP-chip in biofilm-grown cells and
-found 211 Bcr1-bound intergenic regions [PMID:22265407, "we calculate the
-following number of intergenic regions bound by each regulator: 211 for Bcr1,
-76 for Tec1, 328 for Efg1, 558 for Ndt80, 95 for Rob1, and 283 for Brg1"].
+found 211 Bcr1-bound intergenic regions [source: PMID:22265407 "we calculate the following number of intergenic regions bound by each regulator: 211 for Bcr1, 76 for Tec1, 328 for Efg1, 558 for Ndt80, 95 for Rob1, and 283 for Brg1"].
 Those data make the chromatin row and the `GO:0000978` refinement of generic
 sequence-specific DNA binding direct rather than just homology-based.
 
 Finkel et al. assayed an early biofilm step, adherence of yeast-form cells to a
 silicone substrate in flow cells, and included bcr1/bcr1 and a BCR1-complemented
-strain in the confirmation panel [PMID:22359502, "The wild-type strain DAY185
-was used as a standard for comparison to mutants bcr1Δ/Δ (CJN702),
-bcr1Δ/Δ+pBCR1 (CJN698), hwp1Δ/Δ (CAH7-1A1E2), als3Δ/Δ (CAYF178U),
-als1Δ/Δ (CAYC2YF1U), bcr1Δ/Δ+ALS1-OE (CJN1144), and als1Δ/Δ+pALS1
-(CAYC1)."]. That is the direct BCR1 support for the two positive-regulation of
+strain in the confirmation panel [source: PMID:22359502 "The wild-type strain DAY185 was used as a standard for comparison to mutants bcr1Δ/Δ (CJN702), bcr1Δ/Δ+pBCR1 (CJN698), hwp1Δ/Δ (CAH7-1A1E2), als3Δ/Δ (CAYF178U), als1Δ/Δ (CAYC2YF1U), bcr1Δ/Δ+ALS1-OE (CJN1144), and als1Δ/Δ+pALS1 (CAYC1)."]. That is the direct BCR1 support for the two positive-regulation of
 adhesion rows.
 
 ## Screen-derived and context-specific rows
@@ -80,10 +65,7 @@ because CGD curated a filamentation row from that screen and the independently
 checked Homann row verifies the broad secondary filamentation phenotype.
 
 Guan et al. identified a separate acidic-pH context in which bcr1/bcr1 loss
-increased filamentation, leading to the signed `GO:1900742` row [PMID:37933972,
-"six gene null mutants, including rfg1/rfg1, bcr1/bcr1, rbt5/rbt5,
-sld1/sld1, cfl11/cfl11, and orf19.1092/orf19.1092, formed obvious wrinkled
-colonies and displayed filamentation."].
+increased filamentation, leading to the signed `GO:1900742` row [source: PMID:37933972 "six gene null mutants, including rfg1/rfg1, bcr1/bcr1, rbt5/rbt5, sld1/sld1, cfl11/cfl11, and orf19.1092/orf19.1092, formed obvious wrinkled colonies and displayed filamentation."].
 
 Desai et al. 2013 is an RHR2/glycerol paper. It connects RHR2 to the biofilm
 regulatory network by showing that most biofilm transcription-factor mutants
@@ -94,8 +76,7 @@ not support a BCR1 `cell-abiotic substrate adhesion` IMP row.
 Srikantha et al. 2013 shows that Bcr1 regulates specialized a/alpha matrix
 traits: BCR1 overexpression in a/a biofilms conferred impermeability,
 impenetrability and drug resistance, while BCR1 deletion in a/alpha biofilms
-lost those traits [PMID:23563485, "Deletion of BCR1 in a/α cells resulted in
-the loss of these a/α-specific biofilm traits."]. This corroborates
+lost those traits [source: PMID:23563485 "Deletion of BCR1 in a/α cells resulted in the loss of these a/α-specific biofilm traits."]. This corroborates
 Bcr1-dependent inanimate-surface biofilm regulation, but it is narrower than a
 plain biofilm-mass or adhesion assay.
 

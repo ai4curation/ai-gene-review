@@ -26,8 +26,7 @@ Two-domain architecture (UniProt features):
 the presence of glutamine and ATP through an adenyl-XMP intermediate."]
 
 Cofactor: Mg2+ required (essential activator beyond ATP chelation)
-[PMID:7706277 abstract, "Magnesium ion is required for enzyme activity, and the
-requirement is beyond levels needed for ATP chelation."].
+[source: PMID:7706277 "Magnesium ion is required for enzyme activity, and the requirement is beyond levels needed for ATP chelation."] (abstract).
 
 ## Key primary literature (cached; both abstract-only)
 

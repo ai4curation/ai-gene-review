@@ -7,7 +7,7 @@
 ## Verified function
 - GPI mannosyltransferase III: transfers the **third mannose** (alpha-1,2 linked) from dolichyl-phosphate-mannose (Dol-P-Man) onto the GPI intermediate (Man2 -> Man3) in the ER lumen during GPI-anchor biosynthesis.
 - This third mannose is the residue that receives the bridging ethanolamine-phosphate (added by PIGO) to which the mature protein is ultimately attached.
-- Original cloning/characterization: Takahashi et al. 1996 [PMID:8861954 "PIG-B ... is involved in transferring the third mannose of the GPI anchor"]; abstract-only in cache (full_text_available: false). Establishes: ER transmembrane protein, ~60-aa N-terminal cytoplasmic portion, large ~470-aa C-terminal lumenal (catalytic) domain; functional site on lumenal side.
+- Original cloning/characterization: Takahashi et al. 1996 [source: PMID:8861954 "PIG-B ... is involved in transferring the third mannose of the GPI anchor"]; abstract-only in cache (full_text_available: false). Establishes: ER transmembrane protein, ~60-aa N-terminal cytoplasmic portion, large ~470-aa C-terminal lumenal (catalytic) domain; functional site on lumenal side.
 - UniProt CATALYTIC ACTIVITY (Rhea:RHEA:61004 and RHEA:61000): Dol-P-Man + Man2-GPI intermediate -> Man3-GPI intermediate + Dol-P + H+. EC 2.4.1.- (ECO:0000305 from PubMed:17311586, 8861954).
 - Yeast ortholog is Gpi10p (SGD:S000003110); PMID:17311586 (Wiedman et al., mcd4) provides supporting in vivo characterization of the assembly step.
 

@@ -26,27 +26,18 @@
 
 - Very abundant early, non-sequence-specific dsDNA-binding protein; DNA wraps as a
   right-handed superhelix around a multimeric p6 core via the minor groove
-  [PMID:2111580 "support a model in which a DNA right-handed superhelix tightly wraps around a
-  multimeric p6 core. The interaction occurs through the DNA minor groove."].
-- N-terminal amphipathic helix binds DNA [PMID:7925279 "an alpha-helical structure located in the
-  N-terminal region of protein p6 is involved in DNA binding through the minor
-  groove."].
+  [source: PMID:2111580 "support a model in which a DNA right-handed superhelix tightly wraps around a multimeric p6 core. The interaction occurs through the DNA minor groove."].
+- N-terminal amphipathic helix binds DNA [source: PMID:7925279 "an alpha-helical structure located in the N-terminal region of protein p6 is involved in DNA binding through the minor groove."].
 - Dimer is the active form in vivo; dimerization mutants fail to complement sus6 for
-  DNA replication [PMID:12383516 "they do not support phage DNA replication in a
-  trans-complementation assay with phi29sus6 mutant-infected B. subtilis cells"].
+  DNA replication [source: PMID:12383516 "they do not support phage DNA replication in a trans-complementation assay with phi29sus6 mutant-infected B. subtilis cells"].
 - Binds most of the viral genome in vivo, highest at the ends (origins); specificity
-  via low negative supercoiling [PMID:15118076 "protein p6 binds to most, if
-  not all, the viral genome in vivo, although with higher affinity for both DNA
-  ends, which contain the replication origins"].
-- Activates initiation of protein-primed replication [PMID:2111580 "required for the protein-primed initiation of replication"].
+  via low negative supercoiling [source: PMID:15118076 "protein p6 binds to most, if not all, the viral genome in vivo, although with higher affinity for both DNA ends, which contain the replication origins"].
+- Activates initiation of protein-primed replication [source: PMID:2111580 "required for the protein-primed initiation of replication"].
 - p17 optimizes p6 binding at DNA ends [PMID:12480935].
 - Transcription: represses C2 by impairing closed complex stability
-  [PMID:11384991 "affecting specifically the stability of the closed complex"]; with p4
-  represses A2b/A2c and activates late A3 [PMID:15362097 "together with protein p4, it represses transcription from promoters A2b
-  and A2c and activates late transcription from promoter A3"].
-- p4 C-terminus contacts p6 to assemble repression complex [PMID:12426390 "stable assembly of this
-  complex requires interaction between protein p6 and the C-terminus of protein
-  p4"].
+  [source: PMID:11384991 "affecting specifically the stability of the closed complex"]; with p4
+  represses A2b/A2c and activates late A3 [source: PMID:15362097 "together with protein p4, it represses transcription from promoters A2b and A2c and activates late transcription from promoter A3"].
+- p4 C-terminus contacts p6 to assemble repression complex [source: PMID:12426390 "stable assembly of this complex requires interaction between protein p6 and the C-terminus of protein p4"].
 
 ## CACAO rows
 

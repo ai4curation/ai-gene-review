@@ -10,7 +10,7 @@
 ## Key evidence
 
 - Kir5.1 is non-functional alone and requires Kir4.1/Kir4.2
-  [PMID:11306656 "The inwardly rectifying potassium channel Kir5.1 appears to form functional channels only by coexpression with either Kir4.1 or Kir4.2."]
+  [source: PMID:11306656 "The inwardly rectifying potassium channel Kir5.1 appears to form functional channels only by coexpression with either Kir4.1 or Kir4.2."]
   -> contributes_to GO:0005242. IBA row already has contributes_to; IEA (InterPro) and
   RGD ISO rows use enables -> WRONG_QUALIFIER source defects (CHECK).
 - PMID:19665991 (full text read): Xenopus tropicalis orthologs mostly, but tandem

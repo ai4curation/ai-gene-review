@@ -11,10 +11,10 @@
   VTE1, full text), PMID:16414959 (VTE1 plastoglobule localization, abstract).
 
 Key evidence:
-- [PMID:12913173 "Recombinant SXD1 and VTE1 proteins are able to convert DMPBQ to gamma-tocopherol in vitro."]
-- [PMID:11340186 "The SXD1 protein was localized to chloroplasts, in both bundle sheath and mesophyll cells."]
-- [PMID:17924136 "sxd1 mutants had undetectable levels of tocopherols as previously reported"]
-- [PMID:17924136 "It is not known how lack of tocopherols causes callose deposition."]
+- [source: PMID:12913173 "Recombinant SXD1 and VTE1 proteins are able to convert DMPBQ to gamma-tocopherol in vitro."]
+- [source: PMID:11340186 "The SXD1 protein was localized to chloroplasts, in both bundle sheath and mesophyll cells."]
+- [source: PMID:17924136 "sxd1 mutants had undetectable levels of tocopherols as previously reported"]
+- [source: PMID:17924136 "It is not known how lack of tocopherols causes callose deposition."]
 
 Decisions:
 - tocopherol cyclase activity (EXP, IBA, IEA): ACCEPT, core.

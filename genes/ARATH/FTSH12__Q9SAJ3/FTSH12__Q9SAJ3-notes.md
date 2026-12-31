@@ -14,14 +14,14 @@ was consulted only as a pointer to papers, and every claim was checked against t
 
 ### Experimentally established in Arabidopsis
 - Subunit of the ~2-MDa Ycf2/FtsHi complex (BN-PAGE, complex purification)
-  [PMID:30309901 "The inner envelope-localized Ycf2, FtsHi1, FtsHi2, FtsHi4, FtsHi5, FtsH12, and pdNAD-MDH proteins therefore form a stable 2-MD complex (the Ycf2/FtsHi complex), which interacts with the translocating preproteins."];
+  [source: PMID:30309901 "The inner envelope-localized Ycf2, FtsHi1, FtsHi2, FtsHi4, FtsHi5, FtsH12, and pdNAD-MDH proteins therefore form a stable 2-MD complex (the Ycf2/FtsHi complex), which interacts with the translocating preproteins."];
   confirmed by native-promoter Myc-FtsH12 IP [PMID:33216923].
 - ATP-dependent association with inner-envelope translocation intermediates
   (pFd, pSSU, pL11, pLHCP; not OEP7) [PMID:30309901].
 - Inner envelope localization, C-terminal AAA+/protease domains facing stroma; absent
-  from thylakoids [PMID:33216923 "the FtsH12 immunosignal strongly increased in envelope fractions, but was absent in samples of the thylakoid membrane"].
+  from thylakoids [source: PMID:33216923 "the FtsH12 immunosignal strongly increased in envelope fractions, but was absent in samples of the thylakoid membrane"].
 - H769Y zinc-site mutant complements embryo-lethal knockout: protease motif dispensable
-  [PMID:30309901 "Furthermore, even the FtsH12 zinc binding site is dispensable for its essential function."].
+  [source: PMID:30309901 "Furthermore, even the FtsH12 zinc binding site is dispensable for its essential function."].
 - Knockout embryo lethal (heart stage); knockdown pale cotyledons, deformed chloroplasts,
   altered TIC composition; N-terminome shows normal processing of imported proteins [PMID:33216923].
 - Cryo-EM: heterohexameric AAA+ motor module (PDB 8XKU/8XKV include FTSH12) [PMID:39197452, abstract only].

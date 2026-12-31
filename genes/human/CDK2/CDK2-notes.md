@@ -41,8 +41,7 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
 - RB1: cyclin E/CDK2 phosphorylates RB1, releasing E2F (Reactome R-HSA-188390); part of the
   G1/S transition that drives the E2F transcriptional program and initiation of DNA synthesis.
 - NPAT (p220): cyclin E/CDK2 phosphorylates NPAT in Cajal bodies to promote replication-dependent
-  histone gene transcription at G1/S [PMID:10995387, "Cyclin E/Cdk2 acts at the G1/S-phase
-  transition to promote the E2F transcriptional program and the initiation of DNA synthesis"].
+  histone gene transcription at G1/S [source: PMID:10995387 "Cyclin E/Cdk2 acts at the G1/S-phase transition to promote the E2F transcriptional program and the initiation of DNA synthesis"].
 - DNA replication: phosphorylates CDC6, ORC1, NPM1; promotes origin firing and centrosome
   duplication. Centrosome duplication & NPM1 (Cell 2000). Centriole duplication: CDK2 recruited
   by centriolar satellite microcephaly proteins [PMID:26297806].
@@ -51,13 +50,11 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
 - EZH2: CDK1/CDK2 phosphorylate EZH2 at Thr350 to maintain H3K27me3 and epigenetic gene
   silencing [PMID:20935635].
 - SUV39H1: CDK2 phosphorylates Suv39H1 at Ser391, causing dissociation from chromatin and
-  regulating heterochromatin replication [PMID:24728993, "CDK2 phosphorylates Suv39H1 at Ser391
-  ... results in preferential dissociation from chromatin"].
+  regulating heterochromatin replication [source: PMID:24728993 "CDK2 phosphorylates Suv39H1 at Ser391 ... results in preferential dissociation from chromatin"].
 - NBN/NBS1: cyclin A/CDK2 phosphorylation status dictates telomere repair choice; telomere
   maintenance in response to DNA damage [PMID:28216226].
 - ERCC6/CSB: cyclin A-CDK2 phosphorylates CSB at S158, required for its chromatin remodeling
-  in DSB repair pathway choice [PMID:29203878, "cell cycle-dependent phosphorylation on S158
-  by cyclin A-CDK2"].
+  in DSB repair pathway choice [source: PMID:29203878 "cell cycle-dependent phosphorylation on S158 by cyclin A-CDK2"].
 - eEF2 (Thr57) by cyclin A-CDK2, regulating eEF2K inhibition [PMID:23184662].
 - BRCA2 phosphorylation regulating homologous recombination [PMID:15800615 (UniProt)].
 - AKT1/2 C-terminal phosphorylation promoting activation [PMID:24670654].
@@ -106,5 +103,5 @@ CMGC group, CDC2/CDKX subfamily. EC 2.7.11.22. Gene on chromosome 12.
 ## 2026-11-23 ORGANELLES endosome batch 1
 
 - Rows: GO:0005768 IEA (GO_REF:0000044) and IDA (PMID:21262353); no sub-compartment row. GOA and review agree.
-- UniProt's Endosome item has no evidence tag. PMID:21262353 is abstract-only (no PMC): [PMID:21262353 "Here we show that Cdk2 present in hepatic endosome fractions is strictly located in a Triton X-100-resistant environment."] No marker or fraction control is named; the liver species is not stated in the abstract.
+- UniProt's Endosome item has no evidence tag. PMID:21262353 is abstract-only (no PMC): [source: PMID:21262353 "Here we show that Cdk2 present in hepatic endosome fractions is strictly located in a Triton X-100-resistant environment."] No marker or fraction control is named; the liver species is not stated in the abstract.
 - Outcome: both rows stay KEEP_AS_NON_CORE on curator deference; a weak fraction-only line for a nuclear/cytosolic kinase. No stage row. Added full_text_unavailable and a reference_review on PMID:21262353.

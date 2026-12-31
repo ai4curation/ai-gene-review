@@ -20,8 +20,7 @@ ppk34 was the systematic name assigned by Bimbo et al. 2005 [PMID:15821139] in t
 - Re-read the full text of PMID:25639242 and corrected the nitrogen-stress synthesis:
   Ppk34 is required for the stress-induced increase in Ssp2 T189 phosphorylation, but
   direct Ppk34 phosphorylation of Ssp2 is not demonstrated and indirect regulation
-  through an AMPK phosphatase remains possible [PMID:25639242 "CaMKKPpk34 may regulate
-  AMPKαSsp2 activity via inhibition of an AMPK phosphatase"].
+  through an AMPK phosphatase remains possible [source: PMID:25639242 "CaMKKPpk34 may regulate AMPKαSsp2 activity via inhibition of an AMPK phosphatase"].
 
 ## Domain Architecture
 

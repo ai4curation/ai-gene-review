@@ -9,10 +9,10 @@ UniProt record directly.
 
 ## Literature used
 
-- Davies et al. 2009 [PMID:19427859 "showed that it is a mitochondrial protein that associates with the small subunit of mitochondrial ribosomes"; "lowering PTCD3 in 143B osteosarcoma cells decreased mitochondrial protein synthesis"] (abstract only).
-- Borna et al. 2019, COXPD51 [PMID:30607703 "PTCD3, a member of the pentatricopeptide repeat domain protein family, is a component of the small mitoribosomal subunit"; "Quantitative proteomic analysis revealed decreased levels of the small mitoribosomal subunits"].
-- Aibara et al. 2020 human mitoribosome translation structures [PMID:32812867 "linker PPR protein mS39"].
-- LRPPRC-SLIRP mitoribosome structure 2024 [PMID:39134711 "Here, the mRNA is handed to mS31–mS39, consistent with a translation initiation complex"].
+- Davies et al. 2009 [source: PMID:19427859 "showed that it is a mitochondrial protein that associates with the small subunit of mitochondrial ribosomes"] [source: PMID:19427859 "lowering PTCD3 in 143B osteosarcoma cells decreased mitochondrial protein synthesis"] (abstract only).
+- Borna et al. 2019, COXPD51 [source: PMID:30607703 "PTCD3, a member of the pentatricopeptide repeat domain protein family, is a component of the small mitoribosomal subunit"] [source: PMID:30607703 "Quantitative proteomic analysis revealed decreased levels of the small mitoribosomal subunits"].
+- Aibara et al. 2020 human mitoribosome translation structures [source: PMID:32812867 "linker PPR protein mS39"].
+- LRPPRC-SLIRP mitoribosome structure 2024 [source: PMID:39134711 "Here, the mRNA is handed to mS31–mS39, consistent with a translation initiation complex"].
 
 ## Curation decisions
 

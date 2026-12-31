@@ -5,8 +5,8 @@
 Fetched with `just fetch-gene PSEAE ccoO2`. No deep-research provider file was generated.
 
 Monoheme cytochrome c subunit of the cbb3-2 oxidase, same family and site assignments as ccoO1
-([file:PSEAE/ccoO2/ccoO2-uniprot.txt "Pfam; PF02433; FixO; 1."],
-[file:PSEAE/ccoO2/ccoO2-uniprot.txt "PROSITE; PS51007; CYTC; 1."], transmembrane anchor 12-34)
+([source: file:PSEAE/ccoO2/ccoO2-uniprot.txt "Pfam; PF02433; FixO; 1."],
+[source: file:PSEAE/ccoO2/ccoO2-uniprot.txt "PROSITE; PS51007; CYTC; 1."], transmembrane anchor 12-34)
 but protein existence 4 and no structure: the CcoO chain in both supercomplex models maps to
 CcoO1, not to this entry. The review decisions are identical to ccoO1, since the family,
 domain and cofactor evidence is identical and the row under review is the same operon-level IMP.
@@ -26,8 +26,7 @@ pattern: PseudoCAP entered the identical IMP row on 20190311 for all eight subun
 cbb3 operons, so a whole-operon deletion phenotype was transferred to each subunit.
 
 The paper is abstract-only in our cache. What the abstract actually reports is isoform-level:
-[PMID:14763990 "In highly aerated cultures, cbb3-1 abundance and expression were greater than
-that of cbb3-2, and only loss of cbb3-1 influenced growth."] There is no ccoN-, ccoO- or
+[source: PMID:14763990 "In highly aerated cultures, cbb3-1 abundance and expression were greater than that of cbb3-2, and only loss of cbb3-1 influenced growth."] There is no ccoN-, ccoO- or
 ccoQ-specific experiment described, so the per-subunit granularity of the GO rows is not
 supported by what we can read.
 

@@ -27,8 +27,7 @@
   longer joined.
 
 ### Source of the nucleus HDA row (PMID:16791210)
-- This was NOT an overexpression study. Abstract: [PMID:16791210 "each tagged with yellow
-  fluorescent protein (YFP) at its endogenous chromosomal location"].
+- This was NOT an overexpression study. Abstract: [source: PMID:16791210 "each tagged with yellow fluorescent protein (YFP) at its endogenous chromosomal location"].
 - Full text (author-hosted PDF, Carpenter-Singh lab site
   https://carpenter-singh-lab.broadinstitute.org/files/anne/files/20-Sigal_NatMethods_2006.pdf;
   not in the publications cache, which is abstract-only): CD-tagging inserts a
@@ -48,9 +47,7 @@
   paralogous chr19 zinc-finger gene. -> UNDECIDED.
 
 ### IEA regulation of DNA-templated transcription (InterPro IPR001909/IPR036051)
-- KRAB repression is DNA-binding-dependent: [PMID:8183939 "the KRAB domain functions as a
-  DNA binding-dependent transcriptional repressor when fused to a heterologous DNA-binding
-  domain from the yeast GAL4 protein"]. The 82-aa product has no DNA-binding domain and
+- KRAB repression is DNA-binding-dependent: [source: PMID:8183939 "the KRAB domain functions as a DNA binding-dependent transcriptional repressor when fused to a heterologous DNA-binding domain from the yeast GAL4 protein"]. The 82-aa product has no DNA-binding domain and
   comes from an annotated pseudogene. -> REMOVE.
 
 ### Propagation route

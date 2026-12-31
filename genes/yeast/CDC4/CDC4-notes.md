@@ -14,86 +14,60 @@ publications in `publications/` or the deep-research file.
   (SKP1-CUL1-F-box protein) E3 ubiquitin-protein ligase complex ... Recognizes and
   binds to phosphorylated target proteins. Directs ubiquitination of the
   phosphorylated CDK inhibitor SIC1."
-- Deep research framing: [file:yeast/CDC4/CDC4-deep-research-falcon.md "Cdc4 is
-  best annotated as the **phosphorylation-dependent substrate receptor of the
-  SCF^Cdc4 E3 ubiquitin-ligase complex**."] and "Thus, **Cdc4 selects substrates
+- Deep research framing: [source: file:yeast/CDC4/CDC4-deep-research-falcon.md "Cdc4 is best annotated as the **phosphorylation-dependent substrate receptor of the SCF^Cdc4 E3 ubiquitin-ligase complex**."] and "Thus, **Cdc4 selects substrates
   and orients them for ubiquitination; Cdc34 performs ubiquitin transfer**."
 
 ## Core mechanism (SCF(Cdc4) reconstitution)
 
-- [PMID:9346239 "We show here that Cdc4p, Cdc53p, and Skp1p assemble into a
-  ubiquitin ligase complex named SCFCdc4p."] and "When mixed together, SCFCdc4p
+- [source: PMID:9346239 "We show here that Cdc4p, Cdc53p, and Skp1p assemble into a ubiquitin ligase complex named SCFCdc4p."] and "When mixed together, SCFCdc4p
   subunits, E1 enzyme, the E2 enzyme Cdc34p, and ubiquitin are sufficient to
   reconstitute ubiquitination of Cdk-phosphorylated Sic1p." Substrate binding
   resides in the Cdc4/Skp1 subcomplex: "Phosphorylated Sic1p substrate is
   specifically targeted for ubiquitination by binding to a Cdc4p/Skp1p subcomplex."
-- [PMID:9346238 "Skp1 functions as the receptor that selectively binds
-  phosphorylated Sic1."] (Cdc4 assembled with Skp1).
-- [PMID:8706131 "directly binds Skp2p, cyclin F, and Cdc4p through a" ... "novel
-  structural motif called the F-box"] - the F-box/Skp1 link; SKP1 was isolated as
+- [source: PMID:9346238 "Skp1 functions as the receptor that selectively binds phosphorylated Sic1."] (Cdc4 assembled with Skp1).
+- [source: PMID:8706131 "directly binds Skp2p, cyclin F, and Cdc4p through a"] [source: PMID:8706131 "novel structural motif called the F-box"] - the F-box/Skp1 link; SKP1 was isolated as
   a suppressor of cdc4.
-- [PMID:9499404 "Cdc53 serves as a scaffold protein that links Skp1/F-box proteins
-  and Cdc34"] and "Cdc4 is specific for degradation of Sic1".
-- [PMID:14747994 "ubiquitination of Sic1 by the reconstituted SCF(Cdc4) complex was
-  specifically" ... "catalyzed by two of the five E2 enzymes tested in vitro; Cdc34
-  and Ubc4"].
-- Phosphodegron reading: [PMID:19008353 "The disordered cyclin-dependent kinase
-  (CDK) inhibitor Sic1 interacts with a single site on its receptor Cdc4 only upon
-  phosphorylation of its multiple dispersed CDK sites."]; [PMID:23314252 "Cdc4
-  displays a preference for diphosphorylated degrons, often grouped in clusters"
-  and "Phosphorylation of Thr94 and Ser98 promotes Cdc4 binding"] on Eco1, where
+- [source: PMID:9499404 "Cdc53 serves as a scaffold protein that links Skp1/F-box proteins and Cdc34"] and "Cdc4 is specific for degradation of Sic1".
+- [source: PMID:14747994 "ubiquitination of Sic1 by the reconstituted SCF(Cdc4) complex was specifically"] [source: PMID:14747994 "catalyzed by two of the five E2 enzymes tested in vitro; Cdc34 and Ubc4"].
+- Phosphodegron reading: [source: PMID:19008353 "The disordered cyclin-dependent kinase (CDK) inhibitor Sic1 interacts with a single site on its receptor Cdc4 only upon phosphorylation of its multiple dispersed CDK sites."]; [source: PMID:23314252 "Cdc4 displays a preference for diphosphorylated degrons, often grouped in clusters"] [source: PMID:23314252 "Phosphorylation of Thr94 and Ser98 promotes Cdc4 binding"] on Eco1, where
   "phosphorylation sites are spaced correctly to bind Cdc4, resulting in strict"
   discrimination between Cdk1- and Cdc7-added phosphates.
-- Ubiquitin binding by the propeller: [PMID:21070969 "by the F box protein Cdc4
-  promotes its autoubiquitination and turnover"]; "mutations that diminished Ub
+- Ubiquitin binding by the propeller: [source: PMID:21070969 "by the F box protein Cdc4 promotes its autoubiquitination and turnover"]; "mutations that diminished Ub
   binding extended the half-life of Cdc4"; the Ub site is separate from the degron
   pocket ("phosphodegron peptides that bind Fbw7 and Cdc4 did not diminish Ub
   binding by the" propeller). Graded non-core (regulates Cdc4's own turnover).
-- Cdc4 is itself turned over via the proteasome adaptor Cic1: [PMID:11500370
-  "proteins Cdc4 and Grr1, substrate recognition subunits of the SCF complex" are
-  stabilised in cic1 mutants; Cic1 "interacts in vitro and in vivo with Cdc4"].
+- Cdc4 is itself turned over via the proteasome adaptor Cic1: [source: PMID:11500370 "proteins Cdc4 and Grr1, substrate recognition subunits of the SCF complex"] are stabilised in cic1 mutants; Cic1 [source: PMID:11500370 "interacts in vitro and in vivo with Cdc4"].
 
 ## Localisation
 
-- [PMID:11080155 "whereas the F-box protein Cdc4 was exclusively nuclear"];
+- [source: PMID:11080155 "whereas the F-box protein Cdc4 was exclusively nuclear"];
   "Cdc4 is exclusively localized to the cell nucleus"; a monopartite NLS in residues
   1-106; the NES-fused cytoplasmic form "Cdc4 was unable to complement the growth
   defect of cdc4-1 cells" but degrades cytoplasmic Far1. Basis of the nucleus and
   nuclear SCF complex IDA rows (both ACCEPT).
-- [PMID:2244914 "the CDC4 gene product localizes in the nucleus by two different
-  biochemical" preparations of nucleoskeletal proteins; "includes the CDC4 gene
-  product as a component of the yeast nuclear skeleton"]. Nuclear-matrix IDA graded
+- [source: PMID:2244914 "the CDC4 gene product localizes in the nucleus by two different biochemical"] preparations of nucleoskeletal proteins; [source: PMID:2244914 "includes the CDC4 gene product as a component of the yeast nuclear skeleton"]. Nuclear-matrix IDA graded
   MARK_AS_OVER_ANNOTATED: the nucleus is right, the "matrix" claim is a 1990
   fractionation interpretation never substantiated later; deep research: "the most
   defensible modern annotation is **nuclear SCF substrate receptor**".
 
 ## Cell-cycle roles
 
-- G1/S (core): [PMID:10409741 "Cdc4 is involved in the proteolysis of the Cdk
-  inhibitor, Sic1, necessary for G(1)/S transition"]; the G1/S block of cdc4-12
-  and cdc4-delta is "abolished by the deletion of the SIC1 gene". [PMID:7954792
-  "Proteolysis of a cyclin-specific inhibitor of Cdc28 is therefore an essential
-  aspect of the G1 to S phase transition."]
-- G2/M (non-core): [PMID:10409741 "lacking the CDC4 gene are arrested both at
-  G(1)/S and at G(2)/M"]; the preanaphase arrest of "cdc4-12 mutant is relieved by
+- G1/S (core): [source: PMID:10409741 "Cdc4 is involved in the proteolysis of the Cdk inhibitor, Sic1, necessary for G(1)/S transition"]; the G1/S block of cdc4-12
+  and cdc4-delta is "abolished by the deletion of the SIC1 gene". [source: PMID:7954792 "Proteolysis of a cyclin-specific inhibitor of Cdc28 is therefore an essential aspect of the G1 to S phase transition."]
+- G2/M (non-core): [source: PMID:10409741 "lacking the CDC4 gene are arrested both at G(1)/S and at G(2)/M"]; the preanaphase arrest of "cdc4-12 mutant is relieved by
   the deletion of PDS1", which "suggests that the Cdc4 function in G 2 /M may be
   linked to the degradation of Pds1". Substrate not identified; the IGI row with
   SIC1 (PMID:7954792) is abstract-only in the cache and was deferred to SGD.
-- Meiosis (non-core): [PMID:328339 "thus suggesting that the function of cdc4 is
-  required at several points in meiosis (at least at three different times)"].
+- Meiosis (non-core): [source: PMID:328339 "thus suggesting that the function of cdc4 is required at several points in meiosis (at least at three different times)"].
 
 ## Substrates recorded in GOA rows (resolved from protein binding to GO:1990756)
 
 - Sic1: PMID:15448699 (Hog1 stabilises Sic1 against Cdc4; abstract-only),
   PMID:18787112 ("Such phosphorylation enables Sic1-Cdc4 interaction required for
   ubiquitination of Sic1."), PMID:19008353 (NMR).
-- Rcn1: [PMID:17954914 "phosphorylation of yeast RCN, Rcn1, triggers degradation
-  through the SCF(Cdc4)"; "SCF(Cdc4)-dependent degradation required phosphorylation
-  of Rcn1 by Mck1"]; also recovered in PMID:18787112 ("We identified Swi5, Rcn1,
+- Rcn1: [source: PMID:17954914 "phosphorylation of yeast RCN, Rcn1, triggers degradation through the SCF(Cdc4)"] [source: PMID:17954914 "SCF(Cdc4)-dependent degradation required phosphorylation of Rcn1 by Mck1"]; also recovered in PMID:18787112 ("We identified Swi5, Rcn1,
   and Spo74 as substrates of the SCF Cdc4 complex.").
-- Other substrates with rows: Ash1 [PMID:21098119 "ubiquitinated by SCF(Cdc4) in a
-  phosphorylation-dependent manner in vitro"], Ste7 [PMID:23645675 "we demonstrate
-  that SCF(Cdc4) ubiquitinates Ste7 directly"] (signalling output, not shown to be
+- Other substrates with rows: Ash1 [source: PMID:21098119 "ubiquitinated by SCF(Cdc4) in a phosphorylation-dependent manner in vitro"], Ste7 [source: PMID:23645675 "we demonstrate that SCF(Cdc4) ubiquitinates Ste7 directly"] (signalling output, not shown to be
   degradative), Far1 (PMID:11080155), Eco1 (PMID:23314252).
 - Substrates in the literature but not in GOA rows (deep research): Cdc6, Gcn4,
   Tec1, Hst3, Ame1, Cse4 (with Met30). Not proposed as NEW annotations; raised as a

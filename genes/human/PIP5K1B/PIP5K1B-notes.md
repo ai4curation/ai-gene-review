@@ -6,7 +6,7 @@ PIP5K1B encodes phosphatidylinositol 4-phosphate 5-kinase type 1 beta. Its core
 function is phosphorylation of PI4P to PI(4,5)P2/PIP2 at membranes. The original
 human PIP5KI study identified PIP5KIbeta as a type I phosphatidylinositol-4-phosphate
 5-kinase isoform and notes that PIP5Ks synthesize PI(4,5)P2, a key phosphoinositide
-signaling precursor [PMID:8955136 "Type I phosphatidylinositol-4-phosphate 5-kinases are distinct members of this novel lipid kinase family."].
+signaling precursor "Type I phosphatidylinositol-4-phosphate 5-kinases are distinct members of this novel lipid kinase family." (PMID:8955136).
 UniProt summarizes the same core activity as PI4P phosphorylation to form PI(4,5)P2
 [file:human/PIP5K1B/PIP5K1B-uniprot.txt].
 
@@ -23,7 +23,7 @@ The PN mapping marks this group as `no_mapping` because the node is a broad taxo
 container; that means PN membership alone should not be used as evidence. In this
 case, however, the primary ALR paper provides a direct starting point: Rong et al.
 report that clathrin and PI(4,5)P2 regulate ALR
-[PMID:22885770 "Clathrin and phosphatidylinositol-4,5-bisphosphate regulate autophagic lysosome reformation."],
+"Clathrin and phosphatidylinositol-4,5-bisphosphate regulate autophagic lysosome reformation." (PMID:22885770),
 and the article page identifies Figure 3 as "PIP5K1B is required for the initiation
 of ALR" [url:https://www.nature.com/articles/ncb2557].
 

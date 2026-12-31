@@ -41,14 +41,11 @@ publications on human/mouse ATG3 and the reviewed human UniProt record instead.
 
 ### Key literature
 
-- Tanida 2002 [PMID:11825910 "Site-directed mutagenesis revealed that Cys(264) of hApg3p is
-  an authentic active-site cysteine residue"]: human ATG3 is the E2 for LC3/GABARAP/GATE-16.
-- Qiu 2013 [PMID:24186333 "Atg3 likely cycles back and forth between binding to Atg7 for
-  loading with the UBL LC3 and binding to E3 to promote LC3 lipidation"]: E3 contact is
+- Tanida 2002 [source: PMID:11825910 "Site-directed mutagenesis revealed that Cys(264) of hApg3p is an authentic active-site cysteine residue"]: human ATG3 is the E2 for LC3/GABARAP/GATE-16.
+- Qiu 2013 [source: PMID:24186333 "Atg3 likely cycles back and forth between binding to Atg7 for loading with the UBL LC3 and binding to E3 to promote LC3 lipidation"]: E3 contact is
   transient and competitive with E1, which argues against stable membership in the
   ATG12-ATG5-ATG16L1 complex.
-- Radoshevich 2010 [PMID:20723759 "ATG12-ATG3 complex formation requires ATG7 as the E1
-  enzyme and ATG3 autocatalytic activity as the E2"]: ATG3 auto-conjugates ATG12; loss of
+- Radoshevich 2010 [source: PMID:20723759 "ATG12-ATG3 complex formation requires ATG7 as the E1 enzyme and ATG3 autocatalytic activity as the E2"]: ATG3 auto-conjugates ATG12; loss of
   the conjugate causes mitochondrial expansion/fragmentation and resistance to
   mitochondrial cell death, a downstream phenotype rather than ATG3 executing fragmentation.
 - Farnung 2023 [PMID:37252361]: noncanonical LIR required for ATG3~LC3 thioester formation.

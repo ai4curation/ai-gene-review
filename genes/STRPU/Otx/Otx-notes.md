@@ -4,10 +4,7 @@
 
 - UniProt Q26417 (Swiss-Prot, OTX_STRPU, "Homeobox protein OTX", SpOTX) is the
   original SpOtx cDNA (EMBL S76899 / AAB33568) reported by Gan et al. 1995
-  [PMID:7875376 "Here, we characterize a cDNA clone encoding an orthodenticle-related
-  protein from the sea urchin Strongylocentrotus purpuratus. The cDNA, termed SpOtx,
-  has a highly conserved orthodenticle homeobox but otherwise diverges in sequence
-  from its fly and mouse counterparts."]. 371 aa; homeodomain at residues 131-190
+  [source: PMID:7875376 "Here, we characterize a cDNA clone encoding an orthodenticle-related protein from the sea urchin Strongylocentrotus purpuratus. The cDNA, termed SpOtx, has a highly conserved orthodenticle homeobox but otherwise diverges in sequence from its fly and mouse counterparts."]. 371 aa; homeodomain at residues 131-190
   (PROSITE PS50071); paired/bicoid-class (K50) homeodomain; PANTHER PTHR45793 /
   SF5 (id not asserted in the review; see CLAUDE.md on PANTHER labels).
 - The otx gene produces several isoforms. Li et al. 1997 showed two protein forms,
@@ -32,27 +29,17 @@
 ### DNA binding and activator function (Klein lab, 1994-1996)
 
 - Otx-class proteins bind TAATCC/T; the aboral-ectoderm Spec2a enhancer carries
-  several such sites and SpOtx binds them in bandshifts [PMID:7875376
-  "Orthodenticle-related proteins bind with high affinity to DNA containing the
-  sequence motif TAATCC/T. The S. purpuratus aboral ectoderm-specific Spec2a gene
-  has several TAATCC/T sites in its control region, and we provide evidence, using
-  bandshift analysis, that Spec2a may be target gene for SpOtx."].
+  several such sites and SpOtx binds them in bandshifts [source: PMID:7875376 "Orthodenticle-related proteins bind with high affinity to DNA containing the sequence motif TAATCC/T. The S. purpuratus aboral ectoderm-specific Spec2a gene has several TAATCC/T sites in its control region, and we provide evidence, using bandshift analysis, that Spec2a may be target gene for SpOtx."].
 - Three Otx sites in the 188-bp RSR enhancer are needed for activity, and a
   76-bp fragment with two Otx sites suffices for aboral ectoderm expression
-  [PMID:8088441 "Using site-directed mutagenesis, we showed that three Otx consensus
-  binding sites were responsible for the activity of the enhancer, acting in a
-  non-cooperative manner to yield full activity." ... "Bandshift analysis revealed
-  that the Otx sites were able to bind SpOtx, suggesting that this transcription
-  factor mediates positive control at these sites."].
+  [source: PMID:8088441 "Using site-directed mutagenesis, we showed that three Otx consensus binding sites were responsible for the activity of the enhancer, acting in a non-cooperative manner to yield full activity."] [source: PMID:8088441 "Bandshift analysis revealed that the Otx sites were able to bind SpOtx, suggesting that this transcription factor mediates positive control at these sites."].
 - SpOtx has two transactivation domains, and its overexpression phenotype depends
   on them: "These same N-terminal and C-terminal regions were shown to be
   transactivation domains in a yeast transactivation assay, indicating that the
   biological effects of overexpressing SpOtx were due to its action as a
   transcription factor." [PMID:8625836]. Consensus Otx sites fused to basal
   promoters activate reporters in all cell types, with enhanced endomesoderm
-  expression [PMID:11401403 "We show here that consensus Otx binding sites fused to
-  basal promoters are sufficient to activate CAT reporter gene expression in all
-  cell types, although expression in endomesoderm progenitors is enhanced."].
+  expression [source: PMID:11401403 "We show here that consensus Otx binding sites fused to basal promoters are sufficient to activate CAT reporter gene expression in all cell types, although expression in endomesoderm progenitors is enhanced."].
 - Later cis-regulatory work still treats SpOtx as "a broadly distributed
   transcriptional activator" [PMID:15882584], with the oral-ectoderm repressor Gsc
   and the endomesoderm factor GataE competing for the same TAATCC/T elements.
@@ -66,14 +53,10 @@
   micromeres but not in nuclei of mesomeres and macromeres. At later stages of
   development, SpOtx was translocated into nuclei of all cells." [PMID:8952065];
   cytoplasmic retention is proposed to be mediated by an SH3-like interaction with
-  alpha-actinin [PMID:8952065 "A yeast two-hybrid analysis showed a specific
-  interaction between the proline-rich region of SpOtx and a putative SH3 domain of
-  the sea urchin alpha-actinin."]. Gan 1995: "SpOtx protein was found in nuclei of
+  alpha-actinin [source: PMID:8952065 "A yeast two-hybrid analysis showed a specific interaction between the proline-rich region of SpOtx and a putative SH3 domain of the sea urchin alpha-actinin."]. Gan 1995: "SpOtx protein was found in nuclei of
   all cells at both blastula and pluteus stages." [PMID:7875376].
 - The precocious micromere nuclearization is used as one of the three micromere
-  inputs in the skeletogenic GRN [PMID:18413610 "A third micromere-specific
-  anisotropy is the precocious nuclearization in fourth-cleavage micromeres of
-  another maternal transcription factor, Otx (ref. 29 and Fig. S4 )."].
+  inputs in the skeletogenic GRN [source: PMID:18413610 "A third micromere-specific anisotropy is the precocious nuclearization in fourth-cleavage micromeres of another maternal transcription factor, Otx (ref. 29 and Fig. S4 )."].
 
 ### Cell-fate requirement (Li et al. 1999; Mao et al. 1996)
 
@@ -84,48 +67,27 @@
   aboral ectoderm-specific genes and inhibited the formation of endoderm and aboral
   ectoderm cell types." [PMID:10433832]. SpOtx acts downstream of or parallel to
   nuclear beta-catenin and rescues aboral ectoderm (but not endoderm) in
-  C-cadherin embryos [PMID:10433832 "Coexpressing SpOtx with C-cadherin restored
-  aboral ectoderm-specific gene expression and aboral ectoderm morphology, but with
-  C-cadherin present, SpOtx was not sufficient for endoderm formation."].
+  C-cadherin embryos [source: PMID:10433832 "Coexpressing SpOtx with C-cadherin restored aboral ectoderm-specific gene expression and aboral ectoderm morphology, but with C-cadherin present, SpOtx was not sufficient for endoderm formation."].
 - Overexpression converts the embryo to aboral ectoderm: "Eggs injected with SpOtx
   mRNA developed into epithelial balls of aboral ectoderm suggesting that SpOtx
   redirected nonaboral ectoderm cells to an aboral ectoderm fate." [PMID:8625836].
 
 ### Place in the endomesoderm GRN (Davidson lab)
 
-- Micromeres: Otx plus beta-catenin/Tcf activate pmar1 [PMID:18413610 "The pmar1
-  genes are activated by the β-catenin/Tcf transcription complex plus Otx, i.e., by
-  two of the micromere-specific inputs just enumerated ( 25 , 30 )."; PMID:12027443
-  "It is initially activated as soon as the micromeres are formed, in response to Otx
-  and beta-Catenin/Tcf inputs."].
+- Micromeres: Otx plus beta-catenin/Tcf activate pmar1 [source: PMID:18413610 "The pmar1 genes are activated by the β-catenin/Tcf transcription complex plus Otx, i.e., by two of the micromere-specific inputs just enumerated ( 25 , 30 )."] [source: PMID:12027443 "It is initially activated as soon as the micromeres are formed, in response to Otx and beta-Catenin/Tcf inputs."].
 - Endoderm: the otx beta1/2 cis-regulatory module is an AND-logic node requiring
-  Gatae, Otx and Krox(Blimp1) inputs [PMID:15110718 "It requires gatae, otx, and
-  krox inputs, as predicted, and it operates as an "AND" logic processor in that
-  removal of any one of these inputs essentially destroys activity."; "For spatial
-  expression in the endoderm, one particular pair of Gata sites is essential and
-  these function synergistically with an adjacent Otx site."]. Gatae and beta1/2-otx
+  Gatae, Otx and Krox(Blimp1) inputs [source: PMID:15110718 "It requires gatae, otx, and krox inputs, as predicted, and it operates as an AND logic processor in that removal of any one of these inputs essentially destroys activity."] [source: PMID:15110718 "For spatial expression in the endoderm, one particular pair of Gata sites is essential and these function synergistically with an adjacent Otx site."]. Gatae and beta1/2-otx
   cross-regulate in a positive feedback loop that locks down endoderm specification
-  [PMID:17570356 "Of particular interest and importance is the interaction of Gatae
-  factor with the β1/2-otx gene. These two genes cross-regulate, generating a
-  positive feedback loop which serves to lock down the state of endoderm
-  specification"]. Otx directly regulates blimp1b, and provides inputs into foxA and
-  brachyury [PMID:19895806 "Another key function in the early endoderm regulatory
-  network is provided by the homeodomain transcription factor Otx."; "An earlier
-  report showed that Otx directly regulates the expression of blimp1b (Smith et al."
-  ; "Recent results also indicate that Otx provides direct regulatory inputs into the
-  cis-regulatory apparatus of both the foxA and brachyury genes"]. Peter & Davidson
+  [source: PMID:17570356 "Of particular interest and importance is the interaction of Gatae factor with the β1/2-otx gene. These two genes cross-regulate, generating a positive feedback loop which serves to lock down the state of endoderm specification"]. Otx directly regulates blimp1b, and provides inputs into foxA and
+  brachyury [source: PMID:19895806 "Another key function in the early endoderm regulatory network is provided by the homeodomain transcription factor Otx."] [source: PMID:19895806 "An earlier report showed that Otx directly regulates the expression of blimp1b (Smith et al."] [source: PMID:19895806 "Recent results also indicate that Otx provides direct regulatory inputs into the cis-regulatory apparatus of both the foxA and brachyury genes"]. Peter & Davidson
   2011 retain the "positive feedback circuit between blimp1b, otx and gatae"
   [PMID:21623371]. The otx/wnt8/blimp1 subcircuit drives the expanding torus of
   endomesodermal gene expression [source: PMID:19104065 "the blimp1 gene requires inputs from the same Wnt8/Tcf signaling system as well as from another then ubiquitous factor, Otx"] (PMID:17975065). foxa also receives gatae and otx inputs
-  [PMID:17038513 "gatae and otx genes provide input into the pregastrular regulatory
-  system of foxa"].
+  [source: PMID:17038513 "gatae and otx genes provide input into the pregastrular regulatory system of foxa"].
 - endo16: SpOtx is required for endo16 activation in the vegetal plate
-  [PMID:11401403 "Strongylocentrotus purpuratus Otx (SpOtx) is required
-  simultaneously in sea urchin development for the activation of endo16 in the
-  vegetal plate and for the activation of spec2a in the aboral ectoderm."].
+  [source: PMID:11401403 "Strongylocentrotus purpuratus Otx (SpOtx) is required simultaneously in sea urchin development for the activation of endo16 in the vegetal plate and for the activation of spec2a in the aboral ectoderm."].
 - Oral ectoderm / ciliated band: otx-beta1/2 is among the nodal-independent early
-  oral ectoderm genes and later a ciliated band gene [PMID:19268450 "These are the
-  early oral ectoderm and later ciliated band genes hnf6 and otxβ1/2"].
+  oral ectoderm genes and later a ciliated band gene [source: PMID:19268450 "These are the early oral ectoderm and later ciliated band genes hnf6 and otxβ1/2"].
 - Morpholino perturbation of otx is confounded by the isoforms: "The perturbation
   of Otx expression by morpholinos is complicated by the fact that otx is expressed
   in various splice isoforms (Li et al." [PMID:19895806]; a homeodomain-exon

@@ -11,21 +11,11 @@ GOA rows were reviewed against the cached abstracts or full texts.
 Key evidence:
 
 - Ffh and 4.5S RNA form a ribonucleoprotein resembling mammalian SRP
-  [PMID:1701272, "An antiserum to Ffh precipitated 4.5S RNA from E. coli
-  extracts, implying that the two molecules reside in a complex"].
-- The particle recognizes signal sequences on nascent chains [PMID:1279430,
-  "Here we show that the P48/4.5S RNA ribonucleoprotein complex interacts
-  specifically with the signal sequence of a nascent secretory protein and
-  therefore is a signal recognition particle."].
-- Ffh is required for protein export [PMID:1331806, "Results of depletion
-  experiments indicate that Ffh is important in protein translocation"].
-- Ffh is a GTPase needed in vivo [PMID:7612669, "These results demonstrate that
-  the GTPase activity of the Ffh protein is required for proper function of the
-  protein in vivo"], reciprocally activated with FtsY [PMID:11735405, "both Ffh
-  and FtsY act as GTPase activating proteins for one another"].
-- SRP also binds the heat-shock sigma factor [PMID:24358019, "We show that SRP
-  preferentially binds to WTσ32 compared to a mutant σ32 with a defective
-  homeostatic control region"].
+  [source: PMID:1701272 "An antiserum to Ffh precipitated 4.5S RNA from E. coli extracts, implying that the two molecules reside in a complex"].
+- The particle recognizes signal sequences on nascent chains [source: PMID:1279430 "Here we show that the P48/4.5S RNA ribonucleoprotein complex interacts specifically with the signal sequence of a nascent secretory protein and therefore is a signal recognition particle."].
+- Ffh is required for protein export [source: PMID:1331806 "Results of depletion experiments indicate that Ffh is important in protein translocation"].
+- Ffh is a GTPase needed in vivo [source: PMID:7612669 "These results demonstrate that the GTPase activity of the Ffh protein is required for proper function of the protein in vivo"], reciprocally activated with FtsY [source: PMID:11735405 "both Ffh and FtsY act as GTPase activating proteins for one another"].
+- SRP also binds the heat-shock sigma factor [source: PMID:24358019 "We show that SRP preferentially binds to WTσ32 compared to a mutant σ32 with a defective homeostatic control region"].
 
 ## 2026-11-03
 

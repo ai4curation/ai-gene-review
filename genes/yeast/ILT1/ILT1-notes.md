@@ -7,8 +7,7 @@ SGD **S000002497**. SGD qualifier: **Verified** ORF.
 ## Identity / provenance
 
 - ILT1 is the SGD standard name assigned in 2018 by Higgins et al.
-  [PMID:30045857 "we identified SGE1 ... and a previously uncharacterized gene that we named ionic
-  liquid tolerance 1 (ILT1), which encodes a predicted membrane protein"].
+  [source: PMID:30045857 "we identified SGE1 ... and a previously uncharacterized gene that we named ionic liquid tolerance 1 (ILT1), which encodes a predicted membrane protein"].
 - SGD one-line description: "Protein of unknown function; deletion confers sensitivity to cationic
   compounds; green fluorescent protein (GFP)-fusion protein localizes to the plasma membrane."
 - UniProt name: "Uncharacterized membrane protein YDR090C". Evidence level PE 1 (protein level).
@@ -17,8 +16,7 @@ SGD **S000002497**. SGD qualifier: **Verified** ORF.
 
 - 310 aa multi-pass membrane protein. UniProt models 6 TRANSMEM helices (topology from
   PubMed:12524434 / PubMed:16847258 C-terminal reporter-fusion topology studies); Higgins 2018
-  cite a 7-transmembrane-helix prediction [PMID:30045857 "ILT1 encodes a membrane protein with
-  seven transmembrane helices"]. Either way it is a polytopic ~6–7 TM integral membrane protein.
+  cite a 7-transmembrane-helix prediction [source: PMID:30045857 "ILT1 encodes a membrane protein with seven transmembrane helices"]. Either way it is a polytopic ~6–7 TM integral membrane protein.
 - **PQ-loop repeats**: UniProt annotates two PQ-loop domains (residues 5..69 and 138..194). Pfam
   PF04193 (PQ-loop), InterPro IPR006603 (PQ-loop_rpt), SMART SM00679 (CTNS, ×2). The PQ-loop /
   "MtN3/saliva" fold is a duplicated 3-TM unit typical of SWEET-like and PQ-loop transporters/
@@ -54,8 +52,7 @@ Two concrete conflicts with the family-level IBA inference:
 1. **Location.** ILT1 is experimentally at the **plasma membrane**, not the vacuolar membrane:
    - Huh et al. GFP localization (IDA:SGD; UniProt SUBCELLULAR LOCATION "Cell membrane
      {ECO:0000269|PubMed:14562095}").
-   - Higgins et al. Ilt1-GFP [PMID:30045857 "both Sge1PLL-GFP and Ilt1-GFP fusion proteins
-     localized to the plasma membrane"]. So the IBA GO:0005774 *vacuolar membrane* term conflicts
+   - Higgins et al. Ilt1-GFP [source: PMID:30045857 "both Sge1PLL-GFP and Ilt1-GFP fusion proteins localized to the plasma membrane"]. So the IBA GO:0005774 *vacuolar membrane* term conflicts
      with two independent experimental plasma-membrane localizations.
 2. **Process.** The only characterized phenotype is **cationic-toxin tolerance** at the cell
    surface, not intracellular/vacuolar amino-acid homeostasis.
@@ -68,24 +65,16 @@ supported for ILT1 and are in fact contradicted (location).
 ## Experimental knowledge (KNOWN) — all from Higgins et al. 2018 (PMID:30045857, full text)
 
 - **Deletion phenotype:** `ydr090cΔ` shows reduced growth at a subtoxic 31 mM [C2C1im]Cl (imidazolium
-  ionic liquid) [PMID:30045857 "only ydr090cΔ displayed reduced growth in medium with a subtoxic
-  31 mM [C2C1im]Cl concentration compared to medium without IIL"]. Basis for the standard-name
+  ionic liquid) [source: PMID:30045857 "only ydr090cΔ displayed reduced growth in medium with a subtoxic 31 mM [C2C1im]Cl concentration compared to medium without IIL"]. Basis for the standard-name
   assignment ILT1.
 - **Complementation / gain of function:** plasmid ILT1 rescues the `ilt1Δ` growth defect in
-  [C2C1im]Cl in the BY (S288c-derived) background [PMID:30045857 "The BY ilt1Δ strain transformed
-  with the empty control vector grew significantly slower than the deletion strain complemented
-  with the ILT1 sequence"]; extra copies increase tolerance.
+  [C2C1im]Cl in the BY (S288c-derived) background [source: PMID:30045857 "The BY ilt1Δ strain transformed with the empty control vector grew significantly slower than the deletion strain complemented with the ILT1 sequence"]; extra copies increase tolerance.
 - **Broader cationic-toxin tolerance:** `ilt1Δ` is sensitive to the cationic dye crystal violet
-  (CV) and to [C4C1im]Cl [PMID:30045857 "ILT1 functions in tolerance to a range of cationic toxins
-  in the BY strain background"].
-- **Localization:** Ilt1-GFP at the plasma membrane [PMID:30045857 "both Sge1PLL-GFP and Ilt1-GFP
-  fusion proteins localized to the plasma membrane"].
-- **Independent of SGE1:** ILT1 acts independently of the SGE1 efflux pump [PMID:30045857 "This
-  indicated that sge1PLL function does not require ILT1 for IIL tolerance in the BY strain
-  background"].
+  (CV) and to [C4C1im]Cl [source: PMID:30045857 "ILT1 functions in tolerance to a range of cationic toxins in the BY strain background"].
+- **Localization:** Ilt1-GFP at the plasma membrane [source: PMID:30045857 "both Sge1PLL-GFP and Ilt1-GFP fusion proteins localized to the plasma membrane"].
+- **Independent of SGE1:** ILT1 acts independently of the SGE1 efflux pump [source: PMID:30045857 "This indicated that sge1PLL function does not require ILT1 for IIL tolerance in the BY strain background"].
 - **Strain-specific effect:** no ILT1 requirement in the 378 background (which carries the tolerant
-  SGE1PLL allele) [PMID:30045857 "no significant differences in cell growth were seen between 378
-  ilt1Δ/ilt1Δ mutants ... suggesting that ILT1 has strain-specific functions"].
+  SGE1PLL allele) [source: PMID:30045857 "no significant differences in cell growth were seen between 378 ilt1Δ/ilt1Δ mutants ... suggesting that ILT1 has strain-specific functions"].
 - **PTMs (UniProt large-scale):** Phospho-Ser229 (PubMed:17330950, 19779198); predicted N-glyco at
   N251, N259.
 

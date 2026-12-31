@@ -27,10 +27,10 @@ protein localizes to **photoreceptor inner segments**.
 
 ### Enzymatic function / substrate specificity
 
-- [file:human/RDH12/RDH12-uniprot.txt "Retinoids dehydrogenase/reductase with a clear preference for"] and the
+- [source: file:human/RDH12/RDH12-uniprot.txt "Retinoids dehydrogenase/reductase with a clear preference for"] and the
   continuation "NADP. Displays high activity towards 9-cis, 11-cis and all-trans-" retinal
   (UniProt FUNCTION comment; lines wrapped with `CC` prefix so not a single grep-able span).
-- [file:human/RDH12/RDH12-uniprot.txt "EC=1.1.1.300"] with the catalytic-activity Rhea reaction
+- [source: file:human/RDH12/RDH12-uniprot.txt "EC=1.1.1.300"] with the catalytic-activity Rhea reaction
   "all-trans-retinol + NADP(+) = all-trans-retinal + NADPH".
 - [source: PMID:12226107 "Members of the short chain alcohol dehydrogenase/reductase superfamily catalyze the transformation of retinol to retinal"] — establishes RDH12 as an SDR retinol dehydrogenase.
 - [source: PMID:12226107 "three enzymes from a novel subfamily of four retinol dehydrogenases (RDH11-14) that display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols with C(15) pro-R specificity"] — dual (all-trans/cis) substrate specificity; source of the IDA MF annotations.
@@ -41,23 +41,23 @@ protein localizes to **photoreceptor inner segments**.
 ### Aldehyde detoxification (BP: cellular detoxification of aldehyde)
 
 - [source: PMID:19686838 "We conclude that in mouse retina RDH12 reduces 4-HNE to a nontoxic alcohol, protecting cellular macromolecules against oxidative modification and protecting photoreceptors from light-induced apoptosis"] — IDA support for GO:0110095.
-- [PMID:19686838 "we found that light-induced production of 4-HNE co-localized with RDH11 and RDH12 in mouse photoreceptors"] — inner-segment localization of activity.
+- [source: PMID:19686838 "we found that light-induced production of 4-HNE co-localized with RDH11 and RDH12 in mouse photoreceptors"] — inner-segment localization of activity.
 - [source: PMID:15865448 "at saturating concentrations of peroxidic aldehydes in the cells undergoing oxidative stress, for example, photoreceptors, RDH12 might also play a role in detoxification of lipid peroxidation products"].
 
 ### Localization
 
-- [file:human/RDH12/RDH12-uniprot.txt "Endoplasmic reticulum membrane"] (SUBCELLULAR LOCATION, ECO:0000269|PubMed:15865448) — EXP support for GO:0005789.
-- [PMID:19686838 "a microsomal retinoid dehydrogenase/reductase (RDH) located in photoreceptor inner segments"] — photoreceptor inner segment localization (mouse ortholog basis for the ISS/IEA human annotations).
+- [source: file:human/RDH12/RDH12-uniprot.txt "Endoplasmic reticulum membrane"] (SUBCELLULAR LOCATION, ECO:0000269|PubMed:15865448) — EXP support for GO:0005789.
+- [source: PMID:19686838 "a microsomal retinoid dehydrogenase/reductase (RDH) located in photoreceptor inner segments"] — photoreceptor inner segment localization (mouse ortholog basis for the ISS/IEA human annotations).
 
 ### Visual cycle role (indirect/auxiliary)
 
-- [PMID:19686838 "As both RDH11 and RDH12 are located in photoreceptor inner segments, and their loss-of-function in knockout mice does not limit chromophore synthesis, their contribution to visual cycle activity per se is likely to be indirect"] — RDH12's role in vision is auxiliary; supports KEEP_AS_NON_CORE for "visual perception".
+- [source: PMID:19686838 "As both RDH11 and RDH12 are located in photoreceptor inner segments, and their loss-of-function in knockout mice does not limit chromophore synthesis, their contribution to visual cycle activity per se is likely to be indirect"] — RDH12's role in vision is auxiliary; supports KEEP_AS_NON_CORE for "visual perception".
 - [source: PMID:12226107 "photoreceptor RDH12 could be involved in the production of 11-cis-retinal from 11-cis-retinol during regeneration of the cone visual pigments"] — proposed (not proven) visual-cycle role.
 
 ### Disease
 
-- [file:human/RDH12/RDH12-uniprot.txt "Leber congenital amaurosis 13 (LCA13)"] and
-  [file:human/RDH12/RDH12-uniprot.txt "Retinitis pigmentosa 53 (RP53)"] — DISEASE comments (ECO:0000269 experimental variant references).
+- [source: file:human/RDH12/RDH12-uniprot.txt "Leber congenital amaurosis 13 (LCA13)"] and
+  [source: file:human/RDH12/RDH12-uniprot.txt "Retinitis pigmentosa 53 (RP53)"] — DISEASE comments (ECO:0000269 experimental variant references).
 - Reactome R-HSA-2466861 "Defective RDH12 does not reduce atRAL to atROL" links loss-of-function variants (Y226C, H151N, A126V etc.) to LCA13/RP53.
 
 ## Protein-binding (IPI) annotations

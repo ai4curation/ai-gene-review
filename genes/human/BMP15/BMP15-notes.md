@@ -8,12 +8,9 @@ TGF-beta superfamily). Mirrors the TGFB1 worked example and LIGANDS_IN_SIGNALING
 ## What BMP15 is
 Oocyte-secreted member of the TGF-beta superfamily, the paralog/partner of GDF9.
 - Cloned as an X-linked oocyte-expressed BMP, closely related to GDF9
-  [PMID:9849956 "mouse Bmp15 is expressed specifically in the oocyte beginning at the one-layer
-  primary follicle stage and continuing through ovulation"; "BMP-15 is most closely related to
-  and shares a coincident expression pattern with the mouse growth/differentiation factor 9
-  (GDF-9) gene that is essential for female fertility"].
+  [source: PMID:9849956 "mouse Bmp15 is expressed specifically in the oocyte beginning at the one-layer primary follicle stage and continuing through ovulation"] [source: PMID:9849956 "BMP-15 is most closely related to and shares a coincident expression pattern with the mouse growth/differentiation factor 9 (GDF-9) gene that is essential for female fertility"].
 - UniProt FUNCTION: [source: file:human/BMP15/BMP15-uniprot.txt "Oocyte-specific growth/differentiation factor that stimulates folliculogenesis and granulosa cell (GC) growth"].
-- UniProt SUBCELLULAR LOCATION: [file:human/BMP15/BMP15-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
+- UniProt SUBCELLULAR LOCATION: [source: file:human/BMP15/BMP15-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
 - Unusual among the family: the mature peptide lacks the cysteine that forms the inter-chain
   covalent dimer, so BMP15 forms a non-covalent homodimer (UniProt SUBUNIT: "Homodimer. But, in
   contrast to other members of this family, cannot be disulfide-linked").
@@ -22,9 +19,7 @@ Oocyte-secreted member of the TGF-beta superfamily, the paralog/partner of GDF9.
 BMP15 acts as a receptor ligand / cytokine, binding BMP type I (BMPR1B/ALK6) and type II (BMPR2)
 serine/threonine-kinase receptors on granulosa cells and activating the SMAD1/5/8 branch.
 - Functional cross-species oocyte/GC cocultures tie BMP15 bioactivity to BMPR1B, BMPR2 and
-  SMAD1/5/8: [PMID:30698706 "lower Bmpr1b and Bmpr2 mRNA expression levels, and higher SMAD1/5/8
-  protein levels"; "red deer GC proliferation is likely to be mainly regulated by BMP15 in vivo
-  with only red deer oocytes capable of altering SMAD1/5/8 and pSMAD2/3 levels"].
+  SMAD1/5/8: [source: PMID:30698706 "lower Bmpr1b and Bmpr2 mRNA expression levels, and higher SMAD1/5/8 protein levels"] [source: PMID:30698706 "red deer GC proliferation is likely to be mainly regulated by BMP15 in vivo with only red deer oocytes capable of altering SMAD1/5/8 and pSMAD2/3 levels"].
 - Post-translational modification of the recombinant human mature protein (basis of UniProt
   FUNCTION ECO:0000269|PubMed:18227435): pyroglutamate at Gln268, phospho-Ser273, O-glycosylation
   Thr277; migrates as P16/P17; homodimer.
@@ -32,14 +27,10 @@ serine/threonine-kinase receptors on granulosa cells and activating the SMAD1/5/
 ## Partnership with GDF9 ("cumulin")
 BMP15 and GDF9 are co-expressed oocyte factors; GDF9:BMP15 can form the heterodimer "cumulin",
 and their intrafollicular ratio is species-specific and correlates with ovulation rate / litter size.
-- [PMID:21970812 "the ratio of GDF9:BMP15 mRNA is species-specific across a wide range of
-  ovulation-rate phenotypes"].
-- [PMID:30698706 "the ratio of GDF9: BMP15 in the intrafollicular milieu is directly correlated
-  with litter size"].
+- [source: PMID:21970812 "the ratio of GDF9:BMP15 mRNA is species-specific across a wide range of ovulation-rate phenotypes"].
+- [source: PMID:30698706 "the ratio of GDF9: BMP15 in the intrafollicular milieu is directly correlated with litter size"].
 - Molecular-forms study incl. the human BMP15:GDF9 heterodimer cumulin:
-  [PMID:28733348 "a human (h) BMP15:GDF9 heterodimer (cumulin)"; "a model is proposed to
-  illustrate how the monomeric forms of BMP15 and GDF9 may interact with their type II and type I
-  cell-surface receptors to initiate the synergistic actions of these growth factors"].
+  [source: PMID:28733348 "a human (h) BMP15:GDF9 heterodimer (cumulin)"] [source: PMID:28733348 "a model is proposed to illustrate how the monomeric forms of BMP15 and GDF9 may interact with their type II and type I cell-surface receptors to initiate the synergistic actions of these growth factors"].
 Flagged to coordinator: GDF9 is reviewed in the same batch; note the cumulin partnership in
 suggested_questions (done).
 

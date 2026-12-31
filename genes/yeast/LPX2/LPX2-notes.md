@@ -15,24 +15,17 @@ UniProt: **P35736** (YKF0_YEAST); systematic name **YKL050C**; SGD standard name
 
 - **Name / proposed function.** SGD name "LPX2" = "**Lipase of PeroXisomes 2**"
   [SGD name_description: "Lipase of PeroXisomes"]. Proposed in the peroxisome-proteome
-  paper Yifrach et al. 2022 [PMID:36164978, "The identification of Ykl050c as a peroxisomal
-  matrix protein (Fig 2D) alongside our lipidomic results and its clear lipase activity as
-  previously reported (Ploier et al, 2013) propose that Ykl050c is an additional newly
-  identified peroxisomal lipase, hence we named Ykl050c, Lpx2 (Lipase of Peroxisomes 2)."].
+  paper Yifrach et al. 2022 [source: PMID:36164978 "The identification of Ykl050c as a peroxisomal matrix protein (Fig 2D) alongside our lipidomic results and its clear lipase activity as previously reported (Ploier et al, 2013) propose that Ykl050c is an additional newly identified peroxisomal lipase, hence we named Ykl050c, Lpx2 (Lipase of Peroxisomes 2)."].
 
 - **Localization: peroxisomal matrix (experimental).** Yifrach 2022 place Ykl050c in the
-  peroxi-ome as a matrix protein [PMID:36164978, "Our work uncovers also Ykl050c as part of
-  the peroxi‐ome ..."; "The identification of Ykl050c as a peroxisomal matrix protein
-  (Fig 2D)"]. This is the basis of the GOA **GO:0005777 peroxisome IDA (SGD, PMID:36164978)**
+  peroxi-ome as a matrix protein [source: PMID:36164978 "Our work uncovers also Ykl050c as part of the peroxi‐ome ..."] [source: PMID:36164978 "The identification of Ykl050c as a peroxisomal matrix protein (Fig 2D)"]. This is the basis of the GOA **GO:0005777 peroxisome IDA (SGD, PMID:36164978)**
   annotation. SGD adds that "peroxisomal, nuclear and cytosolic localization is dependent on
   the presence of oleate" [SGD locus description] — i.e. localization is condition-dependent
   (oleate = peroxisome-inducing carbon source).
 
 - **Lipidomic phenotype of the deletion.** Δykl050c had the single largest effect on the
   yeast lipidome in glucose medium, specifically an **increase in lyso-phosphatidylglycerol
-  (LPG)** [PMID:36164978, "Δykl050c shows the most significant change in glucose conditions,
-  with an increase of LPG lipids." ; "This strain showed significantly higher levels of
-  lyso‐phosphatidylglycerol (LPG; Fig 4F)."]. This is a genetic/phenotypic association, not a
+  (LPG)** [source: PMID:36164978 "Δykl050c shows the most significant change in glucose conditions, with an increase of LPG lipids."] [source: PMID:36164978 "This strain showed significantly higher levels of lyso‐phosphatidylglycerol (LPG; Fig 4F)."]. This is a genetic/phenotypic association, not a
   direct enzymatic assignment.
 
 - **Reported lipase activity.** Yifrach 2022 attribute "clear lipase activity" of Ykl050c to
@@ -158,4 +151,4 @@ UniProt: **P35736** (YKF0_YEAST); systematic name **YKL050C**; SGD standard name
 
 - `existing_annotations[2]` GO:0008150 biological_process (ND) may be stale. Yifrach et al. 2022 [PMID:36164978] report that the ykl050c (LPX2) deletion causes the largest lipidome change in glucose medium, an increase in lyso-phosphatidylglycerol, which is a mutant phenotype in this species tied to a specific process (glycerophospholipid metabolism). A curator should decide whether this supports a process annotation; the row action is unchanged.
 
-- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:36164978 gives one lipidome readout from a ten-mutant survey [PMID:36164978 "Δykl050c shows the most significant change in glucose conditions, with an increase of LPG lipids."] and no step that LPX2 performs; SGD took only peroxisome IDA from it.
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:36164978 gives one lipidome readout from a ten-mutant survey [source: PMID:36164978 "Δykl050c shows the most significant change in glucose conditions, with an increase of LPG lipids."] and no step that LPX2 performs; SGD took only peroxisome IDA from it.

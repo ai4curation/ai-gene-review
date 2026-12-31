@@ -18,15 +18,15 @@ Mechanism of activation: both alpha and beta are phosphorylated by cAMP-dependen
 protein kinase (PKA); this, together with Ca2+ sensing by the delta (calmodulin)
 subunit, relieves autoinhibition of the catalytic gamma subunit, so PhK phosphorylates
 glycogen phosphorylase (b → a) and triggers glycogenolysis.
-[PMID:25051373 "the γ-subunit possesses enzymatic activity that is tightly regulated by the other three regulatory subunits"]
-[PMID:25051373 "cAMP levels that stimulate protein kinase A (PKA) to phosphorylate the α- and β-subunits (PHKA and PHKB)"]
+[source: PMID:25051373 "the γ-subunit possesses enzymatic activity that is tightly regulated by the other three regulatory subunits"]
+[source: PMID:25051373 "cAMP levels that stimulate protein kinase A (PKA) to phosphorylate the α- and β-subunits (PHKA and PHKB)"]
 
 Cryo-EM of human muscle PhK (Yang et al 2024) shows the beta subunit forms the central
 β4 scaffold connecting the four αβγδ modules, has a glucoamylase-like fold but NO enzyme
 activity, and contains an ADP-binding pocket that allosterically enhances PhK activity.
-[PMID:38548794 "The α- and β-subunits possess glucoamylase-like domains, but exhibit no detectable enzyme activities"]
-[PMID:38548794 "wherein four αβγδ modules are connected by the central β4 scaffold"]
-[PMID:38548794 "We also reveal an ADP-binding pocket in the β-subunit, which plays a role in allosterically enhancing PhK activity"]
+[source: PMID:38548794 "The α- and β-subunits possess glucoamylase-like domains, but exhibit no detectable enzyme activities"]
+[source: PMID:38548794 "wherein four αβγδ modules are connected by the central β4 scaffold"]
+[source: PMID:38548794 "We also reveal an ADP-binding pocket in the β-subunit, which plays a role in allosterically enhancing PhK activity"]
 
 PHKB's own molecular role is regulatory/structural. It is NOT catalytic. Any
 GO:0004689 phosphorylase kinase activity attributable to PHKB reflects the holoenzyme
@@ -47,7 +47,7 @@ inference and is at most a secondary/contributory MF.
 ## Disease
 GSD IXb / GSD9B (MIM:261750): autosomal-recessive liver + muscle phosphorylase kinase
 deficiency, generally mild, clinical improvement with age.
-[PMID:9402963 "liver glycogenosis caused by Phk deficiency"]
+[source: PMID:9402963 "liver glycogenosis caused by Phk deficiency"]
 UniProt: mild phenotype attributed to an "incomplete holoenzyme that lacks the beta
 subunit, but that may possess residual activity".
 

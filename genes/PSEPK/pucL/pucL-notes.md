@@ -4,9 +4,7 @@
 
 - Q88F12 has exact OHCU-decarboxylase support from the curated family
   signatures: the NCBIfam HMM TIGR03164 (UHCUDC) and InterPro family IPR017580
-  [file:PSEPK/pucL/pucL-uniprot.txt "NCBIfam; TIGR03164; UHCUDC; 1.";
-  file:PSEPK/pucL/pucL-uniprot.txt "InterPro; IPR017580;
-  OHCU_decarboxylase-1."]. The reaction itself (RHEA:26301, EC 4.1.1.97) is
+  [source: file:PSEPK/pucL/pucL-uniprot.txt "NCBIfam; TIGR03164; UHCUDC; 1."] [source: file:PSEPK/pucL/pucL-uniprot.txt "InterPro; IPR017580; OHCU_decarboxylase-1."]. The reaction itself (RHEA:26301, EC 4.1.1.97) is
   stated in the UniProt record but only with ARBA evidence, so it records the
   chemistry and is not counted as support; PMID:26349049 establishes the
   decarboxylation of OHCU to allantoin as the pathway's third step
@@ -14,8 +12,7 @@
 - GO:0019628 and GO:0051997 are core. GO:0000255 is retained as non-core
   product-level context because PucL forms allantoin but is specifically the
   terminal OHCU-decarboxylation step of urate catabolism
-  [file:PSEPK/pucL/pucL-uniprot.txt "Purine metabolism; urate degradation;
-  (S)-allantoin from urate: step 3/3"].
+  [source: file:PSEPK/pucL/pucL-uniprot.txt "Purine metabolism; urate degradation; (S)-allantoin from urate: step 3/3"].
 - The OpenScientist report independently recovers the exact OHCU-decarboxylase
   role and explicitly says the target lacks a direct experimental study. Its
   homolog-derived cytoplasmic, homodimeric, and His73 claims remain hypotheses.

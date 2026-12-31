@@ -11,11 +11,11 @@ and the cached publications in `publications/`, most of which are abstract-only.
 
 ## Function
 
-- Thiocarboxylate carrier [PMID:17223713 "which in its active form contains a transferrable sulfur in the form of a thiocarboxylate group"].
+- Thiocarboxylate carrier [source: PMID:17223713 "which in its active form contains a transferrable sulfur in the form of a thiocarboxylate group"].
 - Shuttles between MoeB (adenylation) and MoaE (MPT synthase) complexes
-  [PMID:17223713 "MoaD cycles between two different heterotetrameric complexes, one with MoaE to form MPT synthase and the other with MoeB"].
+  [source: PMID:17223713 "MoaD cycles between two different heterotetrameric complexes, one with MoaE to form MPT synthase and the other with MoeB"].
 - MoeB forms MoaD-AMP; a sulfurtransferase then makes the thiocarboxylate
-  [PMID:11713534 "Subsequently, a sulphurtransferase converts the MoaD acyl-adenylate to a thiocarboxylate that acts as the sulphur donor during Moco biosynthesis."].
+  [source: PMID:11713534 "Subsequently, a sulphurtransferase converts the MoaD acyl-adenylate to a thiocarboxylate that acts as the sulphur donor during Moco biosynthesis."].
   UniProt PTM line credits IscS.
 
 ## Curation decisions

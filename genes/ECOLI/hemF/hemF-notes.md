@@ -9,17 +9,11 @@
 
 ## Evidence
 
-- Cloned by complementation of yeast HEM13 [PMID:8300522 "Here we report the cloning of the hemF
-  gene, encoding the aerobic coproporphyrinogen III oxidase from Escherichia coli, by functional
-  complementation of a Saccharomyces cerevisiae HEM13 mutant."].
-- Enzymology [PMID:12975365 "Molecular oxygen is essential for the enzymatic reaction."]; Mn
-  restores activity after chelation [PMID:12975365 "Only the addition of manganese fully restored
-  coproporphyrinogen III oxidase activity."]. Abstract only.
-- Dimer [PMID:13129604 "behaved as a compact shaped dimer"].
-- OxyR induction and requirement during H2O2 stress [PMID:25664592 "These data all indicate that
-  during H2O2 stress the induced mangano-enzyme HemF becomes the critical coproporphyrinogen III
-  oxidase."]. Either HemF or HemN suffices in unstressed aerobic cells [PMID:25664592 "Both of the
-  ΔhemF and ΔhemN single mutants were able to grow at normal rates in the presence of oxygen"].
+- Cloned by complementation of yeast HEM13 [source: PMID:8300522 "Here we report the cloning of the hemF gene, encoding the aerobic coproporphyrinogen III oxidase from Escherichia coli, by functional complementation of a Saccharomyces cerevisiae HEM13 mutant."].
+- Enzymology [source: PMID:12975365 "Molecular oxygen is essential for the enzymatic reaction."]; Mn
+  restores activity after chelation [source: PMID:12975365 "Only the addition of manganese fully restored coproporphyrinogen III oxidase activity."]. Abstract only.
+- Dimer [source: PMID:13129604 "behaved as a compact shaped dimer"].
+- OxyR induction and requirement during H2O2 stress [source: PMID:25664592 "These data all indicate that during H2O2 stress the induced mangano-enzyme HemF becomes the critical coproporphyrinogen III oxidase."]. Either HemF or HemN suffices in unstressed aerobic cells [source: PMID:25664592 "Both of the ΔhemF and ΔhemN single mutants were able to grow at normal rates in the presence of oxygen"].
 
 ## Decisions
 

@@ -5,8 +5,7 @@
 - `just fetch-gene rat Capn3` resolved UniProt P16259 (CAN3_RAT; RGD:2269; GeneID 29155), 105 GOA rows.
 - No deep-research API: literature work in `Capn3-deep-research-manual.md`.
 - Full text read: PMID:20460380 (Na+-dependent autolysis; uses partially purified rat wild-type p94
-  [PMID:20460380 "When the incubations were carried out with both ions at varying concentrations using WT
-  p94 partially purified from rat GC"]), PMID:37298357 (rat and human muscle; Na+ effect only without K+),
+  [source: PMID:20460380 "When the incubations were carried out with both ions at varying concentrations using WT p94 partially purified from rat GC"]), PMID:37298357 (rat and human muscle; Na+ effect only without K+),
   PMID:21295580 (mouse C129S knock-in, non-proteolytic SR role).
 - Abstract only: PMID:18676612, PMID:19144634, PMID:14506720, PMID:12663060, PMID:11904300,
   PMID:15726428, PMID:20139084, PMID:15138196. PMC full text for 18676612 and 19144634 could not be
@@ -22,8 +21,7 @@
 ## Decisions worth flagging
 
 - Programmed cell death (mouse IDA PMID:20460380, rat ISO): the paper mentions apoptosis only in its
-  introduction [PMID:20460380 "regulate various cellular functions, such as signal transduction,
-  autophagy, and apoptosis"]. Marked over-annotated; recorded a WRONG_TERM CHECK source defect against
+  introduction [source: PMID:20460380 "regulate various cellular functions, such as signal transduction, autophagy, and apoptosis"]. Marked over-annotated; recorded a WRONG_TERM CHECK source defect against
   the UniProt mouse row.
 - Positive regulation of satellite cell activation (mouse IDA PMID:20139084): the paper shows CAPN3
   promoting the quiescent reserve-cell pool, the opposite direction to activation. Modified to

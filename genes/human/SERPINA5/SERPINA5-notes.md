@@ -94,11 +94,7 @@ than overwritten, because the two claims are not the same claim.
   is independent of `GO:0051918`: neither entails the other, verified against the ontology,
   so the retarget was a substitution rather than a generalisation.
 - **Human evidence**, not just the curated statement. The attached reference measured it:
-  in two men whose PCI is functionally inactive, [PMID:10340997 "In contrast, uPA and tPA
-  proteolytic activities in these two samples were 20-60-fold higher than that from normal
-  volunteers."] and [PMID:10340997 "Similarly, >90% of PCI-tPA complex was formed after 30
-  min of heparin stimulation in normal seminal plasma but no response was observed in the
-  two patient samples."] Loss of the inhibitor raises activator activity, measured in
+  in two men whose PCI is functionally inactive, [source: PMID:10340997 "In contrast, uPA and tPA proteolytic activities in these two samples were 20-60-fold higher than that from normal volunteers."] and [source: PMID:10340997 "Similarly, >90% of PCI-tPA complex was formed after 30 min of heparin stimulation in normal seminal plasma but no response was observed in the two patient samples."] Loss of the inhibitor raises activator activity, measured in
   humans.
 
 **Deliberately not proposed: a coagulation term.** PCI's coagulation effects point both

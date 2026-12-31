@@ -19,7 +19,7 @@ All original annotation payloads and row order are preserved. Focused validation
 
 Audit only; the existing review was not rewritten. The seed paper PMID:10613872 has
 cached full text, which reports both a native knockout and purified-enzyme assays
-[PMID:10613872 "Insertional knockout mutation of P. aeruginosa cysH produced cysteine auxotrophy, indicating its role in sulfate assimilation."].
+[source: PMID:10613872 "Insertional knockout mutation of P. aeruginosa cysH produced cysteine auxotrophy, indicating its role in sulfate assimilation."].
 
 Seeds of PTN008207357 for GO:0000103 (`.cache/paint/IBD.gaf`, column 8): AT1G62180 (APR2,
 P92981), AT4G04610 (APR1, P92979), AT4G21990 (APR3, P92980) and O05927 (this gene).

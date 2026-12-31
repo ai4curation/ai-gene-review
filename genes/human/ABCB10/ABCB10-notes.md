@@ -19,7 +19,7 @@ and the same paper shows directly why:
 
 > [source: PMID:28808058 "demonstrating that reductions in Abcb10 do not affect ALA export from mitochondria and indicating that Abcb10 does not transport ALA."]
 
-The actual substrate is **biliverdin** — [PMID:34011630, "ABCB10 exports mitochondrial biliverdin, driving metabolic maladaptation in obesity."]
+The actual substrate is **biliverdin** — "ABCB10 exports mitochondrial biliverdin, driving metabolic maladaptation in obesity." (PMID:34011630)
 
 So ABCB10's effect on heme biosynthesis is real but **indirect**: its ATPase activity is required
 for hemoglobinization, and loss of it represses the heme-biosynthesis transcriptional programme

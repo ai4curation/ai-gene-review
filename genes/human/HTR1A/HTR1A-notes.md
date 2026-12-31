@@ -12,11 +12,9 @@ Sources read:
 - Reactome R-HSA-9648268, R-HSA-9693347, R-HSA-9693478 not cached (reactome.org blocked); titles stay TODO.
 
 Key findings:
-- Core: Gi/o-coupled serotonin receptor inhibiting adenylyl cyclase [PMID:1330092 "5-HT1A agonists strongly inhibited
-  nonstimulated- as well as forskolin- or isoproterenol-stimulated adenylyl cyclase."]; HTR1A-Gi structures with
+- Core: Gi/o-coupled serotonin receptor inhibiting adenylyl cyclase [source: PMID:1330092 "5-HT1A agonists strongly inhibited nonstimulated- as well as forskolin- or isoproterenol-stimulated adenylyl cyclase."]; HTR1A-Gi structures with
   PI4P at the G protein interface [PMID:33762731].
-- Raphe autoreceptor [PMID:9736659 "activation of these receptors inhibits the firing of serotonin neurons and
-  diminishes the release of this neurotransmitter in the prefrontal cortex"]: regulation of serotonin secretion kept
+- Raphe autoreceptor [source: PMID:9736659 "activation of these receptors inhibits the firing of serotonin neurons and diminishes the release of this neurotransmitter in the prefrontal cortex"]: regulation of serotonin secretion kept
   non-core.
 - Heteroreceptor complexes with FGFR1, GPR39/GALR1 (Fuxe/Borroto-Escuela papers): protein-binding rows removed;
   receptor-receptor interaction kept non-core.

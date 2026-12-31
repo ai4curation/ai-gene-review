@@ -19,8 +19,7 @@ sibling isoform folder genes/DROME/MESK2 (keyed to Q8T0V2).
 ### Record identity
 
 - Q7KVN0 (TrEMBL, 485 aa, isoform I) is the UP000000803 gene-centric canonical. It is
-  sequence-identical to Q9GU50 [file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md
-  "Q7KVN0 == Q9GU50: True"]. Q9GU50 carries the gene's two IBA rows (cytoplasm, signal
+  sequence-identical to Q9GU50 [source: file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md "Q7KVN0 == Q9GU50: True"]. Q9GU50 carries the gene's two IBA rows (cytoplasm, signal
   transduction, from PTN000867215); Q7KVN0 carries only the HDA row.
 
 ### Evolutionary placement

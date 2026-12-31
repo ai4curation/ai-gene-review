@@ -9,7 +9,7 @@ although the wrapper reported a timeout (file written after 754 s).
 
 ## Key findings
 - Psn null abolishes Notch signal transduction and NICD nuclear entry
-  [PMID:10206646 "null mutations in the Drosophila Presenilin gene abolish Notch signal transduction and prevent its intracellular domain from entering the nucleus."]
+  [source: PMID:10206646 "null mutations in the Drosophila Presenilin gene abolish Notch signal transduction and prevent its intracellular domain from entering the nucleus."]
 - Required for membrane-tethered activated Notch (N-ECN) [PMID:11134525]
 - Substrate choice governed by ectodomain size [PMID:11030342]
 - Complex with Nct, Aph-1, Pen-2; Pen-2 needed for endoproteolysis [PMID:12660785]

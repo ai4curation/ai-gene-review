@@ -16,8 +16,7 @@ PAINT data.
 ## Function
 
 - 47.1% identical to human FAH; disruption gives succinylacetone secretion and Phe
-  toxicity [PMID:7568087 "fahA disruption results in secretion of succinylacetone (a
-  diagnostic compound for human type I tyrosinaemia) and phenylalanine toxicity."].
+  toxicity [source: PMID:7568087 "fahA disruption results in secretion of succinylacetone (a diagnostic compound for human type I tyrosinaemia) and phenylalanine toxicity."].
 - Suppressors: loss of HGD prevents Fah-deficiency effects [PMID:7568087].
 - UniProt catalytic activity (ECO:0000269, PubMed:7568087): 4-fumarylacetoacetate +
   H2O = acetoacetate + fumarate + H(+). Induced by phenylacetate and hydroxy

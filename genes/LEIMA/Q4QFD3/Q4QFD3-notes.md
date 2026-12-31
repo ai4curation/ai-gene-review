@@ -17,7 +17,7 @@ reviews, and the PTHR35890 cached PAINT files manually.
 - Eschenlauer et al. identified ISP3 as the third L. major ecotin-like gene and
   noted that, unlike ISP1 and ISP2, it has a parasite-specific C-terminal
   extension:
-  [PMID:19016791 "ISP3 is predicted to encode a 41.8 kDa protein, with an ecotin-like domain at the N-terminal end of the protein. The C-terminal domain of the protein does not have sequence identity with known proteins or motifs."].
+  [source: PMID:19016791 "ISP3 is predicted to encode a 41.8 kDa protein, with an ecotin-like domain at the N-terminal end of the protein. The C-terminal domain of the protein does not have sequence identity with known proteins or motifs."].
 
 ## Molecular function and expression
 
@@ -29,14 +29,14 @@ reviews, and the PTHR35890 cached PAINT files manually.
   ISP3 has not been directly assayed. Eschenlauer et al. expressed and purified
   an N-terminal truncated ISP3, and the same study reported kinetic constants for
   ISP2:
-  [PMID:19016791 "Recombinant ISP1, ISP2 and truncated ISP3 (rISP1, rISP2, rISP3), each with an N-terminal histidine tag, were expressed and purified from E. coli."]
-  [PMID:19016791 "rISP2 was found to inhibit the human SPs, NE, trypsin and chymotrypsin, with Kis of 7.7 (±1.4) nM, 83 (±2.3) nM and 19 (±4.2) nM respectively."].
+  [source: PMID:19016791 "Recombinant ISP1, ISP2 and truncated ISP3 (rISP1, rISP2, rISP3), each with an N-terminal histidine tag, were expressed and purified from E. coli."]
+  [source: PMID:19016791 "rISP2 was found to inhibit the human SPs, NE, trypsin and chymotrypsin, with Kis of 7.7 (±1.4) nM, 83 (±2.3) nM and 19 (±4.2) nM respectively."].
 - ISP3 lacks the canonical ecotin P1 reactive methionine, but the 2009 sequence
   alignment still found conservation in ecotin secondary binding-site loops:
-  [PMID:19016791 "The P1 reactive site methionine of ecotin occurs in L. major ISP2, but not ISP1 or ISP3 (Fig. 1B)."]
+  [source: PMID:19016791 "The P1 reactive site methionine of ecotin occurs in L. major ISP2, but not ISP1 or ISP3 (Fig. 1B)."]
 - ISP3 protein was undetectable in the 2009 western blot survey, while the same
   antibody detected episomally overexpressed ISP3
-  [PMID:19016791 "ISP3 was not detected in any of the life cycle stages of the parasite. The antipeptide antibody, however, was able to detect ISP3 when it was overexpressed in procyclic promastigotes using an extra-chromosomal construct (Fig. 2)."].
+  [source: PMID:19016791 "ISP3 was not detected in any of the life cycle stages of the parasite. The antipeptide antibody, however, was able to detect ISP3 when it was overexpressed in procyclic promastigotes using an extra-chromosomal construct (Fig. 2)."].
 
 ## Biological process
 

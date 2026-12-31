@@ -9,17 +9,17 @@ functions are real and selected.
 Atrazine is a synthetic herbicide introduced in the 1950s. A naive "synthetic
 substrate implies non-physiological activity" filter would flag atzA. It should
 not: Pseudomonas sp. ADP uses atrazine as a nitrogen source and atzA is the
-committed first step [PMID:8759853 "Pseudomonas sp. strain ADP metabolizes atrazine to carbon dioxide and ammonia via the intermediate hydroxyatrazine."].
+committed first step [source: PMID:8759853 "Pseudomonas sp. strain ADP metabolizes atrazine to carbon dioxide and ammonia via the intermediate hydroxyatrazine."].
 
 ## Evidence
 
 - Purified enzyme, hydrolytic mechanism established by (18)O labelling
-  [PMID:8759853 "The purified enzyme in H2(18)O yielded [18O]hydroxyatrazine, indicating that AtzA is a chlorohydrolase and not an oxygenase."].
+  [source: PMID:8759853 "The purified enzyme in H2(18)O yielded [18O]hydroxyatrazine, indicating that AtzA is a chlorohydrolase and not an oxygenase."].
 - Narrow specificity: atrazine, simazine, desethylatrazine; not terbutylazine,
   desethyldesisopropylatrazine or melamine
-  [PMID:8759853 "AtzA catalyzes the dechlorination of atrazine, simazine, and desethylatrazine but is not active with melamine, terbutylazine, or desethyldesisopropylatrazine."].
+  [source: PMID:8759853 "AtzA catalyzes the dechlorination of atrazine, simazine, and desethylatrazine but is not active with melamine, terbutylazine, or desethyldesisopropylatrazine."].
 - kcat/Km for atrazine 14,600 s-1.M-1, no measurable deaminase activity
-  [PMID:22768133 "AtzA is an efficient atrazine dechlorinase with no measurable deaminase activity"].
+  [source: PMID:22768133 "AtzA is an efficient atrazine dechlorinase with no measurable deaminase activity"].
 
 ## Annotation finding: fold-level IEA to the wrong bond class
 
@@ -30,7 +30,7 @@ cleaves a C-halide bond and sits under GO:0019120, a sibling branch. REMOVE.
 
 The instructive part: the 98%-identical paralog TriA (melamine deaminase),
 differing at nine residues, *does* belong in GO:0016810
-[PMID:11274097 "AtzA was shown to exclusively catalyze dehalogenation of halo-substituted triazine ring compounds and had no activity with melamine and ammeline."].
+[source: PMID:11274097 "AtzA was shown to exclusively catalyze dehalogenation of halo-substituted triazine ring compounds and had no activity with melamine and ammeline."].
 So the term is right for the family and wrong for this member, which is exactly
 what a fold-based inference cannot distinguish. Same failure mode as the
 GO:0004301 epoxide hydrolase annotation on XANAU/dhlA.

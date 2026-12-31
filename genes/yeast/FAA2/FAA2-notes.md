@@ -1,9 +1,9 @@
 # FAA2 (YER015W; FAM1; UniProt P39518) notes
 
-- Medium/long-chain acyl-CoA synthetase; C9-C13 preferred, C7-C17 tolerated [PMID:8206942 "C9:0-C13:0 are preferred and have equivalent activities, although C7:0-C17:0 fatty acids are tolerated"].
-- Intraperoxisomal activation of medium-chain fatty acids [PMID:8670886 "Medium-chain fatty acids are activated inside peroxisomes hby the acyl-CoA synthetase Faa2p"]; peripheral, matrix side of peroxisomal membrane, PTS1 import [UniProt:P39518].
-- Re-esterifies (V)LCFAs released by Pxa1p/Pxa2p [PMID:22493507 "The Pxa1p-Pxa2p complex functionally interacts with the acyl-CoA synthetases Faa2p and/or Fat1p on the inner surface of the peroxisomal membrane"].
-- Overexpression rescues nmt1-181 by activating endogenous C14:0 [PMID:7962057 "Overexpression of Faa2p can rescue nmt1-181 cells due to activation of an endogenous pool of C14:0"].
+- Medium/long-chain acyl-CoA synthetase; C9-C13 preferred, C7-C17 tolerated [source: PMID:8206942 "C9:0-C13:0 are preferred and have equivalent activities, although C7:0-C17:0 fatty acids are tolerated"].
+- Intraperoxisomal activation of medium-chain fatty acids [source: PMID:8670886 "Medium-chain fatty acids are activated inside peroxisomes hby the acyl-CoA synthetase Faa2p"]; peripheral, matrix side of peroxisomal membrane, PTS1 import [UniProt:P39518].
+- Re-esterifies (V)LCFAs released by Pxa1p/Pxa2p [source: PMID:22493507 "The Pxa1p-Pxa2p complex functionally interacts with the acyl-CoA synthetases Faa2p and/or Fat1p on the inner surface of the peroxisomal membrane"].
+- Overexpression rescues nmt1-181 by activating endogenous C14:0 [source: PMID:7962057 "Overexpression of Faa2p can rescue nmt1-181 cells due to activation of an endogenous pool of C14:0"].
 - FAM1-1 suppressor gains a mitochondrial presequence; wild type lacks one [PMID:7988550]. Mitochondrial HDA hits likely peroxisome co-purification.
 
 ## Pathway-context observations
@@ -15,6 +15,5 @@
 
 - SGD notes that a mitochondrially targeted Faa2 form may arise from translation starting at a
   non-canonical codon upstream of the annotated start. This is a comparative-genomics prediction only
-  [PMID:31216041 "extended mitochondrial isoforms of Bpl1, Faa2 and Sam2 have been predicted based on
-  comparative analyses"]. No experiment has shown a mitochondrial Faa2 pool, so no location or isoform
+  [source: PMID:31216041 "extended mitochondrial isoforms of Bpl1, Faa2 and Sam2 have been predicted based on comparative analyses"]. No experiment has shown a mitochondrial Faa2 pool, so no location or isoform
   was added.

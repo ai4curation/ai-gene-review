@@ -17,6 +17,7 @@ from typing import Any
 from ai_gene_review.alphafold.afdb import (
     AlphafoldUnavailable,
     load_confidence,
+    load_geometry,
     load_prediction,
     load_uniprot_path,
 )
@@ -27,18 +28,26 @@ from ai_gene_review.alphafold.features import (
     ordered_spans,
 )
 from ai_gene_review.alphafold.models import (
+    ADJACENT_MAX_ANGSTROM,
+    BOND_MAX_ANGSTROM,
+    CA_COMPATIBLE_MAX_ANGSTROM,
     CONFIDENT_CUTOFF,
     LOW_CUTOFF,
     AlphafoldEntry,
     ConfidenceSpan,
+    DisulfidePlacement,
+    DisulfideVerdict,
     FeatureConfidence,
+    ModelGeometry,
     RegionPlacement,
     RegionVerdict,
+    ResidueGeometry,
     StructuralEvidenceReport,
     StructureConfidence,
+    distance,
 )
 from ai_gene_review.alphafold.targets import gene_uniprot_file
-from ai_gene_review.sequence_read.core import ProteinRecord, read_uniprot
+from ai_gene_review.sequence_read.core import Feature, ProteinRecord, read_uniprot
 
 #: UniProt feature types a molecular-function or cellular-component claim rests on.
 REVIEW_FEATURE_TYPES: tuple[str, ...] = (
@@ -74,6 +83,14 @@ STANDING_CAVEAT = (
     "and a low-confidence region is a prompt to re-read the claim's own evidence."
 )
 
+DISULFIDE_CAVEAT = (
+    "A disulfide the model forms is the weakest kind of corroboration: AlphaFold "
+    "reproduces the pairings it is confident of, and the structures these bonds "
+    "were read off are in its training data, so a 'bonded' row is not independent "
+    "evidence. The informative row is a 'separated' pairing in a confidently "
+    "modelled region."
+)
+
 
 def classify_region(
     confidence: StructureConfidence, start: int, end: int
@@ -96,9 +113,7 @@ def classify_region(
     (True, 2, 4)
     """
     if end < 1 or start > confidence.length:
-        return RegionPlacement(
-            start=start, end=end, verdict=RegionVerdict.OUT_OF_RANGE
-        )
+        return RegionPlacement(start=start, end=end, verdict=RegionVerdict.OUT_OF_RANGE)
     lo, hi = max(1, start), min(confidence.length, end)
     mean = confidence.mean_over(lo, hi)
     minimum = min(confidence.plddt[lo - 1 : hi])
@@ -147,16 +162,242 @@ def feature_confidence(
     return sorted(rows, key=lambda row: (row.start, row.end, row.feature_type))
 
 
+def _plddt_at(confidence: StructureConfidence, *positions: int) -> float | None:
+    """Lowest pLDDT over the given positions, or ``None`` outside the model."""
+    if any(not 1 <= position <= confidence.length for position in positions):
+        return None
+    return round(min(confidence.at(position) for position in positions), 2)
+
+
+def _nearest_cysteine(
+    geometry: ModelGeometry, position: int
+) -> tuple[int | None, float | None]:
+    """The closest *other* modelled cysteine's Sγ, and how far away it is.
+
+    This is all a monomer model can say about an interchain bond: whether it
+    leaves the annotated cysteine free, or pairs it with something else.
+    """
+    origin = geometry.at(position)
+    if origin is None or origin.sg is None:
+        return None, None
+    best: tuple[float, int] | None = None
+    for number, other in geometry.residues.items():
+        if number == position or other.residue != "C" or other.sg is None:
+            continue
+        gap = distance(origin.sg, other.sg)
+        if best is None or gap < best[0]:
+            best = (gap, number)
+    if best is None:
+        return None, None
+    return best[1], round(best[0], 2)
+
+
+def _unplaceable(
+    first: int,
+    second: int | None,
+    residues: list[ResidueGeometry | None],
+    feature: Feature,
+) -> DisulfidePlacement | None:
+    """The row for a pairing the model cannot be asked about, or ``None``.
+
+    Two cases: a position the model does not cover, and a position where the
+    model's residue is not a cysteine, which means the model was built on another
+    sequence version or isoform and every position here is shifted.
+    """
+    if any(residue is None for residue in residues):
+        return DisulfidePlacement(
+            first=first,
+            second=second,
+            verdict=DisulfideVerdict.OUT_OF_RANGE,
+            comment="The model does not cover both annotated positions.",
+            note=feature.note,
+            evidence=feature.evidence,
+        )
+    wrong = [
+        residue
+        for residue in residues
+        if residue is not None and residue.residue != "C"
+    ]
+    if wrong:
+        found = ", ".join(f"{residue.residue}{residue.position}" for residue in wrong)
+        return DisulfidePlacement(
+            first=first,
+            second=second,
+            verdict=DisulfideVerdict.NOT_A_CYSTEINE,
+            comment=(
+                f"The model has {found} where UniProt annotates a cysteine, so it "
+                "is built on a different sequence and the positions do not line up."
+            ),
+            note=feature.note,
+            evidence=feature.evidence,
+        )
+    return None
+
+
+def _is_alternate(note: str) -> bool:
+    """Whether UniProt records this pairing as one of a mutually exclusive set.
+
+    ``/note="Alternate"`` means the entry lists several connectivities over the
+    same cysteines, so any one model forms one of them and necessarily leaves the
+    others open. ENDOU is the case that showed this: six of its fourteen rows are
+    alternates, and all six read ``separated`` against the connectivity the model
+    did choose.
+
+    >>> _is_alternate("Alternate"), _is_alternate("Interchain")
+    (True, False)
+    """
+    return "alternate" in note.lower()
+
+
+def _paired_verdict(
+    sg_gap: float | None, ca_gap: float, min_plddt: float | None, alternate: bool
+) -> tuple[DisulfideVerdict, str]:
+    """Verdict and reading for a pairing both of whose cysteines the model covers."""
+    if sg_gap is None:
+        # No Sγ in the file, so the bond itself cannot be seen; Cα-Cα is the
+        # fallback the pilot named, and it can only say compatible or not.
+        if ca_gap <= CA_COMPATIBLE_MAX_ANGSTROM:
+            return (
+                DisulfideVerdict.ADJACENT,
+                f"The model file carries no Sγ atom. Cα-Cα is {ca_gap} Å, within "
+                "the 3.8-6.8 Å a disulfide spans, so the pairing is compatible "
+                "with the backbone; whether the bond is drawn cannot be read here.",
+            )
+        return (
+            DisulfideVerdict.SEPARATED,
+            f"The model file carries no Sγ atom, and Cα-Cα is {ca_gap} Å, beyond "
+            "the reach of a disulfide whatever the side chains do.",
+        )
+    if sg_gap <= BOND_MAX_ANGSTROM:
+        return (
+            DisulfideVerdict.BONDED,
+            f"The model forms this bond: Sγ-Sγ {sg_gap} Å, the canonical 2.0 Å.",
+        )
+    if sg_gap <= ADJACENT_MAX_ANGSTROM:
+        return (
+            DisulfideVerdict.ADJACENT,
+            f"The sulfurs face each other at {sg_gap} Å but are not at bonding "
+            "distance, as a reduced pair would sit.",
+        )
+    if alternate:
+        tail = (
+            "UniProt records this as an alternative connectivity, so the model "
+            "forming a different pairing over the same cysteines is expected and "
+            "is not a discrepancy."
+        )
+    elif min_plddt is not None and min_plddt >= CONFIDENT_CUTOFF:
+        tail = (
+            "Both cysteines are confidently modelled, so this is worth reading "
+            "against the bond's own evidence."
+        )
+    else:
+        tail = (
+            "Confidence is low at one or both cysteines, so the separation says little."
+        )
+    return (
+        DisulfideVerdict.SEPARATED,
+        f"The model places the sulfurs {sg_gap} Å apart, so it does not form this "
+        f"pairing. {tail}",
+    )
+
+
+def _place_disulfide(
+    feature: Feature, geometry: ModelGeometry, confidence: StructureConfidence
+) -> DisulfidePlacement:
+    """One ``DISULFID`` feature placed against the model's coordinates."""
+    first = feature.start
+    second = feature.end if feature.end != feature.start else None
+    positions = [first] if second is None else [first, second]
+
+    blocked = _unplaceable(
+        first, second, [geometry.at(position) for position in positions], feature
+    )
+    if blocked is not None:
+        return blocked
+
+    min_plddt = _plddt_at(confidence, *positions)
+    if second is None:
+        partner, gap = _nearest_cysteine(geometry, first)
+        if partner is None:
+            reading = "The model has no other cysteine to compare it with."
+        elif gap is not None and gap <= BOND_MAX_ANGSTROM:
+            reading = f"The monomer model bonds it to Cys{partner} instead, at {gap} Å."
+        else:
+            reading = f"The nearest modelled cysteine is Cys{partner} at {gap} Å, so the model leaves this one free."
+        return DisulfidePlacement(
+            first=first,
+            second=None,
+            verdict=DisulfideVerdict.UNPAIRED,
+            min_plddt=min_plddt,
+            nearest_cysteine=partner,
+            nearest_sg_distance=gap,
+            comment=(
+                "UniProt annotates one side only, as it does for an interchain "
+                f"bond, and a monomer model has no partner chain. {reading}"
+            ),
+            note=feature.note,
+            evidence=feature.evidence,
+        )
+
+    begin, finish = geometry.residues[first], geometry.residues[second]
+    sg_gap = (
+        round(distance(begin.sg, finish.sg), 2)
+        if begin.sg is not None and finish.sg is not None
+        else None
+    )
+    ca_gap = round(distance(begin.ca, finish.ca), 2)
+    alternate = _is_alternate(feature.note)
+    verdict, comment = _paired_verdict(sg_gap, ca_gap, min_plddt, alternate)
+    return DisulfidePlacement(
+        first=first,
+        second=second,
+        verdict=verdict,
+        sg_distance=sg_gap,
+        ca_distance=ca_gap,
+        min_plddt=min_plddt,
+        alternate=alternate,
+        comment=comment,
+        note=feature.note,
+        evidence=feature.evidence,
+    )
+
+
+def disulfide_placement(
+    record: ProteinRecord,
+    geometry: ModelGeometry,
+    confidence: StructureConfidence,
+) -> list[DisulfidePlacement]:
+    """Every curated ``DISULFID`` pairing, placed by the model's own geometry.
+
+    ``DISULFID`` is deliberately not in :data:`REVIEW_FEATURE_TYPES`: UniProt
+    writes a bond as the range between its two cysteines, so averaging pLDDT over
+    it scores the intervening loop and says nothing about the pairing. What a
+    model can answer is geometric -- are the two sulfurs at bonding distance --
+    and that is what this reports.
+    """
+    return [
+        _place_disulfide(feature, geometry, confidence)
+        for feature in sorted(
+            record.of_type("DISULFID"), key=lambda f: (f.start, f.end)
+        )
+    ]
+
+
 def build_report(
     record: ProteinRecord,
     confidence: StructureConfidence,
     *,
     entry: AlphafoldEntry | None = None,
+    geometry: ModelGeometry | None = None,
     gene: str | None = None,
     organism: str | None = None,
     feature_types: tuple[str, ...] = REVIEW_FEATURE_TYPES,
 ) -> StructuralEvidenceReport:
     """Assemble the per-gene structural-evidence report.
+
+    ``geometry`` is optional: without it the report carries no
+    ``disulfide_placement`` rows, since a pairing cannot be judged from
+    confidence alone.
 
     >>> rec = ProteinRecord(accession="P1", sequence="MKTA", crc64="", sequence_version=1)
     >>> conf = StructureConfidence("P1", (95.0, 93.0, 20.0, 18.0), "MKTA")
@@ -165,6 +406,30 @@ def build_report(
     (True, 56.5)
     """
     caveats = [STANDING_CAVEAT]
+    disulfides = (
+        disulfide_placement(record, geometry, confidence)
+        if geometry is not None
+        else []
+    )
+    if disulfides:
+        caveats.append(DISULFIDE_CAVEAT)
+        unformed = [
+            row
+            for row in disulfides
+            if row.verdict is DisulfideVerdict.SEPARATED
+            and not row.alternate
+            and row.min_plddt is not None
+            and row.min_plddt >= CONFIDENT_CUTOFF
+        ]
+        if unformed:
+            pairs = ", ".join(f"{row.first}..{row.second}" for row in unformed)
+            caveats.append(
+                f"The model does not form {len(unformed)} annotated disulfide(s) "
+                f"({pairs}) despite modelling both cysteines confidently. Read the "
+                "pairing's own evidence: a curated bond read off a crystal "
+                "structure outranks the model, and the usual cause is that the "
+                "bond forms in a state or an oligomer the monomer model is not in."
+            )
     matches = record.sequence == confidence.sequence if record.sequence else None
     if matches is False:
         # A leading AFDB fragment (F1) starts at residue 1, so it is a prefix of the
@@ -222,6 +487,7 @@ def build_report(
         low_confidence_spans=low_confidence_spans(confidence),
         ordered_spans=ordered_spans(confidence),
         feature_confidence=feature_confidence(record, confidence, feature_types),
+        disulfide_placement=disulfides,
         caveats=caveats,
     )
 
@@ -236,6 +502,7 @@ def _report_from_record(
 ) -> StructuralEvidenceReport:
     """Build the report for a record whose model is already cached."""
     confidence = load_confidence(record.accession, cache_dir)
+    geometry = load_geometry(record.accession, cache_dir)
     try:
         entry: AlphafoldEntry | None = load_prediction(record.accession, cache_dir)
     except AlphafoldUnavailable:
@@ -244,6 +511,7 @@ def _report_from_record(
         record,
         confidence,
         entry=entry,
+        geometry=geometry,
         gene=gene,
         organism=organism,
         feature_types=feature_types,
@@ -346,6 +614,34 @@ def _feature_dict(row: FeatureConfidence) -> dict[str, Any]:
     }
 
 
+def _disulfide_dict(row: DisulfidePlacement) -> dict[str, Any]:
+    """A placed disulfide pairing as plain data.
+
+    Only the measurements the row actually carries are emitted: an interchain row
+    has no pair distances, and a paired row no nearest-cysteine fields.
+    """
+    return {
+        "first": row.first,
+        **({"second": row.second} if row.second is not None else {"interchain": True}),
+        "verdict": row.verdict.value,
+        **({"sg_distance": row.sg_distance} if row.sg_distance is not None else {}),
+        **({"ca_distance": row.ca_distance} if row.ca_distance is not None else {}),
+        **({"min_plddt": row.min_plddt} if row.min_plddt is not None else {}),
+        **(
+            {
+                "nearest_cysteine": row.nearest_cysteine,
+                "nearest_sg_distance": row.nearest_sg_distance,
+            }
+            if row.nearest_cysteine is not None
+            else {}
+        ),
+        **({"alternate": True} if row.alternate else {}),
+        "comment": row.comment,
+        **({"note": row.note} if row.note else {}),
+        **({"evidence": row.evidence} if row.evidence else {}),
+    }
+
+
 def report_to_dict(report: StructuralEvidenceReport) -> dict[str, Any]:
     """The report as plain data, ready to dump as YAML beside a review."""
     data = asdict(report)
@@ -355,5 +651,8 @@ def report_to_dict(report: StructuralEvidenceReport) -> dict[str, Any]:
     data["ordered_spans"] = [_span_dict(span) for span in report.ordered_spans]
     data["feature_confidence"] = [
         _feature_dict(row) for row in report.feature_confidence
+    ]
+    data["disulfide_placement"] = [
+        _disulfide_dict(row) for row in report.disulfide_placement
     ]
     return data

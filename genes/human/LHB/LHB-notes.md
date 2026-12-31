@@ -19,34 +19,21 @@
 LHB is the hormone-specific beta chain of luteinizing hormone (LH, lutropin). It has no activity as a
 free subunit; the hormone is the non-covalent heterodimer with the common alpha chain CGA.
 
-- Heterodimer and specificity: [PMID:24692561 "The glycoprotein hormones are all structurally related
-  heterodimers consisting of an α-subunit and a ligand-specific β-subunit that confers their unique
-  biological activity."]
-- Assembly differs from hCG: [PMID:24692561 "Here, we show that the human lutropin β-subunit is not
-  folded completely prior to its interaction with the α-subunit and show that docking of the subunits
-  enables the α-subunit to serve as a chaperone to the β-subunit."]
+- Heterodimer and specificity: [source: PMID:24692561 "The glycoprotein hormones are all structurally related heterodimers consisting of an α-subunit and a ligand-specific β-subunit that confers their unique biological activity."]
+- Assembly differs from hCG: [source: PMID:24692561 "Here, we show that the human lutropin β-subunit is not folded completely prior to its interaction with the α-subunit and show that docking of the subunits enables the α-subunit to serve as a chaperone to the β-subunit."]
 - Reactome states the same subunit structure and assigns receptor contact to the beta chain:
-  [Reactome:R-HSA-378956 "The beta subunit is responsible for lutropin's interaction with the LH
-  receptor."]
-- LH is a pituitary product: [PMID:25280580 "LH originates from the pituitary gland and is a
-  heterodimeric glycoprotein with a molecular mass of 28 kDa comprising alpha (92 amino acids) and beta
-  (120 amino acids) subunits."]. Note the review's "120 amino acids" for the beta subunit; UniProt gives
+  [source: Reactome:R-HSA-378956 "The beta subunit is responsible for lutropin's interaction with the LH receptor."]
+- LH is a pituitary product: [source: PMID:25280580 "LH originates from the pituitary gland and is a heterodimeric glycoprotein with a molecular mass of 28 kDa comprising alpha (92 amino acids) and beta (120 amino acids) subunits."]. Note the review's "120 amino acids" for the beta subunit; UniProt gives
   a 121-residue mature chain (21-141).
 
 ### Molecular function: hormone activity through LHCGR
 
-- Receptor: [Reactome:R-HSA-391377 "It mediates its action by binding to the LH receptor (Minegishi T et
-  al, 1990, Jia XC et al, 1991), which is found in the ovary, testes and uterus."]
-- LH and hCG share one receptor: [PMID:25280580 "LH and hCG possess significantly different in vitro
-  biopotencies, despite binding to the same receptor, as shown in a study using COS-7 cells expressing
-  the LH/hCG receptor [23]."]
+- Receptor: [source: Reactome:R-HSA-391377 "It mediates its action by binding to the LH receptor (Minegishi T et al, 1990, Jia XC et al, 1991), which is found in the ovary, testes and uterus."]
+- LH and hCG share one receptor: [source: PMID:25280580 "LH and hCG possess significantly different in vitro biopotencies, despite binding to the same receptor, as shown in a study using COS-7 cells expressing the LH/hCG receptor [23]."]
 - Direct binding of human LH to the human receptor was measured in a mutagenesis study of the receptor
-  ectodomain: [PMID:15677709 "These experiments resulted in the identification of a single residue (a Ile
-  or Ser in the C-terminal end of LRR2 of the hLHR or rLHR, respectively) that is important for hLH
-  binding affinity."]
+  ectodomain: [source: PMID:15677709 "These experiments resulted in the identification of a single residue (a Ile or Ser in the C-terminal end of LRR2 of the hLHR or rLHR, respectively) that is important for hLH binding affinity."]
 - The first disease allele (Weiss et al. 1992, PMID:1727547; the cached record has a title but no
-  abstract) is described in UniProt as [file:human/LHB/LHB-uniprot.txt "Q -> R (in HH23; lack of receptor
-  binding;"] at precursor position 74. The paper's own numbering is on the mature chain (Gln54Arg); the
+  abstract) is described in UniProt as [source: file:human/LHB/LHB-uniprot.txt "Q -> R (in HH23; lack of receptor binding;"] at precursor position 74. The paper's own numbering is on the mature chain (Gln54Arg); the
   two differ by the 20-residue signal peptide.
 - GO has `GO:0016913` follicle-stimulating hormone activity but no sibling term for luteinizing hormone
   (checked the children of `GO:0005179` in QuickGO on 2026-12-05), so the most specific molecular
@@ -60,34 +47,16 @@ The process LH itself takes part in is the receptor-level signalling event (`GO:
 downstream (steroidogenesis, Leydig cell maturation, ovulation, luteinisation) is what the target cells
 do in response.
 
-- Physiology in women: [PMID:25280580 "The surge of LH at mid-cycle induces ovulation, resumption of
-  meiosis in the oocyte [25], formation of the corpus luteum, luteinisation of the theca and granulosa
-  cells, and early progesterone synthesis [26]."]
-- Two-cell model: [PMID:25280580 "LH interacts with the theca cells for androgen production, the raw
-  material for oestrogen synthesis."]
-- Steroid output is a response of the gonadal cell: [PMID:25280580 "LH and hCG directly increase androgen
-  and progesterone production and, thus, indirectly the production of oestrogens."]
+- Physiology in women: [source: PMID:25280580 "The surge of LH at mid-cycle induces ovulation, resumption of meiosis in the oocyte [25], formation of the corpus luteum, luteinisation of the theca and granulosa cells, and early progesterone synthesis [26]."]
+- Two-cell model: [source: PMID:25280580 "LH interacts with the theca cells for androgen production, the raw material for oestrogen synthesis."]
+- Steroid output is a response of the gonadal cell: [source: PMID:25280580 "LH and hCG directly increase androgen and progesterone production and, thus, indirectly the production of oestrogens."]
 
 ### Genetics: what loss of LHB does
 
-- Human, splice-site allele, both sexes: [PMID:17761593 "This mutation disrupts the splicing of messenger
-  RNA (mRNA), generating a gross abnormality in the processing of the luteinizing hormone beta-subunit
-  mRNA, which abrogates the secretion of luteinizing hormone."] and [PMID:17761593 "the female phenotype
-  of this LHB mutation is characterized by normal pubertal development, secondary amenorrhea, and
-  infertility."]
-- Human, in-frame deletion that blocks secretion but not activity: [PMID:27656125 "Experiments in HeLa
-  cells revealed that the mutant LH is retained intracellularly and showed diffuse cytoplasmic
-  distribution."] and [PMID:27656125 "The mutated LHB heterodimerizes with the common alpha-subunit and
-  can activate its receptor."]. hCG treatment restored puberty, testosterone and spermatogenesis in the
+- Human, splice-site allele, both sexes: [source: PMID:17761593 "This mutation disrupts the splicing of messenger RNA (mRNA), generating a gross abnormality in the processing of the luteinizing hormone beta-subunit mRNA, which abrogates the secretion of luteinizing hormone."] and [source: PMID:17761593 "the female phenotype of this LHB mutation is characterized by normal pubertal development, secondary amenorrhea, and infertility."]
+- Human, in-frame deletion that blocks secretion but not activity: [source: PMID:27656125 "Experiments in HeLa cells revealed that the mutant LH is retained intracellularly and showed diffuse cytoplasmic distribution."] and [source: PMID:27656125 "The mutated LHB heterodimerizes with the common alpha-subunit and can activate its receptor."]. hCG treatment restored puberty, testosterone and spermatogenesis in the
   affected brothers, i.e. the target cells are intact.
-- Mouse knockout: [PMID:15569941 "LHbeta-null mice are viable but demonstrate postnatal defects in
-  gonadal growth and function resulting in infertility."]; males [PMID:15569941 "Mutant males have
-  decreased testes size, prominent Leydig cell hypoplasia, defects in expression of genes encoding
-  steroid biosynthesis pathway enzymes, and reduced testosterone levels."]; females [PMID:15569941
-  "Ovarian histology demonstrates normal thecal layer, defects in folliculogenesis including many
-  degenerating antral follicles, and absence of corpora lutea."]; rescue [PMID:15569941 "both male and
-  female null mice can be pharmacologically rescued by exogenous human chorionic gonadotropin, indicating
-  that LH-responsiveness of the target cells is not irreversibly lost."]
+- Mouse knockout: [source: PMID:15569941 "LHbeta-null mice are viable but demonstrate postnatal defects in gonadal growth and function resulting in infertility."]; males [source: PMID:15569941 "Mutant males have decreased testes size, prominent Leydig cell hypoplasia, defects in expression of genes encoding steroid biosynthesis pathway enzymes, and reduced testosterone levels."]; females [source: PMID:15569941 "Ovarian histology demonstrates normal thecal layer, defects in folliculogenesis including many degenerating antral follicles, and absence of corpora lutea."]; rescue [source: PMID:15569941 "both male and female null mice can be pharmacologically rescued by exogenous human chorionic gonadotropin, indicating that LH-responsiveness of the target cells is not irreversibly lost."]
 
 These results show LH is necessary for postnatal gonadal maturation, steroidogenesis, spermatogenesis
 beyond round spermatids, ovulation and luteinisation. They do not show that the LHB polypeptide performs
@@ -98,18 +67,16 @@ pathway.
 
 ### Common variant
 
-- V-LH (precursor W28R plus I35T; "Trp8Arg/Ile15Thr" in mature numbering): [PMID:10484773 "The V-LH
-  molecules have higher bioactivity in vitro, but shorter half-life in circulation"]. The paper cited by
+- V-LH (precursor W28R plus I35T; "Trp8Arg/Ile15Thr" in mature numbering): [source: PMID:10484773 "The V-LH molecules have higher bioactivity in vitro, but shorter half-life in circulation"]. The paper cited by
   GOA for three TAS rows is about the promoter of this allele; its abstract does not itself describe
   receptor binding or signalling, so those rows rest on author statements in the full text, which is not
   cached.
 
 ### Location
 
-Secreted (signal peptide 1-20; [file:human/LHB/LHB-uniprot.txt "-!- SUBCELLULAR LOCATION: Secreted"]).
+Secreted (signal peptide 1-20; [source: file:human/LHB/LHB-uniprot.txt "-!- SUBCELLULAR LOCATION: Secreted"]).
 The Golgi lumen row comes from the Reactome CHST8 sulfation step, a biosynthetic transit:
-[Reactome:R-HSA-6786034 "This sequence is present on the pituitary hormones lutropin (LH), thyrotropin
-and pro-opiomelanocortin."]
+[source: Reactome:R-HSA-6786034 "This sequence is present on the pituitary hormones lutropin (LH), thyrotropin and pro-opiomelanocortin."]
 
 ### Annotation review decisions (summary)
 

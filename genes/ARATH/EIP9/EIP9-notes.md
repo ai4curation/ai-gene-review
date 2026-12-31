@@ -13,7 +13,7 @@ No ProtNLM2 output or prediction-evidence files were consulted for this review.
   on the cached literature below.
 
 ### Identity and nomenclature
-- At5g64360 = SDJ1 [PMID:33445404 "The protein encoded by At5g64360 was already named as SDJ1."]
+- At5g64360 = SDJ1 [source: PMID:33445404 "The protein encoded by At5g64360 was already named as SDJ1."]
   = DNAJ1 of Harris et al. 2018 (TAIR attributes the PMID:30523112 IDA/IPI rows to this locus).
 - UniProt names SDJ2 = At2g01710 (PTHR45496:SF1) and SDJ3 = At1g62970 (SF10). The IGI row from
   PMID:34185870 lists At1g62970 and At5g09540 (SF28) as partners. The SDJ2 assignment may
@@ -26,15 +26,15 @@ No ProtNLM2 output or prediction-evidence files were consulted for this review.
 - PAINT node PTN002896004 (taxon:3398, Magnoliopsida) carries IBDs for GO:0005634 (seeds
   At1g62970, At4g11940, At5g64360) and GO:0001228 (seeds At1g62970, At2g01710, At5g64360)
   (interpro/panther/PTHR45496/PTHR45496-paint.tsv). The Magnoliopsida origin agrees with
-  [PMID:40331371 "we discovered that DNAJ1/2/3 originated within Magnoliopsida"].
+  [source: PMID:40331371 "we discovered that DNAJ1/2/3 originated within Magnoliopsida"].
 - J-domain check (EIP9-bioinformatics/RESULTS.md): the SDJ1 J domain (79-144) lacks the HPD motif.
   The loop reads NPS. SDJ3 also lacks HPD, while SDJ2 keeps it. So canonical Hsp70 co-chaperone
   activity should not be inferred for SDJ1 from the J domain alone, and Jia et al. describe the
   WUS-SDJ complex as "independent of HSP70 proteins" [PMID:33445404].
 
 ### Experimentally established in Arabidopsis
-- Complex with SUVH1/SUVH3, which recruit SDJ1 to methylated DNA [PMID:30523112 "Thus, SUVH1 and SUVH3 are required to recruit DNAJ1 and DNAJ2 to methylated DNA."]
-- No methyl-binding domain of its own [PMID:30523112 "DNAJ1 and DNAJ2 lack any discernible methyl-binding domain"]
+- Complex with SUVH1/SUVH3, which recruit SDJ1 to methylated DNA [source: PMID:30523112 "Thus, SUVH1 and SUVH3 are required to recruit DNAJ1 and DNAJ2 to methylated DNA."]
+- No methyl-binding domain of its own [source: PMID:30523112 "DNAJ1 and DNAJ2 lack any discernible methyl-binding domain"]
 - Tethered SDJ1 activates transcription in plants, yeast and mammalian cells, but only of genes
   that are already expressed. It is a coactivator, not a DNA-binding TF [PMID:30523112].
 - Required for expression of genes near RdDM sites, including ROS1 [PMID:30523112].

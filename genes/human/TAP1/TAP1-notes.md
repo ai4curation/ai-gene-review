@@ -34,42 +34,42 @@ of 748 residues with an N-terminal accessory transmembrane domain (TMD0), a six-
 core transmembrane domain, and a C-terminal cytosolic nucleotide-binding domain.
 
 UniProt states the activity directly
-[file:human/TAP1/TAP1-uniprot.txt "In complex with TAP2 mediates unidirectional translocation of peptide antigens from cytosol to endoplasmic reticulum (ER) for loading onto MHC class I (MHCI) molecules"]
+[source: file:human/TAP1/TAP1-uniprot.txt "In complex with TAP2 mediates unidirectional translocation of peptide antigens from cytosol to endoplasmic reticulum (ER) for loading onto MHC class I (MHCI) molecules"]
 and gives the reaction and EC number
-[file:human/TAP1/TAP1-uniprot.txt "Reaction=a peptide antigen(in) + ATP + H2O = a peptide antigen(out) + ADP + phosphate + H(+)"],
+[source: file:human/TAP1/TAP1-uniprot.txt "Reaction=a peptide antigen(in) + ATP + H2O = a peptide antigen(out) + ADP + phosphate + H(+)"],
 with Mg(2+) as cofactor
-[file:human/TAP1/TAP1-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"].
+[source: file:human/TAP1/TAP1-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"].
 The energetics are explicit:
-[file:human/TAP1/TAP1-uniprot.txt "Uses the chemical energy of ATP to export peptides against the concentration gradient"].
+[source: file:human/TAP1/TAP1-uniprot.txt "Uses the chemical energy of ATP to export peptides against the concentration gradient"].
 
 The subunit composition is an obligate heterodimer
-[file:human/TAP1/TAP1-uniprot.txt "Heterodimer of TAP1 and TAP2 (TAP1-TAP2) (PubMed:1538751)."],
+[source: file:human/TAP1/TAP1-uniprot.txt "Heterodimer of TAP1 and TAP2 (TAP1-TAP2) (PubMed:1538751)."],
 confirmed structurally
-[PMID:26789246 "TAP is a heterodimeric ABC transporter that contains two subunits, TAP1 and TAP2, which share 37% sequence identity and are predicted to have similar structures."]
+[source: PMID:26789246 "TAP is a heterodimeric ABC transporter that contains two subunits, TAP1 and TAP2, which share 37% sequence identity and are predicted to have similar structures."]
 and
-[PMID:38805290 "TAP is a heteromeric ATP-binding cassette (ABC) transporter comprising two subunits, TAP1 and TAP2"].
+[source: PMID:38805290 "TAP is a heteromeric ATP-binding cassette (ABC) transporter comprising two subunits, TAP1 and TAP2"].
 
 The second, separable role is as a scaffold of the MHC class I peptide-loading complex
-[file:human/TAP1/TAP1-uniprot.txt "As a component of the peptide loading complex (PLC), acts as a molecular scaffold essential for peptide-MHCI assembly and antigen presentation"].
+[source: file:human/TAP1/TAP1-uniprot.txt "As a component of the peptide loading complex (PLC), acts as a molecular scaffold essential for peptide-MHCI assembly and antigen presentation"].
 That role is carried by TMD0 and is autonomous of the transport core
-[PMID:22638925 "we demonstrated that the N-terminal extension of each TAP subunit represents an autonomous domain, named TMD(0), which is correctly targeted to and inserted into the ER membrane"],
-[PMID:22638925 "In the absence of coreTAP, each TMD(0) recruits tapasin in a 1:1 stoichiometry."],
-[PMID:26789246 "Each subunit contains an N-terminal transmembrane region (TMD0) that interacts with tapasin"].
+[source: PMID:22638925 "we demonstrated that the N-terminal extension of each TAP subunit represents an autonomous domain, named TMD(0), which is correctly targeted to and inserted into the ER membrane"],
+[source: PMID:22638925 "In the absence of coreTAP, each TMD(0) recruits tapasin in a 1:1 stoichiometry."],
+[source: PMID:26789246 "Each subunit contains an N-terminal transmembrane region (TMD0) that interacts with tapasin"].
 
 Substrate selection is a property of the shared binding site
-[file:human/TAP1/TAP1-uniprot.txt "The peptide-binding site is shared between the cytoplasmic loops of TAP1 and TAP2."],
+[source: file:human/TAP1/TAP1-uniprot.txt "The peptide-binding site is shared between the cytoplasmic loops of TAP1 and TAP2."],
 mapped experimentally to four regions, two on each subunit
-[PMID:8955196 "we identify four regions, two on the TAP1 and two on the TAP2 subunit, that make major contributions to this binding site"],
+[source: PMID:8955196 "we identify four regions, two on the TAP1 and two on the TAP2 subunit, that make major contributions to this binding site"],
 with the motif defined in
-[PMID:7500034 "we show that the human transporter selects peptides according to a binding motif based on the strong effects on peptide affinity of the three NH2-terminal positions and the COOH-terminal residues"].
+[source: PMID:7500034 "we show that the human transporter selects peptides according to a binding motif based on the strong effects on peptide affinity of the three NH2-terminal positions and the COOH-terminal residues"].
 The cryo-EM series recasts selection as length-based
-[PMID:38805290 "TAP functions as a molecular caliper that selects peptides according to length rather than sequence, providing antigen diversity for MHC-I presentation."].
+[source: PMID:38805290 "TAP functions as a molecular caliper that selects peptides according to length rather than sequence, providing antigen diversity for MHC-I presentation."].
 
 Loss of function causes MHC class I deficiency 1
-[file:human/TAP1/TAP1-uniprot.txt "MHC class I deficiency 1 (MHC1D1) [MIM:604571]: An autosomal recessive immunologic disorder characterized by chronic bacterial infections of the respiratory tract"].
+[source: file:human/TAP1/TAP1-uniprot.txt "MHC class I deficiency 1 (MHC1D1) [MIM:604571]: An autosomal recessive immunologic disorder characterized by chronic bacterial infections of the respiratory tract"].
 
 TAP1 is polymorphic
-[file:human/TAP1/TAP1-uniprot.txt "There are five common alleles; TAP1*01:01 (PSF1A), TAP1*02:01 (PSF1B), TAP1*03:01 (PSF1C), TAP1*01:04 and TAP1*x."].
+[source: file:human/TAP1/TAP1-uniprot.txt "There are five common alleles; TAP1*01:01 (PSF1A), TAP1*02:01 (PSF1B), TAP1*03:01 (PSF1C), TAP1*01:04 and TAP1*x."].
 I treated no allele-specific or complex-level result as the gene's own function; in particular
 every kinetic and transport measurement in the cited papers is made on reconstituted
 TAP1–TAP2, which is why the transport activity is recorded as a *contributed* core function
@@ -100,7 +100,7 @@ partner. That initially argued *for* taking it seriously.
 **Reading the source paper settles it the other way.** PMID:12047747 is cached, and its
 abstract states the result explicitly, with TAP1 named as the negative:
 
-[PMID:12047747 "It is also demonstrated by chemical cross-linking that TAP2, but not TAP1, has the ability to form a homodimer complex both in whole cells and in detergent lysates."]
+[source: PMID:12047747 "It is also demonstrated by chemical cross-linking that TAP2, but not TAP1, has the ability to form a homodimer complex both in whole cells and in detergent lysates."]
 
 The homodimer in that paper is **TAP2's**. The rat `GO:0042803` and `GO:0046978` rows are on
 TAP1 and contradict the stated finding of the very paper they cite. This is the case
@@ -114,7 +114,7 @@ is not the situation I ended in.
 **Independent corroboration in human.** An in vivo assay in mammalian cells tested exactly
 this and found nothing:
 
-[PMID:15518576 "With this method, in vivo TAP1-TAP2 heterodimerization was confirmed, no homodimerizations were detected with TAP1 or TAP2, and TAPL did not show any interaction with TAP1 or TAP2."]
+[source: PMID:15518576 "With this method, in vivo TAP1-TAP2 heterodimerization was confirmed, no homodimerizations were detected with TAP1 or TAP2, and TAPL did not show any interaction with TAP1 or TAP2."]
 
 Note this paper also fails to detect a *TAP2* homodimer, so it disagrees with Antoniou on
 TAP2; the two agree on the point that matters here, that there is no TAP1 homodimer. I did
@@ -134,7 +134,7 @@ not use the TAP2 discrepancy for anything.
 The tree does **not** support the removal on phylogenetic grounds, and I say so rather than
 quoting around it: the single seed is a one-to-one ortholog of TAP1, seven steps below the
 node with no duplication on the path
-[file:human/TAP1/TAP1-phylo.yaml "GO:0046978 (TAP1 binding): PAINT node PTN008609396 is a speciation node at Amniota, with 13 leaves in 12 species and 1 subfamily."].
+[source: file:human/TAP1/TAP1-phylo.yaml "GO:0046978 (TAP1 binding): PAINT node PTN008609396 is a speciation node at Amniota, with 13 leaves in 12 species and 1 subfamily."].
 The node placement is fine; what fails is the seed annotation it was placed on, which is
 `SOURCE_BAD`, not `PROPAGATION_BAD`.
 
@@ -184,7 +184,7 @@ TAP1-autonomous activity — TMD0 recruits tapasin 1:1 even without coreTAP, PMI
 Twenty-four `REMOVE` as uninformative, which does not say the interactions are false:
 
 - **Twelve** rows from the HuRI Y2H screen, PMID:32296183
-  [PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs"].
+  [source: PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs"].
   AQP6, ERVFRD-1, GEMIN4, GPR152, LCE2C, RNF19B, SLC10A1, SLC10A6, SLC35C2, SSMEM1, TMEM14B,
   ERGIC3 — screen-only hits, treated as screen-only hits. (The task brief listed thirteen
   names for this PMID; the YAML has twelve rows from it. The thirteenth name, PDIA3, is a
@@ -203,9 +203,9 @@ Twenty-four `REMOVE` as uninformative, which does not say the interactions are f
   no single MF can be read off it.
 - **THOC5, PMID:19165146 — a symbol collision.** The paper is entirely about *Tap-p15*, the
   metazoan mRNA export receptor
-  [PMID:19165146 "In metazoans, nuclear export of bulk mRNA is mediated by Tap-p15, a conserved heterodimeric export receptor that cooperates with adaptor RNA-binding proteins."],
+  [source: PMID:19165146 "In metazoans, nuclear export of bulk mRNA is mediated by Tap-p15, a conserved heterodimeric export receptor that cooperates with adaptor RNA-binding proteins."],
   whose middle domain is Ntf2-like
-  [PMID:19165146 "we show that Thoc5, a subunit of the mammalian TREX complex, binds to a distinct surface on the middle (Ntf2-like) domain of Tap"].
+  [source: PMID:19165146 "we show that Thoc5, a subunit of the mammalian TREX complex, binds to a distinct surface on the middle (Ntf2-like) domain of Tap"].
   "Tap" there is NXF1 — verified: UniProt Q9UBU9 is NXF1_HUMAN, protein names "Nuclear RNA
   export factor 1 ... (mRNA export factor TAP)". TAP1/ABCB2 has no Ntf2-like domain, no p15
   partner and no role in nuclear export. A `WRONG_GENE_PRODUCT` defect is recorded at
@@ -228,19 +228,19 @@ papers or curated UniProt text instead.
 
 **`GO:0042288` MHC class I protein binding** (IEA, `GO_REF:0000107`, Ensembl projection from
 mouse Tap1): kept. TAP1 does reach MHC-I through tapasin
-[PMID:26789246 "The tapasin/ERp57 heterodimer brings MHC I molecules and TAP within close proximity and catalyzes peptide loading."],
+[source: PMID:26789246 "The tapasin/ERp57 heterodimer brings MHC I molecules and TAP within close proximity and catalyzes peptide loading."],
 but UniProt separately records a direct, obligatory contact with experimental backing
-[file:human/TAP1/TAP1-uniprot.txt "Interacts with classical MHCI such as HLA-A*02-B2M; this interaction is obligatory for the loading of peptide epitopes (PubMed:8630735, PubMed:8805302)."],
+[source: file:human/TAP1/TAP1-uniprot.txt "Interacts with classical MHCI such as HLA-A*02-B2M; this interaction is obligatory for the loading of peptide epitopes (PubMed:8630735, PubMed:8805302)."],
 and individually expressed TAP1 binds class I without TAP2
-[PMID:12047747 "Immunoprecipitation of rat TAP1 and TAP2 expressed individually in the human TAP-deficient cell line, T2, revealed that both bound the endogenously expressed HLA-A2 and -B51 class I molecules."].
+[source: PMID:12047747 "Immunoprecipitation of rat TAP1 and TAP2 expressed individually in the human TAP-deficient cell line, T2, revealed that both bound the endogenously expressed HLA-A2 and -B51 class I molecules."].
 So a direct-binding claim is warranted and the projection is corroborated rather than taken
 on trust.
 
 **`GO:0023029` MHC class Ib protein binding** (IPI, HLA-F): kept as non-core, supported by
 UniProt's non-classical statement
-[file:human/TAP1/TAP1-uniprot.txt "Interacts with non-classical MHCI molecules including HLA-E-B2M and HLA-F-B2M as well as PLC component CALR before the peptide loading (PubMed:10605026, PubMed:9427624)."]
+[source: file:human/TAP1/TAP1-uniprot.txt "Interacts with non-classical MHCI molecules including HLA-E-B2M and HLA-F-B2M as well as PLC component CALR before the peptide loading (PubMed:10605026, PubMed:9427624)."]
 and by the citing paper
-[PMID:10605026 "HLA-F associates with at least two components of the conventional class I assembly pathway, calreticulin and TAP."].
+[source: PMID:10605026 "HLA-F associates with at least two components of the conventional class I assembly pathway, calreticulin and TAP."].
 
 **`GO:0042825` TAP complex vs `GO:0042824` MHC class I peptide loading complex**: both
 correct and both kept — the heterodimer and the larger assembly are different complexes, and
@@ -267,7 +267,7 @@ QuickGO, and `gocams/index.tsv`, where all four models give both subunits the sa
 QuickGO ancestry shows neither is an ancestor of the other — `GO:0046967` is specific about
 direction and compartments, `GO:0015833` and its child `GO:0046968` about cargo. Both kinds of
 claim are asserted; both are what TAP1 actually does
-[PMID:25656091 "Cytosolic proteasomes continuously degrade proteins into peptides, which are actively transported across the endoplasmic reticulum (ER) membrane by the transporter associated with antigen processing (TAP)."].
+[source: PMID:25656091 "Cytosolic proteasomes continuously degrade proteins into peptides, which are actively transported across the endoplasmic reticulum (ER) membrane by the transporter associated with antigen processing (TAP)."].
 PMID:7538543 is abstract-only; its abstract does state the TAP-dependent cytosol-to-ER route,
 so the IMP row stands without my needing the full text.
 
@@ -287,7 +287,7 @@ in the `TOO_GENERAL` group.
 
 **`GO:0030670` phagocytic vesicle membrane and `GO:0033116` ERGIC membrane** (Reactome TAS):
 kept as non-core. These are the dendritic-cell cross-presentation route
-[Reactome:R-HSA-8863914 "In DCs subset of ER proteins including MHC-I peptide loading complex (PLC) and transporter associated with antigen processing (TAP) transit to phagosomes via the intermediate compartment ER-Golgi intermediate compartment (ERGIC) (Cebrian et al. 2011)."],
+[source: Reactome:R-HSA-8863914 "In DCs subset of ER proteins including MHC-I peptide loading complex (PLC) and transporter associated with antigen processing (TAP) transit to phagosomes via the intermediate compartment ER-Golgi intermediate compartment (ERGIC) (Cebrian et al. 2011)."],
 real but peripheral to the ER-membrane core.
 
 **No `NEW` row proposed.** `GO:0046968` enters by `MODIFY` (above), and the other processes TAP1 does

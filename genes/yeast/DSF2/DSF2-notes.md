@@ -1,7 +1,7 @@
 # DSF2 (YBR007C / P38213) — curation notes
 
 Journal-style notes for the AI GO review of *Saccharomyces cerevisiae* DSF2. Provenance is
-recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[SGD]`/`[UniProt P38213]`.
+recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[SGD]`/`[UniProt P38213]`.
 
 ## Identity
 
@@ -17,7 +17,7 @@ recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[SGD]`/`[UniProt
 The names DSF1 and DSF2 come from the **same phenotypic screen**, not from sequence homology.
 Both `dsf1` (YEL070W) and `dsf2` (YBR007C) were recovered as deletion suppressors that rescue
 the temperature-sensitivity of an mpt5Δ (puf5Δ) strain
-[PMID:16328373 "we screened deletion suppressors to rescue the temperature sensitivity of Deltampt5, and identified dsf1 (YEL070W), dsf2 (YBR007C), sir2, sir3, sir4 and swe1"].
+[source: PMID:16328373 "we screened deletion suppressors to rescue the temperature sensitivity of Deltampt5, and identified dsf1 (YEL070W), dsf2 (YBR007C), sir2, sir3, sir4 and swe1"].
 
 - **DSF1 (YEL070W)** is a **mannitol dehydrogenase** (alias MAN1), an oxidoreductase enzyme
   with a paralog MAN2 [SGD].
@@ -79,7 +79,7 @@ reasonable placeholder but is not independently corroborated for DSF2.
 
 1. **Genetic:** dsf2 deletion suppresses (rescues) the temperature-sensitivity of mpt5Δ/puf5Δ,
    and partially suppresses its hydroxyurea sensitivity
-   [PMID:16328373 "identified dsf1 (YEL070W), dsf2 (YBR007C), sir2, sir3, sir4 and swe1"];
+   [source: PMID:16328373 "identified dsf1 (YEL070W), dsf2 (YBR007C), sir2, sir3, sir4 and swe1"];
    [UniProt P38213 DISRUPTION PHENOTYPE "Rescues temperature-sensitivity of MPT5 deletion. Partially suppresses the hydroxyurea (HU) sensitivity of MPT5 deletion."].
    Note this is a **suppressor genetic interaction**, i.e. loss of DSF2 compensates for loss of
    the Puf5 RNA-binding protein; it does not define DSF2's own molecular function.

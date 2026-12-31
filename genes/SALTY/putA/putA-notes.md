@@ -19,24 +19,24 @@ PMID:9098084, PMID:2851701, PMID:8479928, PMID:28712849.
   (UniProt REGION 1..52 by similarity to E. coli P09546), proline dehydrogenase
   region 228..574, aldehyde dehydrogenase (GSALDH) region 653..1119.
   No transmembrane segment in the UniProt features; membrane association is peripheral.
-- UniProt: [file:SALTY/putA/putA-uniprot.txt "Oxidizes proline to glutamate for use as a carbon and nitrogen source (PubMed:6270100). Also functions as a transcriptional repressor of the put operon (PubMed:1987118)."]
+- UniProt: [source: file:SALTY/putA/putA-uniprot.txt "Oxidizes proline to glutamate for use as a carbon and nitrogen source (PubMed:6270100). Also functions as a transcriptional repressor of the put operon (PubMed:1987118)."]
 
 ## Enzymology (Menzel & Roth 1981)
 
-- [PMID:6270100 "catalyze both the proline oxidase and the pyrroline-5-carboxylic acid dehydrogenase activities necessary for the oxidation of proline to glutamic acid"]
-- Purification starts from membranes: [PMID:6270100 "The purification involves the preparation of a crude membrane pellet, detergent solubilization"]
-- [PMID:6270100 "The purified protein is a dimer composed of identical 132,000-dalton subunits."]
-- Genetic link: [PMID:6270100 "Analysis of mutants defective for proline utilization demonstrate that the bifunctional enzyme is the putA gene product."]
-- Family review: the S. typhimurium PRODH was kinetically characterised [PMID:28712849 "Early kinetic analysis of the class 1C PutA from Salmonella typhimurium suggested a ping-pong mechanism for the PRODH activity"].
+- [source: PMID:6270100 "catalyze both the proline oxidase and the pyrroline-5-carboxylic acid dehydrogenase activities necessary for the oxidation of proline to glutamic acid"]
+- Purification starts from membranes: [source: PMID:6270100 "The purification involves the preparation of a crude membrane pellet, detergent solubilization"]
+- [source: PMID:6270100 "The purified protein is a dimer composed of identical 132,000-dalton subunits."]
+- Genetic link: [source: PMID:6270100 "Analysis of mutants defective for proline utilization demonstrate that the bifunctional enzyme is the putA gene product."]
+- Family review: the S. typhimurium PRODH was kinetically characterised [source: PMID:28712849 "Early kinetic analysis of the class 1C PutA from Salmonella typhimurium suggested a ping-pong mechanism for the PRODH activity"].
 
 ## Autoregulation (Maloy lab)
 
-- Divergent operon: [PMID:2851701 "Extensive genetic evidence suggests that transcription of the put operon is autoregulated by the putA gene product, a membrane-associated dehydrogenase."]
-- Operator candidate: [PMID:2851701 "A 27 bp palindrome located between the two promoters may be the operator for autoregulation by the PutA protein."]
-- Direct DNA binding: [PMID:1987118 "Purified PutA protein bound specifically to several nonoverlapping fragments of control region DNA"]; deletions of operator sites [PMID:1987118 "increased expression of the put genes but were still induced by proline, indicating that multiple cis elements are involved in repression"].
-- Redox switch: [PMID:8483946 "The proline utilization (put) operon of Salmonella typhimurium is transcriptionally repressed by PutA protein in the absence of proline."]; [PMID:8483946 "Catabolism of proline requires PutA to associate with the membrane because reoxidation of the FAD cofactor in PutA needs the presence of an electron acceptor."]; [PMID:8483946 "Repression of the put operon requires PutA to bind to the put control-region DNA in the cytoplasm."]
-- PRODH activity needed for induction: [PMID:7730362 "the results indicate that the proline dehydrogenase activity of PutA is essential for induction of the put operon by proline"]; single proline site [PMID:7730362 "a single proline-binding site is involved in both proline dehydrogenase activity and induction of the expression of the put operon"].
-- Mutually exclusive membrane vs DNA binding: [PMID:9098084 "The results indicate that wild-type PutA does not simultaneously associate with DNA and membranes."]; shuttling model [PMID:9098084 "the PutA protein shuttles between the membrane (where it acts as an enzyme but lacks access to DNA-binding sites) and the cytoplasm (where it binds DNA and acts as a transcriptional repressor)"].
+- Divergent operon: [source: PMID:2851701 "Extensive genetic evidence suggests that transcription of the put operon is autoregulated by the putA gene product, a membrane-associated dehydrogenase."]
+- Operator candidate: [source: PMID:2851701 "A 27 bp palindrome located between the two promoters may be the operator for autoregulation by the PutA protein."]
+- Direct DNA binding: [source: PMID:1987118 "Purified PutA protein bound specifically to several nonoverlapping fragments of control region DNA"]; deletions of operator sites [source: PMID:1987118 "increased expression of the put genes but were still induced by proline, indicating that multiple cis elements are involved in repression"].
+- Redox switch: [source: PMID:8483946 "The proline utilization (put) operon of Salmonella typhimurium is transcriptionally repressed by PutA protein in the absence of proline."]; [source: PMID:8483946 "Catabolism of proline requires PutA to associate with the membrane because reoxidation of the FAD cofactor in PutA needs the presence of an electron acceptor."]; [source: PMID:8483946 "Repression of the put operon requires PutA to bind to the put control-region DNA in the cytoplasm."]
+- PRODH activity needed for induction: [source: PMID:7730362 "the results indicate that the proline dehydrogenase activity of PutA is essential for induction of the put operon by proline"]; single proline site [source: PMID:7730362 "a single proline-binding site is involved in both proline dehydrogenase activity and induction of the expression of the put operon"].
+- Mutually exclusive membrane vs DNA binding: [source: PMID:9098084 "The results indicate that wild-type PutA does not simultaneously associate with DNA and membranes."]; shuttling model [source: PMID:9098084 "the PutA protein shuttles between the membrane (where it acts as an enzyme but lacks access to DNA-binding sites) and the cytoplasm (where it binds DNA and acts as a transcriptional repressor)"].
 
 ## Curation judgements
 

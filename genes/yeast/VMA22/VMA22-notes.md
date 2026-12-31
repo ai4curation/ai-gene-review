@@ -23,17 +23,11 @@ not a separate propagation source or circularity.
 ## Biological synthesis
 
 Vma22 is a dedicated ER-associated V-ATPase assembly factor, not a mature
-V-ATPase subunit. Deletion prevents enzyme assembly: [PMID:7673216, "vma22 delta
-cells contain no V-ATPase activity due to a failure to assemble the enzyme
-complex; V1 subunits accumulate in the cytosol, and the V0 100-kDa subunit is
-rapidly degraded."] Vma22 is ER-membrane-associated despite being hydrophilic:
-[PMID:7673216, "Vma22p is a 21-kDa hydrophilic protein that is not a subunit of
-the V-ATPase but rather is associated with ER membranes."]
+V-ATPase subunit. Deletion prevents enzyme assembly: [source: PMID:7673216 "vma22 delta cells contain no V-ATPase activity due to a failure to assemble the enzyme complex; V1 subunits accumulate in the cytosol, and the V0 100-kDa subunit is rapidly degraded."] Vma22 is ER-membrane-associated despite being hydrophilic:
+[source: PMID:7673216 "Vma22p is a 21-kDa hydrophilic protein that is not a subunit of the V-ATPase but rather is associated with ER membranes."]
 
 Full-text biochemical evidence establishes the stable named complex and its
-direct assembly-substrate interaction: [PMID:9660861, "Vma12p and Vma22p were
-found to interact directly as determined by chemical cross-linking analysis and
-cofractionation under conditions of gentle detergent solubilization."] The
+direct assembly-substrate interaction: [source: PMID:9660861 "Vma12p and Vma22p were found to interact directly as determined by chemical cross-linking analysis and cofractionation under conditions of gentle detergent solubilization."] The
 authors further conclude that interaction with the complex stabilizes Vph1 in
 the ER so it can assemble into V0.
 
@@ -43,15 +37,9 @@ All three `unfolded protein binding` rows are marked over-annotated. GO:0051082
 is obsolete, but no current generic holdase or protein-folding-chaperone term is
 an evidence-matched replacement. The authors' proposed model, rather than a
 direct folding-state assay, places a folded assembly intermediate at the
-interaction step: [PMID:9660861, "The first step in the assembly pathway would
-involve the association of the fully translocated and folded Vph1p with the
-Vma12p/Vma22p assembly complex in the ER membrane."] The experiments establish
-stabilization in the assembly pathway [PMID:9660861, "We conclude that the
-interaction of Vph1p with the assembly complex stabilizes this Vo subunit in the
-ER allowing it to assemble into the Vo subcomplex."], while the authors
-explicitly distinguish these proteins from general chaperones: [PMID:9660861,
-"Vma12p, Vma21p, and Vma22p represent a class of ER resident proteins dedicated
-to the assembly of a specific enzyme complex, the V-ATPase."] Accordingly, the
+interaction step: [source: PMID:9660861 "The first step in the assembly pathway would involve the association of the fully translocated and folded Vph1p with the Vma12p/Vma22p assembly complex in the ER membrane."] The experiments establish
+stabilization in the assembly pathway [source: PMID:9660861 "We conclude that the interaction of Vph1p with the assembly complex stabilizes this Vo subunit in the ER allowing it to assemble into the Vo subcomplex."], while the authors
+explicitly distinguish these proteins from general chaperones: [source: PMID:9660861 "Vma12p, Vma21p, and Vma22p represent a class of ER resident proteins dedicated to the assembly of a specific enzyme complex, the V-ATPase."] Accordingly, the
 review does not replace GO:0051082 with GO:0044183 protein folding chaperone:
 stabilization is demonstrated, but assistance of client protein folding is not.
 It instead proposes a dedicated V-ATPase V0-sector assembly-factor activity term.
@@ -89,14 +77,7 @@ The PMID:26928762 nucleus HDA row is UNDECIDED. The full cached article describe
 the library and its manual localization calls without co-localization markers,
 but the VMA22-specific supplementary row is absent from the cache. The method
 used amino-terminal GFP tagging, a concrete caveat for a protein with alternative
-initiation products [PMID:26928762, "To establish this strategy we constructed a
-library containing ~1,800 strains where all proteins with known or predicted
-localization to the yeast endomembrane system are tagged with an amino terminal
-(N′) SWAT acceptor module. The used module also contains a constitutive promoter
-and a GFP tag."]. It also states: [PMID:26928762, "Since no co-localization markers were used we only
-assigned localizations that could be easily discriminated by eye: ER, nuclear
-periphery, cytosol, cell periphery, vacuole lumen, vacuole membrane, mitochondria,
-nucleus, bud/bud neck and punctate"]. Focused evidence strongly establishes the
+initiation products [source: PMID:26928762 "To establish this strategy we constructed a library containing ~1,800 strains where all proteins with known or predicted localization to the yeast endomembrane system are tagged with an amino terminal (N′) SWAT acceptor module. The used module also contains a constitutive promoter and a GFP tag."]. It also states: [source: PMID:26928762 "Since no co-localization markers were used we only assigned localizations that could be easily discriminated by eye: ER, nuclear periphery, cytosol, cell periphery, vacuole lumen, vacuole membrane, mitochondria, nucleus, bud/bud neck and punctate"]. Focused evidence strongly establishes the
 ER as Vma22's functional location, but it cannot exclude a minor, conditional,
 or tag-dependent nuclear signal. The experimental row is therefore not removed
 without its gene-specific evidence.

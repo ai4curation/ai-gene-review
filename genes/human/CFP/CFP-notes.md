@@ -8,24 +8,24 @@ second batch of gene reviews for the `complement_activation` module.
 ## What the gene is
 
 Properdin is the only positive regulator of complement
-[PMID:16301317 "Properdin is a positive regulator of complement activation that stabilizes the alternative pathway convertases (C3bBb)."].
+[source: PMID:16301317 "Properdin is a positive regulator of complement activation that stabilizes the alternative pathway convertases (C3bBb)."].
 It nucleates convertase assembly and also binds convertases already formed
-[PMID:16301317 "I demonstrated that properdin promotes the association of C3b with factor B and provides a focal point for the assembly of C3bBb on a surface."]
-[PMID:16301317 "I also found that properdin binds to preformed alternative pathway C3 convertases."],
+[source: PMID:16301317 "I demonstrated that properdin promotes the association of C3b with factor B and provides a focal point for the assembly of C3bBb on a surface."]
+[source: PMID:16301317 "I also found that properdin binds to preformed alternative pathway C3 convertases."],
 by cross-linking the subunits and reorganising C3b
-[PMID:23901101 "The combined effect of molecular cross-linking and structural reorganization increases stability of the C3 convertase and facilitates recruitment of fluid-phase C3 convertase to the cell surfaces."],
+[source: PMID:23901101 "The combined effect of molecular cross-linking and structural reorganization increases stability of the C3 convertase and facilitates recruitment of fluid-phase C3 convertase to the cell surfaces."],
 and it blocks the regulators
-[PMID:31507604 "FP is shown to inhibit C3b degradation by FI"].
+[source: PMID:31507604 "FP is shown to inhibit C3b degradation by FI"].
 Oligomerisation is required
-[PMID:28264884 "Recombinant FP E244K is monomeric, fails to support bacteriolysis, and binds weakly to C3 products."].
+[source: PMID:28264884 "Recombinant FP E244K is monomeric, fails to support bacteriolysis, and binds weakly to C3 products."].
 The deficiency says what it is for
-[PMID:8530058 "Properdin deficiency is an inherited X-linked disorder causing increased susceptibility to meningococcal disease."].
+[source: PMID:8530058 "Properdin deficiency is an inherited X-linked disorder causing increased susceptibility to meningococcal disease."].
 
 ## Decisions worth flagging
 
 **`GO:0098548` cytoplasmic side of Golgi membrane is marked over-annotated.** Properdin has a
 cleaved signal peptide and is secreted
-[file:human/CFP/CFP-uniprot.txt "SUBCELLULAR LOCATION: Secreted"],
+[source: file:human/CFP/CFP-uniprot.txt "SUBCELLULAR LOCATION: Secreted"],
 so the mature chain cannot face the cytosol, and the cited paper (PMID:23901101) is an
 electron-microscopy study of properdin bound to the C3 convertase with no localisation result in
 its abstract. The row is not removed, because an intracellular pool in the granule-forming cells

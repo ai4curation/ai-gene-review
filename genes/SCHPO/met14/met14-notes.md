@@ -9,8 +9,7 @@ Naming: UniProt entry KAPS_SCHPO; PomBase met14 is the ortholog of S. cerevisiae
   [source: file:SCHPO/met14/met14-uniprot.txt "FUNCTION: Catalyzes the synthesis of activated sulfate. Required for"];
   APS kinase family, P-loop (Walker A 32..39), active site 103 [UniProt:Q9P7G9].
 - Genetics: disruption causes methionine auxotrophy [source: file:SCHPO/met14/met14-uniprot.txt "DISRUPTION PHENOTYPE: Leads to methionine auxotrophy."], citing PMID:16436428 (abstract-only cache; the abstract
-  focuses on met26 but compares "other methionine auxotrophs" [PMID:16436428 "This phenotype
-  was not observed in other methionine auxotrophs."]).
+  focuses on met26 but compares "other methionine auxotrophs" [source: PMID:16436428 "This phenotype was not observed in other methionine auxotrophs."]).
 - Localization: cytosol and nucleus in the ORFeome YFP screen (PMID:16823372, HDA).
 - PomBase GO-CAM gomodel:66a3e0bb00001342 activity 66a3e0bb00001382: met14 enables
   GO:0004020, occurs in cytosol, part_of GO:0000103.

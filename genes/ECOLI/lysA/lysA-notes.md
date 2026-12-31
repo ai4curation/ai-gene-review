@@ -8,7 +8,7 @@
 - Literature checked (cached abstracts; full text available only where the cache says so):
   PMID:10625645, PMID:11856852, PMID:14343156, PMID:15690043, PMID:18508763, PMID:19402753, PMID:24561554, PMID:26921318.
 - Core function: diaminopimelate decarboxylase activity (GO:0008836),
-  [PMID:11856852 "The final step in lysine biosynthesis in bacteria, the conversion of meso-diaminopimelate to L-lysine, is catalyzed by the only known D-amino-acid decarboxylase, diaminopimelate decarboxylase (DDC)."].
+  [source: PMID:11856852 "The final step in lysine biosynthesis in bacteria, the conversion of meso-diaminopimelate to L-lysine, is catalyzed by the only known D-amino-acid decarboxylase, diaminopimelate decarboxylase (DDC)."].
 - Used as the experimentally characterised E. coli exemplar for its step in
   `modules/lysine_biosynthesis.yaml`; the P. putida KT2440 ortholog is the second,
   family-rule-only exemplar.

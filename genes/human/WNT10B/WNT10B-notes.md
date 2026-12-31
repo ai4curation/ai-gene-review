@@ -14,8 +14,7 @@ associated with obesity.
 ## Molecular function
 - Canonical Wnt ligand / Frizzled binder.
   [source: file:human/WNT10B/WNT10B-uniprot.txt "Specifically activates canonical Wnt/beta-catenin signaling and thus triggers beta-catenin/LEF/TCF-mediated transcriptional programs"] (CC:FUNCTION).
-- Directly activates beta-catenin/TCF reporter activity [PMID:17761539 "WNT10B up-regulated
-  beta-catenin/Tcf activity"], grounding the IC GO:0048018 receptor ligand activity and IDA
+- Directly activates beta-catenin/TCF reporter activity [source: PMID:17761539 "WNT10B up-regulated beta-catenin/Tcf activity"], grounding the IC GO:0048018 receptor ligand activity and IDA
   GO:0060070 canonical Wnt rows.
 - Secreted; forms a soluble 1:1 complex with afamin/AFM [PMID:26902720].
 
@@ -23,8 +22,7 @@ associated with obesity.
 - Negative regulation of fat cell differentiation (the signature WNT10B role): Wnt signaling,
   likely mediated by Wnt-10b, is a molecular switch governing adipogenesis, keeping preadipocytes
   undifferentiated via inhibition of C/EBPalpha and PPARgamma
-  [PMID:10937998 "Wnt signaling, likely mediated by Wnt-10b, is a molecular switch that governs
-  adipogenesis"]. Transgenic Wnt10b blocks white and brown adipose development in vivo
+  [source: PMID:10937998 "Wnt signaling, likely mediated by Wnt-10b, is a molecular switch that governs adipogenesis"]. Transgenic Wnt10b blocks white and brown adipose development in vivo
   [PMID:15190075] (basis of the cold-induced thermogenesis annotation).
 - Hematopoietic stem/progenitor proliferation: WNT10B acts as a hematopoietic growth factor on
   CD34+ progenitors in coculture [PMID:9787155].

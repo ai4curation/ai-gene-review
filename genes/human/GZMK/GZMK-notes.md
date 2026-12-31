@@ -5,15 +5,10 @@ rows sharing a term share a verdict. No NEW rows.
 
 ## What the gene is
 
-- Granzyme K, tryptase-like granzyme, constitutively secreted by CD8+ T cells [PMID:39914456 "Strikingly,
-  unstimulated CD8+ T cells constitutively secreted GZMK"].
-- Initiates the GZMK complement pathway [PMID:39914456 "Here, we show that GZMK can activate the complement cascade
-  by cleaving the C2 and C4 proteins."; PMID:39814882 "We find that GZMK cleaves many complement components,
-  including C2, C3, C4 and C5, that collectively contribute to the activation of the complement cascade."], bound
-  to host membranes by heparan sulfate [PMID:39914456 "GZMK binds plasma membranes via interactions with heparan
-  sulfate glycosaminoglycans (HSGAGs), where it cleaves C4 and C2 to generate C4b and C2b."].
-- PAR1/PAR2 cleavage [PMID:35881628], LPS binding [PMID:24711407 "Here, we show that granzyme K (GrK) binds to
-  Gram-negative bacteria and their cell-wall component lipopolysaccharide (LPS)."], BID cleavage [PMID:17308307].
+- Granzyme K, tryptase-like granzyme, constitutively secreted by CD8+ T cells [source: PMID:39914456 "Strikingly, unstimulated CD8+ T cells constitutively secreted GZMK"].
+- Initiates the GZMK complement pathway [source: PMID:39914456 "Here, we show that GZMK can activate the complement cascade by cleaving the C2 and C4 proteins."] [source: PMID:39814882 "We find that GZMK cleaves many complement components, including C2, C3, C4 and C5, that collectively contribute to the activation of the complement cascade."], bound
+  to host membranes by heparan sulfate [source: PMID:39914456 "GZMK binds plasma membranes via interactions with heparan sulfate glycosaminoglycans (HSGAGs), where it cleaves C4 and C2 to generate C4b and C2b."].
+- PAR1/PAR2 cleavage [PMID:35881628], LPS binding [source: PMID:24711407 "Here, we show that granzyme K (GrK) binds to Gram-negative bacteria and their cell-wall component lipopolysaccharide (LPS)."], BID cleavage [PMID:17308307].
 
 ## Sources read
 

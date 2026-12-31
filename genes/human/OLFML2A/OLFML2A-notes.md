@@ -29,9 +29,9 @@ Every seeded annotation receives a current assessment. UNDECIDED marks unresolve
 - PANTHER PTHR23192:SF29 (OLFACTOMEDIN-LIKE PROTEIN 2A), the same subfamily as mouse Olfml2a Q8BHP7 (checked in UniProt REST, 2026-10-20). Mouse Q8BHP7 is the experimentally characterized one-to-one ortholog; all human GO rows other than the IBAs derive from it.
 
 ### Evidence
-- Mouse photomedin-1: secreted, disulfide-bonded dimer, O-glycosylated, cleaved mid-molecule after secretion; photomedins preferentially bind chondroitin sulfate E and heparin [PMID:15836428 "Among a panel of ECM components, including glycosaminoglycans, photomedins preferentially bound to chondroitin sulphate-E and heparin."]. Mouse UniProt attributes heparin/CS-E binding to Olfml2a with ECO:0000269 from this paper; human UniProt carries it by similarity ("Binds to heparin and chondroitin sulfate E."). Full text (PMC1180717) re-fetch attempted 2026-10-20: abstract only.
+- Mouse photomedin-1: secreted, disulfide-bonded dimer, O-glycosylated, cleaved mid-molecule after secretion; photomedins preferentially bind chondroitin sulfate E and heparin [source: PMID:15836428 "Among a panel of ECM components, including glycosaminoglycans, photomedins preferentially bound to chondroitin sulphate-E and heparin."]. Mouse UniProt attributes heparin/CS-E binding to Olfml2a with ECO:0000269 from this paper; human UniProt carries it by similarity ("Binds to heparin and chondroitin sulfate E."). Full text (PMC1180717) re-fetch attempted 2026-10-20: abstract only.
 - Mouse GOA (QuickGO 2026-10-20): ECM binding IDA, identical protein binding IPI, ECM IDA (PMID:15836428, PMID:18757743), ECM organization acts_upstream_of_or_within IDA (PMID:18757743). The ECM-organization row was not transferred to human and the PANTHER family review rates it UNRESOLVED; not proposed.
-- Podocyte major-process localization [PMID:22913984 "These proteins were expressed exclusively by podocytes, wherein they localized to major processes"].
+- Podocyte major-process localization [source: PMID:22913984 "These proteins were expressed exclusively by podocytes, wherein they localized to major processes"].
 - Cancer literature (AP-1/TNBC, AML prognosis; from the falcon report) is expression regulation/association, not molecular function.
 
 ### PAINT

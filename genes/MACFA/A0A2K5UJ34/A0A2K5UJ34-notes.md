@@ -10,7 +10,7 @@ ProtNLM2 prediction files were not opened or used.
   internal Met39 and lacks residues 1-38 (Q8N584 1-22 annotated disordered; Pfam PF10300 on
   Q8N584 spans 35-498, TPR repeats 315-348, 353-386, 485-518). So it is an N-terminally truncated
   alternative gene model, not a domain-lacking fragment
-  [file:MACFA/A0A2K5UJ34/A0A2K5UJ34-bioinformatics/RESULTS-rereview.md "Ungapped identity over the 545 aligned residues is 0.9963"].
+  [source: file:MACFA/A0A2K5UJ34/A0A2K5UJ34-bioinformatics/RESULTS-rereview.md "Ungapped identity over the 545 aligned residues is 0.9963"].
 - No reviewed or longer macaque TTC39C entry exists in UniProt (only A0A2K5UJ40, 75 aa), so the
   "same-gene canonical" relative rule does not apply; the closest canonical product is human
   TTC39C Q8N584.

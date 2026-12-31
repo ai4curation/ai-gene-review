@@ -7,7 +7,7 @@
   [source: file:PSEPK/pncC/pncC-uniprot.txt "NCBIfam; TIGR00199; PncC_domain; 1."].
 - Family function: bacterial PncC was established biochemically and genetically
   as NMN deamidase, routing NMN to NaMN and then through the Preiss-Handler
-  pathway [PMID:21953451, "the predominant route, PNC IV, proceeds via NMN deamidation to NaMN, which is then converted to NAD by entering the Preiss-Handler pathway;"].
+  pathway [source: PMID:21953451 "the predominant route, PNC IV, proceeds via NMN deamidation to NaMN, which is then converted to NAD by entering the Preiss-Handler pathway;"].
 - Reaction grounding: NMN plus water yields NaMN and ammonium
   [RHEA:12400, nicotinamide-nucleotide amidase reaction].
 - Evidence limit: Q88ME5 itself has not been assayed; GO:0019159 is accepted
@@ -16,8 +16,7 @@
   nicotinamidase chemistry and recovered the conserved family evidence. Its
   report also states that there is "No direct experimental characterization of
   the P. putida KT2440 protein" and that quantitative specificity has not been
-  measured [file:PSEPK/pncC/pncC-deep-research-openscientist.md, "No direct
-  experimental characterization of the P. putida KT2440 protein."]. Claims
+  measured [source: file:PSEPK/pncC/pncC-deep-research-openscientist.md "No direct experimental characterization of the P. putida KT2440 protein."]. Claims
   about NMN detoxification, cytoplasmic localization, and a target-level
   pyridine-nucleotide-cycle process are therefore retained as ortholog context
   rather than used for a NEW biological-process annotation.

@@ -15,9 +15,9 @@ Ral2 is a Ras1-Scd pathway protein essential for mating/conjugation and cell mor
 
 ### Key Evidence
 
-- ral2 deletion mutants are spherical (not rod-shaped), have no mating activity, and do not respond to mating pheromone, phenocopying ras1- mutants [PMID:2586528 "The disruptants showed the same phenotype as the original ral2 isolates, i.e., they had spherical cells, had no detectable mating activity, and exhibited no response to the mating pheromone"]
-- Activated ras1 (ras1Val-17) rescues ral2 mutants, placing ral2 upstream of ras1 [PMID:2586528 "Either multiple copies or even a single copy of the ras1Val-17 allele...restored rodlike cell morphology and ability to respond to the mating factor to ral2 mutants"]
-- Genetic epistasis: ral1, ral2, ras1 function in a common pathway in that order [PMID:3071741 "the ral1, ral2 and ras1 genes may function in a common pathway in that order"]
+- ral2 deletion mutants are spherical (not rod-shaped), have no mating activity, and do not respond to mating pheromone, phenocopying ras1- mutants [source: PMID:2586528 "The disruptants showed the same phenotype as the original ral2 isolates, i.e., they had spherical cells, had no detectable mating activity, and exhibited no response to the mating pheromone"]
+- Activated ras1 (ras1Val-17) rescues ral2 mutants, placing ral2 upstream of ras1 [source: PMID:2586528 "Either multiple copies or even a single copy of the ras1Val-17 allele...restored rodlike cell morphology and ability to respond to the mating factor to ral2 mutants"]
+- Genetic epistasis: ral1, ral2, ras1 function in a common pathway in that order [source: PMID:3071741 "the ral1, ral2 and ras1 genes may function in a common pathway in that order"]
 - Multiple copies of ral2 or ral3 partially rescue ral1- strains [PMID:3071741]
 - ral2 deletion increases cell width, along with other Cdc42-pathway deletions (scd1, scd2, rga4, ras1, efc25) [PMID:21551073]
 
@@ -40,9 +40,7 @@ The Ras1 signaling pathway in S. pombe:
   screen, but the accessible PMID:16823372 record contains only the study-level abstract,
   not the Ral2-specific image or classification. No independent Ral2 localization
   study was recovered, so this annotation is UNDECIDED and ER is not used as a core
-  location. [PMID:16823372 "we determined the localization of 4,431 proteins, corresponding
-  to approximately 90% of the fission yeast proteome, by tagging each ORF with the
-  yellow fluorescent protein."]
+  location. [source: PMID:16823372 "we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein."]
 
 ## PANTHER family interpretation
 
@@ -78,15 +76,10 @@ ral2 deletion does NOT affect vegetative growth - only mating and cell morpholog
   the more specific positive conjugation signal-transduction synthesis.
 - Accepted the new GO:0031137 IBA because the node is grounded by Ral2's direct mating
   phenotype; Ral2 appearing in its own source set is expected experimental grounding,
-  not circularity. [PMID:2586528 "The disruptants showed the same phenotype as the
-  original ral2 isolates, i.e., they had spherical cells, had no detectable mating
-  activity, and exhibited no response to the mating pheromone, but their vegetative
-  growth was apparently normal."]
+  not circularity. [source: PMID:2586528 "The disruptants showed the same phenotype as the original ral2 isolates, i.e., they had spherical cells, had no detectable mating activity, and exhibited no response to the mating pheromone, but their vegetative growth was apparently normal."]
 - Accepted GO:2000784 because activated ras1Val-17 restores rod-like morphology to
   ral2 mutants, directly placing Ral2 upstream of Ras1 in cell-polarity control.
-  [PMID:2586528 "Either multiple copies or even a single copy of the ras1Val-17 allele,
-  which is an activated form of ras1, restored rodlike cell morphology and ability
-  to respond to the mating factor to ral2 mutants."]
+  [source: PMID:2586528 "Either multiple copies or even a single copy of the ras1Val-17 allele, which is an activated form of ras1, restored rodlike cell morphology and ability to respond to the mating factor to ral2 mutants."]
 - Refreshed PMID:2586528 and PMID:2038319 through the publication wrapper. PMC exposes
   only abstract and document furniture for these scanned-era articles, so their
   records remain abstract-only and no unavailable full-text claims are made.

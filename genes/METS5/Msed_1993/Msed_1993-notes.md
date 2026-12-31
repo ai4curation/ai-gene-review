@@ -16,28 +16,28 @@ were found but could not be cached (`just fetch-pmid` failed), so they are not c
   BRENDA 1.1.1.298; family "3-hydroxyacyl-CoA dehydrogenase family" (ARBA); Pfam PF02737
   3HCDH_N + PF00725 3HCDH; PANTHER PTHR48075:SF1 "lambda-crystallin homolog".
 - Native enzyme partially purified from autotrophic cells and identified by peptide mass
-  fingerprinting: [PMID:19684143 "The best hit was with the gene gi|146304741 (100% identity, 54% coverage), annotated as 3-hydroxyacyl-CoA dehydrogenase (NAD binding) gene, encoding a 35.3-kDa protein (Msed_1993; 314 amino acids)."]
-- Recombinant enzyme: [PMID:19684143 "The malonic semialdehyde reductase gene encoding the Msed_1993 protein was cloned into the expression vector pT7-7 ( 43 ) and expressed in E. coli Rosetta 2(DE3)."]
+  fingerprinting: [source: PMID:19684143 "The best hit was with the gene gi|146304741 (100% identity, 54% coverage), annotated as 3-hydroxyacyl-CoA dehydrogenase (NAD binding) gene, encoding a 35.3-kDa protein (Msed_1993; 314 amino acids)."]
+- Recombinant enzyme: [source: PMID:19684143 "The malonic semialdehyde reductase gene encoding the Msed_1993 protein was cloned into the expression vector pT7-7 ( 43 ) and expressed in E. coli Rosetta 2(DE3)."]
   Specific activity 200 U/mg at 65 C; homotrimer:
-  [PMID:19684143 "The native molecular mass determined by gel filtration was 105 ± 10 kDa, suggesting a homotrimeric subunit composition."]
-- Kinetics: [PMID:19684143 "The apparent K m for malonic semialdehyde was 70 ± 10 μM, and the apparent K m for NADPH was 70 ± 20 μM."]
-- Cofactor: NADPH preferred, NADH partial: [PMID:19684143 "NADH (20% activity) could partially substitute for NADPH (100%)."]
-- Substrate specificity: [PMID:19684143 "Succinic semialdehyde, acetaldehyde, butyraldehyde, propionaldehyde, or glutaraldehyde did not serve as a substrate"]
+  [source: PMID:19684143 "The native molecular mass determined by gel filtration was 105 ± 10 kDa, suggesting a homotrimeric subunit composition."]
+- Kinetics: [source: PMID:19684143 "The apparent K m for malonic semialdehyde was 70 ± 10 μM, and the apparent K m for NADPH was 70 ± 20 μM."]
+- Cofactor: NADPH preferred, NADH partial: [source: PMID:19684143 "NADH (20% activity) could partially substitute for NADPH (100%)."]
+- Substrate specificity: [source: PMID:19684143 "Succinic semialdehyde, acetaldehyde, butyraldehyde, propionaldehyde, or glutaraldehyde did not serve as a substrate"]
 - No metal requirement; not classifiable from sequence:
-  [PMID:19684143 "This enzyme cannot be classified unambiguously, and no divalent metal ion was required."]
-- Summary sentence: [PMID:19684143 "Malonic semialdehyde reductase, a member of the 3-hydroxyacyl-CoA dehydrogenase family, reduces malonic semialdehyde with NADPH to 3-hydroxypropionate."]
+  [source: PMID:19684143 "This enzyme cannot be classified unambiguously, and no divalent metal ion was required."]
+- Summary sentence: [source: PMID:19684143 "Malonic semialdehyde reductase, a member of the 3-hydroxyacyl-CoA dehydrogenase family, reduces malonic semialdehyde with NADPH to 3-hydroxypropionate."]
 
 ## Physiological role
 
 - Activity in extracts is about five-fold higher in autotrophic cells:
-  [PMID:19684143 "The specific activity of this conversion in autotrophically grown cells was 1.8 μmol min −1 mg −1 protein, whereas in heterotrophically grown cells the specific activity was 0.35 μmol min −1 mg −1 protein."]
+  [source: PMID:19684143 "The specific activity of this conversion in autotrophically grown cells was 1.8 μmol min −1 mg −1 protein, whereas in heterotrophically grown cells the specific activity was 0.35 μmol min −1 mg −1 protein."]
 - NADPH preference argues for the reductive (anabolic) direction:
-  [PMID:19684143 "Also, the NADPH specificity suggests that they function as reductases in an anabolic pathway rather than as dehydrogenases in a catabolic pathway."]
-- Gene neighbourhood: [PMID:19684143 "the malonic semialdehyde reductase gene is located eight genes downstream of the 3-hydroxypropionyl-CoA dehydratase gene (Msed_2001)"]
+  [source: PMID:19684143 "Also, the NADPH specificity suggests that they function as reductases in an anabolic pathway rather than as dehydrogenases in a catabolic pathway."]
+- Gene neighbourhood: [source: PMID:19684143 "the malonic semialdehyde reductase gene is located eight genes downstream of the 3-hydroxypropionyl-CoA dehydratase gene (Msed_2001)"]
 - In vivo function in a heterologous host: Msed_1993 was the "E3" enzyme in the
   three-enzyme module (with ACC/PCC and MCR) that let engineered Pyrococcus furiosus make
-  3-hydroxypropionate from CO2. [PMID:23530213 "E3 (malonate semialdehyde reductase, Msed_1993)"]
-  [PMID:23530213 "E2 breaks the CoA–thioester bond and, with E3, reduces the carboxylate to an alcohol with NADPH as the electron donor."]
+  3-hydroxypropionate from CO2. [source: PMID:23530213 "E3 (malonate semialdehyde reductase, Msed_1993)"]
+  [source: PMID:23530213 "E2 breaks the CoA–thioester bond and, with E3, reduces the carboxylate to an alcohol with NADPH as the electron donor."]
 - Not in the 2016 kinetic reconstruction (PMID:27771364), which started from 3-hydroxypropionate.
 
 ## GO term choices

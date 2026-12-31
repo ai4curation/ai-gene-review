@@ -18,32 +18,32 @@
 ### Biology, with provenance
 
 - Bub3 is the reader of Mps1-phosphorylated Spc105/Knl1 MELT motifs
-  [PMID:24066227 "In this study, we report that Bub3, a 7-bladed β-propeller, is the MELT(P) reader."].
+  [source: PMID:24066227 "In this study, we report that Bub3, a 7-bladed β-propeller, is the MELT(P) reader."].
   Bub3 alone binds MELT2P with ~10-fold lower affinity than Bub1-Bub3
-  [PMID:24066227 "we observed a 10-fold reduction in the binding affinity of Bub3 for the MELT2P peptide (KD = 2 µM; Figure 4D) compared to the Bub1–Bub3 complex (Figure 1E), indicating that Bub1 does indeed positively contribute to the interaction."].
+  [source: PMID:24066227 "we observed a 10-fold reduction in the binding affinity of Bub3 for the MELT2P peptide (KD = 2 µM; Figure 4D) compared to the Bub1–Bub3 complex (Figure 1E), indicating that Bub1 does indeed positively contribute to the interaction."].
 - Interface mutant R217A/R239A: no kinetochore localization, Bub1 delocalized, checkpoint lost
-  [PMID:24066227 "Conversely, bub3Δ cells and bub3Δ expressing Bub3R217A–R239A-mCherry cells were unable to arrest, re-replicated their DNA, and re-budded, indicative of a disrupted SAC"].
+  [source: PMID:24066227 "Conversely, bub3Δ cells and bub3Δ expressing Bub3R217A–R239A-mCherry cells were unable to arrest, re-replicated their DNA, and re-budded, indicative of a disrupted SAC"].
 - Kinetochore localization every cycle, shortly before budding until ~metaphase
-  [PMID:24066227 "Bub3-mCherry appeared to co-localize with Mtw1 shortly before budding and until approximately metaphase"].
+  [source: PMID:24066227 "Bub3-mCherry appeared to co-localize with Mtw1 shortly before budding and until approximately metaphase"].
 - Bub3's only kinetochore requirement is to localize Bub1; Mad1 binds Mps1-phosphorylated Bub1
-  [PMID:24402315 "This suggests that the only requirement for Bub3 kinetochore localization in spindle checkpoint initiation is to localize Bub1."].
+  [source: PMID:24402315 "This suggests that the only requirement for Bub3 kinetochore localization in spindle checkpoint initiation is to localize Bub1."].
 - Recruitment follows mass action; Mps1/Glc7 balance sets MELpT number
-  [PMID:27170178 "Mps1 kinase, which phosphorylates MELT repeats to enable Bub3-Bub1 recruitment, and Glc7 phosphatase, which dephosphorylates MELpT to suppress Bub3-Bub1 recruitment"].
+  [source: PMID:27170178 "Mps1 kinase, which phosphorylates MELT repeats to enable Bub3-Bub1 recruitment, and Glc7 phosphatase, which dephosphorylates MELpT to suppress Bub3-Bub1 recruitment"].
 - Bub1 and Mad3 GLEBS motifs bind the same top-face groove, mutually exclusive
-  [PMID:17227844 "Crystal structures of these peptides with Bub3 show that the interactions for Mad3 and Bub1 are similar and mutually exclusive."];
-  Mad3-Bub3 is a stable heterodimer [PMID:17227844 "Mad3 forms a stable heterodimer with Bub3."].
+  [source: PMID:17227844 "Crystal structures of these peptides with Bub3 show that the interactions for Mad3 and Bub1 are similar and mutually exclusive."];
+  Mad3-Bub3 is a stable heterodimer [source: PMID:17227844 "Mad3 forms a stable heterodimer with Bub3."].
 - MCC: Bub3 co-IPs with Cdc20, Mad1, Mad2; WD40 mutants W31G/W120G lose Mad2/Mad3/Cdc20 binding
-  and checkpoint [PMID:11726501 "point mutations altering the conserved WD40 motifs of Bub3 ... disrupt its association with Mad2, Mad3 and Cdc20, as well as proper checkpoint response."];
-  complex forms without kinetochores [PMID:11726501 "Formation of the Bub3-Cdc20 complex requires all kinetochore checkpoint proteins but, surprisingly, not intact kinetochores."].
+  and checkpoint [source: PMID:11726501 "point mutations altering the conserved WD40 motifs of Bub3 ... disrupt its association with Mad2, Mad3 and Cdc20, as well as proper checkpoint response."];
+  complex forms without kinetochores [source: PMID:11726501 "Formation of the Bub3-Cdc20 complex requires all kinetochore checkpoint proteins but, surprisingly, not intact kinetochores."].
 - Stoichiometry: small Mad2-Mad3-Bub3-Cdc20 pool vs large Mad2-Cdc20 pool, kinetochore-independent
-  [PMID:15879521 "There is a small amount of Mad2-Mad3-Bub3-Cdc20 and a much larger amount of a complex that contains Mad2-Cdc20."].
+  [source: PMID:15879521 "There is a small amount of Mad2-Mad3-Bub3-Cdc20 and a much larger amount of a complex that contains Mad2-Cdc20."].
 - Biochemistry: Mad3-Bub3 + Mad2 lock Cdc20 on APC/C, block securin ubiquitination, promote Cdc20
-  autoubiquitination [PMID:22940250 "Reconstitution with purified components revealed that a Mad3-Bub3 complex synergizes with Mad2 to lock Cdc20 on the APC/C and stimulate Cdc20 autoubiquitination, while inhibiting ubiquitination of substrates."].
+  autoubiquitination [source: PMID:22940250 "Reconstitution with purified components revealed that a Mad3-Bub3 complex synergizes with Mad2 to lock Cdc20 on the APC/C and stimulate Cdc20 autoubiquitination, while inhibiting ubiquitination of substrates."].
   Mad3 alone is insoluble; the assayed entity is the Mad3-Bub3 heterodimer.
 - Topo II checkpoint: Bub3 partially required
-  [PMID:16651657 "The spindle checkpoint protein Bub3 appeared to be partially required for the G2/M delay"].
+  [source: PMID:16651657 "The spindle checkpoint protein Bub3 appeared to be partially required for the G2/M delay"].
 - BIR: bub3 reduces BIR because the SAC extends G2/M arrest
-  [PMID:41398407 "Our screen identified a BIR defect in strains with deletion of the SAC genes BUB1 and BUB3, suggesting a role for the SAC in BIR."].
+  [source: PMID:41398407 "Our screen identified a BIR defect in strains with deletion of the SAC genes BUB1 and BUB3, suggesting a role for the SAC in BIR."].
 
 ### Decisions and rationale
 

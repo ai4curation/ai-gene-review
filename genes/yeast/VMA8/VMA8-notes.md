@@ -6,31 +6,24 @@
   biochemical identification matched tryptic peptides from the isolated
   vacuolar proton-translocating ATPase to ORF11/VMA8, and vma8 deletion
   abolished vacuolar membrane V-ATPase activity while leaving Vo subunits stable
-  in the membrane [PMID:7797485, "Vacuolar membranes isolated from vma8 delta
-  yeast cells exhibited no V-ATPase activity"].
+  in the membrane [source: PMID:7797485 "Vacuolar membranes isolated from vma8 delta yeast cells exhibited no V-ATPase activity"].
 - Vma8/D is part of the central rotor that couples ATP hydrolysis in V1 to
   proton translocation through Vo, not an independently catalytic ATPase.
   VMA8 point mutants that retained near-normal subunit levels and assembly
   reduced both proton transport and concanamycin-sensitive ATPase activity, with
   M221V and V71D/E220V specifically uncoupling transport from ATP hydrolysis
-  [PMID:10801866, "significant uncoupling of proton transport and ATPase
-  activity"].
+  [source: PMID:10801866 "significant uncoupling of proton transport and ATPase activity"].
 - Structural work directly places the D subunit in the V1 rotor. The 2015
   cryo-EM V1Vo structures captured three rotational states of yeast V-ATPase
-  [PMID:25971514, "three rotational states of the V-ATPase from the yeast
-  Saccharomyces cerevisiae"], and the 2016 autoinhibited V1 crystal structure
-  describes D as the central rotor shaft [PMID:27295975, "The central rotor
-  subunit D is an elongated coiled-coil folded as a hairpin"].
+  [source: PMID:25971514 "three rotational states of the V-ATPase from the yeast Saccharomyces cerevisiae"], and the 2016 autoinhibited V1 crystal structure
+  describes D as the central rotor shaft [source: PMID:27295975 "The central rotor subunit D is an elongated coiled-coil folded as a hairpin"].
 - Vma8 is shared by Vph1- and Stv1-containing V-ATPases. Vph1 marks the
   vacuolar enzyme, while Stv1 targets a lower-activity but still fully coupled
-  isoform to the Golgi apparatus and endosomes [PMID:30910982, "Stv1p, which is
-  targeted to the Golgi apparatus and endosomes"].
+  isoform to the Golgi apparatus and endosomes [source: PMID:30910982 "Stv1p, which is targeted to the Golgi apparatus and endosomes"].
 - The 2024 RAVE:V1 partial-complex structure is useful context for assembly and
   reassembly of the Vma8-containing V1 sector: RAVE binds V1 after dissociation
   and its structure appears to capture a snapshot before subunit H inhibition is
-  released and subunit C/Vo reassembly is completed [PMID:39625975, "Therefore,
-  the structure likely presents just one snapshot in the process of RAVE-mediated
-  V-ATPase reassembly"].
+  released and subunit C/Vo reassembly is completed [source: PMID:39625975 "Therefore, the structure likely presents just one snapshot in the process of RAVE-mediated V-ATPase reassembly"].
 
 ## Annotation decisions
 

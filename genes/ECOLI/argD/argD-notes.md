@@ -8,7 +8,7 @@
 - Literature checked (cached abstracts; full text available only where the cache says so):
   PMID:10074354, PMID:25243376.
 - Core function: succinyldiaminopimelate:2-oxoglutarate transaminase activity (GO:0009016),
-  [PMID:10074354 "This enzyme exhibits both NAcOATase and DapATase activity, with similar specificity constants for N-acetylornithine and N-succinyl-L,L-DAP, suggesting that it can function in both lysine and arginine biosynthesis."].
+  [source: PMID:10074354 "This enzyme exhibits both NAcOATase and DapATase activity, with similar specificity constants for N-acetylornithine and N-succinyl-L,L-DAP, suggesting that it can function in both lysine and arginine biosynthesis."].
 - Used as the experimentally characterised E. coli exemplar for its step in
   `modules/lysine_biosynthesis.yaml`; the P. putida KT2440 ortholog is the second,
   family-rule-only exemplar.

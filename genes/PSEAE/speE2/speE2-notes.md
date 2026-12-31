@@ -9,13 +9,9 @@ shared node to coordinate.
 ## Function
 
 - Spermidine synthase (EC 2.5.1.16): putrescine + decarboxy-AdoMet -> spermidine
-  [file:PSEAE/speE2/speE2-uniprot.txt "Catalyzes the irreversible transfer of a
-  propylamine group from the amino donor S-adenosylmethioninamine (decarboxy-AdoMet)
-  to putrescine (1,4-diaminobutane) to yield spermidine"].
+  [source: file:PSEAE/speE2/speE2-uniprot.txt "Catalyzes the irreversible transfer of a propylamine group from the amino donor S-adenosylmethioninamine (decarboxy-AdoMet) to putrescine (1,4-diaminobutane) to yield spermidine"].
 - PA4774 mutant makes no surface spermidine; restored by complementation; surface
-  spermidine stabilises the OM [PMID:22155771 "mutant did not produce spermidine on
-  the cell surface, but genetic complementation restored surface spermidine
-  production"].
+  spermidine stabilises the OM [source: PMID:22155771 "mutant did not produce spermidine on the cell surface, but genetic complementation restored surface spermidine production"].
 
 ## PseudoCAP IBA-seed assessment
 

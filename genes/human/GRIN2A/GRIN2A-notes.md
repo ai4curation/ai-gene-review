@@ -12,20 +12,16 @@
 ## Core biology
 - GluN2A is one of four GluN2 subunits of NMDA receptors. Receptors are heterotetramers of two GluN1 +
   two GluN2 (A–D) and/or GluN3. **GluN2 binds glutamate; GluN1 binds the co-agonist glycine/D-serine**
-  [PMID:12805203 "NMDA receptors require both glycine and glutamate for activation with NR1 and NR2
-  forming glycine and glutamate sites, respectively"]. Channel opening needs both ligands plus
+  [source: PMID:12805203 "NMDA receptors require both glycine and glutamate for activation with NR1 and NR2 forming glycine and glutamate sites, respectively"]. Channel opening needs both ligands plus
   depolarisation to relieve Mg2+ block. The channel conducts Na+, K+ and Ca2+; Ca2+ entry drives
   plasticity.
 - UniProt records experimental/structural L-glutamate binding residues on GluN2A (FT BINDING
   L-glutamate 511/513/518/689/690/731, ECO:0000269|PubMed:26875626 and PDB evidence), and a
   high-affinity N-terminal-domain Zn2+ site (44/128/266/282). Zinc is a GluN2A-selective allosteric
-  inhibitor [PMID:27288002 "marked alterations in the sensitivity to zinc, a potent allosteric
-  inhibitor of GluN1/GluN2A receptors"].
+  inhibitor [source: PMID:27288002 "marked alterations in the sensitivity to zinc, a potent allosteric inhibitor of GluN1/GluN2A receptors"].
 - Recombinant human GluN1/GluN2A channels have NMDA-receptor properties [PMID:8768735 cloning in
   oocytes]. Disease-variant studies establish the channel's gating/permeability: L812M gain-of-function
-  [PMID:24504326 "the mutation enhances agonist potency, decreases sensitivity to negative modulators
-  including magnesium, protons and zinc, prolongs the synaptic response time course and increases
-  single-channel open probability"], M3/pre-M1 variants [PMID:36117210, PMID:38538865], trafficking and
+  [source: PMID:24504326 "the mutation enhances agonist potency, decreases sensitivity to negative modulators including magnesium, protons and zinc, prolongs the synaptic response time course and increases single-channel open probability"], M3/pre-M1 variants [PMID:36117210, PMID:38538865], trafficking and
   agonist potency [PMID:28242877], schizophrenia LoF vs epilepsy GoF [PMID:38307912].
 
 ## Key review decisions

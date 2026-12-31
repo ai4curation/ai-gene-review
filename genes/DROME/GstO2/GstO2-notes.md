@@ -4,8 +4,7 @@
   isoform A", FlyBase FBgn0035906, GeneID 38974). GOA has 20 rows, all keyed to Q9VSL5.
 - Q9VSL5 = isoform A (active-site motif CPFS, Cys31). Q9VSL4 = isoform B (CPYS). The GOA rows are
   not isoform-tagged, so experiments on either isoform land on Q9VSL5.
-- Literature naming: CG6673 = "DmGSTO1" in Kim/Yim papers [PMID:22219196 "CG6673 is also called
-  D. melanogaster GSTO1 (DmGSTO1)"], = GstO2 in current FlyBase/Saisawang nomenclature.
+- Literature naming: CG6673 = "DmGSTO1" in Kim/Yim papers [source: PMID:22219196 "CG6673 is also called D. melanogaster GSTO1 (DmGSTO1)"], = GstO2 in current FlyBase/Saisawang nomenclature.
 - Key paper read in full: PMID:22219196 (Kim et al. 2012 JBC). Isoform A directly glutathionylates
   ATP synthase beta in vitro, C31A dead; isoform B carries most DHAR activity in vivo.
 - Decisions:

@@ -38,8 +38,8 @@ Scope: all six GOA rows, description and core function re-examined against the c
 - DNA binding on yeast RPC53 is itself only InterPro2GO IEA.
 
 ### Decisions
-- GO:0003677 DNA binding (IEA): ACCEPT -> KEEP_AS_NON_CORE. The C53 cross-link to the template strand [PMID:19940126 "Protein-RNA and protein-DNA photochemical cross-linking analysis places a segment of C53 close to the RNA 3' end and transcribed DNA strand"] shows proximity inside the elongation complex, not an autonomous binding activity.
-- GO:0005666 (IBA, IEA), GO:0042797 (IBA), GO:0006383 (IEA): ACCEPT; reasons rewritten to cite subfamily membership and the PAINT node. [PMID:16362040 "The specific requirement for the C37-C53 complex in terminator recognition was determined."] [PMID:16362040 "Pol III purified from this strain lacked the C37 subunit in addition to C11 and C53"] (S. cerevisiae, per the paper's keywords).
+- GO:0003677 DNA binding (IEA): ACCEPT -> KEEP_AS_NON_CORE. The C53 cross-link to the template strand [source: PMID:19940126 "Protein-RNA and protein-DNA photochemical cross-linking analysis places a segment of C53 close to the RNA 3' end and transcribed DNA strand"] shows proximity inside the elongation complex, not an autonomous binding activity.
+- GO:0005666 (IBA, IEA), GO:0042797 (IBA), GO:0006383 (IEA): ACCEPT; reasons rewritten to cite subfamily membership and the PAINT node. [source: PMID:16362040 "The specific requirement for the C37-C53 complex in terminator recognition was determined."] [source: PMID:16362040 "Pol III purified from this strain lacked the C37 subunit in addition to C11 and C53"] (S. cerevisiae, per the paper's keywords).
 - GO:0005634 nucleus (IEA, ARBA-derived SubCell): ACCEPT, grounded in pol III membership, not in the ARBA line.
 - Description and core function rewritten to state orthology (C53/POLR3D), domain layout and the initiation/termination/reinitiation roles; reference_review added for all non-GO_REF references.
 

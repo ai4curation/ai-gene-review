@@ -1,7 +1,7 @@
 # EFR (EF-TU RECEPTOR) — Arabidopsis thaliana, UniProt C0LGT6, At5g20480
 
 Research journal for the GO annotation review. Provenance is inline as
-[PMID:xxxx "verbatim quote"] or from the UniProt record (C0LGT6).
+`[source: PMID:xxxx "verbatim quote"]` or from the UniProt record (C0LGT6).
 
 ## Summary of biology
 
@@ -15,39 +15,39 @@ transmembrane helix (654–674), cytoplasmic kinase domain (712–1001)
 (UniProt C0LGT6 FT lines).
 
 ### Identity / discovery
-- [PMID:16713565 "we used this finding in a targeted reverse-genetic approach to identify a receptor kinase essential for EF-Tu perception, which we called EFR"]
-- [PMID:16713565 "Nicotiana benthamiana, a plant unable to perceive EF-Tu, acquires EF-Tu binding sites and responsiveness upon transient expression of EFR"] — gain-of-function shows EFR is sufficient for elf18 perception/responsiveness.
-- [PMID:16713565 "These results demonstrate that EFR is the EF-Tu receptor and that plant defense responses induced by PAMPs such as EF-Tu reduce transformation by Agrobacterium"]
-- Disruption phenotype: efr mutants → enhanced susceptibility to Agrobacterium (R. radiobacter) [PMID:16713565 "Arabidopsis efr mutants show enhanced susceptibility to the bacterium Agrobacterium tumefaciens, as revealed by a higher efficiency of T-DNA transformation"].
+- [source: PMID:16713565 "we used this finding in a targeted reverse-genetic approach to identify a receptor kinase essential for EF-Tu perception, which we called EFR"]
+- [source: PMID:16713565 "Nicotiana benthamiana, a plant unable to perceive EF-Tu, acquires EF-Tu binding sites and responsiveness upon transient expression of EFR"] — gain-of-function shows EFR is sufficient for elf18 perception/responsiveness.
+- [source: PMID:16713565 "These results demonstrate that EFR is the EF-Tu receptor and that plant defense responses induced by PAMPs such as EF-Tu reduce transformation by Agrobacterium"]
+- Disruption phenotype: efr mutants → enhanced susceptibility to Agrobacterium (R. radiobacter) [source: PMID:16713565 "Arabidopsis efr mutants show enhanced susceptibility to the bacterium Agrobacterium tumefaciens, as revealed by a higher efficiency of T-DNA transformation"].
 
 ### Catalytic / kinase activity
 - UniProt: EC 2.7.11.1; serine/threonine protein kinase. CATALYTIC ACTIVITY records cite PubMed:18158241 and PubMed:29649442.
 - Autophosphorylation upon elicitation [UniProt PTM: "Autophosphorylated after elicitation with elfl18"].
-- EFR directly phosphorylates the RLCK BIK1 [PMID:29649442 "EFR regulates the phytohormone jasmonic acid (JA) through direct phosphorylation of a receptor-like cytoplasmic kinase, BIK1"].
+- EFR directly phosphorylates the RLCK BIK1 [source: PMID:29649442 "EFR regulates the phytohormone jasmonic acid (JA) through direct phosphorylation of a receptor-like cytoplasmic kinase, BIK1"].
 - Active-site/catalytic D849; D849N abolishes kinase activity [UniProt MUTAGEN 849 "D->N: Loss of kinase activity"].
-- Tyrosine phosphorylation: EFR is activated by phosphorylation on tyrosines; Y836 is required [PMID:24625928 "is activated upon ligand binding by phosphorylation on its tyrosine residues. Phosphorylation of a single tyrosine residue, Y836, is required for activation of EFR and downstream immunity"]. Y836F: "Loss of elf18-triggered immunity, but no effect on the kinase activity" [UniProt MUTAGEN 836].
+- Tyrosine phosphorylation: EFR is activated by phosphorylation on tyrosines; Y836 is required [source: PMID:24625928 "is activated upon ligand binding by phosphorylation on its tyrosine residues. Phosphorylation of a single tyrosine residue, Y836, is required for activation of EFR and downstream immunity"]. Y836F: "Loss of elf18-triggered immunity, but no effect on the kinase activity" [UniProt MUTAGEN 836].
 
 ### Receptor / transmembrane signaling
 - Type I single-pass membrane protein; combines elf18 ligand binding (ectodomain) with intracellular kinase signaling — fits GO:0019199 transmembrane receptor protein kinase activity (def: "Combining with a signal and transmitting the signal from one side of the membrane to the other to initiate a change in cell activity by catalysis of the reaction: a protein + ATP = a phosphoprotein + ADP").
 - Last two LRRs (561–597) necessary for elf18 binding [UniProt DOMAIN "The last two LRR (561-597) are necessary for elf18 binding and functionality"].
-- Co-receptor: ligand-induced complex with SERK3/BAK1 (and SERK4/BKK1, SERK1, SERK2) [UniProt SUBUNIT "Interacts with SERK3/BAK1, SERK4/BKK1, SERK1 and SERK2 in a specific ligand-induced manner"]. BAK1 required for early elf18 signaling [PMID:20113440 "electrical signaling in response to either flg22 or elf 18 critically depends on the activity of the FLS2-associated receptor-like kinase BAK1"].
+- Co-receptor: ligand-induced complex with SERK3/BAK1 (and SERK4/BKK1, SERK1, SERK2) [UniProt SUBUNIT "Interacts with SERK3/BAK1, SERK4/BKK1, SERK1 and SERK2 in a specific ligand-induced manner"]. BAK1 required for early elf18 signaling [source: PMID:20113440 "electrical signaling in response to either flg22 or elf 18 critically depends on the activity of the FLS2-associated receptor-like kinase BAK1"].
 
 ### Downstream signaling / PTI outputs
 - elf18 (via EFR) and flg22 (via FLS2) "activate a common set of signaling events and defense responses" [PMID:16713565].
-- Early signaling: Ca2+-associated plasma-membrane anion channel opening / depolarization [PMID:20113440 "activation of FLS2 and EFR lead to BAK1-dependent, calcium-associated plasma membrane anion channel opening as an initial step in the pathogen defense pathway"]. This is the IMP support for GO:0140426 (PAMP receptor signaling pathway).
-- ROS burst, phosphorylation, gene expression, callose [PMID:23395902 "Perception of flg22, elf18 or chitin induces a series of early immune responses, including a rapid burst of reactive oxygen species (ROS), phosphorylation events, gene expression, as well as late responses such as callose deposition"].
-- Hormone branch: EFR–BIK1 axis regulates JA/SA; PRR–BIK1–WRKY [PMID:29649442 "the mechanistic basis of signal transduction from PRR to phytohormones, mediated through a PRR-BIK1-WRKY axis"].
+- Early signaling: Ca2+-associated plasma-membrane anion channel opening / depolarization [source: PMID:20113440 "activation of FLS2 and EFR lead to BAK1-dependent, calcium-associated plasma membrane anion channel opening as an initial step in the pathogen defense pathway"]. This is the IMP support for GO:0140426 (PAMP receptor signaling pathway).
+- ROS burst, phosphorylation, gene expression, callose [source: PMID:23395902 "Perception of flg22, elf18 or chitin induces a series of early immune responses, including a rapid burst of reactive oxygen species (ROS), phosphorylation events, gene expression, as well as late responses such as callose deposition"].
+- Hormone branch: EFR–BIK1 axis regulates JA/SA; PRR–BIK1–WRKY [source: PMID:29649442 "the mechanistic basis of signal transduction from PRR to phytohormones, mediated through a PRR-BIK1-WRKY axis"].
 
 ### Subcellular location & ER quality control
 - Cell membrane (plasma membrane); endomembrane system (single-pass type I) [UniProt SUBCELLULAR LOCATION]. ISM:TAIR plasma membrane (GO_REF:0000122 AtSubP), IEA UniProtKB-SubCell.
-- ER quality control needed for biogenesis/maturation: STT3a-OST, CRT3 (calreticulin-3), UGGT, ERdj3B/ERD2B; N-glycosylation [PMID:19763087 "EFR accumulation and signalling ... are impaired in psl1, psl2, and stt3a plants. PSL1 and PSL2, respectively, encode calreticulin3 (CRT3) and UDP-glucose:glycoprotein glycosyltransferase that act in concert with STT3A-containing oligosaccharyltransferase complex in an N-glycosylation pathway in the endoplasmic reticulum"]. UniProt: "Specific endoplasmic reticulum quality control components (ERD2B, CRT3, UGGT and STT3A) are required for the biogenesis of EFR."
+- ER quality control needed for biogenesis/maturation: STT3a-OST, CRT3 (calreticulin-3), UGGT, ERdj3B/ERD2B; N-glycosylation [source: PMID:19763087 "EFR accumulation and signalling ... are impaired in psl1, psl2, and stt3a plants. PSL1 and PSL2, respectively, encode calreticulin3 (CRT3) and UDP-glucose:glycoprotein glycosyltransferase that act in concert with STT3A-containing oligosaccharyltransferase complex in an N-glycosylation pathway in the endoplasmic reticulum"]. UniProt: "Specific endoplasmic reticulum quality control components (ERD2B, CRT3, UGGT and STT3A) are required for the biogenesis of EFR."
 - PMID:19763087 also annotated by TAIR for immune response-regulating signaling pathway (IMP) and plant-type hypersensitive response (IMP); it is fundamentally an EFR-function + subcellular-location paper (UniProt FUNCTION, SUBCELLULAR LOCATION). It does NOT report an EFR-driven hypersensitive response per se — see below.
 
 ### Protein interactions (GO:0005515 IPI entries)
-- PMID:18158241 → AvrPto1 (Q87Y16): bacterial effector that binds and inhibits EFR (and FLS2) kinase [PMID:18158241 "AvrPto binds receptor kinases, including Arabidopsis FLS2 and EFR ... to block plant immune responses"]. Also the source for catalytic activity (autophosphorylation).
+- PMID:18158241 → AvrPto1 (Q87Y16): bacterial effector that binds and inhibits EFR (and FLS2) kinase [source: PMID:18158241 "AvrPto binds receptor kinases, including Arabidopsis FLS2 and EFR ... to block plant immune responses"]. Also the source for catalytic activity (autophosphorylation).
 - PMID:24625928 → BAK1 (Q94F62) and HopAO1/hopD2 (Q79LY0): EFR–co-receptor and EFR–effector phosphatase interactions.
-- PMID:23395902 → GRP7/RBG7 (Q03250): GRP7 associates with EFR (and FLS2) at the PM and binds EFR mRNA; HopU1 blocks GRP7–mRNA interaction. [PMID:23395902 "GRP7 directly interacts in vivo with the PRRs FLS2 and EFR in a specific manner"]. This is a regulatory RNA-binding-protein co-association, not core receptor function.
-- PMID:27317676 → IOS1 (Q9C8I6): malectin-like LRR-RLK that complexes with EFR/FLS2/CERK1 and primes PTI [PMID:27317676 "analyses supported the existence of complexes between the membrane-localized IOS1 and ... PRRs FLS2 and EFR"].
+- PMID:23395902 → GRP7/RBG7 (Q03250): GRP7 associates with EFR (and FLS2) at the PM and binds EFR mRNA; HopU1 blocks GRP7–mRNA interaction. [source: PMID:23395902 "GRP7 directly interacts in vivo with the PRRs FLS2 and EFR in a specific manner"]. This is a regulatory RNA-binding-protein co-association, not core receptor function.
+- PMID:27317676 → IOS1 (Q9C8I6): malectin-like LRR-RLK that complexes with EFR/FLS2/CERK1 and primes PTI [source: PMID:27317676 "analyses supported the existence of complexes between the membrane-localized IOS1 and ... PRRs FLS2 and EFR"].
 - PMID:29320478 → high-throughput extracellular LRR-RK interaction network (Nature 2018); reports many ectodomain interactions (SERK5/Q8LPS5, At4g30520/Q8VYT3, BAK1/Q94F62, NIK1/Q9LFS4, LRR-RLK/Q9ZVD4). Large-scale binary IPI screen.
 - PMID:29649442 → BIK1 (O48814): EFR binds BIK1 in absence of ligand, dissociates upon PAMP, and phosphorylates it.
 
@@ -95,9 +95,7 @@ Refinement (not a verdict flip): the report emphasizes a recent allosteric-activ
 model (Muhlenbeck/Bender/Zipfel 2024, eLife; Bender et al. 2021 PNAS) in which EFR's
 own catalytic activity can be partly dispensable in vivo for antibacterial immunity,
 and BIK1 trans-phosphorylation is driven largely by EFR-activated BAK1 rather than by
-EFR acting as the sole/primary BIK1 kinase [file:ARATH/EFR/EFR-deep-research-falcon.md
-"kinase-dead EFR still retains some capacity to enhance BAK1->BIK1 phosphorylation,
-supporting the non-catalytic EFR model"]. The direct EFR->BIK1 kinase-substrate
+EFR acting as the sole/primary BIK1 kinase [source: file:ARATH/EFR/EFR-deep-research-falcon.md "kinase-dead EFR still retains some capacity to enhance BAK1->BIK1 phosphorylation, supporting the non-catalytic EFR model"]. The direct EFR->BIK1 kinase-substrate
 annotation (PMID:29649442, EXP) is retained but a mechanistic caveat was appended to
 its reason field. This is conservative; the curator-asserted experimental annotation
 is not overruled.

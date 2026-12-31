@@ -22,9 +22,7 @@ regulation of transcription by RNA polymerase II, verified via QuickGO:
 https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0045944), which
 matches the review's own stated rationale that RIM15 stimulates transcription
 of early meiotic genes (e.g. IME2, a Pol II gene) via Ime1p/Ume6p
-[PMID:9111339 "Ime1p activates early meiotic genes through its interaction
-with Ume6p, and analysis of Rim15p-dependent regulatory sites at the IME2
-promoter indicates that activation through Ume6p is defective"]. No exact
+[source: PMID:9111339 "Ime1p activates early meiotic genes through its interaction with Ume6p, and analysis of Rim15p-dependent regulatory sites at the IME2 promoter indicates that activation through Ume6p is defective"]. No exact
 "meiotic gene expression" GO term exists, so the closest verifiably-correct
 term was used instead, with a note in `reason` flagging the prior id as wrong
 rather than silently swapping it.
@@ -81,8 +79,7 @@ Actions taken:
   no new term is needed to express it.
 - The IMP's `supporting_text` was changed from the paper title to the abstract
   sentence that actually evidences the term
-  [PMID:9111339 "The Saccharomyces cerevisiae RIM15 gene was identified
-  previously through a mutation that caused reduced ability to undergo meiosis."].
+  [source: PMID:9111339 "The Saccharomyces cerevisiae RIM15 gene was identified previously through a mutation that caused reduced ability to undergo meiosis."].
   `full_text_available: false` for this paper, so per CLAUDE.md the SGD curator's
   experimental call is not second-guessed.
 - The duplicated `GO:0045959` errata prose was dropped from both `reason` fields.
@@ -115,10 +112,7 @@ The same mitotic-cycle correction was applied to both
 should be retained as non-core rather than redirected to G1/G0 entry.
 
 A newer-paper search found a 2026 industrial adaptive-laboratory-evolution study using
-`rim15` deletion in lignocellulosic-hydrolysate adaptation [PMID:42603792 "In this
-study, we investigated the role of the stress-responsive kinase Rim15 in stress adaptation
-and robustness by subjecting Saccharomyces cerevisiae wild-type (WT) and rim15Δ strain
-to adaptive laboratory evolution (ALE) in synthetic spruce hydrolysate (SSH)."]. It did
+`rim15` deletion in lignocellulosic-hydrolysate adaptation [source: PMID:42603792 "In this study, we investigated the role of the stress-responsive kinase Rim15 in stress adaptation and robustness by subjecting Saccharomyces cerevisiae wild-type (WT) and rim15Δ strain to adaptive laboratory evolution (ALE) in synthetic spruce hydrolysate (SSH)."]. It did
 not change the direct kinase, signaling, localization, quiescence, or mitotic-cycle
 conclusions in the review.
 

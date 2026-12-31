@@ -17,25 +17,14 @@ Direct evidence:
 
 - The main vegetative characterization is PMID:20852022. Exg2 has a predicted
   N-terminal transmembrane segment, fractionates with the membrane/cell-wall
-  pellet, and is integral by extraction tests: [PMID:20852022
-  Characterization of glycoside hydrolase family 5 proteins in
-  Schizosaccharomyces pombe, "Exg2 is indeed an integral membrane protein that
-  fractionates in the detergent-resistant membrane fraction"].
+  pellet, and is integral by extraction tests: [source: PMID:20852022 "Exg2 is indeed an integral membrane protein that fractionates in the detergent-resistant membrane fraction"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe).
 - Endogenously expressed Exg2-GFP was too dim to detect, but mildly
-  overexpressed Exg2-GFP localized to growth zones: [PMID:20852022
-  Characterization of glycoside hydrolase family 5 proteins in
-  Schizosaccharomyces pombe, "Exg2 was localized at the sites of cell growth,
-  that is, the poles of the cell and the septum"].
+  overexpressed Exg2-GFP localized to growth zones: [source: PMID:20852022 "Exg2 was localized at the sites of cell growth, that is, the poles of the cell and the septum"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe).
 - Exg2 should not be treated as an established catalytic
   endo-1,6-beta-glucanase just because Exg1 and Exg3 have that activity.
   Exg1/Exg3 overexpression increased pustulan activity, but Exg2 did not:
-  [PMID:20852022 Characterization of glycoside hydrolase family 5 proteins in
-  Schizosaccharomyces pombe, "no activity could be detected in cells
-  overexpressing exg2"]. The overexpression phenotype also survived catalytic
-  site mutations: [PMID:20852022 Characterization of glycoside hydrolase family
-  5 proteins in Schizosaccharomyces pombe, "the N-terminal region and the GH5
-  domains are required to induce abnormal glucan synthesis but that the
-  catalytic activity, if present, is not essential"].
+  [source: PMID:20852022 "no activity could be detected in cells overexpressing exg2"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe). The overexpression phenotype also survived catalytic
+  site mutations: [source: PMID:20852022 "the N-terminal region and the GH5 domains are required to induce abnormal glucan synthesis but that the catalytic activity, if present, is not essential"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe).
 - The only vegetative phenotype is an overexpression phenotype. Full-length
   Exg2 overexpression causes abnormal, beta-glucan-containing wall material at
   poles and septa, while single and triple `exg` deletion strains lack obvious
@@ -43,9 +32,7 @@ Direct evidence:
   fungal-type cell wall organization as direct but not as evidence that the
   normal core function is known.
 - PMID:25825517 places Exg2 with the other fission-yeast glucanases at the
-  mating fusion focus: [PMID:25825517 A formin-nucleated actin aster
-  concentrates cell wall hydrolases for cell fusion in fission yeast,
-  "Remarkably, all seven colocalized with Myo52-tdTomato at the fusion focus"].
+  mating fusion focus: [source: PMID:25825517 "Remarkably, all seven colocalized with Myo52-tdTomato at the fusion focus"] (A formin-nucleated actin aster concentrates cell wall hydrolases for cell fusion in fission yeast).
   The single-deletion phenotype was visible in a sensitized `fus1Delta` cross,
   so the mating projection rows are supported but non-core.
 

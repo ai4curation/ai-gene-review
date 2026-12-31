@@ -31,15 +31,11 @@ partner of donkey FBXL20 (genes/EQUAS/FBXL20, A0A9L0IQA3). No ProtNLM2 file was 
   bear on the horse protein. There is no FamilyReview (`PTHR13318-review.yaml`) for this family.
 
 ### Literature (evolutionary grounding = same PANTHER subfamily SF47)
-- Mouse SCRAPPER: [PMID:17803915 "SCRAPPER formed an SCF complex with Skp1 and Cullin1 in mouse
-  brain lysates"]; [PMID:17803915 "SCRAPPER directly binds and ubiquitinates RIM1"];
-  [PMID:17803915 "the carboxyl-terminal prenylation signal is important for the distinct
-  localization"].
-- Human FBXL20: [PMID:25593308 "promote its ubiquitination and proteasomal degradation mediated
-  by FBXL20 (an F-box protein) and the associated Skp1 (S-phase kinase-associated
-  protein-1)-Cullin1 complex"]; FBXL20 is a p53 target. PR55alpha is a further substrate
+- Mouse SCRAPPER: [source: PMID:17803915 "SCRAPPER formed an SCF complex with Skp1 and Cullin1 in mouse brain lysates"]; [source: PMID:17803915 "SCRAPPER directly binds and ubiquitinates RIM1"];
+  [source: PMID:17803915 "the carboxyl-terminal prenylation signal is important for the distinct localization"].
+- Human FBXL20: [source: PMID:25593308 "promote its ubiquitination and proteasomal degradation mediated by FBXL20 (an F-box protein) and the associated Skp1 (S-phase kinase-associated protein-1)-Cullin1 complex"]; FBXL20 is a p53 target. PR55alpha is a further substrate
   (PMID:34731788).
-- Family context: [PMID:33234069 "In mammals, Fbxl20 is considered a paralogue for Fbxl2"].
+- Family context: [source: PMID:33234069 "In mammals, Fbxl20 is considered a paralogue for Fbxl2"].
 
 ### Decisions
 - cytoplasm IEA: ACCEPT.

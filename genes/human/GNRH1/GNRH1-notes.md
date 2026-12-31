@@ -43,39 +43,21 @@ plus four TAS rows whose references are mostly about cytotoxic LHRH analogues.
 
 - **GO:0005183 gonadotropin hormone-releasing hormone activity** (core) — **IDA**.
   The R31C work assays the decapeptide itself against wild type across receptor binding,
-  signalling and gonadotropin output: [PMID:23936060 "Using different cellular models, we
-  clearly demonstrate a dramatic reduction of the mutant decapeptide capacity to bind
-  GnRH-receptor, to activate MAPK pathway and to trigger inositol phosphate accumulation and
-  intracellular calcium mobilization."], [PMID:23936060 "In addition it is less able than
-  wild type to induce lh-beta transcription and LH secretion in gonadotrope cells."].
-  Human in vivo, native peptide on the human pituitary: [PMID:8875443 "We tested the
-  hypothesis that the contour of the GnRH pulse also modulates gonadotropin output in 10 men
-  with isolated GnRH deficiency in whom a fixed GnRH dose was administered at a constant
-  physiologic frequency by either instantaneous bolus or by 1-, 5-, or 30-min infusions."],
-  [PMID:8875443 "These results demonstrate that the pituitary is sensitive to subtle changes
-  in the contour of the GnRH stimulus, with a more prolonged duration of GnRH stimulation
-  resulting in a diminished pituitary response."]. (A curator might prefer IDA for the
+  signalling and gonadotropin output: [source: PMID:23936060 "Using different cellular models, we clearly demonstrate a dramatic reduction of the mutant decapeptide capacity to bind GnRH-receptor, to activate MAPK pathway and to trigger inositol phosphate accumulation and intracellular calcium mobilization."], [source: PMID:23936060 "In addition it is less able than wild type to induce lh-beta transcription and LH secretion in gonadotrope cells."].
+  Human in vivo, native peptide on the human pituitary: [source: PMID:8875443 "We tested the hypothesis that the contour of the GnRH pulse also modulates gonadotropin output in 10 men with isolated GnRH deficiency in whom a fixed GnRH dose was administered at a constant physiologic frequency by either instantaneous bolus or by 1-, 5-, or 30-min infusions."],
+  [source: PMID:8875443 "These results demonstrate that the pituitary is sensitive to subtle changes in the contour of the GnRH stimulus, with a more prolonged duration of GnRH stimulation resulting in a diminished pituitary response."]. (A curator might prefer IDA for the
   cell-based assays and treat the human infusion study as supporting; the decapeptide
   sequence is identical in human, pig, mouse and rat, so ligand identity is not in doubt in
   any of these assays — only the receptor/cell species varies.)
 - **GO:0031530 gonadotropin-releasing hormone receptor binding** — **IPI** (with GNRHR).
   Direct binding of the decapeptide to the receptor is the assay in
   [PMID:23936060] (quote above); the human receptor's high-affinity GnRH binding was
-  established at cloning: [PMID:1333190 "Binding studies of the cloned receptor demonstrate
-  high affinity and pharmacological properties similar with the native human pituitary GnRH
-  receptor."].
+  established at cloning: [source: PMID:1333190 "Binding studies of the cloned receptor demonstrate high affinity and pharmacological properties similar with the native human pituitary GnRH receptor."].
 - **GO:0005179 hormone activity** — **IDA**, but for the *GAP* chain, not the decapeptide:
-  [PMID:2692878 "Bacterially synthesized GAP inhibited PRL secretion from human pituitary
-  cells."], [PMID:2692878 "At 10(-6) M GAP inhibition of prolactin release was 67.7% which
-  was similar to that observed in rat pituitary cells (65.5%)."], and originally
-  [PMID:2863757 "GAP was found to be a potent inhibitor of prolactin secretion and to
-  stimulate the release of gonadotropins in rat pituitary cell cultures."].
+  [source: PMID:2692878 "Bacterially synthesized GAP inhibited PRL secretion from human pituitary cells."], [source: PMID:2692878 "At 10(-6) M GAP inhibition of prolactin release was 67.7% which was similar to that observed in rat pituitary cells (65.5%)."], and originally
+  [source: PMID:2863757 "GAP was found to be a potent inhibitor of prolactin secretion and to stimulate the release of gonadotropins in rat pituitary cell cultures."].
 - No structure of the **human** receptor with GnRH exists yet. The 2025 cryo-EM paper that
-  UniProt cites for human function is pig and frog: [PMID:40523184 "Using high-resolution
-  cryoelectron microscopy, we determined the structures of Sus scrofa and Xenopus laevis
-  GnRHRs bound to mammal GnRH, uncovering conserved and species-specific mechanisms of
-  receptor activation and G protein coupling."], [PMID:40523184 "GnRH conformation mediates high-affinity binding through key interactions
-  with residues such as K3.32, Y6.51, and Y6.52."] (the paper calls it a conserved U-shaped
+  UniProt cites for human function is pig and frog: [source: PMID:40523184 "Using high-resolution cryoelectron microscopy, we determined the structures of Sus scrofa and Xenopus laevis GnRHRs bound to mammal GnRH, uncovering conserved and species-specific mechanisms of receptor activation and G protein coupling."], [source: PMID:40523184 "GnRH conformation mediates high-affinity binding through key interactions with residues such as K3.32, Y6.51, and Y6.52."] (the paper calls it a conserved U-shaped
   conformation). The *ligand* in those structures is the mammalian
   (hence human-identical) decapeptide, so it supports `GO:0031530` by sequence identity of
   the ligand while the receptor is non-human — an ISS-flavoured structural datum, not an
@@ -87,77 +69,44 @@ plus four TAS rows whose references are mostly about cytotoxic LHRH analogues.
   `GO:0033686 positive regulation of luteinizing hormone secretion`,
   `GO:0046881 positive regulation of follicle-stimulating hormone secretion`) —
   **IMP** from human loss of function plus **IDA** from the ligand assays.
-  [PMID:19535795 "This mutation results in an aberrant peptide lacking the conserved GnRH
-  decapeptide sequence, as shown by the absence of immunoreactive GnRH when expressed in
-  vitro."], [PMID:19535795 "This isolated autosomal recessive GnRH deficiency, reversed by
-  pulsatile GnRH administration, shows the pivotal role of GnRH in human reproduction."];
-  [PMID:19567835 "Our results establish mutations in GNRH1 as a genetic cause of nIHH."],
-  [PMID:19567835 "In 1 patient with severe congenital nIHH (with micropenis, bilateral
-  cryptorchidism, and absent puberty), a homozygous frameshift mutation that is predicted to
-  disrupt the 3 C-terminal amino acids of the GnRH decapeptide and to produce a premature
-  stop codon was identified."]. PMID:19535795 is the model case for an IMP with mechanistic
+  [source: PMID:19535795 "This mutation results in an aberrant peptide lacking the conserved GnRH decapeptide sequence, as shown by the absence of immunoreactive GnRH when expressed in vitro."], [source: PMID:19535795 "This isolated autosomal recessive GnRH deficiency, reversed by pulsatile GnRH administration, shows the pivotal role of GnRH in human reproduction."];
+  [source: PMID:19567835 "Our results establish mutations in GNRH1 as a genetic cause of nIHH."],
+  [source: PMID:19567835 "In 1 patient with severe congenital nIHH (with micropenis, bilateral cryptorchidism, and absent puberty), a homozygous frameshift mutation that is predicted to disrupt the 3 C-terminal amino acids of the GnRH decapeptide and to produce a premature stop codon was identified."]. PMID:19535795 is the model case for an IMP with mechanistic
   follow-up: patient genotype, in vitro demonstration that the mutant precursor yields no
   immunoreactive GnRH, and rescue by the peptide.
 - **GO:1902721 negative regulation of prolactin secretion** — **IDA** for GAP, on human
   cells [PMID:2692878] (quotes above). This is the one GNRH1 process claim measured directly
   in human tissue, and GOA carries no row for it.
 - Human cognition/olfaction (a non-reproductive role) rests on administered GnRH:
-  [PMID:36048943 "Epigenetic, cellular, chemogenetic, and pharmacological interventions that
-  restore physiological GnRH levels abolish olfactory and cognitive defects in Ts65Dn mice,
-  whereas pulsatile GnRH therapy improves cognition and brain connectivity in adult DS
-  patients."] — mouse for the gene-level claim, human only as therapy. Not annotation-grade
+  [source: PMID:36048943 "Epigenetic, cellular, chemogenetic, and pharmacological interventions that restore physiological GnRH levels abolish olfactory and cognitive defects in Ts65Dn mice, whereas pulsatile GnRH therapy improves cognition and brain connectivity in adult DS patients."] — mouse for the gene-level claim, human only as therapy. Not annotation-grade
   for a human process row.
 - Peripheral/autocrine human claims are weaker and all come from tumour cell lines:
-  [PMID:10832105 "More than 80% of human ovarian cancers express LHRH and its receptor."],
-  [PMID:10832105 "These findings suggest that LHRH produced by human ovarian cancer cells
-  might act as a negative autocrine regulator of proliferation."].
+  [source: PMID:10832105 "More than 80% of human ovarian cancers express LHRH and its receptor."],
+  [source: PMID:10832105 "These findings suggest that LHRH produced by human ovarian cancer cells might act as a negative autocrine regulator of proliferation."].
 
 ### Cellular component
 
 - **GO:0005576 extracellular region** — **IDA** in human. Pulsatile release from human
-  hypothalamic explants: [PMID:2657474 "Fetal human MBHs released GnRH in discrete pulses,
-  with a periodicity of approximately 1 h."], [PMID:2657474 "Adult human MBHs also released
-  GnRH in a pulsatile manner, with a periodicity of 60-100 min."]; release from human
-  placental cells [PMID:2156890 "The aim of the present study was to evaluate whether steroid
-  hormones or opiate receptor agonists participate in the mechanisms regulating the release
-  of immunoreactive GnRH (irGnRH) from cultured human placental cells."].
+  hypothalamic explants: [source: PMID:2657474 "Fetal human MBHs released GnRH in discrete pulses, with a periodicity of approximately 1 h."], [source: PMID:2657474 "Adult human MBHs also released GnRH in a pulsatile manner, with a periodicity of 60-100 min."]; release from human
+  placental cells [source: PMID:2156890 "The aim of the present study was to evaluate whether steroid hormones or opiate receptor agonists participate in the mechanisms regulating the release of immunoreactive GnRH (irGnRH) from cultured human placental cells."].
 - **GO:0043204 perikaryon / GO:0043679 axon terminus** — **IDA** in human.
-  [PMID:2036986 "In all six brains examined, cell bodies were concentrated in the preoptic
-  area and basal hypothalamus, but were also evident in the septal region, anterior olfactory
-  area, and cortical and medial amygdaloid nuclei."], [PMID:2036986 "GnRH-containing fibers
-  were observed within the hypothalamus (predominantly infundibular region and preoptic
-  area), septum, stria terminalis, ventral pallidum, dorsomedial thalamus, olfactory stria,
-  and anterior olfactory area."]; the hypophysiotropic terminal field in human:
-  [PMID:25247878 "KP-IR, NKB-IR and SP-IR plexuses intermingled, and established occasional
-  contacts, with hypophysiotropic GnRH fibers in the postinfundibular eminence and through
-  their lengthy course while descending within the infundibular stalk."].
+  [source: PMID:2036986 "In all six brains examined, cell bodies were concentrated in the preoptic area and basal hypothalamus, but were also evident in the septal region, anterior olfactory area, and cortical and medial amygdaloid nuclei."], [source: PMID:2036986 "GnRH-containing fibers were observed within the hypothalamus (predominantly infundibular region and preoptic area), septum, stria terminalis, ventral pallidum, dorsomedial thalamus, olfactory stria, and anterior olfactory area."]; the hypophysiotropic terminal field in human:
+  [source: PMID:25247878 "KP-IR, NKB-IR and SP-IR plexuses intermingled, and established occasional contacts, with hypophysiotropic GnRH fibers in the postinfundibular eminence and through their lengthy course while descending within the infundibular stalk."].
 
 ## Non-human evidence behind the ISS / Ensembl rows
 
 - **Rat (`UniProtKB:P07490`, GO_REF:0000107)** is the source of 20 of the 21 Ensembl rows —
   every `response to ...`, cycle and vesicle/neurite term. The best-characterised rat/primate
   mechanisms behind them: autocrine GnRH signalling in fetal rat GnRH neurons
-  [PMID:15184526 "These findings demonstrate that expression of GnRH receptor,
-  GnRH-dependent activation of Ca2+ signaling, and autocrine regulation of GnRH release are
-  characteristics of early fetal GnRH neurons"], and soma-dendritic release — which is the
+  [source: PMID:15184526 "These findings demonstrate that expression of GnRH receptor, GnRH-dependent activation of Ca2+ signaling, and autocrine regulation of GnRH release are characteristics of early fetal GnRH neurons"], and soma-dendritic release — which is the
   evidence shape behind `dendrite`/`perikaryon`/`neurosecretory vesicle` — demonstrated in
-  **monkey**, not rodent, neurons [PMID:21896672 "cultured GnRH-1 neurons derived from monkey
-  embryos were labeled with the lipophilic dye, FM1-43"], [PMID:21896672 "These results
-  suggest that GnRH-1 neurons have the capacity to release the peptide from the soma and
-  dendrites."].
+  **monkey**, not rodent, neurons [source: PMID:21896672 "cultured GnRH-1 neurons derived from monkey embryos were labeled with the lipophilic dye, FM1-43"], [source: PMID:21896672 "These results suggest that GnRH-1 neurons have the capacity to release the peptide from the soma and dendrites."].
 - **Mouse (`UniProtKB:P13562`, ISS GO_REF:0000024, and the `hpg` mouse)** is the classical
-  gene-level loss of function: [PMID:3024317 "Hereditary hypogonadism in the hypogonadal
-  (hpg) mouse is caused by a deletional mutation of at least 33.5 kilobases encompassing the
-  distal half of the gene for the common biosynthetic precursor of gonadotropin-releasing
-  hormone (GnRH) and GnRH-associated peptide (GAP)."] with transgenic rescue
-  [PMID:3097822 "Introduction of an intact GnRH gene into the genome of these mutant mice
-  resulted in complete reversal of the hypogonadal phenotype."], [PMID:3097822 "Pituitary
-  and serum concentrations of luteinizing hormone, follicle-stimulating hormone, and
-  prolactin were restored to those of normal animals."]. Neither mouse paper is cited
+  gene-level loss of function: [source: PMID:3024317 "Hereditary hypogonadism in the hypogonadal (hpg) mouse is caused by a deletional mutation of at least 33.5 kilobases encompassing the distal half of the gene for the common biosynthetic precursor of gonadotropin-releasing hormone (GnRH) and GnRH-associated peptide (GAP)."] with transgenic rescue
+  [source: PMID:3097822 "Introduction of an intact GnRH gene into the genome of these mutant mice resulted in complete reversal of the hypogonadal phenotype."], [source: PMID:3097822 "Pituitary and serum concentrations of luteinizing hormone, follicle-stimulating hormone, and prolactin were restored to those of normal animals."]. Neither mouse paper is cited
   anywhere in the GOA file or by Affinage, although the ISS row transfers from mouse.
 - Extracellular turnover of the decapeptide is done by ACE, not by GNRH1 — a useful
-  participation check: [PMID:2983326 "We investigated the hydrolysis of luteinizing
-  hormone-releasing hormone (LH-RH) by homogeneous human ACE."].
+  participation check: [source: PMID:2983326 "We investigated the hydrolysis of luteinizing hormone-releasing hormone (LH-RH) by homogeneous human ACE."].
 
 ## Per-row verdicts (`GNRH1-goa.tsv`)
 
@@ -176,8 +125,8 @@ Rows grouped by term; every row in the file is covered, with its evidence codes 
 | Term | Rows | Action | Reason |
 |---|---|---|---|
 | GO:0023051 regulation of signaling | IBA | TOO_GENERAL | True but uninformative once `gonadotropin hormone-releasing hormone activity` / receptor binding are asserted; the IBA row's own evidence supports nothing deeper, so not MODIFY. |
-| GO:0007165 signal transduction | TAS PMID:8692981 | TOO_GENERAL | Same; and the cited paper is cytotoxic LHRH-analogue chemistry — [PMID:8692981 "also retain the high binding affinity of the peptide hormone portion of the conjugates to rat pituitary receptors for LH-RH"] — which supports receptor binding at best, in rat. |
-| GO:0007267 cell-cell signaling | TAS PMID:1310542 | TOO_GENERAL | Entailed by the hormone-activity rows; the cited paper is again analogue chemistry — [PMID:1310542 "Most of the monosubstituted agonistic analogues showed high affinities for the membrane receptors of human breast cancer cells"]. |
+| GO:0007165 signal transduction | TAS PMID:8692981 | TOO_GENERAL | Same; and the cited paper is cytotoxic LHRH-analogue chemistry — [source: PMID:8692981 "also retain the high binding affinity of the peptide hormone portion of the conjugates to rat pituitary receptors for LH-RH"] — which supports receptor binding at best, in rat. |
+| GO:0007267 cell-cell signaling | TAS PMID:1310542 | TOO_GENERAL | Entailed by the hormone-activity rows; the cited paper is again analogue chemistry — [source: PMID:1310542 "Most of the monosubstituted agonistic analogues showed high affinities for the membrane receptors of human breast cancer cells"]. |
 | GO:0042698 ovulation cycle | IEA(rat) | KEEP_AS_NON_CORE | GnRH drives the preovulatory surge, but the cycle is executed by pituitary and ovary; rat projection. |
 | GO:0044849 estrous cycle | IEA(rat) | KEEP_AS_NON_CORE | Rodent-specific physiology; same reasoning. |
 | GO:0007565 female pregnancy | IEA(rat) | KEEP_AS_NON_CORE | Placental GnRH expression is real in human (PMID:2156890) but the process is not GNRH1's own work. |

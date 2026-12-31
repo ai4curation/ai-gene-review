@@ -11,18 +11,13 @@ Key curation decisions:
   permeabilization effector. The core direct assertions are OMM channel/pore
   activity, cytochrome c release, BAX self-association into the BAX complex,
   and BH3-domain binding to direct activators such as BID and BIM
-  [PMID:9219694, "Bax formed pH- and voltage-dependent ion-conducting channels";
-  PMID:17052454, "a direct binding interaction between BAX and a hydrocarbon-stapled
-  BID BH3 domain"; PMID:18948948, "BIM SAHB binds BAX at an interaction site
-  that is distinct from the canonical"].
+  [source: PMID:9219694 "Bax formed pH- and voltage-dependent ion-conducting channels"] [source: PMID:17052454 "a direct binding interaction between BAX and a hydrocarbon-stapled BID BH3 domain"] [source: PMID:18948948 "BIM SAHB binds BAX at an interaction site that is distinct from the canonical"].
 - Accepted `GO:0005741 mitochondrial outer membrane`, `GO:0015267 channel
   activity`, `GO:0001836 release of cytochrome c from mitochondria`, `GO:0097144
   BAX complex`, and specific BCL2-family complex terms as the most informative
   existing BAX rows. Reactome's BAX activation events also support cytosolic
   inactive BAX and oligomerization at the mitochondrial membrane
-  [Reactome:R-HSA-114264, "Activated BAX integrates in the outer mitochondrial membrane";
-  Reactome:R-HSA-114275, "BAX forms oligomeric complexes which play an important
-  role in cytochrome C release"].
+  [source: Reactome:R-HSA-114264 "Activated BAX integrates in the outer mitochondrial membrane"] [source: Reactome:R-HSA-114275 "BAX forms oligomeric complexes which play an important role in cytochrome C release"].
 - Removed all 97 `GO:0005515 protein binding` rows. The low-throughput BCL2-family
   edges are either redundant with existing `GO:0051434 BH3 domain binding`,
   `GO:0046982 protein heterodimerization activity`, or complex rows, while the
@@ -48,11 +43,9 @@ Key curation decisions:
 - Kept ER localization, IRE1/UPR TAS rows, chaperone binding, BCR signaling,
   neuronal apoptosis, and mitochondrial fragmentation as non-core or peripheral
   rows. The fission-site paper places BAX at apoptotic scission foci
-  [PMID:12499352, "Bax foci were also present at mitochondrial constriction
-  sites"], but this is not the core pore-forming activity.
+  [source: PMID:12499352 "Bax foci were also present at mitochondrial constriction sites"], but this is not the core pore-forming activity.
 - Removed Humanin fiber organization for BAX. Humanin sequesters BAX into fibers
-  and blocks BAX MOMP [PMID:31690630, "sequesters it into fibers, preventing
-  mitochondrial outer-membrane permeabilization"], so BAX is the restrained
+  and blocks BAX MOMP "sequesters it into fibers, preventing mitochondrial outer-membrane permeabilization" (PMID:31690630), so BAX is the restrained
   target, not the organizer of the supramolecular fibers.
 - Left four rows undecided where the cached evidence could not verify the exact
   imported annotation: SARS-CoV 7a top-level apoptosis, a cell-screen

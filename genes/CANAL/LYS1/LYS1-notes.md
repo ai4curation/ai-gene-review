@@ -5,14 +5,11 @@
   alpha-aminoadipate L-lysine biosynthesis. Garrad and Bhattacharjee mapped the
   C. albicans STN57 and WD1-3-6 mutants to the saccharopine dehydrogenase step
   and showed that cloned Candida `LYS1` restored SDH activity in C. albicans and
-  S. cerevisiae lys1 mutants [PMID:1429460 "two (STN57 and WD1-3-6) were blocked
-  at the saccharopine dehydrogenase step"]. Garrad, Schmidt, and Bhattacharjee
+  S. cerevisiae lys1 mutants [source: PMID:1429460 "two (STN57 and WD1-3-6) were blocked at the saccharopine dehydrogenase step"]. Garrad, Schmidt, and Bhattacharjee
   then localized and sequenced the gene and showed plasmid-borne Candida `LYS1`
-  complementing a S. cerevisiae SDH mutant [PMID:7927784 "YpBRG2 has been shown
-  to complement the"]. Guo, Garrad, and Bhattacharjee later assayed recombinant
+  complementing a S. cerevisiae SDH mutant [source: PMID:7927784 "YpBRG2 has been shown to complement the"]. Guo, Garrad, and Bhattacharjee later assayed recombinant
   CaLys1p and used site-directed mutagenesis to find conserved residues required
-  for activity [PMID:16292576 "amino acid substitutions as essential for C.
-  albicans Lys1p SDH activity"].
+  for activity [source: PMID:16292576 "amino acid substitutions as essential for C. albicans Lys1p SDH activity"].
 - PAINT/paralog split: P43065 is in `PTHR11133:SF23`, with S. cerevisiae LYS1,
   S. pombe lys3, and Neurospora lys-4. That is the fungal NAD(+),
   L-lysine-forming branch. S. cerevisiae LYS9 and S. pombe lys9 are in the
@@ -30,7 +27,7 @@
   Candida LYS1 has no fetched direct peroxisome evidence or GOA peroxisome row.
 - Newer-paper search: the 2016 Candida lysine-regulation paper showed that
   lysine deprivation induces `LYS1`, `LYS12`, and `LYS22` transcription
-  [PMID:27303701 "the expression of LYS1, LYS12, and LYS22 was highly induced"].
+  [source: PMID:27303701 "the expression of LYS1, LYS12, and LYS22 was highly induced"].
   PMID:16733732 used `LYS1` and `LYS5` sequences as Candida diagnostic PCR
   targets; it confirms the sequence but does not add a new GO-relevant activity
   or process for Lys1.

@@ -43,17 +43,17 @@ gated cell-cell molecular exchange. SepN is the FraD-interacting component that 
 
 - SepN was discovered as a **second structural component of septal junctions** essential
   for gating intercellular communication.
-  [PMID:36470860 "Here, we identified a second structural component of septal junctions and demonstrated its essential role in gating intercellular communication."]
+  [source: PMID:36470860 "Here, we identified a second structural component of septal junctions and demonstrated its essential role in gating intercellular communication."]
 - It forms a **cytoplasmic membrane-embedded plug module** of the SJ.
-  [PMID:36470860 "a cytoplasmic membrane-embedded plug module"]
+  [source: PMID:36470860 "a cytoplasmic membrane-embedded plug module"]
 - Loss of SepN abolishes gated cell-cell communication.
-  [PMID:36470860 "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc."]
+  "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc." (PMID:36470860)
 - `sepN` encodes an unknown protein of 235 aa in the characterized ortholog, matching the
   235-aa length of Q3MF16.
-  [PMID:36470860 "sepN encodes an unknown protein of 235 aa"]
+  [source: PMID:36470860 "sepN encodes an unknown protein of 235 aa"]
 - Structural modeling positions **five SepN copies as a central pentameric plug** anchored
   by peripheral FraD.
-  [PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
+  [source: PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
 
 ### Topology / membrane localization
 UniProt (Phobius) predicts an **N-terminal transmembrane helix (residues 9-27)** in
@@ -69,7 +69,7 @@ is a bare TrEMBL entry carrying only Phobius-predicted membrane/transmembrane ke
 no domain annotation. The family is instead defined operationally by (i) exemplar homology
 to the characterized PCC 7120 SepN and (ii) obligate co-occurrence with FraD across the
 Nostocales. Conserved SepN homologs occur across filamentous cyanobacteria.
-[PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
+[source: PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
 The lack of a formal domain model is expected for a small, lineage-specific structural
 protein; detection depends entirely on the exemplar-homology grounding.
 

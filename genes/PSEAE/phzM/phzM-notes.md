@@ -6,19 +6,19 @@
   SAM-dependent methyltransferase of the cation-independent
   O-methyltransferase (COMT-like, Pfam Methyltransf_2 + Dimerisation) family;
   PANTHER PTHR43712:SF2. PE 1; crystal structure 2IP2 (1.8 A, unliganded).
-- UniProt: [file:PSEAE/phzM/phzM-uniprot.txt "Converts phenazine-1-carboxylate (PCA) to 5-methylphenazine-1-carboxylate (5- methyl-PCA)."] (ECO:0000269 PMID:17253782); "In vitro, requires PhzS for activity."
+- UniProt: [source: file:PSEAE/phzM/phzM-uniprot.txt "Converts phenazine-1-carboxylate (PCA) to 5-methylphenazine-1-carboxylate (5- methyl-PCA)."] (ECO:0000269 PMID:17253782); "In vitro, requires PhzS for activity."
 
 ## Biochemistry (PMID:17253782, full text cached)
 
-- [PMID:17253782 "Incubations of PhzM with its presumed substrates, PCA, and SAM, yielded no detectable product and substrate concentrations were unchanged after extended incubations."]
-- [PMID:17253782 "Pyocyanin formation required PhzM, PhzS, PCA, SAM, oxygen, and NADH consistent with a methyl transfer reaction and a flavin-mediated hydroxylation."]
-- [PMID:17253782 "PhzM possesses the highly conserved DVGGGXG motif (residues 173–179) that defines the SAM binding site of methyltransferase enzymes suggesting that PhzM does indeed function as a methyltransferase."]
-- [PMID:17253782 "The structure of PhzM contains no ligands and the active site is open and solvent exposed when compared to structures of similar enzymes."] So SAM binding is not seen directly; it is implied by the SAM requirement and the motif.
-- [PMID:17253782 "Laser light scattering confirms that PhzM is a dimer in solution as well with a molecular mass of 73550 ± 490 for PhzM"]
-- Methylation is at N5 of PCA, unlike the O-methylation done by its plant homologues (IOMT): [PMID:17253782 "PCA is methylated at N5 in the center of the molecule"].
+- [source: PMID:17253782 "Incubations of PhzM with its presumed substrates, PCA, and SAM, yielded no detectable product and substrate concentrations were unchanged after extended incubations."]
+- [source: PMID:17253782 "Pyocyanin formation required PhzM, PhzS, PCA, SAM, oxygen, and NADH consistent with a methyl transfer reaction and a flavin-mediated hydroxylation."]
+- [source: PMID:17253782 "PhzM possesses the highly conserved DVGGGXG motif (residues 173–179) that defines the SAM binding site of methyltransferase enzymes suggesting that PhzM does indeed function as a methyltransferase."]
+- [source: PMID:17253782 "The structure of PhzM contains no ligands and the active site is open and solvent exposed when compared to structures of similar enzymes."] So SAM binding is not seen directly; it is implied by the SAM requirement and the motif.
+- [source: PMID:17253782 "Laser light scattering confirms that PhzM is a dimer in solution as well with a molecular mass of 73550 ± 490 for PhzM"]
+- Methylation is at N5 of PCA, unlike the O-methylation done by its plant homologues (IOMT): [source: PMID:17253782 "PCA is methylated at N5 in the center of the molecule"].
 - Transient PhzM-PhzS interaction inferred from dialysis and filtration experiments; no stable complex seen.
-- Genetics: [PMID:11591691 "P. aeruginosa with insertionally inactivated phzM or phzS developed pyocyanin-deficient phenotypes."] (abstract only)
-- Crystallization: [PMID:16946471 "PhzM, a dimeric S-adenosylmethionine-dependent methyltransferase, was purified and crystallized"] (abstract only).
+- Genetics: [source: PMID:11591691 "P. aeruginosa with insertionally inactivated phzM or phzS developed pyocyanin-deficient phenotypes."] (abstract only)
+- Crystallization: [source: PMID:16946471 "PhzM, a dimeric S-adenosylmethionine-dependent methyltransferase, was purified and crystallized"] (abstract only).
 - Regulation (not annotated here): Crc binds phzM mRNA (PMID:22562990); temperature-dependent phzM expression in strain M18 (PMID:19717631).
 
 ## Decisions

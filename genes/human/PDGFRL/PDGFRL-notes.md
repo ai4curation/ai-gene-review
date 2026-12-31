@@ -21,41 +21,28 @@ Queries run against PubMed E-utilities on 2026-12-07:
 
 - Cloned from a region of 8p21.3-p22 that is commonly deleted in hepatocellular,
   colorectal and lung carcinomas, and named PRLTS for its similarity to the
-  PDGF receptor beta extracellular region [PMID:7898930 "As this gene encodes a
-  protein of 375 amino acids that bears significant sequence similarity to the
-  extracellular (ligand-binding domain of platelet-derived growth factor receptor
-  beta, we have designated it PRLTS (PDGF-receptor beta-like tumor suppressor)"].
+  PDGF receptor beta extracellular region [source: PMID:7898930 "As this gene encodes a protein of 375 amino acids that bears significant sequence similarity to the extracellular (ligand-binding domain of platelet-derived growth factor receptor beta, we have designated it PRLTS (PDGF-receptor beta-like tumor suppressor)"].
 - The UniProt record shows a signal peptide (1-21), two Ig-like C2-type domains
   (62-159, 272-375), N-glycosylation sites and no transmembrane segment and no
   kinase domain; UniProt calls it secreted by curator inference
-  [file:human/PDGFRL/PDGFRL-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
+  [source: file:human/PDGFRL/PDGFRL-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
   So PDGFRL resembles only the ectodomain of PDGFRB. It cannot be a
   transmembrane receptor tyrosine kinase.
-- Somatic mutations were reported in carcinomas [PMID:7898930 "somatic missense
-  and frame-shift mutations were found in two HCCs and one CRC"], but in prostate
-  cancer mutation is rare despite frequent LOH [PMID:9197531 "Although loss of
-  heterozygosity at the PRLTS gene locus is a relatively common abnormality,
-  mutation of this gene is rare in prostate cancer."].
+- Somatic mutations were reported in carcinomas [source: PMID:7898930 "somatic missense and frame-shift mutations were found in two HCCs and one CRC"], but in prostate
+  cancer mutation is rare despite frequent LOH [source: PMID:9197531 "Although loss of heterozygosity at the PRLTS gene locus is a relatively common abnormality, mutation of this gene is rare in prostate cancer."].
 
 ## Function: unknown
 
-- The field itself says the molecular function is unknown [PMID:28407304
-  "However, nothing is known about the molecular function of PDGFRL."].
+- The field itself says the molecular function is unknown [source: PMID:28407304 "However, nothing is known about the molecular function of PDGFRL."].
 - Cell-type-dependent effects on proliferation: overexpression promotes
   proliferation of chondrocytic HCS-2/8 cells and inhibits MDA-MB-231 breast
-  cancer cells [PMID:28407304 "the proliferation of chondrocytic HCS-2/8 cells was
-  promoted by PDGFRL overexpression, whereas that of the breast cancer-derived
-  MDA-MB-231 cells was inhibited"].
+  cancer cells [source: PMID:28407304 "the proliferation of chondrocytic HCS-2/8 cells was promoted by PDGFRL overexpression, whereas that of the breast cancer-derived MDA-MB-231 cells was inhibited"].
 - Refolded recombinant PDGFRL made in E. coli inhibited proliferation of HCT-116
-  colorectal cancer cells [PMID:20333786 "recombinant human PDGFRL (rhPDGFRL)
-  could efficiently inhibit the proliferation and invasion of CRC HCT-116 cells"].
+  colorectal cancer cells [source: PMID:20333786 "recombinant human PDGFRL (rhPDGFRL) could efficiently inhibit the proliferation and invasion of CRC HCT-116 cells"].
   Bacterially made, refolded protein from inclusion bodies; I do not treat this
   as establishing a physiological activity.
 - Secretome proteomics found PDGFRL elevated in osteoarthritic cartilage, and an
-  anti-PDGFRL antibody slowed spontaneous OA in STR/ort mice [PMID:40779842
-  "Through LC-MS/MS-based secretome analysis, we identified platelet-derived
-  growth factor receptor-like protein (PDGFRL) as a novel factor significantly
-  upregulated in osteoarthritic cartilage"]. This supports secretion and a
+  anti-PDGFRL antibody slowed spontaneous OA in STR/ort mice [source: PMID:40779842 "Through LC-MS/MS-based secretome analysis, we identified platelet-derived growth factor receptor-like protein (PDGFRL) as a novel factor significantly upregulated in osteoarthritic cartilage"]. This supports secretion and a
   disease association, not a molecular mechanism.
 - A transcriptome study placed PDGFRL downstream of GLIPR2 in an AKT/mTOR axis
   during endothelial-mesenchymal transition [PMID:40543810]. Correlative; no
@@ -97,9 +84,7 @@ No core function can be stated. Recorded as an MF/BP knowledge gap.
   first version of this review said no binding partner had been demonstrated without
   addressing it.
 - PMID:19815557 is about cytoplasmic ACK1 (TNK2) binding receptor tyrosine kinases via
-  GRB2; its abstract names Axl, LTK and ALK [PMID:19815557 "we have identified
-  additional receptor tyrosine kinases, including Axl, leukocyte tyrosine kinase, and
-  anaplastic lymphoma kinase, that can bind to the ACK1/MIG6 homology region"].
+  GRB2; its abstract names Axl, LTK and ALK [source: PMID:19815557 "we have identified additional receptor tyrosine kinases, including Axl, leukocyte tyrosine kinase, and anaplastic lymphoma kinase, that can bind to the ACK1/MIG6 homology region"].
 - A forced `fetch-pmid` re-fetch (into a scratch directory) still gave abstract only:
   PMC2787358 is publisher-restricted (PMC XML refused, HTML 403). Europe PMC's
   full-text XML endpoint also failed.

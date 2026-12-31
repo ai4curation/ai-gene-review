@@ -8,7 +8,7 @@
   text cached, and PMID:26188247 (Chan et al. 2015, Dev Biol), cached as abstract only. See
   rhgf-2-deep-research-manual.md.
 - Key synthesis: RHGF-2 is a RHO-1-specific DH-PH RhoGEF (PLEKHG5/Syx/Tech ortholog). Its essential role is
-  RHO-1/LET-502-dependent embryonic elongation in the lateral epidermis [PMID:26188247 "Genetically, rhgf-2 acts as an activator of let-502/Rho-binding kinase, in parallel to fem-2/PP2c phosphatase."].
+  RHO-1/LET-502-dependent embryonic elongation in the lateral epidermis [source: PMID:26188247 "Genetically, rhgf-2 acts as an activator of let-502/Rho-binding kinase, in parallel to fem-2/PP2c phosphatase."].
   The GEF step is something RHGF-2 itself performs, so embryonic body morphogenesis passes the
   participation test (the gene product catalyses the RHO-1 activation step of the pathway).
 - Decisions:
@@ -31,8 +31,7 @@
 
 - GO:0045944 positive regulation of transcription by RNA polymerase II (IDA) is now MARK_AS_OVER_ANNOTATED. The
   reporter result is real and the term over-reads it, the same judgement as on the locomotion and neuron
-  projection rows of this paper [PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to
-  activate RhoA by monitoring SRE activation"].
+  projection rows of this paper [source: PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to activate RhoA by monitoring SRE activation"].
 
 ## 2026-12-18 small-GTPase review
 

@@ -22,8 +22,7 @@ publications listed below (all abstract-only except PMID:30995488 and PMID:25291
   su(Hw), yeast MSN2/MSN4, PRDM16 and MECOM (`PTHR16515-entries.csv`). SF66 membership
   therefore does not by itself support transfer of any subfamily-specific function.
 - Closest relatives: rotund (rn) and dati. PMID:25291190 groups dati with Rotund/Squeeze and
-  vertebrate ZNF384 [PMID:25291190 "dati encodes a zinc finger transcription factor closely
-  related to rotund (rn) and squeeze (sqz) with homologs in several species, including humans"].
+  vertebrate ZNF384 [source: PMID:25291190 "dati encodes a zinc finger transcription factor closely related to rotund (rn) and squeeze (sqz) with homologs in several species, including humans"].
 
 ### PAINT/IBA
 

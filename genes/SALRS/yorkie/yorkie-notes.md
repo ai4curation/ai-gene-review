@@ -15,7 +15,7 @@ our own sequence analysis in `yorkie-bioinformatics/` (RESULTS.md).
   (PTHR17616:SF8 "TRANSCRIPTIONAL COACTIVATOR YORKIE", InterPro IPR051583 YAP1).
   Our analysis (RESULTS.md, reviewer's own) supports F2UDK1 as the Yorkie homolog:
   - two WW domains and four HXRXXS motifs (S152, S283, S394, S423), matching
-    [PMID:38729842 "like most animals, srYki has 2 WW domains, whereas mbYki has 1, and srYki has 4 putative Warts phosphorylation sites"];
+    [source: PMID:38729842 "like most animals, srYki has 2 WW domains, whereas mbYki has 1, and srYki has 4 putative Warts phosphorylation sites"];
     F2U5K0 has three WW-domain matches and only two HXRXXS-like matches;
   - full-length local alignment scores against YAP1, Yki and coYki are higher for
     F2UDK1 than for F2U5K0 (much of the similarity is in WW domains).
@@ -23,10 +23,10 @@ our own sequence analysis in `yorkie-bioinformatics/` (RESULTS.md).
 
 ## TEAD-binding domain
 
-- Literature: [PMID:38729842 "the srYki TBD shows less conservation with Yorkie/YAP/TAZ than coYki, with srYki lacking conserved residues within the α2 helix that are critical for YAP-TEAD interaction in mammals"];
-  [PMID:38729842 "The degree to which choanoflagellate Yorkie orthologs interact with Sd/TEAD proteins is therefore currently unclear"].
+- Literature: [source: PMID:38729842 "the srYki TBD shows less conservation with Yorkie/YAP/TAZ than coYki, with srYki lacking conserved residues within the α2 helix that are critical for YAP-TEAD interaction in mammals"];
+  [source: PMID:38729842 "The degree to which choanoflagellate Yorkie orthologs interact with Sd/TEAD proteins is therefore currently unclear"].
 - Earlier claim, now disputed for F2UDK1:
-  [PMID:22832104 "Importantly, all these non-metazoan Yki homologs contain highly conserved functional sites like the Hippo pathway responsive phosphorylation site S168/127 and the N-terminal homology region that is critical for interaction with Sd/TEAD transcription factor (Figure 2A)."]
+  [source: PMID:22832104 "Importantly, all these non-metazoan Yki homologs contain highly conserved functional sites like the Hippo pathway responsive phosphorylation site S168/127 and the N-terminal homology region that is critical for interaction with Sd/TEAD transcription factor (Figure 2A)."]
 - Our motif scan: no LxxLF (YAP alpha1) or PxSFF (omega loop) motif anywhere in F2UDK1;
   alignment of YAP1/Yki TBD segments to the F2UDK1 N-terminus is no better than to an
   unrelated region. Inconclusive about a divergent interface.
@@ -42,10 +42,10 @@ our own sequence analysis in `yorkie-bioinformatics/` (RESULTS.md).
 
 ## Experimental findings (Combredet & Brunet preprint, full text cached)
 
-- [DOI:10.1101/2024.07.13.603360 "Growth curves indicated that yorkiepac1 KO cells proliferated at a similar rate to the wild type"]
+- [source: DOI:10.1101/2024.07.13.603360 "Growth curves indicated that yorkiepac1 KO cells proliferated at a similar rate to the wild type"]
   (doubling about 8.5 h versus 8.1 h).
-- [DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
-- [PMID:41037400 "RNA sequencing revealed that Warts and Yorkie regulated several extracellular matrix genes involved in multicellularity (including couscous)"] - direction of regulation not in the abstract.
+- [source: DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
+- [source: PMID:41037400 "RNA sequencing revealed that Warts and Yorkie regulated several extracellular matrix genes involved in multicellularity (including couscous)"] - direction of regulation not in the abstract.
 
 ## Review decisions (summary)
 

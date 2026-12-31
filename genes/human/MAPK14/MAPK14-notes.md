@@ -4,15 +4,10 @@
 
 - MAPK14 encodes p38 alpha (SAPK2a, CSBP), a CMGC-group, proline-directed Ser/Thr MAP kinase.
   First identified as the target of pyridinyl-imidazole cytokine-suppressive anti-inflammatory
-  drugs [PMID:7997261 "the target of these compounds was identified as a pair of closely related
-  mitogen-activated protein kinase homologues, termed CSBPs"].
-- Activation by dual phosphorylation of the TGY motif [PMID:7535770 "The mechanism of p38
-  activation is mediated by dual phosphorylation on Thr-180 and Tyr-182."], by MKK3/MKK6
-  (MAP2K3/MAP2K6) and, atypically, TAB1-driven autophosphorylation [file:human/MAPK14/MAPK14-uniprot.txt
-  "Activation occurs through dual phosphorylation of Thr-180 and Tyr-182 by either of two dual
-  specificity kinases, MAP2K3/MKK3 or MAP2K6/MKK6"].
-- Located in both cytoplasm and nucleus [PMID:7535770 "Immunofluorescence microscopy demonstrated
-  that p38 MAP kinase is present in both the nucleus and cytoplasm of activated cells."].
+  drugs [source: PMID:7997261 "the target of these compounds was identified as a pair of closely related mitogen-activated protein kinase homologues, termed CSBPs"].
+- Activation by dual phosphorylation of the TGY motif [source: PMID:7535770 "The mechanism of p38 activation is mediated by dual phosphorylation on Thr-180 and Tyr-182."], by MKK3/MKK6
+  (MAP2K3/MAP2K6) and, atypically, TAB1-driven autophosphorylation [source: file:human/MAPK14/MAPK14-uniprot.txt "Activation occurs through dual phosphorylation of Thr-180 and Tyr-182 by either of two dual specificity kinases, MAP2K3/MKK3 or MAP2K6/MKK6"].
+- Located in both cytoplasm and nucleus [source: PMID:7535770 "Immunofluorescence microscopy demonstrated that p38 MAP kinase is present in both the nucleus and cytoplasm of activated cells."].
 - Rhea reactions for serine and threonine phosphorylation are curated (EC 2.7.11.24) from
   PMID:11010976 and PMID:35857590.
 
@@ -20,27 +15,18 @@
 
 - Kinase substrates: MK2/MK3 (MAPKAPK2/3), MSK1/2 (RPS6KA5/4), MNK1/2, MK5/PRAK. The p38alpha-MK2
   heterodimer crystal structure shows the MK2 C-terminal regulatory region in the p38 docking groove
-  [PMID:17255097 "The C-terminal regulatory domain of MK2 binds in the docking groove of p38alpha"].
-  MSK2/RSK-B is a p38alpha substrate [PMID:9792677 "RSK-B is a p38alphaMAPK substrate, and activated by
-  p38alphaMAPK and, more weakly, by ERK1."].
-- Transcription factors: MEF2A/C via D-domain docking [PMID:10330143 "the MADS-box transcription
-  factors MEF2A and MEF2C are preferentially phosphorylated and activated by the p38 subfamily members
-  p38alpha and p38beta2"]; USF1 Thr153 [PMID:11532965 "Usf-1 is phosphorylated and activated by the
-  stress-responsive p38 kinase"]; ATF2, CREB (via MSK).
-- RNA regulators: TIAR during DNA-damage checkpoint maintenance [PMID:20932473 "we did observe strong
-  direct phosphorylation of TIAR by p38 in vitro"].
-- Innate immunity: NLRP1 disordered linker in the ZAKalpha ribotoxic stress response [PMID:35857590
-  "Both p38α and p38β could phosphorylate recombinant NLRP1DR, including residues within the ZAKα motifs"].
-- Rb Ser567 [PMID:20871633 "p38 bypasses the cell cycle-associated hierarchical phosphorylation and
-  directly phosphorylates Rb on Ser567"].
+  [source: PMID:17255097 "The C-terminal regulatory domain of MK2 binds in the docking groove of p38alpha"].
+  MSK2/RSK-B is a p38alpha substrate [source: PMID:9792677 "RSK-B is a p38alphaMAPK substrate, and activated by p38alphaMAPK and, more weakly, by ERK1."].
+- Transcription factors: MEF2A/C via D-domain docking [source: PMID:10330143 "the MADS-box transcription factors MEF2A and MEF2C are preferentially phosphorylated and activated by the p38 subfamily members p38alpha and p38beta2"]; USF1 Thr153 [source: PMID:11532965 "Usf-1 is phosphorylated and activated by the stress-responsive p38 kinase"]; ATF2, CREB (via MSK).
+- RNA regulators: TIAR during DNA-damage checkpoint maintenance [source: PMID:20932473 "we did observe strong direct phosphorylation of TIAR by p38 in vitro"].
+- Innate immunity: NLRP1 disordered linker in the ZAKalpha ribotoxic stress response [source: PMID:35857590 "Both p38α and p38β could phosphorylate recombinant NLRP1DR, including residues within the ZAKα motifs"].
+- Rb Ser567 [source: PMID:20871633 "p38 bypasses the cell cycle-associated hierarchical phosphorylation and directly phosphorylates Rb on Ser567"].
 
 ## Negative regulators (phosphatases)
 
 - DUSP1, DUSP10/MKP-5, DUSP16, DUSP9/MKP-4, PTPRR/PTP-SL, PPM1D/WIP1, PPM1A. MKP-5 prefers p38
-  [PMID:10391943 "MKP-5 binds to p38 and SAPK/JNK, but not to MAPK/ERK, and inactivates p38 and
-  SAPK/JNK, but not MAPK/ERK."]. DUSP9 KIM-dependent binding [PMID:21908610].
-  PTP-SL KIM binding [PMID:10601328]. LZAP/CDK5RAP3 recruits WIP1 [PMID:21283629 "Expression of LZAP
-  increased both LZAP and Wip1 binding to p38."].
+  [source: PMID:10391943 "MKP-5 binds to p38 and SAPK/JNK, but not to MAPK/ERK, and inactivates p38 and SAPK/JNK, but not MAPK/ERK."]. DUSP9 KIM-dependent binding [PMID:21908610].
+  PTP-SL KIM binding [PMID:10601328]. LZAP/CDK5RAP3 recruits WIP1 [source: PMID:21283629 "Expression of LZAP increased both LZAP and Wip1 binding to p38."].
 
 ## Protein-binding (GO:0005515) policy used
 
@@ -58,9 +44,8 @@
 - Core: p38MAPK cascade (GO:0038066), stress-activated MAPK cascade (GO:0051403), MAPK cascade,
   intracellular signal transduction.
 - Non-core (well supported, downstream): myogenic differentiation (MEF2; mouse ISS), senescence
-  and DNA-damage signalling [PMID:20160708 "serial signalling through GADD45-MAPK14(p38MAPK)-GRB2-TGFBR2-TGFbeta"],
-  erythroid differentiation [PMID:23483889 "Knockdown of p38α resulted in dramatically reduced erythroid
-  differentiation induced by araC, while knockdown of p38β had no effect"], UV-B response, LPS
+  and DNA-damage signalling [source: PMID:20160708 "serial signalling through GADD45-MAPK14(p38MAPK)-GRB2-TGFBR2-TGFbeta"],
+  erythroid differentiation [source: PMID:23483889 "Knockdown of p38α resulted in dramatically reduced erythroid differentiation induced by araC, while knockdown of p38β had no effect"], UV-B response, LPS
   response, IL-12 and inflammatory cytokine production.
 - Over-annotation: single-context inhibitor (SB203580) outcomes such as positive regulation of
   cyclase activity (CD38 expression in astrocytes, PMID:22027397), cellular response to virus

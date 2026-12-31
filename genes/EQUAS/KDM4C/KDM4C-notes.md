@@ -17,8 +17,8 @@
 ## Function
 
 - [human UniProt "Histone demethylase that specifically demethylates 'Lys-9' and 'Lys-36' residues of histone H3"]
-- [PMID:16603238 "subfamily members also functioned as trimethylation-specific demethylases"]
-- [PMID:17277772 "JMJD2C as the first histone tridemethylase regulating androgen receptor"]; [PMID:17277772 "results in demethylation of trimethyl H3K9 and in stimulation of androgen"].
+- [source: PMID:16603238 "subfamily members also functioned as trimethylation-specific demethylases"]
+- [source: PMID:17277772 "JMJD2C as the first histone tridemethylase regulating androgen receptor"]; [source: PMID:17277772 "results in demethylation of trimethyl H3K9 and in stimulation of androgen"].
 
 ## Review decisions (summary)
 
@@ -35,7 +35,7 @@ ProtNLM2 prediction files were not opened or used.
 
 - A0A9L0K3L6 is the full-length donkey KDM4C gene product (1052 aa vs 1056 aa for human Q9H3R0; RESULTS.md: 91.44% identity, 99.62% human coverage, only single-residue indels at human 396, 474, 488-489). Not a fragment or isoform; JmjN, JmjC, PHD/ePHD and both Tudor domains present, all JmjC Fe/2OG/Zn ligands conserved.
 - PANTHER (donkey UniProt): PTHR10694:SF104 "LYSINE-SPECIFIC DEMETHYLASE 4C", the same subfamily as human Q9H3R0 and mouse Q8VCD7 (interpro/panther/PTHR10694/PTHR10694-entries.csv). No family review exists under interpro/panther/PTHR10694 (entries + metadata only), so no placement disagreement to report. TreeGrafter rows come from PTN001322185.
-- Evolutionary grounding: [PMID:21914792 "KDM4A–C, which are highly conserved in all vertebrates, and demethylate both H3K9 and H3K36"]; [PMID:21914792 "each of KDM4A/B/C preferentially catalyze demethylation at Lys-9 rather than Lys-36"].
+- Evolutionary grounding: [source: PMID:21914792 "KDM4A–C, which are highly conserved in all vertebrates, and demethylate both H3K9 and H3K36"]; [source: PMID:21914792 "each of KDM4A/B/C preferentially catalyze demethylation at Lys-9 rather than Lys-36"].
 
 ### Deep research
 

@@ -21,36 +21,24 @@ cached representative primary papers for the conserved CBP20/CBP80 functions.
   on the gene lineage.
 - Mazza et al. solved the human CBC structure bound to an m7GpppG cap analog and
   showed that cap binding folds CBP20's N- and C-terminal extensions around the
-  cap dinucleotide [PMID:12374755 "Comparison with the structure of uncomplexed
-  CBC shows that cap binding induces co-operative folding around the
-  dinucleotide of some 50 residues from the N- and C-terminal extensions to the
-  central RNP domain of the small subunit CBP20"].
+  cap dinucleotide [source: PMID:12374755 "Comparison with the structure of uncomplexed CBC shows that cap binding induces co-operative folding around the dinucleotide of some 50 residues from the N- and C-terminal extensions to the central RNP domain of the small subunit CBP20"].
 - Izaurralde et al. purified human CBC as a two-subunit CBP80/CBP20 complex and
   showed that CBC depletion blocks an early step in adenoviral pre-mRNA splicing
-  in HeLa extracts [PMID:8069914 "Extracts immunodepleted of CBC do not
-  efficiently splice an adenoviral pre-mRNA owing to blockage of an early step
-  in splicing complex formation"].
+  in HeLa extracts [source: PMID:8069914 "Extracts immunodepleted of CBC do not efficiently splice an adenoviral pre-mRNA owing to blockage of an early step in splicing complex formation"].
 - Visa et al. used human CBP20 antibodies to follow the orthologous Chironomus
   tentans protein on Balbiani ring pre-mRNPs and showed that CBP20 binds nascent
   transcripts early and remains on the 5' end during passage through the nuclear
-  pore [PMID:8601613 "We demonstrate that CBP20 binds to the nascent pre-mRNA
-  shortly after transcription initiation, stays in the RNP particles after
-  splicing has been completed, and remains attached to the 5' domain during
-  translocation of the RNP through the nuclear pore complex (NPC)"].
+  pore [source: PMID:8601613 "We demonstrate that CBP20 binds to the nascent pre-mRNA shortly after transcription initiation, stays in the RNP particles after splicing has been completed, and remains attached to the 5' domain during translocation of the RNP through the nuclear pore complex (NPC)"].
 - Ishigaki et al. tied mammalian CBP20 to NMD-susceptible mRNPs before CBC is
-  replaced by eIF4E [PMID:11551508 "Data indicate that NMD takes place in
-  association with CBP80. We defined other components of NMD-susceptible mRNP
-  as CBP20, PABP2, eIF4G, and the NMD factors Upf2 and Upf3"].
+  replaced by eIF4E [source: PMID:11551508 "Data indicate that NMD takes place in association with CBP80. We defined other components of NMD-susceptible mRNP as CBP20, PABP2, eIF4G, and the NMD factors Upf2 and Upf3"].
 
 ## Primary miRNA processing
 
 - The ARBA primary-miRNA-processing row is plausible but secondary for Ixodes
   Cbp20. Arabidopsis cbp20/cbp80 mutants have lower miRNA levels and higher
-  pri-miRNA levels [PMID:18829588 "Here, we show that cbp20 and cbp80 mutants
-  have reduced miRNA levels and increased pri-miRNA levels"], and C. elegans
+  pri-miRNA levels [source: PMID:18829588 "Here, we show that cbp20 and cbp80 mutants have reduced miRNA levels and increased pri-miRNA levels"], and C. elegans
   cbp-20/ncbp-2 and cbp-80/ncbp-1 depletion gives a comparable block at the
-  primary miRNA stage [PMID:20436454 "Moreover, pre- and mature miRNAs become
-  depleted, whereas primary miRNA transcripts accumulate"].
+  primary miRNA stage [source: PMID:20436454 "Moreover, pre- and mature miRNAs become depleted, whereas primary miRNA transcripts accumulate"].
 
 ## siRNA and antiviral immunity
 

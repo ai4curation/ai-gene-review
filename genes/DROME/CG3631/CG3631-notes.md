@@ -16,14 +16,12 @@ So the closest experimentally characterised relative is human FAM20B (O75063); n
 (or mouse/zebrafish orthologs) exists in genes/.
 
 Literature:
-- [PMID:22900076 "CG3631, which is most closely related to FAM20B"]; tagged CG3631 in S2 cells
+- [source: PMID:22900076 "CG3631, which is most closely related to FAM20B"]; tagged CG3631 in S2 cells
   ["CG3631 overlapped both ER and Golgi markers, and was not detectably secreted from S2 cells"].
   The only fly kinase activity reported is for the paralog ["Drosophila CG31145 also has Casein kinase
   activity (not shown)."].
-- [PMID:19473117 "we identified FAM20B as a kinase that phosphorylates the xylose residue in the linkage
-  region"] (abstract only).
-- [PMID:29572475 "xylose phosphorylation within the tetrasaccharide linker region of CS and HS
-  proteoglycans has also been demonstrated in Drosophila , and this activity can probably be ascribed to Fam20B"].
+- [source: PMID:19473117 "we identified FAM20B as a kinase that phosphorylates the xylose residue in the linkage region"] (abstract only).
+- [source: PMID:29572475 "xylose phosphorylation within the tetrasaccharide linker region of CS and HS proteoglycans has also been demonstrated in Drosophila , and this activity can probably be ascribed to Fam20B"].
 - No CG3631 enzyme assay or mutant phenotype found (deep research falcon file concurs).
 
 Decisions:

@@ -17,9 +17,7 @@ was consulted.
 
 ### What is experimentally established for the HUMAN protein (use as the reference for transfer)
 - PI3P 5-kinase activity (PI3P -> PI(3,5)P2). The reconstituted human PIKfyve-VAC14-FIG4 complex
-  was assayed directly [PMID:33098764 "We find the PIKfyve complex comprises five copies of the
-  scaffolding protein Vac14 and one copy each of the lipid kinase PIKfyve, generating PI(3,5)P2 from
-  PI3P and the lipid phosphatase Fig4, reversing the reaction."]. Kinase-dead PIKfyve does not rescue
+  was assayed directly [source: PMID:33098764 "We find the PIKfyve complex comprises five copies of the scaffolding protein Vac14 and one copy each of the lipid kinase PIKfyve, generating PI(3,5)P2 from PI3P and the lipid phosphatase Fig4, reversing the reaction."]. Kinase-dead PIKfyve does not rescue
   in human cells [PMID:41639454].
 - PI 5-kinase activity (PI -> PI5P) in vitro, and PIKfyve is the main cellular PI5P source
   [PMID:22621786]. Part of the PI5P may come indirectly through myotubularin action on PI(3,5)P2

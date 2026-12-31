@@ -5,8 +5,8 @@
 - fetch-gene resolved Q11117 (LMP1_CAEEL, reviewed; WBGene00003053; GeneID 180912). 13 GOA rows, all CC except one IBA BP.
 - Literature compiled manually in lmp-1-deep-research-manual.md (no deep-research API keys).
 - Key localization evidence: lysosomal / late endosome / gut granule (LRO) membranes, phagosomes, and a plasma-membrane pool
-  [PMID:22916203 "In intestinal cells LMP-1::GFP localized to the basolateral plasma membrane"];
-  [PMID:22225878 "including the plasma membrane"].
+  [source: PMID:22916203 "In intestinal cells LMP-1::GFP localized to the basolateral plasma membrane"];
+  [source: PMID:22225878 "including the plasma membrane"].
 - PMID:23705068 (flagged as key by the batch): read; it only uses LMP-1::GFP as a lysosome marker
   ["By examining lysosomal markers LMP-1::GFP"], no information on LMP-1 function itself.
 - PMID:20133524 (phagocytic vesicle IDA) is abstract-only; abstract does not mention LMP-1. Independent support from

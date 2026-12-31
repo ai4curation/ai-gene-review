@@ -6,9 +6,9 @@ PMC page.
 
 ## Literature
 
-- spuI mutants show no growth defect on polyamines [PMID:12081945 "While mutations on spuI did not show any growth defect on agmatine and polyamines, the contiguous spuABC genes are all related to polyamine catabolism."].
-- SpuB and SpuI are glutamine synthetase homologues [PMID:12081945 "One interesting feature of these spu genes is the presence of two putative glutamine synthetase homologues encoded by spuB and spuI ."].
-- pauA knockouts act in combinations [PMID:21622750 "it requires specific combinations of pauA knockouts to abolish utilization of different polyamines"].
+- spuI mutants show no growth defect on polyamines [source: PMID:12081945 "While mutations on spuI did not show any growth defect on agmatine and polyamines, the contiguous spuABC genes are all related to polyamine catabolism."].
+- SpuB and SpuI are glutamine synthetase homologues [source: PMID:12081945 "One interesting feature of these spu genes is the presence of two putative glutamine synthetase homologues encoded by spuB and spuI ."].
+- pauA knockouts act in combinations [source: PMID:21622750 "it requires specific combinations of pauA knockouts to abolish utilization of different polyamines"].
 - PMC full text (fetch summary): pauA1 = PA0296. pauA1 single mutant normal on
   all polyamines; pauA1A4 severely retarded on Put; pauA1A2A4 cannot grow on
   Put; pauA1A4A5 cannot grow on Cad. Spd growth needs pauA2 alone.

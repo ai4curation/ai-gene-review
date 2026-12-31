@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 from enum import Enum
 
@@ -9,6 +10,14 @@ from enum import Enum
 VERY_HIGH_CUTOFF = 90.0
 CONFIDENT_CUTOFF = 70.0
 LOW_CUTOFF = 50.0
+
+#: A formed disulfide's Sγ-Sγ distance is 2.03-2.05 Å; the margin is for model error.
+BOND_MAX_ANGSTROM = 2.5
+#: Sulfurs this close face each other without being bonded -- a reduced pair.
+ADJACENT_MAX_ANGSTROM = 4.5
+#: Cα-Cα across a disulfide runs about 3.8-6.8 Å. Used only when the model file
+#: carries no Sγ atom, where "bonded" can never be claimed.
+CA_COMPATIBLE_MAX_ANGSTROM = 7.5
 
 
 class ConfidenceBand(str, Enum):
@@ -54,6 +63,114 @@ class RegionVerdict(str, Enum):
     PARTLY_ORDERED = "partly_ordered"
     LIKELY_DISORDERED = "likely_disordered"
     OUT_OF_RANGE = "out_of_range"
+
+
+class DisulfideVerdict(str, Enum):
+    """What the model's coordinates say about one curated ``DISULFID`` pairing.
+
+    As with :class:`RegionVerdict` these describe the *model*. ``BONDED`` is the
+    weakest kind of corroboration -- AlphaFold reproduces disulfides it believes
+    in, and the structures the annotation was read off are in its training data --
+    while ``SEPARATED`` in a confidently modelled region is the one reading worth
+    taking back to the claim's own evidence.
+    """
+
+    BONDED = "bonded"
+    ADJACENT = "adjacent"
+    SEPARATED = "separated"
+    UNPAIRED = "unpaired"
+    OUT_OF_RANGE = "out_of_range"
+    NOT_A_CYSTEINE = "not_a_cysteine"
+
+
+@dataclass(frozen=True, slots=True)
+class ResidueGeometry:
+    """The two atoms a pairing check needs, for one modelled residue.
+
+    ``sg`` is the cysteine Sγ, and is ``None`` for every other residue and for a
+    model file written without side chains.
+    """
+
+    position: int
+    residue: str
+    ca: tuple[float, float, float]
+    sg: tuple[float, float, float] | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class ModelGeometry:
+    """Cα (and cysteine Sγ) coordinates of one AFDB model, by 1-based position."""
+
+    accession: str
+    residues: dict[int, ResidueGeometry] = field(default_factory=dict)
+
+    @property
+    def length(self) -> int:
+        """Highest modelled residue number.
+
+        >>> ModelGeometry("P1", {1: ResidueGeometry(1, "C", (0.0, 0.0, 0.0))}).length
+        1
+        """
+        return max(self.residues) if self.residues else 0
+
+    def at(self, position: int) -> ResidueGeometry | None:
+        """The residue at a 1-based position, or ``None`` outside the model."""
+        return self.residues.get(position)
+
+    def cysteines(self) -> list[int]:
+        """Positions of every modelled cysteine carrying an Sγ atom."""
+        return sorted(
+            position
+            for position, residue in self.residues.items()
+            if residue.residue == "C" and residue.sg is not None
+        )
+
+
+def distance(
+    first: tuple[float, float, float], second: tuple[float, float, float]
+) -> float:
+    """Euclidean distance between two coordinates, in ångström.
+
+    >>> distance((0.0, 0.0, 0.0), (3.0, 4.0, 0.0))
+    5.0
+    """
+    return math.dist(first, second)
+
+
+@dataclass(frozen=True, slots=True)
+class DisulfidePlacement:
+    """One curated ``DISULFID`` pairing placed against the model's coordinates.
+
+    ``second`` is ``None`` when UniProt annotates one side only, which is how an
+    interchain bond is recorded; a monomer model has no partner chain, so the
+    only thing to report is whether the model leaves that cysteine free, which
+    ``nearest_cysteine``/``nearest_sg_distance`` say.
+    """
+
+    first: int
+    second: int | None
+    verdict: DisulfideVerdict
+    sg_distance: float | None = None
+    ca_distance: float | None = None
+    min_plddt: float | None = None
+    nearest_cysteine: int | None = None
+    nearest_sg_distance: float | None = None
+    #: UniProt's ``/note="Alternate"``: one of a set of mutually exclusive
+    #: connectivities, of which a single model can form only one. A ``SEPARATED``
+    #: verdict on such a row is expected and is never a discrepancy.
+    alternate: bool = False
+    note: str = ""
+    evidence: str = ""
+    comment: str = ""
+
+    @property
+    def interchain(self) -> bool:
+        """True when UniProt annotates only one side of the bond.
+
+        >>> DisulfidePlacement(187, None, DisulfideVerdict.UNPAIRED).interchain
+        True
+        """
+        return self.second is None
 
 
 @dataclass(frozen=True, slots=True)
@@ -228,4 +345,5 @@ class StructuralEvidenceReport:
     low_confidence_spans: list[ConfidenceSpan] = field(default_factory=list)
     ordered_spans: list[ConfidenceSpan] = field(default_factory=list)
     feature_confidence: list[FeatureConfidence] = field(default_factory=list)
+    disulfide_placement: list[DisulfidePlacement] = field(default_factory=list)
     caveats: list[str] = field(default_factory=list)

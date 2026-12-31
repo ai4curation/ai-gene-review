@@ -16,15 +16,13 @@ already-reviewed ZP1 family context.
 
 Native human ZP4 was assayed directly for sperm effects: purified native ZP3 and
 ZP4 both induced acrosome reaction and inhibited sperm-zona binding in vitro
-[PMID:18667750, "Native human ZP3 and ZP4 were immunoaffinity-purified. They
-induced acrosome reaction and inhibited spermatozoa-ZP binding time- and
-dose-dependently to different extents."]. Those rows are kept as secondary
+[source: PMID:18667750 "Native human ZP3 and ZP4 were immunoaffinity-purified. They induced acrosome reaction and inhibited spermatozoa-ZP binding time- and dose-dependently to different extents."]. Those rows are kept as secondary
 activities. They do not settle whether ZP4 is a physiological sperm receptor in
 the intact zona, so the PAINT `binding of sperm to zona pellucida` row is left
 undecided.
 
 Recombinant human ZP4/ZPB binds proacrosin/acrosin in vitro, but more weakly
-than ZP2/ZPA [PMID:15950651, "rec-hZPB: 42% of rec-hZPA"]. Acrosin binding is
+than ZP2/ZPA [source: PMID:15950651 "rec-hZPB: 42% of rec-hZPA"]. Acrosin binding is
 therefore kept as a non-core molecular function, while the bare ACR
 `protein binding` IPI row is removed.
 

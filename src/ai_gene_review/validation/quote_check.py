@@ -95,6 +95,8 @@ DEFAULT_GLOBS = (
     "models/**/*.yaml",
     "projects/**/*.yaml",
     "issues/*/*/issue.yaml",
+    "rubrics/checklists/**/*.yaml",
+    "rubrics/examples/*.yaml",
     "src/ai_gene_review/data/imodulon_assays/*.yaml",
 )
 
@@ -180,6 +182,13 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
      ('evidence[0].supporting_text', 'PMID:1', 'b'),
      ('gaps[0].provenance[0].supporting_text', 'Reactome:R-1', 'c'),
      ('orphan.supporting_text', None, 'd')]
+
+    A review checklist (``rubrics/``) keeps its quote in ``excerpt``, beside a
+    ``reference_id`` or the ``file_path`` it was copied from.
+
+    >>> receipt = {"evidence": [{"file_path": "genes/a.md", "line": 3, "excerpt": "e"}]}
+    >>> [(q.path, q.reference_id, q.text) for q in iter_quotes(receipt)]
+    [('evidence[0].excerpt', 'file:genes/a.md', 'e')]
     """
 
     def walk(node: Any, path: str, inherited: Optional[str]) -> Iterator[Quote]:
@@ -194,6 +203,19 @@ def iter_quotes(data: Any) -> Iterator[Quote]:
                     f"{path}.supporting_text" if path else "supporting_text",
                     ref.strip() if ref else None,
                     text,
+                )
+            excerpt = node.get("excerpt")
+            source = own or (
+                f"file:{node['file_path']}"
+                if isinstance(node.get("file_path"), str)
+                else None
+            )
+            # A checklist has no references[] list, so an excerpt inherits no source.
+            if isinstance(excerpt, str) and excerpt.strip():
+                yield Quote(
+                    f"{path}.excerpt" if path else "excerpt",
+                    source.strip() if source else None,
+                    excerpt,
                 )
             for key, value in node.items():
                 if key == "references" and isinstance(value, list):
@@ -374,6 +396,19 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     )
 
 
+def _is_our_own(path: Path) -> bool:
+    """Whether we wrote a gene markdown file; a provider's research report is kept as it came.
+
+    >>> _is_our_own(Path("X-notes.md")), _is_our_own(Path("X-deep-research-falcon.md"))
+    (True, False)
+    >>> _is_our_own(Path("X-deep-research-manual.md"))
+    True
+    """
+    return "-deep-research" not in path.name or path.name.endswith(
+        "-deep-research-manual.md"
+    )
+
+
 def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     """The markdown pages ``just validate-quotes`` checks when no files are given."""
     pages = [
@@ -386,7 +421,7 @@ def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
         path
         for pattern in GENE_MARKDOWN_GLOBS
         for path in project_root.glob(pattern)
-        if "-deep-research" not in path.name and b"[source:" in path.read_bytes()
+        if _is_our_own(path) and b"[source:" in path.read_bytes()
     ]
     return sorted([*pages, *notes])
 

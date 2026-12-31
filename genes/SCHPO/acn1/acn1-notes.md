@@ -68,8 +68,7 @@ obsolete via QuickGO.
 ## Localization evidence
 
 - **Mitochondrion / mitochondrial membrane**: ORFeome-wide GFP localization study
-  [PMID:16823372 "ORFeome cloning and global analysis of protein localization in the
-  fission yeast Schizosaccharomyces pombe"] underlies the HDA mitochondrion call and
+  "ORFeome cloning and global analysis of protein localization in the fission yeast Schizosaccharomyces pombe" (PMID:16823372) underlies the HDA mitochondrion call and
   the UniProt SubCell statement. This is a genome-scale screen (moderate confidence
   for any single protein); a mitochondrial *membrane* MBOAT is somewhat atypical (most
   characterized MBOATs are ER/Golgi/plasma-membrane), so localization deserves a

@@ -14,7 +14,7 @@ ProtNLM2 output was not opened or used for this review.
   residues after the TM helix. PC/PD equals PA 191-461 and lacks the TM helix and ACR1.
 - The residues named in the cloning paper (C42 in the TM domain, C447 in the exoplasmic domain)
   match PA numbering, so O76268 is the experimentally characterised product
-  [PMID:19467631 "dimer formation required C42 in the transmembrane domain and C447 in the exoplasmic domain"].
+  [source: PMID:19467631 "dimer formation required C42 in the transmembrane domain and C447 in the exoplasmic domain"].
 - Conclusion: O76268 is not a fragment. It is a full-length alternative isoform, and it is the
   characterised one. The gene-level review in this folder is complete. No same-gene canonical entry
   needs a separate review: PF/M9PBV2 is the GCRP representative, but it is unreviewed, it carries the
@@ -26,7 +26,7 @@ ProtNLM2 output was not opened or used for this review.
   Global identity is about 42% to each of the three, so pairwise identity does not resolve them. The
   "NTPDase6" name in the literature is a family-level analogy, not one-to-one orthology.
 - uda-1 is a UDP/GDPase with a luminal active site, induced by ER stress through ire-1
-  [PMID:15102851 "UDA-1, is a UDP/GDPase encoded by the gene uda-1"]. This matches the fly
+  [source: PMID:15102851 "UDA-1, is a UDP/GDPase encoded by the gene uda-1"]. This matches the fly
   substrate profile and topology, so the luminal NDPase function is conserved within SF127.
 - PANTHER family review `interpro/panther/PTHR11782/PTHR11782-review.yaml` lists O76268 as the SF127
   representative. It agrees with the placement used here.

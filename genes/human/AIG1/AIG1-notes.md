@@ -10,14 +10,11 @@ AIG1 is a polytopic membrane **threonine hydrolase** that cleaves the ester bond
 fatty acid esters of hydroxy fatty acids (FAHFAs). Catalysis depends on Thr43
 (nucleophile) and His134 (general base); both residues are present in the UniProt
 feature table with `ECO:0000269|PubMed:27018888` and both were mutated to Ala with
-loss of activity [PMID:27018888 "The FAHFA hydrolase activities of AIG1 and ADTRP were
-abolished by mutating their putative catalytic nucleophilic residues Thr-43 and Thr-47,
-respectively"; "Mutation of His134 to Ala in AIG1 (H134A) eliminated FP-labeling"].
+loss of activity [source: PMID:27018888 "The FAHFA hydrolase activities of AIG1 and ADTRP were abolished by mutating their putative catalytic nucleophilic residues Thr-43 and Thr-47, respectively"] [source: PMID:27018888 "Mutation of His134 to Ala in AIG1 (H134A) eliminated FP-labeling"].
 
 The gene's *name* is an expression observation — it was cloned as a
 dihydrotestosterone-inducible transcript from dermal papilla cells
-[PMID:11266118 "We isolated a novel cDNA clone, designated as AIG1
-(Androgen-inducible Gene 1), whose expression was found to be inducible by androgen."],
+[source: PMID:11266118 "We isolated a novel cDNA clone, designated as AIG1 (Androgen-inducible Gene 1), whose expression was found to be inducible by androgen."],
 and that paper closes "Further study will be needed to understand the functions of AIG1
 in the androgen-regulated hair cycle."
 
@@ -123,9 +120,7 @@ within the file.) Supplementary figures are not cached, so the scan is scoped to
 cached full text.
 
 What the paper actually shows is recovery of activity in a 100,000 g membrane pellet
-[PMID:27018888 "Both KC01 and JJH260, but not THL or ABC34 also inhibited the FAHFA
-hydrolase activity of LNCaP cell lysates, which was mostly found in the membrane
-fraction"] plus six *topology predictors* placing the catalytic residues in TM helices.
+[source: PMID:27018888 "Both KC01 and JJH260, but not THL or ABC34 also inhibited the FAHFA hydrolase activity of LNCaP cell lysates, which was mostly found in the membrane fraction"] plus six *topology predictors* placing the catalytic residues in TM helices.
 Its only statement resembling a compartment call is explicitly speculative
 ["...indicates these enzymes could have evolved to perform hydrolytic chemistry within
 the cell membrane environment"].
@@ -138,9 +133,7 @@ Its UniProt `SUBCELLULAR LOCATION` line cites PubMed:27018888 and nothing else, 
 whole plasma-membrane claim on this gene rests on a reference that does not make it.
 
 And the one study that did examine AIG1's localisation places it somewhere else:
-[PMID:27040980 "Analyzing the topology of AIG1 in the ER membrane using a
-protease-protection assay suggested that AIG has five transmembrane domains with a
-luminal N- and cytosolic C-terminus"], with the functional readout also ER-based
+[source: PMID:27040980 "Analyzing the topology of AIG1 in the ER membrane using a protease-protection assay suggested that AIG has five transmembrane domains with a luminal N- and cytosolic C-terminus"], with the functional readout also ER-based
 ["AIG1 over-expression slightly increased susceptibility to oxidative stress, which
 correlated with an increased ER Ca(2+) concentration in two different cell lines."].
 
@@ -181,8 +174,7 @@ Contrast the rest of AIG1's IntAct record, which is the pattern the brief warns 
 None of those reached GOA as `GO:0005515` rows, so GOA is already being selective here.
 
 Independent corroboration, 14 years later and in a different laboratory:
-[PMID:40303337 "Co-IP results similarly indicated that endogenous AIG1 strongly interacted
-with Pirh2 in cardiomyocytes under steady-state conditions"], plus proximity ligation and
+[source: PMID:40303337 "Co-IP results similarly indicated that endogenous AIG1 strongly interacted with Pirh2 in cardiomyocytes under steady-state conditions"], plus proximity ligation and
 truncation mapping. Caveat on institutional independence, stated rather than glossed: the
 Y2H papers (PMID:21988832, PMID:21622095) share an author (Huo K) and both are Fudan
 University work, so they are **not** two independent screens; PMID:40303337 is a different
@@ -295,8 +287,7 @@ AIG1 review is self-contained without filing the same request twice.
 - **Expression profile is NOT settled, and the review says so.** PMID:27018888's discussion
   cites biogps for AIG1 being broadest in brain and macrophages with ADTRP restricted to
   metabolic organs. That conflicts with the gene's own primary expression paper
-  [PMID:11266118 "AIG1 mRNA was expressed at a relatively high level in the heart, ovary,
-  testis, liver, and kidney."] and with UniProt's HPA cross-reference ("Tissue enhanced
+  [source: PMID:11266118 "AIG1 mRNA was expressed at a relatively high level in the heart, ovary, testis, liver, and kidney."] and with UniProt's HPA cross-reference ("Tissue enhanced
   (liver)"). A first draft of this review used the biogps figures as settled fact in a
   knowledge-gap boundary and to *choose the tissues for a proposed experiment* — corrected
   before review to state the disagreement and to make measuring the AIG1:ADTRP activity
@@ -361,12 +352,8 @@ mechanism"* — before reading the experiments that sentence summarises. They ar
 controlled:
 
 - a **cycloheximide chase** measuring turnover rate, not steady-state level
-  [PMID:40303337 "In fact, a cycloheximide (CHX) chase assay conducted in HL-1
-  cardiomyocytes revealed that AIG1 silencing significantly decelerated p53 protein
-  degradation"]; and
-- a **three-inhibitor discrimination** with a negative arm [PMID:40303337 "Our results
-  showed that protein level of p53 was reduced in response to AIG1 overexpression, an
-  effect reversed by MG132 treatment but unaffected by 3-MA or Baf A1 under DOX stress"].
+  [source: PMID:40303337 "In fact, a cycloheximide (CHX) chase assay conducted in HL-1 cardiomyocytes revealed that AIG1 silencing significantly decelerated p53 protein degradation"]; and
+- a **three-inhibitor discrimination** with a negative arm [source: PMID:40303337 "Our results showed that protein level of p53 was reduced in response to AIG1 overexpression, an effect reversed by MG132 treatment but unaffected by 3-MA or Baf A1 under DOX stress"].
 
 MG132 reverses, 3-MA and bafilomycin A1 do not. That is a route assignment, not an
 inference from the ubiquitination result, so the term is not redundant with `GO:0031398`:

@@ -23,42 +23,28 @@ not study the protein's function.
   N-terminal region (seed residues 2-598 have no TGFBR3L counterpart in
   `TGFBR3L-phylo.yaml`). That region holds betaglycan's orphan (endoglin-like)
   domain and its glycosaminoglycan attachment sites.
-- Expression is restricted to pituitary gonadotropes [PMID:33396509 "TGFBR3L is
-  a novel pituitary gland specific protein, located in the membrane of
-  gonadotroph cells in non-neoplastic anterior pituitary gland and in a subset
-  of gonadotroph pituitary tumours"]. Transcription is driven by SF-1
-  [PMID:35957608 "SF-1 directly regulates Tgfbr3l/TGFBR3L transcription and is
-  required for postnatal expression of the gene in gonadotropes"].
+- Expression is restricted to pituitary gonadotropes [source: PMID:33396509 "TGFBR3L is a novel pituitary gland specific protein, located in the membrane of gonadotroph cells in non-neoplastic anterior pituitary gland and in a subset of gonadotroph pituitary tumours"]. Transcription is driven by SF-1
+  [source: PMID:35957608 "SF-1 directly regulates Tgfbr3l/TGFBR3L transcription and is required for postnatal expression of the gene in gonadotropes"].
 - The first human coding model in public databases lacked the signal peptide.
   The RACE-corrected first exon encodes one, and only that form reached the
-  cell surface [PMID:34910520 "the human TGFBR3L coding sequence in this vector
-  and in publicly available databases (NCBI NM_001195259) was computationally
-  rather than experimentally determined and lacked a signal peptide"]. UniProt
+  cell surface [source: PMID:34910520 "the human TGFBR3L coding sequence in this vector and in publicly available databases (NCBI NM_001195259) was computationally rather than experimentally determined and lacked a signal peptide"]. UniProt
   now displays the signal-peptide form as isoform 1 and keeps NM_001195259 as
   isoform 2 (VSP_061943).
 
 ## Function: inhibin B co-receptor (Brule et al. 2021, PMID:34910520)
 
-- Binding: SPR with the murine TGFBR3L ectodomain [PMID:34910520 "TGFBR3L bound
-  inhibin B with high affinity (Kd, 52 nM; Fig. 4I and table S1), but not
-  inhibin A (Fig. 4H and table S1) or TGFβ2"]. Abstract: [PMID:34910520
-  "TGFBR3L binds inhibin B but not other TGFβ family ligands."]
+- Binding: SPR with the murine TGFBR3L ectodomain [source: PMID:34910520 "TGFBR3L bound inhibin B with high affinity (Kd, 52 nM; Fig. 4I and table S1), but not inhibin A (Fig. 4H and table S1) or TGFβ2"]. Abstract: [source: PMID:34910520 "TGFBR3L binds inhibin B but not other TGFβ family ligands."]
 - Cell assays: stable TGFBR3L expression in CHO cells enhanced inhibin B (not
   inhibin A) antagonism of activin A; siRNA knockdown in LbetaT2 gonadotrope-like
-  cells [PMID:34910520 "significantly attenuated inhibin B’s antagonism of
-  activin A–stimulated reporter activity"].
+  cells [source: PMID:34910520 "significantly attenuated inhibin B’s antagonism of activin A–stimulated reporter activity"].
 - Mouse knockout: females had larger litters, more antral follicles and corpora
   lutea, and more eggs ovulated; double knockout with gonadotrope betaglycan gave
-  infertility [PMID:34910520 "Female Tgfbr3l knockout mice exhibit increased FSH
-  levels, ovarian follicle development, and litter sizes. In contrast, female
-  mice lacking both TGFBR3L and betaglycan are infertile."]. The 2025 follow-up
+  infertility [source: PMID:34910520 "Female Tgfbr3l knockout mice exhibit increased FSH levels, ovarian follicle development, and litter sizes. In contrast, female mice lacking both TGFBR3L and betaglycan are infertile."]. The 2025 follow-up
   shows the double knockout's pregnancies fail at mid-gestation because of excess
   ovarian estradiol [PMID:40988449].
 - Mechanism model: inhibin B engages activin type II receptor (ActRII) with the
   TGFBR3L co-receptor, competitively blocking activin signalling, as betaglycan
-  does for inhibin A [PMID:40090584 "Inhibin A and B are TGFβ proteins that
-  suppress FSH synthesis by competitively binding activin type II receptors in
-  concert with the co-receptors betaglycan (TGFBR3) and TGFBR3L."]
+  does for inhibin A [source: PMID:40090584 "Inhibin A and B are TGFβ proteins that suppress FSH synthesis by competitively binding activin type II receptors in concert with the co-receptors betaglycan (TGFBR3) and TGFBR3L."]
 
 ## Assessment of GOA rows
 

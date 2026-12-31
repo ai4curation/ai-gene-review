@@ -5,9 +5,7 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 ## Literature
 
 - SigX was identified upstream of oprF. Its disruption reduces OprF expression, and
-  primer extension maps a SigX-dependent ECF-type oprF promoter [PMID:10438740
-  "monocistronic transcription of oprF occurs from two overlapping promoters, one that is
-  SigX-dependent and resembles ECF sigma factor promoters in its minus-35 region"].
+  primer extension maps a SigX-dependent ECF-type oprF promoter [source: PMID:10438740 "monocistronic transcription of oprF occurs from two overlapping promoters, one that is SigX-dependent and resembles ECF sigma factor promoters in its minus-35 region"].
   The mutant phenotypes include slow growth in rich medium and imipenem sensitivity.
   Abstract only: PMC93957 returned no body text from PubMed MCP or Europe PMC (2026-11-05).
 - oprF transcription depends mainly on SigX [PMID:22685281].

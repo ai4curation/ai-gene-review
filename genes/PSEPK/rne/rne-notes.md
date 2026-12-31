@@ -5,8 +5,7 @@
 RNase E is retained as both the defining endoribonuclease and the organizing
 scaffold of the RNase E-centered degradosome. The conserved scaffold claim is
 supported by full-text work in *E. coli*, where PNPase, RhlB, and enolase bind
-the C-terminal scaffold region [PMID:16275923 "the C-terminal \"scaffold\"
-region of RNase E to form a complex termed the RNA degradosome."].
+the C-terminal scaffold region [source: PMID:16275923 "the C-terminal ... scaffold ... region of RNase E to form a complex termed the RNA degradosome."].
 Same-genus PMID:40096066 directly maps PNPase and RhlB binding plus membrane
 attachment motifs on the P. aeruginosa RNase E scaffold; these findings support
 the architecture while leaving KT2440 partner composition to be tested.
@@ -22,8 +21,7 @@ OpenScientist also flagged the UniProt family-text conflict: Q88LM4 carries a
 large C-terminal scaffold and intact RNase E architecture, while KT2440 encodes
 a separate RNase G. The direct KT2440 deletion study analyzed RNase E and RNase
 G as distinct endoribonucleases and found species-specific physiological effects
-[PMID:33089610 "Each mutant lacked either one exoribonuclease (PNPase, RNase R)
-or one endoribonuclease (RNase E, RNase III, RNase G)."].
+[source: PMID:33089610 "Each mutant lacked either one exoribonuclease (PNPase, RNase R) or one endoribonuclease (RNase E, RNase III, RNase G)."].
 
 ## 2026-09-01 wave134 annotation-reviewer pass
 

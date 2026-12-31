@@ -46,7 +46,7 @@ is catalytically important. [source: PMID:17135237 "non-heme mononuclear iron me
   [source: PMID:12110289 "the initial and rate-limiting enzyme involved in the oxidative degradation of cysteine to inorganic sulphate"]
 - Satsu et al. 2003 (PMID:12871209, abstract-only): CDO described as "one of the key
   enzymes of taurine biosynthesis"; CDO mRNA up-regulated under hypertonic conditions
-  in HepG2 cells. [PMID:12871209 "one of the key enzymes of taurine "]
+  in HepG2 cells. [source: PMID:12871209 "one of the key enzymes of taurine"]
 
 ## Post-translational regulation (LRRC58 / CRL5)
 

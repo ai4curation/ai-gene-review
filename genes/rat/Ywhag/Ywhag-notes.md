@@ -14,7 +14,7 @@
     be checked.
   - GO:0002842 / GO:0050870 from PMID:38377992 (UFL1/PD-1), abstract silent on 14-3-3 -> UNDECIDED.
   - GO:0140031 / GO:0140311 / GO:1904262 / GO:0042149 from PMID:36732624 (WDR24), full text cached and
-    supports YWHAG binding phospho-WDR24 [PMID:36732624 "WDR24 specifically bound 14-3-3γ"].
+    supports YWHAG binding phospho-WDR24 [source: PMID:36732624 "WDR24 specifically bound 14-3-3γ"].
   - GO:0005634 nucleus from FlyBase IDA PMID:31906564 ["14-3-3γ is only localized to the nucleus"].
   - GO:0003779 actin binding ISS uses human YWHAH (P68510, 14-3-3 eta) as With/From: paralog transfer.
   - GO:0019904 / GO:0006605 (mouse MGI IDA, PMID:12446771): 14-3-3 binds MondoA MCR III, retaining it in

@@ -16,8 +16,8 @@ Scope: full review of A1Z9W4, the 1953-residue long product of Drosophila Pcf11 
 
 ### Experimentally established in Drosophila
 
-- Termination: [PMID:16387654 "depletion of dPcf11 with RNAi causes Pol II to readthrough the normal region of termination"]. Termination at a widely spaced tandem gene pair depends on Pcf11, but at polo-snap it does not [PMID:22992452].
-- CTD binding and RNA bridging; dismantling of paused elongation complexes without nucleotides [PMID:16387654 "dPcf11 forms a bridge between the CTD and RNA"].
+- Termination: [source: PMID:16387654 "depletion of dPcf11 with RNAi causes Pol II to readthrough the normal region of termination"]. Termination at a widely spaced tandem gene pair depends on Pcf11, but at polo-snap it does not [PMID:22992452].
+- CTD binding and RNA bridging; dismantling of paused elongation complexes without nucleotides [source: PMID:16387654 "dPcf11 forms a bridge between the CTD and RNA"].
 - Location in the nucleus and on chromatin: transcribed polytene loci and the hsp70 3' end [PMID:16387654]; spermatocyte nuclei [PMID:39111825]; perinucleolar in late spermatocytes [PMID:40896257].
 - CFII with Cbc: HA-Cbc co-IPs the >250 kDa Pcf11 band (the long forms, which include A1Z9W4), but not the ~70 kDa RB form [PMID:39111825].
 - Alternative polyadenylation: knockdown shifts cleavage to distal sites, and overexpression shifts it to proximal sites [PMID:39111825].

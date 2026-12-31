@@ -4,7 +4,7 @@
 > (Falcon auth failure, invalid OpenAI key), so **no `*-deep-research-*.md` file was generated**.
 > What follows is a **manual literature review** carried out by reading the cached UniProt
 > record, the cached publications in `publications/`, and targeted web searching. Every
-> assertion below carries inline provenance as `[PMID:NNNN "verbatim quote"]` or a pointer
+> assertion below carries inline provenance as `[source: PMID:NNNN "verbatim quote"]` or a pointer
 > to the UniProt flat file.
 
 ## Identity
@@ -23,16 +23,16 @@
 
 The founding localization paper is unambiguous:
 
-- [PMID:1674943 "localized on the membrane of the digestive vacuole of mature parasites"]
+- [source: PMID:1674943 "localized on the membrane of the digestive vacuole of mature parasites"]
 - Same paper establishes the protein size and expression:
-  [PMID:1674943 "the P. falciparum homologue of the P-glycoprotein (Pgh1) is a 160,000-D protein that is"]
+  [source: PMID:1674943 "the P. falciparum homologue of the P-glycoprotein (Pgh1) is a 160,000-D protein that is"]
 - and that it is **not** overexpressed in chloroquine-resistant isolates as a rule:
-  [PMID:1674943 "approximately equal levels in chloroquine resistant and sensitive isolates"]
+  [source: PMID:1674943 "approximately equal levels in chloroquine resistant and sensitive isolates"]
 
 Confirmed repeatedly since:
 
-- [PMID:35507548 "PfMDR1 and PfCRT reside in the membrane of the parasite’s digestive vacuole (DV), the lysosomal-type compartment (pH 5.0 to 5.5) in which many antimalarials accumulate, act, and/or are activated."]
-- [PMID:37527341 "Plasmodium falciparum multidrug resistance protein 1 (PfMDR1), an adenosine triphosphate (ATP)-binding cassette (ABC) transporter on the digestive vacuole"]
+- [source: PMID:35507548 "PfMDR1 and PfCRT reside in the membrane of the parasite’s digestive vacuole (DV), the lysosomal-type compartment (pH 5.0 to 5.5) in which many antimalarials accumulate, act, and/or are activated."]
+- [source: PMID:37527341 "Plasmodium falciparum multidrug resistance protein 1 (PfMDR1), an adenosine triphosphate (ATP)-binding cassette (ABC) transporter on the digestive vacuole"]
 
 UniProt records `SUBCELLULAR LOCATION: Vacuole membrane {ECO:0000269|PubMed:1674943,
 ECO:0000269|PubMed:8097560}; Multi-pass membrane protein`.
@@ -47,31 +47,31 @@ integral DV-membrane protein.
 ## Nucleotide binding and ATPase activity
 
 - Photoaffinity labelling of purified digestive vacuoles with 8-N3-ATP labels PGH1:
-  [PMID:8097560 "This reagent labels a 160-kDa protein in vacuoles from both a chloroquine sensitive and a chloroquine-resistant parasite isolate."]
+  [source: PMID:8097560 "This reagent labels a 160-kDa protein in vacuoles from both a chloroquine sensitive and a chloroquine-resistant parasite isolate."]
   and the labelling is nucleotide-specific:
-  [PMID:8097560 "Inhibition of photoaffinity labeling of PGH1 could be achieved with ATP, ADP, GTP and GDP but not with AMP or GMP."]
+  [source: PMID:8097560 "Inhibition of photoaffinity labeling of PGH1 could be achieved with ATP, ADP, GTP and GDP but not with AMP or GMP."]
   The authors already read this as a transport function at the DV membrane:
-  [PMID:8097560 "involved in a nucleotide-regulated transport function across the membrane of the digestive vacuole"]
+  [source: PMID:8097560 "involved in a nucleotide-regulated transport function across the membrane of the digestive vacuole"]
 - Direct biochemistry on purified protein:
-  [PMID:37527341 "To confirm that the PfMDR1 protein purified in a detergent solution is functionally active, we measured the ATP hydrolysis activity at different ATP concentrations."]
-  [PMID:37527341 "Compared to the EQ mutant protein in which the key catalytic glutamates were mutated to glutamines, the wild-type PfMDR1 protein showed significant ATPase activity."]
+  [source: PMID:37527341 "To confirm that the PfMDR1 protein purified in a detergent solution is functionally active, we measured the ATP hydrolysis activity at different ATP concentrations."]
+  [source: PMID:37527341 "Compared to the EQ mutant protein in which the key catalytic glutamates were mutated to glutamines, the wild-type PfMDR1 protein showed significant ATPase activity."]
   UniProt lists KM 0.33 mM for ATP and Vmax 198.3 nmol/min/mg (ECO:0000269|PubMed:37527341).
 - Cryo-EM confirms a canonical ABC catalytic cycle (inward-facing apo → ATP-bound,
   NBD-dimerized, outward-facing toward the DV lumen) and an unusual N-terminal
   autoinhibitory element:
-  [PMID:37527341 "Notably, there is a regulatory domain (R domain) on the N terminus of PfMDR1, significantly different from the well-studied R domain of cystic fibrosis transmembrane conductance regulator (CFTR) (34) and other ABC transporters (35), which is in the internal linker region."]
-  [PMID:37527341 "we truncated the first two helices (residue 1 to 37) from the full-length PfMDR1 and found that the truncated protein has 80% higher ATPase activity than the full-length PfMDR1"]
+  [source: PMID:37527341 "Notably, there is a regulatory domain (R domain) on the N terminus of PfMDR1, significantly different from the well-studied R domain of cystic fibrosis transmembrane conductance regulator (CFTR) (34) and other ABC transporters (35), which is in the internal linker region."]
+  [source: PMID:37527341 "we truncated the first two helices (residue 1 to 37) from the full-length PfMDR1 and found that the truncated protein has 80% higher ATPase activity than the full-length PfMDR1"]
 
 ## Transport activity and direction
 
 The decisive functional work is the Xenopus oocyte system of Shafik et al.:
 
-- [PMID:35507548 "Lumefantrine, mefloquine, and chloroquine are weak bases that enter the DV via 2 main routes: (1) simple diffusion of the neutral species across the membrane and subsequent protonation within the acidic DV lumen; and (2) ATP-driven import via PfMDR1."]
+- [source: PMID:35507548 "Lumefantrine, mefloquine, and chloroquine are weak bases that enter the DV via 2 main routes: (1) simple diffusion of the neutral species across the membrane and subsequent protonation within the acidic DV lumen; and (2) ATP-driven import via PfMDR1."]
 - ATP dependence of the transport itself:
-  [PMID:35507548 "The microinjection of ATP into the oocyte greatly stimulated [3H]lumefantrine transport via PfMDR1NFCDY but had a milder effect on PfMDR1NYSND (Fig 1L)."]
+  [source: PMID:35507548 "The microinjection of ATP into the oocyte greatly stimulated [3H]lumefantrine transport via PfMDR1NFCDY but had a milder effect on PfMDR1NYSND (Fig 1L)."]
 - Direction is **cytosol → DV lumen** (import into the organelle), not efflux out of the cell:
-  [PMID:35507548 "Likewise, for PfMDR1 the direction of transport is analogous to the PfMDR1-mediated transport of a substrate from the parasite’s cytosol into the DV (S9 Fig)."]
-  [PMID:35507548 "By contrast, the overexpression of PfMDR1 (which increases the level of PfMDR1 at the DV membrane [93,94]) will heighten the rate of drug transport into the DV, thereby increasing the sequestration of drugs within this organelle."]
+  [source: PMID:35507548 "Likewise, for PfMDR1 the direction of transport is analogous to the PfMDR1-mediated transport of a substrate from the parasite’s cytosol into the DV (S9 Fig)."]
+  [source: PMID:35507548 "By contrast, the overexpression of PfMDR1 (which increases the level of PfMDR1 at the DV membrane [93,94]) will heighten the rate of drug transport into the DV, thereby increasing the sequestration of drugs within this organelle."]
 
 **This matters for GO.** PfMDR1 is *not* a plasma-membrane efflux pump; terms framing it as
 cellular drug efflux (e.g. xenobiotic detoxification by transmembrane export across the
@@ -82,11 +82,11 @@ and *not* amantadine.
 
 ## Drug resistance — what the IDA reference actually shows
 
-- [PMID:10706290 "mutations in Pgh1 can confer resistance to mefloquine, quinine and halofantrine."]
-- [PMID:10706290 "The same mutations influence parasite resistance towards chloroquine in a strain-specific manner and the level of sensitivity to the structurally unrelated compound, artemisinin."]
+- [source: PMID:10706290 "mutations in Pgh1 can confer resistance to mefloquine, quinine and halofantrine."]
+- [source: PMID:10706290 "The same mutations influence parasite resistance towards chloroquine in a strain-specific manner and the level of sensitivity to the structurally unrelated compound, artemisinin."]
 - Mechanistically, polymorphisms change transport capacity, redistributing drug between DV
   and cytosol:
-  [PMID:35507548 "Of note, the PfMDR1 isoforms prevalent in chloroquine-resistant isolates exhibit reduced capacities for chloroquine, lumefantrine, and mefloquine transport."]
+  [source: PMID:35507548 "Of note, the PfMDR1 isoforms prevalent in chloroquine-resistant isolates exhibit reduced capacities for chloroquine, lumefantrine, and mefloquine transport."]
 
 The GOA row derived from PMID:10706290 is `GO:0009410 response to xenobiotic stimulus (IDA)`.
 The experiment is allelic exchange changing drug susceptibility — i.e. it demonstrates that
@@ -114,14 +114,13 @@ descendant of both GO:0042908 xenobiotic transport and GO:0055085 transmembrane 
 
 ## Knowledge gaps
 
-- The **endogenous (non-drug) substrate is unknown**. [PMID:35507548 "Considerably less is
-  understood about the function(s) of PfMDR1."] Targeted searching found no published
+- The **endogenous (non-drug) substrate is unknown**. [source: PMID:35507548 "Considerably less is understood about the function(s) of PfMDR1."] Targeted searching found no published
   natural substrate and no clean knockout; the drug substrates are almost certainly
   adventitious cargo of a transporter whose physiological job is still undefined. PfCRT,
   its DV-membrane neighbour, turned out to export haemoglobin-derived peptides
-  [PMID:35507548 "PfCRT normally mediates the H+-dependent transport of hemoglobin-derived peptides from the DV into the parasite’s cytosol [10]"], which is the obvious model to test for PfMDR1.
+  [source: PMID:35507548 "PfCRT normally mediates the H+-dependent transport of hemoglobin-derived peptides from the DV into the parasite’s cytosol [10]"], which is the obvious model to test for PfMDR1.
 - Essentiality is asserted but not, in the sources read here, backed by a conditional
-  knockout: [PMID:35507548 "In addition to their roles in mediating multidrug resistance, PfMDR1 and PfCRT are essential for parasite survival and are thus themselves potential drug targets [1,5]."]
+  knockout: [source: PMID:35507548 "In addition to their roles in mediating multidrug resistance, PfMDR1 and PfCRT are essential for parasite survival and are thus themselves potential drug targets [1,5]."]
 - Physiological trigger for the N-terminal R domain is unknown; unlike CFTR's R domain it
   lacks phosphorylation sites, so what relieves autoinhibition in vivo is open.
 

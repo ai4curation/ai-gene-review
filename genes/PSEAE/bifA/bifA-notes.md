@@ -16,11 +16,8 @@ a degenerate GGDEF domain (GGDQF) and an EAL domain.
   His-BifA-AAAAA or His-BifA-AAL fails to suppress the hyperbiofilm phenotype of
   the Δ bifA mutant." The hyperbiofilm needs Pel polysaccharide.
 - The inactive GGDEF domain binds GTP, which regulates the EAL domain and
-  Pel-dependent biofilm through an interaction with PelD [PMID:38197635 "Here we
-  demonstrate that the inactive GGDEF domain of BifA binds GTP and regulates the
-  adjacent phosphodiesterase EAL domain"].
-- HecE inhibits BifA to raise c-di-GMP in a subpopulation [PMID:37291227 "HecE
-  inhibits the phosphodiesterase BifA and stimulates the diguanylate cyclase WspR"].
+  Pel-dependent biofilm through an interaction with PelD [source: PMID:38197635 "Here we demonstrate that the inactive GGDEF domain of BifA binds GTP and regulates the adjacent phosphodiesterase EAL domain"].
+- HecE inhibits BifA to raise c-di-GMP in a subpopulation [source: PMID:37291227 "HecE inhibits the phosphodiesterase BifA and stimulates the diguanylate cyclase WspR"].
 - Inducing native BifA disperses biofilms [PMID:33495218].
 - Kulesekara et al. 2006 (PMID:16477007; full text read on PMC, see
   rocR-notes.md): lysates of a BifA-overexpressing strain showed no detectable

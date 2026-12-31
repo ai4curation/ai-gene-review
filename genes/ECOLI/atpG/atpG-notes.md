@@ -15,7 +15,7 @@
 
 - **Subunit reconstitution and in vivo F1 assembly (`PMID:146491`, `PMID:2863270`)**:
   - `PMID:146491`: Purified isolated *E. coli* `alpha`, `beta`, and `gamma` (`atpG`) subunits reconstitute functional coupling-factor F1 ATPase activity in vitro (`alpha` + `beta` alone are inactive without `gamma`).
-  - `PMID:2863270`: In vivo `uncG` (`atpG`) mutations abolish assembly of the `alpha3beta3gamma` F1 catalytic core in *E. coli*, just like `uncA` (`atpA`) and `uncD` (`atpD`) mutations [PMID:2863270, "Mutations of the uncA(alpha), uncG(gamma), or uncD(beta) genes result in a defective assembly of the F1 complex."].
+  - `PMID:2863270`: In vivo `uncG` (`atpG`) mutations abolish assembly of the `alpha3beta3gamma` F1 catalytic core in *E. coli*, just like `uncA` (`atpA`) and `uncD` (`atpD`) mutations [source: PMID:2863270 "Mutations of the uncA(alpha), uncG(gamma), or uncD(beta) genes result in a defective assembly of the F1 complex."].
 - **Fo–F1 stalk interface and rotary mechanics (`PMID:7628612`, `PMID:8910457`, `PMID:11279047`, `PMID:21602818`, `PMID:28001127`)**:
   - `PMID:7628612` & `PMID:8910457`: Site-directed disulfide cross-linking proves `atpG` extends through the central stalk and directly contacts the polar loop of the Fo `c`-oligomer (`c42`–`c44`) and `epsilon` (`atpC`) via `Tyr206` (mature `Tyr205`), without inhibiting rotary ATPase activity when gamma is covalently linked to the `c`-ring!
   - `PMID:11279047`: Single-molecule actin-filament rotation assays on engineered *E. coli* `F0F1` demonstrate that the `gamma-epsilon-c10` subcomplex rotates as a single mechanical rotor unit generating equal torque whether the `c`-ring or `alpha3beta3` is immobilized.

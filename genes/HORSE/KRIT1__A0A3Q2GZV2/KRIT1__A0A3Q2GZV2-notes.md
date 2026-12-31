@@ -34,11 +34,11 @@ subfamily. The review text says so in each case.
 - Microtubule binding (IBA, human IDA seed): ACCEPT, core.
 - Cytoskeleton: MODIFY to microtubule cytoskeleton. Anchoring junction: MODIFY to adherens junction.
 - GTPase regulator activity (ARBA): MODIFY to small GTPase binding. KRIT1 is a Rap1 effector, not a
-  GEF or GAP [PMID:21633110 "native KRIT1 protein binds the effector loop of Rap1A but not H-Ras in a GTP-dependent manner"].
+  GEF or GAP [source: PMID:21633110 "native KRIT1 protein binds the effector loop of Rap1A but not H-Ras in a GTP-dependent manner"].
 - Negative regulation of angiogenesis, cell redox homeostasis and regulation of establishment of cell
   polarity (IBA plus ARBA IEA): KEEP_AS_NON_CORE. These are downstream or indirect outputs.
 - Anterior/posterior axis specification (IBA): REMOVE. Its only seed is a zebrafish morphant body-axis
-  phenotype [PMID:26540726 "also leads to substantial body axis abnormalities"], which is an organismal
+  phenotype [source: PMID:26540726 "also leads to substantial body axis abnormalities"], which is an organismal
   phenotype and not participation in the process.
 
 **Not added (NEW).** Human KRIT1 has experimental support for HEG1/CCM2 adaptor activity, ICAP1 binding

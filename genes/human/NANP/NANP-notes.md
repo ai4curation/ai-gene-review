@@ -7,7 +7,7 @@
   N-acetylneuraminate-9-phosphate phosphatase (Neu5Ac-9-Pase), Haloacid
   dehalogenase-like hydrolase domain-containing protein 4 (HDHD4).
 - **UniProt:** Q8TBE9, 248 aa, human, chromosome 20p11.
-  [file:human/NANP/NANP-uniprot.txt "RecName: Full=N-acylneuraminate-9-phosphatase"]
+  [source: file:human/NANP/NANP-uniprot.txt "RecName: Full=N-acylneuraminate-9-phosphatase"]
 - **Evidence level:** PE 1 (evidence at protein level).
 
 ## Core molecular function
@@ -17,31 +17,31 @@ NANP catalyzes the third (dephosphorylation) step of the de novo sialic acid
 N-acetylneuraminate-9-phosphate (Neu5Ac-9-P) to free N-acetylneuraminate
 (sialic acid) plus inorganic phosphate.
 
-[file:human/NANP/NANP-uniprot.txt "Reaction=N-acetylneuraminate 9-phosphate + H2O = N-acetylneuraminate +"]
+[source: file:human/NANP/NANP-uniprot.txt "Reaction=N-acetylneuraminate 9-phosphate + H2O = N-acetylneuraminate +"]
 
 Reaction: Neu5Ac-9-P + H2O -> Neu5Ac + phosphate (Rhea:80839; EC 3.1.3.29).
 
 The enzyme is a member of the **HAD-like (haloacid dehalogenase) hydrolase
 superfamily, NANP family**.
-[file:human/NANP/NANP-uniprot.txt "Belongs to the HAD-like hydrolase superfamily. NANP family."]
+[source: file:human/NANP/NANP-uniprot.txt "Belongs to the HAD-like hydrolase superfamily. NANP family."]
 
 It also acts on the second physiological substrate,
 **N-glycoloylneuraminate 9-phosphate (KDN/Neu5Gc-9-P)**:
-[file:human/NANP/NANP-uniprot.txt "Can also use"]
+[source: file:human/NANP/NANP-uniprot.txt "Can also use"]
 "N-glycoloylneuraminate 9-phosphate as substrate (PubMed:14235556)".
-[file:human/NANP/NANP-uniprot.txt "Reaction=N-glycoloylneuraminate 9-phosphate + H2O = N-"]
+[source: file:human/NANP/NANP-uniprot.txt "Reaction=N-glycoloylneuraminate 9-phosphate + H2O = N-"]
 
 ### Cofactor and mechanism
 
 - Requires **Mg2+** as cofactor.
-  [file:human/NANP/NANP-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"]
+  [source: file:human/NANP/NANP-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"]
 - Crystal structures (PDB 2W4M, 4KNV, 4KNW) show a HAD Rossmann-like core with a
   Mg2+ ion and phosphate bound in the active site; Mg2+-coordinating residues at
   Asp12, Asp14, Asp189 (BINDING annotations).
-  [file:human/NANP/NANP-uniprot.txt "/ligand=\"Mg(2+)\""]
+  [source: file:human/NANP/NANP-uniprot.txt "/ligand= ... Mg(2+)"]
 - Inhibited by calcium, vanadate, sodium orthovanadate and phosphonate — hallmarks
   of a HAD-superfamily aspartate-nucleophile phosphatase.
-  [file:human/NANP/NANP-uniprot.txt "Inhibited by calcium (PubMed:16237198). Inhibited"]
+  [source: file:human/NANP/NANP-uniprot.txt "Inhibited by calcium (PubMed:16237198). Inhibited"]
 
 ## Pathway placement
 
@@ -51,11 +51,11 @@ GNE (UDP-GlcNAc 2-epimerase/ManNAc kinase) -> NANS (Neu5Ac-9-P synthase) ->
 sialyltransferases.
 
 UniProt pathway: "Amino-sugar metabolism; N-acetylneuraminate biosynthesis."
-[file:human/NANP/NANP-uniprot.txt "PATHWAY: Amino-sugar metabolism; N-acetylneuraminate biosynthesis."]
+[source: file:human/NANP/NANP-uniprot.txt "PATHWAY: Amino-sugar metabolism; N-acetylneuraminate biosynthesis."]
 
 Willems et al. 2019 describe NANP as the third enzyme:
-[PMID:31121216 "NANP is the third enzyme in sialic acid biosynthesis"] and note it
-[PMID:31121216 "dephosphorylates sialic acid 9-phosphate to free sialic acid"].
+[source: PMID:31121216 "NANP is the third enzyme in sialic acid biosynthesis"] and note it
+[source: PMID:31121216 "dephosphorylates sialic acid 9-phosphate to free sialic acid"].
 
 ## Key papers (all cached abstract-only; full_text_available: false)
 
@@ -69,14 +69,14 @@ Willems et al. 2019 describe NANP as the third enzyme:
   next-best substrate. Basis of the IDA annotations to GO:0050124
   (N-acylneuraminate-9-phosphatase activity) and GO:0046380 (N-acetylneuraminate
   biosynthetic process).
-  [PMID:16237198 "The recombinant enzyme displayed a"] ...
-  [PMID:16237198 ">230-fold higher catalytic efficiency on Neu5Ac-9-phosphate than on its second"]
+  [source: PMID:16237198 "The recombinant enzyme displayed a"] ...
+  [source: PMID:16237198 ">230-fold higher catalytic efficiency on Neu5Ac-9-phosphate than on its second"]
 - **PMID:23747226** (Kim et al. 2013, BMCL) — designed a phosphonate inhibitor of
   HDHD4; solved structures with Mg2+ and phosphate (PDB 4KNV/4KNW). Confirms
   catalytic activity, Km ~47 uM for Neu5Ac-9-P, Mg2+ cofactor, active-site basic
   residues K141/R104/R72. IDA reference for GO:0050124.
-  [PMID:23747226 "inhibits"] ...
-  [PMID:23747226 "the native substrate"]
+  [source: PMID:23747226 "inhibits"] ...
+  [source: PMID:23747226 "the native substrate"]
 - **PMID:31121216** (Willems et al. 2019, BBA Gen Subj) — **knockout study**. In two
   human cell lines, NANP KO did NOT abolish cell-surface sialylation or CMP-sialic
   acid levels (unlike GNE, NANS, CMAS KO), even though Neu5Ac-9-P substrate
@@ -84,7 +84,7 @@ Willems et al. 2019 describe NANP as the third enzyme:
   production and that an alternative/bypassing phosphatase exists. IMP reference for
   GO:0006055 (CMP-N-acetylneuraminate biosynthetic process).
   [source: PMID:31121216 "was largely unaffected in NANP (N-acylneuraminate-9-phosphatase) KO"] (note: wraps)
-  [PMID:31121216 "NANP activity is not essential for"]
+  [source: PMID:31121216 "NANP activity is not essential for"]
 
 ## Annotation review reasoning
 

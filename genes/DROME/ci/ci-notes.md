@@ -5,7 +5,7 @@
 Ci is the only Gli-family zinc-finger transcription factor in the fly, and it is the only known
 transcriptional output of Smoothened signalling. Cells that lack Ci but have maximal pathway
 activation (patched removed) show no Hedgehog output at all
-[PMID:11171398, "The analysis of target gene expression and morphogenetic read-outs of Hh in embryonic, larval and adult stages indicates that Ci is absolutely required for all examined aspects of Hh outputs."].
+[source: PMID:11171398 "The analysis of target gene expression and morphogenetic read-outs of Hh in embryonic, larval and adult stages indicates that Ci is absolutely required for all examined aspects of Hh outputs."].
 That fact structures the whole review: nearly everything downstream of Hedgehog in the fly is
 downstream of Ci, so the hard part of the curation is separating what Ci *does* from what happens
 *because of* what Ci does.
@@ -21,38 +21,38 @@ worth noting, because the processing site has still not been mapped to a residue
 **Ci-75, the repressor (default state).** In the absence of Hedgehog, Ci-155 is phosphorylated on
 clustered, successively primed sites by PKA, GSK3 and CK1, all of which are physically recruited by
 Costal-2
-[PMID:15691767, "We propose that Cos2 recruits multiple kinases to efficiently phosphorylate Ci and that Hh inhibits Ci phosphorylation by specifically interfering with kinase recruitment."].
+[source: PMID:15691767 "We propose that Cos2 recruits multiple kinases to efficiently phosphorylate Ci and that Hh inhibits Ci phosphorylation by specifically interfering with kinase recruitment."].
 The phosphorylated sites form an atypical extended binding site for Slimb
-[PMID:17925225, "Here we show that multiple successively phosphorylated CK1 sites on Ci create an atypical extended binding site for the SCF substrate recognition component Slimb."],
+[source: PMID:17925225 "Here we show that multiple successively phosphorylated CK1 sites on Ci create an atypical extended binding site for the SCF substrate recognition component Slimb."],
 and Slimb binding is what commits Ci to partial proteolysis
-[PMID:16386907, "the sole Drosophila Gli homolog, Cubitus interruptus (Ci), undergoes partial proteolysis to Ci-75, which represses key Hh target genes"].
+[source: PMID:16386907 "the sole Drosophila Gli homolog, Cubitus interruptus (Ci), undergoes partial proteolysis to Ci-75, which represses key Hh target genes"].
 The truncated product loses the cytoplasmic tethering domain, enters the nucleus and represses
-[PMID:9215627, "This form translocates to the nucleus where it represses hh and other target genes."].
+[source: PMID:9215627 "This form translocates to the nucleus where it represses hh and other target genes."].
 Cleavage is not incidental — it is required for limb patterning in vivo
-[PMID:10102270, "A repressor form of Ci arises in the absence of Hh signaling by proteolytic cleavage of intact Ci."].
+[source: PMID:10102270 "A repressor form of Ci arises in the absence of Hh signaling by proteolytic cleavage of intact Ci."].
 
 **Ci-155, the activator.** Hedgehog blocks processing, and activation is a *separate* regulatory
 step, not just the absence of cleavage
-[PMID:10102270, "We provide evidence for the existence of a distinct activator form of Ci, which does not arise by mere prevention of Ci proteolysis, but rather depends on a separate regulatory step subject to Hh control."].
+[source: PMID:10102270 "We provide evidence for the existence of a distinct activator form of Ci, which does not arise by mere prevention of Ci proteolysis, but rather depends on a separate regulatory step subject to Hh control."].
 Activation involves Fused-mediated phosphorylation
-[PMID:31279575, "we demonstrate that Hh stimulates the phosphorylation of Ci by the Ser/Thr kinase Fused (Fu) and that Fu-mediated phosphorylation of Ci promotes its activation."],
+[source: PMID:31279575 "we demonstrate that Hh stimulates the phosphorylation of Ci by the Ser/Thr kinase Fused (Fu) and that Fu-mediated phosphorylation of Ci promotes its activation."],
 which is graded with ligand dose
-[PMID:36271509, "we show that graded Hh induces a progressive increase in Ci phosphorylation at multiple Fused (Fu)/CK1 sites including a cluster located in the C-terminal Sufu-binding domain."],
+[source: PMID:36271509 "we show that graded Hh induces a progressive increase in Ci phosphorylation at multiple Fused (Fu)/CK1 sites including a cluster located in the C-terminal Sufu-binding domain."],
 and, in the most recent mechanistic account, proceeds through Fused condensates that allosterically
 expose Ci
-[PMID:39792672, "Within the condensates, Fu/Ulk3 undergoes a conformational change to expose Ci/Gli for Fu/Ulk3-mediated phosphorylation and activation, leading to gradual accumulation of nuclear CiA/GliA transcriptional complexes in proportion to ligand dose and exposure time."].
+[source: PMID:39792672 "Within the condensates, Fu/Ulk3 undergoes a conformational change to expose Ci/Gli for Fu/Ulk3-mediated phosphorylation and activation, leading to gradual accumulation of nuclear CiA/GliA transcriptional complexes in proportion to ligand dose and exposure time."].
 Nuclear entry uses two signals, a bipartite NLS
-[PMID:10529426, "We first characterize a bipartite nuclear localization signal (NLS) within Ci."]
+[source: PMID:10529426 "We first characterize a bipartite nuclear localization signal (NLS) within Ci."]
 and a PY-NLS read by Transportin
-[PMID:24413177, "We demonstrate that the PY-NLS functions in parallel with a previously identified bipartite NLS to promote nuclear localization and activity of full-length Ci."].
+[source: PMID:24413177 "We demonstrate that the PY-NLS functions in parallel with a previously identified bipartite NLS to promote nuclear localization and activity of full-length Ci."].
 Activation requires the coactivator dCBP/nejire
-[PMID:10669739, "Taken together, our data suggest that dCBP function is necessary for ci-mediated transactivation of wg during Drosophila embryogenesis."].
+[source: PMID:10669739 "Taken together, our data suggest that dCBP function is necessary for ci-mediated transactivation of wg during Drosophila embryogenesis."].
 
 **Shared DNA binding.** Both forms keep the five C2H2 fingers and read the same GLI consensus
-[PMID:9122207, "We show that Ci is a sequence-specific DNA binding protein that drives transcription from the wg promoter in transiently transfected cells."],
-[PMID:8769644, "we identify sequences in the promoter region of the ptc gene, a primary target of Hh signaling, that are identical to the consensus-binding sequence of the GLI protein"].
+[source: PMID:9122207 "We show that Ci is a sequence-specific DNA binding protein that drives transcription from the wg promoter in transiently transfected cells."],
+[source: PMID:8769644 "we identify sequences in the promoter region of the ptc gene, a primary target of Hh signaling, that are identical to the consensus-binding sequence of the GLI protein"].
 Genome-wide occupancy has been mapped
-[PMID:20978080, "We mapped chromatin binding sites for Cubitus interruptus (Ci), the transcription factor that mediates outputs of Hh signal transduction"].
+[source: PMID:20978080 "We mapped chromatin binding sites for Cubitus interruptus (Ci), the transcription factor that mediates outputs of Hh signal transduction"].
 
 ## The PAINT node question (PTHR45718)
 
@@ -96,7 +96,7 @@ not things Ci does.
 
 **The one MARK_AS_OVER_ANNOTATED.** `GO:0035224 genital disc anterior/posterior pattern formation`
 rests on IEP evidence from a descriptive survey that used ci as an anterior-compartment marker
-[PMID:8798147, "cubitus interrupts (ci) localized the anterior compartments for each segment"].
+[source: PMID:8798147 "cubitus interrupts (ci) localized the anterior compartments for each segment"].
 The paper shows where ci protein is, not that ci function is required. Involvement is likely given
 that Ci is the sole Hedgehog effector, so the term is probably not wrong — hence
 MARK_AS_OVER_ANNOTATED rather than REMOVE.
@@ -109,29 +109,29 @@ paper supports a specific molecular function:
 
 - Slimb (PMID:16326393) and Roadkill/HIB (PMID:16740475, PMID:19955409 ×2) → `GO:0031625 ubiquitin
   protein ligase binding`. Both partners are substrate-recognition subunits of cullin-RING ligases
-  [PMID:16740475, "HIB forms a complex with Cul3, a scaffold for modular ubiquitin ligases, and promotes Ci ubiquitination and degradation through Cul3."].
+  [source: PMID:16740475 "HIB forms a complex with Cul3, a scaffold for modular ubiquitin ligases, and promotes Ci ubiquitination and degradation through Cul3."].
 - dCBP/nejire (PMID:9109493 ×2) → `GO:0001223 transcription coactivator binding`
-  [PMID:9109493, "Here we show that Drosophila CBP (dCBP) functions as a coactivator of Ci"].
+  [source: PMID:9109493 "Here we show that Drosophila CBP (dCBP) functions as a coactivator of Ci"].
 
 **GO:0008140 is a term-scoping problem, not a wrong interaction.** The existing IPI row annotates
 the Ci–nejire interaction to `cAMP response element binding protein binding`, whose definition
 (checked against OLS) is *binding to a CREB protein*. Nejire is CREB-**binding** protein, a
 coactivator, not CREB. MODIFY to `GO:0001223`, consistent with the two dCBP protein-binding rows
 above. The interaction itself is solid
-[PMID:25941387, "We also find that binding of Sufu to SIC and the middle region of Ci can impede recruitment of the transcriptional coactivator CBP by masking its binding site in the C-terminal region of Ci."].
+[source: PMID:25941387 "We also find that binding of Sufu to SIC and the middle region of Ci can impede recruitment of the transcriptional coactivator CBP by masking its binding site in the C-terminal region of Ci."].
 
 **Generalisation MODIFYs.** `GO:0003677 DNA binding` (NAS) and `GO:0043565 sequence-specific DNA
 binding` (IDA) → `GO:0000978`; `GO:0006355 regulation of DNA-templated transcription` (NAS) →
 `GO:0006357`; `GO:0032991 protein-containing complex` (IPI) → `GO:0035301`, since the complex being
 described is precisely the Hedgehog signalling complex
-[PMID:9601642, "we show that Su(fu), Ci and Fu can interact directly to form a trimolecular complex, with Su(fu) binding to both its partners simultaneously."].
+[source: PMID:9601642 "we show that Su(fu), Ci and Fu can interact directly to form a trimolecular complex, with Su(fu) binding to both its partners simultaneously."].
 
 **The one REMOVE outside protein binding.** `GO:0140297 DNA-binding transcription factor binding`
 (IEA, ARBA). Going through the characterised partner list — Cos2 (kinesin-related), Fu (kinase),
 Su(fu), Slimb and Rdx (E3 substrate receptors), nejire and Taiman (coactivators), Hyrax (PAF1
 subunit), Rbfox1 (RNA-binding) — none is a DNA-binding transcription factor. The only such partner
 of Ci is Ci, and that is already stated precisely by `GO:0042803 protein homodimerization activity`
-[PMID:19955409, "We provide evidence that both HIB and Ci form dimers/oligomers and engage in multivalent interactions"].
+[source: PMID:19955409 "We provide evidence that both HIB and Ci form dimers/oligomers and engage in multivalent interactions"].
 
 **Two rows I could not inspect but did not overrule.** PMID:20403347 supports both a `GO:0000977`
 IDA and a `GO:0001228` IMP for ci, but the cached record is abstract-only and centres on Opa, a
@@ -143,7 +143,7 @@ PMID:8660881 (heart development) is an abstract about the wingless pathway in wh
 shown to act upstream; kept, but as non-core.
 
 **Moonlighting.** Ci binds Hippo directly and competes with Warts for it in ovarian escort cells
-[PMID:26403189, "Mechanistically, we found that Ci competitively interacts with Hpo and impairs the Hpo-Wts signaling complex formation, thereby promoting Yki nuclear localization."].
+[source: PMID:26403189 "Mechanistically, we found that Ci competitively interacts with Hpo and impairs the Hpo-Wts signaling complex formation, thereby promoting Yki nuclear localization."].
 `GO:0019901 protein kinase binding` and `GO:0035331 negative regulation of hippo signaling` are
 both kept as non-core: specific and well-evidenced, but a tissue-restricted side branch that does
 not run through DNA binding.

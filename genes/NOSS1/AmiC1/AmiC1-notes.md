@@ -30,32 +30,19 @@ diazotrophic (N2-fixing) growth.
 
 ## Functional evidence (experimental)
 - AmiC1 is a cell-wall-lytic amidase / autolysin: overexpression of amiC1 from a copper-
-  inducible promoter caused cell lysis. [PMID:22821973 "cell lysis could be observed as a
-  result of the autolysin activity of AmiC1"]
-- Amidase biochemistry (family context): [PMID:22821973 "Murein hydrolases degrade
-  specifically the bacterial murein sacculus by cleaving defined bonds in the peptidoglycan."]
+  inducible promoter caused cell lysis. [source: PMID:22821973 "cell lysis could be observed as a result of the autolysin activity of AmiC1"]
+- Amidase biochemistry (family context): [source: PMID:22821973 "Murein hydrolases degrade specifically the bacterial murein sacculus by cleaving defined bonds in the peptidoglycan."]
 - Loss-of-function phenotype: an amiC1 (alr0092) mutant fails to make heterocysts and cannot
-  grow diazotrophically, and loses intercellular communication. [PMID:22821973 "The amiC1
-  (alr0092) mutant was not able to differentiate heterocysts or to grow diazotrophically"];
-  FRAP: [PMID:22821973 "fluorescence recovery after photobleaching (FRAP) studies showed a
-  lack of cell-cell communication only in the AmiC1 mutant."]; and reiterated in
-  [PMID:28929086 "A mutant of amiC1 (alr0092) was unable to form heterocysts and lost
-  intercellular communication"].
-- Complementation: [PMID:22821973 "Green fluorescent protein (GFP)-tagged AmiC1 was able to
-  complement the mutant phenotype to wild-type properties."]
+  grow diazotrophically, and loses intercellular communication. [source: PMID:22821973 "The amiC1 (alr0092) mutant was not able to differentiate heterocysts or to grow diazotrophically"];
+  FRAP: [source: PMID:22821973 "fluorescence recovery after photobleaching (FRAP) studies showed a lack of cell-cell communication only in the AmiC1 mutant."]; and reiterated in
+  [source: PMID:28929086 "A mutant of amiC1 (alr0092) was unable to form heterocysts and lost intercellular communication"].
+- Complementation: [source: PMID:22821973 "Green fluorescent protein (GFP)-tagged AmiC1 was able to complement the mutant phenotype to wild-type properties."]
 - Subcellular localization (GFP fusions): AmiC1 concentrates at the division septum of newly
-  dividing cells and at the polar neck of differentiating heterocysts. [PMID:22821973 "The
-  protein localized in the septal regions of newly dividing cells and at the neck region of
-  differentiating heterocysts."]; [PMID:22821973 "the amidase AmiC1 is present mainly in the
-  septum of freshly dividing cells"]; [PMID:28929086 "both amidases, AmiC1 and AmiC2,
-  localized to the septa of young vegetative cells and to the septal and polar neck areas
-  connecting heterocysts with vegetative cells"].
+  dividing cells and at the polar neck of differentiating heterocysts. [source: PMID:22821973 "The protein localized in the septal regions of newly dividing cells and at the neck region of differentiating heterocysts."]; [source: PMID:22821973 "the amidase AmiC1 is present mainly in the septum of freshly dividing cells"]; [source: PMID:28929086 "both amidases, AmiC1 and AmiC2, localized to the septa of young vegetative cells and to the septal and polar neck areas connecting heterocysts with vegetative cells"].
 - Septal nanopore array: inactivation of amiC1 reduces the septal PG nanopore count.
-  [PMID:28929086 "the amiC1 mutants SR477 and FQ1633 showed 47 and 52% of the count of
-  nanopores, respectively"] (i.e. roughly half of wild-type), accompanied by reduced
+  [source: PMID:28929086 "the amiC1 mutants SR477 and FQ1633 showed 47 and 52% of the count of nanopores, respectively"] (i.e. roughly half of wild-type), accompanied by reduced
   intercellular tracer (calcein / 5-CF) exchange by FRAP.
-- Interpretive model: [PMID:22821973 "We suggest that AmiC1 processes the newly synthesized
-  septum to allow the formation of structures for cell-cell communication."]
+- Interpretive model: [source: PMID:22821973 "We suggest that AmiC1 processes the newly synthesized septum to allow the formation of structures for cell-cell communication."]
 
 ## Relationship to AmiC2 (do not conflate)
 - amiC1 and amiC2 are adjacent paralogs; both encode septum-localized AmiC-type amidases and
@@ -66,9 +53,7 @@ diazotrophic (N2-fixing) growth.
   phenotypically near-normal under standard conditions; amiC1 can compensate loss of amiC2 but
   not vice versa. [source: PMID:28929086 "Nonetheless, AmiC1 seems to be the more important amidase..."] (PMID:22821973)
 - AmiC1-specific (not shared with AmiC2): only amiC1 inactivation delocalizes SepJ-GFP and
-  suppresses the fragmentation phenotype of sepJ / fraC fraD mutants. [PMID:28929086 "These
-  results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular
-  localization of SepJ at the center of intercellular septa."]
+  suppresses the fragmentation phenotype of sepJ / fraC fraD mutants. [source: PMID:28929086 "These results indicate that AmiC1 but not AmiC2 appears to be needed for proper subcellular localization of SepJ at the center of intercellular septa."]
 - In the more-characterized N. punctiforme system, AmiC2 (Npun_F1846) is the nanopore driller
   whose amiC1 ortholog could not be inactivated; in Anabaena both paralogs were inactivated,
   and AmiC1 turns out to carry the dominant role. Care: many mechanistic "nanopore driller"

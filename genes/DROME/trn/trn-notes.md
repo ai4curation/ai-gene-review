@@ -135,20 +135,16 @@ What changed, and why:
   Lingo-2, fly Toll-7) are paralogs sitting in one branch below the node, with trn outside the
   clade they span. The MODIFY stands, and the quote and reasoning are now in the row.
 - **The replacement term changes from GO:0098632 to GO:0050839 cell adhesion molecule binding.**
-  Tartan's partner is identified: [PMID:31495696 "We found that the Tartan ECD selectively bound
-  to cells expressing Ten-m (also known as Tenascin-major or odz), a member of the highly
-  conserved teneurin protein family"], the interaction is trans
+  Tartan's partner is identified: [source: PMID:31495696 "We found that the Tartan ECD selectively bound to cells expressing Ten-m (also known as Tenascin-major or odz), a member of the highly conserved teneurin protein family"], the interaction is trans
   ("Reducing Ten-m expression in the Tartan-positive cell had no effect"), and
-  [PMID:31495696 "Neither Tartan nor Ten-m displayed homotypic interactions"]. An adhesion-
+  [source: PMID:31495696 "Neither Tartan nor Ten-m displayed homotypic interactions"]. An adhesion-
   *mediator* activity would assert an adhesive output this pair has not been shown to produce, so
   the binding term is used, matching the caps review.
 - **NEW GO:0001736 establishment of planar polarity.** A CRISPR tartan null loses myosin cables
   and Par-3 polarity specifically at embryonic compartment boundaries, ectopic Tartan/Ten-m
   stripes are sufficient to induce myosin accumulation, and Tartan controls where Ten-m sits
-  [PMID:31495696 "Ten-m was no longer recruited to compartment boundaries in tartan mutants, and
-  instead localized to all cell contacts"].
-- **Motor-axon row gains the Ptp52F evidence** [PMID:19332563 "trn and Ptp52F mutations produce
-  identical phenotypes affecting the SNa motor nerve."], which also bears on whether Tartan
+  [source: PMID:31495696 "Ten-m was no longer recruited to compartment boundaries in tartan mutants, and instead localized to all cell contacts"].
+- **Motor-axon row gains the Ptp52F evidence** [source: PMID:19332563 "trn and Ptp52F mutations produce identical phenotypes affecting the SNa motor nerve."], which also bears on whether Tartan
   signals: its tail is a phosphatase substrate.
 
 Considered and not done:

@@ -77,7 +77,7 @@ so TOO_GENERAL (no REMOVE/MARK on any IBA row here).
 
 NEW MF proposed: GO:0015574 trehalose transmembrane transporter activity. UniProt curates a
 facilitative trehalose catalytic activity for GLUT8 with experimental support
-(ECO:0000269|PubMed:27922102) [file:human/SLC2A8/SLC2A8-uniprot.txt "Reaction=alpha,alpha-trehalose(in) = alpha,alpha-trehalose(out)"];
+(ECO:0000269|PubMed:27922102) [source: file:human/SLC2A8/SLC2A8-uniprot.txt "Reaction=alpha,alpha-trehalose(in) = alpha,alpha-trehalose(out)"];
 GLUT8 itself performs the transport (participation test met) and GOA has no trehalose MF row,
 so it is added as a NEW annotation. The autophagy/starvation phenotype is a downstream effect
 (substrate-supply), not direct participation of the transporter in autophagy machinery, and is

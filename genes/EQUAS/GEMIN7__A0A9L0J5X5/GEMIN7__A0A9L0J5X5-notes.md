@@ -28,15 +28,12 @@ based on cached publications that I read directly (abstracts unless noted).
 
 - Gemin7 identified in native SMN complexes; direct interaction with SMN and Gemin6; mediates Gemin6
   association with SMN complex; RG repeats needed for SMN binding; interacts with Sm proteins, especially
-  SmE; colocalises with SMN in cytoplasm and gems [PMID:12065586 "Gemin7 interacts directly with SMN and
-  Gemin6 and mediates the association of Gemin6 with the SMN complex"].
+  SmE; colocalises with SMN in cytoplasm and gems [source: PMID:12065586 "Gemin7 interacts directly with SMN and Gemin6 and mediates the association of Gemin6 with the SMN complex"].
 - Gemin6-Gemin7 crystal structure: both have Sm folds and form an Sm-like heterodimer that binds Sm
-  proteins [PMID:15939020 "both adopt canonical Sm folds"].
+  proteins [source: PMID:15939020 "both adopt canonical Sm folds"].
 - Gemin6, Gemin7 and Unrip form a stable subunit tethered to SMN by Gemin8; this subunit recruits Sm
-  proteins [PMID:17023415 "the involvement of the heteromeric subunit containing Gemin6, Gemin7, Gemin8,
-  and Unrip in the recruitment of Sm proteins to the snRNP assembly pathway"].
-- Gemin7 knockdown lowers snRNP assembly activity and SmE in the SMN complex [PMID:19321448 "Gemin7
-  knockdown revealed a decrease in snRNP assembly activity"].
+  proteins [source: PMID:17023415 "the involvement of the heteromeric subunit containing Gemin6, Gemin7, Gemin8, and Unrip in the recruitment of Sm proteins to the snRNP assembly pathway"].
+- Gemin7 knockdown lowers snRNP assembly activity and SmE in the SMN complex [source: PMID:19321448 "Gemin7 knockdown revealed a decrease in snRNP assembly activity"].
 - SMN complex is the catalyst of Sm ring closure on snRNA after pICln trapping [PMID:18984161].
 - snRNA recognition in the SMN complex is attributed to Gemin5-containing subunits [PMID:17640873], not
   Gemin7. I found no evidence that Gemin7 itself binds RNA; the RNA binding IEA comes from the Sm-domain

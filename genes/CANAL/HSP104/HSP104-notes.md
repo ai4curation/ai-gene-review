@@ -20,10 +20,7 @@
 - Zenthon et al. established that CaHsp104 is an Hsp104 ortholog and could
   provide all tested ScHsp104 functions in an S. cerevisiae hsp104 null mutant:
   high-temperature tolerance, heat-denatured protein reactivation, and PSI+
-  propagation [PMID:16467463, "CaHsp104 is able to provide all known functions
-  of ScHsp104 in an S. cerevisiae hsp104 null mutant, i.e., tolerance to
-  high-temperature stress, reactivation of heat-denatured proteins, and
-  propagation of the [PSI+] prion."]. The cache is abstract-only, so this paper
+  propagation [source: PMID:16467463 "CaHsp104 is able to provide all known functions of ScHsp104 in an S. cerevisiae hsp104 null mutant, i.e., tolerance to high-temperature stress, reactivation of heat-denatured proteins, and propagation of the [PSI+] prion."]. The cache is abstract-only, so this paper
   supports the Hsp104-family molecular-function synthesis but not more granular
   claims about in vitro reconstitution.
 
@@ -32,16 +29,13 @@
   reintegration restored wild-type heat resistance, induced ectopic HSP104 was
   sufficient to increase thermotolerance, and the deletion mutant formed
   defective mature biofilms on polystyrene and polyurethane
-  [PMID:22635920, "biofilm formation by cells lacking HSP104 proved to be
-  defective in two established in vitro models that use polystyrene and
-  polyurethane as the substrates."]. The biofilm term is credible but was kept
+  [source: PMID:22635920 "biofilm formation by cells lacking HSP104 proved to be defective in two established in vitro models that use polystyrene and polyurethane as the substrates."]. The biofilm term is credible but was kept
   non-core because Hsp104 is a stress disaggregase, not a dedicated matrix or
   adhesin component.
 
 - Leach et al. identified Hsp104 as a sumoylation target and found that changing
   the Hsp104 consensus SUMO site affected C. albicans thermal-stress resistance
-  [PMID:21209325, "Mutation of consensus sumoylation sites in Hsp60 and Hsp104
-  affected the resistance of C. albicans to thermal stress."]. This supports the
+  [source: PMID:21209325 "Mutation of consensus sumoylation sites in Hsp60 and Hsp104 affected the resistance of C. albicans to thermal stress."]. This supports the
   heat-response row but is less direct than the deletion/reconstitution assay.
 
 - The CGD `cell surface` IDA was left `UNDECIDED`. The cell-wall proteomics

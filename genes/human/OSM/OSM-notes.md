@@ -6,10 +6,10 @@ Reviewed 2026-12-23. Status DRAFT. All 45 GOA rows reviewed; rows sharing a term
 
 Oncostatin M, a secreted four-helix-bundle cytokine of the IL-6/gp130 family that signals through two
 receptor complexes, gp130 with LIFR (type I) and gp130 with OSMR (type II)
-[file:human/OSM/OSM-uniprot.txt "Functions as a cytokine that uses both type I OSM receptor (heterodimers composed of LIFR and IL6ST) and type II OSM receptor (heterodimers composed of OSMR and IL6ST)"]
-[PMID:39532904 "While type I OSM receptor complex is formed by glycoprotein 130 (gp130) heterodimerization with Leukemia Inhibitory Factor receptor (LIFR), type II OSM receptor complex is composed of gp130 and OSM receptor (OSMR)."].
+[source: file:human/OSM/OSM-uniprot.txt "Functions as a cytokine that uses both type I OSM receptor (heterodimers composed of LIFR and IL6ST) and type II OSM receptor (heterodimers composed of OSMR and IL6ST)"]
+[source: PMID:39532904 "While type I OSM receptor complex is formed by glycoprotein 130 (gp130) heterodimerization with Leukemia Inhibitory Factor receptor (LIFR), type II OSM receptor complex is composed of gp130 and OSM receptor (OSMR)."].
 Site 2 of the bundle binds gp130 and site 3 binds LIFR or OSMR
-[file:human/OSM/OSM-uniprot.txt "The site 3 motif is responsible for LIFR and OSMR binding"].
+[source: file:human/OSM/OSM-uniprot.txt "The site 3 motif is responsible for LIFR and OSMR binding"].
 
 ## Sources and limits
 

@@ -46,21 +46,18 @@ branch, so I removed that row.
 Bowman et al. 2015 is the direct confocal paper that identified large
 hyphal-tip prevacuolar compartments in N. crassa and localized RAB-7 to those
 PVCs together with the vacuolar ATPase subunit VMA-1
-[PMID:26453652, "The fluorescence from RAB-7-dsRED almost completely overlapped
-the fluorescence from VMA-1-GFP"].
+[source: PMID:26453652 "The fluorescence from RAB-7-dsRED almost completely overlapped the fluorescence from VMA-1-GFP"].
 
 Bowman 2023 revisited the same PVCs with super-resolution microscopy, using
 RAB-7-RFP and RAB-7-GFP as PVC markers. The paper supports the interpretation
 that N. crassa PVCs are unusual hyphal-tip late endosomes/multivesicular bodies
-[PMID:37093794, "These data suggest that the PVC is the late endosome in hyphal
-tips."].
+[source: PMID:37093794 "These data suggest that the PVC is the late endosome in hyphal tips."].
 
 Rivetta et al. 2023 studied carbon-starvation-induced vacuoles and
 non-canonical autophagic structures in N. crassa. mCherry-RAB7 was used as a
 late endosome/vacuolar-membrane marker and concentrated on tonoplasts rather
 than vacuolar bulk during starvation, but the paper did not perturb gtp-14
-itself [PMID:37847028, "appears concentrated in tonoplasts/vacuolar membranes
-(panel g), but clearly is not in the vacuolar bulk."].
+itself [source: PMID:37847028 "appears concentrated in tonoplasts/vacuolar membranes (panel g), but clearly is not in the vacuolar bulk."].
 
 ## 2024-2026 literature search
 

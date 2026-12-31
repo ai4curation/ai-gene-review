@@ -14,11 +14,8 @@
   alpha-type subunit [file:worm/acr-18/acr-18-uniprot.txt sequence].
 - Function: ACR-18-containing receptor in AVA mediates cholinergic
   PVY/PVX -> AVA transmission that drives male reversal during mating; rescue
-  from the nmr-1 promoter [PMID:23577128 "These data suggest that PVY+PVX-induced
-  reversal depends on an ACR-18-containing cholinergic receptor that functions in
-  nmr-1-expressing cells"].
-- Ligand caveat: ACR-18 is a DEG-3-group subunit [PMID:23577128 "acr-18, which
-  encodes a DEG-3 type acetylcholine receptor"]; agonist never measured. Kept
+  from the nmr-1 promoter [source: PMID:23577128 "These data suggest that PVY+PVX-induced reversal depends on an ACR-18-containing cholinergic receptor that functions in nmr-1-expressing cells"].
+- Ligand caveat: ACR-18 is a DEG-3-group subunit [source: PMID:23577128 "acr-18, which encodes a DEG-3 type acetylcholine receptor"]; agonist never measured. Kept
   the IBA contributes_to GO:0022848 (the cholinergic genetics support it) and
   refined the generic channel IEA rows to it, but raised the ligand as a
   suggested question.

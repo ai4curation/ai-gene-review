@@ -14,15 +14,15 @@ verified against PubMed before caching. Quotes are verbatim from the cached reco
   propeptide 578–602 removed on GPI attachment (UniProt FT lines).
 - Zinc metalloendopeptidase of the **peptidase M8 family** (`PANTHER:PTHR10942`,
   Pfam PF01457, MEROPS M08.001). Crystal structure 1LML at 1.86 Å
-  [PMID:9739094 "Leishmanolysin is a membrane-bound zinc proteinase, active in situ."];
-  the fold places it in the metzincins [PMID:9739094 "a member of the metzincin class of zinc proteinases."].
+  [source: PMID:9739094 "Leishmanolysin is a membrane-bound zinc proteinase, active in situ."];
+  the fold places it in the metzincins [source: PMID:9739094 "a member of the metzincin class of zinc proteinases."].
 - Catalytic HEXXH motif; Glu-265 is the general base
-  [PMID:8626468 "the following. 1) Glu-265 in the HEXXH motif is indispensable for the catalytic"].
+  [source: PMID:8626468 "the following. 1) Glu-265 in the HEXXH motif is indispensable for the catalytic"].
   UniProt COFACTOR: "Binds 1 zinc ion per subunit." (ECO:0000269|PubMed:9739094).
 - Membrane attachment is by a **GPI anchor** on Asn-577
-  [PMID:2145267 "contains a glycosyl-phosphatidylinositol (GPI) membrane anchor"], and
+  [source: PMID:2145267 "contains a glycosyl-phosphatidylinositol (GPI) membrane anchor"], and
   mutating that site releases the protein
-  [PMID:8626468 "Asn-577 causes release of all mutant products, indicative of its specificity as"].
+  [source: PMID:8626468 "Asn-577 causes release of all mutant products, indicative of its specificity as"].
   So the protein is an anchored component of the **outer (external) face of the parasite
   plasma membrane**, with a released/secreted pool as well.
 - Gene family: in L. major the *msp*/gp63 genes are a tandem array on chromosome 10 plus
@@ -35,13 +35,13 @@ verified against PubMed before caching. Quotes are verbatim from the cached reco
 ## 2. Localization
 
 Cell surface of the promastigote, GPI-anchored, catalytically active in situ
-[PMID:9739094 "Leishmanolysin is the predominant protein surface antigen of"]. A soluble
+[source: PMID:9739094 "Leishmanolysin is the predominant protein surface antigen of"]. A soluble
 pool is released, and released enzyme is active
-[PMID:12540585 "Leishmania species engineered to express high levels of the surface metalloprotease gp63 have enhanced capacity of migration through extracellular matrix in vitro."].
+[source: PMID:12540585 "Leishmania species engineered to express high levels of the surface metalloprotease gp63 have enhanced capacity of migration through extracellular matrix in vitro."].
 GP63 is also exported in exosomes
-[PMID:22442494 "leishmania use a remarkably adept, exosome-based secretion mechanism to export"],
+[source: PMID:22442494 "leishmania use a remarkably adept, exosome-based secretion mechanism to export"],
 and reaches the host macrophage cytosol via lipid rafts, where it meets cytoplasmic
-substrates [PMID:19797268 "The mechanism underlying PTP modulation"].
+substrates [source: PMID:19797268 "The mechanism underlying PTP modulation"].
 
 Protist-specific check: no kinetoplastid-specific compartment term (glycosome,
 kinetoplast, paraflagellar rod, flagellar pocket) is warranted from the primary data for
@@ -56,45 +56,45 @@ P2' and P3'" (UniProt CATALYTIC ACTIVITY). Documented substrates span host prote
 
 - **Complement C3b → iC3b**: surface GP63 accelerates C3b conversion, limiting assembly
   of the terminal complement complex
-  [PMID:7673725 "Organisms expressing wild-type gp63 more rapidly converted C3b"],
-  [PMID:7673725 "surface fixed only small amounts of the terminal complement components and were"],
-  [PMID:22919663 "Leishmania overexpressing proteolytically active GP63 was able to increase the conversion of C3b into C3bi and to reduce the fixation of terminal complement components to Leishmania"].
+  [source: PMID:7673725 "Organisms expressing wild-type gp63 more rapidly converted C3b"],
+  [source: PMID:7673725 "surface fixed only small amounts of the terminal complement components and were"],
+  [source: PMID:22919663 "Leishmania overexpressing proteolytically active GP63 was able to increase the conversion of C3b into C3bi and to reduce the fixation of terminal complement components to Leishmania"].
   Loss-of-function mutants are complement-sensitive
-  [PMID:9489664 "The gp63 genes 1-6-deficient mutants showed increased sensitivity"],
-  [PMID:9489664 "clearly involved in conferring resistance to complement-mediated lysis. The L."],
+  [source: PMID:9489664 "The gp63 genes 1-6-deficient mutants showed increased sensitivity"],
+  [source: PMID:9489664 "clearly involved in conferring resistance to complement-mediated lysis. The L."],
   and the whole-locus (gp63 1–7) deletion is complement-sensitive and delayed in lesion
-  formation [PMID:11849703 "sand flies or from culture showed an increase in sensitivity to"].
+  formation [source: PMID:11849703 "sand flies or from culture showed an increase in sensitivity to"].
   Importantly, complement **fixation** itself does not need GP63 proteolysis
-  [PMID:7673725 "The proteolytic activity of this molecule was not"] — the proteolysis-dependent
+  [source: PMID:7673725 "The proteolytic activity of this molecule was not"] — the proteolysis-dependent
   part is the C3b→iC3b conversion and the escape from lysis. The iC3b coat then engages
-  CR3/Mac-1 [PMID:7673725 "avidly with cells expressing Mac-1, the receptor for iC3b. Complement fixation"],
+  CR3/Mac-1 [source: PMID:7673725 "avidly with cells expressing Mac-1, the receptor for iC3b. Complement fixation"],
   which is how GP63 contributes to attachment/uptake by macrophages
-  [PMID:11849703 "interaction of promastigotes and host macrophage receptors and interaction with"].
+  [source: PMID:11849703 "interaction of promastigotes and host macrophage receptors and interaction with"].
 
 - **Host protein tyrosine phosphatases SHP-1, PTP1B, TCPTP**: cleaved by GP63, which
   *activates* them and thereby shuts down JAK/STAT (IFN-γ) and MAPK signaling
-  [PMID:19797268 "involves the proteolytic activity of the Leishmania surface protease GP63."],
-  [PMID:19797268 "lipid raft-dependent mechanism, resulting in PTP cleavage and stimulation of"],
-  [PMID:22919663 "GP63 is responsible for the activation of protein tyrosine phosphatases (PTPs; SHP-1, PTP1B,"].
+  [source: PMID:19797268 "involves the proteolytic activity of the Leishmania surface protease GP63."],
+  [source: PMID:19797268 "lipid raft-dependent mechanism, resulting in PTP cleavage and stimulation of"],
+  [source: PMID:22919663 "GP63 is responsible for the activation of protein tyrosine phosphatases (PTPs; SHP-1, PTP1B,"].
 
 - **mTOR**: GP63 cleaves mTOR, inhibiting mTORC1 and activating 4E-BP1, repressing
   cap-dependent translation in the infected macrophage
-  [PMID:21501832 "the Leishmania protease GP63 cleaves"],
-  [PMID:21501832 "inhibition of mTOR complex 1 (mTORC1) and concomitant activation of 4E-BP1 to"].
+  [source: PMID:21501832 "the Leishmania protease GP63 cleaves"],
+  [source: PMID:21501832 "inhibition of mTOR complex 1 (mTORC1) and concomitant activation of 4E-BP1 to"].
 
 - **Synaptotagmin XI (host)**: directly degraded, de-repressing TNF/IL-6 secretion
-  [PMID:25063865 "Syt XI is directly degraded by the zinc metalloprotease GP63"],
-  [PMID:25063865 "Infected macrophages were found to release TNF and IL-6 in a"],
-  [PMID:25063865 "proinflammatory cytokine release and increases infiltration of inflammatory"].
+  [source: PMID:25063865 "Syt XI is directly degraded by the zinc metalloprotease GP63"],
+  [source: PMID:25063865 "Infected macrophages were found to release TNF and IL-6 in a"],
+  [source: PMID:25063865 "proinflammatory cytokine release and increases infiltration of inflammatory"].
   Note the direction: here GP63 *increases* a proinflammatory output, i.e. it perturbs
   (not simply suppresses) the host inflammatory response.
 
 - **Antimicrobial peptides**: degraded by surface GP63; knockouts are AMP-hypersensitive
-  [PMID:17074074 "AMP evasion is due to rapid and"],
-  [PMID:17074074 "extensive peptide degradation by wild-type parasites"].
+  [source: PMID:17074074 "AMP evasion is due to rapid and"],
+  [source: PMID:17074074 "extensive peptide degradation by wild-type parasites"].
 
 - **Host extracellular matrix** (collagen IV, fibronectin), promoting migration
-  [PMID:12540585 "This correlates with gp63 degradation of extracellular matrix components, such as collagen type IV and fibronectin"].
+  [source: PMID:12540585 "This correlates with gp63 degradation of extracellular matrix components, such as collagen type IV and fibronectin"].
 
 ## 4. Curation decisions taken
 
@@ -125,11 +125,8 @@ P2' and P3'" (UniProt CATALYTIC ACTIVITY). Documented substrates span host prote
 - **Truncated quotations repaired.** Two `supporting_text` values had been cut at the cached
   file's hard line wrap and ended mid-clause ("the Leishmania protease GP63 cleaves"), so they
   no longer stated the claim they were attached to. Both are now full clauses:
-  [PMID:21501832 "we show that the Leishmania protease GP63 cleaves the mammalian/mechanistic
-  target of rapamycin (mTOR), a serine/threonine kinase that regulates the translational
-  repressor 4E-BP1"]. The companion quote in the same row was completed likewise:
-  [PMID:21501832 "mTOR cleavage results in the inhibition of mTOR complex 1 (mTORC1) and
-  concomitant activation of 4E-BP1 to promote Leishmania proliferation."].
+  [source: PMID:21501832 "we show that the Leishmania protease GP63 cleaves the mammalian/mechanistic target of rapamycin (mTOR), a serine/threonine kinase that regulates the translational repressor 4E-BP1"]. The companion quote in the same row was completed likewise:
+  [source: PMID:21501832 "mTOR cleavage results in the inhibition of mTOR complex 1 (mTORC1) and concomitant activation of 4E-BP1 to promote Leishmania proliferation."].
 - **GO:0008270 zinc ion binding (NEW) re-anchored.** It had been supported by a metzincin
   *class* statement ("a member of the metzincin class of zinc proteinases"), which is a
   family-level property, not an observation on P08148. It is now anchored to the three

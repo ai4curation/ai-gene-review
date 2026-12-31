@@ -11,19 +11,19 @@ already reviewed from orthology plus this same paper.
 - **Reaction.** Interconversion of L-aspartate beta-semialdehyde and
   L-2,4-diaminobutyrate by a PLP-dependent transamination, on protein
   hyperexpressed and purified from PAO1
-  [PMID:15317763 "PvdH was found to catalyze an aminotransferase reaction, interconverting aspartate beta-semialdehyde and l-2,4-diaminobutyrate."].
+  [source: PMID:15317763 "PvdH was found to catalyze an aminotransferase reaction, interconverting aspartate beta-semialdehyde and l-2,4-diaminobutyrate."].
   Highest specificity for alpha-ketoglutarate, 41-fold lower for pyruvate,
   negligible for other keto acids, with a ping-pong mechanism
-  [PMID:15317763 "Steady-state kinetic analysis with a novel coupled assay established that the enzyme adopts a ping-pong kinetic mechanism and has the highest specificity for alpha-ketoglutarate."]
+  [source: PMID:15317763 "Steady-state kinetic analysis with a novel coupled assay established that the enzyme adopts a ping-pong kinetic mechanism and has the highest specificity for alpha-ketoglutarate."]
   — i.e. EC 2.6.1.76, `GO:0045303`.
 - **Pathway role.** The pyoverdine chromophore is a condensation product of
   D-tyrosine and L-2,4-diaminobutyrate, and both pvdH and asd mutants are
   pyoverdine-negative unless the diamino acid is supplied
-  [PMID:15317763 "Both pvdH and asd (encoding aspartate beta-semialdehyde dehydrogenase) knockout mutants of Pseudomonas aeruginosa PAO1 were unable to synthesize pyoverdine under iron-limiting conditions in the absence of l-2,4-diaminobutyrate in the culture media."].
+  [source: PMID:15317763 "Both pvdH and asd (encoding aspartate beta-semialdehyde dehydrogenase) knockout mutants of Pseudomonas aeruginosa PAO1 were unable to synthesize pyoverdine under iron-limiting conditions in the absence of l-2,4-diaminobutyrate in the culture media."].
   Independent mutant-phenotype support comes from the PAO1 pyoverdine gene
-  screen [PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined. Eight new pvd genes were identified."].
+  screen [source: PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined. Eight new pvd genes were identified."].
 - **Conservation.** PvdH homologues sit inside the pyoverdine loci of other
-  pseudomonads [PMID:15317763 "These homologues were found in the DNA loci of the corresponding genomes that contain other pyoverdine synthesis genes."],
+  pseudomonads [source: PMID:15317763 "These homologues were found in the DNA loci of the corresponding genomes that contain other pyoverdine synthesis genes."],
   which is what makes the module's genus-level scope defensible while keeping the
   exemplars to PAO1 and KT2440.
 - **Classification.** Class-III PLP-dependent aminotransferase: Pfam
@@ -78,7 +78,7 @@ review itself was not rewritten.
 
 | PTN node | node term | n_seeds | leaf IBAs | seed annotation (term, evidence, PMID) | verdict | rationale |
 |---|---|---|---|---|---|---|
-| PTN002461253 (PTHR43552) | GO:0008483 transaminase activity | 1 (sole seed) | 11 (9 taxa) | GO:0008483, IDA, PMID:15317763 (PseudoCAP) | SOUND | The seed is a direct enzyme assay on PvdH purified from PAO1 [PMID:15317763 "PvdH was found to catalyze an aminotransferase reaction, interconverting aspartate beta-semialdehyde and l-2,4-diaminobutyrate."], not a mutant phenotype. The node term is the broad parent, and it suits a clade whose 11 PAINT leaves are all class-III PLP aminotransferases (EctB proteins, Dat P44951, SCO5799, a GabT-annotated archaeal member, and Chlamydomonas and Nitrosopumilus homologues). The broad term cannot overreach on substrate. PvdH's own data support the specific child GO:0045303, so the PseudoCAP row is under-specific but not wrong. That is a granularity point, already handled by MODIFY. Neither a PSEUDOCAP nor a GO_CENTRAL defect is needed. This matches the PTHR43552 family review. |
+| PTN002461253 (PTHR43552) | GO:0008483 transaminase activity | 1 (sole seed) | 11 (9 taxa) | GO:0008483, IDA, PMID:15317763 (PseudoCAP) | SOUND | The seed is a direct enzyme assay on PvdH purified from PAO1 [source: PMID:15317763 "PvdH was found to catalyze an aminotransferase reaction, interconverting aspartate beta-semialdehyde and l-2,4-diaminobutyrate."], not a mutant phenotype. The node term is the broad parent, and it suits a clade whose 11 PAINT leaves are all class-III PLP aminotransferases (EctB proteins, Dat P44951, SCO5799, a GabT-annotated archaeal member, and Chlamydomonas and Nitrosopumilus homologues). The broad term cannot overreach on substrate. PvdH's own data support the specific child GO:0045303, so the PseudoCAP row is under-specific but not wrong. That is a granularity point, already handled by MODIFY. Neither a PSEUDOCAP nor a GO_CENTRAL defect is needed. This matches the PTHR43552 family review. |
 
 Row consistency: all three GO:0008483 rows (IBA, IDA, IEA) are `MODIFY` to
 GO:0045303, which agrees with a SOUND verdict on the seed: the claim is true,

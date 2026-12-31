@@ -40,14 +40,14 @@ and is not open access (Europe PMC: `isOpenAccess: N`, `inEPMC: N`, no PMCID).
 
 The abstract is nonetheless specific about actC:
 
-- [PMID:11359579 "The C-signal is a morphogen that controls the assembly of fruiting bodies and the differentiation of myxospores"]
-- [PMID:11359579 "Production of this signal, which is encoded by the csgA gene, is regulated by the act operon of four genes that are co-transcribed from the same start site"]
-- [PMID:11359579 "The act C and act D genes regulate the time pattern of CsgA production, while achieving the same maximum level"]
-- [PMID:11359579 "An act C null mutant raises CsgA production 15 h earlier than the wild type, whereas an act D null mutant does so 6 h later than wild type"]
+- [source: PMID:11359579 "The C-signal is a morphogen that controls the assembly of fruiting bodies and the differentiation of myxospores"]
+- [source: PMID:11359579 "Production of this signal, which is encoded by the csgA gene, is regulated by the act operon of four genes that are co-transcribed from the same start site"]
+- [source: PMID:11359579 "The act C and act D genes regulate the time pattern of CsgA production, while achieving the same maximum level"]
+- [source: PMID:11359579 "An act C null mutant raises CsgA production 15 h earlier than the wild type, whereas an act D null mutant does so 6 h later than wild type"]
 
 Note what the abstract attributes to which gene. The **sporulation** phenotype named in
 the abstract is actA's and actB's, not actC's:
-[PMID:11359579 "The act A and act B mutants have the same developmental phenotype: both aggregate, neither sporulates, both prolong rippling"].
+[source: PMID:11359579 "The act A and act B mutants have the same developmental phenotype: both aggregate, neither sporulates, both prolong rippling"].
 actC's stated result is a 15 h advance in the timing of CsgA production at an
 unchanged maximum level.
 
@@ -56,30 +56,30 @@ and are the basis for judging the two developmental rows:
 
 - PMID:11807078 (2002, abstract-only in cache): mutants in each act gene were
   examined against four reporters.
-  [PMID:11807078 "These mutations changed the expression of four gene reporters that are related to aggregation and sporulation and are expressed at 6 h or later in development"]
+  [source: PMID:11807078 "These mutations changed the expression of four gene reporters that are related to aggregation and sporulation and are expressed at 6 h or later in development"]
   and
-  [PMID:11807078 "The other act null mutations caused either premature expression to wild-type levels (actC) or delayed expression (actD), which ultimately rose to wild-type levels"].
+  [source: PMID:11807078 "The other act null mutations caused either premature expression to wild-type levels (actC) or delayed expression (actD), which ultimately rose to wild-type levels"].
   So actC shifts the **timing** of aggregation and sporulation gene expression; the
   levels ultimately reached are wild type. Early, C-signal-independent development is
   untouched:
-  [PMID:11807078 "Neither the time of first expression nor the rate of expression increase was changed in actA, actB, actC, or actD mutant strains"].
+  [source: PMID:11807078 "Neither the time of first expression nor the rate of expression increase was changed in actA, actB, actC, or actD mutant strains"].
 - PMID:17189369 (2007, **full text available**) restates the 2001 paper's actC
   morphological phenotype explicitly, citing it as reference 17:
-  [PMID:17189369 "deletion of the actC gene led to the premature formation of many small fruiting bodies"].
+  [source: PMID:17189369 "deletion of the actC gene led to the premature formation of many small fruiting bodies"].
   This is the sentence that grounds the fruiting-body row in the cited paper.
   It also states the direction of ActC's effect:
-  [PMID:17189369 "Since deletion of actC leads to precocious C-signal-dependent gene expression, actC protein appears to inhibit the rise of csgA expression"]
+  [source: PMID:17189369 "Since deletion of actC leads to precocious C-signal-dependent gene expression, actC protein appears to inhibit the rise of csgA expression"]
   and offers a mechanism hypothesis:
-  [PMID:17189369 "ActC (MXAN3215) would inhibit csgA expression. ActD caspase could degrade ActC, releasing the inhibition and allowing the expression of csgA to rise at the appropriate time."]
+  [source: PMID:17189369 "ActC (MXAN3215) would inhibit csgA expression. ActD caspase could degrade ActC, releasing the inhibition and allowing the expression of csgA to rise at the appropriate time."]
 
 Why the sporulation claim is still defensible, if peripheral:
-[PMID:17189369 "The cell-surface-associated, nondiffusible C signal is essential for both fruiting body formation and sporulation"] and
-[PMID:17189369 "Sporulation genes have a higher threshold of C-signal intensity than genes for aggregation"].
+[source: PMID:17189369 "The cell-surface-associated, nondiffusible C signal is essential for both fruiting body formation and sporulation"] and
+[source: PMID:17189369 "Sporulation genes have a higher threshold of C-signal intensity than genes for aggregation"].
 A gene that sets when C-signal rises therefore does modulate when the sporulation
 threshold is crossed — but no actC sporulation-efficiency defect is reported anywhere
 we can read, and the 2002 reporters reach wild-type levels.
 
-The operon has five genes, not four: [PMID:17189369 "actE , are expressed together and constitute an operon, because an in-frame deletion of actB decreased expression of actA and actE to the same extent"].
+The operon has five genes, not four: [source: PMID:17189369 "actE , are expressed together and constitute an operon, because an in-frame deletion of actB decreased expression of actA and actE to the same extent"].
 `actE` was described after the 2001 paper, whose abstract says "four genes".
 
 ## Which entity performs the step
@@ -130,7 +130,7 @@ entries of a different isolate without re-grounding. It had not. Checked concret
 1. **Which strain the paper worked in.** DK1622, the standard laboratory strain and the
    reference genome. The 2001 paper's own GenBank submission carries
    `RC   STRAIN=DK1622` on Q93P57, and the follow-up paper states that the submitted
-   sequence is the genome sequence: [PMID:17189369 "The entire sequence was verified in the complete sequence of the M. xanthus genome, GenBank accession number CP000113"]
+   sequence is the genome sequence: [source: PMID:17189369 "The entire sequence was verified in the complete sequence of the M. xanthus genome, GenBank accession number CP000113"]
    (CP000113 is the DK1622 genome). DK1622 is also the wild-type comparator throughout
    PMID:17189369.
 2. **Which strain Q93P57 is from.** DK1622, as above. The species-level taxon id on the

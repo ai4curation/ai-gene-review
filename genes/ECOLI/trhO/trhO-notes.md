@@ -18,16 +18,12 @@ No deep-research file; searched PubMed directly.
 ## Key findings
 
 - TrhO (YceA) and TrhP together make ho5U34, the first step of (m)cmo5U34 wobble-uridine
-  modification [PMID:31253794 "two genes, trhP and trhO, which are responsible for formation of
-  ho5U at the initial step of xo5U biogenesis at the wobble position of bacterial tRNAs"].
+  modification [source: PMID:31253794 "two genes, trhP and trhO, which are responsible for formation of ho5U at the initial step of xo5U biogenesis at the wobble position of bacterial tRNAs"].
 - TrhO is a rhodanese-family protein that catalyses oxygen-dependent ho5U34 formation under
-  aerobic conditions [PMID:31253794 "TrhO, a rhodanese family protein, catalyzes oxygen-dependent
-  ho5U34 formation under aerobic conditions"]; molecular O2 is the source of the hydroxyl oxygen
-  [PMID:31253794 "demonstrating that trhO-mediated tRNA hydroxylation utilizes O2 as an oxygen
-  atom donor"].
+  aerobic conditions [source: PMID:31253794 "TrhO, a rhodanese family protein, catalyzes oxygen-dependent ho5U34 formation under aerobic conditions"]; molecular O2 is the source of the hydroxyl oxygen
+  [source: PMID:31253794 "demonstrating that trhO-mediated tRNA hydroxylation utilizes O2 as an oxygen atom donor"].
 - In vitro reconstitution: recombinant TrhO forms ho5U on tRNASer1 transcripts; up to 75% with
-  excess enzyme [PMID:31253794 "successfully detected ho5U on tRNASer1 in the presence of
-  recombinant TrhO"]. EMSA shows TrhO binds tRNAAla1 but not tRNALeu3 (substrate specificity).
+  excess enzyme [source: PMID:31253794 "successfully detected ho5U on tRNASer1 in the presence of recombinant TrhO"]. EMSA shows TrhO binds tRNAAla1 but not tRNALeu3 (substrate specificity).
 - Active-site residues C200/T201/G203/R205 essential (mutagenesis); the UniProt record notes a
   cysteine persulfide intermediate (ACT_SITE 200), consistent with rhodanese chemistry.
 - Single deletion has only a slight ho5U reduction (trhP is dominant); the double trhP/trhO

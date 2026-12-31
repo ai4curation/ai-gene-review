@@ -18,13 +18,11 @@ no GO term, so this review records the third request in structured form.
 ### Findings
 
 - Activity: only Ta0762 of seven candidates acted on mevalonate 3-phosphate
-  [PMID:24914732 "Of the seven enzymes tested, only Ta0762 showed activity with mevalonate 3-phosphate"],
+  [source: PMID:24914732 "Of the seven enzymes tested, only Ta0762 showed activity with mevalonate 3-phosphate"],
   and the product is mevalonate 3,5-bisphosphate by 13C NMR
-  [PMID:24914732 "The observed spectrum is consistent with the structure of mevalonate 3,5-bisphosphate."].
-- Former annotation wrong: [PMID:24914732 "Ta0762 had been computationally annotated as
-  2-phosphoglycerate kinase, though no activity was detected with 2-phosphoglycerate"].
-- Pathway position: [PMID:28004831 "with mevalonate 3-phosphate 5-kinase acting between the 3-OH
-  phosphorylation of mevalonate and the decarboxylation by MBD"].
+  [source: PMID:24914732 "The observed spectrum is consistent with the structure of mevalonate 3,5-bisphosphate."].
+- Former annotation wrong: [source: PMID:24914732 "Ta0762 had been computationally annotated as 2-phosphoglycerate kinase, though no activity was detected with 2-phosphoglycerate"].
+- Pathway position: [source: PMID:28004831 "with mevalonate 3-phosphate 5-kinase acting between the 3-OH phosphorylation of mevalonate and the decarboxylation by MBD"].
 - Km could not be measured because the substrate is not commercially available (PMID:24914732).
 
 ### Ontology check (2026-11-23)

@@ -26,7 +26,7 @@
 - Chromosomal ars operon identified by arsenite-inducible lacZ fusion; three
   cistrons arsR, arsB, arsC; mutants "approximately 10- to 100-fold more
   sensitive to sodium arsenate and arsenite exposure than wild-type E. coli"
-  [PMID:7721697 "we have identified an Escherichia coli operon whose expression is induced by cellular exposure to sodium arsenite"].
+  [source: PMID:7721697 "we have identified an Escherichia coli operon whose expression is induced by cellular exposure to sodium arsenite"].
 - luxAB fusions: "the operon was rapidly induced by sodium arsenite and
   negatively regulated by the trans-acting arsR gene product"; transcribed as a
   ~2100 nt mRNA [PMID:8764681].
@@ -53,7 +53,7 @@
 
 - Shotgun proteomics of AW3110 (deltaarsRBC) +/- arsR complementation suggests ArsR
   influences proteins beyond the ars operon and proposes an activator role
-  [PMID:41562852 "These findings challenge the classical view of ArsR as a repressor"].
+  [source: PMID:41562852 "These findings challenge the classical view of ArsR as a repressor"].
   This is indirect (protein abundance, no binding sites shown); not used for GO.
 
 ## Synthetic biology use

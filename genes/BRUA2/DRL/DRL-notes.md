@@ -13,13 +13,13 @@ still named "Oxidoreductase, putative" (an ECO:0000313 submitter name, not evide
 ## Activity
 
 - B. abortus lacks DXR but has the other MEP pathway genes
-  [PMID:20660776 "The completely sequenced genome of B. abortus lacks a DXR-encoding gene but it contains homologues of the rest of MEP pathway enzymes"].
+  [source: PMID:20660776 "The completely sequenced genome of B. abortus lacks a DXR-encoding gene but it contains homologues of the rest of MEP pathway enzymes"].
 - BAB2_0264 alone fully complements the MVA auxotrophy of a dxr-deleted E. coli strain
   but not dxs or ispD (MCT) mutants
-  [PMID:20660776 "Transformation of EcAB4-10 cells with a vector harbouring only BAB2_0264 led to full complementation of MVA auxotrophy"].
+  [source: PMID:20660776 "Transformation of EcAB4-10 cells with a vector harbouring only BAB2_0264 led to full complementation of MVA auxotrophy"].
 - Purified His-tagged DRL converts DXP to MEP in an NADPH-dependent reaction, product
   confirmed by MS/MS, inhibited by fosmidomycin
-  [PMID:20660776 "Samples containing either DRL or DXR were found to produce MEP from DXP in a similar fashion"];
+  [source: PMID:20660776 "Samples containing either DRL or DXR were found to produce MEP from DXP in a similar fashion"];
   no product without NADPH.
 - Kinetics: kcat 0.065 s-1, Km(DXP) 109 uM; kcat two to three orders of magnitude below
   DXR. Because B. abortus has no DXR and relies on the MEP pathway, DRL is its only

@@ -10,31 +10,22 @@ molecular function is still not determined, and the temptation here is to invent
 
 ## What the 2026 paper establishes
 
-[PMID:41824385 "Here, we identify human TMEM187, a Golgi transmembrane protein of unknown function, as a
-novel negative regulator of erythropoiesis."]
+[source: PMID:41824385 "Here, we identify human TMEM187, a Golgi transmembrane protein of unknown function, as a novel negative regulator of erythropoiesis."]
 
 Localisation, stated more precisely in the body than in the abstract:
 [source: PMID:41824385 "We found that TMEM187, primarily localized to the trans-Golgi network, interacts with RAB11A"]. The topology is six transmembrane helices,
 consistent with the UniProt record (TRANSMEM 8-28, 43-63, 88-108, 113-133, 140-162, 190-210):
-[PMID:41824385 "TMEM187 encodes a 261-amino-acid, 6-transmembrane protein located on chromosome Xq28. The
-precise function of TMEM187 remains unknown."]
+[source: PMID:41824385 "TMEM187 encodes a 261-amino-acid, 6-transmembrane protein located on chromosome Xq28. The precise function of TMEM187 remains unknown."]
 
 Biological role, with loss-of-function and gain-of-function in three systems:
-[PMID:41824385 "Lack of TMEM187 in cell models initiates erythropoiesis without the normal induction
-protocol and accelerates iron uptake."],
-[PMID:41824385 "In zebrafish embryos, tmem187 deletion leads to enhanced early erythropoiesis, although
-this phenotype is later compensated"], and - the cleanest test, since mice have no endogenous orthologue -
-[PMID:41824385 "whereas hematopoietic stem cell expression of human TMEM187 in mice, which lack a
-homologous gene endogenously, results in compromised erythropoiesis and moderate anemia"].
-Summary: [PMID:41824385 "Together, we have demonstrated that TMEM187 acts as a novel negative regulator of
-erythroid differentiation and maturation."]
+[source: PMID:41824385 "Lack of TMEM187 in cell models initiates erythropoiesis without the normal induction protocol and accelerates iron uptake."],
+[source: PMID:41824385 "In zebrafish embryos, tmem187 deletion leads to enhanced early erythropoiesis, although this phenotype is later compensated"], and - the cleanest test, since mice have no endogenous orthologue -
+[source: PMID:41824385 "whereas hematopoietic stem cell expression of human TMEM187 in mice, which lack a homologous gene endogenously, results in compromised erythropoiesis and moderate anemia"].
+Summary: [source: PMID:41824385 "Together, we have demonstrated that TMEM187 acts as a novel negative regulator of erythroid differentiation and maturation."]
 
-Mechanism: [PMID:41824385 "Mechanistically, we demonstrate that TMEM187 interacts with RAB11A to restrain
-endosomal recycling by interfering with RAB11A-GRAB association, involved with endosomal vesicle back to
-the plasma membrane, that activates RAB11A."] and
-[PMID:41824385 "Consequently, TMEM187 modulates TfR1 recycling to the cell membrane to fine-tune iron
-uptake efficiency for erythropoiesis."] The binding is nucleotide-state-selective:
-[PMID:41824385 "Interestingly, we found that TMEM187 preferentially interacts with GDP-bound RAB11A (S25N)."]
+Mechanism: [source: PMID:41824385 "Mechanistically, we demonstrate that TMEM187 interacts with RAB11A to restrain endosomal recycling by interfering with RAB11A-GRAB association, involved with endosomal vesicle back to the plasma membrane, that activates RAB11A."] and
+[source: PMID:41824385 "Consequently, TMEM187 modulates TfR1 recycling to the cell membrane to fine-tune iron uptake efficiency for erythropoiesis."] The binding is nucleotide-state-selective:
+[source: PMID:41824385 "Interestingly, we found that TMEM187 preferentially interacts with GDP-bound RAB11A (S25N)."]
 
 ## Why I did not assert a molecular function
 

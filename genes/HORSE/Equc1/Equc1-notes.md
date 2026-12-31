@@ -6,9 +6,9 @@ Equ c 1, major horse allergen; secreted odorant-binding lipocalin; cross-reactiv
 
 - **Found the native-ligand study.** Tracing reference 26 of PMID:35991307 led to
   PMID:17087495 (D'Innocenzo et al., Biochemistry 2006):
-  [PMID:17087495 "When purified from horse sweat, this protein contained oleamide and other organic molecules as natural ligands."]
+  [source: PMID:17087495 "When purified from horse sweat, this protein contained oleamide and other organic molecules as natural ligands."]
   and
-  [PMID:17087495 "Ligand binding experiments indicated good protein selectivity toward volatile compounds having a straight chain structure of 9-11 carbon atoms, suggesting a role of this lipocalin in chemical communication."].
+  [source: PMID:17087495 "Ligand binding experiments indicated good protein selectivity toward volatile compounds having a straight chain structure of 9-11 carbon atoms, suggesting a role of this lipocalin in chemical communication."].
   This makes Equ c 1's odorant-binding row the **best-evidenced** of the seven reviews in
   this family, and the only one with an identified natural ligand. Previously the row cited
   only the UniProt calycin/lipocalin family line.

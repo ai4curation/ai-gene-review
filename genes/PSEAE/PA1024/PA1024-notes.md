@@ -8,19 +8,13 @@
 
 ## Literature
 
-- Crystal structures with FMN and 2-nitropropane (PDB 2GJL, 2GJN) [PMID:16682407 "Here we report the first
-  crystal structure of 2-nitropropane dioxygenase from Pseudomonas aeruginosa in two forms: a binary complex
-  with FMN and a ternary complex with both FMN and 2-nitropropane."]. This paper assumed NMO activity from the
+- Crystal structures with FMN and 2-nitropropane (PDB 2GJL, 2GJN) [source: PMID:16682407 "Here we report the first crystal structure of 2-nitropropane dioxygenase from Pseudomonas aeruginosa in two forms: a binary complex with FMN and a ternary complex with both FMN and 2-nitropropane."]. This paper assumed NMO activity from the
   annotation and named His152 as the catalytic base. Only the abstract is cached.
 - Kinetic characterisation showed the purified enzyme has no NMO activity but is an NADH:quinone reductase
-  [PMID:27502282 "Purified PA1024 did not exhibit nitronate monooxygenase activity; however, it displayed
-  NADH:quinone reductase and a small NADH:oxidase activity."]; NADH is preferred to NADPH [PMID:27502282 "The
-  enzyme preferred NADH to NADPH as a reducing substrate."]; it reduces many quinones by a Ping Pong Bi Bi
-  mechanism [PMID:27502282 "PA1024 could reduce a broad spectrum of quinone substrates via a Ping Pong Bi Bi
-  steady-state kinetic mechanism, generating the corresponding hydroquinones."]; it is not an azoreductase
-  [PMID:27502282 "The enzyme was not able to reduce the azo dye methyl red"]. The authors define a new NQR class
-  inside the NMO Pfam family, most of whose members are misannotated as NMO [PMID:27502282 "the vast majority
-  of which are currently misannotated as nitronate monooxygenase"].
+  [source: PMID:27502282 "Purified PA1024 did not exhibit nitronate monooxygenase activity; however, it displayed NADH:quinone reductase and a small NADH:oxidase activity."]; NADH is preferred to NADPH [source: PMID:27502282 "The enzyme preferred NADH to NADPH as a reducing substrate."]; it reduces many quinones by a Ping Pong Bi Bi
+  mechanism [source: PMID:27502282 "PA1024 could reduce a broad spectrum of quinone substrates via a Ping Pong Bi Bi steady-state kinetic mechanism, generating the corresponding hydroquinones."]; it is not an azoreductase
+  [source: PMID:27502282 "The enzyme was not able to reduce the azo dye methyl red"]. The authors define a new NQR class
+  inside the NMO Pfam family, most of whose members are misannotated as NMO [source: PMID:27502282 "the vast majority of which are currently misannotated as nitronate monooxygenase"].
 - Only the abstract of PMID:27502282 is available: PMC5076524 returned no full text through the PubMed MCP.
   The UniProt curated record (ECO:0000269, PubMed:27502282) gives the detail: KM values of 10-355 uM and kcat
   6-28 s-1 for eight naphtho- and benzoquinones, FMN cofactor (1 per subunit), and monomer (from the

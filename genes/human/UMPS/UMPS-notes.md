@@ -17,20 +17,20 @@ polypeptide (bifunctional / multifunctional enzyme):
 UMP is the parent pyrimidine ribonucleotide; all other pyrimidine nucleotides (UDP, UTP, CTP, dCTP,
 dTTP) derive from UMP via downstream kinases/synthases, **not** by UMPS itself.
 
-- Bifunctional / single polypeptide: [PMID:9042911 "Uridine monophosphate (UMP) synthase is a bifunctional enzyme catalyzing the last two steps of de novo pyrimidine biosynthesis, orotate phosphoribosyltransferase (OPRT) and orotidine-5'-monophosphate decarboxylase (ODC)"]; [PMID:6893554 "the last two enzyme activities of de novo UMP biosynthesis occur on a single polypeptide chain of approximately 51500 daltons"].
-- Structural / mechanistic (C-terminal OMPD, active site D312/K314/D317, covalent mechanism, homodimer): [PMID:18184586 "The C-terminal domain of UMPS is orotidine-5'-monophosphate decarboxylase (OMPD), a cofactor-less yet extremely efficient enzyme"]. UniProt: "Homodimer; dimerization is required for enzymatic activity."
-- Assay of both activities as a bifunctional protein: [PMID:11730338 "the two enzymatic activities of orotate phosphoribosyltransferase (OPRTase) and orotidine 5'-monophosphate decarboxylase (ODCase), either as a bifunctional protein (uridine 5'-monophosphate synthase, UMPS)"].
+- Bifunctional / single polypeptide: [source: PMID:9042911 "Uridine monophosphate (UMP) synthase is a bifunctional enzyme catalyzing the last two steps of de novo pyrimidine biosynthesis, orotate phosphoribosyltransferase (OPRT) and orotidine-5'-monophosphate decarboxylase (ODC)"]; [source: PMID:6893554 "the last two enzyme activities of de novo UMP biosynthesis occur on a single polypeptide chain of approximately 51500 daltons"].
+- Structural / mechanistic (C-terminal OMPD, active site D312/K314/D317, covalent mechanism, homodimer): [source: PMID:18184586 "The C-terminal domain of UMPS is orotidine-5'-monophosphate decarboxylase (OMPD), a cofactor-less yet extremely efficient enzyme"]. UniProt: "Homodimer; dimerization is required for enzymatic activity."
+- Assay of both activities as a bifunctional protein: [source: PMID:11730338 "the two enzymatic activities of orotate phosphoribosyltransferase (OPRTase) and orotidine 5'-monophosphate decarboxylase (ODCase), either as a bifunctional protein (uridine 5'-monophosphate synthase, UMPS)"].
 
 ## Localization
 
 Cytosolic enzyme (Reactome R-HSA-73564, R-HSA-73567; UniProt cytoplasm). A minor nuclear pool is
-reported alongside CAD: [PMID:15890648 "UMP synthase, the bifunctional protein that catalyzes the last two steps in the pathway, was also found in both the cytoplasm and nucleus"]. Catalysis is cytosolic; nucleus kept as non-core.
+reported alongside CAD: [source: PMID:15890648 "UMP synthase, the bifunctional protein that catalyzes the last two steps in the pathway, was also found in both the cytoplasm and nucleus"]. Catalysis is cytosolic; nucleus kept as non-core.
 
 ## Disease
 
 Orotic aciduria 1 (ORAC1, MIM:258900): autosomal recessive; megaloblastic anemia, failure to thrive,
 massive urinary orotic acid excretion; uridine-responsive. ORAC1 missense variants (R96G, V109G, G429R)
-reduce OPRT and/or ODC activity: [PMID:9042911 "Loss of either enzymatic activity results in hereditary orotic aciduria, a rare autosomal recessive disorder characterized by retarded growth, anemia, and excessive urinary excretion of orotic acid"].
+reduce OPRT and/or ODC activity: [source: PMID:9042911 "Loss of either enzymatic activity results in hereditary orotic aciduria, a rare autosomal recessive disorder characterized by retarded growth, anemia, and excessive urinary excretion of orotic acid"].
 
 ## Annotation decisions (summary)
 

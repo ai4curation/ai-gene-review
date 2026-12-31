@@ -14,13 +14,9 @@ activities indexed in `gocams/index.tsv`.
 Fbp1/Q9QXD6 is mouse fructose-1,6-bisphosphatase 1, a class I FBPase and EC
 3.1.3.11 hydrolase that converts fructose 1,6-bisphosphate, plus water, to
 fructose 6-phosphate and phosphate. The mouse UniProt catalytic-activity line
-records RHEA:11064 for the reaction [file:mouse/Fbp1/Fbp1-uniprot.txt,
-"Reaction=beta-D-fructose 1,6-bisphosphate + H2O = beta-D-fructose
-6-phosphate + phosphate"], and the mouse metformin paper states that FBP1
+records RHEA:11064 for the reaction [source: file:mouse/Fbp1/Fbp1-uniprot.txt "Reaction=beta-D-fructose 1,6-bisphosphate + H2O = beta-D-fructose 6-phosphate + phosphate"], and the mouse metformin paper states that FBP1
 catalyzes the irreversible F-1,6-P2 to F6P hydrolysis and is a key
-rate-controlling enzyme of gluconeogenesis [PMID:30150719, "FBP1 catalyzes the
-irreversible hydrolysis of fructose-1,6-bisphosphate (F-1,6-P2) to
-fructose-6-phosphate (F6P) and inorganic phosphate"].
+rate-controlling enzyme of gluconeogenesis [source: PMID:30150719 "FBP1 catalyzes the irreversible hydrolysis of fructose-1,6-bisphosphate (F-1,6-P2) to fructose-6-phosphate (F6P) and inorganic phosphate"].
 
 The GO-CAM activity for Fbp1 in both `61e0e55600001225` and
 `62d0afa500000298` uses `GO:0042132` as part of `GO:0006094` in the cytosol,

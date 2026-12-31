@@ -6,8 +6,7 @@
 - Literature compiled manually in WHY3-deep-research-manual.md (no deep-research API keys).
 - Core view: plastid (and in vitro also mitochondrial) ssDNA-binding Whirly tetramer that,
   redundantly with WHY1, protects plastid DNA against microhomology-mediated illegitimate
-  recombination during DSB repair [PMID:19666500 "We suggest that AtWhy1 and AtWhy3 function as
-  antirecombination proteins, contributing to safeguard plastid genome integrity."].
+  recombination during DSB repair [source: PMID:19666500 "We suggest that AtWhy1 and AtWhy3 function as antirecombination proteins, contributing to safeguard plastid genome integrity."].
 - All in vivo genetic evidence uses the why1 why3 double mutant; single why3 KO has milder
   increase in illegitimate recombination [PMID:19666500].
 - Decisions:

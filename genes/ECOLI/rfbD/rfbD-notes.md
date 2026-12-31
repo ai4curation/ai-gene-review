@@ -10,11 +10,11 @@
   (GO:0000271, GO:0009103, GO:0009243) MARK_AS_OVER_ANNOTATED, because these enzymes make
   the soluble dTDP-L-rhamnose donor and form no glycosidic bond; the polymer is assembled by
   glycosyltransferases
-  [PMID:7517391 "the rhamnose transferase gene is identified by assay of its product"].
+  [source: PMID:7517391 "the rhamnose transferase gene is identified by assay of its product"].
   This follows the project decision for the PSEPK RmlC paralogs in
   projects/TREEGRAFTER/rereview-2026-09-24/batch-07.yaml.
 - Most K-12 lines are O-antigen negative (rfb-50/rfb-51)
-  [PMID:7512872 "the rough phenotype of this strain is due to the presence of one of two independent mutations in the rfb gene cluster"].
+  [source: PMID:7512872 "the rough phenotype of this strain is due to the presence of one of two independent mutations in the rfb gene cluster"].
 
 ## Review follow-up (2026-11-11, PR #6252)
 

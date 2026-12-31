@@ -6,15 +6,9 @@ rows sharing a term share a verdict. No NEW rows.
 ## What the gene is
 
 - Ficolin-1 (M-ficolin) is a granule-stored, secreted lectin of monocytes and neutrophils that forms MASP
-  complexes and activates the lectin pathway [PMID:16116205 "M-ficolin-MASP complexes activated complement on
-  N-acetylglucosamine (GlcNAc)-coated microplates in a C4 deposition assay."; "M-ficolin was localized in
-  secretory granules in the cytoplasm of neutrophils, monocytes, and type II alveolar epithelial cells in lung."].
-- Carbohydrate specificity: sialic acids [PMID:20032467 "M-ficolin bound preferentially to 9-O-acetylated
-  2-6-linked sialic acid derivatives and to various glycans containing sialic acid engaged in a 2-3 linkage."].
-- Tethered to leukocyte surfaces by sialic acid [PMID:20400674 "Ficolin-1 is tethered to the cell surface of
-  these cells through its fibrinogen-like domain, and the ligand involved in the binding of Ficolin-1 is shown to
-  be sialic acid."] and docked on FFAR2/GPR43, signalling to IL-8 [PMID:21037097 "On encountering microbial
-  invaders, the M-ficolin-GPCR43 complex activates the NF-κB cascade to upregulate IL-8 production."].
+  complexes and activates the lectin pathway [source: PMID:16116205 "M-ficolin-MASP complexes activated complement on N-acetylglucosamine (GlcNAc)-coated microplates in a C4 deposition assay."] [source: PMID:16116205 "M-ficolin was localized in secretory granules in the cytoplasm of neutrophils, monocytes, and type II alveolar epithelial cells in lung."].
+- Carbohydrate specificity: sialic acids [source: PMID:20032467 "M-ficolin bound preferentially to 9-O-acetylated 2-6-linked sialic acid derivatives and to various glycans containing sialic acid engaged in a 2-3 linkage."].
+- Tethered to leukocyte surfaces by sialic acid [source: PMID:20400674 "Ficolin-1 is tethered to the cell surface of these cells through its fibrinogen-like domain, and the ligand involved in the binding of Ficolin-1 is shown to be sialic acid."] and docked on FFAR2/GPR43, signalling to IL-8 [source: PMID:21037097 "On encountering microbial invaders, the M-ficolin-GPCR43 complex activates the NF-κB cascade to upregulate IL-8 production."].
 
 ## Sources read
 

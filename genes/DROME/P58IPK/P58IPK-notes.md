@@ -56,7 +56,7 @@ ProtNLM2 output and prediction-evidence files were not consulted for this sectio
 
 ### Identity
 - Q9VHA8 (498 aa) is the full-length FlyBase product of FBgn0037718 (CG8286). It is not an isoform, fragment or alternative gene model. The only other fly PTHR44140 entry, Q7K3H7, has an identical sequence (LD25575p cDNA; source of the PANTHER family name "LD25575P"). No Swiss-Prot entry exists for the fly gene. [file:DROME/P58IPK/P58IPK-bioinformatics/RESULTS-rereview.md]
-- Architecture: signal peptide 1..36 (SignalP), five PROSITE TPR repeats, J domain 396..463 with HPD at 424-426. H424 corresponds to P58 H422, the residue required for the BiP interaction in mouse P58/DNAJC3 [PMID:18923430 "interactions with P58's J-domain, which are mediated by invariant residues BiP R197 and P58 H422"].
+- Architecture: signal peptide 1..36 (SignalP), five PROSITE TPR repeats, J domain 396..463 with HPD at 424-426. H424 corresponds to P58 H422, the residue required for the BiP interaction in mouse P58/DNAJC3 [source: PMID:18923430 "interactions with P58's J-domain, which are mediated by invariant residues BiP R197 and P58 H422"].
 
 ### Evolutionary placement (PANTHER 19 tree, PTHR44140)
 - New analysis: `P58IPK-bioinformatics/rereview_analysis.py`, output `rereview_output.txt`, summary `RESULTS-rereview.md`.
@@ -64,7 +64,7 @@ ProtNLM2 output and prediction-evidence files were not consulted for this sectio
 - All four PAINT IBDs (ER, protein-folding chaperone binding, misfolded protein binding, protein folding in ER) are on the Eukaryota root PTN001941043. The mammalian eIF2-alpha kinase inhibitor activity (protein kinase inhibitor activity on human DNAJC3) was not placed on any ancestral node, a deliberate PAINT omission; it is not transferred.
 
 ### Literature
-- Deo et al. 2024 (PMID:39242711, full text cached) is the only fly-specific primary study. Overexpressed HA-tagged P58IPK co-immunoprecipitated with HTT103Q-GFP in yeast [PMID:39242711 "HA bands were seen in the input and IP lanes of mutant 103Q with CG5001 and P58IPK whereas the negative controls show no bands in the IP"] and reduced HTT103Q aggregation in yeast, S2 cells and hemocytes. This is overexpression with an artificial cytoplasmic client; used only as corroboration of misfolded-client binding. No NEW process annotation (e.g. negative regulation of protein aggregation) is proposed: it is a heterologous-client overexpression effect, and FlyBase has not annotated from this paper.
+- Deo et al. 2024 (PMID:39242711, full text cached) is the only fly-specific primary study. Overexpressed HA-tagged P58IPK co-immunoprecipitated with HTT103Q-GFP in yeast [source: PMID:39242711 "HA bands were seen in the input and IP lanes of mutant 103Q with CG5001 and P58IPK whereas the negative controls show no bands in the IP"] and reduced HTT103Q aggregation in yeast, S2 cells and hemocytes. This is overexpression with an artificial cytoplasmic client; used only as corroboration of misfolded-client binding. No NEW process annotation (e.g. negative regulation of protein aggregation) is proposed: it is a heterologous-client overexpression effect, and FlyBase has not annotated from this paper.
 - The deep-research claim of "cytoplasmic" localization rests on colocalization of the overexpressed protein with cytoplasmic HTT aggregates; it does not establish endogenous localization and conflicts with the signal peptide. Recorded as a suggested question.
 
 ### Annotation decisions (re-review)

@@ -95,12 +95,9 @@ ProtNLM2 output was not consulted for this section.
   These cannot be quoted in the YAML (cache abstract-only); the review quotes the title and records
   the findings as statements.
 - Family: Rolling stone (O44252, PTHR12242:SF46) is a membrane-fraction-enriched protein required for
-  myoblast fusion [PMID:9230076 "the deduced protein sequence is in accordance with a transmembrane
-  protein, which agrees with the enrichment of Rost in the membrane fraction of Drosophila embryos"].
+  myoblast fusion [source: PMID:9230076 "the deduced protein sequence is in accordance with a transmembrane protein, which agrees with the enrichment of Rost in the membrane fraction of Drosophila embryos"].
   hbt is SF49, a different subfamily: the myoblast-fusion role is not transferred.
-- Parsons et al. 2016 [PMID:27018888 "uncovered a distinct set of uncharacterized AIG1/ADTRP-like
-  proteins that possess the conserved Thr and His residues ... (Panther family PTHR12242; members in
-  insects, plants, protozoa, and other non-vertebrates)"]. This is an HHpred-level hint at a Thr/His
+- Parsons et al. 2016 [source: PMID:27018888 "uncovered a distinct set of uncharacterized AIG1/ADTRP-like proteins that possess the conserved Thr and His residues ... (Panther family PTHR12242; members in insects, plants, protozoa, and other non-vertebrates)"]. This is an HHpred-level hint at a Thr/His
   hydrolase mechanism. My pairwise SW of Q9VK03 vs human AIG1 was not significant (22% over 182 aa,
   score 43), so I make no inference about residues or activity.
 

@@ -7,19 +7,13 @@ predicted TM helices, Phobius) and a C-terminal Guanylate_cyc (CHD) catalytic do
 
 - Wolfgang et al. 2003 (abstract only; no PMC full text): microarray work on the
   TTSS regulon identified a membrane-associated adenylate cyclase signalling
-  pathway [PMID:12586068 "led to the identification of a signaling pathway that
-  originates from a membrane-associated adenylate cyclase and controls TTSS gene
-  expression"]; mutants unable to make cAMP were profiled [PMID:12586068
-  "Transcriptome analysis of mutants lacking the ability to synthesize cAMP or
-  the cAMP binding protein Vfr"]. This is the PseudoCAP source for the IMP MF and
+  pathway [source: PMID:12586068 "led to the identification of a signaling pathway that originates from a membrane-associated adenylate cyclase and controls TTSS gene expression"]; mutants unable to make cAMP were profiled [source: PMID:12586068 "Transcriptome analysis of mutants lacking the ability to synthesize cAMP or the cAMP binding protein Vfr"]. This is the PseudoCAP source for the IMP MF and
   BP rows.
 - Topal et al. 2012 (full text, PMC3269522): biochemical and structural
   characterisation of CyaB. Purified catalytic domain is active and stimulated by
   CO2/HCO3- [source: PMID:22226839 "CO2/HCO3− stimulated CyaB217–463 activity in the presence of either divalent, with optimal stimulation occurring at pH 7.5"];
-  CyaB makes most cellular cAMP [PMID:22226839 "CyaB activity indeed accounts for
-  the majority of intracellular cAMP"]; the MASE2 domain anchors it in the inner
-  membrane [PMID:22226839 "Full-length CyaB and CyaBΔ1–17 were detected
-  exclusively in the total membrane and inner membrane fractions"]. This gives
+  CyaB makes most cellular cAMP [source: PMID:22226839 "CyaB activity indeed accounts for the majority of intracellular cAMP"]; the MASE2 domain anchors it in the inner
+  membrane [source: PMID:22226839 "Full-length CyaB and CyaBΔ1–17 were detected exclusively in the total membrane and inner membrane fractions"]. This gives
   direct evidence for GO:0004016 and a new plasma membrane location row.
 - GO:0019933 cAMP-mediated signaling is obsolete, so the IEA intracellular signal
   transduction row is kept as is (non-core).

@@ -25,19 +25,14 @@ lineage-specific loss.
   brain-enriched EF-hand protein, forms a disulfide-mediated dimer with MICU1
   but not MICU2, enhances MCU-dependent mitochondrial Ca2+ uptake, and is needed
   for synaptic-activity-evoked mitochondrial Ca2+ transients in primary cortical
-  neurons [PMID:29725115 "We show that MICU3 forms a disulfide bond-mediated
-  dimer with MICU1, but not with MICU2, and it acts as enhancer of
-  MCU-dependent mitochondrial Ca2+ uptake."].
+  neurons [source: PMID:29725115 "We show that MICU3 forms a disulfide bond-mediated dimer with MICU1, but not with MICU2, and it acts as enhancer of MCU-dependent mitochondrial Ca2+ uptake."].
 - PMID:30699349 is cached as abstract only. The abstract is still enough to
   confirm that human MICU3 was structurally analysed as a Ca2+-responsive MICU
-  EF-hand protein [PMID:30699349 "Here, we determined multiple crystal
-  structures of MICU2 and MICU3 from Homo sapiens."].
+  EF-hand protein [source: PMID:30699349 "Here, we determined multiple crystal structures of MICU2 and MICU3 from Homo sapiens."].
 - PMID:31862210 is a rat neuronal study showing that MICU3 is the factor that
   gives axonal mitochondria a lower threshold for activity-driven Ca2+ uptake,
   allowing local ATP synthesis to accelerate under oxidative fuel conditions
-  [PMID:31862210 "Ablation of MICU3 renders axonal mitochondria similar to
-  non-neuronal mitochondria, prevents acceleration of local ATP synthesis, and
-  impairs presynaptic function under oxidative conditions."].
+  [source: PMID:31862210 "Ablation of MICU3 renders axonal mitochondria similar to non-neuronal mitochondria, prevents acceleration of local ATP synthesis, and impairs presynaptic function under oxidative conditions."].
 
 MICU3's two core molecular functions in GO terms are `GO:0061891` calcium ion
 sensor activity and `GO:0046982` protein heterodimerization activity. They are
@@ -47,8 +42,7 @@ dimer gates MCU-dependent import into the matrix.
 
 UniProt records MICU3 as expressed in the central nervous system and skeletal
 muscle, and infers a skeletal-muscle uptake role by similarity from mouse Micu3
-[file:human/MICU3/MICU3-uniprot.txt "CC       also required to increase
-mitochondrial calcium uptake in skeletal"].
+[source: file:human/MICU3/MICU3-uniprot.txt "also required to increase mitochondrial calcium uptake in skeletal"].
 
 The cellular component rows are complementary rather than conflicting. MICU3 is
 a soluble intermembrane-space regulator, but it acts while associated with the

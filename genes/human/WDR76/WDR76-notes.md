@@ -24,7 +24,7 @@ The review was built from a direct PubMed search (`WDR76[tiab]`, 30 hits;
   (WD_repeat_DNA-damage-binding). UniProt: "Belongs to the WD repeat
   DDB2/WDR76 family."
 - Gallina et al. 2015 call WDR76 the Cmr1 orthologue
-  [PMID:25817432 "WDR76 is the closest orthologue of Cmr1 in higher eukaryotes"].
+  [source: PMID:25817432 "WDR76 is the closest orthologue of Cmr1 in higher eukaryotes"].
 - PAINT node PTN000381277 propagates four terms to WDR76: nucleus
   (donors CMR1 + WDR76), heterochromatin (donor WDR76 only), DNA binding
   (donor CMR1), regulation of DNA damage checkpoint (donor CMR1).

@@ -63,16 +63,11 @@ The following is the incoming review journal; current target-specific adjudicati
 ## Findings
 
 - EI(Ntr) is the GAF-domain paralogue of enzyme I. Purified EI(Ntr) phosphorylates
-  NPr from PEP and does not phosphorylate HPr [PMID:10473571 "EI(Ntr) phosphorylated
-  NPr but not HPr, whereas Enzyme I exhibited a strong preference for HPr."].
+  NPr from PEP and does not phosphorylate HPr [source: PMID:10473571 "EI(Ntr) phosphorylated NPr but not HPr, whereas Enzyme I exhibited a strong preference for HPr."].
 - Glutamine and 2-oxoglutarate act on EI(Ntr) autophosphorylation through the GAF
-  domain [PMID:23517463 "glutamine and α-ketoglutarate, the canonical signals of
-  nitrogen availability, reciprocally regulate the phosphorylation state of the
-  PTS(Ntr) by direct effects on enzyme I(Ntr) autophosphorylation"].
+  domain [source: PMID:23517463 "glutamine and α-ketoglutarate, the canonical signals of nitrogen availability, reciprocally regulate the phosphorylation state of the PTS(Ntr) by direct effects on enzyme I(Ntr) autophosphorylation"].
 - The EI(Ntr)-NPr-IIA(Ntr) chain works in parallel to the sugar transport PTS
-  [PMID:19400808 "Proteins EI(Ntr), NPr and IIA(Ntr) form a phosphoryl group transfer
-  chain (Ntr-PTS) working in parallel to the phosphoenolpyruvate:carbohydrate
-  phosphotransferase system (transport-PTS) in Escherichia coli."].
+  [source: PMID:19400808 "Proteins EI(Ntr), NPr and IIA(Ntr) form a phosphoryl group transfer chain (Ntr-PTS) working in parallel to the phosphoenolpyruvate:carbohydrate phosphotransferase system (transport-PTS) in Escherichia coli."].
 
 ## Curation decisions
 
@@ -105,16 +100,11 @@ Retain target-specific cross-system judgments and assay limits from this audit. 
 ## Findings
 
 - EI(Ntr) is the GAF-domain paralogue of enzyme I. Purified EI(Ntr) phosphorylates
-  NPr from PEP and does not phosphorylate HPr [PMID:10473571 "EI(Ntr) phosphorylated
-  NPr but not HPr, whereas Enzyme I exhibited a strong preference for HPr."].
+  NPr from PEP and does not phosphorylate HPr [source: PMID:10473571 "EI(Ntr) phosphorylated NPr but not HPr, whereas Enzyme I exhibited a strong preference for HPr."].
 - Glutamine and 2-oxoglutarate act on EI(Ntr) autophosphorylation through the GAF
-  domain [PMID:23517463 "glutamine and α-ketoglutarate, the canonical signals of
-  nitrogen availability, reciprocally regulate the phosphorylation state of the
-  PTS(Ntr) by direct effects on enzyme I(Ntr) autophosphorylation"].
+  domain [source: PMID:23517463 "glutamine and α-ketoglutarate, the canonical signals of nitrogen availability, reciprocally regulate the phosphorylation state of the PTS(Ntr) by direct effects on enzyme I(Ntr) autophosphorylation"].
 - The EI(Ntr)-NPr-IIA(Ntr) chain works in parallel to the sugar transport PTS
-  [PMID:19400808 "Proteins EI(Ntr), NPr and IIA(Ntr) form a phosphoryl group transfer
-  chain (Ntr-PTS) working in parallel to the phosphoenolpyruvate:carbohydrate
-  phosphotransferase system (transport-PTS) in Escherichia coli."].
+  [source: PMID:19400808 "Proteins EI(Ntr), NPr and IIA(Ntr) form a phosphoryl group transfer chain (Ntr-PTS) working in parallel to the phosphoenolpyruvate:carbohydrate phosphotransferase system (transport-PTS) in Escherichia coli."].
 
 ## Curation decisions
 

@@ -22,7 +22,7 @@ Status: **dark / understudied gene** — no direct biochemical or genetic charac
   miconazole** (SGD locus S000002650; https://www.yeastgenome.org/locus/S000002650). These are
   chemogenomic/HTP-screen phenotypes, not a defined biochemical role.
 - The gene was first identified as a *putative* amidase from genomic sequence by Chang & Abelson 1990
-  [PMID:2263500 "Identification of a putative amidase gene in yeast Saccharomyces cerevisiae."] — a
+  "Identification of a putative amidase gene in yeast Saccharomyces cerevisiae." (PMID:2263500) — a
   one-page sequence note; abstract-only in cache; no enzymatic assay reported.
 
 ### NOT known (knowledge gaps — the primary deliverable)
@@ -88,9 +88,8 @@ The falcon/Edison report (`AMD2-deep-research-falcon.md`, 1668 s runtime) reinfo
 - **AMD2 is not a classical acetamidase.** Wild-type S. cerevisiae S288C does not grow on acetamide
   as a nitrogen source and requires a heterologous acetamidase (A. nidulans amdS or Y. lipolytica
   YlAMD1). Verified directly in Hamilton et al. 2020 (PMC full text)
-  [PMID:32024536 "Control transformations failed to form colonies while YlAMD1-transformed cells gave
-  rise to well-defined colonies on acetamide plates"] and
-  [PMID:32024536 "amdS can be recycled through counterselection with fluoroacetamide"]. S288C is the
+  [source: PMID:32024536 "Control transformations failed to form colonies while YlAMD1-transformed cells gave rise to well-defined colonies on acetamide plates"] and
+  [source: PMID:32024536 "amdS can be recycled through counterselection with fluoroacetamide"]. S288C is the
   exact strain used, and it is described in that paper's Table 1 as
   "Mat-alpha ... ATCC 204508 strain S288C" — the reference proteome strain that carries AMD2. So the
   native genome (with AMD2) does not confer acetamidase activity. This matches the PANTHER-subfamily

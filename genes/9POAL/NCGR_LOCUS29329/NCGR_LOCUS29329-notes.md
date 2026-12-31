@@ -35,7 +35,7 @@ In plants like Arabidopsis, bifunctional AK-HSD enzymes (AK-HSDH I and II) are w
 
 ## Genome Context
 
-The *M. lutarioriparius* genome was assembled at chromosome scale (2.07 Gb, 57,710 genes) [PMID:33911077 "Chromosome-scale assembly and analysis of biomass crop Miscanthus lutarioriparius genome"]. This is a C4 grass used as a biomass energy crop. The NCGR_LOCUS29329 sequence is from WGS preliminary data.
+The *M. lutarioriparius* genome was assembled at chromosome scale (2.07 Gb, 57,710 genes) "Chromosome-scale assembly and analysis of biomass crop Miscanthus lutarioriparius genome" (PMID:33911077). This is a C4 grass used as a biomass energy crop. The NCGR_LOCUS29329 sequence is from WGS preliminary data.
 
 ## Notes on Annotation Quality
 
