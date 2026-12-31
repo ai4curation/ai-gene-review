@@ -437,3 +437,24 @@ fragments. BIG1 therefore supports directed migration. This is consistent
 with the polarity phenotype in PMID:22084092 and does not establish tissue
 repair. The retrograde furin result (PMID:18417613, abstract) uses combined
 BIG1 and BIG2 depletion and cannot isolate a unique BIG1 requirement.
+
+### Interaction record extract for PR 11429
+
+These are my summaries of the IntAct and OpenCell records accessed on
+2026-12-31 via the links above. The article abstracts describe the screens.
+The records identify the pairs. The entries below are database observations,
+not quotations from those papers or additional independent assays.
+
+- BioPlex (PMID:33961781) records MYCBP and ARFGEF1 in anti-tag co-IP entries EBI-54686134 and EBI-54833803.
+- OpenCell (PMID:35271311) reports ARFGEF1 as target and MYCBP as interactor in EBI-52317057.
+- OpenCell (PMID:35271311) reports ARFGEF1 and ARFGEF2 in both directions in EBI-52317057 and EBI-52317070.
+- The multimodal cell map (PMID:40205054) links MYCBP to ARFGEF1 by anti-tag co-IP in EBI-61216599.
+
+For reproducibility, filter IntAct by publicationPubmedIdentifier and the
+uniqueIdA/uniqueIdB pair Q9Y6D6 with Q99417 or Q9Y6D5. In the OpenCell CSV,
+the target_gene_name, interactor_gene_name and enrichment columns give
+ARFGEF1, MYCBP, 3.020876 and ARFGEF1, ARFGEF2, 8.155806. The reciprocal
+ARFGEF2, ARFGEF1 row gives 8.903248 (values rounded to six decimals).
+The same tagged preparation can yield multiple interactions. For aggregate
+evidence quality see the partner table in ARFGEF1-bioinformatics/RESULTS.md,
+which preserves the earlier snapshot and the spoke-expansion counts.
