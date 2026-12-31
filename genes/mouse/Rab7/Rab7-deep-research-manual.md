@@ -16,17 +16,13 @@ It is the master switch of the late endocytic pathway, GTP-loaded by Mon1-Ccz1 o
 maturing endosomes and turned off by TBC-domain GAPs.
 
 - TBC-domain GAPs accelerate Rab7 GTP hydrolysis by a dual-finger mechanism
-  [PMID:16855591, "TBC-domain GAPs for Rab GTPases accelerate GTP hydrolysis by a
-  dual-finger mechanism"].
+  "TBC-domain GAPs for Rab GTPases accelerate GTP hydrolysis by a dual-finger mechanism" (PMID:16855591).
 
 ## 2. Rab7a is functionally distinct from Rab7b
 
 A point worth flagging so the two paralogs are not conflated (mouse "Rab7" = Rab7a):
 
-- [PMID:23179371, "RAB7A is localized to late endosomes and controls transport to
-  late endosomes and lysosomes as well as maturation of phagosomes and
-  autophagosomes [...] while RAB7B controls transport from endosomes to the Golgi
-  apparatus"].
+- [source: PMID:23179371 "RAB7A is localized to late endosomes and controls transport to late endosomes and lysosomes as well as maturation of phagosomes and autophagosomes [...] while RAB7B controls transport from endosomes to the Golgi apparatus"].
 
 This also supports flagging the lone **Golgi apparatus** annotation
 (GO:0005794, from a bulk Golgi-membrane proteomics survey [PMID:11042173]) as an
@@ -41,12 +37,10 @@ delivery." DOI: 10.1038/s41587-026-03022-6.
 - The authors built an in vivo assay (LysoTag mice + "Lysosomal Barcoding") to
   quantify, in intact mouse liver, how much of an mRNA lipid-nanoparticle (LNP)
   dose escapes the endolysosomal system into the cytosol
-  [PMID:41814093, "we used LysoTag mice, which allow immunoisolation of liver
-  lysosomes"].
+  [source: PMID:41814093 "we used LysoTag mice, which allow immunoisolation of liver lysosomes"].
 - **Counterintuitive, therapeutically important result:** removing Rab7 *increases*
   cytosolic escape of LNPs
-  [PMID:41814093, "Loss of Rab7, a mediator of late endosomal maturation, increased
-  LNP escape"].
+  [source: PMID:41814093 "Loss of Rab7, a mediator of late endosomal maturation, increased LNP escape"].
 
 Why this is interesting: most of the Rab7 literature frames it through degradation
 and disease. This study reframes Rab7 as a **rate-limiting "checkpoint" that
@@ -64,23 +58,15 @@ physiology rather than generic trafficking, which is the most distinctive aspect
 the mouse dataset:
 
 - **Adipocyte lipophagy / β-adrenergic lipolysis.** Rab7 couples autophagy to fat
-  mobilization [PMID:23708524, "RAB7 plays a pivotal role in the regulation of this
-  autolysosome-mediated lipid degradation in fat cells"; and "ADRB2 stimulation has
-  caused a marked increase in the autophagy-targeted LDs for lysosomal degradation,
-  which is dependent on the LD-associated RAB7"].
+  mobilization [source: PMID:23708524 "RAB7 plays a pivotal role in the regulation of this autolysosome-mediated lipid degradation in fat cells"] [source: PMID:23708524 "ADRB2 stimulation has caused a marked increase in the autophagy-targeted LDs for lysosomal degradation, which is dependent on the LD-associated RAB7"].
 - **Osteoclast bone resorption.** Rab7 is enriched at the osteoclast ruffled border
-  and required for resorption [PMID:38744829, "Rab7 is highly expressed at the
-  ruffled border of bone-resorbing osteoclasts and its knockdown disrupts both the
-  targeting of vesicles to the ruffled border and bone resorption"]; it acts through
-  the PLEKHM1/DEF8 positioning complex [PMID:27777970, "PLEKHM1 binds to RAB7 and is
-  critical for lysosome trafficking"] and the effector RUFY4 [PMID:38744829, "RUFY4
-  is an effector of small GTPases such as Rab7"]. RUFY4 deletion *prevents*
+  and required for resorption [source: PMID:38744829 "Rab7 is highly expressed at the ruffled border of bone-resorbing osteoclasts and its knockdown disrupts both the targeting of vesicles to the ruffled border and bone resorption"]; it acts through
+  the PLEKHM1/DEF8 positioning complex [source: PMID:27777970 "PLEKHM1 binds to RAB7 and is critical for lysosome trafficking"] and the effector RUFY4 [source: PMID:38744829 "RUFY4 is an effector of small GTPases such as Rab7"]. RUFY4 deletion *prevents*
   pathological bone loss — a potential therapeutic angle.
 - **Neuronal synaptic plasticity.** Rab7 routes AMPA receptors from postsynaptic
   endosomes to lysosomes during long-term depression [PMID:24217640].
 - **Secretory-lysosome trafficking.** The a3 isoform of V-ATPase recruits Rab7 to
-  drive secretory-lysosome trafficking [PMID:29712939, "Essential Role of the a3
-  Isoform of V-ATPase in Secretory Lysosome Trafficking via Rab7 Recruitment"]; this
+  drive secretory-lysosome trafficking "Essential Role of the a3 Isoform of V-ATPase in Secretory Lysosome Trafficking via Rab7 Recruitment" (PMID:29712939); this
   pathway is linked to albinism/immunodeficiency syndromes.
 
 ## 5. Curation observations

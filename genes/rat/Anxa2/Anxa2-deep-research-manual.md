@@ -18,30 +18,20 @@ record `Anxa2-uniprot.txt`. Quotations are verbatim from the cited sources.
 ## Molecular activities
 
 ### Ca2+-dependent anionic phospholipid binding, PI(4,5)P2 binding
-- [PMID:14734570 "In liposome sedimentation assays, we show that recombinant annexin
-  2 binds to phosphatidylinositol 4,5-bisphosphate (PtdIns-4,5P(2)) but not to
-  other poly- and mono-phosphoinositides."] Affinity ~5 uM, enhanced by Ca2+.
+- [source: PMID:14734570 "In liposome sedimentation assays, we show that recombinant annexin 2 binds to phosphatidylinositol 4,5-bisphosphate (PtdIns-4,5P(2)) but not to other poly- and mono-phosphoinositides."] Affinity ~5 uM, enhanced by Ca2+.
   Experiments used rat basophilic leukemia (RBL) cells expressing annexin 2-GFP.
-- [PMID:19193640 "The proteins are characterized by their ability to bind and order
-  membrane phospholipids, particularly membranes enriched in cholesterol, with
-  binding being most commonly but not invariably regulated by Ca2+"]
+- [source: PMID:19193640 "The proteins are characterized by their ability to bind and order membrane phospholipids, particularly membranes enriched in cholesterol, with binding being most commonly but not invariably regulated by Ca2+"]
 
 ### Actin binding and regulation of actin dynamics
-- [PMID:16601677 "we further demonstrate that annexin 2 specifically inhibits
-  filament elongation at the barbed ends."] (abstract only)
-- [PMID:14734570 "Annexin 2 is also an F-actin-binding protein"]
-- [PMID:19193640 "Annexin 2 forms a heterotetrameric complex with S100A10 in vivo,
-  and it was this complex that was first reported to bundle actin filaments in
-  vitro."]
+- [source: PMID:16601677 "we further demonstrate that annexin 2 specifically inhibits filament elongation at the barbed ends."] (abstract only)
+- [source: PMID:14734570 "Annexin 2 is also an F-actin-binding protein"]
+- [source: PMID:19193640 "Annexin 2 forms a heterotetrameric complex with S100A10 in vivo, and it was this complex that was first reported to bundle actin filaments in vitro."]
 
 ### Cell-surface plasminogen/tPA co-receptor (with S100A10)
-- [PMID:11739291 "Recently, annexin II was identified as a coreceptor on endothelial
-  cells for plasminogen and tissue plasminogen activator."] Recombinant annexin II
+- [source: PMID:11739291 "Recently, annexin II was identified as a coreceptor on endothelial cells for plasminogen and tissue plasminogen activator."] Recombinant annexin II
   increased plasmin generation on HUVECs and improved patency of thrombosed rat
   carotid arteries.
-- [PMID:14702107 "homozygous annexin II-null mice displayed deposition of fibrin in
-  the microvasculature and incomplete clearance of injury-induced arterial
-  thrombi."] and "t-PA-dependent plasmin generation at the endothelial cell surface
+- [source: PMID:14702107 "homozygous annexin II-null mice displayed deposition of fibrin in the microvasculature and incomplete clearance of injury-induced arterial thrombi."] and "t-PA-dependent plasmin generation at the endothelial cell surface
   was markedly deficient"; neoangiogenesis also reduced.
 
 ## Rat-specific cell biology

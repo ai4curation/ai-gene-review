@@ -109,10 +109,10 @@ eukaryote-like ubiquitin system, and parts of it have been shown to work.
 
 **The first functional archaeal ubiquitin system is outside this rule's reach.** The
 system reconstructed in vitro came from *Candidatus* Caldiarchaeum subterraneum
-(Aigarchaeota, now Caldarchaeales), where the components sit in operons: "Encoded in
-operons, these components are likely representative of the progenitor apparatus that
-founded the modern eukaryotic ubiquitin modification systems." [PMID:29066714; genome
-in PMID:21169198, which found the system "unprecedented in prokaryotes"]. No
+(Aigarchaeota, now Caldarchaeales), where the components sit in operons
+[source: PMID:29066714 "Encoded in operons, these components are likely representative of the progenitor apparatus that founded the modern eukaryotic ubiquitin modification systems."].
+The genome paper found the system
+[source: PMID:21169198 "unprecedented in prokaryotes"]. No
 Caldarchaeales entry in UniProtKB matches IPR000426, so CR-0003 neither keeps nor
 removes anything there.
 

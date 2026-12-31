@@ -15,7 +15,7 @@ publications in `publications/` and a PubMed search ("gck-1 elegans", 6 hits, Oc
 
 ## Germline: oogenesis, MPK-1 and apoptosis
 - First RNAi hint: T19A5.2 RNAi in a screen of MEN/SIN homologues caused germline degeneration
-  [PMID:12213836 "In the case of the ORF T19A5.2, a potential homologue of the fission yeast kinase Sid1p, a striking degeneration of the germline in both RNAi-injected and -fed worms was observed."]
+  [source: PMID:12213836 "In the case of the ORF T19A5.2, a potential homologue of the fission yeast kinase Sid1p, a striking degeneration of the germline in both RNAi-injected and -fed worms was observed."]
 - Schouest et al. 2009 [PMID:19826475] (full text): gck-1(km15) deletion and RNAi give sterility,
   disorganized oogenesis, loss of rachis and increased germ cell apoptosis, independent of the DNA
   damage checkpoint. Loss of GCK-1 increases activated MPK-1 (isoform a) in pachytene; gck-1

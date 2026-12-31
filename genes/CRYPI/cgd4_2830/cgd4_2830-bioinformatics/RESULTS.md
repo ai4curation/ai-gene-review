@@ -17,9 +17,9 @@ Q5CQY3 residues 52–55 (RPDI) align to yeast Q06287 residues 88–91 (RPDI).
 
 ## RNA and methyl-donor pocket positions
 
-Yeast D90 corresponds to human D86. [PMID:21087996 "Asp 90, which is equivalent to Asp 86 that is mutated in Bowen–Conradi Syndrome, also plays a role by holding Arg 88 in place in the structure."]
-The donor-bound yeast structure identifies five backbone contacts. [PMID:18063569 "Six other hydrogen bonds are formed with the SAM moiety, all involving backbone atoms of Gly207, Gly212, Leu232, Ser228 and Tyr230."]
-D214, L232 and A237 were also tested by substitution. [PMID:18063569 "The mutations analyzed were D214R, L232D, L232S, A237D and A237R."]
+Yeast D90 corresponds to human D86. [source: PMID:21087996 "Asp 90, which is equivalent to Asp 86 that is mutated in Bowen–Conradi Syndrome, also plays a role by holding Arg 88 in place in the structure."]
+The donor-bound yeast structure identifies five backbone contacts. [source: PMID:18063569 "Six other hydrogen bonds are formed with the SAM moiety, all involving backbone atoms of Gly207, Gly212, Leu232, Ser228 and Tyr230."]
+D214, L232 and A237 were also tested by substitution. [source: PMID:18063569 "The mutations analyzed were D214R, L232D, L232S, A237D and A237R."]
 
 Q5CQY4 aligned sites (yeast→Iowa II): D90→D43, G207→G170, G212→N175, D214→S177, S228→S192, Y230→V194, L232→M196, A237→C201.
 Q5CQY3 aligned sites (yeast→Iowa II): D90→D54, G207→G178, G212→G183, D214→P185, S228→S199, Y230→Y201, L232→L203, A237→C208.

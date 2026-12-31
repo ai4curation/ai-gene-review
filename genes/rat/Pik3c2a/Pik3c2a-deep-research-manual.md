@@ -20,56 +20,28 @@ literature survey done with PubMed searches and the cached publications in
 
 ## Catalytic activity and lipid products
 
-- Human PI3K-C2alpha cloning: [PMID:9337861 "the enzyme only phosphorylates
-  PtdIns and PtdIns4P when the lipids are presented alone. However, when lipids
-  were presented together with phosphatidylserine acting as a carrier,
-  phosphorylation of PtdIns(4,5)P2 was also observed."] and it is refractory
+- Human PI3K-C2alpha cloning: [source: PMID:9337861 "the enzyme only phosphorylates PtdIns and PtdIns4P when the lipids are presented alone. However, when lipids were presented together with phosphatidylserine acting as a carrier, phosphorylation of PtdIns(4,5)P2 was also observed."] and it is refractory
   to wortmannin/LY294002.
-- In vivo product during insulin signalling is PI3P: [PMID:17644513 "we here
-  identify phosphatidylinositol 3-phosphate as the sole in vivo product of the
-  insulin-dependent activation of PI3K-C2alpha"].
-- At clathrin-coated pits it generates PI(3,4)P2: [PMID:23823722 "formation of
-  phosphatidylinositol-3,4-bisphosphate (PI(3,4)P2) by class II
-  phosphatidylinositol-3-kinase C2α (PI(3)K C2α) spatiotemporally controls
-  clathrin-mediated endocytosis"].
-- Clathrin binds the N-terminus and activates the kinase: [PMID:11239472
-  "clathrin functions as an adaptor for the class II PI 3-kinase C2alpha
-  (PI3K-C2alpha), binding to its N-terminal region and stimulating its
-  catalytic activity, especially toward phosphorylated inositide substrates"].
+- In vivo product during insulin signalling is PI3P: [source: PMID:17644513 "we here identify phosphatidylinositol 3-phosphate as the sole in vivo product of the insulin-dependent activation of PI3K-C2alpha"].
+- At clathrin-coated pits it generates PI(3,4)P2: [source: PMID:23823722 "formation of phosphatidylinositol-3,4-bisphosphate (PI(3,4)P2) by class II phosphatidylinositol-3-kinase C2α (PI(3)K C2α) spatiotemporally controls clathrin-mediated endocytosis"].
+- Clathrin binds the N-terminus and activates the kinase: [source: PMID:11239472 "clathrin functions as an adaptor for the class II PI 3-kinase C2alpha (PI3K-C2alpha), binding to its N-terminal region and stimulating its catalytic activity, especially toward phosphorylated inositide substrates"].
   The clathrin-binding domain alone drives lattice assembly [PMID:16215232].
 - The PX domain binds PI(4,5)P2 and mediates membrane recruitment
-  [PMID:17038310 "This PX domain contains a signature PI-binding site that is
-  optimized for PtdIns(4,5)P(2) binding."].
+  [source: PMID:17038310 "This PX domain contains a signature PI-binding site that is optimized for PtdIns(4,5)P(2) binding."].
 
 ## Localisation
 
-- Rat brain clathrin-coated vesicles [PMID:10766823 "Centrifugation of rat
-  brain homogenates and Western blotting revealed that in contrast to the class
-  IA PI3K enzymes, PI3K-C2alpha could be co-purified with a population of
-  clathrin-coated vesicles (CCVs)."]; perinuclear TGN staining with
+- Rat brain clathrin-coated vesicles [source: PMID:10766823 "Centrifugation of rat brain homogenates and Western blotting revealed that in contrast to the class IA PI3K enzymes, PI3K-C2alpha could be co-purified with a population of clathrin-coated vesicles (CCVs)."]; perinuclear TGN staining with
   gamma-adaptin and TGN-46 in the same paper.
-- Coated pits at the plasma membrane [PMID:11239472 "endogenous PI3K-C2alpha is
-  localized in coated pits"].
+- Coated pits at the plasma membrane [source: PMID:11239472 "endogenous PI3K-C2alpha is localized in coated pits"].
 - Nucleus/nuclear speckles in HeLa cells [PMID:11606566].
-- Pericentriolar recycling endosome at the cilium base [PMID:24697898
-  "PI3K-C2α is enriched in the pericentriolar recycling endocytic compartment
-  (PRE) at the base of the primary cilium, where it regulates production of a
-  specific pool of PtdIns3P."].
-- Mature secretory granules in PC12 (rat) cells [PMID:16055506 "In
-  neuroendocrine cells, PI3K-C2alpha is present on a subpopulation of mature
-  secretory granules."].
+- Pericentriolar recycling endosome at the cilium base [source: PMID:24697898 "PI3K-C2α is enriched in the pericentriolar recycling endocytic compartment (PRE) at the base of the primary cilium, where it regulates production of a specific pool of PtdIns3P."].
+- Mature secretory granules in PC12 (rat) cells [source: PMID:16055506 "In neuroendocrine cells, PI3K-C2alpha is present on a subpopulation of mature secretory granules."].
 
 ## Rat-specific experimental evidence
 
-- PC12 (rat pheochromocytoma) cells: [PMID:16055506 "Overexpression of
-  wild-type PI3K-C2alpha enhanced secretion, whereas transfection of PC12 cells
-  with a catalytically inactive PI3K-C2alpha mutant or a 2xFYVE domain
-  sequestering PtdIns3P abolished secretion."] (abstract only in cache).
-- INS1 rat insulinoma cells (key paper, full text read): [PMID:21127054 "Here
-  we report that selective down-regulation of this PI3K isoform in INS1 rat
-  insulinoma cells specifically impairs insulin secretion irrespective of the
-  metabolic effect, without affecting insulin content or the number of insulin
-  granules associated with the plasma membrane in resting cells."]. Calcium
+- PC12 (rat pheochromocytoma) cells: [source: PMID:16055506 "Overexpression of wild-type PI3K-C2alpha enhanced secretion, whereas transfection of PC12 cells with a catalytically inactive PI3K-C2alpha mutant or a 2xFYVE domain sequestering PtdIns3P abolished secretion."] (abstract only in cache).
+- INS1 rat insulinoma cells (key paper, full text read): [source: PMID:21127054 "Here we report that selective down-regulation of this PI3K isoform in INS1 rat insulinoma cells specifically impairs insulin secretion irrespective of the metabolic effect, without affecting insulin content or the number of insulin granules associated with the plasma membrane in resting cells."]. Calcium
   influx was unaffected, KCl-evoked secretion did not need insulin receptor or
   Akt, and SNAP25 proteolysis was reduced, placing the defect at granule
   fusion. Both stable shRNA and transient siRNA lines were used. This is
@@ -82,8 +54,7 @@ literature survey done with PubMed searches and the cached publications in
 
 - Clathrin-mediated endocytosis: depletion impairs late-stage coated-pit
   maturation and SNX9 recruitment [PMID:23823722].
-- Dynamin-independent uptake [PMID:21081650 "downregulation of PI3KC2α
-  impaired internalization of CD59 as well as fluid-phase endocytosis"].
+- Dynamin-independent uptake [source: PMID:21081650 "downregulation of PI3KC2α impaired internalization of CD59 as well as fluid-phase endocytosis"].
 - Endothelial endosomal trafficking and VE-cadherin delivery; the global and
   endothelial knockout is embryonic lethal with angiogenesis defects
   [PMID:22983395].
@@ -92,15 +63,9 @@ literature survey done with PubMed searches and the cached publications in
 
 ## Autophagy
 
-- Mouse MEFs, combined class II alpha+beta siRNA: [PMID:24098492 "Our studies
-  indicate that while Vps34 is the main PI3P source during autophagy, class II
-  PI3Ks also significantly contribute to PI3P generation and regulate AP
-  biogenesis."]
-- Human U2OS cells: [PMID:28910396 "This defective autophagy is rescued by
-  exogenous PI3K-C2α, but not kinase-dead PI3K-C2α."]
-- Kidney epithelia, shear stress: [PMID:32102612 "We showed that PtdIns3P is
-  generated by PIK3C2A, but not by PIK3C3/VPS34, during flow-associated primary
-  cilium-dependent autophagy, in a ULK1-independent manner."]
+- Mouse MEFs, combined class II alpha+beta siRNA: [source: PMID:24098492 "Our studies indicate that while Vps34 is the main PI3P source during autophagy, class II PI3Ks also significantly contribute to PI3P generation and regulate AP biogenesis."]
+- Human U2OS cells: [source: PMID:28910396 "This defective autophagy is rescued by exogenous PI3K-C2α, but not kinase-dead PI3K-C2α."]
+- Kidney epithelia, shear stress: [source: PMID:32102612 "We showed that PtdIns3P is generated by PIK3C2A, but not by PIK3C3/VPS34, during flow-associated primary cilium-dependent autophagy, in a ULK1-independent manner."]
 
 ## Signalling
 
