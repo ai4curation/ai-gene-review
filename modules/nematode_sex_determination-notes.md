@@ -85,3 +85,17 @@ leaving DRAFT.
   repressor-processing step is the only obvious link, and it is an analogy
   (FEM-CUL-2 degradation vs PKA/CK1/GSK3-Slimb processing), not shared
   wiring. No update drafted.
+
+## 2026-12-31 update: TRA-3 modeled
+
+TRA-3 is no longer a modulator note only. Following the tra-3 gene review
+(PR #11309), it is modeled as an optional part (order 3, `tra3_modulator`)
+with a POSITIVELY_REGULATES connection to `tra2_receptor`: the format supports
+modulators cleanly via `optional: true` on a part (precedent:
+`wnt_signaling` regulatory interface), and TRA-3 is dispensable in XO males,
+so optional is the honest strength. Function GO:0004198 matches the tra-3
+review core. Quotes are from the abstract of PMID:10783162, which is already
+on main, so no publication file is added to this PR; the full-text upgrade of
+that file rides on PR #11309 and is not duplicated here. Endogenous TRA-2A
+cleavage in the worm remains genetically inferred, not directly detected,
+and the part description states this.
