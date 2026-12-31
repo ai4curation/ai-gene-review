@@ -150,7 +150,10 @@ source reports four rankings for five representatives because the sweep hit an
 execution limit, so this shows what they are not rather than what they are. So
 the shark sequences PANTHER files under the GPR139-like family are OR-like rather
 than GPR139-like — the family label is doing the work, and `PTHR46272` membership
-is not evidence that a shark sequence is GPR139-like.
+is not evidence that a shark sequence is GPR139-like. Arginine at 6x51 is
+likewise a family signature, not a GPR139 marker: among the 288 human receptors
+in the GPCRdb class A TM6 alignment it occurs in GPR139, GPR142 and `NPY6R`, the
+last an expressed pseudogene truncated before TM7.
 
 *A test that was dropped from this entry.* None of the 69 entries shares a
 UniRef50 cluster with either human receptor, which initially read as support for
@@ -160,10 +163,7 @@ the inversion. It is not: the one credible chondrichthyan GPR139 ortholog,
 true positive, so it separates nothing, and the inversion rests on the pocket
 identity and the reciprocal best hits alone. Recorded because it is the negative
 whose query cannot return a positive that `CLAUDE.md` warns about, caught here by
-a reviewer rather than by its author. Arginine at 6x51 is likewise a family signature, not a GPR139
-marker: among the 288 human receptors in the GPCRdb class A TM6 alignment it
-occurs in GPR139, GPR142 and `NPY6R`, the last an expressed pseudogene truncated
-before TM7.
+a reviewer rather than by its author.
 
 **Also adjudicated, on the annotation layer.** InterPro `IPR052477` calls the
 family orphan and its machine-generated description asserts the members'
