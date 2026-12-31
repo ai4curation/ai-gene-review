@@ -24,6 +24,28 @@ KT2440 AllA is 51.2% identical to the characterized E. coli AllA.
 
 ## Family and context checks (UniProt and InterPro API, 2026-12-31)
 
+Script: `family_context_checks.py` (live UniProt REST queries over the KT2440
+proteome, organism_id 160488). Run on 2026-12-31 with
+`uv run python genes/PSEPK/allE/allE-bioinformatics/family_context_checks.py`.
+It prints, for each model, the KT2440 proteins carrying it, with positive controls
+(NF040771, IPR017625, IPR007247) next to the absence checks:
+
+| model | role | KT2440 hits |
+|---|---|---|
+| NF040771 | UGLYAH2 allantoicase | Q88H35 (PP_3530) |
+| TIGR03214 | ura-cupin family | Q88H35 (PP_3530) |
+| TIGR03176 | AllC allantoate deiminase | none |
+| NF006768 | allC allantoate deiminase | none |
+| NF006769 | PRK09290 allantoate amidohydrolase, broad | Q88FQ3 (PP_4034), Q88Q81 (PP_0614) |
+| IPR005164 | classical allantoicase | none |
+| IPR017593 | AllB-type allantoinase | none |
+| IPR017625 | PuuE allantoinase | Q88F13 (PP_4286) |
+| IPR007247 | ureidoglycolate lyase | P59285 (PP_4288) |
+
+The same script prints the NCBIfam and PANTHER cross-references of E. coli AllE
+(P75713) and AllC (P77425) and the PP_3526-PP_3534 neighbourhood. Points drawn
+from that output:
+
 - Q88H35 matches NCBIfam NF040771, named "bifunctional allantoicase/(S)-ureidoglycine
   aminohydrolase, UGLYAH2 family", as well as the broader TIGR03214 ura-cupin model.
   E. coli AllE (P75713) matches TIGR03214 but not NF040771.
