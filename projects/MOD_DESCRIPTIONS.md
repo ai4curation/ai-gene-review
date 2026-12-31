@@ -302,8 +302,9 @@ results were spot-checked (pek-1, lrx-1, sem-5).
 
 This round applied the standing rule (the WormBase text is an input to every new worm
 review) to new genes, and brought the reviews added after the worm run into the
-comparison. Worm now has 452 scored sidecars, all `COMPLETE`, and 385 of them (85%)
-have a WormBase-written description.
+comparison. Worm now has 452 scored sidecars, all `COMPLETE` (see the steady-state note
+below for what that will mean from now on), and 385 of them (85%) have a WormBase-written
+description.
 
 - **Eleven later reviews.** F54F2.7, T04F3.1, Y54E10BR.2, abhd-11.1, abhd-11.2,
   abhd-14, abi-1, acbp-5, cec-10, npp-20 and pnk-1 were reviewed after the worm run and
@@ -316,14 +317,31 @@ have a WormBase-written description.
   - a fission-yeast septum term for npp-20.
 
   No review needed an edit.
-- **Decision (2026-11-16): score only genes with a curated MOD text.** Scoring
-  sidecars whose only texts are the Alliance automated one and its RefSeq copy is not
-  worth the effort. Those texts are generated from the GO annotations under review, so
-  scoring them repeats the annotation review. They are also never written as
-  deep-research files. The nine automated-only sidecars in this round (abhd-11.1, for
-  example) produced no review edits; the curated ones (cki-1, for example) are where the
-  findings come from. From now on, an automated-only sidecar is fetched for the
-  comparison table and left unscored. Existing scores are kept.
+- **Decision (2026-11-16): do not score sidecars whose texts are all automated.**
+  Some sidecars hold only the Alliance automated description and its RefSeq copy.
+  Scoring them is not worth the effort, for two reasons:
+  - Those texts are generated from the GO annotations under review, so scoring them
+    repeats the annotation review.
+  - They are never written as deep-research files.
+
+  Seven of this round's eleven sidecars were of this kind (F54F2.7, T04F3.1, abhd-11.1,
+  abhd-11.2, abhd-14, cec-10 and pnk-1), and scoring them produced no review edits.
+
+  A sidecar with any curated text is still scored, even when its only curated text is
+  UniProt's FUNCTION comment. npp-20 and Y54E10BR.2 have no WormBase text, but scoring
+  Y54E10BR.2's UniProt text caught a mammalian lipidation sentence transferred to the
+  worm entry, now a `CONFIRMED` source defect. Curated MOD texts (cki-1, for example)
+  are where most findings come from.
+
+  All-automated sidecars are still fetched, because the comparison table and the
+  coverage counts read them. Existing scores are kept.
+- **Steady state.** An unscored sidecar computes to `STUB`, and
+  `descriptions-status --update` writes that into the file. From now on `STUB` means
+  either "not scored yet" or "all-automated, deliberately unscored", so "all
+  `COMPLETE`" is no longer the progress measure. The target is that every sidecar with
+  at least one curated text is `COMPLETE`, while all-automated sidecars stay `STUB`. All
+  452 worm sidecars are `COMPLETE` today only because the seven all-automated ones were
+  scored before this decision.
 - **Choosing new genes.** Candidates were genes that the WormBase texts of reviewed
   genes name but that have no review of their own. They were ranked by how many texts
   name them ([worm_candidates.py](MOD_DESCRIPTIONS/worm_candidates.py)). For example, mes-1 is named in the texts for gpr-1, gpr-2, meg-1 and meg-2,
@@ -795,7 +813,8 @@ descriptions fetcher would have asked the Alliance API for `MGI:MGI:106913`.
 - [x] Worm: score the 11 reviews added after the run (all 452 worm sidecars `COMPLETE`)
 - [x] Worm: nine new reviews written with the WormBase text as input (26 text defects, 5 NEW rows)
 - [ ] Worm: more new reviews from the same ranking, only for genes with a WormBase text
-  (next candidates: gex-3, ced-10, goa-1, lin-5, npr-1, daf-1, cav-1, oma-1)
+  (next candidates: gex-3, ced-10, goa-1, lin-5, npr-1, daf-1, cav-1, oma-1; on
+  2026-12-31 all eight had a WormBase text, of 41 to 156 words, and none had a review)
 - [ ] File the WormBase, UniProt and Alliance reports (manual step) and set `report_status`
 - [x] Yeast: fetch descriptions and write SGD deep-research files (890 genes)
 - [x] Yeast: score descriptions (890 COMPLETE)

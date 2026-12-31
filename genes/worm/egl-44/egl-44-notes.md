@@ -196,3 +196,20 @@ No NEW annotation row was added. GO:0001228 is a child of GO:0000981, which the
 gene already carries, and no existing row's own evidence goes beyond the parent term.
 Validation therefore notes that the core-function term has no matching annotation
 row. The repressor function with EGL-46 (core function 1) is unchanged.
+
+2026-12-31 correction to that reasoning. Being a child of a term the gene already
+carries is not, on its own, a reason to withhold a row; that argument would block every
+evidence-backed refinement. The real reason is evidence depth. A GO molecular-function
+row for activator activity would want EGL-44 shown to bind and activate a target, for
+example a reporter whose induction depends on its TEAD site. What exists is genetic and
+motif-level: motif-containing genes need yap-1 and egl-44, and motif-less genes do not.
+That is enough for the core-function synthesis but not for a NEW row. A direct
+binding or reporter assay would justify one.
+
+Core function 1 keeps the parent GO:0000981 rather than the repressor term GO:0001227.
+In FLP the EGL-44/EGL-46 complex represses (PMID:30291162), but the same function covers
+roles where the complex acts positively. In PVD, PMID:29031632 reports markers
+"redundantly regulated by both MEC-3 and the EGL-44/EGL-46 complex": a PVD reporter
+"is not detectable, however, in double mutants of either egl-44;mec-3 or egl-46;mec-3",
+so there EGL-44/EGL-46 helps keep genes on. The repressor term sits on the complex and
+on EGL-46 in the touch-receptor module.
