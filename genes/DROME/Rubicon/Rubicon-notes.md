@@ -2,7 +2,7 @@
 
 ## Identity and architecture
 
-- UniProt Q9W3C9 (unreviewed, 827 aa) is the single Drosophila member of PANTHER PTHR45971 (subfamily SF1 "RUBICON, ISOFORM A"). It carries an N-terminal RUN domain (CDD cd17686 RUN_RUBCN), PI3K-binding (PIKBD, Pfam PF21054) segments and a C-terminal Rubicon-homology (RH) domain [file:DROME/Rubicon/Rubicon-uniprot.txt, "DOMAIN          619..826"; file:DROME/Rubicon/Rubicon-uniprot.txt, "CDD; cd17686; RUN_RUBCN; 1."].
+- UniProt Q9W3C9 (unreviewed, 827 aa) is the single Drosophila member of PANTHER PTHR45971 (subfamily SF1 "RUBICON, ISOFORM A"). It carries an N-terminal RUN domain (CDD cd17686 RUN_RUBCN), PI3K-binding (PIKBD, Pfam PF21054) segments and a C-terminal Rubicon-homology (RH) domain [source: file:DROME/Rubicon/Rubicon-uniprot.txt "DOMAIN 619..826"] [source: file:DROME/Rubicon/Rubicon-uniprot.txt "CDD; cd17686; RUN_RUBCN; 1."].
 - Architecture comparison (see file:worm/Y56A3A.16/Y56A3A.16-bioinformatics/RESULTS.md): fly Rubicon has RUN 50-207, PIKBD 458-483/514-579 and RH 619-826, i.e. the full human RUBCN layout; human Pacer (RUBCNL) lacks a RUN domain. Fly aligns with RUBCN over 733 columns (34.4% identity, score 724) versus a much shorter alignment with Pacer (257 columns). Architecturally the fly protein is Rubicon-like and represents the pre-duplication (single-copy) state; the RUBCN/RUBCNL split is vertebrate (PAINT nodes PTN002915566 and PTN002915558 both at Euteleostomi, taxon:117571).
 - Oba et al. 2021 also note the shared architecture: "both human and Drosophila Rubicon bear N-terminal RUN" [PMID:34189208].
 

@@ -1,0 +1,9 @@
+# MPC1L
+
+MPC1L is the eutherian duplicate of MPC1. Vanderperre et al. identified preferential expression in testis and specifically in postmeiotic spermatids and sperm. MPC1L associates with MPC2, rescues mitochondrial pyruvate import in the yeast complementation system and restores pyruvate-driven respiration in MPC1-depleted cells. These experiments support transport. The expression pattern alone does not establish a requirement for male fertility. [Vanderperre et al., PMID:27317664](https://pmc.ncbi.nlm.nih.gov/articles/PMC4974360/)
+
+Tavoulari et al. tested the human MPC1L–MPC2 complex in proteoliposomes, measuring pyruvate uptake with this specific pair. Sichrovsky et al. later resolved the same human heterodimer in two conformations, with a central substrate-binding site formed by both partners. [Transport reconstitution, PMID:35278701](https://pmc.ncbi.nlm.nih.gov/articles/PMC8968063/) · [Structures, PMID:40249800](https://pmc.ncbi.nlm.nih.gov/articles/PMC12007569/)
+
+The release 19.0 tree places MPC1L in SF9, opposite the SF8 MPC1 lineage after the therian duplication. Its independent functional data support retention of ancestral transport after duplication despite specialized expression. The PAINT molecular-function row traces to a single yeast donor, whereas the import process has animal, fungal and plant evidence. Manual research used the primary complementation, reconstitution and structural studies after both configured providers returned credential errors.
+
+Vanderperre et al. expressed human MPC1L–Venus in HeLa cells. Its resistance to carbonate extraction and its sensitivity to protease after disruption of the outer mitochondrial membrane support an integral inner-membrane location. [Vanderperre et al., Fig. 2C–D](https://pmc.ncbi.nlm.nih.gov/articles/PMC4974360/#F2)

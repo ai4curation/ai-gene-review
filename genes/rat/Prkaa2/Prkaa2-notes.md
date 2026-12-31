@@ -3,15 +3,15 @@
 ## Key Research Findings
 
 ### Core Catalytic Function
-PRKAA2 encodes the α2 catalytic subunit of AMPK, which has intrinsic serine/threonine kinase activity. The α2 isoform differs from α1 in tissue distribution and substrate specificity [PMID:8955377 "The alpha1 and alpha2 isoforms of the AMP-activated protein kinase have similar activities in rat liver but exhibit differences in substrate specificity in vitro"].
+PRKAA2 encodes the α2 catalytic subunit of AMPK, which has intrinsic serine/threonine kinase activity. The α2 isoform differs from α1 in tissue distribution and substrate specificity "The alpha1 and alpha2 isoforms of the AMP-activated protein kinase have similar activities in rat liver but exhibit differences in substrate specificity in vitro" (PMID:8955377).
 
 ### Direct Substrates with Strong Evidence
 
-1. **ACC (Acetyl-CoA Carboxylase)**: Direct phosphorylation inhibits fatty acid synthesis [PMID:12065578 "Coordinate regulation of malonyl-CoA decarboxylase, sn-glycerol-3-phosphate acyltransferase, and acetyl-CoA carboxylase by AMP-activated protein kinase in rat tissues in response to exercise"].
+1. **ACC (Acetyl-CoA Carboxylase)**: Direct phosphorylation inhibits fatty acid synthesis "Coordinate regulation of malonyl-CoA decarboxylase, sn-glycerol-3-phosphate acyltransferase, and acetyl-CoA carboxylase by AMP-activated protein kinase in rat tissues in response to exercise" (PMID:12065578).
 
-2. **PFK-2 (6-Phosphofructo-2-kinase)**: Direct phosphorylation at Ser466 activates the enzyme, promoting glycolysis during energy stress [PMID:11069105 "Heart PFK-2 was phosphorylated on Ser466 and activated by AMPK in vitro...AMPK-mediated PFK-2 activation is likely to be involved in the stimulation of heart glycolysis during ischaemia"].
+2. **PFK-2 (6-Phosphofructo-2-kinase)**: Direct phosphorylation at Ser466 activates the enzyme, promoting glycolysis during energy stress [source: PMID:11069105 "Heart PFK-2 was phosphorylated on Ser466 and activated by AMPK in vitro...AMPK-mediated PFK-2 activation is likely to be involved in the stimulation of heart glycolysis during ischaemia"].
 
-3. **ChREBP**: Direct phosphorylation at Ser568 inhibits DNA binding, preventing lipogenic gene expression [PMID:11724780 "AMPK specifically phosphorylated Ser(568) of ChREBP. A S568A mutant of the ChREBP gene showed tight DNA binding and lost its fatty acid sensitivity"].
+3. **ChREBP**: Direct phosphorylation at Ser568 inhibits DNA binding, preventing lipogenic gene expression [source: PMID:11724780 "AMPK specifically phosphorylated Ser(568) of ChREBP. A S568A mutant of the ChREBP gene showed tight DNA binding and lost its fatty acid sensitivity"].
 
 ### Tissue-Specific Expression Patterns
 
@@ -34,7 +34,7 @@ New evidence: AMPK may actually suppress autophagy under certain conditions, par
 
 AMPK α2 responds to:
 1. **AMP:ATP ratio changes**: Primary activation mechanism
-2. **Upstream kinases**: LKB1 complex [PMID:14511394 "Complexes between the LKB1 tumor suppressor, STRD alpha/beta and MO25 alpha/beta are upstream kinases in the AMP-activated protein kinase cascade"]
+2. **Upstream kinases**: LKB1 complex "Complexes between the LKB1 tumor suppressor, STRAD alpha/beta and MO25 alpha/beta are upstream kinases in the AMP-activated protein kinase cascade." (PMID:14511394)
 3. **Calcium signaling**: [PMID:25788287 studies show calcium-dependent activation]
 4. **Pharmacological activators**: Caffeine [PMID:19608206], AICAR, metformin
 
@@ -42,7 +42,7 @@ AMPK α2 responds to:
 
 AMPK functions as a heterotrimeric complex:
 - α subunit (catalytic): PRKAA1 or PRKAA2
-- β subunit (regulatory): bridges α and γ subunits [PMID:15695819 "AMP-activated protein kinase beta subunit tethers alpha and gamma subunits via its C-terminal sequence (186-270)"]
+- β subunit (regulatory): bridges α and γ subunits "AMP-activated protein kinase beta subunit tethers alpha and gamma subunits via its C-terminal sequence (186-270)" (PMID:15695819)
 - γ subunit (regulatory): contains CBS domains for AMP/ATP binding
 
 ### Metabolic Integration Points
@@ -142,10 +142,9 @@ Re-review after the GOA/UniProt refresh (commit a3cf70b6d). 193 rows in total.
 
 - EXP GO:0047322 from PMID:9029219 (an ACC paper) is ACCEPT: GO:0050405 [acetyl-CoA carboxylase]
   kinase activity is obsolete and replaced_by GO:0047322, whose xrefs include RHEA:20333 (the ACC
-  reaction) [PMID:9029219 "Phosphorylation by AMPK increased the Km for ATP and acetyl-CoA."].
+  reaction) [source: PMID:9029219 "Phosphorylation by AMPK increased the Km for ATP and acetyl-CoA."].
 - Protein binding (GO:0005515): all three IPI rows are REMOVE (none left as MARK_AS_OVER_ANNOTATED).
-  PFKFB2 and ChREBP are kinase substrates [PMID:11069105 "Heart PFK-2 was phosphorylated on Ser466
-  and activated by AMPK"; PMID:11724780 "AMPK specifically phosphorylated Ser(568) of ChREBP."], so
+  PFKFB2 and ChREBP are kinase substrates [source: PMID:11069105 "Heart PFK-2 was phosphorylated on Ser466 and activated by AMPK"] [source: PMID:11724780 "AMPK specifically phosphorylated Ser(568) of ChREBP."], so
   no binding-type MF is supported beyond the catalytic activity already annotated; the PMID:16648175
   partners are other AMPK subunits, captured by the complex row. Removal does not mean the
   interactions are false.
@@ -154,8 +153,7 @@ Re-review after the GOA/UniProt refresh (commit a3cf70b6d). 193 rows in total.
   protein-macromolecule adaptor activity (IDA PMID:15695819) REMOVE -> UNDECIDED on this branch
   (the earlier removal rested on the paper being about the beta subunit); superseded on merge with
   main by the later OpenScientist follow-up below, which restores REMOVE; regulation of stress granule assembly (ISO mouse) MARK_AS_OVER_ANNOTATED ->
-  KEEP_AS_NON_CORE [PMID:27430620 "Our studies identified multiple steps of de novo SG assembly that
-  are controlled by the kinase."]; cellular response to prostaglandin E stimulus (ISO mouse)
+  KEEP_AS_NON_CORE [source: PMID:27430620 "Our studies identified multiple steps of de novo SG assembly that are controlled by the kinase."]; cellular response to prostaglandin E stimulus (ISO mouse)
   MARK_AS_OVER_ANNOTATED -> UNDECIDED (cached abstract of PMID:23479225 does not describe the AMPK
   experiment).
 - Remaining MARK_AS_OVER_ANNOTATED active rows (regulation of microtubule cytoskeleton organization;

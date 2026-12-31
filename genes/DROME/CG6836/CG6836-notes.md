@@ -10,14 +10,9 @@ extracellular N-terminal domain 1-44.
 
 Literature: there are no experimental papers on CG6836. The falcon deep research correctly flags that
 dOSCP1 (CG13178) is a different protein. The only paper that names FBgn0036834 is Dawson et al. 2010
-[PMID:20538072 "It is important to note that the list of putative OSTα orthologues includes genes from
-invertebrates such as the sea squirt (Ciona intestinalis; ENSCING00000009741), fruit fly (Drosophila
-melanogaster; FBgn0036834), and roundworm (Caenorhabditis elegans; C18A3.4)."]. It also proposes that
-the ancestral substrates were not bile acids [PMID:20538072 "Since bile acids (salts) have not been
-detected in invertebrate animals [34], these results suggest that the original function of OSTα was to
-transport non-bile acid (salt) substrates such as steroid hormones or eicosanoids."]. Vertebrate
-OST-alpha needs OST-beta for plasma-membrane delivery [PMID:23506901 "is required for delivery of the
-functional transporter complex"].
+[source: PMID:20538072 "It is important to note that the list of putative OSTα orthologues includes genes from invertebrates such as the sea squirt (Ciona intestinalis; ENSCING00000009741), fruit fly (Drosophila melanogaster; FBgn0036834), and roundworm (Caenorhabditis elegans; C18A3.4)."]. It also proposes that
+the ancestral substrates were not bile acids [source: PMID:20538072 "Since bile acids (salts) have not been detected in invertebrate animals [34], these results suggest that the original function of OSTα was to transport non-bile acid (salt) substrates such as steroid hormones or eicosanoids."]. Vertebrate
+OST-alpha needs OST-beta for plasma-membrane delivery [source: PMID:23506901 "is required for delivery of the functional transporter complex"].
 
 Evolutionary placement: PTHR23423 is heterogeneous (OST-alpha, TMEM184, Hfl1, LAZ1). UniProt gives
 only the family. The PANTHER 19.0 fruit-fly classification file has no row for Q9VVV2/FBgn0036834, and
@@ -51,4 +46,4 @@ that module.
 
 ## Follow-up on description sources (2026-11-01)
 
-- The Alliance automated text says CG6836 is "Used to study chromosome 3q29 microdeletion syndrome". This disease-model statement most likely comes from the Drosophila 3q29 screen [PMID:32053595 "We systematically characterized developmental, cellular, and nervous system phenotypes for 14 conserved homologs of human 3q29 genes and 314 pairwise interactions using Drosophila"]; SLC51A (OSTalpha), the human ortholog of CG6836, lies in the 3q29 region. The cached main text does not name CG6836, so inclusion could not be verified. It is an RNAi disease model, not evidence of molecular function; no annotation change.
+- The Alliance automated text says CG6836 is "Used to study chromosome 3q29 microdeletion syndrome". This disease-model statement most likely comes from the Drosophila 3q29 screen [source: PMID:32053595 "We systematically characterized developmental, cellular, and nervous system phenotypes for 14 conserved homologs of human 3q29 genes and 314 pairwise interactions using Drosophila"]; SLC51A (OSTalpha), the human ortholog of CG6836, lies in the 3q29 region. The cached main text does not name CG6836, so inclusion could not be verified. It is an RNAi disease model, not evidence of molecular function; no annotation change.

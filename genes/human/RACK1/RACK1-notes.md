@@ -13,11 +13,9 @@ promoting ubiquitination of a subset of 40S ribosomal subunits (PubMed:28132843)
 [file:human/RACK1/RACK1-uniprot.txt]
 
 ## Ribosome / RQC core function (best-supported, the curation focus)
-- Structural: integral 40S component, seen in 80S cryo-EM [PMID:23636399 "Structures of the
-  human and Drosophila 80S ribosome"; PMID:25901680 "Structure of the human 80S ribosome"].
+- Structural: integral 40S component, seen in 80S cryo-EM "Structures of the human and Drosophila 80S ribosome" (PMID:23636399) "Structure of the human 80S ribosome" (PMID:25901680).
 - RQC: RACK1 is required to resolve poly(A)-induced stalled ribosomes by regulating 40S
-  ribosomal ubiquitylation [PMID:28132843 "the 40S ribosomal protein RACK1 help to resolve
-  poly(A)-induced stalled ribosomes"; "RACK1 regulates RPS2, RPS3, and RPS20 ubiquitylation"].
+  ribosomal ubiquitylation [source: PMID:28132843 "the 40S ribosomal protein RACK1 help to resolve poly(A)-induced stalled ribosomes"] [source: PMID:28132843 "RACK1 regulates RPS2, RPS3, and RPS20 ubiquitylation"].
   Loss of RACK1 (or ZNF598) causes defective resolution of stalled ribosomes and readthrough
   of poly(A) stall sequences. RACK1 thus acts upstream/alongside the ZNF598 E3 ligase as the
   ribosomal scaffold for collision-sensing and regulatory 40S ubiquitylation.

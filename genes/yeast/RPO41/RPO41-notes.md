@@ -33,8 +33,7 @@ ProtNLM2 benchmark gene SCHPO/rpo41 (O13993). No ProtNLM2 output was consulted.
 ### Experimental findings in S. cerevisiae
 
 - Sequence: 1351 aa ORF, homologous to T3/T7 RNA polymerases
-  [PMID:3308116 "the mitochondrial enzyme is highly homologous to the DNA-directed
-  RNA polymerases of bacteriophages T3 and T7"].
+  [source: PMID:3308116 "the mitochondrial enzyme is highly homologous to the DNA-directed RNA polymerases of bacteriophages T3 and T7"].
 - 145 kDa subunit of the purified mitochondrial RNA polymerase; gene isolated by
   immunoscreening [PMID:2426263]. Disruption shows the product is "required for
   transcription and maintenance of the mitochondrial genome" [PMID:3517858].

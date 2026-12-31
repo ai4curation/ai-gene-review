@@ -8,23 +8,23 @@ PSTK is **O-phosphoseryl-tRNA(Sec) kinase**, also named **L-seryl-tRNA(Sec) kina
 **phosphoseryl-tRNA[Ser]Sec kinase**; EC 2.7.1.164.
 
 UniProt RecName is "L-seryl-tRNA(Sec) kinase" with AltName "O-phosphoseryl-tRNA(Sec)
-kinase" [file:human/PSTK/PSTK-uniprot.txt "RecName: Full=L-seryl-tRNA(Sec) kinase"].
+kinase" [source: file:human/PSTK/PSTK-uniprot.txt "RecName: Full=L-seryl-tRNA(Sec) kinase"].
 
 It catalyzes an ATP-dependent phosphorylation of the seryl moiety of Ser-tRNA(Sec):
-[file:human/PSTK/PSTK-uniprot.txt "Reaction=L-seryl-tRNA(Sec) + ATP = O-phospho-L-seryl-tRNA(Sec) + ADP;"].
+[source: file:human/PSTK/PSTK-uniprot.txt "Reaction=L-seryl-tRNA(Sec) + ATP = O-phospho-L-seryl-tRNA(Sec) + ADP;"].
 The product O-phosphoseryl-tRNA(Sec) is the activated intermediate that SEPSECS then
 converts, using selenophosphate, to selenocysteyl-tRNA(Sec)
-[file:human/PSTK/PSTK-uniprot.txt "phosphoseryl-tRNA(Sec), an activated intermediate for selenocysteine"].
-The enzyme is substrate-specific: [file:human/PSTK/PSTK-uniprot.txt "biosynthesis. No activity with other tRNAs has been detected."].
-Cofactor Mg(2+) [file:human/PSTK/PSTK-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"].
+[source: file:human/PSTK/PSTK-uniprot.txt "phosphoseryl-tRNA(Sec), an activated intermediate for selenocysteine"].
+The enzyme is substrate-specific: [source: file:human/PSTK/PSTK-uniprot.txt "biosynthesis. No activity with other tRNAs has been detected."].
+Cofactor Mg(2+) [source: file:human/PSTK/PSTK-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"].
 
 Pathway assignment: aminoacyl-tRNA biosynthesis; selenocysteinyl-tRNA(Sec) biosynthesis;
 step 1/2 of the archaeal/eukaryal route
-[file:human/PSTK/PSTK-uniprot.txt "selenocysteinyl-tRNA(Sec) from L-seryl-tRNA(Sec)"].
-Family: [file:human/PSTK/PSTK-uniprot.txt "Belongs to the L-seryl-tRNA(Sec) kinase family."].
+[source: file:human/PSTK/PSTK-uniprot.txt "selenocysteinyl-tRNA(Sec) from L-seryl-tRNA(Sec)"].
+Family: [source: file:human/PSTK/PSTK-uniprot.txt "Belongs to the L-seryl-tRNA(Sec) kinase family."].
 
 Structurally PSTK has a P-loop / atypical protein-kinase-related fold; UniProt annotates
-an ATP-binding P-loop at residues 25–32 [file:human/PSTK/PSTK-uniprot.txt "BINDING         25..32"],
+an ATP-binding P-loop at residues 25–32 [source: file:human/PSTK/PSTK-uniprot.txt "BINDING 25..32"],
 consistent with the KTI12/PSTK InterPro family (IPR013641) and the P-loop NTPase superfamily.
 
 ## Selenocysteine tRNA maturation pathway (eukaryotic route)
@@ -102,10 +102,10 @@ PSTK and were not used.
 ## 2026-11-11 policy audit and completion
 
 - Cached abstracts now available: PMID:15317934 (Carlson 2004, mouse PSTK)
-  [PMID:15317934 "PSTK specifically phosphorylated the seryl moiety on seryl-tRNA"],
-  PMID:17142313 (Yuan 2006) [PMID:17142313 "In this two-step pathway, O-phosphoseryl-tRNA(Sec) kinase (PSTK) converts Ser-tRNA(Sec) to Sep-tRNA(Sec)."],
+  [source: PMID:15317934 "PSTK specifically phosphorylated the seryl moiety on seryl-tRNA"],
+  PMID:17142313 (Yuan 2006) [source: PMID:17142313 "In this two-step pathway, O-phosphoseryl-tRNA(Sec) kinase (PSTK) converts Ser-tRNA(Sec) to Sep-tRNA(Sec)."],
   PMID:20705242 (Chiba 2010, archaeal PSTK-tRNA(Sec) structure, fetched this session)
-  [PMID:20705242 "The D-arm.CTD binding occurs independently of and much more strongly than the acceptor-arm.NTD binding."].
+  [source: PMID:20705242 "The D-arm.CTD binding occurs independently of and much more strongly than the acceptor-arm.NTD binding."].
   The earlier statement that these were not cached is superseded.
 - tRNA binding IBA: ACCEPT (specific D-arm recognition; reason no longer self-contradictory).
 - kinase activity IBA: MODIFY -> GO:0043915; propagation_review traces PTN000466790.

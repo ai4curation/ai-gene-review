@@ -1,0 +1,5 @@
+# Human LIMS4
+
+Swiss-Prot records a 117-residue product with a LIM zinc-binding region at residues 70–117. A comparison of the full canonical UniProt sequences found 117 identities in 117 residues between LIMS4 and LIMS3. LIMS3 also has a reported longer splice product. The LIMS4 yeast two-hybrid records are assigned to the construct in each screen. They do not establish which locus produces a protein in a particular tissue. [LIMS4](https://www.uniprot.org/uniprotkb/P0CW20/entry) · [LIMS3](https://www.uniprot.org/uniprotkb/P0CW19/entry)
+
+The Rolland and Luck human interactome maps account for all ten source rows. The local IntAct excerpt traces each publication and partner, including the FAM219A isoform Q8IW50-3. These binary screens identify candidate contacts and do not assign an endogenous scaffold, transcriptional process or other shared mechanism to LIMS4. A Europe PMC title/abstract search for LIMS4 or LIMS3L returned zero records on December 20, 2026. The two screen papers were located through the curated interaction records. [Rolland et al.](https://pubmed.ncbi.nlm.nih.gov/25416956/) · [Luck et al.](https://pubmed.ncbi.nlm.nih.gov/32296183/)

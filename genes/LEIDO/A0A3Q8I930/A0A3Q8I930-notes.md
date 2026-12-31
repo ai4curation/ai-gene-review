@@ -1,0 +1,11 @@
+# LdCL_110017300 · cytosolic ribosomal protein eL28
+
+## 2026-12-31 · Sequence assignment and structural evidence
+
+The structures map to the Asn71 paralog A0A3Q8I959. LdCL_110017300 differs only by Ser71 across 147 residues, with an identical C-terminal extension. This assigns the likely role by sequence comparison. Expression or incorporation of the Ser71 copy has not been demonstrated separately. [source: PMID:27752045 "Cells of L. donovani, strain 1S LdBob (MHOM/SD/62/1S-CI2D) obtained from S. Beverley at Washington University in St Louis, were authenticated by sequencing of minicircles and maxicircles of kinetoplast-mitochondrial DNA (ref. 34)."]
+
+[source: PMID:27752045 "Nearby, protein eL28 fashions a trypanosome-unique C-terminal extension, which is rich in basic residues and rests in a groove in ES42L, stabilizing the structure (Fig. 6b,c)."] [source: PMID:27752045 "We suggest that the kissing–helix interaction stabilizes ES42L in conjunction with the Leishmania unique protein extension of eL28."] ES42L lies within LSU-α. The adjacent kissing helix consists of base pairs between ES42L and srRNA2. The proposed stabilizing effect comes from the structural arrangement.
+
+[source: PMID:27373148 "Here, we present the 2.8-Å resolution structure of the Leishmania donovani large ribosomal subunit (LSU) derived from a cryo-EM map, further enabling the structural observation of eukaryotic rRNA modifications that play a significant role in ribosome assembly and function."] In 5T2A, entity 27 is author chain a. In 3JCS, entity 34 is author chain Z. Both SIFTS assignments point to A0A3Q8I959. Comparing both complete 147-residue RCSB polymer sequences with both CL UniProt sequences gives 147/147 identity to A0A3Q8I959 and 146/147 to A0A3Q8I930. Only residue 71 differs. [Deposited polymer records](../../../modules/leido_split_rrna_stabilization-source-analysis/el28-rcsb.json) · [UniProt records](../../../modules/leido_split_rrna_stabilization-source-analysis/el28-uniprot.tsv)
+
+IPR002672 specifically identifies the eukaryotic large-subunit eL28 family. The shared eL28/Mak16 domain alone would be less specific. The available GOA snapshot contains three electronic mappings from IPR002672 and no PAINT row. PTHR10544 is assigned to both proteins. [InterPro family](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR002672/)

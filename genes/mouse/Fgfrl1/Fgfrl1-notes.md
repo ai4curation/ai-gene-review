@@ -18,33 +18,24 @@ by hand:
 
 - Mouse FGFR5/Fgfrl1 was cloned from a lymph node stromal library; it has no
   kinase domain and the Fc-fused ectodomain binds FGF2 but not FGF7 or EGF
-  [PMID:11418238 "A unique feature of FGFR5 is that it does not contain an
-  intracellular tyrosine kinase domain"; "Recombinant FGFR5 beta Fc and R5 gamma
-  Fc demonstrated specific binding to the ligand FGF-2, but not FGF-7 or EGF"].
+  [source: PMID:11418238 "A unique feature of FGFR5 is that it does not contain an intracellular tyrosine kinase domain"] [source: PMID:11418238 "Recombinant FGFR5 beta Fc and R5 gamma Fc demonstrated specific binding to the ligand FGF-2, but not FGF-7 or EGF"].
 - FGFRL1 lacks the kinase domain, binds heparin and FGF2, sits at the plasma
-  membrane, and was proposed to be a decoy receptor [PMID:12813049 "However, it
-  lacked the intracellular protein tyrosine kinase domain required for signal
-  transduction by transphosphorylation"; "Taken together our data are consistent
-  with the view that FGFRL1 acts as a decoy receptor for FGF ligands"]. The
+  membrane, and was proposed to be a decoy receptor [source: PMID:12813049 "However, it lacked the intracellular protein tyrosine kinase domain required for signal transduction by transphosphorylation"] [source: PMID:12813049 "Taken together our data are consistent with the view that FGFRL1 acts as a decoy receptor for FGF ligands"]. The
   abstract does not say which species' recombinant protein was used (the clones
   came from chicken, homologues were identified in man and mouse); MGI and
   UniProt both attach the paper's binding/localisation results to the mouse
   entry.
 - Decoy evidence: ectodomain shedding, high-affinity binding of FGF2/3/4/8/10/22,
-  antagonism of FGFR signalling in Xenopus [PMID:19920134 "Taken together, our
-  data provide strong evidence that FGFRL1 is indeed a decoy receptor for FGFs"].
+  antagonism of FGFR signalling in Xenopus [source: PMID:19920134 "Taken together, our data provide strong evidence that FGFRL1 is indeed a decoy receptor for FGFs"].
 - The intracellular domain is dispensable in vivo: mice lacking the conserved
   intracellular motifs are normal, so the vital functions are extracellular
-  [PMID:25126760 "We conclude that the extracellular domain of the protein must
-  conduct the vital functions of FgfrL1"].
+  [source: PMID:25126760 "We conclude that the extracellular domain of the protein must conduct the vital functions of FgfrL1"].
 - Knockout phenotypes: perinatal death from a hypoplastic diaphragm
-  [PMID:17986259]; metanephric kidney agenesis [PMID:19715689 "Here we show that
-  Fgfrl1-/- embryos also fail to develop the metanephric kidney"]; craniofacial,
+  [PMID:17986259]; metanephric kidney agenesis [source: PMID:19715689 "Here we show that Fgfrl1-/- embryos also fail to develop the metanephric kidney"]; craniofacial,
   axial/appendicular skeletal and heart defects, ventricular septal defects and
   thickened valves [PMID:19383940]; loss of slow muscle fibres [PMID:25172430].
 - Indirect signalling via FGFR1 is only a hypothesis from co-expression
-  [PMID:24026051 "It is therefore conceivable that FgfrL1 signals indirectly via
-  Fgfr1"]. The C-terminal tail binds Spred1 (yeast two-hybrid,
+  [source: PMID:24026051 "It is therefore conceivable that FgfrL1 signals indirectly via Fgfr1"]. The C-terminal tail binds Spred1 (yeast two-hybrid,
   co-precipitation) [PMID:21616146].
 
 ## Curation decisions

@@ -33,35 +33,21 @@ M. marburgensis Hmd.
 - Apoenzyme structure at 1.75 A (PDB 2B0J): homodimer, N-terminal Rossmann
   fold-like domain with a mononucleotide-binding site for the GMP moiety of the
   cofactor; Cys176 at the bottom of the intersubunit cleft, essential for activity
-  [PMID:16540118 "We report here on the crystal structure of the Hmd apoenzyme from
-  Methanocaldococcus jannaschii at 1.75 A"; "The Rossmann fold-like structure of
-  the N-terminal domain contains a mononucleotide-binding site, which could harbour
-  the GMP moiety of the cofactor"; "Cys176, which is located at the bottom of a
-  deep intersubunit cleft and which has been shown to be essential for enzyme
-  activity"].
+  [source: PMID:16540118 "We report here on the crystal structure of the Hmd apoenzyme from Methanocaldococcus jannaschii at 1.75 A"] [source: PMID:16540118 "The Rossmann fold-like structure of the N-terminal domain contains a mononucleotide-binding site, which could harbour the GMP moiety of the cofactor"] [source: PMID:16540118 "Cys176, which is located at the bottom of a deep intersubunit cleft and which has been shown to be essential for enzyme activity"].
 - Reconstituted jHmd is active; XAS/Mossbauer of cysteine mutants identifies
-  Cys176 as the sulfur ligand [PMID:16887798 "the active, reconstituted enzyme
-  from Methanocaldococcus jannaschii (jHmd) revealed the presence of mononuclear
-  iron with two CO, one sulfur and one or two N/O in coordination distance"; "In
-  jHmd, the single sulfur ligand is most probably provided by Cys176"].
+  Cys176 as the sulfur ligand [source: PMID:16887798 "the active, reconstituted enzyme from Methanocaldococcus jannaschii (jHmd) revealed the presence of mononuclear iron with two CO, one sulfur and one or two N/O in coordination distance"] [source: PMID:16887798 "In jHmd, the single sulfur ligand is most probably provided by Cys176"].
 - Holoenzyme structure (PDB 3DAF, 3DAG; RCSB primary citation = Shima et al. 2008)
-  [PMID:18653896 "showing a mononuclear iron coordinated by the sulfur of cysteine
-  176, two carbon monoxide (CO) molecules, and the sp2-hybridized nitrogen of a
-  2-pyridinol compound"]. The abstract does not name the organism; the PDB link
+  [source: PMID:18653896 "showing a mononuclear iron coordinated by the sulfur of cysteine 176, two carbon monoxide (CO) molecules, and the sp2-hybridized nitrogen of a 2-pyridinol compound"]. The abstract does not name the organism; the PDB link
   and the Cys176 numbering (Q58194 residue 176 is Cys, my script) identify it.
 - C176A mutant structure (PDB 3F46, 3F47) and the acyl-iron reinterpretation
-  [PMID:19162018 "It suggests an iron center octahedrally coordinated by one
-  DTT-sulfur and one DTT-oxygen, two CO, the 2-pyridinol's nitrogen and the
-  2-pyridinol's 6-formylmethyl group in an acyl-iron ligation."].
+  [source: PMID:19162018 "It suggests an iron center octahedrally coordinated by one DTT-sulfur and one DTT-oxygen, two CO, the 2-pyridinol's nitrogen and the 2-pyridinol's 6-formylmethyl group in an acyl-iron ligation."].
 - C176A holoenzyme with methylene-H4MPT (PDB 3H65; Hiromoto 2009 Angew,
   PMID:19623593; abstract absent in cache, so not quoted). This places the
   substrate next to the FeGP iron, the framework for hydride transfer.
 
 Reaction (Rhea RHEA:20017; GO:0047068): 5,10-methenyl-H4MPT+ + H2 =
 5,10-methylene-H4MPT + H+. The H2 is cleaved heterolytically at the FeGP iron and
-the hydride goes directly to the methenyl carbon [PMID:37671838 "[Fe]-hydrogenase
-catalyzes the heterolytic cleavage of H2 and reversible hydride transfer to
-methenyl-tetrahydromethanopterin."]. No NAD(P)H or flavin is involved.
+the hydride goes directly to the methenyl carbon [source: PMID:37671838 "[Fe]-hydrogenase catalyzes the heterolytic cleavage of H2 and reversible hydride transfer to methenyl-tetrahydromethanopterin."]. No NAD(P)H or flavin is involved.
 
 Kinetic characterisation of the native M. jannaschii enzyme from cells is not in
 the cached abstracts; the biochemistry (Zirngibl 1992) is on the M. marburgensis
@@ -72,8 +58,7 @@ F420-dependent alternative (PMID:18487331, M. maripaludis genetics).
 ## Paralogs
 
 M. jannaschii also has HmdII (and most hydrogenotrophic methanogens HmdIII). HmdII
-binds FeGP and methylene-H4MPT but is inactive [PMID:26094576 "holo-HmdII did not
-catalyze the Hmd reaction, not even in a single turnover process"]. So Q58194 is
+binds FeGP and methylene-H4MPT but is inactive [source: PMID:26094576 "holo-HmdII did not catalyze the Hmd reaction, not even in a single turnover process"]. So Q58194 is
 the catalytic Hmd (HAMAP MF_01090, PIRSF500165 HMDI, NCBIfam TIGR01723); the
 paralogs are not the subject of this review.
 
@@ -126,3 +111,17 @@ H4MPT-pathway enzymes of the same organism, Mer (Q58929) and Mch (Q59030) carry
 GO:0005737 by IEA; Mtd (Q58441) and the *M. thermautotrophicus* Hmd (O27211) carry none.
 Soluble enzymes in the same role do carry the term, so its absence on Hmd is a gap rather
 than a convention, which supports the NEW row.
+
+## 2026-12-13: is methanogenesis under one-carbon metabolism?
+
+A reviewer on PR #7088 suggested that the GO:0006730 one-carbon metabolic process row is
+redundant because GO:0019386 methanogenesis, from carbon dioxide, would sit below it.
+Checked in QuickGO (is_a and part_of ancestors of GO:0019386, retrieved 2026-12-13): QuickGO
+returns 12 terms, the term itself and 11 ancestors, which run through GO:0015948 methanogenesis, GO:0015947 methane metabolic process,
+GO:0015975 energy derivation by oxidation of reduced inorganic compounds, GO:0015980
+energy derivation by oxidation of organic compounds, GO:0045333 cellular respiration,
+GO:0009061 anaerobic respiration and GO:0006091 generation of precursor metabolites and
+energy, up to
+GO:0120252, GO:0008152, GO:0009987 and GO:0008150. GO:0006730 is not among them. So the
+GO:0006730 row is not entailed by the GO:0019386 row, and its KEEP_AS_NON_CORE decision
+stands, as recorded in the review.

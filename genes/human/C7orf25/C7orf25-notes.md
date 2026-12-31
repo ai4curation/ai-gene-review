@@ -17,44 +17,31 @@ paper (R122/E125/G133/D139) is that of isoform 1, so the work is on the canonica
 
 ## What the 2026 paper shows
 
-[PMID:42449115 "In an effort to identify novel NXF1 adaptors involved in hepatocellular
-carcinoma (HCC) development, we discovered that C7orf25, a previously uncharacterized
-protein named proliferation-associated NXF1 adaptor (PANAD), interacts with NXF1 in the
-nucleus."]
+[source: PMID:42449115 "In an effort to identify novel NXF1 adaptors involved in hepatocellular carcinoma (HCC) development, we discovered that C7orf25, a previously uncharacterized protein named proliferation-associated NXF1 adaptor (PANAD), interacts with NXF1 in the nucleus."]
 
 The mechanism is specific and is the reason bare protein binding is inadequate here. NXF1 is
 autoinhibited: its arginine-rich RNA-binding domain (RBD) folds back onto its NTF2-like
 domain, and an adaptor must break that contact before NXF1 can hold mRNA stably. PANAD does
 exactly this, and the interface is mapped to single residues on both sides:
-[PMID:42449115 "Specifically, the R122/E125/G133/D139 residues of PANAD bound to the
-Q20/K22/K23 residues in the RBD of NXF1."] and
-[PMID:42449115 "In vitro binding and BiFC assays confirmed that PANAD directly attenuated
-intramolecular RBD-NTF2L interactions in a binding-dependent manner."]
+[source: PMID:42449115 "Specifically, the R122/E125/G133/D139 residues of PANAD bound to the Q20/K22/K23 residues in the RBD of NXF1."] and
+[source: PMID:42449115 "In vitro binding and BiFC assays confirmed that PANAD directly attenuated intramolecular RBD-NTF2L interactions in a binding-dependent manner."]
 
 It also binds cargo directly, which is what makes this an adaptor rather than merely an
-activator: [PMID:42449115 "Notably, RNA pulldown assays demonstrated that PANAD directly
-interacted with target mRNAs such as CDK6."] The binding was mapped with purified GST-PANAD
+activator: [source: PMID:42449115 "Notably, RNA pulldown assays demonstrated that PANAD directly interacted with target mRNAs such as CDK6."] The binding was mapped with purified GST-PANAD
 to a defined region of the CDK6 3' UTR, and the authors state the dual mechanism explicitly:
-[PMID:42449115 "These findings suggest that PANAD employs a dual regulatory mechanism: it
-disrupts the intramolecular interaction of NXF1 to shift it to an active conformation while
-simultaneously binding directly to target mRNAs to promote their recruitment to NXF1."]
+[source: PMID:42449115 "These findings suggest that PANAD employs a dual regulatory mechanism: it disrupts the intramolecular interaction of NXF1 to shift it to an active conformation while simultaneously binding directly to target mRNAs to promote their recruitment to NXF1."]
 
 The export consequence is selective rather than global:
-[PMID:42449115 "The mRNAs whose nuclear export was impaired upon PANAD knockdown were highly
-enriched in cell proliferation pathways."] and
-[PMID:42449115 "We confirmed that the nuclear export of these nine mRNAs encoding
-proliferation stimulators was decreased upon PANAD knockdown"] Knockdown of NXF1 itself
+[source: PMID:42449115 "The mRNAs whose nuclear export was impaired upon PANAD knockdown were highly enriched in cell proliferation pathways."] and
+[source: PMID:42449115 "We confirmed that the nuclear export of these nine mRNAs encoding proliferation stimulators was decreased upon PANAD knockdown"] Knockdown of NXF1 itself
 phenocopied the effect on those mRNAs, and NXF1 depletion abolished the PANAD effect, which
 is the epistasis needed to say PANAD acts through NXF1.
 
-Downstream: [PMID:42449115 "The results revealed that the G1 population increased upon PANAD
-knockdown"], with the corresponding decrease on overexpression, and effects on colony
+Downstream: [source: PMID:42449115 "The results revealed that the G1 population increased upon PANAD knockdown"], with the corresponding decrease on overexpression, and effects on colony
 formation and xenograft growth.
 
 Summary as the authors put it:
-[PMID:42449115 "Our findings demonstrate that PANAD functions by directly interacting with
-NXF1, disrupting the intramolecular interaction of NXF1 and facilitating the nuclear export
-of target mRNAs."]
+[source: PMID:42449115 "Our findings demonstrate that PANAD functions by directly interacting with NXF1, disrupting the intramolecular interaction of NXF1 and facilitating the nuclear export of target mRNAs."]
 
 ## Why bare protein binding is not adequate, and what replaces it
 

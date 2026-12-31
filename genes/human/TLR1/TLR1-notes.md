@@ -8,15 +8,15 @@ the primary literature below and used only as background).
 ## Core biology
 
 - TLR1 is the triacyl-lipopeptide-selecting partner of TLR2. Structure:
-  [PMID:17889651 "the two ester-bound lipid chains are inserted into a pocket in TLR2, while the amide-bound lipid chain is inserted into a hydrophobic channel in TLR1"];
-  [PMID:17889651 "Binding of the tri-acylated lipopeptide, Pam(3)CSK(4), induced the formation of an \"m\" shaped heterodimer of the TLR1 and TLR2 ectodomains"].
-- Partner choice sets TLR2 specificity: [PMID:19931471 "Its ligand specificity is controlled by whether it heterodimerizes with TLR1 or TLR6"].
-- Genetic requirement (mouse): [PMID:12077222 "Macrophages from TLR1-deficient (TLR1(-/-)) mice showed impaired proinflammatory cytokine production in response to the 19-kDa lipoprotein and a synthetic triacylated lipopeptide"].
+  [source: PMID:17889651 "the two ester-bound lipid chains are inserted into a pocket in TLR2, while the amide-bound lipid chain is inserted into a hydrophobic channel in TLR1"];
+  [source: PMID:17889651 "Binding of the tri-acylated lipopeptide, Pam(3)CSK(4), induced the formation of an ... m ... shaped heterodimer of the TLR1 and TLR2 ectodomains"].
+- Partner choice sets TLR2 specificity: [source: PMID:19931471 "Its ligand specificity is controlled by whether it heterodimerizes with TLR1 or TLR6"].
+- Genetic requirement (mouse): [source: PMID:12077222 "Macrophages from TLR1-deficient (TLR1(-/-)) mice showed impaired proinflammatory cytokine production in response to the 19-kDa lipoprotein and a synthetic triacylated lipopeptide"].
 - Cell surface heterodimer, raft recruitment, Golgi trafficking:
-  [PMID:16880211 "Our data show that TLR2 forms heterodimers with TLR1 and TLR6 and that these heterodimer pre-exist and are not induced by the ligand"];
-  [PMID:16880211 "Activation occurs at the cell surface, and the observed trafficking is independent of signaling"].
-- TIR domain: [PMID:11081518 "Here we report the crystal structures of the TIR domains of human TLR1 and TLR2"]; TLR1 BB-loop mutants reduce signaling [PMID:16893894 "in vitro functional studies involving TLR1 G676A and TLR1 G676L resulted in reduced PAM(3)CSK(4) mediated NF-kappaB activation"].
-- Phagosome recruitment: [PMID:11095740 "Finally, we show that TLR6, TLR2, and TLR1 are recruited to macrophage phagosomes"].
+  [source: PMID:16880211 "Our data show that TLR2 forms heterodimers with TLR1 and TLR6 and that these heterodimer pre-exist and are not induced by the ligand"];
+  [source: PMID:16880211 "Activation occurs at the cell surface, and the observed trafficking is independent of signaling"].
+- TIR domain: [source: PMID:11081518 "Here we report the crystal structures of the TIR domains of human TLR1 and TLR2"]; TLR1 BB-loop mutants reduce signaling [source: PMID:16893894 "in vitro functional studies involving TLR1 G676A and TLR1 G676L resulted in reduced PAM(3)CSK(4) mediated NF-kappaB activation"].
+- Phagosome recruitment: [source: PMID:11095740 "Finally, we show that TLR6, TLR2, and TLR1 are recruited to macrophage phagosomes"].
 
 ## Key curation decisions
 
@@ -48,6 +48,6 @@ the primary literature below and used only as background).
 ## 2026-11-19 ORGANELLES Golgi batch 4 (Golgi apparatus rows)
 
 - Rows: GO:0005794 IDA (PMID:16880211) and IEA (GO_REF:0000044, SL-0132). Both stay KEEP_AS_NON_CORE; reasons rewritten to record the check. No sub-compartment row. Neither row is is_active_in.
-- Source: Triantafilou et al. 2006, J Biol Chem, PMID:16880211, DOI 10.1074/jbc.M602794200. Abstract-only in the cache; no PMC copy (PMID-to-PMCID conversion returned none) and Europe PMC lists it as subscription required, so the full text and its Golgi marker or brefeldin A controls were not read. The abstract says ligand-recruited TLR2 clusters, including the TLR2:TLR1 (triacylated lipopeptide) heterodimer, "are targeted to the Golgi apparatus" and that the targeting "is ligand-specific" [PMID:16880211 "All TLR2 receptor clusters accumulate in lipid rafts and are targeted to the Golgi apparatus"].
+- Source: Triantafilou et al. 2006, J Biol Chem, PMID:16880211, DOI 10.1074/jbc.M602794200. Abstract-only in the cache; no PMC copy (PMID-to-PMCID conversion returned none) and Europe PMC lists it as subscription required, so the full text and its Golgi marker or brefeldin A controls were not read. The abstract says ligand-recruited TLR2 clusters, including the TLR2:TLR1 (triacylated lipopeptide) heterodimer, "are targeted to the Golgi apparatus" and that the targeting "is ligand-specific" [source: PMID:16880211 "All TLR2 receptor clusters accumulate in lipid rafts and are targeted to the Golgi apparatus"].
 - UniProt's Golgi item for TLR1 is tagged ECO:0000269 with the same paper; the IEA row maps it.
 - Call: curator deference for an unreadable direct-evidence source; the pool is ligand-driven and reached from the plasma membrane (retrograde kind), signalling starts at the cell surface, so non-core. MARK_AS_OVER_ANNOTATED would follow if the full text showed no Golgi marker. Same call as TLR6, which carries the same two rows from the same paper.

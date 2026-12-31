@@ -2,8 +2,8 @@
 
 ## Literature (own research, 2026-11-05)
 
-- [PMID:18178733 "The capped core of the wapR mutant was found to be truncated and lacked alpha-1,3-L-Rha."]; the alpha-1,3-L-Rha is where O antigen caps the core [PMID:18178733 "one form is capped with O antigen through an alpha-1,3-linked L-rhamnose (L-Rha)"]; hence [PMID:18178733 "The wapR mutant produced LPS lacking O antigen, and addition of wapR in trans complemented this defect."].
-- [PMID:22685285 "preferential expression of migA and wapR correlated with the levels of uncapped and O polysaccharide-capped core, respectively"].
+- [source: PMID:18178733 "The capped core of the wapR mutant was found to be truncated and lacked alpha-1,3-L-Rha."]; the alpha-1,3-L-Rha is where O antigen caps the core [source: PMID:18178733 "one form is capped with O antigen through an alpha-1,3-linked L-rhamnose (L-Rha)"]; hence [source: PMID:18178733 "The wapR mutant produced LPS lacking O antigen, and addition of wapR in trans complemented this defect."].
+- [source: PMID:22685285 "preferential expression of migA and wapR correlated with the levels of uncapped and O polysaccharide-capped core, respectively"].
 - All cached papers abstract-only; full text not retrievable this session.
 - O antigen biosynthetic process (IMP) is a downstream effect of the missing acceptor: REMOVE, PSEUDOCAP WRONG_TERM PROBABLE.
 

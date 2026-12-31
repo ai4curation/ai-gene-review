@@ -12,8 +12,7 @@ events.
 - KDM4D is a short KDM4/JMJD2 paralog that retains the JmjN/JmjC catalytic core
   but lacks the PHD and double-Tudor reader modules found in KDM4A-C.
 - Hillringhaus et al. assayed human KDM4A-E side by side and separated the clade:
-  [PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as substrates, whereas
-  KDM4D/E only accepted H3K9"]. KDM4D therefore keeps H3K9me2/me3 demethylation
+  [source: PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as substrates, whereas KDM4D/E only accepted H3K9"]. KDM4D therefore keeps H3K9me2/me3 demethylation
   and should not inherit H3K36 activity.
 - KDM4D is recruited to DNA double-strand breaks in a PARP1-dependent manner, and
   KDM4D depletion disrupts RAD51 and 53BP1 focus formation. That supports a

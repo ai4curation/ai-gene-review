@@ -8,7 +8,7 @@
 
 Key decisions:
 
-- Core: AIR-2 is the Aurora B catalytic subunit of the CPC [PMID:12707312 "AIR-2/ICP-1/CSC-1/BIR-1 form a robust complex"].
+- Core: AIR-2 is the Aurora B catalytic subunit of the CPC [source: PMID:12707312 "AIR-2/ICP-1/CSC-1/BIR-1 form a robust complex"].
   Direct in vitro substrates: REC-8, ICP-1, BMK-1, ZEN-4, TLK-1, KLP-7.
 - `protein kinase activity` rows -> MODIFY to protein serine/threonine kinase activity (already carried by IDA).
 - Bare `protein binding` rows: REMOVE, except the BMK-1 row (PMID:15548597) -> MODIFY to kinesin binding,

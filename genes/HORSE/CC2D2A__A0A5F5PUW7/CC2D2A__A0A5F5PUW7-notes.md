@@ -31,14 +31,11 @@ is an identical 1480-residue sub-sequence of this one. ProtNLM2 output was not c
 - The Compara IEA rows for transition zone, MKS complex, cilium assembly and TZ protein localization:
   ACCEPT. The donor is in the same subfamily, and the mouse data show that the protein does structural
   work (participation, not only necessity): it is a structural subunit of the MKS module, and it is on
-  the subdistal appendages that it builds [PMID:24947469 "We therefore conclude that CC2D2A is needed
-  for the assembly of SDA at mother centriole, for stable MT anchoring and docking of transport vesicles,
-  and for further elaboration of the transition zone."].
+  the subdistal appendages that it builds [source: PMID:24947469 "We therefore conclude that CC2D2A is needed for the assembly of SDA at mother centriole, for stable MT anchoring and docking of transport vesicles, and for further elaboration of the transition zone."].
 - MKS complex was not propagated by PAINT. That fits the evidence for complex membership, which is mammalian
   biochemistry (PMID:21725307, PMID:22179047), and it is still sound for a mammal-to-mammal SF7 transfer.
 - smoothened signaling pathway (IEA): KEEP_AS_NON_CORE. CC2D2A acts by gating ciliary entry of Smo
-  [PMID:21725307 "Smo displayed reduced ciliary localization in Tctn1−/− and Tctn2−/− MEFs treated with
-  the Hh pathway agonist SAG, an effect that was even stronger in Cc2d2a−/− MEFs"]. The same action is
+  [source: PMID:21725307 "Smo displayed reduced ciliary localization in Tctn1−/− and Tctn2−/− MEFs treated with the Hh pathway agonist SAG, an effect that was even stronger in Cc2d2a−/− MEFs"]. The same action is
   used on the human ortholog.
 - NEW (ISS): ciliary basal body (GO:0036064) and centriolar subdistal appendage (GO:0120103), from mouse
   immunogold and human RPE1 localization. GO:0120103 is not accepted in the core_functions `locations`

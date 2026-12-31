@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0016709 oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, NAD(P)H as one donor, and incorporation of one atom of oxygen
 - **Synonyms:** RIFMO activity (EXACT); Rox activity (NARROW)
 - **Cross-references:** EC:1.14.13.211; RHEA:58696 (NADPH); RHEA:58712 (NADH)
+- **Rhea and rhea2go (2026-12-14):** RHEA:58696 and RHEA:58712 are on 3 CARD entries each (all reviewed: two Rox, Iri), and Rox also carries RHEA:58676 and RHEA:58688 (rifamycin SV, NADPH and NADH). Neither rhea2go nor ec2go (EC 1.14.13.211) has a term for them; add the two rifamycin SV reactions as narrowMatch xrefs.
 - **ARO terms that would map to it:** ARO:3000445 rifampin monooxygenase
 - **Example gene products:** UniProtKB:Q5YTV5 (Rox, Nocardia farcinica); UniProtKB:F2R776 (Rox, Streptomyces venezuelae); UniProtKB:P95598 (Iri, Rhodococcus equi)
 

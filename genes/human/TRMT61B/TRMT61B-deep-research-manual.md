@@ -1,0 +1,7 @@
+# Mitochondrial RNA substrates of human TRMT61B
+
+Chujo and Suzuki identified TRMT61B as the enzyme responsible for N1-methyladenosine at position 58 in mitochondrial tRNAs for Leu(UUR), Lys and Ser(UCN). Recombinant protein reconstituted the Leu(UUR) tRNA reaction with S-adenosylmethionine. The mitochondrial enzyme forms a homo-oligomer. The human nuclear enzyme contains TRMT61A and TRMT6. Both assemblies fit the GO definition of a tRNA (m1A) methyltransferase complex, which allows different subunit compositions. [Chujo and Suzuki, 2012](https://pubmed.ncbi.nlm.nih.gov/23097428/)
+
+TRMT61B also forms m1A947 in human mitochondrial 16S rRNA. This provides independent evidence that two different classes of RNA are physiological substrates. The similarly named GO:0106142 specifies A645 of 25S rRNA in its definition. The rRNA (adenine) methyltransferase term matches the human result. [Bar-Yaacov et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27631568/)
+
+Li and colleagues reported TRMT61B-sensitive methylation of mitochondrial mRNA and impaired translation. Safra and colleagues detected one mitochondrial ND5 mRNA site and attributed it to TRMT10C. The two studies do not establish that every proposed Reactome mRNA site is normally occupied by a TRMT61B product. Perturbation evidence for mRNA methylation and evidence about the endogenous sites are recorded separately. [Li et al., 2017](https://pubmed.ncbi.nlm.nih.gov/29107537/) · [Safra et al., 2017](https://pubmed.ncbi.nlm.nih.gov/29072297/)

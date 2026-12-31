@@ -6,14 +6,10 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 
 - VreI is the ECF sigma of the PUMA3 CSS system with VreA (PA0674, periplasmic
   receptor-like) and VreR (PA0676, sigma factor regulator) [PMID:19730690, full text].
-- Overexpression induces the regulon [PMID:19730690 "overexpression of vreI upregulates 30
-  genes"], including the Hxc type II secretion system, a two-partner secretion system and
+- Overexpression induces the regulon [source: PMID:19730690 "overexpression of vreI upregulates 30 genes"], including the Hxc type II secretion system, a two-partner secretion system and
   exbBD homologues.
-- VreR is both required for VreI activity and inhibitory [PMID:19730690 "In conclusion,
-  VreR is an anti-sigma regulator for VreI that is both required for the function of VreI
-  and inhibits its activity under non-inducing conditions."].
-- VreI is in the cytosolic fraction unless VreR tethers it [PMID:19730690 "VreI is
-  associated to the membrane through the VreR sigma factor regulator"].
+- VreR is both required for VreI activity and inhibitory [source: PMID:19730690 "In conclusion, VreR is an anti-sigma regulator for VreI that is both required for the function of VreI and inhibits its activity under non-inducing conditions."].
+- VreI is in the cytosolic fraction unless VreR tethers it [source: PMID:19730690 "VreI is associated to the membrane through the VreR sigma factor regulator"].
 - PUMA3 regulates virulence in zebrafish embryos [PMID:19730690]. The Chevalier et al.
   review calls it "the unorthodox σVreI involved in the expression of virulence"
   [PMID:29729420].

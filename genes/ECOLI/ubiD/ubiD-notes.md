@@ -5,12 +5,9 @@
   (PMID:4897112, PMID:782527, PMID:28057757), PMID:18304323 and the PTHR30108 PAINT file.
 
 ## Findings
-- ubiD mutant extracts lack the activity [PMID:4897112 "Cell extracts from the mutant strain carrying the
-  ubiD(-) allele lack 3-octaprenyl-4-hydroxybenzoate decarboxylase activity."]
-- Native activity partly soluble, phospholipid/Mn2+ stimulated [PMID:782527 "a considerable proportion of the
-  carboxylyase activity could be separated from the membrane fraction"].
-- Recombinant UbiD needs reconstitution with reduced prFMN [PMID:28057757 "Formation of holoUbiD requires
-  reconstitution in vitro of the apoUbiD with reduced prFMN."]; no turnover detected with tested substrates and
+- ubiD mutant extracts lack the activity [source: PMID:4897112 "Cell extracts from the mutant strain carrying the ubiD(-) allele lack 3-octaprenyl-4-hydroxybenzoate decarboxylase activity."]
+- Native activity partly soluble, phospholipid/Mn2+ stimulated [source: PMID:782527 "a considerable proportion of the carboxylyase activity could be separated from the membrane fraction"].
+- Recombinant UbiD needs reconstitution with reduced prFMN [source: PMID:28057757 "Formation of holoUbiD requires reconstitution in vitro of the apoUbiD with reduced prFMN."]; no turnover detected with tested substrates and
   the structure suggests a possible non-prenylated substrate (open question, noted in reference_review).
 
 ## Decisions

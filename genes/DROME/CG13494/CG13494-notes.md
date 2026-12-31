@@ -45,7 +45,7 @@ ProtNLM2 output was not consulted for this section.
 - Q8MZA7 is the only UniProt entry for FlyBase FBgn0034671 (UniProt REST `xref:flybase-FBgn0034671` returns Q8MZA7 alone, 120 aa, unreviewed). Q9W2B6 is a merged secondary accession. The benchmark accession is therefore the canonical full-length product: not an isoform, fragment or alternative gene model. OMA records it as the main isoform (transcript FBtr0071733).
 
 ### Literature
-- No gene-specific publication. The falcon deep research ran exact searches for CG13494, FBgn0034671, Q8MZA7, AT17606p and AAM29281.1 and found none [file:DROME/CG13494/CG13494-deep-research-falcon.md "found **no gene-specific mechanistic paper or exact mention**"].
+- No gene-specific publication. The falcon deep research ran exact searches for CG13494, FBgn0034671, Q8MZA7, AT17606p and AAM29281.1 and found none [source: file:DROME/CG13494/CG13494-deep-research-falcon.md "found **no gene-specific mechanistic paper or exact mention**"].
 - UniProt Bgee line: "Expressed in mid-late elongation-stage spermatid (Drosophila) in testis and 21 other cell types or tissues" (a high-throughput expression summary, not functional evidence).
 
 ### Sequence and evolution (new analysis: CG13494-bioinformatics/analyze_rereview.py, RESULTS-rereview.md, results-rereview.json)

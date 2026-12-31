@@ -12,10 +12,7 @@
 - The reviewed GO-CAM `gomodel:65d7e4ac00001363` is aligned with the SMDT1
   review: EMRE is a single-pass mitochondrial inner-membrane MCU pore auxiliary
   subunit whose transmembrane helix activates the pore and whose acidic
-  intermembrane-space tail connects MCU to MICU gatekeepers [PMID:24231807,
-  "EMRE was required for the interaction of MCU with MICU1 and MICU2";
-  PMID:27099988, "EMRE supports Ca2+ transport by using its TMH to bind to MCU
-  through its first TMH"].
+  intermembrane-space tail connects MCU to MICU gatekeepers [source: PMID:24231807 "EMRE was required for the interaction of MCU with MICU1 and MICU2"] [source: PMID:27099988 "EMRE supports Ca2+ transport by using its TMH to bind to MCU through its first TMH"].
 - The same GO-CAM has the same upstream citation defect as the seeded GOA row:
   its SMDT1 activity cites PMID:22925203 for calcium import, but that paper is
   about mouse Pde8b behavior. The SMDT1 review records the UniProt GOA row as a

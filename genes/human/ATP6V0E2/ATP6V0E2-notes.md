@@ -3,27 +3,27 @@
 ## Identity
 - Human gene ATP6V0E2 (synonyms ATP6V0E2L, C7orf32), HGNC:21723, chromosome 7.
 - Encodes "V-type proton ATPase subunit e 2" (e2), an 81-aa, ~9.2 kDa integral membrane protein.
-- [UniProt "RecName: Full=V-type proton ATPase subunit e 2; Short=V-ATPase subunit e 2; AltName: Full=Lysosomal 9 kDa H(+)-transporting ATPase V0 subunit e2"].
+- [source: file:human/ATP6V0E2/ATP6V0E2-uniprot.txt "RecName: Full=V-type proton ATPase subunit e 2; Short=V-ATPase subunit e 2; AltName: Full=Lysosomal 9 kDa H(+)-transporting ATPase V0 subunit e2"] (UniProt).
 
 ## Function / complex
 - It is one of two e-subunit forms (e1 = ATP6V0E1; e2 = ATP6V0E2) of the V0 membrane sector of the vacuolar H+-ATPase (V-ATPase).
 - V-ATPase is a two-sector rotary pump: peripheral V1 hydrolyzes ATP, membrane-integral V0 translocates protons.
-  [UniProt "Subunit of the V0 complex of vacuolar(H+)-ATPase (V-ATPase), a multisubunit enzyme composed of a peripheral complex (V1) that hydrolyzes ATP and a membrane integral complex (V0) that translocates protons"].
+  [source: file:human/ATP6V0E2/ATP6V0E2-uniprot.txt "Subunit of the V0 complex of vacuolar(H+)-ATPase (V-ATPase), a multisubunit enzyme composed of a peripheral complex (V1) that hydrolyzes ATP and a membrane integral complex (V0) that translocates protons"] (UniProt).
 - The V0 sector includes "the proton transport subunit a, a ring of proteolipid subunits c9c'', rotary subunit d, subunits e and f, and the accessory subunits ATP6AP1/Ac45 and ATP6AP2/PRR" [UniProt SUBUNIT].
 - V-ATPase "is responsible for acidifying and maintaining the pH of intracellular compartments and in some cell types, is targeted to the plasma membrane, where it is responsible for acidifying the extracellular environment" [UniProt FUNCTION].
 - Belongs to the V-ATPase e1/e2 subunit family [UniProt SIMILARITY].
 
 ## Evidence that e2 is functionally essential for the pump
 - PMID:17350184 cloned ATP6V0E2 and tested it functionally by yeast complementation:
-  [PMID:17350184 "We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
+  [source: PMID:17350184 "We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
   This is the basis for the IGI annotations to GO:0046961 (proton-transporting ATPase activity, rotational mechanism) and GO:1902600 (proton transmembrane transport), with WITH=UniProtKB:Q3E7B6 (yeast/ortholog e-subunit).
 - The same paper notes the gene has a restricted tissue distribution distinct from the ubiquitous e1:
-  [PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain."]
-- UniProt TISSUE SPECIFICITY: [UniProt "Isoform 1 is expressed at high levels in heart, brain and kidney and also detected in inner ear epithelium, vestibule, testis, epididymis and bladder."]
+  [source: PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain."]
+- UniProt TISSUE SPECIFICITY: [source: file:human/ATP6V0E2/ATP6V0E2-uniprot.txt "Isoform 1 is expressed at high levels in heart, brain and kidney and also detected in inner ear epithelium, vestibule, testis, epididymis and bladder."] (UniProt)
 
 ## Localization
 - UniProt SUBCELLULAR LOCATION: Membrane; Multi-pass membrane protein. Cytoplasmic vesicle, clathrin-coated vesicle membrane (by similarity to Q5EB76). Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane (by similarity to Q5EB76).
-  [UniProt "SUBCELLULAR LOCATION: Membrane {ECO:0000255}; Multi-pass membrane protein {ECO:0000255}. Cytoplasmic vesicle, clathrin-coated vesicle membrane {ECO:0000250|UniProtKB:Q5EB76}"].
+  [source: file:human/ATP6V0E2/ATP6V0E2-uniprot.txt "SUBCELLULAR LOCATION: Membrane {ECO:0000255}; Multi-pass membrane protein {ECO:0000255}. Cytoplasmic vesicle, clathrin-coated vesicle membrane {ECO:0000250|UniProtKB:Q5EB76}"] (UniProt).
 - Topology: two transmembrane helices (8-28, 36-56), N-terminus lumenal, C-terminus lumenal [UniProt FT TRANSMEM/TOPO_DOM]. (Note: UniProt "Multi-pass" but the chain shows 2 TM helices.)
 - Reactome places the V-ATPase (and thus this subunit) on lysosomal membrane, endosome membrane, and phagocytic (phagosome) membrane in the context of organelle acidification reactions and mTORC1/amino-acid-sensing reactions. These are TAS pathway-context annotations transferred to the whole complex.
 

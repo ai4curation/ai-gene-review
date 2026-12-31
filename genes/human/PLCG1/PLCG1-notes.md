@@ -9,19 +9,19 @@ gene-centric; PLCG1 is a general RTK / immune-receptor effector.
 ### Core biology (with provenance)
 
 - Catalytic activity: PIP2 -> IP3 + DAG.
-  [PMID:37422272 "PLCG1 encodes phospholipase C (PLC) γ1, an enzyme activated by receptor and non-receptor tyrosine kinases and hydrolyzes phosphatidylinositol 4,5-bisphosphate (PIP2) to produce critical second messengers, including diacylglycerol (DAG) and inositol-1,4,5-trisphosphate (IP3)"]
+  [source: PMID:37422272 "PLCG1 encodes phospholipase C (PLC) γ1, an enzyme activated by receptor and non-receptor tyrosine kinases and hydrolyzes phosphatidylinositol 4,5-bisphosphate (PIP2) to produce critical second messengers, including diacylglycerol (DAG) and inositol-1,4,5-trisphosphate (IP3)"]
 - Human GoF variant S1021F raises IP3 and Ca2+ flux in T cells.
-  [PMID:37422272 "The PLCγ1 S1021F mutant showed increased production of intracellular IP3 after anti-CD3 stimulation, as measured by IP-one ELISA"]
+  [source: PMID:37422272 "The PLCγ1 S1021F mutant showed increased production of intracellular IP3 after anti-CD3 stimulation, as measured by IP-one ELISA"]
 - FGFR docking at pY766.
-  [PMID:1379697 "a fibroblast growth factor (FGF) receptor with a single point mutation at residue 766 replacing tyrosine with phenylalanine fails to associate with PLC gamma in response to FGF"]
-  [PMID:23063561 "the requirement of a single phosphorylated tyrosine (pY766 for FGFR1) in the unstructured receptor C-terminal tail has been shown to be necessary and sufficient for the recruitment of PLCγ isoforms"]
-  [PMID:1656221 "A tyrosine-phosphorylated carboxy-terminal peptide of the fibroblast growth factor receptor (Flg) is a binding site for the SH2 domain of phospholipase C-gamma 1."]
+  [source: PMID:1379697 "a fibroblast growth factor (FGF) receptor with a single point mutation at residue 766 replacing tyrosine with phenylalanine fails to associate with PLC gamma in response to FGF"]
+  [source: PMID:23063561 "the requirement of a single phosphorylated tyrosine (pY766 for FGFR1) in the unstructured receptor C-terminal tail has been shown to be necessary and sufficient for the recruitment of PLCγ isoforms"]
+  "A tyrosine-phosphorylated carboxy-terminal peptide of the fibroblast growth factor receptor (Flg) is a binding site for the SH2 domain of phospholipase C-gamma 1." (PMID:1656221)
 - SH2-dependent membrane translocation, colocalisation with EGFR and PIP2 in ruffles.
-  [PMID:11331309 "The translocation of PLC gamma to the plasma membrane required the functional Src homology 2 domains"]
+  [source: PMID:11331309 "The translocation of PLC gamma to the plasma membrane required the functional Src homology 2 domains"]
 - T cells: SH2 binding to phosphorylated LAT.
-  [PMID:10811803 "Upon T cell activation, LAT becomes highly phosphorylated on tyrosine residues, and Grb2, Gads, and phospholipase C (PLC)-gamma1 bind LAT via Src homology-2 domains."]
+  [source: PMID:10811803 "Upon T cell activation, LAT becomes highly phosphorylated on tyrosine residues, and Grb2, Gads, and phospholipase C (PLC)-gamma1 bind LAT via Src homology-2 domains."]
 - Lipase-independent functions reported (mitogenesis).
-  [PMID:20510673 "These data suggest that PLC-gamma1 is required for EGFR-induced SCC cell mitogenesis and the mitogenic function of PLC-gamma1 is independent of its lipase activity."]
+  [source: PMID:20510673 "These data suggest that PLC-gamma1 is required for EGFR-induced SCC cell mitogenesis and the mitogenic function of PLC-gamma1 is independent of its lipase activity."]
 
 ### Decisions
 
@@ -32,7 +32,7 @@ gene-centric; PLCG1 is a general RTK / immune-receptor effector.
 - GO:0004629 (C-type glycerophospholipase) -> MODIFY to GO:0004435 (assays measure IP3 from PIP2).
 - GO:0008180 COP9 signalosome (IDA, PMID:22561606): REMOVE. The Tespa1 abstract speaks of the
   "TCR signalosome"; PLCG1 is not a CSN subunit. Looks like a lexical mis-mapping.
-  [PMID:22561606 "Tespa1 associated with the TCR signaling components PLC-γ1 and Grb2"]
+  [source: PMID:22561606 "Tespa1 associated with the TCR signaling components PLC-γ1 and Grb2"]
 - GO:0140324 lysophospholipase C (ISS from rat): MARK_AS_OVER_ANNOTATED, no human evidence.
 - GO:2000353 positive regulation of endothelial apoptosis (miRNA study, abstract-only):
   MARK_AS_OVER_ANNOTATED. GO:0002862 (Reactome FCGR3A-IL10): MARK_AS_OVER_ANNOTATED.
@@ -71,13 +71,13 @@ The original notes from that review follow.
 - `just deep-research-falcon human PLCG1 --fallback perplexity-lite` launched in parallel. Status recorded at end of this entry.
 
 ### Biology summary (with provenance)
-- Core catalytic activity: PIP2 -> IP3 + DAG. [PMID:37422272 "hydrolyzes phosphatidylinositol 4,5-bisphosphate (PIP2) to produce critical second messengers, including diacylglycerol (DAG) and inositol-1,4,5-trisphosphate (IP3)"]
-- Human germline S1021F gain-of-function variant increases IP3 and Ca2+ release and causes immune dysregulation. [PMID:37422272 "We demonstrated that the S1021F variant is a gain-of-function variant, leading to increased inositol-1,4,5-trisphosphate production, intracellular Ca2+ release"]
-- RTK recruitment via SH2 domains: FGFR1 pY766 [PMID:1656221], PDGFRB pY1009/pY1021 [PMID:1396585], EGFR pY992/pY1068 [PMID:7993895]; SH2-dependent translocation to plasma membrane and ruffles [PMID:11331309 "The translocation of PLC gamma to the plasma membrane required the functional Src homology 2 domains"].
-- Autoinhibition release by nSH2/cSH2 coordination and Y783 phosphorylation in FGFR signalling [PMID:23063561 "In the context of fibroblast growth-factor receptor signaling, the coordinated involvement of nSH2 and cSH2 domains mediates efficient phosphorylation of PLCγ1"].
-- TCR: PLCG1 binds phospho-LAT by SH2 [PMID:10811803 "Grb2, Gads, and phospholipase C (PLC)-gamma1 bind LAT via Src homology-2 domains"]; ITK phosphorylates and activates it [PMID:28598420 "The subsequent recruitment of interleukin-2-induced tyrosine kinase (Itk) triggers the tyrosine phosphorylation and activation of PLC-γ1"]. SLP-76 Y173 is needed for PLCG1 phosphorylation in T and mast cells [PMID:21725281].
-- EGF-induced Ca2+ rise requires PLCG1 [PMID:22454520 "Downregulation of PLCγ1 also inhibited the EGF-mediated calcium increase in PC3"].
-- SH3 domain: binds proline-rich partners (TNK1, SLP-76, Sam68, WASP); reported Rac1 GEF activity in vitro [PMID:19264842 "PLC-gamma1 SH3 domain is actually a potent and specific Rac1 guanine nucleotide exchange factor in vitro"]. Treated as non-core.
+- Core catalytic activity: PIP2 -> IP3 + DAG. [source: PMID:37422272 "hydrolyzes phosphatidylinositol 4,5-bisphosphate (PIP2) to produce critical second messengers, including diacylglycerol (DAG) and inositol-1,4,5-trisphosphate (IP3)"]
+- Human germline S1021F gain-of-function variant increases IP3 and Ca2+ release and causes immune dysregulation. [source: PMID:37422272 "We demonstrated that the S1021F variant is a gain-of-function variant, leading to increased inositol-1,4,5-trisphosphate production, intracellular Ca2+ release"]
+- RTK recruitment via SH2 domains: FGFR1 pY766 [PMID:1656221], PDGFRB pY1009/pY1021 [PMID:1396585], EGFR pY992/pY1068 [PMID:7993895]; SH2-dependent translocation to plasma membrane and ruffles [source: PMID:11331309 "The translocation of PLC gamma to the plasma membrane required the functional Src homology 2 domains"].
+- Autoinhibition release by nSH2/cSH2 coordination and Y783 phosphorylation in FGFR signalling [source: PMID:23063561 "In the context of fibroblast growth-factor receptor signaling, the coordinated involvement of nSH2 and cSH2 domains mediates efficient phosphorylation of PLCγ1"].
+- TCR: PLCG1 binds phospho-LAT by SH2 [source: PMID:10811803 "Grb2, Gads, and phospholipase C (PLC)-gamma1 bind LAT via Src homology-2 domains"]; ITK phosphorylates and activates it [source: PMID:28598420 "The subsequent recruitment of interleukin-2-induced tyrosine kinase (Itk) triggers the tyrosine phosphorylation and activation of PLC-γ1"]. SLP-76 Y173 is needed for PLCG1 phosphorylation in T and mast cells [PMID:21725281].
+- EGF-induced Ca2+ rise requires PLCG1 [source: PMID:22454520 "Downregulation of PLCγ1 also inhibited the EGF-mediated calcium increase in PC3"].
+- SH3 domain: binds proline-rich partners (TNK1, SLP-76, Sam68, WASP); reported Rac1 GEF activity in vitro [source: PMID:19264842 "PLC-gamma1 SH3 domain is actually a potent and specific Rac1 guanine nucleotide exchange factor in vitro"]. Treated as non-core.
 - Lipase-independent mitogenic role in SCC cells [PMID:20510673].
 
 ### Framing decision

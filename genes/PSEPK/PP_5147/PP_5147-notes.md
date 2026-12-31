@@ -15,8 +15,7 @@
   `PP_5147-bioinformatics/holpase_fingerprint.py` (output `FINGERPRINT.md`). The catalytic Asp
   residues above are HAD motif I and Mg2+ ligands, shared with phosphoserine phosphatases, so they do
   not separate the two reactions. Kinateder et al. 2024 did, by alanine scanning PA0335
-  [PMID:38284491 "Taken together, the residues D16 and D18 form a DxD motif, which is indicative for
-  a HolPase, whereas an ExI motif indicates a PSPase."]; Y47 is the third required residue, and Y57
+  [source: PMID:38284491 "Taken together, the residues D16 and D18 form a DxD motif, which is indicative for a HolPase, whereas an ExI motif indicates a PSPase."]; Y47 is the third required residue, and Y57
   and T113 support the call. PP_5147 carries all five. The paper scopes its conclusion to the PA0335
   cluster of its similarity network (edges at 45.8% identity); PP_5147 is 67.7% identical to PA0335,
   so it falls in that cluster without rebuilding the network.

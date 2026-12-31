@@ -20,35 +20,22 @@
 - 966-aa single-pass type I transmembrane protein: signal peptide 1-19, extracellular
   20-470, TM 471-491, cytoplasmic 492-966 with a protein kinase-like domain (656-966).
   PANTHER PTHR44535:SF1 (NEK9 subfamily). Maternal-effect sterile.
-- Pseudokinase: [PMID:11003841 "mes-1 encodes a receptor tyrosine kinase-like protein,
-  though it lacks several residues conserved in all kinases and therefore is predicted not
-  to have kinase activity."] UniProt DOMAIN: "The protein kinase domain is predicted to be
+- Pseudokinase: [source: PMID:11003841 "mes-1 encodes a receptor tyrosine kinase-like protein, though it lacks several residues conserved in all kinases and therefore is predicted not to have kinase activity."] UniProt DOMAIN: "The protein kinase domain is predicted to be
   catalytically inactive." Own check (RESULTS.md): the catalytic-loop Asp aligns to Arg832
   (loop reads HTRVTTLN), the DFG Asp to Asn860 (NFG), and there is no glycine-rich loop. No
   kinase assay has been reported.
 
 ## Germline asymmetric divisions (P2, P3)
 
-- [PMID:7555722 "mes-1 embryos display a premature and progressive loss of polarity in these
-  divisions"] [PMID:7555722 "As an apparent consequence of these defects, P4 is transformed
-  into a muscle precursor, like its somatic sister cell D, and generates up to 20 body muscle
-  cells instead of germ cells."]
-- [PMID:11003841 "MES-1 is present in four- to 24-cell embryos, where it is localized in a
-  crescent at the junction between the germline cell and its neighboring gut cell."]
-  [PMID:11003841 "during early stages of mitosis in P(2) and P(3), one centrosome is
-  positioned adjacent to the MES-1 crescent."]
-- PAR-2 orientation [PMID:20823070 "The PAR-2 localization during the asymmetric P2 and P3
-  divisions is controlled by extracellular signals via MES-1/SRC-1 signaling."]
-- GPR-1/2 asymmetry is in P2, not EMS [PMID:21903670 "We show that MES-1/Src signaling plays
-  an instructive role in P(2) for asymmetric GPR-1/2 localization and normal spindle
-  orientation."]
+- [source: PMID:7555722 "mes-1 embryos display a premature and progressive loss of polarity in these divisions"] [source: PMID:7555722 "As an apparent consequence of these defects, P4 is transformed into a muscle precursor, like its somatic sister cell D, and generates up to 20 body muscle cells instead of germ cells."]
+- [source: PMID:11003841 "MES-1 is present in four- to 24-cell embryos, where it is localized in a crescent at the junction between the germline cell and its neighboring gut cell."]
+  [source: PMID:11003841 "during early stages of mitosis in P(2) and P(3), one centrosome is positioned adjacent to the MES-1 crescent."]
+- PAR-2 orientation [source: PMID:20823070 "The PAR-2 localization during the asymmetric P2 and P3 divisions is controlled by extracellular signals via MES-1/SRC-1 signaling."]
+- GPR-1/2 asymmetry is in P2, not EMS [source: PMID:21903670 "We show that MES-1/Src signaling plays an instructive role in P(2) for asymmetric GPR-1/2 localization and normal spindle orientation."]
 
 ## P2/EMS signaling (EMS spindle orientation, endoderm)
 
-- [PMID:12110172 "two tyrosine kinase-related genes, src-1 and mes-1, are required for the
-  accumulation of phosphotyrosine between P2 and EMS."] [PMID:12110172 "src-1 and mes-1
-  mutants strongly enhance endoderm and EMS spindle rotation defects associated with Wnt
-  pathway mutants."]
+- [source: PMID:12110172 "two tyrosine kinase-related genes, src-1 and mes-1, are required for the accumulation of phosphotyrosine between P2 and EMS."] [source: PMID:12110172 "src-1 and mes-1 mutants strongly enhance endoderm and EMS spindle rotation defects associated with Wnt pathway mutants."]
 - Bei et al. full text (author PDF, read online): double mutants with Wnt pathway genes show
   "an endoderm to mesoderm transformation in the E cell lineage" and "a fully L/R division
   axis in EMS", which "appeared to result from a failure of the nascent mitotic apparatus to

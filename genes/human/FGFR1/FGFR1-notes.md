@@ -9,38 +9,23 @@ models FGFR1-4 as paralog variants of one receptor tyrosine kinase step.
 
 - Receptor tyrosine kinase for FGFs: "Tyrosine-protein kinase that acts as a cell-surface receptor
   for fibroblast growth factors" [file:human/FGFR1/FGFR1-uniprot.txt].
-- Ligand + HSPG induce dimerization and autophosphorylation: [PMID:15863030 "The binding of FGF and
-  HSPG to the extracellular ligand domain of FGFR induces receptor dimerization, activation and
-  autophosphorylation of multiple tyrosine residues in the cytoplasmic domain of the receptor molecule."]
-- Ordered trans-autophosphorylation; activation loop first: [PMID:19224897 "First-stage
-  autophosphorylation of an activation loop tyrosine leads to 50- to 100-fold stimulation of kinase
-  activity"]; asymmetric kinase dimer [PMID:20133753 "formation of an asymmetric dimer between
-  activated FGFR1 kinase domains is required for transphosphorylation of FGFR1 in FGF-stimulated cells"].
-- Y653/Y654 required for kinase activation [PMID:8622701 "autophosphorylation on tyrosines 653 and 654
-  is important for activation of tyrosine kinase activity of FGFR1"].
-- pY766 docks PLC-gamma1 [PMID:1656221 "Tyr-766 and its flanking sequences represent a major binding
-  site in FGFR for PLC-gamma"]; Y766F abolishes PtdIns hydrolysis but not mitogenesis [PMID:1379697].
-- FRS2 binds juxtamembrane region constitutively (non-pY motif) [PMID:9660748 "A juxtamembrane segment
-  of FGFR-1 and the phosphotyrosine-binding domain of SNTs are both necessary and sufficient for
-  interaction"].
+- Ligand + HSPG induce dimerization and autophosphorylation: [source: PMID:15863030 "The binding of FGF and HSPG to the extracellular ligand domain of FGFR induces receptor dimerization, activation and autophosphorylation of multiple tyrosine residues in the cytoplasmic domain of the receptor molecule."]
+- Ordered trans-autophosphorylation; activation loop first: [source: PMID:19224897 "First-stage autophosphorylation of an activation loop tyrosine leads to 50- to 100-fold stimulation of kinase activity"]; asymmetric kinase dimer [source: PMID:20133753 "formation of an asymmetric dimer between activated FGFR1 kinase domains is required for transphosphorylation of FGFR1 in FGF-stimulated cells"].
+- Y653/Y654 required for kinase activation [source: PMID:8622701 "autophosphorylation on tyrosines 653 and 654 is important for activation of tyrosine kinase activity of FGFR1"].
+- pY766 docks PLC-gamma1 [source: PMID:1656221 "Tyr-766 and its flanking sequences represent a major binding site in FGFR for PLC-gamma"]; Y766F abolishes PtdIns hydrolysis but not mitogenesis [PMID:1379697].
+- FRS2 binds juxtamembrane region constitutively (non-pY motif) [source: PMID:9660748 "A juxtamembrane segment of FGFR-1 and the phosphotyrosine-binding domain of SNTs are both necessary and sufficient for interaction"].
 - Heparin: 2:2:2 FGF:FGFR:heparin complex [PMID:11030354].
-- Ligand specificity by splice variant: [PMID:8663044 "FGF 1 is the only FGF that can activate all
-  FGF receptor splice variants"].
+- Ligand specificity by splice variant: [source: PMID:8663044 "FGF 1 is the only FGF that can activate all FGF receptor splice variants"].
 - Signal termination: ubiquitination and lysosomal sorting [PMID:18480409]; NEDD4-1 [PMID:21765395].
 
 ### Paralog-specific points relevant to the module
 
-- **FGF23 (endocrine) via FGFR1c + alpha-Klotho**: [PMID:19966287 "Fibroblast growth factor (FGF) 23
-  inhibits renal phosphate reabsorption by activating FGF receptor (FGFR) 1c in a Klotho-dependent
-  fashion."; "the soluble ectodomains of FGFR1c and Klotho are sufficient to form a ternary complex with
-  FGF23 in vitro."]. This supports the module's FGFR1c/Klotho FGF23 variant note.
-- **FGF21 via FGFR1c + beta-Klotho** (adipose): [PMID:17623664 "Both FGF19 and FGF21 can signal
-  through FGFR1-3 bound by betaKlotho and increase glucose uptake in adipocytes expressing FGFR1."].
+- **FGF23 (endocrine) via FGFR1c + alpha-Klotho**: [source: PMID:19966287 "Fibroblast growth factor (FGF) 23 inhibits renal phosphate reabsorption by activating FGF receptor (FGFR) 1c in a Klotho-dependent fashion."] [source: PMID:19966287 "the soluble ectodomains of FGFR1c and Klotho are sufficient to form a ternary complex with FGF23 in vitro."]. This supports the module's FGFR1c/Klotho FGF23 variant note.
+- **FGF21 via FGFR1c + beta-Klotho** (adipose): [source: PMID:17623664 "Both FGF19 and FGF21 can signal through FGFR1-3 bound by betaKlotho and increase glucose uptake in adipocytes expressing FGFR1."].
   Note this paper shows FGF19/21 can signal via FGFR1-3 with beta-Klotho, so FGF21 is not strictly
   FGFR1-exclusive at the biochemical level; FGFR1c predominance is a tissue-expression effect.
   Only FGF19 (not FGF21) signals efficiently through FGFR4.
-- **GnRH neuron development / Kallmann (KAL2)**: FGFR1-specific in humans [PMID:12627230 "loss-of-function
-  mutations in FGFR1 underlie KAL2"]; anosmin-1 (ANOS1/KAL1) binds FGFR1 with high affinity but FGFR2IIIc
+- **GnRH neuron development / Kallmann (KAL2)**: FGFR1-specific in humans [source: PMID:12627230 "loss-of-function mutations in FGFR1 underlie KAL2"]; anosmin-1 (ANOS1/KAL1) binds FGFR1 with high affinity but FGFR2IIIc
   weakly and FGFR3IIIc negligibly [PMID:19696444].
 - Pfeiffer P252R (FGFR1) is the paralogous counterpart of Apert P253R (FGFR2) and Muenke P250R (FGFR3),
   but ligand-specificity effects differ between paralogs [PMID:14613973].

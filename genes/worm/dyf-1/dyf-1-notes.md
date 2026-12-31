@@ -38,9 +38,7 @@ sensory neurons.
 - SIMILARITY: "Belongs to the TTC30/dfy-1/fleer family." [file:worm/dyf-1/dyf-1-uniprot.txt].
 - Orthologs: human TTC30A/TTC30B; zebrafish *fleer* (flr); *Chlamydomonas*/*Tetrahymena* IFT70.
   The zebrafish fleer paper cloned "a tetratricopeptide repeat protein homologous to the
-  Caenorhabditis elegans protein DYF1" [PMID:17761526 "Positional cloning flr identified a
-  tetratricopeptide repeat protein homologous to the Caenorhabditis elegans protein DYF1 that
-  was highly expressed in ciliated cells."].
+  Caenorhabditis elegans protein DYF1" [source: PMID:17761526 "Positional cloning flr identified a tetratricopeptide repeat protein homologous to the Caenorhabditis elegans protein DYF1 that was highly expressed in ciliated cells."].
 
 ## Core function 1 — OSM-3 kinesin-2 activator within anterograde IFT
 
@@ -49,13 +47,10 @@ built by two anterograde IFT motors — heterotrimeric kinesin-II (builds the mi
 segment) and homodimeric OSM-3 (extends the distal singlet segment) — which normally move the
 same IFT particles cooperatively. DYF-1 is the factor that couples OSM-3 to the IFT train:
 
-- [PMID:16049494 "A conserved ciliary protein, DYF-1, is specifically required for OSM-3 kinesin
-  to dock onto and move IFT particles"].
-- [PMID:16049494 "OSM-3 kinesin is inactive and intact IFT particles are moved by kinesin-II
-  alone in dyf-1 mutants"].
+- [source: PMID:16049494 "A conserved ciliary protein, DYF-1, is specifically required for OSM-3 kinesin to dock onto and move IFT particles"].
+- [source: PMID:16049494 "OSM-3 kinesin is inactive and intact IFT particles are moved by kinesin-II alone in dyf-1 mutants"].
 - Consequence: distal singlet segments fail to assemble, dye filling fails
-  [PMID:16049494 disruption phenotype: "Sensory neurons are unable to take up a fluorescent dye
-  from the media, a phenotype that is often associated with aberrant sensory cilia."].
+  [source: file:worm/dyf-1/dyf-1-uniprot.txt "Sensory neurons are unable to take up a fluorescent dye from the media, a phenotype that is often associated with aberrant sensory cilia."] (disruption phenotype) (PMID:16049494).
 
 The same study established DYF-1's ciliary localization and IFT behavior (basis of the
 axonemal-microtubule / cilium IDA localization annotations). UniProt FUNCTION synthesizes:
@@ -70,9 +65,7 @@ DYF-1 is a bona fide IFT complex B subunit, identified biochemically by mass spe
   [file:worm/dyf-1/dyf-1-uniprot.txt]; ComplexPortal CPX-1290 (IFT complex B).
 - Yi et al. 2017 (Curr Biol) identified DYF-1 in IFT-B by mass spectrometry and showed IFT-B is
   required for ciliary entry of the retrograde motor dynein-2:
-  [PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or
-  intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization, revealing
-  their important roles in ciliary entry of dynein-2."]. This is the NAS source (ComplexPortal)
+  [source: PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization, revealing their important roles in ciliary entry of dynein-2."]. This is the NAS source (ComplexPortal)
   for the cilium / IFT particle B / intraciliary transport / cilium-assembly annotations.
 
 As an IFT-B subunit DYF-1 localizes to the ciliary basal body (docking/loading zone) — IDA
@@ -82,13 +75,9 @@ localization to GO:0036064 ciliary basal body is from PMID:22922713 (a C. elegan
 
 The DYF-1/fleer family is required for cilia tubulin polyglutamylation, shown in zebrafish and
 confirmed directly in C. elegans dyf-1:
-- [PMID:17761526 "flr cilia showed a dramatic reduction in cilia polyglutamylated tubulin,
-  indicating that flr encodes a novel modulator of tubulin polyglutamylation."]
-- [PMID:17761526 "We also found that the C. elegans flr homologue, dyf-1, is also required for
-  tubulin polyglutamylation in sensory neuron cilia."]
-- Loss is accompanied by B-tubule ultrastructural defects [PMID:17761526 "flr cilia exhibited
-  ultrastructural defects in microtubule B-tubules, similar to axonemes that lack tubulin
-  posttranslational modifications (polyglutamylation or polyglycylation)."].
+- [source: PMID:17761526 "flr cilia showed a dramatic reduction in cilia polyglutamylated tubulin, indicating that flr encodes a novel modulator of tubulin polyglutamylation."]
+- [source: PMID:17761526 "We also found that the C. elegans flr homologue, dyf-1, is also required for tubulin polyglutamylation in sensory neuron cilia."]
+- Loss is accompanied by B-tubule ultrastructural defects [source: PMID:17761526 "flr cilia exhibited ultrastructural defects in microtubule B-tubules, similar to axonemes that lack tubulin posttranslational modifications (polyglutamylation or polyglycylation)."].
 
 Note: the GOA `protein polyglutamylation` (GO:0018095) IMP annotation is attributed to
 PMID:16049494 (Ou 2005), whose abstract is entirely about IFT-motor coordination and does not
@@ -112,8 +101,7 @@ PMID:17761526.
    the IFT-B core? No GO molecular-function term expresses "kinesin-2 docking/activation factor";
    the only informative MF available is `intraciliary transport particle B binding` (GO:0120170),
    which captures IFT-B membership, not the OSM-3-activation activity.
-   Provenance: [PMID:16049494 "DYF-1, is specifically required for OSM-3 kinesin to dock onto and
-   move IFT particles, because OSM-3 kinesin is inactive"] — establishes requirement, never a
+   Provenance: [source: PMID:16049494 "DYF-1, is specifically required for OSM-3 kinesin to dock onto and move IFT particles, because OSM-3 kinesin is inactive"] — establishes requirement, never a
    biochemical activity/interaction.
 
 2. **Cause vs consequence of the polyglutamylation defect.** Whether DYF-1/IFT70 promotes tubulin

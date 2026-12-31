@@ -8,7 +8,7 @@ synthesis from cached publications (`publications/PMID_*.md`) and PubMed searche
 
 - NF-YA2 = AtHAP2b, one of 10 Arabidopsis NF-YA subunits of the heterotrimeric
   CCAAT-binding NF-Y (HAP) complex. Isolated by functional complementation of a
-  yeast hap2 mutant [PMID:9662544 "Consequently, the clones P1, P3, and P5 were termed AtHAP2a, AtHAP2b,"];
+  yeast hap2 mutant [source: PMID:9662544 "Consequently, the clones P1, P3, and P5 were termed AtHAP2a, AtHAP2b,"];
   AtHAP2b "encodes a protein of 295 amino acids" [PMID:9662544], matching Q9M9X4 (295 aa, EMBL Y13721).
 - Complementation was specific for hap2: "the three clones were unable to rescue any of
   the other yeast mutants, indicating that they were not general transcriptional
@@ -31,15 +31,10 @@ synthesis from cached publications (`publications/PMID_*.md`) and PubMed searche
 ## Biological roles (all transcription-regulatory, via NF-Y complexes)
 
 1. Heat stress: NF-YA2/NF-YB3/DPB3-1 trimer co-activates DREB2A on the HsfA3 promoter in
-   protoplasts in a CCAAT-dependent manner [PMID:25490919 "The transactivation assay revealed
-   that a CCAAT box was necessary for HsfA3 promoter activation in protoplasts by the trimer
-   of NF-YA2, NF-YB3, and DPB3-1 in protoplasts"]. Constitutive NF-YA2 OE gives heat/freezing
-   tolerance [PMID:23118940 "Long-term expression of NF-YA2 confers tolerance to freezing and
-   heat."], but Rao et al. 2022 report NF-YA2 OE / miR169-resistant lines are heat-sensitive
+   protoplasts in a CCAAT-dependent manner [source: PMID:25490919 "The transactivation assay revealed that a CCAAT box was necessary for HsfA3 promoter activation in protoplasts by the trimer of NF-YA2, NF-YB3, and DPB3-1 in protoplasts"]. Constitutive NF-YA2 OE gives heat/freezing
+   tolerance [source: PMID:23118940 "Long-term expression of NF-YA2 confers tolerance to freezing and heat."], but Rao et al. 2022 report NF-YA2 OE / miR169-resistant lines are heat-sensitive
    and nf-ya2 mutants more tolerant [PMID:36050841, abstract]. Direction is context dependent.
-2. Flowering time: p35S:NF-YA2 flowers early and acts through FT [PMID:27977687 "These results
-   suggest that NF-YA2, like its NF-YB and NF-YC counterparts, regulates flowering by
-   controlling FT expression."]; Hou et al. find NF-YA2 regulates SOC1 [PMID:25105952]; Xu et
+2. Flowering time: p35S:NF-YA2 flowers early and acts through FT [source: PMID:27977687 "These results suggest that NF-YA2, like its NF-YB and NF-YC counterparts, regulates flowering by controlling FT expression."]; Hou et al. find NF-YA2 regulates SOC1 [PMID:25105952]; Xu et
    al. report the opposite (late flowering with miR169-resistant NF-YA2 OE, via FLC)
    [PMID:24336445, abstract].
 3. Leaf growth / auxin: NF-YA2 and NF-YA10 OE increase leaf size; ChIP shows binding to CCAAT
@@ -57,5 +52,5 @@ synthesis from cached publications (`publications/PMID_*.md`) and PubMed searche
 ## Expression
 
 Ubiquitous (PMID:9662544, PMID:11250072 via UniProt); strong vascular, SAM, young leaves
-[PMID:28469131 "NF-YA2 was expressed mainly in SAM, node and young leaves"].
+[source: PMID:28469131 "NF-YA2 was expressed mainly in SAM, node and young leaves"].
 Major post-transcriptional control by miR169 [PMID:23118940, PMID:24533947].

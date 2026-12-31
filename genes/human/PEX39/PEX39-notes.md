@@ -22,41 +22,26 @@ not used here as support for any annotation.
 ## What the 2025 paper establishes
 
 Headline claim:
-[PMID:40739340 "we show that PEX39, a previously uncharacterized protein, is a cytosolic
-peroxin that facilitates the import of PTS2-containing proteins by binding PEX7 and
-stabilizing its interaction with cargo proteins containing a PTS2."]
+[source: PMID:40739340 "we show that PEX39, a previously uncharacterized protein, is a cytosolic peroxin that facilitates the import of PTS2-containing proteins by binding PEX7 and stabilizing its interaction with cargo proteins containing a PTS2."]
 
 Localization (human, endogenous protein, cell fractionation):
-[PMID:40739340 "whereas cellular fractionation revealed that endogenous HsPEX39 is cytosolic"]
+[source: PMID:40739340 "whereas cellular fractionation revealed that endogenous HsPEX39 is cytosolic"]
 
 Loss-of-function phenotype in human cells (the basis of the IMP):
-[PMID:40739340 "Importantly, cellular fractionation revealed that HsPEX39 loss led to an
-accumulation of precursor PHYH in the cytosolic fraction and a decrease of mature PHYH in
-the organellar fraction, thus demonstrating impaired import of PTS2-containing proteins"]
+[source: PMID:40739340 "Importantly, cellular fractionation revealed that HsPEX39 loss led to an accumulation of precursor PHYH in the cytosolic fraction and a decrease of mature PHYH in the organellar fraction, thus demonstrating impaired import of PTS2-containing proteins"]
 
 Pathway selectivity — PTS2 and not PTS1:
-[PMID:40739340 "In contrast with the import of PTS2-containing proteins, recombinant HsPEX39
-had no effect on the import of PTS1-containing proteins in vitro, as assessed by import of
-the PTS1-containing protein SCP2"]
+[source: PMID:40739340 "In contrast with the import of PTS2-containing proteins, recombinant HsPEX39 had no effect on the import of PTS1-containing proteins in vitro, as assessed by import of the PTS1-containing protein SCP2"]
 
 Mechanism part 1, the clamp (in vitro native PAGE with recombinant proteins):
-[PMID:40739340 "Collectively, our data indicate that PEX39 stabilizes the interaction between
-PEX7 and PTS2-containing proteins, thereby providing a mechanism by which PEX39 facilitates
-the import of PTS2-containing proteins."]
-The KPWE motif is required: [PMID:40739340 "HsPEX39(4A) could not interact with PEX7 and
-failed to stabilize the interaction between PEX7 and the PTS2-containing protein PHYH"]
+[source: PMID:40739340 "Collectively, our data indicate that PEX39 stabilizes the interaction between PEX7 and PTS2-containing proteins, thereby providing a mechanism by which PEX39 facilitates the import of PTS2-containing proteins."]
+The KPWE motif is required: [source: PMID:40739340 "HsPEX39(4A) could not interact with PEX7 and failed to stabilize the interaction between PEX7 and the PTS2-containing protein PHYH"]
 
 Mechanism part 2, the handover to PEX13:
-[PMID:40739340 "PEX39 and PEX13, a peroxisomal membrane translocon protein, both possess an
-(R/K)PWE motif necessary for PEX7 binding."]
-[PMID:40739340 "These results suggest that PEX39 must dissociate from PEX7 to allow PEX7 to
-bind the N terminus of PEX13 at the peroxisome, a handover mechanism that would be
-facilitated if the PEX39–PEX7 interaction were labile."]
-[PMID:40739340 "Because of the labile nature of the PEX39–PEX7 interaction via the (R/K)PWE
-motif, PEX39 can now be exchanged with the PEX13 N terminus, which also contains a KPWE
-motif (steps 4 and 5), thus handing PEX7 over from PEX39 to PEX13."]
-[PMID:40739340 "Handover of PEX7 from PEX39 to PEX13 via these motifs provides a new paradigm
-for peroxisomal protein import and biogenesis."]
+[source: PMID:40739340 "PEX39 and PEX13, a peroxisomal membrane translocon protein, both possess an (R/K)PWE motif necessary for PEX7 binding."]
+[source: PMID:40739340 "These results suggest that PEX39 must dissociate from PEX7 to allow PEX7 to bind the N terminus of PEX13 at the peroxisome, a handover mechanism that would be facilitated if the PEX39–PEX7 interaction were labile."]
+[source: PMID:40739340 "Because of the labile nature of the PEX39–PEX7 interaction via the (R/K)PWE motif, PEX39 can now be exchanged with the PEX13 N terminus, which also contains a KPWE motif (steps 4 and 5), thus handing PEX7 over from PEX39 to PEX13."]
+[source: PMID:40739340 "Handover of PEX7 from PEX39 to PEX13 via these motifs provides a new paradigm for peroxisomal protein import and biogenesis."]
 
 ## The one point where GOA over-reaches
 
@@ -64,7 +49,7 @@ GOA carries `GO:0000268 peroxisome signal sequence receptor activity` (IDA, PMID
 The GO definition of that term is "Binding to a peroxisomal targeting sequence, a short
 stretch of amino acids found in a protein that acts as a signal to localize the protein to
 the peroxisome." The source paper explicitly reports the opposite for PEX39 in isolation:
-[PMID:40739340 "HsPEX39 could not complex with either PEX5 or PHYH alone, per native PAGE"]
+[source: PMID:40739340 "HsPEX39 could not complex with either PEX5 or PHYH alone, per native PAGE"]
 
 PEX39 therefore does not itself read the PTS2; it binds PEX7 (nanomolar, via its KPWE motif)
 and its N-terminal region then clamps the PEX7-cargo pair together. A direct PEX39-PTS2

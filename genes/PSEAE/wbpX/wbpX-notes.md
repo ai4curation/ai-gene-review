@@ -8,12 +8,12 @@ on 2026-11-05 (server errors), so no later literature could be retrieved.
 
 - WbpX is one of three alpha-D-rhamnosyltransferases that assemble the A-band (common
   polysaccharide antigen) D-rhamnan O-polysaccharide
-  [PMID:9680202 "The A-band polysaccharide is assembled by the alpha-D-rhamnosyltransferases, WbpX, WbpY and WbpZ."].
+  [source: PMID:9680202 "The A-band polysaccharide is assembled by the alpha-D-rhamnosyltransferases, WbpX, WbpY and WbpZ."].
 - Proposed role: alpha1-2 rhamnosyl transfer, processive and alternating with WbpY
-  [PMID:9680202 "WbpY and WbpX subsequently transfer two alpha1-->3 linked Rha residues and one alpha1-->2 linked Rha respectively"];
-  [PMID:9680202 "The last two transferases are predicted to be processive"].
+  [source: PMID:9680202 "WbpY and WbpX subsequently transfer two alpha1-->3 linked Rha residues and one alpha1-->2 linked Rha respectively"];
+  [source: PMID:9680202 "The last two transferases are predicted to be processive"].
 - Mutant phenotype: no A-band LPS, B-band unaffected
-  [PMID:9680202 "these mutants are unable to synthesize A-band LPS, while B-band synthesis is unaffected"].
+  [source: PMID:9680202 "these mutants are unable to synthesize A-band LPS, while B-band synthesis is unaffected"].
 - Domain: glycosyltransferase family 1 (Pfam PF00534, InterPro IPR001296), CDD GT4_MtfB-like.
 
 The linkage assignments in the paper are inferences from repeat-unit structure and gene
@@ -40,20 +40,15 @@ had to be wrong.
 The paper settles it against the `wbpX` reading. It is titled "Biosynthesis of the
 Pseudomonas aeruginosa common polysaccharide antigen by D-Rhamnosyltransferases
 WbpX and WbpY", its full text is cached, and it reports
-[PMID:35166992 "We demonstrated that these GTs are indeed D-RhaTs and catalyze the
-transfer of D-Rha from GDP-D-Rha to the reaction product of WbpZ."]. Both enzymes
+[source: PMID:35166992 "We demonstrated that these GTs are indeed D-RhaTs and catalyze the transfer of D-Rha from GDP-D-Rha to the reaction product of WbpZ."]. Both enzymes
 were expressed and assayed; each alone adds one D-Rha residue and together they
 build a polymer of at least eight
-[PMID:35166992 "While WbpX and WbpY transferred one D-Rha residue to the WbpZ
-product, the combination of WbpX and WbpY resulted in the synthesis of a D-Rhamnan
-polymer of at least 8 D-Rha residues."], with WbpX additionally extending the WbpY
-product [PMID:35166992 "Additionally, WbpX was observed to transfer several D-Rha
-residues to the WbpY product, as well as to a less natural acceptor substrate."].
+[source: PMID:35166992 "While WbpX and WbpY transferred one D-Rha residue to the WbpZ product, the combination of WbpX and WbpY resulted in the synthesis of a D-Rhamnan polymer of at least 8 D-Rha residues."], with WbpX additionally extending the WbpY
+product [source: PMID:35166992 "Additionally, WbpX was observed to transfer several D-Rha residues to the WbpY product, as well as to a less natural acceptor substrate."].
 
 What the earlier review echoed was the paper's own description of the *prior* state
 of the field, from its introduction
-[PMID:35166992 "WbpX and WbpY have not been biochemically characterized and the
-mechanisms by which D-Rha polymers are synthesized have yet to be understood."] —
+[source: PMID:35166992 "WbpX and WbpY have not been biochemically characterized and the mechanisms by which D-Rha polymers are synthesized have yet to be understood."] —
 true in 2021, not after this work.
 
 Consequences recorded in the review:
@@ -81,9 +76,7 @@ Three statements in this file contradicted the paper and were corrected with it:
   GDP-D-Rha directly, and reports the opposite mechanism: the WbpX/WbpY mixture
   synthesises D-Rha oligomers *non-processively*.
 - The core-function description said the alpha1-2 assignment "remains inferred …
-  rather than shown". It was shown: [PMID:35166992 "NMR analysis revealed that WbpX
-  synthesizes both α1-2 and α1-3 D-Rha linkages while WbpY synthesizes a single
-  D-Rhaα1-3 linkage."]. The open question is which linkage WbpX makes at each
+  rather than shown". It was shown: [source: PMID:35166992 "NMR analysis revealed that WbpX synthesizes both α1-2 and α1-3 D-Rha linkages while WbpY synthesizes a single D-Rhaα1-3 linkage."]. The open question is which linkage WbpX makes at each
   position of the native repeat, not whether any was demonstrated.
 - `suggested_questions` and `suggested_experiments` asked for the donor, linkage and
   processivity work this paper had already done. Both now ask what is actually open:
@@ -126,23 +119,16 @@ when, not a statement of current fact.
 *Processivity was overstated.* The paragraph above says the paper "reports the
 opposite mechanism: the WbpX/WbpY mixture synthesises D-Rha oligomers
 *non-processively*". The paper does report that, but hedges it in the same
-breath: [PMID:35166992 "WbpX and WbpY lack the QxxRW sequence found in processive
-enzymes [47] and therefore may act in a non-processive or partially processive
-mechanism."]. The review rows now carry the hedge; this note is where it was
+breath: [source: PMID:35166992 "WbpX and WbpY lack the QxxRW sequence found in processive enzymes [47] and therefore may act in a non-processive or partially processive mechanism."]. The review rows now carry the hedge; this note is where it was
 missing longest, because round 4 corrected the YAML and not the prose beside it.
 
 *The linkage NMR was not run on the lipid-analogue acceptor.* The entry above
 cites the α1-2/α1-3 result without saying which acceptor produced it. The
 transfer assays used the phenylundecyl-diphosphate analogue, but NMR of those
-products failed — [PMID:35166992 "However, the 2D NMR analysis showed that a
-complex mixture of compounds was present and the structures could not be
-resolved (data not shown)."] — and the linkage assignments come from a
+products failed — [source: PMID:35166992 "However, the 2D NMR analysis showed that a complex mixture of compounds was present and the structures could not be resolved (data not shown)."] — and the linkage assignments come from a
 large-scale synthesis on a benzyl D-rhamnoside acceptor, which the authors note
-[PMID:35166992 "It is interesting that the polymerization by WbpX was clearly
-facilitated by replacing the D-GlcNAcα-PP-Und moiety of the acceptor with a
-benzyl group that appeared to enhance the acceptor affinity."] and which may
-[PMID:35166992 "This sequence of WbpZ → WbpY → WbpX action may not be required
-when using a non-natural synthetic D-Rhaα-Bn acceptor."] bypass the native order
+[source: PMID:35166992 "It is interesting that the polymerization by WbpX was clearly facilitated by replacing the D-GlcNAcα-PP-Und moiety of the acceptor with a benzyl group that appeared to enhance the acceptor affinity."] and which may
+[source: PMID:35166992 "This sequence of WbpZ → WbpY → WbpX action may not be required when using a non-natural synthetic D-Rhaα-Bn acceptor."] bypass the native order
 of action. The `GO:0016758` term is unaffected either way, since it asserts
 hexosyl transfer and not a linkage.
 
@@ -153,12 +139,8 @@ named.
 
 **Substrate specificity, added in a later round.** The two enzymes differ in a
 way neither review recorded at first. WbpX is strictly specific for its sugar
-[PMID:35166992 "WbpX showed no transferase activity using any of the nucleotide
-sugars other than GDP-D-[3H]Rha, indicating that it is exclusively a D-RhaT."],
-while WbpY also transfers D-mannose [PMID:35166992 "In contrast, His6-WbpY had
-also significant D-ManT activity using GDP-[3H]Man which was 70% of the D-RhaT
-activity (Table 1)."] and is therefore [PMID:35166992 "WbpY is therefore a dual
-D-RhaT and D-ManT, similar to WbpZ."].
+[source: PMID:35166992 "WbpX showed no transferase activity using any of the nucleotide sugars other than GDP-D-[3H]Rha, indicating that it is exclusively a D-RhaT."],
+while WbpY also transfers D-mannose [source: PMID:35166992 "In contrast, His6-WbpY had also significant D-ManT activity using GDP-[3H]Man which was 70% of the D-RhaT activity (Table 1)."] and is therefore [source: PMID:35166992 "WbpY is therefore a dual D-RhaT and D-ManT, similar to WbpZ."].
 
 So WbpX is bifunctional in *linkage* (α1-2 and α1-3) but monospecific in
 *sugar*, and WbpY is the reverse: one linkage, two sugars. That bears on the
@@ -179,18 +161,13 @@ separate the transfer assay from the linkage NMR did the separation for WbpX and
 then swept WbpY's result into the same clause, saying that "on that acceptor"
 WbpX forms both linkages "whereas WbpY forms only alpha1-3". WbpY's linkage NMR
 was not run on the benzyl acceptor at all: it used the lipid analogue
-[PMID:35166992 "To analyze the linkage(s) synthesized by WbpY, purified GST-WbpY
-elution fractions were pooled and used in 1000 × standard assays, using
-D-Rhaα1-3-D-GlcNAcα-PP-PhU acceptor substrate"], giving [PMID:35166992 "Thus
-WbpY is a monofunctional α1,3-D-RhaT."]. The benzyl acceptor appears only in the
+[source: PMID:35166992 "To analyze the linkage(s) synthesized by WbpY, purified GST-WbpY elution fractions were pooled and used in 1000 × standard assays, using D-Rhaα1-3-D-GlcNAcα-PP-PhU acceptor substrate"], giving [source: PMID:35166992 "Thus WbpY is a monofunctional α1,3-D-RhaT."]. The benzyl acceptor appears only in the
 WbpX experiment. So the sentence written to stop two experiments being read as
 one did exactly that for a third.
 
 The same clause also left "it adds several residues in sequence" dangling off
-WbpY, which adds one [PMID:35166992 "The spectra indicated that WbpY transferred
-a single D-Rha residue in α1-3 linkage"]; the multi-residue result is WbpX's
-[PMID:35166992 "indicating that WbpX added multiple residues to D-Rhaα-Bn
-acceptor substrate"]. As written it asserted the opposite of this review's own
+WbpY, which adds one [source: PMID:35166992 "The spectra indicated that WbpY transferred a single D-Rha residue in α1-3 linkage"]; the multi-residue result is WbpX's
+[source: PMID:35166992 "indicating that WbpX added multiple residues to D-Rhaα-Bn acceptor substrate"]. As written it asserted the opposite of this review's own
 finding a few lines above.
 
 Both are corrected in the description, which now states each enzyme's result
@@ -200,16 +177,11 @@ with the acceptor that produced it.
 specificity says "no D-mannose appears in the CPA repeat, so what it does in vivo
 is unknown". The *repeat* is pure D-rhamnan, so that sentence is literally
 accurate, but it was written on the broader premise that CPA contains no
-D-mannose at all, and the paper says otherwise: [PMID:35166992 "CPA from various
-PA strains is essentially a D-rhamnan but has been shown to contain a small
-amount of D-Man as well as other monosaccharides including xylose and ribose"].
+D-mannose at all, and the paper says otherwise: [source: PMID:35166992 "CPA from various PA strains is essentially a D-rhamnan but has been shown to contain a small amount of D-Man as well as other monosaccharides including xylose and ribose"].
 
 The paper also goes some way to answering the question that premise generated.
-WbpY is judged [PMID:35166992 "WbpY could transfer a single D-Man but due its
-restricted acceptor specificity it is not likely to build a D-Man polymer."], and
-the purity of the polymer is attributed to WbpX alone: [PMID:35166992 "The
-relatively high purity of CPA is clearly due to the polymerizing activity of WbpX
-that exclusively utilizes GDP-D-Rha as donor."]. So the minor D-mannose in CPA
+WbpY is judged [source: PMID:35166992 "WbpY could transfer a single D-Man but due its restricted acceptor specificity it is not likely to build a D-Man polymer."], and
+the purity of the polymer is attributed to WbpX alone: [source: PMID:35166992 "The relatively high purity of CPA is clearly due to the polymerizing activity of WbpX that exclusively utilizes GDP-D-Rha as donor."]. So the minor D-mannose in CPA
 would be single residues rather than stretches, which fits WbpY as a possible
 source without showing it is one. The wbpY question is sharpened accordingly, and
 WbpX's exclusivity is now recorded as the reason the polymer is as pure as it is
@@ -220,8 +192,7 @@ above scopes the α1-2/α1-3 **linkage** assignment to the benzyl acceptor, whic
 is right. It does not scope WbpX's sequential multi-residue addition, and the
 review's description had been reading it that way. The paper shows that result
 on the near-native acceptor: given the isolated WbpY product on
-phenylundecyl-diphosphate, [PMID:35166992 "Four different products resulted,
-showing the sequential addition of 4 D-Rha residues"]. That is the evidence
+phenylundecyl-diphosphate, [source: PMID:35166992 "Four different products resulted, showing the sequential addition of 4 D-Rha residues"]. That is the evidence
 behind reading WbpX as the chain-extending enzyme of the pair, so confining it
 to the artificial acceptor would have undercut the review's own position. Only
 the linkage resolution depends on the benzyl acceptor.
@@ -229,12 +200,8 @@ the linkage resolution depends on the benzyl acceptor.
 *Domain count does not predict linkage repertoire here (2026-11-17).* Both
 reviews have said since an early round that WbpX forms two linkages "despite
 carrying only one predicted glycosyltransferase domain", and neither cited the
-sentence that says so. It is [PMID:35166992 "WbdA has 2 or 3 GT domains while
-WbpX has only one predicted GT domain that appears to add several D-Rha residues
-in sequence and also alternate between creating α1-2 and α1-3 linkages."]. The
-other half of the contrast is the sentence immediately after it: [PMID:35166992
-"Thus, WbpX may have a flexible and dynamic catalytic site while WbpY only
-synthesizes the α1-3 linkage although it has 2 proposed GT domains."]. So WbpX
+sentence that says so. It is [source: PMID:35166992 "WbdA has 2 or 3 GT domains while WbpX has only one predicted GT domain that appears to add several D-Rha residues in sequence and also alternate between creating α1-2 and α1-3 linkages."]. The
+other half of the contrast is the sentence immediately after it: [source: PMID:35166992 "Thus, WbpX may have a flexible and dynamic catalytic site while WbpY only synthesizes the α1-3 linkage although it has 2 proposed GT domains."]. So WbpX
 does more with one domain and WbpY less with two, which is the reason the 1998
 proposal that WbpY contributes two of the three repeat residues cannot be
 inferred from its domain architecture. That proposal is recorded as DISPUTED on

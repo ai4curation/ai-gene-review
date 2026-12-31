@@ -11,15 +11,15 @@ Context: KASH partner of UNC-84; reviewed for `modules/linc_complex.yaml` (KASH 
 - UniProt carries no PANTHER family and no KASH InterPro/Pfam match (IPR012315/PF10541 absent);
   only UNC-83-specific Pfam domains (PF29142 UNC83_N, PF29152 middle bundle, PF29149 four bundle).
   The KASH peptide is short and divergent, lacking the conserved cysteine
-  [file:worm/unc-83/unc-83-deep-research-falcon.md "The luminal KASH peptide is unusually short—approximately 18 residues—and lacks some features of longer canonical KASH domains, including the canonical cysteine used by some SUN–KASH pairs to form an intermolecular disulfide bond."].
+  [source: file:worm/unc-83/unc-83-deep-research-falcon.md "The luminal KASH peptide is unusually short—approximately 18 residues—and lacks some features of longer canonical KASH domains, including the canonical cysteine used by some SUN–KASH pairs to form an intermolecular disulfide bond."].
   So UNC-83 is not a nesprin homolog beyond the KASH tail; no PANTHER id is asserted.
 
 ### Function (with provenance)
-- KASH protein of the ONM, recruited by UNC-84 [PMID:16481402 "Caenorhabditis elegans UNC-83 was shown to localize to the outer nuclear membrane"].
-- Binds UNC-84 SUN domain [PMID:11748140 "UNC-83 interacted with the SUN domain of UNC-84 in vitro"].
-- Kinesin-1 cargo adaptor via KLC-2 [PMID:19605495 "UNC-83 interacts with and recruits KLC-2 to the nuclear envelope in a heterologous tissue culture system"].
-- Dynein regulators: NUD-2/LIS-1 and BICD-1/EGAL-1/DLC-1 [PMID:20005871 "Instead, UNC-83 interacted with two dynein-regulating complexes; one consisting of BICD-1, EGAL-1, and DLC-1, and a second that includes NUD-2 and LIS-1."].
-- Motor balance is cell-type specific: kinesin-1 major in hyp7 [PMID:20005871 "Kinesin-1 functions as the major force generator during nuclear migration"]; dynein major in P cells [PMID:27697906 "Finally, and in contrast to hyp7 nuclear migration, we found that cytoplasmic dynein was the primary motor for moving P-cell nuclei towards the minus ends of polarized microtubules."].
+- KASH protein of the ONM, recruited by UNC-84 [source: PMID:16481402 "Caenorhabditis elegans UNC-83 was shown to localize to the outer nuclear membrane"].
+- Binds UNC-84 SUN domain [source: PMID:11748140 "UNC-83 interacted with the SUN domain of UNC-84 in vitro"].
+- Kinesin-1 cargo adaptor via KLC-2 [source: PMID:19605495 "UNC-83 interacts with and recruits KLC-2 to the nuclear envelope in a heterologous tissue culture system"].
+- Dynein regulators: NUD-2/LIS-1 and BICD-1/EGAL-1/DLC-1 [source: PMID:20005871 "Instead, UNC-83 interacted with two dynein-regulating complexes; one consisting of BICD-1, EGAL-1, and DLC-1, and a second that includes NUD-2 and LIS-1."].
+- Motor balance is cell-type specific: kinesin-1 major in hyp7 [source: PMID:20005871 "Kinesin-1 functions as the major force generator during nuclear migration"]; dynein major in P cells [source: PMID:27697906 "Finally, and in contrast to hyp7 nuclear migration, we found that cytoplasmic dynein was the primary motor for moving P-cell nuclei towards the minus ends of polarized microtubules."].
 
 ### Decisions
 - protein binding: UNC-84 (x2) -> GO:0140444; KLC-2 -> GO:0019894 kinesin binding; DLC-1 -> GO:0045503;

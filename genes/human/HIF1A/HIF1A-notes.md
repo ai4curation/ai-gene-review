@@ -9,25 +9,21 @@ provider deep-research file.
 HIF1A encodes HIF-1alpha, the oxygen-regulated bHLH-PAS alpha subunit of the
 HIF-1 transcription factor. The cloning paper identified HIF1A and ARNT/HIF-1beta
 as bHLH-PAS proteins that dimerize in the hypoxia-inducible HIF-1 complex
-[PMID:7539918, "HIF-1 beta is a series of ARNT gene products, which can thus
-heterodimerize with either HIF-1 alpha or AHR"]. Earlier EPO-enhancer work showed
+[source: PMID:7539918 "HIF-1 beta is a series of ARNT gene products, which can thus heterodimerize with either HIF-1 alpha or AHR"]. Earlier EPO-enhancer work showed
 that HIF-1 binding sites are required for hypoxic induction of Pol II reporter
-transcription [PMID:8756616, "A HIF-1 binding site was demonstrated in the 47-bp
-hypoxia response element"].
+transcription [source: PMID:8756616 "A HIF-1 binding site was demonstrated in the 47-bp hypoxia response element"].
 
 The core HIF1A function is nuclear HIF-1 transcriptional activation at
 hypoxia-response elements, with p300/CBP coactivator recruitment. Kallio et al.
 showed that activation includes HIF-1alpha nuclear import and CBP/p300
-recruitment [PMID:9822602, "hypoxia-dependent nuclear import and activation
-(derepression) of the transactivation domain"], and Reactome records HIF-alpha
+recruitment [source: PMID:9822602 "hypoxia-dependent nuclear import and activation (derepression) of the transactivation domain"], and Reactome records HIF-alpha
 translocation, ARNT heterodimerization, and CBP/p300 recruitment as nuclear
 target-promoter events.
 
 HIF1A protein abundance is also the substrate side of a conserved oxygen-sensing
 turnover pathway. In oxygenated cells, prolyl hydroxylation enables pVHL
 recognition and VCB/VHL-CUL2 ubiquitin-ligase recruitment
-[PMID:12050673, "Capture of HIF-1 alpha by pVHL is regulated by hydroxylation of
-specific prolyl residues"]. I treated those VHL, DCNL1 and CUL2/neddylation rows
+[source: PMID:12050673 "Capture of HIF-1 alpha by pVHL is regulated by hydroxylation of specific prolyl residues"]. I treated those VHL, DCNL1 and CUL2/neddylation rows
 as important non-core turnover regulation rather than as independent core
 activities executed by HIF1A.
 

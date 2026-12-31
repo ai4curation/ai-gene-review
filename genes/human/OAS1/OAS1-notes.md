@@ -3,12 +3,11 @@
 OAS1 is the single-OAS-domain, dsRNA-activated 2-5A synthetase. Reviewed OAS1,
 OAS2 and OAS3 all keep GO:0001730, while OASL keeps the curated NOT row because
 its OAS-like domain binds dsRNA but does not synthesize 2-5A
-[PMID:9826176, "it was devoid of 2'-5'OAS activity typical of the"].
+[source: PMID:9826176 "it was devoid of 2'-5'OAS activity typical of the"].
 
 OAS1 has two major cellular forms. The p42 isoform remains diffuse, while p46 is
 prenylated and targeted to membranous SARS-CoV-2 replication organelles, where it
-blocks viral replication [PMID:34581622, "A prenylated dsRNA sensor protects
-against severe COVID-19."]. The broad `membrane` row is therefore true but kept
+blocks viral replication "A prenylated dsRNA sensor protects against severe COVID-19." (PMID:34581622). The broad `membrane` row is therefore true but kept
 as non-core beside the more central cytosolic and p46 endomembrane functions,
 whereas mitochondrial and nuclear fraction rows are retained as non-core pools.
 

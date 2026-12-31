@@ -62,6 +62,6 @@ The focused core-process correction passed independent scientific review and nor
 ## 2026-11-04 ORGANELLES ER batch 1 (endoplasmic reticulum rows)
 
 - Rows: GO:0005783 IDA PMID:23907667 and IEA GO_REF:0000044 (SL-0095), both located_in. No ER sub-compartment row.
-- Evidence: [PMID:22713462 "we also observed that ER stress induces endogenous BRSK2 to localize to the ER"]; [file:human/BRSK2/BRSK2-uniprot.txt "Localizes to the endoplasmic reticulum in response to stress caused by tunicamycin."]; [PMID:23907667 "Immunofluorescence demonstrated that BRSK2 and VCP/p97 were co-localized"] (abstract only; ER not named in the abstract, curator deferred to).
+- Evidence: [source: PMID:22713462 "we also observed that ER stress induces endogenous BRSK2 to localize to the ER"]; [source: file:human/BRSK2/BRSK2-uniprot.txt "Localizes to the endoplasmic reticulum in response to stress caused by tunicamycin."]; [source: PMID:23907667 "Immunofluorescence demonstrated that BRSK2 and VCP/p97 were co-localized"] (abstract only; ER not named in the abstract, curator deferred to).
 - BRSK2 is a soluble cytosolic kinase (no signal peptide, TM or retention motif): the ER pool is a stress-induced recruited pool on the cytosolic face, like recruited pools on mitochondria (TRAF3). Stays at root.
 - Outcome: both rows KEEP_AS_NON_CORE with ORGANELLES reasons and verbatim supporting_text added (the rows previously had reference ids without quotes). No NEW row.

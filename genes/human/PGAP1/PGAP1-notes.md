@@ -9,19 +9,19 @@ Human PGAP1 = **GPI inositol-deacylase** (Post-GPI Attachment to Proteins factor
 - PGAP1 removes the **acyl chain attached to the 2-OH of the inositol ring** of the GPI anchor
   **after** the GPI has been transferred en bloc to the protein by the transamidase — i.e. it acts in the
   **post-attachment remodeling** phase of GPI-anchored-protein (GPI-AP) biogenesis, in the ER.
-  [PMID:24784135 "PGAP1 is a deacylase that removes an acyl-chain from the inositol of GPI anchors in the endoplasmic reticulum immediately after attachment of GPI to proteins"]
-  [PMID:38167496 "Residing in the ER membrane, PGAP1 removes the inositol-linked acyl chain from nascent triacylated GPI-APs (dubbed GPI-AP3) to form the diacylated forms"]
+  [source: PMID:24784135 "PGAP1 is a deacylase that removes an acyl-chain from the inositol of GPI anchors in the endoplasmic reticulum immediately after attachment of GPI to proteins"]
+  [source: PMID:38167496 "Residing in the ER membrane, PGAP1 removes the inositol-linked acyl chain from nascent triacylated GPI-APs (dubbed GPI-AP3) to form the diacylated forms"]
 - This is the acyl group that was added earlier (during GPI synthesis) by PIGW; PGAP1 initiates remodeling,
   MPPE1/PGAP5 then removes an EtN-P side chain, then Golgi remodeling by PGAP3/PGAP2.
-  [PMID:24784135 "This remodeling starts in the ER by eliminating the acyl-chain linked to the inositol in the GPI-anchor by PGAP1"]
+  [source: PMID:24784135 "This remodeling starts in the ER by eliminating the acyl-chain linked to the inositol in the GPI-anchor by PGAP1"]
 - Deacylation is **required for efficient ER-to-Golgi transport** of GPI-APs (binding of the remodeled anchor
   to p24-family cargo receptors that load GPI-APs into COPII vesicles).
-  [PMID:38167496 "in mammalian cells, the deacylation by hPGAP1 is necessary for efficient ER export"]
-  [PMID:38167496 "the deacylation is required for binding with p24-family cargo receptors"]
+  [source: PMID:38167496 "in mammalian cells, the deacylation by hPGAP1 is necessary for efficient ER export"]
+  [source: PMID:38167496 "the deacylation is required for binding with p24-family cargo receptors"]
 - Reactome models the exact reaction (uPAR-acyl-GPI + H2O -> uPAR + long-chain fatty acid) in the ER and
   links it to efficient ER->Golgi transport [Reactome:R-HSA-162729; R-HSA-162791].
 - Catalysis: serine-hydrolase-type mechanism (structural/biochemical study of fungal ortholog).
-  [PMID:38167496 "serine hydrolase-type catalysis"]
+  [source: PMID:38167496 "serine hydrolase-type catalysis"]
 
 ## Enzyme classification / MF term
 
@@ -38,7 +38,7 @@ Human PGAP1 = **GPI inositol-deacylase** (Post-GPI Attachment to Proteins factor
 
 - ER / ER membrane; multi-pass membrane protein. GO:0005789 (ER membrane) supported by SubCell (IEA),
   ISS (from mouse Q765A7), and Reactome (TAS). GO:0005783 (ER) IBA also fine.
-  [UniProt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane ... Multi-pass membrane protein"]
+  [source: file:human/PGAP1/PGAP1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane ... Multi-pass membrane protein"] (UniProt)
 
 ## Disease
 
@@ -47,7 +47,7 @@ Human PGAP1 = **GPI inositol-deacylase** (Post-GPI Attachment to Proteins factor
   MIM:615802) — global developmental delay, impaired intellectual development, hypotonia/spasticity,
   epilepsy, brain atrophy. Distinctively, in PGAP1 deficiency the *surface levels* of GPI-APs are normal but
   the anchor *fine structure* is abnormal (PI-PLC-resistant), because remodeling — not attachment — is lost.
-  [PMID:24784135 "null mutations in PGAP1 lead to severe intellectual disability and encephalopathy"]
+  [source: PMID:24784135 "null mutations in PGAP1 lead to severe intellectual disability and encephalopathy"]
   [PMID:24482476 links PGAP1 to corticospinal motor neuron disease / NEDDSBA]
 
 ## Curation decisions (GOA rows)

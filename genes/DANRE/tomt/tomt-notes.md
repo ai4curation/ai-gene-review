@@ -16,7 +16,7 @@ Endocytosis remains UNDECIDED: PMID:10526320 is abstract-only, interprets rapid 
 ## Re-review 2026-09-29 (audit)
 
 - Audited the prior careful review (19 ACCEPT, 1 UNDECIDED); no rewrite needed. Actions and evidence quotes verified against cached publications.
-- Retained the UNDECIDED on GO:0006897 endocytosis (IMP, PMID:10526320): the source is abstract-only and there is a genuine assay-interpretation conflict (reduced FM1-43 loading may reflect MET-channel dysfunction rather than defective vesicle uptake), consistent with [PMID:11549711 "FM1-43 behaves as a permeant blocker of the mechanotransducer channel."] and [PMID:28534737 "Tomt-deficient hair cells have no evoked MET current and do not label with MET channel permeant FM dyes"]. UNDECIDED is the correct action per the incomplete-evidence rule.
+- Retained the UNDECIDED on GO:0006897 endocytosis (IMP, PMID:10526320): the source is abstract-only and there is a genuine assay-interpretation conflict (reduced FM1-43 loading may reflect MET-channel dysfunction rather than defective vesicle uptake), consistent with [source: PMID:11549711 "FM1-43 behaves as a permeant blocker of the mechanotransducer channel."] and [source: PMID:28534737 "Tomt-deficient hair cells have no evoked MET current and do not label with MET channel permeant FM dyes"]. UNDECIDED is the correct action per the incomplete-evidence rule.
 - Added the three missing reference_review objects: PMID:28534737 (HIGH/VERIFIED, primary MET-complex paper), PMID:9491988 (MEDIUM/VERIFIED, abstract-only genetic screen), PMID:11549711 (MEDIUM/VERIFIED, FM1-43 permeant-blocker). PMID:10526320 already flagged DISPUTED. Validation: zero errors, zero warnings.
 
 

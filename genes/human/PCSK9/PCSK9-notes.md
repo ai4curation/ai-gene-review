@@ -28,23 +28,13 @@ written afterwards. It was checked against this review on 2026-10-11:
 
 ## Core biology (with provenance)
 
-- Autocatalytic intramolecular prodomain cleavage [PMID:14622975 "Narc 1 undergoes autocatalytic
-  intramolecular processing at the site LVFAQ/, resulting in the cleavage of its prosegment and the
-  generation of an active proteinase"]
-- Binding to LDLR EGF-A, pH dependence, recycling block and lysosomal rerouting [PMID:17452316
-  "Recombinant human PCSK9 interacted in a sequence-specific manner with the first epidermal growth
-  factor-like repeat (EGF-A) in the EGF homology domain of the human LDLR."; "As a consequence, the
-  LDLR is rerouted from the endosome to the lysosome where it is degraded."]
-- Secreted PCSK9 acts from plasma [PMID:17080197 "We conclude that secreted PCSK9 associates with the
-  LDLR and reduces hepatic LDLR protein levels."]
-- LDLR-family degradation is non-catalytic [PMID:18039658 "Such PCSK9-induced degradation does not
-  require its catalytic activity."]
-- Plasma PCSK9 associates with LDL/HDL but not VLDL [PMID:18197702 "When PCSK9 protein was incubated
-  with total serum, it partially associated with LDL and HDL but not with VLDL."] - used to remove
+- Autocatalytic intramolecular prodomain cleavage [source: PMID:14622975 "Narc 1 undergoes autocatalytic intramolecular processing at the site LVFAQ/, resulting in the cleavage of its prosegment and the generation of an active proteinase"]
+- Binding to LDLR EGF-A, pH dependence, recycling block and lysosomal rerouting [source: PMID:17452316 "Recombinant human PCSK9 interacted in a sequence-specific manner with the first epidermal growth factor-like repeat (EGF-A) in the EGF homology domain of the human LDLR."] [source: PMID:17452316 "As a consequence, the LDLR is rerouted from the endosome to the lysosome where it is degraded."]
+- Secreted PCSK9 acts from plasma [source: PMID:17080197 "We conclude that secreted PCSK9 associates with the LDLR and reduces hepatic LDLR protein levels."]
+- LDLR-family degradation is non-catalytic [source: PMID:18039658 "Such PCSK9-induced degradation does not require its catalytic activity."]
+- Plasma PCSK9 associates with LDL/HDL but not VLDL [source: PMID:18197702 "When PCSK9 protein was incubated with total serum, it partially associated with LDL and HDL but not with VLDL."] - used to remove
   the ortholog-transferred VLDL particle binding annotation.
-- Loss-of-function lowers LDL-C [PMID:17170371 "In African-Americans two nonsense mutations resulting
-  in loss of function of PCSK9 are associated with a 30% to 40% reduction of plasma low-density
-  lipoprotein cholesterol."]
+- Loss-of-function lowers LDL-C [source: PMID:17170371 "In African-Americans two nonsense mutations resulting in loss of function of PCSK9 are associated with a 30% to 40% reduction of plasma low-density lipoprotein cholesterol."]
 
 ## Curation decisions worth flagging
 

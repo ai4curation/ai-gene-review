@@ -21,10 +21,10 @@ Evolutionary grounding:
   CC1 box at 114, mouse Rab6-binding Lys512 = donkey Lys562, one 48-residue isoform-2-type insertion (442-489).
 
 Evidence (all from other species; nothing experimental in donkey):
-- Rab6 effector; Lys512 needed for Rab6 binding [PMID:20360680 "showed that lysine 512 is required for binding to Rab6"].
-- Recruits dynein/dynactin and Kif1C to Rab6/NPY vesicles [PMID:20360680 "BICDR-1 is a Rab6 effector, recruits dynein/dynactin and Kif1C to Rab6/NPY-positive secretory vesicles"].
+- Rab6 effector; Lys512 needed for Rab6 binding [source: PMID:20360680 "showed that lysine 512 is required for binding to Rab6"].
+- Recruits dynein/dynactin and Kif1C to Rab6/NPY vesicles [source: PMID:20360680 "BICDR-1 is a Rab6 effector, recruits dynein/dynactin and Kif1C to Rab6/NPY-positive secretory vesicles"].
 - Pericentrosomal localization, dynein/dynactin dependent [PMID:20360680].
-- Recruits two dyneins, faster motor [PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"].
+- Recruits two dyneins, faster motor [source: PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"].
 - Accelerates minus-end vesicle movement [PMID:25176647].
 - Neurite phenotype is from overexpression; BICDR-1 restricts neuritogenesis indirectly [PMID:20360680].
 - Mouse Bicdl1 knock-in retinal phenotype [PMID:42774019] noted, not used (organismal phenotype).

@@ -12,23 +12,23 @@
 Most hits are cancer prognostic / bioinformatic signature papers. Mechanistic papers:
 
 1. PMID:28881575 (Nakamura lab, 2017, pancreatic cancer). Identified PPP3CA as partner.
-   [PMID:28881575 "Endogenous PPP3CA interacted with the phosphorylated form of endogenous C16orf74 (arrow)."]
-   PxIxIT (PDIIIT) dependence: [PMID:28881575 "IP assays demonstrated that a mutant in which the PDIIIT sequence within C16orf74 is deleted (∆PDIIIT) completely abolished the interaction with PPP3CA (Figure 5C)"]
-   Phospho-T44 dependence: [PMID:28881575 "we confirmed that the non-phosphorylated form of C16orf74 (the T44A substitutant) did not interact with PPP3CA in the IP assay (Figure 5C)"]
+   [source: PMID:28881575 "Endogenous PPP3CA interacted with the phosphorylated form of endogenous C16orf74 (arrow)."]
+   PxIxIT (PDIIIT) dependence: [source: PMID:28881575 "IP assays demonstrated that a mutant in which the PDIIIT sequence within C16orf74 is deleted (∆PDIIIT) completely abolished the interaction with PPP3CA (Figure 5C)"]
+   Phospho-T44 dependence: [source: PMID:28881575 "we confirmed that the non-phosphorylated form of C16orf74 (the T44A substitutant) did not interact with PPP3CA in the IP assay (Figure 5C)"]
 2. PMID:29371937 (2017) cell-permeable DN peptide blocks C16orf74/calcineurin binding,
-   suppresses PDAC proliferation. [PMID:29371937 "DN-C16orf74 inhibited the binding of C16orf74 to CN in an immunoprecipitation assay."]
+   suppresses PDAC proliferation. [source: PMID:29371937 "DN-C16orf74 inhibited the binding of C16orf74 to CN in an immunoprecipitation assay."]
 3. PMID:31597713 (2020, abstract only) - homodimer under the cell membrane, binds integrin
    aVb3, Rac1/MMP2 activation in PDAC invasion. Cancer-cell phenotypes; not used for GO.
 4. PMID:41224739 (Cyert lab, Nat Commun 2025; preprint PMID:38798520) - names calcimembrin.
-   Lipidation: [PMID:41224739 "Together, these findings establish that CLMB is myristoylated at Gly2 and S-acylated at Cys7 and Cys14."]
+   Lipidation: [source: PMID:41224739 "Together, these findings establish that CLMB is myristoylated at Gly2 and S-acylated at Cys7 and Cys14."]
    Composite LxVPxIxIT motif; CLMB is a calcineurin substrate (pThr44):
-   [PMID:41224739 "Together, these data show that both the LxVP and PxIxIT components of the composite motif are functional, that CLMB is a calcineurin substrate, and that pThr44 increases CLMB binding to calcineurin."]
-   Recruitment of calcineurin to membranes: [PMID:41224739 "Thus, CLMB recruits calcineurin to membranes primarily via PxIxT-mediated binding."]
-   and with the IxIT mutant [PMID:41224739 "In contrast, when co-expressed with CLMBIxITMut, this colocalization was greatly reduced, and calcineurin was predominantly cytosolic."]
+   [source: PMID:41224739 "Together, these data show that both the LxVP and PxIxIT components of the composite motif are functional, that CLMB is a calcineurin substrate, and that pThr44 increases CLMB binding to calcineurin."]
+   Recruitment of calcineurin to membranes: [source: PMID:41224739 "Thus, CLMB recruits calcineurin to membranes primarily via PxIxT-mediated binding."]
+   and with the IxIT mutant [source: PMID:41224739 "In contrast, when co-expressed with CLMBIxITMut, this colocalization was greatly reduced, and calcineurin was predominantly cytosolic."]
 5. PMID:40355556 (Sul lab, EMBO J 2025) - MICT1 in brown/beige adipocytes. Mostly mouse
    (KO, BAT-specific ablation, overexpression), but human MICT1 also tested in human beige
-   adipocytes (adipose MSC derived): [PMID:40355556 "Together, these data show that MICT1 promotes thermogenic gene expression and can improve insulin sensitivity in human beige adipocytes."]
-   Human MICT1 in plasma membrane fraction of HEK293: [PMID:40355556 "When we overexpressed the human ortholog, which corresponds to the mouse 76 aa MICT1 in HEK293 cells, human MICT1 was also found in the plasma membrane fraction (Fig."]
+   adipocytes (adipose MSC derived): [source: PMID:40355556 "Together, these data show that MICT1 promotes thermogenic gene expression and can improve insulin sensitivity in human beige adipocytes."]
+   Human MICT1 in plasma membrane fraction of HEK293: [source: PMID:40355556 "When we overexpressed the human ortholog, which corresponds to the mouse 76 aa MICT1 in HEK293 cells, human MICT1 was also found in the plasma membrane fraction (Fig."]
    Mechanism: MICT1 binds PP2B via PxIxIT, limiting PP2B-RIIb interaction / RIIb dephosphorylation,
    prolonging PKA activity. G2A (non-myristoylated) MICT1 is inactive.
 

@@ -1,10 +1,10 @@
 # ECR (CER10/AtTSC13/AOD2; At3g55360; Q9M2U2) review notes
 
 ## Identity and function
-- Very-long-chain enoyl-CoA reductase, TSC13/TECR ortholog; final step of elongation cycle [PMID:15829606 "ECR is an enzyme that catalyzes the last step of VLCFA elongation, reduction of the enoyl-CoA, in eukaryotic cells."].
-- Complements yeast tsc13; interacts with Elo2p/Elo3p [PMID:14673020 "AtTSC13 is shown to interact physically with the Elo2p and Elo3p components of the yeast elongase complex"].
-- cer10 mutants: reduced wax, altered seed TAG and sphingolipid VLCFAs; involved in all VLCFA elongation [PMID:15829606 "demonstrating in planta that ECR is involved in all VLCFA elongation reactions in Arabidopsis"]; developmental defects attributed to sphingolipids.
-- Functional GFP-ECR on ER membrane [PMID:15829606 "confirming that GFP-ECR is localized to the ER membrane"].
+- Very-long-chain enoyl-CoA reductase, TSC13/TECR ortholog; final step of elongation cycle [source: PMID:15829606 "ECR is an enzyme that catalyzes the last step of VLCFA elongation, reduction of the enoyl-CoA, in eukaryotic cells."].
+- Complements yeast tsc13; interacts with Elo2p/Elo3p [source: PMID:14673020 "AtTSC13 is shown to interact physically with the Elo2p and Elo3p components of the yeast elongase complex"].
+- cer10 mutants: reduced wax, altered seed TAG and sphingolipid VLCFAs; involved in all VLCFA elongation [source: PMID:15829606 "demonstrating in planta that ECR is involved in all VLCFA elongation reactions in Arabidopsis"]; developmental defects attributed to sphingolipids.
+- Functional GFP-ECR on ER membrane [source: PMID:15829606 "confirming that GFP-ECR is localized to the ER membrane"].
 - Interacts with PAS2 by BiFC [PMID:18799749].
 - glh6 is a cer10 allele; trichome papillae/branching defects possibly indirect [PMID:24014871].
 

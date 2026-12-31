@@ -3,7 +3,7 @@
 Bacterial kynurenine formamidase, step 2 of the aerobic kynurenine (anthranilate)
 pathway of tryptophan degradation. Full text of PMID:24942958 read (PMC4243253): the
 P. aeruginosa enzyme (PaKynB) was expressed, purified and assayed, and crystallised
-with a binuclear Zn2+ centre [PMID:24942958 "we characterize the catalytic properties and present the crystal structures of three bacterial kynurenine formamidases"]. Earlier, PMID:14592712 cloned, expressed and characterised the P. aeruginosa ortholog [PMID:14592712 "This functional prediction was experimentally verified by cloning, expression and enzymatic characterization of recombinant kynurenine formamidase orthologs from Bacillus cereus, Pseudomonas aeruginosa and Ralstonia metallidurans."].
+with a binuclear Zn2+ centre [source: PMID:24942958 "we characterize the catalytic properties and present the crystal structures of three bacterial kynurenine formamidases"]. Earlier, PMID:14592712 cloned, expressed and characterised the P. aeruginosa ortholog [source: PMID:14592712 "This functional prediction was experimentally verified by cloning, expression and enzymatic characterization of recombinant kynurenine formamidase orthologs from Bacillus cereus, Pseudomonas aeruginosa and Ralstonia metallidurans."].
 
 ## PseudoCAP IBA-seed assessment
 

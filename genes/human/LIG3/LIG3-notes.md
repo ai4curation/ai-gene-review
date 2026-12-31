@@ -18,34 +18,21 @@ Sources checked:
 - One gene, two compartments. Isoform 1 (P49916-1) carries an N-terminal mitochondrial
   transit peptide; isoform 3 (alpha, P49916-3) starts at the downstream ATG and is nuclear;
   isoforms 2/4 (beta, germ-cell splice form) lack the XRCC1-binding BRCT
-  [PMID:10207110 "inactivation of the upstream ATG resulted in nuclear accumulation of the
-  DNA ligase III protein, whereas inactivation of the downstream ATG abolished nuclear
-  localization and led to accumulation within the mitochondrial compartment"].
+  [source: PMID:10207110 "inactivation of the upstream ATG resulted in nuclear accumulation of the DNA ligase III protein, whereas inactivation of the downstream ATG abolished nuclear localization and led to accumulation within the mitochondrial compartment"].
 - Activity: ATP-dependent nick sealing; the PARP-like ZnF senses nicks/ends
-  [PMID:20518483 "The collective results support a \"jackknife model\" in which the ZnF loads
-  ligase III onto nicked DNA and conformational changes deliver DNA into the active site."].
+  [source: PMID:20518483 "The collective results support a ... jackknife model ... in which the ZnF loads ligase III onto nicked DNA and conformational changes deliver DNA into the active site."].
   LigIIIalpha/XRCC1 and LigIIIbeta join nicked and linear duplex substrates
-  [PMID:19589734 "hLigIIIbeta and the hLigIIIalpha/XRCC1 and hLigIV/XRCC4 complexes are
-  active on both nicked and linear duplex DNA substrates"].
-- Essential role is mitochondrial: [PMID:21390132 "we find that the mitochondrial, but not
-  nuclear, Lig3 is required for cellular viability"]; [PMID:21390131 "our data reveal that
-  the critical biological role of Lig3 is to maintain mtDNA integrity and not
-  Xrcc1-dependent DNA repair"]. Human biallelic variants cause MNGIE-like mtDNA depletion
-  [PMID:33855352 "The LIG3 gene encodes the only mitochondrial DNA (mtDNA) ligase and
-  therefore plays a pivotal role in mtDNA repair and replication."].
-- mtDNA replication: Okazaki-fragment ligation [PMID:21878356 "These findings support the
-  role of DNA ligase III as the replicative DNA ligase in human mtDNA replication"]. The
+  [source: PMID:19589734 "hLigIIIbeta and the hLigIIIalpha/XRCC1 and hLigIV/XRCC4 complexes are active on both nicked and linear duplex DNA substrates"].
+- Essential role is mitochondrial: [source: PMID:21390132 "we find that the mitochondrial, but not nuclear, Lig3 is required for cellular viability"]; [source: PMID:21390131 "our data reveal that the critical biological role of Lig3 is to maintain mtDNA integrity and not Xrcc1-dependent DNA repair"]. Human biallelic variants cause MNGIE-like mtDNA depletion
+  [source: PMID:33855352 "The LIG3 gene encodes the only mitochondrial DNA (mtDNA) ligase and therefore plays a pivotal role in mtDNA repair and replication."].
+- mtDNA replication: Okazaki-fragment ligation [source: PMID:21878356 "These findings support the role of DNA ligase III as the replicative DNA ligase in human mtDNA replication"]. The
   GOA IMP row for this paper uses "negative regulation of mitochondrial DNA replication",
   which inverts the sign of the knockdown result (knockdown attenuated recovery of mtDNA
   copy number). Recorded as a source defect (CACAO).
-- mtBER: [PMID:24674627 "Overexpression of DNA ligase III in mitochondria improved the rate
-  of overall BER"].
+- mtBER: [source: PMID:24674627 "Overexpression of DNA ligase III in mitochondria improved the rate of overall BER"].
 - Nuclear BER/SSBR with XRCC1 (Reactome; PMID:33087283 review), redundant with LIG1 in
   mouse cells (PMID:21390131).
-- Alt-NHEJ/MMEJ: [PMID:15899791 "These in vivo and in vitro observations identify DNA ligase
-  III as a candidate component for B-NHEJ"]; [PMID:21816818 "MRN interacts with DNA ligase
-  IIIalpha/XRCC1, stimulating intermolecular ligation, and together these proteins join
-  incompatible DNA ends in a reaction that mimics alt-NHEJ."]; translocations reduced
+- Alt-NHEJ/MMEJ: [source: PMID:15899791 "These in vivo and in vitro observations identify DNA ligase III as a candidate component for B-NHEJ"]; [source: PMID:21816818 "MRN interacts with DNA ligase IIIalpha/XRCC1, stimulating intermolecular ligation, and together these proteins join incompatible DNA ends in a reaction that mimics alt-NHEJ."]; translocations reduced
   without nuclear Lig3 [PMID:21655080]; LIG1 can substitute for some A-EJ [PMID:26787905].
 - Not in V(D)J recombination: LIG3 cannot complement LIG4-null pre-B cells (PMID:9809069),
   supporting the NOT annotation.

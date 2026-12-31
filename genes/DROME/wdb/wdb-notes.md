@@ -8,12 +8,12 @@ Deep research: `wdb-deep-research-falcon.md` (falcon; completed after a wrapper 
 ## Literature journal
 
 - PP2A-B56 (Wdb/Wrd) in oocyte meiosis: cohesion, end-on attachments, metaphase I arrest; centromeric recruitment
-  [PMID:34297127 "PP2A-B56, which has a B subunit encoded by two partially redundant paralogs, wdb and wrd, is also required for maintenance of sister chromatid cohesion, establishment of end-on microtubule attachments, and metaphase I arrest in oocytes"]
-  [PMID:34297127 "WDB recruitment to the centromeres depends on BUBR1, MEI-S332 and kinetochore protein SPC105R"].
+  [source: PMID:34297127 "PP2A-B56, which has a B subunit encoded by two partially redundant paralogs, wdb and wrd, is also required for maintenance of sister chromatid cohesion, establishment of end-on microtubule attachments, and metaphase I arrest in oocytes"]
+  [source: PMID:34297127 "WDB recruitment to the centromeres depends on BUBR1, MEI-S332 and kinetochore protein SPC105R"].
 - B55 and B56 antagonize Aurora B spindle assembly (a regulatory, opposing role)
-  [PMID:34297127 "We found that both forms of PP2A, B55 and B56, antagonize the Aurora B spindle assembly function, suggesting that a balance between Aurora B and PP2A activity maintains the oocyte spindle during meiosis I"].
-- Hippo [PMID:36205125 "PP2A(Wdb) acts genetically upstream of the antagonistic activities of the Hpo regulators Sav and Rassf"].
-- Insulin/TOR and autophagy [PMID:22330894 "wdb genetically interacts with the PtdIns3K/PTEN/Akt signaling cascade"].
+  [source: PMID:34297127 "We found that both forms of PP2A, B55 and B56, antagonize the Aurora B spindle assembly function, suggesting that a balance between Aurora B and PP2A activity maintains the oocyte spindle during meiosis I"].
+- Hippo [source: PMID:36205125 "PP2A(Wdb) acts genetically upstream of the antagonistic activities of the Hpo regulators Sav and Rassf"].
+- Insulin/TOR and autophagy [source: PMID:22330894 "wdb genetically interacts with the PtdIns3K/PTEN/Akt signaling cascade"].
 
 ## Decisions
 
@@ -23,8 +23,8 @@ Deep research: `wdb-deep-research-falcon.md` (falcon; completed after a wrapper 
 ## 2026-11-01 follow-up: FlyBase and automated description gaps
 
 - Hedgehog: Wdb-PP2A dephosphorylates highly phosphorylated Smo; PpV controls Wdb stability
-  [PMID:33373452 "Consistent with the report that Wdb-mediated PP2A phosphatase activity (Wdb-PP2A) directly dephosphorylates highly phosphorylated Smo to prevent over-activation of Hh signaling"].
-- Akt/lipid storage: [PMID:18827008 "It alters lipid droplet size and expression of the lipid storage perilipin-like protein LSD2 in the Drosophila ovary, but not in epithelial cells of the eye imaginal discs."]
+  [source: PMID:33373452 "Consistent with the report that Wdb-mediated PP2A phosphatase activity (Wdb-PP2A) directly dephosphorylates highly phosphorylated Smo to prevent over-activation of Hh signaling"].
+- Akt/lipid storage: [source: PMID:18827008 "It alters lipid droplet size and expression of the lipid storage perilipin-like protein LSD2 in the Drosophila ovary, but not in epithelial cells of the eye imaginal discs."]
 - Both added to the description only; no NEW rows (the Smo dephosphorylation primary paper is not cached,
   and the Akt role is covered by the existing insulin receptor signaling row). Lifespan not traced.
 - FlyBase text lacks the meiotic PP2A-B56 cohesion role; recorded as a MISSING_STATEMENT source defect.

@@ -12,8 +12,7 @@ the GOA table, with provenance for every assertion.
 
 PABPC1 is the major cytoplasmic poly(A)-binding protein: four tandem RRMs (residues
 11-89, 99-175, 191-268, 294-370), a proline-rich linker, and a C-terminal MLLE/PABC
-peptide-binding domain (542-619) [file:genes/human/PABPC1/PABPC1-uniprot.txt
-"DOMAIN 542..619 /note=\"PABC\""]. The N-terminal RRM array is the poly(A)-binding
+peptide-binding domain (542-619) [source: file:human/PABPC1/PABPC1-uniprot.txt "DOMAIN 542..619 /note= ... PABC"]. The N-terminal RRM array is the poly(A)-binding
 module: the first cDNA paper already showed "The N terminal part, highly homologous to
 the yeast poly(A) binding protein, is sufficient for poly(A) binding activity"
 [PMID:2885805]. Binding is A-selective and high-affinity — "the hPABP selects
@@ -85,7 +84,7 @@ SGs, but not to processing bodies" [PMID:21883093]. Granule recruitment is not m
 passive: knocking down DDX3X "interfered with SG assembly, led to nuclear accumulation
 of PABP1 and reduced cell viability following stress" [PMID:21883093]. UniProt records
 direct interactions with both nucleators, "Interacts with G3BP1 and G3BP2"
-[file:genes/human/PABPC1/PABPC1-uniprot.txt "Interacts with G3BP1 and G3BP2"], which is
+[source: file:human/PABPC1/PABPC1-uniprot.txt "Interacts with G3BP1 and G3BP2"], which is
 how the gene connects to the G3BP1/G3BP2 module this project is building.
 
 It is also a component of other cytoplasmic RNP granules that are *not* stress
@@ -120,7 +119,7 @@ kept as non-core rather than accepted as a site of function.
 The same reasoning is why the two splicing-related rows are marked over-annotated.
 PABPC1 was detected by mass spectrometry in affinity-purified native C complex
 [PMID:11991638], and UniProt records "Identified in the spliceosome C complex"
-[file:genes/human/PABPC1/PABPC1-uniprot.txt "Identified in the spliceosome C complex"].
+[source: file:human/PABPC1/PABPC1-uniprot.txt "Identified in the spliceosome C complex"].
 But nothing in that work, or anywhere else I could find, assays a contribution of
 PABPC1 to splicing; an abundant poly(A)-tail-binding protein co-purifying with a
 spliceosome assembled on a polyadenylated substrate is the expected passenger. Note

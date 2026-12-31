@@ -33,11 +33,11 @@ and the full residue table.
 
 The protein has the OAH specificity serine aligned to Ser-308 of *C. parasitica*
 OAH, the position where dimethylmalate lyase and methylisocitrate lyase carry a
-proline [PMID:20558740 "OAH contains a serine residue, Ser-308, and DMML contains a proline residue instead, Pro-240"],
+proline [source: PMID:20558740 "OAH contains a serine residue, Ser-308, and DMML contains a proline residue instead, Pro-240"],
 and whose mutation swaps the two activities in *B. cinerea* OAH
-[PMID:20558740 "reduced its OAH activity 40-fold and increased the (2 R ,3 S )-dimethylmalate lyase activity 15-fold"].
+[source: PMID:20558740 "reduced its OAH activity 40-fold and increased the (2 R ,3 S )-dimethylmalate lyase activity 15-fold"].
 Joosten et al. proposed that same serine as the superfamily marker for OAH
-activity [PMID:17654546 "serine in family members correlates with presence of OAH activity whereas its"].
+activity [source: PMID:17654546 "serine in family members correlates with presence of OAH activity whereas its"].
 The whole metal-binding and catalytic set (Asp-126/155/157, Glu-184, Lys-190,
 Cys-192, Glu-259, Asn-282, the Tyr-111/His-182 pair) is conserved, so this is a
 functional superfamily enzyme, not a pseudoenzyme.
@@ -45,11 +45,11 @@ functional superfamily enzyme, not a pseudoenzyme.
 Brown-rot fungi do run this route: oxalate biosynthesis in the wood-rotting
 basidiomycete *Fomitopsis palustris* assigns oxaloacetase a "pivotal role in
 yielding oxalate from oxaloacetate via the acetate-recycling" routes
-[PMID:11553780 "pivotal role in yielding oxalate from oxaloacetate via the acetate-recycling"],
+[source: PMID:11553780 "pivotal role in yielding oxalate from oxaloacetate via the acetate-recycling"],
 and in *Postia placenta* and *Gloeophyllum trabeum* the oxaloacetase gene is
 expressed distinctly from the "paralogous of isocitrate lyases"
-[PMID:27543342 "paralogous of isocitrate lyases"] and is upregulated at the
-advancing hyphal front [PMID:27543342 "oxaloacetase expression was up upregulated for both fungi"].
+[source: PMID:27543342 "paralogous of isocitrate lyases"] and is upregulated at the
+advancing hyphal front [source: PMID:27543342 "oxaloacetase expression was up upregulated for both fungi"].
 Consistent with that, this protein's closest relative in the comparison set is
 the Ser-308-carrying PF13714 protein of *G. trabeum* (S7Q6Y6, 78.8% identical).
 *G. trabeum* has a second PF13714 protein, S7Q148, with Pro at that position and

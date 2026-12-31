@@ -13,19 +13,13 @@ specific to the core catalytic subunit MT-CO2 (COX2). It is **non-catalytic**.
 - Binds and stabilises newly synthesised MT-CO2 during insertion of its N-proximal TM domain, and
   chaperones it through membrane insertion and CuA copper metallation by SCO1/SCO2 (with COA6/COX18/TMEM177),
   delivering mature MT-CO2 into the assembling CIV holoenzyme.
-  [PMID:24403053 abstract: "We propose that COX20 acts as a chaperone in the early steps of COX2 maturation,
-  stabilizing the newly synthesized protein and presenting COX2 to its metallochaperone module, which in turn
-  facilitates the incorporation of mature COX2 into the CIV assembly line."]
-  [PMID:28330871 abstract: "We demonstrate that COX20 stabilizes COX2 during insertion of its N-proximal
-  transmembrane domain ... The release of COX18 from this complex coincides with the binding of the
-  SCO1-SCO2-COA6 copper metallation module to COX2-COX20 to finalize COX2 biogenesis."]
-  [PMID:29154948 abstract: "Upon synthesis, COX2 engages with COX20 in the inner mitochondrial membrane,
-  a scaffold protein that recruits metallochaperones for copper delivery to the CuA-Site of COX2."]
+  [source: PMID:24403053 "We propose that COX20 acts as a chaperone in the early steps of COX2 maturation, stabilizing the newly synthesized protein and presenting COX2 to its metallochaperone module, which in turn facilitates the incorporation of mature COX2 into the CIV assembly line."] (abstract)
+  [source: PMID:28330871 "We demonstrate that COX20 stabilizes COX2 during insertion of its N-proximal transmembrane domain ... The release of COX18 from this complex coincides with the binding of the SCO1-SCO2-COA6 copper metallation module to COX2-COX20 to finalize COX2 biogenesis."] (abstract)
+  [source: PMID:29154948 "Upon synthesis, COX2 engages with COX20 in the inner mitochondrial membrane, a scaffold protein that recruits metallochaperones for copper delivery to the CuA-Site of COX2."] (abstract)
 
 - Loss of COX20 → severe isolated CIV deficiency; cells accumulate COX1/COX4-containing CIV subassemblies
   almost devoid of COX2. [PMID:24403053; PMID:23125284]
-  [PMID:23125284 abstract: "These results establish the function of the human gene FAM36A/COX20 in complex IV
-  assembly and support a causal role of the gene in complex IV deficiency."]
+  [source: PMID:23125284 "These results establish the function of the human gene FAM36A/COX20 in complex IV assembly and support a causal role of the gene in complex IV deficiency."] (abstract)
 
 - Disease: Mitochondrial complex IV deficiency, nuclear type 11 (MC4DN11; MIM:619054), autosomal recessive,
   childhood/adolescent onset — cerebellar ataxia, dystonia, choreoathetosis, dysarthria, muscle hypotonia,
@@ -35,8 +29,7 @@ specific to the core catalytic subunit MT-CO2 (COX2). It is **non-catalytic**.
 
 Mitochondrial inner membrane (GO:0005743): experimental (IDA/EXP) in PMID:23125284, PMID:24403053, PMID:29154948;
 also broad "mitochondrion" (GO:0005739) IDA (HPA) and HTP (MitoCoP proteome, PMID:34800366).
-[PMID:29154948 full text: COX20 described as "COX20-associated protein, residing in the inner membrane" and
-"COX20 in the inner mitochondrial membrane".]
+[source: PMID:29154948 "COX20-associated protein, residing in the inner membrane"] (full text: COX20 described as) [source: PMID:29154948 "COX20 in the inner mitochondrial membrane"]
 
 ## Annotation assessment summary
 

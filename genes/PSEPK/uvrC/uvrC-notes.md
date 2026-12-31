@@ -10,9 +10,8 @@ Reviewer: Claude (AI-assisted).
 - UniProt Q88FJ7 is a reviewed entry annotated by HAMAP rule MF_00203: "UvrC both incises the 5'
   and 3' sides of the lesion" and "Interacts with UvrB in an incision complex."
 - E. coli ortholog evidence (see `genes/ECOLI/uvrC/uvrC-notes.md`): R42 is the 3' incision
-  catalytic residue [PMID:10671556 "substitution R42A abolishes 3' incision"]; D399, D438, D466
-  and H538 are required for 5' incision [PMID:1387639 "Enzyme reconstituted with these mutant
-  proteins carried out normal 3' incision but was completely defective in 5' incision activity"].
+  catalytic residue [source: PMID:10671556 "substitution R42A abolishes 3' incision"]; D399, D438, D466
+  and H538 are required for 5' incision [source: PMID:1387639 "Enzyme reconstituted with these mutant proteins carried out normal 3' incision but was completely defective in 5' incision activity"].
 
 ## Bioinformatics
 
@@ -32,5 +31,4 @@ Both incision active sites are predicted intact.
 - DNA repair and DNA damage response: MODIFY to nucleotide-excision repair (were
   KEEP_AS_NON_CORE while arguing they were too general).
 - SOS response: MARK_AS_OVER_ANNOTATED (was KEEP_AS_NON_CORE). E. coli uvrC is not
-  UV-inducible [PMID:3295776 "transcription from both promoters on the chromosome is not
-  inducible by UV damage"]; no KT2440 LexA evidence was found.
+  UV-inducible [source: PMID:3295776 "transcription from both promoters on the chromosome is not inducible by UV damage"]; no KT2440 LexA evidence was found.

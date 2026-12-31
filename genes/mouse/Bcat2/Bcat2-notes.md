@@ -24,12 +24,11 @@ what is inferred.
 
 ### Experimentally established in mouse
 - Loss of BCAT activity and protein in the ENU splice-site mutant, with BCAA elevation and an MSUD-like
-  disease [PMID:14755340 "deficiency in both BCAT-2 protein and its enzyme activity"].
-- Targeted knockout: elevated plasma BCAAs [PMID:17767905 "BCATm(-/-) mice exhibited elevated plasma BCAAs"].
+  disease [source: PMID:14755340 "deficiency in both BCAT-2 protein and its enzyme activity"].
+- Targeted knockout: elevated plasma BCAAs [source: PMID:17767905 "BCATm(-/-) mice exhibited elevated plasma BCAAs"].
 - Bcat2-/- tissues have a lower glutamate/2-oxoglutarate ratio and reduced [13C]-KIV to valine reamination,
   which shows the reverse reaction in vivo; endogenous BCAT2 co-immunoprecipitates with BCKDHA in kidney
-  mitochondria [PMID:36443523 "we provide evidence for the formation of a mitochondrial BCAA metabolon
-  involving BCAT2 and branched-chain α-keto acid dehydrogenase"]. The proximity labelling in that paper
+  mitochondria [source: PMID:36443523 "we provide evidence for the formation of a mitochondrial BCAA metabolon involving BCAT2 and branched-chain α-keto acid dehydrogenase"]. The proximity labelling in that paper
   used human BCAT2 in cells.
 - Location: mitochondrion (fractionation per UniProt ECO:0000269, PMID:14755340; HDA proteomics
   PMID:14651853, PMID:18614015). The matrix sublocation is a curator IDA from the same paper; full text

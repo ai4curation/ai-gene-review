@@ -17,12 +17,12 @@ transporters). PDB cryo-EM structures 9LNM/9LNN/9LNO/9W97-9W9C (2.6-3.2 A).
 Two genuine physiological substrates:
 - **GABA (4-aminobutanoate)** — high affinity. Km = 20 uM for GABA transport,
   coupling stoichiometry 3 Na+ : 2 Cl- : 1 GABA
-  [PMID:7589472 "Functional studies reveal a Km = 20 microM for GABA transport and a coupling to Na+ and Cl- with a stoichiometry 3 Na+:2 Cl-:1 GABA"].
+  [source: PMID:7589472 "Functional studies reveal a Km = 20 microM for GABA transport and a coupling to Na+ and Cl- with a stoichiometry 3 Na+:2 Cl-:1 GABA"].
   Human BGT1 brain clone: high affinity for GABA (IC50 ~30 uM)
-  [PMID:7861179 "The transporter displays high affinity for GABA (IC50 of 30 microM)"].
+  [source: PMID:7861179 "The transporter displays high affinity for GABA (IC50 of 30 microM)"].
 - **Glycine betaine (betaine)** — the osmolyte substrate, LOW affinity in human
   (betaine ~25-fold weaker than GABA, IC50 ~1 mM)
-  [PMID:7861179 "The osmolyte betaine is approximately 25-fold weaker than GABA, displaying an IC50 of approximately 1 mM"].
+  [source: PMID:7861179 "The osmolyte betaine is approximately 25-fold weaker than GABA, displaying an IC50 of approximately 1 mM"].
   UniProt records a betaine symport reaction (glycine betaine + 2 Cl- + 3 Na+)
   by similarity to canine BGT1 (P27799) [UniProt CC CATALYTIC ACTIVITY,
   ECO:0000250|UniProtKB:P27799].

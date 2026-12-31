@@ -24,22 +24,22 @@ expression studies.
 
 For zebrafish tlr22 specifically, almost everything available is transcript-level:
 
-- [PMID:22729906 "Immunostimulation experiments revealed that expression of zebrafish tlr22 is"]
-  [PMID:22729906 "modulated by several unrelated PAMPs"], with
-  [PMID:22729906 "Up to a 3-fold increase in tlr21 and tlr22"]
-  [PMID:22729906 "expression was detected in larvae exposed to immunostimulants such as"]
+- [source: PMID:22729906 "Immunostimulation experiments revealed that expression of zebrafish tlr22 is"]
+  [source: PMID:22729906 "modulated by several unrelated PAMPs"], with
+  [source: PMID:22729906 "Up to a 3-fold increase in tlr21 and tlr22"]
+  [source: PMID:22729906 "expression was detected in larvae exposed to immunostimulants such as"]
   lipopolysaccharide, peptidoglycan or poly I:C; expression is mainly in spleen and
   kidney. The same study found
-  [PMID:22729906 "Evidence of positive selection was detected at three sites within the"]
-  [PMID:22729906 "leucine-rich repeat regions of Tlr22"], which the authors read as
+  [source: PMID:22729906 "Evidence of positive selection was detected at three sites within the"]
+  [source: PMID:22729906 "leucine-rich repeat regions of Tlr22"], which the authors read as
   functional diversification of ligand recognition.
-- [PMID:17804254 "the expression of genes related to the immune"]
-  [PMID:17804254 "response (il1b, cebpb, tfa, mpx, tnfa, nitr9, tlr22, hsc70, cp, mrlp1, c3b and"]
-  [PMID:17804254 "lyz) in each fish was monitored by means of real-time RT-PCR"] after
+- [source: PMID:17804254 "the expression of genes related to the immune"]
+  [source: PMID:17804254 "response (il1b, cebpb, tfa, mpx, tnfa, nitr9, tlr22, hsc70, cp, mrlp1, c3b and"]
+  [source: PMID:17804254 "lyz) in each fish was monitored by means of real-time RT-PCR"] after
   *Listonella anguillarum* inoculation. The cached record is abstract-only and the
   abstract does not state what tlr22 did; the genes it names as changing are others.
 - In another teleost the function is known:
-  [PMID:18714020 "fgTLR22 recognizes long-sized dsRNA on the cell surface"] and
+  [source: PMID:18714020 "fgTLR22 recognizes long-sized dsRNA on the cell surface"] and
   signals through the TICAM-1 (TRIF) adaptor to induce interferon, protecting cells
   from aquatic dsRNA viruses; the authors propose it as a functional substitute for
   cell-surface TLR3 in fish. That is fugu, not zebrafish, so it informs expectations
@@ -100,7 +100,7 @@ demonstrated for this species.
 Compared `tlr22-deep-research-falcon.md` against the finished review. Right gene, and it
 independently confirms the review's central judgment, in almost the same terms: the
 functional picture for TLR22 comes from other teleosts, and
-[file:DANRE/tlr22/tlr22-deep-research-falcon.md "the zebrafish TLR22 protein itself (A0A2R8RTN4) has not been directly tested for ligand binding"].
+[source: file:DANRE/tlr22/tlr22-deep-research-falcon.md "the zebrafish TLR22 protein itself (A0A2R8RTN4) has not been directly tested for ligand binding"].
 It lists as unresolved exactly the four things the review declined to annotate: ligand
 specificity of the zebrafish protein, subcellular localisation, adaptor usage and downstream
 pathway. Added as a reference and cited on the generic `membrane` row for that reason.

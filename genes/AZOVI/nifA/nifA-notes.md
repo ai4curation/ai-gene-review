@@ -8,7 +8,7 @@
 - **Molecular Weight**: 58.1 kDa (522 amino acids)
 
 ## Core Function
-NifA is a σ54-dependent transcriptional activator that is central to nitrogen fixation regulation. It activates transcription of most nif operons required for biological nitrogen fixation [UniProt entry, PMID:2840552 "mutant strains with deletions fail to accumulate nitrogenase structural gene products"].
+NifA is a σ54-dependent transcriptional activator that is central to nitrogen fixation regulation. It activates transcription of most nif operons required for biological nitrogen fixation [PMID:2840552; quoted from the paper, not in our copy: mutant strains with deletions fail to accumulate nitrogenase structural gene products] (UniProt entry).
 
 ## Protein Structure and Domains
 
@@ -19,15 +19,15 @@ NifA is a σ54-dependent transcriptional activator that is central to nitrogen f
 
 ### Key Features:
 - ATP binding sites at positions 239-246 and 302-311 [UniProt structural annotation]
-- Conserved ATP binding consensus sequence [PMID:2840552 "conserved regions with consensus ATP binding site"]
-- DNA binding HTH motif for promoter recognition [PMID:2840552 "conserved DNA binding site"]
+- Conserved ATP binding consensus sequence [PMID:2840552; quoted from the paper, not in our copy: conserved regions with consensus ATP binding site]
+- DNA binding HTH motif for promoter recognition [source: PMID:2840552 "have a consensus ATP binding site and a consensus DNA binding site"]
 
 ## Molecular Mechanism
 
 ### Transcriptional Activation:
 - NifA drives open complex formation by σ54-RNA polymerase through ATP hydrolysis
 - The AAA+ domain catalyzes isomerization of closed promoter complexes to transcriptionally competent open complexes
-- Interacts directly with sigma-54 (RpoN) [UniProt "Interacts with sigma-54"]
+- Interacts directly with sigma-54 (RpoN) [source: file:AZOVI/nifA/nifA-uniprot.txt "Interacts with sigma-54"] (UniProt)
 
 ### Environmental Regulation:
 NifA activity is regulated by multiple environmental signals:
@@ -38,7 +38,7 @@ NifA activity is regulated by multiple environmental signals:
 
 2. **Nitrogen Status**:
    - GlnK protein (PII paralogue) transduces nitrogen signals through protein-protein interactions
-   - NH4+ represses nif gene expression [PMID:2450865 "transcripts NH4+ repressible"]
+   - NH4+ represses nif gene expression [PMID:2450865; quoted from the paper, not in our copy: transcripts NH4+ repressible]
 
 3. **Carbon Status**:
    - 2-oxoglutarate binding to NifA prevents NifL inhibition under nitrogen-fixing conditions

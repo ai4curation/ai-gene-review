@@ -21,8 +21,7 @@
 - Route assignment rests on induction, not on an in-pathway assay: KGSADH-III
   is the "hydroxy-l-proline-inducible" isozyme and was purified from cells
   grown on hydroxy-L-proline, as against the "d-glucarate/d-galactarate-inducible"
-  KGSADH-II [PMID:17202142, "d-glucarate/d-galactarate-inducible KGSADH-II and
-  hydroxy-l-proline-inducible KGSADH-III"]. GO:0019470 is therefore proposed
+  KGSADH-II [source: PMID:17202142 "d-glucarate/d-galactarate-inducible KGSADH-II and hydroxy-l-proline-inducible KGSADH-III"]. GO:0019470 is therefore proposed
   with IEP rather than IDA.
 - Cofactor caveat: the UniProt record is internally inconsistent about which
   cofactor gives faster turnover. Vmax is 30.7 umol/min/mg with NAD+ against
@@ -32,5 +31,4 @@
   NAD+, about 75-fold) and the Vmax figures, and make no claim about turnover.
 - KGSADH-I, the L-arabinose-pathway isozyme, is reported as poorly related to
   KGSADH-II and KGSADH-III, so the L-arabinose route is not claimed for this
-  subfamily [PMID:17202142, "KGSADH-II and KGSADH-III were poorly related to
-  the known ALDH subclasses including KGSADH-I"].
+  subfamily [source: PMID:17202142 "KGSADH-II and KGSADH-III were poorly related to the known ALDH subclasses including KGSADH-I"].

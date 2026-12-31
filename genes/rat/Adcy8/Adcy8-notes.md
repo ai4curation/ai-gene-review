@@ -11,9 +11,7 @@
 Ca2+/calmodulin-stimulated transmembrane adenylyl cyclase (GO:0008294) of the plasma membrane
 (raft/caveolar microdomains in non-excitable cells; presynaptic and extrasynaptic membrane in
 neurons). It turns Ca2+ entry (store-operated via Orai1, or L-type channels) into cAMP/PKA signals
-[PMID:8163524 "Adenylyl cyclase activity in membranes prepared from type VIII-transformed cells is
-stimulated up to 40-fold by the addition of Ca2+/calmodulin"; PMID:19305019 "AC8 offers particularly
-sophisticated regulatory possibilities"].
+[source: PMID:8163524 "Adenylyl cyclase activity in membranes prepared from type VIII-transformed cells is stimulated up to 40-fold by the addition of Ca2+/calmodulin"] [source: PMID:19305019 "AC8 offers particularly sophisticated regulatory possibilities"].
 
 ### Decisions worth flagging
 - GO:0004016 rows MODIFIED to the more specific GO:0008294 (core MF, also carried by 7 rows).

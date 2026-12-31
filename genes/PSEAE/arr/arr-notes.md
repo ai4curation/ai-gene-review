@@ -15,14 +15,8 @@ returned server errors that day).
 
 1. Hoffman et al. 2005 [PMID:16121184], Nature, abstract only (not in PMC). The
    PseudoCAP source of all three experimental rows. The abstract states that arr is
-   needed for aminoglycoside-induced biofilm [PMID:16121184 "In P. aeruginosa, a
-   gene, which we designated aminoglycoside response regulator (arr), was essential
-   for this induction and contributed to biofilm-specific aminoglycoside
-   resistance."], that it is a predicted inner-membrane c-di-GMP PDE, and that
-   [PMID:16121184 "membranes from arr mutants had diminished c-di-GMP
-   phosphodiesterase activity, and P. aeruginosa cells with a mutation changing a
-   predicted catalytic residue of Arr were defective in their biofilm response to
-   tobramycin."]
+   needed for aminoglycoside-induced biofilm [source: PMID:16121184 "In P. aeruginosa, a gene, which we designated aminoglycoside response regulator (arr), was essential for this induction and contributed to biofilm-specific aminoglycoside resistance."], that it is a predicted inner-membrane c-di-GMP PDE, and that
+   [source: PMID:16121184 "membranes from arr mutants had diminished c-di-GMP phosphodiesterase activity, and P. aeruginosa cells with a mutation changing a predicted catalytic residue of Arr were defective in their biofilm response to tobramycin."]
 2. Kulasekara et al. 2006 [PMID:16477007]; full text read on PMC (PMC1413825).
    Verbatim excerpts:
    - Table 1: "PA2771 GGEEF — PA2818 EAL — PA2870 GGEEF +(96)". So lysates of a
@@ -39,8 +33,7 @@ returned server errors that day).
    miss a membrane protein that is poorly expressed or inactive without its signal.
    It does mean no purified-enzyme or overexpression evidence of activity exists.
 3. Eilers et al. 2022 [PMID:35935233]: deletion of PA2818 disrupted mushroom
-   structures [PMID:35935233 "deletion of PA2133 (fcsR; Rossello et al., 2017), PA2200
-   and PA2818 resulted in the disruption of mushroom-like biofilm structures"].
+   structures [source: PMID:35935233 "deletion of PA2133 (fcsR; Rossello et al., 2017), PA2200 and PA2818 resulted in the disruption of mushroom-like biofilm structures"].
 
 ### Bearing of the Kulasakara negative result on seeding
 

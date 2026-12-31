@@ -6,9 +6,19 @@ from pathlib import Path
 
 import click
 import pytest
+from openpyxl import load_workbook
+from openpyxl.worksheet.cell_range import MultiCellRange
 from typer.testing import CliRunner
 
 from ai_gene_review.cli import app
+from ai_gene_review.export.annotation_review_workbook import (
+    COMMENT_CHOICES,
+    HEADER_FILLS,
+    VALIDATIONS,
+    read_validations,
+    template_drift,
+    write_workbook,
+)
 from ai_gene_review.export.annotation_review_sheet import (
     COLUMNS,
     DEFAULT_ACTIONS,
@@ -142,15 +152,23 @@ def test_new_rows_are_separate():
 
 
 def test_write_sheets(tmp_path):
-    """TSV and CSV files carry the template header; groups and NEW get own files."""
+    """TSV, CSV and xlsx files carry the template header; groups and NEW get own files."""
     rows = _rows(actions=[*DEFAULT_ACTIONS, "NEW"])
     written = write_sheets(rows, tmp_path / "sheet", split_by_group=True)
     names = sorted(p.name for p in written)
     assert names == sorted(
         f"sheet{suffix}.{fmt}"
-        for fmt in ("tsv", "csv")
+        for fmt in ("tsv", "csv", "xlsx")
         for suffix in ("", "-new", "-IntAct", "-UniProt", "-unassigned")
     )
+    wb = load_workbook(tmp_path / "sheet.xlsx")
+    assert wb.sheetnames == ["Sheet1", "IntAct", "UniProt", "unassigned", "GetStats"]
+    assert wb["IntAct"].max_row == 2
+    assert read_validations(wb["UniProt"]) == VALIDATIONS
+    assert load_workbook(tmp_path / "sheet-IntAct.xlsx").sheetnames == [
+        "Sheet1",
+        "GetStats",
+    ]
     with (tmp_path / "sheet.csv").open(newline="") as handle:
         reader = csv.reader(handle)
         assert next(reader) == COLUMNS
@@ -274,9 +292,9 @@ def test_descendants_filter():
 
 
 def test_cli_rejects_unknown_format(tmp_path):
-    """Only tsv and csv are written; anything else is refused."""
+    """Only tsv, csv and xlsx are written; anything else is refused."""
     args = ["export-annotation-review-sheet", "human/TESTG", "--genes-dir", str(GENES)]
-    args += ["-o", str(tmp_path / "out"), "--format", "xlsx"]
+    args += ["-o", str(tmp_path / "out"), "--format", "ods"]
     result = CliRunner().invoke(app, args)
     assert result.exit_code != 0
     assert not list(tmp_path.iterdir())
@@ -307,3 +325,79 @@ def test_cli_requires_input():
     """Without reviews, a project or a list file the CLI refuses to run."""
     result = CliRunner().invoke(app, ["export-annotation-review-sheet"])
     assert result.exit_code != 0
+
+
+def test_comment_dropdown_matches_template():
+    """Column B offers the template's four answers, in its order."""
+    assert COMMENT_CHOICES == (
+        "Changed",
+        "Removed",
+        "Checked (and unchanged)",
+        "Will be automatically fixed (IEA/ISO /P2GO ISS)",
+    )
+    assert VALIDATIONS == {"COMMENT (FIXED /OK) - by Contributor": COMMENT_CHOICES}
+    assert TEMPLATE_COLUMNS[1] == "COMMENT (FIXED /OK) - by Contributor"
+
+
+@pytest.mark.parametrize("n_rows", [0, 3, 1200, 2500])
+def test_workbook_keeps_template_controls(tmp_path, n_rows):
+    """The xlsx has the template's columns, dropdown, frozen header, filter and fills."""
+    row = {name: f"v-{name}" for name in COLUMNS}
+    path = write_workbook([row] * n_rows, tmp_path / "out.xlsx")
+    wb = load_workbook(path)
+    assert wb.sheetnames == ["Sheet1", "GetStats"]
+    ws = wb["Sheet1"]
+    assert [c.value for c in ws[1]] == COLUMNS
+    assert [c.value for c in ws[1]][:17] == TEMPLATE_COLUMNS
+    assert ws.max_row == n_rows + 1
+    assert ws.freeze_panes == "A2"
+    assert ws.auto_filter.ref == f"A1:AA{n_rows + 1}"
+    assert read_validations(ws) == VALIDATIONS
+    (validation,) = ws.data_validations.dataValidation
+    assert str(validation.sqref) == f"B2:B{max(976, n_rows + 1)}"
+    assert validation.showErrorMessage
+    fills = {
+        c.value: c.fill.fgColor.rgb[-6:] for c in ws[1] if c.fill.fill_type == "solid"
+    }
+    assert fills == HEADER_FILLS
+    assert all(c.font.b for c in ws[1])
+    stats = wb["GetStats"]
+    data = f"Sheet1!D2:D{max(2000, n_rows + 1)}"
+    assert stats["A2"].value == f'=COUNTIF({data}, "<>")'
+    assert stats["B2"].value.ref == "B2:B101"
+    assert stats["B2"].value.text == f"=_xlfn.UNIQUE({data})"
+    assert stats["C2"].value == f'=IF(B2="", "", COUNTIF({data}, B2))'
+
+
+def test_template_drift(tmp_path):
+    """Our own workbook shows no drift; a reordered header or changed dropdown does."""
+    path = write_workbook([], tmp_path / "ok.xlsx")
+    assert template_drift(path) == []
+    wb = load_workbook(path)
+    ws = wb["Sheet1"]
+    ws["D1"], ws["E1"] = ws["E1"].value, ws["D1"].value
+    ws.data_validations.dataValidation[0].formula1 = '"Changed,Removed"'
+    wb.save(tmp_path / "drift.xlsx")
+    problems = template_drift(tmp_path / "drift.xlsx")
+    assert [p.split(":")[0] for p in problems] == ["header differs", "dropdowns differ"]
+
+
+def test_read_validations_spans_columns(tmp_path):
+    """A dropdown over several columns is reported for each of them."""
+    ws = load_workbook(write_workbook([], tmp_path / "ok.xlsx"))["Sheet1"]
+    ws.data_validations.dataValidation[0].sqref = MultiCellRange("B2:C976")
+    found = read_validations(ws)
+    assert found["Git handle of respondent"] == COMMENT_CHOICES
+
+
+def test_cli_check_template(tmp_path):
+    """check-annotation-review-template exits 0 on a match and 1 on drift."""
+    path = write_workbook([], tmp_path / "ok.xlsx")
+    result = CliRunner().invoke(app, ["check-annotation-review-template", str(path)])
+    assert result.exit_code == 0, result.output
+    wb = load_workbook(path)
+    wb["Sheet1"]["B1"] = "COMMENT"
+    wb.save(path)
+    result = CliRunner().invoke(app, ["check-annotation-review-template", str(path)])
+    assert result.exit_code == 1
+    assert "header differs" in result.output

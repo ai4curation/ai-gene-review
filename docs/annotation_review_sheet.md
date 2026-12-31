@@ -8,9 +8,10 @@ Review annotations to GOID"*: one row per existing annotation, a suggested
 action from the requester, and two columns for the group's answer.
 
 `export-annotation-review-sheet` turns the actions in our gene reviews into
-rows of that sheet, so a batch of proposals can be pasted into a copy of the
-template and sent to the groups that made the annotations. It never writes to
-Google Sheets: it writes TSV and CSV files to paste or import.
+rows of that sheet, so a batch of proposals can be sent to the groups that
+made the annotations. It works offline and writes TSV, CSV and `.xlsx` files;
+the `.xlsx` keeps the template's dropdown and formatting (see
+[Template controls](#template-controls)) and becomes a Google Sheet on upload.
 
 ```bash
 # Every REMOVE / MODIFY / MARK_AS_OVER_ANNOTATED row for a project's genes,
@@ -41,11 +42,11 @@ just export-annotation-review-sheet human --term GO:0006287 --descendants --assi
 | `--include-protein-binding` | Keep bare `GO:0005515` protein binding rows. They are left out by default: their REMOVEs follow the blanket protein-binding policy rather than gene-specific reasoning, and they are about two thirds of the human rows. A `--term` filter replaces this default: protein binding rows are kept when the term (or, with `--descendants`, one of its ancestors) is named |
 | `--evidence`, `--exclude-evidence` (repeatable) | Keep or drop GO evidence codes |
 | `--taxon` (repeatable) | Only reviews whose `taxon.id` is one of these `NCBITaxon:` ids |
-| `--format` | `tsv`, `csv` (default both) |
-| `--split-by-group` | Also write `PREFIX-<assigned_by>.tsv/.csv`, since tickets go to groups |
+| `--format` | `tsv`, `csv`, `xlsx` (default all three) |
+| `--split-by-group` | Also write `PREFIX-<assigned_by>.<fmt>`, since tickets go to groups, and add one tab per group to `PREFIX.xlsx` |
 
-Outputs are UTF-8 with LF line endings: `PREFIX.tsv`/`PREFIX.csv` (existing annotations) and, when NEW rows
-were requested and found, `PREFIX-new.tsv`/`PREFIX-new.csv`. NEW proposals are
+Outputs are `PREFIX.<fmt>` (existing annotations) and, when NEW rows
+were requested and found, `PREFIX-new.<fmt>`; TSV and CSV are UTF-8 with LF line endings. NEW proposals are
 not existing GOA rows, so the group has nothing to fix; they are kept apart
 with `Add.` as the suggested action, for the requester to raise separately.
 
@@ -94,6 +95,38 @@ just export-annotation-review-sheet \
 
 It is a snapshot: re-run the command when those reviews change.
 
+## Template controls
+
+GO's template sheet (`1z496xuif_6RrooHLW4kKl0ob-GiZ_JPc0qd7Vv19RyE`) carries
+more than its header, and a TSV/CSV import loses all of it. The `.xlsx` output
+rebuilds it (`src/ai_gene_review/export/annotation_review_workbook.py`):
+
+| Template feature | In the `.xlsx` |
+|---|---|
+| Column B `COMMENT (FIXED /OK) - by Contributor` dropdown: `Changed`, `Removed`, `Checked (and unchanged)`, `Will be automatically fixed (IEA/ISO /P2GO ISS)`; other input rejected | Same list on B2:B976, or to the last row when longer |
+| Header row frozen, bold, wrapped | Same |
+| B1:C1 (the contributor's columns) filled yellow | Same |
+| Auto-filter on the header | Over the rows written, `aigr_*` columns included |
+| Template column widths | Same, for the template columns |
+| `GetStats` tab: total rows, `UNIQUE` of `assigned_by`, count per group, over `Sheet1!D2:D2000` | Same formulas over `Sheet1` (the main tab keeps the template's name so they resolve), extended past row 2000 for a longer sheet; the group list and counts are filled down 100 rows, which the template asks the user to do by hand, so at most 100 groups are listed |
+
+Column B is the only validated column in the template (read 2026-12-14); the
+template's saved filter view is a Sheets-only feature and is not carried.
+
+The route is "write an `.xlsx`, let Drive convert it" rather than "copy the
+template in Drive and fill the copy" because it keeps the command offline and
+testable, needs no Sheets API code, and gives Excel users the same dropdown. A
+template change upstream would not be picked up automatically, so check for
+drift before sending a batch:
+
+```bash
+just check-annotation-review-template   # exports the live template with gog, exits 1 on drift
+```
+
+It compares the header order, the dropdowns, the header fills and the frozen
+row with the exporter's constants (`ai-gene-review check-annotation-review-template
+FILE.xlsx` does the same for a file you exported yourself).
+
 ## Joining to GOA
 
 Review YAML does not record `assigned_by` or the annotation date, so each
@@ -114,8 +147,11 @@ comes only from the review's `extensions`.
 
 ## Sending a ticket
 
-1. Copy the template sheet and import `PREFIX.csv` (File > Import > Replace
-   current sheet), or paste the TSV.
+1. Upload `PREFIX.xlsx` to Drive as a Google Sheet:
+   `just upload-annotation-review-sheet PREFIX.xlsx FOLDER_ID "Review annotations to GO:nnnnnnn ..."`
+   (`gog drive upload --convert`; the sheet stays private until you share it).
+   Opening the `.xlsx` in Sheets and choosing File > Save as Google Sheets
+   does the same.
 2. Check each row; the suggested actions are AI proposals, and the ticket's
    respondents will act on them.
 3. When writing the ticket, do not paste review prose that names upstream

@@ -22,11 +22,11 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
 - Dihydrolipoyl dehydrogenase (E3, L protein): reoxidizes protein-bound
   dihydrolipoamide using NAD+ via an FAD cofactor (RHEA:15045; UniProt evidence
   ECO:0000269 PubMed:11598235).
-  [PMID:22303256 "This reaction is catalyzed by L-protein, a homodimeric dihydrolipoamide dehydrogenase (EC 1.8.1.4). Electrons are first transferred to the co-factor FAD that is re-oxidized by NAD + resulting in the formation of NADH"].
+  [source: PMID:22303256 "This reaction is catalyzed by L-protein, a homodimeric dihydrolipoamide dehydrogenase (EC 1.8.1.4). Electrons are first transferred to the co-factor FAD that is re-oxidized by NAD + resulting in the formation of NADH"].
 - Mitochondrial LPD is shared among the 2-oxoacid dehydrogenase complexes (PDC,
   2-oxoglutarate dehydrogenase, branched-chain 2-oxoacid dehydrogenase) and the
   glycine decarboxylase complex (GDC)
-  [PMID:26116608 "Mitochondrial dihydrolipoyl dehydrogenase (mtLPD; L-protein) is an integral component of several multienzyme systems involved in the tricarboxylic acid (TCA) cycle, photorespiration, and the degradation of branched-chain α-ketoacids"].
+  [source: PMID:26116608 "Mitochondrial dihydrolipoyl dehydrogenase (mtLPD; L-protein) is an integral component of several multienzyme systems involved in the tricarboxylic acid (TCA) cycle, photorespiration, and the degradation of branched-chain α-ketoacids"].
 - Branched-chain 2-oxoacid dehydrogenase activity exists in Arabidopsis
   mitochondria (Taylor et al. 2004), which also uses an E3, but that study does not
   assign the E3 to a specific gene.
@@ -35,21 +35,21 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
 
 - Arabidopsis has two mitochondrial LPD genes; the Arabidopsis Book review lists
   both as L-protein genes
-  [PMID:22303256 "two genes each for P-protein (At4g33010 and At2g26080) and L-protein (At3g17240 and At1g48030)"].
+  [source: PMID:22303256 "two genes each for P-protein (At4g33010 and At2g26080) and L-protein (At3g17240 and At1g48030)"].
 - Lutziger & Oliver 2001 (abstract only in cache): mtLPD1 mRNA is high in green
   leaves and strongly light-induced; mtLPD2 shows the inverse pattern (higher in
   roots) and only moderate light induction. The authors hypothesize that mtLPD1
   is the GDC-associated isoform and mtLPD2 is incorporated into 2-oxoacid
   dehydrogenase complexes, but that the two proteins are interchangeable; the
   mtlpd2 T-DNA knockout has no visible phenotype
-  [PMID:11598235 "we hypothesize that mtLPD1 encodes the protein most often associated with the Gly decarboxylase complex, and mtLPD2 encodes the protein incorporated into alpha-ketoacid dehydrogenase complexes"]
-  [PMID:11598235 "we assume that the proteins, once in the mitochondrial matrix, are interchangeable among the different multienzyme complexes"]
-  [PMID:11598235 "a T-DNA knockout mutant, mtlpd2, which shows no apparent phenotypic change under laboratory growth conditions"].
+  [source: PMID:11598235 "we hypothesize that mtLPD1 encodes the protein most often associated with the Gly decarboxylase complex, and mtLPD2 encodes the protein incorporated into alpha-ketoacid dehydrogenase complexes"]
+  [source: PMID:11598235 "we assume that the proteins, once in the mitochondrial matrix, are interchangeable among the different multienzyme complexes"]
+  [source: PMID:11598235 "a T-DNA knockout mutant, mtlpd2, which shows no apparent phenotypic change under laboratory growth conditions"].
 - Later photorespiration work by the Bauwe/Timm group focused on mtLPD1 as the
-  GDC L protein of leaves [PMID:38861078 "in illuminated, photosynthesizing tissue a vast amount of mtLPD1 is necessary for glycine decarboxylase (GDC), the key enzyme of photorespiration"] and
-  [PMID:38518065 "a shared regulation mechanism mainly on mitochondrial dihydrolipoamide dehydrogenase (mtLPD1)-dependent pathways"].
+  GDC L protein of leaves [source: PMID:38861078 "in illuminated, photosynthesizing tissue a vast amount of mtLPD1 is necessary for glycine decarboxylase (GDC), the key enzyme of photorespiration"] and
+  [source: PMID:38518065 "a shared regulation mechanism mainly on mitochondrial dihydrolipoamide dehydrogenase (mtLPD1)-dependent pathways"].
   Timm et al. 2015 overexpressed the GDC L protein and saw faster photorespiration
-  and growth [PMID:26116608 "The majority of the mtLPD present in photosynthesizing tissue is used for glycine decarboxylase (GDC), necessary for the high-flux photorespiratory glycine-into-serine conversion"];
+  and growth [source: PMID:26116608 "The majority of the mtLPD present in photosynthesizing tissue is used for glycine decarboxylase (GDC), necessary for the high-flux photorespiratory glycine-into-serine conversion"];
   the abstract does not name the isoform, but the same group's later methods paper
   names mtLPD1 as the isoform used by GDC in photosynthesizing tissue (PMID:38861078).
 - Conclusion: the experimental evidence ties mtLPD2 to E3 activity and the
@@ -64,7 +64,7 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   Repeatedly found in mitochondrial proteomes (PMID:11743114, PMID:11743115,
   PMID:14671022, PMID:17137349, PMID:18385124, PMID:22923678, PMID:25293756).
 - Complex I association (IDA, PMID:20197505) is explicitly called a contaminant by
-  the authors [PMID:20197505 "a few contaminating proteins like prohibitin, the β-subunit of ATP synthase (complex V), Ser hydroxymethyltransferase, and lipoamide dehydrogenase"].
+  the authors [source: PMID:20197505 "a few contaminating proteins like prohibitin, the β-subunit of ATP synthase (complex V), Ser hydroxymethyltransferase, and lipoamide dehydrogenase"].
 - NOT Golgi (RCA, PMID:22430844): the Golgi proteome classified it as a
   non-Golgi contaminant; consistent with matrix localization.
 - Cytosol (HDA, PMID:28887381) is likely fractionation carry-over.

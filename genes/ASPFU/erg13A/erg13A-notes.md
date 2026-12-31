@@ -16,9 +16,7 @@
   still correct for erg13A, but the `WITH/FROM` needs to be re-pointed.
 - Yasmin et al. 2012 place mevalonate at the branch point between A. fumigatus
   ergosterol and nonsterol isoprenoid metabolism:
-  [PMID:22106303, "Mevalonate is a key metabolite in the biosynthesis of
-  sterols such as fungal ergosterol and a variety of nonsterol isoprenoid
-  derivatives"].
+  [source: PMID:22106303 "Mevalonate is a key metabolite in the biosynthesis of sterols such as fungal ergosterol and a variety of nonsterol isoprenoid derivatives"].
 - Q4WBQ3 retains the HMG-CoA synthase PROSITE and PANTHER signatures, the
   expected predicted catalytic Glu/Cys/His residues, and HMG-CoA binding
   residues, arguing against loss of catalytic activity.

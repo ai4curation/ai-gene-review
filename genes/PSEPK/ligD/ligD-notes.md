@@ -8,38 +8,29 @@ UNDECIDED.
 
 - Q88HU3 is an unreviewed KT2440 protein with the complete LigD domain
   architecture: IPR014144 phosphoesterase, IPR014145 polymerase, and IPR014146
-  ligase [file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014144;
-  LigD_PE_domain."] [file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014145;
-  LigD_pol_dom."] [file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014146;
-  LigD_ligase_dom."].
+  ligase [source: file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014144; LigD_PE_domain."] [source: file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014145; LigD_pol_dom."] [source: file:PSEPK/ligD/ligD-uniprot.txt "InterPro; IPR014146; LigD_ligase_dom."].
 - PTHR42705 PAINT places DNA polymerase activity, ATP-dependent DNA ligase
   activity, and NHEJ at PTN001627042
-  [file:interpro/panther/PTHR42705/PTHR42705-paint.tsv
-  "PTN001627042	GO:0003887"].
+  [source: file:interpro/panther/PTHR42705/PTHR42705-paint.tsv "PTN001627042 GO:0003887"].
 - Direct work on Pseudomonas aeruginosa LigD supports polymerase-mediated end
-  remodeling [PMID:20018881 "Pseudomonas Ku stimulates POL-catalyzed
-  ribonucleotide addition to a plasmid DSB end"].
+  remodeling [source: PMID:20018881 "Pseudomonas Ku stimulates POL-catalyzed ribonucleotide addition to a plasmid DSB end"].
 - The phosphoesterase domain is not modeled as generic exonuclease activity.
   Pseudomonas LigD removes a terminal ribonucleotide and then hydrolyzes the
   resulting 3-prime phosphate on a DNA repair intermediate
-  [PMID:15897197 "The 3'-ribonuclease and 3'-phosphatase activities are"]. A
+  [source: PMID:15897197 "The 3'-ribonuclease and 3'-phosphatase activities are"]. A
   general RNA exonuclease term is not asserted because the demonstrated
   substrate is ribonucleotide-terminated DNA, and the isolated nuclease domain
   did not behave as an independent processive 3-prime-to-5-prime exonuclease
-  [PMID:16023671 "The nuclease domain did not function independently as a
-  3'-5' exonuclease."].
+  [source: PMID:16023671 "The nuclease domain did not function independently as a 3'-5' exonuclease."].
 - The POL domain prefers ribonucleotides in biochemical assays, but
   GO:0003887 is retained as the PAINT- and UniProt-grounded polymerase term;
   no more specific MF term is asserted without a verified ontology match
-  [PMID:16023671 "DNA-dependent RNA primase activity, catalysing the synthesis
-  of unprimed oligoribonucleotides"].
+  [source: PMID:16023671 "DNA-dependent RNA primase activity, catalysing the synthesis of unprimed oligoribonucleotides"].
 - Direct P. putida genetics links LigD and both its PE and POL domains to
-  stationary-phase mutation spectra [PMID:25942369 "both phosphoesterase (PE)
-  and polymerase (POL) domains"]. The cached paper is abstract-only, so the
+  stationary-phase mutation spectra [source: PMID:25942369 "both phosphoesterase (PE) and polymerase (POL) domains"]. The cached paper is abstract-only, so the
   catalytic assignments remain grounded in domain/family biochemistry.
 - Target-organism Cas9 work perturbed NHEJ-associated KT2440 enzymes during DSB
-  repair [PMID:36475478 "removal or overproduction of NHEJ-associated P. putida
-  KT2440 enzymes on"], directly supporting the pathway assignment.
+  repair [source: PMID:36475478 "removal or overproduction of NHEJ-associated P. putida KT2440 enzymes on"], directly supporting the pathway assignment.
 
 GO:0006310 is modified laterally to GO:0006303 because bacterial NHEJ is a DNA
 repair route, not a child of generic DNA recombination. The three distinct LigD
@@ -63,7 +54,7 @@ the presence of Ku is required at some sites.” The strongest Ku dependence is 
 mcb1; pyrF repair persists. LigD overexpression changes mcb1 mutation spectra.
 Cas9 survivors, altered mutation spectra and direct protein chemistry are different
 evidence types: not every survivor establishes an end-joining event.
-[file:analysis/module_audits/bacterial_nonhomologous_end_joining/literature-acquisition-20261107/Sharaev2022-English.txt]
+[DOI:10.1134/S0026893322060152, open-access English edition of PMID:36475478]
 
 PMID:25942369 examines carbon-starvation mutagenesis in P. putida. Its available
 canonical abstract does not identify the strain. An earlier uncached publisher
@@ -137,3 +128,10 @@ Replace functional methods-only quotes with result statements; retain construct 
 ## 2026-11-08 — source-specific evidence follow-up
 
 Strengthen ATP, duplex/end-binding and multistep rNMP-extension support where applicable; remove duplicate evidence entries. Explicit NEW MF proposals record measured AP/5′-dRP chemistry without assigning a general native BER process. Abstract-only PMID:17293412 is scoped to the quoted mutant-spore phenotype, with no unverified strain details. Original source annotation payloads are unchanged. See the evidence-followup-20261108 receipt for the exact file scope.
+
+## Follow-up 2026-12-25
+
+The repository copy of the Sharaev et al. 2022 English full text was removed from
+`analysis/module_audits/` (no full-text copies are retained per review). The review now cites
+`DOI:10.1134/S0026893322060152`; the RESULTS sentence on LigD dispensability is recorded as
+`supporting_text_fulltext`, because the cached DOI record holds only the abstract.

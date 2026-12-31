@@ -8,15 +8,13 @@ entry ("Probable transporter"). NCBIfam TIGR02718 sider_RhtX_FptX; TC
 ## Literature (no deep-research provider available; own reading)
 
 - Kong et al. 2010 (full text read). Topology: 10 TM helices
-  [PMID:21192796 "consistent with 10 TM domains (Figures 4A and 4B)."]. ampP
+  [source: PMID:21192796 "consistent with 10 TM domains (Figures 4A and 4B)."]. ampP
   mutant lacks maximal beta-lactamase induction and benzylpenicillin induction
-  of the ampC promoter [PMID:21192796 "Benzyl-penicillin dependent induction of
-  PampC-lacZ was lost in PAOampG or PAOampP (Figure 6)."]. The paper reports no
+  of the ampC promoter [source: PMID:21192796 "Benzyl-penicillin dependent induction of PampC-lacZ was lost in PAOampG or PAOampP (Figure 6)."]. The paper reports no
   transport assay; it says only that the topologies are consistent with
   transport.
 - Zhang et al. 2010 (abstract only): ampGh1 (PA4218) deletion had little effect
-  on resistance and PA4218 does not complement ampG mutants [PMID:20713660
-  "resistance while ampGh1 deletion had little effect on the resistance"].
+  on resistance and PA4218 does not complement ampG mutants [source: PMID:20713660 "resistance while ampGh1 deletion had little effect on the resistance"].
 - The RhtX/FptX subfamily assignment suggests a siderophore (ferripyochelin)
   permease; I could not retrieve the FptX literature (PubMed API errors on
   2026-11-05), so the substrate is left open and no siderophore term is

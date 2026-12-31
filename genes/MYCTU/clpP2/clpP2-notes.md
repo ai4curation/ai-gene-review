@@ -11,11 +11,11 @@
 
 ### Essentiality and Drug Target Validation
 
-Both clpP1 and clpP2 are essential for M. tuberculosis viability, a property that distinguishes Mtb from organisms like E. coli where clpP deletion is tolerated. Ollinger et al. (2012) demonstrated this through genetic approaches: "ClpP1 is essential for viability in this organism in culture, since the gene could only be deleted from the chromosome when a second functional copy was provided. Overexpression of clpP1 had no effect on growth in aerobic culture... In contrast, clpP2 overexpression was toxic, suggesting different roles for the two homologs" [PMID:22123255, "clpP2 overexpression was toxic, suggesting different roles for the two homologs"]. This establishes ClpP as a validated drug target.
+Both clpP1 and clpP2 are essential for M. tuberculosis viability, a property that distinguishes Mtb from organisms like E. coli where clpP deletion is tolerated. Ollinger et al. (2012) demonstrated this through genetic approaches: "ClpP1 is essential for viability in this organism in culture, since the gene could only be deleted from the chromosome when a second functional copy was provided. Overexpression of clpP1 had no effect on growth in aerobic culture... In contrast, clpP2 overexpression was toxic, suggesting different roles for the two homologs" [source: PMID:22123255 "clpP2 overexpression was toxic, suggesting different roles for the two homologs"]. This establishes ClpP as a validated drug target.
 
 ### Unique Heterotetradecameric ClpP1P2 Complex
 
-Unlike most bacteria that have a single ClpP forming a homocomplex, M. tuberculosis requires both ClpP1 and ClpP2 to form the active protease. Akopian et al. (2012) demonstrated: "The active ClpP protease from M. tuberculosis is a complex composed of a heptameric ClpP1 and a ClpP2 ring" [PMID:22286948, "Although each formed a tetradecameric structure in vitro, neither was active alone... only when ClpP1 and ClpP2 were mixed together did a proteolytically active complex form"]. This hetero-complex requires the dipeptide activator Z-Leu-Leu (or similar N-blocked peptides) for in vitro activation.
+Unlike most bacteria that have a single ClpP forming a homocomplex, M. tuberculosis requires both ClpP1 and ClpP2 to form the active protease. Akopian et al. (2012) demonstrated: "The active ClpP protease from M. tuberculosis is a complex composed of a heptameric ClpP1 and a ClpP2 ring" [PMID:22286948; quoted from the paper, not in our copy: Although each formed a tetradecameric structure in vitro, neither was active alone... only when ClpP1 and ClpP2 were mixed together did a proteolytically active complex form]. This hetero-complex requires the dipeptide activator Z-Leu-Leu (or similar N-blocked peptides) for in vitro activation.
 
 ### Substrate Specificity
 
@@ -40,7 +40,7 @@ Ingvarsson et al. (2014) solved the crystal structure: "Crystal structure of Myc
 ### Specific Substrate Processing
 
 ClpP2 (in complex with ClpP1 and partner ATPases) degrades specific regulatory substrates:
-- Anti-sigma-E factor RseA: degraded by ClpC1P2 complex upon PknB-dependent phosphorylation, activating the SigE regulon under envelope stress [PMID:20025669, "PknB-dependent phosphorylation of RseA on T39 is required for its cleavage by ClpC1P2 thereby activating the SigE regulon"]
+- Anti-sigma-E factor RseA: degraded by ClpC1P2 complex upon PknB-dependent phosphorylation, activating the SigE regulon under envelope stress [source: PMID:20025669 "PknB-dependent phosphorylation of RseA on T39 is required for its cleavage by ClpC1P2 thereby activating the SigE regulon"]
 - Anti-sigma-D factor RsdA: degraded when in complex with ClpP1 and ClpX, providing selective regulation of sigma factor activity [PMID:23314154]
 - Does NOT act on anti-sigma-L factor RslA (selectivity among anti-sigma factors)
 
@@ -68,3 +68,12 @@ ClpP2 is the proteolytic subunit of the essential ClpP1P2 heterotetradecameric p
 3. Protein quality control (degradation of misfolded proteins)
 4. Regulated proteolysis of anti-sigma factors (RseA, RsdA) for stress response
 5. Essential for viability - validated drug target
+
+
+## PANTHER 19.0 IBA Phylogenetic Context Audit (2026-12-23)
+
+- Generated `clpP2-phylo.yaml` (`PTHR10381:SF26`, leaf `PTN002234379`, 214 aa, 7 steps across 2 duplications below LUCA root `PTN000043558`).
+- Restored GOA `supporting_entities` and added structured `propagation_review` + verbatim `clpP2-phylo.yaml` quotes across all 5 `IBA` rows:
+  - `GO:0009368` (`ACCEPT`, `NO_FAILURE_CORE`, 11/11 seeds, `target_in_seed_clade: true`), `GO:0006515` (`ACCEPT`, `NO_FAILURE_CORE`, 2/2 seeds, `target_in_seed_clade: true`), and `GO:0004176` (`ACCEPT`, `NO_FAILURE_CORE`, 2/2 bacterial seeds `P80244`/`P0A6G7`, `target_in_seed_clade: true`).
+  - `GO:0004252` (`ACCEPT`, `NO_FAILURE_CORE`, 3 bilaterian mitochondrial ClpP seeds `Q16740`/`FBgn0032229`/`WBGene00014172`, `target_in_seed_clade: false`) and `GO:0051117` (`ACCEPT`, `NO_FAILURE_CORE`, single *E. coli* ClpP seed `P0A6G7`, `target_in_seed_clade: false`): transfer holds because `ClpP2` retains the active Ser110-His135-Asp triad (`PMID:22286948`, `PMID:25759383`) and provides the sole AAA+ chaperone docking face on `ClpP1P2` (`PMID:25933022`).
+- Fixed hyphenated line-wrap split (`stress-responsive`) in `core_functions[0].description`.

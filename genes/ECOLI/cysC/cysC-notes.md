@@ -19,3 +19,12 @@ Sources were obtained using normal publication fetches. Abstract-only results ar
 ## Validation outcome
 
 Automatic record-section backfill completed. `just validate ECOLI cysC` passed with no warnings or errors. The complete pre-edit annotation payload comparison passed for every row. The rendered review and helper-generated history accompany this curation.
+
+
+## 2026-12-13 — High-Phylogenetic-Distance IBA Audit (Batch N)
+
+- Generated `cysC-phylo.yaml` (`PTHR11055`, 357 leaves across 22 subfamilies).
+- In PANTHER 19.0, *E. coli* `cysC` (`P0A6J1`, `PTN000868649`, `PTHR11055:SF63`) nests inside the `Tracheophyta` plastid APK clade via horizontal-transfer node `PTN008959897` (57.1% identity to *Arabidopsis* `APK4` `AT5G67520`), placing it 16 steps below Eubacteria root `PTN000114732` (path length 3.356) and 12 steps below Eukaryota node `PTN000114642` (path length 2.045); this bacterial nesting inside `Tracheophyta` is almost certainly a PANTHER gene-tree reconciliation artifact on the short (~170-aa) conserved APS kinase domain rather than a genuine vascular-plant-to-gammaproteobacterial transfer.
+- Added `propagation_review` (`NO_FAILURE_CORE`) on both `IBA` rows:
+  - `GO:0000103` (`sulfate assimilation` at `PTN000114642`): 6 opisthokont seeds on sister branch `PTN000114643` (51.2–56.1% identity over 170–171 columns); fungal `MET14`/`met14`/`sD` seeds share PAPS-reductase reductive sulfate assimilation with *E. coli* CysC (`PMID:1332767`).
+  - `GO:0004020` (`adenylylsulfate kinase activity` at `PTN000114732`): `P0A6J1` is a self-seed (`SUPPORTS_TRANSFER` — expected self-seed grounding from its `IDA` in `PMID:1332767`, not circular evidence), while 9 independent plant, fungal, animal, and mycobacterial APS kinase seeds also sustain the root IBD for monofunctional CysC (distinct from the `SF46`/`SF37`/`SF77`/`SF39` plant ATP sulfurylase clades flagged in `PTHR11055-review.yaml`).

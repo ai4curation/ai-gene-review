@@ -6,8 +6,7 @@
 - Core: R2R3-MYB DNA-binding transcription activator, nucleus, regulation of glucosinolate
   biosynthetic process (aliphatic, Met-derived). GO has no "positive regulation of glucosinolate
   biosynthetic process" nor an aliphatic-specific term; kept GO:0010439 and paired it with
-  GO:0045893 positive regulation of DNA-templated transcription. [PMID:17420480 "PMG1/Myb28 is
-  apparently a master transcription factor"]
+  GO:0045893 positive regulation of DNA-templated transcription. [source: PMID:17420480 "PMG1/Myb28 is apparently a master transcription factor"]
 - GO:0003700 rows MODIFIED to GO:0001216 DNA-binding transcription activator activity
   (transactivation of GSL promoters, PMID:17521412; reciprocal transactivation PMID:18042203).
 - GO:0006355 IEP row (PMID:17420480): the paper actually shows MYB28 activates targets

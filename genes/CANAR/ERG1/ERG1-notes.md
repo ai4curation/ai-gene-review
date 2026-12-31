@@ -32,15 +32,10 @@ tree, so IRD/IKR losses cannot be assessed on this lineage.
   This likewise supports pathway context but not a C. auris ERG1 assay.
 - Direct activity evidence comes from characterized fungal orthologs: C.
   albicans ERG1 expression in S. cerevisiae increased squalene epoxidase
-  activity [PMID:9161422, "overexpressing the C. albicans protein SE activity
-  was 10-fold higher than the"]; a C. glabrata erg1 mutant accumulated the
-  squalene precursor while lowering ergosterol [PMID:15215098, "caused
-  accumulation of the squalene precursor"]; and extra A. fumigatus erg1 copies
+  activity [source: PMID:9161422 "overexpressing the C. albicans protein SE activity was 10-fold higher than the"]; a C. glabrata erg1 mutant accumulated the
+  squalene precursor while lowering ergosterol [source: PMID:15215098 "caused accumulation of the squalene precursor"]; and extra A. fumigatus erg1 copies
   or an engineered ErgA substitution connect the Aspergillus ortholog to
-  terbinafine resistance [PMID:15215099, "identified the gene responsible for
-  TRB resistance as the A. fumigatus squalene"; PMID:16801438, "a single
-  mutation in the ergA gene is sufficient to confer TRB resistance in A.
-  fumigatus"].
+  terbinafine resistance [source: PMID:15215099 "identified the gene responsible for TRB resistance as the A. fumigatus squalene"] [source: PMID:16801438 "a single mutation in the ergA gene is sufficient to confer TRB resistance in A. fumigatus"].
 
 ## Review decisions
 

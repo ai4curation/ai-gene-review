@@ -19,8 +19,7 @@ Ortholog of human ACAT1 (P24752), mitochondrial acetoacetyl-CoA thiolase ("T2").
   lines 256-264]
 - DIOPT: Silva et al. 2022 call CG10932 "the orthologue of the human mitochondrial acetoacetyl-CoA
   thiolase ACAT1, CG10932 (DIOPT score level of homology and conservation: 15 of 15)".
-  [PMID:35177854 "the orthologue of the human mitochondrial acetoacetyl-CoA thiolase ACAT1, CG10932
-  (DIOPT score level of homology and conservation: 15 of 15"]
+  [source: PMID:35177854 "the orthologue of the human mitochondrial acetoacetyl-CoA thiolase ACAT1, CG10932 (DIOPT score level of homology and conservation: 15 of 15"]
 - Reactome (fly): R-DME-70895 Branched-chain amino acid catabolism; R-DME-77108 Utilization of Ketone
   Bodies; R-DME-77111 Synthesis of Ketone Bodies. [file:Acat1-uniprot.txt lines 209-211]
 
@@ -29,18 +28,14 @@ Ortholog of human ACAT1 (P24752), mitochondrial acetoacetyl-CoA thiolase ("T2").
 This is the only substantive functional study in Drosophila. It uses fly Acat1 (CG10932) directly:
 
 - Acat1 is "a key enzyme of KB oxidation", the fly ACAT1 ortholog; RNAi knockdown in adult mushroom
-  body (MB) neurons was used. [PMID:35177854 "we targeted a key enzyme of KB oxidation17,18, the
-  orthologue of the human mitochondrial acetoacetyl-CoA thiolase ACAT1, CG10932"]
+  body (MB) neurons was used. [source: PMID:35177854 "we targeted a key enzyme of KB oxidation17,18, the orthologue of the human mitochondrial acetoacetyl-CoA thiolase ACAT1, CG10932"]
 - Function in vivo: "In neurons, during starvation, KBs are used by ACAT1 to generate acetyl-CoA in
-  the mitochondria for energy". [PMID:35177854 "In neurons, during starvation, KBs are used by ACAT1
-  to generate acetyl-CoA in the mitochondria for energy"] => this is ketone-body CATABOLISM / ketolysis
+  the mitochondria for energy". [source: PMID:35177854 "In neurons, during starvation, KBs are used by ACAT1 to generate acetyl-CoA in the mitochondria for energy"] => this is ketone-body CATABOLISM / ketolysis
   (acetoacetyl-CoA -> 2 acetyl-CoA), i.e. the OXIDATION direction, consistent with human T2 ketolysis.
 - Phenotype: "Downregulation of ACAT1 expression in the adult MB induced a strong memory impairment in
-  starved flies". [PMID:35177854 "Downregulation of ACAT1 expression in the adult MB induced a strong
-  memory impairment in starved flies"] Confirmed with a second non-overlapping RNAi.
+  starved flies". [source: PMID:35177854 "Downregulation of ACAT1 expression in the adult MB induced a strong memory impairment in starved flies"] Confirmed with a second non-overlapping RNAi.
 - Expression: "the expression levels of ACAT1 and Sln, the genes required for K-AM in neurons, did not
-  change in the heads of starved wild-type flies". [PMID:35177854 "the expression levels of ACAT1 and
-  Sln, the genes required for K-AM in neurons, did not change in the heads of starved wild-type flies"]
+  change in the heads of starved wild-type flies". [source: PMID:35177854 "the expression levels of ACAT1 and Sln, the genes required for K-AM in neurons, did not change in the heads of starved wild-type flies"]
 
 IMPORTANT curation note: In this paper, ketone-body *synthesis* (ketogenesis) in cortex glia is
 attributed to "the successive actions of a thiolase, the HMGS and the HMG-CoA lyase" — the thiolase

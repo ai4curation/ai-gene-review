@@ -24,14 +24,14 @@ No ProtNLM2 file or prediction-evidence folder was opened.
   G-quadruplex terms were not propagated, and I treat that as deliberate.
 
 ### Experimental evidence on Glo itself (Drosophila)
-- Binds nanos TCE stem-loop III; repression in vivo tracks binding [PMID:16516833 "We establish that the ability of the TCE to repress translation in vivo reflects its ability to bind Glorund in vitro."]
-- Direct 3'UTR interaction [PMID:19013444 "through a direct interaction with its 3' untranslated region"]
-- Each qRRM binds G-tract RNA; crystal structures of qRRM1-3 [PMID:28380354 "Each qRRM domain bound independently to G-tract RNA (Figure 2)"]
-- Any two qRRMs suffice for nos repression [PMID:37427795 "In vivo experiments further indicated that any two qRRMs are sufficient to repress nos translation."]
-- Post-initiation repression; polysome co-sedimentation [PMID:21460235 "provide evidence that Glo mediates this event"]
-- dFMRP recruitment via qRRM2 [PMID:35699205 "Glo's qRRM2 domain specifically and directly interacts with dFMRP"]
-- Direct Hrp48 and Hfp binding; nuclear + cytoplasmic; otu-104 rescue; direct test of otu splicing inconclusive [PMID:19013444 "whereas Glo and Hrp48 are both nuclear and cytoplasmic"; "proved inconclusive"]
-- G-tract mode alone suffices for chromosome dispersion and D/V functions [PMID:28380354 "Our finding that the G-tract binding mode alone is required for Glo function in dorsal-ventral patterning and chromosome dispersion supports this idea."]
+- Binds nanos TCE stem-loop III; repression in vivo tracks binding [source: PMID:16516833 "We establish that the ability of the TCE to repress translation in vivo reflects its ability to bind Glorund in vitro."]
+- Direct 3'UTR interaction [source: PMID:19013444 "through a direct interaction with its 3' untranslated region"]
+- Each qRRM binds G-tract RNA; crystal structures of qRRM1-3 [source: PMID:28380354 "Each qRRM domain bound independently to G-tract RNA (Figure 2)"]
+- Any two qRRMs suffice for nos repression [source: PMID:37427795 "In vivo experiments further indicated that any two qRRMs are sufficient to repress nos translation."]
+- Post-initiation repression; polysome co-sedimentation [source: PMID:21460235 "provide evidence that Glo mediates this event"]
+- dFMRP recruitment via qRRM2 [source: PMID:35699205 "Glo's qRRM2 domain specifically and directly interacts with dFMRP"]
+- Direct Hrp48 and Hfp binding; nuclear + cytoplasmic; otu-104 rescue; direct test of otu splicing inconclusive [source: PMID:19013444 "whereas Glo and Hrp48 are both nuclear and cytoplasmic"] [source: PMID:19013444 "proved inconclusive"]
+- G-tract mode alone suffices for chromosome dispersion and D/V functions [source: PMID:28380354 "Our finding that the G-tract binding mode alone is required for Glo function in dorsal-ventral patterning and chromosome dispersion supports this idea."]
 - RNAi lipid phenotypes (PMID:33537463, PMID:41837177) and overexpression testis phenotype
   (PMID:39092172): not used for process annotation (indirect, RNAi-only or gain-of-function).
 

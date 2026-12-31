@@ -1,76 +1,21 @@
-# Bioinformatics Analysis: tam10 vs Human KNOP1
+# Sequence and domain comparison of fission yeast Tam10 and human KNOP1
 
-## Executive Summary
+The two proteins share the SMAP domain. Its presence explains why human KNOP1 is a plausible comparator. Neither the shared signature nor the short pairwise alignment resolves one-to-one orthology, RNA binding or localization in fission yeast.
 
-The analysis reveals **NO convincing evidence for homology** between S. pombe tam10 and human KNOP1, contradicting the ISO annotation in the GOA file.
+| Record | Protein length | Pfam | InterPro |
+| --- | ---: | --- | --- |
+| S. pombe Tam10, G2TRQ9 | 168 aa | PF15477 | IPR028124 |
+| Human KNOP1, Q1ED39 | 458 aa | PF15477 | IPR028124 |
 
-## Key Findings
+The archived alignment in `final_verdict.txt` has 28 matches in 50 paired positions (56.0%). Relative to all 80 alignment columns the same matches give 35.0%. Relative to the full Tam10 sequence they give 16.7%. That last denominator includes residues outside the alignment. The original analysis incorrectly treated it as aligned sequence identity and overlooked the shared domain.
 
-### 1. Primary Citation (PMID: 21270388)
-- Bitton et al. (2011) identified tam10 as a novel S. pombe gene
-- The paper does not explicitly state tam10 has "no orthologs" but classifies related genes as "sequence orphans" with no detectable conservation
+## Record check
 
-### 2. Deep Research Claim
-From tam10-deep-research.md:
-- States tam10 is "poorly conserved" and a "sequence orphan"
-- Claims "no clear orthologs" exist in other fungi or higher eukaryotes
-- Specifically notes "no homolog exists in budding yeast or higher eukaryotes"
+The Tam10 family entries are in `../tam10-uniprot.txt`. The human entry was checked on 2026-12-27 (UniProtKB Q1ED39, entry version 148). Its Pfam and InterPro entries describe the same domain. They count as one line of evidence.
 
-### 3. GOA Annotation Conflict
-The GOA file contains:
-- ISO annotation to UniProtKB:Q1ED39 (human KNOP1)
-- ISS annotation for nucleolar localization based on Q1ED39
-- Both annotations dated 2014-2017
+```sh
+rg '^DR   (Pfam|InterPro);' ../tam10-uniprot.txt
+curl -fsSL 'https://rest.uniprot.org/unisave/Q1ED39?format=txt&versions=148' | rg '^DR   (Pfam|InterPro);'
+```
 
-### 4. Sequence Analysis Results
-
-#### Identity Measurements:
-- **16.7% sequence identity** (28 matches over 168 aa tam10 length)
-- Only 50 non-gap positions align between the proteins
-- Alignment covers only a small fraction of both proteins
-
-#### Protein Characteristics:
-| Feature | tam10 | KNOP1 |
-|---------|-------|-------|
-| Length | 168 aa | 458 aa |
-| Lysine content | 20.2% | 17.5% |
-| Basic residues | 26.8% | 25.5% |
-| Lysine-rich regions | 38 | 144 |
-
-## Conclusion
-
-### Evidence Assessment:
-
-**Against Homology:**
-- Very low sequence identity (16.7%) - below typical ortholog threshold (>25-30%)
-- tam10 is 2.7x smaller than KNOP1
-- Original paper classified similar genes as "sequence orphans"
-- No domain conservation detected
-
-**Potential Similarities:**
-- Both proteins are lysine-rich
-- Both have nucleolar localization (per GO annotation)
-- Similar overall basic residue composition
-
-### Final Verdict:
-
-The ISO annotation linking tam10 to KNOP1 appears to be **INCORRECT** or based on:
-1. Functional analogy (both lysine-rich, nucleolar) rather than homology
-2. Computational prediction without proper validation
-3. Possible annotation error
-
-**The deep research's characterization of tam10 having "no orthologs" is supported by our analysis.**
-
-## Recommendations
-
-1. The ISO annotation to KNOP1 should be reviewed and likely removed
-2. The ISS nucleolar localization (based on KNOP1) should also be reconsidered
-3. tam10 should remain classified as an orphan gene pending further evidence
-4. Any functional annotations should be based on direct experimental evidence in S. pombe
-
-## Methods
-
-- Global pairwise alignment using Bio.Align.PairwiseAligner
-- Sequences retrieved from UniProt (G2TRQ9 and Q1ED39)
-- Multiple identity calculation methods to ensure accuracy
-- Composition and regional analyses performed
+Human KNOP1 also carries a nucleolar assignment. The domain comparison identifies no localization signal whose conservation would establish that compartment for Tam10. Endogenous imaging in fission yeast would test the transfer.

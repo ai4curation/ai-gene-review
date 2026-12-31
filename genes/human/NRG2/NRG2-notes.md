@@ -12,12 +12,9 @@ NRG2 sits in the vertebrate neuregulin-2 branch of PTHR11100 and is a membrane
 precursor for an ErbB-family ligand. Its two 1997 discovery papers both support
 direct receptor-ligand biology. Chang et al. showed that recombinant
 neuregulin-2 beta induces ErbB2/3/4 phosphorylation and only activates cells
-with ErbB3 and/or ErbB4 [PMID:9168114 "neuregulin-2beta only activates those
-with ErbB3 and/or ErbB4, suggesting that signalling by neuregulin-2 is
-mediated by ErbB3 and/or ErbB4 receptors"]. Carraway et al. independently
+with ErbB3 and/or ErbB4 [source: PMID:9168114 "neuregulin-2beta only activates those with ErbB3 and/or ErbB4, suggesting that signalling by neuregulin-2 is mediated by ErbB3 and/or ErbB4 receptors"]. Carraway et al. independently
 identified NRG2 as a distinct gene whose EGF-like domain binds ErbB3 and ErbB4
-[PMID:9168115 "the EGF-like domain of the new ligands binds to both the
-ErbB3- and ErbB4-receptor tyrosine kinases"].
+[source: PMID:9168115 "the EGF-like domain of the new ligands binds to both the ErbB3- and ErbB4-receptor tyrosine kinases"].
 
 The GOA row set contained no direct `GO:0048018` receptor ligand activity row
 despite retaining both signaling-receptor-binding and signal-transduction rows.

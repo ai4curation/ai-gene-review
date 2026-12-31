@@ -19,22 +19,16 @@ cached full texts in `publications/`.
 ## Experimental work on Drosophila MUS81
 
 - Trowbridge et al. 2007 [PMID:17603121] generated mus81 (mus81Nhe) and mms4 mutants.
-  Drosophila MMS4 interacts with MUS81 in yeast two-hybrid ["After confirming that the
-  product of this gene interacts with MUS81 in a yeast two-hybrid assay"].
-  No role in meiotic crossing over ["Unlike the case in fungi, we did not find any role
-  for MUS81-MMS4 in meiotic crossing over."]. Hypersensitive to camptothecin only
-  ["mus81 and mms4 mutants are hypersensitive to camptothecin; however, these mutants
-  are not hypersensitive to other agents that generate lesions that slow or block DNA
-  replication"]. Synthetic lethality with mus309 (Blm), partially suppressed by spn-A
+  Drosophila MMS4 interacts with MUS81 in yeast two-hybrid [source: PMID:17603121 "After confirming that the product of this gene interacts with MUS81 in a yeast two-hybrid assay"].
+  No role in meiotic crossing over [source: PMID:17603121 "Unlike the case in fungi, we did not find any role for MUS81-MMS4 in meiotic crossing over."]. Hypersensitive to camptothecin only
+  [source: PMID:17603121 "mus81 and mms4 mutants are hypersensitive to camptothecin; however, these mutants are not hypersensitive to other agents that generate lesions that slow or block DNA replication"]. Synthetic lethality with mus309 (Blm), partially suppressed by spn-A
   (Rad51) mutation; mus81 mutants are hyposensitive to HU.
 - Andersen et al. 2011 [PMID:22022278] compared double mutants of mus309 with mus81,
   Gen and mus312/slx1: "MUS81 is the catalytic subunit of a heterodimeric endonuclease
   (MUS81–MMS4)." and "Therefore, three putative HJ resolvases – MUS81–MMS4, GEN, and
   MUS312–SLX1 are essential in the absence of DmBLM." mus81; Gen double mutants show
   elevated apoptosis in wing discs. The authors interpret the lethality as failure to
-  process replication-fork structures ["This suggests that synthetic lethality between
-  Gen and mus309 and between mus81 and mus309 are not due to inability to dissolve dHJs
-  or disrupt D-loops, but to inability to process replication fork structures."].
+  process replication-fork structures [source: PMID:22022278 "This suggests that synthetic lethality between Gen and mus309 and between mus81 and mus309 are not due to inability to dissolve dHJs or disrupt D-loops, but to inability to process replication fork structures."].
   This paper is the source of the FlyBase IGI DNA repair annotation (with mus309).
 - Kuo et al. 2014 [PMID:25205745]: "Spontaneous mitotic crossovers that occur in the
   absence of FANCM require the MUS312 nuclease scaffold protein and either MUS81 or

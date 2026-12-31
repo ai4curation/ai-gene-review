@@ -25,12 +25,10 @@ environment). These notes were built manually on 2026-10-01 from cached publicat
 
 ## Biology
 
-- M. brevicollis is strictly unicellular [PMID:18273011 "Although M. brevicollis is
-  strictly unicellular, other choanoflagellates facultatively form colonies"]; it has no
+- M. brevicollis is strictly unicellular [source: PMID:18273011 "Although M. brevicollis is strictly unicellular, other choanoflagellates facultatively form colonies"]; it has no
   organs and is not known to form rosettes.
 - Wts homologs occur across opisthokonts; Hpo homologs are absent from M. brevicollis
-  [PMID:22832104 "except for M. brevicollis and non-chytrid fungi, most likely due to
-  secondary loses"].
+  [source: PMID:22832104 "except for M. brevicollis and non-chytrid fungi, most likely due to secondary loses"].
 - Hippo pathway erosion specific to M. brevicollis [PMID:38729842]: mbYki lacks consensus
   HXRXXS Warts motifs ("mbYki has no consensus"), the M. brevicollis Hippo gene carries an
   insertion "predicted to truncate the protein at the beginning of the kinase domain", and
@@ -42,11 +40,8 @@ environment). These notes were built manually on 2026-10-01 from cached publicat
   or genetics; the organism has no published gene-knockout data for this locus).
 - Closest functional evidence:
   - S. rosetta warts KO: larger rosettes (~2x cells), slower proliferation
-    [DOI:10.1101/2024.07.13.603360 "warts pac1 cells grew into giant rosettes containing
-    about twice as many cells as wild-type ones"; "On the other hand, hippopac1 and warts
-    pac1 KO clones proliferated markedly slower"]. Reviewed in genes/SALRS/warts.
-  - Capsaspora coWts KO: coYki becomes nuclear [PMID:38517944 "Together, these results show
-    that the Capsaspora Hippo kinase cascade regulates coYki by cytoplasmic sequestration"].
+    [source: DOI:10.1101/2024.07.13.603360 "warts pac1 cells grew into giant rosettes containing about twice as many cells as wild-type ones"] [source: DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]. Reviewed in genes/SALRS/warts.
+  - Capsaspora coWts KO: coYki becomes nuclear [source: PMID:38517944 "Together, these results show that the Capsaspora Hippo kinase cascade regulates coYki by cytoplasmic sequestration"].
     Reviewed in genes/CAPO3/coWts.
 
 ## PANTHER / IBA (Track C)

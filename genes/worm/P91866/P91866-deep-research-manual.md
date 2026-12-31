@@ -19,15 +19,11 @@ PubMed searches for "F32H2.6" return no paper about the gene. The only primary p
 is Kniazeva et al. 2004 (PMID:15340492, full text cached), on monomethyl branched-chain fatty acids:
 
 - F32H2.6 is a short homolog of the single predicted fatty acid synthase gene F32H2.5 (fasn-1) and
-  can encode only its N-terminal part [PMID:15340492 "There is one predicted FAS gene, F32H2.5, and
-  its shorter homolog, F32H2.6, in the C. elegans genome. The latter can only encode the N-terminal
-  portion of the protein."].
+  can encode only its N-terminal part [source: PMID:15340492 "There is one predicted FAS gene, F32H2.5, and its shorter homolog, F32H2.6, in the C. elegans genome. The latter can only encode the N-terminal portion of the protein."].
 - The two genes share extended nucleotide identity, so RNAi against either may hit both
-  [PMID:15340492 "These genes share extended nucleotide identity, and RNAi of one could thus possibly
-  affect the other."].
+  [source: PMID:15340492 "These genes share extended nucleotide identity, and RNAi of one could thus possibly affect the other."].
 - RNAi "of F32H2.5 and F32H2.6" caused lethal growth arrest (data not shown) without changing fatty
-  acid composition [PMID:15340492 "the RNAi-mediated disruption of F32H2.5 and F32H2.6 resulted in
-  multiple defects and a lethal growth arrest (unpublished data)"]. Because of the cross-targeting
+  acid composition [source: PMID:15340492 "the RNAi-mediated disruption of F32H2.5 and F32H2.6 resulted in multiple defects and a lethal growth arrest (unpublished data)"]. Because of the cross-targeting
   caveat, this phenotype cannot be attributed to F32H2.6 rather than fasn-1.
 
 ## Sequence analysis (this review)

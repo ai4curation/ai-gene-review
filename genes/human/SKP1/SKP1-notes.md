@@ -10,7 +10,7 @@ P63208 is **SKP1**, the small adaptor subunit of SCF ligases — *not* SKP2, whi
 F-box substrate receptors that dock onto it. The deep-research report flags this explicitly, and it
 matters because a large fraction of the GOA rows cite papers whose titles name a receptor
 (SKP2, FBXW7, beta-TrCP, cyclin F, FBXO7…) rather than SKP1
-[file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 is not **SKP2**. SKP2 is an F-box substrate receptor that binds SKP1 in the SCF^SKP2 complex"].
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 is not **SKP2**. SKP2 is an F-box substrate receptor that binds SKP1 in the SCF^SKP2 complex"].
 Aliases in the record: p19skp1, OCP2/OCP-II (organ of Corti protein 2), TCEB1L, SKP1A.
 
 ## 2. What SKP1 actually does
@@ -20,51 +20,51 @@ Two contacts, no chemistry:
 - N-terminal BTB/POZ-like region → the first cullin repeat at the CUL1 N-terminus.
 - Adaptable C-terminal helices → the ~40-residue F-box motif of a substrate receptor.
 
-[file:human/SKP1/SKP1-deep-research-falcon.md "Human SKP1 contains an N-terminal BTB/POZ-like region participating in CUL1 association and a helical, conformationally adaptable C-terminal region that binds F-box domains."]
-[file:human/SKP1/SKP1-uniprot.txt "In the SCF complex, serves as an adapter that links the F-box protein to CUL1."]
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "Human SKP1 contains an N-terminal BTB/POZ-like region participating in CUL1 association and a helical, conformationally adaptable C-terminal region that binds F-box domains."]
+[source: file:human/SKP1/SKP1-uniprot.txt "In the SCF complex, serves as an adapter that links the F-box protein to CUL1."]
 
 The SCF crystal structure is the anchor: CUL1's stalk "binds the Skp1-F boxSkp2 protein
 substrate-recognition complex at its tip"
-[PMID:11961546 "The long stalk, which consists of three repeats of a novel five-helix motif, binds the Skp1-F boxSkp2 protein substrate-recognition complex at its tip"],
+[source: PMID:11961546 "The long stalk, which consists of three repeats of a novel five-helix motif, binds the Skp1-F boxSkp2 protein substrate-recognition complex at its tip"],
 and the beta-TrCP1-SKP1-beta-catenin structure shows the substrate being read by the **receptor's**
 WD40 domain
-[PMID:12820959 "The 3.0 A structure of a beta-TrCP1-Skp1-beta-catenin complex reveals the basis of substrate recognition by the beta-TrCP1 WD40 domain"].
+[source: PMID:12820959 "The 3.0 A structure of a beta-TrCP1-Skp1-beta-catenin complex reveals the basis of substrate recognition by the beta-TrCP1 WD40 domain"].
 
 SKP1 is catalytically inert and has no substrate specificity of its own
-[file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 provides structural connectivity rather than catalytic chemistry. It has no established intrinsic enzymatic reaction, catalytic substrate, or transporter function."]
-[file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 therefore supports a large repertoire of SCF complexes but does not possess a single meaningful “substrate specificity” of its own."].
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 provides structural connectivity rather than catalytic chemistry. It has no established intrinsic enzymatic reaction, catalytic substrate, or transporter function."]
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 therefore supports a large repertoire of SCF complexes but does not possess a single meaningful ... substrate specificity ... of its own."].
 Its flexibility is what lets one adaptor accept structurally diverse F-box domains (NMR, PDB 5XYL;
 mobile loop 1 35–49, loop 2 67–84, partly formed H7, disordered C-tail)
-[file:human/SKP1/SKP1-deep-research-falcon.md "This mixture of a stable core and mobile interaction surfaces provides a plausible physical basis for accommodating many structurally distinct F-box domains."].
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "This mixture of a stable core and mobile interaction surfaces provides a plausible physical basis for accommodating many structurally distinct F-box domains."].
 
 Beyond canonical SCF, SKP1 sits in:
 
 - **CRL7(FBXW8)** — SKP1-FBXW8 docks onto CUL7 and links it to a neddylated CUL1-RBX1 catalytic module
-  [PMID:35982156 "our data indicate that CRL7 serves as a substrate receptor linked via SKP1-FBXW8 to a neddylated CUL1-RBX1 catalytic module mediating ubiquitination"].
+  [source: PMID:35982156 "our data indicate that CRL7 serves as a substrate receptor linked via SKP1-FBXW8 to a neddylated CUL1-RBX1 catalytic module mediating ubiquitination"].
 - **CUL1-RING(FBXL4)**, mitochondrial, degrading BNIP3/BNIP3L
-  [file:human/SKP1/SKP1-uniprot.txt "Also acts as a core component of the Cul1- RING(FBXL4) ubiquitin ligase complex, which mediates the ubiquitination and subsequent proteasomal degradation of BNIP3 and BNI3L"].
+  [source: file:human/SKP1/SKP1-uniprot.txt "Also acts as a core component of the Cul1- RING(FBXL4) ubiquitin ligase complex, which mediates the ubiquitination and subsequent proteasomal degradation of BNIP3 and BNI3L"].
 - **MYCBP2/PAM-FBXO45-SKP1**, with *no cullin at all*, where SKP1 does more than scaffold
-  [PMID:29997255 "forms a noncanonical Skp/Cullin/F-box (SCF) complex that contains the F-box protein FBXO45 and SKP1 but lacks CUL1"]
-  [PMID:29997255 "we demonstrate a novel role for SKP1 as an auxiliary component of the target recognition module that enhances binding of FBXO45 to NMNAT2"].
+  [source: PMID:29997255 "forms a noncanonical Skp/Cullin/F-box (SCF) complex that contains the F-box protein FBXO45 and SKP1 but lacks CUL1"]
+  [source: PMID:29997255 "we demonstrate a novel role for SKP1 as an auxiliary component of the target recognition module that enhances binding of FBXO45 to NMNAT2"].
 - **PRC1.1 / BCOR** variant Polycomb complexes, via the F-box/JmjC protein KDM2B/FBXL10
-  [file:human/SKP1/SKP1-uniprot.txt "The KDM2B-SKP1 heterodimeric complex interacts with the PCGF1-BCORL heterodimeric complex to form a homotetrameric polycomb repression complex 1 (PRC1.1)"]
-  [PMID:16943429 "the BCOR complex contains components of a second ubiquitin E3 ligase, namely, SKP1 and FBXL10 (JHDM1B)"].
+  [source: file:human/SKP1/SKP1-uniprot.txt "The KDM2B-SKP1 heterodimeric complex interacts with the PCGF1-BCORL heterodimeric complex to form a homotetrameric polycomb repression complex 1 (PRC1.1)"]
+  [source: PMID:16943429 "the BCOR complex contains components of a second ubiquitin E3 ligase, namely, SKP1 and FBXL10 (JHDM1B)"].
 
 A genuinely **non-degradative** activity, which I treated as a third core function: the nuclear
 export signal of FBXO7 lies *inside* its F-box, so SKP1 and CRM1 compete for the same surface
-[PMID:21378169 "the NES was embedded within the F-box domain, which is bound by Skp1 and enables the F-box protein to form part of an E3 ubiquitin ligase"]
-[PMID:21378169 "Skp1 binding prevented Fbxo7 from contacting CRM1"]
-[PMID:21378169 "We propose that this competitive binding allowed Fbxo7 to accumulate within the nucleus starting at the G1/S transition"].
+[source: PMID:21378169 "the NES was embedded within the F-box domain, which is bound by Skp1 and enables the F-box protein to form part of an E3 ubiquitin ligase"]
+[source: PMID:21378169 "Skp1 binding prevented Fbxo7 from contacting CRM1"]
+[source: PMID:21378169 "We propose that this competitive binding allowed Fbxo7 to accumulate within the nucleus starting at the G1/S transition"].
 More than ten other F-box proteins share this NES placement, so it is not a one-receptor quirk, and
 SKP1 itself is the entity doing the occluding — participation, not mere necessity.
 
 ## 3. Localization
 
 Nucleus/nucleoplasm, cytosol/cytoplasm, chromatin (via PRC1.1) and centrosome
-[file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 is intracellular and has been detected in the **cytoplasm, nucleus, and centrosome**, fitting the locations of its many SCF partners and substrates."].
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "SKP1 is intracellular and has been detected in the **cytoplasm, nucleus, and centrosome**, fitting the locations of its many SCF partners and substrates."].
 The centrosome data are strong quantitatively
-[file:human/SKP1/SKP1-deep-research-falcon.md "approximately **97% of purified centriole doublets** stained for SKP1, centrosome preparations were estimated to contain at least approximately **500 SKP1 molecules per centrosome**"]
-[file:human/SKP1/SKP1-deep-research-falcon.md "Anti-Skp1 or anti-Cul1 antibodies inhibited centriole separation in a cell-free system"],
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "approximately **97% of purified centriole doublets** stained for SKP1, centrosome preparations were estimated to contain at least approximately **500 SKP1 molecules per centrosome**"]
+[source: file:human/SKP1/SKP1-deep-research-falcon.md "Anti-Skp1 or anti-Cul1 antibodies inhibited centriole separation in a cell-free system"],
 but the targeting is receptor-driven (cyclin F, FBXW5, FBXL13), so I kept centrosome **non-core**,
 matching how RBX1 was handled on the same reference (PMID:20596027).
 
@@ -98,9 +98,9 @@ functions (GO:1990444, GO:0160072) are already annotated.
 **GO:0019904 protein domain specific binding (IPI, with mouse Cacybp/SIP Q9CXW3) → MODIFY to
 GO:0160072.** Verified the partner via UniProt REST: Q9CXW3 = mouse Cacybp (calcyclin-binding
 protein = SIP). The paper maps the contact to SIP's CS domain
-[PMID:15996101 "Skp1 engages the SIP CS domain exclusively through weak interactions that are not coupled to the other domains"]
+[source: PMID:15996101 "Skp1 engages the SIP CS domain exclusively through weak interactions that are not coupled to the other domains"]
 and describes SKP1 doing its usual job in a non-cullin assembly
-[PMID:15996101 "The principal role of the modular structure of SIP appears to be in bringing these two proteins into physical proximity and orchestrating the orientation required for polyubiquitination of beta-catenin in the intact SCF-type complex"].
+[source: PMID:15996101 "The principal role of the modular structure of SIP appears to be in bringing these two proteins into physical proximity and orchestrating the orientation required for polyubiquitination of beta-catenin in the intact SCF-type complex"].
 
 **Ortholog-transfer rows (GO:0000775 centromeric region, GO:0007129 meiotic pairing) →
 KEEP_AS_NON_CORE, not REMOVE.** Checked the source via QuickGO: mouse Skp1 (Q9WTX5) carries
@@ -121,7 +121,7 @@ the adaptor or to whichever F-box protein it is carrying? Kept as **non-core** w
 SKP1-containing ligase demonstrably acts (iron homeostasis via FBXL5; circadian period via
 FBXL3/FBXL21; TOR signalling via FBXO9; BMP via FBXL15; inflammation via FBXO3; xenophagy via FBXO2 —
 where SKP1 was explicitly shown to be required
-[PMID:34515398 "SCF components such as SKP1, CUL1, and ROC1 are required for ubiquitin-mediated xenophagy against GAS"];
+[source: PMID:34515398 "SCF components such as SKP1, CUL1, and ROC1 are required for ubiquitin-mediated xenophagy against GAS"];
 mitophagy via the FBXL4 ligase of which SKP1 is a *core* subunit per UniProt; centrosome duplication
 regulation; DNA-damage checkpoint via FBX4; NMJ/synapse assembly via the MYCBP2-FBXO45-SKP1 module).
 Marked **over-annotated** where the claim is a distal organismal phenotype of one receptor or where
@@ -138,7 +138,7 @@ the identical NAS references.
   and does not address centrosomes at all, so it cannot carry the direct term either.
 - GO:0060271 cilium assembly → GO:1902017 *regulation of* cilium assembly. SCF(FBXW5) removes the
   depolymerase MCAK whose excess blocks ciliogenesis
-  [PMID:34368969 "loss of Fbxw5 leads to increased MCAK levels at basal bodies and impairs ciliogenesis in the following G1"].
+  [source: PMID:34368969 "loss of Fbxw5 leads to increased MCAK levels at basal bodies and impairs ciliogenesis in the following G1"].
 
 **GO:0000151 ubiquitin ligase complex → ACCEPT (not MODIFY to GO:0019005).** The general parent is
 the right level here precisely because SKP1 is *not* confined to SCF: CRL7(FBXW8) and the
@@ -162,10 +162,10 @@ Tempting candidates and why each was rejected:
   do not show.
 - *Centriole separation / chromosome stability process terms.* SKP1 depletion does cause replication
   stress, micronuclei and chromothripsis
-  [file:human/SKP1/SKP1-deep-research-falcon.md "Human SKP1 depletion increases Cyclin E1 and produces replication stress, DNA double-strand-break markers, micronuclei, altered chromosome numbers, and chromothriptic events."],
+  [source: file:human/SKP1/SKP1-deep-research-falcon.md "Human SKP1 depletion increases Cyclin E1 and produces replication stress, DNA double-strand-break markers, micronuclei, altered chromosome numbers, and chromothriptic events."],
   but this is necessity evidence for assembling the whole SCF repertoire, not participation in a
   distinct process — as the deep-research report itself concludes
-  [file:human/SKP1/SKP1-deep-research-falcon.md "the most precise interpretation is not that SKP1 constitutes a stand-alone “genome-stability pathway,” but that an adequate pool of SKP1 is required to assemble multiple SCFs whose coordinated substrate turnover prevents replication and mitotic errors."]
+  [source: file:human/SKP1/SKP1-deep-research-falcon.md "the most precise interpretation is not that SKP1 constitutes a stand-alone ... genome-stability pathway, ... but that an adequate pool of SKP1 is required to assemble multiple SCFs whose coordinated substrate turnover prevents replication and mitotic errors."]
   Existing GO:0031146 / GO:0043161 / GO:0000082 already express what SKP1 contributes.
 
 ## 6. Consistency with partners and models

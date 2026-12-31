@@ -24,21 +24,14 @@ PubMed E-utilities returned server errors that day). Primary data on PA3825:
      wet weight), we cannot conclude that any particular DGC or PDE domain does not
      have the corresponding enzymatic activity in vivo".
 2. Bellini et al. 2017 [PMID:28186120], full text cached. The purified EAL domain is
-   an active c-di-GMP PDE [PMID:28186120 "In vitro PA3825EAL was able to convert
-   c-di-GMP to pGpG, with a kcat of 0.35 ± 0.1 s−1, in the presence of Mn2+"]. Crystal
+   an active c-di-GMP PDE [source: PMID:28186120 "In vitro PA3825EAL was able to convert c-di-GMP to pGpG, with a kcat of 0.35 ± 0.1 s−1, in the presence of Mn2+"]. Crystal
    structures with substrate/product reveal a third metal site. The knockout had no
-   motility phenotype [PMID:28186120 "Neither swimming, swarming, nor twitching
-   motilities were affected in the PA3825 knockout strain under conditions tested."].
+   motility phenotype [source: PMID:28186120 "Neither swimming, swarming, nor twitching motilities were affected in the PA3825 knockout strain under conditions tested."].
    The paper calls PA3825 "a two-domain cytoplasmic protein", which conflicts with the
    two predicted TM helices; the CSS domain is predicted to resemble periplasmic
    sensor domains, which fits a membrane topology.
 3. Eilers et al. 2022 [PMID:35935233], PAO1 deletion library, full text cached.
-   Deletion raised early attachment [PMID:35935233 "Out of the 8 proteins in this
-   category, deletion of two genes encoding EAL-harboring enzymes, PA2200 and PA3825,
-   resulted in elevated attachment levels, as would be expected for genes encoding
-   PDEs"] and flow-cell biomass [PMID:35935233 "Only four mutants exhibited elevated
-   biomass measurements, namely PA0847 (Zhang et al., 2019), PA1107 (roeA; Cole and
-   Lee, 2016), PA4367 and PA3825"]. So PA3825 restrains biofilm formation.
+   Deletion raised early attachment [source: PMID:35935233 "Out of the 8 proteins in this category, deletion of two genes encoding EAL-harboring enzymes, PA2200 and PA3825, resulted in elevated attachment levels, as would be expected for genes encoding PDEs"] and flow-cell biomass [source: PMID:35935233 "Only four mutants exhibited elevated biomass measurements, namely PA0847 (Zhang et al., 2019), PA1107 (roeA; Cole and Lee, 2016), PA4367 and PA3825"]. So PA3825 restrains biofilm formation.
 4. Scherhag et al. 2023 (PMID:37441524; PMC10335732 Table 1, read on PMC, not cited
    in the YAML because the cached text omits the table) lists PA3825 as a
    cytoplasmic-membrane ("cm") protein found in their membrane proteome.

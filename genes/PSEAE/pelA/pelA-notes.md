@@ -15,20 +15,20 @@
 - PseudoCAP seed paper (Colvin et al. 2013, full text): purified PelA hydrolyses
   the pseudosubstrate p-nitrophenyl acetate; active-site point mutants lose
   activity and Pel-dependent biofilm/wrinkly colonies
-  [PMID:23504011 "We first established that purified recombinant PelA hydrolyzed the pseudosubstrate p -nitrophenyl acetate in vitro , and site-specific mutations of predicted deacetylase active-site residues reduced activity greater than 10-fold."];
-  [PMID:23504011 "PA14Δ pelA formed significantly reduced biofilms compared to the parental strain and, likewise, each point mutant was comparably impaired ( Fig."];
+  [source: PMID:23504011 "We first established that purified recombinant PelA hydrolyzed the pseudosubstrate p -nitrophenyl acetate in vitro , and site-specific mutations of predicted deacetylase active-site residues reduced activity greater than 10-fold."];
+  [source: PMID:23504011 "PA14Δ pelA formed significantly reduced biofilms compared to the parental strain and, likewise, each point mutant was comparably impaired ( Fig."];
   fractionation places PelA in periplasmic and membrane fractions
-  [PMID:23504011 "We found that PelA localized to both the periplasmic and membrane fractions but not to the cytoplasm."].
+  [source: PMID:23504011 "We found that PelA localized to both the periplasmic and membrane fractions but not to the cytoplasm."].
 - PelA-PelB complex: the PelB TPR domain binds PelA directly in the periplasm,
   raising deacetylase and lowering hydrolase activity
-  [PMID:28972168 "Copurification experiments indicated that the interaction between PelA and PelB is direct and that the deacetylase activity of PelA increases and its hydrolase activity decreases when these proteins interact."].
+  [source: PMID:28972168 "Copurification experiments indicated that the interaction between PelA and PelB is direct and that the deacetylase activity of PelA increases and its hydrolase activity decreases when these proteins interact."].
 - Structure (2025): Pel is a partially deacetylated alpha-1,4 GalNAc polymer;
   PelA deacetylates and hydrolyses it before export; the deacetylase domain
   founds carbohydrate esterase family CE21; the hydrolase domain is an
   endo-alpha-1,4-N-acetylgalactosaminidase
-  [PMID:40120681 "After synthesis and transport of the GalNAc polysaccharide across the inner membrane, PelA partially deacetylates and hydrolyzes Pel before its export out of the cell via PelB."];
-  [PMID:40120681 "Characterization of the deacetylase domain revealed that PelA is the founding member of a new carbohydrate esterase family, CE21."];
-  [PMID:40120681 "The deacetylase domain of PaPelA (residues 520–804) has previously been predicted to have structural similarity to CE4 enzymes (18, 33)."].
+  [source: PMID:40120681 "After synthesis and transport of the GalNAc polysaccharide across the inner membrane, PelA partially deacetylates and hydrolyzes Pel before its export out of the cell via PelB."];
+  [source: PMID:40120681 "Characterization of the deacetylase domain revealed that PelA is the founding member of a new carbohydrate esterase family, CE21."];
+  [source: PMID:40120681 "The deacetylase domain of PaPelA (residues 520–804) has previously been predicted to have structural similarity to CE4 enzymes (18, 33)."].
 
 ## Interpretation
 

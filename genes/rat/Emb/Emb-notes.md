@@ -4,8 +4,7 @@
   (see Emb-deep-research-manual.md); no deep-research provider used.
 - Core function: ancillary/chaperone subunit for MCT2 (Slc16a7), MCT1 (rat erythrocyte)
   and MCT7, required for plasma membrane expression and activity of the transporter
-  [PMID:20695846 "expression of active MCT2 at the plasma membrane of oocytes was
-  significantly enhanced by co-expression of exogenous embigin"].
+  [source: PMID:20695846 "expression of active MCT2 at the plasma membrane of oocytes was significantly enhanced by co-expression of exogenous embigin"].
 - Bare protein binding (IPI, MCT2) -> MODIFY to GO:0140597 protein carrier activity; the
   comparator BSG (same ancillary role for MCT1/MCT4) carries GO:0140597 and GO:0072659 by
   IDA, so NEW GO:0072659 protein localization to plasma membrane passes the comparator

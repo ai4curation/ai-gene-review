@@ -35,8 +35,7 @@ Original cloning/characterization of human lysosomal neuraminidase. Establishes:
 "occurs in complex with beta-galactosidase and protective protein/cathepsin A (PPCA)";
 "deficient in ... sialidosis ... and galactosialidosis"; "the enzyme is compartmentalized
 in lysosomes and restored neuraminidase activity in a PPCA-dependent manner"; three
-sialidosis mutations identified. [PMID:8985184 "the enzyme is compartmentalized in
-lysosomes and restored neuraminidase activity in a PPCA-dependent manner"]. GOA uses this
+sialidosis mutations identified. [source: PMID:8985184 "the enzyme is compartmentalized in lysosomes and restored neuraminidase activity in a PPCA-dependent manner"]. GOA uses this
 paper for exo-alpha-sialidase activity (IDA), lysosome (IDA), and oligosaccharide catabolic
 process (IMP).
 
@@ -48,9 +47,7 @@ GH33 fold; "NEU1 is unique among all known ... sialidases, as it requires an acc
 protein for activity — the protective protein cathepsin A (CTSA; PPCA)"; "NEU1 and CTSA,
 along with beta-galactosidase (GLB1), form a megadalton-sized lysosomal multienzyme
 complex." Human active-site mutants (Asp103, His220, Asp263) lose activity; CTSA activates
-~150-fold. GOA uses this for exo-alpha-sialidase activity (IDA). [PMID:37205763 "NEU1
-removes terminal sialic acid residues from glycans on lysosomal degradation products and
-on cell surface proteins"]
+~150-fold. GOA uses this for exo-alpha-sialidase activity (IDA). [source: PMID:37205763 "NEU1 removes terminal sialic acid residues from glycans on lysosomal degradation products and on cell surface proteins"]
 
 ### PMID:25153125 (Bonardi et al. 2014, PLoS ONE) — full text
 Population-variant + functional study. Confirms "Sialidases (EC 3.2.1.18) are a family of
@@ -59,7 +56,7 @@ glycohydrolitic enzymes that remove the terminal sialic acid from oligosaccharid
 trafficking to lysosomes, where the sialidase enzyme is processed to its active form."
 Two novel variants (V217A, D234N) reduce sialidase activity and alter subcellular
 localization. GOA uses this for exo-alpha-sialidase activity (IMP) and lysosome (IMP,
-is_active_in). [PMID:25153125 "remove the terminal sialic acid from oligosaccharide chains"]
+is_active_in). [source: PMID:25153125 "remove the terminal sialic acid from oligosaccharide chains"]
 
 ### PMID:27917893 (Maurice et al. 2016, Sci Rep) — full text
 Proposes two putative transmembrane segments (139-159, 316-333) and plasma-membrane NEU1

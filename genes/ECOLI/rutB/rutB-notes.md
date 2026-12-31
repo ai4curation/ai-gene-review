@@ -10,7 +10,7 @@ No provider file exists. The review rests on the cached primary papers
 ### Function
 - The rut operon (rutA-G, b1012 operon) is needed to use pyrimidines as the sole
   nitrogen source: lesion strains "failed to use uridine or uracil as the sole nitrogen source"
-  [PMID:16540542], and thymidine use also needs the operon [PMID:16540542 "could also grow on thymidine as the sole nitrogen source, whereas strains with lesions in the b1012 operon could not"].
+  [PMID:16540542], and thymidine use also needs the operon [source: PMID:16540542 "could also grow on thymidine as the sole nitrogen source, whereas strains with lesions in the b1012 operon could not"].
   "Growth-yield experiments indicated that both nitrogens of uridine and thymidine were available." [PMID:16540542]
 - RutA (with flavin reductase RutF) opens the uracil ring to ureidoacrylate. RutB
   is the amidohydrolase of the next step:

@@ -19,7 +19,7 @@
 - A web/PubMed sweep for `Aspergillus fumigatus hmg2 HMG-CoA reductase`,
   `AFUA_1G11230`, and azole-resistance papers found and cached the full-text
   hmg2-specific paper:
-  [PMID:34641518 "this study, the gene hmg1, recently related to azole resistance, and its paralogue hmg2 were studied in a collection of fifteen azole-resistant strains without cyp51A modifications"].
+  [source: PMID:34641518 "this study, the gene hmg1, recently related to azole resistance, and its paralogue hmg2 were studied in a collection of fifteen azole-resistant strains without cyp51A modifications"].
 
 ### HMG-CoA reductase / PAINT context
 
@@ -51,8 +51,8 @@
 - Gonzalez-Jimenez et al. studied hmg2 explicitly in the context of
   cyp51A-independent azole resistance and reported that both hmg1 and hmg2
   encode HMG-CoA reductases involved in ergosterol biosynthesis
-  [PMID:34641518 "Both genes encode HMG-CoA reductases and are involved in the ergosterol biosynthesis"].
+  [source: PMID:34641518 "Both genes encode HMG-CoA reductases and are involved in the ergosterol biosynthesis"].
 - The same paper found several Hmg2 sterol-sensing-domain substitutions in
   clinical isolates, but hmg2 is much more weakly expressed than hmg1 and the
   resistance contribution of these variants remained uncertain
-  [PMID:34641518 "The gene hmg2 in the wild-type strain shows very low levels of expression in basal conditions or stimulated with the presence of VCZ"].
+  [source: PMID:34641518 "The gene hmg2 in the wild-type strain shows very low levels of expression in basal conditions or stimulated with the presence of VCZ"].

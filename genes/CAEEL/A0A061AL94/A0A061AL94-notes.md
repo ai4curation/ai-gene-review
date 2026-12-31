@@ -11,11 +11,11 @@ ProtNLM2 output was not opened or used.
   entry; P34579 is UNC-47 (vesicular GABA transporter).
 - The fragment is identical to Q95XQ8 residues 750-823 and starts at canonical Met750; Ensembl shows
   Y39G10AR.14b.1 as a single-exon model inside the 3' end of the locus
-  [file:CAEEL/A0A061AL94/A0A061AL94-bioinformatics/RESULTS.md "The fragment is an exact substring of the canonical protein: canonical residues 750-823, 100% identity,"].
+  [source: file:CAEEL/A0A061AL94/A0A061AL94-bioinformatics/RESULTS.md "The fragment is an exact substring of the canonical protein: canonical residues 750-823, 100% identity,"].
 - Missing: C4 zinc finger (269-294), AAA+ ATPase domain (400-735), Walker A/B, all 8 ATP-binding residues,
   arginine finger 602. Only the C-terminal winged-helix region (PF21128 WHD_MCM4) remains.
 - The locus-defining cDNAs all encoded the 823-aa protein and northern blotting saw one transcript
-  [PMID:21146520 "northern analysis of wild-type mRNA revealed a single transcript consistent with the size of the cDNA."].
+  [source: PMID:21146520 "northern analysis of wild-type mRNA revealed a single transcript consistent with the size of the cDNA."].
   PeptideAtlas support (PE 1) cannot distinguish the fragment, whose sequence is wholly shared with Q95XQ8.
 - No PANTHER assignment on the fragment (too short); canonical Q95XQ8 is PTHR11630:SF66 (MCM4).
   The family review interpro/panther/PTHR11630/PTHR11630-review.yaml places SF66 as the MCM4 subfamily

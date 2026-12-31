@@ -170,9 +170,7 @@ gene name:
 - The "Jumonji-interacting protein 4" name most plausibly reflects identification of JIP4 as
   a **Gis1-associated factor**. Gis1 is a JmjC (Jumonji-domain) zinc-finger transcription
   factor that acts downstream of the **Rim15/TOR/Sch9** nutrient-signaling and
-  calorie-restriction response pathway [file:yeast/JIP4/JIP4-deep-research-falcon.md
-  "Gis1 is a Jumonji-domain zinc-finger transcription factor acting downstream of
-  **Rim15/TOR/Sch9** nutrient signaling"]. The report explicitly flags that "direct
+  calorie-restriction response pathway [source: file:yeast/JIP4/JIP4-deep-research-falcon.md "Gis1 is a Jumonji-domain zinc-finger transcription factor acting downstream of **Rim15/TOR/Sch9** nutrient signaling"]. The report explicitly flags that "direct
   mechanistic characterization remains limited", i.e. this is a naming-origin inference, not
   an established function — treated here as a hypothesis in knowledge_gaps / suggested
   questions, not as core function.

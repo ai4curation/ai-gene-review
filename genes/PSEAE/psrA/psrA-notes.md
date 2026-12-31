@@ -12,20 +12,20 @@ cited in GOA.
 
 - PsrA represses the fadBA5 beta-oxidation operon and long-chain fatty acids
   relieve repression by disrupting PsrA DNA binding
-  [PMID:18524913 "Electrophoretic mobility shift assays indicate specific binding of PsrA to the fadBA5 promoter region. This binding is disrupted by specific LCFAs"]
+  [source: PMID:18524913 "Electrophoretic mobility shift assays indicate specific binding of PsrA to the fadBA5 promoter region. This binding is disrupted by specific LCFAs"]
   (abstract only).
 - PsrA is an rpoS activator and negative autoregulator; it binds the motif
   G/CAAAC N2-4 GTTTG/C and regulates further targets positively and negatively
-  [PMID:15899403 "The PsrA transcriptional regulator is involved in stationary phase induced transcriptional regulation of rpoS and in negative auto-regulation in Pseudomonas aeruginosa."]
-  [PMID:15899403 "Promoters PA0506 and PA2952-PA2951 were regulated negatively whereas promoters of PA2953 and PA3571 were regulated positively by PsrA."]
+  [source: PMID:15899403 "The PsrA transcriptional regulator is involved in stationary phase induced transcriptional regulation of rpoS and in negative auto-regulation in Pseudomonas aeruginosa."]
+  [source: PMID:15899403 "Promoters PA0506 and PA2952-PA2951 were regulated negatively whereas promoters of PA2953 and PA3571 were regulated positively by PsrA."]
   (abstract only).
 - PsrA is required for full transcription of the T3SS regulatory operon exsCEBA
   and binds its promoter with low affinity; secretion of T3SS effectors falls in
   the deletion mutant and is restored by complementation
-  [PMID:16428760 "Using transcriptional fusions, we demonstrated that PsrA is required for the full activation of transcription of the TTSS regulatory operon exsCEBA and effector exoS"]
-  [PMID:16428760 "The psrA mutant showed a marked decrease in the secretion of the type III effectors"]
+  [source: PMID:16428760 "Using transcriptional fusions, we demonstrated that PsrA is required for the full activation of transcription of the TTSS regulatory operon exsCEBA and effector exoS"]
+  [source: PMID:16428760 "The psrA mutant showed a marked decrease in the secretion of the type III effectors"]
   (full text read). The authors note that activation could be indirect
-  [PMID:16428760 "PsrA may activate the TTSS directly at the level of the pC or indirectly via another unknown TTSS regulator(s) controlled by itself."].
+  [source: PMID:16428760 "PsrA may activate the TTSS directly at the level of the pC or indirectly via another unknown TTSS regulator(s) controlled by itself."].
 
 ## Annotation notes
 

@@ -35,9 +35,7 @@ differ only in organism name and taxon id:
 
 Strain B was originally described as *Moraxella* sp. and later reclassified; the
 2002 plasmid paper describes the *same* two dehalogenase genes as being on
-*Delftia acidovorans* plasmid pUO1 [PMID:11976102 "The two haloacetate
-dehalogenase genes, dehH1 and dehH2, on the 65-kb plasmid pUO1 from Delftia
-acidovorans strain B were found to be located on transposable elements."]. So the
+*Delftia acidovorans* plasmid pUO1 [source: PMID:11976102 "The two haloacetate dehalogenase genes, dehH1 and dehH2, on the 65-kb plasmid pUO1 from Delftia acidovorans strain B were found to be located on transposable elements."]. So the
 two accessions are the same gene of the same strain deposited under the old and
 the new organism name. This is recorded as a `source_defects` entry
 (`defect_type: DUPLICATE_ENTRY`, resource `UNIPROT`) on the review.
@@ -52,7 +50,7 @@ Nothing biological distinguishes them.
 `dehH1` encodes haloacetate dehalogenase **H-1**, one of two unrelated
 dehalogenases carried on the strain B plasmid. Kawasaki and colleagues sequenced
 both genes and showed they share no homology, and that the two enzymes differ in
-substrate range [PMID:1512562 "H-1 predominantly acts on fluoroacetate,"] —
+substrate range [source: PMID:1512562 "H-1 predominantly acts on fluoroacetate,"] —
 whereas H-2 (`dehH2`, a HAD-superfamily 2-haloacid dehalogenase, UniProtKB:Q7DI63)
 does not act on fluoroacetate. The same paper notes that DehH1's sequence
 resembles the *Xanthobacter autotrophicus* haloalkane dehalogenase, placing it in
@@ -61,8 +59,7 @@ the alpha/beta-hydrolase fold, not the HAD superfamily.
 The reaction is **hydrolytic** C–X bond cleavage: haloacetate + H2O → glycolate +
 halide (EC 3.8.1.3, GO:0018785). Cleaving the C–F bond of fluoroacetate is the
 distinguishing feature; this bond is among the strongest in organic chemistry
-[PMID:15063312 "catalyzes cleavage of the carbon-fluorine bond of fluoroacetate,
-whose dissociation energy is among the highest found in natural products."].
+[source: PMID:15063312 "catalyzes cleavage of the carbon-fluorine bond of fluoroacetate, whose dissociation energy is among the highest found in natural products."].
 
 ### Mechanism
 
@@ -70,14 +67,12 @@ The enzyme uses the canonical alpha/beta-hydrolase two-step mechanism with an
 aspartate nucleophile. Working on the Moraxella sp. B enzyme — i.e. this protein
 — Liu et al. showed by H2-18O turnover and tandem MS that Asp105 is the
 nucleophile that displaces the halide and forms a covalent ester intermediate
-[PMID:9812982 "Asp-105 was labeled with two 18O atoms."], and that His272 is the
+[source: PMID:9812982 "Asp-105 was labeled with two 18O atoms."], and that His272 is the
 base catalyst that activates water to hydrolyse that intermediate: an H272N
-mutant was inactive yet still became alkylated by substrate [PMID:9812982 "mutant
-enzyme was covalently alkylated with the substrate."]. Asp105 is essential;
+mutant was inactive yet still became alkylated by substrate [source: PMID:9812982 "mutant enzyme was covalently alkylated with the substrate."]. Asp105 is essential;
 replacing it with Asn abolishes dehalogenation, and the apparent residual activity
 of the D105N mutant is due to deamidation regenerating wild-type enzyme
-[PMID:15063312 "Asn105 of the fluoroacetate dehalogenase D105N mutant did not
-function as a nucleophile to catalyze the dehalogenation."].
+[source: PMID:15063312 "Asn105 of the fluoroacetate dehalogenase D105N mutant did not function as a nucleophile to catalyze the dehalogenation."].
 
 Both residues are present in the Q7DI61 sequence, Asp105 on a textbook nucleophile
 elbow (G-H-**D**-R-G) — see `dehH1-bioinformatics/RESULTS.md`. There is no reason
@@ -88,14 +83,9 @@ to treat this entry as a degenerate or pseudoenzymatic copy.
 Dodge et al. re-purified the enzyme (expressed from a codon-optimised synthetic
 gene) and compared it head-to-head with the well-studied *Rhodopseudomonas
 palustris* FAcD, finding it the better catalyst with a wider substrate range
-[PMID:38063407 "A soluble hydrolytic defluorinase from Delftia acidovorans
-(formerly Moraxella sp.) strain B (28) and the well-studied FAcD from R. palustris
-ATCC BAA-98 (15) were purified and compared, and the former was shown to be more
-suitable due to higher reaction rates and broader substrate specificity."]. It
+[source: PMID:38063407 "A soluble hydrolytic defluorinase from Delftia acidovorans (formerly Moraxella sp.) strain B (28) and the well-studied FAcD from R. palustris ATCC BAA-98 (15) were purified and compared, and the former was shown to be more suitable due to higher reaction rates and broader substrate specificity."]. It
 defluorinates non-natural 2-fluorocarboxylic acids — alpha-fluorophenylacetic acid
-and 2-fluoropropionic acid — stereoselectively [PMID:38063407 "The Delftia enzyme
-defluorinated α-fluorophenylacetic acid and 2-fluoropropionic acid, allowing us to
-avoid the use of fluoroacetate, which is itself highly toxic."]. Chlorofluoroacetic
+and 2-fluoropropionic acid — stereoselectively [source: PMID:38063407 "The Delftia enzyme defluorinated α-fluorophenylacetic acid and 2-fluoropropionic acid, allowing us to avoid the use of fluoroacetate, which is itself highly toxic."]. Chlorofluoroacetic
 acid is also a substrate but the slowest one, and did not support growth.
 
 ## 4. Localization: the enzyme is soluble, not a membrane protein
@@ -114,9 +104,7 @@ node `PANTHER:PTN008685326`). This is a propagation artefact:
 - DehH1 acts on a small, freely water-soluble carboxylic acid. The membrane
   association of the lipase branch has no reason to transfer with the fold.
 - Dodge et al. describe it explicitly as a **soluble** enzyme and as acting in the
-  **cytoplasm** [PMID:38063407 "Strain 12663 cells expressing the cytoplasmic
-  Delftia defluorinase recombinantly grew on the fluorinated compounds and reached
-  fluoride levels in the medium up to 50 mM."] — the entire premise of that paper
+  **cytoplasm** [source: PMID:38063407 "Strain 12663 cells expressing the cytoplasmic Delftia defluorinase recombinantly grew on the fluorinated compounds and reached fluoride levels in the medium up to 50 mM."] — the entire premise of that paper
   is that fluoride is released *inside* the cell.
 - Neither UniProt entry carries a signal peptide, transmembrane feature or lipid
   anchor, and a hydropathy screen finds no candidate TM segment
@@ -174,14 +162,8 @@ the `evidence.explanation` for Q7DI61 (and again for Q7DI63):
 1. *"Purified from Delftia acidovorans strain B"*. Dodge et al. did not purify
    from *Delftia*. They synthesised a codon-optimised gene from the published
    sequence and purified the His-tagged product from a recombinant host
-   [PMID:38063407 "Amino acid sequences of fluoroacetate dehalogenases from
-   Rhodopseudomonas palustris strain CGA009 (RPA1163) (GenBank accession
-   OPF91568.1) or Delftia acidovorans strain B (formerly Moraxella sp. strain B)
-   (GenBank accession BAC81979.1) were used to generate codon-optimized gene
-   sequences for expression in Pseudomonas putida"], specifically
-   [PMID:38063407 "the Rhodopseudomonas and Delftia enzymes were purified from
-   their E. coli BL21(DE3) or P. putida ATCC 12633 expression host,
-   respectively."].
+   [source: PMID:38063407 "Amino acid sequences of fluoroacetate dehalogenases from Rhodopseudomonas palustris strain CGA009 (RPA1163) (GenBank accession OPF91568.1) or Delftia acidovorans strain B (formerly Moraxella sp. strain B) (GenBank accession BAC81979.1) were used to generate codon-optimized gene sequences for expression in Pseudomonas putida"], specifically
+   [source: PMID:38063407 "the Rhodopseudomonas and Delftia enzymes were purified from their E. coli BL21(DE3) or P. putida ATCC 12633 expression host, respectively."].
 2. *"sequenced by LC-MS/MS in Dodge et al. (2024)"*. The paper contains no
    LC-MS/MS protein identification; the enzyme's identity rests on the GenBank
    accession used to design the synthetic gene. (The protein *was* sequenced, but
@@ -204,9 +186,7 @@ EC numbers are inconsistent with each other within one entry.
 curated Q01398, which is the entry that actually carries the EC number, the
 catalytic-site features and the protein-level evidence — and which is the
 accession Dodge et al. themselves cite for the AlphaFold model
-[PMID:38063407 "The pre-existing AlphaFold (37, 38) structure of the Delftia
-defluorinase (UniProt accession Q01398) was used for modeling interactions between
-the enzyme and different fluorinated ligands."]. Grounding to the Swiss-Prot entry
+[source: PMID:38063407 "The pre-existing AlphaFold (37, 38) structure of the Delftia defluorinase (UniProt accession Q01398) was used for modeling interactions between the enzyme and different fluorinated ligands."]. Grounding to the Swiss-Prot entry
 (or to both) would be stronger.
 
 ## 7. Annotation decisions

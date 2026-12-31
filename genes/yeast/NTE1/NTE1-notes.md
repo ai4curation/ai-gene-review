@@ -37,9 +37,7 @@
   transcription phenotype. These support the current ACCEPT and KEEP_AS_NON_CORE
   calls.
 - Searched for newer NTE1 literature. A 2023 Gpc1/Ale1 PC
-  deacylation/reacylation pathway study [PMID:37269946, "The acyltransferase
-  Gpc1 is both a target and an effector of the unfolded protein response in
-  Saccharomyces cerevisiae"] refined the downstream GPC reacylation arm, but
+  deacylation/reacylation pathway study "The acyltransferase Gpc1 is both a target and an effector of the unfolded protein response in Saccharomyces cerevisiae" (PMID:37269946) refined the downstream GPC reacylation arm, but
   did not change the interpretation of yeast NTE1 as the ER
   phosphatidylcholine-deacylating phospholipase B.
 - Removed broad `GO:0006629` lipid metabolic process from `core_functions`;

@@ -11,11 +11,9 @@
   (Pfam PF02470; NCBIfam TIGR04430 OM_asym_MlaD; InterPro IPR030970 ABC_MlaD).
 
 ## Hexameric MCE ring and lipid binding
-- [PMID:27529189 "Within this complex, MlaD forms an SDS-resistant hexamer via its soluble domain, and we
-  demonstrate that this domain binds PLs."]; "hexameric sMlaD is a PL-binding complex with at least four
+- [source: PMID:27529189 "Within this complex, MlaD forms an SDS-resistant hexamer via its soluble domain, and we demonstrate that this domain binds PLs."]; "hexameric sMlaD is a PL-binding complex with at least four
   binding sites"; preference for PG over PE.
-- [PMID:28388411 "MlaD, PqiB, and YebT each bound phospholipid species that co-migrated with
-  phosphatidylglycerol (PG), cardiolipin (CL) and phosphatidylethanolamine (PE) standards."]
+- [source: PMID:28388411 "MlaD, PqiB, and YebT each bound phospholipid species that co-migrated with phosphatidylglycerol (PG), cardiolipin (CL) and phosphatidylethanolamine (PE) standards."]
 - Crystal/EM structure: hexameric ring with central hydrophobic pore; pore-lining (beta5-beta6 loop)
   mutants fail to complement deltamlaD [PMID:28388411].
 - In the MlaFEDB cryo-EM structure, a phospholipid acyl chain inserts into a constriction in the MlaD pore
@@ -23,7 +21,7 @@
 
 ## Complex and partners
 - MlaFEDB stable complex; MlaD reduces ATP hydrolysis ~3-fold and modulates coupling [PMID:27529189].
-- MlaD binds MlaC directly [PMID:28388411 "a direct interaction between MlaC and MlaD"].
+- MlaD binds MlaC directly [source: PMID:28388411 "a direct interaction between MlaC and MlaD"].
 - MlaC spontaneously transfers PLs to MlaFEDB "in an MlaD-dependent manner" [PMID:34873038]; MlaD
   important for productive coupling of ATP hydrolysis to retrograde PL transfer.
 - MlaD requires its native TM helix to assemble with MlaFEB and function [PMID:33236984].

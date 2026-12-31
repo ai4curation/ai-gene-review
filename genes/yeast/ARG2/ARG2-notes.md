@@ -1,7 +1,7 @@
 # ARG2 (YJL071W, P40360) notes
 
 - N-acetylglutamate synthase (EC 2.3.1.1), first step of arginine biosynthesis: "Open reading frame YJL071W of Saccharomyces cerevisiae was shown to be ARG2 and identified as the structural gene for acetylglutamate synthase, first step in arginine biosynthesis" [PMID:11553611].
-- Fungal NAGS is not homologous to bacterial ArgA [PMID:11553611 "they showed no significant similarity to their prokaryotic equivalents"].
+- Fungal NAGS is not homologous to bacterial ArgA [source: PMID:11553611 "they showed no significant similarity to their prokaryotic equivalents"].
 - Activity requires complex with Arg5,6 kinase: "The results imply that the synthase must interact stoichiometrically in vivo with the kinase, the reductase, or both to be active."; "hemagglutinin-tagged synthase coprecipitated with a protein proven by microsequencing to be the kinase" [PMID:11553611]. Reductase dispensable; metabolon couples feedback regulation [PMID:12603335].
 - Feedback inhibition by arginine; regulated by arginine repression, glucose repression and GAAC [PMID:391804].
 - Mitochondrial (particulate) [PMID:205532]; UniProt: Mitochondrion [UniProt:P40360].

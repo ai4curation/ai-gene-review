@@ -37,14 +37,14 @@ a clean TGD pair.
   **GRK7-2 = grk7b**.
 - The pineal study uses AY900004, the Rinner 2005 mRNA held on Q49HM9, as its GRK7a probe
   and AB212996 as its GRK7b probe:
-  [PMID:33579376 "GRK7a (bases 60 to 1060 of the coding sequence, accession number, AY900004), and GRK7b (bases 60 to 1059 of the coding sequence, accession number, AB212996)"]
+  [source: PMID:33579376 "GRK7a (bases 60 to 1060 of the coding sequence, accession number, AY900004), and GRK7b (bases 60 to 1059 of the coding sequence, accession number, AB212996)"]
 - It also restates the mapping directly:
-  [PMID:33579376 "rhodopsin phosphorylation activity of GRK7a (GRK7–1) is more than 30-fold faster than those of GRK1a, GRK1b, and GRK7b (GRK7–2 [29])"]
+  [source: PMID:33579376 "rhodopsin phosphorylation activity of GRK7a (GRK7–1) is more than 30-fold faster than those of GRK1a, GRK1b, and GRK7b (GRK7–2 [29])"]
 - **GRK1A/Grk1a** (rod kinase) and **GRK1B/Grk1b** (cone kinase) are a different pair. They
   are paralogs of each other, not of grk7a/grk7b. Grk1b is the other kinase in zebrafish
   cones, and it is the main source of redundancy with grk7a (section 4).
 - **Antibody caveat.** Several "anti-Grk7" antibodies recognize both paralogs, for
-  example: [PMID:30372740 "We generated a rabbit polyclonal antibody that recognizes both paralogs of zebrafish Grk7 (Grk7a and Grk7b)."]
+  example: [source: PMID:30372740 "We generated a rabbit polyclonal antibody that recognizes both paralogs of zebrafish Grk7 (Grk7a and Grk7b)."]
   Unqualified "Grk7" immunostaining therefore cannot be assigned to one copy unless a
   knockout or knockdown control is used.
 
@@ -66,18 +66,18 @@ that PANTHER finds grk7b the more diverged copy in sequence.
 
 - A phylogenetic analysis of all zebrafish phototransduction genes assigns this pair to
   the TGD:
-  [PMID:34462505 "All differentially partitioned genes except for opn1sw1 and opn1sw2 arose during the teleost-specific whole-genome duplication (arr3a/arr3b, cnga3a/cnga3b, grk7a/grk7b, gngt2a/gngt2b, and rcvrn2/rcvrn3) or later"]
+  [source: PMID:34462505 "All differentially partitioned genes except for opn1sw1 and opn1sw2 arose during the teleost-specific whole-genome duplication (arr3a/arr3b, cnga3a/cnga3b, grk7a/grk7b, gngt2a/gngt2b, and rcvrn2/rcvrn3) or later"]
 - An earlier survey of vertebrate phototransduction genes reached the same conclusion:
-  [PMID:19720650 "Teleost fishes have duplicates of both GRK1 and GRK7 that seem to agree with 3R."]
+  [source: PMID:19720650 "Teleost fishes have duplicates of both GRK1 and GRK7 that seem to agree with 3R."]
 - The knockout paper states it as background:
-  [PMID:30372740 "As a result of a genome duplication event that occurred in teleosts millions of years ago, zebrafish possess many gene duplicates (e.g., grk1a and grk1b, and grk7a and grk7b)."]
+  [source: PMID:30372740 "As a result of a genome duplication event that occurred in teleosts millions of years ago, zebrafish possess many gene duplicates (e.g., grk1a and grk1b, and grk7a and grk7b)."]
 - Jawed vertebrates otherwise have a single GRK7, so the teleost pair is not an older
   paralog pair:
-  [PMID:29321241 "It is also clear that, following 2R WGD, jawed vertebrates retained two GRK1 isoforms but only a single GRK7, whereas agnathan vertebrates retained two GRK7 isoforms but only a single GRK1."]
+  [source: PMID:29321241 "It is also clear that, following 2R WGD, jawed vertebrates retained two GRK1 isoforms but only a single GRK7, whereas agnathan vertebrates retained two GRK7 isoforms but only a single GRK1."]
 - The zebrafish paralogs are much less similar than the Xenopus laevis GRK7 pair from
   that species' recent allotetraploidy. This fits an old duplication:
-  [PMID:18803695 "laevis GRK7 (GRK7a and GRK7b), which were found to be 94% identical at the amino acid level."]
-  [PMID:18803695 "In comparison, the 2 zebrafish GRK7 proteins, zGRK7-1 and zGRK7-2 are only 73% identical at the amino acid level, suggesting their duplication and divergence occurred much earlier."]
+  [source: PMID:18803695 "laevis GRK7 (GRK7a and GRK7b), which were found to be 94% identical at the amino acid level."]
+  [source: PMID:18803695 "In comparison, the 2 zebrafish GRK7 proteins, zGRK7-1 and zGRK7-2 are only 73% identical at the amino acid level, suggesting their duplication and divergence occurred much earlier."]
 
 **What is and is not established**
 
@@ -93,7 +93,7 @@ that PANTHER finds grk7b the more diverged copy in sequence.
   - Global alignment: 73.2% identity, 83.7% similarity (`annotation-comparison.md`).
   - This matches the published 73% (PMID:18803695, quoted above).
   - Both copies are about equally distant from human GRK7:
-    [PMID:18803695 "The average identity between the XGRK7 paralogs and human GRK7 is 68%, whereas the average identity between human and zebrafish GRK7 is 58–59%."]
+    [source: PMID:18803695 "The average identity between the XGRK7 paralogs and human GRK7 is 68%, whereas the average identity between human and zebrafish GRK7 is 58–59%."]
 - **Domains.** Both copies have the full GRK architecture: an N-terminal RGS-homology
   domain, a protein kinase domain, and an AGC-kinase C-terminal domain. UniProt maps
   these domains to equivalent positions in each (grk7a: RGS 53–171, kinase 186–449;
@@ -102,16 +102,16 @@ that PANTHER finds grk7b the more diverged copy in sequence.
   UniProt records):
   - *The PKA site.* It lies at Ser33 in both (grk7a `KKRRRS33`, grk7b `KKRRCS33`). This
     is the site that GRK7 regulation by cAMP depends on:
-    [PMID:36273582 "the antibody against phosphorylated Grk7 showed cAMP-dependent phosphorylation of GRK7 at Ser36 (Ser33 in zebrafish) in vivo in multiple vertebrates"]
+    [source: PMID:36273582 "the antibody against phosphorylated Grk7 showed cAMP-dependent phosphorylation of GRK7 at Ser36 (Ser33 in zebrafish) in vivo in multiple vertebrates"]
   - *The C-terminal CAAX motif.* Both end in `...CTLL`, which specifies the
     geranylgeranyl anchor typical of GRK7s:
-    [PMID:29321241 "This indicates that, whereas the GRK1As are anchored by a farensyl moiety, the GRK1Bs and the GRK7s are anchored by a geranylgeranyl moiety."]
+    [source: PMID:29321241 "This indicates that, whereas the GRK1As are anchored by a farensyl moiety, the GRK1Bs and the GRK7s are anchored by a geranylgeranyl moiety."]
 - **Kinase activity.** This is the one reported protein-level difference.
   - Recombinant GRK7-1 (grk7a) is a very fast rhodopsin kinase:
-    [PMID:16787417 "The recombinant GRKs phosphorylated light-activated rhodopsin, and the Vmax value of the major cone subtype, GRK7-1, was 32-fold higher than that of the rod kinase, GRK1A."]
+    [source: PMID:16787417 "The recombinant GRKs phosphorylated light-activated rhodopsin, and the Vmax value of the major cone subtype, GRK7-1, was 32-fold higher than that of the rod kinase, GRK1A."]
   - A later paper by a different group (Shen et al. 2021), citing Wada 2006, reports
     that GRK7-2 (grk7b) is as slow as the GRK1s:
-    [PMID:33579376 "A previous comparison of the initial rates of rhodopsin phosphorylation by recombinant GRKs in zebrafish revealed that rhodopsin phosphorylation activity of GRK7a (GRK7–1) is more than 30-fold faster than those of GRK1a, GRK1b, and GRK7b (GRK7–2 [29])."]
+    [source: PMID:33579376 "A previous comparison of the initial rates of rhodopsin phosphorylation by recombinant GRKs in zebrafish revealed that rhodopsin phosphorylation activity of GRK7a (GRK7–1) is more than 30-fold faster than those of GRK1a, GRK1b, and GRK7b (GRK7–2 [29])."]
   - Caveats:
     - The GRK7-2 figure is not in the Wada 2006 abstract. It is known here only from
       this secondary statement. The full text of PMID:16787417 was not available.
@@ -122,7 +122,7 @@ that PANTHER finds grk7b the more diverged copy in sequence.
       parameters.
 - **Binding partners.** Recoverins bind all four zebrafish opsin kinases, including both
   Grk7s:
-  [PMID:33385424 "Further, we investigated the interaction between recoverin and opsin kinase variants by surface plasmon resonance spectroscopy indicating interaction of recoverin 1a and recoverin 2b with all opsin kinases."]
+  [source: PMID:33385424 "Further, we investigated the interaction between recoverin and opsin kinase variants by surface plasmon resonance spectroscopy indicating interaction of recoverin 1a and recoverin 2b with all opsin kinases."]
 - **Cross-rescue.** Not tested for either direction.
 
 **Conclusion (protein level)**
@@ -139,48 +139,48 @@ that PANTHER finds grk7b the more diverged copy in sequence.
 **Retina: cone subtypes**
 
 - Adult single-cell RNA-seq separates the copies among cone subtypes:
-  [PMID:34462505 "Additionally, we found multiple pairs of paralogous genes that were differentially enriched between UV cones (grk7b, cngb3.2, and guca1e) and other cone types (grk7a, cngb3.1, and guca1e.2)."]
+  [source: PMID:34462505 "Additionally, we found multiple pairs of paralogous genes that were differentially enriched between UV cones (grk7b, cngb3.2, and guca1e) and other cone types (grk7a, cngb3.1, and guca1e.2)."]
 - grk7b is one of the few genes specific to a single cone subtype:
-  [PMID:34462505 "This analysis also showed that genes that are highly specific to single cone subtypes are quite rare (Fig. S1C and Supplementary Data S1) and include tbx2a (UV), grk7b (UV), tgfa (UV), mpzl2b (blue), fibcd1a (green), angptl4 (green), and glis3 (red)."]
+  [source: PMID:34462505 "This analysis also showed that genes that are highly specific to single cone subtypes are quite rare (Fig. S1C and Supplementary Data S1) and include tbx2a (UV), grk7b (UV), tgfa (UV), mpzl2b (blue), fibcd1a (green), angptl4 (green), and glis3 (red)."]
 - grk7b belongs to the UV-cone gene program that Samd7 represses in long-wavelength
   cones:
-  [PMID:39531499 "UV-cone genes are up-regulated in samd7−/− hybrid red/UV cones including tbx2a, tbx2b, opn1sw1, arr3b, mir729, tgfa, and grk7b (5)."]
+  [source: PMID:39531499 "UV-cone genes are up-regulated in samd7−/− hybrid red/UV cones including tbx2a, tbx2b, opn1sw1, arr3b, mir729, tgfa, and grk7b (5)."]
 - A review summarizes the split as pan-cone vs UV-only. The UV-only claim rests partly
   on unpublished data:
-  [PMID:33598728 "grk1a is expressed exclusively in rods, grk1b and grk7a in all cones, and grk7b only in UV cones [152, 196] (unpublished data)."]
+  [source: PMID:33598728 "grk1a is expressed exclusively in rods, grk1b and grk7a in all cones, and grk7b only in UV cones [152, 196] (unpublished data)."]
 - grk7a is also functional in UV cones. Its knockdown slows the UV-driven ERG:
-  [PMID:26246494 "We confirmed that the response recovery is significantly delayed in the absence of Grk7a not only under normal ERG [14] but also in UV spectrum ERG"]
+  [source: PMID:26246494 "We confirmed that the response recovery is significantly delayed in the absence of Grk7a not only under normal ERG [14] but also in UV spectrum ERG"]
 - *Conflicting data point.* An immunostaining abstract reports Grk7b in double cones
   (red/green), not only in UV cones:
-  [PMID:33385424 "In contrast, recoverin 2b was only detected in double cones and co-localized with opsin kinases 1b, 7a and 7b."]
+  [source: PMID:33385424 "In contrast, recoverin 2b was only detected in double cones and co-localized with opsin kinases 1b, 7a and 7b."]
   The full text was not available to check antibody specificity.
 
 **Retina: developmental stage and abundance**
 
 - Wada 2006 localized GRK7-1 (grk7a) to cone outer segments and called it the "major
   cone subtype". The abstract does not report an outer-segment localization for GRK7-2:
-  [PMID:16787417 "In situ hybridization and immunohistochemical studies localized both GRK1B and GRK7-1 in the cone outer segments and GRK1A in the rod outer segments."]
+  [source: PMID:16787417 "In situ hybridization and immunohistochemical studies localized both GRK1B and GRK7-1 in the cone outer segments and GRK1A in the rod outer segments."]
 - In 5-dpf larvae, an antibody that detects both paralogs finds no Grk7 at all in grk7a
   knockouts. Larval retinal Grk7 protein is therefore essentially all Grk7a, and grk7b
   protein is below detection:
-  [PMID:30372740 "Analysis of grk7a−/− larvae at 5 dpf show undetectable levels of Grk7 compared to wildtype (Fig. 2A, 2B)."]
-  [PMID:30372740 "Immunocytochemical analysis also confirms knockout of Grk7 expression in grk7a−/− larvae, with no anti-Grk7 immunoreactivity compared to wildtype (Fig. 2C, middle column)."]
+  [source: PMID:30372740 "Analysis of grk7a−/− larvae at 5 dpf show undetectable levels of Grk7 compared to wildtype (Fig. 2A, 2B)."]
+  [source: PMID:30372740 "Immunocytochemical analysis also confirms knockout of Grk7 expression in grk7a−/− larvae, with no anti-Grk7 immunoreactivity compared to wildtype (Fig. 2C, middle column)."]
 
 **Pineal organ (shared domain)**
 
 - All three cone-type kinases are expressed in the adult pineal:
-  [PMID:33579376 "The pineal organ in adult zebrafish was reported to express three types of GRKs: the cone-related GRKs GRK1b and GRK7a, as well as GRK7b, a paralog of GRK7a [29]."]
-  [PMID:33579376 "We confirmed the expression of these GRKs in the pineal organ of zebrafish via in situ hybridization (Fig. S1)."]
+  [source: PMID:33579376 "The pineal organ in adult zebrafish was reported to express three types of GRKs: the cone-related GRKs GRK1b and GRK7a, as well as GRK7b, a paralog of GRK7a [29]."]
+  [source: PMID:33579376 "We confirmed the expression of these GRKs in the pineal organ of zebrafish via in situ hybridization (Fig. S1)."]
 
 **Temporal regulation (shared)**
 
 - Both transcripts oscillate in phase over the day:
-  [PMID:34550876 "Although many ohnologs (paralogs generated in a whole-genome duplication event), such as grk7a and grk7b, share a similar circadian phase or oscillatory amplitude, others, such as rcv1a and rcv1b, show an almost anti-phasic relationship."]
+  [source: PMID:34550876 "Although many ohnologs (paralogs generated in a whole-genome duplication event), such as grk7a and grk7b, share a similar circadian phase or oscillatory amplitude, others, such as rcv1a and rcv1b, show an almost anti-phasic relationship."]
 
 **Ancestral state**
 
 - The single-copy GRK7 of other vertebrates is a cone kinase:
-  [PMID:30372740 "GRK1 is expressed in all vertebrate rods, while GRK7 is expressed in cones in all species examined to date except for mice and rats, which express only GRK1 in cones."]
+  [source: PMID:30372740 "GRK1 is expressed in all vertebrate rods, while GRK7 is expressed in cones in all species examined to date except for mice and rats, which express only GRK1 in cones."]
 - No study found here resolves the cone-subtype distribution of the single GRK7 in gar,
   or of the two medaka copies. Whether pre-duplication GRK7 was in all cone types, and
   so whether grk7b's UV restriction is derived, is therefore not established.
@@ -197,7 +197,7 @@ that PANTHER finds grk7b the more diverged copy in sequence.
   the broad, pan-cone ancestral-looking pattern. The other (grk7b) is restricted.
 - That is consistent with degenerative loss of expression domains in grk7b, but it is
   not a reciprocal DDC split. Caution applies here:
-  [PMID:35253876 "There is a tendency in the literature to ascribe subfunctionalization to any case in which duplicate genes have somewhat different expression patterns."]
+  [source: PMID:35253876 "There is a tendency in the literature to ascribe subfunctionalization to any case in which duplicate genes have somewhat different expression patterns."]
 
 ## 4. Experimental evidence of function
 
@@ -205,24 +205,24 @@ that PANTHER finds grk7b the more diverged copy in sequence.
 
 - *Morpholino (Rinner 2005)*, ZDB-MRPHLNO-050824-1: strong cone recovery and behavioral
   defects:
-  [PMID:16039565 "Photoresponse recovery in Grk7a-deficient larvae was delayed in electroretinographic measurements, and temporal contrast sensitivity was reduced, particularly under bright-light conditions."]
+  [source: PMID:16039565 "Photoresponse recovery in Grk7a-deficient larvae was delayed in electroretinographic measurements, and temporal contrast sensitivity was reduced, particularly under bright-light conditions."]
 - *TALEN knockout (Chrispell et al. 2018)*: an exon-1 PTC allele (7-bp deletion/6-bp
   insertion, truncation at 53 aa) with no detectable Grk7 protein. The phenotype is
   milder than in the morphant:
-  [PMID:30372740 "A logarithmic linear regression of the non-saturating portion of the response shows a recovery half-life of 1.7 seconds for wildtype larvae, versus 2.3 and 3.0 seconds for grk1b−/− and grk7a−/− larvae, respectively (Fig. 4B, inset)."]
-  [PMID:30372740 "These contrasting results may be due to side effects of morpholino knockdown, which have been reported to give variable results.35"]
+  [source: PMID:30372740 "A logarithmic linear regression of the non-saturating portion of the response shows a recovery half-life of 1.7 seconds for wildtype larvae, versus 2.3 and 3.0 seconds for grk1b−/− and grk7a−/− larvae, respectively (Fig. 4B, inset)."]
+  [source: PMID:30372740 "These contrasting results may be due to side effects of morpholino knockdown, which have been reported to give variable results.35"]
 - *Redundancy with Grk1b, not with grk7b.* The authors attribute the mild knockout to
   the other cone kinase:
-  [PMID:30372740 "The grk1b−/− and grk7a−/− larvae were similar to wildtype larvae, suggesting that these Grks functionally substitute for each other."]
+  [source: PMID:30372740 "The grk1b−/− and grk7a−/− larvae were similar to wildtype larvae, suggesting that these Grks functionally substitute for each other."]
 - *cAMP regulation (Chrispell 2022)*: loss of grk7a abolishes the forskolin-induced
   delay in cone recovery:
-  [PMID:36273582 "These data suggest that the delay in cone recovery brought about by increased levels of cAMP is mediated by Grk7a rather than Grk1b in zebrafish larvae."]
+  [source: PMID:36273582 "These data suggest that the delay in cone recovery brought about by increased levels of cAMP is mediated by Grk7a rather than Grk1b in zebrafish larvae."]
 - *Pineal*: grk7a is the dominant kinase for inactivating the parapinopsin photoproduct:
-  [PMID:33579376 "We found that GRK7a knockdown slowed recovery of the response of parapinopsin photoreceptor cells, whereas GRK1b knockdown or GRK7b knockdown did not have a remarkable effect"]
+  [source: PMID:33579376 "We found that GRK7a knockdown slowed recovery of the response of parapinopsin photoreceptor cells, whereas GRK1b knockdown or GRK7b knockdown did not have a remarkable effect"]
 - *Ectopic expression in rods (Vogalis 2011).* The abstract does not name the paralog. A
   review (Zang & Neuhauss 2021) identifies it as grk7a:
-  [PMID:33598728 "Ectopic expression of cone grk7a in rods resulted in cone-like rod responses [194]."]
-  [PMID:21486791 "exogenous GRK7 in GRK7-tg animals led to lowered rod sensitivity, as occurs in cones, but surprisingly to slower response kinetics."]
+  [source: PMID:33598728 "Ectopic expression of cone grk7a in rods resulted in cone-like rod responses [194]."]
+  [source: PMID:21486791 "exogenous GRK7 in GRK7-tg animals led to lowered rod sensitivity, as occurs in cones, but surprisingly to slower response kinetics."]
 
 **grk7b**
 
@@ -231,8 +231,8 @@ that PANTHER finds grk7b the more diverged copy in sequence.
   quoted above).
 - *Combined morpholinos (pineal, 2025)*: grk7b contributes when grk7a is also depleted.
   This is residual backup capacity:
-  [PMID:39925416 "Similarly, a contribution to the response termination processes in GRK7a/1b double-knockdown fish is suggested based on GRK7b (Figure 3E, yellow closed diamond)."]
-  [PMID:39925416 "These observations suggest that GRK7b and also presumably GRK1b contribute to the response termination processes in addition to GRK7a in control fish."]
+  [source: PMID:39925416 "Similarly, a contribution to the response termination processes in GRK7a/1b double-knockdown fish is suggested based on GRK7b (Figure 3E, yellow closed diamond)."]
+  [source: PMID:39925416 "These observations suggest that GRK7b and also presumably GRK1b contribute to the response termination processes in addition to GRK7a in control fish."]
 - *No retinal loss-of-function data*, including UV-cone recordings.
 
 **Compensation**
@@ -242,7 +242,7 @@ that PANTHER finds grk7b the more diverged copy in sequence.
   (PMID:30372740, quoted in section 3).
 - Adults and mRNA levels were not examined in those mutants, so transcriptional
   adaptation has not been directly tested:
-  [PMID:30944477 "Therefore, use of RNA-less alleles can uncover phenotypes not observed in alleles exhibiting mutant mRNA degradation."]
+  [source: PMID:30944477 "Therefore, use of RNA-less alleles can uncover phenotypes not observed in alleles exhibiting mutant mRNA degradation."]
 
 ## 5. Fate classification
 

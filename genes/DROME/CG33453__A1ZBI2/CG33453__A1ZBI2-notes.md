@@ -17,7 +17,7 @@ ProtNLM2 output was not opened or used. This folder holds the canonical PA produ
 
 - A1ZBI2 is in PTHR20898:SF0, the same subfamily as the PB isoform and as daedalus/CG33690 (Q4ABJ0). PTHR20898 is insect-restricted (about 3,090 UniProt entries, about 2,997 of them dipteran) and has no Swiss-Prot entries. Apart from four Aspergillus entries that were not examined, it has no members outside insects.
 - No PAINT/IBA annotation exists anywhere in the family, so there is no curated phylogenetic node to inherit from.
-- daedalus is the only experimentally studied SF0 member. It has diet-dependent climbing and activity phenotypes, and no molecular function has been proposed for it [PMID:32502405 "No biological function has been suggested for dls, and the protein it encodes contains a conserved domain of unknown function (InterPro DUF1091)."]. These are organismal phenotypes of a different paralog and are not transferred.
+- daedalus is the only experimentally studied SF0 member. It has diet-dependent climbing and activity phenotypes, and no molecular function has been proposed for it [source: PMID:32502405 "No biological function has been suggested for dls, and the protein it encodes contains a conserved domain of unknown function (InterPro DUF1091)."]. These are organismal phenotypes of a different paralog and are not transferred.
 - The CheA/CheB chemosensory hypothesis (Torres-Oliva et al. 2016, GBE, doi:10.1093/gbe/evw108, not cached) rests on family-level expression of other members and on weak profile similarity. It is recorded only as a suggested question and experiment.
 
 ### Decisions

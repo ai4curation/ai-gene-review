@@ -8,7 +8,7 @@
   text cached, and PMID:26188247 (Chan et al. 2015, Dev Biol), cached as abstract only. See
   rhgf-2-deep-research-manual.md.
 - Key synthesis: RHGF-2 is a RHO-1-specific DH-PH RhoGEF (PLEKHG5/Syx/Tech ortholog). Its essential role is
-  RHO-1/LET-502-dependent embryonic elongation in the lateral epidermis [PMID:26188247 "Genetically, rhgf-2 acts as an activator of let-502/Rho-binding kinase, in parallel to fem-2/PP2c phosphatase."].
+  RHO-1/LET-502-dependent embryonic elongation in the lateral epidermis [source: PMID:26188247 "Genetically, rhgf-2 acts as an activator of let-502/Rho-binding kinase, in parallel to fem-2/PP2c phosphatase."].
   The GEF step is something RHGF-2 itself performs, so embryonic body morphogenesis passes the
   participation test (the gene product catalyses the RHO-1 activation step of the pathway).
 - Decisions:
@@ -31,5 +31,14 @@
 
 - GO:0045944 positive regulation of transcription by RNA polymerase II (IDA) is now MARK_AS_OVER_ANNOTATED. The
   reporter result is real and the term over-reads it, the same judgement as on the locomotion and neuron
-  projection rows of this paper [PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to
-  activate RhoA by monitoring SRE activation"].
+  projection rows of this paper [source: PMID:22363657 "we examined the ability of transiently expressed rhgf-2 to activate RhoA by monitoring SRE activation"].
+
+## 2026-12-18 small-GTPase review
+
+The direct exchange assay identifies RHO-1 as the substrate of RHGF-2. In a separate experiment,
+rhgf-2 deletion arrested elongation at the 1.5-fold stage. The GEF activity now pairs RHO-1
+with embryonic body morphogenesis (GO:0010172), and the existing IMP row records the mutant phenotype.
+These annotations supersede the earlier acceptance of the family-level Rho signaling row.
+Lateral epidermal expression supports elongation, and genetic evidence places RHGF-2 upstream
+of LET-502. [Lin et al.](https://doi.org/10.1371/journal.pone.0031499)
+[Chan et al.](https://doi.org/10.1016/j.ydbio.2015.07.010)

@@ -27,7 +27,7 @@ intercellular molecular exchange. These functions are transferred to K9WTD1 by o
 - **FraC-specific protein family:** K9WTD1 carries **InterPro IPR054663 (FraC)**, **Pfam
   PF24301 (FraC)**, and **NCBIfam NF045624 (filament_FraC)** — a family diagnostic of, and
   restricted to, multicellular filamentous heterocyst-forming cyanobacteria (Nostocales).
-  [file:CYLST/FraC/FraC-uniprot.txt "InterPro; IPR054663; FraC."]
+  [source: file:CYLST/FraC/FraC-uniprot.txt "InterPro; IPR054663; FraC."]
 - **Conserved fraC-fraD-fraE operon synteny:** in *C. stagnale* the locus order is
   **Cylst_1330 (fraC) – Cylst_1329 (fraD) – Cylst_1328 (fraE)**, mirroring the PCC 7120
   **fraC(alr2392)-fraD(alr2393)-fraE(alr2394)** operon. Conserved gene neighborhood across
@@ -39,29 +39,29 @@ high-confidence ortholog call, justifying ISS transfer of the PCC 7120 FraC core
 ## Function transferred from the characterized PCC 7120 ortholog (P46078)
 
 - fraC is the first gene of the constitutively expressed fraC-fraD-fraE operon.
-  [PMID:20487302 "Whereas fraC (alr2392) was constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"]
+  [source: PMID:20487302 "Whereas fraC (alr2392) was constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"]
 - FraC (with FraD) localizes to the intercellular septa.
-  [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
+  [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
 - FraC, together with SepJ and FraD, shapes the architecture and function of the
   intercellular septa.
-  [PMID:20487302 "at least three different proteins, SepJ, FraC and FraD, influence the architecture and function of the"]
+  [source: PMID:20487302 "at least three different proteins, SepJ, FraC and FraD, influence the architecture and function of the"]
 - fraC (and fraD) mutants mislocalize SepJ and are impaired in intercellular transfer of the
   fluorescent tracer calcein — a role in septal-junction-mediated intercellular molecular
-  exchange. [PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
+  exchange. [source: PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
 - FraC was discovered as the gene mutated in the PCC 7120 short-filament fragmentation
   strain 129; a unique 179-aa phenylalanine-rich protein.
-  [PMID:7883709 "The affected gene in strain 129, fraC, was cloned by complementation and characterized. It encodes a unique 179-amino-acid protein rich in phenylalanine."]
+  [source: PMID:7883709 "The affected gene in strain 129, fraC, was cloned by complementation and characterized. It encodes a unique 179-amino-acid protein rich in phenylalanine."]
 - Insertional inactivation reproduces the phenotype, confirming causality.
-  [PMID:7883709 "Insertional inactivation of the chromosomal copy of fraC results in a phenotype identical to that of strain 129"]
+  [source: PMID:7883709 "Insertional inactivation of the chromosomal copy of fraC results in a phenotype identical to that of strain 129"]
 - FraC's role is in cell-junction/filament integrity rather than differentiation per se.
-  [PMID:7883709 "Thus, FraC is required for the integrity of cell junctions in general but is apparently not directly involved in normal differentiation and nitrogen fixation."]
+  [source: PMID:7883709 "Thus, FraC is required for the integrity of cell junctions in general but is apparently not directly involved in normal differentiation and nitrogen fixation."]
 
 ## Structural / biophysical features (K9WTD1)
 
 - UniProt (K9WTD1) annotates FraC as an integral membrane protein with **4 predicted
   (Phobius) transmembrane helices** (residues 12-34, 46-67, 93-115, 152-175) and no large
   soluble domain — the same four-TM polytopic architecture as PCC 7120 FraC.
-  [file:CYLST/FraC/FraC-uniprot.txt "Transmembrane helix {ECO:0000256|SAM:Phobius}."]
+  [source: file:CYLST/FraC/FraC-uniprot.txt "Transmembrane helix {ECO:0000256|SAM:Phobius}."]
 
 ## Functional interpretation for GO review (all ISS by orthology to P46078)
 

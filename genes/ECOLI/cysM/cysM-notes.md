@@ -8,21 +8,14 @@ PTHR10314 PAINT table, and the cached publications listed below (all
 abstract-only except the interactome papers).
 
 - Core activity: purified OASS-B makes L-cysteine from O-acetyl-L-serine and
-  sulfide [PMID:16546401 "O-Acetylserine sulfhydrylase-B (OASS-B, EC 2.5.1.47)
-  is one of the two isozymes produced by Escherichia coli that catalyze the
-  synthesis of L-cysteine from O-acetyl-L-serine and sulfide."].
-- No cysteine synthase complex: [PMID:16546401 "OASS-B did not form a complex
-  with E. coli serine acetyltransferase"].
-- Thiosulfate route: UniProt curated function text [file:ECOLI/cysM/cysM-uniprot.txt
-  "Cysteine synthase B can also use thiosulfate in place of sulfide to give
-  cysteine thiosulfonate as a product."]. GO has no MF term for the
+  sulfide [source: PMID:16546401 "O-Acetylserine sulfhydrylase-B (OASS-B, EC 2.5.1.47) is one of the two isozymes produced by Escherichia coli that catalyze the synthesis of L-cysteine from O-acetyl-L-serine and sulfide."].
+- No cysteine synthase complex: [source: PMID:16546401 "OASS-B did not form a complex with E. coli serine acetyltransferase"].
+- Thiosulfate route: UniProt curated function text [source: file:ECOLI/cysM/cysM-uniprot.txt "Cysteine synthase B can also use thiosulfate in place of sulfide to give cysteine thiosulfonate as a product."]. GO has no MF term for the
   O-acetylserine + thiosulfate reaction (EC 2.5.1.144); searched the GO
   labels for "sulfocysteine"/"sulfo-L-cysteine"/"thiosulfonate" and found only
   obsolete GO:0019345. Recorded as a proposed new term, not a core function,
   because no cited E. coli paper in the cache measures it.
-- Desulfhydrase side activity [PMID:16000837 "three additional proteins having
-  L-cysteine desulfhydrase activity were identified as O-acetylserine
-  sulfhydrylase-A, O-acetylserine sulfhydrylase-B, and MalY protein"], with
+- Desulfhydrase side activity [source: PMID:16000837 "three additional proteins having L-cysteine desulfhydrase activity were identified as O-acetylserine sulfhydrylase-A, O-acetylserine sulfhydrylase-B, and MalY protein"], with
   tryptophanase dominant; kept non-core.
 - Fe-S assembly row (PMID:8663055) is an in vitro crude-extract reconstitution;
   CysM performs no step of cluster assembly (ISC/SUF cysteine desulfurases do

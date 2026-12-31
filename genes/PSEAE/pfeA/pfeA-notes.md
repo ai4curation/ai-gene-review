@@ -18,16 +18,16 @@
 - PseudoCAP seed paper (Dean and Poole 1993, abstract only; PMC196144 full text not
   retrievable): mutant K407 lacking the 80 kDa receptor grows poorly on
   enterobactin under iron limitation
-  [PMID:8419284 "Pseudomonas aeruginosa K407, a mutant lacking a high-affinity 80,000-molecular-weight ferric enterobactin receptor protein (80K protein), exhibited poor growth (small colonies) on iron-deficient succinate minimal medium containing ethylenediamine-di(o-hydroxyphenylacetic acid) (EDDHA) and enterobactin."];
+  [source: PMID:8419284 "Pseudomonas aeruginosa K407, a mutant lacking a high-affinity 80,000-molecular-weight ferric enterobactin receptor protein (80K protein), exhibited poor growth (small colonies) on iron-deficient succinate minimal medium containing ethylenediamine-di(o-hydroxyphenylacetic acid) (EDDHA) and enterobactin."];
   the cloned gene restores enterobactin-dependent iron uptake in E. coli fepA
-  [PMID:8419284 "Moreover, the fragment complemented the fepA mutation in MT912, restoring both growth in EDDHA-containing medium and enterobactin-dependent uptake of 55Fe3+."];
+  [source: PMID:8419284 "Moreover, the fragment complemented the fepA mutation in MT912, restoring both growth in EDDHA-containing medium and enterobactin-dependent uptake of 55Fe3+."];
   the product is made in outer membranes
-  [PMID:8419284 "direct the synthesis of high levels of a protein of the same molecular weight in the outer membranes of Escherichia coli fepA strains MT912 and IR20"].
+  [source: PMID:8419284 "direct the synthesis of high levels of a protein of the same molecular weight in the outer membranes of Escherichia coli fepA strains MT912 and IR20"].
 - PirA (PA0931) is a second ferric-enterobactin receptor; only the pfeA pirA
   double mutant fails to use ferric enterobactin
-  [PMID:15899402 "Ferric-enterobactin also failed to stimulate growth of the double pfeA-pirA mutant although, like its synthetic analogues, it stimulated growth of the corresponding single mutants."].
+  [source: PMID:15899402 "Ferric-enterobactin also failed to stimulate growth of the double pfeA-pirA mutant although, like its synthetic analogues, it stimulated growth of the corresponding single mutants."].
 - Fluorescent-sensor binding study (UniProt IDA for enterobactin binding)
-  [PMID:35101443 "First, the EcoFepA orthologs KpnFepA1658 (82% identity) and PaePfeA (61% identity) had the same ligand preferences as EcoFepA (FeEnt > FeEnt∗ > FeGEnt)."].
+  [source: PMID:35101443 "First, the EcoFepA orthologs KpnFepA1658 (82% identity) and PaePfeA (61% identity) had the same ligand preferences as EcoFepA (FeEnt > FeEnt∗ > FeGEnt)."].
 
 ## PseudoCAP IBA-seed assessment
 

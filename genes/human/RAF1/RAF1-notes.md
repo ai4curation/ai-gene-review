@@ -6,9 +6,9 @@ UniProt P04049, human. HGNC:9829. RAF-family (TKL) Ser/Thr kinase; paralogs BRAF
 
 - CR1 = RAS-binding domain (RBD) + cysteine-rich domain (CRD, C1-like); CR2 = Ser/Thr-rich with the inhibitory
   pSer259 14-3-3 site; CR3 = kinase domain followed by the pSer621 14-3-3 site
-  [file:human/RAF1/RAF1-deep-research-falcon.md "CR2, a serine/threonine-rich regulatory segment containing the inhibitory"].
+  [source: file:human/RAF1/RAF1-deep-research-falcon.md "CR2, a serine/threonine-rich regulatory segment containing the inhibitory"].
 - Catalysis: EC 2.7.11.1; UniProt catalytic activity evidence is PMID:17603483
-  [file:human/RAF1/RAF1-uniprot.txt "Reaction=L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP +"].
+  [source: file:human/RAF1/RAF1-uniprot.txt "Reaction=L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP +"].
 
 ## Core function: MAP3K of the RAS-RAF-MEK-ERK cascade
 
@@ -16,41 +16,40 @@ UniProt P04049, human. HGNC:9829. RAF-family (TKL) Ser/Thr kinase; paralogs BRAF
   and the MAPK/ERK cascade" [file:human/RAF1/RAF1-uniprot.txt]. RAF1 phosphorylates MAP2K1/MAP2K2, which then
   phosphorylate ERK1/2.
 - MEK1/2 are the only broadly accepted physiological substrates; BRAF has higher intrinsic MEK-kinase activity than CRAF
-  [file:human/RAF1/RAF1-deep-research-falcon.md "MEK1/MAP2K1 and MEK2/MAP2K2 are the only broadly accepted physiological RAF1 substrates."].
+  [source: file:human/RAF1/RAF1-deep-research-falcon.md "MEK1/MAP2K1 and MEK2/MAP2K2 are the only broadly accepted physiological RAF1 substrates."].
 - Reactome: "Although all three RAF kinases can phosphorylate MAP2K1 and MAP2K2, BRAF appears to be the primary
   activator in vivo" [Reactome:R-HSA-5672978].
-- Direct kinase assays: carbachol-activated c-Raf phosphorylates MEK in vitro [PMID:8063729 "Carbachol potently induced
-  c-Raf activity as judged by its in vitro phosphorylating activity using MEK as a substrate."]; IFN-gamma activates Raf-1
+- Direct kinase assays: carbachol-activated c-Raf phosphorylates MEK in vitro [source: PMID:8063729 "Carbachol potently induced c-Raf activity as judged by its in vitro phosphorylating activity using MEK as a substrate."]; IFN-gamma activates Raf-1
   via JAK1 [PMID:9446616]; IL-8 activates Raf-1 in neutrophils [PMID:8576262].
 
 ## Activation cycle (regulatory interactions that map to informative binding MFs)
 
 - **14-3-3** (GO:0071889): 14-3-3 dimer binds pSer259 and pSer621; pS621 is the high-affinity site
-  [PMID:14688280 "the 14-3-3 binding domain surrounding pS621 represents the high affinity binding site"];
-  S621/14-3-3 binding is required for activity [PMID:19595761 "Mutations that prevent the binding of 14-3-3 proteins to S621 render Raf-1 inactive"];
+  [source: PMID:14688280 "the 14-3-3 binding domain surrounding pS621 represents the high affinity binding site"];
+  S621/14-3-3 binding is required for activity [source: PMID:19595761 "Mutations that prevent the binding of 14-3-3 proteins to S621 render Raf-1 inactive"];
   Noonan mutations near S259 impair 14-3-3 binding [PMID:20679480]. Many classic papers (PMID:7935795, 7939632, 8085158,
   7882972, 8601312, 7760835).
-- **RAS-GTP** (GO:0031267 small GTPase binding): RBD binds GTP-Ras [PMID:8332187 "Raf-1 (1-257) binds GTP-Ras in preference to GDP-Ras"];
+- **RAS-GTP** (GO:0031267 small GTPase binding): RBD binds GTP-Ras [source: PMID:8332187 "Raf-1 (1-257) binds GTP-Ras in preference to GDP-Ras"];
   RBD/Rap1A crystal structure [PMID:7791872]; RBD-CRD/KRAS structure [PMID:33608534].
-  RAF1 does NOT bind Di-Ras [PMID:12194967 "Di-Ras fails to interact with the Ras-binding domain of Raf"].
+  RAF1 does NOT bind Di-Ras [source: PMID:12194967 "Di-Ras fails to interact with the Ras-binding domain of Raf"].
 - **Dimerization** with BRAF (GO:0046982) and homodimers (GO:0042802/0042803): RAF inhibitors prime wild-type RAF
   dimers [PMID:20130576]; kinase-dead BRAF acts through CRAF [PMID:20141835]; UniProt "Heterodimerizes with BRAF".
-- **MEK** (GO:0031434): substrate complex [PMID:24746704 title "Disruption of CRAF-mediated MEK activation ..."];
-  RKIP displaces MEK [PMID:17097642 "The Raf kinase inhibitory protein (RKIP) binds to Raf-1 interfering with binding of the MEK substrate"].
+- **MEK** (GO:0031434): substrate complex "Disruption of CRAF-mediated MEK activation ..." (PMID:24746704) (title);
+  RKIP displaces MEK [source: PMID:17097642 "The Raf kinase inhibitory protein (RKIP) binds to Raf-1 interfering with binding of the MEK substrate"].
 - **HSP90/CDC37** chaperone client (GO:0051879, GO:0051087)
-  [file:human/RAF1/RAF1-deep-research-falcon.md "RAF1 also depends strongly on the **HSP90–CDC37** chaperone system"].
-- **MRAS-SHOC2-PP1C** holophosphatase dephosphorylates pS259 [PMID:25137548 "which tethers RAS, RAF-1 and the catalytic subunit of protein phosphatase 1c (PP1c)"; PMID:36175670].
+  [source: file:human/RAF1/RAF1-deep-research-falcon.md "RAF1 also depends strongly on the **HSP90–CDC37** chaperone system"].
+- **MRAS-SHOC2-PP1C** holophosphatase dephosphorylates pS259 [source: PMID:25137548 "which tethers RAS, RAF-1 and the catalytic subunit of protein phosphatase 1c (PP1c)"] (PMID:36175670).
 - **PP2A** B-alpha/delta holoenzymes associate with Raf1 and dephosphorylate S259 [PMID:16239230].
-- Negative regulators: RKIP/PEBP1 [PMID:17097642], PAQR3/RKTG Golgi trapping [PMID:17724343 "RKTG changes the localization of Raf-1 from cytoplasm to the Golgi apparatus"],
-  HERC2 ubiquitylation [PMID:36241744 "HERC2 regulates C-RAF ubiquitylation"].
+- Negative regulators: RKIP/PEBP1 [PMID:17097642], PAQR3/RKTG Golgi trapping [source: PMID:17724343 "RKTG changes the localization of Raf-1 from cytoplasm to the Golgi apparatus"],
+  HERC2 ubiquitylation [source: PMID:36241744 "HERC2 regulates C-RAF ubiquitylation"].
 
 ## Kinase-independent / non-canonical roles (non-core but real)
 
 - Suppression of apoptosis by binding/inhibiting ASK1 and MST2
-  [PMID:21779496 "These include the regulation of apoptosis by suppressing the activity of the proapoptotic kinases, ASK1 and MST2"];
-  MST2/Hippo switch [PMID:24929361 "Raf-1 regulates the MST-LATS and MEK-ERK pathways"].
+  [source: PMID:21779496 "These include the regulation of apoptosis by suppressing the activity of the proapoptotic kinases, ASK1 and MST2"];
+  MST2/Hippo switch [source: PMID:24929361 "Raf-1 regulates the MST-LATS and MEK-ERK pathways"].
 - Mitochondrial pool: Bcl-2 targets Raf-1 to mitochondria, BAD phosphorylation, protection from apoptosis [PMID:8929532];
-  RAF phosphorylates BAD S75/S99/S118 [PMID:19667065 "Our results indicate that RAF kinases represent, besides protein kinase A, PAK, and Akt/protein kinase B, in vivo BAD-phosphorylating kinases."].
+  RAF phosphorylates BAD S75/S99/S118 [source: PMID:19667065 "Our results indicate that RAF kinases represent, besides protein kinase A, PAK, and Akt/protein kinase B, in vivo BAD-phosphorylating kinases."].
   Note: GOA row GO:0006915 "acts_upstream_of_or_within_positive_effect" apoptotic process (TAS PMID:8929532) has the sign
   wrong — the paper shows protection from apoptosis.
 - Rok-alpha (ROCK2) inhibition, motility, wound healing, differentiation [PMID:21779496, PMID:15943972].
@@ -79,3 +78,7 @@ UniProt P04049, human. HGNC:9829. RAF-family (TKL) Ser/Thr kinase; paralogs BRAF
 - PMID:9765203 cache has no abstract; PubMed abstract describes constitutive MEK signaling-induced senescence and does
   not mention RAF1 -> UNDECIDED.
 - PMID:19593445 (known batch miscitation) does not appear in RAF1 GOA.
+
+## 2026-12-20 · ROCK2 and cell migration
+
+Raf-1 loss impaired mouse fibroblast migration and altered ROCK2 localization. Kinase-dead rescue supports a binding-dependent motility role [source: PMID:15753127 "reintroduction of either WT or kinase-dead Raf-1 in knockout fibroblasts rescues their defects in shape and migration"]. Matallanas et al. identify the motility function in their synthesis [source: PMID:21779496 "the regulation of cell motility and differentiation by controlling the activity of Rok-α"]. The attribution to PMID:16649144 remains open.

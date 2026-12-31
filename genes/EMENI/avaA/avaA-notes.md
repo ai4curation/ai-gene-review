@@ -27,8 +27,7 @@ no sign of wrong-paralog propagation.
 The broader Rab7 node `PTN000635769` places late endosome and the generic
 vacuole compartment. Late endosome is supported directly by Abenza et al., who
 showed RabS recruitment to the late side of the Rab5-to-Rab7 transition
-[PMID:22456509, "RabS(Rab7) is recruited to membranes already at the stage of
-late endosomes still lacking vacuolar morphology"]. The generic vacuole row is
+[source: PMID:22456509 "RabS(Rab7) is recruited to membranes already at the stage of late endosomes still lacking vacuolar morphology"]. The generic vacuole row is
 true but less specific than the fungal-type vacuole membrane.
 
 The eukaryotic Rab7 node `PTN001939797` places `GO:0003925` G protein activity
@@ -41,19 +40,16 @@ so I added it as a conservative `NEW` molecular-function annotation.
 Ohsumi et al. 2002 is the original direct avaA functional study. The cached
 abstract verifies that avaA encodes the A. nidulans Vam4/Ypt7 homolog, that
 avaA disruption or GDP-locked replacement fragments vacuoles, and that
-GTP-locked avaA overexpression causes swollen vacuoles [PMID:12095681, "The
-avaA disruptants exhibited highly fragmented vacuoles."].
+GTP-locked avaA overexpression causes swollen vacuoles [source: PMID:12095681 "The avaA disruptants exhibited highly fragmented vacuoles."].
 
 Abenza et al. 2012 is the direct A. nidulans RabS paper. It localizes RabS to
 vacuolar and late-endosomal membranes, shows that GTP-loaded RabS recruits HOPS
 components, and establishes a model in which RabS replaces RabA/RabB and
-promotes HOPS-dependent fusion of late endosomes and vacuoles [PMID:22456509,
-"RabS(Rab7) mediates homotypic fusion of late endosomes/vacuoles"].
+promotes HOPS-dependent fusion of late endosomes and vacuoles [source: PMID:22456509 "RabS(Rab7) mediates homotypic fusion of late endosomes/vacuoles"].
 
 Pinar et al. 2013 followed the A. nidulans autophagosome cycle by live-cell
 GFP-Atg8 imaging and showed that autophagosomes fuse with vacuoles in a
-RabS/Rab7-HOPS-dependent manner [PMID:23722157, "autophagosomes fuse with
-vacuoles directly in a RabS"].
+RabS/Rab7-HOPS-dependent manner [source: PMID:23722157 "autophagosomes fuse with vacuoles directly in a RabS"].
 
 Pinar and Penalva 2021 is a review of A. nidulans Rab GTPases. It is useful
 background for Rab nomenclature and the integrated endocytic/exocytic Rab

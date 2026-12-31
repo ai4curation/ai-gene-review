@@ -22,8 +22,7 @@ No deep-research provider was available; these notes are my own research.
   membership: SF73 contains yeast MDH1 P17505 (mitochondrial), while yeast
   peroxisomal MDH3 P32419 is in SF72 (PTHR11540-entries.csv). The paralog
   A0A5M3MC96 is in SF16, not SF72 (UniProt, Oct 2026).
-- Genome from the 31-genome lignin-decay study [PMID:22745431 "Comparative analyses
-  of 31 fungal genomes (12 generated for this study)"].
+- Genome from the 31-genome lignin-decay study [source: PMID:22745431 "Comparative analyses of 31 fungal genomes (12 generated for this study)"].
 
 ## Mitochondrial or cytosolic?
 
@@ -31,7 +30,7 @@ Mitochondrial. See `A0A5M3MRX5-bioinformatics/RESULTS.md`:
 - N-terminal 32 residues before the GxGGxG core motif (`MLARTALRSVASTSRASAFSTSAARLTRVAVL`):
   5 Arg/Lys, 0 Asp/Glu, 10 Ser/Thr, which is presequence composition. This parallels yeast MDH1,
   whose 17-residue extension is a mitochondrial presequence
-  [PMID:3072021 "The open-reading frame encodes a precursor form of the mature enzyme containing an amino-terminal extension of 17 amino acid residues."].
+  [source: PMID:3072021 "The open-reading frame encodes a precursor form of the mature enzyme containing an amino-terminal extension of 17 amino acid residues."].
 - No PTS1 (C-terminus FVA). The only other type-1 MDH in the proteome, A0A5M3MC96
   (CONPUDRAFT_157993), has no presequence and ends in SKL (PTS1), like yeast peroxisomal MDH3.
 - UniProt FT DOMAIN 27..169 (Pfam PF00056) starts the conserved N-terminal domain at
@@ -43,15 +42,15 @@ Mitochondrial. See `A0A5M3MRX5-bioinformatics/RESULTS.md`:
 ## Oxalate context
 
 - Brown-rot Fomitopsis palustris: whole-cell extracts have very high MDH activity
-  [PMID:11553780 "the greatest activity was found for MDH: 5,840 nmol"]; most oxalate
+  [source: PMID:11553780 "the greatest activity was found for MDH: 5,840 nmol"]; most oxalate
   comes from oxaloacetate hydrolysis
-  [PMID:11553780 "Thus, most oxalate is inferred to be produced from oxaloacetate and to be hydrolyzed by OXA involved in both recycling routes (C and D)."].
+  [source: PMID:11553780 "Thus, most oxalate is inferred to be produced from oxaloacetate and to be hydrolyzed by OXA involved in both recycling routes (C and D)."].
   The authors' model says malate, not oxaloacetate, leaves the mitochondria and is
   oxidized outside
-  [PMID:11553780 "oxaloacetate cannot be shuttled through the membrane system of mitochondria and glyoxysomes, and not oxaloacetate but malate may flow out from Cycle A or B to be oxidized to form oxaloacetate"].
+  [source: PMID:11553780 "oxaloacetate cannot be shuttled through the membrane system of mitochondria and glyoxysomes, and not oxaloacetate but malate may flow out from Cycle A or B to be oxidized to form oxaloacetate"].
   MDH isozymes were not separated.
 - A. niger oxaloacetate hydrolase is cytoplasmic
-  [PMID:3132096 "Subcellular fractionation of oxalic acid-forming mycelia of A. niger showed that this enzyme is located in the cytoplasm of A. niger."].
+  [source: PMID:3132096 "Subcellular fractionation of oxalic acid-forming mycelia of A. niger showed that this enzyme is located in the cytoplasm of A. niger."].
 - So a mitochondrial matrix MDH runs the TCA cycle oxidation in the matrix. Oxaloacetate
   made there is not directly available to a cytosolic oxaloacetate hydrolase. In the
   Munir model, the oxaloacetate for oxalate is made by an extramitochondrial MDH.

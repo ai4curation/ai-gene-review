@@ -17,7 +17,7 @@ and FoxI/FiuI/PA0472/PA2468 variants) and PubMed MCP.
 
 Seed paper PMID:16484199: full text read on the PMC article page (PMC1426570); cached file is abstract-only.
 
-[PMID:16484199 "The involvement of this putative regulatory locus in the specific induction of the ferrioxamine B and ferrichrome receptors has been demonstrated"]. Full text (PMC1426570, read 2026-11-05): a fiuI (PA0472) ISphoA/hah mutant did not produce FiuA in ferrichrome and lacked the 7-fold ferrichrome induction of fiuA-lacZ; complementation with pMMBFiuI restored FiuA; FiuI overexpression raised fiuA promoter activity 13.5- and 20-fold. [PMID:35138377 "The regulatory proteins FoxR and FiuR act as anti-sigma factors in that they inhibit the sigma factors FoxI and FiuI"]. FiuA imports ferrichrome-type siderophores [PMID:39138320 "ferricrocin-Fe and ferrichrycin-Fe by FpvB and FiuA"].
+[source: PMID:16484199 "The involvement of this putative regulatory locus in the specific induction of the ferrioxamine B and ferrichrome receptors has been demonstrated"]. Full text (PMC1426570, read 2026-11-05): a fiuI (PA0472) ISphoA/hah mutant did not produce FiuA in ferrichrome and lacked the 7-fold ferrichrome induction of fiuA-lacZ; complementation with pMMBFiuI restored FiuA; FiuI overexpression raised fiuA promoter activity 13.5- and 20-fold. [source: PMID:35138377 "The regulatory proteins FoxR and FiuR act as anti-sigma factors in that they inhibit the sigma factors FoxI and FiuI"]. FiuA imports ferrichrome-type siderophores [source: PMID:39138320 "ferricrocin-Fe and ferrichrycin-Fe by FpvB and FiuA"].
 
 ### Annotation decisions
 

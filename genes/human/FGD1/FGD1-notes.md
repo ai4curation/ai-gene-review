@@ -14,7 +14,7 @@ The human canonical 961-residue chain, human assay fragment and mouse donor cons
 
 ## Ontology refinement after review
 
-Current QuickGO definitions and both typed ancestor and descendant responses support GO:0090630 for exchange-mediated GTPase activation and GO:0032489 for CDC42-specific signaling regulation. The two existing MODIFY decisions and the core process now preserve those distinctions. GO:0005085 and GO:0031267 have no narrower typed descendants in the captured responses. The original term endpoint also supplied a children field; the new explicit descendant receipt makes that boundary easier to audit. See [ontology evidence](FGD1-ontology-evidence.yaml).
+Current QuickGO definitions and both typed ancestor and descendant responses support GO:0090630 for exchange-mediated GTPase activation. The earlier review also used GO:0032489 for CDC42-specific signaling regulation, but the small-GTPase BP rollout removes that family-level bucket rather than keeping it in `core_functions`. GO:0005085 and GO:0031267 have no narrower typed descendants in the captured responses. The original term endpoint also supplied a children field; the new explicit descendant receipt makes that boundary easier to audit. See [ontology evidence](FGD1-ontology-evidence.yaml).
 
 The original organ-morphogenesis source remains UNDECIDED: genetic necessity and a multisystem phenotype do not by themselves resolve the protein’s participation in that specific process. The computed workflow status does not remove that source-specific uncertainty. No additional CCPG1 function is inferred from a by-similarity domain comment.
 
@@ -36,3 +36,11 @@ The original organ-morphogenesis source remains UNDECIDED: genetic necessity and
   shown at the Golgi; kept non-core because the core function as written covers the cytosolic and
   plasma-membrane pools. Curation gap (not done here): the Golgi-to-plasma-membrane export role of PMID:19261807
   has no process annotation in GOA or in this review.
+
+## 2026-12-13 small-GTPase BP rollout
+
+The core function is deliberately MF-only in the small-GTPase BP rollout batch. The existing actin-cytoskeleton
+and filopodium rows remain non-core because their evidence comes from the human DH-PH fragment in fibroblast
+transfer assays, PAINT inheritance and mouse targeting constructs rather than establishing endogenous full-length
+FGD1 as a core filopodium-assembly factor. The deleted family-level GO:0032489 core `directly_involved_in` term
+is therefore not replaced with GO:0046847 in this batch.

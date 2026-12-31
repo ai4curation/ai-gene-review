@@ -4,10 +4,7 @@
   2026-11-11 (Edison API returned 403 "Failed to authenticate"). No provider
   file was written.
 - Q6FFQ0 is the A. baylyi ADP1 alpha-ketoglutaric semialdehyde dehydrogenase
-  of the alternative D-glucarate pathway [PMID:18364348, "We describe here the
-  kinetic characterization of D-glucarate dehydratase, d-5-keto-4-deoxyglucarate
-  dehydratase, and of cooperative alpha-ketoglutarate semialdehyde
-  dehydrogenase."]. Only the abstract is cached; the full text (PMC3259651)
+  of the alternative D-glucarate pathway [source: PMID:18364348 "We describe here the kinetic characterization of D-glucarate dehydratase, d-5-keto-4-deoxyglucarate dehydratase, and of cooperative alpha-ketoglutarate semialdehyde dehydrogenase."]. Only the abstract is cached; the full text (PMC3259651)
   was not retrieved.
 - In the hydroxyproline-catabolism module it represents the terminal reaction
   (2,5-dioxopentanoate to 2-oxoglutarate, Rhea 11296), which is shared with

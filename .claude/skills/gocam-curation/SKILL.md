@@ -52,8 +52,8 @@ For each activity, work through these and record the outcome in the
    vocabularies and the final checklist.
    → `references/qc-and-consistency.md`
 
-Anchor every non-trivial verdict in **verbatim** `supporting_text` from a cited
-reference, the same discipline as gene-review `supporting_text`. Biological
+Anchor every non-trivial verdict in **verbatim** `supporting_text`, in an `evidence`
+item beside the `source_id` it was copied from. This is the same discipline as gene-review `supporting_text`. Biological
 plausibility alone is not evidence.
 
 ## Progressive disclosure

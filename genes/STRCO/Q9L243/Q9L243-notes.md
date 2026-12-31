@@ -18,15 +18,9 @@ as a reference but no longer used as support; all claims below rest on my own an
 ### Family / evolutionary placement
 - Only signature: Pfam PF18143 HAD_SAK_2. No PANTHER family, therefore no PAINT node and
   no IBA; no characterized relative can be reached by a phylogenetically grounded route.
-- PF18143 was defined by Burroughs & Aravind [PMID:27536007 "The stramenopile Aphanomyces
-  fuses a Rnl2-like ligase module with a PAP-like Polβ NTase module, another
-  previously-uncharacterized HAD family (Supplementary Material), 2H, P-loop kinase,
-  MJ1316, and RWD domains in a single protein"]. The RNA-repair role is a contextual
+- PF18143 was defined by Burroughs & Aravind [source: PMID:27536007 "The stramenopile Aphanomyces fuses a Rnl2-like ligase module with a PAP-like Polβ NTase module, another previously-uncharacterized HAD family (Supplementary Material), 2H, P-loop kinase, MJ1316, and RWD domains in a single protein"]. The RNA-repair role is a contextual
   prediction for the eukaryotic multidomain proteins, and characterized RNA-ligase
-  associated HAD domains (e.g. T4 Pnkp) belong to other HAD families [PMID:27536007
-  "Experimentally-characterized RNA ligase-associated HAD domains, in a reaction typical
-  of the HAD superfamily (166,167), cleave the cyclic phosphate group from the 3′ end of
-  a RNA fragment"]. SCO2678 is a stand-alone bacterial member with no ligase/kinase
+  associated HAD domains (e.g. T4 Pnkp) belong to other HAD families [source: PMID:27536007 "Experimentally-characterized RNA ligase-associated HAD domains, in a reaction typical of the HAD superfamily (166,167), cleave the cyclic phosphate group from the 3′ end of a RNA fragment"]. SCO2678 is a stand-alone bacterial member with no ligase/kinase
   neighbours, so the RNA-repair role is not transferred.
 - eggNOG COG1877 (OtsB, trehalose-6-phosphate phosphatase) is a superfamily-level grouping;
   NCBI COG does not place SCO2678 in COG1877 and SCO2678 lacks the OtsB cap/length.

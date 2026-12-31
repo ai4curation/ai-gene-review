@@ -15,18 +15,18 @@ localization and Sonic hedgehog (SHH) signaling. Loss-of-function mutations caus
 
 ### PMID:22072986 (Seo et al. 2011, PLoS Genet) — the foundational functional paper (full text available)
 - LZTFL1 identified as a BBSome-interacting protein by TAP of LAP-BBS4 from mouse testis
-  [PMID:22072986 "Mass spectrometry analysis revealed that this protein is Leucine zipper transcription factor-like 1 (Lztfl1)"].
+  [source: PMID:22072986 "Mass spectrometry analysis revealed that this protein is Leucine zipper transcription factor-like 1 (Lztfl1)"].
 - Interacts with the BBSome specifically through **BBS9**; C-terminal half (aa 145–299) of
-  LZTFL1 binds BBS9 [PMID:22072986 "BBS9 is the LZTFL1-interacting subunit of the BBSome ... the C-terminal half of LZTFL1 (amino acid (aa) 145–299) was found to interact with BBS9"].
-- **Self-associates / homo-oligomerizes** [PMID:22072986 "endogenous LZTFL1 proteins were co-purified, indicating that LZTFL1 forms homo-oligomers. Homo-oligomerization of LZTFL1 was confirmed by co-IP and in vitro crosslinking"].
-- **Cytoplasmic, NOT enriched in cilia or basal body** [PMID:22072986 "LZTFL1 was detected throughout the cytoplasm ... we did not find enrichment of LZTFL1 around the centrosome or within cilia"]. LZTFL1–BBSome interaction occurs in the cytoplasm (in situ PLA).
+  LZTFL1 binds BBS9 [source: PMID:22072986 "BBS9 is the LZTFL1-interacting subunit of the BBSome ... the C-terminal half of LZTFL1 (amino acid (aa) 145–299) was found to interact with BBS9"].
+- **Self-associates / homo-oligomerizes** [source: PMID:22072986 "endogenous LZTFL1 proteins were co-purified, indicating that LZTFL1 forms homo-oligomers. Homo-oligomerization of LZTFL1 was confirmed by co-IP and in vitro crosslinking"].
+- **Cytoplasmic, NOT enriched in cilia or basal body** [source: PMID:22072986 "LZTFL1 was detected throughout the cytoplasm ... we did not find enrichment of LZTFL1 around the centrosome or within cilia"]. LZTFL1–BBSome interaction occurs in the cytoplasm (in situ PLA).
 - Only a **subset** of LZTFL1 associates with the BBSome; it is **not a constitutive component**
-  [PMID:22072986 "LZTFL1 is not a constitutive component of the BBSome and only a subset of LZTFL1 is associated with the BBSome"].
+  [source: PMID:22072986 "LZTFL1 is not a constitutive component of the BBSome and only a subset of LZTFL1 is associated with the BBSome"].
 - **Negative regulation of BBSome ciliary entry**: knockdown increases ciliary BBS9/BBS4/BBS8;
-  overexpression inhibits ciliary BBS9 [PMID:22072986 "over-expression of wild-type LZTFL1 inhibited ciliary localization of BBS9"]. KR→AS mutation at aa 24-25 acts as dominant negative, increasing BBSome ciliary localization.
-- **Specific to the BBSome, not general IFT** [PMID:22072986 "LZTFL1 is a specific regulator of BBSome ciliary trafficking but not general IFT"].
+  overexpression inhibits ciliary BBS9 [source: PMID:22072986 "over-expression of wild-type LZTFL1 inhibited ciliary localization of BBS9"]. KR→AS mutation at aa 24-25 acts as dominant negative, increasing BBSome ciliary localization.
+- **Specific to the BBSome, not general IFT** [source: PMID:22072986 "LZTFL1 is a specific regulator of BBSome ciliary trafficking but not general IFT"].
 - LZTFL1 depletion restores BBSome ciliary trafficking in BBS3/BBS5-depleted cells.
-- **SMO / SHH**: LZTFL1 suppresses SMO ciliary localization [PMID:22072986 "LZTFL1 suppresses SMO localization to cilia"]; BBSome facilitates SMO ciliary localization. Contributes to SHH responsiveness.
+- **SMO / SHH**: LZTFL1 suppresses SMO ciliary localization [source: PMID:22072986 "LZTFL1 suppresses SMO localization to cilia"]; BBSome facilitates SMO ciliary localization. Contributes to SHH responsiveness.
 
 ### PMID:22510444 (Marion et al. 2012, J Med Genet) — disease/BBS17 (abstract/UniProt only)
 - Exome sequencing identified LZTFL1 mutations in BBS family with situs inversus and

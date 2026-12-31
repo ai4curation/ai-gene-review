@@ -26,16 +26,16 @@ PRE-RELEASE `post-processed-2026_02_28k.xml`; UniProt O94267; ProtNLM2; evidence
 
 ## Primary-source excerpts
 
-[PMID:17614284 The chromatin-remodeling factor FACT contributes to centromeric heterochromatin independently of RNAi. "Thus Pob3 and Spt16 associate in vivo."]
+[source: PMID:17614284 "Thus Pob3 and Spt16 associate in vivo."] (The chromatin-remodeling factor FACT contributes to centromeric heterochromatin independently of RNAi)
 
-[PMID:28218250 Chromatin remodeller Fun30(Fft3) induces nucleosome disassembly to facilitate RNA polymerase II elongation. "Fun30Fft3 associates with RNAPII and collaborates with the histone chaperone, FACT, which facilitates RNAPII elongation through chromatin, to induce nucleosome disassembly at transcribing regions during RNAPII transcription."]
+[source: PMID:28218250 "Fun30Fft3 associates with RNAPII and collaborates with the histone chaperone, FACT, which facilitates RNAPII elongation through chromatin, to induce nucleosome disassembly at transcribing regions during RNAPII transcription."] (Chromatin remodeller Fun30(Fft3) induces nucleosome disassembly to facilitate RNA polymerase II elongation)
 
-[PMID:38479839 Coordination of histone chaperones for parental histone segregation and epigenetic inheritance. "the FACT histone chaperone regulates parental histone transfer to both strands and collaborates with Mcm2 and Dpb3/4 to maintain parental histone H3-H4 density and faithful heterochromatin inheritance."]
+[source: PMID:38479839 "the FACT histone chaperone regulates parental histone transfer to both strands and collaborates with Mcm2 and Dpb3/4 to maintain parental histone H3-H4 density and faithful heterochromatin inheritance."] (Coordination of histone chaperones for parental histone segregation and epigenetic inheritance)
 
-[PMID:17614284 The chromatin-remodeling factor FACT contributes to centromeric heterochromatin independently of RNAi. "Cells lacking Pob3 are sensitive to HU, CPT, UV and (mildly) to 6-AU, suggesting DNA replication, DNA repair and transcription phenotypes"]
+[source: PMID:17614284 "Cells lacking Pob3 are sensitive to HU, CPT, UV and (mildly) to 6-AU, suggesting DNA replication, DNA repair and transcription phenotypes"] (The chromatin-remodeling factor FACT contributes to centromeric heterochromatin independently of RNAi)
 
-[PMID:31837996 The Chaperone FACT and Histone H2B Ubiquitination Maintain S. pombe Genome Architecture through Genic and Subtelomeric Functions. "we performed nucleosome chaperoning assays with recombinant FACT and recombinant histone octamers"]
+[source: PMID:31837996 "we performed nucleosome chaperoning assays with recombinant FACT and recombinant histone octamers"] (The Chaperone FACT and Histone H2B Ubiquitination Maintain S. pombe Genome Architecture through Genic and Subtelomeric Functions)
 
-[PMID:19683499 yFACT induces global accessibility of nucleosomal DNA without H2A-H2B displacement. "Second, increased nuclease sensitivity can occur without displacement of dimers from the nucleosome."]
+[source: PMID:19683499 "Second, increased nuclease sensitivity can occur without displacement of dimers from the nucleosome."] (yFACT induces global accessibility of nucleosomal DNA without H2A-H2B displacement)
 
 The original paragraph is retained verbatim despite the mechanistic uncertainty. Correctness and novelty are separate: the supported claims describe FACT functions established before this pre-release prediction, and are not novel merely because the source expresses them in prose. The reused Falcon report supplies research leads; decisions above are anchored in the inspected primary sources.

@@ -13,25 +13,17 @@ H protein 1, NOT glutamate dehydrogenase (also abbreviated GDH1 in Arabidopsis).
   (cleavage after Phe-34 shown experimentally, PubMed:25862457), lipoyl-binding domain 56-138,
   N6-lipoyllysine at K97 (by similarity / PROSITE rule). GcvH family (HAMAP MF_00272, TIGR00527,
   PANTHER PTHR11715).
-- Arabidopsis has three H-protein genes [PMID:22303256 "three genes for H-protein (At2g35370,
-  At2g35120 and At1g32470)"].
+- Arabidopsis has three H-protein genes [source: PMID:22303256 "three genes for H-protein (At2g35370, At2g35120 and At1g32470)"].
 
 ## Molecular function: a carrier, not an enzyme
 
-- [PMID:22303256 "H-protein is not an enzyme component of the complex but a cofactor that interacts
-  with all three enzymes of the complex."]
-- [PMID:17496108 "H protein carries no enzymatic activity but interacts as a mobile substrate via its
-  lipoamide arm one after the other with P, T, and L protein"]
-- [PMID:19860829 "H-protein has no catalytic activity itself but is a substrate of the three
-  enzymatically active subunits, P-, T- and L-protein."]
-- [PMID:11286922 "the lipoate-dependent H-protein that plays a pivotal role, acting as a mobile
-  substrate that commutes successively between the other three proteins"]
-- UniProt: [file:ARATH/GDCH/GDCH-uniprot.txt "The H protein shuttles the methylamine group of glycine
-  from the P protein to the T protein."] and "Binds 1 lipoyl cofactor covalently."
+- [source: PMID:22303256 "H-protein is not an enzyme component of the complex but a cofactor that interacts with all three enzymes of the complex."]
+- [source: PMID:17496108 "H protein carries no enzymatic activity but interacts as a mobile substrate via its lipoamide arm one after the other with P, T, and L protein"]
+- [source: PMID:19860829 "H-protein has no catalytic activity itself but is a substrate of the three enzymatically active subunits, P-, T- and L-protein."]
+- [source: PMID:11286922 "the lipoate-dependent H-protein that plays a pivotal role, acting as a mobile substrate that commutes successively between the other three proteins"]
+- UniProt: [source: file:ARATH/GDCH/GDCH-uniprot.txt "The H protein shuttles the methylamine group of glycine from the P protein to the T protein."] and "Binds 1 lipoyl cofactor covalently."
 - Lipoylation of the H protein is required for GDC function in vivo: the classical gld1 mutant is in
-  mtKAS, needed for lipoate synthesis [PMID:22303256 "The mutant is deficient in a
-  3-oxoacyl-(acyl-carrier-protein) synthase (At2g04540, Mt-kas 1) that is required for lipoylation of
-  H-protein"].
+  mtKAS, needed for lipoate synthesis [source: PMID:22303256 "The mutant is deficient in a 3-oxoacyl-(acyl-carrier-protein) synthase (At2g04540, Mt-kas 1) that is required for lipoylation of H-protein"].
 
 ### How to express this in GO
 
@@ -51,14 +43,11 @@ H protein 1, NOT glutamate dehydrogenase (also abbreviated GDH1 in Arabidopsis).
 ## Complex, location, expression
 
 - Part of the leaf GDC; H1 (At2g35370) and H3 (At1g32470) are present in about equal amounts and
-  redundant, H2 absent from leaf mitochondria [PMID:32311173 "whereas the H-isoproteins GCS-H1 and
-  GCS-H3 are fully redundant as indicated by their about equal amounts"] (abstract only). Leaf GDC
+  redundant, H2 absent from leaf mitochondria [source: PMID:32311173 "whereas the H-isoproteins GCS-H1 and GCS-H3 are fully redundant as indicated by their about equal amounts"] (abstract only). Leaf GDC
   ratio about 1L2-4P2-8T-20H in Arabidopsis.
 - Mitochondrial: N-terminal processing of At2g35370 observed in isolated mitochondria
-  [PMID:25862457 "two glycine decarboxylase (GDC) H proteins (At2g35370 and At1g32470)"].
-- Light-induced, leaf-predominant expression [PMID:7480320 "Glycine decarboxylase is a mitochondrial
-  enzyme complex, which is the site of photorespiratory CO2 and NH3 release."; gdcH promoter GUS
-  study] (abstract only).
+  [source: PMID:25862457 "two glycine decarboxylase (GDC) H proteins (At2g35370 and At1g32470)"].
+- Light-induced, leaf-predominant expression [source: PMID:7480320 "Glycine decarboxylase is a mitochondrial enzyme complex, which is the site of photorespiratory CO2 and NH3 release."] (gdcH promoter GUS study) (abstract only).
 - Nucleus, ER, cytosol and thylakoid HDA rows conflict with the experimentally processed
   mitochondrial presequence and are treated as proteomic contaminants.
 

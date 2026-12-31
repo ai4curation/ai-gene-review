@@ -32,8 +32,8 @@
   C-type lectin-like domain (D1, 31-169), six EGF-like repeats (241-481), a
   Ser/Thr-rich juxtamembrane region carrying an O-linked chondroitin sulfate
   chain, TM helix and short tail.
-  [PMID:2822087 "The EGF-homology region consists of six tandemly repeated EGF-like domains."]
-- Made by vascular endothelium. [PMID:2822087 "Thrombomodulin mRNA was not detected in human brain, HepG2 hepatoma cells, or the monocytic U937 cell line."]
+  [source: PMID:2822087 "The EGF-homology region consists of six tandemly repeated EGF-like domains."]
+- Made by vascular endothelium. [source: PMID:2822087 "Thrombomodulin mRNA was not detected in human brain, HepG2 hepatoma cells, or the monocytic U937 cell line."]
   UniProt TISSUE SPECIFICITY: "Endothelial cells are unique in synthesizing thrombomodulin."
 - Not an enzyme. No catalytic domain; all its anticoagulant output is carried
   out by thrombin's active site once TM is bound.
@@ -42,22 +42,22 @@
 
 - TM binds thrombin exosite I via EGF5-6 and presents protein C (EGF4) to the
   unaltered thrombin active site.
-  [PMID:10761923 "The Y-shaped thrombomodulin fragment binds to thrombin's anion-binding exosite-I, preventing binding of procoagulant substrates."]
-  [PMID:10761923 "TME45 may bind substrates in such a manner that their zymogen-activation cleavage sites are presented optimally to the unaltered thrombin active site."]
+  [source: PMID:10761923 "The Y-shaped thrombomodulin fragment binds to thrombin's anion-binding exosite-I, preventing binding of procoagulant substrates."]
+  [source: PMID:10761923 "TME45 may bind substrates in such a manner that their zymogen-activation cleavage sites are presented optimally to the unaltered thrombin active site."]
 - This switches thrombin from procoagulant to anticoagulant.
-  [PMID:10761923 "profoundly alters the substrate specificity of thrombin from pro- to anticoagulant by activating protein C"]
+  [source: PMID:10761923 "profoundly alters the substrate specificity of thrombin from pro- to anticoagulant by activating protein C"]
 - TAFI (CPB2) activation: the thrombin-TM complex is the physiological activator,
   and TM raises catalytic efficiency 1250-fold, mostly via kcat.
-  [PMID:8663147 "Thrombomodulin increases the catalytic efficiency of the reaction by a factor of 1250, an effect expressed almost exclusively through an increase in kcat."]
+  [source: PMID:8663147 "Thrombomodulin increases the catalytic efficiency of the reaction by a factor of 1250, an effect expressed almost exclusively through an increase in kcat."]
 - On cultured human endothelial cells a blocking anti-TM antibody inhibits both
-  activations. [PMID:26663133 "Blocking TM with CTM1009 inhibited both TAFI and PC activation."]
+  activations. [source: PMID:26663133 "Blocking TM with CTM1009 inhibited both TAFI and PC activation."]
 - Ca2+ in EGF6 is needed for the cofactor function and for tight thrombin binding.
-  [PMID:10336638 "A 75-fold decrease in the binding affinity of thrombin to TM was observed with immobilized solulin treated with EDTA to remove the high affinity Ca2+"]
+  [source: PMID:10336638 "A 75-fold decrease in the binding affinity of thrombin to TM was observed with immobilized solulin treated with EDTA to remove the high affinity Ca2+"]
 - Reconstituted human coagulation: soluble TM + protein C shuts down thrombin
-  generation (unless FV Leiden). [PMID:9252393 "thrombin generation catalyzed by normal factor V was abolished after the initial formation of 25 nM thrombin."]
+  generation (unless FV Leiden). [source: PMID:9252393 "thrombin generation catalyzed by normal factor V was abolished after the initial formation of 25 nM thrombin."]
 - Modulators: PF4 binds the chondroitin sulfate chain and enhances APC generation
   [PMID:9395524]; angiopoietin-1/2 bind TM and inhibit both activations
-  [PMID:29323190 "Ang1 and Ang2 inhibited the thrombin/TM-mediated generation of activated protein C and TAFI in cultured endothelial cells"];
+  [source: PMID:29323190 "Ang1 and Ang2 inhibited the thrombin/TM-mediated generation of activated protein C and TAFI in cultured endothelial cells"];
   protease nexin-1 binds TM via the CS chain and decreases protein C activation
   [PMID:17379830].
 - MF term choice: GO:0061133 endopeptidase activator activity ("Binds to and
@@ -85,13 +85,13 @@
   pathway" rows are sign errors for "negative regulation of blood coagulation".
 - Fibrinolysis: via TAFI activation TM inhibits fibrinolysis [PMID:8663147].
 - Platelets: TM described as a direct inhibitor of thrombin-induced platelet
-  activation [PMID:17379830 "a direct inhibitor of thrombin-induced platelet activation and fibrinogen clotting"]
+  activation [source: PMID:17379830 "a direct inhibitor of thrombin-induced platelet activation and fibrinogen clotting"]
   (by sequestering thrombin exosite I); a consequence of thrombin binding.
 - Complement: TM binds C3b and factor H and accelerates factor I-mediated C3b
   inactivation; via TAFI it accelerates C3a/C5a inactivation; aHUS variants lose
-  this. [PMID:19625716 "Thrombomodulin enhanced CFI-mediated inactivation of C3b in a dose-dependent manner in the presence of either CFH or C4bBP"]
+  this. [source: PMID:19625716 "Thrombomodulin enhanced CFI-mediated inactivation of C3b in a dose-dependent manner in the presence of either CFH or C4bBP"]
 - Inflammation: the lectin-like D1 domain binds HMGB1 and sequesters it.
-  [PMID:15841214 "TM, via D1, binds high-mobility group-B1 DNA-binding protein (HMGB1)"]
+  [source: PMID:15841214 "TM, via D1, binds high-mobility group-B1 DNA-binding protein (HMGB1)"]
 - Endothelial quiescence: CRISPR TM-/- human endothelial cells show increased
   permeability and NF-kB activation [PMID:33836597]. Mechanism not resolved;
   not annotated here.

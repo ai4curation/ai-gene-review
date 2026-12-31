@@ -16,12 +16,12 @@ because there is no evidence that this specific activity exists."
 For this term that statement is wrong. The activity has:
 
 - Tn5-mutant genetics in a host that grows on lindane as sole carbon source
-  [PMID:7686793 "Pseudomonas paucimobilis UT26 grows on gamma-hexachlorocyclohexane (gamma-HCH) as a sole source of carbon and energy."].
+  [source: PMID:7686793 "Pseudomonas paucimobilis UT26 grows on gamma-hexachlorocyclohexane (gamma-HCH) as a sole source of carbon and energy."].
 - In vitro complementation showing LinA is required for both pathway steps
-  [PMID:7686793 "An in vitro complementation test with a crude extract from UT64 plus partially purified LinA protein showed that LinA was essential not only for the first-step reaction (gamma-HCH to gamma-pentachloro-cyclohexene; gamma-PCCH), but also for the second-step reaction (gamma-PCCH to compound B) of gamma-HCH degradation in UT26."].
+  [source: PMID:7686793 "An in vitro complementation test with a crude extract from UT64 plus partially purified LinA protein showed that LinA was essential not only for the first-step reaction (gamma-HCH to gamma-pentachloro-cyclohexene; gamma-PCCH), but also for the second-step reaction (gamma-PCCH to compound B) of gamma-HCH degradation in UT26."].
 - Mechanistic and stereochemical characterization by GC-MS, NMR, CD and
   modelling
-  [PMID:11099497 "LinA requires the presence of a 1,2-biaxial HCl pair on a substrate molecule."],
+  [source: PMID:11099497 "LinA requires the presence of a 1,2-biaxial HCl pair on a substrate molecule."],
   which explains the isomer specificity (alpha, gamma, delta but not beta,
   whose substituents are all equatorial).
 - A UniProt-recorded reaction, RHEA:45480, which has no GO term.

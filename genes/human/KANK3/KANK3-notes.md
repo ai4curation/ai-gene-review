@@ -6,8 +6,7 @@ assembled manually from the cached UniProt record, GOA stubs, cached family pape
 PTHR24168 PAINT slice.
 
 KANK3 has no cached human primary paper that assays a KANK3-specific mechanism. The direct
-KANK-family paper [PMID:17996375, "we report a new family of proteins consisting of three
-Kank (Kank1)-associated members, Kank2, Kank3 and Kank4"] cloned the paralogs, detected
+KANK-family paper [source: PMID:17996375 "we report a new family of proteins consisting of three Kank (Kank1)-associated members, Kank2, Kank3 and Kank4"] cloned the paralogs, detected
 KANK-family proteins, and reported that overexpression results in NIH3T3 cells suggest that
 all family members have an identical role in actin stress-fiber formation.
 

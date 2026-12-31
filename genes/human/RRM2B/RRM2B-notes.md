@@ -129,9 +129,9 @@ located_in, MARK_AS_OVER_ANNOTATED. No sub-compartment rows.
 
 Checks:
 - The inference rule turns a process (mtDNA replication) into a location; RRM2B supplies
-  dNTPs from the cytosol [PMID:18997010 "find in all cases that ribonucleotide reductase resides in the cytosol"]
-  [PMID:18997010 "suggesting that the deoxynucleotides produced by the enzyme diffuse into the nucleus or are transported into mitochondria"].
-- UniProt Q7LG56 curates only [file:human/RRM2B/RRM2B-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."];
+  dNTPs from the cytosol [source: PMID:18997010 "find in all cases that ribonucleotide reductase resides in the cytosol"]
+  [source: PMID:18997010 "suggesting that the deoxynucleotides produced by the enzyme diffuse into the nucleus or are transported into mitochondria"].
+- UniProt Q7LG56 curates only [source: file:human/RRM2B/RRM2B-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."];
   no transit peptide; not in MitoCarta3.0 (MitoCarta2.0 score -5.3); HPA "Nucleoplasm".
 
 Outcome: MARK_AS_OVER_ANNOTATED kept (REMOVE would also be defensible as an electronic

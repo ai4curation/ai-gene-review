@@ -10,14 +10,11 @@ best established ligand context is endothelial BMP9/BMP10 signaling. BMP9
 induces SMAD1/5/8 phosphorylation and a BMP-responsive ID1 reporter in
 microvascular endothelial cells; the response is abolished by ALK1 silencing or
 by soluble ALK1 extracellular domain, and BMP10 is likewise a potent ALK1 ligand
-[PMID:17068149, "BMP9 and BMP10 are two specific ALK1 ligands"]. A structural
+[source: PMID:17068149 "BMP9 and BMP10 are two specific ALK1 ligands"]. A structural
 and kinetic study directly resolved mature BMP9 bound by the extracellular
-domains of ALK1 and ACVR2B/ActRIIB [PMID:22718755, "crystal structure of a fully
-assembled ternary complex of BMP9 with the extracellular domains of ALK1 and
-ActRIIB"]. In human pulmonary artery endothelial cells, BMP9 signals through ALK1
+domains of ALK1 and ACVR2B/ActRIIB [source: PMID:22718755 "crystal structure of a fully assembled ternary complex of BMP9 with the extracellular domains of ALK1 and ActRIIB"]. In human pulmonary artery endothelial cells, BMP9 signals through ALK1
 with either BMPR-II or ActR-II type II receptors to activate SMAD1/5 and SMAD2
-and to induce ID transcripts [PMID:19366699, "the type I receptor, ALK1, is
-essential for these responses"].
+and to induce ID transcripts [source: PMID:19366699 "the type I receptor, ALK1, is essential for these responses"].
 
 The 1993 Attisano paper cloned the human TSR-I receptor, now ACVRL1/ALK1, in the
 era before BMP9 was identified as its high-affinity physiological ligand
@@ -29,8 +26,7 @@ later ligand and structure papers.
 Human HHT2 variant assays are also consistent with a core cell-surface BMP9
 receptor role: wild-type ALK1 localizes predominantly at the plasma membrane and
 many pathogenic ACVRL1 missense variants either fail to respond to BMP9 or are
-retained in the endoplasmic reticulum [PMID:26176610, "Wild type ALK1 is
-predominantly present at the plasma membrane"].
+retained in the endoplasmic reticulum [source: PMID:26176610 "Wild type ALK1 is predominantly present at the plasma membrane"].
 
 ## Contextual outputs
 
@@ -44,8 +40,7 @@ assay context, proliferation, differentiation, and angiogenesis rows are retaine
 as contextual rather than treated as the molecular core of ACVRL1.
 
 Postnatal lymphatic phenotypes are supported by ALK1 pathway blockade in mice
-and by ligand responsiveness of lymphatic endothelial cells [PMID:19903896,
-"Blockade of ALK1 signaling results in defective lymphatic development"].
+and by ligand responsiveness of lymphatic endothelial cells [source: PMID:19903896 "Blockade of ALK1 signaling results in defective lymphatic development"].
 Likewise, chondrocyte MMP-13 induction in osteoarthritis models and colon
 epithelial differentiation in BMP9-treated human colonic monolayers are
 supported, but they are not the receptor's defining cell-surface activity.
@@ -64,8 +59,7 @@ The BMP10 and BMP9 `GO:0005515 protein binding` rows can be refined to
 `GO:0036122 BMP binding`. Other `GO:0005515` rows name AP-MS partners, accessory
 proteins, or generic interactors and are removed under the project policy for
 bare protein binding. CK2beta/CSNK2B is a real ALK1 interactor that enhances
-ALK1-mediated signaling [PMID:19592636, "CK2beta enhanced the ability of
-activated or ligand-stimulated ALK-1 to inhibit endothelial cell migration"],
+ALK1-mediated signaling [source: PMID:19592636 "CK2beta enhanced the ability of activated or ligand-stimulated ALK-1 to inhibit endothelial cell migration"],
 but CSNK2B is the regulatory subunit of protein kinase CK2 rather than a protein
 kinase, so its rows do not support `GO:0019901 protein kinase binding`.
 

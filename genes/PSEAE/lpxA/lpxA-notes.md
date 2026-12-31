@@ -9,31 +9,31 @@
   entirely rule-based (ECO:0000255|HAMAP-Rule:MF_00387).
 - Catalyses the first, committed step of lipid A synthesis: transfer of a
   (3R)-hydroxyacyl chain from ACP to the 3-OH of UDP-GlcNAc
-  [file:PSEAE/lpxA/lpxA-uniprot.txt "Glycolipid biosynthesis; lipid IV(A) biosynthesis; lipid IV(A)"]
+  [source: file:PSEAE/lpxA/lpxA-uniprot.txt "Glycolipid biosynthesis; lipid IV(A) biosynthesis; lipid IV(A)"]
 
 ## Pseudomonas-specific enzymology: PMID:9440522
 
 - The P. aeruginosa PAO1 lpxA gene was cloned by expression in E. coli and the
   enzyme characterised; it is acyl-chain-length-specific for C10 rather than
   the C14 of E. coli LpxA
-  [PMID:9440522 "Pseudomonas lpxA encodes a 10-carbon-specific UDP-GlcNAc acyltransferase, whereas the E. coli transferase is selective for a 14-carbon acyl chain."]
-  [PMID:9440522 "LpxA assays of extracts of this construct indicated that it is > 1,000-fold more selective for 3-hydroxydecanoyl-ACP than for 3-hydroxymyristoyl-ACP."]
-  [PMID:9440522 "A plasmid (pGD3) containing the 1.3-kb SalI-PstI fragment complemented E. coli RO138, a temperature-sensitive mutant harboring lpxA2."]
+  [source: PMID:9440522 "Pseudomonas lpxA encodes a 10-carbon-specific UDP-GlcNAc acyltransferase, whereas the E. coli transferase is selective for a 14-carbon acyl chain."]
+  [source: PMID:9440522 "LpxA assays of extracts of this construct indicated that it is > 1,000-fold more selective for 3-hydroxydecanoyl-ACP than for 3-hydroxymyristoyl-ACP."]
+  [source: PMID:9440522 "A plasmid (pGD3) containing the 1.3-kb SalI-PstI fragment complemented E. coli RO138, a temperature-sensitive mutant harboring lpxA2."]
   and the lipid A made in that strain carries 3-hydroxydecanoate at positions 3
   and 3'
-  [PMID:9440522 "Mass spectrometry of lipid A isolated from this strain by hydrolysis at pH 4.5 revealed [M-H]- 1,684.5 (versus 1,796.5 for wild-type lipid A), consistent with 3-hydroxydecanoate rather than 3-hydroxymyristate at positions 3 and 3'."]
+  [source: PMID:9440522 "Mass spectrometry of lipid A isolated from this strain by hydrolysis at pH 4.5 revealed [M-H]- 1,684.5 (versus 1,796.5 for wild-type lipid A), consistent with 3-hydroxydecanoate rather than 3-hydroxymyristate at positions 3 and 3'."]
   This paper is cited in the UniProt entry (reference [1]) but is not used in
   GOA.
 - The product specificity matches the native P. aeruginosa lipid A, whose
   3 and 3' positions carry 10:0(3-OH)
-  [PMID:1904818 "3-hydroxydecanoic acid groups [10:0(3-OH)] at positions 3 and 3'"]
+  [source: PMID:1904818 "3-hydroxydecanoic acid groups [10:0(3-OH)] at positions 3 and 3'"]
 
 ## The PseudoCAP seed, PMID:1904818
 
 - Kulshin et al. 1991, Eur J Biochem: a chemical/NMR/MS structural
   characterisation of P. aeruginosa lipid A from two wild-type strains and the
   rough mutant PAC 605
-  [PMID:1904818 "was investigated using chemical analysis, methylation analysis"]
+  [source: PMID:1904818 "was investigated using chemical analysis, methylation analysis"]
 - The organism is right, but the abstract mentions no lpxA, enzyme assay or
   lpxA mutant: it describes an analysis of the purified glycolipid, published
   before the gene was cloned (1991 vs 1998) and before the PAO1 genome. Only

@@ -5,17 +5,17 @@
 - 5-methylphenazine-1-carboxylate 1-monooxygenase, EC 1.14.13.218, 402 aa,
   FAD-dependent class A aromatic hydroxylase (Pfam FAD_binding_3, PANTHER
   PTHR13789:SF268). PE 1; crystal structures 2RGJ and 3C96.
-- UniProt: [file:PSEAE/phzS/phzS-uniprot.txt "Catalyzes the oxidative decarboxylation of 5-methylphenazine-1-carboxylate (5-methyl-PCA) to pyocyanine"] (ECO:0000269, PMID:17253782); PCA is a poor alternative substrate, giving 1-hydroxyphenazine.
+- UniProt: [source: file:PSEAE/phzS/phzS-uniprot.txt "Catalyzes the oxidative decarboxylation of 5-methylphenazine-1-carboxylate (5-methyl-PCA) to pyocyanine"] (ECO:0000269, PMID:17253782); PCA is a poor alternative substrate, giving 1-hydroxyphenazine.
 - Cofactor FAD (PMID:18416536 and structures); monomer in solution.
 
 ## Pathway
 
 - PCA (made by phzA1-G1 / phzA2-G2) is converted to pyocyanin by PhzM (N5-methylation) then PhzS (hydroxylative decarboxylation).
-- [PMID:11591691 "Expression of phzS alone in Escherichia coli or in enzymes, pyocyanin-nonproducing P. fluorescens resulted in conversion of PCA to 1-hydroxyphenazine. P. aeruginosa with insertionally inactivated phzM or phzS developed pyocyanin-deficient phenotypes."] (abstract only)
-- [PMID:17253782 "1-HP was formed in an NADH dependant manner with an apparent k cat of 0.03s −1 in our assay."]
-- [PMID:17253782 "Pyocyanin formation required PhzM, PhzS, PCA, SAM, oxygen, and NADH consistent with a methyl transfer reaction and a flavin-mediated hydroxylation."]
-- [PMID:17253782 "Isolation of either PhzM or PhzS inside a dialysis membrane results in no pyocyanin formation suggesting that an at least transient physical interaction between PhzM and PhzS is required in order to activate production of pyocyanin."] No stable complex was seen by light scattering; PhzS is a monomer.
-- [PMID:18416536 "The structure reveals that PhzS is a member of the family of aromatic hydroxylases characterized by p-hydroxybenzoate hydroxylase."] (abstract only)
+- [source: PMID:11591691 "Expression of phzS alone in Escherichia coli or in enzymes, pyocyanin-nonproducing P. fluorescens resulted in conversion of PCA to 1-hydroxyphenazine. P. aeruginosa with insertionally inactivated phzM or phzS developed pyocyanin-deficient phenotypes."] (abstract only)
+- [source: PMID:17253782 "1-HP was formed in an NADH dependant manner with an apparent k cat of 0.03s −1 in our assay."]
+- [source: PMID:17253782 "Pyocyanin formation required PhzM, PhzS, PCA, SAM, oxygen, and NADH consistent with a methyl transfer reaction and a flavin-mediated hydroxylation."]
+- [source: PMID:17253782 "Isolation of either PhzM or PhzS inside a dialysis membrane results in no pyocyanin formation suggesting that an at least transient physical interaction between PhzM and PhzS is required in order to activate production of pyocyanin."] No stable complex was seen by light scattering; PhzS is a monomer.
+- [source: PMID:18416536 "The structure reveals that PhzS is a member of the family of aromatic hydroxylases characterized by p-hydroxybenzoate hydroxylase."] (abstract only)
 
 ## The PseudoCAP seed paper (PMID:17012792)
 

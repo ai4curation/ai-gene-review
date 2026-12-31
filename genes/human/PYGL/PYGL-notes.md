@@ -11,7 +11,7 @@ UniProt: P06737 (PYGL_HUMAN), 847 aa, HGNC:9725, chromosome 14. EC 2.4.1.1.
   [(1->4)-alpha-D-glucosyl](n-1) + alpha-D-glucose 1-phosphate`. Phosphorolyses
   alpha-1,4 glycosidic bonds at glycogen non-reducing ends, releasing
   glucose-1-phosphate; stops ~4 residues short of alpha-1,6 branch points (then AGL
-  debranches). [PMID:22225877 "catalyzes phosphorolytic cleavage of glycogen to produce glucose-1-phosphate"]
+  debranches). [source: PMID:22225877 "catalyzes phosphorolytic cleavage of glycogen to produce glucose-1-phosphate"]
 - Allosterically **activated by AMP** (BINDING 43-45, 76, 310) and **inhibited by ATP,
   ADP and glucose-6-phosphate** (UniProt ACTIVITY REGULATION). Covalent activation:
   phosphorylase kinase (PHK) phosphorylates Ser15, converting inactive **b** form to

@@ -19,55 +19,55 @@ and Europe PMC returned HTTP 500 for both on the day).
 ### What the protein is
 
 - A single-domain fold-type III PLP barrel with no known catalytic activity.
-  [PMID:26872910 "The COG0325 protein family belongs to the fold-type III class of PLP enzymes and binds PLP but has no known biochemical activity although it occurs in all kingdoms of life."]
+  [source: PMID:26872910 "The COG0325 protein family belongs to the fold-type III class of PLP enzymes and binds PLP but has no known biochemical activity although it occurs in all kingdoms of life."]
 - The yeast ortholog structure established the fold and the covalent cofactor.
-  [PMID:12499548 "A cofactor, pyridoxal 5'-phosphate, is covalently bound near the C-terminal end of the barrel, the usual active site in TIM-barrel folds."]
+  [source: PMID:12499548 "A cofactor, pyridoxal 5'-phosphate, is covalently bound near the C-terminal end of the barrel, the usual active site in TIM-barrel folds."]
   The same abstract says "The yeast protein has been shown to have amino-acid racemase activity"; later work on the family did not confirm a physiological racemase role, and no racemase term is annotated to the human protein.
 - Recombinant human protein binds PLP as a Schiff base.
-  [PMID:29689137 "Normal PLPHP is largely a monomer with PLP bound through a Schiff-base linkage."]
+  [source: PMID:29689137 "Normal PLPHP is largely a monomer with PLP bound through a Schiff-base linkage."]
 - The lysine was identified directly.
-  [PMID:31825581 "Lys47 was determined the PLP-binding site of PLPBP via liquid chromatography combined with tandem MS (LC-MS/MS) analysis after reduction of the PLP adduct to the secondary amine using NaBH4"]
+  [source: PMID:31825581 "Lys47 was determined the PLP-binding site of PLPBP via liquid chromatography combined with tandem MS (LC-MS/MS) analysis after reduction of the PLP adduct to the secondary amine using NaBH4"]
   My structure analysis agrees: the Schiff-base lysine of four PLP-bound homolog structures aligns with K47 (see `PLPBP-bioinformatics/RESULTS.md`).
 
 ### Oligomeric state is disputed
 
 - Monomer: PMID:29689137 (above), and
-  [PMID:39604152 "in our hands PROSC was almost exclusively in the monomeric form, although a minor fraction of the dimeric protein could be detected"].
-- Dimer: [PMID:31825581 "In contrast to previous observations, our data reveal that the protein is predominantly dimeric, shielding the cofactor from the environment."]
-- The p.Tyr69Cys mutant dimerises through a disulfide [PMID:29689137 "With p.Tyr69Cys there was extensive protein dimerization due to disulfide bridge formation, and PLP accessibility was decreased"].
+  [source: PMID:39604152 "in our hands PROSC was almost exclusively in the monomeric form, although a minor fraction of the dimeric protein could be detected"].
+- Dimer: [source: PMID:31825581 "In contrast to previous observations, our data reveal that the protein is predominantly dimeric, shielding the cofactor from the environment."]
+- The p.Tyr69Cys mutant dimerises through a disulfide [source: PMID:29689137 "With p.Tyr69Cys there was extensive protein dimerization due to disulfide bridge formation, and PLP accessibility was decreased"].
 - No experimental structure of the human protein exists (PDBe has no entry for O94903), so the interface proposed in PMID:31825581 is a cross-link-guided model. I do not assert a homodimer in the review.
 
 ### What the protein does: PLP homeostasis, mechanism unknown
 
-- Human disease paper: [PMID:27912044 "our studies suggest that PROSC is involved in intracellular homeostatic regulation of PLP, supplying this cofactor to apoenzymes while minimizing any toxic side reactions"].
-- Cross-species complementation shows conserved function: [PMID:27912044 "An E.coli mutant lacking the PROSC homolog (ΔYggS) is pyridoxine sensitive; complementation with human PROSC restored growth whereas hPROSC encoding p.Leu175Pro, p.Arg241Gln, and p.Ser78Ter did not."] and [PMID:24097949 "The plasmid-borne expression of YggS and orthologs from Bacillus subtilis, Saccharomyces cerevisiae, and humans fully rescued the ΔyggS phenotypes."]
-- The function needs the cofactor: [PMID:24097949 "Expression of a mutant YggS lacking PLP-binding ability, however, did not reverse the ΔyggS phenotypes."]
-- Loss in human cells lowers PLP and raises the PNPO substrates: [PMID:37451483 "PLPHP deficiency leads to decreased cellular PLP level and accumulation of PNPO substrates"]. The same paper reads the data as a chaperone that protects PLP from phosphatases: [PMID:37451483 "Increased susceptibility of PLP for degradation by PDXP or other phosphatases in PLPHP-deficient cells is in line with a PLP-binding/chaperone function of PLPHP that regulates concentration of free PLP"].
-- A direct PNPO complex was not found: [PMID:37451483 "We did not detect co-immunoprecipitation of PLPHP in a PNPO IP in control HEK293"].
-- Interactome data argue against simple delivery to apo-enzymes: [PMID:31825581 "We did not observe an over-representation of PLP-DEs among the PLPBP-binding proteins"].
-- The plant orthologs can exchange PLP with enzymes in vitro: [PMID:38954500 "Assays in vitro show that Arabidopsis PLPHP can coordinate PLP transfer and withdrawal from other enzymes."] This is not shown for the human protein.
-- In bacteria the characteristic defect is PNP accumulation, which then inhibits PLP enzymes: [PMID:34978460 "Our results indicate that PLPBP is involved in the homeostasis of pyridoxamine 5'-phosphate, and that its disruption may lead to the accumulation of PNP in PLPBP deficiency."]; [PMID:35803498 "In the yggS-deficient E. coli strain, inhibition of PLP-dependent enzymes, such as the glycine cleavage system by PNP, is the root cause of metabolic perturbation."]
-- A second, RNA-binding activity was reported in 2024 for E. coli YggS and seen with the human protein in vitro: [PMID:39604152 "The interaction with RNA is evidently conserved, since it is also observed with human PLP-BP."] The key E. coli residue Lys137 aligns with human Lys153. One laboratory, in vitro, no cellular RNA targets for the human protein: recorded as a question, not as an annotation.
-- Field summary of the open problem: [PMID:39604152 "Yet, how PLP-BP is involved in PLP homeostasis, and thus what its actual function is in cellular metabolism, is entirely unknown."]
+- Human disease paper: [source: PMID:27912044 "our studies suggest that PROSC is involved in intracellular homeostatic regulation of PLP, supplying this cofactor to apoenzymes while minimizing any toxic side reactions"].
+- Cross-species complementation shows conserved function: [source: PMID:27912044 "An E.coli mutant lacking the PROSC homolog (ΔYggS) is pyridoxine sensitive; complementation with human PROSC restored growth whereas hPROSC encoding p.Leu175Pro, p.Arg241Gln, and p.Ser78Ter did not."] and [source: PMID:24097949 "The plasmid-borne expression of YggS and orthologs from Bacillus subtilis, Saccharomyces cerevisiae, and humans fully rescued the ΔyggS phenotypes."]
+- The function needs the cofactor: [source: PMID:24097949 "Expression of a mutant YggS lacking PLP-binding ability, however, did not reverse the ΔyggS phenotypes."]
+- Loss in human cells lowers PLP and raises the PNPO substrates: [source: PMID:37451483 "PLPHP deficiency leads to decreased cellular PLP level and accumulation of PNPO substrates"]. The same paper reads the data as a chaperone that protects PLP from phosphatases: [source: PMID:37451483 "Increased susceptibility of PLP for degradation by PDXP or other phosphatases in PLPHP-deficient cells is in line with a PLP-binding/chaperone function of PLPHP that regulates concentration of free PLP"].
+- A direct PNPO complex was not found: [source: PMID:37451483 "We did not detect co-immunoprecipitation of PLPHP in a PNPO IP in control HEK293"].
+- Interactome data argue against simple delivery to apo-enzymes: [source: PMID:31825581 "We did not observe an over-representation of PLP-DEs among the PLPBP-binding proteins"].
+- The plant orthologs can exchange PLP with enzymes in vitro: [source: PMID:38954500 "Assays in vitro show that Arabidopsis PLPHP can coordinate PLP transfer and withdrawal from other enzymes."] This is not shown for the human protein.
+- In bacteria the characteristic defect is PNP accumulation, which then inhibits PLP enzymes: [source: PMID:34978460 "Our results indicate that PLPBP is involved in the homeostasis of pyridoxamine 5'-phosphate, and that its disruption may lead to the accumulation of PNP in PLPBP deficiency."]; [source: PMID:35803498 "In the yggS-deficient E. coli strain, inhibition of PLP-dependent enzymes, such as the glycine cleavage system by PNP, is the root cause of metabolic perturbation."]
+- A second, RNA-binding activity was reported in 2024 for E. coli YggS and seen with the human protein in vitro: [source: PMID:39604152 "The interaction with RNA is evidently conserved, since it is also observed with human PLP-BP."] The key E. coli residue Lys137 aligns with human Lys153. One laboratory, in vitro, no cellular RNA targets for the human protein: recorded as a question, not as an annotation.
+- Field summary of the open problem: [source: PMID:39604152 "Yet, how PLP-BP is involved in PLP homeostasis, and thus what its actual function is in cellular metabolism, is entirely unknown."]
 
 ### Where it is
 
-- Predicted cytoplasmic at cloning: [PMID:10496079 "The gene product is likely to be a soluble cytoplasmic protein, but its function remains to be determined."]
-- Mitochondrial as well: [PMID:30668673 "Additional studies in human cells and yeast provide the first empirical evidence that PLPHP is localized in mitochondria and may play a role in mitochondrial metabolism."]
-- Both, by fractionation of HEK293 cells: [PMID:37451483 "Western blot analysis of mitochondrial and cytosolic fractions showed that PLPHP protein was present in both fractions"]. The authors note GAPDH signal in their mitochondrial fraction, so the fraction was not pure.
+- Predicted cytoplasmic at cloning: [source: PMID:10496079 "The gene product is likely to be a soluble cytoplasmic protein, but its function remains to be determined."]
+- Mitochondrial as well: [source: PMID:30668673 "Additional studies in human cells and yeast provide the first empirical evidence that PLPHP is localized in mitochondria and may play a role in mitochondrial metabolism."]
+- Both, by fractionation of HEK293 cells: [source: PMID:37451483 "Western blot analysis of mitochondrial and cytosolic fractions showed that PLPHP protein was present in both fractions"]. The authors note GAPDH signal in their mitochondrial fraction, so the fraction was not pure.
 - MitoCarta3.0 lists it (the HTP GO row, PMID:34800366); the mouse ortholog has an HDA mitochondrion row from PMID:18614015.
-- Mouse mitochondria lacking the matrix protease CLPP accumulate PLPBP: [PMID:38139332 "A CLPP absence caused the accumulation and dispersion of CLPX-VWA8 as AAA+ unfoldases, and of PLPBP."] This is indirect evidence for a matrix pool (CLPXP is a matrix protease) in mouse; it is one line, so the human review stays at the root organelle term.
-- Mitochondrial effects of loss: [PMID:37451483 "PLPHP deficiency had a distinct effect on mitochondrial PLP and PMP, suggesting impaired activity of mitochondrial transaminases."]
+- Mouse mitochondria lacking the matrix protease CLPP accumulate PLPBP: [source: PMID:38139332 "A CLPP absence caused the accumulation and dispersion of CLPX-VWA8 as AAA+ unfoldases, and of PLPBP."] This is indirect evidence for a matrix pool (CLPXP is a matrix protease) in mouse; it is one line, so the human review stays at the root organelle term.
+- Mitochondrial effects of loss: [source: PMID:37451483 "PLPHP deficiency had a distinct effect on mitochondrial PLP and PMP, suggesting impaired activity of mitochondrial transaminases."]
 - UniProt annotates no transit peptide. My N-terminal descriptors do not settle it. An OpenScientist job on the mitochondrion annotation was launched (see below).
 
 ### Disease: vitamin B6-dependent early-onset epilepsy (EPEO1, MIM 617290; MONDO:0015005 is the parent grouping used in dismech)
 
-- Autosomal recessive, biallelic: [PMID:30668673 "Biallelic pathogenic variants in PLPBP (formerly called PROSC) have recently been shown to cause a novel form of vitamin B6-dependent epilepsy"].
-- Biochemistry in patients: [PMID:27912044 "Pre-treatment cerebrospinal fluid samples showed low PLP concentrations and evidence of reduced activity of PLP-dependent enzymes. However, cultured fibroblasts showed excessive PLP accumulation."] Note the tension with the later cell work, which found lower PLP in deficient fibroblasts and HEK293 cells (PMID:37451483); culture medium vitamer composition differs between the studies.
-- Genotype and severity: [PMID:30668673 "The most severe phenotypes were associated with variants leading to loss of function of PLPBP or significantly affecting protein stability/PLP-binding."]; [PMID:41671913 "Genotype-phenotype analysis revealed an association of missense variants and compound heterozygous variants with an attenuated phenotype, while biallelic truncating variants and homozygous variants were linked to severe phenotypes and/or early mortality."]
-- Zebrafish knockout reproduces the disease and its treatment: [PMID:30668673 "Our model recapitulates the disease, with plpbp-/- larvae showing behavioural, biochemical, and electrophysiological signs of seizure activity by 10 days post-fertilization and early death by 16 days post-fertilization."]; [PMID:30668673 "Larvae had disruptions in amino acid metabolism as well as GABA and catecholamine biosynthesis, indicating impairment of PLP-dependent enzymatic activities."]
-- Missense mechanism, biochemical: [PMID:29689137 "The p.Leu175Pro mutation grossly misfolded PLPHP."]; [PMID:29689137 "The p.Arg241Gln and p.Tyr69Cys mutants respectively lacked PLP or had a decreased amount of this cofactor."]; [PMID:29689137 "Overall, the six missense mutations caused ill effects and five of them impaired folding or decreased stability"].
-- Founder allele: c.370_373del p.Asp124Lysfs*2 in French-Canadian families (PMID:33977028, PMID:36324377) and the most frequent allele in the 54-patient review [PMID:41671913 "the variant c.370-373del being the most frequently reported (18.5%)"].
+- Autosomal recessive, biallelic: [source: PMID:30668673 "Biallelic pathogenic variants in PLPBP (formerly called PROSC) have recently been shown to cause a novel form of vitamin B6-dependent epilepsy"].
+- Biochemistry in patients: [source: PMID:27912044 "Pre-treatment cerebrospinal fluid samples showed low PLP concentrations and evidence of reduced activity of PLP-dependent enzymes. However, cultured fibroblasts showed excessive PLP accumulation."] Note the tension with the later cell work, which found lower PLP in deficient fibroblasts and HEK293 cells (PMID:37451483); culture medium vitamer composition differs between the studies.
+- Genotype and severity: [source: PMID:30668673 "The most severe phenotypes were associated with variants leading to loss of function of PLPBP or significantly affecting protein stability/PLP-binding."]; [source: PMID:41671913 "Genotype-phenotype analysis revealed an association of missense variants and compound heterozygous variants with an attenuated phenotype, while biallelic truncating variants and homozygous variants were linked to severe phenotypes and/or early mortality."]
+- Zebrafish knockout reproduces the disease and its treatment: [source: PMID:30668673 "Our model recapitulates the disease, with plpbp-/- larvae showing behavioural, biochemical, and electrophysiological signs of seizure activity by 10 days post-fertilization and early death by 16 days post-fertilization."]; [source: PMID:30668673 "Larvae had disruptions in amino acid metabolism as well as GABA and catecholamine biosynthesis, indicating impairment of PLP-dependent enzymatic activities."]
+- Missense mechanism, biochemical: [source: PMID:29689137 "The p.Leu175Pro mutation grossly misfolded PLPHP."]; [source: PMID:29689137 "The p.Arg241Gln and p.Tyr69Cys mutants respectively lacked PLP or had a decreased amount of this cofactor."]; [source: PMID:29689137 "Overall, the six missense mutations caused ill effects and five of them impaired folding or decreased stability"].
+- Founder allele: c.370_373del p.Asp124Lysfs*2 in French-Canadian families (PMID:33977028, PMID:36324377) and the most frequent allele in the 54-patient review [source: PMID:41671913 "the variant c.370-373del being the most frequently reported (18.5%)"].
 - Mitochondrial-encephalopathy-like presentation with lactic acidosis in some neonates (PMID:36324377, PMID:33728241), in line with the mitochondrial findings above.
 
 All of the evidence is loss of function. There is no report of a heterozygous phenotype, of gain of function, or of a dominant-negative allele; gnomAD shows 63 high-confidence loss-of-function alleles in heterozygotes and none homozygous (bioinformatics folder).
@@ -115,8 +115,8 @@ absence of a canonical cleavable presequence. Two points where I do not follow i
   group. The report also does not weigh PMID:30668673 and PMID:37451483. I keep the row
   (ACCEPT) and record the disagreement in the reference's `reference_review` (DISPUTED).
 - Mechanism. The report states PLP handover to apo-enzymes as the mechanism. The transfer
-  assays are on bacterial orthologs: [PMID:36218140 "is able to slowly transfer it to a model PLP-dependent"]
-  and [PMID:42045118 "first demonstration that YggS of S. enterica can mediate transfer of PLP to a"].
+  assays are on bacterial orthologs: [source: PMID:36218140 "is able to slowly transfer it to a model PLP-dependent"]
+  and [source: PMID:42045118 "first demonstration that YggS of S. enterica can mediate transfer of PLP to a"].
   Nothing equivalent exists for the human protein, and the human interactome argues against
   simple delivery (PMID:31825581), so the mechanism stays a knowledge gap.
 
@@ -152,11 +152,11 @@ section 4). The two analyses agree that most missense alleles act through stabil
 
 My earlier notes and RESULTS.md gave only the PMID:29689137 account of p.Tyr69Cys (disulfide
 dimers, less PLP). The second recombinant study disagrees:
-[PMID:31825581 "Y69C and R41Q mutants are fully saturated with PLP after purification"] and
-[PMID:31825581 "the Y69C mutant did not form dimers contrary to previous postulations"]. Both
+[source: PMID:31825581 "Y69C and R41Q mutants are fully saturated with PLP after purification"] and
+[source: PMID:31825581 "the Y69C mutant did not form dimers contrary to previous postulations"]. Both
 accounts are now recorded in RESULTS.md and the variant's functional effect is stated as
 uncertain. The same paper adds direct data that agree with the structural placement:
-[PMID:31825581 "R241Q and V45D did not bear any cofactor"], R41Q bound PLP but was less stable,
+[source: PMID:31825581 "R241Q and V45D did not bear any cofactor"], R41Q bound PLP but was less stable,
 and E67K could not be expressed. No annotation action in the review depends on Y69C.
 
 ## 2026-11-26 (late): narrowed OpenScientist hypothesis job did not return
@@ -167,3 +167,37 @@ empty and has been removed. Not relaunched a third time. No OpenScientist hypoth
 exists for this gene; only the gene deep research completed. p.Pro87Leu, p.Ala107Thr and
 p.His275Asp remain unexplained by the structural analysis, as stated in RESULTS.md, and no
 annotation action depends on them.
+
+## 2026-12-18: reconciliation with the merged dismech entry
+
+The dismech session re-read the merged review against its merged disease entry and raised four
+points. All four were checked against the cached papers and adopted.
+
+- Mitochondrial result. The description said cells lacking PLPHP "show reduced activity of
+  PLP-dependent enzymes, including mitochondrial transaminases". That was not measured. The
+  measured result is [source: PMID:37451483 "in the mitochondrial fraction, PLP tended to be higher (lower in cytosolic fraction and total cell lysate), while PMP was strongly decreased"],
+  and the transaminase effect is the authors' inference
+  [source: PMID:37451483 "suggesting impaired activity of mitochondrial"]. The description now says so,
+  and also carries the 2016 counter-result on fibroblasts
+  [source: PMID:27912044 "fibroblasts showed excessive PLP accumulation"].
+- PDXP epistasis. The knowledge gap listed shielding, delivery, PNPO regulation and RNA binding
+  as equally open. They are not: in human cells without PLPHP, PLP hydrolysis to pyridoxal is
+  increased and lowering PDXP reverses the PLP loss
+  [source: PMID:37451483 "PDXP knockdown using siRNA for 48 h (Fig. 6B) had an effect comparable to PDXP inhibition, that is, cellular PLP concentration was increased to values similar to the control cells"].
+  The gap boundary now puts "the cell needs PLPHP to keep PLP from PDXP-dependent hydrolysis" on
+  the established side. My reading: this shows the requirement, not that bound PLP is shielded
+  directly, so direct shielding stays open. Delivery stays open and is weakened for the human
+  protein by [source: PMID:31825581 "We did not observe an over-representation of PLP-DEs among the PLPBP-binding proteins"].
+- p.Tyr69Cys. A disease allele that was PLP-saturated and thermally stable in one study
+  [source: PMID:31825581 "Y69C and R41Q mutants are fully saturated with PLP after purification"], against
+  less PLP in the other (PMID:29689137). If the first is right, PLP binding is not sufficient
+  for function. Recorded in the gap as a lead and added to the reconstitution experiment.
+- Module note. It said the family has no known catalytic or carrier activity. In vitro PLP
+  transfer is reported for E. coli, Salmonella and Arabidopsis members (PMID:36218140,
+  PMID:42045118, PMID:38954500), so the note now says that, and says why no carrier activity is
+  put on the annoton. The PLPHP-PDXP epistasis is noted there too, with no causal edge.
+
+No molecular function, process or core location changed. Separately, a rule added to the
+repository after this review merged (projects/CYTOPLASM.md) makes cytoplasm never ACCEPT on a
+eukaryotic protein; the three GO:0005737 rows are now TOO_GENERAL because cytosol and
+mitochondrion are asserted on their own rows.

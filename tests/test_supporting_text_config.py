@@ -23,6 +23,7 @@ import yaml
 from ai_gene_review.validation.supporting_text import (
     build_supporting_text_validator,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -51,7 +52,7 @@ def test_findings_validator_preserves_chemical_brackets(reference_id, quote):
     ``literal_bracket_patterns`` so ``[4Fe-4S]`` / ``[Na(+)]`` are treated as
     literal text rather than stripped citation markers.
     """
-    validator, _ = build_supporting_text_validator()
+    validator, _ = build_supporting_text_validator(FROZEN_REPO / "publications")
     if validator is None:
         pytest.skip("linkml_reference_validator is not installed")
     result = validator.validate(quote, reference_id)
@@ -67,7 +68,7 @@ def test_findings_validator_still_rejects_non_verbatim_quote():
     Negative control: a quote that is not present in the cited publication must
     still be rejected, so the fix only widens acceptance for bracket literals.
     """
-    validator, _ = build_supporting_text_validator()
+    validator, _ = build_supporting_text_validator(FROZEN_REPO / "publications")
     if validator is None:
         pytest.skip("linkml_reference_validator is not installed")
     bogus = "this exact sentence is deliberately not present in the paper zzqq"
@@ -95,11 +96,14 @@ def test_signed_excerpts_dir_resolves_against_project_root(tmp_path, monkeypatch
     whatever the working directory, as ``reference_base_dir`` does."""
     monkeypatch.chdir(tmp_path)
     build_supporting_text_validator.cache_clear()
-    validator, _ = build_supporting_text_validator()
+    validator, _ = build_supporting_text_validator(FROZEN_REPO / "publications")
     build_supporting_text_validator.cache_clear()
     if validator is None:
         pytest.skip("linkml_reference_validator is not installed")
     assert validator.config.signed_excerpts_dir == PROJECT_ROOT / "signed_excerpts"
+    monkeypatch.setattr(
+        validator.config, "signed_excerpts_dir", FROZEN_REPO / "signed_excerpts"
+    )
     result = validator.validate(
         "abnormalities in the number, size, shape, and position of lateral organs",
         "PMID:9856939",

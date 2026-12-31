@@ -7,31 +7,18 @@ Locus PA1799; cognate sensor kinase ParS is PA1798.
 
 - ParR-ParS is the two-component system that mediates adaptive resistance to
   polymyxin B, colistin and antimicrobial peptides
-  [PMID:20547815 "Here we describe the identification and characterization of a novel
-  P. aeruginosa two-component regulator affecting polymyxin-adaptive resistance,
-  ParR-ParS (PA1799-PA1798)."]. The system is required for induction of the
+  [source: PMID:20547815 "Here we describe the identification and characterization of a novel P. aeruginosa two-component regulator affecting polymyxin-adaptive resistance, ParR-ParS (PA1799-PA1798)."]. The system is required for induction of the
   arnBCADTEF lipid A modification operon by subinhibitory peptide concentrations
-  [PMID:20547815 "This system was required for activation of the arnBCADTEF LPS
-  modification operon in the presence of subinhibitory concentrations of polymyxin,
-  colistin, or the bovine peptide indolicidin, leading to increased resistance to
-  various polycationic antibiotics, including aminoglycosides."].
+  [source: PMID:20547815 "This system was required for activation of the arnBCADTEF LPS modification operon in the presence of subinhibitory concentrations of polymyxin, colistin, or the bovine peptide indolicidin, leading to increased resistance to various polycationic antibiotics, including aminoglycosides."].
 - ParR is a cytoplasmic OmpR/PhoB-family response regulator with a REC receiver
   domain and a winged-helix DNA-binding domain (InterPro IPR001789, IPR001867,
   IPR039420 on Q9I2U3)
-  [PMID:24034668 "As is typical of TCST systems, the ParS/ParR system consists of a
-  membrane-bound histidine sensor kinase (ParS) and a cytoplasmic response regulator
-  (ParR)."].
+  [source: PMID:24034668 "As is typical of TCST systems, the ParS/ParR system consists of a membrane-bound histidine sensor kinase (ParS) and a cytoplasmic response regulator (ParR)."].
 - The ParS/ParR regulon is large and condition-dependent: over 100 genes in the
   presence of antimicrobials, including mexEF-oprN, oprD, quorum-sensing
   regulators, and arnBCADTEF-ugd only when the inducing peptide is present
-  [PMID:24034668 "Interestingly, quantitative reverse transcriptase polymerase chain
-  reaction (qRT-PCR) analysis revealed that ParR-dependent genes such as
-  arnBCADTEF-ugd, pmrB, pagL and PA1797 are not induced by ParR in the absence of
-  indolicidin, suggesting that the ParS/ParR system regulates gene expression in an
-  environment-dependent manner"],
-  [PMID:24034668 "Interestingly, data from all three studies indicate that ParS/ParR
-  are responsible for the repression of the oprD gene (basic amino acid and carbapenem
-  permeable porin) (Additional file 4: Table S4, Additional file 6: Figure S3A)."].
+  [source: PMID:24034668 "Interestingly, quantitative reverse transcriptase polymerase chain reaction (qRT-PCR) analysis revealed that ParR-dependent genes such as arnBCADTEF-ugd, pmrB, pagL and PA1797 are not induced by ParR in the absence of indolicidin, suggesting that the ParS/ParR system regulates gene expression in an environment-dependent manner"],
+  [source: PMID:24034668 "Interestingly, data from all three studies indicate that ParS/ParR are responsible for the repression of the oprD gene (basic amino acid and carbapenem permeable porin) (Additional file 4: Table S4, Additional file 6: Figure S3A)."].
   So ParR both activates and represses transcription.
 
 ## Notes on specific annotations

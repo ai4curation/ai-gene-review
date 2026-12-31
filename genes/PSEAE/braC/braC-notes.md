@@ -8,20 +8,12 @@ Reviewed UniProt entry. First gene of the braC-braD-braE-braF-braG operon.
 
 - Hoshino and Kose 1989 (abstract only). braC cloned; signal peptide of 26
   residues cleaved; protein purified from shock fluid; the braC plasmid restores
-  LIV-I transport in the braC310 mutant [PMID:2509433 "The plasmid carrying the
-  LIVAT-BP gene restored the activity of the high-affinity branched-chain amino
-  acid transport system"]. 51% identical to E. coli LivJ/LivK.
+  LIV-I transport in the braC310 mutant [source: PMID:2509433 "The plasmid carrying the LIVAT-BP gene restored the activity of the high-affinity branched-chain amino acid transport system"]. 51% identical to E. coli LivJ/LivK.
 - Johnson et al. 2008 (full text read). Biolog/plate phenotypes of the PA1074
-  Tn5 mutant: D-Ala C+/-, L-Ala C-, L-Ile C+/-, L-Val N- [PMID:18833300 "In this
-  work, mutants for each of these genes were found to be defective in Alanine
-  metabolism, while utilization of L-Valine and L-Isoleucine was also altered in
-  some cases"]. braC is the first gene of the operon, so the insertion may be
+  Tn5 mutant: D-Ala C+/-, L-Ala C-, L-Ile C+/-, L-Val N- [source: PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism, while utilization of L-Valine and L-Isoleucine was also altered in some cases"]. braC is the first gene of the operon, so the insertion may be
   polar on braDEFG.
 - Fernandez et al. 2019 (full text). ITC of purified BraC: nanomolar binding of
-  the five LIVAT ligands, none of D-Ala or L-Met [PMID:31627455 "ITC experiments
-  revealed binding with nanomolar affinities for the five ligands identified in
-  the study by Hoshino et al. [58] (Figure 6A), whereas no binding was detected
-  for l-Met and d-Ala."]; also binds L-homoserine.
+  the five LIVAT ligands, none of D-Ala or L-Met [source: PMID:31627455 "ITC experiments revealed binding with nanomolar affinities for the five ligands identified in the study by Hoshino et al. [58] (Figure 6A), whereas no binding was detected for l-Met and d-Ala."]; also binds L-homoserine.
 
 ## PseudoCAP IBA-seed assessment
 

@@ -15,8 +15,7 @@
 - Liver/placenta development (PMID:7854452): the paper is the Hgf knockout and the
   With/From allele is Hgf<tm1Cbm> (MGI:1857656). Wrong gene product upstream. The
   cached copy is abstract-only, so per the session rules the rows are UNDECIDED with a
-  WRONG_GENE_PRODUCT source defect rather than REMOVE. [PMID:7854452 "Here we report
-  that mice lacking SF/HGF fail to complete development and die in utero."]
+  WRONG_GENE_PRODUCT source defect rather than REMOVE. [source: PMID:7854452 "Here we report that mice lacking SF/HGF fail to complete development and die in utero."]
 - External side of plasma membrane (PMID:8562500): CD24/P-selectin paper; abstract does
   not mention VWF. UNDECIDED with a SUSPECTED wrong-gene defect (CHECK).
 - Immunoglobulin binding rows: derived from human PMID:3121636, where the partner is
@@ -32,9 +31,7 @@
 
 ### Open idea (not asserted)
 
-- VWF is the structural driver of Weibel-Palade body formation [PMID:11274431 "the
-  typical rodlike shape of the Weibel--Palade body is missing in vWf -/- endothelial
-  cells"]. GO:0033363 secretory granule organization could fit (VWF tubules are the
+- VWF is the structural driver of Weibel-Palade body formation [source: PMID:11274431 "the typical rodlike shape of the Weibel--Palade body is missing in vWf -/- endothelial cells"]. GO:0033363 secretory granule organization could fit (VWF tubules are the
   organelle's scaffold), but this was left as a suggested question rather than a NEW
   row, pending a comparator check of how GO treats cargo-scaffold proteins.
 

@@ -15,11 +15,11 @@ ProtNLM2 output was not opened or used.
 ### Evidence
 - Fly: endogenous tagging places dCTNS on fat-body lysosomes; knockout accumulates cystine; fasting
   cysteine falls; cysteamine (cystinosin-independent lysosomal cystine export) or low-dose cysteine rescues
-  starvation sensitivity [PMID:35175796 "The role of dCTNS during starvation was dependent on its cystine transport function"].
+  starvation sensitivity [source: PMID:35175796 "The role of dCTNS during starvation was dependent on its cystine transport function"].
   TORC1 reactivation and autophagy loss in mutants are downstream of cysteine/CoA supply, so no TORC1
   or autophagy process terms are proposed.
 - Human ortholog in the same subfamily: H+-driven lysosomal cystine export shown directly
-  [PMID:11689434 "We conclude that cystinosin represents a novel H(+)-driven transporter that is responsible for cystine export from lysosomes"].
+  [source: PMID:11689434 "We conclude that cystinosin represents a novel H(+)-driven transporter that is responsible for cystine export from lysosomes"].
   Proton coupling has not been tested for the fly protein.
 
 ### Changes from the earlier review

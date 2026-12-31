@@ -31,8 +31,7 @@ derivative of one of its domains.
   bearing the reactive Lys) [PMID:22366317].
 - **LPXTG cell-wall anchor** — NCBIfam TIGR01167 (LPXTG_anchor) / TIGR03934 (TQXA);
   C-terminal sortase substrate motif anchoring FbaB to peptidoglycan
-  [PMID:12359713, abstract: "an LPXTG motif and Fn-binding repeat domains in the
-  C-terminal region"].
+  [source: PMID:12359713 "an LPXTG motif and Fn-binding repeat domains in the C-terminal region"] (abstract).
 
 No GO annotations exist in UniProtKB/GOA for Q8G9G1 (TrEMBL, unreviewed) — the GOA
 file fetched is empty. The review therefore proposes core functions de novo rather
@@ -43,25 +42,18 @@ than adjudicating existing annotations.
 - FbaB is a **surface-located fibronectin (Fn)-binding protein** and **major virulence
   factor** of group A *Streptococcus* (GAS), serotypes M3/M18, originally found in
   strains from toxic-shock-like syndrome (TSLS) patients
-  [PMID:12359713 "Group A Streptococcus pyogenes has surface-located fibronectin
-  (Fn)-binding proteins known to be a major virulence factor, which adheres to and
-  invades host cells"].
+  [source: PMID:12359713 "Group A Streptococcus pyogenes has surface-located fibronectin (Fn)-binding proteins known to be a major virulence factor, which adheres to and invades host cells"].
 - Designated FbaB; possesses an LPXTG motif and Fn-binding repeat domains; expressed
-  on the cell surface of TSLS strains [PMID:12359713
-  "designated as FbaB (Fn-binding protein of group A streptococci type B)"].
+  on the cell surface of TSLS strains [source: PMID:12359713 "designated as FbaB (Fn-binding protein of group A streptococci type B)"].
 - **Strong fibronectin binding** by recombinant FbaB (ELISA + ligand blotting)
-  [PMID:12359713 "recombinant FbaB exhibits a strong Fn-binding ability"].
+  [source: PMID:12359713 "recombinant FbaB exhibits a strong Fn-binding ability"].
 - **Adhesion/invasion**: an FbaB-deficient mutant showed ~6-fold lower adhesion and
-  invasion of HEp-2 cells, and reduced mouse mortality [PMID:12359713
-  "An FbaB-deficient mutant strain showed 6-fold lower adhesion and invasion
-  efficiencies to HEp-2 cells than the wild type"], i.e. FbaB mediates adhesion to,
+  invasion of HEp-2 cells, and reduced mouse mortality [source: PMID:12359713 "An FbaB-deficient mutant strain showed 6-fold lower adhesion and invasion efficiencies to HEp-2 cells than the wild type"], i.e. FbaB mediates adhesion to,
   and invasion of, host cells and contributes to invasive disease.
 - **Thioester domain / covalent host binding**: streptococcal surface proteins with
   TED domains (e.g. SfbI/Cpa) covalently capture host proteins (fibrinogen) via an
   internal thioester acting as a "chemical harpoon"
-  [PMID:26032562 "the streptococcal surface protein SfbI mediates covalent interaction
-  with the host protein fibrinogen using an unusual internal thioester bond as a
-  'chemical harpoon'"]. FbaB carries the same TED domain; this is supportive
+  [source: PMID:26032562 "the streptococcal surface protein SfbI mediates covalent interaction with the host protein fibrinogen using an unusual internal thioester bond as a 'chemical harpoon'"]. FbaB carries the same TED domain; this is supportive
   background for FbaB's covalent host-binding capacity rather than direct FbaB data.
 
 ## CnaB2 isopeptide bond and the SpyTag/SpyCatcher engineering lineage
@@ -69,16 +61,12 @@ than adjudicating existing annotations.
 - Native rationale: the spontaneous isopeptide bond in the CnaB2 domain gives the
   adhesin mechanical resilience, plausibly needed to **bridge S. pyogenes to
   fibronectin during host-cell invasion under force**
-  [PMID:22366317 "The resilience of SpyTag:SpyCatcher to pulling forces after
-  isopeptide bond formation suggests that the CnaB2 domain may be exposed to high
-  force in bridging S. pyogenes to fibronectin during cell invasion"].
+  [source: PMID:22366317 "The resilience of SpyTag:SpyCatcher to pulling forces after isopeptide bond formation suggests that the CnaB2 domain may be exposed to high force in bridging S. pyogenes to fibronectin during cell invasion"].
 - Engineering (Zakeri et al. 2012, PNAS): splitting the CnaB2 domain and engineering
   the fragments gave **SpyTag** (15-aa peptide) + **SpyCatcher** (protein), which
   reconstitute the **covalent isopeptide (amide) bond** spontaneously on mixing, in
   minutes, irreversibly (not broken by boiling/competition; resists >1 nN force)
-  [PMID:22366317 "By splitting this domain and rational engineering of the fragments,
-  we obtained a peptide (SpyTag) which formed an amide bond to its protein partner
-  (SpyCatcher) in minutes"]. Reactive residues: SpyCatcher Lys, SpyTag Asp, catalytic
+  [source: PMID:22366317 "By splitting this domain and rational engineering of the fragments, we obtained a peptide (SpyTag) which formed an amide bond to its protein partner (SpyCatcher) in minutes"]. Reactive residues: SpyCatcher Lys, SpyTag Asp, catalytic
   Glu.
 - Optimization: Li et al. 2014 (JMB; PDB 4MLI/4MLS) solved the SpyCatcher:SpyTag
   structure and trimmed/optimized SpyCatcher [PMID:24161952].
@@ -86,9 +74,7 @@ than adjudicating existing annotations.
   much faster reaction ("approaching infinite affinity") [PMID:31822621].
 - PDB 9OJ3 (this entry): 1.43 Å crystal structure of SpyTag003–SpyCatcher003, reported
   as a case study by the ALS-ENABLE synchrotron resource
-  [PMID:40531663 "A case study showcasing the main technologies of the resource
-  applied to the characterization of the SpyCatcher-SpyTag protein system is
-  presented"].
+  [source: PMID:40531663 "A case study showcasing the main technologies of the resource applied to the characterization of the SpyCatcher-SpyTag protein system is presented"].
 
 ## Curation decisions
 
