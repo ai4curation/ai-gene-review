@@ -64,6 +64,13 @@ accept bare numbers (expanded to repo URLs) or full URLs and repeat.
 - **Claude Code: pass `--model`.** The effort defaults from `CLAUDE_EFFORT`.
   The model is not filled in: the environment identifies the main session, not
   the subagent that may be running the command, often on a different model.
+- **Claude Code on the web (`CLAUDE_CODE_REMOTE=true`): omit `--model`.** That
+  environment forbids writing a model identifier into any committed file, so
+  the record has `agent_tool: claude-code` and no `model`. This is expected,
+  not an omission: do not flag it in review. The session link in the PR
+  description (see "Pull request descriptions" in `CLAUDE.md`) is the trace
+  back to the session. The effort-backfill indexer reports such records as
+  `unknown`, as it already does for any session without a local transcript.
 
 If no effort can be inferred the command stops and asks for the flag; use
 `unknown` only when the effort genuinely cannot be determined. Human and
