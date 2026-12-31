@@ -102,3 +102,27 @@ changed:
 
 `just validate BACSU aadK` passes, and `record_section` values were filled by
 `just backfill-record-sections` rather than written by hand.
+
+## Three corrections from the round-6 review's non-blocking suggestions (2026-12-31)
+
+**The term request contained a false claim, and correcting it strengthens the request.** It said
+"neither rhea2go nor ec2go can reach the entry". ec2go *can*: line 2705 of the cached mapping file is
+`EC:2.7.7.- > GO:nucleotidyltransferase activity ; GO:0016779`, and this entry's `DE` line carries
+`EC=2.7.7.-`. The accurate version is the better argument — the only mapping that reaches aadK lands
+**three levels above the reaction**, and `GO:0016779` is **not on the GOA** (checked: zero rows), so
+the mapping does not fire in practice. Now quoted from the committed file rather than asserted.
+
+**aadK has its own crystal structure, which the review did not mention.** `DR PDB; 2PBE; X-ray; 2.65 A;
+A=2-284`. The `suggested_questions` entry had said the active site "is assigned only by fold
+similarity", which understates the position: the fold is not inferred, it is solved. What is missing is
+functional assignment *within* it — the record carries **no `ACT_SITE` and no `BINDING` feature**
+(checked: zero of each) and no catalytic residue has been tested. That makes the proposed mutagenesis a
+narrow, targeted experiment rather than a survey, which is a better proposal than the original wording
+conveyed.
+
+**Agersø, not Agerso.** The deep research spells it with the slashed o; the review had dropped it. It is
+a real person's name, so the spelling is not cosmetic.
+
+None of the three was blocking, and the reviewer said in terms that no curation item remained
+outstanding. The first is fixed regardless, because a verified false statement in a curated file is not
+something to leave standing once it has been pointed out.
