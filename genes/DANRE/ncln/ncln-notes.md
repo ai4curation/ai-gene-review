@@ -24,8 +24,8 @@ had to settle both the gene's own rows and whether the node should carry the ter
 - GO ids used in the review were checked live at
   `https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/<id>` (label + `isObsolete: false`);
   GO ancestry was read from the local `go-basic.obo`.
-- Family context: `interpro/panther/PTHR31826/PTHR31826-metadata.yaml` and `-entries.csv` were fetched
-  for me; the node's recipient list came from QuickGO IBA rows for the node.
+- Family context: the PTHR31826 metadata and member list were read from InterPro and are not
+  committed; the node's recipient list came from QuickGO IBA rows for the node.
 
 ## Literature
 
@@ -35,36 +35,25 @@ This is the founding paper and the source of six of the seventeen GOA rows. What
 gene by gene, matters for every one of them.
 
 Identification and biochemistry (human cells): nicalin is a nicastrin relative with a dead peptidase
-domain — [PMID:15257293 "Similar to Nicastrin, Nicalin lacks the amino-acid conservation required for
-catalytically active aminopeptidases"] — found in a ~500–550 kDa complex distinct from γ-secretase,
+domain — [source: PMID:15257293 "Similar to Nicastrin, Nicalin lacks the amino-acid conservation required for catalytically active aminopeptidases"] — found in a ~500–550 kDa complex distinct from γ-secretase,
 whose major partner is pM5, renamed Nomo.
 
-Localisation: the only ER statement in the paper is [PMID:15257293 "In iodixanol density gradients,
-endogenous Nicalin as well as Nomo cofractionized with endoplasmic reticulum (ER) membranes (data not
-shown)"] — human cell lines, result not shown, no zebrafish localisation experiment anywhere in the
+Localisation: the only ER statement in the paper is [source: PMID:15257293 "In iodixanol density gradients, endogenous Nicalin as well as Nomo cofractionized with endoplasmic reticulum (ER) membranes (data not shown)"] — human cell lines, result not shown, no zebrafish localisation experiment anywhere in the
 paper. The fish `GO:0005789` IDA row (BHF-UCL, 2012) therefore rests on a cross-species inference; the
 location itself is not in doubt (see the translocon papers below), so the row is kept and a `CHECK`
 source defect records the evidence-code question.
 
-Zebrafish gain of function: [PMID:15257293 "simultaneous injection of both RNAs led to cyclopic
-embryos (27% of cases, n =26)"], and only when both are injected —
-[PMID:15257293 "ectopic expression of Nomo and Ncl1, but not of each factor alone, interferes with
-midline development, a known Nodal target"].
+Zebrafish gain of function: [source: PMID:15257293 "simultaneous injection of both RNAs led to cyclopic embryos (27% of cases, n =26)"], and only when both are injected —
+[source: PMID:15257293 "ectopic expression of Nomo and Ncl1, but not of each factor alone, interferes with midline development, a known Nodal target"].
 
-Zebrafish loss of function: **negative** — [PMID:15257293 "Blocking ncl1 activity by the injection of
-antisense oligonucleotides (ncl1-grip) into wild-type zebrafish oocytes did not trigger a specific
-phenotype (data not shown)"], with the authors' own explanation
-[PMID:15257293 "The failure to get a phenotype in ncl1 knockdown embryos might result from an
-incomplete downregulation of ncl1 expression or the presence of an ncl1 -redundant factor."]. The
+Zebrafish loss of function: **negative** — [source: PMID:15257293 "Blocking ncl1 activity by the injection of antisense oligonucleotides (ncl1-grip) into wild-type zebrafish oocytes did not trigger a specific phenotype (data not shown)"], with the authors' own explanation
+[source: PMID:15257293 "The failure to get a phenotype in ncl1 knockdown embryos might result from an incomplete downregulation of ncl1 expression or the presence of an ncl1 -redundant factor."]. The
 in vivo evidence that the complex antagonises Nodal comes from *nomo*, not from *ncl1*: nomo knockdown
 enlarges the hatching gland and rescues ectopic Lefty.
 
-Direct signalling assay: [PMID:15257293 "Addition of increasing amounts of Nicalin or Nomo expression
-plasmids to the transfection mix resulted in a dose-dependent inhibition of Nodal signaling, whereas
-expression of Nicastrin had no effect."] and the same for Activin. But the constructs are human:
-[PMID:15257293 "For expression studies, full-length human Nicalin (acc. no. BG422523 ) and human Nomo
-(acc. no. AL832855 ) were subcloned into the pCDNA4/TO/myc-His vector (Invitrogen)."], used in the
-reporter assay as [PMID:15257293 "varying amounts of pcDNA4/myc-Nicalin or pcDNA4/myc-Nomo"]. So the
+Direct signalling assay: [source: PMID:15257293 "Addition of increasing amounts of Nicalin or Nomo expression plasmids to the transfection mix resulted in a dose-dependent inhibition of Nodal signaling, whereas expression of Nicastrin had no effect."] and the same for Activin. But the constructs are human:
+[source: PMID:15257293 "For expression studies, full-length human Nicalin (acc. no. BG422523 ) and human Nomo (acc. no. AL832855 ) were subcloned into the pCDNA4/TO/myc-His vector (Invitrogen)."], used in the
+reporter assay as [source: PMID:15257293 "varying amounts of pcDNA4/myc-Nicalin or pcDNA4/myc-Nomo"]. So the
 one *direct assay* of signalling inhibition in this paper is of **human NCLN**, which is why the ZFIN
 `GO:0009966` **IDA** row is flagged (`CHECK`, `WRONG_EVIDENCE_CODE`, PROBABLE): the zebrafish protein's
 only assay in the paper is a co-overexpression phenotype, which is a perturbation (IGI with nomo, or
@@ -73,81 +62,54 @@ ISS from human), not a direct assay.
 **No left/right asymmetry experiment exists in this paper.** The markers scored are `gsc`, `hgg1`,
 `hlx1` (anterior axial mesendoderm), `znot` (anterior notochord) and `sox17` (endoderm); "left–right"
 occurs once, in the Introduction, listing what Nodals do in general. The phenotype is explicitly
-framed as [PMID:15257293 "a phenotype that can arise from a defect in mesendoderm patterning mediated
-by the Nodal signaling pathway"], and the model as [PMID:15257293 "we propose that the Nomo/Ncl1
-complex is a new modulator of the Nodal pathway that acts dose-dependently to attenuate Nodal
-signaling and refine patterning of the mesendoderm"]. Hence `GO:0003140 determination of left/right
+framed as [source: PMID:15257293 "a phenotype that can arise from a defect in mesendoderm patterning mediated by the Nodal signaling pathway"], and the model as [source: PMID:15257293 "we propose that the Nomo/Ncl1 complex is a new modulator of the Nodal pathway that acts dose-dependently to attenuate Nodal signaling and refine patterning of the mesendoderm"]. Hence `GO:0003140 determination of left/right
 asymmetry in lateral mesoderm` (IMP, BHF-UCL 2023) is MARK_AS_OVER_ANNOTATED, with a
 `CHECK` source defect. The same curation attached `part_of(GO:0003140)` as an
 annotation extension to the `GO:1900108` rows and transferred both terms to human NCLN (Q969V3) by
 ISS from this accession, so the correction travels.
 
-Mechanistic hypothesis the authors themselves prefer: [PMID:15257293 "The ER localization of Nomo and
-Nicalin may suggest that this new inhibitory complex could act by yet another mechanism, possibly by
-modifying and/or trapping Nodal pathway components that route through the ER."] — i.e. the signalling
+Mechanistic hypothesis the authors themselves prefer: [source: PMID:15257293 "The ER localization of Nomo and Nicalin may suggest that this new inhibitory complex could act by yet another mechanism, possibly by modifying and/or trapping Nodal pathway components that route through the ER."] — i.e. the signalling
 effect may be downstream of ER handling of membrane proteins, which is what the 2020–2024 structural
-work established. Conservation: [PMID:15257293 "both proteins are highly conserved from C. elegans to
-mammals and in plants"]. Expression: [PMID:15257293 "ncl1 is strongly and ubiquitously expressed at
-early stages of somitogenesis"].
+work established. Conservation: [source: PMID:15257293 "both proteins are highly conserved from C. elegans to mammals and in plants"]. Expression: [source: PMID:15257293 "ncl1 is strongly and ubiquitously expressed at early stages of somitogenesis"].
 
 ### PMID:28274275 — Gui et al. 2017, Hirschsprung WES (full text cached)
 
 The ENS rows. `NCLN:Q166*` is a de novo nonsense mutation in one proband; the zebrafish work is the
 functional follow-up. Loss of distal enteric neurons after `ncl1` knockdown
-[PMID:28274275 "Kaede-expressing enteric neurons were absent in the distal intestine at 5 dpf"], with
-the p53 control [PMID:28274275 "co-injection of p53 morpholino with dennd3a and b, ncl1, nup98, or
-tbata SBMOs resulted in the same phenotype"], a second non-overlapping morpholino
-[PMID:28274275 "We verified the results by repeating the knockdown experiment with a second,
-non-overlapping translation-blocking morpholino (TBMO) against dennd3a and b, ncl1, nup98, or tbata
-and the HSCR-like phenotype was reproduced"], and genetically
-[PMID:28274275 "CRISPR knockout of dennd3a and b, ncl1, nup98, and tbata all resulted in the loss of
-enteric neurons in 5-dpf larvae"]. The authors' caveat is for `ncl1` specifically:
-[PMID:28274275 "Intriguingly, there was no significant reduction in ncl1 expression in the ncl1
-SBMO-injected embryos"]. So the CRISPR row is the strong one and the two morpholino rows rest on the
+[source: PMID:28274275 "Kaede-expressing enteric neurons were absent in the distal intestine at 5 dpf"], with
+the p53 control [source: PMID:28274275 "co-injection of p53 morpholino with dennd3a and b, ncl1, nup98, or tbata SBMOs resulted in the same phenotype"], a second non-overlapping morpholino
+[source: PMID:28274275 "We verified the results by repeating the knockdown experiment with a second, non-overlapping translation-blocking morpholino (TBMO) against dennd3a and b, ncl1, nup98, or tbata and the HSCR-like phenotype was reproduced"], and genetically
+[source: PMID:28274275 "CRISPR knockout of dennd3a and b, ncl1, nup98, and tbata all resulted in the loss of enteric neurons in 5-dpf larvae"]. The authors' caveat is for `ncl1` specifically:
+[source: PMID:28274275 "Intriguingly, there was no significant reduction in ncl1 expression in the ncl1 SBMO-injected embryos"]. So the CRISPR row is the strong one and the two morpholino rows rest on the
 phenotype; all three are KEEP_AS_NON_CORE — `ncln` encodes a translocon subunit, and missing enteric
 neurons is a downstream consequence, which is also how `acts_upstream_of_or_within` reads.
 
 Note the paper's own rationale for `NCLN` is a citation of the 2004 paper
-[PMID:28274275 "Nicalin (NCLN) is a key component of a protein complex that antagonizes Nodal
-signaling"] — it adds no new signalling data.
+[source: PMID:28274275 "Nicalin (NCLN) is a key component of a protein complex that antagonizes Nodal signaling"] — it adds no new signalling data.
 
 ### The multi-pass translocon papers — what nicalin actually does
 
-[PMID:32820719 "Here we describe a ~ 360 kDa ribosome-associated complex comprising the core Sec61
-channel and five accessory factors: TMCO1, CCDC47 and the Nicalin-TMEM147-NOMO complex"];
-[PMID:32820719 "Affinity purification via a Flag tag on Nicalin recovered TMCO1, CCDC47 and NOMO in
-the ribosome-bound fraction"]; [PMID:32820719 "place the luminal Nicalin domain near translocated
-segments of the nascent chain"]; and loss of nicalin lowers a polytopic client
-[PMID:32820719 "Similar reductions were observed in Nicalin (2.4-fold), TMCO1/Nicalin (2.8-fold) and
-TMCO1/CCDC47 (3.8-fold) single- and double-knockout cells"] (EAAT1). The subcomplex nomenclature:
-[PMID:36261522 "This 'multipass translocon' is distinguished by three components that selectively bind
-the ribosome-Sec61 complex during multipass protein synthesis: the GET- and EMC-like (GEL), protein
-associated with translocon (PAT) and back of Sec61 (BOS) complexes"] with
-[PMID:36261522 "cells lacking these components show reduced multipass protein stability"];
-[PMID:36261528 "Human BOS complex, comprised of TMEM147, Nicalin, and NOMO"];
-[PMID:38866426 "The BOS complex comprises TMEM147, nicalin (NCLN), and one of the three nearly
-identical paralogs of nodal modulator (NOMO) 1, NOMO2, or NOMO3, collectively referred to as NOMO"].
-Honest about the gap: [PMID:38866426 "The function of the BOS complex is poorly understood"].
-Earlier: [PMID:20538592 "Like Nicalin and NOMO, it localizes to the endoplasmic reticulum and is
-expressed during early zebrafish development"]; and nicalin as the assembly/stability determinant
-[PMID:17261586 "we found that Nicalin and NOMO became unstable in the absence of the respective
-binding partner"].
+[source: PMID:32820719 "Here we describe a ~ 360 kDa ribosome-associated complex comprising the core Sec61 channel and five accessory factors: TMCO1, CCDC47 and the Nicalin-TMEM147-NOMO complex"];
+[source: PMID:32820719 "Affinity purification via a Flag tag on Nicalin recovered TMCO1, CCDC47 and NOMO in the ribosome-bound fraction"]; [source: PMID:32820719 "place the luminal Nicalin domain near translocated segments of the nascent chain"]; and loss of nicalin lowers a polytopic client
+[source: PMID:32820719 "Similar reductions were observed in Nicalin (2.4-fold), TMCO1/Nicalin (2.8-fold) and TMCO1/CCDC47 (3.8-fold) single- and double-knockout cells"] (EAAT1). The subcomplex nomenclature:
+[source: PMID:36261522 "This 'multipass translocon' is distinguished by three components that selectively bind the ribosome-Sec61 complex during multipass protein synthesis: the GET- and EMC-like (GEL), protein associated with translocon (PAT) and back of Sec61 (BOS) complexes"] with
+[source: PMID:36261522 "cells lacking these components show reduced multipass protein stability"];
+[source: PMID:36261528 "Human BOS complex, comprised of TMEM147, Nicalin, and NOMO"];
+[source: PMID:38866426 "The BOS complex comprises TMEM147, nicalin (NCLN), and one of the three nearly identical paralogs of nodal modulator (NOMO) 1, NOMO2, or NOMO3, collectively referred to as NOMO"].
+Honest about the gap: [source: PMID:38866426 "The function of the BOS complex is poorly understood"].
+Earlier: [source: PMID:20538592 "Like Nicalin and NOMO, it localizes to the endoplasmic reticulum and is expressed during early zebrafish development"]; and nicalin as the assembly/stability determinant
+[source: PMID:17261586 "we found that Nicalin and NOMO became unstable in the absence of the respective binding partner"].
 
 ### The worm homolog nra-2 (A5JYX8, WB:WBGene00011488) — a seed of the ER-membrane node
 
-`nra-2` is the nicalin of *C. elegans* [PMID:19609303 "NRA-2 resembles vertebrate Nicalin"] and sits
+`nra-2` is the nicalin of *C. elegans* [source: PMID:19609303 "NRA-2 resembles vertebrate Nicalin"] and sits
 with `nra-4` (the NOMO homolog) in an ER complex that sets receptor composition:
-[PMID:19609303 "Cell-surface expression of different subunits of the 'levamisole-sensitive' nAChR
-(L-AChR) is differentially affected in the absence of NRA-2 or NRA-4, suggesting that they control
-nAChR subunit composition or allow only certain receptor assemblies to leave the ER"]. Crucially for
+[source: PMID:19609303 "Cell-surface expression of different subunits of the 'levamisole-sensitive' nAChR (L-AChR) is differentially affected in the absence of NRA-2 or NRA-4, suggesting that they control nAChR subunit composition or allow only certain receptor assemblies to leave the ER"]. Crucially for
 family-level reasoning, the activity is interchangeable across ~700 Myr:
-[PMID:19609303 "Human Nicalin cDNA, fused to GFP, was expressed in muscle cells of nra-2(ok1731)
-mutants, which caused partial rescue of levamisole and nicotine resistance phenotypes"]. The second
+[source: PMID:19609303 "Human Nicalin cDNA, fused to GFP, was expressed in muscle cells of nra-2(ok1731) mutants, which caused partial rescue of levamisole and nicotine resistance phenotypes"]. The second
 worm paper is the same kind of defect in another polytopic channel class:
-[PMID:24567339 "Cell biological assays in C. elegans neurons show that NRA-2 controls the
-distribution of MEC-10(d) between the endoplasmic reticulum and the cell surface"] and
-[PMID:24567339 "We propose that nicalin/NRA-2 functions in a quality control mechanism to retain
-mutant channels in the endoplasmic reticulum"]. Its GOA rows are `GO:0065003` and `GO:0090313` (IMP)
+[source: PMID:24567339 "Cell biological assays in C. elegans neurons show that NRA-2 controls the distribution of MEC-10(d) between the endoplasmic reticulum and the cell surface"] and
+[source: PMID:24567339 "We propose that nicalin/NRA-2 functions in a quality control mechanism to retain mutant channels in the endoplasmic reticulum"]. Its GOA rows are `GO:0065003` and `GO:0090313` (IMP)
 plus ER localisation (IDA/EXP) — note that `nra-2`'s own `GO:0009966` row is **the IBA from this very
 node**, not independent support, and the same is true of human, mouse, rat, dog and chicken NCLN.
 Every `GO:0009966` row in the family is either this IBA or the InterPro2GO IEA; the only experimental
@@ -182,8 +144,8 @@ rows are marked TOO_GENERAL because the gene already carries the pathway-specifi
    propagated separately (UniProt/ARBA `GO:0160063`, `GO:0160064`) and is the better family-level
    annotation.
 
-Proposed PAINT action: **REMOVE_IBD** at PTN000782122 for `GO:0009966`, recorded in
-`interpro/panther/PTHR31826/PTHR31826-review.yaml` with assessment `WRONG_NODE`: nothing true is lost, because the
+Proposed PAINT action: **REMOVE_IBD** at PTN000782122 for `GO:0009966`, because the term sits at the
+wrong node (a PTHR31826 family review is drafted but not in the repository yet). Nothing true is lost, because the
 pathway-specific term already covers the vertebrate case. The
 InterPro2GO mapping `IPR016574 (Nicalin) → GO:0009966` has the same 2004 origin and should be
 revisited with it (`rules/arba/_interpro2go.txt` line for IPR016574).
@@ -225,8 +187,7 @@ the core, and nothing else cleared the bar in CLAUDE.md.
 - **The PANTHER tree.** `data.pantherdb.org`, `rest.uniprot.org` and `zfin.org` are blocked from this
   environment, so `just phylo` / `just phylo-family` could not run; there is no `ncln-phylo.yaml`, no
   `PTHR31826-paint.tsv` and no `PTHR31826-tree-nodes.yaml`. No node taxon, event, depth, seed-bracketing
-  or ortholog/paralog relationship is asserted anywhere in either file, and the family review stays
-  `IN_PROGRESS`. Everything said about PTN000782122 comes from the QuickGO IBA rows it heads.
+  or ortholog/paralog relationship is asserted here. Everything said about PTN000782122 comes from the QuickGO IBA rows it heads.
   (`missing_tree_evidence` warnings are expected on the rows that argue against the node.)
 - **Subfamily membership.** The fetched `PTHR31826-entries.csv` leaves the subfamily column empty for
   all seven reviewed members, and the PANTHER member index cannot be built here, so the five declared

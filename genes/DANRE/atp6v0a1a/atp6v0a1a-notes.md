@@ -17,8 +17,8 @@
   PMID:26156798, PMID:25903133, PMID:20513768, PMID:22875945, PMID:23375000, PMID:32001091 (abstract only),
   PMID:18632794, PMID:23908015 (abstract only), PMID:25811491.
 - `just phylo` could not run and data.pantherdb.org is blocked, so no `atp6v0a1a-phylo.yaml` exists: no claim
-  below depends on the tree's event, taxon or node positions, and the REMOVE below keeps the expected
-  `missing_tree_evidence` warning. zfin.org is blocked, so ZFIN's own record of the morpholino
+  below depends on the tree's event, taxon or node positions, and the tree still has to be read for the GO:0097352
+  IBA row. zfin.org is blocked, so ZFIN's own record of the morpholino
   (ZDB-MRPHLNO-081021-1) could not be read. The full text of PMID:18510934 is not open access and
   www.cell.com is not reachable from this environment, so that paper is abstract-only here.
 - GO ids authored in this review were checked live on QuickGO (all current, none obsolete): GO:0001845
@@ -29,7 +29,7 @@
 ## Identity and paralogues
 
 - 840 aa (RefSeq XP_005163855.2 form), six predicted transmembrane helices, V-ATPase 116 kDa subunit a family
-  [file:DANRE/atp6v0a1a/atp6v0a1a-uniprot.txt "Belongs to the V-ATPase 116 kDa subunit family"],
+  [source: file:DANRE/atp6v0a1a/atp6v0a1a-uniprot.txt "Belongs to the V-ATPase 116 kDa subunit family"],
   PANTHER PTHR11629:SF91. The older cDNA-derived entry for the same gene, Q6NY92 (BC066692, 834 aa), carries
   the same ZFIN id, and both accessions receive the ZFIN IMP rows (QuickGO by reference PMID:18510934 returns
   A0A8M2BB25 and Q6NY92). A0A8M2BB25 is the accession that carries both the experimental and the IBA rows.
@@ -47,51 +47,30 @@
   session. The morpholino shared by PMID:18510934 and PMID:24802872 is described only as the
   "atp6v0a1 intron/exon boundary (v0a1-MO)" [PMID:24802872], so its target could not be confirmed from the
   sequence; ZFIN files it against atp6v0a1a, and the a1a null phenocopies the morphant
-  [PMID:38873931 "Consistent with previous morphant results"], which is consistent with a1a being the target.
+  [source: PMID:38873931 "Consistent with previous morphant results"], which is consistent with a1a being the target.
 - atp6v0a1b has no experimental functional annotation (its only non-IBA row is an IDA for GO:0071466 from a
   whole-organism chemogenomics screen, PMID:18618001), so nothing is known about the division of labour
   between the two a1 copies; recorded as a knowledge gap.
 
 ## What the literature shows for this gene
 
-- Microglia, morpholino [PMID:18510934 "In vivo imaging reveals that digestion of neurons occurs in
-  compartments arising from the progressive fusion of vesicles. We demonstrate that this fusion is mediated by
-  the v0-ATPase a1 subunit."] and [PMID:18510934 "we show that the a1 subunit mediates fusion between
-  phagosomes and lysosomes during phagocytosis, a function that is independent of its proton pump activity"].
+- Microglia, morpholino [source: PMID:18510934 "In vivo imaging reveals that digestion of neurons occurs in compartments arising from the progressive fusion of vesicles. We demonstrate that this fusion is mediated by the v0-ATPase a1 subunit."] and [source: PMID:18510934 "we show that the a1 subunit mediates fusion between phagosomes and lysosomes during phagocytosis, a function that is independent of its proton pump activity"].
   Abstract only; the word autophagy does not occur in title or abstract.
-- Microglia, CRISPR null (same gene) [PMID:38873931 "about 40% of Atp6v0a1 was colocalized with Eea1, and 60%
-  of Atp6v0a1 was colocalized with Rab7 in wild-type microglia"], [PMID:38873931 "the Atp6v0a1 and the
-  lysosomal marker Lamp1 hardly colocalized"], [PMID:38873931 "about 59% of Xla.Tubb2b/NBT:mcherry -labeled
-  phagosomes were colocalized with Rab7, 8% with Lamp1, and 80% with Eea1"], [PMID:38873931 "which suggests
-  that late phagosome-lysosomal fusion was not affected in atp6v0a1"], [PMID:38873931 "We found that
-  acidification was not affected in atp6v0a1"], [PMID:38873931 "but Atp6v0a1 R737K -mCherry failed to do so"],
-  [PMID:38873931 "although V-ATPase Atp6v0a1 and Tcirg1b/Atp6v0a3 subunit can synergistically regulate
-  acidity"].
-- Autophagy in the same cells belongs to the a3 subunit, not to a1a: [PMID:38873931 "The data showed that
-  about 60% and 80% of Lc3 + puncta were colocalized with Lamp1 in wild type and atp6v0a1 -/- mutant,
-  respectively."] and [PMID:38873931 "which suggests that loss of the V-ATPase Tcirg1b/Atp6v0a3 subunit, but
-  not Atp6v0a1, impaired autophagy"]. The two subunits are not interchangeable
-  [PMID:38873931 "These results suggested that V-ATPase Atp6v0a1 and Tcirg1b/Atp6v0a3 subunits may play
-  different roles in phagosome maturation."].
-- Neural crest, same morpholino [PMID:24802872 "In zebrafish embryos deficient in Rbc3a, or its associated
-  v-ATPase subunit Atp6v0a1, many NC cells fail to migrate and misregulate expression of cadherins."],
-  [PMID:24802872 "Taken together, these data suggest Rbc3a and V0a1 act together to regulate endocytosis and
-  NC cell migration."]. Acidification again intact in that cell type, but not in all
-  [PMID:24802872 "V0a1 does regulate intracellular acidification of zebrafish hair cells of the lateral
-  line"] (that hair-cell work is PMID:22875945, which studies rbc3a mutants and uses an atp6v0a1 cDNA whose
+- Microglia, CRISPR null (same gene) [source: PMID:38873931 "about 40% of Atp6v0a1 was colocalized with Eea1, and 60% of Atp6v0a1 was colocalized with Rab7 in wild-type microglia"], [source: PMID:38873931 "the Atp6v0a1 and the lysosomal marker Lamp1 hardly colocalized"], [source: PMID:38873931 "about 59% of Xla.Tubb2b/NBT:mcherry -labeled phagosomes were colocalized with Rab7, 8% with Lamp1, and 80% with Eea1"], [source: PMID:38873931 "which suggests that late phagosome-lysosomal fusion was not affected in atp6v0a1"], [source: PMID:38873931 "We found that acidification was not affected in atp6v0a1"], [source: PMID:38873931 "but Atp6v0a1 R737K -mCherry failed to do so"],
+  [source: PMID:38873931 "although V-ATPase Atp6v0a1 and Tcirg1b/Atp6v0a3 subunit can synergistically regulate acidity"].
+- Autophagy in the same cells belongs to the a3 subunit, not to a1a: [source: PMID:38873931 "The data showed that about 60% and 80% of Lc3 + puncta were colocalized with Lamp1 in wild type and atp6v0a1 -/- mutant, respectively."] and [source: PMID:38873931 "which suggests that loss of the V-ATPase Tcirg1b/Atp6v0a3 subunit, but not Atp6v0a1, impaired autophagy"]. The two subunits are not interchangeable
+  [source: PMID:38873931 "These results suggested that V-ATPase Atp6v0a1 and Tcirg1b/Atp6v0a3 subunits may play different roles in phagosome maturation."].
+- Neural crest, same morpholino [source: PMID:24802872 "In zebrafish embryos deficient in Rbc3a, or its associated v-ATPase subunit Atp6v0a1, many NC cells fail to migrate and misregulate expression of cadherins."],
+  [source: PMID:24802872 "Taken together, these data suggest Rbc3a and V0a1 act together to regulate endocytosis and NC cell migration."]. Acidification again intact in that cell type, but not in all
+  [source: PMID:24802872 "V0a1 does regulate intracellular acidification of zebrafish hair cells of the lateral line"] (that hair-cell work is PMID:22875945, which studies rbc3a mutants and uses an atp6v0a1 cDNA whose
   paralogue identity I did not establish, so it is cited only as context).
 - Family background used for the judgement below: fly V100/Vha100-1
-  [PMID:20513768 "V100 is required for the acidification of a neuronal subset of late endosomal and
-  autophagosomal compartments"] and the AV accumulation in its mutant photoreceptors
-  [PMID:25811491 "Loss of the Vacuolar H+ ATPase 100 kD subunit 1 (Vha100-1) (Q8IML5.1), a protein required
-  for endosomal acidification [26], also results in accumulation of AVs in the photoreceptor terminals"];
-  mouse a3 [PMID:23908015 "Transmission electron microscopy reveals that R740S/R740S osteoclasts do not
-  polarize, lack ruffled borders, and contain fewer autophagosomes"]; human a1 variants
-  [PMID:33833240 "These data suggested that all ATP6V0A1 missense variants impaired lysosomal acidification
-  in cell lines."]; and the two papers that argue the V-ATPase is not a fusion factor
-  [PMID:25959678 "V-ATPase-deficient lysosomes remain competent to fuse with autophagosomes and endosomes"],
-  [PMID:25903133 "Hence, our data do not suggest a fusion-promoting role of the v-ATPase in the formation of
-  phagolysosomes."].
+  [source: PMID:20513768 "V100 is required for the acidification of a neuronal subset of late endosomal and autophagosomal compartments"] and the AV accumulation in its mutant photoreceptors
+  [source: PMID:25811491 "Loss of the Vacuolar H+ ATPase 100 kD subunit 1 (Vha100-1) (Q8IML5.1), a protein required for endosomal acidification ... also results in accumulation of AVs in the photoreceptor terminals"];
+  mouse a3 [source: PMID:23908015 "Transmission electron microscopy reveals that R740S/R740S osteoclasts do not polarize, lack ruffled borders, and contain fewer autophagosomes"]; human a1 variants
+  [source: PMID:33833240 "These data suggested that all ATP6V0A1 missense variants impaired lysosomal acidification in cell lines."]; and the two papers that argue the V-ATPase is not a fusion factor
+  [source: PMID:25959678 "V-ATPase-deficient lysosomes remain competent to fuse with autophagosomes and endosomes"],
+  [source: PMID:25903133 "Hence, our data do not suggest a fusion-promoting role of the v-ATPase in the formation of phagolysosomes."].
 
 ## Seed and node
 
@@ -177,7 +156,7 @@ statement about node placement.
 - The full text of PMID:18510934 (closed access; www.cell.com unreachable here), so the proposed repoint of
   its GO:0097352 row is `PROBABLE`, not `CONFIRMED`, and carries an open `full_text_request`.
 - This gene's own tree extract (`data.pantherdb.org` blocked). The node facts quoted come from
-  `PTHR11629-tree-nodes.yaml`, and the REMOVE on the IBA row therefore leaves a `missing_tree_evidence` warning.
+  `PTHR11629-tree-nodes.yaml`, so the GO:0097352 IBA row was judged without it.
 - ZFIN records (zfin.org blocked): the morpholino ZDB-MRPHLNO-081021-1 sequence and target could not be read;
   the paralogue assignment above rests on the CRISPR guide and primers of PMID:38873931 instead.
 - Whether atp6v0a1b is expressed in microglia or neural crest, and whether PMID:22875945's hair-cell
@@ -186,6 +165,11 @@ statement about node placement.
 ## Second review, 2026-12-27
 
 An independent agent reviewed the files. Changes: GO:0097352 did not exist in 2008, so the wording on the term history was corrected; the
-ZFIN request is a CHECK, because the 2008 paper was read as an abstract only; the REMOVE on the IBA row says what would reopen it. The
+ZFIN request is a CHECK, because the 2008 paper was read as an abstract only; the IBA row says what would reopen it. The
 assignment of the 2024 knockout to atp6v0a1a comes from comparing the printed guide and primers with the two cDNAs by hand in this session;
 no script or alignment is kept, so it should be repeated before anyone relies on it.
+
+## Pull request review, 2026-12-31
+
+The GO:0097352 IBA row was REMOVE while the IMP row that is its only seed was MODIFY to GO:0001845. Both rows make the same claim about
+this gene on the same evidence, so the IBA row is now MODIFY to GO:0001845 too. The proposal for the node (REMOVE_IBD) has not changed.

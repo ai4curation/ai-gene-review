@@ -43,38 +43,38 @@ morphant or knockdown of this gene has been reported. That is the search behind 
 Purified recombinant protein (8-His-MBP fusion cut with TEV, identity confirmed by MALDI-TOF peptide mass
 fingerprint over 69% of the sequence), assayed at 5 mM Mn2+ and 500 µM substrate with products checked by HPLC.
 
-- Substrate panel: [PMID:22848751 "The enzyme hydrolyzed the phosphoanhydride linkages of ADP-ribose, CDP-glycerol, CDP-choline, CDP-ethanolamine and ADP at significant rates, one of the products of hydrolysis being AMP or CMP in every case"].
+- Substrate panel: [source: PMID:22848751 "The enzyme hydrolyzed the phosphoanhydride linkages of ADP-ribose, CDP-glycerol, CDP-choline, CDP-ethanolamine and ADP at significant rates, one of the products of hydrolysis being AMP or CMP in every case"].
   Not attacked: ADP-glucose, UDP-glucose, CDP-glucose, CDP, CMP, AMP, 3',5'-cAMP.
-- Preference: [PMID:22848751 "ADP-ribose was the best substrate, as judged from the higher catalytic efficiency"],
+- Preference: [source: PMID:22848751 "ADP-ribose was the best substrate, as judged from the higher catalytic efficiency"],
   with Table 1 kcat/KM (M⁻¹s⁻¹) ADP-ribose 3.4×10⁵ > CDP-glycerol 4.8×10⁴ > CDP-ethanolamine 3.2×10⁴ >
   2',3'-cAMP 2.2×10⁴ > CDP-choline 5.6×10³ > ADP 6.6×10² > cADPR 2.8×10¹
-  [PMID:22848751 "ADP-ribose53±11(3.4±0.01)×105"], [PMID:22848751 "CDP-glycerol2000±1400(4.8±0.07)×104"],
-  [PMID:22848751 "ADP2650±1300(6.6±0.7)×102"]. kcat is highest on the CDP-alcohols
-  [PMID:22848751 "For the wild-type zebrafish enzyme, the highest k\ncat values were for the hydrolysis of CDP-alcohols."];
+  [source: PMID:22848751 "ADP-ribose53±11(3.4±0.01)×105"], [source: PMID:22848751 "CDP-glycerol2000±1400(4.8±0.07)×104"],
+  [source: PMID:22848751 "ADP2650±1300(6.6±0.7)×102"]. kcat is highest on the CDP-alcohols
+  [source: PMID:22848751 "For the wild-type zebrafish enzyme, the highest k cat values were for the hydrolysis of CDP-alcohols."];
   the ADP-ribose preference comes from its 53 µM KM.
-- 2',3'-cAMP: [PMID:22848751 "The phosphodiester 2′,3′-cAMP was also attacked at a rate similar to other substrates, and the formation of 3′-AMP as the major product (95%; formed by hydrolysis of the P-O2′ linkage)"];
-  one active site, shown by competition [PMID:22848751 "The results agreed with this prediction: 72 µM and 144 µM ADP-ribose inhibited the rate of hydrolysis of 1680 µM 2′,3′-cAMP by 30% and 47%, respectively"];
-  authors' reading [PMID:22848751 "Therefore, the hydrolysis of 2′,3′-cAMP by ADPRibase-Mn seems another manifestation of this ‘non-specific’ activity of phosphodiesterases having either a broad or a strict substrate specificity."];
-  and H97A separates it from the rest [PMID:22848751 "Characterization of zebrafish H97A-ADPRibase-Mn indicates that the mutated residue is important for catalysis with all the substrates except 2′,3′-cAMP, as in this case the catalytic efficiency was not affected by the mutation."].
-- Metal: [PMID:22848751 "In our hands, the recombinant enzyme was dependent on Mn2+ for full activity (Figs. 3 and 4), like rat ADPRibase-Mn purified from liver or expressed in bacteria"];
-  two sites [PMID:22848751 "A high-affinity Mn2+-binding event would be required for activity on all the substrates, and it would correspond to the occupation of the Mn2+ site of the dinuclear center."];
-  the centre is read as Fe/Mn [PMID:22848751 "Altogether, these results support the view that active ADPRibase-Mn contains a Fe-Mn heteronuclear center as suggested by Bitto et al."];
-  H97A raises the high-affinity constant [PMID:22848751 "Adjustment of the data to equation I gave values of KA≈130 µM (i.e. 8-fold higher than for the wild-type enzyme)"].
+- 2',3'-cAMP: [source: PMID:22848751 "The phosphodiester 2′,3′-cAMP was also attacked at a rate similar to other substrates, and the formation of 3′-AMP as the major product (95%; formed by hydrolysis of the P-O2′ linkage)"];
+  one active site, shown by competition [source: PMID:22848751 "The results agreed with this prediction: 72 µM and 144 µM ADP-ribose inhibited the rate of hydrolysis of 1680 µM 2′,3′-cAMP by 30% and 47%, respectively"];
+  authors' reading [source: PMID:22848751 "Therefore, the hydrolysis of 2′,3′-cAMP by ADPRibase-Mn seems another manifestation of this ‘non-specific’ activity of phosphodiesterases having either a broad or a strict substrate specificity."];
+  and H97A separates it from the rest [source: PMID:22848751 "Characterization of zebrafish H97A-ADPRibase-Mn indicates that the mutated residue is important for catalysis with all the substrates except 2′,3′-cAMP, as in this case the catalytic efficiency was not affected by the mutation."].
+- Metal: [source: PMID:22848751 "In our hands, the recombinant enzyme was dependent on Mn2+ for full activity (Figs. 3 and 4), like rat ADPRibase-Mn purified from liver or expressed in bacteria"];
+  two sites [source: PMID:22848751 "A high-affinity Mn2+-binding event would be required for activity on all the substrates, and it would correspond to the occupation of the Mn2+ site of the dinuclear center."];
+  the centre is read as Fe/Mn [source: PMID:22848751 "Altogether, these results support the view that active ADPRibase-Mn contains a Fe-Mn heteronuclear center as suggested by Bitto et al."];
+  H97A raises the high-affinity constant [source: PMID:22848751 "Adjustment of the data to equation I gave values of KA≈130 µM (i.e. 8-fold higher than for the wild-type enzyme)"].
   Unlike the rat enzyme, Mg2+ gives about 25% activity, and the H97A mutation lowers the Mg2+- and Mn2+-dependent
   activities equally, which the authors use to show the Mg2+ activity is not a bacterial contaminant.
 - cADPR: almost inactive (2.8×10¹ M⁻¹s⁻¹, 150-fold below rat), and
-  [PMID:22848751 "These Blast searches gave negative results indicating that the known pathways of cADPR synthesis may be absent in zebrafish."].
+  [source: PMID:22848751 "These Blast searches gave negative results indicating that the known pathways of cADPR synthesis may be absent in zebrafish."].
   GOA carries no cADPR hydrolase row on this gene, which is right.
-- Family conclusion of the paper: [PMID:22848751 "This work demonstrates that the pyrophosphatase activity on both ADP-ribose and CDP-alcohols is indeed a general feature of ADPRibase-Mn-like family members"].
-- No cellular work at all; the biological role is open [PMID:22848751 "The possible immune role of ADPRibase-Mn is unknown."].
+- Family conclusion of the paper: [source: PMID:22848751 "This work demonstrates that the pyrophosphatase activity on both ADP-ribose and CDP-alcohols is indeed a general feature of ADPRibase-Mn-like family members"].
+- No cellular work at all; the biological role is open [source: PMID:22848751 "The possible immune role of ADPRibase-Mn is unknown."].
 
 Orthologues, for comparison: human ADP-ribose fastest, CDP-alcohols 70–90%, 2',3'-cAMP 40%
-[PMID:25692488 "The CDP-alcohols (CDP-choline, CDP-ethanolamine and CDP-glycerol) followed near at 70%–90% of the ADP-ribose rate."],
-[PMID:25692488 "Somewhat slower (40%) was the hydrolysis of 2´,3´-cAMP, and even slower the reactions of ADP and cADPR."];
+[source: PMID:25692488 "The CDP-alcohols (CDP-choline, CDP-ethanolamine and CDP-glycerol) followed near at 70%–90% of the ADP-ribose rate."],
+[source: PMID:25692488 "Somewhat slower (40%) was the hydrolysis of 2´,3´-cAMP, and even slower the reactions of ADP and cADPR."];
 rat enzyme purified from liver supernatant and family enriched in rodent immune cells
-[PMID:18352857 "ADPRibase-Mn (Mn2+-dependent ADP-ribose/CDP-alcohol pyrophosphatase) was earlier\nisolated from rat liver supernatants"];
+[source: PMID:18352857 "ADPRibase-Mn (Mn2+-dependent ADP-ribose/CDP-alcohol pyrophosphatase) was earlier isolated from rat liver supernatants"];
 and the minor activities are of uncertain significance
-[PMID:29348648 "The possible physiological role of the enzymatic phosphohydrolysis of cADPR by ADPRibase-Mn is uncertain because the magnitude of the activity is small compared to its major activities."].
+[source: PMID:29348648 "The possible physiological role of the enzymatic phosphohydrolysis of cADPR by ADPRibase-Mn is uncertain because the magnitude of the activity is small compared to its major activities."].
 
 ## Seed and node
 

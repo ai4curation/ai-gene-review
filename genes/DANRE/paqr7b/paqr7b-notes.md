@@ -26,10 +26,10 @@
 
 - 354 aa, seven predicted transmembrane helices with the N-terminus inside and the C-terminus outside
   (`TOPO_DOM 1..76 Cytoplasmic` ... `TOPO_DOM 340..354 Extracellular`, ECO:0000255), PANTHER
-  [file:DANRE/paqr7b/paqr7b-uniprot.txt "DR   PANTHER; PTHR20855:SF41; MEMBRANE PROGESTIN RECEPTOR ALPHA; 1."],
+  [source: file:DANRE/paqr7b/paqr7b-uniprot.txt "DR PANTHER; PTHR20855:SF41; MEMBRANE PROGESTIN RECEPTOR ALPHA; 1."],
   Pfam PF03006 HlyIII, InterPro IPR004254 AdipoR/HlyIII-related.
 - Named mPRalpha in the 2003-2006 papers and mPRalpha2 in the knockout papers, because zebrafish has two
-  mPRalpha paralogs [PMID:32387526 "Zebrafish has two additional mPR paralogs (mPRα2 (Paqr7b), mPRγ2 (Paqr5b)), likely due to teleost specific genome duplication"].
+  mPRalpha paralogs [source: PMID:32387526 "Zebrafish has two additional mPR paralogs (mPRα2 (Paqr7b), mPRγ2 (Paqr5b)), likely due to teleost specific genome duplication"].
   Both paralogs and paqr8 (mPRbeta, ZDB-GENE-030728-3, UniProtKB:Q801G3) sit in PTHR20855 and in
   PTN000465518. Papers on "zebrafish mPRalpha" from the Zhu/Thomas groups are on this gene; the seatrout
   protein of PMID:12574519 is UniProtKB:Q801D8.
@@ -38,53 +38,53 @@
 
 ### The annotation paper: PMID:16899559 (abstract only)
 
-- [PMID:16899559 "The zebrafish mPRalpha and a previously uncharacterized mPRbeta isoform were stably expressed in nuclear progesterone receptor-deficient mammalian breast cancer cells, MDA-MB-231."]
-- Surface expression: [PMID:16899559 "Expression and surface localization of the receptors were verified by flow cytometry, biotin surface labeling, and Western blotting."]
-- Binding: [PMID:16899559 "Plasma membrane proteins from mPRalpha- or mPRbeta-transfected cells showed high affinity (mPRalpha, K(d) 7 nM; mPRbeta, K(d) 12 nM), saturable, displaceable, single-binding sites specific for 17,20beta-DHP, whereas negligible specific 17,20beta-DHP binding was observed in nontransfected cells."]
-- MAPK: [PMID:16899559 "Progestin treatment caused significant activation of mitogen-activated protein kinase (MAPK) within 5 min in cells transfected with either of the receptors"]
-- cAMP and Gi: [PMID:16899559 "This progestin significantly decreased cAMP levels in both mPRalpha- and mPRbeta-transfected cells in a dose-responsive and time-dependent manner."];
-  [PMID:16899559 "signaling of the zebrafish mPRalpha was blocked by pertussis toxin, implying activation of a G(i) protein"]
+- [source: PMID:16899559 "The zebrafish mPRalpha and a previously uncharacterized mPRbeta isoform were stably expressed in nuclear progesterone receptor-deficient mammalian breast cancer cells, MDA-MB-231."]
+- Surface expression: [source: PMID:16899559 "Expression and surface localization of the receptors were verified by flow cytometry, biotin surface labeling, and Western blotting."]
+- Binding: [source: PMID:16899559 "Plasma membrane proteins from mPRalpha- or mPRbeta-transfected cells showed high affinity (mPRalpha, K(d) 7 nM; mPRbeta, K(d) 12 nM), saturable, displaceable, single-binding sites specific for 17,20beta-DHP, whereas negligible specific 17,20beta-DHP binding was observed in nontransfected cells."]
+- MAPK: [source: PMID:16899559 "Progestin treatment caused significant activation of mitogen-activated protein kinase (MAPK) within 5 min in cells transfected with either of the receptors"]
+- cAMP and Gi: [source: PMID:16899559 "This progestin significantly decreased cAMP levels in both mPRalpha- and mPRbeta-transfected cells in a dose-responsive and time-dependent manner."];
+  [source: PMID:16899559 "signaling of the zebrafish mPRalpha was blocked by pertussis toxin, implying activation of a G(i) protein"]
 - Every experimental row on this gene (ZFIN and UniProt alike) comes from this one paper. The abstract
   states each of the assayed endpoints, so the rows can be checked without the full text, which is not cached.
 
 ### Oocyte maturation: PMID:12574519 (full text cached) and the knockouts
 
 - The paper characterises the seatrout receptor, but the zebrafish experiment is explicit:
-  [PMID:12574519 "Antisense studies could not be performed with seatrout oocytes because of their fragility."];
-  [PMID:12574519 "the homologous mPR gene in zebrafish (mPRα; ref. 21 ) was cloned for antisense microinjection studies because their oocytes tolerate these procedures"];
-  [PMID:12574519 "The percentage of oocytes that matured was significantly lower in the mPRα antisense groups"];
-  [PMID:12574519 "These results from the antisense experiments provide more direct evidence of an involvement of the putative mPR in progestin induction of oocyte maturation in teleosts."]
+  [source: PMID:12574519 "Antisense studies could not be performed with seatrout oocytes because of their fragility."];
+  [source: PMID:12574519 "the homologous mPR gene in zebrafish (mPRα; ref. 21 ) was cloned for antisense microinjection studies because their oocytes tolerate these procedures"];
+  [source: PMID:12574519 "The percentage of oocytes that matured was significantly lower in the mPRα antisense groups"];
+  [source: PMID:12574519 "These results from the antisense experiments provide more direct evidence of an involvement of the putative mPR in progestin induction of oocyte maturation in teleosts."]
   So the ZFIN IMP (GO:0001556) and the two ISS rows from Q801D8 are on the right gene; 80% protein identity
-  between the two orthologs [PMID:12574519 "The nucleotide sequence of the zebrafish cDNA was 73% identical with that of seatrout, whereas the deduced amino acid sequence displayed 80% identity."].
+  between the two orthologs [source: PMID:12574519 "The nucleotide sequence of the zebrafish cDNA was 73% identical with that of seatrout, whereas the deduced amino acid sequence displayed 80% identity."].
 - Genetic confirmation, not yet in GOA (a curation gap, not a knowledge gap):
-  [PMID:32387526 "Fully-grown immature stage IVa oocytes from mprα1−/− (paqr7a−/−), mprα2−/− (paqr7b−/−), mprβ−/− (paqr8−/−), and mprγ2−/− (paqr5b−/−) showed impaired oocyte maturation in response to DHP stimulation"];
-  [PMID:32387526 "Among single mutants, mprα2−/− (paqr7b−/−) oocytes exhibited the most significant reduced oocyte maturation"]
+  [source: PMID:32387526 "Fully-grown immature stage IVa oocytes from mprα1−/− (paqr7a−/−), mprα2−/− (paqr7b−/−), mprβ−/− (paqr8−/−), and mprγ2−/− (paqr5b−/−) showed impaired oocyte maturation in response to DHP stimulation"];
+  [source: PMID:32387526 "Among single mutants, mprα2−/− (paqr7b−/−) oocytes exhibited the most significant reduced oocyte maturation"]
 - A second laboratory disagrees about the single mutants:
-  [PMID:42555221 "The null-mutant strains of paqr7a, paqr7b, and paqr8 presented no significant abnormalities in reproductive functions."];
-  [PMID:42555221 "These results indicate that Paqr7a, Paqr7b, and Paqr8 are required for the preparation of the nucleolus during oogenesis."]
+  [source: PMID:42555221 "The null-mutant strains of paqr7a, paqr7b, and paqr8 presented no significant abnormalities in reproductive functions."];
+  [source: PMID:42555221 "These results indicate that Paqr7a, Paqr7b, and Paqr8 are required for the preparation of the nucleolus during oogenesis."]
   Both groups agree the paralogs are required together; the size of the single-gene requirement is open.
   This is why GO:0001556 is KEEP_AS_NON_CORE with the disagreement stated, not ACCEPT as a core function.
 
 ### Is it a G protein-coupled receptor? The field does not agree
 
-- For: [PMID:17082257 "Coimmunoprecipitation experiments demonstrate the receptors are directly coupled to the G(i) protein."]
+- For: [source: PMID:17082257 "Coimmunoprecipitation experiments demonstrate the receptors are directly coupled to the G(i) protein."]
   and the pertussis-toxin data above. The same paper nonetheless places the mPRs outside the GPCR
-  superfamily: [PMID:17082257 "mPRs arose from Eubacteria independently from members of the GPCR superfamily, which arose from Archeabacteria, suggesting convergent evolution of seven-transmembrane hormone receptors coupled to G proteins"]
-- Against: [PMID:18603275 "their progesterone-dependent signaling in yeast does not require heterotrimeric G-proteins, thus calling into question the characterization of the mPRs as a novel class of G-protein coupled receptor"].
+  superfamily: [source: PMID:17082257 "mPRs arose from Eubacteria independently from members of the GPCR superfamily, which arose from Archeabacteria, suggesting convergent evolution of seven-transmembrane hormone receptors coupled to G proteins"]
+- Against: [source: PMID:18603275 "their progesterone-dependent signaling in yeast does not require heterotrimeric G-proteins, thus calling into question the characterization of the mPRs as a novel class of G-protein coupled receptor"].
   That same study is independent support for the receptor claim itself:
-  [PMID:18603275 "we demonstrate unequivocally that mPRalpha, mPRbeta and mPRgamma can sense and respond to progesterone with EC(50) values that are physiologically relevant"]
+  [source: PMID:18603275 "we demonstrate unequivocally that mPRalpha, mPRbeta and mPRgamma can sense and respond to progesterone with EC(50) values that are physiologically relevant"]
 - Flat contradiction of the whole model, for human and fish mPRs:
-  [PMID:16959873 "we found no evidence that human or fish mPRs regulate cAMP production or MAPK (ERK1/2 or p38) activation upon progesterone stimulation"];
-  [PMID:16959873 "we demonstrate that transfected mPRs, as well as endogenous human mPRalpha, localize to the endoplasmic reticulum"];
-  [PMID:16959873 "Our results therefore do not support the concept that mPRs are plasma membrane receptors involved in transducing nongenomic progesterone actions."]
+  [source: PMID:16959873 "we found no evidence that human or fish mPRs regulate cAMP production or MAPK (ERK1/2 or p38) activation upon progesterone stimulation"];
+  [source: PMID:16959873 "we demonstrate that transfected mPRs, as well as endogenous human mPRalpha, localize to the endoplasmic reticulum"];
+  [source: PMID:16959873 "Our results therefore do not support the concept that mPRs are plasma membrane receptors involved in transducing nongenomic progesterone actions."]
   Weighed against: the zebrafish surface labelling is direct, human PAQR8 has an independent
   plasma-membrane IDA from HPA (GO_REF:0000052, QuickGO), and the yeast reconstitution reproduces the
   progestin response. So the plasma-membrane and binding rows stand and the dispute is recorded.
 - Structure of the family contradicts the GPCR fold:
-  [PMID:25855295 "AdipoR1 and AdipoR2 were predicted to contain seven transmembrane helices with the opposite topology to G-protein-coupled receptors"];
-  [PMID:25855295 "The seven-transmembrane helices, conformationally distinct from those of G-protein-coupled receptors, enclose a large cavity where three conserved histidine residues coordinate a zinc ion"].
+  [source: PMID:25855295 "AdipoR1 and AdipoR2 were predicted to contain seven transmembrane helices with the opposite topology to G-protein-coupled receptors"];
+  [source: PMID:25855295 "The seven-transmembrane helices, conformationally distinct from those of G-protein-coupled receptors, enclose a large cavity where three conserved histidine residues coordinate a zinc ion"].
   Note that PMID:17082257 infers an extracellular N-terminus for mPRalpha from antibody staining
-  [PMID:17082257 "Flow cytometry and immunocytochemical staining of whole MDA-MB-231 cells stably transfected with the mPRalphas using antibodies directed against their N-terminal regions show the receptors are localized on the plasma membrane and suggest the N-terminal domain is extracellular."],
+  [source: PMID:17082257 "Flow cytometry and immunocytochemical staining of whole MDA-MB-231 cells stably transfected with the mPRalphas using antibodies directed against their N-terminal regions show the receptors are localized on the plasma membrane and suggest the N-terminal domain is extracellular."],
   which disagrees with the computed topology on the UniProt record and with the AdipoR structures. This was
   not resolvable here and is left as a question.
 - Consequence for curation: GO:0007193 (an adenylate cyclase-inhibiting *G protein-coupled receptor*
@@ -92,11 +92,11 @@
   the row is a pertussis-toxin-sensitive fall in cAMP. The row is MODIFYed laterally to GO:0007194 negative
   regulation of adenylate cyclase activity, keeping the observation and dropping the class claim.
 
-### Family context (used in the family review)
+### Family context
 
-- [PMID:16044242 "published data indicate that the prokaryotic members of this family appear to encode hemolysin-type proteins, while in eukaryotes, PAQR proteins encode functional receptors with a broad range of apparent ligand specificities"]
-- [PMID:28329765 "ADIPOR2 possesses intrinsic basal ceramidase activity that is enhanced by adiponectin"]
-- [PMID:19453184 "we demonstrate that human PAQRs from all three classes are antagonized by both 1(S),2(R)-d-erythro-2-(N-myristoylamino)-1-phenyl-1-propanol, a ceramidase inhibitor, and TNFalpha"]
+- [source: PMID:16044242 "published data indicate that the prokaryotic members of this family appear to encode hemolysin-type proteins, while in eukaryotes, PAQR proteins encode functional receptors with a broad range of apparent ligand specificities"]
+- [source: PMID:28329765 "ADIPOR2 possesses intrinsic basal ceramidase activity that is enhanced by adiponectin"]
+- [source: PMID:19453184 "we demonstrate that human PAQRs from all three classes are antagonized by both 1(S),2(R)-d-erythro-2-(N-myristoylamino)-1-phenyl-1-propanol, a ceramidase inhibitor, and TNFalpha"]
 
 ## Seed and node
 
@@ -162,8 +162,9 @@ neither the seed row nor the spread holds today.**
 
 - The PANTHER tree (node taxon, event, depth, how the seeds sit below the node, PAINT losses) — the host is
   blocked and `just phylo` cannot run. The GO:0003707 verdict does not depend on tree position: no protein
-  in PTHR20855 is a nuclear receptor, so the term belongs at no node in this family. The family review
-  therefore records WRONG_NODE with REMOVE_IBD and no target node, and stays IN_PROGRESS.
+  in PTHR20855 is a nuclear receptor, so the term belongs at no node in this family. The proposed
+  PAINT action is REMOVE_IBD with no target node (a PTHR20855 family review is drafted but not in the repository
+  yet).
 - PMID:16899559 full text (abstract-only cache); all rows from it were checkable from the abstract.
 - ZFIN's own annotation records and the dates on which ZFIN made its rows.
 - Whether the three Branchiostoma, Ciona and sea urchin sequences below the node bind progestins at all —
