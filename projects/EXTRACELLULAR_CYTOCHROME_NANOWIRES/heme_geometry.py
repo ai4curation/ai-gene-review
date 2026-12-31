@@ -258,10 +258,14 @@ def chain_continuity(sites) -> tuple[float, float, float, int, int] | None:
     )
 
 
-#: Cysteines the attachment motifs require, per entry: the control for `heme_links()`.
-#: A canonical CXXCH and the shorter CXCH both contribute two. Confirming this can
-#: return a positive is what stops a parser's silence being read as a deposition's.
-EXPECTED_THIOETHERS: dict[str, int] = {"8E5F": 8, "8E5G": 8}
+#: Each entry's heme-attachment motifs, read off its UniProt sequence: the input to
+#: the `heme_links()` control. A hand-entered total would be the thing the control is
+#: meant to catch, so the expected count is computed from these by
+#: `expected_thioethers()` rather than written down.
+ATTACHMENT_MOTIFS: dict[str, list[tuple[str, int]]] = {
+    "8E5F": [("CISCH", 34), ("CINCH", 85), ("CACH", 113), ("CFNCH", 304)],
+    "8E5G": [("CEKCH", 46), ("CGECH", 81), ("CMACH", 115), ("CIACH", 185)],
+}
 
 
 def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
@@ -304,7 +308,7 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
                         for side in "12":
                             comp = f[idx[f"_struct_conn.ptnr{side}_label_comp_id"]]
                             seq = f[idx[f"_struct_conn.ptnr{side}_auth_seq_id"]]
-                            if comp != "HEC" and seq not in (".", "?"):
+                            if comp not in HEME_COMPS and seq not in (".", "?"):
                                 out.setdefault(kind, set()).add((comp, int(seq)))
                     j += 1
         i = j
@@ -348,7 +352,8 @@ def report(entry: str, cache: Path) -> None:
     if links:
         cov = [n for comp, n in links.get("covale", []) if comp == "CYS"]
         his = [n for comp, n in links.get("metalc", []) if comp == "HIS"]
-        want = EXPECTED_THIOETHERS.get(entry)
+        motifs = ATTACHMENT_MOTIFS.get(entry)
+        want = expected_thioethers(motifs) if motifs else None
         note = f" of {want} the motifs require" if want else ""
         print(
             f"    modelled links    : {len(cov)}{note} covalent Cys {cov or '-'}"

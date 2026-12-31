@@ -271,18 +271,20 @@ second stage remains the cryo-EM work the papers did by hand.
 attachment motifs require, so a silent parser cannot be mistaken for a silent model:
 
 ```
-8E5F  PcECN  modelled links: 2 of 8 the motifs require covalent Cys [88, 113]
-                             7 axial His [30, 38, 89, 104, 116, 120, 308]
-8E5G  AvECN  modelled links: 6 of 8 the motifs require covalent Cys [46, 49, 81, 115, 118, 185]
-                             5 axial His [50, 64, 85, 119, 189]
+8E5F  PcECN  (A3MW92), Pyrobaculum calidifontis
+    modelled links    : 2 of 8 the motifs require covalent Cys [88, 113]; 7 axial His [30, 38, 89, 104, 116, 120, 308]
+8E5G  AvECN  (F2KMU8), Archaeoglobus veneficus
+    modelled links    : 6 of 8 the motifs require covalent Cys [46, 49, 81, 115, 118, 185]; 5 axial His [50, 64, 85, 119, 189]
 ```
 
 Three things follow, and they matter for reading either UniProt entry.
 
-**Neither deposition links every thioether its motifs require.** 8E5F models all eight motif
-cysteines and His73 as residues, then records covalent links for only Cys88 and Cys113. At
-3.8 Angstrom a depositor need not build every link, so the absence of a link is not a claim
-that no bond exists.
+**Neither deposition links every thioether its motifs require.** 8E5F records covalent links
+for only two of its eight, Cys88 and Cys113. The eight cysteines are not missing from the
+model: reading 8E5F's `atom_site` records directly, which the script above does not report,
+its chain covers residues 24-316 and every one of 34, 37, 85, 88, 113, 115, 304 and 307 is
+built, His73 included. So the cysteines are present and unlinked, and at 3.8 Angstrom a
+depositor need not build every link: the absence of a link is not a claim that no bond exists.
 
 **An inter-subunit contact cannot appear at all**, and AvECN predicts which ones are missing.
 Both asymmetric units hold one chain, so a ligand contributed across the interface has no
