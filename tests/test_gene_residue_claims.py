@@ -6,6 +6,7 @@ is fully intact. Four of seventeen such claims in this repo were wrong that way,
 validator earns its place by contradicting them.
 """
 
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -171,7 +172,13 @@ def test_real_pgrplc_claims_all_pass():
         SequenceCache(Path(".cache/uniprot_seq")),
         sites,
     )
-    assert len(results) == 12, [str(r) for r in results]
+    kinds = Counter(r.kind for r in results)
+    assert set(kinds) == {
+        "ANCHOR", "TARGET", "CLAIM_CONSISTENCY", "SITE_REF", "CORRESPONDENCE",
+    }, dict(kinds)
+    # One result of every kind per claim, rather than a total that any new check
+    # silently invalidates: this broke as "== 12" when CORRESPONDENCE was added.
+    assert len(set(kinds.values())) == 1, dict(kinds)
     failures = [r for r in results if r.outcome is not ClaimOutcome.PASS]
     assert not failures, [str(f) for f in failures]
 
@@ -469,11 +476,16 @@ def test_substituted_claim_with_an_identical_residue_is_caught():
 
 @pytest.mark.integration
 def test_shifting_a_real_claim_is_caught(tmp_path):
-    """Move a committed claim's target to another position with the same residue."""
+    """Move a committed claim's target to another position with the same residue.
+
+    Reads the frozen copy, not the live review: CLAUDE.md forbids a test whose
+    outcome depends on what a curated file currently says, because a correct
+    curation edit would then fail CI and block the merge queue.
+    """
     from ai_gene_review.validation.family_residue_validator import SequenceCache
 
     cache = SequenceCache(Path(".cache/uniprot_seq"))
-    src = Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
+    src = FROZEN_REPO / "genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml"
     doc = yaml.safe_load(src.read_text())
     claims = [
         claim
@@ -498,13 +510,19 @@ def test_shifting_a_real_claim_is_caught(tmp_path):
     bad = tmp_path / "moved-ai-review.yaml"
     bad.write_text(yaml.safe_dump(doc))
     results = validate_gene_residue_claims(
-        bad, cache, load_family_sites(Path("interpro/panther"))
+        bad, cache, load_family_sites(FROZEN_REPO / "interpro/panther")
     )
-    contradicted = [
-        r for r in results
-        if r.kind == "CORRESPONDENCE" and r.outcome is ClaimOutcome.FAIL
+    correspondence = [r for r in results if r.kind == "CORRESPONDENCE"]
+    # What the check guarantees is that a moved claim never passes quietly, not
+    # that every move is condemned: where the window around the anchor is too
+    # poorly aligned to trust (MIN_WINDOW_IDENTITY), the honest answer is
+    # UNRESOLVED, and saying otherwise is how a sound control was once failed.
+    assert len(correspondence) == len(claims), [str(r) for r in correspondence]
+    passed = [r for r in correspondence if r.outcome is ClaimOutcome.PASS]
+    assert not passed, [str(r) for r in passed]
+    assert any(r.outcome is ClaimOutcome.FAIL for r in correspondence), [
+        str(r) for r in correspondence
     ]
-    assert len(contradicted) == moved, [str(r) for r in results]
 
 
 def test_a_self_anchored_claim_at_two_positions_says_what_is_wrong():
