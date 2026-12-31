@@ -36,6 +36,16 @@ NIMA-family kinases.
   reports that the Nek7-dependent modification of Anks3 "did not occur in the presence of
   Nek8", which is a statement about the modification, not about the Nek8 interaction;
   UniProt still records a NEK8 interaction from this paper and from PMID:25671767.
+  The informative function here is the retention, not the binding: UniProt curates the
+  consequence from the same paper
+  [file:mouse/Anks3/Anks3-uniprot.txt "this interaction alters the subcellular distribution of NEK7 by preventing its nuclear translocation"],
+  which is the definition of `GO:0140311` protein sequestering activity ("Binding to a
+  protein to prevent it from interacting with other partners or to inhibit its
+  localization to the area of the cell or complex where it is active", GO). So the Nek7
+  row carries both `GO:0019901` (the partner is a kinase) and `GO:0140311` (what the
+  binding does), and `GO:0140311` is the molecular function of the second core function.
+  The two Nek8 rows stay at `GO:0019901` alone; no comparable retention of Nek8 has been
+  shown.
 - **Nphp1** — Anks3 reaches the NPHP1-4-8 module through Nphp1, which also limits Anks3
   self-assembly [PMID:25671767 "In multi-ciliated epidermal cells, GFP-tagged Anks3
   localizes to the cilium, but forms large aggregates in the absence of NPHP1, indicating
