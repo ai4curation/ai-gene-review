@@ -41,67 +41,39 @@ whole primary literature on MT4-MMP.
   `full_text_available: false`). Human MT4-MMP catalytic domain cloned from a breast
   carcinoma library, expressed in *E. coli*, refolded with Zn²⁺ and Ca²⁺. Cleaves generic
   MMP peptide substrates with modest efficiency but a pro-TNFα-convertase substrate much
-  better ["it catalyzed with much higher efficiency the hydrolysis of a pro-tumor necrosis
-  factor-alpha converting enzyme synthetic substrate"]. Substrate panel: ["MT4-MMPCD
-  cleaved gelatin but was inactive toward type I collagen, type IV collagen, fibronectin,
-  and laminin."] and ["Like all known MT-MMPs, MT4-MMPCD was also able to activate 72-kDa
-  progelatinase A to its 68-kDa form."] Inhibited by EDTA, phenanthroline, hydroxamates,
+  better [source: PMID:10551873 "it catalyzed with much higher efficiency the hydrolysis of a pro-tumor necrosis factor-alpha converting enzyme synthetic substrate"]. Substrate panel: [source: PMID:10551873 "MT4-MMPCD cleaved gelatin but was inactive toward type I collagen, type IV collagen, fibronectin, and laminin."] and [source: PMID:10551873 "Like all known MT-MMPs, MT4-MMPCD was also able to activate 72-kDa progelatinase A to its 68-kDa form."] Inhibited by EDTA, phenanthroline, hydroxamates,
   TIMP-1 and TIMP-2. **Both of its positive claims (gelatinolysis, progelatinase-A
   activation) are contradicted by the two papers below and are not accepted by UniProt.**
 - **PMID:10543448** (Kolkenbrock, Essers, Ulbrich & Will 1999, Biol Chem; abstract only).
   The other human catalytic-domain preparation, from the same year. Catalytically active
-  on the Mca-PLGL-Dpa-AR fluorogenic substrate ["proved to be catalytically active towards
-  the fluorogenic substrate for matrix metalloproteinases"], but ["the catalytic domain of
-  MT4-MMP does not activate progelatinase A, nor does it hydrolyze one of the offered
-  extracellular matrix (ECM) proteins, such as collagen types I, II, III, IV, and V,
-  gelatin, fibronectin, laminin or decorin"]. TIMP-1, a poor inhibitor of MT1/2/3-MMP,
+  on the Mca-PLGL-Dpa-AR fluorogenic substrate [source: PMID:10543448 "proved to be catalytically active towards the fluorogenic substrate for matrix metalloproteinases"], but [source: PMID:10543448 "the catalytic domain of MT4-MMP does not activate progelatinase A, nor does it hydrolyze one of the offered extracellular matrix (ECM) proteins, such as collagen types I, II, III, IV, and V, gelatin, fibronectin, laminin or decorin"]. TIMP-1, a poor inhibitor of MT1/2/3-MMP,
   inhibits MT4-MMP effectively; TIMP-2 inhibition is biphasic.
 - **PMID:10567400** (Itoh 1999, JBC; abstract only). The GPI-anchor paper. [³H]ethanolamine
-  labelled the C-terminus sequence-dependently, and ["phosphatidylinositol-specific
-  phospholipase C treatment released the MT4-MMP from the surface of transfected cells"],
-  giving ["These results indicate that MT4-MMP is the first GPI-anchored proteinase in the
-  MMP family."] Also records shedding ["MT4-MMP appeared to be shed from the cell surface
-  by the action of an endogenous metalloproteinase"]. This is the direct evidence behind
+  labelled the C-terminus sequence-dependently, and [source: PMID:10567400 "phosphatidylinositol-specific phospholipase C treatment released the MT4-MMP from the surface of transfected cells"],
+  giving [source: PMID:10567400 "These results indicate that MT4-MMP is the first GPI-anchored proteinase in the MMP family."] Also records shedding [source: PMID:10567400 "MT4-MMP appeared to be shed from the cell surface by the action of an endogenous metalloproteinase"]. This is the direct evidence behind
   the one NEW row proposed here (GO:0009897).
 - **PMID:34795242** (Martín-Alonso 2021, Nat Commun; **full text cached**). Mostly a mouse
-  study, but Fig. 8c is a **human-on-human in vitro digestion**: ["Co-incubation of human
-  POSTN with MMP17 led to several POSTN fragments indicating MMP17 is able to cleave
-  POSTN"], legend ["In vitro digestion experiment with human recombinant proteins showing
-  POSTN fragments when in contact with MMP17 catalytic domain."] Nine cleavage sites by
-  MS, all conserved between mouse and human. In *mouse* muscle, ["we found a decrease in
-  POSTN fragments in KO muscle samples, suggesting that cleavage of POSTN also occurs in
-  vivo and it is impaired in KO intestines"]. The organoid rescue shows catalysis is
-  required: ["these findings highlight that the enzymatic activity of MMP17 is necessary
-  for the reparative growth of intestinal epithelium"]. The downstream claim is explicitly
-  hypothetical in the authors' own words: ["we propose that MMP17 affects intestinal
-  epithelial reprogramming after damage indirectly by cleaving diffusible factor(s) such as
-  the matricellular protein PERIOSTIN"].
+  study, but Fig. 8c is a **human-on-human in vitro digestion**: [source: PMID:34795242 "Co-incubation of human POSTN with MMP17 led to several POSTN fragments indicating MMP17 is able to cleave POSTN"], legend [source: PMID:34795242 "In vitro digestion experiment with human recombinant proteins showing POSTN fragments when in contact with MMP17 catalytic domain."] Nine cleavage sites by
+  MS, all conserved between mouse and human. In *mouse* muscle, [source: PMID:34795242 "we found a decrease in POSTN fragments in KO muscle samples, suggesting that cleavage of POSTN also occurs in vivo and it is impaired in KO intestines"]. The organoid rescue shows catalysis is
+  required: [source: PMID:34795242 "these findings highlight that the enzymatic activity of MMP17 is necessary for the reparative growth of intestinal epithelium"]. The downstream claim is explicitly
+  hypothetical in the authors' own words: [source: PMID:34795242 "we propose that MMP17 affects intestinal epithelial reprogramming after damage indirectly by cleaving diffusible factor(s) such as the matricellular protein PERIOSTIN"].
 - **PMID:22262494** (Host 2012, Int J Cancer; abstract only). Human MT4-MMP active-site
-  mutant in cancer cells: ["Through site directed mutagenesis MT4-MMP has been inactivated
-  in cancer cells through Glutamic acid 249 substitution by Alanine in the active site."]
+  mutant in cancer cells: [source: PMID:22262494 "Through site directed mutagenesis MT4-MMP has been inactivated in cancer cells through Glutamic acid 249 substitution by Alanine in the active site."]
   Glu249 is exactly the `ACT_SITE` UniProt records, an independent confirmation that the
   catalytic machinery is real and used. The angiogenic switch and lung colonisation were
-  abolished by the mutation ["All these effects were abrogated upon MT4-MMP inactivation."]
+  abolished by the mutation [source: PMID:22262494 "All these effects were abrogated upon MT4-MMP inactivation."]
   The tumour assays themselves were xenografts in Rag1-deficient mice.
 
 ### Rodent and other species (flagged as such everywhere in the review)
 
-- **PMID:10799478** (English 2000, JBC; abstract only). **Mouse** MT4-MMP. ["Mouse MT4-MMP
-  (mMT4-MMP) expressed in COS-7 cells is located at the cell surface but does not show
-  ability to activate pro-MMP2."] and ["The recombinant mMT4-MMP catalytic domain was also
-  unable to activate pro-MMP2 and was very poor at hydrolyzing components of the
-  extracellular matrix with the exception of fibrinogen and fibrin."] TNFα-convertase
+- **PMID:10799478** (English 2000, JBC; abstract only). **Mouse** MT4-MMP. [source: PMID:10799478 "Mouse MT4-MMP (mMT4-MMP) expressed in COS-7 cells is located at the cell surface but does not show ability to activate pro-MMP2."] and [source: PMID:10799478 "The recombinant mMT4-MMP catalytic domain was also unable to activate pro-MMP2 and was very poor at hydrolyzing components of the extracellular matrix with the exception of fibrinogen and fibrin."] TNFα-convertase
   activity on peptide, GST-pro-TNFα fusion and in co-transfected COS-7 cells. Inhibited by
   TIMP-1, -2 and -3.
 - **PMID:25963716** (Martín-Alonso 2015, Circ Res; abstract only). **Mouse** Mmp17 knockout:
-  ["We also showed that Mmp17-mediated osteopontin cleavage regulated vascular smooth muscle
-  cell maturation via c-Jun N-terminal kinase signaling during aorta wall development."]
-  The human link is genetic, not functional: ["Screening of patients with inherited
-  thoracic aortic aneurysms and dissections identified a missense mutation (R373H) in the
-  MMP17 gene that prevented the expression of the protease in human transfected cells."]
+  [source: PMID:25963716 "We also showed that Mmp17-mediated osteopontin cleavage regulated vascular smooth muscle cell maturation via c-Jun N-terminal kinase signaling during aorta wall development."]
+  The human link is genetic, not functional: [source: PMID:25963716 "Screening of patients with inherited thoracic aortic aneurysms and dissections identified a missense mutation (R373H) in the MMP17 gene that prevented the expression of the protease in human transfected cells."]
 - **PMID:15780640** (Patwari 2005, Osteoarthritis Cartilage; abstract only). **Bovine**
-  cartilage explants. ["IL-1 treatment caused a major increase in MT4-MMP abundance in the
-  tissue and medium."] Mannosamine (a GPI-synthesis inhibitor) blocked aggrecanolysis,
+  cartilage explants. [source: PMID:15780640 "IL-1 treatment caused a major increase in MT4-MMP abundance in the tissue and medium."] Mannosamine (a GPI-synthesis inhibitor) blocked aggrecanolysis,
   the MT4-MMP rise and ADAMTS4 p68→p53 conversion together, so the inference that MT4-MMP
   processes ADAMTS4 rests on a pharmacological block of GPI anchoring, not on a direct
   assay. Not strong enough to support a peptidase-activator annotation.
@@ -114,19 +86,12 @@ whole primary literature on MT4-MMP.
 
 - **PMID:8640782** (Puente 1996, Cancer Res; abstract only). The cloning paper, and the
   source of three TAS rows. It is a cDNA paper with **no enzyme assay**. It supports a
-  domain-level statement ["The predicted amino acid sequence displays a similar domain
-  organization as the remaining MMPs, including a prodomain with the activation locus, the
-  zinc-binding site, and the hemopexin domain."] Its only functional content is an explicit
-  hypothesis: ["The expression of MT4-MMP in leukocytes together with its putative membrane
-  localization suggest that this enzyme could be involved in the activation of
-  membrane-bound precursors of growth factors or inflammatory mediators such as tumor
-  necrosis factor-alpha."] Note also that the transcript it reported was later shown to be
-  a non-productive minor transcript (PMID:10471807: ["The minor one corresponded to the cDNA
-  reported by Puente et al. and failed to express protein"]); it is UniProt isoform
+  domain-level statement [source: PMID:8640782 "The predicted amino acid sequence displays a similar domain organization as the remaining MMPs, including a prodomain with the activation locus, the zinc-binding site, and the hemopexin domain."] Its only functional content is an explicit
+  hypothesis: [source: PMID:8640782 "The expression of MT4-MMP in leukocytes together with its putative membrane localization suggest that this enzyme could be involved in the activation of membrane-bound precursors of growth factors or inflammatory mediators such as tumor necrosis factor-alpha."] Note also that the transcript it reported was later shown to be
+  a non-productive minor transcript (PMID:10471807: [source: PMID:10471807 "The minor one corresponded to the cDNA reported by Puente et al. and failed to express protein"]); it is UniProt isoform
   Q9ULZ9-2 "Short (Puente)".
 - **PMID:14645246** (Rozanov 2004, JBC; abstract only). An **MT1-MMP** paper, and the source
-  of two MMP17 TAS rows. It does mention this protein: ["Similar to MT1-MMP, the
-  metalloproteinases MT2-MMP, MT3-MMP and MT4-MMP also degrade LRP."] That author statement
+  of two MMP17 TAS rows. It does mention this protein: [source: PMID:14645246 "Similar to MT1-MMP, the metalloproteinases MT2-MMP, MT3-MMP and MT4-MMP also degrade LRP."] That author statement
   supports `involved_in` proteolysis. It does not support an aminopeptidase activity —
   everything the paper reports is endoproteolysis of the LRP-515 subunit.
 - **PMID:25320013** (Paye 2014, Cancer Res; abstract only). MT4-MMP associates with EGFR and
@@ -136,8 +101,7 @@ whole primary literature on MT4-MMP.
   abstract supplied), so the nature of the concern is unknown. No annotation in this review
   rests on this paper, and no receptor-binding term is proposed from it.
 - **PMID:10471807** (Kajita 1999, FEBS Lett; abstract only). Identifies the real major
-  transcript: ["the other is the major transcript that has an extended open reading frame
-  and expressed 67 and 71 kDa translation products"].
+  transcript: [source: PMID:10471807 "the other is the major transcript that has an extended open reading frame and expressed 67 and 71 kDa translation products"].
 
 ## The gelatin / progelatinase-A contradiction
 

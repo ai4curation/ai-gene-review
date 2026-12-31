@@ -56,14 +56,10 @@ although mono-orientation is the headline finding of the paper MGI curated.
 
 **PMID:25533956** (Kim et al. 2015, *Nature*). `full_text_available: false`, so everything
 below is from the abstract and from later papers that restate it.
-[PMID:25533956 "Here we have identified in mouse a meiosis-specific kinetochore factor that we
-termed MEIKIN, which functions in meiosis I but not in meiosis II or mitosis."]
-[PMID:25533956 "MEIKIN plays a crucial role in both mono-orientation and centromeric cohesion
-protection, partly by stabilizing the localization of the cohesin protector shugoshin."]
-[PMID:25533956 "These functions are mediated mainly by the activity of Polo-like kinase PLK1,
-which is enriched to kinetochores in a MEIKIN-dependent manner."]
-[PMID:25533956 "Our integrative analysis indicates that the long-awaited key regulator of
-meiotic kinetochore function is Meikin, which is conserved from yeasts to humans."]
+[source: PMID:25533956 "Here we have identified in mouse a meiosis-specific kinetochore factor that we termed MEIKIN, which functions in meiosis I but not in meiosis II or mitosis."]
+[source: PMID:25533956 "MEIKIN plays a crucial role in both mono-orientation and centromeric cohesion protection, partly by stabilizing the localization of the cohesin protector shugoshin."]
+[source: PMID:25533956 "These functions are mediated mainly by the activity of Polo-like kinase PLK1, which is enriched to kinetochores in a MEIKIN-dependent manner."]
+[source: PMID:25533956 "Our integrative analysis indicates that the long-awaited key regulator of meiotic kinetochore function is Meikin, which is conserved from yeasts to humans."]
 
 **A 2018 Author Correction exists** (PMID:30275477, *Nature* 563:E23). The cached record is
 abstract-level and does not state what was corrected, so nothing is inferred from it here; it
@@ -80,32 +76,21 @@ substantial part of it is done on the **human** protein in human cells, and none
 reached GOA.
 
 - Human protein, human cells, kinetochore localisation:
-  [PMID:34331869 "ectopically-expressed mNeonGreen-tagged hMeikin localized to kinetochores
-  during both interphase and mitosis in mitotically-dividing human HeLa cells (Figure 1A)."]
+  [source: PMID:34331869 "ectopically-expressed mNeonGreen-tagged hMeikin localized to kinetochores during both interphase and mitosis in mitotically-dividing human HeLa cells (Figure 1A)."]
 - The localisation determinant, in human numbering:
-  [PMID:34331869 "we identified a Meikin C-terminal domain (amino acids 328-373) that is both
-  necessary and sufficient for kinetochore localization when expressed ectopically in HeLa
-  cells (Figure 2A)."]
+  [source: PMID:34331869 "we identified a Meikin C-terminal domain (amino acids 328-373) that is both necessary and sufficient for kinetochore localization when expressed ectopically in HeLa cells (Figure 2A)."]
 - Direct CENP-C binding by recombinant human protein:
-  [PMID:34331869 "the Meikin C-terminal region was sufficient to bind to CENP-C directly in
-  vitro (Figure 2C)."] and [PMID:34331869 "Meikin also co-localizes with CENP-C to the inner
-  kinetochore (Figure S2B)."]
+  [source: PMID:34331869 "the Meikin C-terminal region was sufficient to bind to CENP-C directly in vitro (Figure 2C)."] and [source: PMID:34331869 "Meikin also co-localizes with CENP-C to the inner kinetochore (Figure S2B)."]
 - Both partners recovered from human cells:
-  [PMID:34331869 "immunoprecipitation of ectopically-expressed Meikin from HeLa cells arrested
-  in mitosis isolated both CENP-C and Plk1 (Figure S2A; Table S1)."]
+  [source: PMID:34331869 "immunoprecipitation of ectopically-expressed Meikin from HeLa cells arrested in mitosis isolated both CENP-C and Plk1 (Figure S2A; Table S1)."]
 - The adaptor function, assayed in human cells:
-  [PMID:34331869 "ectopic Meikin expression in HeLa cells results in increased Plk1
-  localization to mitotic kinetochores and the corresponding increased phosphorylation of
-  Plk1-dependent kinetochore substrates (Figure S3B-C)."] and the authors' summary,
-  [PMID:34331869 "Meikin acts as a targeting subunit for Plk1 to recruit Plk1 to meiotic
-  kinetochores, where it can then phosphorylate downstream targets."]
+  [source: PMID:34331869 "ectopic Meikin expression in HeLa cells results in increased Plk1 localization to mitotic kinetochores and the corresponding increased phosphorylation of Plk1-dependent kinetochore substrates (Figure S3B-C)."] and the authors' summary,
+  [source: PMID:34331869 "Meikin acts as a targeting subunit for Plk1 to recruit Plk1 to meiotic kinetochores, where it can then phosphorylate downstream targets."]
 - Separase cleavage, mapped on the human sequence:
-  [PMID:34331869 "Human Meikin contains one conserved ExxR sequence (Figure 1F)."] The paper's
+  [source: PMID:34331869 "Human Meikin contains one conserved ExxR sequence (Figure 1F)."] The paper's
   fragments are N-Meikin 1-154 and C-Meikin 155-373.
 - PLK1 docking sites, in human numbering:
-  [PMID:34331869 "Human Meikin contains three S-[pT/pS]-P (STP) motifs (T251, T264, T276),
-  which provide potential docking sites for Plk1 (Elia et al., 2003), and which have been
-  implicated previously in Plk1 binding (Kim et al., 2015a)."]
+  [source: PMID:34331869 "Human Meikin contains three S-[pT/pS]-P (STP) motifs (T251, T264, T276), which provide potential docking sites for Plk1 (Elia et al., 2003), and which have been implicated previously in Plk1 binding (Kim et al., 2015a)."]
 
 **Every one of those residue numbers was checked against this entry's own sequence** (373 aa
 from the SQ line): position 149 is Ser (the P6 site the paper names), 151-154 is `ELFR`, an
@@ -119,8 +104,7 @@ to the 434-residue mouse protein.
 Caveats a curator must keep in view: the human work is **ectopic expression of a
 meiosis-specific protein in mitotically dividing HeLa cells**, which the authors themselves
 call non-physiological for the overexpression arrest phenotype
-([PMID:34331869 "This overexpression phenotype is inherently non-physiological as it occurs in
-mitotic cells that normally do not express Meikin."]). The clean part is the biochemistry
+([source: PMID:34331869 "This overexpression phenotype is inherently non-physiological as it occurs in mitotic cells that normally do not express Meikin."]). The clean part is the biochemistry
 (recombinant human C-terminus binds CENP-C directly) and the localisation; the loss-of-function
 evidence for PLK1 recruitment is mouse, not human. The oocyte experiments in the same paper use
 murine Meikin.
@@ -128,36 +112,21 @@ murine Meikin.
 ### Mechanism in fission yeast (Moa1)
 
 - **PMID:28497540** (Miyazaki et al. 2017, *Genes Cells*; abstract only):
-  [PMID:28497540 "Here, we show that fission yeast Moa1 (meikin), which associates stably with
-  CENP-C during meiosis I, recruits Plo1 (polo-like kinase) to the kinetochores and
-  phosphorylates Spc7 (KNL1) to accumulate Bub1."]
+  [source: PMID:28497540 "Here, we show that fission yeast Moa1 (meikin), which associates stably with CENP-C during meiosis I, recruits Plo1 (polo-like kinase) to the kinetochores and phosphorylates Spc7 (KNL1) to accumulate Bub1."]
 - **PMID:29196561** (Miyazaki et al. 2017, *CSH Symp Quant Biol*; a symposium review, abstract
-  only): [PMID:29196561 "Moa1, which associates stably with CENP-C during meiosis I, recruits
-  Plo1 (polo-like kinase) to the kinetochores and phosphorylates Spc7 (KNL1), inducing the
-  persistent accumulation of Bub1 at kinetochores."]
+  only): [source: PMID:29196561 "Moa1, which associates stably with CENP-C during meiosis I, recruits Plo1 (polo-like kinase) to the kinetochores and phosphorylates Spc7 (KNL1), inducing the persistent accumulation of Bub1 at kinetochores."]
 - **PMID:33888556** (Ma et al. 2021, *Genes Dev*; full text): Moa1-Plo1 phosphorylates Rec8 at
-  S450, and [PMID:33888556 "The phosphorylation of Rec8 by Moa1-Plo1 potentiates the activity
-  of PP2A associated with Sgo1."] A 2021 erratum exists (PMID:34210806); the cached record does
+  S450, and [source: PMID:33888556 "The phosphorylation of Rec8 by Moa1-Plo1 potentiates the activity of PP2A associated with Sgo1."] A 2021 erratum exists (PMID:34210806); the cached record does
   not say what it corrects.
 - **PMID:38448160** (Liu et al. 2024, *Life Sci Alliance*; full text): separates the two halves
-  of meikin function genetically - [PMID:38448160 "The non-phosphorylatable mutations at these
-  sites showed specific defects in mono-orientation."] Its introduction states the division of
-  labour plainly: [PMID:38448160 "Mono-orientation is established by cohesion of the core
-  centromere, whereas cohesion protection acts at the pericentromere."] This is the paper
+  of meikin function genetically - [source: PMID:38448160 "The non-phosphorylatable mutations at these sites showed specific defects in mono-orientation."] Its introduction states the division of
+  labour plainly: [source: PMID:38448160 "Mono-orientation is established by cohesion of the core centromere, whereas cohesion protection acts at the pericentromere."] This is the paper
   PomBase used for moa1's `GO:0031619` row.
 
 ### Budding yeast (Spo13)
 
-- **PMID:15620644** (Lee, Kiburz & Amon 2004, *Curr Biol*; abstract only): [PMID:15620644 "In
-  cells lacking SPO13, cohesin, which is the protein complex that holds sister chromatids
-  together, is not protected from removal around kinetochores during meiosis I but is instead
-  lost along the entire length of the chromosomes."] and [PMID:15620644 "We furthermore find
-  that Spo13 promotes sister kinetochore coorientation by maintaining the monopolin complex at
-  kinetochores."]
-- **PMID:15620645** (Katis et al. 2004, *Curr Biol*; abstract only): [PMID:15620645 "Spo13, a
-  centromere-associated protein produced exclusively during meiosis I, is required to prevent
-  sister kinetochore biorientation by facilitating the recruitment of the monopolin complex to
-  kinetochores."] Monopolin (Mam1, Lrs4, Csm1) is a budding-yeast complex with no vertebrate
+- **PMID:15620644** (Lee, Kiburz & Amon 2004, *Curr Biol*; abstract only): [source: PMID:15620644 "In cells lacking SPO13, cohesin, which is the protein complex that holds sister chromatids together, is not protected from removal around kinetochores during meiosis I but is instead lost along the entire length of the chromosomes."] and [source: PMID:15620644 "We furthermore find that Spo13 promotes sister kinetochore coorientation by maintaining the monopolin complex at kinetochores."]
+- **PMID:15620645** (Katis et al. 2004, *Curr Biol*; abstract only): [source: PMID:15620645 "Spo13, a centromere-associated protein produced exclusively during meiosis I, is required to prevent sister kinetochore biorientation by facilitating the recruitment of the monopolin complex to kinetochores."] Monopolin (Mam1, Lrs4, Csm1) is a budding-yeast complex with no vertebrate
   counterpart; this mechanism does **not** transfer to MEIKIN (see the Affinage defects below).
 - **PMID:12101124** (Shonn, McCarroll & Murray 2002, *Genes Dev*; full text): co-overexpression
   of Spo13 with Rec8, but not with mitotic Scc1/Mcd1, blocks sister separation in mitotic
@@ -175,16 +144,11 @@ murine Meikin.
 
 ### Mouse oocytes, later work
 
-- **PMID:39093409** (Fan et al. 2024, *Histochem Cell Biol*; abstract only): [PMID:39093409
-  "MEIKIN is a germ cell-specific protein that can regulate the mono-orientation of sister
-  chromatids and the protection of the centromeric cohesin complex during meiosis I."] Reports
+- **PMID:39093409** (Fan et al. 2024, *Histochem Cell Biol*; abstract only): [source: PMID:39093409 "MEIKIN is a germ cell-specific protein that can regulate the mono-orientation of sister chromatids and the protection of the centromeric cohesin complex during meiosis I."] Reports
   that suppressing MEIKIN degradation in mouse oocytes causes chromosome misalignment and MI
   arrest through a spindle-assembly-checkpoint-independent route. Mouse only.
 - **PMID:41223273** (2025, *Sci Adv*, "Substrate recognition by human separase"; full text):
-  mentions MEIKIN only in passing - [PMID:41223273 "This conserved positive patch on separase
-  explains how negatively charged residues usually conserved at the P7 and the P6 substrate
-  positions are recognized and how phosphorylation at the P6 position stimulates cleavage of
-  SCC1 in budding yeast (18, 19, 23) and likely the human kinetochore protein Meikin (37)."]
+  mentions MEIKIN only in passing - [source: PMID:41223273 "This conserved positive patch on separase explains how negatively charged residues usually conserved at the P7 and the P6 substrate positions are recognized and how phosphorylation at the P6 position stimulates cleavage of SCC1 in budding yeast (18, 19, 23) and likely the human kinetochore protein Meikin (37)."]
   It corroborates the human S149 P6 mechanism but assays no MEIKIN; not used to support any row.
 
 ## Term choices, and the ones that were checked and rejected

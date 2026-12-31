@@ -33,16 +33,10 @@ This is the single fact that governs most of the verdicts. **CRAG is a short spl
 variant of this same gene**, and almost every experiment that GOA's ISO rows rest on was
 done on CRAG, not on the full-length protein.
 
-- CRAG was cloned from a **mouse** brain cDNA library: [PMID:16461359 "Based on this
-  information, we cloned a novel gene encoding a GTPase from the mouse brain cDNA
-  library"], as a CRMP5/CRAM-associated protein purified from developing **rat** brain.
-  It is 369 aa in that paper: [PMID:16461359 "The full-length CRAG cDNA presents an open
-  reading frame of 369 amino acid residues containing a glutamine-rich domain at the NH2
-  terminus, a Ras homology domain in the middle, and an NLS at the COOH terminus"].
+- CRAG was cloned from a **mouse** brain cDNA library: [source: PMID:16461359 "Based on this information, we cloned a novel gene encoding a GTPase from the mouse brain cDNA library"], as a CRMP5/CRAM-associated protein purified from developing **rat** brain.
+  It is 369 aa in that paper: [source: PMID:16461359 "The full-length CRAG cDNA presents an open reading frame of 369 amino acid residues containing a glutamine-rich domain at the NH2 terminus, a Ras homology domain in the middle, and an NLS at the COOH terminus"].
 - The relationship to the full-length protein is stated explicitly:
-  [PMID:21832068 "CRAG is an alternative splicing variant of centaurin-γ3/AGAP3, and the
-  regions common to CRAG and centaurin-γ3 are the GTPase domain and the nuclear
-  localization signal (NLS)."] The PH, Arf-GAP and ankyrin domains are absent from CRAG.
+  [source: PMID:21832068 "CRAG is an alternative splicing variant of centaurin-γ3/AGAP3, and the regions common to CRAG and centaurin-γ3 are the GTPase domain and the nuclear localization signal (NLS)."] The PH, Arf-GAP and ankyrin domains are absent from CRAG.
 - Human isoforms 3 and 6 are the CRAG-shaped forms: `VSP_018536` replaces 341..360 with
   `ICATVSNFSSTKRPFQLLPN` and `VSP_018537` deletes 361..875, so isoform 3 stops at 360 aa
   just past the GLD with a variant C-terminus, and isoform 6 is the same plus
@@ -54,11 +48,7 @@ done on CRAG, not on the full-length protein.
   a basic `TKRPF` stretch, but no one has tested it. Recorded as a knowledge gap and a
   suggested experiment, not asserted.
 - The functional split is explicit and experimentally demonstrated, not inferred:
-  [PMID:21832068 "Here we report that CRAG, but not centaurin-γ3, induces transcriptional
-  activation of c-Fos-dependent activator protein-1 (AP-1) via serum response factor
-  (SRF)."] and [PMID:21832068 "As shown in Fig. 3 A , CRAG was found to induce SRF
-  activity; however, no significant activation of SRF was observed in cells expressing
-  centaurin-γ3 (G3) or the centaurin-γ2 short variant (G2-s)."] So at least one activity
+  [source: PMID:21832068 "Here we report that CRAG, but not centaurin-γ3, induces transcriptional activation of c-Fos-dependent activator protein-1 (AP-1) via serum response factor (SRF)."] and [source: PMID:21832068 "As shown in Fig. 3 A , CRAG was found to induce SRF activity; however, no significant activation of SRF was observed in cells expressing centaurin-γ3 (G3) or the centaurin-γ2 short variant (G2-s)."] So at least one activity
   of the short form is *absent* from the full-length protein. GOA records the ISO rows on
   the gene product with no `isoform:` qualifier; GO has no row that distinguishes them.
 
@@ -126,9 +116,7 @@ check whose query is first shown capable of returning a positive.
   170,966 descendant-inclusive), so the negative on Q96P47 is a real absence and not a
   malformed query.
 - Evidence on the gene: CRAG promotes nuclear translocation of expanded polyQ in an
-  NLS-dependent way, and knocking it down blocks it — [PMID:16461359 "Statistical
-  analysis indicated that siRNA-mediated CRAG depletion blocked the nuclear translocation
-  of Q69 in DRG neurons"]. The qualifier mirrors the donor's
+  NLS-dependent way, and knocking it down blocks it — [source: PMID:16461359 "Statistical analysis indicated that siRNA-mediated CRAG depletion blocked the nuclear translocation of Q69 in DRG neurons"]. The qualifier mirrors the donor's
   `acts_upstream_of_or_within`, so the row claims no more than MGI's does.
 
 ## GO:0016605 PML body — the other gap
@@ -139,18 +127,12 @@ known for happens, and UniProt curates it on the human entry:
 `Note=In cells upon oxidative stress or in brains of Machado-Joseph disease patients,
 translocates to PML nuclear bodies.` The evidence:
 
-- [PMID:16461359 "Merged images demonstrated the colocalization of endogenous CRAG and
-  PML bodies with an enlarged ring-like structure in a UV- stimulated dorsal root
-  ganglion (DRG) neuron"] (rodent) and [PMID:16461359 "A coimmunoprecipitation assay
-  demonstrated that endogenous CRAG associated with PML in UV-stimulated neurons"].
-- GTPase activity is required for it: [PMID:16461359 "Statistical analysis indicated that
-  GTPase activity was essential for colocalization of GFP-CRAG with PML."]
+- [source: PMID:16461359 "Merged images demonstrated the colocalization of endogenous CRAG and PML bodies with an enlarged ring-like structure in a UV- stimulated dorsal root ganglion (DRG) neuron"] (rodent) and [source: PMID:16461359 "A coimmunoprecipitation assay demonstrated that endogenous CRAG associated with PML in UV-stimulated neurons"].
+- GTPase activity is required for it: [source: PMID:16461359 "Statistical analysis indicated that GTPase activity was essential for colocalization of GFP-CRAG with PML."]
 - The 2019 paper's title is itself the claim: "Critical role of CRAG, a splicing variant
   of centaurin-γ3/AGAP3, in ELK1-dependent SRF activation at PML bodies", and
-  [PMID:31882856 "Furthermore, CRAG and ELK1 interact with promyelocytic leukaemia bodies
-  through SUMO-interacting motifs, which is required for SRF activation."]
-- Human tissue: [PMID:16461359 "we examined subcellular localization of CRAG in the
-  brains of Machado-Joseph disease (MJD) patients and detected specific CRAG inclusion"].
+  [source: PMID:31882856 "Furthermore, CRAG and ELK1 interact with promyelocytic leukaemia bodies through SUMO-interacting motifs, which is required for SRF activation."]
+- Human tissue: [source: PMID:16461359 "we examined subcellular localization of CRAG in the brains of Machado-Joseph disease (MJD) patients and detected specific CRAG inclusion"].
 
 Added as a NEW **ISS** row with donor `UniProtKB:Q8VHH5`. The donor does not carry the
 term, which under the settled repo convention is exactly what ISS (ECO:0000250) is for —
@@ -165,8 +147,7 @@ GO:0016605 is a descendant of GO:0005634 (QuickGO ancestors of GO:0016605 includ
 GO:0005634, GO:0005654, GO:0016604), so TOO_GENERAL would be formally available. It is
 wrong here. The nucleus is not a "which membrane?" term: for this protein the *entry into*
 the nucleus is the regulated event and the claim with content. The NLS mutant stays out
-of it — [PMID:16461359 "These results demonstrated that NLS, but not GTPase activity, was
-required for nuclear translocation and NI formation by CRAG."] — and the GTPase mutant
+of it — [source: PMID:16461359 "These results demonstrated that NLS, but not GTPase activity, was required for nuclear translocation and NI formation by CRAG."] — and the GTPase mutant
 enters but fails to reach PML. The nucleus is also not one of the five root organelle
 terms `projects/ORGANELLES.md` governs (that policy explicitly leaves the nucleus out).
 
@@ -179,8 +160,7 @@ QuickGO ancestors of GO:0014069 are GO:0030054, GO:0043226, GO:0045202, GO:00987
 GO:0098984, GO:0032279, GO:0099572; of GO:0098978 are GO:0030054, GO:0045202) and GO:0071944 (a
 direct child of GO:0110165). **None of them is a cytoplasm descendant**, so nothing
 entails the cytoplasm rows and TOO_GENERAL is not earned. The rows are true —
-[PMID:16461359 "Immunohistochemical analysis revealed a diffuse cytoplasmic distribution
-of CRAG in rat hippocampal neurons at rest"], and the entry's `CC SUBCELLULAR LOCATION`
+[source: PMID:16461359 "Immunohistochemical analysis revealed a diffuse cytoplasmic distribution of CRAG in rat hippocampal neurons at rest"], and the entry's `CC SUBCELLULAR LOCATION`
 is `Cytoplasm {ECO:0000269|PubMed:16461359}` — and non-core, which is what the policy
 prescribes. Propagated rows are never MODIFY under that policy anyway.
 
@@ -219,20 +199,12 @@ that if the preferred fix is to re-code at source instead, the same request goes
 No deletion is requested.
 
 The underlying biology, **rat primary neuronal culture, not human**:
-[PMID:23904596 "AGAP3 contains multiple signaling domains, a GTPase-like domain, a
-pleckstrin homology domain, and an ArfGAP domain, and exists as a component of the NMDA
-receptor complex."]; [PMID:23904596 "we found that AGAP3 regulates NMDA
-receptor-mediated Ras/ERK and Arf6 signaling pathways during chemically induced LTP in
-rat primary neuronal cultures"]; [PMID:23904596 "Finally, knocking down AGAP3 expression
-leads to occlusion of AMPA receptor trafficking during chemically induced LTP."] Only the
+[source: PMID:23904596 "AGAP3 contains multiple signaling domains, a GTPase-like domain, a pleckstrin homology domain, and an ArfGAP domain, and exists as a component of the NMDA receptor complex."]; [source: PMID:23904596 "we found that AGAP3 regulates NMDA receptor-mediated Ras/ERK and Arf6 signaling pathways during chemically induced LTP in rat primary neuronal cultures"]; [source: PMID:23904596 "Finally, knocking down AGAP3 expression leads to occlusion of AMPA receptor trafficking during chemically induced LTP."] Only the
 abstract is cached (`full_text_available: false`, PMC3728681 not released to the PMC OA
 service), so no figure- or methods-level claim is made from it, and a `full_text_request`
 is attached where it matters.
 
-Independent corroboration that this is the conserved role: [PMID:37749596 "Comparison
-across species revealed that ArfGAP with a GTPase domain, an ankyrin repeat and PH
-domain 3 (Agap3) was the only gene being upregulated in both, suggesting a potentially
-conserved role for Agap3"] (hippocampal novelty response, mouse and rat) — expression
+Independent corroboration that this is the conserved role: [source: PMID:37749596 "Comparison across species revealed that ArfGAP with a GTPase domain, an ankyrin repeat and PH domain 3 (Agap3) was the only gene being upregulated in both, suggesting a potentially conserved role for Agap3"] (hippocampal novelty response, mouse and rat) — expression
 data, cited as context only, never as support for a CC or MF row.
 
 ## The GTPase rows and the pseudoGTPase problem — the biggest surprise
@@ -241,24 +213,15 @@ GO:0003924 is on the gene three times (IBA, InterPro IEA, ISO) and GO:0005525 on
 activity is real but the term names only part of it.
 
 - Direct measurement exists, on the mouse protein: the MGI IDA row, and in the paper
-  [PMID:16461359 "An in vitro GTPase assay demonstrated that coexpression with Q69 but
-  not Q12 activated CRAG GTPase, and this activation was blocked by the treatment of ROS
-  scavenger Radicut"]. UniProt's curated `CC ACTIVITY REGULATION` says `GTPase activity
+  [source: PMID:16461359 "An in vitro GTPase assay demonstrated that coexpression with Q69 but not Q12 activated CRAG GTPase, and this activation was blocked by the treatment of ROS scavenger Radicut"]. UniProt's curated `CC ACTIVITY REGULATION` says `GTPase activity
   is stimulated by oxidative stress. {ECO:0000269|PubMed:16461359}`.
-- Family-level measurement: [PMID:12640130 "GTPase assays demonstrate that GGAPs have
-  high GTPase activity through direct intramolecular interaction of the N-terminal G
-  domain and the C-terminal GAP domain."] and [PMID:12640130 "In the absence of the GAP
-  domain, the N-terminal G domain has very low activity"] — the GLD and the ArfGAP domain
+- Family-level measurement: [source: PMID:12640130 "GTPase assays demonstrate that GGAPs have high GTPase activity through direct intramolecular interaction of the N-terminal G domain and the C-terminal GAP domain."] and [source: PMID:12640130 "In the absence of the GAP domain, the N-terminal G domain has very low activity"] — the GLD and the ArfGAP domain
   regulate each other intramolecularly, which also explains why the CRAG variant, which
   has no ArfGAP domain, needs a conformational trigger.
 - **But the GLD is a class-iii pseudoGTPase.** For the paralogue CENTG1/AGAP2 the G4
-  motif is degenerate: [PMID:17037982 "For CENTG1 GLD, the equivalent of the NKXD motif
-  is TQDR ( Figure 1 B)."], and the consequence is measured:
-  [PMID:17037982 "CENTG1 GLD actively catalyses the hydrolysis of GTP, ATP, UTP and CTP (
-  Figure 4 A)."] with kcat 16–29 min⁻¹. A 2020 review puts the whole subgroup, AGAP3
-  named, in that class: [PMID:32893973 "The centaurin-γ GTPase domains contain multiple
-  sequence divergences in their G2, G3, G4 and G5 motifs [80], and biochemical studies
-  have found that the centaurin-γ group harbor very low nucleotide selectivity."].
+  motif is degenerate: [source: PMID:17037982 "For CENTG1 GLD, the equivalent of the NKXD motif is TQDR ( Figure 1 B)."], and the consequence is measured:
+  [source: PMID:17037982 "CENTG1 GLD actively catalyses the hydrolysis of GTP, ATP, UTP and CTP ( Figure 4 A)."] with kcat 16–29 min⁻¹. A 2020 review puts the whole subgroup, AGAP3
+  named, in that class: [source: PMID:32893973 "The centaurin-γ GTPase domains contain multiple sequence divergences in their G2, G3, G4 and G5 motifs [80], and biochemical studies have found that the centaurin-γ group harbor very low nucleotide selectivity."].
 - **AGAP3 shares the degeneration.** The residues UniProt annotates as the third GTP
   `BINDING` site, 198..201, read `TQDA` in the displayed sequence (extracted from the `SQ`
   block: residues 196–203 are `VGTQDAIS`). Same T-Q-D as CENTG1's TQDR, differing only at
@@ -283,9 +246,7 @@ ribosylation factor family (Potential).` What supports it:
 
 - A complete, canonical ArfGAP module: `DOMAIN 626..746 Arf-GAP` with the `C4-type
   ZN_FING 641..664` and the PROSITE `PS50115 ARFGAP` profile match.
-- Demonstrated Arf-GAP activity in the subgroup, in vivo: [PMID:18003747 "AGAP1 is unique
-  among the AZAPs in its specificity for Arf1, and this activity is dependent on its
-  NH(2)-terminal GTPase-like domain."]
+- Demonstrated Arf-GAP activity in the subgroup, in vivo: [source: PMID:18003747 "AGAP1 is unique among the AZAPs in its specificity for Arf1, and this activity is dependent on its NH(2)-terminal GTPase-like domain."]
 - Two cell-biological studies that put AGAP3 upstream of ARF6: PMID:23904596 (above), and
   PMID:38071109, whose title is "HUNK inhibits cargo uptake and lysosomal traffic in the
   caveolar pathway via the AGAP3/ARF6." Only the title and author block are in the cache
@@ -320,12 +281,9 @@ was read, which is what licenses arguing with them at all.
 
 **GO:0031593 polyubiquitin modification-dependent protein binding.** What the paper shows
 is that CRAG binds *expanded polyQ* and that ubiquitination follows:
-[PMID:16461359 "An immunoprecipitation assay also demonstrated that CRAG interacted with
-GFP-Q69 but not -Q12"]; the association is **ROS**-dependent, not ubiquitin-dependent
-([PMID:16461359 "A coimmunoprecipitation assay also indicated that Radicut blocked the
-association of CRAG with Q69 in a Radicut dose–dependent manner"]); and CRAG then
-*increases* the substrate's ubiquitination ([PMID:16461359 "As shown in Fig. 4 h, the
-ubiquitinated Q69 significantly increased by CRAG expression."]). The dependence runs the
+[source: PMID:16461359 "An immunoprecipitation assay also demonstrated that CRAG interacted with GFP-Q69 but not -Q12"]; the association is **ROS**-dependent, not ubiquitin-dependent
+([source: PMID:16461359 "A coimmunoprecipitation assay also indicated that Radicut blocked the association of CRAG with Q69 in a Radicut dose–dependent manner"]); and CRAG then
+*increases* the substrate's ubiquitination ([source: PMID:16461359 "As shown in Fig. 4 h, the ubiquitinated Q69 significantly increased by CRAG expression."]). The dependence runs the
 other way round from what the term asserts. MARK_AS_OVER_ANNOTATED, with a `WRONG_TERM`
 query to MGI. A candidate replacement exists in principle (a misfolded-protein-binding
 term), but the binding partner here is a specific expanded-polyQ protein, not a generic
@@ -407,11 +365,8 @@ protein. Four defects, all filed as structured `source_defects` on that referenc
 
 Minor, not filed: the partner list `ELK1, CLASP2, CLIP2, BRAF, SRRM2` mixes species
 without saying so — CLASP2/CLIP2 come from mouse 3T3-L1 adipocyte proteomics
-([PMID:28550165 "The GTPase-activating proteins AGAP1 and AGAP3 were also enriched in the
-CLASP2 interactome, although subsequent AGAP3 and CLIP2 interactome analysis suggests a
-preference of AGAP3 for CLIP2."]), and the SRRM2 relation is regulatory, not a physical
-interaction ([PMID:42189682 "Human induced pluripotent stem cell (iPSC)-derived neurons
-deficient in SRRM2 display conserved AGAP3 splicing defects."]). PMID:28550165's own row
+([source: PMID:28550165 "The GTPase-activating proteins AGAP1 and AGAP3 were also enriched in the CLASP2 interactome, although subsequent AGAP3 and CLIP2 interactome analysis suggests a preference of AGAP3 for CLIP2."]), and the SRRM2 relation is regulatory, not a physical
+interaction ([source: PMID:42189682 "Human induced pluripotent stem cell (iPSC)-derived neurons deficient in SRRM2 display conserved AGAP3 splicing defects."]). PMID:28550165's own row
 in the dated-findings table says "3T3-L1 adipocytes", so the species is recorded
 somewhere in the file.
 
