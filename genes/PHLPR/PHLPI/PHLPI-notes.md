@@ -91,6 +91,31 @@ PMID:21749508). No peptidase GO term is annotated to P43213, so there is nothing
 remove — but the 1999/2002 papers are flagged `DISPUTED` in `reference_review` so a future
 curator does not annotate `cysteine-type peptidase activity` from them.
 
+## Where it sits in the pollen grain: the intine
+
+The one protein-specific, species-specific localisation of Phl p 1 in its native tissue is
+an immunogold study on anhydrously fixed timothy pollen: Behrendt et al. imaged the two
+major allergens by field emission scanning electron microscopy after immunogold silver
+staining and reconstructed them in three dimensions
+[source: PMID:10224462 "Localization of major allergens Phl p 5 and Phl p 1 was visualized by field emission scanning electron microscopy after anhydrous fixation and immunogold silver staining in a three-dimensional reconstruction"],
+and the two allergens came out in different compartments of the same grains
+[source: PMID:10224462 "Phl p 5 was found in the cytoplasm and on the exine, Phl p 1 in the intine"].
+The intine is the inner, pectocellulosic layer of the pollen grain wall, and the internal
+contrast — Phl p 5 cytoplasmic and on the exine in the same experiment — argues against a
+staining artefact. It also fits the biology: a wall-loosening agent held in the grain's own
+inner wall layer, released on hydration onto the stigma.
+
+This review therefore adds `GO:0043678 intine` as a `NEW` IDA row (`located_in`) **beside**
+the `GO:0005576 extracellular region` row rather than substituting for it: the two describe
+different pools of the protein, and the pool that performs the core function is the one
+released from the grain. Because it rests on a single study, intine is proposed rather than
+asserted, and is not listed in `core_functions.locations`.
+
+What the paper does **not** settle is how much Phl p 1 is mobilised. Its release
+measurements are for Phl p 5 — total protein in the supernatant plus Phl p 5 by ELISA
+[source: PMID:10224462 "Besides total protein measurements in the supernatant, major allergens were determined by immunoblot, Phl p 5 was quantitated by ELISA"]
+— so the quantitative release of Phl p 1 specifically remains open (knowledge gap 3).
+
 ## Annotations under review (2 rows)
 
 | Term | Evidence | Source | Verdict |
@@ -160,8 +185,10 @@ deliberately left unset. A `full_text_request` on PMID:9130496 records what need
 2. **No loss-of-function anywhere in the grass-pollen β-expansin group.** The pollen-tube
    penetration role rests on in vitro wall weakening plus the anatomy of pollination; no
    knockout, knockdown or complementation in any grass has tested it. BP_DARK.
-3. **Where Phl p 1 sits in the pollen grain is not resolved for this protein.** The IEA
-   location rests on the signal peptide and family signatures; whether the protein is
-   stored in the pollen wall, in cytoplasmic compartments, or both, and how much is
-   released on hydration, has not been established for timothy. CC_DARK, and relevant to
-   how much allergen an inhaled grain delivers.
+3. **How much Phl p 1 a hydrating grain actually releases is unmeasured.** Where the
+   protein is stored *is* now established for timothy — PMID:10224462 places it in the
+   intine by immunogold EM (see above), and this review annotates that as a NEW IDA row.
+   What that study does not measure is Phl p 1 release: its quantitation is of total
+   protein and of Phl p 5 by ELISA, with Phl p 1 only on immunoblot. So the size and
+   kinetics of the mobilisable Phl p 1 pool, and how they vary with pollen provenance,
+   are open. Relevant to how much allergen an inhaled grain delivers.
