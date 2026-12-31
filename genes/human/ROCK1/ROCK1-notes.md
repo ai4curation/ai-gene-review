@@ -14,4 +14,15 @@ Htwe et al. compared soft and stiff gelatin methacryloyl hydrogels. The pathway 
 
 In SCC-61 carcinoma cells, Jerrell and Parekh varied gel stiffness and measured two phosphorylation readouts (Figure 3) [source: PMID:26826790 "both pMLC and pLIMK levels increased with matrix rigidity"]. ROCK1 depletion reduced traction on soft gel (Figure 1) and myosin light chain phosphorylation on glass (Figure 4B) [source: PMID:26826790 "pMLC average intensity levels were significantly decreased with ROCK1 but not ROCK2 KD in SCC-61 cells"]. The kinase-depletion assays used fixed substrates, so they leave open how the size of the ROCK1 effect changes across stiffnesses.
 
-The human MAPK3 GOA record (P27361, PMID:19593445, IEP) assigns GO:0071260 to a downstream kinase. A separate shear-flow example is human GAB1. In endothelial cells, GAB1 transmits a signal downstream of a flow-sensitive PECAM1 complex [source: PMID:26706435 "flow-stimulated Gab1 (Grb2-associated binder-1) tyrosine phosphorylation mediates eNOS activation in ECs"]. The ROCK annotation uses the same process term for a downstream contribution to the response to matrix stiffness.
+Peng et al. extended the isoform comparison to human MDA-MB-231 cells on a stiff substrate.
+ROCK1 depletion reduced regulatory myosin light-chain phosphorylation. ROCK2 depletion reduced
+cofilin phosphorylation. The knockdowns in Figure 7A–C were compared at one stiffness.
+[source: PMID:30771534 "Notably, knockdown of ROCK1, but not ROCK2, specifically reduced MRLC phosphorylation, whereas the silencing of ROCK2 resulted in decreased p-cofilin."]
+
+QuickGO's exact GO:0071260 query returned no row for human ROCK2 (O75116) or ERK2
+(MAPK1, P28482). The ERK1 (MAPK3, P27361) IEP cites a prostate cancer study of BAD,
+which used total ERK to control loading in Figure 1E.
+[source: PMID:19593445 "Expression of total ERK was used as loading control."]
+The GAB1 and PTPN11 records from the endothelial flow study carry the qualifier
+`acts_upstream_of` (PMID:26706435). The evidence for ROCK1 participation comes from
+the fibroblast double knockdown and the ROCK1-dependent myosin readouts.
