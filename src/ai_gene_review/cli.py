@@ -4224,7 +4224,7 @@ def fetch_panther_paint(
             "Slicing PAINT for ALL cached families (this downloads/caches PANTHER's "
             "node table and IBD.gaf)..."
         )
-        counts, removed = fetch_all_family_paint(
+        counts, removed, unlisted = fetch_all_family_paint(
             panther_root, cache_dir=cache, force_download=force_download
         )
         total = sum(counts.values())
@@ -4235,6 +4235,12 @@ def fetch_panther_paint(
         if removed:
             typer.echo(
                 f"  Removed {len(removed)} stale slice(s): {', '.join(removed)}"
+            )
+        if unlisted:
+            typer.echo(
+                f"⚠ {len(unlisted)} cached family/families are not in PANTHER's node "
+                f"table, so they were skipped and any slice they have was left as it "
+                f"is (usually a retired or renamed family id): {', '.join(unlisted)}"
             )
         return
 

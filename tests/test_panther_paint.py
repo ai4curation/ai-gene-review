@@ -298,9 +298,46 @@ def test_fetch_all_family_paint_bulk(tmp_path: Path, cache_dir: Path):
     stale_slice = panther / "PTHR3" / "PTHR3-paint.tsv"
     stale_slice.write_text("obsolete\n")
 
-    counts, removed = fetch_all_family_paint(panther, cache_dir=cache_dir)
+    counts, removed, unlisted = fetch_all_family_paint(panther, cache_dir=cache_dir)
     assert counts == {"PTHR1": 2}
     assert removed == ["PTHR3"]
+    assert unlisted == []
     assert _slice_nodes(panther / "PTHR1" / "PTHR1-paint.tsv") == ["PTN000019791"] * 2
     assert not stale_slice.exists()
     assert not (panther / "PTHR2").exists()
+
+
+def test_family_absent_from_node_table_is_not_a_stale_slice(
+    tmp_path: Path, cache_dir: Path
+):
+    """A cached family PANTHER does not list is reported, not silently emptied.
+
+    ``fetch_family_paint`` raises ``ValueError`` for this condition, so the bulk
+    path must not read it as "a family with no annotated node" and delete the
+    committed slice — the usual cause is a retired or renamed family id.
+    """
+    panther = tmp_path / "panther"
+    (panther / "PTHR1").mkdir(parents=True)
+    retired = panther / "PTHR404" / "PTHR404-paint.tsv"
+    retired.parent.mkdir(parents=True)
+    retired.write_text("node-level rows nothing in the node table backs\n")
+
+    counts, removed, unlisted = fetch_all_family_paint(panther, cache_dir=cache_dir)
+    assert unlisted == ["PTHR404"]
+    assert removed == []
+    assert counts == {"PTHR1": 2}
+    assert retired.read_text() == "node-level rows nothing in the node table backs\n"
+
+
+def test_node_in_two_families_is_an_error(tmp_path: Path):
+    """Every PTN belongs to exactly one family; a duplicate misfiles it silently."""
+    cache = tmp_path / ".cache"
+    _seed_cache(
+        cache,
+        node_table=NODE_TABLE + "PTHR9:AN0\tPTHR9:SF1\tPTN000019791\n",
+    )
+    panther = tmp_path / "panther"
+    (panther / "PTHR1").mkdir(parents=True)
+    with pytest.raises(ValueError, match="PTN000019791"):
+        fetch_all_family_paint(panther, cache_dir=cache)
+    assert not (panther / "PTHR1" / "PTHR1-paint.tsv").exists()

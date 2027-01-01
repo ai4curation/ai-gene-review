@@ -374,6 +374,10 @@ def load_node_tables(
     """Load ``(family -> {PTN nodes}, node -> [IBDRecord, ...])`` for the pinned snapshot.
 
     Raises:
+        ValueError: If a node is listed under more than one family. Every PTN
+            belongs to exactly one family, and slices, ``family_residue_validator``
+            and the foreign-node report all read that as a given, so a duplicate
+            would file a node under the wrong family rather than fail visibly.
         ValueError: If ``IBD.gaf`` annotates a node the node table does not list.
             Such a node has no family, so its rows would silently be left out of
             every slice. Both files come from one snapshot, so this means that a
@@ -386,7 +390,24 @@ def load_node_tables(
     with open_text(tg_path) as fh:
         family_nodes = treegrafter_family_nodes(fh)
 
-    unlisted = sorted(set(ibd_index).difference(*family_nodes.values()))
+    # One pass gives both the invariant check and the set of listed nodes, without
+    # inverting into a set per node (3.56M of them in release 19.0).
+    home: Dict[str, str] = {}
+    shared: List[str] = []
+    for family in sorted(family_nodes):
+        for node in family_nodes[family]:
+            if home.setdefault(node, family) != family:
+                shared.append(node)
+    shared.sort()
+    if shared:
+        raise ValueError(
+            f"{len(shared)} node(s) of {tg_path} are listed under more than one "
+            f"family (e.g. {', '.join(shared[:3])}); each PTN belongs to exactly one "
+            "family, so re-download with --force-download, and if that does not help "
+            "report it to PANTHER"
+        )
+
+    unlisted = sorted(set(ibd_index) - home.keys())
     if unlisted:
         raise ValueError(
             f"{len(unlisted)} node(s) annotated in {ibd_path} are in no family of "
@@ -450,27 +471,36 @@ def fetch_all_family_paint(
     *,
     cache_dir: Path,
     force_download: bool = False,
-) -> Tuple[Dict[str, int], List[str]]:
+) -> Tuple[Dict[str, int], List[str], List[str]]:
     """Write the PAINT slice of every cached family (every ``PTHR*`` directory).
 
     Families with no annotated node get no slice, and any slice they have is deleted.
+    A family PANTHER's node table does not list at all is a different case — the
+    condition :func:`fetch_family_paint` raises ``ValueError`` for, usually a retired
+    or renamed family id — so it is reported instead, and its slice left alone rather
+    than deleted as stale.
 
-    Returns ``(counts, removed)``: ``counts`` maps each written family to its
-    number of node-level annotations, and ``removed`` lists families whose stale
-    slices were deleted.
+    Returns ``(counts, removed, unlisted)``: ``counts`` maps each written family to
+    its number of node-level annotations, ``removed`` lists families whose stale
+    slices were deleted, and ``unlisted`` lists cached families absent from the node
+    table.
     """
     family_nodes, ibd_index = load_node_tables(cache_dir, force_download=force_download)
     counts: Dict[str, int] = {}
     removed: List[str] = []
+    unlisted: List[str] = []
     for fdir in sorted(d for d in panther_root.glob("PTHR*") if d.is_dir()):
         family = fdir.name
-        nodes = family_nodes.get(family, set())
+        if family not in family_nodes:
+            unlisted.append(family)
+            continue
+        nodes = family_nodes[family]
         had_slice = (fdir / f"{family}-paint.tsv").exists()
         if write_family_paint(family, nodes, ibd_index, fdir) is not None:
             counts[family] = sum(len(ibd_index.get(n, ())) for n in nodes)
         elif had_slice:
             removed.append(family)
-    return counts, removed
+    return counts, removed, unlisted
 
 
 @dataclass
