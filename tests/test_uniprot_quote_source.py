@@ -735,6 +735,9 @@ def test_consistent_with_is_never_evidence(action):
     # a NOT row asserts the opposite of its term: the paper against the term is its evidence
     ("ACCEPT", True, []),
     ("KEEP_AS_NON_CORE", True, []),
+    # refining a NOT term keeps the negation (LYPLAL1 GO:0016298 -> GO:0008970)
+    ("MODIFY", True, []),
+    ("MARK_AS_OVER_ANNOTATED", True, ["existing_annotations[0].review.supported_by"]),
     # removing a NOT row reinstates the term, so a quote against the term is no evidence for it
     ("REMOVE", True, ["existing_annotations[0].review.supported_by"]),
     ("ACCEPT", False, ["existing_annotations[0].review.supported_by"]),
@@ -746,3 +749,16 @@ def test_contradicting_paper_on_a_negated_row(action, negated, expected):
         row["negated"] = True
     data["existing_annotations"] = [row]
     assert _label_only(data) == expected
+
+
+def test_label_only_suggestion_does_not_misdirect_on_a_kept_not_row(tmp_path):
+    """On a kept NOT row, declaring the refuting paper CONTRADICTS is the fix; say so."""
+    data = _review([])
+    row = _row([SERA_NAME, _role(PAPER, "CONSISTENT_WITH")], action="ACCEPT")
+    row["negated"] = True
+    data["existing_annotations"] = [row]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    [issue] = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
+    assert "negated" in issue.suggestion
+    assert "nor CONTRADICTS items on a row that keeps the term" not in issue.suggestion

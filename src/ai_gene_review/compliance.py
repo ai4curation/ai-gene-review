@@ -97,7 +97,7 @@ class AnnotationSupportPlugin:
                     continue
                 if rule.support == "literature_quote":
                     passed = any(
-                        counts_as_evidence(s, review.get("action"), bool(annotation.get("negated")))
+                        counts_as_evidence(s, review.get("action"), negated=bool(annotation.get("negated")))
                         and has_text(s.get("reference_id"))
                         and s["reference_id"].startswith(("PMID:", "DOI:"))
                         and (

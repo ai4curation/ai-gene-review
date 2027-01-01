@@ -905,7 +905,7 @@ def _supported_by_items(data: Any) -> Dict[str, Set[int]]:
     for i, cf in enumerate((data or {}).get("core_functions") or []):
         claims[f"core_functions[{i}].supported_by"] = ((cf or {}).get("supported_by") or [], None, False)
     return {
-        claim: {j for j, item in enumerate(items) if counts_as_evidence(item, action, negated)}
+        claim: {j for j, item in enumerate(items) if counts_as_evidence(item, action, negated=negated)}
         for claim, (items, action, negated) in claims.items() if items
     }
 
@@ -917,10 +917,11 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     core function that cites at least one quote with a ``LABEL_CHECKS`` finding
     and has no item that counts as evidence (:func:`counts_as_evidence`)
     without one. One real item clears the claim; the flagged items then stay
-    per-quote warnings. A ``SUPPORTS`` item (the default) counts; a
-    ``CONTRADICTS`` item counts only on a row that rejects the term as written
-    (``REJECTING_ACTIONS``); ``CONSISTENT_WITH`` never does. A label declared either way still puts the
-    claim in scope.
+    per-quote warnings. What counts is decided by :func:`counts_as_evidence`: a
+    ``SUPPORTS`` item (the default) always; a ``CONTRADICTS`` item where the
+    row's verdict stands against the term (a rejecting action, or a NOT row that
+    is kept or refined); ``CONSISTENT_WITH`` never. A label declared either way
+    still puts the claim in scope.
 
     A quote that
     cannot be located in its record has no finding and counts as an item;
@@ -1064,17 +1065,17 @@ def validate_uniprot_quote_sources(
             ValidationSeverity.ERROR,
             "This claim cites a UniProt label (name, keyword, DR GO line, sequence), protein "
             "existence, or an unvetted prediction (ARBA, submitter import, machine-generated "
-            "name), and none of its supported_by items that counts as evidence (support_role "
-            "SUPPORTS, the default, or CONTRADICTS on a REMOVE, MARK_AS_OVER_ANNOTATED or "
-            "MODIFY row) "
-            "is anything else; the claim has no evidence behind it",
+            "name), and none of its supported_by items that counts as evidence under its "
+            "support_role is anything else; the claim has no evidence behind it",
             path=claim,
             suggestion=(
                 "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
                 "evidence, family or domain signatures, sequence features, the publication "
                 "behind the record (its RP lines and evidence tags name it), or deep research. "
-                "Items declared CONSISTENT_WITH never count as evidence, nor CONTRADICTS "
-                "items on a row that keeps the term. "
+                "An item counts as evidence when its support_role is SUPPORTS (the default), "
+                "or CONTRADICTS where the verdict stands against the term: a REMOVE, "
+                "MARK_AS_OVER_ANNOTATED or MODIFY row, or a negated (NOT) row that is kept or "
+                "modified. Items declared CONSISTENT_WITH never count as evidence. "
                 "If nothing supports the claim, remove the label quotes from supported_by "
                 "(changing the action alone does not clear this) and say in review.reason "
                 "that no evidence was found"

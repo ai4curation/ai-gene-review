@@ -46,6 +46,13 @@ NON_EVIDENCE_ROLES = frozenset({"CONSISTENT_WITH", "CONTRADICTS"})
 #: would be a curation mistake there; admitting ``MODIFY`` costs nothing.
 REJECTING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED", "MODIFY"})
 
+#: Review actions that withdraw a NOT (negated) annotation. On a NOT row the
+#: claim is the opposite of the term, so a quote against the term is its case
+#: unless the verdict withdraws that claim. ``MODIFY`` is not here: refining or
+#: correcting a NOT term (lipase activity -> a specific lipase reaction) keeps the
+#: negation standing.
+WITHDRAWING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED"})
+
 
 def declared_support_role(item: object) -> str:
     """The declared ``support_role`` of a quote item; ``SUPPORTS`` when absent.
@@ -60,33 +67,42 @@ def declared_support_role(item: object) -> str:
     return (item.get("support_role") if isinstance(item, dict) else None) or "SUPPORTS"
 
 
-def counts_as_evidence(item: object, action: str | None, negated: bool = False) -> bool:
+def counts_as_evidence(item: object, action: str | None, *, negated: bool) -> bool:
     """Whether a quote item is evidence for the review's verdict on its row.
 
     ``support_role`` is relative to the annotated term, never to the verdict. A
     ``SUPPORTS`` item is evidence (the default, so undeclared quotes always
     count); ``CONSISTENT_WITH`` never is. A ``CONTRADICTS`` item is evidence
-    where the row's verdict stands against the term: the action rejects it
-    (``REJECTING_ACTIONS``), or the row is a NOT annotation (*negated*) that
-    the action keeps. Both together cancel out: removing a NOT row reinstates
-    the term. *action* is None for a core function, which asserts its activity.
+    where the row's verdict stands against the term. On an ordinary row that is
+    when the action rejects the term as written (``REJECTING_ACTIONS``). On a
+    NOT row (*negated*), whose claim is the opposite of the term, it is unless
+    the action withdraws that claim (``WITHDRAWING_ACTIONS``): refining a NOT
+    term with ``MODIFY`` keeps the negation. *negated* is keyword-only so that a
+    caller cannot silently omit it; *action* is None for a core function,
+    which asserts its activity.
 
-    >>> counts_as_evidence({}, "ACCEPT")
+    >>> counts_as_evidence({}, "ACCEPT", negated=False)
     True
-    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "ACCEPT")
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "ACCEPT", negated=False)
     False
-    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "REMOVE")
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "REMOVE", negated=False)
     True
-    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "MODIFY")
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "MODIFY", negated=False)
     True
-    >>> counts_as_evidence({"support_role": "CONSISTENT_WITH"}, "REMOVE")
+    >>> counts_as_evidence({"support_role": "CONSISTENT_WITH"}, "REMOVE", negated=False)
     False
     >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "ACCEPT", negated=True)
     True
     >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "REMOVE", negated=True)
     False
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "MODIFY", negated=True)
+    True
     """
     role = declared_support_role(item)
     if role == "SUPPORTS":
         return True
-    return role == "CONTRADICTS" and (action in REJECTING_ACTIONS) != bool(negated)
+    if role != "CONTRADICTS":
+        return False
+    if negated:
+        return action not in WITHDRAWING_ACTIONS
+    return action in REJECTING_ACTIONS

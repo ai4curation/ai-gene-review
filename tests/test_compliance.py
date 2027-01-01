@@ -430,6 +430,8 @@ def test_literature_quote_respects_support_role(tmp_path, role, action, counted)
 @pytest.mark.parametrize("role,action,counted", [
     ("CONTRADICTS", "ACCEPT", 1),
     ("CONTRADICTS", "REMOVE", 0),
+    ("CONTRADICTS", "MODIFY", 1),
+    ("CONTRADICTS", "MARK_AS_OVER_ANNOTATED", 0),
     (None, "ACCEPT", 1),
     ("CONSISTENT_WITH", "ACCEPT", 0),
 ])

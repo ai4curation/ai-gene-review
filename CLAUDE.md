@@ -1078,7 +1078,8 @@ compliance score's literature quote, is a `SUPPORTS` item (the default), or a
 sign correction such as positive to negative regulation included);
 `CONSISTENT_WITH` never is. On a `negated: true` (NOT) row the role is still
 relative to the term, so the paper showing the gene lacks the function is
-`CONTRADICTS`, and it counts while the NOT row is kept (not when it is removed). A `DR   GO;` quote stays an error whatever its role.
+`CONTRADICTS`, and it counts unless the verdict withdraws the negation (`REMOVE`,
+`MARK_AS_OVER_ANNOTATED`); refining a NOT term with `MODIFY` keeps it. A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
