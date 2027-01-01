@@ -20,11 +20,11 @@ publications in `publications/`, the 32 cached Reactome entries in `reactome/`, 
 > The statement above is wrong on its central point and is corrected here rather than quietly
 > rewritten, because it is a claim about how this review was produced. A working deep-research
 > provider **does** exist in this repository and needs no additional API key:
-> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
-> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
-> login). Another session in the same curation campaign ran that recipe successfully and its pull
-> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
-> artifact rather than by assertion.
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
 >
 > **The accurate statement is that provider deep research was never run for this gene — not that it
 > was unavailable.** The distinction matters: as written, the note tells a later curator that the

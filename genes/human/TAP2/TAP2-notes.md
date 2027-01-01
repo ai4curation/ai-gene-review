@@ -6,17 +6,34 @@ annotations). Provenance for every assertion below is given inline as
 
 ## 0. Provider deep research was not available
 
+No `TAP2-deep-research-*.md` file exists in this gene folder and none could be produced:
+this container has no deep-research provider API key, so `just deep-research human TAP2`
+cannot run. Per `CLAUDE.md` ("NEVER write your own content and name it
+`-deep-research-{provider}.md`"), nothing was written under that name. The literature
+synthesis for this gene therefore lives in this file. Material actually used:
+
+- `TAP2-uniprot.txt` (Q03519, entry version 242) — the curated `CC FUNCTION`,
+  `CC CATALYTIC ACTIVITY`, `CC SUBUNIT`, `CC SUBCELLULAR LOCATION`, `CC DOMAIN`,
+  `CC ACTIVITY REGULATION`, `CC INTERACTION`, `FT BINDING`, `FT REGION`, `FT SITE` and
+  `FT MUTAGEN` blocks.
+- All 28 cited PMIDs, cached in `publications/`. Eight have full text
+  (22638925, 25377891, 25656091, 26789246, 28514442, 33961781, 35948544, 38805290); the other
+  twenty are abstract-only, which is recorded in the per-reference
+  `reference_review.review_notes`.
+- `TAP2-phylo.yaml` (PANTHER 19.0), read in full before touching any of the four IBA rows.
+- The seven cached Reactome events behind the TAS rows.
+- QuickGO REST (ontology ancestors; annotation comparator queries).
 
 > **Correction (2026-12-31): provider deep research was not run, not unavailable.**
 >
 > The statement above is wrong on its central point and is corrected here rather than quietly
 > rewritten, because it is a claim about how this review was produced. A working deep-research
 > provider **does** exist in this repository and needs no additional API key:
-> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
-> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
-> login). Another session in the same curation campaign ran that recipe successfully and its pull
-> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
-> artifact rather than by assertion.
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
 >
 > **The accurate statement is that provider deep research was never run for this gene — not that it
 > was unavailable.** The distinction matters: as written, the note tells a later curator that the
@@ -38,24 +55,6 @@ annotations). Provenance for every assertion below is given inline as
 > was refused by the permission classifier of the session doing the curation, so it has not been
 > filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
 > generated rather than regenerated over existing output.
-
-No `TAP2-deep-research-*.md` file exists in this gene folder and none could be produced:
-this container has no deep-research provider API key, so `just deep-research human TAP2`
-cannot run. Per `CLAUDE.md` ("NEVER write your own content and name it
-`-deep-research-{provider}.md`"), nothing was written under that name. The literature
-synthesis for this gene therefore lives in this file. Material actually used:
-
-- `TAP2-uniprot.txt` (Q03519, entry version 242) — the curated `CC FUNCTION`,
-  `CC CATALYTIC ACTIVITY`, `CC SUBUNIT`, `CC SUBCELLULAR LOCATION`, `CC DOMAIN`,
-  `CC ACTIVITY REGULATION`, `CC INTERACTION`, `FT BINDING`, `FT REGION`, `FT SITE` and
-  `FT MUTAGEN` blocks.
-- All 28 cited PMIDs, cached in `publications/`. Eight have full text
-  (22638925, 25377891, 25656091, 26789246, 28514442, 33961781, 35948544, 38805290); the other
-  twenty are abstract-only, which is recorded in the per-reference
-  `reference_review.review_notes`.
-- `TAP2-phylo.yaml` (PANTHER 19.0), read in full before touching any of the four IBA rows.
-- The seven cached Reactome events behind the TAS rows.
-- QuickGO REST (ontology ancestors; annotation comparator queries).
 
 ## 1. What the gene product is and does
 

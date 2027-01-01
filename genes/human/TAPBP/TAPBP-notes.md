@@ -6,17 +6,27 @@ as the review progressed. Provenance is given inline as
 
 ## 0. Provider deep research was unavailable
 
+No `TAPBP-deep-research-<provider>.md` exists in this gene folder and none could be
+generated in this container: there is no deep-research provider API key here (a run was
+attempted upstream and timed out). This file therefore carries the literature synthesis
+that a provider file would normally hold. It is my own synthesis and is deliberately
+**not** named `-deep-research-*`, per CLAUDE.md. Everything below rests on the 18 cached
+`publications/PMID_*.md` entries, the cached Reactome events, the UniProt flat file
+`TAPBP-uniprot.txt` (O15533) and the PANTHER extract `TAPBP-phylo.yaml`. Of the 18 cached
+papers, six carry full text (PMID:19119025, PMID:21263072, PMID:22638925, PMID:22810586,
+PMID:35948544, PMID:36104323); the other twelve are abstract-only, which constrains how
+confidently individual experimental rows can be second-guessed.
 
 > **Correction (2026-12-31): provider deep research was not run, not unavailable.**
 >
 > The statement above is wrong on its central point and is corrected here rather than quietly
 > rewritten, because it is a claim about how this review was produced. A working deep-research
 > provider **does** exist in this repository and needs no additional API key:
-> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
-> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
-> login). Another session in the same curation campaign ran that recipe successfully and its pull
-> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
-> artifact rather than by assertion.
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
 >
 > **The accurate statement is that provider deep research was never run for this gene — not that it
 > was unavailable.** The distinction matters: as written, the note tells a later curator that the
@@ -38,17 +48,6 @@ as the review progressed. Provenance is given inline as
 > was refused by the permission classifier of the session doing the curation, so it has not been
 > filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
 > generated rather than regenerated over existing output.
-
-No `TAPBP-deep-research-<provider>.md` exists in this gene folder and none could be
-generated in this container: there is no deep-research provider API key here (a run was
-attempted upstream and timed out). This file therefore carries the literature synthesis
-that a provider file would normally hold. It is my own synthesis and is deliberately
-**not** named `-deep-research-*`, per CLAUDE.md. Everything below rests on the 18 cached
-`publications/PMID_*.md` entries, the cached Reactome events, the UniProt flat file
-`TAPBP-uniprot.txt` (O15533) and the PANTHER extract `TAPBP-phylo.yaml`. Of the 18 cached
-papers, six carry full text (PMID:19119025, PMID:21263072, PMID:22638925, PMID:22810586,
-PMID:35948544, PMID:36104323); the other twelve are abstract-only, which constrains how
-confidently individual experimental rows can be second-guessed.
 
 ## 1. What the protein is
 
@@ -294,8 +293,10 @@ rows, per the maintainer ruling that names `membrane` as the example of that act
 
 ## 5. What I did not do
 
-- No deep-research provider file was created (none is possible here), and nothing I wrote is
-  named `-deep-research-*`.
+- No deep-research provider file was created, and nothing I wrote is named `-deep-research-*`.
+  (The parenthesis here originally read `none is possible here`; see the correction in section 0
+  — the `claude-code` provider was available and was never run, so the research was skipped
+  rather than impossible.)
 - No source defects were recorded. The two candidates I considered — the paralog-only seeding
   of the `GO:0023024` IBA, and the cross-species WITH/FROM on the PMID:12047747 IPI rows — both
   fail the depth test in CLAUDE.md: the propagated claim is true for this gene, and the

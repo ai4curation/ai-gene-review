@@ -7,17 +7,26 @@ consistent row for row.
 
 ## Provider deep research was not available
 
+No deep-research provider could be run for this gene in this environment: there is no API key for
+any configured provider and the attempts timed out. Per `CLAUDE.md` ("NEVER write your own content
+and name it `-deep-research-{provider}.md`") no `-deep-research-*.md` file has been created. The
+synthesis below is my own, drawn from the cached publications in `publications/`, the cached
+Reactome entries in `reactome/`, the UniProt flat file
+`genes/human/HLA-DRA/HLA-DRA-uniprot.txt`, the PANTHER extract
+`genes/human/HLA-DRA/HLA-DRA-phylo.yaml`, the family review
+`interpro/panther/PTHR19944/PTHR19944-review.yaml`, and live QuickGO queries where a term's
+status, ancestry or annotation set had to be checked.
 
 > **Correction (2026-12-31): provider deep research was not run, not unavailable.**
 >
 > The statement above is wrong on its central point and is corrected here rather than quietly
 > rewritten, because it is a claim about how this review was produced. A working deep-research
 > provider **does** exist in this repository and needs no additional API key:
-> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
-> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
-> login). Another session in the same curation campaign ran that recipe successfully and its pull
-> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
-> artifact rather than by assertion.
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
 >
 > **The accurate statement is that provider deep research was never run for this gene — not that it
 > was unavailable.** The distinction matters: as written, the note tells a later curator that the
@@ -39,16 +48,6 @@ consistent row for row.
 > was refused by the permission classifier of the session doing the curation, so it has not been
 > filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
 > generated rather than regenerated over existing output.
-
-No deep-research provider could be run for this gene in this environment: there is no API key for
-any configured provider and the attempts timed out. Per `CLAUDE.md` ("NEVER write your own content
-and name it `-deep-research-{provider}.md`") no `-deep-research-*.md` file has been created. The
-synthesis below is my own, drawn from the cached publications in `publications/`, the cached
-Reactome entries in `reactome/`, the UniProt flat file
-`genes/human/HLA-DRA/HLA-DRA-uniprot.txt`, the PANTHER extract
-`genes/human/HLA-DRA/HLA-DRA-phylo.yaml`, the family review
-`interpro/panther/PTHR19944/PTHR19944-review.yaml`, and live QuickGO queries where a term's
-status, ancestry or annotation set had to be checked.
 
 ## What the gene product is
 

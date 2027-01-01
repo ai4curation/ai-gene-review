@@ -89,11 +89,11 @@ producing output. No provider file was fabricated, here or previously.
 > The statement above is wrong on its central point and is corrected here rather than quietly
 > rewritten, because it is a claim about how this review was produced. A working deep-research
 > provider **does** exist in this repository and needs no additional API key:
-> `just deep-research-claude-code <organism> <GENE>` (`project.justfile:653`, which runs
-> `scripts/deep_research_wrapper.py` with the `claude-code` provider against the local Claude Code
-> login). Another session in the same curation campaign ran that recipe successfully and its pull
-> request carries real `*-deep-research-claude-code.md` artifacts, so the provider is demonstrated by
-> artifact rather than by assertion.
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
 >
 > **The accurate statement is that provider deep research was never run for this gene — not that it
 > was unavailable.** The distinction matters: as written, the note tells a later curator that the
@@ -114,7 +114,8 @@ producing output. No provider file was fabricated, here or previously.
 > **Current state.** The research gap is still open: a later attempt to run the provider for this gene
 > was refused by the permission classifier of the session doing the curation, so it has not been
 > filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
-> generated rather than regenerated over existing output.>
+> generated rather than regenerated over existing output.
+>
 > **Specific to CIITA.** This gene's earlier curation session recorded a *genuine* failed attempt — a
 > Falcon timeout and a Perplexity `HTTP 401` for insufficient quota — and that record is accurate and
 > is not withdrawn. What is corrected is only the later generalisation that provider research
