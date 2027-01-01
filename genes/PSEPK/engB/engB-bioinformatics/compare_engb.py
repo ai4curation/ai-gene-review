@@ -24,6 +24,7 @@ def compare(target, donor):
     print(f"{donor.id}: {alignment.counts().identities} identities / {alignment.length} columns")
     if donor.id != "G4NYN9":
         return
+    print(f"  paired residues: {len(mapping)} of {len(donor.seq)} donor and {len(target.seq)} target residues")
     for feature in target.features:
         if feature.type != "BINDING" or feature.qualifiers.get("ligand") != "GTP":
             continue
@@ -37,6 +38,9 @@ if __name__ == "__main__":
     target = SeqIO.read(Path(__file__).resolve().parents[1] / "engB-uniprot.txt", "swiss")
     assert target.id == "Q88RK5" and target.annotations["sequence_version"] == 1
     donors = {a: record(a) for a in ("Q9HT81", "P0A6P7", "P38424", "G4NYN9")}
+    family_signatures = {"InterPro:IPR019987", "NCBIfam:TIGR03598"}
+    for protein in (target, donors["P38424"], donors["G4NYN9"]):
+        assert family_signatures.issubset(protein.dbxrefs), protein.id
     for donor in donors.values():
         compare(target, donor)
     print("Bacillus sequences differ at:", [(i, a, b) for i, (a, b) in enumerate(

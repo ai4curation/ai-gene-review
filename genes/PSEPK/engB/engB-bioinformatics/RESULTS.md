@@ -1,6 +1,6 @@
 # EngB homologs and experimental constructs
 
-Q88RK5 and the recombinant-sequence comparator G4NYN9 have 74 identical residues in 211 alignment columns. All five predicted KT2440 GTP-binding segments align without gaps, including the conserved GKS, DxxG and TKAD motifs. KT2440 EngB shares 155 identities in 215 alignment columns with PA5492 and 105 in 217 with E. coli YihA. Both experimental Bacillus sequences, E. coli YihA and KT2440 EngB carry the EngB-type G domain. This comparison supports transfer of the nucleotide cycle. It does not establish the KT2440 catalytic rate or the exact rRNA contacts.
+Q88RK5 and the recombinant-sequence comparator G4NYN9 have 74 identical residues in 211 alignment columns. All five predicted KT2440 GTP-binding segments align without gaps, including the conserved GKS, DxxG and TKAD motifs. KT2440 EngB shares 155 identities in 215 alignment columns with PA5492 and 105 in 217 with E. coli YihA. Both experimental Bacillus sequences, E. coli YihA and KT2440 EngB carry the EngB-type G domain. The global alignment pairs 194 of the 195 TU-B-10 EngB residues with 194 of the 210 KT2440 residues. The target and both Bacillus homologs match the YsxC-specific signatures TIGR03598 and IPR019987. Together with the Bacillus experiments, the near-full-length match within the YsxC family supports an inferred 50S assembly role for KT2440 EngB. It does not establish the KT2440 catalytic rate or the exact rRNA contacts.
 
 G4NYN9 is EngB encoded on NC_016047.1 in Bacillus spizizenii TU-B-10. Its sequence differs from P38424 of B. subtilis 168 only at residue 139 (Ile in G4NYN9, Val in P38424). The 2016 activity paper specifies NC_016047.1 as the ysxC template and an expression construct with a removable N-terminal tag. The depletion experiments instead examine B. subtilis ribosome intermediates. The 2025 reconstitution uses the previously described pET15b-ysxC plasmid and particles from B. subtilis RB260. The two Bacillus accessions therefore serve different purposes. [Sequence of TU-B-10 EngB](https://www.uniprot.org/uniprotkb/G4NYN9/entry) · [2016 assay](https://pubmed.ncbi.nlm.nih.gov/27484475/) · [2025 structures](https://pubmed.ncbi.nlm.nih.gov/41148149/)
 
@@ -13,6 +13,7 @@ Q9HT81: 155 identities / 215 columns
 P0A6P7: 105 identities / 217 columns
 P38424: 73 identities / 211 columns
 G4NYN9: 74 identities / 211 columns
+  paired residues: 194 of 195 donor and 210 target residues
   38-45: GRSNAGKS vs GRSNVGKS
   64-68: GRTQL vs GKTQT
   82-85: DLPG vs DVPG
