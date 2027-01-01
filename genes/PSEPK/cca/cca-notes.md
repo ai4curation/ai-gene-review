@@ -10,51 +10,51 @@ The CCA protein is the tRNA nucleotidyltransferase (CCA-adding enzyme) that buil
 maintains the universal 3'-terminal CCA sequence of tRNAs by template-independent addition
 of CTP and ATP.
 
-[UniProt "Catalyzes the addition and repair of the essential 3'- terminal CCA sequence in tRNAs without using a nucleic acid template."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Catalyzes the addition and repair of the essential 3'- terminal CCA sequence in tRNAs without using a nucleic acid template."] (UniProt)
 
-[UniProt "Adds these three nucleotides in the order of C, C, and A to the tRNA nucleotide-73, using CTP and ATP as substrates and producing inorganic pyrophosphate."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Adds these three nucleotides in the order of C, C, and A to the tRNA nucleotide-73, using CTP and ATP as substrates and producing inorganic pyrophosphate."] (UniProt)
 
-[UniProt "tRNA 3'-terminal CCA addition is required both for tRNA processing and repair."]
+[source: file:PSEPK/cca/cca-uniprot.txt "tRNA 3'-terminal CCA addition is required both for tRNA processing and repair."] (UniProt)
 
 It is also involved in tRNA quality control/surveillance via tandem (CCACCA) addition that
 marks unstable tRNAs for degradation.
 
-[UniProt "Also involved in tRNA surveillance by mediating tandem CCA addition to generate a CCACCA at the 3' terminus of unstable tRNAs."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Also involved in tRNA surveillance by mediating tandem CCA addition to generate a CCACCA at the 3' terminus of unstable tRNAs."] (UniProt)
 
-[UniProt "While stable tRNAs receive only 3'-terminal CCA, unstable tRNAs are marked with CCACCA and rapidly degraded."]
+[source: file:PSEPK/cca/cca-uniprot.txt "While stable tRNAs receive only 3'-terminal CCA, unstable tRNAs are marked with CCACCA and rapidly degraded."] (UniProt)
 
 ## CATALYTIC ACTIVITY
 Primary (EC 2.7.7.72): CCA-adding nucleotidyltransfer.
 
-[UniProt "Reaction=a tRNA precursor + 2 CTP + ATP = a tRNA with a 3' CCA end + 3 diphosphate"]
+[source: file:PSEPK/cca/cca-uniprot.txt "Reaction=a tRNA precursor + 2 CTP + ATP = a tRNA with a 3' CCA end + 3 diphosphate"] (UniProt)
 
 Secondary (tandem) CCACCA addition (CCACCA tRNA nucleotidyltransferase, GO:0160016 / RHEA:76235):
 
-[UniProt "Reaction=a tRNA with a 3' CCA end + 2 CTP + ATP = a tRNA with a 3' CCACCA end + 3 diphosphate"]
+[source: file:PSEPK/cca/cca-uniprot.txt "Reaction=a tRNA with a 3' CCA end + 2 CTP + ATP = a tRNA with a 3' CCACCA end + 3 diphosphate"] (UniProt)
 
 The protein is described as multifunctional, including 2'-nucleotidase (EC 3.1.3.-),
 2',3'-cyclic phosphodiesterase (EC 3.1.4.-) and phosphatase (EC 3.1.3.-) activities for
 tRNA end repair, located in a C-terminal HD domain.
 
-[UniProt "Comprises two domains: an N-terminal domain containing the nucleotidyltransferase activity and a C-terminal HD domain associated with both phosphodiesterase and phosphatase activities."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Comprises two domains: an N-terminal domain containing the nucleotidyltransferase activity and a C-terminal HD domain associated with both phosphodiesterase and phosphatase activities."] (UniProt)
 
-[UniProt "A single active site specifically recognizes both ATP and CTP and is responsible for their addition."]
+[source: file:PSEPK/cca/cca-uniprot.txt "A single active site specifically recognizes both ATP and CTP and is responsible for their addition."] (UniProt)
 
 ## COFACTOR
 Mg(2+) is required for nucleotidyltransferase activity; Ni(2+) is noted for the phosphatase
 activity.
 
-[UniProt "Magnesium is required for nucleotidyltransferase activity."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Magnesium is required for nucleotidyltransferase activity."] (UniProt)
 
-[UniProt "Nickel for phosphatase activity."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Nickel for phosphatase activity."] (UniProt)
 
 Mg2+-binding residues: positions 21 and 23 (BINDING /ligand="Mg(2+)"). ATP/CTP-binding
 residues: 8, 11, 91, 137, 140 (shared single active site for both nucleotides).
 
 ## SUBUNIT / FAMILY
-[UniProt "Monomer. Can also form homodimers and oligomers."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Monomer. Can also form homodimers and oligomers."] (UniProt)
 
-[UniProt "Belongs to the tRNA nucleotidyltransferase/poly(A) polymerase family. Bacterial CCA-adding enzyme type 1 subfamily."]
+[source: file:PSEPK/cca/cca-uniprot.txt "Belongs to the tRNA nucleotidyltransferase/poly(A) polymerase family. Bacterial CCA-adding enzyme type 1 subfamily."] (UniProt)
 
 eggNOG COG0617; Pfam PF01743 (PolyA_pol) + PF12627 (PolyA_pol_RNAbd); PANTHER PTHR47545
 (Multifunctional CCA protein).

@@ -3,26 +3,26 @@
 ## 2026-10-03 initial review (ADAPTIVE_IMMUNITY, TCR trunk)
 
 ITK (Q08881) is a Tec-family non-receptor tyrosine kinase of T, NK and mast cells
-[PMID:8364206 "a unique human tyrosine kinase that is expressed mainly in T lymphocytes (EMT) and natural killer (NK) cells"];
-[PMID:18443296 "ITK is expressed in a limited number of cell types, including T cells, NK cells, and mast cells"].
+[source: PMID:8364206 "a unique human tyrosine kinase that is expressed mainly in T lymphocytes (EMT) and natural killer (NK) cells"];
+[source: PMID:18443296 "ITK is expressed in a limited number of cell types, including T cells, NK cells, and mast cells"].
 
 Activation sequence:
 - PH domain recruitment to the membrane via PI3K/PIP3
-  [PMID:17060314 "results in recruitment of Itk to the plasma membrane via its pleckstrin homology domain"].
+  [source: PMID:17060314 "results in recruitment of Itk to the plasma membrane via its pleckstrin homology domain"].
 - SH2 docking on phospho-SLP-76 activates it
-  [PMID:21725281 "Catalytic activation of Itk depends on the inducible interaction of its SH2 domain with the N-terminal tyrosines of SLP-76"];
-  [PMID:17420479 "an ongoing physical interaction between SLP-76 and ITK is required to maintain ITK in an active conformation"].
+  [source: PMID:21725281 "Catalytic activation of Itk depends on the inducible interaction of its SH2 domain with the N-terminal tyrosines of SLP-76"];
+  [source: PMID:17420479 "an ongoing physical interaction between SLP-76 and ITK is required to maintain ITK in an active conformation"].
 - LCK phosphorylates the activation loop (mouse Tyr511 = human Tyr512)
-  [PMID:9312162 "The major site of Lck phosphorylation on Itk was mapped to the conserved tyrosine (Tyr511)"],
+  [source: PMID:9312162 "The major site of Lck phosphorylation on Itk was mapped to the conserved tyrosine (Tyr511)"],
   then Tyr180 in the SH3 domain is autophosphorylated
-  [PMID:12573241 "for Itk Y180"].
+  [source: PMID:12573241 "for Itk Y180"].
 
-Substrates: PLCG1 Y783/Y775 [PMID:17420479 "ITK efficiently phosphorylated Y(783) and Y(775) of PLC-gamma1"];
-LAT C-terminal tyrosines [PMID:12186560]; SLP-76 Y173 [PMID:21725281 "Itk, a kinase that selectively phosphorylated Y173 in vitro"].
+Substrates: PLCG1 Y783/Y775 [source: PMID:17420479 "ITK efficiently phosphorylated Y(783) and Y(775) of PLC-gamma1"];
+LAT C-terminal tyrosines [PMID:12186560]; SLP-76 Y173 [source: PMID:21725281 "Itk, a kinase that selectively phosphorylated Y173 in vitro"].
 
 Kinase-independent: VAV1 localization and actin polarization
-[PMID:15661896 "kinase-independent scaffolding function for Itk in the regulation of Vav"]; [PMID:12682224].
-CypA binds ITK SH2 proline and restrains Th2 signaling [PMID:15308100 "CypA bound Itk via the PPIase active site."].
+[source: PMID:15661896 "kinase-independent scaffolding function for Itk in the regulation of Vav"]; [PMID:12682224].
+CypA binds ITK SH2 proline and restrains Th2 signaling [source: PMID:15308100 "CypA bound Itk via the PPIase active site."].
 
 Disease: LPFS1, R335W in the SH2 domain destabilizes ITK; patients lack NKT cells [PMID:19425169].
 
@@ -48,10 +48,10 @@ Report: `ITK-deep-research-falcon.md` (completed in this session, ~20 min). Used
 Adopted (traced to primary papers, cached and quoted):
 - PLCG1 substrate selection by phosphotyrosine-independent docking of PLCG1 SH2C onto the ITK kinase domain.
   The report cites a 2008 PhD thesis (Min); the peer-reviewed papers are PMID:17439160, PMID:19955438
-  ["phosphorylation of PLC-gamma1 by Itk requires a direct, phosphotyrosine-independent interaction between the Src homology 2 (SH2) domain of PLC-gamma1 and the kinase domain of Itk"]
+  [source: PMID:19955438 "phosphorylation of PLC-gamma1 by Itk requires a direct, phosphotyrosine-independent interaction between the Src homology 2 (SH2) domain of PLC-gamma1 and the kinase domain of Itk"]
   and PMID:23219468 (docking surface = acidic G-helix patch on ITK). Added to core function 1.
 - Human ITK p.Q17X with CD4 lymphopenia and absent iNKT cells: PMID:25061172
-  ["illustrating that the absence of iNKT-cells is a primary phenotype of ITK deficiency"]. Added to NKT row (still non-core) and description.
+  [source: PMID:25061172 "illustrating that the absence of iNKT-cells is a primary phenotype of ITK deficiency"]. Added to NKT row (still non-core) and description.
 - ITK-Ca2+ switch between Th17 and Treg-like cells (mouse): PMID:39042726. Added as support on the cytokine
   production row, kept non-core (necessity, mouse).
 

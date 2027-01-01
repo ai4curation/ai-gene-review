@@ -8,9 +8,7 @@
   full text was available for PMID:17900898, 15840165, 25303524, 26218657,
   18680713, 27799655, 34260587, 30024377 and 23705068.
 - PMID:23705068 was flagged as a key paper, but it is about the sphingolipid-TORC1
-  pathway; daf-7 is used only as an epistasis control [PMID:23705068 "Our
-  additional analysis also suggests that the GlcCer/TORC1 pathway is DAF-7/TGF-β
-  pathway independent"]. It is listed as a LOW-relevance reference.
+  pathway; daf-7 is used only as an epistasis control [source: PMID:23705068 "Our additional analysis also suggests that the GlcCer/TORC1 pathway is DAF-7/TGF-β pathway independent"]. It is listed as a LOW-relevance reference.
 
 ### Decisions
 

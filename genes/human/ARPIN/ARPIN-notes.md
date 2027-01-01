@@ -20,4 +20,4 @@
 ## 2026-10-04 review round (PR #4205)
 
 - GO:0051126 rows changed to GO:0034316. The comparators GMFG, GMFB and PICK1 carry GO:0034316.
-- In endothelium, Arpin acts independently of Arp2/3 [PMID:39298260 "Arpin depletion in Human Umbilical Vein Endothelial Cells causes the formation of actomyosin stress fibers leading to increased permeability in an Arp2/3-independent manner."].
+- In endothelium, Arpin acts independently of Arp2/3 [source: PMID:39298260 "Arpin depletion in Human Umbilical Vein Endothelial Cells causes the formation of actomyosin stress fibers leading to increased permeability in an Arp2/3-independent manner."].

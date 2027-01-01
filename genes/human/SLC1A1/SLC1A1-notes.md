@@ -12,26 +12,26 @@ secondary active transporter that couples uptake of one amino acid to symport of
 and 1 H+ and counter-transport (antiport) of 1 K+, and additionally carries a
 thermodynamically uncoupled anion (Cl-) conductance.
 
-- Coupling stoichiometry established by flux measurements: [PMID:8857541 "three sodium ions and one proton are cotransported with each glutamate ion into the cell, while one potassium ion is transported out of the cell"]. Supports a transmembrane glutamate gradient >10^6.
-- High affinity, electrogenic, plasma-membrane transport: [PMID:7914198 "High affinity transport of glutamate across plasma membranes of brain neurons and epithelial is mediated by a Na(+)- and K(+)-coupled electrogenic transporter"]; Km L-glutamate ~30 µM (Kanai), 18–97 µM across assays (Arriza [PMID:7521911]).
-- Substrate range (UniProt FUNCTION): [file:human/SLC1A1/SLC1A1-uniprot.txt "Sodium-dependent, high-affinity amino acid transporter that mediates the uptake of L-glutamate and also L-aspartate and D-aspartate"]; [file:human/SLC1A1/SLC1A1-uniprot.txt "Can also transport L-cysteine"].
-- Uncoupled chloride flux: [file:human/SLC1A1/SLC1A1-uniprot.txt "Mediates Cl(-) flux that is not coupled to amino acid transport; this avoids the accumulation of negative charges due to aspartate and Na(+) symport"]. This is a substrate-gated anion channel property of EAATs, not a coupled transport step; genuine but non-core.
-- Structure: homotrimer, elevator mechanism; cryo-EM of hEAAT3 with Na+/aspartate [PMID:33658209]. UniProt SUBUNIT: [file:human/SLC1A1/SLC1A1-uniprot.txt "Homotrimer"].
+- Coupling stoichiometry established by flux measurements: [source: PMID:8857541 "three sodium ions and one proton are cotransported with each glutamate ion into the cell, while one potassium ion is transported out of the cell"]. Supports a transmembrane glutamate gradient >10^6.
+- High affinity, electrogenic, plasma-membrane transport: [source: PMID:7914198 "High affinity transport of glutamate across plasma membranes of brain neurons and epithelial is mediated by a Na(+)- and K(+)-coupled electrogenic transporter"]; Km L-glutamate ~30 µM (Kanai), 18–97 µM across assays (Arriza [PMID:7521911]).
+- Substrate range (UniProt FUNCTION): [source: file:human/SLC1A1/SLC1A1-uniprot.txt "Sodium-dependent, high-affinity amino acid transporter that mediates the uptake of L-glutamate and also L-aspartate and D-aspartate"]; [source: file:human/SLC1A1/SLC1A1-uniprot.txt "Can also transport L-cysteine"].
+- Uncoupled chloride flux: [source: file:human/SLC1A1/SLC1A1-uniprot.txt "Mediates Cl(-) flux that is not coupled to amino acid transport; this avoids the accumulation of negative charges due to aspartate and Na(+) symport"]. This is a substrate-gated anion channel property of EAATs, not a coupled transport step; genuine but non-core.
+- Structure: homotrimer, elevator mechanism; cryo-EM of hEAAT3 with Na+/aspartate [PMID:33658209]. UniProt SUBUNIT: [source: file:human/SLC1A1/SLC1A1-uniprot.txt "Homotrimer"].
 
 ## Physiological roles
 
 1. Epithelial (kidney/intestine) reabsorption of glutamate/aspartate — the dominant role in humans:
-   - [PMID:21123949 "SLC1A1 is the major renal transporter of glutamate and aspartate in humans"]; apical proximal tubule: [PMID:21123949 "In normal human kidney, SLC1A1 was distributed at the apical surface throughout the proximal tubule"].
-   - [PMID:33658209 "It is the major glutamate and aspartate transporter outside of the central nervous system, including kidneys and intestines"].
-   - Loss of function → dicarboxylic aminoaciduria (DCBXA, MIM:222730), autosomal recessive; variants R445W and I395del [PMID:21123949 "These mutations of conserved residues impeded or abrogated glutamate and cysteine transport by SLC1A1 and led to near-absent surface expression in a canine kidney cell line"].
-2. Neuronal: somatodendritic glutamate transporter; buffers synaptic/perisynaptic glutamate (minor vs EAAT2). Immunolocalization: [PMID:9409715 "intense labeling of neuronal somata, dendrites, fine-caliber fibers and puncta"]; glia-negative: [PMID:9409715 "astrocytes were not co-labeled for EAAC1"]. Excluded from presynaptic membranes: [PMID:33658209 "excluded from presynaptic membranes"].
-3. Neuronal cysteine uptake → glutathione / antioxidant defense: EAAT3 is the major neuronal Na+-dependent cysteine route: [PMID:21123949 "Neurons use sodium-dependent cysteine uptake as the major route for cysteine uptake (80%-90% of total uptake), most of which is handled by SLC1A1"]; [PMID:33658209 "transport cysteine, which is a rate-limiting intermediate in the biosynthesis of the antioxidant glutathione"]. NOTE: EAAT3 supplies the cysteine substrate; it does not itself catalyse any glutathione-biosynthesis step (GCL/GSS do). So GO:0006750 glutathione biosynthetic process is a substrate-supply/upstream role, not participation → over-annotation. Likewise superoxide metabolic process, neuron apoptosis protection are downstream of transport.
+   - [source: PMID:21123949 "SLC1A1 is the major renal transporter of glutamate and aspartate in humans"]; apical proximal tubule: [source: PMID:21123949 "In normal human kidney, SLC1A1 was distributed at the apical surface throughout the proximal tubule"].
+   - [source: PMID:33658209 "It is the major glutamate and aspartate transporter outside of the central nervous system, including kidneys and intestines"].
+   - Loss of function → dicarboxylic aminoaciduria (DCBXA, MIM:222730), autosomal recessive; variants R445W and I395del [source: PMID:21123949 "These mutations of conserved residues impeded or abrogated glutamate and cysteine transport by SLC1A1 and led to near-absent surface expression in a canine kidney cell line"].
+2. Neuronal: somatodendritic glutamate transporter; buffers synaptic/perisynaptic glutamate (minor vs EAAT2). Immunolocalization: [source: PMID:9409715 "intense labeling of neuronal somata, dendrites, fine-caliber fibers and puncta"]; glia-negative: [source: PMID:9409715 "astrocytes were not co-labeled for EAAC1"]. Excluded from presynaptic membranes: [source: PMID:33658209 "excluded from presynaptic membranes"].
+3. Neuronal cysteine uptake → glutathione / antioxidant defense: EAAT3 is the major neuronal Na+-dependent cysteine route: [source: PMID:21123949 "Neurons use sodium-dependent cysteine uptake as the major route for cysteine uptake (80%-90% of total uptake), most of which is handled by SLC1A1"]; [source: PMID:33658209 "transport cysteine, which is a rate-limiting intermediate in the biosynthesis of the antioxidant glutathione"]. NOTE: EAAT3 supplies the cysteine substrate; it does not itself catalyse any glutathione-biosynthesis step (GCL/GSS do). So GO:0006750 glutathione biosynthetic process is a substrate-supply/upstream role, not participation → over-annotation. Likewise superoxide metabolic process, neuron apoptosis protection are downstream of transport.
 
 ## Regulation / interactions
 
-- ARL6IP5 / GTRAP3-18 (JWA): negative modulator of EAAT3 glutamate uptake [PMID:12562531 "GTRAP3-18 (JWA, Arl6ip5) is a novel protein that interacts with EAAT3 and negatively modulates EAAT3-mediated glutamate uptake"]. UniProt: "Negatively regulated by ARL6IP5."
-- Caveolin-1: negative regulator, forms complexes with EAAT3 [PMID:26690923 "caveolin-1 is a powerful negative regulator of the excitatory glutamate transporters EAAT1, EAAT2, EAAT3, and EAAT4"].
-- Numb: clathrin adaptor directing EAAT3 trafficking via YVNGGF (YxNxxF) motif [PMID:27358480 "Numb ... directly binds the YVNGGF motif and regulates the localization of EAAT3"]; EAAT3 "localizes primarily within the cell and at the apical plasma membrane" — intracellular recycling-endosome pool.
+- ARL6IP5 / GTRAP3-18 (JWA): negative modulator of EAAT3 glutamate uptake [source: PMID:12562531 "GTRAP3-18 (JWA, Arl6ip5) is a novel protein that interacts with EAAT3 and negatively modulates EAAT3-mediated glutamate uptake"]. UniProt: "Negatively regulated by ARL6IP5."
+- Caveolin-1: negative regulator, forms complexes with EAAT3 [source: PMID:26690923 "caveolin-1 is a powerful negative regulator of the excitatory glutamate transporters EAAT1, EAAT2, EAAT3, and EAAT4"].
+- Numb: clathrin adaptor directing EAAT3 trafficking via YVNGGF (YxNxxF) motif [source: PMID:27358480 "Numb ... directly binds the YVNGGF motif and regulates the localization of EAAT3"]; EAAT3 "localizes primarily within the cell and at the apical plasma membrane" — intracellular recycling-endosome pool.
 - Many PDZ scaffolds (DLG1-4/PSD-95, GRIP1/2, PDZK1, NHERF2/4, MPDZ, MAGI1/2, PATJ, TJP1, WHRN) and RNF5, RTN2, SORCS2 (UniProt SUBUNIT/INTERACTION). These are captured as regulation/trafficking context; bare GO:0005515 protein-binding rows are uninformative and removed per policy.
 
 ## Disease
@@ -43,7 +43,7 @@ Core: plasma membrane (GO:0005886), apical plasma membrane in epithelia (GO:0016
 Non-core (genuine but peripheral): somatodendritic/synaptic neuronal compartments (soma,
 dendrite/spine/shaft, perikaryon, axon terminus, synapse, perisynaptic), endosomal
 recycling pool (early/late/recycling endosome membrane), membrane raft/caveolae,
-cell surface, urinary extracellular exosome (HDA, [PMID:19056867 "Normal human urine contains large numbers of exosomes"]).
+cell surface, urinary extracellular exosome (HDA, [source: PMID:19056867 "Normal human urine contains large numbers of exosomes"]).
 "Active in cytoplasm" is misleading (the transport activity is at the PM).
 Glial cell projection ISS is at odds with the neuronal/epithelial expression and
 Shashidharan's astrocyte-negative data → over-annotation (ortholog transfer).

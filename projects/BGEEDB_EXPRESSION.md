@@ -348,15 +348,13 @@ Arx, and enteroendocrine fate in the gut.
     tested, because null mice die early.
   - The evidence: no Pax4 ortholog has an eye or brain phenotype, and Pax4
     and Pax6 cannot substitute for each other. Synteny places Pax4 among
-    the vertebrate Pax4/6/10 genes, which "are not implicated in the
-    development of eyes" (PMID:24951566).
+    the vertebrate Pax4/6/10 genes, which [source: PMID:24951566 "are not implicated in the development of eyes"].
 - **Expression did not decide those rows.** Mouse Pax4 is
   ENRICHED-tier for brain terms, from adult Affymetrix samples and one E13
   in situ timepoint, yet the review removed them. That is rules 1 and 2
   below: presence is not participation.
 - **The IEP chain.** The rat retina paper (PMID:19012751) found Pax4 in
-  photoreceptors, peaking in the adult, and says this "argues against a role
-  in development". The same paper's expression-pattern (IEP) annotations
+  photoreceptors, peaking in the adult, and says this [source: PMID:19012751 "argues against a role in development"]. The same paper's expression-pattern (IEP) annotations
   still reach mouse Pax4 by two routes.
   - **Ensembl orthology projection.** *Retina development* and *circadian
     rhythm* come from PMID:19012751, and *response to cAMP* and *response to
@@ -417,8 +415,7 @@ reviews as the consistency reference and per-gene human Bgee reports.
   2 TOO_GENERAL, 2 REMOVE). Actions match mouse on every shared term.
   - The β-cell role is contributory rather than essential in human:
     knockout stem-cell lines still make β-like cells, and complete loss
-    causes transient neonatal diabetes with "No extra pancreatic features"
-    (PMID:40614820).
+    causes transient neonatal diabetes with [source: PMID:40614820 "No extra pancreatic features"].
   - The human enteroendocrine rows rest on an organoid CRISPR screen.
   - MODY9 is recorded as contested and supports no term.
   - A second blinded OpenScientist run, on PAX4 *retina development*, was

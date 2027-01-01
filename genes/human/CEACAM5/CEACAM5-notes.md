@@ -4,9 +4,7 @@ Deep research providers unavailable in this environment; research from the 18 ca
 UniProt P06731.
 
 ## Topology / localization
-- IgV domain + 3 IgC2 repeats, GPI-anchored: [PMID:3387431 "The COOH-terminal amino acid of
-  carcinoembryonic antigen (CEA) is shown to covalently link with ethanolamine, evidence consistent with
-  the anchorage of CEA to the plasma membrane through a phosphatidylinositol-glycan tail"].
+- IgV domain + 3 IgC2 repeats, GPI-anchored: [source: PMID:3387431 "The COOH-terminal amino acid of carcinoembryonic antigen (CEA) is shown to covalently link with ethanolamine, evidence consistent with the anchorage of CEA to the plasma membrane through a phosphatidylinositol-glycan tail"].
   UniProt: "Cell membrane; Lipid-anchor, GPI-anchor; Extracellular side" and "Localized to the apical
   glycocalyx surface".
 - Conclusion: plasma membrane, outer leaflet, whole mature protein extracellular; apical/glycocalyx in

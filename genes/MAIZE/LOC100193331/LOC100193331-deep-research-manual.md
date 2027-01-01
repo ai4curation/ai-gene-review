@@ -9,8 +9,8 @@ PubMed searches and cached publications under `publications/`.
   100193331 (aliases Zm00001d033180, GRMZM2G103773, Dwarf2; designation "brassinosteroid-deficient
   dwarf1", chromosome 1; from NCBI Gene esummary).
 - GRMZM2G103773 is the gene cloned as maize *brd1* by Makarevitch et al. 2012
-  [PMID:22292043 "the fourth gene (GRMZM2G103773) encodes brassinosteroid C-6 oxidase"], encoding
-  a 465-aa protein [PMID:22292043 "This gene encodes a 465 amino acid protein."], matching the
+  [source: PMID:22292043 "the fourth gene (GRMZM2G103773) encodes brassinosteroid C-6 oxidase"], encoding
+  a 465-aa protein [source: PMID:22292043 "This gene encodes a 465 amino acid protein."], matching the
   length of A0A804M0I4.
 - Family: cytochrome P450 (Pfam PF00067; InterPro IPR001128, IPR002401 E-class group I;
   PROSITE PS00086 heme-binding signature); PANTHER PTHR24286:SF169 "CYTOCHROME P450 85A1";
@@ -22,7 +22,7 @@ PubMed searches and cached publications under `publications/`.
 - Arabidopsis BR6ox (CYP85A1) and tomato DWARF (CYP85A1) expressed in yeast convert several
   6-deoxo BRs to their 6-oxo forms (6-deoxoteasterone -> teasterone; 3-dehydro-6-deoxoteasterone
   -> 3-dehydroteasterone; 6-deoxotyphasterol -> typhasterol; 6-deoxocastasterone ->
-  castasterone) [PMID:11402205 "Our results indicate that the AtBR6ox gene and the tomato Dwarf gene encode steroid-6-oxidases and that these enzymes have a broad substrate specificity."].
+  castasterone) [source: PMID:11402205 "Our results indicate that the AtBR6ox gene and the tomato Dwarf gene encode steroid-6-oxidases and that these enzymes have a broad substrate specificity."].
 - Brassinolide formation (Baeyer-Villiger lactonisation of castasterone) was shown for
   Arabidopsis CYP85A2 and tomato CYP85A3, not for CYP85A1 [PMID:15710611]. Whether the single
   grass CYP85A also makes brassinolide is not established in the maize literature I could read.

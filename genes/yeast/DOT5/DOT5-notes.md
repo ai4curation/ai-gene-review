@@ -4,10 +4,10 @@ Module context: `glutathione_thioredoxin_redox_systems`, thiol_peroxidase_step, 
 
 ## Evidence
 - BCP/PrxQ subfamily, 215 aa, monomer, atypical 2-Cys (intramolecular disulfide) [UniProt:P40553].
-- Activity: [PMID:12730197 "Replacement of Cys-106 or Cys-111 with serine resulted in a complete loss of thioredoxin-linked peroxidase activity."]; [PMID:12730197 "nTPx preferentially reduced alkyl-hydroperoxides rather than H2O2."].
-- Localisation and naming: [PMID:10681558 "Three novel isoforms showed a distinct thiol peroxidase activity supported by thioredoxin, and appeared to be distinctively localized in cytoplasm, mitochondria, and nucleus."].
-- Physiology: [PMID:12730197 "these data demonstrate that nTPx is a thiol peroxidase family acting as alkyl-hydroperoxide reductase in the nucleus during post-diauxic growth"].
-- Chromatin: [PMID:42423308 "Here, we show that Dot5 directly interacts with nucleosomes in vitro, and its HMGN-like motif and the nucleosome acidic patch are critical for this engagement."]; overexpression phenotypes [PMID:42423308 "Further, the increased expression of Dot5 in yeast compromises heterochromatin function, genome stability, and cell growth in an HMGN-dependent manner."].
+- Activity: [source: PMID:12730197 "Replacement of Cys-106 or Cys-111 with serine resulted in a complete loss of thioredoxin-linked peroxidase activity."]; [source: PMID:12730197 "nTPx preferentially reduced alkyl-hydroperoxides rather than H2O2."].
+- Localisation and naming: [source: PMID:10681558 "Three novel isoforms showed a distinct thiol peroxidase activity supported by thioredoxin, and appeared to be distinctively localized in cytoplasm, mitochondria, and nucleus."].
+- Physiology: [source: PMID:12730197 "these data demonstrate that nTPx is a thiol peroxidase family acting as alkyl-hydroperoxide reductase in the nucleus during post-diauxic growth"].
+- Chromatin: [source: PMID:42423308 "Here, we show that Dot5 directly interacts with nucleosomes in vitro, and its HMGN-like motif and the nucleosome acidic patch are critical for this engagement."]; overexpression phenotypes [source: PMID:42423308 "Further, the increased expression of Dot5 in yeast compromises heterochromatin function, genome stability, and cell growth in an HMGN-dependent manner."].
 
 ## Issues
 - PMID:2408019 (IDA nucleus) is an E. coli aroP sequence paper: wrong identifier. Annotation content is right; accepted with WRONG_IDENTIFIER flag.

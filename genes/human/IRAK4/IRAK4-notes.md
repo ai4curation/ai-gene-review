@@ -34,34 +34,25 @@ functions.
 ## Core biology (with provenance)
 
 - Discovery and kinase activity: IRAK4 is the closest human homolog of Drosophila Pelle
-  [PMID:11960013 "IRAK-4 is the closest human homolog to Pelle."]. It phosphorylates IRAK1 in vitro
-  [PMID:11960013 "Here we show that recombinant IRAK-1 is a substrate for IRAK-4, whereas IRAK-1 is
-  not able to phosphorylate IRAK-4 in vitro"], on activation-loop sites
-  [PMID:11960013 "T387 and S376 are the main sites of phosphorylation by both IRAK-1 and IRAK-4"].
+  [source: PMID:11960013 "IRAK-4 is the closest human homolog to Pelle."]. It phosphorylates IRAK1 in vitro
+  [source: PMID:11960013 "Here we show that recombinant IRAK-1 is a substrate for IRAK-4, whereas IRAK-1 is not able to phosphorylate IRAK-4 in vitro"], on activation-loop sites
+  [source: PMID:11960013 "T387 and S376 are the main sites of phosphorylation by both IRAK-1 and IRAK-4"].
   Unlike other IRAKs it needs its kinase activity to activate NF-kB in overexpression
-  [PMID:11960013 "IRAK-4 depends on its kinase activity to activate NF-κB"].
-- Additional substrates: Pellino E3 ligases [PMID:12860405 "Pellino2 is one of the first substrates
-  identified for IRAK1 and IRAK4."; PMID:19264966 "The E3 ubiquitin ligase Pellino can be activated by
-  phosphorylation in vitro, catalyzed by IL-1 receptor-associated kinase 1 (IRAK1) or IRAK4."];
-  IRAK2 [PMID:36865541 "Following activation by IRAK4, IRAK2 is autophosphorylated on residues S136
-  and T140"].
+  [source: PMID:11960013 "IRAK-4 depends on its kinase activity to activate NF-κB"].
+- Additional substrates: Pellino E3 ligases [source: PMID:12860405 "Pellino2 is one of the first substrates identified for IRAK1 and IRAK4."] [source: PMID:19264966 "The E3 ubiquitin ligase Pellino can be activated by phosphorylation in vitro, catalyzed by IL-1 receptor-associated kinase 1 (IRAK1) or IRAK4."];
+  IRAK2 [source: PMID:36865541 "Following activation by IRAK4, IRAK2 is autophosphorylated on residues S136 and T140"].
 - Myddosome: IRAK4 death domain binds MyD88 death domains and in turn recruits IRAK2/IRAK1
-  [PMID:20485341 "Assembly of this helical signalling tower is hierarchical, in which MyD88 recruits
-  IRAK4 and the MyD88-IRAK4 complex recruits the IRAK4 substrates IRAK2 or the related IRAK1."].
+  [source: PMID:20485341 "Assembly of this helical signalling tower is hierarchical, in which MyD88 recruits IRAK4 and the MyD88-IRAK4 complex recruits the IRAK4 substrates IRAK2 or the related IRAK1."].
   Disease/SNP variants in the IRAK4 DD abolish MyD88 binding [PMID:24316379]. Endogenous
-  myddosomes in macrophages have IRAK4 and IRAK2 as core kinases [PMID:38961291 "The proteins in the
-  myddosome core were the kinases IRAK2 and IRAK4"].
+  myddosomes in macrophages have IRAK4 and IRAK2 as core kinases [source: PMID:38961291 "The proteins in the myddosome core were the kinases IRAK2 and IRAK4"].
 - Kinase vs scaffold: In mouse, kinase activity required for MyD88 signalling; the scaffold (not the
   kinase) is also required for TRAF6 activation downstream of both MYD88 and TRIF in TLR4 signalling
   [PMID:35977521]. In human cells the kinase is partly dispensable for cytokine output
-  [PMID:36865541 "Interestingly, inhibition of IRAK4 kinase activity in human macrophages or
-  fibroblasts does not impact cytokine production"]. Both roles are part of the core function.
+  [source: PMID:36865541 "Interestingly, inhibition of IRAK4 kinase activity in human macrophages or fibroblasts does not impact cytokine production"]. Both roles are part of the core function.
 - Human genetics: IRAK4-deficient cells fail to respond to TLR7/8/9 (IFN induction)
-  [PMID:16286015 "The TLR-7-, TLR-8-, and TLR-9-dependent induction of IFN-alpha/beta and -lambda is
-  strictly IRAK-4 dependent"], but respond to TLR3 (TRIF-only) agonists.
+  [source: PMID:16286015 "The TLR-7-, TLR-8-, and TLR-9-dependent induction of IFN-alpha/beta and -lambda is strictly IRAK-4 dependent"], but respond to TLR3 (TRIF-only) agonists.
 - Other: IRAK4 also mediates the MyD88-independent Unc5CL pathway [PMID:22158417]; contributes to
-  non-transcriptional NLRP3 priming [PMID:36865541 "study of non-transcriptional priming of the NLRP3
-  inflammasome revealed an additional role for IRAK4 and IRAK1"].
+  non-transcriptional NLRP3 priming [source: PMID:36865541 "study of non-transcriptional priming of the NLRP3 inflammasome revealed an additional role for IRAK4 and IRAK1"].
 
 ## Curation decisions and rationale
 
@@ -102,8 +93,6 @@ functions.
 
 IRAK3 (genes/human/IRAK3) is a pseudokinase; its kinase annotations are an IRAK-family
 propagation issue. IRAK4 is the catalytically active apical kinase (canonical catalytic motifs
-conserved in IRAK1 and IRAK4 but not IRAK2/IRAK3 [PMID:33238146 "the canonical kinase active site
-motifs are conserved in the catalytically active family members, IRAK1 and IRAK4, but not in the
-pseudokinases IRAK2 and IRAK3"]), so kinase terms are accepted here. Note for IRAK3's review
+conserved in IRAK1 and IRAK4 but not IRAK2/IRAK3 [source: PMID:33238146 "the canonical kinase active site motifs are conserved in the catalytically active family members, IRAK1 and IRAK4, but not in the pseudokinases IRAK2 and IRAK3"]), so kinase terms are accepted here. Note for IRAK3's review
 (not edited): the IRAK3 review keeps several UNDECIDED rows on magnesium ion binding etc.; not
 changed here.

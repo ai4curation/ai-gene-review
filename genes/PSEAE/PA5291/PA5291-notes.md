@@ -18,9 +18,9 @@ PMID:21478341 (Malek et al. 2011) is abstract-only in the cache; the full text w
 
 ### Literature on BetT3 (PA5291)
 
-- Chen & Beattie 2008 abstract: [PMID:18156257 "Functional P. putida and P. aeruginosa transporters were identified, and their possession of a long C-terminal tail suggested an osmoregulatory function for this tail"].
-- Malek et al. 2011: [PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."];
-  [PMID:21478341 "BetT3 was the major choline transporter under hyperosmolar conditions"];
+- Chen & Beattie 2008 abstract: [source: PMID:18156257 "Functional P. putida and P. aeruginosa transporters were identified, and their possession of a long C-terminal tail suggested an osmoregulatory function for this tail"].
+- Malek et al. 2011: [source: PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."];
+  [source: PMID:21478341 "BetT3 was the major choline transporter under hyperosmolar conditions"];
   full text: "Choline transport was decreased by 52% and 80% in the Δ betT1 and Δ betT3 mutants, respectively".
   betT3 is induced by choline and repressed by BetI.
 

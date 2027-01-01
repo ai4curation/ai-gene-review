@@ -10,20 +10,20 @@ ending in a C-terminal RKR di-arginine / KRFY ER-retention/retrieval motif.
 LMAN2L is an L-type (leguminous-type, ConA-like) lectin family member, a paralog of
 LMAN2/VIP36 and related to LMAN1/ERGIC-53. It was identified by profile-based database
 scanning for animal L-type lectins and named VIPL ("VIP36-Like")
-[PMID:12609988 "the sequence of a novel family member related to VIP36, named VIPL for VIP36-like"].
+[source: PMID:12609988 "the sequence of a novel family member related to VIP36, named VIPL for VIP36-like"].
 It is ubiquitously expressed and evolutionarily older than VIP36
-[PMID:12609988 "Sequence analysis suggests that VIPL is a ubiquitously expressed protein and appeared earlier in evolution than VIP36"].
+[source: PMID:12609988 "Sequence analysis suggests that VIPL is a ubiquitously expressed protein and appeared earlier in evolution than VIP36"].
 
 ## Subcellular localization — ER-resident (key distinction from VIP36)
 
 Unlike VIP36 and ERGIC-53 (which cycle in the early secretory pathway), VIPL is a
 **non-cycling resident protein of the ER**
-[PMID:12609988 "Unlike VIP36 and ERGIC-53 that are predominantly associated with postendoplasmic reticulum (ER) membranes and cycle in the early secretory pathway, VIPL is a non-cycling resident protein of the ER"].
+[source: PMID:12609988 "Unlike VIP36 and ERGIC-53 that are predominantly associated with postendoplasmic reticulum (ER) membranes and cycle in the early secretory pathway, VIPL is a non-cycling resident protein of the ER"].
 ER retention depends on a cytoplasmic RKR di-arginine signal
-[PMID:12609988 "Mutagenesis experiments indicate that ER retention of VIPL involves a RKR di-arginine signal"];
+[source: PMID:12609988 "Mutagenesis experiments indicate that ER retention of VIPL involves a RKR di-arginine signal"];
 UniProt records loss of ER retention on RKR->SSS mutagenesis (MUTAGEN 344..346).
 A second study found VIPL "localized primarily to the ER and partly to the Golgi complex"
-[PMID:12878160 "VIPL localized primarily to the ER and partly to the Golgi complex"],
+[source: PMID:12878160 "VIPL localized primarily to the ER and partly to the Golgi complex"],
 consistent with the UniProt subcellular location ("Predominantly found in the endoplasmic
 reticulum. Partly found in the Golgi"). Supports CC = ER membrane (IDA, core) and Golgi
 apparatus (IDA, accepted, minor pool).
@@ -31,9 +31,9 @@ apparatus (IDA, accepted, minor pool).
 ## Molecular function — D-mannose/lectin binding (by homology/domain, not directly shown)
 
 VIPL is a **high-mannose type I membrane glycoprotein with the same domain organization as
-VIP36** [PMID:12609988 "VIPL is a high-mannose type I membrane glycoprotein with similar domain organization as VIP36"].
+VIP36** [source: PMID:12609988 "VIPL is a high-mannose type I membrane glycoprotein with similar domain organization as VIP36"].
 The carbohydrate recognition domain (CRD) was used as the search string to identify it
-[PMID:12878160 "the conserved carbohydrate recognition domain (CRD) as a search string"].
+[source: PMID:12878160 "the conserved carbohydrate recognition domain (CRD) as a search string"].
 Neither cached abstract directly demonstrates D-mannose binding by VIPL itself; the
 D-mannose binding (GO:0005537) assignment rests on the conserved L-type lectin CRD /
 PROSITE L_LECTIN_LIKE profile and homology to VIP36 (whose mannose binding is
@@ -52,15 +52,15 @@ reticulum of a subset of glycoproteins. May function as a regulator of ERGIC-53.
 
 Two complementary lines of evidence:
 - Overexpression of VIPL redistributes ERGIC-53 to the ER, suggesting VIPL is a regulator
-  of ERGIC-53 [PMID:12609988 "Overexpression of VIPL redistributed ERGIC-53 to the ER without affecting the cycling of the KDEL-receptor and the overall morphology of the early secretory pathway. The results suggest that VIPL may function as a regulator of ERGIC-53"].
+  of ERGIC-53 [source: PMID:12609988 "Overexpression of VIPL redistributed ERGIC-53 to the ER without affecting the cycling of the KDEL-receptor and the overall morphology of the early secretory pathway. The results suggest that VIPL may function as a regulator of ERGIC-53"].
 - siRNA knock-down of VIPL slows secretion of two glycoproteins, indicating an ER export
-  receptor role [PMID:12878160 "knock-down of VIPL mRNA using siRNA significantly slowed down the secretion of two glycoproteins (M(R) 35 and 250 kDa) to the medium, suggesting that VIPL may also function as an ER export receptor"].
+  receptor role [source: PMID:12878160 "knock-down of VIPL mRNA using siRNA significantly slowed down the secretion of two glycoproteins (M(R) 35 and 250 kDa) to the medium, suggesting that VIPL may also function as an ER export receptor"].
 
 This supports the core BP framing: regulation of ER export of a subset of glycoproteins /
 ER-to-Golgi transport. The IMP (PMID:12878160, protein transport GO:0015031) and TAS
 (PMID:12878160, ER-to-Golgi vesicle-mediated transport GO:0006888) annotations are core.
 Note that "lectin-like membrane receptors" are thought to be required for efficient export
-of glycoprotein subsets from the ER [PMID:12878160 "Subsets of glycoproteins are thought to require lectin-like membrane receptors for efficient export out of the endoplasmic reticulum (ER)"].
+of glycoprotein subsets from the ER [source: PMID:12878160 "Subsets of glycoproteins are thought to require lectin-like membrane receptors for efficient export out of the endoplasmic reticulum (ER)"].
 
 ## protein folding (GO:0006457 NAS)
 
@@ -106,7 +106,7 @@ gene's importance in neurodevelopment.
 
 The Falcon (Edison Scientific) deep-research report for LMAN2L (28 citations) was reviewed against the existing COMPLETE review. The core experimental references it cites are **already in the review**: the two primary VIPL characterizations (PMID:12609988, PMID:12878160), the disease papers (Rafiullah 2016 = PMID:26566883; Alkhater 2019 = PMID:31020005; Zhou 2023 = PMID:37667433), the Yamamoto 2009 lectin review (PMID:19420740), and the HCMV/TRC8 paper (Hunter et al. 2024 = PMID:38687323). None of these are cached in `publications/`, so no verbatim `supporting_text` could be added. No new resolvable gene-specific PMIDs were found; **no YAML reference changes were made**.
 
-- **(Gene-specific; from already-cited Hunter 2024, PMID:38687323)** First emerging candidate physiological client: surface integrin alpha-6 (ITGA6) is reduced in LMAN2L-deficient cells, consistent with a role in trafficking specific glycoproteins to the plasma membrane [DOI:10.1099/jgv.0.001980, Hunter et al. 2024 "surface ITGA6 was reduced in LMAN2L-deficient cells"]. The Hunter 2024 reference_review in the YAML already records this; reinforces the existing ER-export-receptor BP framing but does not warrant a new annotation (single thesis/paper-level, candidate-stage).
+- **(Gene-specific; from already-cited Hunter 2024, PMID:38687323)** First emerging candidate physiological client: surface integrin alpha-6 (ITGA6) is reduced in LMAN2L-deficient cells, consistent with a role in trafficking specific glycoproteins to the plasma membrane [source: file:human/LMAN2L/LMAN2L-deep-research-falcon.md "surface ITGA6 was reduced in LMAN2L-deficient cells"] (Hunter et al. 2024) (DOI:10.1099/jgv.0.001980). The Hunter 2024 reference_review in the YAML already records this; reinforces the existing ER-export-receptor BP framing but does not warrant a new annotation (single thesis/paper-level, candidate-stage).
 - **(Gene-specific; from Hunter 2024, PMID:38687323)** HCMV pUS2 co-opts the host E3 ligase TRC8 to degrade LMAN2L via ERAD; LMAN2L is downregulated as early as 4 h post-infection, rescued by MG132 (proteasome) but not leupeptin (lysosome), and TRC8 knockdown rescues it. This corroborates the bona fide ER-resident localization. Already captured in the existing reference_review for PMID:38687323; no annotation change.
 - **(Gene-specific, UNVERIFIABLE source)** A 2024 thesis (Casalnuovo, "Characterization of the protein VIP36 and VIPL and identification of their interaction partners") reports a RUSH-based co-IP/MS screen yielding ~87 candidate VIPL interactors/cargos, including COPII components (SEC23A/SEC23B, COPB2). NOT PubMed-indexed (thesis, no PMID); hypothesis-generating only; **not added** to references.
 - **(Gene-specific, UNVERIFIABLE source)** A 2023 Cambridge thesis (Hunter, DOI:10.17863/cam.108565) provides the ~1.5-fold ITGA6 downregulation figure and the secretion-chaperone/handoff-to-ERGIC-53 mechanistic synthesis. Thesis, no PMID; **not added** as a reference (the peer-reviewed Hunter 2024 paper already covers the HCMV/ITGA6 results).

@@ -12,18 +12,10 @@ hydroxylase annoton).
 ## Which hydroxylation
 
 - UbiH is the C1 hydroxylase: 2-octaprenyl-6-methoxyphenol to
-  2-octaprenyl-6-methoxy-1,4-benzoquinol (GO:0008681). [file:ECOLI/ubiH/ubiH-uniprot.txt
-  "Is likely an oxygenase that introduces the hydroxyl group at carbon four of
-  2-octaprenyl-6-methoxyphenol resulting in the formation of
-  2-octaprenyl-6-methoxy-1,4-benzoquinol."] ("carbon four" is the phenol
+  2-octaprenyl-6-methoxy-1,4-benzoquinol (GO:0008681). [source: file:ECOLI/ubiH/ubiH-uniprot.txt "Is likely an oxygenase that introduces the hydroxyl group at carbon four of 2-octaprenyl-6-methoxyphenol resulting in the formation of 2-octaprenyl-6-methoxy-1,4-benzoquinol."] ("carbon four" is the phenol
   numbering of the position that becomes C1 of the quinone.)
-- ubiH mutants accumulate phenolic precursors. [PMID:4572721 "The mutants
-  accumulate small quantities of 2-octaprenyl-6-methoxyphenol, which was
-  isolated and characterized by nuclear magnetic resonance and mass
-  spectrometry, and relatively large amounts of 2-octaprenylphenol"]
-- Light sensitivity is a consequence of accumulated substrate. [PMID:1339425
-  "The photosensitive phenotype appears to be due to the accumulation of the
-  substrate for the reaction catalyzed by the visB (ubiH) gene product"]
+- ubiH mutants accumulate phenolic precursors. [source: PMID:4572721 "The mutants accumulate small quantities of 2-octaprenyl-6-methoxyphenol, which was isolated and characterized by nuclear magnetic resonance and mass spectrometry, and relatively large amounts of 2-octaprenylphenol"]
+- Light sensitivity is a consequence of accumulated substrate. [source: PMID:1339425 "The photosensitive phenotype appears to be due to the accumulation of the substrate for the reaction catalyzed by the visB (ubiH) gene product"]
 
 ## Decisions
 

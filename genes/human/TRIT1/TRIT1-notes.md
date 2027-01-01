@@ -9,10 +9,10 @@ UniProt record directly.
 
 ## Literature used
 
-- Golovko et al. 2000 [PMID:11111046 "Expression of the gene in a Saccharomyces cerevisiae mutant lacking the endogenous tRNA isopentenyl transferase MOD5 resulted in functional complementation and reintroduction of isopentenyladenosine into tRNA"] (abstract only).
-- Lamichhane et al. 2013 [PMID:24126054 "only tRNA(Ser)AGA, tRNA(Ser)CGA, tRNA(Ser)UGA, and selenocysteine tRNA with UCA"] - the cytosolic substrate set; mt-tRNA(Ser)UGA and mt-tRNA(Trp) also carry i6A37.
-- Yarham et al. 2014, COXPD35 [PMID:24901367 "We show that patient cells bearing the p.Arg323Gln TRIT1 mutation are severely deficient in i6A37 in both cytosolic and mitochondrial tRNAs"]; dual cytosol/matrix localization by sub-fractionation.
-- Schöller et al. 2021 (METTL8) [PMID:34774131 "our biochemical reconstitution revealed that METTL8 requires prior TRIT1 activity"].
+- Golovko et al. 2000 [source: PMID:11111046 "Expression of the gene in a Saccharomyces cerevisiae mutant lacking the endogenous tRNA isopentenyl transferase MOD5 resulted in functional complementation and reintroduction of isopentenyladenosine into tRNA"] (abstract only).
+- Lamichhane et al. 2013 [source: PMID:24126054 "only tRNA(Ser)AGA, tRNA(Ser)CGA, tRNA(Ser)UGA, and selenocysteine tRNA with UCA"] - the cytosolic substrate set; mt-tRNA(Ser)UGA and mt-tRNA(Trp) also carry i6A37.
+- Yarham et al. 2014, COXPD35 [source: PMID:24901367 "We show that patient cells bearing the p.Arg323Gln TRIT1 mutation are severely deficient in i6A37 in both cytosolic and mitochondrial tRNAs"]; dual cytosol/matrix localization by sub-fractionation.
+- Schöller et al. 2021 (METTL8) [source: PMID:34774131 "our biochemical reconstitution revealed that METTL8 requires prior TRIT1 activity"].
 
 ## Curation decisions
 

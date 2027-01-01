@@ -35,9 +35,9 @@ Species status: no donkey experiments. Every function is inferred from human and
 Key decisions:
 - NEW GO:0098632 cell-cell adhesion mediator activity, the MF behind the accepted adhesion processes.
 - GO:0051606 detection of stimulus: MARK_AS_OVER_ANNOTATED. CADM1 is what CRTAM-bearing cells detect
-  [PMID:15811952 "natural killer (NK) cells and CD8+ T cells recognize Necl-2 through a receptor known as class I-restricted T-cell-associated molecule (CRTAM)"].
+  [source: PMID:15811952 "natural killer (NK) cells and CD8+ T cells recognize Necl-2 through a receptor known as class I-restricted T-cell-associated molecule (CRTAM)"].
 - GO:0097021 lymphocyte migration into lymphoid organs: MARK_AS_OVER_ANNOTATED. The mouse IMP reports
-  gut T-cell residency, with CADM1 as the DC ligand [PMID:24687959 "Crtam−/− and Cadm1−/− mice almost completely lacked CD4+CD8+ T cells in the intestinal epithelium under steady-state conditions"].
+  gut T-cell residency, with CADM1 as the DC ligand [source: PMID:24687959 "Crtam−/− and Cadm1−/− mice almost completely lacked CD4+CD8+ T cells in the intestinal epithelium under steady-state conditions"].
 - GO:0008021 synaptic vesicle: UNDECIDED. The source paper is abstract-only and the location conflicts
   with plasma-membrane topology.
 - synapse and neuron projection: MODIFY to the specific descendants this gene already carries.

@@ -2,27 +2,27 @@
 
 UniProt Q9Y2U5, 619 aa. N-terminal PB1 domain (PB1_MEKK2/3, IPR034879), C-terminal STE11-family
 Ser/Thr kinase domain. Close paralog of MAP3K3/MEKK3 (kinase domains ~94% conserved)
-[PMID:8621389 "The kinase domains encoded in the COOH-terminal moiety are 94% conserved"].
+[source: PMID:8621389 "The kinase domains encoded in the COOH-terminal moiety are 94% conserved"].
 
 ## Molecular function
 
 - MAP3K that phosphorylates and activates MAP2Ks. Original cloning: immunoprecipitated MEKK2
   phosphorylated MEK1 and JNKK; overexpression activates ERK1/2 and JNK but not p38
-  [PMID:8621389 "Immunoprecipitated MEKK 2 phosphorylated the MAP kinase kinases, MEK 1, and JNK kinase."].
+  [source: PMID:8621389 "Immunoprecipitated MEKK 2 phosphorylated the MAP kinase kinases, MEK 1, and JNK kinase."].
 - Best-established physiological substrate: MEK5 (MAP2K5), recruited through PB1-PB1 heterodimerization
-  [PMID:12912994 "Deletion or mutation of the MEKK2 PB1 domain abolishes MEKK2-MEK5 complexes"],
-  [PMID:11073940 "we have identified MEK5, the MAPK kinase in the big mitogen-activated protein kinase 1 (BMK1)/ERK5 pathway, as a binding partner for MEKK2"].
+  [source: PMID:12912994 "Deletion or mutation of the MEKK2 PB1 domain abolishes MEKK2-MEK5 complexes"],
+  [source: PMID:11073940 "we have identified MEK5, the MAPK kinase in the big mitogen-activated protein kinase 1 (BMK1)/ERK5 pathway, as a binding partner for MEKK2"].
 - Direct phosphorylation of MEK5 (Ser311/Thr315) and MKK6 (Ser207), with a kinase-dead D483N control,
   and a 2.4 A kinase-domain crystal structure showing an alphaG-centred dimerization surface needed for
-  autophosphorylation, conserved with MEKK3 [PMID:41318559 "we find that MEKK2 efficiently phosphorylates MEK5, but that its inactivation by D483N mutation results in loss of MEK5 phosphorylation"].
+  autophosphorylation, conserved with MEKK3 [source: PMID:41318559 "we find that MEKK2 efficiently phosphorylates MEK5, but that its inactivation by D483N mutation results in loss of MEK5 phosphorylation"].
 - MKK7/JNK branch in mast cells: MEKK2 disruption inhibits FcepsilonRI-induced MKK7 activation
-  [PMID:11274363 "MKK7 is activated in response to cross-linking of FcepsilonRI, and this activation is inhibited by MAP/ERK kinase (MEK) kinase 2 (MEKK2) gene disruption"].
-  But in T cells Mekk2 loss does not block JNK (moderately enhances it) [PMID:12138187 "TCR-mediated c-Jun N-terminal kinase activation was not blocked but moderately enhanced in Mekk2(-/-) T cells"].
+  [source: PMID:11274363 "MKK7 is activated in response to cross-linking of FcepsilonRI, and this activation is inhibited by MAP/ERK kinase (MEK) kinase 2 (MEKK2) gene disruption"].
+  But in T cells Mekk2 loss does not block JNK (moderately enhances it) [source: PMID:12138187 "TCR-mediated c-Jun N-terminal kinase activation was not blocked but moderately enhanced in Mekk2(-/-) T cells"].
   So the JNK branch is context-dependent; not proposed as a NEW term.
 
 ## Biological process
 
-- ERK5 cascade: MEKK2-MEK5-ERK5-MEF2C module in mast cells [PMID:14515274 "these data define an activation module, MEKK2-MEK5-ERK5-MEF2C in the transcriptional activation of c-Jun in mast cells"].
+- ERK5 cascade: MEKK2-MEK5-ERK5-MEF2C module in mast cells [source: PMID:14515274 "these data define an activation module, MEKK2-MEK5-ERK5-MEF2C in the transcriptional activation of c-Jun in mast cells"].
   Free PB1 domain of MEKK2/3 selectively blocks ERK5 but not p38/JNK [PMID:12912994].
 - Hyperosmotic stress: MEKK2 mediates transient ERK activation, terminated by CHIP (STUB1)-dependent
   degradation [PMID:20588253].
@@ -34,7 +34,7 @@ Ser/Thr kinase domain. Close paralog of MAP3K3/MEKK3 (kinase domains ~94% conser
 
 ## Localization
 
-- Cytosolic at rest; translocates to nucleus on EGF [PMID:15075238 "their upstream activator MEKK2 is localized mainly in the cytosol of resting cells, and translocates into the nucleus upon EGF stimulation"].
+- Cytosolic at rest; translocates to nucleus on EGF [source: PMID:15075238 "their upstream activator MEKK2 is localized mainly in the cytosol of resting cells, and translocates into the nucleus upon EGF stimulation"].
 - HPA IDA: cytosol + nucleoplasm (GO_REF:0000052).
 
 ## Annotation issues
@@ -56,10 +56,10 @@ Ser/Thr kinase domain. Close paralog of MAP3K3/MEKK3 (kinase domains ~94% conser
 ## Audit (second pass)
 
 - Replaced deep-research (secondary) support for the 14-3-3 protein-binding MODIFYs with primary papers:
-  [PMID:23963453 "We have found that MEKK2 is regulated through a phosphorylation-dependent association with 14-3-3"],
-  [PMID:9452471 "14-3-3 proteins also interacted with MEKK1 and MEKK2, but not MEKK4."]. MEKK3 comparison now cites
+  [source: PMID:23963453 "We have found that MEKK2 is regulated through a phosphorylation-dependent association with 14-3-3"],
+  [source: PMID:9452471 "14-3-3 proteins also interacted with MEKK1 and MEKK2, but not MEKK4."]. MEKK3 comparison now cites
   PMID:18308725 (pThr294) and PMID:16407301 (pSer526).
 - Added reference_review to all references; tightened description (Ser519 autophosphorylation, Lad/RIBP, viable knockout
-  [PMID:12138187 "Mekk2(-/-) mice are viable and fertile"]).
+  [source: PMID:12138187 "Mekk2(-/-) mice are viable and fertile"]).
 - Suggested question on MEKK2 vs MEKK3 dominance checked against PMID:11073940 abstract (kinase-inactive MEKK3, not
   MEKK2, blocked EGF/H2O2 ERK5 activation in Cos7/HEK293; reverse in D10 T cells).

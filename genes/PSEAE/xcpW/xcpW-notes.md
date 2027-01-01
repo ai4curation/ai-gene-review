@@ -13,23 +13,14 @@ cached with `ai-gene-review fetch-pmid` (abstract only). PMID:8331069 has a PMC 
 - GspJ-family minor pseudopilin (UniProt "Belongs to the GSP J family"; NCBIfam TIGR01711,
   InterPro IPR010055, Pfam PF11612 T2SSJ, PANTHER PTHR39583:SF2).
 - Prepilin-like precursor processed and N-methylated by PilD; inner membrane before and after
-  processing [PMID:8331069 "Sequence analysis of XcpT-W has shown that these proteins, like mature
-  pilin, contain N-methylphenylalanine as the N-terminal amino acid"; "the precursor forms of
-  XcpT-W are located predominantly in the bacterial inner membrane, and their localization is not
-  altered after PilD-mediated removal of the leader sequence"].
-- Required for excretion: the four pdd genes (= xcpT-W) [PMID:1309616 "Site-specific mutations
-  within these genes have shown that they are required for protein excretion"].
-- Cross-links with PilA and XcpT [PMID:9282737 "XcpW and XcpU can also be crosslinked to form
-  dimeric complexes with PilA"; "When expression of XcpT is increased, its homodimers, as well as
-  XcpT/XcpW heterodimers, can be detected"].
-- Tip complex XcpU-V-W-X; XcpW recruits XcpU [PMID:19828448 "Then the ternary complex recruits
-  XcpU(H) through a direct interaction with XcpW(J)"].
+  processing [source: PMID:8331069 "Sequence analysis of XcpT-W has shown that these proteins, like mature pilin, contain N-methylphenylalanine as the N-terminal amino acid"] [source: PMID:8331069 "the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane, and their localization is not altered after PilD-mediated removal of the leader sequence"].
+- Required for excretion: the four pdd genes (= xcpT-W) [source: PMID:1309616 "Site-specific mutations within these genes have shown that they are required for protein excretion"].
+- Cross-links with PilA and XcpT [source: PMID:9282737 "XcpW and XcpU can also be crosslinked to form dimeric complexes with PilA"] [source: PMID:9282737 "When expression of XcpT is increased, its homodimers, as well as XcpT/XcpW heterodimers, can be detected"].
+- Tip complex XcpU-V-W-X; XcpW recruits XcpU [source: PMID:19828448 "Then the ternary complex recruits XcpU(H) through a direct interaction with XcpW(J)"].
 - Structure: type IVa pilin fold; disordered C-terminal 31 residues dispensable for secretion
-  [PMID:21245534 "Deletion of this unstructured region of XcpW(J) did not prevent type II secretion
-  in vivo"].
+  [source: PMID:21245534 "Deletion of this unstructured region of XcpW(J) did not prevent type II secretion in vivo"].
 - XcpVW is the core of the tip; xcpW mutant has reduced LasB secretion, complemented
-  [PMID:30346996 "The absence of either XcpV or -W resulted in the non-functional T2SS"; "The
-  supernatant of the xcpW mutant also had less LasB activity than the mutants of xcpU and -X"].
+  [source: PMID:30346996 "The absence of either XcpV or -W resulted in the non-functional T2SS"] [source: PMID:30346996 "The supernatant of the xcpW mutant also had less LasB activity than the mutants of xcpU and -X"].
 
 ### PseudoCAP rows
 

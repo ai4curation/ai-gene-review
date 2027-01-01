@@ -21,7 +21,7 @@ There is **no metalloprotease domain and no disintegrin-like domain**. This is s
 three independent ways:
 
 - UniProt's own `CAUTION` line: `lacks the metalloprotease and disintegrin-like domains which are` typical of that family (`ECO:0000305`);
-- the cloning paper [PMID:14667842 "These multi-domain proteins lack both a protease domain and a disintegrin-like domain but are remarkably similar in their domain organization to the ADAMTS proteases, hence the name ADAMTS-like."];
+- the cloning paper [source: PMID:14667842 "These multi-domain proteins lack both a protease domain and a disintegrin-like domain but are remarkably similar in their domain organization to the ADAMTS proteases, hence the name ADAMTS-like."];
 - absence of any M12B/peptidase signature in the InterPro/Pfam/PROSITE match list, which
   contains only TSP1, Ig, `ADAMTS_CR_3` and PLAC.
 
@@ -29,9 +29,9 @@ So the "ADAMTSL proteins lack the catalytic domain" premise **is** true for ADAM
 established here from the record, not assumed. The consequence for this review is the
 *opposite* of the usual campaign pattern, see §3.
 
-Product size in cells: [PMID:14667842 "Using these and a monoclonal antibody to a C-terminal myc tag, we show that in transfected COS-7 cells, punctin-2 is expressed as a 210-kDa glycoprotein that is located in the extracellular matrix."]
+Product size in cells: [source: PMID:14667842 "Using these and a monoclonal antibody to a C-terminal myc tag, we show that in transfected COS-7 cells, punctin-2 is expressed as a 210-kDa glycoprotein that is located in the extracellular matrix."]
 
-Expression is broad: [PMID:17597111 "ADAMTSL3 is expressed in epithelial cells of the colon, fallopian tube, skin, breast, prostate, epididymis, liver, pancreatic islets and bile ducts, as well as by vascular endothelial cells, smooth muscle cells, fibroblasts, cortical and ganglionic neurons and cardiac myocytes."]
+Expression is broad: [source: PMID:17597111 "ADAMTSL3 is expressed in epithelial cells of the colon, fallopian tube, skin, breast, prostate, epididymis, liver, pancreatic islets and bile ducts, as well as by vascular endothelial cells, smooth muscle cells, fibroblasts, cortical and ganglionic neurons and cardiac myocytes."]
 
 ## 2. The GOA record is tiny and lopsided
 
@@ -121,18 +121,18 @@ the query. The script raises if that control fails.
 
 The most important paper for this gene's molecular function is not in its GOA at all.
 
-[PMID:22242013 "Similar to ADAMTSL-6 [24], ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."]
+[source: PMID:22242013 "Similar to ADAMTSL-6 [24], ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."]
 — surface plasmon resonance against recombinant fibrillin-1 polypeptide rF90.
 
-- [PMID:22242013 "Full-length ADAMTSL-2 (320-0 nM) interacts with rF90, as does the C-terminal end of ADAMTSL-3 (80-0 nM)."]
-- Specificity control: [PMID:22242013 "ADAMTSL-2, -3, and -6 and papilin polypeptides did not bind to recombinant fibrillin-1 polypeptides with the WMS three-domain deletion (Figure 5a and Table S1)."] — the Weill–Marchesani three-domain deletion abolishes binding, so the interaction maps to a defined region of fibrillin-1.
-- [PMID:22242013 "SPR also showed that the C-terminal end of ADAMTS-10 interacted with the C-terminal end of ADAMTSL-3 with high binding affinity (KD = 2 nM) (Figure 5c)."] — and this is selective: [PMID:22242013 "However, neither ADAMTSL-2 nor -1 bound to ADAMTS-10, indicating that ADAMTS enzymes may partner only with specific ADAMTSL proteins."]
-- [PMID:22242013 "Binding between ADAMTSL-3 and the C-terminal domains of LTBP-1 was also detected, but neither ADAMTSL-2 nor -3 interacted with LTBP-4."] — again selective.
+- [source: PMID:22242013 "Full-length ADAMTSL-2 (320-0 nM) interacts with rF90, as does the C-terminal end of ADAMTSL-3 (80-0 nM)."]
+- Specificity control: [source: PMID:22242013 "ADAMTSL-2, -3, and -6 and papilin polypeptides did not bind to recombinant fibrillin-1 polypeptides with the WMS three-domain deletion (Figure 5a and Table S1)."] — the Weill–Marchesani three-domain deletion abolishes binding, so the interaction maps to a defined region of fibrillin-1.
+- [source: PMID:22242013 "SPR also showed that the C-terminal end of ADAMTS-10 interacted with the C-terminal end of ADAMTSL-3 with high binding affinity (KD = 2 nM) (Figure 5c)."] — and this is selective: [source: PMID:22242013 "However, neither ADAMTSL-2 nor -1 bound to ADAMTS-10, indicating that ADAMTS enzymes may partner only with specific ADAMTSL proteins."]
+- [source: PMID:22242013 "Binding between ADAMTSL-3 and the C-terminal domains of LTBP-1 was also detected, but neither ADAMTSL-2 nor -3 interacted with LTBP-4."] — again selective.
 
 **Internal contradiction in that paper, which changes the evidence code.** The Results
 describe the reagents as `recombinant human ADAMTSL-1, -2, -3, and mouse papilin
 polypeptides`, but the Methods say
-[PMID:22242013 "Constructs for ADAMTSL3 were made using a clone (RIKEN) and mouse lung cDNA."]
+[source: PMID:22242013 "Constructs for ADAMTSL3 were made using a clone (RIKEN) and mouse lung cDNA."]
 (and, in the same paragraph, that ADAMTSL2 came from a mouse RIKEN clone, contradicting
 the same sentence). A RIKEN clone plus mouse lung cDNA is mouse. Only ADAMTSL1 is
 explicitly human (`Full-length ADAMTSL1 was obtained from human fibroblast cDNA`). The
@@ -141,30 +141,30 @@ annotation should be `ISS` with the mouse orthologue as supporting entity, not `
 discrepancy is recorded rather than resolved — it is a question for the authors.
 
 **Explicit negative in the same paper**, which bounds how far the fibrillin link can be
-taken: [PMID:22242013 "Since antibodies specific for ADAMTSL-2 and -3 are not yet available, we were unable to determine whether these proteins also colocalize with fibrillin-1 in skin and whether these are also reduced in WMΔ mutant mice."]
+taken: [source: PMID:22242013 "Since antibodies specific for ADAMTSL-2 and -3 are not yet available, we were unable to determine whether these proteins also colocalize with fibrillin-1 in skin and whether these are also reduced in WMΔ mutant mice."]
 No published work localises ADAMTSL3 protein to a microfibril or an elastic fibre. That
 matters for the `GO:0071953` row (§6).
 
 ## 5. TGF-β, and the strongest human-cell experiment
 
-[PMID:36539599 "Here we show that the secreted glycoprotein ADAMTSL3 regulates TGFβ in the heart."]
+[source: PMID:36539599 "Here we show that the secreted glycoprotein ADAMTSL3 regulates TGFβ in the heart."]
 
-Loss of function (mouse): [PMID:36539599 "We found that Adamtsl3 knock-out mice develop exacerbated cardiac dysfunction and dilatation with increased mortality, and hearts show increased TGFβ activity and CFB activation after pressure overload by aortic banding."]
+Loss of function (mouse): [source: PMID:36539599 "We found that Adamtsl3 knock-out mice develop exacerbated cardiac dysfunction and dilatation with increased mortality, and hearts show increased TGFβ activity and CFB activation after pressure overload by aortic banding."]
 
 Gain of function, and this one is **human cells with the human protein**:
-[PMID:36539599 "For further mechanistic insights, we overexpressed full-length ADAMTSL3 (L3) and a vehicle control adenovirus (veh) in cultures of human foetal CFBs (hfCFBs) (Fig. S5a), which form an extensive ECM network11."]
+[source: PMID:36539599 "For further mechanistic insights, we overexpressed full-length ADAMTSL3 (L3) and a vehicle control adenovirus (veh) in cultures of human foetal CFBs (hfCFBs) (Fig. S5a), which form an extensive ECM network11."]
 with the readout
-[PMID:36539599 "Immunoblotting revealed reduced pSMAD (Fig. 4h) and reduced active TGFβ (Fig. 4i), indicating reduced TGFβ signalling."]
+[source: PMID:36539599 "Immunoblotting revealed reduced pSMAD (Fig. 4h) and reduced active TGFβ (Fig. 4i), indicating reduced TGFβ signalling."]
 and
-[PMID:36539599 "Additionally, levels of the LLC, consisting of the latency-associated peptide (LAP), transcribed from the TGFB1 gene, and LTBP1 were reduced in L3 cell and ECM lysates (Fig. 4j-k), indicating reduced TGFβ production."]
+[source: PMID:36539599 "Additionally, levels of the LLC, consisting of the latency-associated peptide (LAP), transcribed from the TGFB1 gene, and LTBP1 were reduced in L3 cell and ECM lysates (Fig. 4j-k), indicating reduced TGFβ production."]
 
 Adenoviral overexpression is a perturbation, so this is **IMP**, not IDA. The two halves
 agree in sign, which is what makes the negative-regulation call safe:
-[PMID:36539599 "Taken together, the loss-of-function and gain-of-function studies suggest ADAMTSL3 as an inhibitor of TGFβ signalling in the heart in vivo and in cardiac fibroblasts in vitro."]
+[source: PMID:36539599 "Taken together, the loss-of-function and gain-of-function studies suggest ADAMTSL3 as an inhibitor of TGFβ signalling in the heart in vivo and in cardiac fibroblasts in vitro."]
 
 The mechanism is consistent with §4: LTBP-1 and fibrillin-1 are the two proteins that
 sequester the large latent TGF-β complex in the matrix, and ADAMTSL3 binds both. The same
-paper frames the family this way: [PMID:36539599 "ADAMTSLs are structurally related to the ADAMTS ECM proteases12, but lack a catalytic domain, leaving their biological function largely unknown."]
+paper frames the family this way: [source: PMID:36539599 "ADAMTSLs are structurally related to the ADAMTS ECM proteases12, but lack a catalytic domain, leaving their biological function largely unknown."]
 
 **Not** annotated: the cardiac phenotypes themselves. Those are mouse, and a
 pressure-overload phenotype is a stress response rather than a normal-physiology process
@@ -261,8 +261,8 @@ Two newer screens are in IntAct but **not** in GOA and so are out of scope here:
 
 Two strong mouse papers, both from the Tyagarajan group:
 
-- [PMID:37572323 "Here, we identify that the secreted protein Adamtsl3 functions as critical hippocampal synapse organizer acting through the transmembrane receptor DCC (deleted in colorectal cancer)."] and [PMID:37572323 "We demonstrate that early post-natal deletion of Adamtsl3 in neurons impairs DCC protein expression, causing reduced density of both glutamatergic and GABAergic synapses."]
-- [PMID:42277231 "Here, we identify the schizophrenia-associated glycoprotein Adamtsl3 as a PV+ cell-autonomous regulator of PNN integrity."] and [PMID:42277231 "Mechanistically, Adamtsl3 modulates matrix metalloprotease-9 (MMP9) activity, and Adamtsl3 deletion results in elevated MMP9 levels, PNN reduction, decreased Otx2 uptake, and heightened oxidative stress in PV+ cells."]
+- [source: PMID:37572323 "Here, we identify that the secreted protein Adamtsl3 functions as critical hippocampal synapse organizer acting through the transmembrane receptor DCC (deleted in colorectal cancer)."] and [source: PMID:37572323 "We demonstrate that early post-natal deletion of Adamtsl3 in neurons impairs DCC protein expression, causing reduced density of both glutamatergic and GABAergic synapses."]
+- [source: PMID:42277231 "Here, we identify the schizophrenia-associated glycoprotein Adamtsl3 as a PV+ cell-autonomous regulator of PNN integrity."] and [source: PMID:42277231 "Mechanistically, Adamtsl3 modulates matrix metalloprotease-9 (MMP9) activity, and Adamtsl3 deletion results in elevated MMP9 levels, PNN reduction, decreased Otx2 uptake, and heightened oxidative stress in PV+ cells."]
 
 The perineuronal net is a specialised extracellular matrix, so the second paper is
 independent corroboration that ADAMTSL3 is involved in extracellular matrix organisation —
@@ -272,17 +272,17 @@ Synapse organisation is proposed as a `NEW` row with **ISS**, not IMP: the condi
 knockouts are mouse. The orthology is well founded — the *C. elegans* orthologue is a
 synaptic organiser too ([PMID:24896188] "C. elegans Punctin specifies cholinergic versus
 GABAergic identity of postsynaptic domains") and MADD-4 signals through the DCC orthologue
-UNC-40 ([PMID:22014523 "MADD-4's activity is dependent on UNC-40/DCC, a netrin receptor, which functions cell-autonomously to direct membrane extension."]), which is the same
+UNC-40 ([source: PMID:22014523 "MADD-4's activity is dependent on UNC-40/DCC, a netrin receptor, which functions cell-autonomously to direct membrane extension."]), which is the same
 receptor as in the mouse hippocampus. Human relevance is supported by ADAMTSL3 protein
 being present in human cortical and ganglionic neurons (§1, PMID:17597111).
 
 One caution worth writing down: MADD-4/Ce-Punctin is the orthologue of **both** ADAMTSL1
-and ADAMTSL3 — [PMID:22014523 "The biological role of MADD-4 orthologs, including ADAMTSL1 and 3 in mammals, is unknown."] — so worm synaptic phenotypes cannot be assigned to
+and ADAMTSL3 — [source: PMID:22014523 "The biological role of MADD-4 orthologs, including ADAMTSL1 and 3 in mammals, is unknown."] — so worm synaptic phenotypes cannot be assigned to
 ADAMTSL3 alone. The mouse conditional knockouts can.
 
 ## 9. Human genetics — real signal, but not GO-annotatable
 
-- Height: `ADAMTSL3` is one of the 20 loci in [PMID:18391952 "The genes implicate a number of biological pathways and processes in the normal determination of human height, including Hedgehog signaling (IHH, HHIP, PTCH1), basic cell cycle regulation (CDK6, one of the cyclin-dependent kinases implicated in cell cycle progression13), extracellular matrix (ADAMTSL3 and EFEMP1) and chromatin rearrangement and polycomb proteins (HMGA2 and SCMH1)."], and the locus recurs across lean-mass and body-composition GWAS.
+- Height: `ADAMTSL3` is one of the 20 loci in [source: PMID:18391952 "The genes implicate a number of biological pathways and processes in the normal determination of human height, including Hedgehog signaling (IHH, HHIP, PTCH1), basic cell cycle regulation (CDK6, one of the cyclin-dependent kinases implicated in cell cycle progression13), extracellular matrix (ADAMTSL3 and EFEMP1) and chromatin rearrangement and polycomb proteins (HMGA2 and SCMH1)."], and the locus recurs across lean-mass and body-composition GWAS.
 - Schizophrenia: [PMID:21239144] — an imputation/resequencing follow-up that refines but
   does not resolve the association; its own conclusion is that ADAMTSL3 remains "a
   candidate for further investigation".
@@ -298,12 +298,12 @@ suggested experiments.
 
 - [PMID:32266537] is a **genome-wide CRISPR screen** in one HCC line; the ADAMTSL3 result is
   "sgRNAs targeting the ADAMTSL3 and PTEN genes appeared twice on the list", followed by
-  [PMID:32266537 "Moreover, knocking out either the ADAMTSL3 or PTEN genes promoted either the proliferation or metastasis of HCC cells, respectively."]. Single line, single screen,
+  [source: PMID:32266537 "Moreover, knocking out either the ADAMTSL3 or PTEN genes promoted either the proliferation or metastasis of HCC cells, respectively."]. Single line, single screen,
   no mechanism. Not annotated.
 - [PMID:18474779] is cited by the affinage record as showing "an antiangiogenic role for
   ADAMTSL-3". It does not. The paper compares POAG with normal optic-nerve-head astrocytes
   and finds ADAMTSL-3 among the transcripts raised in POAG astrocytes
-  ([PMID:18474779 "The ONH astrocytes from donors with POAG decreased expression of proangiogenic factors (vascular endothelial growth factor C and platelet-derived growth factor A) and increased expression of antiangiogenic factors (collagen XVIII and ADAMTSL-3) when compared with normal ONH astrocytes."]); the tube-formation assay compares
+  ([source: PMID:18474779 "The ONH astrocytes from donors with POAG decreased expression of proangiogenic factors (vascular endothelial growth factor C and platelet-derived growth factor A) and increased expression of antiangiogenic factors (collagen XVIII and ADAMTSL-3) when compared with normal ONH astrocytes."]); the tube-formation assay compares
   whole astrocyte populations, with no ADAMTSL3 perturbation. Correlation, not function.
   Marked `MISCITED` in `reference_review`.
 
@@ -318,7 +318,7 @@ used from the record was nonetheless re-verified against the cited PMIDs, per th
 Defects found in the record itself:
 
 1. **Mis-joined citation.** It attributes "functions as a synaptic organizer specifying
-   postsynaptic neurotransmitter receptor domain identity" to `[PMID:14667842, PMID:24896188]`.
+   postsynaptic neurotransmitter receptor domain identity" to [PMID:14667842, PMID:24896188].
    PMID:14667842 is the 2003 ECM cloning paper and contains no synaptic content whatever;
    PMID:24896188 is about the *worm* protein. The claim about the human protein is assembled
    across two sources neither of which makes it. Every constituent statement is individually
@@ -385,7 +385,7 @@ kind:
    described in the review but carried no term of its own. It does now, as `ISS` with the
    same reagent-species caveat as `GO:0050840`. Deliberately *not* an inhibitor term: the
    contact is with ADAMTS-10's non-catalytic Tsp1 region
-   ([PMID:22242013 "The C-terminal recombinant ADAMTS-10 polypeptide used in the SPR studies represents the noncatalytic region of ADAMTS-10, a region composed primarily of Tsp1 repeats (Figure S3)."]),
+   ([source: PMID:22242013 "The C-terminal recombinant ADAMTS-10 polypeptide used in the SPR studies represents the noncatalytic region of ADAMTS-10, a region composed primarily of Tsp1 repeats (Figure S3)."]),
    so nothing has been shown about its activity. The merged ADAMTSL4 review also carries
    `GO:0002020`, so the paralogues stay consistent.
 
@@ -417,7 +417,7 @@ Derived independently here, offered as claims to check rather than facts to inhe
 - ADAMTSL1 and ADAMTSL3 are **co-orthologues of the same worm gene** madd-4/Ce-Punctin
   (PMID:22014523), so worm synaptic data are shared between them and cannot be assigned to
   either alone.
-- In the fibrillin-1 SPR panel, **ADAMTSL-1 was the negative**: [PMID:22242013 "Similar to ADAMTSL-6 [24], ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."] and it also failed to bind ADAMTS-10. So
+- In the fibrillin-1 SPR panel, **ADAMTSL-1 was the negative**: [source: PMID:22242013 "Similar to ADAMTSL-6 [24], ADAMTSL-2, -3, and papilin polypeptides interacted with the N-terminal half of fibrillin-1, while ADAMTSL-1 did not."] and it also failed to bind ADAMTS-10. So
   the microfibril-adaptor story that carries ADAMTSL3 should *not* be transferred to
   ADAMTSL1 — the same experiment tested it and it was negative. That negative is the single
   most useful thing in this note for that review.

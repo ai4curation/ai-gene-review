@@ -12,35 +12,22 @@
 - 519 aa polytopic membrane protein; N and C termini cytosolic; "Belongs to the peptidase M50A
   family" (UniProt; MEROPS M50.001; PANTHER PTHR13325:SF3).
 - Zinc metalloprotease with HEIGH motif within a hydrophobic segment and Asp467 as third zinc ligand
-  [PMID:10419520 "The HEIGH sequence of S2P, which contains two potential zinc-coordinating residues,
-  is contained within a long hydrophobic segment."; "Aspartic acid 467, located approximately 300
-  residues away from the HEIGH sequence, appears to provide the third coordinating residue for the
-  active site zinc."].
-- Cloned by complementation of CHO M19 cells [PMID:9659902 "S2P defines a new family of polytopic
-  membrane proteins that contain an HEXXH sequence characteristic of zinc metalloproteases.
-  Mutation of the putative zinc-binding residues abolishes S2P activity."].
+  [source: PMID:10419520 "The HEIGH sequence of S2P, which contains two potential zinc-coordinating residues, is contained within a long hydrophobic segment."] [source: PMID:10419520 "Aspartic acid 467, located approximately 300 residues away from the HEIGH sequence, appears to provide the third coordinating residue for the active site zinc."].
+- Cloned by complementation of CHO M19 cells [source: PMID:9659902 "S2P defines a new family of polytopic membrane proteins that contain an HEXXH sequence characteristic of zinc metalloproteases. Mutation of the putative zinc-binding residues abolishes S2P activity."].
 
 ## Mechanism
 
-- Second, sterol-independent cleavage of SREBP within TM1 after S1P [PMID:8674110 "The second, not
-  regulated by sterols, occurs within the first transmembrane domain."]; cleaves Leu-Cys bond; needs
-  Asn-Pro helix-breaking motif in the substrate TM [PMID:10805775 "The studies reveal a requirement
-  for an asparagine-proline sequence in the middle third of the transmembrane segment."].
+- Second, sterol-independent cleavage of SREBP within TM1 after S1P [source: PMID:8674110 "The second, not regulated by sterols, occurs within the first transmembrane domain."]; cleaves Leu-Cys bond; needs
+  Asn-Pro helix-breaking motif in the substrate TM [source: PMID:10805775 "The studies reveal a requirement for an asparagine-proline sequence in the middle third of the transmembrane segment."].
 - Substrate must first be trimmed by S1P (S2P acts on short-lumenal-domain intermediates).
-- ATF6 second cleavage; S2P-null cells fail to induce GRP78 [PMID:11163209 "Cells lacking S2P failed
-  to induce GRP78, an ATF6 target, in response to ER stress."].
+- ATF6 second cleavage; S2P-null cells fail to induce GRP78 [source: PMID:11163209 "Cells lacking S2P failed to induce GRP78, an ATF6 target, in response to ER stress."].
 - Also OASIS/CREB3L1, CREB3L2, CREB3L3 (Reactome R-HSA-8874201) [PMID:16417584].
 - Site of action: Golgi (Reactome; UniProt Golgi membrane by similarity/inference from PMID:16417584).
 
 ## Disease
 
-- IFAP syndrome (X-linked) [PMID:19361614 "missense mutations exchanging highly conserved amino acids
-  of membrane-bound transcription factor protease, site 2 (MBTPS2) are associated with this
-  phenotype"]; severity correlates with residual activity.
-- KFSD-X, X-linked Olmsted syndrome, and X-linked osteogenesis imperfecta type XIX [PMID:27380894
-  "Mutant S2P has normal stability, but impaired functioning in regulated intramembrane proteolysis
-  (RIP) of OASIS, ATF6 and SREBP transcription factors, consistent with decreased proband secretion
-  of type I collagen."].
+- IFAP syndrome (X-linked) [source: PMID:19361614 "missense mutations exchanging highly conserved amino acids of membrane-bound transcription factor protease, site 2 (MBTPS2) are associated with this phenotype"]; severity correlates with residual activity.
+- KFSD-X, X-linked Olmsted syndrome, and X-linked osteogenesis imperfecta type XIX [source: PMID:27380894 "Mutant S2P has normal stability, but impaired functioning in regulated intramembrane proteolysis (RIP) of OASIS, ATF6 and SREBP transcription factors, consistent with decreased proband secretion of type I collagen."].
 - S2P is not needed for lysosomal enzyme trafficking (contrast with S1P/GNPTAB) [PMID:30046013].
 
 ## Curation decisions summary

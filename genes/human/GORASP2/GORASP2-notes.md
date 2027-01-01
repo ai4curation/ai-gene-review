@@ -1,0 +1,23 @@
+# Human GORASP2 (GRASP55)
+
+## Golgi location and architecture
+
+Human p59 is lipidated. Cryo-electron microscopy distinguishes GRASP55 in the medial Golgi from GRASP65 in cis. Three Human Protein Atlas antibodies detect a Golgi pool. [source: PMID:11101516 "p59 is myristoylated and palmitoylated, and associates with the Golgi system, where it co-localizes with TGF-alpha."] [source: PMID:10487747 "Cryo-electron microscopy revealed that GRASP65, like GM130, is present on the cis-Golgi, while GRASP55 is on the medial-Golgi."]
+
+In HeLa cells a rat GRASP55 construct rescues the cisternae-per-stack phenotype after human GRASP55 depletion. [source: PMID:20083603 "HeLa cells expressing GFP or rat GRASP55-GFP using an inducible retroviral expression system were transfected with control siRNA or siRNA specific for human GRASP55."] [source: PMID:20083603 "Note that the number of cisternae in the stacks was reduced in GRASP55 knockdown cells (F), which was restored by the expression of rat GRASP55 (H), but not by GFP (G)."]
+
+Chronic knockout in HeLa and HEK293 cells and rapid degradation in human fibroblasts answer different questions. GRASP-sensitive ribbon connectivity can be lost while vertical stacks persist. [source: PMID:28814501 "In this study, we have applied the recently developed clustered regularly interspaced short palindromic repeats (CRISPR)/Cas9 technology to knock out GRASP55 and GRASP65, individually or in combination, in HeLa and HEK293 cells."] [source: PMID:28814501 "We show that double knockout of GRASP proteins disperses the Golgi stack into single cisternae and tubulovesicular structures, accelerates protein trafficking, and impairs accurate glycosylation of proteins and lipids."] [source: PMID:33301566 "Here, we gene-edited GRASP55 and/or GRASP65 with a degron tag in human fibroblasts, allowing for induced rapid degradation by the proteasome."] [source: PMID:33301566 "Furthermore, GRASP55 and/or GRASP65 is not required for maintaining stacks or de novo assembly of stacked cisternae at the end of mitosis."]
+
+## Stress-dependent cargo and membrane tethering
+
+ER-to-Golgi blockade shifts GRASP55 to the ER. CFTR tail recognition is mechanistically important for surface delivery of the core-glycosylated channel. [source: PMID:27062250 "Immunolocalization analyses of mammalian cells revealed that the Golgi protein GRASP55 was redistributed to the ER by stimuli that induce unconventional secretion of ΔF508-CFTR, such as induction of ER-to-Golgi blockade by the Arf1 mutant."] [source: PMID:21884936 "Phosphorylation of a specific site of GRASP and the PDZ-based interaction between GRASP and CFTR are critical for this unconventional surface trafficking."]
+
+Glucose deprivation changes GRASP55 O-GlcNAcylation. LC3-II and LAMP2 bind the tether on opposite membranes. An in vitro fusion assay discriminates wild-type recombinant protein from the glycosylated protein and binding-site mutant. [source: PMID:29689198 "Biochemically, GRASP55 interacts with LC3-II on the autophagosomes and LAMP2 on late endosomes/lysosomes and functions as a bridge between LC3-II and LAMP2 for autophagosome and lysosome fusion; this function is negatively regulated by GRASP55 O-GlcNAcylation."] [source: PMID:29689198 "This effect was rescued by supplementing recombinant non-O-GlcNAcylated His-GRASP55 proteins into the in vitro fusion assay, but not O-GlcNAcylated His-GRASP55, the F37A mutant, or BSA (Fig. 7E, Fig. S6)."]
+
+## Family scope
+
+Budding yeast Grh1 uses an acetylated amphipathic helix for membrane attachment. Trypanosome GRASP marks the earliest Golgi structures. Those observations support ancestral location, while recruitment as a marker leaves a requirement for organization in that lineage open. [source: PMID:17261844 "In this study, we show that Grh1 has an N-terminal amphipathic helix that is N-terminally acetylated and mediates association with the cis-Golgi."] [source: PMID:19207482 "Cryoimmunoelectron microscopy was used to identify candidates for the earliest new Golgi structures, and these comprised clusters of vesicles containing Golgi reassembly stacking protein (GRASP) near an endoplasmic reticulum exit site."]
+
+## Interaction evidence
+
+The 246 imported annotations include 222 protein-binding records. The IntAct extract identifies the source experiment and partner where retrievable. ProfAff composite scores apply to the assayed domain and peptide. The CFTR peptide score in that screen is zero, while functional experiments independently support recognition of CFTR during stress-induced trafficking. [source: PMID:21884936 "Phosphorylation of a specific site of GRASP and the PDZ-based interaction between GRASP and CFTR are critical for this unconventional surface trafficking."]

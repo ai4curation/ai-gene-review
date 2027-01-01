@@ -11,19 +11,12 @@ terms; no IBA rows for N).
 ### Key findings (with provenance)
 
 - Receptor: EGF repeats 11-12 are necessary and sufficient for Delta binding, and also bind
-  Serrate [PMID:1657403 "We find that of the 36 EGF repeats of Notch, only two, 11 and 12, are both
-  necessary and sufficient to mediate interactions with Delta."].
-- Signal-competent adhesion with Delta needs both ectodomain and ICD [PMID:15611340 "Both the Notch
-  extracellular and intracellular domains are required for the high adhesion force with Delta."].
-- ICD has intrinsic activity [PMID:8343960 "Our results indicate that the intracellular domains of
-  Lin-12 and Notch have intrinsic activity and that the principal role of the extracellular domains
-  in the intact proteins is to regulate this activity."].
-- Su(H) binds the RAM region directly [PMID:8749394 "RBP-J kappa and Su(H) bind directly to the
-  RAM23 regions of mouse Notch1 and Drosophila Notch, respectively"] and is retained in the
+  Serrate [source: PMID:1657403 "We find that of the 36 EGF repeats of Notch, only two, 11 and 12, are both necessary and sufficient to mediate interactions with Delta."].
+- Signal-competent adhesion with Delta needs both ectodomain and ICD [source: PMID:15611340 "Both the Notch extracellular and intracellular domains are required for the high adhesion force with Delta."].
+- ICD has intrinsic activity [source: PMID:8343960 "Our results indicate that the intracellular domains of Lin-12 and Notch have intrinsic activity and that the principal role of the extracellular domains in the intact proteins is to regulate this activity."].
+- Su(H) binds the RAM region directly [source: PMID:8749394 "RBP-J kappa and Su(H) bind directly to the RAM23 regions of mouse Notch1 and Drosophila Notch, respectively"] and is retained in the
   cytoplasm by Notch until ligand binding [PMID:7954795].
-- Ternary complex with Su(H) and Mam [PMID:11390662 "Drosophila Mam forms a similar complex with the
-  intracellular domain of Drosophila Notch and Drosophila CSL protein during activation of Enhancer
-  of split"]; Mam lengthens CSL dwell time at targets [PMID:29478922].
+- Ternary complex with Su(H) and Mam [source: PMID:11390662 "Drosophila Mam forms a similar complex with the intracellular domain of Drosophila Notch and Drosophila CSL protein during activation of Enhancer of split"]; Mam lengthens CSL dwell time at targets [PMID:29478922].
 - NICD ChIP at the chn promoter and E(spl)m-delta (PMID:16763555, full text) — basis of the
   chromatin binding IDA (kept non-core: indirect via Su(H)).
 

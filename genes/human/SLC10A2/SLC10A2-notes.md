@@ -21,9 +21,7 @@ never be named as a deep-research provider output).
   (BASS, TC 2.A.28) family; InterPro IPR002657; PANTHER PTHR10361 (same family as
   SLC10A1/NTCP)
 - Seven-TM topology was experimentally supported by glycosylation-scanning mutagenesis
-  [PMID:15350125 "Membrane topology was further evaluated and confirmed by
-  N-glycosylation-scanning mutagenesis, as reporter sites inserted in the putative
-  extracellular loops 1 and 3 were glycosylated."]
+  [source: PMID:15350125 "Membrane topology was further evaluated and confirmed by N-glycosylation-scanning mutagenesis, as reporter sites inserted in the putative extracellular loops 1 and 3 were glycosylated."]
 - UniProt lists the subunit state as "Monomer and homodimer" and the subcellular
   location only as "Membrane; Multi-pass membrane protein" — i.e. UniProt itself does
   *not* record the apical restriction, which has to come from the literature (below).
@@ -31,24 +29,15 @@ never be named as a deep-research provider output).
 ## Core transport function
 
 - Reabsorption of bile acids from the intestinal lumen is the defining role
-  [PMID:7592981 "The ileal Na+/bile acid cotransporter plays a critical role in the
-  reabsorption of bile acids from the small intestine."]
+  [source: PMID:7592981 "The ileal Na+/bile acid cotransporter plays a critical role in the reabsorption of bile acids from the small intestine."]
 - Strictly Na+-dependent, Cl--independent taurocholate uptake on heterologous
-  expression [PMID:9458785 "In transiently transfected COS cells, ileal Na(+)-bile acid
-  cotransporter-mediated taurocholate uptake was strictly Na+ dependent and chloride
-  independent."]
-- Both conjugated and unconjugated bile acids are substrates [PMID:9458785 "Analysis of
-  the substrate specificity in transfected COS or CHO cells showed that both conjugated
-  and unconjugated bile acids are efficiently transported."]; UniProt curates Km values
+  expression [source: PMID:9458785 "In transiently transfected COS cells, ileal Na(+)-bile acid cotransporter-mediated taurocholate uptake was strictly Na+ dependent and chloride independent."]
+- Both conjugated and unconjugated bile acids are substrates [source: PMID:9458785 "Analysis of the substrate specificity in transfected COS or CHO cells showed that both conjugated and unconjugated bile acids are efficiently transported."]; UniProt curates Km values
   of 12–17 uM for taurocholate, 33–37 uM for cholate, and 2–6 uM for the glyco-
   conjugates.
 - **Stoichiometry is 2 Na+ : 1 bile acid, and transport is electrogenic and
   bidirectional** — measured directly in voltage-clamped CHO cells expressing the human
-  protein [PMID:9856990 "These results indicate that the cotransport of bile acids and
-  Na+ by human apical sodium-bile acid transporter is electrogenic and bidirectional and
-  is best explained by a 2:1 Na+:bile acid coupling stoichiometry."; "A 3-fold reduction
-  in extracellular Na+ produced a negative 52 mV shift of the flux-voltage relationship,
-  consistent with a 2:1 Na+:bile acid coupling stoichiometry."]. UniProt's curated RHEA
+  protein [source: PMID:9856990 "These results indicate that the cotransport of bile acids and Na+ by human apical sodium-bile acid transporter is electrogenic and bidirectional and is best explained by a 2:1 Na+:bile acid coupling stoichiometry."] [source: PMID:9856990 "A 3-fold reduction in extracellular Na+ produced a negative 52 mV shift of the flux-voltage relationship, consistent with a 2:1 Na+:bile acid coupling stoichiometry."]. UniProt's curated RHEA
   reactions (RHEA:71875 etc.) likewise use 2 Na+. Note that the cached Reactome reaction
   R-HSA-194187 writes the reaction with a single sodium ion; the experimental literature
   and UniProt both say two.
@@ -58,14 +47,9 @@ never be named as a deep-research provider output).
 This is the fact that distinguishes SLC10A2 from its sister SLC10A1 (NTCP), which is
 basolateral in hepatocytes.
 
-- [PMID:9856990 "Intestinal absorption of bile acids depends on a sodium-bile acid
-  cotransport protein in the apical membrane of the ileal epithelial cell."]
-- [PMID:33222321 "conjugated bile salts cross the otherwise impermeable lipid bilayer of
-  (primarily terminal ileal) enterocytes through the apical sodium-dependent bile acid
-  transporter (gene SLC10A2)"]
-- [Reactome:R-HSA-194187 "In the body, ASBT is expressed on the apical surfaces of
-  enterocytes, and this reaction is the first step in the process by which bile salts and
-  acids are reaborbed from the intestinal lumen and returned to the liver"]
+- [source: PMID:9856990 "Intestinal absorption of bile acids depends on a sodium-bile acid cotransport protein in the apical membrane of the ileal epithelial cell."]
+- [source: PMID:33222321 "conjugated bile salts cross the otherwise impermeable lipid bilayer of (primarily terminal ileal) enterocytes through the apical sodium-dependent bile acid transporter (gene SLC10A2)"]
+- [source: Reactome:R-HSA-194187 "In the body, ASBT is expressed on the apical surfaces of enterocytes, and this reaction is the first step in the process by which bile salts and acids are reaborbed from the intestinal lumen and returned to the liver"]
 - The apical membrane of an ileal enterocyte *is* the microvillar (brush-border)
   membrane, which is why GO:0005902 microvillus and GO:0016324 apical plasma membrane
   are both annotated. The experimental grounding for both is on mouse Slc10a2
@@ -95,22 +79,14 @@ being an inference.
 
 ## Tissue distribution
 
-- Ileum and kidney [PMID:9458785 "Using Northern blot analysis to determine its tissue
-  expression, we readily detected the ileal Na(+)-bile acid cotransporter mRNA in
-  terminal ileum and kidney."]; UniProt adds lower expression in cecum. The renal
+- Ileum and kidney [source: PMID:9458785 "Using Northern blot analysis to determine its tissue expression, we readily detected the ileal Na(+)-bile acid cotransporter mRNA in terminal ileum and kidney."]; UniProt adds lower expression in cecum. The renal
   proximal-tubule role is a bile-acid salvage mechanism and is flagged "Probable" by
   UniProt.
-- Also in biliary and colonic epithelium at lower levels [PMID:19498215 "In addition to
-  the hepatocyte and enterocyte, subgroups of these bile acid transporters are expressed
-  by the biliary, renal, and colonic epithelium where they contribute to maintaining
-  bile acid homeostasis and play important cytoprotective roles."]
+- Also in biliary and colonic epithelium at lower levels [source: PMID:19498215 "In addition to the hepatocyte and enterocyte, subgroups of these bile acid transporters are expressed by the biliary, renal, and colonic epithelium where they contribute to maintaining bile acid homeostasis and play important cytoprotective roles."]
 
 ## Narrow substrate specificity (contrast with NTCP)
 
-- [PMID:9458785 "Whereas the multispecific liver Na(+)-bile acid cotransporter may
-  participate in hepatic clearance of organic anion metabolites and xenobiotics, the
-  ileal and renal Na(+)-bile acid cotransporter retains a narrow specificity for
-  reclamation of bile acids."]
+- [source: PMID:9458785 "Whereas the multispecific liver Na(+)-bile acid cotransporter may participate in hepatic clearance of organic anion metabolites and xenobiotics, the ileal and renal Na(+)-bile acid cotransporter retains a narrow specificity for reclamation of bile acids."]
 
 This is the reason the SLC10A1 review's `GO:0042908 xenobiotic transport` replacement
 term is **not** appropriate for SLC10A2: the same paper that justifies it for the liver
@@ -119,35 +95,21 @@ carrier explicitly denies the breadth for the ileal/renal one.
 ## Human loss of function
 
 - P290S abolishes transport without affecting synthesis or trafficking
-  [PMID:7592981 "In transfected COS-1 cells, the single amino acid change abolished
-  taurocholate transport activity but did not alter the transporter's synthesis or
-  subcellular distribution."] — a clean separation of transport activity from
+  [source: PMID:7592981 "In transfected COS-1 cells, the single amino acid change abolished taurocholate transport activity but did not alter the transporter's synthesis or subcellular distribution."] — a clean separation of transport activity from
   localization, and the model in PMID:15350125 rationalizes it as loss of bile-acid
   binding.
 - Primary bile acid malabsorption (PBAM1, MIM:613291) is caused by SLC10A2 mutations
-  [PMID:9109432 "These findings establish that SLC10A2 mutations can cause PBAM and
-  underscore the ileal Na+/bile acid cotransporter's role in intestinal reclamation of
-  bile acids."]; the L243P and T262M alleles reach the plasma membrane but cannot
-  transport [PMID:9109432 "In transfected COS cells, the L243P, T262M, and double mutant
-  (L243P/T262M) did not affect transporter protein expression or trafficking to the
-  plasma membrane; however, transport of taurocholate and other bile acids was
-  abolished."]
+  [source: PMID:9109432 "These findings establish that SLC10A2 mutations can cause PBAM and underscore the ileal Na+/bile acid cotransporter's role in intestinal reclamation of bile acids."]; the L243P and T262M alleles reach the plasma membrane but cannot
+  transport [source: PMID:9109432 "In transfected COS cells, the L243P, T262M, and double mutant (L243P/T262M) did not affect transporter protein expression or trafficking to the plasma membrane; however, transport of taurocholate and other bile acids was abolished."]
 - The disease phenotype is itself the enterohepatic-circulation phenotype
-  [PMID:9109432 "Primary bile acid malabsorption (PBAM) is an idiopathic intestinal
-  disorder associated with congenital diarrhea, steatorrhea, interruption of the
-  enterohepatic circulation of bile acids, and reduced plasma cholesterol levels."]
+  [source: PMID:9109432 "Primary bile acid malabsorption (PBAM) is an idiopathic intestinal disorder associated with congenital diarrhea, steatorrhea, interruption of the enterohepatic circulation of bile acids, and reduced plasma cholesterol levels."]
 - ASBT is a validated drug target; ASBT inhibitors are in clinical use/trials for
   cholestatic pruritus and metabolic disease (PMID:33222321).
 
 ## Pathway position
 
-- [PMID:19498215 "Following their movement with bile into the lumen of the small
-  intestine, bile acids are almost quantitatively reclaimed in the ileum by the apical
-  sodium-dependent bile acid transporter."]
-- [Reactome:R-HSA-159418 "This recycling involves a series of transport processes: uptake
-  by enterocytes mediated by ASBT (SLC10A2), traversal of the enterocyte cytosol mediated
-  by ileal bile acid binding protein (I-BABP - FABP6), efflux from enterocytes mediated
-  by MRP3 (ABCC3)"]
+- [source: PMID:19498215 "Following their movement with bile into the lumen of the small intestine, bile acids are almost quantitatively reclaimed in the ileum by the apical sodium-dependent bile acid transporter."]
+- [source: Reactome:R-HSA-159418 "This recycling involves a series of transport processes: uptake by enterocytes mediated by ASBT (SLC10A2), traversal of the enterocyte cytosol mediated by ileal bile acid binding protein (I-BABP - FABP6), efflux from enterocytes mediated by MRP3 (ABCC3)"]
 - UniProt: works with NTCP, OST-alpha/beta and BSEP for enterohepatic recycling
   (PubMed:33222321).
 

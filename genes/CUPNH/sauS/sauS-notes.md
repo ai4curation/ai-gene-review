@@ -23,16 +23,9 @@ I read in the full paper.
 
 ### Biology
 
-- Pathway and gene cluster: [PMID:20693281 "The genome sequence of the
-  organism enabled us to hypothesize that the inducible pathway, which
-  initiates sau (sulfoacetate utilization), involved a four-gene cluster
-  (sauRSTU; H16_A2746 to H16_A2749)."]
-- SauT activates sulfoacetate: [PMID:20693281 "SauT was a labile protein, but
-  it could be separated and shown to generate AMP and an unknown, labile
-  CoA-derivative from sulfoacetate, CoA, and ATP."]
-- SauS: [PMID:20693281 "The enzyme was purified 175-fold to homogeneity and
-  characterized."]; [PMID:20693281 "SauS converted sulfoacetyl-CoA and NADPH to
-  sulfoacetaldehyde, CoA, and NADP(+), thus confirming the hypothesis."]
+- Pathway and gene cluster: [source: PMID:20693281 "The genome sequence of the organism enabled us to hypothesize that the inducible pathway, which initiates sau (sulfoacetate utilization), involved a four-gene cluster (sauRSTU; H16_A2746 to H16_A2749)."]
+- SauT activates sulfoacetate: [source: PMID:20693281 "SauT was a labile protein, but it could be separated and shown to generate AMP and an unknown, labile CoA-derivative from sulfoacetate, CoA, and ATP."]
+- SauS: [source: PMID:20693281 "The enzyme was purified 175-fold to homogeneity and characterized."]; [source: PMID:20693281 "SauS converted sulfoacetyl-CoA and NADPH to sulfoacetaldehyde, CoA, and NADP(+), thus confirming the hypothesis."]
 - UniProt (ECO:0000269): specific for NADP(+) and sulfoacetaldehyde; KM 64 uM
   NADP(+), 102 uM CoA, 330 uM sulfoacetaldehyde; pH optimum 9; homodimer;
   cytoplasm; induced by sulfoacetate; mutants do not grow on sulfoacetate but

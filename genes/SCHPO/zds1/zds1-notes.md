@@ -5,28 +5,23 @@
   subunit, Zds1"; synonym mug88 (meiotically upregulated). Single fission-yeast member of
   PANTHER PTHR28089 (PROTEIN ZDS1-RELATED; Zds_C domain PF08632, IPR013941), orthologous to
   S. cerevisiae ZDS1 and ZDS2 (the budding-yeast pair arose from the whole-genome duplication).
-- Conservation is concentrated in the C-terminus [PMID:16322512 "the C-terminal region of Zds1
-  is well conserved while the N-terminal region is less conserved"].
+- Conservation is concentrated in the C-terminus [source: PMID:16322512 "the C-terminal region of Zds1 is well conserved while the N-terminal region is less conserved"].
 
 ## Fission-yeast experimental evidence
 
 ### Yakura et al. 2006 (PMID:16322512, full text cached)
 - Isolated as a multicopy suppressor of ras1delta diploid sporulation defect; acts upstream of
-  Byr2 genetically [PMID:16322512 "zds1 expression did not induce sporulation in strains with
-  mutations in genes participating in the downstream MAP kinase cascade"].
+  Byr2 genetically [source: PMID:16322512 "zds1 expression did not induce sporulation in strains with mutations in genes participating in the downstream MAP kinase cascade"].
 - Deletion phenotypes: CaCl2 sensitivity, cold sensitivity, loss of stationary-phase viability,
   round shape, zymolyase sensitivity, thicker cell wall and irregular secondary septum
-  [PMID:16322512 "the zds1delta strain is round in shape and very sensitive to zymolyase, and its
-  cell wall becomes thicker than that of wild type"] (abstract wording).
+  [source: PMID:16322512 "the zds1delta strain is round in shape and very sensitive to zymolyase, and its cell wall becomes thicker than that of wild type"] (abstract wording).
 - Localisation of GFP fusions (overexpressed and endogenous C-terminal tag):
-  [PMID:16322512 "The Zds1–GFP fusion protein localized to the cytosol, the septum, and the cell
-  cortex."] Septum/cortex targeting maps to residues 682–817.
+  [source: PMID:16322512 "The Zds1–GFP fusion protein localized to the cytosol, the septum, and the cell cortex."] Septum/cortex targeting maps to residues 682–817.
 - Overexpression of the C-terminal region gives multi-septated cells and abnormal zygotes;
   N-terminal region proposed as negative regulatory region.
 - The paper does NOT test PP2A binding, PP2A activity, mitotic entry timing or cell size; and it
   does not mention calcineurin. Authors speculate morphology relates to polarized growth
-  [PMID:16322512 "This may be because polarized growth slows down in the stationary phase, which may
-  enhance the abnormal cell morphology caused by zds1 deletion."]
+  [source: PMID:16322512 "This may be because polarized growth slows down in the stationary phase, which may enhance the abnormal cell morphology caused by zds1 deletion."]
 
 ### Genome-wide/large-scale data (via PomBase gene page JSON, retrieved 2026-10-10)
 - Physical: Affinity Capture-MS with Paa1 (PP2A scaffold A subunit) in PMID:22119525 (SIP
@@ -39,8 +34,7 @@
   size" (PMID:23697806, Hayles et al. 2013 deletion-collection screen; supplementary data);
   abnormal cell shape (PMID:25373780); inviable / loss of viability upon G0-to-G1 transition
   (PMID:30116786); abolished meiotic G2/MI transition and abnormal meiotic segregation in
-  zds1delta/zds1delta (PMID:29259000) [PMID:29259000 "showed phenotypes indicative of defective
-  conjugation (dbl2Δ), meiotic entry (cdt2Δ, zds1Δ), or asci formation (tpr1Δ, dms1Δ)"];
+  zds1delta/zds1delta (PMID:29259000) [source: PMID:29259000 "showed phenotypes indicative of defective conjugation (dbl2Δ), meiotic entry (cdt2Δ, zds1Δ), or asci formation (tpr1Δ, dms1Δ)"];
   various drug sensitivities/resistances (PMID:37787768).
 - PomBase GO set (2026-10): MF protein phosphatase regulator activity (ISO from SGD ZDS1, SGD:S000004886);
   BP establishment of cell polarity (IBA), positive regulation of G2/M transition (IBA), signal
@@ -52,13 +46,10 @@
   mitotic entry; the Pab1/Etd1 cytokinesis paper (PMID:20876564) does not mention zds1.
 
 ## Budding-yeast context (seed genes of PAINT node PTN001999034)
-- Zds1/Zds2 bind Cdc55-PP2A and regulate it bidirectionally [PMID:21536748 "Zds1/Zds2 promote
-  Cdc55-PP2A function for mitotic entry, whereas Zds1/Zds2 inhibit Cdc55-PP2A function during
-  mitotic exit"]; mechanism primarily localisation (cytoplasmic/cortical retention of Cdc55).
+- Zds1/Zds2 bind Cdc55-PP2A and regulate it bidirectionally [source: PMID:21536748 "Zds1/Zds2 promote Cdc55-PP2A function for mitotic entry, whereas Zds1/Zds2 inhibit Cdc55-PP2A function during mitotic exit"]; mechanism primarily localisation (cytoplasmic/cortical retention of Cdc55).
 - Zds-family proteins are fungal-specific; Igo/ENSA proteins are the conserved B55 inhibitors
-  [PMID:24800822 "Zds1-family proteins are found only in fungi but not in higher eukaryotes"].
-- Zds1 localises to polarity sites in S. cerevisiae [PMID:24800822 "Zds1, which primarily
-  localized to the sites of cell polarity and in the cytoplasm"].
+  [source: PMID:24800822 "Zds1-family proteins are found only in fungi but not in higher eukaryotes"].
+- Zds1 localises to polarity sites in S. cerevisiae [source: PMID:24800822 "Zds1, which primarily localized to the sites of cell polarity and in the cytoplasm"].
 
 ## Assessment of PAINT PTN001999034 terms for S. pombe zds1
 - GO:0005737 cytoplasm – supported directly (GFP cytosol/cortex; ORFeome cytosol). Accept.

@@ -15,9 +15,7 @@ built from the cached publications in `publications/` and the UniProt record
   pore/transmembrane region (PF00060) [file:rat/Gria2/Gria2-uniprot.txt DR lines].
 - Topology: extracellular N-terminus (22-543), M1, re-entrant pore loop M2 (592-607),
   M3, extracellular S2 loop, M4, cytoplasmic C-tail (834-883) [UniProt FT].
-- Crystal structure of homotetrameric rat GluA2 [PMID:19946266 "Here we report the crystal
-  structure of the alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA)-sensitive,
-  homotetrameric, rat GluA2 receptor at 3.6 A resolution in complex with a competitive antagonist."].
+- Crystal structure of homotetrameric rat GluA2 [source: PMID:19946266 "Here we report the crystal structure of the alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA)-sensitive, homotetrameric, rat GluA2 receptor at 3.6 A resolution in complex with a competitive antagonist."].
   The receptor is a dimer of dimers with symmetry mismatch between extracellular and pore layers.
 - In heteromeric GluA1/2-TARP gamma8 receptors "the core subunits arrange to give the GluA2
   subunit dominant control of gating" [PMID:30872532].
@@ -28,35 +26,27 @@ built from the cached publications in `publications/` and the UniProt record
 
 ## Channel function and the Q/R site
 
-- Q/R site in M2 controls Ca2+ permeability [PMID:1653450 "Mutation of a certain amino acid that
-  results in a net charge change (from glutamine to arginine or vice versa) alters both the
-  current-voltage relation and the calcium permeability of non-NMDA receptors."].
+- Q/R site in M2 controls Ca2+ permeability [source: PMID:1653450 "Mutation of a certain amino acid that results in a net charge change (from glutamine to arginine or vice versa) alters both the current-voltage relation and the calcium permeability of non-NMDA receptors."].
 - RNA editing (Q607R): "Heteromerically expressed edited GLUR2 (R) receptor complexes are
   impermeable to calcium, whereas the unedited (Q) forms are highly permeable to divalent cations"
   [UniProt RNA EDITING, PMID:1653450]. So native (edited) GluA2 renders AMPARs Ca2+-impermeable;
   Ca2+-permeable AMPA channel activity is a property of GluA2-lacking receptors or of the
   unedited/mutant GluA2 constructs used experimentally (GluR-B(Q), GluR-B(N)) [PMID:11773314].
 - Flip/flop splicing tunes desensitization; edited homomeric GluA2(R) gives almost no current,
-  so kinetics were measured on unedited GluR2Q [PMID:10704491 "we expressed the unedited form of
-  GluR2 (GluR2Q) in oocytes, which produced large current responses sufficient for analysis of the
-  kinetic properties."].
+  so kinetics were measured on unedited GluR2Q [source: PMID:10704491 "we expressed the unedited form of GluR2 (GluR2Q) in oocytes, which produced large current responses sufficient for analysis of the kinetic properties."].
 - Kainate is a weak partial agonist of GluA2 (structural impediment to lobe closure)
   [PMID:21846932 full text]; GluA2 is not a kainate-selective receptor.
 - Auxiliary subunits: TARPs (gamma-2, gamma-5, gamma-7, gamma-8) [PMID:18817736, PMID:19234459,
-  PMID:21172611, PMID:30872532] and cornichons CNIH2/3 [PMID:19265014 "the majority of AMPARs in
-  the rat brain are coassembled with two members of the cornichon family of transmembrane
-  proteins, rather than with the TARPs"].
+  PMID:21172611, PMID:30872532] and cornichons CNIH2/3 [source: PMID:19265014 "the majority of AMPARs in the rat brain are coassembled with two members of the cornichon family of transmembrane proteins, rather than with the TARPs"].
 
 ## Trafficking via the C-terminal tail
 
 - PDZ ligand (-SVKI) binds class II PDZ proteins GRIP1/ABP/GRIP2 and PICK1
-  [PMID:9069286, PMID:9768844 "ABP binds to the GluR2/3 C-terminal VKI-COOH motif via class II
-  hydrophobic PDZ interactions", PMID:10027300, PMID:10340301].
+  [source: PMID:9768844 "ABP binds to the GluR2/3 C-terminal VKI-COOH motif via class II hydrophobic PDZ interactions"] (PMID:9069286) (PMID:10027300, PMID:10340301).
 - Ser880 phosphorylation by PKC decreases GRIP1 binding but not PICK1 binding and promotes
   internalization [PMID:11007883]; occurs during cerebellar LTD [PMID:10856222].
 - Tyr876 phosphorylation strengthens GRIP1 binding and gates homeostatic upscaling
-  [PMID:32071234 "AMPAR trafficking during homeostatic upscaling can be gated by a single
-  phosphorylation site on the GluA2 subunit."]; GRIP1-GluA2 interaction needed for LTP-related
+  [source: PMID:32071234 "AMPAR trafficking during homeostatic upscaling can be gated by a single phosphorylation site on the GluA2 subunit."]; GRIP1-GluA2 interaction needed for LTP-related
   insertion [PMID:32948689] and scaling up [PMID:26109571].
 - NSF binds residues Lys844-Gln853 (Asn851 critical); NSF-binding peptide reduces AMPAR EPSCs
   [PMID:9697854]; GluR2-NSF-SNAP complex is ATP-hydrolysis reversible [PMID:9697855];
@@ -67,8 +57,7 @@ built from the cached publications in `publications/` and the UniProt record
 - GluA2-3Y peptide (blocks regulated endocytosis) blocks LTD in NAc and VTA and LTD-dependent
   behaviours [PMID:16311338, PMID:21187978, PMID:37190555].
 - PICK1 restricts GluA2 from synapses after OGD, producing Ca2+-permeable GluA2-lacking AMPARs
-  and delayed cell death [PMID:19321442, full text: surface biotinylation shows "a time-dependent
-  reduction in GluR2 surface expression by OGD"]; glycine chemLTP produces a transient
+  and delayed cell death [source: PMID:19321442 "a time-dependent reduction in GluR2 surface expression by OGD"] (full text: surface biotinylation shows); glycine chemLTP produces a transient
   PICK1-dependent switch [PMID:22915106].
 
 ## Localization

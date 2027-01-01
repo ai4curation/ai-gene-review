@@ -11,13 +11,13 @@ mononucleotide (FMN); FMN is subsequently adenylylated to FAD by FAD synthase
 (FLAD1). The reaction requires a divalent metal (Zn2+ or Mg2+).
 
 - Catalytic activity (UniProt): `riboflavin + ATP = FMN + ADP + H(+)`, EC 2.7.1.26
-  [file:human/RFK/RFK-uniprot.txt "Reaction=riboflavin + ATP = FMN + ADP + H(+)"].
+  [source: file:human/RFK/RFK-uniprot.txt "Reaction=riboflavin + ATP = FMN + ADP + H(+)"].
 - Rate-limiting for FAD synthesis
-  [file:human/RFK/RFK-uniprot.txt "form flavin-mononucleotide (FMN), hence rate-limiting enzyme in the"].
+  [source: file:human/RFK/RFK-uniprot.txt "form flavin-mononucleotide (FMN), hence rate-limiting enzyme in the"].
 - Cofactor: Zn2+ or Mg2+
-  [file:human/RFK/RFK-uniprot.txt "Note=Zinc or magnesium."].
+  [source: file:human/RFK/RFK-uniprot.txt "Note=Zinc or magnesium."].
 - Pathway: "Cofactor biosynthesis; FMN biosynthesis; FMN from riboflavin (ATP route): step 1/1"
-  [file:human/RFK/RFK-uniprot.txt "(ATP route): step 1/1."].
+  [source: file:human/RFK/RFK-uniprot.txt "(ATP route): step 1/1."].
 - Reactome R-HSA-196964: "Phosphorylation of riboflavin (RIB) results in the
   formation of the first cofactor, flavin mononucleotide (FMN). This reaction is
   catalyzed by riboflavin kinase (RFK), a cytosolic enzyme existing as a monomer.
@@ -29,10 +29,10 @@ Crystal structures of human RFK: six-stranded antiparallel beta barrel core,
 similar to the riboflavin synthase / ferredoxin-reductase FAD-binding fold; an
 intrinsically bound MgADP defines a novel nucleotide-binding motif; catalysis
 proposed through the active-site "arch"
-[PMID:12623014 "The structure of human RFK revealed a six-stranded antiparallel beta barrel core"].
+[source: PMID:12623014 "The structure of human RFK revealed a six-stranded antiparallel beta barrel core"].
 PDB: 1NB0, 1NB9, 1P4M, 1Q9S. ACT_SITE Glu79 (nucleophile). Mutagenesis E79Q
 abolishes riboflavin kinase activity but not TNFRSF1A/CYBA binding
-[file:human/RFK/RFK-uniprot.txt "E->Q: Loss of riboflavin kinase activity."].
+[source: file:human/RFK/RFK-uniprot.txt "E->Q: Loss of riboflavin kinase activity."].
 
 PMID:12623014 is a structure paper; GOA also uses it as the NAS source for the
 function/localization/pathway statements (author narrative), which is reasonable
@@ -47,8 +47,8 @@ bridging is required for TNF-induced (not TLR-induced) ROS production. RFK's
 enzymatic role — providing FAD, an essential prosthetic group of NADPH oxidase —
 underlies the ROS phenotype (exogenous FMN/FAD substitutes for TNF stimulation in
 RFK-deficient cells).
-[PMID:19641494 "riboflavin kinase (RFK, formerly known as flavokinase) as a previously unrecognized TNF-receptor-1 (TNFR1)-binding protein that physically and functionally couples TNFR1 to NADPH oxidase"]
-[PMID:19641494 "RFK is rate-limiting in the synthesis of FAD, an essential prosthetic group of NADPH oxidase"]
+[source: PMID:19641494 "riboflavin kinase (RFK, formerly known as flavokinase) as a previously unrecognized TNF-receptor-1 (TNFR1)-binding protein that physically and functionally couples TNFR1 to NADPH oxidase"]
+[source: PMID:19641494 "RFK is rate-limiting in the synthesis of FAD, an essential prosthetic group of NADPH oxidase"]
 
 This is the source of the experimental annotations to `apoptotic process`
 (GO:0006915, IMP), `positive regulation of NAD(P)H oxidase activity` (GO:0033864,
@@ -60,7 +60,7 @@ MARK_AS_OVER_ANNOTATED (bare protein binding), not core evolved functions.
 ## Localization
 
 UniProt SUBCELLULAR LOCATION: **Cytoplasm** (ECO:0000250)
-[file:human/RFK/RFK-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Reactome
+[source: file:human/RFK/RFK-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Reactome
 describes RFK as "a cytosolic enzyme." So cytoplasm / cytosol is the core location.
 
 Other localization annotations are lower-confidence high-throughput / IEA calls:
@@ -79,7 +79,7 @@ Other localization annotations are lower-confidence high-throughput / IEA calls:
   interaction — real but a signaling-context binding, bare GO:0005515 uninformative.
 - PMID:32296183 IPI vs CNTLN (UniProtKB:Q9NXG0-2): from the HuRI binary interactome
   (Y2H) screen; UniProt records this interaction
-  [file:human/RFK/RFK-uniprot.txt "Q969G6; Q9NXG0-2: CNTLN; NbExp=3;"]. High-throughput
+  [source: file:human/RFK/RFK-uniprot.txt "Q969G6; Q9NXG0-2: CNTLN; NbExp=3;"]. High-throughput
   Y2H, no functional characterization — bare protein binding, over-annotated.
 
 All bare `protein binding` (GO:0005515) IPI annotations → MARK_AS_OVER_ANNOTATED
@@ -104,6 +104,6 @@ function).
 ## 2026-10-20 ORGANELLES batch 1 (mitochondrion rows)
 
 - Rows: GO:0005739 IBA (PTN000507879) and HTP (PMID:34800366, MitoCoP); both kept KEEP_AS_NON_CORE, reasons added.
-- IBA seed: PTN000507879 (PTHR22749-paint.tsv) is seeded only by yeast FMN1 (SGD:S000002644), an inner-membrane protein in yeast [PMID:10887197 "Analysis of submitochondrial fractions revealed that the mitochondrial form of Fmn1p is an integral protein of the inner membrane exposing its COOH-terminal domain to the matrix space."]
-- That sub-compartment does not transfer: yeast Fmn1 begins with a hydrophobic segment (MFTWTIYVSLLLVLAGTFLM, UniProt Q03778), while human RFK (155 aa) has no transit peptide or TM feature and is curated as cytoplasmic [file:human/RFK/RFK-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
+- IBA seed: PTN000507879 (PTHR22749-paint.tsv) is seeded only by yeast FMN1 (SGD:S000002644), an inner-membrane protein in yeast [source: PMID:10887197 "Analysis of submitochondrial fractions revealed that the mitochondrial form of Fmn1p is an integral protein of the inner membrane exposing its COOH-terminal domain to the matrix space."]
+- That sub-compartment does not transfer: yeast Fmn1 begins with a hydrophobic segment (MFTWTIYVSLLLVLAGTFLM, UniProt Q03778), while human RFK (155 aa) has no transit peptide or TM feature and is curated as cytoplasmic [source: file:human/RFK/RFK-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"].
 - Organelle claim for the human protein rests on the MitoCoP proteome HTP row. One ortholog line against the human sequence: stays at the root; core_functions locations (cytosol) unchanged.

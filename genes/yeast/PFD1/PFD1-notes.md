@@ -37,7 +37,6 @@ Newer literature search:
   paper explicitly established prefoldin as a heterohexameric chaperone, so the
   new row was accepted.
 - Searches through 2026 found the 2026 Gim3/Pfd4 meiotic-spindle paper
-  [PMID:42647631 "Gim3 functions as part of the prefoldin complex, with tubulin
-  as a key client"]. The paper is relevant complex-level context, but it assays
+  [source: PMID:42647631 "Gim3 functions as part of the prefoldin complex, with tubulin as a key client"]. The paper is relevant complex-level context, but it assays
   a different beta-type prefoldin subunit and does not require new direct PFD1
   annotations.

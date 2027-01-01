@@ -2,8 +2,7 @@
 
 Q88HS5/PP_3278 is the alpha subunit of the ring
 1,2-phenylacetyl-CoA epoxidase
-[UniProtKB:Q88HS5, "SubName: Full=Ring 1,2-phenylacetyl-CoA epoxidase alpha
-subunit"].
+[source: file:PSEPK/paaA/paaA-uniprot.txt "SubName: Full=Ring 1,2-phenylacetyl-CoA epoxidase alpha subunit"].
 
 The epoxidase molecular function belongs to the assembled PaaABCE system.
 The inherited `enables` annotation is therefore modified to
@@ -15,9 +14,7 @@ The inherited `enables` annotation is therefore modified to
   numbers (ECO:0000313) or ARBA-only CATALYTIC ACTIVITY/COFACTOR comments with
   family/domain classification lines from the KT2440 record (NCBIfam,
   PANTHER, PIRSF, PROSITE, CDD, InterPro) plus verbatim quotes from cached
-  ortholog literature: Teufel et al. 2010 [PMID:20660314, full text; the
-  PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp.
-  strain Y2, "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"], Grishin et al. 2011
+  ortholog literature: Teufel et al. 2010 [source: PMID:20660314 "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"] (full text; the PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp. strain Y2), Grishin et al. 2011
   [PMID:21247899, E. coli PaaABCDE], and where relevant PMID:21296885,
   PMID:31511507 (PaaZ), PMID:22961985 (PaaFG), PMID:17259607 (terminal
   thiolysis), PMID:9748275 (PaaK).

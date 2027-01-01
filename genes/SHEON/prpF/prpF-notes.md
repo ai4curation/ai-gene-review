@@ -21,20 +21,20 @@ GO:0016863). The ProtNLM2 predictions were not consulted.
 ### Evidence established in this species (S. oneidensis protein itself)
 - In vivo, by heterologous complementation in an S. enterica prpD strain: SoAcnD and
   SoPrpF together, but neither alone, restore growth on propionate, aerobically and
-  anaerobically [PMID:14702315 "together, the AcnD and PrpF proteins restored the ability of a prpD mutant strain of Salmonella enterica to grow on propionate"].
+  anaerobically [source: PMID:14702315 "together, the AcnD and PrpF proteins restored the ability of a prpD mutant strain of Salmonella enterica to grow on propionate"].
   This was not tested by deletion in MR-1 itself.
 - Purified PrpF has no dehydratase or hydratase (aconitase-like) activity
-  [PMID:14702315 "No aconitase-like activity was found for PrpF"]. The paper's Fe/S
+  [source: PMID:14702315 "No aconitase-like activity was found for PrpF"]. The paper's Fe/S
   protection hypothesis was superseded.
 - In vitro trans-aconitate -> cis-aconitate isomerase activity, at a low rate
-  [PMID:17567742 "Under the assay conditions used, PrpF-dependent synthesis of cis -aconitate was calculated to occur at 4.8"].
+  [source: PMID:17567742 "Under the assay conditions used, PrpF-dependent synthesis of cis -aconitate was calculated to occur at 4.8"].
   Structures: apo (2PVZ) and trans-aconitate complex (2PW0). The protein is a homodimer
-  [PMID:17567742 "The PrpF assembles to form a homodimer"].
+  [source: PMID:17567742 "The PrpF assembles to form a homodimer"].
 - Physiological reaction: PrpF isomerizes the AcnD product (putatively
   4-methyl-cis-aconitate) to 2-methyl-cis-aconitate, the aconitase substrate
-  [PMID:29145506 "PrpF (SoPrpF) protein isomerizes the product of the SoAcnD dehydratase (putatively 4-methyl-cis-aconitate (4-MCA) to 2-methyl-cis-aconitate (2-MCA)"].
+  [source: PMID:29145506 "PrpF (SoPrpF) protein isomerizes the product of the SoAcnD dehydratase (putatively 4-methyl-cis-aconitate (4-MCA) to 2-methyl-cis-aconitate (2-MCA)"].
 - K73 and C107 are required in vivo
-  [PMID:29145506 "variants with substitutions of residues K73 or C107 failed to support growth"].
+  [source: PMID:29145506 "variants with substitutions of residues K73 or C107 failed to support growth"].
   K73E structures were solved at 1.22 A (5K87).
 
 ### What is inferred, not established

@@ -18,13 +18,13 @@ the **neurosporaxanthin (apocarotenoid) biosynthetic pathway**.
 
 CAO-2 was identified and characterized by genetics + biochemistry:
 - Torulene-accumulating, neurosporaxanthin-lacking mutants map to cao-2; targeted disruption gives
-  [PMID:17610084 "the identical phenotype found upon targeted disruption of cao-2"].
+  [source: PMID:17610084 "the identical phenotype found upon targeted disruption of cao-2"].
 - Direct in vitro assay with purified enzyme:
-  [PMID:17610084 "cleaved torulene to produce beta-apo-4'-carotenal, the corresponding aldehyde of neurosporaxanthin"].
-- Substrate specificity: [PMID:17610084 "lack of gamma-carotene-cleaving activity in vitro"].
-- Regulation: [PMID:17610084 "cao-2 mRNA was induced by light in a WC-1 and WC-2 dependent manner"] —
+  [source: PMID:17610084 "cleaved torulene to produce beta-apo-4'-carotenal, the corresponding aldehyde of neurosporaxanthin"].
+- Substrate specificity: [source: PMID:17610084 "lack of gamma-carotene-cleaving activity in vitro"].
+- Regulation: [source: PMID:17610084 "cao-2 mRNA was induced by light in a WC-1 and WC-2 dependent manner"] —
   the **opposite** of cao-1 (light-independent), as expected for a genuine carotenoid-pathway gene.
-- Conclusion: [PMID:17610084 "CAO-2 is the enzyme responsible for the oxidative cleavage of torulene in the neurosporaxanthin biosynthetic pathway"].
+- Conclusion: [source: PMID:17610084 "CAO-2 is the enzyme responsible for the oxidative cleavage of torulene in the neurosporaxanthin biosynthetic pathway"].
 
 ## Two IBA lessons in one paralog pair (cross-link to IBA_REVIEW.md)
 

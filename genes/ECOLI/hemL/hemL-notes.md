@@ -12,12 +12,9 @@
 
 ## Function
 
-- hemL encodes GSA aminotransferase (GSA-AM): [PMID:2045363 "The pure protein efficiently
-  converted GSA to ALA."]; mutants require ALA [PMID:2045363 "Ethylmethane
-  sulfonate-induced mutants of E. coli AB354 which required ALA for growth were isolated"].
-- Mechanism via PMP/PLP forms and DAVA/DOVA intermediates [PMID:1643048 "both substances are
-  reaction intermediates"]; K265 is the PLP lysine (K265R mutant 2% activity, UniProt FT).
-- Homodimer [PMID:2045363 "which indicates a homodimeric alpha2, structure of the protein"].
+- hemL encodes GSA aminotransferase (GSA-AM): [source: PMID:2045363 "The pure protein efficiently converted GSA to ALA."]; mutants require ALA [source: PMID:2045363 "Ethylmethane sulfonate-induced mutants of E. coli AB354 which required ALA for growth were isolated"].
+- Mechanism via PMP/PLP forms and DAVA/DOVA intermediates [source: PMID:1643048 "both substances are reaction intermediates"]; K265 is the PLP lysine (K265R mutant 2% activity, UniProt FT).
+- Homodimer [source: PMID:2045363 "which indicates a homodimeric alpha2, structure of the protein"].
 - Complex with HemA for channeling [PMID:15757895].
 - Y2H hit with GlcC (P0ACL5) in the proteome-scale screen PMID:24561554; no functional
   interpretation; bare protein binding removed per policy.

@@ -7,9 +7,7 @@
   called **LtaS(BS)** / **YflE** and is the **major, housekeeping LTA synthase**.
   Schirner et al. renamed `yflE` as `ltaS`.
 - Bona-fide polyglycerolphosphate LTA synthase; restores growth + LTA in an
-  S. aureus ltaS depletion strain [PMID:17483484 "anhydrotetracycline-inducible
-  expression of staphylococcal ltaS or B. subtilis yflE restored both LTA
-  glycerol phosphate synthesis and bacterial growth"]. UniProt MISCELLANEOUS:
+  S. aureus ltaS depletion strain [source: PMID:17483484 "anhydrotetracycline-inducible expression of staphylococcal ltaS or B. subtilis yflE restored both LTA glycerol phosphate synthesis and bacterial growth"]. UniProt MISCELLANEOUS:
   "Restores staphylococcal growth after ltaS depletion".
 - Mn2+-dependent; uses phosphatidylglycerol; active-site Thr nucleophile
   (orthologue mechanism PMID:19168632). PDB 2W8D = extracellular domain
@@ -39,17 +37,12 @@ fields above are in error.
 
 ### The underlying biosorption paper
 The experimental grounding for that record is Moriwaki et al. 2013
-[PMID:22684329 "The maximum adsorption capacities for Tm(III) by WT and ∆LTA
-powders were 43 and 37 mg g(-1), respectively"], who compared freeze-dried cell
+[source: PMID:22684329 "The maximum adsorption capacities for Tm(III) by WT and ∆LTA powders were 43 and 37 mg g(-1), respectively"], who compared freeze-dried cell
 powders of B. subtilis 168 wild type and an LTA-defective strain and concluded
-[PMID:22684329 "These results indicate that rare earth ions are adsorbed to
-functional groups, such as phosphate and carboxyl groups, of lipoteichoic
-acid"]. Two cautions for anyone reading the CMMMech record against this paper:
+[source: PMID:22684329 "These results indicate that rare earth ions are adsorbed to functional groups, such as phosphate and carboxyl groups, of lipoteichoic acid"]. Two cautions for anyone reading the CMMMech record against this paper:
 
 - The cached record is **abstract only**. The abstract gives maximum capacities
-  (43 vs 37 mg/g for Tm(III)) and states only that [PMID:22684329 "Removal (in
-  percent) of Tm(III), La(III), and Eu(III) from aqueous solution by WT powder
-  was greater than by ∆LTA powder"]. The ~90% / ~74% removal figures that
+  (43 vs 37 mg/g for Tm(III)) and states only that [source: PMID:22684329 "Removal (in percent) of Tm(III), La(III), and Eu(III) from aqueous solution by WT powder was greater than by ∆LTA powder"]. The ~90% / ~74% removal figures that
   CMMMech reports are not in the abstract; they presumably come from the full
   text, and should be checked there before being repeated.
 - The abstract does not say which gene the LTA-defective strain is mutated in,

@@ -15,9 +15,9 @@ No notes file existed before this session; this is the first entry. ProtNLM2 fil
   extension. So the tobacco protein is the nuclear-type PRORP.
 
 ### Literature (Arabidopsis PRORP2, the characterized SF13 member)
-- Karasik 2016 [PMID:26655022 "PRORP2 and PRORP3 localize to the nucleus and PRORP1 localizes to the chloroplast and the mitochondria"]; crystal structure and Mg2+-dependent catalysis [PMID:26655022 "PRORP2 requires Mg(2+) for catalysis and catalyzes the maturation of nuclear encoded substrates"].
-- Gutmann 2012 [PMID:22549728 "protein-only RNase P enzymes called PRORP (for proteinaceous RNase P) support RNase P activity in vivo in both organelles and the nucleus in Arabidopsis"] (abstract only).
-- Arrivé 2023 [PMID:37945696 "PRORP2 occurs in a complex with the tRNA methyl transferases TRM1A and TRM1B in vivo"]; TRM1A/B facilitate nuclear RNase P activity. Not transferred to tobacco as a GO term.
+- Karasik 2016 [source: PMID:26655022 "PRORP2 and PRORP3 localize to the nucleus and PRORP1 localizes to the chloroplast and the mitochondria"]; crystal structure and Mg2+-dependent catalysis [source: PMID:26655022 "PRORP2 requires Mg(2+) for catalysis and catalyzes the maturation of nuclear encoded substrates"].
+- Gutmann 2012 [source: PMID:22549728 "protein-only RNase P enzymes called PRORP (for proteinaceous RNase P) support RNase P activity in vivo in both organelles and the nucleus in Arabidopsis"] (abstract only).
+- Arrivé 2023 [source: PMID:37945696 "PRORP2 occurs in a complex with the tRNA methyl transferases TRM1A and TRM1B in vivo"]; TRM1A/B facilitate nuclear RNase P activity. Not transferred to tobacco as a GO term.
 - Gobert 2010 (PMID:20473316) and Gobert 2013 E. coli complementation (PMID:28499021) cached for context.
 
 ### Problems found in the previous review

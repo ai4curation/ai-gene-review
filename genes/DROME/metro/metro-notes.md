@@ -37,7 +37,7 @@ virtually absent from epithelia.
 **Changes from the previous review.**
 - nucleotide binding / ATP binding (IEA UniRule): UNDECIDED -> MARK_AS_OVER_ANNOTATED. The P-loop Walker A
   lysine is Arg402 (GAPGVGRN vs GPSGTGKS), the GMP-site Ser is Pro422, and MAGUK GUK domains have lost or
-  greatly weakened nucleotide binding [PMID:22117215 "the loss or dramatically weakening of GMP binding"].
+  greatly weakened nucleotide binding [source: PMID:22117215 "the loss or dramatically weakening of GMP binding"].
   Not REMOVE because weak residual binding is not excluded experimentally.
 - cell-cell junction (IBA): ACCEPT -> KEEP_AS_NON_CORE. The donor evidence is mostly epithelial junctions,
   and Metro is absent from epithelia; its junction is the NMJ SSR, which GO does not place under cell-cell

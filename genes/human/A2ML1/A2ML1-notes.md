@@ -20,26 +20,23 @@ defines this family.
 
 A2ML1 is a **secreted, monomeric, ~180 kDa member of the alpha-2-macroglobulin (α2M)
 protease-inhibitor family (MEROPS I39)**, and the first α2M-family member found in
-epidermis [PMID:16298998, "Therefore, alpha2ML1 is the first alpha2M family member detected
-in the epidermis."]. UniProt annotates a cleaved signal peptide (1–17), a mature chain
+epidermis [source: PMID:16298998 "Therefore, alpha2ML1 is the first alpha2M family member detected in the epidermis."]. UniProt annotates a cleaved signal peptide (1–17), a mature chain
 (18–1454), the diagnostic **bait region** (695–726) and the **isoglutamyl cysteine
 thioester** crosslink (970↔973)
-[file:human/A2ML1/A2ML1-uniprot.txt, "Isoglutamyl cysteine thioester (Cys-Gln)"].
+[source: file:human/A2ML1/A2ML1-uniprot.txt "Isoglutamyl cysteine thioester (Cys-Gln)"].
 
 The mechanism is the α2M "trap": a protease cleaves the bait region, the inhibitor undergoes
 a conformational change that entraps the enzyme, and the thioester is hydrolysed to form a
 covalent bond to the protease
-[file:human/A2ML1/A2ML1-uniprot.txt, "Is able to inhibit all four classes of proteinases by a"].
+[source: file:human/A2ML1/A2ML1-uniprot.txt "Is able to inhibit all four classes of proteinases by a"].
 The covalent step was shown directly for A2ML1
-[PMID:16298998, "alpha2ML1 binds covalently to these proteases, a feature shared with other
-members of the family."].
+[source: PMID:16298998 "alpha2ML1 binds covalently to these proteases, a feature shared with other members of the family."].
 
 ## Inhibitory spectrum — endopeptidases across catalytic classes
 
 Recombinant A2ML1 inhibits **chymotrypsin (serine), papain (cysteine), thermolysin (metallo),
 subtilisin A (serine)** and weakly elastase, but **not trypsin**
-[PMID:16298998, "Recombinant alpha2ML1 displayed inhibitory activity toward chymotrypsin,
-papain, thermolysin, subtilisin A, and to a lesser extent, elastase but not trypsin."].
+[source: PMID:16298998 "Recombinant alpha2ML1 displayed inhibitory activity toward chymotrypsin, papain, thermolysin, subtilisin A, and to a lesser extent, elastase but not trypsin."].
 
 All of these are **endopeptidases**, which matters for the GO calls:
 
@@ -53,7 +50,7 @@ All of these are **endopeptidases**, which matters for the GO calls:
 
 The chymotrypsin-like kallikrein **KLK7** is a physiologically meaningful target: it is a
 desquamation protease of the stratum corneum, and A2ML1 binds it covalently
-[PMID:16298998, "Incubation with chymotrypsin and the chymotrypsin-like kallikrein 7 protease"].
+[source: PMID:16298998 "Incubation with chymotrypsin and the chymotrypsin-like kallikrein 7 protease"].
 This supports a `NEW GO:0002020 protease binding` annotation alongside the inhibitor activity —
 the covalent complex is a demonstrated binding event, not merely inferred from inhibition.
 
@@ -63,8 +60,7 @@ GOA has only `GO:0005576 extracellular region` (plus an exosome HDA). The primar
 a much more specific, and currently unannotated, intracellular location: A2ML1 sits in
 **keratinosomes** (= epidermal lamellar bodies / lamellar granules / Odland bodies) in the
 granular layer before secretion
-[PMID:16298998, "alpha2ML1 was detected within keratinosomes in the granular layer of the
-epidermis, and as a secreted product in the extracellular"].
+[source: PMID:16298998 "alpha2ML1 was detected within keratinosomes in the granular layer of the epidermis, and as a secreted product in the extracellular"].
 
 `GO:0097209 epidermal lamellar body` is the exact term ("a specialized secretory organelle
 found in keratinocytes…"), so this is proposed as a `NEW` IDA annotation. This is the single
@@ -73,7 +69,7 @@ most informative annotation missing from A2ML1's GOA record.
 ## Expression and disease (recorded, not annotated)
 
 - Expressed mainly in **epidermal granular keratinocytes**, up-regulated during keratinocyte
-  differentiation [PMID:16298998, "mainly in the epidermis granular keratinocytes"]. Expression
+  differentiation [source: PMID:16298998 "mainly in the epidermis granular keratinocytes"]. Expression
   pattern, not a function — no process annotation made.
 - **Desquamation**: UniProt and the primary paper both hedge ("May play an important role
   during desquamation"). Speculative; recorded in `suggested_questions`, not annotated.

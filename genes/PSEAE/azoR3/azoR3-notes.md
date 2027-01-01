@@ -11,13 +11,13 @@ three P. aeruginosa azoreductases. The PubMed MCP search returned API errors.
 ### Literature
 
 - Purified paAzoR3 reduces quinones with NADH as donor
-  [PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."],
+  [source: PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."],
   preferring naphthoquinones
-  [PMID:24915188 "In contrast paAzoR3 prefers naphthoquinones"],
+  [source: PMID:24915188 "In contrast paAzoR3 prefers naphthoquinones"],
   and is the most active of the three (16.8 mM/s/mg with plumbagin)
-  [PMID:24915188 "These maximum rates were as follows: paAzoR1 and paAzoR2 reducing Bzq 0.57 mM.s−1.mg of enzyme−1 and 7.78 mM.s−1.mg of enzyme−1 respectively and paAzoR3 reducing Plu 16.8 mM.s−1.mg of enzyme−1."].
+  [source: PMID:24915188 "These maximum rates were as follows: paAzoR1 and paAzoR2 reducing Bzq 0.57 mM.s−1.mg of enzyme−1 and 7.78 mM.s−1.mg of enzyme−1 respectively and paAzoR3 reducing Plu 16.8 mM.s−1.mg of enzyme−1."].
 - Distinct azo substrate profile among the paralogs
-  [PMID:20417637 "The pure recombinant proteins each have a distinct substrate specificity profile against a range of azo substrates."].
+  [source: PMID:20417637 "The pure recombinant proteins each have a distinct substrate specificity profile against a range of azo substrates."].
 - No structure of paAzoR3 itself; FMN binding rests on HAMAP MF_01216 and the
   homology model in PMID:20417637. No mutant phenotype reported.
 

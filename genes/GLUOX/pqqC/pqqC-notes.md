@@ -25,11 +25,11 @@ the cached publications cited below, and the UniProt record.
 
 - Characterized PqqC is the terminal enzyme of PQQ biosynthesis: ring cyclization plus
   eight-electron oxidation of the late precursor AHQQ to PQQ
-  [PMID:15148379 "catalyzes the final step in the pathway in a reaction that involves ring"].
+  [source: PMID:15148379 "catalyzes the final step in the pathway in a reaction that involves ring"].
 - PqqC is a cofactorless oxidase
-  [PMID:15148379 "PqqC is unusual in that it transfers redox equivalents to"]
+  [source: PMID:15148379 "PqqC is unusual in that it transfers redox equivalents to"]
   and the H2O2/O2 stoichiometry was measured
-  [PMID:15148379 "determine the stoichiometry of H2O2 formation and O2 uptake during the"].
+  [source: PMID:15148379 "determine the stoichiometry of H2O2 formation and O2 uptake during the"].
   UniProt/Rhea (RHEA:10692) give the net reaction as AHQQ + 3 O2 = PQQ + 2 H2O2 +
   2 H2O + H(+).
 - G. oxydans PqqC itself has not been purified or assayed. The molecular function call
@@ -45,21 +45,21 @@ the cached publications cited below, and the UniProt record.
 - Felder et al. 2000 characterized a Tn5 glucose-dehydrogenase-deficient mutant of
   G. oxydans IFO 3293 whose insertion was in a pqqE-like ORF; acid production was
   restored by exogenous PQQ
-  [PMID:11111029 "acid production could be restored by addition of the coenzyme"],
+  [source: PMID:11111029 "acid production could be restored by addition of the coenzyme"],
   and the ATCC 9937 cluster was cloned with
-  [PMID:11111029 "It has five genes pqqA-E."]. Abstract only; pqqC was not individually
+  [source: PMID:11111029 "It has five genes pqqA-E."]. Abstract only; pqqC was not individually
   mutated in what the abstract reports.
 - Schmitz et al. 2021 (Nat Commun) built a whole-genome transposon knockout collection
   in G. oxydans B58. A pqqC disruption produced the least acidic biolixiviant of all
   tested strains
-  [PMID:34795278 "The most alkaline biolixiviant was produced by a disruption in the PQQ synthesis system, δpqqC, at pH 4.71."]
+  [source: PMID:34795278 "The most alkaline biolixiviant was produced by a disruption in the PQQ synthesis system, δpqqC, at pH 4.71."]
   and strongly reduced rare-earth extraction from retorted phosphor powder
-  [PMID:34795278 "δpqqC reduced bioleaching by ≈94%."]. The authors read this as loss of
+  [source: PMID:34795278 "δpqqC reduced bioleaching by ≈94%."]. The authors read this as loss of
   the mGDH cofactor
-  [PMID:34795278 "Disruption mutants that knocked out the synthesis of mGDH’s essential redox cofactor, PQQ, also produced significant reductions in biolixiviant acidity."].
+  [source: PMID:34795278 "Disruption mutants that knocked out the synthesis of mGDH’s essential redox cofactor, PQQ, also produced significant reductions in biolixiviant acidity."].
 - Schmitz et al. 2025 (Commun Biol) restate the same dependency when motivating their
   engineered strains
-  [PMID:40425722 "disruption of genes required for synthesis of the mGDH co-factor PQQ25, including the pqqABCDE operon and tldD and tldE genes, also produces large reductions in REE-bioleaching in G. oxydans24"].
+  [source: PMID:40425722 "disruption of genes required for synthesis of the mGDH co-factor PQQ25, including the pqqABCDE operon and tldD and tldE genes, also produces large reductions in REE-bioleaching in G. oxydans24"].
 
 These are strain-B58 phenotypes, i.e. necessity evidence for the PQQ biosynthetic
 pathway in acid production, not a direct assay of the GOX0985 gene product's catalysis.

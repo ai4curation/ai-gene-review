@@ -17,16 +17,12 @@ SGLT4 is an electrogenic Na+-coupled sugar symporter whose defining substrate is
 **D-mannose** (distinguishing it from the glucose-specific SGLT1/SGLT2).
 
 - Na+-coupled sugar symport driven by the transmembrane Na+ gradient
-  [file:human/SLC5A9/SLC5A9-uniprot.txt CC:FUNCTION "Electrogenic Na(+)-coupled
-  sugar symporter that may play a primary role in D-mannose and possibly
-  D-fructose and D-glucose transport at the plasma membrane"; "Transporter
-  activity is driven by a transmembrane Na(+) electrochemical gradient set by the
-  Na(+)/K(+)" pump]. Curated catalytic activity D-mannose(out) + n Na+(out) =
+  [source: file:human/SLC5A9/SLC5A9-uniprot.txt "Electrogenic Na(+)-coupled sugar symporter that may play a primary role in D-mannose and possibly D-fructose and D-glucose transport at the plasma membrane"] (CC:FUNCTION) [source: file:human/SLC5A9/SLC5A9-uniprot.txt "Transporter activity is driven by a transmembrane Na(+) electrochemical gradient set by the Na(+)/K(+) pump"]. Curated catalytic activity D-mannose(out) + n Na+(out) =
   D-mannose(in) + n Na+(in), RHEA:75475 (ECO:0000269|PubMed:15607332).
 - Substrate specificity: exclusively recognises pyranose sugars with an axial
   2-hydroxyl group — mannose fits, hence the mannose preference.
 - Plasma (cell) membrane; multi-pass
-  [file:human/SLC5A9/SLC5A9-uniprot.txt CC:SUBCELLULAR LOCATION "Cell membrane"].
+  [source: file:human/SLC5A9/SLC5A9-uniprot.txt "Cell membrane"] (CC:SUBCELLULAR LOCATION).
   No apical/basolateral resolution in the record (so the location stays at
   plasma membrane, not apical PM — contrast SGLT2).
 - Tissue: small intestine, kidney and liver.

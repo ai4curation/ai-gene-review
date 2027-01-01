@@ -23,9 +23,7 @@ Rayner et al. identified P. falciparum PfNBP1/PfRH1 as an ortholog of P. vivax
 RBP1, localized it to the invasive apical end of merozoites by
 immunofluorescence, and found parasite-supernatant RH1 binding to an erythrocyte
 surface receptor that is neuraminidase sensitive and trypsin resistant
-[PMID:11733572, "PfNBP1 binds to a sialic acid dependent trypsin-resistant
-receptor on the erythrocyte surface that appears to be distinct from known
-invasion receptors."]. Follow-up expression work found strong strain variation
+[source: PMID:11733572 "PfNBP1 binds to a sialic acid dependent trypsin-resistant receptor on the erythrocyte surface that appears to be distinct from known invasion receptors."]. Follow-up expression work found strong strain variation
 in the PfRH family, including low/mistargeted RH1 in 3D7 and T996 versus clear
 apical RH1 in FCB1 [PMID:12228308].
 

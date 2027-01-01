@@ -14,8 +14,7 @@
 - Discovery paper: intronless gene, 297-bp ORF in a 2.8-kb cDNA, "encoding a putative
   hydrophilic polypeptide of 99 amino acids" [PMID:12665628]; "No notable amino acid
   sequence motifs were evident." [PMID:12665628]. Northern blot could not detect the
-  transcript [PMID:12665628 "inability to detect MOST-1 transcripts by northern blot
-  analysis"]. A mouse fragment identical to the human ORF was reported from NS-1 myeloma
+  transcript [source: PMID:12665628 "inability to detect MOST-1 transcripts by northern blot analysis"]. A mouse fragment identical to the human ORF was reported from NS-1 myeloma
   cDNA, but a 100% identical mouse sequence is more consistent with contamination than an
   ortholog, and no ortholog is annotated in Ensembl.
 

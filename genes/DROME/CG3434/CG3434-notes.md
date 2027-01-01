@@ -2,8 +2,8 @@
 
 ## Identity
 - Ortholog of human QTRT2 (QTRTD1), the non-catalytic accessory subunit of eukaryotic TGT.
-  [file:DROME/CG3434/CG3434-uniprot.txt "Non-catalytic subunit of the queuine tRNA-ribosyltransferase"];
-  [file:DROME/CG3434/CG3434-uniprot.txt "Heterodimer of a catalytic subunit and an accessory subunit."]
+  [source: file:DROME/CG3434/CG3434-uniprot.txt "Non-catalytic subunit of the queuine tRNA-ribosyltransferase"];
+  [source: file:DROME/CG3434/CG3434-uniprot.txt "Heterodimer of a catalytic subunit and an accessory subunit."]
 - PANTHER PTHR46064 "QUEUINE TRNA-RIBOSYLTRANSFERASE ACCESSORY SUBUNIT 2"; partner is Tgt (QTRT1).
 - QTRT2 retains the TGT fold and zinc site but lacks the catalytic residues; it contributes to
   the heterodimeric enzyme (tRNA binding/positioning) rather than catalysing the exchange.
@@ -18,4 +18,4 @@
 - Accept wobble guanine modification, TGT complex, cytoplasm. Mito outer membrane ISS: non-core.
 
 ## Deep research (falcon)
-- Supports non-catalytic role of QTRT2 orthologs: [file:DROME/CG3434/CG3434-deep-research-falcon.md "Human QTRT2 has a degenerate catalytic site"].
+- Supports non-catalytic role of QTRT2 orthologs: [source: file:DROME/CG3434/CG3434-deep-research-falcon.md "Human QTRT2 has a degenerate catalytic site"].

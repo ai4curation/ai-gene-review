@@ -10,15 +10,11 @@ precursor; residues 1–41 mitochondrial transit peptide, mature chain 42–150.
   electron transport chain. The catalytic core (heme A / heme A3, Cu_A, Cu_B redox centres)
   is carried by the three **mtDNA-encoded** subunits MT-CO1, MT-CO2, MT-CO3; COX5A is one
   of the 11 nuclear-encoded supernumerary subunits that surround and stabilise that core
-  [P20674 SUBUNIT: "a catalytic core of 3 subunits MT-CO1, MT-CO2 and MT-CO3, encoded in
-  the mitochondrial DNA, and 11 supernumerary subunits ... COX5A ..."].
+  [source: file:human/COX5A/COX5A-uniprot.txt "a catalytic core of 3 subunits MT-CO1, MT-CO2 and MT-CO3, encoded in the mitochondrial DNA, and 11 supernumerary subunits ... COX5A ..."] (P20674 SUBUNIT).
 - Complex IV accepts electrons from reduced cytochrome c and reduces O2 to water while
-  pumping protons across the inner membrane [P20674 FUNCTION: "the last enzyme in the
-  mitochondrial electron transport chain which drives oxidative phosphorylation";
-  "reduction of oxygen to water"].
+  pumping protons across the inner membrane [source: file:human/COX5A/COX5A-uniprot.txt "the last enzyme in the mitochondrial electron transport chain which drives oxidative phosphorylation"] [source: file:human/COX5A/COX5A-uniprot.txt "reduction of oxygen to water"] (P20674 FUNCTION).
 - **Location:** mitochondrial inner membrane, peripheral membrane protein on the matrix
-  side [P20674 SUBCELLULAR LOCATION: "Mitochondrion inner membrane ... Peripheral membrane
-  protein ... Matrix side"]. Structurally resolved in the intact 14-subunit human CIV
+  side [source: file:human/COX5A/COX5A-uniprot.txt "Mitochondrion inner membrane ... Peripheral membrane protein ... Matrix side"] (P20674 SUBCELLULAR LOCATION). Structurally resolved in the intact 14-subunit human CIV
   [PMID:30030519] and in supercomplex/megacomplex assemblies [PMID:28844695].
 - **Disease:** biallelic COX5A variants cause Mitochondrial complex IV deficiency nuclear
   type 20 (MC4DN20; MIM 619064) — pulmonary arterial hypertension, lactic acidemia,

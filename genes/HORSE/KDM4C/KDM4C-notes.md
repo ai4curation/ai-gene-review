@@ -24,12 +24,12 @@ cached literature and UniProt.
 
 ### Evidence
 
-- [PMID:16732293 "we identified the protein GASC1 (gene amplified in squamous cell carcinoma 1), which belongs to the JMJD2 (jumonji domain containing 2) subfamily"]; [PMID:16732293 "three members of this subfamily of proteins demethylate H3K9me3/me2 in vitro through a hydroxylation reaction requiring iron and alpha-ketoglutarate as cofactors"]
-- [PMID:16603238 "other human JMJD2 subfamily members also functioned as trimethylation-specific demethylases"]
-- [PMID:17277772 "Assembly of ligand-bound androgen receptor and JMJD2C on androgen receptor-target genes results in demethylation of trimethyl H3K9 and in stimulation of androgen receptor-dependent transcription"]
-- [PMID:21914792 "KDM4A–C, which are highly conserved in all vertebrates, and demethylate both H3K9 and H3K36"]
+- [source: PMID:16732293 "we identified the protein GASC1 (gene amplified in squamous cell carcinoma 1), which belongs to the JMJD2 (jumonji domain containing 2) subfamily"]; [source: PMID:16732293 "three members of this subfamily of proteins demethylate H3K9me3/me2 in vitro through a hydroxylation reaction requiring iron and alpha-ketoglutarate as cofactors"]
+- [source: PMID:16603238 "other human JMJD2 subfamily members also functioned as trimethylation-specific demethylases"]
+- [source: PMID:17277772 "Assembly of ligand-bound androgen receptor and JMJD2C on androgen receptor-target genes results in demethylation of trimethyl H3K9 and in stimulation of androgen receptor-dependent transcription"]
+- [source: PMID:21914792 "KDM4A–C, which are highly conserved in all vertebrates, and demethylate both H3K9 and H3K36"]
 - Human UniProt (ECO:0000269 PMID:16603238, 28262558): "Demethylates trimethylated H3 'Lys-9' and H3 'Lys-36' residue, while it has no activity on mono- and dimethylated residues."
-- [PMID:28262558 "KDM4C H190A/E192A"] used as catalytically inactive control; horse H190/E192 conserved.
+- [source: PMID:28262558 "KDM4C H190A/E192A"] used as catalytically inactive control; horse H190/E192 conserved.
 
 ### PAINT reading
 

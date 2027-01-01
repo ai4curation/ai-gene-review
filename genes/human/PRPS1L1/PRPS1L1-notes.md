@@ -5,8 +5,7 @@
 PRPS1L1, historically PRPS3, is a testis-enriched catalytic PRPS paralog. Taira
 et al. cloned the human testis-specific PRPS3 transcript, showed that the same
 autosomal gene encodes a testis-specific mRNA, and found a predicted protein
-highly homologous to human PRPS1 and PRPS2 [PMID:2168892, "the human
-testis-specific mRNA was encoded by an autosomal gene, termed PRPS3"].
+highly homologous to human PRPS1 and PRPS2 [source: PMID:2168892 "the human testis-specific mRNA was encoded by an autosomal gene, termed PRPS3"].
 
 Unlike PRPS2, PRPS1L1 does not have a direct human enzymology paper in the
 cached GOA evidence. The catalytic review therefore rests on three mutually

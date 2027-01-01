@@ -14,15 +14,15 @@
 
 No study of abi1b function. The only mention with a claim is a speculation, in a paper that
 knocked down the paralog abi1a
-[PMID:32368696 "Zebrafish, unlike mouse or human, have 2 orthologs for ABI1 (abi1a and abi1b) with abi1b likely compensating to maintain normal cardiac development."].
+[source: PMID:32368696 "Zebrafish, unlike mouse or human, have 2 orthologs for ABI1 (abi1a and abi1b) with abi1b likely compensating to maintain normal cardiac development."].
 It was not tested.
 
 ## Mammalian ABI1
 
 See abi1a notes. Core points: WAVE-complex assembly subunit
-[PMID:15048123 "Thus, Abi1 orchestrates the proper assembly of the WAVE2 complex and mediates its activation at the leading edge in vivo."];
+[source: PMID:15048123 "Thus, Abi1 orchestrates the proper assembly of the WAVE2 complex and mediates its activation at the leading edge in vivo."];
 mouse knockout lethal at mid-gestation with heart and brain defects
-[PMID:21482783 "Thus, Abi1-signaling events are not required for gastrulation but are critical during brain and heart development."].
+[source: PMID:21482783 "Thus, Abi1-signaling events are not required for gastrulation but are critical during brain and heart development."].
 
 ## Own analyses
 

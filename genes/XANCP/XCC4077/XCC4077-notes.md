@@ -23,16 +23,9 @@ abstract.
 
 ### Biology
 
-- [PMID:24055472 "A novel phosphorylase was characterized as new member of
-  glycoside hydrolase family 94 from the cellulolytic bacterium Xanthomonas
-  campestris and the fungus Neurospora crassa."]
-- [PMID:24055472 "The enzyme catalyzed reversible phosphorolysis of
-  cellobionic acid."]
-- Proposed role: [PMID:24055472 "We, therefore, suggest that the enzyme plays
-  a crucial role in cellulose degradation where cellobionic acid as oxidized
-  cellulolytic product is converted into α-D-glucose 1-phosphate and
-  D-gluconic acid to enter glycolysis and the pentose phosphate pathway,
-  respectively."] This is a proposal; there is no mutant.
+- [source: PMID:24055472 "A novel phosphorylase was characterized as new member of glycoside hydrolase family 94 from the cellulolytic bacterium Xanthomonas campestris and the fungus Neurospora crassa."]
+- [source: PMID:24055472 "The enzyme catalyzed reversible phosphorolysis of cellobionic acid."]
+- Proposed role: [source: PMID:24055472 "We, therefore, suggest that the enzyme plays a crucial role in cellulose degradation where cellobionic acid as oxidized cellulolytic product is converted into α-D-glucose 1-phosphate and D-gluconic acid to enter glycolysis and the pentose phosphate pathway, respectively."] This is a proposal; there is no mutant.
 - UniProt (ECO:0000269): KM 0.19 mM cellobionate, 0.12 mM phosphate; synthetic
   direction kcat 173 s-1 with gluconate, 43 s-1 with glucuronate; homodimer;
   PATHWAY cellulose degradation. Proton donor Asp484 by similarity to

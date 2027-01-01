@@ -29,15 +29,9 @@
 
 ## Key literature (read)
 
-- Pseudokinase: UniProt "Does not bind ATP"; [PMID:24107129 "CCK4 (colon carcinoma kinase 4)/PTK7
-  (protein tyrosine kinase 7) [56], BubR1 [35], IRAK3/IRAK-M [57] and MviN [28] were not
-  catalytically active in vitro in previously published studies, consistent with our
-  observations that they do not bind ATP"]; structure of human PTK7 pseudokinase domain
-  [PMID:32619402 "ATP binding to PTK7 and ROR2 is prevented by projection of a tyrosine
-  side-chain from the β5/αD hinge region (Y877 and Y555 respectively) into the adenine ring
-  binding site"].
-- Original cloning: [PMID:7478540 "These define CCK-4 as a catalytically inactive member of the
-  RTK family of proteins"].
+- Pseudokinase: UniProt "Does not bind ATP"; [source: PMID:24107129 "CCK4 (colon carcinoma kinase 4)/PTK7 (protein tyrosine kinase 7) [56], BubR1 [35], IRAK3/IRAK-M [57] and MviN [28] were not catalytically active in vitro in previously published studies, consistent with our observations that they do not bind ATP"]; structure of human PTK7 pseudokinase domain
+  [source: PMID:32619402 "ATP binding to PTK7 and ROR2 is prevented by projection of a tyrosine side-chain from the β5/αD hinge region (Y877 and Y555 respectively) into the adenine ring binding site"].
+- Original cloning: [source: PMID:7478540 "These define CCK-4 as a catalytically inactive member of the RTK family of proteins"].
 - Canonical Wnt, human cells (HCT116 knockdown) + mouse MEFs + Xenopus: positive role,
   beta-catenin binding to the kinase-like domain [PMID:21132015].
 - Canonical Wnt, opposite sign: Xenopus/Drosophila and luciferase reporters (human PTK7

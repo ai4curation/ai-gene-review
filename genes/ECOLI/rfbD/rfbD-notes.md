@@ -10,11 +10,11 @@
   (GO:0000271, GO:0009103, GO:0009243) MARK_AS_OVER_ANNOTATED, because these enzymes make
   the soluble dTDP-L-rhamnose donor and form no glycosidic bond; the polymer is assembled by
   glycosyltransferases
-  [PMID:7517391 "the rhamnose transferase gene is identified by assay of its product"].
+  [source: PMID:7517391 "the rhamnose transferase gene is identified by assay of its product"].
   This follows the project decision for the PSEPK RmlC paralogs in
   projects/TREEGRAFTER/rereview-2026-09-24/batch-07.yaml.
 - Most K-12 lines are O-antigen negative (rfb-50/rfb-51)
-  [PMID:7512872 "the rough phenotype of this strain is due to the presence of one of two independent mutations in the rfb gene cluster"].
+  [source: PMID:7512872 "the rough phenotype of this strain is due to the presence of one of two independent mutations in the rfb gene cluster"].
 
 ## Review follow-up (2026-11-11, PR #6252)
 
@@ -26,7 +26,5 @@
   donor-supply relationship. The same-term consistency check ignores qualifiers
   (docs/action_consistency.md, Known limitations), so it reports this deliberate split as a warning.
 - The PMID:7512872 abstract does not identify the complementing gene. The rfb-50 IS5 location now
-  rests on PMID:7517390 ["the other, located in the downstream end of the cluster next to gnd
-  (gluconate-6-phosphate dehydrogenase), had an IS5 insertion"], and the wbbL name rests on the
-  curated UniProt caution in the rfbA record ["mutations in dTDP-rhamnose biosynthetic genes or in
-  the rhamnosyltransferase gene wbbL"].
+  rests on PMID:7517390 [source: PMID:7517390 "the other, located in the downstream end of the cluster next to gnd (gluconate-6-phosphate dehydrogenase), had an IS5 insertion"], and the wbbL name rests on the
+  curated UniProt caution in the rfbA record [source: file:ECOLI/rfbA/rfbA-uniprot.txt "mutations in dTDP-rhamnose biosynthetic genes or in the rhamnosyltransferase gene wbbL"].

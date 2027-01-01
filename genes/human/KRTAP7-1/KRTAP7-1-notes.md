@@ -4,15 +4,15 @@ Family-batched review of keratin-associated proteins (2026-10-24). KRTAP7-1 is a
 
 ## Literature (verified, quotes verbatim from cached abstracts/full text)
 
-- Defines the chromosome 21q22.1 domain containing KRTAP7-1 with expression in the hair-forming compartment. [PMID:12359730 "Based on amino acid sequence comparisons of the encoded proteins, the KAP genes could be divided into seven high glycine-tyrosine gene families (KAP6-KAP8, and KAP19-KAP22) and four high sulfur gene families (KAP11, KAP13, KAP15, and KAP23)."]
-- Ovine KRTAP7-1 and KRTAP8-1 variation. [PMID:22044071 "The genes encoding the high glycine-tyrosine (HGT) KAPs are the first sub-group of KAP genes expressed in the wool follicle and just after expression of the keratin genes."]
-- Ovine KRTAP7-1 variant association with wool yield and staple length. [PMID:31863114 "Variation in KRTAP7-1 was found to be associated with yield (P = 0.017)."]
-- Rogers et al. 2006 review of human KAP families (abstract only cached). [PMID:16939781 "This review describes the currently known human KAP families, their genomic organization, and their characteristics of expression."]
-- Wu et al. 2008, molecular evolution of the KRTAP family in mammals (full text). [PMID:18721477 "In the hair cortex, hair keratins IFs are embedded in an in interfilamentous matrix, which consists of hair keratin-associated proteins (KATAP, usually abbreviated as KAP) [26]."]
-- States the matrix and disulfide-stabilising role of KAPs. [PMID:29391282 "KAPs are the major constituent of the matrix between the hair keratin intermediate filaments (IFs), and stabilise hair structure by extensive disulfide bonding."]
-- Review of human KAP1 family, with general statement of KAP role. [PMID:12895003 "Keratin-associated proteins are involved in the formation of the cross-linked network of the keratin-intermediate filament proteins that support hair fibers."]
-- Sequence-repeat analysis of human KAPs and how they interact with IFs. [PMID:16713301 "This may give additional conformational flexibility to the chain and hence allow the A pentapeptides greater opportunity to interact appropriately with the IF via disulphide bonds, ionic interactions and/or hydrogen bonding."]
-- Review of KRTAP evolution and use in wool breeding. [PMID:29797267 "KRTAP gene variants thus should provide information for improved wool by sheep and goat breeding."]
+- Defines the chromosome 21q22.1 domain containing KRTAP7-1 with expression in the hair-forming compartment. [source: PMID:12359730 "Based on amino acid sequence comparisons of the encoded proteins, the KAP genes could be divided into seven high glycine-tyrosine gene families (KAP6-KAP8, and KAP19-KAP22) and four high sulfur gene families (KAP11, KAP13, KAP15, and KAP23)."]
+- Ovine KRTAP7-1 and KRTAP8-1 variation. [source: PMID:22044071 "The genes encoding the high glycine-tyrosine (HGT) KAPs are the first sub-group of KAP genes expressed in the wool follicle and just after expression of the keratin genes."]
+- Ovine KRTAP7-1 variant association with wool yield and staple length. [source: PMID:31863114 "Variation in KRTAP7-1 was found to be associated with yield (P = 0.017)."]
+- Rogers et al. 2006 review of human KAP families (abstract only cached). [source: PMID:16939781 "This review describes the currently known human KAP families, their genomic organization, and their characteristics of expression."]
+- Wu et al. 2008, molecular evolution of the KRTAP family in mammals (full text). [source: PMID:18721477 "In the hair cortex, hair keratins IFs are embedded in an in interfilamentous matrix, which consists of hair keratin-associated proteins (KATAP, usually abbreviated as KAP) [26]."]
+- States the matrix and disulfide-stabilising role of KAPs. [source: PMID:29391282 "KAPs are the major constituent of the matrix between the hair keratin intermediate filaments (IFs), and stabilise hair structure by extensive disulfide bonding."]
+- Review of human KAP1 family, with general statement of KAP role. [source: PMID:12895003 "Keratin-associated proteins are involved in the formation of the cross-linked network of the keratin-intermediate filament proteins that support hair fibers."]
+- Sequence-repeat analysis of human KAPs and how they interact with IFs. [source: PMID:16713301 "This may give additional conformational flexibility to the chain and hence allow the A pentapeptides greater opportunity to interact appropriately with the IF via disulphide bonds, ionic interactions and/or hydrogen bonding."]
+- Review of KRTAP evolution and use in wool breeding. [source: PMID:29797267 "KRTAP gene variants thus should provide information for improved wool by sheep and goat breeding."]
 
 ## Curation decisions
 

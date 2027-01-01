@@ -10,16 +10,16 @@
   domain with RCPKC motif (residues ~43-46), two TM helices, C-terminal periplasmic TPR
   domain homologous to CcmI/CycH (fusion of CcmH and CcmI-like domains).
 - Only the N-terminal CXXC domain is required in E. coli
-  [PMID:9914305 "This confirmed that only the N-terminal domain containing a conserved CXXC motif is required in E. coli."]
+  [source: PMID:9914305 "This confirmed that only the N-terminal domain containing a conserved CXXC motif is required in E. coli."]
 - Null mutant lacks all c-type cytochromes
-  [PMID:9914305 "A mutant in which the entire ccmH gene was deleted failed to synthesize both indigenous and foreign c-type cytochromes."]
+  [source: PMID:9914305 "A mutant in which the entire ccmH gene was deleted failed to synthesize both indigenous and foreign c-type cytochromes."]
 - Thiol rescue of cysteine mutants; proposed reducing role
-  [PMID:9914305 "We propose a model for the reaction sequence in which CcmH keeps the heme binding site of apocytochrome c in a reduced form for subsequent heme ligation."]
+  [source: PMID:9914305 "We propose a model for the reaction sequence in which CcmH keeps the heme binding site of apocytochrome c in a reduced form for subsequent heme ligation."]
 - CcmF-CcmH complex = heme lyase
-  [PMID:11744735 "We propose that CcmFH forms a bacterial heme lyase complex for the transfer of heme from CcmE to apocytochrome c."]
-  [PMID:19629033 "showing that CcmF, CcmH and haem all co-purify as a complex"]
+  [source: PMID:11744735 "We propose that CcmFH forms a bacterial heme lyase complex for the transfer of heme from CcmE to apocytochrome c."]
+  [source: PMID:19629033 "showing that CcmF, CcmH and haem all co-purify as a complex"]
 - R. capsulatus ortholog: CcmH forms a mixed disulfide with apocytochrome c resolved by CcmG
-  [PMID:28634234 "We conclude that CcmG confers efficiency, and CcmH ensures stereo-specificity during Ccm"]
+  [source: PMID:28634234 "We conclude that CcmG confers efficiency, and CcmH ensures stereo-specificity during Ccm"]
 
 ## Curation decisions
 - protein binding (IPI x2, CcmF): REMOVE per protein-binding policy; complex captured as

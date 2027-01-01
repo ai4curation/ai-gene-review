@@ -11,8 +11,7 @@ B0L3A2 (DESPR_HUMAN, PE1, 85 aa, single TM) sits on the locus HGNC calls
   is modified to a sense codon (UGI), which is the equivalent of UGG. ADAR is
   responsible of FBXW7-AS1 expression and RNA-editing" (UniProt RNA EDITING, cited
   to PMID:33853558). The originating laboratory reports ADAR1 CRISPR knockout
-  abolishing DEspR protein [PMID:33853558, "we show that ADAR1-dependent DEspR
-  expression, via CRISPR/cas9-knockout studies"].
+  abolishing DEspR protein [source: PMID:33853558 "we show that ADAR1-dependent DEspR expression, via CRISPR/cas9-knockout studies"].
 - Protein-level evidence is antibody-based: anti-DEspR mAb pull-down from isolated
   cell membranes gives a 17.5 kDa glycosylated band that shrinks after PNGase F,
   and this is explicitly *not* corroborated by mass spectrometry — "We note that

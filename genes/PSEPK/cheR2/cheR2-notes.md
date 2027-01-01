@@ -5,9 +5,9 @@
 Deep research attempts: `just deep-research PSEPK cheR2 --provider perplexity` failed ("Provider 'perplexity' not available"); `just mod-description-deep-research PSEPK cheR2` skipped (no MOD provider configured for PSEPK). No provider deep-research file exists for this gene; review based on the UniProt record, cached publications and the project synthesis `projects/P_PUTIDA/deep-research/PSEPK__bacterial_chemotaxis_signal_transduction__ppu02030-deep-research-openscientist.md`.
 
 Literature: PMID:23677992 (abstract-only cache; Swiss-Prot entry Q88ER1 carries ECO:0000269 lines from it).
-- [PMID:23677992 "Methylation assays show that CheR2, but not the other paralogues, methylates the McpS and McpT chemotaxis receptors."]
-- [PMID:23677992 "The mutant in CheR2 was deficient in chemotaxis, whereas mutation of CheR1 and CheR3 had either no or little effect on chemotaxis."]
-- [PMID:23677992 "Analytical ultracentrifugation experiments demonstrate that CheR2 is monomeric"]
+- [source: PMID:23677992 "Methylation assays show that CheR2, but not the other paralogues, methylates the McpS and McpT chemotaxis receptors."]
+- [source: PMID:23677992 "The mutant in CheR2 was deficient in chemotaxis, whereas mutation of CheR1 and CheR3 had either no or little effect on chemotaxis."]
+- [source: PMID:23677992 "Analytical ultracentrifugation experiments demonstrate that CheR2 is monomeric"]
 
 Decisions:
 - GO:0008983 (IEA): ACCEPT, core MF (module MF supported by KT2440 data).
@@ -21,6 +21,6 @@ Decisions:
 
 All three existing rows and the core remain unchanged after substantive review. The biochemical substrate methylation and chemotaxis phenotype support CheR2 as flagellar adaptation enzyme; CheR1 biofilm phenotypes do not transfer here. McpT was an in-vitro substrate, not evidence that KT2440 encodes it. Existing abstract and experimental UniProt statements suffice for these recorded claims; full-text retrieval attempts returned HTTP500/recaptcha and are logged. No provider report was generated.
 
-Source anchor: [PMID:23677992 "Methylation assays show that CheR2, but not the other paralogues, methylates the McpS and McpT chemotaxis receptors."]
+Source anchor: [source: PMID:23677992 "Methylation assays show that CheR2, but not the other paralogues, methylates the McpS and McpT chemotaxis receptors."]
 
 All existing annotations were reassessed. Machine annotation fields, inherited NEW rows, UniProt/GOA files and provider reports were preserved. No new annotation rows were added; unchanged actions reflect retained biological judgments, not skipped review. Existing provider/manual research was consulted; this focused audit creates no provider-authored report. Current ontology definitions and primary literature take precedence over module completeness.

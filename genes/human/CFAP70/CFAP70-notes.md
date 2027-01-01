@@ -23,27 +23,16 @@ cached with `just fetch-pmid`.
 ## Localization: from "base of the outer dynein arm" to the C2a projection
 
 - The first characterisation (mouse/swine/Chlamydomonas) placed it on the doublets:
-  [PMID:30158508 "A stepwise extraction of proteins from swine tracheal cilia showed that
-  CFAP70 bound tightly to the ciliary axoneme"] and [PMID:30158508 "Cryo-electron
-  tomography revealed that the N-terminus of FAP70 resided stably at the base of the
-  ODA."]
+  [source: PMID:30158508 "A stepwise extraction of proteins from swine tracheal cilia showed that CFAP70 bound tightly to the ciliary axoneme"] and [source: PMID:30158508 "Cryo-electron tomography revealed that the N-terminus of FAP70 resided stably at the base of the ODA."]
 - This was revised by the Witman group using the same tagged strain:
-  [PMID:33988244 "we determined by super-resolution structured illumination microscopy
-  that FAP70 is located exclusively in the CA, and show by cryo-electron microscopy that
-  its N-terminus is located at the base of the C2a projection of the CA."] They explain
-  the earlier result: [PMID:33988244 "streptavidin signal was present at the base of the
-  outer dynein arm, as well as associated with the nexin-dynein regulatory complex"] and
+  [source: PMID:33988244 "we determined by super-resolution structured illumination microscopy that FAP70 is located exclusively in the CA, and show by cryo-electron microscopy that its N-terminus is located at the base of the C2a projection of the CA."] They explain
+  the earlier result: [source: PMID:33988244 "streptavidin signal was present at the base of the outer dynein arm, as well as associated with the nexin-dynein regulatory complex"] and
   argue from CA-less mutants that FAP70 cannot be on the doublets.
 - Mouse sperm in situ cryo-ET confirms C2a placement in mammals:
-  [PMID:40473901 "We identified two major components of the C2a projections: CFAP65 and
-  CFAP70; the latter forms a homodimer involved in CA"].
-- Mouse KO: [PMID:42417609 "The ciliary incorporation of CCDC108, MYCBPAP, and CFAP70 is
-  essential for one another's stability, with the loss of any single component
-  triggering C2a collapse"]. CFAP65 binds CFAP70 at the C2a base
-  [PMID:39853433 "CFAP65 was found to anchor at the base of the C2a projection of the
-  axoneme, interacting with proteins such as CFAP70 and MYCBPAP."]
-- Human sperm: [PMID:37934199 "In control sperm, TTC29 and CFAP70 immunostaining
-  decorated the full length of the flagellum"]; CFAP70 is lost from sperm of a ZMYND12
+  [source: PMID:40473901 "We identified two major components of the C2a projections: CFAP65 and CFAP70; the latter forms a homodimer involved in CA"].
+- Mouse KO: [source: PMID:42417609 "The ciliary incorporation of CCDC108, MYCBPAP, and CFAP70 is essential for one another's stability, with the loss of any single component triggering C2a collapse"]. CFAP65 binds CFAP70 at the C2a base
+  [source: PMID:39853433 "CFAP65 was found to anchor at the base of the C2a projection of the axoneme, interacting with proteins such as CFAP70 and MYCBPAP."]
+- Human sperm: [source: PMID:37934199 "In control sperm, TTC29 and CFAP70 immunostaining decorated the full length of the flagellum"]; CFAP70 is lost from sperm of a ZMYND12
   patient.
 
 Conclusion: CFAP70 is a C2a-projection component of the axonemal central apparatus,
@@ -52,20 +41,11 @@ reflects the 2018 model.
 
 ## Function
 
-- Motility: [PMID:30158508 "When CFAP70 was knocked down in cultured mouse ependyma,
-  reductions in cilia beating frequency were observed."] Chlamydomonas fap70 cells swim
-  slowly. Mouse Cfap70 KO shows PCD-like phenotypes [PMID:42417609 "all three knockout
-  strains exhibit distinct phenotypes related to primary ciliary dyskinesia (PCD),
-  including hydrocephalus and sinusitis."]
-- Sperm flagellum biogenesis (mouse): [PMID:37352829 "CFAP70 is required for the
-  biogenesis of spermatid flagella partially by regulating the expression of
-  OAT-associated proteins (e.g., QRICH2), assisting the cytoplasmic preassembly of the
-  calmodulin- and radial spoke-associated complex (CSC), and controlling the manchette
-  localization of axoneme-related proteins."] and [PMID:37458246 "the lack of CFAP70
-  impairs sperm flagellum biogenesis and head shaping during spermiogenesis."]
+- Motility: [source: PMID:30158508 "When CFAP70 was knocked down in cultured mouse ependyma, reductions in cilia beating frequency were observed."] Chlamydomonas fap70 cells swim
+  slowly. Mouse Cfap70 KO shows PCD-like phenotypes [source: PMID:42417609 "all three knockout strains exhibit distinct phenotypes related to primary ciliary dyskinesia (PCD), including hydrocephalus and sinusitis."]
+- Sperm flagellum biogenesis (mouse): [source: PMID:37352829 "CFAP70 is required for the biogenesis of spermatid flagella partially by regulating the expression of OAT-associated proteins (e.g., QRICH2), assisting the cytoplasmic preassembly of the calmodulin- and radial spoke-associated complex (CSC), and controlling the manchette localization of axoneme-related proteins."] and [source: PMID:37458246 "the lack of CFAP70 impairs sperm flagellum biogenesis and head shaping during spermiogenesis."]
   (37458246 is abstract only.)
-- Human genetics: [PMID:31621862 "this work provides the first evidence that loss of
-  CFAP70 function causes MMAF"] (abstract only); a nonsense p.R988X proband and
+- Human genetics: [source: PMID:31621862 "this work provides the first evidence that loss of CFAP70 function causes MMAF"] (abstract only); a nonsense p.R988X proband and
   truncation mouse model in PMID:37352829.
 
 ## Annotation decisions (summary)
@@ -89,12 +69,9 @@ CFAP43 and CFAP47 receive NEW `GO:0005200 structural constituent of cytoskeleton
 repository because their structures resolve the protein's own contacts within the
 axoneme (CFAP47: domain-by-domain contacts with C1, HYDIN and C2 in PMID:40473901).
 CFAP70 has no equivalent contact map: the mouse in situ model places a homodimer in C2a
-[PMID:40473901 "We identified two major components of the C2a projections: CFAP65 and
-CFAP70; the latter forms a homodimer involved in CA"], the dimer was built with
+[source: PMID:40473901 "We identified two major components of the C2a projections: CFAP65 and CFAP70; the latter forms a homodimer involved in CA"], the dimer was built with
 AlphaFold-assisted modelling, and in Chlamydomonas only the N-terminus has been placed
-[PMID:33988244 "Additional experiments, such as localization of the C-terminus of FAP70 or
-higher resolution single-particle cryo-electron microscopy, will be necessary to delimit
-FAP70 within the C2 microtubule."]. The knockout data (C2a collapse) are interdependent
+[source: PMID:33988244 "Additional experiments, such as localization of the C-terminus of FAP70 or higher resolution single-particle cryo-electron microscopy, will be necessary to delimit FAP70 within the C2 microtubule."]. The knockout data (C2a collapse) are interdependent
 across CFAP70, CFAP65, MYCBPAP and CCDC108 and so show necessity rather than which
 subunit supplies structure. GO:0005200 is therefore plausible but not asserted; this is
 recorded in the first core function description.

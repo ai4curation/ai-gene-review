@@ -45,7 +45,7 @@ ProtNLM2 files were not opened.
   keeps the 69-residue OB-B exon of the long human product and the OB-C zinc-ribbon
   cysteines (CAKC 772-775, CFSC 790-793), then diverges after horse ~811 (human iso-2 799 /
   iso-1 730). It lacks the equivalent of human iso-1 731-835: the rest of OB fold C after the
-  zinc ribbon ([PMID:29789392 "occurs in a loop between OB fold C beta strands 1 and 2"]) and
+  zinc ribbon ([source: PMID:29789392 "occurs in a loop between OB fold C beta strands 1 and 2"]) and
   the distal part of the SHLD1-interaction region (human 652-822, UniProt Q86V20). Its last
   ~70 residues are an Arg/Gly/Pro-rich tail with no human or canonical-horse counterpart.
   This is an alternative 3' end, not a fragment; no transcript evidence was checked.
@@ -63,7 +63,7 @@ isotype switching were not propagated, and I treat that as a deliberate decision
 
 - NEW (ISO, from human via SF2/PTN001025652): nucleus and site of double-strand break. The
   recruitment module is intact, and human OB-fold mutants still localize to breaks
-  [PMID:30022168 "Importantly, both mutants localized to DSB sites"].
+  [source: PMID:30022168 "Importantly, both mutants localized to DSB sites"].
 - No process NEW. HR suppression and NHEJ promotion need the OB-fold DNA-binding module
   that is truncated in this model. In human the OB mutants that still localized were
   "defective in suppressing HR" (PMID:30022168).

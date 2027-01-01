@@ -12,9 +12,9 @@ Reaction (Rhea:RHEA:11184): 3-(carbamoylamino)propanoate + H2O + 2 H+ = beta-ala
 Also acts on N-carbamoyl-beta-aminoisobutyrate (3-ureidoisobutyrate) -> beta-aminoisobutyrate + NH3 + CO2
 (the thymine-derived branch).
 
-- [PMID:22525402 "ß-ureidopropionase is the third enzyme of the pyrimidine degradation pathway and catalyzes the conversion of N-carbamyl-ß-alanine and N-carbamyl-ß-aminoisobutyric acid to ß-alanine and ß-aminoisobutyric acid, ammonia and CO(2)."]
-- [PMID:24526388 "The third step, catalyzed by β-ureidopropionase (βUP) (EC 3.5.1.6), results in conversion of N-carbamyl-β-alanine and N-carbamyl-β-aminoisobutyric acid into β-alanine and β-aminoisobutyric acid, respectively, with concomitant production of ammonia and carbon dioxide."]
-- [PMID:29976570 "β-Ureidopropionase (βUP) catalyzes the third step of the reductive pyrimidine catabolic pathway responsible for breakdown of uracil-, thymine- and pyrimidine-based antimetabolites such as 5-fluorouracil."]
+- [source: PMID:22525402 "ß-ureidopropionase is the third enzyme of the pyrimidine degradation pathway and catalyzes the conversion of N-carbamyl-ß-alanine and N-carbamyl-ß-aminoisobutyric acid to ß-alanine and ß-aminoisobutyric acid, ammonia and CO(2)."]
+- [source: PMID:24526388 "The third step, catalyzed by β-ureidopropionase (βUP) (EC 3.5.1.6), results in conversion of N-carbamyl-β-alanine and N-carbamyl-β-aminoisobutyric acid into β-alanine and β-aminoisobutyric acid, respectively, with concomitant production of ammonia and carbon dioxide."]
+- [source: PMID:29976570 "β-Ureidopropionase (βUP) catalyzes the third step of the reductive pyrimidine catabolic pathway responsible for breakdown of uracil-, thymine- and pyrimidine-based antimetabolites such as 5-fluorouracil."]
 
 Kinetics: Km 15.5 uM for N-carbamoyl-beta-alanine [PMID:10415095]; positive cooperativity, Hill ~2.0
 [PMID:11508704]; kcat 0.47/s, pH optimum 6.5 [PMID:29976570]. Expressed cDNA gives high activity
@@ -23,7 +23,7 @@ Kinetics: Km 15.5 uM for N-carbamoyl-beta-alanine [PMID:10415095]; positive coop
 ## Family / structure
 
 Nitrilase (carbon-nitrogen hydrolase) superfamily, BUP family.
-- [PMID:24526388 "Higher eukaryotic βUP belong to the nitrilase superfamily of enzymes"]
+- [source: PMID:24526388 "Higher eukaryotic βUP belong to the nitrilase superfamily of enzymes"]
 Catalytic nucleophile Cys233 (UniProt ACT_SITE 233; mutagenesis C233A abolishes activity, PMID:29976570).
 Nitrilase-like catalytic tetrad Cys233/Lys196/Glu119/Glu207 (PMID:29976570 abstract).
 
@@ -32,7 +32,7 @@ Nitrilase-like catalytic tetrad Cys233/Lys196/Glu119/Glu207 (PMID:29976570 abstr
 Homodimer -> homotetramer -> homooctamer -> higher oligomers; pH- and ligand-dependent allosteric
 regulation. Substrate promotes higher-MW active species; product beta-alanine dissociates to inactive
 dimers.
-- [PMID:29976570 "Existing as a homodimer at pH 9, the enzyme increasingly associates to form octamers and larger oligomers with decreasing pH."]
+- [source: PMID:29976570 "Existing as a homodimer at pH 9, the enzyme increasingly associates to form octamers and larger oligomers with decreasing pH."]
 UniProt SUBUNIT: "Homodimer, homotetramer, homooctamer; can also form higher homooligomers."
 
 ## Zinc — NOT a zinc enzyme (curatorially important)

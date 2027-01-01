@@ -19,11 +19,9 @@ Type III effectors are licensed by target RNA, not by target DNA, and target-RNA
 switches on two chemically unrelated activities that sit in different domains of the same
 protein:
 
-[PMID:28663439 "The Cas10 subunit of the complex contains an HD nuclease domain that is
-responsible for DNA degradation and two Palm domains with elusive functions."]
+[source: PMID:28663439 "The Cas10 subunit of the complex contains an HD nuclease domain that is responsible for DNA degradation and two Palm domains with elusive functions."]
 
-[PMID:31942067 "cOA activates defence enzymes with a CARF (CRISPR Associated Rossmann
-Fold) domain"]
+[source: PMID:31942067 "cOA activates defence enzymes with a CARF (CRISPR Associated Rossmann Fold) domain"]
 
 ### (a) HD-domain single-strand-specific DNase
 
@@ -41,7 +39,7 @@ logic by similarity to the S. thermophilus orthologue UniProtKB:A0A0A7HFE1:
 The experimental grounding for that behaviour is in the *S. thermophilus* system, not in
 Thermus — see `genes/STRTR/cas10/cas10-notes.md`:
 
-[PMID:27105119 "ssDNase activity is confined to the HD-domain of Cas10"]
+[source: PMID:27105119 "ssDNase activity is confined to the HD-domain of Cas10"]
 
 Because the protein has both endo- and exonuclease activity on single-stranded DNA, two
 MF terms apply rather than one: GO:0000014 (single-stranded DNA endonuclease activity)
@@ -49,12 +47,9 @@ and GO:0008297 (single-stranded DNA exodeoxyribonuclease activity).
 
 ### (b) Palm/GGDEF-domain cyclic oligoadenylate synthase
 
-[PMID:28663439 "target RNA binding by the Csm effector complex of Streptococcus
-thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"]
+[source: PMID:28663439 "target RNA binding by the Csm effector complex of Streptococcus thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"]
 
-[PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit
-converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6
-by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
+[source: PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
 
 UniProt records the reaction for *this* entry with a Rhea cross-reference but an
 inferential evidence code (ECO:0000305, i.e. curator inference from the two 2017 papers,

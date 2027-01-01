@@ -35,7 +35,7 @@ below are verbatim from the PDF, with line-break hyphenation and ligatures norma
 
 Table I (transcribed): NDX-1 (0.73 uM, 20 uM substrate, 30 min) hydrolysed 8-oxo-dGDP 62.7%,
 8-oxo-GDP 63.2% and 8-oxo-GTP 10.5%; dGDP, dGTP, 8-oxo-dGTP, GDP and GTP <5%.
-[PMID:24435662 "As shown in Figure 1C and Table I , NDX-1 and NDX-2 showed 8-oxo-GDPase activity."]
+[source: PMID:24435662 "As shown in Figure 1C and Table I , NDX-1 and NDX-2 showed 8-oxo-GDPase activity."]
 
 So NDX-1 hydrolyses both the deoxy and ribo forms of 8-oxo-GDP and strongly discriminates
 against unoxidised GDP and dGDP: a selective oxidised-nucleotide phosphatase.
@@ -44,7 +44,7 @@ against unoxidised GDP and dGDP: a selective oxidised-nucleotide phosphatase.
 
 Uses ndx-1 RNAi as a way to raise oxidised nucleotides in an exo-3 background; it adds no
 new NDX-1 biochemistry.
-[PMID:30425296 "Accordingly, ndx-1 (RNAi) and ndx-2 (RNAi) lead to an increase in 8-oxo-dGDP in the nucleotide pool."]
+[source: PMID:30425296 "Accordingly, ndx-1 (RNAi) and ndx-2 (RNAi) lead to an increase in 8-oxo-dGDP in the nucleotide pool."]
 That sentence is the authors' inference from the enzyme data, not a measurement of the pool.
 
 ## Curation decisions

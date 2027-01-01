@@ -12,23 +12,16 @@ producing VLC-ceramides. It is the most highly and broadly expressed of the six
 mammalian ceramide synthases.
 
 ## Key provenance (verbatim-quotable)
-- Broadest/highest expression + VLC specificity: [PMID:18165233 "CerS2 mRNA is
-  found at the highest level of all CerS and has the broadest tissue distribution"];
-  [PMID:18165233 "rather utilizing longer acyl-chain CoAs (C20-C26) for ceramide synthesis"].
-- N-acylation mechanism (family-level): [PMID:17977534 "ceramide is synthesized by
-  N-acylation of a sphingoid long-chain base by a family of ceramide synthases (CerS),
-  each of which displays a high specificity towards acyl CoAs of different chain lengths"].
-- Essential for C24 sphingolipids / links to ELOVL1: [PMID:20937905 "the ceramide
-  synthase CERS2, an enzyme essential for C24 sphingolipid synthesis"].
+- Broadest/highest expression + VLC specificity: [source: PMID:18165233 "CerS2 mRNA is found at the highest level of all CerS and has the broadest tissue distribution"];
+  [source: PMID:18165233 "rather utilizing longer acyl-chain CoAs (C20-C26) for ceramide synthesis"].
+- N-acylation mechanism (family-level): [source: PMID:17977534 "ceramide is synthesized by N-acylation of a sphingoid long-chain base by a family of ceramide synthases (CerS), each of which displays a high specificity towards acyl CoAs of different chain lengths"].
+- Essential for C24 sphingolipids / links to ELOVL1: [source: PMID:20937905 "the ceramide synthase CERS2, an enzyme essential for C24 sphingolipid synthesis"].
 - Acyl-chain specificity resides in an 11-residue loop in the TLC domain:
-  [PMID:29632068 "CerS2 (which generates C22-C24-ceramides)"].
+  [source: PMID:29632068 "CerS2 (which generates C22-C24-ceramides)"].
 - S1P inhibition via S1P-receptor-like motif; mutagenesis R230/R325:
-  [PMID:18165233 "the activity of CerS2 can be regulated by another bioactive
-  sphingolipid, sphingosine 1-phosphate (S1P)"].
+  [source: PMID:18165233 "the activity of CerS2 can be regulated by another bioactive sphingolipid, sphingosine 1-phosphate (S1P)"].
 - Cloning as LASS2, high liver/kidney expression, interacts with membrane
-  receptors/transporters: [PMID:11543633 "The LASS2 transcript is highly expressed
-  in liver and kidney"]; [PMID:11543633 "the LASS2 protein interacts with several
-  membrane-associated receptors or transporters"].
+  receptors/transporters: [source: PMID:11543633 "The LASS2 transcript is highly expressed in liver and kidney"]; [source: PMID:11543633 "the LASS2 protein interacts with several membrane-associated receptors or transporters"].
 - ER membrane localization + multi-pass: UniProt SUBCELLULAR LOCATION
   "Endoplasmic reticulum membrane {ECO:0000269|PubMed:18165233}; Multi-pass
   membrane protein" (file:human/CERS2/CERS2-uniprot.txt).

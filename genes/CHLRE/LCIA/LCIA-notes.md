@@ -14,35 +14,28 @@
   KEGG cre:CHLRE_06g309000v5. FNT transporter family (TC 1.A.16), Pfam PF01226,
   PANTHER PTHR30520:SF6. Six predicted TM helices (106-322). Cryo-EM structure
   PDB 9V2A (residues 39-336, five chains A-E, i.e. an FNT-type pentamer).
-- Same protein as NAR1.2: [PMID:25336519 "Limiting CO2 Inducible A (LCIA; also named NAR1.2)"].
-- Has an N-terminal chloroplast transit peptide: [PMID:16905358 "NAR1.1, NAR1.2, and
-  NAR1.5 contain putative chloroplast transit peptides"]. Removing the predicted 73-aa
+- Same protein as NAR1.2: [source: PMID:25336519 "Limiting CO2 Inducible A (LCIA; also named NAR1.2)"].
+- Has an N-terminal chloroplast transit peptide: [source: PMID:16905358 "NAR1.1, NAR1.2, and NAR1.5 contain putative chloroplast transit peptides"]. Removing the predicted 73-aa
   transit peptide sends LCIA:GFP to the cytosol in tobacco
-  [PMID:26538195 "When expressed transiently in tobacco, LCIA: GFP lacking the predicted
-  native LCIA‐TP (73 aa)"].
+  [source: PMID:26538195 "When expressed transiently in tobacco, LCIA: GFP lacking the predicted native LCIA‐TP (73 aa)"].
 
 ## Expression
 
 - Identified as a CCM1(CIA5)-dependent low-CO2-inducible gene
-  [PMID:15235119 "Among low-CO2 inducible genes, two novel genes, LciA and LciB, were
-  identified, which may be involved in inorganic carbon transport."]
+  [source: PMID:15235119 "Among low-CO2 inducible genes, two novel genes, LciA and LciB, were identified, which may be involved in inorganic carbon transport."]
 - Unlike other NAR1 paralogs it is carbon-regulated, not nitrogen/Nit2-regulated
-  [PMID:16905358 "One gene, Nar1.2, was strongly carbon-regulated independently of Nit2"].
+  [source: PMID:16905358 "One gene, Nar1.2, was strongly carbon-regulated independently of Nit2"].
 - Expression depends on the Ca2+-binding protein CAS (retrograde signal from the
-  pyrenoid) [PMID:27791081 "the perturbation of intracellular Ca2+ homeostasis by a
-  Ca2+-chelator or calmodulin antagonist impaired the accumulation of HLA3 and LCIA"].
+  pyrenoid) [source: PMID:27791081 "the perturbation of intracellular Ca2+ homeostasis by a Ca2+-chelator or calmodulin antagonist impaired the accumulation of HLA3 and LCIA"].
 
 ## Location: chloroplast envelope
 
 - Immunofluorescence (cup-shaped chloroplast signal) and envelope membrane fractionation
-  [PMID:26015566 "LCIA was highly enriched in the CE fraction, where CE protein CCP1 (30)
-  was also enriched."; "we concluded that HLA3 and LCIA were localized to the PM and CE,
-  respectively."]
+  [source: PMID:26015566 "LCIA was highly enriched in the CE fraction, where CE protein CCP1 (30) was also enriched."] [source: PMID:26015566 "we concluded that HLA3 and LCIA were localized to the PM and CE, respectively."]
 - Venus fusion in Chlamydomonas and GFP in tobacco/Arabidopsis
-  [PMID:26538195 "LCIA: Venus was confined to the chloroplast envelope"].
+  [source: PMID:26538195 "LCIA: Venus was confined to the chloroplast envelope"].
 - Which envelope membrane: Nolke et al. place transgenic LCIA in the inner envelope of
-  tobacco [PMID:29888874 "the bicarbonate transporter LCIA in the inner chloroplast
-  membrane"]. Not resolved for the native protein in Chlamydomonas, so chloroplast
+  tobacco [source: PMID:29888874 "the bicarbonate transporter LCIA in the inner chloroplast membrane"]. Not resolved for the native protein in Chlamydomonas, so chloroplast
   envelope (GO:0009941) is the safe level; inner membrane (GO:0009706) is plausible
   because the outer envelope is generally porous to small anions.
 - Plasma membrane location of bacterial FNT members (IBA donors) does not transfer: LCIA
@@ -51,15 +44,11 @@
 ## Activity: bicarbonate (and nitrite) transport
 
 - Xenopus oocytes, electrophysiology (Mariscal 2006, abstract only):
-  [PMID:16905358 "The electrophysiological response to HCO3- and NO2- provides evidence
-  that NAR1.2 is involved in both HCO3- and NO2- transport."]
+  [source: PMID:16905358 "The electrophysiological response to HCO3- and NO2- provides evidence that NAR1.2 is involved in both HCO3- and NO2- transport."]
 - Xenopus oocytes, H14CO3- uptake with mature LCIA (no transit peptide)
-  [PMID:26538195 "Oocytes transformed with mLCIA: GFP or HLA3: GFP accumulated 2.0‐ and
-  2.7‐fold more 14C than water‐injected controls, respectively"].
+  [source: PMID:26538195 "Oocytes transformed with mLCIA: GFP or HLA3: GFP accumulated 2.0‐ and 2.7‐fold more 14C than water‐injected controls, respectively"].
 - Complementation of E. coli lacking carbonic anhydrases and Arabidopsis beta-ca5
-  (Forster 2023, abstract only) [PMID:36987927 "Expression of LCIA restored growth in both
-  systems in ambient CO2 conditions, which strongly suggests that LCIA is facilitating
-  HCO3- uptake in each system."]
+  (Forster 2023, abstract only) [source: PMID:36987927 "Expression of LCIA restored growth in both systems in ambient CO2 conditions, which strongly suggests that LCIA is facilitating HCO3- uptake in each system."]
 - Cryo-EM structure (Guo 2026, abstract only): FNT-type channel with a bicarbonate
   selectivity filter (Lys220; Ala117/Val267); K136A/A114F increase activity; bacterial
   nitrite channel NirC could be engineered to conduct bicarbonate, and Chlamydomonas
@@ -78,14 +67,11 @@
 ## In vivo role in the CCM
 
 - Off-target LCIA knockdown together with HLA3 RNAi strongly reduced Ci uptake at pH 9
-  [PMID:19321421 "additional evidence supporting a role for LCIA in chloroplast envelope
-  HCO(3)(-) transport"].
+  [source: PMID:19321421 "additional evidence supporting a role for LCIA in chloroplast envelope HCO(3)(-) transport"].
 - lcia/lcib double mutant cannot survive very low CO2; LCIA associated with HCO3-
-  uptake, LCIB with CO2 uptake [PMID:25336519 "LCIB appears to function in a CO2 uptake
-  system, whereas LCIA appears to be associated with a HCO3(-) transport system."]
+  uptake, LCIB with CO2 uptake [source: PMID:25336519 "LCIB appears to function in a CO2 uptake system, whereas LCIA appears to be associated with a HCO3(-) transport system."]
 - Insertion mutants and overexpression: cooperative HLA3/LCIA HCO3- uptake; LCIA loss
-  also lowers HLA3 mRNA (retrograde) [PMID:26015566 "simultaneous overexpression of HLA3
-  with LCIA significantly increased Ci affinity/accumulation"].
+  also lowers HLA3 mRNA (retrograde) [source: PMID:26015566 "simultaneous overexpression of HLA3 with LCIA significantly increased Ci affinity/accumulation"].
 - Heterologous expression in Arabidopsis gave no growth advantage (PMID:26538195);
   Nolke 2019 reported increased CO2 uptake and biomass in tobacco (PMID:29888874).
 

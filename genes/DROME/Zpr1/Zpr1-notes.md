@@ -12,12 +12,12 @@
 
 - Core: eEF1A-dedicated protein folding chaperone (GO:0044183), translation elongation factor
   binding (GO:0061770), protein folding (GO:0006457), cytoplasm. All rest on orthologs
-  (yeast experimental, PAINT IBA from root node PTN000093466) [PMID:36630955 "Zpr1 enables eEF1A to achieve a conformational state resistant to protease digestion"].
+  (yeast experimental, PAINT IBA from root node PTN000093466) [source: PMID:36630955 "Zpr1 enables eEF1A to achieve a conformational state resistant to protease digestion"].
 - GO:0031369 translation initiation factor binding (ISS from human IPI, with P68104 = EEF1A1):
   MODIFY to GO:0061770; source defect recorded (wrong term at the human UniProt row,
   propagated by FlyBase ISS).
 - Tracheal phenotype terms (terminal branching IMP, lumen formation IGI): KEEP_AS_NON_CORE;
-  direct and rescued mutant phenotype [PMID:23029159 "We find that a single copy of this transgene is able to rescue the lethality associated with 31ZZ, as well as all terminal cell defects (data not shown)."].
+  direct and rescued mutant phenotype [source: PMID:23029159 "We find that a single copy of this transgene is able to rescue the lethality associated with 31ZZ, as well as all terminal cell defects (data not shown)."].
 - EGFR signaling (IGI): KEEP_AS_NON_CORE. Epistasis plus mammalian ZPR1-EGFR binding
   (PMID:8650580) make it plausible, but no pathway read-out was measured in the fly.
 - FGFR signaling (IGI): MARK_AS_OVER_ANNOTATED. Only epistasis to activated Btl

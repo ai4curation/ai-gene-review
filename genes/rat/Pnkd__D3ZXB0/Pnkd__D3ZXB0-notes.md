@@ -45,14 +45,10 @@ prediction-evidence folder was opened for this review.
 
 ### Experimental knowledge (all in other species or with exogenous constructs)
 - Enzyme: human PNKD-L hydrolyses S-D-lactoylglutathione at a very low rate and fails to
-  rescue HAGH-null flies [PMID:21487022 "PNKD-L has extremely low but consistent SLG
-  hydrolysis activity"; "further supporting the idea that PNKD-L does not use SLG as an in
-  vivo substrate"]. Lower glutathione in Pnkd KO mouse cortex.
+  rescue HAGH-null flies [source: PMID:21487022 "PNKD-L has extremely low but consistent SLG hydrolysis activity"] [source: PMID:21487022 "further supporting the idea that PNKD-L does not use SLG as an in vivo substrate"]. Lower glutathione in Pnkd KO mouse cortex.
 - Synapse: mouse Pnkd-L co-IPs RIM1/RIM2 from cortex, localizes to presynaptic terminals,
   and overexpressed PNKD suppresses SV exocytosis in cultured rat hippocampal neurons
-  (exogenous construct, not endogenous rat protein) [PMID:25730884 "Overexpressed PNKD
-  protein suppresses release, and mutant PNKD protein is less effective than wild-type at
-  inhibiting exocytosis."]. KO mice: reduced RIM1/2, impaired synaptic strength.
+  (exogenous construct, not endogenous rat protein) [source: PMID:25730884 "Overexpressed PNKD protein suppresses release, and mutant PNKD protein is less effective than wild-type at inhibiting exocytosis."]. KO mice: reduced RIM1/2, impaired synaptic strength.
 - Localization dispute: plasma membrane for PNKD-L [PMID:15496428; PMID:21487022] vs
   mitochondrial with cleaved 39-aa MTS for MR-1L and MR-1S [PMID:19124534].
 - Mutant knock-in/transgenic mice: dopamine dysregulation, dystonia-like phenotype

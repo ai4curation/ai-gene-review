@@ -14,24 +14,24 @@ OpenAI key is invalid). I searched the literature myself through Europe PMC for 
 ## Literature (zebrafish)
 
 - **America et al. 2022 (PMID:35649360)**, the only paper that studies both copies by name.
-  - Y2H screen with the Gpr124 intracellular domain: [PMID:35649360 "Three interactors (Prickle1b, Magi3a, and Dlg4a) could be confirmed in this secondary mapping screen."]
-  - Both copies are expressed in sorted endothelial cells: [PMID:35649360 "dlg4b, magi3a, and magi3b transcripts could readily be amplified, while dlg4a transcripts were not (Figure S2B)."]
-  - F0 crispants: [PMID:35649360 "Targeting magi3a, magi3b, or dlg4b, but not dlg4a, partially impaired brain vascularization (Figures 4H and 4I), in agreement with the expression data."]
-  - Not additive: [PMID:35649360 "This lack of additive effect suggests that Dlg4b, Magi3a, and Magi3b act within the same pathway, in which they are individually required."]
+  - Y2H screen with the Gpr124 intracellular domain: [source: PMID:35649360 "Three interactors (Prickle1b, Magi3a, and Dlg4a) could be confirmed in this secondary mapping screen."]
+  - Both copies are expressed in sorted endothelial cells: [source: PMID:35649360 "dlg4b, magi3a, and magi3b transcripts could readily be amplified, while dlg4a transcripts were not (Figure S2B)."]
+  - F0 crispants: [source: PMID:35649360 "Targeting magi3a, magi3b, or dlg4b, but not dlg4a, partially impaired brain vascularization (Figures 4H and 4I), in agreement with the expression data."]
+  - Not additive: [source: PMID:35649360 "This lack of additive effect suggests that Dlg4b, Magi3a, and Magi3b act within the same pathway, in which they are individually required."]
   - The paper's magi3b in situ primers match ZFIN magi3b (LOC564220) with 0 mismatches
     (file:DANRE/wu_fi36a10/wu_fi36a10-bioinformatics/RESULTS.md).
 - **Choksi et al. 2014 (PMID:25139857)**: Foxj1-target screen. A "magi3" morphant had shorter kidney
   motile cilia, and ZFIN attached this to magi3b.
-  [PMID:25139857 "We found that the loss of six genes – BX470211.1, Dr.81747 (GLB1L2 in human), ect2l, magi3, si:ch211-71m22.1 and si:dkey-26i13.8 (KIF18B in human) – showed a significant (P<5.0×10−7, Student's t-test, two-tailed) reduction in the length of motile cilia in the kidney tubules"]
+  [source: PMID:25139857 "We found that the loss of six genes – BX470211.1, Dr.81747 (GLB1L2 in human), ect2l, magi3, si:ch211-71m22.1 and si:dkey-26i13.8 (KIF18B in human) – showed a significant (P<5.0×10−7, Student's t-test, two-tailed) reduction in the length of motile cilia in the kidney tubules"]
   The GFP-tagged protein was not ciliary. It was cytoplasmic/nuclear/membrane:
-  [PMID:25139857 "whereas the remainder appeared to localize to a combination of the cytoplasm, nucleus and cell membrane"]
+  [source: PMID:25139857 "whereas the remainder appeared to localize to a combination of the cytoplasm, nucleus and cell membrane"]
 
 ## Family background
 
-- MAGI GK domains are degenerate: [PMID:37163606 "Unlike other MAGUK GKs, which are composed of three subdomains including guanosine monophosphate (GMP)–binding, LID, and CORE subdomains, MAGI GKs lack the last two subdomains"]
+- MAGI GK domains are degenerate: [source: PMID:37163606 "Unlike other MAGUK GKs, which are composed of three subdomains including guanosine monophosphate (GMP)–binding, LID, and CORE subdomains, MAGI GKs lack the last two subdomains"]
 - The UniProt "ATP-binding" segment (118-125) has no Walker A motif (FQKGSIDH) in either copy
   (RESULTS.md). The kinase, transferase, ATP binding and nucleotide binding IEA rows are therefore removed.
-- Human MAGI3 at tight junctions, with PTEN: [PMID:10748157 "localizes to epithelial cell tight junctions"]
+- Human MAGI3 at tight junctions, with PTEN: [source: PMID:10748157 "localizes to epithelial cell tight junctions"]
 
 ## Sequence and expression (my analyses; file:DANRE/wu_fi36a10/wu_fi36a10-bioinformatics/RESULTS.md)
 

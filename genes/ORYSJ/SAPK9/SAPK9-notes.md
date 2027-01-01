@@ -2,7 +2,7 @@
 
 ## 2026-10-25
 
-Q75V57 is SAPK9 at Os12g0586100 (LOC_Os12g39630), PANTHER PTHR24343:SF326. This is a subgroup III SnRK2, not SAPK2. Direct ten-member kinase comparison states [PMID:15084714, "only SAPK8, SAPK9, and SAPK10 were activated by ABA"]. The same experiment also activates the family with hyperosmotic stress, so ABA responsiveness is not exclusivity to ABA.
+Q75V57 is SAPK9 at Os12g0586100 (LOC_Os12g39630), PANTHER PTHR24343:SF326. This is a subgroup III SnRK2, not SAPK2. Direct ten-member kinase comparison states [source: PMID:15084714 "only SAPK8, SAPK9, and SAPK10 were activated by ABA"]. The same experiment also activates the family with hyperosmotic stress, so ABA responsiveness is not exclusivity to ABA.
 
 PMID:26300907 reconstitutes PP2C6–SAPK9–BZIP46 reporter control and localizes the PP2C6–SAPK9 complex to nucleus and cytosol. PMID:22301130 and its curated UniProt statement establish BZIP46 phosphorylation; the primary full-text retrieval returned an abstract-only cache, which is not grounds to deny the curated biochemical result. PMID:34343171 independently demonstrates SAPK9 phosphorylation of OsMADS23 and activation of ABA-biosynthesis feedback.
 

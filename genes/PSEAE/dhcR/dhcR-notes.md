@@ -5,15 +5,12 @@
 DhcR is a LysR-family transcriptional regulator that turns on part of the carnitine catabolic
 pathway. The evidence is a transposon screen plus transcript measurements:
 
-- [PMID:19406895 "The PA5389 and PA1998 transcription factors are required for growth on
-  carnitine."]
-- [PMID:19406895 "the PA1999-PA2000 transcripts are induced in a PA1998-dependent manner and
-  induction appears to depend on a carnitine catabolite, possibly 3-dhc"]
+- [source: PMID:19406895 "The PA5389 and PA1998 transcription factors are required for growth on carnitine."]
+- [source: PMID:19406895 "the PA1999-PA2000 transcripts are induced in a PA1998-dependent manner and induction appears to depend on a carnitine catabolite, possibly 3-dhc"]
 
 So the regulator is required for induction of its target operon, which makes it a positive
 regulator, and the inducing signal is probably a downstream metabolite rather than carnitine
-itself. The target, PA1999-PA2000, encodes [PMID:19406895 "the alpha and beta subunits of a
-predicted 3-ketoacid CoA-transferase"].
+itself. The target, PA1999-PA2000, encodes [source: PMID:19406895 "the alpha and beta subunits of a predicted 3-ketoacid CoA-transferase"].
 
 The record adds family placement and nothing else usable: `IPR000847 LysR_HTH_N`,
 `IPR005119 LysR_subst-bd`, `PF00126 HTH_1`, `PF03466 LysR_substrate`, and a `CC SIMILARITY` line

@@ -1,11 +1,9 @@
 """Tests for function requirement (NOT) rules.
 
-Most tests are offline: rule evaluation, flat-file parsing, and a sweep over real gene
-folders in this repository whose misannotations the rules were written to catch. The
+Most tests are offline: rule evaluation, flat-file parsing, and a sweep over frozen
+copies of gene folders whose misannotations the rules were written to catch. The
 acceptance test against GOA needs QuickGO and UniProt and is marked integration.
 """
-
-from pathlib import Path
 
 import pytest
 
@@ -19,9 +17,9 @@ from ai_gene_review.tools.function_requirements import (
     parse_uniprot_tsv,
     sweep_genes,
 )
+from tests.frozen_repo import FROZEN_REPO
 
-REPO = Path(__file__).resolve().parents[1]
-GENES = REPO / "genes"
+GENES = FROZEN_REPO / "genes"
 
 RULE = {
     "id": "FRR:9999",
@@ -114,7 +112,7 @@ def test_rules_file_is_well_formed():
 
 @pytest.fixture(scope="module")
 def sweep_rows():
-    """Sweep three real gene folders whose misannotations motivated the pilot rules.
+    """Sweep three frozen gene folders whose misannotations motivated the pilot rules.
 
     The rule terms used here have no is_a descendants, so closures are given
     explicitly and the test needs no ontology download.

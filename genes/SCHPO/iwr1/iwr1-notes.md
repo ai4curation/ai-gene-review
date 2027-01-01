@@ -32,15 +32,15 @@ phenotypes exist.
 The pombe annotations transfer from experimentally characterized S. cerevisiae IWR1.
 
 - **Czeko et al. 2011, Mol Cell** [PMID:21504834] — *S. cerevisiae* (abstract-only in cache; full_text_available: false):
-  - "Pol II nuclear import requires the protein Iwr1" [PMID:21504834 "Here we show that Pol II nuclear import requires the protein Iwr1 and provide evidence for cyclic Iwr1 function."]
+  - "Pol II nuclear import requires the protein Iwr1" [source: PMID:21504834 "Here we show that Pol II nuclear import requires the protein Iwr1 and provide evidence for cyclic Iwr1 function."]
   - Mechanism: "Iwr1 binds Pol II in the active center cleft between the two largest subunits, maybe facilitating or sensing complete Pol II assembly in the cytoplasm." [PMID:21504834]
   - "Iwr1 then uses an N-terminal bipartite nuclear localization signal that is recognized by karyopherin α to direct Pol II nuclear import." [PMID:21504834]
   - Recycling: "In the nucleus, Iwr1 is displaced from Pol II by transcription initiation factors and nucleic acids, enabling its export and recycling." [PMID:21504834]
   - Specificity/conservation: "Iwr1 function is Pol II specific, transcription independent, and apparently conserved from yeast to human." [PMID:21504834]
 
 - **Esberg et al. 2011, PLoS ONE** [PMID:21695216] — *S. cerevisiae* (full text in cache):
-  - Originally identified via physical interaction with Pol II: "Iwr1, a protein conserved throughout eukaryotes, was originally identified by its physical interaction with RNA polymerase (Pol) II." [PMID:21695216 "Iwr1, a protein conserved throughout eukaryotes, was originally identified by its physical interaction with RNA polymerase (Pol) II."]
-  - Broader PIC role: "Iwr1 plays an important role in preinitiation complex formation by all three nuclear RNA polymerases." [PMID:21695216 "Thus, Iwr1 plays an important role in preinitiation complex formation by all three nuclear RNA polymerases."]
+  - Originally identified via physical interaction with Pol II: "Iwr1, a protein conserved throughout eukaryotes, was originally identified by its physical interaction with RNA polymerase (Pol) II." [source: PMID:21695216 "Iwr1, a protein conserved throughout eukaryotes, was originally identified by its physical interaction with RNA polymerase (Pol) II."]
+  - Broader PIC role: "Iwr1 plays an important role in preinitiation complex formation by all three nuclear RNA polymerases." [source: PMID:21695216 "Thus, Iwr1 plays an important role in preinitiation complex formation by all three nuclear RNA polymerases."]
   - iwr1 mutant defects: "an iwr1 mutant strain shows reduced association of TBP and Pol III at Pol III promoters, a decreased rate of Pol III transcription, and lower steady-state levels of Pol III transcripts." [PMID:21695216]
   - The paper explicitly argues that the Pol III defect is not merely an indirect consequence
     of reduced Pol II transcription and reports a weak or indirect Pol III association. These
@@ -64,12 +64,8 @@ The pombe annotations transfer from experimentally characterized S. cerevisiae I
 - Whether the Pol II import mechanism is conserved in pombe. PomBase records a viable vegetative deletion population, but viability does not establish the molecular route.
 - Whether pombe iwr1 physically binds pombe Pol II (Rpb1/Rpb2 cleft) — no pombe IPI.
 - Targeted mechanistic deletion analysis in pombe. PomBase does record a viable deletion plus
-  high-throughput decreased mating efficiency and multiseptate cells [PMID:28410370,
-  "a systematic screen for morphological abnormalities of the mating process in fission yeast"],
-  loss of stationary-phase viability [PMID:34250083, "to screen for mutants showing altered
-  lifespan during stationary phase"], and hydroxyurea/MMS resistance [PMID:37787768,
-  "We assayed colony-growth phenotypes to measure the fitness of deletion mutants for 3509
-  non-essential genes in 131 conditions with different nutrients, drugs, and stresses."].
+  high-throughput decreased mating efficiency and multiseptate cells [source: PMID:28410370 "a systematic screen for morphological abnormalities of the mating process in fission yeast"],
+  loss of stationary-phase viability [source: PMID:34250083 "to screen for mutants showing altered lifespan during stationary phase"], and hydroxyurea/MMS resistance [source: PMID:37787768 "We assayed colony-growth phenotypes to measure the fitness of deletion mutants for 3509 non-essential genes in 131 conditions with different nutrients, drugs, and stresses."].
   PomBase's current SPAC23H4.08 API record links these exact FYPO calls to the
   cited high-throughput studies; none establishes the import mechanism.
 - Whether it has any Pol I/Pol III-related or transcription-elongation roles in pombe.

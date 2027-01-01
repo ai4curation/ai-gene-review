@@ -10,8 +10,7 @@
 - Only rat experimental annotations: SynGO IDA rows from PMID:16376568 (abstract only):
   postsynapse, GABA-ergic synapse, postsynaptic cytoskeleton organization. Kept as non-core.
 - PMID:21278383 (full text): rat testis Tes IP pulls down Arp7A and Mena; Mena in the
-  subacrosomal layer of round spermatids [PMID:21278383 "Arp7A, Tes, and Mena are complexed
-  to each other in rat testes extracts"]. Interaction is a protein-binding observation; no
+  subacrosomal layer of round spermatids [source: PMID:21278383 "Arp7A, Tes, and Mena are complexed to each other in rat testes extracts"]. Interaction is a protein-binding observation; no
   NEW row (bare protein binding is not informative and the IF localisation was on mouse
   testis sections).
 - ISO rows from mouse: most come from Gertler 1996 (PMID:8861907), Lanier 1999

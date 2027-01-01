@@ -8,9 +8,9 @@
 
 ## Functional synthesis
 
-XPA is a nuclear scaffold and verification factor for nucleotide-excision repair (NER). Its central zinc-containing domain binds damaged or kinked DNA structures rather than ordinary sequence motifs: Camenisch et al. showed that excision depends on XPA assembling on a sharply bent DNA substrate [PMID:16491090, "excision is crucially dependent on the assembly of XPA protein with a sharp bending angle in the DNA substrate"], and the earlier structural review notes preferential XPA binding to UV- or chemical carcinogen-damaged DNA [PMID:10946233].
+XPA is a nuclear scaffold and verification factor for nucleotide-excision repair (NER). Its central zinc-containing domain binds damaged or kinked DNA structures rather than ordinary sequence motifs: Camenisch et al. showed that excision depends on XPA assembling on a sharply bent DNA substrate [source: PMID:16491090 "excision is crucially dependent on the assembly of XPA protein with a sharp bending angle in the DNA substrate"], and the earlier structural review notes preferential XPA binding to UV- or chemical carcinogen-damaged DNA [PMID:10946233].
 
-Human XPA also organizes NER protein assembly. He et al. found that RPA and XPA bind damaged DNA cooperatively [PMID:7700386, "a complex of RPA and XPA showed a striking cooperativity in binding to DNA lesions"], Saijo et al. showed that the two RPA-contacting regions of XPA are both required for NER [PMID:21148310, "XPA interaction with both RPA32 and RPA70 is indispensable for NER reactions"], and ERCC1-domain binding recruits the ERCC1-XPF nuclease into the pre-incision complex [PMID:17720715; PMID:17948053].
+Human XPA also organizes NER protein assembly. He et al. found that RPA and XPA bind damaged DNA cooperatively [source: PMID:7700386 "a complex of RPA and XPA showed a striking cooperativity in binding to DNA lesions"], Saijo et al. showed that the two RPA-contacting regions of XPA are both required for NER [source: PMID:21148310 "XPA interaction with both RPA32 and RPA70 is indispensable for NER reactions"], and ERCC1-domain binding recruits the ERCC1-XPF nuclease into the pre-incision complex [PMID:17720715; PMID:17948053].
 
 XPA also bridges TFIIH in the NER pre-incision intermediate: Kokic et al.
 reported a human core TFIIH-XPA-DNA cryo-EM structure in which "XPA forms a

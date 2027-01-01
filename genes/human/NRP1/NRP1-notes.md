@@ -16,40 +16,40 @@ systems and a cytoplasmic adaptor function:
    signalling receptor tyrosine kinase VEGFR2 (KDR), potentiating VEGF-driven
    angiogenesis, arteriogenesis and endothelial migration. It is not itself a
    signalling VEGF receptor tyrosine kinase.
-   [PMID:9529250 "This isoform-specific VEGF receptor (VEGF165R) is identical to human neuropilin-1"]
-   [PMID:9529250 "neuropilin-1 enhances the binding of VEGF165 to KDR"]
-   [PMID:16763549 "Neuropilin-1 (NRP1) is a co-receptor for vascular endothelial growth factor (VEGF) that enhances the angiogenic signals cooperatively with VEGFR2"]
-   [PMID:21653826 "VEGF binding to NRP1 has specific effects on endothelial cell signaling and is important for endothelial cell migration and angiogenesis mediated via complex formation between NRP1 and KDR"]
+   [source: PMID:9529250 "This isoform-specific VEGF receptor (VEGF165R) is identical to human neuropilin-1"]
+   [source: PMID:9529250 "neuropilin-1 enhances the binding of VEGF165 to KDR"]
+   [source: PMID:16763549 "Neuropilin-1 (NRP1) is a co-receptor for vascular endothelial growth factor (VEGF) that enhances the angiogenic signals cooperatively with VEGFR2"]
+   [source: PMID:21653826 "VEGF binding to NRP1 has specific effects on endothelial cell signaling and is important for endothelial cell migration and angiogenesis mediated via complex formation between NRP1 and KDR"]
 
 2. **Class 3 semaphorin co-receptor.** NRP1 is the ligand-binding component of the
    SEMA3A receptor complex; signalling is transduced by plexin-A partners. This
    underlies growth-cone collapse and axon/neuronal guidance.
-   [PMID:9288753 "Sema III binds with high affinity to the transmembrane protein neuropilin, and that antibodies to neuropilin block the ability of Sema III to repel sensory axons"]
-   [PMID:24401374 "Neuropilin 1 (NRP1) is a receptor for class 3 semaphorins and vascular endothelial growth factor (VEGF) A and is essential for cardiovascular development"]
+   [source: PMID:9288753 "Sema III binds with high affinity to the transmembrane protein neuropilin, and that antibodies to neuropilin block the ability of Sema III to repel sensory axons"]
+   [source: PMID:24401374 "Neuropilin 1 (NRP1) is a receptor for class 3 semaphorins and vascular endothelial growth factor (VEGF) A and is essential for cardiovascular development"]
 
 3. **Cytoplasmic-tail adaptor functions.** The C-terminal PDZ motif binds
    GIPC1/synectin; the tail is required for VEGFR2 endosomal trafficking and
    arteriogenic ERK signalling, for integrin alpha5beta1 trafficking and
    fibronectin adhesion, for focal-adhesion turnover, p130Cas phosphorylation,
    ABL1 activation and ECM-induced CDC42 activation / filopodia in tip cells.
-   [PMID:23639442 "the NRP1 cytoplasmic domain promotes VEGFR2 trafficking in a PDZ-dependent manner to regulate arteriogenic ERK signaling"]
-   [PMID:19175293 "specifically promotes alpha5beta1-integrin-mediated EC adhesion to fibronectin that is crucial for vascular development"]
-   [PMID:24863063 "NRP1 formed a complex with ABL1 that was responsible for FN-dependent PXN activation and actin remodeling"]
-   [PMID:26051942 "NRP1 is dispensable for the genetic specification of tip cells but essential for CDC42 activation"]
+   [source: PMID:23639442 "the NRP1 cytoplasmic domain promotes VEGFR2 trafficking in a PDZ-dependent manner to regulate arteriogenic ERK signaling"]
+   [source: PMID:19175293 "specifically promotes alpha5beta1-integrin-mediated EC adhesion to fibronectin that is crucial for vascular development"]
+   [source: PMID:24863063 "NRP1 formed a complex with ABL1 that was responsible for FN-dependent PXN activation and actin remodeling"]
+   [source: PMID:26051942 "NRP1 is dispensable for the genetic specification of tip cells but essential for CDC42 activation"]
 
 4. **Non-canonical pools.** A subcellular mitochondrial pool interacts with the
    inner-membrane transporter ABCB8/MITOSUR, limiting iron accumulation and
    oxidative stress in endothelial homeostasis.
-   [PMID:30623799 "a subcellular pool of NRP1 localizes in mitochondria and interacts with the mitochondrial transporter ATP-binding cassette B8"]
+   [source: PMID:30623799 "a subcellular pool of NRP1 localizes in mitochondria and interacts with the mitochondrial transporter ATP-binding cassette B8"]
 
 5. **Soluble isoforms.** sNRP1 (isoform 2, VEGF165-binding ectodomain only) is
    secreted and acts as a VEGF165 antagonist.
-   [PMID:10688880 "a 644-aa soluble NRP1 (sNRP1) isoform containing just the a/CUB and b/coagulation factor homology extracellular domains"]
+   [source: PMID:10688880 "a 644-aa soluble NRP1 (sNRP1) isoform containing just the a/CUB and b/coagulation factor homology extracellular domains"]
 
 6. **Exploited by pathogens.** NRP1 recognises C-end rule (CendR) R/KXXR/K motifs;
    the furin-cleaved SARS-CoV-2 spike S1 CendR motif binds NRP1, which acts as a
    host entry factor. Its ectodomain is also an H. pylori HtrA protease substrate.
-   [PMID:33082294 "NRP1 thus serves as a host factor for SARS-CoV-2 infection"]
+   [source: PMID:33082294 "NRP1 thus serves as a host factor for SARS-CoV-2 infection"]
 
 ## Annotation-review decisions (key points)
 
@@ -117,8 +117,8 @@ and OLS.
   mitochondrial membrane and the endosome terms, not on cytosol (correcting the
   earlier note above).
 - **GO:0005576 extracellular region**: EXP row explained by soluble isoform 2
-  (sNRP1, O14786-2) [PMID:10688880 "sNRP1 is secreted by cells as a 90-kDa protein that binds VEGF(165), but not VEGF(121)"];
-  IDA row by H. pylori HtrA shedding [PMID:34742300 "we identified human desmoglein-2 (hDsg2), neuropilin-1, ephrin-B2, and semaphorin-4D as novel extracellular HpHtrA substrates"].
+  (sNRP1, O14786-2) [source: PMID:10688880 "sNRP1 is secreted by cells as a 90-kDa protein that binds VEGF(165), but not VEGF(121)"];
+  IDA row by H. pylori HtrA shedding [source: PMID:34742300 "we identified human desmoglein-2 (hDsg2), neuropilin-1, ephrin-B2, and semaphorin-4D as novel extracellular HpHtrA substrates"].
 - **TOO_GENERAL** (is_a/part_of descendants asserted, checked in GO): GO:0043235
   (GO:0002116), GO:0038084 and GO:0035924 (GO:0038190 VEGF-activated neuropilin
   signaling pathway), GO:0009887 (GO:0003148), GO:0048666 (GO:0007411),
@@ -138,21 +138,21 @@ These supersede the round-0 bullets above for the rows named.
 - **GO:0005096 GTPase activator activity (IMP PMID:26051942)** -> REMOVE (was
   MARK_AS_OVER_ANNOTATED). The full text of Fantin 2015 is cached and contains no
   GAP assay: CDC42 activity is measured as the GTP-bound form by PAK1-PBD pull-down
-  [PMID:26051942 "To measure levels of GTP-bound (i.e., activated) CDC42, we used a pull-down assay with the p21-binding domain of the p21-activated protein kinase PAK1"],
+  [source: PMID:26051942 "To measure levels of GTP-bound (i.e., activated) CDC42, we used a pull-down assay with the p21-binding domain of the p21-activated protein kinase PAK1"],
   and NRP1 is required for CDC42 activation, the opposite of what a GAP does. The
   finding is already on NRP1 from the same paper as GO:0032489 and GO:0051491 (IMP).
   Source defect WRONG_TERM against ARUK_UCL (BHF-UCL), DELETE_ROW, CONFIRMED.
 - **GO:0097102 endothelial tip cell fate specification (ISS)** -> REMOVE (was
   MARK_AS_OVER_ANNOTATED): contradicted by direct evidence on NRP1
-  [PMID:26051942 "NRP1 is dispensable for the genetic specification of tip cells but essential for CDC42 activation"].
+  [source: PMID:26051942 "NRP1 is dispensable for the genetic specification of tip cells but essential for CDC42 activation"].
   The row is ISS, not IBA. QuickGO (2026-12-08): mouse Nrp1 (P97333) carries no
   GO:0097102 annotation; positive control, the same term query returns mouse Dll1
   (IMP). Source defect WRONG_TERM against ARUK_UCL, CHECK, PROBABLE.
 - **GO:0019901 protein kinase binding (IEA)** -> KEEP_AS_NON_CORE (was
   MARK_AS_OVER_ANNOTATED). The Ensembl source is mouse Nrp1's IPI with TAOK2
-  (PMID:22683681, ARUK-UCL; QuickGO) [PMID:22683681 "We found that Npn1 associates with TAO2 in lysates from P0 mouse cortices"];
+  (PMID:22683681, ARUK-UCL; QuickGO) [source: PMID:22683681 "We found that Npn1 associates with TAO2 in lysates from P0 mouse cortices"];
   human NRP1 also forms a VEGF-dependent complex with the kinase KDR
-  [PMID:21653826 "VEGF-A165 binding to NRP1 is essential for ligand-dependent complex formation between NRP1 and KDR"].
+  [source: PMID:21653826 "VEGF-A165 binding to NRP1 is essential for ligand-dependent complex formation between NRP1 and KDR"].
   Not MODIFYed to GO:0043184 VEGFR2 binding because this row's own evidence is
   the TAOK2 interaction.
 - **GO:0005515 protein binding** REMOVE reasons are now per partner: VEGF-A is

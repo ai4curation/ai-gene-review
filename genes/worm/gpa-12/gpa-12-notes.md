@@ -7,8 +7,7 @@ UniProt: Q19572 (GPA12_CAEEL) · WormBase: WBGene00001674 / F18G5.3 · 355 aa ·
 GPA-12 is a heterotrimeric guanine-nucleotide-binding protein alpha subunit of the
 **Gα12/13 subfamily** (InterPro IPR000469 Gprotein_alpha_12/13; PRINTS PR00440 GPROTEINA12;
 PANTHER PTHR10218 "GTP-binding protein alpha subunit"). It is the C. elegans homolog of
-mammalian Gα12/Gα13 [PMID:12646136 "a C. elegans Galpha subunit gene, gpa-12, which is a
-homolog of mammalian G(12)/G(13)alpha, and found that animals defective in gpa-12 are viable"].
+mammalian Gα12/Gα13 [source: PMID:12646136 "a C. elegans Galpha subunit gene, gpa-12, which is a homolog of mammalian G(12)/G(13)alpha, and found that animals defective in gpa-12 are viable"].
 The protein has the canonical G-alpha domain with all five G-box GTP/Mg2+-binding motifs
 (G1 31–44 … G5 325–330; UniProt) and N-terminal cysteines (…MVCCFGKK…) typical of
 membrane-anchored Gα subunits.
@@ -35,20 +34,13 @@ membrane-anchored Gα subunits.
   [PMID:19380113 IMP; PMID:22470487 IMP].
 - **Genetic pathway position (epistasis):** GPA-12/G-protein signaling acts **upstream of**
   PKCδ (TPA-1) and a conserved p38 MAPK cassette (TIR-1 → NSY-1 → SEK-1 → PMK-1) →
-  STAT-like STA-2, driving nlp/cnc gene expression [PMID:19380113 "This involves G protein
-  signaling and specific C-type phospholipases acting upstream of PKCdelta"; "C. elegans PKC
-  acts through the p38 MAPK pathway to regulate nlp-29"]. In PMID:22470487:
+  STAT-like STA-2, driving nlp/cnc gene expression [source: PMID:19380113 "This involves G protein signaling and specific C-type phospholipases acting upstream of PKCdelta"] [source: PMID:19380113 "C. elegans PKC acts through the p38 MAPK pathway to regulate nlp-29"]. In PMID:22470487:
   "Wounding and infection require G-protein signaling, involving the Gα protein GPA-12 and the
   Gß RACK-1, while infection specifically involves the Tribbles-like kinase NIPI-3".
 - **Gain-of-function drives the effector program:** epidermis-restricted expression of active
   GPA-12* (Pcol-19::GPA-12*) causes marked constitutive Pnlp-29::GFP expression
-  ["In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very
-  marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage
-  onwards"] and constitutive nlp/cnc transcript induction ["the transgenic strain exhibited an
-  elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
-  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant ["When we crossed the
-  Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the
-  Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
+  [source: PMID:22470487 "In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage onwards"] and constitutive nlp/cnc transcript induction [source: PMID:22470487 "the transgenic strain exhibited an elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
+  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant [source: PMID:22470487 "When we crossed the Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
   PMID:22470487). → supports **positive regulation of gene expression (GO:0010628, IMP)**.
 - **GO-CAM causal structure** (gomodel:5b91dbd100002057, "Antifungal innate immune response in
   the hypodermis via MAPK cascade"): GPA-12 activity is causally **upstream, positive effect**
@@ -58,10 +50,7 @@ membrane-anchored Gα subunits.
 ### A second, developmental context (Gα12 gain-of-function)
 - Activated **GPA-12 (G12QL) causes a developmental growth arrest** via a feeding defect
   (reduced pharyngeal pumping); genetic suppressors map to **tpa-1** (PKCθ/δ), placing TPA-1
-  downstream of G12 signaling here too [PMID:12646136 "Expression of activated GPA-12 (G(12)QL)
-  results in a developmental growth arrest caused by a feeding behavior defect that is due to a
-  dramatic reduction in pharyngeal pumping"; "TPA-1 is a downstream target of both G(12)
-  signaling and PMA in modulating feeding and growth in C. elegans"]. gpa-12 loss-of-function
+  downstream of G12 signaling here too [source: PMID:12646136 "Expression of activated GPA-12 (G(12)QL) results in a developmental growth arrest caused by a feeding behavior defect that is due to a dramatic reduction in pharyngeal pumping"] [source: PMID:12646136 "TPA-1 is a downstream target of both G(12) signaling and PMA in modulating feeding and growth in C. elegans"]. gpa-12 loss-of-function
   animals are viable (i.e. not essential).
 
 ### Localization

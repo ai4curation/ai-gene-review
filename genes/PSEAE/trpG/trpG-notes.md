@@ -13,7 +13,7 @@ disruption phenotype.
 - Glutamine amidotransferase (class I, GATase) small subunit of anthranilate synthase,
   201 aa, EC 4.1.3.27, MEROPS C26. With TrpE it forms the TrpEG heterotetramer; TrpG
   hydrolyses L-glutamine and supplies ammonia for the chorismate->anthranilate step
-  [file:PSEAE/trpG/trpG-uniprot.txt "the glutamine-binding beta subunit (TrpG) of anthranilate synthase (AS)"].
+  [source: file:PSEAE/trpG/trpG-uniprot.txt "the glutamine-binding beta subunit (TrpG) of anthranilate synthase (AS)"].
 - Paralog of PhnB (PA1002), the pyocyanin-pathway TrpG. PAO1 has no standalone pabA; PabB
   (PA1758, unreviewed Q9I2Y1) carries only the chorismate-binding domain, so a GATase
   subunit (TrpG or PhnB) must supply ammonia for folate-precursor ADC synthesis.
@@ -22,12 +22,12 @@ disruption phenotype.
 
 - Two anthranilate synthases: TrpEG for tryptophan, PhnAB for pyocyanin; both inactivated
   in the chromosome
-  [PMID:2153661 "One anthranilate synthase enzyme participates in tryptophan synthesis; its genes are designated trpE and trpG."];
-  [PMID:2153661 "They were cloned, sequenced, inactivated in vitro by insertion of an antibiotic resistance gene, and returned to P. aeruginosa, replacing the wild-type gene."].
+  [source: PMID:2153661 "One anthranilate synthase enzyme participates in tryptophan synthesis; its genes are designated trpE and trpG."];
+  [source: PMID:2153661 "They were cloned, sequenced, inactivated in vitro by insertion of an antibiotic resistance gene, and returned to P. aeruginosa, replacing the wild-type gene."].
   Pseudomonas TrpE/TrpG are closer to E. coli PabB/PabA than to E. coli TrpE/TrpG
-  [PMID:2153661 "Pseudomonas TrpE and TrpG are more closely related to E. coli PabB and PabA than to E. coli TrpE and TrpG"].
+  [source: PMID:2153661 "Pseudomonas TrpE and TrpG are more closely related to E. coli PabB and PabA than to E. coli TrpE and TrpG"].
 - trpEG mutants are tryptophan auxotrophs; TrpEG expressed at low density, PhnAB at high
-  density [PMID:23449919 "trpEG mutants are tryptophan auxotrophs but produce PQS"].
+  density [source: PMID:23449919 "trpEG mutants are tryptophan auxotrophs but produce PQS"].
 
 ## Annotation decisions
 

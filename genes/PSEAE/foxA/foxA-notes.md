@@ -2,9 +2,9 @@
 
 ## Literature (own research, 2026-11-05; no deep-research provider available)
 
-- FoxA is the TonB-dependent receptor for ferrioxamines [PMID:39138320 "FoxA of the ferric forms of nocardamine, bisucaberin, DFOB and DFOG"; "Iron complexed by desferioxamine G is transported by FpvB and FoxA"]. Growth and 55Fe uptake with TBDT deletion mutants.
-- Signalling: [PMID:35138377 "The binding of Fe3+ferrioxamine B to the FoxA OM protein triggers the transcription of ferrioxamine transport genes"]; [PMID:25809487 "Upon binding of ferrioxamine by the FoxA receptor, FoxR is processed by a complex proteolytic cascade leading to the release and activation of σ(FoxI)"]. STN domain at residues 78-129 (SMART SM00965).
-- Regulation: produced only with ferrioxamine B or ferrichrome [PMID:16484199 "Two of them are only produced in the presence of the hydroxamate siderophores ferrioxamine B and ferrichrome"].
+- FoxA is the TonB-dependent receptor for ferrioxamines [source: PMID:39138320 "FoxA of the ferric forms of nocardamine, bisucaberin, DFOB and DFOG"] [source: PMID:39138320 "Iron complexed by desferioxamine G is transported by FpvB and FoxA"]. Growth and 55Fe uptake with TBDT deletion mutants.
+- Signalling: [source: PMID:35138377 "The binding of Fe3+ferrioxamine B to the FoxA OM protein triggers the transcription of ferrioxamine transport genes"]; [source: PMID:25809487 "Upon binding of ferrioxamine by the FoxA receptor, FoxR is processed by a complex proteolytic cascade leading to the release and activation of σ(FoxI)"]. STN domain at residues 78-129 (SMART SM00965).
+- Regulation: produced only with ferrioxamine B or ferrichrome [source: PMID:16484199 "Two of them are only produced in the presence of the hydroxamate siderophores ferrioxamine B and ferrichrome"].
 - PMID:16484199 is abstract-only here; the full text could not be retrieved this session (PMC page refused, Europe PMC 500). The earlier foxI review read it and reports FoxI overexpression inducing FoxA and that FoxA is absent in a foxA mutant; whether foxA mutant transport assays are in it is not recorded.
 - UniProt Q9I116 carries the wrong ARBA name "Metal-pseudopaline receptor CntO" (UNIPROT source defect recorded on the UniProt reference), as does FiuA.
 - Consistent with the foxI review (FoxI transcribes foxA; FoxA is the ferrioxamine receptor).

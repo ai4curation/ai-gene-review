@@ -52,17 +52,11 @@ The following is the incoming review journal; current target-specific adjudicati
 
 ## Findings
 
-- NPr is the HPr paralogue encoded in the rpoN operon [PMID:7876255 "Two of these
-  genes encode proteins homologous to Enzyme IIAFru and HPr of the
-  phosphoenolpyruvate:sugar phosphotransferase system. We designate these proteins
-  IIANtr (ptsN) and NPr (npr)."].
-- Purified NPr exchanges phosphate with PTS proteins in vitro [PMID:7876255 "Purified
-  IIANtr and NPr exchange phosphate appropriately with Enzyme I, HPr, and Enzyme IIA
-  proteins"].
+- NPr is the HPr paralogue encoded in the rpoN operon [source: PMID:7876255 "Two of these genes encode proteins homologous to Enzyme IIAFru and HPr of the phosphoenolpyruvate:sugar phosphotransferase system. We designate these proteins IIANtr (ptsN) and NPr (npr)."].
+- Purified NPr exchanges phosphate with PTS proteins in vitro [source: PMID:7876255 "Purified IIANtr and NPr exchange phosphate appropriately with Enzyme I, HPr, and Enzyme IIA proteins"].
 - EI(Ntr) phosphorylates NPr but not HPr [PMID:10473571].
 - Dephosphorylated NPr binds LpxD and is proposed to inhibit lipid A synthesis
-  [PMID:21605551 "unphosphorylated NPr decreases lipid A biosynthesis by inhibiting
-  LpxD activity"]. This is an accessory, phosphostate-dependent output.
+  [source: PMID:21605551 "unphosphorylated NPr decreases lipid A biosynthesis by inhibiting LpxD activity"]. This is an accessory, phosphostate-dependent output.
 
 ## Curation decisions
 

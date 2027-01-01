@@ -8,14 +8,14 @@ text in the cache). PubMed MCP searches on 2026-11-05 returned no hits (search s
 
 - Wzz1 (PA3160, encoded in the B-band O-antigen cluster) regulates the chain-length distribution of
   B-band (O-specific antigen) O-polysaccharide made by the Wzx/Wzy pathway
-  [PMID:9045803 "This study describes the molecular characterization of the corresponding wzz (rol) gene, responsible for modulating O-antigen chain length."].
+  [source: PMID:9045803 "This study describes the molecular characterization of the corresponding wzz (rol) gene, responsible for modulating O-antigen chain length."].
 - wzz knockouts in O5 and O16 change chain-length distribution; the gene complements O5, O16 and
   E. coli wzz mutants
-  [PMID:9045803 "The P. aeruginosa O5 wzz gene complemented both O5 and O16 wzz mutants as well as an E. coli wzz mutant."].
+  [source: PMID:9045803 "The P. aeruginosa O5 wzz gene complemented both O5 and O16 wzz mutants as well as an E. coli wzz mutant."].
 - Wzz1 forms dimers in vivo (Wzz2 octamers) and co-precipitates with O5 polymer; modal chain length is
-  set before ligation to lipid A-core [PMID:12534470 "In vivo protein cross-linking followed by Western immunoblotting indicated that Wzz1 forms dimers whereas Wzz2 forms octamers."].
+  set before ligation to lipid A-core [source: PMID:12534470 "In vivo protein cross-linking followed by Western immunoblotting indicated that Wzz1 forms dimers whereas Wzz2 forms octamers."].
 - Wzy cytoplasmic-loop mutations alter Wzz1- but not Wzz2-specified modality, suggesting a Wzz1-Wzy
-  interaction [PMID:24309320 "regulation of polymer length is affected by interaction of Wzz with Wzy"].
+  interaction [source: PMID:24309320 "regulation of polymer length is affected by interaction of Wzz with Wzy"].
 - Sequence: 348 aa; Phobius TM helices 29-48 and 319-343 flanking a large periplasmic domain; Pfam
   PF02706 (Wzz N-terminal). No C-terminal cytoplasmic BY-kinase (Walker A/B) domain: the chain ends 5
   residues after TM2. Polysaccharide co-polymerase PCP-1 class.

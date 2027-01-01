@@ -7,11 +7,11 @@ Reviewed 2026-12-22. Status DRAFT. All 79 GOA rows reviewed; rows sharing a term
 The type-1 angiotensin II receptor, a 359-residue class A GPCR with seven transmembrane helices
 (UniProt FT TRANSMEM 26-55 ... 279-304) in the plasma membrane. Angiotensin II binding triggers Gq/11
 coupling, phospholipase C activation and a rise in cytosolic Ca2+
-[file:human/AGTR1/AGTR1-uniprot.txt "The activated receptor in turn couples to G-alpha proteins G(q) (GNAQ, GNA11, GNA14 or GNA15) and thus activates phospholipase C and increases the cytosolic Ca(2+) concentrations"],
+[source: file:human/AGTR1/AGTR1-uniprot.txt "The activated receptor in turn couples to G-alpha proteins G(q) (GNAQ, GNA11, GNA14 or GNA15) and thus activates phospholipase C and increases the cytosolic Ca(2+) concentrations"],
 which culminates in vasoconstriction
-[PMID:30639100 "Binding of the AT1R's endogenous agonist, the eight-residue peptide angiotensin II (AngII), triggers AT1R activation of the heterotrimeric G protein Gq, which in turn activates calcium signaling that culminates in vasoconstriction."].
+[source: PMID:30639100 "Binding of the AT1R's endogenous agonist, the eight-residue peptide angiotensin II (AngII), triggers AT1R activation of the heterotrimeric G protein Gq, which in turn activates calcium signaling that culminates in vasoconstriction."].
 Direct human-vessel evidence: irbesartan abolishes Ang II constriction of coronary microarteries
-[PMID:15117835 "The Ang II type 1 receptor antagonist irbesartan prevented this vasoconstriction"].
+[source: PMID:15117835 "The Ang II type 1 receptor antagonist irbesartan prevented this vasoconstriction"].
 
 ## Sources and limits
 
@@ -58,3 +58,9 @@ Direct human-vessel evidence: irbesartan abolishes Ang II constriction of corona
 - `GO:0016020` membrane rows MODIFY to plasma membrane; `GO:0007186`, `GO:0007200`, `GO:0050727` and
   `GO:0097746` are TOO_GENERAL against accepted descendants. `GO:0004930` and `GO:0038166` are kept
   as they stand (respectably specific, per the project's ruling on generic-signature rows).
+
+## Receptor species and stress fiber assembly
+
+The Barnes RhoA assay used a rat receptor in a human host cell [source: PMID:15611106 "To make HEK293 cells stably expressing the AT1AR, cells were transfected with rat AT1AR cDNA that contained a zeocin-selectable marker using FuGENE 6 (Roche Diagnostics, Basel, Switzerland) according to the manufacturer’s instructions."] (Cell Culture). The reported mechanism was joint recruitment of beta-arrestin 1 and activation of Gq/11 [source: PMID:15611106 "Whereas neither beta-arrestin 1 nor G(alphaq/11) activation alone is sufficient to robustly activate RhoA, the concurrent recruitment of beta-arrestin 1 and activation of G(alphaq/11) leads to full activation of RhoA and to the subsequent formation of stress fibers."] (abstract).
+
+An independent experiment supports GO:0051496 on human AGTR1. The study identifies the cells [source: PMID:37108136 "Our findings suggested that Ang II induced collagen I and α-SMA synthesis and stress fiber formation through the AT1R/Gαq axis in adult human cardiac fibroblasts (HCFs)."] (abstract) and tests the receptor with valsartan [source: PMID:37108136 "Pretreatment with valsartan (AT1R antagonist) completely blocked Ang II-induced overexpression of collagen I and α-SMA as well as stress fiber formation (Figure 1A–C)."] (Figure 1). The proposed replacement uses this human experiment. The imported IDA retains its original citation for a UniProt check of the receptor species.

@@ -23,11 +23,11 @@ Taxon: NCBITaxon:6239 (Caenorhabditis elegans)
   cilia, immediately distal to the basal body/transition fibres, marked relative to
   XBX-1::tdTomato. [PMID:26982032 Fig 2/3/4 text: MKS-2::GFP is used as a TZ
   comarker throughout Li et al 2016]
-  - [PMID:26982032 "MKSR-1::tdTomato and MKS-2::GFP are TZ protein comarkers (in wild-type) that mislocalise in the cep-290 mutant"]
+  - [source: PMID:26982032 "MKSR-1::tdTomato and MKS-2::GFP are TZ protein comarkers (in wild-type) that mislocalise in the cep-290 mutant"]
 - Lambacher et al 2016 (TMEM107 paper, abstract-only in cache): the MKS module
   membrane proteins (which include MKS-2/TMEM216) are immobile and show periodic
   localization within the TZ; TMEM-107 organizes recruitment of MKS-1, TMEM-231,
-  JBTS-14. [PMID:26595381 "MKS module membrane proteins are immobile and super-resolution microscopy in worms and mammalian cells reveals periodic localizations within the TZ"]
+  JBTS-14. [source: PMID:26595381 "MKS module membrane proteins are immobile and super-resolution microscopy in worms and mammalian cells reveals periodic localizations within the TZ"]
 - IDA annotation GO:0035869 (ciliary transition zone) is WormBase-assigned from
   PMID:26595381 (curator read full text; abstract-only in our cache).
 
@@ -35,27 +35,27 @@ Taxon: NCBITaxon:6239 (Caenorhabditis elegans)
 - MKS-2 is explicitly one of the **"core" MKS module proteins** (with MKSR-1, MKSR-2,
   TMEM-231) that are all required for TZ **gate function** — restricting the
   inappropriate entry of the membrane-associated protein TRAM-1a into cilia.
-  [PMID:26982032 "these“core” TZ proteins are all necessary for TZ gate function—namely, restricting the inappropriate entry of membrane-associated TRAM-1a into cilia"]
+  [source: PMID:26982032 "these ... core ... TZ proteins are all necessary for TZ gate function—namely, restricting the inappropriate entry of membrane-associated TRAM-1a into cilia"]
 - In the *cep-290* mutant, MKS-2 mislocalizes / "leaks" into the axoneme, i.e. its
   correct TZ confinement depends on the upstream assembly factors MKS-5 (RPGRIP1L)
-  and CEP-290. [PMID:26982032 "MKS-2 “leaks'”into the axoneme"]
+  and CEP-290. [source: PMID:26982032 "MKS-2 ... leaks' ... into the axoneme"]
 
 ### Role in recruiting/assembling other TZ proteins (protein localization to TZ)
 - MKS-2 is required for TZ localization of the peripheral MKS-module protein
   TMEM-218: in the *mks-2* mutant TMEM-218 is absent from the TZ.
-  [PMID:26982032 "TMEM-218 is no longer present at the TZ in the mks-2 MKS module mutant"]
+  [source: PMID:26982032 "TMEM-218 is no longer present at the TZ in the mks-2 MKS module mutant"]
   - Reciprocally, MKS-2 does NOT require TMEM-218 for its own localization:
-    [PMID:26982032 "TMEM-218 is not required for the localisation of MKS-5, MKS-2 (“core” MKS module protein), or NPHP-4"]
+    [source: PMID:26982032 "TMEM-218 is not required for the localisation of MKS-5, MKS-2 ( ... core ... MKS module protein), or NPHP-4"]
   - Supports GO:1904491 (protein localization to ciliary transition zone), IMP.
 
 ### Genetic redundancy / cilium assembly (module logic)
 - Single *mks-2* null mutants have **no overt dye-filling (Dyf) defect** — cilia
   still assemble. The MKS module is highly redundant.
-  [PMID:26863025 "Similar to mks-1(tm2705) and mks-2(nx111) single mutants, there was no overt defect in dye uptake"]
+  [source: PMID:26863025 "Similar to mks-1(tm2705) and mks-2(nx111) single mutants, there was no overt defect in dye uptake"]
 - A novel EMS allele *mks-2(yhw128)* (start-codon G→A) was recovered as an
   enhancer of *nphp-4(tm925)*: *nphp-4;mks-2* double mutants are strongly Dyf and
   mislocalize MKS-3::GFP; non-complementation with *mks-2(mx1198)/(nx111)* confirms
-  identity. [PMID:26863025 "failed to complement the Dyf phenotypes of nphp-4(tm925);mks-1(tm2705), nphp-4;mks-2(mx1198), and nphp-4;mks-5(tm3100)"]
+  identity. [source: PMID:26863025 "failed to complement the Dyf phenotypes of nphp-4(tm925);mks-1(tm2705), nphp-4;mks-2(mx1198), and nphp-4;mks-5(tm3100)"]
   - Supports GO:1905515 (non-motile cilium assembly) by IMP (mks-2 allele) and by
     IGI (genetic interaction with nphp-4 = UniProtKB:G5ECP0).
   - Confirmed G5ECP0 = nphp-4 (genes/worm/nphp-4/nphp-4-ai-review.yaml `id: G5ECP0`).
@@ -63,12 +63,12 @@ Taxon: NCBITaxon:6239 (Caenorhabditis elegans)
   double mutants disrupt the barrier / Y-links. mks-2 behaves as an MKS-module gene
   (no synthetic Dyf with other MKS-module mutants such as tmem-218/mks-3;
   synthetic Dyf with NPHP-module nphp-4).
-  [PMID:26982032 "combining the tmem-218 mutation with another MKS module mutant, mks-2 [28], does not cause a dye-filling phenotype"]
+  [source: PMID:26982032 "combining the tmem-218 mutation with another MKS module mutant, mks-2 [28], does not cause a dye-filling phenotype"]
 
 ### Assembly hierarchy (upstream factors)
 - MKS-5 (RPGRIP1L) is the master TZ assembly factor and CEP-290 acts between MKS-5
   and MKS-module proteins; both are required to localize MKS-2 to the TZ.
-  [PMID:26982032 "MKS-5 as a critical assembly factor for all known MKS module proteins tested thus far"]
+  [source: PMID:26982032 "MKS-5 as a critical assembly factor for all known MKS module proteins tested thus far"]
 
 ## NOT known / knowledge gaps
 
@@ -83,7 +83,7 @@ Taxon: NCBITaxon:6239 (Caenorhabditis elegans)
   being fully redundant with other core MKS proteins) are not resolved. Li et al
   note that *how* different core proteins mislocalize differs (MKS-2 "leaks" into
   the axoneme whereas TMEM-17 stays in the dendrite) but "the reason for this is
-  unclear." [PMID:26982032 "the reason for this is unclear"] → BIOLOGY / RESIDUAL_SUBGAP.
+  unclear." [source: PMID:26982032 "the reason for this is unclear"] → BIOLOGY / RESIDUAL_SUBGAP.
 - No worm phenotype uniquely attributable to *mks-2* beyond the shared MKS-module
   redundancy; a non-redundant role, if any, is unknown.
 

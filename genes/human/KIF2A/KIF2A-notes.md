@@ -16,42 +16,42 @@
 
 ## Core biochemistry: ATP-dependent microtubule depolymerase
 
-- [PMID:15302853 "Kif2a has been shown to catalyze microtubule depolymerization in the absence of motile function (Desai et al., 1999)."]
+- [source: PMID:15302853 "Kif2a has been shown to catalyze microtubule depolymerization in the absence of motile function (Desai et al., 1999)."]
 - Purified KIF2A depolymerizes GMPCPP microtubules; TTBK2 phosphorylation inhibits it
-  [PMID:26323690 "Phosphorylation by TTBK2 decreased the MT-depolymerizing activity of KIF2A."];
-  [PMID:26323690 "Collectively, these data show that TTBK2 inhibits the MT-depolymerizing activity of KIF2A by reducing the interaction between KIF2A and MTs."].
+  [source: PMID:26323690 "Phosphorylation by TTBK2 decreased the MT-depolymerizing activity of KIF2A."];
+  [source: PMID:26323690 "Collectively, these data show that TTBK2 inhibits the MT-depolymerizing activity of KIF2A by reducing the interaction between KIF2A and MTs."].
 - Historical motility: mouse KIF2 was reported as a plus-end-directed anterograde axonal motor in a
-  gliding assay [PMID:7535303 "Recombinant KIF2 exists as a dimer with a bigger head and plus-end directionally moves microtubules at a velocity of 0.47 +/- 0.11 microns/s"].
+  gliding assay [source: PMID:7535303 "Recombinant KIF2 exists as a dimer with a bigger head and plus-end directionally moves microtubules at a velocity of 0.47 +/- 0.11 microns/s"].
   This contrasts with the kinesin-13 consensus (depolymerization without motile function). The
   motor/transport annotations are therefore kept but treated as non-core.
 - GO has no "microtubule depolymerase" MF term (OLS search for "depolymerase" in GO returned only
   polyester depolymerases; MCAK itself is annotated only with motor activity / MT binding). I
   propose an NTR "ATP-dependent microtubule depolymerase activity".
 
-- Structure: [PMID:29980677 "Kinesin-13 proteins are major microtubule (MT) regulatory factors that catalyze removal of tubulin subunits from MT ends"];
-  [PMID:29980677 "AMPPNP-bound Kif2A can form stable complexes with tubulin in solution and trigger MT depolymerization."].
+- Structure: [source: PMID:29980677 "Kinesin-13 proteins are major microtubule (MT) regulatory factors that catalyze removal of tubulin subunits from MT ends"];
+  [source: PMID:29980677 "AMPPNP-bound Kif2A can form stable complexes with tubulin in solution and trigger MT depolymerization."].
 
 ## Mitosis
 
 - Required for bipolar spindle assembly; localizes to centrosomes/spindle poles
-  [PMID:15302853 "RNAi-induced knockdown of Kif2a expression inhibited cell cycle progression because cells assembled monopolar spindles."].
+  [source: PMID:15302853 "RNAi-induced knockdown of Kif2a expression inhibited cell cycle progression because cells assembled monopolar spindles."].
 - DDA3/PSRC1 recruits KIF2A to spindle and poles and controls spindle dynamics
-  [PMID:18411309 "Biochemically, DDA3 directly interacted with the MT depolymerase Kif2a in an MT-dependent manner and increased the efficiency of targeting Kif2a to spindle poles."].
+  [source: PMID:18411309 "Biochemically, DDA3 directly interacted with the MT depolymerase Kif2a in an MT-dependent manner and increased the efficiency of targeting Kif2a to spindle poles."].
 - esiRNA screen: Kif2A crucial for spindle formation [PMID:15843429].
-- Distinct from KIF2B/MCAK [PMID:17538014 "the microtubule depolymerase activities of Kif2a, Kif2b, and MCAK fulfill distinct functions during mitosis in human cells."].
+- Distinct from KIF2B/MCAK [source: PMID:17538014 "the microtubule depolymerase activities of Kif2a, Kif2b, and MCAK fulfill distinct functions during mitosis in human cells."].
 
 ## Neurons and migration
 
 - Kif2a-/- mice: overextended collateral branches; decreased MT depolymerization in growth cones
-  [PMID:12887924 "we propose that KIF2A regulates microtubule dynamics at the growth cone edge by depolymerizing microtubules and that it plays an important role in the suppression of collateral branch extension."].
+  [source: PMID:12887924 "we propose that KIF2A regulates microtubule dynamics at the growth cone edge by depolymerizing microtubules and that it plays an important role in the suppression of collateral branch extension."].
 - TTBK2-EB1/3 removes KIF2A from MT ends to regulate MT dynamics in migrating cells [PMID:26323690].
 
 ## Cilium disassembly (module role)
 
-- [PMID:25660017 "we report that kinesin superfamily protein 2A (KIF2A), phosphorylated at T554 by PLK1, exhibits microtubule-depolymerizing activity at the mother centriole to disassemble the primary cilium in a growth-signal-dependent manner."]
-- [PMID:25660017 "KIF2A-deficient hTERT-RPE1 cells showed the impairment of primary cilia disassembly following growth stimulation."]
+- [source: PMID:25660017 "we report that kinesin superfamily protein 2A (KIF2A), phosphorylated at T554 by PLK1, exhibits microtubule-depolymerizing activity at the mother centriole to disassemble the primary cilium in a growth-signal-dependent manner."]
+- [source: PMID:25660017 "KIF2A-deficient hTERT-RPE1 cells showed the impairment of primary cilia disassembly following growth stimulation."]
 - TTBK2 restrains KIF2A at the mother centriole during cilium growth
-  [PMID:39930500 "we link the defects in cilia growth to aberrant turnover of a microtubule-depolymerizing kinesin KIF2A, which we find restrained by TTBK2 phosphorylation"].
+  [source: PMID:39930500 "we link the defects in cilia growth to aberrant turnover of a microtubule-depolymerizing kinesin KIF2A, which we find restrained by TTBK2 phosphorylation"].
   KIF2A is therefore a negative regulator of cilium length/maintenance as well as the disassembly enzyme.
 - PCS syndrome: constitutively active PLK1-KIF2A pathway impairs ciliogenesis [PMID:25660017].
 - Localization consistent with mother centriole: GOA has centriole and centriolar subdistal

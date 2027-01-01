@@ -4,8 +4,7 @@
   51 GOA rows.
 - No deep-research API keys; literature synthesis in `Tpm1-deep-research-manual.md`.
 - Full text read: PMID:19041430 (recombinant rat Tpm1 isoforms smTM, TM2, TM5a, TM1b9a; actin
-  cosedimentation and ATPase regulation) [PMID:19041430 "The four tropomyosin isoforms selected
-  for this study were products of the rat α-TM gene (TPM1)"], PMID:22812662 (rat alpha/beta
+  cosedimentation and ATPase regulation) [source: PMID:19041430 "The four tropomyosin isoforms selected for this study were products of the rat α-TM gene (TPM1)"], PMID:22812662 (rat alpha/beta
   skeletal Tm dimers). All other cited PMIDs are abstract-only.
 
 ## Decisions

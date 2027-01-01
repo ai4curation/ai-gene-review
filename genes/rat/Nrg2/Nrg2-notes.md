@@ -17,15 +17,11 @@ Rat Nrg2 (NTAK, neural- and thymus-derived activator for ErbB kinases) is a memb
 family of growth factors. The precursor is a type I transmembrane protein with an Ig-like domain
 and an EGF-like domain in the ectodomain; proteolytic release yields a soluble ligand.
 
-- [PMID:9348101 "A novel member of the epidermal growth factor (EGF) family, the neural- and
-  thymus-derived activator for ErbB kinases (NTAK), has been purified and cloned."]
-- [PMID:9348101 "The soluble 46 kDa form binds directly to ErbB3 and B4, but not to ErbB1 or B2."]
-- [PMID:9348101 "NTAK, however, transactivates ErbB1 and B2 via heterodimerization with ErbB3 or
-  B4."]
-- [PMID:12466964 "Neuregulin2alpha and Neuregulin2beta stimulate ErbB3 tyrosine phosphorylation
-  and coupling to biological responses."] and Neuregulin2beta, not alpha, stimulates ErbB4.
-- [PMID:26674872 "For GABAergic synaptogenesis, the extracellular domain of NRG2 acts as a ligand
-  for a receptor on GABAergic neurons."]; the intracellular domain mediates reverse signaling for
+- [source: PMID:9348101 "A novel member of the epidermal growth factor (EGF) family, the neural- and thymus-derived activator for ErbB kinases (NTAK), has been purified and cloned."]
+- [source: PMID:9348101 "The soluble 46 kDa form binds directly to ErbB3 and B4, but not to ErbB1 or B2."]
+- [source: PMID:9348101 "NTAK, however, transactivates ErbB1 and B2 via heterodimerization with ErbB3 or B4."]
+- [source: PMID:12466964 "Neuregulin2alpha and Neuregulin2beta stimulate ErbB3 tyrosine phosphorylation and coupling to biological responses."] and Neuregulin2beta, not alpha, stimulates ErbB4.
+- [source: PMID:26674872 "For GABAergic synaptogenesis, the extracellular domain of NRG2 acts as a ligand for a receptor on GABAergic neurons."]; the intracellular domain mediates reverse signaling for
   dendrite outgrowth and glutamatergic synapse maturation.
 
 ## The receptor-term row (GO:0005006, IDA, RGD, PMID:9348101)

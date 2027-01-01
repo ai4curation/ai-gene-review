@@ -10,22 +10,22 @@ precursor nicotinamide riboside (NR) and nicotinic acid riboside (NaR), using AT
 nicotinamide mononucleotide (NMN) and nicotinic acid mononucleotide (NaMN) respectively;
 these feed the NMNAT step of NAD+ biosynthesis.
 
-- [file:human/NMRK1/NMRK1-uniprot.txt "Catalyzes the phosphorylation of nicotinamide riboside (NR)"] / "and nicotinic acid riboside (NaR) to form nicotinamide mononucleotide" / "(NMN) and nicotinic acid mononucleotide (NaMN). The enzyme also" / "phosphorylates the antitumor drugs tiazofurin and 3-deazaguanosine." (FUNCTION, ECO:0000269|PubMed:15137942)
-- EC 2.7.1.22 (nicotinamide riboside → NMN) and EC 2.7.1.173 (nicotinic acid riboside → NaMN); both experimentally supported by PubMed:17914902 and PubMed:8809081 [file:human/NMRK1/NMRK1-uniprot.txt "EC=2.7.1.22 {ECO:0000269|PubMed:17914902, ECO:0000269|PubMed:8809081};"].
+- [source: file:human/NMRK1/NMRK1-uniprot.txt "Catalyzes the phosphorylation of nicotinamide riboside (NR)"] / "and nicotinic acid riboside (NaR) to form nicotinamide mononucleotide" / "(NMN) and nicotinic acid mononucleotide (NaMN). The enzyme also" / "phosphorylates the antitumor drugs tiazofurin and 3-deazaguanosine." (FUNCTION, ECO:0000269|PubMed:15137942)
+- EC 2.7.1.22 (nicotinamide riboside → NMN) and EC 2.7.1.173 (nicotinic acid riboside → NaMN); both experimentally supported by PubMed:17914902 and PubMed:8809081 [source: file:human/NMRK1/NMRK1-uniprot.txt "EC=2.7.1.22 {ECO:0000269|PubMed:17914902, ECO:0000269|PubMed:8809081};"].
 - Catalytic reactions (Rhea): RHEA:14017 (beta-nicotinamide D-riboside + ATP = beta-nicotinamide D-ribonucleotide + ADP + H+); RHEA:25568 (beta-D-ribosylnicotinate + ATP = nicotinate beta-D-ribonucleotide + ADP + H+).
-- PATHWAY: "Cofactor biosynthesis; NAD(+) biosynthesis." [file:human/NMRK1/NMRK1-uniprot.txt "PATHWAY: Cofactor biosynthesis; NAD(+) biosynthesis."] (ECO:0000305|PubMed:17914902); UniPathway UPA00253.
-- SUBUNIT: Monomer (PubMed:8809081) [file:human/NMRK1/NMRK1-uniprot.txt "SUBUNIT: Monomer. {ECO:0000269|PubMed:8809081}."].
+- PATHWAY: "Cofactor biosynthesis; NAD(+) biosynthesis." [source: file:human/NMRK1/NMRK1-uniprot.txt "PATHWAY: Cofactor biosynthesis; NAD(+) biosynthesis."] (ECO:0000305|PubMed:17914902); UniPathway UPA00253.
+- SUBUNIT: Monomer (PubMed:8809081) [source: file:human/NMRK1/NMRK1-uniprot.txt "SUBUNIT: Monomer. {ECO:0000269|PubMed:8809081}."].
 
 ## Discovery / key literature
 
 - PMID:15137942 (Bieganowski & Brenner, Cell 2004). Discovery paper: identified conserved NRK
   genes (yeast + human) establishing a Preiss-Handler-independent route to NAD+ via nicotinamide
   riboside; NRKs "found to be highly specific for phosphorylation of nicotinamide riboside and the
-  cancer drug tiazofurin" [PMID:15137942 "found to be highly \nspecific for phosphorylation of nicotinamide riboside and the cancer drug \ntiazofurin"]. Abstract-only in cache (full_text_available: false); curator (Reactome EXP) read full text.
+  cancer drug tiazofurin" [source: PMID:15137942 "found to be highly specific for phosphorylation of nicotinamide riboside and the cancer drug tiazofurin"]. Abstract-only in cache (full_text_available: false); curator (Reactome EXP) read full text.
 - PMID:8809081 (Sasiak & Saunders, Arch Biochem Biophys 1996). Purified the human enzyme
   ("nicotinamide ribonucleoside kinase") to near-homogeneity from placenta; monomer ~29-32 kDa,
   pI 5.6, requires ATP, pH optimum 6.5-9.0. "NRK phosphorylated several substrates including
-  nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine" [PMID:8809081 "NRK phosphorylated several substrates including \nnicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine"]. Abstract-only in cache.
+  nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine" [source: PMID:8809081 "NRK phosphorylated several substrates including nicotinamide ribonucleoside, guanosine, tiazofurin, and 3-deazaguanosine"]. Abstract-only in cache.
 - PMID:17914902 (Tempel et al., PLoS Biol 2007). "Nicotinamide riboside kinase structures reveal
   new pathways to NAD+." X-ray structures (1.32 Å) of human NRK1 in complex with ATP and substrates;
   substrate specificity, kinetics, mutagenesis of catalytic Asp-36 and Glu-98. Establishes both

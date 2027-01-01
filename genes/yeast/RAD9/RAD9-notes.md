@@ -29,9 +29,7 @@ The canonical pathway, as laid out in the introduction of the γH2A paper: Mec1/
 phosphorylate histone H2A Ser129 (γH2A) around a lesion; the phosphorylated 9-1-1 clamp
 recruits Dpb11; Dpb11 and γH2A together recruit Rad9, which is then phosphorylated by
 Mec1 and "binds and activates the checkpoint effector kinase Rad53 that then undergoes
-intermolecular autophosphorylation" [PMID:38473708 "Upon activation via Mec1-dependent
-phosphorylation, Rad9 binds and activates the checkpoint effector kinase Rad53 that then
-undergoes intermolecular autophosphorylation"].
+intermolecular autophosphorylation" [source: PMID:38473708 "Upon activation via Mec1-dependent phosphorylation, Rad9 binds and activates the checkpoint effector kinase Rad53 that then undergoes intermolecular autophosphorylation"].
 
 Mass-spectrometric dissection of Rad53 activation gives the adaptor mechanism in
 molecular terms: "Activation of the yeast checkpoint kinase Rad53 involves Rad9 or Mrc1
@@ -113,9 +111,7 @@ Rad9 is chromatin-associated even without damage: a "Rad9 Tudor domain mutation 
 impairs Rad9 chromatin association already in undamaged cells" causes checkpoint defects
 [PMID:17721446], and after a DSB "Rad9 binding increased around the DSB" by ChIP-seq, with
 the signal spreading along the flanking regions over time [PMID:26490958]. Rad9 also
-occupies undamaged loci via Aft1 [PMID:26490958, "Rad9 is recruited to several genome loci
-through the interaction with the transcription factor Aft1, even in the absence of
-exogenously induced DNA damage (32)"].
+occupies undamaged loci via Aft1 [source: PMID:26490958 "Rad9 is recruited to several genome loci through the interaction with the transcription factor Aft1, even in the absence of exogenously induced DNA damage (32)"].
 
 ## Second function: limiting resection at DSB ends
 

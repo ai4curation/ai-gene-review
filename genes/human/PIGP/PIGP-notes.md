@@ -12,11 +12,11 @@ committed step of GPI-anchor biosynthesis: transfer of GlcNAc from UDP-GlcNAc on
 phosphatidylinositol (PI) to give GlcNAc-PI. The catalytic subunit is **PIGA**; PIGP is
 required for activity but is not itself the catalytic enzyme.
 
-- [PMID:10944123 abstract, "Biosynthesis of GPI is initiated by GPI-N-acetylglucosaminyltransferase (GPI-GnT), which transfers N-acetylglucosamine from UDP- N-acetylglucosamine to phosphatidylinositol."] — defines the reaction.
-- [PMID:10944123 abstract, "PIG-P, a 134-amino acid protein having two hydrophobic domains, associates with PIG-A and GPI1."] — PIGP binds PIGA (P37287) and GPI1/PIGQ.
-- [PMID:10944123 abstract, "PIG-P is essential for GPI-GnT since a cell lacking PIG-P is GPI-anchor negative."] — required subunit (IMP-like functional evidence: PIGP-null cells are GPI-anchor negative).
-- [PMID:16162815 abstract, "consisting of at least six proteins" ... "A complex of six components was formed without PIG-Y."] — GPI-GnT is multi-subunit; PIGP is one of the components. UniProt SUBUNIT: "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2".
-- [PMID:28334793 abstract, "PIGP encodes a subunit of the enzyme that catalyzes the first step of GPI anchor biosynthesis."] — subunit, first step.
+- [source: PMID:10944123 "Biosynthesis of GPI is initiated by GPI-N-acetylglucosaminyltransferase (GPI-GnT), which transfers N-acetylglucosamine from UDP- N-acetylglucosamine to phosphatidylinositol."] (abstract) — defines the reaction.
+- [source: PMID:10944123 "PIG-P, a 134-amino acid protein having two hydrophobic domains, associates with PIG-A and GPI1."] (abstract) — PIGP binds PIGA (P37287) and GPI1/PIGQ.
+- [source: PMID:10944123 "PIG-P is essential for GPI-GnT since a cell lacking PIG-P is GPI-anchor negative."] (abstract) — required subunit (IMP-like functional evidence: PIGP-null cells are GPI-anchor negative).
+- [source: PMID:16162815 "consisting of at least six proteins"] (abstract) [source: PMID:16162815 "A complex of six components was formed without PIG-Y."] — GPI-GnT is multi-subunit; PIGP is one of the components. UniProt SUBUNIT: "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2".
+- [source: PMID:28334793 "PIGP encodes a subunit of the enzyme that catalyzes the first step of GPI anchor biosynthesis."] (abstract) — subunit, first step.
 
 ## Localisation
 ER membrane. UniProt subcellular location is generic "Membrane; Multi-pass membrane
@@ -28,7 +28,7 @@ Reactome TAS also ER membrane.
 Biallelic (compound het) PIGP variants cause **Developmental and epileptic encephalopathy 55
 (DEE55 / MIM:617599)**, an autosomal-recessive inherited GPI-deficiency (IGD). Patient cells
 show reduced PIGP mRNA and reduced GPI-anchored surface proteins, rescued by WT PIGP.
-- [PMID:28334793 abstract, "cells showed reduced PIGP mRNA levels, and an associated reduction of GPI-anchored cell surface proteins, which was rescued by exogenous expression of wild-type PIGP."]
+- [source: PMID:28334793 "cells showed reduced PIGP mRNA levels, and an associated reduction of GPI-anchored cell surface proteins, which was rescued by exogenous expression of wild-type PIGP."] (abstract)
 
 ## Annotation decisions summary
 - GPI anchor biosynthetic process (GO:0006506) — core BP. IBA/IEA/IDA/IMP all ACCEPT.

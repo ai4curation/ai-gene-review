@@ -52,6 +52,29 @@ only 21 are in Diptera, the order that has Pericardin. Only three of the 2,072 r
 one chicken protein, fall in the model-organism proteomes scanned below. The RAR screen found it only because the screen looks
 at those proteomes.
 
+### The family review: remove the IBDs, do not move them
+
+The family review [PTHR33395-review.yaml](https://github.com/ai4curation/ai-gene-review/blob/main/interpro/panther/PTHR33395/PTHR33395-review.yaml)
+reads the PANTHER 19.0 tree and asks PAINT to remove all three IBDs (`WRONG_NODE`, `REMOVE_IBD`).
+Moving them down to the Pericardin subfamily, the plan first proposed here, would not help:
+
+- Below PTN008655974 there are 214 leaves. Besides Pericardin, 205 carry non-LTR
+  retrotransposon domains (PF00078, PF03372, PF14529), 7 have no Pfam domain and 1 has only
+  PF02822.
+- The "PERICARDIN" subfamily SF21 has 30 leaves. The other 29 are 24 transposon-domain ORFs and
+  5 domainless or PF02822-only proteins. Pericardin's sister clade is 15 *Pristionchus*
+  proteins, so no node isolates it.
+- Pericardin aligns to the rest of the family at about 9-11% identity, against 20-32% among the
+  ORFs themselves. Its placement in PTHR33395 looks spurious, which is a question for PANTHER
+  rather than PAINT.
+- Pericardin keeps its terms through its own experimental annotations (PMID:12070098).
+
+QuickGO served 642 IBA rows from the node on 2026-12-23, exactly 3 terms on the node's 214
+reference-tree leaves, down from 2,072 on 2026-11-23. The likely cause is that GOA stopped
+propagating to family members outside the reference tree; this was not confirmed. The evidence
+is [pthr33395_membership.py](TRANSPOSON_DERIVED_ANNOTATIONS/scripts/pthr33395_membership.py) and
+its output; the folder [README](TRANSPOSON_DERIVED_ANNOTATIONS/README.md) lists every script.
+
 ## First scan: model-organism proteomes
 
 [scripts/scan_te_iba.py](TRANSPOSON_DERIVED_ANNOTATIONS/scripts/scan_te_iba.py) collects every
@@ -92,9 +115,9 @@ Pericardin node, and it is the kind of error a model-proteome scan barely sees.
 
 ## Next steps
 
-- [ ] Review PTHR33395: confirm that SF22 members are TE ORFs and ask PAINT to move the
-  Pericardin IBD from PTN008655974 down to the Pericardin subfamily, as a family review under
-  `interpro/panther/`.
+- [x] Review PTHR33395. Done: the review asks PAINT to remove the three Pericardin IBDs at
+  PTN008655974, not move them (see above). `just export-paint-change-requests` writes the request.
+- [ ] Ask PANTHER whether Pericardin belongs in PTHR33395 at all.
 - [ ] Scan beyond model proteomes: list the PAINT nodes whose IBA rows land on TE-domain proteins
   across UniProt, since that is where the Pericardin node does nearly all its damage.
 - [ ] Check the two unclear nodes: the HERV-K "RNA stem-loop binding" transfer to chicken

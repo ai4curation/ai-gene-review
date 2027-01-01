@@ -3,9 +3,9 @@
 ## Literature (own research, 2026-11-05)
 
 Full text of PMID:22609922 cached and read.
-- [PMID:22609922 "The enzyme catalyzes thioredoxin-dependent peroxidation and can utilize organic hydroperoxides and H(2)O(2) as substrates."]; coupled TrxA/TrxB/NADPH assay with no activity when either is omitted; Km(app) for H2O2, CHP and BHP measured.
-- [PMID:22609922 "The Δ tpx mutant was more than 10-fold more sensitive to 0.5 mM H 2 O 2 than the PAO1 wild type"], complemented in trans; not sensitive at 20 mM.
-- PhoA/LacZ fusions: probably cytoplasmic, unlike E. coli Tpx [PMID:22609922 "we conclude that the protein is not secreted to the periplasm via a typical signal sequence"].
+- [source: PMID:22609922 "The enzyme catalyzes thioredoxin-dependent peroxidation and can utilize organic hydroperoxides and H(2)O(2) as substrates."]; coupled TrxA/TrxB/NADPH assay with no activity when either is omitted; Km(app) for H2O2, CHP and BHP measured.
+- [source: PMID:22609922 "The Δ tpx mutant was more than 10-fold more sensitive to 0.5 mM H 2 O 2 than the PAO1 wild type"], complemented in trans; not sensitive at 20 mM.
+- PhoA/LacZ fusions: probably cytoplasmic, unlike E. coli Tpx [source: PMID:22609922 "we conclude that the protein is not secreted to the periplasm via a typical signal sequence"].
 - IscR represses tpx; induced by redox-cycling agents and diamide.
 - GO:0008379 thioredoxin peroxidase activity is labelled obsolete in current GOA; replaced here by GO:0140824 thioredoxin-dependent peroxiredoxin activity (substrate breadth shown), following the precedent in genes/XANCP/Q8P365.
 

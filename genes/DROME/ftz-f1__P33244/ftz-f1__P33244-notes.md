@@ -34,8 +34,7 @@ No ProtNLM2 files or prediction-evidence folders were opened for this review.
 
 ### What is experimentally established in Drosophila (usable as transfer reference)
 - Monomeric sequence-specific DNA binding to YCAAGGYCR via the DBD plus the FTZ-F1 box
-  [PMID:1448096 "the FTZ-F1 box governs the recognition of the first three bases, while
-  the zinc finger region recognizes the remaining part of the binding sequence"].
+  [source: PMID:1448096 "the FTZ-F1 box governs the recognition of the first three bases, while the zinc finger region recognizes the remaining part of the binding sequence"].
 - Transcription activation through the F1RE [PMID:8164672]. betaFTZ-F1 also represses
   its own gene [PMID:7954827].
 - Ftz cofactor activity: AF-2/LXXLL interaction [PMID:11157757, PMID:11592991], a

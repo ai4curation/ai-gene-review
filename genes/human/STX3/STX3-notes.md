@@ -43,8 +43,7 @@ Horse STX3 inherits PTN000461349 and PTN000461524 annotations.
 - Apical plasma membrane t-SNARE of epithelia: localisation in human Caco-2
   cells and intestinal epithelium [PMID:11003604; PMID:9701566]; loss-of-function
   causes variant microvillus inclusion disease with subapical vesicle
-  accumulation [PMID:24726755 "STX3 is an apical receptor involved in membrane
-  fusion of apical vesicles in enterocytes."].
+  accumulation [source: PMID:24726755 "STX3 is an apical receptor involved in membrane fusion of apical vesicles in enterocytes."].
 - Needed for apical delivery of sucrase-isomaltase in Caco-2 [PMID:11003604].
 - Complex with Munc18-2 (STXBP2) at the apical membrane [PMID:9701566;
   PMID:10788461]; in neutrophils Munc18-2 interacts with STX3 on granules

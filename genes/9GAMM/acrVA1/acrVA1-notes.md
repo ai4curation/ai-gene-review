@@ -32,31 +32,31 @@ qualification.**
 What is established:
 
 - AcrVA1 is a broad-spectrum inhibitor of Cas12a cis-cleavage
-  [PMID:30936531 "AcrVA1 blocked dsDNA cleavage by all three Cas12a orthologs"].
+  [source: PMID:30936531 "AcrVA1 blocked dsDNA cleavage by all three Cas12a orthologs"].
 - It blocks dsDNA binding
-  [PMID:30936531 "revealing that AcrVAs abolished dsDNA binding"].
+  [source: PMID:30936531 "revealing that AcrVAs abolished dsDNA binding"].
 - Its distinctive mechanism is guide destruction, not occupancy
-  [PMID:30936531 "AcrVA1 is a multiple-turnover inhibitor that triggers cleavage of the target-recognition sequence of the Cas12a-bound guide RNA to irreversibly inactivate the Cas12a complex."],
-  [PMID:30936531 "we show that AcrVA1 triggers multiple turnover endoribonucleolytic cleavage of a Cas12a-bound crRNA to truncate the spacer sequence and permanently inactivate the complex"].
+  [source: PMID:30936531 "AcrVA1 is a multiple-turnover inhibitor that triggers cleavage of the target-recognition sequence of the Cas12a-bound guide RNA to irreversibly inactivate the Cas12a complex."],
+  [source: PMID:30936531 "we show that AcrVA1 triggers multiple turnover endoribonucleolytic cleavage of a Cas12a-bound crRNA to truncate the spacer sequence and permanently inactivate the complex"].
 - The chemistry is endonucleolytic and the cut positions are mapped
-  [PMID:30936531 "we mapped the scissile phosphates at positions five to eight within the crRNA spacer"],
-  [PMID:30936531 "The activity is that of an endoribonuclease where catalysis generates an intact 3’-fragment of the crRNA that is released by Cas12a after AcrVA1-triggered truncation"].
+  [source: PMID:30936531 "we mapped the scissile phosphates at positions five to eight within the crRNA spacer"],
+  [source: PMID:30936531 "The activity is that of an endoribonuclease where catalysis generates an intact 3’-fragment of the crRNA that is released by Cas12a after AcrVA1-triggered truncation"].
 - Catalysis is sub-stoichiometric, which is what makes it catalytic rather than
   stoichiometric and is the basis of the module's part-3 boundary
-  [PMID:30936531 "Thus, AcrVA1 activity is multiple-turnover where cleavage of a crRNA will permanently inactivate Cas12a-crRNA complexes through a mode of inhibition not previously observed for any anti-CRISPR protein."].
+  [source: PMID:30936531 "Thus, AcrVA1 activity is multiple-turnover where cleavage of a crRNA will permanently inactivate Cas12a-crRNA complexes through a mode of inhibition not previously observed for any anti-CRISPR protein."].
 - Structurally, AcrVA1 occupies the PAM-binding pocket
-  [PMID:31155345 "AcrVA1 is sandwiched between the recognition (REC) and nuclease (NUC) lobes of Cas12a and inserts into the binding pocket for the protospacer-adjacent motif (PAM), a short DNA sequence guiding Cas12a targeting."].
+  [source: PMID:31155345 "AcrVA1 is sandwiched between the recognition (REC) and nuclease (NUC) lobes of Cas12a and inserts into the binding pocket for the protospacer-adjacent motif (PAM), a short DNA sequence guiding Cas12a targeting."].
 
 **What is not established — the catalyst.** The activity requires both AcrVA1 and
 Cas12a-crRNA together; AcrVA1 alone does nothing to RNA
-[PMID:30936531 "AcrVA1 had no effect on the integrity of mature or pre-crRNA in the absence of Cas12a"],
+[source: PMID:30936531 "AcrVA1 had no effect on the integrity of mature or pre-crRNA in the absence of Cas12a"],
 and Knott et al. say explicitly that they could not assign the catalytic centre
-[PMID:30936531 "We demonstrated that the nuclease activity is entirely dependent on the presence of a Cas12a-crRNA complex and AcrVA1, but our data do not describe the identity of the component bearing the catalytic center for the observed nuclease activity. It is likely that AcrVA1 is an RNase, however we could not detect any RNase"].
+[source: PMID:30936531 "We demonstrated that the nuclease activity is entirely dependent on the presence of a Cas12a-crRNA complex and AcrVA1, but our data do not describe the identity of the component bearing the catalytic center for the observed nuclease activity. It is likely that AcrVA1 is an RNase, however we could not detect any RNase"].
 They also report that mutating either known Cas12a nuclease centre (RuvC, and the
 pre-crRNA processing nuclease) does not abolish the truncation, so the obvious alternative
 candidates are excluded without the AcrVA1 option being confirmed. The independent
 structural paper states the active reading without qualification
-[PMID:31155345 "AcrVA1 cleaves crRNA in a Cas12a-dependent manner, inactivating Cas12a-crRNA complexes."]
+[source: PMID:31155345 "AcrVA1 cleaves crRNA in a Cas12a-dependent manner, inactivating Cas12a-crRNA complexes."]
 but the abstract alone does not identify catalytic residues. The later publisher-highlight inspection recorded below reports a candidate helix-alpha2 active site; the earlier categorical absence claim is superseded.
 
 **Curation decision.** GO:0004521 RNA endonuclease activity is asserted, because two

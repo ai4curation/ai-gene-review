@@ -17,7 +17,7 @@ and FoxI/FiuI/PA0472/PA2468 variants) and PubMed MCP.
 
 Seed paper PMID:18086184: abstract only (not in PMC).
 
-[PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]; [PMID:18086184 "All five ECF sigma factors control the production of one TonB-dependent transducer"]. Other PA0149 hits in Europe PMC are transcriptomic or screening papers.
+[source: PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]; [source: PMID:18086184 "All five ECF sigma factors control the production of one TonB-dependent transducer"]. Other PA0149 hits in Europe PMC are transcriptomic or screening papers.
 
 ### Annotation decisions
 

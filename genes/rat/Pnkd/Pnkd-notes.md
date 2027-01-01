@@ -61,10 +61,10 @@ Exact sequence mapping: [Pnkd-bioinformatics/RESULTS.md](Pnkd-bioinformatics/RES
 **GOA changes.** None: the refreshed GOA carries the same two InterPro2GO (IPR017782) IEA rows, GO:0004416 hydroxyacylglutathione hydrolase activity and GO:0051596 methylglyoxal catabolic process. No new or retired rows.
 
 **Row audit.** Actions unchanged.
-- GO:0004416 stays `MARK_AS_OVER_ANNOTATED`: the overshoot is a physiological glyoxalase-II assignment from domain homology. Human PNKD-L hydrolyses S-D-lactoylglutathione only weakly [PMID:21487022 "PNKD-L has extremely low but consistent SLG hydrolysis activity"] and fails HAGH complementation [PMID:21487022 "introduction of a human PNKD-L transgene into the same null background shows no rescue of SLG metabolism"]. Added the Falcon statement that PNKD "must not be annotated as an established hydroxyacylglutathione hydrolase solely from domain homology".
+- GO:0004416 stays `MARK_AS_OVER_ANNOTATED`: the overshoot is a physiological glyoxalase-II assignment from domain homology. Human PNKD-L hydrolyses S-D-lactoylglutathione only weakly [source: PMID:21487022 "PNKD-L has extremely low but consistent SLG hydrolysis activity"] and fails HAGH complementation [source: PMID:21487022 "introduction of a human PNKD-L transgene into the same null background shows no rescue of SLG metabolism"]. Added the Falcon statement that PNKD "must not be annotated as an established hydroxyacylglutathione hydrolase solely from domain homology".
 - GO:0051596 stays `UNDECIDED`; added the Falcon statement that PNKD "is not established as a canonical methylglyoxal-detoxifying glyoxalase II".
 
-**core_functions left empty (decision).** No molecular function is established for PNKD: the physiological substrate of the MBL-fold domain is unknown and the only measured hydrolysis is weak. The best-supported gene-level role, RIM1/RIM2 interaction and suppression of synaptic vesicle exocytosis [PMID:25730884 "PNKD interacts with synaptic active zone proteins Rab3-interacting molecule (RIM)1 and RIM2, localizes to synapses, and modulates neurotransmitter release"], was shown with defined neuronal PNKD isoforms. This product (B4F7D2, 369 aa) lacks reference residues 80-118 (most of the predicted helical transmembrane segment, 6/19 mapped) and has a divergent C-terminus (Pnkd-bioinformatics/RESULTS.md). Transferring that role to it would be an inference about an isoform nobody has assayed, so the "No core functions defined" warning is left.
+**core_functions left empty (decision).** No molecular function is established for PNKD: the physiological substrate of the MBL-fold domain is unknown and the only measured hydrolysis is weak. The best-supported gene-level role, RIM1/RIM2 interaction and suppression of synaptic vesicle exocytosis [source: PMID:25730884 "PNKD interacts with synaptic active zone proteins Rab3-interacting molecule (RIM)1 and RIM2, localizes to synapses, and modulates neurotransmitter release"], was shown with defined neuronal PNKD isoforms. This product (B4F7D2, 369 aa) lacks reference residues 80-118 (most of the predicted helical transmembrane segment, 6/19 mapped) and has a divergent C-terminus (Pnkd-bioinformatics/RESULTS.md). Transferring that role to it would be an inference about an isoform nobody has assayed, so the "No core functions defined" warning is left.
 
 **Open question.** Is B4F7D2 an expressed isoform, and does it keep RIM binding without the membrane anchor?
 
@@ -100,15 +100,11 @@ Rat B4F7D2 has no IBA rows at all in GOA.
 
 **Row decisions.**
 - GO:0004416 → MODIFY to GO:0016790, following the PAINT placement and the biochemistry
-  [PMID:21487022 "We show that PNKD-L recognizes the same substrate in this pathway (SLG), but catalyzes
-  the same reaction as HAGH at a very low level"].
-- GO:0051596 → REMOVE (was UNDECIDED). PNKD-L fails HAGH complementation [PMID:21487022 "further
-  supporting the idea that PNKD-L does not use SLG as an in vivo substrate"], and PAINT propagated
+  [source: PMID:21487022 "We show that PNKD-L recognizes the same substrate in this pathway (SLG), but catalyzes the same reaction as HAGH at a very low level"].
+- GO:0051596 → REMOVE (was UNDECIDED). PNKD-L fails HAGH complementation [source: PMID:21487022 "further supporting the idea that PNKD-L does not use SLG as an in vivo substrate"], and PAINT propagated
   no glyoxalase process term to the PNKD subfamily.
 
-**Not added.** Mitochondrion: the PNKD clade IBD rests on Ghezzi 2009 [PMID:19124534 "both MR-1L and
-MR-1S isoforms are mitochondrial proteins"], directly contradicted for PNKD-L by Shen 2011 [PMID:21487022
-"no co-localization with mitochondria was found"]; left as a suggested question. Negative regulation of
+**Not added.** Mitochondrion: the PNKD clade IBD rests on Ghezzi 2009 [source: PMID:19124534 "both MR-1L and MR-1S isoforms are mitochondrial proteins"], directly contradicted for PNKD-L by Shen 2011 [source: PMID:21487022 "no co-localization with mitochondria was found"]; left as a suggested question. Negative regulation of
 synaptic vesicle exocytosis (GO:0046929): shown for PNKD-L (PMID:25730884; the co-IP antibody was raised
 to the C-terminal peptide that B4F7D2 lacks). Not transferred to this splice product with an altered C-terminus.
 

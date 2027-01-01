@@ -7,11 +7,10 @@ the reviewer from the cached publications in `publications/` and the UniProt rec
 ## Identity and domain architecture
 
 - Rat Prkcz encodes protein kinase C zeta (PKCzeta), an atypical PKC (aPKC) of the AGC
-  Ser/Thr kinase family [UniProt P09217: "Belongs to the protein kinase superfamily. AGC
-  Ser/Thr protein kinase family. PKC subfamily."].
+  Ser/Thr kinase family [source: file:rat/Prkcz/Prkcz-uniprot.txt "Belongs to the protein kinase superfamily. AGC Ser/Thr protein kinase family. PKC subfamily."] (UniProt P09217).
 - Domains: N-terminal PB1 domain (15-98), a single atypical C1 domain (130-180) that does
   not bind DAG, the kinase domain (252-518) and the AGC-kinase C-terminal tail (519-590)
-  [UniProt FT lines; "The C1 domain does not bind the diacylglycerol (DAG)." PMID:9177193].
+  [source: file:rat/Prkcz/Prkcz-uniprot.txt "The C1 domain does not bind the diacylglycerol (DAG)."] (UniProt FT lines) (PMID:9177193).
 - Activity regulation: aPKCs "are not regulated by diacylglycerol, phosphatidylserine,
   phorbol esters or calcium ions"; full activation requires phosphorylation at Thr-410
   (activation loop) and Thr-560 (turn motif) [UniProt ACTIVITY REGULATION]. PDK1

@@ -9,11 +9,9 @@ the PMC full text (PMC92747) online, but quotes below are from the cached abstra
 
 ### Literature
 
-- PMID:11282583 (Kim and Sundin 2001). PAO1 phr cloned and [PMID:11282583 "shown to complement a
-  known phr mutation following expression in Escherichia coli SY2"] (SY2 is a phr uvrA recA
+- PMID:11282583 (Kim and Sundin 2001). PAO1 phr cloned and [source: PMID:11282583 "shown to complement a known phr mutation following expression in Escherichia coli SY2"] (SY2 is a phr uvrA recA
   triple mutant, per the strain table in the full text). PAO1 phr insertion mutants lose up to
-  19-fold UV-B survival [PMID:11282583 "followed by a recovery period under photoreactivating
-  conditions"]; complementation restores survival.
+  19-fold UV-B survival [source: PMID:11282583 "followed by a recovery period under photoreactivating conditions"]; complementation restores survival.
 - So the gene has genetic evidence for photoreactivation (complementing a photolyase-deficient
   E. coli and light-dependent UV survival) and family evidence (class I CPD photolyase; Pfam
   DNA_photolyase plus FAD_binding_7; PROSITE DNA photolyase class 1 signatures). No purified

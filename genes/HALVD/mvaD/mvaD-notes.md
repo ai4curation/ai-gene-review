@@ -22,36 +22,23 @@ that paper with ECO:0000269. No genetic (knockout) study of HVO_1412 was found.
 
 - HVO_1412 is phosphomevalonate decarboxylase (PMD; EC 4.1.1.99; RHEA:40955):
   (R)-5-phosphomevalonate + ATP = isopentenyl phosphate + ADP + CO2 + phosphate.
-  [PMID:24375100 "It catalyzes the synthesis of isopentenyl phosphate from mevalonate
-  monophosphate, a reaction that has been proposed but never demonstrated by direct
-  experimental proof, which is provided in this account."]
+  [source: PMID:24375100 "It catalyzes the synthesis of isopentenyl phosphate from mevalonate monophosphate, a reaction that has been proposed but never demonstrated by direct experimental proof, which is provided in this account."]
 - Substrate is the 5-monophosphate, not the 5-diphosphate: strong inhibition by
   6-fluoromevalonate 5-phosphate, negligible by 6-fluoromevalonate 5-diphosphate.
-  [PMID:24375100 "exhibits strong inhibition by 6-fluoromevalonate monophosphate but negligible
-  inhibition by 6-fluoromevalonate diphosphate (a potent inhibitor of the classical mevalonate
-  pathway), reinforcing its selectivity for monophosphorylated ligands."]
+  [source: PMID:24375100 "exhibits strong inhibition by 6-fluoromevalonate monophosphate but negligible inhibition by 6-fluoromevalonate diphosphate (a potent inhibitor of the classical mevalonate pathway), reinforcing its selectivity for monophosphorylated ligands."]
 - ATP-dependent: Km ATP 289 uM; Km (R)-MVAP 75 uM; kcat 3.5 s-1; pH optimum ~7.5 (UniProt
   D4GXZ3, ECO:0000269 PubMed:24375100).
 - Mechanism (by analogy, not shown for this enzyme): ATP phosphorylates the C3 hydroxyl, then
-  the 3-phosphate leaves with decarboxylation of C1. [PMID:24375100 "Inhibition by the
-  fluorinated analog also suggests that the PMD utilizes a reaction mechanism similar to that
-  demonstrated for the classical MVA pathway decarboxylase."] The two-step mechanism of the
+  the 3-phosphate leaves with decarboxylation of C1. [source: PMID:24375100 "Inhibition by the fluorinated analog also suggests that the PMD utilizes a reaction mechanism similar to that demonstrated for the classical MVA pathway decarboxylase."] The two-step mechanism of the
   related R. castenholzii enzyme (MMD/MPD) was shown by its activity on mevalonate
-  3,5-bisphosphate [PMID:28004831 "we show that MMD from Roseiflexus castenholzii can accept its
-  intermediate, mevalonate 3,5-bisphosphate, and carry out the second step of its dual function
-  independently of the first step."]
-- Downstream partner: isopentenyl phosphate kinase HVO_2762 [PMID:24375100 "one enzyme is an
-  isopentenyl phosphate kinase that forms isopentenyl diphosphate (in a reaction analogous to that
-  of Methanococcus jannaschii MJ0044)"].
+  3,5-bisphosphate [source: PMID:28004831 "we show that MMD from Roseiflexus castenholzii can accept its intermediate, mevalonate 3,5-bisphosphate, and carry out the second step of its dual function independently of the first step."]
+- Downstream partner: isopentenyl phosphate kinase HVO_2762 [source: PMID:24375100 "one enzyme is an isopentenyl phosphate kinase that forms isopentenyl diphosphate (in a reaction analogous to that of Methanococcus jannaschii MJ0044)"].
 
 ### Phylogeny and family context
 
 - Haloarchaeal MDD-annotated proteins cluster with the Chloroflexi MPD and carry MPD-like active
-  sites [PMID:24327557 "archaeal MDDs from Haloarchaea and Thermoplasmata contain MPD-like active
-  site residues associated with MVAP (3) binding and turnover and their protein sequences cluster
-  with the MPD from Chloroflexi (Table 4)"]. Haloarchaea encode IPK but no PMK
-  [PMID:24327557 "the two archaeal classes that also encode an IPK but no PMK, the Haloarchaea
-  and Thermoplasmata classes"].
+  sites [source: PMID:24327557 "archaeal MDDs from Haloarchaea and Thermoplasmata contain MPD-like active site residues associated with MVAP (3) binding and turnover and their protein sequences cluster with the MPD from Chloroflexi (Table 4)"]. Haloarchaea encode IPK but no PMK
+  [source: PMID:24327557 "the two archaeal classes that also encode an IPK but no PMK, the Haloarchaea and Thermoplasmata classes"].
 - PANTHER PTHR10977:SF3 member by HMM. Not a leaf of the PANTHER 19 tree. Its UniRef50
   cluster-mate Halobacterium salinarum VNG_0593G (Q9HRQ4) sits in node PTN004212759 with
   Chloroflexus aurantiacus A9WEU8, outside the PAINT IBD node PTN000104601
@@ -59,9 +46,7 @@ that paper with ECO:0000269. No genetic (knockout) study of HVO_1412 was found.
 - Q9HRQ4 (unreviewed, H. salinarum) is named "Diphosphomevalonate decarboxylase (EC 4.1.1.33)" and
   carries GO:0004163 IEA via IPR029765 + UniRule UR001995844 + EC 4.1.1.33. Given that it shares a
   UniRef50 cluster with the biochemically confirmed H. volcanii PMD, this is a probable
-  misannotation (PMD vs DMD), consistent with [PMID:38674651 "haloarchaea-type
-  phosphomevalonate decarboxylase (PMD) and eukaryote-type diphosphomevalonate decarboxylase
-  (DMD) are often misannotated in the automated annotation workflow"]. Not this gene; reported to
+  misannotation (PMD vs DMD), consistent with [source: PMID:38674651 "haloarchaea-type phosphomevalonate decarboxylase (PMD) and eukaryote-type diphosphomevalonate decarboxylase (DMD) are often misannotated in the automated annotation workflow"]. Not this gene; reported to
   the coordinator, not recorded as a source defect here.
 
 ### Annotation decisions

@@ -17,14 +17,14 @@ UniProt record, Reactome entries, and the human DNMT3L review for cross-species 
 ### What is experimentally established in mouse (vs inferred)
 
 Established with mouse protein or mouse genetics:
-- No catalytic activity; catalytic motifs lost [PMID:11719692 "The key catalytic motifs characteristic of DNA cytosine methyltransferases have been lost from Dnmt3L"].
+- No catalytic activity; catalytic motifs lost [source: PMID:11719692 "The key catalytic motifs characteristic of DNA cytosine methyltransferases have been lost from Dnmt3L"].
 - Activates Dnmt3a/Dnmt3b by binding their catalytic domains via its C-terminal domain; about 15-fold
-  stimulation; acts as a substrate exchange factor [PMID:15671018 "Dnmt3L stimulates the catalytic activity of the Dnmt3A and Dnmt3B enzymes by directly binding to their respective catalytic domains via its own C-terminal domain"]. UniProt cites this paper as ECO:0000269 for Q9CWR8.
+  stimulation; acts as a substrate exchange factor [source: PMID:15671018 "Dnmt3L stimulates the catalytic activity of the Dnmt3A and Dnmt3B enzymes by directly binding to their respective catalytic domains via its own C-terminal domain"]. UniProt cites this paper as ECO:0000269 for Q9CWR8.
 - Endogenous tagged Dnmt3L co-purifies with DNMT3A2, DNMT3B and the four core histones in ES cells
   [PMID:17687327]; Dnmt3L co-purifies with Dnmt3a/3b from ES cells [PMID:17938196].
 - Maternal imprint establishment in oocytes [PMID:11719692, PMID:11934864, PMID:16920095, PMID:22723905].
 - De novo methylation and silencing of LTR and non-LTR retrotransposons in perinatal prospermatogonia
-  [PMID:15318244 "Deletion of the Dnmt3L gene prevented the de novo methylation of both long-terminal-repeat (LTR) and non-LTR retrotransposons"];
+  [source: PMID:15318244 "Deletion of the Dnmt3L gene prevented the de novo methylation of both long-terminal-repeat (LTR) and non-LTR retrotransposons"];
   corroborated by RNA-seq [PMID:25503965]. Co-purifies with SPOCD1 in fetal testis (piRNA pathway) [PMID:32674113].
 - ESC roles: gene-body methylation (positive), protection of bivalent promoters via EZH2/PRC2
   (negative), ESC-to-PGC differentiation via Rhox5 [PMID:24074865].

@@ -72,9 +72,7 @@ From `MAL33-uniprot.txt`:
   activator supplied in trans. The defective mal33p (in YPH500, isogenic to S288C) is
   **71.2% identical** to the functional Mal63p (and mal13p 70.7%). The maltose-non-inducible
   phenotype of YPH500 is complemented by a plasmid copy of MAL63, confirming the defect is a
-  lack of functional MAL-activator [web literature: Naumov/Charron/Michels MAL-locus work;
-  Novak et al. "Intracellular maltose is sufficient to induce MAL gene expression" PMC126750;
-  bioRxiv 2025 MAL33 allelic variation review-of-record for the "nonfunctional in S288C" claim].
+  lack of functional MAL-activator [source: file:yeast/MAL33/MAL33-deep-research-falcon.md "Intracellular maltose is sufficient to induce MAL gene expression"] (PMC126750; bioRxiv 2025 MAL33 allelic variation review-of-record for the) [web literature: Naumov/Charron/Michels MAL-locus work; Novak et al; not in our copy: nonfunctional in S288C] (claim).
 - **The direct DNA targets and DNA-binding site(s) of MAL33 in vivo** — never mapped for
   MAL33. For the functional activator, the MAL UAS and Mal63p binding sites were mapped
   [PMID:2192262, identification of the MAL UAS and Mal63 binding sites] — but that is Mal63p.

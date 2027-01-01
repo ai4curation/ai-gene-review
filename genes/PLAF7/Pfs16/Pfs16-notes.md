@@ -17,34 +17,24 @@ full-text Pfs16 mosquito-midgut papers.
 - UniProt has Pfam `PF09716`/`ETRAMP`; there is no `DR   PANTHER` line in the
   fetched 2026-11-29 record.
 - Bruce et al. first placed the protein at the gametocyte PVM by monoclonal
-  antibodies, purified PVMs and immuno-EM [PMID:7935618, "Purification of
-  parasitophorous vacuole membranes from mature and immature gametocytes and
-  immunoelectron microscopy on gametocytes during gametogenesis have allowed us
-  to locate Pfs16 to the parasitophorous vacuole membrane."].
+  antibodies, purified PVMs and immuno-EM [source: PMID:7935618 "Purification of parasitophorous vacuole membranes from mature and immature gametocytes and immunoelectron microscopy on gametocytes during gametogenesis have allowed us to locate Pfs16 to the parasitophorous vacuole membrane."].
 - Baker et al. independently saw Pfs16 in the outer membrane region of
   gametocytes, specifically on the PVM, and also in PVM whorls and membranes
-  around cytosomes/food vacuoles [PMID:8159458, "The antigen was present too on
-  the membrane surrounding cytosomes and the resulting food vacuoles in the
-  parasite cytoplasm."].
+  around cytosomes/food vacuoles [source: PMID:8159458 "The antigen was present too on the membrane surrounding cytosomes and the resulting food vacuoles in the parasite cytoplasm."].
 - Lanfrancotti et al. showed that Pfs16 and Pfpeg3/mdv1 co-localize in the PVM
   of stage II gametocytes and in PVM-derived circular-cleft whorls and
-  gametocyte food-vacuole membranes [PMID:17367781, "Pfs16 and Pfpeg3/mdv1
-  proteins co-localise in the parasitophorous vacuole membrane and in all
-  derived membranous structures"].
+  gametocyte food-vacuole membranes [source: PMID:17367781 "Pfs16 and Pfpeg3/mdv1 proteins co-localise in the parasitophorous vacuole membrane and in all derived membranous structures"].
 
 ## Sexual development and mosquito transmission
 
 - Dechering et al. found Pfs16 expression immediately after invasion in
   sexually committed ring stages; this made it the earliest P. falciparum sexual
-  differentiation marker described at that time [PMID:9364968, "the expression
-  of pfs16 is induced immediately following the invasion of a red blood cell in
-  sexually committed ring stage parasites"].
+  differentiation marker described at that time [source: PMID:9364968 "the expression of pfs16 is induced immediately following the invasion of a red blood cell in sexually committed ring stage parasites"].
 - Kongkasuriyachai et al. disrupted the Pfs16 coding sequence. The disruption
   eliminated full-length transcript and the PVM-localized 16 kDa protein, left a
   truncated 14 kDa Pfs16-reactive protein in an unidentified double-membrane
   compartment, reduced gametocyte production, and gave a preliminary male
-  exflagellation defect [PMID:14698439, "Preliminary observation also suggested
-  impaired ability of male gametocytes to exflagellate in vitro."].
+  exflagellation defect [source: PMID:14698439 "Preliminary observation also suggested impaired ability of male gametocytes to exflagellate in vitro."].
 - UniProt curates Pfs16 as involved in male gametogenesis and required for
   exflagellation, but the exflagellation phenotype is real enough to record as
   an open lead rather than enough to keep `GO:0048232 male gamete generation`:
@@ -52,21 +42,16 @@ full-text Pfs16 mosquito-midgut papers.
   the few gametocytes that did form were described as normal by the abstract,
   the 16ko clones retained a truncated Pfs16-reactive protein, and the authors
   concluded that Pfs16 may be required for optimal sexual-stage output rather
-  than being essential for sexual development [PMID:14698439, "Pfs16 does not
-  appear to be essential for sexual development, instead may be required for
-  optimal production of sexual parasites."].
+  than being essential for sexual development [source: PMID:14698439 "Pfs16 does not appear to be essential for sexual development, instead may be required for optimal production of sexual parasites."].
 - Niu et al. found recombinant Pfs16 in a screen for sexual-stage P. falciparum
   proteins that bind the blood-fed mosquito midgut and showed that anti-Pfs16
   polyclonal antibody inhibits P. falciparum transmission to A. gambiae
-  [PMID:34262880, "anti-Pfs16 polyclonal antibody significantly inhibited P.
-  falciparum transmission to Anopheles gambiae."].
+  [source: PMID:34262880 "anti-Pfs16 polyclonal antibody significantly inhibited P. falciparum transmission to Anopheles gambiae."].
 - Ramelow et al. confirmed endogenous Pfs16 in the insoluble membrane fraction,
   localized recombinant Pfs16 binding to the mosquito midgut epithelium, showed
   that added recombinant Pfs16 reduces midgut caspase 3/7 activity, and showed
   that anti-Pfs16 antibody both raises caspase activity in P. falciparum-infected
-  blood-fed mosquitoes and reduces oocyst burden [PMID:37196765, "Further
-  analysis revealed that Pfs16 reduced the activity of mosquito midgut caspase
-  3/7, a key enzyme in the mosquito Jun-N-terminal kinase immune pathway."].
+  blood-fed mosquitoes and reduces oocyst burden [source: PMID:37196765 "Further analysis revealed that Pfs16 reduced the activity of mosquito midgut caspase 3/7, a key enzyme in the mosquito Jun-N-terminal kinase immune pathway."].
 - Ramelow et al. proposed that Pfs16 reaches the mosquito midgut epithelium in
   shed PVM remains, but they presented that route as plausible based on the
   known PVM-whorl biology and a summary model rather than by directly following
@@ -84,9 +69,7 @@ Deligianni et al. directly tested the syntenic P. berghei locus
 peptide, single TM segment and charged C-terminus but have low overall sequence
 identity. PBANKA_1003900:mCherry was detected in gametocytes, and deletion did
 not alter sexual development or ookinete formation but did reduce oocyst counts
-[PMID:29307698, "The P. berghei gene PBANKA_1003900 is syntenic with pfs16. The
-encoded proteins have a similar domain structure but the overall protein
-similarity is low."].
+[source: PMID:29307698 "The P. berghei gene PBANKA_1003900 is syntenic with pfs16. The encoded proteins have a similar domain structure but the overall protein similarity is low."].
 
 The later Pfs16 mosquito-midgut work makes this phenotype tantalizing: both
 Pfs16 and Pbg16 can affect the mosquito oocyst stage, but the Pbg16 knockout is

@@ -13,7 +13,7 @@
   cell septum and cell tip from Aspergillus nidulans CsmA.
 - Banks et al. made individual H99 chitin synthase deletion mutants and report
   deleting more than 98 percent of `CHS5`
-  [PMID:16278457, "greater than 98% of CHS5"]. The PMID cache is abstract-only
+  [source: PMID:16278457 "greater than 98% of CHS5"]. The PMID cache is abstract-only
   because the fetcher hit a publisher-restricted PMC path; the ASM PDF was
   consulted for the CHS5-specific Fig. 8 result that `chs4` and `chs5` strains
   had about half as much chitin as wild type.
@@ -38,8 +38,7 @@
   yeast rather than as a cylindrical hypha.
 - Rodrigues et al. reused the Banks individual `chs1-8` deletion strains to
   assay capsule, extracellular vesicle, and chitinase phenotypes
-  [PMID:32743128, "Strains chs4Δ and chs5Δ produced significantly more vesicles
-  than WT cells"]. They measured capsule size by India ink and ImageJ separately
+  [source: PMID:32743128 "Strains chs4Δ and chs5Δ produced significantly more vesicles than WT cells"]. They measured capsule size by India ink and ImageJ separately
   from GXM polysaccharide diameter by dynamic light scattering: all eight
   `chsΔ` mutants, including `chs5Δ`, had significantly smaller capsules in
   Fig. 3A, while soluble GXM polysaccharide diameter was increased in `chs5Δ`
@@ -48,7 +47,6 @@
   vesicle or capsule GO term.
 - Pianalto et al. measured wall-biosynthetic transcription after caspofungin and
   found that CHS5 was one of the genes repressed rather than induced by the drug
-  [PMID:31266771, "CHS5, CHS6, CDA2, and CDA3 all displayed decreased
-  expression during caspofungin treatment"]. This connects CHS5 to the
+  [source: PMID:31266771 "CHS5, CHS6, CDA2, and CDA3 all displayed decreased expression during caspofungin treatment"]. This connects CHS5 to the
   echinocandin stress response but does not by itself show a new
   stress-specific molecular function.

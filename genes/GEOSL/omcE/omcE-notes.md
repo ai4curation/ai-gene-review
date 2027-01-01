@@ -38,27 +38,27 @@ IBA from it** — consistent with the empty GOA.
 ### Identity and structure
 - OmcE was found alongside OmcS among proteins sheared from the cell surface, at about
   30 kDa, and predicted then to be a tetraheme outer-membrane cytochrome
-  [PMID:16332857 "The other abundant c-type cytochrome sheared from the outer surface of G. sulfurreducens, designated OmcE, has a molecular mass of ca. 30 kDa and is predicted to be an outer membrane tetraheme c-type cytochrome."].
+  [source: PMID:16332857 "The other abundant c-type cytochrome sheared from the outer surface of G. sulfurreducens, designated OmcE, has a molecular mass of ca. 30 kDa and is predicted to be an outer membrane tetraheme c-type cytochrome."].
 - The 2022 cryo-EM structure showed OmcE is a second, thinner filament
-  [PMID:35798889 "Here we report that G. sulfurreducens also produces a second, thinner appendage comprised of cytochrome OmcE subunits and solve its structure using cryo-electron microscopy at ~4.3 Å resolution."],
+  [source: PMID:35798889 "Here we report that G. sulfurreducens also produces a second, thinner appendage comprised of cytochrome OmcE subunits and solve its structure using cryo-electron microscopy at ~4.3 Å resolution."],
   about 40 Å across versus about 50 Å for OmcS.
 - The convergence result is the interesting one: OmcE and OmcS share no sequence or
   backbone similarity, yet their polymerised heme arrangements match, including a heme in
   one subunit coordinated by a histidine from the next
-  [PMID:35798889 "Although OmcE and OmcS subunits have no overall sequence or structural similarities, upon polymerization both form filaments that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits."].
+  [source: PMID:35798889 "Although OmcE and OmcS subunits have no overall sequence or structural similarities, upon polymerization both form filaments that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits."].
   The authors call that cross-subunit coordination unique among c-type cytochrome
   structures solved to date, and generalise it into a proposal that conductive bacterial
   appendages form a class defined by heme packing rather than homology
-  [PMID:35798889 "We propose that there is a broad class of conductive bacterial appendages with conserved haem packing (rather than sequence homology) that enable long-distance electron transport to chemicals or other microbial cells."].
+  [source: PMID:35798889 "We propose that there is a broad class of conductive bacterial appendages with conserved haem packing (rather than sequence homology) that enable long-distance electron transport to chemicals or other microbial cells."].
 - **Caveat that must not be dropped:** the filaments were enriched from *omcS-mutant*
   strains, not from wild type
-  [PMID:35798889 "We constructed G. sulfurreducens strains containing three different omcS mutations, that were intended to alter the electronic structure of heme chains within OmcS, but a serendipitous outcome was that these omcS mutations resulted in an enrichment of extracellular OmcE filaments."],
+  [source: PMID:35798889 "We constructed G. sulfurreducens strains containing three different omcS mutations, that were intended to alter the electronic structure of heme chains within OmcS, but a serendipitous outcome was that these omcS mutations resulted in an enrichment of extracellular OmcE filaments."],
   and the authors read this as compensation
-  [PMID:35798889 "This suggested to us that cells were compensating for a partial or complete loss of function in OmcS by expressing a different cytochrome filament"].
+  [source: PMID:35798889 "This suggested to us that cells were compensating for a partial or complete loss of function in OmcS by expressing a different cytochrome filament"].
   So OmcE demonstrably polymerises, but how much filament a wild-type cell makes, and
   whether that matters physiologically, is open.
 - Extra surface densities are **hypothesised** to be glycans, not demonstrated
-  [PMID:35798889 "Unlike OmcS, OmcE filaments have readily apparent multiple additional densities on the filament surface due to post-translational modifications, which we hypothesize are glycosylations"],
+  [source: PMID:35798889 "Unlike OmcS, OmcE filaments have readily apparent multiple additional densities on the filament surface due to post-translational modifications, which we hypothesize are glycosylations"],
   with candidate sites S83, N86, N87, N132, T184 and a 17-gene glycosyltransferase cluster
   downstream of omcE. Note that the sequence contains **no N-X-S/T sequon at all**, so any
   N-linked modification would be non-canonical; S83 and T184 would be O-linked. No
@@ -67,20 +67,20 @@ IBA from it** — consistent with the empty GOA.
 ### Function
 - Deleting omcE abolishes Fe(III) oxide reduction while leaving soluble acceptors intact,
   and complementation restores it
-  [PMID:16332857 "When either omcS or omcE was deleted, G. sulfurreducens could no longer reduce Fe(III) oxide but could still reduce soluble electron acceptors, including Fe(III) citrate."],
-  [PMID:16332857 "Expressing omcS or omcE in trans restored the capacity for Fe(III) oxide reduction."].
+  [source: PMID:16332857 "When either omcS or omcE was deleted, G. sulfurreducens could no longer reduce Fe(III) oxide but could still reduce soluble electron acceptors, including Fe(III) citrate."],
+  [source: PMID:16332857 "Expressing omcS or omcE in trans restored the capacity for Fe(III) oxide reduction."].
 - The phenotype is specific to insoluble iron. Deleting omcE does **not** affect current
   production on an anode
-  [PMID:19461962 "Deletion of omcS, omcB, or omcE had no impact on maximum current production (Table 4)."],
+  [source: PMID:19461962 "Deletion of omcS, omcB, or omcE had no impact on maximum current production (Table 4)."],
   and a later systematic comparison found the same split
-  [PMID:37881251 "Deletion of omcE also impaired bacterial ability to reduce ferrihydrite, but its impacts on the ability for anode reduction and the co-culture of G. metallireducens-G. sulfurreducens were minimal."].
+  [source: PMID:37881251 "Deletion of omcE also impaired bacterial ability to reduce ferrihydrite, but its impacts on the ability for anode reduction and the co-culture of G. metallireducens-G. sulfurreducens were minimal."].
   So of the three nanowire cytochromes, OmcZ owns the electrode, OmcS owns Fe(III) oxide
   and DIET, and OmcE is Fe(III)-oxide-specific and dispensable elsewhere.
 - OmcE is the specific binding partner for the artificial mediator resorufin: the redox
   shift seen in biofilms disappears in an omcE mutant but not in omcS or omcZ mutants
-  [PMID:39278116 "this shift was attenuated by the mutation of outer-membrane cytochrome gene omcE but not by omcS and omcZ mutation, indicating that RR specifically interacted with OmcE"],
+  [source: PMID:39278116 "this shift was attenuated by the mutation of outer-membrane cytochrome gene omcE but not by omcS and omcZ mutation, indicating that RR specifically interacted with OmcE"],
   and heterologously expressed OmcE monomers bind resorufin with Kd 720 nM
-  [PMID:39278116 "By using heterologously expressed OmcE monomers in Escherichia coli, it was found that RR bonded with OmcE monomers with a moderate intensity (dissociation constant of 720 nM)"],
+  [source: PMID:39278116 "By using heterologously expressed OmcE monomers in Escherichia coli, it was found that RR bonded with OmcE monomers with a moderate intensity (dissociation constant of 720 nM)"],
   apparently at heme II.
 
 ### What has *not* been measured

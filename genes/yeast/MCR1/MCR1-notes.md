@@ -17,29 +17,20 @@
 - PMID:8001120 is the primary MCR1 paper and is abstract-only in the cache. It reports
   that `MCR1` encodes two mitochondrial NADH-cytochrome b5 reductase isoforms, one
   outer-membrane anchored and one released into the intermembrane space:
-  [PMID:8001120, "The S. cerevisiae gene MCR1 encodes two mitochondrial isoforms of
-  NADH-cytochrome b5 reductase."].
+  [source: PMID:8001120 "The S. cerevisiae gene MCR1 encodes two mitochondrial isoforms of NADH-cytochrome b5 reductase."].
 - PMID:18279676, also abstract-only, revisited the biogenesis of the outer-membrane
   form. The IMS form uses the TOM complex, while the outer-membrane form inserts by a
-  TOM-independent route: [PMID:18279676, "while the IMS form crosses the outer membrane
-  via the translocase of the outer mitochondrial membrane (TOM) complex, the other form
-  is integrated into the outer membrane by a process that does not require any of the
-  known import components at the outer membrane"].
+  TOM-independent route: [source: PMID:18279676 "while the IMS form crosses the outer membrane via the translocase of the outer mitochondrial membrane (TOM) complex, the other form is integrated into the outer membrane by a process that does not require any of the known import components at the outer membrane"].
 - PMID:10622712 is abstract-only and supports retention of the
   ergosterol-biosynthesis annotation, but the abstract frames the CYP51
   reconstitution as a microsomal cytochrome b5/NADH-cytochrome b5 reductase
   system rather than distinguishing mitochondrial Mcr1 from the ER-localized
-  paralog Cbr1: [PMID:10622712, "fungal CYP51 mediated sterol
-  14alpha-demethylation can be wholly and efficiently supported by the
-  cytochrome b5/NADH cytochrome b5 reductase electron transport system"].
+  paralog Cbr1: [source: PMID:10622712 "fungal CYP51 mediated sterol 14alpha-demethylation can be wholly and efficiently supported by the cytochrome b5/NADH cytochrome b5 reductase electron transport system"].
 - PMID:11420140 is abstract-only and supports the oxidative-stress row through
   D-erythroascorbyl free-radical reduction. The `mcr1` disruptant lost almost all
   NADH-D-erythroascorbyl free-radical reductase activity and became hypersensitive to
   hydrogen peroxide and menadione, while multicopy `MCR1` increased the reductase
-  activity and D-erythroascorbate level: [PMID:11420140, "the mitochondrial
-  NADH-cytochrome b(5) reductase functions as NADH-D-erythroascorbyl free radical
-  reductase and plays an important role in the response to oxidative damage in S.
-  cerevisiae"].
+  activity and D-erythroascorbate level: [source: PMID:11420140 "the mitochondrial NADH-cytochrome b(5) reductase functions as NADH-D-erythroascorbyl free radical reductase and plays an important role in the response to oxidative damage in S. cerevisiae"].
 - PMID:27694803 is full-text and mainly establishes Cbr1, not Mcr1, as the physiological
   NADH-dependent Dph3 reductase. Mcr1 can reduce Dph3 in vitro more slowly, but `mcr1`
   deletion alone did not produce the killer-toxin phenotype and only enhanced the

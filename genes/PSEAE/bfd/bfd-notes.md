@@ -9,8 +9,8 @@ cached; their findings are taken from the curated Swiss-Prot record (ECO:0000269
 
 ### Literature
 
-- Bfd is a 73-residue [2Fe-2S] protein [PMID:17915950 "Biochemical and spectroscopic investigations demonstrated that the bfd gene encodes a 73-amino acid protein (pa-Bfd) that incorporates a [2Fe-2S]2+/+ center"].
-- Electron transfer from Bfd to heme oxygenase is sluggish, so FPR, not Bfd, is the HemO partner [PMID:17915950 "In comparison, electron transfer from pa-Bfd to pa-HO is sluggish"].
+- Bfd is a 73-residue [2Fe-2S] protein [source: PMID:17915950 "Biochemical and spectroscopic investigations demonstrated that the bfd gene encodes a 73-amino acid protein (pa-Bfd) that incorporates a [2Fe-2S]2+/+ center"].
+- Electron transfer from Bfd to heme oxygenase is sluggish, so FPR, not Bfd, is the HemO partner [source: PMID:17915950 "In comparison, electron transfer from pa-Bfd to pa-HO is sluggish"].
 - Bfd binds bacterioferritin BfrB (up to 12 per 24-mer) and is required for mobilizing Fe from the
   BfrB core; mobilization needs the [2Fe-2S] cluster (UniProt CC FUNCTION, PubMed:19575528,
   22812654, 26368531, 28318006, 30183257). The bfd mutant accumulates unmobilizable iron in BfrB

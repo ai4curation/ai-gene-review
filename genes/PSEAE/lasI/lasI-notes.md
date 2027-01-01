@@ -18,23 +18,17 @@ abstract-only.
 - Passador et al. 1993 (PMID:8493556, PseudoCAP seed paper): lasI is needed for
   high-level elastase (lasB) expression in gene-fusion experiments and is
   "involved in the synthesis of a diffusible molecule termed Pseudomonas
-  autoinducer (PAI)" [PMID:8493556 "Experiments with gene fusions show that gene
-  lasl is essential for high expression of elastase. The lasl gene is involved in
-  the synthesis of a diffusible molecule termed Pseudomonas autoinducer (PAI)."].
+  autoinducer (PAI)" [source: PMID:8493556 "Experiments with gene fusions show that gene lasl is essential for high expression of elastase. The lasl gene is involved in the synthesis of a diffusible molecule termed Pseudomonas autoinducer (PAI)."].
   The evidence the abstract describes is genetic (mutant/fusion phenotype);
   the full text was not read, so whether it also has a direct assay is
   unchecked. The abstract foregrounds production of a signal, not transduction
   of one.
 - Pearson et al. 1994 (PMID:8278364): PAI purified from P. aeruginosa or from
-  E. coli carrying lasI is 3-oxo-C12-HSL [PMID:8278364 "Chemical analyses
-  indicated the purified material was
-  3-oxo-N-(tetrahydro-2-oxo-3-furanyl)dodecanamide."].
+  E. coli carrying lasI is 3-oxo-C12-HSL [source: PMID:8278364 "Chemical analyses indicated the purified material was 3-oxo-N-(tetrahydro-2-oxo-3-furanyl)dodecanamide."].
 - Hoang et al. 2002 (PMID:12480888): an in vitro fatty acid / 3-oxo-AHL
   synthesis system with purified Fab proteins, ACP and LasI produced almost
   exclusively 3-oxo-C12-HSL; "the LasI 3-oxo-AHL synthase is sufficient for
-  their synthesis" [PMID:12480888 "An in vitro fatty acid-3-oxo-AHL synthesis
-  system was established utilizing purified P. aeruginosa Fab proteins, ACP and
-  the LasI 3-oxo-AHL synthase."]. This is direct biochemical evidence for
+  their synthesis" [source: PMID:12480888 "An in vitro fatty acid-3-oxo-AHL synthesis system was established utilizing purified P. aeruginosa Fab proteins, ACP and the LasI 3-oxo-AHL synthase."]. This is direct biochemical evidence for
   GO:0061579 on the purified protein.
 - Gould et al. 2004 (PMID:15306017): crystal structure; LasI "produces
   3-oxo-C12-AHL from the substrates 3-oxo-C12-acyl-carrier protein (acyl-ACP)

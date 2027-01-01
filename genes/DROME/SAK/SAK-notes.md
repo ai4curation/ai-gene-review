@@ -7,8 +7,8 @@
 - Interactor accessions resolved via UniProt REST: Q9VNE4 = asl, Q9VDE3 = slmb, FBgn0025388 = Alms1a (Q5BI31).
 
 ### Key decisions
-- Core MF: protein serine/threonine kinase activity (IDA, PMID:21987638 in vitro kinase assays) [PMID:21987638 "Plk4 phosphorylates itself and purified bovine myelin basic protein (MBP)"].
-  Physiological substrate Ana2 STAN motif [PMID:25264260 "Drosophila Plk4 phosphorylates four conserved serines in the STAN motif"].
+- Core MF: protein serine/threonine kinase activity (IDA, PMID:21987638 in vitro kinase assays) [source: PMID:21987638 "Plk4 phosphorylates itself and purified bovine myelin basic protein (MBP)"].
+  Physiological substrate Ana2 STAN motif [source: PMID:25264260 "Drosophila Plk4 phosphorylates four conserved serines in the STAN motif"].
 - Core BP: centriole replication (multiple IMP). centrosome cycle rows -> MODIFY to centriole replication.
 - regulation of centriole replication -> MODIFY to positive regulation (overexpression drives amplification; PMID:17463247).
 - Autophosphorylation-driven self-destruction: regulation of protein stability / positive regulation of protein catabolic process kept as non-core; NEW protein autophosphorylation (IDA PMID:21987638). Here Sak itself does the work (phosphorylates its own degron), so it meets the participation bar.

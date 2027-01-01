@@ -18,11 +18,7 @@ oligomerisation. These are the UniProt sequence-feature annotations on the recor
 ## Covalent acceptor residue
 
 The mechanism is established in the *P. aeruginosa* ortholog: the acceptor is the
-C-terminal lysine side chain of OprI [PMID:42100858, "Furthermore, we reconstitute
-this reaction in vitro with the use of purified recombinant PA2854, OprI, and
-synthetic samples of the cell-wall peptidoglycan, in each case documenting the
-attachment of the side-chain ε-amino group of Lys83 of OprI to the peptide stem of
-the peptidoglycan."]. The KT2440 OprI likewise ends in a C-terminal lysine
+C-terminal lysine side chain of OprI [source: PMID:42100858 "Furthermore, we reconstitute this reaction in vitro with the use of purified recombinant PA2854, OprI, and synthetic samples of the cell-wall peptidoglycan, in each case documenting the attachment of the side-chain ε-amino group of Lys83 of OprI to the peptide stem of the peptidoglycan."]. The KT2440 OprI likewise ends in a C-terminal lysine
 (…SRK, Lys83), the expected acceptor; direct demonstration in *P. putida* is still
 a gap.
 

@@ -20,11 +20,11 @@ file exists; the review is built from cached publications, the UniProt record an
 
 ### Experimentally established in mouse
 - MAP kinase kinase activity: recombinant mouse MEK2 phosphorylates kinase-inactive Erk-1 on Tyr and Thr; K101M inactive
-  [PMID:8297798 "Recombinant MEK2 produced in bacteria phosphorylates a kinase-inactive Erk-1 on tyrosine and threonine, whereas a kinase-inactive mutant MEK2 does not."].
+  [source: PMID:8297798 "Recombinant MEK2 produced in bacteria phosphorylates a kinase-inactive Erk-1 on tyrosine and threonine, whereas a kinase-inactive mutant MEK2 does not."].
 - ERK1/2 activation in cells and embryos; Mek1-Mek2 heterodimer with MEK1 Thr292 feedback
-  [PMID:19219045 "Disabling this Erk-proximal negative-feedback step stabilizes the phosphorylation of both Mek2 and Erk in cultured cells and in vivo in Mek1 knockout embryos and mice."].
-- KSR binding and membrane recruitment [PMID:10409742 "this results in the appearance of MEK in membrane-associated fractions"].
-- Mek2-null mice normal [PMID:12832465 "Mek2 mutant mice are viable and fertile, and they do not present flagrant morphological alteration."];
+  [source: PMID:19219045 "Disabling this Erk-proximal negative-feedback step stabilizes the phosphorylation of both Mek2 and Erk in cultured cells and in vivo in Mek1 knockout embryos and mice."].
+- KSR binding and membrane recruitment [source: PMID:10409742 "this results in the appearance of MEK in membrane-associated fractions"].
+- Mek2-null mice normal [source: PMID:12832465 "Mek2 mutant mice are viable and fertile, and they do not present flagrant morphological alteration."];
   compound Mek1/Mek2 mutants reveal requirements in placenta (PMID:19304888), neural crest (PMID:18952847),
   respiratory tract (PMID:25100655), PNS (PMID:21220101) and RAF-driven axon growth (PMID:24733831).
   These are acts-upstream organismal consequences of ERK signalling, kept non-core; no NEW process terms added.

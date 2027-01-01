@@ -12,16 +12,16 @@ search was possible. The seed paper PMID:14987771 is abstract-only.
 ### Identity
 
 - Soluble chemoreceptor; aliases Aer2, Aer-2, TlpG. No transmembrane segment
-  [PMID:14987771 "A hydropathy plot of TlpG indicated that hydrophobic membrane-spanning regions are missing in TlpG."];
-  soluble when expressed [PMID:21255112 "coli, Aer-2 is stable, soluble, and amenable to structural and functional analyses"].
+  [source: PMID:14987771 "A hydropathy plot of TlpG indicated that hydrophobic membrane-spanning regions are missing in TlpG."];
+  soluble when expressed [source: PMID:21255112 "coli, Aer-2 is stable, soluble, and amenable to structural and functional analyses"].
 - Three N-terminal HAMP domains, a heme PAS domain, two C-terminal HAMP domains,
   and an MCP kinase control module ending in GWEEF (UniProt CC DOMAIN; PDB 3LNR).
-- Heme and gas sensing [PMID:21255112 "we determined that the Aer-2 PAS domain binds penta-co-ordinated b-type haem"];
-  [PMID:28167524 "O2 appeared to be the native Aer2 ligand"]; in E. coli
-  [PMID:21255112 "here we show that Aer-2 can interact with the chemotaxis system of Escherichia coli to mediate repellent responses to oxygen, carbon monoxide and nitric oxide"].
+- Heme and gas sensing [source: PMID:21255112 "we determined that the Aer-2 PAS domain binds penta-co-ordinated b-type haem"];
+  [source: PMID:28167524 "O2 appeared to be the native Aer2 ligand"]; in E. coli
+  [source: PMID:21255112 "here we show that Aer-2 can interact with the chemotaxis system of Escherichia coli to mediate repellent responses to oxygen, carbon monoxide and nitric oxide"].
 - Che2 cluster gene; mutant chemotaxis defect
-  [PMID:12142407 "An mcpB mutant was defective in chemotaxis when assayed in dilute rich soft-agar swarm medium or in minimal-medium swarm plates containing any 1 of 60 chemoattractants."].
-- Aerotaxis [PMID:14987771 "Mutant strains which contained deletions in the methyl-accepting chemotaxis protein-like genes tlpC and tlpG showed decreased aerotaxis."].
+  [source: PMID:12142407 "An mcpB mutant was defective in chemotaxis when assayed in dilute rich soft-agar swarm medium or in minimal-medium swarm plates containing any 1 of 60 chemoattractants."].
+- Aerotaxis [source: PMID:14987771 "Mutant strains which contained deletions in the methyl-accepting chemotaxis protein-like genes tlpC and tlpG showed decreased aerotaxis."].
 
 ### Annotation decisions
 

@@ -18,60 +18,37 @@ transmembrane 840–860.
 **Dual ligand-binding architecture.** TLR7 is not a simple "ssRNA receptor". The
 crystal structures resolve two spatially distinct sites:
 
-- [PMID:27742543 "The first site conserved in TLR7 and TLR8 was used for small
-  ligand-binding essential for its activation. The second site spatially distinct
-  from that of TLR8 was used for a ssRNA-binding that enhanced the affinity of the
-  first-site ligands. The first site preferentially recognized guanosine and the
-  second site specifically bound to uridine moieties in ssRNA."]
-- [PMID:27742543 "Our structural, biochemical, and mutagenesis studies indicated
-  that TLR7 is a dual receptor for guanosine and uridine-containing ssRNA."]
+- [source: PMID:27742543 "The first site conserved in TLR7 and TLR8 was used for small ligand-binding essential for its activation. The second site spatially distinct from that of TLR8 was used for a ssRNA-binding that enhanced the affinity of the first-site ligands. The first site preferentially recognized guanosine and the second site specifically bound to uridine moieties in ssRNA."]
+- [source: PMID:27742543 "Our structural, biochemical, and mutagenesis studies indicated that TLR7 is a dual receptor for guanosine and uridine-containing ssRNA."]
 
 **The endogenous site-1 ligand is 2',3'-cGMP, not 3',5'-cGMP.** This matters for
 the `GO:0070305 response to cGMP` row (see below).
 
-- [PMID:38697119 "TLR7 contains two ligand-binding pockets that recognize
-  different RNA degradation products: pocket 1 recognizes guanosine, while pocket
-  2 coordinates pyrimidine-rich RNA fragments."]
-- [PMID:38697119 "PLD exonuclease activity further released the terminal
-  2',3'-cyclic guanosine monophosphate (2',3'-cGMP) to engage pocket 1 and was
-  also needed to generate RNA fragments for pocket 2."]
-- [PMID:35477763 "The TLR7Y264H variant selectively increased sensing of guanosine
-  and 2',3'-cGMP10-12, and was sufficient to cause lupus when introduced into
-  mice."]
+- [source: PMID:38697119 "TLR7 contains two ligand-binding pockets that recognize different RNA degradation products: pocket 1 recognizes guanosine, while pocket 2 coordinates pyrimidine-rich RNA fragments."]
+- [source: PMID:38697119 "PLD exonuclease activity further released the terminal 2',3'-cyclic guanosine monophosphate (2',3'-cGMP) to engage pocket 1 and was also needed to generate RNA fragments for pocket 2."]
+- [source: PMID:35477763 "The TLR7Y264H variant selectively increased sensing of guanosine and 2',3'-cGMP10-12, and was sufficient to cause lupus when introduced into mice."]
 
 Guanosine analogues and deoxyguanosine are RNA-independent agonists acting at the
 same site:
 
-- [PMID:12738885 "Here, we report that several guanosine analogs activate
-  Toll-like receptor 7 (TLR7)."]
-- [PMID:31608988 "We conclude that dG induces an inflammatory response through
-  TLR7 and propose that dG is an RNA-independent TLR7 agonist."]
+- [source: PMID:12738885 "Here, we report that several guanosine analogs activate Toll-like receptor 7 (TLR7)."]
+- [source: PMID:31608988 "We conclude that dG induces an inflammatory response through TLR7 and propose that dG is an RNA-independent TLR7 agonist."]
 
 **ssRNA sensing and antiviral function.**
-- [PMID:14976261 "Here, we show that this requires endosomal recognition of
-  influenza genomic RNA and signaling by means of Toll-like receptor 7 (TLR7) and
-  MyD88."]
-- [PMID:16188996 "ectopic expression of TLR7 and TLR8 (but not TLR2, -3, -4, or
-  -9) in HEK293 cells elevated SeV-induced activation of NF-κB and expression of
-  IL-8 and IP-10"]
+- [source: PMID:14976261 "Here, we show that this requires endosomal recognition of influenza genomic RNA and signaling by means of Toll-like receptor 7 (TLR7) and MyD88."]
+- [source: PMID:16188996 "ectopic expression of TLR7 and TLR8 (but not TLR2, -3, -4, or -9) in HEK293 cells elevated SeV-induced activation of NF-κB and expression of IL-8 and IP-10"]
 
 **Localisation.** ER at rest, relocating to endosomes/lysosomes; UNC93B1 is the
 trafficking chaperone.
-- [PMID:22164301 "Thus, the localization site of TLR8 differed from TLR7 and
-  TLR9, both of which reside in the endolysosome and the ER."]
-- [PMID:12738885 "The stimulation of TLR7 by the guanosine analogs in human cells
-  appears to require endosomal maturation because inhibition of this process with
-  chloroquine significantly reduced the downstream activation of NF-kappaB."]
-- [PMID:33432245 "Both TLRs interact with the UNC93B1 amino-terminal six-helix
-  bundle through their transmembrane and luminal juxtamembrane regions"]
+- [source: PMID:22164301 "Thus, the localization site of TLR8 differed from TLR7 and TLR9, both of which reside in the endolysosome and the ER."]
+- [source: PMID:12738885 "The stimulation of TLR7 by the guanosine analogs in human cells appears to require endosomal maturation because inhibition of this process with chloroquine significantly reduced the downstream activation of NF-kappaB."]
+- [source: PMID:33432245 "Both TLRs interact with the UNC93B1 amino-terminal six-helix bundle through their transmembrane and luminal juxtamembrane regions"]
 
 **Outputs and disease.** MyD88 myddosome → NF-κB (proinflammatory cytokines) and
 IRF7 (type I IFN). Loss of function causes IMD74 (severe COVID-19); gain of
 function causes SLEB17 (lupus).
-- [PMID:32706371 "In addition, both index patients were completely deficient for
-  IFN-γ production in response to TLR7 stimulation ( Figure 2 C)."]
-- [PMID:32706371 "Additionally, an abrogated production of the type II IFN, IFN-γ,
-  was observed in the patients’ PBMCs stimulated with imiquimod"]
+- [source: PMID:32706371 "In addition, both index patients were completely deficient for IFN-γ production in response to TLR7 stimulation ( Figure 2 C)."]
+- [source: PMID:32706371 "Additionally, an abrogated production of the type II IFN, IFN-γ, was observed in the patients’ PBMCs stimulated with imiquimod"]
 
 ## Annotation-level findings
 

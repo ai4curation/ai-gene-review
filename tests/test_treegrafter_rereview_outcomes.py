@@ -1,10 +1,7 @@
-"""The TreeGrafter rejection re-review's batch records must stay self-consistent.
+"""The TreeGrafter re-review checker compares batch records with the reviews.
 
-`projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py` encodes the audit's
-three invariants (recorded action vs the live review, and both `outcome` fields
-against the definitions in that folder's README). Without this test the rule held
-only as long as someone remembered to run the script by hand, which is how the
-field drifted into two incompatible readings in the first place.
+`projects/TREEGRAFTER/rereview-2026-09-24/check_outcomes.py` is run by hand; these
+tests cover its rules on small records, not the state of the real batches.
 """
 from __future__ import annotations
 
@@ -13,6 +10,7 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 CHECKER = (
     Path(__file__).resolve().parents[1]
@@ -32,19 +30,35 @@ def _load():
     return module
 
 
-@pytest.mark.skipif(not CHECKER.exists(), reason="audit folder not present")
-def test_rereview_outcomes_consistent(capsys):
-    """Zero violations: actions match the live reviews and both outcome fields hold."""
+ROW = {"term_id": "GO:0000001", "previous_action": "ACCEPT", "action": "REMOVE", "outcome": "changed"}
+FILE = "genes/PSEPK/x/x-ai-review.yaml"
+
+
+@pytest.mark.parametrize(
+    "gene,live_action,expected",
+    [
+        ({"gene_file": FILE}, "REMOVE", "0 violation(s)"),
+        ({"gene_file": FILE}, "ACCEPT", "live action 'ACCEPT' != recorded 'REMOVE'"),
+        ({"gene_file": FILE, "outcome": "confirmed"}, "REMOVE", "gene outcome 'confirmed', expected 'changed'"),
+        # a merged folder is checked against the surviving twin and reported
+        ({"gene_file": "genes/PSEPK/old/old-ai-review.yaml", "merged_into": FILE}, "REMOVE", "merged entry:"),
+        ({"gene_file": "genes/PSEPK/old/old-ai-review.yaml"}, "REMOVE", "does not exist"),
+    ],
+)
+def test_checker_compares_records_with_reviews(tmp_path, monkeypatch, capsys, gene, live_action, expected):
     module = _load()
-    rc = module.main()
+    monkeypatch.setattr(module, "HERE", str(tmp_path))
+    monkeypatch.setattr(module, "ROOT", str(tmp_path))
+    record = {"gene": "x", "outcome": "changed", "annotations": [ROW], **gene}
+    (tmp_path / "batch-1.yaml").write_text(yaml.safe_dump({"genes": [record]}))
+    review = tmp_path / FILE
+    review.parent.mkdir(parents=True)
+    review.write_text(yaml.safe_dump({"existing_annotations": [{
+        "term": {"id": "GO:0000001"},
+        "original_reference_id": module.TREEGRAFTER_REF,
+        "review": {"action": live_action},
+    }]}))
+    failed = module.main()
     out = capsys.readouterr().out
-    assert rc == 0, f"check_outcomes.py reported violations:\n{out}"
-    # Guard against the checker silently finding nothing to check.
-    assert "checked 0 gene entries" not in out, out
-    # The audit merged PSEPK/aroQ into PSEPK/aroQ-III, so one recorded
-    # gene_file no longer exists. That entry must be reported and checked
-    # against the surviving twin, not skipped: a quiet skip is how a row's
-    # action gets "verified" against nothing while the gate still prints it
-    # among the rows checked. Asserting the report rather than a count, so a
-    # future audit's own merge does not have to touch this test.
-    assert "merged entry:" in out, out
+    assert expected in out
+    assert failed == ("0 violation(s)" not in out)

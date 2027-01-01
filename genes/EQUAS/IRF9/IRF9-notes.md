@@ -8,19 +8,16 @@ DONKEY40 cohort review. Evidence: donkey UniProt TrEMBL record (PE 3; ARBA-deriv
 ## Sequence
 
 - Donkey 421 aa vs human 393 aa: 80.41% identity over 388 paired residues; donkey has a 33-residue C-terminal
-  extension (389-421) [file:EQUAS/IRF9/IRF9-bioinformatics/RESULTS.md "with 80.41% identity across 388 paired residues"].
-- DNA-binding domain highly conserved; all five pentad tryptophans retained [file:EQUAS/IRF9/IRF9-bioinformatics/dbd_check.md "98 of 108 residues identical
-  in donkey A0A9L0I7X9."]. Most divergence is in the disordered linker (114-197).
+  extension (389-421) [source: file:EQUAS/IRF9/IRF9-bioinformatics/RESULTS.md "with 80.41% identity across 388 paired residues"].
+- DNA-binding domain highly conserved; all five pentad tryptophans retained [source: file:EQUAS/IRF9/IRF9-bioinformatics/dbd_check.md "98 of 108 residues identical in donkey A0A9L0I7X9."]. Most divergence is in the disordered linker (114-197).
 - IRF-3/IAD domain (Pfam PF10401, SMAD/FHA fold) present, which in IRF9 mediates STAT2 binding.
 - The donkey record's CAUTION about lacking conserved residues comes from a PROSITE ProRule; the human
   Swiss-Prot entry has no such caution, and the pentad tryptophans are all conserved here.
 
 ## Function (human, transferred)
 
-- ISGF3 DNA-binding subunit in type I IFN signalling [file:EQUAS/IRF9/IRF9-bioinformatics/human_Q00978-uniprot.txt "IRF9/ISGF3G associates with the phosphorylated
-  STAT1:STAT2 dimer to form a complex termed ISGF3 transcription factor, that enters the nucleus."].
-- ISRE binding and ISG activation [file:EQUAS/IRF9/IRF9-bioinformatics/human_Q00978-uniprot.txt "ISGF3 binds to the IFN stimulated response element (ISRE) to activate
-  the transcription of interferon stimulated genes"].
+- ISGF3 DNA-binding subunit in type I IFN signalling [source: file:EQUAS/IRF9/IRF9-bioinformatics/human_Q00978-uniprot.txt "IRF9/ISGF3G associates with the phosphorylated STAT1:STAT2 dimer to form a complex termed ISGF3 transcription factor, that enters the nucleus."].
+- ISRE binding and ISG activation [source: file:EQUAS/IRF9/IRF9-bioinformatics/human_Q00978-uniprot.txt "ISGF3 binds to the IFN stimulated response element (ISRE) to activate the transcription of interferon stimulated genes"].
 - Human IRF9 deficiency causes immunodeficiency 65 with impaired type I IFN response.
 
 ## Decisions
@@ -45,16 +42,16 @@ ProtNLM2 output was not opened or used for this section.
 - A0A9L0I7X9 is the full-length donkey IRF9 product (421 aa, Ensembl ENSEASP00005036572.1, RefSeq
   XP_014724060.1), not a fragment. Relative to human Q00978 (393 aa) it carries a 33-residue C-terminal
   extension (donkey 389-421) and lacks 5 human residues (193-197) in the disordered linker
-  [file:EQUAS/IRF9/IRF9-bioinformatics/RESULTS.md "with 80.41% identity across 388 paired residues"].
+  [source: file:EQUAS/IRF9/IRF9-bioinformatics/RESULTS.md "with 80.41% identity across 388 paired residues"].
   Both the IRF tryptophan-pentad DNA-binding domain and the IRF-3/IAD (STAT2-binding) domain are present;
-  all five pentad tryptophans are conserved [file:EQUAS/IRF9/IRF9-bioinformatics/dbd_check.md "human W80 -> donkey W80"].
+  all five pentad tryptophans are conserved [source: file:EQUAS/IRF9/IRF9-bioinformatics/dbd_check.md "human W80 -> donkey W80"].
   The record's PROSITE ProRule CAUTION about missing conserved residues does not correspond to any loss of
   the pentad tryptophans; it is not taken as evidence of a pseudogene or divergent model.
 
 ### Evolutionary grounding
 
 - UniProt PANTHER cross-references place donkey IRF9 in PTHR11949:SF26 "INTERFERON REGULATORY FACTOR 9"
-  [file:EQUAS/IRF9/IRF9-uniprot.txt "PTHR11949:SF26; INTERFERON REGULATORY FACTOR 9"], the same subfamily as
+  [source: file:EQUAS/IRF9/IRF9-uniprot.txt "PTHR11949:SF26; INTERFERON REGULATORY FACTOR 9"], the same subfamily as
   human Q00978 and mouse Q61179 (interpro/panther/PTHR11949/PTHR11949-entries.csv). The GOA TreeGrafter rows
   come from PTN008986835. Function transfer from human IRF9 is therefore within-subfamily orthology, not a
   best-hit transfer. No PANTHER family review (ai-review) exists under interpro/panther/PTHR11949/ (only
@@ -63,9 +60,9 @@ ProtNLM2 output was not opened or used for this section.
 ### Literature (cached this session)
 
 - PMID:1630447 (Veals 1992, abstract): ISGF3-gamma is the DNA-recognition subunit of ISGF3 and binds DNA
-  sequence-specifically ["ISGF3 gamma serves as the DNA recognition subunit"].
+  sequence-specifically [source: PMID:1630447 "ISGF3 gamma serves as the DNA recognition subunit"].
 - PMID:30143481 (Hernandez 2018, full text): IRF9-deficient human cells form GAF but not ISGF3, lose ISRE
-  binding by EMSA and ISRE-reporter activity; rescued by wild-type IRF9 ["These phenotypes are rescued by wild-type IRF9"].
+  binding by EMSA and ISRE-reporter activity; rescued by wild-type IRF9 [source: PMID:30143481 "These phenotypes are rescued by wild-type IRF9"].
 - PMID:11846981 (Reich 2002 review): IRF9 is regulated by nucleocytoplasmic redistribution.
 - PMID:30826365 (second IRF9-deficient family): no abstract text in cache; listed but not used as support.
 - Deep research: `just deep-research-falcon EQUAS IRF9 --fallback perplexity-lite` failed on 2026-10-21

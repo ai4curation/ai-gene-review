@@ -9,8 +9,7 @@
   abstract-only except PMID:20187850, PMID:25942475 and PMID:20097747 (full text).
 - PMID:20097747 (requested key paper) only shows that a hyaluronan-butyrate-retinoate
   ester raises kdr mRNA in rat cardiomyocytes and Stro-1 cells
-  [PMID:20097747 "significantly enhanced the gene expression of VEGF, kdr (encoding a major
-  VEGF receptor), HGF, akt, and pim-1"]. No GOA row cites it; it supports nothing about
+  [source: PMID:20097747 "significantly enhanced the gene expression of VEGF, kdr (encoding a major VEGF receptor), HGF, akt, and pim-1"]. No GOA row cites it; it supports nothing about
   Kdr protein function, so no annotation was derived from it.
 - RGD:731072 (WITH for the IPI growth factor binding and IGI blood-pressure rows) is human
   VEGFA (RGD REST lookup), so the IPI row is VEGF binding.

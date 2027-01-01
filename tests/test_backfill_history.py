@@ -57,7 +57,7 @@ def test_classify_other_kinds(backfill):
     assert backfill.classify_file("reports/validation-all.tsv") is None
 
 
-def test_gocam_src_only_target_is_reported_missing(backfill):
+def test_gocam_src_only_target_is_reported_missing(backfill, tmp_path, monkeypatch):
     """A gocam dir with only a cached -src.yaml has no valid record target.
 
     ``classify_file`` derives ``<MODEL>-review.yaml`` by convention, but the
@@ -65,23 +65,21 @@ def test_gocam_src_only_target_is_reported_missing(backfill):
     such a target fails ``test_committed_history_records_follow_layout``, so
     the backfiller must recognise it as missing.
     """
-    src_only = sorted(
-        p
-        for p in ROOT_DIR.glob("gocams/*/*-src.yaml")
-        if not p.with_name(f"{p.parent.name}-review.yaml").exists()
-    )
-    assert src_only, "expected at least one gocam model without a -review.yaml"
-
-    model_dir = src_only[0].parent
-    target = backfill.classify_file(
-        f"gocams/{model_dir.name}/{src_only[0].name}"
-    )
+    model_dir = tmp_path / "gocams" / "abc123"
+    model_dir.mkdir(parents=True)
+    (model_dir / "abc123-src.yaml").write_text("id: gomodel:abc123\n")
+    monkeypatch.setattr(backfill, "ROOT_DIR", tmp_path)
+    target = backfill.classify_file("gocams/abc123/abc123-src.yaml")
     assert target.kind == "gocam"
-    assert target.path == f"gocams/{model_dir.name}/{model_dir.name}-review.yaml"
+    assert target.path == "gocams/abc123/abc123-review.yaml"
     assert not backfill.target_path_exists(target)
 
 
-def test_target_path_exists_for_a_real_gene_review(backfill):
+def test_target_path_exists_for_a_gene_review(backfill, tmp_path, monkeypatch):
+    review = tmp_path / "genes/human/CFAP300/CFAP300-ai-review.yaml"
+    review.parent.mkdir(parents=True)
+    review.write_text("id: Q9BRQ4\n")
+    monkeypatch.setattr(backfill, "ROOT_DIR", tmp_path)
     target = backfill.classify_file("genes/human/CFAP300/CFAP300-notes.md")
     assert target.path == "genes/human/CFAP300/CFAP300-ai-review.yaml"
     assert backfill.target_path_exists(target)

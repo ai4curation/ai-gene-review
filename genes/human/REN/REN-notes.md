@@ -8,10 +8,10 @@ Renin, a peptidase A1 (pepsin-family) aspartic endopeptidase with catalytic Asp1
 (UniProt). Preprorenin loses its signal peptide (1-23) and prosegment (24-66); active renin is
 secreted from juxtaglomerular cells. Its only known substrate is angiotensinogen, from which it
 releases angiotensin I, the rate-limiting step of the renin-angiotensin system
-[file:human/REN/REN-uniprot.txt "Renin is a highly specific endopeptidase, whose only known function is to generate angiotensin I from angiotensinogen in the plasma"]
-[PMID:20927107 "the initiating and rate-limiting step in the angiotensin pathway is the preceding release of angiotensin I, by the enzyme renin, from the amino-terminus of the much larger protein"].
+[source: file:human/REN/REN-uniprot.txt "Renin is a highly specific endopeptidase, whose only known function is to generate angiotensin I from angiotensinogen in the plasma"]
+[source: PMID:20927107 "the initiating and rate-limiting step in the angiotensin pathway is the preceding release of angiotensin I, by the enzyme renin, from the amino-terminus of the much larger protein"].
 Binding to the (pro)renin receptor ATP6AP2 raises catalytic efficiency and activates ERK1/2
-[PMID:12045255 "The binding of renin induced a fourfold increase of the catalytic efficiency of angiotensinogen conversion to angiotensin I"].
+[source: PMID:12045255 "The binding of renin induced a fourfold increase of the catalytic efficiency of angiotensinogen conversion to angiotensin I"].
 UniProt says 5-fold for the same paper; the abstract says fourfold (minor discrepancy, not a GO defect).
 
 ## Sources and limits

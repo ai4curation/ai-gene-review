@@ -17,9 +17,9 @@
 
 - No experimental study of zebrafish agxta. The only specific statement is from a bioinformatic survey of the
   zebrafish peroxisomal proteome:
-  [PMID:35295584 "Zebrafish also contains a putative peroxisomal alanine:glyoxylate aminotransferase (AGT) (Agxta, F1QY24 _DANRE) with a weak PTS1 (SRV), a key enzyme to prevent oxalate accumulation (Table 1 and Supplementary Table S3)."]
+  [source: PMID:35295584 "Zebrafish also contains a putative peroxisomal alanine:glyoxylate aminotransferase (AGT) (Agxta, F1QY24 _DANRE) with a weak PTS1 (SRV), a key enzyme to prevent oxalate accumulation (Table 1 and Supplementary Table S3)."]
   and it contrasts agxtb
-  [PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
+  [source: PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
 - ZFIN curated expression (Thisse high-throughput in situ, ZDB-PUB-040907-1): liver and pronephric duct from
   the 20-25 somite stage to day 5 (bioinformatics output, section 9).
 
@@ -27,23 +27,23 @@
 
 - PLP-dependent class-V aminotransferase converting glyoxylate + L-alanine to glycine + pyruvate; also
   serine:pyruvate aminotransferase. Deficiency in humans causes primary hyperoxaluria type 1
-  [PMID:12899834 "A deficiency of the liver-specific enzyme alanine:glyoxylate aminotransferase (AGT) is responsible for the potentially lethal hereditary kidney stone disease primary hyperoxaluria type 1 (PH1)."].
+  [source: PMID:12899834 "A deficiency of the liver-specific enzyme alanine:glyoxylate aminotransferase (AGT) is responsible for the potentially lethal hereditary kidney stone disease primary hyperoxaluria type 1 (PH1)."].
 - Organelle distribution varies between species and correlates with diet
-  [PMID:21558762 "In herbivores, peroxisomal localization of SPT appears to be indispensable to prevent excessive oxalate production by removing glyoxylate, an immediate precursor of oxalate, formed from glycolate in this organelle."];
-  [PMID:21558762 "In carnivores, its mitochondrial localization appears to be needed to metabolize glyoxylate formed from L-hydroxyproline in mitochondria."].
+  [source: PMID:21558762 "In herbivores, peroxisomal localization of SPT appears to be indispensable to prevent excessive oxalate production by removing glyoxylate, an immediate precursor of oxalate, formed from glycolate in this organelle."];
+  [source: PMID:21558762 "In carnivores, its mitochondrial localization appears to be needed to metabolize glyoxylate formed from L-hydroxyproline in mitochondria."].
 - Mechanism in mammals: one gene, two start sites. The upstream start adds a cleavable MTS and the downstream
   start makes a product that the C-terminal PTS1 sends to peroxisomes
-  [PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."];
-  [PMID:10723739 "AGT targeting is dependent on the variable use of two alternative transcription and translation initiation sites which determine whether or not the region encoding the N-terminal mitochondrial targeting sequence is contained within the open reading frame."].
+  [source: PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."];
+  [source: PMID:10723739 "AGT targeting is dependent on the variable use of two alternative transcription and translation initiation sites which determine whether or not the region encoding the N-terminal mitochondrial targeting sequence is contained within the open reading frame."].
 - Human AGT is peroxisomal and its KKL PTS1 needs an internal ancillary signal that Xenopus AGT lacks
-  [PMID:15911627 "The PTS1A is present in all mammalian AGTs studied (human, rat, guinea pig, rabbit, and cat), but not amphibian AGT (Xenopus)."].
+  [source: PMID:15911627 "The PTS1A is present in all mammalian AGTs studied (human, rat, guinea pig, rabbit, and cat), but not amphibian AGT (Xenopus)."].
 - Mammal-wide study (685 genomes, cell assays) of MTS/PTS1 evolution; Xenopus AGT used as the exclusively
   mitochondrial control
-  [PMID:41781394 "The human AGT protein lacks a functional MTS start codon and has been shown to exclusively target the peroxisome27,60, whereas the Xenopus protein exclusively targets the mitochondria61."].
+  [source: PMID:41781394 "The human AGT protein lacks a functional MTS start codon and has been shown to exclusively target the peroxisome27,60, whereas the Xenopus protein exclusively targets the mitochondria61."].
 - Fish biochemistry (species not named in the abstract): hepatic AGT in freshwater fish is in both organelles
-  [PMID:8954944 "The present report describes that hepatic alanine:glyoxylate aminotransferase is located both in the peroxisomes and in the mitochondria in fresh water fish, showing that the intracellular localization of the enzyme differs between fresh water fish and marine fish."].
+  [source: PMID:8954944 "The present report describes that hepatic alanine:glyoxylate aminotransferase is located both in the peroxisomes and in the mitochondria in fresh water fish, showing that the intracellular localization of the enzyme differs between fresh water fish and marine fish."].
   Purified mackerel liver AGT has AGT1-type substrate specificity
-  [PMID:6697688 "It was specific for L-alanine and L-serine with glyoxylate and for L-serine with pyruvate as amino acceptor."].
+  [source: PMID:6697688 "It was specific for L-alanine and L-serine with glyoxylate and for L-serine with pyruvate as amino acceptor."].
 
 ## My analysis (agxta-bioinformatics/)
 

@@ -2,8 +2,8 @@
 
 Inputs: UniProt Q05738, GOA (52 rows), the OpenScientist report (leads only), cached papers.
 
-- Sufficiency: a 14-kb Sry transgene masculinizes XX embryos [PMID:2030730 "It is now shown that Sry on a 14-kilobase genomic DNA fragment is sufficient to induce testis differentiation and subsequent male development when introduced into chromosomally female mouse embryos."].
-- Endogenous SRY marks pre-Sertoli cells, which switch on Sox9 almost at once [PMID:16185683 "it appears that SRY expression marks the pre-Sertoli cell lineage and leads to up-regulation of Sox9 expression cell-autonomously."].
+- Sufficiency: a 14-kb Sry transgene masculinizes XX embryos [source: PMID:2030730 "It is now shown that Sry on a 14-kilobase genomic DNA fragment is sufficient to induce testis differentiation and subsequent male development when introduced into chromosomally female mouse embryos."].
+- Endogenous SRY marks pre-Sertoli cells, which switch on Sox9 almost at once [source: PMID:16185683 "it appears that SRY expression marks the pre-Sertoli cell lineage and leads to up-regulation of Sox9 expression cell-autonomously."].
 - Sox9/Fgf9 feed-forward loop represses Wnt4 [PMID:16700629].
 - Isoforms: a cryptic second exon gives Sry-T, the essential stable form; Sry-S carries a C-terminal degron [PMID:33004521; UniProt FUNCTION lines].
 - Repression via KRAB-O/KAP1 is shown in reporter assays only [PMID:19850934, PMID:15469996].

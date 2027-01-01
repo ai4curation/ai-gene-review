@@ -23,30 +23,19 @@ cached with full text, the rest abstract-only.
 
 ### Biology
 
-- Function: [PMID:9537395 "The prnA gene product catalyzes the chlorination of
-  L-tryptophan to form 7-chloro-L-tryptophan."] This is the first committed step
+- Function: [source: PMID:9537395 "The prnA gene product catalyzes the chlorination of L-tryptophan to form 7-chloro-L-tryptophan."] This is the first committed step
   of pyrrolnitrin biosynthesis; prnB, prnC and prnD carry out the following
   steps, and the operon order matches the pathway order.
-- Pathway requirement: [PMID:9172332 "Deletion mutations in any of the four genes
-  resulted in a pyrrolnitrin-nonproducing phenotype."] and the four genes
+- Pathway requirement: [source: PMID:9172332 "Deletion mutations in any of the four genes resulted in a pyrrolnitrin-nonproducing phenotype."] and the four genes
   transferred to E. coli suffice for pyrrolnitrin production.
-- Regiospecificity and mechanism: [PMID:16195462 "PrnA catalyzes the
-  regioselective chlorination of the 7-position of tryptophan (15)."];
-  [PMID:16195462 "Tryptophan and flavin adenine dinucleotide (FAD) are separated
-  by a 10 angstrom-long tunnel and bound by distinct enzyme modules."];
-  [PMID:16195462 "The resulting HOCl is guided through the tunnel to tryptophan,
-  where it is activated to participate in electrophilic aromatic substitution."]
-- Chloride site and FAD module: [PMID:16195462 "Cl− is bound in a pocket on one
-  face of the isoalloxazine ring (Fig. 1B) and makes contacts with the amide
-  nitrogen atoms of T348 and G349."]; [PMID:16195462 "The FAD module is conserved
-  in halogenases and is related to flavin-dependent monooxygenases."] The relation
+- Regiospecificity and mechanism: [source: PMID:16195462 "PrnA catalyzes the regioselective chlorination of the 7-position of tryptophan (15)."];
+  [source: PMID:16195462 "Tryptophan and flavin adenine dinucleotide (FAD) are separated by a 10 angstrom-long tunnel and bound by distinct enzyme modules."];
+  [source: PMID:16195462 "The resulting HOCl is guided through the tunnel to tryptophan, where it is activated to participate in electrophilic aromatic substitution."]
+- Chloride site and FAD module: [source: PMID:16195462 "Cl− is bound in a pocket on one face of the isoalloxazine ring (Fig. 1B) and makes contacts with the amide nitrogen atoms of T348 and G349."]; [source: PMID:16195462 "The FAD module is conserved in halogenases and is related to flavin-dependent monooxygenases."] The relation
   to monooxygenases is a fold relation, not a shared reaction outcome: no oxygen
   atom is incorporated into the product (O2 leaves as water; see the Rhea
   equation).
-- Comparative kinetics with other tryptophan halogenases: [PMID:33465708 "To
-  explore whether Thal represents a halogenase which can catalyze a reasonable
-  halogenation reaction, multiple turnover reactions of Thal were carried out and
-  compared with the reactions of PrnA and PyrH."] That paper is primarily about
+- Comparative kinetics with other tryptophan halogenases: [source: PMID:33465708 "To explore whether Thal represents a halogenase which can catalyze a reasonable halogenation reaction, multiple turnover reactions of Thal were carried out and compared with the reactions of PrnA and PyrH."] That paper is primarily about
   Thal (tryptophan 6-halogenase), with PrnA assayed as a comparator; UniProt
   cites it with ECO:0000269 on the PrnA reaction line, so the full text does
   cover this enzyme.

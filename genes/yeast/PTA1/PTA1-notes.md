@@ -19,18 +19,12 @@ UniProt record.
 ### What is experimentally established in S. cerevisiae
 
 - **CF II / CPF subunit.** Pta1 is the 90-kDa fourth subunit of CF II
-  [PMID:10523662 "In this report, we show by protein sequencing and immunoreactivity that
-  the fourth subunit of CF II is Pta1, an essential 90-kDa protein originally implicated in
-  tRNA splicing."]. In modern nomenclature it is in the phosphatase module of CPF
-  [PMID:29074584 "the phosphatase module contains seven subunits (Pta1, Ref2, Pti1, Swd2,
-  Glc7, Ssu72, and Syc1)"], and it is also the organising subunit of the separate APT
-  complex [PMID:30247719 "a 14-subunit CPF complex with all subunits except Syc1, and a
-  7-subunit APT complex"].
+  [source: PMID:10523662 "In this report, we show by protein sequencing and immunoreactivity that the fourth subunit of CF II is Pta1, an essential 90-kDa protein originally implicated in tRNA splicing."]. In modern nomenclature it is in the phosphatase module of CPF
+  [source: PMID:29074584 "the phosphatase module contains seven subunits (Pta1, Ref2, Pti1, Swd2, Glc7, Ssu72, and Syc1)"], and it is also the organising subunit of the separate APT
+  complex [source: PMID:30247719 "a 14-subunit CPF complex with all subunits except Syc1, and a 7-subunit APT complex"].
 - **Required for both cleavage and poly(A) addition in extracts** (pta1-1, pta1-2 ts
   alleles), rescued by purified CF II [PMID:10523662]. Caveat: in a fully recombinant
-  reconstituted system Pta1 is dispensable for the chemical reactions [PMID:30737185 "We
-  show that yeast Pta1 is not required for the cleavage and polyadenylation reactions
-  themselves in our fully reconstituted system."]. So Pta1's role is as a scaffold /
+  reconstituted system Pta1 is dispensable for the chemical reactions [source: PMID:30737185 "We show that yeast Pta1 is not required for the cleavage and polyadenylation reactions themselves in our fully reconstituted system."]. So Pta1's role is as a scaffold /
   regulator of CPF in vivo, not a catalytic or minimal-core requirement.
 - **Scaffold.** Different regions bind Ssu72, Pti1 and Ysh1 [PMID:19188448]; N-terminus
   (1-300) binds Ssu72 and Pap1 N-terminus [PMID:22575652]; C-terminus binds Ysh1/Syc1

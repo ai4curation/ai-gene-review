@@ -22,8 +22,7 @@ Exact PANTHER labels were checked against panther.obo and the record's DR lines.
 
 The raw entry A7VSG2 cross-references EDO61992.1, the exact sequence crystallized
 in PMID:39887002 and identified as CAPADC in PMID:40074085 Table S1. The crystal
-structure is direct target evidence for the PLP Schiff base [PMID:39887002,
-"PLP forms a Schiff base with Lys43 in both chains"]. It contains a homodimer
+structure is direct target evidence for the PLP Schiff base [source: PMID:39887002 "PLP forms a Schiff base with Lys43 in both chains"]. It contains a homodimer
 with interfacial active sites. The structure paper does not provide a measured
 substrate-specific kinetic panel; a historical CASDC name does not settle
 preference against CAPA.

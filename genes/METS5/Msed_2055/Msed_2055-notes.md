@@ -13,7 +13,7 @@ Cited PMIDs are cached in `publications/`. Conventions follow the sibling review
   (Cobalamin-bd), IPR036724 (Cobalamin-bd_sf), IPR006159 (Acid_CoA_mut_C); NCBIfam
   TIGR00640 (acid_CoA_mut_C); CDD cd02071 (MM_CoA_mut_B12_BD); PANTHER PTHR48101:SF3.
   ARBA cofactor annotation adenosylcobalamin
-  [file:METS5/Msed_2055/Msed_2055-uniprot.txt "Name=adenosylcob(III)alamin; Xref=ChEBI:CHEBI:18408;"].
+  [source: file:METS5/Msed_2055/Msed_2055-uniprot.txt "Name=adenosylcob(III)alamin; Xref=ChEBI:CHEBI:18408;"].
 - The protein is only the Rossmann-type B12-binding domain, the domain that sits at the
   C-terminus of canonical bacterial and human MCM alpha chains. It has no TIM-barrel
   substrate-binding domain; that is in the separately encoded Msed_0638.
@@ -24,26 +24,26 @@ Cited PMIDs are cached in `publications/`. Conventions follow the sibling review
 ## Literature
 
 - Ramos-Vera et al. 2011 made the genomic assignment:
-  [PMID:21169482 "M. sedula as well as the other autotrophic members of the Sulfolobales clearly encode MCMs in their genome (e.g., small subunit Msed_2055 and large subunit Msed_0638)."]
+  [source: PMID:21169482 "M. sedula as well as the other autotrophic members of the Sulfolobales clearly encode MCMs in their genome (e.g., small subunit Msed_2055 and large subunit Msed_0638)."]
   and noted the overlapping MeaB/ArgK-like gene:
-  [PMID:21169482 "Msed_2056 (ArgK-like) overlaps with the ORF encoding the small MCM subunit (cobalamin B12-binding domain protein Msed_2055), indicating the potential for cotranscription"].
+  [source: PMID:21169482 "Msed_2056 (ArgK-like) overlaps with the ORF encoding the small MCM subunit (cobalamin B12-binding domain protein Msed_2055), indicating the potential for cotranscription"].
   Their general statement that in bacterial MCMs "the small subunit binds the substrate
   and the cofactor" does not fit M. sedula, where the substrate-binding barrel is on the
   large subunit (see Msed_0638 notes).
 - Han et al. 2012 (abstract-only in cache) is the primary biochemical paper:
-  [PMID:22752162 "the gene for the coenzyme B(12)-binding subunit of MCM (MCM-β) is located remotely (Msed_2055)"];
-  [PMID:22752162 "The expression of all three genes was significantly upregulated under autotrophic compared to heterotrophic growth conditions, implying a role in CO(2) fixation."];
-  [PMID:22752162 "soluble, active MCM was produced only if MCM-α and MCM-β were coexpressed"];
-  [PMID:22752162 "MCM is a heterotetramer (α(2)β(2))"];
-  [PMID:22752162 "The conserved coenzyme B(12)-binding motif (DXHXXG-SXL-GG) was identified in M. sedula MCM-β."].
+  [source: PMID:22752162 "the gene for the coenzyme B(12)-binding subunit of MCM (MCM-β) is located remotely (Msed_2055)"];
+  [source: PMID:22752162 "The expression of all three genes was significantly upregulated under autotrophic compared to heterotrophic growth conditions, implying a role in CO(2) fixation."];
+  [source: PMID:22752162 "soluble, active MCM was produced only if MCM-α and MCM-β were coexpressed"];
+  [source: PMID:22752162 "MCM is a heterotetramer (α(2)β(2))"];
+  [source: PMID:22752162 "The conserved coenzyme B(12)-binding motif (DXHXXG-SXL-GG) was identified in M. sedula MCM-β."].
   No direct cobalamin-binding measurement on isolated MCM-beta is stated in the abstract.
 - Cracan and Banerjee 2012 (full text) review the acyl-CoA mutase family and place the
   M. sedula enzyme among split-subunit mutases:
-  [PMID:22803641 "A variant arrangement has been reported for MCM from Metallosphaera sedula that exhibits a split organization (Fig. 2) with one subunit being homologous to the substrate-binding domain and the second, to the AdoCbl-binding domain in the α-subunit of the canonical MCM"];
+  [source: PMID:22803641 "A variant arrangement has been reported for MCM from Metallosphaera sedula that exhibits a split organization (Fig. 2) with one subunit being homologous to the substrate-binding domain and the second, to the AdoCbl-binding domain in the α-subunit of the canonical MCM"];
   the same split is seen in isobutyryl-CoA mutase
-  [PMID:22803641 "subunit B (IcmB and HcmB, respectively) binds AdoCbl"];
+  [source: PMID:22803641 "subunit B (IcmB and HcmB, respectively) binds AdoCbl"];
   and the cobalt ligation mode
-  [PMID:22803641 "Cobalamin is bound to all these enzymes in the “base-off/His-on” conformation, in which the side chain of the histidine in a conserved DXHXXG motif, serves as the axial ligand to cobalt"].
+  [source: PMID:22803641 "Cobalamin is bound to all these enzymes in the ... base-off/His-on ... conformation, in which the side chain of the histidine in a conserved DXHXXG motif, serves as the axial ligand to cobalt"].
 - Berg et al. 2007 [PMID:18079405] defined the 3HP/4HB cycle (abstract-only; does not
   mention MCM). Loder et al. 2016 [PMID:27771364] model the cycle using Han 2012 data;
   not cited here as it adds nothing specific to Msed_2055.

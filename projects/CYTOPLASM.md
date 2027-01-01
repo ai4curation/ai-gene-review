@@ -11,17 +11,21 @@ description: Is GO:0005737 cytoplasm ever informative? In eukaryotes it is never
 **Bottom line:** this page sets how reviews treat `GO:0005737` cytoplasm. In a
 **eukaryote** the term includes every organelle, so it says little more than "not
 nuclear, not extracellular". It is never a core location: never `ACCEPT`, and
-never in `core_functions.locations`. A cytoplasm row is `TOO_GENERAL` when the
+never in `core_functions.locations` or `isoform_specific_terms`. A cytoplasm row is `TOO_GENERAL` when the
 review asserts a more specific location that GO places under cytoplasm (cytosol,
 an organelle, a granule) with a qualifier that entails the row's. It is `MODIFY`
 when the row's own evidence resolves where the protein is, and
 `KEEP_AS_NON_CORE` otherwise. In a **prokaryote** cytoplasm is the main
 localisation contrast (with membrane, periplasm and the outside), so it is
-informative and keeps the normal rules. `just validate` warns on the eukaryotic
-cases (`check_type: cytoplasm_policy`), and `just cytoplasm-audit` lists every
-row the policy would change. Existing rows change only when a review is
-revisited: there is [no bulk migration](#no-bulk-migration), because the
-relabel is not a deterministic rule. Proposed 2026-11-26; revised 2026-12-07.
+informative and keeps the normal rules. A **virus** has no cytoplasm of its own:
+GO restricts cytoplasm and every intracellular term to cellular organisms, so a
+viral protein's location is the host-cell term, `GO:0030430` host cell
+cytoplasm. `just validate` warns on the eukaryotic cases
+(`check_type: cytoplasm_policy`) and the viral ones (`viral_host_terms`), and
+`just cytoplasm-audit` and `just viral-host-audit` list every row the policy
+would change. Existing eukaryotic rows change only when a review is revisited:
+there is [no bulk migration](#no-bulk-migration), because the relabel is not a
+deterministic rule. Proposed 2026-11-26; revised 2026-12-07 and 2026-12-22.
 
 ## The question
 
@@ -120,7 +124,14 @@ construction.
      qualifier entails it and a `colocalizes_with` cytoplasm row *is* covered by a
      `located_in` cytosol row. A core-function location counts as `is_active_in`,
      because the schema defines it as where the gene product functions. These are
-     the conventions of `action_consistency`.
+     the conventions of `action_consistency`. Because that table is shared, making
+     `colocalizes_with` the weakest (2026-12-12) changed `action_consistency` for
+     every term, not only cytoplasm. Measured on 2026-12-30 over the 480 reviews
+     with a `colocalizes_with` row
+     (`uv run python projects/CYTOPLASM/scripts/colocalizes_with_impact.py`), it
+     added two warnings and removed none. Both are human/APP: its NOT
+     `colocalizes_with` dendrite row now conflicts with its `located_in` dendritic
+     spine and dendritic shaft rows, a real tension under the schema's ordering.
    - **Isoforms.** A row on one isoform is not made `TOO_GENERAL` by a row on
      another, but only when the rows carry `isoform:`. A distinction argued only in
      prose is invisible to the check: MECR's cytoplasm row belongs to cMECR and
@@ -189,11 +200,50 @@ term (`projects/ORGANELLES.md`): informative, so never `TOO_GENERAL`. A `MODIFY`
 to cytosol is allowed when the row's own evidence supports it, but adds little and
 is not required.
 
+### Viruses
+
+Decided 2026-12-22: a viral protein is never annotated to `GO:0005737`
+cytoplasm. GO itself says so. Cytoplasm, and its parent `GO:0005622`
+intracellular anatomical structure, carry the axiom `RO:0002162` *in taxon*
+`NCBITaxon:131567` cellular organisms, so every intracellular term (cytosol,
+nucleus, each organelle and what is below them) is restricted to cells. A virus
+is not a cellular organism. GO states where a viral protein is with the
+host-cell terms under `GO:0018995` host cellular component:
+
+| Cellular term | Host-cell term for a viral protein |
+|---|---|
+| `GO:0005737` cytoplasm | `GO:0030430` host cell cytoplasm |
+| `GO:0005829` cytosol | `GO:0044164` host cell cytosol |
+| `GO:0005634` nucleus | `GO:0042025` host cell nucleus |
+| `GO:0005739` mitochondrion | `GO:0033650` host cell mitochondrion |
+
+The rule covers every cellular-component term with that restriction, not only
+cytoplasm, and it is deterministic: the lineage is the first `OC` line of the
+UniProt record, and the restriction is GO's own axiom. It stops where the axiom
+stops. `GO:0005886` plasma membrane, `GO:0016020` membrane and `GO:0005576`
+extracellular region carry no such restriction in GO, so the check does not
+flag them, although host-cell terms exist for them too (`GO:0020002` host cell
+plasma membrane, `GO:0033644` host cell membrane, `GO:0043655` host
+extracellular region). A GOA row on such a term is
+`MODIFY` to the host-cell term (the same localization, stated the way GO states it
+for a virus), or `REMOVE` or `MARK_AS_OVER_ANNOTATED` if the localization itself
+is not supported. A `NEW` row, a `MODIFY` replacement, a core-function location or
+an isoform-specific term uses the host-cell term directly. A phage's host is a
+bacterium, and the same terms apply.
+
+In practice GOA already follows this. Across the 305 viral reviews on
+2026-12-22, no GOA row put a viral protein on a cells-only term, while 68 rows
+used host cell cytoplasm, 60 host cell plasma membrane and 15 host cell nucleus.
+The one violation was reviewer-written: 9CAUD/darB proposed a `NEW` cytoplasm
+row and named cytoplasm as its core location, and both now read host cell
+cytoplasm. `just validate` warns (`viral_host_terms`) so that a review cannot
+reintroduce one. Because the check rests on GO's axioms, it verifies them when it
+loads: if a GO snapshot stopped restricting cytoplasm, or stopped naming host
+cell cytoplasm as its counterpart, validation fails instead of quietly passing
+every viral row.
+
 ### Out of scope
 
-- **Viruses.** A viral protein in the host cell has its own term,
-  `GO:0030430` host cell cytoplasm. Whether GOA's `GO:0005737` rows on viral
-  proteins should move there is an open question.
 - **`NOT` rows.** "Not in the cytoplasm" is a negative claim and carries
   information.
 - **Entries whose lineage cannot be read** from the UniProt record beside the
@@ -284,7 +334,7 @@ over the eukaryotic `ACCEPT` rows and the `MODIFY` rows on propagated evidence
 | Covered only with a weaker qualifier | 155 | 3 |
 | Entailed only through a core-function location | 224 | 66 |
 | Entailed only through an organelle or structure, not cytosol | 555 | 152 |
-| Isoform argued in prose, no `isoform:` field | 68 | 21 |
+| "Isoform" mentioned in prose, no `isoform:` field (an upper bound) | 68 | 21 |
 | Narrowest strict subset | 2,558 | |
 
 Each row of the table is a place where a mechanical relabel would go wrong or
@@ -303,7 +353,9 @@ rest on something other than the row's own claim:
   of the cytoplasm. But these are the rows where a curator's "cytoplasm" most
   likely meant a second, cytosolic pool, and a relabel drops that hint without
   adding the cytosol row that would record it.
-- **Isoforms argued in prose** are invisible to any rule.
+- **Isoforms argued in prose** are invisible to any rule. The count is an upper
+  bound: it is every row whose summary or reason contains the word "isoform",
+  and not every such mention argues a distinction.
 - **Prose.** Even the narrowest strict subset (`ACCEPT` rows with a `located_in`
   qualifier and no isoform in field or prose, entailed by an annotation row on
   cytosol or a part of it) changes only the action. The summary and reason are the
@@ -342,6 +394,10 @@ and revisited reviews. Reviews merged before it are not retroactively defective.
   cytoplasm. Should it require a qualifier that entails, as this check does?
 - **Upstream.** Should UniProt's plain "Cytoplasm" sub-location be raised where its
   own evidence names the cytosol, as in the NPR1 example?
+- **Viral terms GO does not restrict.** Plasma membrane, membrane and
+  extracellular region carry no taxon restriction, so `viral_host_terms` does not
+  flag a viral protein on them, though host-cell terms exist. Should a review
+  prefer those too? That would be a convention of ours, not GO's axiom.
 - **Other near-root terms.** The same reasoning may apply to `GO:0005622`
   intracellular anatomical structure and, in part, to cell periphery
   (`projects/CELL_PERIPHERY_DEFINITIONS.md`).

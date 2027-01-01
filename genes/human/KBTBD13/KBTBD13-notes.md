@@ -1,0 +1,25 @@
+# KBTBD13 evidence notes
+
+## Human skeletal muscle
+
+The family study linked KBTBD13 variants to disease. [PMID:21109227](https://pubmed.ncbi.nlm.nih.gov/21109227/) “Analysis of affected families allowed narrowing of the candidate region on chromosome 15q22.31, and mutation screening led to the identification of a previously uncharacterized gene, KBTBD13, coding for a hypothetical protein and containing missense mutations that perfectly cosegregate with nemaline myopathy in the studied families.”
+
+A cohort including KBTBD13 measured force in patient muscle fibers. [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “We investigated the sarcomere length-dependence of force, a functional assay that provides insights into the contractile strength of muscle fibers as well as the length of the thin filaments, in muscle fibers from 51 patients with thin filament myopathy caused by mutations in NEB, ACTA1, TPM2, TPM3, TNNT1, KBTBD13, KLHL40, and KLHL41.” [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “Lower force generation at the sarcomere level was observed in muscle fibers from patients of all genotypes that were studied.”
+
+The kinetic measurements localize impaired relaxation to the thin filament. [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “A combination of transcranial magnetic stimulation-induced muscle relaxation, muscle fiber- and sarcomere-contractility assays, low-angle x-ray diffraction, and superresolution microscopy revealed that the impaired muscle-relaxation kinetics in NEM6 patients are caused by structural changes in the thin filament, a sarcomeric microstructure.” The published correction identifies the clinical Table 1 entry involved. “In Table 1, the KBTBD13 mutation for Study ID Biopsy NEM6-F10 was incorrect.” [PMID:38299595](https://doi.org/10.1172/JCI179111).
+
+## Biochemical activity
+
+The binding and contractility study identifies actin as the muscle interaction partner. [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “Using homology modeling and binding and contractility assays with recombinant KBTBD13, Kbtbd13-knockout and Kbtbd13R408C-knockin mouse models, and a GFP-labeled Kbtbd13-transgenic zebrafish model, we discovered that KBTBD13 binds to actin - a major constituent of the thin filament - and that mutations in KBTBD13 cause structural changes impairing muscle-relaxation kinetics.”
+
+The separate ligase study identifies the CUL3 interaction and assembled activity. [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/) “In this study, we show that KBTBD13 interacts with Cullin 3 (Cul3) and the BTB domain mediates this interaction.” [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/) “Our study further demonstrates that KBTBD13 is able to form a complex with Cul3 and Rbx1 to reconstitute a functional ubiquitin ligase capable of conjugating ubiquitin onto KBTBD13.”
+
+## Evidence boundaries
+
+The publication cache for PMID:31671076 now includes signed excerpts for the actin assay and the patient-fiber force comparison quoted below. The exact species of the recombinant template remains an open request. The research provider was unavailable during intake; these notes document the manual literature review.
+
+Figure 4 tested tagged protein expressed in mouse cell lines. “To determine whether KBTBD13 and components of proteasome machinery are expressed in the same subcellular compartments, Myc-Flag and GFP tagged KBTBD13 were expressed in C2C12 and 3T3 cells.” “Notably, KBTBD13 does not co-localize with alpha-actin, the major protein component of muscle thing filament (Fig. 4A) This may indicate that the disease mechanisms in KBTBD13 associated myopathy are fundamentally different from other types of NEMs.” “KBTBD13 often formed cytoplasmic inclusions and formations of these inclusion bodies were dependent on duration and the expression level of the protein (Fig. 4B).” [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/).
+
+Figure 6C directly tests binding of full-length protein to filaments. “The data demonstrate that both KBTBD13 and KBTBD13R408C bind to filamentous actin with comparable affinities (Figure 6C).” Figure 3 measures patient fiber mechanics. “In NEM6 patients, maximal tension of both slow-twitch and fast-twitch fibers was significantly lower than in fibers of control subjects (tension reduced by approximately 50%; Figure 3, E and F).” These assays establish binding and mechanics. Neither localizes endogenous KBTBD13 in human sarcomeres, so the core function has no human subcompartment assignment. [PMID:31671076](https://doi.org/10.1172/JCI124000).
+
+The Figure 3B assay identifies KBTBD13 itself as the ubiquitin acceptor. “293T cells were co-transfected with expression vectors for KBTBD13-Myc-Flag, Cul3 and Rbx1-Myc, and the immunocomplex of proteins was immobilized to anti-Flag beads.” “Immunoblot analysis using anti-HA antibodies identified ubiquitinated KBTBD13 only in the presence of Cul3 and Rbx1 (Fig. 3B).” The identity of a physiological muscle client remains open. [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/).

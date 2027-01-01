@@ -8,8 +8,7 @@
 - Full text read: PMID:16618812, PMID:18188153, PMID:24475223, PMID:29166604, PMID:9487126,
   PMID:19332540. All others abstract-only.
 - PMID:19332540 (palmitate, H4IIEC3 hepatocytes): shows JNK activation by mitochondrial ROS
-  and rescue of insulin signalling by SP600125 [PMID:19332540 "These results suggest that JNK
-  activation by palmitate contributed to palmitate-induced insulin resistance."]. Pan-JNK
+  and rescue of insulin signalling by SP600125 [source: PMID:19332540 "These results suggest that JNK activation by palmitate contributed to palmitate-induced insulin resistance."]. Pan-JNK
   pharmacology only; does not establish that JNK1 (vs JNK2) is responsible, so no NEW
   annotation (e.g. negative regulation of insulin receptor signalling) was proposed from it.
 - Mouse-sourced ISO rows were traced to their mouse (Q91Y86) source annotations in QuickGO
@@ -22,9 +21,7 @@
   cascade -> MODIFY to GO:0007254 JNK cascade (already carried).
 - GO:0097050 type B pancreatic cell apoptotic process (IMP, PMID:24475223) -> MODIFY to
   GO:2000675 negative regulation of type B pancreatic cell apoptotic process: JNK1 shRNA
-  increased apoptosis [PMID:24475223 "These data suggest that JNK1 protects against palmitate
-  and high glucose-induced β-cell apoptosis associated with reduced ER and mitochondrial
-  stress."].
+  increased apoptosis [source: PMID:24475223 "These data suggest that JNK1 protects against palmitate and high glucose-induced β-cell apoptosis associated with reduced ER and mitochondrial stress."].
 - Four bare protein binding rows (c-Jun, Syt4, GluR2L, GluR4 - all JNK1 substrates) -> REMOVE
   per protein-binding policy.
 - Over-annotated: GO:0034349 glial cell apoptotic process (IEP), GO:0048666 neuron

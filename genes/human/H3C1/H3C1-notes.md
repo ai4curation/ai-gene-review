@@ -1,0 +1,11 @@
+# H3C1 and the canonical H3.1 protein
+
+H3C1 is HGNC:4766. UniProt P68431 lists ten loci that encode the same polypeptide. The release tree labels its single human H3.1 leaf with HGNC:4766. This review assigns protein-level findings to that shared product. A peptide shared across the ten copies or a tagged H3.1 construct cannot identify the endogenous locus of origin. [source: PMID:12408966 "The multigene family encoding the five classes of replication-dependent histones has been identified from the human and mouse genome sequence."]
+
+H3.1 contributes structural material during replication-coupled assembly. H4 is its dimer partner, CAF-1 is the assembly factor, and H3.3 uses a different deposition pathway. [source: PMID:14718166 "The H3.1 and H3.3 complexes contain distinct histone chaperones, CAF-1 and HIRA, that we show are necessary to mediate DNA-synthesis-dependent and -independent nucleosome assembly, respectively."] [source: PMID:14718166 "Notably, these complexes possess one molecule each of H3.1/H3.3 and H4, suggesting that histones H3 and H4 exist as dimeric units that are important intermediates in nucleosome formation."]
+
+The H3.1 control in the H3T study was stable in living HeLa cells. [source: PMID:20498094 "HeLa cells stably expressing GFP-H3.1 or GFP-H3T were grown on a glass-bottom dish (Mat-tek)."] [source: PMID:20498094 "Because GFP-H3.1 was stably incorporated into nucleosomes in living cells, only a subtle recovery was observed, even at 20 min after photobleaching ( Fig. 3 A and B )."]
+
+The two HPA antibodies resolve the nucleoplasm at protein level. Each Reactome excerpt identifies the input, output or catalyst complex whose expanded reference entities include P68431. Extracellular events concern released chromatin. Reader-domain binding, enzyme-substrate contacts and affinity-purification hits do not give H3.1 its partners’ activities.
+
+CENP-A and canonical H3.1 occupy distinct nucleosomes. The structure of the human CENP-A particle establishes which H3-family protein it contains. [source: PMID:21743476 "In the human CENP-A nucleosome, the DNA is wrapped around the histone octamer, consisting of two each of histones H2A, H2B, H4 and CENP-A, in a left-handed orientation."]

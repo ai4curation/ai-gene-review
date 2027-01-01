@@ -6,45 +6,45 @@ Taxon: Homo sapiens (NCBITaxon:9606). 544 aa; two isoforms (Q96D53-1 displayed, 
 ## Identity and family
 - RecName in UniProt: "Atypical kinase COQ8B, mitochondrial"; EC=2.7.-.- (ECO:0000269|PubMed:38425362) [file:human/COQ8B/COQ8B-uniprot.txt].
 - Member of the protein kinase superfamily, ADCK protein kinase family (UbiB family of atypical/protein-kinase-like enzymes). SIMILARITY: "Belongs to the protein kinase superfamily. ADCK protein kinase family." [file:human/COQ8B/COQ8B-uniprot.txt].
-- One of five human UbiB/ADCK members (ADCK1-5); ADCK4/COQ8B is the closest paralog of ADCK3/COQ8A. Both are co-orthologs of yeast Coq8p [PMID:27499294 "Based on phylogenetic analyses defining ADCK3 and ADCK4 as co-orthologs of yeast Coq8p ... we propose to rename ADCK3 and ADCK4 as COQ8A and COQ8B, respectively."].
+- One of five human UbiB/ADCK members (ADCK1-5); ADCK4/COQ8B is the closest paralog of ADCK3/COQ8A. Both are co-orthologs of yeast Coq8p [source: PMID:27499294 "Based on phylogenetic analyses defining ADCK3 and ADCK4 as co-orthologs of yeast Coq8p ... we propose to rename ADCK3 and ADCK4 as COQ8A and COQ8B, respectively."].
 
 ## Molecular function — the atypical-kinase question
 - Adopts an atypical protein kinase-like fold; the KxGQ motif (155-158) occludes the canonical substrate-binding pocket; nucleotide binding relieves this autoinhibition [file:human/COQ8B/COQ8B-uniprot.txt DOMAIN and ACTIVITY REGULATION blocks].
 - ATP binding is supported: multiple ATP BINDING sites annotated (219, 237, 324-327, 372, 386; ECO:0000250 from COQ8A/Q8NI60); KW ATP-binding, Nucleotide-binding; GO:0005524 ATP binding IEA (UniProtKB-KW). Consistent with the nucleotide-gated mechanism.
 - Direct in vitro demonstration that COQ8B phosphorylates the COQ metabolon enzyme COQ3 (protein-kinase activity), but is NOT a small-molecule/lipid kinase:
-  - [PMID:38425362 "We therefore hypothesized that COQ8B could act as a COQ3 kinase"]
-  - [PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"]
-  - [PMID:38425362 "GC/MS analyses did not detect any phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule kinase"]
+  - [source: PMID:38425362 "We therefore hypothesized that COQ8B could act as a COQ3 kinase"]
+  - [source: PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"]
+  - [source: PMID:38425362 "GC/MS analyses did not detect any phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule kinase"]
   - This is the basis for the UniProt EC=2.7.-.- (PubMed:38425362) and the GO:0004672 protein kinase activity IDA (PMID:38425362).
 - The paralog/family-level work (COQ8A/yeast Coq8p) previously found NO canonical protein kinase activity in trans, and ATPase activity instead:
-  - [PMID:27499294 "we demonstrate that it lacks canonical protein kinase activity in trans. Instead, COQ8 has ATPase activity and interacts with lipid CoQ intermediates"]
+  - [source: PMID:27499294 "we demonstrate that it lacks canonical protein kinase activity in trans. Instead, COQ8 has ATPase activity and interacts with lipid CoQ intermediates"]
   - This underpins the NOT protein kinase activity / NOT protein phosphorylation annotations attributed to COQ8B via PMID:27499294, and the ATP hydrolysis activity (GO:0016887) ISS annotation.
 - Interpretation: the field has moved from "no protein kinase activity (2016, in trans, COQ8A)" to a specific, ATP-dependent COQ3 protein-kinase activity for COQ8B (2024). Both the NOT (protein kinase, in trans, family-level) and the positive IDA (COQ3-specific, COQ8B) annotations are legitimately in GOA and are kept; they describe different assays. Represent MF conservatively as ATP binding + (atypical) protein kinase activity; do NOT assert a small-molecule/lipid kinase MF (explicitly refuted for COQ8B in PMID:38425362).
 - UniProt FUNCTION hedges: "may act as a protein kinase that mediates phosphorylation of COQ3 (PubMed:38425362)"; a By-similarity lipid-kinase possibility is noted but "the small molecule kinase activity was not confirmed by another publication (PubMed:38425362)" [file:human/COQ8B/COQ8B-uniprot.txt].
 
 ## Biological process
 - Required for coenzyme Q10 (ubiquinone) biosynthesis; stabilizes/regulates the COQ metabolon ("complex Q"/CoQ synthome).
-  - [PMID:24270420 "Mutations in ADCK4 resulted in reduced CoQ10 levels and reduced mitochondrial respiratory enzyme activity in cells isolated from individuals with SRNS"]
+  - [source: PMID:24270420 "Mutations in ADCK4 resulted in reduced CoQ10 levels and reduced mitochondrial respiratory enzyme activity in cells isolated from individuals with SRNS"]
   - PATHWAY: "Cofactor biosynthesis; ubiquinone biosynthesis." [file:human/COQ8B/COQ8B-uniprot.txt].
   - GO:0006744 ubiquinone biosynthetic process has IDA (PMID:38425362), IMP (PMID:27499294), IBA and IEA support — well supported, core BP.
-- Required for podocyte migration [file:human/COQ8B/COQ8B-uniprot.txt "Required for podocyte migration (PubMed:24270420)."; PMID:24270420 "Knockdown of ADCK4 in podocytes resulted in decreased migration, which was reversed by CoQ10 addition."]. This is a downstream/tissue-level consequence of the CoQ role, not a distinct core molecular function.
+- Required for podocyte migration [source: file:human/COQ8B/COQ8B-uniprot.txt "Required for podocyte migration (PubMed:24270420)."] [source: PMID:24270420 "Knockdown of ADCK4 in podocytes resulted in decreased migration, which was reversed by CoQ10 addition."]. This is a downstream/tissue-level consequence of the CoQ role, not a distinct core molecular function.
 
 ## Localization
 - Mitochondrion / mitochondrial (inner) membrane, matrix face; also reported at cytosol and plasma/cell membrane (single-pass membrane protein).
   - SUBCELLULAR LOCATION: "Mitochondrion membrane ...; Single-pass membrane protein. Cytoplasm, cytosol. Cell membrane." [file:human/COQ8B/COQ8B-uniprot.txt].
-  - [PMID:24270420 "ADCK4 was expressed in glomerular podocytes and partially localized to podocyte mitochondria and foot processes"] — supports both mitochondrial and cell-membrane/foot-process localization.
+  - [source: PMID:24270420 "ADCK4 was expressed in glomerular podocytes and partially localized to podocyte mitochondria and foot processes"] — supports both mitochondrial and cell-membrane/foot-process localization.
   - GO:0005739 mitochondrion IDA (PMID:33988507, HPA GO_REF:0000052) and HTP (PMID:34800366); GO:0031966 mitochondrial membrane EXP (PMID:24270420, PMID:33988507). Core location = mitochondrial (inner) membrane. Cytosol (GO:0005829 IEA) and plasma membrane (GO:0005886 IEA/EXP) are supported by the record but are non-core/minor pools.
 
 ## Interactions
 - Homodimer (via transmembrane region) [PMID:25216398, cited in UniProt SUBUNIT].
-- Interacts with COQ6 and COQ7 [file:human/COQ8B/COQ8B-uniprot.txt "Interacts with COQ6 and COQ7 (PubMed:24270420)."].
+- Interacts with COQ6 and COQ7 [source: file:human/COQ8B/COQ8B-uniprot.txt "Interacts with COQ6 and COQ7 (PubMed:24270420)."].
 - Interacts with the multi-subunit COQ enzyme complex (COQ3, COQ4, COQ5, COQ6, COQ7, COQ9) [PMID:27499296, cited in UniProt SUBUNIT].
 
 ## Disease
 - Nephrotic syndrome 9 (NPHS9; MIM:615573) / primary CoQ10 deficiency-9 — steroid-resistant nephrotic syndrome (SRNS) with focal segmental glomerulosclerosis (FSGS); adolescence/adult onset in some cohorts.
-  - [PMID:24270420 "we identified mutations in the aarF domain containing kinase 4 (ADCK4) gene in 15 individuals with SRNS from 8 unrelated families"]
+  - [source: PMID:24270420 "we identified mutations in the aarF domain containing kinase 4 (ADCK4) gene in 15 individuals with SRNS from 8 unrelated families"]
   - [PMID:25967120] ADCK4-associated glomerulopathy causes adolescence-onset FSGS (cited in UniProt DISEASE/VARIANT blocks).
-  - Some patients respond partially to CoQ10 supplementation [PMID:24270420 "a patient with SRNS with a homozygous ADCK4 frameshift mutation had partial remission following CoQ10 treatment"].
+  - Some patients respond partially to CoQ10 supplementation [source: PMID:24270420 "a patient with SRNS with a homozygous ADCK4 frameshift mutation had partial remission following CoQ10 treatment"].
 
 ## Annotation-review decisions (summary)
 - GO:0004672 protein kinase activity IDA (PMID:38425362): ACCEPT — direct COQ3 phosphorylation; core (atypical) MF.
@@ -62,4 +62,4 @@ Taxon: Homo sapiens (NCBITaxon:9606). 544 aa; two isoforms (Q96D53-1 displayed, 
 
 ## 2026-10-11 completion pass (claude-code)
 
-Core MF changed from protein kinase activity to ATP hydrolysis activity (GO:0016887) [PMID:27499294 "COQ8 has ATPase activity and interacts with lipid CoQ intermediates"; PMID:38425362 "this pair stimulates ATPase activity of COQ8B by ten-fold"]. The COQ3 phosphorylation [PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"] used reconstituted ancestral proteins [PMID:38425362 "Unless otherwise stated, all the experimental work was performed using the tetrapod ancestral COQ proteins."]. Its IDA row is kept as non-core rather than removed. Status COMPLETE.
+Core MF changed from protein kinase activity to ATP hydrolysis activity (GO:0016887) [source: PMID:27499294 "COQ8 has ATPase activity and interacts with lipid CoQ intermediates"] [source: PMID:38425362 "this pair stimulates ATPase activity of COQ8B by ten-fold"]. The COQ3 phosphorylation [source: PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"] used reconstituted ancestral proteins [source: PMID:38425362 "Unless otherwise stated, all the experimental work was performed using the tetrapod ancestral COQ proteins."]. Its IDA row is kept as non-core rather than removed. Status COMPLETE.

@@ -12,12 +12,12 @@ literature.
 ## Biology
 
 - The R. sphaeroides slr1790 (hemJ) homolog has Protox activity when expressed in E. coli.
-  [PMID:20823222 "We overexpressed an slr1790 homolog of Rhodobacter sphaeroides in Escherichia coli and found that this recombinant protein possesses Protox activity in vitro."]
+  [source: PMID:20823222 "We overexpressed an slr1790 homolog of Rhodobacter sphaeroides in Escherichia coli and found that this recombinant protein possesses Protox activity in vitro."]
   Strain/locus not stated in the abstract; 2.4.1 has one HemJ, so attributed to Q53229.
 - Synechocystis HemJ: heme b protein, dimer, no activity with O2/artificial acceptors.
-  [PMID:29925590 "Using both oxygen and artificial electron acceptors, we detected no enzymatic activity with the purified HemJ.f"]
-- A. baylyi hemJ deletion: heme auxotroph. [PMID:21642412 "the organism became auxotrophic for heme"]
-- Alpha-proteobacteria use HemJ. [PMID:25108393 "Indeed, these bacteria possess HemJ sequences as do most of the other α-Proteobacteria, and therefore HemJ probably functions as a Protox in these bacteria."]
+  [source: PMID:29925590 "Using both oxygen and artificial electron acceptors, we detected no enzymatic activity with the purified HemJ.f"]
+- A. baylyi hemJ deletion: heme auxotroph. [source: PMID:21642412 "the organism became auxotrophic for heme"]
+- Alpha-proteobacteria use HemJ. [source: PMID:25108393 "Indeed, these bacteria possess HemJ sequences as do most of the other α-Proteobacteria, and therefore HemJ probably functions as a Protox in these bacteria."]
 
 ## Decisions
 

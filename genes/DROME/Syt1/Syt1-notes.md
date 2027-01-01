@@ -21,32 +21,22 @@
 
 ## What Syt1 does in the fly
 
-- The only synaptotagmin on synaptic vesicles [PMID:15263020 "We conclude from these experiments
-  that the remaining synaptotagmins are not present on synaptic vesicles in vivo, indicating Syt 1
-  is the only synaptic vesicle isoform in Drosophila."]. Syt4 is postsynaptic, Syt7 sits in a
+- The only synaptotagmin on synaptic vesicles [source: PMID:15263020 "We conclude from these experiments that the remaining synaptotagmins are not present on synaptic vesicles in vivo, indicating Syt 1 is the only synaptic vesicle isoform in Drosophila."]. Syt4 is postsynaptic, Syt7 sits in a
   peri-active-zone tubular compartment, Syt-alpha and Syt-beta are in neuroendocrine cells
   [PMID:15263020; PMID:33619613].
 - Major Ca2+ sensor for synchronous release; null removes synchronous release and unmasks
-  asynchronous release [PMID:12467593 "These results indicate that synaptotagmin is the major
-  Ca(2+) sensor for evoked release and functions to trigger synchronous fusion in response to
-  Ca(2+), while suppressing asynchronous release."]. C2B Ca2+-binding aspartates essential
-  [PMID:12110842 "These studies show that the Ca(2+)-binding motif of the C(2)B domain of
-  synaptotagmin is essential for synaptic transmission."]; C2A Ca2+ binding part of an
+  asynchronous release [source: PMID:12467593 "These results indicate that synaptotagmin is the major Ca(2+) sensor for evoked release and functions to trigger synchronous fusion in response to Ca(2+), while suppressing asynchronous release."]. C2B Ca2+-binding aspartates essential
+  [source: PMID:12110842 "These studies show that the Ca(2+)-binding motif of the C(2)B domain of synaptotagmin is essential for synaptic transmission."]; C2A Ca2+ binding part of an
   electrostatic switch [PMID:22279210]; C2A Ca2+ binding suppresses asynchronous release, C2B
   Ca2+ binding drives synchronous release [PMID:20679236]. C2B membrane penetration couples Ca2+
   binding to fusion [PMID:21307261].
 - Must be tethered to the synaptic vesicle: cytoplasmic or plasma-membrane-tethered Syt1 cannot
-  restore synchronous release or clamp spontaneous release [PMID:25775572 "Transgenic animals
-  expressing only the cytoplasmic C2 domains or full-length Syt1 tethered to the plasma membrane
-  failed to restore synchronous synaptic vesicle fusion, and also failed to clamp spontaneous
-  vesicle release."].
+  restore synchronous release or clamp spontaneous release [source: PMID:25775572 "Transgenic animals expressing only the cytoplasmic C2 domains or full-length Syt1 tethered to the plasma membrane failed to restore synchronous synaptic vesicle fusion, and also failed to clamp spontaneous vesicle release."].
 - Biochemistry on fly SYT1 (control protein in a SYT4 paper): Ca2+-dependent binding to PS
   liposomes and Ca2+-promoted t-SNARE binding; supports Ca2+-triggered SNARE-mediated fusion
   [PMID:20688915].
 - Clamp: null mutants have raised spontaneous release [PMID:7938019; PMID:8104705]; in
-  invertebrates complexin is the more prominent clamp [PMID:33619613 "Although SYT1 is the primary
-  candidate for a fusion clamp to prevent spontaneous release in mammals, that role is mediated
-  more prominently by CPX at invertebrate synapses."].
+  invertebrates complexin is the more prominent clamp [source: PMID:33619613 "Although SYT1 is the primary candidate for a fusion clamp to prevent spontaneous release in mammals, that role is mediated more prominently by CPX at invertebrate synapses."].
 - Endocytosis: needed for compensatory SV endocytosis (FALI) [PMID:14634669]; C2B poly-lysine and
   Ca2+-binding residues control vesicle size and endocytic rate [PMID:16600855]; docking and
   endocytosis largely Ca2+-independent [PMID:23283333; PMID:33619613]. Binds Stoned A/B
@@ -74,9 +64,7 @@
   non-SV paralogs Syt4, Syt7, Syt-alpha): MARK_AS_OVER_ANNOTATED.
 - GO:0031045 dense core granule (PTN000740739; mouse Syt1, Syt9/5, rat Syt1, worm SNT-2):
   sound for mammalian Syt1, untested in the fly, where Syt-alpha/beta are the DCV isoforms
-  [PMID:33619613 "It is unclear if the more abundant SYT isoforms (SYT1, SYT4, SYT7) also serve as
-  Ca2+-sensors for DCV fusion in Drosophila, given their established role for this step in many
-  mammalian neurons."]. UNDECIDED.
+  [source: PMID:33619613 "It is unclear if the more abundant SYT isoforms (SYT1, SYT4, SYT7) also serve as Ca2+-sensors for DCV fusion in Drosophila, given their established role for this step in many mammalian neurons."]. UNDECIDED.
 
 ## Text sources
 

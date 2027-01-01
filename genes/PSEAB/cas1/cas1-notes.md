@@ -8,15 +8,13 @@ quote from the cached record in `publications/`.
 
 PA14 carries a type I-F (Yersinia-subtype, "Csy") CRISPR-Cas system; `cas1`
 (PA14_33350) is the integrase of its adaptation stage. Type I-F has no standalone
-Cas2: [PMID:26586803 "A specific feature of type I-F systems is a fusion of cas2 and
-cas3 homologs, which are encoded on separate genes in other CRISPR"]. UniProt records
+Cas2: [source: PMID:26586803 "A specific feature of type I-F systems is a fusion of cas2 and cas3 homologs, which are encoded on separate genes in other CRISPR"]. UniProt records
 this from the PA14 side as "This bacteria does not encode Cas2; Cas1 must interact with
 a different protein to insert spacers (Probable)" — the partner is the Cas2 moiety of
 the Cas2-3 fusion encoded by `cas3`.
 
 Cas1 is the universal CRISPR protein:
-[PMID:19523907 "cas1) encodes the only universally conserved protein component of
-CRISPR immune systems"].
+[source: PMID:19523907 "cas1) encodes the only universally conserved protein component of CRISPR immune systems"].
 
 ## Biochemistry (this protein, this strain)
 
@@ -24,14 +22,11 @@ PMID:19523907 is a study of the PA14 Cas1 protein itself (PDB 3GOD, cited by Uni
 for the FUNCTION, COFACTOR, ACTIVITY REGULATION and SUBUNIT lines):
 
 - Catalysis and substrate specificity:
-  [PMID:19523907 "the Cas1 protein is a metal-dependent DNA-specific endonuclease that
-  produces double-stranded DNA fragments of approximately 80 base pairs in length"].
+  [source: PMID:19523907 "the Cas1 protein is a metal-dependent DNA-specific endonuclease that produces double-stranded DNA fragments of approximately 80 base pairs in length"].
   Note "DNA-specific" — the generic `GO:0003676 nucleic acid binding` understates this.
 - Metal dependence:
-  [PMID:19523907 "The 2.2 A crystal structure of the Cas1 protein reveals a distinct
-  fold and a conserved divalent metal ion-binding site"] and
-  [PMID:19523907 "Mutation of metal ion-binding residues, chelation of metal ions, or
-  metal-ion substitution inhibits Cas1-catalyzed DNA degradation"]. UniProt records
+  [source: PMID:19523907 "The 2.2 A crystal structure of the Cas1 protein reveals a distinct fold and a conserved divalent metal ion-binding site"] and
+  [source: PMID:19523907 "Mutation of metal ion-binding residues, chelation of metal ions, or metal-ion substitution inhibits Cas1-catalyzed DNA degradation"]. UniProt records
   Mn(2+)/Mg(2+) ligands at residues 190, 254, 268 from PDB 3GOD, with Mn(2+) supporting
   ss- and dsDNA cleavage and Mg(2+) only dsDNA, and inhibition by EDTA.
 - Oligomeric state: UniProt SUBUNIT "Homodimer (PubMed:19523907)", and the IntAct
@@ -45,17 +40,14 @@ detail above is taken from the UniProt feature table, not invented.
 
 The PA14 type I-F system was transplanted into E. coli and its adaptation genetics
 dissected:
-[PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex,
-an ortholog of the E. coli Cascade, and crRNA"]. The active-site requirement is
+[source: PMID:26586803 "both modes require, in addition to Cas1 and Cas2, intact Csy complex, an ortholog of the E. coli Cascade, and crRNA"]. The active-site requirement is
 specific:
-[PMID:26586803 "This is an expected result since D268 is a conserved metal coordinating
-residue and substitution of the corresponding residue in E. coli Cas1 also abolishes
-adaptation"] — i.e. the Cas1 D268A allele abolished spacer acquisition. This is the
+[source: PMID:26586803 "This is an expected result since D268 is a conserved metal coordinating residue and substitution of the corresponding residue in E. coli Cas1 also abolishes adaptation"] — i.e. the Cas1 D268A allele abolished spacer acquisition. This is the
 grounding for the CACAO IMP on `GO:0043571`, and it is PA14 Cas1 that was mutated, so
 the annotation is correctly attributed.
 
 Cas1 is *not* part of the interference machinery:
-[PMID:26586803 "Cas1 and Cas2 are not required for CRISPR interference (22)"]. That
+[source: PMID:26586803 "Cas1 and Cas2 are not required for CRISPR interference (22)"]. That
 matters for the `GO:0051607` call below.
 
 ## Curation decisions

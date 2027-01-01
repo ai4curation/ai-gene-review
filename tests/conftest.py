@@ -10,6 +10,17 @@ from pathlib import Path
 import pytest
 import vcr
 
+from ai_gene_review import render
+from ai_gene_review.tools import backfill_record_sections
+from ai_gene_review.validation import (
+    local_source_text,
+    quote_check,
+    quote_truncation,
+    source_statement_defects,
+    uniprot_quote_source,
+)
+from tests.frozen_repo import FROZEN_REPO
+
 
 CASSETTES_DIR = Path(__file__).parent / "cassettes"
 WORKING_TREE_GENES = Path(__file__).resolve().parents[1] / "genes"
@@ -28,6 +39,21 @@ def pytest_addoption(parser):
             "'all' re-records everything"
         ),
     )
+
+
+@pytest.fixture(autouse=True)
+def _no_uniprot_http_waits(monkeypatch):
+    """Keep the shared UniProt helper's pacing and back-off out of the test suite.
+
+    Without this, any test that reaches a migrated caller pays 0.1 s of pacing
+    per request, and one that strays onto a failing network pays ~30 s of
+    back-off. Tests that check the waits patch ``uniprot_http._sleep`` again
+    themselves, which overrides this.
+    """
+    from ai_gene_review import uniprot_http
+
+    monkeypatch.setattr(uniprot_http, "_sleep", lambda _seconds: None)
+    monkeypatch.setattr(uniprot_http, "MIN_INTERVAL", 0)
 
 
 @pytest.fixture(autouse=True)
@@ -68,6 +94,32 @@ def _vcr_cassette(request):
 
     with my_vcr.use_cassette(cassette_path):
         yield
+
+
+@pytest.fixture
+def frozen_local_sources(monkeypatch):
+    """Resolve ``file:`` and ``Reactome:`` quote sources in the frozen repository.
+
+    The quote checks default to the live checkout, where refetching a record would
+    change what a test reads. Any other ``project_root`` is left alone.
+    """
+    original = local_source_text.resolve_local_source
+
+    def resolve(reference_id, project_root=local_source_text.PROJECT_ROOT):
+        if project_root == local_source_text.PROJECT_ROOT:
+            project_root = FROZEN_REPO
+        return original(reference_id, project_root)
+
+    for module in (
+        local_source_text,
+        backfill_record_sections,
+        quote_check,
+        quote_truncation,
+        render,
+        source_statement_defects,
+        uniprot_quote_source,
+    ):
+        monkeypatch.setattr(module, "resolve_local_source", resolve)
 
 
 @pytest.fixture

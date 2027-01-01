@@ -12,15 +12,13 @@
 
 - Core: hormone activity, leptin receptor binding, leptin-mediated signaling pathway,
   negative regulation of appetite by leptin-mediated signaling, energy homeostasis,
-  extracellular region. [PMID:9618284 "enhanced levels of tyrosine phosphorylation of STAT3
-  and MAPK were detected in CHO-OBRb cells"]
+  extracellular region. [source: PMID:9618284 "enhanced levels of tyrosine phosphorylation of STAT3 and MAPK were detected in CHO-OBRb cells"]
 - GO:0005615 extracellular space is obsolete (QuickGO, checked this session), so
   extracellular region rows are accepted rather than refined.
 - DNA binding (ISO/IEA) traces to mouse MGI IDA from PMID:29519872, a paper on the
   Lnc-leptin enhancer locus contacting the Lep locus (DNA-DNA chromatin contact); the
   leptin protein does not bind DNA. Removed and recorded as a source defect against MGI.
-  [PMID:29519872 "Direct interaction was detected between DNA loci of Lnc-leptin and Lep in
-  mature adipocytes"]
+  [source: PMID:29519872 "Direct interaction was detected between DNA loci of Lnc-leptin and Lep in mature adipocytes"]
 - Megalin IPI rows (PMID:15131016, PMID:17324488): leptin is endocytic cargo of megalin
   (LRP2), not a signalling ligand of it; signaling receptor binding marked over-annotated,
   bare protein binding removed per policy.

@@ -22,8 +22,8 @@ Deep research: `just deep-research-falcon HORSE KRIT1 --fallback perplexity-lite
   - A0A9L0SR44 vs A0A3Q2GZV2: 716/719 identical, with one 17-residue gap.
   - A0A3Q2GZV2 vs human O00522: 726/736 identical, with no gaps.
   - A0A9L0SR44 lacks the residues equivalent to human 715-731 (`AGLVIKLLIKLNGQLMP` in horse A0A3Q2GZV2). It ends in a divergent `TKKQS` instead of `TERNS`.
-- The missing segment holds Leu717 and Leu721. These residues form the HEG1-binding groove at the FERM F1/F3 interface. In human KRIT1, the L717,721A mutant is well folded but fails to target to EC junctions [PMID:23007647 "Although well folded and expressed, KRIT1(L717,721A) failed to target to EC junctions"].
-- The Rap1 interface is retained, including Arg452 and the 430-452 region [PMID:21633110 "KRIT1 is an authentic Rap1-specific effector that binds strongly to the effector loop of active Rap1A"]. So are the N-terminal NPxY motifs, the ankyrin repeats and FERM F1/F2.
+- The missing segment holds Leu717 and Leu721. These residues form the HEG1-binding groove at the FERM F1/F3 interface. In human KRIT1, the L717,721A mutant is well folded but fails to target to EC junctions [source: PMID:23007647 "Although well folded and expressed, KRIT1(L717,721A) failed to target to EC junctions"].
+- The Rap1 interface is retained, including Arg452 and the 430-452 region [source: PMID:21633110 "KRIT1 is an authentic Rap1-specific effector that binds strongly to the effector loop of active Rap1A"]. So are the N-terminal NPxY motifs, the ankyrin repeats and FERM F1/F2.
 - Interpretation: this product most likely comes from an alternative 3' splice or terminal exon, unless it is a gene-model artefact. No transcript evidence was checked. If it is expressed, it is predicted to bind Rap1 without HEG1-dependent anchoring at junctions.
 - The earlier RESULTS.md feature-correspondence table is empty, because O00522 has no ACT_SITE/BINDING-type features. The earlier review did not identify the C-terminal difference. I left RESULTS.md unchanged.
 

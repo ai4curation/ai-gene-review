@@ -4,7 +4,7 @@
 
 EARS2 uses ATP to attach glutamate to both mitochondrial tRNA-Glu and mitochondrial tRNA-Gln. The two substrates therefore lead to different charged-tRNA products. Glutamyl-tRNA-Glu supplies glutamate for mitochondrial protein synthesis. Glutamyl-tRNA-Gln instead requires the separate GatCAB amidotransferase to convert its tRNA-bound glutamate to glutamine; EARS2 does not catalyze that amidation (PMID:19805282).
 
-The direct enzyme experiments used transit-sequence-deleted, His-tagged human EARS2 expressed in bacteria with native bovine and human placental mitochondrial tRNAs. In a separate reconstitution, human GatCAB converted the mischarged intermediate: [PMID:19805282 "Gln-tRNA Gln was clearly formed in the presence of hGatCAB"]. The associated HeLa knockdown experiments targeted GatCAB subunits, not EARS2. Full-length human EARS2 with a C-terminal EGFP tag was used separately to assess mitochondrial targeting (PMID:19805282).
+The direct enzyme experiments used transit-sequence-deleted, His-tagged human EARS2 expressed in bacteria with native bovine and human placental mitochondrial tRNAs. In a separate reconstitution, human GatCAB converted the mischarged intermediate: [source: PMID:19805282 "Gln-tRNA Gln was clearly formed in the presence of hGatCAB"]. The associated HeLa knockdown experiments targeted GatCAB subunits, not EARS2. Full-length human EARS2 with a C-terminal EGFP tag was used separately to assess mitochondrial targeting (PMID:19805282).
 
 ## Localization and mitochondrial proteomics
 

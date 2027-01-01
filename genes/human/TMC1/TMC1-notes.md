@@ -7,14 +7,11 @@ Contested/newly-assigned molecular function. Two questions are live at once:
 1. **Is TMC1 an ion channel at all, or only a component of the transduction apparatus?** This was a
    genuine long-running dispute, driven by the failure of TMC1 to reach the plasma membrane in
    heterologous cells. The 2024/2025 Neuron paper that largely settles it says so in its own abstract:
-   [PMID:39674179 "However, controversy persists because the heterogeneously expressed TMC1/2 in
-   cultured cells lack evidence of mechanical gating, primarily due to their absence from the plasma
-   membrane."]
+   [source: PMID:39674179 "However, controversy persists because the heterogeneously expressed TMC1/2 in cultured cells lack evidence of mechanical gating, primarily due to their absence from the plasma membrane."]
 2. **Is TMC1 also a lipid scramblase?** Structurally the same question as TMEM63A/TMEM63B, which a
    sibling review in this batch handled, and which the TMC field itself frames the same way, because
    TMC1 was modelled on the TMEM16 fold:
-   [PMID:30063209 "We generated a model of TMC1 based on X-ray and cryo-EM structures of TMEM16
-   proteins, revealing the presence of a large cavity near the protein-lipid interface"]
+   [source: PMID:30063209 "We generated a model of TMC1 based on X-ray and cryo-EM structures of TMEM16 proteins, revealing the presence of a large cavity near the protein-lipid interface"]
 
 ## Position taken
 
@@ -25,31 +22,22 @@ The asymmetry is deliberate and is the point of the review.
 ## The channel assignment
 
 Genetic necessity, with normal hair-bundle structure so the phenotype is not developmental:
-[PMID:22105175 "Tmc1(Δ)Tmc2(Δ) mice had profound vestibular dysfunction, deafness, and structurally
-normal hair cells that lacked all mechanotransduction activity"] and rescued by either paralogue
-[PMID:22105175 "Expression of either exogenous TMC1 or TMC2 rescued mechanotransduction in
-Tmc1(Δ)Tmc2(Δ) mutant hair cells."]
+[source: PMID:22105175 "Tmc1(Δ)Tmc2(Δ) mice had profound vestibular dysfunction, deafness, and structurally normal hair cells that lacked all mechanotransduction activity"] and rescued by either paralogue
+[source: PMID:22105175 "Expression of either exogenous TMC1 or TMC2 rescued mechanotransduction in Tmc1(Δ)Tmc2(Δ) mutant hair cells."]
 
 Permeation properties tracked to TMC subunit identity:
-[PMID:23871232 "Cells that expressed Tmc2 had high calcium permeability and large single-channel
-currents, while cells with mutant Tmc1 had reduced calcium permeability and reduced single-channel
-currents."] and [PMID:23871232 "The data demonstrate TMC1 and TMC2 are components of hair cell
-transduction channels and contribute to permeation properties."]
+[source: PMID:23871232 "Cells that expressed Tmc2 had high calcium permeability and large single-channel currents, while cells with mutant Tmc1 had reduced calcium permeability and reduced single-channel currents."] and [source: PMID:23871232 "The data demonstrate TMC1 and TMC2 are components of hair cell transduction channels and contribute to permeation properties."]
 
 Pore mapping by cysteine modification in hair cells:
-[PMID:30138589 "The data provide compelling evidence that TMC1 is a pore-forming component of sensory
-transduction channels in auditory and vestibular hair cells."]
+[source: PMID:30138589 "The data provide compelling evidence that TMC1 is a pore-forming component of sensory transduction channels in auditory and vestibular hair cells."]
 
 Six pore-region deafness mutations, all altering Ca2+ permeability (PMID:36191207).
 
 The remaining gap - mechanical gating of the human protein in a naive cell - was closed by forcing
 TMC1 to the plasma membrane with a CRISPRi screen:
-[PMID:39674179 "Further, whole-genome CRISPRi screening enabled wild-type human TMC1/2 localization in
-the plasma membrane, where they responded robustly to poking stimuli."], with a pore-identity argument
-[PMID:39674179 "Deafness-related TMC1 mutations altered the reversal potential of TMC1, indicating that
-TMC1/2 are pore-forming mechanotransduction channels."] and the conclusion
-[PMID:39674179 "our study provides evidence that human TMC1/2 are pore-forming, mechanically activated
-ion channels, supporting their roles as mechanotransduction channels in hair cells."]
+[source: PMID:39674179 "Further, whole-genome CRISPRi screening enabled wild-type human TMC1/2 localization in the plasma membrane, where they responded robustly to poking stimuli."], with a pore-identity argument
+[source: PMID:39674179 "Deafness-related TMC1 mutations altered the reversal potential of TMC1, indicating that TMC1/2 are pore-forming mechanotransduction channels."] and the conclusion
+[source: PMID:39674179 "our study provides evidence that human TMC1/2 are pore-forming, mechanically activated ion channels, supporting their roles as mechanotransduction channels in hair cells."]
 
 ## The scramblase assignment - why it is handled differently from TMEM63B
 
@@ -58,22 +46,15 @@ peer-reviewed groups using four different assay systems reported scrambling, and
 could dissociate the two activities. That evidence base does not exist for TMC1. What exists is:
 
 - **Peer-reviewed genetics showing necessity, not agency.**
-  [PMID:40073458 "We found that expression of either TMC1 or TMC2, was essential for PS
-  externalization."] and [PMID:40073458 "Tmc1/Tmc2 knockout mice and Tmie mutant mice lacked PS
-  externalization completely."] The title is exact about this - "necessary for scramblase activity" -
+  [source: PMID:40073458 "We found that expression of either TMC1 or TMC2, was essential for PS externalization."] and [source: PMID:40073458 "Tmc1/Tmc2 knockout mice and Tmie mutant mice lacked PS externalization completely."] The title is exact about this - "necessary for scramblase activity" -
   and the authors decline to go further:
-  [PMID:40073458 "However, it remains unclear whether TMC1 and TMC2 have a direct role in lipid
-  scrambling or an essential but indirect role, perhaps by providing a signal or environment that
-  enables lipid scrambling."]
+  [source: PMID:40073458 "However, it remains unclear whether TMC1 and TMC2 have a direct role in lipid scrambling or an essential but indirect role, perhaps by providing a signal or environment that enables lipid scrambling."]
   Note also that the Tmie mutant result cuts both ways: hair cells that still express TMC1/TMC2 but
   mislocalise them show no PS externalisation, so the requirement is for *functional, correctly placed*
   TMCs - which is what you would expect either of a direct scramblase or of an upstream permissive role.
 - **One direct translocation assay, in a preprint.**
-  [PMID:40631239 "Using reconstituted proteoliposomes and molecular dynamics simulations, we demonstrate
-  that both proteins facilitate phospholipid translocation across membrane bilayers, a process tuned by
-  cholesterol and enhanced by deafness-causing TMC1 mutations."] and
-  [PMID:40631239 "Here, we reveal that TMC1 and TMC2 are cholesterol-regulated lipid scramblases whose
-  activity modulates plasma membrane asymmetry."]
+  [source: PMID:40631239 "Using reconstituted proteoliposomes and molecular dynamics simulations, we demonstrate that both proteins facilitate phospholipid translocation across membrane bilayers, a process tuned by cholesterol and enhanced by deafness-causing TMC1 mutations."] and
+  [source: PMID:40631239 "Here, we reveal that TMC1 and TMC2 are cholesterol-regulated lipid scramblases whose activity modulates plasma membrane asymmetry."]
   **This is bioRxiv 2025.07.03.663083 and was still a preprint when this review was written** (no journal
   version in PubMed as of September 2026). It is flagged as such in `reference_review`.
 

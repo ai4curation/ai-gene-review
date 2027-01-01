@@ -22,7 +22,7 @@ and references differ.)
 Three genes this campaign were on `human-no-IBA-simple.csv` while carrying IBA rows, so this
 was queried rather than assumed. QuickGO returns **7 annotations for `UniProtKB:Q8NDY3`, none
 of them IBA**, with `numberOfHits == len(results)` asserted. UniProt agrees:
-`[file:human/ADPRHL1/ADPRHL1-uniprot.txt "PAN-GO; Q8NDY3; 0 GO annotations based on evolutionary models."]`.
+[source: file:human/ADPRHL1/ADPRHL1-uniprot.txt "PAN-GO; Q8NDY3; 0 GO annotations based on evolutionary models."].
 
 **Positive control** (a zero and a rejected query look identical): the same call pattern on
 `UniProtKB:P54922` (ADPRH) returns 15 annotations of which **2 are IBA**. The endpoint works,
@@ -56,14 +56,14 @@ It holds, on four independent lines, one of which is a direct measurement.
 
 ### 1. A measured in-vitro negative (not merely an absence of reports)
 
-`[PMID:17075046 "ARH2 and poly(ADP-ribose) glycohydrolase were inactive."]` — Ono *et al.*
+[source: PMID:17075046 "ARH2 and poly(ADP-ribose) glycohydrolase were inactive."] — Ono *et al.*
 assayed recombinant ARH2 against O-acetyl-ADP-ribose alongside ARH1 and ARH3 and found no
 activity. The Moss-lab family review restates the position across the whole assay panel:
-`[PMID:36497109 "Enzyme properties: ARH2 (so far) does not exhibit any enzymatic activities [70], consistent with differences in primary sequences from critical residues found in ARH1 (e.g., 54-SDDT-57, 302-DSDS-305)"]`
+[source: PMID:36497109 "Enzyme properties: ARH2 (so far) does not exhibit any enzymatic activities [70], consistent with differences in primary sequences from critical residues found in ARH1 (e.g., 54-SDDT-57, 302-DSDS-305)"]
 and, on the specific reaction the GO term names,
-`[PMID:36497109 "ARH2 does not appear to be responsible for hydrolysis of ADP-ribose-acceptor linkage."]`.
+[source: PMID:36497109 "ARH2 does not appear to be responsible for hydrolysis of ADP-ribose-acceptor linkage."].
 The Xenopus group reach the same conclusion citing the same biochemistry:
-`[PMID:32726316 "The sequence changes suggest binding of ADP-ribosylated protein substrates and cation-mediated catalysis are both abolished in Adprhl1 and biochemical assays have confirmed the lack of any comparable enzymatic activity"]`.
+[source: PMID:32726316 "The sequence changes suggest binding of ADP-ribosylated protein substrates and cation-mediated catalysis are both abolished in Adprhl1 and biochemical assays have confirmed the lack of any comparable enzymatic activity"].
 
 This is the difference between this gene and the ADGRA2 case. ADGRA2's coupling was
 **unmeasured**; ADPRHL1's hydrolase activity was **measured and not found**. Per the campaign's
@@ -71,16 +71,16 @@ own calibration that is the condition under which `REMOVE` is earned rather than
 `MARK_AS_OVER_ANNOTATED`.
 
 **And the field's own caveat is recorded rather than suppressed:**
-`[PMID:36497109 "However, the lack of ARH2 catalytic activity may be the result of the use of model substrates."]`
+[source: PMID:36497109 "However, the lack of ARH2 catalytic activity may be the result of the use of model substrates."]
 That caveat is why nothing in this review claims ADPRHL1 is inert; it claims the *arginine
 hydrolase* reaction is refuted. Those are different statements, and only the second is
 annotatable.
 
 ### 2. UniProt curates the loss on this exact entry
 
-`[file:human/ADPRHL1/ADPRHL1-uniprot.txt "lacks the metal-binding and substrate-binding residues"]`
+[source: file:human/ADPRHL1/ADPRHL1-uniprot.txt "lacks the metal-binding and substrate-binding residues"]
 (CAUTION) and
-`[file:human/ADPRHL1/ADPRHL1-uniprot.txt "showing no activity against O-acetyl-ADP-ribose"]`
+[source: file:human/ADPRHL1/ADPRHL1-uniprot.txt "showing no activity against O-acetyl-ADP-ribose"]
 (FUNCTION). The feature table carries **zero** `BINDING` and **zero** `ACT_SITE` features.
 For comparison ADPRH (P54922) has 14 such features spanning **20 distinct residue
 positions**, and ADPRS/ARH3 (Q9NX46) 14 spanning **17** — the census works in positions,
@@ -107,8 +107,8 @@ point from the other side: DraG at 27.5% keeps 9, more than ADPRHL1 keeps at nea
 identity.
 
 Two external checks that the alignment method is sane, both reproducing published figures:
-measured 46.6% vs `[PMID:32726316 "the 357 amino acid ADPRH and 354 aa ADPRHL1 share 46% sequence identity"]`,
-and measured 74.6% vs `[PMID:32726316 "Xenopus Adprhl1 being 75% identical to human ADPRHL1"]`.
+measured 46.6% vs [source: PMID:32726316 "the 357 amino acid ADPRH and 354 aa ADPRHL1 share 46% sequence identity"],
+and measured 74.6% vs [source: PMID:32726316 "Xenopus Adprhl1 being 75% identical to human ADPRHL1"].
 
 Site by site, the Mg²⁺ centre is dismantled: **D56→N58, D304→A306, S305→A307** lose the
 coordinating oxygen; S54→S56, D55→D57 and D302→E304 keep it. The one that decides it is
@@ -119,7 +119,7 @@ conservative; the mechanism does not. This is why the script reports a third, me
 `donor_group` column and rests on that rather than on a generic substitution matrix.
 
 This reproduces the paper's own residue list independently:
-`[PMID:27217161 "Three of the four critical aspartates of ADPRH have been lost in mammalian ADPRHL1 (hADPRH D56, D302, D304 lost, only D55 is conserved), suggesting that ADPRHL1 cation binding may be compromised."]`
+[source: PMID:27217161 "Three of the four critical aspartates of ADPRH have been lost in mammalian ADPRHL1 (hADPRH D56, D302, D304 lost, only D55 is conserved), suggesting that ADPRHL1 cation binding may be compromised."]
 
 ### 4. Reproducing the sibling ADPRH review's panel, and the one place we differ
 
@@ -141,15 +141,15 @@ reported.
 A lost active site is not a lost function, and ADPRHL1's function is real, essential and
 independent of catalysis:
 
-- `[PMID:27217161 "Recombinant Adprhl1 can localize to stripes adjacent to the Z-disc"]`, and
+- [source: PMID:27217161 "Recombinant Adprhl1 can localize to stripes adjacent to the Z-disc"], and
   morpholino knockdown in *Xenopus* blocks striated myofibril assembly and ventricle outgrowth.
-- `[PMID:32726316 "Mutant alleles encode discrete loss of 1, 3 or 4 amino acids from a di-arginine (Arg271-Arg272) containing peptide loop at the centre of the ancestral ADP-ribosylhydrolase site."]`
+- [source: PMID:32726316 "Mutant alleles encode discrete loss of 1, 3 or 4 amino acids from a di-arginine (Arg271-Arg272) containing peptide loop at the centre of the ancestral ADP-ribosylhydrolase site."]
   — CRISPR deletions in that loop abolish ventricular myofibril assembly. So the *cleft*
   matters even though the *chemistry* is gone.
 - The alignment reproduces the structural claim behind that from UniProt features alone:
   ADPRH's two adjacent adenosine-ribose-binding serines **S269/S270 align to ADPRHL1
   R271/R272**, matching
-  `[PMID:32726316 "The critical Adprhl1 deletion covers the exact structural position where in the active enzyme Adprh, two adjacent serines that support adenosine-ribose substrate binding are located."]`.
+  [source: PMID:32726316 "The critical Adprhl1 deletion covers the exact structural position where in the active enzyme Adprh, two adjacent serines that support adenosine-ribose substrate binding are located."].
   The subsite is not merely degraded — two small hydroxyls have been replaced by two long
   cationic side chains, which is a *change of function*, not a decay.
 
@@ -158,7 +158,7 @@ cleft"**, not "pseudoenzyme, therefore nothing".
 
 ### The one hedge that survives, stated as a hedge
 
-`[PMID:27217161 "Of particular note is the aspartate, D100, that could provide an alternative coordination site for metals but whose presence interferes with the phosphate groups of forcibly docked ADP."]`
+[source: PMID:27217161 "Of particular note is the aspartate, D100, that could provide an alternative coordination site for metals but whose presence interferes with the phosphate groups of forcibly docked ADP."]
 D100 is a *modelling suggestion*, hedged with "could", presented in the source as an obstacle to
 substrate docking rather than as a functional metal site, and never tested. It does not rescue
 `GO:0000287`, whose provenance is the ancestral catalytic Mg²⁺ site — but it is why the
@@ -277,11 +277,11 @@ to cardiomyocytes — **contributes zero annotations to GOA** (reference-project
 0 annotations, 0 entities). It is the only functional experiment ever performed on the *human*
 protein. Its results:
 
-- `[PMID:37880701 "Our results indicate that the expression of β1-integrin was significantly decreased in KO-CM, suggesting that ADPRHL1 deficiency disrupts the FAs in these cells"]`
-- `[PMID:37880701 "the expression of Paxillin, a structural protein in FAs, in KO-CM was markedly reduced"]`
-- `[PMID:37880701 "ADPRHL1 deficiency disrupted the formation of focal adhesions in cardiomyocytes by excessively upregulating the ROCK"]`–myosin II pathway
-- `[PMID:37880701 "the arrangement of sarcomeres was less regular"]` in knockout cardiomyocytes
-- `[PMID:37880701 "Our results demonstrated that ADPRHL1-deficient cardiomyocytes exhibited abnormal adhesion, calcium transients and electrophysiological activity."]`
+- [source: PMID:37880701 "Our results indicate that the expression of β1-integrin was significantly decreased in KO-CM, suggesting that ADPRHL1 deficiency disrupts the FAs in these cells"]
+- [source: PMID:37880701 "the expression of Paxillin, a structural protein in FAs, in KO-CM was markedly reduced"]
+- [source: PMID:37880701 "ADPRHL1 deficiency disrupted the formation of focal adhesions in cardiomyocytes by excessively upregulating the ROCK"]–myosin II pathway
+- [source: PMID:37880701 "the arrangement of sarcomeres was less regular"] in knockout cardiomyocytes
+- [source: PMID:37880701 "Our results demonstrated that ADPRHL1-deficient cardiomyocytes exhibited abnormal adhesion, calcium transients and electrophysiological activity."]
 
 Direction: knockout *decreases* focal adhesion formation, so wild-type ADPRHL1 *promotes* it —
 hence `GO:0051894 positive regulation of focal adhesion assembly`, not the bare
@@ -348,14 +348,14 @@ correction: "Inactive ADP-ribosylhydrolase ARH2", matching `ADPRH_HUMAN`'s
 ## Other literature, weighed and mostly not annotated
 
 - **`PMID:35816343`** (prostate cancer): a recurrent germline `p.D78V` allele in African-American
-  families; `[PMID:35816343 "expression of the wild-type ADPRHL1 in prostate cancer cells suppressed cell proliferation and oncogenesis"]`
-  and `[PMID:35816343 "the ADPRHL1 mutant activates PARP1"]`. This is ectopic expression in
+  families; [source: PMID:35816343 "expression of the wild-type ADPRHL1 in prostate cancer cells suppressed cell proliferation and oncogenesis"]
+  and [source: PMID:35816343 "the ADPRHL1 mutant activates PARP1"]. This is ectopic expression in
   cancer cell lines, one variant, one ancestry group; the direction (WT restrains PAR
   accumulation) is intriguing given the family, but there is no demonstration that ADPRHL1
   itself acts on ADP-ribose. **Not proposed as an annotation.** D78 is not one of the residues
   in the census's site set.
 - **`PMID:40801020`** (lung adenocarcinoma):
-  `[PMID:40801020 "ARH2 promotes M2 macrophage polarization and suppresses immune responses by regulating the FPR2/PI3K/AKT signaling pathway"]`.
+  [source: PMID:40801020 "ARH2 promotes M2 macrophage polarization and suppresses immune responses by regulating the FPR2/PI3K/AKT signaling pathway"].
   siRNA in a nanoparticle-delivery study; a tissue and direction opposite to the prostate work.
   Affinage itself rates it Low confidence. **Not proposed.**
 - **`PMID:34492228`** (HDAC4/MEF2/SUV39H1 repression of the *Adprhl1* promoter): this is about
@@ -368,7 +368,7 @@ correction: "Inactive ADP-ribosylhydrolase ARH2", matching `ADPRH_HUMAN`'s
   PMID and nothing rests on it, per the campaign's preprint rule. Worth knowing because the 2022
   review says `Thus far, an Arh2-deficient mouse model has not been reported.` and the mouse
   evidence in GOA is limited to
-  `[PMID:32726316 "Mice lacking Adprhl1 exons 3-4 are normal but production of the smaller ADPRHL1 species is unaffected"]`
+  [source: PMID:32726316 "Mice lacking Adprhl1 exons 3-4 are normal but production of the smaller ADPRHL1 species is unaffected"]
   — which is **not a null allele**, so it does not contradict the cardiac requirement.
 - **`PMID:12070318`** is UniProt's reference [1] for the isoform-1 mRNA only. It is a survey of
   the *ecto-ADP-ribosyltransferase* (ARTC) family — a **different** family from the ARH

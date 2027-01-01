@@ -8,7 +8,7 @@ UGT8 is **2-hydroxyacylsphingosine 1-beta-galactosyltransferase**, also known as
 galactosyltransferase (CGT) / ceramide UDP-galactosyltransferase / cerebroside synthase.
 
 - RecName from UniProt: "2-hydroxyacylsphingosine 1-beta-galactosyltransferase" with
-  EC=2.4.1.47 [file:human/UGT8/UGT8-uniprot.txt "EC=2.4.1.47"].
+  EC=2.4.1.47 [source: file:human/UGT8/UGT8-uniprot.txt "EC=2.4.1.47"].
 - FUNCTION: "Catalyzes the transfer of galactose to ceramide, a key enzymatic step in the
   biosynthesis of galactocerebrosides, which are abundant sphingolipids of the myelin membrane
   of the central nervous system and peripheral nervous system"
@@ -23,8 +23,7 @@ The transfer reaction produces **galactosylceramide (GalCer)** + UDP. This is a 
 parallel branch** from the UGCG glucosylceramide route: UGCG (glucosylceramide synthase) transfers
 Glc from UDP-Glc to ceramide on the cytosolic face of the Golgi, whereas UGT8 transfers Gal from
 UDP-Gal to ceramide on the luminal side of the ER. The two enzymes share no significant sequence
-homology (different evolutionary origin) [PMID:34080016, "the amino acid sequence of UGT8 shows no
-significant homology to GCS, which indicates different evolutionary origins of these enzymes"].
+homology (different evolutionary origin) [source: PMID:34080016 "the amino acid sequence of UGT8 shows no significant homology to GCS, which indicates different evolutionary origins of these enzymes"].
 
 ## Reaction / substrate specificity
 

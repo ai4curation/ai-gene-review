@@ -11,22 +11,22 @@
 - Rhea catalytic activity: RHEA:70787 L-citrulline(in) + L-ornithine(out) + H+(in) = L-citrulline(out) + L-ornithine(in) + H+(out).
 
 ## Broad basic-amino-acid specificity (in vitro)
-- [PMID:12807890 "Both transport L-isomers of ornithine, lysine, arginine, and citrulline by exchange and by unidirectional mechanisms, and they are inactivated by the same inhibitors."] ORC1=ORNT1; ORC2=ORNT2.
-- [PMID:12807890 "ORC2 has a broader specificity than ORC1, and L- and D-histidine, L-homoarginine, and D-isomers of ornithine, lysine, and ornithine are all substrates."]
+- [source: PMID:12807890 "Both transport L-isomers of ornithine, lysine, arginine, and citrulline by exchange and by unidirectional mechanisms, and they are inactivated by the same inhibitors."] ORC1=ORNT1; ORC2=ORNT2.
+- [source: PMID:12807890 "ORC2 has a broader specificity than ORC1, and L- and D-histidine, L-homoarginine, and D-isomers of ornithine, lysine, and ornithine are all substrates."]
 - Km values (UniProt, PubMed:12807890): ornithine 0.22 mM, lysine 0.8 mM, arginine 1.58 mM, citrulline 2.52 mM — ornithine highest affinity, consistent with ornithine being the primary physiological substrate.
 - Additional Rhea reactions in UniProt: L-arginine/L-ornithine antiport (RHEA:34991, EXP PubMed:12807890), L-ornithine/L-lysine antiport (RHEA:70799, EXP PubMed:12807890), plus by-similarity ornithine/H+ and lysine/H+ uniport.
 
 ## Substrate-specificity determinants
-- [PMID:22262851 title "Substrate specificity of the two mitochondrial ornithine carriers can be swapped by single mutation in substrate binding site."] Mutagenesis (R179, E180, W224) alters relative ornithine vs arginine/lysine transport (UniProt MUTAGEN features).
+- "Substrate specificity of the two mitochondrial ornithine carriers can be swapped by single mutation in substrate binding site." (PMID:22262851) (title) Mutagenesis (R179, E180, W224) alters relative ornithine vs arginine/lysine transport (UniProt MUTAGEN features).
 
 ## Localization
 - Mitochondrial inner membrane; multi-pass membrane protein (UniProt SUBCELLULAR LOCATION; ISS from yeast ortholog Q12375). Original disease paper localized to mitochondrial membrane (EXP PubMed:10369256). HTP mito proteome (PMID:34800366).
 
 ## Urea cycle role & disease
-- [PMID:10369256 "Our results show that ORNT1 encodes the mitochondrial ornithine transporter involved in UC function and is defective in HHH syndrome."]
+- [source: PMID:10369256 "Our results show that ORNT1 encodes the mitochondrial ornithine transporter involved in UC function and is defective in HHH syndrome."]
 - Neurospora crassa ARG13 / S. cerevisiae ARG11 are the fungal orthologs; identified ORNT1 by orthology; expression high in liver and dietary-protein regulated ([PMID:10369256]).
 - HHH syndrome (hyperornithinemia-hyperammonemia-homocitrullinuria; MIM:238970; MONDO:0009393): autosomal recessive urea-cycle disorder from biallelic SLC25A15 LoF. Confirmed by dismech KB (Hyperornithinemia_Hyperammonemia_Homocitrullinuria_Syndrome.yaml). Many pathogenic HHH variants (G27R, E180K, F188del, R275Q, etc.) abolish/reduce transport.
-- [PMID:12948741 "ORNT1, the gene defective in the hyperornithinemia-hyperammonemia-homocitrullinuria (HHH) syndrome, a urea cycle disorder"] ORNT2 rescues defective ornithine metabolism in HHH patient fibroblasts.
+- [source: PMID:12948741 "ORNT1, the gene defective in the hyperornithinemia-hyperammonemia-homocitrullinuria (HHH) syndrome, a urea cycle disorder"] ORNT2 rescues defective ornithine metabolism in HHH patient fibroblasts.
 
 ## GO term verification (OLS, current labels)
 - GO:0000064 L-ornithine transmembrane transporter activity — MF, correct core.
