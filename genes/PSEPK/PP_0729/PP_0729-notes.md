@@ -1,0 +1,9 @@
+# PP_0729 evidence notes
+
+Europe PMC returned no indexed papers for the target identifiers PP_0729, PP_RS28380, Q88PW9, AAN66354, WP_010951974 and G1G01-804-MONOMER. The KT2440 chromosome and the native expression study document the locus and its expression. The biochemical studies assay homologous proteins. [source: PMID:40413180 "P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed."]
+
+McGuire and colleagues localized nucleotide labeling within the N-terminal region of C. symbiosum PPDK. [source: PMID:8679615 "Subtilisin cleavage of the [alpha-32P]-8-azidoATP-photolabeled PPDK into domain-sized fragments, prior to SDS-PAGE analysis, allowed us to identify two sites of modification: one between residues 1 and 226 and the other between residues 227 and 334."] The later domain analysis assigns partial reactions to pairs of domains. [source: PMID:11468288 "The N-terminal and central His-455 domains catalyze partial reactions 1 and 2, whereas the C-terminal and central His-455 domains catalyze partial reaction 3."]
+
+The frozen InterPro2GO mapping assigns ATP binding through IPR002192 and IPR013815 and kinase activity through IPR002192. The ARBA00027723 rule contains a condition set requiring IPR002192 plus IPR013815. Those conditions can be met by a nucleotide-binding chain alone. [ARBA conditions](https://rest.uniprot.org/arba/ARBA00027723.json)
+
+QuickGO annotation/search, geneProductId=UniProtKB:Q88PW9,UniProtKB:Q88PX0,UniProtKB:Q88L53,UniProtKB:P22983, limit=200, returned 15 rows. Both complete-enzyme comparators carry electronic ATP-binding and kinase rows; the neighboring mobile-domain protein carries GO:0016772. The comparison checks mapping scope. The activity evidence comes from the experiments on the intact enzymes. The GO-CAM gene-product index contains no Q88PW9 entry.
