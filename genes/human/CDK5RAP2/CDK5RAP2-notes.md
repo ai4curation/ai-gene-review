@@ -31,3 +31,11 @@ The grouped P51654, Q8N158 and Q9Y625 record [PMID:29162697](https://pubmed.ncbi
 For the neural centrosome study [PMID:35709258](https://pubmed.ncbi.nlm.nih.gov/35709258/), the cached abstract lacks the partner list. The [IntAct query for Q96SN8](https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/id:Q96SN8?format=tab27&firstResult=0&maxResults=2000) returned 315 rows. Matching both publication and partner in either orientation identified anti-bait co-immunoprecipitation of RELA (Q04206, EBI-46449866) and CEP68 (Q76N32, EBI-46444397). Both records are positive. The latter is a multi-partner recovery. Neither demonstrates a binary binding mechanism. The Reactome cytosol records identify reaction compartments, with independent immunofluorescence support for a cytosolic pool.
 
 This reassessment used manual source review. No provider-generated report was available in the gene directory.
+
+### Follow-up on the microtubule assay and partner identifiers
+
+In the reconstitution experiments of [PMID:38424271](https://pubmed.ncbi.nlm.nih.gov/38424271/) (Figure 8d–e), CDK5RAP2 required EB3 for detectable recruitment and associated with shafts as well as ends. The core binding assignment is conditional on an end-binding partner. Direct binding to EB1 and recruitment by EB3 are separate observations.
+
+The [PANTHER 19.0 placement](CDK5RAP2-phylo.yaml) supports descent without intervening duplication. The precise origin of EB-dependent bundling and tracking remains uncertain. Variation of a short binding motif alone does not demonstrate loss of those activities or justify moving the Bilateria node without ortholog assays.
+
+UniProt identifies [P23258](https://www.uniprot.org/uniprotkb/P23258/entry) as TUBG1. Conversely, [P51654](https://www.uniprot.org/uniprotkb/P51654/entry), [Q8N158](https://www.uniprot.org/uniprotkb/Q8N158/entry) and [Q9Y625](https://www.uniprot.org/uniprotkb/Q9Y625/entry) are glypicans. The potential GPC/GCP transposition concerns the With/From values in the grouped IPI row. The abstract of [PMID:29162697](https://pubmed.ncbi.nlm.nih.gov/29162697/) does not settle the mapping. The three checks request inspection of the original identifiers without assigning replacement accessions.
