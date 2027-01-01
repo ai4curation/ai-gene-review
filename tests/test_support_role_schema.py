@@ -34,3 +34,11 @@ def test_model_accepts_each_role(role):
 def test_model_rejects_unknown_role():
     with pytest.raises(ValidationError):
         SupportingTextInReference(reference_id="PMID:1", supporting_text="q", support_role="REFUTES")
+
+
+def test_contradicts_description_states_the_not_row_rule():
+    """The per-value text a curator reads must match counts_as_evidence on NOT rows."""
+    sv = SchemaView(str(SCHEMA))
+    text = " ".join(sv.get_enum("SupportRoleEnum").permissible_values["CONTRADICTS"].description.split())
+    assert "withdraws the negation" in text
+    assert "MODIFY" in text

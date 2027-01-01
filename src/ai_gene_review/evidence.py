@@ -44,7 +44,7 @@ NON_EVIDENCE_ROLES = frozenset({"CONSISTENT_WITH", "CONTRADICTS"})
 #: quote that contradicts the term is the case for the verdict. On a refining
 #: ``MODIFY`` (membrane -> plasma membrane) the term is true, so ``CONTRADICTS``
 #: would be a curation mistake there; admitting ``MODIFY`` costs nothing.
-REJECTING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED", "MODIFY"})
+TERM_REJECTING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED", "MODIFY"})
 
 #: Review actions that withdraw a NOT (negated) annotation. On a NOT row the
 #: claim is the opposite of the term, so a quote against the term is its case
@@ -74,7 +74,7 @@ def counts_as_evidence(item: object, action: str | None, *, negated: bool) -> bo
     ``SUPPORTS`` item is evidence (the default, so undeclared quotes always
     count); ``CONSISTENT_WITH`` never is. A ``CONTRADICTS`` item is evidence
     where the row's verdict stands against the term. On an ordinary row that is
-    when the action rejects the term as written (``REJECTING_ACTIONS``). On a
+    when the action rejects the term as written (``TERM_REJECTING_ACTIONS``). On a
     NOT row (*negated*), whose claim is the opposite of the term, it is unless
     the action withdraws that claim (``WITHDRAWING_ACTIONS``): refining a NOT
     term with ``MODIFY`` keeps the negation. *negated* is keyword-only so that a
@@ -105,4 +105,4 @@ def counts_as_evidence(item: object, action: str | None, *, negated: bool) -> bo
         return False
     if negated:
         return action not in WITHDRAWING_ACTIONS
-    return action in REJECTING_ACTIONS
+    return action in TERM_REJECTING_ACTIONS

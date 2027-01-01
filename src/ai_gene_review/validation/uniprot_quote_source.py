@@ -919,8 +919,8 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     without one. One real item clears the claim; the flagged items then stay
     per-quote warnings. What counts is decided by :func:`counts_as_evidence`: a
     ``SUPPORTS`` item (the default) always; a ``CONTRADICTS`` item where the
-    row's verdict stands against the term (a rejecting action, or a NOT row that
-    is kept or refined); ``CONSISTENT_WITH`` never. A label declared either way
+    row's verdict stands against the term (an action that rejects the term, or a
+    NOT row unless the verdict withdraws the negation); ``CONSISTENT_WITH`` never. A label declared either way
     still puts the claim in scope.
 
     A quote that
@@ -1074,8 +1074,9 @@ def validate_uniprot_quote_sources(
                 "behind the record (its RP lines and evidence tags name it), or deep research. "
                 "An item counts as evidence when its support_role is SUPPORTS (the default), "
                 "or CONTRADICTS where the verdict stands against the term: a REMOVE, "
-                "MARK_AS_OVER_ANNOTATED or MODIFY row, or a negated (NOT) row that is kept or "
-                "modified. Items declared CONSISTENT_WITH never count as evidence. "
+                "MARK_AS_OVER_ANNOTATED or MODIFY row, or a negated (NOT) row unless the "
+                "verdict withdraws the negation (REMOVE, MARK_AS_OVER_ANNOTATED). Items "
+                "declared CONSISTENT_WITH never count as evidence. "
                 "If nothing supports the claim, remove the label quotes from supported_by "
                 "(changing the action alone does not clear this) and say in review.reason "
                 "that no evidence was found"

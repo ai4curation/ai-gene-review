@@ -121,7 +121,7 @@ class SupportRoleEnum(str, Enum):
     """
     CONTRADICTS = "CONTRADICTS"
     """
-    Stands against the annotated term: counter-evidence, or the keyword or ARBA line a wrong or over-propagated annotation rests on. Counts as evidence only for a verdict that rejects the term as written (REMOVE, MARK_AS_OVER_ANNOTATED, MODIFY).
+    Stands against the annotated term: counter-evidence, or the keyword or ARBA line a wrong or over-propagated annotation rests on. Counts as evidence where the verdict stands against the term: on an ordinary row when the verdict rejects the term as written (REMOVE, MARK_AS_OVER_ANNOTATED, MODIFY); on a NOT (negated) row, whose claim is the opposite of its term, unless the verdict withdraws the negation (REMOVE, MARK_AS_OVER_ANNOTATED).
     """
 
 
