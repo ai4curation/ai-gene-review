@@ -2,4 +2,4 @@
 
 RYK pseudokinase; kinase/ATP rows removed/marked, Wnt receptor activity proposed on genetics, direct binding unmeasured.
 
-Fetched full GOA set (36 rows incl. NEW) 2026-12-31; verdicts {'KEEP_AS_NON_CORE': 24, 'REMOVE': 2, 'MARK_AS_OVER_ANNOTATED': 1, 'TOO_GENERAL': 1, 'ACCEPT': 6, 'NEW': 2}. Quotes verified verbatim against cached publications (abstract or full text as cached), never titles. WormBase description fetched and checked as uncited background. Phylo run where IBA rows exist.
+Full GOA set fetched 2026-12-31; 36 rows incl. 2 NEW; verdicts {'KEEP_AS_NON_CORE': 25, 'REMOVE': 1, 'ACCEPT': 7, 'MARK_AS_OVER_ANNOTATED': 1, 'NEW': 2}. Revised 2026-12-31 after claude-review: per-row reasons differentiated, supporting quotes re-selected to bear on each term (abstract/UniProt/phylo; no quote asserted where the cached abstract does not support the term), and abstract-only-cache quotes corrected. WormBase description checked as uncited background. Phylo run where IBA rows exist. NOT|enables GO:0004714 ACCEPTed (PAINT asserts the pseudokinase fact); WIF-domain Wnt receptor activity proposed NEW, direct binding unmeasured.
