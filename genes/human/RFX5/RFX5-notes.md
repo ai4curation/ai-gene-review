@@ -1,0 +1,51 @@
+# RFX5 curation notes
+
+## What this review rests on
+
+No provider deep-research report was produced for RFX5. `just deep-research-falcon human RFX5
+--fallback perplexity-lite` failed because neither provider is reachable from this environment
+(the client reported `Provider 'falcon' not available. Available: openscientist, claude_code`, then
+the same for perplexity), and a subsequent `just deep-research-openscientist human RFX5` had not
+returned when the review was written. Nothing here is a substitute for that report: this file
+records which sources the review was actually built from, so the next curator knows what was and
+was not read.
+
+The review was written from the 14 publications cached by `just fetch-gene-pmids`, the UniProt
+record, and the GOA rows. Ten of those publications are abstract-only; the two that matter most for
+the gene's mechanism, PMID:10938133 and PMID:16464847, are among them, so the promoter-occupancy
+and domain-mapping detail behind several rows is unread. `just paint-losses human RFX5` reports no
+IRD or IKR on this gene's lineage, so the IBA rows are current. `just phylo human RFX5` was not run:
+it needs the PANTHER release download, and no IBA row is overruled here.
+
+## The gene in one paragraph
+
+RFX5 is the DNA-binding subunit of RFX, the trimeric complex that occupies the X box of MHC class II
+promoters; two RFX5 molecules assemble with one RFXAP and one RFXANK
+[source: file:genes/human/RFX5/RFX5-uniprot.txt "The RFX heterotetrameric complex consists of 2"].
+Binding is a property of the assembled complex rather than of any subunit
+[source: PMID:10938133 "DNA binding was dependent on RFX complex formation, and transactivation was dependent on a region of RFX5."],
+which is why three separate subunit defects give one shared phenotype: patient cells lose RFX binding
+at the X box [source: PMID:7744245 "Most patients exhibit a characteristic defect in the binding of a nuclear complex, RFX, to the X box motif of MHC class II promoters."].
+RFX5 also carries the proline-rich segment through which the coactivator CIITA is recruited
+[source: PMID:10938133 "RFX5 was found to interact with CIITA, and this interaction was dependent on a proline-rich domain within RFX5."].
+
+## Two things worth knowing before re-reviewing
+
+**RFX5 is not only an activator.** At the COL1A2 promoter it associates with its own corepressor set
+[source: PMID:16464847 "RFX5 specifically interacts with histone deacetylase 2 (HDAC2) and the mammalian transcriptional repressor (mSin3B), whereas RFX1 preferably interacts with HDAC1 and mSin3A."],
+which is the basis of the proposed `GO:0001227` row and of the decision to keep the unsigned
+`GO:0006357` rather than treat it as redundant beside the positive-regulation rows.
+
+**Three annotations cite a paper whose abstract does not mention RFX5.** PMID:19041327 is about HDAC2
+deacetylating CIITA; it carries the `GO:0001221`, `GO:0045348` and `GO:0045944` rows. Those claims are
+independently established, so the rows are accepted, but on other evidence rather than on anything
+readable in the cached text. Its `reference_review` records this as `UNVERIFIED`; the full text would
+settle it.
+
+## Related records in this repository
+
+The RFX complex and CIITA are modelled together in
+`modules/rfx_ciita_mhc_class_ii_transcription.yaml`, which cites RFX5 as the DNA-binding unit and
+records the missing GO term for the RFX complex itself as a `proposed_new_terms` entry. The partner
+side is recorded reciprocally: CIITA's review lists RFX5 in `substrates`, and this review lists CIITA
+(and HDAC2) in the `substrates` of its coregulator-binding core function.
