@@ -495,8 +495,13 @@ been able to directly measure the conductivity of the PcECN and AvECN" (PMID:372
 
 The inference that would have filled the gap — read the activity off the heme packing — is
 the one this project has measured and rejected. The same nearest-neighbour spacing occurs in
-pentaheme nitrite reductases, which are not wires, and the authors reach that conclusion from
-their own data too: "Similar four-heme arrays can also be identified in multi-heme enzymes."
+pentaheme nitrite reductases, which are not wires. The authors report the same observation:
+
+[source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes, implying that this arrangement is an optimal path for efficient electron transfer"]
+
+They draw the opposite inference from it, reading the shared arrangement as evidence that it
+is an efficient transfer path rather than as a limit on what the arrangement can tell you.
+The conclusion below is this project's, not theirs.
 So the geometry places these proteins in the class structurally while establishing nothing
 about the activity, and both reviews record the conductivity as a `knowledge_gaps` entry with
 a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
