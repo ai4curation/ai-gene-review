@@ -13,9 +13,8 @@ import re
 from typing import Any, Literal, Protocol
 
 import yaml
-from ai_gene_review.evidence import evidence_matches
+from ai_gene_review.evidence import counts_as_evidence, evidence_matches
 from ai_gene_review.validation.nd_policy import cites_search, review_gene_dir
-from ai_gene_review.validation.uniprot_quote_source import counts_as_evidence
 from pydantic import BaseModel, ConfigDict, Field
 from linkml_runtime.utils.schemaview import SchemaView
 from linkml_data_qc.config import QCConfig

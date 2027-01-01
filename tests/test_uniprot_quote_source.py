@@ -710,6 +710,8 @@ def test_malformed_supported_by_item_does_not_crash():
     # a paper quoted against the term is the evidence for rejecting it
     ("REMOVE", []),
     ("MARK_AS_OVER_ANNOTATED", []),
+    # a sign or lateral correction (MODIFY) also rejects the annotated term
+    ("MODIFY", []),
     # but it is no evidence for keeping the term
     ("ACCEPT", ["existing_annotations[0].review.supported_by"]),
     ("KEEP_AS_NON_CORE", ["existing_annotations[0].review.supported_by"]),

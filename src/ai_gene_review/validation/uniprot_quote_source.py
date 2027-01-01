@@ -88,6 +88,11 @@ from typing import Any, Dict, FrozenSet, List, Optional, Set, Tuple
 
 import yaml
 
+from ai_gene_review.evidence import (
+    NON_EVIDENCE_ROLES,
+    counts_as_evidence,
+    support_role,
+)
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
     _validator,
@@ -787,49 +792,6 @@ class QuoteFinding:
     support_role: str = "SUPPORTS"
 
 
-#: Declared roles that say a quote is not evidence for the annotated term (or
-#: core function) it sits under. Such a quote is not reported as if it were.
-NON_EVIDENCE_ROLES = frozenset({"CONSISTENT_WITH", "CONTRADICTS"})
-
-#: Review actions that reject the annotated term. On such a row a quote that
-#: contradicts the term is the evidence for the verdict.
-REJECTING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED"})
-
-
-def _support_role(item: Any) -> str:
-    """The declared ``support_role`` of a quote item; ``SUPPORTS`` when absent.
-
-    >>> _support_role({"support_role": "CONTRADICTS"})
-    'CONTRADICTS'
-    >>> _support_role({"supporting_text": "q"})
-    'SUPPORTS'
-    >>> _support_role("PMID:1")
-    'SUPPORTS'
-    """
-    return (item if isinstance(item, dict) else {}).get("support_role") or "SUPPORTS"
-
-
-def counts_as_evidence(item: Any, action: Optional[str]) -> bool:
-    """Whether a quote item is evidence for the review's verdict on its row.
-
-    ``support_role`` is relative to the annotated term. A ``SUPPORTS`` item is
-    evidence; a ``CONTRADICTS`` item is evidence only where the action rejects
-    the term (``REMOVE``, ``MARK_AS_OVER_ANNOTATED``); ``CONSISTENT_WITH`` never is.
-    *action* is None for a core function, which asserts its activity.
-
-    >>> counts_as_evidence({}, "ACCEPT")
-    True
-    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "ACCEPT")
-    False
-    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "REMOVE")
-    True
-    >>> counts_as_evidence({"support_role": "CONSISTENT_WITH"}, "REMOVE")
-    False
-    """
-    role = _support_role(item)
-    return role == "SUPPORTS" or (role == "CONTRADICTS" and action in REJECTING_ACTIONS)
-
-
 _ELEMENT = re.compile(r"^(existing_annotations|core_functions)\[(\d+)\]")
 
 
@@ -877,7 +839,7 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
     """Flagged UniProt quotes in a review document."""
     findings: List[QuoteFinding] = []
     for item_path, reference_id, item in iter_local_quote_items(data):
-        path, quote, role = f"{item_path}.supporting_text", item["supporting_text"], _support_role(item)
+        path, quote, role = f"{item_path}.supporting_text", item["supporting_text"], support_role(item)
         source = resolve_local_source(reference_id, project_root)
         if source is None or not is_uniprot_source(source):
             continue
@@ -956,8 +918,8 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     and has no item that counts as evidence (:func:`counts_as_evidence`)
     without one. One real item clears the claim; the flagged items then stay
     per-quote warnings. A ``SUPPORTS`` item (the default) counts; a
-    ``CONTRADICTS`` item counts only on a row that rejects the term;
-    ``CONSISTENT_WITH`` never does. A label declared either way still puts the
+    ``CONTRADICTS`` item counts only on a row that rejects the term as written
+    (``REJECTING_ACTIONS``); ``CONSISTENT_WITH`` never does. A label declared either way still puts the
     claim in scope.
 
     A quote that
@@ -1103,7 +1065,8 @@ def validate_uniprot_quote_sources(
             "This claim cites a UniProt label (name, keyword, DR GO line, sequence), protein "
             "existence, or an unvetted prediction (ARBA, submitter import, machine-generated "
             "name), and none of its supported_by items that counts as evidence (support_role "
-            "SUPPORTS, the default, or CONTRADICTS on a REMOVE or MARK_AS_OVER_ANNOTATED row) "
+            "SUPPORTS, the default, or CONTRADICTS on a REMOVE, MARK_AS_OVER_ANNOTATED or "
+            "MODIFY row) "
             "is anything else; the claim has no evidence behind it",
             path=claim,
             suggestion=(

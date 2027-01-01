@@ -415,6 +415,8 @@ def test_kept_nd_earns_no_credit(tmp_path):
     # a paper quoted against the term is the evidence for rejecting it
     ("CONTRADICTS", "REMOVE", 1),
     ("CONTRADICTS", "MARK_AS_OVER_ANNOTATED", 1),
+    # positive -> negative regulation of X: the opposite-sign paper is the case for it
+    ("CONTRADICTS", "MODIFY", 1),
     ("CONSISTENT_WITH", "REMOVE", 0),
 ])
 def test_literature_quote_respects_support_role(tmp_path, role, action, counted):

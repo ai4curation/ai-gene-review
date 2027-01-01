@@ -1074,7 +1074,8 @@ is the evidence for the removal. A declared label quote does not raise the
 per-quote label warnings but is still a label, so it never clears
 `uniprot_quote_label_only_support`. What counts as evidence there, and for the
 compliance score's literature quote, is a `SUPPORTS` item (the default), or a
-`CONTRADICTS` item on a `REMOVE` or `MARK_AS_OVER_ANNOTATED` row;
+`CONTRADICTS` item on a `REMOVE`, `MARK_AS_OVER_ANNOTATED` or `MODIFY` row (a
+sign correction such as positive to negative regulation included);
 `CONSISTENT_WITH` never is. A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
