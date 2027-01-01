@@ -10,20 +10,20 @@ Hsp20 is a small heat shock protein (sHSP) of the alpha-crystallin/Hsp20 family 
 "The oligomeric plasticity of Hsp20 of Sulfolobus acidocaldarius protects environment-induced protein aggregation and membrane destabilization"
 
 Key findings:
-- ~24-mer at room temperature (25 degrees C); higher oligomeric forms at higher temperature (50-70 degrees C) and lower pH (3.0-5.0) [PMID:30293966 "the existence of a ~24-mer of Hsp20 at room temperature (25 degrees C) and a higher oligomeric form at higher temperature (50-70 degrees C) and lower pH (3.0-5.0)"]
-- Dimer is the functional conformation in the presence of aggregating substrate proteins [PMID:30293966 "we identified a dimeric form of protein as the functional conformation in the presence of aggregating substrate proteins"]
-- Hydrophobic microenvironment regulates oligomeric plasticity [PMID:30293966 "The hydrophobic microenvironment mainly regulates the oligomeric plasticity of Hsp20"]
-- Protects against stress-induced protein aggregation [PMID:30293966 "key role in the protection of stress-induced protein aggregation"]
-- Interacts with membrane lipids via hydrophobic interaction [PMID:30293966 "Hsp20 interacts with membrane lipids via a hydrophobic interaction"]
-- Lowers the propensity of in vitro phase transition of bacterial and archaeal lipids [PMID:30293966 "it lowers the propensity of in vitro phase transition of bacterial and archaeal lipids"]
-- Found in secretory vesicles [PMID:30293966 "Hsp20, despite being a non-secreted protein, has been reported to be present in secretory vesicles"]
+- ~24-mer at room temperature (25 degrees C); higher oligomeric forms at higher temperature (50-70 degrees C) and lower pH (3.0-5.0) [source: PMID:30293966 "the existence of a ~24-mer of Hsp20 at room temperature (25 °C) and a higher oligomeric form at higher temperature (50 °C-70 °C) and lower pH (3.0-5.0)."]
+- Dimer is the functional conformation in the presence of aggregating substrate proteins [source: PMID:30293966 "we identified a dimeric form of protein as the functional conformation in the presence of aggregating substrate proteins"]
+- Hydrophobic microenvironment regulates oligomeric plasticity [source: PMID:30293966 "The hydrophobic microenvironment mainly regulates the oligomeric plasticity of Hsp20"]
+- Protects against stress-induced protein aggregation [source: PMID:30293966 "key role in the protection of stress-induced protein aggregation"]
+- Interacts with membrane lipids via hydrophobic interaction [source: PMID:30293966 "Hsp20 interacts with membrane lipids via a hydrophobic interaction"]
+- Lowers the propensity of in vitro phase transition of bacterial and archaeal lipids [source: PMID:30293966 "it lowers the propensity of in vitro phase transition of bacterial and archaeal lipids"]
+- Found in secretory vesicles [source: PMID:30293966 "Hsp20, despite being a non-secreted protein, has been reported to be present in secretory vesicles"]
 
 ### PMID:34637594 - Roy et al. (2022) FEBS J
 "Archaeal Hsp14 drives substrate shuttling between small heat shock proteins and thermosome"
 
 Key findings relevant to Hsp20:
-- Hsp20 forms hetero-oligomers with Hsp14 at 50-70 degrees C [PMID:34637594 "hetero-oligomer formation only at higher temperatures (50-70 degrees C)"]
-- Hsp20-captured substrates can be transferred via Hsp14 to the thermosome [PMID:34637594 "Hsp14 could transfer sHsp-captured substrate proteins to Hsp60"]
+- Hsp20 forms hetero-oligomers with Hsp14 at 50-70 degrees C [source: PMID:34637594 "hetero-oligomer formation only at higher temperatures (50 °C-70 °C)."]
+- Hsp20-captured substrates can be transferred via Hsp14 to the thermosome [source: PMID:34637594 "Hsp14 could transfer sHsp-captured substrate proteins to Hsp60"]
 
 ### PMID:37516156 - Bhowmick et al. (2023) Res Microbiol
 "Heat shock response in Sulfolobus acidocaldarius and first implications for cross-stress adaptation"

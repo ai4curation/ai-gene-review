@@ -7,8 +7,7 @@
     RNA binding) and RIP-seq (PMID:39700092).
   - DNA binding IDA accepted as core; sequence-specific DNA binding (PMID:16877538, abstract
     only) kept as non-core because PMID:10037720 found DNA binding by the basic domains to be
-    non-specific [PMID:10037720 "two basic terminal domains independently contact DNA without
-    sequence specificity"].
+    non-specific [source: PMID:10037720 "two basic terminal domains independently contact DNA without sequence specificity"].
   - Splicing regulation and nuclear speck IBA rows come from SR-protein/hnRNP nodes of the
     huge PTHR24012 family. No Modulo evidence for splicing or speckles; Modulo is nucleolar.
     Marked over-annotated.

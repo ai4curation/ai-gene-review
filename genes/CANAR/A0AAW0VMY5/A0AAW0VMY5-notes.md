@@ -32,25 +32,20 @@ the local UniProt record, and the local PANTHER subfamily member table.
 - Toepfer et al. cloned C. auris `CauMDR1` from clade II strain B11220 and
   functionally expressed hexahistidine-tagged CauMdr1 from the S. cerevisiae
   `PDR5` locus in a sensitized strain lacking seven ABC transporters
-  [PMID:36836283, "CauMDR1-6×His"].
+  [source: PMID:36836283 "CauMDR1-6×His"].
 - The recombinant CauMdr1 protein exported Nile Red in whole cells
-  [PMID:36836283, "CauMdr1-6×His and CauCdr1-6×His function were confirmed by
-  measuring glucose-induced efflux pump activity using Nile Red as a
-  substrate"].
+  [source: PMID:36836283 "CauMdr1-6×His and CauCdr1-6×His function were confirmed by measuring glucose-induced efflux pump activity using Nile Red as a substrate"].
 - CauMdr1-mediated Nile Red efflux was inhibited by the C. albicans Mdr1
   inhibitor MCC1189, consistent with an Mdr1-family drug efflux function
-  [PMID:36836283, "The activity of CauMdr1-6×His was inhibited by 5 µM
-  MCC1189"].
+  [source: PMID:36836283 "The activity of CauMdr1-6×His was inhibited by 5 µM MCC1189"].
 - CauMdr1 overexpression conferred resistance to the short-tailed azoles
   fluconazole and voriconazole, weak resistance to VT-1161, and no resistance
   to itraconazole or posaconazole in the S. cerevisiae expression platform
-  [PMID:36836283, "The overexpression of CauMdr1 confers strong resistance to
-  FLC and VRC, and weaker resistance to VT-1161, but not to ITC or POS"].
+  [source: PMID:36836283 "The overexpression of CauMdr1 confers strong resistance to FLC and VRC, and weaker resistance to VT-1161, but not to ITC or POS"].
 - Rybak et al. reported that C. auris `CDR1` and `MDR1` were both more highly
   expressed in triazole-resistant clinical isolates, but their abstract
   identifies CDR1 as the main clinical triazole-resistance determinant
-  [PMID:30718246, "C. aurisCDR1 and MDR1 are more highly expressed among
-  triazole-resistant clinical isolates of C. auris"].
+  [source: PMID:30718246 "C. aurisCDR1 and MDR1 are more highly expressed among triazole-resistant clinical isolates of C. auris"].
 
 Toepfer et al. amplified `CauMDR1` from B11220 and the cached full text does
 not report a UniProt accession or B9J08 locus for that ORF. A0AAW0VMY5 is a

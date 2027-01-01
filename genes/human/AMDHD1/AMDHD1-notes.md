@@ -70,7 +70,7 @@ the specific child term once the human enzyme's metal content is measured.
 Reactome R-HSA-70921 "Histidine catabolism": His → urocanate (HAL/histidase) →
 4-imidazolone-5-propanoate (UROC1/urocanase) → **N-formimino-L-glutamate (AMDHD1,
 step 3)** → glutamate + formimino-THF (FTCD). AMDHD1 is the third of four steps.
-[reactome:R-HSA-70921 summary: "proceeds in four steps to yield glutamate"]
+[source: Reactome:R-HSA-70921 "proceeds in four steps to yield glutamate"] (summary)
 
 GOA carries two UniPathway-derived BP variants:
 - GO:0019556 L-histidine catabolic process to glutamate and formamide (IEA UniPathway)

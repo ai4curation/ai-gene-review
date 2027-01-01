@@ -42,15 +42,15 @@ The budding-yeast ortholog is functionally characterised:
 - SGD summary for YPR116W/RRG8/MTA1: "Protein of unknown function; required for efficient 5'
   processing of mitochondrial tRNAs, for respiratory growth and mitochondrial genome maintenance;
   ... localizes to the matrix side of the inner mitochondrial membrane" (SGD locus S000006320).
-- [PMID:30759361 "5' processing of Saccharomyces cerevisiae mitochondrial tRNAs requires expression of multiple genes", "we identify four novel genes MTA1, MTA2, GEP5 and PET130 of the Saccharomycetaceae family that are necessary for an efficient processing of mitochondrial tRNAs"] — MTA1 = the RRG8 ortholog. Null mutants have severely reduced mt-tRNA levels; ts mutants accumulate pre-tRNA transcripts. [PMID:30759361 "Mta1p, Mta2p, Pet130p, and Gep5p are associated with the mitochondrial inner membrane and are all extracted and sediment in sucrose gradients as high molecular weight complexes, where they may be present in a common complex with Rpm2p"] and [PMID:30759361 "co-immunopurification of Rpm2 with Mta1p"]. Rpm2p is the protein subunit of yeast mitochondrial RNase P — the enzyme that carries out 5' pre-tRNA cleavage. So the ortholog is an **accessory factor associated with mitochondrial RNase P**, not the established catalytic component.
-- [PMID:19751518 "identified ten previously uncharacterized genes essential for respiratory growth (RRG1 through RRG10)"] — this is the paper that named RRG8. Its Table 5 lists "RRG8 / YPR116w / Unknown function, GFP-tagged protein in mitochondria", with mitochondrial localization "+", and after cytoduction "Translation activity ... Absent" and "Nucleoids ... Altered", i.e. loss of RRG8 damages mitochondrial genome maintenance and mitochondrial protein synthesis.
+- "5' processing of Saccharomyces cerevisiae mitochondrial tRNAs requires expression of multiple genes" (PMID:30759361) [source: PMID:30759361 "we identify four novel genes MTA1, MTA2, GEP5 and PET130 of the Saccharomycetaceae family that are necessary for an efficient processing of mitochondrial tRNAs"] — MTA1 = the RRG8 ortholog. Null mutants have severely reduced mt-tRNA levels; ts mutants accumulate pre-tRNA transcripts. [source: PMID:30759361 "Mta1p, Mta2p, Pet130p, and Gep5p are associated with the mitochondrial inner membrane and are all extracted and sediment in sucrose gradients as high molecular weight complexes, where they may be present in a common complex with Rpm2p"] and [source: PMID:30759361 "co-immunopurification of Rpm2 with Mta1p"]. Rpm2p is the protein subunit of yeast mitochondrial RNase P — the enzyme that carries out 5' pre-tRNA cleavage. So the ortholog is an **accessory factor associated with mitochondrial RNase P**, not the established catalytic component.
+- [source: PMID:19751518 "identified ten previously uncharacterized genes essential for respiratory growth (RRG1 through RRG10)"] — this is the paper that named RRG8. Its Table 5 lists "RRG8 / YPR116w / Unknown function, GFP-tagged protein in mitochondria", with mitochondrial localization "+", and after cytoduction "Translation activity ... Absent" and "Nucleoids ... Altered", i.e. loss of RRG8 damages mitochondrial genome maintenance and mitochondrial protein synthesis.
 
 ### Essentiality / phenotype in S. pombe
 - PomBase `deletion_viability: inviable`; single-locus phenotypes FYPO:0002061 "inviable vegetative
   cell population" and FYPO:0002111 "inviable tapered vegetative cell" (microscopy evidence,
   [PMID:23697806], [PMID:20473289]).
 - Why essential in S. pombe but only respiratory-deficient (viable) in S. cerevisiae: fission yeast
-  cannot survive loss of mtDNA. [PMID:20473289 "Loss of mtDNA is lethal in fission yeast but not in budding yeast where “petite” mutants lacking mtDNA are viable and mitochondrial translation is not essential"]. A mitochondrial-gene-expression factor is therefore expected to be essential in S. pombe even though its budding-yeast ortholog is a viable respiratory (pet) mutant — this cross-species pattern strengthens (rather than weakens) the mitochondrial functional assignment.
+  cannot survive loss of mtDNA. [source: PMID:20473289 "Loss of mtDNA is lethal in fission yeast but not in budding yeast where ... petite ... mutants lacking mtDNA are viable and mitochondrial translation is not essential"]. A mitochondrial-gene-expression factor is therefore expected to be essential in S. pombe even though its budding-yeast ortholog is a viable respiratory (pet) mutant — this cross-species pattern strengthens (rather than weakens) the mitochondrial functional assignment.
 
 ### Expression
 - Detected at RNA and protein level; protein level increases during meiotic division
@@ -115,9 +115,7 @@ cached primary publications (PMID:30759361, 19751518, 20473289, 23697806, 168233
   cache gives no protein-specific basis for declaring the direct YFP result artifactual. The
   nucleus annotation is now UNDECIDED because it conflicts with, but is not disproved by, the
   mitochondrial ISO transfer; cytoplasm is MARK_AS_OVER_ANNOTATED because it is an entailed but
-  uninformative parent of mitochondrion [PMID:16823372 "Next, we determined the localization
-  of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging
-  each ORF with the yellow fluorescent protein"].
+  uninformative parent of mitochondrion [source: PMID:16823372 "Next, we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein"].
 - Confirmed that UniProt preserves protein-specific ECO:0000269 cytoplasm and nucleus assertions
   for O14106 from PMID:16823372, while the refreshed PomBase GOA contains only mitochondrion as the
   manually curated specific organellar location. Searches of current PomBase and publication
@@ -127,8 +125,7 @@ cached primary publications (PMID:30759361, 19751518, 20473289, 23697806, 168233
   mitochondrial tRNA-processing hypothesis partially supported by manual orthology but unverified
   in S. pombe, and identified transfer-risk caveats: about 23% pairwise identity, no O14106 match
   to the donor's Pfam family, and a low-confidence O14106 AlphaFold model
-  [file:SCHPO/rrg8/rrg8-hypotheses/free-text-schizosaccharomyces-pombe-rrg8-is-a-conserved-mitochondrial-rnase-p-associated-accesso/openscientist.md
-  "Verdict: Partially supported (orthology-based; unverified in S. pombe)"]. These observations do
+  [source: file:SCHPO/rrg8/rrg8-hypotheses/free-text-schizosaccharomyces-pombe-rrg8-is-a-conserved-mitochondrial-rnase-p-associated-accesso/openscientist.md "Verdict: Partially supported (orthology-based; unverified in S. pombe)"]. These observations do
   not overrule PomBase's manual 1:1 ortholog judgment or the ISO terms; they strengthen the case for
   cross-species complementation and direct S. pombe localization/tRNA-processing assays.
 - Corrected the overly broad statement that no Rrg8-family signature exists in any ortholog. The

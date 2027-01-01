@@ -27,28 +27,17 @@ read as a second SYCP2:
   diplotene oocytes, while it is absent on the synaptonemal complex of leptotene,
   zygotene, pachytene and early diplotene oocytes (By similarity)."
 - Where it is found is the centromere of the arrested (dictyate) oocyte:
-  [PMID:26362258 "SYCP2L is a paralogue of the synaptonemal complex protein SYCP2 and is
-  expressed exclusively in oocytes. Here we report that SYCP2L localizes to centromeres
-  of dictyate stage oocytes, which represent the limited pool of primordial oocytes that
-  are formed perinatally and remain arrested till ovulation."]
-- Its loss does not block meiosis. [PMID:26362258 "Female mice lacking SYCP2L undergo a
-  significantly higher progressive loss of oocytes with age compared with wild-type
-  females and are less fertile."] and [PMID:26362258 "Our results suggest that SYCP2L
-  promotes the survival of primordial oocytes and thus provide functional evidence for
-  its association with ANM in humans."] Compare SYCP2, whose loss prevents axial element
+  [source: PMID:26362258 "SYCP2L is a paralogue of the synaptonemal complex protein SYCP2 and is expressed exclusively in oocytes. Here we report that SYCP2L localizes to centromeres of dictyate stage oocytes, which represent the limited pool of primordial oocytes that are formed perinatally and remain arrested till ovulation."]
+- Its loss does not block meiosis. [source: PMID:26362258 "Female mice lacking SYCP2L undergo a significantly higher progressive loss of oocytes with age compared with wild-type females and are less fertile."] and [source: PMID:26362258 "Our results suggest that SYCP2L promotes the survival of primordial oocytes and thus provide functional evidence for its association with ANM in humans."] Compare SYCP2, whose loss prevents axial element
   formation and synapsis.
 - The Xenopus ortholog was first described as NO145, a protein of the cortical skeleton
-  around the amplified nucleoli of oocytes, with [PMID:11739789 "partial sequence homology
-  to a synaptonemal complex protein, SCP2"], and in other vertebrates
-  [PMID:17374641 "an orthologous protein also occurs in female germ cells of a wide range
-  of other vertebrates, where it forms dot-like structures"].
+  around the amplified nucleoli of oocytes, with [source: PMID:11739789 "partial sequence homology to a synaptonemal complex protein, SCP2"], and in other vertebrates
+  [source: PMID:17374641 "an orthologous protein also occurs in female germ cells of a wide range of other vertebrates, where it forms dot-like structures"].
 
 The confusion with SYCP2 is already in the literature. The genome-wide association study
 that found the SYCP2L locus for age at natural menopause describes the gene with the
-phenotype of the Sycp2 mutant mouse: [PMID:19448621 "Mouse SYCP2L is required for
-synaptonemal complex assembly and chromosomal synapsis during male meiosis."] and
-[PMID:19448621 "SYCP2L knockout mice exhibit sterility in male mice and subfertility with
-sharply reduced litter size in female mice26."] Male sterility with failed synapsis and
+phenotype of the Sycp2 mutant mouse: [source: PMID:19448621 "Mouse SYCP2L is required for synaptonemal complex assembly and chromosomal synapsis during male meiosis."] and
+[source: PMID:19448621 "SYCP2L knockout mice exhibit sterility in male mice and subfertility with sharply reduced litter size in female mice26."] Male sterility with failed synapsis and
 female subfertility with reduced litter size is what PMID:16717126 reports for Sycp2; the
 Sycp2l knockout was first described six years later (PMID:26362258) and has a different
 phenotype.
@@ -56,28 +45,15 @@ phenotype.
 ## What is known about the human protein
 
 - Centromere localization: the human protein and human variants were tested in
-  PMID:26362258 [PMID:26362258 "Centromere localization of SYCP2L requires its C-terminal
-  portion, which is missing in truncated variants resulting from low-frequency nonsense
-  mutations identified in humans."] (UniProt records the variants "Missing (abolishes
+  PMID:26362258 [source: PMID:26362258 "Centromere localization of SYCP2L requires its C-terminal portion, which is missing in truncated variants resulting from low-frequency nonsense mutations identified in humans."] (UniProt records the variants "Missing (abolishes
   localization to centromeres)" for residues 626-812 and 642-812 with that paper as
-  evidence), and again in transfected CHO cells: [PMID:32303603 "As expected,
-  immunofluorescence analysis showed that wild-type SYCP2L localised to the centromeres;
-  however, cells transfected with the frameshift variant construct displayed cytoplasmic
-  mislocalisation, and those transfected with the missense variant construct were not
-  specifically localised to the centromeres, with several mutant proteins not
-  co-localising with the centromeres (figure 2C)."]
-- Expression: [PMID:32303603 "Panel A: human SYCP2L is expressed in the testis, ovary and
-  oocytes (GV, MI and MII) of humans."] This differs from the oocyte-only expression
+  evidence), and again in transfected CHO cells: [source: PMID:32303603 "As expected, immunofluorescence analysis showed that wild-type SYCP2L localised to the centromeres; however, cells transfected with the frameshift variant construct displayed cytoplasmic mislocalisation, and those transfected with the missense variant construct were not specifically localised to the centromeres, with several mutant proteins not co-localising with the centromeres (figure 2C)."]
+- Expression: [source: PMID:32303603 "Panel A: human SYCP2L is expressed in the testis, ovary and oocytes (GV, MI and MII) of humans."] This differs from the oocyte-only expression
   reported for the mouse.
-- Disease (POF24): [PMID:32303603 "We identified two homozygous variants (NM_001040274:
-  c.150_151del (p.Ser52Profs*7), c.999A>G (p.Ile333Met)) in SYCP2L in two patients, which
-  had co-segregated with POI in these families."] The functional evidence is
+- Disease (POF24): [source: PMID:32303603 "We identified two homozygous variants (NM_001040274: c.150_151del (p.Ser52Profs*7), c.999A>G (p.Ile333Met)) in SYCP2L in two patients, which had co-segregated with POI in these families."] The functional evidence is
   mislocalization in CHO cells; the paper's "loss of function" is an inference from
-  that. No male homozygote was found: [PMID:32303603 "Since no males in our study were
-  homozygous for the SYCP2L variant, the effect of SYCP2L variants on human male
-  infertility remains unclear."]
-- Common variation: [PMID:19448621 "In the 6p24.2 region, rs2153157 is in intron 4 of the
-  SYCP2L gene (Fig. 2d)."], associated with age at natural menopause; PMID:26362258
+  that. No male homozygote was found: [source: PMID:32303603 "Since no males in our study were homozygous for the SYCP2L variant, the effect of SYCP2L variants on human male infertility remains unclear."]
+- Common variation: [source: PMID:19448621 "In the 6p24.2 region, rs2153157 is in intron 4 of the SYCP2L gene (Fig. 2d)."], associated with age at natural menopause; PMID:26362258
   reports that the SNP changes the splicing efficiency of a minor intron.
 - Isoform 2 (Q5T4T6-2) lacks residues 292-812 and so lacks the C-terminal region needed
   for centromere localization. No experiment on it was found.

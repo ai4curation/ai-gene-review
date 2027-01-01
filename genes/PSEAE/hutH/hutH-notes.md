@@ -4,13 +4,13 @@
 
 - UniProt Q9HU85 (HUTH_PSEAE), 509 aa, Swiss-Prot reviewed, PE 3. The functional
   annotation is from HAMAP MF_00229
-  [file:PSEAE/hutH/hutH-uniprot.txt "Reaction=L-histidine = trans-urocanate + NH4(+)"].
+  [source: file:PSEAE/hutH/hutH-uniprot.txt "Reaction=L-histidine = trans-urocanate + NH4(+)"].
 - PAL/histidase (aromatic amino acid ammonia-lyase) family, PANTHER PTHR10362, TIGR01225
   hutH, PROSITE PS00488 (PAL_HISTIDASE active-site signature).
 - The MIO cofactor-forming Ala-Ser-Gly is at 142-144 (UniProt CROSSLNK 142..144; MOD_RES
   Ser143 2,3-didehydroalanine).
 - In the PAO1 hut cluster, between the histidine transporter HutTh (PA5097) and the
-  urocanate transporter HutTu (PA5099) [PMID:41641996 "aeruginosa strains possess transporters specific for both histidine (HutTh, PA5097) and urocanate (HutTu, PA5099)"].
+  urocanate transporter HutTu (PA5099) [source: PMID:41641996 "aeruginosa strains possess transporters specific for both histidine (HutTh, PA5097) and urocanate (HutTu, PA5099)"].
 
 ## Paralog PA5093 (Q9HU90)
 
@@ -18,8 +18,8 @@
   "Probable histidine/phenylalanine ammonia-lyase"). It is the counterpart of the
   P. fluorescens SBW25 HutH1, which lacks the active-site residues and is not a
   functional histidase
-  [PMID:17717196 "Analysis of the deduced amino acid sequences of hutH 1 and hutH 2 showed that HutH 1 lacks the conserved Ala–Ser–Gly active site residues"];
-  [PMID:17717196 "deletion of hutH 1 had no effect; however, deletion of hutH 2 resulted in a strain unable to grow on histidine."].
+  [source: PMID:17717196 "Analysis of the deduced amino acid sequences of hutH 1 and hutH 2 showed that HutH 1 lacks the conserved Ala–Ser–Gly active site residues"];
+  [source: PMID:17717196 "deletion of hutH 1 had no effect; however, deletion of hutH 2 resulted in a strain unable to grow on histidine."].
 - My check (file:PSEAE/hutH/hutH-bioinformatics/RESULTS.md) found that PA5098 has
   Ala-Ser-Gly at 142-144 and is 82% identical to the structurally characterised P. putida
   HutH (P21310). PA5093 has no ASG tripeptide and is about 40% identical to either
@@ -35,12 +35,12 @@
 
 - Histidase eliminates ammonia from L-histidine to give trans-urocanate, step I of the hut
   pathway. The MIO electrophile is formed autocatalytically from Ala-Ser-Gly
-  [PMID:10220322 "the reactive electrophile is a 4-methylidene-imidazole-5-one, which is formed autocatalytically by cyclization and dehydration of residues 142-144 with the sequence Ala-Ser-Gly"].
+  [source: PMID:10220322 "the reactive electrophile is a 4-methylidene-imidazole-5-one, which is formed autocatalytically by cyclization and dehydration of residues 142-144 with the sequence Ala-Ser-Gly"].
 - P. aeruginosa histidase is induced by urocanate and subject to catabolite and nitrogen
-  control [PMID:4290562 "The results imply that urocanate is the physiological inducer of the histidine-degrading enzymes in P. aeruginosa."];
-  [PMID:4990767 "Urocanate but not histidine was able to induce formation of histidine-degrading enzymes in a histidine ammonia-lyase-deficient mutant of Pseudomonas aeruginosa."].
+  control [source: PMID:4290562 "The results imply that urocanate is the physiological inducer of the histidine-degrading enzymes in P. aeruginosa."];
+  [source: PMID:4990767 "Urocanate but not histidine was able to induce formation of histidine-degrading enzymes in a histidine ammonia-lyase-deficient mutant of Pseudomonas aeruginosa."].
 - The first three steps of the pathway are catalysed by HutH, HutU and HutI
-  [PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
+  [source: PMID:16475788 "The first three steps for the degradation of histidine include the action of HutH, HutU, and HutI to convert L-histidine to N-formimino-L-glutamate."].
 
 ## PMID:4290562 (Lessie & Neidhardt 1967), the PseudoCAP seed reference
 
@@ -48,8 +48,8 @@
   empty and the PDF is behind a browser challenge.
 - The paper measures histidase directly. It partially purifies the P. aeruginosa enzyme,
   estimates its molecular weight and Km, and describes sigmoid kinetics
-  [PMID:4290562 "The molecular weight of partially purified histidase was estimated at 210,000 by sucrose gradient centrifugation."];
-  [PMID:4290562 "Its K(m) for histidine was 2 x 10(-3)m in tris(hydroxymethyl)aminomethane chloride buffer."].
+  [source: PMID:4290562 "The molecular weight of partially purified histidase was estimated at 210,000 by sucrose gradient centrifugation."];
+  [source: PMID:4290562 "Its K(m) for histidine was 2 x 10(-3)m in tris(hydroxymethyl)aminomethane chloride buffer."].
   210 kDa matches a homotetramer of the 53.8 kDa PA5098 subunit (about 215 kDa); HAL is
   tetrameric (PMID:10220322).
 - The paper predates genes, so the link from this activity to PA5098 is an inference.

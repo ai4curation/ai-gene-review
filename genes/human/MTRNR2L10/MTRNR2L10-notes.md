@@ -21,18 +21,13 @@ Journal for the review of MTRNR2L10 (nuclear humanin-like locus). Written 2026-1
     `MUTAGEN 14 /note="S->A,R,W,E,P: Abolishes neuroprotective activity."`
   - **Thr13->Ile** is the one change in this family with a direct measurement: the polymorphic HN5
     variant carrying exactly Thr13->Ile has reduced cytoprotection
-    [PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5
-    variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the
-    wild type HN5 peptide."]. Position 13 is also the residue Bodzioch et al. flagged for cell-surface
+    [source: PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5 variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the wild type HN5 peptide."]. Position 13 is also the residue Bodzioch et al. flagged for cell-surface
     receptor binding.
   - **Pro19->Ser and Val20->Ala** together alter *both* residues of the second secretion determinant.
     Humanin needs Leu9-Leu11 and Pro19-Val20 for secretion
-    [PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid
-    structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"],
+    [source: PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"],
     and `P->R` and `V->R` each abolish secretion in humanin. Bodzioch et al. reached position 19 from
-    the alignment as well [PMID:19477263 "Proline vs serine in position 19 may determine whether the
-    peptide is secreted or not, while threonine in position 13 may be important for cell surface
-    receptor binding."]. HN10 is the only member of MTRNR2L1-10 that loses both Pro19 *and* Val20.
+    the alignment as well [source: PMID:19477263 "Proline vs serine in position 19 may determine whether the peptide is secreted or not, while threonine in position 13 may be important for cell surface receptor binding."]. HN10 is the only member of MTRNR2L1-10 that loses both Pro19 *and* Val20.
   - **Pro3->Thr** is a third abolishing position (`P->A: Abolishes neuroprotective activity`).
   - **Retained**: Ser7, Cys8, Leu9-Leu12 (it is one of the few that keep Leu12), Glu15-Leu18.
 - So: the secretion claim is positively doubtful (both determinants of the Pro19-Val20 segment
@@ -45,21 +40,18 @@ Journal for the review of MTRNR2L10 (nuclear humanin-like locus). Written 2026-1
     syndrome, with serum ELISA follow-up for "humanin-like 10" and "humanin-like 3". Two problems.
     First, **circularity**: the genes were picked out of the differential-expression list *by the GO
     term that is itself the propagated IBA under review here*
-    [PMID:38630326 "Two genes, MTRNR2L10 and MTRNR2L3, involved negative regulation of the execution
-    phase of apoptosis were highlighted in GO analysis."]. Using a GO-term enrichment that exists only
+    [source: PMID:38630326 "Two genes, MTRNR2L10 and MTRNR2L3, involved negative regulation of the execution phase of apoptosis were highlighted in GO analysis."]. Using a GO-term enrichment that exists only
     because of PANTHER propagation from humanin as evidence for that same propagation would be a
     closed loop, and the paper's framing of these loci as "neuroprotective genes" inherits the
     annotation rather than testing it. Second, **assay specificity**: HN10 matches humanin at 17 of 24
     positions and matches its sibling nuclear peptides more closely still; no humanin-like ELISA has
     been shown to discriminate among them, so a reduced "humanin-like 10" serum level
-    [PMID:38630326 "their levels, along with CSF-1, linked to neurodegeneration, were reduced in RLS
-    patients"] cannot be attributed to this locus. Supports no GO annotation.
+    [source: PMID:38630326 "their levels, along with CSF-1, linked to neurodegeneration, were reduced in RLS patients"] cannot be attributed to this locus. Supports no GO annotation.
   - **PMID:42289503** (J Mol Neurosci 2026): rat status-epilepticus study of an
     "MTRNR2L1/MTRNR2L10 axis" with overexpression and knockdown
-    [PMID:42289503 "Ninety SPF SD rats (10 per group) were used"], prioritised from a GEO dataset
+    [source: PMID:42289503 "Ninety SPF SD rats (10 per group) were used"], prioritised from a GEO dataset
     because the genes were annotated to "regulation of signal transduction"
-    [PMID:42289503 "the MTRNR2L1/MTRNR2L10 axis is associated with NLRP3 inflammasome-related
-    signaling in the cerebral cortex of rats subjected to status epilepticus"]. The human MTRNR2L loci
+    [source: PMID:42289503 "the MTRNR2L1/MTRNR2L10 axis is associated with NLRP3 inflammasome-related signaling in the cerebral cortex of rats subjected to status epilepticus"]. The human MTRNR2L loci
     are nuclear copies of a mitochondrial rRNA segment; the abstract does not state how the
     corresponding rat sequences were identified, nor how construct specificity among near-identical
     MT-RNR2-derived sequences was established, and the human/rat locus correspondence for these
@@ -80,19 +72,14 @@ cytoprotection, BAX/BID/BIM binding, FPRL1/FPR2 engagement, the CNTFR-alpha/WSX-
 complex. Bodzioch et al. 2009 (PMID:19477263, verified - Genomics 94:247-256) found thirteen
 MT-RNR2-like sequences in the nuclear genome whose reading frames would encode humanin-like peptides
 HN1-HN13
-[PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13
-MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct full-length
-HN-like peptides."], and showed that at least ten are transcribed and respond to staurosporine and
-beta-carotene [PMID:19477263 "At least ten of these nuclear genes are expressed in human tissues,
-and respond to staurosporine (STS) and beta-carotene."].
+[source: PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13 MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct full-length HN-like peptides."], and showed that at least ten are transcribed and respond to staurosporine and
+beta-carotene [source: PMID:19477263 "At least ten of these nuclear genes are expressed in human tissues, and respond to staurosporine (STS) and beta-carotene."].
 
 That paper is the single primary source behind every UniProt MTRNR2L entry, and its own title calls
 the functionality *potential*. UniProt agrees, and says so in a CAUTION line on each entry: the
 active peptide is the product of the mitochondrial gene, and whether any of the nuclear loci makes a
 physiologically active peptide is open. HGNC classes these loci as pseudogenes ("MT-RNR2 like 10
-(pseudogene)"). A 2022 review restates the position [PMID:35372353 "It is predicted that these
-various isoforms might contribute to differential neuroprotective effects and receptor binding, but
-their individual roles remain to be investigated."].
+(pseudogene)"). A 2022 review restates the position [source: PMID:35372353 "It is predicted that these various isoforms might contribute to differential neuroprotective effects and receptor binding, but their individual roles remain to be investigated."].
 
 ### What the GOA rows actually assert
 
@@ -141,13 +128,11 @@ on the target side, not merely for want of confirmation.
 
 A lookup across all thirteen loci in CARDIoGRAMplusC4D found no significant association with
 coronary artery disease and no significant expression QTL
-[PMID:31753007 "None of the found associations were statistically significant after correction for
-multiple testing."].
+[source: PMID:31753007 "None of the found associations were statistically significant after correction for multiple testing."].
 
 ### Methodological caution that applies to every clinical report on this family
 
 Serum "humanin-like 10" is measured by ELISA and reported as reduced in restless legs syndrome
-[PMID:38630326 "their levels, along with CSF-1, linked to neurodegeneration, were reduced in RLS
-patients"]. HN10 matches humanin at 17 of 24 positions and its siblings more closely; locus-specific
+[source: PMID:38630326 "their levels, along with CSF-1, linked to neurodegeneration, were reduced in RLS patients"]. HN10 matches humanin at 17 of 24 positions and its siblings more closely; locus-specific
 immunodetection has not been demonstrated anywhere in this family, so no such measurement is used
 here as evidence that this particular locus makes a peptide.

@@ -121,7 +121,7 @@ What could be checked offline and online:
   (`geneProductId=MGI:MGI:1346525` is rejected) and the Alliance host is unreachable here. ~~No
   experimental row for either cardiac term appears on mouse Sgcg (P82348), Sgcd (P82347) or Sgcz
   (Q8BX51) in QuickGO's UniProt-keyed view, so the mouse seed's own evidence was not
-  inspectable.~~ **[Superseded 2026-12-19 — see "Independent review fixes" below.** That holds only
+  inspectable.~~ **[Superseded 2026-12-19 — see Independent review fixes below.** That holds only
   at exact-term level. Mouse Sgcd carries four experimental heart rows at descendant level. Sgcg
   and Sgcz carry none, and the mouse seed is still unresolved.**]**
 

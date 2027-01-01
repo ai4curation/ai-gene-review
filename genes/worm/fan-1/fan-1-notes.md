@@ -11,9 +11,9 @@
 ## Discovery
 
 FAN1 was identified simultaneously in 2010 by three independent groups:
-- MacKay et al. (Cell, 2010) [PMID:20603015 "FAN1 exhibits endonuclease activity toward 5' flaps and has 5' exonuclease activity, and these activities are mediated by an ancient VRR_nuc domain"]
-- Kratz et al. (Cell, 2010) [PMID:20603016 "KIAA1018 is a 5'-->3' exonuclease and a structure-specific endonuclease that preferentially incises 5' flaps"]
-- Smogorzewska et al. (Mol Cell, 2010) [PMID:20603073 "FAN1 possesses intrinsic 5'-3' exonuclease activity and endonuclease activity that cleaves nicked and branched structures"]
+- MacKay et al. (Cell, 2010) [source: PMID:20603015 "FAN1 exhibits endonuclease activity toward 5' flaps and has 5' exonuclease activity, and these activities are mediated by an ancient VRR_nuc domain"]
+- Kratz et al. (Cell, 2010) [source: PMID:20603016 "KIAA1018 is a 5'-->3' exonuclease and a structure-specific endonuclease that preferentially incises 5' flaps"]
+- Smogorzewska et al. (Mol Cell, 2010) [source: PMID:20603073 "FAN1 possesses intrinsic 5'-3' exonuclease activity and endonuclease activity that cleaves nicked and branched structures"]
 
 All three papers used C. elegans fan-1 mutants to demonstrate the conserved role in ICL repair.
 
@@ -26,10 +26,10 @@ All three papers used C. elegans fan-1 mutants to demonstrate the conserved role
 
 ## Key Molecular Functions
 
-1. **5'-3' exonuclease activity**: FAN1 cleaves DNA successively at every third nucleotide from a nick or 5' flap [PMID:25430771 "human FAN1 cleaves DNA successively at every third nucleotide"]
-2. **5'-flap endonuclease activity**: Cleaves branched DNA structures, particularly 5' flap substrates [PMID:20603015 "FAN1 exhibits endonuclease activity toward 5' flaps"]
+1. **5'-3' exonuclease activity**: FAN1 cleaves DNA successively at every third nucleotide from a nick or 5' flap [source: PMID:25430771 "human FAN1 cleaves DNA successively at every third nucleotide"]
+2. **5'-flap endonuclease activity**: Cleaves branched DNA structures, particularly 5' flap substrates [source: PMID:20603015 "FAN1 exhibits endonuclease activity toward 5' flaps"]
 3. **DNA binding**: Binds flap-structured DNA and duplex DNA via winged-helix domain
-4. **Ubiquitin binding**: UBZ4 domain binds monoubiquitinated FANCD2 [PMID:20603016 "recruitment to DNA damage through interaction of its UBZ domain with monoubiquitylated FANCD2"]
+4. **Ubiquitin binding**: UBZ4 domain binds monoubiquitinated FANCD2 [source: PMID:20603016 "recruitment to DNA damage through interaction of its UBZ domain with monoubiquitylated FANCD2"]
 
 ## Biological Process
 
@@ -43,12 +43,12 @@ All three papers used C. elegans fan-1 mutants to demonstrate the conserved role
 - Strong increase in embryonic lethality following cisplatin, nitrogen mustard, or MMC treatment [PMID:20603015, PMID:20603016, PMID:20603073]
 
 ### Systematic ICL repair analysis (Wilson et al. 2017)
-[PMID:28934497 "The analysis also revealed contributions of homologous recombination (BRC-1/BRCA1), the MUS-81, EXO-1, SLX-1 and FAN-1 nucleases, and the DOG-1 (FANCJ) helicase in ICL resolution, influenced by the replicative-status of the cell/tissue"]
+[source: PMID:28934497 "The analysis also revealed contributions of homologous recombination (BRC-1/BRCA1), the MUS-81, EXO-1, SLX-1 and FAN-1 nucleases, and the DOG-1 (FANCJ) helicase in ICL resolution, influenced by the replicative-status of the cell/tissue"]
 - FAN-1 contributes to ICL resolution in a replication-dependent manner
 - No critical role seen for FCD-2 (FANCD2) in this study, suggesting FAN-1 can act partially independently of the canonical FA pathway
 
 ### Mutagenic consequences of ICL repair (Verschuren et al. 2025)
-[PMID:40082407 "we found these SNVs to depend on the functionality of the Fanconi anemia-associated nuclease FAN1"]
+[source: PMID:40082407 "we found these SNVs to depend on the functionality of the Fanconi anemia-associated nuclease FAN1"]
 - FAN1 mediates translesion synthesis leading to single nucleotide polymorphisms during psoralen ICL repair
 - Disruption of FAN1 eliminates SNV formation from ICL repair
 - Suggests FAN-1 is required for error-prone TLS-mediated bypass of ICLs

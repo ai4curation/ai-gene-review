@@ -7,23 +7,15 @@ GspD-family outer-membrane channel encoded away from both the *xcp* and *hxc* cl
 which can functionally replace the main Xcp secretin XcpQ. Its partner is XphA, a GspC
 (XcpP) homologue encoded next to it, and the two together form the "P(A)Q(A)" gatekeeper
 pair of a **hybrid** T2SS that works with the rest of the Xcp machinery
-[PMID:17351035 "Our results also revealed that complementation of an
-xcpP/xcpQ mutant can be obtained with the gene couple xphA/xqhA."].
+[source: PMID:17351035 "Our results also revealed that complementation of an xcpP/xcpQ mutant can be obtained with the gene couple xphA/xqhA."].
 
 T2SS specificity in this organism rests mainly on the GspC/GspD pair
-[PMID:17351035 "this specificity mainly
-involves two proteins, XcpP (GspC family) and the secretin XcpQ (GspD family),
-which are the gatekeepers of the system"], and swapping in XphA/XqhA changes what gets
+[source: PMID:17351035 "this specificity mainly involves two proteins, XcpP (GspC family) and the secretin XcpQ (GspD family), which are the gatekeepers of the system"], and swapping in XphA/XqhA changes what gets
 exported: the hybrid machine secretes the major Xcp substrates but **not** the
 aminopeptidase PaAP
-[PMID:17351035 "A two-dimensional polyacrylamide gel electrophoresis
-analysis showed that except for the aminopeptidase PaAP, for which secretion is
-not restored by the P(A)Q(A) subunit in the xcpP/xcpQ deletion mutant, each
-major Xcp-dependent exoprotein is secreted by the new hybrid machinery."]. The pair is
+[source: PMID:17351035 "A two-dimensional polyacrylamide gel electrophoresis analysis showed that except for the aminopeptidase PaAP, for which secretion is not restored by the P(A)Q(A) subunit in the xcpP/xcpQ deletion mutant, each major Xcp-dependent exoprotein is secreted by the new hybrid machinery."]. The pair is
 also expressed on a different schedule from XcpP/XcpQ
-[PMID:17351035 "using a chromosomal xphA-lacZ fusion, we showed
-that the xphA-xqhA genes are transcribed from an early stage of bacterial
-growth"].
+[source: PMID:17351035 "using a chromosomal xphA-lacZ fusion, we showed that the xphA-xqhA genes are transcribed from an early stage of bacterial growth"].
 
 So *P. aeruginosa* has three GspD-family secretins — XcpQ, HxcQ and XqhA — and all three
 share one PANTHER node (PTN000768388), each with its own experimental annotation.

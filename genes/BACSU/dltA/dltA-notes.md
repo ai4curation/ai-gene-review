@@ -19,16 +19,13 @@ Cached with `just fetch-pmid`: 7797557, 15955059, 18784082, 18847223, 19324056,
 
 - dlt operon of B. subtilis (dltA-dltE) is required for D-alanine esters on both
   LTA and WTA; dltA is the proposed D-alanine-D-alanyl carrier protein ligase (Dcl)
-  and dltC the carrier (Dcp). [PMID:7797557 "Insertional inactivation of dltA-dltD
-  results in complete absence of D-alanine from both LTA and WTA"]
+  and dltC the carrier (Dcp). [source: PMID:7797557 "Insertional inactivation of dltA-dltD results in complete absence of D-alanine from both LTA and WTA"]
 - Recombinant B. subtilis DltA was purified and assayed with its substrate DltC;
   a D-alanyl-adenylate analogue inhibits D-Ala adenylation (Ki 232 nM).
-  [PMID:15955059 "We have heterologously expressed, purified, and assayed the
-  substrate selectivity of the recombinant proteins DltA with its substrate DltC"]
+  [source: PMID:15955059 "We have heterologously expressed, purified, and assayed the substrate selectivity of the recombinant proteins DltA with its substrate DltC"]
 - Crystal structures of B. subtilis DltA (PDB 3E7W, 3E7X; with AMP) show the
   D-Ala specificity determinants and a thiolation conformation.
-  [PMID:18784082 "The structures of DltA reported here reveal the determinants for
-  D-Ala substrate specificity"]
+  [source: PMID:18784082 "The structures of DltA reported here reveal the determinants for D-Ala substrate specificity"]
 - B. cereus DltA ortholog structures with D-Ala-AMP and ATP (PMID:18847223,
   PMID:19324056); CoA as DltC mimic enhances D-Ala recognition (PMID:25285205).
 - dltA mutant B. subtilis is more sensitive to nisin; dlt operon is in the sigma-X

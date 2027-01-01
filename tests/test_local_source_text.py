@@ -117,6 +117,22 @@ def test_edited_source_is_reread(tmp_path):
     assert find_local_quote_failures(data, tmp_path) == []
 
 
+@pytest.mark.parametrize("name,quote,failures", [
+    ("X-deep-research-falcon.md", "model: Edison Scientific Literature", 1),
+    ("X-deep-research.md", "model: Edison Scientific Literature", 1),
+    ("X-deep-research-falcon.md", "X binds zinc", 0),
+    # a rule in the body is not the end of the header
+    ("X-deep-research-falcon.md", "X is nuclear", 0),
+    ("X-notes.md", "model: Edison Scientific Literature", 0),
+])
+def test_deep_research_header_is_not_part_of_the_report(tmp_path, name, quote, failures):
+    source = tmp_path / "genes" / name
+    source.parent.mkdir()
+    source.write_text("---\nprovider: falcon\nmodel: Edison Scientific Literature\n---\n\nX binds zinc.\n\n---\n\nX is nuclear.\n")
+    data = _review([{"reference_id": f"file:{name}", "supporting_text": quote}])
+    assert len(find_local_quote_failures(data, tmp_path)) == failures
+
+
 def test_failing_quote_is_an_error(tmp_path):
     root = tmp_path.resolve()
     (root / "genes").mkdir()

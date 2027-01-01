@@ -80,7 +80,8 @@ evidence quality, and whether the curation narrative is coherent.
 - `MODIFY` should explain both why the current term is off and why the replacement is better.
 - Ignore the `acts_upstream_of*` qualifiers and judge the GO term in its own right (CLAUDE.md,
   "Ignore the `acts_upstream_of*` qualifiers"). Flag a `reason` that rests an action on the
-  qualifier, and do not ask for one.
+  qualifier, and do not ask for one. Check process rows against the participation test in the
+  same section.
 
 ## Common Issues To Catch
 

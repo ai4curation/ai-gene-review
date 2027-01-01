@@ -15,8 +15,7 @@
 ## This gene
 
 - Partially purified from the heterologous host and shown to be a homodimer
-  [PMID:2824437 "The dehydrogenase has been partially purified and is a dimer
-  with two identical 31-kilodalton subunits."], which is why the review asserts
+  [source: PMID:2824437 "The dehydrogenase has been partially purified and is a dimer with two identical 31-kilodalton subunits."], which is why the review asserts
   the activity directly rather than inferring it from family membership.
 - The reaction is decarboxylating: the cis-diol goes to catechol, CO2 and NADH.
   Worth keeping in mind when reading the module's boundary note, since CO2

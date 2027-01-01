@@ -12,13 +12,13 @@ of classical "uptake-2": a low-affinity, high-capacity, corticosterone/steroid-s
 clearance system for biogenic monoamines in the extracellular space, complementing the
 high-affinity neuronal uptake-1 transporters NET/DAT/SERT (SLC6 family).
 
-- Original EMT identification: [PMID:10196521 "Molecular identification of the corticosterone-sensitive extraneuronal catecholamine transporter."].
+- Original EMT identification: "Molecular identification of the corticosterone-sensitive extraneuronal catecholamine transporter." (PMID:10196521).
 - UniProt FUNCTION: "Electrogenic voltage-dependent uniporter that mediates the transport of a variety of organic cations such as endogenous bioactive amines, cationic drugs and xenobiotics" and "Functions as a Na(+)- and Cl(-)-independent, bidirectional uniporter" (CC:FUNCTION, ECO:0000269|PubMed:12538837). It is "Implicated in monoamine neurotransmitters uptake such as dopamine, adrenaline/epinephrine, noradrenaline/norepinephrine, histamine, serotonin and tyramine" (CC:FUNCTION).
 
 Mechanistically it is a **facilitated (uniport) polyspecific organic cation transporter**:
 Na+-/Cl--independent, electrogenic, membrane-potential-driven, and bidirectional — NOT a
 coupled symporter. Transport is driven by the electrochemical potential (membrane potential +
-concentration gradient) [PMID:10966924 "The transport process was electrogenic"].
+concentration gradient) [source: PMID:10966924 "The transport process was electrogenic"].
 
 ### Monoamine substrate profile (quantitative)
 [PMID:20858707] expressed hOCT3 in HEK293 Flp-in and measured kinetics; hOCT3 is "less
@@ -45,8 +45,7 @@ clearance of cationic drugs." UniProt MISCELLANEOUS: "Mediates the uptake of cli
 drugs including neurotoxin 1-methyl-4-phenylpyridinium (MPP(+)) and platinum-based drug
 oxaliplatin ... Plays a role in the anticancer activity of oxaliplatin."
 Additional in-vitro substrates: agmatine [PMID:12538837], guanidine (PubMed:10966924),
-choline (low affinity, KM ~9.9 mM) [PMID:40972734 "SLC22A1-3 were confirmed as choline
-transporters, albeit with low affinity"], cyclo(his-pro) and salsolinol (dopaminergic
+choline (low affinity, KM ~9.9 mM) [source: PMID:40972734 "SLC22A1-3 were confirmed as choline transporters, albeit with low affinity"], cyclo(his-pro) and salsolinol (dopaminergic
 neuromodulators, low efficiency) [PMID:17460754 — note: this paper's primary focus is OCT2,
 but OCT3 is assayed in parallel].
 

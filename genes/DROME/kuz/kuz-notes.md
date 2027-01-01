@@ -9,10 +9,8 @@ subfamily PTHR45702:SF2 (KUZBANIAN, ISOFORM A).
 ## Notch role: S2 protease (signal-receiving cell)
 
 - Protease activity required; catalytically dead KUZ is dominant negative; Notch is an in vivo
-  substrate [PMID:9244301 "We provide genetic and biochemical evidence that Notch is an in vivo
-  substrate for the KUZ protease"].
-- S2 cleavage [PMID:11799064 "Our data suggest that in Drosophila, kuzbanian can mediate S2
-  cleavage of Notch."]; required independently of any role in Delta processing.
+  substrate [source: PMID:9244301 "We provide genetic and biochemical evidence that Notch is an in vivo substrate for the KUZ protease"].
+- S2 cleavage [source: PMID:11799064 "Our data suggest that in Drosophila, kuzbanian can mediate S2 cleavage of Notch."]; required independently of any role in Delta processing.
 - Cell-autonomous in the Notch-activated cell, upstream of Su(H) [PMID:9428413].
 - Ligand-dependent activation; overexpression gives ligand-independent activation
   [PMID:18535782]; Kuz levels in the midgut set a proteolytic threshold, ligand-independent

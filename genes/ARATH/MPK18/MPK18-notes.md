@@ -18,8 +18,7 @@ record and the cached publications listed below.
 
 - PANTHER 19.0: MPK18 = PTHR24055:SF420 "MITOGEN-ACTIVATED PROTEIN KINASE 18" (PANTHER
   Arabidopsis classification file). Its closest paralogs MPK19 (SF200) and MPK20 (SF392)
-  are in separate subfamilies [file:CUCME/A0A1S3BTE3/A0A1S3BTE3-bioinformatics/RESULTS.md
-  "In PANTHER, MPK18, MPK19 and MPK20 sit in three different subfamilies (SF420, SF200, SF392)."].
+  are in separate subfamilies [source: file:CUCME/A0A1S3BTE3/A0A1S3BTE3-bioinformatics/RESULTS.md "In PANTHER, MPK18, MPK19 and MPK20 sit in three different subfamilies (SF420, SF200, SF392)."].
 - Plant MAPK group D: activation loop TDY (residues 187-189; checked in the UniProt
   sequence), catalytic D151, VAIK K54, Gly-rich loop IGKGSYGVV (31-39). Long C-terminal
   extension with MobiDB-lite disordered regions (414-483, 510-544) typical of group D.
@@ -31,18 +30,14 @@ record and the cached publications listed below.
 ### What is established experimentally in Arabidopsis (MPK18 itself)
 
 - Interaction with the dual-specificity MAPK phosphatase PHS1 (Y2H; BiFC in cytoplasm) and
-  in vitro dephosphorylation of phospho-MPK18 by PHS1 [PMID:19392697 "in vitro
-  dephosphorylation assays indicated that phospho-MPK18 can be dephosphorylated by
-  recombinant PHS1"]. Abstract only in cache.
+  in vitro dephosphorylation of phospho-MPK18 by PHS1 [source: PMID:19392697 "in vitro dephosphorylation assays indicated that phospho-MPK18 can be dephosphorylated by recombinant PHS1"]. Abstract only in cache.
 - mpk18 mutants: defects in microtubule-related functions, moderately stabilized
   microtubules; mpk18 partially suppresses phs1-1 root phenotypes [PMID:19392697].
 - MKKK20 binds MPK18 (Y2H, BiFC nucleus + cytoplasm) and phosphorylates it in vitro,
   including on the activation-loop TXY motif (anti-pERK); MKK3 does not interact with or
   phosphorylate MPK18 -> proposed non-canonical MKKK20-MPK18 module bypassing a MAPKK
-  [PMID:28848569 "MPK18 alone did not display autophosphorylation activity but was a good
-  substrate for the MKKK20"].
-- GFP-MPK18 (35S, transient in onion epidermis) is nuclear and cytoplasmic [PMID:28848569
-  "All three kinases were observed both in the cytoplasm and the nucleus"].
+  [source: PMID:28848569 "MPK18 alone did not display autophosphorylation activity but was a good substrate for the MKKK20"].
+- GFP-MPK18 (35S, transient in onion epidermis) is nuclear and cytoplasmic [source: PMID:28848569 "All three kinases were observed both in the cytoplasm and the nucleus"].
 - mkkk20/mpk18 double mutant analysis places MKKK20 upstream of MPK18 in oryzalin-sensitive
   root growth/skewing [PMID:28848569].
 - High-throughput Y2H partners: DELLAs GAI, RGA, RGL2 and BRX (PMID:32612234, abstract
@@ -51,9 +46,7 @@ record and the cached publications listed below.
 ### What is NOT established experimentally
 
 - MPK18's own protein kinase activity has not been demonstrated: recombinant MPK18 did not
-  autophosphorylate or phosphorylate MBP, and no MPK18 substrate is known [PMID:28848569
-  "When incubated together, MKK3 and MPK18 did not show any reciprocal kinase activity nor
-  did they phosphorylate MBP"]. MAP kinase activity is therefore inferred from family
+  autophosphorylate or phosphorylate MBP, and no MPK18 substrate is known [source: PMID:28848569 "When incubated together, MKK3 and MPK18 did not show any reciprocal kinase activity nor did they phosphorylate MBP"]. MAP kinase activity is therefore inferred from family
   membership and intact catalytic residues (strong inference, but an inference).
 - No MAPKK is known to activate MPK18; participation in a canonical three-tier MAPK
   cascade (GO:0000165 definition requires MAP3K -> MAP2K -> MAPK) is not shown.

@@ -15,8 +15,7 @@ in the time available. What follows is my own reading, with provenance.
 
 The paper worked in strain ATCC 17933 and maps its gene to the PAO1 locus in its closing sentence:
 
-[PMID:12480887 "mqo of P. aeruginosa ATCC 17933 corresponds to mqoB (PA4640) of the P. aeruginosa
-PAO1 genome project."]
+[source: PMID:12480887 "mqo of P. aeruginosa ATCC 17933 corresponds to mqoB (PA4640) of the P. aeruginosa PAO1 genome project."]
 
 The entry's own `GN` line carries `Synonyms=mqoB; OrderedLocusNames=PA4640`, so the two sides agree
 and no inference is needed to connect paper to accession.
@@ -41,18 +40,14 @@ record's functional content is entirely rule-derived.
 
 PMID:12480887 provides both an activity measurement and a mutant phenotype in this species:
 
-[PMID:12480887 "A mutant with an interrupted putative mqo gene, in which malate:quinone
-oxidoreductase (MQO), an enzyme involved in the citric acid cycle/glyoxylate cycle, was defective,
-showed a severe growth defect on ethanol and was unable to grow on acetate."]
+[source: PMID:12480887 "A mutant with an interrupted putative mqo gene, in which malate:quinone oxidoreductase (MQO), an enzyme involved in the citric acid cycle/glyoxylate cycle, was defective, showed a severe growth defect on ethanol and was unable to grow on acetate."]
 
-[PMID:12480887 "Complementation of the mutant by the wild-type allele of the mqo gene restored
-wild-type behaviour. The wild-type expressed the dye-dependent MQO and NAD(P)-dependent malic
-enzymes (MEs)."]
+[source: PMID:12480887 "Complementation of the mutant by the wild-type allele of the mqo gene restored wild-type behaviour. The wild-type expressed the dye-dependent MQO and NAD(P)-dependent malic enzymes (MEs)."]
 
 So: deletion, phenotype, complementation, and a measured dye-dependent activity in the wild type.
 The paper also establishes the specificity negatively —
 
-[PMID:12480887 "However, an NAD-dependent malate dehydrogenase activity could not be detected."]
+[source: PMID:12480887 "However, an NAD-dependent malate dehydrogenase activity could not be detected."]
 
 — which matters, because it separates the quinone-dependent enzyme (`GO:0008924`) from the
 NAD-dependent malate dehydrogenase (`GO:0016615`) that the same metabolic step can be carried by in
@@ -60,8 +55,7 @@ other organisms. *P. aeruginosa* has the quinone route and not the NAD one.
 
 And the paper notes its own novelty:
 
-[PMID:12480887 "To the authors' knowledge, this is the first time that a specific mutant MQO
-phenotype has been observed, caused by the inactivation of a gene encoding MQO activity."]
+[source: PMID:12480887 "To the authors' knowledge, this is the first time that a specific mutant MQO phenotype has been observed, caused by the inactivation of a gene encoding MQO activity."]
 
 ## UniProt has the sequence from that study but not its findings
 

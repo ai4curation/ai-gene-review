@@ -10,8 +10,8 @@ pseudokinase, HEAT and WD40 regions, 16 GOA rows) and E9P864 (ZK930.1b, 445 aa, 
 WD40-only fragment, 3 IEA rows). Q23669 is the full-length protein and is used here.
 
 ## Key findings
-- Worm literature names VPS-15 as a subunit of the class III PI3K [PMID:26783301 "the class III PI3K complex, which is composed of VPS-34, BEC-1, and VPS-15/p150"].
-- Human VPS15 is a GTP-binding pseudokinase [PMID:39913640 "Finally, we found that VPS15PKD is an unusual pseudokinase that binds GTP instead of ATP"].
+- Worm literature names VPS-15 as a subunit of the class III PI3K [source: PMID:26783301 "the class III PI3K complex, which is composed of VPS-34, BEC-1, and VPS-15/p150"].
+- Human VPS15 is a GTP-binding pseudokinase [source: PMID:39913640 "Finally, we found that VPS15PKD is an unusual pseudokinase that binds GTP instead of ATP"].
 - Gatekeeper arginine conserved in worm (R101, aligned to human R103):
   `vps-15-bioinformatics/RESULTS.md`, script `gatekeeper_check.py`.
 

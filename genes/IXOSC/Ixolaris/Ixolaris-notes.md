@@ -23,29 +23,23 @@
   *Ixodes scapularis* salivary-gland cDNA library as a mature two-Kunitz
   protein and showed that recombinant Ixolaris inhibits tissue
   factor/FVIIa-induced activation of factor X with a picomolar `IC50`
-  [PMID:11986214, "shown to inhibit factor VIIa (FVIIa)/tissue factor
-  (TF)-induced factor X (FX) activation"].
+  [source: PMID:11986214 "shown to inhibit factor VIIa (FVIIa)/tissue factor (TF)-induced factor X (FX) activation"].
 
 - Scaffold/exosite mechanism: Ixolaris binds factor X and factor Xa as
   scaffolds for FVIIa/TF inhibition rather than mimicking the canonical TFPI
-  active-site-cleft mechanism [PMID:11986214, "FX and FXa are scaffolds for
-  Ixolaris in the inhibition of FVIIa/TF"]. Nazareth et al. report that the
+  active-site-cleft mechanism [source: PMID:11986214 "FX and FXa are scaffolds for Ixolaris in the inhibition of FVIIa/TF"]. Nazareth et al. report that the
   FXa-bound complex is mediated by the heparin-binding exosite rather than the
-  FXa active-site cleft [PMID:16807644, "ixolaris does not bind to the active
-  site cleft of FXa"].
+  FXa active-site cleft [source: PMID:16807644 "ixolaris does not bind to the active site cleft of FXa"].
 
 - Factor X/FVIIIa mechanism: Monteiro et al. showed by calorimetry, SPR, ELISA
   and mutagenesis that Ixolaris binds both FX and FXa through the
   heparin-binding exosite/proexosite at approximately nanomolar affinity and
-  blocks FVIIIa-dependent FX activation [PMID:18042685, "Ixolaris strongly
-  inhibited FX activation by factor IXa in the presence but not in the absence
-  of factor VIIIa"].
+  blocks FVIIIa-dependent FX activation [source: PMID:18042685 "Ixolaris strongly inhibited FX activation by factor IXa in the presence but not in the absence of factor VIIIa"].
 
 - Structural support: De Paula et al. solved the NMR structure of Ixolaris and
   described a dynamic second Kunitz domain that participates in the
   noncanonical, electrostatically guided interaction with the FX(a)
-  heparin-binding exosite/proexosite [PMID:31133602, "Ixolaris consists of 2
-  Kunitz domains (K1 and K2)"].
+  heparin-binding exosite/proexosite [source: PMID:31133602 "Ixolaris consists of 2 Kunitz domains (K1 and K2)"].
 
 - PANTHER/TreeGrafter issue: UniProt places Ixolaris in `PTHR45938:SF7`, a
   subfamily named for WFIKKN2, and the local fetch found TreeGrafter

@@ -20,13 +20,9 @@ Synonyms: ICF45 (Interphase Cytoplasmic Foci protein 45), IHG-1 (Induced in High
   polymerases). G-1 is required for tRNA(His) identity/aminoacylation and translational fidelity.
 - Human THG1 (hTHG1) crystal structure solved at 2.3 Å; despite no sequence similarity it shares
   active-site architecture with 5'-3' DNA polymerases and adenylyl/guanylyl cyclases and uses a
-  **two-metal-ion (Mg2+) mechanism** [PMID:21059936 "The 2.3-Å crystal structure of human THG1
-  (hTHG1) reported here shows that, despite the lack of sequence similarity, hTHG1 shares
-  unexpected structural homology with canonical 5′-3′ DNA polymerases and adenylyl/guanylyl
-  cyclases, two enzyme families known to use a two-metal-ion mechanism for catalysis."].
+  **two-metal-ion (Mg2+) mechanism** [source: PMID:21059936 "The 2.3-Å crystal structure of human THG1 (hTHG1) reported here shows that, despite the lack of sequence similarity, hTHG1 shares unexpected structural homology with canonical 5′-3′ DNA polymerases and adenylyl/guanylyl cyclases, two enzyme families known to use a two-metal-ion mechanism for catalysis."].
 - Reaction consumes ATP to activate the monophosphorylated tRNA 5'-end before GMP addition
-  [PMID:21059936 "The 3′-5′ addition reaction catalyzed by Thg1 requires consumption of an
-  additional ATP to activate a monophosphorylated 5′-end for addition of the first nucleotide."].
+  [source: PMID:21059936 "The 3′-5′ addition reaction catalyzed by Thg1 requires consumption of an additional ATP to activate a monophosphorylated 5′-end for addition of the first nucleotide."].
 - Biochemistry/structure (from full text; curator-read): homotetramer; binds 2 Mg2+ per subunit;
   binds GTP and ATP; extensive active-site mutagenesis (D58A −99.5%, D105A / H181A / N227A loss,
   T127A abolishes oligomerization + activity). Supports MF annotations: GO:0008193 tRNA
@@ -40,18 +36,10 @@ Synonyms: ICF45 (Interphase Cytoplasmic Foci protein 45), IHG-1 (Induced in High
 
 ### 2. Moonlighting function: mitofusin GEF → mitochondrial fusion
 - IHG-1 (= THG1L) forms complexes with mitofusins MFN1 and MFN2 and enhances GTP binding by MFN2,
-  acting as a **guanine nucleotide exchange factor (GEF)** [PMID:25008184 "IHG-1 forms complexes
-  with known mediators of mitochondrial fusion-mitofusins (Mfns) 1 and 2-and enhances the
-  GTP-binding capacity of Mfn2, suggesting that IHG-1 acts as a guanine nucleotide exchange
-  factor."].
+  acting as a **guanine nucleotide exchange factor (GEF)** [source: PMID:25008184 "IHG-1 forms complexes with known mediators of mitochondrial fusion-mitofusins (Mfns) 1 and 2-and enhances the GTP-binding capacity of Mfn2, suggesting that IHG-1 acts as a guanine nucleotide exchange factor."].
 - Overexpression increases mitochondrial fusion and protects from ROS-induced apoptosis;
-  knockdown reduces respiratory capacity, ATP production and fusion [PMID:25008184 "inhibition of
-  endogenous IHG-1 expression results in reduced mitochondrial respiratory capacity, ATP
-  production, and mitochondrial fusion. Conversely, overexpression of IHG-1 leads to increased
-  mitochondrial fusion and also protects cells from reactive oxygen species-induced apoptosis."].
-- Mitochondrial localization is required for the MFN interaction/fusion effect [PMID:25008184
-  "IHG-1 must be localized to mitochondria to interact with Mfn1 and Mfn2, and this interaction is
-  necessary for increased IHG-1-mediated mitochondrial fusion."].
+  knockdown reduces respiratory capacity, ATP production and fusion [source: PMID:25008184 "inhibition of endogenous IHG-1 expression results in reduced mitochondrial respiratory capacity, ATP production, and mitochondrial fusion. Conversely, overexpression of IHG-1 leads to increased mitochondrial fusion and also protects cells from reactive oxygen species-induced apoptosis."].
+- Mitochondrial localization is required for the MFN interaction/fusion effect [source: PMID:25008184 "IHG-1 must be localized to mitochondria to interact with Mfn1 and Mfn2, and this interaction is necessary for increased IHG-1-mediated mitochondrial fusion."].
 - Supports: GO:0005085 GEF activity (IDA), GO:0008053 mitochondrial fusion (IDA), GO:1990046
   stress-induced mitochondrial fusion (IDA), GO:0006979 response to oxidative stress (IDA),
   GO:0005741 mitochondrial outer membrane, GO:0005739 mitochondrion.

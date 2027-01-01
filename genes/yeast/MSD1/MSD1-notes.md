@@ -24,18 +24,15 @@ human DARS2 (Q6PI48). ProtNLM2 outputs were not consulted.
   expected, not circular.
 
 ### Experimental evidence in yeast (what is actually established)
-- [PMID:2668951 "Mitochondria from a mutant with a disrupted chromosomal copy of MSD1 are
-  unable to acylate mitochondrial aspartyl-tRNA."] - loss-of-activity in mitochondrial
+- [source: PMID:2668951 "Mitochondria from a mutant with a disrupted chromosomal copy of MSD1 are unable to acylate mitochondrial aspartyl-tRNA."] - loss-of-activity in mitochondrial
   extracts; abstract-only cache. Also: "In situ disruption of MSD1 ... induces a pleiotropic
   phenotype consistent with a lesion in mitochondrial protein synthesis."
-- [PMID:10710420 "...revealed a G to A transition that causes the replacement of amino acid
-  serine (AGU) by an asparagine (AAU) at position 388."] NSM3 = MSD1 S388N suppresses a
+- [source: PMID:10710420 "...revealed a G to A transition that causes the replacement of amino acid serine (AGU) by an asparagine (AAU) at position 388."] NSM3 = MSD1 S388N suppresses a
   mitochondrial tRNA(Asp) C72U acceptor-stem mutation; single copy sufficient; aminoacylation
   of the mutant tRNA not measured. Also states "The MSD1 gene activity is required for
   maintenance of the mitochondrial genome." - a secondary phenotype; not annotated as
   mitochondrial genome maintenance (downstream of loss of translation).
-- [PMID:35820270 "MSD1-knock out yeast (msd1Δ) transformed with the empty vector exhibited
-  complete inability to grow on the media containing non-fermentable carbon sources"] -
+- [source: PMID:35820270 "MSD1-knock out yeast (msd1Δ) transformed with the empty vector exhibited complete inability to grow on the media containing non-fermentable carbon sources"] -
   complementation model for DARS2 variants; E259K (human E277K) null-like, Q137V partial.
   Phenotype only; no new GO process.
 - Mitochondrion: three HDA proteomics datasets.

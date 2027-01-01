@@ -7,8 +7,7 @@ Deep research providers were unavailable; evidence from cached publications and 
   extracellular loop faces the lumen and is the face used by ADC antibodies.
   UniProt `SUBCELLULAR LOCATION: Apical cell membrane; Multi-pass membrane protein.
   Note=Localized at the brush border membranes of enterocytes.`
-  [PMID:12488042 "The recently cloned NaPi-IIb cotransporter is an apical membrane protein that is
-  involved in the absorption of phosphate in the intestine."]
+  [source: PMID:12488042 "The recently cloned NaPi-IIb cotransporter is an apical membrane protein that is involved in the absorption of phosphate in the intestine."]
 - Generic `plasma membrane` and `membrane` rows MODIFYed to `GO:0016324 apical plasma membrane`;
   the antibody-imaging `nucleoplasm` and `cytosol` rows marked over-annotated; `vesicle` kept as
   non-core (regulated apical insertion pool).

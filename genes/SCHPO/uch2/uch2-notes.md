@@ -12,9 +12,9 @@ The XML evidence keys, model scores, string-match hydration metadata and alignme
 
 LSP: Fission-yeast Uch2 is directly characterized as the major deubiquitinating enzyme associated with the 26S proteasome, and proteomic work recovers its association with the proteasome. Processing ubiquitin conjugates at this complex is a function in ubiquitin-dependent protein turnover even though the DUB removes ubiquitin rather than degrading the substrate polypeptide itself. The supported, more precise proteasomal protein catabolic process annotation GO:0010498 is already present. Thus the general catabolic-process prediction is correct but less precise; weak deletion phenotypes reflect redundancy and do not negate pathway participation.
 
-[PMID:15533439 "We report that the subunit Uch2/Uch37 is the major deubiquitinating enzyme associated with the fission yeast 26S proteasome."]
+[source: PMID:15533439 "We report that the subunit Uch2/Uch37 is the major deubiquitinating enzyme associated with the fission yeast 26S proteasome."]
 
-[PMID:20838651 "Rpn11 and Uch2 co-purified all of the 26S proteasome subunits (19S regulatory particle and 20S core particle) in quantities similar to those of the bait (Table S1)"]
+[source: PMID:20838651 "Rpn11 and Uch2 co-purified all of the 26S proteasome subunits (19S regulatory particle and 20S core particle) in quantities similar to those of the bait (Table S1)"]
 
 
 ## Research-provider audit
@@ -40,7 +40,7 @@ ProtNLM2 files were not opened or used for this section.
 ### Evolutionary grounding of the IBAs
 - Both IBAs (GO:0004843, GO:0005737) come from PTN000063280, the PTHR10589 family root. The seeds include UCHL1/UCHL3/BAP1/Yuh1 as well as UCHL5 and Uch2 itself.
 - The cysteine-type DUB activity is ancestral and was kept (ACCEPT).
-- For cytoplasm, no S. pombe donor is among the seeds, and target imaging says exclusively nuclear [PMID:20838651 "Ubp6, Ubp8, Ubp14, Ubp16, Rpn11, and Uch2 are exclusively nuclear (Figure 2A and 2B)"], with nuclear-periphery enrichment [PMID:10872838 "The GFP-tagged Uch2p is localized predominantly to the nuclear periphery, which is similar to the 26S proteasome localization."]. Changed UNDECIDED to MARK_AS_OVER_ANNOTATED and added propagation_review.
+- For cytoplasm, no S. pombe donor is among the seeds, and target imaging says exclusively nuclear [source: PMID:20838651 "Ubp6, Ubp8, Ubp14, Ubp16, Rpn11, and Uch2 are exclusively nuclear (Figure 2A and 2B)"], with nuclear-periphery enrichment [source: PMID:10872838 "The GFP-tagged Uch2p is localized predominantly to the nuclear periphery, which is similar to the 26S proteasome localization."]. Changed UNDECIDED to MARK_AS_OVER_ANNOTATED and added propagation_review.
 
 ### Literature re-checks
 - PMID:23496905 (full text in cache): GST-Uch2 cleaves NEDD8-AMC, but "the deletion of both homologues of YUH1 in S. pombe does not result in any loss of Cul1 neddylation". Decisions: deNEDDylase activity (IDA) goes from MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE, since it is a real in vitro activity measured with the conventional assay; protein deneddylation (IDA, BP) stays MARK_AS_OVER_ANNOTATED, since no in vivo deconjugation is shown.

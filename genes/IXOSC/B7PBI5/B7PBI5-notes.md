@@ -8,8 +8,8 @@ sub-worker.
 UniProt names B7PBI5 as the reviewed Ixodes scapularis ATP-dependent
 (S)-NAD(P)H-hydrate dehydratase and maps it to HAMAP MF_01965, PANTHER
 PTHR12592 and PTHR12592:SF0
-[file:genes/IXOSC/B7PBI5/B7PBI5-uniprot.txt, "DR   HAMAP; MF_01965; NADHX_dehydratase; 1."],
-[file:genes/IXOSC/B7PBI5/B7PBI5-uniprot.txt, "DR   PANTHER; PTHR12592:SF0; ATP-DEPENDENT (S)-NAD(P)H-HYDRATE DEHYDRATASE; 1."].
+[source: file:IXOSC/B7PBI5/B7PBI5-uniprot.txt "HAMAP; MF_01965; NADHX_dehydratase; 1."],
+[source: file:IXOSC/B7PBI5/B7PBI5-uniprot.txt "PANTHER; PTHR12592:SF0; ATP-DEPENDENT (S)-NAD(P)H-HYDRATE DEHYDRATASE; 1."].
 The eukaryotic UniRule UR000375786 has oldRuleNum `MF_03157`, but the rule
 condition set is HAMAP id `MF_01965`, taxon Eukaryota and not fragment; this
 explains why B7PBI5's UniProt flatfile maps to `DR HAMAP; MF_01965` while its

@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylamine-glycine ligase activity (GO:0004637):
-  [PMID:2182115 "The purD gene of Escherichia coli encoding the enzyme glycinamide ribonucleotide (GAR) synthetase, which catalyzes the conversion of phosphoribosylamine (PRA), glycine, and MgATP to glycinamide ribonucleotide, MgADP, and Pi, has been cloned and sequenced."]
+  [source: PMID:2182115 "The purD gene of Escherichia coli encoding the enzyme glycinamide ribonucleotide (GAR) synthetase, which catalyzes the conversion of phosphoribosylamine (PRA), glycine, and MgATP to glycinamide ribonucleotide, MgADP, and Pi, has been cloned and sequenced."]
 
 ### Decisions other than ACCEPT
 

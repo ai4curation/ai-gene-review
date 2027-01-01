@@ -10,10 +10,7 @@ Audited the existing `LSM1-ai-review.yaml` for oversights. Found one genuine iss
   policy should not be second-guessed without contrary evidence.
 - The cached abstract for PMID:23706738 (Haimovich et al. 2013, *Cell*, "Gene expression
   is circular: factors for mRNA degradation also foster mRNA synthesis") directly confirms
-  the finding is real, not an artifact: [PMID:23706738 "these components shuttle between
-  the cytoplasm and the nucleus, in a manner dependent on proper mRNA degradation. In the
-  nucleus, they associate with chromatin-preferentially ∼30 bp upstream of transcription
-  start-sites-and directly stimulate transcription initiation and elongation."] This is a
+  the finding is real, not an artifact: [source: PMID:23706738 "these components shuttle between the cytoplasm and the nucleus, in a manner dependent on proper mRNA degradation. In the nucleus, they associate with chromatin-preferentially ∼30 bp upstream of transcription start-sites-and directly stimulate transcription initiation and elongation."] This is a
   headline claim of the paper, not an incidental or contaminating observation.
   Caveat on the evidence available here: `publications/PMID_23706738.md` is abstract-only
   (`full_text_available: false`), and the abstract never names Lsm1p or describes the
@@ -64,9 +61,7 @@ annotations all trace to appropriate PAINT placements:
 Searched for newer LSM1 literature. The main post-2023 yeast-relevant paper found was
 Musaev et al. 2024, Cell Reports, which reanalyzed yeast knockout mRNA-decay data and
 found that `lsm1` deletion clusters with decapping mutants in ORF-length-mediated decay
-[PMID:38625794 "In contrast, upf1Δ, upf2Δ, upf3Δ, not3Δ, lsm1Δ, edc3Δ, and dhh1Δ
-strains elicited specific effects, suggesting that OMD functions through mRNA
-surveillance, deadenylation, and decapping."]. This supports the existing core
+[source: PMID:38625794 "In contrast, upf1Δ, upf2Δ, upf3Δ, not3Δ, lsm1Δ, edc3Δ, and dhh1Δ strains elicited specific effects, suggesting that OMD functions through mRNA surveillance, deadenylation, and decapping."]. This supports the existing core
 deadenylation-dependent decapping function but does not warrant a new GO annotation.
 
 Updated all eleven generic IntAct `GO:0005515 protein binding` buckets from
@@ -117,8 +112,7 @@ assertion. All 23 newly seeded rows have now been reviewed:
   respectively.
 - The new ComplexPortal `GO:1990726 Lsm1-7-Pat1 complex` row from `PMID:24139796`
   was accepted; the cached abstract explicitly supports both the heptameric Lsm1-7
-  ring and the Pat1-bound structure [PMID:24139796 "structure of Lsm1-7 bound to the
-  C-terminal domain of Pat1 reveals"].
+  ring and the Pat1-bound structure [source: PMID:24139796 "structure of Lsm1-7 bound to the C-terminal domain of Pat1 reveals"].
 
 Five no-longer-live exact source rows were kept with `retired: true`: the old CAA
 `GO:0003723` row, old UniProt keyword rows for `GO:0006397` and `GO:1990904`, and
@@ -133,12 +127,8 @@ descendant evidence for LSM1's own IBAs, not circular support.
 The newer-paper search found no direct post-2024 budding-yeast LSM1 primary paper
 that changes this review's GO actions. Pulido et al. 2024 mention Lsm1 in the
 broader decapping/chromatin-transcription group but then test Pat1 in the cell-wall
-integrity response [PMID:38604529 "Within this group are the so-called decapping
-activators, including Pat1, Dhh1, and Lsm1. In this work, we have investigated the
-role of Pat1 in the yeast"]. Zedan et al. 2024 refined the global relationship
+integrity response [source: PMID:38604529 "Within this group are the so-called decapping activators, including Pat1, Dhh1, and Lsm1. In this work, we have investigated the role of Pat1 in the yeast"]. Zedan et al. 2024 refined the global relationship
 between deadenylation and decapping, concluding that "for most yeast mRNAs, it is
 not critical for mRNA decapping and degradation" [PMID:39322754]. Gouhier et al.
-2026 uncovered NMD-dependent decapping of short-poly(A) noPTC mRNAs [PMID:41997935
-"Recognition of short poly(A)-tailed mRNAs by Upf1, Upf2 and Upf3 (the NMD
-machinery) triggers their decapping"], but this is an Upf1/NMD study that uses the
+2026 uncovered NMD-dependent decapping of short-poly(A) noPTC mRNAs [source: PMID:41997935 "Recognition of short poly(A)-tailed mRNAs by Upf1, Upf2 and Upf3 (the NMD machinery) triggers their decapping"], but this is an Upf1/NMD study that uses the
 Lsm1-7/Pat1 short-tail recognition pathway as background.

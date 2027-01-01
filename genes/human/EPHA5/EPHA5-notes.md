@@ -22,26 +22,19 @@ Papers read: PMID:7748564, 7898931, 9191074, 10375373, 10064801, 9698392, 121244
 
 EPHA5 is a single-pass type I receptor tyrosine kinase of the Eph family with an Eph
 ligand-binding domain, two fibronectin type-III repeats, a tyrosine kinase domain, a SAM
-domain and a C-terminal PDZ-binding motif [file:human/EPHA5/EPHA5-uniprot.txt "DOMAIN
-675..936"]. Aliases: BSK, EHK1, HEK7, TYRO4 (UniProt); rat REK7.
+domain and a C-terminal PDZ-binding motif [source: file:human/EPHA5/EPHA5-uniprot.txt "DOMAIN 675..936"]. Aliases: BSK, EHK1, HEK7, TYRO4 (UniProt); rat REK7.
 
 ## Ligand class (the key annotation question)
 
 - EphA5 is activated by GPI-linked ephrin-A ligands. The REK7 ligand AL-1 (ephrin-A5) is
-  GPI-linked and activates the receptor only in membrane-attached form [PMID:7748564 "REK7 on
-  cortical neurons is efficiently activated by transfected cells expressing GPI-linked AL-1, but
-  not by soluble AL-1"]. Note: REK7 is the rat nomenclature and the abstract does not say which
+  GPI-linked and activates the receptor only in membrane-attached form [source: PMID:7748564 "REK7 on cortical neurons is efficiently activated by transfected cells expressing GPI-linked AL-1, but not by soluble AL-1"]. Note: REK7 is the rat nomenclature and the abstract does not say which
   species' receptor was assayed; UniProt carries the same IDA rows on rat P54757 (QuickGO),
   so the human IDA rows may be an experimental annotation made on the ortholog. Recorded as a
   CHECK-level lead only.
-- Ephrin-A1 also activates human EphA5 at the cell surface [PMID:10064801 "Activation of the
-  EphA5 receptor using an ephrin-A1 recombinant fusion protein resulted in tyrosine
-  phosphorylation of EphA5 in a time-dependent manner"].
-- Structural work: [PMID:24086308 "the first structure and dynamics of the EphA5 ligand-binding
-  domain (LBD), which only binds ephrin-A ligands"], and in the same abstract "only EphA4 can
+- Ephrin-A1 also activates human EphA5 at the cell surface [source: PMID:10064801 "Activation of the EphA5 receptor using an ephrin-A1 recombinant fusion protein resulted in tyrosine phosphorylation of EphA5 in a time-dependent manner"].
+- Structural work: [source: PMID:24086308 "the first structure and dynamics of the EphA5 ligand-binding domain (LBD), which only binds ephrin-A ligands"], and in the same abstract "only EphA4 can
   bind all A and B ephrins".
-- Counter-evidence for cross-class binding: [PMID:27533087 "We demonstrate that Ephrin B3
-  directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"]. This is co-immunoprecipitation in
+- Counter-evidence for cross-class binding: [source: PMID:27533087 "We demonstrate that Ephrin B3 directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"]. This is co-immunoprecipitation in
   NSCLC cells; no forward signalling by EphA5 in response to ephrin-B3 is shown.
 - Conclusion: GO:0005004 (GPI-linked ephrin receptor activity) is the right ligand-class term.
   GO:0005005 (transmembrane-ephrin) rows are over-annotation. The IBA for GO:0005005 sits at
@@ -53,36 +46,24 @@ domain and a C-terminal PDZ-binding motif [file:human/EPHA5/EPHA5-uniprot.txt "D
 ## Biological roles
 
 - Axon guidance and bundling: soluble REK7-IgG prevents axon bundling of cortical neurons
-  [PMID:7748564 "A soluble REK7-IgG fusion protein, produced to analyze the biological role of
-  REK7, prevents axon bundling in cocultures of cortical neurons with astrocytes"].
+  [source: PMID:7748564 "A soluble REK7-IgG fusion protein, produced to analyze the biological role of REK7, prevents axon bundling in cocultures of cortical neurons with astrocytes"].
 - Hippocampal topography: expression of a truncated Eph receptor in mouse brain alters the
-  hippocamposeptal map [PMID:12124402 "expression of a truncated Eph receptor in the mouse brain
-  results in a pronounced alteration of the hippocamposeptal topographic map"]. This is axon
+  hippocamposeptal map [source: PMID:12124402 "expression of a truncated Eph receptor in the mouse brain results in a pronounced alteration of the hippocamposeptal topographic map"]. This is axon
   targeting, not development of the hippocampus as a structure.
-- Synaptogenesis and plasticity: [PMID:20824214 "ephrin-A5 interaction with the EphA5 receptor
-  following neuron-neuron contact during early development of hippocampus induces a complex
-  program of synaptogenic events"]; [PMID:9698392 "results implicate REK7/EphA5 in the
-  regulation of synaptic plasticity in the mature hippocampus"].
-- Pancreatic islets (mouse): [PMID:17448994 "EphA forward signaling inhibits insulin
-  secretion"]. The source for the human ISS rows on insulin-responsive compartment and
+- Synaptogenesis and plasticity: [source: PMID:20824214 "ephrin-A5 interaction with the EphA5 receptor following neuron-neuron contact during early development of hippocampus induces a complex program of synaptogenic events"]; [source: PMID:9698392 "results implicate REK7/EphA5 in the regulation of synaptic plasticity in the mature hippocampus"].
+- Pancreatic islets (mouse): [source: PMID:17448994 "EphA forward signaling inhibits insulin secretion"]. The source for the human ISS rows on insulin-responsive compartment and
   negative regulation of insulin secretion is this paper (QuickGO, mouse Q60629 IDA). GO:0032593
   is defined as the GLUT4/IRAP storage compartment of muscle and fat; I could not read the full
   text to see what the localisation actually was.
-- Haematopoietic stem/progenitor cells: [PMID:27988259 "human primitive HSPCs (CD34+CD38-), but
-  not lineage-committed hematopoietic cell populations, express the tyrosine kinase receptors
-  EphA5 and EphA7"].
-- Innate immunity (2025, mouse and human cells): [PMID:40489568 "EPHA5 phosphorylates EPHB2 and
-  Dectin-1, thus facilitating the recruitment and activation of Syk and subsequent activation of
-  antifungal signaling pathways"]. Not yet in GOA; not proposed as NEW here because it is a
+- Haematopoietic stem/progenitor cells: [source: PMID:27988259 "human primitive HSPCs (CD34+CD38-), but not lineage-committed hematopoietic cell populations, express the tyrosine kinase receptors EphA5 and EphA7"].
+- Innate immunity (2025, mouse and human cells): [source: PMID:40489568 "EPHA5 phosphorylates EPHB2 and Dectin-1, thus facilitating the recruitment and activation of Syk and subsequent activation of antifungal signaling pathways"]. Not yet in GOA; not proposed as NEW here because it is a
   single recent study.
 
 ## Localisation
 
 - Human adult CNS immunohistochemistry: neuronal, cell surface, dendrites, cell bodies
-  [PMID:10375373 "EphA5, like other members of the Elk/Eph family of receptor tyrosine kinases,
-  was widely distributed in CNS neurons"]; dendritic staining in cortex and Purkinje cells
-  [PMID:9191074 "Immunohistochemistry for EHK-1 reveals a dendritic staining pattern in cortical
-  neurons and cerebellar Purkinje cells"]. The rough ER and perinuclear rows from PMID:10375373
+  [source: PMID:10375373 "EphA5, like other members of the Elk/Eph family of receptor tyrosine kinases, was widely distributed in CNS neurons"]; dendritic staining in cortex and Purkinje cells
+  [source: PMID:9191074 "Immunohistochemistry for EHK-1 reveals a dendritic staining pattern in cortical neurons and cerebellar Purkinje cells"]. The rough ER and perinuclear rows from PMID:10375373
   are somatic staining in neurons (abstract only), consistent with biosynthetic transit; kept
   non-core under the ER transit policy because they are direct observations on endogenous protein.
 

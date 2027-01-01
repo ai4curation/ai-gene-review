@@ -7,24 +7,18 @@ PTHR24202:SF53 (E3 UBIQUITIN-PROTEIN LIGASE MIB1).
 
 ## Notch role: ligand E3 ubiquitin ligase (signal-sending cell)
 
-- Positive Notch component required for Neur-independent events [PMID:15829515 "a Drosophila
-  ortholog of Mind bomb (D-mib) is a positive component of Notch signaling that is required
-  for multiple Neuralized-independent, Notch-dependent developmental processes."]
+- Positive Notch component required for Neur-independent events [source: PMID:15829515 "a Drosophila ortholog of Mind bomb (D-mib) is a positive component of Notch signaling that is required for multiple Neuralized-independent, Notch-dependent developmental processes."]
 - Binds Dl and Ser; uses ligase activity to promote ligand endocytosis/activity
-  [PMID:15829515 "D-mib uses its ubiquitin ligase activity to promote DSL ligand activity"].
+  [source: PMID:15829515 "D-mib uses its ubiquitin ligase activity to promote DSL ligand activity"].
 - Wing margin, leg segmentation, vein determination; also modulates lateral inhibition
   [PMID:15760269].
-- Required for Ser endocytosis in wing disc [PMID:15760269 "the activity of the D-mib gene is
-  required for the endocytosis of Ser in wing imaginal disc cells."]
+- Required for Ser endocytosis in wing disc [source: PMID:15760269 "the activity of the D-mib gene is required for the endocytosis of Ser in wing imaginal disc cells."]
 - Epsin-dependent pathway [PMID:15930117].
 - neur mib1 double mutant abolishes signalling [PMID:16093323].
 - Ubiquitylates Dl ICD with distinct docking site and lysine preference versus Neur
-  [PMID:22162135]; six lysines needed, K742 most important [PMID:40050848 "a combination of
-  six Ks in the ICD is required for the full activation of Dl by Mib1, with K742 being the
-  most important one."]; follows rules found for human MIB1-JAG1 [PMID:40050848].
+  [PMID:22162135]; six lysines needed, K742 most important [source: PMID:40050848 "a combination of six Ks in the ICD is required for the full activation of Dl by Mib1, with K742 being the most important one."]; follows rules found for human MIB1-JAG1 [PMID:40050848].
 - Ubiquitylation by Mib1 releases ligands from cis-inhibition [PMID:28960177].
-- Localization: cytoplasm and apical cortex [PMID:15760269 "D-mib co-localized with Ser, Dl,
-  and N at the apical cortex"].
+- Localization: cytoplasm and apical cortex [source: PMID:15760269 "D-mib co-localized with Ser, Dl, and N at the apical cortex"].
 - Glycosphingolipid (alpha4GT1 product) suppresses mib1 loss [PMID:20176925].
 
 ## Pathway variant notes

@@ -34,29 +34,29 @@ local site analysis in `MSC2-bioinformatics/`.
 ### What is established experimentally in S. cerevisiae
 
 1. Zinc distribution and homeostasis (Li & Kaplan 2001, abstract only).
-   [PMID:11058603 "Regardless of the concentration of Zn2+ in the media, the msc2 strain had a higher Zn2+ content than wild type cells."]
-   [PMID:11058603 "An epitope-tagged Msc2p was localized to the endoplasmic reticulum/nucleus."]
+   [source: PMID:11058603 "Regardless of the concentration of Zn2+ in the media, the msc2 strain had a higher Zn2+ content than wild type cells."]
+   [source: PMID:11058603 "An epitope-tagged Msc2p was localized to the endoplasmic reticulum/nucleus."]
    The authors proposed that Msc2 moves zinc out of the nucleus/ER. That direction of
    transport was later revised (point 2). The UniProt FUNCTION text still gives the old
    direction ("moving zinc from the nucleus/endoplasmic reticulum to the cytoplasm").
 2. Zinc import into the ER (Ellis et al. 2004, full text).
-   [PMID:15277543 "Our results indicate that Msc2 is one route of zinc entry into the ER."]
+   [source: PMID:15277543 "Our results indicate that Msc2 is one route of zinc entry into the ER."]
    With expression from its own promoter on a low-copy plasmid, Msc2 cofractionates with
    the ER and shows the Mg2+-dependent ER density shift.
-   [PMID:15277543 "Because Msc2 colocalizes with an ER marker protein and shows the characteristic ER Mg2+ shift, these studies strongly support the localization of Msc2 to that compartment."]
+   [source: PMID:15277543 "Because Msc2 colocalizes with an ER marker protein and shows the characteristic ER Mg2+ shift, these studies strongly support the localization of Msc2 to that compartment."]
    Some protein is also seen in lighter fractions:
-   [PMID:15277543 "suggests that some protein may also be found in later compartments of the secretory pathway, perhaps the Golgi"]
+   [source: PMID:15277543 "suggests that some protein may also be found in later compartments of the secretory pathway, perhaps the Golgi"]
    In msc2 mutants, the UPR is induced more strongly and ERAD (CPY*) is defective in
    low zinc. These are downstream consequences of low lumenal zinc and are not
    annotated as Msc2 process participation.
 3. Heteromeric complex with Zrg17 (Ellis et al. 2005, abstract only).
-   [PMID:15961382 "Msc2p and Zrg17p physically interact with each other, as determined by co-immunoprecipitation."]
+   [source: PMID:15961382 "Msc2p and Zrg17p physically interact with each other, as determined by co-immunoprecipitation."]
    High-throughput IPI rows (Y2H, split-ubiquitin, PCA) confirm the interaction.
 4. Regulation. ZRG17 is a Zap1 target. MSC2 mRNA rises about 1.5-fold in zinc-limited
    cells [PMID:27657924]. Complex activity matters mainly under zinc limitation
    [PMID:21250939].
 5. Caveat: no direct transport assay exists.
-   [PMID:21250939 "Direct assays of Zrg17/Msc2 complex activity, e.g. 65Zn transport assays, have not yet been developed."]
+   [source: PMID:21250939 "Direct assays of Zrg17/Msc2 complex activity, e.g. 65Zn transport assays, have not yet been developed."]
    The transporter MF therefore rests on genetics, family membership, the retained
    site A, and the PAINT node, not on biochemistry.
 

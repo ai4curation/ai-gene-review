@@ -4,16 +4,16 @@ Reviewed for `modules/type_ii_fatty_acid_synthesis.yaml` as the E. coli
 representative of the FabI enoyl-reduction variant, and as the reference protein
 for the PTHR43159 family review. FabI (formerly EnvM) reduces trans-2-enoyl-ACP
 with NADH
-[PMID:8119879 "It showed NADH-dependent enoyl-acyl carrier protein (ACP) reductase activity using both crotonyl-ACP and crotonyl-CoA as substrates."]
+[source: PMID:8119879 "It showed NADH-dependent enoyl-acyl carrier protein (ACP) reductase activity using both crotonyl-ACP and crotonyl-CoA as substrates."]
 and is the only enoyl-ACP reductase E. coli has
-[PMID:7592873 "FabI was verified to be the only enoyl-ACP reductase required for the synthesis of fatty acids by demonstrating that purified FabI was required for the"];
+[source: PMID:7592873 "FabI was verified to be the only enoyl-ACP reductase required for the synthesis of fatty acids by demonstrating that purified FabI was required for the"];
 because the dehydratase equilibrium favours the hydroxyacyl intermediate, the amount
 of FabI sets how much product the cycle makes
-[PMID:7592873 "The amount of butyryl-ACP formed depended on the amount of FabI protein added to the assay."].
+[source: PMID:7592873 "The amount of butyryl-ACP formed depended on the amount of FabI protein added to the assay."].
 
 Cofactor note: both the NADH- and the NADPH-dependent enoyl-ACP reductase activities
 of E. coli reside in this one protein
-[PMID:9022698 "We now demonstrate that both enoyl-ACP reductase activities reside in FabI."],
+[source: PMID:9022698 "We now demonstrate that both enoyl-ACP reductase activities reside in FabI."],
 with the NADPH activity about eightfold more diazaborine-resistant. No `GO:0141148`
 (NADPH) row was proposed: the curated reaction, the kinetics and the structures all
 describe the NADH reaction, the preference for NADH is marked, and a second
@@ -29,7 +29,7 @@ is covered by the identical-protein-binding, homotetramerization and catalytic-c
 rows, and `GO:0032991` is TOO_GENERAL beside `GO:1902494`. The biotin rows are
 non-core: FabI really does perform the reduction in the diverted elongation rounds
 that build the pimeloyl moiety
-[PMID:20693992 "Moreover, the effects of triclosan were shown to be due to inhibition of FabI because addition of purified Vibrio cholerae FabV, a naturally triclosan-resistant enoyl-ACP reductase24, largely restored DTB synthesis to triclosan-treated extracts."],
+[source: PMID:20693992 "Moreover, the effects of triclosan were shown to be due to inhibition of FabI because addition of purified Vibrio cholerae FabV, a naturally triclosan-resistant enoyl-ACP reductase24, largely restored DTB synthesis to triclosan-treated extracts."],
 so this is participation, but with the same catalytic step serving a second pathway.
 
 ## Annotation decisions (28 GOA rows)

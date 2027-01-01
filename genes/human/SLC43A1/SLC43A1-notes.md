@@ -2,11 +2,11 @@
 
 - LAT3 is a Na+-independent, heavy-chain-independent, electroneutral facilitated-diffusion
   (uniport) transporter of large neutral/branched-chain L-amino acids (Leu, Ile, Val, Phe,
-  Met) at the plasma membrane [PMID:12930836 "The transport of l-leucine was electroneutral and mediated by a facilitated diffusion"].
+  Met) at the plasma membrane [source: PMID:12930836 "The transport of l-leucine was electroneutral and mediated by a facilitated diffusion"].
 - Apical plasma-membrane / podocyte foot-process localization is directly shown
-  [PMID:19443642 "LAT3 localizes to the apical plasma membrane of podocyte foot processes"].
+  [source: PMID:19443642 "LAT3 localizes to the apical plasma membrane of podocyte foot processes"].
 - Bidirectional efflux lowers net accumulation of co-transporter substrates (iodocompounds)
-  [PMID:26305885 "Cotransfection with LAT3 or LAT4 strongly diminished the cellular accumulation of 3,3'-T2 and MIT by LAT1 and LAT2"] — the two negative-regulation BP rows are kept non-core.
+  [source: PMID:26305885 "Cotransfection with LAT3 or LAT4 strongly diminished the cellular accumulation of 3,3'-T2 and MIT by LAT1 and LAT2"] — the two negative-regulation BP rows are kept non-core.
 
 ## Decisions
 - Item-1 action framework (2026-11-14 ruling): generic substrate-named amino-acid parent

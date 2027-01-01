@@ -8,7 +8,7 @@
   not state that; the claim reaches us through the provider report's quotation of the full
   text. The finding is now split, the reference carries full_text_unavailable, and no
   annotation rests on the unverified claim. What the abstract does establish is used instead:
-  [PMID:33393180, "sensitive to DNA damage and displays poor homologous recombination efficiencies."]
+  [source: PMID:33393180 "sensitive to DNA damage and displays poor homologous recombination efficiencies."]
 - Action changes for consistency with the other genes of this cassette and with the term
   relations: GO:0005737 cytoplasm and GO:0005829 cytosol ACCEPT -> KEEP_AS_NON_CORE
   (location is not the core function); GO:0006974 DNA damage response ACCEPT ->

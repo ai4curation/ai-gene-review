@@ -13,20 +13,10 @@ papers, both abstract-only in the cache (PMID:18073108, PMID:18245297).
 ### Biology
 
 - MJ0056 is the riboflavin kinase of M. jannaschii and uses CTP as the donor:
-  [PMID:18245297 "The riboflavin kinase in Methanocaldococcus jannaschii has
-  been identified as the product of the MJ0056 gene."] and [PMID:18245297 "The
-  unexpected features of the purified recombinant enzyme were its use of CTP as
-  the phosphoryl donor and the absence of a requirement for added metal ion to
-  catalyze the formation of FMN."]
-- Independent structural and biochemical study: [PMID:18073108 "Mj0056 is
-  unusual in utilizing CTP rather than ATP as the donor nucleotide, and sequence
-  conservation in the relevant residues suggests that this is a general feature
-  of archaeal riboflavin kinases."]
-- In vivo effect of overexpression: [PMID:18245297 "Recombinant expression of
-  the MJ0056 gene in Escherichia coli led to a large increase in the amount of
-  flavin mononucleotide (FMN) in the E. coli cell extract."]
-- Family: [PMID:18245297 "The enzyme represents a unique CTP-dependent family of
-  kinases."] UniProt: archaeal riboflavin kinase family (Pfam PF01982
+  [source: PMID:18245297 "The riboflavin kinase in Methanocaldococcus jannaschii has been identified as the product of the MJ0056 gene."] and [source: PMID:18245297 "The unexpected features of the purified recombinant enzyme were its use of CTP as the phosphoryl donor and the absence of a requirement for added metal ion to catalyze the formation of FMN."]
+- Independent structural and biochemical study: [source: PMID:18073108 "Mj0056 is unusual in utilizing CTP rather than ATP as the donor nucleotide, and sequence conservation in the relevant residues suggests that this is a general feature of archaeal riboflavin kinases."]
+- In vivo effect of overexpression: [source: PMID:18245297 "Recombinant expression of the MJ0056 gene in Escherichia coli led to a large increase in the amount of flavin mononucleotide (FMN) in the E. coli cell extract."]
+- Family: [source: PMID:18245297 "The enzyme represents a unique CTP-dependent family of kinases."] UniProt: archaeal riboflavin kinase family (Pfam PF01982
   CTP-dep_RFKase, HAMAP MF_01285).
 - UniProt CATALYTIC ACTIVITY: RHEA:25021, EC 2.7.1.161, ECO:0000269 from both
   papers; no PhysiologicalDirection line, so the definition is written in the

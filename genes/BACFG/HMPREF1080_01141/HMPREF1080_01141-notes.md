@@ -24,7 +24,7 @@ The NCBI WP_005801052.1 amino-acid sequence exactly matches all 397 residues of 
 
 The downloaded NCBI FASTA and SHA-256 comparison are retained under
 HMPREF1080_01141-source-analysis. The paper identifies this exact accession
-[PMID:37437886, "accession numbers WP_005801052.1 and EDO61991.1."], and the
+[source: PMID:37437886 "accession numbers WP_005801052.1 and EDO61991.1."], and the
 UniProt record independently cross-references the resulting 8DEB structure.
 The reference strain is CL05T12C13; a nonredundant WP accession does not prove
 that this strain itself was genetically assayed. The experiment used a synthetic,

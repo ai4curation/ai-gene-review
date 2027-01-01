@@ -6,18 +6,18 @@ Q88P41 / PP_1012 (GltR-2) is an OmpR/PhoB-family response regulator. It has a re
 
 **KT2440 evidence** (abstract only; PMC2293218 returned no full text):
 
-- [PMID:18245293 "we generated mutants in each of the regulators and carried out transcriptional assays using microarrays and transcriptional fusions"]
-- [PMID:18245293 "and by a positive transcriptional regulator, GltR-2"]
-- [PMID:18245293 "GltR-2 is the transcriptional regulator that controls specific porins for the entry of glucose into the periplasmic space, as well as the gtsABCD operon for glucose transport through the inner membrane"]
+- [source: PMID:18245293 "we generated mutants in each of the regulators and carried out transcriptional assays using microarrays and transcriptional fusions"]
+- [source: PMID:18245293 "and by a positive transcriptional regulator, GltR-2"]
+- [source: PMID:18245293 "GltR-2 is the transcriptional regulator that controls specific porins for the entry of glucose into the periplasmic space, as well as the gtsABCD operon for glucose transport through the inner membrane"]
 
 No binding assay exists for KT2440 GltR-2.
 
 **P. aeruginosa ortholog** (full text cached):
 
-- [PMID:24920832 "These effectors accelerate GtrS autophosphorylation, with concomitant transphosphorylation of GltR"]
-- [PMID:24920832 "We show that GltR is a transcriptional repressor that is released from DNA upon phosphorylation"]
-- The authors contrast the two species: [PMID:24920832 "Del Castillo et al. (16) showed that the homologous GltR-2 in P. putida KT2440 is a transcriptional activator involved in the induction of the glucose transport system and is not a repressor of the glucose metabolism"]
-- They explain the difference as [PMID:24920832 "the GtrS/GltR systems in P. aeruginosa and P. putida operate on different regulons"]
+- [source: PMID:24920832 "These effectors accelerate GtrS autophosphorylation, with concomitant transphosphorylation of GltR"]
+- [source: PMID:24920832 "We show that GltR is a transcriptional repressor that is released from DNA upon phosphorylation"]
+- The authors contrast the two species: [source: PMID:24920832 "Del Castillo et al. (16) showed that the homologous GltR-2 in P. putida KT2440 is a transcriptional activator involved in the induction of the glucose transport system and is not a repressor of the glucose metabolism"]
+- They explain the difference as [source: PMID:24920832 "the GtrS/GltR systems in P. aeruginosa and P. putida operate on different regulons"]
 
 ## Review decisions
 

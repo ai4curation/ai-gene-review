@@ -13,7 +13,7 @@
 ## Background
 
 Mammalian TUSC2 is a myristoylated mitochondrial regulator of calcium uptake
-[PMID:24328503 "Our results establish Fus1 as one of the few identified regulators of mitochondrial calcium handling."]
+[source: PMID:24328503 "Our results establish Fus1 as one of the few identified regulators of mitochondrial calcium handling."]
 (see tusc2a notes for the full background and quotes).
 
 ## Own analysis

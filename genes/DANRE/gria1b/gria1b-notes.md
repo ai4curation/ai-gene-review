@@ -11,12 +11,12 @@ Ensembl ENSDARG00000032714, chr21. 15 GOA rows (IBA and IEA only), identical to 
 
 ### Literature
 - No study of gria1b alone. It appears in the survey of all eight AMPA receptor genes:
-  [PMID:18224707 "As a general rule, each pair of duplicated gria genes is differentially expressed, indicating subfunctionalization of AMPA receptor subunit expression in the teleost lineage."]
+  [source: PMID:18224707 "As a general rule, each pair of duplicated gria genes is differentially expressed, indicating subfunctionalization of AMPA receptor subunit expression in the teleost lineage."]
   ZFIN curation of that paper gives gria1b 17 anatomy terms, all shared with gria1a except otic
   vesicle (long-pec and protruding-mouth stages).
-- Maternal transcript: [PMID:16887104 "Transcripts of all AMPAR genes are detected at the time of fertilization, suggesting maternal transcriptions of zebrafish AMPAR genes."]
+- Maternal transcript: [source: PMID:16887104 "Transcripts of all AMPAR genes are detected at the time of fertilization, suggesting maternal transcriptions of zebrafish AMPAR genes."]
 - The Thyme et al. 2019 screen mutated both copies of duplicated genes
-  [PMID:30929901 "If the human gene of interest was duplicated in zebrafish, homozygous mutations were generated for both orthologs."];
+  [source: PMID:30929901 "If the human gene of interest was duplicated in zebrafish, homozygous mutations were generated for both orthologs."];
   which copy (or the double) gave the gria1 pallium phenotype is not stated in the text.
 
 ### Protein (RESULTS.md)
@@ -25,7 +25,7 @@ Ensembl ENSDARG00000032714, chr21. 15 GOA rows (IBA and IEA only), identical to 
 - Ligand-binding residues, pore loop, M2-M3 segment and palmitoylation cysteines unchanged.
 - The C-terminal tail is the most diverged part: I at the position of human S849 (mature S831,
   CaMKII/PKC site) and no aligned serine at S863 (mature S845, PKA site); C-terminus TTGM.
-  [PMID:20716669 "Native GluA1 subunits undergo regulated phosphorylation at two sites (Ser831 and Ser845) in their C-terminal tails"]
+  [source: PMID:20716669 "Native GluA1 subunits undergo regulated phosphorylation at two sites (Ser831 and Ser845) in their C-terminal tails"]
   All Ensembl gria1b translations carry the same changes (not an isoform artefact). The medaka
   gria1b ortholog has L at S849 (so this change is shared by the teleost b lineage) but keeps S at
   S863, and is itself strongly diverged from gar (71.6% vs 87.4% for medaka gria1a).

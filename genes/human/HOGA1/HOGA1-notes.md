@@ -20,21 +20,17 @@ are both firmly established.
   Enzyme cleaves both R- and S-forms of HOG (racemic-active), consistent with GO:0008700
   "(R,S)-4-hydroxy-2-oxoglutarate aldolase activity". GO:0106009 is the (4S)-specific term
   from the Rhea:35639 mapping; GOA carries both.
-- [PMID:21998747 "hHOGA performs a retro-aldol cleavage reaction reminiscent of the trimeric
-  2-keto-3-deoxy-6-phosphogluconate aldolases"]
-- [PMID:21998747 "The activity of recombinant hHOGA proves that it is indeed the aldolase
-  identified in the genomic analysis of PH3 patients."]
+- [source: PMID:21998747 "hHOGA performs a retro-aldol cleavage reaction reminiscent of the trimeric 2-keto-3-deoxy-6-phosphogluconate aldolases"]
+- [source: PMID:21998747 "The activity of recombinant hHOGA proves that it is indeed the aldolase identified in the genomic analysis of PH3 patients."]
 - Catalytic residues (mutagenesis): Lys196 nucleophile (K196A dead), Tyr168 (Y168F dead),
   Ser77/Asn78/Ser198 modulate substrate binding [PMID:21998747].
-- Homotetramer: [PMID:21998747 "reveal a tetrameric structure composed of a dimer of dimers"].
+- Homotetramer: [source: PMID:21998747 "reveal a tetrameric structure composed of a dimer of dimers"].
   UniProt SUBUNIT = Homotetramer; the GOA GO:0042803 "protein homodimerization activity"
   (IDA, PMID:21998747) captures the tight-dimer interface but tetramer is the biological
   assembly; homodimerization is a real, structurally-supported sub-assembly.
 
 ## Biological process
-- Terminal step of hydroxyproline catabolism [PMID:21998747 "The degradation pathway for
-  4-Hyp ... 4-hydroxy-2-oxoglutarate aldolase (HOGA...). ... In the terminal reaction, HOG
-  is cleaved by HOGA to produce pyruvate and glyoxylate."]
+- Terminal step of hydroxyproline catabolism [source: PMID:21998747 "The degradation pathway for 4-Hyp ... 4-hydroxy-2-oxoglutarate aldolase (HOGA...). ... In the terminal reaction, HOG is cleaved by HOGA to produce pyruvate and glyoxylate."]
   -> GO:0019470 trans-4-hydroxy-L-proline catabolic process (IDA). CORE BP.
 - UniProt FUNCTION: "Catalyzes the final step in the metabolic pathway of hydroxyproline."
 - Glyoxylate metabolic/catabolic process (GO:0046487 / GO:0009436): HOGA produces glyoxylate.
@@ -70,10 +66,8 @@ Correct but very general parent of the specific aldolase MF -> MARK_AS_OVER_ANNO
 3. CC: GO:0005759 mitochondrial matrix (mitochondrion GO:0005739 also correct)
 
 ## Disease
-PH3 / HP3 (MIM 613616): [PMID:20797690 "mutations in an uncharacterized gene, DHDPSL, on
-chromosome 10 cause a third type of PH (PH III)"]. Loss-of-function mechanism supported
-[PMID:21896830 "support a loss-of-function mechanism for HOGA1, with potential for a
-dominant-negative effect"].
+PH3 / HP3 (MIM 613616): [source: PMID:20797690 "mutations in an uncharacterized gene, DHDPSL, on chromosome 10 cause a third type of PH (PH III)"]. Loss-of-function mechanism supported
+[source: PMID:21896830 "support a loss-of-function mechanism for HOGA1, with potential for a dominant-negative effect"].
 
 ## Deep research note
 falcon deep-research provider is out of credits (HTTP 402); no -deep-research-falcon.md

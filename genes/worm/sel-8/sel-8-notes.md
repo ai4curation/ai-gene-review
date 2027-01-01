@@ -6,13 +6,13 @@
 
 ## Key findings
 - Two groups found it independently: SEL-8 (Greenwald; lin-12(gf) suppressor) and LAG-3 (Kimble; two-hybrid with LAG-1/GLP-1 ICD).
-- [PMID:10830967 "Here we identify LAG-3, a glutamine-rich protein that forms a ternary complex together with the LAG-1 DNA-binding protein and the receptor's intracellular domain."]
-- [PMID:10830967 "LAG-3 is a potent transcriptional activator in yeast, and a Myc-tagged LAG-3 is predominantly nuclear in C. elegans."]
-- [PMID:10884418 "In all cells where fluorescence is visible, SEL-8∷GFP is nuclear."]
+- [source: PMID:10830967 "Here we identify LAG-3, a glutamine-rich protein that forms a ternary complex together with the LAG-1 DNA-binding protein and the receptor's intracellular domain."]
+- [source: PMID:10830967 "LAG-3 is a potent transcriptional activator in yeast, and a Myc-tagged LAG-3 is predominantly nuclear in C. elegans."]
+- [source: PMID:10884418 "In all cells where fluorescence is visible, SEL-8∷GFP is nuclear."]
 - Worm ternary complex crystal structure includes LAG-3 [PMID:16530045]; RAM-induced allostery creates Mastermind docking site [PMID:18381292].
-- ChIP with LAG-3 antibodies / SEL-8::GFP shows occupancy of LAG-1 binding site regions in lag-1 gene [PMID:23615264 "the regions containing LAG-1 binding sites (regions 1, 3, and 4), but not the region lacking the LAG-1 binding sites (region 2), are enriched in the LAG-3- and GFP-specific precipitates"]. Not currently annotated (chromatin) for sel-8.
+- ChIP with LAG-3 antibodies / SEL-8::GFP shows occupancy of LAG-1 binding site regions in lag-1 gene [source: PMID:23615264 "the regions containing LAG-1 binding sites (regions 1, 3, and 4), but not the region lacking the LAG-1 binding sites (region 2), are enriched in the LAG-3- and GFP-specific precipitates"]. Not currently annotated (chromatin) for sel-8.
 - Required in M lineage patterning [PMID:18036582].
-- Contributes to CEP-1/p53-dependent germ cell apoptosis after DNA damage [PMID:17317671 "RNA interference-mediated knockdown of the single Caenorhabditis elegans MAML homolog, Lag-3, led to substantial abrogation of p53-mediated germ-cell apoptotic response to DNA damage"].
+- Contributes to CEP-1/p53-dependent germ cell apoptosis after DNA damage [source: PMID:17317671 "RNA interference-mediated knockdown of the single Caenorhabditis elegans MAML homolog, Lag-3, led to substantial abrogation of p53-mediated germ-cell apoptotic response to DNA damage"].
 
 ## Review decisions (summary)
 - Core MF: GO:0003713 transcription coactivator activity; BP GO:0007221; complex GO:1990433; nucleus.

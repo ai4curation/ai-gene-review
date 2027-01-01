@@ -10,18 +10,13 @@ with `ai-gene-review fetch-pmid`. All four are abstract-only in the cache.
 ## Findings
 
 - Purified PAO1 arylsulfatase, sulfate-repressed, Km 105 microM for
-  4-nitrocatechol sulfate; atsA cloned by complementation [PMID:7744061 "An
-  arylsulfatase (EC 3.1.6.1) was extracted from Pseudomonas aeruginosa PAO1 and
-  purified 2700-fold to homogeneity"].
-- No signal peptide; presumed cytoplasmic [PMID:7744061 "The lack of this signal
-  peptide suggests that the P. aeruginosa arylsulfatase is neither periplasmic nor
-  membrane-associated"].
+  4-nitrocatechol sulfate; atsA cloned by complementation [source: PMID:7744061 "An arylsulfatase (EC 3.1.6.1) was extracted from Pseudomonas aeruginosa PAO1 and purified 2700-fold to homogeneity"].
+- No signal peptide; presumed cytoplasmic [source: PMID:7744061 "The lack of this signal peptide suggests that the P. aeruginosa arylsulfatase is neither periplasmic nor membrane-associated"].
 - Cys51 is converted to formylglycine; the Ser mutant is inactive [PMID:9748219].
 - 1.3 A structure: formylglycine hydrate nucleophile, active-site Ca2+
   [PMID:11435113].
 - Promiscuous phosphate monoester hydrolysis, kcat 620-fold below sulfatase
-  [PMID:19554727 "Besides hydrolyzing sulfate monoesters, this enzyme catalyzes
-  the hydrolysis of phosphate monoesters with multiple turnovers"]. PseudoCAP
+  [source: PMID:19554727 "Besides hydrolyzing sulfate monoesters, this enzyme catalyzes the hydrolysis of phosphate monoesters with multiple turnovers"]. PseudoCAP
   annotated this paper to GO:0008081 phosphoric *diester* hydrolase activity,
   which does not match the abstract (PSEUDOCAP WRONG_TERM defect, PROBABLE).
 

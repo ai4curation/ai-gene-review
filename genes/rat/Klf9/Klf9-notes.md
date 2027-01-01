@@ -2,7 +2,7 @@
 
 - Fetched with `just fetch-gene rat Klf9`; UniProt Q01713 (KLF9_RAT) confirmed; 24 GOA rows (23 unique seeded).
 - Only rat experimental GOA row: IEP cellular response to endothelin, PMID:18406357 (full text read).
-  Klf9 rose <2-fold, delayed, sustained 4-6 h by qPCR [PMID:18406357 "The increases in expression of Klf9 and Klf10 were relatively small (maximal expression < 2-fold at 1.5–2 h) although levels remained elevated over 4–6 h"].
+  Klf9 rose <2-fold, delayed, sustained 4-6 h by qPCR [source: PMID:18406357 "The increases in expression of Klf9 and Klf10 were relatively small (maximal expression < 2-fold at 1.5–2 h) although levels remained elevated over 4–6 h"].
   Authors did not follow up Klf9 functionally. Kept as non-core (valid IEP usage, modest effect).
 - Rat-protein functional data not in GOA: Imataka 1992 (PMID:1356762, abstract-only cache) shows rat BTEB
   activates multi-GC-box promoters and represses the single-GC-box CYP1A1 BTE promoter. Used to add NEW

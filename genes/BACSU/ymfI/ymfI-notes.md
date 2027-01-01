@@ -14,45 +14,45 @@ entry, PubMed, QuickGO and Rhea.
 
 - B. subtilis EF-P does not use either known Gram-negative pathway; it carries a
   5-aminopentanol group on Lys32
-  [PMID:27002156 "We identified a 5-aminopentanol moiety attached to Lys(32) of B. subtilis EF-P that is required for swarming motility."].
+  [source: PMID:27002156 "We identified a 5-aminopentanol moiety attached to Lys(32) of B. subtilis EF-P that is required for swarming motility."].
 - YmfI catalyses the final step, reducing the EF-P-bound 5-aminopentanone to
   5-aminopentanol
-  [PMID:28787546 "We conclude that YmfI is an enzyme that directly catalyzes the reduction of 5-aminopentanone to 5-aminopentanol."],
+  [source: PMID:28787546 "We conclude that YmfI is an enzyme that directly catalyzes the reduction of 5-aminopentanone to 5-aminopentanol."],
   acting on the protein-bound substrate
-  [PMID:28787546 "We further conclude, based on YmfI’s ability to alter EF-P electrophoretic mobility in vitro, that YmfI alone is capable of catalyzing the reduction reaction when the substrate is ligated to EF-P."].
+  [source: PMID:28787546 "We further conclude, based on YmfI’s ability to alter EF-P electrophoretic mobility in vitro, that YmfI alone is capable of catalyzing the reduction reaction when the substrate is ligated to EF-P."].
 - Cofactor requirement, from purified protein
-  [PMID:28787546 "We conclude that YmfI is an enzyme that requires the NADPH cofactor and is sufficient in vitro to alter EF-P electrophoretic mobility on a semi-native gel."].
+  [source: PMID:28787546 "We conclude that YmfI is an enzyme that requires the NADPH cofactor and is sufficient in vitro to alter EF-P electrophoretic mobility on a semi-native gel."].
 - Needs the EF-P acceptor residue
-  [PMID:28787546 "We conclude that YmfI requires EF-P lysine residue 32 to promote swarming motility and alter EF-P electrophoretic mobility."]
+  [source: PMID:28787546 "We conclude that YmfI requires EF-P lysine residue 32 to promote swarming motility and alter EF-P electrophoretic mobility."]
   and the SDR catalytic tyrosine
-  [PMID:28787546 "The ectopic ymfI complementation construct did not restore swarming motility to the ymfI mutant, however, when the ymfI putative active site residue tyrosine 150 was mutated to an alanine"].
+  [source: PMID:28787546 "The ectopic ymfI complementation construct did not restore swarming motility to the ymfI mutant, however, when the ymfI putative active site residue tyrosine 150 was mutated to an alanine"].
   UniProt records ACT_SITE 150 "Proton acceptor" and an NADP(+) binding site at
   residues 8..15 (both ECO:0000250).
 - Pathway placement confirmed independently, with ynbB and gsaB upstream
-  [PMID:29615499 "We have recently shown that YmfI reduces 5-aminopentanone to 5-aminopentanol in the final step of EF-P modification (24)."];
-  [PMID:29615499 "Tandem mass spectrometry analysis of the PTM mutant strains indicated that ynbB, gsaB, and ymfI are required for modification"].
+  [source: PMID:29615499 "We have recently shown that YmfI reduces 5-aminopentanone to 5-aminopentanol in the final step of EF-P modification (24)."];
+  [source: PMID:29615499 "Tandem mass spectrometry analysis of the PTM mutant strains indicated that ynbB, gsaB, and ymfI are required for modification"].
   The 2018 paper also states the modification is assembled directly on EF-P,
   which supports using a peptidyl-lysine modification process term rather than a
   small-molecule biosynthesis term.
 - Phenotype logic: the 5-aminopentanone state is actively inhibitory, not merely
   an incomplete product
-  [PMID:28787546 "In the absence of YmfI, accumulation of 5-aminopentanonated EF-P is inhibitory to swarming motility."],
+  [source: PMID:28787546 "In the absence of YmfI, accumulation of 5-aminopentanonated EF-P is inhibitory to swarming motility."],
   and abolishing modification (EF-P K32R) suppresses the ymfI defect.
 
 ## FabG question (the key judgement call)
 
 - YmfI is a classical SDR
-  [file:BACSU/ymfI/ymfI-uniprot.txt "Belongs to the short-chain dehydrogenases/reductases (SDR) family."]
+  [source: file:BACSU/ymfI/ymfI-uniprot.txt "Belongs to the short-chain dehydrogenases/reductases (SDR) family."]
   and sits in PANTHER PTHR42879 / PTHR42879:SF2
   "3-OXOACYL-[ACYL-CARRIER-PROTEIN] REDUCTASE FABG" (UniProt DR lines).
 - The paper itself frames it as a FabG paralog with a different job
-  [PMID:28787546 "Whereas FabG is essential for growth, cells mutated for ymfI exhibited only a 5% decrease in growth rate resembling the slight growth rate reduction found in cells mutated for efp (Fig S2)."].
+  [source: PMID:28787546 "Whereas FabG is essential for growth, cells mutated for ymfI exhibited only a 5% decrease in growth rate resembling the slight growth rate reduction found in cells mutated for efp (Fig S2)."].
 - B. subtilis has its own dedicated FabG: `fabG`/`ylpF`, BSU15910,
   UniProtKB:P51831, `RecName: Full=3-oxoacyl-[acyl-carrier-protein] reductase
   FabG` (checked against the UniProt flat file, 2026-11-02). So the fatty acid
   role is filled by another gene in this organism.
 - NCBIfam has carved out a YmfI-specific family
-  [file:BACSU/ymfI/ymfI-uniprot.txt "NCBIfam; NF047420; EF_P_mod_YmfI; 1."].
+  [source: file:BACSU/ymfI/ymfI-uniprot.txt "NCBIfam; NF047420; EF_P_mod_YmfI; 1."].
 - No report of 3-oxoacyl-ACP reductase activity for YmfI; no GO:0004316
   annotation in its GOA.
 - Therefore the two IBA rows are treated differently, and this matches the

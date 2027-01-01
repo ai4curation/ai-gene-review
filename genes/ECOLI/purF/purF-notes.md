@@ -12,8 +12,8 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - amidophosphoribosyltransferase activity (GO:0004044):
-  [PMID:372191 "Glutamine 5-phosphoribosylamine:pyrophosphate phosphoribosyltransferase (amidophosphoribosyl-transferase) has been purified to homogeneity from Escherichia coli."]
-  [PMID:7037784 "These results establish that the NH2-terminal cysteine is the active site residue required for the glutamine amide transfer function of the enzyme."]
+  [source: PMID:372191 "Glutamine 5-phosphoribosylamine:pyrophosphate phosphoribosyltransferase (amidophosphoribosyl-transferase) has been purified to homogeneity from Escherichia coli."]
+  [source: PMID:7037784 "These results establish that the NH2-terminal cysteine is the active site residue required for the glutamine amide transfer function of the enzyme."]
 
 ### Decisions other than ACCEPT
 

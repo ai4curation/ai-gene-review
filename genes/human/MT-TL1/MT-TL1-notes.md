@@ -23,13 +23,10 @@ translation (GO:0006412). GO:0032543 mitochondrial translation is_a GO:0006412.
 ## Normal function (literature)
 
 - Wild-type mt tRNA-Leu(UUR) decodes both UUA and UUG in an in vitro mitochondrial translation
-  system and binds both codons at the ribosomal A site [PMID:15477592 "the WT mt tRNA Leu(UUR) was
-  efficient in decoding both the UUA and UUG codons and showed no activity with the UUC noncognate
-  codon."; "Native mt tRNA Leu(UUR) efficiently bound to both the UUA and UUG codons"].
+  system and binds both codons at the ribosomal A site [source: PMID:15477592 "the WT mt tRNA Leu(UUR) was efficient in decoding both the UUA and UUG codons and showed no activity with the UUC noncognate codon."] [source: PMID:15477592 "Native mt tRNA Leu(UUR) efficiently bound to both the UUA and UUG codons"].
 - The wobble uridine (U34) carries 5-taurinomethyluridine (taum5U); the modification is installed by
   nuclear enzymes (MTO1/GTPBP3), and is required for UUG decoding [PMID:15477592; PMID:10660592].
-- It is charged with leucine by mitochondrial leucyl-tRNA synthetase (LARS2) [PMID:12549915
-  "mutant tRNA to be aminoacylated by the human mitochondrial leucyl-tRNA synthetase"].
+- It is charged with leucine by mitochondrial leucyl-tRNA synthetase (LARS2) [source: PMID:12549915 "mutant tRNA to be aminoacylated by the human mitochondrial leucyl-tRNA synthetase"].
 
 ## Disease (MELAS, MIDD)
 

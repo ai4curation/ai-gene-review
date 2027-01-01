@@ -11,13 +11,13 @@ Literature search: PubMed esearch queries via eutils for CheW/CheA/chemoreceptor
 localization; no additional PMIDs were needed beyond the GOA set.
 
 ### Key evidence
-- CheW is the receptor-kinase coupling adaptor: [PMID:1326408 "Receptor directly bound CheW, but receptor-CheA binding was dependent upon the presence of CheW. These observations in combination with our previous identification of a CheW-CheA complex suggest that CheW physically links the kinase to the receptor."]
-- Both binding arms are needed: [PMID:11923283 "mutations which eliminate CheW binding to Tar (V36M) or to CheA (G57D) result in a complete inability to form active ternary complexes in vitro and render the CheW protein incapable of mediating chemotaxis in vivo"]
-- CheW-CheA binding: [PMID:1992467 "CheW and CheA exhibit reversible binding with the stoichiometry of two CheW monomers per CheA dimer."]
-- Core unit stoichiometry: [PMID:21606342 "Purified complexes contained two receptor trimers of dimers and two CheW for each CheA dimer"]
-- Receptor-dependent clustering at poles: [PMID:19547746 "Clustering of labeled CheW requires receptors since deletion of high-abundance chemotaxis receptors abrogated clustering of CheW (Figure 3H)."]
-- Soluble pool: [PMID:334749 "the cheY, cheW, and cheA (66,000 daltons) polypeptides appeared only in the soluble cytoplasmic fraction"]
-- Genetics: [PMID:353036 "Mutants defective in cheA, cheW, cheX, or cheY function swam smoothly, with little or no tumbling"]
+- CheW is the receptor-kinase coupling adaptor: [source: PMID:1326408 "Receptor directly bound CheW, but receptor-CheA binding was dependent upon the presence of CheW. These observations in combination with our previous identification of a CheW-CheA complex suggest that CheW physically links the kinase to the receptor."]
+- Both binding arms are needed: [source: PMID:11923283 "mutations which eliminate CheW binding to Tar (V36M) or to CheA (G57D) result in a complete inability to form active ternary complexes in vitro and render the CheW protein incapable of mediating chemotaxis in vivo"]
+- CheW-CheA binding: [source: PMID:1992467 "CheW and CheA exhibit reversible binding with the stoichiometry of two CheW monomers per CheA dimer."]
+- Core unit stoichiometry: [source: PMID:21606342 "Purified complexes contained two receptor trimers of dimers and two CheW for each CheA dimer"]
+- Receptor-dependent clustering at poles: [source: PMID:19547746 "Clustering of labeled CheW requires receptors since deletion of high-abundance chemotaxis receptors abrogated clustering of CheW (Figure 3H)."]
+- Soluble pool: [source: PMID:334749 "the cheY, cheW, and cheA (66,000 daltons) polypeptides appeared only in the soluble cytoplasmic fraction"]
+- Genetics: [source: PMID:353036 "Mutants defective in cheA, cheW, cheX, or cheY function swam smoothly, with little or no tumbling"]
 
 ### Decisions (27 rows)
 - GO:0005515 protein binding (7 IPI): MODIFY -> GO:0060090 molecular adaptor activity for the

@@ -8,9 +8,9 @@ from cached primary papers, UniProt, PubMed and QuickGO.
 
 - EpmB (YjeK, b4146) is a radical SAM, PLP-dependent L-lysine 2,3-aminomutase
   of the KamA family. Its product is (R)-beta-lysine, the opposite enantiomer
-  to the clostridial enzyme [PMID:17042480 "The product of the E. coli enzyme is (R)-beta-lysine, the enantiomer of the clostridial product."].
+  to the clostridial enzyme [source: PMID:17042480 "The product of the E. coli enzyme is (R)-beta-lysine, the enantiomer of the clostridial product."].
   kcat is about 0.1% of clostridial LAM [PMID:17042480].
-- Radical mechanism with the 5'-deoxyadenosyl radical [PMID:17042480 "hydrogen transfer from C2 of (S)-beta-lysine to the 5'-deoxyadenosyl radical"].
+- Radical mechanism with the 5'-deoxyadenosyl radical [source: PMID:17042480 "hydrogen transfer from C2 of (S)-beta-lysine to the 5'-deoxyadenosyl radical"].
 - Rhea: RHEA:44148 "L-lysine = D-beta-lysine" (UniProt CATALYTIC ACTIVITY,
   ECO:0000269 PubMed:17042480). Rhea lists no EC and no GO term for it
   (checked 2026-10-19).

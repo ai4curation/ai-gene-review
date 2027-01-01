@@ -62,7 +62,7 @@ output in `RESULTS-rereview.md`. The existing `RESULTS.md` and `compare_sequence
 PTHR43398:SF1, according to UniProt PANTHER cross-references. Q9TYJ7 is 64.7% identical to human DPM1
 over 238 aligned columns, so the worm gene belongs to the metazoan three-subunit DPM synthase lineage,
 where the catalytic DPM1 relies on DPM3 for tethering and stability
-[PMID:16280320 "DPM1 was rapidly degraded by the proteasome in the absence of DPM3."].
+[source: PMID:16280320 "DPM1 was rapidly degraded by the proteasome in the absence of DPM3."].
 PAINT places GO:0004582 at PTN002459128. Its seeds include human O60762, mouse Dpm1, yeast and
 Mycobacterium proteins. So the activity is grounded for the full-length worm product, though not for
 this fragment. The U4PF58 segment maps to human DPM1 211-260. That stretch holds only 2 of the 13

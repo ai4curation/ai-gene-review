@@ -6,10 +6,7 @@ A0A0H2ZCT9 is *Pseudomonas aeruginosa* strain UCBPP-PA14 locus PA14_27180,
 annotated erfK, a Sec-exported periplasmic YkuD-family L,D-transpeptidase
 (PANTHER PTHR30582:SF24). In the PA14-based survey of the three P. aeruginosa
 L,D-transpeptidases it is "LdtPae2", the enzyme that anchors OprI to
-peptidoglycan [PMID:37255442, "We found that the three P. aeruginosa LDTs
-catalyze peptidoglycan cross-linking (LdtPae1), the anchoring of lipoprotein OprI
-to the peptidoglycan (LdtPae2), and the hydrolysis of the resulting
-peptidoglycan-OprI amide bond (LdtPae3)."].
+peptidoglycan [source: PMID:37255442 "We found that the three P. aeruginosa LDTs catalyze peptidoglycan cross-linking (LdtPae1), the anchoring of lipoprotein OprI to the peptidoglycan (LdtPae2), and the hydrolysis of the resulting peptidoglycan-OprI amide bond (LdtPae3)."].
 
 ## Strain/locus identity check
 

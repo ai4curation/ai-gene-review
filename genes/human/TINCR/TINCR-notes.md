@@ -14,29 +14,20 @@
   (Morgado-Palacin 2023).
 
 ### Existence
-- Stratum corneum proteomics [PMID:32012357 "Here, we report the presence of an evolutionarily
-  conserved open reading frame in TINCR and the identification of peptides derived from this
-  open reading frame in the proteome of human stratum corneum"].
-- Endogenous FLAG knock-in mice and targeted proteomics [PMID:34351912 "whose expression was
-  confirmed by the generation of mice harboring a FLAG epitope tag sequence in the endogenous
-  open reading frame as well as by targeted proteomics"].
+- Stratum corneum proteomics [source: PMID:32012357 "Here, we report the presence of an evolutionarily conserved open reading frame in TINCR and the identification of peptides derived from this open reading frame in the proteome of human stratum corneum"].
+- Endogenous FLAG knock-in mice and targeted proteomics [source: PMID:34351912 "whose expression was confirmed by the generation of mice harboring a FLAG epitope tag sequence in the endogenous open reading frame as well as by targeted proteomics"].
 
 ### Function evidence
 - Proliferation (Nita 2021, PMID:34351912): overexpression in NHEKs increased S phase; ORF
   frameshift (1-bp del, RNA structure preserved) abolishes the effect in mouse primary
-  keratinocytes [PMID:34351912 "Expression of WT or SM forms of TINCR resulted in a marked
-  increase in the percentage of cells in S phase of the cell cycle, whereas expression of
-  WT_del or SM_del forms had no such effect"]. Human NHEK siRNA knockdown decreased S phase.
-  Frameshift mice: delayed wound closure [PMID:34351912 "Tubl–/–mice manifested delayed wound
-  closure from days 4 to 10 postinjury compared with WT control animals"]. Nita found that
+  keratinocytes [source: PMID:34351912 "Expression of WT or SM forms of TINCR resulted in a marked increase in the percentage of cells in S phase of the cell cycle, whereas expression of WT_del or SM_del forms had no such effect"]. Human NHEK siRNA knockdown decreased S phase.
+  Frameshift mice: delayed wound closure [source: PMID:34351912 "Tubl–/–mice manifested delayed wound closure from days 4 to 10 postinjury compared with WT control animals"]. Nita found that
   two of three siRNAs did not affect involucrin induction, i.e. no differentiation effect.
 - Differentiation (Boix 2022, PMID:36369429): start-codon KO HaCaT/MCF7 cells fail to
   differentiate; pTINCR binds SUMO1/2/3 non-covalently via its SIM (GST pull-down) and
   co-IPs with CDC42, increases CDC42 SUMOylation and GTP-CDC42; SIM mutant inactive
-  [PMID:36369429 "GST-pull down assays confirmed that pTINCR binds to SUMO1 and SUMO2/3 in a
-  non-covalent manner and that the interaction is lost in the pTINCR-SIMmut"]. In tumour /
-  epithelial lines pTINCR *decreases* proliferation [PMID:36369429 "In addition, pTINCR
-  reinforces cell-to-cell junctions and decreases proliferation."].
+  [source: PMID:36369429 "GST-pull down assays confirmed that pTINCR binds to SUMO1 and SUMO2/3 in a non-covalent manner and that the interaction is lost in the pTINCR-SIMmut"]. In tumour /
+  epithelial lines pTINCR *decreases* proliferation [source: PMID:36369429 "In addition, pTINCR reinforces cell-to-cell junctions and decreases proliferation."].
 - Tumour suppressor in SCC (Morgado-Palacin 2023, PMID:36899004): TP53/UV-induced; Tincr KO
   mice get more UVB SCC.
 - So the direction of the proliferation effect differs between normal keratinocytes (Nita,
@@ -45,11 +36,7 @@
   unknown.
 
 ### Localization
-- Endogenous: nucleus and cell-cell junctions in HaCaT/MCF7 [PMID:36369429 "Endogenous pTINCR
-  microprotein was detected in these cell lines localized mainly in the nucleus and at the
-  cell-to-cell junctions"]. Overexpressed FLAG-TUBL: cytoplasm in HeLa [PMID:34351912
-  "Immunofluorescence microscopic analysis revealed that FLAG epitope–tagged TUBL was diffusely
-  distributed throughout the cytoplasm when expressed in HeLa cells"]. IHC in SCC is cytoplasmic.
+- Endogenous: nucleus and cell-cell junctions in HaCaT/MCF7 [source: PMID:36369429 "Endogenous pTINCR microprotein was detected in these cell lines localized mainly in the nucleus and at the cell-to-cell junctions"]. Overexpressed FLAG-TUBL: cytoplasm in HeLa [source: PMID:34351912 "Immunofluorescence microscopic analysis revealed that FLAG epitope–tagged TUBL was diffusely distributed throughout the cytoplasm when expressed in HeLa cells"]. IHC in SCC is cytoplasmic.
 
 ### Decisions
 - Locations: all accepted (nucleus, cytoplasm, anchoring junction).

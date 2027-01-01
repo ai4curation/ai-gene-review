@@ -6,8 +6,8 @@ Q88PV4 (PP_0744) is the reviewed KT2440 ferrochelatase assigned EC 4.98.1.1.
 UniProt predicts insertion of ferrous iron into protoporphyrin IX to form heme
 b, identifies the reaction as the single protoheme-forming step, and assigns a
 cytoplasmic location
-[file:PSEPK/hemH/hemH-uniprot.txt "Catalyzes the ferrous insertion into protoporphyrin IX."]
-[file:PSEPK/hemH/hemH-uniprot.txt "biosynthesis; protoheme from protoporphyrin-IX: step 1/1."].
+[source: file:PSEPK/hemH/hemH-uniprot.txt "Catalyzes the ferrous insertion into protoporphyrin IX."]
+[source: file:PSEPK/hemH/hemH-uniprot.txt "biosynthesis; protoheme from protoporphyrin-IX: step 1/1."].
 The record is reviewed, but these functional details are HAMAP-rule based rather
 than direct KT2440 biochemistry.
 

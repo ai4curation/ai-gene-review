@@ -6,15 +6,9 @@ No deep-research provider was available. PubMed search via the MCP returned an A
 the review rests on the cached abstract of PMID:17319879, the cached full text of PMID:23363478 and the
 reviewed UniProt entry (structure PDB 6G1O).
 
-- PA2634 is aceA, the sole ICL [PMID:17319879 "The isocitrate lyase gene (aceA) corresponding to ORF
-  PA2634 of the PAO1 strain genome was identified in one of these mutants"].
-- Activity in crude extracts, induced by acetate, citronellol, leucine [PMID:17319879 "The ICL enzyme
-  activity in crude extracts from cultures of the PAO1 strain was induced by acetate, citronellol and
-  leucine"]; complementation [PMID:17319879 "Genetic complementation further confirmed that the aceA gene
-  encodes the ICL enzyme"].
-- Biofilm phenotype is shared with other TCA/glyoxylate mutants [PMID:23363478 "Biofilm formation under
-  anaerobic conditions was significantly enhanced in the aceA mutant as well as in the other mutants that
-  showed reduced PcrV expression"].
+- PA2634 is aceA, the sole ICL [source: PMID:17319879 "The isocitrate lyase gene (aceA) corresponding to ORF PA2634 of the PAO1 strain genome was identified in one of these mutants"].
+- Activity in crude extracts, induced by acetate, citronellol, leucine [source: PMID:17319879 "The ICL enzyme activity in crude extracts from cultures of the PAO1 strain was induced by acetate, citronellol and leucine"]; complementation [source: PMID:17319879 "Genetic complementation further confirmed that the aceA gene encodes the ICL enzyme"].
+- Biofilm phenotype is shared with other TCA/glyoxylate mutants [source: PMID:23363478 "Biofilm formation under anaerobic conditions was significantly enhanced in the aceA mutant as well as in the other mutants that showed reduced PcrV expression"].
 
 ## PseudoCAP IBA-seed assessment
 

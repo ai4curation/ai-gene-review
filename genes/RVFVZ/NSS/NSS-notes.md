@@ -35,40 +35,28 @@ NSs is the only RVFV protein found in the nucleus, which is unexpected for a vir
 that replicates entirely in the cytoplasm.
 
 - A 34-kDa nonstructural protein was identified in nuclei of RVFV-infected Vero cells
-  [PMID:7108491 "A non-structural protein of mol. wt. 34 X 10(3) was demonstrated in the
-  nuclei of Rift Valley fever virus-infected Vero cells by SDS-polyacrylamide gel
-  electro-phoresis."] (cached record is abstract-only).
+  [source: PMID:7108491 "A non-structural protein of mol. wt. 34 X 10(3) was demonstrated in the nuclei of Rift Valley fever virus-infected Vero cells by SDS-polyacrylamide gel electro-phoresis."] (cached record is abstract-only).
 - NSs expressed alone forms the same nuclear filaments seen in infected cells, and the
   acidic C-terminal domain is needed for filaments but not for nuclear import
-  [PMID:10233964 "deletion of this acidic carboxy-terminal domain prevents the protein
-  from forming filaments but does not affect its nuclear localization"] (full text
+  [source: PMID:10233964 "deletion of this acidic carboxy-terminal domain prevents the protein from forming filaments but does not affect its nuclear localization"] (full text
   cached). The same paper maps self-association to the last 10–17 C-terminal residues by
   two-hybrid analysis.
 - UniProt records both compartments with experimental evidence:
   `Host nucleus {ECO:0000269|PubMed:10233964, ECO:0000269|PubMed:25918396,
   ECO:0000269|PubMed:7108491}. Host cytoplasm {ECO:0000269|PubMed:25918396}`
-  [file:RVFVZ/NSS/NSS-uniprot.txt "SUBCELLULAR LOCATION: Host nucleus"].
+  [source: file:RVFVZ/NSS/NSS-uniprot.txt "SUBCELLULAR LOCATION: Host nucleus"].
 
 ## Mechanism 1 — TFIIH destruction and host transcription shutoff
 
 - RVFV infection causes a rapid collapse of host RNA synthesis tracking the loss of
   TFIIH, and NSs binds p44, forming nuclear filaments that also contain XPB
-  [PMID:14980221 "infection by RVFV leads to a rapid and drastic suppression of host
-  cellular RNA synthesis that parallels a decrease of the TFIIH transcription factor
-  cellular concentration"; "By competing with XPD, the natural partner of p44 within
-  TFIIH, and sequestering p44 and XPB subunits, NSs prevents the assembly of TFIIH
-  subunits"] (abstract-only in cache).
+  [source: PMID:14980221 "infection by RVFV leads to a rapid and drastic suppression of host cellular RNA synthesis that parallels a decrease of the TFIIH transcription factor cellular concentration"] [source: PMID:14980221 "By competing with XPD, the natural partner of p44 within TFIIH, and sequestering p44 and XPB subunits, NSs prevents the assembly of TFIIH subunits"] (abstract-only in cache).
 - The p62 subunit is destroyed via the ubiquitin/proteasome system, and NSs recruits the
   F-box protein FBXO3 to do it; FBXO3 or SKP1 knockdown rescues p62 and raises IFN
-  transcription [PMID:24403578 "Small interfering RNA (siRNA)-mediated depletion of
-  FBXO3 rescued p62 protein levels in RVFV-infected cells and elevated IFN transcription
-  by 1 order of magnitude"; "NSs recruits FBXO3 to destroy the general host cell
-  transcription factor TFIIH-p62, resulting in suppression of the transcriptional
-  upregulation of innate immunity"] (abstract-only in cache). Cullin 1, cullin 7 and
+  transcription [source: PMID:24403578 "Small interfering RNA (siRNA)-mediated depletion of FBXO3 rescued p62 protein levels in RVFV-infected cells and elevated IFN transcription by 1 order of magnitude"] [source: PMID:24403578 "NSs recruits FBXO3 to destroy the general host cell transcription factor TFIIH-p62, resulting in suppression of the transcriptional upregulation of innate immunity"] (abstract-only in cache). Cullin 1, cullin 7 and
   Rbx1 knockdowns did *not* rescue p62, so the ligase composition is unusual.
 - A ΩXaV motif (residues 261–265) mediates p62 binding; mutating Phe261 abolishes both
-  filament formation and p62 degradation and attenuates virulence [PMID:25918396 "the
-  ΩXaV motif is required for both nuclear filament formation and degradation of p62"]
+  filament formation and p62 degradation and attenuates virulence [source: PMID:25918396 "the ΩXaV motif is required for both nuclear filament formation and degradation of p62"]
   (abstract-only in cache). The motif mimics host NER/transcription factors that dock on
   p62.
 - UniProt's curated summary ties the two pools together: `Cytoplasmic NSs interacts with
@@ -83,16 +71,8 @@ downstream of the type I IFN receptor; it prevents the IFN-β gene from being tr
 in the first place.
 
 - NSs alone blocks IFN-β at the transcriptional level, while leaving IRF-3, NF-κB and
-  AP-1 activation intact [PMID:15331713 "we demonstrate that NSs is sufficient to block
-  IFN-beta gene expression at the transcriptional level"; "In the presence of NSs, IRF-3
-  was still activated and moved to the nucleus. Likewise, NF-kappaB and AP-1 were
-  activated normally, as shown in electrophoretic mobility shift assays"]. The paper's
-  own conclusion is that the block is general, not IFN-specific: [PMID:15331713 "NSs was
-  found to inhibit transcriptional activity of a constitutive promoter, in agreement with
-  recent findings showing that NSs targets the basal cellular transcription factor
-  TFIIH"] and [PMID:15331713 "NSs, unlike other viral IFN antagonists, does not inhibit
-  IFN-specific transcription factors but blocks IFN gene expression at a subsequent
-  step"].
+  AP-1 activation intact [source: PMID:15331713 "we demonstrate that NSs is sufficient to block IFN-beta gene expression at the transcriptional level"] [source: PMID:15331713 "In the presence of NSs, IRF-3 was still activated and moved to the nucleus. Likewise, NF-kappaB and AP-1 were activated normally, as shown in electrophoretic mobility shift assays"]. The paper's
+  own conclusion is that the block is general, not IFN-specific: [source: PMID:15331713 "NSs was found to inhibit transcriptional activity of a constitutive promoter, in agreement with recent findings showing that NSs targets the basal cellular transcription factor TFIIH"] and [source: PMID:15331713 "NSs, unlike other viral IFN antagonists, does not inhibit IFN-specific transcription factors but blocks IFN gene expression at a subsequent step"].
 - Figure-level detail (from PMC514997, outside the cached abstract, consulted for
   judgment only): IFN-β promoter–luciferase reporters in 293 cells (Fig. 1D, Fig. 3A/C,
   dose titration to >95% inhibition), RT-PCR and Northern blots for IFN-β mRNA after
@@ -102,9 +82,7 @@ in the first place.
   6D/E). So the assays are reporter/transcript assays of IFN **production** and of
   constitutive promoters — none of them an IFN-receptor signalling assay.
 - Reverse genetics confirms the same at the level of the virus: NSs-deletion mutants of
-  MP-12 induce IFN-β mRNA and lose host shutoff [PMID:16501102 "accumulation of beta
-  interferon mRNA occurred after infection by these NSs deletion mutants, but not after
-  infection by MP-12"; "failed to shut off host protein synthesis in Vero cells"].
+  MP-12 induce IFN-β mRNA and lose host shutoff [source: PMID:16501102 "accumulation of beta interferon mRNA occurred after infection by these NSs deletion mutants, but not after infection by MP-12"] [source: PMID:16501102 "failed to shut off host protein synthesis in Vero cells"].
 
 **Consequence for GO.** `GO:0039502` is defined as interference with "a type I
 interferon-mediated signaling in the host organism", and its parent `GO:0140886` as
@@ -123,17 +101,10 @@ RVFV rows on this axis as MODIFY-to-NTR rather than as errors of the annotators.
 
 ## Mechanism 3 — PKR degradation
 
-- NSs induces specific degradation of PKR [PMID:19211744 title: "NSs protein of rift
-  valley fever virus induces the specific degradation of the double-stranded RNA-dependent
-  protein kinase"] and thereby blocks eIF2α phosphorylation [PMID:19197350 "Rift Valley
-  fever virus NSs protein promotes post-transcriptional downregulation of protein kinase
-  PKR and inhibits eIF2alpha phosphorylation"] (titles taken from the UniProt reference
+- NSs induces specific degradation of PKR "NSs protein of rift valley fever virus induces the specific degradation of the double-stranded RNA-dependent protein kinase" (PMID:19211744) (title) and thereby blocks eIF2α phosphorylation "Rift Valley fever virus NSs protein promotes post-transcriptional downregulation of protein kinase PKR and inhibits eIF2alpha phosphorylation" (PMID:19197350) (titles taken from the UniProt reference
   block; these papers are not separately cached).
-- The responsible ligase is SCF^FBXW11 [PMID:26837067 title "Protein Kinase R degradation
-  is essential for Rift valley fever Virus infection and is regulated by SKP1-CUL1-F-box
-  (SCF)FBXW11-NSs E3 ligase"], and transcription inhibition is separable from PKR
-  degradation [PMID:23063407 title "Rift Valley fever virus NSs inhibits host
-  transcription independently of the degradation of dsRNA-dependent protein kinase PKR"].
+- The responsible ligase is SCF^FBXW11 "Protein Kinase R degradation is essential for Rift valley fever Virus infection and is regulated by SKP1-CUL1-F-box (SCF)FBXW11-NSs E3 ligase" (PMID:26837067) (title), and transcription inhibition is separable from PKR
+  degradation "Rift Valley fever virus NSs inhibits host transcription independently of the degradation of dsRNA-dependent protein kinase PKR" (PMID:23063407) (title).
 - Note on the molecular function: the mechanism is **degradation**, not occupancy-based
   inhibition of the kinase active site. The UniProt keyword `KW-1102 Inhibition of host
   PKR by virus` maps to `GO:0030291 protein serine/threonine kinase inhibitor activity`
@@ -148,10 +119,7 @@ RVFV rows on this axis as MODIFY-to-NTR rather than as errors of the annotators.
 ## Mechanism 4 — nuclear filaments
 
 - NSs self-associates and builds filaments without any other viral protein
-  [PMID:10233964 "we expressed NSs in mammalian cells via a recombinant Semliki Forest
-  virus and demonstrated that the protein alone was able to form structures similar to
-  those observed in RVF virus-infected cells, indicating that the presence of other RVF
-  virus proteins is not required for filament formation"].
+  [source: PMID:10233964 "we expressed NSs in mammalian cells via a recombinant Semliki Forest virus and demonstrated that the protein alone was able to form structures similar to those observed in RVF virus-infected cells, indicating that the presence of other RVF virus proteins is not required for filament formation"].
 - UniProt adds that the filaments are amyloid-like and may sequester NSs partners,
   causing cell cycle arrest (PubMed:28915104, PubMed:32612175), and reports the crystal
   structure of the core domain (PDB 5OOO) and the NMR structure of the ΩXaV peptide bound
@@ -160,9 +128,7 @@ RVFV rows on this axis as MODIFY-to-NTR rather than as errors of the annotators.
 ## Mechanism 5 — cytoskeleton and junctions (SigSci rows)
 
 - NSs prevents the antiviral upregulation of Abl2 and reshapes the actin cytoskeleton
-  [PMID:33087469 "NSs expression prevented the upregulation of Abl2 (a major regulator of
-  the actin cytoskeleton) expression otherwise induced by avirulent infections and
-  identified here as part of the antiviral response"], with "reduction of lamellipodia,
+  [source: PMID:33087469 "NSs expression prevented the upregulation of Abl2 (a major regulator of the actin cytoskeleton) expression otherwise induced by avirulent infections and identified here as part of the antiviral response"], with "reduction of lamellipodia,
   cell spreading, and dissolution of adherens junctions" in hepatocytes (full text
   cached). These effects are real but are downstream readouts of the transcriptional
   block, so they are kept as non-core.

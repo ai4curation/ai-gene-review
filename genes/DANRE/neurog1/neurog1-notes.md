@@ -24,41 +24,41 @@
 ## Identity
 
 - bHLH proneural gene related to Drosophila proneural genes
-  [PMID:9409673 "Zebrafish neurogenin1 encodes a basic helix-loop-helix protein which shares structural and functional characteristics with proneural genes of Drosophila melanogaster"].
+  [source: PMID:9409673 "Zebrafish neurogenin1 encodes a basic helix-loop-helix protein which shares structural and functional characteristics with proneural genes of Drosophila melanogaster"].
 - UniProt function text is partly "by similarity" for the DNA-binding part
-  [file:DANRE/neurog1/neurog1-uniprot.txt "Transcriptional regulator. Activates transcription by binding"];
+  [source: file:DANRE/neurog1/neurog1-uniprot.txt "Transcriptional regulator. Activates transcription by binding"];
   heterodimerization is by similarity only
-  [file:DANRE/neurog1/neurog1-uniprot.txt "Efficient DNA binding requires dimerization with another bHLH"].
+  [source: file:DANRE/neurog1/neurog1-uniprot.txt "Efficient DNA binding requires dimerization with another bHLH"].
   PE level is 2 (transcript level).
 
 ## Molecular activity
 
 - Ngn1 activates deltaA through three E-boxes (reporter evidence; no EMSA/ChIP seen in abstract)
-  [PMID:21034732 "regulation of deltaA by one such proneural factor, Ngn1, requires three clustered E-box binding sites that act in a non-redundant manner"].
-- Misexpression generates neurons [PMID:9409673 "Misexpression of neurogenin1 in the embryo results in development of ectopic neurons."]
-  and HuC [PMID:9469669 "Injection of neurogenin mRNA into early stage zebrafish embryos induced ectopic expression of HuC."].
+  [source: PMID:21034732 "regulation of deltaA by one such proneural factor, Ngn1, requires three clustered E-box binding sites that act in a non-redundant manner"].
+- Misexpression generates neurons [source: PMID:9409673 "Misexpression of neurogenin1 in the embryo results in development of ectopic neurons."]
+  and HuC [source: PMID:9469669 "Injection of neurogenin mRNA into early stage zebrafish embryos induced ectopic expression of HuC."].
 - Not found: direct DNA binding assay, ChIP, or a zebrafish E-protein partner. So I kept the MF at
   GO:0000981 and did not add an activator-specific MF term (GO:0001228) as NEW.
 
 ## Peripheral sensory neurons
 
-- Rohon-Beard and DRG: [PMID:12015292 "inhibiting Ngn1 activity prevents Rohon-Beard cell formation but not formation of other primary neurons"];
-  [PMID:12015292 "Ngn1 activity is also required for later development of dorsal root ganglion sensory neurons"].
+- Rohon-Beard and DRG: [source: PMID:12015292 "inhibiting Ngn1 activity prevents Rohon-Beard cell formation but not formation of other primary neurons"];
+  [source: PMID:12015292 "Ngn1 activity is also required for later development of dorsal root ganglion sensory neurons"].
 - DRG fate switch to glia without Neurog1
-  [PMID:19020048 "When Neurog1 function is blocked, either by neurog1 morpholino antisense oligonucleotide injection or in neurog1 mutants, GFP expression initiates in neural crest cells, although they fail to form DRG neurons."].
-- Cranial ganglia: [PMID:12413897 "A single neurogenin gene, neurogenin1 (ngn1), is required for the development of all zebrafish cranial ganglia"];
-  glia and neuromasts spared [PMID:12413897 "Lateral line sensory neuromasts develop independently of ngn1 function"].
-- Statoacoustic ganglion: [PMID:12413897 "ngn1 is expressed in a subset of cells within the otic vesicle that will delaminate to form the octaval (statoacoustic) ganglion"];
-  [PMID:17035528 "When neurog1 is knocked down, fewer neurons are formed"]; six1 acts upstream of neurog1 (same paper, full text).
+  [source: PMID:19020048 "When Neurog1 function is blocked, either by neurog1 morpholino antisense oligonucleotide injection or in neurog1 mutants, GFP expression initiates in neural crest cells, although they fail to form DRG neurons."].
+- Cranial ganglia: [source: PMID:12413897 "A single neurogenin gene, neurogenin1 (ngn1), is required for the development of all zebrafish cranial ganglia"];
+  glia and neuromasts spared [source: PMID:12413897 "Lateral line sensory neuromasts develop independently of ngn1 function"].
+- Statoacoustic ganglion: [source: PMID:12413897 "ngn1 is expressed in a subset of cells within the otic vesicle that will delaminate to form the octaval (statoacoustic) ganglion"];
+  [source: PMID:17035528 "When neurog1 is knocked down, fewer neurons are formed"]; six1 acts upstream of neurog1 (same paper, full text).
   Pioneer neurog1+ cells ingress into the otic placode
-  [PMID:28537554 "We identify pioneer cells expressing neurog1 outside the otic epithelium that migrate and ingress into the epithelialising placode to become the first otic neuronal progenitors."].
-- Not required for MTN neurons [PMID:25179866 "neurogenin1 function is dispensable for MTN differentiation, unlike RB cells and all other sensory neurons"].
+  [source: PMID:28537554 "We identify pioneer cells expressing neurog1 outside the otic epithelium that migrate and ingress into the epithelialising placode to become the first otic neuronal progenitors."].
+- Not required for MTN neurons [source: PMID:25179866 "neurogenin1 function is dispensable for MTN differentiation, unlike RB cells and all other sensory neurons"].
 
 ## Lateral line
 
-- Mutants lack the PLL nerve [PMID:18716202 "we determined the polarities of hair cells in neurogenin1 mutant zebrafish, which lack the PLL nerve and possess supernumerary neuromasts"].
+- Mutants lack the PLL nerve [source: PMID:18716202 "we determined the polarities of hair cells in neurogenin1 mutant zebrafish, which lack the PLL nerve and possess supernumerary neuromasts"].
 - Extra neuromasts are indirect, via glia
-  [PMID:15677337 "Our results indicate that the development of these intercalary neuromasts occurs principally because of the absence of neural crest-derived peripheral glia"].
+  [source: PMID:15677337 "Our results indicate that the development of these intercalary neuromasts occurs principally because of the absence of neural crest-derived peripheral glia"].
   This is why the "negative regulation of neurogenesis" rows are marked over-annotated while
   "neuromast development" is kept as non-core.
 - PMID:17443814 (sox2 regeneration), PMID:20171200 (dermal control of neuromasts) and PMID:15097993
@@ -66,18 +66,18 @@
 
 ## CNS lineages
 
-- Basal forebrain DA neurons (full text) [PMID:16549779 "Abrogation of Ngn1 activity by MO injection led to a severe loss of DA neurons in the ventral forebrain"];
-  overexpression induces TH [PMID:16549779 "Overexpression of ngn1 is also sufficient to induce tyrosine hydroxylase expression in addition to the pan-neuronal marker Hu in nonneural ectoderm."].
-- A11-type DA neurons [PMID:37944224 "both transcription factors are differentially required for the development of defined dopaminergic glutamatergic subpopulations in the zebrafish posterior tuberculum"].
+- Basal forebrain DA neurons (full text) [source: PMID:16549779 "Abrogation of Ngn1 activity by MO injection led to a severe loss of DA neurons in the ventral forebrain"];
+  overexpression induces TH [source: PMID:16549779 "Overexpression of ngn1 is also sufficient to induce tyrosine hydroxylase expression in addition to the pan-neuronal marker Hu in nonneural ectoderm."].
+- A11-type DA neurons [source: PMID:37944224 "both transcription factors are differentially required for the development of defined dopaminergic glutamatergic subpopulations in the zebrafish posterior tuberculum"].
   Comparator check for the NEW GO:0071542 row: otpa (IMP) and olig2 (IMP, IGI) carry it in zebrafish (QuickGO, goUsage=exact, taxon 7955).
-- Olfactory with neurod4 [PMID:21965609 "the zebrafish Atonal genes neurogenin1 (neurog1) and neurod4 are redundantly required for development of both early-born olfactory neurons (EONs) and later-born olfactory sensory neurons (OSNs)"].
-- Habenula with neurod4 (full text) [PMID:27387288 "HuC/D was not detected at 36 hpf in the habenulae of neurog1hi1059;neurod4 morphant embryos, confirming a requirement of Neurog1 and Neurod4 for habenular neurogenesis"].
-- Epiphysis with ash1a [PMID:12702659 "We show that ash1a and ngn1 function in parallel redundant pathways to regulate neurogenesis downstream of flh."].
+- Olfactory with neurod4 [source: PMID:21965609 "the zebrafish Atonal genes neurogenin1 (neurog1) and neurod4 are redundantly required for development of both early-born olfactory neurons (EONs) and later-born olfactory sensory neurons (OSNs)"].
+- Habenula with neurod4 (full text) [source: PMID:27387288 "HuC/D was not detected at 36 hpf in the habenulae of neurog1hi1059;neurod4 morphant embryos, confirming a requirement of Neurog1 and Neurod4 for habenular neurogenesis"].
+- Epiphysis with ash1a [source: PMID:12702659 "We show that ash1a and ngn1 function in parallel redundant pathways to regulate neurogenesis downstream of flh."].
 
 ## Annotation-level observations
 
 - PMID:19962310 (full text read) used ngn1 morphants only as hosts lacking somatosensory neurons
-  [PMID:19962310 "we transplanted wildtype cells into neurogenin-1 morphants, which lack somatosensory neurons, generating zebrafish with a single trigeminal neuron"];
+  [source: PMID:19962310 "we transplanted wildtype cells into neurogenin-1 morphants, which lack somatosensory neurons, generating zebrafish with a single trigeminal neuron"];
   the axon regeneration row describes the experimental tool, not a neurog1 function (MARK_AS_OVER_ANNOTATED).
 - PMID:15590746 protein-binding rows: QuickGO by reference shows a reciprocal IPI panel among
   her5, her11, tp53, tbxta and neurog1 from this paper, so the tbxta partner is a deliberate curation,

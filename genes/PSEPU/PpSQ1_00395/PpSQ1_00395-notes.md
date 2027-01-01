@@ -11,12 +11,10 @@
 - UniProt (ECO:0000269 PubMed:26195800): "Catalyzes the oxidation of (2S)-3-sulfolactaldehyde to
   (2S)-3-sulfolactate, using both NAD(+) and NADP(+) as electron acceptors." RHEA:47932 (NAD+) and
   RHEA:47928 (NADP+), EC 1.2.1.97.
-- [PMID:26195800 "3-sulfolactaldehyde (SLA), which is oxidized to SL by an NAD(P)(+)-dependent SLA
-  dehydrogenase."]
+- [source: PMID:26195800 "3-sulfolactaldehyde (SLA), which is oxidized to SL by an NAD(P)(+)-dependent SLA dehydrogenase."]
 - Kinetic constants in UniProt are for 4-oxobutanoate (succinate semialdehyde, SSA), not SLA:
   "KM=0.14 mM for 4-oxobutanoate with NAD(+) as cosubstrate"; kcat 11.8 s-1 (NAD+) and 11.4 s-1
-  (NADP+). This fits [PMID:37886098 "In all cases accurate kinetic parameters have not been
-  reported for any SLA dehydrogenase as SLA was not available in pure form."]: SSA served as a
+  (NADP+). This fits [source: PMID:37886098 "In all cases accurate kinetic parameters have not been reported for any SLA dehydrogenase as SLA was not available in pure form."]: SSA served as a
   surrogate substrate. So P0DOV9 really oxidizes SSA in vitro, but SSA oxidation is not its
   shown biological role.
 - RlGabD (ortholog role in Rhizobium sulfo-ED): uses both NAD+ and NADP+, rapid-equilibrium

@@ -45,32 +45,22 @@ placements.
 
 Vps45 is a Sec1/Munc18-family regulator of SNARE-dependent Golgi/endosomal
 traffic. Fractionation supports peripheral Golgi-like membrane association
-[PMID:7720726, "Fractionation studies show that Vps45p is a peripheral membrane
-protein"]. Functional inactivation accumulates post-Golgi vesicles and causes
+[source: PMID:7720726 "Fractionation studies show that Vps45p is a peripheral membrane protein"]. Functional inactivation accumulates post-Golgi vesicles and causes
 CPY secretion, while another study directly concludes that Vps45 is required
 for fusion of Golgi-derived vesicles with the prevacuolar compartment
-[PMID:9650782, "Here we demonstrate that the Sec1p-like protein Vps45p is
-required for the fusion of Golgi-derived vesicles with the prevacuolar
-compartment"].
+[source: PMID:9650782 "Here we demonstrate that the Sec1p-like protein Vps45p is required for the fusion of Golgi-derived vesicles with the prevacuolar compartment"].
 
 SNARE binding is the evidence-matched molecular function. Full-text work shows
-two binding modes and direct binding to both Tlg2 and Snc2 [PMID:16769821, "Fig.
-2 A demonstrates that His6-Vps45p interacts directly with the cytosolic domains
-of both Tlg2p and the v-SNARE Snc2p (Snc2p-PrA)."] The L117R mutant abolishes
+two binding modes and direct binding to both Tlg2 and Snc2 [source: PMID:16769821 "Fig. 2 A demonstrates that His6-Vps45p interacts directly with the cytosolic domains of both Tlg2p and the v-SNARE Snc2p (Snc2p-PrA)."] The L117R mutant abolishes
 the Tlg2 N-terminal hydrophobic-pocket interaction, binding to assembled
 Tlg2-containing complexes, and membrane association yet still rescues CPY
 sorting, showing that this mode is dispensable for trafficking. A second,
 N-terminus-independent mode is revealed by direct Snc2 binding and the
 W244R-locked conformation; the authors propose that wild-type Vps45 samples this
 conformation transiently. Vps45 also stabilizes Tlg2 and is needed for its
-productive assembly with Tlg1 and Vti1 [PMID:11432826,
-"However, the stabilized Tlg2p is non-functional and unable to bind its cognate
-SNARE binding partners, Tlg1p and Vti1p, in the absence of Vps45p."]
+productive assembly with Tlg1 and Vti1 [source: PMID:11432826 "However, the stabilized Tlg2p is non-functional and unable to bind its cognate SNARE binding partners, Tlg1p and Vti1p, in the absence of Vps45p."]
 
-The Cvt annotation is directly supported but pathway-specific: [PMID:10545112,
-"Here we show that Tlg2p, a member of the syntaxin family of t-SNARE proteins,
-and Vps45p, a Sec1p homologue, are required in the constitutive Cvt pathway, but
-not in inducible macroautophagy."]
+The Cvt annotation is directly supported but pathway-specific: [source: PMID:10545112 "Here we show that Tlg2p, a member of the syntaxin family of t-SNARE proteins, and Vps45p, a Sec1p homologue, are required in the constitutive Cvt pathway, but not in inducible macroautophagy."]
 
 ## Term-scope decisions
 
@@ -106,9 +96,7 @@ nor claimed verified.
 
 Vacuole inheritance, vacuole organization, and vacuolar acidification are kept
 as non-core downstream phenotypes. For acidification, the source explicitly
-reports normal V-ATPase activity despite defective acidification [PMID:7628704,
-"Vacuoles from stt10 cells have a normal vacuolar H(+)-ATPase activity, but are
-defective in vacuolar acidification."].
+reports normal V-ATPase activity despite defective acidification [source: PMID:7628704 "Vacuoles from stt10 cells have a normal vacuolar H(+)-ATPase activity, but are defective in vacuolar acidification."].
 
 ## Final action profile
 

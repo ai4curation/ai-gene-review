@@ -28,7 +28,7 @@ hydrolase would be a weaker case.
 Homologues annotated as "putative PTEs" are actually proficient lactonases
 (PTE-like lactonases, PLLs) acting on quorum-sensing N-acyl homoserine
 lactones, with weak phosphotriesterase side activity
-[PMID:17105187 "phosphotriesterase (PTE), an enzyme thought to have evolved for the purpose of"].
+[source: PMID:17105187 "phosphotriesterase (PTE), an enzyme thought to have evolved for the purpose of"].
 PTE is argued to have evolved from a PLL member by exploiting latent
 promiscuous paraoxonase activity. This makes opd one of the few members of the
 set with a named ancestral function, which is why it is worth keeping in the
@@ -46,7 +46,7 @@ project as a reference point.
   fits a peripheral membrane protein (the parallel IEA row uses `located_in`),
   and the localization experiment was done with opd expressed in *Pseudomonas*
   sp. Ind01, not in *B. diminuta*
-  [PMID:23574004 "The heterologously expressed OPH, which is a substrate of twin arginine transport (Tat) pathway, successfully targeted to the membrane of Pseudomonas sp. Ind01."].
+  [source: PMID:23574004 "The heterologously expressed OPH, which is a substrate of twin arginine transport (Tat) pathway, successfully targeted to the membrane of Pseudomonas sp. Ind01."].
 
 ## Reference quality note
 

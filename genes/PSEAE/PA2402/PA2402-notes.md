@@ -8,7 +8,7 @@ four of its GOA rows are IEA, three of them from ARBA association rules.
 
 The pyoverdine literature calls PA2402 **PvdI**, one of the main peptide-chain NRPSs:
 
-`[PMID:30386787 "biogenesis starts in the cytoplasm, where non-ribosomal peptide synthetases (NRPSs) such as PvdL 18, PvdI 19 and PvdD 2021 (depending on the strain) assemble an initially acylated ferribactin, the peptide precursor for"]`
+[source: PMID:30386787 "biogenesis starts in the cytoplasm, where non-ribosomal peptide synthetases (NRPSs) such as PvdL 18, PvdI 19 and PvdD 2021 (depending on the strain) assemble an initially acylated ferribactin, the peptide precursor for"]
 
 But **no checkable source links that symbol to this locus tag.** Every machine-readable record
 I examined uses `PA2402` and offers no `pvdI` synonym:
@@ -48,10 +48,10 @@ If a curator confirms PA2402 = PvdI, the replacement should be deepened to `GO:0
 
 What the record does support, independently of any symbol:
 
-- `[file:PSEAE/PA2402/PA2402-uniprot.txt "DR   NCBIfam; TIGR01733; AA-adenyl-dom; 4."]` — four
+- [source: file:PSEAE/PA2402/PA2402-uniprot.txt "NCBIfam; TIGR01733; AA-adenyl-dom; 4."] — four
   amino-acid adenylation domains.
-- `[file:PSEAE/PA2402/PA2402-uniprot.txt "DR   InterPro; IPR001242; Condensation_dom."]`
-- `[file:PSEAE/PA2402/PA2402-uniprot.txt "DR   InterPro; IPR020806; PKS_PP-bd."]` and
+- [source: file:PSEAE/PA2402/PA2402-uniprot.txt "InterPro; IPR001242; Condensation_dom."]
+- [source: file:PSEAE/PA2402/PA2402-uniprot.txt "InterPro; IPR020806; PKS_PP-bd."] and
   `IPR006162 Ppantetheine_attach_site` — carrier domains.
 - `IPR010060 NRPS_synth`, plus an `AB_hydrolase_fold` region consistent with a terminal
   thioesterase.

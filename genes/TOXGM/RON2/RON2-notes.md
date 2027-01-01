@@ -11,26 +11,18 @@ instead of fabricating a provider-named deep-research file.
   protein in Toxoplasma tachyzoites. Alexander et al. showed that AMA1
   immunoprecipitation brings down rhoptry-neck partners rather than generic
   microneme cargo and argued that AMA1 and RON proteins form a conserved
-  moving-junction apparatus [PMID:16244709, "We identify here a trio of proteins
-  that associate with TgAMA1, at least one of which associates with TgAMA1 at the
-  moving junction."].
+  moving-junction apparatus [source: PMID:16244709 "We identify here a trio of proteins that associate with TgAMA1, at least one of which associates with TgAMA1 at the moving junction."].
 - Besteiro et al. added RON8 to the RON2/4/5 complex, showed that RON2, RON4,
   RON5 and RON8 all localize to tachyzoite rhoptry necks, and placed the RON
-  complex on the host-cell membrane during invasion [PMID:19247437, "the RON
-  complex is targeted to the host cell membrane"].
+  complex on the host-cell membrane during invasion [source: PMID:19247437 "the RON complex is targeted to the host cell membrane"].
 - Lamarque et al. demonstrated that RON2 is inserted into the host-cell membrane
   and mapped the AMA1-binding region near the C terminus; recombinant RON2
-  fragments blocked Toxoplasma invasion [PMID:21347343, "RON2 is inserted as an
-  integral membrane protein in the host cell"].
+  fragments blocked Toxoplasma invasion [source: PMID:21347343 "RON2 is inserted as an integral membrane protein in the host cell"].
 - Tyler and Boothroyd endogenously tagged TgRON2, visualized it in rhoptry necks
   and at the moving junction, and showed that D3 and D4 segments on the RON2 C
-  terminus bind the TgAMA1 ectodomain [PMID:21347354, "These results demonstrate
-  that both GST-D3 and GST-D4 independently and specifically interact with the
-  ectodomain of TgAMA1."].
+  terminus bind the TgAMA1 ectodomain [source: PMID:21347354 "These results demonstrate that both GST-D3 and GST-D4 independently and specifically interact with the ectodomain of TgAMA1."].
 - Tonkin et al. solved a co-structure of TgAMA1 with a RON2 D3 peptide, giving
-  structural support to the existing IPI annotation [PMID:21778402, "We have
-  determined the structure of TgAMA1 complexed with a RON2 peptide at 1.95
-  angstrom resolution."].
+  structural support to the existing IPI annotation [source: PMID:21778402 "We have determined the structure of TgAMA1 complexed with a RON2 peptide at 1.95 angstrom resolution."].
 
 ## Annotation decisions
 

@@ -8,18 +8,18 @@ PANTHER PTHR46925:SF1 NEUROMEDIN-K RECEPTOR).
 
 - Human NK3R cloning and expression: neurokinin B (NKB, the TAC3 product, also called
   neuromedin K) is the most potent agonist.
-  [PMID:1374246 "Neurokinin B is the most potent agonist, followed by eledoisin, substance K and substance P."]
+  [source: PMID:1374246 "Neurokinin B is the most potent agonist, followed by eledoisin, substance K and substance P."]
 - Human genomic clone expressed in Xenopus oocytes and mammalian cells: NKB-evoked membrane
   conductance, binding, calcium mobilisation and arachidonic acid release; mRNA mainly CNS.
-  [PMID:1312036 "expression of the gene in mammalian cells resulted in detection of receptor binding as well as neurokinin-stimulated calcium mobilization and arachidonic acid release, all displaying the pharmacological characteristics expected of a neurokinin-3 receptor"]
-  [PMID:1312036 "mRNA for the human neurokinin-3 receptor is expressed predominantly in the central nervous system"]
+  [source: PMID:1312036 "expression of the gene in mammalian cells resulted in detection of receptor binding as well as neurokinin-stimulated calcium mobilization and arachidonic acid release, all displaying the pharmacological characteristics expected of a neurokinin-3 receptor"]
+  [source: PMID:1312036 "mRNA for the human neurokinin-3 receptor is expressed predominantly in the central nervous system"]
 - Krause et al. 1997 compared the human NK-3 receptor with an NK-3 receptor homolog in CHO
   cells; tachykinins stimulated inositol phospholipid hydrolysis and arachidonic acid release
-  at both. [PMID:8990205 "Tachykinin peptides stimulated both inositol phospholipid hydrolysis and arachidonic acid release at NK-3 and NK-3 receptor homolog cell lines"]
+  at both. [source: PMID:8990205 "Tachykinin peptides stimulated both inositol phospholipid hydrolysis and arachidonic acid release at NK-3 and NK-3 receptor homolog cell lines"]
 - HEK293 NanoBiT/Ca2+ work (2023): NKB, NKA and SP are all full agonists of NK3, NKB the most
   potent; NK3 homodimerises and does not heterodimerise with NK1 or NK2.
-  [PMID:37968728 "all tested peptides acted as full agonists for the three NKs with different potency"]
-  [PMID:37968728 "Furthermore, coimmunoprecipitation revealed that NK3 did not interact with NK1 or NK2."]
+  [source: PMID:37968728 "all tested peptides acted as full agonists for the three NKs with different potency"]
+  [source: PMID:37968728 "Furthermore, coimmunoprecipitation revealed that NK3 did not interact with NK1 or NK2."]
 - So NK3R is a tachykinin receptor that prefers NKB but responds to all three mammalian
   tachykinins. Both GO:0004995 tachykinin receptor activity and its child GO:0016498
   neuromedin K receptor activity are accurate; GO:0016498 is the core MF (and is the MF used
@@ -28,25 +28,25 @@ PANTHER PTHR46925:SF1 NEUROMEDIN-K RECEPTOR).
 ## Structure and G protein coupling
 
 - Cryo-EM structures of NK3R-Gq bound to NKB, SP and senktide (Sun et al. 2023).
-  [PMID:37391393 "we determined the cryogenic electron microscopy (cryo-EM) structures of the NK3R-Gq complex bound to NKB, SP and senktide"]
-  [PMID:37391393 "NKB preferentially activates NK3R coupled to the Gαq family of G proteins for intracellular signal transduction"]
+  [source: PMID:37391393 "we determined the cryogenic electron microscopy (cryo-EM) structures of the NK3R-Gq complex bound to NKB, SP and senktide"]
+  [source: PMID:37391393 "NKB preferentially activates NK3R coupled to the Gαq family of G proteins for intracellular signal transduction"]
   Function was read out as IP-one accumulation (a Gq/PLC readout).
-  [PMID:37391393 "b IP-one accumulation assay of NK3R activation by NKB, SP, and senktide."]
+  [source: PMID:37391393 "b IP-one accumulation assay of NK3R activation by NKB, SP, and senktide."]
 - Conserved C-terminal FxGLM-NH2 binds the same way for all three peptides; divergent
   N-termini confer subtype preference.
-  [PMID:37391393 "the consensus C-termini of the three peptide agonists share a conserved binding mode to NK3R, while the divergent N-termini of the peptides confer the preferential binding of the agonist to NK3R"]
+  [source: PMID:37391393 "the consensus C-termini of the three peptide agonists share a conserved binding mode to NK3R, while the divergent N-termini of the peptides confer the preferential binding of the agonist to NK3R"]
 - Topaloglu et al. 2009 used NKB-evoked calcium flux in HEK293 cells as the functional assay
   for wild-type and mutant receptor.
-  [PMID:19079066 "NK3R activation is linked to Gq proteins and its action results in an increase in intracellular calcium."]
-  [PMID:19079066 "In transiently transfected cells, identified on the basis of coexpressed GFP, NKB elicited a robust increase in intracellular calcium"]
+  [source: PMID:19079066 "NK3R activation is linked to Gq proteins and its action results in an increase in intracellular calcium."]
+  [source: PMID:19079066 "In transiently transfected cells, identified on the basis of coexpressed GFP, NKB elicited a robust increase in intracellular calcium"]
 - cAMP: shown for the rat receptor in CHO cells, about tenfold less efficient than PI
   hydrolysis. UniProt records it "By similarity" to rat P16177. For the human receptor,
   Oury-Donat et al. 1995 report agonist-evoked cAMP accumulation in CHO cells with an EC50
   about 25-fold higher than for inositol monophosphate formation; neither paper identifies Gs.
-  [PMID:7616392 "NK3 agonists such as [MePhe7]-NKB and senktide stimulated inositol monophosphate formation with EC50 values of 2.0 +/- 1.4 and 2.1 +/- 0.7 nM, respectively."]
-  [PMID:7616392 "The cyclic AMP accumulation induced by 10(-7) M [MePhe7]-NKB (EC50 of 54 +/- 2 nM) also was antagonized by SR142801"]
-  [PMID:1370820 "The three receptors commonly showed a rapid and marked stimulation in both phosphatidylinositol (PI) hydrolysis and cyclic AMP formation in response to tachykinin interaction."]
-  [PMID:1370820 "The stimulation of cyclic AMP formation was less efficient than that of PI hydrolysis"]
+  [source: PMID:7616392 "NK3 agonists such as [MePhe7]-NKB and senktide stimulated inositol monophosphate formation with EC50 values of 2.0 +/- 1.4 and 2.1 +/- 0.7 nM, respectively."]
+  [source: PMID:7616392 "The cyclic AMP accumulation induced by 10(-7) M [MePhe7]-NKB (EC50 of 54 +/- 2 nM) also was antagonized by SR142801"]
+  [source: PMID:1370820 "The three receptors commonly showed a rapid and marked stimulation in both phosphatidylinositol (PI) hydrolysis and cyclic AMP formation in response to tachykinin interaction."]
+  [source: PMID:1370820 "The stimulation of cyclic AMP formation was less efficient than that of PI hydrolysis"]
   Decision: Gq/PLC pathway (GO:0007209) is core; GO:0007189 kept as non-core.
 
 ## Localisation
@@ -54,39 +54,39 @@ PANTHER PTHR46925:SF1 NEUROMEDIN-K RECEPTOR).
 - UniProt: cell membrane, from PMID:37968728; multi-pass membrane topology predicted.
 - PMID:37968728 measured surface expression with an extracellular HiBiT assay; NK3 surface
   signal was detectable but weak relative to NK1/NK2.
-  [PMID:37968728 "Membrane expression of NKs was detected using the Nano-Glo® HiBiT extracellular detection system."]
-  [PMID:37968728 "Signals were quite strong in cells expressing NK1 and NK2, but relatively weak in NK3, implying that either protein expression or membrane localization of NK3 was relatively low"]
+  [source: PMID:37968728 "Membrane expression of NKs was detected using the Nano-Glo® HiBiT extracellular detection system."]
+  [source: PMID:37968728 "Signals were quite strong in cells expressing NK1 and NK2, but relatively weak in NK3, implying that either protein expression or membrane localization of NK3 was relatively low"]
 - Rat brain: somatodendritic NK3R immunoreactivity; in spinal cord lamina II, dendritic
   spines, preterminal axons and axon terminals; on vasopressin neurons NK3R is
   membrane-bound and internalises after agonist.
-  [PMID:8788251 "The expression of NKR was indicated on neuronal cell bodies and dendrites."]
-  [PMID:9295096 "the immunolabeling in lamina II involved mainly dendritic spines inside glomeruli, preterminal axons and axon terminals"]
-  [PMID:16357093 "Immunohistochemistry revealed that NK3Rs were membrane-bound on VP immunoreactive neurons in control rats."]
+  [source: PMID:8788251 "The expression of NKR was indicated on neuronal cell bodies and dendrites."]
+  [source: PMID:9295096 "the immunolabeling in lamina II involved mainly dendritic spines inside glomeruli, preterminal axons and axon terminals"]
+  [source: PMID:16357093 "Immunohistochemistry revealed that NK3Rs were membrane-bound on VP immunoreactive neurons in control rats."]
   These support the neuronal plasma-membrane subdomain IEA rows as non-core.
 - Human sperm: NK3R protein detected by immunocytochemistry and western blot, but TACR3 mRNA
   not detected by RT-PCR; NK3R antagonist only partly blocked tachykinin-stimulated motility.
-  [PMID:17437961 "The effects of tachykinins were antagonized by the NK(1) receptor-selective antagonist SR 140333, the NK(2) receptor-selective antagonist, SR 48968 and, to a lesser extent, also by the NK(3) receptor-selective antagonist SR 142801."]
-  [PMID:17437961 "Immunocytochemistry studies showed expression of the NK(1), NK(2) and NK(3) tachykinin receptor proteins in spermatozoa with different major sites of localization for each receptor."]
+  [source: PMID:17437961 "The effects of tachykinins were antagonized by the NK(1) receptor-selective antagonist SR 140333, the NK(2) receptor-selective antagonist, SR 48968 and, to a lesser extent, also by the NK(3) receptor-selective antagonist SR 142801."]
+  [source: PMID:17437961 "Immunocytochemistry studies showed expression of the NK(1), NK(2) and NK(3) tachykinin receptor proteins in spermatozoa with different major sites of localization for each receptor."]
   Abstract only; the midpiece site comes from the full text the curator read. Kept non-core.
 
 ## Physiology: GnRH/LH control (human genetics)
 
 - Homozygous loss-of-function TACR3 mutations cause congenital gonadotropin deficiency and
   pubertal failure; patient missense receptors fail to signal.
-  [PMID:19079066 "We report four human pedigrees with severe congenital gonadotropin deficiency and pubertal failure in which all affected individuals are homozygous for loss-of-function mutations in TAC3 (encoding Neurokinin B) or its receptor TACR3 (encoding NK3R)."]
-  [PMID:19079066 "Thus, both the missense TACR3 mutations found in all affected subjects in Families 1 through 3 show unequivocal evidence of impaired receptor signaling."]
+  [source: PMID:19079066 "We report four human pedigrees with severe congenital gonadotropin deficiency and pubertal failure in which all affected individuals are homozygous for loss-of-function mutations in TAC3 (encoding Neurokinin B) or its receptor TACR3 (encoding NK3R)."]
+  [source: PMID:19079066 "Thus, both the missense TACR3 mutations found in all affected subjects in Families 1 through 3 show unequivocal evidence of impaired receptor signaling."]
 - Young et al. 2010: the defect is hypothalamic (pulsatile GnRH restores LH and sex
   steroids); very low LH.
-  [PMID:20194706 "Our data demonstrate the hypothalamic origin of the gonadotropin deficiency in these genetic forms of normosmic CHH."]
-  [PMID:20194706 "pulsatile GnRH administration normalized circulating sex steroids, LH release, and restored fertility in one subject"]
+  [source: PMID:20194706 "Our data demonstrate the hypothalamic origin of the gonadotropin deficiency in these genetic forms of normosmic CHH."]
+  [source: PMID:20194706 "pulsatile GnRH administration normalized circulating sex steroids, LH release, and restored fertility in one subject"]
 - Mouse arcuate Kiss1 (KNDy) neurons express Tacr3 (NK3); autosynaptic NKB model.
-  [PMID:19776272 "we found that Kiss1 neurons in the Arc of female mice not only express the Dyn and NKB genes but also the NKB receptor gene (NK3)"]
-  [PMID:19776272 "We propose a model whereby NKB and dynorphin act autosynaptically on kisspeptin neurons in the Arc to synchronize and shape the pulsatile secretion of kisspeptin and drive the release of GnRH from fibers in the median eminence."]
+  [source: PMID:19776272 "we found that Kiss1 neurons in the Arc of female mice not only express the Dyn and NKB genes but also the NKB receptor gene (NK3)"]
+  [source: PMID:19776272 "We propose a model whereby NKB and dynorphin act autosynaptically on kisspeptin neurons in the Arc to synchronize and shape the pulsatile secretion of kisspeptin and drive the release of GnRH from fibers in the median eminence."]
 - Rat: chronic central NK3R antagonist delays puberty markers and the rise in LH pulse
   frequency. This is also the source of the rat "vagina development" IMP (vaginal opening is
   used there as a puberty marker).
-  [PMID:24863620 "SB222200 significantly delayed the onset of vaginal opening and first oestrus (as markers of puberty) compared to controls in both normal and high-fat diet fed animals."]
-  [PMID:24863620 "the increase in LH pulse frequency was delayed and that the LH pulse amplitude was reduced in response to NK3R antagonism"]
+  [source: PMID:24863620 "SB222200 significantly delayed the onset of vaginal opening and first oestrus (as markers of puberty) compared to controls in both normal and high-fat diet fed animals."]
+  [source: PMID:24863620 "the increase in LH pulse frequency was delayed and that the LH pulse amplitude was reduced in response to NK3R antagonism"]
 - Decision: GO:0033686 positive regulation of luteinizing hormone secretion is ACCEPTED as
   the main physiological process (human loss-of-function plus rodent antagonist data),
   following the MC4R precedent of including the physiological regulation term in the core
@@ -97,25 +97,25 @@ PANTHER PTHR46925:SF1 NEUROMEDIN-K RECEPTOR).
 
 - Rat MnPO: senktide lowers core temperature; NK3R-saporin ablation of MnPO NK3R neurons
   lowers tail-skin temperature and abolishes senktide hypothermia.
-  [PMID:22028440 "Senktide microinfusion into the rat MnPO decreased core temperature in a dose-dependent manner."]
-  [PMID:25825817 "These data show that NK3R neurons in the MnPO are required for the hypothermic effects of senktide but not for the E2 modulation of thermoregulation."]
+  [source: PMID:22028440 "Senktide microinfusion into the rat MnPO decreased core temperature in a dose-dependent manner."]
+  [source: PMID:25825817 "These data show that NK3R neurons in the MnPO are required for the hypothermic effects of senktide but not for the E2 modulation of thermoregulation."]
 - Human: NKB infusion induces flushing; NK3R antagonists reduce menopausal hot flushes
   (MLE4901 phase 2; fezolinetant phase 3).
-  [PMID:25683060 "Our findings provide evidence that NKB administration can cause hot flushes in women."]
-  [PMID:28385352 "MLE4901 significantly reduced the total weekly number of hot flushes by 45"]
-  [PMID:36924778 "Compared with placebo, fezolinetant 30 mg and fezolinetant 45 mg significantly reduced the frequency of vasomotor symptoms at week 4"]
+  [source: PMID:25683060 "Our findings provide evidence that NKB administration can cause hot flushes in women."]
+  [source: PMID:28385352 "MLE4901 significantly reduced the total weekly number of hot flushes by 45"]
+  [source: PMID:36924778 "Compared with placebo, fezolinetant 30 mg and fezolinetant 45 mg significantly reduced the frequency of vasomotor symptoms at week 4"]
 - The human site and circuit are unresolved.
-  [PMID:25683060 "However, the central mechanisms through which sex steroid deficiency triggers flushing remain unclear."]
+  [source: PMID:25683060 "However, the central mechanisms through which sex steroid deficiency triggers flushing remain unclear."]
 - Additional human evidence, added when this decision was revisited (see below): the flush
   is defined in the trial literature as effector activation, not a sensation only, the
   MLE4901 result was confirmed objectively by skin conductance, and a third antagonist
   replicates it.
-  [PMID:28385352 "A hot flush is characterised by an intense feeling of heat, which often rises through the body, and intermittent activation of heat dissipation effectors, including peripheral cutaneous vasodilatation, sweating, and behavioural change, to reduce temperature."]
-  [PMID:28385352 "The reported subjective effect of decreased flushes by MLE4901 was confirmed by objective measurement using the skin conductance monitor and detection algorithm software"]
-  [PMID:39172446 "Elinzanetant significantly reduced VMS frequency at week 4"]
+  [source: PMID:28385352 "A hot flush is characterised by an intense feeling of heat, which often rises through the body, and intermittent activation of heat dissipation effectors, including peripheral cutaneous vasodilatation, sweating, and behavioural change, to reduce temperature."]
+  [source: PMID:28385352 "The reported subjective effect of decreased flushes by MLE4901 was confirmed by objective measurement using the skin conductance monitor and detection algorithm software"]
+  [source: PMID:39172446 "Elinzanetant significantly reduced VMS frequency at week 4"]
   Note elinzanetant is not NK3R-selective, so it supports the pathway rather than this
   receptor.
-  [PMID:39172446 "To evaluate the efficacy and safety of elinzanetant, a selective neurokinin-1,3 receptor antagonist, for the treatment of moderate to severe menopausal vasomotor symptoms."]
+  [source: PMID:39172446 "To evaluate the efficacy and safety of elinzanetant, a selective neurokinin-1,3 receptor antagonist, for the treatment of moderate to severe menopausal vasomotor symptoms."]
 - Decision, revised 2026-11-14: **NEW GO:0001659 temperature homeostasis** (EXP,
   PMID:28385352). The earlier decision here was "no NEW BP", on the ground that
   GO:0031653/GO:0031654/GO:0031656 carry no annotations in any species. That is still true,

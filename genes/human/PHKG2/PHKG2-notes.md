@@ -11,26 +11,18 @@ EC 2.7.11.19.
 - It is the **catalytic (gamma) subunit** of phosphorylase kinase (PhK). PhK is a
   huge (~1.3 MDa) hexadecamer, (alpha-beta-gamma-delta)4. Gamma carries all catalytic
   activity; alpha (PHKA1/PHKA2) and beta (PHKB) are regulatory, delta is calmodulin.
-  [PMID:10487978 "It has one catalytic (gamma) subunit and three different regulatory
-  (alpha, beta, and delta) subunits... The three regulatory subunits inhibit the
-  phosphotransferase activity of the gamma subunit."]
+  [source: PMID:10487978 "It has one catalytic (gamma) subunit and three different regulatory (alpha, beta, and delta) subunits... The three regulatory subunits inhibit the phosphotransferase activity of the gamma subunit."]
 - Function: activates glycogenolysis by phosphorylating and thereby activating glycogen
   phosphorylase (converts phosphorylase b -> a). Couples Ca2+ (via calmodulin/delta) and
   cAMP/PKA (phosphorylation of alpha/beta) signalling to glycogen breakdown.
-  [PMID:10487978 "phosphorylase b kinase (Phk), which phosphorylates and thereby
-  activates glycogen phosphorylase"; "Ca2+ relieves inhibition via the delta subunit...
-  Phosphorylation of the alpha and beta subunits by the ... (cAMP)-dependent protein
-  kinase (PKA) also relieves inhibition of the gamma subunit and thereby activates the
-  enzyme."]
+  [source: PMID:10487978 "phosphorylase b kinase (Phk), which phosphorylates and thereby activates glycogen phosphorylase"] [source: PMID:10487978 "Ca2+ relieves inhibition via the delta subunit... Phosphorylation of the alpha and beta subunits by the ... (cAMP)-dependent protein kinase (PKA) also relieves inhibition of the gamma subunit and thereby activates the enzyme."]
 - UniProt FUNCTION: "Catalytic subunit of the phosphorylase b kinase (PHK), which
   mediates the neural and hormonal regulation of glycogen breakdown (glycogenolysis) by
   phosphorylating and thereby activating glycogen phosphorylase. May regulate
   glycogeneolysis in the testis. In vitro, phosphorylates PYGM (PubMed:35549678)."
 - PHKG2 is the predominant catalytic-gamma isoform in liver, testis, erythrocytes (and
   possibly other non-muscle tissues), whereas PHKG1 is the muscle isoform.
-  [PMID:8896567 "the PHKG2 gene product is the predominant isoform of the catalytic
-  gamma subunit of Phk not only in testis but also in liver, erythrocytes and, possibly,
-  other non-muscle tissues."]
+  [source: PMID:8896567 "the PHKG2 gene product is the predominant isoform of the catalytic gamma subunit of Phk not only in testis but also in liver, erythrocytes and, possibly, other non-muscle tissues."]
 
 ## Structure / features (UniProt)
 - Protein kinase domain 24..291; active site (proton acceptor) at 153; ATP binding 30..38

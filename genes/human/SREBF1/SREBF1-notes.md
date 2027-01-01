@@ -10,15 +10,9 @@
 ## Identity and architecture
 
 - SREBP-1, a bHLH-ZIP transcription factor of 1147 aa, cloned from human cells as the protein that
-  binds SRE-1 of the LDLR promoter [PMID:8402897 "We report the cDNA cloning of human SREBP-1, a
-  protein that binds SRE-1, activates transcription, and thereby mediates the final regulatory step
-  in LDL metabolism"]. SRE-1 is a direct repeat, not a canonical E-box [PMID:8402897 "Instead of an
-  inverted repeat (CANNTG), the target for all known bHLH-ZIP proteins, SRE-1 contains a direct
-  repeat of CAC"].
+  binds SRE-1 of the LDLR promoter [source: PMID:8402897 "We report the cDNA cloning of human SREBP-1, a protein that binds SRE-1, activates transcription, and thereby mediates the final regulatory step in LDL metabolism"]. SRE-1 is a direct repeat, not a canonical E-box [source: PMID:8402897 "Instead of an inverted repeat (CANNTG), the target for all known bHLH-ZIP proteins, SRE-1 contains a direct repeat of CAC"].
 - Dual DNA specificity (E-box and SRE-1) set by an atypical tyrosine in the basic region
-  [PMID:7739539 "we demonstrate that ADD1/SREBP1 has dual DNA sequence specificity, binding to both
-  an E-box motif (ATCACGTGA) and a non-E-box sequence previously shown to be important in
-  cholesterol metabolism, sterol regulatory element 1 (SRE-1; ATCACCCCAC)"]. Study used rat ADD1;
+  [source: PMID:7739539 "we demonstrate that ADD1/SREBP1 has dual DNA sequence specificity, binding to both an E-box motif (ATCACGTGA) and a non-E-box sequence previously shown to be important in cholesterol metabolism, sterol regulatory element 1 (SRE-1; ATCACCCCAC)"]. Study used rat ADD1;
   human data on the same Tyr->Arg switch in [PMID:12177166].
 - UniProt topology: N-terminal transactivation + bHLH-ZIP (bHLH 323-373) cytosolic domain 1-487,
   two TM helices (488-508, 548-568) with a short luminal loop (S1P site 530-531), C-terminal
@@ -28,42 +22,22 @@
 ## Activation pathway (SREBP signaling)
 
 - Precursor in ER/nuclear envelope; cleaved in sterol-depleted cells to a soluble nuclear
-  fragment [PMID:8156598 "is synthesized as a 125 kd precursor that is attached to the nuclear
-  envelope and endoplasmic reticulum"; "In sterol-depleted cells, the membrane-bound precursor is
-  cleaved to generate a soluble NH2-terminal fragment (apparent molecular mass, 68 kd) that
-  translocates to the nucleus"].
-- Two sequential cleavages (shown with SREBP-2) [PMID:8674110 "The first, regulated by sterols,
-  occurs in the lumenal loop. The second, not regulated by sterols, occurs within the first
-  transmembrane domain."].
-- SCAP escort and INSIG retention [PMID:12202038 "In sterol-depleted cells, SCAP escorts SREBPs
-  from ER to Golgi for proteolytic processing, thereby allowing SREBPs to stimulate cholesterol
-  synthesis"]; INSIG-1/2 act the same on SREBP-1a [PMID:12242332 "Insig-1 and -2 had the same
-  effect on the processing of SREBP-1a that they had on SREBP-2"].
-- Human genetics: IFAP2 mutations at residues 527/528/530 block S1P cleavage [PMID:32497488 "In
-  vitro investigation of SREBP1 variants demonstrated impaired S1P cleavage, which prohibited
-  nuclear translocation of the transcriptionally active form of SREBP1"].
-- Nuclear form turns over fast via ubiquitin-proteasome [PMID:11477106 "The active SREBPs
-  translocate to the nucleus, induce the expression of responsive genes, and are degraded very
-  rapidly"].
+  fragment [source: PMID:8156598 "is synthesized as a 125 kd precursor that is attached to the nuclear envelope and endoplasmic reticulum"] [source: PMID:8156598 "In sterol-depleted cells, the membrane-bound precursor is cleaved to generate a soluble NH2-terminal fragment (apparent molecular mass, 68 kd) that translocates to the nucleus"].
+- Two sequential cleavages (shown with SREBP-2) [source: PMID:8674110 "The first, regulated by sterols, occurs in the lumenal loop. The second, not regulated by sterols, occurs within the first transmembrane domain."].
+- SCAP escort and INSIG retention [source: PMID:12202038 "In sterol-depleted cells, SCAP escorts SREBPs from ER to Golgi for proteolytic processing, thereby allowing SREBPs to stimulate cholesterol synthesis"]; INSIG-1/2 act the same on SREBP-1a [source: PMID:12242332 "Insig-1 and -2 had the same effect on the processing of SREBP-1a that they had on SREBP-2"].
+- Human genetics: IFAP2 mutations at residues 527/528/530 block S1P cleavage [source: PMID:32497488 "In vitro investigation of SREBP1 variants demonstrated impaired S1P cleavage, which prohibited nuclear translocation of the transcriptionally active form of SREBP1"].
+- Nuclear form turns over fast via ubiquitin-proteasome [source: PMID:11477106 "The active SREBPs translocate to the nucleus, induce the expression of responsive genes, and are degraded very rapidly"].
 - PCK1-INSIG phosphorylation releases SCAP-SREBP in HCC cells [PMID:32322062].
 
 ## Isoforms
 
-- 1a vs 1c differ in exon 1 (acidic activation domain) [PMID:9062341 "SREBP-1a and -1c are
-  alternate transcripts from a single gene that differ in the first exon, which encodes part of an
-  acidic activation domain"].
+- 1a vs 1c differ in exon 1 (acidic activation domain) [source: PMID:9062341 "SREBP-1a and -1c are alternate transcripts from a single gene that differ in the first exon, which encodes part of an acidic activation domain"].
 - 1a activates cholesterol + fatty acid genes; 1c much weaker and lipogenic-biased
-  [PMID:9062341 "The mRNAs for the LDL receptor and several cholesterol biosynthetic enzymes were
-  elevated in SREBP-la transgenic mice, but not in 1c transgenic mice"]; human HepG2 reporters
-  [PMID:12177166 "cholesterogenic genes containing classic SREs in their promoters are strongly and
-  efficiently activated by both SREBP-1a and SREBP-2, but not by SREBP-1c"].
-- Review [PMID:11994399 "SREBP-1a is a potent activator of all SREBP-responsive genes, including
-  those that mediate the synthesis of cholesterol, fatty acids, and triglycerides."; "SREBP-1c
-  preferentially enhances transcription of genes required for fatty acid synthesis but not
-  cholesterol synthesis."].
+  [source: PMID:9062341 "The mRNAs for the LDL receptor and several cholesterol biosynthetic enzymes were elevated in SREBP-la transgenic mice, but not in 1c transgenic mice"]; human HepG2 reporters
+  [source: PMID:12177166 "cholesterogenic genes containing classic SREs in their promoters are strongly and efficiently activated by both SREBP-1a and SREBP-2, but not by SREBP-1c"].
+- Review [source: PMID:11994399 "SREBP-1a is a potent activator of all SREBP-responsive genes, including those that mediate the synthesis of cholesterol, fatty acids, and triglycerides."] [source: PMID:11994399 "SREBP-1c preferentially enhances transcription of genes required for fatty acid synthesis but not cholesterol synthesis."].
 - 1c is transcriptionally induced by LXR and insulin, repressed by glucagon/cAMP and PUFA
-  [PMID:11994399 "Three factors selectively regulate the transcription of SREBP-1c: liver
-  X-activated receptors (LXRs), insulin, and glucagon."; PMID:11090130]. Insulin induction in
+  [source: PMID:11994399 "Three factors selectively regulate the transcription of SREBP-1c: liver X-activated receptors (LXRs), insulin, and glucagon."] (PMID:11090130). Insulin induction in
   adipocytes [PMID:9421459].
 - SREBP-1aDelta / 1cDelta (P36956-5/-6) are truncated at 470 and lack the membrane anchor; nuclear
   and constitutively active (UniProt; PMID:18267114, not cached).

@@ -12,10 +12,9 @@ and PMID:25908396, and the curated UniProt record.
 
 ### Function
 - B. subtilis CpfC (HemH) is a soluble monomeric ferrochelatase
-  [PMID:8119288 "It was found to be a monomeric, water-soluble enzyme of molecular mass 35 kDa"].
+  [source: PMID:8119288 "It was found to be a monomeric, water-soluble enzyme of molecular mass 35 kDa"].
 - Historically characterised with protoporphyrin IX
-  [PMID:8119288 "Bacillus subtilis ferrochelatase is encoded by the hemH gene of the hemEHY gene cluster and catalyses the incorporation of Fe2+ into protoporphyrin IX.";
-  PMID:1459957 "It encodes a water-soluble ferrochelatase which catalyzes the final step in protoheme IX synthesis, the insertion of ferrous iron into protoporphyrin IX."].
+  [source: PMID:8119288 "Bacillus subtilis ferrochelatase is encoded by the hemH gene of the hemEHY gene cluster and catalyses the incorporation of Fe2+ into protoporphyrin IX."] [source: PMID:1459957 "It encodes a water-soluble ferrochelatase which catalyzes the final step in protoheme IX synthesis, the insertion of ferrous iron into protoporphyrin IX."].
 - Dailey et al. 2015 showed that Firmicutes and Actinobacteria do not make
   protoporphyrin; heme is made by the coproporphyrin-dependent route
   (HemY -> CpfC/HemH -> HemQ/ChdC):
@@ -23,8 +22,8 @@ and PMID:25908396, and the curated UniProt record.
   - "they oxidize coproporphyrinogen to coproporphyrin, insert ferrous iron to make Fe-coproporphyrin (coproheme), and then decarboxylate coproheme to generate protoheme." [PMID:25646457]
   - Kinetics: "For B. subtilis ferrochelatase, we determined that the K m for coproporphyrin III is 7.8 μM and that the k cat is 0.11 min −1 ." and "In our hands, the activity of B. subtilis ferrochelatase for protoporphyrin is too low to measure, although it has previously been reported that the K m for protoporphyrin is 8.0 μM ( 38 )." [PMID:25646457]
   - "All proteobacterial and eukaryotic ferrochelatases examined to date do not catalyze the insertion of iron into coproporphyrin at measurable rates." [PMID:25646457]
-  - Structural basis: Gram-positive ferrochelatases lack the active-site lip [PMID:25646457 "Ferrochelatases are structurally well conserved, with the exception that the enzymes from Gram-positive organisms lack a small loop that forms one lip of the active site mouth"].
-- S. aureus HemH likewise inserts iron into coproporphyrin III [PMID:25908396 "insertion of iron into coproporphyrin III via ferrochelatase HemH"].
+  - Structural basis: Gram-positive ferrochelatases lack the active-site lip [source: PMID:25646457 "Ferrochelatases are structurally well conserved, with the exception that the enzymes from Gram-positive organisms lack a small loop that forms one lip of the active site mouth"].
+- S. aureus HemH likewise inserts iron into coproporphyrin III [source: PMID:25908396 "insertion of iron into coproporphyrin III via ferrochelatase HemH"].
 - Physiological direction: right to left of RHEA:49572 (RHEA:49574).
 
 ### Judgement on protoporphyrin ferrochelatase (GO:0004325)

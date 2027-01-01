@@ -65,15 +65,10 @@ the eukaryotic root while the conserved, mechanistically defined role is missing
 
 SGD:S000002456 (VMS1) is annotated to ERAD on the basis of Tran, Tomsic & Brodsky 2011:
 
-- [PMID:21148305 "A Cdc48p-associated factor modulates endoplasmic reticulum-associated
-  degradation, cell stress, and ubiquitinated protein homeostasis", "Ydr049p, also known
-  as Vms1p, which binds Cdc48p at both the ER membrane and in the cytosol under
-  non-stressed conditions."]
-- [PMID:21148305 "Loss of YDR049 modestly slows the degradation of the cystic fibrosis
-  transmembrane conductance regulator but does not impede substrate ubiquitination"]
-- [PMID:21148305 "Ydr049p acts at a postubiquitination step in the ERAD pathway."]
-- [PMID:21148305 "Ydr049p acts in parallel with Cdc48p partners to modulate ERAD and
-  other cellular activities."]
+- "A Cdc48p-associated factor modulates endoplasmic reticulum-associated degradation, cell stress, and ubiquitinated protein homeostasis" (PMID:21148305) [source: PMID:21148305 "Ydr049p, also known as Vms1p, which binds Cdc48p at both the ER membrane and in the cytosol under non-stressed conditions."]
+- [source: PMID:21148305 "Loss of YDR049 modestly slows the degradation of the cystic fibrosis transmembrane conductance regulator but does not impede substrate ubiquitination"]
+- [source: PMID:21148305 "Ydr049p acts at a postubiquitination step in the ERAD pathway."]
+- [source: PMID:21148305 "Ydr049p acts in parallel with Cdc48p partners to modulate ERAD and other cellular activities."]
 
 This is a genuine but **modest and modulatory** effect ("modestly slows"), reported in 2010
 before the family's catalytic function was known, and framed by the authors themselves as
@@ -84,23 +79,14 @@ budding-yeast biochemistry on budding-yeast ERAD substrates (CFTR, CPY*).
 
 The Vms1/ANKZF1 family (VLRF1 clade of eRF1 homologs) rescues stalled ribosomes:
 
-- [PMID:29632312 "Vms1 is the founding member of a clade of eRF1 homologs that we
-  designate the Vms1-like RF1 clade (VLRF1)."]
-- [PMID:29632312 "Vms1 activity is dependent on a conserved catalytic glutamine."]
-- [PMID:31011209 "ANKZF1 and Vms1p sever polypeptidyl-tRNAs on RQC complexes by precisely
-  cleaving off the terminal 3'CCA nucleotides universal to all tRNAs"] — note this paper
+- [source: PMID:29632312 "Vms1 is the founding member of a clade of eRF1 homologs that we designate the Vms1-like RF1 clade (VLRF1)."]
+- [source: PMID:29632312 "Vms1 activity is dependent on a conserved catalytic glutamine."]
+- [source: PMID:31011209 "ANKZF1 and Vms1p sever polypeptidyl-tRNAs on RQC complexes by precisely cleaving off the terminal 3'CCA nucleotides universal to all tRNAs"] — note this paper
   corrects the earlier "peptidyl-tRNA hydrolase" description: the enzyme is a **tRNA
   endonuclease**, cutting the tRNA, not the peptidyl-tRNA ester bond.
-- [PMID:31011209 "ANKZF1 liberates peptidyl-tRNAs from stalled ribosomes such that the
-  tRNA is checked in an obligate way for integrity before reentry into the translation
-  cycle."]
-- [PMID:31189955 "Vms1 catalyses cleavage and release of the peptidyl-tRNA before or after
-  addition of CAT tails"] and [PMID:31189955 "In doing so, Vms1 counteracts CAT-tailing of
-  nuclear-encoded mitochondrial proteins that otherwise drive aggregation and compromise
-  mitochondrial and cellular homeostasis"].
-- [PMID:29107329 "The cytosolic protein Vms1, together with the E3 ligase Ltn1, protects
-  against the mitochondrial toxicity of these proteins and maintains cell viability under
-  respiratory conditions."]
+- [source: PMID:31011209 "ANKZF1 liberates peptidyl-tRNAs from stalled ribosomes such that the tRNA is checked in an obligate way for integrity before reentry into the translation cycle."]
+- [source: PMID:31189955 "Vms1 catalyses cleavage and release of the peptidyl-tRNA before or after addition of CAT tails"] and [source: PMID:31189955 "In doing so, Vms1 counteracts CAT-tailing of nuclear-encoded mitochondrial proteins that otherwise drive aggregation and compromise mitochondrial and cellular homeostasis"].
+- [source: PMID:29107329 "The cytosolic protein Vms1, together with the E3 ligase Ltn1, protects against the mitochondrial toxicity of these proteins and maintains cell viability under respiratory conditions."]
 
 Human ANKZF1 carries the corresponding experimental annotations in GOA — `GO:0072344
 rescue of stalled cytosolic ribosome` (IDA ×4), `GO:0006515 protein quality control for
@@ -115,11 +101,8 @@ conclusion for the fission-yeast ortholog.
 
 S. cerevisiae Vms1 also translocates to mitochondria under stress:
 
-- [PMID:21070972 "Vms1 stably associates with both Cdc48 and its cofactor Npl4, which have
-  well defined roles in the degradation of endoplasmic reticulum (ER) proteins by the
-  proteasome."]
-- [PMID:21070972 "Vms1 plays a conserved role in recruiting the ubiquitin/ proteasome
-  system for stress-responsive mitochondrial protein degradation."]
+- [source: PMID:21070972 "Vms1 stably associates with both Cdc48 and its cofactor Npl4, which have well defined roles in the degradation of endoplasmic reticulum (ER) proteins by the proteasome."]
+- [source: PMID:21070972 "Vms1 plays a conserved role in recruiting the ubiquitin/ proteasome system for stress-responsive mitochondrial protein degradation."]
 
 This is the basis of `GO:0036266 Cdc48p-Npl4p-Vms1p AAA ATPase complex` and the IC
 annotation to the cytoplasmic side of the mitochondrial outer membrane. It is an ISO

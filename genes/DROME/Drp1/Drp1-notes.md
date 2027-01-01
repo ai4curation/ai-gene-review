@@ -42,30 +42,22 @@
 ## Function in the fly (experimental)
 
 - Mitochondrial fission: knockdown elongates mitochondria and overexpression fragments them in
-  S2 cells [PMID:20194754 "Conversely, overexpression of Opa1 and Mfn caused a hyper-fused network
-  whereas overexpression of Drp1 and Fis1 caused fragmentation"]; knockdown in lymph gland
-  progenitors lengthens mitochondrial branches [PMID:34295888 "In anterior lymph gland lobes,
-  mitochondrial branch length increased on Drp1 knockdown (domeGal4/+; UAS mito-GFP/+; UAS Drp1
-  RNAi/+) indicating mitochondrial fission was inhibited"]; drp1 heterozygosity enhances pink1
+  S2 cells [source: PMID:20194754 "Conversely, overexpression of Opa1 and Mfn caused a hyper-fused network whereas overexpression of Drp1 and Fis1 caused fragmentation"]; knockdown in lymph gland
+  progenitors lengthens mitochondrial branches [source: PMID:34295888 "In anterior lymph gland lobes, mitochondrial branch length increased on Drp1 knockdown (domeGal4/+; UAS mito-GFP/+; UAS Drp1 RNAi/+) indicating mitochondrial fission was inhibited"]; drp1 heterozygosity enhances pink1
   nulls and drp1 overexpression rescues pink1/parkin muscle phenotypes (PMID:18799731, abstract);
   required for programmed germline mitophagy and mtDNA quality control in the ovary
   (PMID:36323236, abstract).
 - Location: a soluble pool and a mitochondrial pool; most Drp1-HA fractionates with mitochondria
-  in adult flies [PMID:35867795 "we found that 80% of Drp1-HA is found in the mitochondrial
-  fraction in heterozygous controls"]; HA-Drp1 forms foci on mitochondria in neurons
-  [PMID:29249285 "In control flies, Drp1 staining appeared as discrete foci colocalized with
-  mitochondria"]. Recruitment depends on Creld and on F-actin (PMID:35867795, PMID:29249285).
+  in adult flies [source: PMID:35867795 "we found that 80% of Drp1-HA is found in the mitochondrial fraction in heterozygous controls"]; HA-Drp1 forms foci on mitochondria in neurons
+  [source: PMID:29249285 "In control flies, Drp1 staining appeared as discrete foci colocalized with mitochondria"]. Recruitment depends on Creld and on F-actin (PMID:35867795, PMID:29249285).
 - Distribution of mitochondria: in drp1 mutant neurons mitochondria are largely absent from
-  synapses [PMID:16055061 "DRP1 is required for proper cellular distribution of mitochondria, and
-  in mutant neurons, mitochondria are largely absent from synapses"]; in spermatocytes they
-  cluster [PMID:18690063 "absence of Drp1 leads to abnormal clustering of mitochondria in mature
-  primary spermatocytes"].
+  synapses [source: PMID:16055061 "DRP1 is required for proper cellular distribution of mitochondria, and in mutant neurons, mitochondria are largely absent from synapses"]; in spermatocytes they
+  cluster [source: PMID:18690063 "absence of Drp1 leads to abnormal clustering of mitochondria in mature primary spermatocytes"].
 - Development and signalling contexts: Fog-dependent ventral furrow cell shape change
   (PMID:24101729), lymph gland crystal cell differentiation with Asrij (PMID:34295888).
 - Peroxisomes: human DNM1L G350R and Y691C, which fail to rescue drp1 lethality, enlarge and
   cluster peroxisomes when expressed in fly salivary glands, while wild-type DNM1L does not
-  [PMID:30850373, PMC full text "Overexpression of the wild-type protein did not affect peroxisomal
-  morphology"]. This is dominant-negative evidence that the fly peroxisome uses a
+  [source: PMID:30850373 "Overexpression of the wild-type protein did not affect peroxisomal morphology"] (PMC full text). This is dominant-negative evidence that the fly peroxisome uses a
   Drp1-type division machinery, not a loss-of-function test of fly Drp1.
 
 ## IBA rows (PANTHER PTHR11566)

@@ -11,8 +11,7 @@
   live literature search plus the cached 1992 hsp98 primary paper. The 1992
   record is abstract-only; it verifies that Hsp98 is a major N. crassa
   heat-shock protein with homology to E. coli ClpB and S. cerevisiae Hsp104
-  [PMID:1472534, "It also has 71% homology to hsp104 of Saccharomyces
-  cerevisiae."], but it does not give detailed Hsp98 mutant phenotypes.
+  [source: PMID:1472534 "It also has 71% homology to hsp104 of Saccharomyces cerevisiae."], but it does not give detailed Hsp98 mutant phenotypes.
 
 - The IBA rows to cytoplasm, ATP hydrolysis, protein refolding, protein
   unfolding, cytosol, protein-folding chaperone binding, and cellular heat

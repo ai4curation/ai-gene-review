@@ -13,7 +13,7 @@ for this gene.
 
 ## Core functions: two, not one
 
-uPAR is [UniProtKB:Q03405 "FUNCTION: GPI-anchored receptor that recruits and activates the"]
+uPAR is [source: file:human/PLAUR/PLAUR-uniprot.txt "FUNCTION: GPI-anchored receptor that recruits and activates the"]
 urokinase-type plasminogen activator. Its three LU/Ly-6 domains form a cone whose central
 cavity binds uPA's growth-factor domain, and receptor-bound uPA generates plasmin next to
 the membrane — the localisation that makes urokinase pericellular rather than circulating,
@@ -21,13 +21,9 @@ and which the PLAU review treated as that gene's defining property.
 
 The second function is independent of proteolysis entirely, and the evidence for it is
 unusually clean. A complete alanine scan of the receptor found that
-[PMID:17548516 "Remarkably, the molecular defect of all of these mutants was a specific
-reduction in integrin-independent cell binding to vitronectin."], concluding that
-[PMID:17548516 "A direct uPAR-vitronectin interaction is thus both required and sufficient
-to initiate downstream changes in cell morphology, migration, and signal transduction."]
-Both arms are stated together in [PMID:28849762 "uPAR mediates degradation of the
-extracellular matrix through protease recruitment and enhances cell adhesion, migration and
-signaling through vitronectin binding and interactions with integrins."]
+[source: PMID:17548516 "Remarkably, the molecular defect of all of these mutants was a specific reduction in integrin-independent cell binding to vitronectin."], concluding that
+[source: PMID:17548516 "A direct uPAR-vitronectin interaction is thus both required and sufficient to initiate downstream changes in cell morphology, migration, and signal transduction."]
+Both arms are stated together in [source: PMID:28849762 "uPAR mediates degradation of the extracellular matrix through protease recruitment and enhances cell adhesion, migration and signaling through vitronectin binding and interactions with integrins."]
 
 That same paper corroborates the previous batch from the other direction: it reports that a
 membrane-tethered PAI-1, which shares uPAR's binding site in vitronectin, replicates
@@ -41,7 +37,7 @@ That term is defined as the component "loosely bound to one of its surfaces, but
 integrated into the hydrophobic region" — which is precisely what a GPI anchor is not. The
 lipid moiety inserts into the outer leaflet, which is why uPAR is released by a
 GPI-specific phospholipase C rather than by salt washes; UniProt records the anchor with
-experimental support, [UniProtKB:Q03405 "Lipid-anchor, GPI-anchor"].
+experimental support, [source: file:human/PLAUR/PLAUR-uniprot.txt "Lipid-anchor, GPI-anchor"].
 
 The obvious fix is to repoint the row to an anchored-component term. **There isn't one.** I
 checked both candidates live rather than writing an id from memory:

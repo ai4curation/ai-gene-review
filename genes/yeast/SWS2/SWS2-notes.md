@@ -22,8 +22,7 @@ literature, UniProt and PANTHER/PAINT files.
 
 ### Experimental evidence in S. cerevisiae
 - Structure: cryo-EM of the yeast mitoribosome models Sws2 as uS13m (chain MM, residues
-  2-121) in the mt-SSU [PMID:28154081 "The mitoribosomal small subunit has been built de
-  novo and includes 15S ribosomal RNA (rRNA) and 34 proteins"]. Supplementary table
+  2-121) in the mt-SSU [source: PMID:28154081 "The mitoribosomal small subunit has been built de novo and includes 15S ribosomal RNA (rRNA) and 34 proteins"]. Supplementary table
   (copied to `SWS2-28154081-supplement.txt` from the SCHPO/sws2 folder, original source
   the authors' PDF) lists "uS13m! Sws2! P53937!" and uS13m residues in
   mitochondria-specific intersubunit bridges mB8 (with mL46), mB9/mB10 (with uL5m) and
@@ -35,8 +34,7 @@ literature, UniProt and PANTHER/PAINT files.
   slow growth [PMID:10649453]. These are necessity phenotypes typical of mitoribosome
   mutants; mtDNA loss is secondary to translation loss, so no mtDNA-maintenance process
   annotation is proposed.
-- Name origin: synthetic sickness with pds1 (securin) in SGA [PMID:15579722 "SWS2 and QRI5
-  encode mitochondria-associated proteins of unknown function"]. Genetic interaction
+- Name origin: synthetic sickness with pds1 (securin) in SGA [source: PMID:15579722 "SWS2 and QRI5 encode mitochondria-associated proteins of unknown function"]. Genetic interaction
   only; no cell-cycle process annotation is warranted.
 - Peroxisome IDA [PMID:36164978]: N-terminal GFP / NOP1pr SWAT screen; Sws2 not in cached
   main text; call is in supplementary data not available. Marked UNDECIDED. The 2026
@@ -63,5 +61,5 @@ UNDECIDED: peroxisome (IDA, PMID:36164978).
 
 ## SGD description follow-up: H2O2 relocalisation and sporulation
 
-- Vacuole on H2O2: in a high-throughput single-cell GFP screen of stress responses, Sws2-GFP moved to the vacuole lumen after H2O2, together with other mitoribosomal proteins [PMID:23509072 "Three of the proteins whose localization were altered (Sws2, Mrpl23, and Mrpl11) are components of mitochondrial ribosomes, therefore their elimination would enable a major and rapid down-regulation in mitochondrial proteome production."]. This reads as stress-induced removal of mitoribosomes (probably mitophagy-related turnover), not a vacuolar function, so it is not annotated.
+- Vacuole on H2O2: in a high-throughput single-cell GFP screen of stress responses, Sws2-GFP moved to the vacuole lumen after H2O2, together with other mitoribosomal proteins [source: PMID:23509072 "Three of the proteins whose localization were altered (Sws2, Mrpl23, and Mrpl11) are components of mitochondrial ribosomes, therefore their elimination would enable a major and rapid down-regulation in mitochondrial proteome production."]. This reads as stress-induced removal of mitoribosomes (probably mitophagy-related turnover), not a vacuolar function, so it is not annotated.
 - Sporulation efficiency: the source of the SGD claim was not identified or checked. Respiratory competence is needed for sporulation, so a sporulation defect would be an expected indirect consequence of losing a mitoribosomal protein. Not annotated.

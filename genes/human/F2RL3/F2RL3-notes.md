@@ -4,15 +4,13 @@ Human F2RL3, UniProtKB:Q96RI0. PAR-family batch of the RGD_PATHWAY_ONTOLOGY camp
 
 ## Core function
 
-[UniProtKB:Q96RI0 "FUNCTION: Receptor for activated thrombin or trypsin coupled to G proteins that
-stimulate phosphoinositide hydrolysis (PubMed:10079109)."]
+[source: file:human/F2RL3/F2RL3-uniprot.txt "FUNCTION: Receptor for activated thrombin or trypsin coupled to G proteins that stimulate phosphoinositide hydrolysis (PubMed:10079109)."]
 
 PAR4 is the second of the two thrombin receptors that signal in human platelets. Its distinguishing
 feature is what it *lacks*: the hirudin-like binding sequence that gives PAR1 high thrombin affinity. So
 PAR4 needs more thrombin and responds more slowly, but sustains signalling longer — together the two give
 platelets a biphasic response. It is also activated by trypsin, by mucunain (the cowhage spicule protease
-behind non-histaminergic itch), and by cathepsin G [PMID:10702240 "Cathepsin G activates
-protease-activated receptor-4 in human platelets."].
+behind non-histaminergic itch), and by cathepsin G "Cathepsin G activates protease-activated receptor-4 in human platelets." (PMID:10702240).
 
 ## The row that makes F2RL2's error visible
 

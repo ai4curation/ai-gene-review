@@ -47,8 +47,8 @@ Every seeded annotation receives a current assessment. UNDECIDED marks unresolve
   (PTHR23068:SF10).
 
 ### Key evidence for what does and does not transfer
-- [PMID:15456878 "We show that the Dnmt3a and Dnmt3b proteins with their PWWP domains disrupted failed to accumulate in pericentric heterochromatin, resulting in their inability to methylate the major satellite repeats."]
-- [PMID:15456878 "The observation that these mutant proteins efficiently methylate other genomic sequences indicates that the PWWP domains are not required for enzymatic activities but are involved in functional specialization."]
+- [source: PMID:15456878 "We show that the Dnmt3a and Dnmt3b proteins with their PWWP domains disrupted failed to accumulate in pericentric heterochromatin, resulting in their inability to methylate the major satellite repeats."]
+- [source: PMID:15456878 "The observation that these mutant proteins efficiently methylate other genomic sequences indicates that the PWWP domains are not required for enzymatic activities but are involved in functional specialization."]
 - So catalytic activity, CpG-island silencing and nuclear localization transfer to
   this product, because the NLS basic stretches flank the PWWP domain and are retained.
   Pericentric/centromeric heterochromatin, constitutive heterochromatin formation

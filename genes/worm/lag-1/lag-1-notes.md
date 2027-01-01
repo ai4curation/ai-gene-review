@@ -6,15 +6,15 @@
 - IBA node: PTN000071433 (nucleus; GO:0000981 DNA-binding TF activity, Pol II-specific; GO:0000978 cis-regulatory region sequence-specific DNA binding).
 
 ## Key findings
-- LAG-1 binds RTGGGAA [PMID:8625826 "Furthermore, we show that LAG-1 binds specifically to the DNA sequence RTGGGAA, previously identified as a CBF-1/Su(H)-binding site."]
-- Required for both lin-12 and glp-1 signaling; strong alleles = Lag phenotype [PMID:1769331 "Strong loss-of-function lag mutants are phenotypically indistinguishable from the lin-12 glp-1 double"]
-- GLP-1 RAM binds LAG-1 directly [PMID:9003776 "the interaction between the RAM domain and LAG-1 is likely to be direct"]
-- Crystal structure of worm LAG-1 on DNA; LIN-12 RAM peptide binds BTD [PMID:15297877 "Ultimately, we chose the C. elegans ortholog Lag-1 for structure determination."]
-- Ternary CSL-NotchIC-Mastermind structure on DNA (worm components; Wilson & Kovall) [PMID:16530045 "Ternary complex formation induces a substantial conformational change within CSL, suggesting a molecular mechanism for the conversion of CSL from a repressor to an activator."]
+- LAG-1 binds RTGGGAA [source: PMID:8625826 "Furthermore, we show that LAG-1 binds specifically to the DNA sequence RTGGGAA, previously identified as a CBF-1/Su(H)-binding site."]
+- Required for both lin-12 and glp-1 signaling; strong alleles = Lag phenotype [source: PMID:1769331 "Strong loss-of-function lag mutants are phenotypically indistinguishable from the lin-12 glp-1 double"]
+- GLP-1 RAM binds LAG-1 directly [source: PMID:9003776 "the interaction between the RAM domain and LAG-1 is likely to be direct"]
+- Crystal structure of worm LAG-1 on DNA; LIN-12 RAM peptide binds BTD [source: PMID:15297877 "Ultimately, we chose the C. elegans ortholog Lag-1 for structure determination."]
+- Ternary CSL-NotchIC-Mastermind structure on DNA (worm components; Wilson & Kovall) [source: PMID:16530045 "Ternary complex formation induces a substantial conformational change within CSL, suggesting a molecular mechanism for the conversion of CSL from a repressor to an activator."]
 - RAM binding allosterically creates Mastermind docking site [PMID:18381292]
 - LAG-3/SEL-8 forms ternary complex with LAG-1 and ICD [PMID:10830967]
-- Germline targets: only lst-1 and sygl-1 are primary GLP-1/LAG-1 targets; repression not general in germline [PMID:32196486 "transcriptional repression may not be a general property of LAG-1 in the germline."]
-- Positive autoregulation via LBSs in a HOT-region enhancer; default repression in AC/VU [PMID:32839181 "However, our analysis suggests default repression in the AC/VU context."]
+- Germline targets: only lst-1 and sygl-1 are primary GLP-1/LAG-1 targets; repression not general in germline [source: PMID:32196486 "transcriptional repression may not be a general property of LAG-1 in the germline."]
+- Positive autoregulation via LBSs in a HOT-region enhancer; default repression in AC/VU [source: PMID:32839181 "However, our analysis suggests default repression in the AC/VU context."]
 - Direct targets: lin-11 pi-cell enhancer [PMID:12074555], egl-43 [PMID:17215301], lag-1 itself [PMID:23615264], mir-57 (full text of PMID:20824072, PMC2932687: LAG-1 site needed for tail expression).
 
 ## Review decisions (summary)

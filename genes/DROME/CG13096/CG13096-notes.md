@@ -44,7 +44,7 @@ ProtNLM2 output and the prediction files were not used in this section.
 
 ### Identity of the benchmark accession
 
-- H0RNN8 is an unreviewed TrEMBL entry for the FI17503 cDNA clone (EMBL AEW48266.1). Its 681-residue sequence is identical to the reviewed Swiss-Prot canonical entry Q9VLK2 ("Ribosomal L1 domain-containing protein CG13096", FBgn0032050) [file:DROME/CG13096/CG13096-bioinformatics/RESULTS.md "H0RNN8 length 681; Q9VLK2 length 681; identical sequence: True"]. It is therefore neither a fragment, an isoform nor an alternative gene model, just a redundant record for the full-length product. A third redundant TrEMBL record, X2J965, carries the FlyBase synonym "UTP30".
+- H0RNN8 is an unreviewed TrEMBL entry for the FI17503 cDNA clone (EMBL AEW48266.1). Its 681-residue sequence is identical to the reviewed Swiss-Prot canonical entry Q9VLK2 ("Ribosomal L1 domain-containing protein CG13096", FBgn0032050) [source: file:DROME/CG13096/CG13096-bioinformatics/RESULTS.md "H0RNN8 length 681; Q9VLK2 length 681; identical sequence: True"]. It is therefore neither a fragment, an isoform nor an alternative gene model, just a redundant record for the full-length product. A third redundant TrEMBL record, X2J965, carries the FlyBase synonym "UTP30".
 - GOA has no rows for H0RNN8. Q9VLK2 has only three ND rows (GO_REF:0000015) for the MF, BP and CC roots, so FlyBase/UniProt found no published experimental basis for annotation.
 
 ### Domain architecture

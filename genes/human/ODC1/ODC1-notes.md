@@ -29,8 +29,7 @@ decarboxylation of L-ornithine to putrescine + CO2.
   the dimer interface: "The two active sites are found at the dimer interface,
   between the N-terminal domain of one monomer and the C-terminal domain of the
   other, with Lys 69 and Cys 360 contributing to each active site from opposite
-  monomers" [PMID:17407445 full text, "The two active sites are found at the dimer
-  interface"]. ACT_SITE 360 is "Proton donor; shared with dimeric partner"
+  monomers" [source: PMID:17407445 "The two active sites are found at the dimer interface"] (full text). ACT_SITE 360 is "Proton donor; shared with dimeric partner"
   [file:human/ODC1/ODC1-uniprot.txt]. Structure of human ODC solved at 2.1 Å
   [PMID:10623504].
 - Reactome models the dimerization step: "Cytosolic pyridoxal phosphate-conjugated
@@ -87,9 +86,7 @@ over-annotation and is marked as over-annotated (experimental → not removed).
 ## Response to virus (weak)
 
 - ODC1 protein/mRNA down-regulated in response to enterovirus 71 (EV71) infection
-  in rhabdomyosarcoma cells [PMID:16548883, abstract: "Western blot analyses of APOB,
-  CLU, DCAMKL1 and ODC1 proteins correlated protein and transcript levels"; UniProt
-  INDUCTION "Down-regulated in response to enterovirus 71 (EV71) infection"]. This is
+  in rhabdomyosarcoma cells [source: PMID:16548883 "Western blot analyses of APOB, CLU, DCAMKL1 and ODC1 proteins correlated protein and transcript levels"] (abstract) [source: file:human/ODC1/ODC1-uniprot.txt "Down-regulated in response to enterovirus 71 (EV71) infection"] (UniProt INDUCTION) (PMID:16548883). This is
   the basis of the GO:0009615 "response to virus" IEP annotation. It reflects
   differential expression in one viral-infection transcriptomic/proteomic study, not
   a dedicated antiviral function of ODC1; kept as non-core.

@@ -11,9 +11,7 @@ issue found and fixed in SIR2 and SIR3).
   overstates SIR4's role"). But the cited paper's abstract reports a direct
   functional assay, not an inference: "using an in vivo plasmid rejoining assay,
   we demonstrate that SIR2, SIR3 and SIR4, three genes shown previously to
-  function in TPE, are essential for Ku-dependent DSB repair" [PMID:9501103
-  "SIR2, SIR3 and SIR4, three genes shown previously to function in TPE, are
-  essential for Ku-dependent DSB repair"]. SIR4 is not core NHEJ catalytic
+  function in TPE, are essential for Ku-dependent DSB repair" [source: PMID:9501103 "SIR2, SIR3 and SIR4, three genes shown previously to function in TPE, are essential for Ku-dependent DSB repair"]. SIR4 is not core NHEJ catalytic
   machinery, so the function remains secondary/non-core, but `MARK_AS_OVER_ANNOTATED`
   mischaracterizes directly-demonstrated genetic evidence as likely spurious
   over-annotation. Changed action to `KEEP_AS_NON_CORE`, consistent with the same
@@ -32,15 +30,9 @@ Boulton & Jackson's assay is direct, but the `sir` end-joining defect is largely
 a consequence of mating-type derepression, not of SIR4 acting at the break. In
 `sir` mutants HML/HMR are expressed, the cell adopts an a/alpha pseudo-diploid
 identity, and a1/alpha2 represses the haploid-specific NHEJ factor `NEJ1`
-[PMID:10421582 "the effect of deleting SIR genes is largely attributable to
-derepression of silent mating-type genes, although Sir proteins do play a minor
-role in end-joining"] [PMID:11676923 "The NEJ1 promoter contained a consensus
-binding site for the a1/alpha2 repressor, explaining the cell type-specific
-expression."]. The residual direct contribution is small: with haploid identity
+[source: PMID:10421582 "the effect of deleting SIR genes is largely attributable to derepression of silent mating-type genes, although Sir proteins do play a minor role in end-joining"] [source: PMID:11676923 "The NEJ1 promoter contained a consensus binding site for the a1/alpha2 repressor, explaining the cell type-specific expression."]. The residual direct contribution is small: with haploid identity
 held constant, `sir` deletions reduce chromosomal NHEJ only two- to threefold and
-leave plasmid end-joining unaffected [PMID:10421582 "sir Delta mutants reduced
-the frequency of NHEJ by twofold or threefold, although plasmid end-joining was
-not affected"].
+leave plasmid end-joining unaffected [source: PMID:10421582 "sir Delta mutants reduced the frequency of NHEJ by twofold or threefold, although plasmid end-joining was not affected"].
 
 The decisive experiment is Kegel et al.'s rescue, whose `sir` panel explicitly
 includes Sir4p: constitutive Nej1p expression "completely rescued the defect in
@@ -94,9 +86,7 @@ Two new full-text papers were checked. Teplitz et al. 2026 show that the level
 of Sir4 on TEL03L subtelomeric chromatin tunes telomere-specific length
 homeostasis through Sir4-Yku80-mediated telomerase recruitment, which
 corroborates the accepted `GO:0097695 establishment of protein-containing
-complex localization to telomere` row [PMID:41505095 "an increased level of Sir4
-at TEL03L is attracting telomerase via a Sir4-Yku80 interaction, which links the
-TEL03L telomere to the telomerase RNA"]. Wu et al. 2026 use in vivo
+complex localization to telomere` row [source: PMID:41505095 "an increased level of Sir4 at TEL03L is attracting telomerase via a Sir4-Yku80 interaction, which links the TEL03L telomere to the telomerase RNA"]. Wu et al. 2026 use in vivo
 methyltransferase accessibility profiling to show that Sir4, with Sir2 and Sir3,
 slows access to the mating-type loci and telomeric X-elements; this refines the
 silent-chromatin mechanism but does not require a new GO action.

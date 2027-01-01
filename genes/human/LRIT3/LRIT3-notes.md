@@ -81,7 +81,7 @@ activity.
 
 No substantive change on re-review (text rewrap only). The perikaryon rows stay
 MARK_AS_OVER_ANNOTATED against the endogenous-tagging evidence
-[PMID:40263339 "These observations suggest that LRIT3 is confined to pre-synaptic compartment and is expressed solely by photoreceptors."],
+[source: PMID:40263339 "These observations suggest that LRIT3 is confined to pre-synaptic compartment and is expressed solely by photoreceptors."],
 and the 2026 domain-dissection paper PMID:42055330 was already cited. The gene-therapy
 papers found in the literature sweep (PMID:35316139 in dogs, PMID:37091241 in mice) target
 ON-bipolar cells or cones respectively and do not settle the cell-side question the review

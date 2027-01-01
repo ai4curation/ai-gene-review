@@ -28,26 +28,14 @@ written afterwards. It was checked against this review on 2026-10-11:
 ## Core biology (with provenance)
 
 - LDLR binds LDL and carries it into cells by endocytosis; complexes must cluster in clathrin-coated
-  pits [file:human/LDLR/LDLR-uniprot.txt "Binds low density lipoprotein /LDL, the major
-  cholesterol-carrying lipoprotein of plasma, and transports it into cells by endocytosis."]
-- Functional surface receptors after cDNA transfection [PMID:6091915 "Transfection of simian COS cells
-  with the human LDL receptor cDNA linked to the SV40 early promoter resulted in expression of
-  functional cell surface receptors."]
-- FH alleles dissect synthesis, transport and binding [PMID:6299582 "The other three mutations
-  specify precursors (100, 120, and 170 kd) that undergo a normal 40 kd increase in molecular weight
-  and reach the surface, but do not bind LDL normally."]
+  pits [source: file:human/LDLR/LDLR-uniprot.txt "Binds low density lipoprotein /LDL, the major cholesterol-carrying lipoprotein of plasma, and transports it into cells by endocytosis."]
+- Functional surface receptors after cDNA transfection [source: PMID:6091915 "Transfection of simian COS cells with the human LDL receptor cDNA linked to the SV40 early promoter resulted in expression of functional cell surface receptors."]
+- FH alleles dissect synthesis, transport and binding [source: PMID:6299582 "The other three mutations specify precursors (100, 120, and 170 kd) that undergo a normal 40 kd increase in molecular weight and reach the surface, but do not bind LDL normally."]
 - Internalization signal FDNPVY is read by AP-2 mu2 (so the clathrin-heavy-chain-binding annotation
-  was modified to AP-2 adaptor complex binding) [PMID:12121421 "The endocytic sorting signal on the
-  low-density lipoprotein receptor for clathrin-mediated internalization is the sequence FDNPVY in the
-  receptor's cytosolic tail."]
-- apoE-containing ligands (beta-VLDL) also bind [PMID:2777800 "This mutant receptor could not bind
-  LDL, but could bind other ligands for the LDL receptor, beta-migrating very low density
-  lipoprotein, and the apolipoprotein E-lipid complex."]
-- Endosomal closed conformation and recycling [PMID:26526611 "In the endosomes, it adopts a closed
-  conformation important for recycling"]
-- Degradation by PCSK9 [PMID:17452316 "As a consequence, the LDLR is rerouted from the endosome to the
-  lysosome where it is degraded."] and by IDOL [PMID:19520913 "an E3 ubiquitin ligase that triggers
-  ubiquitination of the LDLR on its cytoplasmic domain, thereby targeting it for degradation."]
+  was modified to AP-2 adaptor complex binding) [source: PMID:12121421 "The endocytic sorting signal on the low-density lipoprotein receptor for clathrin-mediated internalization is the sequence FDNPVY in the receptor's cytosolic tail."]
+- apoE-containing ligands (beta-VLDL) also bind [source: PMID:2777800 "This mutant receptor could not bind LDL, but could bind other ligands for the LDL receptor, beta-migrating very low density lipoprotein, and the apolipoprotein E-lipid complex."]
+- Endosomal closed conformation and recycling [source: PMID:26526611 "In the endosomes, it adopts a closed conformation important for recycling"]
+- Degradation by PCSK9 [source: PMID:17452316 "As a consequence, the LDLR is rerouted from the endosome to the lysosome where it is degraded."] and by IDOL [source: PMID:19520913 "an E3 ubiquitin ligase that triggers ubiquitination of the LDLR on its cytoplasmic domain, thereby targeting it for degradation."]
 
 ## Curation decisions worth flagging
 

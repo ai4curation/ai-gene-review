@@ -28,8 +28,7 @@ no documented snoRNA-binding or ion-transport role in any of the cited literatur
 deep-research reports, or UniProt (P32447). Removed the erroneous term; kept the
 `GO:0042393 histone binding` replacement suggestion, which is well supported by ASF1's
 defining H3-H4 histone-binding activity documented throughout this review (e.g.
-[PMID:15840725 "Structural basis for the interaction of Asf1 with histone H3 and its
-functional implications."]).
+"Structural basis for the interaction of Asf1 with histone H3 and its functional implications." (PMID:15840725)).
 
 Left open (flagged as non-blocking by review, needs curator judgment rather than a
 mechanical edit): the retained `GO:0042393 histone binding` replacement does not match
@@ -54,8 +53,7 @@ summaries described the WITH/FROM accessions on these IPI rows as CAF-1 subunits
   HIR complex interacts with ASF1 (PubMed:11404324, PubMed:11412995)."
 - `UniProtKB:Q04003` is **SAS4_YEAST / Sas4** (YDR181C), a subunit of the **SAS
   (something-about-silencing) complex**, not Cac1. UniProt records "Interacts with ASF1",
-  consistent with [PMID:11731480 "The silencing complex SAS-I links histone acetylation to
-  the assembly of repressed chromatin by CAF-I and Asf1 in Saccharomyces cerevisiae."] —
+  consistent with "The silencing complex SAS-I links histone acetylation to the assembly of repressed chromatin by CAF-I and Asf1 in Saccharomyces cerevisiae." (PMID:11731480) —
   the paper title names CAF-I, but the accession actually recorded in WITH/FROM is the
   SAS-I subunit.
 

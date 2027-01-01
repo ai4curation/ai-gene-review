@@ -8,9 +8,7 @@ MITOCHONDRIAL), per the UniProt `DR PANTHER` lines of each record, and both desc
 from the PAINT nodes PTN000506393 (metalloendopeptidase activity) and PTN000506394
 (mitochondrial inner membrane; protein quality control), as shown in the WITH/FROM
 of the IBA rows. Yeast Oma1 (P36163, SGD:S000001795) is the founding member
-[PMID:12963738 "we describe the identification of a novel conserved metallopeptidase
-that exerts activities overlapping with the m-AAA protease and was therefore termed
-Oma1"]. No ProtNLM2 output was consulted.
+[source: PMID:12963738 "we describe the identification of a novel conserved metallopeptidase that exerts activities overlapping with the m-AAA protease and was therefore termed Oma1"]. No ProtNLM2 output was consulted.
 
 ### Deep research
 
@@ -22,10 +20,8 @@ the cached primary literature listed below and the curated UniProt record.
 ### Literature read (publications/ cache)
 
 - PMID:20038678 (Ehses 2009, full text). MEFs. OMA1-GFP localises to mitochondria
-  ["OMA1-GFP was exclusively localized to mitochondria and not detected in the ER
-  membrane"]. RNAi of Oma1 stabilises L-OPA1 in AFG3L1/2-deficient MEFs and after
-  CCCP/oligomycin ["these experiments identify OMA1 as the protease responsible for
-  the inducible cleavage of OPA1 at processing site S1"]. OMA1 depletion restores
+  [source: PMID:20038678 "OMA1-GFP was exclusively localized to mitochondria and not detected in the ER membrane"]. RNAi of Oma1 stabilises L-OPA1 in AFG3L1/2-deficient MEFs and after
+  CCCP/oligomycin [source: PMID:20038678 "these experiments identify OMA1 as the protease responsible for the inducible cleavage of OPA1 at processing site S1"]. OMA1 depletion restores
   tubular mitochondria and lamellar cristae in AFG3L1/2-deficient MEFs, i.e. the
   OMA1 activity is what destroys fusion/cristae when m-AAA is absent (epistasis).
 - PMID:22433842 (Quiros 2012, abstract only). Oma1 KO mice: L-OPA1 inactivation

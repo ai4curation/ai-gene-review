@@ -5,8 +5,7 @@
 The review previously carried a reviewer-proposed `NEW` annotation to
 GO:0005737 cytoplasm (NAS). Its only `supported_by` quote was the falcon deep
 research stating the opposite of support:
-["No retrieved source directly determines the **subcellular localization** of
-the mllDE gene product" -- file:METEA/mllDE/mllDE-deep-research-falcon.md].
+[source: file:METEA/mllDE/mllDE-deep-research-falcon.md "No retrieved source directly determines the **subcellular localization** of the mllDE gene product"].
 
 Rechecked for direct sequence evidence before deciding:
 

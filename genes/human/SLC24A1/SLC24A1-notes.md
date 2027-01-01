@@ -6,7 +6,7 @@ recessive CSNB1D; module visual_phototransduction part with GO:0008273).
 ## Synthesis
 
 - NCKX1, the rod outer-segment K+-dependent Na+/Ca2+ exchanger (SLC24 family, CaCA superfamily),
-  exchanges 4 Na+ for 1 Ca2+ + 1 K+ [Reactome:R-HSA-425678 "all able to exchange one Ca2+ and one K+ for four Na+"].
+  exchanges 4 Na+ for 1 Ca2+ + 1 K+ [source: Reactome:R-HSA-425678 "all able to exchange one Ca2+ and one K+ for four Na+"].
 - Human NCKX1 activity measured directly in HEK293 cells (reverse-mode Ca2+ influx, cation
   dependencies) [PMID:26631410, abstract only].
 - Bovine immunohistochemistry: rod NCKX1 only in the outer-segment plasma membrane, not discs,

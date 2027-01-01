@@ -8,18 +8,18 @@ Family: nucleotide-sugar transporter family, SLC35A subfamily (drug/metabolite t
 - **Molecular function.** CMP-sialic acid transporter (CMP-SA-Tr / CST). Multipass Golgi-membrane
   nucleotide-sugar transporter. Functions as an **antiporter** that imports CMP-N-acetylneuraminate
   (CMP-Neu5Ac / CMP-sialic acid) from the cytosol into the Golgi lumen **in exchange for CMP**:
-  [file:human/SLC35A1/SLC35A1-uniprot.txt "Transports CMP-sialic acid from the cytosol into the Golgi apparatus, functioning as an antiporter that exchanges CMP-sialic acid for CMP"].
+  [source: file:human/SLC35A1/SLC35A1-uniprot.txt "Transports CMP-sialic acid from the cytosol into the Golgi apparatus, functioning as an antiporter that exchanges CMP-sialic acid for CMP"].
   UniProt gives the RHEA reaction (RHEA:67724): CMP-N-acetyl-beta-neuraminate(in) + CMP(out) =
   CMP-N-acetyl-beta-neuraminate(out) + CMP(in), with evidence ECO:0000269|PubMed:12682060 and
   ECO:0000269|PubMed:15576474. KM = 60 uM for CMP-N-acetyl-beta-neuraminate (PubMed:12682060).
 - **Secondary substrates.** Can also exchange CMP-sialic acid for AMP and UMP
-  [file:human/SLC35A1/SLC35A1-uniprot.txt "Also able to exchange CMP-sialic acid for AMP and UMP"]
+  [source: file:human/SLC35A1/SLC35A1-uniprot.txt "Also able to exchange CMP-sialic acid for AMP and UMP"]
   and (by similarity to mouse Q61420) mediates transport of CDP-ribitol
-  [file:human/SLC35A1/SLC35A1-uniprot.txt "Also mediates the transport of CDP-ribitol"].
+  [source: file:human/SLC35A1/SLC35A1-uniprot.txt "Also mediates the transport of CDP-ribitol"].
   The CDP-ribitol activity supplies the CDP-ribitol used in matriglycan synthesis on alpha-dystroglycan
   (Reactome R-HSA-9940804 "SLC35A1,4 import CDP-ribitol"; R-HSA-9939291 Matriglycan biosynthesis on DAG1).
 - **Location.** Golgi apparatus membrane; Multi-pass membrane protein
-  [file:human/SLC35A1/SLC35A1-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane"].
+  [source: file:human/SLC35A1/SLC35A1-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane"].
   10 predicted transmembrane helices (FT TRANSMEM records). Golgi localization confirmed experimentally
   by immunofluorescence (PubMed:9644260; PubMed:23873973). The C-terminus is cytosolic
   (PubMed:9644260: "the C-terminus of the human CMP-Sia transporter is exposed to the cytosol on the
@@ -36,13 +36,13 @@ Family: nucleotide-sugar transporter family, SLC35A subfamily (drug/metabolite t
   - First case: PubMed:15576474 (Martinez-Duncker et al. 2005, Blood). Patient lacked sialyl-Lewis-x
     on polymorphonuclear cells; genetic complementation in Lec2 CHO cells showed neither patient
     SLC35A1 allele restored sialylation
-    [PMID:15576474 "No complementation was obtained with either of the 2 patient alleles, whereas full restoration of the sialylated phenotype was obtained in the Lec2 cells transfected with the corresponding human wild-type transcript"].
+    [source: PMID:15576474 "No complementation was obtained with either of the 2 patient alleles, whereas full restoration of the sialylated phenotype was obtained in the Lec2 cells transfected with the corresponding human wild-type transcript"].
     Named "a new type of congenital disorder of glycosylation (CDG) of type IIf affecting the transport
     of CMP-sialic acid into the Golgi apparatus".
   - Second patient / p.Gln101His: PubMed:23873973 (Mohamed et al. 2013, Neurology). Homozygous
     c.303G>C (p.Gln101His) missense; combined N- and O-glycosylation abnormalities, specific reduction
     in sialylation, macrothrombocytopenia, intellectual disability, seizures, ataxia, bleeding diathesis
-    [PMID:23873973 "Functional analysis of mutant SLC35A1 showed normal Golgi localization but 50% reduction in transport activity of CMP-sialic acid in vitro"].
+    [source: PMID:23873973 "Functional analysis of mutant SLC35A1 showed normal Golgi localization but 50% reduction in transport activity of CMP-sialic acid in vitro"].
     Note the variant does NOT mislocalize the protein — it lowers transport activity.
   - Further variants p.Thr156Arg and p.Glu196Lys (PubMed:28856833, Ng et al. 2017; abstract-only,
     not cached) — encephalopathy.

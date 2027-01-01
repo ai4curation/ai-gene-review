@@ -15,10 +15,10 @@ UniProt record.
   without CDP-diacylglycerol; defines type-I (PLD-superfamily, peripheral) vs
   type-II (CDP-alcohol phosphotransferase, integral) PssA. Active state is on
   the inner membrane surface, cytosolic form inactive
-  [PMID:39693441 "the active state of PssA is associated with the inner membrane surface, contributing to PS synthesis, while the cytosolic form is inactive in this synthesis process"].
+  [source: PMID:39693441 "the active state of PssA is associated with the inner membrane surface, contributing to PS synthesis, while the cytosolic form is inactive in this synthesis process"].
 - PMID:179992 (abstract): pss-8 temperature-sensitive mutant; PE drops from 66%
   to 32% of lipid phosphorus at 44 degrees
-  [PMID:179992 "After 3 hours at 44 degrees the level of phosphatidylethanolamine drops from 66 to 32%"].
+  [source: PMID:179992 "After 3 hours at 44 degrees the level of phosphatidylethanolamine drops from 66 to 32%"].
 - PMID:49056 (abstract): replica-printing screen that isolated thermolabile
   phosphatidylserine synthetase mutants.
 - PMID:193099 (abstract): plasmid overproduction and purification to

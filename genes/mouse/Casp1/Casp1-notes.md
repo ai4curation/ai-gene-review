@@ -8,26 +8,18 @@ distinct GO terms; every row carries its own review block, and rows sharing a te
 Caspase-1, the 402-residue inflammatory cysteine protease of peptidase family C14A (originally
 interleukin-1 beta converting enzyme), is the enzymatic core of the inflammasome. The zymogen is an
 N-terminal CARD (1-91) followed by the p20 and p10 catalytic subunits; the active enzyme is a
-heterotetramer of two p20-p10 heterodimers [file:mouse/Casp1/Casp1-uniprot.txt "Heterotetramer that
-consists of two anti-parallel arranged heterodimers, each one formed by a 20 kDa (Caspase-1 subunit
-p20) and a 10 kDa (Caspase-1 subunit p10) subunit"]. Cytosolic sensors — NLRP1b, NLRP3, NAIP-NLRC4,
+heterotetramer of two p20-p10 heterodimers [source: file:mouse/Casp1/Casp1-uniprot.txt "Heterotetramer that consists of two anti-parallel arranged heterodimers, each one formed by a 20 kDa (Caspase-1 subunit p20) and a 10 kDa (Caspase-1 subunit p10) subunit"]. Cytosolic sensors — NLRP1b, NLRP3, NAIP-NLRC4,
 AIM2 and pyrin — assemble with the adaptor ASC (Pycard) into specks that recruit the zymogen through
-CARD-CARD contacts and trigger proximity-induced self-cleavage [PMID:21147462 "Synthesized as a
-proprotein, Caspase-1 undergoes autoproteolysis within multiprotein complexes called inflammasomes."].
-NLRP1 needs no ASC, carrying its own C-terminal CARD [PMID:28263976 "NLRP1 contains a C-terminal CARD
-domain that facilitates direct caspase-1 activation via CARD-CARD interaction"].
+CARD-CARD contacts and trigger proximity-induced self-cleavage [source: PMID:21147462 "Synthesized as a proprotein, Caspase-1 undergoes autoproteolysis within multiprotein complexes called inflammasomes."].
+NLRP1 needs no ASC, carrying its own C-terminal CARD [source: PMID:28263976 "NLRP1 contains a C-terminal CARD domain that facilitates direct caspase-1 activation via CARD-CARD interaction"].
 
 The enzyme requires Asp at P1 with a preferred Tyr-Val-Ala-Asp site
-[file:mouse/Casp1/Casp1-uniprot.txt "Strict requirement for an Asp residue at position P1 and has a
-preferred cleavage sequence of Tyr-Val-Ala-Asp-|-."] and has two principal substrate classes: the
+[source: file:mouse/Casp1/Casp1-uniprot.txt "Strict requirement for an Asp residue at position P1 and has a preferred cleavage sequence of Tyr-Val-Ala-Asp-|-."] and has two principal substrate classes: the
 precursors of interleukin-1 beta and interleukin-18, and gasdermin-D, whose cleavage releases the
-pore-forming N-terminal fragment that executes pyroptosis [PMID:26611636 "GSDMD is a substrate of
-caspase-1 and we showed its cleavage at the predicted site during inflammasome activation and that
-this cleavage was required for pyroptosis and IL-1β secretion."]. Secondary substrates recorded here:
+pore-forming N-terminal fragment that executes pyroptosis [source: PMID:26611636 "GSDMD is a substrate of caspase-1 and we showed its cleavage at the predicted site during inflammasome activation and that this cleavage was required for pyroptosis and IL-1β secretion."]. Secondary substrates recorded here:
 caspase-7 (which activates acid sphingomyelinase and helps reseal gasdermin pores in extruding
 intestinal epithelium), the intracellular decoy receptor IL-1R2 (whose degradation licenses
-pro-IL-1 alpha [PMID:23395675 "activated caspase-1 before necrosis, which degraded and dissociated
-IL-1R2 from pro-IL-1α"]) and CGAS during DNA virus infection.
+pro-IL-1 alpha [source: PMID:23395675 "activated caspase-1 before necrosis, which degraded and dissociated IL-1R2 from pro-IL-1α"]) and CGAS during DNA virus infection.
 
 ## Sources read
 

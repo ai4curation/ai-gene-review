@@ -8,21 +8,21 @@ The protein has a short lumenal N-terminus (residues 1-7), two transmembrane hel
 
 ## V0 complex structure and role of subunit e
 
-UniProt and cryo-EM data confirm: "The proton translocation complex V0 consists of the proton transport subunit a, a ring of proteolipid subunits c9c'', rotary subunit d, subunits e and f, and the accessory subunits ATP6AP1/Ac45 and ATP6AP2/PRR" [file:human/ATP6V0E1/ATP6V0E1-uniprot.txt "The proton translocation complex V0 consists of the proton transport subunit a, a ring of proteolipid subunits c9c'', rotary subunit d, subunits e and f, and the accessory subunits ATP6AP1/Ac45 and ATP6AP2/PRR"]
+UniProt and cryo-EM data confirm: "The proton translocation complex V0 consists of the proton transport subunit a, a ring of proteolipid subunits c9c'', rotary subunit d, subunits e and f, and the accessory subunits ATP6AP1/Ac45 and ATP6AP2/PRR" [source: file:human/ATP6V0E1/ATP6V0E1-uniprot.txt "The proton translocation complex V0 consists of the proton transport subunit a, a ring of proteolipid subunits c9c'', rotary subunit d, subunits e and f, and the accessory subunits ATP6AP1/Ac45 and ATP6AP2/PRR"]
 
-[PMID:33065002 "Vesicular- or vacuolar-type adenosine triphosphatases (V-ATPases) are ATP-driven proton pumps comprised of a cytoplasmic V1 complex for ATP hydrolysis and a membrane-embedded Vo complex for proton transfer."]
+[source: PMID:33065002 "Vesicular- or vacuolar-type adenosine triphosphatases (V-ATPases) are ATP-driven proton pumps comprised of a cytoplasmic V1 complex for ATP hydrolysis and a membrane-embedded Vo complex for proton transfer."]
 
 ## Discovery and characterization
 
 ATP6V0E1 was first described as the M9.2 protein isolated from bovine chromaffin granule V-ATPase. The paper showed it was a novel extremely hydrophobic protein with sequence similarity to Vma21p (yeast).
-[PMID:9556572 "M9.2, a novel extremely hydrophobic 9.2-kDa protein comprising 80 amino acids, was detected in the membrane sector. It shows sequence and structural similarity to Vma21p, a yeast protein required for assembly of vacuolar ATPase."]
+[source: PMID:9556572 "M9.2, a novel extremely hydrophobic 9.2-kDa protein comprising 80 amino acids, was detected in the membrane sector. It shows sequence and structural similarity to Vma21p, a yeast protein required for assembly of vacuolar ATPase."]
 
 Note: the similarity to Vma21p in the original paper may have been incorrect nomenclature — Vma21p in yeast is actually an assembly factor (different from the subunit e), whereas the M9.2 protein is the e subunit itself. The human e1/e2 subunits are distinct from the Vma21p assembly factor.
 
 ## Two paralogs: ATP6V0E1 (e1) and ATP6V0E2 (e2)
 
 Humans have two e subunit paralogs. ATP6V0E1 (e1) is ubiquitously expressed; ATP6V0E2 (e2) is expressed predominantly in kidney and brain.
-[PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain. We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
+[source: PMID:17350184 "in contrast to the ubiquitously expressed gene encoding the e1 subunit (previously called e), this novel gene is expressed in a more restricted tissue distribution, particularly kidney and brain. We show by complementation studies in a yeast strain deficient for the ortholog of this subunit, that either form of the e-subunit is essential for proper proton pump function."]
 
 This establishes: (1) e1 is ubiquitous, (2) both e1 and e2 are essential for V-ATPase function, confirmed by yeast complementation.
 

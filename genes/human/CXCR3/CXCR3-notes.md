@@ -64,14 +64,11 @@ inside the clade under PTN001628461 whose other descendants include CCR1/CCR5/CC
 genes, and the IBA follows mechanically. What does not hold is the ligand class, which diverged
 within that clade, and three independent experiments say so for this gene product:
 
-- [PMID:9064356 "but does not recognize the CXC-chemokines IL-8, GRO alpha, NAP-2, GCP-2. ENA78, PF4,
-  the CC-chemokines MCP-1, MCP-2, MCP-3, MCP-4, MIP-1 alpha, MIP-1 beta. RANTES, 1309, eotaxin, nor
-  lymphotactin"] — the original cloning paper.
-- [PMID:12782716 "CXCR3-B did not react with any of the other 17 chemokines tested, including CCL21"]
+- [source: PMID:9064356 "but does not recognize the CXC-chemokines IL-8, GRO alpha, NAP-2, GCP-2. ENA78, PF4, the CC-chemokines MCP-1, MCP-2, MCP-3, MCP-4, MIP-1 alpha, MIP-1 beta. RANTES, 1309, eotaxin, nor lymphotactin"] — the original cloning paper.
+- [source: PMID:12782716 "CXCR3-B did not react with any of the other 17 chemokines tested, including CCL21"]
   — full text read; the competition panel included CCL1, CCL2, CCL3, CCL4, CCL5, CCL11, CCL17,
   CCL19, CCL21, CCL22 and CCL25.
-- [PMID:10201891 "human CC chemokine 6Ckine is not a ligand for the human or mouse CXC chemokine
-  receptor CXCR3"] — CCL21 is the one CC chemokine seriously proposed as a CXCR3 agonist, and it
+- [source: PMID:10201891 "human CC chemokine 6Ckine is not a ligand for the human or mouse CXC chemokine receptor CXCR3"] — CCL21 is the one CC chemokine seriously proposed as a CXCR3 agonist, and it
   works on mouse but not human CXCR3. UniProt curates this as a CAUTION.
 
 Both IBA rows are therefore REMOVE with a `propagation_review` of root cause PROPAGATION_BAD /
@@ -91,11 +88,9 @@ residue claim.
   staining on infiltrating T cells, and the protein is a seven-pass plasma membrane receptor.
 - `GO:0045944` positive regulation of transcription by RNA Pol II (IDA, isoform 2) is
   MARK_AS_OVER_ANNOTATED: the observation is a p21 mRNA rise several steps downstream of receptor
-  activation [PMID:12782716 "CXCL4 significantly up-regulated p21 mRNA transcription in CXCR3-B
-  transfectants"]; the receptor performs none of the work of transcription.
+  activation [source: PMID:12782716 "CXCL4 significantly up-regulated p21 mRNA transcription in CXCR3-B transfectants"]; the receptor performs none of the work of transcription.
 - `GO:0007155` cell adhesion is MODIFY to `GO:0030155` regulation of cell adhesion: CXCR3 ligands
-  up-regulate integrins and induce adhesion *through* CXCR3 signaling [PMID:10942362 "gamma IP-10 and
-  Mig also induced GM-CSF-stimulated CD34(+) progenitor adhesion and aggregation by means of CXCR3"],
+  up-regulate integrins and induce adhesion *through* CXCR3 signaling [source: PMID:10942362 "gamma IP-10 and Mig also induced GM-CSF-stimulated CD34(+) progenitor adhesion and aggregation by means of CXCR3"],
   which is inside-out regulation, not participation in adhesion.
 - `GO:0002685` regulation of leukocyte migration is MODIFY to `GO:0010818` T cell chemotaxis for the
   same reason in the other direction: the chemoattractant receptor is a participant in chemotaxis,
@@ -105,10 +100,9 @@ residue claim.
   the gene already carries (`GO:0016494`, `GO:0010818`, `GO:0048245`, `GO:0070098`, `GO:0005886`,
   `GO:0019958`), per the "correct but general terms are MODIFY" rule.
 - The calcium rows are split: `GO:0007204` positive regulation of cytosolic calcium is ACCEPTed
-  (directly shown, and lost when R216 is mutated [PMID:16847335 "residue R216 in the second
-  extracellular loop is required for CXCR3-mediated chemotaxis and calcium mobilization"]), while
+  (directly shown, and lost when R216 is mutated [source: PMID:16847335 "residue R216 in the second extracellular loop is required for CXCR3-mediated chemotaxis and calcium mobilization"]), while
   `GO:0019722` calcium-mediated signaling is kept as non-core, because CXCL13 drives CXCR3-dependent
-  chemotaxis without a calcium flux [PMID:11554781 "BCA-1 does not induce a calcium flux"].
+  chemotaxis without a calcium flux [source: PMID:11554781 "BCA-1 does not induce a calcium flux"].
 - The isoform-2 angiostatic rows (`GO:0001937`, `GO:0016525`, `GO:0007189`, `GO:1900119`) stay
   KEEP_AS_NON_CORE. `core_functions` therefore carries one entry, the canonical CXCL9/10/11 receptor
   driving Gi-dependent calcium mobilization and T cell chemotaxis; CXCR3-B biology is described in

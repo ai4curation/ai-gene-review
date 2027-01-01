@@ -20,12 +20,11 @@ Experimental in S. cerevisiae:
 
 - Essential gene; ts allele nip7-1 gives halfmer polysomes, reduced 60S subunits, and
   delayed 27S pre-rRNA processing with reduced 25S rRNA
-  [PMID:9271378 "Delayed processing of 27S pre-rRNA appeared to be the cause of reduced synthesis of 25S rRNA relative to 18S rRNA"].
+  [source: PMID:9271378 "Delayed processing of 27S pre-rRNA appeared to be the cause of reduced synthesis of 25S rRNA relative to 18S rRNA"].
 - Cosediments with free 60S subunits, not 80S/polysomes, so it is a non-ribosomal factor
-  [PMID:9271378 "A fraction of Nip7p cosedimented through sucrose gradients with free 60S ribosomal subunits but not with 80S monosomes or polysomal ribosomes, indicating that it is not a ribosomal protein"].
+  [source: PMID:9271378 "A fraction of Nip7p cosedimented through sucrose gradients with free 60S ribosomal subunits but not with 80S monosomes or polysomal ribosomes, indicating that it is not a ribosomal protein"].
 - Localisation: immunofluorescence throughout cytoplasm and nucleus; GFP fusion mostly nuclear,
-  "most probably in the nucleolus" [PMID:9271378]; GFP-Nip7p nucleolar [PMID:9891085
-  "both green fluorescent protein (GFP)-Nop8p and GFP-Nip7p localized to nucleoli"].
+  "most probably in the nucleolus" [PMID:9271378]; GFP-Nip7p nucleolar [source: PMID:9891085 "both green fluorescent protein (GFP)-Nop8p and GFP-Nip7p localized to nucleoli"].
 - Two-hybrid and co-purification partners Nop8 and the exosome subunit Rrp43 [PMID:9891085].
   These are the basis of all six GO:0005515 rows (PMID:25888478 used them only as two-hybrid
   positive controls).
@@ -35,7 +34,7 @@ Experimental in S. cerevisiae:
 - Nip7 forms a subcomplex with the rRNA m5C methyltransferase Nop2; Nop2 and Nip7 are
   interdependent for entry into pre-60S particles and are needed for stable association of at
   least six other "B-factors" (Rpf2, Tif6, Rlp24, Nog1, Nsa2, Nog2) that drive 27SB pre-rRNA
-  (C2 site) processing [PMID:22735702 "We conclude that Nop2 and Nip7 form a subcomplex and that both are important for association of at least six other B-factors, as well as each other, with nascent ribosomes"].
+  (C2 site) processing [source: PMID:22735702 "We conclude that Nop2 and Nip7 form a subcomplex and that both are important for association of at least six other B-factors, as well as each other, with nascent ribosomes"].
   This is the best evidence that Nip7 does structural work in pre-60S assembly (a recruitment
   scaffold), rather than only being required for it.
 - High-throughput presence in pre-60S particles (PMID:11583614, PMID:17443350, PMID:23212245).

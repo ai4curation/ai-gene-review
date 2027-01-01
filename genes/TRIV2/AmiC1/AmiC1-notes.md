@@ -35,7 +35,7 @@ orthology (ISS) from the characterized Anabaena (Nostoc sp. PCC 7120) AmiC1 (alr
   103690) assigns the tandem amidase paralogs cleanly for Anabaena variabilis (TRIV2, taxon
   240292): AmiC1 = Q3MD48 and AmiC2 = Q3MD47, mirroring the 7120 alr0092/alr0093 arrangement.
   The AmiC1 forward hit to 7120 AmiC1 (A0ACD7S1M0, alr0092) is reciprocal (forward E = 0).
-  [file:modules/septal_junction/RESULTS.md: "the tandem amidases AmiC2 Q3MD47 / AmiC1 Q3MD48"]
+  [source: file:modules/septal_junction/RESULTS.md "the tandem amidases AmiC2 Q3MD47 / AmiC1 Q3MD48"]
 - Because paralog assignment for these broadly-conserved amidase domains cannot be made from a
   single forward best hit alone, RBH was used specifically to disambiguate AmiC1 from AmiC2;
   the assignment is reciprocal in both directions.
@@ -43,20 +43,10 @@ orthology (ISS) from the characterized Anabaena (Nostoc sp. PCC 7120) AmiC1 (alr
 ## Basis for ISS transfer from Anabaena (Nostoc sp. PCC 7120) AmiC1
 The characterized reference protein is Anabaena AmiC1 (alr0092, A0ACD7S1M0). Its documented
 functions are transferred to this A. variabilis ortholog with ISS evidence:
-- Autolysin / amidase activity: [PMID:22821973 "cell lysis could be observed as a result of the
-  autolysin activity of AmiC1"]; family biochemistry [PMID:22821973 "Murein hydrolases degrade
-  specifically the bacterial murein sacculus by cleaving defined bonds in the peptidoglycan."].
-- Septal localization: [PMID:22821973 "the amidase AmiC1 is present mainly in the septum of
-  freshly dividing cells"]; [PMID:28929086 "both amidases, AmiC1 and AmiC2, localized to the
-  septa of young vegetative cells and to the septal and polar neck areas connecting heterocysts
-  with vegetative cells"].
-- Septal PG remodeling / nanopore array: [PMID:28929086 "the amiC1 mutants SR477 and FQ1633
-  showed 47 and 52% of the count of nanopores, respectively"].
-- Cell-cell communication / heterocyst development: [PMID:22821973 "The amiC1 (alr0092) mutant
-  was not able to differentiate heterocysts or to grow diazotrophically"]; [PMID:22821973 "We
-  suggest that AmiC1 processes the newly synthesized septum to allow the formation of structures
-  for cell-cell communication."]; [PMID:28929086 "A mutant of amiC1 (alr0092) was unable to form
-  heterocysts and lost intercellular communication"].
+- Autolysin / amidase activity: [source: PMID:22821973 "cell lysis could be observed as a result of the autolysin activity of AmiC1"]; family biochemistry [source: PMID:22821973 "Murein hydrolases degrade specifically the bacterial murein sacculus by cleaving defined bonds in the peptidoglycan."].
+- Septal localization: [source: PMID:22821973 "the amidase AmiC1 is present mainly in the septum of freshly dividing cells"]; [source: PMID:28929086 "both amidases, AmiC1 and AmiC2, localized to the septa of young vegetative cells and to the septal and polar neck areas connecting heterocysts with vegetative cells"].
+- Septal PG remodeling / nanopore array: [source: PMID:28929086 "the amiC1 mutants SR477 and FQ1633 showed 47 and 52% of the count of nanopores, respectively"].
+- Cell-cell communication / heterocyst development: [source: PMID:22821973 "The amiC1 (alr0092) mutant was not able to differentiate heterocysts or to grow diazotrophically"]; [source: PMID:22821973 "We suggest that AmiC1 processes the newly synthesized septum to allow the formation of structures for cell-cell communication."]; [source: PMID:28929086 "A mutant of amiC1 (alr0092) was unable to form heterocysts and lost intercellular communication"].
 
 ## IMPORTANT: distinguish this gene (AmiC1 / Q3MD48) from AmiC2 (Q3MD47)
 - The direct experimental characterization of an AmiC amidase in Nostoc punctiforme is of AmiC2

@@ -83,13 +83,13 @@ the synteny evidence alone would not establish it.
 - **Rate.** Against gar, 115 changes are unique to tp53bp2a and 124 to tp53bp2b (not significant).
 - **The ancestral p53 interface is kept.** In human ASPP2 the ankyrin repeats and SH3 domain are
   the p53-binding module:
-  [PMID:8875926 "The crystal structure of the p53 core domain bound to the 53BP2 protein, which contains an SH3 (Src homology 3) domain and four ankyrin repeats, revealed that (i) the SH3 domain binds the L3 loop of p53 in a manner distinct from that of previously characterized SH3-polyproline peptide complexes, and (ii) an ankyrin repeat, which forms an L-shaped structure consisting of a beta hairpin and two alpha helices, binds the L2 loop of p53."]
+  [source: PMID:8875926 "The crystal structure of the p53 core domain bound to the 53BP2 protein, which contains an SH3 (Src homology 3) domain and four ankyrin repeats, revealed that (i) the SH3 domain binds the L3 loop of p53 in a manner distinct from that of previously characterized SH3-polyproline peptide complexes, and (ii) an ankyrin repeat, which forms an L-shaped structure consisting of a beta hairpin and two alpha helices, binds the L2 loop of p53."]
   No one has tested whether either zebrafish protein binds Tp53.
 - **Side-by-side functional test.** Both proteins bind Irs-1 and need the same domains for their
   growth effect:
-  [PMID:24362258 "Zebrafish Aspp2a and Aspp2b physically bound with Irs-1, and the growth inhibitory effects of ASPP2/Aspp2 depend on the presence of their ankyrin repeats and SH3 domains."]
+  [source: PMID:24362258 "Zebrafish Aspp2a and Aspp2b physically bound with Irs-1, and the growth inhibitory effects of ASPP2/Aspp2 depend on the presence of their ankyrin repeats and SH3 domains."]
   Human ASPP2 behaves the same way in fish, which suggests the ancestral protein had this activity:
-  [PMID:24362258 "Human ASPP2 had similar effects on body growth in zebrafish embryos."]
+  [source: PMID:24362258 "Human ASPP2 had similar effects on body growth in zebrafish embryos."]
 
 **Does each copy keep the ancestral molecular function?** As far as it has been tested, yes: both
 keep the Irs-1/Akt activity, and both keep the ankyrin-SH3 module that binds p53 in mammals.
@@ -124,9 +124,9 @@ morpholinos.
 **Both copies (PMID:24362258, abstract only)**
 
 - Growth without a change in developmental rate:
-  [PMID:24362258 "Here, we show that zebrafish Aspp2a and Aspp2b negatively regulate embryonic growth without affecting developmental rate."]
+  [source: PMID:24362258 "Here, we show that zebrafish Aspp2a and Aspp2b negatively regulate embryonic growth without affecting developmental rate."]
 - Akt signaling, with epistasis:
-  [PMID:24362258 "Aspp2a and 2b inhibit Akt signaling. This inhibition was reversed by coinjection of myr-Akt1, a constitutively active form of Akt1."]
+  [source: PMID:24362258 "Aspp2a and 2b inhibit Akt signaling. This inhibition was reversed by coinjection of myr-Akt1, a constitutively active form of Akt1."]
 - ZFIN/GOA carry IMP annotations for each copy from this paper, which suggests each knockdown was
   scored on its own. I cannot see from the abstract whether single knockdowns gave the same effect
   as a double knockdown, or whether the paralog was upregulated.
@@ -137,7 +137,7 @@ morpholinos.
   screen. Its per-gene results are in a supplementary table that is not in the cache; GOA records
   an IMP "cilium movement" and an IDA "cytoplasm" from it. The screen's general conclusion about
   such genes is:
-  [PMID:25139857 "Therefore, it is likely that most of the FIGs encode novel membrane, cytoplasmic or nuclear regulators of cilia formation and function."]
+  [source: PMID:25139857 "Therefore, it is likely that most of the FIGs encode novel membrane, cytoplasmic or nuclear regulators of cilia formation and function."]
   No ciliary role is known for ASPP2 elsewhere, tp53bp2a was not tested, and the result rests on
   one morpholino. I left the cilium row UNDECIDED.
 

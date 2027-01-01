@@ -13,23 +13,18 @@ table `interpro/panther/PTHR30258/PTHR30258-paint.tsv`.
   cytoplasmic motor of the machine. UniProt: "Belongs to the GSP E family"; NCBIfam TIGR02533
   (type_II_gspE), Pfam PF00437 T2SSE, PANTHER PTHR30258.
 - It was identified with the other xcp genes and recognised as a PilB homologue with a canonical
-  nucleotide-binding site [PMID:1588814 "two other proteins, XcpR and XcpS, show similarity to
-  the PilB and PilC proteins required for fimbriae assembly"]. UniProt records a Walker A motif
+  nucleotide-binding site [source: PMID:1588814 "two other proteins, XcpR and XcpS, show similarity to the PilB and PilC proteins required for fimbriae assembly"]. UniProt records a Walker A motif
   (`FT:BINDING 263..270`) and four further ATP/metal-binding residues.
 - Serine substitution of the conserved Walker A glycine abolishes exoprotein secretion, and
   overexpression of the mutant protein is dominant-negative, causing periplasmic accumulation of
-  normally secreted enzymes [PMID:8102361 "Bacteria expressing mutant XcpR or PilB were unable to
-  secrete exotoxin A or assemble pili, respectively."]. UniProt `CC:DISRUPTION PHENOTYPE`:
+  normally secreted enzymes [source: PMID:8102361 "Bacteria expressing mutant XcpR or PilB were unable to secrete exotoxin A or assemble pili, respectively."]. UniProt `CC:DISRUPTION PHENOTYPE`:
   "Mutants show complete loss of extracellular exotoxin A secretion."
 - XcpR dimerises through an 85-residue N-terminal region and that dimerisation is required for
-  secretion [PMID:9426126 "the data presented in this paper suggest that the XcpR protein
-  dimerizes via its N-terminus"].
+  secretion [source: PMID:9426126 "the data presented in this paper suggest that the XcpR protein dimerizes via its N-terminus"].
 - It has no hydrophobic anchor of its own and reaches the cytoplasmic (inner) membrane only via
-  XcpY/GspL [PMID:9882649 "In a wild-type P. aeruginosa strain, XcpR was found associated with the
-  cytoplasmic membrane. This association depends on the presence of the XcpY protein"].
+  XcpY/GspL [source: PMID:9882649 "In a wild-type P. aeruginosa strain, XcpR was found associated with the cytoplasmic membrane. This association depends on the presence of the XcpY protein"].
 - Co-purification with His-tagged XcpZ isolated an XcpRSYZ inner-membrane platform subcomplex
-  [PMID:16168578 "This subcomplex was also found to interact with XcpR and XcpS to form a XcpRSYZ
-  complex which was isolated under native conditions."].
+  [source: PMID:16168578 "This subcomplex was also found to interact with XcpR and XcpS to form a XcpRSYZ complex which was isolated under native conditions."].
 - UniProt assigns EC 7.4.2.8 with `ECO:0000305|PubMed:8102361`, i.e. the catalytic activity is a
   curator inference from the Walker-site genetics, not a measured ATPase rate for XcpR itself. A
   Zn(2+) cofactor is asserted only by similarity (`ECO:0000250|UniProtKB:P37093`).

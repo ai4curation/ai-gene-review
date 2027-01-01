@@ -14,8 +14,7 @@
   formaldehyde + glycine + H2O2; RHEA:13313). The heterotetramer's
   physiological reaction with tetrahydrofolate (EC 1.5.3.24, RHEA:70455) gives
   5,10-methylenetetrahydrofolate and suppresses formaldehyde release
-  [PMID:9185627 "only the heterotetrameric sarcosine oxidases can use
-  tetrahydrofolates as substrates"]. All GO:0008115 rows (EXP and IEA) are
+  [source: PMID:9185627 "only the heterotetrameric sarcosine oxidases can use tetrahydrofolates as substrates"]. All GO:0008115 rows (EXP and IEA) are
   therefore KEEP_AS_NON_CORE in all four subunit reviews, and the core function
   uses proposed_molecular_function "sarcosine oxidase
   (5,10-methylenetetrahydrofolate-forming) activity" (same proposed_name as the

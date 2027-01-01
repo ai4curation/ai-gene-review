@@ -13,30 +13,22 @@ publications).
 ## Function
 
 - Ligates completed undecaprenyl-PP-linked O antigen (both B-band OSA and A-band CPA) to lipid
-  A-core at the periplasmic face [PMID:15838026 "The completed chains are covalently attached to
-  lipid A core by the O-antigen ligase, WaaL"; "waaL is required for the attachment of O-antigen
-  repeat units to the core"].
-- In vitro ligation with purified WaaL [PMID:17697256 "the development of an in vitro O-antigen
-  ligase assay"]. That paper proposed ATP-dependence, later refuted: ligation needs no ATP or
+  A-core at the periplasmic face [source: PMID:15838026 "The completed chains are covalently attached to lipid A core by the O-antigen ligase, WaaL"] [source: PMID:15838026 "waaL is required for the attachment of O-antigen repeat units to the core"].
+- In vitro ligation with purified WaaL [source: PMID:17697256 "the development of an in vitro O-antigen ligase assay"]. That paper proposed ATP-dependence, later refuted: ligation needs no ATP or
   Mg2+, and WaaL does not hydrolyse ATP; WaaL behaves like a metal-independent inverting
-  glycosyltransferase [PMID:21983211 "E. coli and Pseudomonas aeruginosa WaaL proteins cannot
-  catalyze ATP hydrolysis in vitro"; "share features of metal ion-independent inverting
-  glycosyltransferases"]. PMID:30047569 confirmed this for P. aeruginosa WaaL per UniProt.
+  glycosyltransferase [source: PMID:21983211 "E. coli and Pseudomonas aeruginosa WaaL proteins cannot catalyze ATP hydrolysis in vitro"] [source: PMID:21983211 "share features of metal ion-independent inverting glycosyltransferases"]. PMID:30047569 confirmed this for P. aeruginosa WaaL per UniProt.
 - GO:0008754 O-antigen ligase activity is defined by the transfer reaction and is_a
   glycosyltransferase activity; GO:0016874 ligase activity (EC 6) requires energy from NTP
   hydrolysis, which WaaL does not use, despite its name.
-- Topology: GFP and PhoA-LacZ fusions [PMID:20824106 "Protein orientation in the inner membrane was
-  confirmed via C-terminal fusion to green fluorescent protein"]; PEG-Mal labeling of intact
-  protein [PMID:30047569 "both ligases share similar membrane topology"].
+- Topology: GFP and PhoA-LacZ fusions [source: PMID:20824106 "Protein orientation in the inner membrane was confirmed via C-terminal fusion to green fluorescent protein"]; PEG-Mal labeling of intact
+  protein [source: PMID:30047569 "both ligases share similar membrane topology"].
 
 ## Motility and pili
 
 - PMID:15838026 reported the waaL mutation "drastically affected the swimming and twitching
   motilities". This is a pleiotropic consequence of O-antigen-less (rough) LPS / cell-envelope
   defects; WaaL acts in the periplasmic leaflet on LPS and has no known role in pilus or flagellum
-  assembly. In PA14 and PAK, waaL deletion did not abolish swimming [PMID:29059582 "ΔwaaL mutation
-  in P. aeruginosa did not abrogate swimming motility nor ability of the bacteria to form
-  biofilms"]. Annotations to pilus assembly, flagellum assembly and the two motility processes are
+  assembly. In PA14 and PAK, waaL deletion did not abolish swimming [source: PMID:29059582 "ΔwaaL mutation in P. aeruginosa did not abrogate swimming motility nor ability of the bacteria to form biofilms"]. Annotations to pilus assembly, flagellum assembly and the two motility processes are
   indirect phenotypes.
 - Audit 2026-10-29: the full text of PMID:15838026 (PMC1082828, PMC HTML) was read. Its pilus,
   flagellum and motility data are all mutant phenotypes (TEM counts of piliated/flagellated cells,

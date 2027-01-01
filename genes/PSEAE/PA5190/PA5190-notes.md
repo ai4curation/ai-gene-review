@@ -9,11 +9,11 @@ ACCEPT the term.
 PMID:25085734 (Green, La Flamme & Ackerley 2014) tested five *P. aeruginosa* quinone
 oxidoreductases:
 
-`[PMID:25085734 "the Pseudomonas aeruginosa orthologs of five quinone oxidoreductases--MdaB, ChrR, WrbA, NfsB, and NQO1--were tested for"]`
+[source: PMID:25085734 "the Pseudomonas aeruginosa orthologs of five quinone oxidoreductases--MdaB, ChrR, WrbA, NfsB, and NQO1--were tested for"]
 
 and measured the activity directly:
 
-`[PMID:25085734 "each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation"]`
+[source: PMID:25085734 "each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation"]
 
 The abstract gives names, not locus tags. The four merged siblings account for four of the
 five by their own descriptions: `PA0949` is the WrbA ortholog, `PA1204` the ChrR-type

@@ -12,12 +12,12 @@ abstract-only (no PMC copy).
 
 - Flavodoxin_2 fold (PF02525), PTHR10204:SF34 (NQO1-like subfamily name).
 - Quinone reductase activity of the purified P. aeruginosa orthologs
-  [PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."];
+  [source: PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."];
   overexpression gave no H2O2 protection except for WrbA and MdaB in a katA mutant
-  [PMID:25085734 "in a katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB orthologs grew significantly better than the empty plasmid control"].
-- PA4975 is named as an NQO [PMID:24915188 "Recent data have shown that PA0949, PA1204, PA2580 and PA4975, have NAD(P)H quinone oxidoreductase activities [75]."]
-  and is NQO2-like [PMID:24915188 "PA4975 is unusual in bacteria in that it shows significant sequence similarity to the human enzyme NQO2 (61% similarity)."].
-- Genomic context [PMID:17416670 "As shown in Table 2 , the contiguous PA4981-to-PA4975 genes were coordinately induced to a high level by l -arginine in the argR mutant."].
+  [source: PMID:25085734 "in a katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB orthologs grew significantly better than the empty plasmid control"].
+- PA4975 is named as an NQO [source: PMID:24915188 "Recent data have shown that PA0949, PA1204, PA2580 and PA4975, have NAD(P)H quinone oxidoreductase activities [75]."]
+  and is NQO2-like [source: PMID:24915188 "PA4975 is unusual in bacteria in that it shows significant sequence similarity to the human enzyme NQO2 (61% similarity)."].
+- Genomic context [source: PMID:17416670 "As shown in Table 2 , the contiguous PA4981-to-PA4975 genes were coordinately induced to a high level by l -arginine in the argR mutant."].
 
 ### Decisions
 

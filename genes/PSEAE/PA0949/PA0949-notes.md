@@ -6,22 +6,15 @@ No gene name in UniProt; folder and gene_symbol use the locus tag.
 ## Literature (no deep-research provider available; own reading)
 
 - Green et al. 2014 (abstract only, no PMC): five P. aeruginosa quinone
-  reductases, including WrbA, purified and assayed. [PMID:25085734 "In in vitro
-  assays, each enzyme was shown to reduce quinone substrates with only minimal
-  semiquinone formation."] Over-expression gave no H2O2 protection in wild type
-  [PMID:25085734 "However, when each was individually over-expressed in P.
-  aeruginosa no overt H2O2-protective phenotype was observed."], only in a katA
+  reductases, including WrbA, purified and assayed. [source: PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."] Over-expression gave no H2O2 protection in wild type
+  [source: PMID:25085734 "However, when each was individually over-expressed in P. aeruginosa no overt H2O2-protective phenotype was observed."], only in a katA
   mutant or in P. putida.
 - Patridge & Ferry 2006 (full text, PMC1482846): E. coli and A. fulgidus WrbA are
   NQOs; WrbA family = type IV NQO. P. aeruginosa appears only as a solved
-  structure [PMID:16672604 "The presence of this fold has recently been confirmed
-  in the published crystal structures of the Deinococcus radiodurans and
-  Pseudomonas aeruginosa WrbA homologues"]. The PseudoCAP IDA of GO:0016655 to
+  structure [source: PMID:16672604 "The presence of this fold has recently been confirmed in the published crystal structures of the Deinococcus radiodurans and Pseudomonas aeruginosa WrbA homologues"]. The PseudoCAP IDA of GO:0016655 to
   PA0949 citing this paper is therefore a wrong-reference row (CONFIRMED).
 - Gorman & Shapiro 2005 (full text, PMC2253248): crystal structures of P.
-  aeruginosa WrbA with FMN, homotetramer [PMID:16322580 "each WrbA protein forms a
-  homotetramer with 222 symmetry, unique among flavodoxin-like proteins, in which
-  each protomer binds one flavin mononucleotide cofactor molecule."].
+  aeruginosa WrbA with FMN, homotetramer [source: PMID:16322580 "each WrbA protein forms a homotetramer with 222 symmetry, unique among flavodoxin-like proteins, in which each protomer binds one flavin mononucleotide cofactor molecule."].
 - PubMed MCP search returned API errors on 2026-11-05; PMC id conversion showed no
   full text for PMID:25085734.
 

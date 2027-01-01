@@ -28,10 +28,10 @@ duplication node Osteoglossocephalai. The PANTHER table's EXOC3L4 call is not su
   hindbrain and pharyngeal arches from prim-5 to protruding-mouth (in situ), whole embryo (RT-PCR).
   The paper calls the gene "sec6"; the assignment to exoc3l2b is ZFIN's curation (the probe
   sequence is in the paper's supplementary primer table, which I have not seen).
-  [PMID:20463035 "Surprisingly, we found that rab3c, rab12, rab11fip2 and sec6 were all highly enriched in premigratory NC cells at 12 hpf, the same stage at which we performed the microarray and first detected the Ovo1 morphant phenotype ( Fig. 5B-E )."]
-  [PMID:20463035 "At earlier stages, expression of all four genes was ubiquitous throughout the embryo but later became enriched in the NC at 12 hpf and in the dorsal hindbrain and pharyngeal arches at 24-72 hpf (data not shown)."]
+  [source: PMID:20463035 "Surprisingly, we found that rab3c, rab12, rab11fip2 and sec6 were all highly enriched in premigratory NC cells at 12 hpf, the same stage at which we performed the microarray and first detected the Ovo1 morphant phenotype ( Fig. 5B-E )."]
+  [source: PMID:20463035 "At earlier stages, expression of all four genes was ubiquitous throughout the embryo but later became enriched in the NC at 12 hpf and in the dorsal hindbrain and pharyngeal arches at 24-72 hpf (data not shown)."]
   "sec6" was up-regulated in Ovo1 morphants (microarray, qPCR) and after dnTcf3 induction:
-  [PMID:20463035 "Interestingly, we also found significant upregulation of rab3c, rab11fip2 and sec6 in embryos overexpressing the dnTcf3 transgene when compared with wild-type controls ( Fig. 5F )."]
+  [source: PMID:20463035 "Interestingly, we also found significant upregulation of rab3c, rab11fip2 and sec6 in embryos overexpressing the dnTcf3 transgene when compared with wild-type controls ( Fig. 5F )."]
   Overexpression phenocopy was shown for rab11fip2, not for sec6.
 - No mutant, morphant or protein-level study of exoc3l2b.
 
@@ -39,7 +39,7 @@ duplication node Osteoglossocephalai. The PANTHER table's EXOC3L4 call is not su
 
 See exoc3l2a notes (PMID:21566143, PMID:36362885, PMID:30327448, PMID:30086153). Of note for the
 pair: mouse Exoc3l2 is expressed both in endothelium and in probable cranial neural crest
-[PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."].
+[source: PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."].
 
 ## Own analyses
 

@@ -11,8 +11,7 @@ quiP (shared node PTN002151232; node-level record kept in `genes/PSEAE/pvdQ/pvdQ
 
 - PMID:21372094 (Wahjudi et al. 2011), abstract only. Purified PA0305 is processed into alpha
   and beta subunits with the catalytic serine at the beta N-terminus, and degrades AHLs
-  [PMID:21372094 "Using a biosensor assay, PA0305his was shown to degrade AHLs with acyl side
-  chains ranging in length from 6 to 14 carbons."], with kinetics for C8-HSL and 3-oxo-C12-HSL;
+  [source: PMID:21372094 "Using a biosensor assay, PA0305his was shown to degrade AHLs with acyl side chains ranging in length from 6 to 14 carbons."], with kinetics for C8-HSL and 3-oxo-C12-HSL;
   the authors name it HacB.
 - PMID:16461666 (Huang et al. 2006, full text): a PA0305 transposon mutant grew normally on
   C10-HSL, so PA0305 is not the acylase for AHL growth; in that study's E. coli expression the

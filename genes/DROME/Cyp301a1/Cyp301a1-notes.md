@@ -8,8 +8,7 @@
 - Decisions:
   - Monooxygenase / GO:0016705: ACCEPT at the family level. Could be refined to GO:0016713
     (reduced iron-sulfur protein donor; adrenodoxin, as for mitochondrial P450s) but there is no
-    biochemistry and the conserved Tyr in the heme motif [PMID:22574182 "Cyp301A1 in all insect species
-    analysed has a Tyr (Y) instead of the highly conserved Phe (F)"] makes atypical chemistry possible,
+    biochemistry and the conserved Tyr in the heme motif [source: PMID:22574182 "Cyp301A1 in all insect species analysed has a Tyr (Y) instead of the highly conserved Phe (F)"] makes atypical chemistry possible,
     so left as a suggested question.
   - Heme / iron binding: KEEP_AS_NON_CORE (cofactor binding; iron is heme iron).
   - Mitochondrial membrane: ACCEPT (predicted transit peptide + mitochondrial clan membership;

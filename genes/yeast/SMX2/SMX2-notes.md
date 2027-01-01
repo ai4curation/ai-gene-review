@@ -25,12 +25,8 @@ cached primary literature below.
 ### What is experimentally established in S. cerevisiae
 
 - Sm ring subunit. Seven essential Sm proteins (B, D1, D2, D3, E, F, G) form the snRNP
-  core; one copy of each per snRNP [PMID:11302706 "there is only a single copy of each
-  Sm protein in the spliceosomal snRNP core domain"].
-- Direct SmE partner. Two-hybrid and GST pulldown [PMID:9528767 "We observed
-  interactions between SmB and SmD3, SmE and SmF, and SmE and SmG. For these
-  interactions, a direct biochemical assay confirmed the validity of the results
-  obtained in vivo."]. This is the F-E-G subassembly.
+  core; one copy of each per snRNP [source: PMID:11302706 "there is only a single copy of each Sm protein in the spliceosomal snRNP core domain"].
+- Direct SmE partner. Two-hybrid and GST pulldown [source: PMID:9528767 "We observed interactions between SmB and SmD3, SmE and SmF, and SmE and SmG. For these interactions, a direct biochemical assay confirmed the validity of the results obtained in vivo."]. This is the F-E-G subassembly.
 - Physical presence in snRNPs: U1 and U2 (mass spectrometry of purified snRNPs,
   PMID:9012791: "identified as the yeast homologs of the human Sm proteins D1, D2, D3,
   E, F, and G"; U2 core preparation "identical to the Sm proteins of the yeast U1

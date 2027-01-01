@@ -7,13 +7,8 @@ the PubMed MCP).
 ## Function
 
 - Core subunit of the Tat translocon; TatBC receptor recognises twin-arginine
-  signal peptides [file:PSEAE/tatC/tatC-uniprot.txt "Part of the twin-arginine
-  translocation (Tat) system that transports large folded proteins containing a
-  characteristic twin-arginine motif in their signal peptide across membranes.
-  Together with TatB, TatC is part of a receptor directly interacting with Tat
-  signal peptides"].
-- Tat pathway required for PvdN export and pyoverdine [PMID:16621825 "export is Tat
-  dependent"; "no Pvd was produced"].
+  signal peptides [source: file:PSEAE/tatC/tatC-uniprot.txt "Part of the twin-arginine translocation (Tat) system that transports large folded proteins containing a characteristic twin-arginine motif in their signal peptide across membranes. Together with TatB, TatC is part of a receptor directly interacting with Tat signal peptides"].
+- Tat pathway required for PvdN export and pyoverdine [source: PMID:16621825 "export is Tat dependent"] [source: PMID:16621825 "no Pvd was produced"].
 
 ## PseudoCAP IBA-seed assessment
 

@@ -29,14 +29,10 @@ PMID:25085430, PMID:26888284, PMID:25628632).
 ### What is experimentally established in Arabidopsis (for later transfer)
 
 - PP2A A-subunit identity and scaffolding: RCN1 complements yeast tpd3-1
-  [PMID:8641277 "The RCN1 gene rescues the rcn1 mutant phenotype and also complements the
-  temperature-sensitive phenotype of the Saccharomyces cerevisiae PP2A-A mutation, tpd3-1."].
+  [source: PMID:8641277 "The RCN1 gene rescues the rcn1 mutant phenotype and also complements the temperature-sensitive phenotype of the Saccharomyces cerevisiae PP2A-A mutation, tpd3-1."].
   Interactions with C (PP2A-5), B' and B''/TON2 subunits.
-- Positive regulator of PP2A activity in vivo [PMID:10607292 "PP2A activity is decreased in
-  extracts from rcn1 mutant seedlings, and this decrease is not due to a reduction in catalytic
-  subunit expression."]. RCN1 is the dominant A isoform (PMID:14973165).
-- Nucleus and cytosol [PMID:22404109 "the PP2A A-subunits A1, A2 and A3 all reside in both the
-  nucleus and cytosol of the cell"], with developmentally regulated nuclear entry and membrane
+- Positive regulator of PP2A activity in vivo [source: PMID:10607292 "PP2A activity is decreased in extracts from rcn1 mutant seedlings, and this decrease is not due to a reduction in catalytic subunit expression."]. RCN1 is the dominant A isoform (PMID:14973165).
+- Nucleus and cytosol [source: PMID:22404109 "the PP2A A-subunits A1, A2 and A3 all reside in both the nucleus and cytosol of the cell"], with developmentally regulated nuclear entry and membrane
   association (PMID:18162590).
 - Genetic (rcn1) process roles: regulation of polar auxin transport and PIN1 internalization
   (PMID:11449059, PMID:26888284), positive regulation of early ABA signalling and ABA-induced stomatal

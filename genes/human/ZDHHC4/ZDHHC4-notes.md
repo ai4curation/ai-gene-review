@@ -11,19 +11,10 @@ for the manual review.
 
 - ZDHHC4 is a multi-pass DHHC S-acyltransferase with ER, Golgi and plasma
   membrane pools. ER residence is constrained by a C-terminal KXX signal
-  [PMID:21926431, "we have identified and characterized lysine-based sorting
-  signals that determine the restricted localization of DHHC4 and DHHC6 to ER
-  membranes"].
+  [source: PMID:21926431 "we have identified and characterized lysine-based sorting signals that determine the restricted localization of DHHC4 and DHHC6 to ER membranes"].
 - ZDHHC4 catalyzes protein-cysteine S-palmitoylation on several substrates:
-  DRD2 [PMID:26535572, "D2Rs in which C443 was deleted showed significantly
-  reduced palmitoylation levels, plasma membrane expression, and protein
-  stability"], CD36 [PMID:30605677, "DHHC4 and DHHC5 function at different
-  subcellular localizations to control the palmitoylation, plasma membrane
-  localization, and fatty acid uptake activity of the scavenger receptor CD36"],
-  GSK3B in glioblastoma stem cells [PMID:35606353, "GSK3β can be
-  palmitoylated by ZDHHC4"], and MAVS [PMID:38016475, "CPT1A recruits the
-  endoplasmic reticulum-localized ZDHHC4 to catalyze MAVS
-  Cys79-palmitoylation"].
+  DRD2 [source: PMID:26535572 "D2Rs in which C443 was deleted showed significantly reduced palmitoylation levels, plasma membrane expression, and protein stability"], CD36 [source: PMID:30605677 "DHHC4 and DHHC5 function at different subcellular localizations to control the palmitoylation, plasma membrane localization, and fatty acid uptake activity of the scavenger receptor CD36"],
+  GSK3B in glioblastoma stem cells [source: PMID:35606353 "GSK3β can be palmitoylated by ZDHHC4"], and MAVS [source: PMID:38016475 "CPT1A recruits the endoplasmic reticulum-localized ZDHHC4 to catalyze MAVS Cys79-palmitoylation"].
 - The two high-throughput HuRI `GO:0005515` rows from PMID:32296183 should be
   removed under the protein-binding policy. They record reported interactome
   edges, not an informative ZDHHC4 molecular function.

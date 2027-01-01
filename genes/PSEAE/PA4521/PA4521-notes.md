@@ -13,25 +13,16 @@
 - Langaee et al. 1998 (PMID:9835532; abstract only, PMC full text not
   retrievable): cloned and characterised P. aeruginosa ampD and ampE as an
   operon; the only functional result in the abstract is for ampD
-  [PMID:9835532 "These genes are transcribed in the same orientation and form an
-  operon."; "The ampD product transcomplemented Escherichia coli ampD mutants to
-  wild-type beta-lactamase expression."]. No ampE mutant or ampE-specific
+  [source: PMID:9835532 "These genes are transcribed in the same orientation and form an operon."] [source: PMID:9835532 "The ampD product transcomplemented Escherichia coli ampD mutants to wild-type beta-lactamase expression."]. No ampE mutant or ampE-specific
   phenotype is mentioned in the abstract.
 - P. aeruginosa clinical isolates (Juan et al. 2005; abstract): some ampD
   mutants were complemented only by ampDE, and the authors infer an indirect
-  role for AmpE [PMID:16251318 "our findings suggest that for certain types of
-  mutations, AmpE plays an indirect role in resistance"].
+  role for AmpE [source: PMID:16251318 "our findings suggest that for certain types of mutations, AmpE plays an indirect role in resistance"].
 - E. coli/Enterobacter AmpE: the two 1989 papers disagree. Honoré et al.:
   AmpE is a cytoplasmic membrane protein needed for induction
-  [PMID:2607970 "loss of AmpE results in a total block in induction, despite
-  the presence of the activator, AmpR."]; they also note E. coli lacks ampR
-  [PMID:2607970 "although Escherichia coli has lost its ampR gene it has
-  retained the second regulatory locus and that this comprises the
-  bicistronic ampDE operon"]. Lindquist et al.: AmpE is an integral membrane
-  protein but not needed for induction [PMID:2691840 "Since neither AmpD nor
-  AmpE are needed for beta-lactam induction and since these proteins could not
-  be covalently labelled by benzylpenicillin, they are not thought to act as
-  beta-lactam-binding sensory transducers."].
+  [source: PMID:2607970 "loss of AmpE results in a total block in induction, despite the presence of the activator, AmpR."]; they also note E. coli lacks ampR
+  [source: PMID:2607970 "although Escherichia coli has lost its ampR gene it has retained the second regulatory locus and that this comprises the bicistronic ampDE operon"]. Lindquist et al.: AmpE is an integral membrane
+  protein but not needed for induction [source: PMID:2691840 "Since neither AmpD nor AmpE are needed for beta-lactam induction and since these proteins could not be covalently labelled by benzylpenicillin, they are not thought to act as beta-lactam-binding sensory transducers."].
 
 ## Participation test
 

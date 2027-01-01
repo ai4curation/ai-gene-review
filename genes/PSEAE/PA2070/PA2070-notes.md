@@ -2,9 +2,9 @@
 
 ## Literature
 
-- Uncharacterised TonB-dependent receptor (UniProt unreviewed, PE 3). Domain content from UniProt: TonB-dependent receptor plug and beta-barrel domains [file:PSEAE/PA2070/PA2070-uniprot.txt "PF00593; TonB_dep_Rec_b-barrel; 1."].
+- Uncharacterised TonB-dependent receptor (UniProt unreviewed, PE 3). Domain content from UniProt: TonB-dependent receptor plug and beta-barrel domains [source: file:PSEAE/PA2070/PA2070-uniprot.txt "PF00593; TonB_dep_Rec_b-barrel; 1."].
 - No STN domain; signal peptide 1-28 (SignalP). PANTHER subfamily PTHR47234:SF2.
-- PseudoCAP cites Llamas et al. 2008 for an IDA outer-membrane annotation [PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]. Abstract only (not in PMC; WebSearch found no open full text). The abstract does not name PA2070, so it was not possible to check whether it was among the proteins detected in outer membranes or was found only by microarray.
+- PseudoCAP cites Llamas et al. 2008 for an IDA outer-membrane annotation [source: PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"]. Abstract only (not in PMC; WebSearch found no open full text). The abstract does not name PA2070, so it was not possible to check whether it was among the proteins detected in outer membranes or was found only by microarray.
 
 Search: PubMed metadata and cached abstract of PMID:18086184; WebSearch for the paper with the four locus tags (no full text, no other papers on PA2070 found); UniProt record. No other literature on this protein was found.
 

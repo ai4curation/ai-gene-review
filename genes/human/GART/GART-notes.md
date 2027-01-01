@@ -11,14 +11,14 @@ Single polypeptide carrying three consecutive de novo IMP biosynthesis activitie
 
 - **Phosphoribosylamine--glycine ligase / GAR synthetase (GARS)** — EC 6.3.4.13, GO:0004637.
   N-terminal ATP-grasp domain. PRA + glycine + ATP -> GAR + ADP + Pi (RHEA:17453). Step 2 of de novo pathway.
-  [UniProt: "The N-terminal ATP-grasp domain carries the phosphoribosylamine--glycine ligase activity."]
+  [source: file:human/GART/GART-uniprot.txt "The N-terminal ATP-grasp domain carries the phosphoribosylamine--glycine ligase activity."] (UniProt)
 - **Phosphoribosylglycinamide formyltransferase / GAR transformylase (GART, GAR Tfase)** — EC 2.1.2.2,
   GO:0004644. C-terminal GART domain. GAR + 10-formyl-THF -> FGAR + THF (RHEA:15053). Step 3; folate-dependent.
   Only activity with EXP (ECO:0000269) support from crystal-structure/kinetics papers.
-  [UniProt: "The C-terminal GART domain carries the phosphoribosylglycinamide formyltransferase activity."]
+  [source: file:human/GART/GART-uniprot.txt "The C-terminal GART domain carries the phosphoribosylglycinamide formyltransferase activity."] (UniProt)
 - **Phosphoribosylformylglycinamidine cyclo-ligase / AIR synthetase (AIRS)** — EC 6.3.3.1, GO:0004641.
   Central AIRS domain. FGAM + ATP -> AIR + ADP + Pi (RHEA:23032). Step 5.
-  [UniProt: "The central AIRS domain carries the phosphoribosylformylglycinamidine cyclo-ligase activity."]
+  [source: file:human/GART/GART-uniprot.txt "The central AIRS domain carries the phosphoribosylformylglycinamidine cyclo-ligase activity."] (UniProt)
 
 Cofactor: binds 1 Mg2+ or Mn2+ per subunit (PROSITE PRU00409). ATP-binding (ATP-grasp). Homodimer
 (PMID:20631005). Cytosolic; the de novo purine pathway enzymes form a transient "purinosome" that can

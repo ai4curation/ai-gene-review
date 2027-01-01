@@ -13,7 +13,7 @@ Key point for this review: VSV (a non-segmented negative-strand / Mononegavirale
 
 Experimental support for this reaction on VSV L specifically:
 
-- [PMID:26602696 "We performed site-directed mutagenesis of the L protein of vesicular stomatitis virus (VSV, a prototypic NNS RNA virus) to examine participation of these motifs in mRNA capping."] — identifies the PRNTase active-site motifs (A–E) in VSV L and shows they are required for the covalent L–pRNA intermediate "but not for the GTPase activity that generates GDP (pRNA acceptor)".
+- [source: PMID:26602696 "We performed site-directed mutagenesis of the L protein of vesicular stomatitis virus (VSV, a prototypic NNS RNA virus) to examine participation of these motifs in mRNA capping."] — identifies the PRNTase active-site motifs (A–E) in VSV L and shows they are required for the covalent L–pRNA intermediate "but not for the GTPase activity that generates GDP (pRNA acceptor)".
 - [PMID:28053102] — "5'-Phospho-RNA Acceptor Specificity of GDP Polyribonucleotidyltransferase of Vesicular Stomatitis Virus in mRNA Capping" (Ogino & Ogino 2017); gives KM=0.031 uM for the GDP PRNTase (from the UniProt BIOPHYSICOCHEMICAL PROPERTIES block).
 - [PMID:18003731] — conserved motif V in region V of the L proteins of NNS RNA viruses "essential for mRNA capping".
 

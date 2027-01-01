@@ -17,7 +17,7 @@
   anchored on ESK1/TBL29 (UniProtKB:Q9LY46, Ser216/Asp462/His465 plus the oxyanion-hole
   Arg219): all four poplar XGOATs retain all four positions. By contrast TBL38 and its
   Brassicaceae clade carry Leu at the Arg position, and TBL38 is a cell-wall acetylesterase
-  rather than a Golgi acetyltransferase [PMID:38665206 "TBL38 displays pectin acetylesterase activity"].
+  rather than a Golgi acetyltransferase [source: PMID:38665206 "TBL38 displays pectin acetylesterase activity"].
 - Substrate: the GOA `GO:1990538 xylan O-acetyltransferase activity` IDA row names the wrong
   polysaccharide. PMID:30083810 assays xyloglucan throughout and UniProt's own FUNCTION line
   says so, so the row is MODIFYed to the parent GO:0016413 and a `WRONG_TERM` source defect

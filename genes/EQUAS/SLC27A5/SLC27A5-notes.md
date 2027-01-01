@@ -12,9 +12,9 @@ DONKEY40 cohort review. Unreviewed TrEMBL entry, 700 aa, "long-chain-fatty-acid-
 - 81.30% identity to human over 690 aligned residues, full human coverage; 10-residue N-terminal extension [file:EQUAS/SLC27A5/SLC27A5-bioinformatics/RESULTS.md].
 
 ## Biology
-- Cholate:CoA ligase [PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"].
-- Activates chenodeoxycholate, deoxycholate, lithocholate and THCA; main role in recycling C24 bile acids [PMID:11980911 "We hypothesize that the primary function of homolog 2 is in the reactivation and recycling of C24 bile acids"].
-- LC/VLC acyl-CoA synthetase; ER-associated [PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"; "the protein was associated with the endoplasmic reticulum but not with"].
+- Cholate:CoA ligase [source: PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"].
+- Activates chenodeoxycholate, deoxycholate, lithocholate and THCA; main role in recycling C24 bile acids [source: PMID:11980911 "We hypothesize that the primary function of homolog 2 is in the reactivation and recycling of C24 bile acids"].
+- LC/VLC acyl-CoA synthetase; ER-associated [source: PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"] [source: PMID:10479480 "the protein was associated with the endoplasmic reticulum but not with"].
 - Hepatic fatty acid uptake, by similarity to mouse [human UniProt].
 
 ## Decisions
@@ -36,8 +36,8 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research-falco
 - PAINT (PTHR43107-paint.tsv): GO:0008206 IBD at PTN008678717 (seeds SLC27A2 and SLC27A5); GO:0005324, GO:0004467, GO:0001676, GO:0044539, GO:0005886 IBD at root PTN001945407; GO:0005789 at PTN001186241 (seed includes Q9Y2P5). NOT (IRD) transporter/import only in the SLC27A3 clade (PTN008678715). The donkey TreeGrafter rows (PTN009166993) are consistent with these.
 
 ### New literature (mouse ortholog, same subfamily)
-- Doege 2006 [PMID:16618416 "localized to the basal plasma membrane of hepatocytes, congruent with a role in LCFA uptake from the circulation"; "FATP5 deletion significantly reduced LCFA uptake by hepatocytes isolated from FATP5 knockout animals"].
-- Hubbard 2006 [PMID:16618417 "the majority of gallbladder bile acids was unconjugated, and only a small percentage was conjugated"; "suggesting a specific requirement for FATP5 in reconjugation of bile acids during the enterohepatic recirculation"]. Obesity resistance is a downstream phenotype and is not used.
+- Doege 2006 [source: PMID:16618416 "localized to the basal plasma membrane of hepatocytes, congruent with a role in LCFA uptake from the circulation"] [source: PMID:16618416 "FATP5 deletion significantly reduced LCFA uptake by hepatocytes isolated from FATP5 knockout animals"].
+- Hubbard 2006 [source: PMID:16618417 "the majority of gallbladder bile acids was unconjugated, and only a small percentage was conjugated"] [source: PMID:16618417 "suggesting a specific requirement for FATP5 in reconjugation of bile acids during the enterohepatic recirculation"]. Obesity resistance is a downstream phenotype and is not used.
 
 ### Changes from the earlier review
 - GO:0008206 bile acid metabolic process: ACCEPT -> MODIFY to GO:0002152 bile acid conjugation (is_a GO:0008206; GO definition comment names cholate-CoA ligase activity as the first step, so SLC27A5 performs a step of the process). Comparator: only BAAT carries GO:0002152 in the repo GOA files; raised as a suggested question. Core function process updated accordingly.

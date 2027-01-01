@@ -6,8 +6,7 @@ paralog dsbB1 (genes/PSEAE/dsbB1); both reviews make the same calls.
 
 ## Naming caution
 
-Arts et al. 2013 worked in PA14: [PMID:24327342 "PaDsbB1 [PA14_07000] and
-PaDsbB2 [PA14_69400]"]. UniProt PA14 entries Q02TM7 (PA14_07000) and Q02EA7
+Arts et al. 2013 worked in PA14: [source: PMID:24327342 "PaDsbB1 [PA14_07000] and PaDsbB2 [PA14_69400]"]. UniProt PA14 entries Q02TM7 (PA14_07000) and Q02EA7
 (PA14_69400) are identical in sequence to PAO1 P57701 (PA0538, UniProt
 "dsbB2") and P21482 (PA5256, UniProt "dsbB1") respectively (full sequences
 compared, 2026-11-05). So this gene (PA0538) is the paper's PaDsbB1 (PA14_07000). Both paralogs
@@ -17,14 +16,8 @@ raised as a suggested question.
 ## Literature (no deep-research provider; own reading, 2026-11-05)
 
 - Arts et al. 2013 (full text, PMC3870256): either DsbB keeps DsbA1 oxidised
-  [PMID:24327342 "These results indicate that both PaDsbB1 and PaDsbB2 control
-  the redox state of PaDsbA1 and that both proteins are able to compensate for
-  each other."]; in vitro reconstitution with decylubiquinone [PMID:24327342
-  "We calculated a Km of 8.1 µM PaDsbA1 for PaDsbB1 and 9.0 µM for
-  PaDsbB2."]; the double mutant loses pilus, flagellum and exoprotein folding
-  and virulence, complemented by either gene [PMID:24327342 "the double
-  PadsbB1B2 mutant being complemented by expression of either individual
-  PadsbB1 or PadsbB2 gene"].
+  [source: PMID:24327342 "These results indicate that both PaDsbB1 and PaDsbB2 control the redox state of PaDsbA1 and that both proteins are able to compensate for each other."]; in vitro reconstitution with decylubiquinone [source: PMID:24327342 "We calculated a Km of 8.1 µM PaDsbA1 for PaDsbB1 and 9.0 µM for PaDsbB2."]; the double mutant loses pilus, flagellum and exoprotein folding
+  and virulence, complemented by either gene [source: PMID:24327342 "the double PadsbB1B2 mutant being complemented by expression of either individual PadsbB1 or PadsbB2 gene"].
 - E. coli DsbB (P0A6M2), the node's GO:0015035 seed: GO:0015035 IMP
   PMID:8430071, GO:0016672 IDA PMID:10428033 (EcoCyc; QuickGO 2026-11-05).
 - Comparator for protein folding: E. coli DsbC (P0AEG6) carries GO:0006457 by

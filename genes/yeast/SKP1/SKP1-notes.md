@@ -14,51 +14,51 @@ N-terminal BTB/POZ-like region binds a cullin (or, in CBF3, contacts Cep3). Ever
 follows from which partner it is holding.
 
 1. **SCF adaptor.** Cloned as a cdc4 suppressor; defined the F-box
-   [PMID:8706131 "directly binds Skp2p, cyclin F, and Cdc4p through a novel structural motif called the F-box"].
+   [source: PMID:8706131 "directly binds Skp2p, cyclin F, and Cdc4p through a novel structural motif called the F-box"].
    Required for Sic1/Cln/Clb5 proteolysis
-   [PMID:8706131 "SKP1 is required for ubiquitin-mediated proteolysis of Cin2p, Clb5p, and the Cdk inhibitor Sic1p"].
+   [source: PMID:8706131 "SKP1 is required for ubiquitin-mediated proteolysis of Cin2p, Clb5p, and the Cdk inhibitor Sic1p"].
    Bridges Cdc53 to receptors
-   [PMID:9499404 "Skp1 bridges Cdc53 to three different F-box proteins, Cdc4, Met30, and Grr1"];
+   [source: PMID:9499404 "Skp1 bridges Cdc53 to three different F-box proteins, Cdc4, Met30, and Grr1"];
    the Met30 F-box is necessary and sufficient
-   [PMID:9499404 "The F-box of Met30 was both necessary and sufficient for interaction of Met30 with Skp1"],
+   [source: PMID:9499404 "The F-box of Met30 was both necessary and sufficient for interaction of Met30 with Skp1"],
    confirmed by mapping to residues 180-225
-   [PMID:14660673 "The Met30p F-box motif, residues 180-225, is necessary and sufficient to bind Skp1p"].
+   [source: PMID:14660673 "The Met30p F-box motif, residues 180-225, is necessary and sufficient to bind Skp1p"].
    Reconstituted SCF(Cdc4) ubiquitinates phospho-Sic1
-   [PMID:9346239 "SCFCdc4p subunits, E1 enzyme, the E2 enzyme Cdc34p, and ubiquitin are sufficient to reconstitute ubiquitination of Cdk-phosphorylated Sic1p"],
+   [source: PMID:9346239 "SCFCdc4p subunits, E1 enzyme, the E2 enzyme Cdc34p, and ubiquitin are sufficient to reconstitute ubiquitination of Cdk-phosphorylated Sic1p"],
    and thirteen SCFs were built on Skp1/Cdc53
-   [PMID:14747994 "We have reconstituted and purified 1 known and 12 novel yeast SCF complexes"].
+   [source: PMID:14747994 "We have reconstituted and purified 1 known and 12 novel yeast SCF complexes"].
    Allele map used throughout: skp1-11 (G160E/R167K) loses F-box binding, skp1-12 (L8G) loses Cdc53 binding
-   [PMID:19942853 "skp1-12 carries a single mutation (L8G) that disrupts binding to Cdc53"].
+   [source: PMID:19942853 "skp1-12 carries a single mutation (L8G) that disrupts binding to Cdc53"].
    Phospho-S162 weakens Met30 binding
-   [PMID:22817900 "the phosphorylation of S162 acts as a reversible switch for Met30 affinity"].
+   [source: PMID:22817900 "the phosphorylation of S162 acts as a reversible switch for Met30 affinity"].
 2. **CBF3 subunit (Cbf3d).** Fourth subunit, equal stoichiometry with Ctf13
-   [PMID:8706132 "indicating equal stoichiometry of these two proteins in the CBF3 complex"];
+   [source: PMID:8706132 "indicating equal stoichiometry of these two proteins in the CBF3 complex"];
    identified independently by reconstitution
-   [PMID:8670864 "The 29 kDa protein was shown to be a fourth component of CBF3 and therefore was named Cbf3d"].
+   [source: PMID:8670864 "The 29 kDa protein was shown to be a fourth component of CBF3 and therefore was named Cbf3d"].
    Skp1-Ctf13 heterodimer
-   [PMID:10352012 "p23(Skp1) and p58(Ctf13) form a heterodimer, and p64(Cep3) and p110(Ndc10) form homodimers"].
+   [source: PMID:10352012 "p23(Skp1) and p58(Ctf13) form a heterodimer, and p64(Cep3) and p110(Ndc10) form homodimers"].
    Activation needs Hsp90, not phosphorylation
-   [PMID:12084919 "Instead, the formation of active Ctf13p/Skp1p requires Hsp90."];
+   [source: PMID:12084919 "Instead, the formation of active Ctf13p/Skp1p requires Hsp90."];
    Skp1-Sgt1 acts at the rate-limiting step
-   [PMID:15090617 "Skp1p and Sgt1p contribute to a final, rate-limiting step in assembly, the binding of the core CBF3 subunit Ctf13p to Ndc10p"].
+   [source: PMID:15090617 "Skp1p and Sgt1p contribute to a final, rate-limiting step in assembly, the binding of the core CBF3 subunit Ctf13p to Ndc10p"].
    skp1-4 has missegregation and a 2C/short-spindle arrest
-   [PMID:8706132 "skp1-4 mutants arrest predominantly as large budded cells with a G2 DNA content and short mitotic spindle, consistent with a role in kinetochore function"];
+   [source: PMID:8706132 "skp1-4 mutants arrest predominantly as large budded cells with a G2 DNA content and short mitotic spindle, consistent with a role in kinetochore function"];
    skp1-3 arrests in G1
-   [PMID:8706132 "skp1-3 mutants, however, arrest predominantly as multiply budded cells with a G1 DNA content"].
+   [source: PMID:8706132 "skp1-3 mutants, however, arrest predominantly as multiply budded cells with a G1 DNA content"].
 3. **RAVE subunit.** Rav1-Rav2-Skp1
-   [PMID:11283612 "Rav1, Rav2 and Skp1 form a complex that we have named 'regulator of the (H+)-ATPase of the vacuolar and endosomal membranes' (RAVE)"];
+   [source: PMID:11283612 "Rav1, Rav2 and Skp1 form a complex that we have named 'regulator of the (H+)-ATPase of the vacuolar and endosomal membranes' (RAVE)"];
    essential for V-ATPase assembly, with Skp1 binding constitutive
-   [PMID:11844802 "Skp1p recruitment to the RAVE complex does not appear to provide a signal for V-ATPase assembly"].
+   [source: PMID:11844802 "Skp1p recruitment to the RAVE complex does not appear to provide a signal for V-ATPase assembly"].
 4. **Localisation.** Nucleus + cytoplasm by functional GFP
-   [PMID:11080155 "The core SCF subunits Cdc53, Hrt1 and Skp1 were distributed in the nucleus and the cytoplasm, whereas the F-box protein Cdc4 was exclusively nuclear"];
+   [source: PMID:11080155 "The core SCF subunits Cdc53, Hrt1 and Skp1 were distributed in the nucleus and the cytoplasm, whereas the F-box protein Cdc4 was exclusively nuclear"];
    mostly cytoplasmic on fractionation
-   [PMID:10352012 "p23Skp1 partitioned mostly to the cytoplasmic fraction"];
+   [source: PMID:10352012 "p23Skp1 partitioned mostly to the cytoplasmic fraction"];
    at origins by ChIP as SCF(Dia2)
-   [PMID:16421250 "both Skp1 and Cdc53 coprecipitated with ARS305 and ARS603 DNA in a cross-linker dependent manner"].
+   [source: PMID:16421250 "both Skp1 and Cdc53 coprecipitated with ARS305 and ARS603 DNA in a cross-linker dependent manner"].
 5. **Neddylation.** Rub1-Cdc53 absent in skp1 alleles
-   [PMID:9531531 "only the 92-kD isoform was observed in skp1-3, skp1-4, and skp1-12 strains"];
+   [source: PMID:9531531 "only the 92-kD isoform was observed in skp1-3, skp1-4, and skp1-12 strains"];
    explained later by Lag2 eviction
-   [PMID:19942853 "Skp1 is required to trigger Lag2 dissociation from cullins in vivo , which is a prerequisite for subsequent cullin neddylation"].
+   [source: PMID:19942853 "Skp1 is required to trigger Lag2 dissociation from cullins in vivo , which is a prerequisite for subsequent cullin neddylation"].
 
 ### Decisions and why
 
@@ -79,7 +79,7 @@ Action counts: ACCEPT 41, MODIFY 42, REMOVE 70, KEEP_AS_NON_CORE 16, MARK_AS_OVE
     kinetochore-assembly rows carry the biology).
   - Bub1 (Kitagawa 2003) -> MODIFY to GO:0007094 mitotic spindle assembly checkpoint signaling,
     because the paper's claim is functional
-    [PMID:12769845 "The Skp1's interaction with Bub1 is required for the mitotic delay induced by kinetochore tension defects"];
+    [source: PMID:12769845 "The Skp1's interaction with Bub1 is required for the mitotic delay induced by kinetochore tension defects"];
     flagged in suggested_questions since SGD did not add a checkpoint term.
 * **G2/M transition (3 rows) -> KEEP_AS_NON_CORE**, matching CDC4/CDC53: a 2C short-spindle arrest
   is a metaphase-like block of undefined mechanism (kinetochore vs Sic1-independent SCF).
@@ -90,11 +90,11 @@ Action counts: ACCEPT 41, MODIFY 42, REMOVE 70, KEEP_AS_NON_CORE 16, MARK_AS_OVE
   permissively (evicts Lag2) but the E1/E2/Dcn1 do the chemistry.
 * **DNA replication origin binding -> MARK_AS_OVER_ANNOTATED** (same as CDC53): ChIP records SCF(Dia2)
   location, not a binding activity; Dia2 is the origin-binding subunit
-  [PMID:16421250 "We propose that Dia2 is an origin-binding protein that plays a role in regulating DNA replication."].
+  [source: PMID:16421250 "We propose that Dia2 is an origin-binding protein that plays a role in regulating DNA replication."].
 * **Chromosome, telomeric region IEA -> REMOVE**: inter-ontology propagation from a NAS process row; no
   Skp1 evidence at telomeres.
 * **Intra-S checkpoint NAS -> MODIFY to GO:1904290** (direction inverted; Dia2 mediates recovery
-  [PMID:23172854 "Dia2 is required for robust deactivation of the Rad53 checkpoint kinase"]).
+  [source: PMID:23172854 "Dia2 is required for robust deactivation of the Rad53 checkpoint kinase"]).
 * **Regulation of mitotic cell cycle NAS -> MODIFY to GO:0000082**; protein-containing complex assembly
   IDA -> MODIFY to GO:0051382 (generic parents of already-annotated specific terms).
 * **Receptor-specific SCF outputs** (GAL1/Mig2, mitochondrial fusion, Sir4 silencing x2, endomembrane) ->

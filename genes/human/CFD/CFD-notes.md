@@ -10,11 +10,8 @@ triad His66/Asp114/Ser208 in precursor numbering) secreted mainly by adipocytes.
 but self-inhibited conformation and has one natural substrate, factor B in the C3bB (or C3(H2O)B)
 pro-convertase. Factor D binds the open form of C3bB through an exosite 25 Å from its catalytic centre;
 the substrate displaces the self-inhibitory loop and factor D cleaves the Arg234-Lys235 bond of factor B,
-giving C3bBb [PMID:21205667 "Factor D specifically binds the open conformation of factor B through a site
-distant from the catalytic center and is activated by the substrate, which displaces factor D's
-self-inhibitory loop."]. The pro-form is activated by removal of a five-residue activation peptide by the
-MASP-3 isoform of MASP1 [file:human/CFD/CFD-uniprot.txt "CFD is activated by the removal of 5 residues at
-the N-terminus, named activation peptide, by the MASP-3 isoform of MASP1."].
+giving C3bBb [source: PMID:21205667 "Factor D specifically binds the open conformation of factor B through a site distant from the catalytic center and is activated by the substrate, which displaces factor D's self-inhibitory loop."]. The pro-form is activated by removal of a five-residue activation peptide by the
+MASP-3 isoform of MASP1 [source: file:human/CFD/CFD-uniprot.txt "CFD is activated by the removal of 5 residues at the N-terminus, named activation peptide, by the MASP-3 isoform of MASP1."].
 
 ## Sources read
 

@@ -18,43 +18,30 @@ Two things are live for NINJ1 in 2025-2026:
 
 Founding forward-genetic identification, and the key phenotype - cells still die, but they
 do not disintegrate:
-[PMID:33472215 "Ninj1-/- macrophages exhibited impaired PMR in response to diverse inducers
-of pyroptotic, necrotic and apoptotic cell death, and were unable to release numerous
-intracellular proteins including HMGB1 (a known DAMP) and LDH (a standard measure of PMR)."]
-and [PMID:33472215 "Ninj1-/- macrophages died, but with a distinctive and persistent
-ballooned morphology, attributable to defective disintegration of bubble-like herniations."].
+[source: PMID:33472215 "Ninj1-/- macrophages exhibited impaired PMR in response to diverse inducers of pyroptotic, necrotic and apoptotic cell death, and were unable to release numerous intracellular proteins including HMGB1 (a known DAMP) and LDH (a standard measure of PMR)."]
+and [source: PMID:33472215 "Ninj1-/- macrophages died, but with a distinctive and persistent ballooned morphology, attributable to defective disintegration of bubble-like herniations."].
 
-Mechanism from the same paper: [PMID:33472215 "Mechanistically, NINJ1 used an
-evolutionarily conserved extracellular domain for oligomerization and subsequent PMR."].
+Mechanism from the same paper: [source: PMID:33472215 "Mechanistically, NINJ1 used an evolutionarily conserved extracellular domain for oligomerization and subsequent PMR."].
 
 Oligomerisation is the activation step, not a by-product. An antibody that blocks it blocks
-rupture: [PMID:37196676 "Here we describe an anti-NINJ1 monoclonal antibody that
-specifically targets mouse NINJ1 and blocks oligomerization of NINJ1, preventing PMR."].
+rupture: [source: PMID:37196676 "Here we describe an anti-NINJ1 monoclonal antibody that specifically targets mouse NINJ1 and blocks oligomerization of NINJ1, preventing PMR."].
 And glycine, the classical 30-year-old cytoprotectant, turns out to act at this step:
-[PMID:36468682 "Next, we show that glycine prevents NINJ1 clustering by either direct or
-indirect mechanisms."].
+[source: PMID:36468682 "Next, we show that glycine prevents NINJ1 clustering by either direct or indirect mechanisms."].
 
 ## The mechanistic dispute: disks vs pores
 
 Degen et al. resolved the filament and the amphipathic-helix insertion mechanism:
-[PMID:37198476 "A cryo-electron microscopy structure of NINJ1 filaments shows a tightly
-packed fence-like array of transmembrane α-helices."] and
-[PMID:37198476 "Our data thus suggest that, during lytic cell death, the extracellular
-α-helices of NINJ1 insert into the plasma membrane to polymerize NINJ1 monomers into
-amphipathic filaments that rupture the plasma membrane."].
+[source: PMID:37198476 "A cryo-electron microscopy structure of NINJ1 filaments shows a tightly packed fence-like array of transmembrane α-helices."] and
+[source: PMID:37198476 "Our data thus suggest that, during lytic cell death, the extracellular α-helices of NINJ1 insert into the plasma membrane to polymerize NINJ1 monomers into amphipathic filaments that rupture the plasma membrane."].
 
 The Wu lab reading is that the rings excise and shed membrane disks - explicitly *not*
 a pore mechanism:
-[PMID:38614101 "This structural observation suggests that NINJ1 can form membrane disks,
-consistent with membrane fragmentation by recombinant NINJ1."] and
-[PMID:38614101 "Therefore, NINJ1-mediated membrane disk formation is different from
-gasdermin-mediated pore formation, resulting in membrane loss and plasma membrane rupture."].
+[source: PMID:38614101 "This structural observation suggests that NINJ1 can form membrane disks, consistent with membrane fragmentation by recombinant NINJ1."] and
+[source: PMID:38614101 "Therefore, NINJ1-mediated membrane disk formation is different from gasdermin-mediated pore formation, resulting in membrane loss and plasma membrane rupture."].
 
 The Dai lab agrees on solubilisation but keeps pores on the table, and explains why the
 paralog NINJ2 cannot do this at all:
-[PMID:39667936 "This structural feature and other evidence point to a PMR mechanism by which
-NINJ1 filaments wrap around and solubilize membrane fragments and, less frequently, form
-pores in the plasma membrane."].
+[source: PMID:39667936 "This structural feature and other evidence point to a PMR mechanism by which NINJ1 filaments wrap around and solubilize membrane fragments and, less frequently, form pores in the plasma membrane."].
 
 **Curation consequence:** the disagreement is about *how* the activity is executed, not about
 whether it exists. Every model is an instance of `GO:0140912 membrane destabilizing activity`
@@ -71,17 +58,12 @@ rests on it**.
 ## NINJ1 is not pyroptosis-specific
 
 The single activity is used by many death programs. Ferroptosis, and crucially only at the
-terminal step: [PMID:38396301 "We report that NINJ1 oligomerizes during ferroptosis, and that
-Ninj1-deficiency protects macrophages and fibroblasts from ferroptosis-associated PMR."] plus
-[PMID:38396301 "Mechanistically, we find that NINJ1 is dispensable for the initial steps of
-ferroptosis, such as lipid peroxidation, channel-mediated calcium influx, and cell swelling."].
+terminal step: [source: PMID:38396301 "We report that NINJ1 oligomerizes during ferroptosis, and that Ninj1-deficiency protects macrophages and fibroblasts from ferroptosis-associated PMR."] plus
+[source: PMID:38396301 "Mechanistically, we find that NINJ1 is dispensable for the initial steps of ferroptosis, such as lipid peroxidation, channel-mediated calcium influx, and cell swelling."].
 
 And in 2026, with no known death program engaged at all:
-[PMID:42270656 "In glucose-starved macrophages, NINJ1 ruptures membranes independently of
-known cell death programs."] and
-[PMID:42270656 "We show that glucose starvation induced by major fungal pathogens Candida
-albicans and Candida auris causes macrophage lysis by activating NINJ1, the executioner of
-membrane rupture during cell death."].
+[source: PMID:42270656 "In glucose-starved macrophages, NINJ1 ruptures membranes independently of known cell death programs."] and
+[source: PMID:42270656 "We show that glucose starvation induced by major fungal pathogens Candida albicans and Candida auris causes macrophage lysis by activating NINJ1, the executioner of membrane rupture during cell death."].
 
 So `GO:0141201 pyroptotic cell death`, `GO:0097300 programmed necrotic cell death` and
 `GO:0097707 ferroptosis` are all ACCEPTed, but each `reason` says explicitly that they are
@@ -90,28 +72,21 @@ So `GO:0141201 pyroptotic cell death`, `GO:0097300 programmed necrotic cell deat
 ## The adhesion question: core or historical?
 
 The 1996-97 characterisation is real experimental work, not a naming accident:
-[PMID:9261151 "Aggregation assays were used to demonstrate that ninjurin-mediated adhesion
-requires divalent cations and is an energy-dependent process."] and
-[PMID:9261151 "The critical domain for ninjurin-mediated homophilic adhesion was localized to
-an 11-residue region (between Pro26 and Asn37) by mutagenesis and by employing synthetic
-oligopeptides as competitive inhibitors of ninjurin-mediated adhesion."].
+[source: PMID:9261151 "Aggregation assays were used to demonstrate that ninjurin-mediated adhesion requires divalent cations and is an energy-dependent process."] and
+[source: PMID:9261151 "The critical domain for ninjurin-mediated homophilic adhesion was localized to an 11-residue region (between Pro26 and Asn37) by mutagenesis and by employing synthetic oligopeptides as competitive inhibitors of ninjurin-mediated adhesion."].
 
 The motif is still a live handle - a peptide from it binds endogenous NINJ1:
-[PMID:33028854 "Importantly, a pull-down assay revealed a direct binding between exogenously
-delivered N-NAM and endogenous Ninj1 and it is N-terminal adhesion motif dependent."].
+[source: PMID:33028854 "Importantly, a pull-down assay revealed a direct binding between exogenously delivered N-NAM and endogenous Ninj1 and it is N-terminal adhesion motif dependent."].
 
 And the adhesion activity has a clean cell-biological readout in humans:
-[PMID:22162058 "Moreover, Ninjurin-1 neutralization specifically abrogated the adhesion and
-migration of human monocytes across BBB-ECs, without affecting lymphocyte recruitment."].
+[source: PMID:22162058 "Moreover, Ninjurin-1 neutralization specifically abrogated the adhesion and migration of human monocytes across BBB-ECs, without affecting lymphocyte recruitment."].
 
 The decisive 2026 argument against calling it purely historical is that NINJ1 demonstrably
 does non-lytic work:
-[PMID:42481508 "Ninj1 deficiency reduced HSPC, neutrophil and erythrocyte numbers, whereas
-PMR-deficient Ninj1 mutants demonstrated that this function is independent of PMR."].
+[source: PMID:42481508 "Ninj1 deficiency reduced HSPC, neutrophil and erythrocyte numbers, whereas PMR-deficient Ninj1 mutants demonstrated that this function is independent of PMR."].
 
 **But be honest about the gap.** That paper attributes the HSPC function to WNT, not to
-adhesion: [PMID:42481508 "Mechanistically, Ninj1 and Ninj2 cooperatively promoted early HSPC
-amplification through canonical WNT signaling."]. It does not test the adhesion motif. So the
+adhesion: [source: PMID:42481508 "Mechanistically, Ninj1 and Ninj2 cooperatively promoted early HSPC amplification through canonical WNT signaling."]. It does not test the adhesion motif. So the
 existence of a PMR-independent function is established; its identity with the adhesion
 activity is *not*.
 
@@ -126,9 +101,7 @@ child, since what was shown is homophilic binding between cells, not adhesion to
 ## Other calls
 
 - `GO:0001530 lipopolysaccharide binding` (IDA, PMID:26677008) → **KEEP_AS_NON_CORE**, not
-  removed. The result is genuine - [PMID:26677008 "Notably, pull-down assays using lysates
-  from HEK293T cells transfected with human or mouse Ninjurin1 and biotinylated LPS
-  (LPS-biotin) showed that LPS directly bound Ninjurin1."] - but it is one lab, in transfected
+  removed. The result is genuine - [source: PMID:26677008 "Notably, pull-down assays using lysates from HEK293T cells transfected with human or mouse Ninjurin1 and biotinylated LPS (LPS-biotin) showed that LPS directly bound Ninjurin1."] - but it is one lab, in transfected
   HEK293T lysates, never reproduced, with no counterpart in any of the NINJ1 cryo-EM
   structures, and the implicated residues (81-100) lie outside the α1/α2 region that carries
   the characterised activity. The matching `GO:0034145` TLR4 ISS is demoted for the same
@@ -141,9 +114,7 @@ child, since what was shown is homophilic binding between cells, not adhesion to
 - `GO:0005515 protein binding` (HuRI + Rolland interactome) → **MARK_AS_OVER_ANNOTATED**.
 - `GO:0045766 positive regulation of angiogenesis` → KEEP_AS_NON_CORE, with a flag: the
   pro-angiogenic effect was produced by *suppressing* endogenous NINJ1 with the N-NAM peptide
-  ([PMID:33028854 "We found that N-NAM promotes proliferation, migration, and tube formation
-  of HUVECs and demonstrate that the suppression of endogenous Ninj1 is responsible for the
-  N-NAM-mediated pro-angiogenic effects."]), so the *positive* direction is not the most
+  ([source: PMID:33028854 "We found that N-NAM promotes proliferation, migration, and tube formation of HUVECs and demonstrate that the suppression of endogenous Ninj1 is responsible for the N-NAM-mediated pro-angiogenic effects."]), so the *positive* direction is not the most
   transparent reading. Not corrected, because this is an experimental annotation whose full
   text the curator read and the rat orthology transfer agrees with it; the doubt is recorded
   instead.

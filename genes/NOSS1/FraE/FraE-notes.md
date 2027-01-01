@@ -9,15 +9,11 @@ Taxon: NCBITaxon:103690.
 FraE is the third and least-characterized gene of the **fraC(alr2392)-fraD(alr2393)-fraE(alr2394)** operon
 in the filamentous, heterocyst-forming cyanobacterium Nostoc/Anabaena sp. PCC 7120. The operon is
 constitutively expressed, and single mutants of the operon genes fragment under nitrogen deprivation and fail
-to grow diazotrophically despite forming heterocysts [PMID:20487302 "constitutively expressed as an operon
-together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"; PMID:20487302 "Single mutants of these
-genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they
-formed heterocysts"].
+to grow diazotrophically despite forming heterocysts [source: PMID:20487302 "constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"] [source: PMID:20487302 "Single mutants of these genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they formed heterocysts"].
 
 Whereas FraC and FraD have been localized to the intercellular septa and characterized as structural
 components of the septal junction (SJ), the gap-junction-like intercellular channel that connects adjacent
-cells in a filament [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the
-intercellular septa"], FraE itself has little direct functional characterization. Its molecular classification
+cells in a filament [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa"], FraE itself has little direct functional characterization. Its molecular classification
 is essentially domain-based.
 
 ## Protein family / domain architecture

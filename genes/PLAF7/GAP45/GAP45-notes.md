@@ -13,44 +13,36 @@ PubMed records.
 ## Literature
 
 - Baum et al. 2006 identified PfGAP45 in the conserved merozoite glideosome
-  motor complex [PMID:16321976, "homologues of the key proteins that make up
-  the motor complex"]. The cached publication is abstract-only, so the review
+  motor complex [source: PMID:16321976 "homologues of the key proteins that make up the motor complex"]. The cached publication is abstract-only, so the review
   uses the abstract plus the curated UniProt SUBUNIT and SUBCELLULAR LOCATION
   comments for the GOA rows assigned from this paper.
 - Rees-Channer et al. 2006 showed that GAP45 is N-myristoylated and
-  palmitoylated in merozoites [UniProt CC:PTM, "N-myristoylated by NMT" and
-  "Palmitoylated"]. PMID:16750579 is abstract-only in the cache and has no
+  palmitoylated in merozoites [source: file:PLAF7/GAP45/GAP45-uniprot.txt "N-myristoylated by NMT"] (UniProt CC:PTM) [source: file:PLAF7/GAP45/GAP45-uniprot.txt "Palmitoylated"]. PMID:16750579 is abstract-only in the cache and has no
   scientific abstract body, so no direct methods or results were quoted from it.
 - Green et al. 2008 showed that PfCDPK1 phosphorylates GAP45 in vitro and that
-  GAP45 is phosphorylated in schizonts [PMID:18768477, "Both MTIP and GAP45 were
-  efficiently phosphorylated by CDPK1"].
+  GAP45 is phosphorylated in schizonts [source: PMID:18768477 "Both MTIP and GAP45 were efficiently phosphorylated by CDPK1"].
 - Jones et al. 2009 found that staurosporine changes PfGAP45 isoform
   distribution and disrupts the glideosome, while cADPR-mediated calcium release
   regulates invasion without changing GAP45 phosphorylation or glideosome
-  association [PMID:19576251, "staurosporine, affects both PfGAP45 isoform
-  distribution and the integrity of the glideosome complex"]. The cached
+  association [source: PMID:19576251 "staurosporine, affects both PfGAP45 isoform distribution and the integrity of the glideosome complex"]. The cached
   publication is abstract-only.
 - Ridzuan et al. 2012 showed by internally tagged GAP45 that full-length GAP45
   reaches the developing IMC in early schizogony and remains there until
-  merozoite release [PMID:22479457, "full length GAP45 labelled internally with
-  GFP is assembled into the motor complex"]. Full-length GAP45 and an N-terminal
+  merozoite release [source: PMID:22479457 "full length GAP45 labelled internally with GFP is assembled into the motor complex"]. Full-length GAP45 and an N-terminal
   deletion both co-immunoprecipitated MyoA, MTIP and GAP50, whereas the first 29
   residues alone went to the parasite plasma membrane rather than the IMC.
 - Thomas et al. 2012 showed that PfPKB and PfCDPK1 phosphorylate GAP45 at
   S89, S103 and S149 and that those sites are dispensable for localization and
-  glideosome association [PMID:22558243, "The localization of PfGAP45 and its
-  association may be independent of the phosphorylation of these sites"]. The
+  glideosome association [source: PMID:22558243 "The localization of PfGAP45 and its association may be independent of the phosphorylation of these sites"]. The
   cached publication is abstract-only.
 - Green et al. 2017 used MyoA-GFP immunoprecipitation and mass spectrometry to
   show that the Plasmodium glideosome contains GAP40 and ELC as well as GAP45,
-  GAP50, MTIP and MyoA [PMID:28893907, "the complex included GAP40, an
-  additional myosin light chain designated essential light chain (ELC)"].
+  GAP50, MTIP and MyoA [source: PMID:28893907 "the complex included GAP40, an additional myosin light chain designated essential light chain (ELC)"].
 - Perrin et al. 2018 conditionally excised P. falciparum GAP45 with DiCre and
   found that MyoA and MTIP levels were strongly reduced, intracellular merozoite
   IMC morphology was still normal by TEM, egress proceeded, and released
   merozoites bound erythrocytes but did not deform or invade them
-  [PMID:29970464, "Our results confirm the essential nature of GAP45 for
-  invasion"].
+  [source: PMID:29970464 "Our results confirm the essential nature of GAP45 for invasion"].
 
 ## Curation decisions
 

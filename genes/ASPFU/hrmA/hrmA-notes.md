@@ -15,11 +15,7 @@ The two existing GOA rows are both `GO:0005634 nucleus`: an experimental
 UniProtKB row from Kowalski et al. 2019 and the derived UniProtKB-SubCell IEA.
 Both should be accepted because HrmA-GFP enriched at the DAPI-stained nuclear
 region, while mutation of the predicted NLS abolished nuclear enrichment and
-HAC induction [PMID:31548684, "Confocal imaging reveals GFP signal enriched in
-the same location as the nuclear DAPI stain for the WT allele but a lack of
-this enrichment for the NLS mutant (Fig. 4g, h). Without localization to the
-nucleus or nuclear region, HrmA is unable to facilitate HAC induction as shown
-by the cluster gene cgnA (Afu5g14910) (Fig. 4i)."].
+HAC induction [source: PMID:31548684 "Confocal imaging reveals GFP signal enriched in the same location as the nuclear DAPI stain for the WT allele but a lack of this enrichment for the NLS mutant (Fig. 4g, h). Without localization to the nucleus or nuclear region, HrmA is unable to facilitate HAC induction as shown by the cluster gene cgnA (Afu5g14910) (Fig. 4i)."].
 
 The only proposed new GO row is the process term `GO:0010628 positive
 regulation of gene expression`. HrmA overexpression increased HAC transcripts

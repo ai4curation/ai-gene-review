@@ -9,17 +9,14 @@ at the end).
 Human RTN3 is one of four mammalian reticulons (RTN1-RTN4/Nogo). It was cloned from a
 macula-minus-peripheral-retina subtraction as a new member of the neuroendocrine-specific
 protein (NSP) / reticulon family, "widely expressed in human tissues with the highest
-expression in the brain" [PMID:10331947 "Multitissue Northern blot analysis found this gene
-to be widely expressed in human tissues with the highest expression in the brain"]. It was
-independently isolated as ASYIP, the ASY/Nogo-B-interacting protein [PMID:12811824 "we
-cloned a cDNA for the ASY-interacting protein from the human cDNA library using the yeast
-two-hybrid method, and obtained a cDNA we designated as ASYIP"].
+expression in the brain" [source: PMID:10331947 "Multitissue Northern blot analysis found this gene to be widely expressed in human tissues with the highest expression in the brain"]. It was
+independently isolated as ASYIP, the ASY/Nogo-B-interacting protein [source: PMID:12811824 "we cloned a cDNA for the ASY-interacting protein from the human cDNA library using the yeast two-hybrid method, and obtained a cDNA we designated as ASYIP"].
 
 The shared, defining part of the protein is the C-terminal **reticulon homology domain**
 (RHD). UniProt annotates the displayed 1032-residue isoform with three intramembrane
 helices (864-887, 948-968, 973-993) and four cytoplasmic topological domains, i.e. no
 luminal or extracellular domain at all
-[file:human/RTN3/RTN3-uniprot.txt "INTRAMEM        864..887"]. That prediction was tested
+[source: file:human/RTN3/RTN3-uniprot.txt "INTRAMEM 864..887"]. That prediction was tested
 experimentally: "RTN3 adopts a omega-shape structure with two ends facing the cytosolic
 side" and "the first transmembrane domain dictates membrane integration and its membrane
 topology" [PMID:17699523]. This topology matters twice below — it is the reason the
@@ -69,8 +66,7 @@ Reticulons are the canonical ER tubule-shaping proteins. For RTN3 specifically:
 
 I propose `GO:0180020 membrane bending activity` as a NEW molecular function on **IC**, not
 IDA: there is no published in-vitro proteoliposome-deformation assay with purified human
-RTN3 (that assay exists for yeast Rtn1p and for Arl6IP1 [PMID:24262037 "Arl6IP1 constricted
-liposomes into tubules"], not for RTN3). The inference rests on the omega topology, the
+RTN3 (that assay exists for yeast Rtn1p and for Arl6IP1 [source: PMID:24262037 "Arl6IP1 constricted liposomes into tubules"], not for RTN3). The inference rests on the omega topology, the
 cellular tubulation phenotypes above, and the fact that oligomerisation of RTN3L alone
 fragments tubules [PMID:28617241]. RETREG1 carries the same term for the same kind of RHD
 activity, so the usage is consistent within this project.
@@ -198,9 +194,7 @@ defensible but peripheral and non-core: `KEEP_AS_NON_CORE`.
 `just phylo human RTN3` shows the PAINT node for that row sits at Euteleostomi, but both
 seeds (mouse and rat Rtn4) sit together in a two-leaf Murinae clade in the **RTN4**
 subfamily, eight steps below the node, and RTN3 is outside that clade
-[file:human/RTN3/RTN3-phylo.yaml "GO:0014069 (postsynaptic density): ... their common
-ancestor is PTN000107488, a speciation node at Murinae, covering 2 leaves, 8 steps below
-the PAINT node; RTN3 is outside that clade"]. That is the pattern of an IBD placed deeper
+[source: file:human/RTN3/RTN3-phylo.yaml "GO:0014069 (postsynaptic density): ... their common ancestor is PTN000107488, a speciation node at Murinae, covering 2 leaves, 8 steps below the PAINT node; RTN3 is outside that clade"]. That is the pattern of an IBD placed deeper
 than its seeds justify, and the function it carries (Nogo/RTN4 at the postsynaptic
 density) is RTN4-specific. No human or mouse RTN3 study localises the protein to the PSD.
 `MARK_AS_OVER_ANNOTATED`.

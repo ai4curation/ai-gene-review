@@ -7,20 +7,12 @@ the literature by hand from cached publications/PMID_*.md and the UniProt
 record. I cached one extra paper, PMID:25545070 (full text, PMC).
 
 - NuoCD is a single polypeptide that fuses the 30-kDa (NuoC) and 49-kDa (NuoD)
-  subunits [PMID:20979355 "the hydrophilic subunits NuoC/Nqo5/30k and
-  NuoD/Nqo4/49k are fused together in a single polypeptide as the NuoCD
-  subunit"]. It has no cofactor [PMID:20979355 "The NuoCD subunit is the only
-  subunit that does not bear a cofactor in the peripheral arm."].
+  subunits [source: PMID:20979355 "the hydrophilic subunits NuoC/Nqo5/30k and NuoD/Nqo4/49k are fused together in a single polypeptide as the NuoCD subunit"]. It has no cofactor [source: PMID:20979355 "The NuoCD subunit is the only subunit that does not bear a cofactor in the peripheral arm."].
 - Quinone binding is confirmed from the literature:
-  - Thermus Nqo4 ligates the DQ head group [PMID:23417064 "hydrogen-bonded to
-    4_Tyr87, while another interacts, unexpectedly, with 4_His38"].
+  - Thermus Nqo4 ligates the DQ head group [source: PMID:23417064 "hydrogen-bonded to 4_Tyr87, while another interacts, unexpectedly, with 4_His38"].
   - In the E. coli structure the equivalent residues point to the Q site
-    [PMID:34308841 "Both DTyr273 and DHis224, found in the proximity of bound
-    decylubiquinone (Baradaran et al., 2013) are conserved in E. coli and point
-    toward the quinone binding site"].
-  - Mutagenesis agrees [PMID:25545070 "residues Tyr273 and His224 were
-    considered candidates for having important interactions with the quinone
-    headgroup"].
+    [source: PMID:34308841 "Both DTyr273 and DHis224, found in the proximity of bound decylubiquinone (Baradaran et al., 2013) are conserved in E. coli and point toward the quinone binding site"].
+  - Mutagenesis agrees [source: PMID:25545070 "residues Tyr273 and His224 were considered candidates for having important interactions with the quinone headgroup"].
   - Result: the core MF is GO:0048038 quinone binding, plus contributes_to
     GO:0008137.
 - I removed GO:0051287 NAD binding (InterPro2GO from IPR001135), because NADH

@@ -4,9 +4,7 @@
 
 **GOA had no annotation for SopA**, one of the two prototype plasmid partition ATPases.
 
-- ATPase: Mg-dependent, stimulated by DNA and further by SopB [PMID:1406581 "The SopA protein
-  showed a modest magnesium ion-dependent ATPase activity and this activity was stimulated in the
-  presence of DNA."]. SopB supplies an arginine finger [PMID:19740757].
+- ATPase: Mg-dependent, stimulated by DNA and further by SopB [source: PMID:1406581 "The SopA protein showed a modest magnesium ion-dependent ATPase activity and this activity was stimulated in the presence of DNA."]. SopB supplies an arginine finger [PMID:19740757].
 - Non-specific DNA binding is required for partition: K340A loses ATP-dependent DNA binding
   >100-fold and plasmid stabilization [PMID:18826408].
 - On the nucleoid when expressed alone [PMID:9529520].

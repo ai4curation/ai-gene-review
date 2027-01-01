@@ -28,18 +28,11 @@ commitment via D-serine release.
 ## Key evidence
 
 - Mouse Asc-1 identification / 4F2hc heterodimer / substrate selectivity / exchange
-  mode: [PMID:10734121 "Asc-1 required 4F2hc for its functional"; "confirming that
-  Asc-1 and 4F2hc are linked via a disulfide bond."; "Asc-1-mediated transport was
-  not dependent on the presence of Na(+) or Cl(-)."; "Asc-1 preferred small neutral
-  amino acids such as Gly, L-Ala, L-Ser, L-Thr"; "Asc-1 operated preferentially,
-  although not exclusively, in an exchange mode."]. This paper is on MOUSE Asc-1
+  mode: [source: PMID:10734121 "Asc-1 required 4F2hc for its functional"] [source: PMID:10734121 "confirming that Asc-1 and 4F2hc are linked via a disulfide bond."] [source: PMID:10734121 "Asc-1-mediated transport was not dependent on the presence of Na(+) or Cl(-)."] [source: PMID:10734121 "Asc-1 preferred small neutral amino acids such as Gly, L-Ala, L-Ser, L-Thr"] [source: PMID:10734121 "Asc-1 operated preferentially, although not exclusively, in an exchange mode."]. This paper is on MOUSE Asc-1
   (cloned from mouse brain); GOA nonetheless applies it as TAS to human SLC7A10, and
   human hAsc-1 is 91% identical with conserved properties (below).
 - Human hAsc-1 cloning / 4F2hc dependence / high-affinity D-serine / brain:
-  [PMID:10863037 "4F2 heavy chain for its functional expression in Xenopus oocytes.";
-  "small neutral amino acids in a Na(+)-independent manner."; "D-serine at high
-  affinity with a K(m) value of 22.8 microM."; "hAsc-1 is proposed to play
-  significant roles in the"]. 91% identity to mouse Asc-1.
+  [source: PMID:10863037 "4F2 heavy chain for its functional expression in Xenopus oocytes."] [source: PMID:10863037 "small neutral amino acids in a Na(+)-independent manner."] [source: PMID:10863037 "D-serine at high affinity with a K(m) value of 22.8 microM."] [source: PMID:10863037 "hAsc-1 is proposed to play significant roles in the"]. 91% identity to mouse Asc-1.
 - UniProt Q9NS82 curated (ECO:0000250 by similarity from mouse P63115 / rat P63116):
   SUBUNIT "Disulfide-linked heterodimer with the amino acid transport protein
   SLC3A2/4F2hc"; FUNCTION describes exchange transport of small neutral L- and

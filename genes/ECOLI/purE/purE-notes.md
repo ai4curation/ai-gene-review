@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - 5-(carboxyamino)imidazole ribonucleotide mutase activity (GO:0034023):
-  [PMID:8117684 "PurE has been shown by NMR spectroscopy and kinetic analysis, to catalyze the reversible conversion of N5-CAIR and CAIR."]
+  [source: PMID:8117684 "PurE has been shown by NMR spectroscopy and kinetic analysis, to catalyze the reversible conversion of N5-CAIR and CAIR."]
 
 ### Decisions other than ACCEPT
 

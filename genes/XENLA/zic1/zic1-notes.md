@@ -15,52 +15,52 @@ Reviewer: claude-code, 2026-10-05.
 
 ### 1. Expression
 - Earliest: a neural (neuroectoderm) gene induced directly by BMP inhibition.
-  [PMID:9435279 "Expression of the two genes is first detected widely in the prospective neuroectoderm at the beginning of gastrulation"]
-  [PMID:19805078 "Conversely, we found that zic1 can be activated by BMP inhibition in the absence of translation."]
+  [source: PMID:9435279 "Expression of the two genes is first detected widely in the prospective neuroectoderm at the beginning of gastrulation"]
+  [source: PMID:19805078 "Conversely, we found that zic1 can be activated by BMP inhibition in the absence of translation."]
 - Then refines to the neural plate border, before crest specifiers:
-  [PMID:15843410 "Pax3 and Zic1 are expressed in an overlapping manner in the presumptive neural crest area of the Xenopus gastrula, even prior to the onset of the expression of the early bona fide neural crest marker genes Foxd3 and Slug."]
-  [PMID:17409353 "Zic1 is expressed in the anterior region of the embryo, lateral to the neural crest and at the most rostral boundary of the neural plate, prospective region of the PE."]
+  [source: PMID:15843410 "Pax3 and Zic1 are expressed in an overlapping manner in the presumptive neural crest area of the Xenopus gastrula, even prior to the onset of the expression of the early bona fide neural crest marker genes Foxd3 and Slug."]
+  [source: PMID:17409353 "Zic1 is expressed in the anterior region of the embryo, lateral to the neural crest and at the most rostral boundary of the neural plate, prospective region of the PE."]
 - Later: dorsal neural tube / roof plate, forebrain-midbrain (UniProt tissue specificity).
-  [PMID:9655809 "by neurula, opl expression is restricted to the dorsal neural tube and neural crest"]
+  [source: PMID:9655809 "by neurula, opl expression is restricted to the dorsal neural tube and neural crest"]
 
 ### 2. Molecular activity
 - Transcriptional activator with a C-terminal regulatory (inhibitory) domain.
-  [PMID:9655809 "opl encodes a transcriptional activator, with a carboxy terminal regulatory domain, which when removed increases opl activity."]
+  [source: PMID:9655809 "opl encodes a transcriptional activator, with a carboxy terminal regulatory domain, which when removed increases opl activity."]
 - Sequence-specific DNA binding to a conserved snail1 upstream element (EMSA, mutant oligo control).
-  [PMID:24360906 "Similarly, we showed that Zic1 binds to snail1 putative oligonucleotide but not to the snail1 oligonucleotide mutated on the putative binding site (Figure 4E and not shown)."]
-  Mouse Zic1 binds a GLI-like site [PMID:11053430 "The selected sequence was almost identical to the GLI binding sequence."].
+  [source: PMID:24360906 "Similarly, we showed that Zic1 binds to snail1 putative oligonucleotide but not to the snail1 oligonucleotide mutated on the putative binding site (Figure 4E and not shown)."]
+  Mouse Zic1 binds a GLI-like site [source: PMID:11053430 "The selected sequence was almost identical to the GLI binding sequence."].
 - => MF: `GO:0001228` DNA-binding transcription activator activity, RNA polymerase II-specific (NEW; existing MF rows
   stop at GO:0000981). No frog evidence for repressor activity, so no repressor term.
 
 ### 3. Direct targets
-- snail1 (CHX-resistant induction + EMSA) [PMID:24360906 "Firstly, the main known neural crest specifiers, snail1, snail2 and twist1, were highly and reproducibly activated either by Pax3 (snail2, twist1) or by Zic1 (snail1) in the presence of cycloheximide."]
-- With Pax3: snail1/2, foxd3, twist1, tfap2b [PMID:24360906 "We demonstrated that the neural border specifiers Pax3 and Zic1 are direct upstream regulators of neural crest specifiers Snail1/2, Foxd3, Twist1, and Tfap2b."]
-- Independent screen: snail2, foxd3, gbx2, twist, sox8, sox9 [PMID:24360908 "Among the targets identified we found several well-characterized NC-specific genes, including snail2, foxd3, gbx2, twist, sox8 and sox9, which validate our approach."]
-- Neural-plate targets: Xfeb [PMID:16871635 "We have identified a new direct downstream target gene of Zic1 that we have named Xfeb."];
-  wnt1/4/8b [PMID:16892174 "Zic1 induces expression of several wnt genes, including wnt1, wnt4 and wnt8b."].
+- snail1 (CHX-resistant induction + EMSA) [source: PMID:24360906 "Firstly, the main known neural crest specifiers, snail1, snail2 and twist1, were highly and reproducibly activated either by Pax3 (snail2, twist1) or by Zic1 (snail1) in the presence of cycloheximide."]
+- With Pax3: snail1/2, foxd3, twist1, tfap2b [source: PMID:24360906 "We demonstrated that the neural border specifiers Pax3 and Zic1 are direct upstream regulators of neural crest specifiers Snail1/2, Foxd3, Twist1, and Tfap2b."]
+- Independent screen: snail2, foxd3, gbx2, twist, sox8, sox9 [source: PMID:24360908 "Among the targets identified we found several well-characterized NC-specific genes, including snail2, foxd3, gbx2, twist, sox8 and sox9, which validate our approach."]
+- Neural-plate targets: Xfeb [source: PMID:16871635 "We have identified a new direct downstream target gene of Zic1 that we have named Xfeb."];
+  wnt1/4/8b [source: PMID:16892174 "Zic1 induces expression of several wnt genes, including wnt1, wnt4 and wnt8b."].
 
 ### 4. Gain of function
 - Pax3 + Zic1 sufficient for full crest (induction through migration and differentiation):
-  [PMID:23509273 "Thus, Pax3 and Zic1 cooperate and execute a transcriptional switch sufficient to activate full multipotent neural crest development and differentiation."]
-  [PMID:15843410 "Misexpression of both Pax3 and Zic1 together efficiently induces ectopic neural crest differentiation in the ventral ectoderm, whereas overexpression of either one of them only expands the expression of neural crest markers within the dorsolateral ectoderm."]
+  [source: PMID:23509273 "Thus, Pax3 and Zic1 cooperate and execute a transcriptional switch sufficient to activate full multipotent neural crest development and differentiation."]
+  [source: PMID:15843410 "Misexpression of both Pax3 and Zic1 together efficiently induces ectopic neural crest differentiation in the ventral ectoderm, whereas overexpression of either one of them only expands the expression of neural crest markers within the dorsolateral ectoderm."]
 - Zic1 alone: neural / preplacodal, not crest.
-  [PMID:23509273 "when Zic1 alone was activated, only neural tissue was formed"]
-  [PMID:17409353 "In these explants, a strong activation of the PE markers Six1 ( Figure 7 A) and Eya1 (data not shown) was observed in response to Zic1GR injection"]
-  [PMID:9435279 "Zic-r1 mRNA injection activates the proneural gene Xngnr-1, and initiates neural and neuronal differentiation in isolated animal caps and in vivo."]
+  [source: PMID:23509273 "when Zic1 alone was activated, only neural tissue was formed"]
+  [source: PMID:17409353 "In these explants, a strong activation of the PE markers Six1 ( Figure 7 A) and Eya1 (data not shown) was observed in response to Zic1GR injection"]
+  [source: PMID:9435279 "Zic-r1 mRNA injection activates the proneural gene Xngnr-1, and initiates neural and neuronal differentiation in isolated animal caps and in vivo."]
 
 ### 5. Loss of function
 - Zic1 MO: loss of foxd3/slug, rescued by zic1 (Sato 2005; numbers in deep research); co-presence required:
-  [PMID:15843410 "Loss-of-function studies in vivo and in the animal cap show that co-presence of Pax3 and Zic1 is essential for the initiation of neural crest differentiation."]
+  [source: PMID:15843410 "Loss-of-function studies in vivo and in the animal cap show that co-presence of Pax3 and Zic1 is essential for the initiation of neural crest differentiation."]
 - Zic1 MO: loss of PE (Six1, preplacodal Sox2) and crest Snail2 induction:
-  [PMID:17409353 "We also found that Six1 expression (75%; n = 74) and the preplacodal expression domain of Sox2 (89%; n = 59) were strongly inhibited in morpholino-injected embryos ( Figure 7 B)."]
-  [PMID:17409353 "Snail2 induction in Noggin+Wnt-injected explants was abolished in the absence of Zic1 function"]
+  [source: PMID:17409353 "We also found that Six1 expression (75%; n = 74) and the preplacodal expression domain of Sox2 (89%; n = 59) were strongly inhibited in morpholino-injected embryos ( Figure 7 B)."]
+  [source: PMID:17409353 "Snail2 induction in Noggin+Wnt-injected explants was abolished in the absence of Zic1 function"]
 - Zic1+Zic3 jointly required for definitive neural fate:
-  [PMID:19805078 "Finally, Zic1 and Zic3 are required together for definitive neural fate acquisition, both in ectopic and endogenous situations."]
+  [source: PMID:19805078 "Finally, Zic1 and Zic3 are required together for definitive neural fate acquisition, both in ectopic and endogenous situations."]
 
 ### 6. Conservation / outgroups
 - Amphioxus: Zic and Pax3/7 mark the neural plate border, but crest specifiers are not expressed there.
-  [PMID:18562679 "Ectodermal Zic and Pax3/7 expression marks the neural plate border, and amphioxus SoxB1-a expression labels the entire neural plate."]
-  [PMID:18562679 "In comparing the expression of amphioxus homologs of these genes, we found that they were expressed in broad and diverse patterns, but were absent from the amphioxus neural plate border"]
+  [source: PMID:18562679 "Ectodermal Zic and Pax3/7 expression marks the neural plate border, and amphioxus SoxB1-a expression labels the entire neural plate."]
+  [source: PMID:18562679 "In comparing the expression of amphioxus homologs of these genes, we found that they were expressed in broad and diverse patterns, but were absent from the amphioxus neural plate border"]
 - Interpretation: Zic belongs to the ancestral chordate border (and neural plate) layer. The vertebrate innovation is
   the downstream wiring: a Zic1 site in the snail1 element and Pax3+Zic1 co-activation of snail/foxd3/sox8/twist1.
   Whether that is cis-regulatory (target elements) or protein change is untested (suggested experiment).
@@ -119,7 +119,7 @@ process). There is no "preplacodal ectoderm" term.
 
 ## Other row decisions (summary)
 - Cytoplasm (IEA SubCell / ISS from mouse Zic1 P46684): mouse evidence is I-mfa-mediated cytoplasmic retention in
-  cultured cells [PMID:15207726 "When Zic1-3 and I-mfa proteins were co-expressed in cultured cells, nuclear import of the Zic proteins was inhibited."];
+  cultured cells [source: PMID:15207726 "When Zic1-3 and I-mfa proteins were co-expressed in cultured cells, nuclear import of the Zic proteins was inhibited."];
   KEEP_AS_NON_CORE.
 - Positive regulation of protein import into nucleus (ISS from mouse Zic1, PMID:11238441 Gli co-translocation on
   overexpression): MARK_AS_OVER_ANNOTATED — Zic acts as a binding partner that carries Gli, not a regulator of

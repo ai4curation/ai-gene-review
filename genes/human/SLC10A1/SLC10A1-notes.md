@@ -21,67 +21,43 @@ never be named as a deep-research provider output).
 - Family: bile acid:sodium symporter (BASS); PANTHER PTHR10361; InterPro IPR002657,
   IPR004710
 - 349 aa, glycosylated, multi-pass membrane protein; gene on chromosome 14
-  [PMID:8132774 "Southern blot analysis of genomic DNA from a panel of human/hamster
-  somatic cell hybrids mapped the human NTCP gene to chromosome 14."]
+  [source: PMID:8132774 "Southern blot analysis of genomic DNA from a panel of human/hamster somatic cell hybrids mapped the human NTCP gene to chromosome 14."]
 
 ## Core transport function
 
 - Na+-dependent taurocholate uptake on heterologous expression, high affinity
-  [PMID:8132774 "Saturation kinetics indicated that the human NTCP has a higher affinity
-  for taurocholate (apparent Km = 6 microM) than the previously cloned rat protein
-  (apparent Km = 25 microM)."]
-- Main hepatic bile salt uptake system [PMID:35545671 "Human Na+-taurocholate
-  co-transporting polypeptide (NTCP) is the main bile salt uptake system in liver."]
-- Gated-pore mechanism resolved by cryo-EM [PMID:35545671 "NTCP undergoes a
-  conformational transition opening a wide transmembrane pore that serves as the
-  transport pathway for bile salts, and exposes key determinant residues for HBV/HDV
-  binding to the outside of the cell."]
-- Basolateral hepatocyte localization and drug transport [PMID:34060352 "The
-  Na+/taurocholate cotransporting polypeptide (NTCP) is located in the basolateral
-  membrane of hepatocytes, where it transports bile acids from the portal blood back into
-  hepatocytes."]
+  [source: PMID:8132774 "Saturation kinetics indicated that the human NTCP has a higher affinity for taurocholate (apparent Km = 6 microM) than the previously cloned rat protein (apparent Km = 25 microM)."]
+- Main hepatic bile salt uptake system [source: PMID:35545671 "Human Na+-taurocholate co-transporting polypeptide (NTCP) is the main bile salt uptake system in liver."]
+- Gated-pore mechanism resolved by cryo-EM [source: PMID:35545671 "NTCP undergoes a conformational transition opening a wide transmembrane pore that serves as the transport pathway for bile salts, and exposes key determinant residues for HBV/HDV binding to the outside of the cell."]
+- Basolateral hepatocyte localization and drug transport [source: PMID:34060352 "The Na+/taurocholate cotransporting polypeptide (NTCP) is located in the basolateral membrane of hepatocytes, where it transports bile acids from the portal blood back into hepatocytes."]
 - 2 Na+ per bile salt, per the curated reaction set in UniProt (RHEA:71875 and relatives)
-  and [Reactome:R-HSA-194121 "A molecule of extracellular bile salt (glyco- or
-  taurocholate, or glyco- or taurochenodeoxycholate) and two sodium ions are transported
-  into the cytosol, mediated by NTCP (Na+ / taurocholate cotransporter) in the plasma
-  membrane."]
+  and [source: Reactome:R-HSA-194121 "A molecule of extracellular bile salt (glyco- or taurocholate, or glyco- or taurochenodeoxycholate) and two sodium ions are transported into the cytosol, mediated by NTCP (Na+ / taurocholate cotransporter) in the plasma membrane."]
 
 ## Substrate breadth (bile salts and beyond)
 
-- Multispecific relative to the ileal transporter [PMID:9458785 "Whereas the
-  multispecific liver Na(+)-bile acid cotransporter may participate in hepatic clearance
-  of organic anion metabolites and xenobiotics, the ileal and renal Na(+)-bile acid
-  cotransporter retains a narrow specificity for reclamation of bile acids."]
+- Multispecific relative to the ileal transporter [source: PMID:9458785 "Whereas the multispecific liver Na(+)-bile acid cotransporter may participate in hepatic clearance of organic anion metabolites and xenobiotics, the ileal and renal Na(+)-bile acid cotransporter retains a narrow specificity for reclamation of bile acids."]
 - Bile acid and estrone sulfate recognition are genetically separable
-  [PMID:14660639 "exhibited a near complete loss of function for bile acid uptake yet
-  fully normal transport function for the non-bile acid substrate estrone sulfate"]
+  [source: PMID:14660639 "exhibited a near complete loss of function for bile acid uptake yet fully normal transport function for the non-bile acid substrate estrone sulfate"]
 - Rosuvastatin is a substrate; cyclosporine A, benzbromarone, MK571 and fluvastatin
   inhibit (PMID:34060352).
 
 ## Oligomeric state
 
-- Dimers persist at the plasma membrane [PMID:22029531 "FRET (fluorescence resonance
-  energy transfer) using fluorescently labelled subunits further demonstrated that
-  dimerization persists at the plasma membrane."]
-- Subunits are independently functional [PMID:22029531 "In conclusion, NTCP adopts a
-  dimeric structure in which individual subunits are functional."]
+- Dimers persist at the plasma membrane [source: PMID:22029531 "FRET (fluorescence resonance energy transfer) using fluorescently labelled subunits further demonstrated that dimerization persists at the plasma membrane."]
+- Subunits are independently functional [source: PMID:22029531 "In conclusion, NTCP adopts a dimeric structure in which individual subunits are functional."]
 - Heteromers with SLC10A4/SLC10A6 form and can reduce surface delivery
-  [PMID:22029531 "SLC10A4 and SLC10A6 co-immunoprecipitated with NTCP, demonstrating that
-  heteromeric complexes can be formed between SLC10A family members in vitro."]
+  [source: PMID:22029531 "SLC10A4 and SLC10A6 co-immunoprecipitated with NTCP, demonstrating that heteromeric complexes can be formed between SLC10A family members in vitro."]
 
 ## Human loss of function
 
 - NTCP deficiency: extreme conjugated hypercholanemia, mild phenotype, bile salt
   synthesis and FGF19 signalling intact; mutant protein mislocalized
-  [PMID:24867799 "Immunofluorescence studies and surface biotinylation experiments
-  demonstrated that the mutant protein is virtually absent from the plasma membrane."]
+  [source: PMID:24867799 "Immunofluorescence studies and surface biotinylation experiments demonstrated that the mutant protein is virtually absent from the plasma membrane."]
 - Pathway context and population frequency of NTCP deficiency in PMID:33222321.
 
 ## HBV/HDV receptor function
 
-- [PMID:23150796 "Silencing NTCP inhibited HBV and HDV infection, while exogenous NTCP
-  expression rendered nonsusceptible hepatocarcinoma cells susceptible to these viral
-  infections."] Humanizing residues 157-165 of the monkey orthologue is sufficient to
+- [source: PMID:23150796 "Silencing NTCP inhibited HBV and HDV infection, while exogenous NTCP expression rendered nonsusceptible hepatocarcinoma cells susceptible to these viral infections."] Humanizing residues 157-165 of the monkey orthologue is sufficient to
   support infection.
 - Structural basis in PMID:35545671, PMID:35580629, PMID:35580630.
 

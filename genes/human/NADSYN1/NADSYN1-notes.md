@@ -12,7 +12,7 @@ ATP-dependent amidation of deamido-NAD+ (nicotinate adenine dinucleotide, NaAD)
 to NAD+, using **L-glutamine** as the physiological nitrogen (amide) donor
 (hydrolysed to L-glutamate).
 
-- [file:human/NADSYN1/NADSYN1-uniprot.txt FUNCTION, "Catalyzes the final step of the nicotinamide adenine dinucleotide (NAD) de novo synthesis pathway, the ATP-dependent amidation of deamido-NAD using L-glutamine as a nitrogen source."]
+- [source: file:human/NADSYN1/NADSYN1-uniprot.txt "Catalyzes the final step of the nicotinamide adenine dinucleotide (NAD) de novo synthesis pathway, the ATP-dependent amidation of deamido-NAD using L-glutamine as a nitrogen source."] (FUNCTION)
 - Reaction (Rhea:24384; EC 6.3.5.1): deamido-NAD(+) + L-glutamine + ATP + H2O = L-glutamate + AMP + diphosphate + NAD(+) + H(+) [file:human/NADSYN1/NADSYN1-uniprot.txt CATALYTIC ACTIVITY].
 - PATHWAY: "Cofactor biosynthesis; NAD(+) biosynthesis; NAD(+) from deamido-NAD(+) (L-Gln route): step 1/1." [file:human/NADSYN1/NADSYN1-uniprot.txt PATHWAY]. This same reaction is the last step of BOTH the de novo (tryptophan/kynurenine) route and the Preiss–Handler route, which converge at deamido-NAD+ (NaAD).
 
@@ -28,14 +28,14 @@ Two-domain, bifunctional enzyme:
 - Hara et al. 2003 (PMID:12547821) showed the CN-hydrolase domain confers
   glutamine dependency; mutating the catalytic Cys-175→Ser abolishes
   glutamine-dependent activity while leaving ammonia-dependent activity intact.
-  [PMID:12547821, "mutant NADsyn1 in which Cys-175 corresponding to the catalytic cysteine residue in nitrilases was replaced with Ser does not use glutamine"]
-  MUTAGEN annotation confirms this: [file:human/NADSYN1/NADSYN1-uniprot.txt MUTAGEN 175, "C->S: Eliminates glutamine-dependent NAD synthetase activity with the ammonia-dependent activity intact."]
+  [source: PMID:12547821 "mutant NADsyn1 in which Cys-175 corresponding to the catalytic cysteine residue in nitrilases was replaced with Ser does not use glutamine"]
+  MUTAGEN annotation confirms this: [source: file:human/NADSYN1/NADSYN1-uniprot.txt "C->S: Eliminates glutamine-dependent NAD synthetase activity with the ammonia-dependent activity intact."] (MUTAGEN 175)
 - The intrinsic glutaminase (CN-hydrolase) partial reaction justifies the
   IEA glutaminase-activity annotation (GO:0004359) as a supporting/contributing
   activity, and ATP binding (GO:0005524) as a supporting activity.
 
 Human also has a distinct **NADSYN2** that is ammonia-dependent only (lacks the
-CN-hydrolase domain); NADSYN1 uniquely uses glutamine [PMID:12547821, "both NADsyn1 and NADsyn2 have NAD synthetase activity", "NADsyn1 uses glutamine as well as ammonia as an amide donor, whereas NADsyn2 catalyzes only ammonia-dependent NAD synthesis"].
+CN-hydrolase domain); NADSYN1 uniquely uses glutamine [source: PMID:12547821 "both NADsyn1 and NADsyn2 have NAD synthetase activity"] [source: PMID:12547821 "NADsyn1 uses glutamine as well as ammonia as an amide donor, whereas NADsyn2 catalyzes only ammonia-dependent NAD synthesis"].
 
 ### Kinetics (PMID:12547821, via UniProt)
 KM 0.49 mM deamido-NAD+, 0.089 mM ATP, 1.44 mM glutamine, 13.1 mM ammonium —
@@ -44,7 +44,7 @@ physiological donor [file:human/NADSYN1/NADSYN1-uniprot.txt BIOPHYSICOCHEMICAL P
 
 ## Quaternary structure / localization
 
-- **Homohexamer** [file:human/NADSYN1/NADSYN1-uniprot.txt SUBUNIT, "Homohexamer."];
+- **Homohexamer** [source: file:human/NADSYN1/NADSYN1-uniprot.txt "Homohexamer."] (SUBUNIT);
   Reactome R-HSA-197271 "NADSYN1 hexamer amidates NAAD to NAD+" describes the
   cytosolic hexamer catalysing the final NAD+ step.
 - Localization: **cytosol / cytoplasm** (Reactome TAS R-HSA-197271; IBA; IEA).
@@ -57,11 +57,11 @@ physiological donor [file:human/NADSYN1/NADSYN1-uniprot.txt BIOPHYSICOCHEMICAL P
 Bi-allelic loss-of-function variants cause **Vertebral, cardiac, renal, and limb
 defects syndrome 3 (VCRL3; MIM:618845)** — an autosomal recessive, often lethal
 congenital NAD deficiency disorder.
-- [file:human/NADSYN1/NADSYN1-uniprot.txt DISEASE, "An autosomal recessive, lethal disorder characterized by severe cardiac and renal anomalies"]
+- [source: file:human/NADSYN1/NADSYN1-uniprot.txt "An autosomal recessive, lethal disorder characterized by severe cardiac and renal anomalies"] (DISEASE)
 - Szot et al. 2020 (PMID:31883644): five individuals from four families with
   bi-allelic NADSYN1 variants; missense variants show impaired enzymatic activity
   and severely reduced NAD levels by yeast complementation + enzyme assays.
-  [PMID:31883644, "Functional assessments of NADSYN1 missense variants, through a combination of yeast complementation and enzymatic assays, show impaired enzymatic activity and severely reduced NAD levels."]
+  [source: PMID:31883644 "Functional assessments of NADSYN1 missense variants, through a combination of yeast complementation and enzymatic assays, show impaired enzymatic activity and severely reduced NAD levels."]
   This is the IMP evidence for GO:0003952 (activity) and GO:0034354 (de novo
   NAD+ process). Congenital NAD deficiency embryopathies are niacin/nicotinamide
   responsive in animal models (part of the broader NAD-deficiency disorder class

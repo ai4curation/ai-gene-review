@@ -20,28 +20,16 @@ with the completed PA1055 (ShaC) and PA1057 (ShaE) reviews.
 ### What PMID:16030218 shows
 
 - Whole-cluster complementation of E. coli TO114, lost when PA1054 is
-  deleted; the abstract reports disruption of PA1054 only [PMID:16030218 "We disrupted PA1054 (a shaA
-  homologue gene) and determined its effect on Na+ tolerance during growth,
-  Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1058 mutant, so IMP looks wrong for PA1058 (full text not read).
+  deleted; the abstract reports disruption of PA1054 only [source: PMID:16030218 "We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1058 mutant, so IMP looks wrong for PA1058 (full text not read).
 
 ### MrpF biology (family)
 
-- MrpF-D32A loses antiport and complex [PMID:29218041 "In category 1,
-  MrpD-D75A, MrpD-R258A, MrpE-T113Y, and MrpF-D32A were studied, and their
-  Na+/H+ antiport activity was found to be completely lost, with no Mrp
-  complex detected."].
-- MrpF = MBH subunit B [PMID:29754813 "Mutations D32A and R33A in MrpF,
-  equivalent to D29 and R30 of MBH subunit B, either abolished (D32A) or
-  reduced (R33A) the H+/Na+ antiporter activity"].
-- B. subtilis MrpF has a possible stand-alone role [PMID:11004162
-  "Expression of mrpF in the mrp null (VKN1) strain also restored cholate
-  transport and increased Na+ efflux, indicating that MrpF does not require
-  even low levels of other mrp gene expression for its own function."].
+- MrpF-D32A loses antiport and complex [source: PMID:29218041 "In category 1, MrpD-D75A, MrpD-R258A, MrpE-T113Y, and MrpF-D32A were studied, and their Na+/H+ antiport activity was found to be completely lost, with no Mrp complex detected."].
+- MrpF = MBH subunit B [source: PMID:29754813 "Mutations D32A and R33A in MrpF, equivalent to D29 and R30 of MBH subunit B, either abolished (D32A) or reduced (R33A) the H+/Na+ antiporter activity"].
+- B. subtilis MrpF has a possible stand-alone role [source: PMID:11004162 "Expression of mrpF in the mrp null (VKN1) strain also restored cholate transport and increased Na+ efflux, indicating that MrpF does not require even low levels of other mrp gene expression for its own function."].
   This does not change the GO:0015385 assessment (Na+/H+ antiport of the
   Sha complex), but is a question for ShaF.
-- Complex needed for antiport [PMID:20624916 "Antiport activity requires
-  hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins
-  (MrpA-MrpG)."].
+- Complex needed for antiport [source: PMID:20624916 "Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG)."].
 
 ### PAINT node (PA1058-bioinformatics/RESULTS.md)
 

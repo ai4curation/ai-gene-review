@@ -18,8 +18,8 @@ control of cilium length.
   pericentriolar protein that interacts and colocalizes with BBS proteins. A heterozygous
   C430T variant enriched in BBS patients reduces steady-state mRNA; zebrafish mgc1203
   knockdown enhances the BBS-morphant developmental phenotype.
-  [PMID:16327777 "MGC1203 encodes a pericentriolar protein that interacts and colocalizes with the BBS proteins"]
-  [PMID:16327777 "modest suppression of mgc1203 exerts an epistatic effect on the developmental phenotype of BBS morphants"]
+  [source: PMID:16327777 "MGC1203 encodes a pericentriolar protein that interacts and colocalizes with the BBS proteins"]
+  [source: PMID:16327777 "modest suppression of mgc1203 exerts an epistatic effect on the developmental phenotype of BBS morphants"]
 
 - UniProt (from PMID:16327777): "Interacts with BBS1, BBS2, BBS4, BBS5, BBS6, BBS7 and
   TTC8/BBS8." Subcellular location: "Cytoplasm, cytoskeleton, microtubule organizing
@@ -29,20 +29,20 @@ control of cilium length.
   in vivo in zebrafish; homologs restricted to ciliated metazoa. Ccdc28b depletion in
   zebrafish causes defective ciliogenesis with hydrocephalus, left-right axis defects and
   renal impairment — hallmark ciliopathy phenotypes.
-  [PMID:23015189 "show it affects ciliogenesis both in cultured cells and in vivo in zebrafish"]
-  [PMID:23015189 "the presence of CCDC28B homologous sequences is restricted to ciliated metazoa"]
-  [PMID:23015189 "Depletion of Ccdc28b in zebrafish results in defective ciliogenesis"]
+  [source: PMID:23015189 "show it affects ciliogenesis both in cultured cells and in vivo in zebrafish"]
+  [source: PMID:23015189 "the presence of CCDC28B homologous sequences is restricted to ciliated metazoa"]
+  [source: PMID:23015189 "Depletion of Ccdc28b in zebrafish results in defective ciliogenesis"]
 
 - Cilium length control via SIN1/mTORC2 axis: CCDC28B interacts with SIN1 (MAPKAP1),
   positively regulates mTORC2 assembly/stability/activity (not mTORC1), and controls
   ciliary length partly through SIN1 in an mTOR-independent manner. RICTOR depletion does
   NOT shorten cilia, separating the cilia-length role from canonical mTORC2 signaling.
-  [PMID:23727834 "CCDC28B is a positive regulator of mTORC2, participating in its assembly/stability and modulating its activity, while not affecting mTORC1 function"]
-  [PMID:23727834 "Ccdc28b regulates cilia length in vivo, at least in part, through its interaction with Sin1"]
-  [PMID:23727834 "depletion of Rictor ... does not result in shortened cilia"]
+  [source: PMID:23727834 "CCDC28B is a positive regulator of mTORC2, participating in its assembly/stability and modulating its activity, while not affecting mTORC1 function"]
+  [source: PMID:23727834 "Ccdc28b regulates cilia length in vivo, at least in part, through its interaction with Sin1"]
+  [source: PMID:23727834 "depletion of Rictor ... does not result in shortened cilia"]
 
 - High-throughput binary interactome (Y2H) reports CCDC28B–ATRIP (Q8WXE1) interaction.
-  [PMID:25416956 "a systematic map of ~14,000 high-quality human binary protein-protein interactions"]
+  [source: PMID:25416956 "a systematic map of ~14,000 high-quality human binary protein-protein interactions"]
 
 ## GO annotation assessment
 

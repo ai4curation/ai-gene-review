@@ -8,7 +8,7 @@
 - UniProt Q88QR5 is an unreviewed 234-aa protein named only as a BPL/LPL
   catalytic-domain-containing protein. It carries InterPro `IPR050664`
   (LipM/LipL octanoyltransferase family) and PANTHER `PTHR43679:SF2`
-  [`file:PSEPK/PP_0423/PP_0423-uniprot.txt`, "DR   InterPro; IPR050664; Octanoyltrans_LipM/LipL."].
+  [source: file:PSEPK/PP_0423/PP_0423-uniprot.txt "InterPro; IPR050664; Octanoyltrans_LipM/LipL."].
 - The local PANTHER member table assigns both characterized *Bacillus subtilis*
   LipM (P54511) and LipL (P39648) to `PTHR43679:SF2`. The family/subfamily call
   therefore does not distinguish octanoyl-ACP:GcvH transfer from

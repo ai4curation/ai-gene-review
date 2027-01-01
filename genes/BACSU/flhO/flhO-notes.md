@@ -7,8 +7,7 @@ hook paper, not the operon-wide screen that supplies the rest of this batch.
 ## Why this gene was picked
 
 It is the third of the three *B. subtilis* proteins homologous to the *Salmonella*
-hook protein FlgE [PMID:22730131 "Bacillus subtilis encodes three proteins
-homologous to the flagellar hook protein from Salmonella enterica."], the other two
+hook protein FlgE [source: PMID:22730131 "Bacillus subtilis encodes three proteins homologous to the flagellar hook protein from Salmonella enterica."], the other two
 being FlhP and the protein this repository files as `flgG`. For `flgG` the
 three-way homology led UniProt to describe the hook protein as a distal rod
 protein (see `genes/BACSU/flgG/flgG-notes.md`). The question here was what the same
@@ -34,15 +33,10 @@ of which assays motility of an *flhO* mutant.
 
 It is wrong. Courtney *et al.* made an in-frame markerless deletion of *flhO*
 (strain DS5161) and found it abolished both swimming and swarming, and restored
-both by ectopic complementation (DS5944) [PMID:22730131, Results: "Mutation of any
-of the three genes abolished swimming in wet mounts as observed by phase-contrast
-microscopy and abolished swarming motility, defined as the ability to spread
-rapidly atop the surface of a 0.7% agar petri plate" and "We conclude that FlgE,
-FlhO, and FlhP are required for motility." — read from PMC3415477, not cacheable].
+both by ectopic complementation (DS5944) [PMID:22730131, Results; quoted from the paper, not in our copy: Mutation of any of the three genes abolished swimming in wet mounts as observed by phase-contrast microscopy and abolished swarming motility, defined as the ability to spread rapidly atop the surface of a 0.7% agar petri plate | We conclude that FlgE, FlhO, and FlhP are required for motility.] — read from PMC3415477, not cacheable.
 The complementation is what makes this confident rather than a polarity artifact.
 The abstract alone already carries the same conclusion in weaker form
-[PMID:22730131 "two proteins of unknown function, FlhO and FlhP, and the putative
-hook cap, FlgD, were required for hook assembly"].
+[source: PMID:22730131 "two proteins of unknown function, FlhO and FlhP, and the putative hook cap, FlgD, were required for hook assembly"].
 
 Recorded as a `WRONG_STATEMENT` source defect against UNIPROT with
 `requested_change: REPOINT` and `confidence: CONFIRMED`. This is the kind of claim

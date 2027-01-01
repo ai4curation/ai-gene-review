@@ -23,13 +23,10 @@ ENSDARG00000026473, chromosome 20. Paralog: six1a, UniProtKB:Q6DHF9, ZFIN:ZDB-GE
 This is the critical issue for this gene. The gene now called six1b by ZFIN is the gene first
 cloned as "six1" and later renamed "six1a" by the Korzh lab, then renamed six1b by ZFIN.
 
-- Bessarab et al. 2004 cloned "six1" [PMID:15254912 "we describe the cloning and expression of a
-  zebrafish homolog of sine oculis, six1"].
-- Bricaud and Collazo 2006 used ORF AY254196 [PMID:17035528 "The full-length open reading frame
-  (ORF) (GenBank accession number AY254196 ) was amplified"]. AY254196 is one of the two mRNAs on
+- Bessarab et al. 2004 cloned "six1" [source: PMID:15254912 "we describe the cloning and expression of a zebrafish homolog of sine oculis, six1"].
+- Bricaud and Collazo 2006 used ORF AY254196 [source: PMID:17035528 "The full-length open reading frame (ORF) (GenBank accession number AY254196 ) was amplified"]. AY254196 is one of the two mRNAs on
   the Q6NZ04 record (EMBL AAO83592.1), so the 2006 paper is about six1b.
-- Bessarab et al. 2008 renamed it [PMID:18789916 "In zebrafish, there are two close homologs of
-  Six1: six1a (known earlier as six1) and six1b identified in this study."] Their "six1a" = ZFIN
+- Bessarab et al. 2008 renamed it [source: PMID:18789916 "In zebrafish, there are two close homologs of Six1: six1a (known earlier as six1) and six1b identified in this study."] Their "six1a" = ZFIN
   six1b (this gene); their new "six1b" = ZFIN six1a. ZFIN attaches the 2008 morpholino rows
   (ZDB-MRPHLNO-081211-1, -2) to six1b, consistent with this.
 - Lin et al. 2009 "Six1a" craniofacial paper: ZFIN attaches its morpholino ZDB-MRPHLNO-060606-5
@@ -45,74 +42,43 @@ cloned as "six1" and later renamed "six1a" by the Korzh lab, then renamed six1b 
   (ZDB-GENE-040718-155), not on six1b.** This looks like a paralog mis-attribution caused by the
   paper's use of the name "Six1a"; flagged for the six1a reviewer and as a curation gap here
   (NEW GO:2000980 on six1b).
-- Nord et al. 2013 knocked down both paralogs under the ZFIN names [PMID:23444384 "In both six1a
-  and six1b morphant embryos, Pax7(+) cells are initially formed but fail to proliferate"].
-- O'Brien et al. 2014 use ZFIN names [PMID:24634509 "there are two SIX1 orthologs in zebrafish,
-  six1a and six1b (that latter of which was formerly known as six1a ; hereafter"].
+- Nord et al. 2013 knocked down both paralogs under the ZFIN names [source: PMID:23444384 "In both six1a and six1b morphant embryos, Pax7(+) cells are initially formed but fail to proliferate"].
+- O'Brien et al. 2014 use ZFIN names [source: PMID:24634509 "there are two SIX1 orthologs in zebrafish, six1a and six1b (that latter of which was formerly known as six1a ; hereafter"].
 - Duong et al. 2025 and Talbot et al. 2019 use ZFIN names; six1b mutant allele from Talbot 2019
-  [PMID:40311730 "Both the six1b and six2a mutant alleles are predicted to cause protein truncations
-  that eliminate the homeodomain"].
+  [source: PMID:40311730 "Both the six1b and six2a mutant alleles are predicted to cause protein truncations that eliminate the homeodomain"].
 
 ## Literature findings
 
 ### Molecular function
-- Transcription factor that needs its DNA-binding homeodomain in vivo [PMID:21745464 "These
-  results strongly suggest that the DNA-binding domain of Six1a is crucial for its function in both
-  sensory and neuronal lineages."]
+- Transcription factor that needs its DNA-binding homeodomain in vivo [source: PMID:21745464 "These results strongly suggest that the DNA-binding domain of Six1a is crucial for its function in both sensory and neuronal lineages."]
 - Transactivates a Six-responsive (ARE) luciferase reporter in COS-7 cells, lost with BOR-type
-  homeodomain mutations [PMID:21745464 "When Six1a is expressed in our reporter system, the absolute
-  luciferase activity (ALA) is increased by 35% compared to the baseline luciferase activity
-  observed when the reporter construct is transfected alone (Fig. 2A), showing that Six1a can act as
-  a transcriptional activator."; "Furthermore, this trans-activation is impaired when a Six1a
-  DNA-binding site is mutated"].
+  homeodomain mutations [source: PMID:21745464 "When Six1a is expressed in our reporter system, the absolute luciferase activity (ALA) is increased by 35% compared to the baseline luciferase activity observed when the reporter construct is transfected alone (Fig. 2A), showing that Six1a can act as a transcriptional activator."] [source: PMID:21745464 "Furthermore, this trans-activation is impaired when a Six1a DNA-binding site is mutated"].
 - Binds Eya1 (coactivator) and Gro1 (corepressor) by GST pulldown, with opposite effects on
-  reporter output [PMID:21745464 "Direct interactions between Six1a and Eya1 were confirmed by
-  GST-pulldown experiments (Fig. S5)."; "The direct binding of Gro1 to Six1a was also confirmed by
-  GST-pulldown experiments (Fig. S5)."; "showing that Eya1 and Six1a can act synergistically to
-  activate the transcription of Six1a targets"; "demonstrating that Six1a and Gro1 can act
-  synergistically to repress the transcription of Six1a targets"].
+  reporter output [source: PMID:21745464 "Direct interactions between Six1a and Eya1 were confirmed by GST-pulldown experiments (Fig. S5)."] [source: PMID:21745464 "The direct binding of Gro1 to Six1a was also confirmed by GST-pulldown experiments (Fig. S5)."] [source: PMID:21745464 "showing that Eya1 and Six1a can act synergistically to activate the transcription of Six1a targets"] [source: PMID:21745464 "demonstrating that Six1a and Gro1 can act synergistically to repress the transcription of Six1a targets"].
 - Eya-binding (R110W) needed in hair cell lineage, eh1/Gro-binding in neuronal lineage
-  [PMID:21745464 "These results show that Six1a interaction with an Eya factor is necessary for
-  Six1a function in the sensory but not neuronal lineage."; "These results show that Six1a
-  interaction with a Gro factor is necessary for Six1a function in the neuronal lineage but not
-  sensory lineage."]. The GST pulldowns are in supplementary Fig. S5, not in the cached text.
+  [source: PMID:21745464 "These results show that Six1a interaction with an Eya factor is necessary for Six1a function in the sensory but not neuronal lineage."] [source: PMID:21745464 "These results show that Six1a interaction with a Gro factor is necessary for Six1a function in the neuronal lineage but not sensory lineage."]. The GST pulldowns are in supplementary Fig. S5, not in the cached text.
 - Subcellular location: no zebrafish localisation data found; nucleus and cytoplasm on the record
   are by similarity to human SIX1 (Q15475).
 
 ### Inner ear
-- Opposing roles in hair cell vs statoacoustic ganglion (SAG) neuron lineages [PMID:17035528
-  "Gain- and loss-of-function experiments show that six1 has opposing roles in hair cell and
-  neuronal lineages."; "It promotes hair cell fate and, conversely, inhibits neuronal fate by
-  differentially affecting cell proliferation and cell death in these lineages."]
+- Opposing roles in hair cell vs statoacoustic ganglion (SAG) neuron lineages [source: PMID:17035528 "Gain- and loss-of-function experiments show that six1 has opposing roles in hair cell and neuronal lineages."] [source: PMID:17035528 "It promotes hair cell fate and, conversely, inhibits neuronal fate by differentially affecting cell proliferation and cell death in these lineages."]
 - MO halves utricular (anterior macula) hair cells and doubles SAG neurons; posterior macula
-  unaffected; other cranial ganglia unaffected [PMID:17035528 "At 3 dpf in six1 -MO-injected
-  embryos, there are more HuC-positive cells"; "Therefore, it seems that six1 is only involved in the
-  formation of neurons in the SAG."]
+  unaffected; other cranial ganglia unaffected [source: PMID:17035528 "At 3 dpf in six1 -MO-injected embryos, there are more HuC-positive cells"] [source: PMID:17035528 "Therefore, it seems that six1 is only involved in the formation of neurons in the SAG."]
 - Upstream of neurog1 (epistasis), acts via dacha/dachb in hair cells; expression depends on
-  pax2b, pax8, foxi1 [PMID:17035528 "We also showed that six1 expression in the inner ear is
-  controlled by pax2b , pax8 , and foxi1"].
+  pax2b, pax8, foxi1 [source: PMID:17035528 "We also showed that six1 expression in the inner ear is controlled by pax2b , pax8 , and foxi1"].
 - Expression in cranial placode, olfactory/otic/lateral line placodes, inner ear, neuromasts
-  [PMID:15254912 "in situ hybridization showed their subsequent expression in the cranial placode
-  and later in the olfactory, otic, and lateral line placodes, inner ear, and neuromasts"]. No
+  [source: PMID:15254912 "in situ hybridization showed their subsequent expression in the cranial placode and later in the olfactory, otic, and lateral line placodes, inner ear, and neuromasts"]. No
   functional study of six1b in the lateral line was found.
 
 ### Muscle
-- Fast muscle differentiation onset; myog initiation [PMID:18789916 "We conclude that Six1a plays
-  an essential role at the onset of fast muscle differentiation."]
-- Craniofacial muscles, myod downstream [PMID:19409884 "we demonstrated that Six1a was required for
-  sternohyoideus, medial rectus, inferior rectus, and all pharyngeal arch muscle development"].
+- Fast muscle differentiation onset; myog initiation [source: PMID:18789916 "We conclude that Six1a plays an essential role at the onset of fast muscle differentiation."]
+- Craniofacial muscles, myod downstream [source: PMID:19409884 "we demonstrated that Six1a was required for sternohyoideus, medial rectus, inferior rectus, and all pharyngeal arch muscle development"].
 - Pax7+ dermomyotome progenitor proliferation, with six1a [PMID:23444384].
-- Cooperates with six1a in primary myogenesis, target of miR-30a [PMID:24634509 "These data
-  demonstrate that zebrafish six1a and six1b cooperate to mediate primary myogenesis."].
-- Hypaxial/fin muscle precursor migration (with six1a, six4a, six4b) [PMID:31023879 "These genes
-  are required for movement away from somites and later to partition two muscles within the fin
-  bud."]. Abstract only; whether six1b alone is required is not stated in the abstract.
+- Cooperates with six1a in primary myogenesis, target of miR-30a [source: PMID:24634509 "These data demonstrate that zebrafish six1a and six1b cooperate to mediate primary myogenesis."].
+- Hypaxial/fin muscle precursor migration (with six1a, six4a, six4b) [source: PMID:31023879 "These genes are required for movement away from somites and later to partition two muscles within the fin bud."]. Abstract only; whether six1b alone is required is not stated in the abstract.
 
 ### Other
-- Adenohypophysis: six1 MO alone has no effect, enhances eya1 mutant defects [PMID:16458879 "Some of
-  the adenohypophyseal defects of eya1 mutants are moderately enhanced in combination with
-  antisense-mediated loss of Six1 function, which per se does not affect pituitary cell
-  differentiation."]
+- Adenohypophysis: six1 MO alone has no effect, enhances eya1 mutant defects [source: PMID:16458879 "Some of the adenohypophyseal defects of eya1 mutants are moderately enhanced in combination with antisense-mediated loss of Six1 function, which per se does not affect pituitary cell differentiation."]
 - Heart: six1b;six2a double mutants (not single) reduce surplus cardiomyocytes in RA-deficient
   embryos [PMID:40311730]. Not annotated; conditional phenotype, no NEW row.
 

@@ -20,8 +20,7 @@ prerequisite for the downstream inositol acylation and mannosylation steps of GP
 
 ## Enzyme activity — experimental
 
-[PMID:10085243 Watanabe et al. 1999 "The second step of GPI biosynthesis is
-de-N-acetylation of N-acetylglucosaminylphosphatidylinositol (GlcNAc-PI)"] — recombinant
+[source: PMID:10085243 "The second step of GPI biosynthesis is de-N-acetylation of N-acetylglucosaminylphosphatidylinositol (GlcNAc-PI)"] (Watanabe et al. 1999) — recombinant
 rat PIG-L purified from E. coli "has GlcNAc-PI de-N-acetylase activity in vitro"; yeast
 homologue Gpi12p (YMR281W) complements PIG-L-deficient mammalian cells and its disruption is
 lethal in S. cerevisiae; "the de-N-acetylation step is also indispensable in yeasts". This

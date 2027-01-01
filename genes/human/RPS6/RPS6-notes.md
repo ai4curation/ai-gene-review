@@ -18,8 +18,7 @@ accepted; RNA binding from mRNA interactome capture kept non-core; nucleus from 
 membrane from an NK cell membrane proteome marked over-annotated (ER-bound ribosomes co-purify, no membrane feature).
 
 Key findings:
-- Core: 40S structural protein [PMID:8706699 "This allowed us to identify all proteins from the 40S human ribosomal
-  subunit in the HPLC elution profile."]; SSU processome component (UniProt, from the cryo-EM structures of
+- Core: 40S structural protein [source: PMID:8706699 "This allowed us to identify all proteins from the 40S human ribosomal subunit in the HPLC elution profile."]; SSU processome component (UniProt, from the cryo-EM structures of
   PMID:34516797, whose cached abstract does not name eS6); nucleolar targeting [PMID:8590812].
 
 Decisions worth a second look:

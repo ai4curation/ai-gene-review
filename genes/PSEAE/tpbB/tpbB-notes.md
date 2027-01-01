@@ -7,20 +7,12 @@ No deep-research provider was available; literature checked by hand on 2026-11-0
 
 - TpbB/YfiN is an inner-membrane diguanylate cyclase (2 TM helices, periplasmic PAS-like
   domain, cytoplasmic HAMP and GGDEF domains; UniProt topology).
-- A purified truncated YfiN makes c-di-GMP from GTP [PMID:20300602 "In accordance with these
-  findings, truncated-YfiN-His6 generated c-di-GMP from GTP, confirming that YfiN functions as a
-  DGC (Figure 2A)."].
-- YfiR represses it and YfiB relieves that repression [PMID:20300602 "Together, these data
-  strongly suggest that YfiR functions to negatively regulate YfiN, and that the ΔyfiR SCV
-  phenotype results from de-repression of YfiN DGC activity, leading to increased levels of
-  c-di-GMP."].
+- A purified truncated YfiN makes c-di-GMP from GTP [source: PMID:20300602 "In accordance with these findings, truncated-YfiN-His6 generated c-di-GMP from GTP, confirming that YfiN functions as a DGC (Figure 2A)."].
+- YfiR represses it and YfiB relieves that repression [source: PMID:20300602 "Together, these data strongly suggest that YfiR functions to negatively regulate YfiN, and that the ΔyfiR SCV phenotype results from de-repression of YfiN DGC activity, leading to increased levels of c-di-GMP."].
 - The cytosolic HAMP-GGDEF construct is active in real time, and it is not product-inhibited
-  [PMID:24278422 "Here we show that, unlike other DGC enzymes, YfiN does not undergo product
-  feedback inhibition, and that the in vitro activity depends on the presence of the HAMP
-  domain."].
+  [source: PMID:24278422 "Here we show that, unlike other DGC enzymes, YfiN does not undergo product feedback inhibition, and that the in vitro activity depends on the presence of the HAMP domain."].
 - Genetics: loss of tpbB suppresses the tpbA (phosphatase) mutant's high-c-di-GMP phenotypes
-  [PMID:19543378 "Loss of an uncharacterized GGDEF protein, PA1120 (TpbB), suppressed these
-  phenotypes, indicating that TpbA controls c-di-GMP production through TpbB."].
+  [source: PMID:19543378 "Loss of an uncharacterized GGDEF protein, PA1120 (TpbB), suppressed these phenotypes, indicating that TpbA controls c-di-GMP production through TpbB."].
 
 ## Verbatim excerpts from PMID:16477007 full text (PMC1413825, PMC web page, read 2026-11-05)
 

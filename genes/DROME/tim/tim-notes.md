@@ -28,27 +28,27 @@ Date: 2026-11-16. De-novo review for the MOD descriptions project (IBA-novel bat
 ## Core biology
 
 - TIM was cloned as a PER-binding protein; a segment of TIM binds the PER PAS region
-  [PMID:7481773 "A restricted segment of TIM binds directly to a part of the PER dimerization domain PAS."].
+  [source: PMID:7481773 "A restricted segment of TIM binds directly to a part of the PER dimerization domain PAS."].
 - tim null mutants are arrhythmic for eclosion and locomotor activity
-  [PMID:8128246 "a clock mutation, timeless (tim), is described that produces arrhythmia for both behaviors"],
+  [source: PMID:8128246 "a clock mutation, timeless (tim), is described that produces arrhythmia for both behaviors"],
   and PER fails to enter the nucleus in tim mutants
-  [PMID:8128247 "the nuclear localization of PER is blocked by timeless (tim)"].
+  [source: PMID:8128247 "the nuclear localization of PER is blocked by timeless (tim)"].
 - tim RNA cycles with per and is under PER/TIM feedback
-  [PMID:7481772 "The tim RNA oscillations were found to be dependent on the presence of PER and TIM proteins"].
+  [source: PMID:7481772 "The tim RNA oscillations were found to be dependent on the presence of PER and TIM proteins"].
 - CLK-CYC activate per and tim; PER and TIM block CLK transactivation
-  [PMID:9616122 "PERIOD and TIMELESS proteins blocked dCLOCK's ability to transactivate their promoters via the E-box."].
+  [source: PMID:9616122 "PERIOD and TIMELESS proteins blocked dCLOCK's ability to transactivate their promoters via the E-box."].
   But nuclear TIM alone does not repress
-  [PMID:12944510 "Unlike PER, nuclear TIM alone has no ability to repress transcription."]; its main
+  [source: PMID:12944510 "Unlike PER, nuclear TIM alone has no ability to repress transcription."]; its main
   role is to stabilise PER and set the timing of its nuclear entry
-  [PMID:12944510 "We propose that TIM drives cycles of PER expression by regulating its stability"].
+  [source: PMID:12944510 "We propose that TIM drives cycles of PER expression by regulating its stability"].
 - PER-TIM binding and nuclear entry timing in S2 cells
-  [PMID:16410523 "these proteins bind rapidly and persist in the cytoplasm while gradually accumulating in discrete foci"].
+  [source: PMID:16410523 "these proteins bind rapidly and persist in the cytoplasm while gradually accumulating in discrete foci"].
 - Light input: TIM is rapidly degraded by light
-  [PMID:8625406 "the expression of TIM, but not PER, is rapidly reduced by light, suggesting that TIM mediates light-induced resetting of the circadian clock"];
+  [source: PMID:8625406 "the expression of TIM, but not PER, is rapidly reduced by light, suggesting that TIM mediates light-induced resetting of the circadian clock"];
   CRY binds TIM in a light-dependent way
-  [PMID:10417378 "CRY and TIM are part of the same complex and directly interact in yeast in a light-dependent fashion."];
+  [source: PMID:10417378 "CRY and TIM are part of the same complex and directly interact in yeast in a light-dependent fashion."];
   the F-box protein JET targets TIM for degradation
-  [PMID:16794082 "Expression of JET along with the circadian photoreceptor cryptochrome (CRY) in cultured S2R cells confers light-dependent degradation onto TIM"].
+  [source: PMID:16794082 "Expression of JET along with the circadian photoreceptor cryptochrome (CRY) in cultured S2R cells confers light-dependent degradation onto TIM"].
   The TIM light response is relevant to phase shifts [PMID:9697866].
 - Natural ls-tim/s-tim polymorphism affects diapause and light sensitivity [PMID:17600215, PMID:17068124].
 - Outputs that need tim: mating activity rhythm [PMID:11470898], male copulation duration (clock
@@ -59,19 +59,19 @@ Date: 2026-11-16. De-novo review for the MOD descriptions project (IBA-novel bat
 ## The DNA replication question (key IBA test)
 
 - Drosophila has two TIMELESS-family genes. tim1 (tim) arose by duplication from tim2 (timeout)
-  [PMID:20153199 "Phylogenetic analyses suggest that tim1 originated as a duplication of tim2 around the time of the Cambrian explosion."].
+  [source: PMID:20153199 "Phylogenetic analyses suggest that tim1 originated as a duplication of tim2 around the time of the Cambrian explosion."].
   The single TIMELESS of most organisms is the tim2 type and works in DNA synthesis
-  [PMID:20153199 "Many organisms possess a single tim2-like gene that has been implicated in DNA synthesis"].
+  [source: PMID:20153199 "Many organisms possess a single tim2-like gene that has been implicated in DNA synthesis"].
   Fly tim2 is essential for chromosome integrity
-  [PMID:20153199 "tim2 is an essential gene required for normal DNA metabolism and chromosome integrity"].
+  [source: PMID:20153199 "tim2 is an essential gene required for normal DNA metabolism and chromosome integrity"].
 - Hardin's review noted the second fly tim gene and that mouse Tim may not be the ortholog of fly tim
-  [PMID:11178250 "Searching the Drosophila genome database has, however, led to the discovery of another tim gene, thus opening up the possibility that mTim is not the true homolog of the Drosophila tim clock gene [6]."];
+  [source: PMID:11178250 "Searching the Drosophila genome database has, however, led to the discovery of another tim gene, thus opening up the possibility that mTim is not the true homolog of the Drosophila tim clock gene [6]."];
   mouse Tim is essential for development
-  [PMID:10903565 "mTim is essential for embryonic development, but does not have substantiated circadian function"].
+  [source: PMID:10903565 "mTim is essential for embryonic development, but does not have substantiated circadian function"].
 - The tim1-type gene is dispensable for replication across animals: honey bee has no tim1
-  [PMID:17065608 "The honey bee genome does not encode an ortholog of Drosophila Timeless (Tim1)"],
+  [source: PMID:17065608 "The honey bee genome does not encode an ortholog of Drosophila Timeless (Tim1)"],
   and mammals lost the Drosophila-type set
-  [PMID:17065608 "Drosophila diverged from the ancestral insect clock and specialized in using a set of clock gene orthologs that was lost by both mammals and bees"].
+  [source: PMID:17065608 "Drosophila diverged from the ancestral insect clock and specialized in using a set of clock gene orthologs that was lost by both mammals and bees"].
 - tim null flies (tim01) develop to adults and mate [PMID:8128246, PMID:11470898], unlike loss of a
   replisome TIMELESS (tim2 knockout lethality in flies; mouse Tim essential).
 - PANTHER tree (tim-bioinformatics/RESULTS.md): the five replication IBDs sit on the family root

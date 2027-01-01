@@ -11,8 +11,7 @@ transactivation-capable Rel subunit rather than as an ankyrin-repeat precursor.
 
 c-Rel binds kappaB DNA motifs on its own or as a heterodimer with p50 or p65 in
 the same recombinant-protein study that defined optimal p50 and p65 motifs
-[PMID:1406630, "the product of the proto-oncogene c-rel can bind to similar DNA
-motifs"]. The accepted core rows therefore center on RNA polymerase II
+[source: PMID:1406630 "the product of the proto-oncogene c-rel can bind to similar DNA motifs"]. The accepted core rows therefore center on RNA polymerase II
 cis-regulatory DNA binding, NF-kappaB dimer complexes, chromatin/nuclear
 localization, and positive regulation of RNA polymerase II transcription.
 
@@ -22,8 +21,7 @@ The largest block of REL GOA rows consists of BioPlex and other high-throughput
 a curatable molecular function in this project.
 
 REL also has experimental rows for repression of IFNB1 through YY1 after TLR3
-signaling [PMID:22065573, "via induction of transcriptional repressor protein
-YY1"]. This is a supported c-Rel/RelB regulatory context, but it is secondary to
+signaling [source: PMID:22065573 "via induction of transcriptional repressor protein YY1"]. This is a supported c-Rel/RelB regulatory context, but it is secondary to
 the core c-Rel NF-kappaB DNA-binding transcription factor function.
 
 ## Automated research

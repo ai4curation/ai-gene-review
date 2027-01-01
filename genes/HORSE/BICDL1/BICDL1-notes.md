@@ -19,12 +19,10 @@ deep-research file exists; review is based on cached primary literature.
 - Mouse K512 (Rab6 binding) -> horse K510; mouse W166 (cryo-EM coiled-coil registry) -> horse W164.
 
 ### Literature
-- Schlager 2010 [PMID:20360680 "the conserved C-terminal domain of BICDR-1 directly binds to Rab6A and
-  Rab6B"]; dynein/dynactin binding, KIF1C binding, pericentrosomal localisation, restricts Rab6/NPY
+- Schlager 2010 [source: PMID:20360680 "the conserved C-terminal domain of BICDR-1 directly binds to Rab6A and Rab6B"]; dynein/dynactin binding, KIF1C binding, pericentrosomal localisation, restricts Rab6/NPY
   vesicle delivery to neurites.
-- Schlager 2014 [PMID:25176647 "BICD-related protein 1 (BICDR-1) accelerates minus-end-directed vesicle
-  movements"].
-- Urnavicius 2018 [PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"] (mouse BICDR1).
+- Schlager 2014 [source: PMID:25176647 "BICD-related protein 1 (BICDR-1) accelerates minus-end-directed vesicle movements"].
+- Urnavicius 2018 [source: PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"] (mouse BICDR1).
 - Chaaban & Carter 2022 [PMID:36071160] tandem BICDR adaptors on microtubule-bound dynein-dynactin.
 - Mouse Bicdl1 point-mutant retinal phenotype [PMID:42774019] is downstream organismal phenotype; not annotated.
 

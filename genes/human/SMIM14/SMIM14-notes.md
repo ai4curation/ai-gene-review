@@ -18,24 +18,14 @@ studies; none were found in PubMed under either symbol.
 
 ## PMID:24499674 (Jun et al. 2014, BMB Rep; full text cached)
 
-- Expression: mouse orthologue transcript in all tissues tested: [PMID:24499674 "The mouse
-  C4orf34 (mC4orf34) gene was ubiquitously expressed in mouse tissues including the heart,
-  thymus and hippocampus (Fig. 1B)."]
-- ER localisation of tagged human protein in HeLa/HEK293T: [PMID:24499674 "hC4orf34-EGFP
-  was co-localized with endogenous calnexin (Fig. 2B), suggesting ER targeting of
-  hC4orf34-EGFP."] and Sec61 co-localisation [PMID:24499674 "Human hC4orf34-3xFLAG was
-  co-localized with Sec61-EGFP (Fig. 2B), further confirming the ER localization of
-  hC4orf34-3xFLAG."]
-- ER retention mapped to the TM domain (no canonical KKXX/RR motif): [PMID:24499674 "our
-  results suggest that TMD of hC4orf34 might have an ER retention signal."]
-- Topology by engineered glycosylation sites: N terminus lumenal: [PMID:24499674 "These
-  results suggested that the N-terminus of hC4orf34 might be localized at the luminal side
-  of the ER"]. Note: SMIM14 has no cleavable signal peptide, so an N-lumenal/C-cytosolic
+- Expression: mouse orthologue transcript in all tissues tested: [source: PMID:24499674 "The mouse C4orf34 (mC4orf34) gene was ubiquitously expressed in mouse tissues including the heart, thymus and hippocampus (Fig. 1B)."]
+- ER localisation of tagged human protein in HeLa/HEK293T: [source: PMID:24499674 "hC4orf34-EGFP was co-localized with endogenous calnexin (Fig. 2B), suggesting ER targeting of hC4orf34-EGFP."] and Sec61 co-localisation [source: PMID:24499674 "Human hC4orf34-3xFLAG was co-localized with Sec61-EGFP (Fig. 2B), further confirming the ER localization of hC4orf34-3xFLAG."]
+- ER retention mapped to the TM domain (no canonical KKXX/RR motif): [source: PMID:24499674 "our results suggest that TMD of hC4orf34 might have an ER retention signal."]
+- Topology by engineered glycosylation sites: N terminus lumenal: [source: PMID:24499674 "These results suggested that the N-terminus of hC4orf34 might be localized at the luminal side of the ER"]. Note: SMIM14 has no cleavable signal peptide, so an N-lumenal/C-cytosolic
   orientation from an internal anchor is what is sometimes called type III; the paper uses
   "type I". Either way, lumenal N terminus and cytosolic proline-rich C terminus.
 - Function: only speculation (Ca2+ homeostasis, ER stress) in the abstract. The one
-  functional test was negative: [PMID:24499674 "This result indicates that gene expression
-  of hC4orf34 is not changed by ER stress (Fig. 4)."] No Ca2+ experiment was done.
+  functional test was negative: [source: PMID:24499674 "This result indicates that gene expression of hC4orf34 is not changed by ER stress (Fig. 4)."] No Ca2+ experiment was done.
 - Caveat: the abstract says "highly conserved from invertebrate to mammalian cells", but
   the alignment for C4orf34 shows human, mouse, zebrafish and Xenopus only (the Aplysia
   sequence in Fig. 1A belongs to C4orf52). Vertebrate conservation is supported;

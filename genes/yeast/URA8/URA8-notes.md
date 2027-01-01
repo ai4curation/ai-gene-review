@@ -3,9 +3,9 @@
 Review context: YeastPathways module `de_novo_pyrimidine_synthesis` (CTP synthase step, EC 6.3.4.2, CTPSYN-RXN).
 
 ## Evidence journal
-- Minor CTP synthase isozyme, cloned as synthetic-lethal partner of ura7 [PMID:8121398 "a second gene, named URA8, which also encodes a CTP synthetase"]; double null lethal [PMID:8121398 "simultaneous presence of null alleles both URA7 and URA8 is lethal"]; URA7 is the major gene [PMID:8121398 "URA7 appears to be the major gene for CTP biosynthesis"].
-- Purified from cytosol, kinetics, dimer-tetramer, GTP activation, CTP inhibition [PMID:7559626 "URA8-encoded CTP synthetase was purified to apparent homogeneity by ammonium sulfate fractionation of the cytosolic fraction"; "existed as a dimer which oligomerized to a tetramer in the presence of its substrates UTP and ATP"].
-- Forms cytoplasmic filaments (cytoophidia) with Ura7 [PMID:20713603 "Ura7p and Ura8p, which both encode for CTP synthases in S. cerevisiae, coassembled into a common filament"].
+- Minor CTP synthase isozyme, cloned as synthetic-lethal partner of ura7 [source: PMID:8121398 "a second gene, named URA8, which also encodes a CTP synthetase"]; double null lethal [source: PMID:8121398 "simultaneous presence of null alleles both URA7 and URA8 is lethal"]; URA7 is the major gene [source: PMID:8121398 "URA7 appears to be the major gene for CTP biosynthesis"].
+- Purified from cytosol, kinetics, dimer-tetramer, GTP activation, CTP inhibition [source: PMID:7559626 "URA8-encoded CTP synthetase was purified to apparent homogeneity by ammonium sulfate fractionation of the cytosolic fraction"] [source: PMID:7559626 "existed as a dimer which oligomerized to a tetramer in the presence of its substrates UTP and ATP"].
+- Forms cytoplasmic filaments (cytoophidia) with Ura7 [source: PMID:20713603 "Ura7p and Ura8p, which both encode for CTP synthases in S. cerevisiae, coassembled into a common filament"].
 - UniProt: catalytic activity RHEA:26426, EC 6.3.4.2; pathway CTP biosynthesis via de novo pathway step 2/2 [UniProt:P38627].
 
 ## Curation observations

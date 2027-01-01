@@ -39,22 +39,14 @@ with `just fetch-pmid` (PMID:20508617, PMID:11237715; PMID:16428300 was already 
 ### Experimental findings in human (or human proteins)
 
 - E2 for ISG15: purified from IFN-beta-treated A549 cells as the E2 charged by E1(ISG15)
-  and identified by Edman sequencing as UbcH8 [PMID:15131269 "Its sequence, AEEFTLR, was
-  identical to a sequence in UbcH8 (amino acids 149-155), an E2 for Ub"]; E1(ISG15)-dependent
-  thioester transfer in vitro with purified proteins [PMID:15131269 "These results indicate
-  that ISG15 was transferred from E1 ISG15 to UbcH8, and that UbcH8 functions as an E2 for
-  ISG15."]; siRNA in IFN-treated HeLa cells reduced ISGylation [PMID:15131269 "UbcH8 serves
-  as a major E2 enzyme for ISG15 conjugation in vivo"]. UbcH5b gave no ISG15 thioester and
+  and identified by Edman sequencing as UbcH8 [source: PMID:15131269 "Its sequence, AEEFTLR, was identical to a sequence in UbcH8 (amino acids 149-155), an E2 for Ub"]; E1(ISG15)-dependent
+  thioester transfer in vitro with purified proteins [source: PMID:15131269 "These results indicate that ISG15 was transferred from E1 ISG15 to UbcH8, and that UbcH8 functions as an E2 for ISG15."]; siRNA in IFN-treated HeLa cells reduced ISGylation [source: PMID:15131269 "UbcH8 serves as a major E2 enzyme for ISG15 conjugation in vivo"]. UbcH5b gave no ISG15 thioester and
   UbcH7 about 5% of UbcH8.
-- Independent confirmation [PMID:15485925 "The reduction of Ubc8 expression by small
-  interfering RNA causes a decrease in protein ISGylation in HeLa cells upon interferon
-  treatment."]; UbcH7/UbcM4 and Ubc9 do not support ISGylation.
-- Interferon-inducible [PMID:15131269 "the UbcH8 gene is transcriptionally induced by
-  IFN-α/β"].
+- Independent confirmation [source: PMID:15485925 "The reduction of Ubc8 expression by small interfering RNA causes a decrease in protein ISGylation in HeLa cells upon interferon treatment."]; UbcH7/UbcM4 and Ubc9 do not support ISGylation.
+- Interferon-inducible [source: PMID:15131269 "the UbcH8 gene is transcriptionally induced by IFN-α/β"].
 - Ubiquitin E2: cloned as an E6AP (HECT) interactor; supports E6AP ubiquitination of an
   E6-independent substrate [PMID:9153201]. With the yeast HECT Rsp5p, UbcH8 supports
-  polyubiquitination of WBP2 in vitro [PMID:15131269 "Rsp5p catalyzed efficient
-  polyubiquitination of WBP2 in the presence of E1 Ub and UbcH8"]. Partners with RING/RBR E3s:
+  polyubiquitination of WBP2 in vitro [source: PMID:15131269 "Rsp5p catalyzed efficient polyubiquitination of WBP2 in the presence of E1 Ub and UbcH8"]. Partners with RING/RBR E3s:
   Staring/RNF40 (syntaxin 1 degradation) [PMID:12121982], Dorfin/RNF19A [PMID:11237715],
   p53RFP/RNF144B [PMID:16427630], NKLAM/RNF19B [PMID:16709802]; SIAH1 with UBCH8 targets
   FLT3-ITD for proteasomal degradation [PMID:20508617].

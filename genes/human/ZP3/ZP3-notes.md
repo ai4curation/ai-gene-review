@@ -5,7 +5,7 @@ cached publications and the UniProt record.
 
 ## Function
 - Egg-coat structural glycoprotein: polymers of ZP2 and ZP3 cross-linked by ZP1
-  [file:human/ZP3/ZP3-uniprot.txt "Polymers of ZP2 and ZP3 organized into long filaments cross-"]; ZP-domain
+  [source: file:human/ZP3/ZP3-uniprot.txt "Polymers of ZP2 and ZP3 organized into long filaments cross-"]; ZP-domain
   self-assembly [PMID:26879157].
 - Sperm receptor and inducer of the acrosome reaction: recombinant ZP3 beads bind capacitated human sperm
   [PMID:19700799]; native ZP3 induces the acrosome reaction, glycosylation-dependent [PMID:18667750]; fragments
@@ -25,5 +25,5 @@ cached publications and the UniProt record.
 ## Localization conclusion (surface benchmark)
 Extracellular: mature ZP3 is the cleaved ectodomain incorporated into the **zona pellucida (egg coat)**, outside
 the oocyte plasma membrane. The precursor is a single-pass type I membrane protein cleaved before the TM
-[UniProt "Proteolytically cleaved before the transmembrane segment to yield"], so plasma-membrane rows are kept
+[source: file:human/ZP3/ZP3-uniprot.txt "Proteolytically cleaved before the transmembrane segment to yield"] (UniProt), so plasma-membrane rows are kept
 as a precursor/trafficking location only, not as the functional site.

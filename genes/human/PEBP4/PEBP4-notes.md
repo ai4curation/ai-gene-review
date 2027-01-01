@@ -4,7 +4,7 @@ PEBP4 forms a ternary scaffold with RAF1 and MEK. [PMID:19197339](https://pubmed
 
 Depletion links endogenous PEBP4 to signaling during human myoblast differentiation. [PMID:19197339](https://pubmed.ncbi.nlm.nih.gov/19197339/) “Downregulation of PEBP4 by short hairpin RNA in human myoblasts increases MEK signalling and inhibits differentiation; by contrast, PEBP4 overexpression enhances differentiation.”
 
-An earlier study also detected RAF1 and MEK1 binding. [PMID:15302887](https://pubmed.ncbi.nlm.nih.gov/15302887/) “Co-precipitation and in vitro protein binding assay demonstrated that hPEBP4 interacts with Raf-1 and MEK1.”
+Wang et al. withdrew the 2004 paper on PEBP4. PubMed identifies the original article in the withdrawal notice: “Retraction of J Biol Chem. 2004 Oct 29;279(44):45855-64. doi: 10.1074/jbc.M405147200.” The scaffold assignment above rests on Garcia et al.’s independent complex-formation and concentration-response measurements. [Original article, PMID:15302887](https://pubmed.ncbi.nlm.nih.gov/15302887/) · [Withdrawal, PMID:32978330](https://pubmed.ncbi.nlm.nih.gov/32978330/)
 
 Tag placement changed detection of secreted PEBP4. [PMID:27033522](https://pubmed.ncbi.nlm.nih.gov/27033522/) “Our data revealed that both mouse and human PEBP4 were secreted when the epitope was tagged at their C-termini.”
 

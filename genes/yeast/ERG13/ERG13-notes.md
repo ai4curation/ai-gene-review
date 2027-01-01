@@ -3,7 +3,7 @@
 UniProt P54839; HMG-CoA synthase, EC 2.3.3.10; thiolase-like superfamily [UniProt:P54839].
 
 ## Evidence journal
-- Mutants: [PMID:6148937 "Mutants deficient in beta-hydroxy-beta-methylglutaryl-CoA synthase belong to two unlinked complementation groups, erg 11 and erg 13."] (historical erg11 group, not CYP51); anaerobic mevalonate requirement [PMID:6148937].
+- Mutants: [source: PMID:6148937 "Mutants deficient in beta-hydroxy-beta-methylglutaryl-CoA synthase belong to two unlinked complementation groups, erg 11 and erg 13."] (historical erg11 group, not CYP51); anaerobic mevalonate requirement [PMID:6148937].
 - PMID:12702274 is abstract-only and about FPP synthase/dolichol; UniProt cites it for Erg13 function and an erg13 disruption phenotype ("Drastically increases HMG2 half-life") [UniProt:P54839], so curator IMP rows deferred to (ACCEPT).
 - Single HMGS in yeast; no ketogenic mitochondrial isoform.
 

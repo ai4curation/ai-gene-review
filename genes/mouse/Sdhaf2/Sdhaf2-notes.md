@@ -84,9 +84,7 @@ ProtNLM2 output.
 - PAINT: eukaryotic node PTN000279729 has IBDs for GO:0005739, GO:0006099, GO:0006121,
   GO:0034553 (seeds SGD:S000005432 Sdh5, UniProtKB:Q9NX18, AT5G51040). No EMT, Wnt or
   protein-FAD linkage term was propagated: treated as deliberate.
-- Gene-level function [PMID:19628817 "Sdh5 is required for SDH-dependent respiration and for
-  Sdh1 flavination"]; human mechanism [PMID:32887801 "works in synergy with SDHAF2 to properly
-  orient the flavin and capping domains of SDHA"].
+- Gene-level function [source: PMID:19628817 "Sdh5 is required for SDH-dependent respiration and for Sdh1 flavination"]; human mechanism [source: PMID:32887801 "works in synergy with SDHAF2 to properly orient the flavin and capping domains of SDHA"].
 
 ### Decisions
 

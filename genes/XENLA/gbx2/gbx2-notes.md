@@ -14,16 +14,11 @@ Reviewed 2026-10-05 by claude-code.
   A0ACK5WZN6 gbx2.2.L 339/340 identical; A6H8J9 / A0AA58EVU7 gbx2.1.L 333/340;
   Q90YY2 ("Gbx2b", gbx2.S/gbx2.1.S) and A0A8J0PTF7 324 identical (336 aa);
   A0A1L8EPH5 gbx2.2.S 316/340.
-- Tour et al. 2001 found two X. laevis Gbx2 genes [PMID:11684099 "Two Gbx2 genes
-  were identified in Xenopus laevis, differing in 13 amino acids, including a
-  change in the homeodomain."] and [PMID:11684099 "Both genes encode functionally
-  homologous proteins, which differ primarily in their temporal and spatial
-  expression patterns."]. Q90YY2 is the "Gbx2b" entry and differs from Q91907 at
+- Tour et al. 2001 found two X. laevis Gbx2 genes [source: PMID:11684099 "Two Gbx2 genes were identified in Xenopus laevis, differing in 13 amino acids, including a change in the homeodomain."] and [source: PMID:11684099 "Both genes encode functionally homologous proteins, which differ primarily in their temporal and spatial expression patterns."]. Q90YY2 is the "Gbx2b" entry and differs from Q91907 at
   about this many positions, so Tour's Xgbx2a is most likely the Q91907 lineage.
   This is an inference from sequence, not a stated mapping.
 - The Wnt-target paper (Li 2009) names "Gbx2" without a paralog. Yokota 2017
-  refers to it as gbx2.2 [PMID:28695961 "However, unlike another Wnt/Ctnnb1
-  target, gbx2.2, apoc1 is not required for patterning of the neural border."],
+  refers to it as gbx2.2 [source: PMID:28695961 "However, unlike another Wnt/Ctnnb1 target, gbx2.2, apoc1 is not required for patterning of the neural border."],
   which matches Q91907's Xenbase gene.
 - **No X. laevis or X. tropicalis Gbx entry carries any experimental GO
   annotation.** All 13 Q91907 rows are IBA/IEA/TAS. The Xenopus Gbx2 literature
@@ -31,63 +26,35 @@ Reviewed 2026-10-05 by claude-code.
 
 ## Expression
 
-- [PMID:8652408 "Expression of Xgbx-2 is first detectable by in situ
-  hybridization at the midgastrula stage when it is predominantly expressed in
-  the dorsolateral ectoderm, with a gap in expression at the dorsal midline."]
-- [PMID:8652408 "The anteriormost expression in the neural ectoderm persists
-  throughout the early stages of development, and was mapped to the region of
-  rhombomere 1, with an anterior expression border in the region of the
-  midbrain-hindbrain boundary."]
-- Early gbx2 sits between Otx2 and Xcad2 domains [PMID:11850185 "Early
-  transcription of the Xenopus Gbx2 homologue, Xgbx2a, is spatially restricted
-  between Otx2 and Xcad2."]
-- BMP timing: [PMID:37489332 "Expression of gbx2 and hoxd1 was significantly
-  reduced and only detectable from stage 11."] (after BMP inhibition), so gbx2 is
+- [source: PMID:8652408 "Expression of Xgbx-2 is first detectable by in situ hybridization at the midgastrula stage when it is predominantly expressed in the dorsolateral ectoderm, with a gap in expression at the dorsal midline."]
+- [source: PMID:8652408 "The anteriormost expression in the neural ectoderm persists throughout the early stages of development, and was mapped to the region of rhombomere 1, with an anterior expression border in the region of the midbrain-hindbrain boundary."]
+- Early gbx2 sits between Otx2 and Xcad2 domains [source: PMID:11850185 "Early transcription of the Xenopus Gbx2 homologue, Xgbx2a, is spatially restricted between Otx2 and Xcad2."]
+- BMP timing: [source: PMID:37489332 "Expression of gbx2 and hoxd1 was significantly reduced and only detectable from stage 11.5"] (after BMP inhibition), so gbx2 is
   in a BMP-sensitive, temporally ordered head-patterning sequence.
 - In the pre-placodal region (PPR) gbx2 and otx2 form an abutting boundary:
-  [PMID:22564795 "Thus, like in the neural plate, Gbx2 and Otx2 form a gene
-  expression boundary within the PPR in Xenopus and chick."]
+  [source: PMID:22564795 "Thus, like in the neural plate, Gbx2 and Otx2 form a gene expression boundary within the PPR in Xenopus and chick."]
 
 ## Upstream: a direct Wnt target
 
-- [PMID:19736322 "We show here that the homeobox gene Gbx2 is essential in this
-  process and is directly activated by Wnt/beta-catenin signalling."]
-- [PMID:19736322 "By ChIP and transgenesis analysis we show that the Gbx2
-  regulatory elements that drive expression in the NC respond directly to
-  Wnt/beta-catenin signalling."]
+- [source: PMID:19736322 "We show here that the homeobox gene Gbx2 is essential in this process and is directly activated by Wnt/beta-catenin signalling."]
+- [source: PMID:19736322 "By ChIP and transgenesis analysis we show that the Gbx2 regulatory elements that drive expression in the NC respond directly to Wnt/beta-catenin signalling."]
 - Reactome R-XLA-9835542 models exactly this step (tcf7l1:ctnnb1 binding the gbx2
   promoter). Note: this is regulation *of* gbx2, not an activity *of* Gbx2.
-- Conserved in zebrafish via the paralog gbx1 [PMID:19341460 "we propose that
-  gbx1 acts at the transcriptional level to mediate Wnt8 posteriorizing effects
-  on hindbrain patterning."]
+- Conserved in zebrafish via the paralog gbx1 [source: PMID:19341460 "we propose that gbx1 acts at the transcriptional level to mediate Wnt8 posteriorizing effects on hindbrain patterning."]
 
 ## Molecular activity
 
 - Homeodomain (residues 239-298, PROSITE PS50071); InterPro GBX-1/2 family
   IPR042982; PANTHER PTHR24334:SF3.
-- Repressor in early ectoderm, frog data: [PMID:11850185 "Using obligatory
-  activator and repressor versions of Xgbx2a, we demonstrate that, during early
-  embryogenesis, Xgbx2a acts as a transcriptional repressor."]
-- Repressor in the PPR, frog/chick: [PMID:22564795 "Together, these results
-  demonstrate that in the PPR Otx2 and Gbx2 act as transcriptional repressors and
-  mutually repress each other suggesting that this interaction generates the
-  Gbx2/Otx2 expression boundary."]
-- But an activator for otic genes: [PMID:22564795 "Gbx2 is required for the
-  onset of otic-specific genes, where it appears to act as transcriptional
-  activator: the constitutive repressor Gbx2-EnR mimics MO-mediated
-  knock-down."] and [PMID:22564795 "This is in contrast to its earlier role as
-  repressor during boundary formation (see above) suggesting that the
-  availability of cofactors determines the final outcome as observed for other
-  homeobox factors"]. So GO:0000981 (generic RNAPII TF) remains the right core
+- Repressor in early ectoderm, frog data: [source: PMID:11850185 "Using obligatory activator and repressor versions of Xgbx2a, we demonstrate that, during early embryogenesis, Xgbx2a acts as a transcriptional repressor."]
+- Repressor in the PPR, frog/chick: [source: PMID:22564795 "Together, these results demonstrate that in the PPR Otx2 and Gbx2 act as transcriptional repressors and mutually repress each other suggesting that this interaction generates the Gbx2/Otx2 expression boundary."]
+- But an activator for otic genes: [source: PMID:22564795 "Gbx2 is required for the onset of otic-specific genes, where it appears to act as transcriptional activator: the constitutive repressor Gbx2-EnR mimics MO-mediated knock-down."] and [source: PMID:22564795 "This is in contrast to its earlier role as repressor during boundary formation (see above) suggesting that the availability of cofactors determines the final outcome as observed for other homeobox factors"]. So GO:0000981 (generic RNAPII TF) remains the right core
   MF, and GO:0001227 is added as NEW for the well-evidenced repressor mode.
   Mouse Gbx2 carries GO:0001228 activator by IDA (PMID:23144817); I did not add
   GO:0001228 for frog, since the frog activator evidence is indirect (EnR
   phenocopy only).
 - Repression mechanism (cell culture plus medaka, not frog): eh1-like motif binds
-  Groucho/TLE [PMID:17060451 "we show that engrailed homology region 1
-  (eh1)-like motifs of both transcription factors physically interact with the
-  WD40 domain of Groucho/Tle corepressor proteins."] and [PMID:17060451
-  "Groucho is required for the repression of Otx2 by Gbx2"]. Not used for a frog
+  Groucho/TLE [source: PMID:17060451 "we show that engrailed homology region 1 (eh1)-like motifs of both transcription factors physically interact with the WD40 domain of Groucho/Tle corepressor proteins."] and [source: PMID:17060451 "Groucho is required for the repression of Otx2 by Gbx2"]. Not used for a frog
   NEW GO:0001222, because the protein tested was not Xenopus Gbx2 and the cached
   text is abstract-only. Raised as a question.
 
@@ -95,34 +62,19 @@ Reviewed 2026-10-05 by claude-code.
 
 - Li 2009 (abstract only in cache, PMC2808295; Europe PMC full-text fetch failed
   with HTTP 500 on 2026-10-05; the falcon deep research quotes the full text):
-  - [PMID:19736322 "Loss-of-function experiments using antisense morpholinos
-    against Gbx2 inhibit NC and expand the preplacodal domain, whereas Gbx2
-    overexpression leads to transformation of the preplacodal domain into NC
-    cells."]
-  - [PMID:19736322 "We show that the NC specifier activity of Gbx2 is dependent
-    on the interaction with Zic1 and the inhibition of preplacodal genes such as
-    Six1."]
-  - [PMID:19736322 "In addition, we demonstrate that Gbx2 is upstream of the
-    neural fold specifiers Pax3 and Msx1."]
-  - [PMID:19736322 "Our results place Gbx2 as the earliest factor in the NC
-    genetic cascade being directly regulated by the inductive molecules, and
-    support the notion that posteriorization of the neural folds is an essential
-    step in NC specification."]
+  - [source: PMID:19736322 "Loss-of-function experiments using antisense morpholinos against Gbx2 inhibit NC and expand the preplacodal domain, whereas Gbx2 overexpression leads to transformation of the preplacodal domain into NC cells."]
+  - [source: PMID:19736322 "We show that the NC specifier activity of Gbx2 is dependent on the interaction with Zic1 and the inhibition of preplacodal genes such as Six1."]
+  - [source: PMID:19736322 "In addition, we demonstrate that Gbx2 is upstream of the neural fold specifiers Pax3 and Msx1."]
+  - [source: PMID:19736322 "Our results place Gbx2 as the earliest factor in the NC genetic cascade being directly regulated by the inductive molecules, and support the notion that posteriorization of the neural folds is an essential step in NC specification."]
   - Deep research (full text): two MOs inhibit snail2, rescued by MO-resistant
     Gbx2; Pax3 or Msx1 RNA rescues Gbx2 MO but Gbx2 does not rescue Pax3/Msx1
     loss; at the doses used regional neural plate markers (otx2, en2) were
     largely unchanged. That last point means the NC effect is a neural-fold
     (border) patterning role, separable from neural plate AP patterning.
 - Field consensus that Gbx2 is a border specifier, not a crest specifier:
-  [PMID:24360906 "These neural border specifiers include the transcription
-  factors Pax3, Pax7, Gbx2, Msx1, Zic1, AP2, and Hairy2, which are essential for
-  further neural crest development but not always maintained in the neural crest
-  progenitors themselves"] and [PMID:23509273 "In addition, Pax3/Pax7, Gbx2, and
-  Zic1 are also essential for neural border specification"].
+  [source: PMID:24360906 "These neural border specifiers include the transcription factors Pax3, Pax7, Gbx2, Msx1, Zic1, AP2, and Hairy2, which are essential for further neural crest development but not always maintained in the neural crest progenitors themselves"] and [source: PMID:23509273 "In addition, Pax3/Pax7, Gbx2, and Zic1 are also essential for neural border specification"].
 - Gbx2 also turns up among Pax3+Zic1-induced genes in animal caps
-  [PMID:24360908 "This group included 10 well-characterized NC-specific genes:
-  ednra, foxd3, gbx2, olig4, snail2, sox8, sox9, tcf7, twist and zic5 (Table
-  2)."], so there is feedback within the border module, but Li 2009 places Gbx2
+  [source: PMID:24360908 "This group included 10 well-characterized NC-specific genes: ednra, foxd3, gbx2, olig4, snail2, sox8, sox9, tcf7, twist and zic5 (Table 2)."], so there is feedback within the border module, but Li 2009 places Gbx2
   upstream of Pax3.
 
 **Layer placement:** border specifier. It is a direct Wnt target, acts upstream
@@ -176,15 +128,10 @@ programme alone, and it needs Zic1.
 
 ## Midbrain-hindbrain boundary / posterior neural plate
 
-- [PMID:11850185 "Xgbx2a is a negative regulator of Otx2 and a weak positive
-  regulator of Xcad2."]
-- [PMID:11850185 "we show that the ability of Xgbx2a to induce head
-  malformations is restricted to gastrula stages and correlates with its ability
-  to repress Otx2 during the same developmental stages."]
-- [PMID:11744364 "In contrast, Gbx2 is a negative regulator of Otx2 and the MHB
-  genes."]
-- [PMID:9707329 "misexpression of Xgbx-2 prevents N-cadherin expression during
-  early neurulation"]. This is gain of function only; the adhesion link is
+- [source: PMID:11850185 "Xgbx2a is a negative regulator of Otx2 and a weak positive regulator of Xcad2."]
+- [source: PMID:11850185 "we show that the ability of Xgbx2a to induce head malformations is restricted to gastrula stages and correlates with its ability to repress Otx2 during the same developmental stages."]
+- [source: PMID:11744364 "In contrast, Gbx2 is a negative regulator of Otx2 and the MHB genes."]
+- [source: PMID:9707329 "misexpression of Xgbx-2 prevents N-cadherin expression during early neurulation"]. This is gain of function only; the adhesion link is
   indirect.
 - Frog evidence here is mostly gain of function plus an inducible antimorph. The
   necessity evidence comes from mouse Gbx2 (human GBX2 review, PMID:10490024,
@@ -192,40 +139,24 @@ programme alone, and it needs Zic1.
 
 ## Placodes
 
-- Otic: [PMID:22564795 "Gbx2 knock-down by splice- and translation-blocking
-  morpholinos prevents the expression of the otic markers Pax8 and Pax2"];
-  [PMID:22564795 "Thus, Gbx2 is required for otic, but not for PPR
-  specification."]; [PMID:22564795 "Thus, while Gbx2 is not sufficient to impart
-  otic identity to non-otic cells, it plays a dual role during otic
-  specification: it restricts Otx2 (which otherwise inhibits posterior fate; see
-  below) and provides a positive input for otic specifiers."]
-- Later cell behaviour: [PMID:27659690 "Automatic cell tracking reveals that
-  when Gbx2 targets are repressed, the persistence of movement is decreased"].
+- Otic: [source: PMID:22564795 "Gbx2 knock-down by splice- and translation-blocking morpholinos prevents the expression of the otic markers Pax8 and Pax2"];
+  [source: PMID:22564795 "Thus, Gbx2 is required for otic, but not for PPR specification."]; [source: PMID:22564795 "Thus, while Gbx2 is not sufficient to impart otic identity to non-otic cells, it plays a dual role during otic specification: it restricts Otx2 (which otherwise inhibits posterior fate; see below) and provides a positive input for otic specifiers."]
+- Later cell behaviour: [source: PMID:27659690 "Automatic cell tracking reveals that when Gbx2 targets are repressed, the persistence of movement is decreased"].
   This is an engineered EnR fusion; no GO term is proposed for it.
 
 ## Evolution / outgroups
 
-- Amphioxus has a single Gbx with a posterior domain abutting Otx [PMID:16687133
-  "Amphioxus Gbx is expressed in all germ layers in the posterior 75% of the
-  embryo, and in the CNS, the Gbx and Otx domains abut at the boundary between
-  the cerebral vesicle (forebrain/midbrain) and the hindbrain."] and
-  [PMID:16687133 "Thus, the genetic machinery to position the MHB was present in
-  the protochordate ancestors of the vertebrates, but is insufficient for
-  induction of organizer genes."]. The Otx/Gbx AP-positioning function is
+- Amphioxus has a single Gbx with a posterior domain abutting Otx [source: PMID:16687133 "Amphioxus Gbx is expressed in all germ layers in the posterior 75% of the embryo, and in the CNS, the Gbx and Otx domains abut at the boundary between the cerebral vesicle (forebrain/midbrain) and the hindbrain."] and
+  [source: PMID:16687133 "Thus, the genetic machinery to position the MHB was present in the protochordate ancestors of the vertebrates, but is insufficient for induction of organizer genes."]. The Otx/Gbx AP-positioning function is
   ancestral to chordates; organizer properties are vertebrate.
-- [PMID:18836256 "However, migratory neural crest is lacking in amphioxus, and
-  although it has homologs of the genes that specify neural crest, they are not
-  expressed at the edges of the amphioxus neural plate."]. Gbx is a positional
+- [source: PMID:18836256 "However, migratory neural crest is lacking in amphioxus, and although it has homologs of the genes that specify neural crest, they are not expressed at the edges of the amphioxus neural plate."]. Gbx is a positional
   (AP) gene in amphioxus; I found no report of amphioxus Gbx being specifically
   border-restricted.
-- *Ciona* has lost Gbx [PMID:12736825 "loss of genes had occurred independently
-  in the Ciona lineage and was noticed in Gbx of the EHGbox subclass"]. The
+- *Ciona* has lost Gbx [source: PMID:12736825 "loss of genes had occurred independently in the Ciona lineage and was noticed in Gbx of the EHGbox subclass"]. The
   tunicate border/"rudimentary NC" (a9.49) therefore works without Gbx, which
   argues that Gbx2's NC role is not a requirement of the ancestral border
   programme. Caveat: Ciona has lost many genes.
-- Lamprey: gbx2 shows NPB dynamics like Xenopus [PMID:39060477 "In both lamprey
-  and Xenopus, clusters with this signature included canonical neural plate
-  border factors such as prdm1, gbx2 and wnt8 (Fig."]. In the same analysis myc,
+- Lamprey: gbx2 shows NPB dynamics like Xenopus [source: PMID:39060477 "In both lamprey and Xenopus, clusters with this signature included canonical neural plate border factors such as prdm1, gbx2 and wnt8 (Fig."]. In the same analysis myc,
   pax3, msx1 and zic1 had these dynamics in Xenopus but not lamprey. Gbx2 at the
   border is therefore at least as old as crown vertebrates. PubMed eutils for
   `Gbx[tiab] AND lamprey[tiab]` returned 0 hits, so no lamprey functional data.

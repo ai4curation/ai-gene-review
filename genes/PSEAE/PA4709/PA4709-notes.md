@@ -23,10 +23,8 @@ The HemS/ChuX family was originally named on the assumption that it degraded hem
 it **binds** heme in the cytoplasm and **delivers** it to the iron-regulated heme oxygenase HemO,
 which performs the degradation.
 
-- [PMID:18990702 "The present data suggest that PhuS has a dual function in trafficking heme to HO,
-  and in directly or indirectly sensing and maintaining iron and heme homeostasis."]
-- [PMID:22451925 "we have discovered that holo-PhuS, but not apo-PhuS, forms a 1:1 complex with
-  HemO"] — and the transfer is directional, the paper's title calling it "Induced fit on heme
+- [source: PMID:18990702 "The present data suggest that PhuS has a dual function in trafficking heme to HO, and in directly or indirectly sensing and maintaining iron and heme homeostasis."]
+- [source: PMID:22451925 "we have discovered that holo-PhuS, but not apo-PhuS, forms a 1:1 complex with HemO"] — and the transfer is directional, the paper's title calling it "Induced fit on heme
   binding ... drives interaction with heme oxygenase (HemO)".
 
 So the entry's name attributes to PhuS the activity of its partner. Filed as a `WRONG_STATEMENT`
@@ -38,18 +36,16 @@ support here in any case.
 
 `GO:0020037` heme binding is annotated **IMP** from PMID:10658665. That paper is about the right
 organism and the right operon, but what it reports for *phuS* is a growth phenotype:
-[PMID:10658665 "Mutant strains with deletions in phuR and phuSTUV showed greatly reduced growth
-with either haem or haemoglobin as the only iron source"]. A heme-utilisation growth defect in a
+[source: PMID:10658665 "Mutant strains with deletions in phuR and phuSTUV showed greatly reduced growth with either haem or haemoglobin as the only iron source"]. A heme-utilisation growth defect in a
 `phuSTUV` multi-gene deletion supports a role in heme acquisition; it does not demonstrate that
 this protein binds heme, and the deletion is not even *phuS*-specific.
 
 The claim is nonetheless correct, and the direct evidence exists:
 
 - **Resonance Raman plus site-directed mutagenesis** identified the ligands
-  [PMID:18020455 "This combined approach has identified a site in monomeric PhuS having alternate
-  His ligands at positions 209 and 212."], both of which are present in this sequence.
+  [source: PMID:18020455 "This combined approach has identified a site in monomeric PhuS having alternate His ligands at positions 209 and 212."], both of which are present in this sequence.
 - **Holo- versus apo-protein behaviour** shows the binding is functional rather than incidental
-  [PMID:22451925 "replacement of His-212 by Ala disrupts the interaction of holo-PhuS with HemO"].
+  [source: PMID:22451925 "replacement of His-212 by Ala disrupts the interaction of holo-PhuS with HemO"].
 
 So the row is accepted on the strength of those papers, which are added to the references, and the
 reference problem is recorded as a `CHECK` query rather than acted on: the cached entry for

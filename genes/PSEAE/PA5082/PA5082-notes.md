@@ -19,12 +19,8 @@ dguABC operon; same paper). No deep-research provider was used.
 ### Literature
 
 - He et al. 2014 (PMID:25082951; abstract only), the PseudoCAP seed paper:
-  [PMID:25082951 "Whilst a lesion in dguC encoding a periplasmic solute binding
-  protein only affected growth on D-Glu slightly, expression of the previously
-  characterized AatJMQP transporter for acidic l-amino acid uptake was found
-  inducible by D-Glu and essential for D-Glu utilization."]
-  [PMID:25082951 "the divergent dguR-dguABC (D-Glu utilization) gene cluster was
-  shown to participate in D-Glu and D-Gln catabolism and regulation"]
+  [source: PMID:25082951 "Whilst a lesion in dguC encoding a periplasmic solute binding protein only affected growth on D-Glu slightly, expression of the previously characterized AatJMQP transporter for acidic l-amino acid uptake was found inducible by D-Glu and essential for D-Glu utilization."]
+  [source: PMID:25082951 "the divergent dguR-dguABC (D-Glu utilization) gene cluster was shown to participate in D-Glu and D-Gln catabolism and regulation"]
 - No binding or uptake data for DguC were found; its ligand is inferred from the
   operon (D-Glu-specific induction, D-amino acid dehydrogenase DguA) and the
   mild growth phenotype.
