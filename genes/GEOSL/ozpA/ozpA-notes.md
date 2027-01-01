@@ -48,7 +48,7 @@ OmcZ nanowires and no high-density current.
 - Only the culture supernatant fraction carries OmcZL-cleaving activity
   [source: PMID:33837010 "only the culture supernatant protein fraction showed OmcZL cleavage activity, indicating that the mature form of OmcZ, OmcZS, can be produced outside the cells"].
 - Gu et al. give OzpA's location as a prediction, not a measurement:
-  [source: PMID:36732469 "is predicted to localize primarily in the outer-membrane and extracellular space"]
+  [source: PMID:36732469 "is predicted to localize primarily in the outer-membrane and extracellular space"].
 - **No cellular-component row is proposed.** The signal peptide shows OzpA is
   exported and the supernatant result shows the activity is outside, but neither
   discriminates between free in the extracellular region and attached at the cell

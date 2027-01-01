@@ -13,11 +13,11 @@ floor.
 
 - **A3MW92 is unreviewed (TrEMBL)**, 385 aa, with no gene symbol: only the ordered locus
   `Pcal_1490`. The folder therefore uses the locus tag, following the `METJA/MJ0571` precedent.
-- The protein name is machine-generated
+- The protein name
   [source: file:PYRCJ/Pcal_1490/Pcal_1490-uniprot.txt "Cytochrome c family protein"]
-  and carries evidence `ECO:0008006|Google:ProtNLM` —
-  a machine-generated name. Accurate as it happens, but per this project's rules a ProtNLM name is an
-  unvetted prediction and is **not citable as support**, so nothing here rests on it.
+  carries evidence `ECO:0008006|Google:ProtNLM`, so it is machine-generated. Accurate as it happens,
+  but per this project's rules a ProtNLM name is an unvetted prediction and is **not citable as
+  support**, so nothing here rests on it.
 - **GOA is empty** (`Pcal_1490-goa.tsv` has a header and no rows). Every annotation in the review is
   therefore `NEW`.
 - Features: **SIGNAL 1..20**, CHAIN 21..385, and BINDING residues at 30, 34, 37, 38, 73, 82 and

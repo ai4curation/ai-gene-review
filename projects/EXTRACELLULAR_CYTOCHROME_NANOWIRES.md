@@ -86,7 +86,7 @@ the giant extrachromosomal Borg elements, and closes on what that suggests:
 
 Wang et al. reached the same conclusion from the bacterial side when they solved
 OmcE: it and OmcS have no overall sequence or structural similarity, yet both polymerise into
-filaments that, in the authors' words,
+filaments sharing one feature. The authors put it this way:
 
 [source: PMID:35798889 "share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
 
@@ -124,8 +124,8 @@ family by profile-profile HMM search, concluding
 
 [source: PMID:37290436 "that at least some ECNs have evolved from non-filamentous multi-heme cytochrome proteins"]
 
-What the structural searches failed to find is a
-structural homolog; common ancestry is not excluded and is in part asserted. The two independent OmcZ
+What the structural searches failed to find is a structural homolog; common ancestry is not
+excluded and is in part asserted. The two independent OmcZ
 depositions agree to 0.2 Å, which is the control showing the spread between proteins is
 not deposition noise. The two archaeal filaments were measured after the bacterial band
 was fixed and land inside it, so they are an out-of-sample confirmation rather than part
