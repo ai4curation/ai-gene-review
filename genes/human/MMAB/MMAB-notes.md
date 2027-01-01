@@ -10,23 +10,17 @@ Human MMAB / cblB, mitochondrial **ATP:cob(I)alamin adenosyltransferase (ATR)**.
   triphosphate. AdoCbl is the essential cofactor of methylmalonyl-CoA mutase (MMUT/MCM).
   - UniProt CATALYTIC ACTIVITY (Rhea:56796): "cob(I)alamin-[corrinoid adenosyltransferase] + ATP =
     apo-[corrinoid adenosyltransferase] + adenosylcob(III)alamin + triphosphate" [ECO:0000269|PubMed:12514191].
-  - [PMID:12514191 abstract, "ATP:cob(I)alamin adenosyltransferase (ATR) catalyzes the terminal step
-    in the conversion of cobalamins into Ado-B12"]. Human cDNA complemented an ATR-deficient bacterial
+  - [source: PMID:12514191 "ATP:cob(I)alamin adenosyltransferase (ATR) catalyzes the terminal step in the conversion of cobalamins into Ado-B12"] (abstract). Human cDNA complemented an ATR-deficient bacterial
     mutant; recombinant enzyme showed 98 nmol/min/mg ATR activity.
 - **Homotrimer** with active sites at subunit interfaces; ATP-bound crystal structures (PMID:17176040,
-  PDB 2IDX; also 6D5K/6D5X/7RUT). [PMID:33797888 "ATR, an 81 kDa homotrimer with active sites housed
-  at the subunit interfaces...catalyzes the adenosylation of cob(I)alamin by ATP"].
+  PDB 2IDX; also 6D5K/6D5X/7RUT). [source: PMID:33797888 "ATR, an 81 kDa homotrimer with active sites housed at the subunit interfaces...catalyzes the adenosylation of cob(I)alamin by ATP"].
 - **Escort / direct hand-off**: ATR does not just synthesize AdoCbl, it delivers it directly to MCM
   (avoiding release into solution); transfer is stimulated by ATP binding to MMAB and gated by MMAA
-  (cblA G-protein). [PMID:30282455 "ATR also delivers the AdoCbl product directly to MCM, thereby
-  averting cofactor loss by release into solution"]; [PMID:28497574 abstract "gating the transfer of
-  AdoCbl from MMAB to MUT"].
+  (cblA G-protein). [source: PMID:30282455 "ATR also delivers the AdoCbl product directly to MCM, thereby averting cofactor loss by release into solution"]; [source: PMID:28497574 "gating the transfer of AdoCbl from MMAB to MUT"] (abstract).
 - **Cobalamin binding / coordination chemistry**: ATR binds cobalamin in the base-off state; ATP
   binding organizes a high-affinity cob(II)alamin pocket and, via a 4-coordinate square-planar Co(II)
   state, raises the Co2+/1+ redox potential to allow reduction to cob(I)alamin before adenosylation.
-  [PMID:15913339 abstract "the interaction between Co2+Cbl and hATR promotes partial conversion of the
-  cofactor to its 'base-off' form...leading to the formation of an unprecedented Co2+Cbl species with
-  spectroscopic signatures consistent with an essentially four-coordinate, square-planar Co2+ center"].
+  [source: PMID:15913339 "the interaction between Co2+Cbl and hATR promotes partial conversion of the cofactor to its 'base-off' form...leading to the formation of an unprecedented Co2+Cbl species with spectroscopic signatures consistent with an essentially four-coordinate, square-planar Co2+ center"] (abstract).
   UniProt cites PMID:28497574 for adenosylcobalamin-binding (GO:0031419 IDA).
 - **Sacrificial homolysis / cofactor conservation**: if MCM is unavailable, ATR homolytically cleaves
   the newly formed Co–C bond of AdoCbl (reverse of the SN2 making reaction) to give tightly-bound
@@ -43,8 +37,7 @@ Human MMAB / cblB, mitochondrial **ATP:cob(I)alamin adenosyltransferase (ATR)**.
 - **Methylmalonic aciduria, cblB type (MACB; MIM:251110)** — autosomal recessive, defective AdoCbl
   synthesis; frequently vitamin B12-responsive (Orphanet 79311 "Vitamin B12-responsive methylmalonic
   acidemia type cblB"). Confirmed in dismech disorder KB Methylmalonic_Acidemia.yaml (MMAB listed
-  under MMUT/AdoCbl pathway molecular-function deficiency; [PMID:27653704 "genes encoding the enzymes
-  responsible for the generation of 5-deoxyadenosylcobalamin (AdoCbl) cofactor of Mut (MMAA and MMAB)"]).
+  under MMUT/AdoCbl pathway molecular-function deficiency; [source: PMID:27653704 "genes encoding the enzymes responsible for the generation of 5-deoxyadenosylcobalamin (AdoCbl) cofactor of Mut (MMAA and MMAB)"]).
 
 ## GOA annotation notes
 

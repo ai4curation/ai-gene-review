@@ -9,17 +9,11 @@
 
 ## Evidence
 
-- Mutant SASX38: heme-deficient, normal ferrochelatase [PMID:390093 "Since it possessed normal
-  ferrochelatase activity, it was assumed to be deficient in protoporphyrinogen oxidase activity."].
-- Cloning by complementation [PMID:7788523 "By complementation analysis using VSR751, we isolated and
-  identified this gene."].
-- Enzymology: menadione-dependent, FMN flavodoxin, not O2-dependent [PMID:19583219 "These findings
-  reveal a previously unidentified class of PPO enzymes that do not utilize oxygen as an electron
-  acceptor"].
-- Electron flow to respiratory chains [PMID:20484676 "Four electron transport chains from HemG via
-  diverse quinones to Cyo, Cyd, Nar, and Frd were reconstituted in vitro from purified components."].
-- Membrane-fraction, menaquinone-dependent activity [PMID:365243 "The activity was located exclusively
-  in the membrane fraction of cell-free extracts."].
+- Mutant SASX38: heme-deficient, normal ferrochelatase [source: PMID:390093 "Since it possessed normal ferrochelatase activity, it was assumed to be deficient in protoporphyrinogen oxidase activity."].
+- Cloning by complementation [source: PMID:7788523 "By complementation analysis using VSR751, we isolated and identified this gene."].
+- Enzymology: menadione-dependent, FMN flavodoxin, not O2-dependent [source: PMID:19583219 "These findings reveal a previously unidentified class of PPO enzymes that do not utilize oxygen as an electron acceptor"].
+- Electron flow to respiratory chains [source: PMID:20484676 "Four electron transport chains from HemG via diverse quinones to Cyo, Cyd, Nar, and Frd were reconstituted in vitro from purified components."].
+- Membrane-fraction, menaquinone-dependent activity [source: PMID:365243 "The activity was located exclusively in the membrane fraction of cell-free extracts."].
 
 ## GO terms checked (QuickGO)
 

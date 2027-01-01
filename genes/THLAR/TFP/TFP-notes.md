@@ -8,14 +8,11 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
   defense system. It does **not** hydrolyze intact glucosinolate; it captures the
   unstable aglucone produced by myrosinase and **redirects its rearrangement** away from
   the default isothiocyanate toward **organic thiocyanates, epithionitriles, and simple
-  nitriles**. [PMID:21783213 "A thiocyanate-forming protein generates multiple products
-  upon allylglucosinolate hydrolysis"]
+  nitriles**. "A thiocyanate-forming protein generates multiple products upon allylglucosinolate breakdown in Thlaspi arvense." (PMID:21783213)
 - UniProt RecName: "N-(sulfonatooxy)prop-2-enimidothioate **sulfolyase**" (EC 4.8.1.8) —
   i.e. it is curated as a **lyase/catalyst**, not merely a regulator. Eisenschmidt-Bönn
   et al. 2019 reclassify specifier proteins as **Fe(2+)-dependent lyases** based on
-  structure, cofactor dependence, and mutagenesis. [PMID:30900313 "Structural
-  diversification during glucosinolate breakdown: mechanisms of thiocyanate,
-  epithionitrile and simple nitrile formation"]
+  structure, cofactor dependence, and mutagenesis. "Structural diversification during glucosinolate breakdown: mechanisms of thiocyanate, epithionitrile and simple nitrile formation" (PMID:30900313)
 
 ## Biochemistry
 - Catalyzes allylthiocyanate + 3,4-epithiobutanenitrile formation from allylglucosinolate
@@ -29,8 +26,7 @@ PDB: 5A10 (1.42 Å), 5A11 (2.47 Å)
 ## Structure / quaternary state
 - **Kelch repeat protein**, six-bladed **β-propeller** fold; **homodimer** (crystal
   structure). Lacks the mannose-binding lectin domain found in some family members.
-  [PMID:26260516 "The crystal structure of the thiocyanate-forming protein from Thlaspi
-  arvense, a kelch protein involved in glucosinolate breakdown"]
+  "The crystal structure of the thiocyanate-forming protein from Thlaspi arvense, a kelch protein involved in glucosinolate breakdown" (PMID:26260516)
 
 ## Expression / localization
 - Constitutively expressed in roots, stems, leaves, flowers, siliques, seedlings.

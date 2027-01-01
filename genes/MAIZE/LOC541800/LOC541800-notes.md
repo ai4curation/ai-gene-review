@@ -7,12 +7,12 @@
 - Identity: NCBI Gene 541800 = "yellow stripe 1" (ys1, zmYS1, GRMZM2G156599). The Swiss-Prot entry
   YS1_MAIZE Q9AY27 is the same gene (4 residue differences, 682 aa both). The Ueno 2009 antibody
   peptide DEMAALDDLQRDEI (377-390) matches A0A1D6HET4 exactly
-  [PMID:19549626 "Antibody against ZmYS1 was prepared by immunizing rabbits with a synthetic peptide C-DEMAALDDLQRDEI (positions 377–390 of ZmYS1)"].
+  [source: PMID:19549626 "Antibody against ZmYS1 was prepared by immunizing rabbits with a synthetic peptide C-DEMAALDDLQRDEI (positions 377–390 of ZmYS1)"].
 - Full text read: PMID:19549626 (Ueno 2009), PMID:23667491, PMID:21831857, PMID:16815956.
   Abstract only: PMID:11201743 (Curie 2001), PMID:14699112 (Schaaf 2004), PMID:15107503 (Roberts 2004),
   PMID:17707820, PMID:15255869.
 - Core activity: proton-coupled uptake of Fe(III)-phytosiderophore
-  [PMID:14699112 "ZmYS1 encodes a proton-coupled broad-range metal-phytosiderophore transporter that additionally transports Fe- and Ni-nicotianamine"].
+  [source: PMID:14699112 "ZmYS1 encodes a proton-coupled broad-range metal-phytosiderophore transporter that additionally transports Fe- and Ni-nicotianamine"].
   Chosen terms: GO:0015343 siderophore-iron transmembrane transporter activity (definition is
   siderophore-iron + H+ symport) and GO:0051980 iron-nicotianamine transmembrane transporter activity.
   Caveat: ChEBI classes phytosiderophore (CHEBI:38155) as iron chelator / iron ionophore, not under

@@ -74,27 +74,21 @@ apical restriction.
 - **Cancer "glutamine addiction" / mTORC1**: SLC1A5 is the principal glutamine
   importer in many tumours; intracellular Gln feeds TCA anaplerosis and, via
   SLC7A5/SLC3A2 exchange, leucine uptake and mTORC1 activation; it is a drug
-  target [PMID:25759021 intro, "SLC1A5 is highly expressed in BCa cells and is
-  also implicated in regulation of essential amino acid influx, mammalian target
-  of rapamycin (mTOR) activation ... and L-Gln-dependent tumor cell growth"].
+  target [source: PMID:25759021 "SLC1A5 is highly expressed in BCa cells and is also implicated in regulation of essential amino acid influx, mammalian target of rapamycin (mTOR) activation ... and L-Gln-dependent tumor cell growth"] (intro).
   RNF5 ubiquitinates SLC1A5 → proteasomal degradation under ER stress
   [PMID:25759021]. (SLC1A5 is the substrate here; this gives it no new MF.)
 - **Hematopoiesis**: glutamine transport via ASCT2 is required for erythroid
   lineage specification of human HSCs; blocking it diverts cells to
-  myelomonocytic fates [PMID:24953180, "HSCs require the ASCT2 glutamine
-  transporter and active glutamine metabolism for erythroid specification"].
+  myelomonocytic fates [source: PMID:24953180 "HSCs require the ASCT2 glutamine transporter and active glutamine metabolism for erythroid specification"].
   This is a metabolic-support (necessity) role, not a core transporter function.
 - **Retrovirus receptor**: ASCT2 (=RDR) is the cell-surface receptor for the
   RD114/type D retrovirus interference group (feline endogenous RD114, baboon
-  endogenous virus, type D simian retroviruses) [PMID:10051606, "Both RDR and
-  ATB0 serve as retrovirus receptors"; UniProt CC FUNCTION (Microbial
-  infection)]. The docking platform is the TM4 beta-hairpin (aa 204-224)
+  endogenous virus, type D simian retroviruses) [source: PMID:10051606 "Both RDR and ATB0 serve as retrovirus receptors"] (UniProt CC FUNCTION (Microbial infection)). The docking platform is the TM4 beta-hairpin (aa 204-224)
   [UniProt FT REGION; PMID:29872227, PMID:38671230]. This is virus receptor
   activity (GO:0001618), not generic signaling receptor activity.
 - **Placental syncytialization**: ASCT2 is the receptor for the fusogenic HERV
   envelope syncytin-1/ERVW-1; secreted suppressyn/ERVH48-1 binds ASCT2 and
-  inhibits syncytin-1-mediated trophoblast fusion [PMID:23492904, "cell-associated
-  and secreted suppressyn binds to the syn1 receptor, ASCT2"; UniProt SUBUNIT].
+  inhibits syncytin-1-mediated trophoblast fusion [source: PMID:23492904 "cell-associated and secreted suppressyn binds to the syn1 receptor, ASCT2"] (UniProt SUBUNIT).
 
 ## Interactome (GO:0005515 IPI rows)
 

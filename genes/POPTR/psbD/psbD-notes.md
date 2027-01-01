@@ -6,7 +6,7 @@
 
 ## Second look, 2026-12-22
 
-- **D2 gets its own role.** The earlier text described D2 in the same terms as D1. D2 holds QA and supplies no ligand to the manganese cluster [PMID:40657803 "QA is a one-electron carrier that is bound to the D2 protein."]. In this protein, numbered one higher than the cyanobacterial structure, QA is bound by His-215 and Phe-262.
+- **D2 gets its own role.** The earlier text described D2 in the same terms as D1. D2 holds QA and supplies no ligand to the manganese cluster [source: PMID:40657803 "QA is a one-electron carrier that is bound to the D2 protein."]. In this protein, numbered one higher than the cyanobacterial structure, QA is bound by His-215 and Phe-262.
 - **Qualifier restored.** GO:0010242 was recorded as `contributes_to`, but GOA says `enables`. The row now carries GOA's value, and the correction is explicit.
 - **Cytoplasm and membrane rows are `TOO_GENERAL`, not `MODIFY`.** Both come from signature rules that do not resolve a location, and GO places the plastid under cytoplasm. ARBA00026971 assigns cytoplasm to any eukaryotic protein matching IPR005868 and PTHR33149:SF12.
 - **One repeated quote was a paraphrase.** It is replaced, and its entry was removed from `conf/local_quote_baseline.yaml`.

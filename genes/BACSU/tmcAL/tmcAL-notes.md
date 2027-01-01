@@ -8,9 +8,9 @@ The primary study is Taniguchi et al. 2018 (PMID:30150682, Nat Chem Biol 14:1010
 
 ## Biology
 
-- TmcAL forms ac4C at position 34 of elongator tRNA(Met) [PMID:30150682 "Herein, we identified Bacillus subtilis ylbM (renamed tmcAL) as a novel gene responsible for ac4C34 formation."].
-- It is a ligase that uses acetate and ATP, not an acetyl-CoA acetyltransferase [PMID:30150682 "Unlike general acetyltransferases that use acetyl-CoA, TmcAL activates an acetate ion to form acetyladenylate and then catalyzes ac4C34 formation through a mechanism similar to tRNA aminoacylation."].
-- Phenotype: the deletion strain is cold sensitive and misreads AUA codons when tilS is repressed [PMID:30150682 "Mistranslation of the AUA codon as Met in the ΔtmcAL strain upon tilS repression suggests that ac4C34 modification of tRNAMet and L34 modification of tRNAIle act cooperatively to prevent misdecoding of the AUA codon."].
+- TmcAL forms ac4C at position 34 of elongator tRNA(Met) [source: PMID:30150682 "Herein, we identified Bacillus subtilis ylbM (renamed tmcAL) as a novel gene responsible for ac4C34 formation."].
+- It is a ligase that uses acetate and ATP, not an acetyl-CoA acetyltransferase [source: PMID:30150682 "Unlike general acetyltransferases that use acetyl-CoA, TmcAL activates an acetate ion to form acetyladenylate and then catalyzes ac4C34 formation through a mechanism similar to tRNA aminoacylation."].
+- Phenotype: the deletion strain is cold sensitive and misreads AUA codons when tilS is repressed [source: PMID:30150682 "Mistranslation of the AUA codon as Met in the ΔtmcAL strain upon tilS repression suggests that ac4C34 modification of tRNAMet and L34 modification of tRNAIle act cooperatively to prevent misdecoding of the AUA codon."].
 
 ## Annotation decisions
 

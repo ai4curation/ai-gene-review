@@ -29,9 +29,7 @@ does mean that correcting the source corrects the node.
 
 PMID:38513662 named the protein ERMA and argued it is an ER Mg2+-pumping P-type
 ATPase. The structural part of that argument is explicitly predictive:
-[PMID:38513662 "Conventional and AlphaFold2 predictions suggest that ERMA
-(TMEM94) is a multi-pass transmembrane protein with large cytosolic headpiece
-actuator, nucleotide, and phosphorylation domains, analogous to P-type ATPases."]
+[source: PMID:38513662 "Conventional and AlphaFold2 predictions suggest that ERMA (TMEM94) is a multi-pass transmembrane protein with large cytosolic headpiece actuator, nucleotide, and phosphorylation domains, analogous to P-type ATPases."]
 The functional part is cellular: ER Mg2+ refilling assays, mutagenesis of a
 putative phosphorylation aspartate (D417/K418), a putative Mg2+-coordinating
 tyrosine (Y1132) and a C-terminal GMN motif, cardiac phenotypes in *Erma*+/- mice
@@ -40,7 +38,7 @@ and silencing in human iPSC-cardiomyocytes.
 Three things are worth noting from the sequence record itself:
 
 - the motif UniProt records at 417-422 is `DKQGIL`
-  [file:human/TMEM94/TMEM94-uniprot.txt `/note="DKQGIL"`], not the canonical
+  [source: file:human/TMEM94/TMEM94-uniprot.txt "DKQGIL"] (`/note=), not the canonical
   P-type phosphorylation motif DKTGT: the threonines that coordinate the
   catalytic Mg2+ at the phosphorylation site are not there;
 - the `GMN` motif at 1351-1353 is the Mg2+ selectivity signature of the
@@ -57,10 +55,7 @@ grounds that phosphorylation-site-dependent phosphoenzyme formation and the
 characteristic vanadate/hydroxylamine sensitivity were never demonstrated. Only
 the title is in the publication cache (the piece has no PubMed abstract), so this
 note does not rest on it. UniProt took it up as a CAUTION:
-[file:human/TMEM94/TMEM94-uniprot.txt "Although it has been proposed to function
-as a new cation transport ATPase (P-type) and serve as an endoplasmic reticulum
-magnesium-transporting P-type ATPase, these claims are debated and require
-further confirmation."]
+[source: file:human/TMEM94/TMEM94-uniprot.txt "Although it has been proposed to function as a new cation transport ATPase (P-type) and serve as an endoplasmic reticulum magnesium-transporting P-type ATPase, these claims are debated and require further confirmation."]
 
 ## 3. The decisive evidence: PMID:40461468 (not cited in the issue)
 
@@ -69,40 +64,22 @@ TMEM94 at 2.45-3.24 Å in six conditions chosen to mimic the states of the
 Post-Albers cycle. It tests the P-type ATPase hypothesis directly and fails it on
 every axis:
 
-- **No catalysis.** [PMID:40461468 "In addition, no detectable ATPase activity
-  was observed for TMEM94, in contrast to the positive control SERCA2b, which
-  exhibited obvious ATPase activity."]
-- **No dephosphorylation motif.** [PMID:40461468 "Comparison of the CTD1 with the
-  A domain of sarco/endoplasmic reticulum calcium ATPase (SERCA) reveals the
-  absence of the crucial dephosphorylation motif TGES in CTD1."]
+- **No catalysis.** [source: PMID:40461468 "In addition, no detectable ATPase activity was observed for TMEM94, in contrast to the positive control SERCA2b, which exhibited obvious ATPase activity."]
+- **No dephosphorylation motif.** [source: PMID:40461468 "Comparison of the CTD1 with the A domain of sarco/endoplasmic reticulum calcium ATPase (SERCA) reveals the absence of the crucial dephosphorylation motif TGES in CTD1."]
 - **No nucleotide at the proposed phosphorylation site**, which is also
-  sterically occluded. [PMID:40461468 "we did not observe nucleotides surrounding
-  the previously proposed phosphorylation site D4175, even at a higher AMPPCP
-  concentration"]
-- **No catalytic cycle.** [PMID:40461468 "all six structures exhibit a nearly
-  identical conformation, with the mean RMSD value relative to the Condition 5
-  structure being ~0.49 Å"]
+  sterically occluded. [source: PMID:40461468 "we did not observe nucleotides surrounding the previously proposed phosphorylation site D4175, even at a higher AMPPCP concentration"]
+- **No catalytic cycle.** [source: PMID:40461468 "all six structures exhibit a nearly identical conformation, with the mean RMSD value relative to the Condition 5 structure being ~0.49 Å"]
 
 It goes further and undercuts the magnesium claim itself, which the issue's
 proposal preserves:
 
-- **No bound Mg2+ anywhere.** [PMID:40461468 "even under extremely high Mg2+
-  conditions, no discernible density corresponding to Mg2+ was observed in the
-  vicinity of the GMN motif, the Y1132 residue (Fig. 1k, l), or any other resolved
-  regions of TMEM94"]
-- **No Mg2+ binding in solution.** [PMID:40461468 "Notably, the MST binding assay
-  indicates that no interaction between TMEM94 and Mg2+ was detected."]
-- **The wrong electrostatics for a cation route.** [PMID:40461468 "these features
-  exhibit a preference for entry of anion rather than cation, in contrast to the
-  recent identification of TMEM94 as a Mg2+ transporter"] The canonical
+- **No bound Mg2+ anywhere.** [source: PMID:40461468 "even under extremely high Mg2+ conditions, no discernible density corresponding to Mg2+ was observed in the vicinity of the GMN motif, the Y1132 residue (Fig. 1k, l), or any other resolved regions of TMEM94"]
+- **No Mg2+ binding in solution.** [source: PMID:40461468 "Notably, the MST binding assay indicates that no interaction between TMEM94 and Mg2+ was detected."]
+- **The wrong electrostatics for a cation route.** [source: PMID:40461468 "these features exhibit a preference for entry of anion rather than cation, in contrast to the recent identification of TMEM94 as a Mg2+ transporter"] The canonical
   substrate cavity instead holds a phosphatidic-acid-like lipid, and the GMN motif
   sits at the cytoplasmic end of M10, away from that route.
 
-The authors are careful about what this does and does not settle: [PMID:40461468
-"However, we cannot rule out the possibility that TMEM94 undergoes autoinhibition
-under detergent micelle conditions or that essential factors may be missing
-during protein purification."] and [PMID:40461468 "Therefore, whether TMEM94 can
-function as a P-type Mg2+ ATPase remains to be further validated."]
+The authors are careful about what this does and does not settle: [source: PMID:40461468 "However, we cannot rule out the possibility that TMEM94 undergoes autoinhibition under detergent micelle conditions or that essential factors may be missing during protein purification."] and [source: PMID:40461468 "Therefore, whether TMEM94 can function as a P-type Mg2+ ATPase remains to be further validated."]
 
 ## 4. What survives
 
@@ -159,6 +136,5 @@ experimental row and the judgement is ours, not the curator's.
 - Does the GMN motif, a CorA/Mrs2 channel signature sitting at the cytoplasmic
   end of M10, do anything in TMEM94? Its mutation to IKL abolished cellular Mg2+
   uptake and increased degradation
-  [file:human/TMEM94/TMEM94-uniprot.txt "GMN->IKL: Loss of function in magnesium
-  transport. Increased degradation. No effect on homooligomerization."], so the
+  [source: file:human/TMEM94/TMEM94-uniprot.txt "GMN->IKL: Loss of function in magnesium transport. Increased degradation. No effect on homooligomerization."], so the
   loss of function may be a folding/stability effect rather than a transport one.

@@ -10,6 +10,6 @@ HPA071831 stained the plasma membrane in Rh30, SH-SY5Y and U2OS, with cytosolic 
 
 GO:0043495 describes the connection between membrane and protein complex. Both imported TTC7B protein-binding rows support refinement to that activity. The PTHR12444 PAINT slice has a gain for this term seeded by EFR3A. The human EFR3B QuickGO export has no such row.
 
-The human UniProt record reports the HPA RNA classification: “DR   HPA; ENSG00000084710; Tissue enhanced (brain, skeletal muscle).” In mouse, RNAscope resolves hippocampal expression. [PMID:38190534, “Our data revealed that Efr3b mRNA was highly enriched in the hippocampal CA2/CA3 area (SI Appendix, Fig. S1 A–C).”]
+The human UniProt record reports the HPA RNA classification: “DR   HPA; ENSG00000084710; Tissue enhanced (brain, skeletal muscle).” In mouse, RNAscope resolves hippocampal expression. [source: PMID:38190534 "Our data revealed that Efr3b mRNA was highly enriched in the hippocampal CA2/CA3 area (SI Appendix, Fig. S1 A–C)."]
 
-OLS searches on 2026-12-29 found no GO cellular component for the EFR3–TTC7–FAM126–PI4KA assembly. Tagged components recruit the kinase to the plasma membrane. [PMID:26571211, “Further, co-expression of FAM126A-N, TTC7B, EFR3B, and PI4KIIIα resulted in colocalization of all four proteins at the plasma membrane in a manner that was dependent on the presence of TTC7B (Fig. 2d, e).”]
+OLS searches on 2026-12-29 found no GO cellular component for the EFR3–TTC7–FAM126–PI4KA assembly. Tagged components recruit the kinase to the plasma membrane. [source: PMID:26571211 "Further, co-expression of FAM126A-N, TTC7B, EFR3B, and PI4KIIIα resulted in colocalization of all four proteins at the plasma membrane in a manner that was dependent on the presence of TTC7B (Fig. 2d, e)."]

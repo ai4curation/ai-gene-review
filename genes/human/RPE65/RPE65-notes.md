@@ -1,14 +1,14 @@
 # RPE65 (human, Q16518) — review notes
 
 ## Identity and family
-- RPE65 = **retinoid isomerohydrolase**, EC 3.1.1.64 (and a secondary EC 5.3.3.22, lutein → meso-zeaxanthin isomerase). RecName in UniProt: "Retinoid isomerohydrolase" [file:human/RPE65/RPE65-uniprot.txt "RecName: Full=Retinoid isomerohydrolase"].
-- Member of the **carotenoid oxygenase family** [file:human/RPE65/RPE65-uniprot.txt "Belongs to the carotenoid oxygenase family"]; Pfam PF03055 (RPE65), InterPro IPR004294; PANTHER subfamily PTHR10543:SF57 "RETINOID ISOMEROHYDROLASE".
+- RPE65 = **retinoid isomerohydrolase**, EC 3.1.1.64 (and a secondary EC 5.3.3.22, lutein → meso-zeaxanthin isomerase). RecName in UniProt: "Retinoid isomerohydrolase" [source: file:human/RPE65/RPE65-uniprot.txt "RecName: Full=Retinoid isomerohydrolase"].
+- Member of the **carotenoid oxygenase family** [source: file:human/RPE65/RPE65-uniprot.txt "Belongs to the carotenoid oxygenase family"]; Pfam PF03055 (RPE65), InterPro IPR004294; PANTHER subfamily PTHR10543:SF57 "RETINOID ISOMEROHYDROLASE".
 - 533 aa, RPE-specific 65 kDa protein. HGNC:10294, chromosome 1.
 
 ## Core molecular function
 - The central enzyme of the **visual (retinoid) cycle**: converts **all-trans-retinyl ester (produced by LRAT) to 11-cis-retinol** in a coupled ester-hydrolysis + trans→cis isomerization. 11-cis-retinol is then oxidized (by 11-cis-RDH) to 11-cis-retinal, the chromophore that regenerates rod/cone opsins.
   - UniProt FUNCTION: "Critical isomerohydrolase in the retinoid cycle involved in regeneration of 11-cis-retinal, the chromophore of rod and cone opsins. Catalyzes the cleavage and isomerization of all-trans-retinyl fatty acid esters to 11-cis-retinol which is further oxidized by 11-cis retinol dehydrogenase to 11-cis-retinal for use as visual chromophore" [file:human/RPE65/RPE65-uniprot.txt].
-  - Established as *the* isomerohydrolase of the visual cycle in [PMID:16116091 "RPE65 is the isomerohydrolase in the retinoid visual cycle"] (UniProt ref, not cited in GOA table but supports the core MF).
+  - Established as *the* isomerohydrolase of the visual cycle in "RPE65 is the isomerohydrolase in the retinoid visual cycle" (PMID:16116091) (UniProt ref, not cited in GOA table but supports the core MF).
 - Catalytic-activity Rhea reactions in UniProt:
   - RHEA:31771: "an all-trans-retinyl ester + H2O = 11-cis-retinol + a fatty acid + H(+)"; EC 3.1.1.64 (ECO:0000269|PubMed:29659842). → maps to GO:0052885 (all-trans-retinyl-ester hydrolase, 11-cis retinol forming activity).
   - RHEA:31775: "all-trans-retinyl hexadecanoate + H2O = 11-cis-retinol + hexadecanoate + H(+)"; EC 3.1.1.64 (ECO:0000269|PubMed:25112876). → maps to GO:0052884 (all-trans-retinyl-palmitate hydrolase, 11-cis retinol forming activity).
@@ -19,12 +19,12 @@
 - GOA has GO:0046872 (metal ion binding, IEA UniProtKB-KW). The more informative term is GO:0005506 (iron ion binding) — proposed in core_functions.
 
 ## Secondary function: lutein → meso-zeaxanthin isomerase
-- RPE65 is also the **lutein → meso-zeaxanthin isomerase** in the vertebrate eye [PMID:28874556 "RPE65 ... is also the isomerase enzyme responsible for the production of meso-zeaxanthin in vertebrates"; "overexpression of either chicken or human RPE65 in cell culture leads to the production of meso-zeaxanthin from lutein"]. EC 5.3.3.22; UniProt reaction "lutein = (3R,3'S)-zeaxanthin".
+- RPE65 is also the **lutein → meso-zeaxanthin isomerase** in the vertebrate eye [source: PMID:28874556 "RPE65 ... is also the isomerase enzyme responsible for the production of meso-zeaxanthin in vertebrates"] [source: PMID:28874556 "overexpression of either chicken or human RPE65 in cell culture leads to the production of meso-zeaxanthin from lutein"]. EC 5.3.3.22; UniProt reaction "lutein = (3R,3'S)-zeaxanthin".
 - GOA captures this as GO:0016853 (isomerase activity, IDA) and GO:1901827 (zeaxanthin biosynthetic process, IDA), both PMID:28874556. The generic "isomerase activity" is an under-specific placeholder for this function.
 
 ## Membrane association / palmitoylation
 - Palmitoylation at **Cys-112** (by LRAT) drives membrane association and is essential for isomerohydrolase activity: "the newly identified Cys-112 palmitylation site is essential for the membrane association and activity of RPE65" [PMID:19049981]; "C112A lost its enzymatic activity" [PMID:19049981]. Additional palmitoyl-Cys at 231, 329, 330 (by similarity).
-- Membrane/soluble equilibrium: palmitoylated (membrane) form binds all-trans-retinyl esters; soluble (unpalmitoylated) form binds all-trans-retinol (vitamin A) [file:human/RPE65/RPE65-uniprot.txt "Palmitoylation by LRAT regulates ligand binding specificity"].
+- Membrane/soluble equilibrium: palmitoylated (membrane) form binds all-trans-retinyl esters; soluble (unpalmitoylated) form binds all-trans-retinol (vitamin A) [source: file:human/RPE65/RPE65-uniprot.txt "Palmitoylation by LRAT regulates ligand binding specificity"].
 
 ## Subcellular location
 - UniProt: **Cytoplasm** (by similarity), **Cell membrane; Lipid-anchor** (EXP, PMID:19049981), **Microsome membrane** (by similarity). Attached to membrane via lipid anchor when palmitoylated; soluble when unpalmitoylated [file:human/RPE65/RPE65-uniprot.txt].
@@ -36,7 +36,7 @@
 - GOA "protein binding" IPI annotations are to **CCT6B (Q92526)**, a CCT/TRiC chaperonin subunit, from BioPlex AP-MS ([PMID:28514442], [PMID:33961781]). These are generic high-throughput interactions (bait-prey AP-MS), likely reflecting chaperonin-assisted folding rather than a functionally informative partnership. Bare "protein binding" → mark as over-annotated (do not remove IPI per policy).
 
 ## Biological process
-- **Visual perception** (GO:0007601, TAS PMID:9326941) and **retinoid/retinal/retinol/vitamin A metabolic process** are all well supported. RPE65 is essential for 11-cis-retinal production for both rods and cones [PMID:17848510 "Human cone photoreceptor dependence on RPE65 isomerase", UniProt ref].
+- **Visual perception** (GO:0007601, TAS PMID:9326941) and **retinoid/retinal/retinol/vitamin A metabolic process** are all well supported. RPE65 is essential for 11-cis-retinal production for both rods and cones "Human cone photoreceptor dependence on RPE65 isomerase" (PMID:17848510) (UniProt ref).
 - IMP annotations GO:0001895 (retina homeostasis) and GO:0050908 (detection of light stimulus involved in visual perception) from PMID:15557452: this is a homozygosity-mapping case report identifying the R515W RPE65 mutation "known to cause Leber's congenital amaurosis" in an arRP patient [PMID:15557452]. Human loss-of-function → visual/retinal phenotype; these BP terms are reasonable phenotype-derived annotations though downstream of the core enzymatic MF.
 
 ## Disease

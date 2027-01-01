@@ -15,14 +15,11 @@
 ### Literature search
 - PubMed `SMIM8[tiab] OR C6orf162[tiab]` -> 3 hits.
   - PMID:34290169 (Asian J Androl 2022): CRISPR knockout of 12 testis-enriched mouse genes including
-    Smim8. All were dispensable for male fertility [PMID:34290169 "Here, we deleted 12 mouse genes that
-    are predicted to be expressed predominantly in the testis with the CRISPR/Cas9 system and revealed
-    that all 12 genes were dispensable for male fertility."]. The Smim8 line was mated under a different
-    caging scheme [PMID:34290169 "(except for Smim8)"]. The paper also notes
-    [PMID:34290169 "Smim8 and Smim9 each containing one transmembrane domain"].
+    Smim8. All were dispensable for male fertility [source: PMID:34290169 "Here, we deleted 12 mouse genes that are predicted to be expressed predominantly in the testis with the CRISPR/Cas9 system and revealed that all 12 genes were dispensable for male fertility."]. The Smim8 line was mated under a different
+    caging scheme [source: PMID:34290169 "(except for Smim8)"]. The paper also notes
+    [source: PMID:34290169 "Smim8 and Smim9 each containing one transmembrane domain"].
   - PMID:29986096 (NAR 2018): SMIM8 skeletal muscle mRNA is among 16 "CORE-IS" genes positively
-    correlated with improvement in insulin sensitivity [PMID:29986096 "These 16 genes segregated into two
-    clusters, one positively (DHTKD1, SLC43A1, PCYT2, MCCC1, SGCG, ECHDC3, ALDH6A1, SMIM8 and OARD1)"].
+    correlated with improvement in insulin sensitivity [source: PMID:29986096 "These 16 genes segregated into two clusters, one positively (DHTKD1, SLC43A1, PCYT2, MCCC1, SGCG, ECHDC3, ALDH6A1, SMIM8 and OARD1)"].
     Correlative only. Most of the co-clustering genes are mitochondrial enzymes, which is at least
     consistent with the MitoCoP localization, but this is not evidence of function.
   - PMID:38658807 (pig myofiber ceRNA network node): expression-network mention only; not cached.

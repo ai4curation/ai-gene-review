@@ -4,9 +4,9 @@
 - UniProt Q9USW6 (DPM2_SCHPO), 72 aa, multi-pass ER membrane protein, DPM2 family (PANTHER PTHR15039) [UniProt:Q9USW6].
 
 ## Function
-- No S. pombe-specific experiments found. Function is inferred from the human ortholog: [UniProt:Q9USW6 "Regulates the biosynthesis of dolichol phosphate-mannose."]
-- Human DPM2 enhances DPM synthase activity and stabilises DPM3 [PMID:10835346 "DPM synthase activity was 10 times higher in the presence of DPM2, indicating that DPM2 also plays a role in the enzymatic reaction."; "Therefore, DPM2 stabilizes DPM3 and DPM3 stabilizes DPM1."].
-- S. pombe has a DPM2-like protein [PMID:10835346 "Schizosaccharomyces pombe has proteins that resemble three human subunits"]; only dpm3 was tested in that study.
+- No S. pombe-specific experiments found. Function is inferred from the human ortholog: [source: file:SCHPO/dpm2/dpm2-uniprot.txt "Regulates the biosynthesis of dolichol phosphate-mannose."]
+- Human DPM2 enhances DPM synthase activity and stabilises DPM3 [source: PMID:10835346 "DPM synthase activity was 10 times higher in the presence of DPM2, indicating that DPM2 also plays a role in the enzymatic reaction."] [source: PMID:10835346 "Therefore, DPM2 stabilizes DPM3 and DPM3 stabilizes DPM1."].
+- S. pombe has a DPM2-like protein [source: PMID:10835346 "Schizosaccharomyces pombe has proteins that resemble three human subunits"]; only dpm3 was tested in that study.
 
 ## Location
 - ER in the ORFeome YFP screen [PMID:16823372]; UniProt ER membrane (by similarity).

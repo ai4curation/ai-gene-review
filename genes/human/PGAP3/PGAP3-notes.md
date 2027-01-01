@@ -13,13 +13,9 @@
   PGAP2 then reacylates with a saturated (stearic) chain. This remodeling is required for
   GPI-anchored proteins (GPI-APs) to associate with lipid rafts / detergent-resistant membranes.
   - UniProt FUNCTION + CATALYTIC ACTIVITY (Rhea RHEA:83847), EC 3.1.1.-.
-  - [PMID:29374258 (PGAP4 paper) intro, "In the Golgi, GPI-APs undergo fatty acid remodeling where
-    PGAP3 removes an sn-2-linked unsaturated fatty acid and PGAP2 is involved in reacylation with
-    stearic acid, a saturated fatty acid"].
+  - [source: PMID:29374258 "In the Golgi, GPI-APs undergo fatty acid remodeling where PGAP3 removes an sn-2-linked unsaturated fatty acid and PGAP2 is involved in reacylation with stearic acid, a saturated fatty acid"] (PGAP4 paper intro).
   - Yeast PER1 is the ortholog; human PERLD1/PGAP3 functionally complements per1Δ
-    [PMID:17021251 "human PERLD1 is a functional homologue of PER1"; "PER1 is required for the
-    production of lyso-GPI, suggesting that Per1p possesses or regulates the GPI-phospholipase A2
-    activity"].
+    [source: PMID:17021251 "human PERLD1 is a functional homologue of PER1"] [source: PMID:17021251 "PER1 is required for the production of lyso-GPI, suggesting that Per1p possesses or regulates the GPI-phospholipase A2 activity"].
 
 ## Localization
 - Golgi apparatus membrane (GO:0000139): UniProt SUBCELLULAR LOCATION; IDA [PMID:24439110];
@@ -49,8 +45,8 @@
   sn-2-linked unsaturated fatty acid and PGAP2 is involved in reacylation with stearic acid, a
   saturated fatty acid" (also PGAP3-KO used experimentally in that paper).
 - PMID:17021251: wrapped substrings for lyso-GPI/phospholipase A2 and PERLD1 homologue.
-- PMID:24439110: "identified mutations in PGAP3, encoding a protein that is involved in GPI-anchor \nmaturation";
+- PMID:24439110: "identified mutations in PGAP3, encoding a protein that is involved in GPI-anchor maturation";
   "elevated serum alkaline phosphatase (ALP), a GPI-anchored enzyme"; "functional studies on Chinese
-  hamster ovary cell lines"; "the later \nGPI-anchor remodelling steps for normal neuronal development".
+  hamster ovary cell lines"; "the later GPI-anchor remodelling steps for normal neuronal development".
 - PMID:12460457: "CAB2 translocates into vesicles".
 - file:human/PGAP3/PGAP3-uniprot.txt used for FUNCTION/CATALYTIC ACTIVITY/SUBCELLULAR LOCATION quotes.

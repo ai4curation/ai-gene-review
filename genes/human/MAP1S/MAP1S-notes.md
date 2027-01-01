@@ -10,7 +10,7 @@ are neuron-restricted). Like MAP1A/B it is synthesized as a precursor that is pr
 cleaved into heavy and light chains that re-associate as a heterodimer; both chains bind
 microtubules and the light chain binds actin [UniProt SUBUNIT]. Its established core
 molecular activity is binding to microtubules/tubulin and cross-linking/bundling them
-[PMID:12762840 beta-tubulin binding; PMID:15528209 "Microtubule-associated protein 1S ... member of the microtubule-associated protein 1 family", microtubule binding/bundle formation].
+[source: PMID:15528209 "Microtubule-associated protein 1S ... member of the microtubule-associated protein 1 family"] (beta-tubulin binding) (PMID:12762840) (microtubule binding/bundle formation).
 
 The functionally distinctive role of MAP1S, and the reason it is of high interest, is as
 a bridge that couples the autophagy machinery to the microtubule cytoskeleton and
@@ -19,20 +19,20 @@ recruit it to stable microtubules, and MAP1S binds the mitochondrion-associated 
 LRPPRC (which itself interacts with the mitophagy initiator Parkin); Map1s-knockout mice
 show accumulation of defective mitochondria and severe defects in the nutritive-stress
 response, indicating defects in autophagosomal biogenesis and clearance
-[PMID:21262964 "MAP1S isoforms interacted with the autophagosome-associated light chain 3 of MAP1A/B (LC3) ... and recruited it to stable microtubules ... MAP1S interacted with mitochondrion-associated leucine-rich PPR-motif containing protein (LRPPRC) ... MAP1S isoforms may play positive roles in integration of autophagic components with microtubules and mitochondria in both autophagosomal biogenesis and degradation"].
+[source: PMID:21262964 "MAP1S isoforms interacted with the autophagosome-associated light chain 3 of MAP1A/B (LC3) ... and recruited it to stable microtubules ... MAP1S interacted with mitochondrion-associated leucine-rich PPR-motif containing protein (LRPPRC) ... MAP1S isoforms may play positive roles in integration of autophagic components with microtubules and mitochondria in both autophagosomal biogenesis and degradation"].
 This is the basis of the TAS autophagy annotation (GO:0006914) and is the core distinctive
 function to highlight.
 
 MAP1S also has cytoskeletal/mitotic roles: it anchors the microtubule-organizing center
 to centrosomes, and its depletion causes mitotic abnormalities (failure to form a stable
 metaphase plate, lagging chromosomes, multipolar spindles)
-[PMID:17234756 "Depletion of ... C19ORF5/MAP1S causes mitotic abnormalities"].
+[source: PMID:17234756 "Depletion of ... C19ORF5/MAP1S causes mitotic abnormalities"].
 It interacts with RASSF1A and stabilizes microtubules [PMID:15753381, PMID:15899810],
 with the estrogen receptor ESR1, the NMDAR subunit NR3A/GRIN3A [PMID:17658481],
 with LRPPRC [PMID:11827465, PMID:12762840], and with WDR47/Nemitin [PMID:22523538].
 
 ## DNA binding / nuclease
-MAP1S was reported to bind DNA [PMID:15907802 "C19ORF5 is a DNA binding protein"], hence
+MAP1S was reported to bind DNA [source: PMID:15907802 "C19ORF5 is a DNA binding protein"], hence
 the IDA DNA binding (GO:0003677) annotation. The same study reported it is NOT a DNA
 nuclease — captured correctly as a NOT (negated) annotation to GO:0004536. There is a
 nucleus localization (it shuttles), but the dominant functional pool is cytoplasmic/

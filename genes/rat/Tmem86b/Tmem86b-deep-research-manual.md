@@ -9,19 +9,15 @@ publications (publications/PMID_*.md) and PubMed searches ("TMEM86B OR lysoplasm
 - Rat Tmem86b, 233 aa, eight predicted transmembrane helices, Pfam PF07947 YhhN,
   InterPro IPR012506 (TMEM86B-like), PANTHER PTHR31885:SF7 (LYSOPLASMALOGENASE).
   RGD:1593455, GeneID 690610.
-- Paralog: Tmem86a (42% identity in rat) [PMID:21515882 "Tmem86b has 42% identity to another
-  protein, Tmem86a"].
+- Paralog: Tmem86a (42% identity in rat) [source: PMID:21515882 "Tmem86b has 42% identity to another protein, Tmem86a"].
 
 ## Enzymatic activity (lysoplasmalogenase, EC 3.3.2.2)
 
 - Wu et al. 2011 purified lysoplasmalogenase ~500-fold from rat liver microsomes and identified
-  the ~19 kDa band as Tmem86b by mass spectrometry [PMID:21515882 "Rat liver microsomal
-  lysoplasmalogenase was solubilized with octyl glucoside and purified 500-fold to near
-  homogeneity using four chromatography steps."]. Km ~50 uM for both lysoplasmenylcholine and
+  the ~19 kDa band as Tmem86b by mass spectrometry [source: PMID:21515882 "Rat liver microsomal lysoplasmalogenase was solubilized with octyl glucoside and purified 500-fold to near homogeneity using four chromatography steps."]. Km ~50 uM for both lysoplasmenylcholine and
   lysoplasmenylethanolamine; pH optimum 7.0; competitively inhibited by lysophosphatidic acid.
 - The enzyme is specific for the sn-2-deacylated (lyso) form and does not act on diradyl
-  plasmalogen [PMID:21515882 "Lysoplasmalogenase is a microsomal enzyme highly specific for the
-  sn-2-deacylated form of plasmalogen and has no activity with diradyl plasmalogen"].
+  plasmalogen [source: PMID:21515882 "Lysoplasmalogenase is a microsomal enzyme highly specific for the sn-2-deacylated form of plasmalogen and has no activity with diradyl plasmalogen"].
 - Heterologous expression of human TMEM86B in HEK293T cells and in E. coli (which lacks
   plasmalogens and the activity) conferred lysoplasmalogenase activity, establishing that the
   protein itself is the enzyme rather than an activator [PMID:21515882].
@@ -36,11 +32,9 @@ publications (publications/PMID_*.md) and PubMed searches ("TMEM86B OR lysoplasm
 ## Location
 
 - Rat activity is in liver microsomes (ER-derived), and the protein is a multi-pass integral
-  membrane protein [PMID:21515882 "Tmem86b is a hydrophobic transmembrane protein of the YhhN
-  family."]. In transfected HEK293T cells the protein and activity were in membrane fractions
+  membrane protein [source: PMID:21515882 "Tmem86b is a hydrophobic transmembrane protein of the YhhN family."]. In transfected HEK293T cells the protein and activity were in membrane fractions
   (only ~1% of activity in cytosol) and immunofluorescence showed a reticular cytoplasmic
-  distribution [PMID:21515882 "The immunofluorescence provided evidence that TMEM86b is located
-  throughout the cytoplasm (green)."]. Paralog TMEM86A is ER-localised (UniProt Q9D8N3).
+  distribution [source: PMID:21515882 "The immunofluorescence provided evidence that TMEM86b is located throughout the cytoplasm (green)."]. Paralog TMEM86A is ER-localised (UniProt Q9D8N3).
 
 ## Physiology
 

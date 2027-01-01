@@ -11,11 +11,9 @@ family PTHR12027 (subfamily SF86) and InterPro Wnt family (IPR005817, IPR009140 
   receptors. Functions in the canonical Wnt signaling pathway that results in activation of
   transcription factors of the TCF/LEF family (PubMed:20018874)." [file:genes/human/WNT2/WNT2-uniprot.txt]
 - Purified WNT2 induces Lrp5/6 and Dvl-2/3 phosphorylation and activates beta-catenin, confirming
-  canonical Wnt ligand activity [PMID:20018874 "We found that purified Wnt2 induces the
-  phosphorylation of both Lrp5/6 and Dvl-2/3, and activates beta-catenin in SN4741 dopaminergic cells"].
+  canonical Wnt ligand activity [source: PMID:20018874 "We found that purified Wnt2 induces the phosphorylation of both Lrp5/6 and Dvl-2/3, and activates beta-catenin in SN4741 dopaminergic cells"].
 - WNT2 cooperates with human Frizzled-1 (Hfz1) to drive TCF-dependent transcription, direct evidence
-  of frizzled binding and canonical signaling [PMID:10557084 "Wnt-3a, -3, -1 and to a lesser extent
-  Wnt-2 cooperated with Hfz1 in the paracrine assay for TCF dependent signaling"].
+  of frizzled binding and canonical signaling [source: PMID:10557084 "Wnt-3a, -3, -1 and to a lesser extent Wnt-2 cooperated with Hfz1 in the paracrine assay for TCF dependent signaling"].
 - Palmitoleoylation at Ser212 (by PORCN) is required for efficient Frizzled binding; depalmitoleoylation
   inhibits signaling [file:genes/human/WNT2/WNT2-uniprot.txt PTM].
 
@@ -35,8 +33,7 @@ signal for a secreted ligand and are over-annotations (cytoplasm policy: never c
 
 ## Non-canonical and context roles
 - WNT2 can also act through a noncanonical GSK-3beta / c-Jun/AP-1 pathway in tumor cell invasion
-  [PMID:15507471 "the proinvasive activity of Wnt-2 is mediated by a noncanonical Wnt pathway using
-  GSK-3beta and the AP-1 oncogene"]. Canonical signaling remains the dominant/core activity (UniProt).
+  [source: PMID:15507471 "the proinvasive activity of Wnt-2 is mediated by a noncanonical Wnt pathway using GSK-3beta and the AP-1 oncogene"]. Canonical signaling remains the dominant/core activity (UniProt).
 - Developmental / physiological contexts (all downstream of ligand activity, non-core): ventral midbrain
   progenitor proliferation and dopaminergic neuron development [PMID:20018874], lung development
   (upstream regulator of FGF10; By similarity, UniProt), mammary gland epithelium development

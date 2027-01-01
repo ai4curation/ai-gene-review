@@ -9,12 +9,9 @@ step of the urea cycle (cytosolic).
   L-arginine, an intermediate step reaction in the urea cycle mostly providing for hepatic nitrogen
   detoxification into excretable urea as well as de novo L-arginine synthesis in nonhepatic tissues"
   (ECO:0000269 from PubMed:11747432, 11747433, 22081021, 2263616, 9045711).
-- EC 4.3.2.1 established by direct enzyme assay in humans, e.g. [PMID:282632 "associated with a
-  deficiency of argininosuccinate lyase (ASL; L-argininosuccinate arginine-lyase, EC 4.3.2.1)"].
-- Homotetramer: [PMID:11747433 "Argininosuccinate lyase (ASL) is a homotetrameric enzyme that
-  catalyzes the reversible cleavage of argininosuccinate to arginine and fumarate."]; first
-  high-resolution human structure is the Q286R allele [PMID:11747432 "This is the first
-  high-resolution structure of human ASL."]. Active sites are shared between tetramer subunits,
+- EC 4.3.2.1 established by direct enzyme assay in humans, e.g. [source: PMID:282632 "associated with a deficiency of argininosuccinate lyase (ASL; L-argininosuccinate arginine-lyase, EC 4.3.2.1)"].
+- Homotetramer: [source: PMID:11747433 "Argininosuccinate lyase (ASL) is a homotetrameric enzyme that catalyzes the reversible cleavage of argininosuccinate to arginine and fumarate."]; first
+  high-resolution human structure is the Q286R allele [source: PMID:11747432 "This is the first high-resolution structure of human ASL."]. Active sites are shared between tetramer subunits,
   the basis of the well-documented intragenic complementation in ASA patients.
 - Lyase 1 family, argininosuccinate lyase subfamily; fumarase/aspartase (L-aspartase-like) superfamily
   (UniProt SIMILARITY + InterPro IPR008948 L-Aspartase-like, IPR000362 Fumarate_lyase_fam).
@@ -23,9 +20,7 @@ step of the urea cycle (cytosolic).
 ASL has a well-documented structural role in assembling a NOS-containing multiprotein complex that
 channels arginine to nitric oxide synthase; this is independent of catalytic activity.
 
-- [PMID:22081021 "Mechanistic studies showed that ASL has a structural function in addition to its
-  catalytic activity, by which it contributes to the formation of a multiprotein complex required for
-  NO production."]
+- [source: PMID:22081021 "Mechanistic studies showed that ASL has a structural function in addition to its catalytic activity, by which it contributes to the formation of a multiprotein complex required for NO production."]
 - Human catalytic-dead mutants retain the structural function: R236W "abolishes the enzymatic
   activity ... but does not abolish its tertiary structure"; overexpressing R113Q (catalytically dead)
   in ASA fibroblasts restored arginine-stimulated nitrite (NO) production. Loss of ASL, not loss of

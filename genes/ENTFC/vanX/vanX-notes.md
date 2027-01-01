@@ -37,17 +37,17 @@ VanX is the enzyme that makes the resistance switch clean. VanA's depsipeptide
 has to compete with the cell's own D-Ala-D-Ala for the D-Ala-D-Ala-adding
 enzyme, and VanX removes the competitor:
 
-[PMID:7873524 "VanX has been characterized as a metal-activated D-, D-dipeptidase with an optimal pH range of 7-9."]
-[PMID:7873524 "However, in the presence of metal cations, kcat can be as high as 788 s-1."]
+[source: PMID:7873524 "VanX has been characterized as a metal-activated D-, D-dipeptidase with an optimal pH range of 7-9."]
+[source: PMID:7873524 "However, in the presence of metal cations, kcat can be as high as 788 s-1."]
 
 Its selectivity is the point:
-[PMID:7873524 "The more than 10(5)-fold differential in catalytic efficiency of VanX for hydrolysis of D-Ala-D-Ala vs D-Ala-D-lactate leaves D-Ala-D-lactate intact for subsequent incorporation into peptidoglycan."]
+[source: PMID:7873524 "The more than 10(5)-fold differential in catalytic efficiency of VanX for hydrolysis of D-Ala-D-Ala vs D-Ala-D-lactate leaves D-Ala-D-lactate intact for subsequent incorporation into peptidoglycan."]
 and UniProt states the same as a MISCELLANEOUS note. With VanY it forms a series
 that clears both the free dipeptide and precursors that already carry it
-[PMID:8852545 "These two proteins act in series to eliminate D-Ala-D-Ala-containing precursors."].
+[source: PMID:8852545 "These two proteins act in series to eliminate D-Ala-D-Ala-containing precursors."].
 Unlike VanY, VanX is indispensable
-[PMID:8852545 "VanX is required for resistance whereas VanY only slightly increases the level of resistance mediated by VanH, VanA and VanX."]
-[PMID:1556077 "The distal part of the van cluster encodes VanH, VanA, and a third enzyme, VanX, all of which are necessary for resistance."]
+[source: PMID:8852545 "VanX is required for resistance whereas VanY only slightly increases the level of resistance mediated by VanH, VanA and VanX."]
+[source: PMID:1556077 "The distal part of the van cluster encodes VanH, VanA, and a third enzyme, VanX, all of which are necessary for resistance."]
 
 ## Annotation issues
 

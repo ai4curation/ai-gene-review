@@ -12,24 +12,21 @@ Journal for the NDEL1 (Q9GZM8, NudE-like 1, formerly NUDEL) GO annotation review
 
 ## Biology summary (with provenance)
 - Coiled-coil NudE-family protein; the N-terminal coiled coil forms a parallel homodimer that binds LIS1
-  [PMID:17997972 "our structures reveal how the Ndel1 coiled coil forms a stable parallel homodimer"].
-  The C-terminal region binds dynein and DISC1 [PMID:22843697 "The C-terminal domain of each protein,
-  required for interaction with key protein partners dynein and DISC1"].
+  [source: PMID:17997972 "our structures reveal how the Ndel1 coiled coil forms a stable parallel homodimer"].
+  The C-terminal region binds dynein and DISC1 [source: PMID:22843697 "The C-terminal domain of each protein, required for interaction with key protein partners dynein and DISC1"].
 - Core mechanism: tethers LIS1 to cytoplasmic dynein and regulates dynein. Rat/mouse cortical RNAi:
-  [PMID:15473966 "positively regulates dynein activity by facilitating the interaction between LIS1 and dynein"].
-  Single-molecule: [PMID:20403325 "We find that NudE stably recruits LIS1 to the dynein holoenzyme molecule"].
-  Dynein IC N-terminus binds Ndel1, which recruits LIS1 [PMID:37730751 "the latter of which recruits LIS1 to drive complex assembly"].
+  [source: PMID:15473966 "positively regulates dynein activity by facilitating the interaction between LIS1 and dynein"].
+  Single-molecule: [source: PMID:20403325 "We find that NudE stably recruits LIS1 to the dynein holoenzyme molecule"].
+  Dynein IC N-terminus binds Ndel1, which recruits LIS1 [source: PMID:37730751 "the latter of which recruits LIS1 to drive complex assembly"].
   With purified human proteins Ndel1 can also inhibit dynein-dynactin-adaptor assembly
-  [PMID:37086789 "we observed that Ndel1 inhibits dynein activation in two distinct ways"]. So "cytoskeletal
+  [source: PMID:37086789 "we observed that Ndel1 inhibits dynein activation in two distinct ways"]. So "cytoskeletal
   motor regulator activity" (GO:0140659) captures the activity better than any activator/inhibitor term.
-- Neuronal migration / nucleokinesis (mouse): [PMID:20007476 "Complete loss of Lis1 or Ndel1 resulted in the
-  total inhibition of nuclear movement in cortical slice assays"]; [PMID:15473966 "causes the uncoupling of the
-  centrosome and nucleus"].
-- CDK5/p35 substrate [PMID:11163260 "NUDEL is a substrate of Cdk5"]; phospho-NDEL1 recruits katanin p60
-  [PMID:16203747 "phosphorylation of NDEL1 by Cdk5 facilitates interaction between NDEL1 and p60"]; Cdk5
+- Neuronal migration / nucleokinesis (mouse): [source: PMID:20007476 "Complete loss of Lis1 or Ndel1 resulted in the total inhibition of nuclear movement in cortical slice assays"]; [source: PMID:15473966 "causes the uncoupling of the centrosome and nucleus"].
+- CDK5/p35 substrate [source: PMID:11163260 "NUDEL is a substrate of Cdk5"]; phospho-NDEL1 recruits katanin p60
+  [source: PMID:16203747 "phosphorylation of NDEL1 by Cdk5 facilitates interaction between NDEL1 and p60"]; Cdk5
   phosphorylation switches Lis1/Ndel1/dynein axonal transport [PMID:22114287].
 - Centrosome: mother-centriole protein, needed for centrosomal MT nucleation/anchoring (human HeLa/Cos7)
-  [PMID:16291865 "Silencing Nudel also represses centrosomal MT nucleation and anchoring."].
+  [source: PMID:16291865 "Silencing Nudel also represses centrosomal MT nucleation and anchoring."].
 - Mitosis: kinetochore via CENP-F; Ndel1-depleted cells have lagging chromosomes [PMID:17600710]; spindle
   localization and M-phase phosphorylation [PMID:12556484]. UniProt notes NDEL1 is dispensable for mitosis in
   cortical progenitors (NDE1 dominant), so mitotic roles treated as non-core.
@@ -52,8 +49,7 @@ Journal for the NDEL1 (Q9GZM8, NudE-like 1, formerly NUDEL) GO annotation review
 - `NDEL1-deep-research-falcon.md` appeared during the review and was read. It agrees with the dynein/LIS1
   scaffold-regulator model and the handoff model (PMID:37730751). Additions taken up after verification:
   - Tsai et al. 2024 (PMID:38194050, verified via PubMed, cached full text): de novo mosaic NDEL1 p.R105P in
-    pachygyria/SBH disrupts LIS1 binding and nucleokinesis [PMID:38194050 "Mechanistically, p.R105P disrupted NDEL1
-    binding to the dynein regulator LIS1."]; NDE1 predominates in progenitors, NDEL1 in postmitotic neurons.
+    pachygyria/SBH disrupts LIS1 binding and nucleokinesis [source: PMID:38194050 "Mechanistically, p.R105P disrupted NDEL1 binding to the dynein regulator LIS1."]; NDE1 predominates in progenitors, NDEL1 in postmitotic neurons.
     Used to support NEW GO:0030473 and the radial migration row.
   - Reported serine oligopeptidase activity (DISC1-inhibited) -- not annotated; raised as a suggested question.
 - Correction to the deep research: it calls Garrott et al. 2023 a preprint; the work is published

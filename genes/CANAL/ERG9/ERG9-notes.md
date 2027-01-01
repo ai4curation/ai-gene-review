@@ -4,9 +4,8 @@ ERG9 is the C. albicans member of the canonical fungal squalene synthase lineage
 UniProt record places A0A1D8PI71 in `PANTHER:PTHR11626:SF2` (`SQUALENE SYNTHASE`), and the
 PTHR11626 family review treats SF2 as the active squalene synthase subfamily while calling
 out Arabidopsis SQS2 and Botryococcus SSL members as exceptions outside this canonical
-Candida case [file:genes/CANAL/ERG9/ERG9-uniprot.txt, "DR   PANTHER; PTHR11626:SF2; SQUALENE SYNTHASE; 1."],
-[file:interpro/panther/PTHR11626/PTHR11626-review.yaml, "Squalene synthase activity is conserved in
-the single-copy orthologs of fungi, animals and plants, which make up most of SF2."].
+Candida case [source: file:CANAL/ERG9/ERG9-uniprot.txt "PANTHER; PTHR11626:SF2; SQUALENE SYNTHASE; 1."],
+[source: file:interpro/panther/PTHR11626/PTHR11626-review.yaml "Squalene synthase activity is conserved in the single-copy orthologs of fungi, animals and plants, which make up most of SF2."].
 
 Biologically, ERG9 sits at the branch where two molecules of farnesyl diphosphate are
 committed to sterol synthesis as squalene. The 2024 fungal sterol-pathway paper is not direct

@@ -10,4 +10,4 @@ activity already on the gene. Verdicts were aligned with the experimentally anch
 (PP_4187), not Lpd (PP_5366, LPD-3). No KT2440-specific enzymology was found for this gene.
 - UniProt names Q88C36 an acetyl-CoA carboxylase biotin carboxylase from ARBA rules; recorded as a
   source defect. KT2440 has a separate accABCD (accC = PP_0558), and pycA is adjacent to pycB
-  (PP_5346), matching two-subunit PC [PMID:27708276 "the PC enzyme is encoded by two separate genes"].
+  (PP_5346), matching two-subunit PC [source: PMID:27708276 "the PC enzyme is encoded by two separate genes"].

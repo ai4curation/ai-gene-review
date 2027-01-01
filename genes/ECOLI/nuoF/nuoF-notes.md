@@ -7,9 +7,7 @@ literature was reviewed manually from the cached publications/ files and the
 UniProt record. Full text available for PMID:18316732 and PMID:9495756; others
 abstract-only.
 
-- NuoF holds the NADH site and FMN and cluster N3 [PMID:15922336 "The NuoF
-  subunit, which harbors NADH-binding site"; "we identified that cluster N3 is
-  ligated to the 351Cx2Cx2Cx40C398 motif"].
+- NuoF holds the NADH site and FMN and cluster N3 [source: PMID:15922336 "The NuoF subunit, which harbors NADH-binding site"] [source: PMID:15922336 "we identified that cluster N3 is ligated to the 351Cx2Cx2Cx40C398 motif"].
 - Glu95 in the catalytic site: E95Q lowers NADH oxidation 2.5-4.8x, changes Ki for
   NAD+ / ADP-ribose and shifts FMN Em from -350 to -310 mV [PMID:19061856].
 - nuo mutants (incl. polar nuoF::miniTn10Cm) are complex I deficient and cannot

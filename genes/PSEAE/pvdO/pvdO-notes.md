@@ -9,15 +9,15 @@ pyoverdine pathway.
 fold: `Pfam PF03781 FGE-sulfatase`, `IPR005532 SUMF_dom`, `IPR051043
 Sulfatase_Mod_Factor_Kinase`, with five `FT BINDING` features whose ligand is `Ca(2+)` — the
 metal site of that fold. There is also a dedicated NCBIfam,
-`[file:PSEAE/pvdO/pvdO-uniprot.txt "DR   NCBIfam; NF051459; pyoverdine_PvdO; 1."]`
+[source: file:PSEAE/pvdO/pvdO-uniprot.txt "NCBIfam; NF051459; pyoverdine_PvdO; 1."]
 
 Its role in the pathway is the **final oxidation of the chromophore**:
 
-`[PMID:30386787 "a mutant strain lacking the putative oxidoreductase PvdO produced the dihydropyoverdines, indicating that PvdP catalyzes only the initial hydroxylation and first oxidation, whereas the final oxidation depends on PvdO"]`
+[source: PMID:30386787 "a mutant strain lacking the putative oxidoreductase PvdO produced the dihydropyoverdines, indicating that PvdP catalyzes only the initial hydroxylation and first oxidation, whereas the final oxidation depends on PvdO"]
 
 and it sits in the maturation operon:
-`[PMID:30386787 "Three of these periplasmic enzymes, PvdM, PvdN, and PvdO, are usually encoded in an operon."]`
-`[PMID:30386787 "Interposon mutagenesis of the corresponding genes in P. aeruginosa indicated essential roles of these genes in pyoverdine biosynthesis"]`
+[source: PMID:30386787 "Three of these periplasmic enzymes, PvdM, PvdN, and PvdO, are usually encoded in an operon."]
+[source: PMID:30386787 "Interposon mutagenesis of the corresponding genes in P. aeruginosa indicated essential roles of these genes in pyoverdine biosynthesis"]
 
 So the three `GO:0002049` IMP rows are `ACCEPT`.
 

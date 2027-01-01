@@ -10,17 +10,10 @@ PMID:21045298 (crystallisation note, abstract only, not used for claims).
 ## Findings
 
 - Purified TpbA-cHis hydrolyses pNPP and two phosphotyrosine peptides; activity is
-  inhibited by orthovanadate [PMID:19543378 "TpbA-cHis dephosphorylated both
-  phosphotyrosine peptides"].
-- Periplasmic by fractionation [PMID:19543378 "we found that TpbA exclusively
-  localized in the periplasm"].
-- Model: TpbA dephosphorylates TpbB (YfiN) and lowers c-di-GMP [PMID:19543378
-  "Periplasmic TpbA dephosphorylates the membrane-anchored GGDEF protein TpbB at a
-  tyrosine reside which deactivates GGDEF protein activity"].
-- PAO1 TpbA structures and preference for TpbB pTyr48 [PMID:25909591 "TpbA
-  efficiently catalyzes the hydrolysis of two phosphotyrosine peptides derived
-  from the periplasmic domain of TpbB"]; dual specificity [PMID:25909591 "can
-  dephosphorylate pTyr, pSer and pThr residues"].
+  inhibited by orthovanadate [source: PMID:19543378 "TpbA-cHis dephosphorylated both phosphotyrosine peptides"].
+- Periplasmic by fractionation [source: PMID:19543378 "we found that TpbA exclusively localized in the periplasm"].
+- Model: TpbA dephosphorylates TpbB (YfiN) and lowers c-di-GMP [source: PMID:19543378 "Periplasmic TpbA dephosphorylates the membrane-anchored GGDEF protein TpbB at a tyrosine reside which deactivates GGDEF protein activity"].
+- PAO1 TpbA structures and preference for TpbB pTyr48 [source: PMID:25909591 "TpbA efficiently catalyzes the hydrolysis of two phosphotyrosine peptides derived from the periplasmic domain of TpbB"]; dual specificity [source: PMID:25909591 "can dephosphorylate pTyr, pSer and pThr residues"].
 - Strain: PMID:19543378 used PA14 (PA14_13660, UniProt A0A0H2ZFK2). Pairwise
   comparison of the UniProt sequences (2026-11-05): both 218 aa, 4 differences
   (98.2% identity). PseudoCAP's IDA on the PAO1 gene is a routine strain transfer

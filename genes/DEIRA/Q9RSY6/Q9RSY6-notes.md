@@ -21,14 +21,14 @@ ProtNLM2 prediction files were not opened or used.
   E. coli RpsA experimental terms NOT propagated by PAINT (treated as deliberate):
   ribosomal small subunit assembly (GO:0000028), single-stranded RNA binding,
   negative regulation of translation terms (GO:2000766, autoregulation, which
-  [PMID:38474204 "which are highly conserved in several families of γ-proteobacteria"]),
+  [source: PMID:38474204 "which are highly conserved in several families of γ-proteobacteria"]),
   no translational initiation term on E. coli either.
 
 ### D. radiodurans-specific evidence
-- [PMID:35856907 "all four proteins exhibited higher binding affinity to the 8-oxoG-containing oligoribonucleotide than the control oligoribonucleotide"]
+- [source: PMID:35856907 "all four proteins exhibited higher binding affinity to the 8-oxoG-containing oligoribonucleotide than the control oligoribonucleotide"]
   but Kd for RpsA ~1.7 uM, much weaker than PNPase/RhlB.
-- [PMID:35856907 "deletion of these proteins could not be achieved, likely due to their critical roles for cell viability in D. radiodurans"]
-- [PMID:35856907 "RpsA (the ribosomal protein S1) was also found to interact with PNPase in D. radiodurans in an RNA-independent fashion"]
+- [source: PMID:35856907 "deletion of these proteins could not be achieved, likely due to their critical roles for cell viability in D. radiodurans"]
+- [source: PMID:35856907 "RpsA (the ribosomal protein S1) was also found to interact with PNPase in D. radiodurans in an RNA-independent fashion"]
 - Not used for a NEW annotation: oxidized-RNA preference is modest, and
   "RNA binding" would be an ancestor of the accepted mRNA binding.
 

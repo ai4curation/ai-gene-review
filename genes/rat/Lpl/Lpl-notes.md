@@ -4,7 +4,7 @@
 
 - `just fetch-gene rat Lpl` resolved Q06000 (LIPL_RAT); 85 GOA rows. The first two attempts timed out against rest.uniprot.org; the third succeeded.
 - No deep-research provider is available, so the literature summary is in `Lpl-deep-research-manual.md`.
-- PMID:18722549 is not in GOA but was read in full: rat heart LPL activity (heparin-releasable and residual) rises with cold acclimation [PMID:18722549 "Cold acclimation significantly increased heparin-releasable LPL (P<0.05) and tissue residual LPL (P<0.01)."]. It supports the activity and the endothelial-surface pool. No NEW annotation was needed because cell surface, extracellular region and lipoprotein lipase activity are already present.
+- PMID:18722549 is not in GOA but was read in full: rat heart LPL activity (heparin-releasable and residual) rises with cold acclimation [source: PMID:18722549 "Cold acclimation significantly increased heparin-releasable LPL (P<0.05) and tissue residual LPL (P<0.01)."]. It supports the activity and the endothelial-surface pool. No NEW annotation was needed because cell surface, extracellular region and lipoprotein lipase activity are already present.
 
 ### Decisions
 

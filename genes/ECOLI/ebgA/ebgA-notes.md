@@ -12,27 +12,15 @@ extract. Nothing here was named `-deep-research-*.md`.
 - **The wild-type enzyme is a real beta-galactosidase.** A beta-galactoside active-site
   directed reagent, 4-nitrophenyl-beta-D-galactopyranosylmethyltriazene, labels the
   wild-type ebg0 enzyme in a tryptic peptide homologous to the LacZ active-site region
-  [PMID:6411710, "In the case of ebgo and ebga, 75 and 85% of the label, respectively, was
-  incorporated into a tryptic peptide which is homologous (38% identity) to residues 483-503
-  of the lacZ beta-galactosidase sequence."]. Extracts hydrolyse ONPG, the standard
-  beta-galactosidase substrate [PMID:4124306, "Cell extracts of these derived strains
-  hydrolyze o-nitrophenyl-beta-D-galactoside, the standard substrate for assay of
-  beta-galactosidase."].
+  [source: PMID:6411710 "In the case of ebgo and ebga, 75 and 85% of the label, respectively, was incorporated into a tryptic peptide which is homologous (38% identity) to residues 483-503 of the lacZ beta-galactosidase sequence."]. Extracts hydrolyse ONPG, the standard
+  beta-galactosidase substrate [source: PMID:4124306 "Cell extracts of these derived strains hydrolyze o-nitrophenyl-beta-D-galactoside, the standard substrate for assay of beta-galactosidase."].
 
-- **It is a very poor lactase, and that is the point of the system.** [PMID:10234816,
-  "Wild-type ebg beta-galactosidase, encoded by ebgA, is a catalytically feeble enzyme that
-  does not hydrolyze lactose or other beta-galactosidase efficiently enough to permit growth
-  on those substrates."] (the misspelling of "beta-galactosides" is the original's).
-  Lactose growth needs two active-site substitutions *and* an ebgR mutation [PMID:6816666,
-  "It is demonstrated that the evolution of lactose utilization by lacZ deletion strains
-  requires a series of structural and regulatory gene mutations."; "A regulatory mutation
-  increases the sensitivity of the ebg repressor of lactose, and permits sufficient ebg
-  enzyme activity for growth."]. UniProt P06864 states it plainly: "The wild-type enzyme is
+- **It is a very poor lactase, and that is the point of the system.** [source: PMID:10234816 "Wild-type ebg beta-galactosidase, encoded by ebgA, is a catalytically feeble enzyme that does not hydrolyze lactose or other beta-galactosidase efficiently enough to permit growth on those substrates."] (the misspelling of "beta-galactosides" is the original's).
+  Lactose growth needs two active-site substitutions *and* an ebgR mutation [source: PMID:6816666 "It is demonstrated that the evolution of lactose utilization by lacZ deletion strains requires a series of structural and regulatory gene mutations."] [source: PMID:6816666 "A regulatory mutation increases the sensitivity of the ebg repressor of lactose, and permits sufficient ebg enzyme activity for growth."]. UniProt P06864 states it plainly: "The wild-type enzyme is
   an ineffective lactase."
 
 - **Quaternary structure.** alpha4beta4 heterooctamer with EbgC at 1:1 subunit ratio
-  [PMID:1540130, "107, 71-84], analytical gel-permeation chromatography and electron
-  microscopy, strongly suggests an alpha 4 beta 4 quaternary structure for the enzyme."].
+  [source: PMID:1540130 "107, 71-84], analytical gel-permeation chromatography and electron microscopy, strongly suggests an alpha 4 beta 4 quaternary structure for the enzyme."].
   EbgC (P0AC73) is "Required for full activity of the EbgA enzyme. Exact function not known."
   (UniProt).
 
@@ -70,9 +58,7 @@ What supports it, from the peer-reviewed record:
 
 - YgjK's likely natural substrate really does look like the collagen disaccharide. A
   glycosynthase mutant accumulated most product with galactose as acceptor, and the bound
-  disaccharide was 2-O-alpha-D-glucopyranosyl-alpha-D-galactopyranose [PMID:23826932, "These
-  results suggest that sugars containing the Glc12Gal structure are the most likely
-  candidates for natural substrates of YgjK."]. YgjK hydrolyses that disaccharide
+  disaccharide was 2-O-alpha-D-glucopyranosyl-alpha-D-galactopyranose [source: PMID:23826932 "These results suggest that sugars containing the Glc12Gal structure are the most likely candidates for natural substrates of YgjK."]. YgjK hydrolyses that disaccharide
   [PMID:27688023].
 - Gal-Hyl is a beta-galactoside, so Ebg's known chemistry (EC 3.2.1.23) covers it without any
   new GO term.

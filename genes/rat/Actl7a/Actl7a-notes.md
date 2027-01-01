@@ -5,8 +5,7 @@
 - `just fetch-gene rat Actl7a` resolved Q641W9 (Swiss-Prot ACL7A_RAT, RGD:1304697, GeneID 298017).
   34 GOA rows; two identical nucleus ISS rows (Q9QY84) collapsed to one in the seeded review (33).
 - Only one paper is cited by GOA for rat: PMID:21278383 (full text cached). The rat material in it is
-  the Tes co-IP from rat testis extracts [PMID:21278383 "Arp7A, Tes, and Mena are complexed to each
-  other in rat testes extracts"]. Immunofluorescence used mouse testes; pulldowns and the crystal
+  the Tes co-IP from rat testis extracts [source: PMID:21278383 "Arp7A, Tes, and Mena are complexed to each other in rat testes extracts"]. Immunofluorescence used mouse testes; pulldowns and the crystal
   structure used human Arp7A.
   - Consequence: the rat `cytoplasm` EXP row (UniProt, PMID:21278383) has no rat cytoplasmic
     observation behind it; the cytoplasmic observation is GFP-human-Arp7A in HeLa ("data not shown")
@@ -19,9 +18,7 @@
   IMP PMID:32923619 + PMID:35921706; Golgi colocalizes_with IDA PMID:21278383.
 - Decisions follow the human ACTL7A review for consistency:
   - acrosomal vesicle -> MODIFY to perinuclear theca (protein is in the subacrosomal layer, on the
-    nuclear side of the inner acrosomal membrane, not inside the acrosome) [PMID:21278383 "all three
-    proteins are actually localized in the subacrosomal layer that links the acrosome to the nuclear
-    envelope"]. WRONG_TERM source defects (CHECK) on the ISS (UniProt) and ISO (RGD) rows.
+    nuclear side of the inner acrosomal membrane, not inside the acrosome) [source: PMID:21278383 "all three proteins are actually localized in the subacrosomal layer that links the acrosome to the nuclear envelope"]. WRONG_TERM source defects (CHECK) on the ISS (UniProt) and ISO (RGD) rows.
   - male germ cell nucleus ISO -> KEEP_AS_NON_CORE.
   - nucleus -> MODIFY to male germ cell nucleus (already on the gene by ISO; only germ cells express
     it).

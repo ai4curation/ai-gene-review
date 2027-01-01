@@ -17,44 +17,27 @@ PMID:7601152; PMID:8481089 was already cached (round 6, mtd).
 ## Enzyme from M. thermautotrophicus
 
 - Gene cloned and sequenced from strain Delta H (this entry's reference 1);
-  functional enzyme expressed in E. coli [PMID:2403564 "When this fragment was
-  subcloned into the phagemid pTZ18R, a functional enzyme was synthesized under
-  control of the lac promoter."]. Unrelated to other pterin-using proteins
-  [PMID:2403564 "The sequence of FTR does not appear to be homologous to any
-  other sequenced proteins, including proteins which use pterin substrates."].
+  functional enzyme expressed in E. coli [source: PMID:2403564 "When this fragment was subcloned into the phagemid pTZ18R, a functional enzyme was synthesized under control of the lac promoter."]. Unrelated to other pterin-using proteins
+  [source: PMID:2403564 "The sequence of FTR does not appear to be homologous to any other sequenced proteins, including proteins which use pterin substrates."].
 - Purified from M. thermoautotrophicum cells (Wolfe lab; the abstract does not
   name the strain) as a tetramer; the product is 5-formyl-H4MPT
-  [PMID:3097011 "The enzyme is a tetramer of similar or identical subunits (Mr =
-  41,000)."; "The product of formyl transfer by the purified enzyme was shown by a
-  number of criteria to be 5-formyl-H4MPT, as opposed to 10-formyl-H4MPT or
-  5,10-methenyl-H4MPT."].
+  [source: PMID:3097011 "The enzyme is a tetramer of similar or identical subunits (Mr = 41,000)."] [source: PMID:3097011 "The product of formyl transfer by the purified enzyme was shown by a number of criteria to be 5-formyl-H4MPT, as opposed to 10-formyl-H4MPT or 5,10-methenyl-H4MPT."].
 - Reconstitution with purified Mch gave methenyl-H4MPT, and Ftr was essential for
-  CO2 -> CH4 in reconstituted extracts [PMID:3097011 "Additional reconstitution
-  experiments established that the formyltransferase is an essential enzyme for
-  the conversion of carbon dioxide to methane."]. This is participation, not only
+  CO2 -> CH4 in reconstituted extracts [source: PMID:3097011 "Additional reconstitution experiments established that the formyltransferase is an essential enzyme for the conversion of carbon dioxide to methane."]. This is participation, not only
   necessity: Ftr catalyses the C1 transfer step itself.
 
 ## Orthologue biochemistry and structure (Methanopyrus kandleri)
 
 - Purified M. kandleri Ftr: ternary-complex mechanism, absolutely dependent on
-  lyotropic salts (adaptation to high intracellular salt) [PMID:1483480 "The
-  catalytic mechanism of formyltransferase was determined to be of the
-  ternary-complex type."].
+  lyotropic salts (adaptation to high intracellular salt) [source: PMID:1483480 "The catalytic mechanism of formyltransferase was determined to be of the ternary-complex type."].
 - Recombinant M. kandleri Ftr has native properties [PMID:7601152].
 - Crystal structure (Ermler et al. 1997): homotetramer of two dimers, each subunit
-  two alpha/beta lobes, active site near the dimer interface [PMID:9195883 "The
-  crystal structure of Ftr, determined to a resolution of 1:73 AE reveals a
-  homotetramer composed essentially of two dimers."].
+  two alpha/beta lobes, active site near the dimer interface [source: PMID:9195883 "The crystal structure of Ftr, determined to a resolution of 1:73 AE reveals a homotetramer composed essentially of two dimers."].
 - Coenzyme complex (Acharya et al. 2006): no prosthetic group; methanofuran bound
   at the dimer interface; conserved Glu245 stabilises the oxyanion intermediate
-  after N5 of H4MPT attacks the formyl carbon [PMID:16466742 "The enzyme, which is
-  devoid of a prosthetic group, catalyzes the reversible formyl transfer between
-  the two substrates coenzyme methanofuran and coenzyme tetrahydromethanopterin
-  (H4MPT) in a ternary complex catalytic mechanism."].
+  after N5 of H4MPT attacks the formyl carbon [source: PMID:16466742 "The enzyme, which is devoid of a prosthetic group, catalyzes the reversible formyl transfer between the two substrates coenzyme methanofuran and coenzyme tetrahydromethanopterin (H4MPT) in a ternary complex catalytic mechanism."].
 - Family is also present in sulfate-reducing archaea (A. fulgidus) and
-  methylotrophic bacteria [PMID:16466742 "is an essential enzyme in the one-carbon
-  metabolism of methanogenic and sulfate-reducing archaea and of methylotrophic
-  bacteria."]; in M. extorquens the homologue is the FhcD subunit of the
+  methylotrophic bacteria [source: PMID:16466742 "is an essential enzyme in the one-carbon metabolism of methanogenic and sulfate-reducing archaea and of methylotrophic bacteria."]; in M. extorquens the homologue is the FhcD subunit of the
   formyltransferase/hydrolase complex (not cached, not cited).
 
 ## Annotation assessment

@@ -8,28 +8,18 @@ NCBI E-utilities returned server errors.
 ## Biology
 
 - ppx encodes a 506-residue GppA/Ppx-family exopolyphosphatase, 41% identical to
-  E. coli Ppx, located next to (and divergent from) ppk [PMID:10382967 "The
-  predicted amino acid sequence of PPX is 41% identical with Escherichia coli
-  PPX."]. Overproduced paPPX releases Pi from polyP of chain length 79 and 750
-  [PMID:10382967 "Thus ppx encodes an enzyme that has exopoly(P)ase activity."].
+  E. coli Ppx, located next to (and divergent from) ppk [source: PMID:10382967 "The predicted amino acid sequence of PPX is 41% identical with Escherichia coli PPX."]. Overproduced paPPX releases Pi from polyP of chain length 79 and 750
+  [source: PMID:10382967 "Thus ppx encodes an enzyme that has exopoly(P)ase activity."].
 - Purified recombinant paPpx: hydrolysis of polyP to polyPn-1 + Pi, activated by
   K+, NH4+ and Zn2+; Km 1.3-11 uM by chain length, kcat 40-57 s-1
-  [PMID:26576296 "Pseudomonas aeruginosa exopolyphosphatase (paPpx; EC 3.6.1.11)
-  catalyzes the hydrolysis of polyphosphates (polyP), producing polyPn-1 plus
-  inorganic phosphate (Pi)."]. The same active site also transfers phosphate from
-  polyP to ADP to make ATP [PMID:26576296 "We show that paPpx is also a
-  polyphosphate:ADP phosphotransferase and that the active site is the same as
-  that one involved in the hydrolase activity."], with kcat about 4 s-1, roughly
+  [source: PMID:26576296 "Pseudomonas aeruginosa exopolyphosphatase (paPpx; EC 3.6.1.11) catalyzes the hydrolysis of polyphosphates (polyP), producing polyPn-1 plus inorganic phosphate (Pi)."]. The same active site also transfers phosphate from
+  polyP to ADP to make ATP [source: PMID:26576296 "We show that paPpx is also a polyphosphate:ADP phosphotransferase and that the active site is the same as that one involved in the hydrolase activity."], with kcat about 4 s-1, roughly
   a tenth of the hydrolase rate. This is a genuine secondary activity
   (KEEP_AS_NON_CORE for GO:0008976).
 - Regulation and phenotypes [PMID:24275100, abstract only]: ppx is expressed from
   a sigma54/NtrC promoter under nitrogen limitation and a sigma70/PhoB promoter
   under Pi limitation; a ppx null mutant is altered in motility, pyocyanin,
-  C6-C12 AHLs, rhamnolipids and biofilm [PMID:24275100 "Results obtained from the
-  ppx null mutant demonstrated that Ppx is involved in the production of
-  virulence factors associated with both acute infection (e.g. motility-promoting
-  factors, blue/green pigment production, C6-C12 quorum-sensing homoserine
-  lactones) and chronic infection (e.g. rhamnolipids, biofilm formation)."].
+  C6-C12 AHLs, rhamnolipids and biofilm [source: PMID:24275100 "Results obtained from the ppx null mutant demonstrated that Ppx is involved in the production of virulence factors associated with both acute infection (e.g. motility-promoting factors, blue/green pigment production, C6-C12 quorum-sensing homoserine lactones) and chronic infection (e.g. rhamnolipids, biofilm formation)."].
   These are downstream consequences of altered polyP/Pi homeostasis. Ppx does not
   catalyse rhamnolipid synthesis or make or sense AHLs, so the glycolipid
   biosynthetic process and quorum sensing rows are indirect-phenotype
@@ -40,9 +30,7 @@ NCBI E-utilities returned server errors.
 - The "cellular response to nitrogen/phosphate starvation" IDA rows rest on
   promoter regulation (expression), which GO guidance does not treat as
   sufficient for "response to" terms; the abstract also notes that Ppx levels
-  are held constant across conditions [PMID:24275100 "Molecular and physiological
-  approaches used in this study indicated that P. aeruginosa maintains
-  consistently proper levels of Ppx regardless of environmental conditions."].
+  are held constant across conditions [source: PMID:24275100 "Molecular and physiological approaches used in this study indicated that P. aeruginosa maintains consistently proper levels of Ppx regardless of environmental conditions."].
   Marked as over-annotated.
 - Location: peripheral membrane by similarity to E. coli Ppx (UniProt
   ECO:0000250); no direct data for P. aeruginosa.

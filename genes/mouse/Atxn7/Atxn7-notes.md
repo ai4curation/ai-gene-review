@@ -5,7 +5,7 @@
 - **UniProtKB**: `Q8R4I1` (`ATX7_MOUSE`, 867 aa; sequence version 2)
 - **PANTHER 19.0**: `PTHR15117:SF2` (*ATAXIN-7*), leaf `PTN000387854` beneath Euteleostomi `ATXN7` speciation node `PTN002688728` (one-to-one ortholog of human `ATXN7` `O15265`, 86.8% identity over 763 aligned columns).
 - **Domain architecture (`PTHR15117-bioinformatics/survey.tsv`)**:
-  - N-terminal five-glutamine tract (residues 25-29; [PMID:12039035, "The CAG repeat region, known to be polymorphic in man, is conserved in mouse but contained only five repeats in all mouse strains analyzed."]).
+  - N-terminal five-glutamine tract (residues 25-29; [source: PMID:12039035 "The CAG repeat region, known to be polymorphic in man, is conserved in mouse but contained only five repeats in all mouse strains analyzed."]).
   - Block I (`Sgf73`/SAGA-DUBm-docking Zn-finger): `CHCCHY` at `Cys126, His129, Cys137, Cys140, His152, Tyr153` (`intact_C3H`).
   - Block II (`SCA7` nucleosome-binding Zn-finger, UniProt `DOMAIN 320..387`): `CCCH` zinc tetrad at `Cys333, Cys344, Cys350, His353`, `Cys333-Gly334-Val335` hook, and conserved `Gly363-Arg364-Arg365` (`GRR`) nucleosome-binding helical elbow.
   - Block III (C-terminal SAGA-core-anchoring Zn module): `CHCCH` at `Cys488, His489, Cys501, Cys524, His533` (`intact_CCCH`).

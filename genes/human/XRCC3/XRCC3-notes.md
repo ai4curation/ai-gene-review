@@ -12,13 +12,12 @@
 ## Key findings (with provenance)
 
 ### Complexes
-- CX3 = RAD51C-XRCC3, purified from human cells [PMID:11751635 "the other consists of RAD51C with XRCC3"].
+- CX3 = RAD51C-XRCC3, purified from human cells [source: PMID:11751635 "the other consists of RAD51C with XRCC3"].
 - New assemblies (2026 cryo-EM, three independent groups):
   - X3CDX2 (XRCC3-RAD51C-RAD51D-XRCC2) caps the 5' end of RAD51 filaments
-    [PMID:41196948 "the XRCC3 complex stably caps the 5' termini of RAD51 filaments to promote homologous pairing"];
-    XRCC3 contacts RAD51 and XRCC2 forms the cap [PMID:41196948 "with XRCC3 directly interacting with RAD51, and XRCC2 forming the cap"].
-  - BCDX2-CX3-RAD51 "loader" and DX2-CX3 "anchor" [PMID:41772053 "a dynamic BCDX2-CX3
-    'loader' and a stable DX2-CX3 'anchor'"].
+    [source: PMID:41196948 "the XRCC3 complex stably caps the 5' termini of RAD51 filaments to promote homologous pairing"];
+    XRCC3 contacts RAD51 and XRCC2 forms the cap [source: PMID:41196948 "with XRCC3 directly interacting with RAD51, and XRCC2 forming the cap"].
+  - BCDX2-CX3-RAD51 "loader" and DX2-CX3 "anchor" [source: PMID:41772053 "a dynamic BCDX2-CX3 'loader' and a stable DX2-CX3 'anchor'"].
   - Autoinhibited RAD51-X3C octamer, remodeled by DX2 into RAD51-X3CDX2 [PMID:42020761].
 - There is no GO cellular-component term for X3CDX2; only GO:0033065 (Rad51C-XRCC3 complex)
   and GO:0033063 (BCDX2) exist. Raised as a suggested question rather than a knowledge gap
@@ -26,10 +25,10 @@
 
 ### Molecular activity
 - XRCC3-containing complexes stimulate RAD51 strand exchange / D-loop formation:
-  - [PMID:41196948 "The XRCC3 complex, and to a lesser extent the CX3 complex, stimulated RAD51-mediated strand invasion"]
-  - [PMID:41772053 "When RPA was added before RAD51, BCDX2-CX3 and CX3 strongly stimulated D-loop formation"]
-  - [PMID:42020761 "RAD51–X3C displayed significantly enhanced DNA strand exchange activity over RAD51 alone"]
-  - XRCC3's own RAD51-contacting loop is required [PMID:42020761 "the RAD51-interaction-defective XRCC3 loopΔ/quad mutant failed to support synergistic ssDNA binding with RAD51 or the ability to overcome RPA-mediated inhibition of strand exchange"].
+  - [source: PMID:41196948 "The XRCC3 complex, and to a lesser extent the CX3 complex, stimulated RAD51-mediated strand invasion"]
+  - [source: PMID:41772053 "When RPA was added before RAD51, BCDX2-CX3 and CX3 strongly stimulated D-loop formation"]
+  - [source: PMID:42020761 "RAD51–X3C displayed significantly enhanced DNA strand exchange activity over RAD51 alone"]
+  - XRCC3's own RAD51-contacting loop is required [source: PMID:42020761 "the RAD51-interaction-defective XRCC3 loopΔ/quad mutant failed to support synergistic ssDNA binding with RAD51 or the ability to overcome RPA-mediated inhibition of strand exchange"].
   - -> NEW contributes_to GO:0140619 DNA strand exchange activator activity. Comparator check:
     RAD51AP1 carries GO:0140619 (IDA) for the same kind of RAD51 stimulation; absence on XRCC3
     reflects the 2026 publication date.
@@ -76,7 +75,7 @@
 
 ### Mitotic phenotypes
 - Centrosome / SAC phenotypes after XRCC3 loss [PMID:23108668] are attributed to unresolved DNA
-  damage [PMID:11025669 "Our results show that unresolved DNA damage triggers this instability"];
+  damage [source: PMID:11025669 "Our results show that unresolved DNA damage triggers this instability"];
   annotations to centrosome duplication / SAC regulation marked over-annotated (not removed, full
   text not available).
 

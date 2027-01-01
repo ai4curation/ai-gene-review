@@ -9,7 +9,7 @@ Pterin-4-alpha-carbinolamine dehydratase (PCD), EC 4.2.1.96, 118 residues,
 Swiss-Prot reviewed but protein existence level 3 — nothing on the UniProt record
 is an experimental observation of the KT2440 protein. Its name, EC number, Rhea
 reaction and family assignment all come from HAMAP-Rule MF_00434, a curated
-UniRule [file:PSEPK/phhB/phhB-uniprot.txt, "Belongs to the pterin-4-alpha-carbinolamine dehydratase"].
+UniRule [source: file:PSEPK/phhB/phhB-uniprot.txt "Belongs to the pterin-4-alpha-carbinolamine dehydratase"].
 Family membership is corroborated independently by NCBIfam NF002016, Pfam PF01329
 and PANTHER PTHR42805 on the same record.
 
@@ -17,7 +17,7 @@ The chemistry is not in dispute: PCD dehydrates the 4a-carbinolamine formed duri
 aromatic amino acid hydroxylase turnover to quinonoid dihydropterin, which
 dihydropterin reductase then re-reduces, so the pterin cofactor is regenerated
 rather than made de novo
-[file:PSEPK/phhB/phhB-deep-research-falcon.md, "regenerates reduced tetrahydropterin cofactor by dehydrating **pterin-4α-carbinolamine** to **quinonoid dihydropterin**, enabling continued turnover of tetrahydropterin-dependent hydroxylases"].
+[source: file:PSEPK/phhB/phhB-deep-research-falcon.md "regenerates reduced tetrahydropterin cofactor by dehydrating **pterin-4α-carbinolamine** to **quinonoid dihydropterin**, enabling continued turnover of tetrahydropterin-dependent hydroxylases"].
 
 ## The BH4-vs-MH4 question, and which half of it is actually open
 
@@ -73,8 +73,8 @@ is not a usable alternative — its reaction is the
 The operon argument had rested on the *P. aeruginosa* phhABC model. There is direct
 *P. putida* evidence: PhhR induces *phhA* and *phhB* as a unit, and is a global
 activator of phenylalanine degradation
-[PMID:20050871, "the PhhR transcriptional regulator induces phhAB genes encoding a phenylalanine"],
-[PMID:20050871, "PhhR is a global regulator responsible for the activation of genes"].
+[source: PMID:20050871 "the PhhR transcriptional regulator induces phhAB genes encoding a phenylalanine"],
+[source: PMID:20050871 "PhhR is a global regulator responsible for the activation of genes"].
 So the pterin recycling PhhB sustains feeds aromatic amino acid **catabolism** in this
 organism, not a biosynthetic or neurotransmitter-cofactor demand. The paper is
 abstract-only in the cache and assays PhhR targets rather than PhhB enzymology, so it

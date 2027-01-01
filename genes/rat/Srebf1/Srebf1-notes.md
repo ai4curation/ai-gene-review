@@ -9,8 +9,7 @@
   PMID:7739539 (rat ADD1 dual DNA specificity, cited by UniProt) and PMID:8336713
   (ADD1 cloning).
 - PMID:19332540 (palmitate/H4IIEC3): SREBP-1c is peripheral; palmitate down-regulates
-  SREBP-1c mRNA [PMID:19332540 "palmitate dramatically down-regulated the expression of
-  SREBP-1c in H4IIEC3 hepatocytes"]. Supports only the IEP cellular response to fatty
+  SREBP-1c mRNA [source: PMID:19332540 "palmitate dramatically down-regulated the expression of SREBP-1c in H4IIEC3 hepatocytes"]. Supports only the IEP cellular response to fatty
   acid row.
 - PMID:19158095 (full text): SCAP-SREBP-1c complex binds Sar1-Sec23/24; insulin
   increases this. Supports SREBP-SCAP complex and COPII association.

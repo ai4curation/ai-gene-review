@@ -11,7 +11,7 @@ cites that paper as its only literature reference, so this is the sequence physi
 to the acid-block literature rather than a genome-pipeline model.
 
 The record is **not** a complete protein. It carries
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "Flags: Fragment;"] with `NON_TER` at both residue 1
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "Flags: Fragment;"] with `NON_TER` at both residue 1
 and residue 1884.
 
 My own alignment (see `Scn9a-bioinformatics/RESULTS.md`) places the fragment at
@@ -32,31 +32,31 @@ propagation of") is a UniRule feature-propagation notice and should be read agai
 truncation, not as a statement that the channel core is defective.
 
 Family assignment is unambiguous:
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "PANTHER; PTHR10037:SF221; SODIUM CHANNEL PROTEIN TYPE 9 SUBUNIT ALPHA; 1."]
-and [file:HETGA/Scn9a/Scn9a-uniprot.txt "Belongs to the sodium channel (TC 1.A.1.10) family."]
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "PANTHER; PTHR10037:SF221; SODIUM CHANNEL PROTEIN TYPE 9 SUBUNIT ALPHA; 1."]
+and [source: file:HETGA/Scn9a/Scn9a-uniprot.txt "Belongs to the sodium channel (TC 1.A.1.10) family."]
 
 ## 1. The conserved function: this is a real voltage-gated sodium channel
 
 UniProt's rule-based function statement is the standard NaV alpha-subunit description:
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "Mediates the voltage-dependent sodium ion permeability of"]
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "Mediates the voltage-dependent sodium ion permeability of"]
 excitable membranes, with catalytic activity
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "Reaction=Na(+)(in) = Na(+)(out)"] and
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"]
-[file:HETGA/Scn9a/Scn9a-uniprot.txt "Multi-pass membrane protein"].
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "Reaction=Na(+)(in) = Na(+)(out)"] and
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"]
+[source: file:HETGA/Scn9a/Scn9a-uniprot.txt "Multi-pass membrane protein"].
 
 Crucially, the naked-mole-rat literature treats this protein as a *functional* channel
 whose gating is altered, not as a dead or pseudo-channel. Smith et al. cloned it and
 measured proton block of the expressed channel
-[PMID:22174253 "We describe a species-specific variant of the nociceptor sodium channel Na(V)1.7, which is potently blocked by protons and can account for acid insensitivity in this species."].
+[source: PMID:22174253 "We describe a species-specific variant of the nociceptor sodium channel Na(V)1.7, which is potently blocked by protons and can account for acid insensitivity in this species."].
 A channel that can be blocked is a channel that conducts. The naked mole-rat also shows
-[PMID:34476892 "Normal nocifensive responses were reported for noxious heat and mechanical stimuli."],
+[source: PMID:34476892 "Normal nocifensive responses were reported for noxious heat and mechanical stimuli."],
 which requires normal nociceptor action-potential initiation and hence a working NaV1.7.
 
 The general statement that this class of channel is what fires action potentials is stated
 plainly in the full-text review:
-[PMID:32206859 "Voltage-gated sodium channels are necessary for action potential initiation and propagation"]
+[source: PMID:32206859 "Voltage-gated sodium channels are necessary for action potential initiation and propagation"]
 and, for this subunit specifically,
-[PMID:32206859 "The NaV1.7 subunit is particularly important for action potential initiation and the naked mole-rat gene encodes amino acid variations that when mutated into the human protein considerably enhance proton block of NaV1.7 channels at certain pH values that excite nociceptors"].
+[source: PMID:32206859 "The NaV1.7 subunit is particularly important for action potential initiation and the naked mole-rat gene encodes amino acid variations that when mutated into the human protein considerably enhance proton block of NaV1.7 channels at certain pH values that excite nociceptors"].
 
 So the projected core annotations (voltage-gated sodium channel activity; sodium ion
 transmembrane transport; membrane depolarization during action potential; neuronal action
@@ -67,14 +67,14 @@ from mouse — they are positively confirmed by naked-mole-rat work on this very
 
 The organismal phenotype and the mechanism:
 
-- [PMID:22174253 "Acid inhibition of voltage-gated sodium currents is more profound in naked mole-rat nociceptors than in mouse nociceptors, however, which effectively prevents acid-induced action potential initiation."]
-- [PMID:22174253 "Thus, evolutionary pressure has selected for an Na(V)1.7 gene variant that tips the balance from proton-induced excitation to inhibition of action potential initiation to abolish acid nociception."]
-- [PMID:34476892 "The gene variant in question renders the NaV1.7 channel more susceptible to inhibition by acid, thus shutting down action potential firing in nociceptor fibres."]
-- [PMID:31992138 "This acid insensitivity is a function of altered ASIC responses compared to mouse19 and a variation in NMR NaV1.7, which renders the channel hypersensitive to proton-mediated block and therefore prevents acid-driven action potential initiation from the skin."]
+- [source: PMID:22174253 "Acid inhibition of voltage-gated sodium currents is more profound in naked mole-rat nociceptors than in mouse nociceptors, however, which effectively prevents acid-induced action potential initiation."]
+- [source: PMID:22174253 "Thus, evolutionary pressure has selected for an Na(V)1.7 gene variant that tips the balance from proton-induced excitation to inhibition of action potential initiation to abolish acid nociception."]
+- [source: PMID:34476892 "The gene variant in question renders the NaV1.7 channel more susceptible to inhibition by acid, thus shutting down action potential firing in nociceptor fibres."]
+- [source: PMID:31992138 "This acid insensitivity is a function of altered ASIC responses compared to mouse19 and a variation in NMR NaV1.7, which renders the channel hypersensitive to proton-mediated block and therefore prevents acid-driven action potential initiation from the skin."]
 
 Note the inversion of the usual logic. In every other vertebrate examined, acid excites
 nociceptors through proton-*gated* channels
-[PMID:22174253 "acid sensors are proton-gated ion channels that depolarize neurons"];
+[source: PMID:22174253 "acid sensors are proton-gated ion channels that depolarize neurons"];
 naked-mole-rat ASICs and TRPV1 behave normally, and the change is downstream, in the
 channel that would have to fire the action potential.
 
@@ -82,14 +82,14 @@ channel that would have to fire the action potential.
 
 The abstract-only primary papers (PMID:22174253, PMID:31147513) do not give residue
 numbers. The full-text review does describe the motif, in words rather than coordinates:
-[PMID:32206859 "In our recent study we found that the acid-insensitive Cape mole-rat was the only species that has the identical amino acid motif in domain IV of the NaV1.7 channel as the naked mole-rat (EKE and not the more common EKD sequence)."]
+[source: PMID:32206859 "In our recent study we found that the acid-insensitive Cape mole-rat was the only species that has the identical amino acid motif in domain IV of the NaV1.7 channel as the naked mole-rat (EKE and not the more common EKD sequence)."]
 and
-[PMID:32206859 "It should be noted that EKE variant has been shown experimentally to increase the proton block of the NaV1.7 channel."]
+[source: PMID:32206859 "It should be noted that EKE variant has been shown experimentally to increase the proton block of the NaV1.7 channel."]
 The review states that the ancestral trio is KKV (positively charged) in mouse and human and
 becomes EKD or EKE in subterranean African mole-rats.
 
 Harms et al., who tested the motif experimentally, locate it precisely:
-[PMID:28939386 "the suggested negatively-charged motif in the ANMrNav1.7 domain IV P-loop"].
+[source: PMID:28939386 "the suggested negatively-charged motif in the ANMrNav1.7 domain IV P-loop"].
 
 Rather than assert residue numbers from memory, I checked the sequences directly
 (`Scn9a-bioinformatics/div_ploop_motif.py`, results in
@@ -106,7 +106,7 @@ domain IV extracellular P-loop (`D[CS][DN]P...HPG`):
 | guinea pig | H0VMS3 | HKV | 1716-1718 |
 | 13-lined ground squirrel | I3M736 | KKV | 1706-1708 |
 
-[file:HETGA/Scn9a/Scn9a-bioinformatics/RESULTS.md "The naked mole-rat NaV1.7 sequence G9DCX3 carries EKE at fragment positions 1698-1700, where human Q15858 carries KKV at 1718-1720, in the domain IV extracellular P-loop."]
+[source: file:HETGA/Scn9a/Scn9a-bioinformatics/RESULTS.md "The naked mole-rat NaV1.7 sequence G9DCX3 carries EKE at fragment positions 1698-1700, where human Q15858 carries KKV at 1718-1720, in the domain IV extracellular P-loop."]
 
 This reproduces the published motif exactly, in the sequence this review is about, and
 locates it in the topology: taking the UniProt feature table at face value, domain IV S5
@@ -115,9 +115,9 @@ extracellular P-loop between them. Guinea pig — the closest sampled hystricomo
 relative — retains KV with only a conservative K→H at the first position, so EKE is not a
 hystricomorph-wide feature. The one hibernator I sampled retains KKV; I did not attempt to
 reproduce the broad hibernator survey of
-[PMID:24352952 "Our analyses revealed a functional convergence of amino acid sequences, which occurred at least six times independently in mammals that hibernate."],
+[source: PMID:24352952 "Our analyses revealed a functional convergence of amino acid sequences, which occurred at least six times independently in mammals that hibernate."],
 which reports the convergence, and which independently confirms that
-[PMID:24352952 "In the naked mole-rat, acid insensitivity has been shown to be conferred by the functional motif of the sodium ion channel NaV1.7."]
+[source: PMID:24352952 "In the naked mole-rat, acid insensitivity has been shown to be conferred by the functional motif of the sodium ion channel NaV1.7."]
 
 ### The motif is a sequence correlate; the physical mechanism is still open
 
@@ -125,14 +125,14 @@ I initially wrote that a +2 to -2 swap next to the pore is "exactly the kind of 
 expected to raise local proton affinity". That is a just-so story, and the one paper that
 actually tested it says otherwise. Harms et al. put the naked-mole-rat motif into the human
 channel and confirmed the effect —
-[PMID:28939386 "The insertion of the negatively charged motif (EKE) of ANMrNav1.7 into human Nav1.7 results in an increased proton-evoked tonic inhibition, but also in a reduced channel function."]
+[source: PMID:28939386 "The insertion of the negatively charged motif (EKE) of ANMrNav1.7 into human Nav1.7 results in an increased proton-evoked tonic inhibition, but also in a reduced channel function."]
 and
-[PMID:28939386 "Our data confirms that a negative charge of a postulated proton-motif encodes for a high proton-sensitivity when inserted into hNav1.7."] —
+[source: PMID:28939386 "Our data confirms that a negative charge of a postulated proton-motif encodes for a high proton-sensitivity when inserted into hNav1.7."] —
 but they also found that the simple electrostatic account does not generalise:
-[PMID:28939386 "Overall, a correlation between proton-evoked inhibition and motif charge was not evident."],
-[PMID:28939386 "Accordingly, a homology model of hNav1.7 shows that the EKE motif residues do not contribute to the pore lumen."],
+[source: PMID:28939386 "Overall, a correlation between proton-evoked inhibition and motif charge was not evident."],
+[source: PMID:28939386 "Accordingly, a homology model of hNav1.7 shows that the EKE motif residues do not contribute to the pore lumen."],
 and
-[PMID:28939386 "Given the distance of the proton-motif from the pore mouth it seems unlikely that a blocking mechanism involving direct obstruction of the pore underlies the observed proton-evoked channel inhibition."]
+[source: PMID:28939386 "Given the distance of the proton-motif from the pore mouth it seems unlikely that a blocking mechanism involving direct obstruction of the pore underlies the observed proton-evoked channel inhibition."]
 
 Two consequences for this review. First, the wording throughout describes EKE as the
 **sequence correlate** of enhanced proton block, not as a pore-occluding site. Second, the
@@ -142,7 +142,7 @@ for pH" too literally; the in-vivo argument for retained function rests on the a
 normal heat and mechanical nociception, not on the chimera's biophysics.
 
 The convergent-evolution framing is repeated in the multi-species rodent screen:
-[PMID:31147513 "Using RNA sequencing, we traced the emergence of sequence variants in transduction channels, like transient receptor potential channel TRPA1 and voltage-gated sodium channel Nav1.7, that accompany algogen insensitivity."]
+[source: PMID:31147513 "Using RNA sequencing, we traced the emergence of sequence variants in transduction channels, like transient receptor potential channel TRPA1 and voltage-gated sodium channel Nav1.7, that accompany algogen insensitivity."]
 
 ## 3. Does the acid-block property justify an extra GO annotation?
 
@@ -187,15 +187,15 @@ unlike the affinage record, and it agrees with the conclusions I had already rea
 independently, which is a useful check rather than a source of them:
 
 - It reaches the same identity and fragment caveat:
-  [file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "However, **G9DCX3 is explicitly a sequence fragment**, and no retrieved study directly characterized that exact deposited fragment as a complete channel."]
+  [source: file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "However, **G9DCX3 is explicitly a sequence fragment**, and no retrieved study directly characterized that exact deposited fragment as a complete channel."]
 - It reaches the same molecular function and location:
-  [file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "NaV1.7 is not an enzyme. It is an **electrogenic ion channel** whose transported substrate is principally **Na+**."]
+  [source: file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "NaV1.7 is not an enzyme. It is an **electrogenic ion channel** whose transported substrate is principally **Na+**."]
   and
-  [file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "NaV1.7 performs its transport function in the **plasma membrane**."]
+  [source: file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "NaV1.7 performs its transport function in the **plasma membrane**."]
 - It independently confirms the localisation gap I had flagged:
-  [file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "the retrieved literature did not provide a dedicated naked-mole-rat immunolocalization or spatial-transcriptomic study uniquely mapping G9DCX3"]
+  [source: file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "the retrieved literature did not provide a dedicated naked-mole-rat immunolocalization or spatial-transcriptomic study uniquely mapping G9DCX3"]
 - It rules out the alternatives I did not annotate:
-  [file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "The retrieved evidence does not establish that G9DCX3 has unique catalytic activity, unusual ion substrate specificity, or a structural scaffolding role."]
+  [source: file:HETGA/Scn9a/Scn9a-deep-research-falcon.md "The retrieved evidence does not establish that G9DCX3 has unique catalytic activity, unusual ion substrate specificity, or a structural scaffolding role."]
 
 **Its one genuinely new contribution was Harms et al. 2017 (PMID:28939386)**, which neither
 the affinage record nor my own reading of the cached naked-mole-rat corpus had surfaced.
@@ -214,7 +214,7 @@ not add, because for a channel that carries the depolarizing current itself GO:0
 - **Where the protein is expressed in the naked mole-rat, at subcellular resolution.** The
   literature speaks of "naked mole-rat nociceptors" and cutaneous C-fibres, but I found no
   naked-mole-rat immunolocalisation of NaV1.7 to axons, nerve terminals or nodes of Ranvier.
-  Human data exist [PMID:30795902 "NaV1.7 could be seen localized to >90% of nodes of Ranvier in myelinated axons"],
+  Human data exist [source: PMID:30795902 "NaV1.7 could be seen localized to >90% of nodes of Ranvier in myelinated axons"],
   but I have deliberately not projected those sub-plasma-membrane CC terms onto this species;
   `plasma membrane` is as specific as the naked-mole-rat evidence supports.
 - **The domain III variants.** PMID:32206859 reports that a functionally equivalent part of
@@ -223,8 +223,8 @@ not add, because for a channel that carries the depolarizing current itself GO:0
   interpret them; nothing in this review depends on them.
 - **Visceral vs cutaneous.** PMID:31992138 is about colonic afferents and must not be read as
   a claim about cutaneous acid insensitivity. Its own authors point out that
-  [PMID:31992138 "We have shown previously that pharmacological inhibition or genetic ablation of NaV1.7 in mouse does not impair colonic afferent firing or alter pain behaviours."],
-  consistent with [PMID:32206859 "NaV1.7 is far more important in somatic pain than visceral pain"].
+  [source: PMID:31992138 "We have shown previously that pharmacological inhibition or genetic ablation of NaV1.7 in mouse does not impair colonic afferent firing or alter pain behaviours."],
+  consistent with [source: PMID:32206859 "NaV1.7 is far more important in somatic pain than visceral pain"].
   I cite it only as independent corroboration of the mechanism, not as evidence about gut
   physiology.
 

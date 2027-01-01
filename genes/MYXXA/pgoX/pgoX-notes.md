@@ -12,14 +12,10 @@
 
 ## Evidence
 
-- Enzymology [PMID:8621504 "The M. xanthus enzyme utilizes protoporphyrinogen IX, but not
-  coproporphyrinogen III, as substrate and produces 3 mol of H2O2/mol of protoporphyrin."]; FAD
-  [PMID:8621504 "The purified protein contains a non-covalently bound FAD but no detectable redox
-  active metal."].
-- Membrane association [PMID:17046834 "mxPPOX is a membrane-associated enzyme that requires the
-  presence of detergent for solubilization and purification."]; contrast with the cytoplasmic B.
-  subtilis HemY [PMID:17046834 "This is in contrast to the PPOX from Bacillus subtilis, which is
-  monomeric, cytoplasmic"].
+- Enzymology [source: PMID:8621504 "The M. xanthus enzyme utilizes protoporphyrinogen IX, but not coproporphyrinogen III, as substrate and produces 3 mol of H2O2/mol of protoporphyrin."]; FAD
+  [source: PMID:8621504 "The purified protein contains a non-covalently bound FAD but no detectable redox active metal."].
+- Membrane association [source: PMID:17046834 "mxPPOX is a membrane-associated enzyme that requires the presence of detergent for solubilization and purification."]; contrast with the cytoplasmic B.
+  subtilis HemY [source: PMID:17046834 "This is in contrast to the PPOX from Bacillus subtilis, which is monomeric, cytoplasmic"].
 
 ## Decisions
 

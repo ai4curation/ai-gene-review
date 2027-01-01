@@ -18,7 +18,7 @@
   post-translational protein targeting to membrane, translocation): REMOVE, with
   source_defects (symbol collision with yeast Sec71 = Sec66). Checked live:
   CPX-26617 participants are Q9VJW1 Sec71, Q9VS57 Sec63, Q9VL49 Trp1
-  [file:DROME/Sec71/Sec71-bioinformatics/RESULTS.md "SEC71 is a synonym of yeast SEC66, the Sec63-complex subunit."].
+  [source: file:DROME/Sec71/Sec71-bioinformatics/RESULTS.md "SEC71 is a synonym of yeast SEC66, the Sec63-complex subunit."].
   PMID:15901661 is about CrebA-dependent secretory gene expression and is miscited.
 - membrane IEA: MODIFY to trans-Golgi network membrane (peripheral, Arl1-recruited).
 - vesicle-mediated transport IBA: MODIFY to Golgi to plasma membrane protein transport.

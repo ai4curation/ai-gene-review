@@ -5,7 +5,7 @@
 
 ## 2. Direct Experimental Evidence in Mouse (`Mus musculus`)
 - **Early Embryonic Lethality & Epiblast E-Cadherin Mistrafficking (`PMID:11839814`, `PMID:17127620`, `PMID:18662990`)**:
-  - Germline `Arfrp1-/-` embryos implant normally through E5.0 but undergo epiblast apoptosis and detachment during gastrulation between E6.0 and E7.0 [PMID:11839814, "Our results demonstrate that ARFRP1 is necessary for early embryonic development during gastrulation."].
+  - Germline `Arfrp1-/-` embryos implant normally through E5.0 but undergo epiblast apoptosis and detachment during gastrulation between E6.0 and E7.0 [source: PMID:11839814 "Our results demonstrate that ARFRP1 is necessary for early embryonic development during gastrulation."].
   - Subsequent mechanistic analysis in `Arfrp1-/-` embryos and `Arfrp1(vil-/-)` enterocytes showed that `ARL1` dislocates from Golgi membranes [PMID:17127620] and E-cadherin is retained in intracellular compartments rather than reaching the lateral/cell-surface plasma membrane, explaining epiblast cell detachment during gastrulation [PMID:18662990]. Therefore, `GO:0007369` (`gastrulation`, `IMP` `PMID:11839814`, `acts_upstream_of_or_within`) is retained as `KEEP_AS_NON_CORE` (a pleiotropic developmental phenotype downstream of core TGN protein sorting).
 - **Tissue-Specific Conditional Knockouts Confirm Core TGN Cargo-Sorting Roles**:
   - **Adipocytes (`Arfrp1(ad-/-)`, `PMID:20038528`, `PMID:20230794`)**: Abnormal trans-Golgi ultrastructure, mislocalization of `GLUT4` to the basal plasma membrane (`PMID:20230794`), cytosolic displacement of `SNAP23`, defective lipid-droplet enlargement, and elevated lipolysis (`PMID:20038528`).

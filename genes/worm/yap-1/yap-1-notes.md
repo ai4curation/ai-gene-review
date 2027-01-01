@@ -26,52 +26,35 @@ COACTIVATOR YORKIE). Related reviews: `genes/worm/wts-1` (LATS) and `genes/worm/
 
 ## Identity and regulation
 
-- [PMID:23396260 "we found that F13E6.4 gene encodes a protein that shows sequence
-  similarities to YAP in the N-terminal TEAD-binding domain and in the WW domain"].
-- Localisation: [PMID:23396260 "YAP-1 is distributed in cytoplasm and nuclei."];
-  [PMID:23396260 "wts-1 (LATS ortholog) and ftt-2 (14-3-3 ortholog) knockdowns cause nuclear
-  accumulation of YAP-1"]; endogenous tagged YAP-1 [PMID:41746831 "Upon WTS-1 loss,
-  endogenous YAP-1 translocated from cytosol to nucleus in the epithelium and intestine."].
-- Direct WTS-1 binding: [PMID:31358532 "WTS-1 bound directly to YAP-1 and inhibited its
-  nuclear accumulation in intestinal cells."].
-- Upstream kinases: [PMID:41746831 "The duplicated Hippo-related kinases CST-1 and CST-2
-  repressed YAP-1 nuclear localization in the epithelium but not the intestine"]; NFM-1/Merlin
+- [source: PMID:23396260 "we found that F13E6.4 gene encodes a protein that shows sequence similarities to YAP in the N-terminal TEAD-binding domain and in the WW domain"].
+- Localisation: [source: PMID:23396260 "YAP-1 is distributed in cytoplasm and nuclei."];
+  [source: PMID:23396260 "wts-1 (LATS ortholog) and ftt-2 (14-3-3 ortholog) knockdowns cause nuclear accumulation of YAP-1"]; endogenous tagged YAP-1 [source: PMID:41746831 "Upon WTS-1 loss, endogenous YAP-1 translocated from cytosol to nucleus in the epithelium and intestine."].
+- Direct WTS-1 binding: [source: PMID:31358532 "WTS-1 bound directly to YAP-1 and inhibited its nuclear accumulation in intestinal cells."].
+- Upstream kinases: [source: PMID:41746831 "The duplicated Hippo-related kinases CST-1 and CST-2 repressed YAP-1 nuclear localization in the epithelium but not the intestine"]; NFM-1/Merlin
   acts with WTS-1 in the intestine (PMID:31358532). Hippo-independent activation by PP2A
   after barrier loss (PMID:32857822).
-- Heat: [PMID:23396260 "Heat shock also causes the nuclear accumulation of YAP-1 but after
-  heat shock, YAP-1 translocates to cytoplasm."]; DAF-21/HSP90 and HSF-1 needed for the
+- Heat: [source: PMID:23396260 "Heat shock also causes the nuclear accumulation of YAP-1 but after heat shock, YAP-1 translocates to cytoplasm."]; DAF-21/HSP90 and HSF-1 needed for the
   re-export.
 - Cilia: an overexpressed YAP-1::GFP driven by the ciliated-neuron bbs-8 promoter appears in
-  the ciliary axoneme [PMID:27930654 "Ciliary axoneme localisations are also observed for
-  the GFP-tagged RPI-1, MAPH-9, YAP-1 and CCDC-104 translational reporters"]. No ciliary
+  the ciliary axoneme [source: PMID:27930654 "Ciliary axoneme localisations are also observed for the GFP-tagged RPI-1, MAPH-9, YAP-1 and CCDC-104 translational reporters"]. No ciliary
   function is known.
 - Hemidesmosome-containing structures in the hypodermis on daf-2(RNAi) (PMID:38177158).
 
 ## Roles
 
 1. **WTS-1/YAP-1/EGL-44 module in larval development and intestinal polarity.**
-   [PMID:41746831 "WTS-1, YAP-1, and the TEAD-like transcription factor EGL-44 form a
-   conserved core module required for larval development past the L2 stage."]; yap-1 and
+   [source: PMID:41746831 "WTS-1, YAP-1, and the TEAD-like transcription factor EGL-44 form a conserved core module required for larval development past the L2 stage."]; yap-1 and
    egl-44 alleles suppress wts-1 (PMID:31358532), so hyperactive nuclear YAP-1 is what
    disrupts apicobasal polarity in wts-1 mutants; target candidates include tat-2.
-   [PMID:41746831 "YAP-1/EGL-44 outputs are repurposed from the conventional association
-   with growth control to nonproliferative developmental functions."]
-2. **Thermotolerance and ageing.** [PMID:23396260 "YAP-1 overexpression is beneficial for
-   thermotolerance, whereas YAP-1 hyperactivity induced by wts-1 and ftt-2 knockdowns is
-   deleterious on thermal response and yap-1 deficiency promotes health aging."]. The ECM
+   [source: PMID:41746831 "YAP-1/EGL-44 outputs are repurposed from the conventional association with growth control to nonproliferative developmental functions."]
+2. **Thermotolerance and ageing.** [source: PMID:23396260 "YAP-1 overexpression is beneficial for thermotolerance, whereas YAP-1 hyperactivity induced by wts-1 and ftt-2 knockdowns is deleterious on thermal response and yap-1 deficiency promotes health aging."]. The ECM
    mechanotransduction study instead finds YAP-1 needed for longevity interventions
-   [PMID:38177158 "coupling mechanical forces to adjust ECM gene expression and longevity via
-   the transcriptional co-activator YAP-1 across tissues"]. The two lifespan results point
+   [source: PMID:38177158 "coupling mechanical forces to adjust ECM gene expression and longevity via the transcriptional co-activator YAP-1 across tissues"]. The two lifespan results point
    in different directions and depend on context.
-3. **Intestinal immunity after barrier loss.** [PMID:32857822 "Genetic inactivation of
-   yap-1 and egl-44 significantly reduced the survival rate and promoted bacterial
-   accumulation in worms after bacterial infections."]; [PMID:32857822 "These results
-   demonstrate that the EGL-44/TEAD-YAP-1/YAP complex specifically controls a set of immune
-   response-related genes in C."] (sentence continues "elegans"). Activation is
+3. **Intestinal immunity after barrier loss.** [source: PMID:32857822 "Genetic inactivation of yap-1 and egl-44 significantly reduced the survival rate and promoted bacterial accumulation in worms after bacterial infections."]; [source: PMID:32857822 "These results demonstrate that the EGL-44/TEAD-YAP-1/YAP complex specifically controls a set of immune response-related genes in C."] (sentence continues "elegans"). Activation is
    Hippo-independent and needs PP2A.
 4. **Neurons.** ALM dendrite polarity, cell-autonomous, downstream of CWN-1/CWN-2 Wnts
-   [PMID:29853655 "Cell-specific rescue experiments showed that yap-1 acts in the cell
-   autonomous manner to polarize ALM dendrites."]; touch-neuron deformation in wts-1 mutants
+   [source: PMID:29853655 "Cell-specific rescue experiments showed that yap-1 acts in the cell autonomous manner to polarize ALM dendrites."]; touch-neuron deformation in wts-1 mutants
    is yap-1-dependent (PMID:40178516).
 5. **Pharynx size scaling** via mechanotransduction (PMID:37985670); **phagosome closure**
    during compartmentalized cell elimination of the tail-spike cell, downstream of CDH-3,

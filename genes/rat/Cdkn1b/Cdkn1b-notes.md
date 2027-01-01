@@ -8,7 +8,7 @@
   `Cdkn1b-deep-research-manual.md`.
 - Only 12 rat GOA papers; all are abstract-only in the cache. PMID:16987298 (n-butylidenephthalide,
   RG2 glioma) was read in full: p27 protein rises in RG2 cells after treatment
-  [PMID:16987298 "similar results for p27, Bax and AIF were detected in RG2 cells after treatment with BP"].
+  [source: PMID:16987298 "similar results for p27, Bax and AIF were detected in RG2 cells after treatment with BP"].
   Correlative only, so no annotation proposed from it.
 - Most GOA rows are ISO transfers from human CDKN1B (P46527) or mouse Cdkn1b (MGI:104565).
   Decisions follow the human review (genes/human/CDKN1B) where the donor term is the same, so that
@@ -20,7 +20,7 @@
 - Mouse donor oddities recorded as source_defects (CHECK):
   - GO:0007096 regulation of exit from mitosis from PMID:9784491, which is about cell-cycle exit into
     terminal differentiation, not the anaphase-to-G1 exit from mitosis
-    [PMID:9784491 "function redundantly to control cell cycle exit and differentiation of lens fiber cells and placental trophoblasts"].
+    [source: PMID:9784491 "function redundantly to control cell cycle exit and differentiation of lens fiber cells and placental trophoblasts"].
   - GO:0071236 cellular response to antibiotic from PMID:19056892: the cached full text does not name an
     antibiotic stimulus applied to p27 (the CRM1-independence test may have used leptomycin B, unverified).
 - Hsc73 rows (PMID:10198213, rat FRTL-5): co-IP in both directions; chaperone binding row MODIFY to the

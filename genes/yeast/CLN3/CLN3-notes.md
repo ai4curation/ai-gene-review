@@ -10,72 +10,72 @@ Cln3 is the most upstream of the three budding-yeast G1 cyclins and the
 functional analogue of metazoan cyclin D. It is a rare, very unstable
 cyclin-box protein that binds the sole essential CDK Cdc28 (Cdk1) and confers a
 weak but decisive kinase activity on it
-[PMID:1316273 "Cln3 associates with Cdc28 to form an active kinase complex that phosphorylates Cln3 itself and a co-precipitated substrate of 45 kDa"]
-[PMID:1316273 "We find that Cln3 is a very unstable, low abundance protein"].
+[source: PMID:1316273 "Cln3 associates with Cdc28 to form an active kinase complex that phosphorylates Cln3 itself and a co-precipitated substrate of 45 kDa"]
+[source: PMID:1316273 "We find that Cln3 is a very unstable, low abundance protein"].
 
 The gene was discovered three times as a size-control / pheromone locus before
 it was recognised as a cyclin:
 
 - **WHI1** (Nash et al. 1988): the dominant *WHI1-1* truncation lets cells divide
   at abnormally small size and the wild-type gene is dose-dependent
-  [PMID:2907481 "WHI1-1 is a dominant mutation that reduces cell volume by allowing cells to commit to division at abnormally small sizes, shortening the G1 phase of the cell cycle"]
-  [PMID:2907481 "dosage studies indicated that the normal gene activated commitment to division in a dose-dependent manner"];
+  [source: PMID:2907481 "WHI1-1 is a dominant mutation that reduces cell volume by allowing cells to commit to division at abnormally small sizes, shortening the G1 phase of the cell cycle"]
+  [source: PMID:2907481 "dosage studies indicated that the normal gene activated commitment to division in a dose-dependent manner"];
   the protein was recognised as a cyclin homolog
-  [PMID:2907481 "The WHI1 protein had sequence similarity to clam cyclin A, to sea urchin cyclin and to Schizosaccharomyces pombe cdc13, a cyclin homolog"].
+  [source: PMID:2907481 "The WHI1 protein had sequence similarity to clam cyclin A, to sea urchin cyclin and to Schizosaccharomyces pombe cdc13, a cyclin homolog"].
 - **DAF1** (Cross 1988): *DAF1-1* gives small size and pheromone resistance; the
   deletion enlarges cells
-  [PMID:3062366 "A chromosomal deletion of DAF1 produced by gene transplacement increased cell volume about 1.5-fold; thus, DAF1-1 may be a hyperactive or deregulated allele of a nonessential gene involved in G1 size control"].
+  [source: PMID:3062366 "A chromosomal deletion of DAF1 produced by gene transplacement increased cell volume about 1.5-fold; thus, DAF1-1 may be a hyperactive or deregulated allele of a nonessential gene involved in G1 size control"].
 - **CLN3** (Richardson et al. 1989): the three Cln proteins share an essential,
   redundant G1 function
-  [PMID:2574633 "Mutational elimination of the CLN1, CLN2, and DAF1/WHI1 products leads to cell cycle arrest independent of cell type, while expression of any one of the genes allows cell proliferation"]
-  [PMID:2574633 "The data are consistent with the hypothesis that Cln proteins activate the Cdc28 protein kinase, shown to be essential for the G1 to S phase transition in S. cerevisiae"].
+  [source: PMID:2574633 "Mutational elimination of the CLN1, CLN2, and DAF1/WHI1 products leads to cell cycle arrest independent of cell type, while expression of any one of the genes allows cell proliferation"]
+  [source: PMID:2574633 "The data are consistent with the hypothesis that Cln proteins activate the Cdc28 protein kinase, shown to be essential for the G1 to S phase transition in S. cerevisiae"].
   The triple-mutant arrest is a bona fide START arrest, independent of the
   pheromone pathway
-  [PMID:2147225 "These results are consistent with a specific CLN requirement for START transit"]
-  [PMID:2147225 "cln arrest is distinct from constitutive activation of the mating-factor signalling pathway"].
+  [source: PMID:2147225 "These results are consistent with a specific CLN requirement for START transit"]
+  [source: PMID:2147225 "cln arrest is distinct from constitutive activation of the mating-factor signalling pathway"].
 
 **Upstream activator model.** Tyers et al. 1993 showed that an early-G1 burst of
 CLN3 accelerates Start and induces the other cyclin genes and SWI4, despite Cln3
 being rare and weakly active
-[PMID:8387915 "An artificial burst of CLN3 expression early in G1 phase accelerates Start and rapidly induces at least five other cyclin genes (CLN1, CLN2, HCS26, ORFD and CLB5) and the cell cycle-specific transcription factor SWI4"]
-[PMID:8387915 "we propose that Cln3 may be an upstream activator of the G1 cyclins which directly catalyze Start"].
+[source: PMID:8387915 "An artificial burst of CLN3 expression early in G1 phase accelerates Start and rapidly induces at least five other cyclin genes (CLN1, CLN2, HCS26, ORFD and CLB5) and the cell cycle-specific transcription factor SWI4"]
+[source: PMID:8387915 "we propose that Cln3 may be an upstream activator of the G1 cyclins which directly catalyze Start"].
 
 **Mechanism at promoters.** Cln3-Cdc28 acts on the SBF-bound repressor Whi5
 (the yeast Rb analogue): Cln3 promotes Whi5 dissociation from SBF and *whi5*
 deletion bypasses the need for Cln3
-[PMID:15210110 "Whi5 inactivation bypasses the requirement for Cln3 both for transcriptional activation and cell cycle initiation"]
-[PMID:15210111 "Deletion of WHI5 bypasses the requirement for upstream activators of the G1/S transcription factors SBF/MBF and thereby accelerates the G1/S transition"].
+[source: PMID:15210110 "Whi5 inactivation bypasses the requirement for Cln3 both for transcriptional activation and cell cycle initiation"]
+[source: PMID:15210111 "Deletion of WHI5 bypasses the requirement for upstream activators of the G1/S transcription factors SBF/MBF and thereby accelerates the G1/S transition"].
 Cln3-Cdc28 and Pcl9-Pho85 act in parallel on Whi5 and dislodge the Rpd3/Hos3
 HDACs
-[PMID:19823668 "We show that a strain deleted for both PHO85 and CLN3 has a slow growth phenotype, a G1 delay, and is severely compromised for SBF-dependent reporter gene expression, yet all of these defects are alleviated by deletion of WHI5"]
-[PMID:19823668 "phosphorylation by the early G1 CDKs Cln3-Cdc28 and Pcl9-Pho85 inhibits association of Whi5 with the HDACs"].
+[source: PMID:19823668 "We show that a strain deleted for both PHO85 and CLN3 has a slow growth phenotype, a G1 delay, and is severely compromised for SBF-dependent reporter gene expression, yet all of these defects are alleviated by deletion of WHI5"]
+[source: PMID:19823668 "phosphorylation by the early G1 CDKs Cln3-Cdc28 and Pcl9-Pho85 inhibits association of Whi5 with the HDACs"].
 Cln3 is physically recruited to SBF at G1/S promoters
-[PMID:19823669 "We found that Cln3 co-immunoprecipitates with the Swi6 component of SBF, and that this co-immunoprecipitation depends on Swi4"]
-[PMID:19823669 "ChIP showed that Cln3 is found on the CLN2 promoter close to the SBF binding sites"].
+[source: PMID:19823669 "We found that Cln3 co-immunoprecipitates with the Swi6 component of SBF, and that this co-immunoprecipitation depends on Swi4"]
+[source: PMID:19823669 "ChIP showed that Cln3 is found on the CLN2 promoter close to the SBF binding sites"].
 
 **Localization.** Cln3 is predominantly nuclear with a C-terminal bipartite NLS
 that is required for its Cln3-specific functions
-[PMID:10611233 "Cln3p localization appears to be primarily nuclear, with the most obvious accumulation of Cln3p to the nuclei of large budded cells"]
-[PMID:11509671 "Cln3p localization requires a bipartite nuclear localization signal (NLS) located at the C terminus of the protein"]
-[PMID:11509671 "Mislocalized Cln3p, lacking the NLS, is much less active in genetic assays specific for Cln3p, but more active in assays normally specific for Cln2p"]
-[PMID:11792824 "The G1 cyclin Cln3 required nuclear localization. An autonomous, nuclear localization sequence was found near the C-terminus of Cln3"].
+[source: PMID:10611233 "Cln3p localization appears to be primarily nuclear, with the most obvious accumulation of Cln3p to the nuclei of large budded cells"]
+[source: PMID:11509671 "Cln3p localization requires a bipartite nuclear localization signal (NLS) located at the C terminus of the protein"]
+[source: PMID:11509671 "Mislocalized Cln3p, lacking the NLS, is much less active in genetic assays specific for Cln3p, but more active in assays normally specific for Cln2p"]
+[source: PMID:11792824 "The G1 cyclin Cln3 required nuclear localization. An autonomous, nuclear localization sequence was found near the C-terminus of Cln3"].
 In early G1, however, Cln3 is held at the ER with Cdc28 and released by the
 Hsp40 Ydj1 only in late G1
-[PMID:17560371 "We show here that Cln3 is retained bound to the ER in early G1 cells. ER retention requires binding of Cln3 to the cyclin-dependent kinase Cdc28, a fraction of which also associates to the ER"]
-[PMID:17560371 "Cln3 contains a chaperone-regulatory Ji domain that counteracts Ydj1, a J chaperone essential for ER release and nuclear accumulation of Cln3 in late G1"].
+[source: PMID:17560371 "We show here that Cln3 is retained bound to the ER in early G1 cells. ER retention requires binding of Cln3 to the cyclin-dependent kinase Cdc28, a fraction of which also associates to the ER"]
+[source: PMID:17560371 "Cln3 contains a chaperone-regulatory Ji domain that counteracts Ydj1, a J chaperone essential for ER release and nuclear accumulation of Cln3 in late G1"].
 Ssa1 (Hsp70) phosphorylation at T36 by Pho85 switches Ydj1 for Cln3 and
 promotes Cln3 degradation under pheromone or nitrogen starvation
-[PMID:23217712 "T36 phosphorylation triggers displacement of Ydj1, allowing Ssa1 to bind the G1 cyclin Cln3 and promote its degradation"]
-[PMID:23217712 "The stress CDK Pho85 phosphorylates T36 upon nitrogen starvation or pheromone stimulation, destabilizing Cln3 to delay onset of S phase"].
+[source: PMID:23217712 "T36 phosphorylation triggers displacement of Ydj1, allowing Ssa1 to bind the G1 cyclin Cln3 and promote its degradation"]
+[source: PMID:23217712 "The stress CDK Pho85 phosphorylates T36 upon nitrogen starvation or pheromone stimulation, destabilizing Cln3 to delay onset of S phase"].
 
 **Size control.** Whether Cln3 accumulation or Whi5 dilution is the size sensor
 is debated; single-cell measurements found Cln3 synthesis scales with size
-[PMID:26390151 "although Cln3 concentration does modulate the rate at which cells pass Start, its synthesis increases in proportion to cell size so that its total concentration is nearly constant during pre-Start G1"].
+[source: PMID:26390151 "although Cln3 concentration does modulate the rate at which cells pass Start, its synthesis increases in proportion to cell size so that its total concentration is nearly constant during pre-Start G1"].
 
 **Pleiotropy.** Loss of Cln3, but not Cln1/Cln2, fragments the vacuole and
 impairs its inheritance and cell-free fusion competence
-[PMID:14573462 "loss of Cln3p, but not Cln1p or Cln2p, resulted in vacuolar fragmentation"]
-[PMID:14573462 "cytosol prepared from cells lacking Cln3p had reduced vacuolar homotypic fusion activity in cell-free assays"].
+[source: PMID:14573462 "loss of Cln3p, but not Cln1p or Cln2p, resulted in vacuolar fragmentation"]
+[source: PMID:14573462 "cytosol prepared from cells lacking Cln3p had reduced vacuolar homotypic fusion activity in cell-free assays"].
 
 **Open question (from the Falcon deep-research report).** The direct
 physiological substrate of Cln3-Cdc28 is unsettled: Whi5 is the canonical
@@ -115,7 +115,7 @@ annotation because the primary source is a preprint.
   Hazbun 2003, Breitkreutz 2010, Truman 2012) -> GO:0019901 protein kinase
   binding for the high-throughput / interaction-only rows, and GO:0061575 for
   Reynard 2000, which measured Cln3-Cdc28 kinase activity directly
-  [PMID:10913169 "The levels of Cln2-Cdc28 and Cln3-Cdc28 protein kinase activity are severely reduced in cks1-38 cell extracts"].
+  [source: PMID:10913169 "The levels of Cln2-Cdc28 and Cln3-Cdc28 protein kinase activity are severely reduced in cks1-38 cell extracts"].
   One row with Swi6 (Wang 2009) -> GO:0008134 transcription factor binding, the
   interaction that recruits Cln3-Cdc28 to SBF-bound promoters.
 - **GO:0006357 regulation of transcription by RNA polymerase II ->
@@ -144,7 +144,7 @@ annotation because the primary source is a preprint.
 - **GO:0005737 cytoplasm** (IBA, `is_active_in`). Cln3 is present in the
   cytoplasm (the ER-retained early-G1 pool) but that pool is a sequestered
   pre-activation state; nuclear localization is required for its normal roles
-  [PMID:11509671 "Thus, wild-type Cln3p requires nuclear localization to carry out its normal roles"].
+  [source: PMID:11509671 "Thus, wild-type Cln3p requires nuclear localization to carry out its normal roles"].
   The clade-level cytoplasmic activity reflects Cln1/Cln2-type functions.
   Propagation review: `TERM_SCOPING_PROBLEM`, node
   `SUPPORTS_SOURCE_BUT_NOT_TARGET`. Not wrong as a location; over-stated as an

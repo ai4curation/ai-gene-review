@@ -6,10 +6,10 @@ UniProt: P50454 (SERPH_HUMAN). Member of the serpin family but NON-INHIBITORY.
 ER-resident, collagen-specific molecular chaperone. Despite the serpin fold, it
 does NOT act as a protease inhibitor; it is a dedicated chaperone for procollagen.
 
-- [file:human/SERPINH1/SERPINH1-uniprot.txt "FUNCTION: Binds specifically to collagen. Could be involved as a chaperone in the biosynthetic pathway of collagen."]
-- [file:human/SERPINH1/SERPINH1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
-- [file:human/SERPINH1/SERPINH1-uniprot.txt "INDUCTION: By heat shock."]
-- [file:human/SERPINH1/SERPINH1-uniprot.txt "SIMILARITY: Belongs to the serpin family."]
+- [source: file:human/SERPINH1/SERPINH1-uniprot.txt "FUNCTION: Binds specifically to collagen. Could be involved as a chaperone in the biosynthetic pathway of collagen."]
+- [source: file:human/SERPINH1/SERPINH1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
+- [source: file:human/SERPINH1/SERPINH1-uniprot.txt "INDUCTION: By heat shock."]
+- [source: file:human/SERPINH1/SERPINH1-uniprot.txt "SIMILARITY: Belongs to the serpin family."]
 
 ## Mechanism (well-established in literature)
 HSP47 binds the folded triple-helical procollagen in the ER, stabilizing it and
@@ -28,7 +28,7 @@ chaperone.
   annotated as a functional protease inhibitor. -> MARK_AS_OVER_ANNOTATED.
 
 ## Disease
-- [file:human/SERPINH1/SERPINH1-uniprot.txt "DISEASE: Osteogenesis imperfecta 10 (OI10) [MIM:613848]"] — autosomal recessive OI; reflects the essential role of HSP47 in collagen biogenesis.
+- [source: file:human/SERPINH1/SERPINH1-uniprot.txt "DISEASE: Osteogenesis imperfecta 10 (OI10) [MIM:613848]"] — autosomal recessive OI; reflects the essential role of HSP47 in collagen biogenesis.
 
 ## GO annotation review notes (goa.tsv)
 - GO:0004867 serine-type endopeptidase inhibitor activity (IBA, IEA, TAS x3): serpin-fold

@@ -17,7 +17,7 @@ C-acyltransferase, EC 2.3.1.16.
 ## Domain / family
 
 - Belongs to the thiolase-like superfamily, thiolase family
-  [uniprot.txt lines 171-172 "Belongs to the thiolase-like superfamily. Thiolase family."].
+  [source: file:DROME/Mtpbeta/Mtpbeta-uniprot.txt "Belongs to the thiolase-like superfamily. Thiolase family."] (uniprot.txt lines 171-172).
 - Thiolase N-terminal domain (PF00108, aa 44-315) + Thiolase C-terminal (PF02803, aa 322-462)
   [uniprot.txt lines 238-243]. CDD cd00751 thiolase; PROSITE THIOLASE_1/2/3.
 - 469 aa, 50.6 kDa; predicted N-terminal mitochondrial targeting extension (the mature
@@ -44,22 +44,15 @@ C-acyltransferase, EC 2.3.1.16.
   (beta oxidation of acyl-CoAs) and R-DME-1482798 (acyl chain remodeling of CL)
   [uniprot.txt lines 193-199].
 - Direct fly genetic evidence for beta-oxidation function:
-  [PMID:22342726 Kishita et al 2012, "Both Mtpα(KO) and Mtpβ(KO) flies were viable, but
-  demonstrated reduced lifespan, defective locomotor activity, and reduced fecundity"]
-  and [PMID:22342726 "both Mtpα(KO) and Mtpβ(KO) flies accumulated acylcarnitine and
-  hydroxyacylcarnitine, diagnostic markers of MTP deficiencies in humans. Our results
-  indicated that both Mtpα(KO) and Mtpβ(KO) flies were impaired in long-chain fatty acid
-  β-oxidation."]. This is the basis of the IMP GO:0006635 annotation (FlyBase).
+  [source: PMID:22342726 "Both Mtpα(KO) and Mtpβ(KO) flies were viable, but demonstrated reduced lifespan, defective locomotor activity, and reduced fecundity"] (Kishita et al 2012)
+  and [source: PMID:22342726 "both Mtpα(KO) and Mtpβ(KO) flies accumulated acylcarnitine and hydroxyacylcarnitine, diagnostic markers of MTP deficiencies in humans. Our results indicated that both Mtpα(KO) and Mtpβ(KO) flies were impaired in long-chain fatty acid β-oxidation."]. This is the basis of the IMP GO:0006635 annotation (FlyBase).
   Paper is abstract-only in cache (full_text_available: false).
 
 ## Subcellular localization
 
 - UniProt SUBCELLULAR LOCATION: "Mitochondrion" [uniprot.txt line 170].
 - HDA GO:0005739 mitochondrion from LOPIT organelle-proteomics of Drosophila embryos
-  [PMID:19317464 Tan et al 2009, "we apply LOPIT, a mass-spectrometry based technique that
-  simultaneously maps proteins to specific subcellular compartments, to Drosophila embryos.
-  We determine the subcellular distribution of hundreds of proteins, and protein
-  complexes."]. Abstract-only; the specific Mtpbeta assignment is in the full dataset,
+  [source: PMID:19317464 "we apply LOPIT, a mass-spectrometry based technique that simultaneously maps proteins to specific subcellular compartments, to Drosophila embryos. We determine the subcellular distribution of hundreds of proteins, and protein complexes."] (Tan et al 2009). Abstract-only; the specific Mtpbeta assignment is in the full dataset,
   not the abstract.
 - ISM GO:0005739 mitochondrion from a Drosophila peroxisome-inventory bioinformatics
   survey [PMID:22758915 Faust et al 2012], which predicted subcellular localizations
@@ -71,10 +64,7 @@ C-acyltransferase, EC 2.3.1.16.
 
 ## Additional fly phenotype literature (not in GOA; notes only)
 
-- Neuron-specific dHADHB knockdown: [PMID:30953623 Kishita/Aigaki et al 2019,
-  "Neuron-specific knockdown of Drosophila HADHB induces a shortened lifespan, deficient
-  locomotive ability, abnormal motor neuron terminal morphology and learning disability"
-  — title from PubMed via WebSearch]. Pan-neuronal dHADHB knockdown shortened lifespan,
+- Neuron-specific dHADHB knockdown: "Neuron-specific knockdown of Drosophila HADHB induces a shortened lifespan, deficient locomotive ability, abnormal motor neuron terminal morphology and learning disability" (PMID:30953623) (Kishita/Aigaki et al 2019) — title from PubMed via WebSearch. Pan-neuronal dHADHB knockdown shortened lifespan,
   reduced locomotor/learning ability, caused abnormal NMJ synapse morphology and reduced
   CNS ATP/ROS. This paper is the likely basis of the FlyBase IMP GO:0008340 "determination
   of adult lifespan" annotation that appears in the UniProt GO cross-refs (uniprot.txt

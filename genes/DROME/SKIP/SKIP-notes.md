@@ -9,7 +9,7 @@
   et al., SKIP3-Shal). No other Drosophila SKIP papers turned up in PubMed.
 - Key point: A0A0B4K6C1 is a long SAM1-SH3-SAM2 isoform. The Shal-binding octapeptide is
   unique to the 128-aa SKIP3 product (A0A0B4KH49), see SKIP-bioinformatics/RESULTS.md
-  [PMID:19463952 "Shal binding requires these unique C-terminal residues"]. So I did not
+  [source: PMID:19463952 "Shal binding requires these unique C-terminal residues"]. So I did not
   add potassium channel regulator activity or Shal binding to this accession, even though
   these are the best-characterized activities of the gene.
 - Cytoplasm: ACCEPT. It agrees with myc-SKIP1 imaging in neuronal soma and processes and

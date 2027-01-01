@@ -42,9 +42,7 @@
 
 - PubMed searches for recent `PET100`/`Pet100` papers found no new yeast primary
   studies that change the annotation. The 2024 yeast-to-human COX-deficiency
-  review keeps PET100 in late complex IV biogenesis: [PMID:38612624 "PET100 was
-  first identified in yeast [74] as being required for COX assembly. PET100 was
-  found to be associated with two different subassembly complexes"].
+  review keeps PET100 in late complex IV biogenesis: [source: PMID:38612624 "PET100 was first identified in yeast [74] as being required for COX assembly. PET100 was found to be associated with two different subassembly complexes"].
 
 ## 2026-10-01 current GOA refresh
 
@@ -67,8 +65,7 @@
   interactions. These are accepted because the cached abstract places Pet100 in
   Complex A with those subunits and concludes that Pet100 facilitates
   interaction between the Pet100-lacking Complex A' and other COX
-  subassemblies: [PMID:15507444 "facilitate the interaction(s) between Complex
-  A' and other cytochrome c oxidase subassemblies and subunits"]. This supersedes
+  subassemblies: [source: PMID:15507444 "facilitate the interaction(s) between Complex A' and other cytochrome c oxidase subassemblies and subunits"]. This supersedes
   the older `projects/UNFOLDED_PROTEIN_BINDING.md` PET100 row that marked the
   gene `OVER_ANNOTATED` and floated `GO:0140777 protein-containing complex
   stabilizing activity` for respiratory-chain assembly factors; GO:0140777 remains

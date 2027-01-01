@@ -11,8 +11,7 @@
 
 Key points:
 - JAG is a direct transcriptional repressor: ChIP on BP and BEL1 with
-  cycloheximide-independent repression [PMID:22902754 "In both cases, reproducible
-  binding was seen to specific regions upstream of the starting codon"]; ChIP-seq
+  cycloheximide-independent repression [source: PMID:22902754 "In both cases, reproducible binding was seen to specific regions upstream of the starting codon"]; ChIP-seq
   targets KRP2/KRP4, HAN, CLV1, BOP2 [PMID:24497510]; PTL [PMID:23653565].
 - Hence GO:0003700 rows refined to GO:0001217 DNA-binding transcription repressor
   activity (is_a GO:0003700, checked with OAK), and GO:0006355 to GO:0045892.

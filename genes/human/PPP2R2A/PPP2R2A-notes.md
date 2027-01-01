@@ -5,17 +5,17 @@
 PPP2R2A encodes the ~55 kDa B-type (B/B55/PR55) regulatory subunit alpha of protein
 phosphatase 2A. It was cloned from PR55 peptide sequences obtained by purifying the
 trimeric PP2A1 holoenzyme from rabbit skeletal muscle
-[PMID:1849734 "Amino acid sequences derived from the 55-kDa regulatory subunit (PR55) were used to clone human and rabbit cDNAs encoding this protein."],
+[source: PMID:1849734 "Amino acid sequences derived from the 55-kDa regulatory subunit (PR55) were used to clone human and rabbit cDNAs encoding this protein."],
 and the gene family comprises alpha and beta paralogues
-[PMID:1849734 "The PR55 subunit was found to be encoded by two genes, termed alpha and beta."]
+[source: PMID:1849734 "The PR55 subunit was found to be encoded by two genes, termed alpha and beta."]
 (PR55-beta = PPP2R2B, the neuronal-enriched isoform of that paper).
 
 The holoenzyme is a heterotrimer of a catalytic C subunit (PPP2CA/CB), a HEAT-repeat A
 scaffold (PPP2R1A/B) and one variable B subunit
-[PMID:30595372 "PP2A holoenzymes comprise catalytic C-, scaffolding A-, and regulatory B-type subunits, which determine substrate specificity and physiological function."].
+[source: PMID:30595372 "PP2A holoenzymes comprise catalytic C-, scaffolding A-, and regulatory B-type subunits, which determine substrate specificity and physiological function."].
 B55-alpha is a seven-bladed WD40 beta-propeller carrying an acidic substrate-binding
 groove on its top face, latched onto the A scaffold by a protruding beta-hairpin arm
-[PMID:18922469 "The Balpha subunit comprises a seven-bladed beta propeller, with an acidic, substrate-binding groove located in the center of the propeller."].
+[source: PMID:18922469 "The Balpha subunit comprises a seven-bladed beta propeller, with an acidic, substrate-binding groove located in the center of the propeller."].
 UniProt records seven WD repeats (11-446) and notes that the extended WD 2 repeat mediates
 the PPP2R1A contact (ECO:0000269|PubMed:38123684).
 
@@ -24,20 +24,20 @@ B55-alpha recruits, positions and selects substrates; PP2A-C hydrolyses the phos
 This is why `contributes_to` (not `enables`) is the correct qualifier for phosphatase
 activity on this gene product, and why `GO:0019888 protein phosphatase regulator activity`
 and `GO:0140767 enzyme-substrate adaptor activity` are the informative MF terms for it
-[PMID:20711181 "It is generally accepted that the regulatory B-type subunit confers substrate specificity and thereby regulates diverse functions of PP2A"].
+[source: PMID:20711181 "It is generally accepted that the regulatory B-type subunit confers substrate specificity and thereby regulates diverse functions of PP2A"].
 
 ## Core function 1: the CDK1-counteracting phosphatase of mitotic exit
 
 A genome-wide live-cell RNAi screen of human phosphatases identified the PP2A-B55-alpha
 trimer as the principal mitotic-exit phosphatase
-[PMID:20711181 "We identify a trimeric PP2A-B55alpha complex as a key factor in mitotic spindle breakdown and postmitotic reassembly of the nuclear envelope, Golgi apparatus and decondensed chromatin."],
+[source: PMID:20711181 "We identify a trimeric PP2A-B55alpha complex as a key factor in mitotic spindle breakdown and postmitotic reassembly of the nuclear envelope, Golgi apparatus and decondensed chromatin."],
 acting downstream of CDK1 inactivation
-[PMID:20711181 "we find that PP2A-B55alpha functions downstream of Cdk1 inactivation"],
+[source: PMID:20711181 "we find that PP2A-B55alpha functions downstream of Cdk1 inactivation"],
 i.e. on the CDK1 substrates themselves rather than on the kinase switch. Cryo-EM work frames
 the same logic: mitotic exit is driven by phosphatases, especially PP2A:B55
-[PMID:38123684 "mitotic exit is achieved by counteracting dephosphorylation, a process driven by phosphatases, especially PP2A:B55"],
+[source: PMID:38123684 "mitotic exit is achieved by counteracting dephosphorylation, a process driven by phosphatases, especially PP2A:B55"],
 and PP2A:B55 has hundreds of substrates
-[PMID:38123684 "PP2A:B55 dephosphorylates hundreds of substrates"].
+[source: PMID:38123684 "PP2A:B55 dephosphorylates hundreds of substrates"].
 
 Reactome places B55-alpha-specific reactions in this window: FOXM1 dephosphorylation
 (R-HSA-4088141, nucleoplasm) and BANF1/BAF dephosphorylation in anaphase/telophase with
@@ -57,21 +57,21 @@ is the mirror image: MASTL phosphorylates ENSA/ARPP19 to inhibit exactly this ho
 B55-alpha is the subunit the physiological PP2A inhibitors bind. Cryo-EM structures of
 PP2A:B55 with thiophosphorylated ARPP19 and with FAM122A/PABIR1 show that both
 intrinsically disordered inhibitors dock on B55 itself
-[PMID:38123684 "both intrinsically disordered proteins bind PP2A:B55, but do so in highly distinct manners, leveraging multiple distinct binding sites on B55"],
+[source: PMID:38123684 "both intrinsically disordered proteins bind PP2A:B55, but do so in highly distinct manners, leveraging multiple distinct binding sites on B55"],
 occupying the same B55 platform that substrates such as p107 use
-[PMID:38123684 "All p107 residues that had reduced N/HN cross-peaks"] — i.e. inhibition is
+[source: PMID:38123684 "All p107 residues that had reduced N/HN cross-peaks"] — i.e. inhibition is
 competitive with substrate recruitment. FAM122A binds Aalpha and B55-alpha specifically, not
 B56-alpha, and inhibits the trimer
-[PMID:27588481 "directly interacts with PP2A-Aα and B55α rather than B56α subunits, and inhibits the phosphatase activity of PP2A-Aα/B55α/Cα complex"].
+[source: PMID:27588481 "directly interacts with PP2A-Aα and B55α rather than B56α subunits, and inhibits the phosphatase activity of PP2A-Aα/B55α/Cα complex"].
 In striatum the ARPP-16 route does the same thing via MAST3
-[PMID:28167675 "phosphorylation of ARPP-16 at Ser46 by MAST3 kinase converts the protein into a selective inhibitor of B55α- and B56δ-containing heterotrimeric forms of PP2A"].
+[source: PMID:28167675 "phosphorylation of ARPP-16 at Ser46 by MAST3 kinase converts the protein into a selective inhibitor of B55α- and B56δ-containing heterotrimeric forms of PP2A"].
 
 Functionally, releasing that inhibition activates B55-alpha toward WEE1 and reinforces the
 G2/M checkpoint
-[PMID:33108758 "Knockout of FAM122A results in activation of PP2A-B55α, a phosphatase that dephosphorylates the WEE1 protein and rescues WEE1 from ubiquitin-mediated degradation."],
+[source: PMID:33108758 "Knockout of FAM122A results in activation of PP2A-B55α, a phosphatase that dephosphorylates the WEE1 protein and rescues WEE1 from ubiquitin-mediated degradation."],
 and the B-subunit identity is what matters — knocking down B55-alpha (but not B56-alpha or
 B56-gamma) reverses the FAM122A-knockout phenotype
-[PMID:33108758 "demonstrating that B55α is the critical subunit of PP2A required for dephosphorylation of WEE1"].
+[source: PMID:33108758 "demonstrating that B55α is the critical subunit of PP2A required for dephosphorylation of WEE1"].
 This is the experimental basis of the `GO:0006470` IMP row and of the UniProt FUNCTION
 statement about WEE1 and the G2/M checkpoint.
 
@@ -79,20 +79,20 @@ statement about WEE1 and the G2/M checkpoint.
 
 The reconstituted Tau assay plus the PP2A-Balpha holoenzyme crystal structure show that
 B55-alpha is what makes PP2A a Tau phosphatase
-[PMID:18922469 "We show that Balpha specifically and markedly facilitates dephosphorylation of the phosphorylated Tau in our reconstituted assay."],
+[source: PMID:18922469 "We show that Balpha specifically and markedly facilitates dephosphorylation of the phosphorylated Tau in our reconstituted assay."],
 with the acidic top-face groove as the Tau-binding site
-[PMID:18922469 "the central groove on the top face of Bα is the likely binding site for Tau"].
+[source: PMID:18922469 "the central groove on the top face of Bα is the likely binding site for Tau"].
 This supports the `GO:0048156 tau protein binding` row despite its IEA/ortholog provenance.
 
 The same adaptor logic recurs for individual signalling substrates, and these are the
 `GO:0005515` rows that can be resolved to an informative MF rather than simply dropped:
 
-- HSF1: [PMID:25816751 "The B55 subunits directly bind to HSF1."] and
-  [PMID:25816751 "Expression of IER5 and B55 in cells leads to HSF1 dephosphorylation and activation of HSF1 target genes."]
-- CRTC3: [PMID:30611118 "CRTC3 interacts with B55 PP2A holoenzymes via a conserved PP2A-binding region (amino acids 380-401)"],
+- HSF1: [source: PMID:25816751 "The B55 subunits directly bind to HSF1."] and
+  [source: PMID:25816751 "Expression of IER5 and B55 in cells leads to HSF1 dephosphorylation and activation of HSF1 target genes."]
+- CRTC3: [source: PMID:30611118 "CRTC3 interacts with B55 PP2A holoenzymes via a conserved PP2A-binding region (amino acids 380-401)"],
   where S391 phosphorylation
-  [PMID:30611118 "enables B55 PP2A holoenzyme recruitment and subsequent dephosphorylation of CRTC3 at 14-3-3 binding sites"]
-- DAPK1: [PMID:20220139 "These findings further validate the in vivo specificity of the Bα and Bδ subunits in targeting PP2A to DAPK."]
+  [source: PMID:30611118 "enables B55 PP2A holoenzyme recruitment and subsequent dephosphorylation of CRTC3 at 14-3-3 binding sites"]
+- DAPK1: [source: PMID:20220139 "These findings further validate the in vivo specificity of the Bα and Bδ subunits in targeting PP2A to DAPK."]
 - p107/RBL1: the NMR competition experiment in [PMID:38123684] places p107 on the B55 platform.
 
 ## Chromosome segregation
@@ -102,9 +102,9 @@ PMID:39003739 ("PP2A-B55 phosphatase counteracts Ki-67-dependent chromosome
 individualization during mitosis"), which is also the source of UniProt's MKI67
 by-similarity statement. Human-side support is independent and convergent: PP2A acts
 non-catalytically to recruit condensin II and KIF4a to chromosomes
-[PMID:19915589 "we found that the chromokinesin KIF4a is also targeted to chromosomes via the noncatalytic activity of PP2A"],
+[source: PMID:19915589 "we found that the chromokinesin KIF4a is also targeted to chromosomes via the noncatalytic activity of PP2A"],
 and B55-alpha depletion delays spindle breakdown and chromatin decondensation
-[PMID:20711181 "We identify a trimeric PP2A-B55alpha complex as a key factor in mitotic spindle breakdown and postmitotic reassembly of the nuclear envelope, Golgi apparatus and decondensed chromatin."].
+[source: PMID:20711181 "We identify a trimeric PP2A-B55alpha complex as a key factor in mitotic spindle breakdown and postmitotic reassembly of the nuclear envelope, Golgi apparatus and decondensed chromatin."].
 So the ISS/IEA `GO:0051983` rows are accepted rather than discounted as ortholog transfer.
 
 ## Grading decisions and their reasons
@@ -141,7 +141,7 @@ So the ISS/IEA `GO:0051983` rows are accepted rather than discounted as ortholog
    B55-alpha specifically is Reactome's inference rather than a B55-alpha experiment. The
    annotated term is the compartment, not the reaction, so this does not warrant a downgrade.
 7. **PMID:17245430 rows.** The paper's headline is B56-gamma
-   [PMID:17245430 "the specific B regulatory subunits of PP2A B56gamma1 and B56gamma3 mediate dephosphorylation of p53 at Thr55"],
+   [source: PMID:17245430 "the specific B regulatory subunits of PP2A B56gamma1 and B56gamma3 mediate dephosphorylation of p53 at Thr55"],
    and B55-alpha appears in it as the comparator B subunit. Per repository rules this is NOT
    grounds to call the experimental rows mis-attributed: the curator read the full text, and
    B55-alpha's membership in a PP2A holoenzyme (the `GO:0000159` IDA) is independently

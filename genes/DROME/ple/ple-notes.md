@@ -33,38 +33,18 @@ hydroxylase: N-terminal regulatory domain with the PKA site Ser32, catalytic dom
 
 ## Enzyme
 
-- Cloning; TH activity in heads [PMID:2483109 "The presence of TH enzymatic activity in heads
-  was demonstrated."]. The predicted 57,861 Da protein is the 508-residue CNS isoform.
+- Cloning; TH activity in heads [source: PMID:2483109 "The presence of TH enzymatic activity in heads was demonstrated."]. The predicted 57,861 Da protein is the 508-residue CNS isoform.
 - Both recombinant isoforms are active, iron- and pterin-dependent, feedback-inhibited by
-  dopamine and activated by PKA at Ser32 [PMID:10358021 "The recombinant DTH isoforms are
-  enzymatically active in the presence of ferrous iron and a tetrahydropteridine
-  co-substrate."]; [PMID:10358021 "Site-directed mutagenesis of Ser32, a serine residue
-  occurring in a PKA site conserved in all known TH proteins, abolishes phosphorylation of
-  both isoforms and activation by PKA."].
-- First, rate-limiting step of dopamine synthesis [PMID:12555273 "In Drosophila as in
-  vertebrates, the rate-limiting step in DA biosynthesis is catalyzed by the enzyme tyrosine
-  hydroxylase (TH)."]; dopamine is the only catecholamine transmitter in flies
-  [PMID:12555273 "Dopamine (DA) is the only catecholaminergic neurotransmitter in the fruit
-  fly Drosophila melanogaster."].
-- Cytosolic zinc inhibits fly TH by competing with Fe2+ [PMID:34732185 "Zinc ion (Zn2+)
-  negatively regulates dopamine synthesis through direct inhibition of TH activity, by
-  antagonizing Fe2+ binding to TH, thus rendering the enzyme ineffective or non-functional."];
-  [PMID:34732185 "From this perspective, the notion that the effect of Catsup mutation on TH
-  arises from its cytosolic zinc reduction is reasonable"].
+  dopamine and activated by PKA at Ser32 [source: PMID:10358021 "The recombinant DTH isoforms are enzymatically active in the presence of ferrous iron and a tetrahydropteridine co-substrate."]; [source: PMID:10358021 "Site-directed mutagenesis of Ser32, a serine residue occurring in a PKA site conserved in all known TH proteins, abolishes phosphorylation of both isoforms and activation by PKA."].
+- First, rate-limiting step of dopamine synthesis [source: PMID:12555273 "In Drosophila as in vertebrates, the rate-limiting step in DA biosynthesis is catalyzed by the enzyme tyrosine hydroxylase (TH)."]; dopamine is the only catecholamine transmitter in flies
+  [source: PMID:12555273 "Dopamine (DA) is the only catecholaminergic neurotransmitter in the fruit fly Drosophila melanogaster."].
+- Cytosolic zinc inhibits fly TH by competing with Fe2+ [source: PMID:34732185 "Zinc ion (Zn2+) negatively regulates dopamine synthesis through direct inhibition of TH activity, by antagonizing Fe2+ binding to TH, thus rendering the enzyme ineffective or non-functional."];
+  [source: PMID:34732185 "From this perspective, the notion that the effect of Catsup mutation on TH arises from its cytosolic zinc reduction is reasonable"].
 
 ## Isoforms
 
-- Two isoforms from tissue-specific splicing [PMID:7929381 "The major isoform (Type II)
-  contains a novel acidic extension of 71 amino acids in the amino-terminal regulatory
-  domain"]; [PMID:7929381 "Type I mRNA is present only in the CNS, where it is the primary
-  form."]; [PMID:10358021 "Expression of DTH I is restricted to the central nervous system,
-  whereas DTH II is expressed in non-nervous tissues like the epidermis."]; [PMID:10358021
-  "DTH II specifically contains a very acidic segment of 71 amino acids inserted in the
-  regulatory domain."].
-- The hypodermal isoform is essential [PMID:12717737 "We show that the embryonic lethality of
-  ple can be rescued by expression of the hypodermal, but not the neural, DTH isoform in all
-  DA cells, indicating that the hypoderm- isoform is absolutely required for cuticle
-  biosynthesis and survival in Drosophila."].
+- Two isoforms from tissue-specific splicing [source: PMID:7929381 "The major isoform (Type II) contains a novel acidic extension of 71 amino acids in the amino-terminal regulatory domain"]; [source: PMID:7929381 "Type I mRNA is present only in the CNS, where it is the primary form."]; [source: PMID:10358021 "Expression of DTH I is restricted to the central nervous system, whereas DTH II is expressed in non-nervous tissues like the epidermis."]; [source: PMID:10358021 "DTH II specifically contains a very acidic segment of 71 amino acids inserted in the regulatory domain."].
+- The hypodermal isoform is essential [source: PMID:12717737 "We show that the embryonic lethality of ple can be rescued by expression of the hypodermal, but not the neural, DTH isoform in all DA cells, indicating that the hypoderm- isoform is absolutely required for cuticle biosynthesis and survival in Drosophila."].
 - UniProt P18459: the displayed 579-residue sequence contains the acidic 71-residue segment
   60-130 (23 D/E, 1 K/R; `ple-bioinformatics/RESULTS.md`), so it is DTH II, the hypodermal
   isoform; VSP_000545 (lacking 60-130, 508 aa, 57,862 Da) is DTH I, the neuronal isoform.
@@ -74,11 +54,8 @@ hydroxylase: N-terminal regulatory domain with the PKA site Ser32, catalytic dom
 ## Localization
 
 - Anti-TH labels dopaminergic neuron somata and their projections in the brain
-  [PMID:19597562 "Six clusters of neurons (green) were positive for anti-TH in the posterior
-  protocerebrum"]; [PMID:19597562 "Robust anti-TH immunostaining of the medial tips of the
-  horizontal lobes (arrow)"] (mushroom-body lobes, i.e. DA neuron terminals). Also
-  [PMID:1346506 "In Drosophila, neurons homologous to the blowfly neurons were detected with
-  the TH antiserum."].
+  [source: PMID:19597562 "Six clusters of neurons (green) were positive for anti-TH in the posterior protocerebrum"]; [source: PMID:19597562 "Robust anti-TH immunostaining of the medial tips of the horizontal lobes (arrow)"] (mushroom-body lobes, i.e. DA neuron terminals). Also
+  [source: PMID:1346506 "In Drosophila, neurons homologous to the blowfly neurons were detected with the TH antiserum."].
 - No fly subcellular fractionation found (PubMed "Drosophila tyrosine hydroxylase soluble
   fraction", 0 hits). Cytosolic action is inferred from the cytosolic-zinc mechanism
   (PMID:34732185), the absence of signal peptide or transmembrane segments, and vertebrate TH.
@@ -86,30 +63,12 @@ hydroxylase: N-terminal regulatory domain with the PKA site Ser32, catalytic dom
 ## Processes
 
 - Dopamine synthesis in neurons; neural-DA-deficient flies (ple mutant rescued in hypoderm
-  only) [PMID:21187381 "We found that DA is absent or below detection limits in the adult
-  brain of these flies."]; behaviour [PMID:21187381 "Whereas odor and electrical shock
-  avoidance are not affected, aversive olfactory learning is abolished."]; [PMID:21187381
-  "Feeding the DA precursor L-DOPA to adults substantially rescues the learning deficit as
-  well as other impaired behaviors that were tested."]; spatial orientation memory retained.
-- Cuticle tanning [PMID:21808060 "Cuticular tanning processes are initiated by the
-  hydroxylation of tyrosine to dopa by tyrosine hydroxylase and the subsequent decarboxylation
-  of dopa to dopamine by dopa-decarboxylase (Ddc), which serves as a catechol precursor for
-  the synthesis of melanin or derived quinones to tan and strengthen the cuticle matrix ( 23
-  )"]; [PMID:21187381 "Because DA is also required in Drosophila as a precursor substrate for
-  cuticle sclerotization and melanization, inactivating mutations of the genomic TH , alias
-  pale ( ple ) locus, results in unpigmented cuticle and late embryonic lethality ( 19 )"];
-  NBAD and NADA from dopamine [PMID:16299587 "Areas of the cuticle that are not melanized
-  secrete NBAD, produced by the action of the Ebony protein [2,6], resulting in yellow or light
-  tan cuticle, or N-acetyl dopamine, produced by the action of the arylalkylamine
-  N-acyltransferases [27], which results in transparent cuticle (J"].
-- Wing knockdown (en-GAL4) only lightens the wing blade; no held-out wing [PMID:21808060
-  "However, because pale - and Ddc -knockdown flies did not exhibit the held-out wing
-  phenotype, dDuox may also be involved in other processes besides sclerotization and
-  melanization"].
+  only) [source: PMID:21187381 "We found that DA is absent or below detection limits in the adult brain of these flies."]; behaviour [source: PMID:21187381 "Whereas odor and electrical shock avoidance are not affected, aversive olfactory learning is abolished."]; [source: PMID:21187381 "Feeding the DA precursor L-DOPA to adults substantially rescues the learning deficit as well as other impaired behaviors that were tested."]; spatial orientation memory retained.
+- Cuticle tanning [source: PMID:21808060 "Cuticular tanning processes are initiated by the hydroxylation of tyrosine to dopa by tyrosine hydroxylase and the subsequent decarboxylation of dopa to dopamine by dopa-decarboxylase (Ddc), which serves as a catechol precursor for the synthesis of melanin or derived quinones to tan and strengthen the cuticle matrix ( 23 )"]; [source: PMID:21187381 "Because DA is also required in Drosophila as a precursor substrate for cuticle sclerotization and melanization, inactivating mutations of the genomic TH , alias pale ( ple ) locus, results in unpigmented cuticle and late embryonic lethality ( 19 )"];
+  NBAD and NADA from dopamine [source: PMID:16299587 "Areas of the cuticle that are not melanized secrete NBAD, produced by the action of the Ebony protein [2,6], resulting in yellow or light tan cuticle, or N-acetyl dopamine, produced by the action of the arylalkylamine N-acyltransferases [27], which results in transparent cuticle (J"].
+- Wing knockdown (en-GAL4) only lightens the wing blade; no held-out wing [source: PMID:21808060 "However, because pale - and Ddc -knockdown flies did not exhibit the held-out wing phenotype, dDuox may also be involved in other processes besides sclerotization and melanization"].
 - Wound response: ple is transcriptionally activated around epidermal wounds, through
-  GRH/FOS enhancers, Toll signalling and H2O2 [PMID:28289197 "Our previous studies have shown
-  that Duox and hydrogen peroxide act upstream of serine protease(s) for the wound-dependent
-  activation of the ple and Ddc genes ( 26 )"].
+  GRH/FOS enhancers, Toll signalling and H2O2 [source: PMID:28289197 "Our previous studies have shown that Duox and hydrogen peroxide act upstream of serine protease(s) for the wound-dependent activation of the ple and Ddc genes ( 26 )"].
 - Locomotion (ple ts, PMID:12036114), temperature preference (PMID:21455291), male-male
   courtship via male attractiveness (PMID:19238209), tracheal cell migration through dopamine
   control of Btl endocytosis (PMID:17585895).

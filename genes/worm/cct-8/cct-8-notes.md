@@ -4,7 +4,7 @@ Gene: `cct-8` / ORF `Y55F3AR.3` / WormBase `WBGene00021934`
 UniProt: `Q9N358` (TCPQ_CAEEL), "T-complex protein 1 subunit theta" (CCT-theta / TCP-1-theta), 548 aa.
 NCBI taxon: 6239.
 
-This is a research journal. Provenance is recorded inline as `[PMID:xxxx "verbatim quote"]`
+This is a research journal. Provenance is recorded inline as `[source: PMID:xxxx "verbatim quote"]`
 or `[file:... "quote"]`. KNOWN vs NOT-KNOWN are separated at the end.
 
 ## Identity and family
@@ -20,29 +20,20 @@ theta-subunit-specific, so the subunit assignment is unambiguous.
 CCT/TRiC is a ~1 MDa double-ring machine; each ring is a hetero-octamer of eight distinct but
 paralogous subunits (CCT1–CCT8 / alpha–theta), arranged in a fixed order. In C. elegans the
 eight paralogs are cct-1..cct-8. The assembled complex, not any single subunit, is the folding
-machine. [PMID:15704212 "Eukaryotic chaperonins, the Cct complexes, are assembled into two
-rings, each of which is composed of a stoichiometric array of eight different subunits, which
-are denoted Cct1p-Cct8p."]
+machine. [source: PMID:15704212 "Eukaryotic chaperonins, the Cct complexes, are assembled into two rings, each of which is composed of a stoichiometric array of eight different subunits, which are denoted Cct1p-Cct8p."]
 
 ## Molecular function / mechanism (general CCT/TRiC, well conserved)
 
 CCT/TRiC is an ATP-dependent foldase. Each subunit is a member of the group II chaperonin
 (GroEL/Cpn60-like) fold with an equatorial ATP-binding/hydrolysis domain, an intermediate
 domain, and a substrate-binding apical domain. ATP binding and hydrolysis by the subunits drives
-the folding cycle. [PMID:16762366 "The eukaryotic cytosolic chaperonin CCT is an essential
-ATP-dependent protein folding machine whose action is required for folding the cytoskeletal
-proteins actin and tubulin, and a small number of other substrates, including members of the
-WD40-propellor repeat-containing protein family."]
+the folding cycle. [source: PMID:16762366 "The eukaryotic cytosolic chaperonin CCT is an essential ATP-dependent protein folding machine whose action is required for folding the cytoskeletal proteins actin and tubulin, and a small number of other substrates, including members of the WD40-propellor repeat-containing protein family."]
 
-The complex acts as a genuine catalyst of folding. [PMID:16762366 "Yeast CCT catalyses the
-folding of yeast ACT1p and human beta-actin with nearly identical rate constants and yields."]
+The complex acts as a genuine catalyst of folding. [source: PMID:16762366 "Yeast CCT catalyses the folding of yeast ACT1p and human beta-actin with nearly identical rate constants and yields."]
 
 The eight subunits are functionally non-equivalent — they have distinct substrate contacts and
-distinct roles despite the shared fold. [PMID:15704212 "These results provide evidence for
-functional differences among Cct subunits and for physiological properties of unassembled
-subunits."] The conserved equatorial ATP-binding motif is required for the subunit-specific
-activities. [PMID:15704212 "the cct6-24 mutation, containing GDGTT --> AAAAA replacements of the
-conserved ATP-binding motif, was unable to suppress any of these traits"]
+distinct roles despite the shared fold. [source: PMID:15704212 "These results provide evidence for functional differences among Cct subunits and for physiological properties of unassembled subunits."] The conserved equatorial ATP-binding motif is required for the subunit-specific
+activities. [source: PMID:15704212 "the cct6-24 mutation, containing GDGTT --> AAAAA replacements of the conserved ATP-binding motif, was unable to suppress any of these traits"]
 
 The GOA molecular-function annotations (ATP binding GO:0005524, ATP hydrolysis GO:0016887,
 ATP-dependent protein folding chaperone GO:0140662) are all consistent with this conserved
@@ -52,12 +43,10 @@ mechanism and with the InterPro/PANTHER family assignment.
 
 UniProt curates a worm-specific in-vivo role from a genome-wide RNAi screen: cct-8 is required
 for correct localization of the germ-granule (P-granule) protein PGL-1.
-[file:worm/cct-8/cct-8-uniprot.txt "Required for correct subcellular localization of pgl-1."]
-Disruption phenotype: [file:worm/cct-8/cct-8-uniprot.txt "Low and diffuse subcellular
-localization of pgl-1 in embryos rather than confined to granules in somatic cells."] The source
+[source: file:worm/cct-8/cct-8-uniprot.txt "Required for correct subcellular localization of pgl-1."]
+Disruption phenotype: [source: file:worm/cct-8/cct-8-uniprot.txt "Low and diffuse subcellular localization of pgl-1 in embryos rather than confined to granules in somatic cells."] The source
 is the Updike & Strome genome-wide RNAi screen for P-granule genes; cct-8 was among 173 hits.
-[PMID:19805813 "we report on a genomewide RNAi screen in C. elegans, which identified 173 genes
-that affect the stability, localization, and function of P granules"] NOTE: the cached
+[source: PMID:19805813 "we report on a genomewide RNAi screen in C. elegans, which identified 173 genes that affect the stability, localization, and function of P granules"] NOTE: the cached
 PMID:19805813 record is abstract-only (`full_text_available: false`); the abstract does not name
 cct-8 or pgl-1, so the specific pgl-1 phenotype is taken from the UniProt curation (which read
 the full text), not quoted from the abstract.
@@ -105,26 +94,17 @@ C. elegans functional papers and subunit-level structural detail:
 
 - **Noormohammadi et al. 2016, Nat Commun** [PMID:27892468]: cct-8/CCT8 is rate-limiting for
   TRiC/CCT assembly and its somatic increase boosts proteostasis and longevity.
-  [PMID:27892468 "ectopic expression of a single subunit (CCT8) is sufficient to increase
-  TRiC/CCT assembly"]; [PMID:27892468 "increased expression of CCT8 in somatic tissues extends
-  Caenorhabditis elegans lifespan in a TRiC/CCT-dependent manner"]; [PMID:27892468 "increased
-  TRiC/CCT complex is required to avoid aggregation of mutant Huntingtin protein"]; [PMID:27892468
-  "ameliorates the age-associated demise of proteostasis and corrects proteostatic deficiencies
-  in worm models"]. cct-8 is required for lifespan extension in daf-2, eat-2, and glp-1
+  [source: PMID:27892468 "ectopic expression of a single subunit (CCT8) is sufficient to increase TRiC/CCT assembly"]; [source: PMID:27892468 "increased expression of CCT8 in somatic tissues extends Caenorhabditis elegans lifespan in a TRiC/CCT-dependent manner"]; [source: PMID:27892468 "increased TRiC/CCT complex is required to avoid aggregation of mutant Huntingtin protein"]; [source: PMID:27892468 "ameliorates the age-associated demise of proteostasis and corrects proteostatic deficiencies in worm models"]. cct-8 is required for lifespan extension in daf-2, eat-2, and glp-1
   long-lived backgrounds (from the paper's body / deep-research synthesis), and its protective
   effect can be partly HSF-1-independent.
 
 - **Calculli et al. 2021, Sci Adv** [PMID:34172445]: cct-8 acts cell-autonomously in neurons to
-  prevent polyglutamine aggregation. [PMID:34172445 "knockdown of cct-8 promotes neuronal polyQ67
-  aggregation"].
+  prevent polyglutamine aggregation. [source: PMID:34172445 "knockdown of cct-8 promotes neuronal polyQ67 aggregation"].
 
 - **Subunit-specific properties** (from CCT/TRiC structural reviews via deep research): the theta
   subunit is a LOW-ATPase subunit (the "CCT6 hemisphere": CCT1/3/6/8), retains bound ADP, and
   contributes to substrate binding, allostery, and complex assembly rather than bulk ATP
-  consumption. [file:worm/cct-8/cct-8-deep-research-falcon.md "CCT-8 occupies a defined position
-  in the low-ATPase hemisphere and plays a specialized role in substrate binding, allosteric
-  regulation, and complex assembly"]; [file:worm/cct-8/cct-8-deep-research-falcon.md "Both actin
-  and tubulin make specific contacts with CCT-8-containing apical domains during folding"].
+  consumption. [source: file:worm/cct-8/cct-8-deep-research-falcon.md "CCT-8 occupies a defined position in the low-ATPase hemisphere and plays a specialized role in substrate binding, allosteric regulation, and complex assembly"]; [source: file:worm/cct-8/cct-8-deep-research-falcon.md "Both actin and tubulin make specific contacts with CCT-8-containing apical domains during folding"].
 
 Impact on the review:
 - Core-function `molecular_function` set to GO:0005524 (ATP binding) rather than ATP hydrolysis,

@@ -12,29 +12,22 @@ deep-research file was written manually.
 Core biology: PSEN1 encodes presenilin-1, the catalytic presenilin component of
 the gamma-secretase intramembrane protease complex. Purified active
 gamma-secretase contains presenilin N- and C-terminal fragments together with
-nicastrin, APH1, and PEN2 [PMID:15274632 "Extensive mass spectrometry of the
-purified proteins strongly suggests that PS-NTF/CTF, mNCT, Aph-1, and Pen-2 are
-the components of active gamma-secretase."]. This supports retaining
+nicastrin, APH1, and PEN2 [source: PMID:15274632 "Extensive mass spectrometry of the purified proteins strongly suggests that PS-NTF/CTF, mNCT, Aph-1, and Pen-2 are the components of active gamma-secretase."]. This supports retaining
 gamma-secretase complex membership and intramembrane protease activity as core
 PSEN1 functions.
 
 Substrate biology: gamma-secretase cleaves type I membrane proteins, including
-APP and Notch receptor substrates [PMID:15274632 "This enzyme cleaves many type
-I membrane proteins, including the amyloid beta-protein (Abeta) precursor (APP)
-and the Notch receptor."]. For GO review, Notch receptor processing/signaling
+APP and Notch receptor substrates [source: PMID:15274632 "This enzyme cleaves many type I membrane proteins, including the amyloid beta-protein (Abeta) precursor (APP) and the Notch receptor."]. For GO review, Notch receptor processing/signaling
 and amyloid-beta formation are evolved substrate-processing functions of the
 presenilin complex, not merely Alzheimer disease progression hypotheses.
 
 Structural/catalytic support: high-resolution human gamma-secretase structure
 places the two PSEN1 catalytic aspartates in the transmembrane active site
-[PMID:26280335 "Among the two catalytic residues, Asp257 is located in the
-middle of TM6 slightly to the extracellular side, whereas Asp385 maps to the
-cytoplasmic side of TM7"]. This supports accepting GO:0042500 as a core
+[source: PMID:26280335 "Among the two catalytic residues, Asp257 is located in the middle of TM6 slightly to the extracellular side, whereas Asp385 maps to the cytoplasmic side of TM7"]. This supports accepting GO:0042500 as a core
 molecular function.
 
 Calcium biology: presenilins also have experimental support for ER calcium leak
-activity independent of gamma-secretase [PMID:16959576 "presenilins account for
-approximately 80% of passive Ca(2+) leak from the endoplasmic reticulum."]. For
+activity independent of gamma-secretase [source: PMID:16959576 "presenilins account for approximately 80% of passive Ca(2+) leak from the endoplasmic reticulum."]. For
 curation, calcium ion homeostasis should be retained but treated cautiously as a
 non-core/secondary presenilin activity unless annotation evidence is specific to
 normal in-vivo biology.

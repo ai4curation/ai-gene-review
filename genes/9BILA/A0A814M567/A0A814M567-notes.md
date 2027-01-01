@@ -114,13 +114,8 @@ agnostic to them.
 Bdelloid rotifers survive desiccation and extreme ionizing radiation, and
 *Adineta vaga* transcriptomes show the two stresses triggering a shared
 overexpression programme in DNA repair, antioxidant and protein-modification
-genes [PMID:38273318 "Most genes being OE 2.5 h post-radiation belong to BER
-(21/53) and NHEJ (12/23) pathways"]. The same study reports a large complement of
-genes of non-metazoan ancestry [PMID:38273318 "Based on the 8.3% genes of
-non-metazoan origin (Horizontal Gene Transfer: HGTs) detected in the genome of
-A. vaga"], while cautioning that the method is inferential [PMID:38273318 "This
-approach only identifies putative horizontal gene transfers (HGTs) from
-non-metazoans (e.g., bacteria, plants or fungi)"]. This is background on why a non-metazoan biosynthetic pathway in a
+genes [source: PMID:38273318 "Most genes being OE 2.5 h post-radiation belong to BER (21/53) and NHEJ (12/23) pathways"]. The same study reports a large complement of
+genes of non-metazoan ancestry [source: PMID:38273318 "Based on the 8.3% genes of non-metazoan origin (Horizontal Gene Transfer: HGTs) detected in the genome of A. vaga"], while cautioning that the method is inferential [source: PMID:38273318 "This approach only identifies putative horizontal gene transfers (HGTs) from non-metazoans (e.g., bacteria, plants or fungi)"]. This is background on why a non-metazoan biosynthetic pathway in a
 bdelloid genome is not a priori implausible. It is not evidence about this
 protein: the paper does not mention shikimate, chorismate or prephenate, and
 concerns a different species.

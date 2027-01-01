@@ -11,9 +11,9 @@
 
 Decisions
 - PPIase activity (IBA, IEA) ACCEPT: three FKBP domains, ROF1 FKBD1 active
-  [PMID:23133621 "ROF1 contains an FK506 Binding Domain (FKBD) with PPIase activity, (FKBD1)"]; no ROF2 assay found.
+  [source: PMID:23133621 "ROF1 contains an FK506 Binding Domain (FKBD) with PPIase activity, (FKBD1)"]; no ROF2 assay found.
 - Protein binding (IPI, ROF1 partner) -> MODIFY to protein heterodimerization activity
-  [PMID:19876748 "ROF2 has been shown to interact with ROF1, to form heterodimers"].
+  [source: PMID:19876748 "ROF2 has been shown to interact with ROF1, to form heterodimers"].
 - cellular heat acclimation (IMP, ARBA IEA): rof2 knockouts are MORE thermotolerant, so ROF2
   is a negative modulator. No "negative regulation of cellular heat acclimation" term exists in
   GO (checked go.db); nearest term GO:1900035 negative regulation of cellular response to heat.

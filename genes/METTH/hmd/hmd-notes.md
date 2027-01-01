@@ -38,16 +38,10 @@ used strain Marburg (now M. marburgensis), M. jannaschii and M. kandleri.
 
 - Reversible dehydrogenation of methylene-H4MPT to methenyl-H4MPT+ and H2; a
   single 43 kDa polypeptide; no Fe-S clusters, nickel or flavins (as then
-  understood) [PMID:1521540 "It catalyzes the reversible dehydrogenation of
-  methylenetetrahydromethanopterin (CH2 = H4MPT) to methenyltetrahydromethanopterin
-  (CH identical to H4MPT+) and H2"; "did not contain iron-sulfur clusters, nickel,
-  or flavins"].
+  understood) [source: PMID:1521540 "It catalyzes the reversible dehydrogenation of methylenetetrahydromethanopterin (CH2 = H4MPT) to methenyltetrahydromethanopterin (CH identical to H4MPT+) and H2"] [source: PMID:1521540 "did not contain iron-sulfur clusters, nickel, or flavins"].
 - Isotope studies: CH2=H4MPT + H+ <-> CH≡H4MPT+ + H2, dG0' +5 kJ/mol
-  [PMID:8383041 "It catalyzes the reversible conversion of
-  N5,N10-methylenetetrahydromethanopterin"].
-- Hmd and Mtd are genetically distinct proteins [PMID:1765081 "No corresponding
-  sequences were found indicating that the two dehydrogenases are genetically
-  distinct enzymes."].
+  [source: PMID:8383041 "It catalyzes the reversible conversion of N5,N10-methylenetetrahydromethanopterin"].
+- Hmd and Mtd are genetically distinct proteins [source: PMID:1765081 "No corresponding sequences were found indicating that the two dehydrogenases are genetically distinct enzymes."].
 - Rhea: RHEA:20017, 5,10-methenyl-5,6,7,8-tetrahydromethanopterin + H2 =
   5,10-methylenetetrahydromethanopterin + H(+) (Rhea REST, ec:1.12.98.2). ChEBI:
   CHEBI:58337 (methenyl-H4MPT, 2-), CHEBI:18276 (dihydrogen), CHEBI:57818
@@ -58,19 +52,13 @@ used strain Marburg (now M. marburgensis), M. jannaschii and M. kandleri.
 
 - 2004: Hmd contains about one functional Fe per subunit, tightly bound to a
   light-sensitive low-molecular-mass cofactor; CO inhibits and protects
-  [PMID:14686932 "When purified in the dark, Hmd consistently contained per
-  monomer about one Fe, which was tightly bound to the cofactor."; "reference to
-  Hmd as 'metal-free' hydrogenase is no longer appropriate"].
+  [source: PMID:14686932 "When purified in the dark, Hmd consistently contained per monomer about one Fe, which was tightly bound to the cofactor."] [source: PMID:14686932 "reference to Hmd as 'metal-free' hydrogenase is no longer appropriate"].
 - Apoenzyme structures (M. jannaschii, M. kandleri): homodimer; the iron is
   coordinated by two CO, one S and a pyridone linked by a phosphodiester to
   guanosine; Rossmann-like N-terminal domain binds the GMP moiety
-  [PMID:16540118 "The iron is coordinated by two CO molecules, one sulphur and a
-  pyridone derivative, which is linked via a phosphodiester bond to a guanosine
-  base."].
+  [source: PMID:16540118 "The iron is coordinated by two CO molecules, one sulphur and a pyridone derivative, which is linked via a phosphodiester bond to a guanosine base."].
 - Holoenzyme structure: mononuclear Fe with Cys176 S, two CO and the
-  sp2 N of the 2-pyridinol [PMID:18653896 "showing a mononuclear iron coordinated
-  by the sulfur of cysteine 176, two carbon monoxide (CO) molecules, and the
-  sp2-hybridized nitrogen of a 2-pyridinol compound"].
+  sp2 N of the 2-pyridinol [source: PMID:18653896 "showing a mononuclear iron coordinated by the sulfur of cysteine 176, two carbon monoxide (CO) molecules, and the sp2-hybridized nitrogen of a 2-pyridinol compound"].
 - GOA check (pattern 17): O27211 has NO metal-ion or iron-binding row and no
   cofactor-binding row at all, so the pattern 17 error (cofactor metal annotated
   as free metal ion binding) does not occur here. Instead there is no GO term to
@@ -83,17 +71,12 @@ used strain Marburg (now M. marburgensis), M. jannaschii and M. kandleri.
 ## Physiology in Methanothermobacter
 
 - Strain Delta H: the "mth" gene (= hmd, H2-dependent methenyl-H4MPT reductase)
-  is transcribed under H2 excess, mtd under H2 limitation [PMID:9006047 "Under
-  conditions of excess H2, ... transcription of the mth and mrt genes that encode
-  the H2-dependent N5,N10-methenyltetrahydromethanopterin (methenyl-H4MPT)
-  reductase (MTH)"].
+  is transcribed under H2 excess, mtd under H2 limitation [source: PMID:9006047 "Under conditions of excess H2, ... transcription of the mth and mrt genes that encode the H2-dependent N5,N10-methenyltetrahydromethanopterin (methenyl-H4MPT) reductase (MTH)"].
 - Nickel limitation (strain Marburg): F420-reducing [NiFe]-hydrogenase activity
   near zero; Hmd six-fold up, Mtd four-fold up; Hmd + Mtd then reduce F420 with H2
-  [PMID:9477254 "the reduction of F420 with H2 is catalyzed by the metal-free
-  methylenetetrahydromethanopterin dehydrogenase system"]. The rise is at least
+  [source: PMID:9477254 "the reduction of F420 with H2 is catalyzed by the metal-free methylenetetrahydromethanopterin dehydrogenase system"]. The rise is at least
   partly transcriptional and hmd expression is not H2-controlled in M.
-  marburgensis [PMID:11081790 "the increase is due, at least in part, to
-  increased expression of the hmd gene"]. Note the H2-control discrepancy with
+  marburgensis [source: PMID:11081790 "the increase is due, at least in part, to increased expression of the hmd gene"]. Note the H2-control discrepancy with
   the Delta H transcription study (PMID:9006047); different strains and culture
   regimes.
 - Genetics (M. maripaludis): Hmd-Mtd cycle can replace F420-reducing hydrogenase;

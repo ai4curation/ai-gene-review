@@ -3,11 +3,9 @@
 LepB is the E. coli type I signal peptidase, an inner-membrane serine-lysine
 protease that cleaves N-terminal signal peptides from non-lipoprotein precursor
 proteins. Purified leader peptidase from uninfected E. coli membranes catalyzes
-leader-peptide cleavage [PMID:6995457 "We now describe a 6,000-fold purification
-of a leader peptidase from the membranes of uninfected Escherichia coli"], and
+leader-peptide cleavage [source: PMID:6995457 "We now describe a 6,000-fold purification of a leader peptidase from the membranes of uninfected Escherichia coli"], and
 repression of the lepB gene causes precursor accumulation
-[PMID:2999144 "When the synthesis of leader peptidase is repressed, protein
-precursors accumulate"].
+[source: PMID:2999144 "When the synthesis of leader peptidase is repressed, protein precursors accumulate"].
 
 GO:0009003 `signal peptidase activity` is the exact molecular-function endpoint
 for LepB. The endopeptidase, serine-type endopeptidase, peptidase, and

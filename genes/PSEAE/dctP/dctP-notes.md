@@ -16,20 +16,10 @@ operon, same paper).
   PubMed.
 - Valentini et al. 2011 (PMID:21725012; abstract only in the cache; full text
   not retrievable):
-  - [PMID:21725012 "Tn5 insertion mutagenesis of the ΔdctA mutant led to the
-    identification of a second Dct system, i.e., the DctPQM transporter belonging
-    to the tripartite ATP-independent periplasmic (TRAP) family of carriers."]
-  - [PMID:21725012 "The ΔdctA ΔdctPQM double mutant showed no growth on malate and
-    fumarate and residual growth on succinate, suggesting that DctA and DctPQM are
-    the only malate and fumarate transporters, whereas additional transporters for
-    succinate are present."]
-  - [PMID:21725012 "Competition experiments demonstrated that the DctPQM carrier
-    was more efficient than the DctA carrier for the utilization of succinate at
-    micromolar concentrations, whereas DctA was the major transporter at
-    millimolar concentrations."]
-- UniProt curated function [file:PSEAE/dctP/dctP-uniprot.txt "FUNCTION: Part of
-  the tripartite ATP-independent periplasmic (TRAP) transport system DctPQM
-  involved in C4-dicarboxylates uptake."]
+  - [source: PMID:21725012 "Tn5 insertion mutagenesis of the ΔdctA mutant led to the identification of a second Dct system, i.e., the DctPQM transporter belonging to the tripartite ATP-independent periplasmic (TRAP) family of carriers."]
+  - [source: PMID:21725012 "The ΔdctA ΔdctPQM double mutant showed no growth on malate and fumarate and residual growth on succinate, suggesting that DctA and DctPQM are the only malate and fumarate transporters, whereas additional transporters for succinate are present."]
+  - [source: PMID:21725012 "Competition experiments demonstrated that the DctPQM carrier was more efficient than the DctA carrier for the utilization of succinate at micromolar concentrations, whereas DctA was the major transporter at millimolar concentrations."]
+- UniProt curated function [source: file:PSEAE/dctP/dctP-uniprot.txt "FUNCTION: Part of the tripartite ATP-independent periplasmic (TRAP) transport system DctPQM involved in C4-dicarboxylates uptake."]
 
 Evidence: operon deletion in a dctA background plus competition experiments.
 The readout is growth, but the perturbation removes only transporters, and the

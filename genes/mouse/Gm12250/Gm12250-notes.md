@@ -10,12 +10,11 @@ overruled**.
 Everything on this gene follows from a single mechanism: **nucleotide-switched disruption of the pathogen's own
 membrane**, which both kills the organism and releases inflammasome ligands.
 
-- **The switch.** [PMID:33469160, "IRGB10 bound to GDP forms an inactive head-to-head dimer"]; GTP-driven
+- **The switch.** [source: PMID:33469160 "IRGB10 bound to GDP forms an inactive head-to-head dimer"]; GTP-driven
   homo-oligomerisation "is required for the association with membranous structures" (UniProt); oligomerisation "is
   necessary and sufficient to target Irgb10" to the Chlamydia inclusion [PMID:23785284]; myristoylation delivers it
   to pathogen-containing vacuoles.
-- **The attack.** [PMID:27693356, "Localization of IRGB10 to the bacterial cell membrane compromised bacterial
-  structural integrity and mediated cytosolic release of ligands for recognition by inflammasome sensors"]; fungal
+- **The attack.** [source: PMID:27693356 "Localization of IRGB10 to the bacterial cell membrane compromised bacterial structural integrity and mediated cytosolic release of ligands for recognition by inflammasome sensors"]; fungal
   version: "IRGB10 targets the fungal cell wall, and the antifungal activity of IRGB10 causes hyphae damage"
   [PMID:30510167], which liberates beta-glucan - itself a direct inflammasome trigger.
 - **Recruitment is GBP-dependent:** the Gbp2/Gbp5 reviews in this batch cover the other side of the same step.
@@ -36,8 +35,7 @@ consequences of it.
   be read): **autophagosome assembly** (an Irgm1/Irgm3 function; nothing on Irgb10), **ER membrane** (no Irgb10
   study places it there; `is_active_in` overstates it), **cellular response to interferon-beta** (this gene's own
   evidence names IFN-gamma and IRF1). Flagged as the first rows to revisit when PANTHER returns.
-- **GO:0051607 defense response to virus: ACCEPT with a caveat.** [PMID:34694641, "IRGB10 facilitates endosomal
-  maturation and nuclear translocation of IAV, thereby regulating viral replication"] - the protein is pro-viral in
+- **GO:0051607 defense response to virus: ACCEPT with a caveat.** [source: PMID:34694641 "IRGB10 facilitates endosomal maturation and nuclear translocation of IAV, thereby regulating viral replication"] - the protein is pro-viral in
   that respect while still being required for NLRP3 activation. Raised as a `suggested_questions` entry rather than
   resolved.
 

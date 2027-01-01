@@ -14,8 +14,7 @@ E. coli IspB (genes/ECOLI/ispB).
 
 ## Chain length
 
-- P. aeruginosa makes Q9. [PMID:32409583 "we established that UQ9 is the major
-  quinone of Pseudomonas aeruginosa"] The P. putida pathway audit in
+- P. aeruginosa makes Q9. [source: PMID:32409583 "we established that UQ9 is the major quinone of Pseudomonas aeruginosa"] The P. putida pathway audit in
   projects/P_PUTIDA also assumes UQ-9 but notes it was not measured.
 - GO:0106350 (octaprenyl, C40) is therefore MODIFIED to the parent
   GO:0120531 prenyl diphosphate synthase activity; GO has no FPP-primed

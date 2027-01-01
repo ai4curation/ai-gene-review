@@ -1,6 +1,6 @@
 # Source-record defects for UNIPROT
 
-30 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
+32 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
 
 ## 1. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
@@ -191,6 +191,23 @@ Review organism-specific scope of MF_00601 / its UniRule propagation. PAO1 has t
 
 ## 16. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
+- **Record:** UniProtKB:Q9I788
+- **Subject:** UniProtKB:Q9I788
+- **Field:** CC:FUNCTION
+- **Change:** revise "In addition to this activity, acts via its N-terminal region as a GTPase-activating protein (GAP) for host Rho GTPases including RhoA, Rac1, Cdc42 and Ras (PubMed:11895987)." in CC:FUNCTION (see explanation)
+- **Likely cause:** OTHER
+- **Recorded in:** `genes/PSEAE/exoT/exoT-ai-review.yaml`
+
+Ras is a Ras-subfamily GTPase rather than a Rho GTPase; PubMed:11895987 assayed only RhoA, Rac1, and Cdc42, and PubMed:11298647 explicitly demonstrated that ExoT does not modify or interfere with Ras signal transduction.
+
+> We find that expression of ExoT leads to the loss of GTP-bound RhoA, Rac1, and Cdc42 in transfected HeLa cells, demonstrating that ExoT has GAP activity in vivo toward all three GTPases.
+> — PMID:11895987
+
+> In contrast to ExoS, ExoT had no major effect on cell viability and did not modify or inactivate Ras by ADP-ribosylation in vivo.
+> — PMID:11298647
+
+## 17. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
+
 - **Record:** UniProtKB:Q9I648   UniProt entry Q9I648 (Q9I648_PSEAE) (, file:PSEAE/fiuA/fiuA-uniprot.txt)
 - **Field:** DE RecName
 - **Change:** Metal-pseudopaline receptor CntO → Ferrichrome receptor FiuA
@@ -201,7 +218,7 @@ The ARBA-derived recommended name (ARBA00072467) names Q9I648 after CntO, the ps
 > ferrichrome is transported across the outer membrane primarily (80%) by the FiuA receptor and to a lesser extent (20%) by a secondary transporter
 > — PMID:20047910
 
-## 17. OTHER (CONFIRMED, NOT_REPORTED)
+## 18. OTHER (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9K3C5 located_in GO:0009421 bacterial-type flagellum filament cap (IDA, PMID:9488388)
 - **Field:** SUBUNIT
@@ -214,7 +231,7 @@ The UniProt entry Q9K3C5 records "SUBUNIT: Homopentamer {ECO:0000250}", an infer
 > Thus, we confirmed that the hexameric assembly of FliD78–405 occurs not only in the crystalline environment but also in solution using negative stain EM class averaging (Tang et al.
 > — PMID:27664419
 
-## 18. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
+## 19. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I116   UniProt entry Q9I116 (Q9I116_PSEAE) (, file:PSEAE/foxA/foxA-uniprot.txt)
 - **Field:** DE RecName
@@ -226,7 +243,17 @@ The ARBA-derived recommended name (ARBA00072467) and the ARBA FUNCTION text name
 > FoxA of the ferric forms of nocardamine, bisucaberin, DFOB and DFOG
 > — PMID:39138320
 
-## 19. OTHER (CONFIRMED, NOT_REPORTED)
+## 20. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+
+- **Record:** UniProtKB:Q9HVT7 enables GO:0050567 glutaminyl-tRNA synthase (glutamine-hydrolyzing) activity (IEA, GO_REF:0000120)
+- **Field:** Qualifier
+- **Change:** enables → contributes_to
+- **Likely cause:** SCOPE_OVER_REACH
+- **Recorded in:** `genes/PSEAE/gatB/gatB-ai-review.yaml`
+
+UniProt IEA row: GatA hydrolyses glutamine and channels ammonia to GatB, which phosphorylates and amidates the tRNA-bound glutamate, so GatB carries only a half-reaction of the glutamine-hydrolyzing reaction and contributes_to (as on the IBA row) is the precise relation, not enables. The activity itself stays non-core for PAO1, as on the IBA row: native PAO1 GluRS is discriminating and GlnS supplies Gln-tRNA(Gln) directly.
+
+## 21. OTHER (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I296
 - **Subject:** UniProtKB:Q9I296
@@ -239,7 +266,7 @@ The unreviewed entry Q9I296 (LiuA, PA2015) of the bacterium Pseudomonas aerugino
 > Isovaleryl-CoA dehydrogenase, mitochondrial
 > — file:PSEAE/liuA/liuA-uniprot.txt
 
-## 20. MISSING_STATEMENT (PROBABLE, NOT_REPORTED)
+## 22. MISSING_STATEMENT (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HVF1 enables GO:0008924 L-malate dehydrogenase (quinone) activity (IDA, PMID:12480887)
 - **Field:** reference list and protein existence
@@ -249,7 +276,7 @@ The unreviewed entry Q9I296 (LiuA, PA2015) of the bacterium Pseudomonas aerugino
 
 The entry cites two references: an EMBL submission dated July 2002 (AY129296) and the PAO1 genome paper. PMID:12480887 is absent, although it reports a deletion phenotype, a complementation and a measured dye-dependent MQO activity, and maps its gene to PA4640 in its own closing sentence. The submission date is suggestive: AY129296 was deposited in July 2002 and the paper appeared that December, so the record carries the sequence from that study without the characterisation it was deposited for. The consequences are on the record: the name is qualified "Probable", protein existence is 3 (Inferred from homology), and every functional statement - catalytic activity, cofactor, pathway, family - is HAMAP-rule evidence, with nothing experimental behind any of it. Filed at PROBABLE rather than CONFIRMED for one reason that is UniProt's to weigh, not mine: the work was done in strain ATCC 17933 while this entry is PAO1, so whether the evidence counts as protein-level for this accession is their editorial judgement. What is not in doubt is that the paper exists, concerns this locus by its own statement, and is uncited.
 
-## 21. WRONG_STATEMENT (PROBABLE, NOT_REPORTED)
+## 23. WRONG_STATEMENT (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HUL8
 - **Subject:** UniProtKB:Q9HUL8
@@ -266,7 +293,7 @@ The HAMAP MF_00149 function text describes the E. coli Dam/MutH-directed pathway
 > In this work we show that Pseudomonas aeruginosa MutL protein possess an in vitro metal ion-dependent endonuclease activity.
 > — PMID:21889424
 
-## 22. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 24. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HZZ4 involved_in GO:0006351 DNA-templated transcription (IEA, GO_REF:0000104)
 - **Field:** GO_ID
@@ -279,7 +306,7 @@ involved_in GO:0006351 DNA-templated transcription (IEA, GO_REF:0000104) on PA28
 > PANTHER; PTHR33164:SF5; ORGANIC HYDROPEROXIDE RESISTANCE TRANSCRIPTIONAL REGULATOR; 1.
 > — file:PSEAE/ohrR/ohrR-uniprot.txt
 
-## 23. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
+## 25. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q51553
 - **Subject:** UniProtKB:Q51553
@@ -292,7 +319,7 @@ The frozen EC2.4.1.- designation classifies glycosyl transfer, whereas supported
 > Catalyzes the transfer of the acyl moiety from in vitro synthesized 3-hydroxydecanoyl-CoA to acyl carrier protein.
 > — file:PSEAE/phaG/phaG-uniprot.txt
 
-## 24. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 26. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:G3XDA8 located_in GO:0005576 extracellular region (EXP, PMID:18282104)
 - **Field:** GO_ID
@@ -304,7 +331,7 @@ The GO:0005576 extracellular region row on PA5369 (UniProtKB:G3XDA8), evidence E
 > significantly less outer surface PstS was observed in the MPAO1 mutant DeltaHxcR thus establishing a role for the alternative type II secretion system Hxc in outer surface PstS expression
 > — PMID:18282104
 
-## 25. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 27. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I157 involved_in GO:0071766 Actinobacterium-type cell wall biogenesis (IEA, GO_REF:0000117)
 - **Field:** GO term
@@ -317,7 +344,7 @@ GO:0071766 Actinobacterium-type cell wall biogenesis is annotated to PvdL (PA242
 > DR InterPro; IPR040097; FAAL/FAAC.
 > — file:PSEAE/pvdL/pvdL-uniprot.txt
 
-## 26. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 28. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:G3XCY5 enables GO:0031071 cysteine desulfurase activity (IEA, GO_REF:0000003)
 - **Field:** Protein name
@@ -339,7 +366,7 @@ G3XCY5 (pvdN, PA2394) is named "cysteine desulfurase" with EC 2.8.1.7 on the str
 > RL Submitted (JAN-2016) to the PDB data bank.
 > — file:PSEAE/pvdN/pvdN-uniprot.txt
 
-## 27. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
+## 29. WRONG_STATEMENT (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9I6J2
 - **Subject:** UniProtKB:Q9I6J2
@@ -352,7 +379,7 @@ The INDUCTION line of UniProtKB:Q9I6J2 reads "By putrescine and agmatine. Also r
 > Since the observed induction effect of agmatine was abolished in an aguA mutant where conversion of agmatine into putrescine was blocked, putrescine or spermidine, but not agmatine, serves as the inducer molecule of the spuA-spuI divergent promoters.
 > — PMID:12081945
 
-## 28. OTHER (PROBABLE, NOT_REPORTED)
+## 30. OTHER (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:G3XD94 located_in GO:0016020 membrane (IEA, GO_REF:0000044)
 - **Change:** delete the record asserting GO:0016020
@@ -361,7 +388,7 @@ The INDUCTION line of UniProtKB:Q9I6J2 reads "By putrescine and agmatine. Also r
 
 G3XD94 (WbpA) carries a predicted TRANSMEM 13..32 (ECO:0000255) and a Membrane / single-pass subcellular location, which generate GO:0016020. The segment SRQALIGIVGLGYVGLPLML contains the GxGxxG NAD-binding motif at the N-terminus of the UDP-glucose/GDP-mannose dehydrogenase Rossmann fold, and WbpA was purified as a soluble His-tagged oligomer (PMID:15226302). Please review the TRANSMEM feature and location.
 
-## 29. WRONG_TERM (CONFIRMED, NOT_REPORTED)
+## 31. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:G3XD61 enables GO:0008761 UDP-N-acetylglucosamine 2-epimerase activity (IDA, PMID:17346239)
 - **Change:** check GO:0008761 (alternatives in the explanation)
@@ -373,13 +400,13 @@ GO:0008761 is defined as UDP-N-acetyl-D-glucosamine = UDP-N-acetyl-D-mannosamine
 > Neither enzyme utilized UDP-alpha-D-GlcNAc, UDP-alpha-D-GlcNAcA (UDP-2-acetamido-2,3-dideoxy-alpha-D-glucuronic acid) or UDP-alpha-D-GlcNAc3NAc (UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucose) as substrates.
 > — PMID:17346239
 
-## 30. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
+## 32. WRONG_QUALIFIER (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HT73
 - **Subject:** UniProtKB:Q9HT73
 - **Field:** Qualifier
 - **Change:** check enables (alternatives in the explanation)
-- **Likely cause:** OTHER
+- **Likely cause:** SCOPE_OVER_REACH
 - **Recorded in:** `genes/PSEAE/znuC/znuC-ai-review.yaml`
 
 The EC 7.2.2.20 / RHEA:29795 transport reaction is carried out by the ZnuABC complex. ZnuC is the nucleotide-binding subunit and has no transmembrane segment, so it cannot translocate Zn(2+) on its own; the UniProt record itself states that the complex comprises two ZnuC, two ZnuB and one ZnuA. contributes_to GO:0015633 would be the accurate qualifier for the subunit, as is done for other ABC importer ATPases.

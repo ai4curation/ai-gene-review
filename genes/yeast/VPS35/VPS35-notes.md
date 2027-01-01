@@ -36,8 +36,7 @@
 - 944 aa hydrophilic peripheral membrane protein; Pfam Vps35 (PF03635), PANTHER
   PTHR11099:SF0, PIRSF Retromer_Vps35. Originally VPT7.
 - "80% of Vps35p peripherally associates with a membranous particulate cell fraction"
-  and the null mutant secretes proCPY but delivers PrA, PrB and ALP [PMID:1498362
-  "proCPY was quantitatively missorted and secreted by delta vps35 cells"].
+  and the null mutant secretes proCPY but delivers PrA, PrB and ALP [source: PMID:1498362 "proCPY was quantitatively missorted and secreted by delta vps35 cells"].
 
 ## Retromer cargo-selective complex (CSC)
 
@@ -51,8 +50,7 @@
   interaction with Vps26p/VPS26 and for assembly of the retromer complex" [PMID:17696874].
   Vps26 "promotes the interactions between the cargo-selective component Vps35p and the
   structural components Vps5p/Vps17p" [PMID:11598206].
-- Vps5 binds Vps29 and Vps35 through its disordered N-terminus [PMID:40234461 "Vps5
-  binds both Vps29 and Vps35 subunits through its unstructured N-terminal domain"]
+- Vps5 binds Vps29 and Vps35 through its disordered N-terminus [source: PMID:40234461 "Vps5 binds both Vps29 and Vps35 subunits through its unstructured N-terminal domain"]
   (C. thermophilum proteins; the Vps5 PL motif is needed for Vps10 recycling in
   S. cerevisiae).
 - Fungal retromer architecture on membranes: "Vps35 forms the 'legs' of these arches,

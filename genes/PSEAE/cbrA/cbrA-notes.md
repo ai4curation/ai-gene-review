@@ -12,24 +12,15 @@ family"), so I did not use them as evidence.
 Primary data:
 
 1. Nishijyo, Haas & Itoh 2001 [PMID:11401699], **abstract only**. Discovery of CbrA-CbrB:
-   [PMID:11401699 "cbrA and cbrB mutants of strain PAO were found to be unable to use several
-   amino acids (such as arginine, histidine and proline), polyamines and agmatine as sole carbon
-   and nitrogen sources"]; architecture [PMID:11401699 "The amino-terminal half (490 residues) of
-   CbrA appears to be a sensor membrane domain, as predicted by 12 possible transmembrane
-   helices"]; conclusion [PMID:11401699 "the CbrA-CbrB system controls the expression of several
-   catabolic pathways"]. The experiments named in the abstract are mutant growth phenotypes,
+   [source: PMID:11401699 "cbrA and cbrB mutants of strain PAO were found to be unable to use several amino acids (such as arginine, histidine and proline), polyamines and agmatine as sole carbon and nitrogen sources"]; architecture [source: PMID:11401699 "The amino-terminal half (490 residues) of CbrA appears to be a sensor membrane domain, as predicted by 12 possible transmembrane helices"]; conclusion [source: PMID:11401699 "the CbrA-CbrB system controls the expression of several catabolic pathways"]. The experiments named in the abstract are mutant growth phenotypes,
    *aot-argR* induction, histidase and proline dehydrogenase assays, complementation and primer
    extension — i.e. genetics, not a phosphorylation assay.
-2. Yeung, Bains & Hancock 2011 [PMID:21169488], abstract only: [PMID:21169488 "The cbrA deletion
-   mutant was completely unable to swarm while exhibiting an increase in biofilm formation"],
+2. Yeung, Bains & Hancock 2011 [PMID:21169488], abstract only: [source: PMID:21169488 "The cbrA deletion mutant was completely unable to swarm while exhibiting an increase in biofilm formation"],
    plus cytotoxicity and antibiotic-resistance phenotypes and a swarming microarray. These are
    the two PseudoCAP IMP rows (GO:2000147, GO:1900232).
 3. Ortholog biochemistry, **full text cached**: Wirtz et al. 2020 on *P. putida* KT2440
-   [PMID:32214184 "we show that CbrA and CbrAΔSLC5 can autophosphorylate at His766 and transfer
-   the phosphoryl group to CbrB"] and [PMID:32214184 "It is demonstrated that CbrA can bind and
-   transport L-histidine."] / [PMID:32214184 "We demonstrated that the SLC5 domain of CbrA
-   transports L-histidine"]. Zhang et al. 2015 on *P. fluorescens* SBW25 reach the same
-   conclusion genetically [PMID:26148710 "implicated CbrA in histidine uptake"], and find SSSF
+   [source: PMID:32214184 "we show that CbrA and CbrAΔSLC5 can autophosphorylate at His766 and transfer the phosphoryl group to CbrB"] and [source: PMID:32214184 "It is demonstrated that CbrA can bind and transport L-histidine."] / [source: PMID:32214184 "We demonstrated that the SLC5 domain of CbrA transports L-histidine"]. Zhang et al. 2015 on *P. fluorescens* SBW25 reach the same
+   conclusion genetically [source: PMID:26148710 "implicated CbrA in histidine uptake"], and find SSSF
    mutations that separate transport from signalling. Monteagudo-Cascales et al. 2019
    [PMID:31235731] dissect the TM and PAS domains of *P. putida* CbrA in signalling.
 

@@ -9,14 +9,12 @@ Deep research: `Dl-deep-research-falcon.md` (falcon) was produced during this se
 
 ### Key findings
 - Heterotypic Notch-Delta/Serrate binding and Delta homotypic binding in aggregation assays
-  [PMID:10504334 "Molecular evidence has established that direct heterotypic interactions occur
-  between the Drosophila receptor Notch and the ligands Delta and Serrate"].
+  [source: PMID:10504334 "Molecular evidence has established that direct heterotypic interactions occur between the Drosophila receptor Notch and the ligands Delta and Serrate"].
 - Notch EGF 11-12 are the Delta-binding site [PMID:1657403].
 - Ligand endocytosis driven by Mib1/Neur ubiquitination is required for activation
-  [PMID:20176925 "Endocytosis of the transmembrane ligands Delta (Dl) and Serrate (Ser) is required
-  for the proper activation of Notch receptors."].
+  [source: PMID:20176925 "Endocytosis of the transmembrane ligands Delta (Dl) and Serrate (Ser) is required for the proper activation of Notch receptors."].
 - Kuzbanian sheds Delta; soluble ectodomain binds Notch [PMID:9872749].
-- cis-inhibition: [PMID:41556123 "cis-Delta potently inhibits this non-canonical activation"];
+- cis-inhibition: [source: PMID:41556123 "cis-Delta potently inhibits this non-canonical activation"];
   intracellularly truncated Delta is dominant negative [PMID:8756291].
 - Deep research (falcon) notes that the first two EGF repeats of Delta resemble the DOS
   (Delta/OSM-11) motif, and that a lysine-less knock-in Delta retains signaling in some contexts

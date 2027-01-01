@@ -62,8 +62,8 @@ experimental evidence and one on curator inference; see *Notes* for which is whi
 
 ## References
 
-- PMID:28663439 — "target RNA binding by the Csm effector complex of Streptococcus thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"
-- PMID:28722012 — "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."
+- PMID:28663439 — [source: PMID:28663439 "target RNA binding by the Csm effector complex of Streptococcus thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"]
+- PMID:28722012 — [source: PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
 
 ## Drafted in
 

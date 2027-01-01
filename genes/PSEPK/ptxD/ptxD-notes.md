@@ -3,8 +3,7 @@
 ## 2026-10-15 — re-review after OpenScientist TreeGrafter control batch
 
 The blinded OpenScientist stress test of GO:0030267
-[file:PSEPK/ptxD/ptxD-hypotheses/function-hypothesis-go-0030267/openscientist.md
-"By independent global pairwise alignment the 320-aa query is **53.4% identical to the biochemically characterized *E. coli* GhrB**"]
+[source: file:PSEPK/ptxD/ptxD-hypotheses/function-hypothesis-go-0030267/openscientist.md "By independent global pairwise alignment the 320-aa query is **53.4% identical to the biochemically characterized *E. coli* GhrB**"]
 judged the TreeGrafter graft sound and recommended keeping GO:0030267 and
 adding GO:0016618. It was blinded to gene context.
 
@@ -29,8 +28,7 @@ KEGG (rest.kegg.jp, ppu): PP_3376 is K00032 phosphogluconate 2-dehydrogenase
 (EC 1.1.1.43); PP_3377 putative 2-ketogluconate transporter; PP_3378 putative
 2-ketogluconokinase (K11441); PP_3379 putative epimerase; PP_3380
 2-ketogluconate utilization repressor (PtxS). This is the kguEKTD-ptxS
-arrangement described for Pseudomonas [PMID:29607620 "kguT, kguK and kguD that
-form another operon with ptxS"].
+arrangement described for Pseudomonas [source: PMID:29607620 "kguT, kguK and kguD that form another operon with ptxS"].
 
 Decision: the report and the earlier review agree on the facts (GhrB-type,
 active, not PtxD) and differ on interpretation (glyoxylate/hydroxypyruvate
@@ -48,7 +46,7 @@ PTHR10996:SF283; the identity is recorded above and the subfamily in the review
 YAML). A follow-up scored the GhrB model NF011938.0, which carries no EC number and
 so was never a target: Q88HI1 scores 418.1 against a trusted cutoff of 492,
 E. coli GhrB passes at 690.3, and no KT2440 protein passes it, with Q88HI1 the closest
-[file:projects/ENZYME_SPECIFICITY/cutoff-check/followup.yaml "flagged_protein_score: 418.1"].
+[source: file:projects/ENZYME_SPECIFICITY/cutoff-check/followup.yaml "flagged_protein_score: 418.1"].
 So Q88HI1 is GhrB-related but outside the GhrB equivalog, and there is no other KT2440
 GhrB that would make it a paralog. The scores do not decide between the KguD role and a
 GhrB-type glyoxylate or hydroxypyruvate side activity; both rows stay UNDECIDED pending

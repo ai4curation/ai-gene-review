@@ -18,21 +18,15 @@ papers. PMID:7599312 (cDNA cloning) was also cached.
 ### What is experimentally established for ZFP7 itself (Arabidopsis)
 
 - Cloning: one of eight single-finger C2H2 cDNAs; family members are expressed in
-  different but overlapping organs [PMID:7599312 "the eight cDNAs isolated from
-  Arabidopsis each contain only a single zinc finger"].
+  different but overlapping organs [source: PMID:7599312 "the eight cDNAs isolated from Arabidopsis each contain only a single zinc finger"].
 - ABA: estradiol-inducible overexpression of ZFP7 (with ZFP1, ZFP3, ZFP4, ZFP6) makes seed
-  germination ABA-insensitive [PMID:24808098 "regulated overexpression of ZFP3 and the
-  closely related ZFP1, ZFP4, ZFP6, and ZFP7 zinc finger factors confers ABA insensitivity
-  to seed germination"]. Loss-of-function evidence for the ABA role is from the zfp3 zfp4
-  double mutant, not from ZFP7 [PMID:24808098 "the zfp3 zfp4 double mutant displays
-  enhanced ABA susceptibility"]. The cached record is abstract-only, so ZFP7-specific
+  germination ABA-insensitive [source: PMID:24808098 "regulated overexpression of ZFP3 and the closely related ZFP1, ZFP4, ZFP6, and ZFP7 zinc finger factors confers ABA insensitivity to seed germination"]. Loss-of-function evidence for the ABA role is from the zfp3 zfp4
+  double mutant, not from ZFP7 [source: PMID:24808098 "the zfp3 zfp4 double mutant displays enhanced ABA susceptibility"]. The cached record is abstract-only, so ZFP7-specific
   details (constructs, effect sizes) are not visible here.
 - Vegetative growth: amiR silencing of ZFP7 (alone or with ZFP4) had no strong phenotype
-  [PMID:38250442 "amiR-mediated silencing of ZFP1, ZFP3, ZFP4, and ZFP7 genes had no
-  dramatic consequence on plant phenotype and growth"].
+  [source: PMID:38250442 "amiR-mediated silencing of ZFP1, ZFP3, ZFP4, and ZFP7 genes had no dramatic consequence on plant phenotype and growth"].
 - Transcriptome: induced ZFP7 overexpression changes fewer genes than ZFP3, and does not
-  repress the ZFP3 cell-wall/root-hair targets [PMID:38250442 "These results suggest that
-  fewer target genes are regulated by ZFP7 compared to ZFP3."]. So the ZFP3 root-hair /
+  repress the ZFP3 cell-wall/root-hair targets [source: PMID:38250442 "These results suggest that fewer target genes are regulated by ZFP7 compared to ZFP3."]. So the ZFP3 root-hair /
   cell-wall role should not be transferred to ZFP7.
 - DNA binding: ZFP7 was recovered as a promoter-binding TF in several enhanced yeast
   one-hybrid (eY1H) screens (stele promoters, glucosinolate, secondary cell wall, nitrogen

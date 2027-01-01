@@ -27,4 +27,4 @@ No isolated-subunit catalytic claim is inferred from the ordinary machine relati
 
 ## Module completion pass, 2026-11-03
 
-Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0050661 NADP binding (InterPro IEA): UNDECIDED -> MODIFY to GO:0051287 NAD binding [url:https://pmc.ncbi.nlm.nih.gov/articles/PMC94119/ "NasB is a diaphorase with NADH- and FAD-binding domains"]. Same lateral coenzyme correction as E. coli NirB and Bacillus NasD.
+Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0050661 NADP binding (InterPro IEA): UNDECIDED -> MODIFY to GO:0051287 NAD binding [source: url:https://pmc.ncbi.nlm.nih.gov/articles/PMC94119/ "NasB is a diaphorase with NADH- and FAD-binding domains"]. Same lateral coenzyme correction as E. coli NirB and Bacillus NasD.

@@ -10,8 +10,7 @@ PANTHER/PAINT, the cached literature and new sequence analysis.
 - Benchmark accession Q8T0V2 (TrEMBL, 447 aa; cDNAs GH02495/GH02835) is sequence-identical to
   A4UZR7, the reference-proteome (UP000000803) record for MESK2 isoforms A/E/F
   (RefSeq NP_726076.1, NP_995912.1, NP_995913.1). It is a full-length alternative isoform, not a
-  fragment or a defective gene model [file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md
-  "Q8T0V2 == A4UZR7 (sequence identical): True"].
+  fragment or a defective gene model [source: file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md "Q8T0V2 == A4UZR7 (sequence identical): True"].
 - UniProt has no Swiss-Prot entry for MESK2. The gene-centric canonical in UP000000803 is Q7KVN0
   (isoform I, 485 aa), sequence-identical to the cDNA record Q9GU50; QuickGO (queried 2026-10-21)
   places the gene's GO rows on these two accessions (IBA cytoplasm and IBA signal transduction on
@@ -43,7 +42,7 @@ PANTHER/PAINT, the cached literature and new sequence analysis.
 
 - At the nucleophile-elbow position MESK2 has Gly (Q8T0V2 G234, Q7KVN0 G152) in IGFGVGAGANI,
   matching Gly146 of human NDRG2 (Gly132 in the 357-aa isoform numbering of PMID:21247902)
-  [file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md "hNDRG2 146G -> Q8T0V2 (234, 'G')"].
+  [source: file:DROME/MESK2/MESK2-bioinformatics/RESULTS-rereview.md "hNDRG2 146G -> Q8T0V2 (234, 'G')"].
   NDRG2 crystal structures show "the absence of the classical catalytic triad, Ser-His-Asp"
   [PMID:21247902]. MESK2 thus shares the noncatalytic NDRG configuration.
 - The gene-level HDA "serine hydrolase activity" (Kumar et al. 2021, PMID:33827210) comes from

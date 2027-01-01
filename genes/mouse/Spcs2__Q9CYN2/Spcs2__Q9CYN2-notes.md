@@ -43,16 +43,16 @@ annotations. Every function below is inferred from orthologs within PTHR13085:SF
 
 - Mammalian (canine microsome) topology: SPC25 spans the membrane twice with both
   termini cytosolic and essentially no lumenal domain, so it is unlikely to be
-  catalytic [PMID:8632014 "Both polypeptides span the membrane twice with their N and C termini facing the cytosol and contain only very small, if any, lumenal domains"].
+  catalytic [source: PMID:8632014 "Both polypeptides span the membrane twice with their N and C termini facing the cytosol and contain only very small, if any, lumenal domains"].
 - Human SPC cryo-EM (two paralogs, SEC11A or SEC11C + SPCS1/2/3): a transmembrane
   window built by all subunits thins the bilayer and sets h-region length specificity
-  [PMID:34388369 "a transmembrane window collectively formed by all subunits locally thins the bilayer"].
+  [source: PMID:34388369 "a transmembrane window collectively formed by all subunits locally thins the bilayer"].
 - Human SPC with bound signal peptide (Nat Commun 2026, full text): SPCS2 is not a
   main contact for the SP h-region; cross-linking places SPCS2 near Sec61beta, which
   would position the SPC next to the Sec61alpha lateral gate
-  [PMID:42173868 "The TM helix of SPCS2 displays a limited set of contacts"].
+  [source: PMID:42173868 "The TM helix of SPCS2 displays a limited set of contacts"].
 - Yeast Spc2: nonessential, but needed for signal peptidase activity at high temperature;
-  synthetic lethal with sec11 [PMID:8910564 "Spc2p, but not Spc1p, is important for signal peptidase activity and cell viability at high temperatures"].
+  synthetic lethal with sec11 [source: PMID:8910564 "Spc2p, but not Spc1p, is important for signal peptidase activity and cell viability at high temperatures"].
   Depletion lowers SPC activity in vitro and destabilises Spc1/Sec11/Spc3; Spc2
   associates with Sbh1/Sbh2 (Sec61/Ssh1 beta subunits) [PMID:10921929].
   Spc2 loss impairs substrate discrimination and cleavage-site choice, and reduces

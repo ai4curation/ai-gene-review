@@ -10,7 +10,7 @@
 - Aliases: NCBI Gene lists `Ednra2, ednr-a, ednra, parade, pde` (E-utilities esummary,
   checked 2026-12-13). So ednraa is the "ednra2" of Nair et al. 2007 and the `parade`
   pigment-pattern mutant. Gordon et al. 2015 states the same mapping
-  [PMID:25772936 "ednraa (previously known as ednra2 ) and ednrab (previously known as ednra1 )"].
+  [source: PMID:25772936 "ednraa (previously known as ednra2 ) and ednrab (previously known as ednra1 )"].
   This matters: in Nair et al. 2007 the single-knockdown jaw-joint fusion is reported for
   Ednra1, which is ednrab, not ednraa.
 
@@ -39,20 +39,20 @@ predictions and are not used as support.
 **Craniofacial (pharyngeal arch) patterning**
 - Nair et al. 2007 (abstract only cached; no PMC copy) identified two zebrafish ednra genes
   expressed in skeletogenic neural crest that act partially redundantly
-  [PMID:17166927 "We show that they play partially redundant roles in lower-jaw formation and development of the jaw joint."]
-  [PMID:17166927 "Knockdown of Ednra1 leads to fusions between upper- and lower-jaw cartilages, whereas the combined loss of Ednra1 and Ednra2 eliminates the lower jaw"].
-  Conclusion: [PMID:17166927 "Edn1 from the pharyngeal ectoderm signals through Ednra proteins to direct early dorsoventral patterning of the skeletogenic neural crest."]
+  [source: PMID:17166927 "We show that they play partially redundant roles in lower-jaw formation and development of the jaw joint."]
+  [source: PMID:17166927 "Knockdown of Ednra1 leads to fusions between upper- and lower-jaw cartilages, whereas the combined loss of Ednra1 and Ednra2 eliminates the lower jaw"].
+  Conclusion: [source: PMID:17166927 "Edn1 from the pharyngeal ectoderm signals through Ednra proteins to direct early dorsoventral patterning of the skeletogenic neural crest."]
 - Clouthier review summarises the same work: ednra2 (= ednraa) is mesenchymal and is
   sufficient for ventral fates, while extra signalling via ednra1 is needed for the intermediate
-  (joint) domain [PMID:20684004 "As ventral arch fate is unaffected, Ednra2 appears sufficient to pattern this domain"].
+  (joint) domain [source: PMID:20684004 "As ventral arch fate is unaffected, Ednra2 appears sufficient to pattern this domain"].
 - Gordon et al. 2015 (full text): double ednraa+ednrab morphants lose or shorten Meckel's
   cartilage, and human EDNRA mRNA rescues
-  [PMID:25772936 "MO knockdown of both EDNRA orthologs in zebrafish recapitulated the reported loss of function of edn1"]
-  [PMID:25772936 "We observed a significant rescue of the morphant phenotype by co-injecting both MOs with mRNAs encoding wild-type human EDNRA"].
-  Orthology: [PMID:25772936 "EDNRA has two known orthologs in zebrafish: Ednraa (73% identity to human EDNRA protein) and Ednrab (72% identity)."]
+  [source: PMID:25772936 "MO knockdown of both EDNRA orthologs in zebrafish recapitulated the reported loss of function of edn1"]
+  [source: PMID:25772936 "We observed a significant rescue of the morphant phenotype by co-injecting both MOs with mRNAs encoding wild-type human EDNRA"].
+  Orthology: [source: PMID:25772936 "EDNRA has two known orthologs in zebrafish: Ednraa (73% identity to human EDNRA protein) and Ednrab (72% identity)."]
 - Kanai et al. 2025 (full text): Gq/11 (gna11a, gna11b) mediates Edn1/Ednra-dependent jaw
   patterning in zebrafish; it treats "Ednra" generically and does not test ednraa alone
-  [PMID:40171762 "Ednra signaling is mediated by heterotrimeric G proteins"].
+  [source: PMID:40171762 "Ednra signaling is mediated by heterotrimeric G proteins"].
 
 **Morpholino-target question (could not resolve).** QuickGO shows ZFIN's three IMP rows for
 PMID:17166927 on ednraa only (MO 070829-1 alone, -2 alone, both) and no row on ednrab, while
@@ -64,26 +64,26 @@ curator read the full text. Recorded as a suggested question, not a source defec
 **Pigment pattern (parade)**
 - Camargo-Sosa et al. 2019 (full text): parade mutants from the 1996 Tübingen screen
   (Kelsh et al. 1996, PMID:9007256) are ednraa alleles
-  [PMID:30811380 "In a large-scale ENU mutagenesis screen performed in 1996, we identified two zebrafish mutant alleles, pdetj262 and pdetv212, that defined the parade (pde) gene [19]."]
+  [source: PMID:30811380 "In a large-scale ENU mutagenesis screen performed in 1996, we identified two zebrafish mutant alleles, pdetj262 and pdetv212, that defined the parade (pde) gene [19]."]
   Phenotype: ectopic and supernumerary melanocytes and iridophores in the ventral trunk.
   The gene is expressed in blood vessels, not trunk neural crest, and the effect is
   non-cell-autonomous
-  [PMID:30811380 "the supernumerary and ectopic pigment cells in the ednraa mutants result from a non-cell autonomous effect of endothelin signalling in the blood vessels"].
+  [source: PMID:30811380 "the supernumerary and ectopic pigment cells in the ednraa mutants result from a non-cell autonomous effect of endothelin signalling in the blood vessels"].
   Enteric neuron numbers are normal in mutants
-  [PMID:30811380 "neither DRG sensory neuron nor enteric neuron numbers differed between ednraa mutants and their WT siblings"].
+  [source: PMID:30811380 "neither DRG sensory neuron nor enteric neuron numbers differed between ednraa mutants and their WT siblings"].
 - The Kelsh et al. 1996 abstract does not name parade; ZFIN's IMP rows citing it rest on the
   alleles isolated there, which Camargo-Sosa later mapped to ednraa.
 
 **Behaviour**
 - Carreño Gutiérrez et al. 2019 (full text) used pde tj262 homozygotes
-  [PMID:30816294 "Here we show that zebrafish harbouring a mutation in"] ... less cohesive
+  [source: PMID:30816294 "Here we show that zebrafish harbouring a mutation in"] ... less cohesive
   shoals, more aggression, lower cortisol, fewer parvocellular AVP neurons; AVP or 5-HT
   manipulation rescues shoaling.
 
 **Ion regulation**
 - Guh et al. 2014 (abstract only): ednraa morphants have reduced EDN1- and acid-induced H+
   secretion by skin ionocytes
-  [PMID:24424055 "EDNRAa loss of function"] ... "significantly decreased EDN1- and acid-induced H⁺ secretion".
+  [source: PMID:24424055 "EDNRAa loss of function"] ... "significantly decreased EDN1- and acid-induced H⁺ secretion".
 
 **Vascular physiology**: no zebrafish study of ednraa in vasoconstriction or blood pressure
 was found (Europe PMC queries combining zebrafish, endothelin, ednra and vasoconstriction /

@@ -2,7 +2,7 @@
 
 In the ATP-bound Arabidopsis model 8XKU, neither of the two modeled ATP molecules has a protein heavy atom from Ycf2 (chain D) within 4 Å. ATP A 902 contacts chains A (FtsHi4) and F (FtsHi2). ATP B 1103 contacts chains A and B (FtsH12). The companion apo model 8XKV contains no modeled ATP. These are counts of resolved ligands in two reconstructions. They cannot exclude transient occupation of a Ycf2 nucleotide site or measure hydrolysis.
 
-Liang et al. deposited the Arabidopsis motor coordinates used here. [PMID:39197452 "Here, we present the structures of the Ycf2-FtsHi and TIC complexes from Arabidopsis and an ultracomplex formed between them from Pisum."] [ATP-bound structure](https://www.rcsb.org/structure/8XKU) · [Apo structure](https://www.rcsb.org/structure/8XKV)
+Liang et al. deposited the Arabidopsis motor coordinates used here. [source: PMID:39197452 "Here, we present the structures of the Ycf2-FtsHi and TIC complexes from Arabidopsis and an ultracomplex formed between them from Pisum."] [ATP-bound structure](https://www.rcsb.org/structure/8XKU) · [Apo structure](https://www.rcsb.org/structure/8XKV)
 
 ## Reproduce the check
 
@@ -85,4 +85,4 @@ orf2971 = SeqIO.read("NP_958421.1.fasta", "fasta").seq
 print(arabidopsis[1647:1655], arabidopsis[1747:1759], orf2971[2011:2038])
 ```
 
-Neither algal domain contains the exact plant Walker A sequence in the intervals assigned by Xing et al. [PMID:35708659 "Orf2971 possesses two AAA+ ATPase domains, amino acids 2,012–2,107 (AAA+ ATPase1) and amino acids 2,279–2,392 (AAA+ ATPase2), in its C-terminal region as predicted by NCBI (national center for biotechnology information)."] The stronger algal activity belongs to ATPase2. [PMID:35708659 "The ATP hydrolysis activity of the first AAA+ ATPase1 domain was significantly lower than for AAA+ ATPase2 suggesting that the second AAA+ ATPase domain is the major functional unit (Figure 7, D and E)."] The assays demonstrate that divergent algal fragments can hydrolyze ATP. They leave binding and turnover at the flowering-plant site open.
+Neither algal domain contains the exact plant Walker A sequence in the intervals assigned by Xing et al. [source: PMID:35708659 "Orf2971 possesses two AAA+ ATPase domains, amino acids 2,012–2,107 (AAA+ ATPase1) and amino acids 2,279–2,392 (AAA+ ATPase2), in its C-terminal region as predicted by NCBI (national center for biotechnology information)."] The stronger algal activity belongs to ATPase2. [source: PMID:35708659 "The ATP hydrolysis activity of the first AAA+ ATPase1 domain was significantly lower than for AAA+ ATPase2 suggesting that the second AAA+ ATPase domain is the major functional unit (Figure 7, D and E)."] The assays demonstrate that divergent algal fragments can hydrolyze ATP. They leave binding and turnover at the flowering-plant site open.

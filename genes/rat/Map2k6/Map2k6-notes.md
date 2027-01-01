@@ -13,11 +13,9 @@
 ### Key evidence
 
 - Rat MKK6 MAPKK activity: endogenous MKK6 immunoprecipitated from perfused heart assayed with
-  GST-p38 + GST-ATF2 [PMID:20550965 "1 μg GST-p38 and 4 μg GST-ATF2 for MKK3 and MKK6"].
-- Ischaemia activates MKK6 late; ASK1 preferentially activates MKK6 [PMID:20550965 "activation
-  of ASK1 leads to preferential activation of MKK6 and consequent activation of p38"].
-- Human function statement [file:human/MAP2K6/MAP2K6-uniprot.txt "Dual specificity protein
-  kinase which acts as an essential"].
+  GST-p38 + GST-ATF2 [source: PMID:20550965 "1 μg GST-p38 and 4 μg GST-ATF2 for MKK3 and MKK6"].
+- Ischaemia activates MKK6 late; ASK1 preferentially activates MKK6 [source: PMID:20550965 "activation of ASK1 leads to preferential activation of MKK6 and consequent activation of p38"].
+- Human function statement [source: file:human/MAP2K6/MAP2K6-uniprot.txt "Dual specificity protein kinase which acts as an essential"].
 
 ### Decisions
 

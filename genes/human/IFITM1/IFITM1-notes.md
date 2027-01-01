@@ -2,7 +2,7 @@
 
 Manual curation for the PTHR13999 IFITM family used the cached GOA rows, UniProt records and primary PMID caches available in this worktree; no provider deep-research file was available.
 
-IFITM1 is the plasma-membrane-skewed human IFITM antiviral effector. Its core entries should emphasize inhibition of enveloped-virus entry and fusion at plasma and lysosomal membranes rather than treating interferon induction itself as participation in type-I-interferon signaling [PMID:21253575, "IFITM proteins restricted infection mediated by the entry glycoproteins"; PMID:26354436, "IFITM1 has been identified as a potent antiviral effector against hepatitis C virus (HCV)"].
+IFITM1 is the plasma-membrane-skewed human IFITM antiviral effector. Its core entries should emphasize inhibition of enveloped-virus entry and fusion at plasma and lysosomal membranes rather than treating interferon induction itself as participation in type-I-interferon signaling [source: PMID:21253575 "IFITM proteins restricted infection mediated by the entry glycoproteins"] [source: PMID:26354436 "IFITM1 has been identified as a potent antiviral effector against hepatitis C virus (HCV)"].
 
 The CD225/Leu-13 history supports a non-core B-cell surface-signaling role. PMID:1383329 is abstract-only here, so rows using that paper quote only the abstract and lean on UniProt for the plasma-membrane subcellular-location statement.
 

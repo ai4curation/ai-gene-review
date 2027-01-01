@@ -8,22 +8,16 @@ cupA1 (pilin), cupA2 (chaperone), cupA3 (usher), cupA4, cupA5.
 
 - Vallet et al. 2001 (full text read). Tn5 screen for attachment-defective
   mutants of a non-piliated strain identified the cupA cluster. CupA3 is the
-  usher [PMID:11381121 "CupA3 appears to be the usher component of the system,
-  based on its high similarity to FocD"]. A cupA3 insertion mutant attaches at
-  10% of parent [PMID:11381121 "This strain, carrying a disrupted cupA3 gene,
-  showed an adhesion-deficient phenotype, with only 10% of the bacteria
-  adhering relative to the parental PAK-NP"]. The usher's role is assembly
-  [PMID:11381121 "called usher, that forms a channel into the outer membrane
-  through which the pilin subunits are sequentially assembled"].
+  usher [source: PMID:11381121 "CupA3 appears to be the usher component of the system, based on its high similarity to FocD"]. A cupA3 insertion mutant attaches at
+  10% of parent [source: PMID:11381121 "This strain, carrying a disrupted cupA3 gene, showed an adhesion-deficient phenotype, with only 10% of the bacteria adhering relative to the parental PAK-NP"]. The usher's role is assembly
+  [source: PMID:11381121 "called usher, that forms a channel into the outer membrane through which the pilin subunits are sequentially assembled"].
 - Vallet et al. 2004 (abstract only; PMC387821 gave no full text). MvaT
   represses cupA; restates that cupA is needed for biofilm formation
-  [PMID:15090530 "The cupA gene cluster, but not the cupB or cupC cluster, is
-  required for biofilm formation on abiotic surfaces."].
+  [source: PMID:15090530 "The cupA gene cluster, but not the cupB or cupC cluster, is required for biofilm formation on abiotic surfaces."].
 - Alvarez-Ortega and Harwood 2007 (abstract only): low-O2 transcriptome; cup
   genes not mentioned in the abstract. IEP row left UNDECIDED.
 - Klebensberger et al. 2009 (abstract only): cupA operon needed for SDS-induced
-  aggregation [PMID:19638175 "the cupA-operon and the co-transcribed genes siaA
-  (PA0172) and siaD (PA0169) were essential for SDS-induced aggregation."].
+  aggregation [source: PMID:19638175 "the cupA-operon and the co-transcribed genes siaA (PA0172) and siaD (PA0169) were essential for SDS-induced aggregation."].
 
 ## PseudoCAP IBA-seed assessment
 

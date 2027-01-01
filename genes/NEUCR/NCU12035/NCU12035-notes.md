@@ -23,10 +23,10 @@ ProtNLM2 output was not opened or used. Sources: the UniProt record, the falcon 
 Identity: V5ILC0 is the only UniProt entry for NCU12035. It has 232 aa, and the PROSITE GNAT domain covers residues 3-184. It is a full-length single-domain GNAT, not a fragment, isoform or alternative gene model. The C-terminal tail (185-232) is S/T/P-rich and has no recognised domain.
 
 Evidence:
-- The acetyl-CoA pyrophosphate-binding motif A is conserved: RRMGVG at 107-112 [file:NEUCR/NCU12035/NCU12035-bioinformatics/RESULTS.md "motif A candidate RRMGVG at 107-112 inside_domain=True"].
-- In GNATs the donor is "most often acetyl coenzyme A" [PMID:33362253 "The reaction entails transfer of an acetyl group from a substrate donor, most often acetyl coenzyme A, to a substrate acceptor"].
-- Acceptor classes are diverse, and many eukaryotic GNAT clusters have no characterised member [PMID:33362253 "We identified 48 clusters with known acetyltransferases and 184 completely uncharacterized clusters."].
-- No literature on this gene [file:NEUCR/NCU12035/NCU12035-deep-research-falcon.md "none of the retrieved GNAT literature explicitly mentioned this locus"].
+- The acetyl-CoA pyrophosphate-binding motif A is conserved: RRMGVG at 107-112 [source: file:NEUCR/NCU12035/NCU12035-bioinformatics/RESULTS.md "motif A candidate RRMGVG at 107-112 inside_domain=True"].
+- In GNATs the donor is "most often acetyl coenzyme A" [source: PMID:33362253 "The reaction entails transfer of an acetyl group from a substrate donor, most often acetyl coenzyme A, to a substrate acceptor"].
+- Acceptor classes are diverse, and many eukaryotic GNAT clusters have no characterised member [source: PMID:33362253 "We identified 48 clusters with known acetyltransferases and 184 completely uncharacterized clusters."].
+- No literature on this gene [source: file:NEUCR/NCU12035/NCU12035-deep-research-falcon.md "none of the retrieved GNAT literature explicitly mentioned this locus"].
 
 Evolutionary grounding:
 - InterPro assigns no PANTHER family or subfamily, only generic GNAT signatures.

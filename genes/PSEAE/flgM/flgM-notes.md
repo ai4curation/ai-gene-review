@@ -6,19 +6,14 @@ PMID:11872701 is titled "Identification and functional characterization of flgM,
 the anti-sigma 28 factor in Pseudomonas aeruginosa", and it establishes the activity by two
 independent routes:
 
-- **Genetics.** [PMID:11872701 "The beta-galactosidase activity of a transcriptional fusion of the
-  fliC promoter to lacZ was upregulated in the flgM mutant, suggesting that the activity of FliA,
-  the sigma factor that regulates fliC, was increased."] An increase in a sigma-28-dependent
+- **Genetics.** [source: PMID:11872701 "The beta-galactosidase activity of a transcriptional fusion of the fliC promoter to lacZ was upregulated in the flgM mutant, suggesting that the activity of FliA, the sigma factor that regulates fliC, was increased."] An increase in a sigma-28-dependent
   promoter's output when *flgM* is gone is the signature of an anti-sigma factor, and the
-  authors confirmed the consequence at the protein level: [PMID:11872701 "an increased amount of
-  flagellin was demonstrated in the flgM mutant of P. aeruginosa strain PAK by Western blot"].
-- **Direct binding.** [PMID:11872701 "Direct interaction of the P. aeruginosa FlgM with the
-  alternative sigma factor sigma(28) was demonstrated by utilizing the yeast two-hybrid system."]
+  authors confirmed the consequence at the protein level: [source: PMID:11872701 "an increased amount of flagellin was demonstrated in the flgM mutant of P. aeruginosa strain PAK by Western blot"].
+- **Direct binding.** [source: PMID:11872701 "Direct interaction of the P. aeruginosa FlgM with the alternative sigma factor sigma(28) was demonstrated by utilizing the yeast two-hybrid system."]
 
 The sigma factor in question is FliA, which in PAO1 is **PA1455** (UniProt P29248, "RNA polymerase
 sigma factor FliA"). The paper also localises the binding determinant:
-[PMID:11872701 "A conserved region is present in the C-terminal half of the FlgM of P. aeruginosa
-and in FlgM homologues of other organisms that includes the sigma(28) binding domain."] That is
+[source: PMID:11872701 "A conserved region is present in the C-terminal half of the FlgM of P. aeruginosa and in FlgM homologues of other organisms that includes the sigma(28) binding domain."] That is
 consistent with the record, which matches `IPR031316 FlgM_C` alongside the family entries.
 
 Note the strain caveat: the Western blot was done in strain **PAK**, not PAO1, while the *fliC*

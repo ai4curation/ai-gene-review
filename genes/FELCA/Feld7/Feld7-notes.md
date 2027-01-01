@@ -2,8 +2,7 @@
 
 Curated from the ALLERGENS backlog (alias Feld7; UniProt unreviewed/TrEMBL).
 
-- Secreted **lipocalin** (calycin superfamily) [file:FELCA/Feld7/Feld7-uniprot.txt
-  "Belongs to the calycin superfamily. Lipocalin family."]; minor cat allergen
+- Secreted **lipocalin** (calycin superfamily) [source: file:FELCA/Feld7/Feld7-uniprot.txt "Belongs to the calycin superfamily. Lipocalin family."]; minor cat allergen
   (Allergome 8431), homolog of dog Can f 1 / von Ebner's gland protein.
 - No curated UniProt FUNCTION (TrEMBL). GOA: extracellular region (IEA) + generic
   small molecule binding (IEA).
@@ -26,7 +25,7 @@ Curated from the ALLERGENS backlog (alias Feld7; UniProt unreviewed/TrEMBL).
   exactly what a 50 mM zinc salt finds.
 - Kept the NEW `GO:0005504` fatty acid binding; replaced the truncated quote with the
   75-ligand screen, the K132A calyx control and
-  [PMID:36960093 "For both Can f 1 and Fel d 7, approximately a 2:1 ratio of oleate to protein was measured."].
+  [source: PMID:36960093 "For both Can f 1 and Fel d 7, approximately a 2:1 ratio of oleate to protein was measured."].
 - `GO:0036094` → TOO_GENERAL (licensed: `GO:0005504` is a descendant asserted here).
 - Left the extracellular-region row's reasoning as written in the first pass — it correctly
   declines to rely on the ARBA-only "Secreted" line and builds the case from SignalP, Pfam,

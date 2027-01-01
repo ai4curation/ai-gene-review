@@ -23,15 +23,11 @@ serine-protease-like domain; PROS1 has no peptidase domain and no catalytic acti
 PANTHER PTHR24040:SF0 (VITAMIN K-DEPENDENT PROTEIN S), sister of GAS6.
 
 ### Function — APC cofactor (core)
-- Discovered as an APC cofactor with bovine protein S [PMID:6892911 "These results indicate
-  that protein S may be a cofactor for activated protein C."] (bovine; ortholog evidence).
-- Human: [PMID:20308596 "Protein S, a vitamin K–dependent plasma anticoagulant protein,
-  functions as an enhancing cofactor to activated protein C (APC) in the inactivation of
-  activated factors V (FVa) and VIII (FVIIIa)."]; D95A in EGF1 abolishes cofactor activity
+- Discovered as an APC cofactor with bovine protein S [source: PMID:6892911 "These results indicate that protein S may be a cofactor for activated protein C."] (bovine; ortholog evidence).
+- Human: [source: PMID:20308596 "Protein S, a vitamin K–dependent plasma anticoagulant protein, functions as an enhancing cofactor to activated protein C (APC) in the inactivation of activated factors V (FVa) and VIII (FVIIIa)."]; D95A in EGF1 abolishes cofactor activity
   and "purified protein S D95A was shown to have greatly reduced ability to enhance
   APC-induced cleavage of FVa Arg306" (full text available).
-- Human chimeras: [PMID:10959700 "In the FVa degradation, protein S selectively accelerates
-  the cleavage at Arg306, having no effect on the Arg506 cleavage."]; the G2 LG domain is
+- Human chimeras: [source: PMID:10959700 "In the FVa degradation, protein S selectively accelerates the cleavage at Arg306, having no effect on the Arg506 cleavage."]; the G2 LG domain is
   needed for full cofactor activity.
 - Mechanism (Reactome R-HSA-5604929): "Protein S must be membrane-bound to display this
   cofactor activity" — PROS1 is a peripheral protein on the outer leaflet of PS-exposing
@@ -41,8 +37,7 @@ PANTHER PTHR24040:SF0 (VITAMIN K-DEPENDENT PROTEIN S), sister of GAS6.
   activity of an endopeptidase"). This mirrors the F5 review's use of GO:0061133 for FVa.
 
 ### Function — TFPI cofactor (core)
-- [PMID:16488980 "The stimulatory effect of protein S on FXa inhibition by TFPI is caused by
-  a 10-fold reduction of the K(i) of the FXa/TFPI complex"]; human proteins, plasma thrombin
+- [source: PMID:16488980 "The stimulatory effect of protein S on FXa inhibition by TFPI is caused by a 10-fold reduction of the K(i) of the FXa/TFPI complex"]; human proteins, plasma thrombin
   generation. Reviewed in PMID:19661488 and PMID:22425215.
 - Reactome R-HSA-9931628/9931624 model the TFPIalpha:FV intermediate:PROS1 complex.
 - GO representation: contributes_to GO:0004867 serine-type endopeptidase inhibitor activity
@@ -52,28 +47,21 @@ PANTHER PTHR24040:SF0 (VITAMIN K-DEPENDENT PROTEIN S), sister of GAS6.
 ### APC-independent direct inhibition of FVa/FXa (disputed)
 - [PMID:8428962] and [PMID:8146182] reported direct binding to FVa and FXa and APC-independent
   inhibition; UniProt FUNCTION text is built on these two papers.
-- Hackeng & Rosing review [PMID:19661488 "Later it was shown that the anticoagulant activity
-  of purified protein S in model systems was dependent on the concentration of phospholipid
-  vesicles and was explained by low amounts of protein S multimers generated during
-  purification"] — the APC-independent activity in plasma is now explained largely by the
+- Hackeng & Rosing review [source: PMID:19661488 "Later it was shown that the anticoagulant activity of purified protein S in model systems was dependent on the concentration of phospholipid vesicles and was explained by low amounts of protein S multimers generated during purification"] — the APC-independent activity in plasma is now explained largely by the
   TFPI cofactor activity. Recorded as DISPUTED; no MF annotation proposed for it.
 - Reactome R-HSA-9669959 describes PROS1 binding/inhibiting FIXa (Chattopadhyay 2012, Plautz
   2018); not independently checked here; only the extracellular-region row rests on it.
 
 ### C4BP complex
-- [PMID:6223625 "Protein S was found to form a 1:1 complex with the higher-molecular-weight
-  form of C4b-binding protein"]; ~60-70% of plasma protein S is C4BP-bound and lacks APC
-  cofactor activity [PMID:1833851 "The complexed form of protein S has no APC cofactor
-  function."]. No informative MF term for C4BP-beta binding beyond protein binding; not
+- [source: PMID:6223625 "Protein S was found to form a 1:1 complex with the higher-molecular-weight form of C4b-binding protein"]; ~60-70% of plasma protein S is C4BP-bound and lacks APC
+  cofactor activity [source: PMID:1833851 "The complexed form of protein S has no APC cofactor function."]. No informative MF term for C4BP-beta binding beyond protein binding; not
   proposed.
 
 ### TAM-receptor ligand; apoptotic cell clearance
-- [PMID:7867073 "These ligands correspond to protein S, a protease regulator that is a potent
-  anticoagulant, and Gas6"] — ligand for Tyro3/Axl (abstract only; species of the protein
+- [source: PMID:7867073 "These ligands correspond to protein S, a protease regulator that is a potent anticoagulant, and Gas6"] — ligand for Tyro3/Axl (abstract only; species of the protein
   not stated in the abstract; UniProt curates the ligand statement on the human entry with
   ECO:0000269).
-- Human serum protein S: [PMID:12447359 "Protein S acted by binding to phosphatidylserine
-  expressed on the apoptotic cell surface."] and stimulates macrophage phagocytosis of
+- Human serum protein S: [source: PMID:12447359 "Protein S acted by binding to phosphatidylserine expressed on the apoptotic cell surface."] and stimulates macrophage phagocytosis of
   apoptotic cells; the C4BP-protein S complex inhibits this [PMID:15096498].
 - Mouse: protein S protects neurons via Tyro3-PI3K-Akt [PMID:21084607] — source of the
   GO:0051897 IEA (Ensembl Compara from mouse Q08761 IDA).

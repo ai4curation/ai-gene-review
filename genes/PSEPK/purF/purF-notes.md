@@ -1,6 +1,6 @@
 # purF curation notes
 
-- UniProt identifies Q88LD5 as Amidophosphoribosyltransferase [file:PSEPK/purF/purF-uniprot.txt "RecName: Full=Amidophosphoribosyltransferase"].
+- UniProt identifies Q88LD5 as Amidophosphoribosyltransferase [source: file:PSEPK/purF/purF-uniprot.txt "RecName: Full=Amidophosphoribosyltransferase"].
 - Retain magnesium binding and L-glutamine metabolic process as non-core: glutamine is
   the amide donor consumed by the PurF reaction, while de novo IMP biosynthesis is the
   defining pathway role.

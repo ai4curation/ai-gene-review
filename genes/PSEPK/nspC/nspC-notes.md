@@ -5,9 +5,7 @@
 The exact KT2440 record assigns NspC to the carboxyspermidine/
 carboxynorspermidine decarboxylase subfamily and gives EC 4.1.1.96. Its adjacency
 to PP_2928 matches the paired dehydrogenase/decarboxylase organization of the
-alternative pathway established in Vibrio cholerae. [PMID:19196710 "Genetic
-deletion of the V. cholerae CANSDC led to accumulation of
-carboxynorspermidine"]
+alternative pathway established in Vibrio cholerae. [source: PMID:19196710 "Genetic deletion of the V. cholerae CANSDC led to accumulation of carboxynorspermidine"]
 
 No direct KT2440 NspC assay is available. The current GO molecular-function
 annotation is only the broad carboxy-lyase parent, so a specific EC 4.1.1.96
@@ -18,18 +16,13 @@ term is proposed.
 - Replaced the NEW spermidine-process support that quoted the UniProt `DR GO`
   line (a label restating an electronic annotation) with the curated function
   statement, the PTHR43727:SF1 classification and primary genetics from other
-  bacteria: C. jejuni [PMID:22025614 "the carboxynorspermidine decarboxylase
-  orthologue is responsible for synthesizing spermidine and not
-  sym-norspermidine in vivo"] and B. thetaiotaomicron [PMID:27118128
-  "carboxyspermidine decarboxylase is essential for synthesizing spermidine in
-  B. thetaiotaomicron"].
+  bacteria: C. jejuni [source: PMID:22025614 "the carboxynorspermidine decarboxylase orthologue is responsible for synthesizing spermidine and not sym-norspermidine in vivo"] and B. thetaiotaomicron [source: PMID:27118128 "carboxyspermidine decarboxylase is essential for synthesizing spermidine in B. thetaiotaomicron"].
 - GO:0003824 catalytic activity changed from MARK_AS_OVER_ANNOTATED to
   TOO_GENERAL, matching the new Vibrio cholerae NspC (Q9KRL4) review; the term is
   true but entailed by the accepted carboxy-lyase activity.
 - The GO:0008836 diaminopimelate decarboxylase REMOVE rests on the chemistry:
   the V. vulnificus orthologue showed no activity with meso-diaminopimelate
-  [PMID:19196710 "no activity with l -arginine, l -lysine, and meso
-  -diaminopimelate"], and Q88IS0 is classified in the NspC subfamily
+  [source: PMID:19196710 "no activity with l -arginine, l -lysine, and meso -diaminopimelate"], and Q88IS0 is classified in the NspC subfamily
   PTHR43727:SF1, not the LysA subfamily SF2.
   Note how this row reaches Q88IS0, which is not the same route as in the Vibrio
   orthologue. Here it is a TreeGrafter IEA (GO_REF:0000118) grafted from
@@ -66,14 +59,9 @@ the decarboxylases).
 
 The comparative literature requires a substrate-specific reading. The B. fragilis
 and C. leptum enzymes have measured putrescine/DAP kinetics, but these are not
-measurements of this target [PMID:37437886, "These data suggest that both enzymes
-can use putrescine or DAP and thus produce carboxyspermidine or
-carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
+measurements of this target [source: PMID:37437886 "These data suggest that both enzymes can use putrescine or DAP and thus produce carboxyspermidine or carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
 reconstruction shows that related pairs can make tetramines or use agmatine;
-those functions are not transferred here [PMID:40074085, "The ASA-dependent
-pathway consisting of CASDH/CASDC homologs has diversified during evolution
-to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown
-here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
+those functions are not transferred here [source: PMID:40074085 "The ASA-dependent pathway consisting of CASDH/CASDC homologs has diversified during evolution to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
 pathway activity and isolated-enzyme turnover are distinct evidence.
 
 Refined GO:0003824 and all GO:0016831 rows to MODIFY with the already-supported
@@ -107,4 +95,4 @@ Read-only source caches were used; no downloads or source refreshes. Original an
 
 ## 2026-12-25: re-review of REMOVE actions
 
-- `GO:0008836 diaminopimelate decarboxylase activity` (IEA, TreeGrafter, PANTHER:PTN001691018) stays REMOVE. The row had a summary and two quotes and no reason, so a reason was written from evidence already recorded above. The family the source node belongs to is named for diaminopimelate decarboxylase [file:PSEPK/nspC/nspC-uniprot.txt "PANTHER; PTHR43727; DIAMINOPIMELATE DECARBOXYLASE; 1."]. The PIR rule for the NspC subfamily gives Q88IS0 the two polyamine reactions [file:PSEPK/nspC/nspC-uniprot.txt "Catalyzes the decarboxylation of carboxynorspermidine and carboxyspermidine."]. The substrate range measured for the enzyme excludes the substrate [PMID:19196710 "no activity with l -arginine, l -lysine, and meso -diaminopimelate"]. The enzyme assayed there is the V. vulnificus one [PMID:19196710 "the CANSDC orthologue from V. vulnificus was used"], so the argument is comparative, as the summary of the row already said. No action changed.
+- `GO:0008836 diaminopimelate decarboxylase activity` (IEA, TreeGrafter, PANTHER:PTN001691018) stays REMOVE. The row had a summary and two quotes and no reason, so a reason was written from evidence already recorded above. The family the source node belongs to is named for diaminopimelate decarboxylase [source: file:PSEPK/nspC/nspC-uniprot.txt "PANTHER; PTHR43727; DIAMINOPIMELATE DECARBOXYLASE; 1."]. The PIR rule for the NspC subfamily gives Q88IS0 the two polyamine reactions [source: file:PSEPK/nspC/nspC-uniprot.txt "Catalyzes the decarboxylation of carboxynorspermidine and carboxyspermidine."]. The substrate range measured for the enzyme excludes the substrate [source: PMID:19196710 "no activity with l -arginine, l -lysine, and meso -diaminopimelate"]. The enzyme assayed there is the V. vulnificus one [source: PMID:19196710 "the CANSDC orthologue from V. vulnificus was used"], so the argument is comparative, as the summary of the row already said. No action changed.

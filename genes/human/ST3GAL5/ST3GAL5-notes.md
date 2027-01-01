@@ -13,16 +13,16 @@ to make GM3, the simplest ganglioside and the precursor of the a- and b-series
 gangliosides.
 
 - RecName / EC: "Lactosylceramide alpha-2,3-sialyltransferase; EC=2.4.3.9"
-  [file:human/ST3GAL5/ST3GAL5-uniprot.txt "RecName: Full=Lactosylceramide alpha-2,3-sialyltransferase"]
-  [file:human/ST3GAL5/ST3GAL5-uniprot.txt "AltName: Full=GM3 synthase"]
+  [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "RecName: Full=Lactosylceramide alpha-2,3-sialyltransferase"]
+  [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "AltName: Full=GM3 synthase"]
 - FUNCTION: "Transfers the sialyl group (N-acetyl-alpha-neuraminyl or NeuAc) from
   CMP-NeuAc to the non-reducing terminal galactose (Gal) of glycosphingolipids
   forming gangliosides"; "Mainly involved in the biosynthesis of ganglioside GM3"
-  [file:human/ST3GAL5/ST3GAL5-uniprot.txt "Mainly"]
+  [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Mainly"]
 - Catalytic activity (Rhea RHEA:18417): beta-D-Gal-(1->4)-beta-D-Glc-(1<->1)-Cer
   (= LacCer) + CMP-N-acetyl-beta-neuraminate = ganglioside GM3 + CMP + H+; EC 2.4.3.9.
 - Belongs to glycosyltransferase 29 family (CAZy GT29; Pfam PF00777 Glyco_transf_29).
-  [file:human/ST3GAL5/ST3GAL5-uniprot.txt "Belongs to the glycosyltransferase 29 family"]
+  [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Belongs to the glycosyltransferase 29 family"]
 
 ## Enzymatic evidence (primary literature, abstract-only in cache)
 
@@ -47,8 +47,7 @@ gangliosides.
 
 The best/physiological acceptor is LacCer -> GM3 (GO:0047291). ST3GAL5 can also sialylate
 other galactose-terminating glycosphingolipids (GalCer->GM4; GA2->GM2; GA1->GM1), reported
-mainly for the N-terminally extended isoform 3 [file:human/ST3GAL5/ST3GAL5-uniprot.txt
-"but can also use"]. The GT29 alpha-2,3-sialyltransferase mechanism is shared with the
+mainly for the N-terminally extended isoform 3 [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "but can also use"]. The GT29 alpha-2,3-sialyltransferase mechanism is shared with the
 ST3GAL1-6 family; hence family-level terms (GO:0008373 sialyltransferase activity;
 GO:0003836 beta-galactoside (CMP) alpha-2,3-sialyltransferase activity, which describes the
 O-glycan Gal-1,3-GalNAc-R reaction) are correct at the family level but less precise than
@@ -57,8 +56,8 @@ the gene-specific GO:0047291 for ST3GAL5.
 ## Localization
 
 Golgi apparatus membrane; single-pass type II membrane protein.
-[file:human/ST3GAL5/ST3GAL5-uniprot.txt "Golgi apparatus membrane"]
-[file:human/ST3GAL5/ST3GAL5-uniprot.txt "Single-"] (Single-pass type II membrane protein)
+[source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Golgi apparatus membrane"]
+[source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Single-"] (Single-pass type II membrane protein)
 Topology: cytoplasmic 1-61, TM 62-82 (signal-anchor for type II membrane protein),
 lumenal 83-418. GO:0000139 (Golgi membrane) is the appropriate CC; GO:0016020 (membrane)
 is a less-informative parent (ProtInc TAS).
@@ -69,7 +68,7 @@ is a less-informative parent (ProtInc TAS).
   the precursor of a-/b-series gangliosides. UniProt IC from GO:0047291 (PMID:9822625).
 - Glycosphingolipid biosynthetic process (GO:0006688) — GM3 is a glycosphingolipid;
   ganglioside biosynthesis is a subprocess of GSL biosynthesis (Reactome TAS; PINC TAS).
-- PATHWAY: "Glycolipid biosynthesis" [file:human/ST3GAL5/ST3GAL5-uniprot.txt "Glycolipid biosynthesis"].
+- PATHWAY: "Glycolipid biosynthesis" [source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Glycolipid biosynthesis"].
 - GO:0009101 (glycoprotein biosynthetic process) — IBA/InterPro/IEA. This is a
   family-level over-annotation: ST3GAL5's physiological substrates are glycosphingolipids
   (LacCer), NOT glycoproteins. The GT29 family includes protein sialyltransferases, so the
@@ -83,7 +82,7 @@ synthase deficiency / ST3GAL5-CDG / Amish infantile epilepsy syndrome. Autosomal
 recessive; infantile-onset severe refractory seizures, failure to thrive, psychomotor
 delay/developmental stagnation, cortical blindness, sometimes deafness, and patchy
 skin hypo-/hyperpigmentation. Caused by loss-of-function ST3GAL5 variants.
-[file:human/ST3GAL5/ST3GAL5-uniprot.txt "Salt and pepper developmental regression syndrome"]
+[source: file:human/ST3GAL5/ST3GAL5-uniprot.txt "Salt and pepper developmental regression syndrome"]
 [PMID:15502825] Simpson et al. Nat Genet 2004: "Infantile-onset symptomatic epilepsy
 syndrome caused by a homozygous loss-of-function mutation of GM3 synthase."
 

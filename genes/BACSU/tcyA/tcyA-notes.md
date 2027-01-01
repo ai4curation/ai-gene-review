@@ -23,15 +23,15 @@ cd13711). This review covers TcyA on its own terms. No ProtNLM2 output was consu
 ### What is experimentally established in B. subtilis
 
 - L-cystine uptake, genetic evidence
-  [PMID:15262924 "This indicates that YckK was involved in the residual l -cystine transport observed in a Δ yhcL Δ ytmJKLMN mutant."].
+  [source: PMID:15262924 "This indicates that YckK was involved in the residual l -cystine transport observed in a Δ yhcL Δ ytmJKLMN mutant."].
   Growth on L-cystine was abolished in the triple mutant. A transposon insertion in tcyA
   was isolated as a selenocystine-resistant mutant.
 - TcyABC is the low-affinity system
-  [PMID:15262924 "several elements strongly suggest that TcyABC is a lower-affinity l -cystine transporter"],
+  [source: PMID:15262924 "several elements strongly suggest that TcyABC is a lower-affinity l -cystine transporter"],
   and tcyA is weakly expressed under all sulfur conditions tested.
 - Probable minor role in S-methylcysteine import (multi-mutant growth data, PMID:15262924).
 - Diaminopimelate import by the TcyABC system
-  [PMID:29995990 "The results suggest that TcyABC and TcyP are the two major DAP uptake systems"].
+  [source: PMID:29995990 "The results suggest that TcyABC and TcyP are the two major DAP uptake systems"].
   This is system-level evidence from suppression of aspB-mutant lysis, and the cached
   text does not say which tcy gene was deleted. It is recorded here and in the
   description, but not as a GO annotation.

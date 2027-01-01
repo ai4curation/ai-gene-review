@@ -10,10 +10,10 @@ protein disulfide isomerase, PDI). The alpha subunits provide the catalytic and 
 binding activity; P4HB is a structural subunit that also retains the tetramer in the ER lumen via
 its KDEL signal.
 
-- [file:human/P4HA1/P4HA1-uniprot.txt "Catalyzes the post-translational formation of 4-hydroxyproline in -Xaa-Pro-Gly- sequences in collagens and other proteins."]
-- [file:human/P4HA1/P4HA1-uniprot.txt "Heterotetramer of two alpha-1 chains and two beta chains (P4HB)(the beta chain is the multi-functional PDI), where P4HB plays the role of a structural subunit; this tetramer catalyzes the formation of 4-hydroxyproline in collagen."]
-- [PMID:2543975 "Prolyl 4-hydroxylase ... an alpha 2 beta 2 tetramer, catalyzes the formation of 4-hydroxyproline in collagens by the hydroxylation of proline residues in peptide linkages."]
-- [PMID:9211872 "Prolyl 4-hydroxylase (proline hydroxylase, EC 1.14.11.2) catalyzes the formation of 4-hydroxyproline in collagens. The vertebrate enzyme is an alpha2beta2 tetramer, the beta subunit of which is identical to protein disulfide-isomerase (PDI, EC 5.3.4.1)."]
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "Catalyzes the post-translational formation of 4-hydroxyproline in -Xaa-Pro-Gly- sequences in collagens and other proteins."]
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "Heterotetramer of two alpha-1 chains and two beta chains (P4HB)(the beta chain is the multi-functional PDI), where P4HB plays the role of a structural subunit; this tetramer catalyzes the formation of 4-hydroxyproline in collagen."]
+- [source: PMID:2543975 "Prolyl 4-hydroxylase ... an alpha 2 beta 2 tetramer, catalyzes the formation of 4-hydroxyproline in collagens by the hydroxylation of proline residues in peptide linkages."]
+- [source: PMID:9211872 "Prolyl 4-hydroxylase (proline hydroxylase, EC 1.14.11.2) catalyzes the formation of 4-hydroxyproline in collagens. The vertebrate enzyme is an alpha2beta2 tetramer, the beta subunit of which is identical to protein disulfide-isomerase (PDI, EC 5.3.4.1)."]
 
 ## Catalytic mechanism / cofactors
 
@@ -21,9 +21,9 @@ It is a Fe(II)- and 2-oxoglutarate-dependent dioxygenase. Catalysis requires mol
 2-oxoglutarate decarboxylated to succinate + CO2, and requires ascorbate (vitamin C) to keep the
 iron reduced.
 
-- [file:human/P4HA1/P4HA1-uniprot.txt "Reaction=L-prolyl-[collagen] + 2-oxoglutarate + O2 = trans-4-hydroxy-L-prolyl-[collagen] + succinate + CO2"]
-- [file:human/P4HA1/P4HA1-uniprot.txt "Name=Fe(2+); Xref=ChEBI:CHEBI:29033"] and Note "Binds 1 Fe(2+) ion per subunit."
-- [file:human/P4HA1/P4HA1-uniprot.txt "Name=L-ascorbate; Xref=ChEBI:CHEBI:38290"]
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "Reaction=L-prolyl-[collagen] + 2-oxoglutarate + O2 = trans-4-hydroxy-L-prolyl-[collagen] + succinate + CO2"]
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "Name=Fe(2+); Xref=ChEBI:CHEBI:29033"] and Note "Binds 1 Fe(2+) ion per subunit."
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "Name=L-ascorbate; Xref=ChEBI:CHEBI:38290"]
 - Fe2OG dioxygenase domain 411-519; Fe-binding residues 429, 431, 500; 2-OG binding 510.
 - KW includes Dioxygenase, Oxidoreductase, Iron, Metal-binding, Vitamin C — supports GO:0005506
   iron ion binding, GO:0031418 L-ascorbic acid binding, GO:0016705 oxidoreductase (paired donors, O2).
@@ -32,16 +32,16 @@ iron reduced.
 
 ER lumen. The alpha subunit lacks a KDEL/retention signal; ER retention of the tetramer is conferred
 by P4HB.
-- [file:human/P4HA1/P4HA1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
-- [PMID:2543975 "The alpha-subunit does not have this C-terminal sequence, and thus one function of the beta-subunit in the prolyl 4-hydroxylase tetramer appears to be to retain the enzyme within this cell organelle."]
+- [source: file:human/P4HA1/P4HA1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen."]
+- [source: PMID:2543975 "The alpha-subunit does not have this C-terminal sequence, and thus one function of the beta-subunit in the prolyl 4-hydroxylase tetramer appears to be to retain the enzyme within this cell organelle."]
 
 ## Structure / domains / dimerization
 
 - Peptide-substrate-binding domain (PSB) is a TPR domain with functional aromatic (Tyr) residues
   (Y210, Y213, Y247 mutagenesis strongly reduces substrate affinity); TPR repeat 205-238.
 - N domain (1-143) mediates alpha-alpha dimerization via an antiparallel coiled-coil four-helix bundle.
-- [PMID:24207127 "The α subunit contains an N domain (1-143), a peptide-substrate-binding-domain (PSB, 144-244) and a catalytic domain (245-517)."]
-- [PMID:24207127 "It is shown that the N domain has an important role in the assembly of the C-P4H tetramer, by forming an extended four-helix bundle that includes an antiparallel coiled-coil dimerization motif between the two α subunits."]
+- [source: PMID:24207127 "The α subunit contains an N domain (1-143), a peptide-substrate-binding-domain (PSB, 144-244) and a catalytic domain (245-517)."]
+- [source: PMID:24207127 "It is shown that the N domain has an important role in the assembly of the C-P4H tetramer, by forming an extended four-helix bundle that includes an antiparallel coiled-coil dimerization motif between the two α subunits."]
 - This dimerization underlies the GO:0042802 "identical protein binding" annotation (IPI vs P13674,
   PMID:24207127) — i.e., alpha-alpha homodimerization within the tetramer. Functionally meaningful,
   but subsidiary to the catalytic core function (KEEP_AS_NON_CORE).
@@ -51,8 +51,8 @@ by P4HB.
 Two enzyme isotypes exist: type I (P4HA1/alphaI) and type II (P4HA2/alphaII). They do NOT form mixed
 alphaI-alphaII-beta2 tetramers. P4HA1 also undergoes alternative splicing (3 isoforms; mutually
 exclusive exons VSP_004504, plus VSP_044578 in isoform 3).
-- [PMID:9211872 "The results of coexpression in insect cells argued strongly against the formation of a mixed alpha(I)alpha(II)beta2 tetramer."]
-- [PMID:2543975 "mutually exclusive alternative splicing of primary transcripts of one gene."]
+- [source: PMID:9211872 "The results of coexpression in insect cells argued strongly against the formation of a mixed alpha(I)alpha(II)beta2 tetramer."]
+- [source: PMID:2543975 "mutually exclusive alternative splicing of primary transcripts of one gene."]
 
 ## Biological process
 
@@ -104,20 +104,20 @@ several cancers. No such BP annotations are present in this GOA; if added they s
 - P4HA1 acts as a downstream effector in a fibro-inflammatory remodeling cascade: an
   IL-10/JAK2/STAT3/HIF1alpha/TMEM45A/P4HA1 signaling axis was elucidated in SLE-associated
   pleural remodeling; P4HA1 knockdown blocks IL-10-induced increases in collagen-I, fibronectin
-  and alpha-SMA. [PMID:39563376 "the IL-10/JAK2/STAT3/HIF1α/TMEM45A/P4HA1 signaling axis was elucidated to mediate pleural remodeling and thickening"]
+  and alpha-SMA. [source: PMID:39563376 "the IL-10/JAK2/STAT3/HIF1α/TMEM45A/P4HA1 signaling axis was elucidated to mediate pleural remodeling and thickening"]
 - Metabolic α-ketoglutarate supply (from CAF-derived lactate) increases P4HA1-dependent collagen
   4-hydroxylation, driving a collagen→DDR1 loop in prostate cancer metastasis (already in review as
   PMID:38907027 / Ippolito 2024). Falcon corroborates 2-oxoglutarate availability as a functional
   lever on enzymatic output.
 - P4HA1 is overexpressed in esophageal squamous cell carcinoma (~68.7% of cases by IHC, negative in
   adjacent tissue) and is an independent prognostic factor (OS/PFS). Cancer biomarker context, non-core.
-  [PMID:38134053 "P4HA1 was highly expressed in esophageal squamous cell carcinoma (68.7%), while it was negatively expressed in paracancerous tissues"]
+  [source: PMID:38134053 "P4HA1 was highly expressed in esophageal squamous cell carcinoma (68.7%), while it was negatively expressed in paracancerous tissues"]
 - Family-level (all three C-P4HA alpha subunits, P4HA1/2/3) prognostic analysis in HNSCC: higher combined
   expression of the three is a superior prognostic indicator, and the deleterious effect is antagonized by
-  LLGL2 via occludin. [PMID:39394821 "a higher expression of all three C-P4HAs ... is a superior prognostic indicator"]
+  LLGL2 via occludin. [source: PMID:39394821 "a higher expression of all three C-P4HAs ... is a superior prognostic indicator"]
 - Yang 2024 is a dedicated P4HA1-focused review mapping its roles across fibrosis-related diseases and
   cancers, hypoxia/HIF-linked induction, ECM remodeling, and targeting strategies (siRNA, small-molecule
-  P4H inhibitors). [PMID:39568592 "P4HA1 ... the synthesis and secretion of collagen are related to the sustained activation of P4HA1"]
+  P4H inhibitors). [source: PMID:39568592 "P4HA1 ... the synthesis and secretion of collagen are related to the sustained activation of P4HA1"]
 - Falcon reiterates non-collagen/collagen-like substrates beyond fibrillar procollagen (MBL — already in
   review as PMID:35368589; plus reported X-Pro-Gly substrates such as AGO2 Pro700, elastins, prion protein,
   conotoxins per the Mezentsev 2024 lung-cancer biomarker review). The AGO2/elastin/conotoxin claims are

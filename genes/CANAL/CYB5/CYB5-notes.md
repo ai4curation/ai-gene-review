@@ -9,7 +9,7 @@
   low ergosterol and increased azole/terbinafine sensitivity, supporting the
   CGD `IMP` `GO:0006696 ergosterol biosynthetic process` and `GO:0009055
   electron transfer activity` rows rather than a pleiotropic membrane effect
-  [PMID:15328107, "low ergosterol levels"].
+  [source: PMID:15328107 "low ergosterol levels"].
 - The root CGD `GO:0005575` ND row remains a true gap. UniProt and PAINT both
   infer that CYB5 is at the endoplasmic reticulum membrane, but I did not find a
   C. albicans CYB5 paper with direct localization or topology data.
@@ -34,12 +34,10 @@ bilayer or forms a hairpin, because the flanking charges are weak and nearly bal
 decides it on segment length instead, using a scale-free boundary criterion rather than a
 Kyte-Doolittle threshold: the anchor is 18 uncharged, non-polar residues, which spans once and
 cannot form a hairpin
-[file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "The C-terminal segment is an
-18-residue anchor long enough to span the bilayer once, with no capacity for a hairpin"]. It also
+[source: file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "The C-terminal segment is an 18-residue anchor long enough to span the bilayer once, with no capacity for a hairpin"]. It also
 takes the charge argument off the table properly: the family-specific Borgese tail-charge rule is
 real in mammalian cytochrome b5 but inverts in fungi
-[file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "The family-specific Borgese
-charge rule is real in mammals and inverts in fungi"], so the local form of the positive-inside
+[source: file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "The family-specific Borgese charge rule is real in mammals and inverts in fungi"], so the local form of the positive-inside
 rule points the wrong way here.
 
 **Compartment.** Still unmeasured, but now with an account of why nothing available settles it.
@@ -53,8 +51,7 @@ rule points the wrong way here.
   accepted ND row.
 - The co-localisation argument does not close: none of the ten proteins of the sterol
   electron-transfer module has an experimental ER annotation in this organism
-  [file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "functional genetics also
-  fails to close: none of the ten proteins in the sterol electron-transfer"].
+  [source: file:CANAL/CYB5/CYB5-hypotheses/kgap-cyb5-topology/openscientist.md "functional genetics also fails to close: none of the ten proteins in the sterol electron-transfer"].
 
 **The correction that matters for curation.** PANTHER subfamily membership, S. cerevisiae orthology
 and sequence analysis are not three independent lines of support for the ER membrane term; they are

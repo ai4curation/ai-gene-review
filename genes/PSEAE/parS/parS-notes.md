@@ -19,20 +19,11 @@ call). No deep-research provider was used.
 ### Literature
 
 - Fernandez et al. 2010 (PMID:20547815; abstract only; the PubMed MCP returns
-  no full text for PMC2916309): [PMID:20547815 "Here we describe the
-  identification and characterization of a novel P. aeruginosa two-component
-  regulator affecting polymyxin-adaptive resistance, ParR-ParS
-  (PA1799-PA1798)."] [PMID:20547815 "This system was required for activation
-  of the arnBCADTEF LPS modification operon in the presence of subinhibitory
-  concentrations of polymyxin, colistin, or the bovine peptide indolicidin"].
+  no full text for PMC2916309): [source: PMID:20547815 "Here we describe the identification and characterization of a novel P. aeruginosa two-component regulator affecting polymyxin-adaptive resistance, ParR-ParS (PA1799-PA1798)."] [source: PMID:20547815 "This system was required for activation of the arnBCADTEF LPS modification operon in the presence of subinhibitory concentrations of polymyxin, colistin, or the bovine peptide indolicidin"].
   The abstract reports genetics and phenotypes, not a kinase or phosphotransfer
   assay.
-- Wang et al. 2013 (PMID:24034668; full text cached): [PMID:24034668 "As is
-  typical of TCST systems, the ParS/ParR system consists of a membrane-bound
-  histidine sensor kinase (ParS) and a cytoplasmic response regulator
-  (ParR)."] parS and parR mutants change the transcriptome in the same way:
-  [PMID:24034668 "As shown in Figure 2, mutations in parS or parR caused
-  similar changes in the PAO1 transcriptome at the mid log phase."]
+- Wang et al. 2013 (PMID:24034668; full text cached): [source: PMID:24034668 "As is typical of TCST systems, the ParS/ParR system consists of a membrane-bound histidine sensor kinase (ParS) and a cytoplasmic response regulator (ParR)."] parS and parR mutants change the transcriptome in the same way:
+  [source: PMID:24034668 "As shown in Figure 2, mutations in parS or parR caused similar changes in the PAO1 transcriptome at the mid log phase."]
 
 ### Clade check (cached PAINT IBD/leaf GAF; QuickGO 2026-11-05)
 

@@ -5,13 +5,9 @@
 Fetched with `just fetch-gene PSEAE phuR`. No deep-research provider file was generated.
 
 The strongest row on the entry is the GO:0015232 IMP, because it comes with the control that makes
-a phenotype attributable: [PMID:10658665 "Mutant strains with deletions in phuR and phuSTUV showed
-greatly reduced growth with either haem or haemoglobin as the only iron source: the defects were
-complemented by plasmids harbouring the phuR or the phuSTUV genes, respectively."] Localisation is
-direct too: [PMID:10658665 "Both the PhuR and HasR proteins were detected in the outer-membrane
-fraction of P. aeruginosa grown in low-iron media."] And the iron-response row is backed by
-[PMID:10658665 "Expression of phuR and phuSTUVW from mapped transcriptional-start sites occurred
-under iron-restricted growth conditions and was directly controlled by the Fur protein."]
+a phenotype attributable: [source: PMID:10658665 "Mutant strains with deletions in phuR and phuSTUV showed greatly reduced growth with either haem or haemoglobin as the only iron source: the defects were complemented by plasmids harbouring the phuR or the phuSTUV genes, respectively."] Localisation is
+direct too: [source: PMID:10658665 "Both the PhuR and HasR proteins were detected in the outer-membrane fraction of P. aeruginosa grown in low-iron media."] And the iron-response row is backed by
+[source: PMID:10658665 "Expression of phuR and phuSTUVW from mapped transcriptional-start sites occurred under iron-restricted growth conditions and was directly controlled by the Fur protein."]
 
 ### Same siderophore finding as hasR
 

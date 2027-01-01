@@ -9,15 +9,11 @@ used. Cached: PMID:22844393 (full text read), PMID:8843437 and PMID:16803594 (ab
 ### Literature
 
 - PMID:8843437 (Hamood et al. 1996): ptxR found as a gene raising exotoxin A production;
-  [PMID:8843437 "The deduced amino acid sequence of PtxR is homologous to that of several members
-  of the LysR family of transcriptional activators."]; ptxR mutants have less exotoxin A
-  activity; [PMID:8843437 "ptxR increases toxA and regA transcription"].
+  [source: PMID:8843437 "The deduced amino acid sequence of PtxR is homologous to that of several members of the LysR family of transcriptional activators."]; ptxR mutants have less exotoxin A
+  activity; [source: PMID:8843437 "ptxR increases toxA and regA transcription"].
 - PMID:22844393 (Daddaoua et al. 2012, full text): DNaseI footprint and ITC of PtxR on PtoxA
-  (palindrome CGCCGCCGCG overlapping -35) and Pkgu/Pgad; [PMID:22844393 "In this study we
-  confirmed that in a ΔptxR background, expression of toxA is almost three-fold lower than in the
-  parental strain, an observation which confirms the positive role of PtxR."]; PtxS binds PtxR.
-- PMID:16803594 (Carty et al. 2006): [PMID:16803594 "Mutation of ptxR in PAO1 increased pyocyanin
-  production."]; PtxR reduces phzA1-G1 and pqsABCDE expression; ptxR mutation lowers lasB.
+  (palindrome CGCCGCCGCG overlapping -35) and Pkgu/Pgad; [source: PMID:22844393 "In this study we confirmed that in a ΔptxR background, expression of toxA is almost three-fold lower than in the parental strain, an observation which confirms the positive role of PtxR."]; PtxS binds PtxR.
+- PMID:16803594 (Carty et al. 2006): [source: PMID:16803594 "Mutation of ptxR in PAO1 increased pyocyanin production."]; PtxR reduces phzA1-G1 and pqsABCDE expression; ptxR mutation lowers lasB.
 
 ### Annotation decisions
 

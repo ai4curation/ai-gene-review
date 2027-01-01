@@ -20,7 +20,7 @@
   GO:0007204 in the current GO, so these are MODIFY to the transport term.
 - `calcium channel inhibitor activity` and `negative regulation of calcium-mediated signaling` ISO
   rows come from human ITPR1 IDA rows on PMID:16793548, a paper on IRBIT (AHCYL1) inhibiting the
-  IP3R ["IRBIT suppresses the activation of IP3R by competing with IP3"]. The inhibitor is IRBIT,
+  IP3R [source: PMID:16793548 "IRBIT suppresses the activation of IP3R by competing with IP3"]. The inhibitor is IRBIT,
   not ITPR1, so the human source rows look mis-attributed; removed here and flagged for an expert.
 - `phosphatidylinositol binding` IBA/ISO/ISS: IP3 is a soluble inositol phosphate, not a
   phosphatidylinositol; MODIFY to inositol 1,4,5 trisphosphate binding.

@@ -1,7 +1,7 @@
 # NaBBL_candidate_FOX1_4 Notes
 
-- The full preprint identifies **BBLa/NicGS** as the BBL-family enzyme responsible for stereoselective late-pathway oxidation in nicotine synthesis, so FOX1_4 remains a substantive BBL-like candidate rather than a generic flavoprotein bystander. [file:projects/NICOTINE_BIOSYNTHESIS/biorxiv-nicotine-glucosylation-notes.md "BBLa = NicGS, an (S)-nicotine glucoside synthase that drives pathway stereoselectivity"; "A622 and BBL should be treated as core late-pathway enzymes with direct mechanistic support, not as loose historical candidates."]
-- The paper sharpens the biological role of the family but does not settle which current NICAT BBL paralog corresponds to the tobacco NicGS enzyme. [file:projects/NICOTINE_BIOSYNTHESIS/biorxiv-nicotine-glucosylation-notes.md "For the NICAT project, this paper is therefore strongest for pathway-role assignment and weakest for exact paralog/accession resolution."]
+- The full preprint identifies **BBLa/NicGS** as the BBL-family enzyme responsible for stereoselective late-pathway oxidation in nicotine synthesis, so FOX1_4 remains a substantive BBL-like candidate rather than a generic flavoprotein bystander. [source: file:projects/NICOTINE_BIOSYNTHESIS/biorxiv-nicotine-glucosylation-notes.md "BBLa = NicGS, an (S)-nicotine glucoside synthase that drives pathway stereoselectivity"] [source: file:projects/NICOTINE_BIOSYNTHESIS/biorxiv-nicotine-glucosylation-notes.md "A622 and BBL should be treated as core late-pathway enzymes with direct mechanistic support, not as loose historical candidates."]
+- The paper sharpens the biological role of the family but does not settle which current NICAT BBL paralog corresponds to the tobacco NicGS enzyme. [source: file:projects/NICOTINE_BIOSYNTHESIS/biorxiv-nicotine-glucosylation-notes.md "For the NICAT project, this paper is therefore strongest for pathway-role assignment and weakest for exact paralog/accession resolution."]
 
 ## Re-review 2026-12-22 (second look, no history record existed)
 
@@ -14,13 +14,10 @@
   38.3-42.2% identity to all of them, and its nearest characterised relative is
   49.4% to AtBBE-like 22 (Q9SUC6); nearest overall is FOX2_4 at 59.4%. The method reproduces the 92.8% NtBBLa/NtBBLb figure published in
   PMID:42151135, so the numbers are on the same scale as the paper's.
-  [file:NICAT/NaBBL2_candidate_FOX1_2/NaBBL2_candidate_FOX1_2-bioinformatics/RESULTS.md
-  "None of the five reviewed accessions is an ortholog of a characterised
-  nicotine-pathway BBL."]
+  [source: file:NICAT/NaBBL2_candidate_FOX1_2/NaBBL2_candidate_FOX1_2-bioinformatics/RESULTS.md "None of the five reviewed accessions is an ortholog of a characterised nicotine-pathway BBL."]
 - The *N. attenuata* orthologs of the nicotine BBLs are A0A1J6IV92 (A4A49_00769,
   93.1% to NtBBLa) and A0A1J6IW50 (FOX1_1, 88.7%), neither of which is reviewed here.
-  [file:NICAT/NaBBL2_candidate_FOX1_2/NaBBL2_candidate_FOX1_2-bioinformatics/RESULTS.md
-  "the *N. attenuata* orthologs of the characterised nicotine BBLs are **A0A1J6IV92**"]
+  [source: file:NICAT/NaBBL2_candidate_FOX1_2/NaBBL2_candidate_FOX1_2-bioinformatics/RESULTS.md "the *N. attenuata* orthologs of the characterised nicotine BBLs are **A0A1J6IV92**"]
 - Consequences recorded in the review: `GO:0042179` nicotine biosynthetic process is
   REMOVEd with a `WRONG_GENE_PRODUCT` query to UniProt against the ARBA/UniPathway
   propagation; `GO:0005773` vacuole becomes MARK_AS_OVER_ANNOTATED, because the

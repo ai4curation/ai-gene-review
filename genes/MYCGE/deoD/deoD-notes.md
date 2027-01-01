@@ -22,13 +22,9 @@ Cached for this review: PMID:24068428, PMID:3038846 (abstract-only).
 ## Biology
 
 - DeoD-type (hexameric, E. coli DeoD-like) PNP accepts 6-oxo and 6-amino purine
-  (deoxy)ribonucleosides. The mycoplasma ortholog: [PMID:24068428 "Efficient phosphorolysis of
-  natural 6-oxopurine and 6-aminopurine nucleosides was observed, with adenosine the preferred
-  natural substrate"].
+  (deoxy)ribonucleosides. The mycoplasma ortholog: [source: PMID:24068428 "Efficient phosphorolysis of natural 6-oxopurine and 6-aminopurine nucleosides was observed, with adenosine the preferred natural substrate"].
 - Mycoplasmas lack de novo purine synthesis; PNP feeds purine bases to APRT/HGPRT and can run in the
-  synthetic direction [PMID:3038846 "All of these organisms had purine-nucleoside phosphorylase activity
-  (EC 2.4.2.1) in the synthetic direction using ribose-1-phosphate (R-1-P) or deoxyribose-1-phosphate
-  (dR-1-P)"] (other mollicutes, not M. genitalium).
+  synthetic direction [source: PMID:3038846 "All of these organisms had purine-nucleoside phosphorylase activity (EC 2.4.2.1) in the synthetic direction using ribose-1-phosphate (R-1-P) or deoxyribose-1-phosphate (dR-1-P)"] (other mollicutes, not M. genitalium).
 - Essentiality: UniProt records "Probably essential, it was not disrupted in a global transposon
   mutagenesis study" (Glass 2006). Karr et al. 2012 nevertheless measured the growth of a deoD
   disruption strain (Figure 7A), so deoD is dispensable under their conditions. The UniProt
@@ -46,8 +42,7 @@ Cached for this review: PMID:24068428, PMID:3038846 (abstract-only).
 
 ## Whole-cell model (Karr et al. 2012, PMID:22817898)
 
-[PMID:22817898 "In a similar case, DeoD catalyzes the conversion of deoxyadenosine to adenine and
-D-ribose-1-phosphate; these products can also be produced by the pdp gene product from deoxyuridine."]
+[source: PMID:22817898 "In a similar case, DeoD catalyzes the conversion of deoxyadenosine to adenine and D-ribose-1-phosphate; these products can also be produced by the pdp gene product from deoxyuridine."]
 
 - The deoD disruption strain grew at a rate different from the model's prediction; the authors
   reconciled this by fitting a Pdp (MG051) kcat range. That is a parameter fit (computational

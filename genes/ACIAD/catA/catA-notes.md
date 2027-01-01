@@ -11,18 +11,12 @@
 
 ## Evidence summary
 
-- Structural gene for catechol 1,2-dioxygenase I [PMID:3170486 "catA, the structural
-  gene for catechol 1,2-dioxygenase I, was determined"].
+- Structural gene for catechol 1,2-dioxygenase I [source: PMID:3170486 "catA, the structural gene for catechol 1,2-dioxygenase I, was determined"].
 - Crystal structure of the ADP1 enzyme, alone and with catechol or 4-methylcatechol
-  [PMID:10801478 "The crystal structure of 1,2-CTD from Acinetobacter sp. ADP1 (Ac
-  1,2-CTD) was solved by single isomorphous replacement and refined to 2.0 A
-  resolution."]; homodimer with one non-heme Fe(III) per subunit [PMID:10801478
-  "a homodimer with one catalytic non-heme ferric ion per monomer"].
+  [source: PMID:10801478 "The crystal structure of 1,2-CTD from Acinetobacter sp. ADP1 (Ac 1,2-CTD) was solved by single isomorphous replacement and refined to 2.0 A resolution."]; homodimer with one non-heme Fe(III) per subunit [source: PMID:10801478 "a homodimer with one catalytic non-heme ferric ion per monomer"].
 - Conserved His/Tyr Fe(III) ligands shared with protocatechuate 3,4-dioxygenase
-  [PMID:3170486 "conserved histidyl and tyrosyl residues that are probably involved in
-  the ligation of ferric ion in their active sites"].
-- Regulation: CatM binds upstream of catA [PMID:7592340 "Gel mobility shift assays
-  indicated that CatM also binds to a region upstream of catA."].
+  [source: PMID:3170486 "conserved histidyl and tyrosyl residues that are probably involved in the ligation of ferric ion in their active sites"].
+- Regulation: CatM binds upstream of catA [source: PMID:7592340 "Gel mobility shift assays indicated that CatM also binds to a region upstream of catA."].
 - Family: NCBIfam TIGR02439 (proteobacterial catechol 1,2-dioxygenase), PANTHER
   PTHR33711:SF7.
 

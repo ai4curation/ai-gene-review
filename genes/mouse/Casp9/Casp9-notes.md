@@ -49,7 +49,7 @@ human CASP9 review, and the project apoptosis-module decisions.
 
 - GOA refresh (`just fetch-gene mouse Casp9`): no new annotations; all 86 unique
   GOA term/reference rows covered, no stale rows.
-- PANTHER: Casp9 is in PTHR47901 (SF8) [file:mouse/Casp9/Casp9-uniprot.txt "PTHR47901; CASPASE RECRUITMENT DOMAIN-CONTAINING PROTEIN 18"],
+- PANTHER: Casp9 is in PTHR47901 (SF8) [source: file:mouse/Casp9/Casp9-uniprot.txt "PTHR47901; CASPASE RECRUITMENT DOMAIN-CONTAINING PROTEIN 18"],
   not PTHR48169 (the Casp8/CASP10 DED family).
 - Compared against `genes/human/CASP9` (COMPLETE), `genes/mouse/Casp8`,
   `genes/human/CASP8`, `genes/mouse/Casp3`, `genes/DROME/Dronc`, `genes/worm/ced-3`.

@@ -10,7 +10,7 @@
 ## Decisions
 
 - Kinetochore rows and SAC signaling rows: ACCEPT. These are the core activity.
-  [PMID:17182852 "Depletion of Mad2 by RNAi from S2 cells shows that it is essential to prevent mitotic exit after spindle damage"]
+  [source: PMID:17182852 "Depletion of Mad2 by RNAi from S2 cells shows that it is essential to prevent mitotic exit after spindle damage"]
 - GO:0090266 (regulation of the SAC), GO:0007346 and the IEA GO:1901991 rows: MODIFY to GO:0007094.
   Mad2 is a component of the checkpoint signal, not a regulator of it, and GO:0007094 is a
   descendant of the two broader terms.
@@ -22,7 +22,7 @@
   tool to induce CIN.
 - GO:0048133 male GSC asymmetric division (PMID:26714316): MARK_AS_OVER_ANNOTATED. The only
   evidence is overexpression rescue of the Mtor mutant.
-  [PMID:26714316 "Expression of Mad2 and Mps1 of the SAC complex effectively rescued the GSC loss phenotype associated with loss of Mtor function."]
+  [source: PMID:26714316 "Expression of Mad2 and Mps1 of the SAC complex effectively rescued the GSC loss phenotype associated with loss of Mtor function."]
 - Protein binding (Mtor co-IP): REMOVE, per the protein-binding policy.
 - Peripheral locations (nucleus, nucleoplasm, NE, cytoplasm, spindle, pole, K-fibre, spindle
   matrix): KEEP_AS_NON_CORE.

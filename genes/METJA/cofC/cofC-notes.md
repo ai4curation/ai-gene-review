@@ -15,37 +15,22 @@ PMID:30952857 (full text), PMID:31469543 (abstract only), PMID:35038903
 ## Biology
 
 - MJ0887 was identified bioinformatically and shown to make LPPG from
-  2-phospho-L-lactate (LP) and GTP [PMID:18260642 "the purified protein was
-  found to catalyze the formation of lactyl-2-diphospho-5'-guanosine from LP
-  and GTP"]. Kinetics: Vmax 3 umol/min/mg, Km(GTP) 56 uM, Km(LP) 36 uM
+  2-phospho-L-lactate (LP) and GTP [source: PMID:18260642 "the purified protein was found to catalyze the formation of lactyl-2-diphospho-5'-guanosine from LP and GTP"]. Kinetics: Vmax 3 umol/min/mg, Km(GTP) 56 uM, Km(LP) 36 uM
   [PMID:18260642]. Named CofC for the third step of F420 biosynthesis
-  [PMID:18260642 "The MJ0887 gene product has been designated CofC to indicate
-  its involvement in the third step of coenzyme F 420 biosynthesis."].
+  [source: PMID:18260642 "The MJ0887 gene product has been designated CofC to indicate its involvement in the third step of coenzyme F 420 biosynthesis."].
 - UniProt (curated, ECO:0000269 PubMed:18260642): homodimer; also uses ATP,
   dGTP, ITP more weakly; no lactate kinase activity; thermostable.
 - Bashiri et al. 2019 (Nat Commun) assayed Mj-CofC coupled to Mtb-FbiA (a
   non-cognate CofD) and saw no product from 2-PL, but did see dehydro-F420-0
-  from PEP [PMID:30952857 "We then tested whether Mtb-FbiA and CofC from
-  Methanocaldococcus jannaschii (Mj-CofC) could catalyze F420-0 formation under
-  the same conditions, which again yielded no product"; "both Mtb-FbiD and CofC
-  from Methanocaldococcus jannaschii (Mj-CofC) enzymes use PEP to produce
-  dehydro-F420-0"]. They attributed the earlier 2-PL result to PEP/pyruvate
-  kinase in the Grochowski assay [PMID:30952857 "this discrepancy is most likely
-  due to the supplementation of the coupled CofC/CofD reaction in these studies
-  with pyruvate kinase and 2 mM PEP"].
+  from PEP [source: PMID:30952857 "We then tested whether Mtb-FbiA and CofC from Methanocaldococcus jannaschii (Mj-CofC) could catalyze F420-0 formation under the same conditions, which again yielded no product"] [source: PMID:30952857 "both Mtb-FbiD and CofC from Methanocaldococcus jannaschii (Mj-CofC) enzymes use PEP to produce dehydro-F420-0"]. They attributed the earlier 2-PL result to PEP/pyruvate
+  kinase in the Grochowski assay [source: PMID:30952857 "this discrepancy is most likely due to the supplementation of the coupled CofC/CofD reaction in these studies with pyruvate kinase and 2 mM PEP"].
 - Braga et al. 2019 (Lackner lab) found a CofC specificity switch to
-  3-phospho-D-glycerate in Paraburkholderia [PMID:31469543 "a specificity
-  switch in the guanylyltransferase CofC reprogrammed the pathway to start from
-  3-phospho-d-glycerate"]; per Hasan 2022 that study also found 2-PL to be the
+  3-phospho-D-glycerate in Paraburkholderia [source: PMID:31469543 "a specificity switch in the guanylyltransferase CofC reprogrammed the pathway to start from 3-phospho-d-glycerate"]; per Hasan 2022 that study also found 2-PL to be the
   best substrate of Mj-CofC (Braga full text not cached; claim taken from
   Hasan 2022).
 - Hasan et al. 2022 (mBio) resolved the conflict: CofD/FbiA partner choice
   controls which CofC product is captured; Mtb-FbiA only takes EPPG, so the
-  Bashiri assay missed 2-PL activation [PMID:35038903 "Since Mjan-CofC can
-  accept PEP as a minor substrate when combined with its cognate CofD (22), the
-  assay resulted exclusively in DF420-formation when combined with FbiA, thus
-  erroneously suggesting that 2-PL was not accepted by CofC."; "reestablished
-  2-PL as the most likely starting point of F420 biosynthesis in archaea"].
+  Bashiri assay missed 2-PL activation [source: PMID:35038903 "Since Mjan-CofC can accept PEP as a minor substrate when combined with its cognate CofD (22), the assay resulted exclusively in DF420-formation when combined with FbiA, thus erroneously suggesting that 2-PL was not accepted by CofC."] [source: PMID:35038903 "reestablished 2-PL as the most likely starting point of F420 biosynthesis in archaea"].
 
 ## The NOT row
 

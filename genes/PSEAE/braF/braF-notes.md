@@ -17,20 +17,20 @@
 
 - Hoshino 1979: LIV-I is the Na+-independent, shock-sensitive system that
   carries Leu/Ile/Val and also Ala/Thr
-  [PMID:113383 "The former system seemed to serve not only for the entry of leucine, isoleucine, and valine, but also for that of alanine and threonine, although less effectively."].
+  [source: PMID:113383 "The former system seemed to serve not only for the entry of leucine, isoleucine, and valine, but also for that of alanine and threonine, although less effectively."].
 - Hoshino & Kageyama 1980: the periplasmic binding protein (later BraC/LIVAT-BP)
-  [PMID:6767701 "The protein also bound alanine and threonine with lower affinity."].
+  [source: PMID:6767701 "The protein also bound alanine and threonine with lower affinity."].
   No phenylalanine binding was reported for the P. aeruginosa protein.
 - Hoshino & Kose 1990a: cloning; braF and braG encode ATP-binding proteins
   found in the cell membrane
-  [PMID:2120183 "both containing amino acid sequences typical of proteins with ATP-binding sites"]
-  [PMID:2120183 "These proteins were found among cell membrane proteins"].
+  [source: PMID:2120183 "both containing amino acid sequences typical of proteins with ATP-binding sites"]
+  [source: PMID:2120183 "These proteins were found among cell membrane proteins"].
 - Hoshino & Kose 1990b: complementation of azaleucine-resistant LIV-I mutants
-  [PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
+  [source: PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
 - Hoshino et al. 1992: reconstitution of BraDEFG with BraC in proteoliposomes
-  [PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."]
-  [PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes, reflecting the substrate specificity of the BraC protein."]
-  [PMID:1400443 "indicating that the LIV-I transport system has an ATPase activity coupled to translocation of branched-chain amino acids across the membrane"].
+  [source: PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."]
+  [source: PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes, reflecting the substrate specificity of the BraC protein."]
+  [source: PMID:1400443 "indicating that the LIV-I transport system has an ATPase activity coupled to translocation of branched-chain amino acids across the membrane"].
   This is the direct evidence that BraF is part of an ATP-driven importer of
   Leu/Ile/Val/Ala/Thr.
 - Johnson et al. 2008 (PMID:18833300, full text): Biolog phenotype-microarray
@@ -38,7 +38,7 @@
   PA1071 included), confirmed by growth on minimal plates. For PA1071: reduced
   (+/-) growth on D-Ala (C), L-Ala (C), L-Ile (C), L-Val (N) and
   delta-aminovalerate (C) (Table 2). Text:
-  [PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism, while utilization of L-Valine and L-Isoleucine was also altered in some cases"].
+  [source: PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism, while utilization of L-Valine and L-Isoleucine was also altered in some cases"].
   These are growth phenotypes, not uptake assays; the insertions are in an
   operon and may be polar on braG.
 

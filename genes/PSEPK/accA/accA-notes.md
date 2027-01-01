@@ -2,8 +2,7 @@
 
 - Reviewed UniProt accession Q88MG4 identifies AccA as the alpha
   carboxyltransferase subunit of heteromeric acetyl-CoA carboxylase
-  [file:PSEPK/accA/accA-uniprot.txt,
-  "Component of the acetyl coenzyme A carboxylase (ACC) complex."].
+  [source: file:PSEPK/accA/accA-uniprot.txt "Component of the acetyl coenzyme A carboxylase (ACC) complex."].
 - Whole-complex acetyl-CoA carboxylase activity and the carboxyltransferase
   reaction are modeled with contribution semantics because AccA does not act
   independently of AccD and the other ACC subunits.

@@ -33,19 +33,15 @@ PubMed title search (Wee1 AND mouse/mice/murine) and cached with `just fetch-pmi
 ### Mouse experimental evidence (what is established in this species)
 
 - Kinase activity, regulated by M-phase phosphorylation of the N-terminal domain
-  (Honda 1995) [PMID:7551544 "In a cell cycle, the mouse wee1 kinase is phosphorylated
-  at M-phase ... resulting in inactivation of the kinase activity"]. Abstract only; the
+  (Honda 1995) [source: PMID:7551544 "In a cell cycle, the mouse wee1 kinase is phosphorylated at M-phase ... resulting in inactivation of the kinase activity"]. Abstract only; the
   abstract does not state the substrate assayed.
 - Genetic: Wee1-/- embryos die before E3.5 and lack the IR-induced G2/M checkpoint;
   conditional deletion in MEFs causes premature mitotic entry with loss of CDK1 Tyr15
   phosphorylation, rescued by CDK1 inhibition (Tominaga 2006, full text)
-  [PMID:16810330 "Our data revealed a significant reduction of Cdk1 phosphorylation at
-  Tyr15 24 hours after 4-HT treatment"; "murine Wee1 controls mitotic entry and the G2/M
-  cell cycle checkpoint through the regulation of Cdk1 activity"].
+  [source: PMID:16810330 "Our data revealed a significant reduction of Cdk1 phosphorylation at Tyr15 24 hours after 4-HT treatment"] [source: PMID:16810330 "murine Wee1 controls mitotic entry and the G2/M cell cycle checkpoint through the regulation of Cdk1 activity"].
 - Wee1 deficiency also increases APC/C activity and causes mitotic defects/genome
   instability; recombinant WEE1 had no effect on purified APC/C in vitro, so this is an
-  indirect consequence (Vassilopoulos 2015, full text) [PMID:25088202 "addition of
-  recombinant WEE1 had no effect on in vitro APC activity"]. Not used for annotation.
+  indirect consequence (Vassilopoulos 2015, full text) [source: PMID:25088202 "addition of recombinant WEE1 had no effect on in vitro APC activity"]. Not used for annotation.
 - 14-3-3 zeta binds the C-terminal half of mouse Wee1 (Y2H, in vitro, COS-1) [PMID:9016762].
 - Neurons: Wee1 is a substrate of SadA/SadB (Brsk2/Brsk1); persistence of Wee1 in
   Sada-/-;Sadb-/- neurons disrupts polarity; Wee1 knockdown rescues [PMID:20026642].

@@ -24,7 +24,7 @@ e-publication date: Wargo, Szwergold & Hogan, "Identification of two gene cluste
 transcriptional regulator required for Pseudomonas aeruginosa glycine betaine catabolism".
 Its abstract names the genes directly:
 
-`[PMID:17951379 "Mutant analyses and 13 C NMR studies also confirmed that the soxBDAG genes, predicted to encode a sarcosine oxidase, are required for sarcosine catabolism"]`
+[source: PMID:17951379 "Mutant analyses and 13 C NMR studies also confirmed that the soxBDAG genes, predicted to encode a sarcosine oxidase, are required for sarcosine catabolism"]
 
 Titles and metadata were verified against PubMed; the wrong PMID is live in today's GOA, not
 an artefact of a stale worklist. A `WRONG_REFERENCE` defect is recorded on each of the four
@@ -43,15 +43,15 @@ becomes visible once the references are corrected.
 
 The evidence is genetic and spectroscopic, never a protein assay:
 
-- `[PMID:17951379 "The 10 mutants in class II were unable to grow on choline, GB, or DMG"]` —
+- [source: PMID:17951379 "The 10 mutants in class II were unable to grow on choline, GB, or DMG"] —
   transposon insertions in all of `soxABDG` fall in this class.
-- `[PMID:17951379 "only sarcosine was detected at 9 h in extracts from soxA"]` — the ¹³C NMR
+- [source: PMID:17951379 "only sarcosine was detected at 9 h in extracts from soxA"] — the ¹³C NMR
   experiment was run on a **`soxA` mutant only**. No NMR or growth-intermediate data are
   reported for `soxB`, `soxD` or `soxG` individually.
-- `[PMID:17951379 "designated based on their strong homology to the sarcosine oxidase system in Corynebacterium"]` —
+- [source: PMID:17951379 "designated based on their strong homology to the sarcosine oxidase system in Corynebacterium"] —
   the gene names come from homology, not from activity measured here.
-- `[PMID:17951379 "Consistent with the genetic and bioinformatics evidence that soxBDAG genes encode an enzyme that catalyzes the conversion of sarcosine to glycine"]`
-- `[PMID:17951379 "our mutagenesis and NMR data verified the role of the predicted sarcosine oxidase"]`
+- [source: PMID:17951379 "Consistent with the genetic and bioinformatics evidence that soxBDAG genes encode an enzyme that catalyzes the conversion of sarcosine to glycine"]
+- [source: PMID:17951379 "our mutagenesis and NMR data verified the role of the predicted sarcosine oxidase"]
 
 The authors hedge consistently — "predicted", "putative" — and never claim to have assayed
 sarcosine oxidase activity in *P. aeruginosa*. So a `GO:0008115` IMP row is the tier-3 pattern
@@ -61,7 +61,7 @@ what the phenotype cannot do is say **which subunit** carries the catalytic site
 
 ## Which subunit does the chemistry
 
-`[PMID:17951379 "a heterotetrameric sarcosine oxidase converts sarcosine into glycine"]` — the
+[source: PMID:17951379 "a heterotetrameric sarcosine oxidase converts sarcosine into glycine"] — the
 enzyme is a four-subunit complex, so the cbb3-oxidase principle applies: the catalytic activity
 belongs to the chain carrying the catalytic cofactor, and the others contribute.
 
@@ -97,6 +97,6 @@ recorded on `soxA`, `soxD` and `soxG` but **not** on `soxB`, following the patte
 ## Localisation
 
 `GO:0005737 cytoplasm` (IBA, is_active_in; IEA, located_in) is accepted. Glycine betaine
-catabolism runs in the cytoplasm — `[PMID:17951379 "Once in the cytoplasm, choline binds to BetI"]` —
+catabolism runs in the cytoplasm — [source: PMID:17951379 "Once in the cytoplasm, choline binds to BetI"] —
 and the characterised tetrameric sarcosine oxidases are soluble. This matters for `soxA`, where
 an IBA instead places the protein at the plasma membrane; see that review.

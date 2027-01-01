@@ -13,9 +13,9 @@ Deep research: `just deep-research-falcon HORSE PIKFYVE --fallback perplexity-li
 - Caution recorded: the old mouse numbering (K1831E kinase-dead in PMID:14530284; K1999 in PMID:11706043) does not match the current Q9Z1T6 sequence, so those residue numbers were not used.
 
 ### Key literature (mammalian orthologs)
-- Mouse PIKfyve makes PtdIns5P and PtdIns(3,5)P2 [PMID:10419465 "displays a strong in vitro activity for PtdIns 5-P and PtdIns 3,5-P(2) generation"].
-- FYVE finger required for late endocytic membrane targeting [PMID:11706043 "PIKfyve localization to membranes of the late endocytic pathway was found to be absolutely dependent on the presence of an intact FYVE finger."].
-- PAS complex with VAC14 and FIG4 [PMID:17556371 "formed a stable ternary complex with ArPIKfyve and PIKfyve"]; 5:1:1 stoichiometry and autophosphorylation repression [PMID:33098764 "PIKfyve autophosphorylation represses its lipid kinase activity and stimulates Fig4 lipid phosphatase activity."].
+- Mouse PIKfyve makes PtdIns5P and PtdIns(3,5)P2 [source: PMID:10419465 "displays a strong in vitro activity for PtdIns 5-P and PtdIns 3,5-P(2) generation"].
+- FYVE finger required for late endocytic membrane targeting [source: PMID:11706043 "PIKfyve localization to membranes of the late endocytic pathway was found to be absolutely dependent on the presence of an intact FYVE finger."].
+- PAS complex with VAC14 and FIG4 [source: PMID:17556371 "formed a stable ternary complex with ArPIKfyve and PIKfyve"]; 5:1:1 stoichiometry and autophosphorylation repression [source: PMID:33098764 "PIKfyve autophosphorylation represses its lipid kinase activity and stimulates Fig4 lipid phosphatase activity."].
 - Serine kinase on p40/RABEPK; endosome-to-TGN [PMID:14530284].
 - Cell-type processes (inhibitor/knockout necessity evidence): neutrophil chemotaxis/ROS/phagosome-lysosome fusion [PMID:28779020]; melanosome biogenesis [PMID:29584722]; MHC-II antigen presentation [PMID:30612035]; STING activation via PtdIns(3,5)P2 [PMID:41639454]; EGFR nuclear transit [PMID:17909029]; coronavirus entry [PMID:32221306].
 

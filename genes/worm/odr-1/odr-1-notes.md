@@ -22,7 +22,7 @@ odr-1 encodes a **receptor-type (transmembrane) guanylyl cyclase**. Domain layou
 Family: adenylyl cyclase class-4 / guanylyl cyclase family; PANTHER PTHR11920
 (GUANYLYL CYCLASE), subfamily PTHR11920:SF355 (RECEPTOR-TYPE GUANYLATE CYCLASE
 GCY-10-RELATED). C. elegans has ~27 receptor-type + 7 soluble GCs
-[PMID:23874221 "27 receptor-type GCYs and 7 soluble GCYs are encoded by the C. elegans genome"].
+[source: PMID:23874221 "27 receptor-type GCYs and 7 soluble GCYs are encoded by the C. elegans genome"].
 
 Catalytic activity (UniProt, EC 4.6.1.2): GTP = 3',5'-cyclic GMP + diphosphate
 (Rhea:RHEA:13665). The specific EC/cyclase activity for odr-1 is by-similarity
@@ -50,19 +50,14 @@ purified ODR-1.
   Loss of chemotaxis to some volatile odorants." (PMID:10774726). Note: activity is
   inferred (ISS/by-similarity), not measured on purified protein.
 - Overexpression phenotype implicates cGMP overproduction:
-  [PMID:10774726 "Olfactory discrimination is also disrupted by ODR-1 overexpression,
-  probably by overproduction of the shared second messenger cGMP."]
+  [source: PMID:10774726 "Olfactory discrimination is also disrupted by ODR-1 overexpression, probably by overproduction of the shared second messenger cGMP."]
 
 ### Biological process: olfaction / chemosensation (core)
 - ODR-1 is essential for AWC-mediated olfaction and required for responses to all
   AWC-sensed odorants:
-  [PMID:10774726 "We demonstrate that the transmembrane guanylyl cyclase ODR-1 is
-  essential for responses to all AWC-sensed odorants. ODR-1 appears to be a shared
-  signaling component downstream of odorant receptors."]
+  [source: PMID:10774726 "We demonstrate that the transmembrane guanylyl cyclase ODR-1 is essential for responses to all AWC-sensed odorants. ODR-1 appears to be a shared signaling component downstream of odorant receptors."]
 - odr-1 was originally isolated as an *odr* (odorant-response-abnormal) gene in the
-  founding olfaction screen: [PMID:8348618 "Chemotaxis to subsets of volatile odorants
-  is disrupted by mutations in the odr genes, which might be involved in odorant
-  sensation or signal transduction."]. Mutagenesis G647D (in n1930): "loss of chemotaxis
+  founding olfaction screen: [source: PMID:8348618 "Chemotaxis to subsets of volatile odorants is disrupted by mutations in the odr genes, which might be involved in odorant sensation or signal transduction."]. Mutagenesis G647D (in n1930): "loss of chemotaxis
   to volatile odorants" (UniProt, PMID:8348618).
 - Acts in both attractive (AWC) and repulsive (AWB) odor pathways (UniProt FUNCTION,
   PMID:10774726, PMID:8348618): "Regulates chemotaxis responses toward volatile odorants
@@ -71,26 +66,20 @@ purified ODR-1.
   PMID:10774726).
 
 ### Phototransduction (ASJ) — non-image light sensing
-- [PMID:20436480 "odr-1(n1936) mutant worms also showed a severe reduction in the
-  density of photocurrents ... These results demonstrate that membrane-associated GCs
-  are required for phototransduction in ASJ."] Model: LITE-1 → Gi/o (goa-1/gpa-3) →
+- [source: PMID:20436480 "odr-1(n1936) mutant worms also showed a severe reduction in the density of photocurrents ... These results demonstrate that membrane-associated GCs are required for phototransduction in ASJ."] Model: LITE-1 → Gi/o (goa-1/gpa-3) →
   membrane GCs (daf-11, odr-1) → cGMP → CNG channel (tax-2/tax-4). This is the same
   cGMP→TAX-2/TAX-4 architecture as chemosensation, redeployed for light.
 
 ### cGMP supply to EGL-4 (PKG) for bitter/quinine (nociceptive) sensitivity
-- [PMID:23874221 "Loss-of-function mutations in the guanylyl cyclase genes odr-1,
-  gcy-27, gcy-33 and gcy-34 resulted in behavioral hypersensitivity to dilute (1 mM)
-  quinine"] and the model that these GCs "function in a non-cell-autonomous manner to
+- [source: PMID:23874221 "Loss-of-function mutations in the guanylyl cyclase genes odr-1, gcy-27, gcy-33 and gcy-34 resulted in behavioral hypersensitivity to dilute (1 mM) quinine"] and the model that these GCs "function in a non-cell-autonomous manner to
   provide cGMP to regulate EGL-4 function in ASH" (odr-1 is not expressed in ASH).
   odr-1(lof) quinine hypersensitivity was rescued by srb-6p::odr-1 but not osm-10p::odr-1
-  [PMID:23874221 "The quinine hypersensitivity of odr-1(lof) animals was rescued by
-  srb-6p::odr-1 expression (p<0.001), but not osm-10p::odr-1 expression (p>0.5)."].
+  [source: PMID:23874221 "The quinine hypersensitivity of odr-1(lof) animals was rescued by srb-6p::odr-1 expression (p<0.001), but not osm-10p::odr-1 expression (p>0.5)."].
   → supports GO:0050913 (sensory perception of bitter taste) and GO:0007635
   (chemosensory behavior).
 
 ### Maintenance of asymmetric str-2 (olfactory receptor) expression in AWC
-- [PMID:10571181 "A cGMP signaling pathway that is used in olfaction maintains str-2
-  expression after the initial decision has been made."] odr-1 provides the cGMP;
+- [source: PMID:10571181 "A cGMP signaling pathway that is used in olfaction maintains str-2 expression after the initial decision has been made."] odr-1 provides the cGMP;
   UniProt FUNCTION: "Required to maintain the expression of putative olfactory receptor
   str-2 in AWC neurons in adults (PubMed:10571181)." → supports GO:0010628 (positive
   regulation of gene expression), qualifier involved_in (WormBase, PMID:10571181).
@@ -98,11 +87,8 @@ purified ODR-1.
 ### AWB cilia membrane morphogenesis (developmental / non-cell-autonomous readout)
 - In the Tubby paper, odr-1 is used as a "receptor guanylyl cyclase signaling mutant"
   whose reduced sensory signaling drives ciliary phenotypes:
-  [PMID:31259686 "AWB cilia width is significantly increased in odr-1 receptor guanylyl
-  cyclase signaling mutants"], [PMID:31259686 "we found that odr-1 mutants showed
-  enrichment of a TUB-1 fusion protein in AWB cilia as compared to levels at the PCMC"],
-  [PMID:31259686 "In odr-1 mutants, we observed significantly increased relative levels
-  of GFP::PPK-1 in AWB cilia"]. This is the basis of the GOA IMP annotations
+  [source: PMID:31259686 "AWB cilia width is significantly increased in odr-1 receptor guanylyl cyclase signaling mutants"], [source: PMID:31259686 "we found that odr-1 mutants showed enrichment of a TUB-1 fusion protein in AWB cilia as compared to levels at the PCMC"],
+  [source: PMID:31259686 "In odr-1 mutants, we observed significantly increased relative levels of GFP::PPK-1 in AWB cilia"]. This is the basis of the GOA IMP annotations
   GO:0097499 (protein localization to non-motile cilium) and GO:0050767 (regulation of
   neurogenesis) attributed to PMID:31259686. These are downstream/developmental
   consequences of loss of odr-1 sensory-signaling, not a distinct biochemical activity of
@@ -128,8 +114,7 @@ purified ODR-1.
   (PANTHER) inference from natriuretic-peptide-receptor GCs (mammalian NPR-A/NPR-B,
   UniProtKB:P16066/P20594). C. elegans receptor GCs are orphan receptors with no
   demonstrated peptide ligand; odr-1's extracellular domain is explicitly NOT implicated
-  in odorant detection [UniProt DOMAIN "The extracellular domain may not be directly
-  implicated in the detection of volatile odorants."]. "peptide receptor activity" is an
+  in odorant detection [source: file:worm/odr-1/odr-1-uniprot.txt "The extracellular domain may not be directly implicated in the detection of volatile odorants."] (UniProt DOMAIN). "peptide receptor activity" is an
   over-annotation for odr-1 (no known peptide ligand) → MARK_AS_OVER_ANNOTATED / non-core.
 - **GO:0004672 protein kinase activity (IEA, InterPro)** — NOTE: present in the UniProt DR
   block but NOT in the GOA TSV/seeded review (so not in existing_annotations). UniProt
@@ -150,8 +135,7 @@ purified ODR-1.
    ligand has been identified for the extracellular domain, and UniProt states the
    extracellular domain "may not be directly implicated in the detection of volatile
    odorants" [PMID:10774726]. ODR-1 acts *downstream* of odorant receptors as a shared
-   signaling component [PMID:10774726 "ODR-1 appears to be a shared signaling component
-   downstream of odorant receptors."], so what activates/regulates its cyclase output in
+   signaling component [source: PMID:10774726 "ODR-1 appears to be a shared signaling component downstream of odorant receptors."], so what activates/regulates its cyclase output in
    vivo (Ca2+, phosphorylation, GPCR/G-protein input, an orphan-receptor ligand) is
    undetermined.
 2. **Direct catalytic activity of ODR-1 has never been measured biochemically.** The

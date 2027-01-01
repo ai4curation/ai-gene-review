@@ -23,9 +23,7 @@ experimental findings will later serve as the reference for transfer to VAPA-fam
   term "neuron projection development" but did not give it to VAPB. That omission is treated as
   deliberate, and the term is not added.
 - Experimental support for FFAT motif binding comes from VAPB itself. Human VAPB MSP domain plus FFAT
-  and phospho-FFAT peptides, with K43L mutagenesis [PMID:33124732 "Similarly to VAP‐A K50L, VAP‐B K43L
-  interacted with the conventional FFAT of ORP1, but not with the Phospho‐FFAT of STARD3, while
-  wild‐type VAP‐B interacted equally with the two types of FFAT motifs."].
+  and phospho-FFAT peptides, with K43L mutagenesis [source: PMID:33124732 "Similarly to VAP‐A K50L, VAP‐B K43L interacted with the conventional FFAT of ORP1, but not with the Phospho‐FFAT of STARD3, while wild‐type VAP‐B interacted equally with the two types of FFAT motifs."].
 - What is shown experimentally for human VAPB and what is inferred:
   - Experimental: ER membrane; FFAT/phospho-FFAT binding; binding of STARD3, WDR44, PTPIP51 and
     protrudin; ER-mitochondria tethering and MAM enrichment [PMID:24893131, PMID:22131369];

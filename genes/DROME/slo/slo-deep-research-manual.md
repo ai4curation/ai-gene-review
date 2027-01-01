@@ -7,36 +7,25 @@ cached publications in `publications/` and the UniProt record (Q03720, SLO_DROME
 
 - slo encodes the pore-forming alpha subunit of the large-conductance ("Big K", BK, maxi-K)
   Ca2+- and voltage-activated K+ channel. It was the first BK channel cloned
-  [PMID:1857984 "The Drosophila slowpoke (slo) locus, mutations of which specifically abolish a Ca(2+)-activated K+ current in
-  muscles and neurons, provides an opportunity for molecular characterization of
-  these channels."].
+  [source: PMID:1857984 "The Drosophila slowpoke (slo) locus, mutations of which specifically abolish a Ca(2+)-activated K+ current in muscles and neurons, provides an opportunity for molecular characterization of these channels."].
 - Heterologous expression from slo cDNAs gives Ca2+-activated K+ channels with ~126 pS unitary
-  conductance [PMID:1497890 "Excised
-  inside-out membrane patches showed potassium channel openings only with
-  micromolar calcium present at the cytoplasmic side; activity increased steeply
-  both with depolarization and with increasing calcium concentration. The
-  single-channel conductance was 126 pS with symmetrical potassium concentrations."].
+  conductance [source: PMID:1497890 "Excised inside-out membrane patches showed potassium channel openings only with micromolar calcium present at the cytoplasmic side; activity increased steeply both with depolarization and with increasing calcium concentration. The single-channel conductance was 126 pS with symmetrical potassium concentrations."].
   Alternative splicing in the cytoplasmic region generates many functionally distinct channel
   variants (UniProt lists 20 isoforms).
 - Domain architecture (UniProt): S0-S6 transmembrane segments with an S4 voltage sensor, a P-loop
   with the K+ selectivity motif, two cytoplasmic RCK domains and a "calcium bowl" motif.
 - Dslo, like bovine Slo, is blocked from the cytoplasmic side by serine-proteinase inhibitors
   (BPTI, ovoinhibitor), suggesting a conserved inhibitor-binding site in the C-terminal domain
-  [PMID:8973172 "Both Bslo and Dslo KCa channels were sensitive to inhibition
-  by the internally applied serine proteinase inhibitors"].
+  [source: PMID:8973172 "Both Bslo and Dslo KCa channels were sensitive to inhibition by the internally applied serine proteinase inhibitors"].
 
 ## Interacting proteins / regulation
 
 - Slob binds the C-terminal domain; applying Slob to the cytoplasmic face of patches increases
-  channel activity [PMID:9539129 "Direct application of Slob to the cytoplasmic face of detached membrane patches
-  containing dSlo channels leads to an increase in channel activity."].
+  channel activity [source: PMID:9539129 "Direct application of Slob to the cytoplasmic face of detached membrane patches containing dSlo channels leads to an increase in channel activity."].
 - dSLIP1 (Slip1) binds dSlo and reduces surface channel number
-  [PMID:9502797 "dSLIP1
-  selectively reduces Slo BK currents by reducing the number of BK channels in the
-  plasma membrane."].
+  [source: PMID:9502797 "dSLIP1 selectively reduces Slo BK currents by reducing the number of BK channels in the plasma membrane."].
 - Src and PKA catalytic subunit bind simultaneously; PKAc binds directly to a 172-aa C-terminal
-  region [PMID:10234050 "The PKAc binds directly to a 172-amino acid
-  region in the C-terminal domain of dSlo"]; the authors propose the channel scaffolds its own
+  region [source: PMID:10234050 "The PKAc binds directly to a 172-amino acid region in the C-terminal domain of dSlo"]; the authors propose the channel scaffolds its own
   modulatory enzymes.
 - The PDZ scaffold Dyschronic (DYSC, whirlin homolog) binds SLO and promotes its expression
   (PMID:25359729, citing Jepson et al. 2012).
@@ -45,14 +34,12 @@ cached publications in `publications/` and the UniProt record (Q03720, SLO_DROME
 
 - Synaptic: slo null larvae show enlarged boutons, enlarged/merged active zones, increased evoked
   EJC amplitude and increased spontaneous release; dysc and slo act in a common pathway
-  [PMID:25359729 "suggesting that dysc and slo act in a common genetic
-  pathway to modulate synaptic development and output."].
+  [source: PMID:25359729 "suggesting that dysc and slo act in a common genetic pathway to modulate synaptic development and output."].
 - Circadian: slo4 null flies are behaviourally arrhythmic without loss of total activity
   (PMID:12417656); the core molecular clock in small LNvs is preserved, the defect lies in
   output, with impaired PDF dorsal arborisation (PMID:17369364). Neuronal (not muscle) slo
   rescues the rhythm defect.
-- Courtship song: slo mutations cause severe song abnormalities [PMID:9504928 "slowpoke mutations, which affect a
-  calcium-activated potassium channel, cause severe song abnormalities."].
+- Courtship song: slo mutations cause severe song abnormalities [source: PMID:9504928 "slowpoke mutations, which affect a calcium-activated potassium channel, cause severe song abnormalities."].
 - Drug tolerance: a single benzyl-alcohol sedation induces slo expression and rapid tolerance; a
   slo null prevents tolerance, and inducible slo expression mimics it (PMID:15569939).
 - Heart: in PMID:21690310 (Qian et al. 2011, J Cell Biol; read via PMC full text PMC3216339), slo

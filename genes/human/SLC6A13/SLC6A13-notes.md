@@ -12,24 +12,24 @@ co-transport of 2 Na+ and 1 Cl- down their electrochemical gradients (symport, n
 antiport, not uniport; monomeric carrier with no heavy chain / no heteromeric
 complex).
 
-- Function (experimental, human GAT-2): [PMID:17502375 "The transport was saturable and dependent on both Na(+) and Cl(-)"] and [PMID:17502375 "similar to rat GAT-2 and mouse GAT3 with high sensitivity"] toward GABA and beta-alanine.
+- Function (experimental, human GAT-2): [source: PMID:17502375 "The transport was saturable and dependent on both Na(+) and Cl(-)"] and [source: PMID:17502375 "similar to rat GAT-2 and mouse GAT3 with high sensitivity"] toward GABA and beta-alanine.
 - UniProt Rhea for the core reaction (CC:CATALYTIC ACTIVITY): 4-aminobutanoate(out) + chloride(out) + 2 Na(+)(out) = 4-aminobutanoate(in) + chloride(in) + 2 Na(+)(in); ChEBI GABA=CHEBI:59888, Na+=CHEBI:29101, Cl-=CHEBI:17996 (RHEA:70687). KM(GABA)=8.24 µM [PMID:17502375] / 26.2 µM [PMID:22932902].
 - Structure/function: homology models on LeuT; Glu-48, Gly-51, Val-132 are key binding/transport residues (E48 mutations reduce uptake ~50-90%, G51A/G51L and V132I abolish GABA uptake) [PMID:22932902].
-- GAT-2 is a "high selectivity/low affinity" transporter resistant to typical GABAergic inhibitors [PMID:22932902 "high selectivity/low affinity transporter that is resistant to inhibition by typical GABAergic inhibitors"].
+- GAT-2 is a "high selectivity/low affinity" transporter resistant to typical GABAergic inhibitors [source: PMID:22932902 "high selectivity/low affinity transporter that is resistant to inhibition by typical GABAergic inhibitors"].
 
 ## Substrate scope (broader than GAT1/GAT3 core)
 
 GAT-2 carries, besides GABA, a range of small zwitterionic/β-amino substrates:
 - **beta-alanine**: experimentally transported, Na+/Cl--coupled (UniProt Rhea RHEA:71247, CHEBI:57966) [PMID:17502375]; also a known inhibitor of GABA uptake.
 - **taurine / hypotaurine**: by similarity to rodent ortholog (UniProt ECO:0000250|UniProtKB:P31649; taurine CHEBI:507393). Hence taurine:sodium symporter activity (GO:0005369) and taurine transmembrane transport (GO:0015734) are supported only by similarity → non-core.
-- **guanidinoacetate (GAA)**: human GAT2 (and GAT3) directly transport GAA in heterologous cells; GAT2/GAT3 are the major astrocytic GAA uptake systems [PMID:29175673 "exhibited GAA transport, whereas CHO cells"; "play major roles in GAA uptake"]. Underlies the monocarboxylic-acid transporter/transport annotations (GO:0008028, GO:0015718). Genuine secondary physiological function (GAA homeostasis, creatine-pathway relevance) → KEEP_AS_NON_CORE.
-- **5-aminolevulinic acid (ALA)**: GAT2 (with SLC6A6/TauT) mediates ALA uptake into cancer cells, driving ALA-induced protoporphyrin IX accumulation (relevant to photodynamic therapy) [PMID:24842606 "dependent on an increase in the uptake of"]. Underlies amino acid transmembrane transporter activity (GO:0015171) and amino acid import across plasma membrane (GO:0089718).
+- **guanidinoacetate (GAA)**: human GAT2 (and GAT3) directly transport GAA in heterologous cells; GAT2/GAT3 are the major astrocytic GAA uptake systems [source: PMID:29175673 "exhibited GAA transport, whereas CHO cells"] [source: PMID:29175673 "play major roles in GAA uptake"]. Underlies the monocarboxylic-acid transporter/transport annotations (GO:0008028, GO:0015718). Genuine secondary physiological function (GAA homeostasis, creatine-pathway relevance) → KEEP_AS_NON_CORE.
+- **5-aminolevulinic acid (ALA)**: GAT2 (with SLC6A6/TauT) mediates ALA uptake into cancer cells, driving ALA-induced protoporphyrin IX accumulation (relevant to photodynamic therapy) [source: PMID:24842606 "dependent on an increase in the uptake of"]. Underlies amino acid transmembrane transporter activity (GO:0015171) and amino acid import across plasma membrane (GO:0089718).
 
 ### Creatine is NOT a GAT2 substrate
 Creatine transporter activity (GO:0005308) and creatine transmembrane transport
 (GO:0015881) are ISS transfers from a rodent ortholog, but the dedicated creatine
 transporter is SLC6A8/CRT. GAA (the creatine precursor), not creatine itself, is the
-GAT2 substrate; in the GAA study, creatine [PMID:29175673 "creatine, a substrate of creatine transporter (CRT)/Slc6a8"] had little inhibitory effect on GAT2-mediated GAA uptake. Treated as over-annotation.
+GAT2 substrate; in the GAA study, creatine [source: PMID:29175673 "creatine, a substrate of creatine transporter (CRT)/Slc6a8"] had little inhibitory effect on GAT2-mediated GAA uptake. Treated as over-annotation.
 
 ## Localization
 
@@ -41,10 +41,10 @@ GAT2 substrate; in the GAA study, creatine [PMID:29175673 "creatine, a substrate
 
 ## Tissue / physiology
 
-Expressed in liver, kidney, lung, testis, brain (leptomeninges) [UniProt "Expressed in brain, kidney, lung, liver and testis"; PMID:17502375 "GAT-2 mRNA is present in human"]. GAT-2 is "primarily expressed in the liver, kidney, and other peripheral tissues such as the testis, retina, and lungs" [PMID:22932902 "primarily expressed in the liver, kidney, and other peripheral tissues"]. Peripheral GABAergic homeostasis rather than synaptic reuptake is its principal role.
+Expressed in liver, kidney, lung, testis, brain (leptomeninges) [source: file:human/SLC6A13/SLC6A13-uniprot.txt "Expressed in brain, kidney, lung, liver and testis"] (UniProt) [source: PMID:17502375 "GAT-2 mRNA is present in human"]. GAT-2 is "primarily expressed in the liver, kidney, and other peripheral tissues such as the testis, retina, and lungs" [source: PMID:22932902 "primarily expressed in the liver, kidney, and other peripheral tissues"]. Peripheral GABAergic homeostasis rather than synaptic reuptake is its principal role.
 
 ### Blood-brain barrier
-GAT-2 is reported at the leptomeningeal/BBB interface; [PMID:22932902 "enriched at the BBB and might thus be a candidate transporter"] for translocation of 5-ALA through the BBB (from the authors' own mRNA data). The GOA "transport across blood-brain barrier" (GO:0150104) row is NAS and cites a general BBB review (PMID:30280653) that does not itself name SLC6A13; the better-supported source is PMID:22932902. The barrier/leptomeningeal role is plausible but peripheral to the core symport function → KEEP_AS_NON_CORE.
+GAT-2 is reported at the leptomeningeal/BBB interface; [source: PMID:22932902 "enriched at the BBB and might thus be a candidate transporter"] for translocation of 5-ALA through the BBB (from the authors' own mRNA data). The GOA "transport across blood-brain barrier" (GO:0150104) row is NAS and cites a general BBB review (PMID:30280653) that does not itself name SLC6A13; the better-supported source is PMID:22932902. The barrier/leptomeningeal role is plausible but peripheral to the core symport function → KEEP_AS_NON_CORE.
 
 ## IBA rows
 GO:0005332 (MF), GO:0005886 (CC), GO:0006865 and GO:0035725 (BP) are PAINT/IBD

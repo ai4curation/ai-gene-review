@@ -13,8 +13,7 @@
   sodium ion import across plasma membrane, sodium ion homeostasis.
 - GO:0015280 ligand-gated sodium channel activity (IBA/IEA) -> MODIFY to GO:0005272: ENaC is
   constitutively open, regulated by proteolysis and trafficking, not by a gating ligand
-  [file:rat/Scnn1a/Scnn1a-uniprot.txt "Furin cleaves the SCNN1A subunit, which results in a stepwise
-  increase in the open probability of the channel due to the release of an inhibitory tract"].
+  [source: file:rat/Scnn1a/Scnn1a-uniprot.txt "Furin cleaves the SCNN1A subunit, which results in a stepwise increase in the open probability of the channel due to the release of an inhibitory tract"].
 - General transport terms (GO:0006814, GO:0035725, GO:0015081, GO:0016020, GO:0005929) -> MODIFY to
   the specific terms the gene already carries.
 - GO:0006883 intracellular sodium ion homeostasis -> MARK_AS_OVER_ANNOTATED (ENaC sets organismal
@@ -22,12 +21,10 @@
 - Expression-only IEP response terms (hypoxia, salt stress, dexamethasone, testosterone, candesartan,
   angiotensin, mechanical stimulus, vasopressin IEP) -> MARK_AS_OVER_ANNOTATED. Aldosterone rows kept
   as non-core because aldosterone induction of alpha-ENaC is the canonical physiological regulation
-  and ENaC executes aldosterone-stimulated Na+ absorption [PMID:16426574 "aldosterone increased
-  alpha-ENaC mRNA expression in DS rat similar to DR rat"].
+  and ENaC executes aldosterone-stimulated Na+ absorption [source: PMID:16426574 "aldosterone increased alpha-ENaC mRNA expression in DS rat similar to DR rat"].
 - Salty taste (NAS) kept non-core, supported by PMID:20107438; sour taste over-annotated.
 - GO:0050878 regulation of body fluid levels (IMP, lung siRNA) -> MODIFY to GO:0042045 epithelial
-  fluid transport [PMID:16258001 "pSi-4 pretreatment reduced baseline lung fluid absorption by
-  approximately 30%"].
+  fluid transport [source: PMID:16258001 "pSi-4 pretreatment reduced baseline lung fluid absorption by approximately 30%"].
 - NEW GO:0070294 renal sodium ion absorption (IC). Comparator check via QuickGO (2026-10-28):
   NKCC2 (Slc12a1), NCC (SLC12A3/Slc12a3), Kcnj1, Clcnkb carry GO:0070294; no ENaC subunit in
   human/mouse/rat does. ENaC itself performs the apical Na+ entry step, so it passes the

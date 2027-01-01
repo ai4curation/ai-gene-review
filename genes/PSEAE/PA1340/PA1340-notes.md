@@ -18,28 +18,16 @@ PA1341 (same operon).
 
 - Johnson et al. 2008 (PMID:18833300; full text cached), Biolog/plate screen of
   transposon mutants (PAK background):
-  - [PMID:18833300 "All three mutants were defective for utilization of
-    L-glutamic acid as a carbon source, and expression of two of these genes was
-    induced by L-glutamic acid"] (PA1340 induced 9.4-fold by L-Glu, Table 3).
-  - [PMID:18833300 "Additionally, one of these mutants (PA1340) also showed
-    significantly decreased utilization of the related compounds, L-glutamine,
-    D-glutamic acid, and N-acetyl-L-glutamic acid."] Table 2: L-Glu C+/-, L-Gln
+  - [source: PMID:18833300 "All three mutants were defective for utilization of L-glutamic acid as a carbon source, and expression of two of these genes was induced by L-glutamic acid"] (PA1340 induced 9.4-fold by L-Glu, Table 3).
+  - [source: PMID:18833300 "Additionally, one of these mutants (PA1340) also showed significantly decreased utilization of the related compounds, L-glutamine, D-glutamic acid, and N-acetyl-L-glutamic acid."] Table 2: L-Glu C+/-, L-Gln
     C+/-, L-Glu N+/-, D-Glu N-, N-acetyl-L-Glu N+/-.
 - Singh and Rohm 2008 (PMID:18310026; abstract only) is a P. putida KT2440
-  study: [PMID:18310026 "The system (AatJMQP, for acidic amino acid transport)
-  is encoded by an operon involving genes PP1071-PP1068."] Mutants were of
-  the binding protein (aatJ) and ATPase (aatP): [PMID:18310026 "A deletion mutant
-  with inactivated solute-binding protein (KTaatJ) failed to grow on Glu and Gln
-  as sole sources of carbon and nitrogen"]. Binding: [PMID:18310026 "The purified
-  solute-binding protein AatJ exhibited high affinity towards Glu and Asp
-  (K(d)=0.4 and 1.3 muM, respectively), while Gln and Asn as well as
-  dicarboxylates (succinate and fumarate) were bound with much lower affinity."]
+  study: [source: PMID:18310026 "The system (AatJMQP, for acidic amino acid transport) is encoded by an operon involving genes PP1071-PP1068."] Mutants were of
+  the binding protein (aatJ) and ATPase (aatP): [source: PMID:18310026 "A deletion mutant with inactivated solute-binding protein (KTaatJ) failed to grow on Glu and Gln as sole sources of carbon and nitrogen"]. Binding: [source: PMID:18310026 "The purified solute-binding protein AatJ exhibited high affinity towards Glu and Asp (K(d)=0.4 and 1.3 muM, respectively), while Gln and Asn as well as dicarboxylates (succinate and fumarate) were bound with much lower affinity."]
   The abstract also names a periplasmic glutaminase/asparaginase AnsB in the
   same AauR regulon, so Gln growth phenotypes may partly reflect deamidation.
 - He et al. 2014 (PMID:25082951; abstract only), PAO1 D-Glu catabolism:
-  [PMID:25082951 "expression of the previously characterized AatJMQP
-  transporter for acidic l-amino acid uptake was found inducible by D-Glu and
-  essential for D-Glu utilization"]. Which aat gene was mutated is not stated in
+  [source: PMID:25082951 "expression of the previously characterized AatJMQP transporter for acidic l-amino acid uptake was found inducible by D-Glu and essential for D-Glu utilization"]. Which aat gene was mutated is not stated in
   the abstract.
 
 Key finding: the PseudoCAP IMP GO:0006868 L-glutamine transport to

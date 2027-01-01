@@ -23,15 +23,15 @@ Two succinate-semialdehyde dehydrogenase activities were separated from
 induced by GABA, and a smaller NAD-preferring enzyme induced by
 p-hydroxyphenylacetate that reduces NADP at 15% of the NAD rate, mainly through
 a higher Km, and is dimeric with ~55 kDa subunits
-[PMID:7011797 "reduces NADP at 15% of the rate observed for NAD, primarily because of a"],
-[PMID:7011797 "weight was estimated to be 55 000, indicating that the native enzyme is dimeric."],
-[PMID:7004491 "separated and partially purified by ammonium sulphate fractionation or Sephadex"].
+[source: PMID:7011797 "reduces NADP at 15% of the rate observed for NAD, primarily because of a"],
+[source: PMID:7011797 "weight was estimated to be 55 000, indicating that the native enzyme is dimeric."],
+[source: PMID:7004491 "separated and partially purified by ammonium sulphate fractionation or Sephadex"].
 
 The gene behind the NAD-dependent activity was identified as *yneI* (now *sad*)
 by a gap-filling prediction plus direct biochemistry, which also showed the
 enzyme works with either nicotinamide cofactor
-[PMID:17873044 "here that the E. coli gene yneI is responsible for this activity"],
-[PMID:17873044 "dehydrogenase can use either NAD(+) or NADP(+) to oxidize succinate semialdehyde"].
+[source: PMID:17873044 "here that the E. coli gene yneI is responsible for this activity"],
+[source: PMID:17873044 "dehydrogenase can use either NAD(+) or NADP(+) to oxidize succinate semialdehyde"].
 UniProt curates both reactions on this accession (RHEA 13217 and RHEA 13213),
 each with ECO:0000269 evidence from that paper, which is why the review keeps
 the cofactor-general GO:0009013 as the core molecular function and keeps the
@@ -42,14 +42,14 @@ NADP-specific child as a non-core secondary branch rather than removing it.
 The paralog GabD is the dedicated NADP-specific GABA-shunt enzyme; Sad is
 induced by succinate semialdehyde itself and by putrescine, and its principal
 job is to keep this reactive aldehyde from accumulating
-[PMID:17873044 "yneI-encoded activity, in contrast, functions primarily as a valve to prevent"],
-[PMID:20639325 "conditions; in contrast, GabT is almost constitutive. Similarly, YneI is induced"].
+[source: PMID:17873044 "yneI-encoded activity, in contrast, functions primarily as a valve to prevent"],
+[source: PMID:20639325 "conditions; in contrast, GabT is almost constitutive. Similarly, YneI is induced"].
 Both PuuE and YneI are needed to use putrescine as a carbon source, defining a
 putrescine-inducible GABA degradation route
-[PMID:20639325 "of putrescine as a sole nitrogen source and both PuuE and YneI are important for"],
+[source: PMID:20639325 "of putrescine as a sole nitrogen source and both PuuE and YneI are important for"],
 and *yneI* mutants are impaired on arginine, which is catabolized through
 putrescine and GABA
-[PMID:17873044 "growth on arginine and probably has an essential function during growth on"].
+[source: PMID:17873044 "growth on arginine and probably has an essential function during growth on"].
 The GABA rows are therefore accepted (Sad does perform the terminal oxidation of
 that route), while the arginine and putrescine rows are kept as non-core
 substrate context.

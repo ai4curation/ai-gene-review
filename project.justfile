@@ -590,6 +590,24 @@ test-aigr-benchmark-isolated:
     (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
     "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
 
+# Build aigr-bio, install the wheel alone in fresh environments, and run its tests and
+# doctests there, on the oldest Python it supports and on this repository's.
+test-aigr-bio-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-bio --wheel --out-dir "$work/dist"
+    for version in 3.10 3.12; do
+        venv="$work/venv-$version"
+        uv venv -q --python "$version" "$venv"
+        uv pip install -q --python "$venv" "$work"/dist/*.whl pytest
+        if "$venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+            echo "aigr-bio pulled in ai-gene-review" >&2; exit 1
+        fi
+        (cd packages/aigr-bio && "$venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests --pyargs aigr_bio)
+    done
+
 # Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
 # Run from the package's src/ so the recorded source_file does not depend on the checkout.
 gen-benchmark-models:
@@ -637,27 +655,32 @@ check-upstream-refs +files:
 sequence-read organism gene *args:
     uv run ai-gene-review sequence-read run "$@"
 
-# Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
-# .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
+# Download an AlphaFold model (prediction record + PDB) into the git-ignored
+# .cache/alphafold/<ACC>/. Takes either a gene folder, whose cached UniProt record
+# supplies the accession, or a bare accession for a protein outside genes/ (a rule
+# member, say), whose UniProt record is cached alongside the model.
 # Example: just afdb-fetch human PTEN
+# Example: just afdb-fetch P9WIE5
 [positional-arguments]
-afdb-fetch organism gene *args:
+afdb-fetch target *args:
     uv run ai-gene-review alphafold fetch "$@"
 
-# Report how confidently the cached AlphaFold model places the gene's curated
+# Report how confidently the cached AlphaFold model places a protein's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
 # low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
+# Example: just afdb-report P9WIE5
 [positional-arguments]
-afdb-report organism gene *args:
+afdb-report target *args:
     uv run ai-gene-review alphafold report "$@"
 
-# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Say whether a protein's AlphaFold model is already in the cache, without fetching.
 # Example: just afdb-cache-status human PTEN
+# Example: just afdb-cache-status P9WIE5
 [positional-arguments]
-afdb-cache-status organism gene *args:
+afdb-cache-status target *args:
     uv run ai-gene-review alphafold cache-status "$@"
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
@@ -1801,8 +1824,9 @@ validate-changed *files:
     echo "✓ All changed files passed validation."
 
 # Check every supporting_text quote outside gene reviews against its source
-# (modules, family reviews, GO-CAM reviews, rules, projects; see
-# ai_gene_review.validation.quote_check). Every failure is an error. Pass files to narrow it.
+# (modules, family reviews, GO-CAM reviews, rules, projects, evidence files), and every
+# [source: ID "exact words"] marker in the markdown we write; see
+# ai_gene_review.validation.quote_check. Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
 #          just validate-quotes modules/notch_signaling.yaml
 [group('QC')]

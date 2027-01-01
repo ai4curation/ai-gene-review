@@ -44,15 +44,11 @@ biosynthesis" (R-HSA-209931).
 ## Interactions / regulation (moonlighting and modulatory)
 
 - **DJ-1 (PARK7, Q99497)** directly binds DDC and positively regulates its activity in human
-  dopaminergic cells [PMID:19703902 "we found that DJ-1 directly bound to TH and DDC and positively
-  regulated their activities in human dopaminergic cells"]. This paper (full text available) also
+  dopaminergic cells [source: PMID:19703902 "we found that DJ-1 directly bound to TH and DDC and positively regulated their activities in human dopaminergic cells"]. This paper (full text available) also
   measured DDC / L-DOPA decarboxylase activity directly (IDA) and dopamine synthesis, and describes a
-  ternary complex of DJ-1, TH (tyrosine hydroxylase, P07101) and DDC [PMID:19703902 "A ternary complex
-  among DJ-1, TH, and DDC was found"]. This grounds the enzyme-binding IPI to TH (P07101).
+  ternary complex of DJ-1, TH (tyrosine hydroxylase, P07101) and DDC [source: PMID:19703902 "A ternary complex among DJ-1, TH, and DDC was found"]. This grounds the enzyme-binding IPI to TH (P07101).
 - **Androgen receptor (AR, P10275)**: DDC was identified as an AR-interacting protein that enhances AR
-  transactivation in prostate cancer cells [PMID:12864730 "DDC (L-dopa decarboxylase) was detected
-  multiple times as a novel AR-interacting protein... transient transfection of DDC in prostate cancer
-  cells strongly enhanced ligand-dependent AR transcriptional activity"]. This is a proposed
+  transactivation in prostate cancer cells [source: PMID:12864730 "DDC (L-dopa decarboxylase) was detected multiple times as a novel AR-interacting protein... transient transfection of DDC in prostate cancer cells strongly enhanced ligand-dependent AR transcriptional activity"]. This is a proposed
   moonlighting / coactivator role, not the core enzymatic function; captured in UniProt INTERACTION
   (P20711; P10275: AR). Non-core.
 

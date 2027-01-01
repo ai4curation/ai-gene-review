@@ -11,17 +11,17 @@ CP12 coordinates the reversible inactivation of two CBB cycle enzymes during dar
 - **Phosphoribulokinase (PRK)** (EC 2.7.1.19)
 
 The mechanism is redox-dependent:
-- In the **dark** (oxidizing conditions): CP12's four cysteine residues form two disulfide bonds (Cys50-Cys58, Cys93-Cys102 in the precursor), conferring partial structure. Oxidized CP12 first binds GAPDH (forming a binary complex), then PRK is recruited to form a ternary PRK/GAPDH/CP12 complex. Both enzymes are inactive in this complex. [PMID:12846565 "oxidized, but not reduced, CP12 acts as a linker in the assembly of the complex"]
+- In the **dark** (oxidizing conditions): CP12's four cysteine residues form two disulfide bonds (Cys50-Cys58, Cys93-Cys102 in the precursor), conferring partial structure. Oxidized CP12 first binds GAPDH (forming a binary complex), then PRK is recruited to form a ternary PRK/GAPDH/CP12 complex. Both enzymes are inactive in this complex. [source: PMID:12846565 "oxidized, but not reduced, CP12 acts as a linker in the assembly of the complex"]
 
-- In the **light** (reducing conditions via thioredoxin/NADPH): Disulfide bonds are reduced, CP12 becomes fully disordered, and the complex dissociates, releasing active GAPDH and PRK. [PMID:12846565 "Reduced CP12 being unable to reconstitute the complex"]
+- In the **light** (reducing conditions via thioredoxin/NADPH): Disulfide bonds are reduced, CP12 becomes fully disordered, and the complex dissociates, releasing active GAPDH and PRK. [source: PMID:12846565 "Reduced CP12 being unable to reconstitute the complex"]
 
 The stoichiometry of the full complex: 2 PRK dimers + 2 GAPDH tetramers + CP12 [PMID:12846565]
 
 ## Intrinsically Disordered Protein (IDP) Properties
 
 CP12 is a conditionally disordered protein (CDP):
-- **Reduced** CP12: fully intrinsically disordered, no stable secondary structure [PMID:12846565 "reduced CP12 is mainly unstructured"]
-- **Oxidized** CP12: gains alpha-helical content and partial structure from disulfide bonds, but remains highly flexible [PMID:12846565 "Oxidized CP12 is mainly composed of alpha helix and coil segments, and is extremely flexible"]
+- **Reduced** CP12: fully intrinsically disordered, no stable secondary structure [source: PMID:12846565 "reduced CP12 is mainly unstructured"]
+- **Oxidized** CP12: gains alpha-helical content and partial structure from disulfide bonds, but remains highly flexible [source: PMID:12846565 "Oxidized CP12 is mainly composed of alpha helix and coil segments, and is extremely flexible"]
 - CP12 has properties similar to "intrinsically unstructured proteins" involved in regulating macromolecular complexes [PMID:12846565]
 
 ## Metal Ion Binding
@@ -30,7 +30,7 @@ CP12 binds copper (Cu2+) and nickel (Ni2+) ions:
 - Cu2+ binding: Kd = 26 ± 1 μM [PMID:16259044]
 - Ni2+ binding: Kd = 11 ± 1 μM [PMID:16259044]
 - Does NOT bind Fe2+ or Zn2+ [PMID:16259044]
-- Cu2+ catalyzes re-formation of disulfide bonds in reduced CP12, promoting the oxidized (active linker) form [PMID:16259044 "Cu2+ catalyzes the re-formation of the disulfide bonds of the reduced CP12"]
+- Cu2+ catalyzes re-formation of disulfide bonds in reduced CP12, promoting the oxidized (active linker) form [source: PMID:16259044 "Cu2+ catalyzes the re-formation of the disulfide bonds of the reduced CP12"]
 - Similarity to copper chaperones from Arabidopsis thaliana noted [PMID:16259044]
 - His74 mutation to Leu has no impact on metal-ion binding [PMID:16259044]
 

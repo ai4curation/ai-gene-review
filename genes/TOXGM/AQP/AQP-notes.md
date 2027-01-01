@@ -3,8 +3,7 @@
 - AQP is the reviewed Swiss-Prot entry `A0A125YZH9` (`AQP_TOXGM`) for the
   Toxoplasma gondii ME49 aquaglyceroporin encoded by `TGME49_215450`;
   UniProt places it in the MIP/aquaporin family and in PANTHER
-  `PTHR45665:SF9` [file:TOXGM/AQP/AQP-uniprot.txt, "DR   PANTHER;
-  PTHR45665:SF9; AQUAPORIN-8; 1."].
+  `PTHR45665:SF9` [source: file:TOXGM/AQP/AQP-uniprot.txt "PANTHER; PTHR45665:SF9; AQUAPORIN-8; 1."].
 - Automated deep research was unavailable in this runtime: the Falcon provider
   failed because `agentapi` was not on `PATH`, and the Perplexity-lite fallback
   provider was also unavailable. No `AQP-deep-research-*.md` provider file was
@@ -16,21 +15,13 @@
   them.
 - The two transporter papers are abstract-only in the local publication cache.
   PMID:14675763 identifies TgAQP as a bifunctional water/glycerol pore
-  [PMID:14675763, "We established that the Toxoplasma aquaporin protein is a
-  bifunctional membrane pore with intermediate water and high glycerol
-  permeability."]. PMID:16889642 establishes the later ammonia result for
-  TgAQP and related protozoan aquaglyceroporins [PMID:16889642, "Ammonia
-  permeability was similarly established for the aquaglyceroporins from
-  Toxoplasma gondii and Trypanosoma brucei."]. Exact urea, sugar-alcohol and
+  [source: PMID:14675763 "We established that the Toxoplasma aquaporin protein is a bifunctional membrane pore with intermediate water and high glycerol permeability."]. PMID:16889642 establishes the later ammonia result for
+  TgAQP and related protozoan aquaglyceroporins [source: PMID:16889642 "Ammonia permeability was similarly established for the aquaglyceroporins from Toxoplasma gondii and Trypanosoma brucei."]. Exact urea, sugar-alcohol and
   methylamine/methylammonium support is therefore anchored to the reviewed
   UniProt `CC:FUNCTION` and `CC:CATALYTIC ACTIVITY` statements rather than to
   uncached figure/table text.
 - PMID:20398214 localized TgAQP1 to the plant-like vacuole by overexpression
-  and marker co-localization [PMID:20398214, "Further analysis using TgAQP1
-  overexpressing cells and the affinity purified antibody for TgAQP1 showed
-  that the T. gondii aquaporin co-localized with both TgCPL (Fig. 4B) and
-  TgVP1 (Fig. 4C) at the site of a large vacuolar structure as visualized by
-  DIC microscopy."]. I accepted `GO:0005774 vacuolar membrane` for both the
+  and marker co-localization [source: PMID:20398214 "Further analysis using TgAQP1 overexpressing cells and the affinity purified antibody for TgAQP1 showed that the T. gondii aquaporin co-localized with both TgCPL (Fig. 4B) and TgVP1 (Fig. 4C) at the site of a large vacuolar structure as visualized by DIC microscopy."]. I accepted `GO:0005774 vacuolar membrane` for both the
   direct IDA row and the UniProtKB-SubCell row.
 - I kept the water, glycerol, urea and polyol rows as AQP's direct activities
   and processes, and split them into separate `core_functions` so the high

@@ -14,30 +14,16 @@ reading of the cached publications, PubMed and the UniProt entry.
 ## Function
 
 - pilU lies directly downstream of pilT; mutants lose twitching, are
-  hyperfimbriate but stay phage-sensitive [PMID:7854122 "The other three
-  transposon mutations were found to have occurred within a new gene located
-  directly downstream of pilT."; "Like pilT mutants, the pilU mutants were
-  hyperfimbriate"].
-- Purified PilU is an ATPase [PMID:18174131 "Assay of purified 6xHis-tagged
-  PilB, PilT and PilU from P. aeruginosa showed that all three proteins have
-  ATPase activities in vitro."].
-- Unipolar localization at the piliated pole [PMID:15659660 "PilB and PilT
-  fusions localized to both poles, while PilU fusions localized only to the
-  piliated pole."].
-- PilT-dependent retraction ATPase [PMID:31525185 "Finally, we show that
-  Pseudomonas aeruginosa PilU also functions as a PilT-dependent retraction
-  ATPase"].
-- PilU matters for retraction under load [PMID:30804544 "its partner ATPase
-  PilU may improve retraction only in high-friction environments"].
-- Crystal structure: hexameric motor [PMID:41055394 "PilU is a hexameric
-  motor ATPase with unique features."]; pilU mutants have high cAMP and some
+  hyperfimbriate but stay phage-sensitive [source: PMID:7854122 "The other three transposon mutations were found to have occurred within a new gene located directly downstream of pilT."] [source: PMID:7854122 "Like pilT mutants, the pilU mutants were hyperfimbriate"].
+- Purified PilU is an ATPase [source: PMID:18174131 "Assay of purified 6xHis-tagged PilB, PilT and PilU from P. aeruginosa showed that all three proteins have ATPase activities in vitro."].
+- Unipolar localization at the piliated pole [source: PMID:15659660 "PilB and PilT fusions localized to both poles, while PilU fusions localized only to the piliated pole."].
+- PilT-dependent retraction ATPase [source: PMID:31525185 "Finally, we show that Pseudomonas aeruginosa PilU also functions as a PilT-dependent retraction ATPase"].
+- PilU matters for retraction under load [source: PMID:30804544 "its partner ATPase PilU may improve retraction only in high-friction environments"].
+- Crystal structure: hexameric motor [source: PMID:41055394 "PilU is a hexameric motor ATPase with unique features."]; pilU mutants have high cAMP and some
   PilA/PilY1 alleles restore twitching without PilU.
 - Species variation: P. stutzeri pilU is dispensable for twitching
-  [PMID:11466271 "Insertional inactivation did not affect piliation, twitching
-  motility, or PO4 infection but reduced transformation to about 10%."];
-  D. nodosus pilU is required [PMID:18310333 "We showed that mutation of
-  either the pilT or pilU gene eliminated the ability to carry out twitching
-  motility."].
+  [source: PMID:11466271 "Insertional inactivation did not affect piliation, twitching motility, or PO4 infection but reduced transformation to about 10%."];
+  D. nodosus pilU is required [source: PMID:18310333 "We showed that mutation of either the pilT or pilU gene eliminated the ability to carry out twitching motility."].
 
 ## Reference check: PMID:18174131 and the DNA endonuclease row
 

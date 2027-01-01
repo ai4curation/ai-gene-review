@@ -10,21 +10,16 @@ the UniProt record and the PAINT file for PTHR11056.
 ## Identity
 
 - UniProt Q00667 (HGD_EMENI), gene hmgA, ORF AN1897, 448 aa; strain FGSC A4.
-- Clustered with maiA (AN1895) and fahA (AN1896) [PMID:9417084 "maiA is clustered
-  with fahA and hmgA, the genes encoding the two other enzymes of the common part of
-  the Phe/phenylacetate pathways."].
+- Clustered with maiA (AN1895) and fahA (AN1896) [source: PMID:9417084 "maiA is clustered with fahA and hmgA, the genes encoding the two other enzymes of the common part of the Phe/phenylacetate pathways."].
 - PANTHER PTHR11056:SF0; Pfam HgmA_N/HgmA_C; NCBIfam TIGR01015. Fe-binding residues
   340/346/377 by similarity (ECO:0000250).
 
 ## Function
 
 - First homogentisate dioxygenase gene characterized; recombinant GST-HmgA is active
-  [PMID:7673153 "the affinity-purified protein has homogentisate dioxygenase activity"].
-- Disruption: homogentisate accumulation on Phe [PMID:7673153 "disruption of the gene
-  results in accumulation of homogentisate in broths containing phenylalanine"].
-- Loss of HGD suppresses fahA Phe toxicity [PMID:7568087 "loss of homogentisate
-  dioxygenase (leading to alkaptonuria in humans) prevents the effects of a Fah
-  deficiency"].
+  [source: PMID:7673153 "the affinity-purified protein has homogentisate dioxygenase activity"].
+- Disruption: homogentisate accumulation on Phe [source: PMID:7673153 "disruption of the gene results in accumulation of homogentisate in broths containing phenylalanine"].
+- Loss of HGD suppresses fahA Phe toxicity [source: PMID:7568087 "loss of homogentisate dioxygenase (leading to alkaptonuria in humans) prevents the effects of a Fah deficiency"].
 - Used to identify human HGD (alkaptonuria gene) [PMID:7673153].
 
 ## Curation decisions

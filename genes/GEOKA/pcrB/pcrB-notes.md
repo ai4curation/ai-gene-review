@@ -6,7 +6,7 @@ The primary source and structure/accession checks are documented in analysis/mod
 
 Actual Falcon research was attempted with `just deep-research GEOKA pcrB --provider falcon` but returned403 authentication failure. No report was invented. Primary PubMed/official PDB searches and cached full-text or curated experimental evidence support this manual review. The PAINT-loss command reported the accession absent from the family tree; it cannot establish absence of lineage losses.
 
-Q5L3C1 is GK0274 from HTA426. Official mappings identify it in4NAE/4NAF;4MM1 is the different archaeal O26652 comparator. PMID21761520/24684232 caches are abstract-only; the target's reviewed ECO0000269 FUNCTION/CATALYTIC ACTIVITY statement supplies target-specific C35 chemistry [UniProt Q5L3C1, “producing heptaprenylglyceryl phosphate (HepGP)”]. Curated weaker C20 use is not a reason to replace the physiological C35 core with GGGPS. No experimental row is rejected merely because the full paper is inaccessible. Magnesium binding remains an explicitly identified HAMAP mechanistic inference.
+Q5L3C1 is GK0274 from HTA426. Official mappings identify it in4NAE/4NAF;4MM1 is the different archaeal O26652 comparator. PMID21761520/24684232 caches are abstract-only; the target's reviewed ECO0000269 FUNCTION/CATALYTIC ACTIVITY statement supplies target-specific C35 chemistry [source: file:GEOKA/pcrB/pcrB-uniprot.txt "producing heptaprenylglyceryl phosphate (HepGP)"] (UniProt Q5L3C1). Curated weaker C20 use is not a reason to replace the physiological C35 core with GGGPS. No experimental row is rejected merely because the full paper is inaccessible. Magnesium binding remains an explicitly identified HAMAP mechanistic inference.
 
 ### Primary-access follow-up
 

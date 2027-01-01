@@ -11,9 +11,7 @@
 - Sequence check (bioinformatics/RESULTS.md): PLP lysine K174 retained; K7TR93 is 96.6%
   identical to P43284 and 98.2% to P43283, so the Swiss-Prot TSB2 cDNA is not a near-exact
   match. Not treated as a defect; question raised.
-- Key evidence: [PMID:1356534 "Together, the biochemical, genetic, and molecular data verify
-  the identity of orp1 and orp2 as duplicate structural genes for the beta subunit of
-  tryptophan synthase."]; PMID:18430213 shows beta activity in both the beta2 and
+- Key evidence: [source: PMID:1356534 "Together, the biochemical, genetic, and molecular data verify the identity of orp1 and orp2 as duplicate structural genes for the beta subunit of tryptophan synthase."]; PMID:18430213 shows beta activity in both the beta2 and
   alpha2beta2 fractions of the Zmtsb1 single mutant (TSB2 remaining).
 - Decisions:
   - GO:0000162 (IBA, IEA): ACCEPT, core process.

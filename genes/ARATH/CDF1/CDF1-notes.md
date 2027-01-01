@@ -12,26 +12,13 @@
 
 ## Function summary with provenance
 
-- Repressor of CO, degraded by FKF1: [PMID:16002617 "FKF1 physically interacts with CDF1, and CDF1
-  protein is more stable in fkf1 mutants."] [PMID:16002617 "CDF1 and CO are expressed in the same
-  tissues, and CDF1 binds to the CO promoter."]
-- GI dependence: [PMID:17872410 "FKF1 function is dependent on GI, which interacts with a CO repressor,
-  CYCLING DOF FACTOR 1 (CDF1), and controls CDF1 stability."] [PMID:17872410 "GI, FKF1, and CDF1
-  proteins associate with CO chromatin."]
-- Direct FT repression: [PMID:22628657 "indicating that CDF1 binds to the FT promoter regions in the
-  morning."] [PMID:22628657 "These results indicate that CDF1 protein represses FT transcription
-  independently of CO transcription."]
-- Mechanism via TOPLESS: [PMID:28752516 "This TPL interaction confers a repressive function on CDF1, as
-  mutations of the N-terminal TPL binding domain largely impair the ability of CDF1 protein to repress
-  its targets."]
-- Redundancy with other CDFs: [PMID:19619493 "Combining mutations in four of these, including CYCLING DOF
-  FACTOR 2 (CDF2), caused photoperiod-insensitive early flowering by increasing CO mRNA levels."]
-- Structure: [PMID:40263610 "Here we present the crystal structure of the Dof domain of CYCLING DOF
-  FACTOR 1 (CDF1)"]
-- Non-flowering outputs of the GI-CDF module: [PMID:25600594 "the CDFs function downstream of GI,
-  influencing responses to freezing temperatures and growth, but are not necessary for proper clock
-  function."]; hypocotyl elongation in short days [PMID:32379360 "Similar results were observed for
-  CDF1."]
+- Repressor of CO, degraded by FKF1: [source: PMID:16002617 "FKF1 physically interacts with CDF1, and CDF1 protein is more stable in fkf1 mutants."] [source: PMID:16002617 "CDF1 and CO are expressed in the same tissues, and CDF1 binds to the CO promoter."]
+- GI dependence: [source: PMID:17872410 "FKF1 function is dependent on GI, which interacts with a CO repressor, CYCLING DOF FACTOR 1 (CDF1), and controls CDF1 stability."] [source: PMID:17872410 "GI, FKF1, and CDF1 proteins associate with CO chromatin."]
+- Direct FT repression: [source: PMID:22628657 "indicating that CDF1 binds to the FT promoter regions in the morning."] [source: PMID:22628657 "These results indicate that CDF1 protein represses FT transcription independently of CO transcription."]
+- Mechanism via TOPLESS: [source: PMID:28752516 "This TPL interaction confers a repressive function on CDF1, as mutations of the N-terminal TPL binding domain largely impair the ability of CDF1 protein to repress its targets."]
+- Redundancy with other CDFs: [source: PMID:19619493 "Combining mutations in four of these, including CYCLING DOF FACTOR 2 (CDF2), caused photoperiod-insensitive early flowering by increasing CO mRNA levels."]
+- Structure: [source: PMID:40263610 "Here we present the crystal structure of the Dof domain of CYCLING DOF FACTOR 1 (CDF1)"]
+- Non-flowering outputs of the GI-CDF module: [source: PMID:25600594 "the CDFs function downstream of GI, influencing responses to freezing temperatures and growth, but are not necessary for proper clock function."]; hypocotyl elongation in short days [source: PMID:32379360 "Similar results were observed for CDF1."]
 
 ## Curation decisions
 
@@ -50,5 +37,5 @@
 
 - Chloroplast organization IMP (PMID:22383539): the publication was re-fetched with full text from PMC
   (`just fetch-pmid 22383539 --force`). The full text names CDF1 as an END (enhanced deetiolation) gene
-  [PMID:22383539 "Three of these END genes encode transcription factors: SMZ , CDF1 , and RAP2.6 ."].
+  [source: PMID:22383539 "Three of these END genes encode transcription factors: SMZ , CDF1 , and RAP2.6 ."].
   Changed UNDECIDED -> KEEP_AS_NON_CORE.

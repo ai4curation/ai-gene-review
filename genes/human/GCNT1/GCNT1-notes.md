@@ -9,12 +9,9 @@ GOA cites.
 
 ### Core activity is unusually cleanly established
 
-[PMID:1329093 "enabled us to demonstrate unequivocally that the cDNA encodes the
-core 2 beta-1,6-N-acetylglucosaminyltransferase, the enzyme responsible for the
-formation of Gal beta 1-3(GlcNAc beta 1-6)GalNAc structures"] — and, importantly
+[source: PMID:1329093 "enabled us to demonstrate unequivocally that the cDNA encodes the core 2 beta-1,6-N-acetylglucosaminyltransferase, the enzyme responsible for the formation of Gal beta 1-3(GlcNAc beta 1-6)GalNAc structures"] — and, importantly
 for a large family where paralog mis-assignment is the standing risk,
-[PMID:1329093 "No activity with this enzyme was detected toward the acceptors for
-other beta 1-6GlcNAc transferases"]. The negative specificity control is what
+[source: PMID:1329093 "No activity with this enzyme was detected toward the acceptors for other beta 1-6GlcNAc transferases"]. The negative specificity control is what
 makes the specific MF term safe here.
 
 ### Nuclear speckles: an antibody artefact, and how it was established
@@ -60,8 +57,7 @@ selectin ligand. Two things from reading the full text of PMID:23027862:
 - The tethering/rolling/ICAM-1 assays were run on **GOLPH3-depleted** cells, not
   GCNT1-depleted cells — a two-step inference through enzyme mislocalisation.
 - Direct GCNT1 knockdown *was* done, for the biosynthetic readout only:
-  [PMID:23027862 "following the treatment with C2GnT1 siRNA, there was a 74.6%
-  decrease in PSGL-1-associated C2-O-sLe x"], with PSGL-1 protein level unchanged.
+  [source: PMID:23027862 "following the treatment with C2GnT1 siRNA, there was a 74.6% decrease in PSGL-1-associated C2-O-sLe x"], with PSGL-1 protein level unchanged.
 
 So the biosynthetic process annotation is directly supported; the cell-behaviour
 terms are downstream and non-core. `GO:0060352 cell adhesion molecule production`
@@ -70,8 +66,7 @@ produced, only differently glycosylated.
 
 ### Gated lead — possible shedding
 
-[PMID:35279766 "we found unique peptides mapping to CHST14, GCNT1, B4GALNT1,
-MAN1C1 and XYLT2"] — GCNT1 peptides appear among Golgi enzymes whose abundance
+[source: PMID:35279766 "we found unique peptides mapping to CHST14, GCNT1, B4GALNT1, MAN1C1 and XYLT2"] — GCNT1 peptides appear among Golgi enzymes whose abundance
 tracks SPPL3 expression. GCNT1 has no extracellular annotation in GOA. Recorded
 as a `suggested_questions` lead only, **not** asserted: a single peptide
 observation in a study focused on SPPL3 is not sufficient, and the same standard
@@ -80,7 +75,5 @@ was applied in marking GALNT1's extracellular annotation over-annotated.
 ### Localization nuance
 
 `GO:0005802 trans-Golgi network` marked over-annotated: the paper reports
-[PMID:23027862 "Our data also indicate partial co-localization of C2GnT1 with a
-trans- Golgi marker TGN46"] and [PMID:23027862 "We found a higher degree of
-colocalization of a cis- Golgi protein GM130"], i.e. distribution across the
+[source: PMID:23027862 "Our data also indicate partial co-localization of C2GnT1 with a trans- Golgi marker TGN46"] and [source: PMID:23027862 "We found a higher degree of colocalization of a cis- Golgi protein GM130"], i.e. distribution across the
 stack with a cis-lean, which `GO:0031985 Golgi cisterna` describes better.

@@ -9,16 +9,13 @@ product X2JEK1 has its own review in `genes/DROME/CG34171/`. Fetched with
 
 Deep research: I reused the gene-level Falcon report in the sibling folder
 (`CG34171/CG34171-deep-research-falcon.md`, run with X2JEK1). It found no
-CG34171-specific study [file:DROME/CG34171/CG34171-deep-research-falcon.md "No CG34171-specific
-loss-of-function, gain-of-function, RNAi, infection, developmental, or biochemical phenotype was
-found."]. Its "CLIP subfamily" framing comes from ARBA. A8DZ15 has no clip domain: the
+CG34171-specific study [source: file:DROME/CG34171/CG34171-deep-research-falcon.md "No CG34171-specific loss-of-function, gain-of-function, RNAi, infection, developmental, or biochemical phenotype was found."]. Its "CLIP subfamily" framing comes from ARBA. A8DZ15 has no clip domain: the
 S1 domain starts at residue 38, right after the 16-residue signal peptide.
 
 ### Sequence and catalytic status
 - The S1 domain (38-265) has H72 and D124 at the trypsin His and Asp columns and F222 at the Ser
   column [file:DROME/CG34171__A8DZ15/CG34171__A8DZ15-bioinformatics/RESULTS.md]. This agrees with
-  the earlier two-mode MAFFT analysis [file:DROME/CG34171/CG34171-bioinformatics/RESULTS.md
-  "A8DZ15 has F222 at the serine-equivalent position."].
+  the earlier two-mode MAFFT analysis [source: file:DROME/CG34171/CG34171-bioinformatics/RESULTS.md "A8DZ15 has F222 at the serine-equivalent position."].
 - The C-terminal residues 274-292 (FIADRFSLFSFIILMLSIV) are strongly hydrophobic (mean KD 2.01).
   UniProt does not annotate them. This could be a GPI signal or a membrane anchor. Unresolved.
 

@@ -16,24 +16,24 @@ partly distinct ligand specificity:
    from NRP1: NRP2 binds SEMA3C and SEMA3F (historically Sema E / Sema IV) with
    high affinity but, unlike NRP1, not Sema III/SEMA3A. Signalling is transduced
    with plexin partners. Underlies axon guidance and neuronal development.
-   [PMID:9331348 "neuropilin-2 shows high affinity binding only to Sema E and Sema IV"]
-   [PMID:9288754 "neuropilin and neuropilin-2 are expressed in overlapping, yet distinct, populations of neurons"]
+   [source: PMID:9331348 "neuropilin-2 shows high affinity binding only to Sema E and Sema IV"]
+   [source: PMID:9288754 "neuropilin and neuropilin-2 are expressed in overlapping, yet distinct, populations of neurons"]
 
 2. **VEGF co-receptor**, with a lymphatic emphasis: NRP2 binds VEGF-165 and
    VEGF-145 isoforms of VEGF-A and, most distinctively, the mature form of
    VEGF-C, acting as co-receptor with VEGFR-3 (FLT4) in lymphangiogenesis.
-   [PMID:25752543 "Vascular endothelial growth factor C (VEGF-C) is a potent lymphangiogenic cytokine that signals via the coordinated action of two cell surface receptors, Neuropilin-2 (Nrp2) and VEGFR-3"]
+   [source: PMID:25752543 "Vascular endothelial growth factor C (VEGF-C) is a potent lymphangiogenic cytokine that signals via the coordinated action of two cell surface receptors, Neuropilin-2 (Nrp2) and VEGFR-3"]
 
 3. **Soluble isoform.** An alternatively spliced secreted form (s9NRP2) lacking
    the TM and cytoplasmic domains is released by cells; the structural work shows
    the endogenous s9Nrp2 splice form can act as a selective VEGF-C inhibitor.
-   [PMID:11112349 "there are truncated NRPs as well, which contain only the extracellular a/CUB and b/coagulation factor domains. These genes encode proteins that are soluble (sNRP)"]
-   [PMID:25752543 "the endogenous secreted splice form of Nrp2, s9Nrp2, may function as a selective inhibitor of VEGF-C"]
+   [source: PMID:11112349 "there are truncated NRPs as well, which contain only the extracellular a/CUB and b/coagulation factor domains. These genes encode proteins that are soluble (sNRP)"]
+   [source: PMID:25752543 "the endogenous secreted splice form of Nrp2, s9Nrp2, may function as a selective inhibitor of VEGF-C"]
 
 4. **Pathogen entry.** NRP2 (like NRP1) is bound by the SARS-CoV-2 spike CendR
    motif, and it is a receptor for human cytomegalovirus pentamer-dependent entry
    (UniProt, PMID:30057110).
-   [PMID:33082294 "cell surface neuropilin-1 (NRP1) and NRP2 receptors"]
+   [source: PMID:33082294 "cell surface neuropilin-1 (NRP1) and NRP2 receptors"]
 
 ## Annotation-review decisions (key points)
 
@@ -75,7 +75,7 @@ Provenance: cached `publications/PMID_*.md` (abstract-only for 9288754, 9331348,
 - **GO:0002116 semaphorin receptor complex** -> ACCEPT, consistent with NRP1; added as
   in_complex of the semaphorin co-receptor core function.
 - **GO:0005576 extracellular region**: explained by the secreted soluble isoform
-  s9NRP2 (O60462-6) [PMID:25752543 "We find that s9Nrp2 forms a stable dimer that potently inhibits VEGF-C/Nrp2 binding and cellular signaling"].
+  s9NRP2 (O60462-6) [source: PMID:25752543 "We find that s9Nrp2 forms a stable dimer that potently inhibits VEGF-C/Nrp2 binding and cellular signaling"].
 - **GO:0005021 TAS PMID:9331348** (Neuron 1997 Sep) predates the first identification
   of a neuropilin as a VEGF receptor (PMID:9529250, Cell 1998 Mar 20): WRONG_REFERENCE
   source defect against PINC (CONFIRMED, CHECK).
@@ -93,9 +93,9 @@ they are written down here, with the queries re-run on 2026-12-11.
 - **New GO:0001946 lymphangiogenesis row (ISO from mouse Nrp2, MGI:MGI:1100492).**
   - *Participation.* NRP2 binds VEGF-C and presents it to VEGFR3 on lymphatic tip cells,
     doing part of the signalling work of sprouting
-    [PMID:20065093 "Thus, interaction between Nrp2 and VEGFR3 mediates proper lymphatic vessel sprouting in response to VEGF-C."];
+    [source: PMID:20065093 "Thus, interaction between Nrp2 and VEGFR3 mediates proper lymphatic vessel sprouting in response to VEGF-C."];
     the loss-of-function phenotype is in
-    [PMID:12361971 "Homozygous Nrp2 mutants show absence or severe reduction of small lymphatic vessels and capillaries during development."].
+    [source: PMID:12361971 "Homozygous Nrp2 mutants show absence or severe reduction of small lymphatic vessels and capillaries during development."].
   - *Comparator check, by term id.* QuickGO annotation search with goId=GO:0001946 and
     descendants. The receptor-side genes of the same pathway carry it: human FLT4 (P35916)
     returns 3 rows, including GO:0001946 by IMP from PMID:19779139.
@@ -109,9 +109,9 @@ they are written down here, with the queries re-run on 2026-12-11.
   - Because mouse Nrp2 has no such row, the ISO has no source annotation to transfer; the row
     now says it is equally a request to MGI.
 - **HCMV entry (GO:0046718, NEW).** The UniProt statement behind it, curated with the paper
-  [file:human/NRP2/NRP2-uniprot.txt "(Microbial infection) Acts as a receptor for human cytomegalovirus pentamer-dependent entry in epithelial and endothelial cells."]
+  [source: file:human/NRP2/NRP2-uniprot.txt "(Microbial infection) Acts as a receptor for human cytomegalovirus pentamer-dependent entry in epithelial and endothelial cells."]
   and the paper itself
-  [PMID:30057110 "We identify neuropilin-2 (Nrp2) as the receptor for HCMV-pentamer infection in epithelial/endothelial cells"].
+  [source: PMID:30057110 "We identify neuropilin-2 (Nrp2) as the receptor for HCMV-pentamer infection in epithelial/endothelial cells"].
 - **PMID:21245381 rows (GO:0001938, GO:0010595, GO:0019838).** BHF-UCL curated this paper to
   NRP1 (14 rows) and NRP2 (3 rows) on the same day, 2011-08-25 (QuickGO by reference,
   2026-12-11). A same-day batch across the family is deliberate practice, so no

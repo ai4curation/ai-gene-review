@@ -15,7 +15,7 @@ Ran a blinded OpenScientist `function_hypothesis` job on the seed "CRYAA has pro
 **What was adopted.** The run's *mechanism* is sound and agrees with the existing review, so it was wired in as corroboration for keeping `action: REMOVE`:
 
 - P02489 has "no nucleotide-binding site and no ATPase domain" — a single alpha-crystallin domain protein cannot be an autonomous foldase.
-- The productive refolding step belongs to downstream ATP-dependent Hsp70/Hsp100 [PMID:34055885 "Formation of these assemblies facilitates subsequent Hsp70 and Hsp100 chaperone-dependent disaggregation and substrate refolding into native species"; PMID:35281256 "HSPBs act as ATP-independent holdases, avoiding misfolded substrates aggregation"].
+- The productive refolding step belongs to downstream ATP-dependent Hsp70/Hsp100 [source: PMID:34055885 "Formation of these assemblies facilitates subsequent Hsp70 and Hsp100 chaperone-dependent disaggregation and substrate refolding into native species"] [source: PMID:35281256 "HSPBs act as ATP-independent holdases, avoiding misfolded substrates aggregation"].
 - Usefully, the run identified the primary evidence *behind* the positive IBA, and it is paralog-derived: PMID:8093612 (Jakob 1993) assayed "murine Hsp25, human Hsp27, and bovine alpha-B-crystallin" — **alphaA was not tested**; PMID:1438232 (Horwitz 1992) used unfractionated alpha-crystallin (alphaA+alphaB) with a CD readout. Both are now recorded in the review as explicit counter-evidence to the REMOVE, with the reason they do not establish autonomous alphaA foldase activity.
 
 **What was rejected, and why.** The run's two headline claims about the annotation set are factually wrong, checked against `CRYAA-goa.tsv` and OLS:

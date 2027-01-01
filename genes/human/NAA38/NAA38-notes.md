@@ -6,7 +6,7 @@
 
 ## Function
 - Auxiliary component of NatC; NatC acetylates N-terminal Met before bulky/hydrophobic residues.
-  [UniProt FUNCTION "Auxillary component of the N-terminal acetyltransferase C (NatC) complex which catalyzes acetylation of N-terminal methionine residues"]
+  [source: file:human/NAA38/NAA38-uniprot.txt "Auxillary component of the N-terminal acetyltransferase C (NatC) complex which catalyzes acetylation of N-terminal methionine residues"] (UniProt FUNCTION)
 - NatC N-terminal acetylation protects substrates from N-end-rule ubiquitination/degradation. [PMID:37891180]
 - NatC KD -> p53-dependent apoptosis. [PMID:19398576]
 

@@ -6,7 +6,7 @@
 - Literature synthesis with provenance in `mus312-deep-research-manual.md` (manual; no deep-research provider used).
 
 ## Decisions
-- Protein binding rows (MEI-9, SLX1 partners) -> MODIFY to GO:0030674 protein-macromolecule adaptor activity [PMID:25205745 "MUS312 is a scaffolding protein that interacts physically and functionally with both MEI-9 (the Drosophila ortholog of Rad1/XPF) and SLX1"], consistent with the human SLX4 review.
+- Protein binding rows (MEI-9, SLX1 partners) -> MODIFY to GO:0030674 protein-macromolecule adaptor activity [source: PMID:25205745 "MUS312 is a scaffolding protein that interacts physically and functionally with both MEI-9 (the Drosophila ortholog of Rad1/XPF) and SLX1"], consistent with the human SLX4 review.
 - Oocyte fate determination (IMP, PMID:18957704) -> MARK_AS_OVER_ANNOTATED: checkpoint-mediated delay shared by all crossover-defective mutants, suppressed by pch2.
 - DNA replication (InterPro2GO) -> MARK_AS_OVER_ANNOTATED.
 - DNA metabolic process (ARBA) -> MODIFY to DNA repair + resolution of meiotic recombination intermediates.

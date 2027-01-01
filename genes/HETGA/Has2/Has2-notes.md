@@ -13,28 +13,28 @@ no experimental GO annotations on this protein.
 The single most important fact for this review is that GOA's evidence codes **understate**
 what is known. Tian et al. cloned the NMR *HAS2* cDNA and expressed it heterologously:
 
-> [PMID:23783513 "Indeed, when the cDNA for the naked mole-rat HAS2 was overexpressed in human HEK293 cells, they began secreting HMW-HA"]
+> [source: PMID:23783513 "Indeed, when the cDNA for the naked mole-rat HAS2 was overexpressed in human HEK293 cells, they began secreting HMW-HA"]
 
 Methods confirm this is a direct assay of the product of the NMR coding sequence in a
 heterologous host:
 
-> [PMID:23783513 "HEK293 cells were transfected with an expression vector containing HAS2 under the CMV promoter and allowed to express HAS2 for 2 days, after which HA secreted into the media was analyzed by pulse-field gel."]
+> [source: PMID:23783513 "HEK293 cells were transfected with an expression vector containing HAS2 under the CMV promoter and allowed to express HAS2 for 2 days, after which HA secreted into the media was analyzed by pulse-field gel."]
 
 That is **IDA-grade evidence for GO:0050501 hyaluronan synthase activity on G5AY81**, not
 an ortholog projection. Independently, loss of function in NMR cells abolishes the product:
 
-> [PMID:23783513 "We then generated H-Ras V12 and SV40 LT expressing naked mole-rat cells, in which HMW-HA was abolished by either integrating shRNA targeting HAS2"]
+> [source: PMID:23783513 "We then generated H-Ras V12 and SV40 LT expressing naked mole-rat cells, in which HMW-HA was abolished by either integrating shRNA targeting HAS2"]
 
 which is **IMP-grade evidence for GO:0030213 hyaluronan biosynthetic process**. The
 functional consequence:
 
-> [PMID:23783513 "This experiment establishes HMW-HA, produced by HAS2, as a key component responsible for the elevated cancer resistance of the naked mole-rat."]
+> [source: PMID:23783513 "This experiment establishes HMW-HA, produced by HAS2, as a key component responsible for the elevated cancer resistance of the naked mole-rat."]
 
 The gain-of-function complement was later done in a whole animal — a transgenic mouse
 carrying the NMR gene:
 
-> [PMID:37612507 "nmrHas2 mice showed an increase in hyaluronan levels in several tissues, and a lower incidence of spontaneous and induced cancer, extended lifespan and improved healthspan."]
-> [PMID:37612507 "analysis using pulse-field gel electrophoresis showed that hyaluronan extracted from the tissues of nmrHas2 mice was more abundant and had a higher molecular mass in the muscle, heart, kidneys and small intestine"]
+> [source: PMID:37612507 "nmrHas2 mice showed an increase in hyaluronan levels in several tissues, and a lower incidence of spontaneous and induced cancer, extended lifespan and improved healthspan."]
+> [source: PMID:37612507 "analysis using pulse-field gel electrophoresis showed that hyaluronan extracted from the tissues of nmrHas2 mice was more abundant and had a higher molecular mass in the muscle, heart, kidneys and small intestine"]
 
 So the core MF and BP are supported by NMR-specific gain-of-function (heterologous cells
 and transgenic mice) *and* loss-of-function (shRNA in NMR fibroblasts). This is unusually
@@ -42,14 +42,14 @@ strong for a species with essentially no experimental GOA coverage.
 
 ### 1.2 Sequence: two Asn→Ser substitutions in the catalytic loop
 
-> [PMID:23783513 "Two Asparagines that are 100% conserved among mammals were replaced with Serines in the naked mole-rat HAS2."]
-> [PMID:23783513 "The conserved regions carrying Asparagine to Serine substitutions correspond to the cytoplasmic loop containing the enzyme’s active site."]
+> [source: PMID:23783513 "Two Asparagines that are 100% conserved among mammals were replaced with Serines in the naked mole-rat HAS2."]
+> [source: PMID:23783513 "The conserved regions carrying Asparagine to Serine substitutions correspond to the cytoplasmic loop containing the enzyme’s active site."]
 
 Comparative work refines this: one of the two is not NMR-private, and the gene is otherwise
 strongly constrained across mammals:
 
-> [PMID:25948568 "Comparative screening revealed that one of the two putatively important HAS2 substitutions in the NMR predicted to have a significant effect on hyaluronan synthase function was uniquely shared by all African mole-rats."]
-> [PMID:25948568 "we found evidence of strong purifying selection acting on the HAS2 gene across all mammals, and the NMR remains unique in its particular HAS2 sequence"]
+> [source: PMID:25948568 "Comparative screening revealed that one of the two putatively important HAS2 substitutions in the NMR predicted to have a significant effect on hyaluronan synthase function was uniquely shared by all African mole-rats."]
+> [source: PMID:25948568 "we found evidence of strong purifying selection acting on the HAS2 gene across all mammals, and the NMR remains unique in its particular HAS2 sequence"]
 
 The purifying-selection result matters for curation: it is a positive argument that the
 conserved, ancestral functions of HAS2 (catalysis, ECM output, the developmental roles) are
@@ -58,56 +58,56 @@ replacement.
 
 ### 1.3 Expression is elevated, and degradation is slow
 
-> [PMID:23783513 "Naked mole-rat skin fibroblasts overexpressed HAS2, the enzyme responsible for the synthesis of HMW-HA in comparison with mouse and human fibroblasts"]
-> [PMID:38052795 "NMR and DMR had dramatically higher HAS2 expression."]
-> [PMID:37612507 "Has2 mainly produces HMM-HA and shows higher expression in naked mole-rats compared with in mice and humans"]
+> [source: PMID:23783513 "Naked mole-rat skin fibroblasts overexpressed HAS2, the enzyme responsible for the synthesis of HMW-HA in comparison with mouse and human fibroblasts"]
+> [source: PMID:38052795 "NMR and DMR had dramatically higher HAS2 expression."]
+> [source: PMID:37612507 "Has2 mainly produces HMM-HA and shows higher expression in naked mole-rats compared with in mice and humans"]
 
 The HA phenotype is a two-sided balance — synthesis up, catabolism down. The catabolic side
 is not Has2's doing:
 
-> [PMID:39009271 "Thus, unlike mTMEM2, nmrTMEM2 is not a physiological hyaluronidase."]
-> [PMID:38158036 "This phenomenon in NMRs is attributed to a higher processing and production capacity by some of their hyaluronan synthases, along with lower degradation by certain hyaluronidases."]
+> [source: PMID:39009271 "Thus, unlike mTMEM2, nmrTMEM2 is not a physiological hyaluronidase."]
+> [source: PMID:38158036 "This phenomenon in NMRs is attributed to a higher processing and production capacity by some of their hyaluronan synthases, along with lower degradation by certain hyaluronidases."]
 
 ### 1.4 Polymer length — the property that matters, and the one that is disputed
 
 HAS isoenzymes differ systematically in the length of the polymer they extrude, and HAS2 is
 the long-polymer synthase. This is generic mammalian biology, not an NMR peculiarity:
 
-> [PMID:38052795 "HAS1 and HAS3 synthesize polymers of relatively smaller size, while HAS2 synthesizes the longer polymers"]
-> [PMID:33846452 "the medium of mouse Has1 and Has3 transfectants contains HA with broad MW ranging from 0.2 to 2.0 MDa, while Has2 transfectants secrete very large HA with average MW > 2 MDa, possibly around 4 MDa"]
+> [source: PMID:38052795 "HAS1 and HAS3 synthesize polymers of relatively smaller size, while HAS2 synthesizes the longer polymers"]
+> [source: PMID:33846452 "the medium of mouse Has1 and Has3 transfectants contains HA with broad MW ranging from 0.2 to 2.0 MDa, while Has2 transfectants secrete very large HA with average MW > 2 MDa, possibly around 4 MDa"]
 
 The original NMR claim:
 
-> [PMID:23783513 "the HA secreted by naked mole-rat cells has a molecular weight of 6–12 MDa, while mouse and guinea pig HA ranges from 0.5–3 MDa"]
+> [source: PMID:23783513 "the HA secreted by naked mole-rat cells has a molecular weight of 6–12 MDa, while mouse and guinea pig HA ranges from 0.5–3 MDa"]
 
 **This magnitude is genuinely contested.** Del Marmol et al. re-measured by size-exclusion
 chromatography *and* gel electrophoresis and could not reproduce it:
 
-> [PMID:33846452 "We could not find ultra-high molecular weight HA (≥ 4 MDa) in NMR samples, in contrast to previous descriptions."]
-> [PMID:33846452 "NMR had larger amounts and higher molecular weight (maximum, around 2.5 MDa) of HA in serum and almost all tissues tested"]
+> [source: PMID:33846452 "We could not find ultra-high molecular weight HA (≥ 4 MDa) in NMR samples, in contrast to previous descriptions."]
+> [source: PMID:33846452 "NMR had larger amounts and higher molecular weight (maximum, around 2.5 MDa) of HA in serum and almost all tissues tested"]
 
 The consensus "myths" review adjudicates in favour of the *qualitative* claim while
 rejecting the *quantitative* one:
 
-> [PMID:34476892 "Naked mole‐rat hyaluronan is larger than hyaluronan from several other mammals examined and has unusual material properties."]
-> [PMID:34476892 "A recent analysis has demonstrated that naked mole‐rat hyaluronan has a high average molecular weight, but not greater than 2.5 MDa, whether from tissue or cell supernatant"]
-> [PMID:34476892 "Results may differ among research groups due to hyaluronan molecular weight being affected by the isolation procedure."]
+> [source: PMID:34476892 "Naked mole‐rat hyaluronan is larger than hyaluronan from several other mammals examined and has unusual material properties."]
+> [source: PMID:34476892 "A recent analysis has demonstrated that naked mole‐rat hyaluronan has a high average molecular weight, but not greater than 2.5 MDa, whether from tissue or cell supernatant"]
+> [source: PMID:34476892 "Results may differ among research groups due to hyaluronan molecular weight being affected by the isolation procedure."]
 
 It also flags that the mechanistic link from the two substitutions to processivity is not
 established:
 
-> [PMID:34476892 "it is unclear how the two mutations in the conserved catalytic core of the naked mole‐rat hyaluronan synthase 2 (HAS2) enzymes could lead to higher molecular weight, as a variety of sizes was produced when naked mole‐rat HAS2 was expressed in cancer cells."]
+> [source: PMID:34476892 "it is unclear how the two mutations in the conserved catalytic core of the naked mole‐rat hyaluronan synthase 2 (HAS2) enzymes could lead to higher molecular weight, as a variety of sizes was produced when naked mole‐rat HAS2 was expressed in cancer cells."]
 
 Direct evidence that HAS2 *sequence* (not just expression level) sets polymer length does
 exist in a sister subterranean species:
 
-> [PMID:38052795 "Strikingly, even when equal amount of mouse and BMR HAS2 were transfected, the size of HA secreted by BMR HAS2-expressing cells was still larger than that secreted by mouse HAS2-expressing cells"]
-> [PMID:38052795 "These results suggest that the sequence changes and differential expression levels of HAS2 contribute to accumulation of HMM-HA in subterranean species."]
+> [source: PMID:38052795 "Strikingly, even when equal amount of mouse and BMR HAS2 were transfected, the size of HA secreted by BMR HAS2-expressing cells was still larger than that secreted by mouse HAS2-expressing cells"]
+> [source: PMID:38052795 "These results suggest that the sequence changes and differential expression levels of HAS2 contribute to accumulation of HMM-HA in subterranean species."]
 
 Why length matters biologically (and therefore why it deserves an ontology term):
 
-> [PMID:32398747 "vHMM-HA (>6.1 MDa) has superior cytoprotective properties compared to the shorter HMM-HA."]
-> [PMID:32398747 "It protects not only NMR cells, but also mouse and human cells from stress-induced cell-cycle arrest and cell death in a polymer length-dependent manner."]
+> [source: PMID:32398747 "vHMM-HA (>6.1 MDa) has superior cytoprotective properties compared to the shorter HMM-HA."]
+> [source: PMID:32398747 "It protects not only NMR cells, but also mouse and human cells from stress-induced cell-cycle arrest and cell death in a polymer length-dependent manner."]
 
 **Curation stance taken:** I describe the NMR product as *unusually long / very-high-molecular-
 mass* and cite both the 6–12 MDa and the ≤2.5 MDa measurements, rather than asserting either
@@ -116,9 +116,9 @@ magnitude, only on the qualitative fact that HAS2 makes HA, which is not in disp
 
 ### 1.5 Downstream material and tissue consequences
 
-> [PMID:31036852 "In common with mouse HA, NMR HA forms a range of assemblies corresponding to a wide distribution of molecular weights."]
-> [PMID:31036852 "Unlike HA that is commercially available, NMR HA readily forms robust gels without the need for chemical cross-linking."]
-> [PMID:33112509 "Our study shows that NMRs are remarkably resistant to OA, and this resistance is likely conferred by high molecular weight HA."]
+> [source: PMID:31036852 "In common with mouse HA, NMR HA forms a range of assemblies corresponding to a wide distribution of molecular weights."]
+> [source: PMID:31036852 "Unlike HA that is commercially available, NMR HA readily forms robust gels without the need for chemical cross-linking."]
+> [source: PMID:33112509 "Our study shows that NMRs are remarkably resistant to OA, and this resistance is likely conferred by high molecular weight HA."]
 
 These support GO:0085029 extracellular matrix assembly as a real, direct downstream process
 for HAS2 output, but they are properties of the *polymer*, not of the *enzyme*, so they
@@ -130,35 +130,35 @@ inform the BP annotation rather than adding new MF claims.
 ISS transfers from **rat** Has2 (UniProtKB:O35776). Both are organ-level renal-physiology
 terms. The rat basis is medullary interstitial HA:
 
-> [PMID:33846452 "HA content in the mouse and rat renal medulla is known to be much higher than in the cortex and to increase during water loading"]
-> [PMID:33846452 "The role of this interstitial HA is likely to reduce water reabsorption and allow the excretion of diluted urine"]
+> [source: PMID:33846452 "HA content in the mouse and rat renal medulla is known to be much higher than in the cortex and to increase during water loading"]
+> [source: PMID:33846452 "The role of this interstitial HA is likely to reduce water reabsorption and allow the excretion of diluted urine"]
 
 Del Marmol et al. quantified HA in NMR kidney cortex and medulla separately, and the renal
 medulla is the **single tissue where the NMR runs against the species trend**:
 
-> [PMID:33846452 "The only exception is the renal medulla, in which HA content appeared lower in NMR than the other species."]
-> [PMID:33846452 "The renal medulla average HA content we found in the NMR (150 µg/g dry weight) is closer to that of desert gerbils"]
-> [PMID:33846452 "In the kidney, our results show a very similar HA localization between NMR, GP, and mice tissues"]
-> [PMID:33846452 "The NMR has no access to free water but shows only a moderate, not very high, kidney concentrating ability"]
+> [source: PMID:33846452 "The only exception is the renal medulla, in which HA content appeared lower in NMR than the other species."]
+> [source: PMID:33846452 "The renal medulla average HA content we found in the NMR (150 µg/g dry weight) is closer to that of desert gerbils"]
+> [source: PMID:33846452 "In the kidney, our results show a very similar HA localization between NMR, GP, and mice tissues"]
+> [source: PMID:33846452 "The NMR has no access to free water but shows only a moderate, not very high, kidney concentrating ability"]
 
 and, importantly, the authors say the actual physiological test has never been done in NMR:
 
-> [PMID:33846452 "we do not know how the NMR renal medullary HA content would respond to water loading"]
+> [source: PMID:33846452 "we do not know how the NMR renal medullary HA content would respond to water loading"]
 
 There is a countervailing observation from the original paper, based on whole-kidney alcian
 blue rather than quantitative cortex/medulla assay:
 
-> [PMID:23783513 "Naked mole-rat skin, heart, brain and kidney were highly enriched for HA"]
+> [source: PMID:23783513 "Naked mole-rat skin, heart, brain and kidney were highly enriched for HA"]
 
 and the transgenic mouse does raise kidney HA when the NMR gene is expressed
-[PMID:37612507 "...more abundant and had a higher molecular mass in the muscle, heart, kidneys and small intestine"], but that is a mouse kidney driven by a CAG promoter, not NMR renal
+[source: PMID:37612507 "...more abundant and had a higher molecular mass in the muscle, heart, kidneys and small intestine"], but that is a mouse kidney driven by a CAG promoter, not NMR renal
 physiology.
 
 **Conclusion:** the rat organ-physiology terms are transferred on sequence similarity alone,
 into a species whose renal medullary HA is the one measurement that does *not* follow the NMR
 pattern and whose urine-concentrating physiology is explicitly described as unremarkable. This
 is not enough to call the function contradicted — HA is present in the NMR medulla around the
-vasa recta [PMID:33846452 "In the kidney medulla, HA is found mainly around the vasa recta"] —
+vasa recta [source: PMID:33846452 "In the kidney medulla, HA is found mainly around the vasa recta"] —
 but it is enough to call the transfer an over-annotation. Both get
 `MARK_AS_OVER_ANNOTATED`, not `REMOVE`, with the resolving experiment named (a water-loading
 protocol with medullary HA quantification and urine osmolality).
@@ -170,13 +170,10 @@ protocol with medullary HA quantification and urine osmolality).
 (UniProtKB:P70312), grounded in mouse *Has2* knockouts. There is no NMR-specific evidence
 for or against them. Two things argue for retaining rather than deleting:
 
-1. Strong purifying selection on HAS2 across mammals [PMID:25948568 "we found evidence of
-   strong purifying selection acting on the HAS2 gene across all mammals, and the NMR remains
-   unique in its particular HAS2 sequence"] — the ancestral developmental role is very
+1. Strong purifying selection on HAS2 across mammals [source: PMID:25948568 "we found evidence of strong purifying selection acting on the HAS2 gene across all mammals, and the NMR remains unique in its particular HAS2 sequence"] — the ancestral developmental role is very
    unlikely to have been lost.
 2. The NMR's HA phenotype is explicitly **postnatal**, i.e. the embryonic behaviour of the
-   enzyme is not the divergent part: [PMID:37612507 "In the naked mole-rat, HMM-HA begins to
-   accumulate postnatally"].
+   enzyme is not the divergent part: [source: PMID:37612507 "In the naked mole-rat, HMM-HA begins to accumulate postnatally"].
 
 But they are developmental processes of a pleiotropic ECM enzyme, not what HAS2 is *for* in
 the NMR, so they are `KEEP_AS_NON_CORE`.
@@ -186,7 +183,7 @@ the NMR, so they are `KEEP_AS_NON_CORE`.
 HAS enzymes are polytopic plasma-membrane proteins that polymerise HA on the cytoplasmic face
 and extrude it directly outward:
 
-> [PMID:33846452 "Three HA synthase isoforms (HAS1, HAS2, and HAS3), present in all mammals, synthesize HA at different rates, directly from the inner aspect of the plasma membrane into the extracellular matrix, and with different average sizes."]
+> [source: PMID:33846452 "Three HA synthase isoforms (HAS1, HAS2, and HAS3), present in all mammals, synthesize HA at different rates, directly from the inner aspect of the plasma membrane into the extracellular matrix, and with different average sizes."]
 
 So `GO:0005886 plasma membrane` is the functional site (ACCEPT, core). The remaining CC terms
 (`GO:0005789` ER membrane, `GO:0000139` Golgi membrane, `GO:0005794` Golgi apparatus,
@@ -269,9 +266,7 @@ correct conserved mechanism, zero coverage of what makes the ortholog interestin
 - Whether the two Asn→Ser substitutions are *causally* responsible for longer polymer, as
   opposed to expression level plus low hyaluronidase activity. PMID:34476892 says explicitly
   this is unclear; the closest positive evidence is from blind mole-rat HAS2, not NMR
-  [PMID:38052795 "Strikingly, even when equal amount of mouse and BMR HAS2 were transfected,
-  the size of HA secreted by BMR HAS2-expressing cells was still larger than that secreted by
-  mouse HAS2-expressing cells"].
+  [source: PMID:38052795 "Strikingly, even when equal amount of mouse and BMR HAS2 were transfected, the size of HA secreted by BMR HAS2-expressing cells was still larger than that secreted by mouse HAS2-expressing cells"].
 - The actual maximum molecular mass of NMR HA (6–12 MDa vs ≤2.5 MDa). Two labs, two methods,
   no reconciliation; the myths review attributes the discrepancy to isolation procedure.
 - Whether NMR renal medullary HA responds to water loading as in rat — the experiment that

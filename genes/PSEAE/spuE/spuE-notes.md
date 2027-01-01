@@ -7,15 +7,10 @@ Paralog of SpuD (57% identical) in the spuDEFGH ABC transporter locus.
 ## Literature (no deep-research provider available; own reading)
 
 - Lu et al. 2002 (full text cached, PMC135167): spuE mutant greatly reduced in
-  spermidine uptake [PMID:12081945 "Second, spermidine uptake is inducible in
-  spermidine-grown cells and is greatly reduced in either spuD or spuE mutant
-  (Fig."]. PseudoCAP IMP source for polyamine transport.
+  spermidine uptake [source: PMID:12081945 "Second, spermidine uptake is inducible in spermidine-grown cells and is greatly reduced in either spuD or spuE mutant (Fig."]. PseudoCAP IMP source for polyamine transport.
 - Wu et al. 2012 (abstract only; UniProt curated text from this paper): SpuE
-  binds spermidine exclusively [PMID:22300763 "we found that SpuD is a
-  putrescine-preferential binding protein, while SpuE binds to spermidine
-  exclusively."]; a Trp271Phe substitution gives SpuE substantial putrescine
-  affinity [PMID:22300763 "substitution of Trp271 by Phe enabled SpuE to gain
-  substantial binding affinity for putrescine"]. UniProt: "Binds spermidine
+  binds spermidine exclusively [source: PMID:22300763 "we found that SpuD is a putrescine-preferential binding protein, while SpuE binds to spermidine exclusively."]; a Trp271Phe substitution gives SpuE substantial putrescine
+  affinity [source: PMID:22300763 "substitution of Trp271 by Phe enabled SpuE to gain substantial binding affinity for putrescine"]. UniProt: "Binds spermidine
   with high affinity (KD=14.3 nM). Does not bind putrescine, cadaverine or
   spermine." PseudoCAP IDA source for spermidine binding. UniProt also records
   reduced T3SS induction in the spuE mutant (not annotated in GOA; not added).

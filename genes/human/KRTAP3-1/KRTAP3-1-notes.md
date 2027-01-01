@@ -4,13 +4,13 @@ Family-batched review of keratin-associated proteins (2026-10-24). KRTAP3-1 is a
 
 ## Literature (verified, quotes verbatim from cached abstracts/full text)
 
-- Describes the chromosome 17q12-21 KAP cluster, including KRTAP3 genes, and KAP cortex expression. [PMID:11279113 "Hair follicle in situ hybridization data for single members of five different KAP multigene families all showed localization of the respective mRNAs to the upper cortex of the hair shaft."]
-- Rogers et al. 2006 review of human KAP families (abstract only cached). [PMID:16939781 "This review describes the currently known human KAP families, their genomic organization, and their characteristics of expression."]
-- Wu et al. 2008, molecular evolution of the KRTAP family in mammals (full text). [PMID:18721477 "In the hair cortex, hair keratins IFs are embedded in an in interfilamentous matrix, which consists of hair keratin-associated proteins (KATAP, usually abbreviated as KAP) [26]."]
-- States the matrix and disulfide-stabilising role of KAPs. [PMID:29391282 "KAPs are the major constituent of the matrix between the hair keratin intermediate filaments (IFs), and stabilise hair structure by extensive disulfide bonding."]
-- Review of human KAP1 family, with general statement of KAP role. [PMID:12895003 "Keratin-associated proteins are involved in the formation of the cross-linked network of the keratin-intermediate filament proteins that support hair fibers."]
-- Sequence-repeat analysis of human KAPs and how they interact with IFs. [PMID:16713301 "This may give additional conformational flexibility to the chain and hence allow the A pentapeptides greater opportunity to interact appropriately with the IF via disulphide bonds, ionic interactions and/or hydrogen bonding."]
-- Review of KRTAP evolution and use in wool breeding. [PMID:29797267 "KRTAP gene variants thus should provide information for improved wool by sheep and goat breeding."]
+- Describes the chromosome 17q12-21 KAP cluster, including KRTAP3 genes, and KAP cortex expression. [source: PMID:11279113 "Hair follicle in situ hybridization data for single members of five different KAP multigene families all showed localization of the respective mRNAs to the upper cortex of the hair shaft."]
+- Rogers et al. 2006 review of human KAP families (abstract only cached). [source: PMID:16939781 "This review describes the currently known human KAP families, their genomic organization, and their characteristics of expression."]
+- Wu et al. 2008, molecular evolution of the KRTAP family in mammals (full text). [source: PMID:18721477 "In the hair cortex, hair keratins IFs are embedded in an in interfilamentous matrix, which consists of hair keratin-associated proteins (KATAP, usually abbreviated as KAP) [26]."]
+- States the matrix and disulfide-stabilising role of KAPs. [source: PMID:29391282 "KAPs are the major constituent of the matrix between the hair keratin intermediate filaments (IFs), and stabilise hair structure by extensive disulfide bonding."]
+- Review of human KAP1 family, with general statement of KAP role. [source: PMID:12895003 "Keratin-associated proteins are involved in the formation of the cross-linked network of the keratin-intermediate filament proteins that support hair fibers."]
+- Sequence-repeat analysis of human KAPs and how they interact with IFs. [source: PMID:16713301 "This may give additional conformational flexibility to the chain and hence allow the A pentapeptides greater opportunity to interact appropriately with the IF via disulphide bonds, ionic interactions and/or hydrogen bonding."]
+- Review of KRTAP evolution and use in wool breeding. [source: PMID:29797267 "KRTAP gene variants thus should provide information for improved wool by sheep and goat breeding."]
 
 ## Curation decisions
 

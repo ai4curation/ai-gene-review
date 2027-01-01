@@ -9,7 +9,7 @@ They are not repeated here.
 - A0A0K2YWP2_9HYPH: 54-aa TrEMBL fragment (NON_TER at both ends), PE 3, taxon 536018
   (species level), strain T-G1. Translated from EMBL LN864498 / CRL80388.1, the RT-PCR amplicon
   deposited by Bohu et al. 2015
-  [PMID:26236307 "The partial sequence of the orthologs of mesau_02205 for RT-PCR was also deposited in the EMBL database under the accession number LN864498."].
+  [source: PMID:26236307 "The partial sequence of the orthologs of mesau_02205 for RT-PCR was also deposited in the EMBL database under the accession number LN864498."].
   No gene name in UniProt. Not in any reference proteome.
 - Same protein as L0KKS2? No. The UniParc ids differ (UPI00067A44EE vs UPI00022DFB2D) and the sequences
   differ. The fragment aligns to L0KKS2 residues 207-260 at 48/54 identity (88.9%), without gaps

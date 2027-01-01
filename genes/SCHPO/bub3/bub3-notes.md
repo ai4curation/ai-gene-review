@@ -30,73 +30,73 @@
 
 - Identity and family: a non-enzymatic WD40 beta-propeller; the conserved Bub3 propeller binds
   Bub1 and Mad3 GLEBS peptides on the same top face
-  [PMID:17227844 "Crystal structures of these peptides with Bub3 show that the interactions for Mad3 and Bub1 are similar and mutually exclusive."].
+  [source: PMID:17227844 "Crystal structures of these peptides with Bub3 show that the interactions for Mad3 and Bub1 are similar and mutually exclusive."].
   The fission yeast bub1-dGLEBS allele confirms the architecture functionally
-  [PMID:19680287 "Bub1-ΔGLEBS did not localize to kinetochores, abolished Bub3 localization to kinetochores (supplementary Fig S6 online), but preserved SAC activity"].
+  [source: PMID:19680287 "Bub1-ΔGLEBS did not localize to kinetochores, abolished Bub3 localization to kinetochores (supplementary Fig S6 online), but preserved SAC activity"].
 - Localization: Bub3p is a kinetochore/central-centromere protein in early mitosis
-  [PMID:15509783 "We demonstrate by chromatin immunoprecipitation that they all interact with the central domain of centromeres, consistent with their role in monitoring kinetochore-microtubule interactions."],
+  [source: PMID:15509783 "We demonstrate by chromatin immunoprecipitation that they all interact with the central domain of centromeres, consistent with their role in monitoring kinetochore-microtubule interactions."],
   and Bub1p and Bub3p need each other, but not the Mad proteins, to get there
-  [PMID:15509783 "Bub1p and Bub3p are dependent upon one another, but independent of the Mad proteins, for their kinetochore localization."].
+  [source: PMID:15509783 "Bub1p and Bub3p are dependent upon one another, but independent of the Mad proteins, for their kinetochore localization."].
 - Recruitment mechanism: Mph1 phosphorylates Spc7 MELT motifs, which recruit the Bub1-Bub3
   complex
-  [PMID:22521786 "These data suggest that Mph1 phosphorylation of the MELT motifs in Spc7 recruits the Bub1-Bub3 complex to kinetochores."];
+  [source: PMID:22521786 "These data suggest that Mph1 phosphorylation of the MELT motifs in Spc7 recruits the Bub1-Bub3 complex to kinetochores."];
   phospho-mimetic Spc7 bypasses Mph1 but not Bub3
-  [PMID:22521786 "The phospho-mimetic spc7-9TE mutant therefore bypasses the requirement for Mph1 kinase activity to load Bub1 to kinetochores, but Bub1 loading still requires the presence of Bub3 (Figure 3A)."];
+  [source: PMID:22521786 "The phospho-mimetic spc7-9TE mutant therefore bypasses the requirement for Mph1 kinase activity to load Bub1 to kinetochores, but Bub1 loading still requires the presence of Bub3 (Figure 3A)."];
   the in vitro binding requires Bub3 but not Mad3
-  [PMID:22521786 "Consistent with this, interaction of bacterially expressed Spc7-9TE with Bub1 in cell extracts requires Bub3, but not Mad3 (Supplemental Figure 2A)."].
+  [source: PMID:22521786 "Consistent with this, interaction of bacterially expressed Spc7-9TE with Bub1 in cell extracts requires Bub3, but not Mad3 (Supplemental Figure 2A)."].
   Yamagishi et al. independently showed the same with a 12-site allele
-  [PMID:22660415 "Accordingly, a non-phosphorylatable spc7-12A mutation abolishes kinetochore targeting of Bub1-Bub3, whereas a phospho-mimetic spc7-12E mutation forces them to localize at kinetochores throughout the entire cell cycle, even in the absence of Mph1."].
+  [source: PMID:22660415 "Accordingly, a non-phosphorylatable spc7-12A mutation abolishes kinetochore targeting of Bub1-Bub3, whereas a phospho-mimetic spc7-12E mutation forces them to localize at kinetochores throughout the entire cell cycle, even in the absence of Mph1."].
   Bub3 is the direct phospho-MELT reader
-  [PMID:26882497 "structural studies have shown that it is Bub3 that binds directly to the MELT motifs after they are phosphorylated by Mps1Mph1 [43,44]"].
+  [source: PMID:26882497 "structural studies have shown that it is Bub3 that binds directly to the MELT motifs after they are phosphorylated by Mps1Mph1 [43,44]"].
 - Downstream of Bub3 at the kinetochore: Mad3 recruitment needs Bub1, Bub3 and Mph1
-  [PMID:11909965 "We find Mad3-GFP kinetochore localization to be dependent upon Bub1p, Bub3p, and the Mph1p kinase, but not upon Mad1p or Mad2p."],
+  [source: PMID:11909965 "We find Mad3-GFP kinetochore localization to be dependent upon Bub1p, Bub3p, and the Mph1p kinase, but not upon Mad1p or Mad2p."],
   and Mad3p co-immunoprecipitates Bub3p with Mad2p and Slp1
-  [PMID:11909965 "Mad3p coimmunoprecipitates Bub3p, Mad2p, and the spindle checkpoint effector Slp1/Cdc20p."].
+  [source: PMID:11909965 "Mad3p coimmunoprecipitates Bub3p, Mad2p, and the spindle checkpoint effector Slp1/Cdc20p."].
 - Bub3 is NOT essential for the fission yeast SAC (the key species-specific point). Live-cell
   Plo1-GFP assays in nda3-KM311 show a Mad2-dependent delay without Bub3
-  [PMID:19680287 "However, the additional deletion of mad2 in nda3-KM311 bub3Δ cells considerably shortened mitosis (Fig 1A), indicating that the SAC had been active in nda3-KM311 bub3Δ cells and that Bub3 was not essential for progression into anaphase."]
-  [PMID:19680287 "Together, this indicates that fission yeast Bub3 is not essential for SAC activity, which is consistent with studies by two other groups (Tange & Niwa, 2008; V. Vanoosthuyse & K. Hardwick, personal communication)."].
+  [source: PMID:19680287 "However, the additional deletion of mad2 in nda3-KM311 bub3Δ cells considerably shortened mitosis (Fig 1A), indicating that the SAC had been active in nda3-KM311 bub3Δ cells and that Bub3 was not essential for progression into anaphase."]
+  [source: PMID:19680287 "Together, this indicates that fission yeast Bub3 is not essential for SAC activity, which is consistent with studies by two other groups (Tange & Niwa, 2008; V. Vanoosthuyse & K. Hardwick, personal communication)."].
   This happens even though almost nothing is enriched at kinetochores in bub3
-  [PMID:22825872 "In bub3Δ cells, the SAC is functional when only Mph1 and the Aurora kinase Ark1, but no other SAC proteins, are enriched at kinetochores."]
-  [PMID:26882497 "The bub3∆ phenotype, where Bub1p, Mad3p, Mad1p and Mad2p all fail to be recruited to kinetochores yet the checkpoint arrest remains robust, also argues against an absolute requirement for checkpoint proteins to be recruited to KNL1Spc7 and kinetochores in fission yeast [50,51,52]."].
+  [source: PMID:22825872 "In bub3Δ cells, the SAC is functional when only Mph1 and the Aurora kinase Ark1, but no other SAC proteins, are enriched at kinetochores."]
+  [source: PMID:26882497 "The bub3∆ phenotype, where Bub1p, Mad3p, Mad1p and Mad2p all fail to be recruited to kinetochores yet the checkpoint arrest remains robust, also argues against an absolute requirement for checkpoint proteins to be recruited to KNL1Spc7 and kinetochores in fission yeast [50,51,52]."].
   Bub3p is also dispensable for the Mad2-overexpression arrest
-  [PMID:11909965 "Mad1p, Bub1p, and Bub3p are not required for this arrest."].
+  [source: PMID:11909965 "Mad1p, Bub1p, and Bub3p are not required for this arrest."].
   Nonetheless the authors keep Bub3 inside the SAC
-  [PMID:19680287 "It also indicates that fission yeast Bub3 remains intimately linked to the SAC and we hypothesize that, even in fission yeast, Bub3 contributes to SAC signalling but not in an essential manner."]
+  [source: PMID:19680287 "It also indicates that fission yeast Bub3 remains intimately linked to the SAC and we hypothesize that, even in fission yeast, Bub3 contributes to SAC signalling but not in an essential manner."]
   and docking of Bub1-Bub3 on Spc7 matters for SAC maintenance
-  [PMID:22521786 "Although Bub3 is not critical for SAC arrest in S.pombe [30, 41, 48], disruption of the binding sites for the Bub1-Bub3 complex on Spc7 causes a defect in maintenance of the SAC signal."].
+  [source: PMID:22521786 "Although Bub3 is not critical for SAC arrest in S.pombe [30, 41, 48], disruption of the binding sites for the Bub1-Bub3 complex on Spc7 causes a defect in maintenance of the SAC signal."].
 - Bub3 restrains ectopic/premature signaling (the inhibitory arm). Undocked Bub1-Bub3 is
   dominant-negative for maintenance
-  [PMID:22521786 "but suggests that when the Bub1-Bub3 complex is not bound to Spc7 it acts as a dominant negative factor that prevents maintenance of the SAC signal."]
+  [source: PMID:22521786 "but suggests that when the Bub1-Bub3 complex is not bound to Spc7 it acts as a dominant negative factor that prevents maintenance of the SAC signal."]
   and deleting bub3 rescues spc7-9TA
-  [PMID:22521786 "Surprisingly, when spc7-9TA was combined with Δbub3 the SAC response was much improved, although this did not suppress the chromosome mis-segregation defects of spc7-9TA (Figure 4D; data not shown)."].
+  [source: PMID:22521786 "Surprisingly, when spc7-9TA was combined with Δbub3 the SAC response was much improved, although this did not suppress the chromosome mis-segregation defects of spc7-9TA (Figure 4D; data not shown)."].
   The synthetic checkpoint (SynCheck) made this explicit
-  [PMID:28017606 "Analysis of bub3Δ mutants demonstrates that Bub3 acts to suppress premature checkpoint signaling."]
-  [PMID:28017606 "Deletion of bub3 even allowed TetR-Spc7-9TA, TetR-Δ(1-302)Mph1 to arrest cells, again demonstrating the inhibitory effect of Bub3 (Figure 4D)."]
-  [PMID:28017606 "Figure 4E shows a corresponding increase in the level of the Mad1-Bub1 complex in bub3Δ cells."],
+  [source: PMID:28017606 "Analysis of bub3Δ mutants demonstrates that Bub3 acts to suppress premature checkpoint signaling."]
+  [source: PMID:28017606 "Deletion of bub3 even allowed TetR-Spc7-9TA, TetR-Δ(1-302)Mph1 to arrest cells, again demonstrating the inhibitory effect of Bub3 (Figure 4D)."]
+  [source: PMID:28017606 "Figure 4E shows a corresponding increase in the level of the Mad1-Bub1 complex in bub3Δ cells."],
   with a proposed mechanism through Bub1 autophosphorylation
-  [PMID:28017606 "Bub3 binding might inhibit Bub1 auto-phosphorylation and thereby negatively impact Mad1p binding (see model in Figure 4F)."].
+  [source: PMID:28017606 "Bub3 binding might inhibit Bub1 auto-phosphorylation and thereby negatively impact Mad1p binding (see model in Figure 4F)."].
   The nucleoplasm is the relevant compartment for this arm
-  [PMID:28017606 "Our interpretation is that soluble, heterodimeric complexes formed between TetR-Spc7 and TetR-Mph1 in the nucleoplasm are sufficient for checkpoint activation."]
-  [PMID:28017606 "In normal cells, Bub3 would prevent early nucleoplasmic signaling, and this effect would later be overcome when Mad-Bub complexes assemble at kinetochores and Spc7-Bub3-Bub1 interactions induce conformational changes in the Bub proteins, thereby activating Bub1 for downstream signaling."].
+  [source: PMID:28017606 "Our interpretation is that soluble, heterodimeric complexes formed between TetR-Spc7 and TetR-Mph1 in the nucleoplasm are sufficient for checkpoint activation."]
+  [source: PMID:28017606 "In normal cells, Bub3 would prevent early nucleoplasmic signaling, and this effect would later be overcome when Mad-Bub complexes assemble at kinetochores and Spc7-Bub3-Bub1 interactions induce conformational changes in the Bub proteins, thereby activating Bub1 for downstream signaling."].
 - Checkpoint silencing (the positive arm on the way out of mitosis): Spc7-docked Bub1-Bub3
   accelerates silencing, and the effect is Bub3-dependent
-  [PMID:22521786 "These results suggest that enhanced recruitment of Bub1 and Bub3 to the kinetochore in spc7-9TE cells promotes silencing of the SAC to such an extent that it becomes more efficient than in wild type cells."]
-  [PMID:22521786 "Importantly, the rapid appearance of Nsk1 on spindle poles in spc7-9TE cells is completely abolished in the absence of Bub3 (Figure 4E)."].
+  [source: PMID:22521786 "These results suggest that enhanced recruitment of Bub1 and Bub3 to the kinetochore in spc7-9TE cells promotes silencing of the SAC to such an extent that it becomes more efficient than in wild type cells."]
+  [source: PMID:22521786 "Importantly, the rapid appearance of Nsk1 on spindle poles in spc7-9TE cells is completely abolished in the absence of Bub3 (Figure 4E)."].
 - Chromosome attachment: Bub3 with Bub1 promotes mono- to bi-orientation conversion,
   independently of Sgo2
-  [PMID:19680287 "Instead, Bub3, together with Bub1, has a specific function in promoting the conversion from chromosome mono-orientation to bi-orientation."]
-  [PMID:19680287 "By contrast, bub3Δ cells more frequently showed mono-oriented chromosomes (20% of all chromosomes; Fig 3C) and, crucially, mono-oriented chromosomes in bub3Δ cells only became bi-oriented after a considerable delay, if at all (Fig 3B,D; supplementary Fig S4B–D online)."]
-  [PMID:19680287 "However, unlike in cells lacking Bub1, Sgo2 still localized to the centromeres in the bub3Δ or bub1-ΔGLEBS mutants (Fig 3E; supplementary information online, note 5)."].
+  [source: PMID:19680287 "Instead, Bub3, together with Bub1, has a specific function in promoting the conversion from chromosome mono-orientation to bi-orientation."]
+  [source: PMID:19680287 "By contrast, bub3Δ cells more frequently showed mono-oriented chromosomes (20% of all chromosomes; Fig 3C) and, crucially, mono-oriented chromosomes in bub3Δ cells only became bi-oriented after a considerable delay, if at all (Fig 3B,D; supplementary Fig S4B–D online)."]
+  [source: PMID:19680287 "However, unlike in cells lacking Bub1, Sgo2 still localized to the centromeres in the bub3Δ or bub1-ΔGLEBS mutants (Fig 3E; supplementary information online, note 5)."].
   The Bub3-dependent step is movement of a pole-proximal chromosome toward the other pole
-  [PMID:19680287 "Bi-orientation, therefore, needs a mechanism to move chromosomes closer to the opposing SPB, which depends on Bub3 and Bub1 (Fig 4A; supplementary information online, note 7)."],
+  [source: PMID:19680287 "Bi-orientation, therefore, needs a mechanism to move chromosomes closer to the opposing SPB, which depends on Bub3 and Bub1 (Fig 4A; supplementary information online, note 7)."],
   and Bub3 matters most when kinetochores have been unclustered from the poles
-  [PMID:19680287 "This led to a strong increase in chromosome mis-segregation in cells lacking Bub3 (Fig 2B), which indicates that Bub3 is more important for correct kinetochore–microtubule attachment in a situation in which kinetochores become unclustered from the SPBs."].
+  [source: PMID:19680287 "This led to a strong increase in chromosome mis-segregation in cells lacking Bub3 (Fig 2B), which indicates that Bub3 is more important for correct kinetochore–microtubule attachment in a situation in which kinetochores become unclustered from the SPBs."].
   The authors favour a direct effect at the mono-oriented kinetochore over a checkpoint-delay
   explanation
-  [PMID:19680287 "As Bub3 localizes to mono-oriented chromosomes up to the moment of bi-orientation (Fig 4B), and the abolishment of Bub3 and Bub1 localization to the kinetochores in the bub1-ΔGLEBS mutant leads to persistent mono-orientation (Fig 3B–D), we favour the idea that Bub3 and Bub1 promote bi-orientation by modulating kinetochore–microtubule interactions at the mono-oriented chromosome (indirect pathway)."].
+  [source: PMID:19680287 "As Bub3 localizes to mono-oriented chromosomes up to the moment of bi-orientation (Fig 4B), and the abolishment of Bub3 and Bub1 localization to the kinetochores in the bub1-ΔGLEBS mutant leads to persistent mono-orientation (Fig 3B–D), we favour the idea that Bub3 and Bub1 promote bi-orientation by modulating kinetochore–microtubule interactions at the mono-oriented chromosome (indirect pathway)."].
 - Ubiquitin binding: the only source is the budding yeast WD40 survey
-  [PMID:21070969 "We define a large subset of WD40 β-propellers as a class of ubiquitin-binding domains."];
+  [source: PMID:21070969 "We define a large subset of WD40 β-propellers as a class of ubiquitin-binding domains."];
   the cached running text never names Bub3, and nothing of the kind has been tested in
   S. pombe.
 

@@ -7,10 +7,10 @@ deep-research provider used. Both papers cached with full text.
 
 ### Literature
 
-- [PMID:23050701 "The substrate specificity reveals PA3170 protein to be a specific MTA deaminase."]
+- [source: PMID:23050701 "The substrate specificity reveals PA3170 protein to be a specific MTA deaminase."]
   MTA kcat 24.6 per s, Km 1.5 uM; adenosine kcat/Km 3.7 x 10^5 per M per s (40-fold lower); inactive
   on adenine, SAH, guanosine. Only MTA-acting activity in extracts; crystal structure with MTCF.
-- [PMID:23968233 "The four enzymes from sg-2 can deaminate MTA but not SAH."] (Pa3170 is in sg-2.)
+- [source: PMID:23968233 "The four enzymes from sg-2 can deaminate MTA but not SAH."] (Pa3170 is in sg-2.)
 - PAO1 has a separate adenosine deaminase, PA0148 (listed among the candidate deaminases in
   PMID:23050701).
 

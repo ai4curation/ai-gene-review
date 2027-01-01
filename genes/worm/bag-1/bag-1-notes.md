@@ -16,20 +16,20 @@ with UNC-23 (BAG2 ortholog).
   (PROSITE PRU00369). Pfam PF02179 (BAG) + PF00240 (ubiquitin). InterPro IPR017093
   (BAG-1), IPR003103/IPR036533 (BAG domain + superfamily), IPR000626 (ubiquitin-like).
 - Crystal structure of the worm BAG domain solved by structural genomics
-  [PMID:15333932 "Binding of the BAG domain to the eukaryotic chaperone heat-shock protein (Hsp70) promotes ATP-dependent release of the protein substrate from Hsp70"].
+  [source: PMID:15333932 "Binding of the BAG domain to the eukaryotic chaperone heat-shock protein (Hsp70) promotes ATP-dependent release of the protein substrate from Hsp70"].
   Notably the worm BAG domain adopts an unusual fold: "the Caenorhabditis elegans BAG
   domain is formed by two antiparallel helices, while the third helix is extended away"
-  [PMID:15333932 "the Caenorhabditis elegans BAG domain is formed by two antiparallel helices, while the third helix is extended away and stabilized by crystal-packing interactions"].
+  [source: PMID:15333932 "the Caenorhabditis elegans BAG domain is formed by two antiparallel helices, while the third helix is extended away and stabilized by crystal-packing interactions"].
   The paper infers oligomerization: "stable functional dimers and tetramers can be formed
-  in solution" [PMID:15333932 "intermolecular three-helix bundles are observed throughout the crystal packing and suggest that stable functional dimers and tetramers can be formed in solution"].
+  in solution" [source: PMID:15333932 "intermolecular three-helix bundles are observed throughout the crystal packing and suggest that stable functional dimers and tetramers can be formed in solution"].
   UniProt SUBUNIT: "Homodimer or homotetramer" (ECO:0000269|PubMed:15333932).
 
 ## KNOWN (well-supported) function
 1. **BAG-domain co-chaperone / Hsp70(Hsc70) nucleotide-exchange factor (NEF).** The
    defining activity of the BAG family. Founding paper describing the family (incl. worm
-   BAG-1/BAG-2) [PMID:9873016 "BAG-1 binds the ATPase domains of Hsp70 and Hsc70, modulating their chaperone activity and functioning as a competitive antagonist of the co-chaperone Hip"].
+   BAG-1/BAG-2) [source: PMID:9873016 "BAG-1 binds the ATPase domains of Hsp70 and Hsc70, modulating their chaperone activity and functioning as a competitive antagonist of the co-chaperone Hip"].
    The BAG domain binds the Hsp70 ATPase (nucleotide-binding) domain and drives
-   ATP-dependent substrate release [PMID:15333932 "Binding of the BAG domain to the eukaryotic chaperone heat-shock protein (Hsp70) promotes ATP-dependent release of the protein substrate from Hsp70"].
+   ATP-dependent substrate release [source: PMID:15333932 "Binding of the BAG domain to the eukaryotic chaperone heat-shock protein (Hsp70) promotes ATP-dependent release of the protein substrate from Hsp70"].
    → supports GO:0000774 adenyl-nucleotide exchange factor activity, GO:0051087
    protein-folding chaperone binding.
 
@@ -37,18 +37,18 @@ with UNC-23 (BAG2 ortholog).
    measured worm BAG proteins as Hsc70 cofactors; C-terminal fragments of UNC-23 perform
    "all Hsc70-related functions, like ATPase stimulation and regulation of folding
    activity, albeit with lower affinity than BAG-1"
-   [PMID:25053410 "C-terminal fragments of UNC-23 instead perform all Hsc70-related functions, like ATPase stimulation and regulation of folding activity, albeit with lower affinity than BAG-1"].
+   [source: PMID:25053410 "C-terminal fragments of UNC-23 instead perform all Hsc70-related functions, like ATPase stimulation and regulation of folding activity, albeit with lower affinity than BAG-1"].
    This directly establishes that worm BAG-1 stimulates the Hsc70 ATPase and regulates its
    folding activity, with higher affinity than the muscle paralog UNC-23. WormBase used
    this paper for the experimental IDA to GO:0001671 ATPase activator activity.
    Context: worm Hsc70 (HSP-1) is regulated by two antagonistic cofactor classes — the
    J-domain protein DNJ-13 (Hsp40) and the BAG-domain protein UNC-23/BAG-1
-   [PMID:25053410 "The molecular chaperone Hsc70 assists in the folding of non-native proteins together with its J domain- and BAG domain-containing cofactors"].
+   [source: PMID:25053410 "The molecular chaperone Hsc70 assists in the folding of non-native proteins together with its J domain- and BAG domain-containing cofactors"].
 
 3. **Regulation of the Hsp70 folding/refolding cycle (mechanism, from family biology).**
    BAG proteins act as NEFs that accelerate ADP→ATP exchange, thereby tuning (and, at
    excess, antagonizing) the Hsp70 chaperone cycle
-   [PMID:9873016 "The human BAG-1, BAG-2, and BAG-3 proteins bind with high affinity (KD congruent with 1-10 nM) to the ATPase domain of Hsc70 and inhibit its chaperone activity in a Hip-repressible manner"].
+   [source: PMID:9873016 "The human BAG-1, BAG-2, and BAG-3 proteins bind with high affinity (KD congruent with 1-10 nM) to the ATPase domain of Hsc70 and inhibit its chaperone activity in a Hip-repressible manner"].
    UniProt FUNCTION (by similarity): "May inhibit the chaperone activity of HSP70/HSC70 by
    promoting substrate release in an ATP-dependent manner."
 
@@ -77,7 +77,7 @@ with UNC-23 (BAG2 ortholog).
   carrying a UBL domain (FT 8–85).
 - **No loss-of-function phenotype** described for `bag-1` itself. The muscle-attachment
   phenotype in this cofactor system belongs to the paralog **unc-23** (BAG2 ortholog), not
-  bag-1 [PMID:25053410 "one of them being UNC-23, whose mutation induces severe motility dysfunctions"].
+  bag-1 [source: PMID:25053410 "one of them being UNC-23, whose mutation induces severe motility dysfunctions"].
   Whether bag-1 is essential, redundant with unc-23, or has a tissue-restricted role is open.
 - **Direct partner of worm BAG-1 in vivo** unconfirmed: family biology predicts HSP-1/Hsc70
   binding via the BAG domain, but a physical worm BAG-1–HSP-1 complex has not been

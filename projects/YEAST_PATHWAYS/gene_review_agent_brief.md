@@ -16,7 +16,7 @@ For EACH gene in your batch:
 2. Do NOT run paid deep-research providers. Instead write
    `genes/<org>/<SYMBOL>/<SYMBOL>-notes.md`: a short evidence journal built
    from the UniProt record, cached `publications/PMID_*.md`, and (if useful)
-   WebSearch. Every claim carries provenance `[PMID:nnn "quote"]` or
+   WebSearch. Every claim carries provenance `[source: PMID:nnn "quote"]` or
    `[UniProt:ACC]`.
 3. Fill `<SYMBOL>-ai-review.yaml`: `description` (project-independent biology),
    a review for EVERY existing annotation (no `PENDING` left), `core_functions`

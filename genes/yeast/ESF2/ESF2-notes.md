@@ -18,15 +18,11 @@ the UniProt record.
 ### What is experimentally established in S. cerevisiae
 
 - **Required for early pre-rRNA cleavages A0, A1, A2 and 18S synthesis** (Tet-shutoff
-  depletion; pulse-chase, Northern, primer extension). [PMID:15964808 "Esf2p-depleted
-  cells are defective for pre-rRNA processing at the early nucleolar cleavage sites A 0
-  through A 2 and consequently are inhibited for 18S rRNA synthesis"]. 27S/25S/5.8S
+  depletion; pulse-chase, Northern, primer extension). [source: PMID:15964808 "Esf2p-depleted cells are defective for pre-rRNA processing at the early nucleolar cleavage sites A 0 through A 2 and consequently are inhibited for 18S rRNA synthesis"]. 27S/25S/5.8S
   pathways not affected.
 - **Required for SSU processome assembly and compaction** (Miller chromatin spreads):
   fewer terminal knobs, delayed, loose not compact; no cotranscriptional cleavage.
-  [PMID:15964808 "in the absence of Esf2p, terminal knob deposition and SSU processome
-  assembly upon nascent rRNA are kinetically delayed and that once assembled, the SSU
-  processomes fail to rearrange into a compact structure"]
+  [source: PMID:15964808 "in the absence of Esf2p, terminal knob deposition and SSU processome assembly upon nascent rRNA are kinetically delayed and that once assembled, the SSU processomes fail to rearrange into a compact structure"]
 - **Component of 90S preribosome / SSU processome (accessory, transient)**: TAP
   co-purifies UTPs, Esf1, helicases Has1, Dbp4/Hca4, Dbp8; co-sediments with 90S and
   with 5'ETS particles; not in pre-40S. Authors call it "a novel accessory component of

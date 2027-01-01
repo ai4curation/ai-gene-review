@@ -22,7 +22,7 @@ and the relevant hits were cached with `just fetch-pmid`.
   endosomes." Source of the PomBase IDA rows (endosome, Golgi, AP-1 complex, endosome-to-Golgi and endosome-to-PM
   transport).
 - PMID:23028933 (Sip1 AP-1 accessory protein, full text). GFP-Apl2 dots co-localise with FM4-64 Golgi/endosomes
-  ["suggesting that the four adaptin subunits of the AP-1 complex are localized to the Golgi/endosomes"]; in the
+  [source: PMID:23028933 "suggesting that the four adaptin subunits of the AP-1 complex are localized to the Golgi/endosomes"]; in the
   sip1-i4 mutant Apl2 is diffuse. Sip1 binds each AP-1 subunit including Apl2 in GST pull-downs.
 - PMID:21304827 (Rho3, full text). Rho3 overexpression suppresses Δapl2 temperature and immunosuppressant
   sensitivity; Rho3 binds each AP-1 subunit including GST-Apl2 in vitro.

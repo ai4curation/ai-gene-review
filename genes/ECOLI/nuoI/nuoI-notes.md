@@ -7,11 +7,8 @@ the literature by hand from cached publications/PMID_*.md and the UniProt
 record.
 
 - NuoI (TYKY/NDUFS8/Nqo9 homologue) binds two [4Fe-4S] clusters, N6a and N6b,
-  which bridge N5 and N2 [PMID:22474289 "Subunit NuoI in the peripheral domain
-  contains two [4Fe-4S] clusters (N6a and N6b) and plays a role in bridging the
-  electron transfer from cluster N5 to the terminal cluster N2"]. The clusters
-  are essential for electron transfer [PMID:22474289 "unequivocally affirmed
-  that clusters N6a and N6b are essential for electron transfer of NDH-1"].
+  which bridge N5 and N2 [source: PMID:22474289 "Subunit NuoI in the peripheral domain contains two [4Fe-4S] clusters (N6a and N6b) and plays a role in bridging the electron transfer from cluster N5 to the terminal cluster N2"]. The clusters
+  are essential for electron transfer [source: PMID:22474289 "unequivocally affirmed that clusters N6a and N6b are essential for electron transfer of NDH-1"].
 - NEW GO:0009055 electron transfer activity, as the core MF; this matches the
   module leaf function.
 - The GO:0050136 IDA row (PMID:10587449) was MODIFIED to GO:0008137 rather

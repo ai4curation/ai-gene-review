@@ -11,20 +11,20 @@
 ## Key findings
 
 - Aconitase activity of the purified Salmonella enzyme:
-  [PMID:11294638 "Homogeneous AcnA protein of S. enterica had strong aconitase activity and catalyzed the hydration of the 2-methyl-cis-aconitate to yield 2-methylisocitrate."]
+  [source: PMID:11294638 "Homogeneous AcnA protein of S. enterica had strong aconitase activity and catalyzed the hydration of the 2-methyl-cis-aconitate to yield 2-methylisocitrate."]
 - PrpD does not do the hydration step, so an aconitase is needed:
-  [PMID:11294638 "did not catalyze the hydration of 2-methyl-cis-aconitate to 2-methylisocitrate"]
+  [source: PMID:11294638 "did not catalyze the hydration of 2-methyl-cis-aconitate to 2-methylisocitrate"]
 - In vitro reconstitution of the 2-methylcitric acid cycle:
-  [PMID:11294638 "The purification of this enzyme allows the complete reconstitution of the 2-methylcitric acid cycle in vitro using homogeneous preparations of the PrpE, PrpC, PrpD, AcnA, and PrpB enzymes."]
+  [source: PMID:11294638 "The purification of this enzyme allows the complete reconstitution of the 2-methylcitric acid cycle in vitro using homogeneous preparations of the PrpE, PrpC, PrpD, AcnA, and PrpB enzymes."]
 - Redundancy with AcnB:
-  [PMID:11294638 "inactivation of the acnA gene did not block growth of S. enterica on propionate as carbon and energy source"];
-  [PMID:11294638 "an acnA and acnB double mutant was constructed, and this mutant strain cannot grow on propionate even when supplemented with glutamate"]
+  [source: PMID:11294638 "inactivation of the acnA gene did not block growth of S. enterica on propionate as carbon and energy source"];
+  [source: PMID:11294638 "an acnA and acnB double mutant was constructed, and this mutant strain cannot grow on propionate even when supplemented with glutamate"]
 - UniProt (reviewed) curates both reactions (RHEA:10336, EC 4.2.1.3; RHEA:17941, EC 4.2.1.99)
   with ECO:0000269 from PMID:11294638; [4Fe-4S] cofactor and apo-form RNA binding are
   by similarity to E. coli/mammalian aconitases
-  [file:SALTY/acnA/acnA-uniprot.txt "The apo form of AcnA functions as a RNA-binding regulatory protein"].
+  [source: file:SALTY/acnA/acnA-uniprot.txt "The apo form of AcnA functions as a RNA-binding regulatory protein"].
 - E. coli orthologue (P25516) apo-AcnA binds acnA/acnB 3'UTRs
-  [PMID:10589714 "the AcnA and AcnB apo-proteins each interact with the 3' untranslated regions (3'UTRs) of acnA and acnB mRNA"].
+  [source: PMID:10589714 "the AcnA and AcnB apo-proteins each interact with the 3' untranslated regions (3'UTRs) of acnA and acnB mRNA"].
 
 ## Curation decisions
 

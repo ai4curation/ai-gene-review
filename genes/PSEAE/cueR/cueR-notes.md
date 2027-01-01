@@ -7,11 +7,8 @@ returned by the PubMed MCP, so abstract only).
 ## Function
 
 - MerR-family Cu(+)-sensing regulator; LasR activates cueR, and CueR directly binds
-  and activates five promoters [PMID:20233934 "show that the protein directly binds
-  to and activates five promoters controlling the expression of 11 genes"].
-- Disruption increases copper sensitivity [PMID:20233934 "Using gene disruptions, we
-  show that PA4778, along with 7 of 11 gene targets of PA4778, increases the
-  sensitivity of P. aeruginosa to elevated copper concentrations"].
+  and activates five promoters [source: PMID:20233934 "show that the protein directly binds to and activates five promoters controlling the expression of 11 genes"].
+- Disruption increases copper sensitivity [source: PMID:20233934 "Using gene disruptions, we show that PA4778, along with 7 of 11 gene targets of PA4778, increases the sensitivity of P. aeruginosa to elevated copper concentrations"].
 - UniProt (curated, PubMed:31790504): also represses H2-T6SS, azu and oprC under
   copper-rich conditions; metallated by CopZ1/CopZ2 (PubMed:30718281).
 

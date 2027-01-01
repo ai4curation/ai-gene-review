@@ -7,7 +7,7 @@ UPF3B is a **core nonsense-mediated mRNA decay (NMD) factor** and a **peripheral
 exon-junction complex (EJC)**. It is a **molecular adaptor** that bridges the EJC core to the UPF
 surveillance machinery.
 - UniProt FUNCTION: "Involved in nonsense-mediated decay (NMD) of mRNAs containing premature stop codons by associating with the nuclear exon junction complex (EJC) and serving as link between the EJC core and NMD machinery. Recruits UPF2 ... formation of an UPF1-UPF2-UPF3 surveillance complex ... is believed to activate NMD. In cooperation with UPF2 stimulates both ATPase and RNA helicase activities of UPF1."
-- [PMID:18066079 "NMD factors UPF2 and UPF3 bridge UPF1 to the exon junction complex and stimulate its RNA helicase activity."]
+- "NMD factors UPF2 and UPF3 bridge UPF1 to the exon junction complex and stimulate its RNA helicase activity." (PMID:18066079)
 - Binds the EJC core via C-terminal region (424–483; contacts EIF4A3 and the MAGOH–RBM8A dimer).
 - Binds spliced mRNA upstream of exon-exon junctions → MF GO:0003729 mRNA binding.
 - In vitro also stimulates translation (independent of UPF2/EJC) — secondary/non-core.

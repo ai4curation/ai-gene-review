@@ -14,16 +14,11 @@ is **non-catalytic** (no enzymatic MF).
 
 - MITRAC core component with COA3 [PMID:23260140 abstract; UniProt SUBUNIT].
 - Couples COX1 synthesis with COX assembly; required for early steps
-  [PMID:22243966 "C12orf62 is required for coordination of the early steps of COX
-  assembly with the synthesis of COX I"; UniProt FUNCTION].
+  [source: PMID:22243966 "C12orf62 is required for coordination of the early steps of COX assembly with the synthesis of COX I"] (UniProt FUNCTION).
 - Binds COX1 and acts as its translation regulator (negative translation regulation of
-  COX1, conserved from yeast COX14) [PMID:22356826 full text: "We experimentally confirm
-  the role of C12orf62 as a COX assembly factor binding to COX1 and acting as its
-  translation regulator"; "C12orf62 overexpression ... reveals lower levels of newly
-  synthesized COX1"].
+  COX1, conserved from yeast COX14) [source: PMID:22356826 "We experimentally confirm the role of C12orf62 as a COX assembly factor binding to COX1 and acting as its translation regulator"] (full text) [source: PMID:22356826 "C12orf62 overexpression ... reveals lower levels of newly synthesized COX1"].
 - Forms an early COX1-COA3-COX14 assembly intermediate (stabilised by CMC1) before COX4
-  and COX5a incorporation [PMID:28082314 "CMC1 stabilizes a COX1-COA3-COX14 complex
-  before the incorporation of COX4 and COX5a subunits"].
+  and COX5a incorporation [source: PMID:28082314 "CMC1 stabilizes a COX1-COA3-COX14 complex before the incorporation of COX4 and COX5a subunits"].
 
 ## Localization — inner membrane, NOT outer membrane
 UniProt annotates "Mitochondrion outer membrane" (SL-0172 → GO:0005741), and the

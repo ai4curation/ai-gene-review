@@ -11,20 +11,17 @@
   bioinformatics check records their CDS-level match to A0A1P6BZ71.
 - PMID:12417582 cloned and biochemically characterized Bma-PHY-1, reporting
   that recombinant PHY-1 is a soluble, active P4H even in the absence of
-  protein disulfide isomerase [PMID:12417582, "The recombinant B. malayi alpha
-  subunit, PHY-1, is a soluble and active P4H by itself"].
+  protein disulfide isomerase [source: PMID:12417582 "The recombinant B. malayi alpha subunit, PHY-1, is a soluble and active P4H by itself"].
 - PMID:23223450 later placed Bma-PHY-1 in the native B. malayi collagen P4H
   system: Bma-PHY-1 and Bma-PHY-2 are each detected in Bma-PDI-2-containing
   adult worm complexes, including a parasite-specific covalently linked form,
   and simultaneous Bma-phy-1/Bma-phy-2 RNAi produced stunted, lumpy immotile
-  first-stage larvae [PMID:23223450, "Our co-IP analysis showed that in vivo
-  Bma-PHY-1 and -2"].
+  first-stage larvae [source: PMID:23223450 "Our co-IP analysis showed that in vivo Bma-PHY-1 and -2"].
 - The parasite RNAi experiment supports Bma-PHY-1 in larval development and
   collagenous cuticle formation, but only in the combined alpha-subunit
   knockdown: single bma-phy-1 or bma-phy-2 RNAi had no visible effect, while
   simultaneous bma-phy-1/bma-phy-2 RNAi produced stunted, lumpy immotile
-  first-stage larvae [PMID:23223450, "when Bma-phy-1 and Bma-phy-2 were
-  disrupted simultaneously, but not singly"].
+  first-stage larvae [source: PMID:23223450 "when Bma-phy-1 and Bma-phy-2 were disrupted simultaneously, but not singly"].
 - A0A1P6BZ71 has PANTHER subfamily `PTHR10869:SF244`, the same subfamily as
   *C. elegans* DPY-18/Q10576 and Bma-PHY-2/Q68VC1 according to UniProt. The
   local PANTHER member cache for PTHR10869 does not include unreviewed parasite

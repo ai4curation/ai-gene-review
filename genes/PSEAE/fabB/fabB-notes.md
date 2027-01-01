@@ -8,34 +8,23 @@ cotranscribed with fabA.
 
 - fabA and fabB were cloned from P. aeruginosa and encode
   beta-hydroxyacyl-ACP dehydratase and beta-ketoacyl-ACP synthase I
-  [PMID:9286984 "The Pseudomonas aeruginosa fabA and fabB genes, encoding
-  beta-hydroxyacyl-acyl carrier protein dehydratase and beta-ketoacyl-acyl carrier
-  protein synthase I, respectively, were cloned, sequenced, and expressed in
-  Escherichia coli."]. They form an operon
-  [PMID:9286984 "Northern analysis demonstrated that fabA and fabB are cotranscribed
-  and most probably form a fabAB operon."].
+  [source: PMID:9286984 "The Pseudomonas aeruginosa fabA and fabB genes, encoding beta-hydroxyacyl-acyl carrier protein dehydratase and beta-ketoacyl-acyl carrier protein synthase I, respectively, were cloned, sequenced, and expressed in Escherichia coli."]. They form an operon
+  [source: PMID:9286984 "Northern analysis demonstrated that fabA and fabB are cotranscribed and most probably form a fabAB operon."].
 - Chromosomal fabB mutants are auxotrophic for unsaturated fatty acids
-  [PMID:9286984 "Chromosomal fabA and fabB mutants were isolated; the mutants were
-  auxotrophic for unsaturated fatty acids."]. The same point is restated in the
+  [source: PMID:9286984 "Chromosomal fabA and fabB mutants were isolated; the mutants were auxotrophic for unsaturated fatty acids."]. The same point is restated in the
   structural paper
-  [PMID:35136566 "Cells lacking FabB are auxotroph for unsaturated fatty acids, making
-  FabB an essential gene for the bacteria."].
+  [source: PMID:35136566 "Cells lacking FabB are auxotroph for unsaturated fatty acids, making FabB an essential gene for the bacteria."].
 - The reaction FabB performs in unsaturated fatty acid synthesis is elongation
   of the cis-unsaturated intermediate produced by FabA, so the auxotrophy is a
   direct consequence of the enzyme's own catalysis rather than a downstream
   effect
-  [PMID:35136566 "FabB is able to catalyse the elongation of cis-3-decenoyl-ACP up to
-  three times, and synthesise cis-5-dodecenoyl-ACP, cis-7-tetradodecenoyl-ACP and
-  cis-9-hexadodecenoyl-ACP."]. FabB is not responsible for the final vaccenic
+  [source: PMID:35136566 "FabB is able to catalyse the elongation of cis-3-decenoyl-ACP up to three times, and synthesise cis-5-dodecenoyl-ACP, cis-7-tetradodecenoyl-ACP and cis-9-hexadodecenoyl-ACP."]. FabB is not responsible for the final vaccenic
   acid step, which is FabF's
-  [PMID:35136566 "In contrast, FabF but and not FabB was shown to be responsible for the
-  condensation of cis-9-hexadodecenoyl-ACP to cis-11-octadodecenoyl-ACP, the last step
-  for the synthesis of vaccenic acid."].
+  [source: PMID:35136566 "In contrast, FabF but and not FabB was shown to be responsible for the condensation of cis-9-hexadodecenoyl-ACP to cis-11-octadodecenoyl-ACP, the last step for the synthesis of vaccenic acid."].
 - The P. aeruginosa enzyme has been crystallised as the active-site C161A
   variant, confirming the condensing-enzyme architecture and the catalytic
   cysteine
-  [PMID:35136566 "This structure can now serve as a template for the structure-based
-  design of FabB inhibitors."].
+  [source: PMID:35136566 "This structure can now serve as a template for the structure-based design of FabB inhibitors."].
 
 So FabB has both a general role (chain elongation in fatty acid biosynthesis,
 the KAS I condensation step) and a specific one it cannot be replaced in
