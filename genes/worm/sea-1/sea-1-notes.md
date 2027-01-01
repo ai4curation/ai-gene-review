@@ -9,3 +9,5 @@
 - Unsigned IBA regulation MODIFY to positive; sex determination MODIFY to primary; cell fate specification
   IBA MARK_AS_OVER_ANNOTATED. Phylo PTHR11267 SF204, IBA node PTN004251338 (Opisthokonts).
 - Module: ASE annoton in nematode_sex_determination part 1 (PR #8406), opposite sign to sex-1/ceh-39.
+- GO:0042464 reconciliation (claude-review): five rows MARK_AS_OVER_ANNOTATED (wrong sign, as xol-1;
+  SEA-1 prevents dosage compensation), removed from core_functions.
