@@ -2,7 +2,7 @@
 
 A Europe PMC search for VWA7, G7c, NG37 and the protein name found recombinant enzyme measurements and mouse overexpression phenotypes. It found no human study establishing the normal process in which endogenous VWA7 performs a step.
 
-PMID:40449613 shows detectable phosphatidylcholine hydrolysis by both recombinant human VWA7 N-terminal constructs in vitro. Full-length cellular activity remains unresolved. Figures 3 and S2 distinguish retention from activity in human transfection models. The four passages from the published article were verified against its ETH Library copy.
+PMID:40449613 shows detectable phosphatidylcholine hydrolysis by both recombinant human VWA7 variants produced in bacteria. None of the four versions tested in HEK293 cells showed detectable activity. The N-terminal comparison in the abstract concerns the modeled structure. Figures 3 and S2 distinguish retention from activity in human transfection models. The four passages from the published article were verified against its ETH Library copy.
 
 PMID:27551315 reports a high-fat-diet phenotype in a liver-overexpression mouse model. PMID:11797099 could not assign the murine lung-tumor susceptibility locus to G7c. Neither study shows a normal lipid-regulatory or tumor-suppressor function for human VWA7. The cloning reports PMID:10803853 and PMID:11261934 have metadata only in the cache. UniProt reports two C-terminal splice forms, low transcript expression and a predicted N-terminal signal peptide.
 
