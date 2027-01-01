@@ -10340,3 +10340,118 @@ assert sum(v == 'x' for v, _ in new) == 799
 assert sorted((u, v, r.split('**')[1]) for (u, r), (v, _) in zip(old, new) if u != v) == sorted((' ', 'x', g) for g in genes)
 print('Verified checkpoint 799 and all four merged reviews')
 ```
+
+<a id="completion-checkpoint-802-2027-01-01-142641-utc"></a>
+
+## Completion checkpoint 802 (2027-01-01T14:26:41Z)
+
+Three verified merges bring the total to 802 of 2,876 genes, with 2,074 remaining. The table separates current and retired source annotations from proposed additions. Each queue build tested the delivered commit.
+
+| Gene | Status | Current | Retired | Proposed | Evidence |
+|---|---|---:|---:|---:|---|
+| [ARF1](https://github.com/ai4curation/ai-gene-review/pull/11404) | DRAFT | 79 | 2 | 0 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11404#pullrequestreview-6575257349) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/52982750935) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53087576983) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/063086c65cb87e9249a402e0223cb612f18211ad) |
+| [ARFGEF1](https://github.com/ai4curation/ai-gene-review/pull/11429) | DRAFT | 63 | 0 | 4 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11429#pullrequestreview-6576903939) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53000418760) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53107296714) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/1c4d59002c5494055ad8a72a2fa3eb0792ab0850) |
+| [ARFGEF2](https://github.com/ai4curation/ai-gene-review/pull/11442) | DRAFT | 66 | 0 | 2 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11442#pullrequestreview-6576970886) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53006156545) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53129225923) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/379871963ccdf45c8157007d4937044c316324fd) |
+
+The **ARF1** review separates 79 current source annotations from two retired records.
+
+For **ARFGEF1**, four proposals remain separate from 63 current annotations. The MYO9A interaction remains unresolved because the supporting experiments describe MYO9B.
+
+The two **ARFGEF2** proposals concern stress fiber assembly and cell motility. The review distinguishes these proposals from 66 current source annotations.
+
+The receipts under `tmp/` refer to local campaign records. To check the public data, run the following with PyYAML at this checkpoint from the repository root, with the three merges and their parents available.
+
+```python
+import hashlib, json, re, subprocess, yaml
+from collections import Counter
+from pathlib import Path
+
+assert __debug__, 'Run with assertions enabled'
+base = '20c83986850991cb3c7f545d2c5b6ef44556baea'
+project = Path('projects/CLINGEN_MENDELIAN.md')
+queue = project.with_suffix('') / 'publication-queue.json'
+journal = queue.parent / 'review-progress.md'
+
+def git(*args):
+    return subprocess.check_output(['git', *args])
+
+def read(rev, path):
+    return git('show', rev + ':' + str(path))
+
+assert hashlib.sha256(project.read_bytes()).hexdigest() == '43d2833c680cf370a741fed2f15bb0760582f21d577fdc0f47eae0afe61b9445'
+assert hashlib.sha256(queue.read_bytes()).hexdigest() == 'b1a3e2b89ba56db23c46e1769d8543a2143e7bfec3420ee9b307d383501651b6'
+before = json.loads(read(base, queue))
+after = json.loads(queue.read_bytes())
+updates = after['completion_updates']
+assert len(updates) == 203 and updates[:-1] == before['completion_updates']
+assert before['genes'] == after['genes']
+update = updates[-1]
+assert update['counts']['completed'] == 802 and update['counts']['remaining'] == 2074
+assert update['completion_cutoff_main'] == base
+assert update['logical_predecessor_checkpoint'] == updates[-2]['counts']['completed'] == 799
+assert update['recorded_utc'] == after['latest_completion_snapshot_utc']
+assert update['new_distinct_campaign_genes'] == update['new_distinct_original_genes'] == 3
+assert update['new_gene_acceptances'] == 0 and update['completion_credit'] is False
+genes = ['ARF1', 'ARFGEF1', 'ARFGEF2']
+assert [v['gene'] for v in update['new_completed_genes']] == genes
+for i, item in enumerate(update['new_completed_genes'], 800):
+    e = item['durable_merge_evidence']
+    rev = e['actual_merge']
+    assert e['accepted_ordinal'] == i and e['tested_checkout'] == rev
+    assert e['required_merge_queue_build']['conclusion'] == e['required_pr_build']['conclusion'] == 'success'
+    assert e['exact_head_approval']['commit_id'] == e['reviewed_head']
+    assert e['exact_head_approval']['state'] == 'APPROVED'
+    git('merge-base', '--is-ancestor', rev, base)
+    assert git('show', '-s', '--format=%T', rev).decode().strip() == e['actual_merge_tree']
+    assert git('show', '-s', '--format=%P', rev).decode().split() == e['actual_parents']
+    paths = git('diff', '--name-only', rev + '^', rev).decode().splitlines()
+    assert sorted(paths) == sorted(f['path'] for f in e['delivered_files'])
+    hashes = e['validation_inputs'].copy()
+    for f in e['delivered_files'] + e['retained_inputs']:
+        assert hashes.setdefault(f['path'], f['sha256']) == f['sha256']
+    with subprocess.Popen(['git', 'cat-file', '--batch'], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        for path, digest in hashes.items():
+            proc.stdin.write((rev + ':' + path + '\n').encode())
+            proc.stdin.flush()
+            oid, kind, size = proc.stdout.readline().split()
+            assert kind == b'blob'
+            data = proc.stdout.read(int(size))
+            assert hashlib.sha256(data).hexdigest() == digest, path
+            assert proc.stdout.read(1) == b'\n'
+        proc.stdin.close()
+    assert proc.returncode == 0
+    raw = read(rev, e['review_path'])
+    assert raw == read(base, e['review_path'])
+    review = yaml.safe_load(raw)
+    assert review['gene_symbol'] == e['gene'] == item['gene']
+    assert review['id'] == e['uniprot'] and review['status'] == e['review_status']
+    for key in ('alternative_products', 'core_functions'):
+        assert len(review.get(key, [])) == e[key]
+    rows = review['existing_annotations']
+    new = [r for r in rows if r['review']['action'] == 'NEW']
+    native = [r for r in rows if r['review']['action'] != 'NEW']
+    current = [r for r in native if not r.get('retired')]
+    retired = [r for r in native if r.get('retired')]
+    assert len(rows) == e['total_contexts'] and len(native) == e['native_contexts']
+    assert len(current) == e['current_contexts'] and len(retired) == e['historical_retired_contexts']
+    assert len(new) == e['new_annotations'] == e['authored_new_contexts']
+    for group, key in [(rows,'all_context_actions'), (current,'current_actions'),
+                       (retired,'retired_context_actions'), (new,'authored_new_actions')]:
+        assert Counter(r['review']['action'] for r in group) == e[key]
+    assert e['actions'] == e['current_actions']
+original = read(base, journal)
+assert journal.read_bytes().startswith(original)
+suffix = journal.read_bytes()[len(original):].decode()
+assert suffix.startswith('\n<a id="' + update['journal_anchor'] + '"></a>\n\n## Completion checkpoint 802 (' + update['recorded_utc'] + ')')
+assert '#' + update['journal_anchor'] + ')' in project.read_text()
+def rows(text):
+    return re.findall(r'^- \[([ x])\] (\*\*.+)$', text, re.M)
+old = rows(read(base, project).decode())
+new = rows(project.read_text())
+assert len(old) == len(new) == 2876
+assert [r for _, r in old] == [r for _, r in new]
+assert sum(v == 'x' for v, _ in old) == 799
+assert sum(v == 'x' for v, _ in new) == 802
+assert sorted((u, v, r.split('**')[1]) for (u, r), (v, _) in zip(old, new) if u != v) == sorted((' ', 'x', g) for g in genes)
+print('Verified checkpoint 802 and all three merged reviews')
+```
