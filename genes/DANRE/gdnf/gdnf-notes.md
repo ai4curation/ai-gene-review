@@ -30,8 +30,8 @@
 4. **Ventral Diencephalic Dopaminergic Cluster Differentiation (`PMID:32583440`)**:
    - Wong et al. 2020 (`PMID:32583440`) generated CRISPR/Cas9 loss-of-function alleles/crispants of `gdnfa` and `gdnfb`, showing selective ~20% reductions in ventral diencephalic dopaminergic neuron clusters 8 and 13 (`GO:0021536` `diencephalon development` and `GO:1904338` `regulation of dopaminergic neuron differentiation`, 6 `IMP` rows each -> `KEEP_AS_NON_CORE`).
 
-5. **Propagated `PMID:12358785` Downstream Indirect Transcription/mRNA Artifacts**:
-   - UniProt `ISS` transferred `GO:0045944` (`positive regulation of transcription by RNA polymerase II`) and `GO:0048255` (`mRNA stabilization`) from human `P39905`, where both annotations stem from indirect `RET`-dependent upregulation of `TH` transcription and mRNA stability in neuroblastoma cells (`PMID:12358785`). Both are `REMOVE`d (`BAD_EXPERIMENTAL_SOURCE_ANNOTATION`). *(Both are now `MARK_AS_OVER_ANNOTATED`; see the 2026-12-31 follow-up below.)*
+5. **Propagated `PMID:12358785` Transcription/mRNA Rows** *(this heading said "Downstream Indirect ... Artifacts"; see the 2026-12-31 follow-up below, which withdraws that framing)*:
+   - UniProt `ISS` transferred `GO:0045944` (`positive regulation of transcription by RNA polymerase II`) and `GO:0048255` (`mRNA stabilization`) from human `P39905`, where both donor annotations rest on `RET`-dependent upregulation of `TH` promoter transcription and `TH` mRNA stability in neuroblastoma cells (`PMID:12358785`). That measurement is accepted, and the donor rows are not artifacts; what both rows overstate is participation, since the transcription and the stabilization are work done downstream of `RET` rather than by the secreted ligand. Both are therefore `MARK_AS_OVER_ANNOTATED` with `TERM_SCOPING_PROBLEM`, superseding the earlier `REMOVE` / `BAD_EXPERIMENTAL_SOURCE_ANNOTATION` calls.
 
 ## Re-review of REMOVE / MARK_AS_OVER_ANNOTATED calls (2026-12-26)
 
