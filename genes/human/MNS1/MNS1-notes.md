@@ -38,3 +38,9 @@ ARBA00026672 condition set 2 of 63 matches the IPR043597 signature and Euarchont
 Mouse BBOF1 supports MNS1 stability in sperm. The reciprocal stabilization claim has not been established. [source: PMID:37198331 "Furthermore, BBOF1 is found to interact with ODF2 and MNS1 and is also required for their stability."]
 
 Yi and colleagues report an AKT-dependent phenotype in hepatocellular carcinoma. The abstract identifies the tumor setting but does not specify a direct biochemical target of MNS1 that would justify a second core activity. [source: PMID:33506565 "Functional experiments revealed the oncogenic role of MNS1, which promotes HCC growth and metastasis through AKT-dependent modulation of β-catenin."]
+
+## Left–right determination
+
+Human genetics supports a non-core role in establishing organ situs. [source: PMID:31534215 "Six individuals were found to be homozygous for the MNS1 NM_018365.2:c.407_410del variant, of whom four (67%) exhibited SI and two (33%) exhibited situs solitus."] The proposed mechanism connects MNS1’s contribution to the doublet and outer-arm organization with the embryonic organizer. [source: PMID:30148830 "Consistent with the laterality defects observed in these individuals, we found Mns1 to be expressed in mouse embryonic ventral node."] The human studies establish the developmental endpoint. The more specific cilium-movement term would additionally assert the step generating leftward flow.
+
+QuickGO assigns both mouse IMP records on PMID:22396656, GO:0045724 and GO:0007283, to CACAO. Its annotations of ciliary basal body and sperm flagellum on the same paper have a different assigner.
