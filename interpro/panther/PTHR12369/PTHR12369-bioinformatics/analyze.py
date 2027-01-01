@@ -50,7 +50,7 @@ ANCHOR_ACC = "Q86X52"  # Human CHSY1 (802 aa, SV=3)
 CLADE_GROUP = {
     "PTHR12369:SF42": "1_Bifunctional_CHSY",
     "PTHR12369:SF40": "1_Bifunctional_CHSY",
-    "PTHR12369:SF17": "1_Bifunctional_CHSY",
+    "PTHR12369:SF17": "1b_GT31_intact_GT7_DxD_substituted_SF17",
     "PTHR12369:SF11": "1_Bifunctional_CHSY_and_basal_SF11",
     "PTHR12369:SF22": "2_Noncatalytic_CHPF",
     "PTHR12369:SF14": "2_Noncatalytic_CHPF",
@@ -439,11 +439,16 @@ def _write_results_md(tree, names: dict[str, str], records: list[MemberRecord]) 
 
     lines.append("## 5. Four-Clade Functional Architecture Partition\n")
     lines.append(
-        "1. **Bifunctional chondroitin polymerases (`SF42` `CHSY1`, `SF40` `CHSY3`, `SF17`, and eumetazoan `SF11` `sqv-5`/`Chsy`)**: "
-        "~730–890 aa type II Golgi transmembrane enzymes containing both an N-terminal GT31 domain (`DDD` + `HED` + `H`) "
+        "1. **Bifunctional chondroitin polymerases (`SF42` `CHSY1`, `SF40` `CHSY3`, and eumetazoan `SF11` `sqv-5`/`Chsy`, plus GT31-only/GT7-`DxD`-substituted chordate `SF17`)**: "
+        "~730–890 aa type II Golgi transmembrane enzymes in `SF42`, `SF40`, and eumetazoan `SF11` containing both an N-terminal GT31 domain (`DDD` + `HED` + `H`) "
         "that catalyzes beta-1,3-GlcA elongation (`GO:0050510`) and a C-terminal GT7 domain (`DVD` + `LED`/`GED` + `H`, "
         "bridged by a central cystatin-like domain) that catalyzes beta-1,4-GalNAc transfer (`GO:0047238`, plus chain-initiating "
-        "`GO:0047237` in *C. elegans* `sqv-5` where separate `CSGALNACT` genes are absent). Note that PANTHER assigns "
+        "`GO:0047237` in *C. elegans* `sqv-5` where separate `CSGALNACT` genes are absent). Nested non-vertebrate chordate "
+        "`PTHR12369:SF17` (`PTN001390418`, 2 unreviewed TrEMBL models: *Ciona* `F6S473` and *Branchiostoma* `A0A9J7MGA4`) retains an intact "
+        "N-terminal GT31 triad (`2/2` `DDD` + `ED` + `H`) but substitutes the aligned GT7 `DxD` motif (`A725-T726-N727` in `F6S473`; "
+        "`N592-A593-D594` in `A0A9J7MGA4`) and has low C-terminal GT7 HMM alignment coverage (`0.298` in `F6S473`, whose 741-aa model ends "
+        "14 residues past `ATN`; `0.601` in `A0A9J7MGA4`, whose divergent C-terminal segment `655–704` is unaligned in PANTHER, leaving "
+        "`--`/`-` gaps at the `xED` and `His` HMM columns). Note also that PANTHER assigns "
         "`PTHR12369:SF11` paraphyletically to the `Metazoa-Choanoflagellida` node `PTN000961849`, so two choanoflagellate "
         "*Monosiga brevicollis* leaves (`A9V4Z4`, lacking GT7; `A9VB29`, lacking GT31 and carrying a `DLH` GT7 motif) also carry "
         "the `SF11` label.\n"

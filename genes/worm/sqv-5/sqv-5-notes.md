@@ -31,11 +31,13 @@
   - `GO:0047238` (`IBA` `GO_REF:0000033` with `RETAINED` `residue_claims` on `D581`, `D670`, `H695`; `IEA` `GO_REF:0000003`)
   - `GO:0050510` (`IBA` `GO_REF:0000033` with `RETAINED` `residue_claims` on `D169`, `D171`; `IEA` `GO_REF:0000003`)
   - `GO:0050650` (`chondroitin sulfate proteoglycan biosynthetic process`, `IBA` `GO_REF:0000033` — GO groups unsulfated chondroitin proteoglycan backbone synthesis under `GO:0050650` / `GO:0030206`).
+- **`KEEP_AS_NON_CORE` (2 rows)**:
+  - `GO:0002009` (`morphogenesis of an epithelium`, `IMP` `PMID:9927677`) and `GO:0040025` (`vulval development`, `IMP` `PMID:9927677`): under the participation test (`"forms a structure a step needs"`), `SQV-5` is the chondroitin polymerase itself that assembles the luminal chondroitin proteoglycan matrix whose osmotic expansion directly performs L4 vulval epithelial lumen invagination (`PMID:9927677`, `PMID:27482894`).
 - **`MODIFY` (1 row)**:
   - `GO:0008376` (`acetylgalactosaminyltransferase activity`, `IEA` `GO_REF:0000117`) -> `GO:0047237` + `GO:0047238`.
 - **`TOO_GENERAL` (2 rows)**:
   - `GO:0005737` (`cytoplasm`, `IDA` `PMID:12761549` + `IEA` `GO_REF:0000117`), entailed by `GO:0005794` (`Golgi apparatus`) and `GO:0032580` (`Golgi cisterna membrane`); punctate cytoplasmic staining in *C. elegans* reflects dispersed Golgi mini-stacks.
-- **`MARK_AS_OVER_ANNOTATED` (4 rows)**:
-  - `GO:0002009` (`morphogenesis of an epithelium`, `IMP` `PMID:9927677`), `GO:0018991` (`egg-laying behavior`, `IMP` `PMID:9927677`), `GO:0040025` (`vulval development`, `IMP` `PMID:9927677`), and `GO:0040026` (`positive regulation of vulval development`, `IMP` `PMID:27482894`, where `sqv-5(k175)` was only a comparison control in Fig. 4I, recorded with a `CONFIRMED` `UNIPROT` `WRONG_TERM` `source_defect`). All fail the participation test because `SQV-5` synthesizes luminal chondroitin polymers that physically hydrate extracellular spaces rather than executing epithelial morphogenesis, developmental regulation, or egg-laying behavior.
+- **`MARK_AS_OVER_ANNOTATED` (2 rows)**:
+  - `GO:0018991` (`egg-laying behavior`, `IMP` `PMID:9927677`, a downstream organismal consequence with HSN neurons and vulval muscle contractions intact) and `GO:0040026` (`positive regulation of vulval development`, `IMP` `PMID:27482894`, where `sqv-5(k175)` was only a comparison control in Fig. 4I and `SQV-5` is a biosynthetic enzyme rather than a developmental regulator, recorded with a `CONFIRMED` `UNIPROT` `WRONG_TERM` `source_defect`).
 - **`UNDECIDED` (1 row)**:
   - `GO:0019899` (`enzyme binding`, `IPI` `PMID:17237233` `WITH=WB:WBGene00003253` `mig-22`) — `PMID:17237233` has `full_text_available: false` (abstract is on `rib-1`/`rib-2`) and `mig-22` is a non-catalytic pseudoenzyme rather than an enzyme; accompanied by `PROBABLE`/`CHECK` `WORMBASE` `source_defect` and `full_text_request`.
