@@ -2,7 +2,7 @@
 
 Accession H2KYF8. 14 rows reviewed. Tallies: {'KEEP_AS_NON_CORE': 10, 'TOO_GENERAL': 4}.
 
-Core: No core molecular function or process is asserted for MPK-2: it is a predicted MAP kinase by homology with no established substrate, activator, localization or phenotype in C. elegans, and every annotation row is non-core, too general, or a prediction. Asserting GO:0004707/GO:0000165 as core would contradict those rows.
+Core: none asserted (no core_functions entry; the gap is recorded under top-level knowledge_gaps). No core molecular function or process is asserted for MPK-2: it is a predicted MAP kinase by homology with no established substrate, activator, localization or phenotype in C. elegans, and every annotation row is non-core, too general, or a prediction. Asserting GO:0004707/GO:0000165 as core would contradict those rows.
 
 Key provenance (verbatim, checked against the cached source in this PR or on main; abstract-only where the cache is abstract-only):
 - [source: file:worm/mpk-2/mpk-2-deep-research-wormbase.md "by homology, MPK-2 is predicted to function as a serine/threonine kinase"]
