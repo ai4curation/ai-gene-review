@@ -8,12 +8,13 @@ fetched from RCSB and cached under a git-ignored `.cache/`.
 Two papers state, in prose, that this class of filaments is held together by a
 conserved heme arrangement rather than by sequence or fold similarity:
 
-- Wang et al. on OmcE and OmcS: "Although OmcE and OmcS subunits have no overall
-  sequence or structural similarities, upon polymerization both form filaments that
-  share a conserved haem packing arrangement in which haems are coordinated by
-  histidines in adjacent subunits" (PMID:35798889).
-- Baquero et al. across domains: "The ECN protein subunits lack similarities in
-  their folds; however, they share a common heme arrangement" (PMID:37290436).
+Wang et al. on OmcE and OmcS:
+
+[source: PMID:35798889 "Although OmcE and OmcS subunits have no overall sequence or structural similarities, upon polymerization both form filaments that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
+
+Baquero et al. across domains, whose closing clause is the inference this project disputes:
+
+[source: PMID:37290436 "The ECN protein subunits lack similarities in their folds; however, they share a common heme arrangement, suggesting an evolutionarily optimized heme packing for efficient electron transfer"]
 
 That is a geometric claim about deposited coordinates, so it can be measured rather
 than quoted. It matters for this project because it decides what an automated

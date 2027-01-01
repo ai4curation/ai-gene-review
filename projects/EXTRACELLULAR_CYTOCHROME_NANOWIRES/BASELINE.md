@@ -328,9 +328,11 @@ reduction is that one clause, and `A3MW92` survives it **only because UniProt re
 transmembrane feature for that entry**. Its cached record carries `SIGNAL 1..20` and
 `CHAIN 21..385` and nothing else.
 
-The paper this project now curates says otherwise: "Notably, PcECN has a predicted C-terminal
-transmembrane domain (residues 361-380), which was not present in our cryo-EM map, suggesting
-it has been proteolytically processed prior to ECN assembly" (PMID:37290436). That is five
+The paper this project now curates says otherwise:
+
+[source: PMID:37290436 "Notably, PcECN has a predicted C-terminal transmembrane domain (residues 361-380), which was not present in our cryo-EM map, suggesting it has been proteolytically processed prior to ECN assembly"]
+
+That is five
 residues from the Phobius call at 356–374 on which
 [`structural_exclusions.yaml`](structural_exclusions.yaml) drops `A3MW89` — two proteins in one
 proteome with a C-terminal TM in nearly the same place, one annotated and one not.

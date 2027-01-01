@@ -495,8 +495,9 @@ clearest gap on this page: two published structures, two empty GOA files, nothin
 curating them.** The Geobacter members all carry it — OmcZ by IDA from a direct measurement,
 OmcS by an accepted IBA, OmcE by `IC` resting on a heme-chain structure *plus* a genetic
 phenotype that only makes sense if electrons move. For the archaeal pair there is neither a
-measurement nor a phenotype, and the discovering authors say so themselves: they "have not
-been able to directly measure the conductivity of the PcECN and AvECN" (PMID:37290436).
+measurement nor a phenotype, and the discovering authors say so themselves:
+
+[source: PMID:37290436 "have not been able to directly measure the conductivity of the PcECN and AvECN"]
 
 The inference that would have filled the gap — read the activity off the heme packing — is
 the one this project has measured and rejected. The same nearest-neighbour spacing occurs in
