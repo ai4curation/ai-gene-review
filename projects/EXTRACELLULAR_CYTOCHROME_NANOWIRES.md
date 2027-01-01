@@ -119,9 +119,12 @@ files and taking each one's distance to its nearest neighbour
 Six proteins, four six and eight hemes, two domains of life, differing folds, and the
 medians fall in a band about 1.7 Å wide. "No sequence or fold similarity" is how an earlier
 revision put it and it was too strong: every one of the six carries InterPro `IPR036280`, a
-multiheme cytochrome *homologous* superfamily, and the discovering authors relate AvECN to the
-c552 family by profile-profile HMM search, concluding "that at least some ECNs have evolved from
-non-filamentous multi-heme cytochrome proteins". What the structural searches failed to find is a
+multiheme cytochrome *homologous* superfamily, and Baquero et al. relate AvECN to the c552
+family by profile-profile HMM search, concluding
+
+[source: PMID:37290436 "that at least some ECNs have evolved from non-filamentous multi-heme cytochrome proteins"]
+
+What the structural searches failed to find is a
 structural homolog; common ancestry is not excluded and is in part asserted. The two independent OmcZ
 depositions agree to 0.2 Å, which is the control showing the spread between proteins is
 not deposition noise. The two archaeal filaments were measured after the bacterial band
