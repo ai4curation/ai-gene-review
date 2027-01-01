@@ -11,16 +11,16 @@
 
 ### Gene summary
 - 86-aa single-pass type I TM adaptor; extracellular region only ~5 residues; cytoplasmic ITAM (54-82),
-  ITAM tyrosines Y65/Y76 [file:human/FCER1G/FCER1G-uniprot.txt "Adapter protein containing an immunoreceptor tyrosine-based activation motif (ITAM) that transduces activation signals from various immunoreceptors"]
-- FcepsilonRI = alpha + beta + two disulfide-linked gamma chains [PMID:1535625 "The high affinity IgE receptor (Fc epsilon RI) is a tetrameric hetero-oligomer composed of an alpha chain, a beta chain, and two disulfide-linked gamma chains."]
-- Homodimer or CD247 heterodimer assembles with CD16A [PMID:28652325 "The observation that CD16A associates equally well with human CD247 and FcεR1γ homodimers, as well as the heterodimer"]
-- Needed for surface expression and signaling of human FcgammaRI but not IgG binding [PMID:8611682 "suggesting FcR gamma-chain not to be critical for hFc gamma RI ligand-binding capacity"; "This documents the FcR gamma-chain to be indispensable for both surface membrane expression and function of human Fc gamma RI in vivo."]
-- KO mice: loss of phagocytosis, ADCC, mast cell allergic responses [PMID:8313472 "Defects in NK cell-mediated antibody-dependent cytotoxicity and mast cell-mediated allergic responses are evident in these animals"]
-- Phospho-ITAM binds SYK tandem SH2 domains with nM affinity [PMID:8810294 "high affinity binding requires both tyrosine residues to be phosphorylated"]
-- GPVI collagen receptor in platelets [PMID:9280292 "GPVI couples collagen-stimulation of platelets to phosphorylation of the Fc receptor gamma-chain leading to activation of Syk and phospholipase Cgamma2"]
-- C-type lectins: Dectin-2 [PMID:17050534 "dectin-2 is a PRR for fungi that employs signaling through FcRgamma to induce innate immune responses"], Mincle [PMID:18776906 "Mincle selectively associated with the Fc receptor common gamma-chain"]
-- IL-3R beta chain in basophils (mouse) [PMID:19098920 "FcRgamma associated constitutively with the common beta-chain of the IL-3 receptor and signaled by recruiting the kinase Syk."]
-- CD36 internalization (mouse) [PMID:23395392 "By coupling to FcRgamma, CD36 is able to engage Src-family kinases and Syk"]
+  ITAM tyrosines Y65/Y76 [source: file:human/FCER1G/FCER1G-uniprot.txt "Adapter protein containing an immunoreceptor tyrosine-based activation motif (ITAM) that transduces activation signals from various immunoreceptors"]
+- FcepsilonRI = alpha + beta + two disulfide-linked gamma chains [source: PMID:1535625 "The high affinity IgE receptor (Fc epsilon RI) is a tetrameric hetero-oligomer composed of an alpha chain, a beta chain, and two disulfide-linked gamma chains."]
+- Homodimer or CD247 heterodimer assembles with CD16A [source: PMID:28652325 "The observation that CD16A associates equally well with human CD247 and FcεR1γ homodimers, as well as the heterodimer"]
+- Needed for surface expression and signaling of human FcgammaRI but not IgG binding [source: PMID:8611682 "suggesting FcR gamma-chain not to be critical for hFc gamma RI ligand-binding capacity"] [source: PMID:8611682 "This documents the FcR gamma-chain to be indispensable for both surface membrane expression and function of human Fc gamma RI in vivo."]
+- KO mice: loss of phagocytosis, ADCC, mast cell allergic responses [source: PMID:8313472 "Defects in NK cell-mediated antibody-dependent cytotoxicity and mast cell-mediated allergic responses are evident in these animals"]
+- Phospho-ITAM binds SYK tandem SH2 domains with nM affinity [source: PMID:8810294 "high affinity binding requires both tyrosine residues to be phosphorylated"]
+- GPVI collagen receptor in platelets [source: PMID:9280292 "GPVI couples collagen-stimulation of platelets to phosphorylation of the Fc receptor gamma-chain leading to activation of Syk and phospholipase Cgamma2"]
+- C-type lectins: Dectin-2 [source: PMID:17050534 "dectin-2 is a PRR for fungi that employs signaling through FcRgamma to induce innate immune responses"], Mincle [source: PMID:18776906 "Mincle selectively associated with the Fc receptor common gamma-chain"]
+- IL-3R beta chain in basophils (mouse) [source: PMID:19098920 "FcRgamma associated constitutively with the common beta-chain of the IL-3 receptor and signaled by recruiting the kinase Syk."]
+- CD36 internalization (mouse) [source: PMID:23395392 "By coupling to FcRgamma, CD36 is able to engage Src-family kinases and Syk"]
 - IgSF receptors: ILT7/LILRA4 [PMID:16735691], CD300c [PMID:20959446], CD300d [PMID:22291008], TARM1 [PMID:26311901]
 
 ### Curation decisions (key points)
@@ -34,5 +34,5 @@
 ### Deep research status
 - Falcon deep research was launched in parallel; see final section for outcome.
 - Falcon deep research SUCCEEDED (`FCER1G-deep-research-falcon.md`, ~27 min). Consistent with the review:
-  FcRgamma is a ligand-free receptor-assembly/ITAM adaptor [file:human/FCER1G/FCER1G-deep-research-falcon.md "Its partner receptor recognizes the extracellular ligand."];
+  FcRgamma is a ligand-free receptor-assembly/ITAM adaptor [source: file:human/FCER1G/FCER1G-deep-research-falcon.md "Its partner receptor recognizes the extracellular ligand."];
   notes that human adaptive NK cells can use CD247 instead of FcRgamma for CD16A signaling, so mouse KO ADCC phenotypes do not fully transfer to human.

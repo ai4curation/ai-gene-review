@@ -6,8 +6,8 @@ Q88F35 (PP_4264) is a predicted oxygen-independent coproporphyrinogen-III
 dehydrogenase of the HemN radical-SAM family. UniProt assigns the two-SAM
 conversion of coproporphyrinogen III to protoporphyrinogen IX and one [4Fe-4S]
 cluster
-[file:PSEPK/hemN/hemN-uniprot.txt "Reaction=coproporphyrinogen III + 2 S-adenosyl-L-methionine ="]
-[file:PSEPK/hemN/hemN-uniprot.txt "Binds 1 [4Fe-4S] cluster."]. These are
+[source: file:PSEPK/hemN/hemN-uniprot.txt "Reaction=coproporphyrinogen III + 2 S-adenosyl-L-methionine ="]
+[source: file:PSEPK/hemN/hemN-uniprot.txt "Binds 1 [4Fe-4S] cluster."]. These are
 family- and rule-based assignments rather than direct KT2440 experiments.
 
 ## OpenScientist assessment

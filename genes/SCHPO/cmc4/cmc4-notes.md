@@ -20,8 +20,7 @@ via MS identification in PMID:21270388). Standard name cmc4; synonym tam2
   PHTCPELKPL LRQLSSRNLT. Cys at 4,9,14,25,30,35 (the twin CX9C: C4..C14 and
   C25..C35 spacing) plus additional Cys (C39,C40 region "LLLCCKRWY", C63). This
   matches the review's statement that yeast CMC4 has eight cysteines, four in the
-  twin CX9C motif [PMID:33498264 "In yeast, CMC4 has eight cysteine residues,
-  four of which comprise the twin CX9C motif."].
+  twin CX9C motif [source: PMID:33498264 "In yeast, CMC4 has eight cysteine residues, four of which comprise the twin CX9C motif."].
 - SUBCELLULAR LOCATION (UniProt, ECO:0000250 by similarity): "Mitochondrion
   intermembrane space"; Note "Imported into the mitochondria via the
   mitochondrial mia40-erv1 machinery." DOMAIN: "The twin Cx9C motifs are involved
@@ -59,17 +58,12 @@ copper-chaperone function to CMC4. CMC4 itself is much less characterized.
    PANTHER:PTN000400520). [UniProt G2TRJ8; PMID:33498264]
 2. cmc4 = tam2: transcript differentially expressed during meiosis in pombe;
    protein detected by MS. tam2Δ is VIABLE (no essential vegetative role).
-   [PMID:21270388 "Fourteen transcripts were differentially expressed during
-   meiosis"; "While tam2 .Δ was viable, new21 was not"]
+   [source: PMID:21270388 "Fourteen transcripts were differentially expressed during meiosis"] [source: PMID:21270388 "While tam2 .Δ was viable, new21 was not"]
 3. Across the family, CMC4 is non-essential for respiration: yeast CMC4 knockdown
-   produces no respiratory defect. [PMID:33498264 "The limited studies in yeast
-   show that CMC4 knockdown produces no defect in respiration"]
+   produces no respiratory defect. [source: PMID:33498264 "The limited studies in yeast show that CMC4 knockdown produces no defect in respiration"]
 4. Human CMC4 interacts with SCO1 (COX II copper-delivery assembly factor) in an
    affinity-purification/proximity-labeling study → suggested non-essential role
-   in COX II sub-assembly. [PMID:33498264 "an affinity purification–mass
-   spectrometry proximity labeling study determined that CMC4 interacts with SCO1
-   in human cell cultures ... This suggests that CMC4 plays a non-essential role
-   in COX II sub-assembly."]
+   in COX II sub-assembly. [source: PMID:33498264 "an affinity purification–mass spectrometry proximity labeling study determined that CMC4 interacts with SCO1 in human cell cultures ... This suggests that CMC4 plays a non-essential role in COX II sub-assembly."]
 
 ## NOT known / knowledge gaps
 

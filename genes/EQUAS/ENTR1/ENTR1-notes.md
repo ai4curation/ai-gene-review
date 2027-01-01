@@ -4,12 +4,12 @@
 
 - Unreviewed TrEMBL entry, 356 aa, "Endosome-associated-trafficking regulator 1"; PANTHER
   PTHR31259:SF3; Pfam ENTR1 coiled-coil region (PF29363) at 178..347
-  [file:EQUAS/ENTR1/ENTR1-uniprot.txt "Belongs to the ENTR1 family."].
+  [source: file:EQUAS/ENTR1/ENTR1-uniprot.txt "Belongs to the ENTR1 family."].
 - No literature on donkey ENTR1. All 8 GOA rows are TreeGrafter IEA (GO_REF:0000118) from
   PTN009117290.
 - Pairwise comparison to human Q96C92 (435 aa): 81.41% identity over 355 paired residues; the
   donkey sequence covers only 81.61% of human
-  [file:EQUAS/ENTR1/ENTR1-bioinformatics/RESULTS.md "Paired coverage is 81.61% of the human sequence and 99.72% of the donkey sequence."].
+  [source: file:EQUAS/ENTR1/ENTR1-bioinformatics/RESULTS.md "Paired coverage is 81.61% of the human sequence and 99.72% of the donkey sequence."].
   Inspection of `alignment.txt`: RESULTS.md lists human residues 9-85 as unpaired;
   donkey residue 9 onward aligns from human residue ~86. The donkey sequence also begins with Gln
   ("QPPVHAAP..."), not Met, so this entry is most likely an N-terminally incomplete gene model
@@ -17,22 +17,21 @@
   (351-476 aa; UniProt REST query 2026-10-14), so longer models of the same gene exist.
 - Consequence: the human N-terminal region (aa 1-100) is the one shown to be necessary and
   sufficient for basal-body localization, ciliogenesis rescue and IFT88 binding
-  [PMID:27767179 "Amino acids 1-100 of SDCCAG3 are necessary and sufficient for basal body localization"].
+  [source: PMID:27767179 "Amino acids 1-100 of SDCCAG3 are necessary and sufficient for basal body localization"].
   Human UniProt also maps GIT1 binding to the N-terminus
-  [file:EQUAS/ENTR1/ENTR1-bioinformatics/human_Q96C92-uniprot.txt "Interacts (via N-terminus) with GIT1"].
+  [source: file:EQUAS/ENTR1/ENTR1-bioinformatics/human_Q96C92-uniprot.txt "Interacts (via N-terminus) with GIT1"].
   The conserved C-terminal coiled-coil region is intact.
 
 ## Human ortholog biology
 
 - Endosomal protein (early and recycling endosomes) with roles in receptor sorting, cytokinesis
-  and ciliogenesis [file:EQUAS/ENTR1/ENTR1-bioinformatics/human_Q96C92-uniprot.txt
-  "Endosome-associated protein that plays a role in membrane receptor sorting, cytokinesis and ciliogenesis"].
+  and ciliogenesis [source: file:EQUAS/ENTR1/ENTR1-bioinformatics/human_Q96C92-uniprot.txt "Endosome-associated protein that plays a role in membrane receptor sorting, cytokinesis and ciliogenesis"].
 - SNX27-retromer cargo recycling: VPS35 interactome identified SDCCAG3; depletion caused
-  trafficking defects of retromer cargo [PMID:25278552 "Depletion of these proteins resulted in trafficking defects of retromer-dependent cargo"].
+  trafficking defects of retromer cargo [source: PMID:25278552 "Depletion of these proteins resulted in trafficking defects of retromer-dependent cargo"].
   Human GOA (QuickGO 2026-10-14) has GO:0032456 endocytic recycling (IMP, PMID:25278552) and
   GO:0030904 retromer complex only as `colocalizes_with` (IDA, PMID:25278552).
 - Cilia: basal body localization, IFT88 interaction, PKD2 ciliary localization
-  [PMID:27767179 "we demonstrate that SDCCAG3 is important for ciliary localization of the membrane protein Polycystin-2"].
+  [source: PMID:27767179 "we demonstrate that SDCCAG3 is important for ciliary localization of the membrane protein Polycystin-2"].
 - Cytokinesis/midbody (PMID:23108400, not cached; cited via human UniProt text).
 
 ## Decisions
@@ -68,7 +67,7 @@ core_functions. ProtNLM2 outputs were not opened or used.
 - A0A8C4MKL2 (356 aa, starts "QPPVHAAP", no Met) vs canonical human Q96C92 (435 aa): lacks the
   region aligned to human residues 9-85, i.e. most of the N-terminal 1-100 segment that is
   necessary and sufficient for basal-body localization and IFT88 binding
-  [PMID:27767179 "Amino acids 1-100 of SDCCAG3 are necessary and sufficient for basal body localization"].
+  [source: PMID:27767179 "Amino acids 1-100 of SDCCAG3 are necessary and sufficient for basal body localization"].
   Coiled-coil Pfam PF29363 region intact. Conclusion unchanged: an N-terminally incomplete
   Ensembl gene model (ENSEASP00005027020.2) of the single donkey ENTR1 gene; six other donkey
   ENTR1 models exist (351-476 aa, e.g. A0A9L0K3Z4 476 aa, A0A8C4MT65 433 aa), all in SF3. No
@@ -81,7 +80,7 @@ core_functions. ProtNLM2 outputs were not opened or used.
   vertebrates to Dictyostelium; includes donkey, horse, mouse A2AIW0, rat, bovine) and three
   great-ape-only splits: SF4 (4), SF5 (3), SF6 (19; Homo, Pan, Gorilla, Pongo).
 - Human canonical ENTR1 Q96C92 is in SF6, but a human ENTR1 fragment (A0A0A0MRP9, 223 aa) scores
-  into SF3 [file:EQUAS/ENTR1/ENTR1-bioinformatics/RESULTS-rereview.md "| A0A0A0MRP9 | Homo sapiens (Human) | 223 | unreviewed | PTHR31259;PTHR31259:SF3; |"].
+  into SF3 [source: file:EQUAS/ENTR1/ENTR1-bioinformatics/RESULTS-rereview.md "| A0A0A0MRP9 | Homo sapiens (Human) | 223 | unreviewed | PTHR31259;PTHR31259:SF3; |"].
   ENTR1 is single-copy in mammals, so SF6 vs SF3 is an HMM partition inside one orthologous
   lineage, not a paralog split. Transfer of human experimental functions is acceptable at the
   ortholog level; reported as a subfamily-placement discrepancy.
@@ -100,10 +99,10 @@ core_functions. ProtNLM2 outputs were not opened or used.
   core_functions.directly_involved_in. Reasons: (1) PAINT curators twice declined to propagate
   this human term while propagating all others, which the campaign treats as deliberate; (2)
   the human evidence is RNAi necessity data and cargo-selective
-  [PMID:25278552 "Suppression of SDCCAG3 led to a decrease in GLUT1 surface expression and a reduction in whole-cell levels, but this did not correlate with an obvious accumulation of GLUT1 in lysosomes"]
-  [PMID:25278552 "For RME-8 and SDCCAG3, RNAi-mediated suppression produced minor effects on CD97 surface levels"];
+  [source: PMID:25278552 "Suppression of SDCCAG3 led to a decrease in GLUT1 surface expression and a reduction in whole-cell levels, but this did not correlate with an obvious accumulation of GLUT1 in lysosomes"]
+  [source: PMID:25278552 "For RME-8 and SDCCAG3, RNAi-mediated suppression produced minor effects on CD97 surface levels"];
   (3) ENTR1 associates with retromer indirectly, via WASH
-  [PMID:24980502 "for SDCCAG3 this is necessary for targeting to retromer-labeled endosomes"].
+  [source: PMID:24980502 "for SDCCAG3 this is necessary for targeting to retromer-labeled endosomes"].
   The recycling role is kept in prose (description, core function text) and raised as a
   suggested question.
 - Added PMID:23108400 (now cached, abstract-only) as direct support for endosome, midbody and

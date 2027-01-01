@@ -42,8 +42,8 @@ two medaka co-orthologs, so retention of both copies in medaka is not settled
 
 **Literature.** No phylogenetic or synteny study of the pair exists. Papers on the gene note that other fish also
 have two copies:
-[PMID:30200754 "Other fish species have two gad1 genes, designated as gad1a and gad1b, and a single gad2 gene."]
-[PMID:30200754 "In zebrafish, gad1a is located on chromosome 9, gad1b on chromosome 6, and gad2 on chromosome 24 (VanLeuven,"]
+[source: PMID:30200754 "Other fish species have two gad1 genes, designated as gad1a and gad1b, and a single gad2 gene."]
+[source: PMID:30200754 "In zebrafish, gad1a is located on chromosome 9, gad1b on chromosome 6, and gad2 on chromosome 24 (VanLeuven,"]
 
 **My check.** Two neighbouring gene pairs that Compara also dates to a teleost-level duplication flank both copies:
 tlk1a and dync1i2a lie within 0.5 Mb of gad1a on chr9, and tlk1b and dync1i2b within 110 kb of gad1b on chr6. A
@@ -67,9 +67,9 @@ ortholog, and conserved flanking paralogues. It is not backed by a published gen
   vs 65.3% for gad1b and 80.0% for gar). In mammals this region differs between GAD1 and GAD2 and
   affects where the enzyme sits in the cell.
 - **Biochemistry.** Neither zebrafish enzyme has been assayed, and no Gad1a antibody exists:
-  [PMID:30200754 "Nevetheless, this cannot be directly tested at this time, because an antibody specific to Gad1a has yet to be identified."]
+  [source: PMID:30200754 "Nevetheless, this cannot be directly tested at this time, because an antibody specific to Gad1a has yet to be identified."]
   Mammalian GAD1 is the constitutive GABA-synthesizing isoform:
-  [PMID:17384644 "GAD67 is constitutively active and is responsible for basal GABA production."]
+  [source: PMID:17384644 "GAD67 is constitutively active and is responsible for basal GABA production."]
 
 **Does each copy keep the ancestral molecular function?** Probably yes for both. The inference rests on conserved
 catalytic residues, not on assays.
@@ -80,17 +80,17 @@ catalytic residues, not on assays.
 cDNA (Martin et al. 1998, GenBank AF017266) against both copies. Its translation is 99.6% identical to Gad1b and 90.9%
 to Gad1a, so it is gad1b ([RESULTS.md](../../../../genes/DANRE/gad1a/gad1a-bioinformatics/RESULTS.md)). Another
 lab also assigns the old probes to gad1b:
-[PMID:26896392 "A mixture of two probes to gad1b (previously called gad67, probes used to be called gad67a and gad67b) and one probe to gad2 (previously called gad65) was used to label GABAergic cells [61, 62]."]
+[source: PMID:26896392 "A mixture of two probes to gad1b (previously called gad67, probes used to be called gad67a and gad67b) and one probe to gad2 (previously called gad65) was used to label GABAergic cells [61, 62]."]
 The one published in situ comparison of the two copies uses a "gad1a" probe that the authors trace to the same
 Martin plasmid:
-[PMID:35769333 "For two-color RNA ISH, a gad1a (previously gad67a) containing plasmid (Martin et al., 1998) was linearized"]
+[source: PMID:35769333 "For two-color RNA ISH, a gad1a (previously gad67a) containing plasmid (Martin et al., 1998) was linearized"]
 If that plasmid is the AF017266 clone, the "gad1a" signal is gad1b. The probe sequence is not given, so this cannot be
 settled from the papers.
 
 - **gad1b: pan-GABAergic.** In the embryo, expression coincides with GABA:
-  [PMID:9634146 "Immunohistochemistry for gamma-aminobutyric acid (GABA) revealed that GABA is produced at all sites of GAD expression, including the novel cells in the caudal hindbrain."]
+  [source: PMID:9634146 "Immunohistochemistry for gamma-aminobutyric acid (GABA) revealed that GABA is produced at all sites of GAD expression, including the novel cells in the caudal hindbrain."]
   It is used as the pan-GABAergic larval marker:
-  [PMID:42466317 "At 5 dpf, as shown previously, gad1b expression occupies all regions of the larval brain (Figure 4A)."]
+  [source: PMID:42466317 "At 5 dpf, as shown previously, gad1b expression occupies all regions of the larval brain (Figure 4A)."]
   ZFIN holds 247 curated gad1b expression records from 69 publications (forebrain, midbrain, hindbrain, spinal
   cord, retina).
 - **gad1a: low and poorly mapped.** In the whole-embryo time course (E-ERAD-475), gad1b climbs to 84 TPM by day 5,
@@ -99,15 +99,15 @@ settled from the papers.
   gad1b counterpart. ZFIN's gad1a brain records come from the Lueffe et al. papers, which carry the probe caveat
   ([RESULTS.md](../../../../genes/DANRE/gad1a/gad1a-bioinformatics/RESULTS.md)).
 - **A cell type with gad1b only.** Single-cell RNA-seq of lateral-line efferent neurons:
-  [PMID:41950195 "Efferent neurons showed robust expression of gad2 and gad1b (but not gad1a [Fig 4B]), encoding for enzymes required for the synthesis of GABA [35,36]."]
+  [source: PMID:41950195 "Efferent neurons showed robust expression of gad2 and gad1b (but not gad1a [Fig 4B]), encoding for enzymes required for the synthesis of GABA [35,36]."]
 - **The copies respond differently to mutations** (qPCR, paralog-specific primers):
-  [PMID:35769333 "In grm8a–/– animals a significant reduction of gad1a transcript level was detected, whereas gad1b and gad2 were unchanged (Supplementary Figure 5A)."]
-  [PMID:34650032 "Motivated by our qPCR results, showing a significant reduction in the amount of gad1b transcript in foxp2+/− and a tendency to higher gad1a and gad2 transcript levels in foxp2+/− and foxp2−/− (Fig."]
+  [source: PMID:35769333 "In grm8a–/– animals a significant reduction of gad1a transcript level was detected, whereas gad1b and gad2 were unchanged (Supplementary Figure 5A)."]
+  [source: PMID:34650032 "Motivated by our qPCR results, showing a significant reduction in the amount of gad1b transcript in foxp2+/− and a tendency to higher gad1a and gad2 transcript levels in foxp2+/− and foxp2−/− (Fig."]
 - **Claims of similar patterns are weak.**
-  [PMID:34650032 "Since the expression pattern of both GAD1 paralogs, gad1a and gad1b, are highly similar (Supplementary Fig. 3A–L), we decided for gad1a as GABAergic marker due to technical reasons."]
+  [source: PMID:34650032 "Since the expression pattern of both GAD1 paralogs, gad1a and gad1b, are highly similar (Supplementary Fig. 3A–L), we decided for gad1a as GABAergic marker due to technical reasons."]
   This rests on the probe discussed above. A 2026 paper states the same thing but cites a study that examined gad1b
   and gad2, not gad1a:
-  [PMID:42466317 "Immunohistochemistry studies in several species have shown largely overlapping expression of gad1a and gad1b in the developing brain, including studies of the zebrafish brain at 4 dpf (Filippi et al., 2014)."]
+  [source: PMID:42466317 "Immunohistochemistry studies in several species have shown largely overlapping expression of gad1a and gad1b in the developing brain, including studies of the zebrafish brain at 4 dpf (Filippi et al., 2014)."]
 - **Pre-duplication state.** Gar GAD1 has Bgee RNA-seq calls in brain (96.2), eye (96.0), larva, bone, ovary, muscle,
   embryo and testis. There is no gar data at cellular resolution. Mammalian GAD1 is neural, with minor non-neural
   sites.
@@ -130,14 +130,14 @@ none of this has been mapped with a verified probe.
 **gad1b**
 
 - Null mutant with abnormal brain activity resembling PTZ-induced seizures:
-  [PMID:30200754 "The gad1bgav2303/gav2303 allele used in these studies harbored a 10 bp deletion in exon 4 and was a functional null mutation."]
-  [PMID:30200754 "The electrophysiological traces of the cMO morphants were comparable to those obtained from larvae null for gad1b and wild-type fish exposed to PTZ, which causes seizures in zebrafish."]
+  [source: PMID:30200754 "The gad1bgav2303/gav2303 allele used in these studies harbored a 10 bp deletion in exon 4 and was a functional null mutation."]
+  [source: PMID:30200754 "The electrophysiological traces of the cMO morphants were comparable to those obtained from larvae null for gad1b and wild-type fish exposed to PTZ, which causes seizures in zebrafish."]
 - The morphant has craniofacial defects that the mutant lacks:
-  [PMID:30200754 "The craniofacial phenotype in gad1b morphants is surprising because genetic knockouts of gad1b do not cause craniofacial defects"]
+  [source: PMID:30200754 "The craniofacial phenotype in gad1b morphants is surprising because genetic knockouts of gad1b do not cause craniofacial defects"]
   The authors suggest the MO may also hit gad1a, but consider it unlikely:
-  [PMID:30200754 "MO used in our study has only 8 consecutive bases complementary to gad1a, so it seems unlikely that the gad1b translation blocking MO used here would also block translation of gad1a."]
+  [source: PMID:30200754 "MO used in our study has only 8 consecutive bases complementary to gad1a, so it seems unlikely that the gad1b translation blocking MO used here would also block translation of gad1a."]
 - A splice morphant raises locomotor activity:
-  [PMID:34650032 "Firstly, interference with gad1b, Gad or GABA-A-Rs results in an increased locomotor activity similar to what we find after foxp2 impairment, thus we demonstrate that GABAergic signalling influences locomotor activity in zebrafish."]
+  [source: PMID:34650032 "Firstly, interference with gad1b, Gad or GABA-A-Rs results in an increased locomotor activity similar to what we find after foxp2 impairment, thus we demonstrate that GABAergic signalling influences locomotor activity in zebrafish."]
 - The full mutant characterization was "submitted" in 2019. A 2024 preprint on reduced GABA levels in the tectum
   has no PMID and was not used.
 
@@ -145,7 +145,7 @@ none of this has been mapped with a verified probe.
 
 **Both copies.** No double mutant, and no cross-rescue. Whether gad1a is upregulated in gad1b mutants
 (transcriptional adaptation) has not been measured. The authors predict what a double mutant would show:
-[PMID:30200754 "If this is the case, we hypothesize that zebrafish embryos null for gad1a and gad1b will exhibit the craniofacially defective phenotype."]
+[source: PMID:30200754 "If this is the case, we hypothesize that zebrafish embryos null for gad1a and gad1b will exhibit the craniofacially defective phenotype."]
 
 ## 5. Fate classification
 

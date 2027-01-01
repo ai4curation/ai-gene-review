@@ -8,20 +8,15 @@ UniProt: "E3 ubiquitin ligase catalyzing the covalent attachment of ubiquitin mo
 substrate proteins." CATALYTIC ACTIVITY EC=2.3.2.27 [PMID:19536131].
 - Substrates: p53/TP53 (suppresses p53 under normal conditions), CDKN1A/p21 (degrades under
   stress, promoting apoptosis), TERT (negative regulator of telomerase), FILIP1.
-  [PMID:19536131 "Differential regulation of p53 and p21 by MKRN1 E3 ligase controls cell
-  cycle arrest and apoptosis."]
+  "Differential regulation of p53 and p21 by MKRN1 E3 ligase controls cell cycle arrest and apoptosis." (PMID:19536131)
 - Direct E3 ligase activity: GO:0061630 (IDA, PMID:19536131); polyubiquitination GO:0000209.
 
 ## Core BP: ribosome-associated quality control of poly(A) translation
 MKRN1 is an RNA-binding E3 that acts in RQC at poly(A) stalls (premature polyadenylation):
-[PMID:31640799 "The RNA-binding ubiquitin ligase MKRN1 functions in ribosome-associated quality
-control of poly(A) translation."]
+"The RNA-binding ubiquitin ligase MKRN1 functions in ribosome-associated quality control of poly(A) translation." (PMID:31640799)
 - Binds PABPC1, associates with polysomes, positioned upstream of poly(A) tails in a PABPC1-
-  dependent manner; promotes ribosome stalling at poly(A): [PMID:31640799 "MKRN1 depletion
-  abrogates ribosome stalling at A-rich sequences and results in reduced ubiquitylation of
-  RPS10 and PABPC1."]
-- Ubiquitylates ribosomal protein RPS10 and PABPC1 [PMID:31640799 "MKRN1 ubiquitylates
-  ribosomal protein RPS10 and translational regulators."]
+  dependent manner; promotes ribosome stalling at poly(A): [source: PMID:31640799 "MKRN1 depletion abrogates ribosome stalling at A-rich sequences and results in reduced ubiquitylation of RPS10 and PABPC1."]
+- Ubiquitylates ribosomal protein RPS10 and PABPC1 [source: PMID:31640799 "MKRN1 ubiquitylates ribosomal protein RPS10 and translational regulators."]
 - Acts upstream of ZNF598 (which then ubiquitylates RPS10/RPS20) and LTN1-mediated nascent
   chain degradation. This is the RQC role highlighted in the batch instructions.
 

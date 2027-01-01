@@ -33,23 +33,23 @@ quota). No deep-research file exists. The review is built from the cached public
 
 - MPP7 C-terminal L27 heterodimerizes with LIN7A/B/C. The N-terminal L27 then binds DLG1, but only in the
   MPP7-LIN7 context, giving a 1:1:1 tripartite complex that localizes to adherens junctions in an
-  MPP7-dependent manner [PMID:17237226 "The tripartite complex forms in a ratio of 1:1:1 and localizes to epithelial adherens junctions in a manner dependent upon MPP7."]
+  MPP7-dependent manner [source: PMID:17237226 "The tripartite complex forms in a ratio of 1:1:1 and localizes to epithelial adherens junctions in a manner dependent upon MPP7."]
   (abstract only in cache).
 - Crystal structure of the 4-L27-domain core of the Dlg1-MPP7-Mals3 complex
-  [PMID:20702775 "the loop αA-αB and helix αB of the C-terminal L27 domain of MPP7 play a critical role in assembling the entire tripartite complex"].
+  [source: PMID:20702775 "the loop αA-αB and helix αB of the C-terminal L27 domain of MPP7 play a critical role in assembling the entire tripartite complex"].
 - Endogenous DLG1-MPP7 interaction, and lateral membrane targeting via L27N and DLG1. MPP7 binds PALS1 via its SH3-HOOK region,
   and the CRB3 association is indirect. shRNA in Caco-2 delays TER recovery after calcium switch
-  [PMID:17332497 "Loss of either hDlg1 or MPP7 from epithelial Caco-2 cells results in a significant defect in the assembly and maintenance of functional tight junctions."].
+  [source: PMID:17332497 "Loss of either hDlg1 or MPP7 from epithelial Caco-2 cells results in a significant defect in the assembly and maintenance of functional tight junctions."].
   Caveat in the same paper: occludin/ZO-1 localization was unaffected
-  [PMID:17332497 "This may suggest that MPP7 and the Dlg/Scrib group of polarity proteins are not required for cell junction assembly, but rather for some functional activity perhaps related to its dynamic stability."].
+  [source: PMID:17332497 "This may suggest that MPP7 and the Dlg/Scrib group of polarity proteins are not required for cell junction assembly, but rather for some functional activity perhaps related to its dynamic stability."].
 - PRBH (basic-hydrophobic) motif fragment is cortical in Drosophila S2 cells and is released
-  by aPKC [PMID:26481050 "The candidate MPP7 PRBH was highly enriched at the cell cortex and aPKC expression inhibited cortical localization"].
+  by aPKC [source: PMID:26481050 "The candidate MPP7 PRBH was highly enriched at the cell cortex and aPKC expression inhibited cortical localization"].
   This is a fragment assay in a heterologous system.
 
 ### Mouse-only
 
 - Mpp7 is a CREB target. With AMOT, it is needed for YAP1 nuclear accumulation and
-  satellite-cell expansion [PMID:29091764 "MPP7 and AMOT are required for YAP1 nuclear accumulation, and the three are individually required for a proliferative state in myoblasts."].
+  satellite-cell expansion [source: PMID:29091764 "MPP7 and AMOT are required for YAP1 nuclear accumulation, and the three are individually required for a proliferative state in myoblasts."].
   This is used in the description only and is not proposed as a human annotation.
   A later paper on the L27 domain and TAZ-YY1 (PMC11624273) was found by web search but not cached
   or used.

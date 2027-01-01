@@ -9,27 +9,27 @@ symbol, the UniProt entry and the literature name all agree.
 ## Established biology
 
 - Ligand. TLR13 recognises a short, conserved sequence of bacterial 23S ribosomal
-  RNA: [PMID:22821982 "the orphan receptor TLR13 in mice recognizes a conserved 23S ribosomal RNA"]
+  RNA: [source: PMID:22821982 "the orphan receptor TLR13 in mice recognizes a conserved 23S ribosomal RNA"]
   sequence that is the binding site of macrolide/lincosamide/streptogramin
   antibiotics. Methylation of that site, the mechanism of erythromycin resistance,
   abolishes recognition — 23S rRNA from resistant isolates and synthetic
-  oligoribonucleotides carrying the modification [PMID:22821982 "failed"]
-  [PMID:22821982 "to stimulate TLR13"]. Independently,
-  [PMID:22896636 "Small interfering RNA against TLR13 reduced"] cytokine induction by
+  oligoribonucleotides carrying the modification [source: PMID:22821982 "failed"]
+  [source: PMID:22821982 "to stimulate TLR13"]. Independently,
+  [source: PMID:22896636 "Small interfering RNA against TLR13 reduced"] cytokine induction by
   bacterial RNA in dendritic cells, and the same study concludes that TLR13 is a
   receptor for bacterial RNA.
 - Structure of recognition. The crystal structure of the ectodomain with a 13-nt
   single-stranded RNA shows sequence- and conformation-specific binding, and that
-  [PMID:26323037 "The ssRNA induces TLR13 dimerization but assumes"] a stem-loop-like
+  [source: PMID:26323037 "The ssRNA induces TLR13 dimerization but assumes"] a stem-loop-like
   conformation quite unlike its conformation in the ribosome. The same work reports
-  that [PMID:26323037 "a viral-derived 16-nt ssRNA"] predicted to adopt a similar
+  that [source: PMID:26323037 "a viral-derived 16-nt ssRNA"] predicted to adopt a similar
   fold also activates the receptor — which is the most concrete support for the
   earlier virus-related claim.
 - Compartment and trafficking. It is an endosomal receptor. UniProt records
   "Endosome membrane" from PMID:22896636, and the UNC93B1 interaction was found by
   mass spectrometry of UNC93B immunoprecipitates:
-  [PMID:17452530 "we identified TLR3, 7, 9, and 13 with extensive sequence coverage over the entire length of the proteins"].
-- Signalling. [PMID:21131352 "MyD88- and TAK1-dependent TLR signaling pathway, inducing the activation of"]
+  [source: PMID:17452530 "we identified TLR3, 7, 9, and 13 with extensive sequence coverage over the entire length of the proteins"].
+- Signalling. [source: PMID:21131352 "MyD88- and TAK1-dependent TLR signaling pathway, inducing the activation of"]
   NF-kappa-B, with type I interferon induction through IRF7. The same paper reported
   a response to vesicular stomatitis virus; UniProt flags this as requiring further
   evidence, and the two 2012 papers plus the 2015 structure all converge on bacterial
@@ -78,13 +78,13 @@ Two threads were followed into primary papers.
 
 **1. Host defence against Streptococcus pneumoniae — taken up as the review's only new
 annotation.** `publications/PMID_32209688.md` (mBio 2020, full text):
-[PMID:32209688 "Collectively, these data indicate that mice with single defects in TLR7, TLR9, or TLR13 have moderately impaired antipneumococcal defenses in the brain resulting in late-onset lethality"],
+[source: PMID:32209688 "Collectively, these data indicate that mice with single defects in TLR7, TLR9, or TLR13 have moderately impaired antipneumococcal defenses in the brain resulting in late-onset lethality"],
 microglia lacking the receptor produce less CXCL1 and TNF, and
-[PMID:32209688 "the simultaneous absence of TLR7, TLR9, and TLR13 was associated with extreme susceptibility to infection"]
+[source: PMID:32209688 "the simultaneous absence of TLR7, TLR9, and TLR13 was associated with extreme susceptibility to infection"]
 because resident macrophages cannot recruit neutrophils. `publications/PMID_38358825.md`
 (JCI Insight 2024, full text) adds double-knockout evidence:
-[PMID:38358825 "TLR13 and TLR2 are major pneumococcal sensors in the subarachnoid space"], with
-[PMID:38358825 "the concerted activity of cell-surface TLR2 and endosomal TLR13 as drivers of brain pathology in meningitis"].
+[source: PMID:38358825 "TLR13 and TLR2 are major pneumococcal sensors in the subarachnoid space"], with
+[source: PMID:38358825 "the concerted activity of cell-surface TLR2 and endosomal TLR13 as drivers of brain pathology in meningitis"].
 
 Added as `NEW` GO:0050830 defense response to Gram-positive bacterium (IMP), and to
 `core_functions.directly_involved_in`. The CLAUDE.md tests: participation is satisfied by the
@@ -100,7 +100,7 @@ in the lung but drives brain damage in meningitis, so only the protective side i
 **2. Microbiome RNA and tissue-protective macrophages — recorded but not annotated.**
 `publications/PMID_39853307.md` (J Exp Med 2025, full text) shows that lysosomal RNA stress in
 RNase T2-deficient mice drives macrophage accumulation in spleen and liver
-[PMID:39853307 "TLR13 activation by microbiota-derived ribosomal"] RNAs, maturing into
+[source: PMID:39853307 "TLR13 activation by microbiota-derived ribosomal"] RNAs, maturing into
 IL-10-expressing and tissue-clearance-gene-expressing Kupffer cells, with resistance to
 acetaminophen and LPS/D-galactosamine liver injury. Cited as in vivo support on the GO:0019843
 rRNA-binding row, since it shows the physiological ligand is ribosomal RNA of commensal origin,
@@ -134,4 +134,4 @@ Ortholog consistency: TLR13 is absent from the human genome, so there is no huma
 
 Family consistency (vs Tlr11, Tlr12, human TLR3/7/8/9): consistent. GO:0002224 IBA ACCEPT, GO:0038023 IBA -> MODIFY to GO:0038187 (matching human TLR8 and the two paralogues), GO:0038187 as core MF, and the IEA GO:0007165 KEEP_AS_NON_CORE all follow the family convention. Endosomal localisation: the plasma-membrane IBA is MODIFY -> GO:0010008 endosome membrane, consistent with human TLR3/7/8/9 which carry endosome-membrane rows; here that is additionally supported by an experimental endosome row and UniProt. Protein-binding IPI rows are handled by MODIFY to informative terms (GO:0051087 chaperone binding for UNC93B1, GO:0070976 TIR domain binding for MyD88) rather than REMOVE as on the human TLRs, because these specific interactions are mechanistically load-bearing and identified on this gene product; this is a justified, defensible difference.
 
-Core 23S rRNA recognition [PMID:22821982 "the orphan receptor TLR13 in mice recognizes a conserved 23S ribosomal RNA"] is captured as GO:0019843 rRNA binding ACCEPT and a second core_function. Unlike the TLR11/TLR12 pair, the receptor identity is unambiguous, so the numbered child GO:0034178 is used with confidence. No defects; outcome no_change.
+Core 23S rRNA recognition [source: PMID:22821982 "the orphan receptor TLR13 in mice recognizes a conserved 23S ribosomal RNA"] is captured as GO:0019843 rRNA binding ACCEPT and a second core_function. Unlike the TLR11/TLR12 pair, the receptor identity is unambiguous, so the numbered child GO:0034178 is used with confidence. No defects; outcome no_change.

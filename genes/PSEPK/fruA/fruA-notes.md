@@ -7,9 +7,7 @@ fructose-specific PTS. Its exact UniProt reaction is RHEA:49252 (EC 2.7.1.202):
 external fructose is transported and phosphorylated to intracellular fructose
 1-phosphate. KT2440 literature independently identifies FruA as the
 membrane-bound EIIBC polyprotein and shows that FruB is required for FruA-
-dependent fructose transport [PMID:27933319 "EIIBC (membrane bound, encoded by
-fruA)"; PMID:18296519 "FruB mutants cannot transport fructose through the
-two-domain (EIIB Fru and EIIC Fru ) FruA permease"].
+dependent fructose transport [source: PMID:27933319 "EIIBC (membrane bound, encoded by fruA)"] [source: PMID:18296519 "FruB mutants cannot transport fructose through the two-domain (EIIB Fru and EIIC Fru ) FruA permease"].
 
 The InterPro-derived carbohydrate:proton symporter annotation and its inferred
 proton-transmembrane-transport process were removed. They conflict with the
@@ -31,6 +29,5 @@ Q88PQ3 has two EIIB-like domains, but cysteine-bearing motifs do not prove that 
 The GO:0015755 fructose transmembrane transport row was changed from ACCEPT to MODIFY,
 with replacement GO:1990539 fructose import across plasma membrane (an is_a child), and the
 core function's process was updated to match. The PTS moves fructose inward across the
-plasma membrane [PMID:27933319 "EIIBC (membrane bound, encoded by fruA)"; PMID:17416664
-"Two of these (FruA and FruB) form a dedicated system for fructose intake"], and the
+plasma membrane [source: PMID:27933319 "EIIBC (membrane bound, encoded by fruA)"] [source: PMID:17416664 "Two of these (FruA and FruB) form a dedicated system for fructose intake"], and the
 E. coli FruA review already uses GO:1990539, so the two FruA reviews are now consistent.

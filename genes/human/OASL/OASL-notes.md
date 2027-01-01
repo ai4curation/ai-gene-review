@@ -7,9 +7,7 @@ OASL clade for GO:0001730, and the OASL review accepts the curated NOT IDA row.
 
 The core OASL mechanism is RIG-I enhancement, not 2-5A synthesis. The OAS-like
 domain binds dsRNA, and mutations in that positively charged groove abolish
-OASL enhancement of RIG-I signaling [PMID:25925578, "These results show that
-OASL binds dsRNA through the positively charged groove and that dsRNA binding is
-important for OASL to enhance RIG-I signaling."].
+OASL enhancement of RIG-I signaling [source: PMID:25925578 "These results show that OASL binds dsRNA through the positively charged groove and that dsRNA binding is important for OASL to enhance RIG-I signaling."].
 
 The InterPro IPR006116 -> `GO:0016779 nucleotidyltransferase activity` mapping is
 right for catalytic OAS paralogs but over-propagates to human OASL. This review

@@ -16,8 +16,7 @@ should be added)" -- but that follow-up was never done in the actual
 Identified and fetched the source paper: PMID:35866610, Cañas et al. 2022,
 Genetics, "A role for the Saccharomyces cerevisiae Rtt109 histone
 acetyltransferase in R-loop homeostasis and associated genome instability"
-[PMID:35866610 "Rtt109 prevents DNA-RNA hybridization by the acetylation of
-histone H3 lysines 14 and 23"]. Full text now cached at
+[source: PMID:35866610 "Rtt109 prevents DNA-RNA hybridization by the acetylation of histone H3 lysines 14 and 23"]. Full text now cached at
 `publications/PMID_35866610.md` via `ai-gene-review fetch-pmid`.
 
 Checked whether an existing GO term could be used for a direct `NEW`

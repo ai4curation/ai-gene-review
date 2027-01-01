@@ -15,7 +15,7 @@ UniProt record.
 - Pathway order: ArnA (C-terminal domain) oxidatively decarboxylates
   UDP-GlcA; ArnB transaminates; ArnA (N-terminal domain) N-formylates UDP-L-Ara4N;
   ArnC transfers the formylated sugar to undecaprenyl phosphate; ArnD deformylates
-  it [PMID:17928292 "ArnC next transfers the N-formylated L-Ara4N moiety to undecaprenyl phosphate, the product of which is rapidly deformylated by ArnD (Fig. 2A) (28)"].
+  it [source: PMID:17928292 "ArnC next transfers the N-formylated L-Ara4N moiety to undecaprenyl phosphate, the product of which is rapidly deformylated by ArnD (Fig. 2A) (28)"].
 - The formyl intermediate and the need for a deformylase were established in
   PMID:15695810: "only the formylated sugar nucleotide is converted in vitro to an undecaprenyl phosphate-linked form by the enzyme ArnC" and "Because the L-Ara4N unit attached to lipid A is not derivatized with a formyl group, we postulate the existence of a deformylase, acting later in the pathway." [PMID:15695810]
 - UniProt names the protein "Probable ... deformylase ArnD" and its FUNCTION line
@@ -24,9 +24,9 @@ UniProt record.
   enzyme has a NodB (polysaccharide deacetylase family, CE4) domain, the same fold
   as deacetylases of N-acetyl sugars; deformylation of an N-formyl sugar is the
   chemically equivalent amide hydrolysis.
-- An arnD deletion mutant loses polymyxin resistance [PMID:17928292 "An arnD deletion mutant (Fig. 2, A and B) of MST100, previously shown to regain polymyxin sensitivity, was utilized as another control."].
+- An arnD deletion mutant loses polymyxin resistance [source: PMID:17928292 "An arnD deletion mutant (Fig. 2, A and B) of MST100, previously shown to regain polymyxin sensitivity, was utilized as another control."].
 - The arn operon (yfbE operon) is induced by external Fe(III) through BasS-BasR
-  [PMID:15322361 "the hypothetical yfbE operon that appears to be implicated in the modification of lipopolysaccharides is regulated at the level of transcription in response to external iron"].
+  [source: PMID:15322361 "the hypothetical yfbE operon that appears to be implicated in the modification of lipopolysaccharides is regulated at the level of transcription in response to external iron"].
 
 ### GO term gap (RHEA:27734)
 Searched go-ontology master `src/ontology/go-edit.obo` (copy of origin/master

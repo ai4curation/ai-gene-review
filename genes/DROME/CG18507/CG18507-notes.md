@@ -51,7 +51,7 @@ This section was written without consulting any ProtNLM/ProtNLM2 output or predi
   M9PFU6 499, Q9VJW7 513, Q7KTB0 514. None is a reviewed Swiss-Prot entry, so there is no canonical reviewed product.
 - All five share an identical N-terminus through residue 438-492 (including both TM helices and the TMEM268-aligned
   core) and differ only in their C-terminal tails, i.e. alternative 3' exons
-  [file:DROME/CG18507/CG18507-bioinformatics/RESULTS.md "M9PBB3 is a full-length alternative product of the gene, not a fragment."].
+  [source: file:DROME/CG18507/CG18507-bioinformatics/RESULTS.md "M9PBB3 is a full-length alternative product of the gene, not a fragment."].
 - M9PBB3 is therefore a full-length alternative isoform, not a fragment or defective gene model; no domain or
   predicted TM segment is missing relative to the other products.
 - QuickGO (queried 2026-10-21) returns zero GO annotations for any of the five accessions.
@@ -68,15 +68,12 @@ This section was written without consulting any ProtNLM/ProtNLM2 output or predi
 
 ### Literature
 
-- Only gene-specific primary source: Chung, Chavez & Andrew 2011 [PMID:21963537 "We found that expression of 20 of
-  the 38 early-expressed genes absolutely required trh at all stages."]. The falcon report places CG18507 in Table 1
+- Only gene-specific primary source: Chung, Chavez & Andrew 2011 [source: PMID:21963537 "We found that expression of 20 of the 38 early-expressed genes absolutely required trh at all stages."]. The falcon report places CG18507 in Table 1
   (cDNA RE25285) as Trh-dependent; Table 1 is not in the cached text, so the gene-specific row is unverified here.
   This is an expression/regulation fact about the transcript, not a function of the protein; no GO term is warranted
   (an expression pattern under a transcription factor is not participation in tracheal development).
-- Human TMEM268: ER and plasma membrane localization [PMID:30361615 "Immunofluorescence assay demonstrated that the
-  TMEM268 protein was mainly present in the endoplasmic reticulum and plasma membrane"]; binds and stabilizes ITGB4
-  (PMID:30361615) and CD11b/ITGAM [PMID:38730209 "TMEM268 interacts with the C-terminus of CD11b and inhibits its
-  degradation via the endosomal–lysosomal pathway."]. Both partners are vertebrate integrins without fly orthologs, so
+- Human TMEM268: ER and plasma membrane localization [source: PMID:30361615 "Immunofluorescence assay demonstrated that the TMEM268 protein was mainly present in the endoplasmic reticulum and plasma membrane"]; binds and stabilizes ITGB4
+  (PMID:30361615) and CD11b/ITGAM [source: PMID:38730209 "TMEM268 interacts with the C-terminus of CD11b and inhibits its degradation via the endosomal–lysosomal pathway."]. Both partners are vertebrate integrins without fly orthologs, so
   the partner-specific stabilization function is not transferred.
 
 ### Decisions

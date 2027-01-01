@@ -16,27 +16,16 @@ subfamily as TLR7 and TLR9: LRR ectodomain, one transmembrane helix, cytoplasmic
 TIR domain. It is the most highly expressed nucleic-acid-sensing TLR in the human
 myeloid compartment.
 
-- [PMID:31778653 "TLR8 is among the highest-expressed pattern-recognition
-  receptors in the human myeloid compartment"]
+- [source: PMID:31778653 "TLR8 is among the highest-expressed pattern-recognition receptors in the human myeloid compartment"]
 
 **Ligands: uridine plus a short oligonucleotide, at two sites.**
-- [PMID:25599397 "TLR8 recognized two degradation products of ssRNA—uridine and a
-  short oligonucleotide—at two distinct sites: uridine bound the site on the
-  dimerization interface where small chemical ligands are recognized, whereas short
-  oligonucleotides bound a newly identified site on the concave surface of the TLR8
-  horseshoe structure."]
-- [PMID:25599397 "Site-directed mutagenesis revealed that both binding sites were
-  essential for activation of TLR8 by ssRNA."]
-- [PMID:25599397 "These results demonstrate that TLR8 is a sensor for both uridine
-  and a short oligonucleotide derived from RNA."]
+- [source: PMID:25599397 "TLR8 recognized two degradation products of ssRNA—uridine and a short oligonucleotide—at two distinct sites: uridine bound the site on the dimerization interface where small chemical ligands are recognized, whereas short oligonucleotides bound a newly identified site on the concave surface of the TLR8 horseshoe structure."]
+- [source: PMID:25599397 "Site-directed mutagenesis revealed that both binding sites were essential for activation of TLR8 by ssRNA."]
+- [source: PMID:25599397 "These results demonstrate that TLR8 is a sensor for both uridine and a short oligonucleotide derived from RNA."]
 
 Both ligands are generated in situ by RNase T2:
-- [PMID:31778653 "This is due to RNase T2's preferential cleavage of
-  single-stranded RNA molecules between purine and uridine residues, which
-  critically contributes to the supply of catabolic uridine and the generation of
-  purine-2',3'-cyclophosphate-terminated oligoribonucleotides."]
-- [PMID:31778653 "Thus-generated molecules constitute agonistic ligands for the
-  first and second binding pocket of TLR8."]
+- [source: PMID:31778653 "This is due to RNase T2's preferential cleavage of single-stranded RNA molecules between purine and uridine residues, which critically contributes to the supply of catabolic uridine and the generation of purine-2',3'-cyclophosphate-terminated oligoribonucleotides."]
+- [source: PMID:31778653 "Thus-generated molecules constitute agonistic ligands for the first and second binding pocket of TLR8."]
 
 Note the contrast with TLR7, which matters for the ligand-specific pathway terms:
 TLR7's site 1 takes **guanosine**, TLR8's takes **uridine**, and TLR7 has a second
@@ -44,41 +33,26 @@ site absent from TLR8 [PMID:27742543]. The two receptors nonetheless share
 synthetic agonists (R-848) [PMID:12032557].
 
 **Viral ssRNA.**
-- [PMID:14976262 "By using Toll-like receptor (TLR)-deficient mice and genetic
-  complementation, we show that murine TLR7 and human TLR8 mediate species-specific
-  recognition of GU-rich ssRNA."]
-- [PMID:33718825 "Here, we show that GU-rich single-stranded RNA (GU-rich RNA)
-  derived from SARS-CoV-2, SARS-CoV-1, and HIV-1 trigger a TLR8-dependent
-  pro-inflammatory cytokine response from human macrophages in the absence of
-  pyroptosis"]
+- [source: PMID:14976262 "By using Toll-like receptor (TLR)-deficient mice and genetic complementation, we show that murine TLR7 and human TLR8 mediate species-specific recognition of GU-rich ssRNA."]
+- [source: PMID:33718825 "Here, we show that GU-rich single-stranded RNA (GU-rich RNA) derived from SARS-CoV-2, SARS-CoV-1, and HIV-1 trigger a TLR8-dependent pro-inflammatory cytokine response from human macrophages in the absence of pyroptosis"]
 
 **Activation mechanism: Z-loop cleavage then ligand-induced dimer reorganisation.**
-- [PMID:26929371 "TLR8 with the uncleaved Z-loop is unable to form a dimer, which
-  is essential for activation, irrespective of the presence of agonistic ligands."]
-- [PMID:23520111 "Upon ligand stimulation, the TLR8 dimer was reorganized such
-  that the two C termini were brought into proximity."]
-- [PMID:25297876 "Both furin-like proprotein convertase and cathepsins contribute
-  to TLR8 cleavage in the early/late endosomes."]
+- [source: PMID:26929371 "TLR8 with the uncleaved Z-loop is unable to form a dimer, which is essential for activation, irrespective of the presence of agonistic ligands."]
+- [source: PMID:23520111 "Upon ligand stimulation, the TLR8 dimer was reorganized such that the two C termini were brought into proximity."]
+- [source: PMID:25297876 "Both furin-like proprotein convertase and cathepsins contribute to TLR8 cleavage in the early/late endosomes."]
 
 **Localisation: early endosome and ER — explicitly not late endosome, lysosome or
 Golgi.** This is the sharpest difference from TLR7/TLR9 and the main reason several
 location rows were demoted.
-- [PMID:22164301 "we demonstrate that TLR8 localized to the early endosome and the
-  ER but not to the late endosome or lysosome in human monocytes and HeLa
-  transfectants"]
-- [PMID:22164301 "Late endosome (MPR), lysosome (LAMP-1), and Golgi (p115) markers
-  did not colocalize with TLR8"]
-- [PMID:22164301 "Thus, the localization site of TLR8 differed from TLR7 and TLR9,
-  both of which reside in the endolysosome and the ER."]
-- [PMID:22164301 "UNC93B1 physically associated with human TLR8, similar to TLRs 3,
-  7, and 9, and played a critical role in TLR8-mediated signaling."]
+- [source: PMID:22164301 "we demonstrate that TLR8 localized to the early endosome and the ER but not to the late endosome or lysosome in human monocytes and HeLa transfectants"]
+- [source: PMID:22164301 "Late endosome (MPR), lysosome (LAMP-1), and Golgi (p115) markers did not colocalize with TLR8"]
+- [source: PMID:22164301 "Thus, the localization site of TLR8 differed from TLR7 and TLR9, both of which reside in the endolysosome and the ER."]
+- [source: PMID:22164301 "UNC93B1 physically associated with human TLR8, similar to TLRs 3, 7, and 9, and played a critical role in TLR8-mediated signaling."]
 
 **Disease.** X-linked gain-of-function variants cause IMD98 (neutropenia,
 lymphoproliferation, autoinflammation, bone-marrow failure), mostly as somatic
 mosaicism.
-- [PMID:33512449 "All variants conferred gain of function to TLR8 protein, and
-  immune phenotyping demonstrated a proinflammatory phenotype with activated T
-  cells and elevated serum cytokines associated with impaired B-cell maturation."]
+- [source: PMID:33512449 "All variants conferred gain of function to TLR8 protein, and immune phenotyping demonstrated a proinflammatory phenotype with activated T cells and elevated serum cytokines associated with impaired B-cell maturation."]
 
 ## Annotation-level findings
 

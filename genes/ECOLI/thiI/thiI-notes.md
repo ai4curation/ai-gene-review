@@ -27,9 +27,7 @@ value; #6027 added the value and #6518 re-filed this row onto it.
   rhodanese domain (404-482); active-site Cys456 and a Cys344-Cys456 disulfide (UniProt
   features).
 - s4U8 synthesis: U8 is adenylated by the PP-loop domain (D189, K321 essential;
-  PMID:10595545), and IscS-derived persulfide is transferred through Cys456 [PMID:15037613
-  "IscS catalyzes sulfur transfer from l-cysteine to ThiI, which utilizes Mg-ATP to activate
-  uridine 8 in tRNA and transfers sulfur to give s4U"; PMID:10722656].
+  PMID:10595545), and IscS-derived persulfide is transferred through Cys456 [source: PMID:15037613 "IscS catalyzes sulfur transfer from l-cysteine to ThiI, which utilizes Mg-ATP to activate uridine 8 in tRNA and transfers sulfur to give s4U"] (PMID:10722656).
 - Substrate rules (PMID:15037613): the minimal substrate is a mini-helix of the stacked
   acceptor and T stems with a bulge of at least 4 nt that begins at the target U; a blunt 3'
   end gives under 0.1% activity; nothing outside U8 is sequence-specific. These are recorded

@@ -10,8 +10,8 @@ Fetched with `just fetch-gene PSEAE Q9I0I6 --alias ctpM` (accession fetch); acce
 
 ### Literature
 
-- Seed paper [PMID:17933940 "We identified PA2652 as a chemoreceptor for malate by screening aer mcp double mutants by using swarm plate assays."] (abstract only; PMC body not returned).
-- Follow-up, full text read [PMID:29391435 "the ligand binding domain (LBD) of the chemoreceptor PA2652 directly recognizes five C4-dicarboxylic acids"]; [PMID:29391435 "Quantitative chemotaxis assays of the mutant strain toward 10 mM ligand solutions showed a dramatic reduction in chemotaxis for all ligands"]; [PMID:29391435 "The study that reported its initial identification showed that a mutant in this gene did not respond to malate"]; [PMID:29391435 "we found that only the che pathway is involved in PA2652-mediated taxis"].
+- Seed paper [source: PMID:17933940 "We identified PA2652 as a chemoreceptor for malate by screening aer mcp double mutants by using swarm plate assays."] (abstract only; PMC body not returned).
+- Follow-up, full text read [source: PMID:29391435 "the ligand binding domain (LBD) of the chemoreceptor PA2652 directly recognizes five C4-dicarboxylic acids"]; [source: PMID:29391435 "Quantitative chemotaxis assays of the mutant strain toward 10 mM ligand solutions showed a dramatic reduction in chemotaxis for all ligands"]; [source: PMID:29391435 "The study that reported its initial identification showed that a mutant in this gene did not respond to malate"]; [source: PMID:29391435 "we found that only the che pathway is involved in PA2652-mediated taxis"].
 
 ### Annotation decisions
 

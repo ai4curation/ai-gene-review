@@ -2,7 +2,7 @@
 
 PANTHER 19.0 TreeGrafter release. Using PantherRelease and FamilyAlignment, load the PTHR14207 tree, match-column alignment and release sequences. In the embedding of Q15125, position 111 maps unambiguously to match column 108 (one-based). Read that column across all leaves. The last field uses the corresponding full-sequence coordinate only when its embedding is unambiguous.
 
-Human EBP Tyr111 contributes to catalysis [PMID:12760743, “Replacement of the only differing residue (EBP-Y111W) reduced catalytic activity of EBP.”]. A tyrosine at this position is insufficient to restore EBPL activity [PMID:12760743, “Transfer of the divergent residue from EBP to EBPL (EBPL-W91Y) and chimaerization of EBP and EBPL at various positions failed to restore catalytic activity of EBPL.”].
+Human EBP Tyr111 contributes to catalysis [source: PMID:12760743 "Replacement of the only differing residue (EBP-Y111W) reduced catalytic activity of EBP."]. A tyrosine at this position is insufficient to restore EBPL activity [source: PMID:12760743 "Transfer of the divergent residue from EBP to EBPL (EBPL-W91Y) and chimaerization of EBP and EBPL at various positions failed to restore catalytic activity of EBPL."].
 
 PTN000368006 covers 142 leaves (PTHR14207:SF0: 104, PTHR14207:SF1: 22, PTHR14207:SF2: 3, PTHR14207:SF3: 3, PTHR14207:SF4: 3, PTHR14207:SF6: 4, PTHR14207:SF7: 3).
 PTN000368008 covers 28 leaves (PTHR14207:SF1: 22, PTHR14207:SF3: 3, PTHR14207:SF4: 3).

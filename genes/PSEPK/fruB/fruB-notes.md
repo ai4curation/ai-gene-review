@@ -7,9 +7,7 @@ multiphosphoryl-transfer component of the KT2440 fructose PTS. The exact
 UniProt record assigns EC 2.7.3.9 and RHEA:23880. Primary KT2440 work states
 that FruA and FruB form a complete system for fructose intake and identifies
 FruB as an EI-HPr-EIIA(Fru) polyprotein
-[PMID:18296519 "Two of these PTS constituents (FruA and FruB) form a complete
-system for fructose intake."; PMID:22708906 "FruB (i.e. the
-EI-HPr-EIIA(Fru) polyprotein)"].
+[source: PMID:18296519 "Two of these PTS constituents (FruA and FruB) form a complete system for fructose intake."] [source: PMID:22708906 "FruB (i.e. the EI-HPr-EIIA(Fru) polyprotein)"].
 
 The literature name follows phosphate-flow order. In the Q88PQ5 primary
 sequence, the domains run EIIA(Fru)-HPr-EI from the N to the C terminus.
@@ -42,6 +40,6 @@ The target sequence order is EIIA (2–142), HPr (282–372), then the EI region
 
 ## 2026-11-07 PR #6144 review follow-up
 
-Corrected the stale term-proposal statement: GO:0016772 is MODIFY to PEP-entry activity, not MARK_AS_OVER_ANNOTATED. The distinct downstream protein relay remains in the core via the NTR. The shared proposed definition is aligned with RHOCA/AZOBR without flattening the stronger native KT2440 evidence. [PMID:18296519 "PtsN cannot replace the EIIA Fru domain of FruB for phosphorylation of FruA"]
+Corrected the stale term-proposal statement: GO:0016772 is MODIFY to PEP-entry activity, not MARK_AS_OVER_ANNOTATED. The distinct downstream protein relay remains in the core via the NTR. The shared proposed definition is aligned with RHOCA/AZOBR without flattening the stronger native KT2440 evidence. [source: PMID:18296519 "PtsN cannot replace the EIIA Fru domain of FruB for phosphorylation of FruA"]
 
 Original GOA annotation payloads, actions and order are unchanged. See `analysis/module_audits/bacterial_fructose_pts_catabolism/round1-review-response.md` for the six-findings disposition, including the retained current GO:0006001 preferred label.

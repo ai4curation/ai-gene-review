@@ -10,17 +10,17 @@ based on the cached UniProt record (`CSP-uniprot.txt`), the cached publications 
 
 - 397 aa precursor; signal peptide 1–18; mature chain 19–374; C-terminal propeptide
   375–397 removed on GPI attachment
-  [file:PLAF7/CSP/CSP-uniprot.txt "Removed in mature form"].
+  [source: file:PLAF7/CSP/CSP-uniprot.txt "Removed in mature form"].
 - Domain architecture: N-terminal region containing the conserved **region I**
   (KLKQP) proteolytic/cleavage motif, a long **central (NANP)n repeat** region
   (31 four-residue repeats annotated from the cryo-EM study PMID:30324137), and a
   C-terminal **thrombospondin type-1 repeat (TSR)** domain carrying the region II-plus
   adhesive motif (Pfam PF00090; PROSITE PS50092; structures 3VDJ/3VDK/3VDL).
 - GPI-anchored surface coat protein of the sporozoite
-  [PMID:32150583 "PfCSP is GPI-anchored on the sporozoite surface and plays a critical role in sporozoite development, motility and hepatocyte invasion"].
+  [source: PMID:32150583 "PfCSP is GPI-anchored on the sporozoite surface and plays a critical role in sporozoite development, motility and hepatocyte invasion"].
 - UniProt summarises the two-conformation model: the N-terminus masks the TSR in the
   non-adhesive state and is cleaved/removed to expose it for productive invasion
-  [file:PLAF7/CSP/CSP-uniprot.txt "The TSP type-1 (TSR) domain is required for sporozoite"].
+  [source: file:PLAF7/CSP/CSP-uniprot.txt "The TSP type-1 (TSR) domain is required for sporozoite"].
 
 ## Function: adhesion to hepatocyte heparan sulfate proteoglycans
 
@@ -28,9 +28,9 @@ Frevert et al. identified the hepatocyte receptor for CSP region II-plus as hepa
 sulfate proteoglycan, and showed the interaction is through the glycosaminoglycan
 chains:
 
-- [PMID:8478608 "The remarkable target cell specificity of this parasite may be explained by the presence of receptors for the region II-plus of the circumsporozoite protein (CS) on the basolateral domain of the plasma membrane of hepatocytes. We have now identified these receptors as heparan sulfate proteoglycans (HSPG)."]
-- [PMID:8478608 "The binding of CS to the receptors is abolished by heparitinase treatment, indicating that the recognition of region II-plus is via the glycosaminoglycan chains."]
-- [PMID:8478608 "They have a molecular weight of 400,000-700,000, are tightly associated with the plasma membrane, and are released from the cell surface by very mild trypsinization"]
+- [source: PMID:8478608 "The remarkable target cell specificity of this parasite may be explained by the presence of receptors for the region II-plus of the circumsporozoite protein (CS) on the basolateral domain of the plasma membrane of hepatocytes. We have now identified these receptors as heparan sulfate proteoglycans (HSPG)."]
+- [source: PMID:8478608 "The binding of CS to the receptors is abolished by heparitinase treatment, indicating that the recognition of region II-plus is via the glycosaminoglycan chains."]
+- [source: PMID:8478608 "They have a molecular weight of 400,000-700,000, are tightly associated with the plasma membrane, and are released from the cell surface by very mild trypsinization"]
 
 This underpins both the MF annotations GO:0043395 (heparan sulfate proteoglycan
 binding) and GO:0046812 (host cell surface binding): the ligand is a host-cell-surface
@@ -52,9 +52,9 @@ rather than systematically withheld.
 Tewari et al. replaced the endogenous *P. berghei* CSP with PfCSP and with
 region-deleted versions:
 
-- [PMID:12244064 "Disruption of region II abolished sporozoite motility and dramatically impaired their ability to invade mosquito salivary glands and infect the vertebrate host."]
-- [PMID:12244064 "Region I-deficient sporozoites showed no impairment of motility or infectivity in either vector or vertebrate host."]
-- [PMID:12244064 "We show here that P. falciparum circumsporozoite protein functions in rodent parasite and that P. berghei sporozoites carrying the P. falciparum CS gene develop normally, are motile, invade mosquito salivary glands, and infect the vertebrate host."]
+- [source: PMID:12244064 "Disruption of region II abolished sporozoite motility and dramatically impaired their ability to invade mosquito salivary glands and infect the vertebrate host."]
+- [source: PMID:12244064 "Region I-deficient sporozoites showed no impairment of motility or infectivity in either vector or vertebrate host."]
+- [source: PMID:12244064 "We show here that P. falciparum circumsporozoite protein functions in rodent parasite and that P. berghei sporozoites carrying the P. falciparum CS gene develop normally, are motile, invade mosquito salivary glands, and infect the vertebrate host."]
 
 Two points follow. (i) The region II (TSR) adhesive motif is required for **gliding
 motility** of the sporozoite, a substrate-dependent, adhesin-driven form of cell
@@ -75,10 +75,10 @@ in the rodent parasite, so it supports annotation of PfCSP.
 
 Both GO:0085017 IMP annotations come from antibody studies:
 
-- [PMID:29554084 "which coats the PfSPZ surface and plays a key role in parasite migration out of the skin, entry into the liver parenchyma and invasion of hepatocytes"]
-- [PMID:29554084 "we tested a panel of IgG antibodies in vitro for their capacity to inhibit PfSPZ traversal and invasion of a human hepatocyte cell line"]
-- [PMID:29554084 "The increased potency of the dual-specific antibodies could be due to the proximity of the N-terminal junction to region I (KLKQP) of PfCSP, which is involved in the cleavage of the N-terminus to allow PfSPZ invasion of hepatocytes"]
-- [PMID:32150583 "Both antibodies are potent, especially at high concentrations (300 and 600 μg/mouse) with >90% reduction in liver burden load as compared to naïve infected mice"]
+- [source: PMID:29554084 "which coats the PfSPZ surface and plays a key role in parasite migration out of the skin, entry into the liver parenchyma and invasion of hepatocytes"]
+- [source: PMID:29554084 "we tested a panel of IgG antibodies in vitro for their capacity to inhibit PfSPZ traversal and invasion of a human hepatocyte cell line"]
+- [source: PMID:29554084 "The increased potency of the dual-specific antibodies could be due to the proximity of the N-terminal junction to region I (KLKQP) of PfCSP, which is involved in the cleavage of the N-terminus to allow PfSPZ invasion of hepatocytes"]
+- [source: PMID:32150583 "Both antibodies are potent, especially at high concentrations (300 and 600 μg/mouse) with >90% reduction in liver burden load as compared to naïve infected mice"]
 
 Passive immunisation / antibody-blockade is a perturbation of the protein's function
 and is routinely treated as IMP-like evidence by UniProt curators. The hepatocyte
@@ -94,14 +94,14 @@ evidence for PfCSP itself is indirect; the in vitro inhibition in PMID:29554084 
 ## Localisation
 
 - **Plasma membrane (GO:0005886)** — CSP is the GPI-anchored surface coat of the
-  sporozoite [PMID:32150583 "PfCSP is GPI-anchored on the sporozoite surface"];
-  UniProt: [file:PLAF7/CSP/CSP-uniprot.txt "Cell membrane {ECO:0000250|UniProtKB:P19597}; Lipid-anchor, GPI-anchor"].
+  sporozoite [source: PMID:32150583 "PfCSP is GPI-anchored on the sporozoite surface"];
+  UniProt: [source: file:PLAF7/CSP/CSP-uniprot.txt "Cell membrane {ECO:0000250|UniProtKB:P19597}; Lipid-anchor, GPI-anchor"].
 - **Cell surface (GO:0009986)** — correct and well supported for a surface coat
   protein; the InterPro2GO source (IPR003067, circumsporozoite protein) is an
   appropriate mapping for this family.
 - **Cytoplasm (GO:0005737)** — the IEA/ISS pair derive from the *P. berghei* ortholog
   P23093, where CSP is cytoplasmic in developing oocysts before redistributing to the
-  surface: [file:PLAF7/CSP/CSP-uniprot.txt "Localizes to the cytoplasm and the"]
+  surface: [source: file:PLAF7/CSP/CSP-uniprot.txt "Localizes to the cytoplasm and the"]
   (continuing "cell membrane in oocysts at day 6 post infection and then gradually
   distributes over the entire cell surface of the sporoblast and the budding
   sporozoites"). This is a transient biosynthetic/developmental localisation, not the
@@ -109,7 +109,7 @@ evidence for PfCSP itself is indirect; the in vitro inhibition in PMID:29554084 
 
 The IDA plasma-membrane annotation cites PMID:16603573, a GPI-anchored proteome study
 that explicitly focuses on the blood stage
-[PMID:16603573 "Focusing on the clinically relevant blood stage of the life cycle"] and
+[source: PMID:16603573 "Focusing on the clinically relevant blood stage of the life cycle"] and
 whose 11 proteomically validated GPI proteins are merozoite surface proteins, not CSP;
 CSP appears via the GPI-HMM prediction. The *conclusion* (CSP is a GPI-anchored plasma
 membrane protein) is nevertheless firmly correct from other sources, so this is kept

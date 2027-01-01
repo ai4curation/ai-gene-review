@@ -16,9 +16,9 @@ Scope: the first full review of whale CDK16. It is the closest characterised rel
 - The human IBA rows for cytoplasm and for the cyclin-dependent protein kinase holoenzyme complex come from PTN002373304. The whale protein lacks the complex term, and I proposed it as NEW on the strength of the direct structural and biochemical evidence for the CCNY complex.
 
 ### Established experimentally (human/mouse/rat only; nothing in whale)
-- Cyclin Y-dependent Ser/Thr kinase activity, proline-directed with a +4 basic preference [PMID:22796189 "PCTAIRE-1 binds to a novel cyclin family member, cyclin Y, which increased PCTAIRE-1 activity towards PCTAIRE-tide >100-fold"].
+- Cyclin Y-dependent Ser/Thr kinase activity, proline-directed with a +4 basic preference [source: PMID:22796189 "PCTAIRE-1 binds to a novel cyclin family member, cyclin Y, which increased PCTAIRE-1 activity towards PCTAIRE-tide >100-fold"].
 - Activation needs phosphorylated cyclin Y bound to 14-3-3 [PMID:26205494] and has a cryo-EM structure [PMID:41857027].
-- Cytoplasmic, with cyclin Y-dependent recruitment to the plasma membrane [PMID:22184064 "a fraction of CDK16-GFP was recruited to the plasma membrane"].
+- Cytoplasmic, with cyclin Y-dependent recruitment to the plasma membrane [source: PMID:22184064 "a fraction of CDK16-GFP was recruited to the plasma membrane"].
 - Phosphorylates NSF S569 and modulates regulated exocytosis in PC12 cells [PMID:16461345].
 - Needed for dendrite development in rodent neurons [PMID:21335063].
 

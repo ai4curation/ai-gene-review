@@ -7,9 +7,9 @@ OPRTase purification, title only). PubMed and Europe PMC searches failed on 2026
 ## Function
 
 - Orotate phosphoribosyltransferase: PRPP + orotate to OMP, step 1 of UMP synthesis from orotate
-  [file:PSEAE/pyrE/pyrE-uniprot.txt "Catalyzes the transfer of a ribosyl phosphate group from 5-phosphoribose 1-diphosphate to orotate, leading to the formation of orotidine monophosphate (OMP)."].
+  [source: file:PSEAE/pyrE/pyrE-uniprot.txt "Catalyzes the transfer of a ribosyl phosphate group from 5-phosphoribose 1-diphosphate to orotate, leading to the formation of orotidine monophosphate (OMP)."].
 - Deletion of pyrE in PAO1 causes orotate accumulation and altered virulence-factor output
-  [PMID:25917504 "The pyrE mutant accumulated orotate and exhibited decreased production of hemolysin, casein protease, and elastase."].
+  [source: PMID:25917504 "The pyrE mutant accumulated orotate and exhibited decreased production of hemolysin, casein protease, and elastase."].
   Orotate accumulation is the direct metabolic signature of losing OPRTase; the virulence changes
   are downstream effects of the accumulated orotate.
 

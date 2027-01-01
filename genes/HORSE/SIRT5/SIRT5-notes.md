@@ -58,8 +58,8 @@ New analysis: `SIRT5-bioinformatics/compare_gene_models_rereview.py` -> `RESULTS
   not established, stated in the reason.
 - core_functions: added desuccinylase (core), demalonylase and deglutarylase activities in mitochondrial matrix, scoped
   to the gene and grounded in the SF10/PTN000119399 placement plus the mammalian primary literature
-  [PMID:22076378 "is an efficient protein lysine desuccinylase and demalonylase in vitro"]
-  [PMID:24703693 "We then showed that SIRT5 catalyzes lysine deglutarylation both in vitro and in vivo."].
+  [source: PMID:22076378 "is an efficient protein lysine desuccinylase and demalonylase in vitro"]
+  [source: PMID:24703693 "We then showed that SIRT5 catalyzes lysine deglutarylation both in vitro and in vivo."].
   No NEW existing_annotations rows were added to F6S899 itself, because its own translation lacks the second zinc
   pair; the right anchor for those terms is a full-length product (A0A9L0T9B1 already carries them by IBA).
 - Description rewritten as a project-independent summary that also records the gene-model defect.

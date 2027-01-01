@@ -4,30 +4,21 @@
 
 - IspG (GcpE) catalyses step 5 of the MEP pathway: reductive ring opening of
   2-C-methyl-D-erythritol 2,4-cyclodiphosphate (MEcPP) to (E)-4-hydroxy-3-methylbut-2-enyl
-  diphosphate (HMBPP). [PMID:16268586 "The IspG protein is known to catalyze the transformation
-  of 2-C-methyl-d-erythritol 2,4-cyclodiphosphate into
-  1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate"]
+  diphosphate (HMBPP). [source: PMID:16268586 "The IspG protein is known to catalyze the transformation of 2-C-methyl-d-erythritol 2,4-cyclodiphosphate into 1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate"]
 - In vivo genetic placement in the MEP pathway: deletion is lethal unless the cells can use
-  mevalonate. [PMID:11274098 "were viable only if the medium was supplemented with mevalonate or the cells
-  were complemented with an episomal copy of gcpE"]; [PMID:11163766 "Our data demonstrate that the gcpE gene is
-  essential for the MEP pathway in Escherichia coli"]
-- Product identified in engineered cells by 13C NMR. [PMID:11752431 "The additional expression of the gcpE gene afforded
-  1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate as an intermediate"]
+  mevalonate. [source: PMID:11274098 "were viable only if the medium was supplemented with mevalonate or the cells were complemented with an episomal copy of gcpE"]; [source: PMID:11163766 "Our data demonstrate that the gcpE gene is essential for the MEP pathway in Escherichia coli"]
+- Product identified in engineered cells by 13C NMR. [source: PMID:11752431 "The additional expression of the gcpE gene afforded 1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate as an intermediate"]
 
 ## Cofactor and electron donor
 
 - [4Fe-4S] protein (title of PMID:12434382); purified anaerobic enzyme contains
-  ~2.4 Fe and 4.4 S2- per subunit; the three conserved Cys are required. [PMID:16268586 "The protein contained 2.4 iron ions and 4.4 sulfide ions
-  per subunit."]
+  ~2.4 Fe and 4.4 S2- per subunit; the three conserved Cys are required. [source: PMID:16268586 "The protein contained 2.4 iron ions and 4.4 sulfide ions per subunit."]
 - Electron donor: the physiological and best in vitro reductant is flavodoxin (FldA) with
-  flavodoxin reductase and NADPH. [PMID:16268586 "With a mixture of flavodoxin, flavodoxin reductase, and NADPH as the
-  reducing agent"]; dithionite does not work, deazaflavin is an artefactual donor.
+  flavodoxin reductase and NADPH. [source: PMID:16268586 "With a mixture of flavodoxin, flavodoxin reductase, and NADPH as the reducing agent"]; dithionite does not work, deazaflavin is an artefactual donor.
 - fldA is essential because of the MEP pathway; fldA disruption lowers HMBPP.
-  [PMID:15978585 "Disruption of fldA
-  abrogated mevalonate-independent growth and dramatically decreased HMBPP levels."]
+  [source: PMID:15978585 "Disruption of fldA abrogated mevalonate-independent growth and dramatically decreased HMBPP levels."]
 - MBP-IspG fusion was inactive without auxiliary proteins from cell extract.
-  [PMID:12571359 "This indicates that auxiliary proteins are required, probably as
-  shuttles for redox equivalents."]
+  [source: PMID:12571359 "This indicates that auxiliary proteins are required, probably as shuttles for redox equivalents."]
 
 ## GO term issue: ferredoxin vs flavodoxin
 

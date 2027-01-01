@@ -24,8 +24,7 @@
 - 7 x protein binding (IPI) from HuRI [PMID:32296183]: SGTA (O43765), ARFIP1 (P53367), EHHADH
   (Q08426), PRRT2 (Q7Z6L0), RBFA (Q8N0V3), ZFYVE21 (Q9BQ24), SH3GLB1 (Q9Y371).
   - SGTA (NbExp=9 in UniProt) is a cytosolic quality-control factor that engages exposed hydrophobic
-    TMDs of mislocalized membrane proteins [PMID:23129660 "SGTA does not simply
-    mask the exposed hydrophobic transmembrane domain of a mislocalized protein"]. An SGTA hit
+    TMDs of mislocalized membrane proteins [source: PMID:23129660 "SGTA does not simply mask the exposed hydrophobic transmembrane domain of a mislocalized protein"]. An SGTA hit
     for a single-pass TM peptide is expected client recognition.
   - The others are a mixed set (mitochondrial RBFA, peroxisomal EHHADH, BAR-domain ARFIP1/SH3GLB1,
     membrane PRRT2, FYVE ZFYVE21) with no shared pathway; no follow-up exists.

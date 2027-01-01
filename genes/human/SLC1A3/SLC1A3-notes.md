@@ -19,8 +19,7 @@ tissues (adipocytes).
   UniProt curated reaction (Rhea:70699): `K(+)(in) + L-glutamate(out) + 3 Na(+)(out) + H(+)(out) = K(+)(out) + L-glutamate(in) + 3 Na(+)(in) + H(+)(in)`.
 - Also carries a thermodynamically **uncoupled Cl- conductance** (glutamate-gated anion channel
   mode) that is not coupled to amino acid transport; this dissipates charge from the Na+/aspartate
-  symport [UniProt CC:FUNCTION: "Mediates Cl(-) flux that is not coupled to amino acid transport;
-  this avoids the accumulation of negative charges due to aspartate and Na(+) symport"; PMID:20477940].
+  symport [source: file:human/SLC1A3/SLC1A3-uniprot.txt "Mediates Cl(-) flux that is not coupled to amino acid transport; this avoids the accumulation of negative charges due to aspartate and Na(+) symport"] (UniProt CC:FUNCTION) (PMID:20477940).
 - High affinity: Km ~20-62 µM for L-glutamate; transports L-glutamate, L-aspartate and D-aspartate
   [UniProt BIOPHYSICOCHEMICAL PROPERTIES; PMID:7521911; PMID:8123008 Km=78.4 µM].
 
@@ -32,7 +31,7 @@ tissues (adipocytes).
 ### Structure / subunit
 - Homotrimer; each protomer has a scaffold domain (TM1-2, TM4-5) and a transport domain
   (TM3, TM6-8, re-entrant hairpins HP1-2) that moves ~15-18 Å during the elevator transport cycle
-  [PMID:28424515 "The structure of EAAT1cryst shows a symmetric homotrimer"; UniProt SUBUNIT/DOMAIN].
+  [source: PMID:28424515 "The structure of EAAT1cryst shows a symmetric homotrimer"] (UniProt SUBUNIT/DOMAIN).
 - First human/eukaryotic SLC1 crystal structure (Canul-Tec 2017, PDB 5LLM/5LM4), with allosteric
   inhibitor UCPH-101.
 
@@ -40,7 +39,7 @@ tissues (adipocytes).
 - Plasma membrane / cell membrane, multi-pass (8 TM + 2 hairpins) [UniProt SUBCELLULAR LOCATION;
   PMID:20477940; PMID:7521911; PMID:8123008; PMID:28032905; PMID:26690923].
 - At astroglial / Bergmann-glia plasma membrane, including perisynaptic processes
-  [PMID:28424515 "expressed at the plasma membrane of astrocytes and neurons"].
+  [source: PMID:28424515 "expressed at the plasma membrane of astrocytes and neurons"].
 - In polarized epithelia (retina) it can be basolateral/basal; trafficking regulated by PDZ
   scaffolds (GRIP1, DLG family) and caveolin-1 [PMID:26690923].
 
@@ -53,8 +52,7 @@ tissues (adipocytes).
 ### Disease
 - **Episodic ataxia type 6 (EA6)**, with seizures, migraine and alternating hemiplegia; caused by
   heterozygous SLC1A3 variants (e.g. P290R) that reduce glutamate uptake and act dominant-negatively
-  [PMID:16116111 "a heterozygous mutation in EAAT1 can lead to decreased glutamate uptake...to cause
-  seizures, hemiplegia, and episodic ataxia"; UniProt DISEASE MIM:612656].
+  [source: PMID:16116111 "a heterozygous mutation in EAAT1 can lead to decreased glutamate uptake...to cause seizures, hemiplegia, and episodic ataxia"] (UniProt DISEASE MIM:612656).
 
 ## Annotation-review reasoning highlights
 

@@ -8,7 +8,7 @@ retrieved through the PubMed MCP and cached with `just fetch-pmid`.
 
 ## Function
 
-- MT-ND1 encodes a core subunit of Complex I [file:human/MT-ND1/MT-ND1-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
+- MT-ND1 encodes a core subunit of Complex I [source: file:human/MT-ND1/MT-ND1-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"].
 - ND1 forms part of the ubiquinone channel. The Q10 isoprenoid chain runs "along the NDUFS2-NDUFS7 then ND1-NDUFS7 interfaces to exit from ND1" [PMID:35589726], and ubiquinone "is thought to worm its way up a channel at the hydrophilic/hydrophobic domain interface of the NDUFS2, NDUFS7, ND1 and ND3 subunits" [PMID:32747785].
 - ND1 also contributes to the E-channel proton path: ND3, ND6 and ND4L "form, together with part of ND1, the E-channel containing key glutamates" [PMID:36920092].
 - Patient cells: "The ND1/3460 mutation exhibits 80% reduction in rotenone-sensitive and ubiquinone-dependent electron transfer activity" [PMID:1959619].

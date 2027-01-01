@@ -9,23 +9,14 @@
 ## Literature
 
 - Purified PilT is an ATPase; Walker A/B mutants abolish twitching; Asp Box
-  and His Box residues needed for ATPase activity [PMID:18174131 "Assay of
-  purified 6xHis-tagged PilB, PilT and PilU from P. aeruginosa showed that all
-  three proteins have ATPase activities in vitro."; "mutation of these
-  residues caused loss of PilT ATPase activity in vitro"]. PilT powers
-  retraction [PMID:18174131 "PilB and PilT are bipolar proteins belonging to
-  the secretion NTPase superfamily, and power pilus extension and retraction,
-  respectively"]. This is the PilB/PilT/PilU ATPase paper also used in
+  and His Box residues needed for ATPase activity [source: PMID:18174131 "Assay of purified 6xHis-tagged PilB, PilT and PilU from P. aeruginosa showed that all three proteins have ATPase activities in vitro."] [source: PMID:18174131 "mutation of these residues caused loss of PilT ATPase activity in vitro"]. PilT powers
+  retraction [source: PMID:18174131 "PilB and PilT are bipolar proteins belonging to the secretion NTPase superfamily, and power pilus extension and retraction, respectively"]. This is the PilB/PilT/PilU ATPase paper also used in
   genes/PSEAE/pilB and genes/PSEAE/pilU.
 - Hexameric retraction motor, crystal structures with and without AMP-PCP
-  [PMID:20595000 "Retraction is accomplished by the motor protein PilT.";
-  "revealing an interlocking hexamer"]. Glu204 (Walker B) assigned to
-  catalysis [PMID:20595000 "The roles of two invariant carboxylates, Asp Box
-  motif Glu163 and Walker B motif Glu204, have been assigned to Mg(2+) binding
-  and catalysis, respectively."].
+  [source: PMID:20595000 "Retraction is accomplished by the motor protein PilT."] [source: PMID:20595000 "revealing an interlocking hexamer"]. Glu204 (Walker B) assigned to
+  catalysis [source: PMID:20595000 "The roles of two invariant carboxylates, Asp Box motif Glu163 and Walker B motif Glu204, have been assigned to Mg(2+) binding and catalysis, respectively."].
 - Cytoplasmic, bipolar localisation of functional YFP fusions
-  [PMID:15659660 "PilB and PilT fusions localized to both poles, while PilU
-  fusions localized only to the piliated pole."].
+  [source: PMID:15659660 "PilB and PilT fusions localized to both poles, while PilU fusions localized only to the piliated pole."].
 - UniProt disruption phenotype: "Mutants retain surface pili but have lost
   twitching motility".
 

@@ -10,11 +10,7 @@ text (PMC94616) cached and read.
 
 - PMID:10913078 (Tavares et al. 2000): PA4749 (ORF540) encodes GlmM; it complements an E. coli
   glmM thermosensitive mutant; His6-GlmM purified, specific activity similar to E. coli GlmM;
-  [PMID:10913078 "Beside its phosphoglucosamine mutase activity, the P. aeruginosa enzyme is
-  shown to exhibit phosphomannomutase and phosphoglucomutase activities, which represent about 20
-  and 2% of its GlmM activity, respectively."]; [PMID:10913078 "when plasmid pIT352 was
-  introduced by triparental mating into the algC mutant strain P. aeruginosa 8858, alginate
-  synthesis was not restored"]. AlgC is the dedicated PMM/PGM of P. aeruginosa.
+  [source: PMID:10913078 "Beside its phosphoglucosamine mutase activity, the P. aeruginosa enzyme is shown to exhibit phosphomannomutase and phosphoglucomutase activities, which represent about 20 and 2% of its GlmM activity, respectively."]; [source: PMID:10913078 "when plasmid pIT352 was introduced by triparental mating into the algC mutant strain P. aeruginosa 8858, alginate synthesis was not restored"]. AlgC is the dedicated PMM/PGM of P. aeruginosa.
 
 ### Annotation decisions
 

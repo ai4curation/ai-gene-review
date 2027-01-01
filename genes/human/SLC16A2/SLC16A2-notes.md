@@ -12,16 +12,16 @@ syndrome (MCT8 deficiency).
 
 ## Core molecular function and mechanism
 
-- UniProt CC FUNCTION: [file:human/SLC16A2/SLC16A2-uniprot.txt "Specific thyroid hormone transmembrane transporter, that mediates both uptake and efflux of thyroid hormones across the cell membrane independently of pH or a Na(+) gradient. Major substrates are the iodothyronines T3 and T4 and to a lesser extent rT3 and 3,3-"] (text wraps to "diiodothyronine (3,3'-T2)").
+- UniProt CC FUNCTION: [source: file:human/SLC16A2/SLC16A2-uniprot.txt "Specific thyroid hormone transmembrane transporter, that mediates both uptake and efflux of thyroid hormones across the cell membrane independently of pH or a Na(+) gradient. Major substrates are the iodothyronines T3 and T4 and to a lesser extent rT3 and 3,3-"] (text wraps to "diiodothyronine (3,3'-T2)").
 - Energy-independent, bidirectional, Na+/H+-independent facilitated diffusion:
-  [PMID:20628049 "mediates energy-independent bidirectional transport of iodothyronines across the plasma membrane"] and
-  [PMID:40680733 "It mediates the flux of T3 and T4 across the plasma membrane through facilitated diffusion independent of proton or sodium gradient"].
+  [source: PMID:20628049 "mediates energy-independent bidirectional transport of iodothyronines across the plasma membrane"] and
+  [source: PMID:40680733 "It mediates the flux of T3 and T4 across the plasma membrane through facilitated diffusion independent of proton or sodium gradient"].
   This equilibrative, uncoupled mechanism is the key distinction from the
   proton-coupled lactate transporters MCT1-4 (SLC16A1/A3/A7/A8), and MCT8 does
   not require an ancillary chaperone (basigin/embigin/neuroplastin) for surface
-  expression: [PMID:19797118 "hMCT8 does not form heterodimers with the ancillary proteins basigin, embigin, or neuroplastin, unlike other MCTs"].
+  expression: [source: PMID:19797118 "hMCT8 does not form heterodimers with the ancillary proteins basigin, embigin, or neuroplastin, unlike other MCTs"].
 - Substrate specificity: L-iodothyronines requiring iodine on the aromatic ring:
-  [PMID:20628049 "human MCT8 is specific for"] L-iodothyronines... (full text: "requires at least one iodine atom per aromatic ring").
+  [source: PMID:20628049 "human MCT8 is specific for"] L-iodothyronines... (full text: "requires at least one iodine atom per aromatic ring").
 - Core MF GO term: **GO:0015349 thyroid hormone transmembrane transporter activity**
   (QuickGO-verified definition: "Enables the transfer of thyroid hormones from one
   side of a membrane to the other..."). is_a ancestry (QuickGO): GO:0022857
@@ -39,23 +39,23 @@ syndrome (MCT8 deficiency).
 - 3,3'-T2 (3,3'-diiodo-L-thyronine): CHEBI:176514, RHEA:71823
 - DIT (3,5-diiodo-L-tyrosine), efflux: CHEBI:57506, RHEA:82879 [PMID:38661522]
 - MIT (3-iodo-L-tyrosine), efflux: CHEBI:59898, RHEA:82883 [PMID:38661522]
-- UniProt: [file:human/SLC16A2/SLC16A2-uniprot.txt "Mediates the efflux of 3,5-diiodo-L-tyrosine (DIT) and 3-iodo-L-tyrosine (MIT)"]. These iodotyrosines are amino acids, which grounds the (non-core) amino acid transmembrane transporter activity annotation.
+- UniProt: [source: file:human/SLC16A2/SLC16A2-uniprot.txt "Mediates the efflux of 3,5-diiodo-L-tyrosine (DIT) and 3-iodo-L-tyrosine (MIT)"]. These iodotyrosines are amino acids, which grounds the (non-core) amino acid transmembrane transporter activity annotation.
 
 ## Localization
 
 - Plasma membrane, multi-pass: UniProt SUBCELLULAR LOCATION "Cell membrane ... Multi-pass membrane protein"; direct experimental PM localization in many studies (PMID:19022891, 21315799, 26426690, 20628049, 23550058, 25527620, 40680733). Core location: **GO:0005886 plasma membrane**.
 - Apical plasma membrane at the choroid plexus epithelium / BBB microvessels:
-  [PMID:18687783 "MCT8 is concentrated on the epithelial cell apical surface"] (choroid plexus). GO:0016324 apical plasma membrane — real sub-location in these polarized cells.
+  [source: PMID:18687783 "MCT8 is concentrated on the epithelial cell apical surface"] (choroid plexus). GO:0016324 apical plasma membrane — real sub-location in these polarized cells.
 
 ## Physiological roles (what MCT8 itself does)
 
 - Cellular thyroid hormone transport (uptake and efflux): **GO:0070327 thyroid hormone transport** — core process, abundant IDA/IMP support.
 - Thyroid hormone transport across the blood-brain barrier, especially T3 import into brain:
-  [PMID:28526555 "We demonstrate that T3 transport across the BBB is dependent on MCT8, likely driving the decreased concentrations of T3 observed in MCT8-deficient brains"];
-  [PMID:40680733 "MCT8 and OATP1C1 are two membrane transporters of the major facilitator superfamily (MFS) responsible for passage of thyroid hormones across the blood-brain barrier (BBB) and into neurons and glial cells"].
+  [source: PMID:28526555 "We demonstrate that T3 transport across the BBB is dependent on MCT8, likely driving the decreased concentrations of T3 observed in MCT8-deficient brains"];
+  [source: PMID:40680733 "MCT8 and OATP1C1 are two membrane transporters of the major facilitator superfamily (MFS) responsible for passage of thyroid hormones across the blood-brain barrier (BBB) and into neurons and glial cells"].
   MCT8 is the transporter executing this step at the BBB endothelium, so
   GO:0150104 transport across blood-brain barrier passes the participation test.
-- UniProt BBB statement: [file:human/SLC16A2/SLC16A2-uniprot.txt "Acts as an important mediator of thyroid hormone transport, especially T3, through the blood-brain barrier"].
+- UniProt BBB statement: [source: file:human/SLC16A2/SLC16A2-uniprot.txt "Acts as an important mediator of thyroid hormone transport, especially T3, through the blood-brain barrier"].
 
 ## Participation test — processes NOT performed by MCT8 (necessity != participation)
 

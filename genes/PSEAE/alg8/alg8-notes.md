@@ -30,8 +30,8 @@ Audit only; the existing review was not rewritten. Seed paper PMID:18524915 is
 abstract-only in the cache and the PubMed MCP did not return PMC full text.
 
 The abstract shows target-specific catalytic evidence, not just a phenotype:
-[PMID:18524915 "mutants defective in Alg8 or Alg44 did not secrete polymer or alginate fragments"];
-[PMID:18524915 "all of the predicted active site residues in the widely spaced D, DxD, D, LxxRW motif were required for polymerization activity in vivo"].
+[source: PMID:18524915 "mutants defective in Alg8 or Alg44 did not secrete polymer or alginate fragments"];
+[source: PMID:18524915 "all of the predicted active site residues in the widely spaced D, DxD, D, LxxRW motif were required for polymerization activity in vivo"].
 
 Seeds of PTN000530809 (`.cache/paint/IBD.gaf`, column 8): GO:0000271 is seeded by
 MGI:109599, MGI:107821, MGI:106590 (mouse Has1, Has2, Has3) and Q52463 (Alg8). The

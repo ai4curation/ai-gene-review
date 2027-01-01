@@ -10,7 +10,7 @@ decarboxylase; MDD/MVD), **EC 4.1.1.33**. It catalyzes the third and final step
 of the mevalonate module of isoprenoid/ergosterol biosynthesis:
 
 > (R)-5-diphosphomevalonate + ATP → isopentenyl diphosphate (IPP) + ADP + CO2 + phosphate
-> (Rhea:RHEA:23732) [UniProt; PMID:8626466 "recombinant ... enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg"]
+> (Rhea:RHEA:23732) [source: PMID:8626466 "recombinant ... enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg"] (UniProt)
 
 This is an ATP-dependent decarboxylation: ATP phosphorylates the 3-hydroxyl of
 diphosphomevalonate, and the resulting phosphate is eliminated together with the
@@ -18,8 +18,7 @@ carboxyl group (decarboxylation), yielding IPP. So although classed as a lyase
 (carboxy-lyase, EC 4.1.1.x), the chemistry involves an ATP-dependent
 phosphotransfer step — the enzyme is part of the **GHMP kinase superfamily**
 (galactokinase, homoserine kinase, mevalonate kinase, phosphomevalonate kinase)
-[PMID:15169949 "insight into phosphotransferase reactions catalyzed by a variety
-of enzymes in the ... (GHMP kinase) family"].
+[source: PMID:15169949 "insight into phosphotransferase reactions catalyzed by a variety of enzymes in the ... (GHMP kinase) family"].
 
 IPP produced here is the universal C5 building block of all isoprenoids; in yeast
 the downstream pathway makes farnesyl diphosphate (FPP), then squalene →
@@ -29,13 +28,11 @@ for protein prenylation [UniProt FUNCTION; PMID:28904410].
 ## Essentiality and genetics
 
 - **Essential gene** for viability. ERG19 disruption is lethal; ergosterol
-  auxotrophy in the pathway cannot bypass the block at this step [PMID:9244250
-  "the ERG19 gene, which was shown to be an essential gene for yeast, was disrupted"].
+  auxotrophy in the pathway cannot bypass the block at this step [source: PMID:9244250 "the ERG19 gene, which was shown to be an essential gene for yeast, was disrupted"].
 - A temperature-sensitive *erg19* allele carries a single **Leu79→Pro** change in a
   conserved sequence, conferring thermosensitivity [PMID:9244250; UniProt MUTAGEN L79].
 - Original *erg19* mutant strains were isolated as ergosterol auxotrophs blocked in
-  MDD [PMID:1779710 "mutant strains ... blocked in mevalonate diphosphate
-  decarboxylase (erg19)"].
+  MDD [source: PMID:1779710 "mutant strains ... blocked in mevalonate diphosphate decarboxylase (erg19)"].
 - High-level overexpression of wild-type ERG19 lowers steady-state sterol
   accumulation, suggesting a regulatory role in the mevalonate pathway [PMID:9244250].
 
@@ -43,8 +40,7 @@ for protein prenylation [UniProt FUNCTION; PMID:28904410].
 
 - Homodimer [PMID:11698677 SUBUNIT; PMID:8626466].
 - Crystal structure **PDB 1FI4**, 2.27 Å, residues 1–396, solved as part of a
-  structural-genomics effort on sterol/isoprenoid enzymes [PMID:11698677 "Structural
-  genomics of enzymes involved in sterol/isoprenoid biosynthesis"].
+  structural-genomics effort on sterol/isoprenoid enzymes "Structural genomics of enzymes involved in sterol/isoprenoid biosynthesis" (PMID:11698677).
 - Two-domain GHMP-kinase-like fold (N-terminal + GHMP kinase C-terminal domain;
   Gene3D 3.30.230.10 + 3.30.70.890; SUPFAM ribosomal-S5-D2-like + GHMP kinase C).
 - Substrate-binding residues (modeled by similarity): 19–22, 74, 153–158, 209
@@ -54,8 +50,7 @@ for protein prenylation [UniProt FUNCTION; PMID:28904410].
 
 - **Asp302** is a crucial catalytic residue: D302N and D302A reduce k_cat ~10^3 and
   ~10^5-fold respectively, while still binding nucleotide — assigns a catalytic
-  (general base) role to Asp302 [PMID:15169949 "10(3) and 10(5)-fold decreases in
-  k(cat) ... support assignment of a crucial catalytic role to Asp 302"].
+  (general base) role to Asp302 [source: PMID:15169949 "10(3) and 10(5)-fold decreases in k(cat) ... support assignment of a crucial catalytic role to Asp 302"].
 - **Lys18** influences the active site (K18M: 30-fold activity decrease, 16-fold
   higher K_m for ATP) but is not essential for chemistry [PMID:15169949].
   (Note: this study was on the GHMP/MDD active site generally; numbering per the

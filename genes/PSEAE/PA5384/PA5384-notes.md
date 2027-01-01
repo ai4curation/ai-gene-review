@@ -5,11 +5,8 @@ returned no PMC body for PMC3648032).
 
 ## Biology
 
-- Last gene of the carnitine operon; not needed for carnitine catabolism [PMID:23524670 "the last gene
-  in the operon, PA5384, was not required for carnitine catabolism"].
-- Short-chain acylcarnitine hydrolase [PMID:23524670 "we have characterized PA5384 as an
-  l-enantiomer-specific short-chain acylcarnitine hydrolase that is required for growth and hydrolysis
-  of acetyl- and butyrylcarnitine to carnitine and the respective short-chain fatty acid"].
+- Last gene of the carnitine operon; not needed for carnitine catabolism [source: PMID:23524670 "the last gene in the operon, PA5384, was not required for carnitine catabolism"].
+- Short-chain acylcarnitine hydrolase [source: PMID:23524670 "we have characterized PA5384 as an l-enantiomer-specific short-chain acylcarnitine hydrolase that is required for growth and hydrolysis of acetyl- and butyrylcarnitine to carnitine and the respective short-chain fatty acid"].
 - Family: GDXG lipolytic enzyme / AB_hydrolase_3 (PF07859); unreviewed UniProt entry (PE 3).
 - Operon regulator: CdhR (PA5389), reviewed in genes/PSEAE/cdhR.
 - No GO term for acylcarnitine catabolism; carnitine catabolism terms would be wrong (PA5384 acts

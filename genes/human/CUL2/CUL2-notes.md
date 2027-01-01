@@ -12,14 +12,14 @@ PTHR11932 CULLIN) to adjudicate two IBA rows.
 A scaffold, and almost nothing else. CUL2's N-terminal repeats bind the Elongin
 B/Elongin C adaptor and its C-terminal domain binds RBX1, which recruits the
 ubiquitin-charged E2. The crystal structure settles the architecture
-[PMID:28591624 "Here we present the crystal structure of a pentameric CRL2VHL complex, composed of Cul2, Rbx1, Elongin B, Elongin C, and pVHL."],
+[source: PMID:28591624 "Here we present the crystal structure of a pentameric CRL2VHL complex, composed of Cul2, Rbx1, Elongin B, Elongin C, and pVHL."],
 and the adaptor's role is explicit
-[PMID:22649776 "The Elongin BC complex acts as an adaptor connecting Cul and SOCS box proteins."].
+[source: PMID:22649776 "The Elongin BC complex acts as an adaptor connecting Cul and SOCS box proteins."].
 The catalysis is not CUL2's
-[PMID:28591624 "Cullin RING E3 ubiquitin ligases (CRLs) function in the ubiquitin proteasome system to catalyze the transfer of ubiquitin from E2 conjugating enzymes to specific substrate proteins."]
+[source: PMID:28591624 "Cullin RING E3 ubiquitin ligases (CRLs) function in the ubiquitin proteasome system to catalyze the transfer of ubiquitin from E2 conjugating enzymes to specific substrate proteins."]
 — the chemistry happens at the RING subunit. CUL2 contributes no catalytic
 residue and selects no substrate; the specificity is the receptor's
-[PMID:37844242 "The exposed C-terminal residues of proteins can act as C-degrons that are recognized by distinct substrate receptors (SRs) as part of dedicated cullin-RING E3 ubiquitin ligase (CRL) complexes."].
+[source: PMID:37844242 "The exposed C-terminal residues of proteins can act as C-degrons that are recognized by distinct substrate receptors (SRs) as part of dedicated cullin-RING E3 ubiquitin ligase (CRL) complexes."].
 
 That single fact drives most of the review. `GO:0160072` ubiquitin ligase complex
 scaffold activity is the core molecular function; the two Reactome
@@ -29,7 +29,7 @@ to a structural subunit); and every process or phenotype term whose specificity
 really belongs to a substrate receptor is kept as non-core rather than accepted.
 
 Receptor identity is also what distinguishes CUL2 from CUL5 — the receptors
-[PMID:22649776 "divided into two groups, Cul2- and Cul5-type proteins."]
+[source: PMID:22649776 "divided into two groups, Cul2- and Cul5-type proteins."]
 — which is why `GO:0031462` Cul2-RING complex is a discriminating claim and
 `GO:0031461` cullin-RING superfamily is `TOO_GENERAL`.
 
@@ -64,9 +64,9 @@ at that node, which is a family review's business; raised as a suggested questio
 `GO:0000082` G1/S transition and `GO:0097193` intrinsic apoptotic signaling are
 TAS rows from the paper that named the cullins. The phenotype in it is not
 CUL2's and not even human
-[PMID:8681378 "The gene cul-1 (formerly lin-19) is a negative regulator of the cell cycle in C. elegans. Null mutations cause hyperplasia of all tissues. cul-1 is required for developmentally programmed transitions from the G1 phase of the cell cycle to the GO phase or the apoptotic pathway."],
+[source: PMID:8681378 "The gene cul-1 (formerly lin-19) is a negative regulator of the cell cycle in C. elegans. Null mutations cause hyperplasia of all tissues. cul-1 is required for developmentally programmed transitions from the G1 phase of the cell cycle to the GO phase or the apoptotic pathway."],
 and its contribution for human genes is taxonomic
-[PMID:8681378 "cul-1 represents a conserved family of genes, designated cullins, with at least five members in nematodes, six in humans, and three in budding yeast."].
+[source: PMID:8681378 "cul-1 represents a conserved family of genes, designated cullins, with at least five members in nematodes, six in humans, and three in budding yeast."].
 
 That looks like a wrong-gene defect, and I was ready to file one. The
 reference-level check the project's rules require settles it the other way. A
@@ -99,8 +99,8 @@ recorded, and the reference is marked `MISCITED` with the pattern noted.
 
 `GO:1990116` ribosome-associated catabolism and `GO:0072344` rescue of stalled
 ribosomes rest on real biology
-[PMID:33909987 "Incompletely synthesized nascent chains obstructing large ribosomal subunits are targeted for degradation by ribosome-associated quality control (RQC)."]
-[PMID:33909987 "Convergence of mammalian RQC and C-end rule proteolytic pathways via alanine tailing."],
+[source: PMID:33909987 "Incompletely synthesized nascent chains obstructing large ribosomal subunits are targeted for degradation by ribosome-associated quality control (RQC)."]
+"Convergence of mammalian RQC and C-end rule proteolytic pathways via alanine tailing." (PMID:33909987),
 but they are an application of the accepted C-end degron function rather than a
 separate role. Likewise `GO:2000104` (CRL2-LRR1 at replication termination),
 `GO:0000122` (an indirect consequence of degrading HIF-alpha), and `GO:0160276`

@@ -4,9 +4,8 @@
 
 - Fetched with `just fetch-gene MAIZE B6SNH0`; UniProt id is B6SNH0 (no accession switch).
   GeneID 100280864 = Zm00001d046718 = GRMZM2G025812 ("bZIP transcription factor 60" in NCBI
-  Gene), the ZmbZIP60 locus [PMID:30008724 "ZmbZIP60 (Zm00001d046718)"].
-- B6SNH0 (300 aa) is the unspliced precursor [PMID:22417282 "The unspliced mRNA is predicted
-  to encode a type II membrane protein of 300 AA with a single transmembrane domain (TMD)"].
+  Gene), the ZmbZIP60 locus [source: PMID:30008724 "ZmbZIP60 (Zm00001d046718)"].
+- B6SNH0 (300 aa) is the unspliced precursor [source: PMID:22417282 "The unspliced mRNA is predicted to encode a type II membrane protein of 300 AA with a single transmembrane domain (TMD)"].
   The active nuclear TF is the 258-aa product of IRE1-type spliced mRNA, which has no UniProt
   record; recorded as a functional isoform plus a MISSING_ISOFORM source defect.
 - GOA has 5 IEA rows only. No experimental GO annotations exist for this gene.

@@ -4,19 +4,15 @@
 
 Candida albicans Vma8 is UniProtKB:P87220, a reviewed V-type proton ATPase
 subunit D in PANTHER family PTHR11671. UniProt links the C. albicans record to
-PTHR11671 directly [file:genes/CANAL/VMA8/VMA8-uniprot.txt,
-"DR   PANTHER; PTHR11671; V-TYPE ATP SYNTHASE SUBUNIT D; 1."] and curates the
+PTHR11671 directly [source: file:CANAL/VMA8/VMA8-uniprot.txt "PANTHER; PTHR11671; V-TYPE ATP SYNTHASE SUBUNIT D; 1."] and curates the
 protein as a V1-sector subunit by similarity to S. cerevisiae VMA8/P32610.
 
 The primary experimental donor evidence is in S. cerevisiae. Graham et al.
 identified VMA8 as the 32-kDa subunit D of the vacuolar V-ATPase and showed
 that a vma8 deletion had no vacuolar V-ATPase activity and failed to recruit
-V1 subunits to the vacuolar membrane [PMID:7797485, "Vacuolar membranes
-isolated from vma8 delta yeast cells exhibited no V-ATPase activity."].
+V1 subunits to the vacuolar membrane [source: PMID:7797485 "Vacuolar membranes isolated from vma8 delta yeast cells exhibited no V-ATPase activity."].
 Xu and Forgac then mutagenized Vma8p and showed that subunit D affects coupling
-between proton transport and ATP hydrolysis [PMID:10801866, "These results
-suggest that subunit D plays an important role in coupling of proton transport
-and ATP hydrolysis"].
+between proton transport and ATP hydrolysis [source: PMID:10801866 "These results suggest that subunit D plays an important role in coupling of proton transport and ATP hydrolysis"].
 
 The PTHR11671 PAINT slice should be read node-first:
 
@@ -52,8 +48,7 @@ The EnsemblFungi `GO:0045121` membrane raft row was marked
 `MARK_AS_OVER_ANNOTATED`. The source yeast IDA row is grounded in
 PMID:23836928, which shows that the S. cerevisiae vacuole membrane can form
 visible lipid domains in stationary phase, starvation, and other stresses
-[PMID:23836928, "micrometer-scale, stable lipid domains formed in the yeast
-vacuole membrane in response to nutrient deprivation"]. That supports a
+[source: PMID:23836928 "micrometer-scale, stable lipid domains formed in the yeast vacuole membrane in response to nutrient deprivation"]. That supports a
 condition-specific S. cerevisiae context, not automatic transfer as a
 constitutive C. albicans Vma8 location.
 
@@ -63,7 +58,5 @@ uses `contributes_to` and is the correct qualifier.
 
 The 2026 H. pylori co-culture paper directly measures VMA8 expression after
 co-culture, but not Vma8 activity, localization, or vacuolar acidification
-[PMID:41957610, "The results demonstrated that the first passage CacoHp
-exhibited higher expression levels of END3, SNQ2, ENO1, VMA8, and CTA1
-compared with the SC5314 strain"]. I kept it only as a low-relevance stress
+[source: PMID:41957610 "The results demonstrated that the first passage CacoHp exhibited higher expression levels of END3, SNQ2, ENO1, VMA8, and CTA1 compared with the SC5314 strain"]. I kept it only as a low-relevance stress
 expression note.

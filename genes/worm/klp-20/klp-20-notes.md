@@ -22,19 +22,19 @@ KLP-11/KLP-20 heterodimer, and where a result is specific to klp-11 alone I note
 ### Kinesin-II complex membership (experimental, klp-20-specific)
 - klp-20 is a subunit of the heterotrimeric kinesin-II motor. Purified recombinant kinesin-II behaves as a
   monodisperse heterotrimer of the three named subunits:
-  [PMID:17000880 "the KLP-11, KAP-1, and KLP-20 subunits elute as a monodisperse heterotrimeric complex"]
-  [PMID:17000880 "consisting of 1 mol each of its subunits KLP-11, KLP-20, and KAP-1 with a native molecular mass of 287 kD"]
+  [source: PMID:17000880 "the KLP-11, KAP-1, and KLP-20 subunits elute as a monodisperse heterotrimeric complex"]
+  [source: PMID:17000880 "consisting of 1 mol each of its subunits KLP-11, KLP-20, and KAP-1 with a native molecular mass of 287 kD"]
 - The complex is the **axonemal heterotrimeric kinesin-II complex** (GO:0030993). UniProt SUBUNIT: "Component of the
   kinesin II motor complex, a heterotrimeric complex composed of kap-1, klp-11 and klp-20" (UniProt Q965T6).
 - ComplexPortal CPX-1208 records the "Kinesin II motor complex" (NAS, PMID:20498083).
 
 ### Microtubule motor / ATPase activity (experimental, complex-level)
 - Purified recombinant kinesin-II (containing klp-20) is an **ATP-driven, microtubule plus-end-directed motor**:
-  [PMID:17000880 "kinesin-II alone moved MTs at a maximal rate of 0.3 μm/s"]
-  and, under optimized conditions, [PMID:17000880 "kinesin-II alone moved at ∼0.5 μm/s"].
+  [source: PMID:17000880 "kinesin-II alone moved MTs at a maximal rate of 0.3 μm/s"]
+  and, under optimized conditions, [source: PMID:17000880 "kinesin-II alone moved at ∼0.5 μm/s"].
 - Kinesin-II uses Mg-ATP by Michaelis–Menten kinetics:
-  [PMID:17000880 "kinesin-II–driven motility conformed to Michaelis-Menten kinetics"] and
-  [PMID:17000880 "indicating that Mg-ATP is the preferred substrate for kinesin-2 motors"].
+  [source: PMID:17000880 "kinesin-II–driven motility conformed to Michaelis-Menten kinetics"] and
+  [source: PMID:17000880 "indicating that Mg-ATP is the preferred substrate for kinesin-2 motors"].
 - Kinesins are plus-end directed motors; anterograde IFT (base→ciliary tip) is toward MT plus ends, so the specific
   MF is **plus-end-directed microtubule motor activity (GO:0008574)** rather than only the parent GO:0003777.
   WormBase made the IDA GO:0003777 "microtubule motor activity" annotation from PMID:17000880.
@@ -42,11 +42,11 @@ KLP-11/KLP-20 heterodimer, and where a result is specific to klp-11 alone I note
 ### Heterodimerization confers processivity; needed for cargo coupling (klp-20/klp-11 heterodimer)
 - The KLP-11/KLP-20 heterodimer is the functional unit: one motor domain is unprocessive alone but becomes
   processive on heterodimerization:
-  [PMID:20498083 "One motor domain is unprocessive as a homodimer, but heterodimerization with a processive partner generates processivity."]
+  [source: PMID:20498083 "One motor domain is unprocessive as a homodimer, but heterodimerization with a processive partner generates processivity."]
 - Heterodimerization is required to bind KAP-1, which links the motor to cargo:
-  [PMID:20498083 "heterodimerization is necessary to bind KAP1, the in vivo link between motor and cargo."]
+  [source: PMID:20498083 "heterodimerization is necessary to bind KAP1, the in vivo link between motor and cargo."]
 - The unprocessive subunit contributes asymmetric autoregulation of motor activity:
-  [PMID:20498083 "The \"unprocessive\" subunit is kept in this partnership as it mediates an asymmetric autoregulation of the motor activity."]
+  [source: PMID:20498083 "The ... unprocessive ... subunit is kept in this partnership as it mediates an asymmetric autoregulation of the motor activity."]
 - UniProt (from PMID:20498083, PMID:21917588) elaborates: the C-termini of klp-20 and klp-11 form a coiled-coil
   stalk necessary for association with kap-1, and prior to cargo binding the heterodimer is autoinhibited by its
   tail folding onto the motor domain; cargo binding relieves autoinhibition. Interaction region on klp-20 = 525–550
@@ -56,11 +56,11 @@ KLP-11/KLP-20 heterodimer, and where a result is specific to klp-11 alone I note
 - In *C. elegans* amphid/phasmid sensory neuron cilia, kinesin-II and OSM-3 are the two anterograde IFT motors that
   redundantly build the cilium foundation (middle/initial segment, MT doublets); OSM-3 alone extends the distal
   singlet segment:
-  [PMID:17000880 "the IFT particles assembling these sensory cilia are moved by the coordinate action of two anterograde IFT motors called kinesin-II and OSM-3"]
-  [PMID:17000880 "either motor but not both being dispensable for this function"]
+  [source: PMID:17000880 "the IFT particles assembling these sensory cilia are moved by the coordinate action of two anterograde IFT motors called kinesin-II and OSM-3"]
+  [source: PMID:17000880 "either motor but not both being dispensable for this function"]
 - Kinesin-II is the slower motor (~0.5 µm/s in vivo) vs OSM-3 (~1.3 µm/s); the two act by mechanical competition,
   with BBS proteins holding IFT-A and IFT-B together against the tension:
-  [PMID:17000880 "the slower moving kinesin-II exerting drag on the faster moving OSM-3"]
+  [source: PMID:17000880 "the slower moving kinesin-II exerting drag on the faster moving OSM-3"]
 - Subcellular location: UniProt SUBCELLULAR LOCATION = cilium (Cell projection), with a note that it localizes to the
   base and transition zone of cilia (ECO:0000269|PubMed:28479320); also Cytoplasm/cytoskeleton (by similarity).
 

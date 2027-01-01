@@ -12,9 +12,7 @@ mitochondrial inner membrane. It is **non-catalytic** (no EC, no enzymatic MF).
 
 - Complex III assembly factor, acts downstream of UQCC1/UQCC2; stabilises the
   cytochrome-b-containing early assembly intermediate ("bc1 core complex")
-  [PMID:25008109 abstract "UQCC3 functions in the complex III assembly pathway
-  downstream of UQCC1 and UQCC2"; PMID:25605331 abstract "involved in the early stages
-  of its assembly by stabilizing the bc1 core complex"].
+  [source: PMID:25008109 "UQCC3 functions in the complex III assembly pathway downstream of UQCC1 and UQCC2"] (abstract) [source: PMID:25605331 "involved in the early stages of its assembly by stabilizing the bc1 core complex"] (abstract).
 - Required for cytochrome b (MT-CYB) stability; in patient cells lacking UQCC3,
   cytochrome b levels are lower and it is absent from the high-MW complex III
   [PMID:25008109].

@@ -8,8 +8,7 @@
   and no `/gene` qualifier; only `hmgr` and `hmgs` carry gene names in that record
   (checked with the ENA flat file, 2026-11-18).
 - The original paper names the flanking open reading frames orfA to orfE
-  [PMID:10894721 "Sequence analysis of the flanking regions of the hmgr gene revealed five new open
-  reading frames, orfA to -E"]. Its full text (read on the PMC web page, not cached) assigns the
+  [source: PMID:10894721 "Sequence analysis of the flanking regions of the hmgr gene revealed five new open reading frames, orfA to -E"]. Its full text (read on the PMC web page, not cached) assigns the
   PMK to orfC by comparison with yeast PMKs. "orfC" is a positional ORF label, not a gene symbol,
   so the folder stays at the accession, `genes/STRC1/Q9KWG3`.
 - Classification: PANTHER PTHR31814:SF2 (PHOSPHOMEVALONATE KINASE, GHMP/ERG8 type), NCBIfam
@@ -34,16 +33,12 @@
 ## What the evidence shows
 
 - Genetic reconstitution: E. coli carrying hmgr plus orfA-E used the mevalonate pathway and grew
-  on fosmidomycin, which blocks its native MEP pathway [PMID:10894721 "This transformant could
-  grow in the presence of fosmidomycin, a potent and specific inhibitor of the nonmevalonate
-  pathway, indicating that the mevalonate pathway, intrinsically absent in E. coli, is operating
-  in the E. coli transformant."]. A working classical pathway needs a PMK, and orfC is the only
+  on fosmidomycin, which blocks its native MEP pathway [source: PMID:10894721 "This transformant could grow in the presence of fosmidomycin, a potent and specific inhibitor of the nonmevalonate pathway, indicating that the mevalonate pathway, intrinsically absent in E. coli, is operating in the E. coli transformant."]. A working classical pathway needs a PMK, and orfC is the only
   PMK candidate in the cluster, so this is genetic evidence that orfC supplies the PMK step.
 - Biochemical activity of the recombinant protein: UniProt curated statement citing
   PMID:23378249 (not verified from the cached abstract).
 - Context: Streptomyces strains with both MEP and MV pathways use the MV cluster for isoprenoid
-  secondary metabolites [PMID:15981409 "some Streptomyces strains possess the mevalonate (MV)
-  pathway via which isoprenoid antibiotics are produced"]; CL190 uses both pathways
+  secondary metabolites [source: PMID:15981409 "some Streptomyces strains possess the mevalonate (MV) pathway via which isoprenoid antibiotics are produced"]; CL190 uses both pathways
   [PMID:10648511].
 
 ## Annotation decisions

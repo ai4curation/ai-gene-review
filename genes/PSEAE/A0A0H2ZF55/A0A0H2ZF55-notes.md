@@ -7,10 +7,7 @@ small Sec-exported YafK/LdtF-family protein (PANTHER PTHR36699:SF1). In the PA14
 L,D-transpeptidase survey it is "LdtPae3", the candidate hydrolase that releases
 OprI from peptidoglycan. The assignment is explicitly tentative, based on the
 absence of amide-bond-forming activity plus similarity to E. coli YafK
-[PMID:37255442, "The function of LdtPae3 was tentatively assigned to the release
-of OprI based on both the absence of detectable amide bond-forming activity
-(formation of 3→3 and tripeptide→ OprI bonds) and the close similarity between
-LdtPae3 and E. coli hydrolase YafK."]. It shares PTHR36699:SF1 with the
+[source: PMID:37255442 "The function of LdtPae3 was tentatively assigned to the release of OprI based on both the absence of detectable amide bond-forming activity (formation of 3→3 and tripeptide→ OprI bonds) and the close similarity between LdtPae3 and E. coli hydrolase YafK."]. It shares PTHR36699:SF1 with the
 experimentally characterised E. coli DpaA (P0AA99) and the *P. putida* KT2440
 ortholog PP_1451 (Q88MW7).
 

@@ -10,7 +10,7 @@
 - NCBI Gene (E-utilities esummary, checked 2026-12-13) gives the description
   "endothelin receptor type Ab" and the alias `zgc:85942` only; the older name `ednra1` is
   not listed there. The mapping to the older name comes from Gordon et al. 2015
-  [PMID:25772936 "ednraa (previously known as ednra2 ) and ednrab (previously known as ednra1 )"].
+  [source: PMID:25772936 "ednraa (previously known as ednra2 ) and ednrab (previously known as ednra1 )"].
   So ednrab is the "ednra1" of Nair et al. 2007, whose single knockdown fuses the jaw joint.
 
 ### How the source files were made
@@ -35,7 +35,7 @@ Signal peptide 1-23 (SignalP), seven Phobius TM helices (68-92, 104-130, 150-168
 receptor), IPR000499 (endothelin receptor), IPR000276 (rhodopsin-like GPCR), PRINTS
 PR00570 ENDOTHELINAR, PANTHER PTHR46099:SF2. The FUNCTION, SUBUNIT and SUBCELLULAR LOCATION
 comments are ARBA predictions and are not used as support. Identity to human EDNRA is 72%
-[PMID:25772936 "EDNRA has two known orthologs in zebrafish: Ednraa (73% identity to human EDNRA protein) and Ednrab (72% identity)."].
+[source: PMID:25772936 "EDNRA has two known orthologs in zebrafish: Ednraa (73% identity to human EDNRA protein) and Ednrab (72% identity)."].
 
 ### Morpholino identity (resolves the question raised in the ednraa review)
 
@@ -43,9 +43,9 @@ The ednraa review asked which gene each Nair et al. 2007 morpholino (ZFIN
 ZDB-MRPHLNO-070829-1 and -2) targets. Findings here:
 
 1. Gordon et al. 2015 gives both sequences
-   [PMID:25772936 "MO sequences are as follows: ednraa 5′-ATCAGACTTTTCTTTACCTGCTTAA-3′ and ednrab 5′-AGTGGTGTGTTCACCTGTTTGAGGT-3′."]
+   [source: PMID:25772936 "MO sequences are as follows: ednraa 5′-ATCAGACTTTTCTTTACCTGCTTAA-3′ and ednrab 5′-AGTGGTGTGTTCACCTGTTTGAGGT-3′."]
    and says they are the Nair et al. splice-blocking morpholinos
-   [PMID:25772936 "Splice-blocking MO antisense oligonucleotides against the two orthologs of EDNRA"].
+   [source: PMID:25772936 "Splice-blocking MO antisense oligonucleotides against the two orthologs of EDNRA"].
 2. I fetched genomic sequence from NCBI E-utilities (efetch, nuccore NC_141043.1:49545000-49561500
    for ednrab, a minus-strand gene; NC_141021.1:39026500-39066000 for ednraa, a plus-strand gene;
    GRCz13ab) and searched each morpholino and its reverse complement with a short script.
@@ -56,7 +56,7 @@ ZDB-MRPHLNO-070829-1 and -2) targets. Findings here:
    (offset 29676) and not in the ednrab window. So the sequences go with the genes as Gordon et al.
    state.
 3. Hisano et al. 2013 used a single "Ednra-MO", and it is the ednrab sequence
-   [PMID:23951404 "Ednra-MO, 5′- AGTGGTGTGTTCACCTGTTTGAGGT-3′"].
+   [source: PMID:23951404 "Ednra-MO, 5′- AGTGGTGTGTTCACCTGTTTGAGGT-3′"].
    ZFIN annotated that paper to ednrab with ZDB-MRPHLNO-070829-1 in the WITH field (QuickGO by
    reference, 2026-12-13: ednrab GO:0003319 and GO:0048703 IGI with ZDB-GENO-140411-5 and
    ZDB-MRPHLNO-070829-1; the same pair also on fn1a). The genotype record could not be opened, so
@@ -82,37 +82,37 @@ edited (instructions); this finding is reported to the coordinator.
 **Craniofacial (pharyngeal arch) patterning: the gene's best-supported role**
 - Nair et al. 2007 (abstract only; no open-access copy) cloned ednra1 and ednra2 and found
   both expressed in skeletogenic neural crest
-  [PMID:17166927 "both of which are expressed in skeletal progenitors in the embryonic neural crest"].
+  [source: PMID:17166927 "both of which are expressed in skeletal progenitors in the embryonic neural crest"].
   Single ednra1 knockdown fuses the jaw joint, and double knockdown removes the lower jaw
-  [PMID:17166927 "Knockdown of Ednra1 leads to fusions between upper- and lower-jaw cartilages, whereas the combined loss of Ednra1 and Ednra2 eliminates the lower jaw"].
+  [source: PMID:17166927 "Knockdown of Ednra1 leads to fusions between upper- and lower-jaw cartilages, whereas the combined loss of Ednra1 and Ednra2 eliminates the lower jaw"].
   ednra1 is also expressed in the surface ectoderm in an edn1-dependent manner
-  [PMID:17166927 "This ectoderm also expresses ednrA1 in an edn1-dependent manner, suggesting that edn1 autoregulates its own expression."].
+  [source: PMID:17166927 "This ectoderm also expresses ednrA1 in an edn1-dependent manner, suggesting that edn1 autoregulates its own expression."].
 - Clouthier et al. 2010 review (full text) interprets this: ednra1 alone patterns the
   intermediate (joint) domain
-  [PMID:20684004 "morpholino knockdown of ednra1 alone only disrupts intermediate arch patterning"]
-  [PMID:20684004 "ednra1 is expressed in NCC-derived mesenchyme and the overlying ectoderm while ednra2 is expressed only in the NCC-derived mesenchyme"].
+  [source: PMID:20684004 "morpholino knockdown of ednra1 alone only disrupts intermediate arch patterning"]
+  [source: PMID:20684004 "ednra1 is expressed in NCC-derived mesenchyme and the overlying ectoderm while ednra2 is expressed only in the NCC-derived mesenchyme"].
 - Gordon et al. 2015 (full text): ednraa + ednrab double morphants shorten or lose Meckel's
   cartilage, phenocopying edn1, and human EDNRA mRNA rescues
-  [PMID:25772936 "MO knockdown of both EDNRA orthologs in zebrafish recapitulated the reported loss of function of edn1"]
-  [PMID:25772936 "We observed a significant rescue of the morphant phenotype by co-injecting both MOs with mRNAs encoding wild-type human EDNRA"].
+  [source: PMID:25772936 "MO knockdown of both EDNRA orthologs in zebrafish recapitulated the reported loss of function of edn1"]
+  [source: PMID:25772936 "We observed a significant rescue of the morphant phenotype by co-injecting both MOs with mRNAs encoding wild-type human EDNRA"].
 - Hisano et al. 2013 (full text): the ednrab morpholino in fn (fibronectin) mutants disorganises
   the ventral pharyngeal arch
-  [PMID:23951404 "Further, a disorganization of the ventral pharyngeal arch arrangement in Ednra-MO injected fn embryos (n = 10) was observed relative to that of Ednra-MO injected wild-type embryo (n = 7"].
+  [source: PMID:23951404 "Further, a disorganization of the ventral pharyngeal arch arrangement in Ednra-MO injected fn embryos (n = 10) was observed relative to that of Ednra-MO injected wild-type embryo (n = 7"].
   Hearts are normal with the morpholino alone, and only slightly worse in fn mutants
-  [PMID:23951404 "Heart morphology seemed normal when Ednra-MO (10 ng) was injected into wild-type embryos (n = 13), while cardiac defects in Ednra-MO injected fn embryos (n = 11) were slightly more severe than those of fn embryos"].
+  [source: PMID:23951404 "Heart morphology seemed normal when Ednra-MO (10 ng) was injected into wild-type embryos (n = 13), while cardiac defects in Ednra-MO injected fn embryos (n = 11) were slightly more severe than those of fn embryos"].
   The abstract and conclusion state only the pharyngeal interaction.
 - Barske et al. 2018 (full text): ednrab expression in the arches is unchanged in nr2f2;nr2f5
-  mutants [PMID:29358039 "the Edn1 receptors were either unchanged (ednrab) or reduced (ednraa)"].
+  mutants [source: PMID:29358039 "the Edn1 receptors were either unchanged (ednrab) or reduced (ednraa)"].
 - Kanai et al. 2025 (full text): Gq/11 (gna11a/gna11b) loss phenocopies edn1 and ednraa+ednrab
-  morphants [PMID:40171762 "larvae injected with morpholinos targeting ednraa and ednrab"],
-  and [PMID:40171762 "Ednra signaling is mediated by heterotrimeric G proteins"].
+  morphants [source: PMID:40171762 "larvae injected with morpholinos targeting ednraa and ednrab"],
+  and [source: PMID:40171762 "Ednra signaling is mediated by heterotrimeric G proteins"].
 
 **Pigmentation**
 - Camargo-Sosa et al. 2019 used the ednrab morpholino as a negative control: it caused no
   pigment phenotype, unlike ednraa
-  [PMID:30811380 "the ednrab morpholino (ednrab-MO; S1 Table; [20]), neither of which resulted in ectopic pigment cells, nor any other disruption to the early larval pigment pattern"].
+  [source: PMID:30811380 "the ednrab morpholino (ednrab-MO; S1 Table; [20]), neither of which resulted in ectopic pigment cells, nor any other disruption to the early larval pigment pattern"].
   No ednrab mutant has been described. The endothelin pigment role in mammals is Edn3/Ednrb
-  [PMID:20684004 "Edn3/Ednrb signaling is required for normal patterning of melanoblasts and enteric neurons derived from NCCs"].
+  [source: PMID:20684004 "Edn3/Ednrb signaling is required for normal patterning of melanoblasts and enteric neurons derived from NCCs"].
 
 **Vascular physiology, enteric nervous system**: no zebrafish study of ednrab in vasoconstriction,
 blood pressure, circulation or enteric neurons was found (Europe PMC queries "ednrab",

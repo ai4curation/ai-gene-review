@@ -22,8 +22,7 @@ UniProt: A0A140LI67 | MGI: MGI:2685472 | Synonyms: Gm626
 ## Key Literature
 
 ### 1. Epithelial cell polarity and tight junctions
-[PMID:19706687 Stenzel et al. 2009, "PDZ-domain-directed basolateral targeting of the
-peripheral membrane protein FRMPD2 in epithelial cells"]
+"PDZ-domain-directed basolateral targeting of the peripheral membrane protein FRMPD2 in epithelial cells" (PMID:19706687) (Stenzel et al. 2009)
 
 Key findings:
 - FRMPD2 localizes to basolateral membrane in epithelial cells (human cell lines)
@@ -35,8 +34,7 @@ Key findings:
 - Catenin family proteins identified as binding partners
 
 ### 2. NMDA receptor scaffolding at synapses
-[PMID:31196628 Lu et al. 2019, "The second PDZ domain of scaffold protein Frmpd2 binds
-to GluN2A of NMDA receptors"]
+"The second PDZ domain of scaffold protein Frmpd2 binds to GluN2A of NMDA receptors" (PMID:31196628) (Lu et al. 2019)
 
 Key findings (mouse):
 - Frmpd2 specifically expressed at postsynaptic membrane
@@ -52,8 +50,7 @@ Additional data from bioRxiv preprint (doi:10.1101/403360):
 - Mediates behavioral and field potential phenotypes of epilepsy
 
 ### 3. Cone photoreceptor synapse formation
-[PMID:29590622 Ueno et al. 2018, "Lrit1, a Retinal Transmembrane Protein, Regulates
-Selective Synapse Formation in Cone Photoreceptor Cells and Visual Acuity"]
+"Lrit1, a Retinal Transmembrane Protein, Regulates Selective Synapse Formation in Cone Photoreceptor Cells and Visual Acuity" (PMID:29590622) (Ueno et al. 2018)
 
 Key findings (mouse retina):
 - Frmpd2 described as "photoreceptor scaffold protein"
@@ -64,8 +61,7 @@ Key findings (mouse retina):
 - Lrit1-null mice show impaired visual acuity
 
 ### 4. NOD2 innate immune signaling
-[PMID:23213202 Lipinski et al. 2012, "RNAi screening identifies mediators of NOD2
-signaling: Implications for spatial specificity of MDP recognition"]
+"RNAi screening identifies mediators of NOD2 signaling: Implications for spatial specificity of MDP recognition" (PMID:23213202) (Lipinski et al. 2012)
 
 Key findings (human cell lines):
 - FRMPD2 identified in RNAi screen as positive NF-kB regulator

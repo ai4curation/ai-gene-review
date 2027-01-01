@@ -175,12 +175,57 @@ the same change as this page:
   against a characterised active homolog.
 - **Complex interfaces.** Untouched here. The AFDB quaternary-structure releases
   are the project's other half and need a different retrieval path.
-- **Disulfide pairings.** ARTN is a cystine-knot protein whose four annotated
+- **Disulfide pairings.** ~~ARTN is a cystine-knot protein whose four annotated
   `DISULFID` bonds are a structural claim a model could check directly by Cα–Cα
-  distance. `DISULFID` is not in the placed feature set because confidence alone
-  cannot assess a pairing.
+  distance.~~ Settled since: `disulfide_placement` is a separate section of the
+  report, read from the coordinates rather than from pLDDT, and
+  [what it found](#what-the-disulfide-check-found) is written up below. `DISULFID`
+  is still not in the placed feature set, for the reason given there.
 - **Overlapping interaction regions.** CFLAR still reports nine nested `REGION`
   rows with means between 73.3 and 93.6. The full-length filter drops nothing for
   it: on a 480-residue sequence the widest of those regions is `REGION 1..435`
   (76.84) and the next `REGION 192..480` (76.42), so neither is full span. A
   reviewer still has to read past all nine.
+
+## What the disulfide check found
+
+The pairing check was the one item above with a clear answer, so it was built
+first. UniProt writes a bond as the range between its two cysteines, which is
+why `DISULFID` stays out of the confidence table: averaging pLDDT over `123..188`
+scores the 66-residue loop between them. The geometric question is answerable
+instead, and the report now carries the Sγ–Sγ and Cα–Cα distances per pairing
+with a `bonded` / `adjacent` / `separated` / `unpaired` verdict.
+
+ARTN is the worked case the item named. All three intrachain knot bonds come out
+`bonded` at canonical geometry — 123–188 at 2.04 Å, 150–216 at 2.03 Å, 154–218 at
+2.03 Å, Cα–Cα 5.45–5.73, both cysteines above pLDDT 96 in each — and the fourth
+row, the interchain Cys187, is `unpaired` with its nearest modelled sulfur 7.62 Å
+away, so the model leaves it free, which is what an interchain assignment
+predicts. The check is therefore confirmatory on the gene the pilot picked for it,
+and it confirms a pairing read off PDB 6Q2S, which AlphaFold trained on.
+
+Running it over twelve disulfide-rich human entries (151 pairings; ENDOU, PLAU,
+PLAUR, PROS1, C8B, TNFRSF1A, PSAP, GRN, F2, MATN3, WNT5A, PROC) gives the shape
+of what to expect: 141 `bonded`, 7 `separated`, 2 `unpaired`, 1 `adjacent`. Two
+things came out of that sweep rather than out of design, and both are now in the
+code:
+
+1. **Alternative connectivities are not failures.** Six of the seven separations
+   were ENDOU, whose entry lists mutually exclusive pairings over the same
+   cysteines as `/note="Alternate"`. A single model forms one of each set and must
+   leave the other open, so those rows are marked `alternate: true` and kept out
+   of the discrepancy caveat. Without this the check would read as finding six
+   problems in one gene and none of them would be real.
+2. **An interchain row needs a different measurement.** It has no second position
+   to measure to, so it reports the distance to the nearest modelled cysteine —
+   which answers the only question a monomer can, whether the model leaves that
+   cysteine free. Read the distance and not the partner's name: the nearest
+   cysteine is often already bonded elsewhere, as ARTN's Cys154 is.
+
+That leaves exactly one flagged pairing in twelve entries: **PROS1 161–171**, an
+EGF-like bond asserted from `PROSITE-ProRule:PRU00076` rather than from a
+structure, which the model leaves 5.73 Å open with both cysteines at pLDDT 89.
+That ratio is the useful result. The check is quiet almost everywhere, a `bonded`
+row is the weakest kind of corroboration (the curated bonds are in the training
+data), and where it does speak the row is a rule-derived pairing rather than a
+curated one — which is the same place the pilot's other findings landed.

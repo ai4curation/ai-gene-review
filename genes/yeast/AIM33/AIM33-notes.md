@@ -37,9 +37,7 @@ section plus domain/orthology-grounded (not invented) reasoning.
 - Predicted TM helices at 15–35, 42–62, 180–200 (ECO:0000255) with an N-in/loop-out topology;
   the FAD-binding domain (70–173) sits in the large loop.
 - AIM33/YML087C is one of the 546 membrane proteins with an experimentally-constrained topology
-  model in [PMID:16847258 "we report the cloning and expression of 617 S. cerevisiae membrane
-  proteins as fusions to a C-terminal topology reporter and present experimentally constrained
-  topology models for 546 proteins."]. (AIM33 is in the dataset; the paper text is genome-wide
+  model in [source: PMID:16847258 "we report the cloning and expression of 617 S. cerevisiae membrane proteins as fusions to a C-terminal topology reporter and present experimentally constrained topology models for 546 proteins."]. (AIM33 is in the dataset; the paper text is genome-wide
   and does not discuss AIM33 individually.)
 - **Note**: This makes AIM33 structurally DISTINCT from most soluble CYB5R enzymes. Human
   CYB5R4 (the SGD-stated homolog) is a **soluble** flavohemoprotein; MCR1 is anchored at the
@@ -54,8 +52,7 @@ section plus domain/orthology-grounded (not invented) reasoning.
   (including the AIM-named genes) with altered mitochondrial transmission phenotypes. AIM33 is
   one of these; the specific value is in the paper's supplementary tables (S2/S6), not the main
   text, so no gene-specific verbatim quote is available from the cached full text.
-- WT S288C baseline: [PMID:19300474 "genetic background produce petite daughter cells at a
-  baseline frequency of ~20%"] and "mutation of genes involved in mitochondrial biogenesis can
+- WT S288C baseline: [source: PMID:19300474 "genetic background produce petite daughter cells at a baseline frequency of ~20%"] and "mutation of genes involved in mitochondrial biogenesis can
   significantly alter this rate."
 - The "AIM" name (Altered Inheritance of Mitochondria) was assigned to genes discovered/confirmed
   in this class of screens for altered mitochondrial genome transmission.

@@ -18,8 +18,7 @@ Sources read:
 Key findings:
 - Core: AMP-activated protein kinase activity [GO:0004679] in the AMPK heterotrimer [GO:0031588], in cytosol and
   nucleus; cellular response to glucose starvation, negative regulation of TORC1 signaling, positive regulation of
-  (macro)autophagy [PMID:25126726 "PRKAA2/AMPK (protein kinase, AMP-activated, α 2 catalytic subunit) interacts with
-  and phosphorylates ULK1 to enhance autophagy."], negative regulation of lipid biosynthesis [PMID:7959015].
+  (macro)autophagy [source: PMID:25126726 "PRKAA2/AMPK (protein kinase, AMP-activated, α 2 catalytic subunit) interacts with and phosphorylates ULK1 to enhance autophagy."], negative regulation of lipid biosynthesis [PMID:7959015].
 
 Source defects recorded:
 - GO:0004712 protein serine/threonine/tyrosine kinase activity (IDA PMID:22797923, MGI): AMPK has no tyrosine
@@ -32,10 +31,8 @@ MARK_AS_OVER_ANNOTATED; cytoplasm rows TOO_GENERAL; signal transduction TOO_GENE
 137 protein binding rows REMOVE (mostly HuRI and HI-II-14 screens), partner named.
 
 Isoform-specific differences from PRKAA1:
-- Nucleus and nucleoplasm ACCEPT (core location) for alpha2 [PMID:9693118 "By all three methods a significant
-  proportion of alpha2, but not alpha1, is localized in the nucleus."]; non-core for alpha1.
-- Alpha2 complexes depend more on AMP [PMID:9693118 "AMPK complexes containing the alpha2 rather than the alpha1
-  isoform have a greater dependence on AMP"] and are selectively activated by SC4 in muscle [PMID:29657085].
+- Nucleus and nucleoplasm ACCEPT (core location) for alpha2 [source: PMID:9693118 "By all three methods a significant proportion of alpha2, but not alpha1, is localized in the nucleus."]; non-core for alpha1.
+- Alpha2 complexes depend more on AMP [source: PMID:9693118 "AMPK complexes containing the alpha2 rather than the alpha1 isoform have a greater dependence on AMP"] and are selectively activated by SC4 in muscle [PMID:29657085].
 - PRKAA2 alone carries stress granule, regulation of macroautophagy (VPS34 complexes, mouse), ACSS2 and
   adiponectin-pathway rows; PRKAA2 lacks the CAMKK-AMPK cascade rows although UniProt records CAMKK2
   phosphorylation of Thr-172 (curation gap, no NEW row added).

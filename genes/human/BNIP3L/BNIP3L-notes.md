@@ -14,7 +14,7 @@ LC3 and GABARAP/GABARAPL1/GABARAPL2, tethering mitochondria to the forming autop
 programmed clearance of mitochondria, most strikingly during terminal erythroid/reticulocyte maturation,
 and also during developmentally programmed and stress-induced mitochondrial turnover.
 
-[PMID:20200478 "Nix is a mitochondrial outer membrane protein that is required for mitochondrial clearance during erythrocyte maturation. Recently, it was reported that Nix is a mitochondrial receptor that can directly connect to one of the autophagic machinery components, the Atg8 homologs LC3 and GABARAP."]
+[source: PMID:20200478 "Nix is a mitochondrial outer membrane protein that is required for mitochondrial clearance during erythrocyte maturation. Recently, it was reported that Nix is a mitochondrial receptor that can directly connect to one of the autophagic machinery components, the Atg8 homologs LC3 and GABARAP."]
 
 The UniProt IntAct interaction table directly records NIX binding to the human Atg8 orthologs GABARAPL1
 (Q9H0R8), GABARAPL2 (P60520) and yeast ATG8 (P38182, Xeno), consistent with the LIR-dependent receptor model
@@ -23,14 +23,14 @@ The UniProt IntAct interaction table directly records NIX binding to the human A
 Historically NIX/BNIP3L was first described as a pro-apoptotic BCL-2/NIP3-family protein, but this is
 context-dependent and atypical: NIX and BNIP3 do not act through classical cytochrome-c/caspase apoptosis.
 
-[PMID:9973195 "Overexpression of BNIP3alpha in transfected cells results in apoptosis and suppresses the antiapoptosis activity of E1B-19K and BCL-xL. Like BNIP3, BNIP3alpha seems to be predominantly localized in mitochondria."]
+[source: PMID:9973195 "Overexpression of BNIP3alpha in transfected cells results in apoptosis and suppresses the antiapoptosis activity of E1B-19K and BCL-xL. Like BNIP3, BNIP3alpha seems to be predominantly localized in mitochondria."]
 
-[PMID:21264228 "in contrast to other mitochondrial Bcl-2 family proteins, NIX and BNIP3 are not involved in the release of cytochrome c and the resulting caspase-dependent apoptosis, but rather related to necrosis through the regulation of mitochondrial permeability transition pore (MPTP)"]
+[source: PMID:21264228 "in contrast to other mitochondrial Bcl-2 family proteins, NIX and BNIP3 are not involved in the release of cytochrome c and the resulting caspase-dependent apoptosis, but rather related to necrosis through the regulation of mitochondrial permeability transition pore (MPTP)"]
 
 Notably, the original "B5"/BNIP3L paper found it does NOT itself induce apoptosis but rather inhibits
 Nip3(BNIP3)-induced apoptosis, and localized it to nuclear envelope, ER and mitochondria:
 
-[PMID:10381623 "B5 binds strongly to Nip3 and itself, weakly to E1B19K, but not to Bcl-2 and localizes in nuclear envelope, endoplasmic reticulum and mitochondria... Unlike other E1B19K binding BH3 proteins so far characterized, B5 does not induce apoptosis, but inhibits apoptosis induced by Nip3."]
+[source: PMID:10381623 "B5 binds strongly to Nip3 and itself, weakly to E1B19K, but not to Bcl-2 and localizes in nuclear envelope, endoplasmic reticulum and mitochondria... Unlike other E1B19K binding BH3 proteins so far characterized, B5 does not induce apoptosis, but inhibits apoptosis induced by Nip3."]
 
 This explains why both positive and negative regulation of apoptosis annotations exist in GOA; the
 apoptotic role is genuine but secondary/contextual and direction-dependent, and is best treated as
@@ -41,7 +41,7 @@ non-core relative to mitophagy.
 Under hypoxia, HIF induces BNIP3 and BNIP3L; together they promote (macro)autophagy as a survival
 mechanism, via their atypical BH3 domains disrupting the Bcl-2-Beclin1 complex, WITHOUT inducing cell death.
 
-[PMID:19273585 "the combined silencing of these two HIF targets suppresses hypoxia-mediated autophagy... the atypical BH3 domains of hypoxia-induced BNIP3/BNIP3L have been designed to induce autophagy by disrupting the Bcl-2-Beclin1 complex without inducing cell death. Hypoxia-induced autophagy via BNIP3 and BNIP3L is clearly a survival mechanism"]
+[source: PMID:19273585 "the combined silencing of these two HIF targets suppresses hypoxia-mediated autophagy... the atypical BH3 domains of hypoxia-induced BNIP3/BNIP3L have been designed to induce autophagy by disrupting the Bcl-2-Beclin1 complex without inducing cell death. Hypoxia-induced autophagy via BNIP3 and BNIP3L is clearly a survival mechanism"]
 
 Note: the GOA IGI annotations to "negative regulation of programmed cell death", "positive regulation of
 macroautophagy" and "cellular response to hypoxia" all trace to PMID:19273585 and are well supported.
@@ -52,7 +52,7 @@ NIX interacts (via its BH3 domain) with SPATA18/Mieap (via coiled-coil) at the m
 membrane, in a ROS-dependent manner, and is required for MALM (Mieap-induced accumulation of lysosome-like
 organelles within mitochondria), a non-canonical mitochondrial protein degradation/quality-control process.
 
-[PMID:21264228 "A mitochondrial outer membrane protein NIX interacted with Mieap in a ROS-dependent manner via the BH3 domain of NIX and the coiled-coil domain of Mieap. Deficiency of NIX also completely impaired MALM."]
+[source: PMID:21264228 "A mitochondrial outer membrane protein NIX interacted with Mieap in a ROS-dependent manner via the BH3 domain of NIX and the coiled-coil domain of Mieap. Deficiency of NIX also completely impaired MALM."]
 
 This is the source of the GOA "mitochondrial protein catabolic process" (GO:0035694, IMP) and
 "mitochondrial outer membrane" (GO:0005741, IMP) annotations.
@@ -62,7 +62,7 @@ This is the source of the GOA "mitochondrial protein catabolic process" (GO:0035
 Multiple viruses hijack NIX-mediated mitophagy. SARS-CoV-2 ORF10 binds NIX (and LC3B) to drive mitophagy
 and degrade MAVS, suppressing innate immunity; KSHV vIRF-1 likewise activates NIX-mediated mitophagy.
 
-[PMID:34845370 "ORF10 was translocated to mitochondria by interacting with the mitophagy receptor Nip3-like protein X (NIX) and induced mitophagy through its interaction with both NIX and LC3B... NIX-mediated mitophagy is responsible for the elimination of spontaneously aggregated MAVS."]
+[source: PMID:34845370 "ORF10 was translocated to mitochondria by interacting with the mitophagy receptor Nip3-like protein X (NIX) and induced mitophagy through its interaction with both NIX and LC3B... NIX-mediated mitophagy is responsible for the elimination of spontaneously aggregated MAVS."]
 
 The GOA "defense response to virus" (GO:0051607, IDA, PMID:9973195) actually traces to the 1999 BNIP3alpha
 paper, which is about apoptosis/anti-apoptosis-protein interaction, not antiviral defense per se; the
@@ -74,7 +74,7 @@ cited reference.
 
 UniProt subcellular location: Nucleus envelope; Endoplasmic reticulum; Mitochondrion outer membrane;
 Membrane (single-pass). Colocalizes with SPATA18 at the mitochondrion outer membrane.
-[file:human/BNIP3L/BNIP3L-uniprot.txt "SUBCELLULAR LOCATION: Nucleus envelope. Endoplasmic reticulum. Mitochondrion outer membrane. Membrane"]
+[source: file:human/BNIP3L/BNIP3L-uniprot.txt "SUBCELLULAR LOCATION: Nucleus envelope. Endoplasmic reticulum. Mitochondrion outer membrane. Membrane"]
 
 The mitochondrial outer membrane is the core functional location. ER localization is reported (and linked
 to Ca2+ handling in the Mieap-paper introduction) but is secondary. Nuclear envelope/lamin binding derives
@@ -134,14 +134,12 @@ captured. PMIDs below were resolved from the report DOIs via PubMed and verified
 - CONFIRMS (core): NIX is an OMM tail-anchored selective-autophagy (mitophagy) receptor that engages
   ATG8/LC3-GABARAP via its LIR and is central to programmed mitochondrial clearance in erythroid
   maturation; also contributes to basal mitophagy. Consistent with existing GO:1901524 / GO:0005741 /
-  PMID:20200478 annotations. [PMID:39377319 Niemi & Friedman 2024 review "Coordinating BNIP3/NIX-mediated
-  mitophagy in space and time"]; [PMID:34597467 Marinkovic & Novak 2021 review].
+  PMID:20200478 annotations. "Coordinating BNIP3/NIX-mediated mitophagy in space and time" (PMID:39377319) (Niemi & Friedman 2024 review); [PMID:34597467 Marinkovic & Novak 2021 review].
 
 - NEW (mechanism — initiation beyond LC3 binding): Beyond the LIR, NIX has a minimal essential region
   (MER) that binds and recruits the autophagy effector WIPI2 to mitochondria; both LIR and MER are
   required for robust mitophagy, and the LIR reorganizes WIPI2 into puncta even without ATG8s. This
-  places NIX-driven initiation downstream of canonical initiation complexes. [PMID:37621214 Bunker et al.
-  2023 "Nix interacts with WIPI2 to induce mitophagy", EMBO J].
+  places NIX-driven initiation downstream of canonical initiation complexes. "Nix interacts with WIPI2 to induce mitophagy" (PMID:37621214) (Bunker et al. 2023) (EMBO J).
 
 - NEW (negative regulation — receptor turnover): SCF(FBXL4) localizes to the OMM in unstressed cells and
   constitutively ubiquitylates/degrades NIX and BNIP3 to suppress basal mitophagy; an independent CRISPR
@@ -149,25 +147,20 @@ captured. PMIDs below were resolved from the report DOIs via PubMed and verified
   mitophagy (VHL acts indirectly by limiting HIF-1alpha-driven transcription of NIX/BNIP3; FBXL4 acts
   post-translationally). Pathogenic FBXL4 variants fail to degrade NIX/BNIP3, linking dysregulated NIX
   turnover to FBXL4-associated mtDNA depletion syndrome (MTDPS13 / mitochondrial encephalomyopathy).
-  [PMID:37161784 Nguyen-Dien et al. 2023 "FBXL4 suppresses mitophagy by restricting the accumulation of
-  NIX and BNIP3 mitophagy receptors", EMBO J]; [PMID:37102372 Elcocks et al. 2023 "FBXL4 ubiquitin ligase
-  deficiency promotes mitophagy by elevating NIX levels", EMBO J]. The neddylation inhibitor MLN4924
+  "FBXL4 suppresses mitophagy by restricting the accumulation of NIX and BNIP3 mitophagy receptors" (PMID:37161784) (Nguyen-Dien et al. 2023) (EMBO J); "FBXL4 ubiquitin ligase deficiency promotes mitophagy by elevating NIX levels" (PMID:37102372) (Elcocks et al. 2023) (EMBO J). The neddylation inhibitor MLN4924
   (cullin-RING ligase inhibition) elevates NIX/BNIP3 and strongly induces mitophagy (research tool).
 
 - NEW (negative regulation — cofactor): The mitochondrial phosphatase PPTC7 is an essential cofactor for
   SCF(FBXL4)-mediated turnover of BNIP3/NIX. A dual-localized (matrix + OMM) pool of PPTC7 acts as an
   adaptor linking BNIP3/NIX to FBXL4; this turnover function is independent of PPTC7 catalytic
   (phosphatase) activity in one study, and an NIX motif (Arg147-centered) is required for PPTC7 binding.
-  Pptc7-KO mice show fully penetrant perinatal lethality with metabolic defects. [PMID:38991726 Wei et al.
-  2024 "Dual-localized PPTC7 limits mitophagy through proximal and dynamic interactions with BNIP3 and
-  NIX", Life Sci Alliance]; [PMID:38992176 Nguyen-Dien et al. 2024 "PPTC7 antagonizes mitophagy by
-  promoting BNIP3 and NIX degradation via SCF", EMBO Rep].
+  Pptc7-KO mice show fully penetrant perinatal lethality with metabolic defects. "Dual-localized PPTC7 limits mitophagy through proximal and dynamic interactions with BNIP3 and NIX" (PMID:38991726) (Wei et al. 2024) (Life Sci Alliance); "PPTC7 antagonizes mitophagy by promoting BNIP3 and NIX degradation via SCF" (PMID:38992176) (Nguyen-Dien et al. 2024) (EMBO Rep).
 
 - NEW (second cargo — pexophagy): NIX is not restricted to mitochondria; it independently localizes to
   peroxisomes and drives pexophagy (selective peroxisome autophagy), e.g. under iron chelation and during
   cardiomyocyte/erythrocyte differentiation; Nix-null mouse tissue has higher peroxisomal content. This
   broadens NIX cargo selectivity beyond mitochondria and is not represented in the current annotation set.
-  [PMID:36215693 Wilhelm et al. 2022 "BNIP3L/NIX regulates both mitophagy and pexophagy", EMBO J].
+  "BNIP3L/NIX regulates both mitophagy and pexophagy" (PMID:36215693) (Wilhelm et al. 2022) (EMBO J).
 
 - PROVISIONAL / context (do NOT use to change annotations): phosphoregulation of NIX activity
   (Ser34/Ser35 near the LIR enhancing autophagosome recruitment; C-terminal Ser212 tied to monomer-dimer
@@ -194,6 +187,6 @@ Net: the most material, citable NEW additions are the receptor-turnover axis (FB
 
 - Rows: GO:0005783 IBA (is_active_in, PTN000795991), IEA GO_REF:0000044 (SL-0095), IDA PMID:10381623. No ER sub-compartment row before this batch.
 - IBA: PAINT PTHR15186 PTN000795991 GO:0005783 IBD seeds O60238 (BNIP3L itself) and Q12983 (BNIP3); sound. A separate IBD for GO:0005789 sits at PTN002689498 (seed BNIP3 only; BNIP3L not under it).
-- Evidence: [PMID:10381623 "localizes in nuclear envelope, endoplasmic reticulum and mitochondria"] (abstract only); [PMID:19065046 "Endogenous cardiac NIX and recombinant NIX localize both to the mitochondria and to the ER/SR."] (mouse; fetched this batch); [PMID:19065046 "In genetic mouse models, cardiomyocyte ER/SR calcium stores are proportional to the level of expressed NIX."].
+- Evidence: [source: PMID:10381623 "localizes in nuclear envelope, endoplasmic reticulum and mitochondria"] (abstract only); [source: PMID:19065046 "Endogenous cardiac NIX and recombinant NIX localize both to the mitochondria and to the ER/SR."] (mouse; fetched this batch); [source: PMID:19065046 "In genetic mouse models, cardiomyocyte ER/SR calcium stores are proportional to the level of expressed NIX."].
 - is_active_in verdict: the ER pool does act (ER/SR Ca2+ store control, ER-mitochondria crosstalk in cell death), so is_active_in is defensible for that secondary role; replaces the earlier statement that the qualifier overstates. Qualifier not changed.
 - Outcome: all three ER rows KEEP_AS_NON_CORE (consistent). NEW IC GO:0005789 added (TM 188-208, single-pass membrane protein, ER-face Ca2+ function, BNIP3 paralog IBD). MAM and nuclear envelope not asserted. core_functions unchanged.

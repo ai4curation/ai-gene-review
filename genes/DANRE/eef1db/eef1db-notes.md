@@ -17,9 +17,9 @@ Shared sequence and expression analysis: `../eef1da/eef1da-bioinformatics/RESULT
 - Long model carries a 281-aa N-terminal segment before the core; 259 positions align to the
   human eEF1BdeltaL extension at 34.7% identity, modestly above a shuffle control (max 31.8%).
   Weak evidence of homology; the model is computational.
-- Human background: [PMID:36576126 "The gene EEF1D encodes the eEF1Bδ subunit of the eEF1B complex."]
-  [PMID:8334168 "The human EF-1 delta sequence shows a strong conservation in its C-terminal domain."]
-  [PMID:42230146 "Although EEF1D and EEF1B2 share a conserved C-terminal GEF domain, these two GEF proteins are not redundant."]
+- Human background: [source: PMID:36576126 "The gene EEF1D encodes the eEF1Bδ subunit of the eEF1B complex."]
+  [source: PMID:8334168 "The human EF-1 delta sequence shows a strong conservation in its C-terminal domain."]
+  [source: PMID:42230146 "Although EEF1D and EEF1B2 share a conserved C-terminal GEF domain, these two GEF proteins are not redundant."]
 
 ### Expression
 - Bgee: same 29 entities as eef1da, high scores throughout; slightly higher than eef1da in

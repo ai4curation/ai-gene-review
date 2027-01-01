@@ -12,9 +12,7 @@ and ACCEPTed. There are no IBA or PANTHER/PTN rows to audit.
 The three current claims are coherent and mutually reinforcing: ATP binding
 (GO:0005524) and ATP hydrolysis (GO:0016887) drive the folding process
 (GO:0006457). The KT2440-isogenic full text describes the molecular coupling
-directly [PMID:33668424, "ATP binding and hydrolysis by DnaK NBD allosterically
-controls the binding of SBD to its substrates—short hydrophobic peptide segments
-that would normally be buried in the folded structure."]
+directly [source: PMID:33668424 "ATP binding and hydrolysis by DnaK NBD allosterically controls the binding of SBD to its substrates—short hydrophobic peptide segments that would normally be buried in the folded structure."]
 
 ## GO:0051082 replacement
 
@@ -32,13 +30,7 @@ full-text P. putida study and describes repeated ATP-dependent binding and
 release by DnaK, while its experiments address the C-terminal tail, GraT
 phenotypes and competitive fitness rather than purified Q88DU2 client
 refolding. Direct biochemical reconstitution is supplied by the canonical E.
-coli DnaK ortholog [PMID:7937953, "The binding and release of substrate protein
-for folding involves the following ATP hydrolysis-dependent cycle: (i) unfolded
-luciferase binds initially to DnaJ; (ii) upon interaction with
-luciferase-DnaJ, DnaK hydrolyzes its bound ATP, resulting in the formation of a
-stable luciferase-DnaK-DnaJ complex; (iii) GrpE releases ADP from DnaK; and (iv)
-ATP binding to DnaK triggers the release of substrate protein, thus completing
-the reaction cycle."]
+coli DnaK ortholog [source: PMID:7937953 "The binding and release of substrate protein for folding involves the following ATP hydrolysis-dependent cycle: (i) unfolded luciferase binds initially to DnaJ; (ii) upon interaction with luciferase-DnaJ, DnaK hydrolyzes its bound ATP, resulting in the formation of a stable luciferase-DnaK-DnaJ complex; (iii) GrpE releases ADP from DnaK; and (iv) ATP binding to DnaK triggers the release of substrate protein, thus completing the reaction cycle."]
 
 Client binding can transiently prevent aggregation, but the evidence reviewed
 here places it inside an ATP-driven foldase cycle. No Q88DU2-specific evidence

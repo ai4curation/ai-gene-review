@@ -4,8 +4,8 @@ Accession: E2QCI6 (expected accession; `just fetch-gene DROME EloC` resolved to 
 
 ## Literature journal
 
-- VCB-Cul2: [PMID:11006129 "Biochemical studies have shown that Drosophila VHL protein binds to Elongins B and C directly, and via this Elongin BC complex, associates with Cul-2 and Rbx1."]; [PMID:11006129 "Like human VHL, Drosophila VHL complex containing Cul-2, Rbx1, Elongins B and C, exhibits E3 ubiquitin ligase activity."]
-- Elongin complex and wing veins: [PMID:24204884 "Chromatin immunoprecipitation experiments indicate that Elongin C and Corto bind the vein-promoting gene rhomboid in wing imaginal discs."]
+- VCB-Cul2: [source: PMID:11006129 "Biochemical studies have shown that Drosophila VHL protein binds to Elongins B and C directly, and via this Elongin BC complex, associates with Cul-2 and Rbx1."]; [source: PMID:11006129 "Like human VHL, Drosophila VHL complex containing Cul-2, Rbx1, Elongins B and C, exhibits E3 ubiquitin ligase activity."]
+- Elongin complex and wing veins: [source: PMID:24204884 "Chromatin immunoprecipitation experiments indicate that Elongin C and Corto bind the vein-promoting gene rhomboid in wing imaginal discs."]
 - Socs36E/Cul5 JAK/STAT [PMID:23885117]; Dora TDMD ligase reported as CRL3 with EloB/C [PMID:40328417]; CrPV-1A hijacking [PMID:30308158].
 
 ## Decisions

@@ -9,15 +9,11 @@ segment long enough for a TM helix (Kyte-Doolittle, 19-residue window, threshold
 1.6; scan run in this session) and no UniProt TRANSMEM feature: it is soluble.
 
 - Hickman et al. 2005 (PMID:16186483; full text cached). Purified WspR makes
-  c-di-GMP and phosphorylation stimulates it [PMID:16186483 "We determined that
-  purified WspR catalyzed the formation of c-diGMP in vitro and phosphorylation
-  stimulated this activity."]. A wspF mutant (constitutively active Wsp pathway)
+  c-di-GMP and phosphorylation stimulates it [source: PMID:16186483 "We determined that purified WspR catalyzed the formation of c-diGMP in vitro and phosphorylation stimulated this activity."]. A wspF mutant (constitutively active Wsp pathway)
   has more c-di-GMP and more biofilm, WspR-dependently.
 - De et al. 2008 (PMID:18366254; abstract cached). Crystal structure of WspR bound
   to c-di-GMP at the inhibitory site; active dimer, tetramer and product-inhibited
-  dimer [PMID:18366254 "By switching from an active to a product-inhibited dimer via
-  a tetrameric assembly, WspR utilizes a novel mechanism for modulation of its
-  activity through oligomerization."]. Basis of the IntAct IPI GO:0042802 row.
+  dimer [source: PMID:18366254 "By switching from an active to a product-inhibited dimer via a tetrameric assembly, WspR utilizes a novel mechanism for modulation of its activity through oligomerization."]. Basis of the IntAct IPI GO:0042802 row.
 - Kulasakara et al. 2006 (PMID:16477007). Full text read on the PMC web page
   (PMC1413825) in this session; the cached copy is abstract-only. DGC activity was
   measured as c-di-GMP extracted from cells overexpressing each protein: "To detect
@@ -29,12 +25,9 @@ segment long enough for a TM helix (Kyte-Doolittle, 19-residue window, threshold
   the corresponding enzymatic activity in vivo".
 - D'Argenio et al. 2002 (PMID:12426335; full text cached and read). Genetics only:
   wspR insertions suppress the wrinkled, autoaggregative colonies of a wspF mutant
-  and restore motility [PMID:12426335 "Mutation of wspR completely suppressed colony
-  wrinkledness and restored swarming and swimming motility"]. No c-di-GMP or
+  and restore motility [source: PMID:12426335 "Mutation of wspR completely suppressed colony wrinkledness and restored swarming and swimming motility"]. No c-di-GMP or
   enzyme assay; the GGDEF nucleotide-cyclase link is discussed only as a hypothesis
-  [PMID:12426335 "The mechanism by which regulatory proteins with a GGDEF domain
-  exert their effect is not yet clear, but there is growing evidence that the
-  domain encodes a nucleotide cyclase"].
+  [source: PMID:12426335 "The mechanism by which regulatory proteins with a GGDEF domain exert their effect is not yet clear, but there is growing evidence that the domain encodes a nucleotide cyclase"].
 
 ## PseudoCAP IBA-seed assessment
 

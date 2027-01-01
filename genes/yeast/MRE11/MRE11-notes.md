@@ -30,7 +30,7 @@ PMID:14522986 and PMID:35501303, fetched for this review) and the UniProt record
 
 Biochemistry, with purified S. cerevisiae protein:
 - ssDNA endonuclease activity, abolished by D56N and H125N
-  [PMID:9858579 "the purified Mre11 protein was found to have single-stranded endonuclease activity"].
+  [source: PMID:9858579 "the purified Mre11 protein was found to have single-stranded endonuclease activity"].
 - 3'->5' exonuclease activity that releases mononucleotides; hairpin and 3' tail
   cleavage [PMID:11454871].
 - dsDNA endonuclease, Sae2-stimulated within MRX, which preferentially cleaves the

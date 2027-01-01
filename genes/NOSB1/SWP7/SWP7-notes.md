@@ -25,30 +25,25 @@ the figures of PMID:25605761 itself.
 ## What the protein is
 
 287 aa precursor with a 19-residue signal peptide and a mature chain 20-287
-[file:NOSB1/SWP7/SWP7-uniprot.txt "FT   SIGNAL          1..19"], consistent with
+[source: file:NOSB1/SWP7/SWP7-uniprot.txt "SIGNAL 1..19"], consistent with
 secretion into the developing spore wall. It is the founding member of its own
 family (Pfam PF29448 / InterPro IPR062164, "SWP7") with no catalytic domain and
 no recognizable enzyme signature, and UniProt places it in the SWP7 family only
-by similarity [file:NOSB1/SWP7/SWP7-uniprot.txt "CC   -!- SIMILARITY: Belongs to
-the SWP7 family. {ECO:0000305}."]. Protein-level evidence (`PE 1`). The entry
+by similarity [source: file:NOSB1/SWP7/SWP7-uniprot.txt "SIMILARITY: Belongs to the SWP7 family. {ECO:0000305}."]. Protein-level evidence (`PE 1`). The entry
 also flags a frameshift in the original EMBL submission ABV48895.1, which is why
 the sequence is at version 2.
 
 Nosema bombycis is the microsporidian agent of pebrine in the silkworm. The
 mature spore is wrapped in a two-layered wall — "a thick spore wall composed of a
 glycoprotein-rich outer layer or exospore and a chitin-rich inner layer or
-endospore" [PMID:18563739 "protected by a thick spore wall composed of a
-glycoprotein-rich outer layer or exospore and a chitin-rich inner layer or
-endospore"] — plus the polar tube, the extrusion apparatus the parasite fires
+endospore" [source: PMID:18563739 "protected by a thick spore wall composed of a glycoprotein-rich outer layer or exospore and a chitin-rich inner layer or endospore"] — plus the polar tube, the extrusion apparatus the parasite fires
 through the host plasma membrane. "Spore wall and polar tube are the major
 apparatuses for mature spores adhering and infecting to the host cells"
-[PMID:29522765 "Spore wall and polar tube are the major apparatuses for mature
-spores adhering and infecting to the host cells"].
+[source: PMID:29522765 "Spore wall and polar tube are the major apparatuses for mature spores adhering and infecting to the host cells"].
 
 SWP7 was first picked up as "HSWP7", one of the 14 hypothetical spore wall
 proteins recovered from the N. bombycis spore-wall proteome by MALDI-TOF MS and
-LC-MS/MS [PMID:18563739 "14 hypothetical spore wall proteins (HSWPs) or peptides
-were obtained in total"]; UniProt records that reference for
+LC-MS/MS [source: PMID:18563739 "14 hypothetical spore wall proteins (HSWPs) or peptides were obtained in total"]; UniProt records that reference for
 "IDENTIFICATION BY MASS SPECTROMETRY, AND SUBCELLULAR LOCATION".
 
 ## Localization
@@ -57,22 +52,19 @@ PMID:25605761 is the characterization paper. Its abstract states that "SWP7 and
 SWP9 are mainly localized to the exospore and endospore of mature spores and the
 cytoplasm of sporonts, respectively", and that "Both SWP7 and SWP9 are
 specifically colocalized to the spore wall in mature spores"
-[PMID:25605761 "Both SWP7 and SWP9 are specifically colocalized to the spore
-wall in mature spores"]. Read literally, the "respectively" in the first
+[source: PMID:25605761 "Both SWP7 and SWP9 are specifically colocalized to the spore wall in mature spores"]. Read literally, the "respectively" in the first
 sentence assigns exospore+endospore to SWP7 and sporont cytoplasm to SWP9. The
 UniProt curator, who read the full text, nevertheless records cytoplasm for SWP7
 too, with a developmental note: "Localized to the cytoplasm of sporonts and
 sporoblasts and to the spore wall and polar tube of mature spores"
-[file:NOSB1/SWP7/SWP7-uniprot.txt "Note=Localized to the cytoplasm of sporonts
-and sporoblasts and to the spore wall and polar tube of mature spores."].
+[source: file:NOSB1/SWP7/SWP7-uniprot.txt "Note=Localized to the cytoplasm of sporonts and sporoblasts and to the spore wall and polar tube of mature spores."].
 
 The follow-up paper settles it independently by immunoelectron microscopy:
 "NbSWP9 was localized mainly in the developing polar tube of sporoblasts, while
 NbSWP7 was found randomly in the cytoplasm. However, both NbSWP9 and NbSWP7 were
 located in the polar tube and spore wall of N. bombycis mature spores"
-[PMID:28031263 "NbSWP7 was found randomly in the cytoplasm"],
-[PMID:28031263 "both NbSWP9 and NbSWP7 were located in the polar tube and spore
-wall of N. bombycis mature spores"]. So all three cellular-component claims in
+[source: PMID:28031263 "NbSWP7 was found randomly in the cytoplasm"],
+[source: PMID:28031263 "both NbSWP9 and NbSWP7 were located in the polar tube and spore wall of N. bombycis mature spores"]. So all three cellular-component claims in
 GOA — cytoplasm, spore wall, polar tube — are corroborated by a second paper,
 with cytoplasm being the pre-sporal staging compartment and the wall/polar tube
 the mature destinations.
@@ -90,8 +82,7 @@ sub-layer resolution the papers report cannot be captured. Filed as
 Four orthogonal assays establish the SWP7-SWP9 interaction:
 "immunoprecipitation, far-Western blotting, unreduced SDS-PAGE, and yeast
 two-hybrid data demonstrated that SWP7 interacted with SWP9"
-[PMID:25605761 "immunoprecipitation, far-Western blotting, unreduced SDS-PAGE,
-and yeast two-hybrid data demonstrated that SWP7 interacted with SWP9"]. SWP9 is
+[source: PMID:25605761 "immunoprecipitation, far-Western blotting, unreduced SDS-PAGE, and yeast two-hybrid data demonstrated that SWP7 interacted with SWP9"]. SWP9 is
 R0MLT0, the WITH/FROM entity on the IPI row.
 
 Two negative results bound what SWP7 itself can be credited with:
@@ -100,44 +91,34 @@ Two negative results bound what SWP7 itself can be credited with:
    context both proteins pull down on chitin coats, but the recombinant protein
    does not: "binding of the recombinant protein rSWP7-His to the DCSCs is
    dependent on the combination of rSWP9-glutathione S-transferase (GST) with the
-   DCSCs" [PMID:25605761 "binding of the recombinant protein rSWP7-His to the
-   DCSCs is dependent on the combination of rSWP9-glutathione S-transferase (GST)
-   with the DCSCs"]. So `GO:0008061 chitin binding` would be wrong for SWP7: its
+   DCSCs" [source: PMID:25605761 "binding of the recombinant protein rSWP7-His to the DCSCs is dependent on the combination of rSWP9-glutathione S-transferase (GST) with the DCSCs"]. So `GO:0008061 chitin binding` would be wrong for SWP7: its
    association with the chitin endospore is piggybacked on SWP9.
 2. **SWP7 does not bind the polar tube proteins.** "Coimmunoprecipitation, liquid
    chromatography-tandem mass spectrometry (LC-MS/MS), and yeast two-hybrid data
    demonstrated that NbSWP9, but not NbSWP7, interacts with NbPTP1 and NbPTP2"
-   [PMID:28031263 "demonstrated that NbSWP9, but not NbSWP7, interacts with
-   NbPTP1 and NbPTP2"]. The authors explicitly read SWP7's polar-tube residence
+   [source: PMID:28031263 "demonstrated that NbSWP9, but not NbSWP7, interacts with NbPTP1 and NbPTP2"]. The authors explicitly read SWP7's polar-tube residence
    as a consequence of being carried there by SWP9: "The reason why NbSWP7 was
    localized to the polar tube may be due to the interaction between NbSWP9 and
-   NbSWP7" [PMID:28031263 "The reason why NbSWP7 was localized to the polar tube
-   may be due to the interaction between NbSWP9 and NbSWP7"]. And on germination
+   NbSWP7" [source: PMID:28031263 "The reason why NbSWP7 was localized to the polar tube may be due to the interaction between NbSWP9 and NbSWP7"]. And on germination
    it is SWP9, "but not NbSWP7", that accumulates at the anchoring disk; only
    anti-SWP9 reduced germination.
 
 The upshot: SWP9 is the scaffold, SWP7 is the client. "A possible major function
 of SWP9 is as a scaffolding protein that supports other proteins (such as SWP7)
-that form the integrated spore wall of N. bombycis" [PMID:25605761 "A possible
-major function of SWP9 is as a scaffolding protein that supports other proteins
-(such as SWP7) that form the integrated spore wall of N. bombycis"]. The one
+that form the integrated spore wall of N. bombycis" [source: PMID:25605761 "A possible major function of SWP9 is as a scaffolding protein that supports other proteins (such as SWP7) that form the integrated spore wall of N. bombycis"]. The one
 structural statement the authors make about SWP7 itself is hedged: "SWP7 and SWP9
-may have important structural capacities" [PMID:25605761 "SWP7 and SWP9 may have
-important structural capacities"].
+may have important structural capacities" [source: PMID:25605761 "SWP7 and SWP9 may have important structural capacities"].
 
 ## Adhesion to the host cell
 
 The functional result for SWP7 is antibody blocking: "rSWP9-GST, anti-SWP9, and
 anti-SWP7 antibodies decreased spore adhesion and infection of the host cell"
-[PMID:25605761 "anti-SWP9, and anti-SWP7 antibodies decreased spore adhesion and
-infection of the host cell"], and the authors' own conclusion is that the two
+[source: PMID:25605761 "anti-SWP9, and anti-SWP7 antibodies decreased spore adhesion and infection of the host cell"], and the authors' own conclusion is that the two
 proteins "play significant roles in modulating host cell adherence and infection
-in vitro" [PMID:25605761 "play significant roles in modulating host cell
-adherence and infection in vitro"]. UniProt curates this as
+in vitro" [source: PMID:25605761 "play significant roles in modulating host cell adherence and infection in vitro"]. UniProt curates this as
 "Involved in adherence of spores to the host cell surface and in infection
 efficiency" with `ECO:0000269|PubMed:25605761`
-[file:NOSB1/SWP7/SWP7-uniprot.txt "CC   -!- FUNCTION: Involved in adherence of
-spores to the host cell surface and" ], and the entry carries KW-0130 Cell
+[source: file:NOSB1/SWP7/SWP7-uniprot.txt "FUNCTION: Involved in adherence of spores to the host cell surface and"], and the entry carries KW-0130 Cell
 adhesion.
 
 This is the right shape of evidence for `GO:0075004 adhesion of symbiont spore to

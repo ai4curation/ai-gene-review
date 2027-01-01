@@ -23,31 +23,24 @@ ProtNLM2 output was not consulted.
   (APS1) is itself an experimental donor. PAINT propagated no AP-1-specific term (such as AP-1 adaptor complex)
   from the root, which is correct because the root covers sigma1/2/3/4 and COPI zeta.
 - The ISS localization rows come from S. pombe Q9P7N2, which is in the same subfamily. The Golgi, endosome and
-  CCV localizations in pombe come from the AP-1 subunit study [PMID:19624755 "the deletion of any subunit
-  generally caused the disassociation of the heterotetrameric complex from endosomes"]. The nucleus and
+  CCV localizations in pombe come from the AP-1 subunit study [source: PMID:19624755 "the deletion of any subunit generally caused the disassociation of the heterotetrameric complex from endosomes"]. The nucleus and
   cytoplasm localizations come only from the genome-wide ORFeome GFP screen (PMID:16823372). I therefore
   marked nucleus as over-annotated.
 
 ### What is experimental in S. cerevisiae
-- AP-1 subunit composition, including Aps1, by co-IP; only AP-1 binds clathrin [PMID:10564262 "As assessed by in
-  vitro binding assays and coimmunoprecipitation, only AP-1 interacts with clathrin."]. Abstract only.
+- AP-1 subunit composition, including Aps1, by co-IP; only AP-1 binds clathrin [source: PMID:10564262 "As assessed by in vitro binding assays and coimmunoprecipitation, only AP-1 interacts with clathrin."]. Abstract only.
 - Aps1 co-fractionates with CCVs. aps1 deletion has no phenotype alone, but it worsens chc1-ts growth and
-  alpha-factor maturation [PMID:8157009 "These results comprise evidence that Aps1p is involved in a subset of
-  clathrin functions at the Golgi apparatus."].
-- Aps1 is shared by AP-1 and AP-1R [PMID:26658609 "The two forms of AP-1 share the same large (Apl2 and Apl4)
-  and small (Aps1) subunits but incorporate different medium subunits (Apm1 or Apm2)."]. The aps1 deletion
-  raises surface levels of the Snc1 reporter GSS [PMID:26658609 "Loss of APM2, APL4, and APS1 led to a slight but
-  significant increase in GSS surface levels"].
-- AP-1 retains Chs3 and Tlg1 in the TGN/early endosome [PMID:11879634 "We propose that clathrin and AP-1 act to
-  recycle Chs3p and Tlg1p from the early endosome to the TGN."]. The abstract speaks of AP-1 in general, not of
+  alpha-factor maturation [source: PMID:8157009 "These results comprise evidence that Aps1p is involved in a subset of clathrin functions at the Golgi apparatus."].
+- Aps1 is shared by AP-1 and AP-1R [source: PMID:26658609 "The two forms of AP-1 share the same large (Apl2 and Apl4) and small (Aps1) subunits but incorporate different medium subunits (Apm1 or Apm2)."]. The aps1 deletion
+  raises surface levels of the Snc1 reporter GSS [source: PMID:26658609 "Loss of APM2, APL4, and APS1 led to a slight but significant increase in GSS surface levels"].
+- AP-1 retains Chs3 and Tlg1 in the TGN/early endosome [source: PMID:11879634 "We propose that clathrin and AP-1 act to recycle Chs3p and Tlg1p from the early endosome to the TGN."]. The abstract speaks of AP-1 in general, not of
   aps1 specifically.
 - AP-1 mutants fail to deliver ubiquitylated cargo to the vacuole lumen. The paper attributes this to defective
   Fab1 activation (PMID:17003107). I kept the IMP Golgi to vacuole transport row, as non-core.
 
 ### Inferred, not established for Aps1 itself
 - Dileucine-signal recognition by the gamma/sigma hemicomplex. In yeast this is stated by analogy
-  [PMID:26658609 "Because the dileucine-based motif of Chs3 binds the γ/σ subunits present in both AP-1 and
-  AP-1R"]. It has not been mutationally mapped to Aps1. Hence `contributes_to` clathrin-cargo adaptor activity.
+  [source: PMID:26658609 "Because the dileucine-based motif of Chs3 binds the γ/σ subunits present in both AP-1 and AP-1R"]. It has not been mutationally mapped to Aps1. Hence `contributes_to` clathrin-cargo adaptor activity.
 
 ### Decisions in brief
 - AP-1 adaptor complex (EXP/IDA/NAS/IEA) and CCV membrane: ACCEPT.

@@ -13,8 +13,8 @@ FAMA): SPCH drives lineage initiation/amplifying asymmetric divisions, MUTE
 drives the meristemoid-to-guard-mother-cell transition, and FAMA drives
 terminal guard cell differentiation.
 
-- [PMID:17183265 "we report the identification of a gene, SPEECHLESS (SPCH), encoding a basic helix-loop-helix (bHLH) transcription factor that is necessary and sufficient for the asymmetric divisions that establish the stomatal lineage in Arabidopsis thaliana"]
-- [PMID:17183265 "We demonstrate that SPCH and two paralogues are successively required for the initiation, proliferation and terminal differentiation of cells in the stomatal lineage."]
+- [source: PMID:17183265 "we report the identification of a gene, SPEECHLESS (SPCH), encoding a basic helix-loop-helix (bHLH) transcription factor that is necessary and sufficient for the asymmetric divisions that establish the stomatal lineage in Arabidopsis thaliana"]
+- [source: PMID:17183265 "We demonstrate that SPCH and two paralogues are successively required for the initiation, proliferation and terminal differentiation of cells in the stomatal lineage."]
 
 ## bHLH DNA-binding TF activity and heterodimerization
 
@@ -24,8 +24,8 @@ are nuclear-localized DNA-binding transcription factors. The bHLH domain
 (residues 99–150; basic motif 99–112) is required for DNA binding and target
 gene activation.
 
-- [PMID:18641265 "we identify two paralogous proteins, SCREAM (SCRM) and SCRM2, which directly interact with and specify the sequential actions of SPCH, MUTE, and FAMA"]
-- [PMID:18641265 "these nuclear-localized bHLH heterodimers most likely act as DNA binding transcription factors"]
+- [source: PMID:18641265 "we identify two paralogous proteins, SCREAM (SCRM) and SCRM2, which directly interact with and specify the sequential actions of SPCH, MUTE, and FAMA"]
+- [source: PMID:18641265 "these nuclear-localized bHLH heterodimers most likely act as DNA binding transcription factors"]
 - UniProt SUBUNIT: "Forms dimers with SCRM and SCRM2 (PubMed:18641265, PubMed:28507175)."
 - UniProt FUNCTION: "Activates transcription when in the presence of SCRM/ICE1 (PubMed:28507175). Functions as a dimer with SCRM or SCRM2 during stomatal initiation (PubMed:18641265)."
 - GOA WITH/FROM for PMID:18641265 IPI annotations: UniProtKB:Q9LPW3 and UniProtKB:Q9LSE2 (SCRM/ICE1 and SCRM2).
@@ -36,8 +36,8 @@ lineages, defects in asymmetric cell fate allocation, and misorientation of
 division planes — confirming the bHLH domain mediates SPCH's DNA-binding/
 transactivation function in vivo.
 
-- [PMID:28507175 "Our results also show that BR-dependent stomata formation and expression of some, but not all, SPCH target genes require the integrity of the bHLH domain of SPCH."]
-- [PMID:28507175 "spch-5 leaf phenotype is dosage dependent and results from the decreased ability to initiate and amplify lineages, defects in asymmetric cell fate allocation, and misorientation of asymmetric division planes"]
+- [source: PMID:28507175 "Our results also show that BR-dependent stomata formation and expression of some, but not all, SPCH target genes require the integrity of the bHLH domain of SPCH."]
+- [source: PMID:28507175 "spch-5 leaf phenotype is dosage dependent and results from the decreased ability to initiate and amplify lineages, defects in asymmetric cell fate allocation, and misorientation of asymmetric division planes"]
 
 GO:0001216 "DNA-binding transcription activator activity" definition (QuickGO):
 "A DNA-binding transcription factor activity that activates or increases
@@ -77,9 +77,9 @@ stomatal patterning. SPCH is also phosphorylated by BIN2/ASK7 (GSK3-like;
 inhibitory) and stabilized by CDKA;1 phosphorylation at Ser186 (promotes
 stomatal development).
 
-- [PMID:19008449 "a unique domain in a basic helix-loop-helix (bHLH) stomatal initiating factor, SPEECHLESS, renders it a MAPK phosphorylation target in vitro and modulates its function in vivo"]
-- [PMID:19008449 "Positively acting transcription factors and negatively acting mitogen-activated protein kinase (MAPK) signaling control stomatal development in Arabidopsis"]
-- [PMID:25680231 "phosphorylation at Serine 186 is positively required for SPCH function in regulating stomatal development"]
+- [source: PMID:19008449 "a unique domain in a basic helix-loop-helix (bHLH) stomatal initiating factor, SPEECHLESS, renders it a MAPK phosphorylation target in vitro and modulates its function in vivo"]
+- [source: PMID:19008449 "Positively acting transcription factors and negatively acting mitogen-activated protein kinase (MAPK) signaling control stomatal development in Arabidopsis"]
+- [source: PMID:25680231 "phosphorylation at Serine 186 is positively required for SPCH function in regulating stomatal development"]
 - GOA WITH/FROM for PMID:25680231 IPI: UniProtKB:P24100 (CDKA;1 / CDC2).
 
 ## Osmotic stress / low humidity (environmental integration; non-core)
@@ -90,8 +90,8 @@ growth by reducing MMC number. This is environmental modulation of SPCH abundanc
 (SPCH is the developmental effector), not a dedicated stress-response function
 of SPCH itself.
 
-- [PMID:25381317 "Arabidopsis plants, in response to osmotic stress, post-transcriptionally decrease the protein level of SPEECHLESS, the transcription factor promoting MMC identity, through the action of a mitogen-activated protein kinase (MAPK) cascade"]
-- [PMID:25381317 "The growth reduction under osmotic stress was lessened by inhibition of the MAPK cascade or by a mutation that disrupted the MAPK target amino acids in SPEECHLESS"]
+- [source: PMID:25381317 "Arabidopsis plants, in response to osmotic stress, post-transcriptionally decrease the protein level of SPEECHLESS, the transcription factor promoting MMC identity, through the action of a mitogen-activated protein kinase (MAPK) cascade"]
+- [source: PMID:25381317 "The growth reduction under osmotic stress was lessened by inhibition of the MAPK cascade or by a mutation that disrupted the MAPK target amino acids in SPEECHLESS"]
 - GO:0006970 response to osmotic stress IEP PMID:25381317; GO:0047484 regulation of response to osmotic stress IMP PMID:25381317.
 
 Low relative humidity (LRH) represses SPCH transcription via RNA-directed de
@@ -100,8 +100,8 @@ of the epigenetic response; the "response to low humidity" IEP captures
 SPCH transcriptional repression under LRH, a downstream/environmental modulation
 rather than a core SPCH molecular function.
 
-- [PMID:22442411 "two genes in the stomatal development pathway, SPEECHLESS and FAMA, become de novo cytosine methylated and transcriptionally repressed"]
-- [PMID:22442411 "growth under low relative humidity (LRH) induced additional methylation in two stomatal development gene loci, SPCH and FAMA"]
+- [source: PMID:22442411 "two genes in the stomatal development pathway, SPEECHLESS and FAMA, become de novo cytosine methylated and transcriptionally repressed"]
+- [source: PMID:22442411 "growth under low relative humidity (LRH) induced additional methylation in two stomatal development gene loci, SPCH and FAMA"]
 - GO:0090547 response to low humidity IEP PMID:22442411.
 
 ## Protein binding (GO:0005515) annotations — IPI

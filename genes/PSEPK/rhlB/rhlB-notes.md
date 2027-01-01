@@ -5,8 +5,7 @@
 RhlB is curated for its ATP-dependent RNA-helicase role in RNA catabolism and
 as a candidate helicase of the RNase E-centered degradosome. Full-text
 biochemical work shows that RhlB and PNPase can form a
-ribonucleolytically active complex [PMID:16275923 "PNPase-alpha and RhlB form a
-ribonucleolytically active complex"] and that RhlB supports PNPase degradation
+ribonucleolytically active complex [source: PMID:16275923 "PNPase-alpha and RhlB form a ribonucleolytically active complex"] and that RhlB supports PNPase degradation
 of structured RNA. This is strong mechanistic evidence from *E. coli* and is
 used as homologous support, not as a claim that the KT2440 complex has been
 purified.

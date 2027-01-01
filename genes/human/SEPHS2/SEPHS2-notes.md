@@ -44,7 +44,7 @@ supplying Sec for all selenoproteins.
 UniProt FT NON_STD 60 = Selenocysteine; ACT_SITE 60; KW "Selenocysteine", "Selenium".
 The catalytic residue is a Sec (U) at position 60. Thus SEPHS2's own synthesis depends
 on the selenocysteine biosynthesis pathway it feeds — an autoregulatory feature
-[PMID:8986768 "is there an autoregulatory mechanism in selenocysteine metabolism?"].
+[source: PMID:8986768 "is there an autoregulatory mechanism in selenocysteine metabolism?"].
 MUTAGEN U60->C "Does not affect the selenophosphate synthase activity"
 (ECO:0000269|PubMed:15534230), so the Cys mutant is catalytically competent — this is why
 the recombinant Sps2Cys form was used for the E. coli complementation assay.
@@ -130,12 +130,12 @@ Supersedes the curation summary above where they differ.
 
 - GO:0005515 protein binding (IPI, BioPlex PMID:33961781): now REMOVE under the protein-binding
   policy (MARK_AS_OVER_ANNOTATED is excluded for this term). The SEPHS1 interaction is real
-  [PMID:28414460 "SEPHS2 interacts with SEPSECS and SEPHS1; these interactions were confirmed by co-immunoprecipitation"].
+  [source: PMID:28414460 "SEPHS2 interacts with SEPSECS and SEPHS1; these interactions were confirmed by co-immunoprecipitation"].
 - GO:0005737 cytoplasm (IBA, IEA GO_REF:0000044, IDA PMID:28414460): all MODIFY -> GO:0005829
   cytosol, which the gene already carries (Reactome TAS); soluble enzyme, consistent action across rows.
 - All rows now carry a reason and verbatim support; ATP-binding no longer listed as a separate
   core function (it is a property of the dikinase activity).
 - Added PMID:26138980 (CRL2/KLHDC3 clearance of truncated SEPHS2)
-  [PMID:26138980 "KLHDC3, APPBP2 and KLHDC2 were used to target SEPHS2, SELV and SELK, respectively"].
+  [source: PMID:26138980 "KLHDC3, APPBP2 and KLHDC2 were used to target SEPHS2, SELV and SELK, respectively"].
 - `just paint-losses human SEPHS2`: no IRD/IKR losses.
 - No deep-research provider file; `just deep-research` cannot resolve its dependencies offline.

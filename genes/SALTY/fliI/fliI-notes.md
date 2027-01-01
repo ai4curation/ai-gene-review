@@ -7,25 +7,20 @@
 - UniProt RecName "Flagellum-specific ATP synthase", EC 7.1.2.2 (H+-transporting two-sector ATPase),
   catalytic activity by PROSITE-ProRule only. The FUNCTION text ("catalytic subunit of a protein
   translocase ... or a proton translocase involved in local circuits at the flagellum") is taken
-  verbatim from the 1991 sequence paper hypothesis [PMID:1646201 "We hypothesize that FliI is either
-  the catalytic subunit of a protein translocase for flagellum-specific export or a proton
-  translocase involved in local circuits at the flagellum."]. The proton-translocase alternative was
+  verbatim from the 1991 sequence paper hypothesis [source: PMID:1646201 "We hypothesize that FliI is either the catalytic subunit of a protein translocase for flagellum-specific export or a proton translocase involved in local circuits at the flagellum."]. The proton-translocase alternative was
   never supported. The appropriate EC for the export ATPase is 7.4.2.8 (protein-secreting ATPase).
 
 ## Biochemistry (this protein)
 - Discovered via filament-regrowth screen; fliI mutants cannot regrow filaments -> flagellum-specific
-  export [PMID:1646201 "flhA, fliH, fliI, and fliN mutants showed no or greatly reduced regrowth"].
+  export [source: PMID:1646201 "flhA, fliH, fliI, and fliN mutants showed no or greatly reduced regrowth"].
 - Walker/catalytic mutants (K188, D272, Y363) abolish flagellation; anti-F1-beta antibody
-  cross-reacts [PMID:8491729 "Site-directed mutagenesis of residues in FliI that correspond to
-  catalytically important residues in the F1 beta subunit resulted in loss of flagellation"].
+  cross-reacts [source: PMID:8491729 "Site-directed mutagenesis of residues in FliI that correspond to catalytically important residues in the F1 beta subunit resulted in loss of flagellation"].
 - Purified His-FliI: Mg2+-dependent ATPase, kcat 0.16 s-1, Km 0.3 mM; insensitive to F/V/P-type
-  ATPase inhibitors [PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or
-  P-type ATPases"].
+  ATPase inhibitors [source: PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"].
 - Oligomerises in presence of ATP to a sixfold ring (~10 nm) with positive cooperativity; phospholipids
-  enhance [PMID:12787361 "FliI ring structure has sixfold symmetry"; "oligomerization and enzyme
-  activity are coupled"].
+  enhance [source: PMID:12787361 "FliI ring structure has sixfold symmetry"] [source: PMID:12787361 "oligomerization and enzyme activity are coupled"].
 - Crystal structure (ADP form) resembles F1 alpha/beta; hexamer model on alpha3beta3gamma
-  [PMID:17202259 "despite the apparently different functions of these proteins"].
+  [source: PMID:17202259 "despite the apparently different functions of these proteins"].
 - FliJ (gamma-like coiled coil) binds centre of FliI6 ring and promotes ring formation [PMID:21278755].
 - FliH binds FliI, inhibits ATPase (negative regulator) [PMID:10998179].
 - FliH/FliI/FliJ soluble complex binds substrates and delivers to FlhA/FlhB [PMID:10712687].

@@ -5,17 +5,10 @@ rows sharing a term share a verdict. No NEW rows.
 
 ## What the gene is
 
-- Ficolin-3 (H-ficolin, Hakata antigen), serum lectin [PMID:9694814 "Purified Hakata antigen sustained lectin
-  activity, showing affinity with GalNAc, GlcNAc, D-fucose as mono/oligosaccharide, and lipopolysaccharides from
-  Salmonella typhimurium and Salmonella minnesota."]; weak on glycan arrays [PMID:20032467 "No significant binding
-  of H-ficolin to any of the 377 glycans probed could be detected, providing further evidence for its poor lectin
-  activity."].
-- Lectin pathway initiator with MASPs [PMID:11907111 "These results indicate that H-ficolin is a second ficolin
-  which is associated with MASPs and sMAP, and which activates the lectin pathway."; PMID:26133042 "Moreover,
-  recognition led to lectin complement pathway activation and enhanced fungal association with A549 cells."].
+- Ficolin-3 (H-ficolin, Hakata antigen), serum lectin [source: PMID:9694814 "Purified Hakata antigen sustained lectin activity, showing affinity with GalNAc, GlcNAc, D-fucose as mono/oligosaccharide, and lipopolysaccharides from Salmonella typhimurium and Salmonella minnesota."]; weak on glycan arrays [source: PMID:20032467 "No significant binding of H-ficolin to any of the 377 glycans probed could be detected, providing further evidence for its poor lectin activity."].
+- Lectin pathway initiator with MASPs [source: PMID:11907111 "These results indicate that H-ficolin is a second ficolin which is associated with MASPs and sMAP, and which activates the lectin pathway."] [source: PMID:26133042 "Moreover, recognition led to lectin complement pathway activation and enhanced fungal association with A549 cells."].
 - Main serum partner of MASP-3 and MAP-1 [PMID:19939495; PMID:21035894].
-- Lectin-independent anti-influenza activity [PMID:22851708 "Inhibition of IAV did not involve the
-  calcium-dependent lectin activity of H-ficolin."].
+- Lectin-independent anti-influenza activity [source: PMID:22851708 "Inhibition of IAV did not involve the calcium-dependent lectin activity of H-ficolin."].
 
 ## Sources read
 

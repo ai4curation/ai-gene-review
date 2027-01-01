@@ -12,18 +12,18 @@ are in `genes/ASPNG/cexA/cexA-notes.md`; the points below are specific to this e
   Erian et al. 2020 (FEMS Yeast Res, PMID:32990722; IGI with Y. lipolytica Cex1,
   UniProtKB:Q6C8F0), plus the EXP plasma-membrane row from Alves et al. 2023
   (PMID:37216016), which used the AlphaFold model of this accession.
-  [PMID:37216016 "The Alphafold AF-G3Y4N5-F1-model_v4 structure was used in this work."]
+  [source: PMID:37216016 "The Alphafold AF-G3Y4N5-F1-model_v4 structure was used in this work."]
 - Disruption abolishes citrate secretion and re-routes metabolism to oxalate.
-  [PMID:30553933 "The disruption of this gene completely abolishes citric acid secretion, which indicates that this protein is the main citric acid transporter in A. niger."]
-  [PMID:30553933 "In the disruption strain, the metabolism is re-routed mainly to oxalic acid, which is a known by-product during citric acid production."]
+  [source: PMID:30553933 "The disruption of this gene completely abolishes citric acid secretion, which indicates that this protein is the main citric acid transporter in A. niger."]
+  [source: PMID:30553933 "In the disruption strain, the metabolism is re-routed mainly to oxalic acid, which is a known by-product during citric acid production."]
 - Cex1 complements an A. niger export-deficient strain (abstract only; full text not cached).
-  [PMID:32990722 "Likewise, expression of YALI0D20196p complemented the ability to secrete citrate in an export-deficient strain of Aspergillus niger, confirming a citrate export function of YALI0D20196p."]
+  [source: PMID:32990722 "Likewise, expression of YALI0D20196p complemented the ability to secrete citrate in an export-deficient strain of Aspergillus niger, confirming a citrate export function of YALI0D20196p."]
 - Both cached abstracts for PMID:30553933 and PMID:32990722 are abstract-only; the
   IMP/IGI rows are accepted because the function they assert is established
   independently by full-text papers (PMID:31062025, PMID:34071072, PMID:37216016).
 - Steiger et al. describe CexA as DHA1 ("drug-H+ antiporter") family, but Alves et al.
   found transport independent of the proton motive force:
-  [PMID:37216016 "Citrate uptake was independent of the proton motive force and compatible with a facilitated diffusion mechanism."]
+  [source: PMID:37216016 "Citrate uptake was independent of the proton motive force and compatible with a facilitated diffusion mechanism."]
 
 ## UniProt free-text issue
 

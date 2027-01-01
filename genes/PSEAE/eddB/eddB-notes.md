@@ -13,8 +13,7 @@ PMID:29967090 and PMID:21705528 have full text cached.
   MnuA_DNase1-like), NCBIfam NF033681 ExeM_NucH_DNase, InterPro IPR047971
   ExeM-like, CDD cd04486 YhcR_OBF_like, PANTHER PTHR42834.
 - Operon: eddA (PA3910, PhoD-type alkaline phosphatase/phosphodiesterase) -
-  eddB [PMID:29967090 "The DNase EddB (extracellular DNA degradation protein B)
-  is downstream of a predicted alkaline phosphatase"].
+  eddB [source: PMID:29967090 "The DNase EddB (extracellular DNA degradation protein B) is downstream of a predicted alkaline phosphatase"].
 
 ## Literature
 
@@ -23,23 +22,17 @@ PMID:29967090 and PMID:21705528 have full text cached.
   DNA and utilization of DNA as a source of carbon, nitrogen and phosphate."
   Induced by phosphate limitation and by DNA; activity in culture supernatants
   needs excess Mg2+/Ca2+ for stabilisation; secretion via the Xcp type II
-  secretion system [PMID:20370819 "The primary Xcp type II secretion system but
-  not the Hxc type II secretion system is required for DNase activity and the
-  ability to use DNA as a source of nutrients."].
+  secretion system [source: PMID:20370819 "The primary Xcp type II secretion system but not the Hxc type II secretion system is required for DNase activity and the ability to use DNA as a source of nutrients."].
 - Wilton et al. 2018 (PMID:29967090, full text): supernatants of the eddB::lux
   mutant were strongly impaired in degrading Sytox-labelled DNA and pEddB
-  complementation restored it [PMID:29967090 "Bacterial supernatants from P.
-  aeruginosa lacking either the Xcp type II secretion system or PA3909 ( eddB )
-  were strongly impaired for the degradation of Sytox green-labeled
-  extracellular salmon sperm DNA, relative to the control"]. EddB degrades
+  complementation restored it [source: PMID:29967090 "Bacterial supernatants from P. aeruginosa lacking either the Xcp type II secretion system or PA3909 ( eddB ) were strongly impaired for the degradation of Sytox green-labeled extracellular salmon sperm DNA, relative to the control"]. EddB degrades
   neutrophil extracellular trap DNA and contributes to survival against NET
   killing; eDNA and NETs induce the operon. Residual activity in mutants suggests
   other secreted nucleases exist.
 - Gödeke et al. 2011 (PMID:21705528): the Shewanella oneidensis relatives ExeS
   and ExeM (ExeS is one of the other two PTN001684760 leaves) are extracellular
   endonucleases needed for eDNA degradation and DNA use as a nutrient
-  [PMID:21705528 "Mutants lacking exeS and/or exeM exhibit decreased eDNA
-  degradation"].
+  [source: PMID:21705528 "Mutants lacking exeS and/or exeM exhibit decreased eDNA degradation"].
 
 ## GO term reasoning
 

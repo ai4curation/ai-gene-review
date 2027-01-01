@@ -9,26 +9,16 @@ that day), and the UniProt record.
 
 - PutA of P. aeruginosa PAO1 is a bifunctional proline dehydrogenase (PRODH) /
   1-pyrroline-5-carboxylate dehydrogenase (P5CDH). The native enzyme was purified
-  from PAO1 and oxidises L-proline to glutamate in two steps [PMID:6819140
-  "Pro/P5C dehydrogenase oxidized L-proline in an FAD-dependent reaction to
-  L-delta 1-pyrroline-5-carboxylic acid and converted this intermediate with NAD
-  or NADP as cosubstrates to L-glutamic acid"].
+  from PAO1 and oxidises L-proline to glutamate in two steps [source: PMID:6819140 "Pro/P5C dehydrogenase oxidized L-proline in an FAD-dependent reaction to L-delta 1-pyrroline-5-carboxylic acid and converted this intermediate with NAD or NADP as cosubstrates to L-glutamic acid"].
 - Kinetics: Km 45 mM for L-proline, 0.03 mM for NAD and 0.17 mM for NADP, so NAD+
-  is the preferred cosubstrate [PMID:6819140 "Its apparent Km values were 45 mM
-  for L-proline, 0.03 mM for NAD and 0.17 mM for NADP"]. Single 119 kDa subunit,
+  is the preferred cosubstrate [source: PMID:6819140 "Its apparent Km values were 45 mM for L-proline, 0.03 mM for NAD and 0.17 mM for NADP"]. Single 119 kDa subunit,
   native dimer/tetramer.
 - Domain architecture: P. aeruginosa PutA (1060 aa) has the PRODH and P5CDH
   domains but lacks the N-terminal ribbon-helix-helix (RHH) DNA-binding domain of
-  the E. coli/Salmonella PutA [PMID:29632523 "In P. aeruginosa, PutA is 1,060
-  amino acid residue long and contains only two domains, PRODH domain and P5CDH
-  domain."]. The authors conclude [PMID:29632523 "It is unlikely that PutA
-  functions as a transcriptional repressor to regulate the expression of Put
-  system in P. aeruginosa."]. My check of the N-terminal sequence (MFKASHVLQG...)
+  the E. coli/Salmonella PutA [source: PMID:29632523 "In P. aeruginosa, PutA is 1,060 amino acid residue long and contains only two domains, PRODH domain and P5CDH domain."]. The authors conclude [source: PMID:29632523 "It is unlikely that PutA functions as a transcriptional repressor to regulate the expression of Put system in P. aeruginosa."]. My check of the N-terminal sequence (MFKASHVLQG...)
   agrees: no RHH motif precedes the Pfam PF14850 domain at residues 74-187.
 - putA is activated by the AraC/XylS regulator PruR, which binds the putA
-  promoter; glutamate releases PruR [PMID:29632523 "An AraC/XylS family protein,
-  PruR, directly bound to the upstream of -35 box in the putA promoter and
-  activated putA expression."]. PutA is required for virulence in a mouse acute
+  promoter; glutamate releases PruR [source: PMID:29632523 "An AraC/XylS family protein, PruR, directly bound to the upstream of -35 box in the putA promoter and activated putA expression."]. PutA is required for virulence in a mouse acute
   pneumonia model and for oxidative-stress tolerance (same paper).
 - Consequences for the IEA rows: GO:0003700 DNA-binding transcription factor
   activity and GO:0006355 regulation of DNA-templated transcription (InterPro2GO

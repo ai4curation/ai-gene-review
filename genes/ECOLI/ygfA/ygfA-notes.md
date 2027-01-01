@@ -12,15 +12,11 @@ record and cached abstracts (all three cited papers are abstract-only).
 - Jeanguenin et al. 2010. Deleting ygfA (5-FCL) makes E. coli accumulate
   5-CHO-THF and, on glycine as sole N source, grow poorly; both phenotypes are
   complemented by glutamate formiminotransferase genes
-  [PMID:20952389 "The deletion mutant accumulated 5-CHO-THF and, with glycine as
-  sole nitrogen source, showed a growth defect"]. 5-CHO-THF is a side product of
-  SHMT and an inhibitor of folate enzymes [PMID:20952389 "Unlike other folates, it
-  is not a one-carbon donor but a potent inhibitor of folate enzymes and must
-  therefore be metabolized."].
+  [source: PMID:20952389 "The deletion mutant accumulated 5-CHO-THF and, with glycine as sole nitrogen source, showed a growth defect"]. 5-CHO-THF is a side product of
+  SHMT and an inhibitor of folate enzymes [source: PMID:20952389 "Unlike other folates, it is not a one-carbon donor but a potent inhibitor of folate enzymes and must therefore be metabolized."].
 - Hansen, Lewis & Vulic 2008. Knockout-library screen for ofloxacin persisters;
   ygfA deletion lowered persister levels and overexpression raised tolerance
-  [PMID:18519731 "the overexpression of both genes produced increased tolerance to
-  ofloxacin"]. Indirect phenotype; proposed mechanism (folate pool depletion) is
+  [source: PMID:18519731 "the overexpression of both genes produced increased tolerance to ofloxacin"]. Indirect phenotype; proposed mechanism (folate pool depletion) is
   speculative.
 - Butland et al. 2005. Large-scale affinity purification/MS interaction network;
   source of the IPI with Ndk (P0A763) [PMID:15690043]. Bare protein binding.

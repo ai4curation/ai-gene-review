@@ -29,8 +29,7 @@ quotes validate; cite it by DOI.
 - **Postnatal, activity-dependent repurposing:** *Fezf2* expression is regulated by neuronal
   activity specifically in L5 ET cells (not IT / L2-3). It behaves as a **late-response gene** —
   its 2.7 kb promoter carries AP-1 (Fos/Jun) and EGR1 sites, c-Fos occupies the promoter, and Fos
-  activates it [DOI:10.1038/s41593-026-02515-6, "c-Fos occupies the Fezf2 promoter and that Fezf2
-  expression can be directly regulated by the IEG Fos"]. NB: this is regulation *of* Fezf2 by
+  activates it [source: DOI:10.1038/s41593-026-02515-6 "c-Fos occupies the Fezf2 promoter and that Fezf2 expression can be directly regulated by the IEG Fos"]. NB: this is regulation *of* Fezf2 by
   others — it is **not** a function of the FEZF2 protein, so it is not annotated on Fezf2 (it is
   captured in the description and the module/GO-CAM upstream of Fezf2).
 - **New function annotated:** FEZF2 sets the **number of PV+ perisomatic inhibitory synapses** onto

@@ -5,24 +5,15 @@
 OhrR is a 151-residue MarR/OhrR-family regulator. The UniProtKB entry is unreviewed (SubName
 "OhrR") and its only CC line, a cytoplasm location, is ARBA-derived, so it is not usable as
 evidence. Usable features: `FT DNA_BIND 61..84` (winged-helix recognition region) and the family
-assignment [file:PSEAE/ohrR/ohrR-uniprot.txt "PANTHER; PTHR33164:SF5; ORGANIC HYDROPEROXIDE
-RESISTANCE TRANSCRIPTIONAL REGULATOR; 1."].
+assignment [source: file:PSEAE/ohrR/ohrR-uniprot.txt "PANTHER; PTHR33164:SF5; ORGANIC HYDROPEROXIDE RESISTANCE TRANSCRIPTIONAL REGULATOR; 1."].
 
 Primary data, Atichartpongkul et al. 2010 [PMID:20139188], **abstract only** — the PubMed MCP
 returns no body text for PMC2849439:
 
-- [PMID:20139188 "ohrR encodes an organic hydroperoxide sensor and a transcriptional repressor
-  that regulates organic hydroperoxide-inducible expression of a thiol peroxidase gene, ohr, and
-  itself"].
-- [PMID:20139188 "OhrR binds directly to the operators and represses transcription of these
-  genes"] — direct binding, which is what the CollecTF site records rest on.
-- Redox switch: [PMID:20139188 "Exposure to an organic hydroperoxide leads to oxidation of OhrR
-  and to subsequent structural changes that result in the loss of the repressor's ability to bind
-  to the operators that allow expression of the target genes"].
-- Genetics: [PMID:20139188 "ohrR and ohr mutants show increased and decreased resistance to
-  organic hydroproxides, respectively, compared to a parental strain"] and [PMID:20139188 "the
-  ohrR mutant had a reduced-virulence phenotype in the Pseudomonas aeruginosa-Caenorhabditis
-  elegans pathogenicity model"].
+- [source: PMID:20139188 "ohrR encodes an organic hydroperoxide sensor and a transcriptional repressor that regulates organic hydroperoxide-inducible expression of a thiol peroxidase gene, ohr, and itself"].
+- [source: PMID:20139188 "OhrR binds directly to the operators and represses transcription of these genes"] — direct binding, which is what the CollecTF site records rest on.
+- Redox switch: [source: PMID:20139188 "Exposure to an organic hydroperoxide leads to oxidation of OhrR and to subsequent structural changes that result in the loss of the repressor's ability to bind to the operators that allow expression of the target genes"].
+- Genetics: [source: PMID:20139188 "ohrR and ohr mutants show increased and decreased resistance to organic hydroproxides, respectively, compared to a parental strain"] and [source: PMID:20139188 "the ohrR mutant had a reduced-virulence phenotype in the Pseudomonas aeruginosa-Caenorhabditis elegans pathogenicity model"].
 
 The abstract therefore states, outright, every claim annotated from this paper by PseudoCAP and
 CollecTF (operator binding, repression, redox release, mutant phenotypes). The partner thiol

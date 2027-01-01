@@ -31,17 +31,16 @@ Esf2, Dictyostelium esf2, vertebrate ABT1 and CG32706 (`interpro/panther/PTHR123
 The family is one-to-one in fly, so yeast Esf2 (P53743) is the ortholog. All IBA rows come from
 PAINT node PTN000267771. PAINT propagated RNA binding, nucleolus, SSU-processome assembly and
 the three early cleavages, but not Esf2's Dbp8 ATPase-stimulating activity
-[PMID:16772403 "show that it enhances Dbp8 ATPase activity by decreasing the K(M) for ATP"];
+[source: PMID:16772403 "show that it enhances Dbp8 ATPase activity by decreasing the K(M) for ATP"];
 I treat that omission as deliberate, and the fly protein has only part of the yeast C-terminal
 Dbp8-binding region, so no ATPase-activator term is proposed.
 
 **Changes vs previous review.**
 - The three endonucleolytic-cleavage IBA rows went from ACCEPT to KEEP_AS_NON_CORE. Esf2 is a
   processome component but not the nuclease, and the yeast paper attributes the cleavage block
-  to failed assembly [PMID:15964808 "This suggests that in the absence of proper SSU processome
-  assembly, early pre-rRNA processing is inhibited"]. Core = GO:0034462 + RNA binding + nucleolus.
+  to failed assembly [source: PMID:15964808 "This suggests that in the absence of proper SSU processome assembly, early pre-rRNA processing is inhibited"]. Core = GO:0034462 + RNA binding + nucleolus.
 - PMID:16772403 added as direct support for RNA binding
-  [PMID:16772403 "We show that Esf2 can bind to pre-rRNAs"].
+  [source: PMID:16772403 "We show that Esf2 can bind to pre-rRNAs"].
 - GO:0042742 defense response to bacterium (IMP, PMID:18245331) went from UNDECIDED to
   KEEP_AS_NON_CORE. The full text was read online at https://pmc.ncbi.nlm.nih.gov/articles/PMC2278058/
   (not cacheable locally: Europe PMC and BioC return nothing). Table 3 lists PBac line 10881

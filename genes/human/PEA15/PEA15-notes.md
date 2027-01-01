@@ -17,10 +17,10 @@ Identity: benchmark accession Q15121 is the reviewed canonical human PEA15 (isof
 Evolutionary placement: PANTHER PTHR48169:SF1 (ASTROCYTIC PHOSPHOPROTEIN PEA-15), the PEA15 orthologue clade (human, mouse Q62048, rat, hamster, orangutan). Sister subfamilies are CFLAR (SF3) and caspase-8/10 (SF7). The family review interpro/panther/PTHR48169/PTHR48169-review.yaml places Q15121 in SF1, which agrees with UniProt. The IBA for GO:1902042 comes from PTN008298780 with human (IDA) and mouse (MGI:104799) donors. Only the anti-apoptotic process was propagated at that node; ERK-regulatory terms were not, and no IBA is relied on for them. ERK function is supported here by human experimental data alone.
 
 Key evidence:
-- ERK anchoring/regulation [PMID:23575685 "PEA-15 uses a bipartite binding mode, occupying two key docking sites of ERK2"; "PEA-15 binding protects ERK2 from dephosphorylation"; "results in the failure of the PEA-15 L123K mutant to prevent ERK nuclear translocation"]. Reactome R-HSA-5675206 describes PEA15 as a cytoplasmic anchor for activated MAPKs.
-- Anti-apoptosis [PMID:10442631 "PED/PEA-15 co-precipitated with both FADD and FLICE"; "Thus, PED/PEA-15 is an endogenous protein inhibiting FAS and TNFR1-mediated apoptosis."].
+- ERK anchoring/regulation [source: PMID:23575685 "PEA-15 uses a bipartite binding mode, occupying two key docking sites of ERK2"] [source: PMID:23575685 "PEA-15 binding protects ERK2 from dephosphorylation"] [source: PMID:23575685 "results in the failure of the PEA-15 L123K mutant to prevent ERK nuclear translocation"]. Reactome R-HSA-5675206 describes PEA15 as a cytoplasmic anchor for activated MAPKs.
+- Anti-apoptosis [source: PMID:10442631 "PED/PEA-15 co-precipitated with both FADD and FLICE"] [source: PMID:10442631 "Thus, PED/PEA-15 is an endogenous protein inhibiting FAS and TNFR1-mediated apoptosis."].
 - Glucose uptake (overexpression phenotype) [PMID:9670003], kept as non-core.
-- Microtubule association is reported only as background in the mouse cDNA paper [PMID:8662970 "PEA-15, a protein kinase C substrate associated with microtubules"].
+- Microtubule association is reported only as background in the mouse cDNA paper [source: PMID:8662970 "PEA-15, a protein kinase C substrate associated with microtubules"].
 
 Changes:
 - 11 bare GO:0005515 rows handled per the protein-binding policy: ERK1/2 rows MODIFY to GO:0051019 MAP kinase binding; FADD to GO:0035877 death effector domain binding; CASP8 to GO:0089720 caspase binding; TERF2IP (BiFC screen) REMOVE.

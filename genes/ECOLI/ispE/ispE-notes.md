@@ -2,8 +2,8 @@
 
 ## Literature checked (cached abstracts; PMC full text could not be retrieved)
 
-- CDP-ME kinase: [PMID:10655484 "The recombinant protein was purified to homogeneity and was shown to phosphorylate 4-diphosphocytidyl-2C-methyl-D-erythritol in an ATP-dependent reaction."]
-- Lange and Croteau first described ychB as an isopentenyl monophosphate kinase [PMID:10570138 "Besides the preferred substrate isopentenyl monophosphate, the recombinant peppermint and E. coli kinases also phosphorylate isopentenol"]. UniProt CAUTION: "Was originally thought to be an isopentenyl monophosphate kinase." The EXP CDP-ME kinase row citing this paper is accepted on the claim (true by PMID:10655484); the paper's IP-kinase interpretation is recorded as OVERTURNED in its finding_review.
+- CDP-ME kinase: [source: PMID:10655484 "The recombinant protein was purified to homogeneity and was shown to phosphorylate 4-diphosphocytidyl-2C-methyl-D-erythritol in an ATP-dependent reaction."]
+- Lange and Croteau first described ychB as an isopentenyl monophosphate kinase [source: PMID:10570138 "Besides the preferred substrate isopentenyl monophosphate, the recombinant peppermint and E. coli kinases also phosphorylate isopentenol"]. UniProt CAUTION: "Was originally thought to be an isopentenyl monophosphate kinase." The EXP CDP-ME kinase row citing this paper is accepted on the claim (true by PMID:10655484); the paper's IP-kinase interpretation is recorded as OVERTURNED in its finding_review.
 - Lethal point mutants G239R, T240I (UniProt, from PMID:12859972).
 
 ## Decisions

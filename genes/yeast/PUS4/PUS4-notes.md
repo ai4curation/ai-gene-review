@@ -17,27 +17,14 @@
 ### Literature summary
 
 - Pus4 is the TruB-family tRNA:Psi55 synthase, the only enzyme forming Psi55, in both
-  cytoplasmic and mitochondrial tRNAs [PMID:9358157 "These results allow the formal
-  identification of the protein encoded by the yeast ORF YNL292w as the only enzyme
-  responsible for the formation of Psi55 which is almost universally conserved in
-  tRNAs."; "the same gene product is responsible for Psi55 formation in tRNAs of both
-  cellular compartments."]. Deletion has no significant growth effect [PMID:9358157
-  "which has no significant effect on the growth of yeast cells"].
+  cytoplasmic and mitochondrial tRNAs [source: PMID:9358157 "These results allow the formal identification of the protein encoded by the yeast ORF YNL292w as the only enzyme responsible for the formation of Psi55 which is almost universally conserved in tRNAs."] [source: PMID:9358157 "the same gene product is responsible for Psi55 formation in tRNAs of both cellular compartments."]. Deletion has no significant growth effect [source: PMID:9358157 "which has no significant effect on the growth of yeast cells"].
 - Pus4 also pseudouridylates a small set of mRNAs at tRNA-T-loop-like motifs
-  [PMID:25219674 "each of the 3 PUS4 dependent sites (in TEF2, MPM1, and ICL2) resided
-  in a ‘RRUUCNA’ motif"; PMID:25192136 "the mRNA targets of Pus4 and Pus7 contained
-  clear consensus sites in agreement with the known sequence requirements for these
-  enzymes to modify their canonical tRNA targets"; PMID:25353621 "Pus4p is necessary
-  for the pseudouridylation of site 239 in TEF1 mRNA"].
+  [source: PMID:25219674 "each of the 3 PUS4 dependent sites (in TEF2, MPM1, and ICL2) resided in a ‘RRUUCNA’ motif"] [source: PMID:25192136 "the mRNA targets of Pus4 and Pus7 contained clear consensus sites in agreement with the known sequence requirements for these enzymes to modify their canonical tRNA targets"] [source: PMID:25353621 "Pus4p is necessary for the pseudouridylation of site 239 in TEF1 mRNA"].
 - In vitro, Pus4 binds and modifies RNAs that differ in structure from tRNA
-  [PMID:42342388 "the Saccharomyces cerevisiae TruB ortholog Pus4 binds and modifies
-  RNAs that differ in secondary structure from its established tRNA substrates in
-  vitro."].
+  [source: PMID:42342388 "the Saccharomyces cerevisiae TruB ortholog Pus4 binds and modifies RNAs that differ in secondary structure from its established tRNA substrates in vitro."].
 - Non-catalytic roles: overexpression causes a Gcd- phenotype that does not require
-  catalytic activity [PMID:10713174 "the Gcd(-) phenotype of high-copy-number PUS4
-  (hcPUS4) did not require PUS4 enzymatic activity"]; Pus4 can form a prion, [BIG+]
-  [PMID:34545808 "the pseudouridine synthase Pus4/TruB, can act as a prion, endowing
-  yeast with greater proliferation rates at the cost of a shortened lifespan."].
+  catalytic activity [source: PMID:10713174 "the Gcd(-) phenotype of high-copy-number PUS4 (hcPUS4) did not require PUS4 enzymatic activity"]; Pus4 can form a prion, [BIG+]
+  [source: PMID:34545808 "the pseudouridine synthase Pus4/TruB, can act as a prion, endowing yeast with greater proliferation rates at the cost of a shortened lifespan."].
 
 ### SGD description check
 
@@ -69,33 +56,19 @@ tRNA, and some uridines within mRNA. The substrate and product are nucleotides i
 an RNA chain; free uracil, ribose 5-phosphate and pseudouridine 5'-phosphate are not
 involved.
 
-- [PMID:9358157 "The purified Pus4p catalyzes the formation of pseudouridine-55 in T7
-  in vitro transcripts of several yeast tRNA genes."]
-- [PMID:42342388 "The isomerization of uridine (U) to pseudouridine (Ψ) is catalyzed
-  by members of the pseudouridine synthase (Pus) family throughout all domains of
-  life."]
-- [PMID:31907295 "This RNA modification is introduced on the RNA by site-specific
-  transglycosylation of uridine (U), a process mediated by pseudouridine synthases."]
+- [source: PMID:9358157 "The purified Pus4p catalyzes the formation of pseudouridine-55 in T7 in vitro transcripts of several yeast tRNA genes."]
+- [source: PMID:42342388 "The isomerization of uridine (U) to pseudouridine (Ψ) is catalyzed by members of the pseudouridine synthase (Pus) family throughout all domains of life."]
+- [source: PMID:31907295 "This RNA modification is introduced on the RNA by site-specific transglycosylation of uridine (U), a process mediated by pseudouridine synthases."]
 
 **Is any enzyme known to make free pseudouridine 5'-phosphate from uracil + ribose
 5-phosphate?** The reaction of EC 4.2.1.70 is catalysed by pseudouridine-5'-phosphate
 glycosidase (E. coli YeiN/PsuG, Arabidopsis PUMY), and the characterized enzymes run
 it in the degradative direction:
 
-- [PMID:18591240 "catalyzes the conversion of pseudouridine 5'-phosphate to uracil and
-  ribose 5-phosphate in a divalent cation-dependent manner."; "Though this reaction is
-  easily reversible, the association of YeiN with pseudouridine kinase indicates that
-  it serves physiologically to metabolize pseudouridine 5'-phosphate rather than to form
-  it."]
-- [PMID:31907295 "pseudouridine is catabolized in the peroxisome by (1) a
-  pseudouridine kinase (PUKI) from the PfkB family that generates 5'-pseudouridine
-  monophosphate (5'-ΨMP) and (2) a ΨMP glycosylase (PUMY) that hydrolyzes ΨMP to
-  uracil and ribose-5-phosphate."]
-- [PMID:23066817 "In this pathway, Ψ is first converted to Ψ 5'-monophosphate (ΨMP) by
-  Ψ kinase and then ΨMP is degraded by ΨMP glycosidase to uracil and ribose
-  5-phosphate."]
-- The fungal distribution is patchy [PMID:31907295 "some fungi and most animals (except
-  mammals) possess a PUMY-PUKI fusion protein, likely in mitochondria."].
+- [source: PMID:18591240 "catalyzes the conversion of pseudouridine 5'-phosphate to uracil and ribose 5-phosphate in a divalent cation-dependent manner."] [source: PMID:18591240 "Though this reaction is easily reversible, the association of YeiN with pseudouridine kinase indicates that it serves physiologically to metabolize pseudouridine 5'-phosphate rather than to form it."]
+- [source: PMID:31907295 "pseudouridine is catabolized in the peroxisome by (1) a pseudouridine kinase (PUKI) from the PfkB family that generates 5'-pseudouridine monophosphate (5'-ΨMP) and (2) a ΨMP glycosylase (PUMY) that hydrolyzes ΨMP to uracil and ribose-5-phosphate."]
+- [source: PMID:23066817 "In this pathway, Ψ is first converted to Ψ 5'-monophosphate (ΨMP) by Ψ kinase and then ΨMP is degraded by ΨMP glycosidase to uracil and ribose 5-phosphate."]
+- The fungal distribution is patchy [source: PMID:31907295 "some fungi and most animals (except mammals) possess a PUMY-PUKI fusion protein, likely in mitochondria."].
 
 **Does S. cerevisiae have a pseudouridine-5'-phosphate glycosidase?** UniProt queries
 run 2026-12-09:
@@ -151,9 +124,7 @@ that no other yeast protein can catalyse the reaction.
 - Mitochondrial tRNA pseudouridine synthesis (GO:0070902): added as a NEW IMP row and
   as a second core process. The earlier note that the nanopore papers would not change an
   annotation decision was wrong. The peer-reviewed study is now cached with full text
-  [PMID:42500817 "Out of the 24 yeast mt-tRNAs, we found that 23 were modified at position
-  55 by Pus4 (Supplementary Table S9). The exception was mt-tRNAAsp(GUC), which has a
-  guanosine at position 55 and therefore cannot be pseudouridylated."]. GO:0031119 stays
+  [source: PMID:42500817 "Out of the 24 yeast mt-tRNAs, we found that 23 were modified at position 55 by Pus4 (Supplementary Table S9). The exception was mt-tRNAAsp(GUC), which has a guanosine at position 55 and therefore cannot be pseudouridylated."]. GO:0031119 stays
   for the cytoplasmic half, since GO has no cytoplasmic-tRNA child.
 - GO_REF:0000120 GO:0009982 row (WITH/FROM includes RHEA:56644, mRNA): the MODIFY now
   lists both GO:0160148 and an NTR for mRNA pseudouridine synthase activity. Walking the

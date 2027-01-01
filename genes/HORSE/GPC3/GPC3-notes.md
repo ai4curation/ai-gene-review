@@ -11,7 +11,7 @@ This is the first review of this folder. It is part of the DONKEY40 / DONKEY40_H
 ### Identity
 
 - A0A3Q2L6D3 is an unreviewed TrEMBL entry (Ensembl ENSECAP00000034136.2, VGNC:18485 GPC3, chromosome X), 580 aa.
-- It is the canonical full-length product, not a fragment or isoform. It is the same length as human P51654 (580 aa), and the alignment has no gaps and 96.21% identity [file:HORSE/GPC3/GPC3-bioinformatics/RESULTS.md "558 of 580 paired residues are identical (96.21%)"].
+- It is the canonical full-length product, not a fragment or isoform. It is the same length as human P51654 (580 aa), and the alignment has no gaps and 96.21% identity [source: file:HORSE/GPC3/GPC3-bioinformatics/RESULTS.md "558 of 580 paired residues are identical (96.21%)"].
 - PANTHER: PTHR10822:SF4 GLYPICAN-3 for both the horse entry and human P51654.
 - Conserved features: all 18 cysteines, furin site RQYR355-358/S359, N-glycans N124/N241/N418, HS serines S495/S509, GPI omega-site N554.
 - No PANTHER FamilyReview exists for PTHR10822. `interpro/panther/PTHR10822/` holds only entries, metadata and PAINT data. The PAINT nodes behind the horse IBAs (PTN002247069 Eumetazoa, PTN002585559 Euteleostomi, PTN000850517 Bilateria) are consistent with SF4 placement, so there is no subfamily-placement disagreement.

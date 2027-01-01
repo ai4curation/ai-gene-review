@@ -13,19 +13,18 @@ retinol dehydrogenase** of the short-chain dehydrogenase/reductase (SDR) family
 - Enzyme classification EC=1.1.1.300; catalyzes all-trans-retinol + NADP(+) =
   all-trans-retinal + NADPH + H(+) (Rhea:RHEA:25033), plus the 11-cis (RHEA:54912),
   9-cis (RHEA:54916) and 13-cis (RHEA:54920) reactions
-  [file:human/RDH11/RDH11-uniprot.txt "EC=1.1.1.300"].
+  [source: file:human/RDH11/RDH11-uniprot.txt "EC=1.1.1.300"].
 - Function: "Retinol dehydrogenase with a clear preference for NADP. Displays high
   activity towards 9-cis, 11-cis and all-trans-retinol, and to a lesser extent on
-  13-cis-retinol" [file:human/RDH11/RDH11-uniprot.txt "Retinol dehydrogenase with a
-  clear preference for NADP."].
+  13-cis-retinol" [source: file:human/RDH11/RDH11-uniprot.txt "Retinol dehydrogenase with a clear preference for NADP."].
 - The physiologically dominant direction is **reduction** of retinaldehyde to retinol:
   the enzyme is "approximately 50-fold more efficient for the reduction of
   all-trans-retinal than for the oxidation of all-trans-retinol"
-  [PMID:12036956 "The enzyme is approximately 50-fold more efficient for the reduction of all-trans-retinal than for the oxidation of all-trans-retinol."]. Kinetics favor NADP(H): "with at
+  [source: PMID:12036956 "The enzyme is approximately 50-fold more efficient for the reduction of all-trans-retinal than for the oxidation of all-trans-retinol."]. Kinetics favor NADP(H): "with at
   least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH
-  as cofactors" [PMID:12036956 "with at least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH"].
+  as cofactors" [source: PMID:12036956 "with at least an 800-fold lower apparent K(m) values for NADP+ and NADPH versus NAD+ and NADH"].
 - No steroid dehydrogenase activity: "Has no dehydrogenase activity towards steroid"
-  [file:human/RDH11/RDH11-uniprot.txt "Has no dehydrogenase"].
+  [source: file:human/RDH11/RDH11-uniprot.txt "Has no dehydrogenase"].
 - NADP binding site: BINDING 48..54 /ligand="NADP(+)"; catalytic proton acceptor
   ACT_SITE 202 [file:human/RDH11/RDH11-uniprot.txt].
 
@@ -33,8 +32,8 @@ retinol dehydrogenase** of the short-chain dehydrogenase/reductase (SDR) family
 
 RDH11 belongs to a novel subfamily of four retinol dehydrogenases (RDH11-14) that
 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols
-with C(15) pro-R specificity" [PMID:12226107 "display \ndual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols \nwith C(15) pro-R specificity."]. The paper positions RDH11 in the RPE:
-"RDH11-14 fill the \ngap in our understanding of 11-cis-retinal and all-trans-retinal transformations \nin photoreceptor (RDH12) and retinal pigment epithelial cells (RDH11)"
+with C(15) pro-R specificity" [source: PMID:12226107 "display dual-substrate specificity, uniquely metabolizing all-trans- and cis-retinols with C(15) pro-R specificity."]. The paper positions RDH11 in the RPE:
+"RDH11-14 fill the gap in our understanding of 11-cis-retinal and all-trans-retinal transformations in photoreceptor (RDH12) and retinal pigment epithelial cells (RDH11)"
 [PMID:12226107].
 
 ## Aldehyde detoxification / mouse ortholog (SCALD)
@@ -42,13 +41,13 @@ with C(15) pro-R specificity" [PMID:12226107 "display \ndual-substrate specifici
 PMID:12807874 characterizes the **mouse** ortholog SCALD (short-chain aldehyde
 reductase): "SCALD appears to be the mouse ortholog of the human protein that has been
 designated variously as prostate short-chain dehydrogenase/reductase 1, retinal
-reductase 1, and retinol dehydrogenase 11" [PMID:12807874 "SCALD appears to be the mouse ortholog of the human protein that has been \ndesignated variously as prostate short-chain \ndehydrogenase/reductase 1, retinal reductase 1, and retinol dehydrogenase 11."]. Mouse SCALD reduces
+reductase 1, and retinol dehydrogenase 11" [source: PMID:12807874 "SCALD appears to be the mouse ortholog of the human protein that has been designated variously as prostate short-chain dehydrogenase/reductase 1, retinal reductase 1, and retinol dehydrogenase 11."]. Mouse SCALD reduces
 short-chain aldehydes "including nonanal and 4-hydroxy-2-nonenal" and also retinaldehydes
-[PMID:12807874 "The enzyme specifically uses NADPH to reduce a variety of short-chain aldehydes, \nincluding nonanal and 4-hydroxy-2-nonenal."]. IMPORTANT species caveat: **human** RDH11
+[source: PMID:12807874 "The enzyme specifically uses NADPH to reduce a variety of short-chain aldehydes, including nonanal and 4-hydroxy-2-nonenal."]. IMPORTANT species caveat: **human** RDH11
 is much weaker on these toxic aldehydes than mouse — UniProt CAUTION: "In contrast to
 mouse, human RDH11 exhibits little or no activity towards toxic lipid peroxidation
 products, such as nonanal or 4-hydroxy-nonenal"
-[file:human/RDH11/RDH11-uniprot.txt "In contrast to"]. So the "cellular detoxification of
+[source: file:human/RDH11/RDH11-uniprot.txt "In contrast to"]. So the "cellular detoxification of
 aldehyde" (GO:0110095) and generic "aldehyde dehydrogenase (NADP+)" annotations
 originate from the mouse ortholog and are, at best, weakly supported for the human gene.
 Note that GO:0033721 aldehyde dehydrogenase (NADP+) activity is defined as aldehyde ->
@@ -60,8 +59,8 @@ wrong-reaction over-annotation.
 
 Endoplasmic reticulum membrane; single-pass type II membrane protein (N-terminal
 signal-anchor TM 1..21, cytoplasmic catalytic domain 22..318)
-[file:human/RDH11/RDH11-uniprot.txt "Endoplasmic reticulum membrane"]. Localization to
-the ER shown experimentally [PMID:12036956 "localizes to the endoplasmic reticulum."].
+[source: file:human/RDH11/RDH11-uniprot.txt "Endoplasmic reticulum membrane"]. Localization to
+the ER shown experimentally [source: PMID:12036956 "localizes to the endoplasmic reticulum."].
 IEA (Ensembl) also assigns photoreceptor inner segment (GO:0001917) — from the mouse
 ortholog; consistent with retinal expression but not experimentally shown for the human
 protein in the cached literature.
@@ -70,17 +69,17 @@ protein in the cached literature.
 
 Selenoprotein F (SELENOF, Sep15) physically interacts with RDH11 (Y2H, FRET, co-IP,
 pull-down) and inhibits its retinaldehyde-reductase activity:
-"SELENOF interacts with RDH11 and blocks its enzyme activity to \nreduce all-trans-retinaldehyde"
-[PMID:29410696 "SELENOF interacts with RDH11 and blocks its enzyme activity to \nreduce all-trans-retinaldehyde."]. The paper restates RDH11 function:
-"RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to \nall-trans-retinol (vitamin A)"
-[PMID:29410696 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to \nall-trans-retinol (vitamin A)."]. GOA records two IPI "protein binding" annotations from
+"SELENOF interacts with RDH11 and blocks its enzyme activity to reduce all-trans-retinaldehyde"
+[source: PMID:29410696 "SELENOF interacts with RDH11 and blocks its enzyme activity to reduce all-trans-retinaldehyde."]. The paper restates RDH11 function:
+"RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to all-trans-retinol (vitamin A)"
+[source: PMID:29410696 "RDH11 is an enzyme for the reduction of all-trans-retinaldehyde to all-trans-retinol (vitamin A)."]. GOA records two IPI "protein binding" annotations from
 this paper axis (SELENOF O60613) and the BioPlex AP-MS studies (UBAC1 Q9BSL1).
 
 ## Disease
 
 Biallelic RDH11 nonsense mutations cause "Retinal dystrophy, juvenile cataracts, and
 short stature syndrome (RDJCSS)" [MIM:616108]
-[file:human/RDH11/RDH11-uniprot.txt "Retinal dystrophy, juvenile cataracts, and"];
+[source: file:human/RDH11/RDH11-uniprot.txt "Retinal dystrophy, juvenile cataracts, and"];
 originally reported by PMID:24916380 (a new syndrome with retinitis pigmentosa caused by
 nonsense mutations in RDH11).
 

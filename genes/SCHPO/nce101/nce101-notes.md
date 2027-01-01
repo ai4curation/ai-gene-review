@@ -64,15 +64,12 @@ protein; the ~30-residue post-TM segment is short and enriched in basic/charged 
   expressed in yeast; a **multicopy cDNA library** screen looked for clones whose
   overexpression modulated non-classical export of galectin-1.
 - NCE1 = "clone07"; NCE2 = "clone17":
-  [PMID:8655575 "We have named the clone07 and clone17 genes NCE1 and NCE2 (nonclassical
-  _export), respectively."]
-- NCE1 encodes a small protein: [PMID:8655575 "The NCE1 cDNA encodes a 53-amino"] (53 aa
+  [PMID:8655575; quoted from the paper, not in our copy: We have named the clone07 and clone17 genes NCE1 and NCE2 (nonclassical _export), respectively.]
+- NCE1 encodes a small protein: [PMID:8655575; quoted from the paper, not in our copy: The NCE1 cDNA encodes a 53-amino] (53 aa
   in S. cerevisiae). It was "one of four novel proteins smaller than 100 amino acids
   identified in this screen."
 - **Crucial ambiguity of function** — the paper explicitly does NOT resolve whether NCE1
-  is machinery or cargo: [PMID:8655575 "The small NCE1 gene product may be part of the
-  export machinery, or, along with the other low molecular weight proteins identified in
-  the screen, may also be a substrate for nonclassical export."]
+  is machinery or cargo: [source: file:SCHPO/nce101/nce101-deep-research-falcon.md "The small NCE1 gene product may be part of the export machinery, or, along with the other low molecular weight proteins identified in the screen, may also be a substrate for nonclassical export."] (PMID:8655575)
   This is the exact hedge preserved in the UniProt FUNCTION line.
 - The paper's **mechanistic/genetic characterization (transmembrane topology model, null
   allele, essentiality, suppression of ste6Δ) is done on NCE2, not NCE1.** NCE2 is the
@@ -80,8 +77,7 @@ protein; the ~30-residue post-TM segment is short and enriched in basic/charged 
   the overexpression phenotype.
 - The overall claim: yeast has a signal-sequence-independent ("non-classical") protein
   export pathway distinct from the classical ER/Golgi secretory route:
-  [PMID:8655575 "These findings demonstrate a new pathway for protein export that is
-  distinct from the classical secretory pathway in yeast."]
+  [source: PMID:8655575 "These findings demonstrate a new pathway for protein export that is distinct from the classical secretory pathway in yeast."]
 
 Nomenclature caution: the yeast "NCE" genes are a tangle. The well-studied
 S. cerevisiae **NCE102** (an MCC/eisosome plasma-membrane microdomain protein) descends

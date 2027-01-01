@@ -32,3 +32,7 @@ uv run python genes/PLAVS/PVX_089130/PVX_089130-bioinformatics/check_dre2.py \
 ```
 
 Europe PMC returned the recombinant Dre2 study for `(TITLE_ABS:"Plasmodium" AND (TITLE_ABS:Dre2 OR TITLE_ABS:anamorsin)) OR PVX_089130 OR A5K5K4` on 2026-12-26. Falcon and its Perplexity fallback lacked credentials. The evidence above comes from the primary papers and the deposited figure.
+
+## Alignment to the human electron donor
+
+Bargagna et al. assign electron donation in the reconstituted human NUBP1 reaction to anamorsin's first cluster site. In a three-protein alignment, Sal-1 retains the last three cysteines of that site and all four cysteines of site B. Human C237 and yeast C252 align to Sal-1 D161 in the multiple alignment and to a gap in the optimal pairwise local alignments. The methods agree that the canonical first ligand is missing, while its precise counterpart is uncertain. The recombinant Plasmodium iron measurement does not identify an electron-donating site. [Human reconstitution](https://pubmed.ncbi.nlm.nih.gov/36916754/) · [Plasmodium iron measurement](https://pubmed.ncbi.nlm.nih.gov/36990255/) · [Alignment, positions and reproducibility](PVX_089130-bioinformatics/LIGAND_SITES.md)

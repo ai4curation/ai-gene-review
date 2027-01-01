@@ -8,8 +8,7 @@
 
 ### Decisions
 
-- Sphingosine kinase activity (IDA, IBA, IEA): ACCEPT. [PMID:14722126 "Both genes functionally and
-  biochemically complement a yeast sphingosine kinase mutant"]
+- Sphingosine kinase activity (IDA, IBA, IEA): ACCEPT. [source: PMID:14722126 "Both genes functionally and biochemically complement a yeast sphingosine kinase mutant"]
 - Cytosol and plasma membrane (IDA, PMID:21321100): ACCEPT; caveat that S2-cell staining was of a
   stably expressed (metallothionein-promoter) construct. Cytoplasm (ARBA IEA) is MODIFY to cytosol.
 - Mitochondrial inner membrane (ISS from mouse Sphk2 Q9JIA7): MARK_AS_OVER_ANNOTATED. No fly

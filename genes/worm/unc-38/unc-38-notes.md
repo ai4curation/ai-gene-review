@@ -16,18 +16,14 @@
   purifications of UNC-29-tagged receptor recovered peptides from UNC-29,
   UNC-38, UNC-63, LEV-8 and LEV-1 in all four purifications, and live
   surface labeling showed UNC-38 puncta apposed to presynaptic synaptobrevin
-  and colocalizing with UNC-29 and LEV-1 [PMID:15990870, "Multiple peptides of
-  each of the levamisole receptor subunits, UNC-29, UNC-38, UNC-63, LEV-8, and
-  LEV-1"]. Richmond and Jorgensen showed that levamisole current in body-wall
+  and colocalizing with UNC-29 and LEV-1 [source: PMID:15990870 "Multiple peptides of each of the levamisole receptor subunits, UNC-29, UNC-38, UNC-63, LEV-8, and LEV-1"]. Richmond and Jorgensen showed that levamisole current in body-wall
   muscles requires both `unc-38` and `unc-29` and functions at neuromuscular
-  synapses [PMID:10461217, "The levamisole response was eliminated in both
-  mutants"].
+  synapses [source: PMID:10461217 "The levamisole response was eliminated in both mutants"].
 - The later ACR-2R work defines a second UNC-38-containing receptor in
   cholinergic motor neurons. ACR-2R is made from the non-alpha subunits ACR-2
   and ACR-3 and the alpha subunits UNC-38, UNC-63 and ACR-12; adding `acr-3` to
   ACR-2/ACR-12/UNC-38/UNC-63 plus RIC-3/UNC-50/UNC-74 produced robust
-  acetylcholine-gated currents in Xenopus oocytes [PMID:20027209, "robust
-  expression of an acetylcholine-gated ion channel was observed"].
+  acetylcholine-gated currents in Xenopus oocytes [source: PMID:20027209 "robust expression of an acetylcholine-gated ion channel was observed"].
 - The 1995/1997 ACR-2 and ACR-3 papers support UNC-38-dependent ligand-gated
   current in partial oocyte assemblies but predate the mature L-AChR and ACR-2R
   stoichiometries. I treated those rows as correct-but-general support for

@@ -16,7 +16,7 @@
    - `FT DOMAIN 315..480` (`Pfam:PF21447` `Ppx-GppA_III`): C-terminal polyP-recognition and processivity domain.
    - Lacks any signal peptide or transmembrane helices; functions in the cytosol (`GO:0005829`).
 2. **Role in the Ppk/Ppx Polyphosphate Cycle:**
-   - Together with polyphosphate kinase 1 (`ppk`, `VPARA_28600`, `A0A0H2M4T4`), exopolyphosphatase (`ppx`, `VPARA_10490`) governs intracellular inorganic polyphosphate (`polyP`) turnover by hydrolyzing `polyP` chains to orthophosphate ($\text{P}_i$) [PMID:23687963 Accumulation of inorganic polyphosphate enables stress endurance and catalytic vigour in Pseudomonas putida KT2440., "In addition to Ppk, there is another polyP-modifying enzyme: the so-called exopolyphosphatase (Ppx), that is in charge of polyP hydrolysis to Pi (Figure 1A)."].
+   - Together with polyphosphate kinase 1 (`ppk`, `VPARA_28600`, `A0A0H2M4T4`), exopolyphosphatase (`ppx`, `VPARA_10490`) governs intracellular inorganic polyphosphate (`polyP`) turnover by hydrolyzing `polyP` chains to orthophosphate ($\text{P}_i$) [source: PMID:23687963 "In addition to Ppk, there is another polyP-modifying enzyme: the so-called exopolyphosphatase (Ppx), that is in charge of polyP hydrolysis to Pi (Figure 1A)."] (Accumulation of inorganic polyphosphate enables stress endurance and catalytic vigour in Pseudomonas putida KT2440).
    - **Prospective Hypothesis on Metal-Phosphate Remobilization:** Whether Ppx-catalyzed hydrolysis of metal-chelated `polyP` granules remobilizes sequestered divalent transition metals or trivalent lanthanides ($\text{Ln}^{3+}$/REEs) in *Variovorax paradoxus* has not been experimentally tested and is noted as a prospective hypothesis.
 
 ## 3. Curation Decisions

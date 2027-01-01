@@ -12,46 +12,20 @@
 
 - MYD88 is a cytosolic TIR-domain adaptor with an N-terminal death domain (DD), an intermediate
   domain and a C-terminal TIR domain. It couples IL-1 receptor family and TLR receptors to the IRAK
-  kinases. [PMID:9430229 "MyD88 binds to both IRAK (IL-1 receptor-associated kinase) and the
-  heterocomplex (the signaling complex) of the two receptor chains and thereby mediates the
-  association of IRAK with the receptor."] [PMID:9430229 "it couples a serine/threonine protein
-  kinase to the receptor complex."]
-- General adaptor for the Toll/IL-1R family. [PMID:9734363 "our findings implicate MyD88 as a
-  general adaptor/regulator molecule for the Toll/IL-1R family of receptors for innate immunity."]
+  kinases. [source: PMID:9430229 "MyD88 binds to both IRAK (IL-1 receptor-associated kinase) and the heterocomplex (the signaling complex) of the two receptor chains and thereby mediates the association of IRAK with the receptor."] [source: PMID:9430229 "it couples a serine/threonine protein kinase to the receptor complex."]
+- General adaptor for the Toll/IL-1R family. [source: PMID:9734363 "our findings implicate MyD88 as a general adaptor/regulator molecule for the Toll/IL-1R family of receptors for innate immunity."]
 - Recruitment to TLR4 (and TLR2) needs the bridging adaptor TIRAP, which is targeted to PIP2 at the
-  plasma membrane. [PMID:16751103 "TIRAP then functions to facilitate MyD88 delivery to activated
-  TLR4 to initiate signal transduction."] [PMID:17258210 "We show that the TLR adaptor Mal is
-  critical for linking Myeloid Differentiation primary response protein 88 (MyD88) to TLR2 and
-  TLR4."]
-- DD-mediated oligomerisation builds the Myddosome with IRAK4 and IRAK1/2. [PMID:36865541 "Next, the
-  MyD88 DDs interact with IRAK4's DDs, in a stoichiometry of 6 to 8 molecules of MyD88 to 4
-  molecules of IRAK4."] [PMID:36865541 "The myddosome is a supramolecular signaling complex
-  assembled upon dimerization of IL-1Rs and most TLRs (except TLR3), and is composed of MyD88,
-  IRAK4, IRAK1 and/or IRAK2, in addition to TRAF6."] Endogenous MyD88 forms barrel-like scaffolds
-  [PMID:38961291 "within most myddosomes, MyD88 forms barrel-like structures that function as
-  scaffolds for effector protein recruitment."]
-- IRAK4 variants in the DD lose MyD88 binding [PMID:24316379 "the variant of IRAK4, R12C, as well as
-  R20W, located in the death domain of IRAK4 and regarded as a SNP, caused a loss of interaction
-  with MyD88."]
-- Endosomal TLR7/8/9: MyD88–IRF7 complex drives IFN-alpha [PMID:15361868 "The death domain of MyD88
-  interacted with an inhibitory domain of IRF7, and this interaction resulted in activation of the
-  IFN-alpha-dependent promoters."]; TLR9 phosphorylation is needed for MyD88 recruitment
-  [PMID:40980882 "Phosphorylated TLR9 is critical for interaction with its adaptor protein, MyD88,
-  and activating downstream signaling."]; TLR8 in human macrophages [PMID:33718825 "Thus the
-  TLR8/MYD88 pathway is required for viral GU-rich RNA-induced IL-1β, TNF, and IL-6 expression
-  from human macrophages"].
-- IL-1 family receptors: IL-1R, IL-18R, IL-33R all use MyD88 [PMID:36865541 "Responses to these
-  cytokines are mediated by the IL-1 receptor (IL-1R) and the closely related IL-18R and IL-33R, all
-  of which employs MyD88 as signaling adaptor, similarly to TLRs"]; IL-33-driven human/mouse T cell
-  polarisation needs MyD88 [PMID:18802081 "This polarization requires IL-1R-related molecule and
-  MyD88 but not IL-4 or STAT6."].
-- Non-TIR receptor: TACI binds MyD88 [PMID:20676093 "the cytoplasmic domain of TACI encompasses a
-  conserved motif that bound MyD88"].
-- Regulation by ubiquitin: OTUD5 [PMID:38605168 "This polyubiquitin cleavage enhances MyD88
-  oligomerization after LPS stimulation"]; USP3 [PMID:37971847 "The cytoplasmic USP3 specifically
-  removes the K63-linked polyubiquitin chains on MyD88"].
-- Human genetics: MyD88 deficiency phenocopies IRAK-4 deficiency [PMID:21057262 "The clinical
-  features of IRAK-4 and MyD88 deficiency were indistinguishable."].
+  plasma membrane. [source: PMID:16751103 "TIRAP then functions to facilitate MyD88 delivery to activated TLR4 to initiate signal transduction."] [source: PMID:17258210 "We show that the TLR adaptor Mal is critical for linking Myeloid Differentiation primary response protein 88 (MyD88) to TLR2 and TLR4."]
+- DD-mediated oligomerisation builds the Myddosome with IRAK4 and IRAK1/2. [source: PMID:36865541 "Next, the MyD88 DDs interact with IRAK4's DDs, in a stoichiometry of 6 to 8 molecules of MyD88 to 4 molecules of IRAK4."] [source: PMID:36865541 "The myddosome is a supramolecular signaling complex assembled upon dimerization of IL-1Rs and most TLRs (except TLR3), and is composed of MyD88, IRAK4, IRAK1 and/or IRAK2, in addition to TRAF6."] Endogenous MyD88 forms barrel-like scaffolds
+  [source: PMID:38961291 "within most myddosomes, MyD88 forms barrel-like structures that function as scaffolds for effector protein recruitment."]
+- IRAK4 variants in the DD lose MyD88 binding [source: PMID:24316379 "the variant of IRAK4, R12C, as well as R20W, located in the death domain of IRAK4 and regarded as a SNP, caused a loss of interaction with MyD88."]
+- Endosomal TLR7/8/9: MyD88–IRF7 complex drives IFN-alpha [source: PMID:15361868 "The death domain of MyD88 interacted with an inhibitory domain of IRF7, and this interaction resulted in activation of the IFN-alpha-dependent promoters."]; TLR9 phosphorylation is needed for MyD88 recruitment
+  [source: PMID:40980882 "Phosphorylated TLR9 is critical for interaction with its adaptor protein, MyD88, and activating downstream signaling."]; TLR8 in human macrophages [source: PMID:33718825 "Thus the TLR8/MYD88 pathway is required for viral GU-rich RNA-induced IL-1β, TNF, and IL-6 expression from human macrophages"].
+- IL-1 family receptors: IL-1R, IL-18R, IL-33R all use MyD88 [source: PMID:36865541 "Responses to these cytokines are mediated by the IL-1 receptor (IL-1R) and the closely related IL-18R and IL-33R, all of which employs MyD88 as signaling adaptor, similarly to TLRs"]; IL-33-driven human/mouse T cell
+  polarisation needs MyD88 [source: PMID:18802081 "This polarization requires IL-1R-related molecule and MyD88 but not IL-4 or STAT6."].
+- Non-TIR receptor: TACI binds MyD88 [source: PMID:20676093 "the cytoplasmic domain of TACI encompasses a conserved motif that bound MyD88"].
+- Regulation by ubiquitin: OTUD5 [source: PMID:38605168 "This polyubiquitin cleavage enhances MyD88 oligomerization after LPS stimulation"]; USP3 [source: PMID:37971847 "The cytoplasmic USP3 specifically removes the K63-linked polyubiquitin chains on MyD88"].
+- Human genetics: MyD88 deficiency phenocopies IRAK-4 deficiency [source: PMID:21057262 "The clinical features of IRAK-4 and MyD88 deficiency were indistinguishable."].
 
 ## Curation decisions and problems found
 

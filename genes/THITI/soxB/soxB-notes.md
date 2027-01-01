@@ -6,9 +6,7 @@
   `Fragment` with NON_TER at both ends. It comes from a soxB PCR amplicon of
   *T. thioparus* strain NZ (EMBL KC542803), deposited by a soil-microcosm study that
   designed soxB primers for nonfilamentous chemolithotrophic sulfur oxidisers
-  [PMID:24646185 "We have developed a molecular approach based on primer design
-  targeting the soxB functional gene of nonfilamentous chemolithotrophic SOB that
-  allows assessment of both abundance and diversity"]. That paper is an ecology study.
+  [source: PMID:24646185 "We have developed a molecular approach based on primer design targeting the soxB functional gene of nonfilamentous chemolithotrophic SOB that allows assessment of both abundance and diversity"]. That paper is an ecology study.
   It contains no biochemistry on this protein.
 - The UniProt submitter name "Sulfate thioesterase/sulfate thiohydrolase" is taken
   from the EMBL record (ECO:0000313), and so is the gene name. PANTHER places the
@@ -31,42 +29,24 @@
 ## SoxB biology (homologs)
 
 - SoxB is the Sox component that hydrolyses sulfate off the SoxY carrier cysteine.
-  It has a dimanganese site [PMID:19535341 "SoxB contains a di-manganese(II) site and
-  is proposed to catalyze the release of sulfate from a protein-bound cysteine
-  S-thiosulfonate"]. The T. thermophilus structures include complexes with the
-  substrate analogue thiosulfate and with product sulfate [PMID:19535341 "Structures
-  were also determined for SoxB in complex with the substrate analogue thiosulfate
-  and in complex with the product sulfate"].
+  It has a dimanganese site [source: PMID:19535341 "SoxB contains a di-manganese(II) site and is proposed to catalyze the release of sulfate from a protein-bound cysteine S-thiosulfonate"]. The T. thermophilus structures include complexes with the
+  substrate analogue thiosulfate and with product sulfate [source: PMID:19535341 "Structures were also determined for SoxB in complex with the substrate analogue thiosulfate and in complex with the product sulfate"].
 - The reaction is ENZYME EC 3.1.6.20, S-sulfosulfanyl-L-cysteine sulfohydrolase
   (S-sulfosulfanyl-L-cysteinyl-[SoxY protein] + H2O = S-sulfanyl-L-cysteinyl-[SoxY
   protein] + sulfate + H+; ExPASy ENZYME, checked 2026-10-28). The bond cleaved is
   the S-S bond between the sulfane and sulfone sulfur atoms. GO has no term for this
   reaction. The closest existing parent is GO:0016828 "hydrolase activity, acting on
   sulfur-sulfur bonds".
-- In *P. pantotrophus*, SoxB is required in the reconstituted system [PMID:10940005
-  "Purified SoxXA, SoxYZ, and SoxB are essential for thiosulfate or sulfite-dependent
-  cytochrome c reduction in vitro"]. It has a Tat signal peptide [PMID:10940005 "The
-  putative signal peptide contained a twin arginine motif (see Fig. 7 ) characteristic
-  of periplasmic proteins"]. It is homologous to 5'-nucleotidase [PMID:10940005 "The
-  soxB gene product predicts a protein of a molecular mass of 61,897 Da which is 20.7%
-  identical to 5′-nucleotidase of Escherichia coli"].
-- In *Allochromatium vinosum*, genetics showed SoxB is required in vivo [PMID:16995898
-  "Gene inactivation and complementation experiments proved these proteins to be
-  indispensable for thiosulphate oxidation to sulphate"]. Meyer et al. describe SoxB
+- In *P. pantotrophus*, SoxB is required in the reconstituted system [source: PMID:10940005 "Purified SoxXA, SoxYZ, and SoxB are essential for thiosulfate or sulfite-dependent cytochrome c reduction in vitro"]. It has a Tat signal peptide [source: PMID:10940005 "The putative signal peptide contained a twin arginine motif (see Fig. 7 ) characteristic of periplasmic proteins"]. It is homologous to 5'-nucleotidase [source: PMID:10940005 "The soxB gene product predicts a protein of a molecular mass of 61,897 Da which is 20.7% identical to 5′-nucleotidase of Escherichia coli"].
+- In *Allochromatium vinosum*, genetics showed SoxB is required in vivo [source: PMID:16995898 "Gene inactivation and complementation experiments proved these proteins to be indispensable for thiosulphate oxidation to sulphate"]. Meyer et al. describe SoxB
   as a component of the periplasmic complex and found soxB in *Thiobacillus*
-  [PMID:17991026 "The soxB gene encodes the SoxB component of the periplasmic
-  thiosulfate-oxidizing Sox enzyme complex"].
-- *T. thioparus* DSM 505T (= ATCC 8158T) has soxXYZAB but no soxCD [PMID:28127420
-  "Numerous Kelly-Friedrich pathway genes (soxXYZAB) were present but the remaining
-  of the conserved soxTRS-VW-XYZABCDEFGH genes being absent"]. The authors assign
-  SoxB its canonical role [PMID:28127420 "Finally soxB encodes a hydrolase that
-  removes the terminal sulfone group as sulfate"]. Without SoxCD, the sulfane sulfur
+  [source: PMID:17991026 "The soxB gene encodes the SoxB component of the periplasmic thiosulfate-oxidizing Sox enzyme complex"].
+- *T. thioparus* DSM 505T (= ATCC 8158T) has soxXYZAB but no soxCD [source: PMID:28127420 "Numerous Kelly-Friedrich pathway genes (soxXYZAB) were present but the remaining of the conserved soxTRS-VW-XYZABCDEFGH genes being absent"]. The authors assign
+  SoxB its canonical role [source: PMID:28127420 "Finally soxB encodes a hydrolase that removes the terminal sulfone group as sulfate"]. Without SoxCD, the sulfane sulfur
   is not oxidised on SoxY, as in *A. vinosum*.
 - The same paper is agnostic about whether Sox acts in *T. thioparus* at all. Batch
   cultures show tetrathionate as an intermediate, the Kelly-Trudinger signature, and
-  the authors write [PMID:28127420 "If soxXYZAB genes are being expressed then they
-  may be required as a functional part of the Kelly-Trudinger pathway. The action of
-  Sox proteins (if any)"] ... "remains poorly understood". This supports keeping all
+  the authors write [source: PMID:28127420 "If soxXYZAB genes are being expressed then they may be required as a functional part of the Kelly-Trudinger pathway. The action of Sox proteins (if any)"] ... "remains poorly understood". This supports keeping all
   process claims for U5TVQ7 at the homology level.
 
 ## Annotation decisions (summary)

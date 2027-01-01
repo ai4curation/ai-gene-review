@@ -7,20 +7,20 @@ RIOK3, SBDS and EIF6.
 
 RIOK1 joins late pre-40S particles and is required for the final step of 18S rRNA
 processing and for recycling the assembly factors NOB1 and PNO1 off the precursor
-[file:human/RIOK1/RIOK1-uniprot.txt "Involved in the final steps of cytoplasmic maturation of the 40S ribosomal subunit. Involved in processing of 18S-E pre-rRNA to the mature 18S rRNA. Required for the recycling of NOB1 and PNO1 from the late 40S precursor"],
-[PMID:22072790 "depletion of hRio1 by RNA interference affects the last step of 18S rRNA maturation and causes defects in the recycling of several"].
+[source: file:human/RIOK1/RIOK1-uniprot.txt "Involved in the final steps of cytoplasmic maturation of the 40S ribosomal subunit. Involved in processing of 18S-E pre-rRNA to the mature 18S rRNA. Required for the recycling of NOB1 and PNO1 from the late 40S precursor"],
+[source: PMID:22072790 "depletion of hRio1 by RNA interference affects the last step of 18S rRNA maturation and causes defects in the recycling of several"].
 All three human RIO proteins sit on 40S precursors
-[PMID:22072790 "both hRio1 and hRio3, like hRio2, are associated with precursors of 40S ribosomal subunits in human cells"].
+[source: PMID:22072790 "both hRio1 and hRio3, like hRio2, are associated with precursors of 40S ribosomal subunits in human cells"].
 
 ## The kinase question
 
-The family is explicitly atypical [PMID:22072790 "RIO proteins form a conserved family of atypical protein kinases."],
+The family is explicitly atypical [source: PMID:22072790 "RIO proteins form a conserved family of atypical protein kinases."],
 and the interesting part is what the catalytic activity accomplishes. UniProt records
-the ATPase reading [file:human/RIOK1/RIOK1-uniprot.txt "Despite the protein kinase domain is proposed to act predominantly as an ATPase (By similarity). The catalytic activity regulates its dynamic association with the 40S subunit (By similarity)."],
+the ATPase reading [source: file:human/RIOK1/RIOK1-uniprot.txt "Despite the protein kinase domain is proposed to act predominantly as an ATPase (By similarity). The catalytic activity regulates its dynamic association with the 40S subunit (By similarity)."],
 and the entry carries a second EC number, 3.6.1.-, alongside 2.7.11.1.
 
 So this is not a pseudokinase story — the activity is required, and the paper's title
-says so [PMID:22072790 "The kinase activity of human Rio1 is required for final steps of cytoplasmic maturation of 40S subunits."]
+says so "The kinase activity of human Rio1 is required for final steps of cytoplasmic maturation of 40S subunits." (PMID:22072790)
 — but it may not be a *kinase* story either. The only phosphotransfer demonstrated
 for RIOK1 is autophosphorylation.
 
@@ -44,10 +44,10 @@ How the kinase rows were handled, and why:
 ## The PRMT5 adaptor role
 
 A real second function, stated outright by UniProt
-[file:human/RIOK1/RIOK1-uniprot.txt "In addition to its role in ribosomal biogenesis acts as an adapter protein by recruiting NUCLEOLIN the to PRMT5 complex for its symmetrical methylation"]
+[source: file:human/RIOK1/RIOK1-uniprot.txt "In addition to its role in ribosomal biogenesis acts as an adapter protein by recruiting NUCLEOLIN the to PRMT5 complex for its symmetrical methylation"]
 (the "NUCLEOLIN the to" wording is UniProt's, quoted as found), and established by
-[PMID:21081503 "RioK1, a new interactor of protein arginine methyltransferase 5 (PRMT5), competes with pICln for binding and modulates PRMT5 complex composition and substrate specificity."],
-later given a structural basis by [PMID:34358446 "Molecular basis for substrate recruitment to the PRMT5 methylosome."].
+"RioK1, a new interactor of protein arginine methyltransferase 5 (PRMT5), competes with pICln for binding and modulates PRMT5 complex composition and substrate specificity." (PMID:21081503),
+later given a structural basis by "Molecular basis for substrate recruitment to the PRMT5 methylosome." (PMID:34358446).
 
 `GO:0034709` methylosome is `KEEP_AS_NON_CORE`: the activity here is adaptor binding,
 not catalysis, and the ribosome role is the one conserved to yeast.

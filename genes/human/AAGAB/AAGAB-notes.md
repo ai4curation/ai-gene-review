@@ -14,10 +14,9 @@ AAGAB has **18 GOA annotations and not one of them says what the protein does.**
 There is **no molecular function** beyond bare binding and **no biological process at all**.
 Meanwhile AAGAB has been the subject of a decade of focused mechanistic work and is, by the
 title of one of its own papers, "an assembly chaperone regulating AP1 and AP2 clathrin
-adaptors" [PMID:34494650, "AAGAB is an assembly chaperone regulating AP1 and AP2 clathrin
-adaptors."]. UniProt is also stale here, offering only a hedged
+adaptors" "AAGAB is an assembly chaperone regulating AP1 and AP2 clathrin adaptors." (PMID:34494650). UniProt is also stale here, offering only a hedged
 "May be involved in endocytic recycling of growth factor receptors such as EGFR" from 2012
-[file:human/AAGAB/AAGAB-uniprot.txt, "May be involved in endocytic recycling of growth factor"].
+[source: file:human/AAGAB/AAGAB-uniprot.txt "May be involved in endocytic recycling of growth factor"].
 
 This is the largest gap between literature and annotation I have hit in this campaign so far.
 
@@ -30,15 +29,11 @@ complexes**. It is not a folding chaperone — the subunits are already folded �
 - **AP-2.** AAGAB guides sequential subunit association; without it, AP2 subunits fail to
   assemble and are degraded [PMID:31353312].
 - **AP-1.** AAGAB binds and stabilises the γ and σ subunits; mutation abolishes AP1 assembly
-  [PMID:34494650, "AAGAB promotes AP1 assembly by binding and stabilizing the γ and σ subunits
-  of AP1"]. Notably it is **not** required for AP-3
-  [PMID:34494650, "However, AAGAB is not involved in the formation of other adaptor complexes,
-  including AP3."] — a specificity fact worth preserving.
+  [source: PMID:34494650 "AAGAB promotes AP1 assembly by binding and stabilizing the γ and σ subunits of AP1"]. Notably it is **not** required for AP-3
+  [source: PMID:34494650 "However, AAGAB is not involved in the formation of other adaptor complexes, including AP3."] — a specificity fact worth preserving.
 - **AP-4.** AAGAB binds and stabilises ε and σ4; knockout cells phenocopy AP-4 subunit mutants,
   accumulating ATG9A at the TGN
-  [PMID:35976721, "we report that the alpha- and gamma-adaptin-binding protein (AAGAB, also
-  known as p34) binds to and stabilizes the AP-4 ε and σ4 subunits, thus promoting complex
-  assembly."]. The same paper states the general point plainly: assembly "is not spontaneous
+  [source: PMID:35976721 "we report that the alpha- and gamma-adaptin-binding protein (AAGAB, also known as p34) binds to and stabilizes the AP-4 ε and σ4 subunits, thus promoting complex assembly."]. The same paper states the general point plainly: assembly "is not spontaneous
   but AAGAB-assisted".
 
 Architecture (PMID:36598941): an N-terminal **type I pseudoGTPase** domain (catalytically

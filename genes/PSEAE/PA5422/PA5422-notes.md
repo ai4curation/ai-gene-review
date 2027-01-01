@@ -7,8 +7,7 @@ GOA carries two PseudoCAP IMP rows on PA5422 — `GO:0008976` polyphosphate kina
 different locus, and the record settles it without needing the full text:
 
 - **The paper names the neighbour, and the neighbour is not this gene.**
-  [PMID:9734809 "The gene immediately follows the hemB gene encoding porphobilinogen synthase
-  responsible for heme synthesis."] *hemB* in PAO1 is **PA5243** (UniProt Q59643), and the gene
+  [source: PMID:9734809 "The gene immediately follows the hemB gene encoding porphobilinogen synthase responsible for heme synthesis."] *hemB* in PAO1 is **PA5243** (UniProt Q59643), and the gene
   immediately preceding it is **PA5242**, whose UniProt entry is **P0DP44, `PPK1_PSEAE`, gene
   name `ppk`, "Polyphosphate kinase", 690 residues**. The locus the paper describes is therefore
   PA5242, not PA5422 — the two differ by a transposition of the middle digits.
@@ -20,8 +19,7 @@ different locus, and the record settles it without needing the full text:
   with evidence code **EXP**, citing the same PMID:9734809. The claim is not lost by removing it
   here; it is already recorded where it belongs.
 - **The process row is wrong in a second, independent way.** The paper reports
-  [PMID:9734809 "ATP-dependent polyphosphate-synthesizing activity was drastically enhanced,
-  confirming that the protein is a PPK."] — synthesis. P0DP44 is annotated `GO:0006799`
+  [source: PMID:9734809 "ATP-dependent polyphosphate-synthesizing activity was drastically enhanced, confirming that the protein is a PPK."] — synthesis. P0DP44 is annotated `GO:0006799`
   polyphosphate *biosynthetic* process. PA5422's row is `GO:0006798` polyphosphate *catabolic*
   process, the opposite direction, which nothing in the paper supports for any gene.
 

@@ -22,16 +22,13 @@ PMID:18304323 (full text), PMID:16858726, PMID:24561554 (full text).
 ### Function
 
 - KDPG aldolase: KDPG <-> pyruvate + D-glyceraldehyde 3-phosphate. Lys133 Schiff base,
-  Glu45 general base. [PMID:11274385 "KDPG aldolase catalyzes the reversible cleavage of
-  KDPG to pyruvate and glyceraldehyde-3-phosphate."]
-- Same protein as the classic "KHG aldolase". [PMID:1624451 "The data presented here
-  provide proof that the two enzymes are identical."] KHG cleavage is S-stereoselective
+  Glu45 general base. [source: PMID:11274385 "KDPG aldolase catalyzes the reversible cleavage of KDPG to pyruvate and glyceraldehyde-3-phosphate."]
+- Same protein as the classic "KHG aldolase". [source: PMID:1624451 "The data presented here provide proof that the two enzymes are identical."] KHG cleavage is S-stereoselective
   (UniProt CC FUNCTION, PubMed:1098660, PubMed:4560498).
 - Oxaloacetate beta-decarboxylase activity in vitro (UniProt, PubMed:1339418,
   PubMed:4560498); no physiological role shown.
 - eda mutants: complete loss of KDPG aldolase and no growth on gluconate, glucuronate or
-  galacturonate. [PMID:4945194 "The inability to grow on the uronic acids was expected,
-  because the aldolase is on the sole known pathway of their metabolism."]
+  galacturonate. [source: PMID:4945194 "The inability to grow on the uronic acids was expected, because the aldolase is on the sole known pathway of their metabolism."]
 - Regulation: three promoters (GntR/P1 gluconate, KdgR/P2 hexuronates, PhoB/P4 phosphate
   starvation). [PMID:15659677]
 

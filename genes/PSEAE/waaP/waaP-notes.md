@@ -10,19 +10,19 @@ Swiss-Prot **reviewed** (WAAP_PSEAE, 268 aa), unusually richly curated — the r
 `ACTIVITY REGULATION`, `BIOPHYSICOCHEMICAL PROPERTIES`, `COFACTOR`, `DISRUPTION PHENOTYPE`,
 `DOMAIN`, `MASS SPECTROMETRY`, `PATHWAY`, `SUBUNIT` and two EC numbers.
 
-`[file:PSEAE/waaP/waaP-uniprot.txt "Kinase involved in the biosynthesis of the core oligosaccharide region of lipopolysaccharide (LPS)"]`
-`[file:PSEAE/waaP/waaP-uniprot.txt "Catalyzes the phosphorylation of heptose I (HepI), the first heptose added to the Kdo2-lipid A module"]`
+[source: file:PSEAE/waaP/waaP-uniprot.txt "Kinase involved in the biosynthesis of the core oligosaccharide region of lipopolysaccharide (LPS)"]
+[source: file:PSEAE/waaP/waaP-uniprot.txt "Catalyzes the phosphorylation of heptose I (HepI), the first heptose added to the Kdo2-lipid A module"]
 
 That reaction is `EC=2.7.1.235 {ECO:0000269|PubMed:11741974}`, and it is essential:
 the disruption phenotype is *"Lack of viability"*, with WaaP depletion producing LPS lacking
 core sugars and all core phosphates. Family: `KdkA/RfaP`, signature
-`[file:PSEAE/waaP/waaP-uniprot.txt "DR   InterPro; IPR017172; Lsacc_core_hep_kinase_RfaP."]`
+[source: file:PSEAE/waaP/waaP-uniprot.txt "InterPro; IPR017172; Lsacc_core_hep_kinase_RfaP."]
 
 ## Two activities, and only one of them is the function
 
 The same curated `FUNCTION` continues:
 
-`[file:PSEAE/waaP/waaP-uniprot.txt "Also has protein-tyrosine kinase activity: autophosphorylates on all Tyr residues; in vitro can phosphorylate poly(Glu,Tyr)"]`
+[source: file:PSEAE/waaP/waaP-uniprot.txt "Also has protein-tyrosine kinase activity: autophosphorylates on all Tyr residues; in vitro can phosphorylate poly(Glu,Tyr)"]
 
 carrying `EC=2.7.10.2`. The naming paper puts both in its title — "WaaP of Pseudomonas
 aeruginosa is a novel eukaryotic type protein-tyrosine kinase **as well as** a sugar kinase

@@ -31,12 +31,12 @@ the cached literature on human/mouse SNAP23 listed below.
 
 ### Literature (human/mouse SNAP23, same subfamily)
 
-- [PMID:8663154 "we have identified a 23-kDa protein from human B lymphocytes (termed SNAP-23) that binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"; "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."]
-- [PMID:10036234 "syntaxin 11 binds to the SNARE proteins VAMP and SNAP-23 in vitro and also exists in a complex with SNAP-23 in transfected HeLa cells and in native human B lymphocytes"]
-- [PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."]
+- [source: PMID:8663154 "we have identified a 23-kDa protein from human B lymphocytes (termed SNAP-23) that binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"] [source: PMID:8663154 "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."]
+- [source: PMID:10036234 "syntaxin 11 binds to the SNARE proteins VAMP and SNAP-23 in vitro and also exists in a complex with SNAP-23 in transfected HeLa cells and in native human B lymphocytes"]
+- [source: PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."]
 - [PMID:30811271] SNAP23 cooperates with STX11 for TLR4 transport to the plasma membrane in macrophages (UniProt O00161 FUNCTION, ECO:0000269).
-- Synaptic role: in Snap25-null chromaffin cells, [PMID:12859899 "SNAP-23 did not support a standing pool of primed vesicles"]; in Snap25-null neurons, [PMID:17728451 "SNAP-23 supported asynchronous release only, reminiscent of synaptotagmin-1 null neurons."] These are overexpression rescues; the endogenous synaptic vesicle t-SNARE is the paralog SNAP25.
-- [PMID:23395379 "KDs of SNAP-25 and SNAP-47, but not SNAP-23, impaired LTP."]
+- Synaptic role: in Snap25-null chromaffin cells, [source: PMID:12859899 "SNAP-23 did not support a standing pool of primed vesicles"]; in Snap25-null neurons, [source: PMID:17728451 "SNAP-23 supported asynchronous release only, reminiscent of synaptotagmin-1 null neurons."] These are overexpression rescues; the endogenous synaptic vesicle t-SNARE is the paralog SNAP25.
+- [source: PMID:23395379 "KDs of SNAP-25 and SNAP-47, but not SNAP-23, impaired LTP."]
 
 ### Annotation decisions (summary)
 

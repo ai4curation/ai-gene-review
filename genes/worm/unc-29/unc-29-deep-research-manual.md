@@ -17,9 +17,7 @@ its provenance.
 ## Molecular function: subunit of the levamisole-sensitive AChR (L-AChR)
 
 - Oocyte expression of UNC-29 with UNC-38 (and LEV-1) gives levamisole-induced currents
-  blocked by nAChR antagonists [PMID:9221782 "Expression in Xenopus oocytes of combinations
-  of these subunits that include the unc-38 alpha subunit results in levamisole-induced
-  currents"].
+  blocked by nAChR antagonists [source: PMID:9221782 "Expression in Xenopus oocytes of combinations of these subunits that include the unc-38 alpha subunit results in levamisole-induced currents"].
 - Full functional reconstitution requires five subunits (UNC-29, LEV-1, UNC-38, UNC-63,
   LEV-8) plus three ancillary proteins (RIC-3, UNC-50, UNC-74); "We demonstrate that 3
   alpha- and 2 non-alpha-subunits assemble into the same receptor" and "functional receptors

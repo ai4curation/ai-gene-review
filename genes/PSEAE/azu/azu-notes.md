@@ -9,21 +9,18 @@ for the physiological role of azurin.
 
 ### Literature
 
-- PMID:14758526 (Marks et al. 2004), abstract only: [PMID:14758526 "Pseudomonas aeruginosa
-  azurin binds copper so tightly that it remains bound even upon polypeptide unfolding."];
+- PMID:14758526 (Marks et al. 2004), abstract only: [source: PMID:14758526 "Pseudomonas aeruginosa azurin binds copper so tightly that it remains bound even upon polypeptide unfolding."];
   ITC and spectroscopy on WT and Met121Ala azurin and on model peptides give Cu(II), Cu(I)
-  and Zn affinities; [PMID:14758526 "Copper can be substituted with zinc without change in
-  protein structure"].
+  and Zn affinities; [source: PMID:14758526 "Copper can be substituted with zinc without change in protein structure"].
 - PMID:19299503 (Sato et al. 2009), abstract only: loop-engineering of the Cu site;
-  [PMID:19299503 "Cupredoxins function as redox shuttles and are required to be monomeric"];
+  [source: PMID:19299503 "Cupredoxins function as redox shuttles and are required to be monomeric"];
   one loop mutant forms a strand-swapped dimer in the crystal.
 - PMID:21352498 (Alagaratnam et al. 2011), abstract only: H117G variant, flash-photolysis
   reduction kinetics, crystal structure 3N2J. The abstract does not mention self-association.
 - PMID:23911566 (Panzner et al. 2013), abstract only: Ag(I) binds apo-azurin at the copper
   site, the silver adduct is redox inert.
 - PMID:31790504 (Han et al. 2019), full text: azurin is secreted by the H2-T6SS and binds the
-  TonB-dependent receptor OprC for copper uptake [PMID:31790504 "Secreted Azu acquires
-  extracellular Cu2+ and delivers its load via direct interaction with OprC"]; also found in
+  TonB-dependent receptor OprC for copper uptake [source: PMID:31790504 "Secreted Azu acquires extracellular Cu2+ and delivers its load via direct interaction with OprC"]; also found in
   cytoplasm and periplasm.
 - Vijgenboom, Busch and Canters 1997 (Microbiology 143:2853-2863, DOI
   10.1099/00221287-143-9-2853; PMID not resolvable during this session, so not cited in the

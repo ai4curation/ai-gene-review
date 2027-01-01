@@ -35,8 +35,7 @@ Five kringle domains plus a peptidase S1 domain; catalytic triad His622, Asp665,
 ## Core function
 
 Plasmin degrades fibrin. UniProt's curated FUNCTION is explicit and experimentally
-tagged: [UniProtKB:P00747 "Protease which primary function is to degrade
-fibrin, the main component of blood clots"], with `ECO:0000269` PubMed support. It also
+tagged: [source: file:human/PLG/PLG-uniprot.txt "Protease which primary function is to degrade fibrin, the main component of blood clots"], with `ECO:0000269` PubMed support. It also
 cleaves other clot components (thrombospondin-1, von Willebrand factor) and degrades ECM
 components "including collagen, fibronectin and laminin", and in vitro cleaves complement
 zymogens C1, C4 and C5. EC 3.4.21.7, "Preferential cleavage: Lys-|-Xaa > Arg-|-Xaa,
@@ -61,12 +60,7 @@ not the regulator, so the direction is reversed or the gene is wrong.
 
 1. **`GO:0051918` negative regulation of fibrinolysis, IDA, PMID:14726399, BHF-UCL.**
    The paper's subject is nicked beta2-glycoprotein I (APOH), which plasmin itself
-   generates: [PMID:14726399 "Several inhibitors of extrinsic fibrinolysis are known, but
-   a negative feedback regulator has not been yet documented. We demonstrate that nicked
-   beta(2)-GPI binds to Glu-plasminogen with K(D) of 0.37 x 10(-6) M"], and [PMID:14726399
-   "Nicked beta(2)-GPI also suppressed plasmin generation up to 70% in the presence of
-   tissue plasminogen activator, plasminogen, and fibrin. Intact beta(2)-GPI lacks these
-   properties."]. The entity that negatively regulates is nicked beta2-GPI; plasminogen
+   generates: [source: PMID:14726399 "Several inhibitors of extrinsic fibrinolysis are known, but a negative feedback regulator has not been yet documented. We demonstrate that nicked beta(2)-GPI binds to Glu-plasminogen with K(D) of 0.37 x 10(-6) M"], and [source: PMID:14726399 "Nicked beta(2)-GPI also suppressed plasmin generation up to 70% in the presence of tissue plasminogen activator, plasminogen, and fibrin. Intact beta(2)-GPI lacks these properties."]. The entity that negatively regulates is nicked beta2-GPI; plasminogen
    is its ligand and the thing suppressed.
    **The identical row is already on the right gene**: QuickGO returns exactly one
    annotation for APOH + `GO:0051918`, `APOH GO:0051918 IDA PMID:14726399`. That makes
@@ -76,9 +70,7 @@ not the regulator, so the direction is reversed or the gene is wrong.
 
 2. **`GO:0051919` positive regulation of fibrinolysis, IDA, PMID:6438154, BHF-UCL.**
    The row asserts the opposite of what the cited paper concludes. Thrombospondin-1 is the
-   regulator and it *inhibits*: [PMID:6438154 "TSP, when incubated with Plg before addition
-   to 125I-fibrin plates significantly inhibited the generation of plasmin activity by
-   tissue plasminogen activator (TPA) in a manner that was calcium dependent."], acting as
+   regulator and it *inhibits*: [source: PMID:6438154 "TSP, when incubated with Plg before addition to 125I-fibrin plates significantly inhibited the generation of plasmin activity by tissue plasminogen activator (TPA) in a manner that was calcium dependent."], acting as
    "a noncompetitive inhibitor", and the authors' conclusion is that TSP "could serve as a
    prothrombotic influence, leading to increased deposition of fibrin." THBS1 carries the
    correctly-signed row from this very paper: QuickGO returns `THBS1 GO:0051918 IDA
@@ -89,13 +81,8 @@ not the regulator, so the direction is reversed or the gene is wrong.
 
 3. **`GO:0043536` positive regulation of blood vessel endothelial cell migration, IGI,
    PMID:21106936, CAFA**, `WITH UniProtKB:P62328` (TMSB4X). The sign is inverted. In this
-   paper angiostatin is used as an *antagonist*: [PMID:21106936 "Blocking antibodies and
-   antagonists (oligomycin, IC(50) ∼1.8 μM; piceatannol, IC(50) ∼1.05 μM; and angiostatin,
-   IC(50) ∼2.9 μg/ml) of ATP synthase inhibited the Tβ4-induced increase in cell surface
-   ATP levels, as measured by luciferase assay, and the Tβ4-induced increase in HUVEC
-   migration, as measured by transwell migration assay."]. UniProt curates angiostatin as
-   antiangiogenic: [UniProtKB:P00747 "Has an antiangiogenic activity and inhibits
-   neovascularization"].
+   paper angiostatin is used as an *antagonist*: [source: PMID:21106936 "Blocking antibodies and antagonists (oligomycin, IC(50) ∼1.8 μM; piceatannol, IC(50) ∼1.05 μM; and angiostatin, IC(50) ∼2.9 μg/ml) of ATP synthase inhibited the Tβ4-induced increase in cell surface ATP levels, as measured by luciferase assay, and the Tβ4-induced increase in HUVEC migration, as measured by transwell migration assay."]. UniProt curates angiostatin as
+   antiangiogenic: [source: file:human/PLG/PLG-uniprot.txt "Has an antiangiogenic activity and inhibits neovascularization"].
    How the error arose is visible in the annotation pattern, and the pattern is a lead
    rather than the proof. TMSB4X holds `GO:0043536` by IDA (correct: Tbeta4 induces
    migration) plus three reciprocal IGI rows naming its antagonists —

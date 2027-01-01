@@ -86,11 +86,11 @@ all, and the subtype distinctions are already carried by the subunit names.
 
 ## References
 
-- PMID:25103409 — "both assemblies consist of 11 protein subunits and a single 61-nt crRNA that traverses the length of the complex"
-- PMID:23079036 — "The E. coli Cascade complex is a 405 KDa ribonucleoprotein complex assembled from crRNA and five functionally essential Cse proteins"
-- PMID:32170016 — "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f) and a single 60-nt crRNA"
-- PMID:21536913 — "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein complex that facilitates target recognition by enhancing sequence-specific hybridization between the CRISPR RNA and complementary target sequences"
-- PMID:27105119 — cited for the definition comment, not the definition: "ssDNase activity is confined to the HD-domain of Cas10"; "base-pairing between crRNA 5'-handle and target RNA 3'-flanking sequence inhibits Cas10 ssDNase to prevent self-targeting"; "crRNA-guided StCsm binding to the emerging transcript recruits Cas10 DNase to the actively transcribed phage DNA"
+- PMID:25103409 — [source: PMID:25103409 "both assemblies consist of 11 protein subunits and a single 61-nt crRNA that traverses the length of the complex"]
+- PMID:23079036 — [source: PMID:23079036 "The E. coli Cascade complex is a 405 KDa ribonucleoprotein complex assembled from crRNA and five functionally essential Cse proteins"]
+- PMID:32170016 — [source: PMID:32170016 "The Csy complex is comprised of four types of Cas proteins (Cas5f-8f) and a single 60-nt crRNA"]
+- PMID:21536913 — [source: PMID:21536913 "the Csy proteins (Csy1-4) assemble into a 350 kDa ribonucleoprotein complex that facilitates target recognition by enhancing sequence-specific hybridization between the CRISPR RNA and complementary target sequences"]
+- PMID:27105119 — cited for the definition comment, not the definition: [source: PMID:27105119 "ssDNase activity is confined to the HD-domain of Cas10"]; [source: PMID:27105119 "base-pairing between crRNA 5'-handle and target RNA 3'-flanking sequence inhibits Cas10 ssDNase to prevent self-targeting"]; [source: PMID:27105119 "crRNA-guided StCsm binding to the emerging transcript recruits Cas10 DNase to the actively transcribed phage DNA"]
 
 ## Drafted in
 

@@ -5,17 +5,17 @@ Session 2026-11-16, vision-disorder alignment campaign (dismech: RD3-Related_Ret
 ## Synthesis
 
 - RD3 is a small (195 aa) soluble four-helix-bundle protein with no catalytic activity
-  [PMID:30559291 "consisting of a four-helix bundle with a long unstructured loop between helices 1 and 2"].
+  [source: PMID:30559291 "consisting of a four-helix bundle with a long unstructured loop between helices 1 and 2"].
 - It binds the retinal membrane guanylyl cyclases RetGC1 (GUCY2D) and RetGC2 (GUCY2F)
   (mouse retina co-IP and HEK293 co-expression) [PMID:21078983].
 - Inhibitor: purified human recombinant RD3 is a high-affinity allosteric inhibitor of
-  RetGC, suppressing basal and GCAP-stimulated activity [PMID:21928830 "We find that RD3 acts as a high-affinity allosteric inhibitor of RetGC, capable of both effectively competing with GCAPs and suppressing the catalytic activity of the cyclase."].
+  RetGC, suppressing basal and GCAP-stimulated activity [source: PMID:21928830 "We find that RD3 acts as a high-affinity allosteric inhibitor of RetGC, capable of both effectively competing with GCAPs and suppressing the catalytic activity of the cyclase."].
   GO MF: GO:0030251 guanylate cyclase inhibitor activity ("Binds to and stops, prevents or
   reduces the activity of guanylate cyclase"). RD3 regulates the enzyme; it is not the enzyme.
 - Trafficking: RD3 mediates export of GC1 from the ER to Rab11 endosomal vesicles in COS-7 /
   HEK cells, and RetGC is undetectable in rd3 mouse photoreceptors [PMID:21078983];
   AAV8-Rd3 in rd3 mice moves cyclase from the ER to rod and cone outer segments
-  [PMID:23740938 "RD3 plays an essential role in the exit of guanylate cyclase from the ER"].
+  [source: PMID:23740938 "RD3 plays an essential role in the exit of guanylate cyclase from the ER"].
   No GO MF expresses "escort/chaperone of a cargo for ER exit"; recorded as the process
   GO:1903546 protein localization to photoreceptor outer segment.
 - Survival mechanism (mouse): rd3 degeneration is alleviated by deleting GCAPs, and added RD3

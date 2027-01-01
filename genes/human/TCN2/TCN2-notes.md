@@ -52,7 +52,7 @@ the ligand for its uptake receptor.
   interface."
   Verbatim: "the plasma transport, and cellular uptake uses cell surface receptors and
   three Cbl-transporting proteins, haptocorrin, intrinsic factor, and transcobalamin
-  (TC)." [note: exact substring is "plasma transport, and cellular uptake"]
+  (TC)." (note: the exact substring is "plasma transport, and cellular uptake")
 
 - **PMID:27411955** (Alam et al. 2016, Nat Commun) — Crystal structure of human holo-TC
   in complex with CD320 ectodomain. Establishes TC as the ligand captured by CD320 for

@@ -4,12 +4,10 @@
 
 SpuC is the putrescine aminotransferase of the *spu* locus. The primary characterisation is
 explicit about the amino acceptor:
-[PMID:12081945 "enzymatic measurements indicated that spuC encodes putrescine aminotransferase
-with pyruvate as the amino group receptor."] — i.e. putrescine + pyruvate → 4-aminobutanal +
+[source: PMID:12081945 "enzymatic measurements indicated that spuC encodes putrescine aminotransferase with pyruvate as the amino group receptor."] — i.e. putrescine + pyruvate → 4-aminobutanal +
 L-alanine, **EC 2.6.1.113**, which is how the Swiss-Prot entry names and numbers the protein. A
-later study calls it, in the same words, [PMID:18192388 "SpuC, the major putrescine-pyruvate
-transaminase"], and shows the pathway it serves is indispensable:
-[PMID:18192388 "Corresponding mutant strains were severely hampered in polyamine utilization."]
+later study calls it, in the same words, [source: PMID:18192388 "SpuC, the major putrescine-pyruvate transaminase"], and shows the pathway it serves is indispensable:
+[source: PMID:18192388 "Corresponding mutant strains were severely hampered in polyamine utilization."]
 
 GO has **no term for EC 2.6.1.113**. A search of GO for putrescine transaminase activities
 returns exactly one term, `GO:0033094` putrescine:2-oxoglutarate transaminase activity, which is
@@ -51,9 +49,7 @@ substrate.
 
 The record's `CC INDUCTION` line reads "By putrescine and agmatine", with evidence
 `ECO:0000269|PubMed:12081945`. That paper concludes the opposite about agmatine, in its abstract:
-[PMID:12081945 "Since the observed induction effect of agmatine was abolished in an aguA mutant
-where conversion of agmatine into putrescine was blocked, putrescine or spermidine, but not
-agmatine, serves as the inducer molecule of the spuA-spuI divergent promoters."] The agmatine
+[source: PMID:12081945 "Since the observed induction effect of agmatine was abolished in an aguA mutant where conversion of agmatine into putrescine was blocked, putrescine or spermidine, but not agmatine, serves as the inducer molecule of the spuA-spuI divergent promoters."] The agmatine
 effect is indirect, and the second real inducer is spermidine, which the line omits. Filed as
 `WRONG_STATEMENT` against UniProt at `CONFIRMED` — the statement contradicts the publication it
 itself cites, which no unread text can change. `requested_change` is `CHECK`, which
@@ -78,4 +74,4 @@ rests on PMID:12081945, the gene's own characterisation, which this review cites
 ## 2026-12-25: re-review of REMOVE actions
 
 - `GO:0004015 S-adenosyl-L-methionine:8-amino-7-oxononanoate transaminase activity` and `GO:0009102 biotin biosynthetic process` (both IBA, PTN000241343) stay REMOVE. Neither row cited the placement of the gene in the PANTHER tree; each row's summary in `spuC-phylo.yaml` is now quoted in full and answered in the reason.
-- The tree supports the paralog argument. The two bacterial BioA seeds share the branch of spuC below the node but are paralogs of it [file:PSEAE/spuC/spuC-phylo.yaml "By the tree the seeds are 2 orthologs across later duplications and 2 paralogs of spuC."], joined at a duplication node [file:PSEAE/spuC/spuC-phylo.yaml "joins spuC at PTN002448345, a duplication node after LUCA before Eubacteria"]. The eukaryotic seeds join spuC only at the root of the family.
+- The tree supports the paralog argument. The two bacterial BioA seeds share the branch of spuC below the node but are paralogs of it [source: file:PSEAE/spuC/spuC-phylo.yaml "By the tree the seeds are 2 orthologs across later duplications and 2 paralogs of spuC."], joined at a duplication node [source: file:PSEAE/spuC/spuC-phylo.yaml "joins spuC at PTN002448345, a duplication node after LUCA before Eubacteria"]. The eukaryotic seeds join spuC only at the root of the family.

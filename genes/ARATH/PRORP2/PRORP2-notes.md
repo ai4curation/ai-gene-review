@@ -29,20 +29,14 @@ its own right. ProtNLM2 output was not consulted.
 
 ### Experimentally established for PRORP2 itself (Arabidopsis)
 - RNase P activity in vitro on nuclear pre-tRNA(Asp)/(Gln), with cleavage at +1;
-  D-to-A catalytic mutants are inactive [PMID:22549728 "In the presence of PRORP2 or of
-  PRORP3, the tRNA leader sequences were clipped off"].
+  D-to-A catalytic mutants are inactive [source: PMID:22549728 "In the presence of PRORP2 or of PRORP3, the tRNA leader sequences were clipped off"].
 - Catalysis is Mg2+/Mn2+-dependent; Ca2+ and Zn2+ do not support it. Crystal structure
-  at 3.2 Å; monomer in solution [PMID:26655022 "Our biochemical studies indicate that
-  PRORP2 requires Mg(2+) for catalysis"].
-- Nuclear localisation by YFP fusion and immunodetection [PMID:20473316 "PRORP2 and
-  PRORP3, two paralogs of PRORP1, are both localized in the nucleus"].
-- Redundant with PRORP3; the double mutant is lethal [PMID:22549728 "This result shows
-  that PRORP2 and PRORP3 have redundant functions in the nucleus and that this function
-  is essential."].
+  at 3.2 Å; monomer in solution [source: PMID:26655022 "Our biochemical studies indicate that PRORP2 requires Mg(2+) for catalysis"].
+- Nuclear localisation by YFP fusion and immunodetection [source: PMID:20473316 "PRORP2 and PRORP3, two paralogs of PRORP1, are both localized in the nucleus"].
+- Redundant with PRORP3; the double mutant is lethal [source: PMID:22549728 "This result shows that PRORP2 and PRORP3 have redundant functions in the nucleus and that this function is essential."].
 - PRORP2/3 VIGS: nuclear tRNAs fall and organellar tRNAs are unaffected; snoR43 falls
   and the tRNA(Gly)-snoR43 precursor accumulates [PMID:22549728].
-- In vivo complex with TRM1A/TRM1B [PMID:37945696 "PRORP2 occurs in a complex with the
-  tRNA methyl transferases TRM1A and TRM1B in vivo"]. Not annotated, because no
+- In vivo complex with TRM1A/TRM1B [source: PMID:37945696 "PRORP2 occurs in a complex with the tRNA methyl transferases TRM1A and TRM1B in vivo"]. Not annotated, because no
   informative MF term fits.
 - E. coli complementation works but depends on growth conditions [PMID:28499021].
 

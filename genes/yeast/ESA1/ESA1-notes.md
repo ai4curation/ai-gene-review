@@ -13,15 +13,13 @@ Batch audit of the existing `ESA1-ai-review.yaml`. The review is otherwise thoro
   transcription regulation (GO:0006357) and DNA repair (GO:0006281).
 - `publications/PMID_11742990.md` (cached abstract) is about the **Set1/COMPASS**
   H3K4-methyltransferase complex and does not mention ESA1/Esa1 anywhere
-  [PMID:11742990 "The Saccharomyces cerevisiae Set1 complex includes an Ash2 homologue
-  and methylates histone 3 lysine 4"] — an unrelated methyltransferase complex, not the
+  "The Saccharomyces cerevisiae Set1 complex includes an Ash2 homologue and methylates histone 3 lysine 4" (PMID:11742990) — an unrelated methyltransferase complex, not the
   NuA4/Esa1 acetyltransferase this review is about. This is a genuine miscitation (right
   format, wrong paper), not merely a weak citation.
 - Fixed by replacing it with `PMID:9520405` ("ESA1 is a histone acetyltransferase that
   is essential for growth in yeast", Smith et al. 1998 PNAS), which is already used
   elsewhere in this review's `existing_annotations` (GO:0004402 IMP evidence line) and
-  directly supports the claim: [PMID:9520405 "we express a yeast ORF with homology to
-  MYST family members and show it possesses histone acetyltransferase activity"].
+  directly supports the claim: [source: PMID:9520405 "we express a yeast ORF with homology to MYST family members and show it possesses histone acetyltransferase activity"].
 - No other content, actions, or GO terms were changed. `PMID:31699900` (crotonylation)
   remains as the second `supported_by` entry, unchanged.
 

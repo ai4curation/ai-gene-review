@@ -10,9 +10,9 @@ carry the same IMP/IPI annotations; only Q95XH2 also carries the IBA annotations
 versus 4). Q95XH2 is the "a" isoform, the longest entry, and is used here.
 
 ## Key findings
-- ATG101 homolog [PMID:22885670 "epg-9 encodes a protein with significant homology to mammalian ATG101"].
-- Binds EPG-1/ATG-13 and forms a complex [PMID:22885670 "EPG-9 directly interacts with EPG-1/Atg13"].
-- Aggrephagy defect [PMID:22885670 "loss of function causes defective autophagic degradation of a variety of protein aggregates during C. elegans embryogenesis"].
+- ATG101 homolog [source: PMID:22885670 "epg-9 encodes a protein with significant homology to mammalian ATG101"].
+- Binds EPG-1/ATG-13 and forms a complex [source: PMID:22885670 "EPG-9 directly interacts with EPG-1/Atg13"].
+- Aggrephagy defect [source: PMID:22885670 "loss of function causes defective autophagic degradation of a variety of protein aggregates during C. elegans embryogenesis"].
 - Transcriptional regulation by MML-1/MXL-2 [PMID:27001890] and HSF-1 [PMID:27688402].
 
 ## Curation decisions

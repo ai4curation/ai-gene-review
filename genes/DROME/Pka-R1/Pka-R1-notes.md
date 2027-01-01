@@ -20,13 +20,8 @@ PANTHER PTHR11635 (cAMP-dependent protein kinase regulatory chain), subfamily SF
 
 ## Molecular function
 
-- Cloned with mammalian probes as the single fly type I regulatory subunit gene [PMID:3215511 "We have used
-  mammalian probes to clone genes encoding the catalytic (C) and type I regulatory (RI) components of the
-  cAMP-dependent protein kinase in Drosophila."]; 71% identical to mammalian RI. Multiple promoters give a
-  full-length and two N-terminally truncated products [PMID:3215511 "A single Drosophila type I regulatory
-  subunit gene is the source of at least three distinct transcripts originating from different promoters
-  and spliced to a common body that would encode a full-length analog and two amino-terminally truncated
-  variants of the mammalian RI protein."]. UniProt lists isoforms 1, 2, 3 and E.
+- Cloned with mammalian probes as the single fly type I regulatory subunit gene [source: PMID:3215511 "We have used mammalian probes to clone genes encoding the catalytic (C) and type I regulatory (RI) components of the cAMP-dependent protein kinase in Drosophila."]; 71% identical to mammalian RI. Multiple promoters give a
+  full-length and two N-terminally truncated products [source: PMID:3215511 "A single Drosophila type I regulatory subunit gene is the source of at least three distinct transcripts originating from different promoters and spliced to a common body that would encode a full-length analog and two amino-terminally truncated variants of the mammalian RI protein."]. UniProt lists isoforms 1, 2, 3 and E.
 - Domain architecture (UniProt features): N-terminal dimerization/docking region (RIIa/D-D domain, Pfam
   PF02197) with the interchain disulfides (Cys17-Cys38, by similarity), pseudophosphorylation (pseudosubstrate)
   motif 91-95, then two tandem cyclic-nucleotide-binding domains (Pfam PF00027 x2; cAMP-binding positions
@@ -35,19 +30,13 @@ PANTHER PTHR11635 (cAMP-dependent protein kinase regulatory chain), subfamily SF
   mutations in both cAMP-binding sites (G196E, G321D according to the FlyBase UAS-R* records, FBtp0001595 and
   FBal0086779); it keeps the catalytic subunit in an inactive holoenzyme. This is the indirect fly evidence that Pka-R1 binds C subunit
   and cAMP. (FlyBase record seen through web search; not cached.)
-- Loss-of-function evidence for the inhibitory activity: [PMID:9348350 "PKA activity in the absence of
-  exogenous cAMP also was significantly higher than normal in homogenates from mutant adult heads."] and
-  [PMID:14993189 "This phenotype is due to misregulation of PKA catalytic subunit activity and is suppressed
-  by reducing catalytic subunit gene dosage."].
+- Loss-of-function evidence for the inhibitory activity: [source: PMID:9348350 "PKA activity in the absence of exogenous cAMP also was significantly higher than normal in homogenates from mutant adult heads."] and
+  [source: PMID:14993189 "This phenotype is due to misregulation of PKA catalytic subunit activity and is suppressed by reducing catalytic subunit gene dosage."].
 
 ## Genuine Pka-R1 loss-of-function phenotypes
 
-- Olfactory learning [PMID:9348350 "Flies homozygous for either of two mutant alleles showed specific defects
-  in olfactory learning but not in subsequent memory decay."]; courtship memory [PMID:10858819 "PKA-RI males
-  also modify their behavior towards virgin females after prior exposure to a fertilized female, but such an
-  effect is short-lived, suggesting a defect in memory rather than learning."].
-- Oocyte patterning [PMID:14993189 "Mutations in PKA-R1 cause premature and ectopic accumulation of Oskar
-  protein throughout the oocyte."]. Not in GOA.
+- Olfactory learning [source: PMID:9348350 "Flies homozygous for either of two mutant alleles showed specific defects in olfactory learning but not in subsequent memory decay."]; courtship memory [source: PMID:10858819 "PKA-RI males also modify their behavior towards virgin females after prior exposure to a fertilized female, but such an effect is short-lived, suggesting a defect in memory rather than learning."].
+- Oocyte patterning [source: PMID:14993189 "Mutations in PKA-R1 cause premature and ectopic accumulation of Oskar protein throughout the oocyte."]. Not in GOA.
 - FMRFa neuron specification marker changes (HMP, PMID:26092715) and sperm individualization (IMP,
   PMID:31391193, abstract-only).
 
@@ -61,19 +50,14 @@ it to block PKA catalytic activity; they report what PKA-C (Pka-C1) does, not wh
   no Pka-R1 loss-of-function was examined. This is the source of the FlyBase sentence "contributes to actin
   filament and microtubule organization".
 - Positive regulation of feeding behavior (PMID:22876196, full text cached): the authors expressed
-  [PMID:22876196 "UAS-PKA-DN (a dominant-negative form of PKA)"] in sNPFR1 neurons, which reduced feeding. That
+  [source: PMID:22876196 "UAS-PKA-DN (a dominant-negative form of PKA)"] in sNPFR1 neurons, which reduced feeding. That
   shows PKA activity promotes feeding; the regulatory subunit that restrains PKA would, if anything, act in
   the opposite direction.
-- Molting (PMID:11333238, abstract): [PMID:11333238 "The two pathways act in parallel to affect molting, as
-  judged by phenotypes obtained through expression of dominant negative and dominant active forms of protein
-  kinase A (PKA) in tissues that normally express the InsP(3) receptor."].
+- Molting (PMID:11333238, abstract): [source: PMID:11333238 "The two pathways act in parallel to affect molting, as judged by phenotypes obtained through expression of dominant negative and dominant active forms of protein kinase A (PKA) in tissues that normally express the InsP(3) receptor."].
 - Neuromuscular synaptic transmission (PMID:15295025, abstract): the paper studies central
-  interneuron-to-motoneuron synapses [PMID:15295025 "To test this hypothesis, retrograde signaling between
-  postsynaptic motoneurons and their presynaptic interneurons is examined."]; PKA is not mentioned in the
+  interneuron-to-motoneuron synapses [source: PMID:15295025 "To test this hypothesis, retrograde signaling between postsynaptic motoneurons and their presynaptic interneurons is examined."]; PKA is not mentioned in the
   abstract. Probably the PKA inhibitor transgene, but not verifiable.
-- Response to ethanol (IDA, PMID:18675322, abstract): about PKC in NPF neurons [PMID:18675322 "Here we report a
-  critical role of the conserved protein kinase C (PKC) pathway in mediating the intoxicating effect of
-  ethanol."]; the Pka-R1 experiment is not visible.
+- Response to ethanol (IDA, PMID:18675322, abstract): about PKC in NPF neurons [source: PMID:18675322 "Here we report a critical role of the conserved protein kinase C (PKC) pathway in mediating the intoxicating effect of ethanol."]; the Pka-R1 experiment is not visible.
 
 ## Hedgehog rows
 

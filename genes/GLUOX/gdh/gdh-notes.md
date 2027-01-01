@@ -21,10 +21,8 @@ literature survey (PubMed searches, cached publications, CMMMech record sources)
   suggested question and, after PR review, also as a SUSPECTED UniProt source defect
   on the plasma membrane row.
 - The sequence was first determined from strains P1/P2 by Cleton-Jansen et al.
-  [PMID:1833618 "P1 can oxidize only D-glucose, whereas P2 is also capable of the
-  oxidation of the disaccharide maltose"]; the P2 maltose-oxidizing form differs by a
-  single residue [PMID:1833618 "This mutation could be ascribed to a 1 bp substitution
-  resulting in the replacement of His 787 by Asn."]. UniProt records this as the
+  [source: PMID:1833618 "P1 can oxidize only D-glucose, whereas P2 is also capable of the oxidation of the disaccharide maltose"]; the P2 maltose-oxidizing form differs by a
+  single residue [source: PMID:1833618 "This mutation could be ascribed to a 1 bp substitution resulting in the replacement of His 787 by Asn."]. UniProt records this as the
   VARIANT at 788 (H -> N, P2 form); numbering differs by one between paper and entry.
   The genome sequence of 621H [PMID:15665824] supplies the current sequence.
 
@@ -35,36 +33,29 @@ literature survey (PubMed searches, cached publications, CMMMech record sources)
   hydrolysis to gluconic acid is spontaneous or lactonase-mediated and is not an mGDH
   activity.
 - Direct biochemistry on GOX0265 itself: Meyer et al. overproduced and purified it
-  [PMID:22790543 "The membrane-bound PQQ-dependent glucose dehydrogenase (mGDH), encoded by gox0265, was used as
-  model protein for homologous membrane protein production"] and [PMID:22790543
-  "membranes from the overexpression strain had a five- and threefold
-  increase of mGDH activity and oxygen consumption rates, respectively"]; the
+  [source: PMID:22790543 "The membrane-bound PQQ-dependent glucose dehydrogenase (mGDH), encoded by gox0265, was used as model protein for homologous membrane protein production"] and [source: PMID:22790543 "membranes from the overexpression strain had a five- and threefold increase of mGDH activity and oxygen consumption rates, respectively"]; the
   quinol-oxidase limitation they report places the enzyme upstream of the respiratory
-  quinone pool [PMID:22790543 "indicating that the terminal quinol oxidases of the respiratory chain were rate
-  limiting"]. The abstract states the enzyme was "purified to homogeneity" and is
+  quinone pool [source: PMID:22790543 "indicating that the terminal quinol oxidases of the respiratory chain were rate limiting"]. The abstract states the enzyme was "purified to homogeneity" and is
   "a membrane integral quinoprotein". Full text not available in the cache.
 - Overexpression in DSM 2343 (= ATCC 621H) increased gluconic acid
-  [PMID:16892291 "the resulting strains overproducing the membrane-bound
-  glucose dehydrogenase showed an increased gluconic acid formation"].
+  [source: PMID:16892291 "the resulting strains overproducing the membrane-bound glucose dehydrogenase showed an increased gluconic acid formation"].
 - Loss of function (ortholog in strain N44-1): mgdH inactivation abolished gluconate
-  and ketogluconate formation [PMID:20453146 "Both mutant strains completely consumed the glucose but produced neither
-  gluconate nor the secondary products 2-ketogluconate and 2,5-diketogluconate."].
+  and ketogluconate formation [source: PMID:20453146 "Both mutant strains completely consumed the glucose but produced neither gluconate nor the secondary products 2-ketogluconate and 2,5-diketogluconate."].
 - Peters et al. made clean deletions of all membrane-bound dehydrogenases in 621H and
   assigned substrate spectra by whole-cell DCPIP assays [PMID:23519735]; abstract-only
   in cache, so substrate details for mGDH are not quoted.
 - Substrate breadth: 621H Delta-mgdh produced no xylonate on xylose
-  [PMID:23381123 "These experimental observations suggested that the mgdh
-  gene was responsible for the conversion of xylose to xylonate in G. oxydans"]. So the
+  [source: PMID:23381123 "These experimental observations suggested that the mgdh gene was responsible for the conversion of xylose to xylonate in G. oxydans"]. So the
   enzyme is an aldose (glucose, xylose) dehydrogenase in vivo; no GO term proposed for
   xylose oxidation (would be a separate MF, evidence is a knockout phenotype only).
 
 ## Bioleaching relevance (CMMMech context)
 
 - Schmitz et al. 2021 (strain NRRL B-58, not 621H) built a transposon knockout
-  collection: [PMID:34795278 "This is produced by periplasmic glucose oxidation by the pyrroloquinoline quinone (PQQ)-dependent membrane-bound glucose dehydrogenase (mGDH)"];
-  [PMID:34795278 "δmgdh reduced bioleaching by 97%."] (retorted phosphor powder).
-  They also caution [PMID:34795278 "gluconic acid alone fails to explain bioleaching by G. oxydans"].
-- Follow-up engineering (B58): [PMID:40425722 "G. oxydans ΔpstS, P112:mgdh produced REE-bioleaching that was 53.1% higher than wild-type."]
+  collection: [source: PMID:34795278 "This is produced by periplasmic glucose oxidation by the pyrroloquinoline quinone (PQQ)-dependent membrane-bound glucose dehydrogenase (mGDH)"];
+  [source: PMID:34795278 "δmgdh reduced bioleaching by 97%."] (retorted phosphor powder).
+  They also caution [source: PMID:34795278 "gluconic acid alone fails to explain bioleaching by G. oxydans"].
+- Follow-up engineering (B58): [source: PMID:40425722 "G. oxydans ΔpstS, P112:mgdh produced REE-bioleaching that was 53.1% higher than wild-type."]
   on allanite ore.
 - These are B58 data on the B58 mgdh ortholog; I did not compute B58 vs 621H identity.
   They support the biological role (gluconic-acid production drives acidification and

@@ -22,30 +22,30 @@ manual literature research (PubMed searches for "PgeF peptidoglycan", "YfiH Esch
 ## What the family does
 
 - E. coli YfiH was renamed PgeF after loss of yfiH caused L-Ser/Gly to replace L-Ala in PG
-  [PMID:28612943 "absence of yfiH results in incorporation of non-canonical amino acids, L-serine or glycine in place of L-alanine in PG sacculi leading to β-lactam - sensitivity"].
+  [source: PMID:28612943 "absence of yfiH results in incorporation of non-canonical amino acids, L-serine or glycine in place of L-alanine in PG sacculi leading to β-lactam - sensitivity"].
 - Biochemistry (2025): PgeF is a proofreading hydrolase acting on cytoplasmic UDP-MurNAc-peptide
   precursors
-  [PMID:40632566 "Detailed biochemical analysis of several bacterial PgeF homologs reveals that PgeF specifically cleaves serine or glycine but not alanine from the PG precursors."]
+  [source: PMID:40632566 "Detailed biochemical analysis of several bacterial PgeF homologs reveals that PgeF specifically cleaves serine or glycine but not alanine from the PG precursors."]
   and the bond cleaved is the MurNAc–peptide amide
-  [PMID:40632566 "confirming that PgeF cleaves the amide bond between UDP-MurNAc and the peptide"].
+  [source: PMID:40632566 "confirming that PgeF cleaves the amide bond between UDP-MurNAc and the peptide"].
   The catalytic cysteine is required
-  [PMID:40632566 "the precursor levels remained unchanged upon treatment with PgeFEc C107A, confirming that C107 is crucial for the catalytic activity"].
+  [source: PMID:40632566 "the precursor levels remained unchanged upon treatment with PgeFEc C107A, confirming that C107 is crucial for the catalytic activity"].
   The homologs tested were from E. coli, Salmonella, B. subtilis and G. stearothermophilus — no
   alphaproteobacterial (rhizobial) PgeF has been tested. The Mesorhizobium assignment therefore rests on
   family membership (TIGR00726) and the conserved catalytic cysteine.
 - Purine metabolism: FAMIN/LACC1 and bacterial YfiH/YlmD have adenosine deaminase, PNP and MTA
   phosphorylase activities in vitro
-  [PMID:31978345 "FAMIN and its prokaryotic orthologs additionally have adenosine deaminase, purine nucleoside phosphorylase, and S-methyl-5'-thioadenosine phosphorylase activity"],
+  [source: PMID:31978345 "FAMIN and its prokaryotic orthologs additionally have adenosine deaminase, purine nucleoside phosphorylase, and S-methyl-5'-thioadenosine phosphorylase activity"],
   but in bacteria these are weak and physiologically unimportant
-  [PMID:40632566 "Here, we find that they indeed have a weak PNP activity, but with no physiological relevance in bacterial systems."].
+  [source: PMID:40632566 "Here, we find that they indeed have a weak PNP activity, but with no physiological relevance in bacterial systems."].
   The UniProt record carries an EC-mapped S-methyl-5-thioadenosine phosphorylase GO line (not in the
   GOA file used here). I did not propose any purine-enzyme term for L0KKS2.
 - Laccase / multicopper oxidase: Beloqui et al. 2006 reported laccase activity and copper for
   metagenomic RL5 and for E. coli YfiH
-  [PMID:16740638 "the hypothetical proteins from Bacteroides thetaiotaomicron and from E. coli, which are closely related to the deduced protein encoded by the RL5 gene, are also multicopper proteins with polyphenol oxidase activity"].
+  [source: PMID:16740638 "the hypothetical proteins from Bacteroides thetaiotaomicron and from E. coli, which are closely related to the deduced protein encoded by the RL5 gene, are also multicopper proteins with polyphenol oxidase activity"].
   This is the origin of the "Cu-oxidase_4"/"Cu_polyphenol_OxRdtase" family names. Cader et al. 2020
   could not reproduce it
-  [PMID:31978345 "In a sensitive LC-MS method (Perna et al., 2018), laccase end-products were only detected with a conventional laccase but not with YlmD, YfiH, or FAMIN254I"].
+  [source: PMID:31978345 "In a sensitive LC-MS method (Perna et al., 2018), laccase end-products were only detected with a conventional laccase but not with YlmD, YfiH, or FAMIN254I"].
   PgeF/YfiH has no cupredoxin domains; it is not a multicopper oxidase of the laccase/CueO/MnxG/McoA
   type. The copper ion binding IEA (TreeGrafter, PTN000770205) goes back to that disputed copper claim.
 
@@ -57,14 +57,14 @@ L0KKS2 and A0A0K2YWP2, and the graph description refers to "laccase-like / multi
 and the Mesau_02205-targeted locus". Bohu et al. 2015 is the only source:
 
 - Bohu et al. chose mesau_02205 through an annotation keyword search
-  [PMID:26236307 "MCO genes were identified by key word searches against the annotated genome in the GenBank and Kyoto Encyclopedia of Genes and Genomes (KEGG) databases"]
-  [PMID:26236307 "Only one laccase-like MCO gene, mesau_02205, was detected."].
+  [source: PMID:26236307 "MCO genes were identified by key word searches against the annotated genome in the GenBank and Kyoto Encyclopedia of Genes and Genomes (KEGG) databases"]
+  [source: PMID:26236307 "Only one laccase-like MCO gene, mesau_02205, was detected."].
   The "MCO" label comes from the misleading DUF152 name ("multicopper polyphenol oxidase"). By current
   family assignment (TIGR00726, PgeF/LACC1) the gene encodes a peptidoglycan-editing hydrolase, not a
   multicopper oxidase. A genuine MCO search of WSM2073 (cupredoxin domains PF00394/PF07731/PF07732) was
   not done in that paper, so "only one MCO" is unsupported.
 - The ABTS "MCO activity" was measured on whole-cell protein extracts
-  [PMID:26236307 "Whole cell protein of T-G1 extracted from different growth phase and pH was subjected to the MCO activity assay."].
+  [source: PMID:26236307 "Whole cell protein of T-G1 extracted from different growth phase and pH was subjected to the MCO activity assay."].
   It cannot be attributed to Mesau_02205. The Proteinase-K sensitivity shows only that some protein is
   involved.
 - The only gene-specific data are transcript abundance (qRT-PCR with primers designed on WSM2073 and

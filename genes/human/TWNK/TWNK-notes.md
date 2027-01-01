@@ -7,10 +7,8 @@
   PMID:23393161 (mouse Twnk conditional knockout).
 - No deep-research API keys: literature synthesis in `TWNK-deep-research-manual.md`.
 - Core function: hexameric 5'->3' DNA helicase of the mtDNA replisome, coupling NTP
-  (ATP/UTP) hydrolysis to unwinding [PMID:12975372 "TWINKLE is a DNA helicase with 5' to
-  3' directionality and distinct substrate requirements"]; acts with POLG and SSBP1
-  [PMID:15167897 "Our findings provide the first biochemical evidence that TWINKLE is the
-  helicase at the mitochondrial DNA replication fork."].
+  (ATP/UTP) hydrolysis to unwinding [source: PMID:12975372 "TWINKLE is a DNA helicase with 5' to 3' directionality and distinct substrate requirements"]; acts with POLG and SSBP1
+  [source: PMID:15167897 "Our findings provide the first biochemical evidence that TWINKLE is the helicase at the mitochondrial DNA replication fork."].
 - Decisions:
   - GO:0003678 DNA helicase activity (IBA, IEA) -> MODIFY to GO:0043139 5'-3' DNA helicase
     activity, which the gene already carries by many EXP/IDA rows.

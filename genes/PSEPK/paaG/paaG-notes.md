@@ -2,8 +2,7 @@
 
 - UniProt accession Q88HS0 names the protein
   `1,2-epoxyphenylacetyl-CoA isomerase` and assigns EC 5.3.3.18
-  [file:PSEPK/paaG/paaG-uniprot.txt,
-  "SubName: Full=1,2-epoxyphenylacetyl-CoA isomerase"].
+  [source: file:PSEPK/paaG/paaG-uniprot.txt "SubName: Full=1,2-epoxyphenylacetyl-CoA isomerase"].
 - The existing `catalytic activity` annotation is retained in substance but
   replaced by the available isomerase molecular-function term. The exact
   substrate-specific activity does not currently have a GO term in the local
@@ -18,9 +17,7 @@
   numbers (ECO:0000313) or ARBA-only CATALYTIC ACTIVITY/COFACTOR comments with
   family/domain classification lines from the KT2440 record (NCBIfam,
   PANTHER, PIRSF, PROSITE, CDD, InterPro) plus verbatim quotes from cached
-  ortholog literature: Teufel et al. 2010 [PMID:20660314, full text; the
-  PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp.
-  strain Y2, "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"], Grishin et al. 2011
+  ortholog literature: Teufel et al. 2010 [source: PMID:20660314 "strain Y2 (PaaABC(D)E, PaaG, PaaJ, PaaF)"] (full text; the PaaABC(D)E, PaaG, PaaJ and PaaF enzymes used were from Pseudomonas sp. strain Y2), Grishin et al. 2011
   [PMID:21247899, E. coli PaaABCDE], and where relevant PMID:21296885,
   PMID:31511507 (PaaZ), PMID:22961985 (PaaFG), PMID:17259607 (terminal
   thiolysis), PMID:9748275 (PaaK).

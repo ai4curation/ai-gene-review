@@ -10,6 +10,4 @@
   KDO-pathway terms that the gene carries experimentally.
 - GutQ is the second API of E. coli K-12 (PANTHER PTHR42745:SF2, the GutQ
   subfamily). It sustains KDO/LPS synthesis without KdsD, and the double
-  mutant needs exogenous arabinose 5-phosphate [PMID:16199563, "The
-  conditional mutant TCM15[(deltagutQdeltakdsD)] was dependent on exogenous
-  A5P both for LPS synthesis/growth and for upregulation of the gut operon"].
+  mutant needs exogenous arabinose 5-phosphate [source: PMID:16199563 "The conditional mutant TCM15[(deltagutQdeltakdsD)] was dependent on exogenous A5P both for LPS synthesis/growth and for upregulation of the gut operon"].

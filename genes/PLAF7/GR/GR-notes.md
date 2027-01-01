@@ -25,8 +25,7 @@ Kehr et al. directly studied PfGR targeting in live P. falciparum blood-stage
 parasites. They identified a 138 bp N-terminal extension, showed that the
 leader targets GFP to both the parasite cytosol and apicoplast, and then showed
 that mutating the downstream Met47 start codon sends the leader-bearing GR-GFP
-construct only to the apicoplast [PMID:21203490, "These results confirm that
-ATI leads to the dual localization of GR."]. That resolves the older
+construct only to the apicoplast [source: PMID:21203490 "These results confirm that ATI leads to the dual localization of GR."]. That resolves the older
 `GO:0005737 cytoplasm` row to cytosol while keeping the apicoplast rows.
 
 ## Annotation decisions

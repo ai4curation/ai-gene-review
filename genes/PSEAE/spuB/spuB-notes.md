@@ -6,7 +6,7 @@ PMC page.
 
 ## Literature
 
-- spuB mutants are defective in spermidine utilization [PMID:12081945 "Although spuA and spuB mutants showed an apparent defect in spermidine utilization, the biochemical functions of the gene products have yet to be elucidated."].
+- spuB mutants are defective in spermidine utilization [source: PMID:12081945 "Although spuA and spuB mutants showed an apparent defect in spermidine utilization, the biochemical functions of the gene products have yet to be elucidated."].
 - PMC full text (fetch summary): pauA2 = PA0298; a single pauA2 knockout
   completely blocks growth on Spd; growth on diamines normal; pauA2 also in the
   pauA1A2A4 putrescine-null combination.

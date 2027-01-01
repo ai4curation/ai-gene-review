@@ -44,7 +44,7 @@ Evolutionary placement: PTHR10283:SF92 (LOW-AFFINITY PHOSPHATE TRANSPORTER PHO91
 S. cerevisiae Pho91 (P27514) and S. pombe Plt1 (O59712). Pho87/Pho90 are in SF110. Global
 identity is 48.6% to Pho91 and 50.2% to Plt1, against about 40% to Pho87/Pho90. Pho91's
 inositol-pyrophosphate-binding SPX lysine K237 aligns to NCU01540 K241 (TGFSK motif conserved).
-[PMID:41324358 "The pho91K237A allele generates an amino acid substitution in the InsPP-binding patch of the Pho91 SPX domain."]
+[source: PMID:41324358 "The pho91K237A allele generates an amino acid substitution in the InsPP-binding patch of the Pho91 SPX domain."]
 
 PAINT nodes: PTN007430421 (phosphate transmembrane transporter activity, seeds = all three yeast
 transporters); PTN000815044 (taxon 2759; phosphate ion transport and polyphosphate metabolic
@@ -53,7 +53,7 @@ membrane). The plasma-membrane seeds are animal SLC13 proteins plus Pho87 (S0000
 (S000003734), not Pho91 (S000005296). No vacuolar-membrane IBD was placed; I took that as
 deliberate and proposed no NEW vacuolar term.
 
-Pho91 function [PMID:41324358 "Collectively, our results are consistent with the notion that loss of InsPP binding activates Pho91 to export Pi from vacuoles to the cytosol, enhancing repression of the PHO pathway."]
+Pho91 function [source: PMID:41324358 "Collectively, our results are consistent with the notion that loss of InsPP binding activates Pho91 to export Pi from vacuoles to the cytosol, enhancing repression of the PHO pathway."]
 Flux direction comes from in vivo genetics, not reconstitution.
 
 Changes from the previous review:

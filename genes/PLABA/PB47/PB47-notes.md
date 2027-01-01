@@ -23,22 +23,15 @@ PLABA gamete-surface reviews directly.
 
 Van Dijk et al. disrupted gametocyte-stage P. berghei 6-cys genes and showed
 that P47, P230 and P48/45 are all fertility factors
-[PMID:20386715, "This analysis revealed that in addition to P48/45, two members
-(P230 and P47) also play an essential role in the process of parasite
-fertilization."]. The cross-fertilization result split PB47 from the male
+[source: PMID:20386715 "This analysis revealed that in addition to P48/45, two members (P230 and P47) also play an essential role in the process of parasite fertilization."]. The cross-fertilization result split PB47 from the male
 P48/45/P230 branch: p47-null males remained fertile but p47-null females did
-not [PMID:20386715, "In contrast, disruption of P47 results in a strong
-reduction of female fertility, while males remain unaffected."].
+not [source: PMID:20386715 "In contrast, disruption of P47 results in a strong reduction of female fertility, while males remain unaffected."].
 
 The phenotype is failure of male-female gamete recognition or attachment, not
 known membrane fusion or catalytic activity: the study found no fertilization
 events and strongly reduced gamete attachments in p47-null preparations
-[PMID:20386715, "In preparations of gametes of both Δp230 and Δp47 not a single
-fertilisation event was detected and the number of male and female gamete
-attachments was drastically reduced"]. It also left PB47's molecular mechanism
-open [PMID:20386715, "Whether P48/45 and P230 once on the surface of the male
-gamete directly interact with P47 on the surface of the female gamete is
-unknown."].
+[source: PMID:20386715 "In preparations of gametes of both Δp230 and Δp47 not a single fertilisation event was detected and the number of male and female gamete attachments was drastically reduced"]. It also left PB47's molecular mechanism
+open [source: PMID:20386715 "Whether P48/45 and P230 once on the surface of the male gamete directly interact with P47 on the surface of the female gamete is unknown."].
 
 ## Curation decisions
 

@@ -6,8 +6,7 @@
   fetch attempts, then succeeded; GOA has 112 rows (39 references).
 - No deep-research API; literature synthesis written by hand in `Grk2-deep-research-manual.md`.
 - PMID:17908240 (Willets et al. 2007) is full text: dominant-negative D110A,K220R GRK2 reduces
-  M1 mAChR desensitization in rat hippocampal neurons [PMID:17908240 "Our current data also
-  emphasize that the role of GRK2 in this regulation is dependent on its kinase activity."].
+  M1 mAChR desensitization in rat hippocampal neurons [source: PMID:17908240 "Our current data also emphasize that the role of GRK2 in this regulation is dependent on its kinase activity."].
 - Most other rat papers are abstract-only. Human GRK2 review (`genes/human/GRK2`) used for
   alignment of ISO-derived terms.
 
@@ -39,7 +38,7 @@ The vasodilation IMP row (PMID:23913704) was modified to negative regulation of 
 (GO:0045908), which is obsolete in the current GO release; its replaced_by, vasoconstriction
 (GO:0042310), does not fit. The row now modifies to GO:0046627 negative regulation of insulin receptor
 signaling pathway: lower GRK2 raises insulin-stimulated vascular Akt/eNOS activation
-[PMID:23913704 "In addition, exercise downregulated vascular GRK2 expression and activity, which further increased insulin-stimulated vascular Akt/eNOS activation in exercised SHRs."]. [Corrected 2026-10-28: superseded by GO:1901081; see the next section.]
+[source: PMID:23913704 "In addition, exercise downregulated vascular GRK2 expression and activity, which further increased insulin-stimulated vascular Akt/eNOS activation in exercised SHRs."]. [Corrected 2026-10-28: superseded by GO:1901081; see the next section.]
 
 ## 2026-10-28 correction: replacement term for the vasodilation row
 

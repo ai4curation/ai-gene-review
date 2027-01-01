@@ -35,9 +35,7 @@ publications read directly (abstracts, and full text where available).
 ### Literature findings (human unless stated)
 
 - Domain architecture: a0-a-b-b'-a', three CGHC active sites, C-terminal KEEL ER
-  retention [PMID:2295602 "ERp72 appears to be a newly described member of the family
-  of CGHC-containing proteins"; PMID:19446521 (rat ERp72 structure) "define the relative
-  positions of the five thioredoxin-like domains of ERp72"].
+  retention [source: PMID:2295602 "ERp72 appears to be a newly described member of the family of CGHC-containing proteins"] [source: PMID:19446521 "define the relative positions of the five thioredoxin-like domains of ERp72"] (rat ERp72 structure).
 - Enzyme activity: recombinant human ERp72 has peptide thiol-disulfide oxidase
   activity similar to PDI [PMID:16677074]. Insulin-reduction assay shows all three
   thioredoxin domains contribute to catalysis [PMID:16333982; organism of construct not

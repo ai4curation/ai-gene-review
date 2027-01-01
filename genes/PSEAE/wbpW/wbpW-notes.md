@@ -8,7 +8,7 @@ PTHR46390:SF1). It sits at the 5' end of the A-band (common polysaccharide
 antigen) O-antigen cluster next to gmd (PA5453) and rmd (PA5454). Paralogues
 in PAO1: AlgA (PA3551, alginate; ~same domain architecture) and PslB
 (PA2232, Psl; ORF488 in Rocchetta et al.).
-[file:PSEAE/wbpW/wbpW-uniprot.txt "GMP_PMI"]
+[source: file:PSEAE/wbpW/wbpW-uniprot.txt "GMP_PMI"]
 
 UniProt name and FUNCTION text for this TrEMBL entry come from ARBA: the name
 "Alginate biosynthesis protein AlgA" and "Produces a precursor for alginate
@@ -19,10 +19,10 @@ redundantly, Psl), not alginate. Not cited as support anywhere in the review.
 
 **Rocchetta, Pacan and Lam 1998, PMID:9781879 (abstract only; no PMC).**
 - Complementation of E. coli PMI and GMP mutants (K30 capsule) by wbpW:
-  [PMID:9781879 "To confirm the enzymatic activity of WbpW, Escherichia coli PMI and GMP mutants deficient in the K30 capsule were complemented with wbpW, and restoration of K30 capsule production was observed."]
-  [PMID:9781879 "This indicates that WbpW, like AlgA, is a bifunctional enzyme that possesses both PMI and GMP activities for the synthesis of GDP-D-Man."]
+  [source: PMID:9781879 "To confirm the enzymatic activity of WbpW, Escherichia coli PMI and GMP mutants deficient in the K30 capsule were complemented with wbpW, and restoration of K30 capsule production was observed."]
+  [source: PMID:9781879 "This indicates that WbpW, like AlgA, is a bifunctional enzyme that possesses both PMI and GMP activities for the synthesis of GDP-D-Man."]
 - wbpW chromosomal mutants make very little A-band:
-  [PMID:9781879 "The Rmd mutants do not produce A-band LPS, while the WbpW mutants synthesize very low amounts of A band after 18 h of growth."]
+  [source: PMID:9781879 "The Rmd mutants do not produce A-band LPS, while the WbpW mutants synthesize very low amounts of A band after 18 h of growth."]
 - The abstract reports no enzyme assay with WbpW protein; the activity claim
   rests on heterologous genetic complementation. The PseudoCAP IDA for
   GDP-mannose biosynthetic process (the seed) is therefore most likely an
@@ -30,9 +30,9 @@ redundantly, Psl), not alginate. Not cited as support anywhere in the review.
 
 **Byrd et al. 2009, PMID:19659934 (full text cached).** wbpW and pslB are
 redundant PMI/GMPs for A-band LPS and Psl:
-[PMID:19659934 "In contrast to the other strains, the pslB wbpW double mutant failed to produce detectable A-band polysaccharide"]
-[PMID:19659934 "indicating that A-band LPS synthesis requires the redundant PMI/GMP activity of either PslB or WbpW to generate product."]
-[PMID:19659934 "Together, the attachment, immunoblot, and ELISA data confirm that, in a pslB mutant, WbpW is the PMI/GMP responsible for generating the GDP-d-Man essential in the production of Psl."]
+[source: PMID:19659934 "In contrast to the other strains, the pslB wbpW double mutant failed to produce detectable A-band polysaccharide"]
+[source: PMID:19659934 "indicating that A-band LPS synthesis requires the redundant PMI/GMP activity of either PslB or WbpW to generate product."]
+[source: PMID:19659934 "Together, the attachment, immunoblot, and ELISA data confirm that, in a pslB mutant, WbpW is the PMI/GMP responsible for generating the GDP-d-Man essential in the production of Psl."]
 The O antigen biosynthetic process row from this paper is coded IDA, but the
 data are deletion mutants analysed by immunoblot: IMP (CONFIRMED
 WRONG_EVIDENCE_CODE, full text read).

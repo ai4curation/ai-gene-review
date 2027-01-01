@@ -9,9 +9,7 @@ publications, the UniProt record, and the GOA file.
 GDF3 is a secreted TGF-beta-superfamily ligand, the closest paralog of GDF1, and is structurally
 atypical: it lacks the fourth of the seven canonical cysteines, so it cannot form the inter-chain
 disulfide bond that stabilises most family dimers, and the protein persists largely in the
-unprocessed precursor form [UniProt Q9NR23 MISCELLANEOUS, "In contrast to other members of this
-family, cannot be disulfide-linked due to an atypical cysteine knot configuration, where the fourth
-cysteine is missing"].
+unprocessed precursor form [source: file:human/GDF3/GDF3-uniprot.txt "In contrast to other members of this family, cannot be disulfide-linked due to an atypical cysteine knot configuration, where the fourth cysteine is missing"] (UniProt Q9NR23 MISCELLANEOUS).
 
 **GDF3 is NOT a simple agonist ligand — it is context-dependent/dual-function.** This is the key
 flag for the campaign's decision 4 (which assumed a straightforward Nodal-like agonist):
@@ -36,8 +34,7 @@ negative-regulation-of-BMP process as the core BP.
 
 ## Localisation
 
-Secreted [UniProt CC:SUBCELLULAR LOCATION "Secreted"; PMID:21805089 "GDF3 protein could be secreted
-into the medium from CHO cells"], but "Mainly accumulated in the cytoplasm" [UniProt] — immunofluorescence
+Secreted [source: file:human/GDF3/GDF3-uniprot.txt "Secreted"] (UniProt CC:SUBCELLULAR LOCATION) [source: PMID:21805089 "GDF3 protein could be secreted into the medium from CHO cells"], but "Mainly accumulated in the cytoplasm" [UniProt] — immunofluorescence
 shows GDF3 "mainly distributed in cytoplasm" [PMID:21805089]. For a secretory precursor largely retained
 unprocessed, the cytoplasmic pool is the secretory-pathway/precursor fraction; per the eukaryote
 cytoplasm policy this is non-core and not resolved to cytosol.
@@ -45,8 +42,7 @@ cytoplasm policy this is non-core and not resolved to cytosol.
 ## Disease
 
 GDF3 missense variants cause Klippel-Feil syndrome 3 (vertebral fusion; KFS3), microphthalmia (MCOP7)
-and microphthalmia/coloboma (MCOPCB6) [UniProt DISEASE; PMID:19864492 "patients with ocular and/or
-skeletal (Klippel-Feil) anomalies"]. Zebrafish co-orthologue knockdown recapitulates the phenotypes
+and microphthalmia/coloboma (MCOPCB6) [source: PMID:19864492 "patients with ocular and/or skeletal (Klippel-Feil) anomalies"] (UniProt DISEASE). Zebrafish co-orthologue knockdown recapitulates the phenotypes
 [PMID:19864492].
 
 ## Annotation decisions (highlights)

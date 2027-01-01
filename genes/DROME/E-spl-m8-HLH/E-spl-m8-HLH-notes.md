@@ -11,9 +11,9 @@ unavailable. See end of file for final status.
 
 ## Key findings
 - Direct Notch target in E(spl)-C
-  [PMID:10373509 "The most immediate transcriptional target genes of Notch activation in Drosophila melanogaster encode seven bHLH proteins (Mδ, Mβ, Mγ, M3, M5 M7, and M8)"]
+  [source: PMID:10373509 "The most immediate transcriptional target genes of Notch activation in Drosophila melanogaster encode seven bHLH proteins (Mδ, Mβ, Mγ, M3, M5 M7, and M8)"]
 - Binds N-box as homo/heterodimer and attenuates proneural activation (the protein called ENHANCER OF SPLIT = m8)
-  [PMID:8078474 "both proteins were found to attenuate the transcriptional activation mediated by the proneural bHLH proteins LETHAL OF SCUTE and DAUGHTERLESS"]
+  [source: PMID:8078474 "both proteins were found to attenuate the transcriptional activation mediated by the proneural bHLH proteins LETHAL OF SCUTE and DAUGHTERLESS"]
 - Optimal class C site TGGCACGTG(C/T)(C/T)A [PMID:10373509]
 - Groucho interacts with all E(spl) bHLH [PMID:9371806]; Gro always needed [PMID:12466194]
 - CK2 phosphorylates m8 at Ser159; direct complex [PMID:11208814]

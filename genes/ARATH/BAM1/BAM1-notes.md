@@ -5,8 +5,8 @@
 
 ## Key findings
 - BAM1 is a CLV1-clade LRR-RK. bam1 bam2 bam3 mutants lose stem cells, and BAM genes also act in leaf vasculature, male gametophyte and ovule development [PMID:16367950].
-- BAM1/BAM2 act as receptors in parallel with CLV1. clv1 nulls are weak because of BAM activity, and bam mutants suppress clv3, possibly by sequestering ligand in the meristem flanks [PMID:18780746 "BAM1 and BAM2 act to sequester CLV3-like ligands in the meristem flanks"].
-- BAM1 binds CLV3 directly (radioligand Kd 26 nM [PMID:20626648]; photoaffinity labelling [PMID:25754504 "Further analysis showed that the receptor kinase BAM1 directly binds the CLV3 peptide."]). clv1 bam1 has an enlarged SAM with expanded WUS [PMID:25754504].
+- BAM1/BAM2 act as receptors in parallel with CLV1. clv1 nulls are weak because of BAM activity, and bam mutants suppress clv3, possibly by sequestering ligand in the meristem flanks [source: PMID:18780746 "BAM1 and BAM2 act to sequester CLV3-like ligands in the meristem flanks"].
+- BAM1 binds CLV3 directly (radioligand Kd 26 nM [PMID:20626648]; photoaffinity labelling [source: PMID:25754504 "Further analysis showed that the receptor kinase BAM1 directly binds the CLV3 peptide."]). clv1 bam1 has an enlarged SAM with expanded WUS [PMID:25754504].
 - BAM ligand specificity is broader than that of CLV1/CLV2 [PMID:20626648].
 - In clv1 mutants, BAM genes are expressed ectopically and buffer the meristem [PMID:28355208].
 - BAM1 phosphorylates PBL34/35/36, and CLV3-induced MPK3/6 phosphorylation depends on CLV1/BAM1 [PMID:34935965].

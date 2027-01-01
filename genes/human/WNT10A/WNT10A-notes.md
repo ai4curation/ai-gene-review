@@ -12,10 +12,10 @@ STHAG4) — WNT10A is a major tooth-agenesis / ectodermal-dysplasia disease gene
 
 ## Molecular function
 - Ligand for Frizzled receptors; canonical Wnt/beta-catenin ligand.
-  [file:genes/human/WNT10A/WNT10A-uniprot.txt CC:FUNCTION "Ligand for members of the frizzled family of seven transmembrane receptors"; "Functions in the canonical Wnt/beta-catenin signaling pathway"].
+  [source: file:human/WNT10A/WNT10A-uniprot.txt "Ligand for members of the frizzled family of seven transmembrane receptors"] (CC:FUNCTION) [source: file:human/WNT10A/WNT10A-uniprot.txt "Functions in the canonical Wnt/beta-catenin signaling pathway"].
 - Direct receptor-ligand / Frizzled engagement shown experimentally: in a multiplex-CRISPR
   Wnt-Frizzled interaction map, "Wnt10a induced signaling via FZD5 and FZD8"
-  [PMID:28733458 "Wnt10a induced signaling via FZD5 and FZD8."]. This grounds the IDA
+  [source: PMID:28733458 "Wnt10a induced signaling via FZD5 and FZD8."]. This grounds the IDA
   GO:0048018 receptor ligand activity and IDA GO:0060070 canonical Wnt rows (assigned by WB).
 - Palmitoleoylation at Ser268 by PORCN is required for efficient Frizzled binding
   [file:genes/human/WNT10A/WNT10A-uniprot.txt PTM].
@@ -24,7 +24,7 @@ STHAG4) — WNT10A is a major tooth-agenesis / ectodermal-dysplasia disease gene
 
 ## Core physiological roles (human disease-supported)
 - Tooth development / odontogenesis: required for normal tooth development
-  [file:genes/human/WNT10A/WNT10A-uniprot.txt CC:FUNCTION "Required for normal tooth development"];
+  [source: file:human/WNT10A/WNT10A-uniprot.txt "Required for normal tooth development"] (CC:FUNCTION);
   WNT10A mutations are a frequent cause of isolated oligodontia/hypodontia and the tooth-agenesis
   phenotype of OODD [PMID:17847007; PMID:19559398].
 - Ectoderm / skin development: "normal ectoderm development"

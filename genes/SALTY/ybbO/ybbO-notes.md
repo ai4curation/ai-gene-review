@@ -9,11 +9,9 @@
   from the E. coli orthologue YbbO (P0AFP4), 90.6% identical
   (file:SALTY/ybbO/ybbO-bioinformatics/RESULTS.md).
 - E. coli YbbO evidence:
-  - [PMID:25108218 "YbbO showed broad substrate activity toward all the C2–C10 aldehydes
-    with the highest activity toward hexanal and octanal"]; NADPH-dependent, about 10-fold
+  - [source: PMID:25108218 "YbbO showed broad substrate activity toward all the C2–C10 aldehydes with the highest activity toward hexanal and octanal"]; NADPH-dependent, about 10-fold
     lower activity than DkgA and YahK.
-  - [PMID:27134112 "deletion of ybbO gene, which encodes NADP(+) dependent aldehyde
-    reductase, led to >90% reduction in long chain fatty alcohol production"] and
+  - [source: PMID:27134112 "deletion of ybbO gene, which encodes NADP(+) dependent aldehyde reductase, led to >90% reduction in long chain fatty alcohol production"] and
     "YbbO has wide substrate specificity ranging from C6 to C18 aldehyde".
   - EcoCyc annotates P0AFP4 with GO:0008106 alcohol dehydrogenase (NADP+) activity (IDA)
     from both papers.
@@ -53,8 +51,7 @@ retinol dehydrogenase as named alternatives).
   The run itself says the motif evidence is ambiguous because Asp residues follow it.
   NADPH dependence rests on the E. coli assay, not the motif.
 - **Retinal:** it judges retinal reduction promiscuous and non-core, citing
-  [PMID:34850377 "Expression of human RDH10 and Escherichia coli ybbO led to increase in
-  retinol production, but retinal remained as a major product"]. PMID:39307776 reports the
+  [source: PMID:34850377 "Expression of human RDH10 and Escherichia coli ybbO led to increase in retinol production, but retinal remained as a major product"]. PMID:39307776 reports the
   opposite in another yeast system (ybbO the most active of three screened ADHs, 95.6%
   conversion), so yeast efficiency is disputed. I nevertheless withdrew the
   NEW GO:0052650 proposal from the E. coli review (see the ECOLI notes).

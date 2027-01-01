@@ -4,10 +4,10 @@
 
 - Accession verified: Q6NLV4 FY_ARATH, At5g13480.
 - Deep research (falcon) failed (HTTP 429).
-- FY = Pfs2p/WDR33 ortholog [PMID:12809608 "FY belongs to a highly conserved group of eukaryotic proteins represented in Saccharomyces cerevisiae by the RNA 3' end-processing factor, Pfs2p."]
-- Stable CPSF association; transient FCA [PMID:19439664 "AtCPSF100 and AtCPSF160, but not FCA, are stably associated with FY in vivo and form a range of different-sized complexes."]
-- Null alleles embryo lethal; PPLPP motifs bind FCA [PMID:16033802 "The FY C-terminal domain binds FCA and in vitro assays demonstrate a requirement for both C-terminal FY-PPLPP repeats during this interaction."]
-- SDG26 links FY to FLD complex [PMID:32541063 "SDG26 interacts with the RNA 3' processing factor FY (WDR33), thus linking activities for proximal polyadenylation of the antisense transcripts to FLD/LD/SDG26-associated H3K4 demethylation."]
+- FY = Pfs2p/WDR33 ortholog [source: PMID:12809608 "FY belongs to a highly conserved group of eukaryotic proteins represented in Saccharomyces cerevisiae by the RNA 3' end-processing factor, Pfs2p."]
+- Stable CPSF association; transient FCA [source: PMID:19439664 "AtCPSF100 and AtCPSF160, but not FCA, are stably associated with FY in vivo and form a range of different-sized complexes."]
+- Null alleles embryo lethal; PPLPP motifs bind FCA [source: PMID:16033802 "The FY C-terminal domain binds FCA and in vitro assays demonstrate a requirement for both C-terminal FY-PPLPP repeats during this interaction."]
+- SDG26 links FY to FLD complex [source: PMID:32541063 "SDG26 interacts with the RNA 3' processing factor FY (WDR33), thus linking activities for proximal polyadenylation of the antisense transcripts to FLD/LD/SDG26-associated H3K4 demethylation."]
 
 ## Decisions
 - CPSF complex (IBA) and mRNA 3'-end processing (IEA) accepted as core.

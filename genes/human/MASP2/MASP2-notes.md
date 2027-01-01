@@ -6,16 +6,10 @@ gene also makes MAp19 (sMAP, O00187-2), which has no protease domain.
 
 ## What the gene is
 
-- MASP-2 is the lectin pathway protease that cleaves C4 and C2 [PMID:12538697 "MASP-2 cleaved C2 and C4 at
-  high rates."; PMID:10946292 "Isolated MASP-1 and MASP-2 exhibited proteolytic activities against C3 and C4,
-  respectively. C2 was activated by both MASPs."].
-- It recognises C4 through a CCP exosite [PMID:22949645 "In MASP-2, an exosite located within the CCP domains
-  recognizes the C4 C345C domain 60 Å from the scissile bond."].
-- In serum it is activated by MASP-1 [PMID:22691502 "In normal human serum, MASP-2 activation strictly depends
-  on MASP-1. MASP-1 activates MASP-2"] and is itself essential for the pathway [PMID:22511776 "In accordance
-  with the key role of MASP-2, the MASP-2 inhibitor completely blocks the lectin pathway activation."].
-- Binds MBL and L-ficolin Ca2+-dependently through CUB1-EGF(-CUB2) [PMID:11290788; PMID:12421953 "Binding was
-  Ca(2+) dependent and was only partly sensitive to EDTA for MASP-1, MASP-2, and MASP-2 CUB1-EGF-CUB2."].
+- MASP-2 is the lectin pathway protease that cleaves C4 and C2 [source: PMID:12538697 "MASP-2 cleaved C2 and C4 at high rates."] [source: PMID:10946292 "Isolated MASP-1 and MASP-2 exhibited proteolytic activities against C3 and C4, respectively. C2 was activated by both MASPs."].
+- It recognises C4 through a CCP exosite [source: PMID:22949645 "In MASP-2, an exosite located within the CCP domains recognizes the C4 C345C domain 60 Å from the scissile bond."].
+- In serum it is activated by MASP-1 [source: PMID:22691502 "In normal human serum, MASP-2 activation strictly depends on MASP-1. MASP-1 activates MASP-2"] and is itself essential for the pathway [source: PMID:22511776 "In accordance with the key role of MASP-2, the MASP-2 inhibitor completely blocks the lectin pathway activation."].
+- Binds MBL and L-ficolin Ca2+-dependently through CUB1-EGF(-CUB2) [source: PMID:12421953 "Binding was Ca(2+) dependent and was only partly sensitive to EDTA for MASP-1, MASP-2, and MASP-2 CUB1-EGF-CUB2."] (PMID:11290788).
 - Inhibited by C1 inhibitor and TFPI [PMID:10946292; PMID:25359215].
 
 ## Sources read

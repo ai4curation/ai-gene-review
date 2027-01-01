@@ -8,11 +8,11 @@ PubMed MCP searches on 2026-11-05 returned no hits (search service failing).
 
 - PA0938 is a second functional Wzz (Wzz2) in PAO1; the wzz2 deletion keeps Wzz1 modality and the
   double mutant makes non-modal O-antigen
-  [PMID:12534470 "As expected, the wzz2delta strain produced LPS with modal length imparted by Wzz1, and the wzz2delta/wzz1::Gm strain produced LPS O-antigen with a non-modal (random) length."].
+  [source: PMID:12534470 "As expected, the wzz2delta strain produced LPS with modal length imparted by Wzz1, and the wzz2delta/wzz1::Gm strain produced LPS O-antigen with a non-modal (random) length."].
 - Wzz2 forms octamers and co-precipitates with O5 polymer
-  [PMID:12534470 "In vivo protein cross-linking followed by Western immunoblotting indicated that Wzz1 forms dimers whereas Wzz2 forms octamers."].
+  [source: PMID:12534470 "In vivo protein cross-linking followed by Western immunoblotting indicated that Wzz1 forms dimers whereas Wzz2 forms octamers."].
 - Phage D3 Iap peptide mimics the first TM segment of Wzz1/Wzz2; Iap inhibition is strongest without
-  both Wzz proteins [PMID:23955007 "Sequence alignment analyses revealed a high degree of similarity between Iap and the first transmembrane segment (TMS) of either Wzz1 or Wzz2."].
+  both Wzz proteins [source: PMID:23955007 "Sequence alignment analyses revealed a high degree of similarity between Iap and the first transmembrane segment (TMS) of either Wzz1 or Wzz2."].
   The abstract's topology predictions concern Iap, not Wzz2.
 - PMID:24309320 (full text read): Wzy CL6 mutations alter Wzz1- but not Wzz2-specified modality;
   Wzz2-mCherry used for complementation of a wzz1 wzz2 double mutant. No cell-wall or peptidoglycan

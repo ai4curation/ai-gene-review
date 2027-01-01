@@ -22,20 +22,11 @@
 A rhodopsin-family G protein-coupled receptor for the prokineticins, with prokineticin 2 as its main
 ligand.
 
-- Identification: [PMID:11886876 "Here we report the cloning and characterization of two closely related G
-  protein-coupled receptors as receptors for prokineticins."] and [PMID:11886876 "Expression of
-  prokineticin receptors in heterologous systems shows that these receptors bind to and are activated by
-  nanomolar concentrations of recombinant prokineticins."]
-- Independent identification (PROKR2 is I5E): [PMID:12054613 "EG-VEGF/prokineticin 1 and a peptide closely
-  related to EG-VEGF, prokineticin 2, are cognate ligands of two orphan G-protein-coupled receptors
-  designated ZAQ (=EG-VEGF/PK-R1) and I5E (=EG-VEGF/PK-R2)."]
-- Signalling: [PMID:11886876 "Activation of prokineticin receptors leads to mobilization of calcium,
-  stimulation of phosphoinositide turnover, and activation of p44/p42 MAPK signaling pathways that are
-  consistent with the effects of prokineticins on smooth muscle contraction and angiogenesis."]
-- Coupling is not Gq-only: [PMID:24830383 "We first showed that the wild-type PROKR2 can activate different
-  G-protein subtypes (Gq, Gs, and Gi/o) and recruit β-arrestins in transfected HEK-293 cells."]. UniProt's
-  FUNCTION comment still says [file:human/PROKR2/PROKR2-uniprot.txt "Exclusively coupled to the G(q)
-  subclass of heteromeric G proteins."]; recorded as an OUTDATED_STATEMENT source defect.
+- Identification: [source: PMID:11886876 "Here we report the cloning and characterization of two closely related G protein-coupled receptors as receptors for prokineticins."] and [source: PMID:11886876 "Expression of prokineticin receptors in heterologous systems shows that these receptors bind to and are activated by nanomolar concentrations of recombinant prokineticins."]
+- Independent identification (PROKR2 is I5E): [source: PMID:12054613 "EG-VEGF/prokineticin 1 and a peptide closely related to EG-VEGF, prokineticin 2, are cognate ligands of two orphan G-protein-coupled receptors designated ZAQ (=EG-VEGF/PK-R1) and I5E (=EG-VEGF/PK-R2)."]
+- Signalling: [source: PMID:11886876 "Activation of prokineticin receptors leads to mobilization of calcium, stimulation of phosphoinositide turnover, and activation of p44/p42 MAPK signaling pathways that are consistent with the effects of prokineticins on smooth muscle contraction and angiogenesis."]
+- Coupling is not Gq-only: [source: PMID:24830383 "We first showed that the wild-type PROKR2 can activate different G-protein subtypes (Gq, Gs, and Gi/o) and recruit β-arrestins in transfected HEK-293 cells."]. UniProt's
+  FUNCTION comment still says [source: file:human/PROKR2/PROKR2-uniprot.txt "Exclusively coupled to the G(q) subclass of heteromeric G proteins."]; recorded as an OUTDATED_STATEMENT source defect.
 - Ligand selectivity: the long-isoform product PK2beta is at least 10-fold weaker at PROKR2 than PK2
   (PMID:15772293).
 
@@ -51,38 +42,21 @@ NPY receptor family signature because the prokineticin receptors are the closest
 receptors by sequence, but its ligands are the prokineticins; none of the receptor papers reports
 neuropeptide Y as a ligand. The molecular function row is a wrong electronic mapping (REMOVE, with an
 InterPro2GO source defect). The process row is kept as non-core on other grounds: in the suprachiasmatic
-nucleus the ligand is a neuron-derived secreted peptide ([PMID:17202262 "one potential candidate is the
-SCN neuropeptide prokineticin 2 (Prok2)"]).
+nucleus the ligand is a neuron-derived secreted peptide ([source: PMID:17202262 "one potential candidate is the SCN neuropeptide prokineticin 2 (Prok2)"]).
 
 ### Disease variants and what they do to the receptor
 
-- Cohort: [PMID:17054399 "The mutations in PROK2 were detected in the heterozygous state, whereas PROKR2
-  mutations were found in the heterozygous, homozygous, or compound heterozygous state."]
-- Mechanism classes in vitro (murine Prokr2 in HEK-293): [PMID:18826963 "Three mutations (L173R, W178S,
-  P290S) impaired cell surface-targeting of the receptor."]; [PMID:18826963 "One mutation (Q210R)
-  abolished ligand-binding."]; [PMID:18826963 "Finally, five mutations (R85C, R85H, R164Q, R268C, V331M)
-  presumably impaired G protein-coupling of the receptor."]
-- Not dominant negative: [PMID:18826963 "This argues against a dominant negative effect of the mutations
-  in vivo."]
-- Variants in unaffected people: [PMID:18826963 "Many of these mutations were, however, also found in
-  clinically unaffected individuals, thus raising the question of their actual implication in the KS
-  phenotype."]
-- Signalling bias: [PMID:24830383 "Four mutant receptors showing defective Gq signaling (R85C, R85H, R164Q,
-  and V331M) could still recruit β-arrestins on ligand activation, which may cause biased signaling in
-  vivo."]
-- Clinical range: [PMID:18559922 "Reproductive phenotypes ranged from absent to partial puberty to complete
-  reversal of GnRH deficiency after discontinuation of therapy."]
+- Cohort: [source: PMID:17054399 "The mutations in PROK2 were detected in the heterozygous state, whereas PROKR2 mutations were found in the heterozygous, homozygous, or compound heterozygous state."]
+- Mechanism classes in vitro (murine Prokr2 in HEK-293): [source: PMID:18826963 "Three mutations (L173R, W178S, P290S) impaired cell surface-targeting of the receptor."]; [source: PMID:18826963 "One mutation (Q210R) abolished ligand-binding."]; [source: PMID:18826963 "Finally, five mutations (R85C, R85H, R164Q, R268C, V331M) presumably impaired G protein-coupling of the receptor."]
+- Not dominant negative: [source: PMID:18826963 "This argues against a dominant negative effect of the mutations in vivo."]
+- Variants in unaffected people: [source: PMID:18826963 "Many of these mutations were, however, also found in clinically unaffected individuals, thus raising the question of their actual implication in the KS phenotype."]
+- Signalling bias: [source: PMID:24830383 "Four mutant receptors showing defective Gq signaling (R85C, R85H, R164Q, and V331M) could still recruit β-arrestins on ligand activation, which may cause biased signaling in vivo."]
+- Clinical range: [source: PMID:18559922 "Reproductive phenotypes ranged from absent to partial puberty to complete reversal of GnRH deficiency after discontinuation of therapy."]
 
 ### Mouse knockouts
 
-- Olfactory bulb and reproduction: [PMID:16537498 "Phenotypic analysis indicated that not Pkr1(-/-)but
-  Pkr2(-/-)mice exhibited hypoplasia of the OB."]; [PMID:16537498 "This abnormality was observed in the
-  early developmental stages of fetal OB in the Pkr2(-/-) mice."]; [PMID:16537498 "Immunohistochemical
-  analysis revealed that gonadotropin-releasing hormone neurons were absent in the hypothalamus in the
-  Pkr2(-/-) mice."]
-- Circadian output: [PMID:17202262 "We conclude that Prokr2 is not necessary for SCN cellular timekeeping
-  or entrainment, but it is an essential link for coordination of circadian behavior and physiology by the
-  SCN, especially in defining the onset and maintenance of circadian night."]
+- Olfactory bulb and reproduction: [source: PMID:16537498 "Phenotypic analysis indicated that not Pkr1(-/-)but Pkr2(-/-)mice exhibited hypoplasia of the OB."]; [source: PMID:16537498 "This abnormality was observed in the early developmental stages of fetal OB in the Pkr2(-/-) mice."]; [source: PMID:16537498 "Immunohistochemical analysis revealed that gonadotropin-releasing hormone neurons were absent in the hypothalamus in the Pkr2(-/-) mice."]
+- Circadian output: [source: PMID:17202262 "We conclude that Prokr2 is not necessary for SCN cellular timekeeping or entrainment, but it is an essential link for coordination of circadian behavior and physiology by the SCN, especially in defining the onset and maintenance of circadian night."]
 
 Necessary versus performs. Olfactory bulb development: the receptor on migrating progenitors transduces
 the PK2 guidance cue, the defect is present in the fetal bulb, and receptors in the same role (ROBO1,

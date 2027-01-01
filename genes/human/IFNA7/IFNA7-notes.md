@@ -30,24 +30,16 @@ UniProt keeps both as alternative names.
 
 The mature protein is a genuine product of virus-induced human leucocytes: it was purified
 from a Sendai-virus-induced leucocyte IFN preparation and identified by N-terminal
-sequencing and mass mapping [PMID:9425112 "The highly purified leucocyte IFN-alpha
-preparation was found to contain at least nine different IFN-alpha species: IFN-alpha1a,
-IFN-alpha2b, IFN-alpha4b, IFN-alpha7a, IFN-alpha8b, IFN-alpha10a, IFN-alpha14c,
-IFN-alpha17b and IFN-alpha21b."], and it is likewise a separable component of
-lymphoblastoid IFN [PMID:10638703 "Nine interferon-alpha subtypes, IFN-alpha1, IFN-alpha2,
-IFN-alpha5, IFN-alpha7, IFN-alpha8, IFN-alpha10, IFN-alpha14, IFN-alpha17, and
-IFN-alpha21, were separated from purified human lymphoblastoid IFN."]. Both lines are
+sequencing and mass mapping [source: PMID:9425112 "The highly purified leucocyte IFN-alpha preparation was found to contain at least nine different IFN-alpha species: IFN-alpha1a, IFN-alpha2b, IFN-alpha4b, IFN-alpha7a, IFN-alpha8b, IFN-alpha10a, IFN-alpha14c, IFN-alpha17b and IFN-alpha21b."], and it is likewise a separable component of
+lymphoblastoid IFN [source: PMID:10638703 "Nine interferon-alpha subtypes, IFN-alpha1, IFN-alpha2, IFN-alpha5, IFN-alpha7, IFN-alpha8, IFN-alpha10, IFN-alpha14, IFN-alpha17, and IFN-alpha21, were separated from purified human lymphoblastoid IFN."]. Both lines are
 direct evidence that the endogenous protein is secreted and recoverable from the
 extracellular medium.
 
 Allelic form: a PCR survey of pooled genomic DNA from over 28,000 individuals found only
-one circulating variant [PMID:8910771 "The results show that only one variant form for each
-of IFN-alpha 7, IFN-alpha 14, and IFN-alpha 21, namely, IFN-alpha 7a, IFN-alpha 14c, and
-IFN-alpha 21b, is detectable in the genomic DNA of the population examined."]. This matters
+one circulating variant [source: PMID:8910771 "The results show that only one variant form for each of IFN-alpha 7, IFN-alpha 14, and IFN-alpha 21, namely, IFN-alpha 7a, IFN-alpha 14c, and IFN-alpha 21b, is detectable in the genomic DNA of the population examined."]. This matters
 for the older literature, where "IFN-alpha J" and "IFN-alpha J1" denote sequences differing
 at one residue (position 107 of the mature chain: Lys in alpha J, Glu in alpha 7/J1)
-[PMID:2817813 "IFN alpha J and IFN-alpha 7 differ only by one amino acid, at position 107,
-where a lysine in IFN-alpha J has been replaced by a glutamic acid in the IFN-alpha 7."].
+[source: PMID:2817813 "IFN alpha J and IFN-alpha 7 differ only by one amino acid, at position 107, where a lysine in IFN-alpha J has been replaced by a glutamic acid in the IFN-alpha 7."].
 The P01567 mature chain has Glu at mature position 107 (checked against the SQ block), i.e.
 it is the IFN-alpha 7 / J1 form, not alpha J. Several NK-cell papers are about alpha J and
 are therefore evidence about a one-residue variant of this protein, not about it directly
@@ -58,29 +50,20 @@ are therefore evidence about a one-residue variant of this protein, not about it
 **Type I interferon receptor binding and cytokine activity (core).** Every functional
 property measured for this subtype runs through IFNAR. Purified bacterial IFN-alpha J1 has
 antiviral activity on human cells at a specific activity of 1.3 x 10^8 units/mg
-[PMID:2995168 "The bacterial IFN-alpha J1 was purified (to over 90% purity) to a specific
-activity of 1.3 X 10(8) units/mg."], [PMID:2995168 "IFN-alpha J1 exhibits a distinct
-antiviral activity."]. Lavoie 2011 measured association of all 12 subtypes with the
-isolated receptor ectodomains [PMID:21856167 "we have determined the binding affinities and
-rate constants of 12 human Alpha-IFN subtypes to isolated interferon receptor chains 1 and
-2."]; the abstract gives the ranges but not per-subtype values, so the paper establishes
+[source: PMID:2995168 "The bacterial IFN-alpha J1 was purified (to over 90% purity) to a specific activity of 1.3 X 10(8) units/mg."], [source: PMID:2995168 "IFN-alpha J1 exhibits a distinct antiviral activity."]. Lavoie 2011 measured association of all 12 subtypes with the
+isolated receptor ectodomains [source: PMID:21856167 "we have determined the binding affinities and rate constants of 12 human Alpha-IFN subtypes to isolated interferon receptor chains 1 and 2."]; the abstract gives the ranges but not per-subtype values, so the paper establishes
 that IFN-alpha7 was assayed against IFNAR1 and IFNAR2, not its individual constants. Direct
 receptor binding by the one-residue variant alpha J was shown on cells
-[PMID:2941494 "We demonstrate here directly that IFN-alpha J can bind to NK cells and can
-compete with [125I]IFN-alpha A for binding sites."], and the same study reports that the
+[source: PMID:2941494 "We demonstrate here directly that IFN-alpha J can bind to NK cells and can compete with [125I]IFN-alpha A for binding sites."], and the same study reports that the
 affinity is within an order of magnitude of IFN-alpha A on Daudi cells
-[PMID:2941494 "The relative Kd values for IFN-alpha A and IFN-alpha J are similar when
-measured with Daudi cells, where both IFN-alphas have potent antiproliferative effects."].
+[source: PMID:2941494 "The relative Kd values for IFN-alpha A and IFN-alpha J are similar when measured with Daudi cells, where both IFN-alphas have potent antiproliferative effects."].
 For the subtype itself, binding affinity in a human cell system tracked its biological
-output [PMID:10638703 "The relative effects with ACHN cells correlated well with their
-relative binding affinities."].
+output [source: PMID:10638703 "The relative effects with ACHN cells correlated well with their relative binding affinities."].
 
 Potency relative to other subtypes is middling and assay-dependent. In an IFN-inducible
 luciferase reporter line IFN-alpha7 sits in the third of four activity groups
-[PMID:25149396 "Group 3 consists of IFNα4 and IFNα7 with EC50 values of 29.7 ± 4.7 pM and
-40 ± 4.3 pM."]; in primary endothelial cells and fibroblasts it is in the high-activity
-class [PMID:20943413 "the classification of IFN-α subtypes with low (IFN-α1), intermediate
-(IFN-α2a, -4a, -4b, -5, -16, -21) and high (IFN-α2b, -6, -7, -8, -10, -14) activity"], and
+[source: PMID:25149396 "Group 3 consists of IFNα4 and IFNα7 with EC50 values of 29.7 ± 4.7 pM and 40 ± 4.3 pM."]; in primary endothelial cells and fibroblasts it is in the high-activity
+class [source: PMID:20943413 "the classification of IFN-α subtypes with low (IFN-α1), intermediate (IFN-α2a, -4a, -4b, -5, -16, -21) and high (IFN-α2b, -6, -7, -8, -10, -14) activity"], and
 PMID:25149396 explicitly notes the discrepancy with its own ranking. The honest summary is
 that the protein is a bona fide IFNAR agonist of intermediate potency whose rank order
 varies with cell type.
@@ -93,18 +76,11 @@ receptor, a catalytic activity or a non-receptor partner for this subtype.
 **Type I interferon-mediated signalling and antiviral defence (core).** Downstream
 signalling of the subtype was measured as 2'-5'-oligoadenylate synthetase induction in human
 renal carcinoma cells, alongside growth inhibition and virus suppression
-[PMID:10638703 "We tested their inhibitory effects on cell growth and replication of Semliki
-Forest virus (SFV) and vesicular stomatitis virus (VSV) and their induction of
-2',5'-oligoadenylate synthetase (2', 5'-OAS) in ACHN renal cell carcinoma cells."],
-[PMID:10638703 "In terms of all three activities, the nine subtypes had similar relative
-activities, with IFN-alpha10 the most active and IFN-alpha1 the least."]. The strongest
+[source: PMID:10638703 "We tested their inhibitory effects on cell growth and replication of Semliki Forest virus (SFV) and vesicular stomatitis virus (VSV) and their induction of 2',5'-oligoadenylate synthetase (2', 5'-OAS) in ACHN renal cell carcinoma cells."],
+[source: PMID:10638703 "In terms of all three activities, the nine subtypes had similar relative activities, with IFN-alpha10 the most active and IFN-alpha1 the least."]. The strongest
 antiviral evidence in a human tissue is the influenza A experiment in human lung explants,
 where exogenous IFN-alpha7 suppressed H3N2 replication more strongly than IFN-alpha2
-[PMID:31826721 "All of these subtypes (α4, α5, α6, α7, α10, α16 and α21) also exhibited
-antiviral activity, however, the degree of suppression strongly differed between the
-individual subtypes (Figure 4(B)). Direct comparison with the inhibitory effect of IFN-α2
-revealed that subtypes α1, α21 and α8 are less antiviral, while subtypes α6, α17, α10, α14,
-α7, α4, α5 and α16 displayed higher antiviral activity against H3N2 IAV (Figure 4(C))."].
+[source: PMID:31826721 "All of these subtypes (α4, α5, α6, α7, α10, α16 and α21) also exhibited antiviral activity, however, the degree of suppression strongly differed between the individual subtypes (Figure 4(B)). Direct comparison with the inhibitory effect of IFN-α2 revealed that subtypes α1, α21 and α8 are less antiviral, while subtypes α6, α17, α10, α14, α7, α4, α5 and α16 displayed higher antiviral activity against H3N2 IAV (Figure 4(C))."].
 That is recombinant protein applied to human tissue, so it supports the defence-response and
 signalling claims for the protein, and it is the basis for the one NEW row proposed here
 (GO:0051607 defense response to virus).
@@ -113,32 +89,20 @@ signalling claims for the protein, and it is the basis for the one NEW row propo
 for GO:0002323 is a family-level inference, but the primary literature on this particular
 subtype is partly adverse. Recombinant IFN-alpha J was found not to boost NK cytotoxicity at
 concentrations up to 10,000 units/ml on a 2 h exposure, while seven other subtypes did
-[PMID:6589637 "In contrast, recombinant human IFN-alpha J was found to be incapable of
-augmenting NK activity after exposure of cells for 2 hr to concentrations as high as 10,000
-units/ml."], and it blocked boosting by other subtypes
-[PMID:6589637 "IFN-alpha J appeared to interact with receptors for IFN on NK cells since it
-was found to interfere with the boosting of NK activity by other species of IFN-alpha."].
+[source: PMID:6589637 "In contrast, recombinant human IFN-alpha J was found to be incapable of augmenting NK activity after exposure of cells for 2 hr to concentrations as high as 10,000 units/ml."], and it blocked boosting by other subtypes
+[source: PMID:6589637 "IFN-alpha J appeared to interact with receptors for IFN on NK cells since it was found to interfere with the boosting of NK activity by other species of IFN-alpha."].
 The defect was not absolute: longer exposure restored it
-[PMID:6589637 "This inability of IFN-alpha J to boost NK activity was not complete because,
-after exposure of cells to a high concentration of IFN-alpha J (10,000 units/ml) for 18 hr,
-boosting of cytolysis was observed."], and the deficiency is not explained by receptor
-occupancy [PMID:2941494 "This suggests that the difference in receptor binding on NK cells
-in terms of equilibrium binding constants does not explain the inactivity of IFN-alpha J
-relative to IFN-alpha A on NK cells following a 2-h incubation."].
+[source: PMID:6589637 "This inability of IFN-alpha J to boost NK activity was not complete because, after exposure of cells to a high concentration of IFN-alpha J (10,000 units/ml) for 18 hr, boosting of cytolysis was observed."], and the deficiency is not explained by receptor
+occupancy [source: PMID:2941494 "This suggests that the difference in receptor binding on NK cells in terms of equilibrium binding constants does not explain the inactivity of IFN-alpha J relative to IFN-alpha A on NK cells following a 2-h incubation."].
 
 Against that, the one paper on IFN-alpha 7 itself reports the opposite result, and says so in
 its title: Platsoucas 1989 found reproducible NK augmentation by IFN-alpha 7, blocked by
 anti-IFN-alpha antibody, albeit requiring higher concentrations than alpha 2 or alpha 4
-[PMID:2817813 "IFN-alpha 7 augmented regularly and reproducibly NK cytotoxicity in 15 of 19
-normal donors examined (79%)."], [PMID:2817813 "whereas IFN-alpha 7, IFN-alpha 1 and
-IFN-delta 4 alpha 1 required significantly higher concentrations (3 ng/ml or higher)"],
-[PMID:2817813 "Sequential treatment of PBMC first with IFN-alpha 7 and then with other
-interferons did not prevent the augmentation of NK."]. The authors attribute the difference
+[source: PMID:2817813 "IFN-alpha 7 augmented regularly and reproducibly NK cytotoxicity in 15 of 19 normal donors examined (79%)."], [source: PMID:2817813 "whereas IFN-alpha 7, IFN-alpha 1 and IFN-delta 4 alpha 1 required significantly higher concentrations (3 ng/ml or higher)"],
+[source: PMID:2817813 "Sequential treatment of PBMC first with IFN-alpha 7 and then with other interferons did not prevent the augmentation of NK."]. The authors attribute the difference
 to the single residue 107 change. A later structure-activity study concluded that NK
 stimulation is conformational rather than sequence-local
-[PMID:2201435 "The observations suggest that the tertiary structure rather than any specific
-linear sequence of amino acids regulates the ability of the interferons to stimulate natural
-killer cell activity."].
+[source: PMID:2201435 "The observations suggest that the tertiary structure rather than any specific linear sequence of amino acids regulates the ability of the interferons to stimulate natural killer cell activity."].
 
 Reading for the review: the NK row is kept (non-core), because the subtype's own paper
 supports augmentation in human PBMC, while the adverse alpha J data are about a
@@ -148,32 +112,21 @@ discrepancy is recorded in `suggested_questions`, and no NEW NK term is proposed
 **Adaptive immunity, T cells, B cells, humoral response.** Nothing subtype-specific was
 found for IFNA7 for the GO:0002250 / GO:0002286 / GO:0002312 / GO:0006959 group. The
 underlying biology is well established for type I interferon as a class: pDC-derived
-IFN-alpha/beta generates plasma blasts [PMID:12932356 "Two pDC cytokines act sequentially,
-with IFN-alphabeta generating non-Ig-secreting plasma blasts and IL-6 inducing their
-differentiation into Ig-secreting plasma cells."], type I IFN reshapes human Th2 commitment
-[PMID:20554961 "type I IFN (IFN-alpha/beta) blocked human Th2 development and inhibited
-cytokine secretion from committed Th2 cells"], and IFN-alpha/beta is required for induction
-of NK cytotoxicity in the mouse LCMV system [PMID:11987821 "the importance of IFN-alpha/beta
-for induction of NK cell cytotoxicity"] (rodent in vivo; stated as such). Subtype-level
+IFN-alpha/beta generates plasma blasts [source: PMID:12932356 "Two pDC cytokines act sequentially, with IFN-alphabeta generating non-Ig-secreting plasma blasts and IL-6 inducing their differentiation into Ig-secreting plasma cells."], type I IFN reshapes human Th2 commitment
+[source: PMID:20554961 "type I IFN (IFN-alpha/beta) blocked human Th2 development and inhibited cytokine secretion from committed Th2 cells"], and IFN-alpha/beta is required for induction
+of NK cytotoxicity in the mouse LCMV system [source: PMID:11987821 "the importance of IFN-alpha/beta for induction of NK cell cytotoxicity"] (rodent in vivo; stated as such). Subtype-level
 differences in T-cell responses exist but were measured for other subtypes
-[PMID:14607926 "In dendritic cells, it was highly induced by IFN-alpha2 and IFN-alpha21 but
-much less efficiently by IFN-alpha1."]. All four rows are therefore kept as non-core,
+[source: PMID:14607926 "In dendritic cells, it was highly induced by IFN-alpha2 and IFN-alpha21 but much less efficiently by IFN-alpha1."]. All four rows are therefore kept as non-core,
 class-level inheritance, with no NEW rows.
 
 **Induction of the gene (not a function of the protein).** The IFNA7 promoter is
 preferentially activated by IRF-7 rather than IRF-3
-[PMID:10938111 "the human IFNB, IFNA1, and RANTES promoters were stimulated by IRF-3
-coexpression, whereas the IFNA4, IFNA7, and IFNA14 promoters were preferentially induced by
-IRF-7 only."], and a patient IRF7 E331V allele reduces IFNA7 promoter activation
-[PMID:31172279 "expression of IRF7 E331V in HEK293 cells demonstrated significantly reduced
-activation of both IFNA7 and IFNB promoters in a luciferase reporter gene expression assay
-compared to IRF7 wild type."]. This is regulation of the gene by IRF7; it is evidence that
+[source: PMID:10938111 "the human IFNB, IFNA1, and RANTES promoters were stimulated by IRF-3 coexpression, whereas the IFNA4, IFNA7, and IFNA14 promoters were preferentially induced by IRF-7 only."], and a patient IRF7 E331V allele reduces IFNA7 promoter activation
+[source: PMID:31172279 "expression of IRF7 E331V in HEK293 cells demonstrated significantly reduced activation of both IFNA7 and IFNB promoters in a luciferase reporter gene expression assay compared to IRF7 wild type."]. This is regulation of the gene by IRF7; it is evidence that
 the gene is virus-inducible, which is what the kept GO:0098586 and GO:0043330 rows record,
 and it is emphatically not a molecular function of the secreted protein. The one dsRNA-
 specific point worth noting is that this subtype was among those NOT induced during H3N2
-infection of human lung explants [PMID:31826721 "Next, we also investigated the antiviral
-potential of the seven remaining subtypes, which were not induced during H3N2 IAV
-infection."], which weakens any strong induction claim in that tissue and is why GO:0043330
+infection of human lung explants [source: PMID:31826721 "Next, we also investigated the antiviral potential of the seven remaining subtypes, which were not induced during H3N2 IAV infection."], which weakens any strong induction claim in that tissue and is why GO:0043330
 is kept as non-core rather than accepted.
 
 ## Row-by-row reading of the GOA file
@@ -277,12 +230,8 @@ the location they assert is independently established.
 
 The record is narrow but, where checkable, accurate. Its three findings verify against the
 cited abstracts: the IRF-7 versus IRF-3 promoter preference and the GAAA half-site result
-[PMID:10938111 "a single nucleotide substitution in either of the GAAA half-site motifs
-eliminated IRF-3 binding and transactivation activity but did not affect IRF-7 interaction
-or transactivation activity"]; the IRF7 E331V reporter result; and the S/MAR affinities
-[PMID:12515550 "The promoters of the IFNA10 and the IFNA7 genes have a moderate
-approximately 20% binding affinity to the nuclear matrix; the termination sequences show
-stronger association (70-80%) under our standardized conditions."].
+[source: PMID:10938111 "a single nucleotide substitution in either of the GAAA half-site motifs eliminated IRF-3 binding and transactivation activity but did not affect IRF-7 interaction or transactivation activity"]; the IRF7 E331V reporter result; and the S/MAR affinities
+[source: PMID:12515550 "The promoters of the IFNA10 and the IFNA7 genes have a moderate approximately 20% binding affinity to the nuclear matrix; the termination sequences show stronger association (70-80%) under our standardized conditions."].
 
 Three problems, recorded in `references[].reference_review` and as source defects:
 
@@ -339,19 +288,15 @@ below are what changed, what was added, and what was confirmed.
 1. **PMID:20943413 did not test IFN-alpha7 for antiviral protection.** The subtype ranking
    that places IFN-alpha7 in the high-activity class is an **ISG-transcript** ranking
    (IFIT1, ISG15, CXCL10, CXCL11, CCL8) in primary human lymphatic and blood endothelial
-   cells and fibroblasts [PMID:20943413 "Primary human LECs, BECs and fibroblasts isolated
-   from the same donor samples were treated with 100 pg/ml of recombinant"],
-   [PMID:20943413 "IFN-α2b, -6, -7, -8, -10 and -14 were the most potent inducers of ISG
-   expression with a 4–5-fold higher median level than elicited by IFN-α1."]. The paper's
+   cells and fibroblasts [source: PMID:20943413 "Primary human LECs, BECs and fibroblasts isolated from the same donor samples were treated with 100 pg/ml of recombinant"],
+   [source: PMID:20943413 "IFN-α2b, -6, -7, -8, -10 and -14 were the most potent inducers of ISG expression with a 4–5-fold higher median level than elicited by IFN-α1."]. The paper's
    influenza-protection experiment used only three subtypes as class representatives
-   [PMID:20943413 "IFN-α1, -2b and -4b were applied in representation of the established"],
+   [source: PMID:20943413 "IFN-α1, -2b and -4b were applied in representation of the established"],
    so it is evidence for signalling by IFN-alpha7, not for antiviral activity of
    IFN-alpha7. The rows are cited accordingly.
 2. **The PMID:25149396 EC50 is a human reporter-cell measurement**, which is worth stating
    because it is the one dose-response curve for this subtype: the assay is the HL116
-   IFN-inducible firefly luciferase line [PMID:25149396 "The bioactivity of each IFNα subtype
-   was evaluated using an HL116 reporter cell line, which contains an IFN-inducible firefly
-   luciferase reporter gene"], i.e. a direct readout of IFNAR-driven transcription by
+   IFN-inducible firefly luciferase line [source: PMID:25149396 "The bioactivity of each IFNα subtype was evaluated using an HL116 reporter cell line, which contains an IFN-inducible firefly luciferase reporter gene"], i.e. a direct readout of IFNAR-driven transcription by
    purified recombinant IFN-alpha7.
 3. **The IFNB1 comparator claim was wrong** and is corrected in the GO:0005126 bullet above.
 4. **Mature position 107 was recomputed, not taken on trust.** Mature chain 24..189 of
@@ -372,10 +317,7 @@ below are what changed, what was added, and what was confirmed.
 The one genuinely new piece of evidence found in this pass, and the only subtype-resolved
 **human** measurement of virus-driven induction of this gene. Purified human plasmacytoid
 dendritic cells were exposed to EBV and IFN-alpha subtype transcripts were measured
-[PMID:30952679 "IFN-α subtype transcription was characterized in purified pDCs at 1 and 5
-hours post-EBV exposure"], [PMID:30952679 "At 5 hours, EBV elicited mainly IFN-α1, IFN-α2,
-IFN-α5, IFN-α7, IFN-α14, and IFN-α17."], [PMID:30952679 "Thus, EBV sensing by pDCs results
-in the preferential production of IFN-α1, IFN-α2, IFN-α5, IFN-α7, IFN-α14, and IFN-α17."].
+[source: PMID:30952679 "IFN-α subtype transcription was characterized in purified pDCs at 1 and 5 hours post-EBV exposure"], [source: PMID:30952679 "At 5 hours, EBV elicited mainly IFN-α1, IFN-α2, IFN-α5, IFN-α7, IFN-α14, and IFN-α17."], [source: PMID:30952679 "Thus, EBV sensing by pDCs results in the preferential production of IFN-α1, IFN-α2, IFN-α5, IFN-α7, IFN-α14, and IFN-α17."].
 
 Two limits on what this shows, both respected in the review:
 

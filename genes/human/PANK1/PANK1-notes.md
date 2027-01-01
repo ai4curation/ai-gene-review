@@ -17,13 +17,13 @@ biosynthesis**: ATP-dependent phosphorylation of pantothenate (vitamin B5) to
 Mammals have three PanK genes (PANK1, PANK2, PANK3) expressing four catalytically
 active isoforms (PanK1α, PanK1β, PanK2, PanK3); PANK1 alone yields two isoforms
 (PanK1α = isoform 1; PanK1β = isoform 2) from alternate initiation exons sharing a
-common C-terminal catalytic core [PMID:23152917 "three genes express four catalytically active isoforms in mammals: PanK1α, PanK1β, PanK2 and PanK3"; "The α and β isoforms of PanK1 are encoded by different transcripts that arise from alternate initiation exons within the Pank1 gene"].
+common C-terminal catalytic core [source: PMID:23152917 "three genes express four catalytically active isoforms in mammals: PanK1α, PanK1β, PanK2 and PanK3"] [source: PMID:23152917 "The α and β isoforms of PanK1 are encoded by different transcripts that arise from alternate initiation exons within the Pank1 gene"].
 
 ## Allosteric regulation (feedback inhibition)
 
 - ACTIVITY REGULATION: "Regulated by feedback inhibition by CoA and its thioesters." [file:human/PANK1/PANK1-uniprot.txt, ECO:0000269|PubMed:17631502].
-- Crystal structures of the PanK1α and PanK3 catalytic cores in complex with acetyl-CoA (a feedback inhibitor) explain the allosteric regulation [PMID:17631502 "we report the homodimeric structures of the catalytic cores of PanK1alpha and PanK3 in complex with acetyl-CoA, a feedback inhibitor... the inhibitor-bound structures explain the basis for the allosteric regulation by CoA thioesters"]. This is the basis of the IDA **acetyl-CoA binding** (GO:1905502) annotation and the FT acetyl-CoA BINDING sites at residues 417/420/432.
-- Enzyme is a **homodimer** [file:human/PANK1/PANK1-uniprot.txt SUBUNIT: "Homodimer." ECO:0000269|PubMed:17631502; PMID:17631502 "homodimeric structures of the catalytic cores"]. Basis of GO:0042803 protein homodimerization activity (IDA). Each monomer adopts an actin-kinase / actin-like ATPase fold [PMID:17631502 "Each monomer adopts a fold of the actin kinase superfamily"].
+- Crystal structures of the PanK1α and PanK3 catalytic cores in complex with acetyl-CoA (a feedback inhibitor) explain the allosteric regulation [source: PMID:17631502 "we report the homodimeric structures of the catalytic cores of PanK1alpha and PanK3 in complex with acetyl-CoA, a feedback inhibitor... the inhibitor-bound structures explain the basis for the allosteric regulation by CoA thioesters"]. This is the basis of the IDA **acetyl-CoA binding** (GO:1905502) annotation and the FT acetyl-CoA BINDING sites at residues 417/420/432.
+- Enzyme is a **homodimer** [source: file:human/PANK1/PANK1-uniprot.txt "Homodimer."] (SUBUNIT) [source: PMID:17631502 "homodimeric structures of the catalytic cores"] (ECO:0000269|PubMed:17631502). Basis of GO:0042803 protein homodimerization activity (IDA). Each monomer adopts an actin-kinase / actin-like ATPase fold [source: PMID:17631502 "Each monomer adopts a fold of the actin kinase superfamily"].
 
 ## Subcellular localization (isoform-specific)
 
@@ -43,12 +43,12 @@ unambiguous: the LONGER α protein (isoform 1, 598 aa) is nuclear/nucleolar and 
 (PMID:23152917) are therefore isoform-specific but reflect genuine biology of the protein.
 
 The IDA "cytoplasm" (GO:0005737) annotation from PMID:14523052 reflects the earlier study,
-where increased hPanK1α protein was "localized in the cytoplasm" [PMID:14523052 "higher hPanK1 protein, localized in the cytoplasm"]. Alfonso-Pecchio 2012 explicitly notes this earlier cytoplasmic interpretation conflated abundant cytosolic PanK1β with the minor nuclear PanK1α [PMID:23152917 "the majority of the PanK1 was cytosolic PanK1β rather than the minor nuclear PanK1α component"]. Both cytoplasm/cytosol and nucleus/nucleolus are retained as real (isoform-dependent) locations.
+where increased hPanK1α protein was "localized in the cytoplasm" [source: PMID:14523052 "higher hPanK1 protein, localized in the cytoplasm"]. Alfonso-Pecchio 2012 explicitly notes this earlier cytoplasmic interpretation conflated abundant cytosolic PanK1β with the minor nuclear PanK1α [source: PMID:23152917 "the majority of the PanK1 was cytosolic PanK1β rather than the minor nuclear PanK1α component"]. Both cytoplasm/cytosol and nucleus/nucleolus are retained as real (isoform-dependent) locations.
 
 ## Tissue expression / regulation
 
 - Isoform 1 expressed at high levels in brain, heart, kidney, liver, skeletal muscle, testis [file:human/PANK1/PANK1-uniprot.txt TISSUE SPECIFICITY, PubMed:11809413, PubMed:14523052].
-- Induced by bezafibrate, a PPARα agonist; PANK1α mRNA specifically up-regulated, raising CoA biosynthetic flux and steady-state CoA in HepG2 cells [PMID:14523052 "Bezafibrate (BF)... specifically increased hPANK1alpha mRNA expression"; "The enhanced hPANK1alpha gene expression translated into increased activity of the CoA biosynthetic pathway and established a higher steady-state CoA level"]. Establishes PPARα-PANK1α axis as a control point for hepatic CoA. This is a transcriptional/regulatory context, not a molecular function of the PANK1 protein itself.
+- Induced by bezafibrate, a PPARα agonist; PANK1α mRNA specifically up-regulated, raising CoA biosynthetic flux and steady-state CoA in HepG2 cells [source: PMID:14523052 "Bezafibrate (BF)... specifically increased hPANK1alpha mRNA expression"] [source: PMID:14523052 "The enhanced hPANK1alpha gene expression translated into increased activity of the CoA biosynthetic pathway and established a higher steady-state CoA level"]. Establishes PPARα-PANK1α axis as a control point for hepatic CoA. This is a transcriptional/regulatory context, not a molecular function of the PANK1 protein itself.
 
 ## Disease context
 

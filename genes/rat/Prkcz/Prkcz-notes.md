@@ -15,8 +15,7 @@
   Recorded as source defects (EC-to-GO mapping is too specific for EC 2.7.11.13, which covers
   all PKC isoforms; donor human annotation should be checked).
 - Stress fiber IDA (PMID:16525020): the full text states PKCzeta staining was diffuse where
-  actin remained in stress fibres ["Away from the dorsal surface, most actin filaments remained
-  in the form of stress fibers, and the staining pattern of PKCzeta was diffuse."]; PKCzeta
+  actin remained in stress fibres [source: PMID:16525020 "Away from the dorsal surface, most actin filaments remained in the form of stress fibers, and the staining pattern of PKCzeta was diffuse."]; PKCzeta
   colocalised with insulin-induced cortical actin structures. MODIFY to cortical actin
   cytoskeleton (GO:0030864) and source defect.
 - IMP-coded CC rows (Schaffer collateral-CA1 synapse, glutamatergic synapse, PMID:18667614):

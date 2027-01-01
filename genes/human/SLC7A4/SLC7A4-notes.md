@@ -12,16 +12,12 @@ not a demonstrated function. For two decades its transport function was uncertai
 
 - 1998 (PMID:9598310, Sperandeo et al., Genomics): cloned SLC7A4 by EST screening,
   mapped it to the VCFS-deleted region 22q11.2, named it a CAA transporter by
-  homology. Reported a preliminary oocyte result — [PMID:9598310 "Microinjection
-  of SLC7A4 mRNA into Xenopus laevis oocytes demonstrates a significant stimulation
-  of CAA transport."] and [PMID:9598310 "SLC7A4 displays high homology with SLC7A1
-  and SLC7A2, two previously known CAA transporters."]. Abstract-only in cache;
+  homology. Reported a preliminary oocyte result — [source: PMID:9598310 "Microinjection of SLC7A4 mRNA into Xenopus laevis oocytes demonstrates a significant stimulation of CAA transport."] and [source: PMID:9598310 "SLC7A4 displays high homology with SLC7A1 and SLC7A2, two previously known CAA transporters."]. Abstract-only in cache;
   this oocyte CAA-transport claim was **not reproduced** by later work.
 - 2002 (PMID:12049641, Wolf et al., Biochem J — NOT cached; title in UniProt):
   "Expression of solute carrier 7A4 (SLC7A4) in the plasma membrane is not
   sufficient to mediate amino acid transport activity." Established PM localization
-  but found no cationic-AA transport. UniProt CC:FUNCTION records: [file:human/SLC7A4/SLC7A4-uniprot.txt
-  "Does not transport the cationic amino acids arginine or lysine"].
+  but found no cationic-AA transport. UniProt CC:FUNCTION records: [source: file:human/SLC7A4/SLC7A4-uniprot.txt "Does not transport the cationic amino acids arginine or lysine"].
 
 ## Resolved in 2026 — SLC7A4 is a pH-gated L-leucine transporter
 
@@ -29,24 +25,16 @@ PMID:41904136 (Kolokouris et al., Nat Commun 2026; cryo-EM of the plant homologu
 CAT4 + transport assays/MD on human SLC7A4). This is the definitive functional
 characterization and supersedes the "uncertain / cationic" picture:
 
-- [PMID:41904136 "we show that the plasma membrane amino acid transporter SLC7A4 is
-  regulated by low extracellular pH and functions as a leucine transporter in human
-  cells"] — establishes the MF (L-leucine transporter), the location (plasma
+- [source: PMID:41904136 "we show that the plasma membrane amino acid transporter SLC7A4 is regulated by low extracellular pH and functions as a leucine transporter in human cells"] — establishes the MF (L-leucine transporter), the location (plasma
   membrane), and pH regulation.
-- Does NOT transport cationic amino acids: [PMID:41904136 "studies utilising Xenopus
-  oocytes demonstrated that human SLC7A4 does not transport the cationic amino acids
-  arginine or lysine"]. So GO:0015174 basic amino acid transmembrane transporter
+- Does NOT transport cationic amino acids: [source: PMID:41904136 "studies utilising Xenopus oocytes demonstrated that human SLC7A4 does not transport the cationic amino acids arginine or lysine"]. So GO:0015174 basic amino acid transmembrane transporter
   activity (and the IEA-inferred GO:1990822 basic amino acid transmembrane transport)
   are **contradicted**, not merely over-general.
-- Activity is acid-activated: [PMID:41904136 "we observed a substantial increase in
-  L-Leu uptake at pH 6.5 and 5.5 compared to pH 7.5 in HCT-116 cells, indicating that
-  SLC7A4 is activated at acidic pH"]. UniProt: pH optimum 6.5/5.5; Glu125 (TM3) is the
+- Activity is acid-activated: [source: PMID:41904136 "we observed a substantial increase in L-Leu uptake at pH 6.5 and 5.5 compared to pH 7.5 in HCT-116 cells, indicating that SLC7A4 is activated at acidic pH"]. UniProt: pH optimum 6.5/5.5; Glu125 (TM3) is the
   pH sensor (MUTAGEN E125Q/E125S abolish acidic activation).
 - Selectivity is tunable: a triple mutant V332S/L336S/L394M switches affinity toward
   L-Arg, showing the WT pocket is leucine-selective by design (UniProt MUTAGEN).
-- Tissue context consistent with a pH-responsive role: [PMID:41904136 "SLC7A4
-  enrichment in the choroid plexus (blood-brain barrier) and testis, with secondary
-  expression reported in placental trophoblasts"].
+- Tissue context consistent with a pH-responsive role: [source: PMID:41904136 "SLC7A4 enrichment in the choroid plexus (blood–brain barrier)72 and testis73, with secondary expression reported in placental trophoblasts74."].
 
 ## Localization
 

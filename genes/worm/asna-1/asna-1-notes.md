@@ -5,8 +5,7 @@
   (ASNA_CAEEL, 342 aa, 17 GOA rows).
 - No deep-research API keys; manual research in `asna-1-deep-research-manual.md`.
 - PMID:23705068 was flagged by the workflow as a key paper. Full text read: it mentions
-  asna-1 only as a control strain (Figure 4-figure supplement 3E) [PMID:23705068
-  "asna-1 encodes a protein required for proper DAF-7/TGF-β function and an asna-1(−) mutation causes L1 arrest (Kao et al., 2007)."].
+  asna-1 only as a control strain (Figure 4-figure supplement 3E) [source: PMID:23705068 "asna-1 encodes a protein required for proper DAF-7/TGF-β function and an asna-1(−) mutation causes L1 arrest (Kao et al., 2007)."].
   Not used to support any annotation; relevance LOW.
 
 ## Decisions

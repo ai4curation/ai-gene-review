@@ -2,7 +2,7 @@
 
 ## Two loci encode the same protein
 
-Bard and Janeczko reported the S8 locus in *Leishmania*. Their sequence record X62942.1 identifies the source as `/organism="Leishmania major"` and `/strain="LT252"`. I compared the two CDS translations (CAA44714.1 and CAA44715.1) with P25204. Each matches all 220 residues. The Friedlin reference names are RPS8A (LmjF24.2070) and RPS8B (LmjF24.2080). The protein sequence cannot distinguish the copy of origin. [PMID:1741265, “Sequence and genomic locus of a Leishmania protein homologous to rat ribosomal protein S8.”](https://pubmed.ncbi.nlm.nih.gov/1741265/) · [Deposited sequence X62942.1](https://www.ncbi.nlm.nih.gov/nuccore/X62942.1) · [UniProt P25204](https://www.uniprot.org/uniprotkb/P25204/entry)
+Bard and Janeczko reported the S8 locus in *Leishmania*. Their sequence record X62942.1 identifies the source as `/organism="Leishmania major"` and `/strain="LT252"`. I compared the two CDS translations (CAA44714.1 and CAA44715.1) with P25204. Each matches all 220 residues. The Friedlin reference names are RPS8A (LmjF24.2070) and RPS8B (LmjF24.2080). The protein sequence cannot distinguish the copy of origin. "Sequence and genomic locus of a Leishmania protein homologous to rat ribosomal protein S8." (PMID:1741265) · [Deposited sequence X62942.1](https://www.ncbi.nlm.nih.gov/nuccore/X62942.1) · [UniProt P25204](https://www.uniprot.org/uniprotkb/P25204/entry)
 
 ## The parental 80S structure
 

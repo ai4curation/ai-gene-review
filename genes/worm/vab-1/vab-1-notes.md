@@ -10,7 +10,7 @@
   12533508, 18555774, 26903502, 22363657.
 - PMID:22363657 was flagged by the workflow as a key VAB-1 paper, but it is the RHGF-2
   RhoGEF paper; it mentions VAB-1 only as an unpublished Y2H hit with MPZ-1
-  [PMID:22363657 "another positive in our yeast two-hybrid screening with MPZ-1 was VAB-1 (unpublished data)"].
+  [source: PMID:22363657 "another positive in our yeast two-hybrid screening with MPZ-1 was VAB-1 (unpublished data)"].
   Recorded with LOW relevance.
 
 ### Decisions
@@ -39,6 +39,6 @@
 ## Spermatheca development (UniProt statement, checked 2026-10-30)
 - UniProt says VAB-1 "Might play a role in spermatheca morphogenesis" (PMID:25529479). In that
   paper vab-1 and vab-2 mutations enhance the reproductive phenotype of nhr-6 RNAi, giving spermathecae with fewer cells
-  [PMID:25529479 "nhr-6 RNAi in vab-1 and vab-2 mutants generated spermathecae with significantly reduced cell numbers"].
+  [source: PMID:25529479 "nhr-6 RNAi in vab-1 and vab-2 mutants generated spermathecae with significantly reduced cell numbers"].
   This is an enhancer interaction in a sensitized background. It is not a direct role, so no GO
   term is proposed; it is noted here only.

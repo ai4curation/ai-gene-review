@@ -27,7 +27,7 @@ to human CAPSL (Q8WWF8). ProtNLM2 output was not consulted.
     position-12 Glu, so they are probably not calcium-binding.
 
 ### What is experimental in mouse
-- iECKO (Capsl flox/flox; Pdgfb-iCreER, tamoxifen P1-P3) at P5 [PMID:39264149 "the radial vascular growth, vessel density, and vascular branching were dramatically reduced in P5 iECKO retina relative to Ctrl mice"]:
+- iECKO (Capsl flox/flox; Pdgfb-iCreER, tamoxifen P1-P3) at P5 [source: PMID:39264149 "the radial vascular growth, vessel density, and vascular branching were dramatically reduced in P5 iECKO retina relative to Ctrl mice"]:
   - less radial outgrowth, lower vessel density and branching, fewer tip cells and filopodia;
   - lower EdU+ endothelial proliferation;
   - more vessel regression (empty Collagen IV sleeves);
@@ -37,8 +37,8 @@ to human CAPSL (Q8WWF8). ProtNLM2 output was not consulted.
   - the defect is resolved by P21;
   - MYC target genes are reduced in mouse lung (RT-qPCR).
 - Normal in iECKO retinas: astrocytes, VEGFA, pericytes, barrier integrity and fibronectin
-  [PMID:39264149 "In conclusion, EC-specific knockout of Capsl may mainly lead to defects in retinal vascular ECs rather than other vascular-associated cells."].
-- 3T3-L1 (mouse cell line): Capsl KO enhanced adipogenic differentiation [PMID:31186450 "CapslKO cells showed enhanced propensity for differentiation, while CapslOE cells showed no proper lipid accumulation"]. Not annotated.
+  [source: PMID:39264149 "In conclusion, EC-specific knockout of Capsl may mainly lead to defects in retinal vascular ECs rather than other vascular-associated cells."].
+- 3T3-L1 (mouse cell line): Capsl KO enhanced adipogenic differentiation [source: PMID:31186450 "CapslKO cells showed enhanced propensity for differentiation, while CapslOE cells showed no proper lipid accumulation"]. Not annotated.
 
 ### What is NOT experimental in mouse
 - All mechanistic data come from human HRECs, not mouse:

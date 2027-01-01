@@ -20,21 +20,13 @@ with the completed PA1055 (ShaC) and PA1057 (ShaE) reviews.
 ### What PMID:16030218 shows
 
 - Whole-cluster complementation of E. coli TO114, lost when PA1054 is
-  deleted; the abstract reports disruption of PA1054 only [PMID:16030218 "We disrupted PA1054 (a shaA
-  homologue gene) and determined its effect on Na+ tolerance during growth,
-  Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1059 mutant, so IMP looks wrong for PA1059 (full text not read).
+  deleted; the abstract reports disruption of PA1054 only [source: PMID:16030218 "We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1059 mutant, so IMP looks wrong for PA1059 (full text not read).
 
 ### MrpG biology (family)
 
-- MrpG-P81A [PMID:29218041 "MrpG-P81A in category 7 did not retain Na+/H+
-  antiport activity, but it was able to complement the sodium sensitivity of
-  the E. coli KNabc."].
-- MrpG = MBH subunit C [PMID:29754813 "Indeed, MBH subunit C P88 is
-  equivalent to P81 in MrpG and in a previous study it was demonstrated that
-  the H+/Na+ antiporter activity of Mrp was abolished when P81 is substituted
-  by an alanine or a glycine"].
-- Three-TMH subunit [PMID:36241630 "Each of the small subunits MrpC, MrpF,
-  and MrpG consists of a linear arrangement of three TMH each."].
+- MrpG-P81A [source: PMID:29218041 "MrpG-P81A in category 7 did not retain Na+/H+ antiport activity, but it was able to complement the sodium sensitivity of the E. coli KNabc."].
+- MrpG = MBH subunit C [source: PMID:29754813 "Indeed, MBH subunit C P88 is equivalent to P81 in MrpG and in a previous study it was demonstrated that the H+/Na+ antiporter activity of Mrp was abolished when P81 is substituted by an alanine or a glycine"].
+- Three-TMH subunit [source: PMID:36241630 "Each of the small subunits MrpC, MrpF, and MrpG consists of a linear arrangement of three TMH each."].
 
 ### PAINT node (PA1059-bioinformatics/RESULTS.md)
 

@@ -19,8 +19,8 @@ Alphavirus nsP1 caps viral mRNA by an unconventional two-step mechanism that is 
 
 Experimental support on VEEV nsP1 specifically (this backer was chosen because it carries ECO:0000269 for RHEA:46948, whereas Sindbis P03317, Semliki Forest P08411, CHIKV Q8JUX6/Q5XXP4 carry it only as ECO:0000250 by similarity to P27282):
 
-- [PMID:26041283 "This enzyme harbors methyltransferase (MTase) and nsP1 guanylylation (GT) activities catalyzing the transfer of the methyl group from S-adenosylmethionine (AdoMet) to the N7 position of a GTP molecule followed by the formation of an m(7)GMP-nsP1 adduct."] — Li et al. 2015, J Virol; biochemical characterization of VEEV nsP1, the ECO:0000269 source for RHEA:46948.
-- [PMID:26041283 "The MTase and GT reaction activities were followed using a nonhydrolyzable GTP (GIDP) substrate and an original Western blot assay using anti-m3G/m(7)G-cap monoclonal antibody, respectively."]
+- [source: PMID:26041283 "This enzyme harbors methyltransferase (MTase) and nsP1 guanylylation (GT) activities catalyzing the transfer of the methyl group from S-adenosylmethionine (AdoMet) to the N7 position of a GTP molecule followed by the formation of an m(7)GMP-nsP1 adduct."] — Li et al. 2015, J Virol; biochemical characterization of VEEV nsP1, the ECO:0000269 source for RHEA:46948.
+- [source: PMID:26041283 "The MTase and GT reaction activities were followed using a nonhydrolyzable GTP (GIDP) substrate and an original Western blot assay using anti-m3G/m(7)G-cap monoclonal antibody, respectively."]
 
 Direction: UniProt lists RHEA:46948 without a PhysiologicalDirection override, so the default written direction (GTP + SAM = N7-methyl-GTP + SAH) is used for the proposed definition, matching the exactMatch target.
 

@@ -14,33 +14,25 @@ sequence, so those data apply to this entry.
 ## Identity and structure
 
 - GH1 (glycoside hydrolase family 1), clan GH-A, (beta/alpha)8 barrel; homotetramer
-  [PMID:9299327 "The enzyme is a tetramer with subunit molecular mass at 60 kDa"].
+  [source: PMID:9299327 "The enzyme is a tetramer with subunit molecular mass at 60 kDa"].
 - Cloned from strain MT-4; 489 aa; no homology to E. coli lacZ
-  [PMID:2121622 "There appears to be no evident similarity between this and the
-  Escherichia coli lacZ sequence, thus suggesting that the two enzymes have
-  analogous function, but are not homologous."].
+  [source: PMID:2121622 "There appears to be no evident similarity between this and the Escherichia coli lacZ sequence, thus suggesting that the two enzymes have analogous function, but are not homologous."].
 - Active site at centre of barrel top face; a tunnel likely binds oligosaccharides
-  [PMID:9299327 "probably acts as the binding site for extended oligosaccharide substrates"].
+  [source: PMID:9299327 "probably acts as the binding site for extended oligosaccharide substrates"].
 - Retaining mechanism: Glu387 nucleophile, Glu206 acid/base
-  [PMID:9860840 "Glu387, which acts as the nucleophile of the reaction, and Glu206,
-  which acts as the general acid/base catalyst"]; [PMID:9010932 "The Glu387-->Gln mutant
-  showed no detectable activity"].
+  [source: PMID:9860840 "Glu387, which acts as the nucleophile of the reaction, and Glu206, which acts as the general acid/base catalyst"]; [source: PMID:9010932 "The Glu387-->Gln mutant showed no detectable activity"].
 - In vivo lysine N-epsilon-methylation affects thermal stability and aggregation (PMID:14660666).
 
 ## Activity / specificity (experimental)
 
-- Purified as a thermostable beta-galactosidase [PMID:2105216 "A thermophilic and
-  thermostable beta-galactosidase activity was purified to homogeneity from crude
-  extracts of the archaebacterium Sulfolobus solfataricus"].
+- Purified as a thermostable beta-galactosidase [source: PMID:2105216 "A thermophilic and thermostable beta-galactosidase activity was purified to homogeneity from crude extracts of the archaebacterium Sulfolobus solfataricus"].
 - Same protein is the beta-glucosidase, and beta-glucosides/beta-fucosides are the
-  preferred substrates [PMID:16348503 "chromogenic beta-d-galactosides and
-  beta-d-glucosides are hydrolyzed at a common active site and that beta-glucosides
-  and beta-fucosides represent the preferred substrates"].
+  preferred substrates [source: PMID:16348503 "chromogenic beta-d-galactosides and beta-d-glucosides are hydrolyzed at a common active site and that beta-glucosides and beta-fucosides represent the preferred substrates"].
 - Broad specificity, exo-acting at non-reducing end, hydrolyses beta-linked
   di/oligosaccharides including cello-oligosaccharides
-  [PMID:8484908 "has broad specificity for beta-D-gluco-, fuco- and galacto-sides"];
-  [PMID:8484908 "cellotetraose > cellotriose > cellobiose"];
-  [PMID:8484908 "The cleavage occurred at the non-reducing end of the oligosaccharide"].
+  [source: PMID:8484908 "has broad specificity for beta-D-gluco-, fuco- and galacto-sides"];
+  [source: PMID:8484908 "cellotetraose > cellotriose > cellobiose"];
+  [source: PMID:8484908 "The cleavage occurred at the non-reducing end of the oligosaccharide"].
 - Retaining GH1 enzymes also transglycosylate; LacS from P2 is used to make
   galacto-oligosaccharides from lactose in vitro (PMID:23411285). This is a
   biotechnological side reaction of the hydrolase mechanism, not a physiological
@@ -51,14 +43,10 @@ sequence, so those data apply to this entry.
 
 - S. solfataricus grows on lactose; a deletion mutant (GthetaW) lacking lacS (and the
   flanking lacTr/SSO3017 putative MFS transporter and xylS) cannot grow on lactose;
-  complementation requires both lacS and lacTr [PMID:12813089 "The presence of both
-  lacS and lacTr was necessary to sustain growth on the specific sugar and hence to
-  complement the mutation"]. LacS performs the hydrolytic step of lactose
+  complementation requires both lacS and lacTr [source: PMID:12813089 "The presence of both lacS and lacTr was necessary to sustain growth on the specific sugar and hence to complement the mutation"]. LacS performs the hydrolytic step of lactose
   utilisation; lacTr is presumably needed for uptake.
 - lacS expression is under a catabolite-repression-like transcriptional control
-  together with malA and the alpha-amylase [PMID:10383958 "acts at the level of
-  transcription to coordinate synthesis of three physically unlinked glycosyl
-  hydrolases implicated in carbohydrate utilization"]; see also PMID:10430566,
+  together with malA and the alpha-amylase [source: PMID:10383958 "acts at the level of transcription to coordinate synthesis of three physically unlinked glycosyl hydrolases implicated in carbohydrate utilization"]; see also PMID:10430566,
   PMID:15342498.
 - Intracellular enzyme (purified from crude cell extracts; no signal peptide in UniProt).
   Not used for a NEW CC annotation (no direct localisation experiment found).
@@ -82,11 +70,7 @@ sequence, so those data apply to this entry.
     seeded only by AT3G06510 (SFR2), plus a negated IRD for GO:0008422
     beta-glucosidase (i.e. PAINT asserts loss of beta-glucosidase at that node).
   - SFR2 is a plant chloroplast outer-envelope galactolipid:galactolipid
-    galactosyltransferase that has lost hydrolase activity [PMID:25100720 "SFR2 has no
-    detectable hydrolase activity, although its catalytic site is highly conserved with
-    that of family 1 glycosyl hydrolases."]; [PMID:20798281 "SFR2 processively
-    transfers galactosyl residues from the abundant monogalactolipid to different
-    galactolipid acceptors"].
+    galactosyltransferase that has lost hydrolase activity [source: PMID:25100720 "SFR2 has no detectable hydrolase activity, although its catalytic site is highly conserved with that of family 1 glycosyl hydrolases."]; [source: PMID:20798281 "SFR2 processively transfers galactosyl residues from the abundant monogalactolipid to different galactolipid acceptors"].
   - PANTHER HMM scoring places lacS and the other crenarchaeal/Pyrococcus GH1
     beta-galactosidases (P14288 bgaS, P50388 bglY, O52629) in subfamily
     PTHR10353:SF209 "GALACTOLIPID GALACTOSYLTRANSFERASE SFR2, CHLOROPLASTIC"

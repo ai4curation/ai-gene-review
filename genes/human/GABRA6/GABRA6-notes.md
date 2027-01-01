@@ -40,8 +40,7 @@ no single subunit has the activity on its own (hence `contributes_to`).
 The alpha-6 subunit is the most restricted of the six alpha subunits:
 
 - **Cerebellar granule cells.** Human alpha-6 mRNA is in the granule cell layer of the human
-  cerebellar cortex [PMID:8632757, "In situ hybridization histochemistry reveals the alpha 6
-  mRNA to be located within the granule cell layer of the human cerebellar cortex."]; UniProt
+  cerebellar cortex [source: PMID:8632757 "In situ hybridization histochemistry reveals the alpha 6 mRNA to be located within the granule cell layer of the human cerebellar cortex."]; UniProt
   TISSUE SPECIFICITY (ECO:0000269 on the same paper) says "Expressed in brain, in cerebellar
   granule cells."; the 2026 rat cerebellar structure paper states "The GABAAR α6 subunit is
   almost exclusively expressed at the cerebellar granule cells (27) and contributes to
