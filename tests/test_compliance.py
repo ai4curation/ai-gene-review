@@ -404,3 +404,22 @@ def test_kept_nd_earns_no_credit(tmp_path):
     assert not {"nd_search_support", "nd_stale_support"} & {
         s.slot_name for s in report.aggregated_scores
     }
+
+
+@pytest.mark.parametrize("role,action,counted", [
+    (None, "ACCEPT", 1),
+    ("SUPPORTS", "ACCEPT", 1),
+    # a quote declared not to be evidence for the term earns no credit for keeping it
+    ("CONTRADICTS", "ACCEPT", 0),
+    ("CONSISTENT_WITH", "ACCEPT", 0),
+    # a paper quoted against the term is the evidence for rejecting it
+    ("CONTRADICTS", "REMOVE", 1),
+    ("CONTRADICTS", "MARK_AS_OVER_ANNOTATED", 1),
+    ("CONSISTENT_WITH", "REMOVE", 0),
+])
+def test_literature_quote_respects_support_role(tmp_path, role, action, counted):
+    item = {"reference_id": "PMID:1", "supporting_text": "A quote"}
+    if role:
+        item["support_role"] = role
+    report = analyze(tmp_path, [annotation("IDA", action, supported_by=[item])])
+    assert metric(report, "literature_support").populated == counted

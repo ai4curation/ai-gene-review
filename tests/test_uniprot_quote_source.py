@@ -697,10 +697,33 @@ def test_label_only_message_covers_declared_items(tmp_path):
     [issue] = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
     assert not issue.message.startswith("Every supporting_text")
     assert "support_role" in issue.message
-    assert "CONTRADICTS never count as evidence" in issue.suggestion
+    assert "CONSISTENT_WITH never count as evidence" in issue.suggestion
 
 
 def test_malformed_supported_by_item_does_not_crash():
     data = _review([])
     data["existing_annotations"] = [_row(["PMID:1", SERA_NAME])]
     assert _label_only(data) == []
+
+
+@pytest.mark.parametrize("action,expected", [
+    # a paper quoted against the term is the evidence for rejecting it
+    ("REMOVE", []),
+    ("MARK_AS_OVER_ANNOTATED", []),
+    # but it is no evidence for keeping the term
+    ("ACCEPT", ["existing_annotations[0].review.supported_by"]),
+    ("KEEP_AS_NON_CORE", ["existing_annotations[0].review.supported_by"]),
+    ("UNDECIDED", ["existing_annotations[0].review.supported_by"]),
+])
+def test_contradicting_paper_is_evidence_only_for_rejecting_the_term(action, expected):
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "CONTRADICTS"), _role(PAPER, "CONTRADICTS")],
+                                         action=action)]
+    assert _label_only(data) == expected
+
+
+@pytest.mark.parametrize("action", ["REMOVE", "ACCEPT"])
+def test_consistent_with_is_never_evidence(action):
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME, _role(PAPER, "CONSISTENT_WITH")], action=action)]
+    assert _label_only(data) == ["existing_annotations[0].review.supported_by"]

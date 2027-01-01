@@ -1065,13 +1065,17 @@ and say in `reason` that no evidence was found.
 
 **Say why you quote a label, or drop it.** A UniProt label beside real evidence
 is usually noise: drop it when it repeats evidence already cited. When you quote
-one on purpose, say so with `support_role` on the `supported_by` item:
-`CONSISTENT_WITH` (the record agrees, but this is not evidence) or `CONTRADICTS`
-(the quote stands against the claim, or shows the keyword or ARBA line a wrong
-annotation rests on). A declared quote does not raise the per-quote label
-warnings. Absent means `SUPPORTS`, and only `SUPPORTS` items count as evidence,
-so a declared role never clears `uniprot_quote_label_only_support`; a `DR   GO;`
-quote stays an error whatever its role.
+one on purpose, say so with `support_role` on the `supported_by` item. The role
+is relative to the annotated term, not to your verdict: `CONSISTENT_WITH` (the
+record agrees with the term, but this is not evidence) or `CONTRADICTS` (the
+quote stands against the term). On a `REMOVE` row, the ARBA line the annotation
+rests on is `CONTRADICTS`, and so is a paper that refutes the term; the paper
+is the evidence for the removal. A declared label quote does not raise the
+per-quote label warnings but is still a label, so it never clears
+`uniprot_quote_label_only_support`. What counts as evidence there, and for the
+compliance score's literature quote, is a `SUPPORTS` item (the default), or a
+`CONTRADICTS` item on a `REMOVE` or `MARK_AS_OVER_ANNOTATED` row;
+`CONSISTENT_WITH` never is. A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
