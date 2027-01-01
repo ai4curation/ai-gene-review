@@ -1,0 +1,11 @@
+# PP_1392 evidence notes
+
+Europe PMC returned four unrelated matches for PP_1392, PP1392, Q88N24, AAN67015 or WP_010952500 and zero for PP_RS07185. A second search for Pseudomonas putida or Pseudomonas alloputida with biliverdin reductase B, YwnB, PP_1392 or COG2910 gave two records on other genes. The native count matrix identifies this locus in three replicates. [source: PMID:40413180 "P. putida was grown in glucose-containing M9 minimal medium in three biological replicates, and paired RNA-Seq and Ribo-Seq were performed."]
+
+The KT2440 protein has a BVR-B-like CDD match and a predicted NAD(P)-binding domain. KEGG assigns PP_1392 to K07118, an uncharacterized protein. The reference sequence contains no experimentally supported functional assignment. [KEGG PP_1392](https://www.kegg.jp/entry/ppu:PP_1392)
+
+QuickGO annotation/search for molecular function on Q88N24, P30043, Q03B84, P71037 and Q9KCP9 returned 21 rows. P30043 carries flavin reductase activity by IDA from the structural study. The bacterial proteins Q03B84 and Q88N24 carry the TreeGrafter term electronically, and B. subtilis YwnB carries it by IBA. A second query on the two graft-node leaves found GO:0016646 by IBA on each. This pattern traces the inference to PAINT. Human riboflavin reductase (NADPH) activity GO:0042602 is a descendant of GO:0016646 through is_a in QuickGO. The human reaction is therefore a genuine positive comparator.
+
+A descendant search for GO:0050661 on the two structurally characterized proteins and YwnB returned zero annotations. The same term query restricted to IDA, without a protein filter, returned NADP+ and NADPH binding hits. The source of the new cofactor inference is the ligand identified in each crystal and the aligned phosphate-binding positions. It does not rely on transfer of a database binding row. The shared pocket predicts recognition of the phosphorylated cofactor without establishing a preference over NAD(H), an oxidation state preference or an FMN reaction in KT2440.
+
+QuickGO places NADP binding (GO:0050661) under adenyl nucleotide binding (GO:0030554). NADP+ binding and NADPH binding distinguish oxidation states. The sole imported GO:0016646 row describes catalysis. The GO-CAM index has no Q88N24 entry.
