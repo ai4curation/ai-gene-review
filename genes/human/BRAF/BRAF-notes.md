@@ -39,3 +39,61 @@ IntAct support was not visible in the cached article body.
 - Ensembl projection: mouse Braf's mitochondrion row is that MGI IDA (PMID:16116448), so the IEA is not circular.
 - PMID:16116448 (full text cached; Bag1 knockout): [source: PMID:16116448 "We have previously observed that most of the B-Raf but also C-Raf kinase immunoreactivity in postmitotic motoneurons are localized at mitochondria"] and [source: PMID:16116448 "a complex between Akt, B-Raf and Hsp70 is disrupted and B-Raf and Akt kinase loose their contact with mitochondria"]. Supports a recruited, Bag1-dependent pool at the mitochondrial surface (BAD phosphorylation context).
 - Rule 4: peripheral recruitment only; BRAF has no transit peptide or membrane anchor, and no cached study fractionates it to the outer membrane. Stays at the root (same reasoning as TRAF3 in batch 1). Added PMID:16116448 to references.
+
+## 2027-01-01 ClinGen Mendelian reassessment
+
+The ClinGen inventory distinguishes definitive cardiofaciocutaneous syndrome,
+moderate Noonan syndrome and limited Noonan syndrome with multiple lentigines.
+These are germline associations. Somatic V600E experiments require separate
+interpretation, particularly for drug-induced dimers and variant-specific partners.
+
+### Catalysis and localization
+
+- PMID:29433126, Results and Fig. 1e, separates MEK1 binding to KSR1 from
+  phosphorylation of MEK by catalytically competent BRAF. The substrate places
+  BRAF at the MAP3K tier (GO:0004709). The broader serine/threonine activity
+  describes the chemistry of that same catalytic function. Extended Data Fig. 4
+  compares KSR1 (Q8IVT5) and KSR2 (Q6VAB6). The mixed GOA partner field also
+  contains MEK1 and MEK2, so the KSR dimer term applies only to the KSR partner.
+- PMID:19710016, abstract and Discussion, supports recruitment to the plasma
+  membrane after stimulation. The 72 Reactome location contexts project 65
+  events onto cytosol or plasma membrane. Each event ID identifies the source
+  summary, including events involving complexes and variants.
+- The PANTHER 19.0 alignment places human BRAF at PTN002541149 in PTHR44329.
+  Both cytosol and mitochondrion map to PTN000584576. The mitochondrial
+  projection draws on mouse Araf and Braf. PMID:16116448 describes loss of
+  mitochondrial contact in Bag1-deficient motoneurons. This supports the
+  previous organelle assessment without resolving membrane topology.
+- PMID:19667065, Results and Figs. 5–6 as documented in the earlier primary
+  literature audit, supports BAD Ser75/118 in the BRAF experiments. The
+  transfection results do not establish a Ser99-dependent BRAF mechanism.
+  PMID:18567582 reports calcium association with BRAF while leaving its
+  contribution to isolated kinase activity unresolved.
+
+### Interaction evidence and access limits
+
+The September binding decisions above are superseded. The 279 QuickGO rows
+yield 278 distinct review contexts. IntAct and BHF-UCL record the same IQGAP1
+IPI for PMID:17563371. Both source rows remain in the TSV. The negative
+small GTPase annotation is specific to DIRAS1 (O95057) and the BRAF RAS-binding
+domain tested in PMID:12194967, Fig. 7. It does not rule out canonical RAS binding.
+
+For the 151 generic binding contexts, I compared the earlier literature audit
+with the current partner fields and IntAct PSICQUIC MITAB 2.7 records queried
+by P15056. The reviews give IntAct interaction IDs for matched assays, using
+the publication and partner accession together. A complex expanded into pairs
+can support co-association without establishing direct contact. Proximity alone
+remains unresolved. A missing match does not refute the original experiment.
+
+PMID:35512704 compares mutant and wild-type proteins. The KEAP1 result
+(IntAct EBI-34594615) concerns V600E. Screen hits do not establish constitutive
+wild-type interactions. PMID:36241744, Fig. 5, supports HERC2 co-recovery
+but the detailed CRAF mechanism cannot be transferred to BRAF. For the
+FGF-2 complex in PMID:16810323, Q02156 identifies PKCε. The S6K2 result
+does not resolve either MAP3K1 or RPS6KA2.
+
+Reference assessments incorporate the earlier BRAF audit. They distinguish
+abstracts, selected sections and indexed figure text from complete articles.
+The retained Falcon report supplies background. Its coverage cannot settle
+individual assay assignments. Generic associations retained as non-core
+produce best-practice warnings under the repository-wide rule.
