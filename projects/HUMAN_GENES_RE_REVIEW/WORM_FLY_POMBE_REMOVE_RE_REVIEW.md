@@ -277,9 +277,11 @@ defects above do, but for a weaker reason. The marker-allele case has no
 candidate value at all. The complex case has two partial ones:
 `OVER_PROPAGATION` is written for a clade, family or node rather than a
 complex, yet its fix clause describes this exactly, and across the corpus the
-same mechanism is recorded as `OVER_PROPAGATION` (27), `SCOPE_OVER_REACH` (22),
-`OTHER` (20) and `UNKNOWN` (17), with 54 giving no cause. That is a
-vocabulary decision for
+same mechanism is recorded under four different causes, with more than a
+third of the defects giving none at all. The breakdown is deliberately not
+restated here: it moves whenever a review lands, which is how the figures in
+this paragraph went stale once already. The companion section carries it,
+pinned to a commit. That is a vocabulary decision for
 [COMPLEXPORTAL](../COMPLEXPORTAL.md#rejected-rows-recorded-as-source-defects)
 to settle, not a per-row one, and these two rows should be repointed with the
 rest once it is.

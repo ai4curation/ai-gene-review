@@ -296,7 +296,7 @@ review's reason, are in [`data/cp_rejected_rows.yaml`](COMPLEXPORTAL/data/cp_rej
 
 The verdict on a CP row says it is wrong for the subunit; a `source_defects` entry says so in a
 form `just export-source-defects` can send to the resource. **173 such defects, in 102 reviews**,
-name `COMPLEX_PORTAL`, measured on `294dd46470` (1 January 2027). Two of them are the worm apoptosis
+name `COMPLEX_PORTAL`, measured on 1 January 2027, at commit `294dd46470`. Two of them are the worm apoptosis
 complexes ([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
 merged 29 December 2026). The corpus held 165 in 95 reviews immediately before that PR, 167 in 97
 just after it, and has gained six more in five further reviews since:
@@ -326,7 +326,7 @@ causes of their own - but no reading of the vocabulary makes four different valu
 mechanism. The candidates each fit partly.
 `OVER_PROPAGATION` is defined for an annotation "propagated beyond the clade, family or node where
 its evidence holds ... emitted to every descendant", and its fix clause describes the CP case
-exactly ("the fix is at the seed or the node, not on the rows that inherit it"), but a complex is
+exactly ("[t]he fix is at the seed or the node, not on the rows that inherit it"), but a complex is
 not a clade. `SCOPE_OVER_REACH` is scoped to a signature or family mapping, which this is not. The
 two rows above use `OTHER` on that reasoning, which is defensible but is not obviously better than
 `OVER_PROPAGATION`.
