@@ -2,4 +2,4 @@
 
 CK1alpha; sign substrate-dependent (destruction priming negative, Dsh/spindle positive). Peters et al. 1999 worm inhibitor mom phenotype verified in abstract.
 
-Fetched full GOA set (16 rows incl. NEW) 2026-12-31; verdicts {'TOO_GENERAL': 4, 'ACCEPT': 6, 'KEEP_AS_NON_CORE': 6}. Quotes verified verbatim against cached publications (abstract or full text as cached), never titles. WormBase description fetched and checked as uncited background. Phylo run where IBA rows exist.
+Full GOA set fetched 2026-12-31; 16 rows incl. 0 NEW; verdicts {'TOO_GENERAL': 2, 'ACCEPT': 9, 'KEEP_AS_NON_CORE': 5}. Revised 2026-12-31 after claude-review: per-row reasons differentiated, supporting quotes re-selected to bear on each term (abstract/UniProt/phylo; no quote asserted where the cached abstract does not support the term), and abstract-only-cache quotes corrected. WormBase description checked as uncited background. Phylo run where IBA rows exist.
