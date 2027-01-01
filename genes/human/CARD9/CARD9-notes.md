@@ -12,20 +12,14 @@ engagement into NF-kappaB and MAPK output. It catalyses nothing. Its own activit
 regulated self-association and CARD-CARD recruitment of BCL10:
 
 - At rest it is a soluble homodimer whose CARD packs against the adjacent linker and
-  coiled-coil regions — "Maintained in an autoinhibited state via homodimerization in which
-  the CARD domain forms an extensive interaction with the adjacent linker and coiled-coil
-  regions" [file:human/CARD9/CARD9-uniprot.txt, CC:ACTIVITY REGULATION].
+  coiled-coil regions
+  [source: file:human/CARD9/CARD9-uniprot.txt "Maintained in an autoinhibited state via homodimerization in which the CARD domain forms an extensive interaction with the adjacent linker and coiled-coil regions"]
+  (from CC:ACTIVITY REGULATION).
 - PKC-delta phosphorylates Thr231 and TRIM62 ubiquitinates Lys125; both break that
-  interface [PMID:22265677 "Here we demonstrated that protein kinase C-δ (PKCδ) was
-  activated upon Dectin-1-Syk signaling, mediated phosphorylation of Card9 at Thr231, and
-  was responsible for Card9-Bcl10 complex assembly and canonical NF-κB control.";
-  PMID:26488816 "We show that TRIM62 ubiquitinates CARD9 at K125 and demonstrate that a
-  CARD9 mutation at this residue (K125R) abrogates CLR-induced CARD9-mediated cytokine
-  production."].
-- The freed CARD polymerises and templates BCL10 [PMID:31296852 "From this structural
-  insight, we then define the distinct structural mechanisms of activation in CARD9 and
-  CARD11 and demonstrate that, upon activation, both proteins form helical templates that
-  directly nucleate Bcl10 polymerization."].
+  interface
+  [source: PMID:22265677 "Here we demonstrated that protein kinase C-δ (PKCδ) was activated upon Dectin-1-Syk signaling, mediated phosphorylation of Card9 at Thr231, and was responsible for Card9-Bcl10 complex assembly and canonical NF-κB control."]
+  [source: PMID:26488816 "We show that TRIM62 ubiquitinates CARD9 at K125 and demonstrate that a CARD9 mutation at this residue (K125R) abrogates CLR-induced CARD9-mediated cytokine production."].
+- The freed CARD polymerises and templates BCL10 [source: PMID:31296852 "From this structural insight, we then define the distinct structural mechanisms of activation in CARD9 and CARD11 and demonstrate that, upon activation, both proteins form helical templates that directly nucleate Bcl10 polymerization."].
 
 ## 2. Which entity performs the step — the organising question
 
@@ -90,8 +84,9 @@ Six IBA rows, at two nodes:
 
 - **PTN002684610** (Euteleostomi speciation, 19 leaves, **one subfamily — PTHR14559:SF3,
   CARD9 only**): `GO:0032449 CBM complex`. The best-placed row on the gene. CARD9 is itself
-  a seed, the only other seed is mouse Card9, "By the tree the other seed is a one-to-one
-  ortholog of CARD9", and the seeds sit in one branch below the node with CARD9 inside it.
+  a seed, the only other seed is mouse Card9
+  [source: file:human/CARD9/CARD9-phylo.yaml "By the tree the other seed is a one-to-one ortholog of CARD9"],
+  and the seeds sit in one branch below the node with CARD9 inside it.
   ACCEPT.
 - **PTN000377501** (duplication after Bilateria, 74 leaves, **five subfamilies**):
   `GO:0007165`, `GO:0005737`, `GO:0035591`, `GO:0043123`, `GO:0050776`. This is the
@@ -99,8 +94,8 @@ Six IBA rows, at two nodes:
   `- {id: 'PTHR14559:SF4', leaves: 20, name: CASPASE RECRUITMENT DOMAIN-CONTAINING PROTEIN 11}`,
   and for four of the five rows the seeds include human CARD11 (Q9BXL7) and/or mouse Card11
   (Q8CIS0), paralogues at 39% identity over 30% of the seed, sitting in a different branch
-  below the node ("none of the other seeds shares CARD9's own branch below it
-  (PTN002684610)").
+  below the node
+  [source: file:human/CARD9/CARD9-phylo.yaml "none of the other seeds shares CARD9's own branch below it (PTN002684610)"].
 
 **No CARD11-derived defect was realised.** The hazard was looked for in the specific shape
 the brief names — a T-cell-receptor or B-cell-receptor signalling term, or any
@@ -114,12 +109,10 @@ propagation) and `GO:0035591` and `GO:0043123` are ACCEPTed.
 
 The literature confirms the division of labour directly, and both sentences are quoted in
 the `GO:0043123` IBA row so the adverse tree facts are answered rather than stepped around:
-[PMID:16862125 "Yet, Card9 is dispensable for antigen receptor signalling that uses Carma1
-as a link to Bcl10-Malt1."] and [PMID:17486093 "although Card11-/- lymphocytes were
-defective in antigen receptor-mediated activation, Card9-/- lymphocytes were not"]. Note
-also that Reactome states the analogy explicitly — "CARD9 is analogous to CARD-containing
-MAGUK protein 1 (CARMA1), which mediates T-cell receptor (TCR) activation of NF-kB in
-lymphocytes" [Reactome:R-HSA-5607740] — which is the right framing: analogous, not
+[source: PMID:16862125 "Yet, Card9 is dispensable for antigen receptor signalling that uses Carma1 as a link to Bcl10-Malt1."] and [source: PMID:17486093 "although Card11-/- lymphocytes were defective in antigen receptor-mediated activation, Card9-/- lymphocytes were not"]. Note
+also that Reactome states the analogy explicitly
+[source: Reactome:R-HSA-5607740 "CARD9 is analogous to CARD-containing MAGUK protein 1 (CARMA1), which mediates T-cell receptor (TCR) activation of NF-kB in lymphocytes"]
+— which is the right framing: analogous, not
 interchangeable.
 
 CARD9 is its own seed on all six rows. Per CLAUDE.md and the skill that is the expected
@@ -162,10 +155,7 @@ lookups and declined:
 
 **The CARD-domain-binding direction.** `GO:0050700` means binding *to* a CARD, so the
 partner must supply it. BCL10 does. NOD2, the other CARD-bearing partner on the record,
-does not supply it for this contact — [PMID:24960071 "Here we show that this interaction is
-not mediated by the CARDs of NOD2 and CARD9 as previously suggested, but that NOD2
-possesses two interaction sites for CARD9; one in the CARD-NACHT linker and one in the
-NACHT itself."] — which is the NOD2 lesson, and it is quoted on the `GO:0050700` rows so
+does not supply it for this contact — [source: PMID:24960071 "Here we show that this interaction is not mediated by the CARDs of NOD2 and CARD9 as previously suggested, but that NOD2 possesses two interaction sites for CARD9; one in the CARD-NACHT linker and one in the NACHT itself."] — which is the NOD2 lesson, and it is quoted on the `GO:0050700` rows so
 the limit of the term is on the record.
 
 ## 5. Cytoplasm
@@ -175,8 +165,9 @@ four are TOO_GENERAL, entailed by the accepted `located_in GO:0005829 cytosol` r
 cytosol in `core_functions.locations` (which the policy counts as `is_active_in`).
 
 The IDA row from PMID:26488816 is the interesting one: its own evidence *does* resolve the
-compartment — "all isoforms of CARD9 showed relatively diffuse cytoplasmic localization when
-expressed alone", and diffuse staining of a soluble protein is cytosol by the policy — so
+compartment
+[source: PMID:26488816 "all isoforms of CARD9 showed relatively diffuse cytoplasmic localization when expressed alone"],
+and diffuse staining of a soluble protein is cytosol by the policy — so
 `MODIFY → GO:0005829` was the alternative. It was not taken, because mixing MODIFY with
 TOO_GENERAL across four rows on one term makes the review say two things about one claim and
 trips `inconsistent_review_actions`; the landed NOD2 review met the identical situation and
@@ -191,7 +182,7 @@ phenotype shows the gene is *required*, which is what being a substrate also loo
 
 | Rows | Term | Action | Why it is only organism-level |
 |---|---|---|---|
-| 3, 4 | `GO:0002446` neutrophil mediated immunity | **MODIFY → GO:0090023** | the process is carried out by neutrophils, and "cell-intrinsic neutrophil chemotaxis is Card9-independent" [PMID:26679537]; what is CARD9-dependent is chemokine induction by myeloid and glial cells |
+| 3, 4 | `GO:0002446` neutrophil mediated immunity | **MODIFY → GO:0090023** | the process is carried out by neutrophils, and [source: PMID:26679537 "cell-intrinsic neutrophil chemotaxis is Card9-independent"]; what is CARD9-dependent is chemokine induction by myeloid and glial cells |
 | 94, 95 | `GO:0016064` immunoglobulin mediated immune response | KEEP_AS_NON_CORE | B cells make the IgG; CARD9 is required in CX3CR1+ macrophages |
 | 118, 119 | `GO:0048874` modulation of intestinal microbiota composition | KEEP_AS_NON_CORE | community composition in knockout animals; CARD9 performs no step of community assembly |
 | 142, 143, 144 | `GO:2000318` positive regulation of Th17 response | KEEP_AS_NON_CORE | Th17 differentiation is done by CD4+ T cells; the readout is a circulating Th17 count in patients |
@@ -258,8 +249,9 @@ Two, both against electronic pipelines rather than against curators.
    within GO convention for IEP and is not challenged.
 
 The thirteen Reactome plasma-membrane rows were considered for a third defect and declined:
-Reactome states its reason ("Activated CARD9 localised in lipid rafts may self-associate...",
-appropriately hedged), so this is a modelling choice to record as non-core, not a record
+Reactome states its reason
+[source: Reactome:R-HSA-5607753 "Activated CARD9 localised in lipid rafts may self-associate..."]
+(appropriately hedged), so this is a modelling choice to record as non-core, not a record
 error. It is raised as a `suggested_questions` entry instead.
 
 ## 9. Consistency with the landed C-type lectin receptors

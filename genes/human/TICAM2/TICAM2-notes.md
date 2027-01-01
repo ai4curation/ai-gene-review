@@ -13,17 +13,12 @@ that is a dedicated *sorting* adaptor for TLR4. Its own TIR domain (residues 73-
 binds the TLR4 TIR dimer and, after TRAM self-association, presents the surface that
 recruits TICAM1/TRIF, which is the signalling adaptor proper. TICAM1 cannot engage TLR4
 directly, which is precisely why TRAM exists:
-[PMID:14519765 "TICAM-1/TRIF was identified as an adapter that facilitates activation of
-IRF-3 followed by expression of interferon (IFN)-beta genes in TLR3 signaling, but
-TICAM-1 does not directly bind TLR4."] and
-[PMID:14519765 "we report the identification of a novel adapter, TICAM-2, that physically
-bridges TLR4 and TICAM-1 and functionally transmits LPS-TLR4 signaling to TICAM-1, which
-in turn activates IRF-3."]
+[source: PMID:14519765 "TICAM-1/TRIF was identified as an adapter that facilitates activation of IRF-3 followed by expression of interferon (IFN)-beta genes in TLR3 signaling, but TICAM-1 does not directly bind TLR4."] and
+[source: PMID:14519765 "we report the identification of a novel adapter, TICAM-2, that physically bridges TLR4 and TICAM-1 and functionally transmits LPS-TLR4 signaling to TICAM-1, which in turn activates IRF-3."]
 
 TRAM itself has essentially no signalling output on its own, which is the signature of an
 adaptor rather than an effector:
-[PMID:14519765 "However, TICAM-2 per se exhibited minimal ability to activate NF-kappaB
-and the IFN-beta promoter."]
+[source: PMID:14519765 "However, TICAM-2 per se exhibited minimal ability to activate NF-kappaB and the IFN-beta promoter."]
 
 **TRAM binds no ligand.** It is a cytosolic-face, N-myristoylated peripheral membrane
 protein with a single TIR domain and no extracellular region, no LRR ectodomain and no
@@ -35,18 +30,12 @@ GOA set gives TICAM2 a ligand-binding or receptor activity (see §4).
 This is the point on which TRAM differs from its paralog TICAM1/TRIF, and the project
 asked for it explicitly. The evidence is unambiguous and primary:
 
-- [PMID:16603631 "TRAM functions exclusively in the TLR4 pathway."]
-- [PMID:14517278 "Dominant negative and siRNA studies performed here demonstrate that
-  TRIF functions downstream of both the TLR3 (dsRNA) and TLR4 (LPS) signaling pathways,
-  whereas the function of TRAM is restricted to the TLR4 pathway."]
+- [source: PMID:16603631 "TRAM functions exclusively in the TLR4 pathway."]
+- [source: PMID:14517278 "Dominant negative and siRNA studies performed here demonstrate that TRIF functions downstream of both the TLR3 (dsRNA) and TLR4 (LPS) signaling pathways, whereas the function of TRAM is restricted to the TLR4 pathway."]
 - The direct loss-of-function contrast, from the same paper's Results:
-  [PMID:14517278 "In striking contrast to LPS, when the TLR3-mediated response to dsRNA
-  was analyzed, the TRAM siRNA duplexes had no inhibitory effect on the dsRNA response,
-  whereas TRIF siRNA duplexes inhibited dsRNA-dependent RANTES induction, in agreement
-  with published reports (13)."]
+  [source: PMID:14517278 "In striking contrast to LPS, when the TLR3-mediated response to dsRNA was analyzed, the TRAM siRNA duplexes had no inhibitory effect on the dsRNA response, whereas TRIF siRNA duplexes inhibited dsRNA-dependent RANTES induction, in agreement with published reports (13)."]
 - And the binding contrast:
-  [PMID:14517278 "These experiments indicated that TRAM interacts with TLR4 but not with
-  TLR3 (Fig. 6 c), one more indication of the specificity of TRAM for the TLR4 pathway."]
+  [source: PMID:14517278 "These experiments indicated that TRAM interacts with TLR4 but not with TLR3 (Fig. 6 c), one more indication of the specificity of TRAM for the TLR4 pathway."]
 
 Consequence for curation: `GO:0035666 TRIF-dependent toll-like receptor signaling pathway`
 is the branch-level parent that covers both the TLR3 arm (TRIF alone) and the TLR4 arm
@@ -81,9 +70,7 @@ Result: **TICAM2 carries no fly Toll-pathway row.** Enumerated explicitly:
   (`UniProtKB:Q8IUC6`), zebrafish ticam1 (`ZFIN:ZDB-GENE-040219-2`) and TICAM2 itself.
 - The reason is structural, and the phylo extract states it: the PAINT family is
   PTHR47230, whose root node sits at Euteleostomi, not at Bilateria —
-  [file:human/TICAM2/TICAM2-phylo.yaml "GO:0035666 (TRIF-dependent toll-like receptor
-  signaling pathway): PAINT node PTN002932982 is the family root, a speciation node at
-  Euteleostomi, with 33 leaves in 20 species and 2 subfamilies."] A family that begins in
+  [source: file:human/TICAM2/TICAM2-phylo.yaml "GO:0035666 (TRIF-dependent toll-like receptor signaling pathway): PAINT node PTN002932982 is the family root, a speciation node at Euteleostomi, with 33 leaves in 20 species and 2 subfamilies."] A family that begins in
   bony vertebrates has no fly member to seed a Toll term from. TICAM1/TICAM2 are a
   vertebrate innovation; MYD88 and IRAK4 are not, which is why they were exposed and
   TICAM2 is not.
@@ -126,8 +113,7 @@ Family PTHR47230 holds two subfamilies: SF1 = TICAM1 (20 leaves) and SF2 = TICAM
 (13 leaves). TICAM2 is `PTHR47230:SF2`, leaf PTN002504098, 9 steps below the root node
 PTN002932982 across one duplication. Row by row:
 
-- `GO:0005768` endosome — [file:human/TICAM2/TICAM2-phylo.yaml "TICAM2 is itself a seed:
-  its own experimental annotation is among the evidence for the node."] with
+- `GO:0005768` endosome — [source: file:human/TICAM2/TICAM2-phylo.yaml "TICAM2 is itself a seed: its own experimental annotation is among the evidence for the node."] with
   `self_seed: true`, `target_in_seed_clade: true`, and mouse Ticam2 as a one-to-one
   ortholog at 80% identity. As strong as an IBA gets. Note that TICAM2's appearing among
   its own seeds is the expected marker of experimental grounding on the target, never
@@ -138,14 +124,11 @@ PTN002932982 across one duplication. Row by row:
   `target_in_seed_clade: true`. ACCEPT.
 - `GO:0035591` signaling adaptor activity — the seed set is a single mouse Ticam1
   (`MGI:MGI:2147032`), a paralog, and
-  [file:human/TICAM2/TICAM2-phylo.yaml "The single seed leaf PTN002932990 is 9 steps below
-  the PAINT node. By the tree the seed is a paralog of TICAM2."] A one-seed list is **not**
+  [source: file:human/TICAM2/TICAM2-phylo.yaml "The single seed leaf PTN002932990 is 9 steps below the PAINT node. By the tree the seed is a paralog of TICAM2."] A one-seed list is **not**
   weak support (CLAUDE.md), and the claim is the one thing both subfamilies unarguably
   share: being a non-catalytic TIR adaptor. ACCEPT, with the reasoning recorded.
 - `GO:0035666` — the seeds are mouse and human TICAM1 only, i.e. both in the paralog
-  subfamily, and [file:human/TICAM2/TICAM2-phylo.yaml "They all sit in one branch below the
-  node: their common ancestor is PTN002932985, a speciation node at Euarchontoglires,
-  covering 6 leaves, 7 steps below the PAINT node; TICAM2 is outside that clade."] The
+  subfamily, and [source: file:human/TICAM2/TICAM2-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN002932985, a speciation node at Euarchontoglires, covering 6 leaves, 7 steps below the PAINT node; TICAM2 is outside that clade."] The
   duplication that separates SF1 from SF2 is where the TLR3-versus-TLR4 division of labour
   arose, so this is the one row where the node's scope is looser than the gene's biology.
   Hence MODIFY, not ACCEPT. I am not removing it: the gene does act in a TRIF-dependent TLR
@@ -154,20 +137,14 @@ PTN002932982 across one duplication. Row by row:
 ## 6. Localisation
 
 - **Plasma membrane** is genuine and mechanistic, not incidental:
-  [PMID:16603631 "Here we show by confocal microscopy that TRAM is localized in the plasma
-  membrane and the Golgi apparatus, where it colocalizes with TLR4."] and
-  [PMID:16603631 "Membrane localization of TRAM is the result of myristoylation because
-  mutation of a predicted myristoylation site in TRAM (TRAM-G2A) brought about dissociation
-  of TRAM from the membrane and its relocation to the cytosol."] The G2A mutant is also
+  [source: PMID:16603631 "Here we show by confocal microscopy that TRAM is localized in the plasma membrane and the Golgi apparatus, where it colocalizes with TLR4."] and
+  [source: PMID:16603631 "Membrane localization of TRAM is the result of myristoylation because mutation of a predicted myristoylation site in TRAM (TRAM-G2A) brought about dissociation of TRAM from the membrane and its relocation to the cytosol."] The G2A mutant is also
   non-functional, tying the location to the activity.
 - **Early endosome / endosome membrane** is where the TRIF-dependent signal actually fires:
-  [PMID:19412184 "Toll-like receptor 4 (TLR4) signals the induction of transcription factor
-  IRF3-dependent genes from the early endosome via the adaptor TRAM."] and
-  [PMID:28630139 "Endosomal localization of TICAM-2 is essential for TLR4-mediated type I
-  interferon-inducing signal from the endosome."]
+  [source: PMID:19412184 "Toll-like receptor 4 (TLR4) signals the induction of transcription factor IRF3-dependent genes from the early endosome via the adaptor TRAM."] and
+  [source: PMID:28630139 "Endosomal localization of TICAM-2 is essential for TLR4-mediated type I interferon-inducing signal from the endosome."]
 - **Late endosome membrane** is real but regulatory — it is where the inhibitory TAG isoform
-  meets isoform 1: [PMID:19412184 "After stimulation with lipopolysaccharide, TRAM and TAG
-  localized to late endosomes positive for the GTPase Rab7a."] Non-core.
+  meets isoform 1: [source: PMID:19412184 "After stimulation with lipopolysaccharide, TRAM and TAG localized to late endosomes positive for the GTPase Rab7a."] Non-core.
 - **Golgi apparatus** rests on the same confocal work as the plasma-membrane claim
   (PMID:16603631, quoted above) — a root organelle term with a primary-literature basis, so
   the row is kept, but peripheral to the signalling step. Non-core.
@@ -178,8 +155,7 @@ PTN002932982 across one duplication. Row by row:
   LOCATION` lists "Endoplasmic reticulum" for isoform 1 with **no** `ECO:0000269` evidence
   tag, unlike Cytoplasm, Cell membrane and phagocytic cup on the same line, and the deep
   research reached the same conclusion
-  [file:human/TICAM2/TICAM2-deep-research-claude-code.md "Listed in UniProt; no functional
-  evidence found"]. The likely source is isoform 2 (TAG), whose `VSP_047437` N-terminus is a
+  [source: file:human/TICAM2/TICAM2-deep-research-claude-code.md "Listed in UniProt; no functional evidence found"]. The likely source is isoform 2 (TAG), whose `VSP_047437` N-terminus is a
   TMED7-derived GOLD domain beginning
   `MPRPGSAQRWAAVAGRWGCRLLALLLLVPGPGGAS` — a textbook signal peptide — and which UniProt
   does list as ER-localised. Under the repo's ER policy ("transit is not residence"; a
@@ -188,48 +164,33 @@ PTN002932982 across one duplication. Row by row:
 - **Cytoplasm** is never a core location in a eukaryote (repo policy). Both `GO:0005737`
   rows are `located_in`, and the review asserts `located_in` cytosol plus `is_active_in`
   endosome/endosome membrane, which entail them, so both are `TOO_GENERAL`.
-- **Cytosol** exists as a regulated pool, not a site of action: PTPN4 "inhibits tyrosine
-  phosphorylation and subsequent cytoplasm translocation of TRAM" [PMID:25825441], and
+- **Cytosol** exists as a regulated pool, not a site of action: PTPN4
+  [source: PMID:25825441 "inhibits tyrosine phosphorylation and subsequent cytoplasm translocation of TRAM"], and
   phospho-Ser16 depletes TRAM from the membrane. The deep research puts it well
-  [file:human/TICAM2/TICAM2-deep-research-claude-code.md "reported mainly for G2A mutants or
-  after phosphorylation. It is better seen as a regulated or non-functional pool than as the
-  main site of action."] Kept non-core; not in `core_functions.locations`.
+  [source: file:human/TICAM2/TICAM2-deep-research-claude-code.md "reported mainly for G2A mutants or after phosphorylation. It is better seen as a regulated or non-functional pool than as the main site of action."] Kept non-core; not in `core_functions.locations`.
 
 ## 7. Secondary roles, and how far they were trusted
 
 - **TLR2 → IRF7 (type I IFN).** Solid and, importantly, demonstrated in human cells
   (HEK293-TLR2 with TRAM siRNA) as well as in TRAM-deficient mouse macrophages:
-  [PMID:25385819 "This demonstrated a role for Mal in both NF-κB and IRF7 activation by
-  TLR2 (Fig. 4A, B), while TRAM was required for TLR2-stimulated IRF7 but not NF-κB
-  activation."], [PMID:25385819 "TRAM interacted with both TLR2 and MyD88, consistent with
-  the notion that it acts as a bridging adaptor to link TLR2 and MyD88, as well as a sorting
-  adaptor to facilitate TLR2 and MyD88 locating at the endosome."] and
-  [PMID:25385819 "Thus TRAM acts as a sorting adaptor not only for TLR4, but also for TLR2,
-  to facilitate signaling to IRF7 at the endosome, which explains how TLR2 is capable of
-  causing type I IFN induction in response to both viral and bacterial pathogens."] This is
+  [source: PMID:25385819 "This demonstrated a role for Mal in both NF-κB and IRF7 activation by TLR2 (Fig. 4A, B), while TRAM was required for TLR2-stimulated IRF7 but not NF-κB activation."], [source: PMID:25385819 "TRAM interacted with both TLR2 and MyD88, consistent with the notion that it acts as a bridging adaptor to link TLR2 and MyD88, as well as a sorting adaptor to facilitate TLR2 and MyD88 locating at the endosome."] and
+  [source: PMID:25385819 "Thus TRAM acts as a sorting adaptor not only for TLR4, but also for TLR2, to facilitate signaling to IRF7 at the endosome, which explains how TLR2 is capable of causing type I IFN induction in response to both viral and bacterial pathogens."] This is
   curated into UniProt's FUNCTION with `ECO:0000269`. GOA has no TLR2 term, so this is the
   one `NEW` row proposed (see §8).
 - **IL-18 signalling.** One study, human knockdown plus mouse Th1 cells:
-  [PMID:22685567 "These findings suggest that TRAM serves as the sorting adaptor for MyD88
-  in IL-18 signaling, which then facilitates the signal transduction."] Kept non-core on
-  both `GO:2000494` rows; the deep research rates it "Low to moderate ... Essentially one
-  study."
+  [source: PMID:22685567 "These findings suggest that TRAM serves as the sorting adaptor for MyD88 in IL-18 signaling, which then facilitates the signal transduction."] Kept non-core on
+  both `GO:2000494` rows; the deep research rates it
+  [source: file:human/TICAM2/TICAM2-deep-research-claude-code.md "Low to moderate ... Essentially one study."]
 - **Phagocytosis of Gram-negative bacteria.** Human primary macrophages and THP-1, largely
-  one group: [PMID:30883606 "We observed that silencing of TRAM in fact reduced the uptake
-  of both heat-killed S. aureus and E. coli in primary human macrophages, and both
-  heat-killed and live bacteria in THP-1 cells."] and the cup localisation
-  [PMID:30883606 "These data suggest that TRAM and FIP2 are rapidly recruited to F-actin
-  foci positive phagocytic cups containing E. coli."] Both process rows and both
+  one group: [source: PMID:30883606 "We observed that silencing of TRAM in fact reduced the uptake of both heat-killed S. aureus and E. coli in primary human macrophages, and both heat-killed and live bacteria in THP-1 cells."] and the cup localisation
+  [source: PMID:30883606 "These data suggest that TRAM and FIP2 are rapidly recruited to F-actin foci positive phagocytic cups containing E. coli."] Both process rows and both
   phagocytic-cup rows kept non-core.
 - **IL-1 receptor signalling** (the original "TIRP" claim, PMID:12721283) is *not* treated
   as established: it rests on overexpression and a dominant negative, and TRAM-deficient
   mice have no IL-1 defect. No row asserts it, and none was added.
 - **CCL5/RANTES output** is well grounded through the PKCε axis
-  [PMID:16757566 "Activation of IFN regulatory factor 3 and induction of the chemokine
-  RANTES, which are both TRAM-dependent, were attenuated in PKCepsilon-deficient cells."]
-  and through TAG knockdown in human PBMCs [PMID:19412184 "Knockdown of TAG with small
-  interfering RNA enhanced induction of the chemokine CCL5 (RANTES), but not of interleukin
-  8, by lipopolysaccharide in human peripheral blood mononuclear cells."] Kept, non-core:
+  [source: PMID:16757566 "Activation of IFN regulatory factor 3 and induction of the chemokine RANTES, which are both TRAM-dependent, were attenuated in PKCepsilon-deficient cells."]
+  and through TAG knockdown in human PBMCs [source: PMID:19412184 "Knockdown of TAG with small interfering RNA enhanced induction of the chemokine CCL5 (RANTES), but not of interleukin 8, by lipopolysaccharide in human peripheral blood mononuclear cells."] Kept, non-core:
   one cytokine output among several downstream of the same IRF3 step that `GO:0032481`
   already carries as core.
 
@@ -266,7 +227,8 @@ pathway, and TRAM's absence from it is a gap rather than a convention I had fail
 Not proposed, deliberately: `GO:0035663` Toll-like receptor 2 binding (the TLR2 interaction
 is real but adding both it and the pathway term over-annotates a single result);
 `GO:0005789`/`GO:0098554` ER membrane (see §6); any myddosome-maturation term from the 2026
-Nature report, which the deep research itself calls "too new to treat as settled" and which
+Nature report, which the deep research itself calls
+[source: file:human/TICAM2/TICAM2-deep-research-claude-code.md "too new to treat as settled"] and which
 I could not read.
 
 ## 9. Protein-binding rows (9 × `GO:0005515`)
@@ -287,10 +249,7 @@ uninformative otherwise (removal never disputes the interaction), UNDECIDED if u
 | NTAQ1 (Q96HA8) | PMID:32296183 | REMOVE |
 
 PMID:21829704 is the strongest of the three TLR4 rows because its full text assays TRAM
-directly: [PMID:21829704 "tags of TLR4 and RAGE followed by Western blot analysis showed
-that RAGE was co-precipitated with TIRAP, MyD88 and IRAK-4, while TLR4 was co-precipitated
-with TRAM in addition to the three proteins only when the receptors were activated by the
-ligands (Figure 4A and S5B)."] The two SARM1 rows and the two large-scale-interactome rows
+directly: [source: PMID:21829704 "tags of TLR4 and RAGE followed by Western blot analysis showed that RAGE was co-precipitated with TIRAP, MyD88 and IRAK-4, while TLR4 was co-precipitated with TRAM in addition to the three proteins only when the receptors were activated by the ligands (Figure 4A and S5B)."] The two SARM1 rows and the two large-scale-interactome rows
 are removed as uninformative, not as false; note the cached PMID:26592460 entry is
 abstract-only, so its reason says only that no specific function can be derived, and makes
 no claim about the gene the curator read.
@@ -306,8 +265,7 @@ identified two acidic amino acids, D91/E92, as a functional motif..."), and the 
 not cached, so this is recorded as a `WRONG_EVIDENCE_CODE` defect at `PROBABLE` confidence
 with `requested_change: CHECK`, not as a reason to disturb the claims — each of the four
 claims is independently true and is kept. The deep research flagged the same thing
-[file:human/TICAM2/TICAM2-deep-research-claude-code.md "Experimental claims citing it may be
-better traced to the primary papers."]
+[source: file:human/TICAM2/TICAM2-deep-research-claude-code.md "Experimental claims citing it may be better traced to the primary papers."]
 
 ## 11. Support pass (second reading of every quote)
 
@@ -324,7 +282,7 @@ Repointed while writing the rows:
   as a result of myristoylation." — a curated restatement of the location. Repointed to the
   primary confocal result, PMID:16603631, which shows the localisation and its G2A dependence.
 - The `GO:0071651` CCL5 row initially cited UniProt's `FT MUTAGEN` note on Pro-116
-  ("Significant loss of RANTES-inducing activity"), which establishes that a dimerisation
+  [source: file:human/TICAM2/TICAM2-uniprot.txt "Significant loss of RANTES-inducing activity"], which establishes that a dimerisation
   mutant loses the output but not the *sign* of TRAM's contribution in wild-type cells.
   Repointed to PMID:16757566 and PMID:19412184, which establish the positive sign directly.
 - The `GO:0035667` NAS row's first candidate quote was the PMID:25385819 title, which names
@@ -340,27 +298,26 @@ Repointed while writing the rows:
 Found and fixed in the deliberate second reading, after the rows were complete:
 
 - `GO:0005737` cytoplasm (EXP) carried
-  [PMID:25825441 "PTPN4 specifically inhibits TRIF-dependent IRF3 activation and IFN-β
-  production in TLR4 pathway."] — a **process** claim under a localisation row, the commonest
+  [source: PMID:25825441 "PTPN4 specifically inhibits TRIF-dependent IRF3 activation and IFN-β production in TLR4 pathway."] — a **process** claim under a localisation row, the commonest
   shape of this defect. Dropped; the row now cites the translocation statement, which does
   speak to the compartment, plus the endosomal-membrane evidence that entails the term.
-- `GO:0005737` cytoplasm (IEA) cited the UniProt fragment "Endoplasmic reticulum. Early
-  endosome membrane. Late endosome membrane." — a real `CC SUBCELLULAR LOCATION` quote that
+- `GO:0005737` cytoplasm (IEA) cited the UniProt fragment
+  [source: file:human/TICAM2/TICAM2-uniprot.txt "Endoplasmic reticulum. Early endosome membrane. Late endosome membrane."]
+  — a real `CC SUBCELLULAR LOCATION` quote that
   names three other compartments and not cytoplasm. Repointed to the fragment that does
-  contain it, "Cytoplasm. Golgi apparatus. Cell membrane. Endoplasmic reticulum.", plus the
+  contain it,
+  [source: file:human/TICAM2/TICAM2-uniprot.txt "Cytoplasm. Golgi apparatus. Cell membrane. Endoplasmic reticulum."], plus the
   endosome quote.
 - `GO:0005829` cytosol had two quotes, one establishing that TRAM is a co-adaptor and one
   (from the deep research) arguing the pool is regulated rather than functional — neither
   establishing that a cytosolic pool exists at all. Added
-  [PMID:16603631 "brought about dissociation of TRAM from the membrane and its relocation to
-  the cytosol"].
+  [source: PMID:16603631 "brought about dissociation of TRAM from the membrane and its relocation to the cytosol"].
 - `GO:0005886` plasma membrane (EXP): the summary asserted that Tyr167 phosphorylation drives
   translocation to the endosome, which none of the row's quotes showed. Reworded to what the
   quotes establish, with the Tyr167 point attributed to the cited study rather than asserted
   from the quotes.
 - `GO:0031901` early endosome membrane: both quotes said "early endosome"/"early endosomes",
-  not *membrane*. Added [PMID:28630139 "N-terminal myristoylation allows TICAM-2 to anchor to
-  the endosomal membrane."], which carries the membrane half.
+  not *membrane*. Added [source: PMID:28630139 "N-terminal myristoylation allows TICAM-2 to anchor to the endosomal membrane."], which carries the membrane half.
 - `GO:0030667` secretory granule membrane was written as `KEEP_AS_NON_CORE`, but its only
   possible quote is the Reactome pathway summary, which describes neutrophil granule biology
   in general and never mentions TICAM2; the participant record that would support the location

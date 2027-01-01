@@ -9,26 +9,26 @@ this folder with the repository's own quote matcher.
 ## 1. What the protein is
 
 A 196-residue precursor with a predicted signal peptide
-[file:human/PGLYRP1/PGLYRP1-uniprot.txt "SIGNAL 1..21"] and a single PGRP /
+[source: file:human/PGLYRP1/PGLYRP1-uniprot.txt "SIGNAL 1..21"] and a single PGRP /
 type-2-amidase domain
-[file:human/PGLYRP1/PGLYRP1-uniprot.txt 'DOMAIN 53..180 /note="N-acetylmuramoyl-L-alanine amidase"'],
+(`DOMAIN 53..180`) [source: file:human/PGLYRP1/PGLYRP1-uniprot.txt "N-acetylmuramoyl-L-alanine amidase"],
 secreted as a disulfide-linked homodimer
-[PMID:16354652 "are secreted as 89-115-kDa disulfide-linked homo- and heterodimers"],
+[source: PMID:16354652 "are secreted as 89-115-kDa disulfide-linked homo- and heterodimers"],
 with one N-glycosylation site whose occupancy is needed for killing
-[file:human/PGLYRP1/PGLYRP1-uniprot.txt "N-glycosylated. N-glycosylation is required for bactericidal activity. {ECO:0000269|PubMed:16354652}."].
+[source: file:human/PGLYRP1/PGLYRP1-uniprot.txt "N-glycosylated. N-glycosylation is required for bactericidal activity. {ECO:0000269|PubMed:16354652}."].
 Expression is dominated by bone marrow
-[PMID:11461926 "PGRP-S in bone marrow (and to a lesser extent in neutrophils and fetal liver)"],
+[source: PMID:11461926 "PGRP-S in bone marrow (and to a lesser extent in neutrophils and fetal liver)"],
 consistent with synthesis during granulopoiesis and storage in the mature cell.
 UniProt's curated location is
-[file:human/PGLYRP1/PGLYRP1-uniprot.txt "SUBCELLULAR LOCATION: Secreted {ECO:0000269|PubMed:16354652}. Cytoplasmic granule {ECO:0000250}."];
+[source: file:human/PGLYRP1/PGLYRP1-uniprot.txt "SUBCELLULAR LOCATION: Secreted {ECO:0000269|PubMed:16354652}. Cytoplasmic granule {ECO:0000250}."];
 note that the granule half of that statement carries only `ECO:0000250`
 (by similarity), whereas the human granule localisation is in fact shown directly
 in Cho et al.
-[PMID:15956276 "PGRP-S is located with other antimicrobial proteins, such as lysozyme, in the granules of human neutrophils."].
+[source: PMID:15956276 "PGRP-S is located with other antimicrobial proteins, such as lysozyme, in the granules of human neutrophils."].
 
 The crystal structure (1YCK, 1.70 Å) is the PGRP fold with an extra groove on the
 face opposite the PGN cleft
-[PMID:15769462 "This groove, which may constitute a binding site for effector or signaling proteins, is less hydrophobic and deeper in PGRP-S than in PGRP-IalphaC"].
+[source: PMID:15769462 "This groove, which may constitute a binding site for effector or signaling proteins, is less hydrophobic and deeper in PGRP-S than in PGRP-IalphaC"].
 
 ## 2. The amidase question — the central annotation issue
 
@@ -38,32 +38,32 @@ N-acetylmuramoyl-L-alanine amidase activity by IBA and by InterPro2GO IEA, and
 wrong for this protein, and the refutation is direct, not inferential.
 
 Wang et al. established the activity for the paralogue PGLYRP2 (PGRP-L)
-[PMID:14506276 "We report that human PGRP-L is a Zn2+-dependent N-acetylmuramoyl-l-alanine amidase (EC 3.5.1.28)"]
+[source: PMID:14506276 "We report that human PGRP-L is a Zn2+-dependent N-acetylmuramoyl-l-alanine amidase (EC 3.5.1.28)"]
 and tested the other three human family members in the same study
-[PMID:14506276 "The other members of the human PGRP family, PGRP-Ialpha, PGRP-Ibeta, and PGRP-S, do not have the amidase activity."].
+[source: PMID:14506276 "The other members of the human PGRP family, PGRP-Ialpha, PGRP-Ibeta, and PGRP-S, do not have the amidase activity."].
 They went further and showed that restoring the catalytic configuration is not
 enough to make PGRP-S an enzyme
-[PMID:14506276 'These amino acids, although required, are not sufficient for the amidase activity, because changing them to the "active" configuration does not convert PGRP-S into an active amidase.'].
+[source: PMID:14506276 "These amino acids, although required, are not sufficient for the amidase activity, because changing them to the ... configuration does not convert PGRP-S into an active amidase."] (the words left out are the paper's own quoted adjective, active).
 That is an assay plus a gain-of-function mutagenesis experiment, both negative.
 
 The residue basis agrees. The amidase zinc triad is a curated site in the family
 and PGLYRP2 carries it as explicit UniProt zinc-binding features
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt 'BINDING 530 /ligand="Zn(2+)"'];
+(`BINDING 530`) [source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Zn(2+)"];
 the repository's PANTHER 19.0 alignment reads two of the three off as substituted
 in PGLYRP1
-[file:human/PGLYRP1/PGLYRP1-phylo.yaml "PANTHER:PTHR11022#zn_triad (Zn(2+) catalytic triad): in the PANTHER 19.0 family alignment PGLYRP1 has S60 at anchor UniProtKB:Q96PD5 H410 (substituted), H170 at H522 (retained) and S178 at C530 (substituted)."].
+[source: file:human/PGLYRP1/PGLYRP1-phylo.yaml "PANTHER:PTHR11022#zn_triad (Zn(2+) catalytic triad): in the PANTHER 19.0 family alignment PGLYRP1 has S60 at anchor UniProtKB:Q96PD5 H410 (substituted), H170 at H522 (retained) and S178 at C530 (substituted)."].
 Checked against the entry's own sequence, position 60 is Ser, 170 is His and 178
 is Ser, so the alignment call is arithmetically right in PGLYRP1's own numbering.
 Two caveats I record rather than hide: His61 sits immediately next to Ser60, so
 the first substitution depends on alignment register (the provider research makes
 the same point and prefers the Ser178 call
-[file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "PGLYRP1 has Ser178 at the position equivalent to PGLYRP2 Cys530."]);
+[source: file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "PGLYRP1 has Ser178 at the position equivalent to PGLYRP2 Cys530."]);
 and the Cys→Ser swap at the third ligand is the firm one, matching the Cys that
 Wang et al. showed to be required in PGLYRP2
-[PMID:14506276 "The Zn2+ binding amino acids (conserved in PGRP-L and T7 amidase) and Cys-419 (not conserved in T7 amidase) are required for the amidase activity of PGRP-L"].
+[source: PMID:14506276 "The Zn2+ binding amino acids (conserved in PGRP-L and T7 amidase) and Cys-419 (not conserved in T7 amidase) are required for the amidase activity of PGRP-L"].
 
 UniProt itself only claims family membership, not activity
-[file:human/PGLYRP1/PGLYRP1-uniprot.txt "SIMILARITY: Belongs to the N-acetylmuramoyl-L-alanine amidase 2 family."],
+[source: file:human/PGLYRP1/PGLYRP1-uniprot.txt "SIMILARITY: Belongs to the N-acetylmuramoyl-L-alanine amidase 2 family."],
 and there is no `CC CAUTION` and no `BINDING` feature anywhere in O75594 — the
 entry has no zinc site at all, unlike Q96PD5. So the InterPro2GO mappings
 (IPR002502 Amidase_domain, IPR006619 PGRP_domain_met/bac, IPR036505
@@ -74,9 +74,9 @@ deletion, because the same mappings are right for the amidase members of the
 family and the separation needs a member-level condition.
 
 Mechanistically the field's position is the opposite of hydrolysis
-[Reactome:R-HSA-6789072 "PGRPs are thought to kill bacteria by interacting with cell wall peptidoglycan and by inducing lethal stress response in bacteria, rather than a hydrolysis of peptidoglycan or permeabilizing bacterial membranes as other antibacterial peptides do"],
+[source: Reactome:R-HSA-6789072 "PGRPs are thought to kill bacteria by interacting with cell wall peptidoglycan and by inducing lethal stress response in bacteria, rather than a hydrolysis of peptidoglycan or permeabilizing bacterial membranes as other antibacterial peptides do"],
 with the stress-response mechanism worked out in
-[PMID:21602801 "Peptidoglycan recognition proteins kill bacteria by activating protein-sensing two-component systems"].
+[source: PMID:21602801 "Peptidoglycan recognition proteins kill bacteria by activating protein-sensing two-component systems"].
 
 ### Phylogeny for the amidase IBA
 
@@ -97,46 +97,46 @@ has been assayed, not merely inferred.
 
 **Binds peptidoglycan.** The founding survey bound all four human PGRPs to PGN and
 to Gram-positive organisms
-[PMID:11461926 "All four human PGRPs bind peptidoglycan and Gram-positive bacteria."].
+[source: PMID:11461926 "All four human PGRPs bind peptidoglycan and Gram-positive bacteria."].
 Specificity is set by the third stem-peptide residue
-[PMID:15956276 "Here we show that human PGRP-S binds to and inhibits the growth of Staphylococcus aureus (containing lysine-type PGN) and Escherichia coli (containing mesodiaminopimelic acid-type PGN)."],
+[source: PMID:15956276 "Here we show that human PGRP-S binds to and inhibits the growth of Staphylococcus aureus (containing lysine-type PGN) and Escherichia coli (containing mesodiaminopimelic acid-type PGN)."],
 with a reported preference for the DAP type
-[file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "PGLYRP1 prefers peptidoglycan with *meso*-diaminopimelic acid (DAP) in the stem peptide over the lysine type"].
+[source: file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "PGLYRP1 prefers peptidoglycan with *meso*-diaminopimelic acid (DAP) in the stem peptide over the lysine type"].
 The 2025 glycan-array work adds that the disaccharide motif is what is read
-[PMID:39984444 "we show that PGLYRP1 is a receptor for the disaccharide motif of lysine N-acetylglucosamine N-acetylmuramic tripeptide (GMTriP-K)"].
+[source: PMID:39984444 "we show that PGLYRP1 is a receptor for the disaccharide motif of lysine N-acetylglucosamine N-acetylmuramic tripeptide (GMTriP-K)"].
 
 **Kills bacteria directly, both Gram types, zinc-dependently.**
-[PMID:17312159 "we demonstrate that human PGLYRP-1, PGLYRP-3, PGLYRP-4, and PGLYRP-3:4 have Zn(2+)-dependent bactericidal activity against both Gram-positive and Gram-negative bacteria at physiologic Zn(2+) concentrations found in serum, sweat, saliva, and other body fluids"],
+[source: PMID:17312159 "we demonstrate that human PGLYRP-1, PGLYRP-3, PGLYRP-4, and PGLYRP-3:4 have Zn(2+)-dependent bactericidal activity against both Gram-positive and Gram-negative bacteria at physiologic Zn(2+) concentrations found in serum, sweat, saliva, and other body fluids"],
 and the zinc requirement is itself Gram-type dependent
-[PMID:17312159 "The requirement for Zn(2+) can only be partially replaced by Ca(2+) for killing of Gram-positive bacteria but not for killing of Gram-negative bacteria."].
+[source: PMID:17312159 "The requirement for Zn(2+) can only be partially replaced by Ca(2+) for killing of Gram-positive bacteria but not for killing of Gram-negative bacteria."].
 Killing is not membrane permeabilisation
-[PMID:16354652 "In contrast to antimicrobial peptides, PGLYRPs kill bacteria by interacting with their cell wall peptidoglycan, rather than permeabilizing their membranes."]
+[source: PMID:16354652 "In contrast to antimicrobial peptides, PGLYRPs kill bacteria by interacting with their cell wall peptidoglycan, rather than permeabilizing their membranes."]
 and is synergistic with the neutrophil's other effectors
-[PMID:17312159 "PGLYRPs and antibacterial peptides (phospholipase A(2), alpha- and beta-defensins, and bactericidal permeability-increasing protein), at subbactericidal concentrations, synergistically kill Gram-positive and Gram-negative bacteria."]
+[source: PMID:17312159 "PGLYRPs and antibacterial peptides (phospholipase A(2), alpha- and beta-defensins, and bactericidal permeability-increasing protein), at subbactericidal concentrations, synergistically kill Gram-positive and Gram-negative bacteria."]
 and with lysozyme
-[PMID:15956276 "the antimicrobial effect of PGRP-S against E coli is synergistic with lysozyme, and lysozyme and PGRP-S colocalize in neutrophil extracellular traps (NETs)"].
+[source: PMID:15956276 "the antimicrobial effect of PGRP-S against E coli is synergistic with lysozyme, and lysozyme and PGRP-S colocalize in neutrophil extracellular traps (NETs)"].
 
 **Where the killing happens.** Both inside and outside the cell
-[PMID:15956276 "these results indicate that human PGRP-S plays a role in innate immunity in the context of neutrophils by contributing to the killing of intracellular and extracellular bacteria"];
+[source: PMID:15956276 "these results indicate that human PGRP-S plays a role in innate immunity in the context of neutrophils by contributing to the killing of intracellular and extracellular bacteria"];
 the mouse knockout localises the intracellular half to the phagosome
-[PMID:12649138 "Neutrophils from PGRP-S-/- mice have normal phagocytic uptake of bacteria but are defective in intracellular killing and digestion of relatively nonpathogenic gram-positive bacteria."]
-[PMID:12649138 "Therefore, mammalian PGRP-S functions in intracellular killing of bacteria."].
+[source: PMID:12649138 "Neutrophils from PGRP-S-/- mice have normal phagocytic uptake of bacteria but are defective in intracellular killing and digestion of relatively nonpathogenic gram-positive bacteria."]
+[source: PMID:12649138 "Therefore, mammalian PGRP-S functions in intracellular killing of bacteria."].
 
 **Agonist ligand for TREM-1.**
-[PMID:25595774 "We identified complexes between peptidoglycan recognition protein 1 (PGLYRP1) and bacterially derived peptidoglycan that constitute a potent ligand capable of binding TREM-1 and inducing known TREM-1 functions."],
+[source: PMID:25595774 "We identified complexes between peptidoglycan recognition protein 1 (PGLYRP1) and bacterially derived peptidoglycan that constitute a potent ligand capable of binding TREM-1 and inducing known TREM-1 functions."],
 with crosslinking rather than the bacterial product as the trigger
-[PMID:25595774 "multimerization of PGLYRP1 bypassed the need for peptidoglycan in TREM-1 activation, demonstrating that the PGLYRP1/TREM-1 axis can be activated in the absence of bacterial products"].
+[source: PMID:25595774 "multimerization of PGLYRP1 bypassed the need for peptidoglycan in TREM-1 activation, demonstrating that the PGLYRP1/TREM-1 axis can be activated in the absence of bacterial products"].
 In this axis PGLYRP1 is the extracellular ligand and TREM-1 is the transducer.
 
 **The Tag7 literature** (one group, Institute of Gene Biology, Moscow): a 1:1
 complex with Hsp70
-[PMID:14585845 "The peptidoglycan recognition protein Tag7 is shown to form a stable 1:1 complex with the major stress protein Hsp70."]
+[source: PMID:14585845 "The peptidoglycan recognition protein Tag7 is shown to form a stable 1:1 complex with the major stress protein Hsp70."]
 that is cytotoxic only as the complex
-[PMID:14585845 "Neither protein is cytotoxic by itself, but their complex induces apoptotic death in several tumor-derived cell lines even at subnanomolar concentrations."]
+[source: PMID:14585845 "Neither protein is cytotoxic by itself, but their complex induces apoptotic death in several tumor-derived cell lines even at subnanomolar concentrations."]
 and signals through TNFR1
-[PMID:26183779 "Both of these cytotoxic processes are initiated by the involvement of TNFR1, a receptor for TNF-α."];
+[source: PMID:26183779 "Both of these cytotoxic processes are initiated by the involvement of TNFR1, a receptor for TNF-α."];
 and a chemoattractant complex with S100A4
-[PMID:26654597 "Here we show that Tag7-Mts1 complex causes chemotactic migration of lymphocytes, with NK cells being a preferred target."].
+[source: PMID:26654597 "Here we show that Tag7-Mts1 complex causes chemotactic migration of lymphocytes, with NK cells being a preferred target."].
 Treated throughout as genuine but non-core: the experiments are direct, but I
 found no independent replication outside that group, and the activities are
 properties of heterocomplexes rather than of PGLYRP1 alone.
@@ -165,9 +165,9 @@ nothing to point at.
 `GO:0061844` antimicrobial humoral immune response mediated by antimicrobial
 peptide is the one altitude error in the set, and it is lateral rather than
 vertical: the paper the IDA cites concludes the opposite of what the term says
-[PMID:16354652 "they are a new class of bactericidal and bacteriostatic proteins that have different structures, mechanism of actions, and expression patterns than antimicrobial peptides"],
+[source: PMID:16354652 "they are a new class of bactericidal and bacteriostatic proteins that have different structures, mechanism of actions, and expression patterns than antimicrobial peptides"],
 and the mechanism is explicitly contrasted with antimicrobial peptides
-[PMID:17312159 "killing of bacteria by PGLYRPs, in contrast to killing by antibacterial peptides, does not involve permeabilization of cytoplasmic membrane"].
+[source: PMID:17312159 "killing of bacteria by PGLYRPs, in contrast to killing by antibacterial peptides, does not involve permeabilization of cytoplasmic membrane"].
 PGLYRP1 is a 196-residue glycoprotein, not a peptide, so the mediation clause is
 false. MODIFY to `GO:0019731` antibacterial humoral response, which the row's own
 evidence does support: a secreted bactericidal protein acting in body fluids.
@@ -180,7 +180,7 @@ Checked: `GO:0019731` is not an ancestor of `GO:0061844` (their common ancestor 
 something the process consumes or acts on. The Gram-negative demonstration is a
 bactericidal assay on the purified human protein with an LD99 in the sub-to-low
 micromolar range, plus independent growth inhibition of *E. coli*
-[PMID:15956276 "Here we show that human PGRP-S binds to and inhibits the growth of Staphylococcus aureus (containing lysine-type PGN) and Escherichia coli (containing mesodiaminopimelic acid-type PGN)."].
+[source: PMID:15956276 "Here we show that human PGRP-S binds to and inhibits the growth of Staphylococcus aureus (containing lysine-type PGN) and Escherichia coli (containing mesodiaminopimelic acid-type PGN)."].
 
 **Comparator check.** Query, verbatim:
 
@@ -217,9 +217,9 @@ on by TREM-1 (and, in the 2025 report, NOD2).
 
 There is **no** ER, Golgi or ER-membrane row in this gene's GOA set, and I added
 none. The temptation to add one comes from the 2025 intracellular-sensing paper
-[PMID:39984444 "PGLYRP1 localizes to the endoplasmic reticulum and interacts at the Golgi with NOD2 upon GMTriP-K stimulation."],
+[source: PMID:39984444 "PGLYRP1 localizes to the endoplasmic reticulum and interacts at the Golgi with NOD2 upon GMTriP-K stimulation."],
 but the experiment behind that sentence is
-[PMID:39984444 "Representative confocal microscopy images of HEK 293T cells expressing untagged (UT) or Flag-tagged PGLYRP1"]
+[source: PMID:39984444 "Representative confocal microscopy images of HEK 293T cells expressing untagged (UT) or Flag-tagged PGLYRP1"]
 — transfected HEK293T cells, not endogenous protein in a neutrophil or macrophage.
 For a signal-peptide protein that is demonstrably secreted, that is the textbook
 transit-versus-residence confound, and per the repository's ER policy a row
@@ -227,7 +227,7 @@ resting on an overexpressed protein would be `MARK_AS_OVER_ANNOTATED` if it
 existed and must not be created where it does not. Raised instead as a
 `suggested_question` and a `suggested_experiment`. The same caution applies to the
 Golgi release route reported for the Tag7-Hsp70 complex
-[PMID:14585845 "being assembled within the cell and released into the medium through the Golgi apparatus by a mechanism different from the commonly known granule exocytosis"],
+[source: PMID:14585845 "being assembled within the cell and released into the medium through the Golgi apparatus by a mechanism different from the commonly known granule exocytosis"],
 which is a secretion route, not a residence claim.
 
 The vesicle and granule rows were judged on what the assay showed. The two
@@ -235,7 +235,7 @@ The vesicle and granule rows were judged on what the assay showed. The two
 expressed-prostatic-secretion vesicle proteomes; neither cached record names
 PGLYRP1 in its retrievable text, neither study separates cargo from co-isolating
 abundant secreted protein, and the provider research reaches the same verdict
-[file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "Extracellular exosome | High-throughput proteomics only | Peripheral"].
+[source: file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "Extracellular exosome | High-throughput proteomics only | Peripheral"].
 Marked over-annotated, not removed — the protein really is extracellular, and
 these preparations really do contain it.
 
@@ -245,13 +245,13 @@ specific granule lumen is kept as non-core, because Reactome places PGLYRP1 in
 both and the human subtype has not been resolved — Cho et al. say "granules" and
 co-stain with lysozyme, and Reactome's own text notes the two fractions are
 distinguished only by buoyant density
-[Reactome:R-HSA-6798749 "Secondary (specific) granules are peroxidase-negative and rich in antimicrobial substances (Joiner et al. 1989, Rorvig et al. 2012)."].
+[source: Reactome:R-HSA-6798749 "Secondary (specific) granules are peroxidase-negative and rich in antimicrobial substances (Joiner et al. 1989, Rorvig et al. 2012)."].
 
 ### The PMID:16354652 attribution question
 
 Five IDA/EXP rows cite Lu et al. 2006, whose abstract is entirely about PGLYRP3
 and PGLYRP4. The provider research flags this
-[file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "The abstract of PMID:16354652 describes only PGLYRP3 and PGLYRP4. UniProt cites the full paper for PGLYRP1 dimerization, glycosylation and secretion."].
+[source: file:human/PGLYRP1/PGLYRP1-deep-research-claude-code.md "The abstract of PMID:16354652 describes only PGLYRP3 and PGLYRP4. UniProt cites the full paper for PGLYRP1 dimerization, glycosylation and secretion."].
 No mis-attribution is asserted here: the cache holds the abstract only, UniProt
 cites this paper for PGLYRP1's own subunit, glycosylation and secreted location
 with `ECO:0000269`, and the unread full text could perfectly well contain the
@@ -294,9 +294,9 @@ whether it establishes the claim. Six were repointed:
   defines the family as human pattern recognition molecules, which is the author
   statement the NAS row actually rests on.
 
-One wording error was also caught: the Lu et al. mechanism sentence is
-"In contrast to antimicrobial peptides, PGLYRPs kill bacteria…", not "PGRPs",
-and was corrected before the quote was used.
+One wording error was also caught: the Lu et al. mechanism sentence reads
+[source: PMID:16354652 "In contrast to antimicrobial peptides, PGLYRPs kill bacteria by interacting with their cell wall peptidoglycan, rather than permeabilizing their membranes."]
+(PGLYRPs, not PGRPs), and was corrected before the quote was used.
 
 Quotes that are the best available but imperfect say so in the relevant `reason`:
 the Lu et al. abstract sentences speak of the PGLYRPs collectively rather than of

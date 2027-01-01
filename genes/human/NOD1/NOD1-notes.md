@@ -8,29 +8,22 @@ review proceeded; assertions carry provenance.
 NOD1 is a cytosolic NLR: CARD (15–105) — NACHT (196–531, Walker A ATP site 202–209) — nine
 LRRs (≈632–946) [file:human/NOD1/NOD1-uniprot.txt, FT DOMAIN/REPEAT/BINDING features].
 It reads γ-D-glutamyl-*meso*-diaminopimelic acid (iE-DAP) through the LRR solenoid
-[UniProt CC DOMAIN, "The LRR repeats recognize and bind gamma-D-glutamyl-meso-diaminopimelic
-acid (iE-DAP)."], oligomerises, and recruits RIPK2 by a homotypic CARD–CARD contact
-[PMID:17054981 "The results show that the interaction is critically dependent on three acidic
-residues on NOD1 CARD and three basic residues on RICK CARD"].
+[source: file:human/NOD1/NOD1-uniprot.txt "The LRR repeats recognize and bind gamma-D-glutamyl-meso-diaminopimelic acid (iE-DAP)."], oligomerises, and recruits RIPK2 by a homotypic CARD–CARD contact
+[source: PMID:17054981 "The results show that the interaction is critically dependent on three acidic residues on NOD1 CARD and three basic residues on RICK CARD"].
 
 Two ligand facts govern much of this review:
 
 - **Not MDP.** NOD1 senses the DAP-containing GlcNAc-MurNAc tripeptide; NOD2 senses the
-  GlcNAc-MurNAc dipeptide [PMID:12871942 "Whereas Nod2 detects GlcNAc-MurNAc dipeptide
-  (GM-Di), Nod1 senses a unique diaminopimelate-containing GlcNAc-MurNAc tripeptide
-  muropeptide (GM-TriDAP) found mostly in Gram-negative bacterial PGs"]. Direct binding
+  GlcNAc-MurNAc dipeptide [source: PMID:12871942 "Whereas Nod2 detects GlcNAc-MurNAc dipeptide (GM-Di), Nod1 senses a unique diaminopimelate-containing GlcNAc-MurNAc tripeptide muropeptide (GM-TriDAP) found mostly in Gram-negative bacterial PGs"]. Direct binding
   measurements found no significant MDP binding to NOD1
   [file:human/NOD1/NOD1-deep-research-claude-code.md].
 - **Not LPS.** The 2001 claim that NOD1 confers LPS responsiveness [PMID:11058605] was
-  superseded; Reactome states the cause plainly [Reactome:R-HSA-168400 "Early studies
-  suggested that NOD1 and NOD2 responded to lipopolysaccharides (LPS), but this was later
-  shown to be due to contamination of LPS with bacterial peptidoglycans (PGNs), the true
-  elicitor for NODs"].
+  superseded; Reactome states the cause plainly [source: Reactome:R-HSA-168400 "Early studies suggested that NOD1 and NOD2 responded to lipopolysaccharides (LPS), but this was later shown to be due to contamination of LPS with bacterial peptidoglycans (PGNs), the true elicitor for NODs"].
 
 A third fact mattered for one row: DAP-type peptidoglycan is **not** exclusively
-Gram-negative — Reactome notes the iE-DAP motif "is unique to PGN structures from all
-Gram-negative bacteria and certain Gram-positive bacteria, including the genus Listeria and
-Bacillus" [Reactome:R-HSA-168400]. That is why `GO:0042742 defense response to bacterium`
+Gram-negative — Reactome notes that the iE-DAP motif
+[source: Reactome:R-HSA-168400 "is unique to PGN structures from all Gram-negative bacteria and certain Gram-positive bacteria, including the genus Listeria and Bacillus"].
+That is why `GO:0042742 defense response to bacterium`
 is kept as a genuine claim beside its accepted child `GO:0050829`, rather than being marked
 redundant.
 
@@ -74,7 +67,7 @@ does not dispute the interaction.
 | Partner | Reference | New term | Why it qualifies |
 |---|---|---|---|
 | RIPK2 (O43353) | PMID:17054981 | `GO:0050700` CARD domain binding | The paper solves the NOD1 CARD and maps the interface residue-by-residue on *both* CARDs |
-| RIPK2 (O43353) | PMID:19337385 | `GO:0050700` CARD domain binding | Domain-level Y2H design; NOD1 construct is residues 1–110 (CARD alone); authors call it "the CARD-CARD-mediated interaction of NOD1 to RIPK2" |
+| RIPK2 (O43353) | PMID:19337385 | `GO:0050700` CARD domain binding | Domain-level Y2H design; NOD1 construct is residues 1–110 (CARD alone); authors call it [source: PMID:19337385 "the CARD-CARD-mediated interaction of NOD1 to RIPK2"] |
 | NLRC4 (Q9NPP4) | PMID:15107016 | `GO:0032089` NACHT domain binding | Co-IP of the isolated CLAN NACHT with the Nod1 NACHT; both partners supply a NACHT |
 
 **Declined upgrades (and why) — 19 REMOVEs:**

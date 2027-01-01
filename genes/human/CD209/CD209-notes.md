@@ -11,34 +11,34 @@ this folder with the repository's own quote matcher
 
 A 404-residue type II single-pass membrane C-type lectin. The cytoplasmic end is short and
 carries the trafficking information
-[file:human/CD209/CD209-uniprot.txt 'TOPO_DOM        1..37 /note="Cytoplasmic"'],
+(`TOPO_DOM 1..37`) [source: file:human/CD209/CD209-uniprot.txt "Cytoplasmic"],
 with three endocytosis motifs in it
-[file:human/CD209/CD209-uniprot.txt "Endocytosis signal"];
+[source: file:human/CD209/CD209-uniprot.txt "Endocytosis signal"];
 a signal-anchor helix follows
-[file:human/CD209/CD209-uniprot.txt 'TRANSMEM        38..58 /note="Helical; Signal-anchor for type II membrane protein"'],
+(`TRANSMEM 38..58`) [source: file:human/CD209/CD209-uniprot.txt "Helical; Signal-anchor for type II membrane protein"],
 and everything from 59 outward is extracellular
-[file:human/CD209/CD209-uniprot.txt 'TOPO_DOM        59..404 /note="Extracellular"'],
+(`TOPO_DOM 59..404`) [source: file:human/CD209/CD209-uniprot.txt "Extracellular"],
 including the single carbohydrate-recognition domain
-[file:human/CD209/CD209-uniprot.txt 'DOMAIN          263..378 /note="C-type lectin"'].
+(`DOMAIN 263..378`) [source: file:human/CD209/CD209-uniprot.txt "C-type lectin"].
 Between the anchor and the domain sit seven approximate 23-residue repeats that oligomerise
 the protein
-[file:human/CD209/CD209-uniprot.txt "The tandem repeat domain, also called neck domain, mediates oligomerization."].
+[source: file:human/CD209/CD209-uniprot.txt "The tandem repeat domain, also called neck domain, mediates oligomerization."].
 
 The specificity motif is read two independent ways. UniProt curates six calcium ligands
 (347, 349, 351, 354, 365, 366), and the PANTHER 19.0 alignment reads positions 347-349 as a
 substitution of the galactose-specific QPD triad of ASGR1
-[file:human/CD209/CD209-phylo.yaml "in the PANTHER 19.0 family alignment CD209 has E347 at anchor UniProtKB:P07306 Q240 (substituted), P348 at P241 (retained) and N349 at D242 (substituted)."],
+[source: file:human/CD209/CD209-phylo.yaml "in the PANTHER 19.0 family alignment CD209 has E347 at anchor UniProtKB:P07306 Q240 (substituted), P348 at P241 (retained) and N349 at D242 (substituted)."],
 i.e. an EPN motif, which is the mannose-type signature. The cloning paper already had the
 monosaccharide competition
-[PMID:1518869 "gp120 binding is high affinity (kd, 1.3-1.6 nM) and inhibited by mannan, D-mannose, and L-fucose; once bound, gp120 is internalized rapidly."] —
+[source: PMID:1518869 "gp120 binding is high affinity (kd, 1.3-1.6 nM) and inhibited by mannan, D-mannose, and L-fucose; once bound, gp120 is internalized rapidly."] —
 note that **L-fucose inhibited in 1992**, three decades before the NMR work that put fucose
 in the principal calcium site. The dual specificity is not a late addition.
 
 Avidity is architectural, not affinity-based, and this is the single most useful fact for
 reading the annotation set
-[PMID:12609975 "While no E2 interaction with distant monomeric CRDs on biosensor chips could be detected, binding is observed if CRDs are closely seeded (Kd = 48 nm) and if the CRD is part of the oligomeric-soluble extracellular domain of DC-SIGN (Kd = 30 nm)."],
+[source: PMID:12609975 "While no E2 interaction with distant monomeric CRDs on biosensor chips could be detected, binding is observed if CRDs are closely seeded (Kd = 48 nm) and if the CRD is part of the oligomeric-soluble extracellular domain of DC-SIGN (Kd = 30 nm)."],
 with a second tier of clustering on the cell
-[PMID:14709546 "During development of human monocyte-derived DCs, DC-SIGN becomes organized in well-defined microdomains, with an average diameter of 200 nm."].
+[source: PMID:14709546 "During development of human monocyte-derived DCs, DC-SIGN becomes organized in well-defined microdomains, with an average diameter of 200 nm."].
 
 ## 2. Defence versus exploitation versus attachment: the decision made per row
 
@@ -54,16 +54,16 @@ into one of three buckets and said so in the row's own `reason`:
 | **Not a step CD209 performs at all** | the named step belongs to the virus | `GO:0019079` viral genome replication | REMOVE |
 
 The ferrying bucket is where the "opposite of defence" reading is sharpest
-[PMID:34015061 "Using pseudovirus and cells derived from monocytes or T-lymphocytes, we demonstrate that while virus capture by the CLRs examined does not allow direct cell infection, DC/L-SIGN, among these receptors, promote virus transfer to permissive ACE2+ Vero E6 cells."],
+[source: PMID:34015061 "Using pseudovirus and cells derived from monocytes or T-lymphocytes, we demonstrate that while virus capture by the CLRs examined does not allow direct cell infection, DC/L-SIGN, among these receptors, promote virus transfer to permissive ACE2+ Vero E6 cells."],
 and UniProt's own account of HIV-1 says the same thing
-[file:human/CD209/CD209-uniprot.txt "Bound HIV-1 remains infectious over a prolonged period of time and it is proposed that bound HIV-1 is not degraded but protected in non-lysosomal acidic organelles within the DCs close to the cell membrane thus contributing to the HIV-1 infectious potential during transport by DCs from the periphery to lymphoid organs."].
+[source: file:human/CD209/CD209-uniprot.txt "Bound HIV-1 remains infectious over a prolonged period of time and it is proposed that bound HIV-1 is not degraded but protected in non-lysosomal acidic organelles within the DCs close to the cell membrane thus contributing to the HIV-1 infectious potential during transport by DCs from the periphery to lymphoid organs."].
 
 **No defence-response term was proposed**, and that is a deliberate decision rather than an
 omission. The best-documented bacterial ligand, mycobacterial ManLAM, has an outcome that
 runs the other way: Reactome records it driving RAF1 and immunosuppressive cytokine output
-[Reactome:R-HSA-5621606 "The interaction of ManLAM and CD209 leads to the activation of serine/threonine kinase RAF1 and increases the production of the immunosuppressive cytokine interleukin 6 (IL6), IL10 and IL12 in the presence of Toll like receptor stimulation (Geijtenbeek et al. 2003, Gringhuis et al. 2007 & 2009)."],
+[source: Reactome:R-HSA-5621606 "The interaction of ManLAM and CD209 leads to the activation of serine/threonine kinase RAF1 and increases the production of the immunosuppressive cytokine interleukin 6 (IL6), IL10 and IL12 in the presence of Toll like receptor stimulation (Geijtenbeek et al. 2003, Gringhuis et al. 2007 & 2009)."],
 and the provider research reached the same conclusion
-[file:human/CD209/CD209-deep-research-claude-code.md "Many viruses exploit the receptor for attachment. That is best viewed as pathogen subversion, not evolved function."].
+[source: file:human/CD209/CD209-deep-research-claude-code.md "Many viruses exploit the receptor for attachment. That is best viewed as pathogen subversion, not evolved function."].
 A `suggested_questions` entry asks explicitly whether there is any pathogen for which
 DC-SIGN engagement is protective; until there is, a `GO:0042742`-style term would assert the
 opposite of what was measured.
@@ -74,7 +74,7 @@ on the `GO:0042129` row).
 
 Two reports disagree on whether SARS-CoV-2 enters through CD209 itself. Thépaut et al. say
 no (quote above); Amraei et al. say yes
-[PMID:34341769 "The results showed that both CD209L and CD209 were able to facilitate SARS-CoV-2 S-pseudotyped virus entry (Figure 3D)."].
+[source: PMID:34341769 "The results showed that both CD209L and CD209 were able to facilitate SARS-CoV-2 S-pseudotyped virus entry (Figure 3D)."].
 Both are kept, both references are marked `DISPUTED`, and the virion-binding and
 virus-receptor rows are written to say which rests on which. The likely resolution — receptor
 density and cell background — is a `suggested_experiments` entry, not a verdict here.
@@ -104,11 +104,11 @@ scored in the yeast nucleus. That topology point is stated as a caveat, not as t
 
 **`GO:0042806` fucose binding is new to this gene**, and it is the one genuinely novel MF the
 review adds. It has ligand-side evidence
-[PMID:16282604 "Here, we demonstrate that CEACAM1, the major carrier of Lex residues in human granulocytes, is specifically recognized by DC-SIGN via Lex residues mediating the internalization of CEACAM1 into immature DCs."]
+[source: PMID:16282604 "Here, we demonstrate that CEACAM1, the major carrier of Lex residues in human granulocytes, is specifically recognized by DC-SIGN via Lex residues mediating the internalization of CEACAM1 into immature DCs."]
 and receptor-side evidence at residue resolution
-[PMID:32915505 "The most affected residues belong to the calcium binding site, directly involved in interactions with the bound Fuc (N365, D366, N367, K368)."],
+[source: PMID:32915505 "The most affected residues belong to the calcium binding site, directly involved in interactions with the bound Fuc (N365, D366, N367, K368)."],
 and Reactome states the dual specificity plainly
-[Reactome:R-HSA-5621606 "CD209 (DC-SIGN) interacts with pathogens through either mannose or fucose containing glycans."].
+[source: Reactome:R-HSA-5621606 "CD209 (DC-SIGN) interacts with pathogens through either mannose or fucose containing glycans."].
 Checked live: the term is current, with 11 human annotations including CLEC17A and SELP by
 IDA and ASGR1, ASGR2 and CLEC10A by IBA — all lectins reading fucosylated glycans, so CD209
 joins a populated and apt class.
@@ -129,8 +129,8 @@ its own `core_functions` entry.
 
 CD209 has no ITAM. Its cytoplasmic tail is 37 residues of endocytosis motifs. Everything
 downstream of binding is a partner's work
-[PMID:17462920 "We demonstrated that pathogens trigger DC-SIGN on human DCs to activate the serine and threonine kinase Raf-1, which subsequently leads to acetylation of the NF-kappaB subunit p65, but only after TLR-induced activation of NF-kappaB."]
-[PMID:24867235 "Crosstalk between TLR and DC-SIGN signalling results in TLR-induced MK2-mediated phosphorylation of LSP1, associated with DC-SIGN, upon fucose binding."],
+[source: PMID:17462920 "We demonstrated that pathogens trigger DC-SIGN on human DCs to activate the serine and threonine kinase Raf-1, which subsequently leads to acetylation of the NF-kappaB subunit p65, but only after TLR-induced activation of NF-kappaB."]
+[source: PMID:24867235 "Crosstalk between TLR and DC-SIGN signalling results in TLR-induced MK2-mediated phosphorylation of LSP1, associated with DC-SIGN, upon fucose binding."],
 and crucially neither branch produces anything by itself: both need a TLR engaged at the same
 time. The receptor modulates another receptor's output.
 
@@ -174,13 +174,13 @@ in how much the node itself carries:
 
 - **`GO:0009897` external side of plasma membrane** — the strongest. CD209 is among its own
   seeds
-  [file:human/CD209/CD209-phylo.yaml "CD209 is itself a seed: its own experimental annotation is among the evidence for the node. By the tree the other seeds are 1 ortholog across later duplications and 2 paralogs of CD209."].
+  [source: file:human/CD209/CD209-phylo.yaml "CD209 is itself a seed: its own experimental annotation is among the evidence for the node. By the tree the other seeds are 1 ortholog across later duplications and 2 paralogs of CD209."].
   That is expected and is **not** circular; nothing in this review is marked
   `CIRCULAR_OR_REDUNDANT`.
 - **`GO:0006955` immune response** — hangs from a near-root duplication node of a 655-leaf
   family whose biggest subfamily is chondroitin sulfate proteoglycan 2. CD209 is nevertheless
   inside the clade the seeds span
-  [file:human/CD209/CD209-phylo.yaml "They sit in 2 of the 5 branches below the node, so the node is their common ancestor; 6 of them share CD209's own branch below it (PTN002736276). By the tree the seeds are 1 ortholog across later duplications and 8 paralogs of CD209."].
+  [source: file:human/CD209/CD209-phylo.yaml "They sit in 2 of the 5 branches below the node, so the node is their common ancestor; 6 of them share CD209's own branch below it (PTN002736276). By the tree the seeds are 1 ortholog across later duplications and 8 paralogs of CD209."].
   Not `TOO_GENERAL`: checked live, nothing else this review asserts is a descendant of
   `GO:0006955` — antigen processing and presentation sits under immune system process, and
   `GO:0002752` under activation of immune response and positive regulation of innate immune
@@ -188,20 +188,20 @@ in how much the node itself carries:
 - **`GO:0038187` pattern recognition receptor activity** — seeded entirely by the Dectin-2
   cluster (CLEC4E, CLEC4D, CLEC6A and two mouse paralogues), with CD209 **outside** the seed
   clade
-  [file:human/CD209/CD209-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN001866951, a duplication node after Theria before Eutheria, covering 53 leaves, 12 steps below the PAINT node; CD209 is outside that clade. By the tree the seeds are 5 paralogs of CD209."].
+  [source: file:human/CD209/CD209-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN001866951, a duplication node after Theria before Eutheria, covering 53 leaves, 12 steps below the PAINT node; CD209 is outside that clade. By the tree the seeds are 5 paralogs of CD209."].
   Kept on CD209's own literature, with that stated in `reason` and recorded as
   `failure_modes: [WRONG_ORTHOLOG_OR_PARALOG]` and
   `source_status: SUPPORTS_SOURCE_BUT_NOT_TARGET`. The provider research reached the same
   reading
-  [file:human/CD209/CD209-deep-research-claude-code.md "That term is still well supported, but by direct literature on CD209 more than by the tree."].
+  [source: file:human/CD209/CD209-deep-research-claude-code.md "That term is still well supported, but by direct literature on CD209 more than by the tree."].
 - **`GO:0005537` D-mannose binding** — **this is the mouse-SIGNR propagation the coordinator
   asked about.** All five seeds are the rodent *Cd209a-e* cluster (SIGNR1-4; MGI:2157942 =
   Cd209a/Q91ZX1, MGI:1916415 = Cd209b/Q8CJ91, MGI:2157945 = Cd209c/Q91ZW9, MGI:2157947 =
   Cd209d/Q91ZW8, MGI:2157948 = Cd209e/Q91ZW7, resolved against UniProt), and CD209 is outside
   the clade they span
-  [file:human/CD209/CD209-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN001105118, a duplication node after Euarchontoglires before Murinae, covering 14 leaves, 2 steps below the PAINT node; CD209 is outside that clade. By the tree the seeds are 5 orthologs across later duplications of CD209."].
+  [source: file:human/CD209/CD209-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN001105118, a duplication node after Euarchontoglires before Murinae, covering 14 leaves, 2 steps below the PAINT node; CD209 is outside that clade. By the tree the seeds are 5 orthologs across later duplications of CD209."].
   The ligand-specificity hazard is real and documented
-  [file:human/CD209/CD209-deep-research-claude-code.md "Among mouse homologues, only SIGNR3 was found to share binding to both high-mannose and fucose-terminated glycans, together with endocytosis"].
+  [source: file:human/CD209/CD209-deep-research-claude-code.md "Among mouse homologues, only SIGNR3 was found to share binding to both high-mannose and fucose-terminated glycans, together with endocytosis"].
   **But the verdict goes the other way from the coordinator's prior**: the propagation is
   weakly grounded and the claim it makes is nonetheless true of the human protein, on the EPN
   motif, the calcium ligands, the mutagenesis series and three independent competition or
@@ -216,9 +216,9 @@ and a per-source comment, not a bare enum block.
 ## 7. The PMID:12421943 problem — three rows, three different answers
 
 Ryan et al. characterises **DCAL-1/CLECL1**, on chromosome 12
-[PMID:12421943 "The DCAL-1 locus is within a cluster of C-type lectin-like loci on human chromosome 12p12-13 just 3' to the CD69 locus."],
+[source: PMID:12421943 "The DCAL-1 locus is within a cluster of C-type lectin-like loci on human chromosome 12p12-13 just 3' to the CD69 locus."],
 and uses CD209 as a negative control
-[PMID:12421943 "In contrast, coincubation with soluble DC-specific ICAM-3-grabbing nonintegrin (CD209) fusion protein as a control had no effect on CD4(+) T cell proliferation or IL-4 and IFN-gamma secretion."].
+[source: PMID:12421943 "In contrast, coincubation with soluble DC-specific ICAM-3-grabbing nonintegrin (CD209) fusion protein as a control had no effect on CD4(+) T cell proliferation or IL-4 and IFN-gamma secretion."].
 Three CD209 IDA rows cite it. Because the cache is abstract-only, the project rule forbids a
 confident wrong-gene claim, so all three defects are queries — but the rows get three
 different actions, because the claims differ in how independently certain they are:
@@ -227,12 +227,12 @@ different actions, because the claims differ in how independently certain they a
   Source defect: `WRONG_REFERENCE`, `CHECK`, `SUSPECTED`.
 - **`GO:0042102` positive regulation of T cell proliferation → KEEP_AS_NON_CORE.** True of the
   gene from Geijtenbeek et al.
-  [PMID:10721994 "Since antibodies against DC-SIGN inhibit DC-induced proliferation of resting T cells, our findings predict that DC-SIGN enables T cell receptor engagement by stabilization of the DC-T cell contact zone."],
+  [source: PMID:10721994 "Since antibodies against DC-SIGN inhibit DC-induced proliferation of resting T cells, our findings predict that DC-SIGN enables T cell receptor engagement by stabilization of the DC-T cell contact zone."],
   so the fix is a reference re-point, not a removal. Source defect: `WRONG_REFERENCE`,
   `REPOINT` to PMID:10721994, `PROBABLE`.
 - **`GO:0097323` B cell adhesion → UNDECIDED.** Not independently certain, and B cells are
   DCAL-1's own story in the paper
-  [PMID:12421943 "B cells also express high levels of DCAL-1 on their cell surface."].
+  [source: PMID:12421943 "B cells also express high levels of DCAL-1 on their cell surface."].
   A `full_text_request` (`FIND_SUPPORT`) is attached with two claims to check. Source defect:
   `WRONG_GENE_PRODUCT`, `CHECK`, `SUSPECTED`, with DCAL-1/CLECL1 (UniProtKB:Q8IZS7, verified
   against UniProt — an earlier draft had the wrong accession) named **as a candidate only**.
@@ -246,12 +246,12 @@ defect" are separate questions.
   evidence on the human protein: six curated Ca2+ ligand positions, the NMR amides that
   respond to ligand being the calcium-site residues, and mutagenesis at four of those
   positions each abolishing binding. Reactome states the two-ion architecture
-  [Reactome:R-HSA-5621615 "CD209 binding to ICAM3 is calcium dependent, and CD209 CRD (carbohydrate recognition domain) binds two Ca2+ ions, one essential for tertiary structure and the other for coordinating ligand binding (Feinberg et al. 2001, Svajger et al. 2010)."].
+  [source: Reactome:R-HSA-5621615 "CD209 binding to ICAM3 is calcium dependent, and CD209 CRD (carbohydrate recognition domain) binds two Ca2+ ions, one essential for tertiary structure and the other for coordinating ligand binding (Feinberg et al. 2001, Svajger et al. 2010)."].
   Term checked live: current, 4,939 human annotations; parents are metal ion binding and
   cation binding, so not redundant with anything kept.
 - **`GO:0006898 receptor-mediated endocytosis`** (IMP, PMID:11859097). Participation: the
   commitment signals are in CD209's own tail
-  [file:human/CD209/CD209-uniprot.txt "LL->AA: Loss of antigen internalization by endocytosis."].
+  [source: file:human/CD209/CD209-uniprot.txt "LL->AA: Loss of antigen internalization by endocytosis."].
   Comparator check with the positive control confirmed first (964 human annotations, so the
   query can return a positive):
   `https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO:0006898&geneProductId=UniProtKB:P22897,UniProtKB:Q9UJ71,UniProtKB:P07306,UniProtKB:Q9H2X3,UniProtKB:Q9NNX6&limit=100`
@@ -273,7 +273,7 @@ no defence-response term (§2).
 Plasma membrane is kept at that granularity on all nine rows rather than refined to the
 external side — it names a specific compartment, and GO's "which membrane?" problem belongs to
 bare `GO:0016020`, which is accordingly the one MODIFY here, on this row's own evidence
-[PMID:1518869 "A type II membrane orientation (N-terminal cytoplasmic) is predicted both by the cDNA sequence and by the reactivity of C-terminal peptide-specific antiserum with the surface of clone 11 transfected cells."].
+[source: PMID:1518869 "A type II membrane orientation (N-terminal cytoplasmic) is predicted both by the cDNA sequence and by the reactivity of C-terminal peptide-specific antiserum with the surface of clone 11 transfected cells."].
 `GO:0009986 cell surface` is `TOO_GENERAL` because `GO:0009897` is among its descendants
 (checked live) and is asserted on two rows; the HDA experiment behind it is not disputed.
 
@@ -284,7 +284,7 @@ asserted on two rows with a qualifier that entails this row's.
 
 **Endosome membrane** is kept as non-core and is not transit: the receptor is followed there
 with its cargo
-[PMID:11859097 "Detailed analysis using ratio fluorescence imaging and electron microscopy showed that DC-SIGN-ligand complexes are targeted to late endosomes/lysosomes."].
+[source: PMID:11859097 "Detailed analysis using ratio fluorescence imaging and electron microscopy showed that DC-SIGN-ligand complexes are targeted to late endosomes/lysosomes."].
 No ER row exists on this gene and none was added, which is the right outcome under the ER
 policy for a secretory-pathway protein that only passes through.
 

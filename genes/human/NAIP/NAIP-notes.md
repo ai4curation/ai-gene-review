@@ -11,7 +11,7 @@ without reconciling them.
 
 **1995–2008, NAIP as an IAP.** NAIP was found as the gene partly deleted in spinal
 muscular atrophy and named for an apoptosis-inhibitory activity
-[PMID:8552191 "Recently, we isolated a candidate gene, encoding neuronal apoptosis inhibitor protein (NAIP), for SMA."].
+[source: PMID:8552191 "Recently, we isolated a candidate gene, encoding neuronal apoptosis inhibitor protein (NAIP), for SMA."].
 It is the
 founding member of the BIR-domain IAP family and the source of the
 `GO:0043066 negative regulation of apoptotic process`,
@@ -22,7 +22,7 @@ positional-cloning papers of that era.
 **2010–, NAIP as the NLRC4 inflammasome's ligand receptor.** NAIP binds the conserved
 type-III-secretion needle and inner-rod proteins and flagellin, and one ligand-loaded
 NAIP nucleates oligomerisation of autoinhibited NLRC4
-[PMID:21918512 "Similarly, CprI is specifically recognized by human NAIP, the sole NAIP family member in human."].
+[source: PMID:21918512 "Similarly, CprI is specifically recognized by human NAIP, the sole NAIP family member in human."].
 This is the source of the `GO:0016045 detection of bacterium`,
 `GO:0042742 defense response to bacterium`, `GO:0072557 IPAF inflammasome complex` and
 `GO:0070269 pyroptotic inflammatory response` rows.

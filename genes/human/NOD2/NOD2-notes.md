@@ -33,30 +33,30 @@ added on top, giving 220 blocks in the finished file.
 
 NOD2 is the cytosolic receptor for muramyl dipeptide, the minimal peptidoglycan
 motif shared by essentially all bacteria
-[PMID:12527755 "We show here that Nod2 is a general sensor of peptidoglycan through the recognition of muramyl dipeptide (MDP), the minimal bioactive peptidoglycan motif common to all bacteria."].
+[source: PMID:12527755 "We show here that Nod2 is a general sensor of peptidoglycan through the recognition of muramyl dipeptide (MDP), the minimal bioactive peptidoglycan motif common to all bacteria."].
 Recognition is stereoselective
-[PMID:12514169 "Biochemical and functional analyses identified muramyl dipeptide (MurNAc-L-Ala-D-isoGln) derived from peptidoglycan as the essential structure in bacteria recognized by NOD2."]
+[source: PMID:12514169 "Biochemical and functional analyses identified muramyl dipeptide (MurNAc-L-Ala-D-isoGln) derived from peptidoglycan as the essential structure in bacteria recognized by NOD2."]
 and is distinct from NOD1's
-[PMID:12871942 "Whereas Nod2 detects GlcNAc-MurNAc dipeptide (GM-Di), Nod1 senses a unique diaminopimelate-containing GlcNAc-MurNAc tripeptide muropeptide (GM-TriDAP) found mostly in Gram-negative bacterial PGs."].
+[source: PMID:12871942 "Whereas Nod2 detects GlcNAc-MurNAc dipeptide (GM-Di), Nod1 senses a unique diaminopimelate-containing GlcNAc-MurNAc tripeptide muropeptide (GM-TriDAP) found mostly in Gram-negative bacterial PGs."].
 
 The binding is direct, not inferred from cellular responsiveness
-[PMID:22857257 "we provide the first biochemical evidence for a direct, high-affinity interaction between Nod2 and MDP"],
+[source: PMID:22857257 "we provide the first biochemical evidence for a direct, high-affinity interaction between Nod2 and MDP"],
 and it happens in the LRR solenoid
-[PMID:27748583 "The LRR domain binds to MDP with high affinity, with a KD of 212 ± 24 nM."],
+[source: PMID:27748583 "The LRR domain binds to MDP with high affinity, with a KD of 212 ± 24 nM."],
 with the recognition residues mapped by mutagenesis
-[PMID:15044951 "Within the C-terminal LRRs, variable residues predicted to form the beta-strand/betaturn structure were found to be essential for the response to MDP."].
+[source: PMID:15044951 "Within the C-terminal LRRs, variable residues predicted to form the beta-strand/betaturn structure were found to be essential for the response to MDP."].
 
 Output runs through a homotypic CARD–CARD contact with RIPK2
-[PMID:11087742 "Nod2 interacted with the serine-threonine kinase RICK via a homophilic CARD-CARD interaction."],
+[source: PMID:11087742 "Nod2 interacted with the serine-threonine kinase RICK via a homophilic CARD-CARD interaction."],
 which requires both of NOD2's CARDs
-[PMID:19337385 "A RIPK2 interaction could only be observed with a construct comprising both N-terminal CARD domains of NOD2."],
+[source: PMID:19337385 "A RIPK2 interaction could only be observed with a construct comprising both N-terminal CARD domains of NOD2."],
 to canonical NF-kappaB
-[PMID:11087742 "Nod2 induced nuclear factor kappaB (NF-kappaB) activation, which required IKKgamma and was inhibited by dominant negative mutants of IkappaBalpha, IKKalpha, IKKbeta, and IKKgamma."]
+[source: PMID:11087742 "Nod2 induced nuclear factor kappaB (NF-kappaB) activation, which required IKKgamma and was inhibited by dominant negative mutants of IkappaBalpha, IKKalpha, IKKbeta, and IKKgamma."]
 and to p38/JNK
-[PMID:17187069 "Our data demonstrate that CARD9 has a critical function in Nod2-mediated activation of p38 and Jnk in innate immune responses to intracellular pathogens."].
+[source: PMID:17187069 "Our data demonstrate that CARD9 has a critical function in Nod2-mediated activation of p38 and Jnk in innate immune responses to intracellular pathogens."].
 
 The resting receptor is ADP-bound and closed
-[PMID:27283905 "The structure reveals an inactive closed conformation in which the subdomains in the NOD domain are closely packed by ADP-mediated and inter-domain interactions."],
+[source: PMID:27283905 "The structure reveals an inactive closed conformation in which the subdomains in the NOD domain are closely packed by ADP-mediated and inter-domain interactions."],
 which is why ADP binding is kept as a real (but regulatory, hence non-core)
 molecular function.
 
@@ -65,16 +65,16 @@ molecular function.
 This gene has a genuine membrane story and I judged it on its own evidence
 rather than deferring to the "cytosolic receptor" shorthand. Membrane targeting
 is required for function
-[PMID:15998797 "The membrane targeting of NOD2 is required for NF-kappaB activation after the recognition of bacterial muramyl dipeptide in intestinal epithelial cells."],
+[source: PMID:15998797 "The membrane targeting of NOD2 is required for NF-kappaB activation after the recognition of bacterial muramyl dipeptide in intestinal epithelial cells."],
 signalling happens from there
-[PMID:17355968 "we demonstrate that membrane-bound versions of NOD2 and Crohn disease-associated mutants R702W and G908R are capable of responding to MDP and activating the NF-kappaB pathway from this location"],
+[source: PMID:17355968 "we demonstrate that membrane-bound versions of NOD2 and Crohn disease-associated mutants R702W and G908R are capable of responding to MDP and activating the NF-kappaB pathway from this location"],
 the mechanism of attachment is a lipid anchor
-[PMID:31649195 "We found that NOD1/2 S-palmitoylation is required for membrane recruitment and immune signaling."],
+[source: PMID:31649195 "We found that NOD1/2 S-palmitoylation is required for membrane recruitment and immune signaling."],
 and gain-of-function variants relocate there more readily
-[PMID:25093298 "the polymorphisms show an increased propensity for NOD2 to relocate to the plasma membrane"].
+[source: PMID:25093298 "the polymorphisms show an increased propensity for NOD2 to relocate to the plasma membrane"].
 In polarized intestinal epithelium the pool is basolateral, recorded in UniProt
 from two experimental publications
-[file:human/NOD2/NOD2-uniprot.txt "Basolateral cell membrane {ECO:0000269|PubMed:16203728, ECO:0000269|PubMed:17355968}."].
+[source: file:human/NOD2/NOD2-uniprot.txt "Basolateral cell membrane {ECO:0000269|PubMed:16203728, ECO:0000269|PubMed:17355968}."].
 The topologically exact term is `GO:0019897` extrinsic component of plasma
 membrane — NOD2 is cytosolically translated, has no signal peptide and no
 transmembrane segment, and sits on the inner leaflet.
@@ -86,7 +86,7 @@ MODIFYed to `GO:0019897` rather than removed — the imaging is real, the term w
 on the wrong side of the membrane.
 
 The mitochondrial pool is real but minor and stimulus-dependent
-[PMID:19701189 "Immunofluorescence analysis also revealed co-localization of endogenous NOD2 with mitochondria in RSV-infected A549 cells"].
+[source: PMID:19701189 "Immunofluorescence analysis also revealed co-localization of endogenous NOD2 with mitochondria in RSV-infected A549 cells"].
 Under the root-organelle policy the organelle term stays and is not refined to a
 membrane sub-compartment: only ~6–7% of NOD2 is recovered in that fraction, only
 after infection, and the paper reports no ER-marker control, so the crude
@@ -98,7 +98,7 @@ signalling is explicitly not an outer-membrane location.
 cytoplasm appears nowhere in `core_functions.locations`. The review asserts
 `located_in` cytosol on multiple IDA rows, which entails the cytoplasm rows'
 own qualifier. Note that the Paneth-cell paper's own wording is cytosolic
-[PMID:14570728 "In Paneth cells, NOD2 was located in the cytosol in close proximity to the granules that contain antimicrobial peptides."],
+[source: PMID:14570728 "In Paneth cells, NOD2 was located in the cytosol in close proximity to the granules that contain antimicrobial peptides."],
 and that the same paper separately carries an IDA cytosol row, which is where
 the informative claim lives.
 
@@ -152,8 +152,8 @@ mean the interaction is false; `UNDECIDED` where it cannot be adjudicated.
 **6 MODIFY**, and only where the cited paper maps the contact surface itself.
 Two go to `GO:0050700` CARD domain binding:
 
-- PMID:18511561 (CASP1) [PMID:18511561 "We found that NOD2 through its N-terminal caspase recruitment domain directly binds and activates caspase-1 to trigger IL-1beta processing and secretion in MDP-stimulated macrophages"]
-- PMID:19337385 (RIPK2) [PMID:19337385 "A RIPK2 interaction could only be observed with a construct comprising both N-terminal CARD domains of NOD2."]
+- PMID:18511561 (CASP1) [source: PMID:18511561 "We found that NOD2 through its N-terminal caspase recruitment domain directly binds and activates caspase-1 to trigger IL-1beta processing and secretion in MDP-stimulated macrophages"]
+- PMID:19337385 (RIPK2) [source: PMID:19337385 "A RIPK2 interaction could only be observed with a construct comprising both N-terminal CARD domains of NOD2."]
 
 The other four go to the domain the partner actually presents: two to
 `GO:0032089` NACHT domain binding (NLRC4/CLAN), one to `GO:0030275` LRR domain
@@ -169,14 +169,14 @@ either for the domain term they were upgraded to or for *not* being upgraded:
 - **ERBIN** (4 rows): `GO:0050700` CARD domain binding is tempting but wrong,
   because the contact runs the other way — NOD2 supplies the CARD and ERBIN
   supplies the LRR
-  [PMID:16714539 "the LRR of Erbin and the caspase activating and recruiting domains of Nod2 were necessary for this interaction"],
+  [source: PMID:16714539 "the LRR of Erbin and the caspase activating and recruiting domains of Nod2 were necessary for this interaction"],
   and GO:0050700 means binding *to* a CARD. The domain NOD2 binds here is an
   LRR, so the PMID:16714539 row, which maps the contact, is MODIFY →
   `GO:0030275` LRR domain binding. The two PMID:16203728 rows and the
   PMID:30833792 interactome row map no interface of their own and stay REMOVE.
 - **NLRC4/CLAN**: the abstract of PMID:11472070 reads as CARD–CARD, but the
   fuller follow-up attributes the contact to NACHT–NACHT
-  [PMID:15107016 "Through heterotypic NACHT-domain interactions, CLAN was found to associate with Nod1, Nod2 and NAC"],
+  [source: PMID:15107016 "Through heterotypic NACHT-domain interactions, CLAN was found to associate with Nod1, Nod2 and NAC"],
   and GO does have a term for that, so both NLRC4/CLAN rows are MODIFY →
   `GO:0032089` NACHT domain binding. The second PMID:15107016 row, whose partner
   is CASP1, stays REMOVE: in that paper the NOD2–pro-caspase-1 complexes are
@@ -190,13 +190,13 @@ either for the domain term they were upgraded to or for *not* being upgraded:
   alone" they are removed rather than modified.
 - **ATG16L1** (PMID:23376921): functionally the most important interaction in
   the set — UniProt records a dedicated binding motif on its strength
-  [file:human/NOD2/NOD2-uniprot.txt "DOMAIN: The ATG16L1-binding motif mediates interaction with ATG16L1."]
+  [source: file:human/NOD2/NOD2-uniprot.txt "DOMAIN: The ATG16L1-binding motif mediates interaction with ATG16L1."]
   — and while GO mints no per-protein "ATG16L1 binding" term, it does have one
   for the domain engaged, so the row is MODIFY → `GO:0071987` WD40-repeat domain
   binding rather than removed. The broader question of how to annotate the
   autophagy role is still raised as a suggested question.
 - **VCP** (PMID:35273242): CARD1-dependent and variant-sensitive
-  [PMID:35273242 "Immunoprecipitation-coupled mass spectrometry unveiled the ATPase valosin-containing protein (VCP) as novel interaction partner of wildtype NOD2, while the binding to the NOD2 variant p.E54K was abrogated."],
+  [source: PMID:35273242 "Immunoprecipitation-coupled mass spectrometry unveiled the ATPase valosin-containing protein (VCP) as novel interaction partner of wildtype NOD2, while the binding to the NOD2 variant p.E54K was abrogated."],
   but VCP contributes an AAA-ATPase domain, not a CARD.
 
 The informative binding terms that already exist were kept rather than
@@ -233,11 +233,11 @@ Two were pushed further to `MARK_AS_OVER_ANNOTATED`:
 
 Note the direction of the T-cell rows: IL-17 is produced by the T cell, not by
 the NOD2-expressing dendritic cell
-[PMID:17919942 "The role of NOD2 in this IL-23-IL-1-IL-17 axis could be confirmed in NOD2-deficient DCs, such as DCs from selected Crohn's disease patients."],
+[source: PMID:17919942 "The role of NOD2 in this IL-23-IL-1-IL-17 axis could be confirmed in NOD2-deficient DCs, such as DCs from selected Crohn's disease patients."],
 which is cell-extrinsic and so non-core by construction. The B-cell row is the
 one adaptive row that is cell-intrinsic — the B cells themselves express
 functional NOD2 — but it is still only costimulatory
-[PMID:20844241 "We show that NOD1 and NOD2 have the ability to augment the BCR-induced activation independently of physical T cell help."].
+[source: PMID:20844241 "We show that NOD1 and NOD2 have the ability to augment the BCR-induced activation independently of physical T cell help."].
 
 Both `GO:0045944` positive regulation of transcription by RNA polymerase II rows
 are `MARK_AS_OVER_ANNOTATED`: the transcription is done by NFKB1 and RELA, which
@@ -250,7 +250,7 @@ receptor activity at the membrane). NOD2 has no DNA-binding domain.
 `GO:0071222` cellular response to lipopolysaccharide, IMP, PMID:27812135.
 
 NOD2 is **not** an LPS sensor, and the human genetics says so outright:
-[PMID:12514169 "Notably, peripheral blood mononuclear cells from individuals homozygous for the major disease-associated L1007fsinsC NOD2 mutation responded to lipopolysaccharide but not to synthetic muramyl dipeptide."]
+[source: PMID:12514169 "Notably, peripheral blood mononuclear cells from individuals homozygous for the major disease-associated L1007fsinsC NOD2 mutation responded to lipopolysaccharide but not to synthetic muramyl dipeptide."]
 — i.e. the cellular LPS response survives complete loss of NOD2 function while
 the MDP response is abolished. The early reports of NOD2 conferring LPS
 responsiveness were later traced to MDP in the preparations.
@@ -259,7 +259,7 @@ So what does the cited paper actually show? I searched its cached full text for
 every occurrence of "LPS" and "lipopolysaccharide". There is **no LPS
 perturbation experiment on NOD2**. The only LPS data are a qRT-PCR expression
 array
-[PMID:27812135 "The expression of Nod2 and 10 NIP genes was studied by qRT-PCR arrays upon MDP, LPS or LPS + MDP stimulation"],
+[source: PMID:27812135 "The expression of Nod2 and 10 NIP genes was studied by qRT-PCR arrays upon MDP, LPS or LPS + MDP stimulation"],
 whose Table 2 shows NOD2 mRNA up 4.05-fold after LPS (against 17.8-fold after
 MDP). That is the *converse* direction — LPS induces NOD2 expression — and it
 matches UniProt's INDUCTION line rather than any claim of participation.
@@ -272,7 +272,7 @@ confidence (full text cached and exhaustively searched for the relevant strings)
 By contrast the `GO:0071225` MDP row from the *same paper* is ACCEPTed: MDP is
 the cognate ligand, the induction is far stronger, and the paper tests all three
 Crohn variants
-[PMID:27812135 "we show that the interaction of 8 NIPs is compromised with the 3 main CD associated NOD2 mutants (R702W, G908R and 1007fs)"].
+[source: PMID:27812135 "we show that the interaction of 8 NIPs is compromised with the 3 main CD associated NOD2 mutants (R702W, G908R and 1007fs)"].
 
 ## 7. Other corrections worth recording
 
@@ -287,14 +287,14 @@ Crohn variants
   makes the same regulator/process split.
 - **`GO:0050727` regulation of inflammatory response** → MODIFY to `GO:0050729`
   (sign correction, and also a descendant). The direction is not in doubt
-  [PMID:11385577 "Wild-type NOD2 activates nuclear factor NF-kappaB, making it responsive to bacterial lipopolysaccharides; however, this induction was deficient in mutant NOD2."].
+  [source: PMID:11385577 "Wild-type NOD2 activates nuclear factor NF-kappaB, making it responsive to bacterial lipopolysaccharides; however, this induction was deficient in mutant NOD2."].
 - **Two `UNDECIDED` rows, both reference problems I could not settle.**
   `GO:0030277` cites PMID:17058067, whose abstract-only cached record never
   mentions NOD2 or CARD15 and is about mucin genes
-  [PMID:17058067 "These data suggest that the disturbed expression of mucin genes and the connection to the NFkappaB pathway may influence the integrity of the intestine and therefore contribute to the pathophysiology of IBD."].
+  [source: PMID:17058067 "These data suggest that the disturbed expression of mucin genes and the connection to the NFkappaB pathway may influence the integrity of the intestine and therefore contribute to the pathophysiology of IBD."].
   `GO:0044877` cites PMID:17337451, whose abstract reports the interaction for
   **Nod1**
-  [PMID:17337451 "we performed a yeast two-hybrid screening and discovered that Nod1 interacts with several components of the COP9 signalosome through its CARD domain"].
+  [source: PMID:17337451 "we performed a yeast two-hybrid screening and discovered that Nod1 interacts with several components of the COP9 signalosome through its CARD domain"].
   Per the project rule, an abstract that foregrounds a paralog or omits the gene
   is a *query*, not a correction: both are SUSPECTED, `requested_change: CHECK`,
   with open full-text requests, and neither is REMOVEd.
@@ -325,7 +325,7 @@ with experimental evidence. I propose two rows, both non-core:
 
 - **`GO:0003727` single-stranded RNA binding** (IDA, PMID:19701189).
   *Participation*: NOD2 itself does the binding, and selectively
-  [PMID:19701189 "we detected interaction of NOD2 with RSV ssRNA (Fig. 4e). In contrast, GAPDH mRNA (which is enriched in total cellular mRNA) did not associate with NOD2"];
+  [source: PMID:19701189 "we detected interaction of NOD2 with RSV ssRNA (Fig. 4e). In contrast, GAPDH mRNA (which is enriched in total cellular mRNA) did not associate with NOD2"];
   NOD1 tested in parallel does not bind.
   *Comparator check, run by term id*: RIGI (IMP, IBA, IEA), IFIH1 (IDA, IBA) and
   TLR7 (IMP, ISS, IEA) all carry it — **the query returns positives**, so the
@@ -333,9 +333,9 @@ with experimental evidence. I propose two rows, both non-core:
 - **`GO:0032728` positive regulation of interferon-beta production** (IDA,
   PMID:19701189 + PMID:24671169). A regulation term, so regulatory participation
   suffices, and NOD2 performs the upstream sensing step
-  [PMID:19701189 "Thus our results obtained with cell lines and primary cells demonstrated that activation of NOD2 by ssRNA results in IFN-β production."],
+  [source: PMID:19701189 "Thus our results obtained with cell lines and primary cells demonstrated that activation of NOD2 by ssRNA results in IFN-β production."],
   with an independent human gain-of-function line
-  [PMID:24671169 "Stable overexpression of NOD2 in HFFs restricts HCMV replication in association with increased levels of IFN-β and IL8."].
+  [source: PMID:24671169 "Stable overexpression of NOD2 in HFFs restricts HCMV replication in association with increased levels of IFN-β and IL8."].
   *Comparator check*: RIGI, IFIH1 and TLR7 all carry it; query returns
   positives.
 
@@ -355,7 +355,7 @@ report classes viral ssRNA sensing as secondary. Neither row is in
 - `GO:0098792` xenophagy — not barred, and biologically the best fit for
   ATG16L1 recruitment to the bacterial entry site, but the primary paper
   (Travassos 2010) is not in the cache and UniProt's own wording is hedged
-  ("possibly by recruiting ATG16L1 at the site of bacterial entry"). Question,
+  [source: file:human/NOD2/NOD2-uniprot.txt "possibly by recruiting ATG16L1 at the site of bacterial entry"]. Question,
   not assertion.
 - `GO:0005524` ATP binding — the Walker A motif is annotated at 299–306 and the
   deep research cites a 2012 JBC study showing purified NOD2 binds and

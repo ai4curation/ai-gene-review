@@ -13,27 +13,18 @@ CARD8 has two literatures that read as if they were about different proteins, an
 both because they are both experimental and because the mechanism discovered later explains why
 they need not conflict. The older work (2001–2014) reports a restraining protein: CARDINAL
 suppresses NF-κB activation driven by TRAIL receptors, RIP, RICK, Bcl10 and TRADD and
-co-immunoprecipitates with IKKγ/NEMO [PMID:11551959, "Co-immunoprecipitation experiments revealed
-that CARDINAL interacts with the regulatory subunit of the IkappaB kinase (IKK) complex, IKKgamma
-(NEMO), providing a molecular basis for CARDINAL function."]; CARD-8 binds caspase-1 and reduces
-caspase-1-dependent IL-1β generation in THP-1 cells [PMID:11821383, "We demonstrate that CARD-8
-interacts physically with caspase-1 and negatively regulates caspase-1-dependent IL-1beta
-generation in the THP-1 monocytic cell line."]; and CARD8 binds wild-type but not CAPS-mutant NLRP3
+co-immunoprecipitates with IKKγ/NEMO [source: PMID:11551959 "Co-immunoprecipitation experiments revealed that CARDINAL interacts with the regulatory subunit of the IkappaB kinase (IKK) complex, IKKgamma (NEMO), providing a molecular basis for CARDINAL function."]; CARD-8 binds caspase-1 and reduces
+caspase-1-dependent IL-1β generation in THP-1 cells [source: PMID:11821383 "We demonstrate that CARD-8 interacts physically with caspase-1 and negatively regulates caspase-1-dependent IL-1beta generation in the THP-1 monocytic cell line."]; and CARD8 binds wild-type but not CAPS-mutant NLRP3
 and holds it inactive, with siRNA knockdown *raising* IL-1β from primary macrophages
-[PMID:24517500, "Until specific stimuli activate NLRP3, CARD8 holds NLRP3, and is supposed to
-prevent activation by subtle stimuli."]. The newer work (2018–2021) reports the opposite sign:
+[source: PMID:24517500 "Until specific stimuli activate NLRP3, CARD8 holds NLRP3, and is supposed to prevent activation by subtle stimuli."]. The newer work (2018–2021) reports the opposite sign:
 CARD8 is the sensor subunit of its own inflammasome, and deleting it abolishes pyroptosis and IL-1β
-release [PMID:33542150, "Deletion of CARD8 or CASP1, but not ASC or NLRP3, inhibited HIV-1
-protease-mediated pyroptosis and IL-1β secretion"].
+release [source: PMID:33542150 "Deletion of CARD8 or CASP1, but not ASC or NLRP3, inhibited HIV-1 protease-mediated pyroptosis and IL-1β secretion"].
 
 The reconciliation turns on the fact that CARD8 exists as **two functionally distinct species, and
-the old papers could not tell them apart**. Autoproteolysis inside the FIIND [PMID:22087307, "Here,
-we report that CARD8 and NLRP1 undergo autoproteolytic cleavage at a conserved SF/S motif within
-the FIIND."] leaves CARD8-NT and CARD8-CT non-covalently associated; that associated form is
+the old papers could not tell them apart**. Autoproteolysis inside the FIIND [source: PMID:22087307 "Here, we report that CARD8 and NLRP1 undergo autoproteolytic cleavage at a conserved SF/S motif within the FIIND."] leaves CARD8-NT and CARD8-CT non-covalently associated; that associated form is
 inactive and is what a cell contains at rest, and it is also what overexpression supplies in excess.
 Free CARD8-CT, which appears only once the N-terminal fragment has been destroyed, is the activating
-form, and on its own it is constitutively active [PMID:33053349, ", 2018), transfection of the
-C-terminal UPA-CARD region induced VbP-independent GSDMD cleavage and cell death."]. So the
+form, and on its own it is constitutively active [source: PMID:33053349 ", 2018), transfection of the C-terminal UPA-CARD region induced VbP-independent GSDMD cleavage and cell death."]. So the
 restraining activities are properties of the intact protein — a CARD that is available to bind
 caspase-1, CARD16, CARD18 and NLRP3 without polymerising, and a FIIND that engages IKKγ — while the
 activating activity belongs to a fragment the old experiments never generated deliberately and could
@@ -66,11 +57,8 @@ No GOA row on this gene carries `contributes_to`; all sixteen molecular-function
 caspase-1 activation is CARD8's own activity or the assembled complex's, and the answer here is the
 molecule's. The isolated C-terminal UPA-CARD fragment transfected alone drives GSDMD cleavage and
 death [PMID:33053349], CARD8 plus CASP1 is a sufficient reconstitution in DPP9-knockout cells
-[PMID:31525884, "We then transiently transfected constructs encoding CARD8 and CASP1 into these
-cells and found that reintroduction of WT, but not S759A, DPP9 reduced LDH release (Figure 4B)."],
-and the filament engages caspase-1 with no adaptor [PMID:33420033, "While ASC is a nearly universal
-adapter that bridges interactions between sensors and the CARD-containing caspase-11,31, CARD8 does
-not interact with ASC and instead directly engages caspase-132."]. `GO:0140608` therefore sits under
+[source: PMID:31525884 "We then transiently transfected constructs encoding CARD8 and CASP1 into these cells and found that reintroduction of WT, but not S759A, DPP9 reduced LDH release (Figure 4B)."],
+and the filament engages caspase-1 with no adaptor [source: PMID:33420033 "While ASC is a nearly universal adapter that bridges interactions between sensors and the CARD-containing caspase-11,31, CARD8 does not interact with ASC and instead directly engages caspase-132."]. `GO:0140608` therefore sits under
 `molecular_function` in `core_functions`, as it does in the sibling NLRC4 and PYCARD reviews, and
 nothing is placed in `contributes_to_molecular_function`. No parent/child pairing across the two
 slots was created, so the CLEC4E problem is not reproduced.
@@ -96,8 +84,7 @@ Not accepted as both core. `GO:0072559` is defined as a complex of three named c
 PYCARD and caspase-1 — and CARD8 is not among them, so `part_of` asserts something the class
 excludes. The 2004 co-immunoprecipitation is real but shows association with the complex, not
 membership of it; CARD8-GFP is excluded from the ASC specks that do recruit pro-caspase-1
-[PMID:24517500, "Coexpression of ASC induced speck-like aggregates containing procaspase-1-DsRed,
-but not CARD8-GFP, in the cytoplasm (Figure 3B, lower panel)."]; NLRP3 deletion leaves CARD8-driven
+[source: PMID:24517500 "Coexpression of ASC induced speck-like aggregates containing procaspase-1-DsRed, but not CARD8-GFP, in the cytoplasm (Figure 3B, lower panel)."]; NLRP3 deletion leaves CARD8-driven
 pyroptosis intact; and the mouse assembles a normal NLRP3 inflammasome with no CARD8 gene at all.
 Both rows are `MARK_AS_OVER_ANNOTATED` rather than `REMOVE`, because the NLRP3 interaction itself is
 independently documented and is kept on the `GO:0032089` and `GO:1900226` rows — the correction is

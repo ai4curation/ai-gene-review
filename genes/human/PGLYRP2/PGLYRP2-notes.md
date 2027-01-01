@@ -36,59 +36,38 @@ Every PMID named anywhere in the review YAML, including ones that appear only in
 PGLYRP2 / PGRP-L is the one catalytically active member of the four-gene human
 peptidoglycan recognition protein family. UniProt names it
 `N-acetylmuramoyl-L-alanine amidase; EC=3.5.1.28` and records the reaction as
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "Hydrolyzes the link between
-N-acetylmuramoyl residues and L-amino acid residues in certain cell-wall
-glycopeptides."]. The enzymology paper states the activity directly:
-[PMID:14506276 "We report that human PGRP-L is a Zn2+-dependent
-N-acetylmuramoyl-l-alanine amidase (EC 3.5.1.28), an enzyme that hydrolyzes the
-amide bond between MurNAc and l-Ala of bacterial PGN."] and, in the same
-abstract, [PMID:14506276 "The minimum PGN fragment hydrolyzed by PGRP-L is
-MurNAc-tripeptide. PGRP-L has no direct bacteriolytic activity."] and
-[PMID:14506276 "The other members of the human PGRP family, PGRP-Ialpha,
-PGRP-Ibeta, and PGRP-S, do not have the amidase activity."].
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Hydrolyzes the link between N-acetylmuramoyl residues and L-amino acid residues in certain cell-wall glycopeptides."]. The enzymology paper states the activity directly:
+[source: PMID:14506276 "We report that human PGRP-L is a Zn2+-dependent N-acetylmuramoyl-l-alanine amidase (EC 3.5.1.28), an enzyme that hydrolyzes the amide bond between MurNAc and l-Ala of bacterial PGN."] and, in the same
+abstract, [source: PMID:14506276 "The minimum PGN fragment hydrolyzed by PGRP-L is MurNAc-tripeptide. PGRP-L has no direct bacteriolytic activity."] and
+[source: PMID:14506276 "The other members of the human PGRP family, PGRP-Ialpha, PGRP-Ibeta, and PGRP-S, do not have the amidase activity."].
 
 The independently purified plasma enzyme gives the substrate range:
-[PMID:8605233 "It is shown that the disaccharide tetra peptide, disaccharide
-penta peptide and the anhydro disaccharide tetrapeptide are good substrates for
-the amidase and that muramyl dipeptide and disaccharide dipeptide are not a
-substrate for the amidase."] — so a stem of about three residues is the minimum,
+[source: PMID:8605233 "It is shown that the disaccharide tetra peptide, disaccharide penta peptide and the anhydro disaccharide tetrapeptide are good substrates for the amidase and that muramyl dipeptide and disaccharide dipeptide are not a substrate for the amidase."] — so a stem of about three residues is the minimum,
 by two routes.
 
 Mechanistic consequence that drives most of this review: the protein *degrades*
 peptidoglycan rather than killing bacteria. UniProt's curated FUNCTION
-(ECO:0000269|PubMed:14506276) says [file:human/PGLYRP2/PGLYRP2-uniprot.txt "May
-play a scavenger role by digesting biologically active peptidoglycan (PGN) into
-biologically inactive fragments. Has no direct bacteriolytic activity."].
+(ECO:0000269|PubMed:14506276) says [source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "May play a scavenger role by digesting biologically active peptidoglycan (PGN) into biologically inactive fragments. Has no direct bacteriolytic activity."].
 
 Zinc dependence: `COFACTOR`
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "Name=Zn(2+); Xref=ChEBI:CHEBI:29105;"],
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Name=Zn(2+); Xref=ChEBI:CHEBI:29105;"],
 `BINDING` at 410, 522 and 530, a `SITE` at 447
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "Important for catalytic activity;
-essential for amidase activity and zinc hydrate coordination"], and mutagenesis
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "C->S: Abolishes amidase activity."].
-The paper's own statement is [PMID:14506276 "The Zn2+ binding amino acids
-(conserved in PGRP-L and T7 amidase) and Cys-419 (not conserved in T7 amidase)
-are required for the amidase activity of PGRP-L"].
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Important for catalytic activity; essential for amidase activity and zinc hydrate coordination"], and mutagenesis
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "C->S: Abolishes amidase activity."].
+The paper's own statement is [source: PMID:14506276 "The Zn2+ binding amino acids (conserved in PGRP-L and T7 amidase) and Cys-419 (not conserved in T7 amidase) are required for the amidase activity of PGRP-L"].
 
 Identity of the gene with the long-known serum enzyme, which is what licenses
 the 1995 and 1996 enzyme papers to be read as evidence about this gene:
-[PMID:16054449 "These results indicate that serum NAMLAA and liver PGLYRP2 are
-the same protein encoded by the pglyrp2 gene."], on peptide mapping that
-[PMID:16054449 "matched 100% and covered 81% of the deduced amino acid sequence
-of mature PGLYRP2"] together with [PMID:16054449 "Liver PGLYRP2 and serum NAMLAA
-had the same mass determined by mass spectrometry and polyacrylamide gel
-electrophoresis"].
+[source: PMID:16054449 "These results indicate that serum NAMLAA and liver PGLYRP2 are the same protein encoded by the pglyrp2 gene."], on peptide mapping that
+[source: PMID:16054449 "matched 100% and covered 81% of the deduced amino acid sequence of mature PGLYRP2"] together with [source: PMID:16054449 "Liver PGLYRP2 and serum NAMLAA had the same mass determined by mass spectrometry and polyacrylamide gel electrophoresis"].
 
 Secretion: `SIGNAL 1..21`, `CHAIN 22..576`, N-terminal sequencing of the mature
-protein ([PMID:7663175 "PROTEIN SEQUENCE OF 22-36."] in UniProt's RP line),
-[PMID:7663175 "Human serum N-acetylmuramyl-L-alanine amidase was purified to
-homogeneity by a relatively short procedure including affinity chromatography."],
-[PMID:8605233 "The enzyme was purified from human plasma using a three-step
-column chromatography procedure."], and the curated tissue specificity
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "Strongly expressed in liver and fetal
-liver, and secreted into serum."]. Reactome agrees:
-[Reactome:R-HSA-6799977 "PGLYRP2 (also known as PGRP-L) is constitutively
-produced in the liver and secreted into the blood"].
+protein (UniProt's RP line for PMID:7663175 reads
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "PROTEIN SEQUENCE OF 22-36."]),
+[source: PMID:7663175 "Human serum N-acetylmuramyl-L-alanine amidase was purified to homogeneity by a relatively short procedure including affinity chromatography."],
+[source: PMID:8605233 "The enzyme was purified from human plasma using a three-step column chromatography procedure."], and the curated tissue specificity
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Strongly expressed in liver and fetal liver, and secreted into serum."]. Reactome agrees:
+[source: Reactome:R-HSA-6799977 "PGLYRP2 (also known as PGRP-L) is constitutively produced in the liver and secreted into the blood"].
 
 ## 2. Cross-check against the sibling PGLYRP1 review (landed c2066fb9)
 
@@ -97,9 +76,7 @@ disagreement.
 
 1. **The amidase contrast is the same experiment read from the two sides.**
    PGLYRP1's review removes `GO:0008745` and `GO:0009253` and marks `GO:0008270`
-   over-annotated, citing [PMID:14506276 "The other members of the human PGRP
-   family, PGRP-Ialpha, PGRP-Ibeta, and PGRP-S, do not have the amidase
-   activity."]. That is the same abstract, and the same sentence, that this
+   over-annotated, citing [source: PMID:14506276 "The other members of the human PGRP family, PGRP-Ialpha, PGRP-Ibeta, and PGRP-S, do not have the amidase activity."]. That is the same abstract, and the same sentence, that this
    review cites as the *positive* evidence for PGLYRP2: Wang et al. assayed all
    four human PGRPs and found the activity in exactly one of them. I quote that
    sentence on the `GO:0008745` IBA row here so the contrast is explicit in both
@@ -118,9 +95,7 @@ disagreement.
    UniProt records as having no effect). Length 576, matching the entry. The
    anchor is therefore sound, and the triad in PGLYRP2 is **intact**, which the
    family alignment states independently:
-   [file:human/PGLYRP2/PGLYRP2-phylo.yaml "in the PANTHER 19.0 family alignment
-   PGLYRP2 has H410 at anchor UniProtKB:Q96PD5 H410 (retained), H522 at H522
-   (retained) and C530 at C530 (retained)."]. No `residue_claims` block is needed
+   [source: file:human/PGLYRP2/PGLYRP2-phylo.yaml "in the PANTHER 19.0 family alignment PGLYRP2 has H410 at anchor UniProtKB:Q96PD5 H410 (retained), H522 at H522 (retained) and C530 at C530 (retained)."]. No `residue_claims` block is needed
    on this gene, because no row here argues from residue loss — the argument runs
    the other way, and is stated in the `GO:0008745` and `GO:0008270` reasons.
 3. **The `GO:0061844` → `GO:0019731` move does not transfer, because the row
@@ -131,7 +106,7 @@ disagreement.
    the right one: PGLYRP1's point was that a glycosylated dimer is not a
    *peptide*, an altitude/term-shape correction to a protein that does kill
    bacteria. PGLYRP2 does not kill them at all
-   ([PMID:14506276 "PGRP-L has no direct bacteriolytic activity."]), so for this
+   ([source: PMID:14506276 "PGRP-L has no direct bacteriolytic activity."]), so for this
    gene a bactericidal reading would be the wrong *claim*. That is handled in §4
    by keeping the defense rows non-core on mechanism grounds, not by moving them
    to a peptide term.
@@ -146,9 +121,7 @@ disagreement.
   reaction. **No EC-class conflict exists on any kept, MODIFYed or TOO_GENERAL
   term in this review, and `just validate` did not emit `ec_class_conflict`.**
   The third-party abstract states the EC number itself, which is a useful double
-  check: [PMID:8605233 "N-Acetylmuramyl-L-alanine amidase (EC 3.5.1.28) cleaves
-  the amide bond between N-acetyl muramic acid and L-alanine in the peptide side
-  chain of different peptidoglycan products."]
+  check: [source: PMID:8605233 "N-Acetylmuramyl-L-alanine amidase (EC 3.5.1.28) cleaves the amide bond between N-acetyl muramic acid and L-alanine in the peptide side chain of different peptidoglycan products."]
 - The one EC-shaped error in the record is `GO:0001519` **peptide amidation**
   (NAS, PMID:7663175). GO defines it as "The posttranslational conversion of
   C-terminal glycine-extended peptides to C-terminal alpha-amidated peptides …
@@ -165,17 +138,12 @@ disagreement.
   1995 purification paper cannot have demonstrated peptide hormone amidation, so
   this is the "it could not overturn the claim" case. The provider research
   reached the same verdict independently:
-  [file:human/PGLYRP2/PGLYRP2-deep-research-claude-code.md "GO:0001519 (peptide
-  amidation) looks wrong.** The enzyme hydrolyses an amide bond and does not add
-  an amide group to a peptide."]
+  [source: file:human/PGLYRP2/PGLYRP2-deep-research-claude-code.md "GO:0001519 (peptide amidation) looks wrong.** The enzyme hydrolyses an amide bond and does not add an amide group to a peptide."]
 - Secondary / in-vitro-only activity, per "measured activity is not
   automatically function": `GO:0140693` molecular condensate scaffold activity
   (IDA, PMID:39946201) was measured on **purified DsRed-tagged truncation
-  fragments** — [PMID:39946201 "Purified DsRed-tagged PGLYRP2IDR/209–377
-  triggers the formation of membraneless condensates that colocalize with HBV
-  DNA FAM–Enh II."] — and the control fragment behaves differently
-  [PMID:39946201 "Meanwhile, condensates induced by DsRed-tagged PGLYRP2IDR do
-  not include HBV DNA FAM–Enh II"]. Real in vitro activity of unknown
+  fragments** — [source: PMID:39946201 "Purified DsRed-tagged PGLYRP2IDR/209–377 triggers the formation of membraneless condensates that colocalize with HBV DNA FAM–Enh II."] — and the control fragment behaves differently
+  [source: PMID:39946201 "Meanwhile, condensates induced by DsRed-tagged PGLYRP2IDR do not include HBV DNA FAM–Enh II"]. Real in vitro activity of unknown
   physiological relevance → `MARK_AS_OVER_ANNOTATED`, not `REMOVE` (the
   observation is not disputed) and not `KEEP_AS_NON_CORE` (nothing shows the
   protein evolved to do this).
@@ -185,19 +153,8 @@ disagreement.
 PGLYRP2 destroys the MurNAc–L-Ala bond that NOD2's muramyl-dipeptide motif is
 built on, so the textbook direction is **down** on peptidoglycan-driven
 inflammation. The curated secondary sources say so with hedges:
-[Reactome:R-HSA-6799977 "Due to its amidase activity, human PGLYRP2 is thought
-to reduce inflammatory properties of bacterial peptidoglycan by cleaving it into
-biologically inactive fragments"] and [Reactome:R-HSA-6799981 "The amidase
-activity of mammalian PGLYRP2 is though to eliminate the pro-inflammatory
-peptidoglycan and, therefore, prevent over-activation of the immune system and
-excessive inflammation"] (the typo "is though to" is Reactome's). The 2025 human
-work puts a measurement behind it: [PMID:40623106 "Humans can also produce an
-N-acetylmuramyl-l-alanine amidase, known as PGLYRP2 [50], which can abrogate
-PGBb-derived inflammatory activity by cleaving between MurNAc and l-Ala to
-release non-immunogenic peptides."] and [PMID:40623106 "Serum samples had
-significant N-acetylmuramyl-l-alanine amidase activity that cleaved
-saccharide-peptides into individual saccharides and peptides, whereas joint
-fluid samples exhibited little, if any, such activity"].
+[source: Reactome:R-HSA-6799977 "Due to its amidase activity, human PGLYRP2 is thought to reduce inflammatory properties of bacterial peptidoglycan by cleaving it into biologically inactive fragments"] and [source: Reactome:R-HSA-6799981 "The amidase activity of mammalian PGLYRP2 is though to eliminate the pro-inflammatory peptidoglycan and, therefore, prevent over-activation of the immune system and excessive inflammation"] (the typo "is though to" is Reactome's). The 2025 human
+work puts a measurement behind it: [source: PMID:40623106 "Humans can also produce an N-acetylmuramyl-l-alanine amidase, known as PGLYRP2 [50], which can abrogate PGBb-derived inflammatory activity by cleaving between MurNAc and l-Ala to release non-immunogenic peptides."] and [source: PMID:40623106 "Serum samples had significant N-acetylmuramyl-l-alanine amidase activity that cleaved saccharide-peptides into individual saccharides and peptides, whereas joint fluid samples exhibited little, if any, such activity"].
 
 **Finding: there is no regulation term, of either sign, among the 27 GOA rows.**
 So there was no sign to correct — the direction-of-effect call here is a decision
@@ -205,24 +162,12 @@ So there was no sign to correct — the direction-of-effect call here is a decis
 by the provider's dagger-marked excerpts. The mouse genetics point both ways, in
 the same gene, largely from the same laboratory:
 
-- **Pro-inflammatory.** [PMID:19218085 "Only PGLYRP-2 among the four mammalian
-  PGRPs displays this proinflammatory function, and PGLYRP-1 is
-  anti-inflammatory."], with the mechanism stated as [PMID:19218085 "The sequence
-  of events in peptidoglycan-induced arthritis is activation of Nod2, local
-  expression of PGLYRP-2, chemokine production, and recruitment of neutrophils
-  into the limbs, which induces acute arthritis."]
-- **Protective, gut.** [PMID:20709292 "Pglyrp1(-/-), Pglyrp2(-/-), Pglyrp3(-/-),
-  and Pglyrp4(-/-) mice are all more sensitive than wild-type mice to
-  DSS-induced colitis"] — and by a microflora-mediated route, which is a further
+- **Pro-inflammatory.** [source: PMID:19218085 "Only PGLYRP-2 among the four mammalian PGRPs displays this proinflammatory function, and PGLYRP-1 is anti-inflammatory."], with the mechanism stated as [source: PMID:19218085 "The sequence of events in peptidoglycan-induced arthritis is activation of Nod2, local expression of PGLYRP-2, chemokine production, and recruitment of neutrophils into the limbs, which induces acute arthritis."]
+- **Protective, gut.** [source: PMID:20709292 "Pglyrp1(-/-), Pglyrp2(-/-), Pglyrp3(-/-), and Pglyrp4(-/-) mice are all more sensitive than wild-type mice to DSS-induced colitis"] — and by a microflora-mediated route, which is a further
   reason not to read it as a regulatory activity of the protein.
-- **Protective, skin.** [PMID:22048773 "We demonstrate that Pglyrp2(-/-) mice
-  (but not Pglyrp3(-/-) and Pglyrp4(-/-) mice) are more sensitive to the
-  development of 12-O-tetradecanoylphorbol 13-acetate-induced psoriasis-like
-  inflammation, whereas Pglyrp1(-/-) mice are less sensitive."]
-- **Host defence, lung.** [PMID:30837960 "These data suggest a substantial role
-  of PGLYRP2 in the early defense against S. pneumoniae infection"], with
-  [PMID:30837960 "The higher bacterial load in the PGLYRP2-KO mice was
-  accomplished with lower amounts of proinflammatory cytokines in the lungs."]
+- **Protective, skin.** [source: PMID:22048773 "We demonstrate that Pglyrp2(-/-) mice (but not Pglyrp3(-/-) and Pglyrp4(-/-) mice) are more sensitive to the development of 12-O-tetradecanoylphorbol 13-acetate-induced psoriasis-like inflammation, whereas Pglyrp1(-/-) mice are less sensitive."]
+- **Host defence, lung.** [source: PMID:30837960 "These data suggest a substantial role of PGLYRP2 in the early defense against S. pneumoniae infection"], with
+  [source: PMID:30837960 "The higher bacterial load in the PGLYRP2-KO mice was accomplished with lower amounts of proinflammatory cytokines in the lungs."]
 
 Conclusion recorded in the review: `GO:0050728` negative regulation of
 inflammatory response, or any sign-specific NOD2-pathway regulation term, is
@@ -242,16 +187,14 @@ rows can be `TOO_GENERAL` and which cannot.
 
 - **`GO:0050830` defense response to Gram-positive bacterium — the
   not-MODIFY case (×3, KEEP_AS_NON_CORE).** The IDA's own evidence is a binding
-  assay: [PMID:11461926 "All four human PGRPs bind peptidoglycan and
-  Gram-positive bacteria. Thus, these PGRPs may play a role in recognition of
-  bacteria in these organs."] — it reaches no deeper defense term, so MODIFY is
+  assay: [source: PMID:11461926 "All four human PGRPs bind peptidoglycan and Gram-positive bacteria. Thus, these PGRPs may play a role in recognition of bacteria in these organs."] — it reaches no deeper defense term, so MODIFY is
   not available. The IBA and ARBA IEA rows are propagated and stop at this term
   by construction. `TOO_GENERAL` is also unavailable: no more specific defense
   term is asserted anywhere in this review, so nothing entails it. Not REMOVE —
   the tree is clean and the in vivo claim is independently supported by the
   pneumococcal infection result above, *S. pneumoniae* being Gram-positive.
   Non-core because the *mechanism* is peptidoglycan catabolism, not killing
-  ([PMID:14506276 "PGRP-L has no direct bacteriolytic activity."]), and because
+  ([source: PMID:14506276 "PGRP-L has no direct bacteriolytic activity."]), and because
   the "Gram-positive" restriction reflects which bacteria the 2001 paper tested
   rather than any substrate specificity: the MurNAc–L-Ala bond PGLYRP2 cuts is
   present in Gram-negative peptidoglycan too. I considered generalizing to
@@ -313,8 +256,7 @@ Why the binding half is right and the receptor half is not:
   family-level "pattern recognition molecule" framing of the 2001 title to all
   four paralogs. The only independent, mutant-based support is PGRP-LC, which is
   the receptor whose loss abolishes IMD-pathway activation by peptidoglycan:
-  [PMID:15142531 "Recognition of peptidoglycan required the stem-peptide
-  sequence specific to gram-negative peptidoglycan and the receptor PGRP-LC."]
+  [source: PMID:15142531 "Recognition of peptidoglycan required the stem-peptide sequence specific to gram-negative peptidoglycan and the receptor PGRP-LC."]
   That is the role the term is for, and it is not PGLYRP2's. So the problem is
   the term's meaning for this gene, not its depth.
 
@@ -330,20 +272,14 @@ support pass (§10) to claim only what the quote carries.
 
 `GO:0016020` membrane appears twice — NAS on PMID:11461926 and IEA via
 `UniProtKB-SubCell:SL-0162`, which propagates the record's own
-[file:human/PGLYRP2/PGLYRP2-uniprot.txt "SUBCELLULAR LOCATION: Secreted.
-Membrane."]. The whole chain traces to one 2001 sequence prediction:
-[PMID:11461926 "PGRP-L, PGRP-Ialpha, and PGRP-Ibeta have 576, 341, and 373
-amino acids coded by five, seven, and eight exons on chromosomes 19 and 1, and
-they all have two predicted transmembrane domains."] — the authors' own word is
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "SUBCELLULAR LOCATION: Secreted. Membrane."]. The whole chain traces to one 2001 sequence prediction:
+[source: PMID:11461926 "PGRP-L, PGRP-Ialpha, and PGRP-Ibeta have 576, 341, and 373 amino acids coded by five, seven, and eight exons on chromosomes 19 and 1, and they all have two predicted transmembrane domains."] — the authors' own word is
 *predicted*. Against it: UniProt's current feature table contains `SIGNAL 1..21`,
 `CHAIN 22..576`, a `DOMAIN` and a disordered `REGION` and **no `TRANSMEM`
 feature at all**; the mature N-terminus was sequenced from serum starting at
 residue 22; and the enzyme behaves as a soluble glycoprotein in serum and
 plasma. The provider research reads it the same way:
-[file:human/PGLYRP2/PGLYRP2-deep-research-claude-code.md "The 2001 paper
-inferred two transmembrane domains from sequence prediction [1]. A cleaved
-N-terminal signal peptide and a soluble serum form argue against an integral
-membrane protein."]. Both rows `REMOVE`, with a `WRONG_STATEMENT` source defect
+[source: file:human/PGLYRP2/PGLYRP2-deep-research-claude-code.md "The 2001 paper inferred two transmembrane domains from sequence prediction [1]. A cleaved N-terminal signal peptide and a soluble serum form argue against an integral membrane protein."]. Both rows `REMOVE`, with a `WRONG_STATEMENT` source defect
 (`PROBABLE`, `CHECK`) asking UniProt to drop "Membrane" from the
 subcellular-location line and the Membrane keyword with it.
 
@@ -378,13 +314,8 @@ edit `cache/go/terms.csv`; refreshing it is a dedicated cache PR.)
 `GO:0070062` extracellular exosome (HDA, PMID:23533145) is a different matter.
 PGLYRP2 does not appear in the cached full text — the identification is in
 Supplemental Table 2 — and the study is shotgun MS of exosomes pelleted from
-expressed prostatic secretions in urine: [PMID:23533145 "In pooled EPS-urine
-exosome samples, ~900 proteins were detected."]. The authors themselves flag
-the co-purification problem: [PMID:23533145 "Certainly the presence of high
-abundant contaminating proteins, in exosome preparations from cancer-related
-biofluids such as EPS-urine, must be taken into account and further verified
-before generalizing their presence to a clinical association with the cancerous
-condition."]. An abundant soluble plasma/secreted protein in a body-fluid vesicle
+expressed prostatic secretions in urine: [source: PMID:23533145 "In pooled EPS-urine exosome samples, ~900 proteins were detected."]. The authors themselves flag
+the co-purification problem: [source: PMID:23533145 "Certainly the presence of high abundant contaminating proteins, in exosome preparations from cancer-related biofluids such as EPS-urine, must be taken into account and further verified before generalizing their presence to a clinical association with the cancerous condition."]. An abundant soluble plasma/secreted protein in a body-fluid vesicle
 pellet is the textbook case of that caveat, so `MARK_AS_OVER_ANNOTATED` — the
 protein is extracellular (accepted on four rows), just not shown to be a vesicle
 component.
@@ -394,26 +325,20 @@ component.
 `PGLYRP2-phylo.yaml` covers all five IBA rows. Every one hangs off the same
 PAINT node, PTN002475783, a speciation node at Bilateria with 120 leaves in 27
 species, 14 steps above PGLYRP2 across 1 duplication. For each row the seeds
-"sit in 2 of the 2 branches below the node, so the node is their common
-ancestor", the target is inside the clade the seeds span
+[source: file:human/PGLYRP2/PGLYRP2-phylo.yaml "sit in 2 of the 2 branches below the node, so the node is their common ancestor"],
+the target is inside the clade the seeds span
 (`target_in_seed_clade: true`), 3 seeds share PGLYRP2's own branch
-(PTN008314965), and [file:human/PGLYRP2/PGLYRP2-phylo.yaml
-"paint_losses_on_path: []"]. `just paint-losses human PGLYRP2` reports "No IRD
+(PTN008314965), and [source: file:human/PGLYRP2/PGLYRP2-phylo.yaml "paint_losses_on_path: []"]. `just paint-losses human PGLYRP2` reports "No IRD
 or IKR loss on this gene's lineage.", so no row is kept under a withdrawn IBD
 and no `propagation_review.paint_losses` entry is needed.
 
 PGLYRP2 is **itself a seed** on three of the five rows (`GO:0008745`,
-`GO:0016019`, `GO:0050830`): [file:human/PGLYRP2/PGLYRP2-phylo.yaml "PGLYRP2 is
-itself a seed: its own experimental annotation is among the evidence for the
-node."]. Per CLAUDE.md that is expected and is a marker of experimental
+`GO:0016019`, `GO:0050830`): [source: file:human/PGLYRP2/PGLYRP2-phylo.yaml "PGLYRP2 is itself a seed: its own experimental annotation is among the evidence for the node."]. Per CLAUDE.md that is expected and is a marker of experimental
 grounding on the target, never circularity; nothing here is marked
 `CIRCULAR_OR_REDUNDANT`.
 
 The nearest seed on the amidase row is a zebrafish co-orthologue, not a distant
-paralogue: [file:human/PGLYRP2/PGLYRP2-phylo.yaml "The nearest,
-ZFIN:ZDB-GENE-071227-1 (DANRE), joins PGLYRP2 at PTN002592632, a speciation node
-at Euteleostomi, at tree distance 1.446; 49% identity over 229 aligned columns,
-which span 40% of PGLYRP2 and 50% of the seed."]
+paralogue: [source: file:human/PGLYRP2/PGLYRP2-phylo.yaml "The nearest, ZFIN:ZDB-GENE-071227-1 (DANRE), joins PGLYRP2 at PTN002592632, a speciation node at Euteleostomi, at tree distance 1.446; 49% identity over 229 aligned columns, which span 40% of PGLYRP2 and 50% of the seed."]
 
 The only IBA row I argue with is `GO:0016019`, and the argument is about what
 the term *means* for a secreted enzyme rather than about where the node sits;
@@ -452,9 +377,7 @@ does not support its claim is the defect `just validate-quotes` cannot see. All
    *PGLYRP2* has no transmembrane feature stands: that is read off the UniProt
    feature table, and the `SIGNAL 1..21` quote is on the row.)
 7. `GO:0042834` IEA — the second quote was the amidase-reaction sentence, which
-   supports binding only by implication. **Repointed** to [PMID:7663175 "The
-   enzyme is unable to hydrolyze this muramylpeptide when it is attached as a
-   ligand to the gel, whereas a high affinity is conserved."], which is direct
+   supports binding only by implication. **Repointed** to [source: PMID:7663175 "The enzyme is unable to hydrolyze this muramylpeptide when it is attached as a ligand to the gel, whereas a high affinity is conserved."], which is direct
    binding evidence and in fact separates affinity from turnover.
 8. `GO:0050830` IBA — same truncation problem as (4). **Extended** the phylo
    quote and **added** the `paint_losses_on_path: []` line, which the `reason`
@@ -513,7 +436,8 @@ Recorded in `reference_review` on
 correctness VERIFIED on the claims this review relies on. Two caveats, neither
 an error in its text:
 
-1. Most of its in vivo table is marked † ("seen only as search excerpts"). I
+1. Most of its in vivo table is marked †
+   [source: file:human/PGLYRP2/PGLYRP2-deep-research-claude-code.md "seen only as search excerpts"]. I
    fetched and read those papers before using any of them, and they are now
    cached (§ header table). Used only for the direction-of-effect judgement.
 2. Its numbered "## Citations" URL list is offset from its "## References" list
@@ -548,4 +472,4 @@ Source defects filed, four in all: `GO:0001519` WRONG_TERM against UniProt
 CHECK, corrected value `GO:0042834`); `GO:0016045` WRONG_TERM against UniProt
 (PROBABLE, CHECK, no corrected value); and `CC:SUBCELLULAR LOCATION`
 WRONG_STATEMENT against UniProt (PROBABLE, CHECK) on the Membrane half of
-"Secreted. Membrane.".
+[source: file:human/PGLYRP2/PGLYRP2-uniprot.txt "Secreted. Membrane."].

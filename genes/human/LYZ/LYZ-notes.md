@@ -7,11 +7,9 @@ Working journal for the GO annotation review in `LYZ-ai-review.yaml`. 33 GOA row
 P61626 is `LYSC_HUMAN`, lysozyme C, EC 3.2.1.17, glycoside hydrolase family GH22, PANTHER
 `PTHR11407:SF28` (LYSOZYME C), CAZy GH22. 148-residue precursor, `SIGNAL 1..18`, `CHAIN 19..148`,
 four disulfides, `ACT_SITE 53` and `ACT_SITE 71`. UniProt curates the reaction verbatim
-[file:human/LYZ/LYZ-uniprot.txt "Reaction=Hydrolysis of (1->4)-beta-linkages between
-N-acetylmuramic acid and N-acetyl-D-glucosamine residues in a peptidoglycan and between
-N-acetyl-D-glucosamine residues in chitodextrins."], the subunit state as
-[file:human/LYZ/LYZ-uniprot.txt "SUBUNIT: Monomer."] and the location as
-[file:human/LYZ/LYZ-uniprot.txt "SUBCELLULAR LOCATION: Secreted."]. **There is no ER row and no
+[source: file:human/LYZ/LYZ-uniprot.txt "Reaction=Hydrolysis of (1->4)-beta-linkages between N-acetylmuramic acid and N-acetyl-D-glucosamine residues in a peptidoglycan and between N-acetyl-D-glucosamine residues in chitodextrins."], the subunit state as
+[source: file:human/LYZ/LYZ-uniprot.txt "SUBUNIT: Monomer."] and the location as
+[source: file:human/LYZ/LYZ-uniprot.txt "SUBCELLULAR LOCATION: Secreted."]. **There is no ER row and no
 Golgi/ER statement on the UniProt record.**
 
 Three identity traps in the literature, all relevant to rows in this set:
@@ -23,7 +21,7 @@ Three identity traps in the literature, all relevant to rows in this set:
    seeds of the Gram-negative IBA are rodent.
 3. **Human g-type lysozymes (LYG1, LYG2/HLysG2)** are different genes. PMID:21093056, the reference
    behind two IDA rows here, is a *HLysG2* paper in which human c-type lysozyme appears as the
-   comparator [PMID:21093056 "showed a higher salt tolerance than human c-type lysozyme (HLysC)"].
+   comparator [source: PMID:21093056 "showed a higher salt tolerance than human c-type lysozyme (HLysC)"].
 
 **Residue numbering.** Papers number the mature protein; UniProt numbers the precursor. Add 18.
 Glu35 → Glu53; Asp53 → Asp71; Ile56Thr → Ile74Thr (`VAR_004280`); Asp67His → Asp85His
@@ -83,15 +81,15 @@ antimicrobial peptides.
 For LYZ:
 
 - **The structural ground weakens.** Mature LYZ is a 130-residue **monomer**
-  [file:human/LYZ/LYZ-uniprot.txt "SUBUNIT: Monomer."] and the UniProt record carries no
+  [source: file:human/LYZ/LYZ-uniprot.txt "SUBUNIT: Monomer."] and the UniProt record carries no
   `CARBOHYD` feature, so the "glycosylated dimer" argument has nothing to bite on. What remains is
   size and the four-disulfide globular fold: 14.7 kDa is a protein, not a peptide.
 - **The mechanistic ground reverses.** c-type lysozymes kill by a cationic route that does not need
-  catalysis [PMID:28934357 "Conventional type (c-type) lysozymes are also highly cationic and can
-  kill certain bacteria independently of PG hydrolytic activity."], which is the
+  catalysis [source: PMID:28934357 "Conventional type (c-type) lysozymes are also highly cationic and can kill certain bacteria independently of PG hydrolytic activity."], which is the
   antimicrobial-peptide mechanism, the opposite of PGLYRP1. Reactome's own AMP module lists
-  "anionic antimicrobial peptides/proteins" and "cationic host defense peptides" among its synonyms
-  [Reactome:R-HSA-6803157], so including a cationic antibacterial enzyme there is within its stated
+  [source: Reactome:R-HSA-6803157 "anionic antimicrobial peptides/proteins"] and
+  [source: Reactome:R-HSA-6803157 "cationic host defense peptides"] among its synonyms,
+  so including a cationic antibacterial enzyme there is within its stated
   scope and is not recorded as a defect.
 - **Conclusion.** `GO:0061844` is not proposed for LYZ — a folded, four-disulfide 14.7 kDa enzyme is
   a protein, the set contains no such row, and the refinement the evidence compels is the
@@ -102,8 +100,7 @@ For LYZ:
 
 Mechanistic contrast worth keeping in view: PGLYRP1 is **not** an amidase, so a bactericidal reading
 of a Gram-type term had to be argued carefully there. LYZ genuinely is a hydrolase and lyses the
-wall [Reactome:R-HSA-8862320 "The muramidase activity of LYZ is thought to be more effective against
-Gram-positive bacteria with their peptidoglycan layer exposed to the extracellular milieu."], so the
+wall [source: Reactome:R-HSA-8862320 "The muramidase activity of LYZ is thought to be more effective against Gram-positive bacteria with their peptidoglycan layer exposed to the extracellular milieu."], so the
 bactericidal reading is straightforward here.
 
 ## 5. Separating the non-enzymatic antimicrobial activity from the catalytic one
@@ -111,17 +108,12 @@ bactericidal reading is straightforward here.
 Two separate claims, on two separate rows, with separate evidence:
 
 - **Catalysis** → `GO:0003796` lysozyme activity (4 rows, all ACCEPT). Anchored in the human protein
-  by site-directed mutagenesis [PMID:9041653 "Although the replacement of Glu 35 by Ala completely
-  abolished the lytic activity, HL-Asp 35 mutant retained a weak but a certain lytic activity,
-  showing the possible involvement of the side-chain carboxylate group of Asp 35 in the catalytic
-  action."].
+  by site-directed mutagenesis [source: PMID:9041653 "Although the replacement of Glu 35 by Ala completely abolished the lytic activity, HL-Asp 35 mutant retained a weak but a certain lytic activity, showing the possible involvement of the side-chain carboxylate group of Asp 35 in the catalytic action."].
 - **Killing** → `GO:0031640` killing of cells of another organism (ACCEPT). A protein can enable
   lysozyme activity and not kill, and lysozyme can kill without exercising it: an active-site
   substitution that ablates muramidase activity leaves killing of both Gram types intact
-  [PMID:16785549 "Muramidase-deficient recombinant lysozyme (LysM(D53S)) killed both Gram-positive
-  and Gram-negative bacteria in vitro."], and Reactome records the mode directly
-  [Reactome:R-HSA-8862300 "Nonenzymatic bactericidal activity of LYZ has been documented as well and
-  is generally associated with the cationic properties of LYZ"].
+  [source: PMID:16785549 "Muramidase-deficient recombinant lysozyme (LysM(D53S)) killed both Gram-positive and Gram-negative bacteria in vitro."], and Reactome records the mode directly
+  [source: Reactome:R-HSA-8862300 "Nonenzymatic bactericidal activity of LYZ has been documented as well and is generally associated with the cationic properties of LYZ"].
 
 So `GO:0031640` is **not** a restatement of the hydrolase row, and that is said on the row. The
 two routes even have separate bacterial counter-defences: O-acetylation of N-acetylmuramic acid
@@ -130,14 +122,11 @@ defeats the muramidase, D-alanylation of teichoic acids defeats the cationic rou
 Honest limit, recorded as a knowledge gap and a suggested experiment rather than smoothed over: the
 catalysis-independent experiments used **mouse lysozyme M (D53S) and hen lysozyme (D52S)**. No
 catalytically dead *human* lysozyme has been tested
-[file:human/LYZ/LYZ-deep-research-claude-code.md "The two inactive-mutant experiments used hen and
-mouse proteins. I did not find an equivalent test of catalytically dead human LYZ."].
+[source: file:human/LYZ/LYZ-deep-research-claude-code.md "The two inactive-mutant experiments used hen and mouse proteins. I did not find an equivalent test of catalytically dead human LYZ."].
 
 Measured-activity-is-not-function check: the record lists transglycosylation, slight esterase
 activity and slow hydrolysis of chitin oligosaccharides
-[file:human/LYZ/LYZ-uniprot.txt "Lysozyme C is capable of both hydrolysis and transglycosylation; it
-also shows a slight esterase activity. It acts rapidly on both peptide-substituted and unsubstituted
-peptidoglycan, and slowly on chitin oligosaccharides."]. **No GOA row asserts any of them**, so
+[source: file:human/LYZ/LYZ-uniprot.txt "Lysozyme C is capable of both hydrolysis and transglycosylation; it also shows a slight esterase activity. It acts rapidly on both peptide-substituted and unsubstituted peptidoglycan, and slowly on chitin oligosaccharides."]. **No GOA row asserts any of them**, so
 there was nothing to put through the promiscuous-activity tiers; recorded as a knowledge gap and an
 experiment instead. Had such a row existed, chitinase activity beside the dedicated human GH18
 chitinases would be in-vitro activity of unclear relevance (`MARK_AS_OVER_ANNOTATED`).
@@ -160,21 +149,17 @@ only passes through, and LYZ is the textbook signal-peptide secreted protein.
   stained, so whether that line normally expresses LYZ cannot be checked from the record. No
   sub-compartment row added — only one line of evidence bears on it, and the policy says stay at
   the root. The provider research reaches the same reading
-  [file:human/LYZ/LYZ-deep-research-claude-code.md "Expected for a secreted protein | Transit, not a
-  functional site"].
+  [source: file:human/LYZ/LYZ-deep-research-claude-code.md "Expected for a secreted protein | Transit, not a functional site"].
 - **`GO:0070062` extracellular exosome, HDA ×3 → MARK_AS_OVER_ANNOTATED (all three).** Urinary
   exosomes, parotid-saliva exosomes, EPS-urine exosomes. Bulk vesicle-prep proteomes of fluids in
   which lysozyme is an abundant *soluble* protein, with no marker or protease-protection control
   separating cargo from carry-over, and nothing tying LYZ to exosome biogenesis. The urinary case is
-  the clearest: kidney lysozyme is not made locally [PMID:366724 "the kidney, in which LZM is
-  serum-derived"], it arrives by glomerular filtration, so it is in the lumen as soluble protein.
+  the clearest: kidney lysozyme is not made locally [source: PMID:366724 "the kidney, in which LZM is serum-derived"], it arrives by glomerular filtration, so it is in the lumen as soluble protein.
   The salivary paper's own analysis shows how much non-cargo material the fraction carries
-  [PMID:19199708 "Gene Ontology (GO) and KEGG pathway analyses found that cytosolic proteins
-  comprise the largest category of proteins in parotid exosomes (43%)"]. Same verdict PGLYRP1
+  [source: PMID:19199708 "Gene Ontology (GO) and KEGG pathway analyses found that cytosolic proteins comprise the largest category of proteins in parotid exosomes (43%)"]. Same verdict PGLYRP1
   reached on two of the same datasets.
 - **Granule rows take the subtype question seriously, and split three ways.** The primary human
-  evidence is a 1974 fractionation of purified neutrophils [PMID:4371042 "In both centrifugation
-  systems, azurophil and specific granules could be resolved almost completely."] which put about
+  evidence is a 1974 fractionation of purified neutrophils [source: PMID:4371042 "In both centrifugation systems, azurophil and specific granules could be resolved almost completely."] which put about
   half the cellular lysozyme in each of the two classes it resolved. So:
   - `GO:0035578` azurophil granule lumen → **ACCEPT** (direct, quantitative human evidence; and this
     granule class discharges into the phagolysosome, which is a site of action, not just storage).
@@ -186,8 +171,7 @@ only passes through, and LYZ is the textbook signal-peptide secreted protein.
     granules are *low* in antimicrobial substances.
 - **Variant trap.** Two of the 14 `GO:0005576` rows come from the amyloid-fibril pathway
   (Reactome:R-HSA-976734, R-HSA-977136). Those are accepted because amyloid deposits are indeed
-  extracellular [Reactome:R-HSA-977225 "Amyloid is a term used to describe deposits of fibrillar
-  proteins, typically extracellular."] and because rows on a shared term must not contradict each
+  extracellular [source: Reactome:R-HSA-977225 "Amyloid is a term used to describe deposits of fibrillar proteins, typically extracellular."] and because rows on a shared term must not contradict each
   other — but the row's reason says plainly that LYZ enters that pathway only as the fibril
   precursor in hereditary amyloidosis, and that **no wild-type location in this review is derived
   from a variant-based observation.** The place where the variant trap actually bites is
@@ -201,17 +185,10 @@ does not formally reach anything here. The nearest row is `GO:0042802`, IPI, PMI
 IntAct.
 
 The full text of PMID:23353684 **is cached** and was read. Its only lysozyme species is
-[PMID:23353684 "a non-natural variant of human lysozyme (I59T) that possesses many attributes
-associated with the natural amyloidogenic variants linked to systemic amyloidosis"], used purely as
-an aggregation substrate under denaturing conditions [PMID:23353684 "I59T lysozyme (6.8 μM, 0.1 M
-citrate buffer (pH 5.0), 25 μM ThT) was incubated with stirring at 60 °C in a Cary Eclipse
-spectrofluorimeter"]. UniProt curates the native protein as a monomer, and the cryo-EM structure of
-a patient fibril shows that the contacts only exist after unfolding [PMID:39511224 "As the
-conformation of lysozyme in the fibril is otherwise fundamentally different from native lysozyme,
-our data provide a structural rationale for the need of protein unfolding in the development of
-systemic ALys amyloidosis."]. The provider research agrees
-[file:human/LYZ/LYZ-deep-research-claude-code.md "Self-association in fibrils should not be read as a
-normal LYZ function."].
+[source: PMID:23353684 "a non-natural variant of human lysozyme (I59T) that possesses many attributes associated with the natural amyloidogenic variants linked to systemic amyloidosis"], used purely as
+an aggregation substrate under denaturing conditions [source: PMID:23353684 "I59T lysozyme (6.8 μM, 0.1 M citrate buffer (pH 5.0), 25 μM ThT) was incubated with stirring at 60 °C in a Cary Eclipse spectrofluorimeter"]. UniProt curates the native protein as a monomer, and the cryo-EM structure of
+a patient fibril shows that the contacts only exist after unfolding [source: PMID:39511224 "As the conformation of lysozyme in the fibril is otherwise fundamentally different from native lysozyme, our data provide a structural rationale for the need of protein unfolding in the development of systemic ALys amyloidosis."]. The provider research agrees
+[source: file:human/LYZ/LYZ-deep-research-claude-code.md "Self-association in fibrils should not be read as a normal LYZ function."].
 
 Not `REMOVE`: lysozyme molecules really do associate in the fibril, so the interaction is not false.
 `MARK_AS_OVER_ANNOTATED`, with a `source_defects` entry against IntAct (`OTHER` /
@@ -262,14 +239,9 @@ are quoted on the row and answered there: all three seeds are rodent, their comm
 `PTN000150741` at Murinae seven steps below the PAINT node, LYZ is outside that clade, and LYZ is not
 a seed for this term. Against that: the seeds are orthologs not paralogs, no duplication separates
 LYZ from the lysozyme-C branch, PAINT has not withdrawn the assertion, and there is independent
-*human* in-vitro evidence [PMID:1918365 "We have found that while each protein alone is
-bacteriostatic, together they can be bactericidal for strains of V. cholerae, S. typhimurium, and E.
-coli."] plus the physiological point the same authors make [PMID:1918365 "As lactoferrin and
-lysozyme are present together in high levels in mucosal secretions and neutrophil granules, it is
-probable that their interaction contributes to host defense."]. Hence kept, as non-core: the
+*human* in-vitro evidence [source: PMID:1918365 "We have found that while each protein alone is bacteriostatic, together they can be bactericidal for strains of V. cholerae, S. typhimurium, and E. coli."] plus the physiological point the same authors make [source: PMID:1918365 "As lactoferrin and lysozyme are present together in high levels in mucosal secretions and neutrophil granules, it is probable that their interaction contributes to host defense."]. Hence kept, as non-core: the
 contribution is conditional on a permeabilising partner and the in vivo genetics are rodent
-[PMID:11067934 "Killing of Pseudomonas aeruginosa was also enhanced in the transgenic lines (5- and
-30-fold)."].
+[source: PMID:11067934 "Killing of Pseudomonas aeruginosa was also enhanced in the transgenic lines (5- and 30-fold)."].
 
 LYZ appearing in its own `WITH/FROM` for `GO:0005576` and `GO:0050830` is expected and is **not**
 circular — it marks experimental grounding on the target. No source is labelled
@@ -313,8 +285,7 @@ suggested experiment instead.
   wrong-gene defect, per the rule that a title or abstract foregrounding a paralogue is a query at
   most. Neither of the two rows from it is removed.
 - **PMID:9727055** (`MISCITED`) — a β-defensin 2 paper; lysozyme appears only as the synergy partner
-  [PMID:9727055 "The fully processed peptide has broad antibacterial activity against many
-  organisms, which is salt sensitive and synergistic with lysozyme and lactoferrin."]. The claim is
+  [source: PMID:9727055 "The fully processed peptide has broad antibacterial activity against many organisms, which is salt sensitive and synergistic with lysozyme and lactoferrin."]. The claim is
   right for the gene on independent grounds, so the row is accepted with the caveat recorded.
 - **PMID:366724** (`MISCITED`) — supports distribution, not participation in inflammation (§3).
 - **PMID:22664934** (`UNVERIFIED`) — full text *is* cached and the word "lysozyme" does not occur in
@@ -329,10 +300,10 @@ suggested experiment instead.
 
 Recorded in its `reference_review` and on the rows concerned; the file itself was not edited.
 
-1. Its implications table rates "Azurophil, specific and tertiary granule lumens" **High** as one
+1. Its implications table rates
+   [source: file:human/LYZ/LYZ-deep-research-claude-code.md "Azurophil, specific and tertiary granule lumens"] **High** as one
    line, while its own evidence table supports the tertiary row only with
-   [file:human/LYZ/LYZ-deep-research-claude-code.md "A later review states that all granules contain
-   lysozyme [26] | Consistent with the row above, but not quantified here"] whose source link it did
+   [source: file:human/LYZ/LYZ-deep-research-claude-code.md "A later review states that all granules contain lysozyme [26] | Consistent with the row above, but not quantified here"] whose source link it did
    not capture. The three subtypes do not deserve one rating; this review separates them (§6).
 2. It treats "ER and Golgi" as a single row. Only the Golgi carries a GOA annotation, and the set
    has no ER row at all.
@@ -347,14 +318,11 @@ cryo-EM paper's patient variant is D87G and it also lists D67G among other known
 
 ## 11. Cell sources and sites of action (background for §6)
 
-Lysozyme is a major macrophage secretory product and a myelomonocytic marker [PMID:3413092
-"Lysozyme is a major secretory product of human and rodent macrophages and a useful marker for
-myelomonocytic cells."], with the same probe detecting transcripts in macrophages and Paneth cells
+Lysozyme is a major macrophage secretory product and a myelomonocytic marker [source: PMID:3413092 "Lysozyme is a major secretory product of human and rodent macrophages and a useful marker for myelomonocytic cells."], with the same probe detecting transcripts in macrophages and Paneth cells
 (that in-situ work was in mouse). The human distribution survey adds granulocytes, which synthesise
 it in bone marrow, mononuclear phagocytes, which synthesise it continuously, exocrine glands,
 cartilage, and serum-derived kidney lysozyme [PMID:366724]. Secretions: tears, saliva, milk, mucus
-and airway fluid [Reactome:R-HSA-8862300 "Human lysozyme (LYZ), also known as
-1,4-beta-N-acetylmuramidase C, is found in human secretions such as tears, milk, mucus and saliva"].
+and airway fluid [source: Reactome:R-HSA-8862300 "Human lysozyme (LYZ), also known as 1,4-beta-N-acetylmuramidase C, is found in human secretions such as tears, milk, mucus and saliva"].
 
 ## 12. Checks run
 

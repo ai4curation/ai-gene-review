@@ -13,25 +13,25 @@ baselined, none unchecked**).
 
 A 247-residue single-pass type II membrane glycoprotein. The cytoplasmic
 N-terminus runs to residue 44
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'TOPO_DOM        1..44 /note="Cytoplasmic"'],
+(`TOPO_DOM 1..44`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "Cytoplasmic"],
 the signal-anchor helix occupies 45-65
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'TRANSMEM        45..65 /note="Helical; Signal-anchor for type II membrane protein"'],
+(`TRANSMEM 45..65`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "Helical; Signal-anchor for type II membrane protein"],
 and everything from 66 outward is extracellular
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'TOPO_DOM        66..247 /note="Extracellular"'],
+(`TOPO_DOM 66..247`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "Extracellular"],
 including the single C-type lectin domain
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'DOMAIN          127..242 /note="C-type lectin"']
+(`DOMAIN 127..242`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "C-type lectin"]
 with curated beta-glucan contacts inside it
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'BINDING         146..153 /ligand="(1,3-beta-D-glucosyl)n"'].
+(`BINDING 146..153`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "(1,3-beta-D-glucosyl)n"].
 The distinguishing feature sits in the tail
-[file:human/CLEC7A/CLEC7A-uniprot.txt 'MOTIF           15..18 /note="ITAM-like"'],
+(`MOTIF 15..18`) [source: file:human/CLEC7A/CLEC7A-uniprot.txt "ITAM-like"],
 and Reactome states what makes it unusual
-[Reactome:R-HSA-5607750 "In contrast to traditional ITAM sequences which consists of dual YXXL sequences, CLEC7A's ITAM (hemi-ITAM) has only a single YXXL motif (Ariizumi et al. 2000)."].
+[source: Reactome:R-HSA-5607750 "In contrast to traditional ITAM sequences which consists of dual YXXL sequences, CLEC7A's ITAM (hemi-ITAM) has only a single YXXL motif (Ariizumi et al. 2000)."].
 
 **Calcium.** No calcium-ion-binding term was proposed, although UniProt carries three
 divalent-metal sites. They are all `ECO:0000250|UniProtKB:Q6QLQ4` transfers, and the
 provider research records that the murine structural work finds the classical
 calcium-coordinating residues absent and recognition calcium-independent
-[file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "The same study found that the classical calcium-coordinating residues are absent from the long loop region."].
+[source: file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "The same study found that the classical calcium-coordinating residues are absent from the long loop region."].
 This is the sharpest contrast with the landed CLEC4E review, where two resolved calcium
 sites and an EPN motif made `GO:0005509` a core function.
 
@@ -42,21 +42,21 @@ This is the question the batch asked for CLEC7A, so it is answered explicitly.
 - **CLEC7A's own (`molecular_function`).**
   1. `GO:0001872 (1->3)-beta-D-glucan binding` — the lectin domain reads the ligand with
      no partner present, and the Y238X allele abolishes binding
-     [PMID:19864674 "The mutated form of dectin-1 was poorly expressed, did not mediate beta-glucan binding, and led to defective production of cytokines (interleukin-17, tumor necrosis factor, and interleukin-6) after stimulation with beta-glucan or Candida albicans."].
+     [source: PMID:19864674 "The mutated form of dectin-1 was poorly expressed, did not mediate beta-glucan binding, and led to defective production of cytokines (interleukin-17, tumor necrosis factor, and interleukin-6) after stimulation with beta-glucan or Candida albicans."].
   2. `GO:0001874 (1->3)-beta-D-glucan immune receptor activity` — "Combining with
      (1->3)-beta-D-glucans to initiate an innate immune response" (definition read live
      from QuickGO). Both halves of that definition are performed by this gene product,
      because the receptor carries its own activation motif
-     [Reactome:R-HSA-5607750 "Despite its unusual ITAM, CLEC7A upon ligation with beta-glucan containing particles undergoes tyrosine phoshorylation by SRC kinases (Kerrigan & Brown 2010)."]
+     [source: Reactome:R-HSA-5607750 "Despite its unusual ITAM, CLEC7A upon ligation with beta-glucan containing particles undergoes tyrosine phoshorylation by SRC kinases (Kerrigan & Brown 2010)."]
      and recruits the kinase itself
-     [file:human/CLEC7A/CLEC7A-uniprot.txt "upon beta-glucan binding, recruits SYK via its ITAM motif and promotes a signaling cascade that activates some CARD domain-BCL10-MALT1 (CBM) signalosomes, leading to the activation of NF-kappa-B and MAP kinase p38 (MAPK11, MAPK12, MAPK13 and/or MAPK14) pathways which stimulate expression of genes encoding pro-inflammatory cytokines and chemokines"].
+     [source: file:human/CLEC7A/CLEC7A-uniprot.txt "upon beta-glucan binding, recruits SYK via its ITAM motif and promotes a signaling cascade that activates some CARD domain-BCL10-MALT1 (CBM) signalosomes, leading to the activation of NF-kappa-B and MAP kinase p38 (MAPK11, MAPK12, MAPK13 and/or MAPK14) pathways which stimulate expression of genes encoding pro-inflammatory cytokines and chemokines"].
   3. `GO:1990782 protein tyrosine kinase binding` — the SYK contact itself, assayed in
      primary human macrophages (see §4).
 - **Not CLEC7A's, and in no slot here.** The phosphotransfer is SYK's; IL1B
   transcription is the CARD9-BCL10-MALT1 signalosome's; pro-IL-1beta cleavage is
   caspase-8's; the oxidant chemistry is the NADPH oxidase complex's. The division is
   stated exactly as the paper draws it
-  [PMID:22267217 "Whereas the CARD9-Bcl-10-MALT1 scaffold directed IL1B transcription, the recruitment of MALT1-caspase-8 and ASC into this scaffold was crucial for processing of pro-IL-1β by caspase-8."].
+  [source: PMID:22267217 "Whereas the CARD9-Bcl-10-MALT1 scaffold directed IL1B transcription, the recruitment of MALT1-caspase-8 and ASC into this scaffold was crucial for processing of pro-IL-1β by caspase-8."].
 - **`contributes_to_molecular_function` is empty, deliberately.** CLEC4E needed it
   because Mincle's 19-residue tail has no motif and the transmitting tyrosines belong to
   FCER1G; CLEC7A does not, because the phosphorylated tyrosine is in its own tail. And a
@@ -107,7 +107,7 @@ does not dispute the interaction; UNDECIDED where it cannot be adjudicated.
   kinase binding`. The paper is about LACC1 and NOD2, and CLEC7A appears only because
   the Dectin-1 pathway was used as a negative control — but that control is exactly the
   experiment needed, and it is in the cached **full text**
-  [PMID:31875558 "Upon either NOD2 or Dectin-1 stimulation, LACC1 did not associate with either Dectin-1 or Syk, whereas Dectin-1 and Syk associated with each other upon Dectin-1 stimulation (Figure S4E)."].
+  [source: PMID:31875558 "Upon either NOD2 or Dectin-1 stimulation, LACC1 did not associate with either Dectin-1 or Syk, whereas Dectin-1 and Syk associated with each other upon Dectin-1 stimulation (Figure S4E)."].
   Primary human monocyte-derived macrophages, stimulation-dependent, reciprocal. Term
   checked live (current, 219 human annotations); comparator check run positive-control
   first — the QuickGO annotation search `goId=GO:1990782&taxonId=9606` returns 219 hits,
@@ -151,7 +151,7 @@ All seven rows are kept: six ACCEPT (`GO:0001872`, `GO:0038187`, `GO:0006910`,
 a sign refinement, not a removal). No propagation was judged wrong, and the reason is
 structural rather than charitable:
 
-[file:human/CLEC7A/CLEC7A-phylo.yaml "GO:0038187 (pattern recognition receptor activity): PAINT node PTN000514167 is a speciation node at Mammalia, with 14 leaves in 11 species and 1 subfamily."]
+[source: file:human/CLEC7A/CLEC7A-phylo.yaml "GO:0038187 (pattern recognition receptor activity): PAINT node PTN000514167 is a speciation node at Mammalia, with 14 leaves in 11 species and 1 subfamily."]
 
 PTHR47218 is a 17-leaf, **single-subfamily** family whose only human member is CLEC7A,
 so propagation inside it runs between CLEC7A orthologues. This is the point the batch
@@ -160,7 +160,7 @@ PTHR22802 — of which CLEC7A's wider relatives are members — and landed on a 
 *outside* the clade the seeds span. Here propagation runs the other way, from CLEC7A's
 own lineage toward CLEC7A:
 
-[file:human/CLEC7A/CLEC7A-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000514169, a speciation node at Euarchontoglires, covering 8 leaves, 2 steps below the PAINT node; CLEC7A is inside that clade. CLEC7A is itself a seed: its own experimental annotation is among the evidence for the node."]
+[source: file:human/CLEC7A/CLEC7A-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000514169, a speciation node at Euarchontoglires, covering 8 leaves, 2 steps below the PAINT node; CLEC7A is inside that clade. CLEC7A is itself a seed: its own experimental annotation is among the evidence for the node."]
 
 Leakage risk tracks family depth, but node placement decides whether it is realised; here
 depth is shallow (6 speciation steps, 0 duplications, path length 0.76) *and* the
@@ -174,14 +174,14 @@ per-source comment, rather than a bare enum block.
 The one MODIFY argues with a term, not a placement, and says so; the phylo summary is
 quoted on that row with `reference_id: file:human/CLEC7A/CLEC7A-phylo.yaml`, including
 the sentence that runs in the node's favour
-[file:human/CLEC7A/CLEC7A-phylo.yaml "By the tree the seed is an ortholog across later duplications of CLEC7A."].
+[source: file:human/CLEC7A/CLEC7A-phylo.yaml "By the tree the seed is an ortholog across later duplications of CLEC7A."].
 
 ## 6. The two NAS rows and two source defects
 
 `GO:0042287 MHC protein binding` and `GO:0042832 defense response to protozoan` both hang
 on PMID:11567029, whose cached record is abstract-only. That abstract reports a
 T-lymphocyte ligand at a separate site
-[PMID:11567029 "The human receptor also binds T-lymphocytes at a site distinct from the beta-glucan binding site, indicating that this receptor can recognize both endogenous and exogenous ligands."]
+[source: PMID:11567029 "The human receptor also binds T-lymphocytes at a site distinct from the beta-glucan binding site, indicating that this receptor can recognize both endogenous and exogenous ligands."]
 and never names MHC or any protozoan. Under the project's wrong-reference rule, "the
 abstract does not mention it" is a **query at most**: the unread pages could contain
 either claim. Both rows are therefore `UNDECIDED`, each with a `FIND_SUPPORT` full-text
@@ -199,7 +199,7 @@ stopping short of its implication.
 - **`GO:0045429` positive regulation of nitric oxide biosynthesis** (IDA,
   PMID:19358895) → `MARK_AS_OVER_ANNOTATED` with a full-text request. The only sentence
   about nitric oxide in the cached abstract runs the other way
-  [PMID:19358895 "In fact, a consistent decrease in superoxide anion, but not nitric oxide production, was manifested when the Syk pathway was inhibited."].
+  [source: PMID:19358895 "In fact, a consistent decrease in superoxide anion, but not nitric oxide production, was manifested when the Syk pathway was inhibited."].
   That negative is about Syk dependence rather than about dectin-1 blockade, so the full
   text could still hold a dectin-1-dependent result, and an experimental annotation is
   not overruled from an abstract — hence marked, not removed. UniProt curates *reactive
@@ -207,7 +207,7 @@ stopping short of its implication.
 - **`GO:0097190` apoptotic signaling pathway** (IMP, PMID:22267217) →
   `MARK_AS_OVER_ANNOTATED` with a full-text request. The paper's own framing is the
   opposite of apoptosis
-  [PMID:22267217 "In contrast to activation of the canonical caspase-1 inflammasome, which requires additional activation of cytosolic receptors, activation of the noncanonical caspase-8 inflammasome was independent of pathogen internalization."];
+  [source: PMID:22267217 "In contrast to activation of the canonical caspase-1 inflammasome, which requires additional activation of cytosolic receptors, activation of the noncanonical caspase-8 inflammasome was independent of pathogen internalization."];
   the caspase-8 recruited here matures pro-IL-1beta rather than executing death. Most
   likely the row follows the word "caspase-8" rather than a cell-death measurement.
 
@@ -220,7 +220,7 @@ re-pointed and two caveated:
    originally leaned on the UniProt FUNCTION quote, which names NF-kappaB and p38 and
    **not** calcium — a quote that did not establish its claim. A quote that does bear on
    the branch was substituted
-   [file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "PLCγ2 | Ca²⁺ flux; ERK, JNK, NFAT and NF-κB activation"],
+   [source: file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "PLCγ2 | Ca²⁺ flux; ERK, JNK, NFAT and NF-κB activation"],
    with the limitation stated in each row: the study behind it (Xu et al. 2009) is not in
    `publications/` and is mouse work, which is part of why the rows are non-core.
 2. **`GO:0032747`** (IL-23, ISS): its quotes carry the human IL-17/IL-17A defect, not
@@ -246,16 +246,16 @@ isoform-level facts are in `functional_isoforms`:
 
 - `CLEC7A_GLUCAN_BINDING_SPLICE_CLASS` (Q9BXN2-1, Q9BXN2-2) — the stalk-bearing and
   stalk-less surface forms, the only two of ten that bind glucan
-  [PMID:11567029 "The two major isoforms differ by the presence of a stalk region separating the carbohydrate recognition domain from the transmembrane region and are the only isoforms that are functional for beta-glucan binding."],
+  [source: PMID:11567029 "The two major isoforms differ by the presence of a stalk region separating the carbohydrate recognition domain from the transmembrane region and are the only isoforms that are functional for beta-glucan binding."],
   with B recorded as predominant
-  [file:human/CLEC7A/CLEC7A-uniprot.txt "MISCELLANEOUS: [Isoform 2]: Predominant isoform."].
+  [source: file:human/CLEC7A/CLEC7A-uniprot.txt "MISCELLANEOUS: [Isoform 2]: Predominant isoform."].
   No `isoform_specific_terms` are listed, because this class contains the canonical
   protein and is what the gene-level annotations are already about.
 - `CLEC7A_ISOFORM_E` (Q9BXN2-5) — loses residues 36-114 including the signal anchor, so
   it has no membrane anchor
-  [PMID:16870151 "In the present study, we demonstrated that hDectin-1E was not secreted and it mainly resided in the cytoplasm."],
+  [source: PMID:16870151 "In the present study, we demonstrated that hDectin-1E was not secreted and it mainly resided in the cytoplasm."],
   and binds RANBP9
-  [file:human/CLEC7A/CLEC7A-uniprot.txt "SUBUNIT: [Isoform 5]: Interacts with RANBP9."].
+  [source: file:human/CLEC7A/CLEC7A-uniprot.txt "SUBUNIT: [Isoform 5]: Interacts with RANBP9."].
 
 **The two `GO:0005737` rows are isoform-driven in origin but not isoform-resolvable.**
 UniProt places isoforms 5, 6 *and* 7 in the cytoplasm (each `ECO:0000305`), and the IEA
@@ -280,11 +280,11 @@ location.
 plasma-membrane and cell-surface rows rather than replacing them. Two independent lines:
 the curated topology (a single signal-anchor helix, no cleavable signal peptide, no
 retention signal, ectodomain 66-247), and accessibility on intact human cells
-[PMID:17230442 "Dectin-1 was expressed on the surface of PMN from all subjects tested (n=29) and in an intracellular compartment that co-sedimented with azurophilic granules in Percoll density gradients."],
+[source: PMID:17230442 "Dectin-1 was expressed on the surface of PMN from all subjects tested (n=29) and in an intracellular compartment that co-sedimented with azurophilic granules in Percoll density gradients."],
 plus surface transport of the recombinant full-length protein
-[PMID:11745369 "Whereas recombinant full-length DECTIN-1 and LOX-1 are transported to the cell surface, CLEC-1 proteins accumulate in perinuclear compartments."]
+[source: PMID:11745369 "Whereas recombinant full-length DECTIN-1 and LOX-1 are transported to the cell surface, CLEC-1 proteins accumulate in perinuclear compartments."]
 and a response that needs no internalisation
-[PMID:12719478 "Here we show that Dectin-1 mediates the production of TNF-alpha in response to zymosan and live fungal pathogens, an activity that occurs at the cell surface and requires the cytoplasmic tail and immunoreceptor tyrosine activation motif of Dectin-1 as well as Toll-like receptor (TLR)-2 and Myd88."].
+[source: PMID:12719478 "Here we show that Dectin-1 mediates the production of TNF-alpha in response to zymosan and live fungal pathogens, an activity that occurs at the cell surface and requires the cytoplasmic tail and immunoreceptor tyrosine activation motif of Dectin-1 as well as Toll-like receptor (TLR)-2 and Myd88."].
 Term checked live: current, 692 human annotations. Comparator check (positive confirmed
 first, since the query returns a non-zero count): both landed sibling reviews in this PR,
 CLEC4E and CD209, carry `GO:0009897` and name it in `core_functions.locations`.
@@ -297,13 +297,14 @@ CLEC4E and CD209, carry `GO:0009897` and name it in `core_functions.locations`.
   papers are not in this repository's cache, and both terms are descendants of terms this
   gene already carries. Raised in `suggested_experiments` territory rather than asserted.
 - `GO:2001078 (1->6)-beta-D-glucan binding`. The term exists and is current (checked
-  live), and the 2001 abstract does say "beta-1,3- and/or beta-1,6-linked glucans" — but
+  live), and the 2001 abstract does say
+  [source: PMID:11567029 "beta-1,3- and/or beta-1,6-linked glucans"] — but
   the glycan-array evidence argues against pure beta-1,6 chains as ligands
-  [file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "Microarrays detected binding exclusively to 1,3-linked glucose oligomers, with a minimum length of a 10- or 11-mer"].
+  [source: file:human/CLEC7A/CLEC7A-deep-research-claude-code.md "Microarrays detected binding exclusively to 1,3-linked glucose oligomers, with a minimum length of a 10- or 11-mer"].
 - `GO:0005509 calcium ion binding`. See §1: the sites are similarity transfers and
   recognition is calcium-independent.
 - `GO:0042742 defense response to bacterium`. UniProt's FUNCTION line mentions
-  "pathogenic bacteria and fungi", but no cited source measures a bacterial outcome for
+  [source: file:human/CLEC7A/CLEC7A-uniprot.txt "pathogenic bacteria and fungi"], but no cited source measures a bacterial outcome for
   this receptor, and a UniProt phrase is not an assay.
 - `GO:2001200 positive regulation of dendritic cell differentiation` as a replacement for
   the `GO:1903431` row. GO has no "dendritic cell maturation" term (ontology search run

@@ -17,14 +17,15 @@ Two identity traps, both of which bear on how the annotations should be read.
 **One entry, two genes.** O15263 carries `GN Name=DEFB4A; ... and GN Name=DEFB4B`, i.e.
 HGNC:2767 and HGNC:30193, whose products are identical. No annotation in GOA can be
 attributed to one locus rather than the other, and the deep-research file makes the same
-point: "O15263 covers both DEFB4A (HGNC:2767) and DEFB4B (HGNC:30193) [10]. Most studies
-cannot tell which gene produced the peptide." This is recorded as a knowledge gap rather
+point
+[source: file:human/DEFB4A/DEFB4A-deep-research-claude-code.md "O15263 covers both DEFB4A (HGNC:2767) and DEFB4B (HGNC:30193) [10]. Most studies cannot tell which gene produced the peptide."].
+This is recorded as a knowledge gap rather
 than as a defect, since it is a fact about the genome and not about the record.
 
 **Mouse beta-defensin names are not orthologue names.** PMID:20068036 calls mouse
-Defb4 "its functional orthologue hBD2"; PMID:21115716 calls mouse Defb3 "a murine ortholog
-of hBD-2" [PMID:21115716 "In vivo experiments showed that the loss of murine β-defensin 3
-(mBD-3), a murine ortholog of hBD-2, enhanced corneal susceptibility to P. aeruginosa."].
+Defb4 [source: PMID:20068036 "its functional orthologue hBD2"]; PMID:21115716 calls mouse
+Defb3 a murine ortholog of hBD-2
+[source: PMID:21115716 "In vivo experiments showed that the loss of murine β-defensin 3 (mBD-3), a murine ortholog of hBD-2, enhanced corneal susceptibility to P. aeruginosa."].
 Both are defensible, because the PANTHER 19 tree records **no one-to-one orthologue of
 DEFB4A anywhere in PTHR20515** — `one_to_one_orthologs: 0` on every IBA row. The
 beta-defensin cluster at 8p23.1 is copy-number variable and has expanded independently in
@@ -38,24 +39,19 @@ Relevant because it is the standing hazard for IBA propagation in this family.
 Discovered twice over against Gram-negative organisms: as a skin peptide antibiotic
 [PMID:9202117, title only — PubMed holds no abstract for this one-page Nature Letter], and
 as the major bactericidal compound in the supernatant of Pseudomonas-stimulated A549 cells
-[PMID:10837369 "we purified antimicrobial activity from supernatants of the A549 lung
-epithelial cell line, previously stimulated with PA bacteria, by subsequent high
-performance liquid chromatography" and "NH(2)-terminal sequencing of a major bactericidal
-compound revealed it to be identical with human beta-defensin-2 (hBD-2)."].
+[source: PMID:10837369 "we purified antimicrobial activity from supernatants of the A549 lung epithelial cell line, previously stimulated with PA bacteria, by subsequent high performance liquid chromatography"]
+and
+[source: PMID:10837369 "NH(2)-terminal sequencing of a major bactericidal compound revealed it to be identical with human beta-defensin-2 (hBD-2)."].
 
 Spectrum, per UniProt's curated FUNCTION with ECO:0000269 from five publications:
-"Exhibits antimicrobial activity against Gram-negative bacteria and Gram-positive bacteria,
-with highest activity against Gram-negative bacteria"; "Antimicrobial activity against
-P.aeruginosa seems to be salt-sensitive and is reduced with high salt concentrations
-greater than 25 mM"; "Also exhibits antimicrobial activity against the yeast C.albicans".
-Bals et al. add the cooperativity [PMID:9727055 "The fully processed peptide has broad
-antibacterial activity against many organisms, which is salt sensitive and synergistic with
-lysozyme and lactoferrin."].
+[source: file:human/DEFB4A/DEFB4A-uniprot.txt "Exhibits antimicrobial activity against Gram-negative bacteria and Gram-positive bacteria, with highest activity against Gram-negative bacteria"];
+[source: file:human/DEFB4A/DEFB4A-uniprot.txt "Antimicrobial activity against P.aeruginosa seems to be salt-sensitive and is reduced with high salt concentrations greater than 25 mM"];
+[source: file:human/DEFB4A/DEFB4A-uniprot.txt "Also exhibits antimicrobial activity against the yeast C.albicans"].
+Bals et al. add the cooperativity [source: PMID:9727055 "The fully processed peptide has broad antibacterial activity against many organisms, which is salt sensitive and synergistic with lysozyme and lactoferrin."].
 
 Mechanism against *Candida albicans* is the best-resolved thing the peptide does
 [PMID:30050988]: binding to PIP2-containing but not PC-only liposomes, lysis of the former
-("HBD-2 readily lysed PIP2-enriched unilamellar liposomes but had no effect on PC-only
-liposomes, as measured by calcein release assays (Fig. 1E)"), a 1.85 Å co-crystal with two
+[source: PMID:30050988 "HBD-2 readily lysed PIP2-enriched unilamellar liposomes but had no effect on PC-only liposomes, as measured by calcein release assays (Fig. 1E)"], a 1.85 Å co-crystal with two
 distinct PIP2 sites, and a six-mutant series that moves lipid binding, liposome lysis and
 antifungal IC50 together. Residue mapping between the paper's mature numbering and
 UniProt's precursor numbering: K10→K33, R22→R45, R23→R46, Y24→Y47, K25→K48, K36→K59
@@ -64,16 +60,15 @@ The deep-research file gets all six mappings right.
 
 Two caveats the authors raise themselves, both recorded on the rows:
 - PIP2 binding is **necessary but not sufficient**. K36A (K59) keeps PIP2 binding and
-  liposome lysis and yet "had no effect on fungal growth up to 10 μM".
-- Fungal PIP2 is on the inner leaflet ["In contrast to artificial liposomes, yeast cell
-  membranes only present PIP2 on the inside of their plasma membrane."], so an unexplained
+  liposome lysis and yet
+  [source: PMID:30050988 "had no effect on fungal growth up to 10 μM"].
+- Fungal PIP2 is on the inner leaflet
+  [source: PMID:30050988 "In contrast to artificial liposomes, yeast cell membranes only present PIP2 on the inside of their plasma membrane."], so an unexplained
   step gets the peptide across the wall and outer leaflet.
 
 Against **bacteria** the mechanism is unresolved, and PIP2 cannot be transferred because it
 is a eukaryotic lipid. The octamer structure argues for charge-based disruption rather than
-pores [PMID:10906336 "The structural and electrostatic properties of the hBD2 octamer
-support an electrostatic charge-based mechanism of membrane permeabilization by
-beta-defensins, rather than a mechanism based on formation of bilayer-spanning pores."],
+pores [source: PMID:10906336 "The structural and electrostatic properties of the hBD2 octamer support an electrostatic charge-based mechanism of membrane permeabilization by beta-defensins, rather than a mechanism based on formation of bilayer-spanning pores."],
 which is why `GO:0140911 pore-forming activity` was considered and not proposed.
 
 ### 2b. Chemoattraction
@@ -82,17 +77,17 @@ A separate activity on host cells with a separate partner class. Yang et al. rep
 chemotaxis of immature dendritic cells and memory T cells, selectivity for CCR6
 transfectants, pertussis-toxin sensitivity, anti-CCR6 blockade and competitive displacement
 of iodinated LARC/CCL20 [PMID:10521347]. Roehrl et al. then measured binding directly with
-an hBD2:IgG1 fusion [PMID:20068036 "Furthermore, these beta-defensin fusion proteins showed
-specific binding to CCR6-expressing cells as revealed by flow cytometry."], with CCL20
+an hBD2:IgG1 fusion [source: PMID:20068036 "Furthermore, these beta-defensin fusion proteins showed specific binding to CCR6-expressing cells as revealed by flow cytometry."], with CCL20
 competition and reciprocal chemotactic desensitisation, plus CCR6-**independent** chemotaxis
-of human PBMC. The same group then identified CCR2 [PMID:20483750 "hBD2:Ig, hBD3:Ig,
-mBD4:Ig, and mBD14:Ig bound to human CCR2-expressing HEK293 cells independently of species
-specificity (Fig. 2A)." and "Peritoneal exudate cells from CCR2-deficient mice failed to
-migrate toward these fusion proteins."].
+of human PBMC. The same group then identified CCR2
+[source: PMID:20483750 "hBD2:Ig, hBD3:Ig, mBD4:Ig, and mBD14:Ig bound to human CCR2-expressing HEK293 cells independently of species specificity (Fig. 2A)."]
+and
+[source: PMID:20483750 "Peritoneal exudate cells from CCR2-deficient mice failed to migrate toward these fusion proteins."].
 
-Against this, Soruri et al. [PMID:17705135 "In support of our findings, however, RBL-2H3 as
-well as 300.19 cells stably expressing CCR6 proved to be unresponsive to HBD-2 and -3." and
-"However, CCR6 is not a functional receptor for beta-defensins."]. The reading taken: the
+Against this, Soruri et al.
+[source: PMID:17705135 "In support of our findings, however, RBL-2H3 as well as 300.19 cells stably expressing CCR6 proved to be unresponsive to HBD-2 and -3."]
+and
+[source: PMID:17705135 "However, CCR6 is not a functional receptor for beta-defensins."]. The reading taken: the
 binding is established in three independent formats, the functional weight of CCR6 for the
 **native** peptide is not; Soruri's own positive results (macrophages, mast cells, Galpha-i,
 homologous desensitisation among hBD-1 to -4) support chemoattraction and point at a shared
@@ -102,11 +97,8 @@ sharpest open question on this gene and is written up as a knowledge gap and a s
 experiment.
 
 Reactome records both receptor interactions as named events
-[Reactome:R-HSA-1471338 "The chemotactic activity of beta-defensins 1, 4A and 103 (hBD1-3)
-for immune and inflammatory cells such as memory T cells and immature dendritic cells is
-mediated through binding to the chemokine receptor CCR6."] and
-[Reactome:R-HSA-1973968 "human beta-defensin (hBD)4A and 103 interact with CCR2, a chemokine
-receptor expressed on monocytes, macrophages, and neutrophils."].
+[source: Reactome:R-HSA-1471338 "The chemotactic activity of beta-defensins 1, 4A and 103 (hBD1-3) for immune and inflammatory cells such as memory T cells and immature dendritic cells is mediated through binding to the chemokine receptor CCR6."] and
+[source: Reactome:R-HSA-1973968 "human beta-defensin (hBD)4A and 103 interact with CCR2, a chemokine receptor expressed on monocytes, macrophages, and neutrophils."].
 
 ## 3. The altitude question, row by row
 
@@ -175,16 +167,15 @@ against the UniProt REST API, not from memory.
 
 **The mouse-paralog finding.** The seed for both chemotaxis rows is MGI:2675345 = mouse
 Defb14 (Q7TNV9), in subfamily `PTHR20515:SF0` (BETA-DEFENSIN 103) — the counterpart of human
-hBD-**3**, not hBD-2 — joining DEFB4A only at PTN001838861, "a duplication node after Theria
-before Eutheria, at tree distance 2.564; 42% identity"
-[file:human/DEFB4A/DEFB4A-phylo.yaml, `GO:0042056` summary]. So chemoattractant activity is
+hBD-**3**, not hBD-2 — joining DEFB4A only at PTN001838861
+[source: file:human/DEFB4A/DEFB4A-phylo.yaml "a duplication node after Theria before Eutheria, at tree distance 2.564; 42% identity"]
+(from the `GO:0042056` summary). So chemoattractant activity is
 asserted of all 128 leaves of the family on one mouse measurement, from outside the clade
 the target sits in. No row was overruled on this: DEFB4A has direct human evidence for
 chemoattraction, and a short seed list is not weak support by itself. But the *breadth* of
 the placement is a real question and is filed as one for PAINT. The deep-research file
 reaches the same reading independently
-[file:...deep-research... "**Chemoattractant activity** rests on a single paralogous mouse
-seed (MGI:2675345) [11]."].
+[source: file:human/DEFB4A/DEFB4A-deep-research-claude-code.md "**Chemoattractant activity** rests on a single paralogous mouse seed (MGI:2675345) [11]."].
 
 ## 5. Localisation — transit versus residence
 
@@ -196,8 +187,8 @@ GOA row claims.
 
 Three `GO:0005796 Golgi lumen` rows (one ARBA IEA, two Reactome TAS) are all
 MARK_AS_OVER_ANNOTATED. No assay places endogenous hBD-2 in the Golgi of a cell that makes it;
-UniProt curates only `Secreted`; the deep-research file agrees ["Golgi lumen | Reactome
-statement and electronic annotation only | Secretory transit, not a site of function"]. For
+UniProt curates only `Secreted`; the deep-research file agrees
+[source: file:human/DEFB4A/DEFB4A-deep-research-claude-code.md "Golgi lumen | Reactome statement and electronic annotation only | Secretory transit, not a site of function"]. For
 R-HSA-1471322 the Golgi lumen is literally the *input* compartment of a secretion reaction,
 which is transit by definition.
 
@@ -205,8 +196,7 @@ which is transit by definition.
 cleaved in the golgi by undefined proteases which remove the signal peptide (Yang et al.
 2004, Pazgier et al. 2006)." Signal peptides are removed co-translationally by signal
 peptidase at the ER translocon — which is what Reactome's own downstream event says
-[Reactome:R-HSA-1471322 "The signal sequence is cleaved off by a signal peptidase in the
-endoplasmic reticulum (Ganz 2003)."] and what UniProt's `SIGNAL 1..23` means. The two
+[source: Reactome:R-HSA-1471322 "The signal sequence is cleaved off by a signal peptidase in the endoplasmic reticulum (Ganz 2003)."] and what UniProt's `SIGNAL 1..23` means. The two
 Reactome events contradict each other, and the contradiction is what gives DEFB4A a Golgi
 lumen CC annotation. Recorded as `WRONG_STATEMENT` / `CHECK` / PROBABLE — probable rather
 than confirmed because the Golgi step may be right for the alpha-defensin propiece, which
@@ -313,10 +303,12 @@ it was found to be wrong.** Three citation-hygiene defects are recorded in its
 `reference_review` rather than as `source_defects`, because they are not false statements
 about the gene:
 1. Reference 15 (hBD-3 killing *S. aureus* 4–8× more efficiently than hBD-2) is given with
-   neither authors nor title — "Article comparing HBD3 and HBD2 killing; authors and title
-   not shown in the search result" — and could not be identified. Quoted in this review only
+   neither authors nor title
+   [source: file:human/DEFB4A/DEFB4A-deep-research-claude-code.md "Article comparing HBD3 and HBD2 killing; authors and title not shown in the search result"]
+   — and could not be identified. Quoted in this review only
    as the provider's own summary, never as a literature claim.
-2. Reference 25 is likewise marked "Exact citation not confirmed from the search result."
+2. Reference 25 is likewise marked
+   [source: file:human/DEFB4A/DEFB4A-deep-research-claude-code.md "Exact citation not confirmed from the search result."]
 3. The numbered URL list under "Citations" is **offset by one** against the "References"
    list from item 11 onward (References 11 is the PANTHER extract, Citations 11 is the RCSB
    page for 1FD3), so following a citation number into that list reaches the wrong source.
