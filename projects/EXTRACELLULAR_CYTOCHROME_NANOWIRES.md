@@ -238,7 +238,10 @@ what the sequence screen yields as its hardest false positive, so a spacing filt
 would add nothing precisely where precision is needed.
 
 **The feature that does separate them is continuity through the subunit interface**, and
-the papers named it all along — hemes "coordinated by histidines in adjacent subunits".
+the papers named it all along:
+
+[source: PMID:35798889 "coordinated by histidines in adjacent subunits"]
+
 Measured as the closest inter-subunit Fe–Fe over the intra-subunit spacing, all three
 multi-subunit filament depositions sit at **1.00×**: the chain does not notice the
 interface. Every non-filament is ≥1.10×, and not one chain of any of them is continuous
