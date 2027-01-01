@@ -55,3 +55,8 @@ Subcell/InterPro and IDA (both primaries) and HTP mito-proteome all agree.
 No informative catalytic/binding MF is supportable (only bare protein binding), so MF
 is omitted per instructions. Core function = directly_involved_in GO:0033617, located_in
 GO:0005743.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (COX16) AND (human OR humans), All Fields: 15 hits. The gene-specific human papers are PMID:29355485 and PMID:29381136 (COX16 is required for complex IV assembly and interacts with COX2, SCO1, SCO2 and COA6) and PMID:33169484 (a pathogenic variant). The Affinage record for this gene is cached beside this file as the literature narrative.
+- Those papers identify what COX16 is needed for and what it binds, but no paper measures a molecular activity for it: it is a non-catalytic assembly factor, and its binding to COX2 is protein binding, which identifies no function. The MF ND row stays ACCEPT, now with nd_case TRUE_GAP and an MF_DARK knowledge gap. The assembly process and the inner-membrane location are carried by the review's other rows.

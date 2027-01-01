@@ -295,3 +295,8 @@ true of the human gene product. No `core_functions` are asserted — inventing o
 the "no core functions" warning would be precisely the over-annotation this review exists to
 avoid. The substantive findings are carried by `knowledge_gaps`, `suggested_questions` and
 `suggested_experiments`.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (ADAM5) AND (human OR humans), All Fields: 17 hits; the human-specific ones are copy-number and cancer-association studies, and PMID:41263505 is the mouse knockout, which states that ADAM5 is a pseudogene in humans.
+- No paper identifies a molecular function, cellular component or biological process of a human ADAM5 product; the locus is a unitary pseudogene. The three ND rows stay ACCEPT, now with nd_case EXISTENCE, matching the WHOLLY_DARK knowledge gap (projects/NO_DATA.md, N3).

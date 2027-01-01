@@ -45,3 +45,8 @@ MycoBrowser notes that Rv0898c is "highly similar to CAC01589.1|AL391041 hypothe
 3. PMID:28096490 - DeJesus et al. 2017. "Comprehensive Essentiality Analysis of the Mycobacterium tuberculosis Genome via Saturating Transposon Mutagenesis." mBio. Essentiality analysis.
 4. PMID:21905117 - Marassi 2011. "Mycobacterium tuberculosis Rv0899 defines a family of membrane proteins widespread in nitrogen-fixing bacteria." Proteins. Describes the Rv0899 operon context.
 5. PMID:11929527 - Betts et al. 2002. "Evaluation of a nutrient starvation model of Mycobacterium tuberculosis persistence by gene and protein expression profiling." Mol Microbiol. Starvation response transcriptomics.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (Rv0898c), All Fields: 0 hits.
+- No paper identifies a molecular function. The proposed (NEW) ND row is withdrawn: projects/NO_DATA.md allows no NEW ND, because an ND is the contributing group's own statement about its search, and GOA carries no ND row for this gene. The unknown is recorded as an MF_DARK knowledge gap instead.

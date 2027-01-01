@@ -12,3 +12,8 @@
 - The description now carries the NY-BR-1.1 alias and the serological-screening origin.
 - The ND reasons are now aspect-specific and no longer say the literature is only methylation studies.
 - Non-transfer from ANKRD30A is recorded: ANKRD30B is in PTHR24147:SF52, ANKRD30A in SF63, and neither has an annotated PAINT node.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (ANKRD30B), All Fields: 5 hits, all methylation, expression or cohort studies naming no activity, location or process. The Affinage record for this gene is cached beside this file as the literature narrative.
+- Nothing has changed since the review: the three ND rows stay ACCEPT, now with nd_case TRUE_GAP, matching the WHOLLY_DARK knowledge gap.
