@@ -9,3 +9,5 @@
   nuclear receptor activity MARK_AS_OVER_ANNOTATED. Splicing row MARK_AS_OVER_ANNOTATED (FOX-1 does the splicing).
 - Phylo: PTHR24082 SF502 (fetch PANTHER assignment PTHR45805 differs; phylo tree is PTHR24082), 8 IBA rows.
 - Module: XSE annoton in nematode_sex_determination part 1 (PR #8406).
+- GO:0042464 reconciliation (claude-review): both rows KEEP_AS_NON_CORE (fox-1 standard), removed from
+  core_functions; downstream activator claim now quoted verbatim from PMID:23666922 full text.
