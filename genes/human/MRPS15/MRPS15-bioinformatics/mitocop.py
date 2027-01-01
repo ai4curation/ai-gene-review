@@ -35,9 +35,7 @@ def main():
                 print(
                     sheet.title,
                     f"row {i}",
-                    "MRPS15",
-                    f"group {row[0]}",
-                    row[1],
+                    *row[:4],  # Original columns A–D: group ID, accession, gene, MitoCoP flag.
                     sep="\t",
                 )
 
