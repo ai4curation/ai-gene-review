@@ -58,7 +58,13 @@ def main():
     for r in sorted(records, key=lambda row: row["primaryAccession"]):
         acc = r["primaryAccession"]
         seq = r["sequence"]["value"]
-        family = next(x["id"] for x in r["uniProtKBCrossReferences"] if x["id"] in COMPARATORS)
+        matched_families = {
+            xref["id"] for xref in r.get("uniProtKBCrossReferences", [])
+            if xref["database"] == "PANTHER" and xref["id"] in COMPARATORS
+        }
+        if len(matched_families) != 1:
+            raise ValueError(f"Expected one PANTHER comparator family for {acc}, found {sorted(matched_families)}")
+        family = matched_families.pop()
         tree = release.tree(family)
         if tree is None:
             raise ValueError(f"Missing tree for {family}")
@@ -68,7 +74,10 @@ def main():
         else:
             # These two families each have exactly one tick reference leaf. Compare its
             # entire sequence to the same-length N-terminal region of the current record.
-            node, = [n for n in tree.nodes if tree.nodes[n].long_id.startswith("IXOSC|")]
+            tick_leaves = [n for n in tree.nodes if tree.nodes[n].long_id.startswith("IXOSC|")]
+            if len(tick_leaves) != 1:
+                raise ValueError(f"Expected one Ixodes leaf in {family} for {acc}, found {len(tick_leaves)}")
+            node = tick_leaves[0]
             ref = release.sequences(family)[tree.nodes[node].long_id]
             if len(ref) > len(seq):
                 raise ValueError(f"Longer reference for {acc}; recheck coverage")
