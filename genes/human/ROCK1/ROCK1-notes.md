@@ -45,3 +45,15 @@ GO:0035556 intracellular signal transduction directly entails GO:0007165 by is_a
 Both generic signaling rows are therefore TOO_GENERAL. The Maekawa paper already
 has a separate accepted GO:0030036 row for the actin output.
 [source: PMID:10436159 "These results indicate that phosphorylation of LIM-kinase by ROCK and consequently increased phosphorylation of cofilin by LIM-kinase contribute to Rho-induced reorganization of the actin cytoskeleton."]
+
+## Angiotensin II and cardiac fibroblasts
+
+Shimizu et al. used the amino-terminal domain of human ROCK1 in the fibroblast gain-of-function experiment. The paired conditional deletion targeted mouse Rock2. The transgene increased hypertrophy and interstitial collagen deposition during angiotensin II infusion. The p38 and ERK measurements in Supplemental Figure 4 came from heart tissue. These comparisons establish what increased fibroblast ROCK activity can drive. The endogenous isoforms can be distinguished for some readouts. In neonatal rat cardiac fibroblasts, depletion of either isoform reduced TGF-β1-induced α-SMA expression.
+[source: PMID:28679962 "The caROCK construct containing the amino-terminal kinase domain of human ROCK1 under the control of ubiquitin-C (UbiC) promoter, which was deactivated by loxP-Stop-loxP cassettes, was inserted into the murine ubiquitous Rosa-26 locus (47)."]
+[source: PMID:28679962 "Overexpression of the ROCK1 kinase domain would be expected to activate downstream effects of both ROCK1 and ROCK2, thus termed caROCK."]
+[source: PMID:28679962 "Furthermore, increase in heart weight, cardiomyocyte hypertrophy, and interstitial fibrosis were greater in caROCKPostn–/– compared with caROCKflox/flox mice following Ang II infusion (Figure 3, A–G)."]
+[source: PMID:28679962 "To confirm the role of ROCKs in CFs, we also examined rat neonatal cardiac fibroblasts (RNCFs) treated with Y27632 and those transfected with ROCK1 or ROCK2 siRNA, showing efficient knockdown of ROCK1 or ROCK2 (Supplemental Figure 5, A–C, and Figure 8, G–I)."]
+[source: PMID:28679962 "Transfection with either ROCK1 or ROCK2 siRNA also markedly reduced TGF-β1–induced increase in α-SMA expression in RNCFs, similar to those treated with Y27632 (Figure 8, C, F, K, and N)."]
+
+Rikitake et al. supplied an independent test of native Rock1 dosage. Reducing Rock1 attenuated perivascular fibrosis while preserving the hypertrophic response. The histology in the two studies documents collagen accumulation. Neither study establishes that the measured area represents connective tissue replacing lost myocardium. Among the expression extensions, p38 activation and caspase-3 cleavage are distinct from changes in MAPK14 or CASP3 expression.
+[source: PMID:16260635 "In contrast, perivascular fibrosis in hearts was increased to a lesser extent in ROCK1(+/-) mice compared with WT littermates."]
