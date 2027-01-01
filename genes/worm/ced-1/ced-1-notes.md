@@ -24,3 +24,52 @@ Provider deep research was not run: Falcon returned 402 and the OpenAI key was i
 Round 6 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-10): the two GO:1902742 MODIFY replacements and the four GOA GO:1904747 rows (previously KEEP_AS_NON_CORE, now MODIFY) now use GO:0043065 positive regulation of apoptotic process instead of the precomposed GO:1904747 positive regulation of apoptotic process involved in development, with `decomposed_into.context_dropped`. The sign correction (the gene promotes death from the engulfing cell rather than taking part in the dying cell's program) is unchanged; only the developmental context is dropped. Earlier mentions of GO:1904747 above are superseded.
 
 Round 7 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-18) supersedes the round-6 paragraph above: a MODIFY's replacement must be a claim the review would accept, and this gene's pro-death role is non-core. The four GOA GO:1904747 rows are KEEP_AS_NON_CORE again, and the two GO:1902742 rows are MARK_AS_OVER_ANNOTATED, with no replacement. The sign correction (regulation from the engulfing cell, not participation) is unchanged.
+
+## Re-check of the rejected annotations (2027-01-01)
+
+Second pass over the MARK_AS_OVER_ANNOTATED rows, under the participation-test
+ruling that postdates the first pass. Three rows changed; the spindle,
+left/right and distal-tip-cell rows were re-read and stand, because the source
+paper's own conclusion is that the CED-1/6/7 branch plays at most a minor role
+in those processes.
+
+**GO:0016192 vesicle-mediated transport (index 17): the original verdict rested
+on a false ontology claim.** It read "correct but uninformative parent of
+receptor-mediated engulfment. Engulfment of apoptotic cell is already
+annotated." Engulfment of apoptotic cell (GO:0043652) is *not* a descendant of
+vesicle-mediated transport: it is_a phagocytosis, engulfment (GO:0006911),
+which is part_of phagocytosis and is_a plasma membrane invagination
+(GO:0099024). The only path to GO:0016192 is an `overlaps` relation, checked in
+the GO snapshot with the entailed-edge closure. So the term is not entailed by
+anything this review asserts, which also rules out TOO_GENERAL. It is a
+separate claim, and it holds: CED-1 organises vesicle delivery to the
+phagocytic cup
+[source: PMID:16740477 "block the recruitment of intracellular vesicles to pseudopods and phagosomes"].
+Now KEEP_AS_NON_CORE.
+
+**GO:0034620 cellular response to unfolded protein (index 23): regulation, not
+response.** The full text is cached and is explicit that CED-1 acts on the
+*expression* of the pqn/abu genes
+[source: PMID:18606143 "The results shown in Figure 2 confirm that CED-1 is required for the proper expression of pqn/abu genes"].
+CED-1 does none of the work of responding to unfolded protein, so under the
+participation test this is a regulation row. GO has no "positive regulation of
+cellular response to unfolded protein"; the row now points at GO:1905898
+positive regulation of response to endoplasmic reticulum stress as the nearest
+fit, with the gap raised as a question. Two caveats kept in view: the response
+is noncanonical
+[source: PMID:18606143 "the abu genes are believed to encode UPR proteins, either functioning in a pathway parallel to the canonical UPR"],
+and the immune role is separable from engulfment
+[source: PMID:18606143 "suggesting that the engulfment function of CED-1 is independent of the immune function"],
+so the row does not restate the engulfment annotations.
+
+**GO:0045184 establishment of protein localization (index 33): verdict stands,
+reason rebuilt.** It had argued two incompatible things at once - that the role
+is not participation, and that the term is too generic. The second is not
+available (nothing this review asserts entails the term). The first is
+unresolved: DYN-1 accumulation depends on ced-1
+[source: PMID:16740477 "accumulates to the surface of pseudopods in a manner dependent on ced-1, ced-6,"],
+but the same dependence extends to ced-7, which acts in the dying cell, and the
+paper's model puts DYN-1 downstream as the mediator of CED-1 signalling.
+Whether CED-1 docks DYN-1 directly is a full-text question and is now filed as
+one. GO has no "protein localization to phagocytic cup"; GO:1905161 names the
+phagocytic vesicle, which the pseudopod has not yet become.

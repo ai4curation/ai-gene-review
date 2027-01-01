@@ -63,3 +63,41 @@ Round 7 of projects/INVOLVED_IN_PRECOMPOSITION.md (2026-11-18) supersedes the ro
   action already on the two rows of this term from the CED-8 paper (PMID:24225442). The three rows make one claim,
   so their actions must agree. This paper still shows only a clearance defect [source: PMID:22801495 "These apoptotic features were present in ced-5 floaters"]; the claim is not without basis because engulfment genes promote the
   death from the engulfing cell [source: PMID:11449278 "mutations in engulfment genes alone allow the survival and differentiation of some cells that would normally die"].
+
+## Re-check of the rejected annotations (2027-01-01)
+
+Second pass over the rejected rows. All verdicts stand: the four bare
+protein-binding removals follow the project policy, the myoblast-fusion IBA
+removal already carries its tree evidence and answers the adverse reading (one
+seed shares ced-5's own branch below the node), and the spindle and left/right
+rows rest on the source paper's own statement that the ced genes other than
+ced-10 showed no strong defect. What changed is the reasoning on the
+GO:1902742 rows.
+
+**Those reasons promised a claim the review never made.** Each said positive
+regulation of the death "is supported instead", citing Reddien 2001 and
+Hoeppner 2001 - but ced-5 carries no such row, so the reader was sent to an
+annotation that does not exist.
+
+**Why it does not exist, measured rather than assumed.** GO:1904747 positive
+regulation of apoptotic process involved in development sits on ced-1 (4 rows),
+ced-6 (2) and ced-7 (3), and on none of ced-2, ced-5 or ced-12. That is exactly
+the boundary between the two engulfment pathways, which reads as a deliberate
+distinction - and is not one. All nine rows cite a single reference,
+PMID:23505386, which mentions ced-1 26 times and ced-5 once: the split is that
+paper's scope. Reddien 2001 and Hoeppner 2001, which would support the claim
+for every engulfment gene, back no annotation at all on ced-1 or ced-5 in GOA.
+
+**Why a NEW row was still not added.** Reddien's abstract names ced-5 only in
+the enumeration of engulfment genes
+[source: PMID:11449278 "requires the genes ced-1, ced-2, ced-5, ced-6, ced-7, ced-10 and ced-12"],
+and reports the killing effect for engulfment genes as a class
+[source: PMID:11449278 "alone allow the survival and differentiation of some cells that would normally"],
+with the cell-autonomy experiment done on ced-1
+[source: PMID:11449278 "Engulfment genes probably act in engulfing cells to promote death"].
+Whether ced-5 alleles were individually assayed for the killing defect is a
+full-text question. Asserting the term from an abstract-level generalisation
+would be exactly the kind of manufactured annotation the NEW bar exists to
+prevent, so it is recorded as a suggested question instead. This is a curation
+gap, not a knowledge gap: two classic papers are unannotated, which a curator
+could close by reading them.
