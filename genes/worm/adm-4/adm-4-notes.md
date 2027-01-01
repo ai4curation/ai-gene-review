@@ -11,3 +11,5 @@ Core call: ADAM17/TACE-family metalloendopeptidase at the plasma membrane that, 
 Boundary/deferrals: reviewed family members on main (lag-1, lag-2, apx-1, sel-8/lag-3,
 sel-12, sup-17, lin-12, glp-1) were not re-curated; peripheral DSL ligands
 (arg-1, dsl-1..dsl-7) are module annotons without individual reviews in this batch.
+
+Claude-review fix (PR #11561): GO:0006508/GO:0008237 reworded so each row's own evidence supports the term; core metalloendopeptidase regrounded on TACE orthology plus the Peptidase_M12B domain line; NEW GO:0007220 gains the sup-17 comparator check.
