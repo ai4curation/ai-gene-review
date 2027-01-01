@@ -7,15 +7,15 @@ Journal of the GO annotation review of all 175 GOA rows.
 Synaptotagmin-1 is a single-pass synaptic vesicle membrane protein: a short glycosylated
 lumenal N-terminus, one transmembrane helix, a charged juxtamembrane linker and two
 cytoplasmic C2 domains. UniProt records the topology and the vesicle membrane location
-[file:human/SYT1/SYT1-uniprot.txt "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane"],
+[source: file:human/SYT1/SYT1-uniprot.txt "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane"],
 and the human cloning paper establishes both the abundance on vesicles and the
 phosphatidylserine binding of the human cytoplasmic domain
-[PMID:1840599 "The cytoplasmic domains of human and Drosophila synaptotagmins produced as recombinant proteins in Escherichia coli specifically bound phosphatidylserine similar to rat synaptotagmin."].
+[source: PMID:1840599 "The cytoplasmic domains of human and Drosophila synaptotagmins produced as recombinant proteins in Escherichia coli specifically bound phosphatidylserine similar to rat synaptotagmin."].
 
 The function is Ca2+ sensing coupled to membrane and SNARE binding, not catalysis or
-transport [PMID:27191789 "Synaptotagmin I (Syt I) is a vesicle-localized integral membrane protein that senses the calcium ion (Ca(2+)) influx to trigger fast synchronous release of neurotransmitter."].
+transport [source: PMID:27191789 "Synaptotagmin I (Syt I) is a vesicle-localized integral membrane protein that senses the calcium ion (Ca(2+)) influx to trigger fast synchronous release of neurotransmitter."].
 Both C2 domains form Ca2+/phospholipid complexes and Ca2+ drives C2-SNARE binding
-[PMID:12526776 "Ca(2+) induces binding of the synaptotagmin C(2) domains to SNARE proteins"].
+[source: PMID:12526776 "Ca(2+) induces binding of the synaptotagmin C(2) domains to SNARE proteins"].
 
 ## Core functions settled on
 
@@ -27,7 +27,7 @@ Both C2 domains form Ca2+/phospholipid complexes and Ca2+ drives C2-SNARE bindin
 
 The selectivity of the knockout for the fast phase is what makes this a sensor claim
 rather than a required-cofactor claim
-[PMID:12526776 "in synaptotagmin 1 knockout mice, the fast component of both Ca(2+)- and Sr(2+)-induced release is selectively impaired"].
+[source: PMID:12526776 "in synaptotagmin 1 knockout mice, the fast component of both Ca(2+)- and Sr(2+)-induced release is selectively impaired"].
 
 ## Judgement calls
 
@@ -40,18 +40,18 @@ rather than a required-cofactor claim
 - **Fusion-execution terms modified to the activation term.** SYT1 does not perform
   fusion; the SNAREs do. `GO:0006906`, `GO:0031629`, `GO:0016192`, `GO:2000300` and
   `GO:0150037` were all modified to `GO:0099502`, which the gene already carries. Reactome
-  states the role the same way [Reactome:R-HSA-210430 "Ca2+ influx initiates a cascade of events in which the Ca2+ sensing protein, synaptotagmin-1 (sty-1) is central."].
+  states the role the same way [source: Reactome:R-HSA-210430 "Ca2+ influx initiates a cascade of events in which the Ca2+ sensing protein, synaptotagmin-1 (sty-1) is central."].
 - **`GO:0061588` calcium activated phospholipid scrambling removed.** Scrambling is
   carried out by dedicated scramblases; Ca2+-dependent binding and loop penetration of
   an anionic membrane changes no leaflet composition. This row is an ortholog-based IEA
   with no human evidence. The rat SYT1 review reached the same verdict on the rodent rows.
 - **`GO:0006855` xenobiotic transmembrane transport flagged, not removed.** The receptor
   role behind it is real — the lumenal domain exposed after fusion is the botulinum B/G
-  receptor [Reactome:R-HSA-5244397 "binds ganglioside GT1b and syntagmin 1 or 2 (SYT1 or 2) on the plasma membrane of a human target cell"]
+  receptor [source: Reactome:R-HSA-5244397 "binds ganglioside GT1b and syntagmin 1 or 2 (SYT1 or 2) on the plasma membrane of a human target cell"]
   — but translocation is done by the toxin heavy chain, not by SYT1.
 - **Cytoplasm modified to synaptic vesicle membrane.** An integral membrane protein whose
   C2 domains face the cytosol is not a cytoplasmic protein, and no functional soluble
-  pool is documented [file:human/SYT1/SYT1-deep-research-claude-code.md "I found no primary evidence for a functional soluble pool."].
+  pool is documented [source: file:human/SYT1/SYT1-deep-research-claude-code.md "I found no primary evidence for a functional soluble pool."].
   The IDA row cites a DYRK1A distribution study whose cached full text does not mention
   synaptotagmin at all; recorded as MISCITED in the reference review.
 - **Postsynaptic terms flagged.** `GO:0014069`, `GO:0045211`, `GO:0099524` and
@@ -60,13 +60,13 @@ rather than a required-cofactor claim
   expected contaminant.
 - **The clamp kept as a real, separate claim.** `GO:0046929` negative regulation of
   neurotransmitter secretion is kept (non-core) because loss of SYT1 raises spontaneous
-  release [file:human/SYT1/SYT1-deep-research-claude-code.md "Loss of Syt1 increases spontaneous (miniature) release in many preparations and unmasks asynchronous release."].
+  release [source: file:human/SYT1/SYT1-deep-research-claude-code.md "Loss of Syt1 increases spontaneous (miniature) release in many preparations and unmasks asynchronous release."].
   Keeping it beside the positively-signed evoked terms is deliberate: they are different
   claims about different phases.
 - **Endocytosis kept non-core, in two senses.** SYT1 promotes the rate of retrieval
-  [file:human/SYT1/SYT1-deep-research-claude-code.md "Syt1 promotes the rate of vesicle retrieval after exocytosis."]
+  [source: file:human/SYT1/SYT1-deep-research-claude-code.md "Syt1 promotes the rate of vesicle retrieval after exocytosis."]
   and is itself cargo retrieved through stonin 2, SV2 and AP-2
-  [Reactome:R-HSA-8863463 "retrieve plasma-membrane localized synaptic vesicle proteins such as the synaptotagmin (SYT) family after synaptic vesicle release"].
+  [source: Reactome:R-HSA-8863463 "retrieve plasma-membrane localized synaptic vesicle proteins such as the synaptotagmin (SYT) family after synaptic vesicle release"].
   Only the first is participation; both are secondary to the fusion role.
 - **`GO:0050750` LDL particle receptor binding left UNDECIDED.** The cited LRP1b
   knockout paper is cached abstract-only and the abstract does not mention

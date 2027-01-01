@@ -2,22 +2,22 @@
 
 ## Identity
 
-- Active-zone RIM-binding protein 1 [PMID:33539324 "which encodes the active-zone RIM-binding protein 1 (RIMBP1)"].
-- RIM-BP family defined by binding to RIMs [PMID:10748113 "RIM-BPs bind to RIM in yeast two-hybrid and GST pull-down assays"]
-  and to calcium channel alpha1 subunits [PMID:11988172 "RBPs contain three Src homology 3 domains that bind to proline-rich motifs in alpha(1) subunits and Rab3-interacting molecules (RIMs)"].
+- Active-zone RIM-binding protein 1 [source: PMID:33539324 "which encodes the active-zone RIM-binding protein 1 (RIMBP1)"].
+- RIM-BP family defined by binding to RIMs [source: PMID:10748113 "RIM-BPs bind to RIM in yeast two-hybrid and GST pull-down assays"]
+  and to calcium channel alpha1 subunits [source: PMID:11988172 "RBPs contain three Src homology 3 domains that bind to proline-rich motifs in alpha(1) subunits and Rab3-interacting molecules (RIMs)"].
 - Core function set to structural constituent of presynaptic active zone (NEW, ISS) at the
   presynaptic active zone (NEW, ISS), matching the RIMBP2 and worm rimb-1 reviews.
 
 ## Human genetics
 
 - Dystonia variants act in both directions on release
-  [PMID:33539324 "In vitro analysis of the p.Gly1808Ser variant showed larger spike-evoked calcium transients and enhanced neurotransmission"].
+  [source: PMID:33539324 "In vitro analysis of the p.Gly1808Ser variant showed larger spike-evoked calcium transients and enhanced neurotransmission"].
   Regulation of neurotransmitter secretion (IMP) accepted.
 
 ## The TSPO / mitochondrion history
 
 - Originally PRAX-1, a yeast two-hybrid partner of TSPO
-  [PMID:9915832 "PRAX-1 is a cytoplasmic protein that also partially colocalizes with PBR in the mitochondria"].
+  [source: PMID:9915832 "PRAX-1 is a cytoplasmic protein that also partially colocalizes with PBR in the mitochondria"].
 - UniProt caution: a later rat study did not find it associated with TSPO in brain. I could
   not confirm this from the abstract of PMID:12435798 (an mRNA expression study), so I relied
   on the UniProt curated caution and did not cite that paper directly.
