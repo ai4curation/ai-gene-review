@@ -22,7 +22,7 @@ Structural abnormalities in patient-derived cardiomyocytes and the cardiac-speci
 
 The polymerase subunit has its own direct human and fly evidence. The PAINT tree places the two seeds on opposite sides of the root. SF2 diverges from the polymerase branch and lacks aligned residues across its second binding region. The family review proposes an IRD at the base of SF2. [source: PMID:34899865 "POLR2M encodes the protein that is the 13th subunit of RNA polymerase II."] [source: PMID:30190596 "Gdown1 (315–340) is defined as Pol II binding region II based on crosslinking results (Fig. 1b)."] [source: file:human/MYZAP/MYZAP-bioinformatics/RESULTS.md "Human MYZAP occupies 12 of the 60 region I columns and none of the 26 region II columns."]
 
-Descendant-inclusive QuickGO queries return intercalated-disc annotations for human DSP, JUP and PKP2 and adherens-junction annotations for CDH5, CTNNA1 and JUP. The two target terms each descend from anchoring junction. Neither entails the other. The production GO-CAM index and model sources have no MYZAP activity under P0CAP1 or HGNC:43444.
+Descendant-inclusive QuickGO queries return intercalated-disc annotations for human DSP, JUP and PKP2 and adherens-junction annotations for CDH5, CTNNA1 and JUP. Both target terms have anchoring junction as an is_a ancestor. Each identifies a different tissue location. The production GO-CAM index and model sources have no MYZAP activity under P0CAP1 or HGNC:43444.
 
 Manual literature research used the gene symbols MYZAP, Myozap and GRINL1A and distinguished each assayed construct. The requested research providers were unavailable. The main references above include the primary studies and verified source passages.
 
@@ -41,3 +41,17 @@ Figure 3c shows disrupted intercalated discs and the sarcomere measurement docum
 ## Scope of the polymerase transfer
 
 Displayed P0CAP1 and readthrough P0CAP1-11 have different C termini. The last 115 residues of human Gcom1 (P0CAP1-11 residues 436–550) are identical to POLR2M residues 254–368. This includes residues 254–298 of Gdown1 binding region I and all of region II (315–340). The HeLa S purification tested Gdown1. Binding of the combined isoform remains open, so the GO Central request asks for an isoform check. The proposed SF2 branch pruning applies to the ordinary MYZAP lineage. [source: PMID:15233991 "In a third gene model, transcription begins at exon 1 and ends at exon 23, thus conjoining two apparently discrete genes into a third combined gene."] [source: PMID:30190596 "Based on several Gdown1 deletion and binding studies (Supplementary Fig. 3f, g, h, i, j), we define Gdown1 (227–298) as Pol II binding region I."] [source: PMID:30190596 "Gdown1 (315–340) is defined as Pol II binding region II based on crosslinking results (Fig. 1b)."]
+
+## QuickGO ancestry of anchoring junction
+
+On 2027-01-01 QuickGO reported GO release 2026-12-16. For each input below, the request was `GET https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/{id}/ancestors?relations=is_a` with JSON output. The middle column reproduces the complete returned `ancestors` list, including the query term. The final column gives the edges returned by `/paths/GO:0070161?relations=is_a`, from child to parent.
+
+| Input | Returned ancestor IDs | is_a path to anchoring junction |
+| --- | --- | --- |
+| GO:0005911 cell-cell junction | GO:0005911, GO:0070161, GO:0030054, GO:0110165, GO:0005575 | GO:0005911 → GO:0070161 |
+| GO:0014704 intercalated disc | GO:0044291, GO:0005911, GO:0070161, GO:0030054, GO:0014704, GO:0110165, GO:0005575 | GO:0014704 → GO:0044291 → GO:0005911 → GO:0070161 |
+| GO:0005912 adherens junction | GO:0005912, GO:0070161, GO:0005911, GO:0030054, GO:0110165, GO:0005575 | GO:0005912 → GO:0005911 → GO:0070161 |
+
+The cardiac intercalated-disc and endothelial adherens-junction assertions each entail the imported anchoring-junction location.
+
+The core functions describe plaque organization and DYNLL1 binding. Positive regulation of HUVEC migration is supported in that endothelial assay. The mouse Rho-sensitive reporter and pressure-overload experiments support signaling in their own settings. Neither process has been established as a common mechanism underlying both core functions.
