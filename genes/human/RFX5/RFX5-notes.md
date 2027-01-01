@@ -2,20 +2,25 @@
 
 ## What this review rests on
 
-No provider deep-research report was produced for RFX5. `just deep-research-falcon human RFX5
---fallback perplexity-lite` failed because neither provider is reachable from this environment
-(the client reported `Provider 'falcon' not available. Available: openscientist, claude_code`, then
-the same for perplexity), and a subsequent `just deep-research-openscientist human RFX5` had not
-returned when the review was written. Nothing here is a substitute for that report: this file
-records which sources the review was actually built from, so the next curator knows what was and
-was not read.
+The review was written before any provider deep research arrived, from the 14 publications cached by
+`just fetch-gene-pmids`, the UniProt record, and the GOA rows. Ten of those are abstract-only,
+including the two that matter most for mechanism, PMID:10938133 and PMID:16464847, so the
+promoter-occupancy and domain-mapping detail behind several rows is unread.
 
-The review was written from the 14 publications cached by `just fetch-gene-pmids`, the UniProt
-record, and the GOA rows. Ten of those publications are abstract-only; the two that matter most for
-the gene's mechanism, PMID:10938133 and PMID:16464847, are among them, so the promoter-occupancy
-and domain-mapping detail behind several rows is unread. `just paint-losses human RFX5` reports no
-IRD or IKR on this gene's lineage, so the IBA rows are current. `just phylo human RFX5` was not run:
-it needs the PANTHER release download, and no IBA row is overruled here.
+An OpenScientist report (`RFX5-deep-research-openscientist.md`, 46 citations) landed afterwards and
+was reconciled against the finished review. Falcon and Perplexity are not reachable from this
+environment (`Provider 'falcon' not available. Available: openscientist, claude_code`), and the first
+OpenScientist run was cut off by a time limit before writing anything; the second completed. Two of
+its findings were not in the review and are now annotated, each traced to its own paper and cached
+before use: the MHC class I arm through NLRC5 (`GO:0045345`, PMID:25811463, PMID:31549732) and direct
+nucleosome binding (`GO:0031491`, PMID:40744500). Two more corroborate the proposed repressor row
+(PMID:16254146, PMID:19620312). Its chromatin-architecture section (CTCF/RAD21 loop maintenance,
+the *Pcdha* cluster, KDM4A) is left unannotated: the report itself calls those activities secondary,
+and they need reading before anything is claimed from them.
+
+`just paint-losses human RFX5` reports no IRD or IKR on this gene's lineage, so the IBA rows are
+current. `just phylo human RFX5` was not run: it needs the PANTHER release download, and no IBA row is
+overruled here.
 
 ## The gene in one paragraph
 

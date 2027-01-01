@@ -61,11 +61,16 @@ bound factors. CIITA's annoton records RFX5 in `function.targets`, the module co
 `substrates` entry in its gene review, so the same partner is stated in both places and in the
 dismech entry. TWIST1 and its partners still have no module.
 
-RFX5 has since been reviewed (39 rows: 21 ACCEPT, 10 REMOVE of bare protein binding, 4 TOO_GENERAL,
-3 MODIFY, 1 proposed repressor row), so the module validator now reports no warnings and the two
-records agree on `GO:0000981`. The review also found RFX5 acting in the opposite direction at the
-COL1A2 promoter, where it binds HDAC2 and mSin3B; no provider deep research was obtainable for it,
-which `genes/human/RFX5/RFX5-notes.md` records.
+RFX5 has since been reviewed (41 rows: 21 ACCEPT, 10 REMOVE of bare protein binding, 4 TOO_GENERAL,
+3 MODIFY, 3 proposed), so the module validator now reports no warnings and the two records agree on
+`GO:0000981`. Three findings went beyond what the module covers. RFX5 acts in the opposite direction
+at the COL1A2 promoter, where it binds HDAC2 and mSin3B. The same enhanceosome serves **MHC class
+I**, with NLRC5 in CIITA's place and depending on RFX5 for promoter occupancy, so the module's scope
+note should say that the class I arm is a sibling module rather than out of scope. And RFX5 is the one
+RFX family member shown to bind a nucleosome directly, which is a different activity from the
+sequence-specific binding the module asserts. The last two came from an OpenScientist report that
+arrived after the review was finished and was reconciled against it; each claim was traced to its own
+paper and cached before anything was annotated, as `genes/human/RFX5/RFX5-notes.md` records.
 
 ## Why the two should agree
 
@@ -128,7 +133,8 @@ The full list is `aigr_leads.tsv` in the
 
 - Done: partner rule agreed and applied to the six pilot coactivators
 - Done: module for the RFX-CIITA step at MHC class II promoters
-- Done: review RFX5 (no provider deep research was reachable; sources used are recorded in its notes)
+- Done: review RFX5, then reconcile the late OpenScientist report into it
+- Todo: decide whether the NLRC5/MHC class I arm is a sibling module or belongs in the RFX-CIITA one
 - Todo: add partners to the other 146 human coregulator core functions, starting with those dismech uses
 - Todo: name the transcription factor in the 64 module annotons that have no target, and check the two that name DNA
 - Todo: settle the TP53 and TWIST1 core functions and review SKI
