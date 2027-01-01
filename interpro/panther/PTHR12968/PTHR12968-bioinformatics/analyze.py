@@ -28,8 +28,9 @@ OUT_DIR = Path(__file__).resolve().parent
 SQLITE_PATH = Path(".cache/panther_release/PANTHER19.0.sqlite")
 SEQ_CACHE = Path(".cache/uniprot_seq")
 
-# Non-ciliated reference proteomes present in PANTHER 19.0 (land plants, Dikarya fungi,
-# amoebozoans, prokaryotes) used as a purely taxonomic negative check.
+# 25 strictly non-ciliated reference proteomes present in PANTHER 19.0 (angiosperms, Dikarya
+# fungi, amoebozoans, and prokaryotes) used as a taxonomic negative check. Selaginella (SELML)
+# is intentionally excluded from this set because it produces flagellated sperm.
 NON_CILIATED_CODES = {
     "ARATH",
     "ORYSJ",
@@ -42,7 +43,6 @@ NON_CILIATED_CODES = {
     "GOSHI",
     "BRANA",
     "AMBTC",
-    "SELML",  # Note: Selaginella has flagellated sperm; keep strictly non-ciliated below
     "YEAST",
     "SCHPO",
     "CANAL",
@@ -57,7 +57,7 @@ NON_CILIATED_CODES = {
     "MYCTU",
     "PSEAE",
     "SALTY",
-} - {"SELML"}
+}
 
 # Diagnostic HMM match columns (1-based) in the 366-column PANTHER 19.0 PTHR12968 alignment.
 DIAGNOSTIC_COLS: list[tuple[int, str, str]] = [
@@ -294,8 +294,8 @@ def main() -> None:
         "",
         "## 2. Strict Phyletic Co-Retention With Cilia/Flagella Across Eukaryotes",
         "",
-        f"- All **{len(all_orgs)}/{len(all_orgs)} species** represented in `PTHR12968` build cilia or flagella at least in one life-cycle stage, spanning Opisthokonta (animals, choanoflagellate `MONBE`, and the flagellated-zoospore chytrid fungus *Batrachochytrium dendrobatidis* `BATDJ`), Viridiplantae flagellates (*Chlamydomonas reinhardtii* `CHLRE`, *Klebsormidium nitens* `KLENI`), Stramenopiles (*Thalassiosira pseudonana* `THAPS`, *Phytophthora ramorum* `PHYRM`), Alveolata (*Paramecium tetraurelia* `PARTE`), and Excavata (*Trypanosoma brucei* `TRYB2`, *Leishmania major* `LEIMA`, *Trichomonas vaginalis* `TRIV3`).",
-        f"- **{len(non_ciliated_hits)}/{len(leaves)} leaves** occur in non-ciliated embryophytes (angiosperms such as `ARATH`, `ORYSJ`, `MAIZE`, `POPTR`), Dikarya fungi (`YEAST`, `SCHPO`, `CANAL`, `NEUCR`, `ASPFU`, `USTMA`, `CRYNJ`), Amoebozoa (`DICDI`), or prokaryotes (`non_ciliated_hits = {non_ciliated_hits}`).",
+        f"- **{len(non_ciliated_hits)}/{len(leaves)} leaves** intersect the {len(NON_CILIATED_CODES)}-proteome reference set of strictly non-ciliated PANTHER 19.0 organisms (`NON_CILIATED_CODES`: angiosperms such as `ARATH`, `ORYSJ`, `MAIZE`, `POPTR`; Dikarya fungi `YEAST`, `SCHPO`, `CANAL`, `NEUCR`, `EMENI`, `ASPFU`, `USTMA`, `CRYNJ`; Amoebozoa `DICDI`; and prokaryotes; `non_ciliated_hits = {non_ciliated_hits}`).",
+        f"- The **{len(all_orgs)} represented species** in `PTHR12968` span ciliated eukaryotic lineages across Opisthokonta (animals, choanoflagellate `MONBE`, and the flagellated-zoospore chytrid fungus *Batrachochytrium dendrobatidis* `BATDJ`), Viridiplantae flagellates (*Chlamydomonas reinhardtii* `CHLRE`, *Klebsormidium nitens* `KLENI`), Stramenopiles (*Thalassiosira pseudonana* `THAPS`, *Phytophthora ramorum* `PHYRM`), Alveolata (*Paramecium tetraurelia* `PARTE`), and Excavata (*Trypanosoma brucei* `TRYB2`, *Leishmania major* `LEIMA`, *Trichomonas vaginalis* `TRIV3`).",
         f"- **{len(tri_clade_orgs)}/{len(all_orgs)} ciliated species** simultaneously retain at least one ortholog in all three LECA clades (`PTN001770137` MKS1, `PTN000311668` B9D1, and `PTN000311629` B9D2), including chytrid fungus `BATDJ`, green algae `CHLRE` and `KLENI`, stramenopile `PHYRM`, ciliate `PARTE`, parabasalid `TRIV3`, choanoflagellate `MONBE`, nematodes `CAEEL`/`CAEBR`, insects `DROME`, and vertebrates (`HUMAN`, `MOUSE`, `DANRE`, `XENTR`).",
         "- Notably, *Trypanosoma brucei* (`TRYB2`) and *Leishmania major* (`LEIMA`) also retain three B9-family paralogs, with their extended ~501 AA MKS1-like protein (`TRYB2` `Q57YX0`, `LEIMA` `Q4QB03`) placed by PANTHER inside `PTN000311668` as `PTHR12968:SF5` (`PTN008344409`) alongside canonical `SF1` (`TRYB2` `Q388F8`) and `SF2` (`TRYB2` `Q387L3`) paralogs.",
         "",
@@ -404,7 +404,7 @@ def main() -> None:
             "   - `col 163` (`MKS1` `Trp343`, `B9D1` `Trp40`, `B9D2` `Trp33`) is conserved as an exposed concave-sheet Trp in **123/130 (94.6%)** aligned members, with lineage-specific divergence in *Drosophila* `Mks1` (`Q9VYM3`, gap), *C. elegans* `mks-1` (`A0A679L8Q5` `Ile266`), and *T. brucei* `SF5` `MKS1` (`Q57YX0` `Asn339`).",
             "   - `col 282` (`MKS1` `Arg475`, `B9D1` `Arg156`, `B9D2` `Arg146`) is conserved as Arg in **114/133 (85.7%)** and basic Arg/Lys in **126/133 (94.7%)** aligned members (`Drosophila` `B9d1` `Q9VF59` substitutes `Cys210`).",
             "2. **Subfamily-specialized heterotrimer interface determinants (`cols 177, 206, 232`)**:",
-            f"   - `col 232` (`B9D2` `Ser101` in human `Q9BPU9`, mouse `Q3UK10`, zebrafish `Q6DGZ1`, and *Drosophila* `M9MRD5`; `Thr101` in *C. elegans* `Q9N423` and *Chlamydomonas* `A8IWR1`) is conserved as small hydroxylated Ser/Thr in **{sf26_st}/{len(sf26_c232)}** aligned `SF2`/`SF6` leaves whereas `SF4` (`MKS1` `Ala422`) and `SF1` (`B9D1` `Phe110`/`Leu110`) carry non-equivalent side chains, explaining why `B9D2` `p.Ser101Arg` selectively disrupts the `B9D2`-`MKS1` interface without disrupting `B9D2`-`B9D1` binding.",
+            f"   - `col 232` (`B9D2` `Ser101` in human `Q9BPU9`, mouse `Q3UK10`, zebrafish `Q6DGZ1`, and *Drosophila* `M9MRD5`; `Thr101` in *C. elegans* `Q9N423` and *Chlamydomonas* `A8IWR1`) is conserved as small hydroxylated Ser/Thr in **{sf26_st}/{len(sf26_c232)}** aligned `SF2`/`SF6` leaves whereas `SF4` (`MKS1` `Ala422`) and `SF1` (`B9D1` `Phe110`/`Leu110`) carry non-equivalent side chains, consistent with why `B9D2` `p.Ser101Arg` selectively disrupts the `B9D2`-`MKS1` interface without disrupting `B9D2`-`B9D1` binding.",
             f"   - `col 177` (`B9D2` `Asp47` in human `Q9BPU9`, mouse `Q3UK10`, zebrafish `Q6DGZ1`, *C. elegans* `Q9N423`, and *Chlamydomonas* `A8IWR1`; `Ala47` in *Drosophila* `M9MRD5`) is acidic Asp/Glu in **{sf26_d}/{len(sf26_c177)}** aligned `SF2`/`SF6` leaves whereas `SF4` (`MKS1` `Cys358`) and `SF1` (`B9D1` `Thr54`/`Ala54`) carry non-acidic side chains, marking a subfamily-conserved secondary-structure transition site mutated (`p.Asp47Val`) in Joubert syndrome.",
             f"   - `col 206` (`B9D2` `Arg75` in human `Q9BPU9`, mouse `Q3UK10`, *C. elegans* `Q9N423`, *Drosophila* `M9MRD5`; `Lys75` in zebrafish `Q6DGZ1` and *Chlamydomonas* `A8IWR1`) is basic Arg/Lys in **{sf26_rk}/{len(sf26_c206)}** aligned `SF2`/`SF6` leaves vs hydrophobic `Val396`/`Leu310` in `SF4` and polar `Gln84` in mammalian `SF1`.",
             "",
