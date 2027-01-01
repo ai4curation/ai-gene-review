@@ -21,4 +21,4 @@
 - ectopic germ cell programmed cell death (PMID:23523076) modified to programmed cell death: the paper concerns pre-meiotic germ cell elimination in the testis, not ectopic germ cells; Dronc row treated identically.
 
 ## Deep research (falcon) additions
-- Retry produced HtrA2-deep-research-falcon.md. It agrees on serine endopeptidase activity with DIAP1 as a direct substrate ["DIAP1 is a directly demonstrated fly substrate."], cleavage between DIAP1 Ile165/Gly166, catalytic Ser266 required, and the catalytic (not IAP-antagonist) role in spermatogonial germ cell death.
+- Retry produced HtrA2-deep-research-falcon.md. It agrees on serine endopeptidase activity with DIAP1 as a direct substrate [source: file:DROME/HtrA2/HtrA2-deep-research-falcon.md "DIAP1 is a directly demonstrated fly substrate."], cleavage between DIAP1 Ile165/Gly166, catalytic Ser266 required, and the catalytic (not IAP-antagonist) role in spermatogonial germ cell death.

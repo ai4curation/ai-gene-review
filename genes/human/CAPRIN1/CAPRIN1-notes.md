@@ -135,17 +135,13 @@ The human phenotype is consistent: [source: PMID:35979925 "CAPRIN1 encodes a ubi
   `GO:0036464` are both asserted elsewhere in the review. The reason this is MODIFY rather
   than TOO_GENERAL is that the row's own paper reaches the descendant: PMID:31439799 is one of
   the two references UniProt cites for `Cytoplasm, Cytoplasmic ribonucleoprotein granule`
-  with experimental evidence [`CC:SUBCELLULAR LOCATION` "Cytoplasm, Cytoplasmic
-  ribonucleoprotein granule" `{ECO:0000269|PubMed:17210633, ECO:0000269|PubMed:31439799}`],
+  with experimental evidence [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "Cytoplasm, Cytoplasmic ribonucleoprotein granule"] (CC:SUBCELLULAR LOCATION) ({ECO:0000269|PubMed:17210633, ECO:0000269|PubMed:31439799}),
   and the same reference carries the curated note that CAPRIN1 mediates formation of and
   localises to cytoplasmic ribonucleoprotein membraneless compartments.
 - **`GO:0106288 regulation of deadenylation-dependent decapping of nuclear-transcribed mRNA`
   (IDA, PMID:31439799) → MODIFY to `GO:0060213 positive regulation of nuclear-transcribed
   mRNA poly(A) tail shortening`.** Right pathway, wrong step. What the paper and the curated
-  record show is CNOT7 recruitment and faster poly(A) shortening [UniProt `CC:FUNCTION` "In
-  these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7
-  deadenylase, leading to mRNA deadenylation and degradation"; PMID:31439799 "tune
-  deadenylation and translation rates in vitro"]. `GO:0106288` modulates the *decapping* step
+  record show is CNOT7 recruitment and faster poly(A) shortening [source: file:human/CAPRIN1/CAPRIN1-uniprot.txt "In these cytoplasmic ribonucleoprotein granules, CAPRIN1 mediates recruitment of CNOT7 deadenylase, leading to mRNA deadenylation and degradation"] (UniProt `CC:FUNCTION`) [source: PMID:31439799 "tune deadenylation and translation rates in vitro"]. `GO:0106288` modulates the *decapping* step
   that follows deadenylation in the same decay pathway, and neither source assays decapping,
   so an effect there would be indirect. `GO:0060213` has "positive regulation of mRNA
   deadenylation" as an exact synonym, so it names the assayed step and keeps the direction.

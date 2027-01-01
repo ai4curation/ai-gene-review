@@ -107,3 +107,58 @@
   WTS-1/YAP-1/EGL-44 Hippo-pathway roles (PMID:31358532, PMID:41746831) and
   the immune role (PMID:32857822). The thermal-stress sentence is an author
   statement (ECO:0000303) and the abstract does not show that egl-44 was tested.
+
+## 2026-11-18: summary wording after module linking
+
+While egl-44 was being linked into the `c_elegans_touch_receptor_neuron_terminal_selection`
+module, the description and the first core function were checked against what can be
+read. The cached abstract of PMID:30291162 supports only that the EGL-44/EGL-46 complex
+keeps touch-receptor genes off in FLP and inhibits ZAG-1 production. Two statements had
+rested on the model-written summary of that paper's full text, which is not open access
+and has not been read here. Both have been reworded:
+- "occupies sites" became "binds sites ... in vitro". The binding is an EMSA result,
+  backed by UniProt's curated motif note.
+- "also represses ... ALR-1" was dropped. The full-text summary reports alr-1
+  de-repression in egl-44 and egl-46 mutant FLP cells; restore the claim once the paper
+  is read.
+
+## 2026-12-29: activator activity for the YAP-1 core function
+
+Core function 2 (the WTS-1/YAP-1 module) now has GO:0001228, DNA-binding transcription
+activator activity, RNA polymerase II-specific. It previously had GO:0001223,
+transcription coactivator binding, which describes the YAP-1 contact rather than
+EGL-44's own activity. The `hippo_signaling` module asserts GO:0001228 for its TEAD
+step, where egl-44 is the worm representative.
+
+Evidence, all from PMID:32857822 (full text cached):
+- Promoters of the infection-induced genes are enriched for the TEAD CATTCC motif ("we
+  identified an overrepresentation of the CATTCC DNA motif").
+- Induction of the motif-containing immune genes is lost in yap-1 and egl-44 mutants.
+- Five induced genes without the motif are "independent of the EGL-44/TEAD-YAP-1/YAP
+  complex".
+
+Together with the TEA DNA-binding domain (IBA/ISS rows on GO:0000981) and the YAP-1
+coactivator, this supports EGL-44 as the DNA-binding activator. EGL-44 binding at
+these promoters has not been shown directly.
+
+No NEW annotation row was added. GO:0001228 is a child of GO:0000981, which the
+gene already carries, and no existing row's own evidence goes beyond the parent term.
+Validation therefore notes that the core-function term has no matching annotation
+row. The repressor function with EGL-46 (core function 1) is unchanged.
+
+2026-12-31 correction to that reasoning. Being a child of a term the gene already
+carries is not, on its own, a reason to withhold a row; that argument would block every
+evidence-backed refinement. The real reason is evidence depth. A GO molecular-function
+row for activator activity would want EGL-44 shown to bind and activate a target, for
+example a reporter whose induction depends on its TEAD site. What exists is genetic and
+motif-level: motif-containing genes need yap-1 and egl-44, and motif-less genes do not.
+That is enough for the core-function synthesis but not for a NEW row. A direct
+binding or reporter assay would justify one.
+
+Core function 1 keeps the parent GO:0000981 rather than the repressor term GO:0001227.
+In FLP the EGL-44/EGL-46 complex represses (PMID:30291162), but the same function covers
+roles where the complex acts positively. In PVD, PMID:29031632 reports markers
+"redundantly regulated by both MEC-3 and the EGL-44/EGL-46 complex": a PVD reporter
+"is not detectable, however, in double mutants of either egl-44;mec-3 or egl-46;mec-3",
+so there EGL-44/EGL-46 helps keep genes on. The repressor term sits on the complex and
+on EGL-46 in the touch-receptor module.

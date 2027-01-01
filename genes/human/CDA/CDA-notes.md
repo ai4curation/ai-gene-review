@@ -49,7 +49,7 @@ endogenous (deoxy)cytidine.
 - Pyrimidine salvage / catabolism: recycles (deoxy)cytidine to (deoxy)uridine feeding UMP
   synthesis (UniProt FUNCTION). Reactome "Pyrimidine salvage" (R-HSA-73614) and the reaction
   "deamination of 2'-Deoxycytidine to 2'-Deoxyuridine" (R-HSA-73608)
-  [reactome/R-HSA-73608.md "Cytosolic cytidine deaminase catalyzes the hydrolysis of cytidine or dexoycytidine"].
+  [source: file:reactome/R-HSA-73608.md "Cytosolic cytidine deaminase catalyzes the hydrolysis of cytidine or dexoycytidine"].
 - Hematopoietic growth regulation: recombinant CDA potently inhibits growth of
   granulocyte-macrophage colony-forming cells (GM-CFC); requires catalytic activity; acts by
   depleting the cytidine/deoxycytidine pool needed for DNA synthesis

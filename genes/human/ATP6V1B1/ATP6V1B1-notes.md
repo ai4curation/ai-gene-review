@@ -13,12 +13,12 @@ specialized cells, the extracellular space.
 - Non-catalytic V1 subunit: "Non-catalytic subunit of the V1 complex of vacuolar(H+)-
   ATPase (V-ATPase), a multisubunit enzyme composed of a peripheral complex (V1) that
   hydrolyzes ATP and a membrane integral complex (V0) that translocates protons"
-  [UniProt P15313 FUNCTION, "Non-catalytic subunit of the V1 complex of vacuolar(H+)-ATPase"].
+  [source: file:human/ATP6V1B1/ATP6V1B1-uniprot.txt "Non-catalytic subunit of the V1 complex of vacuolar(H+)-ATPase"] (UniProt P15313 FUNCTION).
 - The B subunits form three AB catalytic heterodimers that constitute the V1
   heterohexamer: "The V1 complex consists of three catalytic AB heterodimers that form
   a heterohexamer" [UniProt P15313 SUBUNIT]. B subunits hold non-catalytic nucleotide
   (ATP) sites; UniProt annotates an ATP-binding residue at position 394 (by similarity
-  to P21281) [UniProt P15313 FT BINDING 394 "ligand=ATP"].
+  to P21281) [source: file:human/ATP6V1B1/ATP6V1B1-uniprot.txt "ligand=ATP"] (UniProt P15313 FT BINDING 394).
 - Essential for assembly/activity: "Essential for the proper assembly and activity of
   V-ATPase" [UniProt P15313 FUNCTION].
 - Renal proton secretion: "In renal intercalated cells, mediates secretion of protons

@@ -23,10 +23,8 @@ granule cells.
 
 - PMID:12771129 (Tomita 2003, J Cell Biol; rat cDNAs, rat and mouse brain/neurons). Defines
   the TARP family. Rat gamma-3 (GFP-tagged) rescues AMPA currents in stargazer mouse
-  cerebellar granule cells ["stargazin (STG), γ-3, γ-4, and γ-8 restore AMPA-type
-  glutamate-evoked responses"]. AMPAR subunits co-IP with gamma-3 from adult cerebral
-  cortex; gamma-3 associates with GluR2 at the PSD in cross-linked PSD fractions ["γ-3 does
-  indeed associate at the PSD with GluR2 but not with CaMKII"]. gamma-3 highest in cortex.
+  cerebellar granule cells [source: PMID:12771129 "stargazin (STG), γ-3, γ-4, and γ-8 restore AMPA-type glutamate-evoked responses"]. AMPAR subunits co-IP with gamma-3 from adult cerebral
+  cortex; gamma-3 associates with GluR2 at the PSD in cross-linked PSD fractions [source: PMID:12771129 "γ-3 does indeed associate at the PSD with GluR2 but not with CaMKII"]. gamma-3 highest in cortex.
 - PMID:14505496 (Moss 2003, BMC Neurosci; HUMAN). Human gamma-3 at plasma membrane in COS-7;
   C terminus intracellular; brain-restricted mRNA; IHC of human hippocampus (pyramidal and
   granule cell somata, early dendrites); very weak in cerebellum. gamma-3 not tested on

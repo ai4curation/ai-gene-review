@@ -73,7 +73,7 @@ protein's evolved core function. Kept as non-core.
 ## Localization
 
 Authoritative: **mitochondrion / mitochondrial matrix / mitochondrial nucleoid**
-[file UniProt: "SUBCELLULAR LOCATION: Mitochondrion ... Mitochondrion matrix, mitochondrion nucleoid"].
+[source: file:human/HSD17B10/HSD17B10-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion ... Mitochondrion matrix, mitochondrion nucleoid"] (UniProt).
 Older PINC (ProtInc) TAS annotations to **cytoplasm** and **plasma membrane** (both
 from PMID:9338779, the 1997 ERAB discovery paper that mislabeled it as ER/plasma
 membrane) are legacy mislocalizations superseded by all later work; marked

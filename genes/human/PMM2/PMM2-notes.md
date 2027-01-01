@@ -56,9 +56,7 @@ common congenital disorder of glycosylation.
   Underglycosylation of serum glycoproteins (hypoglycosylated transferrin) is the
   diagnostic hallmark.
 - R141H is the most common allele, never homozygous (homozygosity lethal) — supports a
-  hypomorphic/balanced-genotype model [reactome/R-HSA-3781926.md "The R141H mutation is
-  never observed in the homozygous state"; file:human/PMM2/PMM2-uniprot.txt VARIANT 141
-  "homozygosis of this mutation is incompatible with life"].
+  hypomorphic/balanced-genotype model [source: file:reactome/R-HSA-3781926.md "The R141H mutation is never observed in the homozygous state"] [source: file:human/PMM2/PMM2-uniprot.txt "homozygosis of this mutation is incompatible with life"] (VARIANT 141).
 - Reactome R-HSA-446201 ("PMM1,2 isomerise Man6P to Man1P"), R-HSA-3781926 ("Defective
   PMM2 does not isomerise Man6P to Man1P"), R-HSA-446205 ("Synthesis of GDP-mannose"),
   R-HSA-4043911 ("Defective PMM2 causes PMM2-CDG").

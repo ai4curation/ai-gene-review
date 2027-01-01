@@ -61,8 +61,7 @@ PMID:12021765.
 ## Localisation
 
 - Plasma membrane, with internalisation to endosomes; lysosomal degradation after
-  ligand binding [UniProt: "Binding of insulin to INSR induces internalization and
-  lysosomal degradation of the receptor"]; SORLA-dependent recycling (PMID:27322061).
+  ligand binding [source: file:mouse/Insr/Insr-uniprot.txt "Binding of insulin to INSR induces internalization and lysosomal degradation of the receptor"] (UniProt); SORLA-dependent recycling (PMID:27322061).
 - Caveolae in MEFs [source: PMID:16513830 "its receptor (IR) is enriched in caveolae, cholesterol-rich microdomains of plasma membrane"].
 
 ## Mouse genetics: what the knockouts show (necessity, not always participation)

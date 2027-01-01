@@ -15,10 +15,7 @@ Very little. GOA experimental rows are three IPI "identical protein binding" row
   proteins from Escherichia coli were tested in all pairwise combinations") - FliI-FliI self-interaction.
 - PMID:8604139 (Marykwas et al. 1996): the abstract describes FliG/FliM/FliN/FliF/H-NS interactions only; the FliI
   self-interaction must be in the full text (not cached). Per project rules, not overruled.
-- NAS rows come from the Nakamura & Minamino 2019 review PMID:31337100 ["FliH, FliI and FliJ form the cytoplasmic
-  ATPase ring complex with a 12 FliH to 6 FliI to 1 FliJ stoichiometry"; "The FliI6 ring hydrolyzes ATP to
-  activate the transmembrane export gate complex, thereby driving H+-coupled flagellar protein export by the
-  export gate"]. The review does not claim FliI acts in chemotaxis.
+- NAS rows come from the Nakamura & Minamino 2019 review PMID:31337100 [source: PMID:31337100 "FliH, FliI and FliJ form the cytoplasmic ATPase ring complex with a 12 FliH to 6 FliI to 1 FliJ stoichiometry"] [source: PMID:31337100 "The FliI6 ring hydrolyzes ATP to activate the transmembrane export gate complex, thereby driving H+-coupled flagellar protein export by the export gate"]. The review does not claim FliI acts in chemotaxis.
 - No purified-P52612 enzymology found (PubMed search FliI + Escherichia coli + ATPase returned Salmonella / EPEC
   EscN papers). Falcon deep research agrees: "No direct 2023-2024 biochemical characterization specifically of
   E. coli K-12 P52612 was identified."

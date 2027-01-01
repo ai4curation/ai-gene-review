@@ -7,14 +7,11 @@ reviews (fatty acid biosynthetic process accepted as core for FAS II enzymes).
 
 ## Literature
 
-- Zhu et al. 2010 (PMID:19933806): purified PaFabV reduces enoyl-ACP with NADH ["The addition of
-  PaFabV, PaFabI, or EcFabI plus NADH to the reaction mixture yielded butyryl-ACP"]; also reduces
+- Zhu et al. 2010 (PMID:19933806): purified PaFabV reduces enoyl-ACP with NADH [source: PMID:19933806 "The addition of PaFabV, PaFabI, or EcFabI plus NADH to the reaction mixture yielded butyryl-ACP"]; also reduces
   crotonyl-CoA but with ~30-fold lower Vmax (UniProt kinetics); fabV deletion makes PAO1
   >2000-fold more triclosan-sensitive.
 - Huang et al. 2016 (PMID:27965638, full text read): ENR activity in fabV-mutant extracts
-  ["The ENR activity (in μmol/min per mg extract protein) in cell-free extract of PAO170 was
-  0.175 ± 0.006, and was lower than that in the cell-free extract of wild-type strain PAO1 (0.478
-  ± 0.032)."], partly restored by complementation; slower growth, less AHL, swarming and
+  [source: PMID:27965638 "The ENR activity (in μmol/min per mg extract protein) in cell-free extract of PAO170 was 0.175 ± 0.006, and was lower than that in the cell-free extract of wild-type strain PAO1 (0.478 ± 0.032)."], partly restored by complementation; slower growth, less AHL, swarming and
   virulence factors (indirect phenotypes, not annotated).
 - Seeds: V. cholerae FabV Q9KRA3 (IDA GO:0004318, PMID:18032386); Y. pestis FabV Q8Z9U1 (IDA
   GO:0004318, PMID:22244758).

@@ -2,7 +2,7 @@
 
 ## Gene Identity
 
-PPP2CB (UniProt P62714) encodes the catalytic subunit beta isoform of protein phosphatase 2A (PP2A-beta, PP2Acbeta). It is the minor catalytic isoform of PP2A, with PPP2CA being the major isoform (~10x more abundant in most tissues). The two share ~97% sequence identity [deep-research-falcon, goguetrubio2020, "~97% sequence similarity/identity reported in multiple authoritative reviews"].
+PPP2CB (UniProt P62714) encodes the catalytic subunit beta isoform of protein phosphatase 2A (PP2A-beta, PP2Acbeta). It is the minor catalytic isoform of PP2A, with PPP2CA being the major isoform (~10x more abundant in most tissues). The two share ~97% sequence identity [source: file:human/PPP2CB/PPP2CB-deep-research-falcon.md "~97% sequence similarity/identity reported in multiple authoritative reviews"] (deep-research-falcon, goguetrubio2020).
 
 ## Core Function
 
@@ -22,7 +22,7 @@ Regulatory B subunits determine substrate specificity and subcellular localizati
 
 ## Subcellular Localization
 
-PPP2CB is predominantly cytoplasmic and nuclear [deep-research-falcon, baskaran2018, "Cbeta (PPP2CB) is predominantly cytoplasmic and nuclear"]. During prometaphase, localizes to centromeres; during mitosis, found at spindle poles [UniProt subcellular location, PMID:16541025].
+PPP2CB is predominantly cytoplasmic and nuclear [source: file:human/PPP2CB/PPP2CB-deep-research-falcon.md "Cbeta (PPP2CB) is predominantly cytoplasmic and nuclear"] (deep-research-falcon, baskaran2018). During prometaphase, localizes to centromeres; during mitosis, found at spindle poles [UniProt subcellular location, PMID:16541025].
 
 ## STRIPAK Complex
 

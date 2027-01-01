@@ -41,9 +41,7 @@ at Asp36-Tyr37 to generate the bioactive 18 kDa species [source: PMID:9334240 "c
 occurring Δexon-3 pro-IL-18 isoform is resistant to caspase-1 processing yet still binds the
 enzyme [source: PMID:15326478 "The Delta3pro-IL-18 protein was resistant to proteolytic activation by caspase-1 and -4, although it was capable to bind caspase-1"]. This is cytokine precursor
 processing (GO:0140447) / signaling receptor ligand precursor processing (GO:0140448), the
-central role captured by UniProt [CASP1-uniprot.txt FUNCTION "cleaving other proteins, such
-as the precursors of the inflammatory cytokines interleukin-1 beta (IL1B) and interleukin 18
-(IL18)"].
+central role captured by UniProt [source: file:human/CASP1/CASP1-uniprot.txt "cleaving other proteins, such as the precursors of the inflammatory cytokines interleukin-1 beta (IL1B) and interleukin 18 (IL18)"] (FUNCTION).
 
 ## Core function 3 — GSDMD cleavage and pyroptosis
 

@@ -8,9 +8,7 @@ transit peptide 1..19; mature chain 20..333.
 
 - ETF is a soluble mitochondrial-matrix FAD-containing **heterodimer** of ETFA (alpha) +
   ETFB (beta), binding one FAD and one AMP per dimer
-  [Reactome R-HSA-169260 "63kDa heterodimer composed of alpha and beta subunits and binds
-  one FAD and one AMP per dimer"; PMID:8962055 "Mammalian electron transfer flavoproteins
-  (ETF) are heterodimers containing a single equivalent of flavin adenine dinucleotide (FAD)"].
+  [source: Reactome:R-HSA-169260 "63kDa heterodimer composed of alpha and beta subunits and binds one FAD and one AMP per dimer"] [source: PMID:8962055 "Mammalian electron transfer flavoproteins (ETF) are heterodimers containing a single equivalent of flavin adenine dinucleotide (FAD)"].
 - Most of the FAD binds in the C-terminal (Domain II) portion of the alpha subunit
   [source: PMID:8962055 "most of the FAD molecule residing in the C-terminal portion of the alpha subunit"]. UniProt lists ~16 FAD BINDING residues on ETFA (223..319).
 - ETF is the common electron acceptor for at least a dozen mitochondrial matrix FAD-dependent

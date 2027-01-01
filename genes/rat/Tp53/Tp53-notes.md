@@ -31,7 +31,7 @@
   [source: PMID:15657445 "Chromatin binding of p53 at the histone-acetylated SBE/p53RE region promotes the interaction of corepressor SnoN and HDAC complexes"].
 - UNDECIDED (4):
   - GO:0035861 site of double-strand break (mouse IDA PMID:24550317): the cached paper only
-    mentions 53BP1 ["tumor protein P53 binding protein foci formation"]; possible Trp53bp1 confusion at MGI.
+    mentions 53BP1 [source: PMID:24550317 "tumor protein P53 binding protein foci formation"]; possible Trp53bp1 confusion at MGI.
   - GO:1903799 negative regulation of miRNA processing (PMID:21522133): the paper shows
     p53-dependent miR-29 transcription, not processing.
   - GO:0045861 negative regulation of proteolysis (PMID:23277542): the paper studies
@@ -50,9 +50,9 @@
 - GO:0005759 mitochondrial matrix (IEA SL-0170): MODIFY (-> outer membrane) -> KEEP_AS_NON_CORE;
   the earlier "not in the matrix" premise is contradicted by PMID:22726440 and PMID:24101517.
 - GO:0031000 response to caffeine (IEP PMID:16544096): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED;
-  caffeine was used as an ATM inhibitor ["caffeine (ATM kinase inhibitor) inhibited Ser-15 phosphorylation"].
+  caffeine was used as an ATM inhibitor [source: PMID:16544096 "caffeine (ATM kinase inhibitor) inhibited Ser-15 phosphorylation"].
 - GO:0010038 response to metal ion (IEP PMID:17466256): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED;
-  the platinum drug acts via DNA damage ["attack on DNA, leading to fast activation of p53 and caspase-3"].
+  the platinum drug acts via DNA damage [source: PMID:17466256 "attack on DNA, leading to fast activation of p53 and caspase-3"].
 
 ### Other edits
 - Added `supported_by` (verbatim UniProt CC, deep-research or cited-paper quotes) to 185
@@ -85,8 +85,7 @@ the shared "compound-mutant" mechanism and the borrowed Jmjd5 quote (PMID:263347
 IGI's recorded reference, PMID:17320900, is a Dlk1/Notch adipogenesis cell-culture paper
 (abstract only; no p53, no somites), so no mechanism is taken from it; MGI records the IGI
 partner as Kat2a (MGI:1343101). The nearest readable Kat2a/p53 somite evidence is PMID:17325035
-["We show here that elimination of the p53 tumor suppressor allows Gcn5 −/− embryos to survive
-longer and to develop somites"], which is quoted as such, not as the confirmed source. The row
+[source: PMID:17325035 "We show here that elimination of the p53 tumor suppressor allows Gcn5 −/− embryos to survive longer and to develop somites"], which is quoted as such, not as the confirmed source. The row
 keeps MARK_AS_OVER_ANNOTATED on the participation argument (p53 acts upstream of presomitic
 mesoderm survival under either reading), the source entity is marked UNRESOLVED, PMID:17320900
 is listed in references with a MISCITED reference_review, and the reference mismatch is raised

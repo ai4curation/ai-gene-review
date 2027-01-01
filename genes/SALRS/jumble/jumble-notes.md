@@ -84,7 +84,7 @@ publications in `publications/` and from direct database queries (UniProt, Inter
   regulator: "a C-type lectin called rosetteless (18) and 2 predicted glycosyltransferases called jumble and couscous (19)".
 - PMID:41037400 (Combredet, Ansel & Brunet 2025, Cell Rep; abstract only in cache): CRISPR
   knockout of jumble (with rosetteless and couscous) as a positive control
-  ["We inactivated three known S. rosetta multicellular developmental regulators (rosetteless, couscous, and jumble)"].
+  [source: PMID:41037400 "We inactivated three known S. rosetta multicellular developmental regulators (rosetteless, couscous, and jumble)"].
   The KO phenotype details are not in the abstract; I have not seen the full text.
 - PMID:25299189 (Levin et al. 2014): original isolation of the Jumble mutant (Table 1).
 

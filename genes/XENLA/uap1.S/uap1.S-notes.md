@@ -59,7 +59,7 @@ No ProtNLM files were opened for this re-review (the `*-protnlm-*` files, and th
 
 ### Identity
 - Q6DCZ6 is the full-length uap1.S (S-homeolog) product, 507 aa. It is not a fragment or an alternative gene model. It aligns to human UAP1 Q16222 (522 aa, displayed isoform AGX2) over 505 residues with 382 identities (75.6%). The only gap is human 454-470, which is exactly the 17-residue segment missing from human isoform AGX1 (Q16222-2, 505 aa). The frog product therefore has the AGX1-type layout. Frog residues 506-507 are an extra C-terminal dipeptide. [source: file:XENLA/uap1.S/uap1.S-bioinformatics/RESULTS-rereview.md "| 454-470 | in isoform AGX1 | 0 |"]
-- All 15 ligand-labelled human UDP-GlcNAc/UDP-GalNAc contact positions are conserved (human K472 maps to frog K455). [RESULTS-rereview.md "Binding-site positions conserved: 15 of 15."]
+- All 15 ligand-labelled human UDP-GlcNAc/UDP-GalNAc contact positions are conserved (human K472 maps to frog K455). [source: file:XENLA/uap1.S/uap1.S-bioinformatics/RESULTS-rereview.md "Binding-site positions conserved: 15 of 15."]
 - New analysis files: `uap1.S-bioinformatics/compare_sequences_rereview.py` (PEP 723, `uv run --script`), `RESULTS-rereview.md` and `results-rereview.json`. The existing RESULTS.md, results.json, alignment.txt and compare_sequences.py were left untouched.
 
 ### Evolutionary grounding

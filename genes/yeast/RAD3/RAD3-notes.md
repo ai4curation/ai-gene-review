@@ -13,7 +13,7 @@ and from the UniProt flat file. The one provider file present is
 
 P06839 is the budding-yeast **XPD orthologue**: a 778-residue DEAH-family helicase that
 is a subunit of TFIIH. `RAD3` carries the synonym **`REM1`** in UniProt
-[`file:yeast/RAD3/RAD3-uniprot.txt` "GN   Name=RAD3 {ECO:0000303|PubMed:2987851}; Synonyms=REM1;"],
+[source: file:yeast/RAD3/RAD3-uniprot.txt "Name=RAD3 {ECO:0000303|PubMed:2987851}; Synonyms=REM1;"],
 which matters for the recombination annotations in section 6.
 
 Two name collisions to keep straight while reading the literature:
@@ -33,10 +33,10 @@ FANCJ and bacterial DinG, all DNA helicases of the same superfamily
 ## 2. Catalytic activities
 
 **ssDNA-dependent ATPase.** [source: PMID:2957691 "The purified RAD3 protein shows a single-stranded DNA-dependent ATPase activity that catalyzes hydrolysis of ATP to ADP and Pi."] Mg²⁺ is required, Mn²⁺ partially substitutes
-[`file:yeast/RAD3/RAD3-uniprot.txt` "ssDNA-dependent ATPase activity requires Mg(2+); Mn(2+) can"].
+[source: file:yeast/RAD3/RAD3-uniprot.txt "ssDNA-dependent ATPase activity requires Mg(2+); Mn(2+) can"].
 
 **5'→3' DNA helicase.** [source: PMID:2827162 "We now show that the RAD3 protein also possesses a helicase activity that unwinds duplex regions in DNA substrates"] and [source: PMID:2827162 "The RAD3 helicase translocates along single-stranded DNA in the 5'----3' direction."] It will
-unwind long duplexes [`file:yeast/RAD3/RAD3-uniprot.txt` "will unwind over 800 bp dsDNA"].
+unwind long duplexes [source: file:yeast/RAD3/RAD3-uniprot.txt "will unwind over 800 bp dsDNA"].
 UniProt assigns EC 5.6.2.3 on PubMed:25775526 and PubMed:2827162.
 
 The 1987 paper read its own 5'→3' polarity as a replication-fork activity
@@ -49,7 +49,7 @@ noted rather than reported.
 **ATPase and helicase are one coupled activity**, not two: the Walker A lysine mutant
 loses both and keeps ATP binding [source: PMID:2846277 "the point mutation of Lys-48 to arginine abolishes the RAD3 ATPase and DNA helicase activities but not the ability to bind ATP"],
 and the two activities share a pH optimum
-[`file:yeast/RAD3/RAD3-uniprot.txt` "Optimum pH is 5.6 for both helicase and ATPase activities, suggesting"].
+[source: file:yeast/RAD3/RAD3-uniprot.txt "Optimum pH is 5.6 for both helicase and ATPase activities, suggesting"].
 
 **[4Fe-4S] cluster, and it is not decorative.** [source: PMID:16973432 "Three absolutely conserved cysteine residues provide ligands for the Fe-S cluster, which is essential for the helicase activity of XPD."] with the yeast experiment in the same paper
 [source: PMID:16973432 "Yeast strains harboring mutations in the Fe-S domain of Rad3 (yeast XPD) are defective in excision repair of UV photoproducts."]. UniProt records Cys115→Ser as
@@ -57,7 +57,7 @@ and the two activities share a pH optimum
 (CIA) targeting complex via Mms19/Met18 [source: PMID:22678362 "facilitates iron-sulfur cluster insertion into apoproteins involved in methionine biosynthesis, DNA replication, DNA repair, and telomere maintenance"] — this is the basis of the Reactome row in section 7.
 
 **RNA:DNA hybrid unwinding** is also reported
-[`file:yeast/RAD3/RAD3-uniprot.txt` "Able to unwind an RNA:DNA hybrid (PubMed:1719538)."],
+[source: file:yeast/RAD3/RAD3-uniprot.txt "Able to unwind an RNA:DNA hybrid (PubMed:1719538)."],
 from PMID:1719538. No GO row covers it and I did not find a GO molecular function for
 hybrid unwinding that is better than the 5'→3' DNA helicase term already asserted, so it
 is raised as a question rather than as a `NEW` row.
@@ -91,7 +91,7 @@ for the review — [source: PMID:8132553 "The rad3 Arg-48 mutant protein, which 
 pyrimidine dimers [source: PMID:7026973 "the excision-repair system, represented by the rad3 mutations, is required both for the removal of monoadducts, causing single-strand break formation, and for the removal of cross-links"].
 
 **Transcription does not need the helicase.** The E236Q active-site substitution separates
-the two roles cleanly [`file:yeast/RAD3/RAD3-uniprot.txt` "E->Q: Loss of 5'-3' helicase activity of TFIIH,"],
+the two roles cleanly [source: file:yeast/RAD3/RAD3-uniprot.txt "E->Q: Loss of 5'-3' helicase activity of TFIIH,"],
 the note continuing "transcription still occurs, has no effect on DNA translocase
 activity." Rad3's transcription role is therefore **structural** — holding TFIIK onto core
 TFIIH — while Ssl2 supplies the translocase that opens the promoter
@@ -137,14 +137,11 @@ peripheral one next to NER and transcription, so the rows are kept non-core.
 ## 7. The Reactome cytosol row
 
 `GO:0005829` cytosol, TAS, Reactome:R-SCE-2564817. The event is
-[`Reactome:R-SCE-2564817` "A complex of four proteins termed CIA targeting complex is
-involved in the delivery of the Cfd1-Nbp35-bound Fe/S cluster to specific target
-apoproteins."], and Rad3 appears in it as a **client apoprotein**
-[`Reactome:R-SCE-2564817` "helicases of the DNA repair pathway (Rad3) or of telomere
-maintenance, and primases"]. The row is therefore the compartment Reactome assigns to the
+[source: Reactome:R-SCE-2564817 "A complex of four proteins termed CIA targeting complex is involved in the delivery of the Cfd1-Nbp35-bound Fe/S cluster to specific target apoproteins."], and Rad3 appears in it as a **client apoprotein**
+[source: Reactome:R-SCE-2564817 "helicases of the DNA repair pathway (Rad3) or of telomere maintenance, and primases"]. The row is therefore the compartment Reactome assigns to the
 cluster-insertion reaction, not a localisation finding about Rad3. Every localisation
 statement for the protein itself is nuclear
-[`file:yeast/RAD3/RAD3-uniprot.txt` "SUBCELLULAR LOCATION: Nucleus {ECO:0000305}."], and
+[source: file:yeast/RAD3/RAD3-uniprot.txt "SUBCELLULAR LOCATION: Nucleus {ECO:0000305}."], and
 maturation en route to a compartment is not residence in it. Marked over-annotated rather
 than removed: a cytosolic apo-Rad3 pool is a reasonable inference from the CIA biology,
 it is just not a place Rad3 acts.
@@ -152,8 +149,7 @@ it is just not a place Rad3 acts.
 ## 8. Phylogeny of the IBA rows
 
 `just phylo yeast RAD3` (PANTHER 19.0) returns five IBA rows, and RAD3 is **itself a seed
-in all five** [`file:yeast/RAD3/RAD3-phylo.yaml` "RAD3 is itself a seed: its own
-experimental annotation is among the evidence for the node."]. Node placements:
+in all five** [source: file:yeast/RAD3/RAD3-phylo.yaml "RAD3 is itself a seed: its own experimental annotation is among the evidence for the node."]. Node placements:
 
 - `GO:0006289`, `GO:0005634`, `GO:0006366`, `GO:0003684` → `PTN000158239`, the Eukaryota
   speciation node, 108 leaves, **one subfamily** (SF1). A single-subfamily node is as tight

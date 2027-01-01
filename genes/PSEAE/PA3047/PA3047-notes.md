@@ -8,9 +8,7 @@ seeds).
 ## Literature
 
 - Lee et al. 2015 (PMID:25495032; full text): purified PBP4 (residues 23-476) is a bifunctional
-  DD-carboxypeptidase/4,3-endopeptidase ["PBP4 is a bifunctional enzyme having both
-  dd-carboxypeptidase and endopeptidase activities."; "The endopeptidase activity is specific to
-  hydrolysis of 4,3-cross-linked peptidoglycan."; "PBP4 catalyzes both reactions equally well."].
+  DD-carboxypeptidase/4,3-endopeptidase [source: PMID:25495032 "PBP4 is a bifunctional enzyme having both dd-carboxypeptidase and endopeptidase activities."] [source: PMID:25495032 "The endopeptidase activity is specific to hydrolysis of 4,3-cross-linked peptidoglycan."] [source: PMID:25495032 "PBP4 catalyzes both reactions equally well."].
   The DD-carboxypeptidase assay used synthetic pentapeptides ending D-Ala-D-Ala. Cefoxitin
   induction raises pentapeptide and 4,3-cross-linked material that enters muropeptide recycling.
   No biosynthetic step is measured.

@@ -1,7 +1,7 @@
 # MRX20 (YFR045W / P43617) — curation notes
 
 Journal for the AI GO-annotation review of *Saccharomyces cerevisiae* MRX20.
-Provenance is recorded inline as [SOURCE "verbatim supporting text"] where possible.
+Provenance is recorded inline as `[source: ID "verbatim supporting text"]` where possible.
 
 ## Identity (resolved carefully — there is a genuine name/function tension)
 

@@ -30,7 +30,7 @@ the catalytic decarboxylase activity is the current core molecular function.
 
 - Mitochondrion inner membrane; peripheral membrane protein on the matrix side.
   [source: file:human/COQ4/COQ4-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"]
-  ["Peripheral membrane protein; Matrix side."]
+  [source: file:human/COQ4/COQ4-uniprot.txt "Peripheral membrane protein; Matrix side."]
 - Localizes to mitochondrion (LIFEdb GFP, HPA immunofluorescence, high-confidence
   mito proteome PMID:34800366).
 

@@ -47,8 +47,7 @@ host epithelial physiology.
   polymeric flagellin in the flagellum, so the bacterium evades pattern-recognition
   receptor detection while keeping motility.
   [source: PMID:21901099 "AprA effectively degrades the TLR5 ligand monomeric flagellin, while polymeric flagellin (involved in bacterial motility) and TLR5 itself resist degradation"] (Bardoel 2011)
-  ["by degrading the ligand for TLR5 and FLS2, P. aeruginosa escapes recognition
-  by the innate immune systems of both mammals and plants"]
+  [source: PMID:21901099 "by degrading the ligand for TLR5 and FLS2, P. aeruginosa escapes recognition by the innate immune systems of both mammals and plants"]
 - `aprA` mutants give >100-fold enhanced TLR5 activation. [PMID:21901099]
 - This is the strongest experimental basis for the GO term
   GO:0141141 "symbiont-mediated evasion of recognition by host pattern recognition

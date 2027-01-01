@@ -64,17 +64,13 @@ contradict the review:
   binds IFT52, and IFT46–IFT52–IFT88 form a stable ternary core module of IFT-B1 (Lucker et al.
   2010 J Biol Chem; Lv et al. 2017 J Cell Sci; Taschner & Lorentzen 2016). So DYF-6 is not
   partner-less — but these interactions are characterized in Chlamydomonas/human, not the worm,
-  and GO MF has no term for the structural role. [falcon: "IFT46 directly interacts with IFT52
-  through large hydrophobic surfaces at their carboxy-terminal domains"]
+  and GO MF has no term for the structural role. [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "IFT46 directly interacts with IFT52 through large hydrophobic surfaces at their carboxy-terminal domains"] (falcon)
 - **Basal-body targeting**: IFT52 recruits IFT46 to the basal body; the IFT46 C-terminal BBTS3
   segment (~aa 246–321) is the basal-body/ciliary targeting sequence; L285/L286 are key for IFT52
   binding (Lv et al. 2017). Supports the MTOC→ciliary basal body MODIFY.
 - **N-terminal ODA16 cargo-adaptor role is MOTILE-cilia-specific** (Chlamydomonas ODA transport),
   hence NOT expected in C. elegans non-motile sensory cilia — independent support for marking the
-  IBA "motile cilium" annotation as over-annotated. [falcon: "the N-terminal region involved in
-  ODA16 binding is specifically conserved in organisms with motile cilia"; "Since C. elegans
-  possesses only non-motile sensory cilia that lack dynein arms, the ODA transport function of
-  IFT46's N-terminus may be less relevant in nematodes"]
+  IBA "motile cilium" annotation as over-annotated. [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "the N-terminal region involved in ODA16 binding is specifically conserved in organisms with motile cilia"] (falcon) [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "Since C. elegans possesses only non-motile sensory cilia that lack dynein arms, the ODA transport function of IFT46's N-terminus may be less relevant in nematodes"]
 - **Worm-specific ARL-13 trafficking (NOT in GOA)**: Cevik et al. 2013 report that dyf-6 mutants
   mislocalize the Joubert-syndrome protein ARL-13/ARL13B (reduced in ciliary middle segment,
   accumulates at periciliary membrane), via the IFT46–IFT56 dimer that binds ARL13B (Nozaki et al.

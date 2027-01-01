@@ -8,7 +8,7 @@ Accession Q88FX9; Pseudomonas putida KT2440. All 6 pre-existing rows reviewed; o
 
 PMID:18678916 full article was read at https://pmc.ncbi.nlm.nih.gov/articles/PMC2516282/ (NicAB results and Fig. 2). Supported force-refresh still yielded an abstract-only cache. The full study tests heterologously expressed KT2440 NicAB, including CytC truncation, artificial-acceptor bypass, heme staining and complementation in trans. It supports a functional cytochrome region, while the terminal oxidase identity remains proposed. Water supplies the inserted oxygen; oxygen dependence does not make NicAB a monooxygenase.
 
-PMID:19118407 ["Gene knockout and recovery studies further confirmed the ndhSL function."] independently supports target-gene function; its cached abstract explicitly describes the small Fe-S and large molybdenum/cytochrome subunits. Cofactor stoichiometry and NicB topology are comparative/predicted assignments in UniProt, not newly measured target assays. The current NicA sequence is 157 aa / 16686 Da; the older paper/deep report 23.8-kDa value is not propagated.
+PMID:19118407 [source: PMID:19118407 "Gene knockout and recovery studies further confirmed the ndhSL function."] independently supports target-gene function; its cached abstract explicitly describes the small Fe-S and large molybdenum/cytochrome subunits. Cofactor stoichiometry and NicB topology are comparative/predicted assignments in UniProt, not newly measured target assays. The current NicA sequence is 157 aa / 16686 Da; the older paper/deep report 23.8-kDa value is not propagated.
 
 ## Function granularity
 

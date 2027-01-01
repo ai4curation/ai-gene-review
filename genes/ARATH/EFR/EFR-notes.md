@@ -22,15 +22,15 @@ transmembrane helix (654–674), cytoplasmic kinase domain (712–1001)
 
 ### Catalytic / kinase activity
 - UniProt: EC 2.7.11.1; serine/threonine protein kinase. CATALYTIC ACTIVITY records cite PubMed:18158241 and PubMed:29649442.
-- Autophosphorylation upon elicitation [UniProt PTM: "Autophosphorylated after elicitation with elfl18"].
+- Autophosphorylation upon elicitation [source: file:ARATH/EFR/EFR-uniprot.txt "Autophosphorylated after elicitation with elfl18"] (UniProt PTM).
 - EFR directly phosphorylates the RLCK BIK1 [source: PMID:29649442 "EFR regulates the phytohormone jasmonic acid (JA) through direct phosphorylation of a receptor-like cytoplasmic kinase, BIK1"].
-- Active-site/catalytic D849; D849N abolishes kinase activity [UniProt MUTAGEN 849 "D->N: Loss of kinase activity"].
+- Active-site/catalytic D849; D849N abolishes kinase activity [source: file:ARATH/EFR/EFR-uniprot.txt "D->N: Loss of kinase activity"] (UniProt MUTAGEN 849).
 - Tyrosine phosphorylation: EFR is activated by phosphorylation on tyrosines; Y836 is required [source: PMID:24625928 "is activated upon ligand binding by phosphorylation on its tyrosine residues. Phosphorylation of a single tyrosine residue, Y836, is required for activation of EFR and downstream immunity"]. Y836F: "Loss of elf18-triggered immunity, but no effect on the kinase activity" [UniProt MUTAGEN 836].
 
 ### Receptor / transmembrane signaling
 - Type I single-pass membrane protein; combines elf18 ligand binding (ectodomain) with intracellular kinase signaling — fits GO:0019199 transmembrane receptor protein kinase activity (def: "Combining with a signal and transmitting the signal from one side of the membrane to the other to initiate a change in cell activity by catalysis of the reaction: a protein + ATP = a phosphoprotein + ADP").
-- Last two LRRs (561–597) necessary for elf18 binding [UniProt DOMAIN "The last two LRR (561-597) are necessary for elf18 binding and functionality"].
-- Co-receptor: ligand-induced complex with SERK3/BAK1 (and SERK4/BKK1, SERK1, SERK2) [UniProt SUBUNIT "Interacts with SERK3/BAK1, SERK4/BKK1, SERK1 and SERK2 in a specific ligand-induced manner"]. BAK1 required for early elf18 signaling [source: PMID:20113440 "electrical signaling in response to either flg22 or elf 18 critically depends on the activity of the FLS2-associated receptor-like kinase BAK1"].
+- Last two LRRs (561–597) necessary for elf18 binding [source: file:ARATH/EFR/EFR-uniprot.txt "The last two LRR (561-597) are necessary for elf18 binding and functionality"] (UniProt DOMAIN).
+- Co-receptor: ligand-induced complex with SERK3/BAK1 (and SERK4/BKK1, SERK1, SERK2) [source: file:ARATH/EFR/EFR-uniprot.txt "Interacts with SERK3/BAK1, SERK4/BKK1, SERK1 and SERK2 in a specific ligand-induced manner"] (UniProt SUBUNIT). BAK1 required for early elf18 signaling [source: PMID:20113440 "electrical signaling in response to either flg22 or elf 18 critically depends on the activity of the FLS2-associated receptor-like kinase BAK1"].
 
 ### Downstream signaling / PTI outputs
 - elf18 (via EFR) and flg22 (via FLS2) "activate a common set of signaling events and defense responses" [PMID:16713565].

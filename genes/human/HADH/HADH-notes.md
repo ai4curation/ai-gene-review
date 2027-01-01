@@ -24,8 +24,7 @@ matrix homodimer.
 
 ## Subcellular location
 
-Mitochondrion matrix. [Q16836 UniProt SUBCELLULAR LOCATION "Mitochondrion matrix
-{ECO:0000305|PubMed:8687463}."] Confirmed by high-confidence mitochondrial proteomics
+Mitochondrion matrix. [source: file:human/HADH/HADH-uniprot.txt "Mitochondrion matrix {ECO:0000305|PubMed:8687463}."] (Q16836 UniProt SUBCELLULAR LOCATION) Confirmed by high-confidence mitochondrial proteomics
 [PMID:34800366 mitochondrial proteome, HTP]. Note a legacy LIFEdb IDA "cytoplasm" annotation
 (GO:0005737) likely reflects an overexpressed GFP-fusion artifact, not the native location.
 
@@ -44,12 +43,7 @@ insulin secretion.
 - All early patients had hyperinsulinism, suggesting a regulatory role [source: PMID:16725361 "All these patients presented with hypoglycemia associated with hyperinsulinism (HI). This association suggests that there is a role for M/SCHAD in regulating the pancreatic secretion of insulin."].
 - MECHANISM (protein-protein, partly enzyme-independent): HADH binds and inhibits glutamate
   dehydrogenase 1 (GLUD1); loss of this inhibition de-represses GDH-driven amino-acid-stimulated
-  insulin secretion. UniProt records this from mouse ortholog (Q61425): [Q16836 UniProt
-  FUNCTION "Plays a role in the control of insulin secretion by inhibiting the activation of
-  glutamate dehydrogenase 1 (GLUD1), an enzyme that has an important role in regulating amino
-  acid-induced insulin secretion (By similarity)."] and [Q16836 UniProt SUBUNIT "Interacts with
-  GLUD1; this interaction inhibits the activation of glutamate dehydrogenase 1 (GLUD1) (By
-  similarity)."] This GDH-inhibition mechanism is the basis for it being "partly independent of
+  insulin secretion. UniProt records this from mouse ortholog (Q61425): [source: file:human/HADH/HADH-uniprot.txt "Plays a role in the control of insulin secretion by inhibiting the activation of glutamate dehydrogenase 1 (GLUD1), an enzyme that has an important role in regulating amino acid-induced insulin secretion (By similarity)."] (Q16836 UniProt FUNCTION) and [source: file:human/HADH/HADH-uniprot.txt "Interacts with GLUD1; this interaction inhibits the activation of glutamate dehydrogenase 1 (GLUD1) (By similarity)."] (Q16836 UniProt SUBUNIT) This GDH-inhibition mechanism is the basis for it being "partly independent of
   beta-oxidation activity" — the protein-protein interaction is a separate molecular function
   (enzyme inhibitor activity) from the dehydrogenase catalysis.
 - Mouse Hadh-/- KO: elevated insulin, low glucose [source: PMID:21990309 "Blood glucose concentrations in the fasted and postprandial state were significantly lower in hadh(-/-) mice, whereas insulin levels were elevated."]; islets hypersecrete insulin [source: PMID:21990309 "insulin secretion in response to glucose and glucose plus palmitate was elevated in isolated islets of knockout mice."]
@@ -68,8 +62,7 @@ distinct molecular function; treat as non-core.
 
 ## Spermatogenesis (By similarity, mouse)
 
-UniProt: [Q16836 UniProt FUNCTION "Plays a role in the maintenance of normal spermatogenesis
-through the reduction of fatty acid accumulation in the testes (By similarity)."] Keyword-derived
+UniProt: [source: file:human/HADH/HADH-uniprot.txt "Plays a role in the maintenance of normal spermatogenesis through the reduction of fatty acid accumulation in the testes (By similarity)."] (Q16836 UniProt FUNCTION) Keyword-derived
 GO:0007283 (IEA from UniProtKB-KW). Downstream/By-similarity; non-core.
 
 ## Annotation-review reasoning summary

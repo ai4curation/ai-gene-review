@@ -60,7 +60,7 @@ PMID:10775274; 18–22% in the most conserved C-terminal regions per PMID:108712
 UniProt propagates by similarity (ISS from Q02803 = rat AZ1): antizyme binds ODC monomers,
 sterically blocking assembly of the active ODC homodimer, and targets ODC monomers for
 ubiquitin-independent degradation by the 26S proteasome
-[spa1-uniprot.txt lines 67–75 "Binds to ODC monomers, inhibiting the assembly of the functional ODC homodimer, and targets the monomers for ubiquitin-independent proteolytic destruction by the 26S proteasome"].
+[source: file:SCHPO/spa1/spa1-uniprot.txt "Binds to ODC monomers, inhibiting the assembly of the functional ODC homodimer, and targets the monomers for ubiquitin-independent proteolytic destruction by the 26S proteasome"] (lines 67–75).
 The Ivanov paper directly demonstrated ODC *inhibition* by SPA but did NOT test the
 degradation-targeting or monomer-binding mechanism in S. pombe — that specific mechanistic step
 is inferred from the mammalian ortholog, not shown for spa1.

@@ -17,8 +17,7 @@ The two genuinely new rows:
 
 - GO:0004497 monooxygenase activity (IBA, PTN000669383): MODIFY to GO:0008401 + GO:0062183,
   with propagation_review. The node spans plant and animal P450s, so it can only assert the
-  reaction type; the substrate is known here [UniProt "Catalyzes the hydroxylation of atRA
-  primarily at C-4 and"]. Matches the action already given to the InterPro IEA row for the
+  reaction type; the substrate is known here [source: file:DANRE/cyp26b1/cyp26b1-uniprot.txt "Catalyzes the hydroxylation of atRA primarily at C-4 and"] (UniProt). Matches the action already given to the InterPro IEA row for the
   same term.
 - GO:0016712 (Rhea RHEA:51984, IEA): MODIFY to GO:0008401. Term definition checked via
   QuickGO — it is the generic flavoprotein-donor monooxygenase class; the same Rhea reaction

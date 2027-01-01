@@ -9,7 +9,7 @@
 ## Biology
 - PARD3B (PAR3beta/PAR3L) is the vertebrate paralog of the polarity scaffold PARD3 (PAR3 family; PANTHER PTHR16484:SF4). Human UniProt: [source: file:EQUAS/PARD3B/PARD3B-bioinformatics/Q8TEW8-uniprot.txt "Putative adapter protein involved in asymmetrical cell"] division and cell polarization; "May play a role in the formation of epithelial tight junctions."
 - Interacts with PARD6B and INSC (experimental, PMID:12234671, PMID:16458856, per human UniProt).
-- Location: endomembrane system, cell junction, tight junction; [Q8TEW8-uniprot.txt "Colocalizes with TJP1 to epithelial tight junctions."].
+- Location: endomembrane system, cell junction, tight junction; [source: file:human/PARD3B/PARD3B-uniprot.txt "Colocalizes with TJP1 to epithelial tight junctions."] (UniProt Q8TEW8).
 - Experimental GO for PARD3B orthologs is limited to protein binding, protein-containing complex and cell junction (HPA IDA).
 - Family-level (PARD3) functions such as phosphoinositide binding, centrosome positioning and microtubule organization are transferred by TreeGrafter from PAINT node PTN001444301; no PARD3B-specific evidence for them was found.
 

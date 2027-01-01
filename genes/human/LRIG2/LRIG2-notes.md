@@ -90,7 +90,7 @@ the separate perturbation evidence and remain model-bounded.
 
 Re-review. The REMOVE of GO:0038023 is kept but now cites the tree, as validation
 requires: the IBD is at the root of the sibling tree PTHR24373
-[`file:human/LRIG2/LRIG2-phylo.yaml` "PAINT node PTN002809265 is the family root, a speciation node at Eukaryota, with 725 leaves in 37 species and 63 subfamilies"],
+[source: file:human/LRIG2/LRIG2-phylo.yaml "PAINT node PTN002809265 is the family root, a speciation node at Eukaryota, with 725 leaves in 37 species and 63 subfamilies"],
 with six paralogous seeds, and the adverse fact that LRIG2 lies inside the clade the
 seeds span is quoted and answered. The VISTA receptor evidence that overturned the LRIG1
 row is LRIG1-specific and was not tested here.

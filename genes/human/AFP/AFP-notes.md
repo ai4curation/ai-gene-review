@@ -186,16 +186,13 @@ donor's *own* evidence under the term:
 So the apparent breadth is one experiment re-counted. Reading the three primary papers:
 
 1. `PMID:16245148` — *Production of human serum albumin by sugar starvation induced promoter and
-   rice cell culture.* `["Mature form of HSA was expressed under the control of the sucrose
-   starvation-inducible rice alpha Amy3 promoter"]`. **The starvation response belongs to the
+   rice cell culture.* `[source: PMID:16245148 "Mature form of HSA was expressed under the control of the sucrose starvation-inducible rice alpha Amy3 promoter"]`. **The starvation response belongs to the
    rice αAmy3 promoter; albumin is the recombinant cargo protein.** A biotechnology yield paper
    has become a `cellular response to starvation` IDA on the cargo.
-2. `PMID:16153637` — `["In serum-free medium, albumin (29 or 49 mg/ml) fully prevented the
-   apoptotic effects of dotarizine, flunarizine and cyclopiazonic acid."]` Exogenous albumin at
+2. `PMID:16153637` — `[source: PMID:16153637 "In serum-free medium, albumin (29 or 49 mg/ml) fully prevented the apoptotic effects of dotarizine, flunarizine and cyclopiazonic acid."]` Exogenous albumin at
    29–49 mg/ml as a culture-medium supplement, against **drug-induced ER Ca²⁺ release**. That is
    not a nutrient level.
-3. `PMID:20227002` — `["there was a restoration of serum glucose, total protein, and albumin
-   concentrations, which were reduced by fetal malnutrition"]`. Albumin **concentration as a
+3. `PMID:20227002` — `[source: PMID:20227002 "there was a restoration of serum glucose, total protein, and albumin concentrations, which were reduced by fetal malnutrition"]`. Albumin **concentration as a
    nutritional-status readout**. This is the biomarker fallacy in the donor set itself.
 
 Add AFP's own biology: two independent human families carry null *AFP* alleles and

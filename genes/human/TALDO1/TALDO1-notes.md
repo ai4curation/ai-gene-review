@@ -11,7 +11,7 @@ Schiff-base intermediate on an active-site lysine, catalysing the reversible rea
 
 sedoheptulose-7-phosphate + D-glyceraldehyde-3-phosphate <-> erythrose-4-phosphate + beta-D-fructose-6-phosphate
 
-[UniProt FUNCTION: "Catalyzes the rate-limiting step of the non-oxidative phase in the pentose phosphate pathway. Catalyzes the reversible conversion of sedoheptulose-7-phosphate and D-glyceraldehyde 3-phosphate into erythrose-4-phosphate and beta-D-fructose 6-phosphate"]. Rhea:RHEA:17053; ChEBI substrates/products CHEBI:16897, 57483, 57634, 59776. UniPathway UPA00115/UER00414.
+[source: file:human/TALDO1/TALDO1-uniprot.txt "Catalyzes the rate-limiting step of the non-oxidative phase in the pentose phosphate pathway. Catalyzes the reversible conversion of sedoheptulose-7-phosphate and D-glyceraldehyde 3-phosphate into erythrose-4-phosphate and beta-D-fructose 6-phosphate"] (UniProt FUNCTION). Rhea:RHEA:17053; ChEBI substrates/products CHEBI:16897, 57483, 57634, 59776. UniPathway UPA00115/UER00414.
 
 This links the PPP back to glycolytic intermediates (F6P, GA3P), allowing the cell to
 balance ribose-5-phosphate production (for nucleotides) with NADPH generation via the

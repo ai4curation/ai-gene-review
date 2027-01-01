@@ -3,10 +3,10 @@
 ## Identity
 
 - UniProt **Q21191** (Q21191_CAEEL), *Caenorhabditis elegans*, 229 aa.
-- RecName: **B9 domain-containing protein 1** (i.e. **B9D1** ortholog) [UniProt Q21191, "RecName: Full=B9 domain-containing protein 1"].
+- RecName: **B9 domain-containing protein 1** (i.e. **B9D1** ortholog) [source: file:worm/mksr-1/mksr-1-uniprot.txt "RecName: Full=B9 domain-containing protein 1"] (UniProt Q21191).
 - Gene: **mksr-1** ("MKS-1-related protein 1"); ORF **K03E6.4**; WormBase **WBGene00019364**; on Chromosome X.
 - Domain content: a single **B9 (C2-B9-type) domain** (InterPro IPR010796 "C2_B9-type_dom"; Pfam PF07162 "B9-C2"; PROSITE PS51381 C2_B9). PANTHER PTHR12968:SF1 "B9 DOMAIN-CONTAINING PROTEIN 1".
-- Belongs to the **B9D family** [UniProt Q21191, "Belongs to the B9D family."].
+- Belongs to the **B9D family** [source: file:worm/mksr-1/mksr-1-uniprot.txt "Belongs to the B9D family."] (UniProt Q21191).
 - NOT an integral membrane protein: no signal peptide, no transmembrane keyword. This distinguishes it from mks-2 (TMEM216, multi-pass membrane). mksr-1 is a peripheral B9/C2-domain component of the MKS module. (UniProt keywords: Cell projection, Cilium biogenesis/degradation, Cytoplasm, Cytoskeleton.)
 - UniProt subcellular location: "Cytoplasm, cytoskeleton, cilium basal body" (ARBA electronic).
 - UniProt binary interaction: `Q21191; Q9N423: mksr-2; NbExp=3; IntAct=EBI-330284, EBI-330279` — i.e. MKSR-1 binds **MKSR-2 (B9D2, Q9N423)**.
