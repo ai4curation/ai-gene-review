@@ -312,7 +312,7 @@ def main() -> None:
     md.append("## 3. Exact 1-Based Residue Mapping in Reviewed Proteins and Key Model Orthologs")
     md.append("")
     md.append(
-        f"Alignment match columns anchored on human `B4GALT1` (`UniProtKB:P15291`, 398 aa): "
+        "Alignment match columns anchored on human `B4GALT1` (`UniProtKB:P15291`, 398 aa): "
         + ", ".join(f"`{k}`=col {site_cols[k]+1} (0-based {site_cols[k]})" for k, _, _ in ANCHOR_SITES)
         + "."
     )
