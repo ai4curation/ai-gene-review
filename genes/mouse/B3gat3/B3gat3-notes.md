@@ -8,5 +8,5 @@
 - Notably, Koike et al. (`PMID:24425863`) used `B3gat3-/-` (`GlcAT-I-/-`) mouse ESCs directly to demonstrate that `Pxylp1-EGFP` is retained in the ER without `GlcAT-I` (`GO:0090316` `KEEP_AS_NON_CORE`), whereas `GO:0072542` (*protein phosphatase activator activity*) is `REMOVE`d and `GO:0043085` (*positive regulation of catalytic activity*) is `MARK_AS_OVER_ANNOTATED` consistently with human `B3GAT3`.
 
 ### 2. Source Defects Caught on MGI Rows
-- Row citing `PMID:21771787` on `GO:0006024` (`IMP`): Kouno et al. 2011 studied `B4galt2` and `B3gat1` (`GlcAT-P`) in brain HNK-1 synthesis, NOT `B3gat3` (`CONFIRMED` `WRONG_GENE_PRODUCT` on MGI).
-- Row citing `PMID:11731273` on `GO:0015012` (`TAS`, `full_text_available: false`): Bengtsson et al. 2001 mapped mouse `Itga10` on chromosome 3; calibrated to `PROBABLE` + `CHECK` + `full_text_request` (`FIND_SUPPORT`).
+- Row citing `PMID:21771787` on `GO:0006024` (`IDA`): Kouno et al. 2011 studied `B4galt2` and `B3gat1` (`GlcAT-P`, `MGI:MGI:1924148`) in brain HNK-1 synthesis and never mentions `B3gat3` (`MGI:MGI:1919977`), glycosaminoglycan, chondroitin, or heparan (`CONFIRMED` `WRONG_GENE_PRODUCT` / `DELETE_ROW` on MGI).
+- Row citing `PMID:11731273` on `GO:0015012` (`ISO`, `full_text_available: false`): Bengtsson et al. 2001 mapped mouse `Itga10` on chromosome 3; calibrated to `PROBABLE` + `CHECK` + `full_text_request` (`FIND_SUPPORT`).
