@@ -170,7 +170,7 @@ def test_gene_model_issue_source_without_quote_renders_no_empty_quotes() -> None
     ("SUPPORTS", None),
     (None, None),
 ])
-def test_declared_support_role_is_shown_beside_the_quote(role: object, shown: object) -> None:
+def test_declared_support_role_is_shown_beside_the_quote(role: str | None, shown: str | None) -> None:
     """A quote cited against a claim must not read as support on the page."""
     item = {"reference_id": "PMID:1", "supporting_text": "a quote"}
     if role:
