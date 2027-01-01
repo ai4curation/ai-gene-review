@@ -12,10 +12,9 @@ secretoglobin allergen (FELCA/CH1, CH2). Uteroglobin is the family archetype.
 
 ## Molecular function (known)
 - **Potent phospholipase A2 inhibitor** — the defining biochemical activity and
-  the basis of its anti-inflammatory effect [UniProt FUNCTION "potent inhibitor of
-  phospholipase A2"]. Added as NEW MF GO:0019834.
+  the basis of its anti-inflammatory effect [source: file:mouse/Scgb1a1/Scgb1a1-uniprot.txt "potent inhibitor of phospholipase A2"] (UniProt FUNCTION). Added as NEW MF GO:0019834.
 - **Phospholipid binding** — binds phosphatidylcholine, phosphatidylinositol
-  [UniProt "Binds phosphatidylcholine, phosphatidylinositol"]. Added NEW GO:0005543.
+  [source: file:mouse/Scgb1a1/Scgb1a1-uniprot.txt "Binds phosphatidylcholine, phosphatidylinositol"] (UniProt). Added NEW GO:0005543.
 - **PCB binding** (GO:0097160) — binds polychlorinated biphenyls; xenobiotic
   sequestration ("PCB-binding protein"). GOA IEA/ISO → ACCEPT.
 - **Progesterone/steroid binding — weak, doubtful physiological relevance.** Mouse
@@ -50,7 +49,7 @@ secretoglobin allergen (FELCA/CH1, CH2). Uteroglobin is the family archetype.
 
 ## Expression / regulation
 - Club cells (non-ciliated) of airway epithelium [UniProt TISSUE]; induced by
-  glucocorticoids [UniProt INDUCTION "By glucocorticoids"] → ACCEPT response to
+  glucocorticoids [source: file:mouse/Scgb1a1/Scgb1a1-uniprot.txt "By glucocorticoids"] (UniProt INDUCTION) → ACCEPT response to
   glucocorticoid.
 - Many GO_REF:0000107 "response to X" (ozone, LPS, SiO2, FGF, cytokine, xenobiotic)
   are electronic phenotype-level associations → KEEP_AS_NON_CORE.

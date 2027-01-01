@@ -24,18 +24,18 @@ bifunctional enzyme** carrying two catalytic activities on one polypeptide:
 The lyase reaction is **cytochrome b5- and POR-dependent**: cytochrome b5 acts as an
 allosteric effector that raises the Vmax of the lyase (not the hydroxylase) reaction, without
 direct electron transfer. [source: PMID:9452426 "coexpression of human b5 with P450c17 also increases the Vmax of the 17,20-lyase reactions but not of the 17alpha-hydroxylase reactions"]
-[file quote P05093 "The 17,20-lyase activity is stimulated by cytochrome b5, which acts as an allosteric effector increasing the Vmax of the lyase activity"]
+[source: file:human/CYP17A1/CYP17A1-uniprot.txt "The 17,20-lyase activity is stimulated by cytochrome b5, which acts as an allosteric effector increasing the Vmax of the lyase activity"] (P05093)
 
 Mechanism: monooxygenase using molecular O2, one atom inserted into substrate, second reduced
 to water; two electrons from NADPH via cytochrome P450 reductase (POR).
-[file quote P05093 "two electrons provided by NADPH via cytochrome P450 reductase"]
+[source: file:human/CYP17A1/CYP17A1-uniprot.txt "two electrons provided by NADPH via cytochrome P450 reductase"] (P05093)
 
 Minor/additional activities (UniProt): 16-alpha-hydroxylase activity relevant to estriol
 synthesis (PMID:25301938, PMID:27339894); mouse ortholog characterized similarly (PMID:36640554).
 
 ## Localization
 
-ER membrane / microsome membrane. [file quote P05093 "Endoplasmic reticulum membrane"]
+ER membrane / microsome membrane. [source: file:human/CYP17A1/CYP17A1-uniprot.txt "Endoplasmic reticulum membrane"] (P05093)
 NAS/TAS legacy annotations (GO:0005783 endoplasmic reticulum; GO:0005789 ER membrane) all
 consistent. UniProt SUBCELLULAR LOCATION cites PubMed:2808364.
 

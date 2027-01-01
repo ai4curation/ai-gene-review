@@ -72,7 +72,7 @@ HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
   (DH) domain (aa 200-390) → pleckstrin-homology (PH) domain (aa 444-548) → N-terminal
   Ras-GEF/REM domain (aa 597-741) → Ras-GEF/CDC25 catalytic domain (aa 780-1019) →
   disordered proline-rich C-terminal tail (aa ~1019-1333).
-  [SOS1-deep-research-falcon.md "tandem histone folds → Dbl-homology (DH) domain → pleckstrin-homology (PH) domain → Ras exchanger motif (REM) → Cdc25 catalytic domain → proline-rich C-terminal tail"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: tandem histone folds → Dbl-homology (DH) domain → pleckstrin-homology (PH) domain → Ras exchanger motif (REM) → Cdc25 catalytic domain → proline-rich C-terminal tail]
 - PANTHER family PTHR23113 (GUANINE NUCLEOTIDE EXCHANGE FACTOR), subfamily PTHR23113:SF168
   (SON OF SEVENLESS HOMOLOG 1). Human paralog is SOS2. (UniProt DR lines)
 
@@ -88,9 +88,9 @@ HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
 - Mechanism: SOS1 does not synthesize/transfer GTP; the CDC25 helical hairpin engages Ras
   switch regions, disrupts nucleotide/Mg2+ binding, accelerates GDP release, and abundant
   cytosolic GTP then binds.
-  [SOS1-deep-research-falcon.md "Its CDC25 helical hairpin disrupts Ras switch-region/nucleotide–Mg²⁺ interactions, accelerates GDP/Mg²⁺ release, and stabilizes nucleotide-free Ras; abundant cellular GTP then binds passively."]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: Its CDC25 helical hairpin disrupts Ras switch-region/nucleotide–Mg²⁺ interactions, accelerates GDP/Mg²⁺ release, and stabilizes nucleotide-free Ras; abundant cellular GTP then binds passively.]
 - Substrates are the three canonical RAS isoforms (H-, N-, K-RAS).
-  [SOS1-deep-research-falcon.md "SOS1 can activate the three principal vertebrate RAS isoforms—H-RAS, N-RAS and K-RAS"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: SOS1 can activate the three principal vertebrate RAS isoforms—H-RAS, N-RAS and K-RAS]
 - Two Ras sites: catalytic (CDC25) and an allosteric REM–CDC25 site that binds Ras-GTP and
   gives positive feedback. Confirmed by MD/structure work.
   [source: PMID:38188543 "SOS1 facilitates the exchange of GDP to GTP thereby leading to activation of KRAS"]
@@ -113,7 +113,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 #### Pathway position (RTK → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK)
 
 - SOS1 acts downstream of activated RTKs via GRB2 to load RAS with GTP.
-  [SOS1-deep-research-falcon.md "activated receptor tyrosine kinase (RTK) → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: activated receptor tyrosine kinase (RTK) → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK]
 - EGF/insulin regulate distinct GRB2-SOS pools controlling Ras activation.
   [source: PMID:8663461 "Insulin and epidermal growth factor (EGF) stimulate a rapid but transient increase in the amount of GTP bound to Ras"]
 - Decision: GO:0007173 (EGFR signaling), GO:0007265 (Ras protein signal transduction),
@@ -130,7 +130,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 - p66Shc-Sos1 promotes Rac1 activation (PMID:16520382 title "Sos-mediated activation of rac1 by p66shc").
 - The autonomous DH-domain Rho-GEF activity is contested; deep research flags it as
   context-dependent/less certain than the RAS-GEF assignment.
-  [SOS1-deep-research-falcon.md "whether its DH domain is an autonomous physiological RAC-GEF is contested and less certain"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: whether its DH domain is an autonomous physiological RAC-GEF is contested and less certain]
 - Decision: GO:0035022 (positive regulation of Rac protein signal transduction, IC) = ACCEPT
   as a genuine secondary function (RAC-directed exchange via DH-PH in complex).
 
@@ -138,7 +138,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 
 - Inactive SOS1 is cytosolic; catalysis occurs at the cytoplasmic face of the plasma membrane
   where lipid-anchored RAS resides.
-  [SOS1-deep-research-falcon.md "SOS1 is primarily cytosolic when inactive but performs Ras exchange at the cytosolic face of the plasma membrane"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: SOS1 is primarily cytosolic when inactive but performs Ras exchange at the cytosolic face of the plasma membrane]
 - Decision: GO:0005737 cytoplasm (IDA), GO:0005829 cytosol (IEA + many Reactome TAS),
   GO:0005886 plasma membrane (IBA is_active_in + Reactome TAS) = ACCEPT.
 - Neuronal/synaptic locations (GO:0043025 neuronal cell body, GO:0014069 postsynaptic

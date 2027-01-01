@@ -31,7 +31,7 @@ sensor are the only arrangement the sequence allows.
 "Cloning and characterization of human synaptotagmin 10 gene." (PMID:14756426) [source: PMID:14756426 "RT-PCR result showed that it is expressed only in pancreas, lung and kidney."] The human gene was cloned from a
 fetal brain cDNA library, yet the RT-PCR panel in the same paper detected it only in
 pancreas, lung and kidney. The same paper gives the orthology distance:
-["It shares 94.6 and 94.8% homology to rat Syt 10 and mouse Syt 10 at protein level, respectively."].
+[source: PMID:14756426 "It shares 94.6 and 94.8% homology to rat Syt 10 and mouse Syt 10 at protein level, respectively."].
 This is the sole `ECO:0000269` experimental statement on the human entry
 (`CC   -!- TISSUE SPECIFICITY: Expressed only in pancreas, lung and kidney.`), and it is a
 single Northern/RT-PCR panel from 2003, so "only" means "only among the tissues tested".
@@ -40,9 +40,9 @@ Independent cross-references on the entry point the same way rather than to brai
 
 The one piece of human *functional* data found anywhere in this search is
 "BAIAP3, a C2 domain-containing Munc13 protein, controls the fate of dense-core vesicles in neuroendocrine cells." (PMID:28626000). Its primary screen was run in human pancreatic
-neuroendocrine BON cells ["Pancreatic neuroendocrine BON cells contain numerous DCVs and exhibit Ca2+-triggered release of peptides"], and SYT10 came out as one of the 40
-inhibitory siRNA pools ["and Synaptotagmin 10 (SYT10; Cao et al., 2011), were identified (Fig. S1 B), which validated the screen."]; the discussion places it among proteins that
-["SYT10 encoding a Ca2+ sensor for peptidergic granule fusion (Cao et al., 2011). These proteins operate directly in the docking, priming, and fusion steps of DCV exocytosis."].
+neuroendocrine BON cells [source: PMID:28626000 "Pancreatic neuroendocrine BON cells contain numerous DCVs and exhibit Ca2+-triggered release of peptides"], and SYT10 came out as one of the 40
+inhibitory siRNA pools [source: PMID:28626000 "and Synaptotagmin 10 (SYT10; Cao et al., 2011), were identified (Fig. S1 B), which validated the screen."]; the discussion places it among proteins that
+[source: PMID:28626000 "SYT10 encoding a Ca2+ sensor for peptidergic granule fusion (Cao et al., 2011). These proteins operate directly in the docking, priming, and fusion steps of DCV exocytosis."].
 Caveat recorded honestly: SYT10 was a *validating* hit at the z ≤ −2 threshold; the paper's
 per-gene validation (individual duplexes, esiRNA, siRNA-resistant rescue, orthogonal
 [3H]serotonin assay) was done for BAIAP3, not for SYT10, and the per-isoform z score sits in
@@ -64,39 +64,39 @@ Donor for all 6 ISS rows and all 14 Ensembl IEA rows is **UniProtKB:Q9R0N4 = mou
 ### 3.1 Cao, Maximov & Südhof 2011 (mouse) — the founding study
 "Activity-dependent IGF-1 exocytosis is controlled by the Ca(2+)-sensor synaptotagmin-10." (PMID:21496647), full text cached and read (`full_text_available: true`).
 
-- Ca(2+)-sensor function: ["Rescue experiments showed that the Ca2+-binding site mutation inactivated the ability of Syt10 to reverse the Syt10 KO phenotype (Figs."] — only wild-type
+- Ca(2+)-sensor function: [source: PMID:21496647 "Rescue experiments showed that the Ca2+-binding site mutation inactivated the ability of Syt10 to reverse the Syt10 KO phenotype (Figs."] — only wild-type
   Syt10, not Syt3/5/6 and not a Ca(2+)-binding-site mutant, rescued.
-- Regulated secretion: ["Indeed, 15 mM K+ depolarization massively stimulated IGF-1 secretion; this increase was significantly decreased by the Syt10 KO, whereas the baseline secretion of IGF-1 was unaffected (Figs."] — stimulus-coupled, not constitutive.
-- Vesicle identity and location: ["Thus, Syt10 is present on neuronal vesicles containing IGF-1 that are not enriched at synapses."] and ["These vesicles did not co-localize with any synaptic vesicle protein analyzed (Fig."]; the pHluorin reporter was inside an acidic
+- Regulated secretion: [source: PMID:21496647 "Indeed, 15 mM K+ depolarization massively stimulated IGF-1 secretion; this increase was significantly decreased by the Syt10 KO, whereas the baseline secretion of IGF-1 was unaffected (Figs."] — stimulus-coupled, not constitutive.
+- Vesicle identity and location: [source: PMID:21496647 "Thus, Syt10 is present on neuronal vesicles containing IGF-1 that are not enriched at synapses."] and [source: PMID:21496647 "These vesicles did not co-localize with any synaptic vesicle protein analyzed (Fig."]; the pHluorin reporter was inside an acidic
   lumen at rest and dequenched on depolarisation, i.e. the vesicles fuse —
-  ["Thus, Syt10 is a vesicular Ca2+-sensor for IGF-1 containing vesicles that mediates rapid activity-dependent secretion of IGF-1."]
-- Olfaction: ["Syt10 KO mice exhibited a significant increase in the time required to find hidden food, suggesting that their olfactory function is decreased (Fig 1B)."]
+  [source: PMID:21496647 "Thus, Syt10 is a vesicular Ca2+-sensor for IGF-1 containing vesicles that mediates rapid activity-dependent secretion of IGF-1."]
+- Olfaction: [source: PMID:21496647 "Syt10 KO mice exhibited a significant increase in the time required to find hidden food, suggesting that their olfactory function is decreased (Fig 1B)."]
 - **The key negative result for this review.** The synaptic phenotype of the KO (mIPSC
   frequency down ~40%, evoked IPSC amplitude down ~40%, sucrose-evoked release down ~50%)
-  is entirely downstream of lost IGF-1: ["supplementation of the culture medium with synthetic IGF-1 from DIV7 onwards completely reversed the Syt10 KO phenotype, but had no effect on the properties of control neurons (Figs."] and ["Thus, a relative lack of IGF-1 secretion fully accounts for the overall Syt10 KO phenotype."]. The authors also separate it from
-  Syt1 explicitly: ["These results show that Syt10 operates in a different pathway or by a different mechanism than Syt1."]
+  is entirely downstream of lost IGF-1: [source: PMID:21496647 "supplementation of the culture medium with synthetic IGF-1 from DIV7 onwards completely reversed the Syt10 KO phenotype, but had no effect on the properties of control neurons (Figs."] and [source: PMID:21496647 "Thus, a relative lack of IGF-1 secretion fully accounts for the overall Syt10 KO phenotype."]. The authors also separate it from
+  Syt1 explicitly: [source: PMID:21496647 "These results show that Syt10 operates in a different pathway or by a different mechanism than Syt1."]
 
 ### 3.2 Liu et al. 2017 (mouse) — the SynGO source
 "IGF1-Dependent Synaptic Plasticity of Mitral Cells in Olfactory Memory during Social Learning." (PMID:28683263), full text cached and read.
 
 This is the paper behind every SynGO row on mouse Syt10, and it cuts two ways.
 
-- It supports a synaptic *vicinity*: ["Immunohistochemistry of MOB sections revealed that Syt1 (Figure 4A, 4B, S4) and Syt10 (Figure 4C, 4D, S5) are abundantly expressed in the external plexiform layer that contains dendrodendritic M-G-M synapses."] and
-  ["Approximately half of the presynaptic dendritic terminals of mitral cells, identified by vGlut1 staining, were positive for Syt10 (47 ± 11%, n = 3 mice; Figure 4E, 4F, S5), suggesting that a considerable proportion of Syt10-containing vesicles that mediate IGF1 exocytosis in mitral cells are in close proximity to reciprocal M-G-M synapses."]
+- It supports a synaptic *vicinity*: [source: PMID:28683263 "Immunohistochemistry of MOB sections revealed that Syt1 (Figure 4A, 4B, S4) and Syt10 (Figure 4C, 4D, S5) are abundantly expressed in the external plexiform layer that contains dendrodendritic M-G-M synapses."] and
+  [source: PMID:28683263 "Approximately half of the presynaptic dendritic terminals of mitral cells, identified by vGlut1 staining, were positive for Syt10 (47 ± 11%, n = 3 mice; Figure 4E, 4F, S5), suggesting that a considerable proportion of Syt10-containing vesicles that mediate IGF1 exocytosis in mitral cells are in close proximity to reciprocal M-G-M synapses."]
   Note the authors' own wording: *in close proximity to*, not *at*.
-- It refutes a transmission role in vivo: ["the Syt10 KO had no effect on basal transmission at G-M synapses (Figure 4H), consistent with previous observations indicating that Syt10 is not a Ca2+-sensor for neurotransmitter release (Cao et al."]
-- What the KO does block is plasticity: ["oth of which did not induce LTP at these synapses; Figure 4J, 4K), but that the Syt10 KO blocked the STFP-induced LTP at G-M synapses of M72-associated mitral cells that is sensitive to Acp (Figure 4L)."]
+- It refutes a transmission role in vivo: [source: PMID:28683263 "the Syt10 KO had no effect on basal transmission at G-M synapses (Figure 4H), consistent with previous observations indicating that Syt10 is not a Ca2+-sensor for neurotransmitter release (Cao et al."]
+- What the KO does block is plasticity: [source: PMID:28683263 "both of which did not induce LTP at these synapses; Figure 4J, 4K), but that the Syt10 KO blocked the STFP-induced LTP at G-M synapses of M72-associated mitral cells that is sensitive to Acp (Figure 4L)."]
 
 ### 3.3 Tucker et al. 2003 (mouse constructs, rat cells) — the biochemistry
 "Identification of synaptotagmin effectors via acute inhibition of secretion from cracked PC12 cells." (PMID:12860971), full text cached and read. Species is explicit:
-["cDNA encoding mouse syts II and V–XI (Fukuda et al."], and the syt X construct is
-C2A residues 1–357 (["Syts lacking the C2B domain were prepared as follows: I, 1–265; II, 1–267; III, 1–423; IV, 1–280; V, 1–349; VI, 1–273; VII, 1–260; VIII, 1–234; IX, 1–232; X, 1–357; and XI, 1–283"]). Roman numeral X = Syt10.
+[source: PMID:12860971 "cDNA encoding mouse syts II and V–XI (Fukuda et al."], and the syt X construct is
+C2A residues 1–357 ([source: PMID:12860971 "Syts lacking the C2B domain were prepared as follows: I, 1–265; II, 1–267; III, 1–423; IV, 1–280; V, 1–349; VI, 1–273; VII, 1–260; VIII, 1–234; IX, 1–232; X, 1–357; and XI, 1–283"]). Roman numeral X = Syt10.
 
-- Function-blocking: ["The C2A domains derived from syts I–XI exhibited distinct abilities to interfere with exocytosis: III, V, VII, and X were the most effective inhibitors (>35% at 10 μM; Fig"] in Ca(2+)-triggered catecholamine release from cracked PC12 cells.
-- Effector binding: ["We note that in our studies, all of the C2 domains that bound to t-SNAREs also bound to PIP2 and vice versa (r2 values range from 0.651–0.786, depending on the assay system used)"]; the abstract's summary is that inhibition correlated with
+- Function-blocking: [source: PMID:12860971 "The C2A domains derived from syts I–XI exhibited distinct abilities to interfere with exocytosis: III, V, VII, and X were the most effective inhibitors (>35% at 10 μM; Fig"] in Ca(2+)-triggered catecholamine release from cracked PC12 cells.
+- Effector binding: [source: PMID:12860971 "We note that in our studies, all of the C2 domains that bound to t-SNAREs also bound to PIP2 and vice versa (r2 values range from 0.651–0.786, depending on the assay system used)"]; the abstract's summary is that inhibition correlated with
   syntaxin–SNAP-25 and PIP2 binding.
 - Caution for the phosphatidylserine row: the paper's own conclusion is
-  ["These results suggest that inhibitory domains affect release via interactions with PIP2 but not PS."]. The per-isoform PS value for syt X is in Fig. 2 C, which the cache renders as a
+  [source: PMID:12860971 "These results suggest that inhibitory domains affect release via interactions with PIP2 but not PS."]. The per-isoform PS value for syt X is in Fig. 2 C, which the cache renders as a
   legend only, so the IDA the curator made for GO:0001786 cannot be re-read here. It is not
   contradicted either — kept, as non-core.
 
@@ -106,7 +106,7 @@ mouse IMP for GO:0017158 (ParkinsonsUK-UCL).
 
 ### 3.4 Fukuda, Kanno & Mikoshiba 1999 (mouse) — the dimers
 "Conserved N-terminal cysteine motif is essential for homo- and heterodimer formation of synaptotagmins III, V, VI, and X." (PMID:10531343), abstract only in the cache
-(`full_text_available: false`, checked). ["we demonstrate that a subclass of synaptotagmins (III, V, VI, and X) (Ibata, K"] ... ["forms beta-mercaptoethanol-sensitive homodimers"] ... ["heterodimer formation between Syts III, V, VI, and X"].
+(`full_text_available: false`, checked). [source: PMID:10531343 "we demonstrate that a subclass of synaptotagmins (III, V, VI, and X) (Ibata, K"] ... [source: PMID:10531343 "forms beta-mercaptoethanol-sensitive homodimers"] ... [source: PMID:10531343 "heterodimer formation between Syts III, V, VI, and X"].
 Source of the mouse GO:0042803 IDA (BHF-UCL) and the IntAct GO:0005515/GO:0042802 IPI rows.
 
 Nomenclature check, done because UniProt's SUBUNIT block names different partners than the
@@ -119,15 +119,15 @@ a defect.
 
 ### 3.5 Cao, Yang & Südhof 2013 (mouse)
 "Complexin activates exocytosis of distinct secretory vesicles controlled by different synaptotagmins." (PMID:23345244) [source: PMID:23345244 "whereas synaptotagmin-10 localizes to a distinct class of peptidergic secretory vesicles containing IGF-1."] Abstract only
-(`full_text_available: false`, checked). Also ["Rescue experiments revealed that only the activating but not the clamping function of complexins was required for IGF-1 exocytosis controlled by synaptotagmin-10."] This independently names the compartment a *peptidergic
+(`full_text_available: false`, checked). Also [source: PMID:23345244 "Rescue experiments revealed that only the activating but not the clamping function of complexins was required for IGF-1 exocytosis controlled by synaptotagmin-10."] This independently names the compartment a *peptidergic
 secretory vesicle*, which is the strongest single support for the transport/secretory
 vesicle membrane location.
 
 ### 3.6 Woitecki et al. 2016 (mouse) — NPAS4 effector
 "Identification of Synaptotagmin 10 as Effector of NPAS4-Mediated Protection from Excitotoxic Neurodegeneration." (PMID:26936998), full text cached and read. Results:
-["This analysis revealed that Syt10 deficiency strongly aggravated neuronal cell death ( Fig. 2 B ), whereas it had no impact on the survival of GFAP-positive glial cells ( Fig. 2 C )."]
+[source: PMID:26936998 "This analysis revealed that Syt10 deficiency strongly aggravated neuronal cell death ( Fig. 2 B ), whereas it had no impact on the survival of GFAP-positive glial cells ( Fig. 2 C )."]
 and, decisively for whether a neuron-death term belongs on this gene,
-["Syt10 KO neurons that had been exposed to KA in the presence of secreted factors from WT neurons had a significantly higher survival rate than neurons that were treated with KA alone ( Fig. 3 A )."]
+[source: PMID:26936998 "Syt10 KO neurons that had been exposed to KA in the presence of secreted factors from WT neurons had a significantly higher survival rate than neurons that were treated with KA alone ( Fig. 3 A )."]
 The protection is carried by a **secreted factor**; Syt10's contribution is the release
 step. By the participation test in CLAUDE.md the neuroprotective term belongs to whatever
 is secreted, not to the sensor that releases it, so no neuron-death annotation is proposed.

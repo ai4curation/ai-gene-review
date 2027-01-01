@@ -3,15 +3,15 @@
 ## Identity
 - UniProt: Q88P32 (HEXR_PSEPK), 287 aa, reviewed (Swiss-Prot).
 - Gene: hexR; locus PP_1021.
-- Name: HTH-type transcriptional regulator HexR [UniProt "RecName: Full=HTH-type transcriptional regulator HexR"].
+- Name: HTH-type transcriptional regulator HexR [source: file:PSEPK/hexR/hexR-uniprot.txt "RecName: Full=HTH-type transcriptional regulator HexR"] (UniProt).
 - Family/domains: RpiR-family regulator with an N-terminal winged-helix HTH DNA-binding domain and a C-terminal sugar isomerase (SIS) domain.
-  - [UniProt "DOMAIN          2..78 /note=\"HTH rpiR-type\""]
-  - [UniProt "DOMAIN          122..261 /note=\"SIS\""]
-  - [UniProt "DNA_BIND        38..57 /note=\"H-T-H motif\""]
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "DOMAIN 2..78 /note= ... HTH rpiR-type"] (UniProt)
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "DOMAIN 122..261 /note= ... SIS"] (UniProt)
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "DNA_BIND 38..57 /note= ... H-T-H motif"] (UniProt)
 
 ## Molecular function & mechanism
 - HexR is a DNA-binding transcriptional repressor of glucose metabolism genes.
-  - [UniProt "FUNCTION: Involved in regulation of glucose metabolism. Transcriptional repressor of the gap-1 gene and of the edd-glk-gltR-2 and zwf-pgl-eda operons. Acts by binding directly to an inverted pseudopalindromic sequence in the promoter region."]
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "FUNCTION: Involved in regulation of glucose metabolism. Transcriptional repressor of the gap-1 gene and of the edd-glk-gltR-2 and zwf-pgl-eda operons. Acts by binding directly to an inverted pseudopalindromic sequence in the promoter region."] (UniProt)
 - Binds the P(edd), P(zwf), and P(gap-1) promoters with nanomolar affinity; two monomers bind a pseudopalindrome consensus 5'-TTGTN(7-8)ACAA-3'.
   - [source: PMID:19506074 "HexR recognizes the P(edd), P(zwf), and P(gap-1) promoters with affinity in the nanomolar range"]
   - [source: PMID:19506074 "two monomers of HexR bind to a pseudopalindrome with a consensus sequence of 5'-TTGTN(7-8)ACAA-3'"]
@@ -20,14 +20,14 @@
 
 ## Effector / activity regulation
 - The Entner-Doudoroff intermediate 2-keto-3-deoxy-6-phosphogluconate (KDPG) binds HexR and releases it from operator DNA (induction). Glucose, glucose-6-phosphate, and 6-phosphogluconate do NOT cause dissociation.
-  - [UniProt "ACTIVITY REGULATION: Binding of 2-keto-3-deoxy-6-phosphogluconate (KDPG) to HexR releases the repressor from its target sequences."]
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "ACTIVITY REGULATION: Binding of 2-keto-3-deoxy-6-phosphogluconate (KDPG) to HexR releases the repressor from its target sequences."] (UniProt)
   - [source: PMID:19506074 "Binding of the Entner-Doudoroff pathway intermediate 2-keto-3-deoxy-6-phosphogluconate to HexR released the repressor from its target operators, whereas other chemicals such as glucose, glucose 6-phosphate, and 6-phosphogluconate did not induce complex dissociation"]
 - The phosphorylated effector is recognized by the C-terminal SIS (sugar isomerase) domain.
   - [source: PMID:19506074 "The phosphorylated effector is likely to be recognized by a sugar isomerase domain located at the C-terminal end of HexR"]
 
 ## Subunit / quaternary structure
 - Monomer in solution, binds DNA as a dimer.
-  - [UniProt "SUBUNIT: Monomer in solution. Binds DNA as a dimer."]
+  - [source: file:PSEPK/hexR/hexR-uniprot.txt "SUBUNIT: Monomer in solution. Binds DNA as a dimer."] (UniProt)
   - [source: PMID:19506074 "we purified HexR and showed that it is a monomer in solution"]
 
 ## Biological role / regulon

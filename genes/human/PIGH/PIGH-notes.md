@@ -20,7 +20,7 @@ GPI-anchor biosynthesis**: transfer of GlcNAc from UDP-GlcNAc onto phosphatidyli
   is one of the required accessory subunits.
 - The complex comprises at least PIGA, PIGC, PIGH, PIGP, PIGQ (GPI1), PIGY and DPM2.
   [source: PMID:16162815 "consisting of at least six proteins ... requires another component, termed PIG-Y"]
-  [UniProt SUBUNIT: "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2"]
+  [source: file:human/PIGH/PIGH-uniprot.txt "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2"] (UniProt SUBUNIT)
 
 ### Provenance of key claims
 
@@ -33,7 +33,7 @@ GPI-anchor biosynthesis**: transfer of GlcNAc from UDP-GlcNAc onto phosphatidyli
   (UniProt models the mature protein as a multi-pass ER membrane protein; GOA carries
   ER membrane EXP/IDA. I defer to GOA/UniProt for the ER-membrane CC.)
 - **Interactions**: PIGH interacts with PIGA (P37287) and PIGQ (Q9BRB3) within the complex.
-  [UniProt INTERACTION: "Q14442; P37287: PIGA" and "Q14442; Q9BRB3: PIGQ"]
+  [source: file:human/PIGH/PIGH-uniprot.txt "Q14442; P37287: PIGA"] (UniProt INTERACTION) [source: file:human/PIGH/PIGH-uniprot.txt "Q14442; Q9BRB3: PIGQ"]
 - **PIG-P / DPM2 components**: [source: PMID:10944123 "GPI-GnT requires another component, termed PIG-P, and that DPM2 ... also regulates GPI-GnT"]
 
 ### Molecular function

@@ -6,13 +6,10 @@ outer-membrane protein, cytoplasmic side. 3 isoforms.
 
 ## Core biology (well-established)
 - Constitutively INACTIVE PPIase that becomes active only when bound to calmodulin + Ca2+
-  [uniprot "Constitutively inactive PPiase, which becomes active when bound to calmodulin and
-  calcium"]. Ca2+ is a cofactor; calmodulin binding (EXP PMID:20707607, PMID:24145868; partner
+  [source: file:human/FKBP8/FKBP8-uniprot.txt "Constitutively inactive PPiase, which becomes active when bound to calmodulin and calcium"] (uniprot). Ca2+ is a cofactor; calmodulin binding (EXP PMID:20707607, PMID:24145868; partner
   P0DP23 = calmodulin).
 - Chaperone for BCL2: targets BCL2 to mitochondria, modulates its phosphorylation; BCL2/FKBP8/CaM/Ca2+
-  complex interferes with BCL2 target binding; active form regulates apoptosis [uniprot "Seems to
-  act as a chaperone for BCL2, targets it to the mitochondria and modulates its phosphorylation
-  state... The active form of FKBP8 may therefore play a role in the regulation of apoptosis"].
+  complex interferes with BCL2 target binding; active form regulates apoptosis [source: file:human/FKBP8/FKBP8-uniprot.txt "Seems to act as a chaperone for BCL2, targets it to the mitochondria and modulates its phosphorylation state... The active form of FKBP8 may therefore play a role in the regulation of apoptosis"] (uniprot).
   Disordered/flexible loop of BCL2 mediates the interaction [source: PMID:15733859 "The flexible loop of Bcl-2 is required for molecular interaction with... FKBP38"] -> GO:0097718 disordered domain
   specific binding (partner P10415=BCL2), GO:0001933 neg reg protein phosphorylation, GO:0032991
   complex.

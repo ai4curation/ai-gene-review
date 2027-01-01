@@ -114,8 +114,7 @@ purified ODR-1.
   (PANTHER) inference from natriuretic-peptide-receptor GCs (mammalian NPR-A/NPR-B,
   UniProtKB:P16066/P20594). C. elegans receptor GCs are orphan receptors with no
   demonstrated peptide ligand; odr-1's extracellular domain is explicitly NOT implicated
-  in odorant detection [UniProt DOMAIN "The extracellular domain may not be directly
-  implicated in the detection of volatile odorants."]. "peptide receptor activity" is an
+  in odorant detection [source: file:worm/odr-1/odr-1-uniprot.txt "The extracellular domain may not be directly implicated in the detection of volatile odorants."] (UniProt DOMAIN). "peptide receptor activity" is an
   over-annotation for odr-1 (no known peptide ligand) → MARK_AS_OVER_ANNOTATED / non-core.
 - **GO:0004672 protein kinase activity (IEA, InterPro)** — NOTE: present in the UniProt DR
   block but NOT in the GOA TSV/seeded review (so not in existing_annotations). UniProt

@@ -27,13 +27,22 @@ the edge cases that motivated the Mechanobiology evidence guide. The assay chain
   and mouse endothelial cells, plus sufficiency of human PIEZO1 for a shear response
   in HEK293 cells [source: PMID:25119035 "These cells had little or no shear stress response unless exogenous wild-type (WT) human Piezo1 was expressed"].
 
-The existing annotations mostly needed granularity fixes rather than removals. Generic
-GO:0005261 monoatomic cation channel activity, GO:0008381 mechanosensitive monoatomic
-ion channel activity, GO:0006812 monoatomic cation transport and GO:0034220 monoatomic
-ion transmembrane transport were refined to mechanosensitive cation-channel or cation
-transmembrane-transport descendants where the same evidence supported that refinement.
-The old GO:0008381 InterPro2GO mapping is biologically correct for Piezo as a family,
-but should now point at GO:0140135.
+The mouse ISS cation-channel row (GO:0005261) and the InterPro mechanosensitive
+ion-channel row (GO:0008381) are both TOO_GENERAL. The accepted human IDA and
+IBA rows already specify mechanosensitive monoatomic cation channel activity
+(GO:0140135), a direct is_a child of both parents. The NEW GO:0015275 row
+captures the stretch-activated calcium conductance measured in the human channel.
+[Gnanasambandam et al.](https://doi.org/10.1371/journal.pone.0125503)
+
+Two broader transport rows
+are already covered. Coste et al. showed cation conduction by full-length mouse
+Piezo1. Gnanasambandam et al. measured single-channel conductance for several
+cations in HEK293 cells expressing human PIEZO1. The accepted human activity
+entails monoatomic cation transmembrane transport (GO:0098655) through the
+part_of relation on GO:0008324. Both monoatomic cation transport (GO:0006812)
+and monoatomic ion transmembrane transport (GO:0034220) are ancestors of that
+process. [Coste et al.](https://doi.org/10.1126/science.1193270) ·
+[Gnanasambandam et al.](https://doi.org/10.1371/journal.pone.0125503)
 
 The GO ion-channel convention from issue #7187 matters for PIEZO1, but the best
 fit for human Ca2+ permeation is the stretch-activated Ca2+ child. PMID:25955826
@@ -50,8 +59,7 @@ localization rather than a demonstrated human core location.
 
 Human endothelial cells need PIEZO1 for the full calcium response to flow
 [source: PMID:25119035 "Piezo1 depletion and GsMTx4 were found to suppress shear stress-evoked Ca2+ entry in HUVECs"]. Sustained flow also changes cell shape
-[source: PMID:25119035 "We therefore measured alignment of HUVECs and found it to be suppressed by Piezo1 depletion or GsMTx4"]. The flow assay supports a separate
-IMP row for GO:0071498. Ranade et al. independently observed impaired
+[source: PMID:25119035 "We therefore measured alignment of HUVECs and found it to be suppressed by Piezo1 depletion or GsMTx4"]. This experiment established the general shear response (GO:0071498). Ranade et al. independently observed impaired
 alignment of cells and stress fibers
 [source: PMID:24958852 "loss of Piezo1 in endothelial cells leads to deficits in stress fiber and cellular orientation in response to shear stress"].
 
@@ -65,3 +73,13 @@ contribute to the m-calpain response [source: PMID:17596297 "physiological shear
 [source: PMID:17596297 "This activity is facilitated primarily through the PI3K pathway"].
 
 [Endothelial shear-response module](../../../modules/piezo1_endothelial_shear_response.yaml)
+
+## Laminar and oscillatory flow in human arterial endothelium
+
+Albarrán-Juárez et al. prealigned human umbilical artery endothelial cells under laminar flow for 24 hours. They compared PIEZO1 siRNA with scrambled control siRNA. Renewed high laminar flow along the cell axis increased eNOS phosphorylation in controls, and PIEZO1 knockdown blocked it (Figure 5A). Oscillatory flow activated NF-κB instead, and PIEZO1 knockdown blocked this response (Figure 5B). Their separate disturbed-flow experiments found PIEZO1-dependent ATP release and reduced adhesion of THP-1 monocytes to the endothelial monolayer after knockdown. The human cell experiments supply both IMP assignments. [Albarrán-Juárez et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6170174/)
+
+Li et al. measured calcium entry and alignment in human umbilical **vein** endothelial cells. These experiments establish how the channel participates in shear responses. The arterial siRNA comparison above identifies the two flow patterns and their distinct downstream readouts. [Li et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4230887/)
+
+QuickGO places both GO:0097700 and GO:0097706 under GO:0097699 and GO:0071498 by is_a/part_of. Neither has a more specific descendant. The two proposals therefore cover the previous general shear term. The local endothelial shear module models calcium entry and alignment. Reactome includes PIEZO1 in both the laminar and disturbed-flow pathways, and the GO-CAM index has no human PIEZO1 activity. [Laminar-flow pathway](https://reactome.org/content/detail/R-HSA-9856530) · [Disturbed-flow pathway](https://reactome.org/content/detail/R-HSA-9860927)
+
+QuickGO exact-term searches on 2026-12-31 found neither term on human PIEZO1, PIEZO2, TRPV4 or PKD2. AKT1 and PDPK1 carry the laminar term, and ABL1 and PTK2 carry the oscillatory term, by TAS from the respective Reactome pathways. Each PIEZO1 proposal rests on a human experiment specific to its flow pattern.

@@ -6,7 +6,7 @@
   PLP-dependent aminotransferase family. HPA: "Tissue enriched (liver)".
 - Catalyzes the FIRST/committed step of L-tyrosine catabolism:
   L-tyrosine + 2-oxoglutarate = 3-(4-hydroxyphenyl)pyruvate + L-glutamate. EC 2.6.1.5; RHEA:15093.
-  [UniProt P17735 CATALYTIC ACTIVITY, "L-tyrosine + 2-oxoglutarate = 3-(4-hydroxyphenyl)pyruvate + L-glutamate"]
+  [source: file:human/TAT/TAT-uniprot.txt "L-tyrosine + 2-oxoglutarate = 3-(4-hydroxyphenyl)pyruvate + L-glutamate"] (UniProt P17735 CATALYTIC ACTIVITY)
 - FUNCTION (UniProt): "Transaminase involved in tyrosine breakdown. Converts tyrosine to
   p-hydroxyphenylpyruvate. Can catalyze the reverse reaction, using glutamic acid, with 2-oxoglutarate
   as cosubstrate (in vitro). Has much lower affinity and transaminase activity towards phenylalanine."
@@ -35,7 +35,7 @@
 ## Disease
 - Tyrosinemia type II (TYRSN2, Richner-Hanhart syndrome), MIM:276600: oculocutaneous tyrosinemia —
   palmoplantar keratosis, painful corneal ulcers, intellectual disability, from elevated plasma/urine
-  tyrosine. [UniProt DISEASE, "palmoplantar keratosis, painful corneal ulcers, and intellectual disability"]
+  tyrosine. [source: file:human/TAT/TAT-uniprot.txt "palmoplantar keratosis, painful corneal ulcers, and intellectual disability"] (UniProt DISEASE)
   Variant G362V (VAR_000560) in TYRSN2 [PMID:1357662].
 
 ## Regulation (classic glucocorticoid/glucagon/cAMP-inducible gene)
@@ -54,7 +54,7 @@
   genome-scale Y2H/AP-MS screens; body text of the papers does not discuss TAT specifically. Bare
   "protein binding" is uninformative for MF (curation guideline) -> MARK_AS_OVER_ANNOTATED.
 - GO:0042802 identical protein binding is corroborated by the documented homodimer
-  [UniProt SUBUNIT "Homodimer."] -> ACCEPT (self-association is real biology), though non-core.
+  [source: file:human/TAT/TAT-uniprot.txt "Homodimer."] (UniProt SUBUNIT) -> ACCEPT (self-association is real biology), though non-core.
 
 ## Deep research provenance
 - Falcon deep research (TAT-deep-research-falcon.md) did NOT land within the 8-minute poll

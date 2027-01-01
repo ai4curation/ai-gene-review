@@ -81,7 +81,7 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
 - **Mo-molybdopterin cofactor biosynthetic process (GO:0006777)** — the pathway MOCS1 initiates.
   Strong experimental (IMP/IDA) and mutational support; this is the core BP.
   UniProt: PATHWAY "Cofactor biosynthesis; molybdopterin biosynthesis."
-  [file:human/MOCS1/MOCS1-uniprot.txt; not found word for word: The first step, the conversion of GTP to cyclic pyranopterin]
+  [source: PMID:31996372 "The first step, the conversion of GTP to cyclic pyranopterin"] (cited before as file:human/MOCS1/MOCS1-uniprot.txt)
   IMP annotations to GO:0006777 rest on patient-mutation studies:
   - PMID:9731530 (Reiss et al. 1998, Nat Genet) — first identification of MOCS1 as the
     disease gene; mutations in both ORFs (moaA/moaC homologs) in MoCo-deficient patients.

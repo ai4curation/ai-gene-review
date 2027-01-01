@@ -14,8 +14,7 @@ in `genes/human/SLC10A1/`.
 
 - UniProt P26435 (NTCP_RAT), 362 aa; RGD:3681; paralogue Slc10a2/Asbt = RGD:3682
 - Family: bile acid:sodium symporter (BASS, TC 2.A.28); InterPro IPR002657
-  [`Slc10a1-uniprot.txt` "Belongs to the bile acid:sodium symporter (BASS) (TC 2.A.28)
-  family."]
+  [source: file:rat/Slc10a1/Slc10a1-uniprot.txt "Belongs to the bile acid:sodium symporter (BASS) (TC 2.A.28) family."]
 - Glycosylated, multi-pass membrane protein; seven predicted TM domains in the original
   cloning paper [source: PMID:1961729 "coding for a protein of 362 amino acids (calculated molecular mass 39 kDa) with five possible N-linked glycosylation sites and seven putative transmembrane domains"]
 

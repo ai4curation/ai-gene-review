@@ -21,9 +21,7 @@
 - UniProt function: "The alpha chain contains the guanine nucleotide binding site and alternates between
   an active, GTP-bound state and an inactive, GDP-bound state. Signaling by an activated GPCR promotes
   GDP release and GTP binding." (P08754 FUNCTION, by similarity to GNAI1 P08753).
-- RGS proteins act as GAPs on Gai3: [source: PMID:8774883 "RGS10 associates specifically with the activated forms of two related G-protein subunits, G alphai3, and G alphaz"] and ["RGS10 increases potently and
-  selectively the GTP hydrolytic activity of several members of the G alphai family, including G alphai3,
-  G alphaz, and G alpha0."]
+- RGS proteins act as GAPs on Gai3: [source: PMID:8774883 "RGS10 associates specifically with the activated forms of two related G-protein subunits, G alphai3, and G alphaz"] and [source: PMID:8774883 "RGS10 increases potently and selectively the GTP hydrolytic activity of several members of the G alphai family, including G alphai3, G alphaz, and G alpha0."]
 - Structural RGS/Galpha work [source: PMID:18434541 "RGS domain binding consequently accelerates Galpha-mediated GTP hydrolysis."]; RGS2 triple mutant gains Gai-directed GAP activity [source: PMID:19478087 "a trio of point mutations to RGS2 that elicits Galpha(i)-directed binding and GAP activities"]. Abstract-only in cache;
   the curator's IDA rows (GTPase activity, GDP binding, AC-inhibiting GPCR pathway, GTP metabolic
   process) were made from the full text.
@@ -35,8 +33,7 @@
 - GIRK channel: recombinant ai-3 stimulated atrial K+ channels [source: PMID:2535845 "r alpha i-3, activated either by guanosine 5'-(3-thio)triphosphate (GTP gamma S) or AlF-4, stimulated in a concentration-dependent manner single channel K+ currents in isolated atrial membrane patches"]. Note:
   the field subsequently attributed GIRK activation mainly to Gbetagamma; this alpha-subunit claim is
   historical and not used for a core-function term.
-- TRPC5: direct Gai3 effector with cryo-EM structure [source: PMID:37137991 "Here, we present the cryo-electron microscopy structures of the human transient receptor potential canonical 5 (TRPC5)-Gαi3 complexes with a 4:4 stoichiometry in lipid nanodiscs."] and ["Electrophysiological analysis shows that Gαi3 increases
-  the sensitivity of TRPC5 to phosphatidylinositol 4,5-bisphosphate (PIP2)"]. No GOA row captures an
+- TRPC5: direct Gai3 effector with cryo-EM structure [source: PMID:37137991 "Here, we present the cryo-electron microscopy structures of the human transient receptor potential canonical 5 (TRPC5)-Gαi3 complexes with a 4:4 stoichiometry in lipid nanodiscs."] and [source: PMID:37137991 "Electrophysiological analysis shows that Gαi3 increases the sensitivity of TRPC5 to phosphatidylinositol 4,5-bisphosphate (PIP2)"]. No GOA row captures an
   ion-channel-regulator MF; left as a suggested question rather than a NEW row.
 
 ### Non-receptor GEFs (GBA motif proteins): GIV/Girdin, DAPLE, PLCD4
@@ -66,8 +63,7 @@
 ### Disease
 
 - Auriculocondylar syndrome 1 (ARCND1), dominant missense (e.g. G40R in G1 motif) [source: PMID:22560091 "We used exome sequencing of five probands and identified two novel (exclusive to the patient and/or family studied) missense mutations in PLCB4 and a shared mutation in GNAI3 in two unrelated probands."] and
-  ["We suggest that PLCB4 and GNAI3 are core signaling molecules of the endothelin-1-distal-less homeobox
-  5 and 6 (EDN1-DLX5/DLX6) pathway."]; additional case [source: PMID:23315542 "one heterozygous GNAI3 missense mutation"]. Interesting mechanistically: a Gi alpha in an EDNRA (Gq-coupled) pathway; dominant
+  [source: PMID:22560091 "We suggest that PLCB4 and GNAI3 are core signaling molecules of the endothelin-1-distal-less homeobox 5 and 6 (EDN1-DLX5/DLX6) pathway."]; additional case [source: PMID:23315542 "one heterozygous GNAI3 missense mutation"]. Interesting mechanistically: a Gi alpha in an EDNRA (Gq-coupled) pathway; dominant
   interference proposed.
 
 ### Background paper checked (Deutsch et al. 2026, PMID:42870023)

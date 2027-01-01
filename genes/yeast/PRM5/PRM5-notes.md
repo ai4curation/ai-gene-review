@@ -11,7 +11,7 @@ molecular function and unknown biological role**. The deliverable is an honest
 
 - Standard name PRM5 ("Pheromone-Regulated Membrane protein 5"); systematic YIL117C; verified ORF.
 - 318 aa, ~34.7 kDa (UniProt P40476).
-- Paralog **YNL058C** (arose from the whole-genome duplication) [SGD locus page, "Paralog: YNL058C (arose from whole genome duplication)"].
+- Paralog **YNL058C** (arose from the whole-genome duplication) [SGD locus page; not in our copy: Paralog: YNL058C (arose from whole genome duplication)].
 - UniProt: `PE 1: Evidence at protein level` (protein identified in MS studies), but this is
   identification-level evidence only; no direct functional assay exists.
 

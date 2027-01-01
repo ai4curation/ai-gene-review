@@ -8,8 +8,7 @@
   `btl-deep-research-manual.md` from the cached publications.
 - Key reading: PMID:23029159 (Zpr1, full text). Btl's role in terminal-cell lumen formation is
   inferred only from gain-of-function (λbtl) epistasis with Zpr1; loss-of-function could not be
-  tested ["We could not directly test loss of FGFR in lumen development because tracheal cells mutant
-  for btl fail to outgrow or undergo branching"]. Kept as non-core.
+  tested [source: PMID:23029159 "We could not directly test loss of FGFR in lumen development because tracheal cells mutant for btl fail to outgrow or undergo branching"]. Kept as non-core.
 
 ## Decisions worth flagging
 
@@ -21,7 +20,7 @@
   ("portion of the airway that attaches to the bronchi"); the insect structure is GO:0007424 open
   tracheal system development. MODIFY.
 - GO:0045887 positive regulation of synaptic assembly at NMJ (IGI, PMID:21300852): btl/+ alone has no
-  NMJ phenotype ["how24BGAL4; btldev1/+ animals do not show any significant effects on the NMJ"]; only
+  NMJ phenotype [source: PMID:21300852 "how24BGAL4; btldev1/+ animals do not show any significant effects on the NMJ"]; only
   enhances Smn knockdown. Marked over-annotated.
 - Kinase MF rows (protein kinase, PTK, TM RTK) modified to GO:0005007 FGFR activity, which is supported
   by ligand (Bnl) identification, Dof phosphorylation and ligand-receptor colocalization.

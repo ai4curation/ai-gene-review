@@ -11,7 +11,7 @@ provider call was made.
 
 - Donkey 481 aa vs human 345 aa: 97.1% identity over all 345 human residues
   [source: file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS.md "with 97.1% identity across 345 paired residues"].
-- Donkey residues 339-474 have no human counterpart [RESULTS.md "donkey residues 339-474."]; human
+- Donkey residues 339-474 have no human counterpart [source: file:EQUAS/NDEL1/NDEL1-bioinformatics/RESULTS.md "donkey residues 339-474."] (RESULTS.md); human
   canonical sequence runs to ...SSAP(338) then GMLPLSV, and none of the three human isoforms has the donkey
   extension (human VAR_SEQ at 316..345 gives isoforms 2 and 3 with different C-termini). Whether this is a
   real exon or a gene-model artefact is unknown. All characterized human regions (LIS1-binding coiled coil,
@@ -20,11 +20,9 @@ provider call was made.
 ## Function (human/rodent, transferred)
 
 - Dynein regulator via LIS1 [source: file:human/NDEL1/NDEL1-uniprot.txt "Also positively regulates the activity of the minus-end directed microtubule motor protein dynein."].
-- Centrosome microtubule anchoring [human UniProt "Required for organization of the cellular microtubule
-  array and microtubule anchoring at the centrosome."].
-- Neuronal migration [human UniProt "Also required during brain development for the migration of newly
-  formed neurons from the ventricular/subventricular zone toward the cortical plate."].
-- Kinetochore via CENP-F [human UniProt "Localizes to the kinetochore in a CENPF-dependent manner."].
+- Centrosome microtubule anchoring [source: file:human/NDEL1/NDEL1-uniprot.txt "Required for organization of the cellular microtubule array and microtubule anchoring at the centrosome."] (human UniProt).
+- Neuronal migration [source: file:human/NDEL1/NDEL1-uniprot.txt "Also required during brain development for the migration of newly formed neurons from the ventricular/subventricular zone toward the cortical plate."] (human UniProt).
+- Kinetochore via CENP-F [source: file:human/NDEL1/NDEL1-uniprot.txt "Localizes to the kinetochore in a CENPF-dependent manner."] (human UniProt).
 - Family review: cytoskeletal motor regulator activity is family-wide; kinesin complex not applicable
   [source: file:interpro/panther/PTHR10921/PTHR10921-review.yaml "No member is a kinesin subunit."].
 

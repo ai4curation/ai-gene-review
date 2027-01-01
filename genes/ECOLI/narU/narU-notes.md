@@ -16,4 +16,4 @@ The E. coli panel is a physiological comparison, not an autonomous assimilatory 
 
 ## Module completion pass, 2026-11-03
 
-Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0015291 secondary active transmembrane transporter activity (ARBA IEA): UNDECIDED -> KEEP_AS_NON_CORE. The GO definition includes both symporters and antiporters [GO:0015291 "Secondary active transporters include symporters and antiporters."], and every coupling mode proposed for NarU (antiport, H+-coupled transport) is one of them; only the child mode is unresolved.
+Resolved the remaining UNDECIDED row so the review can be COMPLETE for the bacterial assimilatory nitrate reduction module. GO:0015291 secondary active transmembrane transporter activity (ARBA IEA): UNDECIDED -> KEEP_AS_NON_CORE. The GO definition includes both symporters and antiporters [GO:0015291; not in our copy: Secondary active transporters include symporters and antiporters.], and every coupling mode proposed for NarU (antiport, H+-coupled transport) is one of them; only the child mode is unresolved.

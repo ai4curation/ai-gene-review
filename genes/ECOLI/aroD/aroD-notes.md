@@ -15,7 +15,7 @@ No PTHR43699 family review exists yet (being written separately).
 
 - Type I 3-dehydroquinase; catalyses step 3 of the shikimate (chorismate) pathway,
   3-dehydroquinate = 3-dehydroshikimate + H2O (EC 4.2.1.10, RHEA:21096).
-  [UniProt P05194 CC FUNCTION "Catalyzes the cis-dehydration of 3-dehydroquinate (DHQ) and introduces the first double bond of the aromatic ring to yield 3-dehydroshikimate."]
+  [source: file:ECOLI/aroD/aroD-uniprot.txt "Catalyzes the cis-dehydration of 3-dehydroquinate (DHQ) and introduces the first double bond of the aromatic ring to yield 3-dehydroshikimate."] (UniProt P05194 CC FUNCTION)
 - Purified enzyme: [source: PMID:2950851 "Homogeneous enzyme with specific activity 163 units/mg of protein was obtained in 19% overall yield."]
   Catalytic properties [source: PMID:2950851 "shown to be very similar to those of the biosynthetic 3-dehydroquinase component of the arom multifunctional enzyme of Neurospora crassa"].
 - Kinetics: Km 17-18 uM for 3-dehydroquinate, kcat 142 s-1 (UniProt BIOPHYSICOCHEMICAL PROPERTIES, from PMID:2950851 and PMID:7592767).

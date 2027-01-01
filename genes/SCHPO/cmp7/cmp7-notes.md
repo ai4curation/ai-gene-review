@@ -19,9 +19,7 @@ late sealing assembly containing Vps24 and Did4 that closes the NE in interphase
   sealing function that ultimately closes the NE in interphase. This is the
   experimental basis of the GO term GO:0180024 *membrane grommet activity* and the
   specific cellular location GO:0180028 *mitotic spindle pole body attachment site*.
-  ["A grommet-like function is required to restrict the NE hole in anaphase B,
-  whereas replacement of Cmp7 by a sealing module ultimately closes the NE in
-  interphase."]
+  [source: PMID:37783794 "A grommet-like function is required to restrict the NE hole in anaphase B, whereas replacement of Cmp7 by a sealing module ultimately closes the NE in interphase."]
 
 - **Recruitment by Lem2 (genetic and physical interaction).**
   PMID:28242692 (Gu et al. 2017, PNAS) established Lem2–cmp7 as the conserved

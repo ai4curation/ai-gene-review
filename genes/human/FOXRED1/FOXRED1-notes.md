@@ -37,17 +37,11 @@ unknown.
   I drops to ~10%, complex I activity is reduced, and cells cannot grow on galactose. An
   ~815 kDa late-stage intermediate forms transiently but, without FOXRED1, breaks down to an
   ~475 kDa complex instead of maturing. FOXRED1 co-immunoprecipitates with a number of
-  complex I subunits. [PMID_25678554 abstract: "FOXRED1 is involved in mid-late stages of
-  complex I assembly"; "Cells lacking FOXRED1 had ∼10% complex I levels, reduced complex I
-  activity, and were unable to grow on galactose media"; "FOXRED1 was found to
-  co-immunoprecipitate with a number of complex I subunits"]
+  complex I subunits. [source: PMID:25678554 "FOXRED1 is involved in mid-late stages of complex I assembly"] [source: PMID:25678554 "Cells lacking FOXRED1 had ∼10% complex I levels, reduced complex I activity, and were unable to grow on galactose media"] [source: PMID:25678554 "FOXRED1 was found to co-immunoprecipitate with a number of complex I subunits"] (PMID_25678554 abstract)
 - Fassone et al. 2010 (PMID:20858599, disease/knockdown): FOXRED1 is described as a
   "complex I-specific molecular chaperone"; silencing in human fibroblasts reduced complex I
   steady-state levels and activity, and lentiviral FOXRED1 rescued the deficiency in patient
-  fibroblasts. [PMID_20858599 abstract: "Silencing of FOXRED1 in human fibroblasts resulted
-  in reduced complex I steady-state levels and activity, while lentiviral-mediated FOXRED1
-  transgene expression rescued complex I deficiency in the patient fibroblasts"; "is now
-  shown to be a complex I-specific molecular chaperone"]
+  fibroblasts. [source: PMID:20858599 "Silencing of FOXRED1 in human fibroblasts resulted in reduced complex I steady-state levels and activity, while lentiviral-mediated FOXRED1 transgene expression rescued complex I deficiency in the patient fibroblasts"] [source: PMID:20858599 "is now shown to be a complex I-specific molecular chaperone"] (PMID_20858599 abstract)
 
 ### Subunit / association
 - Associates with components of the mitochondrial respiratory chain complex I (SUBUNIT,

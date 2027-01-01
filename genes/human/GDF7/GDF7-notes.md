@@ -7,7 +7,7 @@ publications, the UniProt record, and the GOA file.
 ## Summary of function
 
 GDF7, also called BMP-12, is a secreted, disulfide-linked homodimeric TGF-beta/BMP-family ligand
-[UniProt Q7Z4P5 CC:SUBUNIT "Homodimer; disulfide-linked"; CC:SUBCELLULAR LOCATION "Secreted"]. Unlike
+[source: file:human/GDF7/GDF7-uniprot.txt "Homodimer; disulfide-linked"] (UniProt Q7Z4P5 CC:SUBUNIT) [source: file:human/GDF7/GDF7-uniprot.txt "Secreted"] (CC:SUBCELLULAR LOCATION). Unlike
 GDF3 it is a clean BMP-type **agonist**.
 
 Mazerbourg et al. deorphanised GDF7: recombinant GDF7 (with GDF6/BMP10) shows "bioactivities based on

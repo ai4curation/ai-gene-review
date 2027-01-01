@@ -12,10 +12,10 @@ DONKEY40 cohort review. Unreviewed TrEMBL entry, 506 aa, "Protein numb homolog".
 - 97.03% identity to human NUMB over 505 aligned residues; exon structure matches human isoform 5 (P49757-5): retains PTB insert (human 68-78), lacks human 219-316 and 366-413 [source: file:EQUAS/NUMB/NUMB-bioinformatics/RESULTS.md "Its exon structure matches human isoform 5 (P49757-5, 505 aa)"].
 
 ## Biology (from human/mouse)
-- Endocytic protein regulating clathrin-mediated receptor endocytosis [human UniProt "Regulates clathrin-mediated receptor endocytosis"; PMID:18657069 "Numb is an endocytic protein that is proposed to influence clathrin-coated pit assembly"].
+- Endocytic protein regulating clathrin-mediated receptor endocytosis [source: file:human/NUMB/NUMB-uniprot.txt "Regulates clathrin-mediated receptor endocytosis"] (human UniProt) [source: PMID:18657069 "Numb is an endocytic protein that is proposed to influence clathrin-coated pit assembly"].
 - T102A mutant disrupts transferrin and LDL internalization [source: PMID:18657069 "potently disrupts transferrin and low-density lipoprotein internalization"].
 - Localizes to plasma membrane (peripheral, cytoplasmic side) and endosome membrane [human UniProt SUBCELLULAR LOCATION].
-- Neurogenesis: maintains radial glial progenitors (mouse genetics) [human UniProt "Plays a role in the process of neurogenesis"].
+- Neurogenesis: maintains radial glial progenitors (mouse genetics) [source: file:human/NUMB/NUMB-uniprot.txt "Plays a role in the process of neurogenesis"] (human UniProt).
 - Notch antagonism is classical literature for Numb, but neither human nor mouse GOA carries a Notch-pathway term; not proposed as NEW (comparator/convention check).
 
 ## Decisions
@@ -37,7 +37,7 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research-falco
 - Re-confirmed: neither human nor mouse NUMB carries any Notch-pathway GO term in QuickGO; no Notch NEW proposed.
 
 ### Decisions (changed vs previous)
-- All 5 GOA rows: same actions as before (4 ACCEPT, neurogenesis KEEP_AS_NON_CORE), with strengthened support: mouse papers PMID:17589506 [basolateral cadherin insertion; "localizes to adherens junction-associated vesicles"] and PMID:12410312 ["play redundant but critical roles in maintaining neural progenitor cells during embryogenesis"] cached and cited; PMID:17174898 cached for postnatal SVZ.
+- All 5 GOA rows: same actions as before (4 ACCEPT, neurogenesis KEEP_AS_NON_CORE), with strengthened support: mouse papers PMID:17589506 [source: PMID:17589506 "localizes to adherens junction-associated vesicles"] (basolateral cadherin insertion) and PMID:12410312 [source: PMID:12410312 "play redundant but critical roles in maintaining neural progenitor cells during embryogenesis"] cached and cited; PMID:17174898 cached for postnatal SVZ.
 - NEW GO:2000369 retained, reason expanded (participation, subfamily, motif conservation, PAINT omission).
 - Description rewritten to mention isoform status, DPF/NPF motifs and adherens-junction role.
 

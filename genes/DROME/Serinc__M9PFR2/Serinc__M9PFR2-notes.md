@@ -60,11 +60,8 @@ though subdomain B as a whole is not.
 On isoform A, by direct assay:
 
 - hexamer of ten-TM protomers in two subdomains [source: PMID:31907454 "Each of the six identical DmSERINC subunits consists of ten transmembrane helices (TM) arranged into two subdomains"];
-- a groove in subdomain B with an acyl chain in the map ["the cryo-EM map revealed presence of
-  an acyl chain bound at this site"];
-- lipid-dependent stabilisation ["addition of phosphatidylserine, cholesterol or sulfatide
-  increased DmSERINC and SERINC5 protein thermostability, while cardiolipin stabilised
-  DmSERINC only"] and PS-sensitive HDX around that groove.
+- a groove in subdomain B with an acyl chain in the map [source: PMID:31907454 "the cryo-EM map revealed presence of an acyl chain bound at this site"];
+- lipid-dependent stabilisation [source: PMID:31907454 "addition of phosphatidylserine, cholesterol or sulfatide increased DmSERINC and SERINC5 protein thermostability, while cardiolipin stabilised DmSERINC only"] and PS-sensitive HDX around that groove.
 
 On the gene product generically: FlyBase records mass-spectrometric detection in an adult
 head membrane fraction (Aradska et al. 2015, PMID:26201256) — gene-level and
@@ -72,8 +69,7 @@ high-throughput, not isoform-resolved.
 
 Not established for any fly isoform: lipid transport/scrambling activity, native
 compartment, loss-of-function phenotype, a physiological process. The HIV-1 restriction
-result ["Ectopic expression of DmSERINC during production of Nef-deficient HIV-1 virions
-strongly suppressed their infectivity"] is a heterologous assay in human cells and is not a
+result [source: PMID:31907454 "Ectopic expression of DmSERINC during production of Nef-deficient HIV-1 virions strongly suppressed their infectivity"] is a heterologous assay in human cells and is not a
 fly process. The authors themselves say "The conserved cellular functions of SERINCs remain
 unclear".
 

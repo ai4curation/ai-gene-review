@@ -11,8 +11,7 @@ No deep-research provider was available, so the search was by hand:
 
 - Core activity is non-receptor tyrosine kinase, EC 2.7.10.2, autophosphorylating at Tyr402
   [source: file:human/PTK2B/PTK2B-uniprot.txt "Activated by autophosphorylation at Tyr-402"].
-- Ca2+ activation is indirect [file UniProt "this activation is indirect and may be mediated by
-  calcium-mediated production of reactive oxygen species (ROS)"].
+- Ca2+ activation is indirect [source: file:human/PTK2B/PTK2B-uniprot.txt "this activation is indirect and may be mediated by calcium-mediated production of reactive oxygen species (ROS)"] (UniProt).
 - Mechanism: pTyr402 recruits SRC SH2 [source: PMID:8849729 "binding of the SH2 domain of Src to tyrosine 402 of Pyk2 and activation of Src"].
 
 ## Notable decisions

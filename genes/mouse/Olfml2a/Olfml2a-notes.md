@@ -10,7 +10,7 @@
 - Full text: PMC1180717 (PMID:15836428) and PMC2529034 (PMID:18757743) are not downloadable as XML from PMC (publisher restriction); both cached abstract-only. A web search found no further functional study (a commercial Cas9 knockout strain exists, unpublished phenotype).
 
 ### Identity / evolutionary grounding
-- UniProt: PANTHER PTHR23192:SF29 (OLFACTOMEDIN-LIKE PROTEIN 2A) ["DR   PANTHER; PTHR23192:SF29; OLFACTOMEDIN-LIKE PROTEIN 2A; 1."]; same subfamily as human Q68BL7. Paralog Olfml2b (photomedin-2) is a separate subfamily member of the OLFML2 clade.
+- UniProt: PANTHER PTHR23192:SF29 (OLFACTOMEDIN-LIKE PROTEIN 2A) [source: file:mouse/Olfml2a/Olfml2a-uniprot.txt "PANTHER; PTHR23192:SF29; OLFACTOMEDIN-LIKE PROTEIN 2A; 1."]; same subfamily as human Q68BL7. Paralog Olfml2b (photomedin-2) is a separate subfamily member of the OLFML2 clade.
 - PAINT root node PTN000573635 carries extracellular region (Olfml2a MGI:2444741 is itself a donor — expected, not circular) and signal transduction (donors myocilin Q99972, MGI:1202864, MGI:1860437; none in the OLFML2 subfamily).
 - PAINT did not propagate ECM binding or ECM organization from Olfml2a; the PTHR23192 family review rates ECM organization UNRESOLVED.
 

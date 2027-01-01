@@ -11,11 +11,11 @@
   [source: file:PSEPK/cheA/cheA-uniprot.txt "DOMAIN 2..106 /note= ... HPt"].
 - The strongest KT2440 phenotype is in chemotaxis rather than generic signaling:
   Lopez-Farfan et al. report that `a cheA2 mutant was entirely deficient in MRE
-  chemotaxis` [DOI:10.3389/fmicb.2019.00078; quoted from the paper, not in our copy: a cheA2 mutant was entirely deficient in MRE chemotaxis].
+  chemotaxis` [source: PMID:30761113 "a cheA2 mutant was entirely deficient in MRE chemotaxis"] (cited before as DOI:10.3389/fmicb.2019.00078).
 - The same paper separates paralog function: `cheA1` affected c-di-GMP and
   biofilm formation, whereas `cheA2` mapped to the classical chemotaxis pathway
-  [DOI:10.3389/fmicb.2019.00078; quoted from the paper, not in our copy: a mutant in cheA1 showed reduced c-di-GMP levels and impaired biofilm formation]
-  [DOI:10.3389/fmicb.2019.00078; quoted from the paper, not in our copy: indicating the existence of homologs of the P. aeruginosa wsp and che (chemotaxis) pathways].
+  [source: PMID:30761113 "a mutant in cheA1 showed reduced c-di-GMP levels and impaired biofilm formation"] (cited before as DOI:10.3389/fmicb.2019.00078)
+  [source: PMID:30761113 "indicating the existence of homologs of the P. aeruginosa wsp and che (chemotaxis) pathways"] (cited before as DOI:10.3389/fmicb.2019.00078).
 - Annotation consequences:
   keep `protein histidine kinase activity`, `phosphorelay signal transduction
   system`, and `chemotaxis`; demote or remove broader parent terms like

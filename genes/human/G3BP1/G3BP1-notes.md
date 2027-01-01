@@ -233,8 +233,7 @@ false, which is why this is `MARK_AS_OVER_ANNOTATED` rather than `REMOVE`.
 ## The endoribonuclease claim
 
 PMID:11604510 reported G3BP1 as a phosphorylation-dependent endoribonuclease
-["G3BP exclusively cleaves between cytosine and adenine (CA) after a specific interaction
-with RNA through the carboxyl-terminal RRM-type RNA binding motif."]. UniProt hedges it
+[source: PMID:11604510 "G3BP exclusively cleaves between cytosine and adenine (CA) after a specific interaction with RNA through the carboxyl-terminal RRM-type RNA binding motif."]. UniProt hedges it
 ("May also act as a phosphorylation-dependent sequence-specific endoribonuclease in vitro"),
 and — importantly for this review — **GOA carries no endoribonuclease term for G3BP1**
 (`GO:0004521` is absent from the GOA file). So there is nothing to review, and proposing it
@@ -243,9 +242,7 @@ no-catalytic-residues profile as the helicase, and a 2010 secondary source still
 it only as attributed [source: PMID:20180778 "G3BP1 is also an RNA-binding protein with endoribonuclease activity that is recruited to 'stress granules' after stress stimuli."].
 Recorded instead as a `suggested_questions` entry. The same paper's Ser149 result is real
 and is why the `GO:0005634 nucleus` rows are kept (non-core):
-["A G3BP mutant in which this serine is changed to alanine remains exclusively cytoplasmic,
-whereas a glutamate for serine substitution that mimics the charge of a phosphorylated
-serine is translocated to the nucleus."]
+[source: PMID:11604510 "A G3BP mutant in which this serine is changed to alanine remains exclusively cytoplasmic, whereas a glutamate for serine substitution that mimics the charge of a phosphorylated serine is translocated to the nucleus."]
 
 ## ComplexPortal rows
 

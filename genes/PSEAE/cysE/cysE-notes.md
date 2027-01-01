@@ -5,15 +5,10 @@
 - Deep research could not be generated: no provider API keys are available in
   this session. No `-deep-research-*.md` file was created.
 - Key literature: PMID:42278617 (full text). It validates PA3816 as the major
-  SAT ["In this work, we have identified and validated PA3816 as the major
-  serine acetyltransferase"], shows deletion gives cysteine auxotrophy
-  ["Deletion of cysE resulted in a marked cysteine auxotrophy under the
-  conditions tested"], and shows no CysK regulation ["The results of the enzyme
-  characterization in vitro suggest that PaCysE activity is not regulated by
-  CysK"].
+  SAT [source: PMID:42278617 "In this work, we have identified and validated PA3816 as the major serine acetyltransferase"], shows deletion gives cysteine auxotrophy
+  [source: PMID:42278617 "Deletion of cysE resulted in a marked cysteine auxotrophy under the conditions tested"], and shows no CysK regulation [source: PMID:42278617 "The results of the enzyme characterization in vitro suggest that PaCysE activity is not regulated by CysK"].
 - PA2105 (Q9I210) is a second PTHR42811:SF5 paralog in PAO1; the paper notes
-  ["PA2105 encodes a probable acetyltransferase and interestingly co-occurs
-  with a probable cysteine synthase (PA2104)."] but it does not compensate for
+  [source: PMID:42278617 "PA2105 encodes a probable acetyltransferase and interestingly co-occurs with a probable cysteine synthase (PA2104)."] but it does not compensate for
   PA3816 loss.
 - The UniProt record is unreviewed; its reaction and location lines are ARBA
   and were not cited.

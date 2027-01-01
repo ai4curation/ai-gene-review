@@ -26,9 +26,7 @@ here, so no provider file was generated.
 ### Evidence
 
 - Localization (thesis, unrefereed): N- and C-terminal GFP fusions of DdMVK expressed in amoebae are
-  cytosolic, despite a putative N-terminal PTS2 (KIILFGEHA) [thesis "Fluorescence in amoebae
-  transformed with either of the two constructs was in the cytosol"; "Hence, it appears that the
-  putative PTS2 does not direct DdMVK to the peroxisomes."]. In the same work PMK (via a C-terminal
+  cytosolic, despite a putative N-terminal PTS2 (KIILFGEHA) [thesis; not in our copy: Fluorescence in amoebae transformed with either of the two constructs was in the cytosol; Hence, it appears that the putative PTS2 does not direct DdMVK to the peroxisomes.]. In the same work PMK (via a C-terminal
   PTS1, -PKL) and FDP synthase are peroxisomal, HMG-CoA reductase is in the ER, and MVK, MVD,
   HMGS isozyme A and IDI are cytosolic. FDP synthase was published as peroxisomal (PTS2-dependent)
   [source: PMID:22849378 "A fusion protein between FDPS and GFP (green fluorescent protein) was found, in D. discoideum, to localize to peroxisomes"].

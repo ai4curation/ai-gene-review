@@ -11,31 +11,21 @@ captured.
 ## Key primary literature (human protein unless stated)
 
 - PMID:2844164 (Muller 1988, cloning). Identifies a stromelysin-2 transcript in human tumours;
-  sequence-level argument only ["A comparison of the cDNA-derived amino acid sequences of
-  stromelysin-2 and pump-1 with the known sequences of stromelysin and collagenase reveals
-  significant similarities, with conservation of sequence motifs believed to have functional
-  importance in metalloproteinase action."]. Source of the PINC TAS rows.
+  sequence-level argument only [source: PMID:2844164 "A comparison of the cDNA-derived amino acid sequences of stromelysin-2 and pump-1 with the known sequences of stromelysin and collagenase reveals significant similarities, with conservation of sequence motifs believed to have functional importance in metalloproteinase action."]. Source of the PINC TAS rows.
 - PMID:2548603 (Nicholson 1989). Recombinant human stromelysin-2 from COS cells is an active,
   metalloproteinase-inhibitor-sensitive enzyme that degrades collagens III, IV, V, fibronectin
-  and gelatins, and activates procollagenase in vitro ["This system has allowed us to prepare
-  transin and stromelysin 2 as active proteinases that are inhibited by inhibitors of
-  metalloproteinases."; "both transin and stromelysin 2 are capable of activating procollagenase
-  in vitro."]. Direct evidence for GO:0004222, ECM disassembly, zymogen activation.
+  and gelatins, and activates procollagenase in vitro [source: PMID:2548603 "This system has allowed us to prepare transin and stromelysin 2 as active proteinases that are inhibited by inhibitors of metalloproteinases."] [source: PMID:2548603 "both transin and stromelysin 2 are capable of activating procollagenase in vitro."]. Direct evidence for GO:0004222, ECM disassembly, zymogen activation.
 - PMID:9578462 (Nakamura 1998). ProMMP-10 purified from culture media of human OSC-20 cells
   (secreted); APMA activation; MMP-10 activates proMMP-9 (Arg87-Phe88 cleavage) and proMMP-7, not
-  proMMP-2 or proMMP-3 ["ProMMP-9 (progelatinase B) is activated by MMP-10 to its full activity";
-  "MMP-10 also activates proMMP-7 (promatrilysin) up to about 60% of the full activity"].
+  proMMP-2 or proMMP-3 [source: PMID:9578462 "ProMMP-9 (progelatinase B) is activated by MMP-10 to its full activity"] [source: PMID:9578462 "MMP-10 also activates proMMP-7 (promatrilysin) up to about 60% of the full activity"].
 - PMID:8631328 (Knauper 1996). Active stromelysin-2 activates neutrophil procollagenase (MMP-8)
-  by cleaving Gly78-Phe79 ["Neutrophil procollagenase (MMP-8) was efficiently activated by
-  incubation with active stromelysin 2 (MMP-10)."]. PMID:7978810 is the meeting abstract version
+  by cleaving Gly78-Phe79 [source: PMID:8631328 "Neutrophil procollagenase (MMP-8) was efficiently activated by incubation with active stromelysin 2 (MMP-10)."]. PMID:7978810 is the meeting abstract version
   (no abstract text).
 - PMID:15870107 (Saunders 2005). In human endothelial capillary tube cultures, proMMP-10 is
   induced, activated by serine proteases, and MMP-10 activates MMP-1; siRNA to MMP-10 delays tube
-  regression ["ECs expressing increased levels of MMP-10 activated MMP-1 to a greater degree than
-  control ECs."].
+  regression [source: PMID:15870107 "ECs expressing increased levels of MMP-10 activated MMP-1 to a greater degree than control ECs."].
 - PMID:1649600 (Murphy 1991). Quantitative comparison: stromelysins degrade proteoglycan and
-  native type IV collagen; poor elastases ["The gelatinases and PUMP were markedly more active in
-  the degradation of elastin than were the stromelysins."]. Basis of the Reactome elastin and
+  native type IV collagen; poor elastases [source: PMID:1649600 "The gelatinases and PUMP were markedly more active in the degradation of elastin than were the stromelysins."]. Basis of the Reactome elastin and
   collagen IV reactions.
 - PMID:7694569 (Nguyen 1993). Recombinant human stromelysin-2 degrades aggrecan and cleaves link
   protein at His16-Ile17 and Leu25-Leu26.
@@ -56,8 +46,7 @@ captured.
   (supplemental fig.). In vivo DMKN processing in K14-MMP10 mouse epidermis.
 - PMID:9662124 (Bord 1998). In human developing bone SL-2 (MMP10) is cell-associated and active
   (in situ zymography), unlike SL-1 (MMP3), which sits in the matrix as latent proenzyme
-  ["SL-2 showed intense cell-associated staining at sites of resorption in areas of endochondral
-  ossification"]. Relevant to the extracellular matrix CC rows.
+  [source: PMID:9662124 "SL-2 showed intense cell-associated staining at sites of resorption in areas of endochondral ossification"]. Relevant to the extracellular matrix CC rows.
 - PMID:22104553 (Orbe 2011). MMP-10 enhances tPA-induced fibrinolysis in vitro via TAFI
   inactivation; mouse Mmp10-/- stroke models; recombinant human MMP-10 rescues. Abstract only;
   positive regulation of fibrinolysis is plausible but indirect (inactivation of TAFI) and not

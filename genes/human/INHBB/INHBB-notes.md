@@ -16,25 +16,20 @@ ontology/PubMed lookups.
 ## Identity / family
 - Inhibin beta-B chain; AltName activin beta-B chain. Precursor of 407 aa: signal peptide
   (1-28), propeptide (29-292), mature chain (293-407). Secreted
-  [UniProt P09529 "SUBCELLULAR LOCATION: Secreted"].
+  [source: file:human/INHBB/INHBB-uniprot.txt "SUBCELLULAR LOCATION: Secreted"] (UniProt P09529).
 - TGF-beta superfamily, PANTHER PTHR11848 (TGF-BETA FAMILY), subfamily PTHR11848:SF29
   (INHIBIN BETA B CHAIN); cystine-knot cytokine fold [UniProt DR PANTHER / InterPro
   IPR029034].
 - Dimer biology: the active ligand is a disulfide-linked dimer.
-  [UniProt P09529, CC SUBUNIT, "Activin B is a homodimer of beta-B."] The beta-B subunit also
+  [source: file:human/INHBB/INHBB-uniprot.txt "Activin B is a homodimer of beta-B."] (UniProt P09529, CC SUBUNIT) The beta-B subunit also
   pairs with the alpha subunit (INHA) to form inhibin B, and with beta-A (INHBA) to form
-  activin AB [UniProt "Inhibin B is a dimer of alpha and beta-B. ... Activin AB is a dimer of
-  beta-A and beta-B."]. Interchain disulfide at Cys371 [UniProt FT DISULFID 371 Interchain].
+  activin AB [source: file:human/INHBB/INHBB-uniprot.txt "Inhibin B is a dimer of alpha and beta-B. ... Activin AB is a dimer of beta-A and beta-B."] (UniProt). Interchain disulfide at Cys371 [UniProt FT DISULFID 371 Interchain].
 
 ## Core function (secreted TGF-beta-superfamily ligand / cytokine)
 - Activin B (beta-B homodimer) is a secreted signaling ligand. It signals through TGF-beta
   superfamily receptor serine/threonine kinases: type I receptors ACVR1B (ALK4) / ACVR1C
   (ALK7) and type II receptors ACVR2A / ACVR2B / BMPR2, driving SMAD2/3 (and in some contexts
-  SMAD1/5/8) phosphorylation [UniProt P09529, CC FUNCTION, "Signals through type I receptor
-  ACVR1C, abundantly expressed in pancreatic beta cells, and type II receptors like ACVR2A or
-  BMPR2"; "Upon ligand binding, these receptors phosphorylate intracellular signaling mediators
-  SMAD2 and SMAD3, which form a complex with SMAD4, translocate to the nucleus, and regulate
-  gene expression"].
+  SMAD1/5/8) phosphorylation [source: file:human/INHBB/INHBB-uniprot.txt "Signals through type I receptor ACVR1C, abundantly expressed in pancreatic beta cells, and type II receptors like ACVR2A or BMPR2"] (UniProt P09529, CC FUNCTION) [source: file:human/INHBB/INHBB-uniprot.txt "Upon ligand binding, these receptors phosphorylate intracellular signaling mediators SMAD2 and SMAD3, which form a complex with SMAD4, translocate to the nucleus, and regulate gene expression"].
 - Recombinant activin B is bioactive: [source: PMID:2575216 "Purified activin B was shown to elicit FSH release in an in vitro pituitary assay and trigger the accumulation of hemoglobin in K562 cells. The potency of activin B in both of these assays (ED50 approximately 2 ng/ml) was indistinguishable from that observed for activin A."].
 - Chosen core MF per project decision 4: **GO:0005125 cytokine activity** (mirrors TGFB1).
   Cytokine activity and hormone activity (GO:0005179) are both children of GO:0048018 receptor
@@ -46,15 +41,12 @@ ontology/PubMed lookups.
 
 ## Physiology (downstream, non-core)
 - Classic reproductive feedback: activin B stimulates FSH secretion; inhibin B (alpha:beta-B)
-  suppresses it. [source: PMID:3122219 "the dimer formed by either two beta A-subunits or two distinct beta A- and two beta B-subunits (homoactivin-A and activin, respectively) possess FSH-stimulating activity"] and [UniProt "Inhibin B ... inhibiting the secretion of
-  follicle-stimulating hormone (FSH) from the anterior pituitary gland"]. Both the positive
+  suppresses it. [source: PMID:3122219 "the dimer formed by either two beta A-subunits or two distinct beta A- and two beta B-subunits (homoactivin-A and activin, respectively) possess FSH-stimulating activity"] and [source: file:human/INHBB/INHBB-uniprot.txt "Inhibin B ... inhibiting the secretion of follicle-stimulating hormone (FSH) from the anterior pituitary gland"] (UniProt). Both the positive
   (GO:0046881, self) and negative (GO:0046882, with INHA) FSH-secretion GOA rows are consistent
   with this.
 - Inhibin B acts as a competitive activin antagonist at type II receptors and uses the TGF-beta
   type III co-receptor (betaglycan / TGFBR3 / TGFBR3L) to bind them with high affinity
-  [UniProt P09529, CC FUNCTION, "Functions as competitive receptor antagonist binding activin
-  type II receptors with high affinity in the presence of the TGF-beta type III
-  coreceptor/TGFBR3L"]. NOTE for coordinator: GOA has **no** GO:0034714 (type III TGF-beta
+  [source: file:human/INHBB/INHBB-uniprot.txt "Functions as competitive receptor antagonist binding activin type II receptors with high affinity in the presence of the TGF-beta type III coreceptor/TGFBR3L"] (UniProt P09529, CC FUNCTION). NOTE for coordinator: GOA has **no** GO:0034714 (type III TGF-beta
   receptor binding) row and no explicit betaglycan-binding row for INHBB, so the proposed
   non-signalling-co-receptor carve-out (TGFBR3) has no row to apply to in this review. The
   mechanism is documented (above) and would be KEEP_AS_NON_CORE under that carve-out if a

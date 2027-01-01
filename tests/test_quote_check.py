@@ -15,7 +15,6 @@ from ai_gene_review.validation.quote_check import (
     Outcome,
     Quote,
     check_document,
-    check_markdown,
     check_quote,
     default_files,
     default_markdown_files,
@@ -244,19 +243,31 @@ def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, mess
 
 
 def test_default_markdown_scope(tmp_path: Path):
-    for name in ("projects/P.md", "projects/P/sub.md", "genes/human/X/X-notes.md"):
+    marker, older = 'A [source: PMID:1 "b"].', '[UniProt FUNCTION; PMID:1 "b"]'
+    checked = {
+        "projects/P.md": marker,
+        "projects/P/sub.md": older,
+        "genes/human/X/X-notes.md": older,
+        "genes/human/X/X-deep-research-manual.md": older,
+        "genes/human/X/X-bioinformatics/RESULTS.md": marker,
+        "modules/m-notes.md": marker,
+        "interpro/panther/PTHR1/PTHR1-notes.md": marker,
+        "gocams/G/G-notes.md": marker,
+        "rules/arba/R/R-notes.md": marker,
+        "terms/t/t-notes.md": marker,
+        "issues/tracker/1/shadow.md": '["b"]',
+    }
+    skipped = {
+        "projects/plain.md": "A claim [PMID:1].",
+        "genes/human/X/X-deep-research-falcon.md": marker,
+        "genes/human/X/X-citations.md": marker,
+        "publications/PMID_1.md": marker,
+    }
+    for name, text in {**checked, **skipped}.items():
         (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
-        (tmp_path / name).write_text("text\n")
-    (tmp_path / "genes/human/Y").mkdir()
-    for name in ("Y-notes.md", "Y-deep-research-manual.md", "Y-deep-research-falcon.md"):
-        (tmp_path / "genes/human/Y" / name).write_text('A [source: PMID:1 "b"].\n')
-    found = [p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)]
-    assert sorted(found) == [
-        "genes/human/Y/Y-deep-research-manual.md",
-        "genes/human/Y/Y-notes.md",
-        "projects/P.md",
-        "projects/P/sub.md",
-    ]
+        (tmp_path / name).write_text(text)
+    found = {p.relative_to(tmp_path).as_posix() for p in default_markdown_files(tmp_path)}
+    assert found == set(checked)
 
 
 @pytest.mark.parametrize(
@@ -266,6 +277,7 @@ def test_default_markdown_scope(tmp_path: Path):
         ({"reference_id": "GO:0005515"}, 0, "0 citations without"),
         ({"note": "read by hand"}, 1, "claims[0].supported_by[0] names no source"),
         ("PMID:1", 1, "claims[0].supported_by[0] names no source"),
+        ({"reference_id": "file:no/x.md", "supporting_text": " "}, 1, "cites file:no/x.md, which does not exist"),
         ({"reference_id": "file:does/not/exist.md"}, 1, "cites file:does/not/exist.md, which does not exist"),
     ],
 )
@@ -274,12 +286,6 @@ def test_main_checks_citations_without_a_quote(tmp_path: Path, capsys, entry, st
     path.write_text(yaml.safe_dump({"claims": [{"statement": "s", "supported_by": [entry]}]}))
     assert main([str(path)]) == status
     assert message in capsys.readouterr().out
-
-
-def test_older_quote_form_is_allowed_only_in_gene_notes():
-    text = '[PMID:1 "words"]'
-    assert check_markdown(text).marker_errors
-    assert not check_markdown(text, old_form=False).marker_errors
 
 
 @pytest.mark.parametrize(
@@ -298,3 +304,26 @@ def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
     path.write_text(yaml.safe_dump({"check": {"evidence": [{"command": "ls", "excerpt": "words"}]}}))
     assert main([str(path)]) == 1
     assert "the quote names no source" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "page,status",
+    [
+        ('[SGD: "a b c"]', 1),
+        ('[GO:0015291 "a b c"]', 1),
+        ('["a b c" PMID:1]', 1),
+        ('["a b\nc"]', 1),
+        ('[`X-uniprot.txt` "a b c"]', 1),
+        ('[PMID:1, "a b c"](https://example.org)', 1),
+        ('(see "section 2") and ["A title"](x.md)', 0),
+        ('---\nautolink_exclude: [A, "B"]\n---\ntext', 0),
+        ('| [{"k": "v", "m": ["75%"]}] |', 0),
+        ('| {"m":["75%"]} |', 0),
+        ('[SGD:"a b c"]', 1),
+        ('[source: file:no/x.md "2-[5-amino-4-"]', 1),
+    ],
+)
+def test_a_quotation_in_square_brackets_must_be_a_marker(tmp_path: Path, page, status):
+    path = tmp_path / "page.md"
+    path.write_text(page + "\n")
+    assert main([str(path)]) == status

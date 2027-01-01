@@ -29,14 +29,14 @@ PLP-dependent enzymes (aminotransferases, decarboxylases, etc.).
 
 ## Structure / mechanism
 
-- Homodimer: [file UniProt SUBUNIT: "Homodimer. {ECO:0000269|PubMed:17766369}."]. Note PMID:10987144 reports the recombinant MBP-fusion enzyme as a monomer that is still catalytically active ("The recombinant enzyme is a monomer endowed with catalytic activity, indicating that the native quaternary structure of pyridoxal kinase is not a prerequisite for catalytic function."). So dimerization is not strictly required for catalysis — supports KEEP_AS_NON_CORE for GO:0042803 homodimerization activity.
+- Homodimer: [source: file:human/PDXK/PDXK-uniprot.txt "Homodimer. {ECO:0000269|PubMed:17766369}."] (UniProt SUBUNIT). Note PMID:10987144 reports the recombinant MBP-fusion enzyme as a monomer that is still catalytically active ("The recombinant enzyme is a monomer endowed with catalytic activity, indicating that the native quaternary structure of pyridoxal kinase is not a prerequisite for catalytic function."). So dimerization is not strictly required for catalysis — supports KEEP_AS_NON_CORE for GO:0042803 homodimerization activity.
 - Active-site residue Asp235 is the catalytic proton acceptor: [source: PMID:19351586 "A D235A variant shows 7-fold and 15-fold decreases in substrate affinity and activity, respectively."] and "These results document the role of Asp235 in PL kinase activity."
 - Multiple crystal structures (2AJP, 2F7K, 2YXT/2YXU, 3FHX/3FHY, 3KEU, 4EN4/4EOH, 8WR2) with ATP/Mg2+/Na+/PLP.
 - [source: PMID:16600635 "Pyridoxal kinase, a member of the ribokinase superfamily, catalyzes the ATP-dependent phosphorylation reaction of vitamin B6 and is an essential enzyme in the formation of pyridoxal-5'-phosphate"] — confirms ATP binding (IDA GO:0005524) and homodimeric crystal form.
 
 ## Subcellular location
 
-- Cytosol is the authoritative location: [file UniProt SUBCELLULAR LOCATION: "Cytoplasm, cytosol {ECO:0000269|PubMed:9099727}."]. Supported by IBA, IEA (SubCell), and Reactome TAS annotations, and HDA proteomics (PMID:16780588 chr21 localization screen).
+- Cytosol is the authoritative location: [source: file:human/PDXK/PDXK-uniprot.txt "Cytoplasm, cytosol {ECO:0000269|PubMed:9099727}."] (UniProt SUBCELLULAR LOCATION). Supported by IBA, IEA (SubCell), and Reactome TAS annotations, and HDA proteomics (PMID:16780588 chr21 localization screen).
 - Nucleus/nucleoplasm annotations (HDA PMID:21630459 sperm-nucleus proteome; IDA GO:0005654 nucleoplasm from HPA) are high-throughput / IF localizations. The sperm-nucleus proteome (PMID:21630459) is a bulk MS catalogue of 403 proteins; not indicative of a nuclear function for PDXK. Treat nuclear locations as non-core/over-annotation.
 - Extracellular exosome (HDA PMID:19056867, urinary exosome proteome) and extracellular region / secretory-granule / specific-granule lumen (Reactome "Neutrophil degranulation" TAS) are bystander/secretome catalogue annotations; PDXK is a cytosolic enzyme with no signal peptide. Keep as non-core.
 

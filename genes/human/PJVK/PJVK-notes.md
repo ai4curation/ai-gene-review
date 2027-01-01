@@ -127,10 +127,10 @@ a defect in this entry.
 ### PMID:26544938 — Delmaghani et al., Cell 2015 (abstract only in cache; `full_text_available: false`)
 
 The founding mechanistic paper. Mouse `Pjvk(-/-)` plus human patients.
-["Subcellular analysis revealed that pejvakin is associated with peroxisomes and required for their oxidative-stress-induced proliferation."]
-["Direct sound or electrical stimulation show that the cochlear sensory hair cells and auditory pathway neurons of Pjvk(-/-) mice and patients are exceptionally vulnerable to sound."]
-["Noise exposure rapidly upregulates Pjvk cochlear transcription in wild-type mice and triggers peroxisome proliferation in hair cells and primary auditory neurons."]
-["Pjvk(-/-) cochleas display features of marked oxidative stress and impaired antioxidant defenses, and peroxisomes in Pjvk(-/-) hair cells show structural abnormalities after the onset of hearing."]
+[source: PMID:26544938 "Subcellular analysis revealed that pejvakin is associated with peroxisomes and required for their oxidative-stress-induced proliferation."]
+[source: PMID:26544938 "Direct sound or electrical stimulation show that the cochlear sensory hair cells and auditory pathway neurons of Pjvk(-/-) mice and patients are exceptionally vulnerable to sound."]
+[source: PMID:26544938 "Noise exposure rapidly upregulates Pjvk cochlear transcription in wild-type mice and triggers peroxisome proliferation in hair cells and primary auditory neurons."]
+[source: PMID:26544938 "Pjvk(-/-) cochleas display features of marked oxidative stress and impaired antioxidant defenses, and peroxisomes in Pjvk(-/-) hair cells show structural abnormalities after the onset of hearing."]
 
 Note on species: the hypervulnerability result covers mice *and* patients,
 so that part is human as well as rodent; the subcellular localisation
@@ -142,11 +142,11 @@ membrane"; the membrane wording appears only in the curated UniProt line.
 ### PMID:30936319 — Defourny et al., PNAS 2019 (abstract only; `full_text_available: false`)
 
 The mechanism. Mouse plus transfected cells.
-["sound overstimulation induces an early and rapid selective autophagic degradation of peroxisomes (pexophagy) in auditory hair cells from wild-type, but not pejvakin-deficient (Pjvk-/-), mice"]
-["Noise overexposure triggers recruitment of the autophagosome-associated protein MAP1LC3B (LC3B; microtubule-associated protein 1 light chain 3β) to peroxisomes in wild-type, but not Pjvk-/-, mice."]
-["We also show that pejvakin-LC3B binding involves an LC3-interacting region within the predicted chaperone domain of pejvakin."]
-["cysteine mutagenesis experiments demonstrated the requirement for both C328 and C343, the two cysteine residues closest to the C terminus of pejvakin, for reactive oxygen species-induced pejvakin-LC3B interaction and pexophagy"]
-["They suggest that pejvakin acts as a redox-activated pexophagy receptor/adaptor, thereby identifying a previously unknown function of gasdermin family proteins."]
+[source: PMID:30936319 "sound overstimulation induces an early and rapid selective autophagic degradation of peroxisomes (pexophagy) in auditory hair cells from wild-type, but not pejvakin-deficient (Pjvk-/-), mice"]
+[source: PMID:30936319 "Noise overexposure triggers recruitment of the autophagosome-associated protein MAP1LC3B (LC3B; microtubule-associated protein 1 light chain 3β) to peroxisomes in wild-type, but not Pjvk-/-, mice."]
+[source: PMID:30936319 "We also show that pejvakin-LC3B binding involves an LC3-interacting region within the predicted chaperone domain of pejvakin."]
+[source: PMID:30936319 "cysteine mutagenesis experiments demonstrated the requirement for both C328 and C343, the two cysteine residues closest to the C terminus of pejvakin, for reactive oxygen species-induced pejvakin-LC3B interaction and pexophagy"]
+[source: PMID:30936319 "They suggest that pejvakin acts as a redox-activated pexophagy receptor/adaptor, thereby identifying a previously unknown function of gasdermin family proteins."]
 
 The human relevance is unusually direct. Residues 328 and 343 of the human
 sequence are both cysteines (counted on the `SQ` block of
@@ -161,10 +161,10 @@ substitution causes progressive deafness in humans.
 ### PMID:28209736 — Kazmierczak et al., J Neurosci 2017 (abstract only; `full_text_available: false`)
 
 The competing localisation.
-["Pejvakin binds to and colocalizes with the rootlet component TRIOBP at the base of stereocilia in injectoporated hair cells, a pattern that is disrupted by deafness-associated PJVK mutations."]
-["loss of pejvakin in hair cells, but not in neurons, causes profound hearing loss and outer hair cell degeneration in mice"]
-["pejvakin localizes to stereociliary rootlets in hair cells and is required for stereocilia maintenance and mechanosensory function of the hair bundle"]
-["we demonstrate that pejvakin in auditory neurons is not essential for normal hearing in mice"]
+[source: PMID:28209736 "Pejvakin binds to and colocalizes with the rootlet component TRIOBP at the base of stereocilia in injectoporated hair cells, a pattern that is disrupted by deafness-associated PJVK mutations."]
+[source: PMID:28209736 "loss of pejvakin in hair cells, but not in neurons, causes profound hearing loss and outer hair cell degeneration in mice"]
+[source: PMID:28209736 "pejvakin localizes to stereociliary rootlets in hair cells and is required for stereocilia maintenance and mechanosensory function of the hair bundle"]
+[source: PMID:28209736 "we demonstrate that pejvakin in auditory neurons is not essential for normal hearing in mice"]
 
 Two things follow. First, the localisation is of *injectoporated*
 (exogenously delivered) protein in native hair cells — better than a
@@ -189,20 +189,20 @@ downstream of the same reading.
 
 Source of the mouse cortical actin cytoskeleton IDA. The relevant result,
 quoted from the full text rather than the abstract:
-["When co-expressed in HeLa cells, Gsdm-PJVK-FLAG and IQGAP1-GFP co-localized along cortical actin filaments around the cell periphery"]
+[source: PMID:28089576 "When co-expressed in HeLa cells, Gsdm-PJVK-FLAG and IQGAP1-GFP co-localized along cortical actin filaments around the cell periphery"]
 That is an overexpressed N-terminal fragment (aa 1-240) of pejvakin plus
 overexpressed GFP-IQGAP1 in a heterologous cell line; "cortical" appears
 nowhere else in the paper. The same paper also reports, against the
 neuronal story:
-["By in situ hybridization, we detected Pjvk expression in sensory hair cells (Fig. 1B and C, arrowheads) of the cochlea at postnatal (P) day 4 but not in spiral ganglion neurons (asterisks)."]
+[source: PMID:28089576 "By in situ hybridization, we detected Pjvk expression in sensory hair cells (Fig. 1B and C, arrowheads) of the cochlea at postnatal (P) day 4 but not in spiral ganglion neurons (asterisks)."]
 and notes the targeting problem explicitly:
-["although no peroxisomal targeting sequence has been detected in its primary sequence"]
+[source: PMID:28089576 "although no peroxisomal targeting sequence has been detected in its primary sequence"]
 
 ### PMID:23407324 — Liu et al., Cochlear Implants Int 2013 (abstract only)
 
 The only human localisation study.
-["The expression of pejvakin was located in the cell bodies of all spiral ganglion neurons rather than the nerve fibers that were labeled with Tuj 1 antibody."]
-["No labeling was seen in the structures within the organ of Corti and the stria vascularis."]
+[source: PMID:23407324 "The expression of pejvakin was located in the cell bodies of all spiral ganglion neurons rather than the nerve fibers that were labeled with Tuj 1 antibody."]
+[source: PMID:23407324 "No labeling was seen in the structures within the organ of Corti and the stria vascularis."]
 Surgically obtained human cochleae with normal preoperative thresholds.
 This supports `GO:0043025` neuronal cell body directly in human, and at the
 same time fails to find pejvakin in human hair cells — the mirror image of
@@ -212,10 +212,10 @@ Harris et al.'s mouse in situ result. It is the human line that the two
 ### PMID:34996441 — Angosto-Bazarra et al., BMC Biol 2022 (`full_text_available: true`)
 
 Decides the gasdermin question with human protein.
-["The predicted lack of pore forming functionality of hs-PJVK was confirmed through ectopic expression of the full length of hs-PJVK or its N-terminal sequence up to the E235 residue in HEK293 cells."]
-["This did not induce loss of membrane integrity, loss of membrane pores, or cell death as was evidenced by measurements of Yo-Pro-1 uptake, LDH release, or IL-1β release (in stable HEK293 cells for IL-1β expression)"]
-["Given that homo-oligomerization is essential for pore formation, this suggests that PJVK is a membrane protein which does not form pores, a finding that is congruent with the established role of PJVK in peroxisomes/peroxophagy"]
-["We show that pejvakin from cartilaginous fish and mammals lost the pore-forming functionality and thus its role in cell lysis."]
+[source: PMID:34996441 "The predicted lack of pore forming functionality of hs-PJVK was confirmed through ectopic expression of the full length of hs-PJVK or its N-terminal sequence up to the E235 residue in HEK293 cells."]
+[source: PMID:34996441 "This did not induce loss of membrane integrity, loss of membrane pores, or cell death as was evidenced by measurements of Yo-Pro-1 uptake, LDH release, or IL-1β release (in stable HEK293 cells for IL-1β expression)"]
+[source: PMID:34996441 "Given that homo-oligomerization is essential for pore formation, this suggests that PJVK is a membrane protein which does not form pores, a finding that is congruent with the established role of PJVK in peroxisomes/peroxophagy"]
+[source: PMID:34996441 "We show that pejvakin from cartilaginous fish and mammals lost the pore-forming functionality and thus its role in cell lysis."]
 This is a readable, human, negative result against the InterPro2GO
 `GO:0012501` programmed cell death row. Note that the same sentence has a
 positive half — "PJVK is a **membrane protein**" — which is the only line in the
@@ -234,18 +234,18 @@ half of the membrane-insertion residues" wherever this comparison is summarised.
 ### PMID:17329413 — Schwander et al., J Neurosci 2007 (`full_text_available: true`)
 
 The *sirtaki* allele.
-["We conclude that the mechanical activity of outer hair cells across the entire analyzed frequency spectrum is functionally impaired in sirtaki mice."]
-["The mutation creates a stop codon, which leads to the deletion of the last 62 amino acids of the predicted 352 amino acid-containing protein"]
-["pejvakin contains in its C-terminal portion a domain with weak homology to zinc-fingers"]
+[source: PMID:17329413 "We conclude that the mechanical activity of outer hair cells across the entire analyzed frequency spectrum is functionally impaired in sirtaki mice."]
+[source: PMID:17329413 "The mutation creates a stop codon, which leads to the deletion of the last 62 amino acids of the predicted 352 amino acid-containing protein"]
+[source: PMID:17329413 "pejvakin contains in its C-terminal portion a domain with weak homology to zinc-fingers"]
 The last line is the basis for calling the C-terminus a zinc finger; UniProt
 records no `ZN_FING` feature, so "weak homology" is the accurate wording.
 
 ### PMID:41556359 — Marcos-Almaraz et al., Genesis 2026 (abstract only)
 
 A partial challenge to the localisation.
-["In order to further clarify the localization of Pjvk, we introduced amino- and carboxy-terminal tags in its cDNA which failed to confirm its presence in peroxisomes but is likely to be due to mis-targeting of the protein."]
-["Our study thus confirms the requirement of Pjvk for maintenance of hair cells and intact hearing and a specific role in peroxisomes upon exposure to cellular stress."]
-["A cell line carrying a deletion of Pjvk exon 3 revealed upregulation of the peroxisomal enzyme catalase upon oxidative stress."]
+[source: PMID:41556359 "In order to further clarify the localization of Pjvk, we introduced amino- and carboxy-terminal tags in its cDNA which failed to confirm its presence in peroxisomes but is likely to be due to mis-targeting of the protein."]
+[source: PMID:41556359 "Our study thus confirms the requirement of Pjvk for maintenance of hair cells and intact hearing and a specific role in peroxisomes upon exposure to cellular stress."]
+[source: PMID:41556359 "A cell line carrying a deletion of Pjvk exon 3 revealed upregulation of the peroxisomal enzyme catalase upon oxidative stress."]
 The authors discount their own negative, but a tagged construct that does
 not reach peroxisomes is a second reason (after the absent PTS) to keep the
 peroxisome claim at the organelle root rather than at the membrane.
@@ -253,8 +253,8 @@ peroxisome claim at the organelle root rather than at the membrane.
 ### PMID:36278489 — Lee et al., JCI Insight 2022 (`full_text_available: true`)
 
 Therapeutic proof of concept, and a caution about the cell-type question.
-["We observed robust exogenous pejvakin expression in the hair cells and neurons of the cochlea and vestibular organs."]
-["Pejvakin is expressed in inner hair cells (IHCs), outer hair cells (OHCs), supporting cells, and SGNs in the inner ear"]
+[source: PMID:36278489 "We observed robust exogenous pejvakin expression in the hair cells and neurons of the cochlea and vestibular organs."]
+[source: PMID:36278489 "Pejvakin is expressed in inner hair cells (IHCs), outer hair cells (OHCs), supporting cells, and SGNs in the inner ear"]
 Anc80L65-delivered PJVK restored spiral ganglion neuron density, hair cells and
 balance function in Pjvk p.G292R knock-in mice, with partial hearing recovery.
 Because the vector transduces hair cells and neurons together, the rescue cannot
@@ -267,9 +267,9 @@ The entry's `CC -!- DISEASE` block cites nine DFNB59 reports with
 `ECO:0000269` (PMID:16804542, 17301963, 17329413, 17373699, 17718865,
 22617256, 25631766, 26544938, 35052489).
 PMID:22617256 adds the conservation argument for the key residue:
-["The p.C343 residue is fully conserved among orthologs from different vertebrate species."]
+[source: PMID:22617256 "The p.C343 residue is fully conserved among orthologs from different vertebrate species."]
 PMID:35052489 is the largest recent cohort and frames the phenotype split:
-["Phenotypes are not homogeneous, as a few subjects show auditory neuropathy spectrum disorder (ANSD), while others show cochlear hearing loss."]
+[source: PMID:35052489 "Phenotypes are not homogeneous, as a few subjects show auditory neuropathy spectrum disorder (ANSD), while others show cochlear hearing loss."]
 Human genetic evidence of this kind shows that the gene is *required*; on
 its own it does not say which process the protein participates in. Every
 process verdict below therefore rests on the mouse and cell experiments,

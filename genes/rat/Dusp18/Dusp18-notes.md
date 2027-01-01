@@ -6,8 +6,7 @@
   28 GOA rows (the two duplicate nucleus ISS rows were merged by the seeder).
 - Only rat experimental paper: Rardin et al. 2008 [PMID:18385140], full text read. Endogenous
   rat kidney DSP18 is a peripheral protein of the mitochondrial inner membrane on the IMS side
-  ["DSP18 is a mitochondrial IMS protein, which is peripherally associated with the IM
-  predominantly along the cristae"].
+  [source: PMID:18385140 "DSP18 is a mitochondrial IMS protein, which is peripherally associated with the IM predominantly along the cristae"].
 - Ortholog enzymology: human [PMID:12591617, PMID:12408986] (abstract only), murine
   [PMID:18385140], human protein substrates Src pY416 [PMID:38346942] and USF1 pT100 [PMID:38992029].
 - Checked human (Q8NEJ0) and mouse (Q8VE01) GOA in QuickGO: human nucleus/cytoplasm IDA come from

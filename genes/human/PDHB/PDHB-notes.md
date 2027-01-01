@@ -12,9 +12,7 @@ review grounded in the UniProtKB entry, the seeded GOA TSV, the PDC-deficiency d
 
 - PDHB is the **E1 beta** subunit. Together with PDHA1 (E1alpha) it forms the
   heterotetrameric (alpha2-beta2) E1 component of the mitochondrial pyruvate dehydrogenase
-  complex (PDC). [UniProt FUNCTION: "Together with PDHA1 forms the heterotetrameric E1 subunit
-  of the pyruvate dehydrogenase (PDH) complex"; SUBUNIT: "Heterotetramer of two PDHA1 and two
-  PDHB subunits"].
+  complex (PDC). [source: file:human/PDHB/PDHB-uniprot.txt "Together with PDHA1 forms the heterotetrameric E1 subunit of the pyruvate dehydrogenase (PDH) complex"] (UniProt FUNCTION) [source: file:human/PDHB/PDHB-uniprot.txt "Heterotetramer of two PDHA1 and two PDHB subunits"] (SUBUNIT).
 - E1 catalyses the TPP (thiamine diphosphate)-dependent oxidative decarboxylation of pyruvate
   and the reductive acetylation of the E2 lipoyl group. EC 1.2.4.1; Rhea:19189.
   [source: PMID:19081061 "The E1p component catalyzes the ThDP-mediated decarboxylation of pyruvate ... and the reductive acetylation of a lipoyl group"] (full text).

@@ -8,8 +8,7 @@ J-domain residues 4-68. Paralog of DNAJB1/DNAJB4. Poorly characterized.
 - HSP70 co-chaperone binding: GOA GO:0051087 IPI to HSPA1A/HSPA1B (P0DMV8/P0DMV9, P17066) from
   PMID:21231916 (Hageman et al., mammalian HSP70 machine study). This is the most direct MF evidence.
 - Cytosol: IDA GO:0005829 PMID:21231916; IBA cytosol.
-- Stress-inducible: [UniProt INDUCTION "Expressed under normal conditions, its expression can further
-  be increased after various stress treatments."] Cloning paper PMID:10570961 (Hsc40) — IEP response
+- Stress-inducible: [source: file:human/DNAJB5/DNAJB5-uniprot.txt "Expressed under normal conditions, its expression can further be increased after various stress treatments."] (UniProt INDUCTION) Cloning paper PMID:10570961 (Hsc40) — IEP response
   to unfolded protein. Tissue enhanced in skeletal muscle/tongue (HPA).
 
 ## Protein-binding IPIs (all high-throughput, uninformative)

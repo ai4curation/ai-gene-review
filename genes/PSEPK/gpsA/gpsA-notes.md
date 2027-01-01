@@ -8,47 +8,47 @@ GpsA catalyzes the NAD(P)H-dependent reduction of the glycolytic intermediate
 dihydroxyacetone phosphate (DHAP, glycerone phosphate) to sn-glycerol 3-phosphate (G3P),
 the committed precursor for glycerophospholipid (membrane) biosynthesis.
 
-- [UniProt "Catalyzes the reduction of the glycolytic intermediate"]
-- [UniProt "dihydroxyacetone phosphate (DHAP) to sn-glycerol 3-phosphate (G3P), the"]
-- [UniProt "key precursor for phospholipid synthesis."]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "Catalyzes the reduction of the glycolytic intermediate"] (UniProt)
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "dihydroxyacetone phosphate (DHAP) to sn-glycerol 3-phosphate (G3P), the"] (UniProt)
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "key precursor for phospholipid synthesis."] (UniProt)
 
 The physiologically relevant direction in vivo is the biosynthetic (reductive) direction,
 DHAP -> G3P (the catalytic activity reactions are written in the oxidative direction but
 flagged right-to-left as physiological).
 
-- [UniProt "PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:11094;"]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "PhysiologicalDirection=right-to-left; Xref=Rhea:RHEA:11094;"] (UniProt)
 
 ## CATALYTIC ACTIVITY
 EC 1.1.1.94. The enzyme can use either NAD(H) or NADP(H):
 
-- NAD form: [UniProt "sn-glycerol 3-phosphate + NAD(+) = dihydroxyacetone phosphate"] / [UniProt "+ NADH + H(+); Xref=Rhea:RHEA:11092,"]
-- NADP form: [UniProt "sn-glycerol 3-phosphate + NADP(+) = dihydroxyacetone phosphate"] / [UniProt "+ NADPH + H(+); Xref=Rhea:RHEA:11096,"]
-- EC number: [UniProt "EC=1.1.1.94 {ECO:0000255|HAMAP-Rule:MF_00394};"]
+- NAD form: [source: file:PSEPK/gpsA/gpsA-uniprot.txt "sn-glycerol 3-phosphate + NAD(+) = dihydroxyacetone phosphate"] (UniProt) / [source: file:PSEPK/gpsA/gpsA-uniprot.txt "+ NADH + H(+); Xref=Rhea:RHEA:11092,"] (UniProt)
+- NADP form: [source: file:PSEPK/gpsA/gpsA-uniprot.txt "sn-glycerol 3-phosphate + NADP(+) = dihydroxyacetone phosphate"] (UniProt) / [source: file:PSEPK/gpsA/gpsA-uniprot.txt "+ NADPH + H(+); Xref=Rhea:RHEA:11096,"] (UniProt)
+- EC number: [source: file:PSEPK/gpsA/gpsA-uniprot.txt "EC=1.1.1.94 {ECO:0000255|HAMAP-Rule:MF_00394};"] (UniProt)
 
 Active site: proton acceptor at residue 191. Multiple binding residues for NADPH and for
 sn-glycerol 3-phosphate are annotated (e.g. NADPH-binding at 14, 15, 35, 108, 140, 255, 279, 281;
 G3P-binding at 108, 136, 191, 244, 254, 255, 256).
 
-- [UniProt "ACT_SITE        191"]
-- [UniProt "/note=\"Proton acceptor\""]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "ACT_SITE 191"] (UniProt)
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "/note= ... Proton acceptor"] (UniProt)
 
 ## NAD(P) BINDING / FOLD
 Member of the NAD-dependent glycerol-3-phosphate dehydrogenase family, with an
 N-terminal NAD(P)-binding Rossmann-like domain.
 
-- [UniProt "Belongs to the NAD-dependent glycerol-3-phosphate"]
-- [UniProt "dehydrogenase family. {ECO:0000255|HAMAP-Rule:MF_00394}."]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "Belongs to the NAD-dependent glycerol-3-phosphate"] (UniProt)
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "dehydrogenase family. {ECO:0000255|HAMAP-Rule:MF_00394}."] (UniProt)
 - InterPro/Gene3D: NAD(P)-binding Rossmann-fold domain (3.40.50.720).
 
 ## PATHWAY
 Membrane lipid metabolism; glycerophospholipid metabolism. UniPathway UPA00940.
 
-- [UniProt "Membrane lipid metabolism; glycerophospholipid metabolism."]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "Membrane lipid metabolism; glycerophospholipid metabolism."] (UniProt)
 
 ## SUBCELLULAR LOCATION
 Cytoplasm.
 
-- [UniProt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000255|HAMAP-Rule:MF_00394}."]
+- [source: file:PSEPK/gpsA/gpsA-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000255|HAMAP-Rule:MF_00394}."] (UniProt)
 
 ## Curation reasoning (annotation review)
 

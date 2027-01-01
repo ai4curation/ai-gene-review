@@ -62,8 +62,7 @@ matrix (IEA/TAS) all correct. Matrix is more specific and accurate.
 Pyruvate dehydrogenase E3-binding protein deficiency (PDHXD, MIM:245349;
 MONDO:0009503; ORPHA:255182): PDC deficiency with normal E1/E2/E3 activities,
 congenital lactic acidosis, hypotonia, psychomotor retardation. Disease gene per
-Orphanet [ORPHA:255182 "PDHX | pyruvate dehydrogenase complex component X |
-hgnc:21350 | Disease-causing germline mutation(s) in"].
+Orphanet [ORPHA:255182; not in our copy: PDHX | pyruvate dehydrogenase complex component X | hgnc:21350 | Disease-causing germline mutation(s) in].
 
 ## Annotation decisions summary
 - GO:0045254 pyruvate dehydrogenase complex (part_of) — ACCEPT (all copies). Core.

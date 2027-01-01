@@ -10,9 +10,7 @@ translation-initiation repressor that also couples repression to mRNA decay.
   that acts as a repressor of translation initiation ... acts as a factor that bridges
   EIF4E2 to ZFP36/TTP, linking translation repression with mRNA decay ... Also recruits
   and bridges the association of the 4EHP complex with the decapping effector protein DDX6"
-- RQC role [source: PMID:32726578 "This negative feedback loop is mediated by two translation inhibitors, GIGYF2 and 4EHP."] and ["In association with EIF4E2, assists ribosome-associated
-  quality control (RQC) by sequestering the mRNA cap, blocking ribosome initiation and
-  decreasing the translational load on problematic messages." (UniProt)]. GIGYF2/EIF4E2 work
+- RQC role [source: PMID:32726578 "This negative feedback loop is mediated by two translation inhibitors, GIGYF2 and 4EHP."] and [source: file:human/GIGYF2/GIGYF2-uniprot.txt "In association with EIF4E2, assists ribosome-associated quality control (RQC) by sequestering the mRNA cap, blocking ribosome initiation and decreasing the translational load on problematic messages."] ((UniProt)). GIGYF2/EIF4E2 work
   downstream and independently of ZNF598.
 - 4EHP-GIGYF2 essential for mammalian development; direct EIF4E2 interaction required to
   stabilize both proteins [source: PMID:22751931 "GIGYF2 directly interacts with m4EHP, and this interaction is required for stabilization of both proteins. Disruption of the m4EHP-GIGYF2 complex leads to increased translation and perinatal lethality in mice."]

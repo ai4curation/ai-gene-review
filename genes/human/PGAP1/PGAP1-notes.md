@@ -38,7 +38,7 @@ Human PGAP1 = **GPI inositol-deacylase** (Post-GPI Attachment to Proteins factor
 
 - ER / ER membrane; multi-pass membrane protein. GO:0005789 (ER membrane) supported by SubCell (IEA),
   ISS (from mouse Q765A7), and Reactome (TAS). GO:0005783 (ER) IBA also fine.
-  [UniProt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane ... Multi-pass membrane protein"]
+  [source: file:human/PGAP1/PGAP1-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane ... Multi-pass membrane protein"] (UniProt)
 
 ## Disease
 

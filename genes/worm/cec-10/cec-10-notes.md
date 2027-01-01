@@ -8,11 +8,11 @@
   characterises cec-10 directly. The UniProt entry is unreviewed (TrEMBL) and the only
   reference it cites is the genome paper [PMID:9851916].
 - Expression: Bgee summary in UniProt
-  ["Expressed in germ line (C elegans) and 4 other cell types or tissues."].
+  [source: file:worm/cec-10/cec-10-uniprot.txt "Expressed in germ line (C elegans) and 4 other cell types or tissues."].
 
 ## Domain architecture (UniProt / InterPro)
 
-- N-terminal chromodomain, residues 49-110 [UniProt Q9N4L7 "FT   DOMAIN          49..110"; PROSITE PS50013, SMART SM00298].
+- N-terminal chromodomain, residues 49-110 [source: file:worm/cec-10/cec-10-uniprot.txt "DOMAIN 49..110"] (UniProt Q9N4L7) (PROSITE PS50013, SMART SM00298).
 - One ankyrin repeat, 520-552 (PROSITE PS50088), in an ankyrin superfamily region 451-589.
 - Long disordered regions (1-47, 116-135, 141-381, 814-865).
 - No KilA-N / APSES DNA-binding domain (see `cec-10-bioinformatics/RESULTS.md`).

@@ -21,11 +21,7 @@ HGNC:13721. Chromosome 11. 329 aa.
 - RCE1 is a **glutamate-type intramembrane protease**; the yeast/vertebrate structural
   work established a novel IMP class ("glutamate IMPs") with a conserved EExxxR motif;
   a glutamate activates a nucleophilic water and adjacent histidines are catalytically
-  required (S. cerevisiae Rce1 E156, H194, H248) [Manolaridis et al. 2013 Nature
-  "Mechanism of farnesylated CAAX protein processing by the intramembrane protease
-  Rce1", https://www.nature.com/articles/nature12754; Hampton/Dohlman review "Rce1:
-  mechanism and inhibition" PMID:29424242; mutational study PMC2937830 requiring
-  glutamate and histidine residues].
+  required (S. cerevisiae Rce1 E156, H194, H248) (Manolaridis et al. 2013, "Mechanism of farnesylated CAAX protein processing by the intramembrane protease Rce1", https://www.nature.com/articles/nature12754; Hampton/Dohlman review, "Rce1: mechanism and inhibition" (PMID:29424242); mutational study PMC2937830 requiring glutamate and histidine residues).
 - Consistent with this, the UniProt feature table lists two catalytic residues as
   "Proton donor/acceptor" (ACT_SITE 175 and 208, by similarity to Q6LZY8) plus two
   transition-state-stabilizer SITE residues (261, 265)

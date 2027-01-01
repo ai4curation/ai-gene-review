@@ -5,6 +5,6 @@ Human Protein Atlas, ENSG00000175287. Selected fields from the [gene record](htt
 Gene: "PHYHD1"
 Ensembl: "ENSG00000175287"
 Reliability (IF): "Approved"
-Subcellular location: ["Nuclear speckles"]
-Subcellular main location: ["Nuclear speckles"]
+Subcellular location: (Nuclear speckles)
+Subcellular main location: (Nuclear speckles)
 Subcellular additional location: null

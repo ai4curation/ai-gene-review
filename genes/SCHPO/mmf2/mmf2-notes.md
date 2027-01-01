@@ -121,7 +121,7 @@ PANTHER PTHR11803:SF58 **PROTEIN HMF1-RELATED**, named after the cytosolic buddi
 paralog, whereas the matrix ISO and much of the physiological analogy use mitochondrial
 Mmf1p. A subfamily name alone does not settle orthology, but the PAINT/PANTHER tree
 placement must be reconciled before treating either branch as definitive.
-[mmf2-uniprot.txt "DR   PANTHER; PTHR11803:SF58; PROTEIN HMF1-RELATED; 1."]
+[source: file:SCHPO/mmf2/mmf2-uniprot.txt "PANTHER; PTHR11803:SF58; PROTEIN HMF1-RELATED; 1."]
 
 An OpenScientist hypothesis review independently reached the same bounded conclusion:
 GO:0120241 is supported for mmf2 as an inferred ISS/ISO annotation, not as IDA, and

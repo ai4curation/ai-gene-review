@@ -8,8 +8,7 @@ level (PE 2).
 
 - WOX5 is a homeodomain transcription factor specifically expressed in the
   quiescent center (QC) of the Arabidopsis root apical meristem
-  [UniProt: "Specifically expressed in the central cells of a quiescent center
-  (QC) of the root."]. During embryogenesis it marks the hypophysis-derived
+  [source: file:ARATH/WOX5/WOX5-uniprot.txt "Specifically expressed in the central cells of a quiescent center (QC) of the root."] (UniProt). During embryogenesis it marks the hypophysis-derived
   lens-shaped cell / QC lineage [UniProt DEVELOPMENTAL STAGE].
 - WOX5 acts largely as a transcriptional **repressor**. It moves from the QC
   into the adjacent columella (distal) stem cells and directly represses the

@@ -310,3 +310,66 @@ argument about ARFGEF2, and is recorded that way.
   node `PTN008950430`, which is the correct place for it.
 - **Partner-accession check**: negative (no TrEMBL/partial-clone substitutions).
 - **Dead-accession check**: negative (all 45 WITH/FROM tokens resolved, 0 dead).
+
+## 2026-12-31 — ClinGen reassessment
+
+This update supersedes the earlier disposition table. All ten generic binding
+rows have evidence of association and are retained as non-core. The current
+QuickGO export matches the 66 source rows. The two pre-existing proposals
+for stress fibre regulation and migration remain separate from those rows.
+
+### Pair evidence
+
+I filtered [IntAct records for BIG2](https://www.ebi.ac.uk/intact/ws/interaction/findInteractions/Q9Y6D5?page=0&pageSize=5000)
+by publicationPubmedIdentifier and uniqueIdA/B on 2026-12-31. The following
+are local summaries of selected records. The study abstracts alone do not
+identify individual pairs from the high-throughput screens.
+
+- IntAct pairs Q9Y6D5 with Q9Y6D6 under PMID:10716990 in EBI-6249169, EBI-6249183 and EBI-6249188.
+- IntAct pairs Q9Y6D5 with Q9UPT5-1 under PMID:15705715 in EBI-6251394, EBI-6251422, EBI-6251444 and EBI-6251469.
+- IntAct pairs Q9Y6D5 with Q99417 under PMID:16866877 in EBI-6251858 and EBI-6251894.
+- IntAct pairs Q9Y6D5 with Q14432 under PMID:19332778 in EBI-15766336 and EBI-15766444.
+- IntAct pairs Q9Y6D5 with Q9Y6D6 under PMID:19332778 in EBI-15766390 and EBI-15766462.
+- IntAct pairs Q9Y6D5 with Q9Y6D6 under PMID:22084092 in EBI-15953606 and EBI-15953754.
+- IntAct pairs Q9Y6D5 with Q99417 under PMID:33961781 in EBI-54686134 and EBI-54833803.
+- IntAct pairs Q9Y6D5 with Q99417 under PMID:35271311 in EBI-52317070.
+- IntAct pairs Q9Y6D5 with Q9Y6D6 under PMID:35271311 in EBI-52317070 and EBI-52317057.
+- IntAct pairs Q9Y6D5 with Q99417 under PMID:40205054 in EBI-61216599.
+
+The last four rows have spoke expansion in IntAct. Each pair comes from a
+larger purification. For example, EBI-52317070 includes both MYCBP and BIG1
+with BIG2. In the [OpenCell table](https://opencell.sf.czbiohub.org/data/datasets/opencell-protein-interactions.csv)
+the ARFGEF2 target has MYCBP and ARFGEF1 enrichment values of 5.741316 and
+8.903248, respectively. The ARFGEF1 target also recovers ARFGEF2 (8.155806).
+These are current release values rounded to six decimals. UniProt INTERACTION
+lists all four partners, including the specific Exo70 accession Q9UPT5-1.
+
+The fragment boundary belongs to BIG2 [source: PMID:15705715 "interacted with BIG2 amino acids 1-643 and 1-832"].
+The MYCBP paper distinguishes the paralogues in the recruitment assay
+[source: PMID:16866877 "AMY-1 is associated with the TGN through interacting with BIG2 but not with BIG1"].
+Neither result establishes recognition of a particular domain on the partner.
+The imaging and fractionation in PMID:12571360 distinguish the resting
+cytosol from membrane recruitment, making generic cytoplasm redundant.
+
+### Migration and myosin evidence
+
+The earlier concern about a positive GAP annotation on BIG1 is resolved.
+At revision 565e0d2b1996, ARFGEF1-goa.tsv records NOT|enables for GO:0005096
+with PMID:15644318. This is consistent with inhibition of myosin IXb GAP
+activity. The abstract cannot resolve whether the authors also assayed rat
+BIG2. I withdraw the earlier categorical interpretation of that donor paper.
+
+Human BIG2 has separate myosin IIA evidence. In the Transwell experiments,
+[source: PMID:23918382 "Motility of HeLa cells transfected with BIG1 or BIG2 siRNA was significantly impaired"].
+The integrin study corroborates the direction of the effect
+[source: PMID:22908276 "Motility of BIG2-depleted cells was simultaneously decreased"].
+BIG2 limits stress fibres while supporting migration. The human genetic
+association with periventricular heterotopia and microcephaly (PMID:14647276,
+abstract) does not identify which of these cellular mechanisms explains
+neuronal migration in vivo.
+
+The local action-count check predated the GO:0032012 revision. Before this
+pass it expected 27 ACCEPT and three MARK_AS_OVER_ANNOTATED decisions while
+the file had 26 and four. After the binding and cytoplasm changes the totals
+are 25 ACCEPT, 35 KEEP_AS_NON_CORE, four MARK_AS_OVER_ANNOTATED, one MODIFY,
+one TOO_GENERAL and two NEW.

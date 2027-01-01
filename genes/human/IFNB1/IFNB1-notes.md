@@ -46,21 +46,18 @@ receptor binding, extracellular region) and `PTN002618644` (the immune-process r
 ## What the protein is
 
 - 187-aa precursor: a 21-residue signal peptide plus a 166-residue secreted chain
-  [UniProt P01574, "SIGNAL 1..21"; "CHAIN 22..187"]. The cloning paper states the
+  [source: file:human/IFNB1/IFNB1-uniprot.txt "SIGNAL 1..21"] (UniProt P01574) [source: file:human/IFNB1/IFNB1-uniprot.txt "CHAIN 22..187"]. The cloning paper states the
   same: [source: PMID:6157094 "The protein is 166 amino acids long and is preceded by a 21-amino acid signal sequence."]
 - Single-copy, intronless gene on chromosome 9p21 "Human fibroblast interferon gene lacks introns." (PMID:6164984) (title), originally characterised as
   "fibroblast interferon" [UniProt `DE AltName: Full=Fibroblast interferon`].
 - Classic four-helix-bundle cytokine fold, solved at 2.2 Å [UniProt `DR PDB; 1AU1`;
-  PMID:9342320], a **monomer** [UniProt "SUBUNIT: Monomer."], N-glycosylated at
+  PMID:9342320], a **monomer** [source: file:human/IFNB1/IFNB1-uniprot.txt "SUBUNIT: Monomer."] (UniProt), N-glycosylated at
   Asn-101 and stabilised by one disulfide, Cys-52–Cys-162.
 - The disulfide is functionally essential: the natural Cys162→Tyr variant "does not
   form the essential disulfide bond; results in loss of antiviral activity"
-  [UniProt `FT VARIANT 162`, from PMID:6171735, whose title is "A single amino acid
-  change in IFN-beta1 abolishes its antiviral activity."].
+  (UniProt `FT VARIANT 162`, from "A single amino acid change in IFN-beta1 abolishes its antiviral activity." (PMID:6171735)).
 - Secreted; no catalytic activity, no EC number on the record, and the family is
-  type-I interferon [UniProt "SIMILARITY: Belongs to the type-I (or alpha/beta)
-  interferon family."; `DR PANTHER; PTHR11691:SF73; INTERFERON BETA`;
-  `DR Pfam; PF00143; Interferon`].
+  type-I interferon [source: file:human/IFNB1/IFNB1-uniprot.txt "SIMILARITY: Belongs to the type-I (or alpha/beta) interferon family."] (UniProt) (`DR PANTHER; PTHR11691:SF73; INTERFERON BETA`; `DR Pfam; PF00143; Interferon`).
 
 ## Core molecular function: the IFNAR1/IFNAR2 agonist
 
@@ -143,8 +140,7 @@ response, so they are kept as non-core rather than accepted as the core function
   [source: PMID:11337497 "IP6K2 is post-transcriptionally induced by IFN-beta in ovarian carcinoma cells."].
 - Neuronal homeostasis, autophagy and Lewy-body suppression are transferred by ISS
   from mouse Ifnb1 (UniProtKB:P01575) and are described in UniProt as "By
-  similarity" [UniProt `CC FUNCTION` "Plays a role in neuronal homeostasis by
-  regulating dopamine turnover and protecting dopaminergic neurons"]. No human
+  similarity" [source: file:human/IFNB1/IFNB1-uniprot.txt "Plays a role in neuronal homeostasis by regulating dopamine turnover and protecting dopaminergic neurons"] (UniProt `CC FUNCTION`). No human
   experiment supports them, so they stay non-core.
 
 ## Two defective GOA rows
@@ -199,8 +195,7 @@ recorded in the reason rather than used to overrule the curators.
 
 ## Pharmacology (context, not annotation)
 
-IFN-beta is a licensed MS drug [UniProt `CC PHARMACEUTICAL` "Alleviates the
-exacerbations of multiple sclerosis (MS)"; Avonex/Betaseron/Rebif]. The pivotal
+IFN-beta is a licensed MS drug [source: file:human/IFNB1/IFNB1-uniprot.txt "Alleviates the exacerbations of multiple sclerosis (MS)"] (UniProt `CC PHARMACEUTICAL`) (Avonex/Betaseron/Rebif). The pivotal
 trials are cited on the record [PMID:8469318, PMID:8469319] but are not GO
 annotations and are not added here.
 
