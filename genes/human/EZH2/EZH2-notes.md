@@ -133,3 +133,16 @@ Bare reference links now make the remaining positive non-core support queryable,
 This decision supersedes the earlier proposal to replace GO:0043547 with GO:0046579. Figure 5b–d places EZH2 at the DAB2IP promoter and shows decreased DAB2IP expression. Figure 5i links repression of this Ras GAP to increased Ras-GTP and phospho-ERK, both suppressed by DAB2IP reconstitution. The GO:0043547 IDA describes increased catalytic activity, which this experiment does not support. The GO:0045814 and GO:0043406 IDAs from the same paper preserve the upstream process and the downstream response. [Min et al., Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC2903662/#F5)
 
 The sign correction for GO:0043547 is GO:0034260, negative regulation of GTPase activity. In Figure 5i, reconstituting DAB2IP suppresses Ras activation in EZH2-expressing prostate epithelial cells. Together with the GAP-mutant comparison, this supports an indirect decrease in GAP-stimulated hydrolysis. The Ras-GTP readout measures nucleotide occupancy. The UniProt correction therefore requests a term change. [Min et al., Figures 3 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC2903662/)
+
+
+## Human ectoderm commitment — Qu et al., bioRxiv v1 (2026-12-30)
+
+After EZH2 depletion, Fig. 3a shows 27.5% NANOG-positive cells on challenge versus 8.51% in controls and 73.8% after JARID2 depletion. These flow profiles suggest partial reactivation. The panel alone does not establish recovery of pluripotency. [source: DOI:10.64898/2026.12.24.776660 "Intracellular flow cytometry of H1 CRISPRi hPSCs depleted of individual PRC2.1, PRC2.2 or core PRC2 subunits by CRISPRi"]
+
+EZH2 co-purified with BRG1 in H1 cells (Fig. 6b). The assay does not identify the contacting subunit. [source: DOI:10.64898/2026.12.24.776660 "PRC2.2 (JARID2) and PRC2 core complex (EZH2, SUZ12, EED) subunits co-purified with BRG1, while PRC2.1 subunits were largely absent"]
+
+EZH2 accumulated at NANOG regulatory elements between 12 and 24 hours of human ectoderm differentiation (Fig. 4d). [source: DOI:10.64898/2026.12.24.776660 "JARID2, EZH2, and H3K27me3 were recruited to the NANOG promoter and enhancer elements"]
+
+JARID2 depletion impaired that recruitment and the accompanying histone modification. [source: DOI:10.64898/2026.12.24.776660 "JARID2 CRISPRi knockdown largely reduced the accumulation of EZH2 and H3K27me3 at the NANOG locus in 24-hour ectoderm cells"]
+
+The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]
