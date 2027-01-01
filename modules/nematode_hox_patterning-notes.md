@@ -16,6 +16,8 @@
   repressed by LIN-39/CEH-20 in VC neurons [PMID:19254707].
 - Boundary: pal-1 (caudal, non-cluster) and psa-3 (Meis-related NOB-1/CEH-20
   target) are context pending reviews; ceh-60 included as third Pbx paralog
-  with no embryonic AP role claimed (adult intestinal heterodimer evidence).
+  with no embryonic AP role claimed (adult intestinal heterodimer evidence);
+  ceh40_cofactor deliberately has no connections (no partner-specific
+  embryonic Hox edge evidenced; included as a redundant cofactor part only).
 - Self-contained: quotes primary publications, not the mab-5 review (sibling
   PR #11269, not on main).
