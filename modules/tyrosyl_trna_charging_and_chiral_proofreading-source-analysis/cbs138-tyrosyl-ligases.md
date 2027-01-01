@@ -65,6 +65,8 @@ DR   PANTHER; PTHR11766:SF0; TYROSINE--TRNA LIGASE, MITOCHONDRIAL; 1.
 DR   PANTHER; PTHR11766; TYROSYL-TRNA SYNTHETASE; 1.
 ```
 
+The complete Q6FRU7 record (entry version 131) contains no annotated transit peptide. Mitochondrial import in CBS 138 is inferred from orthology.
+
 ## P36421
 
 [UniProtKB entry version 206](https://rest.uniprot.org/unisave/P36421?format=txt&versions=206)
@@ -132,4 +134,8 @@ CAGL0H05775g		CAL0130313	YPL097W	MSY1	S000006018
 
 ```text
 CAGL0H09372g		CAL0131502	YGR185C	TYS1	S000003417
+```
+
+```text
+CAGL0G05610g		CAL0130653	YDL219W	DTD1	S000002378
 ```
