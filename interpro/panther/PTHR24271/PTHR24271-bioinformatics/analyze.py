@@ -14,8 +14,6 @@ Outputs:
 from __future__ import annotations
 
 import csv
-import sqlite3
-import zlib
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -23,7 +21,6 @@ from ai_gene_review.etl.panther_release import (
     PantherRelease,
     column_of_position,
     embed_row,
-    parse_fasta,
     parse_long_id,
 )
 
