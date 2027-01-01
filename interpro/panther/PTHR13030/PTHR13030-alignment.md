@@ -56,3 +56,12 @@ The human REF triplet is the segment mutated in the structural study. The neighb
 | A0A6I8RE52 | XENTR | PTHR13030:SF8 | PTN008545107 | 323 | REFEE | MLSRVLTRGAAAVSITAAIAAVGSS |
 
 PANTHER 19.0 places A0A1S4GN05, Q9VV79 together below PTN000315292 (Diptera), a descendant of PTN000989751 (Eumetazoa).
+
+## Identity of the Drosophila SF14 leaf
+
+UniProtKB accession export, retrieved 2027-01-01. The ORF and FlyBase fields identify the gene studied in PMID:17919907. [UniProtKB record](https://www.uniprot.org/uniprotkb/Q9VV79/entry) · [FlyBase gene record](https://flybase.org/reports/FBgn0027500)
+
+```tsv
+Entry	Gene Names (primary)	Gene Names (ORF)	Organism (ID)	FlyBase	Length
+Q9VV79	spd-2	CG17286 Dmel_CG17286	7227	FBgn0027500;	1146
+```

@@ -62,3 +62,13 @@ Isoform 1 of ADP-ribose pyrophosphatase, mitochondrial precursor
 IPR039989 description retrieved 2027-01-01. [InterPro family record](https://www.ebi.ac.uk/interpro/entry/InterPro/IPR039989/)
 
 Mitochondrial ADP-ribose pyrophosphatase (also known as nucleoside diphosphate-linked moiety X motif, nudix motif 9 or NUDT9) hydrolyses ADP-ribose to AMP and ribose 5'-phosphate [[cite:PUB00090397], [cite:PUB00161373], [cite:PUB00161703]].
+
+## GO and ChEBI substrate definitions
+
+QuickGO GO:0009225, checked 2027-01-01. Its definition specifies this linkage. [QuickGO term](https://www.ebi.ac.uk/QuickGO/term/GO:0009225)
+
+the distal phosphoric residue of a nucleoside 5'-diphosphate is in glycosidic linkage with a monosaccharide or monosaccharide derivative.
+
+ChEBI gives this definition for free ADP-D-ribose (CHEBI:16960), checked 2027-01-01. [ChEBI record](https://www.ebi.ac.uk/chebi/CHEBI:16960)
+
+A nucleotide-sugar having ADP as the nucleotide fragment and D-ribofuranos-5-yl as the sugar component.
