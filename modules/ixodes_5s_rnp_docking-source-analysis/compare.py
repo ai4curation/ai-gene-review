@@ -17,18 +17,31 @@ TARGETS = {
 }
 
 
-def main():
-    query = " OR ".join(f"accession:{acc}" for group in TARGETS.values() for acc in group)
+def uniprot_search(query, fields):
     response = requests.get(
         "https://rest.uniprot.org/uniprotkb/search",
-        params={"query": query, "format": "tsv", "fields":
-                "accession,gene_primary,organism_id,protein_name,xref_interpro,xref_panther,sequence"},
+        params={"query": query, "format": "tsv", "fields": fields},
         timeout=30,
     )
     response.raise_for_status()
     if response.headers["X-UniProt-Release"] != "2026_04":
         raise ValueError("The identifier table uses UniProt 2026_04")
-    records = {row["Entry"]: row for row in csv.DictReader(io.StringIO(response.text), delimiter="\t")}
+    rows = list(csv.DictReader(io.StringIO(response.text), delimiter="\t"))
+    if len(rows) != int(response.headers["X-Total-Results"]):
+        raise ValueError(f"Incomplete UniProtKB results for {query}")
+    return rows
+
+
+def main():
+    for family, (target, _, _) in TARGETS.items():
+        hits = uniprot_search(f"organism_id:6945 AND xref:panther-{family}", "accession")
+        accessions = [row["Entry"] for row in hits]
+        if accessions != [target]:
+            raise ValueError(f"Expected {target} as the sole tick hit for {family}, found {accessions}")
+
+    query = " OR ".join(f"accession:{acc}" for group in TARGETS.values() for acc in group)
+    rows = uniprot_search(query, "accession,gene_primary,organism_id,protein_name,xref_interpro,xref_panther,sequence")
+    records = {row["Entry"]: row for row in rows}
     aligner = PairwiseAligner(mode="global", substitution_matrix=substitution_matrices.load("BLOSUM62"),
                               open_gap_score=-10, extend_gap_score=-0.5)
     release = PantherRelease()
