@@ -29,3 +29,11 @@ GO:0005783 endoplasmic reticulum. The human endonuclein study explicitly reports
 ## Binding partner at rDNA, 2027-01-01
 
 QuickGO defines GO:0031490 as binding to DNA assembled into chromatin. Its ancestor GO:0003682 covers binding to chromatin. Human anti-PWP1 ChIP in HeLa cells resolves occupancy at the 5S locus. Fly NCLB associates with active chromatin. In yeast, occupancy at 25S rDNA depends on the histone H4 tail. The identity of the contacted chromatin component remains open in all three systems. [PMID:30361412] [PMID:21752937] [PMID:16855292]
+
+## Evidence reassessment, 2027-01-01
+
+The human ER location is provisional. The 2002 abstract explicitly reports an ultrastructural signal. The 2009 paper refers back to that observation and tests partner binding, without resolving endogenous PWP1 against an ER marker. HPA038708 reports nucleolar rim and Golgi staining. The original cell identity, organelle criterion and antibody controls are requested before recommending any UniProt addition. [PMID:11850830] [PMID:20028516]
+
+The Pol I gain is better placed at the Bilateria node PTN000363377, where the human and fly transcriptional experiments apply. The yeast H4-dependent rDNA occupancy assay and maize pre-rRNA-processing phenotype cannot date acquisition of positive Pol I regulation. [PMID:29065309] [PMID:16855292] [PMID:35867001]
+
+GO:0000781 (chromosome, telomeric region) is supported directly for mouse Pwp1. In human MG63 and U2OS cells the experiments measured POT1 occupancy and telomere length following PWP1 depletion. Those readouts establish the process but leave human PWP1 localization at chromosome ends inferred. The human core location therefore stays at chromosome. [PMID:31754456]
