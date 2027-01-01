@@ -60,4 +60,8 @@ added 27 rows. It also dropped 16 rows that GOA no longer carries:
 | `GO:0004407` histone deacetylase activity | IMP | PMID:23322205 | MODIFY |
 
 The six older cytoplasm rows were changed from ACCEPT to TOO_GENERAL, following `projects/CYTOPLASM.md`.
-Other older rows were not re-reviewed.
+The two rows from PMID:28516954 that were UNDECIDED are now ACCEPT. The paper is about HDAC10, but it
+assayed human HDAC6 as a comparison
+[source: PMID:28516954 "HDAC6 preferentially catalyses the deacetylation of the peptide substrate RGK(ac)-AMC with a catalytic efficiency >100-fold greater"].
+Other older rows were not re-reviewed. The older `GO:0005515` protein binding rows still use MODIFY or
+KEEP_AS_NON_CORE, while the three new ones use REMOVE, the current policy.
