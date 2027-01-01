@@ -14,12 +14,13 @@ LTV reports into:
 * **enum-membership misses**: ``Cannot validate 'X' against dynamic enum 'E'
   offline``;
 * **label mismatches**: the cached label differs from the file's label. Offline,
-  this cannot tell a stale cache from a wrong label in the file. They are split
-  by CI's own policy (``label_mismatch_blocks`` in
-  ``ai_gene_review.validation.term_severity``): an NCBITaxon
-  mismatch blocks CI, while a GO mismatch is advisory, because GO labels lag
-  between GOA and GO releases. A large advisory count usually means the cached
-  GO labels need refreshing, not that reviews need editing;
+  this cannot tell a stale cache from a wrong label in the file, so they are
+  split by CI's own policy (``label_mismatch_blocks`` in
+  ``ai_gene_review.validation.term_severity``, declared in
+  ``conf/oak_config.yaml``): a GO mismatch whose label is known to be current
+  (GOA carries it, or ``term_label_aliases`` lists it) is advisory release lag;
+  every other mismatch blocks CI. A large advisory count means the cached GO
+  labels need refreshing, not that reviews need editing;
 * **other findings**: any other error or warning, such as a term outside its enum.
 
 A file the run did not account for (LTV crashed, could not read it, printed
@@ -333,9 +334,9 @@ class CoverageReport:
         if self.label_mismatches:
             result["label_mismatch_note"] = (
                 "The cached label differs from the file's: the cache may be stale or "
-                "the file may be wrong. CI blocks on NCBITaxon mismatches only; GO "
-                "mismatches are advisory (GO release lag), and many of them usually "
-                "mean the cached GO labels need refreshing."
+                "the file may be wrong. CI treats a GO mismatch as advisory release "
+                "lag when GOA or term_label_aliases carries the file's label (the "
+                "cached GO label needs refreshing), and blocks on every other mismatch."
             )
         if self.warm is not None:
             result["warm"] = self.warm.to_dict(self.miss_count())
@@ -372,8 +373,8 @@ def parse_offline_output(
     [{'curie': 'NCBITaxon:1', 'needs_network': True, 'files': ['a/X-predictions-review.yaml']}]
     >>> d["missing_enum_memberships"][0]["enum"], report.network_misses()
     ('NCBITaxonEnum', 2)
-    >>> len(d["advisory_label_mismatches"]), d["blocking_label_mismatches"], d["complete"]
-    (1, [], True)
+    >>> len(d["advisory_label_mismatches"]), len(d["blocking_label_mismatches"]), d["complete"]
+    (0, 1, True)
 
     A header announcing more issues than were parsed means the finding format was
     not understood, so the file is unchecked:

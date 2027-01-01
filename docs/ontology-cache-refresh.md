@@ -21,8 +21,10 @@ The refresh runs real online LTV checks, with bounded retries for service outage
 a per-batch timeout, and a total runtime budget (`--max-runtime`, seconds).
 It then checks the same input offline against only the
 new cache. Unreadable files, unrecognized output, cache misses, blocking label
-mismatches and validation errors prevent application. GO label mismatches remain
-advisory under the existing CI policy. An error produces a report without changing
+mismatches and validation errors prevent application. Label mismatches are judged by
+the CI policy in `conf/oak_config.yaml` (docs/term_validation_severity.md): a GO
+label that GOA or `term_label_aliases` carries is advisory release lag; any other
+label mismatch blocks. An error produces a report without changing
 the retained cache; fix or investigate the reported source/data problem and rerun.
 No validation gate is weakened by installing this job.
 

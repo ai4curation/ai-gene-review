@@ -1,5 +1,6 @@
 """CLI interface for ai-gene-review."""
 
+import os
 import re
 import shlex
 import shutil
@@ -42,6 +43,7 @@ from ai_gene_review.validation import (
 from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
 from ai_gene_review.validation.term_severity import judge as judge_term_validation
+from ai_gene_review.validation.term_severity import outage_message
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
 from aigr_benchmark.cli import benchmark_app
@@ -458,7 +460,9 @@ def _report_term_validation(
 
     The verdict comes from ``term_severity.judge``, the same function the bash
     term-validation recipes call, so ``validate-changed`` and
-    ``validate-families`` cannot disagree about one finding (#8825).
+    ``validate-families`` cannot disagree about one finding (#8825). It also
+    maps ``scripts/term_validate.sh``'s outage codes: a skipped check is a
+    warning, a strict-pass outage an error.
     """
     verdict = judge_term_validation(output, returncode)
     path = str(report.file_path) if report.file_path else None
@@ -467,6 +471,18 @@ def _report_term_validation(
         text = "; ".join(lines)
         return text if len(text) <= max_chars else text[: max_chars - 3] + "..."
 
+    if verdict.outage is not None:
+        report.add_issue(
+            ValidationSeverity.ERROR
+            if verdict.outage == "strict"
+            else ValidationSeverity.WARNING,
+            outage_message(verdict.outage, phase.lower()),
+            path=path,
+            details=details,
+            validation_category=validation_category,
+            check_type="linkml_term_validator",
+        )
+        return
     if verdict.blocks:
         # An unexplained block has no findings by definition, so carry the
         # validator's own output with it. Otherwise the message says only that
@@ -506,6 +522,7 @@ def _run_validation_command(
     check_type: str,
     cwd: Path,
     show_timing: bool = False,
+    env: Optional[dict[str, str]] = None,
 ) -> None:
     start = time.perf_counter()
     try:
@@ -515,6 +532,7 @@ def _run_validation_command(
             capture_output=True,
             text=True,
             check=False,
+            env=env,
         )
     except FileNotFoundError:
         report.add_issue(
@@ -633,7 +651,12 @@ def _validate_gene_review_cli(
         )
 
     if check_terms:
-        term_wrapper = project_root / "scripts" / "run_term_validator.sh"
+        # scripts/term_validate.sh only turns an ontology-service outage into exit
+        # 97 (skip) or 96 (strict); every finding is then judged once, by the
+        # shared policy in _report_term_validation. (The strict wrapper,
+        # run_term_validator.sh, backs `just validate-terms` and is not used here:
+        # running it and then re-judging its output would be two severity layers.)
+        term_wrapper = project_root / "scripts" / "term_validate.sh"
         oak_config = project_root / "conf" / "oak_config.yaml"
         term_command = (
             [str(term_wrapper)]
@@ -660,6 +683,13 @@ def _validate_gene_review_cli(
             "linkml_term_validator",
             cwd=project_root,
             show_timing=show_timing,
+            # One file per call: a retry on an outage is paid per file and cannot
+            # short-circuit across files, so default to none (the helper's header
+            # prescribes 0 for per-file loops); an explicit value still wins.
+            env={
+                **os.environ,
+                "TERM_VALIDATE_RETRIES": os.environ.get("TERM_VALIDATE_RETRIES", "0"),
+            },
         )
 
     if check_references:

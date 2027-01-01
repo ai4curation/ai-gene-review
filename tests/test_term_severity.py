@@ -1,9 +1,14 @@
-"""Tests for the single term-validation severity policy (issue #8825).
+"""Tests for the single term-validation severity policy (issues #8825, PR #8930).
 
 Before this module, whether a linkml-term-validator (LTV) finding blocked CI
 depended on which recipe ran it: ``cli.py`` and ``validate-all`` treated GO label
 drift as advisory, ``validate-families`` treated any nonzero LTV exit as fatal.
-These tests pin the one policy every caller now shares, and check that the gene
+
+The policy these tests pin is declared in ``conf/oak_config.yaml``: every finding
+blocks at the severity declared there (label mismatches are errors), except a GO
+label mismatch whose label is known to be current -- a reviewed
+``term_label_aliases`` entry, or the label GOA carries for the term. That is
+release lag and only warns. So a wrong label blocks on every path, and the gene
 and family paths reach the same verdict on the same finding.
 """
 
@@ -17,92 +22,265 @@ from pathlib import Path
 import pytest
 
 from ai_gene_review.cli import _run_validation_command, _tool_command
+from ai_gene_review.validation import ValidationReport
 from ai_gene_review.validation.term_severity import (
     EXIT_OUTAGE_SKIP,
     EXIT_OUTAGE_STRICT,
+    TermSeverityPolicy,
     classify_finding,
+    goa_labels,
     judge,
     main,
+    normalize_label,
 )
-from ai_gene_review.validation import ValidationReport
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-GO_DRIFT = (
-    "Label mismatch for 'GO:0042162': expected 'telomeric DNA binding', "
-    "got 'telomeric repeat DNA binding'"
+OAK_CONFIG = PROJECT_ROOT / "conf" / "oak_config.yaml"
+GOA_HEADER = (
+    "GENE PRODUCT DB\tGENE PRODUCT ID\tSYMBOL\tQUALIFIER\tGO TERM\tGO NAME\t"
+    "GO ASPECT\tECO ID\tGO EVIDENCE CODE\tREFERENCE\tWITH/FROM\tTAXON ID\t"
+    "TAXON NAME\tASSIGNED BY\tGENE NAME\tDATE\n"
 )
-TAXON_MISMATCH = (
-    "Label mismatch for 'NCBITaxon:3055': expected "
-    "'Chlamydomonas reinhardtii', got 'CHLRE'"
+
+
+def mismatch(curie: str, expected: str, found: str) -> str:
+    """LTV 0.4.5's label-mismatch message."""
+    return f"Label mismatch for '{curie}': expected '{expected}', got '{found}'"
+
+
+def write_goa(root: Path, gene: str, rows: list[tuple[str, str]]) -> Path:
+    """Write a minimal ``GENE-goa.tsv`` under ``root/genes/test/GENE``."""
+    path = root / "genes" / "test" / gene / f"{gene}-goa.tsv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    body = "".join(
+        f"UniProtKB\tP00000\t{gene}\tenables\t{curie}\t{label}\t"
+        "molecular_function\tECO:0000256\tIEA\tGO_REF:0000002\t\t9606\t"
+        "Homo sapiens\tInterPro\t\t20260727\n"
+        for curie, label in rows
+    )
+    path.write_text(GOA_HEADER + body)
+    return path
+
+
+@pytest.fixture
+def corpus(tmp_path: Path) -> Path:
+    """A GOA corpus where GO:0042162 carries its current name."""
+    write_goa(
+        tmp_path,
+        "TERF1",
+        [
+            ("GO:0042162", "telomeric repeat DNA binding"),
+            ("GO:0008379", "obsolete thioredoxin peroxidase activity"),
+        ],
+    )
+    return tmp_path
+
+
+@pytest.fixture
+def policy(corpus: Path) -> TermSeverityPolicy:
+    """The declared policy, reading GOA labels from the fixture corpus."""
+    return TermSeverityPolicy.from_config(OAK_CONFIG, goa_root=corpus)
+
+
+# ---------------------------------------------------------------------------
+# The declaration in conf/
+# ---------------------------------------------------------------------------
+
+
+def test_policy_is_declared_in_oak_config() -> None:
+    declared = TermSeverityPolicy.from_config(OAK_CONFIG)
+    assert declared.severity_overrides["binding_label_mismatch"] == "ERROR"
+    assert declared.severity_overrides["binding_label_invalid"] == "ERROR"
+    assert declared.label_lag_prefixes == frozenset({"GO"})
+
+
+@pytest.mark.parametrize(
+    ("config", "message"),
+    [
+        ("severity_overrides:\n  binding_label_mismatch: FATAL\n", "FATAL"),
+        ("severity_overrides: [binding_label_mismatch]\n", "mapping"),
+        ("label_lag_prefixes: GO\n", "list"),
+        ("label_lag_prefixes: [GO]\n", "severity_overrides"),
+    ],
 )
+def test_a_malformed_declaration_fails_fast(
+    tmp_path: Path, config: str, message: str
+) -> None:
+    path = tmp_path / "oak_config.yaml"
+    path.write_text(config)
+    with pytest.raises(ValueError, match=message):
+        TermSeverityPolicy.from_config(path, goa_root=tmp_path)
+
+
+def test_normalize_label_matches_ltv() -> None:
+    """The lag check must compare labels exactly as LTV does."""
+    from linkml_term_validator.utils.oak_utils import normalize_string
+
+    for label in [
+        "Telomeric Repeat DNA-binding",
+        "glutamyl-tRNA reductase (NADP+) activity",
+        "trans, trans-farnesyl diphosphate biosynthetic process",
+        "  Multi   Spaces  ",
+    ]:
+        assert normalize_label(label) == normalize_string(label)
+
+
+def test_goa_labels_skip_obsolete_labels(corpus: Path) -> None:
+    labels = goa_labels(corpus)
+    assert "telomeric repeat dna binding" in labels["GO:0042162"]
+    assert "GO:0008379" not in labels
+
+
+# ---------------------------------------------------------------------------
+# One finding at a time
+# ---------------------------------------------------------------------------
 
 
 @pytest.mark.parametrize(
     ("severity", "message", "blocking", "rule"),
     [
+        # LTV errors block at LTV's own severity.
         (
             "ERROR",
             "Value GO:0033178 not in dynamic enum GOCellularLocationEnum",
             True,
-            "ltv_error",
+            "ltv_severity",
         ),
-        ("ERROR", "Term 'GO:9999999' not found in ontology", True, "ltv_error"),
-        ("WARN", GO_DRIFT, False, "advisory_warning"),
-        ("WARN", "Label mismatch for GO:0140597", False, "advisory_warning"),
-        ("WARN", TAXON_MISMATCH, True, "blocking_label_prefix"),
+        ("ERROR", "Term 'GO:9999999' not found in ontology", True, "ltv_severity"),
+        # A label mismatch is an error by declaration ...
         (
             "WARN",
-            "Label mismatch for NCBITaxon:9606: expected 'Homo sapiens', got 'HUMAN'",
+            mismatch(
+                "GO:0042162", "telomeric DNA binding", "telomeric DNA-binding thing"
+            ),
             True,
-            "blocking_label_prefix",
+            "declared_severity",
         ),
+        (
+            "WARN",
+            mismatch("NCBITaxon:3055", "Chlamydomonas reinhardtii", "CHLRE"),
+            True,
+            "declared_severity",
+        ),
+        # ... unless it is release lag: GOA carries the label (compared as LTV compares) ...
+        (
+            "WARN",
+            mismatch(
+                "GO:0042162", "telomeric DNA binding", "telomeric repeat DNA binding"
+            ),
+            False,
+            "label_lag",
+        ),
+        (
+            "WARN",
+            mismatch(
+                "GO:0042162", "telomeric DNA binding", "Telomeric Repeat DNA-binding"
+            ),
+            False,
+            "label_lag",
+        ),
+        # ... or the label is a reviewed alias in conf/oak_config.yaml.
+        (
+            "WARN",
+            mismatch(
+                "GO:0008883",
+                "glutamyl-tRNA reductase activity",
+                "glutamyl-tRNA reductase (NADP+) activity",
+            ),
+            False,
+            "label_lag",
+        ),
+        # A GOA label that GO has retired is not current.
+        (
+            "WARN",
+            mismatch(
+                "GO:0008379",
+                "thioredoxin peroxidase activity",
+                "obsolete thioredoxin peroxidase activity",
+            ),
+            True,
+            "declared_severity",
+        ),
+        # Lag is only declared for GO: an NCBITaxon label is never excused.
+        (
+            "WARN",
+            mismatch("NCBITaxon:9606", "Homo sapiens", "telomeric repeat DNA binding"),
+            True,
+            "declared_severity",
+        ),
+        # A mismatch whose found label cannot be read cannot be shown to be lag.
+        ("WARN", "Label mismatch for GO:0140597", True, "declared_severity"),
+        # A label field that is not a string is an error by declaration.
         (
             "WARN",
             "Label field 'label' for 'GO:1' must be a string or list of strings, got int",
-            False,
-            "advisory_warning",
+            True,
+            "declared_severity",
         ),
-        (
-            "WARN",
-            "ontology service unavailable; term validation skipped (not a data error)",
-            False,
-            "advisory_warning",
-        ),
+        # A WARN nothing is declared for keeps LTV's own severity.
+        ("WARN", "some future advisory check", False, "ltv_severity"),
     ],
 )
 def test_classify_finding(
-    severity: str, message: str, blocking: bool, rule: str
+    policy: TermSeverityPolicy, severity: str, message: str, blocking: bool, rule: str
 ) -> None:
-    finding = classify_finding(severity, message)
-    assert finding.blocking is blocking
-    assert finding.rule == rule
+    finding = classify_finding(severity, message, policy=policy)
+    assert (finding.blocking, finding.rule) == (blocking, rule)
 
 
-def test_warning_only_run_passes_despite_nonzero_exit() -> None:
-    """LTV exits 1 for a warning-only run; that exit alone must not block."""
-    verdict = judge(
-        f"❌ Validation failed with 1 issue(s):\n\n  ⚠️  WARN: {GO_DRIFT}\n", 1
+def test_lag_says_where_the_current_label_came_from(policy: TermSeverityPolicy) -> None:
+    goa = classify_finding(
+        "WARN",
+        mismatch("GO:0042162", "telomeric DNA binding", "telomeric repeat DNA binding"),
+        policy=policy,
     )
-    assert not verdict.blocks
-    assert [f.message for f in verdict.advisory] == [GO_DRIFT]
+    assert "genes/test/TERF1/TERF1-goa.tsv" in goa.describe()
+    alias = classify_finding(
+        "WARN",
+        mismatch("GO:0008883", "x", "glutamyl-tRNA reductase (NADP+) activity"),
+        policy=policy,
+    )
+    assert "term_label_aliases" in alias.describe()
 
 
-def test_error_blocks_even_with_zero_exit() -> None:
-    verdict = judge("  ❌ ERROR: Term 'GO:9999999' not found in ontology\n", 0)
-    assert verdict.blocks
-    assert len(verdict.blocking) == 1
+# ---------------------------------------------------------------------------
+# Whole runs
+# ---------------------------------------------------------------------------
 
 
-def test_findings_are_attributed_to_the_file_ltv_names() -> None:
+def test_a_wrong_go_label_blocks_a_warning_only_run(policy: TermSeverityPolicy) -> None:
+    """LTV 0.4.5 calls every label mismatch a WARN; a wrong GO label still blocks."""
+    wrong = mismatch("GO:0042162", "telomeric DNA binding", "telomerase activity")
+    verdict = judge(
+        f"❌ Validation failed with 1 issue(s):\n\n  ⚠️  WARN: {wrong}\n", 1, policy
+    )
+    assert verdict.blocks and [f.rule for f in verdict.blocking] == [
+        "declared_severity"
+    ]
+
+
+def test_release_lag_alone_passes(policy: TermSeverityPolicy) -> None:
+    lag = mismatch(
+        "GO:0042162", "telomeric DNA binding", "telomeric repeat DNA binding"
+    )
+    verdict = judge(
+        f"❌ Validation failed with 1 issue(s):\n\n  ⚠️  WARN: {lag}\n", 1, policy
+    )
+    assert not verdict.blocks and [f.rule for f in verdict.advisory] == ["label_lag"]
+
+
+def test_findings_are_attributed_to_the_file_ltv_names(
+    policy: TermSeverityPolicy,
+) -> None:
     output = (
         "✅ a-ai-review.yaml\n"
         "\n❌ b-ai-review.yaml - 2 issue(s):\n"
-        f"  ⚠️  WARN: {GO_DRIFT}\n"
+        f"  ⚠️  WARN: {mismatch('GO:0042162', 'telomeric DNA binding', 'telomeric repeat DNA binding')}\n"
         "      path: core_functions[0].molecular_function\n"
-        f"  ⚠️  WARN: {TAXON_MISMATCH}\n"
+        f"  ⚠️  WARN: {mismatch('NCBITaxon:3055', 'Chlamydomonas reinhardtii', 'CHLRE')}\n"
         "\nSummary: 1/2 files failed, 2 total issue(s)\n"
     )
-    verdict = judge(output, 1)
+    verdict = judge(output, 1, policy)
     assert verdict.blocks
     assert [(f.file, f.blocking) for f in verdict.findings] == [
         ("b-ai-review.yaml", False),
@@ -126,10 +304,47 @@ def test_findings_are_attributed_to_the_file_ltv_names() -> None:
         ),
     ],
 )
-def test_unexplained_failures_block(output: str, returncode: int, reason: str) -> None:
-    verdict = judge(output, returncode)
+def test_unexplained_failures_block(
+    policy: TermSeverityPolicy, output: str, returncode: int, reason: str
+) -> None:
+    verdict = judge(output, returncode, policy)
     assert verdict.blocks
     assert verdict.unexplained is not None and reason in verdict.unexplained
+
+
+@pytest.mark.parametrize(
+    ("returncode", "blocks", "outage"),
+    [(EXIT_OUTAGE_SKIP, False, "skipped"), (EXIT_OUTAGE_STRICT, True, "strict")],
+)
+def test_outage_codes(
+    policy: TermSeverityPolicy, returncode: int, blocks: bool, outage: str
+) -> None:
+    verdict = judge(
+        "🌐 Unable to validate at this time: ontology service unavailable.\n",
+        returncode,
+        policy,
+    )
+    assert (verdict.blocks, verdict.outage, verdict.findings) == (blocks, outage, ())
+
+
+# ---------------------------------------------------------------------------
+# The gene path (cli.py) and the bash entry point
+# ---------------------------------------------------------------------------
+
+
+def _run_cli_term_phase(
+    output: str, returncode: int, tmp_path: Path
+) -> ValidationReport:
+    report = ValidationReport(file_path=tmp_path / "fixture.yaml", is_valid=True)
+    _run_validation_command(
+        report,
+        "Term validation",
+        ["bash", "-c", 'printf "%s" "$0"; exit "$1"', output, str(returncode)],
+        "TermValidator",
+        "linkml_term_validator",
+        PROJECT_ROOT,
+    )
+    return report
 
 
 def test_unexplained_block_shows_the_validator_output(tmp_path: Path) -> None:
@@ -140,88 +355,96 @@ def test_unexplained_block_shows_the_validator_output(tmp_path: Path) -> None:
     it" -- and ``ValidationReport.summary()`` renders the message alone, never
     ``details``. The failing lines must reach the message itself.
     """
-    output = "Error: No such option: --bogus\n"
-    report = ValidationReport(file_path=tmp_path / "fixture.yaml", is_valid=True)
-    _run_validation_command(
-        report,
-        "Term validation",
-        ["bash", "-c", 'printf "%s" "$0"; exit 2', output],
-        "TermValidator",
-        "linkml_term_validator",
-        PROJECT_ROOT,
-    )
-
+    report = _run_cli_term_phase("Error: No such option: --bogus\n", 2, tmp_path)
     assert not report.is_valid and report.error_count == 1
     assert "No such option: --bogus" in report.summary()
 
 
-def test_extra_wrapper_warning_beyond_announced_count_is_fine() -> None:
-    """run_term_validator.sh adds its own outage WARN line, which LTV did not announce."""
-    verdict = judge(
-        "🌐 Unable to validate at this time: ontology service unavailable.\n"
-        "⚠️  WARN: ontology service unavailable; term validation skipped (not a data error)\n",
-        0,
-    )
-    assert not verdict.blocks
-    assert len(verdict.advisory) == 1
-
-
 @pytest.mark.parametrize(
-    ("returncode", "expected_exit", "expected_text"),
-    [
-        (
-            EXIT_OUTAGE_SKIP,
-            0,
-            "::warning::Ontology service unavailable; family term validation skipped",
-        ),
-        (
-            EXIT_OUTAGE_STRICT,
-            1,
-            "Ontology service unavailable during strict family term validation",
-        ),
-    ],
+    ("returncode", "valid", "severity"),
+    [(EXIT_OUTAGE_SKIP, True, "warning"), (EXIT_OUTAGE_STRICT, False, "error")],
 )
-def test_main_maps_outage_codes(
-    returncode: int, expected_exit: int, expected_text: str, tmp_path: Path, capsys
+def test_cli_records_an_outage(
+    tmp_path: Path, returncode: int, valid: bool, severity: str
 ) -> None:
-    output = tmp_path / "out.txt"
-    output.write_text(
-        "🌐 Unable to validate at this time: ontology service unavailable.\n"
+    """The gene path calls scripts/term_validate.sh and maps its outage codes itself."""
+    report = _run_cli_term_phase(
+        "🌐 Unable to validate at this time.\n", returncode, tmp_path
     )
-    assert (
-        main(
-            [
-                str(output),
-                "--returncode",
-                str(returncode),
-                "--what",
-                "family term validation",
-            ]
-        )
-        == expected_exit
+    assert report.is_valid is valid
+    assert "ontology service unavailable" in report.summary().lower()
+    assert (report.warning_count, report.error_count) == (
+        (1, 0) if severity == "warning" else (0, 1)
     )
-    assert expected_text in capsys.readouterr().out
+
+
+def test_cli_calls_the_outage_wrapper_not_the_strict_one() -> None:
+    """One severity layer on the gene path: cli.py judges LTV's output itself.
+
+    scripts/run_term_validator.sh promotes every warning to a failure (it backs
+    the deliberately strict ``just validate-terms``); cli.py must not also run it
+    and then re-judge the result.
+    """
+    source = (PROJECT_ROOT / "src" / "ai_gene_review" / "cli.py").read_text()
+    assert '"scripts" / "term_validate.sh"' in source
+    assert '"run_term_validator.sh"' not in source
 
 
 @pytest.mark.parametrize(
     ("text", "returncode", "expected_exit"),
     [
-        (f"❌ Validation failed with 1 issue(s):\n  ⚠️  WARN: {GO_DRIFT}\n", 1, 0),
-        (f"❌ Validation failed with 1 issue(s):\n  ⚠️  WARN: {TAXON_MISMATCH}\n", 1, 1),
+        (
+            f"❌ Validation failed with 1 issue(s):\n  ⚠️  WARN: {mismatch('GO:0042162', 'a', 'telomeric repeat DNA binding')}\n",
+            1,
+            0,
+        ),
+        (
+            f"❌ Validation failed with 1 issue(s):\n  ⚠️  WARN: {mismatch('GO:0042162', 'a', 'telomerase activity')}\n",
+            1,
+            1,
+        ),
+        (
+            f"❌ Validation failed with 1 issue(s):\n  ⚠️  WARN: {mismatch('NCBITaxon:3055', 'a', 'CHLRE')}\n",
+            1,
+            1,
+        ),
         ("✅ Validation passed\n", 0, 0),
         ("", 1, 1),
+        ("🌐 outage\n", EXIT_OUTAGE_SKIP, 0),
+        ("🌐 outage\n", EXIT_OUTAGE_STRICT, 1),
     ],
 )
 def test_main_exit_status(
-    text: str, returncode: int, expected_exit: int, tmp_path: Path
+    corpus: Path, text: str, returncode: int, expected_exit: int, tmp_path: Path
 ) -> None:
     output = tmp_path / "out.txt"
     output.write_text(text)
-    assert main([str(output), "--returncode", str(returncode)]) == expected_exit
+    argv = [str(output), "--returncode", str(returncode), "--goa-root", str(corpus)]
+    assert main(argv) == expected_exit
+
+
+def test_main_reports_an_outage(corpus: Path, tmp_path: Path, capsys) -> None:
+    output = tmp_path / "out.txt"
+    output.write_text("🌐 outage\n")
+    main(
+        [
+            str(output),
+            "--returncode",
+            str(EXIT_OUTAGE_SKIP),
+            "--what",
+            "family term validation",
+            "--goa-root",
+            str(corpus),
+        ]
+    )
+    assert (
+        "::warning::Ontology service unavailable; family term validation skipped"
+        in capsys.readouterr().out
+    )
 
 
 # ---------------------------------------------------------------------------
-# The regression in #8825: one finding, two paths, two verdicts.
+# The regression in #8825, with real LTV: one finding, two paths, one verdict.
 # ---------------------------------------------------------------------------
 
 
@@ -247,7 +470,7 @@ def _offline_ltv(path: Path, schema: str, target_class: str) -> tuple[str, int]:
             target_class,
             "--labels",
             "-c",
-            str(PROJECT_ROOT / "conf" / "oak_config.yaml"),
+            str(OAK_CONFIG),
             "--offline",
         ],
         cwd=PROJECT_ROOT,
@@ -258,57 +481,49 @@ def _offline_ltv(path: Path, schema: str, target_class: str) -> tuple[str, int]:
     return completed.stdout + completed.stderr, completed.returncode
 
 
-def test_gene_and_family_paths_agree_on_go_label_drift(tmp_path: Path) -> None:
-    """The same GO label drift gets the same verdict in a gene and a family review.
-
-    Real LTV, offline against the committed cache. The label is the cached one
-    with a suffix, so the test does not depend on which GO build the cache holds.
-    """
-    drifted = _cached_go_label("GO:0042162") + " [drifted]"
+def _gene_and_family(tmp_path: Path, label: str) -> list[tuple[str, int]]:
+    """Real-LTV output for a gene and a family review using ``label`` for GO:0042162."""
     gene = tmp_path / "T-ai-review.yaml"
     gene.write_text(
         "id: Q99999\ngene_symbol: TEST\n"
         "taxon:\n  id: NCBITaxon:9606\n  label: Homo sapiens\n"
         "description: fixture\n"
         "core_functions:\n- description: fixture\n  molecular_function:\n"
-        f"    id: GO:0042162\n    label: {drifted}\n"
+        f"    id: GO:0042162\n    label: {label}\n"
     )
     family = tmp_path / "PTHR00000-review.yaml"
     family.write_text(
         "id: PANTHER:PTHR00000\ntitle: fixture\n"
         "node_assessments:\n- node_id: PTN000000001\n  asserted_term:\n"
-        f"    id: GO:0042162\n    label: {drifted}\n"
+        f"    id: GO:0042162\n    label: {label}\n"
     )
-
-    gene_out, gene_rc = _offline_ltv(gene, "gene_review.yaml", "GeneReview")
-    family_out, family_rc = _offline_ltv(family, "family_review.yaml", "FamilyReview")
-
-    # LTV itself reports the drift as a warning and exits 1 on both.
-    for out, rc in [(gene_out, gene_rc), (family_out, family_rc)]:
+    runs = [
+        _offline_ltv(gene, "gene_review.yaml", "GeneReview"),
+        _offline_ltv(family, "family_review.yaml", "FamilyReview"),
+    ]
+    # LTV 0.4.5 reports the mismatch as a warning and exits 1 on both.
+    for out, rc in runs:
         assert rc == 1, out
         assert re.search(r"⚠️\s+WARN: Label mismatch for 'GO:0042162'", out), out
+    return runs
 
-    gene_verdict = judge(gene_out, gene_rc)
-    family_verdict = judge(family_out, family_rc)
-    assert not gene_verdict.blocks and not family_verdict.blocks
-    assert [f.rule for f in gene_verdict.findings] == [
-        f.rule for f in family_verdict.findings
-    ]
 
-    # The gene path proper (cli.py) agrees: advisory, report stays valid.
-    report = ValidationReport(file_path=gene, is_valid=True)
-    _run_validation_command(
-        report,
-        "Term validation",
-        ["bash", "-c", 'printf "%s" "$0"; exit "$1"', gene_out, str(gene_rc)],
-        "TermValidator",
-        "linkml_term_validator",
-        PROJECT_ROOT,
-    )
-    assert report.is_valid
-    assert report.error_count == 0 and report.warning_count == 1
+def test_gene_and_family_paths_block_the_same_wrong_label(tmp_path: Path) -> None:
+    """A wrong GO label blocks in a gene review and a family review alike.
 
-    # The family path proper (validate-families' call) agrees: exit 0.
+    The label is the cached one with a suffix, so no GOA file or alias can carry
+    it whatever GO build the cache holds. This is the check validate-families
+    used to make alone; the gene path, cli.py included, now makes it too.
+    """
+    wrong = _cached_go_label("GO:0042162") + " [wrong]"
+    (gene_out, gene_rc), (family_out, family_rc) = _gene_and_family(tmp_path, wrong)
+
+    assert judge(gene_out, gene_rc).blocks
+    assert judge(family_out, family_rc).blocks
+
+    report = _run_cli_term_phase(gene_out, gene_rc, tmp_path)
+    assert not report.is_valid and report.error_count == 1
+
     saved = tmp_path / "family-ltv.txt"
     saved.write_text(family_out)
     assert (
@@ -321,8 +536,32 @@ def test_gene_and_family_paths_agree_on_go_label_drift(tmp_path: Path) -> None:
                 "family term validation",
             ]
         )
-        == 0
+        == 1
     )
+
+
+def test_gene_and_family_paths_excuse_the_same_release_lag(tmp_path: Path) -> None:
+    """A label GOA carries but the cache lacks warns in both, and blocks in neither.
+
+    The fixture corpus carries a label newer than the committed cache row, so
+    the test stays meaningful after the cache is refreshed.
+    """
+    newer = _cached_go_label("GO:0042162") + " [renamed]"
+    corpus = tmp_path / "corpus"
+    write_goa(corpus, "TERF1", [("GO:0042162", newer)])
+    lagging = TermSeverityPolicy.from_config(OAK_CONFIG, goa_root=corpus)
+
+    (gene_out, gene_rc), (family_out, family_rc) = _gene_and_family(tmp_path, newer)
+    gene_verdict = judge(gene_out, gene_rc, lagging)
+    family_verdict = judge(family_out, family_rc, lagging)
+    assert not gene_verdict.blocks and not family_verdict.blocks
+    assert [f.rule for f in gene_verdict.findings] == ["label_lag"]
+    assert [f.rule for f in family_verdict.findings] == ["label_lag"]
+
+    saved = tmp_path / "family-ltv.txt"
+    saved.write_text(family_out)
+    argv = [str(saved), "--returncode", str(family_rc), "--goa-root", str(corpus)]
+    assert main(argv) == 0
 
 
 # ---------------------------------------------------------------------------
@@ -330,11 +569,10 @@ def test_gene_and_family_paths_agree_on_go_label_drift(tmp_path: Path) -> None:
 # ---------------------------------------------------------------------------
 
 # Recipes that call scripts/term_validate.sh without the shared policy, each with
-# the reason. test-examples is no longer among them: its *invalid* loop asks
-# whether LTV detects a defect in a fixture
-# (tests/data/invalid/GeneReview-label_mismatch.yaml must be reported), so any
-# finding counts there, but its *valid* loop is a gate like the others and now
-# judges findings with term_severity, so the recipe does reference the policy.
+# the reason. test-examples is not among them: its *invalid* loop asks whether
+# LTV detects a defect in a fixture, so any finding counts there, but its *valid*
+# loop is a gate like the others and judges findings with term_severity, so the
+# recipe does reference the policy.
 POLICY_EXEMPT: set[str] = set()
 
 

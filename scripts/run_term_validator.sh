@@ -31,16 +31,16 @@ fi
 
 # Route through term_validate.sh (resolved next to this script, so cwd does not
 # matter) so a transient ontology-service outage is a skip (exit 97) rather than
-# a hard failure. This path -- `ai-gene-review validate --terms`, i.e.
-# `just validate-changed` and `just validate <org> <gene>` -- is how most gene
-# PRs get their terms checked, so without this an EBI blip reddens every gene
-# PR's own validation check (and a red PR can't enter the merge queue either).
+# a hard failure. This wrapper backs the deliberately strict, manual
+# `just validate-terms` / `just validate-terms-all`; the gating paths
+# (`ai-gene-review validate --terms`, the validate-* recipes) call
+# term_validate.sh directly and judge findings with
+# ai_gene_review.validation.term_severity instead (docs/term_validation_severity.md).
 here="$(cd "$(dirname "$0")" && pwd)"
-# This wrapper is always a per-file path: cli.py's `ai-gene-review validate
-# --terms` and `just validate-terms-all` call it once per file in a sequential
-# loop. A retry there is paid per file and can't short-circuit across processes,
-# so on a large gene PR during a sustained outage it adds N×(timeouts + sleep)
-# serially -- enough to trip the merge queue's response timeout. The skip here
+# This wrapper is always a per-file path: `just validate-terms-all` calls it
+# once per file in a sequential loop. A retry there is paid per file and can't
+# short-circuit across processes, so during a sustained outage it adds
+# N×(timeouts + sleep) serially. The skip here
 # is advisory (97), so a retry buys only coverage, never pass/fail; default to
 # none (the helper's own header prescribes 0 for per-file loops). An explicit
 # TERM_VALIDATE_RETRIES still wins.
@@ -59,13 +59,10 @@ printf '%s\n' "$output"
 # 97 = outage, non-strict: the term check was skipped, not passed. The only
 # captured output is the outage banner, so the WARN grep below is not reached.
 # The ::warning:: (stderr) is for direct terminal / Actions use. The stdout WARN
-# line is the one that matters for the dominant path: `ai-gene-review validate
-# --terms` runs this wrapper under subprocess.run(capture_output=True), and
-# ai_gene_review.validation.term_severity reads a "⚠️  WARN:" line as an advisory
-# finding, so without it an outage would be recorded as no issue at all and the
-# gene PR would go green with no trace the terms were skipped. It is emitted after
-# the $output capture, so the wrapper's own WARN grep is unaffected; it is not a
-# label mismatch, so the policy keeps it advisory (non-blocking).
+# line keeps the skip visible to a caller that captures only stdout, and
+# ai_gene_review.validation.term_severity would read it as an advisory finding
+# (it names no check the policy declares). It is emitted after the $output
+# capture, so the wrapper's own WARN grep is unaffected.
 if [[ $exit_code -eq 97 ]]; then
     echo "::warning::Ontology service unavailable; term validation skipped (not a data error)." >&2
     echo "⚠️  WARN: ontology service unavailable; term validation skipped (not a data error)"

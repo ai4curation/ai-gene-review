@@ -1,39 +1,44 @@
 """The one severity policy for linkml-term-validator findings.
 
-linkml-term-validator (LTV) exits ``1`` for a run whose only findings are
+linkml-term-validator (LTV) 0.4.5 exits ``1`` for a run whose only findings are
 warnings and for a run with real errors alike, so its exit status cannot say
 whether a check should block. Its findings do carry a severity: ``validate-data``
 prints one line per finding from the finding's own ``Severity``, as
 ``❌ ERROR: <message>`` or ``⚠️  WARN: <message>``. This module reads those lines
 and applies the project's policy to them. Every caller that gates on term
 validation -- ``ai-gene-review validate --terms`` (``just validate``,
-``just validate-changed``), ``just validate-all``, ``just validate-prediction-terms``
-and ``just validate-families`` -- judges LTV's output here, so the same finding
-gets the same verdict whichever recipe reaches it (issue #8825; before this the
-family path blocked on GO label drift the gene path called advisory).
+``just validate-changed``), ``just validate-all``, ``just validate-prediction-terms``,
+``just validate-families`` and the valid half of ``just test-examples`` -- judges
+LTV's output here, so the same finding gets the same verdict whichever recipe
+reaches it (#8825).
 
-The policy, in full (``docs/term_validation_severity.md`` gives the reasons):
+The policy is declared in ``conf/oak_config.yaml``, not here; this module only
+applies it (``docs/term_validation_severity.md`` gives the reasons):
 
-1. An LTV ``ERROR`` blocks: an id that does not exist, a term outside its
-   dynamic enum (wrong GO branch), a cache miss on an offline run.
-2. An LTV ``WARN`` that is a label mismatch blocks when the CURIE's prefix is in
-   ``BLOCKING_LABEL_MISMATCH_PREFIXES`` (NCBITaxon): taxon labels have no release
-   lag, so a mismatch there is a wrong label.
-3. Every other ``WARN`` is advisory. For GO this is chiefly label drift: the
-   label a curator copied from a current GO release differs from the
-   ``sqlite:obo:go`` build LTV reads, or GOA lags GO. LTV cannot tell drift
-   from a wrong label, so the finding is shown but does not block.
-4. Anything this module cannot account for blocks (fail closed): a nonzero exit
+1. Every finding blocks at its severity: LTV's own, or the one the config's
+   ``severity_overrides`` declares for that check (LTV's keys, e.g.
+   ``binding_label_mismatch: ERROR``). An ``ERROR`` blocks; a ``WARN`` or ``INFO``
+   does not.
+2. The one exception: a label mismatch on a prefix listed in
+   ``label_lag_prefixes`` (GO) only warns when the label the data uses is known to
+   be current -- a reviewed ``term_label_aliases`` entry, or the label GOA carries
+   for the term in one of the corpus's ``genes/**/*-goa.tsv`` files. That is
+   release lag between GO, GOA and the committed label cache LTV compares
+   against, not a wrong label. Any other label mismatch blocks.
+3. Anything this module cannot account for blocks (fail closed): a nonzero exit
    with no finding to explain it, a ``Traceback``, or a header announcing more
    findings than were recognised (LTV changed its output format).
 
 An ontology-service outage is not a finding. ``scripts/term_validate.sh`` turns
-it into exit ``97`` (skip) or ``96`` (strict: block), and ``main`` maps those
-codes for the bash callers.
+it into exit ``97`` (skipped) or ``96`` (strict: blocks), and ``judge`` maps those
+codes for every caller.
 
-This module parses console text only because LTV 0.4.x offers nothing else. When
-LTV reports findings as data (JSON with a severity field) and exits nonzero only
-for errors, read severities from that instead and delete the line parsing here.
+This module parses console text because LTV 0.4.5 offers nothing else.
+``validate-data --report-file`` (linkml/linkml-term-validator#87) writes the
+findings as JSON with their severity and check name, and LTV applies
+``severity_overrides`` itself; once a release carries it (requested in #91), read
+the report and delete the line parsing. The lag rule stays here until LTV can
+tell a stale label from a wrong one (linkml/linkml-term-validator#90).
 
 Usage from bash, with the output and exit status of ``scripts/term_validate.sh``::
 
@@ -44,26 +49,52 @@ Usage from bash, with the output and exit status of ``scripts/term_validate.sh``
 from __future__ import annotations
 
 import argparse
+import csv
 import re
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from types import MappingProxyType
+from typing import Literal, Mapping, Optional
 
-#: Label-mismatch prefixes that block. GO is deliberately absent: GO labels lag
-#: between the ontology build LTV reads, current GO releases, and GOA.
-BLOCKING_LABEL_MISMATCH_PREFIXES: frozenset[str] = frozenset({"NCBITaxon"})
+import yaml
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+DEFAULT_CONFIG = PROJECT_ROOT / "conf" / "oak_config.yaml"
 
 #: Exit codes ``scripts/term_validate.sh`` uses for an ontology-service outage.
 EXIT_OUTAGE_STRICT = 96
 EXIT_OUTAGE_SKIP = 97
 
+#: LTV's check names (``ErrorMode`` on LTV main), the keys ``severity_overrides``
+#: may use. A key outside this set is a typo and fails fast.
+KNOWN_CHECKS = frozenset(
+    {
+        "binding_validation",
+        "binding_label_invalid",
+        "binding_label_mismatch",
+        "binding_not4curation",
+        "term_not_found",
+        "dynamic_enum_validation",
+        "dynamic_enum_not4curation",
+        "permissible_value_meaning",
+        "permissible_value_obsolete",
+        "permissible_value_not4curation",
+        "permissible_value_label_mismatch",
+    }
+)
+SEVERITIES = ("ERROR", "WARN", "INFO")
+LABEL_MISMATCH_CHECK = "binding_label_mismatch"
+
 FINDING_LINE = re.compile(
     r"^\s*(?:❌\s+(?P<error>ERROR)|⚠️\s+(?P<warn>WARN)): (?P<message>.+)$"
 )
 LABEL_MISMATCH = re.compile(
-    r"Label mismatch for '?(?P<curie>(?P<prefix>[A-Za-z][\w.-]*):[^'\s]+)'?"
+    r"^Label mismatch for '?(?P<curie>(?P<prefix>[A-Za-z][\w.-]*):[^'\s:]+)'?"
+    r"(?:: expected '(?P<expected>.*)', got '(?P<found>.*)')?$"
 )
+LABEL_INVALID = re.compile(r"^Label field '[^']*' for '[^']+' must be ")
 # "❌ name.yaml - 2 issue(s):" or "✅ name.yaml" (multi-file runs).
 FILE_HEADER = re.compile(
     r"^(?:❌|✅) (?P<name>\S+\.ya?ml)(?: - (?P<issues>\d+) issue\(s\):)?\s*$"
@@ -74,7 +105,161 @@ SINGLE_FILE_FAILED = re.compile(
 )
 TRACEBACK = re.compile(r"^Traceback \(most recent call last\):", re.MULTILINE)
 
-Rule = Literal["ltv_error", "blocking_label_prefix", "advisory_warning"]
+Rule = Literal["ltv_severity", "declared_severity", "label_lag"]
+Outage = Literal["skipped", "strict"]
+
+
+def normalize_label(label: str) -> str:
+    """Normalise a label the way LTV does before comparing labels.
+
+    A copy of ``linkml_term_validator.utils.oak_utils.normalize_string``, which
+    takes seconds to import; ``tests/test_term_severity.py`` pins the two together.
+
+    >>> normalize_label("Telomeric Repeat DNA-binding")
+    'telomeric repeat dna binding'
+    """
+    normalized = re.sub(r"[^\w\s]", " ", label.lower())
+    return re.sub(r"\s+", " ", normalized).strip()
+
+
+def is_obsolete_label(label: str) -> bool:
+    """True when a GO label marks a retired term.
+
+    >>> is_obsolete_label("obsolete thioredoxin peroxidase activity")
+    True
+    """
+    return label.lower().startswith("obsolete ")
+
+
+def goa_labels(root: Path) -> Mapping[str, Mapping[str, str]]:
+    """Map each GO id to the labels GOA carries for it in ``root``'s corpus.
+
+    Returns ``{curie: {normalised label: first GOA file carrying it}}`` over every
+    ``genes/**/*-goa.tsv`` under ``root``. Each file is a separate GOA fetch, so
+    together they say which labels GO has actually published for a term. A label
+    GOA marks ``obsolete`` is left out: it names a retired term, not a current
+    one. Memoised per resolved root, so a batch run reads the corpus once.
+    """
+    return _goa_labels(root.resolve())
+
+
+@lru_cache(maxsize=4)
+def _goa_labels(root: Path) -> Mapping[str, Mapping[str, str]]:
+    found: dict[str, dict[str, str]] = {}
+    for goa in sorted((root / "genes").rglob("*-goa.tsv")):
+        source = goa.relative_to(root).as_posix()
+        with goa.open(newline="", encoding="utf-8") as handle:
+            for row in csv.DictReader(handle, delimiter="\t"):
+                curie = (row.get("GO TERM") or "").strip()
+                label = (row.get("GO NAME") or "").strip()
+                if curie and label and not is_obsolete_label(label):
+                    found.setdefault(curie, {}).setdefault(
+                        normalize_label(label), source
+                    )
+    return MappingProxyType(
+        {curie: MappingProxyType(labels) for curie, labels in found.items()}
+    )
+
+
+@dataclass(frozen=True)
+class TermSeverityPolicy:
+    """The term-validation severity policy declared in ``conf/oak_config.yaml``."""
+
+    severity_overrides: Mapping[str, str]
+    """Declared severity per LTV check name (``severity_overrides``)."""
+    label_lag_prefixes: frozenset[str]
+    """Prefixes on which a known-current label only warns (``label_lag_prefixes``)."""
+    label_aliases: Mapping[str, frozenset[str]]
+    """Reviewed current labels per CURIE, normalised (``term_label_aliases``)."""
+    goa_root: Optional[Path] = field(default=None)
+    """Repository whose ``genes/**/*-goa.tsv`` files say which labels GOA carries."""
+
+    @classmethod
+    def from_config(
+        cls, path: Path = DEFAULT_CONFIG, goa_root: Optional[Path] = PROJECT_ROOT
+    ) -> "TermSeverityPolicy":
+        """Read and check the declaration; a malformed one raises ``ValueError``.
+
+        >>> policy = TermSeverityPolicy.from_config()
+        >>> policy.severity_overrides["binding_label_mismatch"], sorted(policy.label_lag_prefixes)
+        ('ERROR', ['GO'])
+        """
+        from ai_gene_review.validation.module_validator import load_term_label_aliases
+
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        overrides = data.get("severity_overrides") or {}
+        if not isinstance(overrides, dict):
+            raise ValueError(
+                f"{path}: severity_overrides must be a mapping of check name to severity"
+            )
+        for check, severity in overrides.items():
+            if check not in KNOWN_CHECKS:
+                raise ValueError(
+                    f"{path}: severity_overrides names an unknown check {check!r}"
+                )
+            if severity not in SEVERITIES:
+                raise ValueError(
+                    f"{path}: severity_overrides gives {check} severity {severity!r}; "
+                    f"use one of {', '.join(SEVERITIES)}"
+                )
+        prefixes = data.get("label_lag_prefixes") or []
+        if not isinstance(prefixes, list) or not all(
+            isinstance(p, str) for p in prefixes
+        ):
+            raise ValueError(
+                f"{path}: label_lag_prefixes must be a list of CURIE prefixes"
+            )
+        if prefixes and overrides.get(LABEL_MISMATCH_CHECK) != "ERROR":
+            raise ValueError(
+                f"{path}: label_lag_prefixes excuses label mismatches, which only "
+                f"means something when severity_overrides makes {LABEL_MISMATCH_CHECK} an ERROR"
+            )
+        aliases = load_term_label_aliases(path)
+        return cls(
+            severity_overrides=MappingProxyType(dict(overrides)),
+            label_lag_prefixes=frozenset(prefixes),
+            label_aliases=MappingProxyType(
+                {
+                    curie: frozenset(normalize_label(label) for label in labels)
+                    for curie, labels in aliases.items()
+                }
+            ),
+            goa_root=goa_root,
+        )
+
+    def current_label_source(self, curie: str, label: str) -> Optional[str]:
+        """Say where ``label`` is known to be current for ``curie``, or None.
+
+        The reviewed aliases are checked first; the GOA corpus is read only when
+        they do not settle it.
+        """
+        wanted = normalize_label(label)
+        if wanted in self.label_aliases.get(curie, frozenset()):
+            return "term_label_aliases in conf/oak_config.yaml"
+        if self.goa_root is None:
+            return None
+        return goa_labels(self.goa_root).get(curie, {}).get(wanted)
+
+
+@lru_cache(maxsize=1)
+def default_policy() -> TermSeverityPolicy:
+    """The policy declared in the repository's ``conf/oak_config.yaml``."""
+    return TermSeverityPolicy.from_config()
+
+
+def infer_check(message: str) -> tuple[Optional[str], Optional[re.Match[str]]]:
+    """Name the LTV check behind a 0.4.5 console message, when it can be told.
+
+    >>> infer_check("Label mismatch for 'GO:1': expected 'a', got 'b'")[0]
+    'binding_label_mismatch'
+    >>> infer_check("Term 'GO:1' not found in offline cache")
+    (None, None)
+    """
+    if match := LABEL_MISMATCH.match(message):
+        return LABEL_MISMATCH_CHECK, match
+    if LABEL_INVALID.match(message):
+        return "binding_label_invalid", None
+    return None, None
 
 
 @dataclass(frozen=True)
@@ -83,66 +268,78 @@ class TermFinding:
 
     severity: str
     """The severity LTV reported: ``ERROR`` or ``WARN``."""
+    effective: str
+    """The severity the policy judged it at (declared, or LTV's own)."""
     message: str
     blocking: bool
     rule: Rule
     """The policy rule that decided ``blocking``."""
-    file: str | None = None
+    file: Optional[str] = None
     """The file name LTV printed above the finding, when it named one."""
+    current_label_source: Optional[str] = None
+    """For release lag, where the label is known to be current."""
 
     def describe(self) -> str:
         """Return the finding as one line, prefixed by its file when known.
 
         >>> classify_finding("WARN", "x", file="a.yaml").describe()
         'a.yaml: WARN: x'
-
-        A warning the policy promotes says why it blocks:
-
-        >>> classify_finding("WARN", "Label mismatch for 'NCBITaxon:9606': expected 'a', got 'b'").describe()
-        "WARN, blocking for NCBITaxon labels: Label mismatch for 'NCBITaxon:9606': expected 'a', got 'b'"
         """
         where = f"{self.file}: " if self.file else ""
-        severity = self.severity
-        if self.rule == "blocking_label_prefix":
-            match = LABEL_MISMATCH.search(self.message)
-            prefix = match.group("prefix") if match else "this prefix"
-            severity += f", blocking for {prefix} labels"
-        return f"{where}{severity}: {self.message}"
-
-
-def label_mismatch_blocks(message: str) -> bool:
-    """True when ``message`` is a label mismatch on a blocking prefix.
-
-    >>> label_mismatch_blocks("Label mismatch for 'NCBITaxon:3055': expected 'a', got 'b'")
-    True
-    >>> label_mismatch_blocks("Label mismatch for 'GO:0042162': expected 'a', got 'b'")
-    False
-    >>> label_mismatch_blocks("Term 'NCBITaxon:1' not found in offline cache")
-    False
-    """
-    match = LABEL_MISMATCH.search(message)
-    return (
-        match is not None and match.group("prefix") in BLOCKING_LABEL_MISMATCH_PREFIXES
-    )
+        if self.rule == "label_lag":
+            return (
+                f"{where}WARN, release lag: {self.message} "
+                f"(the label is current per {self.current_label_source}; "
+                "refresh the cache row to clear this)"
+            )
+        text = f"{where}{self.effective}: {self.message}"
+        if self.rule == "declared_severity" and self.blocking:
+            text += " (declared in conf/oak_config.yaml severity_overrides)"
+        return text
 
 
 def classify_finding(
-    severity: str, message: str, file: str | None = None
+    severity: str,
+    message: str,
+    file: Optional[str] = None,
+    policy: Optional[TermSeverityPolicy] = None,
 ) -> TermFinding:
     """Apply the policy to one finding.
 
     >>> classify_finding("ERROR", "Value GO:1 not in dynamic enum E").rule
-    'ltv_error'
-    >>> classify_finding("WARN", "Label mismatch for 'GO:1': expected 'a', got 'b'").blocking
-    False
-    >>> classify_finding("WARN", "Label mismatch for 'NCBITaxon:1': expected 'a', got 'b'").rule
-    'blocking_label_prefix'
+    'ltv_severity'
+    >>> classify_finding("WARN", "Label mismatch for 'NCBITaxon:1': expected 'a', got 'b'").blocking
+    True
     """
-    if severity == "ERROR":
-        return TermFinding(severity, message, True, "ltv_error", file)
-    if label_mismatch_blocks(message):
-        return TermFinding(severity, message, True, "blocking_label_prefix", file)
-    return TermFinding(severity, message, False, "advisory_warning", file)
+    policy = policy or default_policy()
+    check, match = infer_check(message)
+    declared = policy.severity_overrides.get(check) if check else None
+    effective = declared or severity
+    rule: Rule = "declared_severity" if declared else "ltv_severity"
+    if (
+        check == LABEL_MISMATCH_CHECK
+        and effective == "ERROR"
+        and match is not None
+        and match.group("prefix") in policy.label_lag_prefixes
+        and match.group("found") is not None
+    ):
+        source = policy.current_label_source(match.group("curie"), match.group("found"))
+        if source is not None:
+            return TermFinding(
+                severity, "WARN", message, False, "label_lag", file, source
+            )
+    return TermFinding(severity, effective, message, effective == "ERROR", rule, file)
+
+
+def label_mismatch_blocks(
+    message: str, policy: Optional[TermSeverityPolicy] = None
+) -> bool:
+    """True when a label-mismatch message blocks under the policy.
+
+    >>> label_mismatch_blocks("Label mismatch for 'NCBITaxon:3055': expected 'a', got 'b'")
+    True
+    """
+    return classify_finding("WARN", message, policy=policy).blocking
 
 
 @dataclass(frozen=True)
@@ -150,8 +347,10 @@ class TermVerdict:
     """The policy's verdict on one LTV run."""
 
     findings: tuple[TermFinding, ...]
-    unexplained: str | None
+    unexplained: Optional[str]
     """Why the run blocks when no finding explains it, else None."""
+    outage: Optional[Outage] = None
+    """``skipped`` or ``strict`` when the ontology service was unreachable."""
 
     @property
     def blocking(self) -> list[TermFinding]:
@@ -166,30 +365,41 @@ class TermVerdict:
     @property
     def blocks(self) -> bool:
         """True when the run must fail the check."""
-        return bool(self.blocking) or self.unexplained is not None
+        return (
+            self.outage == "strict"
+            or bool(self.blocking)
+            or self.unexplained is not None
+        )
 
 
-def judge(output: str, returncode: int) -> TermVerdict:
-    """Judge one ``linkml-term-validator validate-data`` run.
+def judge(
+    output: str, returncode: int, policy: Optional[TermSeverityPolicy] = None
+) -> TermVerdict:
+    """Judge one ``scripts/term_validate.sh validate-data`` run.
 
-    ``output`` is its stdout and stderr; ``returncode`` its exit status (or
-    that of a wrapper that passes LTV's status through).
+    ``output`` is its stdout and stderr; ``returncode`` its exit status.
 
-    A warning-only run exits 1 and passes:
+    A wrong label blocks though LTV 0.4.5 calls it a warning:
 
-    >>> v = judge("❌ Validation failed with 1 issue(s):\\n"
-    ...           "  ⚠️  WARN: Label mismatch for 'GO:1': expected 'a', got 'b'", 1)
-    >>> v.blocks, len(v.advisory)
-    (False, 1)
+    >>> judge("❌ Validation failed with 1 issue(s):\\n"
+    ...       "  ⚠️  WARN: Label mismatch for 'GO:1': expected 'a', got 'b'", 1).blocks
+    True
 
-    An exit LTV's findings do not explain blocks:
+    An exit LTV's findings do not explain blocks, and an outage is not a finding:
 
     >>> judge("", 1).unexplained
     'validator exited 1 without a finding to explain it'
+    >>> judge("", EXIT_OUTAGE_SKIP).blocks
+    False
     """
+    if returncode == EXIT_OUTAGE_SKIP:
+        return TermVerdict((), None, "skipped")
+    if returncode == EXIT_OUTAGE_STRICT:
+        return TermVerdict((), None, "strict")
+    policy = policy or default_policy()
     findings: list[TermFinding] = []
     announced = 0
-    current: str | None = None
+    current: Optional[str] = None
     for line in output.splitlines():
         if header := FILE_HEADER.match(line):
             current = header.group("name")
@@ -200,9 +410,8 @@ def judge(output: str, returncode: int) -> TermVerdict:
             continue
         if finding := FINDING_LINE.match(line):
             severity = finding.group("error") or finding.group("warn")
-            findings.append(
-                classify_finding(severity, finding.group("message").strip(), current)
-            )
+            message = finding.group("message").strip()
+            findings.append(classify_finding(severity, message, current, policy))
 
     unexplained = None
     if TRACEBACK.search(output):
@@ -217,10 +426,21 @@ def judge(output: str, returncode: int) -> TermVerdict:
     return TermVerdict(tuple(findings), unexplained)
 
 
+def outage_message(outage: Outage, what: str) -> str:
+    """Say what an ontology-service outage meant for this run.
+
+    >>> outage_message("skipped", "term validation")
+    'Ontology service unavailable; term validation skipped (not a data error).'
+    """
+    if outage == "skipped":
+        return f"Ontology service unavailable; {what} skipped (not a data error)."
+    return f"Ontology service unavailable during strict {what} (full pass blocks)."
+
+
 def summary(verdict: TermVerdict, limit: int = 20) -> list[str]:
     """Return the lines that explain a verdict, blocking findings first.
 
-    >>> summary(judge("  ⚠️  WARN: Label mismatch for 'GO:1': expected 'a', got 'b'", 1))
+    >>> summary(judge("  ⚠️  WARN: some future advisory check", 1))
     ['1 advisory finding(s), not blocking (see docs/term_validation_severity.md)']
     """
     lines: list[str] = []
@@ -232,20 +452,28 @@ def summary(verdict: TermVerdict, limit: int = 20) -> list[str]:
         lines.extend(f"  {f.describe()}" for f in blocking[:limit])
         if len(blocking) > limit:
             lines.append(f"  ... and {len(blocking) - limit} more (see above)")
-    if verdict.advisory:
+    lag = [f for f in verdict.advisory if f.rule == "label_lag"]
+    other = [f for f in verdict.advisory if f.rule != "label_lag"]
+    if lag:
         lines.append(
-            f"{len(verdict.advisory)} advisory finding(s), not blocking "
+            f"{len(lag)} label mismatch(es) are release lag, not blocking: the label "
+            "is current per GOA or term_label_aliases, and the committed label cache "
+            "is older (just refresh-ontology-cache)"
+        )
+    if other:
+        lines.append(
+            f"{len(other)} advisory finding(s), not blocking "
             "(see docs/term_validation_severity.md)"
         )
     return lines
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: Optional[list[str]] = None) -> int:
     """Judge saved LTV output for a bash caller; exit 0 to pass, 1 to block."""
     parser = argparse.ArgumentParser(
         description=(
-            "Apply the project's term-validation severity policy to the output "
-            "of scripts/term_validate.sh validate-data."
+            "Apply the term-validation severity policy declared in "
+            "conf/oak_config.yaml to the output of scripts/term_validate.sh validate-data."
         )
     )
     parser.add_argument(
@@ -265,21 +493,29 @@ def main(argv: list[str] | None = None) -> int:
         default="term validation",
         help="What was validated, for messages (e.g. 'family term validation')",
     )
+    parser.add_argument(
+        "--config",
+        type=Path,
+        default=DEFAULT_CONFIG,
+        help="The oak_config.yaml declaring the policy (default: conf/oak_config.yaml)",
+    )
+    parser.add_argument(
+        "--goa-root",
+        type=Path,
+        default=PROJECT_ROOT,
+        help="Repository whose genes/**/*-goa.tsv files say which GO labels are current",
+    )
     args = parser.parse_args(argv)
     text = args.output.read_text(encoding="utf-8") if args.output else sys.stdin.read()
+    policy = TermSeverityPolicy.from_config(args.config, goa_root=args.goa_root)
 
-    if args.returncode == EXIT_OUTAGE_SKIP:
-        print(
-            f"::warning::Ontology service unavailable; {args.what} skipped (not a data error)."
-        )
+    verdict = judge(text, args.returncode, policy)
+    if verdict.outage == "skipped":
+        print(f"::warning::{outage_message('skipped', args.what)}")
         return 0
-    if args.returncode == EXIT_OUTAGE_STRICT:
-        print(
-            f"✗ Ontology service unavailable during strict {args.what} (full pass blocks)"
-        )
+    if verdict.outage == "strict":
+        print(f"✗ {outage_message('strict', args.what)}")
         return 1
-
-    verdict = judge(text, args.returncode)
     lines = summary(verdict)
     if verdict.blocks:
         print(f"✗ {args.what.capitalize()} found blocking problems:")

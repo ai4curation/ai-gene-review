@@ -104,11 +104,11 @@ def test_helper_exit_mapping(tmp_path, simulate, strict, expected):
 def test_run_term_validator_outage_is_visible_and_nonblocking(tmp_path):
     """On an outage the wrapper must exit 0 AND emit a WARN line on stdout.
 
-    `ai-gene-review validate --terms` runs run_term_validator.sh under
-    subprocess.run(capture_output=True), so a stderr-only ::warning:: is
-    swallowed and the skip would be a silent green. The stdout WARN line is what
-    the shared severity policy (term_severity) reads as an advisory finding,
-    turning the skip into a visible, non-blocking validation warning.
+    A caller that captures only stdout would otherwise see nothing, and the skip
+    would be a silent green. The stdout WARN line is what the shared severity
+    policy (term_severity) reads as an advisory finding, so the skip stays
+    visible and non-blocking. (The gating gene path no longer runs this strict
+    wrapper; it calls term_validate.sh and maps exit 97 itself.)
     """
     from ai_gene_review.validation.term_severity import judge
 

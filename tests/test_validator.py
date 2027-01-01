@@ -231,12 +231,12 @@ def test_cli_subprocess_error_output_with_zero_exit_is_reported():
     assert "error-like output" in report.issues[0].message
 
 
-def test_cli_term_validator_label_warning_is_non_blocking():
-    """linkml-term-validator label-mismatch warnings (emoji format) must stay advisory.
+def test_cli_term_validator_wrong_go_label_blocks():
+    """A GO label mismatch blocks unless the label is known to be current.
 
-    The term validator exits non-zero even for warning-only results and emits
-    ``⚠️  WARN:`` lines. These are ontology label drift (e.g. GOA/release lag) and
-    must not invalidate the report.
+    linkml-term-validator 0.4.5 reports every label mismatch as ``⚠️  WARN:`` and
+    exits non-zero. The policy declared in ``conf/oak_config.yaml`` makes a label
+    mismatch an error, so a wrong GO label invalidates the report (#8825).
     """
     report = ValidationReport(file_path=Path("test.yaml"), is_valid=True)
 
@@ -248,7 +248,35 @@ def test_cli_term_validator_label_warning_is_non_blocking():
             "-c",
             "printf '%s\\n%s\\n' "
             "'❌ Validation failed with 1 issue(s):' "
-            "'  ⚠️  WARN: Label mismatch for GO:0140597'; exit 1",
+            "\"  ⚠️  WARN: Label mismatch for 'GO:0140597': expected 'a', got 'b'\"; exit 1",
+        ],
+        "TermValidator",
+        "linkml_term_validator",
+        Path.cwd(),
+    )
+
+    assert not report.is_valid
+    assert report.error_count == 1
+
+
+def test_cli_term_validator_declared_current_go_label_is_advisory():
+    """A GO label listed in term_label_aliases is release lag: it warns only.
+
+    GO:0008883's alias is declared in ``conf/oak_config.yaml`` because the label
+    is newer than the ontology snapshot, so a mismatch on it must not block.
+    """
+    report = ValidationReport(file_path=Path("test.yaml"), is_valid=True)
+
+    _run_validation_command(
+        report,
+        "Term validation",
+        [
+            "bash",
+            "-c",
+            "printf '%s\\n%s\\n' "
+            "'❌ Validation failed with 1 issue(s):' "
+            "\"  ⚠️  WARN: Label mismatch for 'GO:0008883': expected 'glutamyl-tRNA "
+            "reductase activity', got 'glutamyl-tRNA reductase (NADP+) activity'\"; exit 1",
         ],
         "TermValidator",
         "linkml_term_validator",
@@ -449,8 +477,8 @@ def test_cli_term_validator_taxon_label_mismatch_is_blocking():
     assert "NCBITaxon:3055" in report.issues[0].message
 
 
-def test_cli_term_validator_go_label_warning_stays_advisory_beside_taxon_error():
-    """GO label drift stays a warning even when a taxon label mismatch blocks."""
+def test_cli_term_validator_go_label_lag_stays_advisory_beside_taxon_error():
+    """Declared GO label lag stays a warning even when a taxon label mismatch blocks."""
     report = ValidationReport(file_path=Path("test.yaml"), is_valid=True)
 
     _run_validation_command(
@@ -462,7 +490,8 @@ def test_cli_term_validator_go_label_warning_stays_advisory_beside_taxon_error()
             "printf '%s\\n%s\\n%s\\n' "
             "'❌ x-ai-review.yaml - 2 issue(s):' "
             "\"  ⚠️  WARN: Label mismatch for 'NCBITaxon:9606': expected 'Homo sapiens', got 'HUMAN'\" "
-            "\"  ⚠️  WARN: Label mismatch for 'GO:0140597': expected 'a', got 'b'\"; exit 1",
+            "\"  ⚠️  WARN: Label mismatch for 'GO:0008883': expected 'a', "
+            "got 'glutamyl-tRNA reductase (NADP+) activity'\"; exit 1",
         ],
         "TermValidator",
         "linkml_term_validator",

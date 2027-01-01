@@ -1469,9 +1469,10 @@ validate-prediction-terms +files:
     uv run linkml-validate --schema "{{schema_path}}" --target-class PredictionReview "$@" || exit 1
     # scripts/term_validate.sh normalizes a transient ontology-service outage
     # (exit 97 skip, or exit 96 under TERM_VALIDATION_STRICT) so an EBI blip cannot
-    # jam the merge queue. term_severity then applies the one term-validation
-    # severity policy every gating recipe shares (docs/term_validation_severity.md):
-    # LTV errors and NCBITaxon label mismatches block, GO label drift is advisory.
+    # jam the merge queue. term_severity then applies the term-validation severity
+    # policy declared in conf/oak_config.yaml, shared by every gating recipe
+    # (docs/term_validation_severity.md): errors and label mismatches block; a GO
+    # label GOA or term_label_aliases carries is release lag and only warns.
     out=$(scripts/term_validate.sh validate-data "$@" -s "{{schema_path}}" -t PredictionReview --labels -c "{{oak_config}}" 2>&1)
     rc=$?
     printf '%s\n' "$out"
@@ -1962,13 +1963,14 @@ validate-all:
     echo "Schema validation (batch)..."
     uv run python -m ai_gene_review.validation.schema_batch --schema "{{schema_path}}" --target-class GeneReview genes/*/*/*-ai-review.yaml || exit_code=1
     echo ""
-    echo "Term validation (batch, errors block; GO label-mismatch warnings advisory)..."
-    # The policy is ai_gene_review.validation.term_severity, shared with every
-    # other gating recipe and with `ai-gene-review validate --terms`
-    # (docs/term_validation_severity.md): LTV errors (❌ ERROR: unknown id, wrong
-    # branch) and NCBITaxon label mismatches block; GO label-mismatch warnings are
-    # advisory, because GO labels lag between releases, the OAK build and GOA.
-    # Use just validate-terms for a fully strict check.
+    echo "Term validation (batch; errors and label mismatches block, GO release lag warns)..."
+    # The policy is declared in conf/oak_config.yaml and applied by
+    # ai_gene_review.validation.term_severity, shared with every other gating
+    # recipe and with `ai-gene-review validate --terms`
+    # (docs/term_validation_severity.md): LTV errors (unknown id, wrong branch)
+    # and label mismatches block; a GO label mismatch whose label GOA or
+    # term_label_aliases carries is release lag in the committed label cache and
+    # only warns. Use just validate-terms for a fully strict check.
     # scripts/term_validate.sh normalizes a transient ontology-service outage so
     # an EBI blip cannot jam the merge queue (exit 97 = skip), while the weekly /
     # manual full pass runs with TERM_VALIDATION_STRICT set so an outage blocks
@@ -3714,9 +3716,10 @@ validate-families *files: ensure-panther-members
     # not block (exit 97 skip); the weekly/manual pass runs TERM_VALIDATION_STRICT
     # and an outage blocks (exit 96). An EBI blip here otherwise jams the merge
     # queue (runs every merge_group). The findings are judged by the same policy
-    # as gene reviews (term_severity; docs/term_validation_severity.md): LTV errors
-    # block, GO label drift is advisory. This recipe used to block on any nonzero
-    # LTV exit, which made a drifted GO label fatal here and advisory for genes (#8825).
+    # as gene reviews (term_severity, declared in conf/oak_config.yaml;
+    # docs/term_validation_severity.md): errors and label mismatches block, GO
+    # release lag only warns. Before #8825 this recipe blocked on any nonzero LTV
+    # exit while the gene path let every GO label mismatch through.
     tout="$(scripts/term_validate.sh validate-data "${files[@]}" \
         -s src/ai_gene_review/schema/family_review.yaml \
         -t FamilyReview --labels -c conf/oak_config.yaml 2>&1)"

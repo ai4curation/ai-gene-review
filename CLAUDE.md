@@ -738,10 +738,11 @@ Validation deliberately treats the two sources of GO term ids differently:
 Rule of thumb: machine-sourced ids are trusted (other deterministic steps guarantee they
 are real GOA terms); author-supplied ids are checked hard.
 
-Which term-validator findings block is decided in one place for gene, prediction and family
-reviews alike (`src/ai_gene_review/validation/term_severity.py`, `docs/term_validation_severity.md`):
-errors and NCBITaxon label mismatches block, a GO label mismatch is an advisory warning. Write
-the current GO label even when it warns against an older ontology build.
+Which term-validator findings block is declared once, in `conf/oak_config.yaml`, and applied
+alike to gene, prediction and family reviews (`src/ai_gene_review/validation/term_severity.py`,
+`docs/term_validation_severity.md`): errors and label mismatches block. A GO label mismatch only
+warns when the label is known to be current (GOA carries it, or `term_label_aliases` lists it),
+which is release lag in the committed label cache. Write GO's current primary label, not a synonym.
 
 **Neither check catches an obsolete id you wrote**, because the dynamic enums test branch
 *reachability* and a retired term is still reachable. `just validate` therefore warns
