@@ -78,13 +78,13 @@ reached GOA.
 - Human protein, human cells, kinetochore localisation:
   [source: PMID:34331869 "ectopically-expressed mNeonGreen-tagged hMeikin localized to kinetochores during both interphase and mitosis in mitotically-dividing human HeLa cells (Figure 1A)."]
 - The localisation determinant, in human numbering:
-  [source: PMID:34331869 "we identified a Meikin C-terminal domain (amino acids 328-373) that is both necessary and sufficient for kinetochore localization when expressed ectopically in HeLa cells (Figure 2A)."]
+  [source: PMID:34331869 "we identified a Meikin C-terminal domain (amino acids 328–373) that is both necessary and sufficient for kinetochore localization when expressed ectopically in HeLa cells (Figure 2A)."]
 - Direct CENP-C binding by recombinant human protein:
   [source: PMID:34331869 "the Meikin C-terminal region was sufficient to bind to CENP-C directly in vitro (Figure 2C)."] and [source: PMID:34331869 "Meikin also co-localizes with CENP-C to the inner kinetochore (Figure S2B)."]
 - Both partners recovered from human cells:
   [source: PMID:34331869 "immunoprecipitation of ectopically-expressed Meikin from HeLa cells arrested in mitosis isolated both CENP-C and Plk1 (Figure S2A; Table S1)."]
 - The adaptor function, assayed in human cells:
-  [source: PMID:34331869 "ectopic Meikin expression in HeLa cells results in increased Plk1 localization to mitotic kinetochores and the corresponding increased phosphorylation of Plk1-dependent kinetochore substrates (Figure S3B-C)."] and the authors' summary,
+  [source: PMID:34331869 "ectopic Meikin expression in HeLa cells results in increased Plk1 localization to mitotic kinetochores and the corresponding increased phosphorylation of Plk1-dependent kinetochore substrates (Figure S3B–C)."] and the authors' summary,
   [source: PMID:34331869 "Meikin acts as a targeting subunit for Plk1 to recruit Plk1 to meiotic kinetochores, where it can then phosphorylate downstream targets."]
 - Separase cleavage, mapped on the human sequence:
   [source: PMID:34331869 "Human Meikin contains one conserved ExxR sequence (Figure 1F)."] The paper's
@@ -120,7 +120,7 @@ murine Meikin.
   not say what it corrects.
 - **PMID:38448160** (Liu et al. 2024, *Life Sci Alliance*; full text): separates the two halves
   of meikin function genetically - [source: PMID:38448160 "The non-phosphorylatable mutations at these sites showed specific defects in mono-orientation."] Its introduction states the division of
-  labour plainly: [source: PMID:38448160 "Mono-orientation is established by cohesion of the core centromere, whereas cohesion protection acts at the pericentromere."] This is the paper
+  labour plainly: [source: PMID:38448160 "Mono-orientation is established by cohesion of the core centromere, whereas cohesion protection acts at the pericentromere"]. This is the paper
   PomBase used for moa1's `GO:0031619` row.
 
 ### Budding yeast (Spo13)
