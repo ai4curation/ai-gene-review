@@ -107,6 +107,24 @@ linkml_meta = LinkMLMeta({'default_prefix': 'gene_review',
                           'prefix_reference': 'http://www.w3.org/2001/XMLSchema#'}},
      'source_file': 'src/ai_gene_review/schema/gene_review.yaml'} )
 
+class SupportRoleEnum(str, Enum):
+    """
+    Why a quote is cited for the claim it sits under.
+    """
+    SUPPORTS = "SUPPORTS"
+    """
+    Evidence for the claim. The default when `support_role` is absent.
+    """
+    CONSISTENT_WITH = "CONSISTENT_WITH"
+    """
+    The source agrees with the claim but is not evidence for it, for example a UniProt protein name, keyword or ARBA statement that restates the annotation. Never counts as support.
+    """
+    CONTRADICTS = "CONTRADICTS"
+    """
+    Quoted to argue against the claim, or to show what a wrong or over-propagated annotation rests on (the keyword or ARBA line behind it). Never counts as support.
+    """
+
+
 class ManuscriptSection(str, Enum):
     """
     Sections of a scientific manuscript or publication
@@ -2841,6 +2859,7 @@ class SupportingText(ConfiguredBaseModel):
          'recommended': True} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding']} })
+    support_role: Optional[SupportRoleEnum] = Field(default=None, description="""Why this quote is cited for the claim it sits under. Absent means SUPPORTS: evidence for the claim. Unlike `record_section`, which is derived from the cited file, this records the curator's intent, which no check can work out. Use CONSISTENT_WITH for a source that agrees with the claim but is not evidence for it (typically a UniProt name, keyword or ARBA statement), and CONTRADICTS for a quote that stands against the claim or shows what a wrong annotation rests on. A UniProt label quote declared CONSISTENT_WITH or CONTRADICTS does not raise the per-quote label warnings. Only SUPPORTS items count as evidence, so declaring a role never clears `uniprot_quote_label_only_support`, and a quote of only `DR   GO;` lines stays an error whatever its role. Prefer dropping a quote that repeats evidence already cited over declaring a role for it.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText']} })
 
     @field_validator('record_section')
     def pattern_record_section(cls, v):
@@ -2871,6 +2890,7 @@ class QuotedText(SupportingText):
          'recommended': True} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding']} })
+    support_role: Optional[SupportRoleEnum] = Field(default=None, description="""Why this quote is cited for the claim it sits under. Absent means SUPPORTS: evidence for the claim. Unlike `record_section`, which is derived from the cited file, this records the curator's intent, which no check can work out. Use CONSISTENT_WITH for a source that agrees with the claim but is not evidence for it (typically a UniProt name, keyword or ARBA statement), and CONTRADICTS for a quote that stands against the claim or shows what a wrong annotation rests on. A UniProt label quote declared CONSISTENT_WITH or CONTRADICTS does not raise the per-quote label warnings. Only SUPPORTS items count as evidence, so declaring a role never clears `uniprot_quote_label_only_support`, and a quote of only `DR   GO;` lines stays an error whatever its role. Prefer dropping a quote that repeats evidence already cited over declaring a role for it.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText']} })
 
     @field_validator('record_section')
     def pattern_record_section(cls, v):
@@ -2923,6 +2943,7 @@ class SupportingTextInReference(SupportingText):
          'recommended': True} })
     reference_section_type: Optional[ManuscriptSection] = Field(default=None, description="""Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding'], 'recommended': True} })
     record_section: Optional[list[str]] = Field(default=None, description="""For a quote from a database record (currently a cached UniProt record: a flat file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`), the section(s) of the record the quote comes from, as the line code followed, where the line code has one, by its topic: the comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`), the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR` (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from different sections lists each once, in order. A quote whose text occurs in several sections (a short phrase found in both a keyword and a comment) has no established section and is left without a value. This is the database-record counterpart of `reference_section_type`, which describes manuscript sections. The value is derived from the cited file, so fill it with `just backfill-record-sections` rather than by hand; validation warns when a stated value disagrees with the cited file.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText', 'Finding']} })
+    support_role: Optional[SupportRoleEnum] = Field(default=None, description="""Why this quote is cited for the claim it sits under. Absent means SUPPORTS: evidence for the claim. Unlike `record_section`, which is derived from the cited file, this records the curator's intent, which no check can work out. Use CONSISTENT_WITH for a source that agrees with the claim but is not evidence for it (typically a UniProt name, keyword or ARBA statement), and CONTRADICTS for a quote that stands against the claim or shows what a wrong annotation rests on. A UniProt label quote declared CONSISTENT_WITH or CONTRADICTS does not raise the per-quote label warnings. Only SUPPORTS items count as evidence, so declaring a role never clears `uniprot_quote_label_only_support`, and a quote of only `DR   GO;` lines stays an error whatever its role. Prefer dropping a quote that repeats evidence already cited over declaring a role for it.""", json_schema_extra = { "linkml_meta": {'domain_of': ['SupportingText']} })
 
     @field_validator('record_section')
     def pattern_record_section(cls, v):

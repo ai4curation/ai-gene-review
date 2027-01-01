@@ -607,3 +607,69 @@ def test_claim_with_only_a_label_is_an_error(dr_go_report):
     assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
     assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
     assert not dr_go_report.is_valid
+
+
+# --- support_role: why a quote is cited ---
+
+def _role(item: dict, role: str) -> dict:
+    return {**item, "support_role": role}
+
+
+@pytest.mark.parametrize("role", ["CONSISTENT_WITH", "CONTRADICTS"])
+def test_declared_label_quote_is_not_a_per_quote_warning(tmp_path, role):
+    """A label quoted on purpose, and said so, no longer warns as if it were evidence."""
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, role), PAPER])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert [i.check_type for i in report.issues] == []
+
+
+def test_label_quote_left_as_supports_still_warns(tmp_path):
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "SUPPORTS"), PAPER])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert sorted(i.check_type for i in report.issues) == [FIELD_CHECK, UNVETTED_CHECK]
+    assert {i.severity for i in report.issues} == {ValidationSeverity.WARNING.value}
+
+
+def test_findings_record_the_declared_role():
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "CONTRADICTS"), SERA_NAME])]
+    roles = {(f.path, f.support_role) for f in quote_source_findings(data)}
+    assert roles == {
+        ("existing_annotations[0].review.supported_by[0].supporting_text", "CONTRADICTS"),
+        ("existing_annotations[0].review.supported_by[1].supporting_text", "SUPPORTS"),
+    }
+
+
+@pytest.mark.parametrize("supported_by,expected", [
+    # a declared label is still no evidence: the claim has nothing behind it
+    ([_role(SERA_NAME, "CONSISTENT_WITH")], ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONTRADICTS")], ["existing_annotations[0].review.supported_by"]),
+    # only a SUPPORTS item clears the claim: a paper quoted against it does not
+    ([SERA_NAME, _role(PAPER, "CONTRADICTS")], ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), _role(PAPER, "CONSISTENT_WITH")],
+     ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), PAPER], []),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), _role(PAPER, "SUPPORTS")], []),
+    # no label anywhere: whatever the roles, this check has nothing to say
+    ([_role(PAPER, "CONTRADICTS")], []),
+])
+def test_label_only_counts_only_supporting_items(supported_by, expected):
+    data = _review([])
+    data["existing_annotations"] = [_row(supported_by)]
+    assert _label_only(data) == expected
+
+
+@pytest.mark.parametrize("role", ["CONSISTENT_WITH", "CONTRADICTS"])
+def test_declared_dr_go_quote_is_still_an_error(role):
+    """A DR GO line's evidence code is an argument for review.reason, not a quote."""
+    data = _review([])
+    data["existing_annotations"] = [_row([
+        _role({"reference_id": TP53, "supporting_text": TP53_DR_GO_SUBCELL}, role), PAPER])]
+    report = ValidationReport(file_path=Path("TEST-ai-review.yaml"), is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert [(i.check_type, i.severity) for i in report.issues] == [
+        (DR_GO_CHECK, ValidationSeverity.ERROR.value)]
