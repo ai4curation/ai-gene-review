@@ -10,7 +10,8 @@ nanowire project
 ## Starting point
 
 - **F2KMU8 is unreviewed (TrEMBL)**, 262 aa, no gene symbol, only the ordered locus `Arcve_0081`.
-  UniProt has it as **"Uncharacterized protein"** — a `SubName` imported from the EMBL CDS — which is
+  UniProt has it as a `SubName` imported from the EMBL CDS
+  [source: file:ARCVS/Arcve_0081/Arcve_0081-uniprot.txt "Uncharacterized protein"], which is
   now stale: the protein has a deposited structure and a published role.
 - **GOA is empty.** Every annotation in the review is `NEW`.
 - Features: **SIGNAL 1..26**, CHAIN 27..262, BINDING at 32, 43, 46, 49, 50, 64 and beyond, with
@@ -48,7 +49,8 @@ resources cannot classify this class.
   PcECN, the other archaeal filament, is also unclassified.
 - Two **names** on top of it are misleading, and this is a naming problem rather than evidence the
   grouping is wrong — PANTHER family names are frequently dominated by a single member.
-  - The name carried on UniProt's `DR PANTHER` line is **"DISSIMILATORY SULFITE REDUCTASE SIRA"**,
+  - The name carried on UniProt's `DR PANTHER` line
+    [source: file:ARCVS/Arcve_0081/Arcve_0081-uniprot.txt "DISSIMILATORY SULFITE REDUCTASE SIRA"]
     which is a poor fit for a filament subunit and is actively hazardous here, because *A. veneficus*
     respires sulfite: a reader could take the label as a functional assignment that happens to match
     the organism's physiology.

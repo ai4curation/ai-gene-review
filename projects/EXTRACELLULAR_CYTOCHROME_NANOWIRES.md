@@ -161,6 +161,8 @@ Reviews: [omcS](https://github.com/ai4curation/ai-gene-review/blob/main/genes/GE
 This is the part with consequences beyond these three genes. Checked 2026-11-09/10:
 
 | | PANTHER | InterPro family | CDD | TCDB |
+Names in this table are the classification resources' own strings, transcribed from their records rather than quoted from prose; the cached records are each gene's `-uniprot.txt` and `interpro/panther/panther.obo`. An elision inside one, such as OmcS's subfamily name, is marked with an ellipsis.
+
 |---|---|---|---|---|
 | OmcS | `PTHR30333:SF1` "…NAPC" — wrong | `IPR051174`, the same PANTHER family | **`cd21555` "C-type cytochrome OmcS and similar proteins"** | **`5.B.3.1.1`** G-NET |
 | OmcE | `PTHR35038` : `SF6` "SURFACE LOCALIZED DECAHEME CYTOCHROME C LIPOPROTEIN" — the subfamily name is wrong on heme count and lipid anchor; on the family itself see below | `IPR010177`, a paired-CXXCH domain, not a family | none | none |
@@ -196,8 +198,9 @@ earlier revision of this page called it "wrong on heme count, lipid anchor and f
 and the first two hold — its `SF6` holds OmcE alongside MtrA and a hydroxylamine
 oxidoreductase, and its single PAINT node carries only `GO:0016491` oxidoreductase
 activity, seeded by NrfB. The third does not. The string UniProt's `DR PANTHER` line
-reproduces, "DISSIMILATORY SULFITE REDUCTASE SIRA", is a poor and in one case hazardous
-label — *A. veneficus* respires sulfite, so a reader could mistake the family name for a
+reproduces
+[source: file:ARCVS/Arcve_0081/Arcve_0081-uniprot.txt "DISSIMILATORY SULFITE REDUCTASE SIRA"]
+is a poor and in one case hazardous label — *A. veneficus* respires sulfite, so a reader could mistake the family name for a
 functional assignment that matches the organism — but **InterPro's own name for the same
 family is "Multiheme Cytochrome Electron Transporters"**
 (`interpro/panther/PTHR35038/PTHR35038-metadata.yaml`), which describes it accurately. So

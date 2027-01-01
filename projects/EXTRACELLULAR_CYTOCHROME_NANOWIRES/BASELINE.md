@@ -236,7 +236,8 @@ this revision was tested.**
 
 Looking up the real ones changed the negative set substantively:
 
-- **CbcL is `Q74GH2`** (GSU0274), "Cytochrome c, and cytochrome b", 619 aa, **nine**
+- **CbcL is `Q74GH2`** (GSU0274), named
+  [source: file:GEOSL/cbcL/cbcL-uniprot.txt "Cytochrome c, and cytochrome b"], 619 aa, **nine**
   CXXCH motifs, with a TM segment — a genuine inner-membrane multiheme cytochrome, and
   still correctly excluded.
 - **GSU2359 is `Q74AJ5`**, a family-57 glycoside hydrolase with no hemes. It was never a

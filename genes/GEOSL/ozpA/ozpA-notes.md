@@ -2,7 +2,8 @@
 
 ## Starting point
 
-- Q74BG6 is **unreviewed (TrEMBL)**, SubName "Serine protease, subtilase family",
+- Q74BG6 is **unreviewed (TrEMBL)**, with the SubName
+  [source: file:GEOSL/ozpA/ozpA-uniprot.txt "Serine protease, subtilase family"],
   485 aa. UniProt records **no gene name**, only the ordered locus `GSU2075`; the
   name *ozpA* ("OmcZ protease") was given in the literature (PMID:33837010) and is
   used in the structural work (PMID:36732469), so it is used here and matches the
