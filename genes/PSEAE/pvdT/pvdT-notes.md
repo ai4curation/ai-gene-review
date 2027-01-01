@@ -2,10 +2,10 @@
 
 No deep-research provider was available; notes compiled from UniProt, the cached full text of PMID:19906986, and cached abstracts.
 
-- PvdRT-OpmQ is a tripartite MacB-type ABC exporter [PMID:19906986 "PvdRT-OpmQ displays the typical architecture of Gram-negative tripartite ABC-type exporters, consisting of an IM component with both ATPase and permease domains, a periplasmic membrane fusion protein, and a TolC-like OM protein"].
-- Periplasmic accumulation in mutants [PMID:19906986 "nearly all intracellular PVD was associated with the periplasmic fraction of pvdR , pvdT , and opmQ mutants"].
-- Secretion of new PVD [PMID:21035449 "Bacteria lacking this efflux pump accumulated PVD, or a fluorescent precursor, in the periplasm, due to their inability to efficiently secrete into the media newly synthesized PVD"]; recycling [PMID:23766114]; metal-complex export [PMID:22187978 "the PvdRT-OpmQ efflux pump exports unwanted metals complexed with PVD from the bacterium"].
-- PMID:12686626 (pyoverdine biosynthesis row): mutant screen scored by pyoverdine production [PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined"]. Abstract only.
+- PvdRT-OpmQ is a tripartite MacB-type ABC exporter [source: PMID:19906986 "PvdRT-OpmQ displays the typical architecture of Gram-negative tripartite ABC-type exporters, consisting of an IM component with both ATPase and permease domains, a periplasmic membrane fusion protein, and a TolC-like OM protein"].
+- Periplasmic accumulation in mutants [source: PMID:19906986 "nearly all intracellular PVD was associated with the periplasmic fraction of pvdR , pvdT , and opmQ mutants"].
+- Secretion of new PVD [source: PMID:21035449 "Bacteria lacking this efflux pump accumulated PVD, or a fluorescent precursor, in the periplasm, due to their inability to efficiently secrete into the media newly synthesized PVD"]; recycling [PMID:23766114]; metal-complex export [source: PMID:22187978 "the PvdRT-OpmQ efflux pump exports unwanted metals complexed with PVD from the bacterium"].
+- PMID:12686626 (pyoverdine biosynthesis row): mutant screen scored by pyoverdine production [source: PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined"]. Abstract only.
 
 ## PseudoCAP IBA-seed assessment
 

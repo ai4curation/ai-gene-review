@@ -5,12 +5,12 @@
 - Fetched with `just fetch-gene ARATH O82804 --alias ELF3`. Falcon deep research failed; review based on cached publications.
 
 ### Key findings
-- Evening complex scaffold [PMID:21753751 "ELF3 is both necessary and sufficient to form a complex between ELF4 and LUX"]; LUX targets the EC to PIF4/PIF5 promoters [PMID:21753751].
-- No DNA-binding domain [PMID:32165537 "LUX possesses a single MYB DBD, whereas ELF3 and ELF4 have no domains known to interact with DNA."].
+- Evening complex scaffold [source: PMID:21753751 "ELF3 is both necessary and sufficient to form a complex between ELF4 and LUX"]; LUX targets the EC to PIF4/PIF5 promoters [PMID:21753751].
+- No DNA-binding domain [source: PMID:32165537 "LUX possesses a single MYB DBD, whereas ELF3 and ELF4 have no domains known to interact with DNA."].
 - ELF4 recruits ELF3 into nuclear foci; ELF3 associates with the PRR9 promoter [PMID:22327739].
-- Thermosensor prion-like domain [PMID:32848244 "A purified fragment encompassing the ELF3 PrD reversibly forms liquid droplets in response to increasing temperatures in vitro"]; EC target binding is temperature-dependent [PMID:28650433].
+- Thermosensor prion-like domain [source: PMID:32848244 "A purified fragment encompassing the ELF3 PrD reversibly forms liquid droplets in response to increasing temperatures in vitro"]; EC target binding is temperature-dependent [PMID:28650433].
 - Zeitnehmer that antagonises nocturnal light input [PMID:11402162]; required for clock function under thermocycles [PMID:20133619].
-- COP1 substrate adaptor for GI degradation [PMID:19061637 "ELF3 acts as a substrate adaptor, enabling COP1 to modulate light input signal to the circadian clock through targeted destabilization of GI"].
+- COP1 substrate adaptor for GI degradation [source: PMID:19061637 "ELF3 acts as a substrate adaptor, enabling COP1 to modulate light input signal to the circadian clock through targeted destabilization of GI"].
 
 ### Decisions
 - DNA-binding TF activity ISS (PYK20 paper, Q-rich domain only): MODIFY to transcription corepressor activity.
@@ -25,11 +25,11 @@
 - Cached 17 priority papers with `just fetch-pmid`. Abstract only: PMID:40737553, PMID:36883592, PMID:34698833, PMID:41292294, PMID:40913711, PMID:39192577. The rest have full text.
 
 ### Key findings added
-- Chromatin mechanism of EC repression [PMID:39880018 "ELF3 recruits the JUMONJI (JMJ) H3K4me3 demethylases JMJ17 and JMJ18 to the PIF4 and PIF5 loci in the evening to remove their H3K4me3 marks"]; SWR1/H2A.Z at PIF4 [PMID:38816994 "Transcriptional repression of PIF4 by ELF3, PRR5, and TOC1 is mediated by the SWI2/SNF2-RELATED (SWR1) chromatin remodeling complex"]; H2A.Z at GI [PMID:38327058].
-- Temperature input to the clock [PMID:34698833 "ELF3 is essential for delivering temperature input to the clock"; "Genetic analyses suggest that the evening complex is not required for ELF3-controlled thermoresponsiveness"].
-- PrLD biophysics [PMID:37399408 "This species undergoes LLPS in a pH- and temperature-sensitive manner"]; condensate hysteresis [PMID:35234947]; Ser364 site outside the PrD and ELF4-dependent ELF3 stability [PMID:41292294]; PrLD mainly in Brassicales [PMID:39391982].
-- ABA signalling [PMID:40737553 "ELF3, ELF4, and LUX repress the function and accumulation of ABI3 and ABI5"].
-- ELF3β from an alternative promoter in intron 2 [PMID:36883592 "AtELF3β physically interacted with AtELF3α, disrupting the formation of the evening complex"]; natural SNP near the ELF3β start site [PMID:42315129]. ELF3β is not UniProt isoform O82804-2, which is a C-terminal truncation (1-339).
+- Chromatin mechanism of EC repression [source: PMID:39880018 "ELF3 recruits the JUMONJI (JMJ) H3K4me3 demethylases JMJ17 and JMJ18 to the PIF4 and PIF5 loci in the evening to remove their H3K4me3 marks"]; SWR1/H2A.Z at PIF4 [source: PMID:38816994 "Transcriptional repression of PIF4 by ELF3, PRR5, and TOC1 is mediated by the SWI2/SNF2-RELATED (SWR1) chromatin remodeling complex"]; H2A.Z at GI [PMID:38327058].
+- Temperature input to the clock [source: PMID:34698833 "ELF3 is essential for delivering temperature input to the clock"] [source: PMID:34698833 "Genetic analyses suggest that the evening complex is not required for ELF3-controlled thermoresponsiveness"].
+- PrLD biophysics [source: PMID:37399408 "This species undergoes LLPS in a pH- and temperature-sensitive manner"]; condensate hysteresis [PMID:35234947]; Ser364 site outside the PrD and ELF4-dependent ELF3 stability [PMID:41292294]; PrLD mainly in Brassicales [PMID:39391982].
+- ABA signalling [source: PMID:40737553 "ELF3, ELF4, and LUX repress the function and accumulation of ABI3 and ABI5"].
+- ELF3β from an alternative promoter in intron 2 [source: PMID:36883592 "AtELF3β physically interacted with AtELF3α, disrupting the formation of the evening complex"]; natural SNP near the ELF3β start site [PMID:42315129]. ELF3β is not UniProt isoform O82804-2, which is a C-terminal truncation (1-339).
 - Regulators of ELF3 (not annotated to ELF3): SA reduces ELF3 LLPS [PMID:40913711]; BBX24/BBX25 bind and suppress ELF3 [PMID:40443038]; phyB-ELF3-HEMERA complex [PMID:39192577]; light-quality-dependent localization [PMID:35191492]; XCT and COP1 lower ELF3 abundance [PMID:41522720]. Phototropism output [PMID:40995069] noted but not annotated.
 
 ### Decisions

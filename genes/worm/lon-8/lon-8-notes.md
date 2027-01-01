@@ -9,26 +9,26 @@ lon-8 (Y59A8B.20, WBGene00013352) encodes a small (162 aa) secreted protein expr
 PMID:17374156 (Soete et al., 2007, BMC Dev Biol) is the sole characterization paper.
 
 ### Body Size Phenotype
-- lon-8 loss-of-function (hu187, hu188) causes increased body length [PMID:17374156 "Both alleles gave a clear Lon phenotype"]
+- lon-8 loss-of-function (hu187, hu188) causes increased body length [source: PMID:17374156 "Both alleles gave a clear Lon phenotype"]
 - RNAi knockdown also increases body length: "1.3 +/- 0.08 mm in animals treated with control vector versus 1.4 +/- 0.08 mm in animals treated with lon-8 RNAi" [PMID:17374156]
-- lon-8 mutants grow faster during larval development, comparable to lon-1(e185) [PMID:17374156 "throughout larval development, they outgrew their wild-type counterparts at a rate comparable to that of lon-1(e185) animals"]
-- Growth rate slows after ~96 hours post-hatching, unlike lon-1 which continues [PMID:17374156 "lon-8 is more important for body size determination during larval elongation and early adult growth than later in life"]
-- No change in hypodermal or seam cell nuclei count - increased cell size, not cell number [PMID:17374156 "the increase in body length of lon-8 animals correlates with an increase in cell size rather than cell number"]
-- No increase in hypodermal ploidy (unlike lon-1) [PMID:17374156 "lon-8 does not have an obvious effect on the nuclear content of the hypodermis"]
+- lon-8 mutants grow faster during larval development, comparable to lon-1(e185) [source: PMID:17374156 "throughout larval development, they outgrew their wild-type counterparts at a rate comparable to that of lon-1(e185) animals"]
+- Growth rate slows after ~96 hours post-hatching, unlike lon-1 which continues [source: PMID:17374156 "lon-8 is more important for body size determination during larval elongation and early adult growth than later in life"]
+- No change in hypodermal or seam cell nuclei count - increased cell size, not cell number [source: PMID:17374156 "the increase in body length of lon-8 animals correlates with an increase in cell size rather than cell number"]
+- No increase in hypodermal ploidy (unlike lon-1) [source: PMID:17374156 "lon-8 does not have an obvious effect on the nuclear content of the hypodermis"]
 
 ### Male Tail Phenotype
-- lon-8 mutants show grossly thickened, abnormal male rays [PMID:17374156 "All rays appear morphologically abnormal, but rays 5 and 6 are most severely affected"]
-- Phenotype resembles Ram (Ray Abnormal Morphology) mutants [PMID:17374156 "This phenotype is most reminiscent of the phenotype of mutants in a class of 8 genes that give a Ray Abnormal Morphology (Ram) phenotype"]
-- Males can still mate despite abnormal morphology [PMID:17374156 "lon-8(hu187) and lon-8(hu188) males can mate"]
+- lon-8 mutants show grossly thickened, abnormal male rays [source: PMID:17374156 "All rays appear morphologically abnormal, but rays 5 and 6 are most severely affected"]
+- Phenotype resembles Ram (Ray Abnormal Morphology) mutants [source: PMID:17374156 "This phenotype is most reminiscent of the phenotype of mutants in a class of 8 genes that give a Ray Abnormal Morphology (Ram) phenotype"]
+- Males can still mate despite abnormal morphology [source: PMID:17374156 "lon-8(hu187) and lon-8(hu188) males can mate"]
 - No spicule defects (unlike Sma/Mab pathway mutants) [PMID:17374156]
 
 ### Relationship to Sma/Mab (TGF-beta/BMP) Pathway
-- lon-8 does NOT suppress dbl-1 or sma-6 Sma phenotype [PMID:17374156 "lon-8 is unlikely to be an important effector of DBL-1 signaling"]
-- lon-8 is NOT transcriptionally regulated by the Sma/Mab pathway [PMID:17374156 "lon-8 is not transcriptionally regulated by the Sma/Mab pathway"]
+- lon-8 does NOT suppress dbl-1 or sma-6 Sma phenotype [source: PMID:17374156 "lon-8 is unlikely to be an important effector of DBL-1 signaling"]
+- lon-8 is NOT transcriptionally regulated by the Sma/Mab pathway [source: PMID:17374156 "lon-8 is not transcriptionally regulated by the Sma/Mab pathway"]
 - lon-8 functions INDEPENDENTLY of the Sma/Mab pathway [PMID:17374156]
 
 ### Genetic Interactions with Cuticle Modifying Enzymes
-- dpy-11(RNAi) and dpy-18(RNAi) completely suppress the lon-8 body size phenotype [PMID:17374156 "both dpy-11(RNAi) and dpy-18(RNAi) completely suppress the lon-8 body size phenotype"]
+- dpy-11(RNAi) and dpy-18(RNAi) completely suppress the lon-8 body size phenotype [source: PMID:17374156 "both dpy-11(RNAi) and dpy-18(RNAi) completely suppress the lon-8 body size phenotype"]
 - dpy-11 and dpy-18 encode cuticle collagen modifying enzymes
 - This places lon-8 function in the cuticle collagen processing pathway
 

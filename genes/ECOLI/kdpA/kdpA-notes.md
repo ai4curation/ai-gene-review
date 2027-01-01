@@ -9,9 +9,7 @@
   curated UniProt entry.
 - GO:1903103 potassium:proton antiporter complex (IBA and ComplexPortal IPI on
   PMID:28636601) is defined by K+/H+ antiporter activity (GO:0015386). KdpFABC is an
-  ATP-driven P-type K+ uptake pump [PMID:28636601, "Mutagenesis has been used to
-  establish that K+ is transported through KdpA5,6 and that the energy of ATP is
-  harnessed by KdpB7."]. Both rows set to MODIFY -> GO:0031004 with source_defects.
+  ATP-driven P-type K+ uptake pump [source: PMID:28636601 "Mutagenesis has been used to establish that K+ is transported through KdpA5,6 and that the energy of ATP is harnessed by KdpB7."]. Both rows set to MODIFY -> GO:0031004 with source_defects.
 - Bare protein binding rows removed per policy; complex membership captured by GO:0031004.
 
 

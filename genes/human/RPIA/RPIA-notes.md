@@ -28,9 +28,7 @@ Ribose-5-phosphate isomerase deficiency (RPIAD; MIM:608611). Autosomal recessive
 the rarest known inborn errors of metabolism (single/very few patients described). Slowly
 progressive leukoencephalopathy with peripheral neuropathy; highly elevated polyols
 (ribitol, D-arabitol) in brain (MRS) and body fluids.
-[PMID:14988808 "the first patient with a deficiency of ribose-5-phosphate isomerase (RPI)
-(Enzyme Commission number 5.3.1.6) who presented with leukoencephalopathy and peripheral
-neuropathy"; "highly elevated levels of the polyols ribitol and D-arabitol"]
+[source: PMID:14988808 "the first patient with a deficiency of ribose-5-phosphate isomerase (RPI) (Enzyme Commission number 5.3.1.6) who presented with leukoencephalopathy and peripheral neuropathy"] [source: PMID:14988808 "highly elevated levels of the polyols ribitol and D-arabitol"]
 - p.Ala135Val (VAR_019122) plus a frameshift; deficient RPI activity in fibroblasts.
   [file:human/RPIA/RPIA-uniprot.txt VARIANT 135; PMID:14988808]
 

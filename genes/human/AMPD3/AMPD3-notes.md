@@ -17,9 +17,7 @@ metallo-dependent hydrolases superfamily, adenosine and AMP deaminases family
 
 Three human AMPD isoforms exist: E (AMPD3, erythrocyte / broadly expressed), L (AMPD2)
 and M (AMPD1, muscle). All are cytosolic tetramers with qualitatively the same catalytic
-activity [reactome R-HSA-76590 summary "Cytosolic AMP deaminase (AMPD) catalyzes the
-hydrolysis of AMP to yield IMP and ammonia. Three isoforms of AMPD, E, L, and M ... All
-occur as tetramers and all have qualitatively the same catalytic activity"].
+activity [source: Reactome:R-HSA-76590 "Cytosolic AMP deaminase (AMPD) catalyzes the hydrolysis of AMP to yield IMP and ammonia. Three isoforms of AMPD, E, L, and M ... All occur as tetramers and all have qualitatively the same catalytic activity"] (reactome summary).
 
 ## Physiological role
 
@@ -65,8 +63,7 @@ salvage" (R-HSA-74217) and in the R-HSA-76590 reaction.
 ## Localization
 
 Cytosol (GO:0005829) is correct and is the IBA/Reactome-supported location for AMPD3
-[uniprot GO line "C:cytosol; IBA:GO_Central"; reactome R-HSA-76590 "Cytosolic AMP
-deaminase"].
+[file:human/AMPD3/AMPD3-uniprot.txt: C:cytosol; IBA:GO_Central] (uniprot GO line) [source: Reactome:R-HSA-76590 "Cytosolic AMP deaminase"].
 
 The extracellular-region / secretory-granule-lumen / ficolin-1-rich-granule-lumen
 annotations (GO:0005576, GO:0034774, GO:1904813) all derive from Reactome neutrophil

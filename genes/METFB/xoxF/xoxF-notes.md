@@ -18,24 +18,18 @@ all cached: 43058125, 40626421, 38269599, 37074219, 34544276, 32913059, 32631865
 ### Key findings
 
 - SolV growth is strictly lanthanide-dependent and its MDH is a XoxF ortholog carrying a
-  lanthanide cofactor in a homodimer [PMID:24034209 "lanthanides were essential as
-  cofactor in a homodimeric MDH"]. Crystal structure with Ce(3+) and PQQ (PDB 4MAE).
-- SolV has no gene for Ca-MDH [PMID:30020281 "strain SolV is strictly dependent on Ln, as
-  it does not possess the gene for Ca-MDH"]. So the IEA `calcium ion binding` row
+  lanthanide cofactor in a homodimer [source: PMID:24034209 "lanthanides were essential as cofactor in a homodimeric MDH"]. Crystal structure with Ce(3+) and PQQ (PDB 4MAE).
+- SolV has no gene for Ca-MDH [source: PMID:30020281 "strain SolV is strictly dependent on Ln, as it does not possess the gene for Ca-MDH"]. So the IEA `calcium ion binding` row
   (InterPro2GO from IPR017512, the MxaF/XoxF family signature) is wrong for this protein.
 - Eu-grown SolV gives an Eu-containing MDH; structure PDB 6FKW, lower catalytic efficiency
-  [PMID:29524328 "ICP-MS showed 70 % incorporation of Eu in the enzyme"].
+  [source: PMID:29524328 "ICP-MS showed 70 % incorporation of Eu in the enzyme"].
 - Activity across La to Lu: only the early lanthanides (La to Gd) give high activity
-  [PMID:30020281 "only the earlier lanthanides (La-Gd) promote high MDH activity"].
+  [source: PMID:30020281 "only the earlier lanthanides (La-Gd) promote high MDH activity"].
 - Am(3+) and Cm(3+) support growth without lanthanides [PMID:37074219].
 - Pm-147 supports growth as the sole lanthanide; recombinant apo-XoxF (residues 1–34,
   the signal peptide, removed) reconstituted with Pm-147 and PQQ has activity between the
-  Nd and Sm forms [PMID:43058125 "Reconstituted methanol dehydrogenase of the type
-  XoxF-MDH displays Pm-dependent activity precisely between the neodymium and samarium
-  variants"].
-- Physiological electron acceptor is the XoxG–XoxJ fusion cytochrome cGJ [PMID:30954577
-  "XoxGJ functions as the direct electron acceptor of its corresponding XoxF-type MDH and
-  can sustain methanol turnover"]. This supports GO:0052933 alcohol dehydrogenase
+  Nd and Sm forms [source: PMID:43058125 "Reconstituted methanol dehydrogenase of the type XoxF-MDH displays Pm-dependent activity precisely between the neodymium and samarium variants"].
+- Physiological electron acceptor is the XoxG–XoxJ fusion cytochrome cGJ [source: PMID:30954577 "XoxGJ functions as the direct electron acceptor of its corresponding XoxF-type MDH and can sustain methanol turnover"]. This supports GO:0052933 alcohol dehydrogenase
   (cytochrome c(L)) activity by direct assay, not just by Rhea mapping.
 - In vitro substrate range includes C2–C6 primary alcohols (UniProt CC FUNCTION, from
   PMID:24034209); methanol Km 0.8 µM.
@@ -72,22 +66,18 @@ Correcting the 2026-11-21 entry above, which lumped Eu with Pm/Am/Cm as metal-si
 tolerance. Europium is a naturally occurring lanthanide and the Eu case is in vivo
 loading, not in vitro reconstitution: SolV grew exponentially on EuCl3 as its sole
 rare-earth element and the Eu-MDH was purified from those cells
-[PMID:29524328 "SolV exhibited exponential growth under these conditions"], with ~70 %
+[source: PMID:29524328 "SolV exhibited exponential growth under these conditions"], with ~70 %
 Eu per monomer by ICP-MS and a 1.4 Å structure (PDB 6FKW). UniProt curates Eu(3+) as a
 COFACTOR with experimental evidence `{ECO:0000269|PubMed:29524328}`, in the same block as
 La/Ce/Pr/Nd (`xoxF-uniprot.txt:97-98`). What is true of Eu is that it is a *suboptimal*
 natural cofactor — more than 200-fold lower catalytic efficiency and a growth rate of
 0.032 vs ≈0.085 h⁻¹ for La [PMID:29524328] — which is a different claim from "the site
-tolerates it" [PMID:30020281 "The early Ln like La3+ and Pr3+ led to fast growth of
-strain SolV and high MDH activity while cultivation with Eu3+ was slower, albeit still
-exponential bacterial growth occurred, and this metal ion was able to produce an active
-MDH enzyme"]. The tolerance framing now covers only Pm (virtually absent from nature,
+tolerates it" [source: PMID:30020281 "The early Ln like La3+ and Pr3+ led to fast growth of strain SolV and high MDH activity while cultivation with Eu3+ was slower, albeit still exponential bacterial growth occurred, and this metal ion was able to produce an active MDH enzyme"]. The tolerance framing now covers only Pm (virtually absent from nature,
 and its enzyme activity measured on reconstituted apo-enzyme) and the synthetic
 actinides Am and Cm.
 
 Also reconciled the two ranges that the 2026-11-21 entry used interchangeably. The
-*activity* range is La–Gd [PMID:30020281 "only the earlier lanthanides (La-Gd) promote
-high MDH activity"]; La–Nd is the light set preferentially taken up and depleted in the
+*activity* range is La–Gd [source: PMID:30020281 "only the earlier lanthanides (La-Gd) promote high MDH activity"]; La–Nd is the light set preferentially taken up and depleted in the
 field, which is a separate observation. The review's `description` and
 `core_functions[1]` now say which is which.
 

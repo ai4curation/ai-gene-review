@@ -21,12 +21,10 @@ Changes made this pass:
    SOURCE_WEAK_OR_INFERRED; the IBD node is seeded by CTLA4's own weak IMP for the
    same term (the same correlative B-CLL expression study, PMID:17875758), and CTLA4
    acts in the TCR/CD28 axis, so BCR signaling does not transfer confidently
-   [PMID:17875758 "the overexpression of CTLA4 and MNDA was associated with good
-   outcome"].
+   [source: PMID:17875758 "the overexpression of CTLA4 and MNDA was associated with good outcome"].
 3. Added a deep-research supporting citation to the LRBA trafficking annotation
    (PMID:26206937) to satisfy the "no annotations reference deep research" warning
-   [file:human/CTLA4/CTLA4-deep-research-falcon.md "recycling to the surface (e.g.,
-   after TCR stimulation) is regulated by LRBA and Rab11 pathways"].
+   [source: file:human/CTLA4/CTLA4-deep-research-falcon.md "recycling to the surface (e.g., after TCR stimulation) is regulated by LRBA and Rab11 pathways"].
 
 Confirmed sound: the whole PMID:17875758 cluster (BCR signaling, neg reg B-cell
 proliferation, pos reg apoptosis) as MARK_AS_OVER_ANNOTATED — all from one CLL

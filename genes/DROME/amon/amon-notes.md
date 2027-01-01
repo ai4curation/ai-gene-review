@@ -14,10 +14,10 @@ No ProtNLM2 files were consulted.
 - The PANTHER family review (PTHR42884-review.yaml) places amon in SF13; no disagreement.
 
 ### Literature-grounded function
-- Active dPC2 secreted from S2 cells only when coexpressed with 7B2 [PMID:10749852 "when dPC2 and either d7B2 or r7B2 were coexpressed in Drosophila S2 cells, abundant immunoreactive dPC2 was secreted into the medium, coincident with the appearance of PC2 activity."]
-- Catalytic-His mutant fails to rescue hatching [PMID:10436051 "expression of amontillado with an alanine substitution for the catalytic histidine cannot."]
-- AKH maturation [PMID:20523747 "mass spectrometric profiling shows that the production of mature AKH is inhibited in amon mutants."]; neurohemal peptides [PMID:21138435]; enteroendocrine peptides [PMID:21214272].
-- Retina: RNAi-only, ligand processing proposed not shown [PMID:28853393 "We propose a model where pale R7-specific ligand processing by Amon and possibly additional factors instructs non-redundant signaling by two arms of the TGFβ family to specify pale R8 subtypes"].
+- Active dPC2 secreted from S2 cells only when coexpressed with 7B2 [source: PMID:10749852 "when dPC2 and either d7B2 or r7B2 were coexpressed in Drosophila S2 cells, abundant immunoreactive dPC2 was secreted into the medium, coincident with the appearance of PC2 activity."]
+- Catalytic-His mutant fails to rescue hatching [source: PMID:10436051 "expression of amontillado with an alanine substitution for the catalytic histidine cannot."]
+- AKH maturation [source: PMID:20523747 "mass spectrometric profiling shows that the production of mature AKH is inhibited in amon mutants."]; neurohemal peptides [PMID:21138435]; enteroendocrine peptides [PMID:21214272].
+- Retina: RNAi-only, ligand processing proposed not shown [source: PMID:28853393 "We propose a model where pale R7-specific ligand processing by Amon and possibly additional factors instructs non-redundant signaling by two arms of the TGFβ family to specify pale R8 subtypes"].
 
 ### Changes in this re-review
 - proteolysis (IDA, IEA): ACCEPT -> MODIFY to GO:0016486 peptide hormone processing (is_a descendant, already on gene).
@@ -36,8 +36,8 @@ No ProtNLM2 files were consulted.
 
 - FlyBase says amon "directly cleaves sli protein"; UniProt cites one study for and one against.
   Ordan and Volk 2016 reported attenuated Slit cleavage in amon mutants
-  [PMID:27628033 "The screen led to the identification of the Drosophila homolog of pheromone convertase 2 (PC2), Amontillado (Amon), as an essential protease for Slit cleavage."],
+  [source: PMID:27628033 "The screen led to the identification of the Drosophila homolog of pheromone convertase 2 (PC2), Amontillado (Amon), as an essential protease for Slit cleavage."],
   but Kellermeyer et al. 2020 could not reproduce it and identified Tolkin as the Slit protease
-  [PMID:32994163 "We found that two independent mutant alleles of amon cleaved Slit normally"].
+  [source: PMID:32994163 "We found that two independent mutant alleles of amon cleaved Slit normally"].
 - Disputed and not direct, so it is not added to the review description or annotations. FlyBase text
   recorded as a WRONG_STATEMENT source defect.

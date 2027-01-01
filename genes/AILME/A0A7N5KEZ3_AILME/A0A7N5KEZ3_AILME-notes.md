@@ -32,13 +32,8 @@ claw, baleen, quill. Keratin intermediate filaments (IF) are embedded in a matri
 KAPs; the high-sulfur KAPs are cysteine-rich and **cross-link adjacent keratin IFs via
 inter- and intramolecular disulfide bonds**, organizing IFs into macrofibrils and conferring the
 mechanical properties (hardness, toughness, rigidity) of the keratinized structure.
-[PMID:29797269 Fraser & Parry 2018, "keratin intermediate filaments (IF) ... are embedded in a
-matrix formed from at least 89 different types of keratin-associated proteins (KAPs)... especially
-important roles in the organisation of the IF into macrofibrils... and in linking IF to one another
-... stabilized predominantly by intramolecular disulfide bonds"]
-[PMID:12895003 Shimomura et al. 2003, "Keratin-associated proteins are involved in the formation of
-the cross-linked network of the keratin-intermediate filament proteins that support hair fibers...
-classified primarily by a striking variation in double cysteine-containing pentapeptide repeats"]
+[source: PMID:29797269 "keratin intermediate filaments (IF) ... are embedded in a matrix formed from at least 89 different types of keratin-associated proteins (KAPs)... especially important roles in the organisation of the IF into macrofibrils... and in linking IF to one another ... stabilized predominantly by intramolecular disulfide bonds"] (Fraser & Parry 2018)
+[source: PMID:12895003 "Keratin-associated proteins are involved in the formation of the cross-linked network of the keratin-intermediate filament proteins that support hair fibers... classified primarily by a striking variation in double cysteine-containing pentapeptide repeats"] (Shimomura et al. 2003)
 
 In the giant panda this gene most plausibly contributes to pelage (fur) / claw hard-keratin
 structure, but there is **no panda-specific experimental evidence**; all functional inference is

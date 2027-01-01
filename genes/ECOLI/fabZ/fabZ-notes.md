@@ -5,13 +5,13 @@ representative of the FabZ dehydratase variant. FabZ dehydrates
 (3R)-hydroxyacyl-ACP to trans-2-enoyl-ACP across a broad chain-length range,
 including the long unsaturated species on which its paralogue FabA is nearly
 inactive
-[PMID:8910376 "The FabZ dehydratase efficiently catalyzed the dehydration of short chain beta-hydroxyacyl-ACPs and long chain saturated and unsaturated beta-hydroxyacyl-ACPs."],
+[source: PMID:8910376 "The FabZ dehydratase efficiently catalyzed the dehydration of short chain beta-hydroxyacyl-ACPs and long chain saturated and unsaturated beta-hydroxyacyl-ACPs."],
 which is the division of labour that keeps both dehydratases in the module.
 
 The lipid A row is kept as non-core: the gene was found because lesions in it
 suppress a temperature-sensitive lipid A acyltransferase, through a raised
 (3R)-hydroxymyristoyl-ACP pool
-[PMID:7806516 "We suggest that bypass of the lpxA2 phenotype by mutations in orf17 may be due to an increased (3R)-hydroxymyristoyl-ACP pool."],
+[source: PMID:7806516 "We suggest that bypass of the lpxA2 phenotype by mutations in orf17 may be due to an increased (3R)-hydroxymyristoyl-ACP pool."],
 so FabZ sets the level of the lipid A acyl donor rather than performing a lipid A
 step — the same call as the P. putida fabZ review. The generic hydro-lyase row is
 TOO_GENERAL (the P. putida review recorded the identical judgment as

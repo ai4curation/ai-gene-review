@@ -11,20 +11,20 @@ type IV secretion system, the VirB10 counterpart of that machine. The
 cryo-EM structure of the core complex of an F-family system resolves the
 architecture directly: the complex is built from an outer ring of TraK and
 TraV together with a central cone made entirely of TraB
-[PMID:35046412 "The OMCCF consists of a 13-fold symmetrical outer ring complex (ORC) built from 26 copies of TraK and TraV C-terminal domains, and a 17-fold symmetrical central cone (CC) composed of 17 copies of TraB β-barrels."].
+[source: PMID:35046412 "The OMCCF consists of a 13-fold symmetrical outer ring complex (ORC) built from 26 copies of TraK and TraV C-terminal domains, and a 17-fold symmetrical central cone (CC) composed of 17 copies of TraB β-barrels."].
 The same work establishes that these three proteins are functionally
 load-bearing rather than incidental
-[PMID:35046412 "define the importance of TraK, TraV and TraB domains to T4SSF function"].
+[source: PMID:35046412 "define the importance of TraK, TraV and TraB domains to T4SSF function"].
 
 Note on strain scope: that structure was solved for pED208, an F-family
 plasmid, so it establishes the role for the F-type system rather than for
 P41067's own polypeptide. P41067 is the F plasmid's TraB.
 
 The F transfer region is the reference conjugation system in which this gene
-sits [PMID:7915817 "One of the best-defined conjugation systems is that of the F plasmid, which has been the paradigm for conjugation systems since it was discovered nearly 50 years ago."],
+sits [source: PMID:7915817 "One of the best-defined conjugation systems is that of the F plasmid, which has been the paradigm for conjugation systems since it was discovered nearly 50 years ago."],
 and its genes cover pilus synthesis, mating-pair stabilization, surface
 exclusion, DNA nicking and transfer, and regulation
-[PMID:7915817 "These are involved in the synthesis of pili, extracellular filaments which establish contact between donor and recipient cells; mating-pair stabilization; prevention of mating between similar donor cells in a process termed surface exclusions; DNA nicking and transfer during conjugation; and the regulation of expression of these functions."].
+[source: PMID:7915817 "These are involved in the synthesis of pili, extracellular filaments which establish contact between donor and recipient cells; mating-pair stabilization; prevention of mating between similar donor cells in a process termed surface exclusions; DNA nicking and transfer during conjugation; and the regulation of expression of these functions."].
 TraB belongs to the first of those groups.
 
 ## The ATP hydrolysis annotation is attributed to the wrong protein
@@ -32,7 +32,7 @@ TraB belongs to the first of those groups.
 P41067's only GOA row is GO:0016887 ATP hydrolysis activity, IDA, from
 PMID:20172994, assigned by CACAO. That paper is not about this protein. Its
 abstract states the subject explicitly
-[PMID:20172994 "a VirB4 homologue from the pKM101 conjugation"],
+[source: PMID:20172994 "a VirB4 homologue from the pKM101 conjugation"],
 and its title names the plasmid as well.
 
 Four independent facts place the paper's protein apart from P41067:
@@ -55,7 +55,7 @@ VirB4 homologue that on F is called TraC.
 Worth recording even for the correct protein: the paper's ATP hydrolysis
 result is conditional on how the protein was prepared. The membrane-purified
 form did not hydrolyse ATP, and only the soluble hexameric form did
-[PMID:20172994 "TraB can form hexamers capable of hydrolyzing ATP."].
+[source: PMID:20172994 "TraB can form hexamers capable of hydrolyzing ATP."].
 So the annotation would need care even on Q46698.
 
 Conclusion: REMOVE. This is not a case of second-guessing an assay whose full

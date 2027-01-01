@@ -10,16 +10,16 @@ SecA at membrane export sites.
 - Structural work directly shows that SecB is a cytosolic multitasking chaperone with
   unusually strong antifolding activity and that it maintains secretory proteins in an
   unfolded, secretion-competent state while targeting them to SecA
-  [PMID:27501151, "SecB is a multitasking molecular chaperone in the cytosol that exhibits an unusually strong antifolding activity"]
+  [source: PMID:27501151 "SecB is a multitasking molecular chaperone in the cytosol that exhibits an unusually strong antifolding activity"]
   [source: PMID:27501151 "SecB is responsible for maintaining secretory proteins in an unfolded, secretion-competent state7–10, as well as for their targeted delivery to the SecA ATPase7,11."].
 - NMR structures establish the physical basis: non-native proteins engage extended
   hydrophobic grooves and wrap around the SecB tetramer
-  [PMID:27501151, "The most remarkable feature is that PhoA wraps around SecB in an overall arrangement that maximizes the interacting surface between the client protein, which is held in an unfolded conformation, and the chaperone."].
+  [source: PMID:27501151 "The most remarkable feature is that PhoA wraps around SecB in an overall arrangement that maximizes the interacting surface between the client protein, which is held in an unfolded conformation, and the chaperone."].
 - Classic biochemical work directly describes the two coupled roles of stabilization
   and handoff to membrane-bound SecA
-  [PMID:2170023, "SecB has a dual function in stabilizing the precursor and in passing it on to membrane-bound SecA, the next step in the pathway."].
+  [source: PMID:2170023 "SecB has a dual function in stabilizing the precursor and in passing it on to membrane-bound SecA, the next step in the pathway."].
 - Purified SecB retards precursor-MBP folding and prolongs translocation competence
-  [PMID:2848249, "The purified protein also quantitatively retarded folding of precursor MBP into a stable, protease-resistant conformation in the absence of membranes."].
+  [source: PMID:2848249 "The purified protein also quantitatively retarded folding of precursor MBP into a stable, protease-resistant conformation in the absence of membranes."].
 
 These findings support GO:0140309, whose current official label is "unfolded protein
 holdase activity" but whose definition remains carrier-specific: SecB binds an unfolded

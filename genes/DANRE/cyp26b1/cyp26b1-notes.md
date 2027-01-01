@@ -1,6 +1,6 @@
 # cyp26b1 review notes
 
-- Curated in DANRE batch 04. Cyp26b1 is best represented as an ER retinoic-acid hydroxylase/catabolic enzyme. I kept the many craniofacial, tendon, skeletal, and hindbrain annotations as non-core developmental outcomes because the direct mechanism is altered RA degradation/signaling [PMID:15661642 "zebrafish cyp26b1 is involved in limiting the activity of retinoic acid"].
+- Curated in DANRE batch 04. Cyp26b1 is best represented as an ER retinoic-acid hydroxylase/catabolic enzyme. I kept the many craniofacial, tendon, skeletal, and hindbrain annotations as non-core developmental outcomes because the direct mechanism is altered RA degradation/signaling [source: PMID:15661642 "zebrafish cyp26b1 is involved in limiting the activity of retinoic acid"].
 
 ## Re-review 2026-09-29
 
@@ -17,8 +17,7 @@ The two genuinely new rows:
 
 - GO:0004497 monooxygenase activity (IBA, PTN000669383): MODIFY to GO:0008401 + GO:0062183,
   with propagation_review. The node spans plant and animal P450s, so it can only assert the
-  reaction type; the substrate is known here [UniProt "Catalyzes the hydroxylation of atRA
-  primarily at C-4 and"]. Matches the action already given to the InterPro IEA row for the
+  reaction type; the substrate is known here [source: file:DANRE/cyp26b1/cyp26b1-uniprot.txt "Catalyzes the hydroxylation of atRA primarily at C-4 and"] (UniProt). Matches the action already given to the InterPro IEA row for the
   same term.
 - GO:0016712 (Rhea RHEA:51984, IEA): MODIFY to GO:0008401. Term definition checked via
   QuickGO — it is the generic flavoprotein-donor monooxygenase class; the same Rhea reaction
@@ -29,11 +28,7 @@ Other changes:
 - Replaced the boilerplate supporting_text everywhere with term-appropriate evidence: the
   UniProt SUBCELLULAR LOCATION line for the two GO:0005789 rows, the CATALYTIC/FUNCTION lines
   for the MF rows, and paper-specific quotes for each developmental row, e.g. tendon
-  [source: PMID:29227993 "In the absence of cyp26b1, tenoblasts are generated in normal numbers but fail to condense into nascent tendons within the ventral arches and, subsequently, muscles project into ectopic locales."], ossification [PMID:18927157 "The hyperossification of
-  craniofacial bones and vertebrae of mutant animals is anticipated by an increase in
-  osteopontin expression in osteoblasts."], hindbrain [PMID:17164423 "the zebrafish orthologs
-  of mammalian Cyp26b1 and Cyp26c1 function redundantly with cyp26a1 to pattern the
-  hindbrain"], teeth [source: PMID:25652838 "Heterozygous adult zebrafish heterozygous for the cyp26b1 mutant ... possess an extra tooth in the ventral row."]. Dropped the
+  [source: PMID:29227993 "In the absence of cyp26b1, tenoblasts are generated in normal numbers but fail to condense into nascent tendons within the ventral arches and, subsequently, muscles project into ectopic locales."], ossification [source: PMID:18927157 "The hyperossification of craniofacial bones and vertebrae of mutant animals is anticipated by an increase in osteopontin expression in osteoblasts."], hindbrain [source: PMID:17164423 "the zebrafish orthologs of mammalian Cyp26b1 and Cyp26c1 function redundantly with cyp26a1 to pattern the hindbrain"], teeth [source: PMID:25652838 "Heterozygous adult zebrafish heterozygous for the cyp26b1 mutant ... possess an extra tooth in the ventral row."]. Dropped the
   deep-research paraphrases of UniProt.
 - Participation test on the ZFIN developmental IMP/IGI rows: all kept as KEEP_AS_NON_CORE
   (unchanged action, new argument). In each case the work of the process is done by another

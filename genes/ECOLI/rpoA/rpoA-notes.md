@@ -23,17 +23,17 @@ E. coli K-12 and P. putida KT2440 (see projects/PROTEIN_COMPLEX_FUNCTIONS.md):
   assimilation, motility, flagellum assembly, biofilm, envelope stress) and
   regulation of initiation are MARK_AS_OVER_ANNOTATED: the specificity in each
   cited paper belongs to a sigma factor or regulator
-  [PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
+  [source: PMID:28666008 "The promoter selectivity of Escherichia coli RNA polymerase (RNAP) is determined by the sigma subunit."].
   GO:0008023 (a factor complex that acts on RNAP) is over-annotated for an RNAP
   subunit. Antitermination is kept as non-core: RNAP is part of the processive
-  antitermination complex [PMID:28452979 "render elongating RNA polymerase termination-resistant"].
+  antitermination complex [source: PMID:28452979 "render elongating RNA polymerase termination-resistant"].
 - Bare protein binding rows are removed under the protein-binding policy.
 - Membrane (HDA, blue-native complexome) is over-annotated; RNAP has no
   membrane anchor.
 
 Alpha-specific: DNA binding and regulation of elongation are kept as non-core
 because the alpha CTD binds UP elements and NusA
-[PMID:21742261 "The αCTD residues that interface with AR2 are identical to those that recognize UP promoter elements"].
+[source: PMID:21742261 "The αCTD residues that interface with AR2 are identical to those that recognize UP promoter elements"].
 GO:0065003 protein-containing complex assembly added as NEW (alpha dimerization
 is the first assembly step; UniProt CC:FUNCTION, ECO:0000269).
 
@@ -44,6 +44,4 @@ is the first assembly step; UniProt CC:FUNCTION, ECO:0000269).
   CPX-5674, recorded as a source defect.
 - GO:2000142 regulation of initiation (3 rows): changed from MARK_AS_OVER_ANNOTATED to
   KEEP_AS_NON_CORE. The earlier reason said the core subunit is directed, not a regulator,
-  but the alpha CTD binds UP elements [PMID:8248780 "Purified alpha binds specifically to the UP
-  element"] and is contacted by CAP [PMID:10550204 "protein-protein interactions between CAP and
-  the RNAP alpha subunit C-terminal domain"].
+  but the alpha CTD binds UP elements [source: PMID:8248780 "Purified alpha binds specifically to the UP element"] and is contacted by CAP [source: PMID:10550204 "protein-protein interactions between CAP and the RNAP alpha subunit C-terminal domain"].

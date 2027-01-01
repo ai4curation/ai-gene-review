@@ -13,11 +13,11 @@ cached).
 - LivG-type ABC ATPase: PF00005 ABC_tran plus PF12399 BCA_ABC_TP_C, both ABC
   transporter PROSITE signatures, PTHR45772:SF11 (LivG). No TM segments.
 - Operon PA4909-PA4913, paralogous to braCDEFG (PA1070-PA1074)
-  [PMID:18833300 "Genes PA4910 and PA4912 comprise two genes of a five gene operon predicted to be involved in transport of branched chain amino acids."];
+  [source: PMID:18833300 "Genes PA4910 and PA4912 comprise two genes of a five gene operon predicted to be involved in transport of branched chain amino acids."];
   subunit assignment
-  [PMID:18833300 "PA4910 encodes a putative ATP-binding protein, while PA4912 encodes a predicted membrane component of this ABC amino acid transporter."].
+  [source: PMID:18833300 "PA4910 encodes a putative ATP-binding protein, while PA4912 encodes a predicted membrane component of this ABC amino acid transporter."].
 - Phenotype
-  [PMID:18833300 "Disruption of PA4910 resulted in reduced utilization of D-Alanine (as a nitrogen source), while PA4912 mutants had disrupted D-Alanine and D-Valine utilization (Table 2)."].
+  [source: PMID:18833300 "Disruption of PA4910 resulted in reduced utilization of D-Alanine (as a nitrogen source), while PA4912 mutants had disrupted D-Alanine and D-Valine utilization (Table 2)."].
   No L-amino acid phenotype was recorded for PA4910, although every bra mutant
   showed L-Ala defects in the same screen.
 - Substrate specificity in HAAT importers is set by the periplasmic binding

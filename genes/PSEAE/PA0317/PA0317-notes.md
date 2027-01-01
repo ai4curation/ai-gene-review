@@ -9,12 +9,8 @@ PubMed MCP).
 - Bacterial FAD-dependent D-2-hydroxyglutarate dehydrogenase (D2HGDH) identified in
   P. stutzeri A1501 and P. aeruginosa PAO1 [source: PMID:28827360 "We identified a bacterial d-2-HG dehydrogenase (D2HGDH), a flavin adenine dinucleotide (FAD)-dependent enzyme, that converts d-2-HG back to 2-KG."].
 - Coupled to SerA and L-serine synthesis; deletion defect rescued by L-serine
-  [PMID:28827360 "the defect was rescued by adding l-serine, suggesting that the
-  D2HGDH is functionally tied to l-serine synthesis"].
-- Electrons pass via ETF and ETFQO to the respiratory chain [PMID:28827360
-  "Electron transfer flavoprotein (ETF) and ETF-ubiquinone oxidoreductase (ETFQO)
-  are also essential in d-2-HG metabolism through their capacity to transfer
-  electrons from D2HGDH"].
+  [source: PMID:28827360 "the defect was rescued by adding l-serine, suggesting that the D2HGDH is functionally tied to l-serine synthesis"].
+- Electrons pass via ETF and ETFQO to the respiratory chain [source: PMID:28827360 "Electron transfer flavoprotein (ETF) and ETF-ubiquinone oxidoreductase (ETFQO) are also essential in d-2-HG metabolism through their capacity to transfer electrons from D2HGDH"].
 
 ## PseudoCAP IBA-seed assessment
 

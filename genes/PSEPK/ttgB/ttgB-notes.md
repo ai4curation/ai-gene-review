@@ -16,30 +16,30 @@ The three genes form an operon, transcribed from a single promoter upstream of t
 ## Substrate Specificity and Function
 
 ### Organic Solvents
-In DOT-T1E strain, TtgABC extrudes toluene, styrene, m-xylene, ethylbenzene, and propylbenzene [PMID:11395460 "TtgABC and TtgGHI pumps extruded toluene, styrene, m-xylene, ethylbenzene, and propylbenzene"]. However, in KT2440 this operon may not function primarily in toluene efflux [UniProt CAUTION: "In KT2400 this operon does not seem to function in toluene efflux"].
+In DOT-T1E strain, TtgABC extrudes toluene, styrene, m-xylene, ethylbenzene, and propylbenzene [source: PMID:11395460 "TtgABC and TtgGHI pumps extruded toluene, styrene, m-xylene, ethylbenzene, and propylbenzene"]. However, in KT2440 this operon may not function primarily in toluene efflux [source: file:PSEPK/ttgB/ttgB-uniprot.txt "In KT2400 this operon does not seem to function in toluene efflux"] (UniProt CAUTION).
 
 ### Antibiotics
 TtgABC confers resistance to multiple antibiotics in KT2440:
 - Chloramphenicol: TtgABC knockout is compromised [PMID:22143519; quoted from the paper, not in our copy: survival of a knockout mutant in the TtgABC RND efflux pump... were compromised in the presence of chloramphenicol]
-- Fluoroquinolones and beta-lactams: Overexpression of TtgABC via TtgR mutations leads to increased resistance [PMID:32840000 "Mutants of the first type were more resistant to fluoroquinolones and β-lactams except imipenem, and overproduced the efflux system TtgABC"]
+- Fluoroquinolones and beta-lactams: Overexpression of TtgABC via TtgR mutations leads to increased resistance [source: PMID:32840000 "Mutants of the first type were more resistant to fluoroquinolones and β-lactams except imipenem, and overproduced the efflux system TtgABC"]
 - Also quinolones, sulfonamides [PMID:24907323]
 - Indole induces ttgABC expression contributing to ampicillin resistance [PMID:28352264]
 
 ### Plant Antimicrobials and Bipyridyls
 - TtgR binds phloretin and other plant antimicrobials, releasing TtgABC expression [PMID:17466326]
-- TtgABC is required for detoxification of bipyridyl compounds (e.g., caerulomycin A) [PMID:32973714 "deletion of ttgB made the strain susceptible to 2,2'-bipyridyl and natural bipyridyl derivatives such as caerulomycin A"]
+- TtgABC is required for detoxification of bipyridyl compounds (e.g., caerulomycin A) [source: PMID:32973714 "deletion of ttgB made the strain susceptible to 2,2'-bipyridyl and natural bipyridyl derivatives such as caerulomycin A"]
 - Also involved in resistance to bile salts and deoxycholate [PMID:32973714]
 
 ### Multidrug Binding
-TtgB itself has been shown to possess multidrug-binding capacity [PMID:17498746 "TtgR and the TtgB efflux pump proteins possess multidrug-binding capacity, and their concerted action is responsible for the multidrug resistance phenotype"].
+TtgB itself has been shown to possess multidrug-binding capacity [source: PMID:17498746 "TtgR and the TtgB efflux pump proteins possess multidrug-binding capacity, and their concerted action is responsible for the multidrug resistance phenotype"].
 
 ## Additional Roles Beyond Efflux
 
 ### Biofilm Formation
-Knockout of ECF-10 sigma factor leads to upregulation of ttgABC and enhanced biofilm formation, suggesting TtgABC plays a role in biofilm development [PMID:24907323 "indicating a new role for this efflux pump beyond simple antibiotic resistance in P. putida KT2440"].
+Knockout of ECF-10 sigma factor leads to upregulation of ttgABC and enhanced biofilm formation, suggesting TtgABC plays a role in biofilm development [source: PMID:24907323 "indicating a new role for this efflux pump beyond simple antibiotic resistance in P. putida KT2440"].
 
 ### Ion Homeostasis
-In the absence of TtgABC, bipyridyl compounds interfere with metal ion homeostasis, affecting copper availability and pyoverdine (siderophore) production [PMID:32973714 "the addition of copper restores the growth of the ttgB mutant and the production of pyoverdine"].
+In the absence of TtgABC, bipyridyl compounds interfere with metal ion homeostasis, affecting copper availability and pyoverdine (siderophore) production [source: PMID:32973714 "the addition of copper restores the growth of the ttgB mutant and the production of pyoverdine"].
 
 ## Regulatory Context
 

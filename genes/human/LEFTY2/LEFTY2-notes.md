@@ -9,8 +9,7 @@ precursor, secreted. TGF-beta superfamily, Lefty subclass. 2 isoforms
 Like LEFTY1, LEFTY2 is a secreted feedback **antagonist** of Nodal signalling, not
 an agonist ligand. It inhibits Nodal by binding Nodal and the EGF-CFC co-receptor
 Cripto (TDGF1)/Cryptic, preventing Nodal–activin-receptor complex assembly
-[PMID:15062104 Chen & Shen 2004, "Two modes by which Lefty proteins inhibit nodal
-signaling"]. Agonist MF terms (cytokine activity GO:0005125, growth factor activity
+"Two modes by which Lefty proteins inhibit nodal signaling" (PMID:15062104) (Chen & Shen 2004). Agonist MF terms (cytokine activity GO:0005125, growth factor activity
 GO:0008083) are over-annotations from agonist paralogs. Correct MF: nodal binding
 (GO:0038100) + protein sequestering activity (GO:0140311); role = negative
 regulation of nodal signaling pathway (GO:1900108). No GO:0048018 row in GOA (so
@@ -31,11 +30,7 @@ INHA review's GO:0140311 treatment).
 - AltName "Transforming growth factor beta-4 / TGF-beta-4".
 
 ## Left-right determination — disease evidence (core)
-[PMID:10053005 Kosaki 1999 abstract — "Analysis of 126 human cases of LR-axis
-malformations showed one nonsense and one missense mutation in LEFTY A" (LEFTY A =
-LEFTY2 = ebaf); "Both mutations lie in the cysteine-knot region of the protein
-LEFTY A, and the phenotype of affected individuals is very similar to that
-typically seen in Lefty1-/- mice with LR-axis malformations"]. So human LEFTY2 LOF
+[source: PMID:10053005 "Analysis of 126 human cases of LR-axis malformations showed one nonsense and one missense mutation in LEFTY A"] (Kosaki 1999 abstract) [source: PMID:10053005 "Both mutations lie in the cysteine-knot region of the protein LEFTY A, and the phenotype of affected individuals is very similar to that typically seen in Lefty1-/- mice with LR-axis malformations"] (LEFTY A = LEFTY2 = ebaf). So human LEFTY2 LOF
 causes LR axis malformations → LEFTY2 is a core determinant of left/right symmetry
 (propose NEW GO:0007368; GOA currently has this only on LEFTY1).
 

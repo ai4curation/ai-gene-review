@@ -8,7 +8,7 @@
 - **Molecular Weight**: 58.1 kDa (522 amino acids)
 
 ## Core Function
-NifA is a σ54-dependent transcriptional activator that is central to nitrogen fixation regulation. It activates transcription of most nif operons required for biological nitrogen fixation [UniProt entry, PMID:2840552 "mutant strains with deletions fail to accumulate nitrogenase structural gene products"].
+NifA is a σ54-dependent transcriptional activator that is central to nitrogen fixation regulation. It activates transcription of most nif operons required for biological nitrogen fixation [PMID:2840552; quoted from the paper, not in our copy: mutant strains with deletions fail to accumulate nitrogenase structural gene products] (UniProt entry).
 
 ## Protein Structure and Domains
 
@@ -27,7 +27,7 @@ NifA is a σ54-dependent transcriptional activator that is central to nitrogen f
 ### Transcriptional Activation:
 - NifA drives open complex formation by σ54-RNA polymerase through ATP hydrolysis
 - The AAA+ domain catalyzes isomerization of closed promoter complexes to transcriptionally competent open complexes
-- Interacts directly with sigma-54 (RpoN) [UniProt "Interacts with sigma-54"]
+- Interacts directly with sigma-54 (RpoN) [source: file:AZOVI/nifA/nifA-uniprot.txt "Interacts with sigma-54"] (UniProt)
 
 ### Environmental Regulation:
 NifA activity is regulated by multiple environmental signals:

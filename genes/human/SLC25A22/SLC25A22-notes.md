@@ -7,29 +7,23 @@ UniProt: Q9H936 (GHC1_HUMAN). HGNC:19954. Gene = SLC25A22, synonym GC1.
 SLC25A22 is a member of the mitochondrial carrier family (SLC25 / TC 2.A.29). It is a
 multi-pass integral protein of the **mitochondrial inner membrane** with the canonical
 tripartite mitochondrial-carrier architecture (three Solcar repeats, six transmembrane
-helices) [file:human/SLC25A22/SLC25A22-uniprot.txt "Belongs to the mitochondrial carrier
-(TC 2.A.29) family"; six `TRANSMEM` features; three `REPEAT ... Solcar` features].
+helices) [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"] (six `TRANSMEM` features; three `REPEAT ... Solcar` features).
 
 Its function is a **glutamate/H+ symporter**: it imports L-glutamate from the cytosol into
 the matrix together with a proton (electroneutral H+/glutamate symport, i.e. glutamate
 co-transported with H+ or exchanged for OH-).
 
-- UniProt FUNCTION: [file:human/SLC25A22/SLC25A22-uniprot.txt "Mitochondrial glutamate/H(+)
-  symporter. Responsible for the"] and [file:human/SLC25A22/SLC25A22-uniprot.txt "transport
-  of glutamate from the cytosol into the mitochondrial matrix"].
-- UniProt names: [file:human/SLC25A22/SLC25A22-uniprot.txt "AltName: Full=Glutamate/H(+)
-  symporter 1;"].
-- UniProt CATALYTIC ACTIVITY (Rhea RHEA:70955): [file:human/SLC25A22/SLC25A22-uniprot.txt
-  "Reaction=L-glutamate(in) + H(+)(in) = L-glutamate(out) + H(+)(out);"]. This is a
+- UniProt FUNCTION: [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Mitochondrial glutamate/H(+) symporter. Responsible for the"] and [source: file:human/SLC25A22/SLC25A22-uniprot.txt "transport of glutamate from the cytosol into the mitochondrial matrix"].
+- UniProt names: [source: file:human/SLC25A22/SLC25A22-uniprot.txt "AltName: Full=Glutamate/H(+) symporter 1;"].
+- UniProt CATALYTIC ACTIVITY (Rhea RHEA:70955): [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Reaction=L-glutamate(in) + H(+)(in) = L-glutamate(out) + H(+)(out);"]. This is a
   transport reaction, not an enzymatic/bond-forming reaction — the protein is a transporter,
   not a catalytic enzyme.
 
 Primary experimental characterization: Fiermonte et al. 2002 (PMID:11897791). The two human
 glutamate carrier isoforms (GC1 = SLC25A22, GC2 = SLC25A18) were bacterially expressed,
 reconstituted into liposomes, and shown to be **glutamate/H+ symporters**
-[PMID:11897791 "Glutamate is co-transported with H(+) (or exchanged for OH(-))"] and
-[PMID:11897791 "the two proteins are isoforms of the glutamate/H(+) symporter described in
-the past in whole mitochondria"]. KM ~4.85 mM for glutamate [source: file:human/SLC25A22/SLC25A22-uniprot.txt "KM=4.85 mM for glutamate"]. This is the source of the IDA MF/BP/CC annotations
+[source: PMID:11897791 "Glutamate is co-transported with H(+) (or exchanged for OH(-))"] and
+[source: PMID:11897791 "the two proteins are isoforms of the glutamate/H(+) symporter described in the past in whole mitochondria"]. KM ~4.85 mM for glutamate [source: file:human/SLC25A22/SLC25A22-uniprot.txt "KM=4.85 mM for glutamate"]. This is the source of the IDA MF/BP/CC annotations
 (GO:0005313 L-glutamate transmembrane transporter activity; GO:0005280 amino acid:proton
 symporter activity; GO:0015813 L-glutamate transmembrane transport; GO:0005743
 mitochondrial inner membrane).
@@ -53,16 +47,14 @@ carriers SLC25A12/SLC25A13, not to the glutamate carriers).
 
 GC1 participates in the malate-aspartate shuttle indirectly by carrying the glutamate/H+
 import leg. Reactome's MAS description makes this the glutamate coimport step
-[R-HSA-9856872 "aspartate (L-Asp) gets exported and transaminated to glutamate (L-Glu),
-which subsequently gets coimported with a proton and transaminated back"]. Kept as a
+[source: Reactome:R-HSA-9856872 "aspartate (L-Asp) gets exported and transaminated to glutamate (L-Glu), which subsequently gets coimported with a proton and transaminated back"]. Kept as a
 non-core downstream/pathway process (the core molecular activity is glutamate/H+ symport).
 
 ## Neurotransmitter transport
 
 GO:0006836 (neurotransmitter transport, TAS Reactome:R-HSA-442660) is an over-annotation.
 The Reactome node R-HSA-442660 is about the SLC6 family plasma-membrane neurotransmitter
-transporters [R-HSA-442660 "The SLC6 gene family encodes proteins that mediate
-neurotransmitter uptake thus terminating a synaptic signal"], a different process from
+transporters [source: Reactome:R-HSA-442660 "The SLC6 gene family encodes proteins that mediate neurotransmitter uptake thus terminating a synaptic signal"], a different process from
 SLC25A22's mitochondrial inner-membrane glutamate/H+ symport. GC1 handles glutamate as a
 mitochondrial metabolite, not as a synaptic neurotransmitter being cleared from the cleft.
 
@@ -77,8 +69,7 @@ mitochondrial metabolite, not as a synaptic neurotransmitter being cleared from 
 
 ## Localization
 
-Mitochondrion inner membrane [file:human/SLC25A22/SLC25A22-uniprot.txt "SUBCELLULAR
-LOCATION: Mitochondrion inner membrane"], multi-pass. Supported by IDA (PMID:11897791),
+Mitochondrion inner membrane [source: file:human/SLC25A22/SLC25A22-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"], multi-pass. Supported by IDA (PMID:11897791),
 ISS, IEA, Reactome TAS, and HTP mitochondrial-proteome mass-spec (PMID:34800366, HTP =>
 mitochondrion). GO:0005743 (mitochondrial inner membrane) is the specific, core location;
 GO:0005739 (mitochondrion) is the less-specific HTP location.
@@ -88,10 +79,8 @@ GO:0005739 (mitochondrion) is the less-specific HTP location.
 - Expressed at high levels in brain, liver, pancreas [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Expressed at high levels in brain, liver, and pancreas"].
 - Disease: Developmental and epileptic encephalopathy 3 (DEE3 / EIEE3; MIM:609304), autosomal
   recessive, a severe early-onset neonatal epilepsy (migrating partial seizures of infancy /
-  neonatal myoclonic epilepsy) [file:human/SLC25A22/SLC25A22-uniprot.txt "Developmental and
-  epileptic encephalopathy 3 (DEE3)"]. The DEE3 variant Pro206Leu disrupts L-glutamate
-  transport [file:human/SLC25A22/SLC25A22-uniprot.txt "P -> L (in DEE3; disrupts L-glutamate
-  transporter"], establishing loss of glutamate/H+ transport as the disease mechanism
+  neonatal myoclonic epilepsy) [source: file:human/SLC25A22/SLC25A22-uniprot.txt "Developmental and epileptic encephalopathy 3 (DEE3)"]. The DEE3 variant Pro206Leu disrupts L-glutamate
+  transport [source: file:human/SLC25A22/SLC25A22-uniprot.txt "P -> L (in DEE3; disrupts L-glutamate transporter"], establishing loss of glutamate/H+ transport as the disease mechanism
   (Molinari et al. 2005, PMID:15592994; UniProt reference [8]). PMID:15592994 is not in the
   local publications cache, so it is cited from the UniProt record rather than quoted.
 

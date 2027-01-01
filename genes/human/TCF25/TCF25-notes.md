@@ -12,7 +12,7 @@ stalled nascent chains.
 - UniProt FUNCTION: "Component of the ribosome quality control complex (RQC) ... In the RQC
   complex, required to promote formation of 'Lys-48'-linked polyubiquitin chains during
   ubiquitination of incompletely synthesized proteins by LTN1 (PubMed:30244831)."
-- [PMID:30244831 "We also found that TCF25, a poorly characterized RQC component, ensures preferential formation of the K48-ubiquitin linkage."]
+- [source: PMID:30244831 "We also found that TCF25, a poorly characterized RQC component, ensures preferential formation of the K48-ubiquitin linkage."]
 - UniProt SUBUNIT: "Component of the ribosome quality control complex (RQC), composed of the
   E3 ubiquitin ligase LTN1, TCF25 and NEMF associated with the 60S ribosomal subunit
   (PubMed:30244831)."

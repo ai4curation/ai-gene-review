@@ -20,18 +20,18 @@ PTHR16105:SF2, RNA-BINDING PROTEIN 41) of the donkey RBM41 entry. ProtNLM2 outpu
 
 ### Experimental findings for human RBM41 (PMID:38499487, full text)
 - RRM (267-413 construct) binds U12 and U6atac 3' stem-loop hairpins by EMSA, Kd ~2.1 and ~3.8 uM
-  [PMID:38499487 "Thus, both RBM41 and U11/U12-65K C-terminal RRMs show dual snRNA binding specificity in vitro with only slight differences in RNA affinity"].
+  [source: PMID:38499487 "Thus, both RBM41 and U11/U12-65K C-terminal RRMs show dual snRNA binding specificity in vitro with only slight differences in RNA affinity"].
 - RIP: tagged and endogenous RBM41 bring down U12, U4atac, U6atac but not U11 snRNA; RRM point
   mutants Q352A/F354A abolish this
-  [PMID:38499487 "V5-RBM41 co-immunoprecipitated the U12 snRNA, U4atac and U6atac snRNAs, but not the U11 snRNA"].
+  [source: PMID:38499487 "V5-RBM41 co-immunoprecipitated the U12 snRNA, U4atac and U6atac snRNAs, but not the U11 snRNA"].
 - Glycerol gradient: RBM41 peaks with the U12 mono-snRNP, 65K with the di-snRNP
-  [PMID:38499487 "RBM41 peak co-migrated with the U12 mono-snRNP"].
+  [source: PMID:38499487 "RBM41 peak co-migrated with the U12 mono-snRNP"].
 - BioID/co-IP: DHX8 association needs the RBM41 N-terminal region; ZCRB1 and coilin associations
   need RNA binding.
 - Associates with excised U12-type intron lariats
-  [PMID:38499487 "In contrast, RBM41 preferentially co-immunoprecipitated U12-type but not U2-type intron lariats"].
+  [source: PMID:38499487 "In contrast, RBM41 preferentially co-immunoprecipitated U12-type but not U2-type intron lariats"].
 - Endogenous RBM41 in Cajal bodies
-  [PMID:38499487 "Consistently, we found that endogenous RBM41 localizes to Cajal bodies, as shown by colocalization with coilin-GFP in HEK293 cells"].
+  [source: PMID:38499487 "Consistently, we found that endogenous RBM41 localizes to Cajal bodies, as shown by colocalization with coilin-GFP in HEK293 cells"].
 - CRISPR KO HEK293: viable, weak but significant U12-type 3'ss changes.
 
 ### Decisions

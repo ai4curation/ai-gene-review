@@ -7,10 +7,10 @@
 - Alignment: APP-bioinformatics/RESULTS.md.
 
 ## Biology (human ortholog)
-- Full-length APP: [file:human/APP/APP-uniprot.txt "Functions as a cell surface receptor and performs"] functions on neurons relevant to neurite growth, neuronal adhesion and axonogenesis; trans-dimerization promotes synaptogenesis (PubMed:25122912).
-- KPI-containing isoforms (APP751/770) inhibit serine proteases [file:human/APP/APP-uniprot.txt "isoforms that contain the BPTI domain possess protease inhibitor"].
-- Binds heparin and collagen to regulate neurite outgrowth [file:human/APP/APP-uniprot.txt "extracellular matrix such as heparin and collagen I and IV."].
-- Amyloid-beta peptides chelate/reduce Cu, Zn, Fe [file:human/APP/APP-uniprot.txt "Amyloid-beta peptides are lipophilic metal chelators with"]; Abeta42 can activate phagocytes and elicit inflammatory responses.
+- Full-length APP: [source: file:human/APP/APP-uniprot.txt "Functions as a cell surface receptor and performs"] functions on neurons relevant to neurite growth, neuronal adhesion and axonogenesis; trans-dimerization promotes synaptogenesis (PubMed:25122912).
+- KPI-containing isoforms (APP751/770) inhibit serine proteases [source: file:human/APP/APP-uniprot.txt "isoforms that contain the BPTI domain possess protease inhibitor"].
+- Binds heparin and collagen to regulate neurite outgrowth [source: file:human/APP/APP-uniprot.txt "extracellular matrix such as heparin and collagen I and IV."].
+- Amyloid-beta peptides chelate/reduce Cu, Zn, Fe [source: file:human/APP/APP-uniprot.txt "Amyloid-beta peptides are lipophilic metal chelators with"]; Abeta42 can activate phagocytes and elicit inflammatory responses.
 - Trafficking: ER -> Golgi -> plasma membrane, rapid clathrin-mediated internalization to endosomes; secretory transport vesicles; soluble ectodomain released after alpha-secretase cleavage; AICD/gamma-CTF in cytoplasm and nucleus.
 - Cytoplasmic YENPTY motif binds PTB/PID domains (APBB/FE65, APBA/X11, DAB1, NUMB, SHC1).
 
@@ -29,8 +29,8 @@
 ProtNLM2 output was not opened or used. Deep research: `just deep-research EQUAS APP --provider falcon` failed ("Exception: Failed to authenticate" from the Edison client), so no deep-research file exists; this re-review uses the cached donor publications, the human UniProt record and the PANTHER family review.
 
 ### Identity
-- A0A9L0JJJ9 is a full-length product, not a fragment: 770 aa, aligns end to end with human APP770 (P05067) at 97.9% identity with no gaps [file:EQUAS/APP/APP-bioinformatics/RESULTS.md "aligned pairs 770; identical 754; identity over aligned pairs 97.92%"]. It is the KPI-containing APP770 splice form; Kunitz, E2, amyloid-beta 1-42, TM and intracellular regions are identical to human.
-- PANTHER: the donkey UniProt record does list a family, PTHR23103:SF7 AMYLOID-BETA PRECURSOR PROTEIN [file:EQUAS/APP/APP-uniprot.txt "PTHR23103:SF7; AMYLOID-BETA PRECURSOR PROTEIN"], the same subfamily as human, mouse and rat APP. The family review (interpro/panther/PTHR23103/PTHR23103-review.yaml) defines SF7 as the vertebrate APP orthologs under Euteleostomi node PTN002749606, the only subfamily with the amyloid-beta region. No disagreement about placement.
+- A0A9L0JJJ9 is a full-length product, not a fragment: 770 aa, aligns end to end with human APP770 (P05067) at 97.9% identity with no gaps [source: file:EQUAS/APP/APP-bioinformatics/RESULTS.md "aligned pairs 770; identical 754; identity over aligned pairs 97.92%"]. It is the KPI-containing APP770 splice form; Kunitz, E2, amyloid-beta 1-42, TM and intracellular regions are identical to human.
+- PANTHER: the donkey UniProt record does list a family, PTHR23103:SF7 AMYLOID-BETA PRECURSOR PROTEIN [source: file:EQUAS/APP/APP-uniprot.txt "PTHR23103:SF7; AMYLOID-BETA PRECURSOR PROTEIN"], the same subfamily as human, mouse and rat APP. The family review (interpro/panther/PTHR23103/PTHR23103-review.yaml) defines SF7 as the vertebrate APP orthologs under Euteleostomi node PTN002749606, the only subfamily with the amyloid-beta region. No disagreement about placement.
 
 ### Evolutionary grounding
 - PAINT places plasma membrane, cell surface, Golgi, early endosome, membrane raft, signaling receptor binding and signaling receptor activator activity at the APP node PTN002749606 (SF7), so these reach donkey APP by descent. Axonogenesis and CNS development sit at the Bilateria node PTN000559854 (supported by fly APPL). The amyloid-beta-dependent terms are subfamily-only by construction, and donkey Abeta is human-type.
@@ -38,10 +38,10 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research EQUAS
 
 ### Main finding: donor annotations are mostly Alzheimer-model phenotypes
 Reading the cached donor abstracts shows that most human process annotations come from studies in which overexpressed mutant APP, or applied amyloid-beta, acts through a receptor whose knockout modifies the outcome (RAGE PMID:15457210/22406537, TLR2 PMID:22198949, PrP PMID:20445063, FcgRIIb PMID:23921129, alpha7 nAChR PMID:20974225). Where amyloid-beta acts as a receptor ligand (cytokine production, glial activation, kinase cascades, calcium signalling) I kept the rows as non-core. Where the row asserts participation in something the donor study shows amyloid-beta damaging, or an organism-level phenotype, I changed them to MARK_AS_OVER_ANNOTATED:
-- learning or memory, learning: deficits of AD transgenic mice [PMID:11140684 "Mice that overexpress the human mutant amyloid precursor protein (hAPP) show learning deficits"].
-- neuron projection maintenance (was ACCEPT): the transgene causes axonal degeneration that PrP deletion rescues [PMID:20445063 "deletion of PrP(C) expression rescues 5-HT axonal degeneration, loss of synaptic markers, and early death in APPswe/PSen1DeltaE9 transgenic mice"].
-- positive regulation of long-term synaptic potentiation: the transgene blocks agonist-enhanced LTP [PMID:20974225 "in the Tg mice the application of SSR180711 did not result in an increase in LTP beyond control levels"].
-- positive regulation of glycolysis: metabolic phenotype of APP/PS1 microglia [PMID:29061364 "revealed genotype-related increases in glycolysis, accompanied by increased PFKFB3"].
+- learning or memory, learning: deficits of AD transgenic mice [source: PMID:11140684 "Mice that overexpress the human mutant amyloid precursor protein (hAPP) show learning deficits"].
+- neuron projection maintenance (was ACCEPT): the transgene causes axonal degeneration that PrP deletion rescues [source: PMID:20445063 "deletion of PrP(C) expression rescues 5-HT axonal degeneration, loss of synaptic markers, and early death in APPswe/PSen1DeltaE9 transgenic mice"].
+- positive regulation of long-term synaptic potentiation: the transgene blocks agonist-enhanced LTP [source: PMID:20974225 "in the Tg mice the application of SSR180711 did not result in an increase in LTP beyond control levels"].
+- positive regulation of glycolysis: metabolic phenotype of APP/PS1 microglia [source: PMID:29061364 "revealed genotype-related increases in glycolysis, accompanied by increased PFKFB3"].
 - microglia development: the donor measures activation, not development (TLR2 study PMID:22198949).
 - positive regulation of T cell migration: the donor (PMID:19660551) is about Abeta assembly forms in J20 mice.
 - negative regulation of cell population proliferation: the donor (PMID:22944668) is about antimicrobial amyloid peptides; abstract-only, so I did not assert a mis-attribution.
@@ -62,8 +62,7 @@ state this term, for this gene product, at this specificity?
 
 **Wrong-gene donor (GO:0008285).** The only donor is a human IDA assigned by UniProt
 (P05067, PMID:22944668, 2017-04-25). That paper is about the antimicrobial activity of human islet amyloid
-polypeptide (IAPP, amylin) ["Human islet amyloid polypeptide (hIAPP) shows an antimicrobial activity
-towards two types of clinically relevant bacteria."]. Its cached abstract never mentions APP or
+polypeptide (IAPP, amylin) [source: PMID:22944668 "Human islet amyloid polypeptide (hIAPP) shows an antimicrobial activity towards two types of clinically relevant bacteria."]. Its cached abstract never mentions APP or
 amyloid-beta and contains no proliferation assay. The row is now UNDECIDED, with a PROBABLE
 `WRONG_GENE_PRODUCT` source defect on the upstream UniProt row (requested change CHECK; candidate correct
 product IAPP, UniProtKB:P10997, verified by UniProt REST). `genes/human/APP` still ACCEPTs this IDA; that

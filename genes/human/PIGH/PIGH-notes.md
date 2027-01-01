@@ -19,22 +19,22 @@ GPI-anchor biosynthesis**: transfer of GlcNAc from UDP-GlcNAc onto phosphatidyli
 - The **catalytic subunit is PIGA** (homologous to a bacterial GlcNAc transferase); PIGH
   is one of the required accessory subunits.
 - The complex comprises at least PIGA, PIGC, PIGH, PIGP, PIGQ (GPI1), PIGY and DPM2.
-  [PMID:16162815 "consisting of at least six proteins ... requires another component, termed PIG-Y"]
-  [UniProt SUBUNIT: "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2"]
+  [source: PMID:16162815 "consisting of at least six proteins ... requires another component, termed PIG-Y"]
+  [source: file:human/PIGH/PIGH-uniprot.txt "composed at least by PIGA, PIGC, PIGH, PIGP, PIGQ, PIGY and DPM2"] (UniProt SUBUNIT)
 
 ### Provenance of key claims
 
 - **First step / GlcNAc transfer / complex**:
-  [PMID:8900170 "The first step is the transfer of N-acetylglucosamine (GlcNAc) to PI from UDP-GlcNAc to generate GlcNAc-PI"]
-  [PMID:8900170 "PIG-A and PIG-H are subunits of the GPI GlcNAc transferase that transfers GlcNAc to PI on the cytoplasmic side of the ER"]
-  [PMID:9463366 "The protein complex had GPI-GlcNAc transferase (GPI-GnT) activity in vitro"]
+  [source: PMID:8900170 "The first step is the transfer of N-acetylglucosamine (GlcNAc) to PI from UDP-GlcNAc to generate GlcNAc-PI"]
+  [source: PMID:8900170 "PIG-A and PIG-H are subunits of the GPI GlcNAc transferase that transfers GlcNAc to PI on the cytoplasmic side of the ER"]
+  [source: PMID:9463366 "The protein complex had GPI-GlcNAc transferase (GPI-GnT) activity in vitro"]
 - **PIG-H is ER-associated, cytoplasmically oriented; forms complex with PIG-A**:
-  [PMID:8900170 "PIG-H is a cytoplasmically oriented, ER-associated protein; and 3) that they form a protein complex"]
+  [source: PMID:8900170 "PIG-H is a cytoplasmically oriented, ER-associated protein; and 3) that they form a protein complex"]
   (UniProt models the mature protein as a multi-pass ER membrane protein; GOA carries
   ER membrane EXP/IDA. I defer to GOA/UniProt for the ER-membrane CC.)
 - **Interactions**: PIGH interacts with PIGA (P37287) and PIGQ (Q9BRB3) within the complex.
-  [UniProt INTERACTION: "Q14442; P37287: PIGA" and "Q14442; Q9BRB3: PIGQ"]
-- **PIG-P / DPM2 components**: [PMID:10944123 "GPI-GnT requires another component, termed PIG-P, and that DPM2 ... also regulates GPI-GnT"]
+  [source: file:human/PIGH/PIGH-uniprot.txt "Q14442; P37287: PIGA"] (UniProt INTERACTION) [source: file:human/PIGH/PIGH-uniprot.txt "Q14442; Q9BRB3: PIGQ"]
+- **PIG-P / DPM2 components**: [source: PMID:10944123 "GPI-GnT requires another component, termed PIG-P, and that DPM2 ... also regulates GPI-GnT"]
 
 ### Molecular function
 

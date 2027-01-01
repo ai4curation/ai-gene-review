@@ -9,11 +9,9 @@
 
 ## Key evidence
 
-- [PMID:10322033 "A B. subtilis ytvP mutant was auxotrophic for histidine."]
-- [PMID:10322033 "HolPase activity could not be detected in crude extracts of the ytvP mutant, while
-  purified glutathione S-transferase-YtvP fusion protein exhibited strong HolPase activity."]
-- [PMID:10322033 "HisJ constitutes a family of related enzymes that are not homologous to the HolPases
-  of Escherichia coli, Salmonella typhimurium, and Haemophilus influenzae."]
+- [source: PMID:10322033 "A B. subtilis ytvP mutant was auxotrophic for histidine."]
+- [source: PMID:10322033 "HolPase activity could not be detected in crude extracts of the ytvP mutant, while purified glutathione S-transferase-YtvP fusion protein exhibited strong HolPase activity."]
+- [source: PMID:10322033 "HisJ constitutes a family of related enzymes that are not homologous to the HolPases of Escherichia coli, Salmonella typhimurium, and Haemophilus influenzae."]
 - UniProt O34411: "Belongs to the PHP hydrolase family. HisK subfamily."; NCBIfam TIGR01856 hisJ_fam;
   InterPro IPR010140 Histidinol_P_phosphatase_HisJ; PANTHER PTHR21039:SF0 HISTIDINOL-PHOSPHATASE.
 - PAINT node PTN000471366 (PTHR21039) carries GO:0004401 and GO:0000105, seeded by S. cerevisiae HIS2.

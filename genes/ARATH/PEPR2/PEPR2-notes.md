@@ -24,7 +24,7 @@ PEPR2 is a 1088-residue plasma-membrane leucine-rich-repeat receptor kinase (LRR
 signal peptide, a 26-LRR ectodomain (extracellular region 27-739, 18 predicted N-glycosylation
 sites), a single transmembrane helix (740-760) and a cytoplasmic Ser/Thr kinase domain (794-1080,
 catalytic Asp921 as proton acceptor, ATP-binding 800-808 and 822)
-[file:ARATH/PEPR2/PEPR2-uniprot.txt, "TRANSMEM        740..760"]. UniProt records EC 2.7.11.1 with
+[source: file:ARATH/PEPR2/PEPR2-uniprot.txt "TRANSMEM 740..760"]. UniProt records EC 2.7.11.1 with
 both the Ser and Thr Rhea reactions and "Single-pass type I membrane protein". PANTHER places it in
 PTHR48053, the same family as PEPR1.
 

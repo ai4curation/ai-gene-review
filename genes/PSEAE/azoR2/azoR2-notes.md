@@ -11,11 +11,11 @@ three P. aeruginosa azoreductases. The PubMed MCP search returned API errors.
 ### Literature
 
 - Purified paAzoR2 reduces quinones with NADH as donor
-  [PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."]
+  [source: PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."]
   and has broad quinone specificity
-  [PMID:24915188 "paAzoR2 reduces both benzoquinones and naphthoquinones efficiently"].
+  [source: PMID:24915188 "paAzoR2 reduces both benzoquinones and naphthoquinones efficiently"].
 - Distinct azo substrate profile among the three paralogs
-  [PMID:20417637 "The pure recombinant proteins each have a distinct substrate specificity profile against a range of azo substrates."].
+  [source: PMID:20417637 "The pure recombinant proteins each have a distinct substrate specificity profile against a range of azo substrates."].
 - No structure of paAzoR2 itself; FMN binding rests on HAMAP MF_01216 and the
   homology model in PMID:20417637. No mutant phenotype reported.
 - Unlike azoR1 and azoR3, azoR2 carries no GO:0006979 IBA from PTN000811013, so it

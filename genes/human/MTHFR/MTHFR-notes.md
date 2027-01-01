@@ -16,12 +16,7 @@ methylenetetrahydrofolate reductase. It catalyses the physiologically
 irreversible reduction of 5,10-methylene-THF (CH2-THF) to 5-methyl-THF (CH3-THF),
 the committed step channelling folate one-carbon units into the methionine cycle.
 CH3-THF is the methyl donor used by methionine synthase (MTR) to remethylate
-homocysteine to methionine. [PMID:29891918 "MTHFR catalyzes the physiologically
-irreversible reduction of 5,10-methylene-tetrahydrofolate (CH2-THF) to
-5-methyl-tetrahydrofolate (CH3-THF), a reaction requiring FAD as a cofactor and
-NADPH as an electron donor. Since the product CH3-THF is exclusively used by
-methionine synthase ... MTHFR commits THF-bound one-carbon units to the methionine
-cycle."]
+homocysteine to methionine. [source: PMID:29891918 "MTHFR catalyzes the physiologically irreversible reduction of 5,10-methylene-tetrahydrofolate (CH2-THF) to 5-methyl-tetrahydrofolate (CH3-THF), a reaction requiring FAD as a cofactor and NADPH as an electron donor. Since the product CH3-THF is exclusively used by methionine synthase ... MTHFR commits THF-bound one-carbon units to the methionine cycle."]
 
 - Homodimer; asymmetric dimerization juxtaposes N-terminal Ser-rich
   phosphoregion with C-terminal eukaryote-only SAM-binding domain. Allosterically

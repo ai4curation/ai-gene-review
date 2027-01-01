@@ -16,9 +16,7 @@
   PMID:28388411]. MlaF is peripheral on the cytoplasmic face of the IM: MlaFB is "the
   cytoplasmic portion of the larger MlaFEDB ABC transporter complex" [PMID:32602838].
 - Each MlaF binds one MlaB (STAS domain) on the helical subdomain of the NBD, ~30 A from
-  the ATP site [PMID:32602838 "The MlaB binding site on MlaF is centered on the helical
-  subdomain of the core NBD in MlaF, distant from the MlaF2 dimer interface and the ATP
-  binding sites"].
+  the ATP site [source: PMID:32602838 "The MlaB binding site on MlaF is centered on the helical subdomain of the core NBD in MlaF, distant from the MlaF2 dimer interface and the ATP binding sites"].
 - A unique C-terminal extension (CTE) of MlaF reaches over to the neighbouring MlaFB
   module ("handshake") and is required for function; forced dimerization largely rescues
   the CTE deletion [PMID:32602838].

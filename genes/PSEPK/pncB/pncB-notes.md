@@ -20,5 +20,4 @@
   nicotinate entry. The exact 53.7% identity and His224 residue mapping are
   also excluded from curated evidence because no alignment artifact was
   retained. Those extensions were not added to the review
-  [file:PSEPK/pncB/pncB-deep-research-openscientist.md,
-  "No direct assay of the P. putida KT2440 enzyme."].
+  [source: file:PSEPK/pncB/pncB-deep-research-openscientist.md "No direct assay of the P. putida KT2440 enzyme."].

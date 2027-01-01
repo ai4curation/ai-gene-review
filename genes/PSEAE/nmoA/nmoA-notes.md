@@ -11,8 +11,7 @@ monooxygenase", EC 1.13.12.- with `ECO:0000269|PubMed:25002579`. PDB 4Q4K
 
 - Purified, kinetically characterised enzyme. PA4202 was cloned, expressed and
   purified, and is active on propionate 3-nitronate (P3N) and other alkyl
-  nitronates but not on nitroalkanes [PMID:25002579 "The enzyme is active on
-  P3N and other alkyl nitronates, but cannot oxidize nitroalkanes."]. P3N is
+  nitronates but not on nitroalkanes [source: PMID:25002579 "The enzyme is active on P3N and other alkyl nitronates, but cannot oxidize nitroalkanes."]. P3N is
   the best substrate (kcat app 1300 s-1, Km app 110 uM); UniProt also records
   Km 5 mM for ethylnitronate and 6 mM for propyl-1-nitronate.
 - Cofactor and fold. "Absorption spectroscopy, mass spectrometry, and x-ray
@@ -25,9 +24,7 @@ monooxygenase", EC 1.13.12.- with `ECO:0000269|PubMed:25002579`. PDB 4Q4K
   *Cyberlindnera saturnus* define class I NMO (bacterial, fungal, two animal);
   *Neurospora crassa* NMO lacks them and defines class II [PMID:25002579].
 - In vivo role. A chromosomal deletion is less tolerant of 3-NPA
-  [PMID:25384477 "Finally, deletion of the nmoA gene resulted in an increased
-  sensitivity of the cells to 3-nitropropionic acid (3-NPA), confirming the role
-  of the nitronate monooxygenase protein in the detoxification of nitronate."],
+  [source: PMID:25384477 "Finally, deletion of the nmoA gene resulted in an increased sensitivity of the cells to 3-nitropropionic acid (3-NPA), confirming the role of the nitronate monooxygenase protein in the detoxification of nitronate."],
   and "The Δ nmoA mutant was clearly less able to grow in the presence of high
   concentrations of P3N."; the mutant also fails to show the dose-dependent
   nitrite release seen in wild type and in the ΔnmoR mutant.
@@ -36,8 +33,7 @@ monooxygenase", EC 1.13.12.- with `ECO:0000269|PubMed:25002579`. PDB 4Q4K
   but ddlA has an internal promoter.
 - Pathway context. 3-NPA/P3N can serve pseudomonads as sole carbon, nitrogen and
   energy source, via P3N denitration to malonic semialdehyde and then acetyl-CoA
-  [PMID:20382807 "Stoichiometry of the reaction indicates that the enzyme is a
-  monooxygenase."]. That enzyme was purified from 3NPA-degrading isolates, not
+  [source: PMID:20382807 "Stoichiometry of the reaction indicates that the enzyme is a monooxygenase."]. That enzyme was purified from 3NPA-degrading isolates, not
   from PAO1, so for PAO1 the catabolic role is plausible but not shown.
 
 ## Relevance of other PAO1 NMO-family members

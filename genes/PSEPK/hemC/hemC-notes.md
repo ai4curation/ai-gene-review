@@ -7,8 +7,8 @@ assigned EC 2.5.1.61. UniProt supports tetrapolymerization of four
 porphobilinogen molecules to hydroxymethylbilane, a covalently bound
 dipyrromethane cofactor, monomeric state, and the protoporphyrin precursor
 pathway
-[file:PSEPK/hemC/hemC-uniprot.txt "Tetrapolymerization of the monopyrrole PBG into the"]
-[file:PSEPK/hemC/hemC-uniprot.txt "Binds 1 dipyrromethane group covalently"].
+[source: file:PSEPK/hemC/hemC-uniprot.txt "Tetrapolymerization of the monopyrrole PBG into the"]
+[source: file:PSEPK/hemC/hemC-uniprot.txt "Binds 1 dipyrromethane group covalently"].
 
 ## OpenScientist assessment
 

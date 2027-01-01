@@ -1,7 +1,7 @@
 # PA0845 / cerN (Q9I596) review notes
 
 Secreted neutral ceramidase (EC 3.5.1.23). Purified from culture supernatant and
-shown to hydrolyse ceramides reversibly [PMID:9603946 "Interestingly, the 70-kDa protein catalyzed a reversible reaction in which the N-acyl linkage of ceramide was either cleaved or synthesized."]. Gene cloned and expressed in E. coli [PMID:10593963 "Recombinant ceramidase was purified to homogeneity from the lysate of E. coli cells and confirmed to be identical to the Pseudomonas enzyme in its specificity and other enzymatic properties."]. In the lung it is part of the SphR regulon; a clean PA0845 deletion abolishes ceramide-induced sphA [PMID:24465209 "Ceramide fails to induce PA5325-lacZ in the absence of the neutral ceramidase"]; renamed cerN [PMID:24465209 "We propose that PA0845 be renamed cerN for ceramidase, neutral."].
+shown to hydrolyse ceramides reversibly [source: PMID:9603946 "Interestingly, the 70-kDa protein catalyzed a reversible reaction in which the N-acyl linkage of ceramide was either cleaved or synthesized."]. Gene cloned and expressed in E. coli [source: PMID:10593963 "Recombinant ceramidase was purified to homogeneity from the lysate of E. coli cells and confirmed to be identical to the Pseudomonas enzyme in its specificity and other enzymatic properties."]. In the lung it is part of the SphR regulon; a clean PA0845 deletion abolishes ceramide-induced sphA [source: PMID:24465209 "Ceramide fails to induce PA5325-lacZ in the absence of the neutral ceramidase"]; renamed cerN [source: PMID:24465209 "We propose that PA0845 be renamed cerN for ceramidase, neutral."].
 
 ## PseudoCAP IBA-seed assessment
 

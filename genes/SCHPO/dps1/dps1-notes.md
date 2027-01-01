@@ -9,19 +9,11 @@ The review rests on the UniProt record and the cached PomBase-cited literature.
 ## Literature
 
 - Cloning and disruption: the dps disruptant has no ubiquinone and no decaprenyl
-  diphosphate synthase activity [PMID:9133618 "This disruptant was not able to
-  synthesize ubiquinone and had no detectable decaprenyl diphosphate synthase activity,
-  indicating that the dps gene is unique and responsible for ubiquinone biosynthesis."]
-  It also shows antioxidant dependence [PMID:9133618 "The dps-deficient strain required
-  cysteine or glutathione for full growth on the minimal medium."]
-- Heterotetramer with Dlp1 [PMID:14519123 "Furthermore, the two proteins were shown to
-  form a heterotetrameric complex."] and both subunits are needed [PMID:14519123 "This
-  indicates that both dps1 and dlp1 are required for the S. pombe enzymatic activity."]
-- Mitochondrial localisation of Dps1-GFP [PMID:24911838 "The Dps1, Ppt1/Coq2, Coq3, Coq4,
-  Coq5, Coq6, Coq7, Coq8, and Coq9 GFP fusion proteins also localized to the mitochondria"]
-- Cross-species IPI with E. coli IspB [PMID:20051244 "IspB interacted with Dlp1 (or Dps1),
-  forming a high-molecular weight complex that stabilized IspB, leading to full
-  functionality."]
+  diphosphate synthase activity [source: PMID:9133618 "This disruptant was not able to synthesize ubiquinone and had no detectable decaprenyl diphosphate synthase activity, indicating that the dps gene is unique and responsible for ubiquinone biosynthesis."]
+  It also shows antioxidant dependence [source: PMID:9133618 "The dps-deficient strain required cysteine or glutathione for full growth on the minimal medium."]
+- Heterotetramer with Dlp1 [source: PMID:14519123 "Furthermore, the two proteins were shown to form a heterotetrameric complex."] and both subunits are needed [source: PMID:14519123 "This indicates that both dps1 and dlp1 are required for the S. pombe enzymatic activity."]
+- Mitochondrial localisation of Dps1-GFP [source: PMID:24911838 "The Dps1, Ppt1/Coq2, Coq3, Coq4, Coq5, Coq6, Coq7, Coq8, and Coq9 GFP fusion proteins also localized to the mitochondria"]
+- Cross-species IPI with E. coli IspB [source: PMID:20051244 "IspB interacted with Dlp1 (or Dps1), forming a high-molecular weight complex that stabilized IspB, leading to full functionality."]
 
 ## Audit decisions (2026-11)
 

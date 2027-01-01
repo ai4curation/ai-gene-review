@@ -28,66 +28,55 @@ from PubMed and the cached `publications/` entries. The provider finished afterw
 - LEPR (OB-R, LEP-R, CD295) was cloned from mouse choroid plexus by expression screening with a
   leptin-alkaline phosphatase fusion; it is a single-pass receptor of the class I cytokine receptor
   family, closest to gp130
-  [PMID:8548812 "OB-R is a single membrane-spanning receptor most related to the gp130
-  signal-transducing component of the IL-6 receptor"], and the gene maps to the mouse *db* locus.
+  [source: PMID:8548812 "OB-R is a single membrane-spanning receptor most related to the gp130 signal-transducing component of the IL-6 receptor"], and the gene maps to the mouse *db* locus.
 - Expression is not confined to choroid plexus
-  [PMID:8548812 "OB-R mRNA is expressed not only in choroid plexus, but also in several other
-  tissues, including hypothalamus"].
+  [source: PMID:8548812 "OB-R mRNA is expressed not only in choroid plexus, but also in several other tissues, including hypothalamus"].
 - Alternative splicing gives the long signalling isoform (LEPRb), short isoforms (OB-Ra etc.) and a
   soluble isoform E that antagonises ligand binding and endocytosis
-  [file:human/LEPR/LEPR-uniprot.txt "Antagonizes Isoform A and isoform B-mediated LEP"].
+  [source: file:human/LEPR/LEPR-uniprot.txt "Antagonizes Isoform A and isoform B-mediated LEP"].
 - The signalling-competent isoform is scarce relative to the inactive short isoforms, which is part
   of why the activation mechanism was contested
-  [PMID:36959263 "the signaling-competent isoform of LEP-R is only lowly abundant amid several
-  inactive short LEP-R isoforms"].
+  [source: PMID:36959263 "the signaling-competent isoform of LEP-R is only lowly abundant amid several inactive short LEP-R isoforms"].
 
 ## Ligand binding and receptor assembly
 
 - The leptin-binding domain (CRH2) structure was solved in complex with the blocking Fab 9F8
-  [PMID:22405007 "We have crystallized the Fab fragment of a leptin-blocking monoclonal antibody
-  (9F8), both in its uncomplexed state and bound to the leptin-binding domain (LBD) of human ObR"].
+  [source: PMID:22405007 "We have crystallized the Fab fragment of a leptin-blocking monoclonal antibody (9F8), both in its uncomplexed state and bound to the leptin-binding domain (LBD) of human ObR"].
 - Crystallography, cryo-EM and single-molecule imaging show leptin-induced higher-order assemblies
   rather than simple 2:2 dimers
-  [PMID:36959263 "Leptin induces type I cytokine receptor assemblies featuring 3:3 stoichiometry"],
+  [source: PMID:36959263 "Leptin induces type I cytokine receptor assemblies featuring 3:3 stoichiometry"],
   and obesity-linked mutations abolish the site III contact that drives them.
 
 ## Signalling
 
 - LEPRb signals through JAK2/STAT3 with additional MAPK/FOS arms
-  [file:human/LEPR/LEPR-uniprot.txt "the activation of different signaling pathways such as
-  JAK2/STAT3 and"], as expected for a class I cytokine receptor
+  [source: file:human/LEPR/LEPR-uniprot.txt "the activation of different signaling pathways such as JAK2/STAT3 and"], as expected for a class I cytokine receptor
   [source: PMID:18042720 "OB-R belongs to the class I cytokine receptor family, which typically uses the JAK/STAT signaling pathway"].
 - The STAT3 arm specifically carries the energy-balance and melanocortin outputs
-  [file:human/LEPR/LEPR-uniprot.txt "Control of energy homeostasis and melanocortin"], i.e. POMC
+  [source: file:human/LEPR/LEPR-uniprot.txt "Control of energy homeostasis and melanocortin"], i.e. POMC
   induction and AgRP repression — the step that places LEPR upstream of PCSK1/POMC/MC4R.
 - LEPROT/OB-RGRP negatively regulates surface receptor levels
-  [PMID:18042720 "We provide in vitro evidence that OB-RGRP controls OB-R function by negatively
-  regulating its cell surface expression"]; this is a function of LEPROT, not of LEPR, so the
+  [source: PMID:18042720 "We provide in vitro evidence that OB-RGRP controls OB-R function by negatively regulating its cell surface expression"]; this is a function of LEPROT, not of LEPR, so the
   corresponding `protein binding` row was removed rather than retermed.
 
 ## Human genetics
 
 - A homozygous splice mutation producing a receptor without transmembrane and intracellular domains
   caused morbid obesity with absent puberty and reduced GH/TSH secretion
-  [PMID:9537324 "results in a truncated leptin receptor lacking both the transmembrane and the
-  intracellular domains"].
+  [source: PMID:9537324 "results in a truncated leptin receptor lacking both the transmembrane and the intracellular domains"].
 - Systematic sequencing of 300 severely obese children found pathogenic LEPR mutations in 3%
-  [PMID:17229951 "All missense mutations resulted in impaired receptor signaling";
-  PMID:17229951 "Affected subjects were characterized by hyperphagia, severe obesity, alterations in
-  immune function, and delayed puberty due to hypogonadotropic hypogonadism"].
+  [source: PMID:17229951 "All missense mutations resulted in impaired receptor signaling"] [source: PMID:17229951 "Affected subjects were characterized by hyperphagia, severe obesity, alterations in immune function, and delayed puberty due to hypogonadotropic hypogonadism"].
 - POMC-neuron-restricted receptor deletion in mice gives mild obesity and altered hypothalamic
   neuropeptide expression, so POMC neurons carry part but not all of the signal
-  [PMID:15207242 "Mice lacking leptin signaling in POMC neurons are mildly obese, hyperleptinemic,
-  and have altered expression of hypothalamic neuropeptides"].
+  [source: PMID:15207242 "Mice lacking leptin signaling in POMC neurons are mildly obese, hyperleptinemic, and have altered expression of hypothalamic neuropeptides"].
 
 ## Annotations that needed downgrading
 
 - **Blood-brain barrier transport (GO:0150104, two NAS review citations).** Marked over-annotated.
   Direct testing in a human BBB model found leptin translocation unaffected by blocking the
-  leptin-receptor interface [PMID:27037668 "it was not inhibited by pre-treatment with 9F8"], and
+  leptin-receptor interface [source: PMID:27037668 "it was not inhibited by pre-treatment with 9F8"], and
   OB-Ra overexpression did not increase permeation whereas OB-Rb did
-  [PMID:20977476 "ObRb over-expression in C6 cells increased leptin permeation whereas ObRa
-  over-expression showed no effect"]. The widely repeated short-isoform-as-transporter claim is
+  [source: PMID:20977476 "ObRb over-expression in C6 cells increased leptin permeation whereas ObRa over-expression showed no effect"]. The widely repeated short-isoform-as-transporter claim is
   therefore not securely attributable to LEPR.
 - **`protein binding` rows.** Four were removed as uninformative (SNX6 trafficking, a high-throughput
   SH3 peptide array hit for GRB2, LEPROT, and downstream SRC/integrin association); three whose
@@ -100,8 +89,7 @@ from PubMed and the cached `publications/` entries. The provider finished afterw
   growth, glucose homeostasis, cold-induced thermogenesis, reproduction, inflammatory cytokine
   production, soluble/basolateral localisations) were kept as non-core: real, but downstream of or
   peripheral to the receptor's energy-balance role
-  [PMID:28270795 "this adipocyte-derived hormone also directs peripheral processes, including
-  immunity, reproduction, and bone metabolism"].
+  [source: PMID:28270795 "this adipocyte-derived hormone also directs peripheral processes, including immunity, reproduction, and bone metabolism"].
 - ARBA-generated `system development` and `animal gross anatomical part developmental process`, and
   the TAS `multicellular organism development`, were removed as uninformative; the developmental
   phenotypes of receptor deficiency are endocrine consequences.

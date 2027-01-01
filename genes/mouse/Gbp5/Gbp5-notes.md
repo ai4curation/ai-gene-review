@@ -9,12 +9,9 @@ than the GBP1-derived block on Gbp2.
 ## Two distinct functions
 
 1. **Cluster function (shared with Gbp2):** vacuole lysis -> coating cytosolic bacteria -> recruiting Irgb10 ->
-   bacteriolysis -> ligands for caspase-11 and AIM2. Gene-specific evidence: [PMID:30589883, "among the GBPs
-   contained in mouse chromosome 3, GBP5 is the most important for Brucella LPS to be recognized by caspase-11
-   triggering IL-1β secretion and LDH release"], plus the two Francisella/AIM2 papers naming GBP2 and GBP5
+   bacteriolysis -> ligands for caspase-11 and AIM2. Gene-specific evidence: [source: PMID:30589883 "among the GBPs contained in mouse chromosome 3, GBP5 is the most important for Brucella LPS to be recognized by caspase-11 triggering IL-1β secretion and LDH release"], plus the two Francisella/AIM2 papers naming GBP2 and GBP5
    non-redundantly [PMID:25774715, PMID:25774716] and [PMID:27693356] for Irgb10.
-2. **NLRP3 rheostat (unique in this family):** [PMID:22461501, "GBP5 promoted selective NLRP3 inflammasome responses
-   to pathogenic bacteria and soluble but not crystalline inflammasome priming agents"]; Gbp5-/- mice have
+2. **NLRP3 rheostat (unique in this family):** [source: PMID:22461501 "GBP5 promoted selective NLRP3 inflammasome responses to pathogenic bacteria and soluble but not crystalline inflammasome priming agents"]; Gbp5-/- mice have
    "pronounced caspase-1 and IL-1β/IL-18 cleavage defects in vitro and impaired host defense and Nlrp3-dependent
    inflammatory responses in vivo". UniProt adds the mechanism: interacts with NLRP3, probably as a tetramer, and
    promotes ASC polymerisation - which is why `GO:0051289` protein homotetramerization is ACCEPTed as more than a
@@ -22,9 +19,7 @@ than the GBP1-derived block on Gbp2.
 
 ## Nucleotide chemistry
 
-Unlike GBP1, this protein makes no GMP [PMID:20180847, "unlike hGBP1, hGBP5a/b and hGBP5ta do not bind GMP or
-produce any GMP during hydrolysis despite the fact the residues involved in GMP production from hGBP1 are conserved
-in hGBP5"], matching UniProt's "does not produce GMP". Stated in the GO:0003924 reason so that no GDP phosphatase row
+Unlike GBP1, this protein makes no GMP [source: PMID:20180847 "unlike hGBP1, hGBP5a/b and hGBP5ta do not bind GMP or produce any GMP during hydrolysis despite the fact the residues involved in GMP production from hGBP1 are conserved in hGBP5"], matching UniProt's "does not produce GMP". Stated in the GO:0003924 reason so that no GDP phosphatase row
 is added here (contrast Gbp2, where the transferred GDP phosphatase row is marked over-annotated).
 
 ## Source defect filed

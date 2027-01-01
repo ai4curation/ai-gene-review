@@ -21,5 +21,4 @@
   supports the two REMOVE decisions. Its residue alignment, oligomeric state,
   and essentiality discussion remain homology-based rather than KT2440
   measurements and were not used to add annotations
-  [file:PSEPK/nadE/nadE-deep-research-openscientist.md,
-  "no KT2440-specific kinetic study of PP_4869 was located"].
+  [source: file:PSEPK/nadE/nadE-deep-research-openscientist.md "no KT2440-specific kinetic study of PP_4869 was located"].

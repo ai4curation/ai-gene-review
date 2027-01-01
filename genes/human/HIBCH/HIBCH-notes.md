@@ -13,16 +13,16 @@ prevent accumulation of the upstream reactive intermediate **methacrylyl-CoA**.
 
 - Catalytic activity and function (UniProt): "Hydrolyzes 3-hydroxyisobutyryl-CoA
   (HIBYL-CoA), a saline catabolite. Has high activity toward isobutyryl-CoA."
-  [file:human/HIBCH/HIBCH-uniprot.txt "Hydrolyzes 3-hydroxyisobutyryl-CoA (HIBYL-CoA), a saline"]
+  [source: file:human/HIBCH/HIBCH-uniprot.txt "Hydrolyzes 3-hydroxyisobutyryl-CoA (HIBYL-CoA), a saline"]
 - Reaction (UniProt CATALYTIC ACTIVITY): 3-hydroxy-2-methylpropanoyl-CoA + H2O =
   3-hydroxy-2-methylpropanoate + CoA + H(+); EC=3.1.2.4; Rhea:RHEA:20888.
-  [file:human/HIBCH/HIBCH-uniprot.txt "EC=3.1.2.4;"]
+  [source: file:human/HIBCH/HIBCH-uniprot.txt "EC=3.1.2.4;"]
 - Pathway (UniProt): "Amino-acid degradation; L-valine degradation."
-  [file:human/HIBCH/HIBCH-uniprot.txt "Amino-acid degradation; L-valine degradation."]
+  [source: file:human/HIBCH/HIBCH-uniprot.txt "Amino-acid degradation; L-valine degradation."]
 - Family (UniProt SIMILARITY): "Belongs to the enoyl-CoA hydratase/isomerase family."
-  [file:human/HIBCH/HIBCH-uniprot.txt "Belongs to the enoyl-CoA hydratase/isomerase family."]
+  [source: file:human/HIBCH/HIBCH-uniprot.txt "Belongs to the enoyl-CoA hydratase/isomerase family."]
 - Subcellular location (UniProt): Mitochondrion (ECO:0000250). N-terminal transit
-  peptide 1..32; mature chain 33..386. [file:human/HIBCH/HIBCH-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"]
+  peptide 1..32; mature chain 33..386. [source: file:human/HIBCH/HIBCH-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"]
 
 ## Primary biochemistry
 
@@ -41,7 +41,7 @@ prevent accumulation of the upstream reactive intermediate **methacrylyl-CoA**.
 
 - HIBCH deficiency (HIBCHD, MIM 250620): autosomal recessive inborn error of valine
   metabolism; delayed psychomotor development, neurodegeneration, increased lactic acid,
-  basal ganglia lesions (Leigh-like). [file:human/HIBCH/HIBCH-uniprot.txt "An autosomal recessive inborn error of valine metabolism."]
+  basal ganglia lesions (Leigh-like). [source: file:human/HIBCH/HIBCH-uniprot.txt "An autosomal recessive inborn error of valine metabolism."]
   First described by Loupatty et al. 2007 (PMID:17160907; Y122C variant) — not in local cache.
 - Reactome R-HSA-9916727 "HIBCH mutants don't synthesize beta-hydroxyisobutyrate": lists
   pathogenic variants (Y122C, C163F, G317F, K377*, G345S) with decreased protein/activity in

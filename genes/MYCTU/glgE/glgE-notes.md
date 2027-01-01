@@ -3,31 +3,23 @@
 ## Identity and reaction
 GlgE is the alpha-1,4-glucan:maltose-1-phosphate maltosyltransferase of
 *Mycobacterium tuberculosis* H37Rv, EC 2.4.99.16, GH13 family (GlgE subfamily),
-PANTHER PTHR47786 [file:MYCTU/glgE/glgE-uniprot.txt "Belongs to the glycosyl
-hydrolase 13 family. GlgE"]. It uses alpha-maltose 1-phosphate (M1P) as the
+PANTHER PTHR47786 [source: file:MYCTU/glgE/glgE-uniprot.txt "Belongs to the glycosyl hydrolase 13 family. GlgE"]. It uses alpha-maltose 1-phosphate (M1P) as the
 activated donor to elongate alpha-1,4-glucan chains by maltosyl (two-glucose)
-units, releasing phosphate (RHEA:42692) [file:MYCTU/glgE/glgE-uniprot.txt
-"Essential maltosyltransferase that uses maltose 1-phosphate"]. The enzyme is an
+units, releasing phosphate (RHEA:42692) [source: file:MYCTU/glgE/glgE-uniprot.txt "Essential maltosyltransferase that uses maltose 1-phosphate"]. The enzyme is an
 alpha-retaining homodimer (PMID:21914799) that prefers acceptors of DP ≥ 4
 (DP5 optimal); it can also run the reaction in reverse (phosphorolysis) and
 disproportionate maltooligosaccharides in vitro.
 
 ## Pathway context
 Fourth-named but third-acting enzyme of the TreS-Pep2(Mak)-GlgE-GlgB route from
-trehalose to branched alpha-glucan [PMID:20305657 "We describe a new pathway
-from trehalose to alpha-glucan in Mycobacterium tuberculosis comprising four
-enzymatic steps mediated by TreS, Pep2, GlgE (which has been identified as a
-maltosyltransferase that uses maltose 1-phosphate) and GlgB."]. GlgE consumes
+trehalose to branched alpha-glucan [source: PMID:20305657 "We describe a new pathway from trehalose to alpha-glucan in Mycobacterium tuberculosis comprising four enzymatic steps mediated by TreS, Pep2, GlgE (which has been identified as a maltosyltransferase that uses maltose 1-phosphate) and GlgB."]. GlgE consumes
 the M1P made by Mak and hands its linear alpha-1,4-glucan to GlgB for branching.
 Under laboratory growth the TreS-Pep2 branch supplies most of the M1P for this
-pathway [PMID:27513637 "the TreS-Pep2 branch provides most of the M1P for the
-GlgE pathway in M. tuberculosis"].
+pathway [source: PMID:27513637 "the TreS-Pep2 branch provides most of the M1P for the GlgE pathway in M. tuberculosis"].
 
 ## Essentiality / drug target
 GlgE is essential: its inactivation causes rapid death through self-poisoning
-accumulation of M1P [PMID:20305657 "GlgE inactivation causes rapid death of M.
-tuberculosis in vitro and in mice through a self-poisoning accumulation of
-maltose 1-phosphate."], a synthetic-lethal validated drug target.
+accumulation of M1P [source: PMID:20305657 "GlgE inactivation causes rapid death of M. tuberculosis in vitro and in mice through a self-poisoning accumulation of maltose 1-phosphate."], a synthetic-lethal validated drug target.
 
 ## Annotation decisions
 - **MF**: GO:0016758 hexosyltransferase activity is the best existing GO term

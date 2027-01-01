@@ -26,7 +26,7 @@
 
 - UniProt: PANTHER PTHR11223:SF3 (EXPORTIN-5), InterPro IPR045478 Exportin-5_C, Pfam PF19273
   (Exportin-5), plus IBN_N (importin-beta N-terminal, Ran-binding) and Xpo1 domains
-  [file:DROME/Ranbp21/Ranbp21-uniprot.txt "DR   PANTHER; PTHR11223:SF3; EXPORTIN-5; 1."].
+  [source: file:DROME/Ranbp21/Ranbp21-uniprot.txt "PANTHER; PTHR11223:SF3; EXPORTIN-5; 1."].
 - PAINT (interpro/panther/PTHR11223/PTHR11223-paint.tsv):
   - PTN000131749 (XPO1 + XPO5 ancestor): nuclear export signal receptor activity (GO:0005049),
     nucleus, cytoplasm.
@@ -43,25 +43,25 @@
 ### Experimental findings in Drosophila (direct, this gene)
 
 1. **pre-miRNA binding, RanGTP-dependent (in vitro, recombinant protein, EMSA).**
-   [PMID:16963774 "We observed that hsExp5 and dmExp5 efficiently bound pre-miR-30"]
-   [PMID:16963774 "The binding of the Exp5 orthologues to pre-miRNA was specific, since it was Ran-dependent"]
+   [source: PMID:16963774 "We observed that hsExp5 and dmExp5 efficiently bound pre-miR-30"]
+   [source: PMID:16963774 "The binding of the Exp5 orthologues to pre-miRNA was specific, since it was Ran-dependent"]
    The probe was human pre-miR-30, with fly RanQ69L-GTP added.
 2. **tRNA binding, RanGTP-dependent, stronger than human XPO5.**
-   [PMID:16963774 "The bacterially expressed recombinant dmExp5 immunoprecipitated tRNAs only in the presence of dmRanQ69L-GTP"]
-   [PMID:16963774 "From these results, we conclude that dmExp5 preferentially binds to tRNA compared with hsExp5."]
+   [source: PMID:16963774 "The bacterially expressed recombinant dmExp5 immunoprecipitated tRNAs only in the presence of dmRanQ69L-GTP"]
+   [source: PMID:16963774 "From these results, we conclude that dmExp5 preferentially binds to tRNA compared with hsExp5."]
 3. **dsRNA binding**: a 22 bp dsRNA with a 2-nt 3' overhang competed with pre-miR-30 for all
    Exp5 orthologues; dsDNA did not compete.
 4. **RNAi in S2 cells lowers mature tRNA-Met, tRNA-Ser and miR-2**, but not U6 or U1 snRNA.
    The authors take this as an *indirect* readout of export
-   [PMID:16963774 "which we took for an indirect indication for their export defect"].
+   [source: PMID:16963774 "which we took for an indirect indication for their export defect"].
    Knocking down Drosha or DGCR8 lowered miRNA without lowering tRNA, which argues against the tRNA
    effect being secondary to miRNA loss. Human XPO5 partially rescued miR-2 but rescued tRNA-Ser
    poorly.
 5. Drosophila has no exportin-t ortholog
-   [PMID:16963774 "it was predicted that no Exp-t orthologous gene exists in several arthropods including Drosophila melanogaster (dm)"],
+   [source: PMID:16963774 "it was predicted that no Exp-t orthologous gene exists in several arthropods including Drosophila melanogaster (dm)"],
    so dmExp5 is the main candidate tRNA exporter.
 6. **Mirtron hairpins depend on Exp5** (RNAi, S2 cells)
-   [PMID:17599402 "We observed 60%–80% reduction in mirtron hairpins and mature products for endogenous mir-1003 and mir-1008 in cells treated with either Exportin-5 dsRNA"];
+   [source: PMID:17599402 "We observed 60%–80% reduction in mirtron hairpins and mature products for endogenous mir-1003 and mir-1008 in cells treated with either Exportin-5 dsRNA"];
    canonical miR-2b fell only modestly (about 50%).
 7. **PAR-CLIP (overexpressed FLAG-HA-Exp5, S2R+ cells)** recovered miRNAs, tRNAs, 7SL RNA, many
    mRNAs/lncRNAs (enriched for intronless mRNAs) and pre-tRNAs that still carry 5' leaders and 3'

@@ -29,17 +29,17 @@ Key kinetic / substrate facts:
   is only cationic at acidic pH and is a minor/secondary y+ substrate for CAT-1.
 
 Provenance for the central claims:
-- [PMID:9174363 "When expressed in Xenopus oocytes, hCAT-1 and hCAT-2B demonstrated transport properties consistent with y+"] and "hCAT-1 had a 3-fold higher substrate affinity and was more sensitive to trans-stimulation than hCAT-2B."
+- [source: PMID:9174363 "When expressed in Xenopus oocytes, hCAT-1 and hCAT-2B demonstrated transport properties consistent with y+"] and "hCAT-1 had a 3-fold higher substrate affinity and was more sensitive to trans-stimulation than hCAT-2B."
 - UniProt CC:FUNCTION: "High-affinity, low capacity permease involved in the transport of the cationic amino acids (arginine, lysine and ornithine) in non-hepatic tissues." (ECO:0000269|PubMed:10485994, PubMed:9174363).
-- [PMID:10485994 "hCAT-1 cRNA injection into Xenopus laevis oocytes stimulated saturable lysine uptake (K(m) approximately 100 microM)"].
-- [PMID:28684763 "L-Homoarginine is a substrate of the human cationic amino acid transporters CAT1, CAT2A and CAT2B"].
+- [source: PMID:10485994 "hCAT-1 cRNA injection into Xenopus laevis oocytes stimulated saturable lysine uptake (K(m) approximately 100 microM)"].
+- [source: PMID:28684763 "L-Homoarginine is a substrate of the human cationic amino acid transporters CAT1, CAT2A and CAT2B"].
 
 ## Localization
 
 - Core location: plasma membrane (GO:0005886). UniProt SUBCELLULAR LOCATION: "Cell
   membrane; Multi-pass membrane protein." Proteomics IDA in RPE [PMID:28112518].
 - Polarized epithelia: in MDCK cells hCAT-1 localizes **solely basolateral**
-  [PMID:11891586 "confocal microscopy ... revealed localization of the transporter solely on the basolateral domain of the cell"]; apical uptake was negligible there.
+  [source: PMID:11891586 "confocal microscopy ... revealed localization of the transporter solely on the basolateral domain of the cell"]; apical uptake was negligible there.
   In human RPE, transporters are present on both apical and basolateral surfaces
   [PMID:31791063]. So apical/basal/basolateral rows are tissue-specific refinements
   (kept non-core).

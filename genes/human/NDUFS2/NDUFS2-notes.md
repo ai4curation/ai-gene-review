@@ -80,18 +80,12 @@ His92/Tyr141 (O75306 carries a 33-residue transit peptide). Both are conserved i
 bovine NDUFS2 (H92/Y141), *E. coli* NuoCD (H224/Y273), *Arabidopsis* NAD7 (H23/Y72) and
 poplar plastid ndhH (H23/Y72). Because the pair is present in the plastoquinone-reducing
 plastid member, it supports acceptor-neutral `GO:0048038` rather than `GO:0048039`
-[file:human/NDUFS2/NDUFS2-deep-research-falcon.md, "NDUFS2 lines the amphipathic
-Q-channel and contributes the conserved His/Tyr ligand pair (His59, Tyr108) that
-interacts with the quinone headgroup and small-molecule Q-site ligands"].
+[source: file:human/NDUFS2/NDUFS2-deep-research-falcon.md "NDUFS2 lines the amphipathic Q-channel and contributes the conserved His/Tyr ligand pair (His59, Tyr108) that interacts with the quinone headgroup and small-molecule Q-site ligands"].
 
 **Arg118 (mature Arg-85) is conserved far beyond the enzyme that modifies it** — present
 in bovine (R118), NAD7 (R49), ndhH (R49) and *E. coli* NuoCD (R250) — so conservation of
 this arginine is not evidence that a member is methylated. NDUFAF7 orthologues are
-eukaryotic [PMID:24089531, "it is a protein methylase that symmetrically dimethylates
-the ω-N(G),N(G') atoms of residue Arg-85 in the NDUFS2 subunit of complex I"; "This
-methylation step occurs early in the assembly of complex I and probably stabilizes a
-400-kDa subcomplex that forms the initial nucleus of the peripheral arm and its juncture
-with the membrane arm"].
+eukaryotic [source: PMID:24089531 "it is a protein methylase that symmetrically dimethylates the ω-N(G),N(G') atoms of residue Arg-85 in the NDUFS2 subunit of complex I"] [source: PMID:24089531 "This methylation step occurs early in the assembly of complex I and probably stabilizes a 400-kDa subcomplex that forms the initial nucleus of the peripheral arm and its juncture with the membrane arm"].
 
 ### On the "no IBA" premise
 

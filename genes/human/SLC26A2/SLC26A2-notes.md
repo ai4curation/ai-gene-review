@@ -14,9 +14,7 @@ function produces undersulfated proteoglycans and a spectrum of recessive
 chondrodysplasias.
 
 - Positional cloning identified it as a novel sulfate transporter whose impaired
-  function undersulfates cartilage proteoglycans [PMID:7923357 "encodes a novel
-  sulfate transporter. Impaired function of its product is likely to lead to
-  undersulfation of proteoglycans in cartilage matrix"].
+  function undersulfates cartilage proteoglycans [source: PMID:7923357 "encodes a novel sulfate transporter. Impaired function of its product is likely to lead to undersulfation of proteoglycans in cartilage matrix"].
 - UniProt FUNCTION (curated, ECO:0000269 to the four functional papers):
   "Sulfate transporter which mediates sulfate uptake into chondrocytes in order to
   maintain adequate sulfation of proteoglycans which is needed for cartilage
@@ -28,13 +26,10 @@ chondrodysplasias.
 
 Human SLC26A2 expressed in Xenopus oocytes:
 - Mediates bidirectional oxalate/SO4(2-) exchange, SO4(2-)/Cl(-) exchange, Cl(-)/Cl(-)
-  exchange, and oxalate/Cl(-) exchange [PMID:20219950 "hSLC26A2-mediated bidirectional
-  oxalate/SO(4)(2-) exchange"].
-- All tested modes are electroneutral [PMID:20219950 "bidirectional SO(4)(2-)/Cl(-)
-  exchange were not detectably electrogenic"].
+  exchange, and oxalate/Cl(-) exchange [source: PMID:20219950 "hSLC26A2-mediated bidirectional oxalate/SO(4)(2-) exchange"].
+- All tested modes are electroneutral [source: PMID:20219950 "bidirectional SO(4)(2-)/Cl(-) exchange were not detectably electrogenic"].
 - Nonsaturable low-affinity extracellular Cl(-) dependence; Cl- is the predominant
-  physiological counterion [PMID:20219950 "SLC26A2 orthologs exhibited nonsaturable
-  extracellular Cl(-) dependence for efflux of intracellular"].
+  physiological counterion [source: PMID:20219950 "SLC26A2 orthologs exhibited nonsaturable extracellular Cl(-) dependence for efflux of intracellular"].
 - Regulated by extracellular pH (acidic pHo inhibits), intracellular pH, NH4+, and PKC
   (PKC reduces surface abundance).
 - Curated Rhea catalytic activities in UniProt: oxalate(in)+sulfate(out) exchange;
@@ -44,16 +39,14 @@ Human SLC26A2 expressed in Xenopus oocytes:
 
 Oxalate is a genuine but secondary substrate: directly demonstrated oxalate uptake by
 human DTDST (~48 pmol/oocyte/h, significant vs control) when used as a positive control
-in a Drosophila oxalate-transporter study [PMID:40356774 "Known human oxalate transporters
-(SLC26A6, SLC26A2/DTDST) and dPrestin were tested for oxalate uptake"]. Heneghan note it
+in a Drosophila oxalate-transporter study [source: PMID:40356774 "Known human oxalate transporters (SLC26A6, SLC26A2/DTDST) and dPrestin were tested for oxalate uptake"]. Heneghan note it
 is "likely a minor contributor to intestinal transepithelial transport of oxalate" — so
 oxalate transport is non-core relative to sulfate.
 
 ## Localization
 
 - Plasma membrane (cell membrane), multipass. WT protein glycosylated and at the plasma
-  membrane in HEK-293 [PMID:15294877 "mutations were expressed on the plasma membrane of
-  the cell"]; UniProt SUBCELLULAR LOCATION "Cell membrane {ECO:0000269|PubMed:15294877,
+  membrane in HEK-293 [source: PMID:15294877 "mutations were expressed on the plasma membrane of the cell"]; UniProt SUBCELLULAR LOCATION "Cell membrane {ECO:0000269|PubMed:15294877,
   ECO:0000269|PubMed:7923357}".
 - Apical in epithelia: "Apical cell membrane" (UniProt, by similarity to rat O70531);
   immunolocalized to apical pole of human enterocytes and rat renal proximal tubule brush

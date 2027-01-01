@@ -21,11 +21,9 @@ not cited.
 ### Experimentally established in S. cerevisiae
 
 - Essential, mainly nucleolar; Rrs1 two-hybrid partner; depletion accumulates 27SB
-  pre-rRNA and reduces 60S subunits [PMID:12048200 "the Rpf2p depletion leads to an
-  accumulation of 27 SB pre-rRNA"].
+  pre-rRNA and reduces 60S subunits [source: PMID:12048200 "the Rpf2p depletion leads to an accumulation of 27 SB pre-rRNA"].
 - Rpf2-Rrs1 recruit 5S rRNA, rpL5 and rpL11 into 90S/pre-60S particles
-  [PMID:17938242 "Rpf2 and Rrs1 are required for recruiting rpL5, rpL11, and 5S rRNA
-  into preribosomes"].
+  [source: PMID:17938242 "Rpf2 and Rrs1 are required for recruiting rpL5, rpL11, and 5S rRNA into preribosomes"].
 - Rpf2 subcomplex needed to load Spb4 and then Nog2 [PMID:22735702].
 - Direct 5S rRNA binding; yeast Rpf2 R236 most important single residue; triple
   basic-patch mutant abolishes binding [PMID:25855814]. Yeast Rpf2-Rrs1 structure with

@@ -15,17 +15,17 @@ No PTHR43699 family review exists yet (being written separately).
 
 - Type I 3-dehydroquinase; catalyses step 3 of the shikimate (chorismate) pathway,
   3-dehydroquinate = 3-dehydroshikimate + H2O (EC 4.2.1.10, RHEA:21096).
-  [UniProt P05194 CC FUNCTION "Catalyzes the cis-dehydration of 3-dehydroquinate (DHQ) and introduces the first double bond of the aromatic ring to yield 3-dehydroshikimate."]
-- Purified enzyme: [PMID:2950851 "Homogeneous enzyme with specific activity 163 units/mg of protein was obtained in 19% overall yield."]
-  Catalytic properties [PMID:2950851 "shown to be very similar to those of the biosynthetic 3-dehydroquinase component of the arom multifunctional enzyme of Neurospora crassa"].
+  [source: file:ECOLI/aroD/aroD-uniprot.txt "Catalyzes the cis-dehydration of 3-dehydroquinate (DHQ) and introduces the first double bond of the aromatic ring to yield 3-dehydroshikimate."] (UniProt P05194 CC FUNCTION)
+- Purified enzyme: [source: PMID:2950851 "Homogeneous enzyme with specific activity 163 units/mg of protein was obtained in 19% overall yield."]
+  Catalytic properties [source: PMID:2950851 "shown to be very similar to those of the biosynthetic 3-dehydroquinase component of the arom multifunctional enzyme of Neurospora crassa"].
 - Kinetics: Km 17-18 uM for 3-dehydroquinate, kcat 142 s-1 (UniProt BIOPHYSICOCHEMICAL PROPERTIES, from PMID:2950851 and PMID:7592767).
 - Mechanism: Schiff base (imine) with Lys-170; His-143 is the general base.
-  [PMID:7592767 "When the highly conserved, Schiff base-forming lysine residue was mutated (K170A) the resulting enzyme showed a approximately 10(6)-fold reduction in catalytic activity, but was still able to bind both substrate and product"]
-  [PMID:7592767 "Substituting alanine for each shows that H146A retains full catalytic activity while H143A shows a 10(6)-fold loss of activity."]
-  The H143A mutant accumulates the product Schiff base: [PMID:7592767 "the H143A mutant is isolated from overexpressing cells with a significant proportion of the enzyme monomers covalently bound to the product, 3-dehydroshikimate, via a Schiff base linkage."]
-  The type I enzyme performs a syn elimination [PMID:7592767 "may explain why the elimination reaction catalyzed by the enzyme proceeds with syn stereochemistry."]
+  [source: PMID:7592767 "When the highly conserved, Schiff base-forming lysine residue was mutated (K170A) the resulting enzyme showed a approximately 10(6)-fold reduction in catalytic activity, but was still able to bind both substrate and product"]
+  [source: PMID:7592767 "Substituting alanine for each shows that H146A retains full catalytic activity while H143A shows a 10(6)-fold loss of activity."]
+  The H143A mutant accumulates the product Schiff base: [source: PMID:7592767 "the H143A mutant is isolated from overexpressing cells with a significant proportion of the enzyme monomers covalently bound to the product, 3-dehydroshikimate, via a Schiff base linkage."]
+  The type I enzyme performs a syn elimination [source: PMID:7592767 "may explain why the elimination reaction catalyzed by the enzyme proceeds with syn stereochemistry."]
 - Quaternary structure: dimer.
-  [PMID:2950851 "The native Mr, estimated by gel permeation chromatography on Sephacryl S-200 (superfine) and on TSK G3000SW, was in the range 52,000-58,000, indicating that the enzyme is dimeric."]
+  [source: PMID:2950851 "The native Mr, estimated by gel permeation chromatography on Sephacryl S-200 (superfine) and on TSK G3000SW, was in the range 52,000-58,000, indicating that the enzyme is dimeric."]
 - Historical: Mitsuhashi and Davis (1954) first described the E. coli 5-dehydroquinase
   activity converting 5-dehydroquinic acid to 5-dehydroshikimic acid (PMID:13198937; only
   the citation/title is cached, no abstract).
@@ -36,7 +36,7 @@ No PTHR43699 family review exists yet (being written separately).
   PMID:18304323) assigned proteins to the cytosolic fraction; aroD is not named in the
   cached text (gene-level data are in the supplementary tables, which are not cached), so
   these rows rest on the EcoCyc curators' reading of the supplements.
-  [PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100."]
+  [source: PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100."]
 
 ## 3,4-dihydroxybenzoate (protocatechuate) biosynthesis rows
 

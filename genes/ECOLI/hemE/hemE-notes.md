@@ -12,15 +12,10 @@
 ## Evidence
 
 - Sasarman et al. 1975 isolated the first E. coli UROD-deficient mutant SASQ85; extracts make
-  uroporphyrinogen but not copro-/protoporphyrinogen [PMID:1104578 "Cell-free extracts of SASQ85
-  were able to convert 5-aminolevulinic acid and porphobilinogen to uroporphyrinogen, but not to
-  copro- or protoporphyrinogen."]. The mutant is catalase deficient [PMID:1104578 "The mutant,
-  designated SASQ85, was catalase deficient and formed dwarf colonies on usual media."].
+  uroporphyrinogen but not copro-/protoporphyrinogen [source: PMID:1104578 "Cell-free extracts of SASQ85 were able to convert 5-aminolevulinic acid and porphobilinogen to uroporphyrinogen, but not to copro- or protoporphyrinogen."]. The mutant is catalase deficient [source: PMID:1104578 "The mutant, designated SASQ85, was catalase deficient and formed dwarf colonies on usual media."].
 - Pido et al. 1994: hemA/hemE double mutant 10L2-1 had no UROD activity and was complemented by
-  Synechococcus hemE [PMID:7849561 "accumulated uroporphyrin and had no uroporphyrinogen
-  decarboxylase activity"]; HemE is the first committed step to heme rather than siroheme
-  [PMID:7849561 "Uroporphyrinogen III decarboxylase is the first enzyme at the branch point which
-  commits to heme synthesis."].
+  Synechococcus hemE [source: PMID:7849561 "accumulated uroporphyrin and had no uroporphyrinogen decarboxylase activity"]; HemE is the first committed step to heme rather than siroheme
+  [source: PMID:7849561 "Uroporphyrinogen III decarboxylase is the first enzyme at the branch point which commits to heme synthesis."].
 - Cytosol: proteomics of E. coli fractions [PMID:15911532; PMID:18304323]; per-protein tables not cached.
 
 ## Decisions

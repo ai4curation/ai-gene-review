@@ -12,8 +12,8 @@ No deep-research provider was available. Sources checked:
 
 ## Findings
 
-- eIF2B (GCD1, GCD2, GCD6, GCD7, GCN3) is the GEF for eIF2 [PMID:8506384 "In vitro, this complex catalyzes guanine nucleotide exchange on eIF-2"].
-- eIF2Bepsilon alone has catalytic activity, stimulated by complex formation [PMID:10805739 "In vitro, eIF2B catalytic function can be provided by the largest (epsilon) subunit alone (eIF2Bepsilon)"].
+- eIF2B (GCD1, GCD2, GCD6, GCD7, GCN3) is the GEF for eIF2 [source: PMID:8506384 "In vitro, this complex catalyzes guanine nucleotide exchange on eIF-2"].
+- eIF2Bepsilon alone has catalytic activity, stimulated by complex formation [source: PMID:10805739 "In vitro, eIF2B catalytic function can be provided by the largest (epsilon) subunit alone (eIF2Bepsilon)"].
 - Minimal catalytic domain residues 518-712 [PMID:12356745].
 - Gcd1-Gcd6 form the catalytic subcomplex, not inhibited by eIF2(alphaP); Gcn3-Gcd7-Gcd2 regulatory subcomplex senses phosphorylation [PMID:9472020].
 - Decamer with gamma2-epsilon2 core [PMID:24852487].

@@ -40,14 +40,10 @@
   insertase. The row is therefore modified to GO:0140309 and recorded as stale
   PAINT provenance plus role conflation. Direct work instead states that Tim10
   transports carrier precursors while Tim12/Tim22 mediate insertion
-  [PMID:9430585, “Tim10p readily dissociated from the complex and was required
-  to transport carrier precursors across the outer membrane; Tim12p was firmly
-  bound to Tim22p and mediated the insertion of carriers into the inner
-  membrane.”].
+  [source: PMID:9430585 "Tim10p readily dissociated from the complex and was required to transport carrier precursors across the outer membrane; Tim12p was firmly bound to Tim22p and mediated the insertion of carriers into the inner membrane."].
 
 - Metal and zinc binding are retained as non-core. The reduced twin-CX3C motif
-  can bind zinc [PMID:9495346, “Both proteins contain a zinc-finger-like motif
-  with four cysteines and bind equimolar amounts of zinc ions.”], whereas the
+  can bind zinc [source: PMID:9495346 "Both proteins contain a zinc-finger-like motif with four cysteines and bind equimolar amounts of zinc ions."], whereas the
   mature IMS protein uses those cysteines in intramolecular disulfide bonds.
 
 - PMID:19037698 is a verified wrong identifier for the ComplexPortal IMS row:

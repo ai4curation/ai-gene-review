@@ -80,10 +80,10 @@ N_NEW_ROWS = 2  # rows this review adds beyond GOA; stated, not inferred.
 # The first draft of that table was wrong on three of six rows and was caught
 # only by recomputing it.
 EXPECTED_ACTIONS = {
-    "ACCEPT": 27,
-    "KEEP_AS_NON_CORE": 25,
-    "REMOVE": 10,
-    "MARK_AS_OVER_ANNOTATED": 3,
+    "ACCEPT": 25,
+    "KEEP_AS_NON_CORE": 35,
+    "TOO_GENERAL": 1,
+    "MARK_AS_OVER_ANNOTATED": 4,
     "MODIFY": 1,
     "NEW": 2,
 }

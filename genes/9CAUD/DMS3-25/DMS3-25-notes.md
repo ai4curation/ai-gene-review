@@ -13,9 +13,7 @@ and QuickGO, plus a local sequence analysis in `DMS3-25-bioinformatics/`.
   keyword annotation of any kind beyond the reference-proteome keyword.
 - Taxon: Pseudomonas phage DMS3 (NCBITaxon:2913973), a temperate phage of
   *Pseudomonas aeruginosa*. The UniProt reference-1 paper establishes the
-  lysogenic lifestyle: [PMID:18952788 "We observed that lysogenic infection of
-  Pseudomonas aeruginosa PA14 with bacteriophage DMS3 inhibits biofilm
-  formation and swarming motility, both important bacterial group behaviors."].
+  lysogenic lifestyle: [source: PMID:18952788 "We observed that lysogenic infection of Pseudomonas aeruginosa PA14 with bacteriophage DMS3 inhibits biofilm formation and swarming motility, both important bacterial group behaviors."].
   DMS3 is the phage whose interaction with the PA14 type I-F CRISPR-Cas locus
   opened the anti-CRISPR field, and DMS3-30 (A0SMP0) in this repository is its
   anti-CRISPR protein.
@@ -43,24 +41,12 @@ Nature full text is paywalled, Europe PMC has no open-access record and only
 abstract-level text-mined annotations, and there is no bioRxiv preprint. The
 abstract is the only readable text.
 
-- [PMID:41639445 "Here we describe a 164-residue prophage-encoded protein that
-  defends bacteria by sensing conserved oligomeric components of phage
-  assembly."]
-- [PMID:41639445 "This protein, called ring interacting pore 1 (Rip1), is
-  activated by the portal or small terminase proteins of infecting
-  phages-oligomeric ring-shaped complexes that are essential for virion
-  maturation."]
-- [PMID:41639445 "Rip1 uses these phage protein ring complexes as a template to
-  assemble into membrane-disrupting pores that inhibit phage virion assembly and
-  cause premature death of the host cell."]
-- [PMID:41639445 "Rip1 homologues are widely distributed across bacteria and
-  provide robust defence against diverse phages."]
-- [PMID:41639445 "This study reveals a strategy by which a small defence protein
-  integrates both sensing and effector activity by exploiting a conserved
-  feature of viral assembly."]
-- [PMID:41639445 "The mechanism mirrors eukaryotic pore-forming immunity but is
-  executed by a single protein, offering an evolutionarily streamlined solution
-  to viral detection and defence."]
+- [source: PMID:41639445 "Here we describe a 164-residue prophage-encoded protein that defends bacteria by sensing conserved oligomeric components of phage assembly."]
+- [source: PMID:41639445 "This protein, called ring interacting pore 1 (Rip1), is activated by the portal or small terminase proteins of infecting phages-oligomeric ring-shaped complexes that are essential for virion maturation."]
+- [source: PMID:41639445 "Rip1 uses these phage protein ring complexes as a template to assemble into membrane-disrupting pores that inhibit phage virion assembly and cause premature death of the host cell."]
+- [source: PMID:41639445 "Rip1 homologues are widely distributed across bacteria and provide robust defence against diverse phages."]
+- [source: PMID:41639445 "This study reveals a strategy by which a small defence protein integrates both sensing and effector activity by exploiting a conserved feature of viral assembly."]
+- [source: PMID:41639445 "The mechanism mirrors eukaryotic pore-forming immunity but is executed by a single protein, offering an evolutionarily streamlined solution to viral detection and defence."]
 
 The paper's abstract never names DMS3. It does, however, describe **two**
 classes of protein on opposite sides of the same defence: Rip1, which executes

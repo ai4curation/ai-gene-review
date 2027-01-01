@@ -17,16 +17,16 @@ record. Session date 2026-11-01.
 ## The enzyme
 
 - Gamma subunit (57 kDa) = carboxytransferase of the purified M. sedula acetyl-CoA/propionyl-CoA
-  carboxylase, which acts equally on both acyl-CoAs [PMID:12581213 "The enzyme consists of two large subunits of 57 kDa each representing biotin carboxylase (alpha) and carboxytransferase (gamma), respectively, and a small 18.6 kDa biotin carrier protein (beta)."].
-- A. brierleyi ortholog: acyl-CoA and carboxybiotin binding sites in the CT subunit [PMID:12533469 "The acyl-CoA-binding site and the carboxybiotin-binding site were found in the carboxyltransferase subunit."].
+  carboxylase, which acts equally on both acyl-CoAs [source: PMID:12581213 "The enzyme consists of two large subunits of 57 kDa each representing biotin carboxylase (alpha) and carboxytransferase (gamma), respectively, and a small 18.6 kDa biotin carrier protein (beta)."].
+- A. brierleyi ortholog: acyl-CoA and carboxybiotin binding sites in the CT subunit [source: PMID:12533469 "The acyl-CoA-binding site and the carboxybiotin-binding site were found in the carboxyltransferase subunit."].
   So the CT subunit determines the dual acetyl-/propionyl-CoA substrate range.
-- Induced autotrophically [PMID:24532060 "especially the genes encoding acetyl-CoA/propionyl-CoA carboxylase (ACCαβγ) (Msed_0147, Msed_0148, Msed_1375; 7- to 30-fold)"].
-- Part of E1 expressed in P. furiosus [PMID:23530213 "E1 (acetyl/propionyl-CoA carboxylase, encoded by Msed_0147, Msed_0148, and Msed_1375)"].
+- Induced autotrophically [source: PMID:24532060 "especially the genes encoding acetyl-CoA/propionyl-CoA carboxylase (ACCαβγ) (Msed_0147, Msed_0148, Msed_1375; 7- to 30-fold)"].
+- Part of E1 expressed in P. furiosus [source: PMID:23530213 "E1 (acetyl/propionyl-CoA carboxylase, encoded by Msed_0147, Msed_0148, and Msed_1375)"].
 
 - Recombinant gamma made in E. coli was insoluble and inactive, and an earlier attempt to add
-  E. coli-made gamma to the native enzyme changed nothing [PMID:27315782 "Hulger et al. expressed only the ACC-γ subunit in E. coli, and saw no change in activity when it was added to the purified native protein"].
+  E. coli-made gamma to the native enzyme changed nothing [source: PMID:27315782 "Hulger et al. expressed only the ACC-γ subunit in E. coli, and saw no change in activity when it was added to the purified native protein"].
   Active recombinant ACC (His-tag on the gamma N-terminus) was purified from P. furiosus co-expressing the
-  M. sedula biotin protein ligase [PMID:27315782 "Recombinant ACC purified from MW112 cell extract (Table II) was functional"].
+  M. sedula biotin protein ligase [source: PMID:27315782 "Recombinant ACC purified from MW112 cell extract (Table II) was functional"].
 
 ## Subunit-level function and GO
 

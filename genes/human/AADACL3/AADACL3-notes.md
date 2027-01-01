@@ -63,30 +63,18 @@ study, and a paper on AADACL1 in platelets that mentions the family name.
 This is corroborated by the family's own review literature, which states the
 position explicitly:
 
-- [PMID:35736449 "Except for AADACL1, more commonly known as KIAA1363, all other
-  members of the AADACL protein family, AADACL2, AADACL3, and AADACL4, have so
-  far been only poorly investigated and no functional roles can be concluded."]
+- [source: PMID:35736449 "Except for AADACL1, more commonly known as KIAA1363, all other members of the AADACL protein family, AADACL2, AADACL3, and AADACL4, have so far been only poorly investigated and no functional roles can be concluded."]
 
 The same review gives the family's architecture and the characterised prototype:
 
-- [PMID:35736449 "The arylacetamide deacetylase (AADAC) protein family name
-  giving protein AADAC is a type II membrane glycoprotein, facing with its active
-  side to the lumen of the endoplasmic reticulum (ER) [1]."]
-- [PMID:35736449 "The AADAC family comprises five members, including AADAC and
-  four AADAC-like (AADACL1-4) proteins."]
-- [PMID:35736449 "AADAC substrates include neutral lipids such as diglycerides,
-  but also several xenobiotics, including a number of clinical drugs, such as the
-  antiandrogen drug flutamide, the analgesic antipyretic drug phenacetin, and the
-  antituberculosis drug rifamycin [1,4,5,6,7]."]
+- [source: PMID:35736449 "The arylacetamide deacetylase (AADAC) protein family name giving protein AADAC is a type II membrane glycoprotein, facing with its active side to the lumen of the endoplasmic reticulum (ER) [1]."]
+- [source: PMID:35736449 "The AADAC family comprises five members, including AADAC and four AADAC-like (AADACL1-4) proteins."]
+- [source: PMID:35736449 "AADAC substrates include neutral lipids such as diglycerides, but also several xenobiotics, including a number of clinical drugs, such as the antiandrogen drug flutamide, the analgesic antipyretic drug phenacetin, and the antituberculosis drug rifamycin [1,4,5,6,7]."]
 
 and the caution that family membership does not fix substrate preference, since
 even the two best-studied members diverge:
 
-- [PMID:35736449 "This hypothesis has been tested in yeast, where KIAA1363
-  (AADACL1) was unable to rescue the cholesterol acetate accumulation phenotype
-  of the AADAC yeast ortholog Say1Δ-mutant [6], suggesting that the two enzymes
-  have different substrate specificity, with the latter lacking sterol acetate
-  hydrolase activity."]
+- [source: PMID:35736449 "This hypothesis has been tested in yeast, where KIAA1363 (AADACL1) was unable to rescue the cholesterol acetate accumulation phenotype of the AADAC yeast ortholog Say1Δ-mutant [6], suggesting that the two enzymes have different substrate specificity, with the latter lacking sterol acetate hydrolase activity."]
 
 The ER-lipase review [PMID:21531146] is abstract-only in the cache and covers
 AADAC and KIAA1363 but not AADACL3; it is retained as family/compartment
@@ -117,8 +105,8 @@ byte.
 **1. The Ser-Asp-His triad and the oxyanion loop are present.** Reading the
 residues straight out of the sequence at the annotated positions:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| 193 | S193 | S | yes |"]
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Oxyanion-hole motif 119-121 reads `HGG`; the nucleophile elbow 191-196 reads `GDSFGG`."]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| 193 | S193 | S | yes |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Oxyanion-hole motif 119-121 reads `HGG`; the nucleophile elbow 191-196 reads `GDSFGG`."]
 
 **2. All three align to annotated active sites in every characterised relative.**
 Global BLOSUM62 alignment maps AADACL3's triad onto the curated active sites of
@@ -141,8 +129,8 @@ pattern position by position shows the two mismatches are both *flanking*
 positions, and that the D-S core and the catalytic serine (pattern position 7)
 are intact:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Pattern (fetched from PROSITE): `[LIVM]-x-[LIVMF]-[SA]-G-D-S-[CAS]-G-[GA]-x-[LI]-[CAVT]`"]
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_HUMAN (Q5VUY0) | no | - | pos 4 wants [SA], has C190, pos 8 wants [CAS], has F194 |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Pattern (fetched from PROSITE): `[LIVM]-x-[LIVMF]-[SA]-G-D-S-[CAS]-G-[GA]-x-[LI]-[CAVT]`"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_HUMAN (Q5VUY0) | no | - | pos 4 wants [SA], has C190, pos 8 wants [CAS], has F194 |"]
 
 Cys190 and Phe194 replace Ser/Ala and Cys/Ala/Ser. Both sit in the acyl-binding
 neighbourhood of the nucleophile rather than in the catalytic machinery, so the
@@ -157,8 +145,8 @@ neither SignalP nor Phobius calls a cleaved signal peptide; the catalytic domain
 orientation of AADAC. The discriminating control is AADACL2, where SignalP fires
 and the curated location is "Secreted":
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_HUMAN (Q5VUY0) | - | - | - | [(6, 29), (41, 60)] | - | [(4, 26), (43, 60)] | - |"]
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL2_HUMAN (Q6P093) | - | [(1, 18)] | Secreted | - | [(1, 19)] | - | [(1, 18), (1, 19)] |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_HUMAN (Q5VUY0) | - | - | - | [(6, 29), (41, 60)] | - | [(4, 26), (43, 60)] | - |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL2_HUMAN (Q6P093) | - | [(1, 18)] | Secreted | - | [(1, 19)] | - | [(1, 18), (1, 19)] |"]
 
 The striking part is the comparison with the tandem paralog. AADACL4 is the same
 length (407 aa), has the same numbered active sites and oxyanion motif, and gets
@@ -166,7 +154,7 @@ length (407 aa), has the same numbered active sites and oxyanion motif, and gets
 topological domains and "Single-pass type II membrane protein" on AADACL4 and
 nothing at all on AADACL3:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL4_HUMAN (Q5VUY2) | [(5, 25)] | - | Membrane; Single-pass type II membrane protein | [(6, 29), (41, 60)] | - | [(2, 24)] | - |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL4_HUMAN (Q5VUY2) | [(5, 25)] | - | Membrane; Single-pass type II membrane protein | [(6, 29), (41, 60)] | - | [(2, 24)] | - |"]
 
 That is an inconsistency in UniProt's automatic-annotation coverage between two
 paralogs with the same predicted architecture, and it means the GO `membrane`
@@ -256,7 +244,7 @@ term swap on this row.** Section 7 of the bioinformatics report reads the residu
 the first annotated active site of every WITH/FROM source on AADACL3's own
 hydrolase-activity IBA:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Audited: GO:0016787 (IBA, GO_REF:0000033). 17 WITH/FROM tokens, 14 resolved to a protein, 14 with a readable nucleophile, of which **13 are serine**. Non-serine: HIDH_SOYBN T164."]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "Audited: GO:0016787 (IBA, GO_REF:0000033). 17 WITH/FROM tokens, 14 resolved to a protein, 14 with a readable nucleophile, of which **13 are serine**. Non-serine: HIDH_SOYBN T164."]
 
 The amidohydrolase members are no obstacle to a mechanism term: mouse Afmid, a
 formamidase, is itself a serine hydrolase with `S162`. (Yeast BNA7 and rat Aadac
@@ -343,7 +331,7 @@ review noted that mouse Aadacl3 has three plain helices rather than a type-II
 anchor. Adding it to the panel confirms this from the curated record, and it
 sharpens the UniProt-gap finding considerably:
 
-- [file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_MOUSE (A2A7Z8) | [(2, 22), (46, 66), (109, 129)] | - | Membrane; Multi-pass membrane protein | [(42, 61), (111, 129)] | [(1, 26)] | [(2, 24)] | - |"]
+- [source: file:human/AADACL3/AADACL3-bioinformatics/RESULTS.md "| ADCL3_MOUSE (A2A7Z8) | [(2, 22), (46, 66), (109, 129)] | - | Membrane; Multi-pass membrane protein | [(42, 61), (111, 129)] | [(1, 26)] | [(2, 24)] | - |"]
 
 UniProt curates the *mouse* ortholog of this very gene as `Membrane; Multi-pass
 membrane protein` with three transmembrane helices, at 61.9% identity and with the

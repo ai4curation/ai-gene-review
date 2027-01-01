@@ -30,11 +30,9 @@
 ## What Atg18a is
 
 - WD40 beta-propeller of the PROPPIN (Atg18/WIPI) family; the WIPI1/2-like fly gene named
-  Atg18 because it is required for autophagy [PMID:24374083 "the WIPI1/2 homolog CG7986 is
-  referred to as Atg18, as it is required for autophagy in Drosophila"]. The second fly
+  Atg18 because it is required for autophagy [source: PMID:24374083 "the WIPI1/2 homolog CG7986 is referred to as Atg18, as it is required for autophagy in Drosophila"]. The second fly
   WIPI1/2-like gene, CG8678 (Atg18b), and the WIPI3/4-like CG11975 had no known roles
-  [PMID:24374083 "The roles of another WIPI1/2 family Drosophila protein, CG8678, and of the
-  WIPI3/4-like CG11975 are unknown"].
+  [source: PMID:24374083 "The roles of another WIPI1/2 family Drosophila protein, CG8678, and of the WIPI3/4-like CG11975 are unknown"].
 - Sequence (bioinformatics folder, `Atg18a-bioinformatics/RESULTS.md`): fly Atg18a has LRRG
   (residues 222-225 of M9PER1) at the position of the WIPI2 FRRG phosphoinositide-binding motif;
   the arginine pair is conserved, as in human WDR45/WIPI4 (LRRG), which binds PI3P.
@@ -43,31 +41,19 @@
 ## Function in the fly (experimental)
 
 - Required for starvation-induced Atg8a puncta and acts upstream of Atg8a, unlike Atg2
-  [PMID:24374083 "in Drosophila, both Atg9 and Atg18 are required for Atg8a puncta formation,
-  unlike Atg2"; "Loss of Atg18 suppressed Atg8a puncta formation unlike the lack of Atg2
-  function, indicating that Atg18 acts upstream of Atg8a in Drosophila"]. Rescued by
+  [source: PMID:24374083 "in Drosophila, both Atg9 and Atg18 are required for Atg8a puncta formation, unlike Atg2"] [source: PMID:24374083 "Loss of Atg18 suppressed Atg8a puncta formation unlike the lack of Atg2 function, indicating that Atg18 acts upstream of Atg8a in Drosophila"]. Rescued by
   mCherry-Atg18.
 - Required for Atg9 recruitment to the phagophore assembly site marked by Ref(2)P aggregates;
-  FIP200 still arrives [PMID:24374083 "FIP200 was also enriched on Ref(2)P aggregates in cells
-  lacking Atg2, Atg18 or Vps34 function (Fig. 3H–J), suggesting that Atg9 recruitment to PAS
-  may specifically be affected by the absence of Atg18 or Vps34"].
-- Binds Atg9 and Ref(2)P and bridges them in co-IP from cultured cells [PMID:24374083
-  "HA-Atg9 showed strong binding to FLAG-Atg18, but not to FLAG-Ref(2)P"; "coexpression of
-  HA-Atg18 resulted in coprecipitation of HA-Atg9 with FLAG-Ref(2)P"]. Atg2 co-IPs with Atg18a
-  but more efficiently with the paralog CG8678/Atg18b [PMID:24374083 "Immunoprecipitation
-  experiments suggested that Atg2 may interact with Drosophila Atg18, and more efficiently with
-  its paralog CG8678"].
+  FIP200 still arrives [source: PMID:24374083 "FIP200 was also enriched on Ref(2)P aggregates in cells lacking Atg2, Atg18 or Vps34 function (Fig. 3H–J), suggesting that Atg9 recruitment to PAS may specifically be affected by the absence of Atg18 or Vps34"].
+- Binds Atg9 and Ref(2)P and bridges them in co-IP from cultured cells [source: PMID:24374083 "HA-Atg9 showed strong binding to FLAG-Atg18, but not to FLAG-Ref(2)P"] [source: PMID:24374083 "coexpression of HA-Atg18 resulted in coprecipitation of HA-Atg9 with FLAG-Ref(2)P"]. Atg2 co-IPs with Atg18a
+  but more efficiently with the paralog CG8678/Atg18b [source: PMID:24374083 "Immunoprecipitation experiments suggested that Atg2 may interact with Drosophila Atg18, and more efficiently with its paralog CG8678"].
 - Binds the mitophagy receptor BNIP3 through the BNIP3 MER motif (co-IP, attenuated by MER
-  deletion) [PMID:40801807 "We confirmed that HA-tagged Drosophila Atg18a co-immunoprecipitated
-  with GFP-tagged full-length Drosophila BNIP3, and that this interaction was attenuated by the
-  deletion of the MER (residues 42–53)"].
+  deletion) [source: PMID:40801807 "We confirmed that HA-tagged Drosophila Atg18a co-immunoprecipitated with GFP-tagged full-length Drosophila BNIP3, and that this interaction was attenuated by the deletion of the MER (residues 42–53)"].
 - Localization: mCherry-Atg18 on Ref(2)P-positive stalled PAS in Atg2 and Atg8a RNAi cells
-  [PMID:24374083 "overlapping mCherry-Atg18 and Ref(2)P structures were readily observed in Atg2
-  and Atg8a RNAi cells"]; Atg18a-GFP puncta at synaptic boutons increase on starvation, sometimes
+  [source: PMID:24374083 "overlapping mCherry-Atg18 and Ref(2)P structures were readily observed in Atg2 and Atg8a RNAi cells"]; Atg18a-GFP puncta at synaptic boutons increase on starvation, sometimes
   colocalize with Atg8, and accumulate on nascent autophagosomes in synaptojanin SAC1 mutants;
   Atg18a-GFP rescues atg18a null lethality [PMID:28331029]. The puncta depend on both Vps34 (PI3P)
-  and PIKfyve (PI(3,5)P2) activity [PMID:28331029 "indicating that Atg18a GFP likely binds both
-  PI(3)P and PI(3,5)P 2 during autophagy at synapses"]. No direct in vitro lipid-binding assay
+  and PIKfyve (PI(3,5)P2) activity [source: PMID:28331029 "indicating that Atg18a GFP likely binds both PI(3)P and PI(3,5)P 2 during autophagy at synapses"]. No direct in vitro lipid-binding assay
   on fly Atg18a was found.
 - Processes, all by loss of function: starvation-induced autophagy in fat body
   (PMID:22952930, PMID:24374083), midgut autophagic cell death and histolysis (PMID:19818615,

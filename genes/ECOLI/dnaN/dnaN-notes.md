@@ -23,10 +23,8 @@ Unresolved claims remain explicit despite COMPLETE review status:
 Resolved the remaining UNDECIDED row as KEEP_AS_NON_CORE. Khil & Camerini-Otero 2002 is
 abstract-only in the cache and the Wiley full text returned HTTP 403, so its dnaN table entry
 was not seen. The claim itself is independently supported: lacZ fusions show mitomycin C
-induction of dnaN [PMID:2515428 "the mitomycin C induction of dnaN and dnaQ is not a simple
-lexA-regulated process"], and dnaN is listed among DNA damage-inducible replication genes
-[PMID:7476872 "In contrast to other DNA damage-inducible replication genes, such as dnaA, dnaN,
-dnaQ, and polA"]. The expression response is peripheral to clamp function, hence non-core.
+induction of dnaN [source: PMID:2515428 "the mitomycin C induction of dnaN and dnaQ is not a simple lexA-regulated process"], and dnaN is listed among DNA damage-inducible replication genes
+[source: PMID:7476872 "In contrast to other DNA damage-inducible replication genes, such as dnaA, dnaN, dnaQ, and polA"]. The expression response is peripheral to clamp function, hence non-core.
 
 ## 2026-12-29: five protein-binding rows changed from REMOVE to MODIFY
 
@@ -35,7 +33,7 @@ GO:0030337 DNA polymerase processivity factor activity, as the PMID:2040637 row 
 
 - Partner alpha (P10443): PMID:23435564, PMID:23549287, PMID:26499492.
 - Partner epsilon (P03007): PMID:23435564, PMID:23549287. The epsilon contact helps hold the
-  polymerase on the clamp [PMID:23435564 "When the ε–β interaction is strengthened, the replicase therefore spends a greater proportion of time in the active mode, leading to increased rate and processivity."].
+  polymerase on the clamp [source: PMID:23435564 "When the ε–β interaction is strengthened, the replicase therefore spends a greater proportion of time in the active mode, leading to increased rate and processivity."].
 
 The Pol IV row from PMID:23549287 stays REMOVE: that paper shows epsilon keeping Pol IV off the
 clamp, not the clamp making Pol IV processive. The other protein-binding rows were not changed.
@@ -46,7 +44,7 @@ oversight:
 - PMID:9545254 is about the psi subunit of the clamp loader contacting SSB, not about the clamp
   holding alpha. Its title names processive elongation, but the processivity it measures is that
   of the holoenzyme when psi contacts SSB-coated ssDNA
-  [PMID:9545254 "These results establish a role for the psi subunit in contacting SSB, thus enhancing the clamp loading and processivity of synthesis of the holoenzyme"],
+  [source: PMID:9545254 "These results establish a role for the psi subunit in contacting SSB, thus enhancing the clamp loading and processivity of synthesis of the holoenzyme"],
   and the beta clamp appears only as background. The record is
   abstract-only in the cache, so nothing in it shows this beta-alpha contact conferring
   processivity; the same reading is recorded for this paper in `holC-notes.md`. If the full text

@@ -8,13 +8,7 @@ are officially undetermined (GO ND).
 
 ## Provenance of primary facts
 
-- **Function (indirect / genetic):** [PMID:14504216 "we screened for high-copy
-  suppressors of the inability of tim18Delta mutants to live without mitochondrial
-  DNA (mtDNA). We identified several genes encoding cytosolic proteins, including
-  CCT6, SSB1, ICY1, TIP41, and PBP1, which, when overproduced, rescue the mtDNA
-  dependence of tim18Delta cells."] and [PMID:14504216 "disruption of the genes
-  identified by the different suppressors produces cells that are unable to grow
-  without mtDNA."]. Interpretation: ICY1 overexpression is a high-copy suppressor
+- **Function (indirect / genetic):** [source: PMID:14504216 "we screened for high-copy suppressors of the inability of tim18Delta mutants to live without mitochondrial DNA (mtDNA). We identified several genes encoding cytosolic proteins, including CCT6, SSB1, ICY1, TIP41, and PBP1, which, when overproduced, rescue the mtDNA dependence of tim18Delta cells."] and [source: PMID:14504216 "disruption of the genes identified by the different suppressors produces cells that are unable to grow without mtDNA."]. Interpretation: ICY1 overexpression is a high-copy suppressor
   of the petite-negative phenotype of mitochondrial-import mutants, and icy1Δ cells
   cannot survive loss of mtDNA (become petite-negative). This paper describes ICY1
   as a **cytosolic** protein. It does NOT assign a molecular function.
@@ -30,10 +24,7 @@ are officially undetermined (GO ND).
   does not name ICY1; the ICY1-specific phenotype is in the full-text tables (curator
   read full text — do not overrule).
 - **Induction:** [PMID:15843968] ICY1 is induced by amino acid starvation
-  (adhesion-inducing conditions). Abstract: ["adhesion can be induced by starvation
-  for amino acids, and depends on the transcriptional activator of the general amino
-  acid control system, Gcn4p"] and ["Twenty-two novel genes were identified as
-  inducible by amino acid starvation"]. ICY1 is among the induced set (full-text
+  (adhesion-inducing conditions). Abstract: [source: PMID:15843968 "adhesion can be induced by starvation for amino acids, and depends on the transcriptional activator of the general amino acid control system, Gcn4p"] and [source: PMID:15843968 "Twenty-two novel genes were identified as inducible by amino acid starvation"]. ICY1 is among the induced set (full-text
   table). UniProt: "Induced by amino acids starvation."
 - **Abundance:** [PMID:14562106] ~4050 molecules/cell in log-phase SD medium
   (UniProt MISCELLANEOUS). Consistent with a real, moderately expressed protein.
@@ -110,4 +101,4 @@ NOT known (knowledge gaps — the real deliverable):
 
 - `existing_annotations[3]` GO:0008150 biological_process (ND) may be stale. The search record above cites S. cerevisiae ICY1 literature with mutant phenotypes tied to specific processes: icy1 deletion cells cannot grow without mtDNA and ICY1 is a high-copy suppressor of tim18 petite-negativity [PMID:14504216], and icy1 deletion gives an invasive-growth defect with elongated morphology [PMID:12673624]. A curator should decide whether either supports a process annotation (e.g. invasive growth) before the ND is kept as accepted; the row action is unchanged.
 
-- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:14504216 is a high-copy suppressor screen whose deletion phenotype (petite-negativity) the authors explain only speculatively [PMID:14504216 "We speculate that loss of mtDNA leads to a lowered inner membrane potential"]; PMID:12673624 is a transposon screen for invasive growth. SGD has no GO annotation from either.
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. PMID:14504216 is a high-copy suppressor screen whose deletion phenotype (petite-negativity) the authors explain only speculatively [source: PMID:14504216 "We speculate that loss of mtDNA leads to a lowered inner membrane potential"]; PMID:12673624 is a transposon screen for invasive growth. SGD has no GO annotation from either.

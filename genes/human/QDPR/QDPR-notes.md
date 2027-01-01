@@ -16,10 +16,10 @@ DHPR is the cytosolic NAD(P)H-dependent enzyme that regenerates tetrahydrobiopte
 by reducing quinonoid-dihydrobiopterin (q-BH2) back to BH4. It is an essential component of
 the aromatic amino acid hydroxylating systems (PAH, TH, TPH), which use BH4 as cofactor.
 
-- [PMID:3033643 "Dihydropteridine reductase (DHPR; EC 1.6.99.7) catalyzes the NADH-mediated reduction of quinonoid dihydrobiopterin and is an essential component of the pterin-dependent aromatic amino acid hydroxylating systems."] — establishes MF (q-BH2 → BH4, NADH-dependent), dihydrobiopterin metabolism, and the link to aromatic-amino-acid hydroxylation. (Note the abstract uses the older EC 1.6.99.7; current is EC 1.5.1.34.)
+- [source: PMID:3033643 "Dihydropteridine reductase (DHPR; EC 1.6.99.7) catalyzes the NADH-mediated reduction of quinonoid dihydrobiopterin and is an essential component of the pterin-dependent aromatic amino acid hydroxylating systems."] — establishes MF (q-BH2 → BH4, NADH-dependent), dihydrobiopterin metabolism, and the link to aromatic-amino-acid hydroxylation. (Note the abstract uses the older EC 1.6.99.7; current is EC 1.5.1.34.)
 - UniProt FUNCTION: "Catalyzes the conversion of quinonoid dihydrobiopterin into tetrahydrobiopterin." (ECO:0000269|PubMed:3033643, ECO:0000269|PubMed:8262916)
 - UniProt CATALYTIC ACTIVITY: 5,6,7,8-tetrahydropteridine + NAD(+) = 6,7-dihydropteridine + NADH + H(+); RHEA:17869; EC 1.5.1.34. Physiological direction right-to-left (i.e. q-dihydropteridine + NADH → tetrahydropteridine). Also NADP(+) variant (RHEA:17865). So both NADH and NADPH are cofactors.
-- [PMID:8262916 "A human dihydropteridine reductase (EC 1.6.99.10) has been created from a rat cDNA clone ... kinetic identity to the naturally occurring enzyme has been proven. Crystallization has also been achieved, and the crystal structure was solved using 2.5 A data"] — first structural characterization (PDB 1HDR); confirms activity/catalysis (EXP annotation to GO:0004155). Homodimer; SDR family.
+- [source: PMID:8262916 "A human dihydropteridine reductase (EC 1.6.99.10) has been created from a rat cDNA clone ... kinetic identity to the naturally occurring enzyme has been proven. Crystallization has also been achieved, and the crystal structure was solved using 2.5 A data"] — first structural characterization (PDB 1HDR); confirms activity/catalysis (EXP annotation to GO:0004155). Homodimer; SDR family.
 - UniProt: SDR (short-chain dehydrogenase/reductase) family; SDR33C1. Rossmann NAD(P)-binding fold; ACT_SITE Tyr150 (proton acceptor); NADP binding residues 14-38.
 
 ## Disease
@@ -30,7 +30,7 @@ BH4 deficiency. Loss of BH4 regeneration → hyperphenylalaninemia + dopamine/se
 (monoamine neurotransmitter) deficiency + secondary cerebral folate deficiency; NOT corrected
 by dietary Phe restriction alone; lethal if untreated.
 - UniProt DISEASE (HPABH4C): "attributable to depletion of the neurotransmitters dopamine and serotonin, whose syntheses are controlled by tryptophan and tyrosine hydroxylases that use BH-4 as cofactor. Patients do not respond to phenylalanine-restricted diet."
-- dismech `Tetrahydrobiopterin_Deficiency.yaml` DHPR Deficiency subtype: [PMID:32022462 "Biallelic pathogenic variants in QDPR gene lead to BH4‐deficient HPA, accompanied with a severe biogenic amines deficiency"].
+- dismech `Tetrahydrobiopterin_Deficiency.yaml` DHPR Deficiency subtype: [source: PMID:32022462 "Biallelic pathogenic variants in QDPR gene lead to BH4‐deficient HPA, accompanied with a severe biogenic amines deficiency"].
 
 ## Localization
 

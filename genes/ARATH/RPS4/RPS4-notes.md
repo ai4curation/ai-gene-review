@@ -15,18 +15,14 @@ later provider run can be compared against them rather than merged into them.
 ## Identity
 
 - TIR-NB-LRR (TNL) class intracellular immune receptor, 1217 aa, encoded at At5g45250
-  [PMID:10571887 "RPS4 encodes a predicted protein of 1217 amino acids that contains an
-  N-terminus with homology to the intracellular domains of the Drosophila Toll protein and the
-  mammalian interleukin-1 receptor (TIR domain), a tripartite nucleotide-binding site (NBS),
-  and leucine-rich repeats (LRR)."].
+  [source: PMID:10571887 "RPS4 encodes a predicted protein of 1217 amino acids that contains an N-terminus with homology to the intracellular domains of the Drosophila Toll protein and the mammalian interleukin-1 receptor (TIR domain), a tripartite nucleotide-binding site (NBS), and leucine-rich repeats (LRR)."].
 - Domain layout from the UniProt record (Q9XGM3): TIR 14–175, NB-ARC 211–472, eleven LRR
   repeats 581–887, a C-JID/WHD C-terminal region, and a bipartite NLS at 1170–1177. No
   transmembrane segment and no signal peptide are annotated; the protein is a soluble,
   cytosolically synthesised receptor.
 - The RPS4 locus was defined genetically before the gene was cloned: *P. syringae* pv. *pisi*
   `avrRps4` was cloned and the resistance locus mapped to chromosome 5 in 1996
-  [PMID:8589423 "This disease resistance locus, RPS4, was mapped to chromosome 5 between the
-  molecular markers sAT2105 and KG-8."]. This matters for reading the GOA row that cites
+  [source: PMID:8589423 "This disease resistance locus, RPS4, was mapped to chromosome 5 between the molecular markers sAT2105 and KG-8."]. This matters for reading the GOA row that cites
   PMID:8589423 with an IDA code (see below).
 
 ## Core biology
@@ -38,27 +34,18 @@ transcription-factor domain. The pair co-confers recognition of at least two unr
 bacterial effectors:
 
 - Physical association and the TIR/TIR interface
-  [PMID:24744375 "We show that RPS4 and RRS1 physically associate."; "We show that TIR domain
-  heterodimerization is required to form a functional RRS1/RPS4 effector recognition complex."].
+  [source: PMID:24744375 "We show that RPS4 and RRS1 physically associate."] [source: PMID:24744375 "We show that TIR domain heterodimerization is required to form a functional RRS1/RPS4 effector recognition complex."].
 - Division of labour inside the pair: RRS1 senses, RPS4 signals, and RRS1's TIR holds RPS4's
   TIR off until an effector is detected
-  [PMID:24744375 "The RPS4 TIR domain activates effector-independent defense, which is
-  inhibited by the RRS1 TIR domain through the heterodimerization interface. Thus, RPS4 and
-  RRS1 function as a receptor complex in which the two components play distinct roles in
-  recognition and signaling."].
+  [source: PMID:24744375 "The RPS4 TIR domain activates effector-independent defense, which is inhibited by the RRS1 TIR domain through the heterodimerization interface. Thus, RPS4 and RRS1 function as a receptor complex in which the two components play distinct roles in recognition and signaling."].
 - The sensing half is the integrated WRKY decoy, which the effectors modify
-  [PMID:26000484 "The Arabidopsis RRS1-R NB-LRR protein carries a C-terminal WRKY DNA binding
-  domain and forms a receptor complex with RPS4, another NB-LRR protein. This complex detects
-  the bacterial effectors AvrRps4 or PopP2 and then activates defense."]
-  [PMID:26000483 "We show that PopP2 directly acetylates a key lysine within an additional
-  C-terminal WRKY transcription factor domain of RRS1-R that binds DNA. This disrupts RRS1-R
-  DNA association and activates RPS4-dependent immunity."].
+  [source: PMID:26000484 "The Arabidopsis RRS1-R NB-LRR protein carries a C-terminal WRKY DNA binding domain and forms a receptor complex with RPS4, another NB-LRR protein. This complex detects the bacterial effectors AvrRps4 or PopP2 and then activates defense."]
+  [source: PMID:26000483 "We show that PopP2 directly acetylates a key lysine within an additional C-terminal WRKY transcription factor domain of RRS1-R that binds DNA. This disrupts RRS1-R DNA association and activates RPS4-dependent immunity."].
 - Derepression is conformational and phosphorylation-gated, and differs between the two
   effectors [source: PMID:32234500 "Derepression of RRS1-R or RRS1-S involves effector-triggered proximity between their TIR domain and C termini. This effector-promoted interaction between these domains relieves inhibition of TIRRPS4 by TIRRRS1."].
 - Specificity is pairwise and not interchangeable: a second, linked pair exists and the
   mismatched combinations are dead
-  [PMID:25744164 "Inappropriate combinations (RRS1/RPS4B or RRS1B/RPS4) are non-functional and
-  this specificity is not TIR domain dependent."].
+  [source: PMID:25744164 "Inappropriate combinations (RRS1/RPS4B or RRS1B/RPS4) are non-functional and this specificity is not TIR domain dependent."].
 
 **Curation consequence.** Effector recognition is an activity of the complex, carried by
 RRS1's WRKY domain, not by RPS4's own LRR. RPS4's own contribution is TIR-domain signalling
@@ -68,43 +55,25 @@ rather than `molecular_function`.
 ### Pathogen range
 
 RPS4 (with RRS1) restricts three taxonomically distinct pathogens, including a fungus
-[PMID:19519800 "The screening identified an additional susceptible mutant (rps4-21) that has a
-5-bp deletion in the neighboring gene, RPS4-Ws, which is a well-characterized R gene that
-provides resistance to Pseudomonas syringae pv. tomato strain DC3000 expressing avrRps4
-(Pst-avrRps4)."; "We also found that both RRS1 and RPS4 are required for resistance to R.
-solanacearum and Pst-avrRps4. Thus, RPS4-Ws and RRS1-Ws function as a dual resistance gene
-system that prevents infection by three distinct pathogens."]. The fungal arm
+[source: PMID:19519800 "The screening identified an additional susceptible mutant (rps4-21) that has a 5-bp deletion in the neighboring gene, RPS4-Ws, which is a well-characterized R gene that provides resistance to Pseudomonas syringae pv. tomato strain DC3000 expressing avrRps4 (Pst-avrRps4)."] [source: PMID:19519800 "We also found that both RRS1 and RPS4 are required for resistance to R. solanacearum and Pst-avrRps4. Thus, RPS4-Ws and RRS1-Ws function as a dual resistance gene system that prevents infection by three distinct pathogens."]. The fungal arm
 (*Colletotrichum higginsianum*) is not represented in GOA and is proposed here as a `NEW` row.
 
 ### TIR domain: signalling output and probable NADase
 
 - The RPS4 TIR domain is sufficient to trigger EDS1/SGT1/HSP90-dependent cell death, and
   saturating mutagenesis maps both loss- and gain-of-function residues
-  [PMID:19132868 "Transient expression in Nicotiana benthamiana leaves of \"TIR + 80\", the RPS4
-  truncation without the NB-ARC domain, leads to EDS1-, SGT1-, and HSP90-dependent cell
-  death."; "Site-directed mutagenesis of the RPS4 TIR domain identified many loss-of-function
-  mutations but also revealed several gain-of function substitutions."]. UniProt records E88 as
+  [source: PMID:19132868 "Transient expression in Nicotiana benthamiana leaves of ... TIR + 80 ... , the RPS4 truncation without the NB-ARC domain, leads to EDS1-, SGT1-, and HSP90-dependent cell death."] [source: PMID:19132868 "Site-directed mutagenesis of the RPS4 TIR domain identified many loss-of-function mutations but also revealed several gain-of function substitutions."]. UniProt records E88 as
   the TIR active site; `E88A` abolishes cell death in that screen.
 - Plant TIR domains as a class are self-association-dependent NAD+-cleaving enzymes
-  [PMID:31439792 "Both processes depend on closely related Toll/interleukin-1 receptor (TIR)
-  domains in these proteins, which, as we show, feature self-association-dependent NAD+
-  cleavage activity associated with cell death signaling."]
-  [PMID:31439793 "We demonstrate that plant Toll/interleukin-1 receptor (TIR) domains of NLRs
-  are enzymes capable of degrading nicotinamide adenine dinucleotide in its oxidized form
-  (NAD+). Both cell death induction and NAD+ cleavage activity of plant TIR domains require
-  known self-association interfaces and a putative catalytic glutamic acid that is conserved in
-  both bacterial TIR NAD+-cleaving enzymes (NADases) and the mammalian SARM1 (sterile alpha and
-  TIR motif containing 1) NADase."].
+  [source: PMID:31439792 "Both processes depend on closely related Toll/interleukin-1 receptor (TIR) domains in these proteins, which, as we show, feature self-association-dependent NAD+ cleavage activity associated with cell death signaling."]
+  [source: PMID:31439793 "We demonstrate that plant Toll/interleukin-1 receptor (TIR) domains of NLRs are enzymes capable of degrading nicotinamide adenine dinucleotide in its oxidized form (NAD+). Both cell death induction and NAD+ cleavage activity of plant TIR domains require known self-association interfaces and a putative catalytic glutamic acid that is conserved in both bacterial TIR NAD+-cleaving enzymes (NADases) and the mammalian SARM1 (sterile alpha and TIR motif containing 1) NADase."].
 - **The enzymology on RPS4 itself is incomplete, and the full text says so explicitly**
-  [PMID:31439793 "We observed NAD+ depletion by RPS4 and RPP1 TIR domains in the E. coli assay
-  but were unable to confirm NAD+-cleaving enzyme (NADase) activity with these TIR domains as
-  in vitro–purified proteins."]. This is why UniProt's own name is hedged — "AltName:
+  [source: PMID:31439793 "We observed NAD+ depletion by RPS4 and RPP1 TIR domains in the E. coli assay but were unable to confirm NAD+-cleaving enzyme (NADase) activity with these TIR domains as in vitro–purified proteins."]. This is why UniProt's own name is hedged — "AltName:
   Full=Probable NAD(+) hydrolase RPS4" — and why the EC is tagged `ECO:0000305` (curator
   inference), not `ECO:0000269`.
 - The product reported for plant TIRs is a *variant* cyclic ADP-ribose, not the canonical
   cADPR of the CD38-type two-step reaction
-  [PMID:31439793 "We identify a variant of cyclic adenosine diphosphate ribose as a biomarker
-  of TIR enzymatic activity."]. GO:0061809 is defined by that canonical two-step route
+  [source: PMID:31439793 "We identify a variant of cyclic adenosine diphosphate ribose as a biomarker of TIR enzymatic activity."]. GO:0061809 is defined by that canonical two-step route
   ("first an ADP-ribosyl cyclase reaction to synthesise cyclic ADP-ribose, followed by a cyclic
   ADP-ribose hydrolase reaction to generate (linear) ADP-ribose"), so the GOA row mapped from
   EC 3.2.2.6 asserts a mechanism plant TIRs are not known to use. GO:0003953 (NAD+ nucleosidase
@@ -114,29 +83,17 @@ system that prevents infection by three distinct pathogens."]. The fungal arm
 ### Where RPS4 acts: nucleus, with resting pools elsewhere
 
 - Nuclear accumulation is required for function, via a mapped bipartite NLS
-  [PMID:17997306 "RPS4 accumulation in the nucleus, mediated by a bipartite nuclear
-  localization sequence (NLS) at its C terminus, is necessary for triggering immunity through
-  authentic activation by AvrRps4 in Arabidopsis or as an effector-independent \"deregulated\"
-  receptor in tobacco."]. UniProt records the corresponding `KK->AA` mutants at 1172–1173 and
+  [source: PMID:17997306 "RPS4 accumulation in the nucleus, mediated by a bipartite nuclear localization sequence (NLS) at its C terminus, is necessary for triggering immunity through authentic activation by AvrRps4 in Arabidopsis or as an effector-independent ... deregulated ... receptor in tobacco."]. UniProt records the corresponding `KK->AA` mutants at 1172–1173 and
   1184–1185 as losing nuclear localisation.
 - The same work shows the receptor is partitioned, not purely nuclear
-  [PMID:17997306 "We show that epitope-tagged RPS4 expressed under its native regulatory
-  sequences distributes between endomembranes and nuclei in healthy and AvrRps4-triggered
-  tissues."].
+  [source: PMID:17997306 "We show that epitope-tagged RPS4 expressed under its native regulatory sequences distributes between endomembranes and nuclei in healthy and AvrRps4-triggered tissues."].
 - The non-nuclear pool is a membrane-associated complex with the negative regulator SRFR1,
   i.e. an endomembrane/microsomal pool rather than free cytosol
-  [PMID:21079790 "Intriguingly, when transiently expressed in Nicotiana benthamiana, SRFR1,
-  RPS4 and SNC1 are in a common protein complex in a cytoplasmic microsomal compartment."].
+  [source: PMID:21079790 "Intriguingly, when transiently expressed in Nicotiana benthamiana, SRFR1, RPS4 and SNC1 are in a common protein complex in a cytoplasmic microsomal compartment."].
 - EDS1 is the transducer, and the two compartments do different jobs
-  [PMID:22158818 "RPS4-EDS1 and AvrRps4-EDS1 complexes are detected inside nuclei of living
-  tobacco cells after transient coexpression and in Arabidopsis soluble leaf extracts after
-  resistance activation."; "Although nuclear processes restrict bacterial growth, programmed
-  cell death and transcriptional resistance reinforcement require nucleo-cytoplasmic
-  coordination."].
+  [source: PMID:22158818 "RPS4-EDS1 and AvrRps4-EDS1 complexes are detected inside nuclei of living tobacco cells after transient coexpression and in Arabidopsis soluble leaf extracts after resistance activation."] [source: PMID:22158818 "Although nuclear processes restrict bacterial growth, programmed cell death and transcriptional resistance reinforcement require nucleo-cytoplasmic coordination."].
 - Nuclear accumulation is temperature- and ABA-gated
-  [PMID:22454454 "Abscisic acid deficiency antagonizes high-temperature inhibition of disease
-  resistance through enhancing nuclear accumulation of resistance proteins SNC1 and RPS4 in
-  Arabidopsis."].
+  "Abscisic acid deficiency antagonizes high-temperature inhibition of disease resistance through enhancing nuclear accumulation of resistance proteins SNC1 and RPS4 in Arabidopsis." (PMID:22454454).
 
 **Curation consequence.** The nucleus is the functional compartment and is where
 `core_functions.locations` should point. The endomembrane pool is real and as precise as the
@@ -160,8 +117,7 @@ a membrane-associated complex, but this row does not establish it.
   transcripts are needed for function (UniProt `CC FUNCTION`, from PMID:17951452), with MOS12
   and the MOS4-associated complex required for correct RPS4 splicing (PMID:22248079).
 - Overexpressed RPS4 gives temperature-conditioned, EDS1-dependent autoimmunity that is
-  partially RRS1-dependent [PMID:24146667 "we establish that RPS4(Col) auto-immunity depends
-  entirely on EDS1 and partially on RRS1(Col)"]. This is an informative genetic tool but a
+  partially RRS1-dependent [source: PMID:24146667 "we establish that RPS4(Col) auto-immunity depends entirely on EDS1 and partially on RRS1(Col)"]. This is an informative genetic tool but a
   property of the transgene, not an annotatable function.
 - The RRS1/RPS4 architecture is the founding case of the "integrated decoy" model
   (PMID:25506347), which is the conceptual reason this pair is attractive as a biosensor

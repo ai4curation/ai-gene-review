@@ -20,19 +20,13 @@ biosynthesis reviews) and the cached publications.
 
 - pvdE is required for pyoverdine synthesis; the deduced protein is an ABC
   transporter, "the first example of the involvement of an ABC-type protein in
-  siderophore synthesis" [PMID:8918232 "We report the characterisation of a
-  fourth Pa gene, pvdE, which we show to be required for Pvd synthesis."].
+  siderophore synthesis" [source: PMID:8918232 "We report the characterisation of a fourth Pa gene, pvdE, which we show to be required for Pvd synthesis."].
 - Pyoverdine maturation takes place in the periplasm; a pvdE mutant makes no
   PVDI and accumulates no periplasmic precursor (PVDIp), leading to the model
   that PvdE exports the cytoplasmic precursor peptide into the periplasm
-  [PMID:19787431 "Mutation of the gene encoding the export ABC transporter PvdE
-  prevented PVDI production and accumulation of PVDIp in the periplasm.";
-  "a PVDI precursor peptide is synthesized in the cytoplasm and exported to the
-  periplasm by PvdE"]. Full text not in cache (abstract only).
+  [source: PMID:19787431 "Mutation of the gene encoding the export ABC transporter PvdE prevented PVDI production and accumulation of PVDIp in the periplasm."] [source: PMID:19787431 "a PVDI precursor peptide is synthesized in the cytoplasm and exported to the periplasm by PvdE"]. Full text not in cache (abstract only).
 - The cytoplasmic precursor is acylated ferribactin (myristic or myristoleic
-  chain), deacylated by PvdQ in the periplasm [PMID:22172280 "either a myristic
-  or myristoleic chain that must be removed before PVDI is secreted into the
-  extracellular medium"]. So the probable PvdE substrate is acylated
+  chain), deacylated by PvdQ in the periplasm [source: PMID:22172280 "either a myristic or myristoleic chain that must be removed before PVDI is secreted into the extracellular medium"]. So the probable PvdE substrate is acylated
   ferribactin.
 - Review (Ringel and Bruser 2018, full text): "The acylated ferribactin is most
   likely immediately translocated across the cytoplasmic membrane into the
@@ -41,8 +35,7 @@ biosynthesis reviews) and the cached publications.
   acylated ferribactin by PvdE has not yet been demonstrated in vitro"
   [PMID:30386787].
 - Secretion of mature pyoverdine to the medium is by a different system,
-  PvdRT-OpmQ [PMID:23126435 "Secretion of pyoverdine involves a recently
-  identified ATP-dependent efflux pump, PvdRT-OpmQ."]. PvdE is therefore an
+  PvdRT-OpmQ [source: PMID:23126435 "Secretion of pyoverdine involves a recently identified ATP-dependent efflux pump, PvdRT-OpmQ."]. PvdE is therefore an
   inner-membrane precursor exporter, not the siderophore secretion system.
 - Phenotypes downstream of pyoverdine loss: a PAO1 delta-pvdE mutant is
   avirulent in a mouse keratitis model [PMID:30252682]; these are indirect

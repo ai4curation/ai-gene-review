@@ -25,7 +25,7 @@ mechanistic enzymology is on mouse Nudt7; human data are limited to SGC structur
   the SGC/Weizmann covalent-probe paper expressed human NUDT7 (Methods: "Human NUDT7 (residues
   14–235) was cloned into pNIC28-Bsa4"), crystallised it and ran an acetyl-CoA hydrolysis assay
   (RapidFire MS) to measure inhibitor IC50s. Abstract-level quote:
-  [PMID:31060360 "Combining our approach with high-throughput crystallography allowed rapid progression to potent and selective probes for two enzymes, the deubiquitinase OTUB2 and the pyrophosphatase NUDT7."]
+  [source: PMID:31060360 "Combining our approach with high-throughput crystallography allowed rapid progression to potent and selective probes for two enzymes, the deubiquitinase OTUB2 and the pyrophosphatase NUDT7."]
   The organism and the substrate (acetyl-CoA) are only in the full text (PMC6556873), so a curator
   must cite the methods; acetyl-CoA is within the GO:0010945 definition ("an acyl-coenzyme A or
   its derivatives + H2O = adenosine 3',5'-bisphosphate + an acyl-4'-phosphopantetheine").
@@ -36,21 +36,21 @@ mechanistic enzymology is on mouse Nudt7; human data are limited to SGC structur
   also returns an SGC Target Enabling Package (Figshare 2018, not in PubMed) reporting a catalytic
   assay on recombinant human NUDT7. Supports MF but cannot be cited as PMID.
 - Weak/indirect human-cell data:
-  [PMID:39159514 "the downregulation of nudt7 transcriptional expression triggered the reduction of Ace-CoA hydrolase activity"]
+  [source: PMID:39159514 "the downregulation of nudt7 transcriptional expression triggered the reduction of Ace-CoA hydrolase activity"]
   (HepG2, PFOA/PFOS exposure; correlative, not an assay of the purified enzyme) — not sufficient alone.
 
 ### CC
 
 - No published localisation of the **human** protein in human cells found. The peroxisome
   evidence is mouse NUDT7alpha-RFP in HeLa cells
-  [PMID:11415433 "Transfection of HeLa cells with a vector expressing the Nudt7alpha gene fused to the C-terminus of red fluorescent protein showed that NUDT7alpha, like Pcd1p, was a peroxisomal enzyme."]
+  [source: PMID:11415433 "Transfection of HeLa cells with a vector expressing the Nudt7alpha gene fused to the C-terminus of red fluorescent protein showed that NUDT7alpha, like Pcd1p, was a peroxisomal enzyme."]
   — human cells, mouse protein → ISS for human, correctly coded as such today.
   (Human Protein Atlas subcellular data, if any, were not checked here.)
 
 ### BP
 
 - Human loss-of-function: siRNA in human chondrocytes
-  [PMID:30143643 "Knockdown of NUDT7 in normal human chondrocytes results in the disruption of lipid homeostasis."]
+  [source: PMID:30143643 "Knockdown of NUDT7 in normal human chondrocytes results in the disruption of lipid homeostasis."]
   This is a downstream phenotype (lipid accumulation, IL-1beta, apoptosis via PGAM1) with no link to
   NUDT7's own catalytic step; fails the participation test for any process term (CLAUDE.md
   "Do not add what curators deliberately declined to add"). Do not annotate a BP from it.
@@ -62,23 +62,23 @@ human substrate specificity.
 
 ## Non-human evidence behind the ISS rows (all from mouse Q99P30)
 
-- [PMID:11415433 "NUDT7alpha is also a CoA diphosphatase of the nudix hydrolase family, and hydrolyses CoA, CoA esters and oxidized CoA with similar efficiences, yielding 3',5'-ADP and the corresponding 4'-phosphopantetheine derivative as products."]
-  [PMID:11415433 "Activity was optimal at pH 8.0 with 5 mM Mg(2+) or Mn(2+) ions"]
+- [source: PMID:11415433 "NUDT7alpha is also a CoA diphosphatase of the nudix hydrolase family, and hydrolyses CoA, CoA esters and oxidized CoA with similar efficiences, yielding 3',5'-ADP and the corresponding 4'-phosphopantetheine derivative as products."]
+  [source: PMID:11415433 "Activity was optimal at pH 8.0 with 5 mM Mg(2+) or Mn(2+) ions"]
   → GO:0010945, GO:0015938, GO:0046356, Mg2+ binding, peroxisome.
-- [PMID:18799520 "Here we show that mouse NUDT7alpha mainly acts as an acyl-CoA diphosphatase, with highest activity towards medium-chain acyl-CoAs, and much lower activity with CoASH."]
+- [source: PMID:18799520 "Here we show that mouse NUDT7alpha mainly acts as an acyl-CoA diphosphatase, with highest activity towards medium-chain acyl-CoAs, and much lower activity with CoASH."]
   → GO:0036114 medium-chain fatty-acyl-CoA catabolic process, GO:0044580, GO:1902859; note this
   contradicts the 2001 "similar efficiencies" claim and argues CoA catabolism per se is secondary.
-- [PMID:29378847 "Nudt19 and Nudt7 possess conserved Nudix and CoA signature sequences and specifically hydrolyze the diphosphate bond of free CoA and acyl-CoAs to form 3',5'-ADP and 4'-(acyl)phosphopantetheine."]
+- [source: PMID:29378847 "Nudt19 and Nudt7 possess conserved Nudix and CoA signature sequences and specifically hydrolyze the diphosphate bond of free CoA and acyl-CoAs to form 3',5'-ADP and 4'-(acyl)phosphopantetheine."]
   → succinyl-CoA, malonyl-CoA, propionyl-CoA catabolic/metabolic (in vitro substrate panel), Mg binding.
-- In vivo (mouse liver): [PMID:30846528 "Nudt7 overexpression did not change total CoA levels, but decreased the concentration of short-chain acyl-CoAs and choloyl-CoA in fasted livers"];
-  [PMID:36436558 "This effect is driven by the male-specific accumulation of medium-chain dicarboxylic acyl-CoAs, which are produced from the β-oxidation of dicarboxylic fatty acids."]
+- In vivo (mouse liver): [source: PMID:30846528 "Nudt7 overexpression did not change total CoA levels, but decreased the concentration of short-chain acyl-CoAs and choloyl-CoA in fasted livers"];
+  [source: PMID:36436558 "This effect is driven by the male-specific accumulation of medium-chain dicarboxylic acyl-CoAs, which are produced from the β-oxidation of dicarboxylic fatty acids."]
 - dpCoA-capped RNA (mouse protein, in vitro screen; species confirmed from full text "screen all mouse Nudix proteins"):
-  [PMID:32432673 "we identified seven Nudix proteins-Nudt2, Nudt7, Nudt8, Nudt12, Nudt15, Nudt16 and Nudt19, to possess deCoAping activity in vitro."]
+  [source: PMID:32432673 "we identified seven Nudix proteins-Nudt2, Nudt7, Nudt8, Nudt12, Nudt15, Nudt16 and Nudt19, to possess deCoAping activity in vitro."]
   Not in GOA; a dpCoA-cap decapping term would be non-core at most (peroxisomal enzyme vs nuclear/cytoplasmic RNA).
 - NOT m7G-cap decapping and snoRNA binding: mouse IDA from PMID:21070968 (Song 2010, Nudt16/Dcp2
   paper). The abstract does not mention Nudt7; full text was not retrievable. The NOT is consistent
   with the later screen, where Nudt7 is absent from the decapping list
-  [PMID:23353937 "six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity in vitro"].
+  [source: PMID:23353937 "six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity in vitro"].
   snoRNA binding (U8) for a peroxisomal matrix enzyme looks like an in vitro control result.
 
 ## Per-row verdicts (NUDT7-goa.tsv)

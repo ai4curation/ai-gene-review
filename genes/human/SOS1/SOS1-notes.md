@@ -8,24 +8,24 @@
 
 ## Molecular function
 
-- Ras GEF: [PMID:8493579 "This hSos1 domain specifically stimulated guanine nucleotide exchange on mammalian Ras proteins in vitro."] [PMID:8493579 "Thus hSos1 is a guanine nucleotide exchange factor for Ras."]
-- Mechanism (structure of H-Ras:Sos): [PMID:9690470 "the insertion into Ras of an alpha-helix from Sos results in the displacement of the Switch 1 region of Ras, opening up the nucleotide-binding site"].
-- Allosteric Ras-GTP site (positive feedback): [PMID:12628188 "a highly conserved Ras binding site on SOS that is located distal to the active site and is specific for Ras.GTP"]; [PMID:15507210 "the DH-PH unit blocks the allosteric binding site for Ras and suppresses the activity of SOS"]; [PMID:18454158 "The activity of the SOS catalytic unit (SOS(cat)) is up to 500-fold higher when Ras is on membranes compared to rates in solution, because the allosteric Ras site anchors SOS(cat) to the membrane."]; [PMID:20133692 "the histone domain plays a dual role in occluding the allosteric site and in stabilizing the autoinhibitory conformation of the DH-PH unit"].
-- Autoinhibition by N and C termini: [PMID:9447984 "both the amino and the carboxyl terminus domains of Sos are involved in the negative regulation of its catalytic activity"].
-- Rac GEF (DH-PH; context dependent): [PMID:9438849 "the DH domain of Sos stimulated guanine nucleotide exchange on Rac but not Cdc42 in vitro and in vivo"]; [PMID:11777939 "Grb2 and E3b1 bind through their SH3 domains to the same binding site on Sos-1, thus determining the formation of either a Sos-1-Grb2 (S/G) or a Sos-1-E3b1-Eps8 (S/E/E8) complex, endowed with Ras- and Rac-specific GEF activities, respectively"]; [PMID:16520382 "p66shc, an adaptor protein that promotes oxidative stress, increases the rac1-specific GEF activity of sos1, resulting in rac1 activation"]. Deep research cautions that in vivo Rac catalysis is less secure than Ras exchange.
-- SH3-ligand (proline-rich tail): [PMID:8493579 "This interaction was mediated by the carboxyl-terminal domain of hSos1 and the Src homology 3 (SH3) domains of GRB2."]; [PMID:19323566 "the Grb2-Sos1 interaction is mediated through the combinatorial binding of nSH3 and cSH3 domains of Grb2 to various sites containing PXpsiPXR motifs within Sos1"]; [PMID:14679214 "The proline-rich Sos peptide retrieved only SH3 domain containing proteins as specific binding partners."]. Other SH3 partners: NCK1/NCK2 [PMID:10206341 "We found that exclusively the third (C-terminal) SH3 domain of Nck has the ability to bind to Sos."], Tks5/SH3PXD2A [PMID:19464300], HCK, CRK, PLCG1, PIK3R1, PACSIN3, SNX9, nebulin, UBASH3A (screens).
-- Multivalent condensate component with pLAT/GRB2 [PMID:27056844 "pLAT, Grb2, and Sos1 all colocalized within clusters, and clusters did not form if either Grb2 or Sos1 was omitted"].
+- Ras GEF: [source: PMID:8493579 "This hSos1 domain specifically stimulated guanine nucleotide exchange on mammalian Ras proteins in vitro."] [source: PMID:8493579 "Thus hSos1 is a guanine nucleotide exchange factor for Ras."]
+- Mechanism (structure of H-Ras:Sos): [source: PMID:9690470 "the insertion into Ras of an alpha-helix from Sos results in the displacement of the Switch 1 region of Ras, opening up the nucleotide-binding site"].
+- Allosteric Ras-GTP site (positive feedback): [source: PMID:12628188 "a highly conserved Ras binding site on SOS that is located distal to the active site and is specific for Ras.GTP"]; [source: PMID:15507210 "the DH-PH unit blocks the allosteric binding site for Ras and suppresses the activity of SOS"]; [source: PMID:18454158 "The activity of the SOS catalytic unit (SOS(cat)) is up to 500-fold higher when Ras is on membranes compared to rates in solution, because the allosteric Ras site anchors SOS(cat) to the membrane."]; [source: PMID:20133692 "the histone domain plays a dual role in occluding the allosteric site and in stabilizing the autoinhibitory conformation of the DH-PH unit"].
+- Autoinhibition by N and C termini: [source: PMID:9447984 "both the amino and the carboxyl terminus domains of Sos are involved in the negative regulation of its catalytic activity"].
+- Rac GEF (DH-PH; context dependent): [source: PMID:9438849 "the DH domain of Sos stimulated guanine nucleotide exchange on Rac but not Cdc42 in vitro and in vivo"]; [source: PMID:11777939 "Grb2 and E3b1 bind through their SH3 domains to the same binding site on Sos-1, thus determining the formation of either a Sos-1-Grb2 (S/G) or a Sos-1-E3b1-Eps8 (S/E/E8) complex, endowed with Ras- and Rac-specific GEF activities, respectively"]; [source: PMID:16520382 "p66shc, an adaptor protein that promotes oxidative stress, increases the rac1-specific GEF activity of sos1, resulting in rac1 activation"]. Deep research cautions that in vivo Rac catalysis is less secure than Ras exchange.
+- SH3-ligand (proline-rich tail): [source: PMID:8493579 "This interaction was mediated by the carboxyl-terminal domain of hSos1 and the Src homology 3 (SH3) domains of GRB2."]; [source: PMID:19323566 "the Grb2-Sos1 interaction is mediated through the combinatorial binding of nSH3 and cSH3 domains of Grb2 to various sites containing PXpsiPXR motifs within Sos1"]; [source: PMID:14679214 "The proline-rich Sos peptide retrieved only SH3 domain containing proteins as specific binding partners."]. Other SH3 partners: NCK1/NCK2 [source: PMID:10206341 "We found that exclusively the third (C-terminal) SH3 domain of Nck has the ability to bind to Sos."], Tks5/SH3PXD2A [PMID:19464300], HCK, CRK, PLCG1, PIK3R1, PACSIN3, SNX9, nebulin, UBASH3A (screens).
+- Multivalent condensate component with pLAT/GRB2 [source: PMID:27056844 "pLAT, Grb2, and Sos1 all colocalized within clusters, and clusters did not form if either Grb2 or Sos1 was omitted"].
 - HD region binds CSN3/COPS3, regulating SOS1 stability [PMID:30631038].
 
 ## Location
 
-- Cytosolic when inactive; recruited by GRB2 to activated RTKs at the cytoplasmic face of the plasma membrane [PMID:16520382 "The translocation of the grb2–sos1 complex from the cytosol to the membrane upon RTK activation allows the presentation of sos1 to ras"].
+- Cytosolic when inactive; recruited by GRB2 to activated RTKs at the cytoplasmic face of the plasma membrane [source: PMID:16520382 "The translocation of the grb2–sos1 complex from the cytosol to the membrane upon RTK activation allows the presentation of sos1 to ras"].
 
 ## Process
 
 - Core: Ras protein signal transduction downstream of RTKs (EGFR, PDGFR, FGFR, KIT, FLT3, MET, ERBB2/4, insulin/IGF1R, TRK), and immunoreceptors (TCR/LAT, BCR/BLNK, FCERI) — all Reactome events place GRB2:SOS1 as the Ras exchanger.
 - Rac signalling via EPS8/ABI1 tricomplex (non-canonical, secondary).
-- Disease: Noonan syndrome 4 (gain of function; mutations cluster in autoinhibitory interfaces) [PMID:17143282 "SOS1 mutations cluster at codons encoding residues implicated in the maintenance of SOS1 in its autoinhibited form."], [PMID:17143285 "Noonan syndrome-associated SOS1 mutations are hypermorphs encoding products that enhance RAS and ERK activation."]; hereditary gingival fibromatosis 1 (C-terminal frameshift) [PMID:11868160].
+- Disease: Noonan syndrome 4 (gain of function; mutations cluster in autoinhibitory interfaces) [source: PMID:17143282 "SOS1 mutations cluster at codons encoding residues implicated in the maintenance of SOS1 in its autoinhibited form."], [source: PMID:17143285 "Noonan syndrome-associated SOS1 mutations are hypermorphs encoding products that enhance RAS and ERK activation."]; hereditary gingival fibromatosis 1 (C-terminal frameshift) [PMID:11868160].
 
 ## Curation decisions (summary)
 
@@ -63,7 +63,7 @@ SOS1 was reviewed independently on main in PR #3319 while this review was in pro
 
 Journal for the GO annotation review of human SOS1 (Son of sevenless homolog 1),
 HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
-`[PMID:xxxx "verbatim supporting text"]` or from the UniProt record / deep-research file.
+`[source: PMID:xxxx "verbatim supporting text"]` or from the UniProt record / deep-research file.
 
 #### Identity and architecture
 
@@ -72,7 +72,7 @@ HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
   (DH) domain (aa 200-390) → pleckstrin-homology (PH) domain (aa 444-548) → N-terminal
   Ras-GEF/REM domain (aa 597-741) → Ras-GEF/CDC25 catalytic domain (aa 780-1019) →
   disordered proline-rich C-terminal tail (aa ~1019-1333).
-  [SOS1-deep-research-falcon.md "tandem histone folds → Dbl-homology (DH) domain → pleckstrin-homology (PH) domain → Ras exchanger motif (REM) → Cdc25 catalytic domain → proline-rich C-terminal tail"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: tandem histone folds → Dbl-homology (DH) domain → pleckstrin-homology (PH) domain → Ras exchanger motif (REM) → Cdc25 catalytic domain → proline-rich C-terminal tail]
 - PANTHER family PTHR23113 (GUANINE NUCLEOTIDE EXCHANGE FACTOR), subfamily PTHR23113:SF168
   (SON OF SEVENLESS HOMOLOG 1). Human paralog is SOS2. (UniProt DR lines)
 
@@ -80,24 +80,24 @@ HGNC:11187, gene ID 6654. Provenance for every assertion is given inline as
 
 - The founding paper isolated hSos1 and showed its CDC25-related domain complements yeast
   CDC25 and stimulates nucleotide exchange on Ras.
-  [PMID:8493579 "This hSos1 domain specifically stimulated guanine nucleotide exchange on mammalian Ras proteins in vitro"]
-  and [PMID:8493579 "Thus hSos1 is a guanine nucleotide exchange factor for Ras."]
+  [source: PMID:8493579 "This hSos1 domain specifically stimulated guanine nucleotide exchange on mammalian Ras proteins in vitro"]
+  and [source: PMID:8493579 "Thus hSos1 is a guanine nucleotide exchange factor for Ras."]
 - GRB2 links receptor tyrosine kinases to SOS1: interaction is via the SOS1 C-terminus and
   the GRB2 SH3 domains.
-  [PMID:8493579 "This interaction was mediated by the carboxyl-terminal domain of hSos1 and the Src homology 3 (SH3) domains of GRB2"]
+  [source: PMID:8493579 "This interaction was mediated by the carboxyl-terminal domain of hSos1 and the Src homology 3 (SH3) domains of GRB2"]
 - Mechanism: SOS1 does not synthesize/transfer GTP; the CDC25 helical hairpin engages Ras
   switch regions, disrupts nucleotide/Mg2+ binding, accelerates GDP release, and abundant
   cytosolic GTP then binds.
-  [SOS1-deep-research-falcon.md "Its CDC25 helical hairpin disrupts Ras switch-region/nucleotide–Mg²⁺ interactions, accelerates GDP/Mg²⁺ release, and stabilizes nucleotide-free Ras; abundant cellular GTP then binds passively."]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: Its CDC25 helical hairpin disrupts Ras switch-region/nucleotide–Mg²⁺ interactions, accelerates GDP/Mg²⁺ release, and stabilizes nucleotide-free Ras; abundant cellular GTP then binds passively.]
 - Substrates are the three canonical RAS isoforms (H-, N-, K-RAS).
-  [SOS1-deep-research-falcon.md "SOS1 can activate the three principal vertebrate RAS isoforms—H-RAS, N-RAS and K-RAS"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: SOS1 can activate the three principal vertebrate RAS isoforms—H-RAS, N-RAS and K-RAS]
 - Two Ras sites: catalytic (CDC25) and an allosteric REM–CDC25 site that binds Ras-GTP and
   gives positive feedback. Confirmed by MD/structure work.
-  [PMID:38188543 "SOS1 facilitates the exchange of GDP to GTP thereby leading to activation of KRAS"]
-  and [PMID:38188543 "The binding of GDP/GTP to KRAS at the REM/allosteric site of SOS1 regulates the activation of KRAS at CDC25/catalytic site by facilitating its exchange."]
+  [source: PMID:38188543 "SOS1 facilitates the exchange of GDP to GTP thereby leading to activation of KRAS"]
+  and [source: PMID:38188543 "The binding of GDP/GTP to KRAS at the REM/allosteric site of SOS1 regulates the activation of KRAS at CDC25/catalytic site by facilitating its exchange."]
 - SOS1:RAS forms a defined complex targetable by small molecules and nanobodies.
-  [PMID:25695162 "the discovery of three fragment binding sites on the Ras:SOS complex"]
-  [PMID:39043660 "inhibit or facilitate the formation of the SOS1•RAS complex and modulate the nucleotide exchange rate on this pivotal GTPase in vitro as well as RAS signalling in cellulo"]
+  [source: PMID:25695162 "the discovery of three fragment binding sites on the Ras:SOS complex"]
+  [source: PMID:39043660 "inhibit or facilitate the formation of the SOS1•RAS complex and modulate the nucleotide exchange rate on this pivotal GTPase in vitro as well as RAS signalling in cellulo"]
 
 Decision: GO:0005085 (all evidence codes: EXP/IDA/IBA/IEA/TAS) = ACCEPT, this is the core MF.
 The IBA (PANTHER:PTN000560991) sits on the RasGEF/CDC25 clade and is well grounded;
@@ -113,9 +113,9 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 #### Pathway position (RTK → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK)
 
 - SOS1 acts downstream of activated RTKs via GRB2 to load RAS with GTP.
-  [SOS1-deep-research-falcon.md "activated receptor tyrosine kinase (RTK) → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: activated receptor tyrosine kinase (RTK) → GRB2 → SOS1 → RAS-GTP → RAF → MEK → ERK]
 - EGF/insulin regulate distinct GRB2-SOS pools controlling Ras activation.
-  [PMID:8663461 "Insulin and epidermal growth factor (EGF) stimulate a rapid but transient increase in the amount of GTP bound to Ras"]
+  [source: PMID:8663461 "Insulin and epidermal growth factor (EGF) stimulate a rapid but transient increase in the amount of GTP bound to Ras"]
 - Decision: GO:0007173 (EGFR signaling), GO:0007265 (Ras protein signal transduction),
   GO:0007264 (small GTPase mediated signal transduction), GO:0051057 (pos reg of small
   GTPase signaling) = ACCEPT (core process / correct MF-linked processes).
@@ -126,11 +126,11 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 
 - SOS1 DH-PH domain and an EPS8-ABI1(E3B1)-SOS1 complex link Ras signaling to Rac activation.
   Laminin/dystroglycan → Grb2-Sos1-Rac1-PAK1-JNK cascade.
-  [PMID:16475793 "by way of Grb2-Sos1-Rac1-PAK1-JNK ultimately results in the phosphorylation of c-jun on Ser(65)"]
+  [source: PMID:16475793 "by way of Grb2-Sos1-Rac1-PAK1-JNK ultimately results in the phosphorylation of c-jun on Ser(65)"]
 - p66Shc-Sos1 promotes Rac1 activation (PMID:16520382 title "Sos-mediated activation of rac1 by p66shc").
 - The autonomous DH-domain Rho-GEF activity is contested; deep research flags it as
   context-dependent/less certain than the RAS-GEF assignment.
-  [SOS1-deep-research-falcon.md "whether its DH domain is an autonomous physiological RAC-GEF is contested and less certain"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: whether its DH domain is an autonomous physiological RAC-GEF is contested and less certain]
 - Decision: GO:0035022 (positive regulation of Rac protein signal transduction, IC) = ACCEPT
   as a genuine secondary function (RAC-directed exchange via DH-PH in complex).
 
@@ -138,7 +138,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 
 - Inactive SOS1 is cytosolic; catalysis occurs at the cytoplasmic face of the plasma membrane
   where lipid-anchored RAS resides.
-  [SOS1-deep-research-falcon.md "SOS1 is primarily cytosolic when inactive but performs Ras exchange at the cytosolic face of the plasma membrane"]
+  [file:human/SOS1/SOS1-deep-research-falcon.md; not found word for word: SOS1 is primarily cytosolic when inactive but performs Ras exchange at the cytosolic face of the plasma membrane]
 - Decision: GO:0005737 cytoplasm (IDA), GO:0005829 cytosol (IEA + many Reactome TAS),
   GO:0005886 plasma membrane (IBA is_active_in + Reactome TAS) = ACCEPT.
 - Neuronal/synaptic locations (GO:0043025 neuronal cell body, GO:0014069 postsynaptic
@@ -149,7 +149,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 
 - In reconstituted TCR signaling, pLAT-Grb2-Sos1 undergo phase separation into clusters that
   promote downstream signaling.
-  [PMID:27056844 "Upon addition of Grb2 and Sos1, submicron-sized clusters formed within 1 minute and gradually grew in size"]
+  [source: PMID:27056844 "Upon addition of Grb2 and Sos1, submicron-sized clusters formed within 1 minute and gradually grew in size"]
 - Decision: ACCEPT (documented distinct MF; DisProt IDA).
 
 #### Adaptor / SH3-domain binding
@@ -176,7 +176,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 
 - PMID:23027131 is "Wnt4 inhibits cell motility induced by oncogenic Ras" — a study of
   Ras/Wnt4/miR-24 in transformed cells, not of SOS1 acting on RNA Pol II.
-  [PMID:23027131 "we identified Wnt4 as an early target of Ras oncogenic signaling"]
+  [source: PMID:23027131 "we identified Wnt4 as an early target of Ras oncogenic signaling"]
 - SOS1 is a cytoplasmic RasGEF; it performs no step of RNA Pol II transcription. Any
   transcriptional effect is indirect (Ras→MAPK→transcription factors).
 - Decision: MARK_AS_OVER_ANNOTATED (indirect downstream effect; fails the participation test).
@@ -186,7 +186,7 @@ Q07889 correctly appears in its own WITH/FROM (experimental grounding on the tar
 - Mapped from the histone-fold InterPro signature. SOS1's histone folds are an intramolecular
   TANDEM pair (autoinhibitory regulatory module), not a heterodimerization interface with a
   partner protein. This InterPro2GO transfer is inappropriate for SOS1.
-  [PMID:15507210 title "Structural analysis of autoinhibition in the Ras activator Son of sevenless"]
+  "Structural analysis of autoinhibition in the Ras activator Son of sevenless" (PMID:15507210) (title)
 - Decision: REMOVE (demonstrably wrong IEA mapping for this protein).
 
 #### Downstream / pleiotropic processes (KEEP_AS_NON_CORE)
@@ -197,7 +197,7 @@ Real but context-specific or downstream of RAS activation, not SOS1's core funct
   signaling; GO:0007411 axon guidance; GO:0050900 leukocyte migration — SOS1 participates
   as the GRB2-recruited RasGEF node in each receptor pathway (Reactome/IEA). KEEP_AS_NON_CORE.
 - GO:0042110 T cell activation (IDA PMID:7737275): CD28 binds GRB2/SOS.
-  [PMID:7737275 "T cell antigen CD28 binds to the GRB-2/SOS complex, regulators of p21ras"] KEEP_AS_NON_CORE.
+  "T cell antigen CD28 binds to the GRB-2/SOS complex, regulators of p21ras" (PMID:7737275) KEEP_AS_NON_CORE.
 - GO:0042127 regulation of cell population proliferation (IDA PMID:9054499 oncogenic-Ras
   senescence; NAS PMID:38188543): downstream Ras-MAPK output. KEEP_AS_NON_CORE.
 - GO:0002931 response to ischemia; GO:0042552 myelination; GO:0014044 Schwann cell
@@ -207,7 +207,7 @@ Real but context-specific or downstream of RAS activation, not SOS1's core funct
 #### GTPase complex (GO:1905360, part_of, IPI PMID:25695162 & PMID:39043660)
 
 - SOS1 is a subunit of the RAS:SOS1 GTPase complex (ComplexPortal CPX-395/CPX-26660).
-  [PMID:25695162 "the discovery of three fragment binding sites on the Ras:SOS complex"]
+  [source: PMID:25695162 "the discovery of three fragment binding sites on the Ras:SOS complex"]
 - Decision: ACCEPT.
 
 #### Disease (context, not core GO function)

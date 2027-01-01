@@ -3,25 +3,25 @@
 ## Gene identity
 - D-beta-hydroxybutyrate dehydrogenase, mitochondrial (BDH; SDR9C1). HGNC:1027, EC 1.1.1.30.
 - Member of the short-chain dehydrogenase/reductase (SDR) family; NAD(P)-binding Rossmann fold
-  [file:human/BDH1/BDH1-uniprot.txt "Belongs to the short-chain dehydrogenases/reductases (SDR) family"].
+  [source: file:human/BDH1/BDH1-uniprot.txt "Belongs to the short-chain dehydrogenases/reductases (SDR) family"].
 - 343 aa precursor; N-terminal mitochondrial transit peptide 1..46; mature chain 47..343
   [file:human/BDH1/BDH1-uniprot.txt TRANSIT 1..46; CHAIN 47..343].
 
 ## Verified core biology
 - NAD+-dependent D-beta-hydroxybutyrate dehydrogenase catalysing the reversible interconversion
   of the two ketone bodies: (R)-3-hydroxybutanoate + NAD+ ⇌ acetoacetate + NADH + H+
-  [file:human/BDH1/BDH1-uniprot.txt "Reaction=(R)-3-hydroxybutanoate + NAD(+) = acetoacetate + NADH + H(+)"; EC=1.1.1.30].
+  [source: file:human/BDH1/BDH1-uniprot.txt "Reaction=(R)-3-hydroxybutanoate + NAD(+) = acetoacetate + NADH + H(+)"] (EC=1.1.1.30).
 - Terminal step of ketogenesis (making beta-hydroxybutyrate, the main circulating ketone) and the
   first step of ketolysis (regenerating acetoacetate in peripheral tissues). Reactome represents
   both directions: R-HSA-73912 (acetoacetate + NADH -> BHB, synthesis direction) and
   R-HSA-73920 (BHB + NAD+ -> acetoacetate, utilization direction). UniProt DR: Reactome
   R-HSA-77108 Utilization of Ketone Bodies; R-HSA-77111 Synthesis of Ketone Bodies.
 - Lipid-dependent enzyme: requires phosphatidylcholine as an allosteric activator
-  [file:human/BDH1/BDH1-uniprot.txt "Requires phosphatidylcholine as an allosteric"]
-  [PMID:8679568 "enzyme with a specific requirement of phosphatidylcholine (PC) for function"].
-- Homotetramer [file:human/BDH1/BDH1-uniprot.txt "Homotetramer"].
+  [source: file:human/BDH1/BDH1-uniprot.txt "Requires phosphatidylcholine as an allosteric"]
+  [source: PMID:8679568 "enzyme with a specific requirement of phosphatidylcholine (PC) for function"].
+- Homotetramer [source: file:human/BDH1/BDH1-uniprot.txt "Homotetramer"].
 - Localization: mitochondrion inner membrane / matrix side; also detected in matrix
-  [file:human/BDH1/BDH1-uniprot.txt "Mitochondrion inner membrane"].
+  [source: file:human/BDH1/BDH1-uniprot.txt "Mitochondrion inner membrane"].
 
 ## Experimental evidence
 - PMID:8679568 (Green et al. 1996, Biochemistry): expressed mature human heart BDH in Sf9 insect

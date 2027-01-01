@@ -18,18 +18,14 @@ the bottom, and it is not the one the estA review assumed.
 - SPI-2 type III secretion system effector of *Salmonella* Typhimurium, 408 aa.
   The N-terminal ~140 residues carry the translocation signal; the C-terminal
   domain is a GDSL/SGNH lipolytic-enzyme fold
-  [file:SALTY/sseJ/sseJ-uniprot.txt "Belongs to the 'GDSL' lipolytic enzyme
-  family."].
+  [source: file:SALTY/sseJ/sseJ-uniprot.txt "Belongs to the 'GDSL' lipolytic enzyme family."].
 - Within the GDSL superfamily its closest functional relatives are the
   glycerophospholipid:cholesterol acyltransferases (GCATs) of *Aeromonas* and
   *Vibrio*, not the carboxylesterases
-  [PMID:16177296 "SseJ has the most conservation of catalytic regions with
-  glycerophospholipid-cholesterol acyltransferase (GCAT) enzymes"].
+  [source: PMID:16177296 "SseJ has the most conservation of catalytic regions with glycerophospholipid-cholesterol acyltransferase (GCAT) enzymes"].
 - Catalytic triad Ser151 / Asp247 / His384, established by mutagenesis
-  [PMID:16177296 "These results suggest that Ser151, Asp247, and His384 residues
-  are members of a catalytic triad"]; each single substitution gives
-  [PMID:16177296 "an approximately fivefold reduction in activity compared to
-  that of wild-type His-SseJ"]. Ser153, the other serine of the G-D-S-L-S motif,
+  [source: PMID:16177296 "These results suggest that Ser151, Asp247, and His384 residues are members of a catalytic triad"]; each single substitution gives
+  [source: PMID:16177296 "an approximately fivefold reduction in activity compared to that of wild-type His-SseJ"]. Ser153, the other serine of the G-D-S-L-S motif,
   is not catalytic.
 
 ## Localization
@@ -37,42 +33,30 @@ the bottom, and it is not the one the estA review assumed.
 - Translocated across the vacuolar membrane into the host cytosol and retained on
   the cytoplasmic face of the *Salmonella*-containing vacuole (SCV), then
   redistributes along *Salmonella*-induced filaments (Sifs)
-  [PMID:12496192 "SseJ and SifB, localize to the SCV membrane in infected HEp-2
-  cells and subsequently traffic away from the SCV along"];
-  [PMID:12496192 "SseJ-HA colocalizes with LAMP-1 on Sifs upon bacterial
-  intracellular growth"].
+  [source: PMID:12496192 "SseJ and SifB, localize to the SCV membrane in infected HEp-2 cells and subsequently traffic away from the SCV along"];
+  [source: PMID:12496192 "SseJ-HA colocalizes with LAMP-1 on Sifs upon bacterial intracellular growth"].
 - Ectopically expressed SseJ goes to late endosomes/lysosomes
-  [PMID:18996344 "SseJ alone localized to membranous LAMP1 positive, late
-  endosomal/lysosomal vesicles"].
+  [source: PMID:18996344 "SseJ alone localized to membranous LAMP1 positive, late endosomal/lysosomal vesicles"].
 - The side of the membrane matters for the activity: SseJ is activated by
   cytosolic RhoA-GTP
-  [PMID:22740689 "SseJ is recruited to the cytoplasmic face of the host cell
-  phagosome membrane where it is activated upon binding the small GTPase, RhoA"].
+  [source: PMID:22740689 "SseJ is recruited to the cytoplasmic face of the host cell phagosome membrane where it is activated upon binding the small GTPase, RhoA"].
 - Catalytic-triad mutants still translocate and still localize correctly
-  [PMID:16177296 "the ability to localize to vacuolar membranes is not a
-  consequence of enzymatic activity"], so localization and catalysis are
+  [source: PMID:16177296 "the ability to localize to vacuolar membranes is not a consequence of enzymatic activity"], so localization and catalysis are
   separable.
 - UniProt's "Secreted" subcellular location (SL-0243, mapped to GO:0005576
   extracellular region by GO_REF:0000044) records T3SS export. No study places a
   pool of SseJ free in the SCV lumen or in the extracellular medium; the
   flat file itself frames the export as delivery into the host cytosol
-  [file:SALTY/sseJ/sseJ-uniprot.txt "Secreted via type III secretion system 2
-  (SPI-2 T3SS), and delivered into the host cytoplasm."].
+  [source: file:SALTY/sseJ/sseJ-uniprot.txt "Secreted via type III secretion system 2 (SPI-2 T3SS), and delivered into the host cytoplasm."].
 
 ## Biochemistry
 
 Three activities have been reported, and they are not of equal standing.
 
 1. **Deacylase / carboxylesterase (hydrolase).** Purified His-SseJ hydrolyses
-   *p*-nitrophenyl butyrate [PMID:16177296 "demonstrating that SseJ functions as
-   a deacylase"], and *p*-nitrophenyl palmitate hydrolysis is the readout used
-   for RhoA activation [PMID:19887681 "Lipase activity was strongly stimulated in
-   the presence of RhoA with an activation profile corresponding to fractions
-   containing the SseJ-RhoA complex"]. Both substrates are chromogenic surrogates,
-   not lipids, and the authors say so [PMID:16177296 "The PNPB substrate is not
-   likely to be physiologic for either protein but was chosen because it is water
-   soluble"]. The rate is also low: [PMID:16177296 "indicating that the activity of
-   SseJ in this assay is approximately 10-fold lower"] than purified *A.
+   *p*-nitrophenyl butyrate [source: PMID:16177296 "demonstrating that SseJ functions as a deacylase"], and *p*-nitrophenyl palmitate hydrolysis is the readout used
+   for RhoA activation [source: PMID:19887681 "Lipase activity was strongly stimulated in the presence of RhoA with an activation profile corresponding to fractions containing the SseJ-RhoA complex"]. Both substrates are chromogenic surrogates,
+   not lipids, and the authors say so [source: PMID:16177296 "The PNPB substrate is not likely to be physiologic for either protein but was chosen because it is water soluble"]. The rate is also low: [source: PMID:16177296 "indicating that the activity of SseJ in this assay is approximately 10-fold lower"] than purified *A.
    salmonicida* GCAT. So "lipase activity" (GO:0016298, hydrolysis of a lipid) is
    not what was measured; carboxylesterase activity is.
 
@@ -80,34 +64,24 @@ Three activities have been reported, and they are not of equal standing.
    physiological reaction, and it is directly demonstrated with identified
    products. Liposomes of DOPC/cholesterol/oleic acid plus purified SseJ and
    GTP-gamma-S-loaded RhoA, analysed by TLC:
-   [PMID:19887681 "SseJ efficiently converted DOPC and cholesterol to
-   lyso-phosphatidylcholine (lyso-PC) and cholesterol ester (CE)"], with no
+   [source: PMID:19887681 "SseJ efficiently converted DOPC and cholesterol to lyso-phosphatidylcholine (lyso-PC) and cholesterol ester (CE)"], with no
    activity for SseJ alone. The acyl donor is the sn-1 position of the
-   glycerophospholipid [PMID:19887681 "We found that the GCAT activity of
-   activated SseJ specifically cleaved the sn-1 position"], and the acyl acceptor
+   glycerophospholipid [source: PMID:19887681 "We found that the GCAT activity of activated SseJ specifically cleaved the sn-1 position"], and the acyl acceptor
    is cholesterol, with the product confirmed chemically
-   [PMID:19887681 "Analysis of the fluorescent reaction products by TLC confirmed
-   the formation of a fluorescent BODIPY"] ...
-   [PMID:19887681 "modified cholesterol ester species in the presence of PEDA1"].
+   [source: PMID:19887681 "Analysis of the fluorescent reaction products by TLC confirmed the formation of a fluorescent BODIPY"] ...
+   [source: PMID:19887681 "modified cholesterol ester species in the presence of PEDA1"].
    No CoA is present in these assays: the acyl donor is the phospholipid. The
    reaction is therefore EC 2.3.1.43 (phosphatidylcholine-sterol
    O-acyltransferase, GO:0004607), **not** the CoA-dependent sterol
    O-acyltransferase reaction of SOAT/ACAT (GO:0034736: "acyl-CoA + cholesterol =
    a cholesterol ester + CoA").
    Independently, in cells and during infection:
-   [PMID:18333886 "Here we show that the SPI-2 effector SseJ esterifies
-   cholesterol in vitro, in cells and during infection."], and wild type versus
-   DeltasseJ infection [PMID:18333886 "led to higher levels of cholesterol ester
-   production in HeLa cells and RAW macrophages and were shown to increase levels
-   of lipid droplets"]. UniProt's own synthesis:
-   [file:SALTY/sseJ/sseJ-uniprot.txt "Has both deacylase and esterification
-   activities in vitro, but esterification is probably the dominant activity in
-   host cells."]
+   [source: PMID:18333886 "Here we show that the SPI-2 effector SseJ esterifies cholesterol in vitro, in cells and during infection."], and wild type versus
+   DeltasseJ infection [source: PMID:18333886 "led to higher levels of cholesterol ester production in HeLa cells and RAW macrophages and were shown to increase levels of lipid droplets"]. UniProt's own synthesis:
+   [source: file:SALTY/sseJ/sseJ-uniprot.txt "Has both deacylase and esterification activities in vitro, but esterification is probably the dominant activity in host cells."]
 
 3. **Phospholipase A1.** Asserted in the literature as part of the family
-   repertoire [PMID:19887681 "SseJ belongs to the GDSL like lipolytic enzyme
-   family and exhibits basal deacylase, phospholipase and
-   glycerophospholipid-cholesterol acyltransferase (GCAT) activity in vitro"], but
+   repertoire [source: PMID:19887681 "SseJ belongs to the GDSL like lipolytic enzyme family and exhibits basal deacylase, phospholipase and glycerophospholipid-cholesterol acyltransferase (GCAT) activity in vitro"], but
    I did not find an assay on SseJ in which a free fatty acid is the product. The
    sn-1 cleavage experiments were run with cholesterol present and gave the
    cholesteryl ester, i.e. transesterification. I have not asserted a
@@ -117,15 +91,11 @@ Three activities have been reported, and they are not of equal standing.
 
 - SseJ is a sensor, not a modifier, of the Rho switch: it binds GTP-loaded RhoA
   and RhoC but has no GEF or GAP activity
-  [PMID:19887681 "indicating that SseJ does not function as a GAP or GEF for
-  RhoA"], and RhoA-GTP stimulates its activity ~5-fold over RhoA-GDP.
-- [PMID:22740689 "only the GTP-bound form of RhoA family members stimulates
-  enzymatic activity"]; the binding site overlaps the mammalian effector site
-  [PMID:22740689 "SseJ competes effectively with Rhotekin, ROCK, and PKN1 in
-  binding to a similar RhoA surface"].
+  [source: PMID:19887681 "indicating that SseJ does not function as a GAP or GEF for RhoA"], and RhoA-GTP stimulates its activity ~5-fold over RhoA-GDP.
+- [source: PMID:22740689 "only the GTP-bound form of RhoA family members stimulates enzymatic activity"]; the binding site overlaps the mammalian effector site
+  [source: PMID:22740689 "SseJ competes effectively with Rhotekin, ROCK, and PKN1 in binding to a similar RhoA surface"].
 - Binding is needed for both targeting and virulence
-  [PMID:22740689 "SseJ binding to RhoA is required for recruitment of SseJ to the
-  endosomal network and for full Salmonella virulence"].
+  [source: PMID:22740689 "SseJ binding to RhoA is required for recruitment of SseJ to the endosomal network and for full Salmonella virulence"].
 - So the GTPase-binding is a genuine, informative molecular function (allosteric
   activation + membrane targeting), not a bare interaction. GO:0017048 "Rho GTPase
   binding" has been merged into GO:0031267 small GTPase binding (checked via
@@ -134,19 +104,14 @@ Three activities have been reported, and they are not of equal standing.
 ## Cellular consequences and virulence
 
 - Esterifying membrane cholesterol depletes free cholesterol
-  [PMID:18333886 "Ectopic expression of SseJ reduced cholesterol levels in
-  cellular membranes"], which antagonizes SifA
-  [file:SALTY/sseJ/sseJ-uniprot.txt "abrogates the ability of SifA to associate
-  with cholesterol and LAMP-1 vesicles."].
+  [source: PMID:18333886 "Ectopic expression of SseJ reduced cholesterol levels in cellular membranes"], which antagonizes SifA
+  [source: file:SALTY/sseJ/sseJ-uniprot.txt "abrogates the ability of SifA to associate with cholesterol and LAMP-1 vesicles."].
 - Catalysis, not mere presence, drives the phenotypes: catalytic mutants fail to
   down-regulate Sif formation and fail to restore vacuolar-membrane loss to a
-  *sifA sseJ* double mutant [PMID:16177296 "provides strong evidence that the
-  function of SseJ is to modify the SCV membrane"], and
-  [PMID:16177296 "catalytically inactive SseJ mutants demonstrated a virulence
-  defect in mice"].
+  *sifA sseJ* double mutant [source: PMID:16177296 "provides strong evidence that the function of SseJ is to modify the SCV membrane"], and
+  [source: PMID:16177296 "catalytically inactive SseJ mutants demonstrated a virulence defect in mice"].
 - Co-expression with SifA drives endosomal tubulation, and that too needs the
-  triad [PMID:18996344 "These results demonstrate that the enzymatic activity of
-  SseJ is essential for ET formation"].
+  triad [source: PMID:18996344 "These results demonstrate that the enzymatic activity of SseJ is essential for ET formation"].
 
 ## PANTHER placement (checked 2026-11-06)
 

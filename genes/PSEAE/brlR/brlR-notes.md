@@ -6,15 +6,9 @@ only, PMC full text not returned by the PubMed MCP).
 
 ## Function
 
-- MerR-family regulator required for biofilm drug tolerance [PMID:22730129 "the
-  transcriptional regulator BrlR, a member of the MerR family of multidrug transport
-  activators, plays a role in the high-level drug tolerance of biofilms"].
-- Represses oprH-phoPQ; EMSA on the oprH promoter [PMID:23935054 "our findings
-  indicate that BrlR is involved in transcriptional regulation of the oprH-phoPQ
-  operon, acting as a repressor"].
-- Binds own promoter and c-di-GMP [PMID:24612375 "BrlR binds to its own promoter";
-  "BrlR was found to bind c-di-GMP in vitro at a ratio of one c-di-GMP per two
-  BrlR"]. Added as NEW GO:0035438 cyclic-di-GMP binding (IDA).
+- MerR-family regulator required for biofilm drug tolerance [source: PMID:22730129 "the transcriptional regulator BrlR, a member of the MerR family of multidrug transport activators, plays a role in the high-level drug tolerance of biofilms"].
+- Represses oprH-phoPQ; EMSA on the oprH promoter [source: PMID:23935054 "our findings indicate that BrlR is involved in transcriptional regulation of the oprH-phoPQ operon, acting as a repressor"].
+- Binds own promoter and c-di-GMP [source: PMID:24612375 "BrlR binds to its own promoter"] [source: PMID:24612375 "BrlR was found to bind c-di-GMP in vitro at a ratio of one c-di-GMP per two BrlR"]. Added as NEW GO:0035438 cyclic-di-GMP binding (IDA).
 - Activates mexAB-oprM, mexEF-oprN and ABC transporters by direct promoter binding
   (UniProt FUNCTION, PubMed:23687276, 24612375, 29180529).
 

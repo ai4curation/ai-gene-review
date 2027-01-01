@@ -15,10 +15,7 @@ the cached `publications/PMID_*.md` records.
 SOAT was cloned and characterized by Geyer and colleagues. In stably transfected
 HEK293 cells it mediates sodium-dependent uptake of the three canonical steroid
 sulfates with low-micromolar affinity
-[PMID:17491011 "We established a stable SOAT-HEK293 cell line that showed
-sodium-dependent transport of dehydroepiandrosterone sulfate, estrone-3-sulfate,
-and pregnenolone sulfate with apparent K(m) values of 28.7, 12.0, and 11.3
-microm, respectively."].
+[source: PMID:17491011 "We established a stable SOAT-HEK293 cell line that showed sodium-dependent transport of dehydroepiandrosterone sulfate, estrone-3-sulfate, and pregnenolone sulfate with apparent K(m) values of 28.7, 12.0, and 11.3 microm, respectively."].
 UniProt records the symport stoichiometry as 2 Na+ per steroid sulfate
 (e.g. Rhea:RHEA:71083 for estrone 3-sulfate).
 
@@ -26,65 +23,41 @@ The substrate spectrum was extended by LC-MS/MS-based transport assays to
 17alpha-hydroxypregnenolone sulfate, 17beta-estradiol-17-sulfate, androsterone
 sulfate, epiandrosterone sulfate, testosterone sulfate, epitestosterone sulfate
 and 5alpha-dihydrotestosterone sulfate, and the structural requirements were
-defined [PMID:28951227 "The sodium-dependent organic anion transporter SOAT/Soat
-shows highly specific transport activity for sulfated steroids."],
-[PMID:28951227 "SOAT substrates from the group of sulfated steroids are
-characterized by a planar and lipophilic steroid backbone in trans-trans-trans
-conformation of the rings and a negatively charged mono-sulfate group at
-positions 3' or 17' with flexibility for alpha- or beta- orientation."] — note
+defined [source: PMID:28951227 "The sodium-dependent organic anion transporter SOAT/Soat shows highly specific transport activity for sulfated steroids."],
+[source: PMID:28951227 "SOAT substrates from the group of sulfated steroids are characterized by a planar and lipophilic steroid backbone in trans-trans-trans conformation of the rings and a negatively charged mono-sulfate group at positions 3' or 17' with flexibility for alpha- or beta- orientation."] — note
 that a second sulfate group abolishes recognition (17beta-estradiol-3,17-disulfate
 is not transported).
 
 Beta-estradiol-3-sulfate and androstenediol-3-sulfate were added as substrates in
-the testis study [PMID:23667501 "Additionally, β-estradiol-3-sulfate and
-androstenediol-3-sulfate were identified as novel SOAT substrates."], and the
+the testis study [source: PMID:23667501 "Additionally, β-estradiol-3-sulfate and androstenediol-3-sulfate were identified as novel SOAT substrates."], and the
 placental estriol precursor 16alpha-OH-DHEAS is a low-affinity substrate
-[PMID:24717977 "stably transfected SOAT- and NTCP-HEK293 cells showed uptake only
-under sodium conditions with Km of 319.0 ± 59.5 μM and Vmax of 1465.8 ± 118.8
-pmol/mg protein/min for SOAT"].
+[source: PMID:24717977 "stably transfected SOAT- and NTCP-HEK293 cells showed uptake only under sodium conditions with Km of 319.0 ± 59.5 μM and Vmax of 1465.8 ± 118.8 pmol/mg protein/min for SOAT"].
 
 The current review of the field states the specificity plainly
-[PMID:37373074 "The sodium-dependent organic anion transporter (SOAT, gene symbol
-SLC10A6) specifically transports 3'- and 17'-monosulfated steroid hormones, such
-as estrone sulfate and dehydroepiandrosterone sulfate, into specific target
-cells."].
+[source: PMID:37373074 "The sodium-dependent organic anion transporter (SOAT, gene symbol SLC10A6) specifically transports 3'- and 17'-monosulfated steroid hormones, such as estrone sulfate and dehydroepiandrosterone sulfate, into specific target cells."].
 
 ### Bile acids: the decisive specificity question for this review
 
 SOAT sits in the bile acid:sodium symporter (BASS, SLC10) family and is the
 closest paralog of ASBT (48% identity), but the canonical bile acids are **not**
-substrates [PMID:17491011 "Although bile acids, such as taurocholic acid, cholic
-acid, and chenodeoxycholic acid, were not substrates of SOAT, the sulfoconjugated
-bile acid taurolithocholic acid-3-sulfate was transported by SOAT-HEK293 cells in
-a sodium-dependent manner and showed competitive inhibition of SOAT transport with
-an apparent K(i) value of 0.24 mum."],
-[PMID:34079822 "In addition, sodium-dependent organic anion transporter SOAT
-specifically transports sulfated steroid hormones, but not bile acids."].
+substrates [source: PMID:17491011 "Although bile acids, such as taurocholic acid, cholic acid, and chenodeoxycholic acid, were not substrates of SOAT, the sulfoconjugated bile acid taurolithocholic acid-3-sulfate was transported by SOAT-HEK293 cells in a sodium-dependent manner and showed competitive inhibition of SOAT transport with an apparent K(i) value of 0.24 mum."],
+[source: PMID:34079822 "In addition, sodium-dependent organic anion transporter SOAT specifically transports sulfated steroid hormones, but not bile acids."].
 
 Reactome itself makes the same point in the summary of the very reaction that
 grounds its TAS annotations
-[Reactome:R-HSA-433089 "Unlike the other SLC10A gene products, SOAT shows no
-affinity for binding bile acids. However, SOAT is able to transport
-sulpho-conjugated bile acids such as taurolithocholate 3-sulphate (Geyer J et al,
-2007)."].
+[source: Reactome:R-HSA-433089 "Unlike the other SLC10A gene products, SOAT shows no affinity for binding bile acids. However, SOAT is able to transport sulpho-conjugated bile acids such as taurolithocholate 3-sulphate (Geyer J et al, 2007)."].
 
 **However, the bile-acid terms are not simply false for SOAT.** The systematic
 three-carrier comparison found that taurolithocholic acid — an unsulfated,
 taurine-conjugated bile salt — *is* a sodium-dependent SOAT substrate, with Km
 19.3 uM, comparable to NTCP (18.4 uM) and ASBT (5.9 uM)
-[PMID:34079822 "Surprisingly, SOAT showed significant sodium-dependent uptake of
-TLC and, therefore, TLC is the only common substrate of all three carriers NTCP,
-ASBT and SOAT, identified so far."]. The restriction is positional: additional
+[source: PMID:34079822 "Surprisingly, SOAT showed significant sodium-dependent uptake of TLC and, therefore, TLC is the only common substrate of all three carriers NTCP, ASBT and SOAT, identified so far."]. The restriction is positional: additional
 7'/12' hydroxylation abolishes it
-[PMID:34079822 "This is, however, not possible when TLC is additionally
-hydroxylated at the 7′ and/or 12’ positions, as it is the case for the BAs TCA,
-TCDCA, or TDCA, which all are not transported by SOAT."].
+[source: PMID:34079822 "This is, however, not possible when TLC is additionally hydroxylated at the 7′ and/or 12’ positions, as it is the case for the BAs TCA, TCDCA, or TDCA, which all are not transported by SOAT."].
 
 Crucially for reviewing the IBA rows, the authors explicitly leave the
 evolutionary question open
-[PMID:34079822 "However, the question if TLC was also a substrate of the common
-NTCP/ASBT/SOAT ancestor or if all three carriers later acquired the TLC transport
-function cannot be finally answered."].
+[source: PMID:34079822 "However, the question if TLC was also a substrate of the common NTCP/ASBT/SOAT ancestor or if all three carriers later acquired the TLC transport function cannot be finally answered."].
 
 **Consequence for the IBA node placement.** The IBA rows for GO:0008508 and
 GO:0015721 derive from PANTHER:PTN000040761, the node ancestral to the
@@ -101,17 +74,11 @@ implication that this is what SOAT is *for*.
 ### Localization
 
 Sorting studies place the protein at the plasma membrane
-[PMID:37373074 "Sorting studies in transfected HEK293 cells clearly localized the
-SOAT protein to the plasma membrane [1,13,35,36]."],
-[PMID:28743544 "SOAT (gene name SLC10A6 in man and Slc10a6 in mice) is a plasma
-membrane transporter for sulfated steroids, which is highly expressed in germ
-cells of the testis."].
+[source: PMID:37373074 "Sorting studies in transfected HEK293 cells clearly localized the SOAT protein to the plasma membrane [1,13,35,36]."],
+[source: PMID:28743544 "SOAT (gene name SLC10A6 in man and Slc10a6 in mice) is a plasma membrane transporter for sulfated steroids, which is highly expressed in germ cells of the testis."].
 In placenta, SOAT is at the apical (maternal-facing microvillous) membrane of
 syncytiotrophoblasts and in vessel endothelium
-[PMID:24717977 "Immunohistochemical studies and in situ hybridization of formalin
-fixed and paraffin embedded sections of human late term placenta showed expression
-of SOAT in syncytiotrophoblasts, predominantly at the apical membrane as well as
-in the vessel endothelium."].
+[source: PMID:24717977 "Immunohistochemical studies and in situ hybridization of formalin fixed and paraffin embedded sections of human late term placenta showed expression of SOAT in syncytiotrophoblasts, predominantly at the apical membrane as well as in the vessel endothelium."].
 All functional assays are uptake assays on intact cells, which independently
 require the carrier to be in the plasma membrane. UniProt records only the generic
 `Membrane` location (multi-pass), consistent with the IEA GO:0016020 row.
@@ -119,42 +86,33 @@ require the carrier to be in the plasma membrane. UniProt records only the gener
 ### Expression and physiology
 
 Testis-dominant, with placenta and pancreas next
-[PMID:17491011 "SOAT mRNA is most highly expressed in testis. Relatively high SOAT
-expression was also detected in placenta and pancreas."]. In testis the protein is
+[source: PMID:17491011 "SOAT mRNA is most highly expressed in testis. Relatively high SOAT expression was also detected in placenta and pancreas."]. In testis the protein is
 in germ cells (zygotene/pachytene spermatocytes, round spermatids), and expression
 is reduced in disorders of spermatogenesis
-[PMID:23667501 "Only SOAT was significantly lower expressed in biopsies showing
-hypospermatogenesis."].
+[source: PMID:23667501 "Only SOAT was significantly lower expressed in biopsies showing hypospermatogenesis."].
 
 The proposed physiological role is delivery of circulating, biologically inert
 steroid sulfates into target cells for intracrine reactivation by steroid
 sulfatase. Note that the knockout does **not** support a required role in
 reproduction
-[PMID:28743544 "However, the Slc10a6-/- knockout mice were fertile, produced
-normal litter sizes, and had normal spermatogenesis and sperm vitality."], although
+[source: PMID:28743544 "However, the Slc10a6-/- knockout mice were fertile, produced normal litter sizes, and had normal spermatogenesis and sperm vitality."], although
 male knockouts have raised serum cholesterol sulfate
-[PMID:28743544 "Interestingly, male Slc10a6-/- knockout mice showed significantly
-higher serum levels for cholesterol sulfate compared to their wildtype controls."].
+[source: PMID:28743544 "Interestingly, male Slc10a6-/- knockout mice showed significantly higher serum levels for cholesterol sulfate compared to their wildtype controls."].
 This is the reason no spermatogenesis or hormone-biosynthesis process term is
 proposed here.
 
 A disease-relevant consequence of the transport activity: SOAT expression renders
 breast cancer cells responsive to estrone-3-sulfate
-[PMID:30186172 "Hormone-dependent breast cancer T47D cells, stably transfected
-with SOAT, showed significant proliferation after incubation with E1S at
-physiologically relevant concentrations."]. This is a downstream consequence of substrate
+[source: PMID:30186172 "Hormone-dependent breast cancer T47D cells, stably transfected with SOAT, showed significant proliferation after incubation with E1S at physiologically relevant concentrations."]. This is a downstream consequence of substrate
 uptake, not a separate SOAT activity, so it is not annotated.
 
 ### Protein interactions
 
 SOAT homo- and heterodimerizes within the SLC10 family
-[PMID:31256060 "Heterodimerization was observed for most of the SLC10 carrier
-combinations."]. With NTCP it co-localizes and co-immunoprecipitates, but unlike
+[source: PMID:31256060 "Heterodimerization was observed for most of the SLC10 carrier combinations."]. With NTCP it co-localizes and co-immunoprecipitates, but unlike
 SLC10A4 it does not impair NTCP transport
-[PMID:22029531 "SLC10A4 and SLC10A6 co-immunoprecipitated with NTCP, demonstrating
-that heteromeric complexes can be formed between SLC10A family members in vitro."],
-[PMID:22029531 "whereas expression of SLC10A6 or NTCP E257N, an inactive mutant,
-did not affect NTCP function."].
+[source: PMID:22029531 "SLC10A4 and SLC10A6 co-immunoprecipitated with NTCP, demonstrating that heteromeric complexes can be formed between SLC10A family members in vitro."],
+[source: PMID:22029531 "whereas expression of SLC10A6 or NTCP E257N, an inactive mutant, did not affect NTCP function."].
 This is targeted, informative interaction evidence — and it is not the source of
 any GOA row. The 144 `GO:0005515 protein binding` rows all come from the HuRI
 proteome-scale binary interactome map [PMID:32296183], give no functional

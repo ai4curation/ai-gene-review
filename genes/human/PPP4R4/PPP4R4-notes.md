@@ -50,7 +50,7 @@ Scope: full re-review of every existing annotation, description and core functio
 
 ### Decisions (changes from the previous review)
 - Protein binding (6 IPI rows, all with PPP4C P60510): UNDECIDED -> MODIFY to protein phosphatase binding (GO:0019903).
-- Phosphatase inhibitor activity / Ser/Thr phosphatase inhibitor activity (IDA): KEEP_AS_NON_CORE -> MODIFY to protein phosphatase regulator activity (GO:0019888). Reduced activity of the PP4c-PP4R4 complex vs free PP4c is shared by PP4c-PP4R2-PP4R3 [PMID:18715871 "this activity is lower than that associated with the PP4c.PP4R2.PP4R3 complex, which itself is less active than the free PP4c catalytic subunit"], so it is a generic holoenzyme effect rather than evidence for an inhibitor.
+- Phosphatase inhibitor activity / Ser/Thr phosphatase inhibitor activity (IDA): KEEP_AS_NON_CORE -> MODIFY to protein phosphatase regulator activity (GO:0019888). Reduced activity of the PP4c-PP4R4 complex vs free PP4c is shared by PP4c-PP4R2-PP4R3 [source: PMID:18715871 "this activity is lower than that associated with the PP4c.PP4R2.PP4R3 complex, which itself is less active than the free PP4c catalytic subunit"], so it is a generic holoenzyme effect rather than evidence for an inhibitor.
 - Cytoplasm (IDA, IEA): ACCEPT -> MODIFY to cytosol (already carried by IDA and IBA).
 - Protein serine/threonine phosphatase complex (IDA, IBA): ACCEPT -> MODIFY to protein phosphatase 4 complex (GO:0030289, verified is_a GO:0008287 in OLS); PP4R4 binds PP4c, not PP2Ac/PP6c.
 - Cytosol (IDA, IBA) and protein phosphatase regulator activity (IBA): ACCEPT.

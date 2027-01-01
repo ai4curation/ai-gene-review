@@ -29,7 +29,7 @@ mostly 2021-2025 reviews, a dissertation and Fu et al. 2025 cryo-EM).
   VEO-IBD LY96 p.T116del variant, DCM biomarker data, drug/antagonist catalogue, and the
   zebrafish ly96 ortholog -- context only, no GO consequence.
 - MD-2 supports TLR4 maturation and surface delivery: verified as a statement in a
-  cached primary paper [PMID:11593030 "MD-2 binds to the extracellular domains of both TLRs 2 and 4 and causes their surface expression levels to increase"].
+  cached primary paper [source: PMID:11593030 "MD-2 binds to the extracellular domains of both TLRs 2 and 4 and causes their surface expression levels to increase"].
   No GOA row captures this and no NEW term was proposed (it would be a regulation/
   chaperone-type term whose actor question is unresolved); added as a suggested question.
 - Conflicts: none. The report's framing ("principal ligand-binding component",
@@ -45,32 +45,32 @@ mostly 2021-2025 reviews, a dissertation and Fu et al. 2025 cryo-EM).
 ## Biology, with provenance
 
 - Discovery: MD-2 is needed for TLR4 to respond to LPS.
-  [PMID:10359581 "Here, we report that a novel molecule, MD-2, is requisite for LPS signaling of TLR4."]
-  [PMID:10359581 "MD-2 is physically associated with TLR4 on the cell surface and confers responsiveness to LPS."]
+  [source: PMID:10359581 "Here, we report that a novel molecule, MD-2, is requisite for LPS signaling of TLR4."]
+  [source: PMID:10359581 "MD-2 is physically associated with TLR4 on the cell surface and confers responsiveness to LPS."]
   MD-2 reaches the surface only with TLR4:
-  [PMID:10359581 "These results are consistent with membrane anchoring of MD-2 via physical association with TLR4."]
+  [source: PMID:10359581 "These results are consistent with membrane anchoring of MD-2 via physical association with TLR4."]
 - Secreted protein, disulfide-linked oligomers, soluble MD-2 is active:
-  [PMID:11593030 "MD-2 contains a leader sequence but lacks a transmembrane domain, and we asked whether it is secreted into the medium as an active protein."]
-  [PMID:11593030 "We conclude that normal and transfected cells secrete a soluble form of MD-2 that binds with high affinity to TLR4 and that could play a role in regulating responses to LPS and other pathogen-derived substances in vivo."]
+  [source: PMID:11593030 "MD-2 contains a leader sequence but lacks a transmembrane domain, and we asked whether it is secreted into the medium as an active protein."]
+  [source: PMID:11593030 "We conclude that normal and transfected cells secrete a soluble form of MD-2 that binds with high affinity to TLR4 and that could play a role in regulating responses to LPS and other pathogen-derived substances in vivo."]
 - Two separable surfaces: TLR4-binding (C95-C105 region) and LPS-responsiveness (basic/aromatic region).
-  [PMID:14607928 "MD-2 binding to TLR4 was dependent on Cys(95) and Cys(105), which might form an intramolecular disulfide bond."]
-  [PMID:14607928 "Thus, our data indicate that MD-2 interaction with TLR4 is necessary but not sufficient for cellular response to LPS."]
+  [source: PMID:14607928 "MD-2 binding to TLR4 was dependent on Cys(95) and Cys(105), which might form an intramolecular disulfide bond."]
+  [source: PMID:14607928 "Thus, our data indicate that MD-2 interaction with TLR4 is necessary but not sufficient for cellular response to LPS."]
 - LPS is crosslinked to MD-2 and TLR4 in the CD14-containing complex:
-  [PMID:11274165 "Thus, LPS binds directly to each of the members of the tripartite LPS receptor complex."]
+  [source: PMID:11274165 "Thus, LPS binds directly to each of the members of the tripartite LPS receptor complex."]
 - Structures: MD-2 binds the concave face of TLR4 ectodomain; ligand sits in MD-2's hydrophobic pocket.
-  [PMID:17803912 "MD-2 binds to the concave surface of the N-terminal and central domains."]
-  [PMID:17803912 "The interaction with Eritoran is mediated by a hydrophobic internal pocket in MD-2."]
-  [PMID:19252480 "LPS interacts with a large hydrophobic pocket in MD-2 and directly bridges the two components of the multimer."]
-  [PMID:22532668 "TLR4 alone does not directly bind LPS and requires the coreceptor MD-2"]
-  [PMID:22532668 "MD-2 has a unique hydrophobic cavity that directly binds to lipid A, the active center of LPS."]
-  [PMID:22532668 "Human MD-2 binds lipid IVa in an antagonistic manner completely differently from the way mouse MD-2 does."]
+  [source: PMID:17803912 "MD-2 binds to the concave surface of the N-terminal and central domains."]
+  [source: PMID:17803912 "The interaction with Eritoran is mediated by a hydrophobic internal pocket in MD-2."]
+  [source: PMID:19252480 "LPS interacts with a large hydrophobic pocket in MD-2 and directly bridges the two components of the multimer."]
+  [source: PMID:22532668 "TLR4 alone does not directly bind LPS and requires the coreceptor MD-2"]
+  [source: PMID:22532668 "MD-2 has a unique hydrophobic cavity that directly binds to lipid A, the active center of LPS."]
+  [source: PMID:22532668 "Human MD-2 binds lipid IVa in an antagonistic manner completely differently from the way mouse MD-2 does."]
 - Not involved in LTA sensing via TLR2 (at least for the LTA preparations tested):
-  [PMID:12594207 "Additional transfection with MD-2 did not affect stimulation of these cells by LTA."]
+  [source: PMID:12594207 "Additional transfection with MD-2 did not affect stimulation of these cells by LTA."]
 - Other ligands of the MD-2 pocket: morphine
-  [PMID:22474354 "We demonstrate that morphine binds to an accessory protein of Toll-like receptor 4 (TLR4), myeloid differentiation protein 2 (MD-2), thereby inducing TLR4 oligomerization and triggering proinflammation."];
+  [source: PMID:22474354 "We demonstrate that morphine binds to an accessory protein of Toll-like receptor 4 (TLR4), myeloid differentiation protein 2 (MD-2), thereby inducing TLR4 oligomerization and triggering proinflammation."];
   heme (Reactome R-HSA-9707594); HMGB1 binds the TLR4/MD-2 complex [PMID:20547845].
 - Der p 2 (house dust mite allergen) is an MD-2 structural/functional mimic and co-IPs with MD-2
-  [PMID:19060881 "Direct association of Der p 2-HA and MD-2-FLAG was shown by co-immunoprecipitation in cell lysates using antibodies to HA and FLAG"].
+  [source: PMID:19060881 "Direct association of Der p 2-HA and MD-2-FLAG was shown by co-immunoprecipitation in cell lysates using antibodies to HA and FLAG"].
 
 ## Which receptor MF belongs to MD-2 vs TLR4
 

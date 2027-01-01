@@ -17,19 +17,17 @@ N-terminally truncated by ~162 residues.
   **suppress canonical protein-kinase activity**: a KxGQ-domain / N-terminal extension that
   occludes the substrate-binding cleft, and an alanine-rich (A-rich, AAAS) loop replacing
   the canonical glycine-rich loop, which limits ATP binding and gives an unusual selectivity
-  for **ADP over ATP** [PMID:25498144 "unusual selectivity for binding ADP over ATP"].
+  for **ADP over ATP** [source: PMID:25498144 "unusual selectivity for binding ADP over ATP"].
 - The Stefely 2016 paper explicitly demonstrated that COQ8 **lacks canonical protein kinase
   activity in trans**; instead it **has ATPase activity and interacts with lipid CoQ
-  intermediates** [PMID:27499294 abstract "Instead, COQ8 has ATPase activity" / "interacts
-  with lipid CoQ intermediates"]. The ATPase activity is enhanced by the KxGQ motif
-  [PMID:27499294 "Coq8p ATPase activity is enhanced by the UbiB-specific KxGQ motif"] and the
+  intermediates** [source: PMID:27499294 "Instead, COQ8 has ATPase activity"] (abstract) [source: PMID:27499294 "interacts with lipid CoQ intermediates"]. The ATPase activity is enhanced by the KxGQ motif
+  [source: PMID:27499294 "Coq8p ATPase activity is enhanced by the UbiB-specific KxGQ motif"] and the
   K134H (KxGQ) mutation that abolishes ATPase eliminates CoQ production in vivo
-  [PMID:27499294 "the K134H mutation eliminates CoQ production in vivo"], tying the ATPase/
+  [source: PMID:27499294 "the K134H mutation eliminates CoQ production in vivo"], tying the ATPase/
   small-molecule-kinase activity (not autophosphorylation) to the endogenous function.
 - Only an engineered A-to-G (A339G) mutation of the A-rich loop flips coenzyme selectivity
   toward ATP and enables **autophosphorylation in vitro**, and that same mutation **inhibits
-  CoQ biosynthesis in vivo** [PMID:25498144 "A single alanine-to-glycine mutation of this loop
-  flips" ... "inhibits coenzyme Q biosynthesis in vivo"]. So canonical kinase-type
+  CoQ biosynthesis in vivo** [source: PMID:25498144 "A single alanine-to-glycine mutation of this loop flips"] [source: PMID:25498144 "inhibits coenzyme Q biosynthesis in vivo"]. So canonical kinase-type
   phosphotransfer is antithetical to the native CoQ role.
 - GOA carries an explicit **NOT** annotation for GO:0004672 protein kinase activity and NOT
   for GO:0006468 protein phosphorylation (both IDA, PMID:27499294) — consistent with the
@@ -47,7 +45,7 @@ COQ8A stabilizes the multi-subunit **COQ enzyme complex ("complex Q" / COQ synth
 carries out CoQ head-group modification steps. UniProt: "Interacts with the multi-subunit COQ
 enzyme complex, composed of at least COQ3, COQ4, COQ5, COQ6, COQ7 and COQ9"
 [file:human/COQ8A/COQ8A-uniprot.txt]. Loss of COQ8A/Coq8p causes specific deficiency of complex
-Q subunits [PMID:27499294 "Coq8p and COQ8A specifically maintain complex Q"], and its
+Q subunits [source: PMID:27499294 "Coq8p and COQ8A specifically maintain complex Q"], and its
 active-site mutations remodel the complex. The in-vitro reconstituted metabolon paper shows
 COQ8 "increases and streamlines coenzyme Q production" [PMID:38425362].
 
@@ -66,10 +64,9 @@ PMID:18319072; PMID:18319074; PMID:27499294 mouse Coq8a−/− recapitulates ARC
 ### Localization / topology
 
 - Mitochondrion membrane (inner), single-pass; matrix-facing catalytic domain
-  [file:human/COQ8A/COQ8A-uniprot.txt "Mitochondrion membrane" / "Single-pass membrane protein";
-  PMID:27499294 "localize to the matrix face of the inner mitochondrial membrane"].
+  [source: file:human/COQ8A/COQ8A-uniprot.txt "Mitochondrion membrane"] [source: file:human/COQ8A/COQ8A-uniprot.txt "Single-pass membrane protein"] [source: PMID:27499294 "localize to the matrix face of the inner mitochondrial membrane"].
 - Homodimerizes via its transmembrane region (Gly-zipper) [PMID:25216398, via UniProt SUBUNIT].
-- Induced by p53/TP53 [file:human/COQ8A/COQ8A-uniprot.txt "By p53/TP53."].
+- Induced by p53/TP53 [source: file:human/COQ8A/COQ8A-uniprot.txt "By p53/TP53."].
 
 ## Annotation-review disposition (summary)
 

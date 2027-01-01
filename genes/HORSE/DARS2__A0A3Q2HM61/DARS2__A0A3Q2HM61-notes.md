@@ -48,14 +48,10 @@ established in horse.
 ### Human experimental anchors (transferred via the SF5 orthology)
 
 - Aminoacylation of mitochondrial and E. coli tRNA(Asp), dimeric enzyme
-  [PMID:15779907 "Both belong to the expected class of synthetases, have a dimeric
-  organization, and aminoacylate Escherichia coli tRNAs as well as in vitro transcribed
-  human mitochondrial tRNAs."]
-- Kinetics on mt-tRNA(Asp) transcripts and crystal structure [PMID:23275545 "the mt-aaRS
-  charged both cognate and non-cognate tRNAs with similar efficiency"].
+  [source: PMID:15779907 "Both belong to the expected class of synthetases, have a dimeric organization, and aminoacylate Escherichia coli tRNAs as well as in vitro transcribed human mitochondrial tRNAs."]
+- Kinetics on mt-tRNA(Asp) transcripts and crystal structure [source: PMID:23275545 "the mt-aaRS charged both cognate and non-cognate tRNAs with similar efficiency"].
 - Soluble plus electrostatically membrane-associated sub-mitochondrial pools
-  [PMID:30006346 "Chemical treatments revealed that mt-AspRs is anchored in the
-  mitochondrial membrane through electrostatic interactions"].
+  [source: PMID:30006346 "Chemical treatments revealed that mt-AspRs is anchored in the mitochondrial membrane through electrostatic interactions"].
 
 ### Notable absence
 

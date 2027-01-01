@@ -6,14 +6,12 @@
 
 - M9PFR2 is **Serinc isoform F** (Serinc-PF, FBpp0303601, 467 aa), one of six annotated
   polypeptides of FBgn0028399 / CG4672 (DmSERINC, TMS1, TMS1d)
-  [file:genes/DROME/Serinc/Serinc-flybase.txt "Serinc-PF FBpp0303601 50.4 467 6.56 M9PFR2
-  NP_001261947 AGB94640"]. It is the UniProt gene-centric canonical for the gene (AlphaFold
+  [source: file:DROME/Serinc/Serinc-flybase.txt "Serinc-PF FBpp0303601 50.4 467 6.56 M9PFR2 NP_001261947 AGB94640"]. It is the UniProt gene-centric canonical for the gene (AlphaFold
   entry, PANTHER HMM member) but is TrEMBL, PE 3, with no curated function.
 - It gets its own folder rather than being an `isoform:` of the host because it has its own
   UniProt accession and its own GOA rows; it shares a symbol with the benchmark accession
   M9PCT1 (isoform C), so the folder follows the `<HOST>__<ACC>` convention.
-- The fly has a single SERINC gene [PMID:31907454 "The fly possesses a single SERINC ortholog
-  (referred to here as DmSERINC, and also known as TMS1)"].
+- The fly has a single SERINC gene [source: PMID:31907454 "The fly possesses a single SERINC ortholog (referred to here as DmSERINC, and also known as TMS1)"].
 
 ### Which isoform was actually studied
 
@@ -54,22 +52,16 @@ though subdomain B as a whole is not.
   scramblase-capable members in hand propagated no molecular function and no process term
   from the root. Treated here as a deliberate decision, so scramblase activity
   (GO:0017128) and antiviral process terms are not proposed.
-- Human SERINC3/5 do flip PS, PE and PC in proteoliposomes [PMID:37474505 "purified hSERINCs
-  reconstituted into proteoliposomes induce the flipping of phosphatidylserine (PS),
-  phosphatidylethanolamine (PE), and phosphatidylcholine (PC)"], but they are in SF51/SF16,
+- Human SERINC3/5 do flip PS, PE and PC in proteoliposomes [source: PMID:37474505 "purified hSERINCs reconstituted into proteoliposomes induce the flipping of phosphatidylserine (PS), phosphatidylethanolamine (PE), and phosphatidylcholine (PC)"], but they are in SF51/SF16,
   so that is family context, not a transferable function.
 
 ### What is experimentally established in *Drosophila* (and on which isoform)
 
 On isoform A, by direct assay:
 
-- hexamer of ten-TM protomers in two subdomains [PMID:31907454 "Each of the six identical
-  DmSERINC subunits consists of ten transmembrane helices (TM) arranged into two subdomains"];
-- a groove in subdomain B with an acyl chain in the map ["the cryo-EM map revealed presence of
-  an acyl chain bound at this site"];
-- lipid-dependent stabilisation ["addition of phosphatidylserine, cholesterol or sulfatide
-  increased DmSERINC and SERINC5 protein thermostability, while cardiolipin stabilised
-  DmSERINC only"] and PS-sensitive HDX around that groove.
+- hexamer of ten-TM protomers in two subdomains [source: PMID:31907454 "Each of the six identical DmSERINC subunits consists of ten transmembrane helices (TM) arranged into two subdomains"];
+- a groove in subdomain B with an acyl chain in the map [source: PMID:31907454 "the cryo-EM map revealed presence of an acyl chain bound at this site"];
+- lipid-dependent stabilisation [source: PMID:31907454 "addition of phosphatidylserine, cholesterol or sulfatide increased DmSERINC and SERINC5 protein thermostability, while cardiolipin stabilised DmSERINC only"] and PS-sensitive HDX around that groove.
 
 On the gene product generically: FlyBase records mass-spectrometric detection in an adult
 head membrane fraction (Aradska et al. 2015, PMID:26201256) — gene-level and
@@ -77,8 +69,7 @@ high-throughput, not isoform-resolved.
 
 Not established for any fly isoform: lipid transport/scrambling activity, native
 compartment, loss-of-function phenotype, a physiological process. The HIV-1 restriction
-result ["Ectopic expression of DmSERINC during production of Nef-deficient HIV-1 virions
-strongly suppressed their infectivity"] is a heterologous assay in human cells and is not a
+result [source: PMID:31907454 "Ectopic expression of DmSERINC during production of Nef-deficient HIV-1 virions strongly suppressed their infectivity"] is a heterologous assay in human cells and is not a
 fly process. The authors themselves say "The conserved cellular functions of SERINCs remain
 unclear".
 

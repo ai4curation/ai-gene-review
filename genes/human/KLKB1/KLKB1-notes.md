@@ -25,9 +25,7 @@ to fibrinolysis.
 An earlier version of these notes cited no primary literature at all — only UniProt quotes —
 even though the IDA source for both `GO:0031639` plasminogen activation and `GO:0051919`
 positive regulation of fibrinolysis was cached and available. It concludes that
-[PMID:89876 "the Hageman-factor-dependent plasminogen proactivator previously reported to be
-present in the gamma-globulin fraction of normal human plasma is a function of prekallikrein
-and factor XI"].
+[source: PMID:89876 "the Hageman-factor-dependent plasminogen proactivator previously reported to be present in the gamma-globulin fraction of normal human plasma is a function of prekallikrein and factor XI"].
 
 Its title foregrounds **factor XI**, which is exactly the paralog-foregrounding shape the
 project warns about — and here the abstract itself clears it: the factor XI activity is

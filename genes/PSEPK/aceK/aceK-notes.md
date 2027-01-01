@@ -13,9 +13,9 @@ phosphorylates (inactivating) and dephosphorylates (reactivating) isocitrate
 dehydrogenase (IDH) on a specific serine residue, controlling the partitioning of
 isocitrate between the TCA cycle and the glyoxylate bypass.
 
-- [UniProt "Bifunctional enzyme which can phosphorylate or dephosphorylate isocitrate dehydrogenase (IDH) on a specific serine residue."]
-- [UniProt "This is a regulatory mechanism which enables bacteria to bypass the Krebs cycle via the glyoxylate shunt in response to the source of carbon."]
-- [UniProt "When bacteria are grown on glucose, IDH is fully active and unphosphorylated, but when grown on acetate or ethanol, the activity of IDH declines drastically concomitant with its phosphorylation."]
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "Bifunctional enzyme which can phosphorylate or dephosphorylate isocitrate dehydrogenase (IDH) on a specific serine residue."] (UniProt)
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "This is a regulatory mechanism which enables bacteria to bypass the Krebs cycle via the glyoxylate shunt in response to the source of carbon."] (UniProt)
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "When bacteria are grown on glucose, IDH is fully active and unphosphorylated, but when grown on acetate or ethanol, the activity of IDH declines drastically concomitant with its phosphorylation."] (UniProt)
 
 When IDH is phosphorylated and thereby inactivated, isocitrate accumulates and is
 diverted into the glyoxylate bypass (isocitrate lyase / malate synthase), allowing net
@@ -25,7 +25,7 @@ source returns to glucose, AceK dephosphorylates and reactivates IDH.
 ## CATALYTIC ACTIVITY
 
 Kinase reaction (EC 2.7.11.5):
-- [UniProt "Reaction=L-seryl-[isocitrate dehydrogenase] + ATP = O-phospho-L-seryl-[isocitrate dehydrogenase] + ADP + H(+)"]
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "Reaction=L-seryl-[isocitrate dehydrogenase] + ATP = O-phospho-L-seryl-[isocitrate dehydrogenase] + ADP + H(+)"] (UniProt)
 - Rhea:RHEA:43540; EC=2.7.11.5.
 
 Phosphatase reaction (EC 3.1.3.-): reverse dephosphorylation of phospho-IDH.
@@ -41,13 +41,13 @@ GO:0016791 (phosphatase activity).
 
 - ACT_SITE at residue 374 (HAMAP-Rule MF_00747).
 - ATP binding: residues 318..324 and 339 (ligand ATP, ChEBI:CHEBI:30616).
-- [UniProt "Belongs to the AceK family."]
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "Belongs to the AceK family."] (UniProt)
 - Domains: AceK_kinase (Pfam PF06315), AceK_regulatory (Pfam PF20423);
   InterPro IPR010452 (Isocitrate_DH_AceK).
 
 ## SUBCELLULAR LOCATION
 
-- [UniProt "Cytoplasm"] (ECO:0000255|HAMAP-Rule:MF_00747).
+- [source: file:PSEPK/aceK/aceK-uniprot.txt "Cytoplasm"] (UniProt) (ECO:0000255|HAMAP-Rule:MF_00747).
 
 ## BIOLOGICAL PROCESS
 

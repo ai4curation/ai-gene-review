@@ -5,8 +5,7 @@
 - Fetched with `just fetch-gene rat Fas`; UniProt Q63199 (TNR6_RAT), 134 GOA rows.
 - Cached all GOA PMIDs plus PMID:16987298 (requested as a key paper). On reading, PMID:16987298
   is a glioblastoma pharmacology paper; for rat it only shows Fas protein induction in RG2
-  glioma cells by n-butylidenephthalide [PMID:16987298 "BP significantly induced Fas expression
-  (from one to 41.3-fold vs. one to 7.7-fold in DBTRG-05MG and RG2 cells, respectively)"].
+  glioma cells by n-butylidenephthalide [source: PMID:16987298 "BP significantly induced Fas expression (from one to 41.3-fold vs. one to 7.7-fold in DBTRG-05MG and RG2 cells, respectively)"].
   Recorded as a low-relevance reference; no annotation rests on it.
 - No deep-research API; literature synthesis in `Fas-deep-research-manual.md`.
 

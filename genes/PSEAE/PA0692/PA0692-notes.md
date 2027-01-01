@@ -26,13 +26,8 @@ deep-research provider was used.
 
 ### Literature
 
-[PMID:25009238 "we identified a functional two-partner secretion (TPS) system, composed of the
-PdtA exoprotein and its cognate pore-forming β-barrel PdtB transporter, which is implicated in the
-virulence of P. aeruginosa"]; [PMID:25009238 "We also obtained evidence that the transport of PdtA
-is strictly dependent on the production of PdtB, a result confirming that these proteins
-constitute a functional TPS system"]. PdtA is produced under phosphate limitation and processed
-during outer-membrane translocation [PMID:25009238 "We show that PdtA is processed during its
-outer-membrane translocation"]. Abstract only; whether PdtB itself was localized (e.g. outer
+[source: PMID:25009238 "we identified a functional two-partner secretion (TPS) system, composed of the PdtA exoprotein and its cognate pore-forming β-barrel PdtB transporter, which is implicated in the virulence of P. aeruginosa"]; [source: PMID:25009238 "We also obtained evidence that the transport of PdtA is strictly dependent on the production of PdtB, a result confirming that these proteins constitute a functional TPS system"]. PdtA is produced under phosphate limitation and processed
+during outer-membrane translocation [source: PMID:25009238 "We show that PdtA is processed during its outer-membrane translocation"]. Abstract only; whether PdtB itself was localized (e.g. outer
 membrane fractionation) is not stated in the abstract.
 
 ### Can an IMP support a complex CC term?

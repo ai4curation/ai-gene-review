@@ -13,12 +13,12 @@ PTSG_05882, PTSG_06458 and MONBE MBCDH12.
 - Signal peptide 1-29. 56 cadherin repeats. FN3 7342-7450. TM 7478-7502. Cytoplasmic PTP
   7808-8088, with active-site C8029.
 - PTP motifs
-  [file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "pTyr-recognition KNRY loop, a WPD loop and the catalytic VHCSAGVGRS signature"].
+  [source: file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "pTyr-recognition KNRY loop, a WPD loop and the catalytic VHCSAGVGRS signature"].
   These are the features of a classical, pTyr-specific PTP. That is why GO:0008138
   (dual-specificity) was modified to GO:0004725.
 - The FN3-TM-PTP C-terminus matches the lefftyrin FTY cassette
-  [PMID:22837400 "the carboxyl-terminal FTY cassette of lefftyrins is diagnostic of metazoan receptor PTPases"]
-  [PMID:22837400 "lefftyrins may have evolved through a domain-shuffling event that brought PTPase and EC domains together in the choanoflagellate/metazoan stem lineage"].
+  [source: PMID:22837400 "the carboxyl-terminal FTY cassette of lefftyrins is diagnostic of metazoan receptor PTPases"]
+  [source: PMID:22837400 "lefftyrins may have evolved through a domain-shuffling event that brought PTPase and EC domains together in the choanoflagellate/metazoan stem lineage"].
   Pfam does not report the N-terminal Lam-N domain of the LEF cassette, so the lefftyrin
   assignment is likely but not verified. The cached Nichols et al. text does not give
   S. rosetta lefftyrin accessions, so I could not match this protein to them.

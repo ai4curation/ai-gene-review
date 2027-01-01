@@ -10,9 +10,7 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
   834 aa, unreviewed, submitted name "Vinculin"; "Belongs to the vinculin/alpha-catenin
   family" (ARBA). PANTHER PTHR46180 (VINCULIN).
 - The paper's anti-vinculin antibody was raised against this protein: preprint methods
-  [DOI:10.1101/2020.02.27.967653 "The vinculin-antigen is a polypeptide corresponding to
-  the C-terminus region of one of the vinculin homologs (CAOG_05123, amino acid region
-  335-834)"]. CAOG_05123 = CAOG_005123 = A0A0D2WSN3. The antigen ends at residue 834,
+  [source: DOI:10.1101/2020.02.27.967653 "The vinculin-antigen is a polypeptide corresponding to the C-terminus region of one of the vinculin homologs (CAOG_05123, amino acid region 335-834)"]. CAOG_05123 = CAOG_005123 = A0A0D2WSN3. The antigen ends at residue 834,
   the length of the UniProt model, so the gene model used matches.
 - Second vinculin paralog in Capsaspora: A0A0D2UBD6 (CAOG_003344, 1038 aa, ProtNLM name
   "Vinculin", PTHR46180, two Pfam PF01044 hits). Checked via UniProt REST 2026-10-01.
@@ -32,24 +30,20 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
   central bundle region, and a C-terminal five-helix-type bundle at the position of the
   vinculin tail (F-actin-binding in animals). At 834 aa it is shorter than vertebrate
   vinculin (1066 aa) and close in length to sponge vinculin (846 aa), which lacks domain
-  D2 [PMID:29880641 "Op vinculin lacks domain 2, which typically distinguishes vinculin
-  from α-catenin in other animals"]. Whether coVIN lacks D2 has not been established
+  D2 [source: PMID:29880641 "Op vinculin lacks domain 2, which typically distinguishes vinculin from α-catenin in other animals"]. Whether coVIN lacks D2 has not been established
   (no structural or careful alignment analysis done here).
 
 ## Experimental data (all from Parra-Acero et al. 2020; preprint full text, Curr Biol abstract only)
 
 - Immunostaining of fixed adherent Capsaspora cells with the anti-CAOG_05123 antibody
   (rat polyclonal, Genecust) plus phalloidin:
-  [DOI:10.1101/2020.02.27.967653 "Distinct patches of vinculin are observed in the
-  filopodia."]; "both antibodies stain the cell body and multiple distinct patches along
+  [source: DOI:10.1101/2020.02.27.967653 "Distinct patches of vinculin are observed in the filopodia."]; "both antibodies stain the cell body and multiple distinct patches along
   filopodia".
 - Co-immunostaining with anti-integrin beta2 (β2E3): partial overlap
-  ["Co-immunostaining showed a partial overlap, some patches contain both, whereas others
-  have just one of the proteins"]. Authors' interpretation: "may represent anchorage
+  [source: DOI:10.1101/2020.02.27.967653 "Co-immunostaining showed a partial overlap, some patches contain both, whereas others have just one of the proteins"]. Authors' interpretation: "may represent anchorage
   sites of adhesion" (speculative; no further markers, no live imaging of vinculin).
 - On fibronectin-coated versus BSA-coated coverslips, vinculin fluorescence intensity in
-  filopodia increases (Fig. 3H) ["The overall fluorescence intensity of integrin β2 and
-  vinculin staining within filopodia increased"], interpreted as recruitment.
+  filopodia increases (Fig. 3H) [source: DOI:10.1101/2020.02.27.967653 "The overall fluorescence intensity of integrin β2 and vinculin staining within filopodia increased"], interpreted as recruitment.
 - Antibody validation (Fig 3 supp 1): Western blots of the purified antigen and of
   soluble/insoluble Capsaspora extracts ("major bands at the predicted molecular
   weights"), IP + mass spectrometry versus IgG control ("strong specificity"), and
@@ -65,16 +59,12 @@ publications and the bioRxiv preprint of PMID:32857975 (read 2026-10-01).
 ## Context from other organisms (not transferred as experimental)
 
 - Sponge (Oscarella pearsei) vinculin: talin-dependent F-actin binding
-  [PMID:29880641 "In the presence of Op talin peptide, full-length Op vinculin bound to
-  F-actin filaments"]; reviewed in genes/OSCPE/VIN1.
+  [source: PMID:29880641 "In the presence of Op talin peptide, full-length Op vinculin bound to F-actin filaments"]; reviewed in genes/OSCPE/VIN1.
 - Human VCL review (genes/human/VCL) cites the Capsaspora localisation as evidence that
   talin-activated actin coupling at cell-substrate contacts is ancestral; for Capsaspora
   itself only the localisation is shown.
-- Origin of the adhesome [PMID:20479219 "all scaffolding proteins involved in the
-  integrin adhesion apparatus (that is, α-actinin, vinculin, paxillin, and talin) are
-  common among unikonts"]; the authors argued the scaffolds predate integrins and were
-  co-opted ["an ancient scaffolding machinery was coopted to the integrin adhesion
-  system"].
+- Origin of the adhesome [source: PMID:20479219 "all scaffolding proteins involved in the integrin adhesion apparatus (that is, α-actinin, vinculin, paxillin, and talin) are common among unikonts"]; the authors argued the scaffolds predate integrins and were
+  co-opted [source: PMID:20479219 "an ancient scaffolding machinery was coopted to the integrin adhesion system"].
 
 ## Curation decisions (summary)
 

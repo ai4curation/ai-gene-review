@@ -51,9 +51,7 @@ UniProt record (`SepJ-uniprot.txt`):
 
 This mirrors the three-region architecture of PCC 7120 SepJ: an N-terminal coiled-coil, a
 central Pro/Ser/Thr-rich linker, and a C-terminal DMT/EamA permease domain
-[PMID:21299655 "SepJ is a protein conspicuously located at the cell poles in the intercellular
-septa of the filaments that has three well-defined domains: an N-terminal coiled-coil domain,
-a central linker and a C-terminal permease domain."].
+[source: PMID:21299655 "SepJ is a protein conspicuously located at the cell poles in the intercellular septa of the filaments that has three well-defined domains: an N-terminal coiled-coil domain, a central linker and a C-terminal permease domain."].
 
 ## Function transferred from the PCC 7120 ortholog
 
@@ -61,30 +59,17 @@ In PCC 7120, SepJ (FraG) is a central component of the septal machinery that joi
 cells in the filament. It is:
 
 - an integral **cytoplasmic (inner/plasma) membrane** protein localized as a focused spot at
-  the intercellular **septa (cell poles)** [PMID:17369306 "the protein is localized at the
-  intercellular septa, and when cell division starts, it is localized in a ring whose position
-  is similar to that of a Z ring."] [PMID:28979840 "SepJ (also known as FraG 13), FraC, and
-  FraD are cytoplasmic membrane proteins that are located at the cell poles in the
-  intercellular septa of the filament"];
+  the intercellular **septa (cell poles)** [source: PMID:17369306 "the protein is localized at the intercellular septa, and when cell division starts, it is localized in a ring whose position is similar to that of a Z ring."] [source: PMID:28979840 "SepJ (also known as FraG 13), FraC, and FraD are cytoplasmic membrane proteins that are located at the cell poles in the intercellular septa of the filament"];
 - a **structural, multimer-forming** component of the septal junctions that binds
-  peptidoglycan through its coiled-coil domain [PMID:28979840 "SepJ (predicted MW, 81.3 kDa)
-  solubilized from Anabaena membranes was found in complexes of about 296-334 kDa, suggesting
-  that SepJ forms multimeric complexes."] [PMID:28979840 "These observations support the idea
-  that SepJ is a component of the septal junctions that join the cells in the Anabaena
-  filament."];
+  peptidoglycan through its coiled-coil domain [source: PMID:28979840 "SepJ (predicted MW, 81.3 kDa) solubilized from Anabaena membranes was found in complexes of about 296-334 kDa, suggesting that SepJ forms multimeric complexes."] [source: PMID:28979840 "These observations support the idea that SepJ is a component of the septal junctions that join the cells in the Anabaena filament."];
 - required for **filament integrity and gated intercellular molecular exchange (cell-cell
-  communication)** underpinning diazotrophy [PMID:21299655 "the coiled-coil domain is required
-  for polar localization of SepJ, filament integrity, normal intercellular transfer of small
-  fluorescent tracers and diazotrophy."] [PMID:20487302 "The fraC and fraD mutants showed an
-  impaired localization of SepJ at the intercellular septa and were hampered in the
-  intercellular transfer of the fluorescent probe calcein."].
+  communication)** underpinning diazotrophy [source: PMID:21299655 "the coiled-coil domain is required for polar localization of SepJ, filament integrity, normal intercellular transfer of small fluorescent tracers and diazotrophy."] [source: PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."].
 
 ## Transporter-substrate open question
 
 The C-terminal domain's similarity to DMT/EamA transporters, together with SepJ's septal
 position, prompted the hypothesis that it moves small molecules between cells
-[PMID:17369306 "raises the possibility that it is involved in the movement of metabolites or
-regulatory compounds between neighboring cells."]. However, **no specific transport substrate
+[source: PMID:17369306 "raises the possibility that it is involved in the movement of metabolites or regulatory compounds between neighboring cells."]. However, **no specific transport substrate
 for the SepJ permease domain has ever been experimentally established**. Following the PCC 7120
 review, the core molecular function is therefore annotated as a **structural (non-catalytic)
 role (GO:0005198 structural molecule activity)** rather than as a transporter activity, and the

@@ -29,17 +29,17 @@ The ortholog call comes from a septal-junction module genome scan
   7120 FraC exemplar (P46078) against the *A. variabilis* reference proteome returns
   Q3MGQ2 as the single best hit at **E ≈ 1e-109 with ~96% amino-acid identity** — an
   essentially unambiguous ortholog-level match, reciprocal in both directions.
-  [file:modules/septal_junction/RESULTS.md "P46078 (100%) | **B2IXC9** (4e-64, 60%) | **Q3MGQ2** (1e-109, 96%)"]
+  [source: file:modules/septal_junction/RESULTS.md "P46078 (100%) | **B2IXC9** (4e-64, 60%) | **Q3MGQ2** (1e-109, 96%)"]
   The RBH assignment is explicitly reciprocal.
-  [file:modules/septal_junction/RESULTS.md "The same RBH run assigns the *Anabaena variabilis* (TRIV2, taxon 240292) orthologs, all"]
+  [source: file:modules/septal_junction/RESULTS.md "The same RBH run assigns the *Anabaena variabilis* (TRIV2, taxon 240292) orthologs, all"]
 - **Diagnostic protein family.** Q3MGQ2 is a member of the FraC-specific InterPro family
   **IPR054663** (Pfam **PF24301**, NCBIfam **NF045624** filament_FraC). This family is
   present in exactly one copy in every filamentous heterocyst-forming cyanobacterium
   scanned and absent from every unicellular cyanobacterium, i.e. it is diagnostic of the
   septal-junction apparatus.
-  [file:modules/septal_junction/RESULTS.md "FraD and FraC families are **diagnostic** (present in every heterocyst-former, absent from every unicellular genome)."]
+  [source: file:modules/septal_junction/RESULTS.md "FraD and FraC families are **diagnostic** (present in every heterocyst-former, absent from every unicellular genome)."]
   The InterPro/Pfam/NCBIfam assignments are recorded directly on the UniProt entry.
-  [file:TRIV2/FraC/FraC-uniprot.txt "InterPro; IPR054663; FraC."]
+  [source: file:TRIV2/FraC/FraC-uniprot.txt "InterPro; IPR054663; FraC."]
 - **Operon synteny conserved.** The best hits for FraC/FraD/FraE carry consecutive
   accessions in *A. variabilis* — **Q3MGQ2 (FraC) / Q3MGQ1 (FraD) / Q3MGQ0 (FraE)** —
   reconstituting the intact, syntenic *fraC-fraD-fraE* operon found at the PCC 7120 locus.
@@ -56,37 +56,37 @@ transferred to Q3MGQ2 by orthology (ISS); they are NOT direct assays on the
 
 - **Operon / expression.** *fraC* is the first gene of the constitutively expressed
   *fraC-fraD-fraE* operon in PCC 7120.
-  [PMID:20487302 "Whereas fraC (alr2392) was constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"]
+  [source: PMID:20487302 "Whereas fraC (alr2392) was constitutively expressed as an operon together with two downstream genes, alr2393 (fraD) and alr2394 (fraE)"]
 - **Septal localization.** GFP fusions place FraC (and FraD) at the intercellular septa.
-  [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
+  [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
 - **Cell-cell communication / SepJ localization.** *fraC* mutants mislocalize the septal
   protein SepJ and are impaired in intercellular transfer of the fluorescent tracer
   calcein.
-  [PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
+  [source: PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
 - **Structural/architectural role.** FraC, with SepJ and FraD, influences the architecture
   and function of the intercellular septa.
-  [PMID:20487302 "at least three different proteins, SepJ, FraC and FraD, influence the architecture and function of the"]
+  [source: PMID:20487302 "at least three different proteins, SepJ, FraC and FraD, influence the architecture and function of the"]
 - **Filament / cell-junction integrity (distinct from differentiation).** FraC is required
   for the integrity of cell junctions in general but is not directly involved in
   differentiation or nitrogen fixation.
-  [PMID:7883709 "Thus, FraC is required for the integrity of cell junctions in general but is apparently not directly involved in normal differentiation and nitrogen fixation."]
+  [source: PMID:7883709 "Thus, FraC is required for the integrity of cell junctions in general but is apparently not directly involved in normal differentiation and nitrogen fixation."]
 - **Discovery.** *fraC* was cloned as the gene mutated in the short-filament fragmentation
   mutant strain 129; it encodes a phenylalanine-rich 179-aa protein (the PCC 7120 protein).
-  [PMID:7883709 "The affected gene in strain 129, fraC, was cloned by complementation and characterized. It encodes a unique 179-amino-acid protein rich in phenylalanine."]
+  [source: PMID:7883709 "The affected gene in strain 129, fraC, was cloned by complementation and characterized. It encodes a unique 179-amino-acid protein rich in phenylalanine."]
 
 ## Structural / biophysical features (Q3MGQ2)
 
 - UniProt annotates Q3MGQ2 as a membrane protein with **4 predicted transmembrane helices**
   (Phobius: residues 12-34, 46-67, 96-120, 155-176) and no large soluble domain — the same
   four-TM polytopic architecture as PCC 7120 FraC.
-  [file:TRIV2/FraC/FraC-uniprot.txt "Transmembrane helix {ECO:0000256|SAM:Phobius}."]
+  [source: file:TRIV2/FraC/FraC-uniprot.txt "Transmembrane helix {ECO:0000256|SAM:Phobius}."]
 - 179 aa; phenylalanine-rich (compare PCC 7120 FraC, described as rich in phenylalanine),
   consistent with the FraC family.
 
 ## Protein family
 
 - **InterPro IPR054663 (FraC)**; **Pfam PF24301 (FraC)**; **NCBIfam NF045624
-  (filament_FraC)**. [file:TRIV2/FraC/FraC-uniprot.txt "Pfam; PF24301; FraC; 1."]
+  (filament_FraC)**. [source: file:TRIV2/FraC/FraC-uniprot.txt "Pfam; PF24301; FraC; 1."]
 - The FraC family is restricted to multicellular, filamentous, heterocyst-forming
   cyanobacteria (Nostocales), consistent with a dedicated role in the cyanobacterial septal
   junction / filament-integrity machinery rather than a housekeeping function.

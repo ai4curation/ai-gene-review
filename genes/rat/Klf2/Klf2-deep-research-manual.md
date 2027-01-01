@@ -18,14 +18,12 @@ publications (publications/PMID_*.md), PubMed metadata and the UniProt record.
   GC-rich element at -37/-30 by EMSA; overexpression activated the promoter (RL-65 rat lung
   epithelial cells and Sp1-free Drosophila SL-2 cells); a DNA-binding-domain-only dominant-negative
   and stable siRNA against LKLF in RL-65 cells reduced basal cPLA2 expression and blocked
-  H-Ras induction [PMID:15540987 "LKLF bound to a GC-rich region of the cPLA2 promoter located
-  between -37 and -30 upstream from the transcription start site"]. LKLF was also an ERK substrate
+  H-Ras induction [source: PMID:15540987 "LKLF bound to a GC-rich region of the cPLA2 promoter located between -37 and -30 upstream from the transcription start site"]. LKLF was also an ERK substrate
   in vitro.
 - Cullingford et al. 2008 [PMID:18406357] (full text): neonatal rat cardiac myocytes; endothelin-1
   increased Klf2 mRNA ~9-fold within 15-30 min as an immediate-early gene (cycloheximide
   insensitive, partly U0126 sensitive); H2O2 induced Klf2 (~3.6-fold, ERK-dependent); IL-1beta
-  and TNFalpha downregulated Klf2 [PMID:18406357 "IL-1β or TNFα profoundly and rapidly (from ∼ 1 h)
-  downregulated Klf2 mRNA expression"]. All are mRNA expression measurements.
+  and TNFalpha downregulated Klf2 [source: PMID:18406357 "IL-1β or TNFα profoundly and rapidly (from ∼ 1 h) downregulated Klf2 mRNA expression"]. All are mRNA expression measurements.
 - Clerk et al. 2009 [PMID:19192484] (abstract text not in cache; title only): "negative feedback
   regulation of interleukin 6 by Atf3 and Klf2" in endothelin-1-stimulated cardiac myocytes.
 - Wang et al. 2006 [PMID:16466697] (abstract): pulsatile forward flow sustains KLF2 expression in

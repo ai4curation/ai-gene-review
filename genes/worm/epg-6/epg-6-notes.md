@@ -5,11 +5,11 @@ falcon provider timed out and perplexity was unavailable, so no deep-research fi
 produced. The review is based on cached publications, the UniProt record and PubMed searches.
 
 ## Key facts
-- WD40 PROPPIN of the WIPI3/WIPI4 (yeast Hsv2) group [PMID:30871075 "Caenorhabditis elegans EPG-6 belongs to the other PROPPIN group together with yeast HSV2 and human WIPI3 and WIPI4"].
-- Binds PI3P and binds ATG-2 directly; with ATG-2 drives omegasome-to-autophagosome progression [PMID:21802374 "EPG-6 directly interacts with ATG-2. epg-6 and atg-2 regulate progression of omegasomes to autophagosomes"].
+- WD40 PROPPIN of the WIPI3/WIPI4 (yeast Hsv2) group [source: PMID:30871075 "Caenorhabditis elegans EPG-6 belongs to the other PROPPIN group together with yeast HSV2 and human WIPI3 and WIPI4"].
+- Binds PI3P and binds ATG-2 directly; with ATG-2 drives omegasome-to-autophagosome progression [source: PMID:21802374 "EPG-6 directly interacts with ATG-2. epg-6 and atg-2 regulate progression of omegasomes to autophagosomes"].
 - In vitro also binds PI5P (strongly), PI4P and PI(3,5)P2 (weakly) [file:worm/epg-6/epg-6-uniprot.txt].
-- Human counterpart: WIPI4 binds one tip of ATG2A [PMID:30185561 "WIPI4 binds to one of the tips, enabling the ATG2A-WIPI4 complex to tether a PI3P-containing vesicle to another PI3P-free vesicle"].
-- epg-6 mutants are long-lived despite an autophagy block, suggesting an autophagy-independent role [PMID:30871075 "lifespan was significantly increased in epg-6 mutant animals"].
+- Human counterpart: WIPI4 binds one tip of ATG2A [source: PMID:30185561 "WIPI4 binds to one of the tips, enabling the ATG2A-WIPI4 complex to tether a PI3P-containing vesicle to another PI3P-free vesicle"].
+- epg-6 mutants are long-lived despite an autophagy block, suggesting an autophagy-independent role [source: PMID:30871075 "lifespan was significantly increased in epg-6 mutant animals"].
 
 ## Decisions
 - PI3P binding and adaptor activity are core MFs; other phosphoinositide binding rows kept as non-core.

@@ -38,31 +38,23 @@ Architecture (from UniProt P10734 features):
 Knirps is the prototypical **short-range repressor**: it acts locally (~100 bp) to quench
 activators or block basal promoters, in contrast to long-range repressors such as Hairy (>1 kb).
 
-- [PMID:19805071 "Short-range repressors function in a local fashion to interfere with the activity
-  of activators or basal promoters within ≈100 bp. In contrast, long-range repressors such as Hairy
-  act over distances >1 kb."]
-- [PMID:10982842 "Repressors such as Knirps, Krüppel, and Snail mediate short-range repression and
-  interact with the dCtBP corepressor."]
+- [source: PMID:19805071 "Short-range repressors function in a local fashion to interfere with the activity of activators or basal promoters within ≈100 bp. In contrast, long-range repressors such as Hairy act over distances >1 kb."]
+- [source: PMID:10982842 "Repressors such as Knirps, Krüppel, and Snail mediate short-range repression and interact with the dCtBP corepressor."]
 
 Structure-function work identified **two separable repression activities** in Knirps, one dependent
 on dCtBP and one independent of it:
 
-- [PMID:10982842 "Two distinct repression functions were identified in Knirps."]
-- [PMID:10982842 "One repression activity depends on dCtBP binding, and this function maps to a
-  C-terminal region of Knirps that contains a dCtBP binding motif."]
-- [PMID:10982842 "an N-terminal region was identified that represses in a CtBP mutant background and
-  does not bind to the dCtBP protein in vitro."]
+- [source: PMID:10982842 "Two distinct repression functions were identified in Knirps."]
+- [source: PMID:10982842 "One repression activity depends on dCtBP binding, and this function maps to a C-terminal region of Knirps that contains a dCtBP binding motif."]
+- [source: PMID:10982842 "an N-terminal region was identified that represses in a CtBP mutant background and does not bind to the dCtBP protein in vitro."]
 
 The CtBP-independent activity is executed through **Groucho**, recruited via an eh1-like motif —
 i.e., Groucho is a genuine cofactor of a *short-range* repressor, overturning the older "CtBP =
 short-range / Groucho = long-range" model:
 
-- [PMID:19805071 "we report that Groucho is a functional part of the Knirps short-range repression
-  complex."]
-- [PMID:19805071 "The corepressor interaction is mediated via an eh-1 like motif present in the N
-  terminus and a conserved region present in the central portion of Knirps."]
-- [PMID:19805071 "We also show that this interaction is important for the CtBP-independent repression
-  activity of Knirps and is required for regulation of even-skipped."]
+- [source: PMID:19805071 "we report that Groucho is a functional part of the Knirps short-range repression complex."]
+- [source: PMID:19805071 "The corepressor interaction is mediated via an eh-1 like motif present in the N terminus and a conserved region present in the central portion of Knirps."]
+- [source: PMID:19805071 "We also show that this interaction is important for the CtBP-independent repression activity of Knirps and is required for regulation of even-skipped."]
 
 So the **core molecular function** is best captured as: DNA-binding transcription **repressor**
 activity (RNA Pol II-specific; GO:0001227), enabled by **sequence-specific DNA binding** through the
@@ -72,35 +64,26 @@ C4 Zn-finger DBD (GO:0043565 / GO:0008270 zinc-ion binding), and mechanistically
 ### DNA binding demonstrated in vivo
 Genome-wide ChIP (blastoderm) using anti-KNI antibodies shows kni is one of the six maternal/gap
 factors binding thousands of genomic regions:
-- [PMID:18271625 "Data were obtained using affinity-purified antibodies to KNI, KR, HB, GT, BCD, and
-  CAD."]
-- [PMID:18271625 "these sequence-specific DNA binding proteins bind with quantitatively different
-  specificities to highly overlapping sets of several thousand genomic regions in blastoderm
-  embryos."]
+- [source: PMID:18271625 "Data were obtained using affinity-purified antibodies to KNI, KR, HB, GT, BCD, and CAD."]
+- [source: PMID:18271625 "these sequence-specific DNA binding proteins bind with quantitatively different specificities to highly overlapping sets of several thousand genomic regions in blastoderm embryos."]
 
 ## Biological processes
 
 ### 1. Trunk/abdominal segmentation and A-P axis (the canonical, core role)
 kni is one of the four zygotic gap genes (with hb, Kr, gt) acting downstream of Bicoid/Caudal to
 segment the trunk:
-- [PMID:18271625 "four targets of BCD and CAD—hunchback (hb), Krüppel (Kr), knirps (kni), and giant
-  (gt)—the "gap" genes"]
-- [PMID:18271625 "These six genes encode transcription factors that work together to segment the A-P
-  axis of the embryonic trunk"]
+- [source: PMID:18271625 "four targets of BCD and CAD—hunchback (hb), Krüppel (Kr), knirps (kni), and giant (gt)—the gap genes"]
+- [source: PMID:18271625 "These six genes encode transcription factors that work together to segment the A-P axis of the embryonic trunk"]
 - UniProt: "Plays an essential role in the segmentation process both by refining the expression
   patterns of gap genes and by establishing pair-rules stripes of gene expression."
 
 ### 2. Tracheal (open tracheal system) cell migration and branch morphogenesis
 Redundantly with its paralog knrl, kni controls tracheal branching, in part by repressing *spalt*
 downstream of Dpp:
-- [PMID:9811580 "two genes encoding the transcription factors KNIRPS and KNIRPS RELATED possess
-  multiple and redundant functions during tracheal development."]
-- [PMID:9811580 "knirps/knirps related activity is necessary to mediate DPP signaling which is
-  required for tracheal cell migration and formation of the dorsal and ventral branches."]
-- [PMID:9811580 "in dorsal tracheal cells knirps/knirps related activity represses the transcription
-  factor SPALT; this repression is essential for secondary and terminal branch formation."]
-- [PMID:9811580 "the border between cells acquiring dorsal branch and dorsal trunk identity is
-  established by the direct interaction of KNIRPS with a spalt cis-regulatory element."]
+- [source: PMID:9811580 "two genes encoding the transcription factors KNIRPS and KNIRPS RELATED possess multiple and redundant functions during tracheal development."]
+- [source: PMID:9811580 "knirps/knirps related activity is necessary to mediate DPP signaling which is required for tracheal cell migration and formation of the dorsal and ventral branches."]
+- [source: PMID:9811580 "in dorsal tracheal cells knirps/knirps related activity represses the transcription factor SPALT; this repression is essential for secondary and terminal branch formation."]
+- [source: PMID:9811580 "the border between cells acquiring dorsal branch and dorsal trunk identity is established by the direct interaction of KNIRPS with a spalt cis-regulatory element."]
 
 This is a genuine, well-documented developmental deployment but is a *secondary* biological role
 relative to embryonic segmentation; it uses the same repressor MF.
@@ -108,11 +91,8 @@ relative to embryonic segmentation; it uses the same repressor MF.
 ### 3. Endoreduplication domains in the gut
 kni/knrl spatially restrict endocycle (endoreduplication) domains in the fore- and hindgut by
 repressing S-phase genes:
-- [PMID:11118880 "the Drosophila knirps and knirps-related genes are key components to spatially
-  restrict endoreduplication domains."]
-- [PMID:11118880 "knirps and knirps-related which encode nuclear orphan receptors transcriptionally
-  repress S-phase genes of the cell cycle required for DNA replication and that this down-regulation
-  is crucial for gut morphogenesis."]
+- [source: PMID:11118880 "the Drosophila knirps and knirps-related genes are key components to spatially restrict endoreduplication domains."]
+- [source: PMID:11118880 "knirps and knirps-related which encode nuclear orphan receptors transcriptionally repress S-phase genes of the cell cycle required for DNA replication and that this down-regulation is crucial for gut morphogenesis."]
 
 Note: FlyBase annotates this paper to GO:0007088 "regulation of mitotic nuclear division." The paper
 is about **endoreduplication (endocycles)**, not mitosis, so a more accurate term is
@@ -134,18 +114,16 @@ none of these rows needs to be left UNDECIDED:
   `UniProtKB:O46036` = **dCtBP**, not a sequence-specific TF — so GO:0140297 would be wrong here and
   the correct term is **GO:0001222**. The paper itself places non-DNA-binding cofactors outside the
   screened set.
-  [PMID:30995488 "a broader PPI screen including non-DNA-binding cofactors and
-  chromatin-associated proteins may reveal additional co-regulatory interactions"]
+  [source: PMID:30995488 "a broader PPI screen including non-DNA-binding cofactors and chromatin-associated proteins may reveal additional co-regulatory interactions"]
 - PMID:14605208 (Giot) is a general two-hybrid **proteome** map, but its `WITH/FROM` is likewise
   `UniProtKB:O46036` = **dCtBP** → GO:0001222.
-  [PMID:14605208 "we present a two-hybrid-based protein-interaction map of the fly proteome"]
+  [source: PMID:14605208 "we present a two-hybrid-based protein-interaction map of the fly proteome"]
 - PMID:17972097 is an **Arabidopsis ANGUSTIFOLIA vs dCtBP** paper (abstract-only in cache) whose
   `WITH/FROM` is `UniProtKB:O46036` = **dCtBP** → GO:0001222. The abstract independently establishes
   that dCtBP is "a transcriptional corepressor for ... DNA-binding repressors containing the short
   amino acid motif, PXDLS", and kni is such a PXDLS repressor, so the assay context matches the
   curated partner.
-  [PMID:17972097 "Drosophila CtBP (dCtBP) functions as a transcriptional corepressor for
-  deoxyribonucleic acid (DNA)-binding repressors containing the short amino acid motif, PXDLS"]
+  [source: PMID:17972097 "Drosophila CtBP (dCtBP) functions as a transcriptional corepressor for deoxyribonucleic acid (DNA)-binding repressors containing the short amino acid motif, PXDLS"]
 
 ## Over-annotation / questionable annotations flagged
 

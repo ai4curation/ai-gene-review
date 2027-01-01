@@ -20,8 +20,8 @@ The second core function is the one this batch cares about: with S100A10 as an o
 partner, the heterotetramer reaches the outer face of the plasma membrane and binds
 plasminogen and tPA through their kringle lysine-binding sites, accelerating plasmin
 generation on the endothelium. The two subunits do different halves of this. The paper behind the
-IDA row compared them directly [PMID:9836589 "about 46-fold compared to an approximate stimulation of 2-fold by the recombinant p36 subunit and 77-fold by recombinant AIIt"],
-and concluded [PMID:9836589 "These results, therefore, suggest that the C-terminal lysine residues of the p11 subunit bind plasminogen and participate in the stimulation of t-PA-dependent activation of plasminogen by AIIt"].
+IDA row compared them directly [source: PMID:9836589 "about 46-fold compared to an approximate stimulation of 2-fold by the recombinant p36 subunit and 77-fold by recombinant AIIt"],
+and concluded [source: PMID:9836589 "These results, therefore, suggest that the C-terminal lysine residues of the p11 subunit bind plasminogen and participate in the stimulation of t-PA-dependent activation of plasminogen by AIIt"].
 So p11's C-terminal lysines bind the kringles, while annexin A2 supplies the calcium-dependent
 phospholipid binding that anchors the complex at the surface, and the tetramer exceeds either
 subunit alone in that comparison. The two are separate claims: the figures were measured in fluid
@@ -57,11 +57,8 @@ Chem* 1987), found through PubMed rather than taken on trust, and it tested the 
 directly: calpactin — which *is* annexin A2 — inhibits phospholipase A2 only at very low
 substrate concentrations, the inhibition is abolished by raising the phospholipid
 concentration, and the inhibitory proteins bind the substrate themselves.
-[PMID:2948959 "The evidence reported here strongly suggests that in vitro inhibition of
-phospholipase A2 by lipocortin is due to sequestering of the phospholipid substrate by the
-inhibitor protein, rather than a direct interaction with the phospholipase."] They add that
-[PMID:2948959 "These results raise questions about the physiological significance of the
-inhibition of phospholipases by calpactins."]
+[source: PMID:2948959 "The evidence reported here strongly suggests that in vitro inhibition of phospholipase A2 by lipocortin is due to sequestering of the phospholipid substrate by the inhibitor protein, rather than a direct interaction with the phospholipase."] They add that
+[source: PMID:2948959 "These results raise questions about the physiological significance of the inhibition of phospholipases by calpactins."]
 
 So the apparent inhibition is sequestration of the anionic phospholipid *substrate* by the
 annexin's membrane-binding face, not an action on the enzyme. So the term asserts an activity
@@ -142,10 +139,7 @@ inverted the picture. `GO:0042789`, `GO:0045944` and `GO:0050767` transfer from
 that is the same reference behind this gene's own `GO:0090575` EXP row. Reading it supplied
 the mechanism I had said was absent:
 
-[PMID:23415230 "We show that SMARCA3, a chromatin-remodeling factor, is a target for the
-p11/annexin A2 heterotetrameric complex."], and [PMID:23415230 "Formation of this complex
-increases the DNA-binding affinity of SMARCA3 and its localization to the nuclear matrix
-fraction."]
+[source: PMID:23415230 "We show that SMARCA3, a chromatin-remodeling factor, is a target for the p11/annexin A2 heterotetrameric complex."], and [source: PMID:23415230 "Formation of this complex increases the DNA-binding affinity of SMARCA3 and its localization to the nuclear matrix fraction."]
 
 So the transcriptional arm runs through the **same S100A10 partnership** as the
 plasminogen-receptor function — the tetramer acting in a second place, with a crystal

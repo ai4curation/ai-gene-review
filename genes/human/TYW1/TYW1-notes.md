@@ -12,27 +12,18 @@ Session 2026-10-18, RADICAL_SAM project, reviewed together with the paralog TYW1
 
 ## Biology
 
-- Yeast: TYW1 is one of four genes needed for yW. [PMID:16642040 "TYW1 is an
-  iron-sulfur (Fe-S) cluster protein responsible for the tricyclic formation."]
-- Archaeal structure: TYW1 makes the tricyclic ring from m1G37. [PMID:17727881 "TYW1
-  catalyzes the second step to form the tricyclic ring structure, by cyclizing
-  N(1)-methylguanosine."] The model has SAM and two [4Fe-4S] clusters, and yeast
+- Yeast: TYW1 is one of four genes needed for yW. [source: PMID:16642040 "TYW1 is an iron-sulfur (Fe-S) cluster protein responsible for the tricyclic formation."]
+- Archaeal structure: TYW1 makes the tricyclic ring from m1G37. [source: PMID:17727881 "TYW1 catalyzes the second step to form the tricyclic ring structure, by cyclizing N(1)-methylguanosine."] The model has SAM and two [4Fe-4S] clusters, and yeast
   mutagenesis supports it (abstract-only).
-- Second substrate is pyruvate. [PMID:22026549 "only incubation with pyruvate resulted in
-  formation of 4-demethylwyosine"] C1 leaves as CO2 [PMID:36326713].
+- Second substrate is pyruvate. [source: PMID:22026549 "only incubation with pyruvate resulted in formation of 4-demethylwyosine"] C1 leaves as CO2 [PMID:36326713].
 - Auxiliary cluster: P. abyssi TYW1 binds a second [4Fe-4S] cluster through an extra
-  cysteine motif, and this cluster binds pyruvate [PMID:23043105 "these additional
-  cysteines are involved in the coordination of a second [4Fe-4S] cluster displaying a
-  free coordination site that interacts with pyruvate"]. P. abyssi Cys45/58/71 align to
+  cysteine motif, and this cluster binds pyruvate [source: PMID:23043105 "these additional cysteines are involved in the coordination of a second [4Fe-4S] cluster displaying a free coordination site that interacts with pyruvate"]. P. abyssi Cys45/58/71 align to
   human TYW1 C381/C394/C407 (file:human/TYW1B/TYW1B-bioinformatics/RESULTS.md).
-- Flavodoxin domain: eukaryotic TYW1 is an FMN flavoenzyme [PMID:34184886 "eukaryal
-  homologues contain a flavin binding domain in addition to the radical SAM domain"],
+- Flavodoxin domain: eukaryotic TYW1 is an FMN flavoenzyme [source: PMID:34184886 "eukaryal homologues contain a flavin binding domain in addition to the radical SAM domain"],
   shown for yeast Tyw1 (FMN co-purifies; NAD(P)H is enough for activity).
-- Human evidence (direct): TYW1-knockout hESCs have no OHyW [PMID:38706838 "OHyW was
-  completely undetectable in TYW1-knockout hESCs"]. Patient compound-heterozygous variants
+- Human evidence (direct): TYW1-knockout hESCs have no OHyW [source: PMID:38706838 "OHyW was completely undetectable in TYW1-knockout hESCs"]. Patient compound-heterozygous variants
   (R206C, R389Q) make the protein less stable and lower OHyW by more than 50%. In HeLa
-  immunostaining, WT TYW1 is cytoplasmic, not nuclear [PMID:38706838 "both wild-type (WT)
-  and two variants of TYW1 showed clear localization in cytoplasm but not nucleus"].
+  immunostaining, WT TYW1 is cytoplasmic, not nuclear [source: PMID:38706838 "both wild-type (WT) and two variants of TYW1 showed clear localization in cytoplasm but not nucleus"].
   Loss lowers UUU-codon translation.
 - Disease: biallelic TYW1 variants cause primary microcephaly with cerebral palsy and
   intellectual disability. Tyw1-/- mice have neural proliferation and migration defects

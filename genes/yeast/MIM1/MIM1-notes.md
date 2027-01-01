@@ -17,12 +17,10 @@ ComplexPortal CPX-2281 (MIM mitochondrial import complex)
 `YOL026C` was independently named twice in 2004–2005:
 
 - **Tom13**, in a screen for essential outer-membrane proteins of unknown function
-  [PMID:15326197 "Tom13, the gene product of YOL026C"].
+  [source: PMID:15326197 "Tom13, the gene product of YOL026C"].
 - **Mim1** (*mitochondrial import 1*), in a proteomic characterisation of the *Neurospora
   crassa* outer membrane whose 14.2 kDa hit was traced to the *S. cerevisiae* orthologue
-  [PMID:15608614 "A protein of a molecular mass of 14.2 kDa (NCU01101.1) that had a high
-  sequence similarity to Mim1 (mitochondrial import) from Saccharomyces cerevisiae (open
-  reading frame YOL026C ) was identified."].
+  [source: PMID:15608614 "A protein of a molecular mass of 14.2 kDa (NCU01101.1) that had a high sequence similarity to Mim1 (mitochondrial import) from Saccharomyces cerevisiae (open reading frame YOL026C ) was identified."].
 
 Mim1 is the accepted name; Tom13 survives as a synonym and as the Pfam family name. Note
 that despite the "Tom13" name, **Mim1 is not a TOM-complex subunit** — see §3.
@@ -33,15 +31,13 @@ Mitochondrial outer membrane, integral, with the N-terminus facing the cytosol.
 
 - Protease-protection and alkaline-carbonate extraction of isolated mitochondria place
   Tom13/Mim1 as an integral outer-membrane protein
-  [PMID:15326197 "Tom13 and Tom38 are mitochondrial outer membrane proteins"].
+  [source: PMID:15326197 "Tom13 and Tom38 are mitochondrial outer membrane proteins"].
 - Independently confirmed by protease shaving of mitochondria carrying an N-terminally
   His-tagged allele: "Mim1 was degraded and could no longer be immunodecorated with
   antibodies against the His tag ( Fig 1E ). Hence, the N terminus of the protein is
   exposed to the cytosol." [PMID:15608614].
 - The topology is cytosolic-N / IMS-C with one central α-helical TM segment
-  [PMID:28916712 "The 13-kD protein Mim1 contains a predicted central α-helical
-  transmembrane segment and exposes its N-terminal domain to the cytosol and its
-  C-terminal domain to the intermembrane space"].
+  [source: PMID:28916712 "The 13-kD protein Mim1 contains a predicted central α-helical transmembrane segment and exposes its N-terminal domain to the cytosol and its C-terminal domain to the intermembrane space"].
 
 UniProt records `Mitochondrion outer membrane` with ECO:0000269 from both PMID:15326197
 and PMID:15608614. This is one of the best-supported facts about the protein.
@@ -51,19 +47,16 @@ and PMID:15608614. This is one of the best-supported facts about the protein.
 Mim1 self-associates into an oligomer that is the bulk of a ~400–450 kDa complex, distinct
 from both TOM and TOB/SAM:
 
-- [PMID:15608614 "Mim1 was present in a high-molecular-mass complex of a molecular size of
-  about 400–450 kDa, which is distinct from that of the TOM and TOB complexes."] and
+- [source: PMID:15608614 "Mim1 was present in a high-molecular-mass complex of a molecular size of about 400–450 kDa, which is distinct from that of the TOM and TOB complexes."] and
   "Therefore, Mim1 is not a Tom or Tob component."
-- [PMID:28916712 "Mim1 oligomers form the major constituent of the MIM complex"].
+- [source: PMID:28916712 "Mim1 oligomers form the major constituent of the MIM complex"].
 
 The second, low-abundance subunit is **Mim2** (Q3E798, ~10 kDa, same topology, 1–2 copies
 per complex):
 
 - [source: PMID:22467864 "Mim2 physically and genetically interacts with Mim1, and both proteins form the MIM complex."] — this is the reference behind both the `GO:0140595 MIM complex`
   IPI annotations and the `GO:0005515 protein binding` IPI (WITH `UniProtKB:Q3E798`).
-- [PMID:28916712 "A second subunit, the 10-kD protein Mim2, possesses the same topology as
-  Mim1 yet is present in the MIM complex in lower abundance (one to two copies per
-  complex; Dimmer et al., 2012)."]
+- [source: PMID:28916712 "A second subunit, the 10-kD protein Mim2, possesses the same topology as Mim1 yet is present in the MIM complex in lower abundance (one to two copies per complex; Dimmer et al., 2012)."]
 
 `GO:0140595 MIM complex` is definitionally about exactly this: "A protein complex located
 in the mitochondrial outer membrane that functions as an insertase, mediating the insertion
@@ -97,12 +90,10 @@ This is the phenotype through which Mim1 was discovered, and it is largely a *co
 of the insertase activity acting on Tom20/Tom70 plus a late, less well-defined step in
 Tom40 maturation.
 
-- Depletion abrogates TOM assembly: [PMID:15608614 "Depletion of Mim1 abrogates assembly of
-  the TOM complex"]; the block is downstream of TOB/SAM-mediated Tom40 insertion — "The
+- Depletion abrogates TOM assembly: [source: PMID:15608614 "Depletion of Mim1 abrogates assembly of the TOM complex"]; the block is downstream of TOB/SAM-mediated Tom40 insertion — "The
   steps in the assembly of the TOM complex requiring Mim1 are located after the
   TOB-complex-dependent insertion of Tom40 into the outer membrane."
-- Independently: [PMID:15326197 "Depletion of Tom13 or Tom38 affects assembly of Tom40 and
-  porin in the mitochondrial outer membrane in vitro."]
+- Independently: [source: PMID:15326197 "Depletion of Tom13 or Tom38 affects assembly of Tom40 and porin in the mitochondrial outer membrane in vitro."]
 - Receptor specificity: [source: PMID:17974559 "We report that Mim1 is required for efficient membrane insertion and assembly of Tom20 and Tom70, but not Tom22."] — Tom22, being
   tail-anchored and requiring pre-existing Tom receptors, is Mim1-independent here.
 - Mim1 physically joins SAM: [source: PMID:17974559 "We show that Mim1 associates with SAM(core) components to a large SAM complex, explaining its role in late steps of the assembly pathway of Tom40."], echoed in 2020 as "coupling of MIM and SAM promotes early assembly
@@ -111,11 +102,8 @@ Tom40 maturation.
   TOM complex but retains the respiratory chain."
 
 Importantly, the specificity is real, not a generic import collapse: β-barrel machineries
-other than TOM are unaffected — [PMID:15608614 "The biogenesis of other outer membrane
-complexes containing β-barrel proteins, such as TOB/SAM and porin complexes, was not
-affected by the lack of Mim1."], and depletion does not impair import of matrix or inner
-membrane clients (mtHsp60, AAC) [PMID:15326197 "Depletion of Tom13 or Tom38 does not affect
-import of mtHsp60 or AAC into mitochondria in vitro."].
+other than TOM are unaffected — [source: PMID:15608614 "The biogenesis of other outer membrane complexes containing β-barrel proteins, such as TOB/SAM and porin complexes, was not affected by the lack of Mim1."], and depletion does not impair import of matrix or inner
+membrane clients (mtHsp60, AAC) [source: PMID:15326197 "Depletion of Tom13 or Tom38 does not affect import of mtHsp60 or AAC into mitochondria in vitro."].
 
 ## 6. The channel activity (basis of GO:0022832) — read carefully
 
@@ -322,9 +310,8 @@ resolves one open caveat and adds several findings that the abstracts do not car
 
 **Organism caveat closed.** §11 flagged that neither abstract names its organism, so the
 yeast attribution rested on UniProt's `ECO:0000269` links. Both full texts state it
-outright: [PMID:18177669 "The S. cerevisiae WT strain YPH499 was used."] and
-[PMID:18187149 "The Δtom20 strain BY4743 was purchased from the Saccharomyces Genome
-Deletion Consortium."] (also W303). The indirect attribution is no longer needed.
+outright: [source: PMID:18177669 "The S. cerevisiae WT strain YPH499 was used."] and
+[source: PMID:18187149 "The Δtom20 strain BY4743 was purchased from the Saccharomyces Genome Deletion Consortium."] (also W303). The indirect attribution is no longer needed.
 
 **`mim1Δ` is viable.** Both papers build and use null strains — PMID:18177669 replaced the
 ORF with a HIS3 cassette. MIM1 has been carried as "essential" since the deletion-project
@@ -347,8 +334,7 @@ dead. Nothing in the review asserted essentiality, but it is worth having on rec
 - **Stoichiometry:** cross-linking plus dual-tag (7His / 3HA) co-isolation show the
   "Mim1-containing complex harbours at least two copies of Mim1."
 - **Cross-species complementation** — directly relevant to the *N. crassa* question in §11.
-  [PMID:18177669 "Mim1 from N. crassa could rescue the growth phenotype of Δmim1 cells only
-  partially and upon its overexpression"], with expression verified by Western blot so the
+  [source: PMID:18177669 "Mim1 from N. crassa could rescue the growth phenotype of Δmim1 cells only partially and upon its overexpression"], with expression verified by Western blot so the
   weak rescue is not a level artefact. By contrast, "cells harbouring S. pombe Mim1 did not
   present any growth phenotype under all tested conditions" — full complementation. The
   authors say plainly they cannot explain the difference. **This is the only direct
@@ -545,10 +531,8 @@ Five gaps now recorded — three at gene level (`GeneReview.knowledge_gaps`) and
 lipid-droplet core function:
 
 1. **Mechanism of helix integration** (BIOLOGY / MF_DARK / NARROWING). The path a substrate
-   helix takes is undetermined. Provenance is the field's own admissions: [PMID:15608614 "How
-   Mim1, as a monotopic integral membrane protein, is doing this is presently unclear."] and
-   [PMID:28916712 "Mim1 promotes the biogenesis of several α-helical precursor proteins of the
-   mitochondrial outer membrane by an unknown mechanism"]. **This is the gap that makes the
+   helix takes is undetermined. Provenance is the field's own admissions: [source: PMID:15608614 "How Mim1, as a monotopic integral membrane protein, is doing this is presently unclear."] and
+   [source: PMID:28916712 "Mim1 promotes the biogenesis of several α-helical precursor proteins of the mitochondrial outer membrane by an unknown mechanism"]. **This is the gap that makes the
    central curation call hard** — whether `GO:0022832` is over-annotation or an
    under-specified description of the real conduit turns on it.
 2. **What determines MIM dependence** (BIOLOGY / BP_DARK / OPEN). No sequence or biophysical
@@ -556,8 +540,7 @@ lipid-droplet core function:
    partial ([PMID:31945731], [PMID:35262629]).
 3. **Fungal-clade uniformity** (BIOLOGY+CURATION / RESIDUAL_SUBGAP / OPEN). Why *N. crassa*
    Mim1 only partially complements while *S. pombe* Mim1 complements fully is unexplained —
-   [PMID:18177669 "We cannot explain the difference between the S. pombe and N. crassa
-   proteins."]. Bears directly on the safety of the IBA propagation from
+   [source: PMID:18177669 "We cannot explain the difference between the S. pombe and N. crassa proteins."]. Bears directly on the safety of the IBA propagation from
    `PANTHER:PTN002000670` to Q8X0G8, and closes the loop on the §11/§12 decision not to curate
    the *Neurospora* orthologue.
 4. **No ontology term for the mitochondrion–lipid droplet contact site** (ONTOLOGY / CC_DARK),

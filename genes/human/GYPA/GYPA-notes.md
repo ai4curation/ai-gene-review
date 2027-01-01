@@ -12,7 +12,7 @@ cached publications, and Reactome.
 
 ## Localization (cell-surface benchmark)
 - Plasma (cell) membrane; extracellular glycosylated domain exposed on the RBC surface.
-  [PMID:19438409 "GPA was localized at the cell surface, but also localized to the Golgi."]
+  [source: PMID:19438409 "GPA was localized at the cell surface, but also localized to the Golgi."]
 - UniProt SUBCELLULAR LOCATION: Cell membrane; Single-pass type I membrane protein.
 
 ## Function

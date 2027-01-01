@@ -31,7 +31,7 @@ Endogenous substrates (UniProt curated, with Rhea catalytic-activity entries and
   (R)-adrenaline (CHEBI:71406), histamine (CHEBI:58432), N-1-methylnicotinamide, guanidine.
   [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Transports endogenous"] (CC:FUNCTION) "monoamines such as N-1-methylnicotinamide (NMN), guanidine, histamine, neurotransmitters dopamine, serotonin and adrenaline".
 - Thiamine / vitamin B1 (CHEBI:18385): high-capacity hepatic uptake; regulates hepatic lipid/energy metabolism; metformin competitively inhibits this uptake.
-  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "the hepatic uptake of vitamin B1/thiamine, hence regulating hepatic"] (CC:FUNCTION) (lipid and energy metabolism) [PMID:24961373 "OCT1 is a high-capacity thiamine transporter that regulates hepatic steatosis and is a target of metformin"].
+  [source: file:human/SLC22A1/SLC22A1-uniprot.txt "the hepatic uptake of vitamin B1/thiamine, hence regulating hepatic"] (CC:FUNCTION) (lipid and energy metabolism) "OCT1 is a high-capacity thiamine transporter that regulates hepatic steatosis and is a target of metformin" (PMID:24961373).
 - Acetylcholine: bidirectional transport at apical membrane of airway ciliated cells (luminal ACh release).
   [source: file:human/SLC22A1/SLC22A1-uniprot.txt "Mediates the bidirectional"] (CC:FUNCTION) "transport of acetylcholine (ACh) at the apical membrane of ciliated cell in airway epithelium" [PMID:15817714].
 - Choline (CHEBI:15354): low affinity (Km ~3445 uM) [PMID:40972734].

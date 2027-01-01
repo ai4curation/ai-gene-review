@@ -16,20 +16,12 @@ by hand from the cached publications in `publications/` and PubMed metadata.
 ## Channel activity
 
 - trp mutants lose the Ca2+-permeable, La3+-sensitive component of the light-induced
-  current [PMID:1314617 "We conclude that the recently sequenced trp protein
-  represents a class of light-sensitive channel required for inositide-mediated Ca2+
-  entry"].
-- The light-activated conductance is formed by TRP plus TRPL [PMID:8646774 "We
-  demonstrate that the light-activated conductance is composed of TRP and TRPL ion
-  channels and that each can be activated on its own."].
-- Pore-forming subunit, Asp621 selectivity filter [PMID:17234592 "provide the first
-  rigorous demonstration that a TRP protein is a pore-forming subunit in any native
-  system"].
+  current [source: PMID:1314617 "We conclude that the recently sequenced trp protein represents a class of light-sensitive channel required for inositide-mediated Ca2+ entry"].
+- The light-activated conductance is formed by TRP plus TRPL [source: PMID:8646774 "We demonstrate that the light-activated conductance is composed of TRP and TRPL ion channels and that each can be activated on its own."].
+- Pore-forming subunit, Asp621 selectivity filter [source: PMID:17234592 "provide the first rigorous demonstration that a TRP protein is a pore-forming subunit in any native system"].
 - Gating: PLC-dependent; PUFAs activate native TRP/TRPL [PMID:9930700]; metabolic
-  stress/anoxia opens TRP and TRPL [PMID:10908615 "Genetic elimination of both TRP and
-  TRPL channels prevented the effects of anoxia, mitochondrial uncouplers, and
-  depletion of ATP"]. Store-operated behaviour was seen in heterologous expression
-  [PMID:9215637 "In vitro studies indicate that TRP is a SOC"], but in the rhabdomere
+  stress/anoxia opens TRP and TRPL [source: PMID:10908615 "Genetic elimination of both TRP and TRPL channels prevented the effects of anoxia, mitochondrial uncouplers, and depletion of ATP"]. Store-operated behaviour was seen in heterologous expression
+  [source: PMID:9215637 "In vitro studies indicate that TRP is a SOC"], but in the rhabdomere
   gating is "independent of internal membrane systems, which are absent in the
   microvilli" [PMID:22952921]. In photoreceptor axon terminals TRP/TRPL appear to
   provide store-operated Ca2+ entry that supports exocytosis [PMID:22952921].
@@ -44,19 +36,16 @@ by hand from the cached publications in `publications/` and PubMed metadata.
 
 ## Signalplex anchoring
 
-- The TRP C-terminus binds INAD PDZ3 [PMID:8630257; PMID:26853938 "The C-terminal 15
-  residues of TRP are required for the specific interaction with INAD PDZ3."].
+- The TRP C-terminus binds INAD PDZ3 [source: PMID:26853938 "The C-terminal 15 residues of TRP are required for the specific interaction with INAD PDZ3."] (PMID:8630257).
 - TRP and INAD form the core unit that retains the signalplex (NORPA, INAC/eye-PKC) in
   the rhabdomere [PMID:10995445; PMID:9010208]. Channel and anchoring functions are
-  separable [PMID:16301334 "Drosophila transient receptor potential (TRP) serves dual
-  roles as a cation channel and as a molecular anchor for the PDZ protein, INAD"].
+  separable [source: PMID:16301334 "Drosophila transient receptor potential (TRP) serves dual roles as a cation channel and as a molecular anchor for the PDZ protein, INAD"].
 
 ## Location
 
 - Rhabdomere membranes [PMID:2516726], base of microvilli [PMID:7751943], rhabdomere
   microvillus membrane [PMID:8646774]; also photoreceptor axons/terminals in the
-  lamina [PMID:22952921 "Immunohistochemical images revealed considerable expression in
-  photoreceptors axons at the lamina."].
+  lamina [source: PMID:22952921 "Immunohistochemical images revealed considerable expression in photoreceptors axons at the lamina."].
 
 ## Regulation
 

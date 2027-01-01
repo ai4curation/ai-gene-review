@@ -22,12 +22,10 @@ Two-domain architecture (UniProt features):
   His190, Glu192) — hydrolyses glutamine to release ammonia.
 - GMPS ATP-PPase domain, res 217–435 (ATP binding 244–250) — adenylates XMP, then the
   ammonia attacks the adenyl-XMP intermediate to form GMP.
-[UniProt FUNCTION: "Catalyzes the conversion of xanthine monophosphate (XMP) to GMP in
-the presence of glutamine and ATP through an adenyl-XMP intermediate."]
+[source: file:human/GMPS/GMPS-uniprot.txt "Catalyzes the conversion of xanthine monophosphate (XMP) to GMP in the presence of glutamine and ATP through an adenyl-XMP intermediate."] (UniProt FUNCTION)
 
 Cofactor: Mg2+ required (essential activator beyond ATP chelation)
-[PMID:7706277 abstract, "Magnesium ion is required for enzyme activity, and the
-requirement is beyond levels needed for ATP chelation."].
+[source: PMID:7706277 "Magnesium ion is required for enzyme activity, and the requirement is beyond levels needed for ATP chelation."] (abstract).
 
 ## Key primary literature (cached; both abstract-only)
 

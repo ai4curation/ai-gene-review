@@ -11,7 +11,7 @@ UniProt record and the primary structure paper.
   UniProt's FUNCTION line "Probable pheromone carrier.", which carries *no* evidence tag
   and cites no publication. No ligand has ever been identified for Bos d 2 and no binding
   assay has been published for it. The 1.8 A structure shows only
-  [PMID:9891000 "There is a flat small cavity inside the Bos d 2 protein core suitable for ligand binding"],
+  [source: PMID:9891000 "There is a flat small cavity inside the Bos d 2 protein core suitable for ligand binding"],
   with no ligand bound. Core MF is now `GO:0005549` odorant binding.
 - **Odorant binding IBA read on the tree.** IBD node PTN000152955 is a speciation node at
   Eutheria (30 leaves, 3 subfamilies: 23 rodent OBP1A-related, 5 Bos d 2, 2 probasin). The

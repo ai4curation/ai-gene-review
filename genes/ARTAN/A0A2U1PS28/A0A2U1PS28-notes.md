@@ -26,9 +26,9 @@ ProtNLM2 prediction files were not opened or used.
   LepA), which spans both subfamilies, so those two terms are legitimately inherited.
 
 ### Literature on the characterised ortholog (Arabidopsis cpLEPA)
-- [PMID:23166764 "promotes the efficiency of chloroplast protein synthesis"]; cplepa-1 mutants pale,
+- [source: PMID:23166764 "promotes the efficiency of chloroplast protein synthesis"]; cplepa-1 mutants pale,
   reduced chloroplast protein synthesis by in vivo labelling, altered polysome association.
-- Fractionation: [PMID:23166764 "most of the cpLEPA protein was detected in the thylakoid fractions"];
+- Fractionation: [source: PMID:23166764 "most of the cpLEPA protein was detected in the thylakoid fractions"];
   stroma:thylakoid ratio ~0.25; released by Na2CO3/urea, i.e. peripheral membrane protein. So the
   mitochondrial inner-membrane (matrix side) row maps to chloroplast thylakoid membrane, the matrix row
   to chloroplast stroma.

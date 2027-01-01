@@ -7,9 +7,9 @@ literature survey (PubMed query `clec-67 OR F56D6.2 elegans`, 6 hits, all cached
 ## Identity and domain architecture
 
 - Unreviewed TrEMBL entry Q8ITX4, 467 aa, WormBase F56D6.2 / WBGene00018971, chromosome IV.
-  [UniProt:Q8ITX4 "C-type lectin domain-containing protein"]
+  [source: file:worm/clec-67/clec-67-uniprot.txt "C-type lectin domain-containing protein"]
 - Predicted signal peptide 1..17 (SignalP), no transmembrane segment annotated, so a secreted
-  protein is predicted. [UniProt:Q8ITX4 "SIGNAL          1..17"]
+  protein is predicted. [source: file:worm/clec-67/clec-67-uniprot.txt "SIGNAL 1..17"]
 - One C-type lectin-like domain (PROSITE PS50041, residues 27..144), plus Pfam PF23673 (DUF7154);
   PANTHER PTHR23062 ("HYPOTHETICAL PROTEIN C.ELEGANS"), a nematode-expanded family.
 - UniProt CAUTION: "Lacks conserved residue(s) required for the propagation of feature
@@ -23,12 +23,12 @@ literature survey (PubMed query `clec-67 OR F56D6.2 elegans`, 6 hits, all cached
    marker. clec-67 is consistently induced by *Salmonella enterica*, is expressed in the
    intestine (Pclec-67::gfp), has a GATA site in its promoter, and its expression falls when the
    intestinal GATA factor ELT-2 is knocked down by RNAi
-   [PMID:17183709 "when elt-2 expression is ablated by RNAi, clec-67 is downregulated compared to vector control, indicating that ELT-2 regulates the expression of this effector of C. elegans immunity to S. enterica"].
+   [source: PMID:17183709 "when elt-2 expression is ablated by RNAi, clec-67 is downregulated compared to vector control, indicating that ELT-2 regulates the expression of this effector of C. elegans immunity to S. enterica"].
    No loss-of-function analysis of clec-67 itself is reported; it is used as a reporter.
 2. **White & Herman 2018, Front Cell Infect Microbiol (PMID:30177956)** - clec-67 is a hub gene in
    the transcriptional network induced by *Stenotrophomonas maltophilia*; the clec-67(ok2770)
    deletion mutant is hyper-susceptible to the virulent JCMS strain but not to the avirulent K279a
-   strain [PMID:30177956 "Mutations in cpr-4, mpk-2, lys-6, clec-67, and C48B4.1 caused hyper-susceptibility to JCMS but did not have a statistically significant survival phenotype on K279a"].
+   strain [source: PMID:30177956 "Mutations in cpr-4, mpk-2, lys-6, clec-67, and C48B4.1 caused hyper-susceptibility to JCMS but did not have a statistically significant survival phenotype on K279a"].
    This is the only loss-of-function evidence for the gene; the mechanism is not addressed.
 3. **Kimura et al. 2012, Radiat Res (PMID:22967128; abstract only)** - ionizing radiation induces
    intestinal innate-immune genes including clec-67.
@@ -41,7 +41,7 @@ literature survey (PubMed query `clec-67 OR F56D6.2 elegans`, 6 hits, all cached
 7. **Shen et al. 2005, PLoS Genet (PMID:16184190)** - genome-wide UPR microarrays. clec-67 is not
    named in the main text; WormBase's HEP annotation to PERK-mediated UPR presumably derives from
    the supplementary table of pek-1-dependent i-UPR genes
-   [PMID:16184190 "approximately 23% (47 out of 202) of i-UPR genes require pek-1 for maximal induction (see Figure 3A; Table S2)."].
+   [source: PMID:16184190 "approximately 23% (47 out of 202) of i-UPR genes require pek-1 for maximal induction (see Figure 3A; Table S2)."].
    The supplementary tables are not in the cache.
 
 ## Synthesis

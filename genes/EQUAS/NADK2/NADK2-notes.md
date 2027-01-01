@@ -6,10 +6,10 @@
 - Sequence comparison: NADK2-bioinformatics/RESULTS.md (Biopython global alignment).
 
 ## Biology (human ortholog, transferred by orthology)
-- Human NADK2 is the mitochondrial NAD kinase: [file:human/NADK2/NADK2-uniprot.txt "Mitochondrial NAD(+) kinase that phosphorylates NAD(+) to yield NADP(+)"].
-- Activity with ATP and polyphosphate shown on purified protein: [PMID:23212377 "showing that C5orf33 protein has NADK activity using ATP and poly(P) as phosphoryl donors"].
-- Mitochondrial localization with a functional N-terminal targeting sequence: [PMID:23212377 "confirming that C5orf33 protein is a mitochondrial NADK, and that its N-terminal 62 residues contain a functional mitochondrial-targeting sequence"].
-- NAD kinase is the sole NADP+ biosynthetic enzyme: [PMID:23212377 "NAD kinase is the sole NADP(+) biosynthetic enzyme"].
+- Human NADK2 is the mitochondrial NAD kinase: [source: file:human/NADK2/NADK2-uniprot.txt "Mitochondrial NAD(+) kinase that phosphorylates NAD(+) to yield NADP(+)"].
+- Activity with ATP and polyphosphate shown on purified protein: [source: PMID:23212377 "showing that C5orf33 protein has NADK activity using ATP and poly(P) as phosphoryl donors"].
+- Mitochondrial localization with a functional N-terminal targeting sequence: [source: PMID:23212377 "confirming that C5orf33 protein is a mitochondrial NADK, and that its N-terminal 62 residues contain a functional mitochondrial-targeting sequence"].
+- NAD kinase is the sole NADP+ biosynthetic enzyme: [source: PMID:23212377 "NAD kinase is the sole NADP(+) biosynthetic enzyme"].
 - Homodimer statement in human UniProt is a curator inference (ECO:0000305) from PMID:23212377; the cached text does not contain a dimerization result.
 
 ## Donkey sequence
@@ -28,7 +28,7 @@ ProtNLM2 output was not consulted. Deep research could not be generated: `just d
 ### Identity of the benchmark accession (gene-model problem)
 - UniProt lists three donkey NADK2 entries, all from Ensembl gene ENSEASG00005014681.2: A0A9L0K2P4 (506 aa, benchmark), A0A8C4M4D0 (538 aa) and A0A8C4M5G3 (560 aa). [file:EQUAS/NADK2/NADK2-bioinformatics/RESULTS-rereview.md]
 - A0A8C4M4D0 aligns gap-free to the whole human canonical NADK2 (Q4G0N4, 442 aa; 96.83% identity), as does the horse model F7DCV0. It is the donkey canonical-equivalent product.
-- A0A9L0K2P4 is an alternative-splice model equivalent to human isoform 2 (VSP_027193): it lacks the segment equivalent to human 288-319, which holds human Ser306, Lys317 and Trp319, the positions mapped to the NAD+-binding Asp/Thr/Tyr of M. tuberculosis Ppnk [PMID:23212377 "although the GGDG motif and NE/D short motif were completely conserved, the Asp, Thr and Tyr residues were not, corresponding instead to Ser-306, Lys-317 and Trp-319"]; [PMID:23212377 "taking part in the creation of NAD+-binding site"]. The GGDG motif is retained. The earlier review recorded the deletion but not that it removes these positions.
+- A0A9L0K2P4 is an alternative-splice model equivalent to human isoform 2 (VSP_027193): it lacks the segment equivalent to human 288-319, which holds human Ser306, Lys317 and Trp319, the positions mapped to the NAD+-binding Asp/Thr/Tyr of M. tuberculosis Ppnk [source: PMID:23212377 "although the GGDG motif and NE/D short motif were completely conserved, the Asp, Thr and Tyr residues were not, corresponding instead to Ser-306, Lys-317 and Trp-319"]; [source: PMID:23212377 "taking part in the creation of NAD+-binding site"]. The GGDG motif is retained. The earlier review recorded the deletion but not that it removes these positions.
 - All equid models carry a 96-residue N-terminal extension before the Met (donkey Met97) that aligns to human Met1; the transit-peptide-equivalent region is internal (97-158). Start site unresolved.
 
 ### Evolutionary grounding

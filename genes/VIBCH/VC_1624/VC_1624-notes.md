@@ -14,16 +14,10 @@ primary paper.
 
 Evidence (full text of PMID:19196710 cached and read):
 
-- Identity of the enzyme: [PMID:19196710 "Both the carboxynorspermidine and sym
-  -norspermidine peaks were absent in the ΔVC1624 mutant (result not shown),
-  confirming VC1624 as the functional CANSDH"]; complementation restored
+- Identity of the enzyme: [source: PMID:19196710 "Both the carboxynorspermidine and sym -norspermidine peaks were absent in the ΔVC1624 mutant (result not shown), confirming VC1624 as the functional CANSDH"]; complementation restored
   norspermidine.
-- Both products depend on it: [PMID:19196710 "Deletion of either VC1624
-  (putative CANSDH) or VC1623 (CANSDC) abolished sym -norspermidine and
-  spermidine accumulation"].
-- Putrescine use in vivo: [PMID:19196710 "when the CANSDH enzyme is in excess,
-  it increasingly uses putrescine as a substrate and forms carboxyspermidine,
-  which is then converted to spermidine by CANSDC"].
+- Both products depend on it: [source: PMID:19196710 "Deletion of either VC1624 (putative CANSDH) or VC1623 (CANSDC) abolished sym -norspermidine and spermidine accumulation"].
+- Putrescine use in vivo: [source: PMID:19196710 "when the CANSDH enzyme is in excess, it increasingly uses putrescine as a substrate and forms carboxyspermidine, which is then converted to spermidine by CANSDC"].
 - Phenotype: growth reduced 50-60% and biofilm severely reduced, rescued by
   norspermidine. Biofilm is a downstream effect of the norspermidine signal, so
   no biofilm process annotation is proposed for the enzyme.
@@ -60,20 +54,14 @@ the decarboxylases).
 
 The comparative literature requires a substrate-specific reading. The B. fragilis
 and C. leptum enzymes have measured putrescine/DAP kinetics, but these are not
-measurements of this target [PMID:37437886, "These data suggest that both enzymes
-can use putrescine or DAP and thus produce carboxyspermidine or
-carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
+measurements of this target [source: PMID:37437886 "These data suggest that both enzymes can use putrescine or DAP and thus produce carboxyspermidine or carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
 reconstruction shows that related pairs can make tetramines or use agmatine;
-those functions are not transferred here [PMID:40074085, "The ASA-dependent
-pathway consisting of CASDH/CASDC homologs has diversified during evolution
-to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown
-here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
+those functions are not transferred here [source: PMID:40074085 "The ASA-dependent pathway consisting of CASDH/CASDC homologs has diversified during evolution to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
 pathway activity and isolated-enzyme turnover are distinct evidence.
 
 The 2009 deletions/complementations used C6709, not the N16961 reference strain.
 These are same-species locus assignments, not claims of an N16961 experiment
-[PMID:19196710, "Wild-type V. cholerae strain C6709 cells grown in M9 minimal
-medium"]. Purified CANSDC specificity, including lack of meso-diaminopimelate
+[source: PMID:19196710 "Wild-type V. cholerae strain C6709 cells grown in M9 minimal medium"]. Purified CANSDC specificity, including lack of meso-diaminopimelate
 activity and 20-fold substrate preference, was measured in the V. vulnificus
 ortholog; it is not a direct Q9KRL4 assay. No blanket absence of experimental
 support is inferred from these strain distinctions.
@@ -83,8 +71,7 @@ CANSDH with DAP/ASA/NADPH to provide carboxynorspermidine in a coupled CAPADC
 assay. Thus biochemical activity is supported; the narrower outstanding gap
 is comparative steady-state kinetics and physiological flux partition. This
 corrects any implication in the earlier notes that no in vitro characterization
-exists [PMID:37878710, "the genes encoding CASDH from A. tumefaciens (Atu4170)
-and CANSDH from V. cholerae (VC1624)"]. The two inherited NEW process assertions
+exists [source: PMID:37878710 "the genes encoding CASDH from A. tumefaciens (Atu4170) and CANSDH from V. cholerae (VC1624)"]. The two inherited NEW process assertions
 remain supported by catalytic participation and C6709 genetics. No additional
 biofilm, virulence, CAPA or tetramine assertion is justified.
 

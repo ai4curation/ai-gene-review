@@ -26,16 +26,11 @@ still needed to establish the proposed consecutive FrmA-FrmC route in KT2440.
 The KT2440 study provides direct physiological support for a role in
 formaldehyde tolerance: PP_1616 was induced 9.2-fold after formaldehyde
 exposure, and its insertion mutant failed to grow at 1.5 mM formaldehyde. It
-does not directly assay the FrmA reaction. [PMID:21261833 "the change was
-9.2-fold for PP1616"; PMID:21261833 "PP_1616d‐isomer specific 2‐hydroxy acid
-dehydrogenaseNo growth"]
+does not directly assay the FrmA reaction. [source: PMID:21261833 "the change was 9.2-fold for PP1616"] [PMID:21261833; not found word for word in our copy: PP_1616d‐isomer specific 2‐hydroxy acid dehydrogenaseNo growth]
 
 OpenScientist completed a full gene-level report on 2026-09-01. It explicitly
 found no direct biochemical characterization of Q88MF5 and identified the GSNO
 role as a conserved-family inference rather than a KT2440 experiment. The
 report's stronger statements about target localization, oligomeric state,
 kinetics, and pathway inputs were not imported because they derive from
-orthologs or general biochemical context. [file:PSEPK/frmA/frmA-deep-research-openscientist.md
-"No direct biochemical characterization of the KT2440 protein itself.";
-file:PSEPK/frmA/frmA-deep-research-openscientist.md "GSNO-reductase role not
-experimentally demonstrated in KT2440."]
+orthologs or general biochemical context. [source: file:PSEPK/frmA/frmA-deep-research-openscientist.md "No direct biochemical characterization of the KT2440 protein itself."] [source: file:PSEPK/frmA/frmA-deep-research-openscientist.md "GSNO-reductase role not experimentally demonstrated in KT2440."]

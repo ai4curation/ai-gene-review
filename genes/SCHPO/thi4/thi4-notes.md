@@ -9,13 +9,12 @@ Fetch: `just fetch-gene SCHPO thi4` fetched the correct accession (THI6_SCHPO, P
 
 ## Evidence
 - Domain architecture: N-terminal TMP synthase (TenI/ThiE) + C-terminal Thz kinase (ThiM)
-  [file:SCHPO/thi4/thi4-uniprot.txt "In the N-terminal section; belongs to the thiamine-"]
-  [file:SCHPO/thi4/thi4-uniprot.txt "In the C-terminal section; belongs to the Thz kinase"].
+  [source: file:SCHPO/thi4/thi4-uniprot.txt "In the N-terminal section; belongs to the thiamine-"]
+  [source: file:SCHPO/thi4/thi4-uniprot.txt "In the C-terminal section; belongs to the Thz kinase"].
 - Function asserted by similarity (ECO:0000250) in UniProt: condenses THZ-P and HMP-PP to TMP.
-- Genetics: [PMID:7961415 "thi4 mutants of Schizosaccharomyces pombe exhibit defective thiamine
-  biosynthesis"]; the gene was cloned by complementation; the abstract describes the enzymatic role as
+- Genetics: [source: PMID:7961415 "thi4 mutants of Schizosaccharomyces pombe exhibit defective thiamine biosynthesis"]; the gene was cloned by complementation; the abstract describes the enzymatic role as
   believed, not demonstrated ("believed to be involved in the phosphorylation of ... and/or in the coupling").
-- Regulation: [PMID:7961415 "The appearance of thi4 mRNA is strongly repressed by thiamine"], controlled by thi1
+- Regulation: [source: PMID:7961415 "The appearance of thi4 mRNA is strongly repressed by thiamine"], controlled by thi1
   and the tnr1/tnr2/tnr3 negative regulators.
 - Location: cytoplasm/cytosol in the ORFeome screen (PMID:16823372, HDA).
 - No direct S. pombe enzyme assay is cached; MF evidence is ISO from S. cerevisiae THI6

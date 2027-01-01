@@ -18,25 +18,16 @@ Cox5a is a nuclear-encoded, non-catalytic (supernumerary) structural subunit of
 mitochondrial respiratory chain complex IV (cytochrome c oxidase), the terminal enzyme
 of the electron transport chain. The redox centres are in the three mtDNA-encoded core
 subunits; the 11 nuclear-encoded subunits including COX5A surround and stabilise that core
-[file:mouse/Cox5a/Cox5a-uniprot.txt CC SUBUNIT, "a catalytic core of 3 subunits MT-CO1,
-MT-CO2 and MT-CO3, encoded in the mitochondrial DNA, and 11 supernumerary subunits COX4I,
-COX5A, COX5B, COX6A, COX6B, COX6C, COX7A, COX7B, COX7C, COX8 and COXFA4, which are encoded
-in the nuclear genome"]. The mature chain (38–146, after a 37-residue mitochondrial transit
+[source: file:mouse/Cox5a/Cox5a-uniprot.txt "a catalytic core of 3 subunits MT-CO1, MT-CO2 and MT-CO3, encoded in the mitochondrial DNA, and 11 supernumerary subunits COX4I, COX5A, COX5B, COX6A, COX6B, COX6C, COX7A, COX7B, COX7C, COX8 and COXFA4, which are encoded in the nuclear genome"] (CC SUBUNIT). The mature chain (38–146, after a 37-residue mitochondrial transit
 peptide) is a peripheral inner-membrane protein on the **matrix side**
-[file:mouse/Cox5a/Cox5a-uniprot.txt CC SUBCELLULAR LOCATION, "Mitochondrion inner membrane";
-"Peripheral membrane protein"; "Matrix side"].
+[source: file:mouse/Cox5a/Cox5a-uniprot.txt "Mitochondrion inner membrane"] (CC SUBCELLULAR LOCATION) [source: file:mouse/Cox5a/Cox5a-uniprot.txt "Peripheral membrane protein"] [source: file:mouse/Cox5a/Cox5a-uniprot.txt "Matrix side"].
 
 Mouse-specific direct evidence for both the complex and the compartment comes from the
 Vercellino & Sazanov cryo-EM series, done on mouse (and ovine) tissue:
-[PMID:34616041 "Here we present the first, to our knowledge, structures of mammalian (mouse
-and ovine) CIII2CIV and its assembly intermediates, in different conformations."] and
-[PMID:38575788 "using cryogenic electron microscopy, we demonstrate that mammalian (mouse)
-tissues contain three defined types of 'respirasome', supercomplexes made of CI, CIII2 and CIV"].
+[source: PMID:34616041 "Here we present the first, to our knowledge, structures of mammalian (mouse and ovine) CIII2CIV and its assembly intermediates, in different conformations."] and
+[source: PMID:38575788 "using cryogenic electron microscopy, we demonstrate that mammalian (mouse) tissues contain three defined types of 'respirasome', supercomplexes made of CI, CIII2 and CIV"].
 Organellar proteomics place it in mouse mitochondria and specifically in the purified inner
-membrane [PMID:14651853 "we performed a proteomic survey of mitochondria from mouse brain,
-heart, kidney, and liver"], [PMID:12865426 "highly purified mouse liver mitochondrial inner
-membranes"], [PMID:18614015 "machine learning to create a mitochondrial compendium of 1098
-genes and their protein expression across 14 mouse tissues"].
+membrane [source: PMID:14651853 "we performed a proteomic survey of mitochondria from mouse brain, heart, kidney, and liver"], [source: PMID:12865426 "highly purified mouse liver mitochondrial inner membranes"], [source: PMID:18614015 "machine learning to create a mitochondrial compendium of 1098 genes and their protein expression across 14 mouse tissues"].
 
 ## The handoff paper (PMID:43076181): what it does and does not support
 
@@ -45,19 +36,12 @@ itself, or mention it in passing?** Neither exactly. COX5A is central to the pap
 *substrate* of an E3 ligase, and almost all of the COX5A experiments are in rat and human cells,
 not mouse.
 
-- The co-immunoprecipitation is on GFP-tagged COX5A [PMID:43076181 "Co‐immunoprecipitation
-  showed that HRD1 was recovered in GFP‐tagged COX5A immunoprecipitates, supporting an
-  association between the two proteins"]; the CHX-chase and ubiquitination assays are in human
-  AC16 cells; the ER co-localisation is in HEK293A cells [PMID:43076181 "Immunofluorescence
-  staining was performed for HRD1 and COX5A co‐localization in endoplasmic reticulum (ER) in
-  HEK293A cells"]; the mitochondrial-COX5A immunofluorescence is in NRVMs, i.e. neonatal **rat**
-  ventricular myocytes [PMID:43076181 "we also observed HRD1 knockdown led to an increase in
-  mitochondrial COX5A in NRVMs treated with DOX"]. The mouse work in the paper is the in vivo
+- The co-immunoprecipitation is on GFP-tagged COX5A [source: PMID:43076181 "Co‐immunoprecipitation showed that HRD1 was recovered in GFP‐tagged COX5A immunoprecipitates, supporting an association between the two proteins"]; the CHX-chase and ubiquitination assays are in human
+  AC16 cells; the ER co-localisation is in HEK293A cells [source: PMID:43076181 "Immunofluorescence staining was performed for HRD1 and COX5A co‐localization in endoplasmic reticulum (ER) in HEK293A cells"]; the mitochondrial-COX5A immunofluorescence is in NRVMs, i.e. neonatal **rat**
+  ventricular myocytes [source: PMID:43076181 "we also observed HRD1 knockdown led to an increase in mitochondrial COX5A in NRVMs treated with DOX"]. The mouse work in the paper is the in vivo
   doxorubicin/HRD1-inhibition arm, which does not assay Cox5a function.
 - The one mouse-specific COX5A statement is a prediction, not a measurement
-  [PMID:43076181 "Candidate ubiquitination‐site prioritization identified a conserved lysine
-  residue, mouse Cox5a K68 corresponding to human COX5A K72, as a potential ubiquitination‐related
-  site for further consideration"].
+  [source: PMID:43076181 "Candidate ubiquitination‐site prioritization identified a conserved lysine residue, mouse Cox5a K68 corresponding to human COX5A K72, as a potential ubiquitination‐related site for further consideration"].
 
 Two annotations this paper could wrongly motivate, and why they are not proposed here:
 
@@ -69,39 +53,30 @@ Two annotations this paper could wrongly motivate, and why they are not proposed
    retention of an overexpressed protein is not ER residence, and a cytosolically translated
    precursor meeting a membrane-embedded ligase before import is transit at most. UniProt already
    records the analogous pre-import quality-control route by similarity
-   [file:mouse/Cox5a/Cox5a-uniprot.txt CC PTM, "In response to mitochondrial stress, the precursor
-   protein is ubiquitinated by the SIFI complex in the cytoplasm before mitochondrial import,
-   leading to its degradation"], which is also a pre-import event and is not annotated as an ER
+   [source: file:mouse/Cox5a/Cox5a-uniprot.txt "In response to mitochondrial stress, the precursor protein is ubiquitinated by the SIFI complex in the cytoplasm before mitochondrial import, leading to its degradation"] (CC PTM), which is also a pre-import event and is not annotated as an ER
    location.
 
 What the paper does add, and what is recorded in the review as a reference finding, is that
 COX5A abundance is rate-limiting for mitochondrial function in doxorubicin-stressed
 cardiomyocytes (knockdown abolishes the protection conferred by HRD1 loss
-[PMID:43076181 "COX5A knockdown largely abolished this improvement"]) and that the loss is
-proteasomal [PMID:43076181 "reduced COX5A levels could be rescued by the proteasome inhibitor
-MG132"]. That is consistent with the core function already annotated and does not change it.
+[source: PMID:43076181 "COX5A knockdown largely abolished this improvement"]) and that the loss is
+proteasomal [source: PMID:43076181 "reduced COX5A levels could be rescued by the proteasome inhibitor MG132"]. That is consistent with the core function already annotated and does not change it.
 
 ## Annotation decisions worth recording
 
 - **`GO:0004129` cytochrome-c oxidase activity with `enables` (IEA from rat, ISO from RGD) is
   marked over-annotated.** COX5A carries no redox centre; the catalysis is in MT-CO1/MT-CO2
-  [file:mouse/Cox5a/Cox5a-uniprot.txt CC FUNCTION, "Electrons originating from reduced cytochrome c
-  in the intermembrane space (IMS) are transferred via the dinuclear copper A center (CU(A)) of
-  subunit 2 and heme A of subunit 1 to the active site in subunit 1"]. At most the subunit
+  [source: file:mouse/Cox5a/Cox5a-uniprot.txt "Electrons originating from reduced cytochrome c in the intermembrane space (IMS) are transferred via the dinuclear copper A center (CU(A)) of subunit 2 and heme A of subunit 1 to the active site in subunit 1"] (CC FUNCTION). At most the subunit
   `contributes_to` that activity, which is how the review's `core_functions` records it, matching
   the sibling human review `genes/human/COX5A`.
 - **`GO:0005515` protein binding (IPI, RAB5IF/Q9CQT9) is removed as uninformative**, per the
   protein-binding policy. The interaction itself is real and was confirmed in mouse tissue
-  [PMID:31536960 "We confirmed these interactions in NTera2 (ECSCs, DNLCs) and/or in mouse brain
-  lysates by co-IP (Figure 5A)"]; removal says nothing against it. RAB5IF/C20orf24 is a
-  respirasome assembly factor [PMID:31536960 "C20orf24 was found to interact with several known
-  members of the mt respirasome complexes, including CI (10 of 45), CIII (4 of 11), and CIV (7 of
-  13)"], so the informative claim from that paper is the complex-IV membership row (kept), not a
+  [source: PMID:31536960 "We confirmed these interactions in NTera2 (ECSCs, DNLCs) and/or in mouse brain lysates by co-IP (Figure 5A)"]; removal says nothing against it. RAB5IF/C20orf24 is a
+  respirasome assembly factor [source: PMID:31536960 "C20orf24 was found to interact with several known members of the mt respirasome complexes, including CI (10 of 45), CIII (4 of 11), and CIV (7 of 13)"], so the informative claim from that paper is the complex-IV membership row (kept), not a
   bare binding row.
 - **`GO:0043209` myelin sheath (HDA, PMID:17634366) is marked over-annotated.** Density-purified
   CNS myelin membranes routinely co-isolate axonal and oligodendroglial mitochondria, and the
-  cached record is abstract-only [PMID:17634366 "By gel-based proteome analysis, we identified >160
-  proteins in purified myelin membranes"], so the protein list cannot be checked. Same call as the
+  cached record is abstract-only [source: PMID:17634366 "By gel-based proteome analysis, we identified >160 proteins in purified myelin membranes"], so the protein list cannot be checked. Same call as the
   mouse Hspd1, Mdh1, Mdh2 and Atp5pd reviews for this dataset; not `REMOVE`, because the hit list
   is unverifiable here.
 - **`GO:0031966` mitochondrial membrane (IEA, ISO) is `TOO_GENERAL`.** Which membrane is not

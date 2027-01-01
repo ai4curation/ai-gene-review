@@ -17,24 +17,24 @@ of the RADICAL_SAM project). Notes are built from cached publications, PubMed an
 ## Biochemistry (mostly orthologs)
 
 - B. subtilis QueE in vitro converts CPH4 to CDG, SAM- and reductant-dependent
-  [PMID:19354300 "The conversion of CPH4 to this new product occurred only in the presence of SAM and dithionite"].
+  [source: PMID:19354300 "The conversion of CPH4 to this new product occurred only in the presence of SAM and dithionite"].
 - E. coli QueE crystal structure: head-to-tail homodimer, intermediate between the
   B. multivorans and B. subtilis folds; surface tuned for flavodoxin FldA
-  [PMID:30341796 "These structural observations are consistent with the report that Ec FldA does not promote the CDG synthesis activity of all three QueEs uniformly."].
-  All QueE homologs tested need Mg2+ [PMID:30341796 "All QueE homologs tested require Mg 2+ for catalysis"].
+  [source: PMID:30341796 "These structural observations are consistent with the report that Ec FldA does not promote the CDG synthesis activity of all three QueEs uniformly."].
+  All QueE homologs tested need Mg2+ [source: PMID:30341796 "All QueE homologs tested require Mg 2+ for catalysis"].
 - 5'-dA shunt chemistry studied in PMID:40015645 (mechanistic context).
 
 ## In vivo function in E. coli
 
 - Q biosynthesis: ΔqueE lacks Q-tRNA; complemented by WT queE
-  [PMID:38768229 "confirming that QueE is required to produce Q"]. Screen of Keio strains for Q
+  [source: PMID:38768229 "confirming that QueE is required to produce Q"]. Screen of Keio strains for Q
   pathway genes (PMID:21502530; abstract-only, curator IMP).
 - Moonlighting division inhibitor: under PhoQ/PhoP activation (antimicrobial peptides,
   low Mg2+) or overexpression, QueE localizes to the Z-ring and blocks septation
-  [PMID:27471053 "However, QueE's effect on cell division is independent of the queuosine biosynthesis pathway"];
+  [source: PMID:27471053 "However, QueE's effect on cell division is independent of the queuosine biosynthesis pathway"];
   separable by mutation from catalysis (R27A abolishes Q but keeps filamentation; E15A,
   C31A, C35A, K66A keep Q but lose filamentation; E45-W67 region needed for division
-  block) [PMID:38768229 "elucidating QueE as a moonlighting protein"].
+  block) [source: PMID:38768229 "elucidating QueE as a moonlighting protein"].
 
 ## Curation decisions
 

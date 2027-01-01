@@ -3,8 +3,8 @@
 Naming: S. pombe ade8 = adenylosuccinate lyase (PurB/ASL), ortholog of S. cerevisiae ADE13 (not budding-yeast ADE8, which is GAR transformylase). Accession O60105 (PUR8_SCHPO) fetched correctly.
 
 ## Evidence
-- Two reactions: adenylosuccinate -> AMP + fumarate and SAICAR -> AICAR + fumarate [file:SCHPO/ade8/ade8-uniprot.txt "Reaction=N(6)-(1,2-dicarboxyethyl)-AMP = fumarate + AMP;"; "Reaction=(2S)-2-[5-amino-1-(5-phospho-beta-D-ribosyl)imidazole-4-"]. Homotetramer, lyase 1 family [UniProt:O60105].
-- Partially purified S. pombe ASL assayed; does not process the cysteine-sulfinate-derived analogues [PMID:8346915 "Adenylosuccinate lyase, however, fails to catalyze further conversion of these sulfur derivatives"]. Abstract-only; IDA annotations deferred to curator.
+- Two reactions: adenylosuccinate -> AMP + fumarate and SAICAR -> AICAR + fumarate [source: file:SCHPO/ade8/ade8-uniprot.txt "Reaction=N(6)-(1,2-dicarboxyethyl)-AMP = fumarate + AMP;"] [source: file:SCHPO/ade8/ade8-uniprot.txt "Reaction=(2S)-2-[5-amino-1-(5-phospho-beta-D-ribosyl)imidazole-4-"]. Homotetramer, lyase 1 family [UniProt:O60105].
+- Partially purified S. pombe ASL assayed; does not process the cysteine-sulfinate-derived analogues [source: PMID:8346915 "Adenylosuccinate lyase, however, fails to catalyze further conversion of these sulfur derivatives"]. Abstract-only; IDA annotations deferred to curator.
 - Cytosol (+ nucleus) in ORFeome screen [PMID:16823372].
 
 ## Decisions

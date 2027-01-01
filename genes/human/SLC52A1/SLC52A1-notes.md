@@ -14,16 +14,14 @@ site (Asn178). PE 1 (protein-level evidence).
   [file:human/SLC52A1/SLC52A1-uniprot.txt]. Humans cannot synthesize riboflavin and
   obtain it by intestinal absorption.
 - **Transport mechanism / kinetics.** Na+-, potential-, pH-independent facilitated
-  diffusion; KM ~1.38 uM for riboflavin (hRFT1) [PMID:20463145
-  "The apparent"; UniProt "KM=1.38 uM for riboflavin"]. Overexpression of hRFT1
+  diffusion; KM ~1.38 uM for riboflavin (hRFT1) [source: PMID:20463145 "The apparent"] [source: file:human/SLC52A1/SLC52A1-uniprot.txt "KM=1.38 uM for riboflavin"] (UniProt) (PMID:20463145). Overexpression of hRFT1
   increases cellular [3H]riboflavin accumulation; siRNA knockdown decreases uptake
-  [PMID:18632736 "Overexpression of hRFT1 and rRFT1, but not"]. Activity strongly
+  [source: PMID:18632736 "Overexpression of hRFT1 and rRFT1, but not"]. Activity strongly
   inhibited by lumiflavin, weakly by FAD [UniProt ACTIVITY REGULATION].
 - **Localization = plasma membrane; basolateral in polarized epithelia.**
   UniProt SUBCELLULAR LOCATION: Cell membrane, multi-pass. GFP-hRFT1 in HEK-293 =
-  plasma-membrane signal [PMID:18632736 "exhibited a fluorescent"]. In polarized
-  Caco-2/MDCK cells hRFT-1 is mainly basolateral [PMID:21854757 (full text) "the
-  hRFT-1 is mainly expressed at the BLM"], consistent with mediating riboflavin
+  plasma-membrane signal [source: PMID:18632736 "exhibited a fluorescent"]. In polarized
+  Caco-2/MDCK cells hRFT-1 is mainly basolateral [source: PMID:21854757 "the hRFT-1 is mainly expressed at the BLM"] (full text), consistent with mediating riboflavin
   EXIT out of enterocytes toward the bloodstream (hRFT-2/SLC52A3 is the apical
   luminal uptake transporter). So SLC52A1 is not the main apical intestinal uptake
   route; its GO:0016323 basolateral localization is well supported.
@@ -36,8 +34,8 @@ site (Asn178). PE 1 (protein-level evidence).
   PMID:21089064 (not cited in GOA but in UniProt refs)].
 - **Neofunctionalized urate transport (primate-specific).** PMID:41759742 (full
   text) shows primate/human SLC52A1 transports urate as well as riboflavin
-  ["Functional studies demonstrated the ability of primate SLC52A1"], mediates both
-  uptake and efflux ["the mediation of cellular uptake"], and basolaterally in
+  [source: PMID:41759742 "Functional studies demonstrated the ability of primate SLC52A1"], mediates both
+  uptake and efflux [source: PMID:41759742 "the mediation of cellular uptake"], and basolaterally in
   enterocytes works with ABCG2 (apical/luminal efflux) to secrete urate into the
   intestine. SLC52A1 arose by duplication from SLC52A2 in primates. This grounds the
   IDA GO:0015143 (urate transmembrane transporter activity) and GO:0015747 (urate

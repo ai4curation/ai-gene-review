@@ -11,8 +11,7 @@
 ## Key reading
 - PMID:17662049 (full text): rat brain endothelial RBE4 cells; ICAM-1 antibody cross-linking
   induces stress fibres via RhoA and cortactin tyrosine phosphorylation by Src; SHP-2 is
-  required; PECAM-1 engagement reverses this [PMID:17662049 "ICAM-1 cross-linking induced the
-  formation of numerous actin stress fibers across RBE4 cells"]. Supports the IDA
+  required; PECAM-1 engagement reverses this [source: PMID:17662049 "ICAM-1 cross-linking induced the formation of numerous actin stress fibers across RBE4 cells"]. Supports the IDA
   "positive regulation of actin filament polymerization" as an outside-in signalling
   role (kept non-core).
 - PMID:10556544: rat LFA-1 binds immobilised rat ICAM-1 in a cell-free assay; the RGD IPI

@@ -10,10 +10,7 @@ Audited existing_annotations for oversights.
   repair." This is contradicted by the cited paper's own abstract, which reports
   a direct functional assay: "using an in vivo plasmid rejoining assay, we
   demonstrate that SIR2, SIR3 and SIR4, three genes shown previously to function
-  in TPE, are essential for Ku-dependent DSB repair" [PMID:9501103 "using an in
-  vivo plasmid rejoining assay, we demonstrate that SIR2, SIR3 and SIR4, three
-  genes shown previously to function in TPE, are essential for Ku-dependent DSB
-  repair"]. SIR2 is not part of the core catalytic NHEJ machinery (Ku70/80,
+  in TPE, are essential for Ku-dependent DSB repair" [source: PMID:9501103 "using an in vivo plasmid rejoining assay, we demonstrate that SIR2, SIR3 and SIR4, three genes shown previously to function in TPE, are essential for Ku-dependent DSB repair"]. SIR2 is not part of the core catalytic NHEJ machinery (Ku70/80,
   Lig4/Dnl4), but the IMP evidence directly demonstrates it is genuinely required
   for efficient Ku-dependent end-joining in vivo. Changed action from
   `REMOVE` to `KEEP_AS_NON_CORE` to reflect this real, experimentally-demonstrated,
@@ -51,8 +48,7 @@ ADP-ribose". The repo's own UniProt record settles it:
 Sirtuins are not hydrolytic deacetylases; they consume NAD+ and transfer the
 acetyl group onto ADP-ribose. So the term is correct but uninformatively generic.
 Changed `REMOVE` to `KEEP_AS_NON_CORE`. The entry's existing `supporting_text`
-[PMID:10811920 "members of the SIR2 family catalyze an NAD-nicotinamide exchange
-reaction that requires the presence of acetylated lysines"] supports the transfer
+[source: PMID:10811920 "members of the SIR2 family catalyze an NAD-nicotinamide exchange reaction that requires the presence of acetylated lysines"] supports the transfer
 chemistry, so it was already inconsistent with the `REMOVE`.
 
 ### Replaced title-only quotes for PMID:9501103

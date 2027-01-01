@@ -6,7 +6,7 @@
 - Identity check: UniProt Q9LW29 AFB2_ARATH, AUXIN SIGNALING F-BOX 2, At3g26810. Correct protein.
 
 ### Function
-- TIR1/AFB family LRR F-box auxin receptor. AFB1-3 "interact with the Aux/IAA proteins in an auxin-dependent manner" and quadruple mutants are auxin insensitive with mp/bdl-like embryos [PMID:15992545 "Like TIR1, these proteins interact with the Aux/IAA proteins in an auxin-dependent manner"].
+- TIR1/AFB family LRR F-box auxin receptor. AFB1-3 "interact with the Aux/IAA proteins in an auxin-dependent manner" and quadruple mutants are auxin insensitive with mp/bdl-like embryos [source: PMID:15992545 "Like TIR1, these proteins interact with the Aux/IAA proteins in an auxin-dependent manner"].
 - "TIR1 and AFB2 are the dominant auxin receptors in the seedling root" [PMID:20018756].
 - Co-receptor: "TIR1 and the Aux/IAA are both necessary and sufficient for auxin binding and act as auxin co-receptors"; AFB2 forms strong Aux/IAA complexes, e.g. "IAA12 interacted specifically with TIR1 and AFB2 at 100 μM IAA" [PMID:22466420].
 - Structure (TIR1): InsP6 cofactor; auxin acts as "molecular glue" [PMID:17410169] -> basis for ISS InsP6 binding / auxin binding.

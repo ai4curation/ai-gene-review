@@ -17,18 +17,14 @@ pore, and the acid trigger:
 
 [source: PMID:31537793 "We use cryo-Electron Microscopy (cryo-EM) to determine the 2.4 Å structure of a hexadecameric assembly of MPEG1 that displays the expected features of a soluble prepore complex."]
 
-[PMID:31537793 "We further discover that MPEG1 prepore-like assemblies can be induced to perforate
-membranes through acidification, such as would occur within maturing phagolysosomes."]
+[source: PMID:31537793 "We further discover that MPEG1 prepore-like assemblies can be induced to perforate membranes through acidification, such as would occur within maturing phagolysosomes."]
 
 The same paper is the origin of the "TM anchor orients the pore away from the host membrane" model
 that PMID:42618800 now challenges:
 
-[PMID:31537793 "These data reveal that a multi-vesicular body of 12 kDa (MVB12)-associated
-beta-prism (MABP) domain binds membranes such that the pore-forming machinery of MPEG1 is oriented
-away from the bound membrane."]
+[source: PMID:31537793 "These data reveal that a multi-vesicular body of 12 kDa (MVB12)-associated beta-prism (MABP) domain binds membranes such that the pore-forming machinery of MPEG1 is oriented away from the bound membrane."]
 
-[PMID:31537793 "This unexpected mechanism of membrane interaction suggests that MPEG1 remains bound
-to the phagolysosome membrane while simultaneously forming pores in engulfed bacterial targets."]
+[source: PMID:31537793 "This unexpected mechanism of membrane interaction suggests that MPEG1 remains bound to the phagolysosome membrane while simultaneously forming pores in engulfed bacterial targets."]
 
 Independent morphological evidence for pores on the bacterial surface:
 
@@ -40,66 +36,40 @@ beta-barrel, citing PubMed:31537793.
 
 ## Antibacterial deployment (long-established, not contested)
 
-- Chlamydia: [PMID:23753625 "Knockdown of perforin-2 in macrophages did not alter the invasion of
-  host cells but did result in chlamydial growth that closely mirrored that detected in HeLa
-  cells."]
-- MRSA / Salmonella in vivo: [PMID:26402460 "Perforin-2 knockout mice are unable to control the
-  systemic dissemination of methicillin-resistant Staphylococcus aureus (MRSA) or Salmonella
-  typhimurium and perish shortly after epicutaneous or orogastric infection respectively."]
-- S. aureus in human skin: [PMID:30609079 "P-2 overexpression resulted in a reduction of
-  intracellular S. aureus, while infection of human wounds by this pathogen resulted in P-2
-  suppression, revealing a novel mechanism by which S. aureus may escape cutaneous immunity to
-  cause persistent wound infections."]
-- Human loss-of-function: [PMID:33224153 "We showed that haploinsufficiency of perforin-2 reduced
-  the bactericidal capacity of human phagocytes."] and [PMID:33224153 "Functional studies revealed
-  that the truncation variant resulted in significantly reduced capacity of the patient's phagocytes
-  to kill intracellular bacteria."]
+- Chlamydia: [source: PMID:23753625 "Knockdown of perforin-2 in macrophages did not alter the invasion of host cells but did result in chlamydial growth that closely mirrored that detected in HeLa cells."]
+- MRSA / Salmonella in vivo: [source: PMID:26402460 "Perforin-2 knockout mice are unable to control the systemic dissemination of methicillin-resistant Staphylococcus aureus (MRSA) or Salmonella typhimurium and perish shortly after epicutaneous or orogastric infection respectively."]
+- S. aureus in human skin: [source: PMID:30609079 "P-2 overexpression resulted in a reduction of intracellular S. aureus, while infection of human wounds by this pathogen resulted in P-2 suppression, revealing a novel mechanism by which S. aureus may escape cutaneous immunity to cause persistent wound infections."]
+- Human loss-of-function: [source: PMID:33224153 "We showed that haploinsufficiency of perforin-2 reduced the bactericidal capacity of human phagocytes."] and [source: PMID:33224153 "Functional studies revealed that the truncation variant resulted in significantly reduced capacity of the patient's phagocytes to kill intracellular bacteria."]
 
 The delivery route is vesicular, not secretory:
-[PMID:26402460 "Perforin-2 is a transmembrane protein of cytosolic vesicles -derived from multiple
-organelles- that translocate to and fuse with bacterium containing vesicles."]
+[source: PMID:26402460 "Perforin-2 is a transmembrane protein of cytosolic vesicles -derived from multiple organelles- that translocate to and fuse with bacterium containing vesicles."]
 
 ## Cross-presentation deployment
 
 Discovered by genetic screening in cross-presenting DCs:
-[PMID:37347855 "We devised an assay suitable for genetic screening and identified a pore-forming
-protein, perforin-2 (Mpeg1), as a dedicated effector exclusive to cross-presenting cells."]
-[PMID:37347855 "Mpeg1-/- mice failed to efficiently prime CD8+ T cells to cell-associated antigens,
-revealing an important role for perforin-2 in cytosolic entry of antigens during
-cross-presentation."]
+[source: PMID:37347855 "We devised an assay suitable for genetic screening and identified a pore-forming protein, perforin-2 (Mpeg1), as a dedicated effector exclusive to cross-presenting cells."]
+[source: PMID:37347855 "Mpeg1-/- mice failed to efficiently prime CD8+ T cells to cell-associated antigens, revealing an important role for perforin-2 in cytosolic entry of antigens during cross-presentation."]
 
 That 2023 paper proposed that maturation releases the pore-forming domain:
-[PMID:37347855 "Perforin-2 was recruited to antigen-containing compartments, where it underwent
-maturation, releasing its pore-forming domain."]
+[source: PMID:37347855 "Perforin-2 was recruited to antigen-containing compartments, where it underwent maturation, releasing its pore-forming domain."]
 
 An independent 2026 study reproduces the cross-presentation requirement, though it attributes it to
 different proximal steps (uptake and control of acidification rather than escape per se):
-[PMID:41951589 "Here, we show that loss of P2 markedly impairs DC-mediated cross-presentation of
-both soluble and particulate antigens, leading to weakened antigen-specific CD8+ T cell
-responses."]
-[PMID:41951589 "Mechanistically, oligomerization of plasma membrane P2 promotes antigen uptake via
-membrane-repair-mediated macropinocytosis. In parallel, P2 limits excessive endosomal
-acidification, preserving antigens for efficient loading onto MHC class I molecules."]
+[source: PMID:41951589 "Here, we show that loss of P2 markedly impairs DC-mediated cross-presentation of both soluble and particulate antigens, leading to weakened antigen-specific CD8+ T cell responses."]
+[source: PMID:41951589 "Mechanistically, oligomerization of plasma membrane P2 promotes antigen uptake via membrane-repair-mediated macropinocytosis. In parallel, P2 limits excessive endosomal acidification, preserving antigens for efficient loading onto MHC class I molecules."]
 
 ## The contested point: anchored full-length protein vs released ectodomain
 
 PMID:42618800 (Laub, Chatterjee & Kozik, EMBO J 2026 - same lab as PMID:37347855) revises the 2023
 model of its own group:
 
-[PMID:42618800 "We demonstrate that perforin-2 undergoes extensive proteolytic processing involving
-multiple endocytic proteases."]
+[source: PMID:42618800 "We demonstrate that perforin-2 undergoes extensive proteolytic processing involving multiple endocytic proteases."]
 
-[PMID:42618800 "Although the transmembrane anchor has been proposed to protect host membranes by
-orienting pores towards bacterial targets, we find that endocytic escape is mediated by full-length,
-membrane-anchored perforin-2 rather than by the proteolytically released ectodomain."]
+[source: PMID:42618800 "Although the transmembrane anchor has been proposed to protect host membranes by orienting pores towards bacterial targets, we find that endocytic escape is mediated by full-length, membrane-anchored perforin-2 rather than by the proteolytically released ectodomain."]
 
-[PMID:42618800 "Moreover, we show that perforin-2-mediated antigen translocation does not require
-low pH, explaining how perforin-2 can form pores in cross-presenting dendritic cells which do not
-acidify their phagosomes."]
+[source: PMID:42618800 "Moreover, we show that perforin-2-mediated antigen translocation does not require low pH, explaining how perforin-2 can form pores in cross-presenting dendritic cells which do not acidify their phagosomes."]
 
-[PMID:42618800 "Our findings point to a critical role of the transmembrane anchor in perforin-2
-biology and suggest that perforin-2 employs distinct mechanisms of pore formation during
-anti-bacterial defence and cross-presentation."]
+[source: PMID:42618800 "Our findings point to a critical role of the transmembrane anchor in perforin-2 biology and suggest that perforin-2 employs distinct mechanisms of pore formation during anti-bacterial defence and cross-presentation."]
 
 Status of the evidence: this is abstract-only in the cache (`full_text_available: false`), it is a
 single paper, and it has no published rebuttal. It does not dispute that MPEG1 forms pores, nor
@@ -135,9 +105,7 @@ and the divergence is recorded in the `reason` fields of `GO:0022829` and `GO:00
 (`is_active_in`, IDA) is if anything *strengthened* by it: a pore made by anchored full-length
 protein is unambiguously active in the compartment membrane. `GO:0005576` extracellular region is
 kept as non-core - it reflects the secreted, TM-less splice isoform perforin-2b
-[PMID:28705375 "In contrast, the short isoform perforin-2b lacking the transmembrane domain failed
-to localize to the membrane of vesicles."] and [PMID:28705375 "On the other hand, we detected the
-secretion of perforin-2b in response to LPS stimulation."] - not the pore-forming species.
+[source: PMID:28705375 "In contrast, the short isoform perforin-2b lacking the transmembrane domain failed to localize to the membrane of vesicles."] and [source: PMID:28705375 "On the other hand, we detected the secretion of perforin-2b in response to LPS stimulation."] - not the pore-forming species.
 
 **Ontology observation (not acted on).** `GO:0022829` is defined as "the energy-independent
 facilitated diffusion of propanediol through a large pore, un-gated channel. Examples include gap

@@ -11,11 +11,11 @@ the perplexity-lite fallback both timed out at the 600 s limit). The review was 
 full texts instead.
 
 Evidence established with the mouse protein:
-- Direct, GTP-dependent Rab6A/B binding via the C-terminus; K512 required [PMID:20360680 "showed that lysine 512 is required for binding to Rab6"].
-- KIF1C tail binding [PMID:20360680 "Both full-length BICDR-1 and an N-terminal region of BICDR-1, amino acids 1–353, interact with the C-terminal tail domain of Kif1C"].
-- Dynein/dynactin co-IP and pericentrosomal recruitment [PMID:20360680 "BICDR-1 precipitates the major dynein/dynactin subunits"].
-- siRNA loss of pericentrosomal Rab6 vesicle clustering (Vero cells) [PMID:20360680 "in the absence of BICDR-1, Rab6-positive vesicles no longer cluster around the centrosomal region"].
-- Recombinant mouse BICDR1 recruits two dyneins and gives faster motility [PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"]; two adaptors bound on microtubules [PMID:36071160 "We found that two adaptors occupy the complex"].
+- Direct, GTP-dependent Rab6A/B binding via the C-terminus; K512 required [source: PMID:20360680 "showed that lysine 512 is required for binding to Rab6"].
+- KIF1C tail binding [source: PMID:20360680 "Both full-length BICDR-1 and an N-terminal region of BICDR-1, amino acids 1–353, interact with the C-terminal tail domain of Kif1C"].
+- Dynein/dynactin co-IP and pericentrosomal recruitment [source: PMID:20360680 "BICDR-1 precipitates the major dynein/dynactin subunits"].
+- siRNA loss of pericentrosomal Rab6 vesicle clustering (Vero cells) [source: PMID:20360680 "in the absence of BICDR-1, Rab6-positive vesicles no longer cluster around the centrosomal region"].
+- Recombinant mouse BICDR1 recruits two dyneins and gives faster motility [source: PMID:29420470 "both BICDR1 and HOOK3 preferentially recruit two"]; two adaptors bound on microtubules [source: PMID:36071160 "We found that two adaptors occupy the complex"].
 
 Not mouse evidence: neural development phenotypes in vivo come from zebrafish morpholinos; the mammalian
 neurite phenotype is from sustained (over)expression and is inhibitory.

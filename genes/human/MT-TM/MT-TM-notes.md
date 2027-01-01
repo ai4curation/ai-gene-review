@@ -5,7 +5,7 @@
 - HGNC:7492, "mitochondrially encoded tRNA-Met (AUA/G)"; RNAcentral URS000006E464 (HGNC
   cross-reference, resolved via the HGNC REST API: `curl -H 'Accept: application/json'
   https://rest.genenames.org/fetch/symbol/MT-TM` returns `rna_central_id:
-  ["URS000006E464"]`). This is the corroboration for the `id: URS000006E464_9606` in the
+  (URS000006E464)`). This is the corroboration for the `id: URS000006E464_9606` in the
   review, whose GOA file is header-only and so carries no cross-reference of its own, and
   whose cached `MT-TM-rnacentral.json` holds publications and `length` but no gene
   cross-reference.

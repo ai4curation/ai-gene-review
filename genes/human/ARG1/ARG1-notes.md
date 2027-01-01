@@ -18,25 +18,25 @@ crises typical of proximal UCDs.
 ## Key verbatim citations
 
 - Terminal urea-cycle step + disease:
-  [PMID:3540966 "Arginase (EC 3.5.3.1) catalyzes the last step of the urea cycle in the liver of ureotelic animals. Inherited deficiency of the enzyme results in argininemia, an autosomal recessive disorder characterized by hyperammonemia."]
+  [source: PMID:3540966 "Arginase (EC 3.5.3.1) catalyzes the last step of the urea cycle in the liver of ureotelic animals. Inherited deficiency of the enzyme results in argininemia, an autosomal recessive disorder characterized by hyperammonemia."]
 
 - Catalytic activity / Mn metalloenzyme:
-  [PMID:17562323 "Arginase is a manganese metalloenzyme that catalyzes the hydrolysis of l-arginine to yield l-ornithine and urea."]
-  [PMID:21728378 "Arginase is a binuclear manganese metalloenzyme that hydrolyzes L-arginine to form L-ornithine and urea"]
-  [PMID:21728378 "Arginase I is a cytosolic enzyme found predominantly in the liver, and arginase II is a mitochondrial enzyme found at highest concentrations in the kidney."]
+  [source: PMID:17562323 "Arginase is a manganese metalloenzyme that catalyzes the hydrolysis of l-arginine to yield l-ornithine and urea."]
+  [source: PMID:21728378 "Arginase is a binuclear manganese metalloenzyme that hydrolyzes L-arginine to form L-ornithine and urea"]
+  [source: PMID:21728378 "Arginase I is a cytosolic enzyme found predominantly in the liver, and arginase II is a mitochondrial enzyme found at highest concentrations in the kidney."]
 
 - Binuclear Mn cluster / structure:
-  [PMID:16141327 "The ultrahigh-resolution structure of the human arginase I-ABH complex yields an unprecedented view of the binuclear manganese cluster"]
+  [source: PMID:16141327 "The ultrahigh-resolution structure of the human arginase I-ABH complex yields an unprecedented view of the binuclear manganese cluster"]
 
 - Homotrimer / quaternary structure:
-  [PMID:22959135 "Our study reinforced the role of Arg308 residue for assembly of the ARG1 homotrimer."]
+  [source: PMID:22959135 "Our study reinforced the role of Arg308 residue for assembly of the ARG1 homotrimer."]
 
 - Neutrophil/granulocyte expression + azurophil granule + antimicrobial:
-  [PMID:15546957 "in human leukocytes arginase I is constitutively expressed only in granulocytes"]
-  [PMID:15546957 "arginase I is localized in azurophil granules of neutrophils and constitutes a novel antimicrobial effector pathway, likely through arginine depletion in the phagolysosome"]
+  [source: PMID:15546957 "in human leukocytes arginase I is constitutively expressed only in granulocytes"]
+  [source: PMID:15546957 "arginase I is localized in azurophil granules of neutrophils and constitutes a novel antimicrobial effector pathway, likely through arginine depletion in the phagolysosome"]
 
 - T-cell suppression via extracellular arginase / arginine depletion:
-  [PMID:16709924 "arginase I is liberated from human granulocytes, and very high activities accumulate extracellularly during purulent inflammatory reactions. Human granulocyte arginase induces a profound suppression of T-cell proliferation and cytokine synthesis. This T-cell phenotype is due to arginase-mediated depletion of arginine in the T-cell environment, which leads to CD3zeta chain down-regulation"]
+  [source: PMID:16709924 "arginase I is liberated from human granulocytes, and very high activities accumulate extracellularly during purulent inflammatory reactions. Human granulocyte arginase induces a profound suppression of T-cell proliferation and cytokine synthesis. This T-cell phenotype is due to arginase-mediated depletion of arginine in the T-cell environment, which leads to CD3zeta chain down-regulation"]
 
 - CMTM6 interaction (ARG1 identified as MS interactor in a PD-L1/CMTM6 study; ARG1 itself not the paper's focus):
   UniProt: "INTERACTION WITH CMTM6, AND IDENTIFICATION BY MASS SPECTROMETRY" (RN[15], PMID:28813417).

@@ -12,11 +12,9 @@ GOA/UniProt records, the cached RECQL primary papers, and the PTHR13710 PAINT co
   helicase, and fork restoration activity" [PMID:35025765].
 - The clearest core process is replication-fork remodeling and restart after topoisomerase-associated damage.
   Electron microscopy after camptothecin washout showed that RECQL1-depleted cells failed to resolve regressed
-  forks, supporting the row for replication fork processing [PMID:23396353, "RECQ1 is essential to restart
-  reversed forks"].
+  forks, supporting the row for replication fork processing [source: PMID:23396353 "RECQ1 is essential to restart reversed forks"].
 - PAINT homologous-recombination inheritance was kept as a secondary RecQ repair context rather than made core:
-  RECQL1 is required for repair of topoisomerase-poison damage [PMID:35025765, "repair DNA damage induced by
-  exposure to topoisomerase poisons"], but the BLM/WRN branch supplies the strongest canonical HR biology.
+  RECQL1 is required for repair of topoisomerase-poison damage [source: PMID:35025765 "repair DNA damage induced by exposure to topoisomerase poisons"], but the BLM/WRN branch supplies the strongest canonical HR biology.
 - Bare protein-binding IPI rows to PARP1, RMI1 and screen hits were removed under the project protein-binding
   policy; PARP1 is important mechanistic context for fork restart, but `GO:0005515` itself does not capture that
   function.

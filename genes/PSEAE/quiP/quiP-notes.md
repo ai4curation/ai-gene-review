@@ -10,14 +10,10 @@ PTN002151232; node-level record kept in `genes/PSEAE/pvdQ/pvdQ-notes.md`).
 ### Literature
 
 - PMID:16461666 (Huang et al. 2006), full text cached and read.
-  - Mutant: [PMID:16461666 "Transposon mutants of quiP were defective for growth when P.
-    aeruginosa was cultured in medium containing decanoyl-HSL as a sole carbon and energy
-    source."], complemented by plasmid quiP.
-  - Activity: [PMID:16461666 "The results confirm that quiP encodes a protein with acyl-HSL
-    acylase activity."] E. coli expressing quiP released near-stoichiometric HSL from C8-HSL and
+  - Mutant: [source: PMID:16461666 "Transposon mutants of quiP were defective for growth when P. aeruginosa was cultured in medium containing decanoyl-HSL as a sole carbon and energy source."], complemented by plasmid quiP.
+  - Activity: [source: PMID:16461666 "The results confirm that quiP encodes a protein with acyl-HSL acylase activity."] E. coli expressing quiP released near-stoichiometric HSL from C8-HSL and
     degraded C7 to C14 acyl-HSLs, not C4/C6.
-  - Location is predicted only: [PMID:16461666 "PA1032 is predicted to be secreted into the
-    periplasm based on its signal sequence"].
+  - Location is predicted only: [source: PMID:16461666 "PA1032 is predicted to be secreted into the periplasm based on its signal sequence"].
 - The PseudoCAP row is coded IMP, but the decisive data are the heterologous-expression
   activity assay (whole cells, product HSL measured by LC/MS), which is closer to IDA. The
   evidence code understates the support; not worth a defect.

@@ -109,13 +109,9 @@ point than another.
 Only expression biology, and only in mouse:
 
 - Expression is **Sertoli-cell specific**, up-regulated during testis differentiation
-  [PMID:17486547, "The period of elevated mRNA expression coincides with early
-  differentiation of the testis and is limited to Sertoli cells of the developing
-  testis cords."]
+  [source: PMID:17486547 "The period of elevated mRNA expression coincides with early differentiation of the testis and is limited to Sertoli cells of the developing testis cords."]
 - It is a **direct androgen receptor target gene**
-  [PMID:27959439, "The present study identified Aard as a gene
-  that is directly regulated by AR in mouse SCs, which is important in
-  spermatogenesis."]
+  [source: PMID:27959439 "The present study identified Aard as a gene that is directly regulated by AR in mouse SCs, which is important in spermatogenesis."]
 
 **Neither supports a GO annotation for AARD.** This is precisely the A1BG situation from earlier
 in this campaign (PR #2217): being a *transcriptional target of* a pathway is a downstream

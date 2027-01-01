@@ -22,11 +22,11 @@ or pluripotent stem cells...` comment is deliberately not reflected in any annot
 **Locus architecture.** The meningococcal locus is minimal — three *cas* genes, with
 neither of the type II-A/II-B adaptation accessories:
 
-- [PMID:23706818 "included a set of only three predicted protein-coding genes (cas9, cas1 and cas2) but neither csn2 nor cas4"]
+- [source: PMID:23706818 "included a set of only three predicted protein-coding genes (cas9, cas1 and cas2) but neither csn2 nor cas4"]
 
 **PAM.** Long and purine-rich, not SpCas9's NGG:
 
-- [PMID:31668930 "This divergence leads to distinct PAM specificities: N4GAYW/N4GYTT/N4GTCT for Nme1Cas9"]
+- [source: PMID:31668930 "This divergence leads to distinct PAM specificities: N4GAYW/N4GYTT/N4GTCT for Nme1Cas9"]
 
 **Size.** 1082 aa versus SpCas9's 1368 aa; HNH domain at 512–667 with catalytic
 His588 (SpCas9: 770–921, His840), RuvC catalytic Asp16 (SpCas9: Asp10).
@@ -41,32 +41,32 @@ PMID:25707807), the corresponding claim is simply not made for C9X1G5 — see §
 
 ## 2. Interference: Cas9 is the sole effector, and both nuclease motifs are required
 
-- [PMID:23706818 "CRISPR function is abolished in both the transposon-induced (cas9::Tn) and deletion (Δcas9) mutations in cas9"]
-- [PMID:23706818 "We engineered alanine mutants in corresponding catalytic residues (D16 in the RuvC domain and H588 in the HNH domain)"]
-- [PMID:23706818 "these analyses demonstrate that the Neisseria Type II-C CRISPR/Cas system requires cas9 but not cas1 or cas2 for interference of natural transformation, and that the presence of intact RuvC-like and HNH motifs are essential for cas9 function"]
+- [source: PMID:23706818 "CRISPR function is abolished in both the transposon-induced (cas9::Tn) and deletion (Δcas9) mutations in cas9"]
+- [source: PMID:23706818 "We engineered alanine mutants in corresponding catalytic residues (D16 in the RuvC domain and H588 in the HNH domain)"]
+- [source: PMID:23706818 "these analyses demonstrate that the Neisseria Type II-C CRISPR/Cas system requires cas9 but not cas1 or cas2 for interference of natural transformation, and that the presence of intact RuvC-like and HNH motifs are essential for cas9 function"]
 
 Structural evidence for the guide-loaded, DNA-engaged states, and for the Mg2+
 cofactor in the HNH active site:
 
-- [PMID:31668930 "we report structures of meningococcal Cas9 homologs in complex with sgRNA, dsDNA, or the AcrIIC3 anti-CRISPR protein"]
-- [PMID:31668930 "The 8 nts of the TS base pair with seed nts 17-24 of the sgRNA guide region to form an RNA-DNA heteroduplex"]
-- [PMID:31668930 "In our DNA-bound Nme1Cas9 complex, a Mg2+ ion is located in the catalytic pocket of the HNH domain, coordinating with the side-chains of the catalytic residues Asp587 and Asn611"]
-- [PMID:31668930 "The HNH domains of Cas9 orthologs use a metal ion cofactor to catalyze TS cleavage between nts 3 and 4 of the protospacer"]
+- [source: PMID:31668930 "we report structures of meningococcal Cas9 homologs in complex with sgRNA, dsDNA, or the AcrIIC3 anti-CRISPR protein"]
+- [source: PMID:31668930 "The 8 nts of the TS base pair with seed nts 17-24 of the sgRNA guide region to form an RNA-DNA heteroduplex"]
+- [source: PMID:31668930 "In our DNA-bound Nme1Cas9 complex, a Mg2+ ion is located in the catalytic pocket of the HNH domain, coordinating with the side-chains of the catalytic residues Asp587 and Asn611"]
+- [source: PMID:31668930 "The HNH domains of Cas9 orthologs use a metal ion cofactor to catalyze TS cleavage between nts 3 and 4 of the protospacer"]
 
 ## 3. The dual-nuclease architecture, and why the HNH/RuvC split is not two GO functions
 
 The best single datum on this question comes from this orthologue:
 
-- [PMID:31668930 "The HNH active conformation activates the RuvC domain"]
+- [source: PMID:31668930 "The HNH active conformation activates the RuvC domain"]
 
 The two nuclease centres are allosterically coupled: HNH reaching its catalytic
 conformation is what licenses RuvC. Consistent with that, occluding HNH alone does not
 yield a nickase but inactivates the enzyme outright, while leaving target binding
 intact:
 
-- [PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple divergent Cas9 orthologs through direct binding to the conserved HNH catalytic domain of Cas9"]
-- [PMID:28844692 "A crystal structure of an AcrIIC1-Cas9 HNH domain complex shows how AcrIIC1 traps Cas9 in a DNA-bound but catalytically inactive state"]
-- [PMID:28844692 "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"]
+- [source: PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple divergent Cas9 orthologs through direct binding to the conserved HNH catalytic domain of Cas9"]
+- [source: PMID:28844692 "A crystal structure of an AcrIIC1-Cas9 HNH domain complex shows how AcrIIC1 traps Cas9 in a DNA-bound but catalytically inactive state"]
+- [source: PMID:28844692 "AcrIIC1 blocks DNA cleavage by multiple Cas9 orthologs without impacting DNA binding, effectively transforming catalytically active Cas9 into catalytically inactive dCas9"]
 
 So: **one** core function for cleavage (GO:0004520), with the HNH/RuvC division of
 labour as prose. But AcrIIC1 also shows that **recognition and cleavage are separable**
@@ -85,11 +85,11 @@ review does not attempt to fill it from the Cas9 side.
 Two findings, both specific to this strain:
 
 - Cas9 is required for guide accumulation but does not process the precursor:
-  [PMID:23706818 "CrRNAs are also strongly depleted in cas9 mutants, but unlike in the rnc::Tn mutant, pre-crRNAs do not accumulate"]
+  [source: PMID:23706818 "CrRNAs are also strongly depleted in cas9 mutants, but unlike in the rnc::Tn mutant, pre-crRNAs do not accumulate"]
   (the authors read this as Cas9 stabilising the guides rather than cleaving them).
 - RNase III processing is dispensable for immunity here, because crRNAs can arise from
   promoters inside each CRISPR repeat:
-  [PMID:23706818 "RNase III-catalyzed pre-crRNA processing occurs within the bacterial cell but is dispensable for interference"]
+  [source: PMID:23706818 "RNase III-catalyzed pre-crRNA processing occurs within the bacterial cell but is dispensable for interference"]
 
 GO:0043571 *maintenance of CRISPR repeat elements* sits under GO:0043570 maintenance of
 DNA repeat elements (a DNA-metabolism branch, **not** defence), and its definition

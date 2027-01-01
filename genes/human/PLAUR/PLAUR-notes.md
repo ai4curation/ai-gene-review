@@ -21,13 +21,9 @@ and which the PLAU review treated as that gene's defining property.
 
 The second function is independent of proteolysis entirely, and the evidence for it is
 unusually clean. A complete alanine scan of the receptor found that
-[PMID:17548516 "Remarkably, the molecular defect of all of these mutants was a specific
-reduction in integrin-independent cell binding to vitronectin."], concluding that
-[PMID:17548516 "A direct uPAR-vitronectin interaction is thus both required and sufficient
-to initiate downstream changes in cell morphology, migration, and signal transduction."]
-Both arms are stated together in [PMID:28849762 "uPAR mediates degradation of the
-extracellular matrix through protease recruitment and enhances cell adhesion, migration and
-signaling through vitronectin binding and interactions with integrins."]
+[source: PMID:17548516 "Remarkably, the molecular defect of all of these mutants was a specific reduction in integrin-independent cell binding to vitronectin."], concluding that
+[source: PMID:17548516 "A direct uPAR-vitronectin interaction is thus both required and sufficient to initiate downstream changes in cell morphology, migration, and signal transduction."]
+Both arms are stated together in [source: PMID:28849762 "uPAR mediates degradation of the extracellular matrix through protease recruitment and enhances cell adhesion, migration and signaling through vitronectin binding and interactions with integrins."]
 
 That same paper corroborates the previous batch from the other direction: it reports that a
 membrane-tethered PAI-1, which shares uPAR's binding site in vitronectin, replicates

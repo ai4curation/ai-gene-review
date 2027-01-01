@@ -45,10 +45,10 @@ activity does not transfer to SPHs that lack the triad.
   melanization upon injury; Sp7 is required for PO activation; expressed in blood
   cells (crystal cells); transcription up-regulated by injury and by activated Toll,
   but Toll/IMD mutants do not abolish expression.
-  [PMID:16256951 "Silencing of the gene impairs the melanization reaction upon injury."]
+  [source: PMID:16256951 "Silencing of the gene impairs the melanization reaction upon injury."]
 - Leclerc et al. 2006 (PMID:16322759, full text): PAE1 (=Sp7) mutants fail to
   activate PO in the haemolymph after microbial challenge, yet survive infections
-  as well as wild type. [PMID:16322759 "PAE1 mutants fail to activate phenoloxidase in the haemolymph following microbial challenge"]
+  as well as wild type. [source: PMID:16322759 "PAE1 mutants fail to activate phenoloxidase in the haemolymph following microbial challenge"]
 - Tang et al. 2006 (PMID:16861233, abstract only): MP1 and MP2 act in a Spn27A-regulated
   melanization cascade; MP2 mainly in fungal infection; genetic data placed MP2
   upstream of MP1.

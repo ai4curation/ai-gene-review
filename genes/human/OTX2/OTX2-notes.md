@@ -5,7 +5,7 @@ PANTHER family: PTHR45793 (Paired homeobox transcription factors); bicoid subfam
 of the paired-like homeodomain class.
 
 Journal-style working notes. Provenance is recorded inline as
-`[PMID:xxxxx "<verbatim supporting text>"]`. Anything without a citation is my own
+`[source: PMID:xxxxx "<verbatim supporting text>"]`. Anything without a citation is my own
 synthesis and is flagged as such.
 
 ---
@@ -36,8 +36,7 @@ vs. repression depends on cofactors and promoter context.
 
 Worth noting for the molecular-function call: OTX2 belongs to the **extended homeodomain
 family that prefers CpG-methylated sites**, established by methyl-SELEX across 542 human
-TFs [PMID:28473536 "we found that there are also many TFs that prefer CpG-methylated
-sequences. Most of these are in the extended homeodomain family"]. So the
+TFs [source: PMID:28473536 "we found that there are also many TFs that prefer CpG-methylated sequences. Most of these are in the extended homeodomain family"]. So the
 `GO:1990837 sequence-specific double-stranded DNA binding` IDA from that paper is a
 high-throughput-but-careful in-vitro binding measurement, not a functional assay.
 
@@ -47,37 +46,26 @@ This is the function the gene is named for and the one the 2026 paper turns on.
 
 Mouse `Otx2` nulls delete the entire forebrain and midbrain, and the defect is traced
 to a *specification* failure during gastrulation, not to later degeneration
-[PMID:7588062 "By 9.5 dpc, homozygous mutant embryos are characterized by the absence of
-forebrain and midbrain regions"], with the authors concluding
-[PMID:7588062 "These data suggest that Otx2 expression in endomesoderm and ectoderm is
-required for anterior neuroectoderm specification"]. Independently replicated with
+[source: PMID:7588062 "By 9.5 dpc, homozygous mutant embryos are characterized by the absence of forebrain and midbrain regions"], with the authors concluding
+[source: PMID:7588062 "These data suggest that Otx2 expression in endomesoderm and ectoderm is required for anterior neuroectoderm specification"]. Independently replicated with
 different alleles by Matsuo et al. [PMID:7590242] and Ang et al. [PMID:8565836], the
 latter also showing gastrulation and axial-mesoderm defects — i.e. OTX2 acts earlier
 than the neural plate proper.
 
 The posterior limit of the OTX2 domain *is* the midbrain–hindbrain organizer. GBX2
 represses OTX2 and positions that border
-[PMID:10490024 "in Gbx2-/- mutants, the earliest phenotype is a posterior expansion of
-the Otx2 domain during early somite stages"], and the relationship is instructive, not
+[source: PMID:10490024 "in Gbx2-/- mutants, the earliest phenotype is a posterior expansion of the Otx2 domain during early somite stages"], and the relationship is instructive, not
 merely correlative — ectopic GBX2 shifts the OTX2 border and a new organizer forms at
 the new border
-[PMID:10490024 "we transiently expressed Gbx2 in the caudal Otx2 domain and found that
-the Otx2 caudal border was indeed shifted rostrally and a normal appearing organizer
-formed at this new Otx2 border"]. Their conclusion
-[PMID:10490024 "formation of a normal MHB organizer depends on a sharp Otx2 caudal
-border and that Gbx2 is required to position and sharpen this border"].
+[source: PMID:10490024 "we transiently expressed Gbx2 in the caudal Otx2 domain and found that the Otx2 caudal border was indeed shifted rostrally and a normal appearing organizer formed at this new Otx2 border"]. Their conclusion
+[source: PMID:10490024 "formation of a normal MHB organizer depends on a sharp Otx2 caudal border and that Gbx2 is required to position and sharpen this border"].
 
 This mutual-repression pair is exactly the aNE/pNE axis of
-[PMID:42760324 "Two parallel brain progenitors emerge simultaneously during gastrulation:
-anterior neural ectoderm (forebrain/midbrain progenitor) and posterior neural ectoderm
-(hindbrain progenitor)"]. The new contribution is *commitment*: challenged with
+[source: PMID:42760324 "Two parallel brain progenitors emerge simultaneously during gastrulation: anterior neural ectoderm (forebrain/midbrain progenitor) and posterior neural ectoderm (hindbrain progenitor)"]. The new contribution is *commitment*: challenged with
 hindbrain-inducing signals, human OTX2+ aNE does not convert
-[PMID:42760324 "revealed these were lineage committed to forebrain/midbrain versus
-hindbrain fates, respectively"], with a chromatin correlate
-[PMID:42760324 "They harbored diverging chromatin landscapes foreshadowing future
-forebrain/midbrain versus hindbrain identities"]. Conservation extends to hemichordates
-[PMID:42760324 "these dual progenitors may be evolutionarily conserved across
-550 million years from hemichordates to mammals"].
+[source: PMID:42760324 "revealed these were lineage committed to forebrain/midbrain versus hindbrain fates, respectively"], with a chromatin correlate
+[source: PMID:42760324 "They harbored diverging chromatin landscapes foreshadowing future forebrain/midbrain versus hindbrain identities"]. Conservation extends to hemichordates
+[source: PMID:42760324 "these dual progenitors may be evolutionarily conserved across 550 million years from hemichordates to mammals"].
 
 **Curation consequence.** GOA has `GO:0030900 forebrain development` and
 `GO:0030901 midbrain development` only as **TAS from PMID:15705863**, a medulloblastoma
@@ -92,32 +80,26 @@ worth saying out loud in the review.
 Second well-established program, and the one behind the human ocular phenotypes.
 
 Photoreceptor fate determination and pineal development, by conditional ablation
-[PMID:14625556 "Otx2-deficiency converted differentiating photoreceptor cells to
-amacrine-like neurons and led to a total lack of pinealocytes in the pineal gland"],
-acting through CRX [PMID:14625556 "Otx2 transactivates the cone-rod homeobox gene Crx,
-which is required for terminal differentiation and maintenance of photoreceptor cells"],
-and sufficient as well as necessary [PMID:14625556 "retroviral gene transfer of Otx2
-steers retinal progenitor cells toward becoming photoreceptors"].
+[source: PMID:14625556 "Otx2-deficiency converted differentiating photoreceptor cells to amacrine-like neurons and led to a total lack of pinealocytes in the pineal gland"],
+acting through CRX [source: PMID:14625556 "Otx2 transactivates the cone-rod homeobox gene Crx, which is required for terminal differentiation and maintenance of photoreceptor cells"],
+and sufficient as well as necessary [source: PMID:14625556 "retroviral gene transfer of Otx2 steers retinal progenitor cells toward becoming photoreceptors"].
 
 In human RPE specifically, OTX2 drives RPE-restricted target genes. Direct promoter
 occupancy and functional requirement for DCT
-[PMID:12559959 "OTX2 binds to the DCT gene promoter in vivo, as judged by chromatin
-immunoprecipitation assays"] and
-[PMID:12559959 "Transient expression assays revealed that OTX2 activated the DCT gene
-promoter through the OTX-2-binding site in an RPE-specific manner"]. This is the
+[source: PMID:12559959 "OTX2 binds to the DCT gene promoter in vivo, as judged by chromatin immunoprecipitation assays"] and
+[source: PMID:12559959 "Transient expression assays revealed that OTX2 activated the DCT gene promoter through the OTX-2-binding site in an RPE-specific manner"]. This is the
 experiment behind the human `GO:0000978` / `GO:0001228` / `GO:0045944` IDAs — a genuine,
 human, promoter-level activator assay.
 
 The second human RPE target is BEST1, where OTX2 works combinatorially rather than alone
-[PMID:20530484 "SOX9 physically interacted with MITF and OTX2 and orchestrated
-synergistic activation of the BEST1 promoter"]. Note this is the sole basis for the
+[source: PMID:20530484 "SOX9 physically interacted with MITF and OTX2 and orchestrated synergistic activation of the BEST1 promoter"]. Note this is the sole basis for the
 `GO:0005515 protein binding`, `GO:0032991 protein-containing complex` and
 `GO:0065003 protein-containing complex assembly` annotations — the interaction is real,
 but "protein binding" is uninformative per project guidance and the complex terms are
 generic restatements of the same co-activation result.
 
 Human fetal expression is consistent and RPE-restricted at these stages
-[PMID:19414065 "OTX2 was localized to the nuclei of retinal pigment epithelium"] — this
+[source: PMID:19414065 "OTX2 was localized to the nuclei of retinal pigment epithelium"] — this
 is the `GO:0005634 nucleus` EXP.
 
 ### 4. Hypothalamic → pituitary axis (non-cell-autonomous, via FGF10)
@@ -140,24 +122,17 @@ OTX2 is one of the homeoproteins that transfers between cells and engages the
 translation machinery. Two strands:
 
 **eIF4E binding.** Direct, demonstrated by GST pull-down with *human* OTX2 protein
-[PMID:15247416 "we show that two other brain-expressed homeoproteins, Otx2 and Engrailed
-2, also bind eIF4E, indicating that several homeoproteins may modulate eIF4E functions in
-the developing and adult nervous system"]. Construct provenance confirms the human
-protein was used [PMID:15247416 "Mouse Emx1, Emx2 (pCMV-Emx2), and human Otx2 cDNAs were
-provided by A. Simeone"]. **This is the real evidence for `GO:0008190`, and it is not the
+[source: PMID:15247416 "we show that two other brain-expressed homeoproteins, Otx2 and Engrailed 2, also bind eIF4E, indicating that several homeoproteins may modulate eIF4E functions in the developing and adult nervous system"]. Construct provenance confirms the human
+protein was used [source: PMID:15247416 "Mouse Emx1, Emx2 (pCMV-Emx2), and human Otx2 cDNAs were provided by A. Simeone"]. **This is the real evidence for `GO:0008190`, and it is not the
 reference GOA cites.** See §6.
 
 **Growth cone localization and axon turning.** In the Brunet et al. Engrailed-2 paper,
 OTX2 was the specificity control and *was* assayed — so this is not a paralog
 mis-attribution despite the title
-[PMID:16267555 "we tested Otx2, another homeodomain transcription factor that shares the
-secretion, internalization and eIF4E-binding properties of En-2"]. Internalization into
-growth cones is positive [PMID:16267555 "FITC–Otx2 is internalized in retinal growth
-cones (Fig. 2d)"], supporting `GO:0030426 growth cone`. But the guidance result is
+[source: PMID:16267555 "we tested Otx2, another homeodomain transcription factor that shares the secretion, internalization and eIF4E-binding properties of En-2"]. Internalization into
+growth cones is positive [source: PMID:16267555 "FITC–Otx2 is internalized in retinal growth cones (Fig. 2d)"], supporting `GO:0030426 growth cone`. But the guidance result is
 explicitly *negative* for the property the assay was measuring
-[PMID:16267555 "Thus, unlike En-2, Otx2 does not elicit opposite turning responses in the
-two populations of retinal axons, indicating that En-2 acts specifically to induce these
-divergent behaviours"] — OTX2 only "weakly attracted both the nasal and temporal
+[source: PMID:16267555 "Thus, unlike En-2, Otx2 does not elicit opposite turning responses in the two populations of retinal axons, indicating that En-2 acts specifically to induce these divergent behaviours"] — OTX2 only "weakly attracted both the nasal and temporal
 populations". Annotating human OTX2 to `GO:0007411 axon guidance` from the experiment
 whose published conclusion is that OTX2 *lacks* the guidance behaviour is an
 over-annotation. Flagging rather than removing: a weak bidirectional attraction was
@@ -166,11 +141,8 @@ measured, so the term is not flatly false.
 **Critical-period plasticity.** The most important instance of transfer, though not
 currently in GOA: visual experience drives non-cell-autonomous OTX2 accumulation in
 cortical PV interneurons and this times the critical period
-[PMID:18692473 "Visual experience promoted the accumulation of non-cell-autonomous Otx2
-in PV-cells, and cortical infusion of exogenous Otx2 accelerated both PV-cell development
-and critical period timing"], and it is required
-[PMID:18692473 "conditional removal of Otx2 from non-PV cells or from the visual pathway
-abolished plasticity"]. I considered proposing a NEW term here and decided against it —
+[source: PMID:18692473 "Visual experience promoted the accumulation of non-cell-autonomous Otx2 in PV-cells, and cortical infusion of exogenous Otx2 accelerated both PV-cell development and critical period timing"], and it is required
+[source: PMID:18692473 "conditional removal of Otx2 from non-PV cells or from the visual pathway abolished plasticity"]. I considered proposing a NEW term here and decided against it —
 see §7.
 
 ### 6. Reference problems found (the main QC finding of this review)
@@ -272,9 +244,7 @@ Running the project's `NEW` discipline over the candidates:
 - **`GO:0030917 midbrain-hindbrain boundary development` — this one survived, and is
   proposed.** The claim is narrower and better grounded than the AP-patterning one: the
   organizer forms *at* the OTX2 caudal border, and moving that border with ectopic GBX2
-  moves the organizer [PMID:10490024 "we transiently expressed Gbx2 in the caudal Otx2
-  domain and found that the Otx2 caudal border was indeed shifted rostrally and a normal
-  appearing organizer formed at this new Otx2 border"]. Comparator check is favourable
+  moves the organizer [source: PMID:10490024 "we transiently expressed Gbx2 in the caudal Otx2 domain and found that the Otx2 caudal border was indeed shifted rostrally and a normal appearing organizer formed at this new Otx2 border"]. Comparator check is favourable
   rather than merely neutral — queried against QuickGO, `GO:0030917` has 8 experimental
   annotations in mouse (Gbx2, Fgf8, Wnt1, En1, Lrp6, all IMP) and 138 in zebrafish, so GO
   does not withhold it from this class of gene. Redundancy check passes: checked against all
@@ -298,11 +268,8 @@ Running the project's `NEW` discipline over the candidates:
     that. Now `acts_upstream_of_or_within`, which is also what the project's own `NEW` rule
     requires: the boundary structure is built by the isthmic organizer genes, and what OTX2
     contributes is *where* it forms. The zebrafish paper puts it well — loss of Otx function
-    turns the presumptive midbrain into extended r1 [PMID:16611693 "lack of Otx function in
-    zebrafish leads to transformation of the presumptive mesencephalon into an extended
-    rhombomere 1 (r1)"], and Fgf8 only *maintains* the boundary that the Otx domain defines
-    [PMID:16611693 "Fgf8 is required to maintain, rather than induce, the posterior boundary
-    of Otx expression."].
+    turns the presumptive midbrain into extended r1 [source: PMID:16611693 "lack of Otx function in zebrafish leads to transformation of the presumptive mesencephalon into an extended rhombomere 1 (r1)"], and Fgf8 only *maintains* the boundary that the Otx domain defines
+    [source: PMID:16611693 "Fgf8 is required to maintain, rather than induce, the posterior boundary of Otx expression."].
   - Consequence for `core_functions`: `GO:0030917` is deliberately **not** in
     `directly_involved_in`, since listing it there would re-assert the participation the
     annotation now declines to claim. The border-positioning role stays in the prose.
@@ -342,11 +309,8 @@ HH4 half is wrong:
 - At HH4 the genes are simply expressed at opposite ends — *"At stage HH4, Otx2 and Gbx2
   expressions are observed in the rostral and caudal portion of the chick embryo,
   respectively"*. Nothing about a gap.
-- The non-contiguity is specific to HH8 — [PMID:35401126 "While the expressing domains of
-  both genes are not contiguous at stage HH8, with a small gap of expression between them,
-  a slight overlap is observed at stage HH9"].
-- [PMID:35401126 "At stage HH10, the Otx2-expressing domain and the Gbx2-expressing domain
-  are contiguous and exclusive"].
+- The non-contiguity is specific to HH8 — [source: PMID:35401126 "While the expressing domains of both genes are not contiguous at stage HH8, with a small gap of expression between them, a slight overlap is observed at stage HH9"].
+- [source: PMID:35401126 "At stage HH10, the Otx2-expressing domain and the Gbx2-expressing domain are contiguous and exclusive"].
 
 So "HH4–HH8" silently extended a stage-specific observation backwards across four stages.
 The lesson: a deep-research file's **citations** are reliable enough to resolve and fetch —

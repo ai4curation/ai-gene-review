@@ -5,12 +5,12 @@
 
 ## Core biology (grounded)
 - Catalytic subunit of the GPI-mannosyltransferase I (GPI-MT-I) complex (PIGM + PIGX). PIGX stabilizes PIGM.
-  [PMID:32156170 "PIGM functions in association with PIGX, which stabilizes PIGM"]
+  [source: PMID:32156170 "PIGM functions in association with PIGX, which stabilizes PIGM"]
 - Transfers the FIRST mannose (Man1), via an alpha-1,4 bond, from dolichol-phosphate-mannose (Dol-P-Man) to GlcN-(acyl)PI, i.e. step 6 of GPI biosynthesis (Rhea:60500).
-  [PMID:11226175 "PIG-M transfers the first mannose to glycosylphosphatidylinositol on the lumenal side of the ER"]
-  [PMID:32156170 "PIGM and PIGV are GPI-mannosyltransferase (MT) I and II, respectively"]
+  "PIG-M transfers the first mannose to glycosylphosphatidylinositol on the lumenal side of the ER" (PMID:11226175)
+  [source: PMID:32156170 "PIGM and PIGV are GPI-mannosyltransferase (MT) I and II, respectively"]
 - Reaction occurs on the LUMENAL side of the ER membrane; catalytic DXD motif (D49, D51) in a lumen-facing domain. D49A almost abolishes and D51A abolishes activity.
-  [PMID:11226175 "PIG-M has a functionally important DXD motif, a characteristic of many glycosyltransferases, within a domain facing the lumen of the endoplasmic reticulum (ER)"]
+  [source: PMID:11226175 "PIG-M has a functionally important DXD motif, a characteristic of many glycosyltransferases, within a domain facing the lumen of the endoplasmic reticulum (ER)"]
   UniProt MUTAGEN D49 (almost abolishes), D51 (abolishes) — file:human/PIGM/PIGM-uniprot.txt
 - Reactome R-HSA-162830: "It is catalyzed by a complex of at least two components, PIG-M and PIG-X (Maeda et al. 2001; Ashida et al. 2005)."
 

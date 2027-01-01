@@ -17,7 +17,7 @@ transferring electrons via its FAD to the electron-transfer flavoprotein (ETF).
   identified by mutagenesis [source: PMID:7640268 "The E254G and E254Q mutant IVDs had no detectable enzymatic activity"].
   This paper is the UniProt evidence for FUNCTION and the EC assignments (1.3.8.4, 1.3.8.1).
 - Cofactor FAD and homotetramer confirmed by X-ray structure at 2.6 A [PMID:9214289] (UniProt COFACTOR/SUBUNIT).
-- Mitochondrial matrix localization: NAS [PMID:2063866 "isovaleryl-CoA dehydrogenase (IVD), a mitochondrial matrix enzyme"];
+- Mitochondrial matrix localization: NAS [source: PMID:2063866 "isovaleryl-CoA dehydrogenase (IVD), a mitochondrial matrix enzyme"];
   precursor imported and processed from 45 kDa to 43 kDa mature form (transit peptide 1-32, cleaved after Ala-32).
 - Chromosome 15 assignment and cDNA cloning: [PMID:3446585] (rat cDNA + human chr15 mapping).
 

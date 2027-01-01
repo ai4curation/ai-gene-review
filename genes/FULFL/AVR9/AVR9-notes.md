@@ -7,26 +7,26 @@ cached publications (all abstract-only except PMID:25902074, which is full text)
 
 ### Identity, processing, structure
 - 63-aa precursor: signal 1-23, propeptide 24-35, mature peptide 36-63 (UniProt).
-- Processing: [PMID:8208859 "the elicitor accumulates in infected leaves as a 28-amino acid (aa) peptide"];
-  [PMID:8208859 "We demonstrated that plant factors process the 34-aa peptide into the mature 28-aa peptide."]
-- Apoplastic: [PMID:8555455 "processed AVR9 peptide present in apoplastic fluid (AF) of pAVIR1 transformed plants"]
+- Processing: [source: PMID:8208859 "the elicitor accumulates in infected leaves as a 28-amino acid (aa) peptide"];
+  [source: PMID:8208859 "We demonstrated that plant factors process the 34-aa peptide into the mature 28-aa peptide."]
+- Apoplastic: [source: PMID:8555455 "processed AVR9 peptide present in apoplastic fluid (AF) of pAVIR1 transformed plants"]
   had the same sequence as AVR9 from infected tomato. UniProt ref 3 (non-PubMed) purified it from
   apoplastic fluids of infected tomato.
-- Knottin: [PMID:9119054 "The AVR9 protein reveals the presence of a cystine knot"]; fold homologous to
+- Knottin: [source: PMID:9119054 "The AVR9 protein reveals the presence of a cystine knot"]; fold homologous to
   carboxypeptidase inhibitor, but no inhibitory activity shown (deep research, citing van den Burg 2003 thesis).
 
 ### Recognition
-- HR in Cf-9 tomato: [PMID:8208859 "induces a hypersensitive response in tomato plants carrying the complementary resistance gene Cf9"].
+- HR in Cf-9 tomato: [source: PMID:8208859 "induces a hypersensitive response in tomato plants carrying the complementary resistance gene Cf9"].
 - Indirect recognition: binding site independent of Cf-9
-  [PMID:12239406 "Binding kinetics and binding capacity were similar for membranes of the MM-Cf0 and MM-Cf9 genotypes."];
-  [PMID:9625714 "a positive correlation between their affinity to the membrane-localized binding site and their necrosis-inducing activity in MoneyMaker-Cf9 tomato was found"];
-  [PMID:25902074 "Avr9 is also expected to interact indirectly with the Cf-9 protein"].
-- Natural escape by gene loss: [PMID:25902074 "all Japanese isolates that can overcome the Cf-9 resistance gene lacked the entire Avr9 gene"].
+  [source: PMID:12239406 "Binding kinetics and binding capacity were similar for membranes of the MM-Cf0 and MM-Cf9 genotypes."];
+  [source: PMID:9625714 "a positive correlation between their affinity to the membrane-localized binding site and their necrosis-inducing activity in MoneyMaker-Cf9 tomato was found"];
+  [source: PMID:25902074 "Avr9 is also expected to interact indirectly with the Cf-9 protein"].
+- Natural escape by gene loss: [source: PMID:25902074 "all Japanese isolates that can overcome the Cf-9 resistance gene lacked the entire Avr9 gene"].
 
 ### Virulence function: unknown
-- [PMID:25902074 "Although the biological function of the Avr9 protein is not known"].
+- [source: PMID:25902074 "Although the biological function of the Avr9 protein is not known"].
 - NRF1 mutants with strongly reduced Avr9 expression were fully virulent on susceptible tomato
-  [PMID:11277429 "On susceptible tomato plants, the Nrf1-deficient strains were as virulent as wild-type strains of C. fulvum, although the expression of the Avr9 gene was strongly reduced."]
+  [source: PMID:11277429 "On susceptible tomato plants, the Nrf1-deficient strains were as virulent as wild-type strains of C. fulvum, although the expression of the Avr9 gene was strongly reduced."]
   -- not a clean test of AVR9 itself. No virulence function asserted in the review.
 
 ### GO decisions

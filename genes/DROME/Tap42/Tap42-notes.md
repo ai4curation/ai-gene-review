@@ -11,7 +11,7 @@
 ### Decisions
 
 - TOR signaling (IBA): REMOVE. Direct target-specific evidence of divergence: Drosophila Tap42
-  is not required for TOR signaling [PMID:15802506 "Tap42 does not contribute significantly to TOR signaling in Drosophila"],
+  is not required for TOR signaling [source: PMID:15802506 "Tap42 does not contribute significantly to TOR signaling in Drosophila"],
   corroborated by S6K phosphorylation being unaffected on knockdown [PMID:17570358].
   The PAINT node (seeded by Arabidopsis TAP46 AT5G53000) may hold for yeast/plants; the fly
   lineage appears to have lost/never had the TOR link. Expert flag.

@@ -20,13 +20,10 @@ reference ortholog for human WDPCP (O95876).
 - ISS rows (GO_REF:0000024) come from Xenopus Fritz Q32NR9, same subfamily [PMID:20671153].
 
 ### Experimentally established in mouse
-- Localization of endogenous Wdpcp to the ciliary transition zone and axoneme [PMID:24302887 "Wdpcp is
-  localized to the ciliary axoneme and in a ring-like structure at the base of the cilia in IMCD3 cells"],
+- Localization of endogenous Wdpcp to the ciliary transition zone and axoneme [source: PMID:24302887 "Wdpcp is localized to the ciliary axoneme and in a ring-like structure at the base of the cilia in IMCD3 cells"],
   independent of Mks1.
-- Required for ciliogenesis and for Sept2/Nphp1/Mks1 at the transition zone [PMID:24302887 "These results
-  show Wdpcp is required for recruitment of Mks1 and Nphp1 to the ciliary transition zone."].
-- IFT88 unaffected [PMID:24302887 "Ift88 distribution in the ciliary axoneme and basal body was unchanged in
-  WdpcpCys40 mutant MEFs"] — so intraciliary transport row marked over-annotated.
+- Required for ciliogenesis and for Sept2/Nphp1/Mks1 at the transition zone [source: PMID:24302887 "These results show Wdpcp is required for recruitment of Mks1 and Nphp1 to the ciliary transition zone."].
+- IFT88 unaffected [source: PMID:24302887 "Ift88 distribution in the ciliary axoneme and basal body was unchanged in WdpcpCys40 mutant MEFs"] — so intraciliary transport row marked over-annotated.
 - Sept2 co-IP and Sept2 loss from actin; focal adhesion, ruffling, Golgi orientation, directional migration
   defects in MEFs [PMID:24302887].
 - Recombinant mouse Wdpcp binds PIPs (PI(3)P > PI(5)P > PI(4)P) via last 60 residues [PMID:35427153].

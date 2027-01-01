@@ -22,11 +22,11 @@ deep-research file exists; the review is built from cached full-text literature 
 ### Mouse experimental evidence (what is established in this species)
 - Zdhhc23-/- (Zdhhc23tm1(KOMP)Vlcg) aortic VSMCs: ~60% reduction in endogenous BK alpha-subunit
   S-acylation by acyl-RAC; ~40% reduction in sustained outward (BK) current; no change in
-  alpha-subunit surface expression [PMID:31213527 "Acyl-RAC performed on VSMCs from Zdhhc23−/− mice displayed a significant (∼60%) reduction in BK channel α-subunit S-acylation (Fig. 5A)."]
-  [PMID:31213527 "Genetic deletion of Zdhhc23 or pharmacological inhibition of S-acylation reduced BK channel currents without affecting cell surface expression of BK channel α-subunits."]
+  alpha-subunit surface expression [source: PMID:31213527 "Acyl-RAC performed on VSMCs from Zdhhc23−/− mice displayed a significant (∼60%) reduction in BK channel α-subunit S-acylation (Fig. 5A)."]
+  [source: PMID:31213527 "Genetic deletion of Zdhhc23 or pharmacological inhibition of S-acylation reduced BK channel currents without affecting cell surface expression of BK channel α-subunits."]
 - Endogenous protein is perinuclear in VSMCs; the authors only say this is consistent with Golgi
   and ER localization reported elsewhere [PMID:31213527].
-- Knockdown in mouse astrocyte line MA-C lowers GFAP palmitoylation [PMID:38050183 "ZDHHC23 expression knockdown significantly downregulated GFAP palmitoyl modification levels."]. Single study.
+- Knockdown in mouse astrocyte line MA-C lowers GFAP palmitoylation [source: PMID:38050183 "ZDHHC23 expression knockdown significantly downregulated GFAP palmitoyl modification levels."]. Single study.
 
 ### Evidence from orthologs / other cells
 - PMID:22399288: siRNA screen in HEK293 (human) cells identified zDHHC22/23 as the BK S0-S1 loop

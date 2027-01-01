@@ -10,15 +10,14 @@ MOCS1 encodes the enzyme(s) that catalyse the **first step of molybdenum cofacto
 biosynthesis**: conversion of GTP to cyclic pyranopterin monophosphate (cPMP, "precursor Z").
 It is a **bicistronic / alternatively-spliced gene** producing two functionally distinct
 products, MOCS1A and MOCS1B, that together carry out this two-part reaction
-[file:human/MOCS1/MOCS1-uniprot.txt "Isoform MOCS1A and isoform MOCS1B probably form a complex
-that catalyzes the conversion of 5'-GTP to cyclic pyranopterin"].
+[source: file:human/MOCS1/MOCS1-uniprot.txt "Isoform MOCS1A and isoform MOCS1B probably form a complex that catalyzes the conversion of 5'-GTP to cyclic pyranopterin"].
 
 - **MOCS1A** (N-terminal region, aa 1–383) = **GTP 3',8-cyclase**, EC 4.1.99.22 /
   GO:0061798. It is a **radical-SAM enzyme** binding **two [4Fe-4S] clusters** (one 4Fe-4S–
   S-AdoMet cluster, one binding the GTP-derived substrate). It makes
   (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate.
   [source: file:human/MOCS1/MOCS1-uniprot.txt "MOCS1A catalyzes the cyclization of GTP to (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate"]
-  [file:human/MOCS1/MOCS1-uniprot.txt "Binds 2 [4Fe-4S] clusters."]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "Binds 2 [4Fe-4S] clusters."]
 - **MOCS1B** (C-terminal region, aa 414–636) = **cyclic pyranopterin monophosphate synthase**,
   EC 4.6.1.17 / GO:0061799. It converts (8S)-3',8-cyclo-7,8-dihydroguanosine 5'-triphosphate
   to cPMP. Belongs to the MoaC family.
@@ -27,14 +26,14 @@ that catalyzes the conversion of 5'-GTP to cyclic pyranopterin"].
 Domain architecture (UniProt FT): TRANSIT 1..21 Mitochondrion; REGION 1..383 = MOCS1A;
 DOMAIN 64..277 Radical SAM core; REGION 414..636 = MOCS1B; ACT_SITE 606 "For MOCS1B activity".
 [source: file:human/MOCS1/MOCS1-uniprot.txt "In the N-terminal section; belongs to the radical SAM superfamily. MoaA family."]
-[file:human/MOCS1/MOCS1-uniprot.txt "In the C-terminal section; belongs to the MoaC family."]
+[source: file:human/MOCS1/MOCS1-uniprot.txt "In the C-terminal section; belongs to the MoaC family."]
 
 ## Subcellular localization
 
 UniProt subcellular location: mitochondrial matrix for isoforms MOCS1A, MOCS1B, 9, 8; but
 isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
-[file:human/MOCS1/MOCS1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform MOCS1A]: Mitochondrion matrix"]
-[file:human/MOCS1/MOCS1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Cytoplasm, cytosol"]
+[source: file:human/MOCS1/MOCS1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform MOCS1A]: Mitochondrion matrix"]
+[source: file:human/MOCS1/MOCS1-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Cytoplasm, cytosol"]
 
 - PMID:31996372 (Mayr, Röper, Schwarz 2020, J Biol Chem) established that MOCS1A/MOCS1B
   proteins localize to the **mitochondrial matrix**, with a novel maturation mechanism: type
@@ -55,7 +54,7 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
   UniProt CATALYTIC ACTIVITY [Isoform MOCS1A]: GTP + AH2 + SAM = (8S)-3',8-cyclo-7,8-
   dihydroguanosine 5'-triphosphate + 5'-deoxyadenosine + L-methionine + A + H(+),
   EC=4.1.99.22, Evidence ECO:0000269|PubMed:31996372.
-  [file:human/MOCS1/MOCS1-uniprot.txt "EC=4.1.99.22 {ECO:0000269|PubMed:31996372}"]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "EC=4.1.99.22 {ECO:0000269|PubMed:31996372}"]
   GOA has an EXP annotation to GO:0061798 with PMID:31996372.
 - **cyclic pyranopterin monophosphate synthase (GO:0061799, MOCS1B)** — EC 4.6.1.17.
   PMID:23627491 (Hover et al. 2013, J Am Chem Soc; full text available) directly assays the
@@ -75,14 +74,14 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
   the UniProt DR block (IEA:Ensembl). SAM is a cosubstrate of the radical-SAM MOCS1A reaction;
   UniProt has BINDING 86 and BINDING 127 to S-adenosyl-L-methionine. Included in core_functions
   as a supporting activity of MOCS1A.
-  [file:human/MOCS1/MOCS1-uniprot.txt "/ligand=\"S-adenosyl-L-methionine\""]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "/ligand= ... S-adenosyl-L-methionine"]
 
 ## Biological process / disease
 
 - **Mo-molybdopterin cofactor biosynthetic process (GO:0006777)** — the pathway MOCS1 initiates.
   Strong experimental (IMP/IDA) and mutational support; this is the core BP.
   UniProt: PATHWAY "Cofactor biosynthesis; molybdopterin biosynthesis."
-  [file:human/MOCS1/MOCS1-uniprot.txt; not found word for word: The first step, the conversion of GTP to cyclic pyranopterin]
+  [source: PMID:31996372 "The first step, the conversion of GTP to cyclic pyranopterin"] (cited before as file:human/MOCS1/MOCS1-uniprot.txt)
   IMP annotations to GO:0006777 rest on patient-mutation studies:
   - PMID:9731530 (Reiss et al. 1998, Nat Genet) — first identification of MOCS1 as the
     disease gene; mutations in both ORFs (moaA/moaC homologs) in MoCo-deficient patients.
@@ -92,7 +91,7 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
   - PMID:16021469 (Leimkühler et al. 2005) — ten novel MOCS1/MOCS2 mutations.
   - PMID:29368224 (Mayr et al. 2018) — mild MoCD case; c.1338delG truncates MOCS1B; residual
     MOCS1B via translation re-initiation; functional confirmation of MOCS1B activity.
-    [PMID:29368224 "Functional studies of both proteins confirmed activity of MOCS1B"]
+    [source: PMID:29368224 "Functional studies of both proteins confirmed activity of MOCS1B"]
   - PMID:12754701 (Reiss & Johnson 2003, Hum Mutat; review) — TAS for GO:0006777.
 - **GO:0032324 molybdopterin cofactor biosynthetic process** (ARBA IEA) — a valid but slightly
   broader/legacy sibling of GO:0006777; kept as non-core to avoid redundancy.
@@ -100,7 +99,7 @@ isoform 2 = cytosol and isoform 3 = cytoplasm (aggregates).
   loss of all molybdoenzyme activities (sulfite oxidase, xanthine dehydrogenase, aldehyde
   oxidase); neonatal intractable seizures, severe neurodegeneration, early death. cPMP
   (fosdenopterin/DrugBank DB16628) replacement is a treatment.
-  [file:human/MOCS1/MOCS1-uniprot.txt "Molybdenum cofactor deficiency, type A (MOCODA) [MIM:252150]"]
+  [source: file:human/MOCS1/MOCS1-uniprot.txt "Molybdenum cofactor deficiency, type A (MOCODA) [MIM:252150]"]
 
 ## Annotation-review decisions (rationale)
 

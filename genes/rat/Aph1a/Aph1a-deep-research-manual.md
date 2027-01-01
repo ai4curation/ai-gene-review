@@ -19,8 +19,7 @@ from cached publications (publications/PMID_*.md) and PubMed searches.
 - Aph-1 associates with full-length and C-terminal fragments of substrates (APP, Jagged);
   endogenous rat Aph-1 co-immunoprecipitated with endogenous Jagged-1 from E13 rat embryo
   microsomes; His-171/His-197 needed for efficient substrate binding and activity
-  [PMID:20145246 "Consistent with the overexpression data, we were able to observe an
-  interaction between endogenous Jagged-1 and endogenous Aph-1"].
+  [source: PMID:20145246 "Consistent with the overexpression data, we were able to observe an interaction between endogenous Jagged-1 and endogenous Aph-1"].
 - Mouse genetics: "Aph1A-/- embryos show a lethal phenotype characterized by angiogenesis
   defects in the yolk sac, neuronal tube malformations, and mild somitogenesis defects"
   while Aph1B/C null mice survive [PMID:15665098, abstract only].

@@ -7,9 +7,7 @@
 - Key papers read in full: PMID:15340492 (Kniazeva 2004), PMID:23705068
   (Zhu 2013), PMID:38704027 (Luo 2024, cached this session).
 - Core function: ELO-family 3-ketoacyl-CoA synthase making iso-branched C15
-  and C17 fatty acyl-CoAs (mmBCFAs) [PMID:15340492 "utilizes the long-chain
-  fatty acid elongation enzymes ELO-5 and ELO-6 to produce two mmBCFAs, C15ISO
-  and C17ISO"]. C15ISO feeds the d17iso sphingoid base [PMID:23705068;
+  and C17 fatty acyl-CoAs (mmBCFAs) [source: PMID:15340492 "utilizes the long-chain fatty acid elongation enzymes ELO-5 and ELO-6 to produce two mmBCFAs, C15ISO and C17ISO"]. C15ISO feeds the d17iso sphingoid base [PMID:23705068;
   PMID:38704027].
 
 ## Decisions

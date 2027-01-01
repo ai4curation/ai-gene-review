@@ -13,8 +13,7 @@ honest, sharply-delimited `knowledge_gaps` section plus carefully-reasoned, evid
   [file:yeast/ECM30/ECM30-uniprot.txt]
 - Gene name origin: **"ExtraCellular Mutant"** — the ECM series comes from the Lussier et al.
   1997 calcofluor-white / cell-surface transposon-mutagenesis screen
-  [PMID:9335584 "screening transposon-mutagenized cells for altered sensitivity to calcofluor
-  white"]. SGD attributes the ECM30 gene name to this paper. This paper is the source of
+  [source: PMID:9335584 "screening transposon-mutagenized cells for altered sensitivity to calcofluor white"]. SGD attributes the ECM30 gene name to this paper. This paper is the source of
   UniProt's FUNCTION line ("Required to form the correct cell wall composition"
   {ECO:0000269|PubMed:9335584}). NOTE: the cached PMID_9335584 is **abstract-only**
   (`full_text_available: false`); the abstract reports 82 genes but does not name ECM30
@@ -76,7 +75,7 @@ From `interpro/panther/PTHR21575/PTHR21575-entries.csv` (8 reviewed proteins, 40
 2. **Cell-wall phenotype** (source of the gene name): ecm30 mutants show altered calcofluor-
    white sensitivity and abnormal relative levels of mannose and glucose [source: file:yeast/ECM30/ECM30-deep-research-sgd.md "may play a role in cell wall biosynthesis, mutants have abormal relative levels of mannose and glucose"] (SGD description) (PMID:9335584).
 3. **Gap1p (general amino acid permease) sorting and transport defects** in ecm30 mutants
-   [SGD locus description, S000004428: "have Gap1p sorting and transport defects"]. This is a
+   [source: file:yeast/ECM30/ECM30-deep-research-sgd.md "have Gap1p sorting and transport defects"] (SGD locus description, S000004428). This is a
    membrane-cargo intracellular-sorting phenotype (Gap1 traffics TGN → endosome → vacuole vs
    plasma membrane depending on nitrogen source). I could not resolve a single primary PMID
    naming ECM30 for this Gap1 defect from public search; recording it as an SGD-curated
@@ -196,4 +195,4 @@ supporting entities were backfilled for all IBA and UniProt SubCell rows.
   sorting; methionine metabolism), so the BP ND may be stale; a curator should judge whether
   they meet the IMP bar.
 
-- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. Costanzo 2010 [PMID:20093466] is a genome-wide genetic-interaction map whose Fig. 2E follow-up (publisher PDF) shows reduced Gap1 plasma-membrane localization/activity in ecm30, par32 and ubp15 deletions, a necessity phenotype with a speculative mechanism; Benschop 2010 [PMID:20620961 "gene expression profiling of strains with deleted subunits"] is an expression change. QuickGO shows no GO annotation from either paper for any gene.
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. Costanzo 2010 [PMID:20093466] is a genome-wide genetic-interaction map whose Fig. 2E follow-up (publisher PDF) shows reduced Gap1 plasma-membrane localization/activity in ecm30, par32 and ubp15 deletions, a necessity phenotype with a speculative mechanism; Benschop 2010 [source: PMID:20620961 "gene expression profiling of strains with deleted subunits"] is an expression change. QuickGO shows no GO annotation from either paper for any gene.

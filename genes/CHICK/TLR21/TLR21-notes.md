@@ -26,19 +26,19 @@ evidence about the chicken TLR21 gene, which is what GO annotations are made to.
 
 - Chicken TLR21 is a receptor for unmethylated CpG DNA and the functional
   counterpart of mammalian TLR9, which birds lack:
-  [PMID:20498358 "Expression of chTLR21 in HEK293 cells resulted in activation of"]
-  [PMID:20498358 "NF-kappaB in response to unmethylated CpG DNA"], and it also
+  [source: PMID:20498358 "Expression of chTLR21 in HEK293 cells resulted in activation of"]
+  [source: PMID:20498358 "NF-kappaB in response to unmethylated CpG DNA"], and it also
   responded to bacterial genomic DNA. Independently,
-  [PMID:19573927 "expression of TLR21 but"]
-  [PMID:19573927 "not TLR7 or 15 resulted in marked NF-kappaB activation upon stimulation with"]
-  [PMID:19573927 "exogenous ODN"], with the response reduced by RNA interference
+  [source: PMID:19573927 "expression of TLR21 but"]
+  [source: PMID:19573927 "not TLR7 or 15 resulted in marked NF-kappaB activation upon stimulation with"]
+  [source: PMID:19573927 "exogenous ODN"], with the response reduced by RNA interference
   against TLR21 in chicken macrophages.
 - It acts intracellularly, in the same compartments as human TLR9:
-  [PMID:20498358 "Inhibition of the chTLR21 response by"]
-  [PMID:20498358 "the endosomal maturation inhibitor chloroquine suggested that the receptor is"]
-  [PMID:20498358 "functional in endolysosomes"]; and in resting cells
-  [PMID:19573927 "confocal microscopy and digestion with endoglycosidase H suggest TLR21 localizes"]
-  [PMID:19573927 "to the endoplasmic reticulum (ER) of resting cells"].
+  [source: PMID:20498358 "Inhibition of the chTLR21 response by"]
+  [source: PMID:20498358 "the endosomal maturation inhibitor chloroquine suggested that the receptor is"]
+  [source: PMID:20498358 "functional in endolysosomes"]; and in resting cells
+  [source: PMID:19573927 "confocal microscopy and digestion with endoglycosidase H suggest TLR21 localizes"]
+  [source: PMID:19573927 "to the endoplasmic reticulum (ER) of resting cells"].
 - Keestra notes that chTLR21 is absent from human, has homologues in fish and frog,
   and "displays similarity with mouse TLR13" — so its relationship to TLR9 is
   functional analogy, not orthology. The zebrafish TLR21 study reaches the same
@@ -87,9 +87,9 @@ One substantive addition, verified and taken up as the review's only new annotat
 - **The receptor drives an interferon-beta response, not only an NF-kappa-B one.** The report
   cited a preprint; the published version was fetched as `publications/PMID_37951324.md`
   (Dev Comp Immunol, abstract-only in the cache, but the claims used are in the abstract).
-  Chicken TLR21 [PMID:37951324 "triggers the activation of NF-κB and induces a potent type-I interferon response"]
+  Chicken TLR21 [source: PMID:37951324 "triggers the activation of NF-κB and induces a potent type-I interferon response"]
   in chicken macrophages, and interferon-beta transcription downstream of it
-  [PMID:37951324 "was found to be dependent on both NF-κB and IRF7 signalling, but independent of"]
+  [source: PMID:37951324 "was found to be dependent on both NF-κB and IRF7 signalling, but independent of"]
   TBK1. Added as `NEW` GO:0032728 positive regulation of interferon-beta production, and to
   `core_functions.directly_involved_in`; the two-arm signalling output is now in `description`.
 

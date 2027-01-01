@@ -7,16 +7,16 @@ Open question: is WRKY70 a direct transcriptional regulator of SA biosynthesis g
 The question matters because a module on an open PR models a WRKY70 -| SA-biosynthesis
 feedback edge. The literature disagrees on direction:
 
-- Wang et al. 2006 found ICS1 and SA elevated in wrky54 wrky70 [PMID:17096590 "Hyperaccumulation of the ICS1 transcript and SA observed in these mutants (Figure 6) suggests that in WT plants, SA biosynthesis is actively repressed by low levels of WRKY70 and WRKY54"].
-- Saleh et al. 2015 proposed WRKY70 as a repressor at PR1 together with non-sumoylated NPR1 [PMID:26269953 "at resting state, NPR1 is phosphorylated at Ser55/Ser59, which inhibits sumoylation and promotes interaction with WRKY70 to repress PR1 transcription"].
-- Li et al. 2004 placed WRKY70 downstream of NPR1 as an SA-pathway activator [PMID:14742872 "Epistasis analysis suggested that WRKY70 is downstream of NPR1 in an SA-dependent signal pathway"].
+- Wang et al. 2006 found ICS1 and SA elevated in wrky54 wrky70 [source: PMID:17096590 "Hyperaccumulation of the ICS1 transcript and SA observed in these mutants (Figure 6) suggests that in WT plants, SA biosynthesis is actively repressed by low levels of WRKY70 and WRKY54"].
+- Saleh et al. 2015 proposed WRKY70 as a repressor at PR1 together with non-sumoylated NPR1 [source: PMID:26269953 "at resting state, NPR1 is phosphorylated at Ser55/Ser59, which inhibits sumoylation and promotes interaction with WRKY70 to repress PR1 transcription"].
+- Li et al. 2004 placed WRKY70 downstream of NPR1 as an SA-pathway activator [source: PMID:14742872 "Epistasis analysis suggested that WRKY70 is downstream of NPR1 in an SA-dependent signal pathway"].
 
 Analysis: genes/ARATH/WRKY70/WRKY70-bioinformatics/ (reproducible; `just all`). Full
 results and limitations are in [file:ARATH/WRKY70/WRKY70-bioinformatics/RESULTS.md].
 
 Data: the O'Malley et al. 2016 Plant Cistrome DAP-seq peaks for WRKY70 (dataset
 `WRKY_tnt/WRKY70_col`; 8,244 peaks; the MEME motif is a W-box), plus 37 other WRKY DAP-seq
-datasets for comparison. DAP-seq is in vitro [PMID:27203113 "uses in-vitro-expressed TF to interrogate naked gDNA fragments to establish binding locations (peaks) and sequence motifs"].
+datasets for comparison. DAP-seq is in vitro [source: PMID:27203113 "uses in-vitro-expressed TF to interrogate naked gDNA fragments to establish binding locations (peaks) and sequence motifs"].
 No in vivo WRKY70 ChIP-seq was analysed.
 
 Result (2 kb upstream window, robust to a -3 kb/+0.5 kb window):

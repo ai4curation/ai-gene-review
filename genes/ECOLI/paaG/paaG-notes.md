@@ -5,10 +5,10 @@
 
 ## Function
 - Purified His-tagged PaaG reversibly isomerizes ring 1,2-epoxyphenylacetyl-CoA to oxepin-CoA (EC 5.3.3.18).
-  [PMID:20660314 "We purified his-tagged PaaG and found that it catalyzed a reversible conversion of the epoxide to a new product"]
-  [PMID:20660314 "PaaG therefore acted as a ring 1,2-epoxyphenylacetyl-CoA isomerase (oxepin-CoA–forming)."]
+  [source: PMID:20660314 "We purified his-tagged PaaG and found that it catalyzed a reversible conversion of the epoxide to a new product"]
+  [source: PMID:20660314 "PaaG therefore acted as a ring 1,2-epoxyphenylacetyl-CoA isomerase (oxepin-CoA–forming)."]
 - Crotonase superfamily; resembles delta3,delta2-enoyl-CoA isomerases with a single catalytic Asp.
-  [PMID:20660314 "It shares greatest similarity with Δ 3 ,Δ 2 -enoyl-CoA isomerases, containing a single conserved aspartic acid in the active center acting as a proton relay"]
+  [source: PMID:20660314 "It shares greatest similarity with Δ 3 ,Δ 2 -enoyl-CoA isomerases, containing a single conserved aspartic acid in the active center acting as a proton relay"]
 - Probable second role: 3,4- to 2,3-dehydroadipyl-CoA isomerization after the first PaaJ thiolysis — stated as
   "probably" by Teufel 2010 and modelled structurally by Grishin 2012; not directly assayed. Not annotated (kept as a question).
 - paaG deletion mutant cannot grow on phenylacetate and accumulates ring-1,2-dihydroxy-1,2-dihydrophenylacetyl lactone

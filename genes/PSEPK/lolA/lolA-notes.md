@@ -1,7 +1,7 @@
 # lolA curation notes
 
-- Q88FS9 is the reviewed KT2440 LolA ortholog, annotated as a periplasmic outer-membrane lipoprotein carrier [file:PSEPK/lolA/lolA-uniprot.txt, "RecName: Full=Outer-membrane lipoprotein carrier protein"].
-- UniProt places LolA between the inner and outer membranes and records the canonical +2 Asp retention rule [file:PSEPK/lolA/lolA-uniprot.txt, "Only forms a complex with a lipoprotein if the residue after the N-terminal Cys is not an aspartate"].
+- Q88FS9 is the reviewed KT2440 LolA ortholog, annotated as a periplasmic outer-membrane lipoprotein carrier [source: file:PSEPK/lolA/lolA-uniprot.txt "RecName: Full=Outer-membrane lipoprotein carrier protein"].
+- UniProt places LolA between the inner and outer membranes and records the canonical +2 Asp retention rule [source: file:PSEPK/lolA/lolA-uniprot.txt "Only forms a complex with a lipoprotein if the residue after the N-terminal Cys is not an aspartate"].
 - GO:0030288 is retained as the specific diderm-bacterial periplasm location; GO:0042597 is biologically true but redundant.
 - OpenScientist was allowed to run for the full configured 7200 seconds on
   2026-09-01 and returned no report. No provider-named deep-research file was
@@ -15,7 +15,7 @@ Q88FS9 is assigned to LolA by curated HAMAP MF_00240 and NCBIfam TIGR00547; its 
 
 All original rows, source payloads and historical NEW rows remain in their original order. The current review supersedes older action prose above where different. No additional NEW annotation was introduced.
 
-The carrier role is supported by the curated HAMAP rule and the original E. coli soluble-complex experiment [PMID:7628437, "p20 formed a soluble complex only with outer membrane-directed lipoproteins such as Lpp"]. The historical carrier proposal is retained. The Asp+2 retention rule remains a target-specific experimental question; general rule text is not a KT2440 substrate-panel assay. A real Falcon attempt on 2026-11-07 exited 1 with HTTP 403 authentication failure (cache log lolA-falcon.log); no provider report was fabricated.
+The carrier role is supported by the curated HAMAP rule and the original E. coli soluble-complex experiment [source: PMID:7628437 "p20 formed a soluble complex only with outer membrane-directed lipoproteins such as Lpp"]. The historical carrier proposal is retained. The Asp+2 retention rule remains a target-specific experimental question; general rule text is not a KT2440 substrate-panel assay. A real Falcon attempt on 2026-11-07 exited 1 with HTTP 403 authentication failure (cache log lolA-falcon.log); no provider report was fabricated.
 
 GO ancestry was queried live from QuickGO (is_a and part_of, 2026-11-07). GO:0042953 and GO:0044874 are neither ancestors nor descendants of each other. Historical transport proposals remain active; no new proposal is needed to suppress coverage warnings. Query responses are preserved in the consultation artifacts.
 

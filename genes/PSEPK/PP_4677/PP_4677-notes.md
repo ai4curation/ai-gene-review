@@ -22,7 +22,7 @@ Source: `file:PSEPK/PP_4677/PP_4677-uniprot.txt`.
 
 The organism-specific lipidomics paper reconstructs the KT2440
 glycerophospholipid pathway with both `pssA` and `pssA-2` upstream of `psd`
-[PMID:21895997, "Biosynthesis routes of glycerophospholipids and fatty acids in P. putida."].
+[source: PMID:21895997 "Biosynthesis routes of glycerophospholipids and fatty acids in P. putida."].
 
 Normalized curation statements used as exact YAML support:
 

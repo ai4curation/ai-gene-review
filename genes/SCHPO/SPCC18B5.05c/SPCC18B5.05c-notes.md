@@ -12,7 +12,7 @@ PomBase API (2026-10-06): no gene name assigned (name = None); product "phosphom
 - ORFeome YFP: cytoplasm and nucleus (PomBase HDA cytosol, nucleus).
 
 ## Ortholog consistency
-- No one-to-one S. cerevisiae ortholog (S. cerevisiae has only the fused THI20/21/22). Module lists it as a member for both kinase steps with THI20/THI21 as reference. I follow the THI20 review's two core functions, all inferred. Note E. coli ThiD (P76422), a seed of the IBA node with the same single-domain architecture, is a bifunctional HMP/HMP-P kinase, so loss of the TenA domain is not expected to affect kinase activity (also, the THI20 C-terminal domain is not required for HMP-P kinase activity [PMID:10383756 "The function of the carboxy-terminal part of the proteins is not yet understood, but it is not required for HMP-P kinase activity."]).
+- No one-to-one S. cerevisiae ortholog (S. cerevisiae has only the fused THI20/21/22). Module lists it as a member for both kinase steps with THI20/THI21 as reference. I follow the THI20 review's two core functions, all inferred. Note E. coli ThiD (P76422), a seed of the IBA node with the same single-domain architecture, is a bifunctional HMP/HMP-P kinase, so loss of the TenA domain is not expected to affect kinase activity (also, the THI20 C-terminal domain is not required for HMP-P kinase activity [source: PMID:10383756 "The function of the carboxy-terminal part of the proteins is not yet understood, but it is not required for HMP-P kinase activity."]).
 
 ## GO-CAM
 - gomodel:66c7d41500000963: SPCC18B5.05c enables GO:0008902 (66c7d41500000992) and GO:0008972 (66c7d41500001012), cytosol, part_of GO:0009228.

@@ -21,24 +21,19 @@ Q81EF2 has no PDB cross-reference and no publication assays it.
 `fosB-bioinformatics/compare_fosb_homolog.py` shows the two are 138 residues each with
 122/138 identical positions (88.4%), and every residue PMID:24004181 assigns a role is
 conserved: metal ligands His7, His66, Glu115; Tyr39; Asn50
-[file:BACCR/fosB/fosB-bioinformatics/RESULTS.md "Every residue PMID:24004181 assigns a role in the active site is conserved in Q81EF2"].
+[source: file:BACCR/fosB/fosB-bioinformatics/RESULTS.md "Every residue PMID:24004181 assigns a role in the active site is conserved in Q81EF2"].
 So the biochemistry transfers to Q81EF2 by ISS, not as direct evidence.
 
 ## What FosB-Bc does (Q739M9 data, transferred)
 
 - Mn2+-dependent thiol transferase opening the fosfomycin epoxide at C1 with
-  bacillithiol (BSH) or L-cysteine [PMID:24004181 "FosBBc is a Mn2+ dependent thiol
-  transferase like the homologous FosA and FosX enzymes, rather than the Mg2+ dependent
-  thiol transferase originally reported"].
+  bacillithiol (BSH) or L-cysteine [source: PMID:24004181 "FosBBc is a Mn2+ dependent thiol transferase like the homologous FosA and FosX enzymes, rather than the Mg2+ dependent thiol transferase originally reported"].
 - Metal activation and thiol preference: apparent kcat with BSH is 9.3 s-1 (Mn2+),
   1.3 s-1 (Ni2+), 1.0 s-1 (Mg2+); with L-Cys 2.0, 0.6 and not determinable
-  [PMID:24004181 "The results demonstrate that FosBBc has a preference for BSH over L-Cys
-  with metal activation in vitro as follows: Mn2+ > Ni2+ > Mg2+. These results indicate
-  that FosBBc is a Mn2+ dependent bacillithiol-S-transferase."].
-- Zn2+ inhibits [PMID:24004181 "Zn2+ is a potent inhibitor of enzymatic activity for FosBBc"].
+  [source: PMID:24004181 "The results demonstrate that FosBBc has a preference for BSH over L-Cys with metal activation in vitro as follows: Mn2+ > Ni2+ > Mg2+. These results indicate that FosBBc is a Mn2+ dependent bacillithiol-S-transferase."].
+- Zn2+ inhibits [source: PMID:24004181 "Zn2+ is a potent inhibitor of enzymatic activity for FosBBc"].
 - Earlier screen: bacillus FosB enzymes prefer BSH but discriminate little between Ni(II)
-  and Mg2+ [PMID:23030527 "The enzymes from bacilli also show a substantial preference
-  for BSH but exhibit far less discrimination between the two metals"].
+  and Mg2+ [source: PMID:23030527 "The enzymes from bacilli also show a substantial preference for BSH but exhibit far less discrimination between the two metals"].
 - Homodimer of the VOC superfamily, metal ligands His7, His66, Glu115; product
   structures with L-Cys-fosfomycin (4JH7) and BS-fosfomycin (4JH9) [PMID:24004181].
 - Competitively inhibited by phosphonoformate; structure with PPF [PMID:36525630,

@@ -12,10 +12,8 @@ Which hydroxylase is it? (analysis in `visC-bioinformatics/RESULTS.md`)
   TreeGrafter GO:0019168 row comes from PTN002466904, below the UbiI IBD node PTN000350245
   (seed E. coli UbiI), not the UbiF node PTN001789718 (GO:0008682).
 - KT2440 has no UbiF; it has UbiH (PP_5199) and Coq7 (PP_0427), the P. aeruginosa set:
-  [PMID:27822549 "in P. aeruginosa and A. ferrooxidans (UbiH, UbiI, and Coq7) (16)."]
-- E. coli: [PMID:23709220 "Based on genetic and biochemical experiments, we establish that the
-  UbiI protein functions in the C5-hydroxylation reaction."] and [PMID:23709220 "We also
-  demonstrate that UbiI is only implicated in aerobic Q biosynthesis"].
+  [source: PMID:27822549 "in P. aeruginosa and A. ferrooxidans (UbiH, UbiI, and Coq7) (16)."]
+- E. coli: [source: PMID:23709220 "Based on genetic and biochemical experiments, we establish that the UbiI protein functions in the C5-hydroxylation reaction."] and [source: PMID:23709220 "We also demonstrate that UbiI is only implicated in aerobic Q biosynthesis"].
 - Source defect recorded: the DE SubName "Oxidoreductase involved in anerobic synthesis of
   ubiquinone" (EMBL import) is wrong; KT2440 lacks UbiT/U/V (project pathway report).
 - Ubi complex (GO:0110142, ARBA): kept non-core; E. coli complex has UbiF, KT2440 uses Coq7,

@@ -15,16 +15,12 @@ and a broad membrane row.
 
 - Beauvais et al. cloned the A. fumigatus FKS catalytic-subunit gene and
   purified a glucan synthase complex enriched for Fks1p and Rho1p
-  [PMID:11244067, "Purification of the glucan synthase complex by product
-  entrapment led to the enrichment of four proteins: Fks1p, Rho1p"].
+  [source: PMID:11244067 "Purification of the glucan synthase complex by product entrapment led to the enrichment of four proteins: Fks1p, Rho1p"].
 - The same study localized AfFks1p to the apex of the germ tube together with
-  newly synthesized beta-1,3-glucan [PMID:11244067, "AfFks1p colocalized with
-  the newly synthesized beta(1-3) glucans"].
+  newly synthesized beta-1,3-glucan [source: PMID:11244067 "AfFks1p colocalized with the newly synthesized beta(1-3) glucans"].
 - The S. cerevisiae cryo-EM structures provide conserved support that fungal FKS
   proteins are the multipass membrane catalytic subunits of Rho1-regulated
-  beta-1,3-glucan synthase complexes [PMID:36949198, "active site of the enzyme
-  at the membrane-cytoplasm interface"; PMID:40021629, "GS holoenzyme comprises
-  the glycosyltransferase FKS1 and its regulatory factor Rho1"].
+  beta-1,3-glucan synthase complexes [source: PMID:36949198 "active site of the enzyme at the membrane-cytoplasm interface"] [source: PMID:40021629 "GS holoenzyme comprises the glycosyltransferase FKS1 and its regulatory factor Rho1"].
 
 ## Curation decisions
 

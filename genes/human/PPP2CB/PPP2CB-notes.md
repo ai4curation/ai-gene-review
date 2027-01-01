@@ -2,7 +2,7 @@
 
 ## Gene Identity
 
-PPP2CB (UniProt P62714) encodes the catalytic subunit beta isoform of protein phosphatase 2A (PP2A-beta, PP2Acbeta). It is the minor catalytic isoform of PP2A, with PPP2CA being the major isoform (~10x more abundant in most tissues). The two share ~97% sequence identity [deep-research-falcon, goguetrubio2020, "~97% sequence similarity/identity reported in multiple authoritative reviews"].
+PPP2CB (UniProt P62714) encodes the catalytic subunit beta isoform of protein phosphatase 2A (PP2A-beta, PP2Acbeta). It is the minor catalytic isoform of PP2A, with PPP2CA being the major isoform (~10x more abundant in most tissues). The two share ~97% sequence identity [source: file:human/PPP2CB/PPP2CB-deep-research-falcon.md "~97% sequence similarity/identity reported in multiple authoritative reviews"] (deep-research-falcon, goguetrubio2020).
 
 ## Core Function
 
@@ -17,16 +17,16 @@ Regulatory B subunits determine substrate specificity and subcellular localizati
 
 ## Regulation
 
-- C-terminal Leu-309 methylation by LCMT1 (reversed by PME-1/PPME1) controls B subunit selection [PMID:8206937, "carboxyl-methylated in vivo...Methylation of PP2Ac subunit, in vitro, increases its activity toward both phosphorylase a and a phosphopeptide"]
+- C-terminal Leu-309 methylation by LCMT1 (reversed by PME-1/PPME1) controls B subunit selection [source: PMID:8206937 "carboxyl-methylated in vivo...Methylation of PP2Ac subunit, in vitro, increases its activity toward both phosphorylase a and a phosphopeptide"]
 - PTPA activates latent phosphatase; alpha4 (IGBP1) protects monomeric C subunit [source: PMID:9647778 "alpha 4, a previously identified phosphoprotein, associates constitutively with the catalytic subunits of PP4, PP6, and both isoforms of PP2A."]
 
 ## Subcellular Localization
 
-PPP2CB is predominantly cytoplasmic and nuclear [deep-research-falcon, baskaran2018, "Cbeta (PPP2CB) is predominantly cytoplasmic and nuclear"]. During prometaphase, localizes to centromeres; during mitosis, found at spindle poles [UniProt subcellular location, PMID:16541025].
+PPP2CB is predominantly cytoplasmic and nuclear [source: file:human/PPP2CB/PPP2CB-deep-research-falcon.md "Cbeta (PPP2CB) is predominantly cytoplasmic and nuclear"] (deep-research-falcon, baskaran2018). During prometaphase, localizes to centromeres; during mitosis, found at spindle poles [UniProt subcellular location, PMID:16541025].
 
 ## STRIPAK Complex
 
-PPP2CB is part of the STRIPAK complex [PMID:18782753, "STRIPAK contains the PP2A catalytic (PP2Ac) and scaffolding (PP2A A) subunits, the striatins (PP2A regulatory B''' subunits), the striatin-associated protein Mob3, the novel proteins STRIP1 and STRIP2...PDCD10...and members of the germinal center kinase III family of Ste20 kinases"].
+PPP2CB is part of the STRIPAK complex [source: PMID:18782753 "STRIPAK contains the PP2A catalytic (PP2Ac) and scaffolding (PP2A A) subunits, the striatins (PP2A regulatory B''' subunits), the striatin-associated protein Mob3, the novel proteins STRIP1 and STRIP2...PDCD10...and members of the germinal center kinase III family of Ste20 kinases"].
 
 ## Key Protein Interactions (from GOA IPI annotations)
 

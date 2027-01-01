@@ -21,7 +21,7 @@ The identification of ETR1 as an ethylene receptor with histidine kinase archite
 
 3. **Negative regulation not mentioned**: The curated review emphasizes that ETR1 is "a negative regulator of ethylene signaling" -- active kinase suppresses ethylene responses, and ethylene binding inhibits the kinase to allow signaling. This regulatory logic is absent from the summary.
 
-4. **Copper cofactor omitted**: The curated core functions note the "copper cofactor for the ethylene receptor ETR1" (PMID:9974395), which is essential for ethylene binding. Not mentioned.
+4. **Copper cofactor omitted**: The curated core functions note the [source: PMID:9974395 "copper cofactor for the ethylene receptor ETR1"], which is essential for ethylene binding. Not mentioned.
 
 5. **CTR1/EIN2 signaling cascade absent**: The downstream signaling through CTR1 and EIN2, which is central to ETR1 function, is not discussed.
 

@@ -41,14 +41,14 @@ function in `core_functions`.
   of insulin... Binds to and activates the glucagon receptor GCGR, which couples to
   the G(s) G protein and elevates intracellular cAMP" [UniProt:P01275 FUNCTION Glucagon; ECO:0000269|PubMed:32193322].
 - Receptor binding: GO:0031769 glucagon receptor binding (IBA) is the specific MF.
-- Glucagon is an **IDE substrate** [PMID:17051221, structure of IDE with glucagon as one of four substrates: "structures of human IDE in complex with four substrates (insulin B chain, amyloid-beta peptide (1-40), amylin and glucagon)"] — clearance, not a core function.
-- Glucagon **self-assembles into amyloid fibrils** in vitro [PMID:22212535 "The 29-residue peptide hormone glucagon forms many different morphological types of amyloid-like fibrils"] — basis of GO:0042802 identical protein binding (IPI). In vitro / pharmaceutical-formulation behavior, not a physiological function.
+- Glucagon is an **IDE substrate** [source: PMID:17051221 "structures of human IDE in complex with four substrates (insulin B chain, amyloid-beta peptide (1-40), amylin and glucagon)"] (structure of IDE with glucagon as one of four substrates) — clearance, not a core function.
+- Glucagon **self-assembles into amyloid fibrils** in vitro [source: PMID:22212535 "The 29-residue peptide hormone glucagon forms many different morphological types of amyloid-like fibrils"] — basis of GO:0042802 identical protein binding (IPI). In vitro / pharmaceutical-formulation behavior, not a physiological function.
 
 ### GLP-1 (incretin)
 - "Potent stimulator of glucose-dependent insulin release" [UniProt:P01275 FUNCTION GLP-1; ECO:0000269|PubMed:22037645, PubMed:40446798]. Also gastric motility, suppression of glucagon, satiety, islet mass / β-cell proliferation, **inhibits beta cell apoptosis**.
-- IL-6 increases GLP-1 production from α-cells via ↑proglucagon + PC1/3 [PMID:22037645 "IL-6 increased GLP-1 production from alpha cells through increased proglucagon (which is encoded by GCG) and prohormone convertase 1/3 expression"].
+- IL-6 increases GLP-1 production from α-cells via ↑proglucagon + PC1/3 [source: PMID:22037645 "IL-6 increased GLP-1 production from alpha cells through increased proglucagon (which is encoded by GCG) and prohormone convertase 1/3 expression"].
 - Central satiety: ICV GLP-1 inhibits feeding; "central GLP-1 is a new physiological mediator of satiety" [PMID:8538742]. Basis of GO:0007631 feeding behavior (TAS).
-- GLP-1 is a **DPP4** substrate (Reactome R-HSA-9023632/3) and a slow **FAP** substrate [PMID:21314817 "FAP slowly hydrolysed other hormone peptides, such as the incretins glucagon-like peptide-1 and glucose-dependent insulinotropic peptide"] — degradation/clearance, not core.
+- GLP-1 is a **DPP4** substrate (Reactome R-HSA-9023632/3) and a slow **FAP** substrate [source: PMID:21314817 "FAP slowly hydrolysed other hormone peptides, such as the incretins glucagon-like peptide-1 and glucose-dependent insulinotropic peptide"] — degradation/clearance, not core.
 
 ### GLP-2 (intestinotrophic)
 - "GLP-2 stimulates intestinal growth and up-regulates villus height in the small

@@ -6,12 +6,12 @@ in PANTHER PTHR43091 while the P. putida FabH enzymes are in PTHR34069, so this
 review is the grounding for the new PTHR43091 family review.
 
 FabH condenses an acetyl-CoA primer with malonyl-ACP (Km 40 uM and 5 uM)
-[PMID:8631920 "FabH exhibited a Km of 40 microM for acetyl-CoA and 5 microM for malonyl-ACP."]
+[source: PMID:8631920 "FabH exhibited a Km of 40 microM for acetyl-CoA and 5 microM for malonyl-ACP."]
 and rejects medium-chain and branched primers, which is why E. coli makes
 straight-chain fatty acids
-[PMID:10629181 "Reconstitution of a complete round of fatty acid synthesis in vitro with purified E. coli proteins showed that eFabH was the only E. coli enzyme incapable of using branched-chain substrates."].
+[source: PMID:10629181 "Reconstitution of a complete round of fatty acid synthesis in vitro with purified E. coli proteins showed that eFabH was the only E. coli enzyme incapable of using branched-chain substrates."].
 It is feedback-inhibited by long-chain acyl-ACPs
-[PMID:8631920 "Acyl-ACPs suppressed Fabh activity, and their potency increased with increasing acyl chain length between 12 and 20 carbon atoms."].
+[source: PMID:8631920 "Acyl-ACPs suppressed Fabh activity, and their potency increased with increasing acyl chain length between 12 and 20 carbon atoms."].
 
 The one substantive correction is the `GO:0004315` row: that term names the
 elongation condensation of acyl-ACP with malonyl-ACP, the FabB/FabF reaction, while

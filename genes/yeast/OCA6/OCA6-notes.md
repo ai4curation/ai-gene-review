@@ -1,6 +1,6 @@
 # OCA6 (YDR067C) — S. cerevisiae — curation notes
 
-Reviewer journal. Provenance recorded inline as `[PMID:xxxx "verbatim supporting text"]` or `[source URL]`.
+Reviewer journal. Provenance recorded inline as `[source: PMID:xxxx "verbatim supporting text"]` or `[source URL]`.
 This is a DARK / understudied gene: the primary deliverable is an honest `knowledge_gaps` section
 plus carefully-reasoned `description`/`core_functions` grounded in domain, orthology, and literature.
 OCA6-specific evidence is carefully separated from evidence about other OCA-family members.
@@ -30,7 +30,7 @@ NASEKVARVS SVSNSLPKLK FHSM                               (201-224)
   ECO:0000255 PROSITE-ProRule PRU00160 — i.e. a rule/profile prediction, NOT experimental).
 - The catalytic P-loop of PTP/DSP enzymes (and of the PFA-DSP family specifically) is the **CX5R** signature:
   the nucleophilic Cys, then five residues, then an invariant Arg that binds the substrate phosphate.
-  [CDD PFA-DSP family: "C x x x x x R" active site, 7 residue positions — https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=350351]
+  [CDD PFA-DSP family; not in our copy: C x x x x x R; active site, 7 residue positions — https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=350351]
 - **Inline finding: OCA6 has NO intact CX5R motif.** Region around the predicted catalytic Cys is
   `...HYP C(110) YMH C(114) TNGELI I(120) I(121) S...`. Taking Cys114 as the nucleophile, positions 115–120 are
   `T-N-G-E-L-I`; the P-loop +6 position (where the invariant catalytic Arg must sit) is **Ile120, not Arg**.
@@ -44,8 +44,7 @@ NASEKVARVS SVSNSLPKLK FHSM                               (201-224)
   the 2026 fungal pseudophosphatome analysis reports that the Oca family is a CC1/DUSP-type
   fungal pseudophosphatase group, and specifically that Oca1, Oca2 and Oca6 have substitutions
   in the core catalytic motif.
-  [PMID:42222812 "CC1-Oca family showed that the Oca1, Oca2 and Oca6 contain residue substitution
-  at the core catalytic motif"]
+  [source: PMID:42222812 "CC1-Oca family showed that the Oca1, Oca2 and Oca6 contain residue substitution at the core catalytic motif"]
 - CAVEAT: active-site substitutions do not prove inactivity in every PFA-DSP-family enzyme.
   PMID:42222812 notes that fungal pseudophosphatase active-site mutations can produce
   "loss of activity, retained activity, or lineage-specific functional divergence". The
@@ -59,29 +58,22 @@ NASEKVARVS SVSNSLPKLK FHSM                               (201-224)
 ## What is KNOWN about OCA6 specifically (with attribution)
 
 1. **Subcellular location = cytoplasm.** Genome-wide GFP-fusion localization.
-   [PMID:14562095 — "Global analysis of protein localization in budding yeast"; abstract-only cache].
+   "Global analysis of protein localization in budding yeast" (PMID:14562095) (abstract-only cache).
    GOA carries this as HDA (cytoplasm) plus a UniProt IEA (SubCell) duplicate.
 2. **Deletion reduces Brome mosaic virus (BMV) RNA replication in yeast.** OCA6 is one of ~100 host genes from a
    genome-wide single-gene-deletion screen whose loss altered BMV replication.
-   [PMID:14671320 — "Systematic, genome-wide identification of host genes affecting replication of a
-   positive-strand RNA virus"; abstract-only]. This is a low-specificity, high-throughput hit; the abstract does
+   "Systematic, genome-wide identification of host genes affecting replication of a positive-strand RNA virus" (PMID:14671320) (abstract-only). This is a low-specificity, high-throughput hit; the abstract does
    NOT describe an OCA6-specific mechanism ("nearly 100 genes whose absence inhibited or stimulated BMV RNA
    replication"). UniProt promotes this to `-!- FUNCTION: Required for replication of Brome mosaic virus (BMV)`
    with ECO:0000269, but it is a screen-level phenotype, not a demonstrated biochemical role.
 3. **OCA6 is a member of the fungal OCA family of PFA-DSP-related atypical DSPs.**
-   [PMID:21409566 — "novel PFA-DSP-related proteins in fungi (Oca1, Oca2, Oca4 and Oca6 in Saccharomyces
-   cerevisiae)"; "The closest yeast homolog for these proteins was the PFA-DSP from S. cerevisiae
-   ScPFA-DSP1/Siw14/Oca3."].
+   [source: PMID:21409566 "novel PFA-DSP-related proteins in fungi (Oca1, Oca2, Oca4 and Oca6 in Saccharomyces cerevisiae)"] [source: PMID:21409566 "The closest yeast homolog for these proteins was the PFA-DSP from S. cerevisiae ScPFA-DSP1/Siw14/Oca3."].
 4. **OCA6 participates in caffeine/rapamycin stress responses, genetically linked to the OCA family.**
-   [PMID:21409566 — "Oca1, Oca2, Siw14/Oca3, Oca4, and Oca6 were involved in the yeast response to caffeine and
-   rapamycin stresses"; "overexpression of Siw14/Oca3 suppressed the caffeine sensitivity of oca1, oca2, oca4,
-   and oca6 deleted strains, indicating a genetic linkage and suggesting a functional relationship for these
-   proteins."]. So OCA6-null caffeine sensitivity is rescued by the *active* paralog Siw14 — consistent with OCA6
+   [source: PMID:21409566 "Oca1, Oca2, Siw14/Oca3, Oca4, and Oca6 were involved in the yeast response to caffeine and rapamycin stresses"] [source: PMID:21409566 "overexpression of Siw14/Oca3 suppressed the caffeine sensitivity of oca1, oca2, oca4, and oca6 deleted strains, indicating a genetic linkage and suggesting a functional relationship for these proteins."]. So OCA6-null caffeine sensitivity is rescued by the *active* paralog Siw14 — consistent with OCA6
    working in a shared pathway rather than providing unique catalysis.
 5. **SGD phenotype survey (large-scale):** oca6Δ shows decreased oxidative-stress resistance, decreased chemical
    resistance, abnormal chemical-compound accumulation, decreased competitive fitness, vacuolar morphology
-   abnormalities. [SGD locus S000002474, https://www.yeastgenome.org/locus/S000002474 — SGD summarizes
-   "biological role is unknown"; molecular function ND].
+   abnormalities. [SGD locus S000002474, https://www.yeastgenome.org/locus/S000002474 — SGD summarizes; not in our copy: biological role is unknown; molecular function ND].
 6. **OCA "complex".** Transcriptional profiles of oca1/oca2/oca3(SIW14)/oca5/oca6 deletion strains are highly
    similar and there is evidence for physical interactions among OCA proteins — hence the "OCA complex" framing.
    [web summary of high-throughput yeast complex/chemical-stress mapping; PMID:22282571 (Hillenmeyer et al. /
@@ -168,4 +160,4 @@ The review therefore does not depend on an automated deep-research file.
 
 - existing_annotations[5], GO:0008150 biological_process (ND, GO_REF:0000015), ACCEPT: the ND may be stale. These notes cite PMID:21409566, a study of the yeast OCA family that reports oca6 deletion strains are caffeine-sensitive and that Oca6 is "involved in the yeast response to caffeine and rapamycin stresses", and PMID:14671320, a genome-wide deletion screen in which loss of OCA6 changes Brome mosaic virus RNA replication. Both are phenotypes for this gene product in S. cerevisiae tied to a process, so a curator should decide whether either supports a BP annotation (for example a caffeine-response term from PMID:21409566). The review action was left unchanged.
 
-- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). PMID:14671320 is an unfollowed genome-wide screen hit; PMID:21409566 gives only drug-sensitivity phenotypes [PMID:21409566 "overexpression of Siw14/Oca3 suppressed the caffeine sensitivity of oca1, oca2, oca4, and oca6 deleted strains"], which identify no process OCA6 takes part in. SGD set its BP ND on 2013-08-07, after this 2011 paper, and OCA2 and OCA4 (same paper, same phenotype) also carry only a BP ND in SGD (checked via the SGD go_details API), so the curators declined to annotate it; no later OCA6-specific study was found.
+- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). PMID:14671320 is an unfollowed genome-wide screen hit; PMID:21409566 gives only drug-sensitivity phenotypes [source: PMID:21409566 "overexpression of Siw14/Oca3 suppressed the caffeine sensitivity of oca1, oca2, oca4, and oca6 deleted strains"], which identify no process OCA6 takes part in. SGD set its BP ND on 2013-08-07, after this 2011 paper, and OCA2 and OCA4 (same paper, same phenotype) also carry only a BP ND in SGD (checked via the SGD go_details API), so the curators declined to annotate it; no later OCA6-specific study was found.
