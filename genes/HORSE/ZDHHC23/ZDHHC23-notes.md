@@ -24,7 +24,7 @@ ProtNLM2 output was not opened or used for this re-review.
 - At 448 aa, A0A9L0T4E4 is longer than human Q8IYP9 (409) and rat Q76IC6 (429).
   - It starts at the Met equivalent to human M7. The first 6 residues of human (MTQKGS) are not conserved in rodents either.
   - It keeps the whole DHHC cysteine-rich domain (Pfam 251-380, DHHC 280-283, active-site **C283** = human C289) and all predicted TM segments up to the conserved LCGLIVDT anchor (residue 399).
-  - After the anchor, an alternative last exon (exon 5 donor chr19:46759456 spliced to chr19:46755009-46755651) encodes a 49-residue tail (AGADCSPGASAAGPRLHGEWRQICQSLWLFRGGLVTYDWSSLPDCTFHF). That tail **lacks the C-terminal -EDIV PDZ-binding motif**, which is conserved in rat, mouse and three other horse models. In rat the -EDIV motif is the mapped NOS1-interaction region [PMID:15105416 "a PDZ-binding motif (-EDIV) at its C-terminal tail"].
+  - After the anchor, an alternative last exon (exon 5 donor chr19:46759456 spliced to chr19:46755009-46755651) encodes a 49-residue tail (AGADCSPGASAAGPRLHGEWRQICQSLWLFRGGLVTYDWSSLPDCTFHF). That tail **lacks the C-terminal -EDIV PDZ-binding motif**, which is conserved in rat, mouse and three other horse models. In rat the -EDIV motif is the mapped NOS1-interaction region [source: PMID:15105416 "a PDZ-binding motif (-EDIV) at its C-terminal tail"].
   - The reviewed human canonical (tail GLLG) also lacks -EDIV, so the tail varies even among reviewed orthologs.
 - Conclusion: A0A9L0T4E4 is an alternative-3'-exon gene model of horse ZDHHC23 with an intact catalytic and membrane core. S-palmitoyltransferase activity transfers. The NOS1 PDZ interaction does **not** transfer and was not proposed.
 

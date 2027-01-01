@@ -15,19 +15,19 @@ FEBA fitness fetch also failed (no data source reachable).
 ### What is experimentally established in E. coli
 - MF: thioredoxin-dependent hydroperoxide reduction (H2O2, cumene-OOH, t-BuOOH,
   linoleic acid-OOH); TrxA/TrxC preferred; GSH supports H2O2 reduction less well
-  [PMID:20621065 "Figure 2 shows that BtuE uses preferentially thioredoxins A or C as reducing agents irrespective of the peroxide substrate."]
+  [source: PMID:20621065 "Figure 2 shows that BtuE uses preferentially thioredoxins A or C as reducing agents irrespective of the peroxide substrate."]
 - Induction by tellurite, menadione, H2O2 and in stationary phase [PMID:20621065].
-  Also upregulated in a sodAB mutant [PMID:41883781 "upregulated the catalase KatE and the organic peroxidases Tpx and BtuE"].
+  Also upregulated in a sodAB mutant [source: PMID:41883781 "upregulated the catalase KatE and the organic peroxidases Tpx and BtuE"].
 - In vivo antioxidant role: deletion raises ROS/carbonyls/lipid peroxides, Hpx- ΔbtuE
-  impaired aerobically, complementation restores [PMID:21264338 "Genetic complementation of E. coli ΔbtuE restored toxicant resistance to levels exhibited by the wild type strain."]
-- NOT B12 transport: nonpolar in-frame deletions [PMID:2671656 "Thus, despite its genetic location in the transport operon, the btuE product plays no essential role in vitamin B12 transport."]
+  impaired aerobically, complementation restores [source: PMID:21264338 "Genetic complementation of E. coli ΔbtuE restored toxicant resistance to levels exhibited by the wild type strain."]
+- NOT B12 transport: nonpolar in-frame deletions [source: PMID:2671656 "Thus, despite its genetic location in the transport operon, the btuE product plays no essential role in vitamin B12 transport."]
 
 ### Inferred only (do not over-transfer)
 - Peroxidatic Cys37 (HAMAP ACT_SITE, GPX signature); no mutagenesis, no kinetic constants.
   Resolving cysteine unknown (Cys65, Cys84 candidates).
 - Lipid hydroperoxides as physiological substrate: suggested, not proven.
 - Location: periplasm claimed from 1986 maxicell osmotic shock (partial release) but no
-  signal peptide [PMID:3528129 "lacks an obvious signal sequence"]; left UNDECIDED.
+  signal peptide [source: PMID:3528129 "lacks an obvious signal sequence"]; left UNDECIDED.
 
 ### Decisions
 - GO:0140824 ACCEPT (core). GO:0008379 (obsolete per QuickGO; redundant with GO:0140824)

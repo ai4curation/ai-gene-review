@@ -1,0 +1,46 @@
+# AKT3 manual research
+
+This record documents manual primary-source research on 2026-12-29. Native Falcon research failed authentication; the Perplexity fallback failed for insufficient quota. No provider-generated research file was authored or claimed.
+
+## Mechanism and evidence boundaries
+
+The cloned canonical human protein requires regulatory Thr305 and Ser472 phosphorylation for full activity [PMID:10092583]. Comparative AKT kinetics directly include AKT3 and support ATP-before-peptide substrate binding [PMID:16540465]. The alternative C-terminal product is preserved; canonical activation-site statements are not assumed to apply unchanged to both products.
+
+Human HUVEC perturbations support AKT3-dependent mitochondrial gene expression and organization [PMID:18524868]. The paper explicitly leaves direct AKT3–PGC-1α interaction unresolved. Mouse Akt3 depletion affects the PERK–eIF2α pathway, but direct PERK kinase assays use AKT1/AKT2 [PMID:21954288]. Neither study establishes the corresponding direct AKT3 substrate claim.
+
+The human EPC rescue study measures Transwell migration separately from Matrigel tube formation [PMID:25323119]. These do not directly measure migration during a sprouting event. Its MTT viability rescue does not uniquely establish increased division, a distinction especially relevant to a kinase affecting metabolism. The two existing proliferation assertions remain UNDECIDED without rejecting their native curator provenance.
+
+The correction PMID:32459543 concerns duplicated Figure 3B image panels in PMID:28254819. The primary correction says the online article was corrected; it is not a retraction. Its limited scope is not generalized to invalidate independent results. The human AKT3-specific assays in the original paper remain inaccessible. The abstract does explicitly report mouse Akt3-siRNA suppression of postischemic arteriogenesis.
+
+## Primary-source navigation
+
+- **PMID:18524868**: Human HUVEC AKT3/Akt1 RNAi comparison; mitochondrial outcomes and PGC-1α localization. No demonstrated direct AKT3–PGC-1α interaction. Access: native full text. Locator: Methods: cell culture/transfection; Results Figures3–5; Discussion. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC2518259/
+- **PMID:25323119**: AKT3 without targeted3′UTR rescues senescence/MTT viability/Transwell migration/Matrigel tube formation; no dedicated sprouting migration assay. Access: verified publisher full text; native abstract-only. Locator: Methods Migration assay and Tube formation assay; Results Re-introduction of AKT3 rescues the effects of miR-22; Figure4B–E. Source: https://karger.com/cpb/article/34/5/1547/73158/MicroRNA-22-Induces-Endothelial-Progenitor-Cell
+- **PMID:28254819**: Mouse Akt3-siRNA arteriogenesis explicitly in abstract; human AKT3-specific assay details remain an access limit. Access: native abstract only; fulltext/epub/PDF attempts failed. Source: https://www.ahajournals.org/doi/10.1161/ATVBAHA.116.308905
+- **PMID:32459543**: Authors attribute assembly error to mismatched ligated/contralateral limb images; corrected online. No retraction or blanket invalidity claim. Access: verified indexed primary correction body; native metadata only. Locator: Correction paragraph concerning Figure3B. Source: https://www.ahajournals.org/doi/full/10.1161/ATV.0000000000000110
+- **GO_REF:0000052 / Human Protein Atlas**: Independent ROOT/QA inspection of the current page found plasma membrane and cytosol supported, Golgi approved, and primary cilium/basal body uncertain. Nucleoplasm is absent from the current aggregate summary but present in HPA026441 assay tables and the version24 summary; the native IDA assertion is retained on that positive evidence. No NEW locations proposed. Access: primary page verified online. Locator: HUMAN PROTEIN ATLAS INFORMATION / Main location. Source: https://www.proteinatlas.org/ENSG00000117020-AKT3/subcellular
+- **Reactome:R-HSA-9975697**: AKT3-specific memberR-HSA-3009367 links the common catalyst set to native cytosolic reactions165162/165182/377186. Access: online entity membership and path locations verified; native title cached. Locator: Members; Locations in the PathwayBrowser. Source: https://reactome.org/content/detail/R-HSA-9975697
+- **Reactome:R-HSA-3009367**: Explicit human phosphorylated AKT3 cytosol entity; positive compartment evidence rather than reaction-chemistry inference. Access: online entity compartment verified; exact title native cached. Locator: Species; Compartment. Source: https://reactome.org/content/detail/R-HSA-3009367
+- **PMID:21954288**: Mouse Akt3-siRNA experiment distinguished from Akt1/2 direct kinase assays. Access: native full text. Locator: Results Inactivation of Akt leads to induction of eIF2αP / Figure2A; Akt inactivates PERK by phosphorylation at threonine799 / Figure3. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3752779/
+- **PMID:22500628**: Pan-phospho-AKT staining is not AKT3-specific; avoid new neurodevelopmental process terms based only on pathology. Access: native full text. Locator: Results affected-brain variant; fetal cortex RNA-seq; mouse phospho-Akt immunostaining. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3460551/
+- **QuickGO donor tracing**: Mouse Q9WUA6 GO0045766 IMP PMID28254819; GO1905653 IMP PMID28254819; GO1903898 IDA PMID21954288 (also ARBA). No API payload retained. Access: live exact-term query, compact findings only. Source: https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB:Q9WUA6&goId=GO:0045766,GO:1903898,GO:1905653&goUsage=exact&limit=100
+- **PTHR24351 PAINT**: PTN000683254 GO0035556; PTN001219338 GO0008286/GO0043066/GO0043536. GO0043536 includes targetQ9Y243 among legitimate experimental seeds. No unsupported whole-tree/MSA claims. Access: materialized base02454245. Source: file:interpro/panther/PTHR24351/PTHR24351-paint.tsv
+- **PMID:12176997**: Results: Akt Associated with Cdc37 and Hsp90, rendered line202. All-three-isoform association is explicitly data not shown; canonical cache remains abstract-only. Source: https://www.sciencedirect.com/science/article/pii/S0021925819723552
+- **PMID:17544405**: Methods2.1/2.3; Discussion; Figure6 caption. Text and caption read; Figure6 image not independently examined; canonical cache remains abstract-only. Source: https://febs.onlinelibrary.wiley.com/doi/10.1016/j.febslet.2007.05.033
+- **PMID:20059950**: Author manuscript p6/PDF index6, lines111-115; following page lines124-125. Binding includes AKT3, while later mechanistic work explicitly centers AKT2; canonical cache remains abstract-only. Source: https://eprints.lib.hokudai.ac.jp/repo/huscap/all/54768/Dev%20Cell_17(6)_800-810.pdf
+
+## Source versions and provenance
+
+The native refresh expanded PMID:19713527 to full text, with all prior canonical quotations preserved; these bytes also match the newly merged AKT2 review's source. The expanded PMID:25036637 changed two existing BAG1/DNAJA2 quotation wordings. Its stable canonical version was restored after preserving the generated expansion in shared Git. AKT3's corresponding pair-level interaction claims remain UNDECIDED and quote neither version as proof of the specific edges.
+
+The newly fetched Reactome R-HSA-377186 record explicitly names AKT3 phosphorylation of PRAS40, unlike its earlier AKT1-focused summary. That new observation is dated 2026-12-29. The stable shared canonical version is retained in this PR to avoid changing other genes' citation titles and source-version premises. Its expansion is preserved with the publication expansion in a small shared Git evidence tree; neither is a separate checkout or environment. The review uses independent AKT3 kinetics for the catalytic class and a separately fetched AKT3-specific Reactome entity for positive cytosol evidence.
+
+Retained evidence commit: `f94cef21939ae0cf5289b0ab6bacc824cd38448d`; ref: `refs/retained/akt3-generated-sources-20261229`. The two generated blobs total 128,832 bytes. Five other native refreshes changed metadata/formatting only and were restored to exact base bytes after audit.
+
+The pinned PTHR24351 PAINT data support the cited ancestral assertions. No new whole-tree or alignment analysis is claimed. The base GO-CAM index has no Q9Y243 match; this index-only absence is not evidence of a pathway gap.
+
+### Independent source-version check
+
+The current HPA aggregate summary independently inspected by ROOT and QA on 2026-12-29 describes plasma membrane and cytosol as supported. Its antibody-specific tables also identify nucleoplasm for HPA026441 in A-431, U-251MG, RPTEC/TERT1 and KOLF2.1J. The version24 summary lists nucleoplasm as approved. Thus an omitted aggregate location is not absence from the underlying assays. These positive records support the native nucleoplasm IDA annotation; no new adjudication of raw microscopy is claimed. Primary versioned source: https://v24.proteinatlas.org/ENSG00000117020-AKT3/subcellular.
+
+The already merged AKT2 source versions for PMID:20059950 and PMID:21954288 were adopted from commit `251cdb07702aaf7bab2fe37f33fc5e4e14adab64` before final validation. Earlier canonical versions remain recoverable in base history. This supersedes the initial cosmetic-restoration decision for PMID:20059950 without discarding either version.

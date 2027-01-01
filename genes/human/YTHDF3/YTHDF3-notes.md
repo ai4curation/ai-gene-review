@@ -24,19 +24,19 @@ GOA carries **both sides of this dispute**, and it is worth stating plainly.
 
 **For translation promotion** (2017, two papers published back-to-back in Cell Research):
 
-> [PMID:28106072 "Here, we report that YTHDF3 promotes protein synthesis in synergy with YTHDF1, and affects methylated mRNA decay mediated through YTHDF2."]
-> [PMID:28106076 "In this study, we show that YTHDF3 promotes translation, thus playing an important role in the initial stages of translation."]
-> [PMID:28106076 "We found that YTHDF3 interacts with the ribosomal proteins"]
+> [source: PMID:28106072 "Here, we report that YTHDF3 promotes protein synthesis in synergy with YTHDF1, and affects methylated mRNA decay mediated through YTHDF2."]
+> [source: PMID:28106076 "In this study, we show that YTHDF3 promotes translation, thus playing an important role in the initial stages of translation."]
+> [source: PMID:28106076 "We found that YTHDF3 interacts with the ribosomal proteins"]
 
 These underlie `GO:0045727 positive regulation of translation` (IMP), `GO:0045948 positive
 regulation of translational initiation` (IDA) and `GO:0043022 ribosome binding` (IDA).
 
 **Against** (2020, Zaccara & Jaffrey, Cell — the "unified model"):
 
-> [PMID:32492408 "In contrast to the prevailing model, we show that DF proteins bind the same m6A-modified mRNAs rather than different mRNAs."]
-> [PMID:32492408 "Furthermore, we find that DF proteins do not induce translation in HeLa cells."]
-> [PMID:32492408 "Instead, the DF paralogs act redundantly to mediate mRNA degradation and cellular differentiation."]
-> [PMID:32492408 "The ability of DF proteins to regulate stability and differentiation becomes evident only when all three DF paralogs are depleted simultaneously."]
+> [source: PMID:32492408 "In contrast to the prevailing model, we show that DF proteins bind the same m6A-modified mRNAs rather than different mRNAs."]
+> [source: PMID:32492408 "Furthermore, we find that DF proteins do not induce translation in HeLa cells."]
+> [source: PMID:32492408 "Instead, the DF paralogs act redundantly to mediate mRNA degradation and cellular differentiation."]
+> [source: PMID:32492408 "The ability of DF proteins to regulate stability and differentiation becomes evident only when all three DF paralogs are depleted simultaneously."]
 
 That paper is the source of the GOA row `NOT|involved_in GO:0045948` (IDA) — a *negative*
 assertion of the same term that PMID:28106076 asserts positively.
@@ -55,9 +55,9 @@ activity core even though YTHDF3 knockdown alone is often mild.
 
 ## 3. Condensate biology
 
-> [PMID:31292544 "The resulting mRNA-YTHDF complexes then partition into different endogenous phase-separated compartments, such as P-bodies, stress granules or neuronal RNA granules."]
-> [PMID:32451507 "Here, we show that m6A-modified mRNAs are enriched in SGs, and that m6A-binding YTHDF proteins are critical for SG formation."]
-> [PMID:32451507 "Depletion of YTHDF1/3 inhibits SG formation and recruitment of mRNAs to SGs."]
+> [source: PMID:31292544 "The resulting mRNA-YTHDF complexes then partition into different endogenous phase-separated compartments, such as P-bodies, stress granules or neuronal RNA granules."]
+> [source: PMID:32451507 "Here, we show that m6A-modified mRNAs are enriched in SGs, and that m6A-binding YTHDF proteins are critical for SG formation."]
+> [source: PMID:32451507 "Depletion of YTHDF1/3 inhibits SG formation and recruitment of mRNAs to SGs."]
 
 Real and mechanistically coherent (multivalent m6A scaffolds + low-complexity domains), but
 downstream of the reader activity and stress-conditional, hence non-core. GOA's
@@ -66,8 +66,8 @@ the specific granule-assembly terms (`GO:0034063`, `GO:0033962`) are the right l
 
 ## 4. The m1A-reader claim — a second instance of the same methodological pattern
 
-> [PMID:32194978 "among them, YTH domain-containing protein 3 (YTHDF3), could bind directly to m1A-carrying RNA"]
-> [PMID:32194978 "YTHDF3 could promote IGF1R mRNA degradation and thus inhibit IGF1R protein expression along with its downstream matrix metallopeptidase 9 signaling pathway, consequently decreasing migration and invasion of trophoblast."]
+> [source: PMID:32194978 "among them, YTH domain-containing protein 3 (YTHDF3), could bind directly to m1A-carrying RNA"]
+> [source: PMID:32194978 "YTHDF3 could promote IGF1R mRNA degradation and thus inhibit IGF1R protein expression along with its downstream matrix metallopeptidase 9 signaling pathway, consequently decreasing migration and invasion of trophoblast."]
 
 This supports `GO:0003723 RNA binding` (IDA), `GO:0043488` (IMP) and
 `GO:1901163 regulation of trophoblast cell migration` (IMP).
@@ -75,7 +75,7 @@ This supports `GO:0003723 RNA binding` (IDA), `GO:0043488` (IMP) and
 Caveat worth recording: the premise that mRNA carries abundant m1A had already been substantially
 deflated the year before —
 
-> [PMID:31719534 "These results demonstrate that high-stoichiometry m1A sites are exceedingly rare in mRNAs and that previous mappings of m1A to 5'UTRs were the result of antibody cross-reactivity to the 5' cap."]
+> [source: PMID:31719534 "These results demonstrate that high-stoichiometry m1A sites are exceedingly rare in mRNAs and that previous mappings of m1A to 5'UTRs were the result of antibody cross-reactivity to the 5' cap."]
 
 The m1A-seq used in PMID:32194978 is the technique that paper challenges. The binding and
 degradation experiments themselves are not overturned by this, and none of the annotations is
@@ -88,13 +88,13 @@ m1A-seq for mRNA m1A, and pyridine-borane sequencing for RNA f5C in PMID:4121918
 
 The 2025 EMBO J paper proposes:
 
-> [PMID:40715766 "Compared with ALKBH1, YTHDF3 preferentially recognizes and binds to 6mA-modified DNA with different conformations."]
-> [PMID:40715766 "Here, we found that YTHDF3 increases the 6mA demethylase activity of ALKBH1 in genomic DNA with different conformations, including dsDNA."]
-> [PMID:40715766 "In summary, YTHDF3 is a novel genomic DNA reader and guides ALKBH1 to remove 6mA in human genomic DNA."]
+> [source: PMID:40715766 "Compared with ALKBH1, YTHDF3 preferentially recognizes and binds to 6mA-modified DNA with different conformations."]
+> [source: PMID:40715766 "Here, we found that YTHDF3 increases the 6mA demethylase activity of ALKBH1 in genomic DNA with different conformations, including dsDNA."]
+> [source: PMID:40715766 "In summary, YTHDF3 is a novel genomic DNA reader and guides ALKBH1 to remove 6mA in human genomic DNA."]
 
 Its own abstract concedes the problem it is trying to solve:
 
-> [PMID:40715766 "Therefore, the demethylase activity of ALKBH1 toward 6mA in genomic DNA, especially dsDNA, remains largely debated."]
+> [source: PMID:40715766 "Therefore, the demethylase activity of ALKBH1 toward 6mA in genomic DNA, especially dsDNA, remains largely debated."]
 
 **Explicitly recorded finding: this claim has not entered GOA.** A live QuickGO query for
 `UniProtKB:Q7Z739` (2026) returns 17 distinct GO terms — P-body, RNA binding, mRNA binding,

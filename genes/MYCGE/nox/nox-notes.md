@@ -40,7 +40,7 @@ GlpO (Hames 2009); I did not cache or cite that paper.
   - Nox vs PdhD: 28-29% identity over ~80-87% (Karr: 25%/61%). Nox has no CXXXXC
     redox disulfide; PdhD has Cys40-Cys45 (CLNVGC) and a C-terminal His437. The two
     are different PNDR classes with different redox centres.
-- M. bovis NOX [PMID:28246386 "The enzymatic activity of recombinant NOX (rNOX) was confirmed based on its capacity to oxidize NADH to NAD+ and reduce O2 to H2O2."]
+- M. bovis NOX [source: PMID:28246386 "The enzymatic activity of recombinant NOX (rNOX) was confirmed based on its capacity to oxidize NADH to NAD+ and reduce O2 to H2O2."]
   So the closest assayed mollicute homolog forms H2O2, whereas UniProt's FUNCTION
   (from Lactococcus NoxE) says water. The product of the M. genitalium enzyme is not
   established; GO:0050664 (oxidoreductase activity, acting on NAD(P)H, oxygen as
@@ -51,12 +51,12 @@ GlpO (Hames 2009); I did not cache or cite that paper.
   M. genitalium, and moonlighting surface functions are not transferred.
 - Genome context: nox (MG275) is at the end of the lplA-pdhD-pdhC-pdhB-pdhA-nox
   block; in M. capricolum naox is likewise adjacent to lplA and the PDH genes
-  [PMID:8844861 "The deduced gene organization is naox (encoding NADH oxidase)-lplA (encoding lipoate-protein ligase)-odpA"].
+  [source: PMID:8844861 "The deduced gene organization is naox (encoding NADH oxidase)-lplA (encoding lipoate-protein ligase)-odpA"].
   Conserved linkage to PDH genes is real. A plausible physiological reading is that
   Nox reoxidises the NADH produced by glycolysis and PDH in a cell with no respiratory
   chain (mollicutes have no cytochromes, PMID:9439886). That would be functional
   coupling through the NADH pool and does not imply that Nox performs the E3 reaction.
-- Essentiality: [UniProt DISRUPTION PHENOTYPE "Probably essential, it was not disrupted in a global transposon mutagenesis study." ECO:0000269 PubMed:16407165].
+- Essentiality: [source: file:MYCGE/nox/nox-uniprot.txt "Probably essential, it was not disrupted in a global transposon mutagenesis study."] (UniProt DISRUPTION PHENOTYPE) (ECO:0000269 PubMed:16407165).
   Absence of insertions in a saturating screen suggests, but does not prove, that the
   gene is needed (a negative result). It is a necessity statement, not function.
 

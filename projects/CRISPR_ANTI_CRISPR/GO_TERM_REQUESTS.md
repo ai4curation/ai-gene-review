@@ -154,14 +154,22 @@ determination). The remaining open items are not ontology gaps and stay where th
   adaptation, and Cas3 sequestration has no class 2 counterpart because recognition and destruction share a
   protein there. Both are predictions the modules make deliberately.
 - **Curation follow-ups in this repository** (not knowledge gaps, per `CLAUDE.md`):
-  - `genes/9CAUD/DMS3-30` and `genes/9CAUD/JBD30_035` should carry the reconciled inhibitor definition, and
-    JBD30_035's draft needs its missing parent.
+  - ~~`genes/9CAUD/DMS3-30` and `genes/9CAUD/JBD30_035` should carry the reconciled inhibitor definition, and
+    JBD30_035's draft needs its missing parent.~~ **Done 2026-12-30**: both reviews carry the reconciled
+    definition verbatim and `GO:0140678` as the parent, each recording in its `justification` which side of
+    the conflict it drafted and why the dropped scope needs no term.
   - `genes/BPZF4/AcrF8`'s bundled draft should become the two annotations, if GO accepts the split.
-  - `genes/ECOLI/ygbT` should carry `GO:0008907` as a `NEW` row while the refinement request is open —
-    **alongside** its existing nuclease rows, not instead of them. GOA has no `GO:0008907` row for Q46896,
-    so this is a proposed annotation and inherits the `CLAUDE.md` discipline for one; the review's own
-    `GO:0008821`/`GO:0017108` adjudication and its active-site-mutant experiment set the terms on which the
-    rows would later be consolidated.
+  - ~~`genes/ECOLI/ygbT` should carry `GO:0008907` as a `NEW` row while the refinement request is open —
+    **alongside** its existing nuclease rows, not instead of them.~~ **Done 2026-12-30**: added as a `NEW`
+    IDA row on PMID:25707795 beside the nuclease rows, which were not touched, with the participation and
+    comparator checks stated in `reason`; the draft gained `GO:0008907` as its `proposed_parent`, and the
+    review's `core_functions.molecular_function` moved from `GO:0004520` to `GO:0008907`, since the core
+    function as written is strand transfer and `GO:0004520` was held there only as the partial statement the
+    mistaken parentage argument forced. The review's own `GO:0008821`/`GO:0017108` adjudication and its
+    active-site-mutant experiment still set the terms on which the rows would later be consolidated, and
+    nothing here pre-empts that. **Left open:** the Cas1 annoton in
+    `modules/crispr_cas_adaptive_immunity.yaml` still types the activity as `GO:0004520`, which is a
+    module-slice change.
   - The recognition/endonuclease pair's modifier should be made consistent across `genes/STRP1/cas9`,
     `genes/NEIM8/cas9`, both `cas12a` and both `cas13a` reviews once GO settles the label.
   - This page is not yet linked from `projects/CRISPR_ANTI_CRISPR.md` or `projects/ANTI_CRISPR.md`; both are

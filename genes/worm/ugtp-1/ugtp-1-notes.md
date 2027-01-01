@@ -16,7 +16,7 @@
 - Alliance orthology (WB:WBGene00022721): best-score orthologs are SLC35A1 (human, mouse, rat,
   frog, zebrafish), i.e. the CMP-sialic acid transporter.
 - PMID:34015330 (Ury et al. 2021): human SLC35A1 also transports CDP-ribitol into the Golgi
-  ["We discovered that CDP-ribitol transport relies on the CMP-sialic acid transporter SLC35A1"].
+  [source: PMID:34015330 "We discovered that CDP-ribitol transport relies on the CMP-sialic acid transporter SLC35A1"].
   So the SLC35A1 clade is not restricted to CMP-sialic acid.
 - Bioinformatics (ugtp-1-bioinformatics/RESULTS.md): no UniProtKB C. elegans entry has NANS,
   CMAS or sialyltransferase EC numbers; human and fly controls do. The worm therefore apparently

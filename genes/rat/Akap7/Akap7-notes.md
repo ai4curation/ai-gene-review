@@ -7,7 +7,7 @@
   literature synthesis myself in `Akap7-deep-research-manual.md`.
 - Read PMID:21177871 in full (FMP-API-1 disruptors). It uses AKAP18delta-RIIalpha
   binding as its assay and treats AKAP18delta as the PKA anchor beside PLN
-  [PMID:21177871 "FMP-API-1 displaces PKA from AKAP18δ (Fig. 2), which tethers PKA to PLN (22)"].
+  [source: PMID:21177871 "FMP-API-1 displaces PKA from AKAP18δ (Fig. 2), which tethers PKA to PLN (22)"].
   No GOA row cites it. It supports the PKA-RII binding rows.
 - Isoform scope matters here. Q6JP77 holds only delta and gamma. Several RGD ISO
   rows name human Q9P0M2 (gamma) in With/From, but the human experimental
@@ -27,7 +27,7 @@
 - Protein binding (IPI, PLN): removed under the protein-binding policy. The PLN
   interaction is captured by MODIFYing the "protein domain specific binding" IPI row
   to signaling adaptor activity (GO:0035591). AKAP18delta bridges PKA-RII and PLN
-  [PMID:17901878 "We show that AKAP18delta acts as a scaffold that coordinates PKA phosphorylation of PLN and the adrenergic effect on Ca(2+) re-uptake."].
+  [source: PMID:17901878 "We show that AKAP18delta acts as a scaffold that coordinates PKA phosphorylation of PLN and the adrenergic effect on Ca(2+) re-uptake."].
 - OAK check: GO:0034237 is_a GO:0051018 is_a GO:0005515. GO:0019901 protein
   kinase binding is NOT an ancestor of GO:0051018, so MODIFYing GO:0019901 to
   GO:0034237 is a lateral correction. The mouse source showed binding to the RI regulatory subunit,

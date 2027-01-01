@@ -14,8 +14,8 @@ kinase of the DCK/DGK (deoxyribonucleoside kinase) family. It phosphorylates the
 pyrimidine deoxyribonucleosides **thymidine, deoxycytidine and deoxyuridine** to their
 respective dNMPs (dTMP, dCMP, dUMP) using ATP, within the mitochondrial matrix.
 
-- [PMID:9079672 "Human thymidine kinase 2 (TK2) is a deoxyribonucleoside kinase that phosphorylates thymidine, deoxycytidine, and deoxyuridine."]
-- UniProt FUNCTION [file:human/TK2/TK2-uniprot.txt "Phosphorylates thymidine, deoxycytidine, and deoxyuridine in the mitochondrial matrix"]
+- [source: PMID:9079672 "Human thymidine kinase 2 (TK2) is a deoxyribonucleoside kinase that phosphorylates thymidine, deoxycytidine, and deoxyuridine."]
+- UniProt FUNCTION [source: file:human/TK2/TK2-uniprot.txt "Phosphorylates thymidine, deoxycytidine, and deoxyuridine in the mitochondrial matrix"]
 - Kinetics: KM 16 uM thymidine, 36 uM 2'-deoxycytidine (UniProt / PMID:9989599).
 
 TK2 is the **pyrimidine arm of the mitochondrial deoxyribonucleoside salvage pathway**.
@@ -26,10 +26,10 @@ absent from mitochondria. In non-replicating/quiescent cells, where cytosolic dN
 synthesis is down-regulated, mtDNA synthesis depends solely on the mitochondrial salvage
 kinases TK2 and DGUOK (dGK).
 
-- [PMID:11687801 "In non-replicating cells, where cytosolic dNTP synthesis is down-regulated, mtDNA synthesis depends solely on the mitochondrial salvage pathway enzymes, the deoxyribonucleosides kinases."]
-- [PMID:11687801 "Two of the four human deoxyribonucleoside kinases, deoxyguanosine kinase (dGK) and thymidine kinase-2 (TK2), are expressed in mitochondria."]
-- [PMID:11687801 "TK2 phosphorylates deoxythymidine, deoxycytidine and deoxyuridine."]
-- UniProt [file:human/TK2/TK2-uniprot.txt "mtDNA synthesis depends solely on TK2 and DGUOK"]
+- [source: PMID:11687801 "In non-replicating cells, where cytosolic dNTP synthesis is down-regulated, mtDNA synthesis depends solely on the mitochondrial salvage pathway enzymes, the deoxyribonucleosides kinases."]
+- [source: PMID:11687801 "Two of the four human deoxyribonucleoside kinases, deoxyguanosine kinase (dGK) and thymidine kinase-2 (TK2), are expressed in mitochondria."]
+- [source: PMID:11687801 "TK2 phosphorylates deoxythymidine, deoxycytidine and deoxyuridine."]
+- UniProt [source: file:human/TK2/TK2-uniprot.txt "mtDNA synthesis depends solely on TK2 and DGUOK"]
 
 DGUOK (deoxyguanosine kinase) handles the **purine** arm (deoxyguanosine, deoxyadenosine);
 TK2 handles the **pyrimidine** arm. Together they supply all four mitochondrial dNTPs via

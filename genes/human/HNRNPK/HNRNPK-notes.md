@@ -4,8 +4,7 @@ Deep research providers unavailable; research from UniProt (P61978), cached publ
 
 ## Identity / function
 - Heterogeneous nuclear ribonucleoprotein K: a poly(C)-binding protein with three KH domains and a
-  K-interactive (KI) docking region. [UniProt "One of the major pre-mRNA-binding proteins. Binds
-  tenaciously to poly(C) sequences."] Also binds poly(C) single-stranded DNA.
+  K-interactive (KI) docking region. [source: file:human/HNRNPK/HNRNPK-uniprot.txt "One of the major pre-mRNA-binding proteins. Binds tenaciously to poly(C) sequences."] (UniProt) Also binds poly(C) single-stranded DNA.
 - Multifunctional: pre-mRNA processing/splicing (spliceosome C complex), mRNA stability and
   translation, transcriptional co-regulation (p53/TP53 response, LDLR transactivation,
   circZNF827 repressive complex), ncRNA-mediated chromatin regulation (Xist/X-inactivation),

@@ -1,7 +1,7 @@
 # BNA2 (YJR078W, P47125) notes
 
 ## Identity
-- Heme indoleamine 2,3-dioxygenase family; first step of the kynurenine pathway (L-Trp -> N-formyl-L-kynurenine). S. cerevisiae has a single IDO and no TDO [PMID:21170645 "In fungi, the IDO homologue is thought to be expressed constitutively and supply NAD(+), as TDO is absent from their genomes."; "The yeast, Saccharomyces cerevisiae has only one IDO gene"].
+- Heme indoleamine 2,3-dioxygenase family; first step of the kynurenine pathway (L-Trp -> N-formyl-L-kynurenine). S. cerevisiae has a single IDO and no TDO [source: PMID:21170645 "In fungi, the IDO homologue is thought to be expressed constitutively and supply NAD(+), as TDO is absent from their genomes."] [source: PMID:21170645 "The yeast, Saccharomyces cerevisiae has only one IDO gene"].
 - UniProt lists both RHEA:24536 (L-Trp) and RHEA:14189 (D-Trp) reactions.
 
 ## Ontology note (important for module)

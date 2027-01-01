@@ -32,9 +32,9 @@ PAINT (`interpro/panther/PTHR45817/PTHR45817-paint.tsv`):
 
 ### Literature (orthologs)
 
-- Human LOXL3 is secreted [PMID:11284725 "Recombinant LOXL3, expressed in HT-1080 cells, was secreted into the culture medium"].
+- Human LOXL3 is secreted [source: PMID:11284725 "Recombinant LOXL3, expressed in HT-1080 cells, was secreted into the culture medium"].
 - Amine oxidase activity on collagen/elastin for LOXL3 variants [PMID:17018530; PMID:28112368].
-- Mouse Loxl3 KO: reduced collagen cross-links, cleft palate, spinal deformity [PMID:26307084 "In LOXL3-deficient mice, an obvious decrease in collagen cross-links was detected."].
+- Mouse Loxl3 KO: reduced collagen cross-links, cleft palate, spinal deformity [source: PMID:26307084 "In LOXL3-deficient mice, an obvious decrease in collagen cross-links was detected."].
 - Mouse LoxL3 oxidizes fibronectin at the MTJ [PMID:26954549].
 - Single study: nuclear SRCR-dependent STAT3 deacetylation, Th17/Treg phenotype [PMID:28065600]; treated as non-core.
 

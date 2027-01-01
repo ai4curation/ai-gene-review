@@ -10,60 +10,30 @@ FZR1 reviews are the finished comparators.
 ## Identity and history
 
 - Isolated twice: as `srw1` (suppressor of rad1-1 wee1-50), a multicopy suppressor of
-  hyperactivated Cdc2 [PMID:9398669 "We recently isolated a new gene named srw1(+), capable
-  of encoding a WD repeat protein, as a multicopy suppressor of hyperactivated p34(cdc2)"],
-  and as the classical sterile mutant `ste9` [PMID:9571240 "Ste9 is a WD-repeat protein
-  that is highly homologous to Hct1/Cdh1 and Fizzy-related"]. Yamaguchi et al. note the
-  identity: [PMID:9398669 "Recently we learned that srw1 + is identical to ste9 +"].
+  hyperactivated Cdc2 [source: PMID:9398669 "We recently isolated a new gene named srw1(+), capable of encoding a WD repeat protein, as a multicopy suppressor of hyperactivated p34(cdc2)"],
+  and as the classical sterile mutant `ste9` [source: PMID:9571240 "Ste9 is a WD-repeat protein that is highly homologous to Hct1/Cdh1 and Fizzy-related"]. Yamaguchi et al. note the
+  identity: [source: PMID:9398669 "Recently we learned that srw1 + is identical to ste9 +"].
 
 ## What APC/C-Ste9 does
 
-- G1-specific mitotic cyclin destruction. [PMID:10921876 "We show that APC ste9/srw1
-  specifically promotes the degradation of mitotic cyclins cdc13 and cig1 but not the
-  S-phase cyclin cig2."] and [PMID:10921876 "APC ste9/srw1 is not necessary for the
-  proteolysis of cdc13 and cig1 that occurs at the metaphase–anaphase transition but it is
-  absolutely required for their degradation in G 1 ."]
-- Independent confirmation: [PMID:10921878 "srw1p is not required for the degradation of
-  cdc13p during mitotic exit demonstrating that there are two systems operative at different
-  stages of the cell cycle for cdc13p degradation"]. Mitotic-exit cyclin destruction is
+- G1-specific mitotic cyclin destruction. [source: PMID:10921876 "We show that APC ste9/srw1 specifically promotes the degradation of mitotic cyclins cdc13 and cig1 but not the S-phase cyclin cig2."] and [source: PMID:10921876 "APC ste9/srw1 is not necessary for the proteolysis of cdc13 and cig1 that occurs at the metaphase–anaphase transition but it is absolutely required for their degradation in G 1 ."]
+- Independent confirmation: [source: PMID:10921878 "srw1p is not required for the degradation of cdc13p during mitotic exit demonstrating that there are two systems operative at different stages of the cell cycle for cdc13p degradation"]. Mitotic-exit cyclin destruction is
   attributed to Slp1.
 - Cig2 is NOT an APC/C-Ste9 substrate (contrary to the brief I was given, which said Ste9
-  targets Cig2). Yamaguchi 1997: [PMID:9398669 "Regardless of the presence or absence of
-  Srw1, Cig2 was degraded upon nitrogen starvation, suggesting that Srw1 might inhibit p34
-  cdc2 /Cig2 by a different mechanism."] and Blanco 2000 as above. Ste9 restrains Cdc2-Cig2
+  targets Cig2). Yamaguchi 1997: [source: PMID:9398669 "Regardless of the presence or absence of Srw1, Cig2 was degraded upon nitrogen starvation, suggesting that Srw1 might inhibit p34 cdc2 /Cig2 by a different mechanism."] and Blanco 2000 as above. Ste9 restrains Cdc2-Cig2
   genetically (cig2 deletion suppresses ste9 sterility) but not by degrading Cig2. The
   description and core functions reflect Cdc13 + Cig1, not Cig2.
 - Direct biochemistry (Kimata 2011, the PomBase IDA source): purified Lid1-TAP APC/C plus
-  in vitro translated coactivators. [PMID:21389117 "Ste9 showed the most robust stimulation
-  of ubiquitylation for both substrates."] (Cut2 and Cdc13). Cell-cycle regulation is
-  reproduced in extracts: [PMID:21389117 "As expected, Slp1, but not Ste9, was able to
-  support Cdc13 destruction in mitotic extracts (Figure 5C, top), consistent with the
-  established notion that CDH1 orthologues are inhibited by Cdk1-dependent phosphorylation in
-  mitosis."] and [PMID:21389117 "In contrast, in interphase egg extracts, Slp1 was unable to
-  activate Cdc13 destruction whereas Ste9 stimulated Cdc13 destruction efficiently (Figure
-  5C, bottom)."]. Ste9 also ubiquitylates Mes1 in vitro.
-- IMP arm of Kimata 2011: Ste9 repressed in meiosis (Puhp1-HA-ste9) — [PMID:21389117 "In
-  all the mutants (ste9, fzr2Δ, and fzr3Δ), Mes1 levels were significantly increased at the
-  end of meiosis II (5.5–6 h) rather than in early meiosis, pointing to their roles in Mes1
-  destruction in meiosis II."]. Ste9 is hyperphosphorylated (inactive) through most of
+  in vitro translated coactivators. [source: PMID:21389117 "Ste9 showed the most robust stimulation of ubiquitylation for both substrates."] (Cut2 and Cdc13). Cell-cycle regulation is
+  reproduced in extracts: [source: PMID:21389117 "As expected, Slp1, but not Ste9, was able to support Cdc13 destruction in mitotic extracts (Figure 5C, top), consistent with the established notion that CDH1 orthologues are inhibited by Cdk1-dependent phosphorylation in mitosis."] and [source: PMID:21389117 "In contrast, in interphase egg extracts, Slp1 was unable to activate Cdc13 destruction whereas Ste9 stimulated Cdc13 destruction efficiently (Figure 5C, bottom)."]. Ste9 also ubiquitylates Mes1 in vitro.
+- IMP arm of Kimata 2011: Ste9 repressed in meiosis (Puhp1-HA-ste9) — [source: PMID:21389117 "In all the mutants (ste9, fzr2Δ, and fzr3Δ), Mes1 levels were significantly increased at the end of meiosis II (5.5–6 h) rather than in early meiosis, pointing to their roles in Mes1 destruction in meiosis II."]. Ste9 is hyperphosphorylated (inactive) through most of
   meiosis and is not involved in the MI to MII transition.
 
 ## Regulation
 
-- Cdc2-Cdc13 phosphorylation inhibits Ste9 two ways: [PMID:10921876 "In the rest of the
-  cell cycle, phosphorylation of ste9/srw1 by cdc2–cyclin complexes both triggers
-  proteolysis of ste9/srw1 and causes its dissociation from the APC/C."] and [PMID:10921876
-  "APC/C–ste9 interaction occurs only in G 1 when ste9 is in its dephosphorylated form."]
-- Four Cdk sites; unphosphorylatable mutant stabilised and hyperactive: [PMID:10921878
-  "Mutant forms of srw1 that could not be phosphorylated on the four Cdk consensus sites in
-  srw1p were more stable than wild-type srw1p: the half-life of the unphosphorylatable srw1p
-  was >120 min, compared with 40 min for wild-type srw1p (Figure 7 B)."]; [PMID:10921878
-  "Consistent with this view, cdc13p was degraded more quickly in unphosphorylatable srw1
-  mutant cells (Figure 7 E), indicating that phosphorylation leads to the inhibition of
-  srw1p activity."]; the 4A mutant causes diploidisation, suppressed by extra Cdc13.
-- Phosphorylation depends mainly on Cdc2-Cdc13, not Cig1/Cig2 [PMID:10921878 "We have
-  also shown that the phosphorylation of srw1p is mainly dependent on the cdc2p–cdc13p
-  complex."]
+- Cdc2-Cdc13 phosphorylation inhibits Ste9 two ways: [source: PMID:10921876 "In the rest of the cell cycle, phosphorylation of ste9/srw1 by cdc2–cyclin complexes both triggers proteolysis of ste9/srw1 and causes its dissociation from the APC/C."] and [source: PMID:10921876 "APC/C–ste9 interaction occurs only in G 1 when ste9 is in its dephosphorylated form."]
+- Four Cdk sites; unphosphorylatable mutant stabilised and hyperactive: [source: PMID:10921878 "Mutant forms of srw1 that could not be phosphorylated on the four Cdk consensus sites in srw1p were more stable than wild-type srw1p: the half-life of the unphosphorylatable srw1p was >120 min, compared with 40 min for wild-type srw1p (Figure 7 B)."]; [source: PMID:10921878 "Consistent with this view, cdc13p was degraded more quickly in unphosphorylatable srw1 mutant cells (Figure 7 E), indicating that phosphorylation leads to the inhibition of srw1p activity."]; the 4A mutant causes diploidisation, suppressed by extra Cdc13.
+- Phosphorylation depends mainly on Cdc2-Cdc13, not Cig1/Cig2 [source: PMID:10921878 "We have also shown that the phosphorylation of srw1p is mainly dependent on the cdc2p–cdc13p complex."]
 - From the deep-research file (papers not in the cache, not used for any action):
   PP2A-B56/Par1 needed for Ste9 dephosphorylation and Cdc13 loss in pre-Start G1 (Stonyte
   2020, iScience 23:101063); Cds1 phosphorylates and inhibits Ste9 during HU arrest,
@@ -72,24 +42,12 @@ FZR1 reviews are the finished comparators.
 
 ## Physiology (the G1 terms)
 
-- Nitrogen-starvation G1 arrest, sterility: [PMID:9398669 "Cells lacking srw1(+) are
-  sterile and defective in cell cycle controls."]; [PMID:9571240 "The ste9 mutants were
-  sterile because they were defective in cell cycle arrest in the G1-phase upon
-  starvation."]; [PMID:9398669 "In the srw1 disruptant, Cdc13 fails to be degraded when
-  cells are starved for nitrogen."]
-- Pre-Start G1 block to mitosis: [PMID:9571240 "In the double mutants of ste9 cdc10(ts),
-  cells arrested in G1-phase at the restrictive temperature, but the level of mitotic cyclin
-  (Cdc13) did not decrease. In these cells, abortive mitosis occurred from the pre-Start
-  G1-phase."]; synthetic lethality with wee1.
-- Gain of function: [PMID:9571240 "Overexpression of Ste9 decreased the Cdc13 protein
-  level and the H1-histone kinase activity. In these cells, mitosis was inhibited and an
-  extra round of DNA replication occurred."]
-- Size control framing (Blanco): [PMID:10921876 "This is important for small cells that
-  had to lengthen the G 1 -phase until they reach the minimum cell size required to initiate
-  DNA replication or to prevent entry into mitosis from G 1 ."]
+- Nitrogen-starvation G1 arrest, sterility: [source: PMID:9398669 "Cells lacking srw1(+) are sterile and defective in cell cycle controls."]; [source: PMID:9571240 "The ste9 mutants were sterile because they were defective in cell cycle arrest in the G1-phase upon starvation."]; [source: PMID:9398669 "In the srw1 disruptant, Cdc13 fails to be degraded when cells are starved for nitrogen."]
+- Pre-Start G1 block to mitosis: [source: PMID:9571240 "In the double mutants of ste9 cdc10(ts), cells arrested in G1-phase at the restrictive temperature, but the level of mitotic cyclin (Cdc13) did not decrease. In these cells, abortive mitosis occurred from the pre-Start G1-phase."]; synthetic lethality with wee1.
+- Gain of function: [source: PMID:9571240 "Overexpression of Ste9 decreased the Cdc13 protein level and the H1-histone kinase activity. In these cells, mitosis was inhibited and an extra round of DNA replication occurred."]
+- Size control framing (Blanco): [source: PMID:10921876 "This is important for small cells that had to lengthen the G 1 -phase until they reach the minimum cell size required to initiate DNA replication or to prevent entry into mitosis from G 1 ."]
 - Redundancy with Rum1: the ste9 rum1 double deletion is viable with no mitotic defect
-  [PMID:10921878 "the double deletion mutant of srw1 and rum1 is fully viable and shows no
-  mitotic defects"].
+  [source: PMID:10921878 "the double deletion mutant of srw1 and rum1 is fully viable and shows no mitotic defects"].
 - Localisation: nucleus by ORFeome YFP screen (PMID:16823372, abstract-only cache; the
   Ste9 datum is in the supplementary data, cited by UniProt). No cell-cycle-resolved imaging
   of endogenous Ste9 in the dedicated literature; suggested as an experiment.

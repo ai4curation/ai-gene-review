@@ -16,8 +16,8 @@ No ProtNLM2 file or prediction-evidence folder was opened or used.
 The CSN5-clade PAINT node PTN000045369 propagates COP9 signalosome, deNEDDylase activity, cytoplasm and regulation of cell cycle. Q9XZ58 is a donor to that node. The metal-dependent deubiquitinase IBA comes from a deeper node, PTN000045368, whose donors are mostly in other subfamilies.
 
 **Experimentally established in Drosophila (usable as a transfer reference):**
-- COP9 signalosome membership: co-IP and gel filtration [PMID:10531038 "have shown by co-immunoprecipitation and gel-filtration analysis that these proteins are components of the Drosophila COP9 signalosome"].
-- Removal of NEDD8 from Cul1 in vivo [PMID:12737805 "we show that the CSN acts during Drosophila oogenesis to remove Nedd8 from Cullin1"], with JAMM dependence shown by mutagenesis [PMID:12183637 "Metal chelators and point mutations within JAMM abolished CSN-dependent cleavage of Nedd8 from Cul1"; UniProt MUTAGEN H135A/H137A/D148N].
+- COP9 signalosome membership: co-IP and gel filtration [source: PMID:10531038 "have shown by co-immunoprecipitation and gel-filtration analysis that these proteins are components of the Drosophila COP9 signalosome"].
+- Removal of NEDD8 from Cul1 in vivo [source: PMID:12737805 "we show that the CSN acts during Drosophila oogenesis to remove Nedd8 from Cullin1"], with JAMM dependence shown by mutagenesis [source: PMID:12183637 "Metal chelators and point mutations within JAMM abolished CSN-dependent cleavage of Nedd8 from Cul1"] (UniProt MUTAGEN H135A/H137A/D148N).
 - Cytoplasm (IDA). Nucleus is supported by UniProt (ECO:0000305) and by a nuclear-periphery IDA.
 - Substrate-specific outcomes: Cyclin E degradation (PMID:12737805) and stabilization of Rbf1/Rbf2 against the proteasome (PMID:17251548).
 - Developmental requirements (IMP): R-cell differentiation, the R-cell signal for lamina glial migration, female germline stem cell self-renewal, somatic support of the male germline, and larval hemocyte homeostasis.
@@ -28,7 +28,7 @@ The CSN5-clade PAINT node PTN000045369 propagates COP9 signalosome, deNEDDylase 
 - Core: metal-dependent deNEDDylase activity (IDA), protein deneddylation (IMP), COP9 signalosome, cytoplasm and nucleus.
 - peptidase activity (IEA) and deNEDDylase activity (IBA) are MODIFY to GO:0140758.
 - regulation of protein neddylation (NAS, from a 1999 paper that predates the deneddylase discovery) is MODIFY to GO:0000338 protein deneddylation.
-- The two oocyte axis-specification rows are MARK_AS_OVER_ANNOTATED. The phenotype is suppressed by mei-41 and mei-W68 [PMID:12397113 "the CSN5 phenotype is suppressed by mutations in mei-41 or by mutations in mei-W68"], so it is an indirect checkpoint effect.
+- The two oocyte axis-specification rows are MARK_AS_OVER_ANNOTATED. The phenotype is suppressed by mei-41 and mei-W68 [source: PMID:12397113 "the CSN5 phenotype is suppressed by mutations in mei-41 or by mutations in mei-W68"], so it is an indirect checkpoint effect.
 - All 7 generic protein-binding rows are REMOVE (CSN subunit interactions are covered by the complex annotation; Trc8 interaction has no specific MF).
 - Other developmental and regulatory rows are KEEP_AS_NON_CORE.
 - No NEW annotations. Pleiotropic developmental phenotypes were not added as process participation.

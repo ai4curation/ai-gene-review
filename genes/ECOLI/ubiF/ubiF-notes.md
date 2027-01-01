@@ -11,16 +11,11 @@ Reviewed for the ubiquinone_biosynthesis module (UbiF late hydroxylase annoton).
 ## Which hydroxylation
 
 - UbiF performs the last ring hydroxylation, demethoxyubiquinol-8 to
-  3-demethylubiquinol-8 (GO:0008682). [PMID:10802164 "The ubiF encoded oxygenase
-  introduces the hydroxyl group at carbon five of
-  2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol"] The "carbon five" is the old
+  3-demethylubiquinol-8 (GO:0008682). [source: PMID:10802164 "The ubiF encoded oxygenase introduces the hydroxyl group at carbon five of 2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol"] The "carbon five" is the old
   E. coli numbering; in ubiquinone numbering this is the C6 (GO's "3-") position.
 - The same abstract's assignment of other positions to UbiB and UbiH predates
   UbiI's discovery (PMID:23709220) and is outdated for UbiB.
-- ubiF mutants accumulate the substrate. [PMID:4323297 "Mutants accumulating
-  2-octaprenyl-6-methoxy-1,4-benzoquinone and
-  2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinone were shown to carry mutations
-  in genes designated ubiE and ubiF, respectively."]
+- ubiF mutants accumulate the substrate. [source: PMID:4323297 "Mutants accumulating 2-octaprenyl-6-methoxy-1,4-benzoquinone and 2-octaprenyl-3-methyl-6-methoxy-1,4-benzoquinone were shown to carry mutations in genes designated ubiE and ubiF, respectively."]
 
 ## Decisions
 

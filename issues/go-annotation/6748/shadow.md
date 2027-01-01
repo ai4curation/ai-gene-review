@@ -46,7 +46,7 @@ Folate cycle (`GO:0035999`) is the interconversion of one-carbon units carried b
 tetrahydrofolate. Tetrahydrofolate biosynthetic process (`GO:0046654`) is the formation of
 tetrahydrofolate. FPGS does neither; it lengthens the tail of a folate that already exists.
 FPGS mutants do have one-carbon defects, for example depleted methionine and purines in the
-Arabidopsis mutant [PMID:21233333 "Methionine and purines, which are synthesized de novo in plastids via C1 enzymatic reactions, were particularly depleted"].
+Arabidopsis mutant [source: PMID:21233333 "Methionine and purines, which are synthesized de novo in plastids via C1 enzymatic reactions, were particularly depleted"].
 That shows the pathway needs polyglutamylated cofactors, not that FPGS carries out its steps.
 `GO:0009396` folic acid-containing compound biosynthetic process is accurate.
 

@@ -4,8 +4,7 @@
 - Key paper PMID:21515882 (full text): rat liver microsomal lysoplasmalogenase purified and
   identified as Tmem86b; cloning experiments used the human cDNA (NP_776165).
 - Core function: lysoplasmalogenase (GO:0047408, EC 3.3.2.2) acting on both choline and
-  ethanolamine lysoplasmalogens [PMID:21515882 "Lysoplasmalogenase (EC 3.3.2.2 and EC 3.3.2.5)
-  is an enzyme that catalyzes hydrolytic cleavage of the vinyl ether bond of lysoplasmalogen"].
+  ethanolamine lysoplasmalogens [source: PMID:21515882 "Lysoplasmalogenase (EC 3.3.2.2 and EC 3.3.2.5) is an enzyme that catalyzes hydrolytic cleavage of the vinyl ether bond of lysoplasmalogen"].
   The ethanolamine-specific GO term GO:0047409 is obsolete (EC 3.3.2.5 merged into 3.3.2.2), so
   GO:0047408 is the only live activity term.
 - No "ether lipid catabolic process" or "plasmalogen catabolic process" term exists; GO:0046485

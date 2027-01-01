@@ -29,10 +29,10 @@ eukaryotic ARD function comes from yeast and human ADI1/MTCBP-1:
 - Hirano et al. showed that yeast YMR009W/ADI1 is required for growth on an
   MTA-cycle substrate under sulfur-depleted conditions and that either the yeast
   gene or human MTCBP-1 complements the deletion
-  [PMID:15938715 "Disruption of the yeast ARD homolog, YMR009w gene, abolished ability of the cells to grow in this culture condition"; PMID:15938715 "Re-expression of either the YMR009w or MTCBP-1 gene restored the cell growth"].
+  [source: PMID:15938715 "Disruption of the yeast ARD homolog, YMR009w gene, abolished ability of the cells to grow in this culture condition"] [source: PMID:15938715 "Re-expression of either the YMR009w or MTCBP-1 gene restored the cell growth"].
 - Pirkov et al. independently verified ADI1 as the acireductone dioxygenase in
   their S. cerevisiae enzyme inventory for all steps of eukaryotic methionine
-  salvage [PMID:18625006 "The 5'-methylthioadenosine phosphorylase was verified as Meu1p, the 2,3-dioxomethiopentane-1-phosphate enolase/phosphatase as Utr4p and the aci-reductone dioxygenase as Adi1p"].
+  salvage [source: PMID:18625006 "The 5'-methylthioadenosine phosphorylase was verified as Meu1p, the 2,3-dioxomethiopentane-1-phosphate enolase/phosphatase as Utr4p and the aci-reductone dioxygenase as Adi1p"].
 
 The existing PTHR23418 family review already treats the Fe(2+)-requiring ARD
 activity and methionine-salvage role as sound for catalytic ARD subfamilies,

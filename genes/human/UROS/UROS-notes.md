@@ -9,10 +9,10 @@ concurrent **inversion/flipping of ring D** — producing the physiological III 
 Without UROS, HMB spontaneously (non-enzymatically) cyclizes to the useless
 uroporphyrinogen I isomer.
 
-- [PMID:3805019 abstract, "the fourth enzyme in the heme biosynthetic pathway"]
-- [PMID:3174619 abstract, "the fourth enzyme in the heme biosynthetic pathway, is responsible for conversion of the linear tetrapyrrole, hydroxymethylbilane, to the cyclic tetrapyrrole, uroporphyrinogen III"]
-- [PMID:11689424 full text, "catalyzes ring closure of the linear tetrapyrrole hydroxymethylbilane (HMB), with concurrent flipping of the D ring, to form uro'gen III"]
-- [PMID:18004775 abstract, "catalyzes the cyclization and D-ring isomerization of hydroxymethylbilane (HMB) to uroporphyrinogen (URO'gen) III"]
+- [source: PMID:3805019 "the fourth enzyme in the heme biosynthetic pathway"] (abstract)
+- [source: PMID:3174619 "the fourth enzyme in the heme biosynthetic pathway, is responsible for conversion of the linear tetrapyrrole, hydroxymethylbilane, to the cyclic tetrapyrrole, uroporphyrinogen III"] (abstract)
+- [source: PMID:11689424 "catalyzes ring closure of the linear tetrapyrrole hydroxymethylbilane (HMB), with concurrent flipping of the D ring, to form uro'gen III"] (full text)
+- [source: PMID:18004775 "catalyzes the cyclization and D-ring isomerization of hydroxymethylbilane (HMB) to uroporphyrinogen (URO'gen) III"] (abstract)
 - UniProt PATHWAY: "Porphyrin-containing compound metabolism; protoporphyrin-IX biosynthesis" step 3/4 (from ALA); URO'gen III is the branch point for heme, chlorophyll, corrins (B12), siroheme, F430.
 
 ## Localization
@@ -21,7 +21,7 @@ steps of heme biosynthesis (Reactome R-HSA-189451). The old ISS mitochondrion an
 (from P51163) is inconsistent with UniProt and Reactome and should be removed.
 
 ## Oligomeric state
-Monomer [PMID:3805019 abstract, "consistent with the enzyme being a monomer"; PMID:11689424 "U3S exists as a monomer"].
+Monomer [source: PMID:3805019 "consistent with the enzyme being a monomer"] (abstract) [source: PMID:11689424 "U3S exists as a monomer"].
 
 ## Disease
 Deficiency causes **congenital erythropoietic porphyria (CEP / Gunther disease)**,

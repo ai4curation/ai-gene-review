@@ -14,7 +14,7 @@ below plus a local motif scan.
 - Domain 1: complete triad H78/D121/S214, S1-pocket D208 (trypsin-like P1 predicted)
   [file:DROME/CG10764/CG10764-bioinformatics/RESULTS.md].
 - Domain 2: no His or Ser motif; protease-like domain [same file]; agrees with
-  [PMID:30367934 "SP77, SP222, SP248, and SP251 contain a PD and a PLD"].
+  [source: PMID:30367934 "SP77, SP222, SP248, and SP251 contain a PD and a PLD"].
 - PANTHER: UniProt DR and the GOA IBA rows use PTHR24256 (PTN000667087, Ecdysozoa node; IBD for
   GO:0005576 and GO:0045087). The PANTHER 19.0 fruit-fly HMM file (.cache/panther/PTHR19.0_fruit_fly)
   assigns A1ZAT2 to PTHR24260:SF147 "EG:BACR7A4.3 PROTEIN-RELATED". The PAINT seeds of PTN000667087 lie in
@@ -27,8 +27,7 @@ below plus a local motif scan.
   [PMID:20168330, abstract only; forced re-fetch gave no full text]. FlyBase IGI with hop:
   negative regulation of hemocyte proliferation. Direction not verifiable from abstract.
 - RNAi (two independent lines) in lamellocytes (msn-GAL4) or plasmatocytes (eater-GAL4) reduces
-  encapsulation of L. clavipes eggs [PMID:33644706 "results in a significant reduction in the proportion of
-  wasp eggs that are successfully encapsulated"]. RNAi only; no null allele, rescue or catalytic-dead test.
+  encapsulation of L. clavipes eggs [source: PMID:33644706 "results in a significant reduction in the proportion of wasp eggs that are successfully encapsulated"]. RNAi only; no null allele, rescue or catalytic-dead test.
 - No biochemistry: protease activity, activation and substrates are unmeasured.
 
 ### What is established vs inferred (for transfer to relatives)

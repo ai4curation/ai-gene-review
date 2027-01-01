@@ -13,21 +13,15 @@ UniProt record, the cached publications seeded from GOA, and the existing
 ### Function
 
 - AhpC is the 2-Cys peroxiredoxin (AhpC/Prx1 subfamily) half of the AhpC/AhpF
-  alkyl hydroperoxide reductase. [file:ECOLI/ahpC/ahpC-uniprot.txt "Thiol-specific
-  peroxidase that catalyzes the reduction of hydrogen peroxide and organic
-  hydroperoxides to water and alcohols, respectively."]
+  alkyl hydroperoxide reductase. [source: file:ECOLI/ahpC/ahpC-uniprot.txt "Thiol-specific peroxidase that catalyzes the reduction of hydrogen peroxide and organic hydroperoxides to water and alcohols, respectively."]
 - Peroxidatic Cys47 and resolving Cys166 form an intersubunit disulfide in the
-  oxidized enzyme [file:ECOLI/ahpC/ahpC-uniprot.txt "Interchain (with C-166); in
-  linked form"]; AhpF reduces that disulfide using NADH
-  [PMID:28270505 "AhpF is a flexible multidomain protein that enables a series of
-  electron transfers among the redox centers by accepting reducing equivalents
-  from NADH."].
+  oxidized enzyme [source: file:ECOLI/ahpC/ahpC-uniprot.txt "Interchain (with C-166); in linked form"]; AhpF reduces that disulfide using NADH
+  [source: PMID:28270505 "AhpF is a flexible multidomain protein that enables a series of electron transfers among the redox centers by accepting reducing equivalents from NADH."].
 - Seaver and Imlay showed Ahp is the primary scavenger of endogenous H2O2; Ahp
   plus catalase mutants cannot scavenge H2O2 and accumulate it
-  [PMID:11717276 "Thus, Ahp provides the scavenging activity that persists in
-  catalase null mutants."].
+  [source: PMID:11717276 "Thus, Ahp provides the scavenging activity that persists in catalase null mutants."].
 - Decameric ring structure; AhpF binds the ring
-  [PMID:25372677 "EcAhpC (3.3 Å resolution) forms a decameric ring"].
+  [source: PMID:25372677 "EcAhpC (3.3 Å resolution) forms a decameric ring"].
 
 ### Donor-scope decision (GO:0102039)
 
@@ -69,8 +63,7 @@ knowledge gap that tracked the missing ahpC review.
 - Siderophore biosynthesis IMP moved to MARK_AS_OVER_ANNOTATED (indirect, no
   AhpC-performed step).
 - The AhpC/AhpF system also reduces peroxynitrite
-  [PMID:28270505 "to detoxify ROS such as hydrogen peroxide, organic
-  hydroperoxide, and peroxynitrite"]; not annotated here because no E. coli
+  [source: PMID:28270505 "to detoxify ROS such as hydrogen peroxide, organic hydroperoxide, and peroxynitrite"]; not annotated here because no E. coli
   AhpC-specific peroxynitrite assay is cached.
 
 
@@ -80,9 +73,9 @@ Re-reviewed every original annotation against native E. coli evidence and cross-
 
 The current raw P35340 record gives `GN Name=ahpF`. The historical `genes/ECOLI/AhpF/AhpF-*` artifacts are relocated to `genes/ECOLI/ahpF/ahpF-*`, retaining raw bytes. Earlier journal references to the uppercase folder describe the prior state and are superseded by this update. Existing history identity is frozen and `superseded_by` records the new canonical target. Dependent PANTHER family citations and three project machine indexes are updated as a necessary rename consequence; this is not a new family or taxon assignment.
 
-Native E. coli work establishes the NADH→AhpF→AhpC relay [PMID:28270505, “The mutants also exhibited a decrease in H2O2 reduction by the AhpF-AhpC ensemble.”]. The peroxide-attacking AhpC and NADH-oxidizing AhpF perform different chemical steps. Existing reviews retain explicit individual molecular functions and record contribution to the overall NADH-dependent reaction. This is judged from the chemistry, not an ordinary GOA relationship string. The GO convention for assigning the whole-system MF to the catalytic subunit remains a question. No arbitrary thioredoxin or AhpF partner from another species is substituted into the native route.
+Native E. coli work establishes the NADH→AhpF→AhpC relay [source: PMID:28270505 "The mutants also exhibited a decrease in H2O2 reduction by the AhpF-AhpC ensemble."]. The peroxide-attacking AhpC and NADH-oxidizing AhpF perform different chemical steps. Existing reviews retain explicit individual molecular functions and record contribution to the overall NADH-dependent reaction. This is judged from the chemistry, not an ordinary GOA relationship string. The GO convention for assigning the whole-system MF to the catalytic subunit remains a question. No arbitrary thioredoxin or AhpF partner from another species is substituted into the native route.
 
-Native genetics distinguishes low endogenous peroxide removal from high-peroxide catalase capacity [PMID:11717276, “These data demonstrate that in wild-type cells Ahp rather than catalase is the primary scavenger of an endogenous inducer of the OxyR regulon.”]. Broad oxidative response is refined to both hydrogen-peroxide and alkyl-hydroperoxide responses, rather than keeping a common ancestor as non-core. Core cell-redox homeostasis is retained as direct maintenance of the peroxide environment; it is not simply an ancestor of cellular oxidant detoxification. QuickGO definitions and children were retrieved on 2026-10-26 and saved with the actual lookup logs.
+Native genetics distinguishes low endogenous peroxide removal from high-peroxide catalase capacity [source: PMID:11717276 "These data demonstrate that in wild-type cells Ahp rather than catalase is the primary scavenger of an endogenous inducer of the OxyR regulon."]. Broad oxidative response is refined to both hydrogen-peroxide and alkyl-hydroperoxide responses, rather than keeping a common ancestor as non-core. Core cell-redox homeostasis is retained as direct maintenance of the peroxide environment; it is not simply an ancestor of cellular oxidant detoxification. QuickGO definitions and children were retrieved on 2026-10-26 and saved with the actual lookup logs.
 
 ### Corrections to the previous peripheral-annotation conclusions
 

@@ -85,14 +85,8 @@ experimental row of any kind.
 - **PMID:7633416** (Kohno et al. 1995, Hum Mol Genet; abstract only). The cloning paper
   and the source of both PINC TAS rows. It identifies the gene in a homozygously deleted
   2q33 region in the SCLC line NCI-H82 and names it PLC-L on sequence grounds alone:
-  [PMID:7633416 "Since the gene encodes a protein with striking similarity to several
-  members of a family of phospholipase C, we designated this gene as PLC-L
-  (phospholipase C-deleted in lung carcinoma)"], and the functional claim is explicitly
-  a suggestion: [PMID:7633416 "Since its homology to
-  phospholipase C genes suggests the involvement of the PLC-L gene in inositol
-  phospholipid-based intracellular signaling cascade, it is possible that aberrant
-  expression of the PLC-L gene contributes to the genesis or progression of human lung
-  carcinoma"]. **No enzyme assay anywhere.** This is why the two TAS rows get different
+  [source: PMID:7633416 "Since the gene encodes a protein with striking similarity to several members of a family of phospholipase C, we designated this gene as PLC-L (phospholipase C-deleted in lung carcinoma)"], and the functional claim is explicitly
+  a suggestion: [source: PMID:7633416 "Since its homology to phospholipase C genes suggests the involvement of the PLC-L gene in inositol phospholipid-based intracellular signaling cascade, it is possible that aberrant expression of the PLC-L gene contributes to the genesis or progression of human lung carcinoma"]. **No enzyme assay anywhere.** This is why the two TAS rows get different
   verdicts: the paper does make an author statement about inositol-phospholipid
   signalling (so `GO:0035556` survives, as a too-general restatement of it), but it never
   states that the protein has phospholipase activity, and the protein is now known not
@@ -202,15 +196,10 @@ names is a catalytically competent PI-PLC, no inactive member of the family has 
 reviewed in this repo, and the node can be sound for the active members and still
 over-reach the one subfamily PANTHER itself labels inactive.
 
-- `PTN007434641`/`GO:0004435` — [file:interpro/panther/PTHR10336/PTHR10336-review.yaml
-  "Every reviewed recipient retains this IBA: PLC1 (yeast), PLCG1 (human), PLCG2 (human),
-  plc1 (SCHPO)."], and the term is also called `FAMILY_WIDE` there.
-- `PTN002569825`/`GO:0046488` — [file:interpro/panther/PTHR10336/PTHR10336-review.yaml
-  "Phosphatidylinositol metabolic process. Accepted by PLCG1; PLCG2 refines it to a more
-  specific term (MODIFY)."] Both named recipients hydrolyse PI(4,5)P2, so the process term
+- `PTN007434641`/`GO:0004435` — [source: file:interpro/panther/PTHR10336/PTHR10336-review.yaml "Every reviewed recipient retains this IBA: PLC1 (yeast), PLCG1 (human), PLCG2 (human), plc1 (SCHPO)."], and the term is also called `FAMILY_WIDE` there.
+- `PTN002569825`/`GO:0046488` — [source: file:interpro/panther/PTHR10336/PTHR10336-review.yaml "Phosphatidylinositol metabolic process. Accepted by PLCG1; PLCG2 refines it to a more specific term (MODIFY)."] Both named recipients hydrolyse PI(4,5)P2, so the process term
   is a real step for them and none at all for a protein that catalyses nothing.
-- `PTN000036885`/`GO:0051209` — [file:interpro/panther/PTHR10336/PTHR10336-review.yaml
-  "Every reviewed recipient retains this IBA: PLCG1 (human), PLCG2 (human)."] Both make
+- `PTN000036885`/`GO:0051209` — [source: file:interpro/panther/PTHR10336/PTHR10336-review.yaml "Every reviewed recipient retains this IBA: PLCG1 (human), PLCG2 (human)."] Both make
   the Ins(1,4,5)P3 that triggers store release; PRIP only binds it.
 
 `PTN000036885`/`GO:0048015` is marked `SOUND` there too, and that row is **accepted**
@@ -252,12 +241,9 @@ about the wrong protein.
 
 1. **The 1999 finding row and most of the "Current model" are PLCL2, not PLCL1.** The row
    attributes PMID:10581172 to "PLC-L (PLCL1)". That paper is
-   [PMID:10581172 "Identification and characterization of a new phospholipase C-like
-   protein, PLC-L(2)"], and it says of its subject
-   [PMID:10581172 "PLC-L(2) has a wide distribution with strong expression in skeletal
-   muscle and mapped to chromosome 3p24-25"] — PLCL1 is at 2q33 — and introduces it as
-   [PMID:10581172 "a novel protein, PLC-L(2), with homology to the phospholipase C-like
-   protein PLC-L"], i.e. PLC-L (=PLCL1) is the *other*, previously known protein.
+   "Identification and characterization of a new phospholipase C-like protein, PLC-L(2)" (PMID:10581172), and it says of its subject
+   [source: PMID:10581172 "PLC-L(2) has a wide distribution with strong expression in skeletal muscle and mapped to chromosome 3p24-25"] — PLCL1 is at 2q33 — and introduces it as
+   [source: PMID:10581172 "a novel protein, PLC-L(2), with homology to the phospholipase C-like protein PLC-L"], i.e. PLC-L (=PLCL1) is the *other*, previously known protein.
    PLCL2 is human Q9UPR0 (HGNC:9064, "Inactive phospholipase C-like protein 2", PANTHER
    subfamily `PTHR10336:SF84`). Everything the Affinage narrative hangs on that citation
    — the His356/Tyr552 substitutions, the strong PH-domain binding to PI(4,5)P2 and
@@ -266,8 +252,7 @@ about the wrong protein.
    catalysis is lost "because two residues essential for catalysis (His356 and Tyr552)
    are substituted". In Q15111, position 356 is Ile and position 552 is Glu (computed
    from the SQ block of `PLCL1-uniprot.txt`), and UniProt's own CAUTION names a different
-   residue entirely: [file:human/PLCL1/PLCL1-uniprot.txt "In the PI-PLC X-box Asn-458 is
-   present instead of the conserved His which is one of the active site residues."]
+   residue entirely: [source: file:human/PLCL1/PLCL1-uniprot.txt "In the PI-PLC X-box Asn-458 is present instead of the conserved His which is one of the active site residues."]
    Position 458 of Q15111 is indeed N. The *conclusion* (no catalytic activity) is right;
    the stated mechanism is imported from another protein.
 3. **The GABA-A axis is missing entirely.** Nine dated findings, none mentioning GABA-A

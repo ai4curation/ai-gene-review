@@ -5,11 +5,11 @@ Deep research: `wry-deep-research-falcon.md` (falcon; the wrapper reported a 600
 ## Literature journal
 
 - Identified in an adult cardiomyopathy deficiency screen; DSL-less Notch ligand
-  [PMID:20203305 "Using cell aggregation assays and gamma-secretase inhibitors we show that Wry is a novel Notch ligand that can mediate cellular adhesion with Notch expressing cells and transactivates Notch to promote signaling and nuclear transcription."]
+  [source: PMID:20203305 "Using cell aggregation assays and gamma-secretase inhibitors we show that Wry is a novel Notch ligand that can mediate cellular adhesion with Notch expressing cells and transactivates Notch to promote signaling and nuclear transcription."]
 - Transactivation blocked by gamma-secretase inhibitors
-  [PMID:20203305 "Importantly, Wry-mediated transactivation of Notch was blocked by the γ-secretase inhibitors, compound E and DAPT"]
+  [source: PMID:20203305 "Importantly, Wry-mediated transactivation of Notch was blocked by the γ-secretase inhibitors, compound E and DAPT"]
 - No sensory-organ or wing phenotypes in Wry deficiencies
-  [PMID:20203305 "Additionally, deficiencies in Wry do not possess the characteristic abnormalities in external sensory organs and wings that have been identified in mutations of Notch regulators."]
+  [source: PMID:20203305 "Additionally, deficiencies in Wry do not possess the characteristic abnormalities in external sensory organs and wings that have been identified in mutations of Notch regulators."]
 
 ## Curation decisions
 

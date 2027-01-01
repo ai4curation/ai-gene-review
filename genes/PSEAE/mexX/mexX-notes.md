@@ -14,19 +14,19 @@ text). The PubMed MCP search returned API errors.
   MexXY-OprM RND pump; it is a predicted inner-membrane lipoprotein (signal
   peptide 1-23, lipidated Cys24, UniProt).
 - Discovery as an aminoglycoside efflux system in PAO1
-  [PMID:10543738 "Antibiotic accumulation studies confirmed that this new system is an energy-dependent active efflux system that pumps out aminoglycosides."].
+  [source: PMID:10543738 "Antibiotic accumulation studies confirmed that this new system is an energy-dependent active efflux system that pumps out aminoglycosides."].
 - Isogenic deletion mutants
-  [PMID:10952562 "Loss of either MexXY or OprM from the MexAB-deficient mutant increased susceptibility to all agents tested"];
+  [source: PMID:10952562 "Loss of either MexXY or OprM from the MexAB-deficient mutant increased susceptibility to all agents tested"];
   MexX protein is induced by antibiotics
-  [PMID:10952562 "Immunoblot analysis using anti-MexX polyclonal rabbit serum generated against synthetic oligopeptides detected expression of MexX in the PAO1 cells grown in medium containing tetracycline, erythromycin, or gentamicin"].
+  [source: PMID:10952562 "Immunoblot analysis using anti-MexX polyclonal rabbit serum generated against synthetic oligopeptides detected expression of MexX in the PAO1 cells grown in medium containing tetracycline, erythromycin, or gentamicin"].
 - Induction by ribosome-targeting antibiotics
-  [PMID:16030228 "MexXY is an inducible efflux system that contributes to the natural resistance of Pseudomonas aeruginosa to antibiotics."].
+  [source: PMID:16030228 "MexXY is an inducible efflux system that contributes to the natural resistance of Pseudomonas aeruginosa to antibiotics."].
   The assay measured mexY mRNA; mexX and mexY are one operon, so the induction
   applies to MexX (MexX protein induction is shown in PMID:10952562).
 - Substrate range
-  [PMID:11083635 "Extrusion of aminoglycosides is specific to MexXY-OprM"].
+  [source: PMID:11083635 "Extrusion of aminoglycosides is specific to MexXY-OprM"].
 - Assembly specificity
-  [PMID:15325256 "These results implied that the membrane fusion protein is central to the tripartite xenobiotic transporter assembly."].
+  [source: PMID:15325256 "These results implied that the membrane fusion protein is central to the tripartite xenobiotic transporter assembly."].
 - Repressed by MexZ (reviewed separately in `genes/PSEAE/mexZ`).
 
 ### Decisions

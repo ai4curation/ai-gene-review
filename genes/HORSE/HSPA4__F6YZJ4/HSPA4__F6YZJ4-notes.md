@@ -15,14 +15,14 @@ HSPA4 symbol. ProtNLM2 output was not consulted.
   failed. Review proceeded from cached literature and the human HSPA4 review.
 - PubMed search for HSPA4/Apg-2/Hsp70-4/HSPH2 with horse/equine/Equus (2026-10-20) found one
   paper, PMID:40949872 (blood transcriptome pre/post racing): HSPA4 among upregulated heat-shock
-  hub genes [PMID:40949872 "enabling the identification of the top 10 core genes: HSP90AA1, HSPA4, HSP90AB1, STIP1, KDM6B, HSPA4L, HSPA8, PTGES3, HSPD1, and TCP1"].
+  hub genes [source: PMID:40949872 "enabling the identification of the top 10 core genes: HSP90AA1, HSPA4, HSP90AB1, STIP1, KDM6B, HSPA4L, HSPA8, PTGES3, HSPD1, and TCP1"].
   Expression only; no horse functional data exist.
 
 ### Evolutionary grounding
 - PANTHER PTHR45639:SF6 (HSPA4 orthologs), same subfamily as human P34932
-  [file:HORSE/HSPA4__F6YZJ4/HSPA4__F6YZJ4-uniprot.txt "DR   PANTHER; PTHR45639:SF6; HEAT SHOCK 70 KDA PROTEIN 4; 1."].
+  [source: file:HORSE/HSPA4__F6YZJ4/HSPA4__F6YZJ4-uniprot.txt "PANTHER; PTHR45639:SF6; HEAT SHOCK 70 KDA PROTEIN 4; 1."].
 - Full length, 96.9% identical to human, no human segment missing
-  [file:HORSE/HSPA4/HSPA4-bioinformatics/RESULTS-rereview.md "| F6YZJ4 | 840 | 840 | 0.969 | [] |"].
+  [source: file:HORSE/HSPA4/HSPA4-bioinformatics/RESULTS-rereview.md "| F6YZJ4 | 840 | 840 | 0.969 | [] |"].
 - PAINT nodes: PTN002900795 (Hsp110, GO:0000774); PTN000452854 (Hsp110, cytosol, nucleus,
   protein folding; seeds include P34932 itself). GO:0016887 ATP hydrolysis and GO:0042026
   protein refolding sit only at the conventional Hsp70 node PTN000452648, not at the Hsp110

@@ -7,7 +7,7 @@
   conserved PVDLT CtBP motif and K10/K197 sumoylation sites. ISO/IEA transfers from mouse/human are sound.
 - Only rat experimental paper: PMID:18406357 (Cullingford et al. 2008), full text read. Klf3 is mentioned only
   as transiently downregulated by ET-1 in cardiac myocytes (microarray + qPCR, Fig. 1G)
-  [PMID:18406357 "Consistent with our microarray data, Klf3, Klf11 and Klf15 were downregulated in response to ET-1."].
+  [source: PMID:18406357 "Consistent with our microarray data, Klf3, Klf11 and Klf15 were downregulated in response to ET-1."].
   The IEP `cellular response to endothelin` row records a transient mRNA dip; Klf3 protein does none of the work
   of the response. Marked as over-annotated (both IEP and the ARBA IEA row that likely propagates RGD's
   KLF-family IEP annotations). Note rat Klf4 review kept the same term as non-core; Klf4 is an IEG induced

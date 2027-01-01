@@ -11,8 +11,7 @@ synthesis used for the SCL27 review.
 UniProt record maps it to TAIR symbol `HAM1`; older and paper-specific names
 include AtHAM1, LOM1 and SCL6-II. Ma et al. 2014 explicitly align the SCL6/HAM
 aliases used in the miR171 literature with locus symbols in their primer table:
-`SCL27 (At2G45160), SCL22 (At3G60630), SCL6 (At4G00150)` [PMID:25101599,
-"SCL27 (At2G45160), SCL22 (At3G60630), SCL6 (At4G00150)"].
+`SCL27 (At2G45160), SCL22 (At3G60630), SCL6 (At4G00150)` [source: PMID:25101599 "SCL27 (At2G45160), SCL22 (At3G60630), SCL6 (At4G00150)"].
 Schulze et al. 2010 likewise map the LOST MERISTEMS nomenclature to the same
 first two loci: their methods identify `LOM1` insertions with `At2g45160`
 primers and `LOM2` insertions with `At3g60630` primers.
@@ -29,8 +28,7 @@ subcellular-localization survey of Arabidopsis GRAS proteins and UniProt cites
 that paper for SCL27 nuclear localization. The abstract-only cache does not
 spell out SCL27 specifically, but Wang et al. 2010 report that SCL6-II/SCL27,
 SCL6-III/SCL22 and SCL6-IV/SCL6 are nuclear and can activate transcription in a
-reporter setting [PMID:20720155, "SCL6-II, SCL6-III, and SCL6-IV are located
-to the nucleus, and show transcriptional activation activity."].
+reporter setting [source: PMID:20720155 "SCL6-II, SCL6-III, and SCL6-IV are located to the nucleus, and show transcriptional activation activity."].
 
 The best molecular-function evidence is Ma et al. 2014. They showed that SCL27
 represses light-grown chlorophyll biosynthesis by directly controlling the
@@ -39,14 +37,12 @@ region, Arabidopsis ChIP-qPCR enriched two `PORC` promoter fragments with
 tagged SCL27, and purified His-SCL27 shifted the corresponding promoter DNA in
 EMSA. Mutation and competitor experiments on a 62-bp fragment showed that the
 GT elements in that promoter segment are required for SCL27 binding
-[PMID:25101599, "GT elements are required for SCL27 to bind to the PORC
-promoter"]. This supports both direct DNA binding and transcriptional
+[source: PMID:25101599 "GT elements are required for SCL27 to bind to the PORC promoter"]. This supports both direct DNA binding and transcriptional
 regulation.
 
 Ma et al. also showed SCL27-DELLA coupling. SCL27 interacted with DELLA proteins
 in yeast two-hybrid and co-immunoprecipitation assays, and RGA reduced SCL27
-binding to the `PORC` promoter in EMSA/ChIP experiments [PMID:25101599, "SCL27
-interacts with DELLA proteins in vitro and in vivo"]. Thus SCL27 is a direct
+binding to the `PORC` promoter in EMSA/ChIP experiments [source: PMID:25101599 "SCL27 interacts with DELLA proteins in vitro and in vivo"]. Thus SCL27 is a direct
 DNA-binding transcription factor whose promoter occupancy can be attenuated by
 GA/DELLA signaling.
 
@@ -56,9 +52,7 @@ Wang et al. 2010 showed that miR171c targets the redundant SCL6-II/SCL27,
 SCL6-III/SCL22 and SCL6-IV/SCL6 transcripts. MIR171c overexpression and the
 triple mutant both reduced shoot branching, and a miR171c-resistant version of
 any one SCL6 gene rescued that branching phenotype in the overexpression
-background [PMID:20720155, "Expression of any one of the miR171c-resistant
-versions of SCL6-II, SCL6-III, and SCL6-IV in 35Spro-MIR171c plants rescues the
-reduced shoot branching phenotype."]. The abstract also reports pleiotropic
+background [source: PMID:20720155 "Expression of any one of the miR171c-resistant versions of SCL6-II, SCL6-III, and SCL6-IV in 35Spro-MIR171c plants rescues the reduced shoot branching phenotype."]. The abstract also reports pleiotropic
 phenotypes: increased chlorophyll, decreased primary root elongation and
 abnormal leaf and flower patterning.
 
@@ -68,15 +62,13 @@ regulators in shoot apical meristems. In short photoperiods, higher-order
 cells, loss of polar organization, early arrest of axillary meristem
 development and ectopic meristematic clusters in stems. The abstract concludes
 that `LOM1` and `LOM2` promote cell differentiation at the shoot-meristem
-periphery [PMID:21070418, "LOM1 and LOM2 promote cell differentiation at the
-periphery of shoot meristems"].
+periphery [source: PMID:21070418 "LOM1 and LOM2 promote cell differentiation at the periphery of shoot meristems"].
 
 Engstrom et al. 2011 independently analyzed Arabidopsis homologs of Petunia
 `HAIRY MERISTEM`. The abstract reports that `Atham1,2,3` triple mutants lose
 indeterminacy in both shoot and root and that their root meristems are smaller
 because of reduced meristem cell division culminating in root-meristem arrest
-[PMID:21173022, "reduced rates of meristem cell division that culminate in root
-meristem arrest"]. The public full text additionally reports elevated branching
+[source: PMID:21173022 "reduced rates of meristem cell division that culminate in root meristem arrest"]. The public full text additionally reports elevated branching
 and transient swelling of Atham1,2,3 root hairs, supporting the root-hair
 tip-growth annotations as peripheral HAM-clade phenotypes. The meristem and
 root-hair phenotypes do not themselves identify a second molecular activity

@@ -14,7 +14,7 @@ what the protein connects rather than by a reaction it catalyses: the
 relaxosome, which processes the DNA at *oriT*, and the membrane-spanning
 apparatus that translocates it. The naming and the family membership are set
 out explicitly, with the counterparts in other systems named alongside
-[PMID:9811665 "Proteins encoded by these genes, which are termed the TraG protein family, show significant similarities among their amino acid sequences and share transmembrane domains and sequence signatures for nucleoside triphosphate binding"].
+[source: PMID:9811665 "Proteins encoded by these genes, which are termed the TraG protein family, show significant similarities among their amino acid sequences and share transmembrane domains and sequence signatures for nucleoside triphosphate binding"].
 That family contains TraG of RP4, TrwB of R388, TraD of F, and VirD4 of the
 *Agrobacterium* T-DNA system, which is the correspondence
 `modules/bacterial_type_iv_secretion_apparatus.yaml` uses when it grounds the
@@ -22,18 +22,18 @@ coupling-protein annoton on TraD and VirD4 together.
 
 The C-terminal tail is the specificity determinant. Truncating it broadens the
 range of relaxosomes TraD will serve while reducing transfer of F itself
-[PMID:9811665 "The change in specificity was due to a loss of some amino acids in the carboxyl terminus of TraD that resulted in a broadening of the range of mobilizable relaxosomes at the expense of a decrease in the efficiency of F-plasmid transfer."].
+[source: PMID:9811665 "The change in specificity was due to a loss of some amino acids in the carboxyl terminus of TraD that resulted in a broadening of the range of mobilizable relaxosomes at the expense of a decrease in the efficiency of F-plasmid transfer."].
 
 ## The relaxosome contact is structurally resolved
 
 TraD binds the relaxosome component TraM. This was first shown in vitro
-[PMID:9324263 "the affinity of TraM to TraD was studied in vitro by an overlay assay and by affinity chromatography."]
+[source: PMID:9324263 "the affinity of TraM to TraD was studied in vitro by an overlay assay and by affinity chromatography."]
 and later resolved crystallographically, with the TraD C-terminal peptide bound
 in four symmetry-related grooves on a TraM tetramer
-[PMID:18717787 "The structure reveals the TraD C-terminal peptide bound to each of four symmetry-related grooves on the surface of the TraM tetramer."].
+[source: PMID:18717787 "The structure reveals the TraD C-terminal peptide bound to each of four symmetry-related grooves on the surface of the TraM tetramer."].
 The interaction is required in vivo, which is the evidence behind the existing
 GOA conjugation annotation
-[PMID:18717787 "Mutational analysis indicates that these interactions are specific and required for efficient F conjugation in vivo."].
+[source: PMID:18717787 "Mutational analysis indicates that these interactions are specific and required for efficient F conjugation in vivo."].
 
 The same paper describes TraD as "a hexameric ring ATPase that forms the
 cytoplasmic face of the conjugative pore", and UniProt records that it "May
@@ -48,11 +48,11 @@ protein (UniProt Q04230), which is the biochemically characterised member:
 - Its structure is a hexamer with a central channel resembling ring helicases
   and F1-ATPase [PMID:11214325].
 - It is a DNA-dependent ATPase
-  [PMID:15919815 "In this work, we characterize a DNA-dependent ATPase activity for TrwBDeltaN70."],
+  [source: PMID:15919815 "In this work, we characterize a DNA-dependent ATPase activity for TrwBDeltaN70."],
   with the hexameric architecture established crystallographically
-  [PMID:15919815 "TrwBDeltaN70 crystallographic structure revealed a hexamer with six equivalent subunits and a central channel."].
+  [source: PMID:15919815 "TrwBDeltaN70 crystallographic structure revealed a hexamer with six equivalent subunits and a central channel."].
 - TrwB is itself described as recruiting the relaxosome
-  [PMID:11214325 "This large multimeric protein is responsible for recruiting the relaxosome DNA-protein complex"],
+  [source: PMID:11214325 "This large multimeric protein is responsible for recruiting the relaxosome DNA-protein complex"],
   the same role TraD plays for F, so the functional correspondence is not merely
   one of sequence.
 

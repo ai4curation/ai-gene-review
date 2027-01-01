@@ -11,14 +11,14 @@ The gene has a genuine second function. Its bacterial-specific zinc domain binds
 the coding regions of the accA and accD mRNAs and represses their translation,
 with acetyl-CoA relieving the repression and mRNA binding reciprocally inhibiting
 catalysis
-[PMID:19965770 "Carboxyltransferase binds the coding regions of both subunit mRNAs and inhibits translation, an inhibition that is relieved by the substrate acetyl-CoA."],
+[source: PMID:19965770 "Carboxyltransferase binds the coding regions of both subunit mRNAs and inhibits translation, an inhibition that is relieved by the substrate acetyl-CoA."],
 through the zinc finger whose four cysteines are needed for both activities
-[PMID:19965770 "This interaction is mediated by a zinc finger on the beta-subunit; mutation of the four cysteines to alanine diminished nucleic acid binding and catalytic activity."].
+[source: PMID:19965770 "This interaction is mediated by a zinc finger on the beta-subunit; mutation of the four cysteines to alanine diminished nucleic acid binding and catalytic activity."].
 That is modelled as a second core function (mRNA binding, negative regulation of
 translation). The separate DNA-binding row is marked over-annotated: the same
 surface binds DNA in vitro, but cooperatively and nonspecifically, and DNA acts as
 a competitive inhibitor of catalysis
-[PMID:18156466 "Half-maximal saturation of different single-stranded or double-stranded DNA constructs is seen at 0.5-1.0 muM, and binding is cooperative and nonspecific."],
+[source: PMID:18156466 "Half-maximal saturation of different single-stranded or double-stranded DNA constructs is seen at 0.5-1.0 muM, and binding is cooperative and nonspecific."],
 which is a polyanion effect rather than a function. `GO:0009329` keeps its
 misleading label but is defined as the alpha2beta2 carboxyltransferase that is part
 of ACC, so it is accepted.

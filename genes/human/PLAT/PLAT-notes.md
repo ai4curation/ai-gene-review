@@ -13,10 +13,7 @@ runs no synthesis step. Marked `relevance: NONE`; the research below is by hand.
 
 ## Core function
 
-tPA is the fibrin-selective activator of plasminogen: [UniProtKB:P00750 "Converts the
-abundant, but inactive, zymogen plasminogen to plasmin by hydrolyzing a single Arg-Val
-bond in plasminogen"], EC 3.4.21.68, [UniProtKB:P00750 "Reaction=Specific cleavage of
-Arg-|-Val bond in plasminogen to form plasmin."]. It is a secreted heterodimer of chains
+tPA is the fibrin-selective activator of plasminogen: [source: file:human/PLAT/PLAT-uniprot.txt "Converts the abundant, but inactive, zymogen plasminogen to plasmin by hydrolyzing a single Arg-Val bond in plasminogen"], EC 3.4.21.68, [source: file:human/PLAT/PLAT-uniprot.txt "Reaction=Specific cleavage of Arg-|-Val bond in plasminogen to form plasmin."]. It is a secreted heterodimer of chains
 A and B held by a disulfide bond, and its activation of plasminogen is accelerated by
 fibrin, which is what makes clot lysis local. UniProt also records a block-to-polyspermy
 role in the zona reaction, by similarity only (`ECO:0000250|UniProtKB:P19637`).
@@ -70,8 +67,7 @@ The first version of these notes read this row as contradicting its own referenc
 for its deletion. That was an inversion. The row is **negated**: GOA carries it as
 `NOT|located_in` (`PLAT-goa.tsv` line 51), and the review file records `negated: true`. It
 therefore asserts that tPA is *not* in the extracellular matrix, which is exactly what the
-reference says: [PMID:1632457 "t-PA is present inside the cells, or at the cell surface, but
-is never associated with the extracellular matrix."]
+reference says: [source: PMID:1632457 "t-PA is present inside the cells, or at the cell surface, but is never associated with the extracellular matrix."]
 
 BHF-UCL read that one sentence and made precisely the three rows it licenses — `located_in`
 cytoplasm, `located_in` cell surface, and `NOT|located_in` extracellular matrix. Nothing was
@@ -87,9 +83,7 @@ row contradicts its own reference" should always be checked against the qualifie
 because a negated row is *supposed* to contradict the positive reading.
 
 **`GO:0045861` negative regulation of proteolysis, IDA, PMID:1695900** puts the inhibitor's
-role on its target. The paper is about PAI-1 and vitronectin and says so: [PMID:1695900 "In
-an attempt to alter the specificity of PAI-1 from an inhibitor of the fibrinolytic system to
-an inhibitor of coagulation"]. tPA does not negatively regulate proteolysis; it is the
+role on its target. The paper is about PAI-1 and vitronectin and says so: [source: PMID:1695900 "In an attempt to alter the specificity of PAI-1 from an inhibitor of the fibrinolytic system to an inhibitor of coagulation"]. tPA does not negatively regulate proteolysis; it is the
 proteolysis being regulated. `SERPINE1-goa.tsv` carries this term on two rows, and one of them
 is the **identical** annotation from the **identical** reference by the **identical** group
 (IDA, PMID:1695900, BHF-UCL), which is the criterion this batch uses for a confident

@@ -24,56 +24,56 @@ localization.
 - TAX-4 (alpha) and TAX-2 (beta) form a **heteromeric CNG channel** when co-expressed in HEK293 cells;
   **TAX-2 does not form a channel on its own**. Native channels are likely TAX-4/TAX-2 hetero-oligomers,
   "with TAX-4 as the alpha subunit and TAX-2 acting as a modifying beta subunit."
-  [PMID:10064800 "Here we show that TAX-4 and TAX-2 form a heteromeric channel when expressed in HEK293 cells, but TAX-2 does not form a channel on its own."]
-  [PMID:10064800 "with TAX-4 as the alpha subunit and TAX-2 acting as a modifying beta subunit."]
+  [source: PMID:10064800 "Here we show that TAX-4 and TAX-2 form a heteromeric channel when expressed in HEK293 cells, but TAX-2 does not form a channel on its own."]
+  [source: PMID:10064800 "with TAX-4 as the alpha subunit and TAX-2 acting as a modifying beta subunit."]
 - TAX-2 is "most closely related to the beta subunits of the rod phototransduction channels."
-  [PMID:10064800 "TAX-2 is most closely related to the beta subunits of the rod phototransduction channels."]
+  [source: PMID:10064800 "TAX-2 is most closely related to the beta subunits of the rod phototransduction channels."]
 - The heteromer **tunes ligand sensitivity**: "The heteromeric TAX-4/TAX-2 channel is 25-fold less sensitive
   to cGMP than the TAX-4 channel, but it remains highly selective for cGMP over cAMP." The heteromer and TAX-4
   homomer also differ in divalent-cation block and single-channel properties.
-  [PMID:10064800 "The heteromeric TAX-4/TAX-2 channel is 25-fold less sensitive to cGMP than the TAX-4 channel, but it remains highly selective for cGMP over cAMP."]
+  [source: PMID:10064800 "The heteromeric TAX-4/TAX-2 channel is 25-fold less sensitive to cGMP than the TAX-4 channel, but it remains highly selective for cGMP over cAMP."]
 - Original genetics: "The tax-2 and tax-4 genes of C. elegans encode two subunits of a cyclic nucleotide-gated
   channel that is required for chemosensation, thermosensation and normal axon outgrowth of some sensory neurons."
-  [PMID:9486798 "The tax-2 and tax-4 genes of C. elegans encode two subunits of a cyclic nucleotide-gated channel that is required for chemosensation, thermosensation and normal axon outgrowth of some sensory neurons."]
+  [source: PMID:9486798 "The tax-2 and tax-4 genes of C. elegans encode two subunits of a cyclic nucleotide-gated channel that is required for chemosensation, thermosensation and normal axon outgrowth of some sensory neurons."]
 
 ### Localization — CORE
 - Channel acts at the **plasma membrane / sensory cilia** of ciliated neurons. Ciliary targeting is
   subunit- and cell-specific; sequences required for ciliary targeting/localization of the TAX-2 CNGB and
   TAX-4 CNGA subunits have been mapped, and ciliary localization of the two subunits is interdependent.
-  [PMID:23886944 "identify sequences required for efficient ciliary targeting and localization of the TAX-2 CNGB and TAX-4 CNGA subunits."]
-  [PMID:23886944 "TAX-2 and TAX-4 are relatively immobile in specific sensory cilia subcompartments"]
+  [source: PMID:23886944 "identify sequences required for efficient ciliary targeting and localization of the TAX-2 CNGB and TAX-4 CNGA subunits."]
+  [source: PMID:23886944 "TAX-2 and TAX-4 are relatively immobile in specific sensory cilia subcompartments"]
 - The alpha subunit TAX-4::GFP is "partly localized at the sensory endings of these neurons."
-  [PMID:8893027 "The Tax-4::GFP fusion is partly localized at the sensory endings of these neurons."] (alpha subunit; supports plasma-membrane/sensory-ending localization of the channel)
+  [source: PMID:8893027 "The Tax-4::GFP fusion is partly localized at the sensory endings of these neurons."] (alpha subunit; supports plasma-membrane/sensory-ending localization of the channel)
 
 ### Sensory physiology / behavior (channel-dependent) — NON-CORE (downstream of channel activity)
 - **Chemotaxis**: "tax-2 activity is required in the adult stage for normal chemotaxis to NaCl and odorants."
-  [PMID:9486798 "tax-2 activity is required in the adult stage for normal chemotaxis to NaCl and odorants."]
+  [source: PMID:9486798 "tax-2 activity is required in the adult stage for normal chemotaxis to NaCl and odorants."]
 - **Sensory axon maintenance**: "tax-2 and tax-4 are required for the maintenance of correct axon structure";
   a ts tax-2 allele shows tax-2 activity is required in the adult to preserve axon morphology.
-  [PMID:9486798 "these results indicate that tax-2 and tax-4 are required for the maintenance of correct axon structure"]
+  [source: PMID:9486798 "these results indicate that tax-2 and tax-4 are required for the maintenance of correct axon structure"]
 - **Oxygen sensing / aerotaxis / hyperoxia**: "Avoidance of high oxygen levels by C. elegans requires the sensory
   cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."
-  [PMID:15220933 "Avoidance of high oxygen levels by C. elegans requires the sensory cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."]
+  [source: PMID:15220933 "Avoidance of high oxygen levels by C. elegans requires the sensory cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."]
 - **O2-evoked cGMP/Ca2+ dynamics & feedback**: "Increased cGMP leads to a sustained Ca(2+) response in the neuron
   that depends on cGMP-gated ion channels"; "Elevated levels of cGMP and Ca(2+) stimulate competing negative
   feedback loops that shape cGMP dynamics."
-  [PMID:23940325 "Increased cGMP leads to a sustained Ca(2+) response in the neuron that depends on cGMP-gated ion channels."]
-  [PMID:23940325 "Elevated levels of cGMP and Ca(2+) stimulate competing negative feedback loops that shape cGMP dynamics."]
+  [source: PMID:23940325 "Increased cGMP leads to a sustained Ca(2+) response in the neuron that depends on cGMP-gated ion channels."]
+  [source: PMID:23940325 "Elevated levels of cGMP and Ca(2+) stimulate competing negative feedback loops that shape cGMP dynamics."]
 - **Phototransduction (G-protein/cGMP pathway)**: light-evoked dark current in ASJ "was absent in the CNG channel
   mutants tax-2 and tax-4"; LITE-1-dependent photocurrent "also required the GC DAF-11 and the CNG channel TAX-2 and TAX-4."
-  [PMID:20436480 "This dark current was apparently carried by CNG channels, as it can be blocked by the CNG channel-specific inhibitor L-cis-diltiazem and was absent in the CNG channel mutants tax-2 and tax-4"]
-  [PMID:20436480 "the LITE-1-dependent photocurrent in ASI also required the GC DAF-11 and the CNG channel TAX-2 and TAX-4"]
+  [source: PMID:20436480 "This dark current was apparently carried by CNG channels, as it can be blocked by the CNG channel-specific inhibitor L-cis-diltiazem and was absent in the CNG channel mutants tax-2 and tax-4"]
+  [source: PMID:20436480 "the LITE-1-dependent photocurrent in ASI also required the GC DAF-11 and the CNG channel TAX-2 and TAX-4"]
 - **Thermosensation/thermotaxis**: tax-2/tax-4 essential for thermosensation (PMID:10064800; PMID:9486798).
   PMID:7630402 (Mori & Ohshima 1995, the WormBase original ref for thermosensory behavior) is the thermotaxis
   neural-circuit paper; full text not in cache and the abstract centers on AFD/AIY/AIZ, but tax-2 was isolated
   as a thermotaxis-abnormal (*tax*) mutant and its thermosensory requirement is independently established.
 - **Chemosensory control of gene expression / neuroendocrine signaling**: ASJ chemosensation of P. aeruginosa
   metabolites "induces expression of the neuromodulator DAF-7/TGF-β"; TAX-2/TAX-4 is the ASJ chemosensory channel upstream.
-  [PMID:25303524 "induces expression of the neuromodulator DAF-7/TGF-β"]
+  [source: PMID:25303524 "induces expression of the neuromodulator DAF-7/TGF-β"]
 - **Thermosensory-neuron gene expression / morphology**: CMK-1 and TAX-4 (the channel TAX-2 co-forms) "regulate
   gene expression, morphology, and functions of the AFD thermosensory neurons"; TAX-4 activity is required during
   larval stages to maintain adult gene expression. (Abstract foregrounds TAX-4; TAX-2 is the obligate partner subunit.)
-  [PMID:14711416 "the TAX-4 cyclic nucleotide-gated channel regulate gene expression, morphology, and functions of the AFD thermosensory neurons"]
+  [source: PMID:14711416 "the TAX-4 cyclic nucleotide-gated channel regulate gene expression, morphology, and functions of the AFD thermosensory neurons"]
 
 ## NOT known / uncertain (knowledge gaps)
 1. **Mechanism of beta-subunit modulation.** How TAX-2 lowers cGMP sensitivity ~25-fold and alters divalent-cation

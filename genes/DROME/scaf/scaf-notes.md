@@ -18,13 +18,13 @@ UniProt record, the FlyBase report, PAINT files, and a new triad check.
   His57 -> Ser465, Asp102 retained (D515), Gly193 -> F597, Ser195 motif
   GDSGGP -> FDVGSA. psh retains all four. Supports the NOT peptidase rows and
   the REMOVE of the IEA proteolysis row.
-- Rousset 2010 abstract: [PMID:20530545 "Some proteins of this family, like Scaf, bear an inactive catalytic site"].
+- Rousset 2010 abstract: [source: PMID:20530545 "Some proteins of this family, like Scaf, bear an inactive catalytic site"].
 
 ### Function
-- JNK target and negative-feedback antagonist: [PMID:20530545 "We finally demonstrate that scaf acts as an antagonist by negatively regulating JNK activity."]
+- JNK target and negative-feedback antagonist: [source: PMID:20530545 "We finally demonstrate that scaf acts as an antagonist by negatively regulating JNK activity."]
   Added NEW GO:0046329 negative regulation of JNK cascade (IMP, PMID:20530545).
 - Egfr represses scaf in the lateral epidermis; scaf suppresses dpp/pMad:
-  [PMID:28628612 "These observations support a role for Scaf as a suppressor of Dpp signaling in the dorsal ectoderm."]
+  [source: PMID:28628612 "These observations support a role for Scaf as a suppressor of Dpp signaling in the dorsal ectoderm."]
 - Laminin A polarity, germ-band retraction, dorsal closure (PMID:20379222);
   thorax closure (PMID:25737837); radiation-induced hinge-to-pouch fate change
   (PMID:42531335). All kept.

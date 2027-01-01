@@ -23,8 +23,7 @@ Sources read:
 Key findings:
 - Core: AMP-activated protein kinase activity [GO:0004679] in the AMPK heterotrimer [GO:0031588], cytosol; cellular
   response to glucose starvation and negative regulation of TORC1 signaling (TSC2, Raptor, WDR24 phosphorylation)
-  [PMID:14651849 "Under energy starvation conditions, the AMP-activated protein kinase (AMPK) phosphorylates TSC2 and
-  enhances its activity."]; positive regulation of autophagy via ULK1; negative regulation of lipid biosynthesis
+  [source: PMID:14651849 "Under energy starvation conditions, the AMP-activated protein kinase (AMPK) phosphorylates TSC2 and enhances its activity."]; positive regulation of autophagy via ULK1; negative regulation of lipid biosynthesis
   (ACC, HMGCR); CAMKK-AMPK signaling cascade [PMID:26103054].
 
 Source defects recorded:
@@ -49,8 +48,7 @@ Other decisions:
 
 Isoform-specific differences from PRKAA2:
 - Nucleus and nucleoplasm are non-core for alpha1 (mainly cytoplasmic; nuclear only under stress or disease)
-  [PMID:9693118 "By all three methods a significant proportion of alpha2, but not alpha1, is localized in the
-  nucleus."] but accepted for alpha2.
+  [source: PMID:9693118 "By all three methods a significant proportion of alpha2, but not alpha1, is localized in the nucleus."] but accepted for alpha2.
 - PRKAA1 carries the CAMKK-AMPK cascade rows, the ALDH7A1 membrane-recruitment rows, the UFL1/T cell rows and the
   Huntington's disease rows; these reflect what was studied, not proven isoform selectivity.
 

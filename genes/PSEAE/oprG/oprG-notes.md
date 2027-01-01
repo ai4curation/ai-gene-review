@@ -14,20 +14,12 @@ UniProt (PMID:21124774 and PMID:26655471, both full text, cached with `just fetc
 
 ## Literature
 
-- Channel activity and regulation (seed paper): [PMID:19486157 "Planar bilayer studies indicated that
-  purified OprG formed cationic-selective channels with a conductance of 500 pS in 1 M KCl"]; anaerobic,
-  ANR-dependent expression [PMID:19486157 "OprG was highly transcribed in anaerobic environments rich in iron
-  via the ANR regulator"]; no role in iron or antibiotic uptake [PMID:19486157 "contrary to previous
-  reports, OprG did not appear to be involved in either iron or antibiotic uptake"]; cytotoxicity phenotype
-  [PMID:19486157 "In the absence of OprG, P. aeruginosa was significantly less cytotoxic toward human
-  bronchial epithelial cells."] (an indirect phenotype, not annotated).
-- Structure: [PMID:21124774 "OprG forms an eight-stranded β-barrel with a hydrophobic channel that leads
-  from the extracellular surface to a lateral opening in the barrel wall."]; the authors proposed transport
+- Channel activity and regulation (seed paper): [source: PMID:19486157 "Planar bilayer studies indicated that purified OprG formed cationic-selective channels with a conductance of 500 pS in 1 M KCl"]; anaerobic,
+  ANR-dependent expression [source: PMID:19486157 "OprG was highly transcribed in anaerobic environments rich in iron via the ANR regulator"]; no role in iron or antibiotic uptake [source: PMID:19486157 "contrary to previous reports, OprG did not appear to be involved in either iron or antibiotic uptake"]; cytotoxicity phenotype
+  [source: PMID:19486157 "In the absence of OprG, P. aeruginosa was significantly less cytotoxic toward human bronchial epithelial cells."] (an indirect phenotype, not annotated).
+- Structure: [source: PMID:21124774 "OprG forms an eight-stranded β-barrel with a hydrophobic channel that leads from the extracellular surface to a lateral opening in the barrel wall."]; the authors proposed transport
   of small hydrophobic molecules.
-- Substrates: [PMID:26655471 "we reconstituted the purified protein into liposomes and found it to
-  facilitate the transport of small amino acids such as glycine, alanine, valine, and serine, which was
-  confirmed by Pseudomonas growth assays."]. The lateral-gate hypothesis was not supported [PMID:26655471
-  "The interfacial prolines did not form a lateral gate in these structures"].
+- Substrates: [source: PMID:26655471 "we reconstituted the purified protein into liposomes and found it to facilitate the transport of small amino acids such as glycine, alanine, valine, and serine, which was confirmed by Pseudomonas growth assays."]. The lateral-gate hypothesis was not supported [source: PMID:26655471 "The interfacial prolines did not form a lateral gate in these structures"].
 
 ## Node PTN005107949
 

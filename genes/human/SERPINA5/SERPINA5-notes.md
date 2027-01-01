@@ -13,18 +13,12 @@ hand; no `-deep-research-*` file exists for this gene.
 ## What the protein is
 
 PCI is a heparin-dependent serpin with an unusually broad target range, acting in
-secretions as well as in plasma: [UniProtKB:P05154 "FUNCTION: Heparin-dependent serine
-protease inhibitor acting in body fluids and secretions. Inactivates serine proteases by
-binding irreversibly to their serine activation site."]
+secretions as well as in plasma: [source: file:human/SERPINA5/SERPINA5-uniprot.txt "FUNCTION: Heparin-dependent serine protease inhibitor acting in body fluids and secretions. Inactivates serine proteases by binding irreversibly to their serine activation site."]
 
 Its targets cross both arms of haemostasis, and UniProt is unusually explicit that the same
 protein pulls in opposite directions. It is procoagulant because
-[UniProtKB:P05154 "Acts as a procoagulant and pro-inflammatory factor by inhibiting the
-anticoagulant activated protein C factor as well as the generation of activated protein C
-factor by the thrombin/thrombomodulin complex."], and simultaneously
-[UniProtKB:P05154 "Acts as an anticoagulant factor by inhibiting blood coagulation factors
-like prothrombin, factor XI, factor Xa, plasma kallikrein and fibrinolytic enzymes such as
-tissue- and urinary-type plasminogen activators."] That last clause is why it belongs in
+[source: file:human/SERPINA5/SERPINA5-uniprot.txt "Acts as a procoagulant and pro-inflammatory factor by inhibiting the anticoagulant activated protein C factor as well as the generation of activated protein C factor by the thrombin/thrombomodulin complex."], and simultaneously
+[source: file:human/SERPINA5/SERPINA5-uniprot.txt "Acts as an anticoagulant factor by inhibiting blood coagulation factors like prothrombin, factor XI, factor Xa, plasma kallikrein and fibrinolytic enzymes such as tissue- and urinary-type plasminogen activators."] That last clause is why it belongs in
 this batch.
 
 ## The finding: ten complexes, no process
@@ -100,11 +94,7 @@ than overwritten, because the two claims are not the same claim.
   is independent of `GO:0051918`: neither entails the other, verified against the ontology,
   so the retarget was a substitution rather than a generalisation.
 - **Human evidence**, not just the curated statement. The attached reference measured it:
-  in two men whose PCI is functionally inactive, [PMID:10340997 "In contrast, uPA and tPA
-  proteolytic activities in these two samples were 20-60-fold higher than that from normal
-  volunteers."] and [PMID:10340997 "Similarly, >90% of PCI-tPA complex was formed after 30
-  min of heparin stimulation in normal seminal plasma but no response was observed in the
-  two patient samples."] Loss of the inhibitor raises activator activity, measured in
+  in two men whose PCI is functionally inactive, [source: PMID:10340997 "In contrast, uPA and tPA proteolytic activities in these two samples were 20-60-fold higher than that from normal volunteers."] and [source: PMID:10340997 "Similarly, >90% of PCI-tPA complex was formed after 30 min of heparin stimulation in normal seminal plasma but no response was observed in the two patient samples."] Loss of the inhibitor raises activator activity, measured in
   humans.
 
 **Deliberately not proposed: a coagulation term.** PCI's coagulation effects point both

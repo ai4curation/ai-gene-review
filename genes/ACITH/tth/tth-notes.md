@@ -7,7 +7,7 @@ analysis in `ACIF2/tth/tth-bioinformatics/RESULTS.md` (script `compare_teth.py`)
 - UniProt A0A5P9XPU3 is 235 aa (TrEMBL, PE 4), with no signal peptide; it is the conceptual
   translation of GCD22_00683 (CP045571.1:619853..620560) from a PacBio-only assembly.
 - It covers only the central part of the TetH propeller
-  [file:ACIF2/tth/tth-bioinformatics/RESULTS.md "A0A5P9XPU3 (A. thiooxidans ATCC 19377, GCD22_00683): 140/235 = 59.6% identity; covers 47.1% of B7J3C9."].
+  [source: file:ACIF2/tth/tth-bioinformatics/RESULTS.md "A0A5P9XPU3 (A. thiooxidans ATCC 19377, GCD22_00683): 140/235 = 59.6% identity; covers 47.1% of B7J3C9."].
   The upstream ORF GCD22_00682 (QFX95165, 107 aa) holds the signal-peptide N-terminus in
   another frame, and no convincing C-terminal (B7J3C9 350-499 equivalent) segment was found
   within 2 kb downstream (only a noise-level 11/31, 35% frame +1 hit to B7J3C9 341-375): a frame-shifted, C-terminally truncated tth copy (pseudogene or assembly indel error;
@@ -22,8 +22,8 @@ analysis in `ACIF2/tth/tth-bioinformatics/RESULTS.md` (script `compare_teth.py`)
 
 ## Relevant A. thiooxidans literature (other strains)
 - Marine strain SH TetH is outer-membrane associated, unlike earlier periplasmic reports for
-  A. thiooxidans [PMID:29303046 "Although 4THases from A. thiooxidans and the closely related Acidithiobacillus caldus strain have been reported to be periplasmic enzymes, SH-Tth seems to be localized on the outer membrane of the cell, and acts as a peripheral protein."].
-- In A. thiooxidans tetH and doxDA are clustered [PMID:37761912 "thiooxidans, the tetH and doxDA genes are found in a cluster (Figure 4), whereas they are located separately in the genomes of the iron-oxidizing strains A."].
+  A. thiooxidans [source: PMID:29303046 "Although 4THases from A. thiooxidans and the closely related Acidithiobacillus caldus strain have been reported to be periplasmic enzymes, SH-Tth seems to be localized on the outer membrane of the cell, and acts as a peripheral protein."].
+- In A. thiooxidans tetH and doxDA are clustered [source: PMID:37761912 "thiooxidans, the tetH and doxDA genes are found in a cluster (Figure 4), whereas they are located separately in the genomes of the iron-oxidizing strains A."].
 
 ## Annotation decisions
 - No GOA rows and no NEW annotations: I do not transfer tetrathionate hydrolase activity or any

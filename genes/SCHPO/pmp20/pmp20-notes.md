@@ -9,18 +9,12 @@
 - The decisive target-specific evidence is the recombinant-protein study. It reports
   that “peroxidase activity was not observed for PMP20” and that Pmp20 inhibited
   thermal aggregation of citrate synthase, although more weakly than Tpx
-  [PMID:20356456, “However, peroxidase activity was not observed for PMP20
-  (peroxisomal membrane protein 20).”; “TPx, PMP20, and GPx inhibited thermal
-  aggregation of citrate synthase at 43(o)C, but BCP failed to inhibit the
-  aggregation. The chaperone activities of PMP20 and GPx were weaker than that of
-  TPx.”]. The cached record is abstract-only, but these statements directly describe
+  [source: PMID:20356456 "However, peroxidase activity was not observed for PMP20 (peroxisomal membrane protein 20)."] [source: PMID:20356456 "TPx, PMP20, and GPx inhibited thermal aggregation of citrate synthase at 43(o)C, but BCP failed to inhibit the aggregation. The chaperone activities of PMP20 and GPx were weaker than that of TPx."]. The cached record is abstract-only, but these statements directly describe
   both assays.
 - The existing reproducible analysis independently supports catalytic divergence:
   Pmp20 contains C43 but no candidate resolving cysteine, and the resolving C31 of
   active Prx5 O43099 aligns to Pmp20 V22
-  [file:SCHPO/pmp20/pmp20-bioinformatics/RESULTS.md, “Active-control resolving
-  positions do **not** map to cysteine in `pmp20`”; “vs `prx5_o43099` resolving C31
-  -> `V22`”]. This supports the structured residue claim but is not substituted for
+  [source: file:SCHPO/pmp20/pmp20-bioinformatics/RESULTS.md "Active-control resolving positions do **not** map to cysteine in `pmp20`"] [source: file:SCHPO/pmp20/pmp20-bioinformatics/RESULTS.md "vs `prx5_o43099` resolving C31 -> `V22`"]. This supports the structured residue claim but is not substituted for
   the direct negative assay.
 - PAINT nodes were assessed as ancestral assertions rather than pairwise donor lists.
   PTN001625584 is defensible for cytoplasm and a broad oxidative-stress response, but

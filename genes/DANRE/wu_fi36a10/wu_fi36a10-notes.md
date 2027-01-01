@@ -16,10 +16,10 @@ OpenAI key is invalid). I searched Europe PMC myself for "magi3a", "magi3b",
 - **America et al. 2022 (PMID:35649360)**, which calls this gene "magi3a". The paper's magi3a probe
   primers match wu:fi36a10 with 0 mismatches and magi3b with 7-8 mismatches
   (file:DANRE/wu_fi36a10/wu_fi36a10-bioinformatics/RESULTS.md).
-  - [PMID:35649360 "the PDZ proteins membrane-associated guanylate kinase, WW, and PDZ domain containing 3 (Magi3a) and discs large MAGUK scaffold protein 4 (Dlg4a) bound to Gpr124 via its C-terminal ETTV motif."]
-  - [PMID:35649360 "Targeting magi3a, magi3b, or dlg4b, but not dlg4a, partially impaired brain vascularization (Figures 4H and 4I), in agreement with the expression data."]
-  - [PMID:35649360 "This lack of additive effect suggests that Dlg4b, Magi3a, and Magi3b act within the same pathway, in which they are individually required."]
-  - [PMID:35649360 "Not unexpectedly, the ETTV motif of mouse and human GPR124 also interacted with Dlg4a and Magi3a in a yeast two-hybrid assay (Figure 5D)."]
+  - [source: PMID:35649360 "the PDZ proteins membrane-associated guanylate kinase, WW, and PDZ domain containing 3 (Magi3a) and discs large MAGUK scaffold protein 4 (Dlg4a) bound to Gpr124 via its C-terminal ETTV motif."]
+  - [source: PMID:35649360 "Targeting magi3a, magi3b, or dlg4b, but not dlg4a, partially impaired brain vascularization (Figures 4H and 4I), in agreement with the expression data."]
+  - [source: PMID:35649360 "This lack of additive effect suggests that Dlg4b, Magi3a, and Magi3b act within the same pathway, in which they are individually required."]
+  - [source: PMID:35649360 "Not unexpectedly, the ETTV motif of mouse and human GPR124 also interacted with Dlg4a and Magi3a in a yeast two-hybrid assay (Figure 5D)."]
 - Passing mentions: magi3a was knocked down with no effect on FVIIa in an adult vivo-morpholino
   screen (PMID:33134781). In PMID:34784297 it appears only as a background mutation in the
   sa10150 line. Neither is informative for function.

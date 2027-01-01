@@ -5,16 +5,12 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 ## Literature
 
 - Purified AlgT with E. coli core RNAP transcribes the algT promoter in vitro, and the
-  activity depends on its -35 region [PMID:7644517 "The purified protein, in the presence of
-  E. coli RNA polymerase core enzyme, was able to initiate transcription of an algT
-  promoter"].
+  activity depends on its -35 region [source: PMID:7644517 "The purified protein, in the presence of E. coli RNA polymerase core enzyme, was able to initiate transcription of an algT promoter"].
 - AlgT is required for initiation at the algR and algD promoters [PMID:7928961] and
   directly for algZ [PMID:14645293, full text]. Ten more AlgU promoters were mapped
   [PMID:11807066, full text].
 - Activation: MucA sequesters sigma-22. Cell wall stress releases it by AlgW- then
-  YaeL-dependent regulated intramembrane proteolysis [PMID:19226327 "these data indicate
-  that cell wall stress signals release sigma(22) by regulated intramembrane proteolysis
-  (RIP)"].
+  YaeL-dependent regulated intramembrane proteolysis [source: PMID:19226327 "these data indicate that cell wall stress signals release sigma(22) by regulated intramembrane proteolysis (RIP)"].
 - Downstream outputs: rpoH P3 and the heat response [PMID:9159526]; paraquat/heat
   resistance [PMID:7961422]; mexCD-oprJ induction [PMID:18838593]; biofilm via ppyR/psl
   (indirect) [PMID:20348252]; flagellar repression via fleQ [PMID:16291668].

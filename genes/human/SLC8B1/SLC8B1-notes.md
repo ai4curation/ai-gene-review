@@ -7,22 +7,15 @@ resident in the mitochondrial inner membrane and enriched in cristae. It is the 
 for Ca2+ efflux from the mitochondrial matrix.
 
 - Localisation and the founding functional identification:
-  [PMID:20018762 "we show that the Na(+)/Ca(2+) exchanger NCLX is enriched in mitochondria, where it
-  is localized to the cristae."]
-  [PMID:20018762 "our results converge to the conclusion that NCLX is the long-sought mitochondrial
-  Na(+)/Ca(2+) exchanger."]
-  [PMID:20018762 "NCLX-mediated mitochondrial Ca(2+) transport was inhibited, moreover, by CGP-37157
-  and exhibited Li(+) dependence, both hallmarks of mitochondrial Na(+)-dependent Ca(2+) efflux."]
+  [source: PMID:20018762 "we show that the Na(+)/Ca(2+) exchanger NCLX is enriched in mitochondria, where it is localized to the cristae."]
+  [source: PMID:20018762 "our results converge to the conclusion that NCLX is the long-sought mitochondrial Na(+)/Ca(2+) exchanger."]
+  [source: PMID:20018762 "NCLX-mediated mitochondrial Ca(2+) transport was inhibited, moreover, by CGP-37157 and exhibited Li(+) dependence, both hallmarks of mitochondrial Na(+)-dependent Ca(2+) efflux."]
 - Independent replication that NCLX (not LETM1) carries matrix Ca2+ extrusion:
-  [PMID:24898248 "We conclude that NCLX, but not LETM1, mediates Ca(2+) extrusion from mitochondria."]
+  [source: PMID:24898248 "We conclude that NCLX, but not LETM1, mediates Ca(2+) extrusion from mitochondria."]
 - Physiological consequences in beta cells:
-  [PMID:23056385 "These findings suggest that the mitochondrial Na(+)/Ca(2+) exchanger, NCLX, shapes
-  glucose-dependent mitochondrial and cytosolic Ca(2+) signals thereby regulating the temporal
-  pattern of insulin secretion in"]
+  [source: PMID:23056385 "These findings suggest that the mitochondrial Na(+)/Ca(2+) exchanger, NCLX, shapes glucose-dependent mitochondrial and cytosolic Ca(2+) signals thereby regulating the temporal pattern of insulin secretion in"]
 - Coupling to store-operated Ca2+ entry:
-  [PMID:28219928 "we reveal that SOCE is accompanied by a rise in cytosolic Na+ that is critical in
-  activating the mitochondrial Na+/Ca2+ exchanger (NCLX) causing enhanced mitochondrial Na+ uptake
-  and Ca2+ efflux."]
+  [source: PMID:28219928 "we reveal that SOCE is accompanied by a rise in cytosolic Na+ that is critical in activating the mitochondrial Na+/Ca2+ exchanger (NCLX) causing enhanced mitochondrial Na+ uptake and Ca2+ efflux."]
 
 The *Ca2+ efflux* role is about as well replicated as anything in mitochondrial Ca2+ biology. The
 part that is now in question is the **counterion**.
@@ -37,51 +30,38 @@ into an explicit challenge.
 
 ### Fan et al., Nature 2025 (PMID:40931067) — H+/Ca2+, not Na+/Ca2+
 
-[PMID:40931067 "Although proposed1 to mediate mito-NCX, NCLX, puzzlingly, lacks multiple
-Na+-coordinating residues conserved in NCX proteins"]
-[PMID:40931067 "Structural comparison indeed reveals that NCLX lacks the Na+-binding sites identified
-in MjNCX (Sext and Sint)."]
-[PMID:40931067 "Functional analyses further reveal an unexpected transport function of NCLX as a
-H+/Ca2+ exchanger, rather than as a Na+/Ca2+ exchanger as widely believed"]
-[PMID:40931067 "A key finding in this work is that NCLX functions as a H+/Ca2+ exchanger rather than
-a Na+/Ca2+ exchanger."]
+[source: PMID:40931067 "Although proposed1 to mediate mito-NCX, NCLX, puzzlingly, lacks multiple Na+-coordinating residues conserved in NCX proteins"]
+[source: PMID:40931067 "Structural comparison indeed reveals that NCLX lacks the Na+-binding sites identified in MjNCX (Sext and Sint)."]
+[source: PMID:40931067 "Functional analyses further reveal an unexpected transport function of NCLX as a H+/Ca2+ exchanger, rather than as a Na+/Ca2+ exchanger as widely believed"]
+[source: PMID:40931067 "A key finding in this work is that NCLX functions as a H+/Ca2+ exchanger rather than a Na+/Ca2+ exchanger."]
 
 They also report the most direct challenge to the functional literature — mito-NCX survives loss of
 NCLX, in four independently derived KO lines including two from another laboratory:
-[PMID:40931067 "These results demonstrate that mito-NCX remains intact in NCLX KO cells."]
+[source: PMID:40931067 "These results demonstrate that mito-NCX remains intact in NCLX KO cells."]
 
 ### Zhang et al., Nat Commun 2026 (PMID:42431881) — broader selectivity, not H+-specificity
 
 Same structural premise, different functional conclusion:
-[PMID:42431881 "While NCLX retains the canonical Ca²⁺-binding site, it lacks several key Na⁺-binding
-residues found in NCXs, suggesting broader ion selectivity. Consistently, cell-based Ca²⁺ uptake
-assays show that NCLX mediates Ca²⁺ exchange using Na⁺, K⁺, Li⁺, and potentially protons as
-counterions."]
-[PMID:42431881 "our assays indicate that NCLX operates as a non-selective cation/Ca²⁺ exchanger,
-capable of coupling Ca²⁺ transport to Na⁺, K⁺, Li⁺, and potentially H⁺."]
+[source: PMID:42431881 "While NCLX retains the canonical Ca²⁺-binding site, it lacks several key Na⁺-binding residues found in NCXs, suggesting broader ion selectivity. Consistently, cell-based Ca²⁺ uptake assays show that NCLX mediates Ca²⁺ exchange using Na⁺, K⁺, Li⁺, and potentially protons as counterions."]
+[source: PMID:42431881 "our assays indicate that NCLX operates as a non-selective cation/Ca²⁺ exchanger, capable of coupling Ca²⁺ transport to Na⁺, K⁺, Li⁺, and potentially H⁺."]
 
 Crucially, this study does **not** refute Na+ as a counterion — it demotes it from *the* counterion
 to *one of several*. And it explicitly declines to adjudicate the TMEM65 question:
-[PMID:42431881 "Although our study does not resolve this discrepancy, our structural and functional
-data demonstrate that NCLX possesses intrinsic Ca²⁺ exchange activity and likely remains an essential
-regulator of mitochondrial Ca²⁺ homeostasis."]
+[source: PMID:42431881 "Although our study does not resolve this discrepancy, our structural and functional data demonstrate that NCLX possesses intrinsic Ca²⁺ exchange activity and likely remains an essential regulator of mitochondrial Ca²⁺ homeostasis."]
 
 ### Counter-evidence that should not be forgotten
 
 Before the structures, mutagenesis mapped **distinct Na+- and Li+-selective residues** in the NCLX
 transport site — i.e. positive functional evidence that NCLX *does* have counterion-specific sites:
-[PMID:28130126 "We identified distinct Na+ and Li+ selective residues in the NCLX transport site."]
-[PMID:28130126 "In permeabilized cells, N149A, P152A, D153A, N467Q, S468T and G494S demonstrated
-normal Li+/Ca2+ exchange activity but a reduced Na+/Ca2+ exchange activity."]
+[source: PMID:28130126 "We identified distinct Na+ and Li+ selective residues in the NCLX transport site."]
+[source: PMID:28130126 "In permeabilized cells, N149A, P152A, D153A, N467Q, S468T and G494S demonstrated normal Li+/Ca2+ exchange activity but a reduced Na+/Ca2+ exchange activity."]
 
 And the Li+ anomaly itself was the founding observation:
-[PMID:15060069 "Surprisingly, NCLX catalyzes active Li(+)/Ca(2+) exchange, thereby explaining the
-exchange of these ions in mammalian tissues."]
+[source: PMID:15060069 "Surprisingly, NCLX catalyzes active Li(+)/Ca(2+) exchange, thereby explaining the exchange of these ions in mammalian tissues."]
 
 The two structure papers also flatly contradict each other on the counterion question. Fan et al.
 find monovalent cations do nothing:
-[PMID:40931067 "Imposing inward Na+ or K+ gradients across the oocyte membrane did not affect NCLX
-Ca2+ transport (Fig. 5f)"]
+[source: PMID:40931067 "Imposing inward Na+ or K+ gradients across the oocyte membrane did not affect NCLX Ca2+ transport (Fig. 5f)"]
 while Zhang et al. find Na+, K+ and Li+ all act as counterions. Both used heterologous expression;
 they disagree about the result, not merely about its interpretation.
 
@@ -90,9 +70,8 @@ they disagree about the result, not merely about its interpretation.
 1. NCLX is a bona fide Ca2+ exchanger with a conserved central Ca2+ site.
 2. It lacks the canonical Na+-coordinating residues.
 3. It assembles as a **trimer**, not a dimer:
-   [PMID:40931067 "adopts a trimeric assembly in both Ca2+-bound and -free conditions"]
-   [PMID:42431881 "The larger SEC fraction contained trimeric NCLX, whose structure was determined at
-   a resolution of 3.15 Å, with all three protomers adopting identical conformations"]
+   [source: PMID:40931067 "adopts a trimeric assembly in both Ca2+-bound and -free conditions"]
+   [source: PMID:42431881 "The larger SEC fraction contained trimeric NCLX, whose structure was determined at a resolution of 3.15 Å, with all three protomers adopting identical conformations"]
 
 Point 3 is a clean, independently replicated contradiction of the `GO:0042803 protein
 homodimerization activity` annotation (IPI, PMID:20018762). Self-association is right; the

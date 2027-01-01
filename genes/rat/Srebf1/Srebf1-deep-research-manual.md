@@ -13,17 +13,13 @@ reviewer from cached publications in `publications/` and the UniProt record
   537-557) separated by a short lumenal loop, and a cytoplasmic C-terminal regulatory
   domain [Srebf1-uniprot.txt FT TRANSMEM/DOMAIN].
 - Rat ADD1 was first cloned from an adipocyte cDNA library as a bHLH-leucine zipper
-  factor [PMID:8336713 "we have identified a novel member of the bHLH-leucine zipper
-  transcription factor family designated ADD1"] that "can function as a
+  factor [source: PMID:8336713 "we have identified a novel member of the bHLH-leucine zipper transcription factor family designated ADD1"] that "can function as a
   sequence-specific transcriptional activator" and activates through a binding site in
   the fatty acid synthase 5' flank [PMID:8336713].
 
 ## DNA binding and transcriptional activation
 
-- ADD1/SREBP1 has dual DNA specificity [PMID:7739539 "ADD1/SREBP1 has dual DNA sequence
-  specificity, binding to both an E-box motif (ATCACGTGA) and a non-E-box sequence
-  previously shown to be important in cholesterol metabolism, sterol regulatory element
-  1 (SRE-1; ATCACCCCAC)"]; it "activates transcription through both the carbohydrate
+- ADD1/SREBP1 has dual DNA specificity [source: PMID:7739539 "ADD1/SREBP1 has dual DNA sequence specificity, binding to both an E-box motif (ATCACGTGA) and a non-E-box sequence previously shown to be important in cholesterol metabolism, sterol regulatory element 1 (SRE-1; ATCACCCCAC)"]; it "activates transcription through both the carbohydrate
   response E-box element and SRE-1" [PMID:7739539]. An atypical tyrosine in the basic
   region controls SRE-1 recognition [PMID:7739539].
 - In rat adipocytes, a dominant-negative ADD1 showed that obesity-related FAS
@@ -37,9 +33,7 @@ reviewer from cached publications in `publications/` and the UniProt record
 ## Activation by regulated proteolysis
 
 - Nascent SREBP-1c sits in the ER membrane and moves to the Golgi in COPII vesicles for
-  two sequential cleavages [PMID:19158095 "Nascent SREBP-1c is synthesized and embedded
-  in the endoplasmic reticulum (ER) and must be transported to the Golgi in coatomer
-  protein II (COPII) vesicles"].
+  two sequential cleavages [source: PMID:19158095 "Nascent SREBP-1c is synthesized and embedded in the endoplasmic reticulum (ER) and must be transported to the Golgi in coatomer protein II (COPII) vesicles"].
 - In rat hepatocytes insulin selectively stimulates SREBP-1c (not SREBP-2) processing by
   Akt-dependent phosphorylation of the precursor, which increases binding of the
   SCAP-SREBP-1c complex to Sar1-Sec23/24 [PMID:19158095].

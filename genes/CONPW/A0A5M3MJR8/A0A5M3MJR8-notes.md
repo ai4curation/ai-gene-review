@@ -12,10 +12,10 @@ No deep-research provider was available. This file is a manual literature and re
 
 ## Literature
 - No paper characterizes this protein or any Coniophora pyruvate carboxylase.
-- Brown-rot oxalate biosynthesis (Fomitopsis palustris): oxalate comes mainly from oxaloacetate hydrolysis by oxaloacetase, fed by coupled TCA and glyoxylate cycles [PMID:11553780 "Thus, most oxalate is inferred to be produced from oxaloacetate and to be hydrolyzed by OXA involved in both recycling routes (C and D)."]. That model sources oxaloacetate from malate oxidation; it does not invoke pyruvate carboxylase, and PC activity was not reported.
-- In Aspergillus niger, oxalate forms by cytoplasmic hydrolysis of oxaloacetate [PMID:3132096 "The results are consistent with a cytoplasmic pathway of oxalate formation which does not involve the tricarboxylic acid cycle."]. In a cytosolic route, oxaloacetate would come from PC.
-- In brown-rot fungi, oxaloacetase expression goes up at hyphal fronts [PMID:27543342 "Near advancing hyphal fronts, oxaloacetase expression was up upregulated for both fungi"].
-- Yeast PC is cytosolic, and that paper describes the cytosolic location as unusual for fungi [PMID:2665820 "In contrast to the general situation in fungi, plants and animals, pyruvate carboxylase was found to be a cytosolic enzyme in both yeasts."]. PAINT nevertheless asserts cytosol at the Fungi node PTN001050931, seeded by S. cerevisiae Pyc1p/Pyc2p and Aspergillus nidulans PycA.
+- Brown-rot oxalate biosynthesis (Fomitopsis palustris): oxalate comes mainly from oxaloacetate hydrolysis by oxaloacetase, fed by coupled TCA and glyoxylate cycles [source: PMID:11553780 "Thus, most oxalate is inferred to be produced from oxaloacetate and to be hydrolyzed by OXA involved in both recycling routes (C and D)."]. That model sources oxaloacetate from malate oxidation; it does not invoke pyruvate carboxylase, and PC activity was not reported.
+- In Aspergillus niger, oxalate forms by cytoplasmic hydrolysis of oxaloacetate [source: PMID:3132096 "The results are consistent with a cytoplasmic pathway of oxalate formation which does not involve the tricarboxylic acid cycle."]. In a cytosolic route, oxaloacetate would come from PC.
+- In brown-rot fungi, oxaloacetase expression goes up at hyphal fronts [source: PMID:27543342 "Near advancing hyphal fronts, oxaloacetase expression was up upregulated for both fungi"].
+- Yeast PC is cytosolic, and that paper describes the cytosolic location as unusual for fungi [source: PMID:2665820 "In contrast to the general situation in fungi, plants and animals, pyruvate carboxylase was found to be a cytosolic enzyme in both yeasts."]. PAINT nevertheless asserts cytosol at the Fungi node PTN001050931, seeded by S. cerevisiae Pyc1p/Pyc2p and Aspergillus nidulans PycA.
 
 ## Review decisions (8 IEA rows)
 - Pyruvate carboxylase activity: ACCEPT. Catalytic activity: MODIFY to that term.

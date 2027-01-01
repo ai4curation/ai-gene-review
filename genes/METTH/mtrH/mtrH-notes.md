@@ -24,23 +24,16 @@ is not stated in the cached abstract of PMID:10338124.
 ## Biology
 
 - MtrH catalyses the first half-reaction, methyl transfer from methyl-H4MPT to the
-  cob(I)amide of MtrA [PMID:10338124 "We report here that the 34 kDa subunit MtrH catalyzes
-  the methylation reaction. MtrH was purified and shown to exhibit
-  methyltetrahydromethanopterin:cob(I)alamin methyltransferase activity."].
+  cob(I)amide of MtrA [source: PMID:10338124 "We report here that the 34 kDa subunit MtrH catalyzes the methylation reaction. MtrH was purified and shown to exhibit methyltetrahydromethanopterin:cob(I)alamin methyltransferase activity."].
 - It is related to the methyltetrahydrofolate:corrinoid methyltransferases MetH and AcsE
-  [PMID:10338124 "Sequence comparison revealed similarity of MtrH with MetH from Escherichia
-  coli and AcsE from Clostridium thermoaceticum"], and has the dihydropteroate synthase-like
+  [source: PMID:10338124 "Sequence comparison revealed similarity of MtrH with MetH from Escherichia coli and AcsE from Clostridium thermoaceticum"], and has the dihydropteroate synthase-like
   TIM barrel (InterPro IPR011005, Gene3D 3.20.20.20; AlphaFold2 models, PMID:38530900).
 - Mechanism of the whole complex: Co(I) nucleophilic attack on the N5-methyl of
   methyl-H4MPT, then demethylation of methyl-cob(III)amide by CoM (Na+-dependent)
-  [PMID:8001564; PMID:11248186 "demethylation being sodium ion-dependent"]. The
+  [source: PMID:11248186 "demethylation being sodium ion-dependent"] (PMID:8001564). The
   methylation half-reaction (MtrH) is therefore not the Na+-coupled step.
 - MtrH is the only soluble subunit, peripherally attached on the cytoplasmic side and
-  easily lost [PMID:38530900 "Soluble MtrH, hosting the binding site for methyl-H4MPT is
-  cytoplasmically attached to the residual MtrABCDEFG complex and easily lost during
-  preparation"; PMID:27342374 "selective removal of the only soluble subunit MtrH with the
-  membrane perturbing agent dimethyl maleic anhydride"; PMID:27324530 "MtrH as a peripheral
-  protein without a membrane anchor"]. No TRANSMEM feature in O27224.
+  easily lost [source: PMID:38530900 "Soluble MtrH, hosting the binding site for methyl-H4MPT is cytoplasmically attached to the residual MtrABCDEFG complex and easily lost during preparation"] [source: PMID:27342374 "selective removal of the only soluble subunit MtrH with the membrane perturbing agent dimethyl maleic anhydride"] [source: PMID:27324530 "MtrH as a peripheral protein without a membrane anchor"]. No TRANSMEM feature in O27224.
 - Modelled methyl-H4MPT site (M. marburgensis numbering): pterin at the bottom of the TIM
   barrel with conserved AspH102, AsnH128, AspH195, AsnH229 in H-bonding distance; MtrH is
   predicted to be a homodimer, like MtgA [PMID:38530900]. Delta H O27224 has D102, N128, D195,

@@ -23,10 +23,10 @@ ProtNLM2 files and prediction-evidence folders were not opened or used.
 **Evolutionary placement.** PANTHER PTHR11669:SF9 ("REPLICATION FACTOR C SUBUNIT 5"). PANTHER 19.0 classification files place S. cerevisiae RFC3 (P38629), human RFC5 (P40937), mouse Rfc5 (Q9D0F6) and Drosophila RfC3 (Q9VKW3) in the same subfamily, so the direct ortholog is budding-yeast Rfc3 (= human RFC5); symbol numbers do not track orthology across species. The family review interpro/panther/PTHR11669/PTHR11669-review.yaml places rfc3 in SF9 too; no disagreement. IBA nodes: PTN000186209 (clamp loader, RFC complex, repair), PTN000186208 (DNA-templated replication), PTN000912313 (Rad17/Ctf18/Elg1 RFC-like complexes, seeded by SGD:S000005234 = yeast RFC3). PAINT did not propagate clamp unloader activity to the small subunits; I read that as deliberate.
 
 **Evidence.**
-- [PMID:10588638 "Pulsed-field gel electrophoresis suggested that rfc3-1 cells had defects in DNA replication."]; checkpoints defective; "Association of Rfc3 and Rad17 in vivo".
-- [PMID:16040599 "No additional proteins were identified in these purified preparations, strongly suggesting that Elg1–RFC comprises the Elg1, Rfc2, Rfc3, Rfc4 and Rfc5 proteins only."]. The same paper only *suggests* unloading: "Alternatively, it has been suggested that the Elg1–RFC could function as a PCNA clamp unloader (6)."
-- [PMID:16040599 "Instead of PCNA, Rad17–RFC loads the 9-1-1 complex onto DNA."]
-- [PMID:10748208 "Processive synthesis occurred in the presence of PCNA, RFC, and Escherichia coli single strand DNA-binding protein (SSB) and required the presence of ATP."]
+- [source: PMID:10588638 "Pulsed-field gel electrophoresis suggested that rfc3-1 cells had defects in DNA replication."]; checkpoints defective; "Association of Rfc3 and Rad17 in vivo".
+- [source: PMID:16040599 "No additional proteins were identified in these purified preparations, strongly suggesting that Elg1–RFC comprises the Elg1, Rfc2, Rfc3, Rfc4 and Rfc5 proteins only."]. The same paper only *suggests* unloading: "Alternatively, it has been suggested that the Elg1–RFC could function as a PCNA clamp unloader (6)."
+- [source: PMID:16040599 "Instead of PCNA, Rad17–RFC loads the 9-1-1 complex onto DNA."]
+- [source: PMID:10748208 "Processive synthesis occurred in the presence of PCNA, RFC, and Escherichia coli single strand DNA-binding protein (SSB) and required the presence of ATP."]
 - [PMID:10704216 RFC required in reconstituted alternative excision repair].
 
 **Changes from previous review.**

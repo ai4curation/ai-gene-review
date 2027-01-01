@@ -1,7 +1,7 @@
 # AFP (human, P02771) — review notes
 
 Working journal for the PAINT + affinage review. Provenance is recorded inline as
-`[PMID:xxxxx "verbatim"]`.
+`[source: PMID:xxxxx "verbatim"]`.
 
 ## The framing problem: a biomarker is not a function
 
@@ -90,48 +90,33 @@ but a **missing** one at a node that exists.
 
 This is the question the brief asked, and the answer is: more than GOA records.
 
-**Copper.** `[PMID:80265 "Alpha-fetoprotein bound 1 mol of copper(II) ion per mol of protein
-above pH 6.0"]`, by equilibrium dialysis and gel filtration on AFP purified **from human
+**Copper.** [source: PMID:80265 "Alpha-fetoprotein bound 1 mol of copper(II) ion per mol of protein above pH 6.0"], by equilibrium dialysis and gel filtration on AFP purified **from human
 umbilical cord serum and from hepatoma ascites** — not recombinant, not a family inference.
-The site was mapped by chemistry: `[PMID:80265 "Photooxidation of alpha-fetoprotein in the
-presence of methylene blue resulted in the loss of the copper(II)-binding ability of the
-protein in parallel with the destruction of the histidyl residues."]` and reconstituted:
-`[PMID:80265 "A synthetic amino-terminal undecapeptide of alpha-fetoprotein also bound
-copper(II) ion."]` UniProt encodes exactly this as `FT BINDING 22 /ligand="Cu(2+)"
+The site was mapped by chemistry: [source: PMID:80265 "Photooxidation of alpha-fetoprotein in the presence of methylene blue resulted in the loss of the copper(II)-binding ability of the protein in parallel with the destruction of the histidyl residues."] and reconstituted:
+[source: PMID:80265 "A synthetic amino-terminal undecapeptide of alpha-fetoprotein also bound copper(II) ion."] UniProt encodes exactly this as `FT BINDING 22 /ligand="Cu(2+)"
 /evidence="ECO:0000269|PubMed:80265"`. **GOA has no copper term.**
 
-**Bilirubin.** `[PMID:89900 "1 mol of each alpha-fetoprotein bound 1 mol of bilirubin at pH
-8.3"]` with Kd 2.6–7.4 × 10⁻⁷ M by two independent methods (difference spectrum and the
+**Bilirubin.** [source: PMID:89900 "1 mol of each alpha-fetoprotein bound 1 mol of bilirubin at pH 8.3"] with Kd 2.6–7.4 × 10⁻⁷ M by two independent methods (difference spectrum and the
 Jacobsen peroxidase assay), again on cord-serum and hepatoma-ascites AFP. **GO has no
 `bilirubin binding` MF term at all** — see the proposed term below.
 
 **Fatty acids and metal ions — the paper nobody cited.** `PMID:38678117` (*Commun Biol* 2024, PDB
 **8X1N**) is the first structure of human AFP and it is the single most function-relevant paper
-on this gene. `[PMID:38678117 "We observed and identified certain structural features of AFP,
-including N-glycosylation at Asn251, four natural fatty acids bound to distinct domains, and
-the coordination of metal ions by residues His22, His264, His268, and Asp280."]` The fatty
-acids were identified chemically, not modelled from shape: `[PMID:38678117 "According the
-results of GC-MS, it was identified that palmitic acid (C16:0) was the most abundant FA bound
-to AFP"]` — 57.42% of total FA, with stearate the other major peak — at four sites,
-`[PMID:38678117 "These FA binding sites are located in AFP substructures IIA, IIA/IIB, IIIA,
-and IIIB, respectively"]`. The metal was not supplied by the experimenters:
-`[PMID:38678117 "the presence of metal ions was not intentionally introduced during the protein
-extraction process"]`, and His22 is the same residue UniProt already annotates as the Cu(2+)
+on this gene. [source: PMID:38678117 "We observed and identified certain structural features of AFP, including N-glycosylation at Asn251, four natural fatty acids bound to distinct domains, and the coordination of metal ions by residues His22, His264, His268, and Asp280."] The fatty
+acids were identified chemically, not modelled from shape: [source: PMID:38678117 "According the results of GC-MS, it was identified that palmitic acid (C16:0) was the most abundant FA bound to AFP"] — 57.42% of total FA, with stearate the other major peak — at four sites,
+[source: PMID:38678117 "These FA binding sites are located in AFP substructures IIA, IIA/IIB, IIIA, and IIIB, respectively"]. The metal was not supplied by the experimenters:
+[source: PMID:38678117 "the presence of metal ions was not intentionally introduced during the protein extraction process"], and His22 is the same residue UniProt already annotates as the Cu(2+)
 ligand from the 1978 paper.
 
 **Round 2 — the metal is NOT zinc-specific, and I missed the experiment that says so.** I first
 proposed `GO:0008270 zinc ion binding`, disclosing only the authors' averaging caveat
-(`[PMID:38678117 "This could be due to the presence of multiple metal ions at this binding site,
-and the metal ion density being obtained through an averaging algorithm"]`) and arguing that "the
+([source: PMID:38678117 "This could be due to the presence of multiple metal ions at this binding site, and the metal ion density being obtained through an averaging algorithm"]) and arguing that "the
 deposited structure commits to zinc". The reviewer pointed to the decisive experiment **in the
 same full text I already had**: the authors mutated all four residues
-(`[PMID:38678117 "We mutated four amino acids of AFP to alanine, obtaining the mutant AFP-4mut
-(H22A, H264A, H268A, and D280A)."]`) and measured metal content by ICP-MS —
-`[PMID:38678117 "The findings indicated a reduction in the molar ratio of metal to protein in the
-mutant AFP-4mut, specifically for elements such as magnesium, aluminum, nickel and zinc"]`,
-concluding `[PMID:38678117 "This implies that the identified four amino acids in AFP possess the
-capacity to bind to different types of metal ions"]`. And zinc entered the model by choice, not by
-identification: `[PMID:38678117 "After we selected Zn2+ fit into the density map"]`.
+([source: PMID:38678117 "We mutated four amino acids of AFP to alanine, obtaining the mutant AFP-4mut (H22A, H264A, H268A, and D280A)."]) and measured metal content by ICP-MS —
+[source: PMID:38678117 "The findings indicated a reduction in the molar ratio of metal to protein in the mutant AFP-4mut, specifically for elements such as magnesium, aluminum, nickel and zinc"],
+concluding [source: PMID:38678117 "This implies that the identified four amino acids in AFP possess the capacity to bind to different types of metal ions"]. And zinc entered the model by choice, not by
+identification: [source: PMID:38678117 "After we selected Zn2+ fit into the density map"].
 
 So the one piece of direct wet-lab metal data in the paper is **positive evidence for promiscuity**,
 not merely an absence of evidence for specificity. **Changed to `GO:0046872 metal ion binding`.**
@@ -152,8 +137,7 @@ Two things this **strengthens** rather than weakens:
   spanning roughly 19–29 on a mature chain beginning at 19 — which contains His22 but *cannot*
   contain His264, His268 or Asp280. So copper binding does **not require** three of the four
   residues of the tetrahedral site. And `PMID:38678117` points the same way from its own data:
-  `[PMID:38678117 "Moreover, the molar ratio of some metal elements with AFP exceeds 1, it suggests
-  the potential for AFP to bind to metal ions at multiple locations."]`
+  [source: PMID:38678117 "Moreover, the molar ratio of some metal elements with AFP exceeds 1, it suggests the potential for AFP to bind to metal ions at multiple locations."]
 
   So the two rows are **not** a general and a specific statement about one site; they are plausibly
   two separable sites sharing His22. That is a *stronger* answer to the redundancy objection than
@@ -168,8 +152,7 @@ Two things this **strengthens** rather than weakens:
 *(One reviewer premise I checked and did not concede: it stated that "no prior affinity comparison
 is cited anywhere" and that the paper says only "This motif provides AFP with strong metal-ion
 binding capabilities". The paper does state the comparison, twice —
-`[PMID:38678117 "Previous studies have demonstrated that AFP exhibits a higher affinity for Zn2+
-than HSA"]` and again in the introduction. The fair half of the criticism was that my review
+[source: PMID:38678117 "Previous studies have demonstrated that AFP exhibits a higher affinity for Zn2+ than HSA"] and again in the introduction. The fair half of the criticism was that my review
 asserted it without quoting it, so the quote is now in `core_functions` rather than the claim
 being dropped.)*
 
@@ -203,21 +186,18 @@ donor's *own* evidence under the term:
 So the apparent breadth is one experiment re-counted. Reading the three primary papers:
 
 1. `PMID:16245148` — *Production of human serum albumin by sugar starvation induced promoter and
-   rice cell culture.* `["Mature form of HSA was expressed under the control of the sucrose
-   starvation-inducible rice alpha Amy3 promoter"]`. **The starvation response belongs to the
+   rice cell culture.* `[source: PMID:16245148 "Mature form of HSA was expressed under the control of the sucrose starvation-inducible rice alpha Amy3 promoter"]`. **The starvation response belongs to the
    rice αAmy3 promoter; albumin is the recombinant cargo protein.** A biotechnology yield paper
    has become a `cellular response to starvation` IDA on the cargo.
-2. `PMID:16153637` — `["In serum-free medium, albumin (29 or 49 mg/ml) fully prevented the
-   apoptotic effects of dotarizine, flunarizine and cyclopiazonic acid."]` Exogenous albumin at
+2. `PMID:16153637` — `[source: PMID:16153637 "In serum-free medium, albumin (29 or 49 mg/ml) fully prevented the apoptotic effects of dotarizine, flunarizine and cyclopiazonic acid."]` Exogenous albumin at
    29–49 mg/ml as a culture-medium supplement, against **drug-induced ER Ca²⁺ release**. That is
    not a nutrient level.
-3. `PMID:20227002` — `["there was a restoration of serum glucose, total protein, and albumin
-   concentrations, which were reduced by fetal malnutrition"]`. Albumin **concentration as a
+3. `PMID:20227002` — `[source: PMID:20227002 "there was a restoration of serum glucose, total protein, and albumin concentrations, which were reduced by fetal malnutrition"]`. Albumin **concentration as a
    nutritional-status readout**. This is the biomarker fallacy in the donor set itself.
 
 Add AFP's own biology: two independent human families carry null *AFP* alleles and
-`[PMID:15280901 "The affected individuals were asymptomatic and presented normal development."]`,
-`[PMID:18854864 "Despite this, fetal development and birth were normal."]`
+[source: PMID:15280901 "The affected individuals were asymptomatic and presented normal development."],
+[source: PMID:18854864 "Despite this, fetal development and birth were normal."]
 
 Verdict: **REMOVE**, with a PAINT recommendation stated once at the node level — the term reaches
 every member of PTHR11385 from PTN000147344, so the fix belongs upstream, not on AFP alone.
@@ -239,10 +219,7 @@ additive rather than corrective: supply AFP's own measured ligands as `NEW`.
 ## The rodent function that must NOT be transferred — and the check that came back negative
 
 Mouse *Afp* is the textbook case of an AFP function, and it is **estrogen-driven**:
-`[PMID:12297623 "Whereas mutant homozygous adult males are viable and fertile, AFP null females
-are infertile."]`, `[PMID:12297623 "It is most likely that AFP acts by virtue of its capacity to
-bind estrogen, because the infertility phenotype of the Afp knockout mice resembles that of
-female animals exposed perinatally to estrogens"]`; extended by `PMID:16388309` to protection of
+[source: PMID:12297623 "Whereas mutant homozygous adult males are viable and fertile, AFP null females are infertile."], [source: PMID:12297623 "It is most likely that AFP acts by virtue of its capacity to bind estrogen, because the infertility phenotype of the Afp knockout mice resembles that of female animals exposed perinatally to estrogens"]; extended by `PMID:16388309` to protection of
 the developing female brain from masculinization. Mouse UniProt P02772 FUNCTION is literally
 `Binds estrogens, fatty acids and metals`.
 
@@ -274,10 +251,9 @@ in HepG2 cells, plus `pull down` **typed `direct interaction`, host `In vitro`**
 vitro `anti bait coip`. MI-score **0.59**, the highest of any AFP interaction. The cached file
 said `full_text_available: false`; **the flag was stale** — PMC11737099 has the full text, and
 re-fetching with `--force` got it. The full text settles the term choice:
-`[PMID:39822733 "The results show that AFP pulls down GPC3, but not MUC16, a control protein"]`
+[source: PMID:39822733 "The results show that AFP pulls down GPC3, but not MUC16, a control protein"]
 (purified Fc-tagged AFP against GPC3-His, with a negative control), and crucially
-`[PMID:39822733 "The results show that the GPC3-ΔHS also precipitates AFP, suggesting that the
-GPC3 core protein might bind AFP"]`.
+[source: PMID:39822733 "The results show that the GPC3-ΔHS also precipitates AFP, suggesting that the GPC3 core protein might bind AFP"].
 
 **Round 2 — I got the term wrong here, and the reviewer caught it.** I first argued that because
 the ΔHS mutant still binds, the contact is with the core protein and `GO:0043394 proteoglycan
@@ -300,13 +276,8 @@ definition.
 
 **HCV E2, `PMID:26808496` (two rows, IntAct + AgBase).** `UniProtKB:Q99IB8-PRO_0000045596`
 resolves to **Envelope glycoprotein E2, residues 384–750** of the HCV genotype 2a JFH-1
-polyprotein — i.e. a *different species'* protein. `[PMID:26808496 "85 cellular proteins and
-three viral proteins were successfully identified in three independent trials, among which
-alphafetoprotein (AFP), UDP-glucose: glycoprotein glucosyltransferase 1 (UGT1) and HCV NS4B were
-further validated as novel E2 binding partners."]` Validation was co-IP of over-expressed
-Flag-AFP with E2 in 293T `[PMID:26808496 "To this end, we subcloned AFP, UDP-glucose:glycoprotein
-glucosyltransferase 1 (UGT1), and Cdc2 in a Flag-tagged expression plasmid and co-transfected
-with a HCV E2 expression plasmid into 293T cells."]` — weaker than the GPC3 purified-protein
+polyprotein — i.e. a *different species'* protein. [source: PMID:26808496 "85 cellular proteins and three viral proteins were successfully identified in three independent trials, among which alphafetoprotein (AFP), UDP-glucose: glycoprotein glucosyltransferase 1 (UGT1) and HCV NS4B were further validated as novel E2 binding partners."] Validation was co-IP of over-expressed
+Flag-AFP with E2 in 293T [source: PMID:26808496 "To this end, we subcloned AFP, UDP-glucose:glycoprotein glucosyltransferase 1 (UGT1), and Cdc2 in a Flag-tagged expression plasmid and co-transfected with a HCV E2 expression plasmid into 293T cells."] — weaker than the GPC3 purified-protein
 pull-down, and the paper's functional follow-up was on UGT1, not AFP.
 
 `GO:0140272 exogenous protein binding` ("Binding to a protein or protein complex from a different
@@ -329,15 +300,13 @@ worth saying so explicitly rather than only reporting hits.**
 
 The recorded route is Ensembl Compara (`GO_REF:0000107`) from mouse Afp `P02772`, whose whole
 basis is a **single** MGI IDA, `PMID:8607965`. That paper's own abstract reports the opposite of
-what the annotation needs: `[PMID:8607965 "antibodies to SA gave a positive reaction in embryos
-of 7 days, while AFP was not detected during this period"]` and, in the teratocarcinomas,
-`[PMID:8607965 "Only SA protein was detectable by immunostaining."]` — AFP was detected only as
+what the annotation needs: [source: PMID:8607965 "antibodies to SA gave a positive reaction in embryos of 7 days, while AFP was not detected during this period"] and, in the teratocarcinomas,
+[source: PMID:8607965 "Only SA protein was detectable by immunostaining."] — AFP was detected only as
 mRNA. The "intracellular presence of AFP" in that abstract is a **background citation to earlier
 work**, not this paper's result. (Abstract only; I have not read the full text, so this is stated
 as "cannot be verified from the available record", not as a curator error.)
 
-The term nevertheless survives on **independent human evidence**: `[PMID:33009373 "Moreover,
-partial colocalization of AFP and HuR was observed in the cytoplasm of HuH7 and HepG2 cells"]`.
+The term nevertheless survives on **independent human evidence**: [source: PMID:33009373 "Moreover, partial colocalization of AFP and HuR was observed in the cytoplasm of HuH7 and HepG2 cells"].
 So: `KEEP_AS_NON_CORE`, kept for a reason GOA does not record, with the weak provenance flagged —
 and with the context caveat that the cytoplasmic pool is described in AFP-producing hepatoma
 lines, not in the fetal plasma protein.

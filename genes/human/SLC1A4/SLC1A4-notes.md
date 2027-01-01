@@ -13,14 +13,14 @@ the acidic amino acids (glutamate/aspartate) carried by the related EAATs.
 
 ## Transport mode (central to judging GO terms)
 - ASCT1 is an electroneutral exchanger with negligible net amino acid flux
-  [PMID:8910405 "an electroneutral exchanger that mediates negligible net amino acid flux"];
+  [source: PMID:8910405 "an electroneutral exchanger that mediates negligible net amino acid flux"];
   it mediates "only homo- and heteroexchange of amino acids and is insensitive" to K+
-  [PMID:8910405 "ASCT-1 mediates only homo- and heteroexchange of amino acids and is insensitive"].
+  [source: PMID:8910405 "ASCT-1 mediates only homo- and heteroexchange of amino acids and is insensitive"].
 - "ASCT proteins, in contrast, do not concentrate their substrates, but perform the
   obligatory exchange of the amino acid pools, although the transport is still coupled to Na+"
-  [PMID:34630942 "perform the obligatory exchange of the amino acid pools"].
+  [source: PMID:34630942 "perform the obligatory exchange of the amino acid pools"].
 - Na+-coupled but no proton/K+ coupling, unlike EAATs
-  [PMID:24808181 "amino acid exchange by the ASCTs does not require protons or the"].
+  [source: PMID:24808181 "amino acid exchange by the ASCTs does not require protons or the"].
 - UniProt: "Sodium-coupled antiporter of neutral amino acids." (CC FUNCTION); keyword "Antiport".
 - Family note: "Belongs to the dicarboxylate/amino acid:cation symporter (DAACS) (TC 2.A.23)
   family. SLC1A4 subfamily." — the *family* name contains "symporter" (true of the EAATs),
@@ -31,18 +31,18 @@ the acidic amino acids (glutamate/aspartate) carried by the related EAATs.
 - Transported (Na+-dependent exchange): L-serine, D-serine, L-alanine, L-threonine,
   L-cysteine, L-asparagine; weakly L-proline and trans-4-hydroxy-L-proline.
   - Original clones: alanine, serine, cysteine evoked Na+-dependent currents
-    [PMID:8101838 "Superfusion of alanine, serine, and cysteine evoked sodium-dependent inward"];
+    [source: PMID:8101838 "Superfusion of alanine, serine, and cysteine evoked sodium-dependent inward"];
     HeLa uptake of L-serine, L-alanine, L-threonine
-    [PMID:8340364 "Expression of SATT cDNA in HeLa cells induced stereospecific uptake of L-serine,"].
+    [source: PMID:8340364 "Expression of SATT cDNA in HeLa cells induced stereospecific uptake of L-serine,"].
   - Proline/hydroxyproline transport (lower Vmax; hydroxyproline high affinity)
-    [PMID:14502423 "demonstrates for the first time the ability of ASCT1"; "K(0.5) was 33.2 +/- 4.3 microM"].
+    [source: PMID:14502423 "demonstrates for the first time the ability of ASCT1"] [source: PMID:14502423 "K(0.5) was 33.2 +/- 4.3 microM"].
   - D-serine is a genuine substrate (homo/hetero-exchange)
-    [PMID:27272177 "SLC1A4 (ASCT1) and SLC1A5 (ASCT2) mediate homo- and hetero-exchange of D-serine with"].
+    [source: PMID:27272177 "SLC1A4 (ASCT1) and SLC1A5 (ASCT2) mediate homo- and hetero-exchange of D-serine with"].
   - UniProt curated catalytic activities include L-cysteine exchange
     (Rhea:RHEA:84347 "L-cysteine(out) + L-alanine(in) + Na(+)(out)").
 - NOT transported: L-glutamate, L-aspartate and related dicarboxylates
-  [PMID:8340364 "radiolabeled L-cysteine, L-glutamate, or related dicarboxylates"];
-  also not glutamine [PMID:34630942 "ASCT1 is not capable to transport glutamine"].
+  [source: PMID:8340364 "radiolabeled L-cysteine, L-glutamate, or related dicarboxylates"];
+  also not glutamine [source: PMID:34630942 "ASCT1 is not capable to transport glutamine"].
 
 ### Cystine vs cysteine (annotation/ontology issue)
 The GOA rows use **GO:0015184 "L-cystine transmembrane transporter activity"** and
@@ -77,22 +77,18 @@ substrate. Resolution used in this review:
 
 ## Chloride / anion channel
 Substrate-gated, thermodynamically uncoupled anion conductance (a shared SLC1 property),
-permeability SCN− > NO3− > I− > Cl− [PMID:8910405 "thermodynamically uncoupled chloride
-conductance"; UniProt "Displays sodium- and amino acid-dependent but uncoupled channel-like
-anion conductance with a preference SCN(-) > NO3(-) > I(-) > Cl(-)"]. GO:0005254 chloride
+permeability SCN− > NO3− > I− > Cl− [source: PMID:8910405 "thermodynamically uncoupled chloride conductance"] [source: file:human/SLC1A4/SLC1A4-uniprot.txt "Displays sodium- and amino acid-dependent but uncoupled channel-like anion conductance with a preference SCN(-) > NO3(-) > I(-) > Cl(-)"] (UniProt) (PMID:8910405). GO:0005254 chloride
 channel activity (IDA) and GO:1902476 chloride transmembrane transport are genuine but
 non-core (Cl− is actually the least permeant of the tested anions).
 
 ## Brain D-serine / L-serine homeostasis (physiological role)
 - L-serine is synthesized in the brain (poor BBB permeability), confined to astrocytes, and
-  shuttled to neurons by ASCT1 [PMID:26041762 "within the brain because of its poor
-  permeability by the blood-brain barrier."; "The data underscore that ASCT1 is essential in"].
+  shuttled to neurons by ASCT1 [source: PMID:26041762 "within the brain because of its poor permeability by the blood-brain barrier."] [source: PMID:26041762 "The data underscore that ASCT1 is essential in"].
 - ASCT1 regulates extracellular D-serine, the NMDA-receptor co-agonist
-  [PMID:27272177 "SLC1A4 (ASCT1) may represent an important route of Na-dependent D-serine flux in"].
+  [source: PMID:27272177 "SLC1A4 (ASCT1) may represent an important route of Na-dependent D-serine flux in"].
 - UniProt FUNCTION: "In astrocytes at excitatory synapses, mediates electrogenic D-serine
   influx coupled to L-serine efflux and L-serine shuttling to neurons for de novo D-serine synthesis".
-- Expression altered in schizophrenia/bipolar (correlative) [PMID:16897601 "The altered
-  expression of ASCT-1 in neurons and astrocytes"]. This links ASCT1 to glutamatergic
+- Expression altered in schizophrenia/bipolar (correlative) [source: PMID:16897601 "The altered expression of ASCT-1 in neurons and astrocytes"]. This links ASCT1 to glutamatergic
   neurotransmission indirectly (via D-serine), a non-core role; "cognition" (IMP) rests on the
   disease phenotype.
 
@@ -100,9 +96,7 @@ non-core (Cl− is actually the least permeant of the tested anions).
 Biallelic LoF → Spastic tetraplegia, thin corpus callosum, progressive microcephaly
 (SPATCCM, MIM:616657). Variants E256K (reduced Vmax, altered affinity), R457W (loss of
 transport), L315fs, Y191*, W453*. Mutants retain plasma-membrane localization but lose
-transport [PMID:26041762 "the mutations did not affect the protein level at the plasma
-membrane but abolished or markedly"; "reduced L-serine transport for p.R457W and p.E256K
-mutations, respectively."]. Structure: homotrimer, one-gate elevator mechanism, cryo-EM 4.2 Å
+transport [source: PMID:26041762 "the mutations did not affect the protein level at the plasma membrane but abolished or markedly"] [source: PMID:26041762 "reduced L-serine transport for p.R457W and p.E256K mutations, respectively."]. Structure: homotrimer, one-gate elevator mechanism, cryo-EM 4.2 Å
 [PMID:34630942].
 
 ## Localization
@@ -161,14 +155,10 @@ MARK_AS_OVER_ANNOTATED.
 broader term GO:0022857). Rhea gives no EC number.
 
 **Backer choice.** SLC1A4 carries the reaction with experimental evidence
-[file:human/SLC1A4/SLC1A4-uniprot.txt "Reaction=thiocyanate(in) =
-thiocyanate(out); Xref=Rhea:RHEA:75347"; ECO:0000269, PubMed:8910405], and
-UniProt's curated FUNCTION text gives the anion order [file:human/SLC1A4/SLC1A4-uniprot.txt
-"anion conductance with a preference SCN(-) > NO3(-) > I(-) > Cl(-)"]. The
+[source: file:human/SLC1A4/SLC1A4-uniprot.txt "Reaction=thiocyanate(in) = thiocyanate(out); Xref=Rhea:RHEA:75347"] (ECO:0000269, PubMed:8910405), and
+UniProt's curated FUNCTION text gives the anion order [source: file:human/SLC1A4/SLC1A4-uniprot.txt "anion conductance with a preference SCN(-) > NO3(-) > I(-) > Cl(-)"]. The
 paper (abstract-only in the cache) describes the conductance as uncoupled
-[PMID:8910405 "activation of a thermodynamically uncoupled chloride conductance
-with permeation properties similar to those described for the glutamate
-transporter subfamily"]. SLC1A5 carries the line only by similarity
+[source: PMID:8910405 "activation of a thermodynamically uncoupled chloride conductance with permeation properties similar to those described for the glutamate transporter subfamily"]. SLC1A5 carries the line only by similarity
 (ECO:0000250, from rat D3ZJ25), so it is not used. The anion conductance is a
 real but secondary activity of ASCT1, so the proposal adds no core function and
 the GO:0005254 chloride channel row stays KEEP_AS_NON_CORE (chloride is a

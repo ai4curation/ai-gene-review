@@ -6,7 +6,7 @@ Batch 10 canonical-surfaceome backfill. Human serotonin transporter.
 
 - UniProt P31645 (SC6A4_HUMAN), 630 aa, 12 transmembrane helices (LeuT/NSS fold),
   cytoplasmic N- and C-termini. HGNC:11050, gene on chr 17q11.2.
-- SNF/NSS family (TC 2.A.22), SLC6A4 subfamily: [file:human/SLC6A4/SLC6A4-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A4 subfamily"]. PANTHER PTHR11616:SF105 "SODIUM-DEPENDENT SEROTONIN TRANSPORTER".
+- SNF/NSS family (TC 2.A.22), SLC6A4 subfamily: [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A4 subfamily"]. PANTHER PTHR11616:SF105 "SODIUM-DEPENDENT SEROTONIN TRANSPORTER".
 - Paralogs in the monoamine branch of SLC6: DAT (SLC6A3), NET (SLC6A2). The wider
   SLC6 family also contains amino-acid and GABA/glycine transporters — relevant to
   an over-broad "amino acid transport" IBA (below).
@@ -21,27 +21,27 @@ Batch 10 canonical-surfaceome backfill. Human serotonin transporter.
 - Na+- and Cl--dependent, secondary-active symport driven by the Na+ (and Cl-) gradient;
   K+ counter-transport in the cycle; overall electroneutral. Not an antiporter, not a
   uniporter, not heteromeric.
-- UniProt FUNCTION: [file:human/SLC6A4/SLC6A4-uniprot.txt "Serotonin transporter that cotransports serotonin with one Na(+) ion in exchange for one K(+) ion and possibly one proton in an overall electroneutral transport cycle. Transports serotonin across the plasma membrane from the extracellular compartment to the cytosol thus limiting serotonin intercellular signaling"] and [file:human/SLC6A4/SLC6A4-uniprot.txt "Na1(+) and Cl(-) ions remain bound throughout the transport cycle"].
+- UniProt FUNCTION: [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Serotonin transporter that cotransports serotonin with one Na(+) ion in exchange for one K(+) ion and possibly one proton in an overall electroneutral transport cycle. Transports serotonin across the plasma membrane from the extracellular compartment to the cytosol thus limiting serotonin intercellular signaling"] and [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Na1(+) and Cl(-) ions remain bound throughout the transport cycle"].
 - Rhea RHEA:75839: serotonin(out) + K+(in) + Na+(out) + H+(in) = serotonin(in) + K+(out) +
   Na+(in) + H+(out). ChEBI serotonin(1+) = CHEBI:350546, Na+ = CHEBI:29101, K+ = CHEBI:29103,
   H+ = CHEBI:15378; Cl- (co-transported, CHEBI:17996) is retained throughout the cycle.
-- Original human cloning [PMID:7681602 "A Na(+)- and Cl(-)-coupled serotonin (5-hydroxytryptamine, 5HT) transporter is expressed on human neuronal, platelet, placental, and pulmonary membranes"]; [PMID:7681602 "Transfection of one of these cDNAs into HeLa cells yields a high-affinity (Km = 463 nM), Na(+)- and Cl(-)-dependent 5HT transport activity"].
-- Mechanism/structure: X-ray [PMID:27049939 "The serotonin transporter (SERT) terminates serotonergic signalling through the sodium- and chloride-dependent reuptake of neurotransmitter into presynaptic neurons"]; cryo-EM full cycle [PMID:34851672 "The serotonin transporter (SERT) terminates serotonin signaling by using sodium and chloride gradients to drive reuptake of serotonin into presynaptic neurons"]; Cl- bound throughout [PMID:27756841 "our data suggest that Cl- is bound to SERT during the entire catalytic cycle"]; Cl--coupling determinant Asn-101 [PMID:21730057].
+- Original human cloning [source: PMID:7681602 "A Na(+)- and Cl(-)-coupled serotonin (5-hydroxytryptamine, 5HT) transporter is expressed on human neuronal, platelet, placental, and pulmonary membranes"]; [source: PMID:7681602 "Transfection of one of these cDNAs into HeLa cells yields a high-affinity (Km = 463 nM), Na(+)- and Cl(-)-dependent 5HT transport activity"].
+- Mechanism/structure: X-ray [source: PMID:27049939 "The serotonin transporter (SERT) terminates serotonergic signalling through the sodium- and chloride-dependent reuptake of neurotransmitter into presynaptic neurons"]; cryo-EM full cycle [source: PMID:34851672 "The serotonin transporter (SERT) terminates serotonin signaling by using sodium and chloride gradients to drive reuptake of serotonin into presynaptic neurons"]; Cl- bound throughout [source: PMID:27756841 "our data suggest that Cl- is bound to SERT during the entire catalytic cycle"]; Cl--coupling determinant Asn-101 [PMID:21730057].
 - KM for serotonin ~0.3–1.9 uM across studies (UniProt BIOPHYSICOCHEMICAL PROPERTIES).
 
 ## Physiological roles
 
 - **Presynaptic 5-HT reuptake** terminating serotonergic transmission in brainstem raphe
-  neurons: [file:human/SLC6A4/SLC6A4-uniprot.txt "acts primarily in brainstem raphe neurons to mediate serotonin uptake from the synaptic cleft back into the pre-synaptic terminal thus terminating serotonin signaling at the synapse"]. Bona fide reuptake transporter → GO:0098810 neurotransmitter reuptake, GO:0051610 serotonin uptake ACCEPT.
+  neurons: [source: file:human/SLC6A4/SLC6A4-uniprot.txt "acts primarily in brainstem raphe neurons to mediate serotonin uptake from the synaptic cleft back into the pre-synaptic terminal thus terminating serotonin signaling at the synapse"]. Bona fide reuptake transporter → GO:0098810 neurotransmitter reuptake, GO:0051610 serotonin uptake ACCEPT.
 - **Platelet / peripheral 5-HT uptake**: SERT loads 5-HT from plasma into platelets (stored
-  in dense granules via VMAT) [file:human/SLC6A4/SLC6A4-uniprot.txt "Regulates blood serotonin levels by ensuring rapid high affinity uptake of serotonin from plasma to platelets"]; [PMID:17506858 "SERT is a major mechanism that regulates plasma 5HT levels to prevent vasoconstriction and thereby secure a stable blood flow"]. Expressed in platelets at protein level. Enterocyte/gut mucosal 5-HT clearance; SERT downregulated in cholera [PMID:17575980 "Five other transporters were downregulated; aquaporin 10, SLC6A4, TRPM6, SLC23A1 and SLC30A4"].
+  in dense granules via VMAT) [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Regulates blood serotonin levels by ensuring rapid high affinity uptake of serotonin from plasma to platelets"]; [source: PMID:17506858 "SERT is a major mechanism that regulates plasma 5HT levels to prevent vasoconstriction and thereby secure a stable blood flow"]. Expressed in platelets at protein level. Enterocyte/gut mucosal 5-HT clearance; SERT downregulated in cholera [source: PMID:17575980 "Five other transporters were downregulated; aquaporin 10, SLC6A4, TRPM6, SLC23A1 and SLC30A4"].
 - **Developmental trophic roles** (via 5-HT tone): cortical/sensory-circuit organization
-  and enteric neurogenesis [file:human/SLC6A4/SLC6A4-uniprot.txt "Required for enteric neurogenesis and gastrointestinal reflexes"]. These are real but non-core (SERT sets 5-HT levels; it does not execute neurogenesis/morphogenesis steps).
-- Pharmacology: target of SSRIs, tricyclics, cocaine and amphetamines [file:human/SLC6A4/SLC6A4-uniprot.txt "This protein is the target of psychomotor stimulants such as amphetamines or cocaine"]. 5-HTTLPR promoter polymorphism linked to depression/anxiety susceptibility.
+  and enteric neurogenesis [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Required for enteric neurogenesis and gastrointestinal reflexes"]. These are real but non-core (SERT sets 5-HT levels; it does not execute neurogenesis/morphogenesis steps).
+- Pharmacology: target of SSRIs, tricyclics, cocaine and amphetamines [source: file:human/SLC6A4/SLC6A4-uniprot.txt "This protein is the target of psychomotor stimulants such as amphetamines or cocaine"]. 5-HTTLPR promoter polymorphism linked to depression/anxiety susceptibility.
 
 ## Secondary / non-core activities and locations
 
-- Uncoupled serotonin-gated cation channel conductance [file:human/SLC6A4/SLC6A4-uniprot.txt "displays serotonin-induced channel-like conductance for monovalent cations, mainly Na(+) ions. The channel activity is uncoupled from the transport cycle and may contribute to the membrane resting potential or excitability"] → supports GO:0005261 cation channel activity (KEEP_AS_NON_CORE) and GO:0051899 membrane depolarization (KEEP_AS_NON_CORE).
+- Uncoupled serotonin-gated cation channel conductance [source: file:human/SLC6A4/SLC6A4-uniprot.txt "displays serotonin-induced channel-like conductance for monovalent cations, mainly Na(+) ions. The channel activity is uncoupled from the transport cycle and may contribute to the membrane resting potential or excitability"] → supports GO:0005261 cation channel activity (KEEP_AS_NON_CORE) and GO:0051899 membrane depolarization (KEEP_AS_NON_CORE).
 - K+ counter-transport underlies GO:0015297 antiporter activity IDA (KEEP_AS_NON_CORE): the
   K+ antiport limb is part of the symport cycle, not a separate dedicated antiporter function.
 - Na+ binding (Na1/Na2 sites) and serotonin binding are mechanistic sub-features of the
@@ -49,20 +49,20 @@ Batch 10 canonical-surfaceome backfill. Human serotonin transporter.
 - Location: core at **plasma membrane** (ACCEPT) of presynaptic terminals / serotonergic
   synapses / neuron projections; intracellular pools in endosome membrane / endomembrane
   system / Golgi reflect biosynthesis, trafficking and SCAMP2-dependent recycling
-  [PMID:16870614 "endogenous SERT co-localizes with SCAMP2 in discrete structures also containing the lipid raft marker flotillin-1 and the SNARE protein syntaxin 1A"] → membrane raft (KEEP_AS_NON_CORE). Postsynaptic membrane IEA is an over-propagation (SERT is presynaptic).
+  [source: PMID:16870614 "endogenous SERT co-localizes with SCAMP2 in discrete structures also containing the lipid raft marker flotillin-1 and the SNARE protein syntaxin 1A"] → membrane raft (KEEP_AS_NON_CORE). Postsynaptic membrane IEA is an over-propagation (SERT is presynaptic).
 
 ## Protein interactions (meaningful; bare GO:0005515 rows removed per policy)
 
 - SCAMP2 (O15127) — retains SERT intracellularly [PMID:16870614]; UniProt SUBUNIT direct interaction.
 - ITGAV:ITGB3 integrin (P05106 = ITGB3) — regulates SERT trafficking/activity and platelet
-  aggregation [PMID:18317590 "integrin alphaIIbbeta3 interacts directly with the C terminus of SERT"]. Supports specific GO:0005178 integrin binding (KEEP_AS_NON_CORE).
+  aggregation [source: PMID:18317590 "integrin alphaIIbbeta3 interacts directly with the C terminus of SERT"]. Supports specific GO:0005178 integrin binding (KEEP_AS_NON_CORE).
 - NOS1/nNOS — reduces surface SERT [UniProt SUBUNIT] → GO:0050998 NOS binding (KEEP_AS_NON_CORE).
 - PICK1 (Q9NRD5) [PMID:11343649], TGFB1I1/Hic-5 (O43294) [PMID:12177201, PMID:16803896],
   alpha-synuclein/SNCA (P37840) [PMID:16882008], STX1A, filamentous actin — all trafficking/
   regulatory partners. The bare GO:0005515 "protein binding" rows citing these are REMOVE
   (uninformative) per the protein-binding policy; the informative facets are kept via the
   specific binding terms above.
-- Homo-oligomerization [file:human/SLC6A4/SLC6A4-uniprot.txt "Monomer or homooligomer"] → GO:0042802 identical protein binding (KEEP_AS_NON_CORE).
+- Homo-oligomerization [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Monomer or homooligomer"] → GO:0042802 identical protein binding (KEEP_AS_NON_CORE).
 - Retracted interactions (VIM, RAB4) explicitly flagged CAUTION in UniProt — not used.
 
 ## Systematic handling of downstream behavioral / drug-response / physiological IEA set
@@ -83,9 +83,9 @@ executes the process. Necessity ≠ participation. Therefore:
   (IMP from 5-HTTLPR–thalamic-volume association [PMID:18378990], not a molecular function).
 - **KEEP_AS_NON_CORE** (genuine, directly supported but non-core role of the reuptake
   activity): positive regulation of serotonin secretion (fills releasable platelet/enterocyte
-  stores), platelet aggregation [PMID:18317590 "we have established a role for constitutive SERT expression in efficient ADP- and thrombin-triggered platelet aggregation"], enteric
+  stores), platelet aggregation [source: PMID:18317590 "we have established a role for constitutive SERT expression in efficient ADP- and thrombin-triggered platelet aggregation"], enteric
   nervous system development, brain morphogenesis, cellular response to cGMP (SERT
-  activity/trafficking is cGMP/PKG-regulated [file:human/SLC6A4/SLC6A4-uniprot.txt "Phosphorylation at Thr-276 increases 5-HT uptake and is required for cGMP-mediated SERT regulation"]), membrane depolarization.
+  activity/trafficking is cGMP/PKG-regulated [source: file:human/SLC6A4/SLC6A4-uniprot.txt "Phosphorylation at Thr-276 increases 5-HT uptake and is required for cGMP-mediated SERT regulation"]), membrane depolarization.
 
 ## IBA / paralog propagation notes
 

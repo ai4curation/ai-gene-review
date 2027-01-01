@@ -17,19 +17,19 @@ glutathione-independent step (EC 4.2.1.130, RHEA:27754 = GO:0019172 glyoxalase I
 activity). This is the robustly established, repeatedly reproduced activity.
 
 - First purified from *E. coli* as "glyoxalase III"
-  [PMID:7848303 "A single novel enzyme, glyoxalase III, which catalyses the conversion of methylglyoxal into D-lactate without involvement of GSH, has been detected in and purified from Escherichia coli"].
+  [source: PMID:7848303 "A single novel enzyme, glyoxalase III, which catalyses the conversion of methylglyoxal into D-lactate without involvement of GSH, has been detected in and purified from Escherichia coli"].
 - Identified as the `hchA`/Hsp31 product, with kinetics and an in-vivo knockout
-  phenotype [PMID:21696459 "We found that Hsp31 displays glyoxalase activity that catalyses the conversion of methylglyoxal (MG) to d-lactate without an additional cofactor. The glyoxalase activity was completely abolished in the hchA-deficient strain"];
+  phenotype [source: PMID:21696459 "We found that Hsp31 displays glyoxalase activity that catalyses the conversion of methylglyoxal (MG) to d-lactate without an additional cofactor. The glyoxalase activity was completely abolished in the hchA-deficient strain"];
   Km(MG)=1.43 mM, kcat=156.9 min⁻¹; Cys185 and Glu77 essential
-  [PMID:21696459 "the Cys-185 and Glu-77 were essential for catalysis, whereas His-186 was less crucial"].
+  [source: PMID:21696459 "the Cys-185 and Glu-77 were essential for catalysis, whereas His-186 was less crucial"].
 - 2024 re-analysis confirms the α-oxoaldehyde hydratase chemistry for HchA
-  [PMID:38879013 "The E. coli DJ-1 homolog HchA possesses phenylglyoxalase and methylglyoxalase activities but lacks esterase activity"].
+  [source: PMID:38879013 "The E. coli DJ-1 homolog HchA possesses phenylglyoxalase and methylglyoxalase activities but lacks esterase activity"].
 - Conserved across the family: *S. aureus* HchA has the same glyoxalase III activity
   and contributes to carbonyl/oxidative-stress defence and virulence
-  [PMID:43077699 "HchA converts MG directly to lactate, confirming its function as glyoxalase III with similar kinetic parameters as HchA from Escherichia coli"].
+  [source: PMID:43077699 "HchA converts MG directly to lactate, confirming its function as glyoxalase III with similar kinetic parameters as HchA from Escherichia coli"].
 
 Disruption accumulates MG and sensitises stationary-phase cells to MG and acid
-[UniProt CC DISRUPTION PHENOTYPE; PMID:17158627 "Hsp31 plays an important role in the acid resistance of starved Escherichia coli"].
+[source: PMID:17158627 "Hsp31 plays an important role in the acid resistance of starved Escherichia coli"] (UniProt CC DISRUPTION PHENOTYPE).
 So the glyoxalase III activity and its carbonyl-stress role are the core function.
 
 ## The deglycase controversy (protein and nucleotide/nucleic-acid deglycation)
@@ -40,23 +40,23 @@ Cys/Arg/Lys residues and on guanine in nucleotides/DNA/RNA, releasing lactate or
 glycolate.
 
 - Protein deglycation by Hsp31 in *E. coli*
-  [PMID:26102038 "we show that Hsp31 repairs glyoxal- and methylglyoxal-glycated amino acids and proteins and releases repaired proteins and lactate or glycolate"],
+  [source: PMID:26102038 "we show that Hsp31 repairs glyoxal- and methylglyoxal-glycated amino acids and proteins and releases repaired proteins and lactate or glycolate"],
   and they argue the reverse of the usual order:
-  [PMID:26102038 "the apparent glyoxalase activity of Hsp31 reflects its deglycase activity"].
+  [source: PMID:26102038 "the apparent glyoxalase activity of Hsp31 reflects its deglycase activity"].
 - Guanine glycation repair — the source of the 12 nucleotide/nucleic-acid RHEA
-  reactions under review [PMID:28596309 "the parkinsonism-associated protein DJ-1 and its bacterial homologs Hsp31, YhbO, and YajL could repair methylglyoxal- and glyoxal-glycated nucleotides and nucleic acids ... Deglycase-deficient bacterial mutants displayed increased levels of glycated DNA and RNA and exhibited strong mutator phenotypes"].
+  reactions under review [source: PMID:28596309 "the parkinsonism-associated protein DJ-1 and its bacterial homologs Hsp31, YhbO, and YajL could repair methylglyoxal- and glyoxal-glycated nucleotides and nucleic acids ... Deglycase-deficient bacterial mutants displayed increased levels of glycated DNA and RNA and exhibited strong mutator phenotypes"].
 
 This interpretation is contested. The competing view is that the DJ-1 family are
 glyoxalases/α-oxoaldehyde hydratases acting on *free* MG/GO, and that apparent
 "deglycase" activity is the spontaneous decomposition of adducts once free MG/GO is
 pulled off by the glyoxalase — i.e. the opposite causal direction.
 
-- [PMID:31653696 "removal of free MGO by DJ-1's glyoxalase activity forces immediate spontaneous decomposition of hemithioacetals due to the shift in equilibrium position. This spontaneous decomposition of hemithioacetals could be mistaken for deglycase activity of DJ-1 ... our results suggest that DJ-1 does not possess protein deglycase activity."].
+- [source: PMID:31653696 "removal of free MGO by DJ-1's glyoxalase activity forces immediate spontaneous decomposition of hemithioacetals due to the shift in equilibrium position. This spontaneous decomposition of hemithioacetals could be mistaken for deglycase activity of DJ-1 ... our results suggest that DJ-1 does not possess protein deglycase activity."].
   Andreeva et al. flag that the same caveat may apply to Hsp31.
-- [PMID:27903648 "we realized the cysteine deglycase activity can be attributed to the TRIS buffer ... This caveat might also need to be considered when interpreting data relating to the deglycase activity of other proteins such as Hsp31"].
+- [source: PMID:27903648 "we realized the cysteine deglycase activity can be attributed to the TRIS buffer ... This caveat might also need to be considered when interpreting data relating to the deglycase activity of other proteins such as Hsp31"].
 - 2024/2026: the field now frames HchA and YhbO as α-oxoaldehyde hydratases/glyoxalases
-  [PMID:38879013] [PMID:42372922 "YhbO is a DJ-1 family glyoxalase and α-oxoaldehyde hydratase"]; the 2026 YhbO study finds endogenous CML/CEL adducts do NOT accumulate in a yhbO/hchA double knockout under steady-state, with Glo1/2 the dominant detoxifier
-  [PMID:42372922 "Dysfunction of both yhbO and hchA had no effect, as there was no increase in peptides with CML or CEL modifications"].
+  [PMID:38879013] "YhbO is a DJ-1 family glyoxalase and α-oxoaldehyde hydratase" (PMID:42372922); the 2026 YhbO study finds endogenous CML/CEL adducts do NOT accumulate in a yhbO/hchA double knockout under steady-state, with Glo1/2 the dominant detoxifier
+  [source: PMID:42372922 "Dysfunction of both yhbO and hchA had no effect, as there was no increase in peptides with CML or CEL modifications"].
 
 Our PARK7 review marks the human deglycase annotations UNDECIDED for this reason.
 For *E. coli* HchA the glyoxalase III activity itself is not in doubt; what is contested
@@ -156,7 +156,7 @@ The decisions above were revised after review; the summary list above records th
   indirect effect of losing glyoxalase activity (more free MG/GO, so more adducts) would give
   the same mutator and glycated-DNA/RNA phenotypes, so none has independent support. The
   strongest in-vivo negative is the yhbO hchA double knockout
-  [PMID:42372922 "Dysfunction of both yhbO and hchA had no effect, as there was no increase in peptides with CML or CEL modifications"],
+  [source: PMID:42372922 "Dysfunction of both yhbO and hchA had no effect, as there was no increase in peptides with CML or CEL modifications"],
   now in `references`.
 - GO:0016811 is also UNDECIDED. It is the only existing term covering the 12
   nucleotide/nucleic-acid reactions, but on HchA its only basis is the deglycase chemistry
@@ -164,7 +164,7 @@ The decisions above were revised after review; the summary list above records th
 - GO:0051596 methylglyoxal catabolic process is ACCEPTed as the core BP and added to
   `core_functions.directly_involved_in`. Glyoxalase III converting MG to D-lactate is MG
   catabolism, shown on the E. coli protein
-  [PMID:21696459 "glyoxalase activity that catalyses the conversion of methylglyoxal (MG) to"].
+  [source: PMID:21696459 "glyoxalase activity that catalyses the conversion of methylglyoxal (MG) to"].
   The IBA seeds lie outside hchA's clade, so the acceptance rests on the direct assay.
   GO:0051595 response to methylglyoxal stays non-core (deletion phenotype), as does
   response to acidic pH.

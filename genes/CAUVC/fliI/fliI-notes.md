@@ -14,24 +14,23 @@
   i.e. in a FliI/SctN subfamily, NOT SF71 (F1-beta).
 
 ## Caulobacter-specific evidence
-- [PMID:9286988 "The mutations in these strains mapped to an operon of two genes, fliI and fliJ, both of which are
-  necessary for motility."] Mutants block flagellar assembly at an early stage; fliIJ is a class II flagellar operon.
-- [PMID:9286988 "Subcellular fractionation showed that FliI is present both in the cytoplasm and in association with the membrane."]
-- [PMID:9286988 "Mutational analysis of FliI showed that two highly conserved amino acid residues in a bipartite ATP binding motif are necessary for flagellar assembly."]
+- [source: PMID:9286988 "The mutations in these strains mapped to an operon of two genes, fliI and fliJ, both of which are necessary for motility."] Mutants block flagellar assembly at an early stage; fliIJ is a class II flagellar operon.
+- [source: PMID:9286988 "Subcellular fractionation showed that FliI is present both in the cytoplasm and in association with the membrane."]
+- [source: PMID:9286988 "Mutational analysis of FliI showed that two highly conserved amino acid residues in a bipartite ATP binding motif are necessary for flagellar assembly."]
 - Abstract only in cache; no purified P0CAT8 enzymology.
 
 ## Ortholog (Salmonella) mechanism
-- ATPase: [PMID:8943245 "It had an ATPase activity of 0.16 s-1 at 25 degrees C and pH 7, and a Km for ATP of 0.3 mM; Mg2+ was required."]
+- ATPase: [source: PMID:8943245 "It had an ATPase activity of 0.16 s-1 at 25 degrees C and pH 7, and a Km for ATP of 0.3 mM; Mg2+ was required."]
   Not inhibited by F-, V-, P-type ATPase inhibitors.
-- Structure: FliI resembles F1 alpha/beta [PMID:17202259 "the whole structure shows extensive similarities to the alpha and beta subunits of F0F1-ATPsynthase"].
-- FliJ is gamma-like and sits in the FliI ring centre [PMID:21278755 "FliJ promotes the formation of FliI hexamer rings by binding to the center of the ring"].
+- Structure: FliI resembles F1 alpha/beta [source: PMID:17202259 "the whole structure shows extensive similarities to the alpha and beta subunits of F0F1-ATPsynthase"].
+- FliJ is gamma-like and sits in the FliI ring centre [source: PMID:21278755 "FliJ promotes the formation of FliI hexamer rings by binding to the center of the ring"].
   A rotary-like mechanism is proposed, but the ring is not coupled to an Fo-like proton channel.
 - Energy: PMF drives export; proton flux through the export gate, not FliI.
-  [PMID:18216858 "the energy of ATP hydrolysis being used to disassemble and release the FliH-FliI complex from the protein about to be exported"];
-  [PMID:18216859 "the flagellar secretion apparatus functions as a proton-driven protein exporter and that ATP hydrolysis is not essential for type III secretion"];
-  [PMID:21934659 "the export gate complex by itself is a proton-protein antiporter"];
-  [PMID:29946050 "FlhA has an ion channel activity, and the FlhA-FliJ interaction enables effective utilization of PMF for protein export"].
-- In vitro, ATP hydrolysis by FliI can drive some export without PMF [PMID:29946050 "ATP hydrolysis by FliI can drive the protein export without PMF."].
+  [source: PMID:18216858 "the energy of ATP hydrolysis being used to disassemble and release the FliH-FliI complex from the protein about to be exported"];
+  [source: PMID:18216859 "the flagellar secretion apparatus functions as a proton-driven protein exporter and that ATP hydrolysis is not essential for type III secretion"];
+  [source: PMID:21934659 "the export gate complex by itself is a proton-protein antiporter"];
+  [source: PMID:29946050 "FlhA has an ion channel activity, and the FlhA-FliJ interaction enables effective utilization of PMF for protein export"].
+- In vitro, ATP hydrolysis by FliI can drive some export without PMF [source: PMID:29946050 "ATP hydrolysis by FliI can drive the protein export without PMF."].
 
 ## Assessment of ATP-synthase-family annotations
 - GO:0046933 (IEA TreeGrafter, PTN000390110): REMOVE. FliI does not synthesise ATP, has no Fo partner, sits in SF9

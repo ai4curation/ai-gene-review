@@ -6,8 +6,7 @@ E. coli deletion and reconstitution experiments show that KdpF remains in the
 purified Kdp complex but is dispensable for low-potassium growth and has little
 effect on membrane-bound ATPase activity. Its strong stabilizing effect is seen
 after detergent solubilization and can be substituted by added lipids
-[PMID:10608856, "the purified detergent-solubilized enzyme complex showed a
-dramatic decrease in enzymatic activity"]. This bounds the role to an in vitro
+[source: PMID:10608856 "the purified detergent-solubilized enzyme complex showed a dramatic decrease in enzymatic activity"]. This bounds the role to an in vitro
 stabilization phenotype rather than an essential in vivo transport function.
 
 ## PSEPK locus verification
@@ -37,7 +36,7 @@ as family- and locus-based inference.
   ortholog) row added so the complex used in core_functions is reflected in annotations.
 - Revised decision: KdpF is no longer given contributes_to GO:0008556 in core_functions; the
   GO:0008556 IEA row is MARK_AS_OVER_ANNOTATED, because KdpF has no catalytic or transport activity
-  and is dispensable in vivo in E. coli [PMID:10608856 "KdpF is not essential for growth on low K(+) (0.1 mM) medium"].
+  and is dispensable in vivo in E. coli [source: PMID:10608856 "KdpF is not essential for growth on low K(+) (0.1 mM) medium"].
 
 
 ## Scoped Kdp module consultation — 2026-11-07

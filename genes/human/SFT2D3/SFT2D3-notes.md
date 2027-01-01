@@ -59,8 +59,7 @@
   in the file is the core_functions location.
 - The NEW row was ISS citing PMID:25464851, a paper about the paralog SFT2D2, plus a deep-research
   sentence about a 2024 preprint. It is re-based as IC on the peer-reviewed version, Sumya,
-  Aragon-Ramirez and Lupashin 2025 Mol Biol Cell [PMID:40397568 "The most notable increase was
-  observed for QPCTL (39-fold), SFT2D3 (12-fold), and BSG (12-fold)"]. That paper uses RPE1 cells
+  Aragon-Ramirez and Lupashin 2025 Mol Biol Cell [source: PMID:40397568 "The most notable increase was observed for QPCTL (39-fold), SFT2D3 (12-fold), and BSG (12-fold)"]. That paper uses RPE1 cells
   and GS15-positive Golgi-derived vesicles after acute COG4 depletion. Full text cached. The preprint
   is PMID:39484492 (cached, not cited).
 - Second, independent line: family conservation. Yeast Sft2p is "found mostly in the late Golgi"

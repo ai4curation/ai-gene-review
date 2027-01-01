@@ -46,9 +46,7 @@ retrieved 2026-10-16) records only the RAS2-val19 activation allele
 ("utilization of carbon source: decreased", galactose, severe growth defect),
 so the IMP most likely rests on that gain-of-function phenotype. The abstract
 says the hyperactive allele causes "a defect in the expression of genes, like
-GAL1" [PMID:16292676 "This growth defect was due, at least in part, to a defect
-in the expression of genes, like GAL1, that encode enzymes needed for the
-metabolism of galactose."] and explains suppression by PGM1/PCM1 as better use
+GAL1" [source: PMID:16292676 "This growth defect was due, at least in part, to a defect in the expression of genes, like GAL1, that encode enzymes needed for the metabolism of galactose."] and explains suppression by PGM1/PCM1 as better use
 of limiting glucose-1-phosphate. Read alone, that points to Ras/PKA hyperactivity
 antagonising galactose induction, which does not support a positive term. But
 the full text could contain a ras2 loss-of-function result, and the SGD curator

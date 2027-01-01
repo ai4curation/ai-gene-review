@@ -20,19 +20,19 @@ oxidoreduction to electrogenic Na+ export, generating the sodium motive force.
 
 - The recombinant complex is a sodium-stimulated primary Na+ pump and generates a Na+
   gradient and membrane potential in proteoliposomes
-  [PMID:11888296 "In steady state turnover, the isolated, recombinant enzyme exhibits up to 5-fold stimulation by sodium and functions as a primary sodium pump"]
+  [source: PMID:11888296 "In steady state turnover, the isolated, recombinant enzyme exhibits up to 5-fold stimulation by sodium and functions as a primary sodium pump"]
   and
-  [PMID:11888296 "When reconstituted into liposomes, the recombinant Na(+)-NQR generates a sodium gradient and a Delta Psi across the membrane."].
+  [source: PMID:11888296 "When reconstituted into liposomes, the recombinant Na(+)-NQR generates a sodium gradient and a Delta Psi across the membrane."].
 - NqrB carries a covalent FMN on a threonine
-  [PMID:22366169 "Proteolytic digestion followed by mass determination of peptide fragments reveals exclusive modification of threonine residues, which carry FMN in the native enzyme."]
+  [source: PMID:22366169 "Proteolytic digestion followed by mass determination of peptide fragments reveals exclusive modification of threonine residues, which carry FMN in the native enzyme."]
   and, additionally, one riboflavin, assigned to NqrB by subcomplex analysis
-  [PMID:20558724 "It is concluded that the hydrophobic NqrB harbors one riboflavin in addition to its covalently attached FMN."].
+  [source: PMID:20558724 "It is concluded that the hydrophobic NqrB harbors one riboflavin in addition to its covalently attached FMN."].
 - The riboflavin mediates the final electron transfer to ubiquinone
-  [PMID:35882843 "mediates the final electron transfer from FMNNqrB to UQ"], and in the
+  [source: PMID:35882843 "mediates the final electron transfer from FMNNqrB to UQ"], and in the
   structure-based review it sits at the cytoplasmic entry of the NqrB Na+ channel
-  [PMID:38955304 "This riboflavin is located at the cytoplasmic entry site of the sodium channel in NqrB, and it donates electrons to ubiquinone-8 positioned at the cytoplasmic side of NqrB."].
+  [source: PMID:38955304 "This riboflavin is located at the cytoplasmic entry site of the sodium channel in NqrB, and it donates electrons to ubiquinone-8 positioned at the cytoplasmic side of NqrB."].
 - Na+ is proposed to cross through a channel in NqrB
-  [PMID:26146127 "we propose a mechanism where redox induced conformational changes critically couple electron transfer to Na⁺ translocation from the cytoplasm to the periplasm through a channel in subunit NqrB."].
+  [source: PMID:26146127 "we propose a mechanism where redox induced conformational changes critically couple electron transfer to Na⁺ translocation from the cytoplasm to the periplasm through a channel in subunit NqrB."].
 
 The catalytic activity (EC 7.2.1.1, RHEA:47748) belongs to the whole complex; on NqrB the
 reaction is a `contributes_to` relation. I added a `NEW` complex-membership row

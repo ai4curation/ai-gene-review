@@ -5,23 +5,14 @@
 TSA1 (P34760; SGD:S000004490) is the major cytosolic typical 2-Cys
 peroxiredoxin in budding yeast. Its primary catalytic function is reduction of
 hydrogen peroxide and organic hydroperoxides with reducing equivalents supplied
-by thioredoxin [PMID:7961686, "The 25-kDa enzyme is now shown to be a peroxidase
-that reduces H2O2 and alkyl hydroperoxides with the use of hydrogens provided by
-thioredoxin, thioredoxin reductase, and NADPH."].
+by thioredoxin [source: PMID:7961686 "The 25-kDa enzyme is now shown to be a peroxidase that reduces H2O2 and alkyl hydroperoxides with the use of hydrogens provided by thioredoxin, thioredoxin reductase, and NADPH."].
 
 Tsa1 also has a stress-dependent chaperone function. Oxidative stress and heat
 shock shift the protein into high-molecular-weight assemblies and switch the
-dominant activity from peroxidase to chaperone [PMID:15163410, "Oxidative stress
-and heat shock exposure of yeasts causes the protein structures of cPrxI and II
-to shift from low MW species to high MW complexes. This triggers a
-peroxidase-to-chaperone functional switch."]. Genetic evidence connects that
-activity to prevention of ribosomal-protein aggregation [PMID:16251355, "We
-propose that Tsa1 normally functions to chaperone misassembled ribosomal
-proteins, preventing the toxicity that arises from their aggregation."], and a
+dominant activity from peroxidase to chaperone [source: PMID:15163410 "Oxidative stress and heat shock exposure of yeasts causes the protein structures of cPrxI and II to shift from low MW species to high MW complexes. This triggers a peroxidase-to-chaperone functional switch."]. Genetic evidence connects that
+activity to prevention of ribosomal-protein aggregation [source: PMID:16251355 "We propose that Tsa1 normally functions to chaperone misassembled ribosomal proteins, preventing the toxicity that arises from their aggregation."], and a
 separate study establishes that chaperone activity is especially important in
-zinc-deficient cells [PMID:24022485, "In this report, we show that Tsa1
-chaperone, and not peroxidase, activity is the more critical function in
-zinc-deficient cells."]. All three cached records are abstract-only, so the
+zinc-deficient cells [source: PMID:24022485 "In this report, we show that Tsa1 chaperone, and not peroxidase, activity is the more critical function in zinc-deficient cells."]. All three cached records are abstract-only, so the
 review accepts their explicit abstract-level conclusions without inventing
 assay details from inaccessible full text.
 

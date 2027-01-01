@@ -49,7 +49,8 @@ are warnings except ``uniprot_quote_dr_go_only``, which is an error:
     rule or an experiment also supports is not flagged.
 ``uniprot_quote_restating_field``
     The quote comes from a label field (``RESTATING_FIELDS``) or a GO
-    cross-reference.
+    cross-reference, or it is nothing but one of the record's protein names or
+    EC numbers (``quotes_only_names``), wherever else those words occur.
 ``uniprot_quote_existence_as_support``
     The quote is the protein existence (``PE``) line, cited for an ACCEPT or NEW
     row or a core function. Existence says nothing about function; it can argue
@@ -59,18 +60,20 @@ are warnings except ``uniprot_quote_dr_go_only``, which is an error:
 
 A quote that occurs in several places is flagged only when every occurrence
 would be flagged, so a phrase that is also in a supported comment is not
-reported. Before matching, a quote loses any flat-file line codes and feature
-keys copied with it; feature ranges (``102..292``) are positions, not an
-ellipsis; and a part left as a lone number (``?..649``) is dropped. Brackets
-are first read as quoted text, since UniProt writes them into names and
-reactions (``Succinate dehydrogenase [ubiquinone]``, ``Pimeloyl-[acp]``); only
-if that reading is not in the record are the brackets the verbatim check treats
-as editorial read as gaps (literal notation such as ``[2Fe-2S]`` always stays).
-A part of two or more words may have its first and last words cut off, as when
-a quote stops mid-word. While a part remains, dropping one can only make a flag
-more likely, since a flag must hold for every part. A quote that cannot be
-located, including one left with no part, is not flagged and is left to the
-verbatim check.
+reported. The exception is a whole protein name or EC number: UniProt repeats
+these in reference titles, family lines and ``EC=`` fields, and the name says
+no more there than on its ``DE`` line. Before matching, a quote loses any
+flat-file line codes and feature keys copied with it; feature ranges
+(``102..292``) are positions, not an ellipsis; and a part left as a lone number
+(``?..649``) is dropped. Brackets are first read as quoted text, since UniProt
+writes them into names and reactions (``Succinate dehydrogenase [ubiquinone]``,
+``Pimeloyl-[acp]``); only if that reading is not in the record are the brackets
+the verbatim check treats as editorial read as gaps (literal notation such as
+``[2Fe-2S]`` always stays). A part of two or more words may have its first and
+last words cut off, as when a quote stops mid-word. While a part remains,
+dropping one can only make a flag more likely, since a flag must hold for every
+part. A quote that cannot be located, including one left with no part, is not
+flagged and is left to the verbatim check.
 Snapshot support covers embedded UniSave ``record_text`` flat files; JSON fields
 and computed observations are not classified as UniProt flat-file statements.
 """
@@ -657,6 +660,44 @@ def classify_quote(quote: str, path: Path) -> Optional[Tuple[bool, bool, bool, L
     return None if resolved is None else _classify(resolved)
 
 
+#: A name or EC number on a ``DE`` line, with the category that precedes it.
+_DE_VALUE = re.compile(r"(?:(RecName|AltName|SubName): *)?(Full|Short|EC|Allergen|Biotech|CD_antigen|INN)=([^;]+)")
+
+
+@lru_cache(maxsize=256)
+def _names(path: Path, mtime_ns: int, size: int) -> FrozenSet[str]:
+    """The normalised protein names and EC numbers of a record, bare and as its ``DE`` lines write them."""
+    normalize = _validator().normalize_text
+    names: Set[str] = set()
+    for s in _indexed(path, mtime_ns, size)[0]:
+        if s.field != "DE":
+            continue
+        text = _STRAY_EVIDENCE.sub(" ", _BRACE.sub(" ", s.text))
+        for category, key, value in _DE_VALUE.findall(text):
+            # brackets as text, as in ``_quote_parts(literal_brackets=True)``
+            value = value.replace("[", " ").replace("]", " ")
+            names.update(normalize(x) for x in (value, f"{key}={value}", f"{category}: {key}={value}"))
+    return frozenset(names - {""})
+
+
+def quotes_only_names(quote: str, path: Path) -> bool:
+    """True when every part of *quote* is a whole protein name or EC number of UniProt record *path*.
+
+    The words may also occur outside the ``DE`` lines, for example in a paper's
+    title or an ``EC=`` field. They are still only a label, so this does not
+    ask where they occur. A longer quote that contains a name is not affected.
+
+    >>> rec = PROJECT_ROOT / "tests/data/frozen_repo/genes/METEA/serA/serA-uniprot.txt"
+    >>> quotes_only_names("EC=1.1.1.95", rec)
+    True
+    >>> quotes_only_names("Belongs to the D-isomer specific 2-hydroxyacid dehydrogenase family", rec)
+    False
+    """
+    stat = path.stat()
+    names = _names(path, stat.st_mtime_ns, stat.st_size)
+    return any(parts and all(part in names for part in parts) for parts in _part_variants(quote))
+
+
 #: Where each part of a located quote occurs: for each part, for each
 #: occurrence, the statements that occurrence spans (see ``_resolve``).
 Resolved = List[List[List[Statement]]]
@@ -805,7 +846,7 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
             findings.append(QuoteFinding(path, reference_id, DR_FAMILY_CHECK, tuple(statements), quote))
         if unvetted:
             findings.append(QuoteFinding(path, reference_id, UNVETTED_CHECK, tuple(statements), quote))
-        if restating:
+        if restating or quotes_only_names(quote, source):
             findings.append(QuoteFinding(path, reference_id, FIELD_CHECK, tuple(statements), quote))
         if existence and _accepts(data, path):
             findings.append(QuoteFinding(path, reference_id, EXISTENCE_CHECK, tuple(statements), quote))

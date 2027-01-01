@@ -8,10 +8,10 @@
   See `Sk2-deep-research-manual.md` for quotes.
 - Key findings:
   - Sphingoid base kinase: complements yeast SK mutant, broad sphingoid-base substrate range
-    [PMID:14722126 "capable of phosphorylating a range of endogenous and non-endogenous sphingoid base substrates"].
-  - Uses sphingosine and DHS [PMID:21321100 "Sk1 and Sk2 use both sphingosine and DHS as substrates and generate S1P and DHS1P"].
-  - Cytoplasmic plus lysosomal-membrane pool in S2 cells [PMID:21321100 "Sk2 shows cytoplasmic staining; additionally, we found that Sk2 can localize to lysosomal membranes"].
-  - The Sk2 P-element allele is a hypomorph, not a null as first reported [PMID:21321100 "The Sk2 P-element mutant reported earlier is a hypomorph and not a null mutant"].
+    [source: PMID:14722126 "capable of phosphorylating a range of endogenous and non-endogenous sphingoid base substrates"].
+  - Uses sphingosine and DHS [source: PMID:21321100 "Sk1 and Sk2 use both sphingosine and DHS as substrates and generate S1P and DHS1P"].
+  - Cytoplasmic plus lysosomal-membrane pool in S2 cells [source: PMID:21321100 "Sk2 shows cytoplasmic staining; additionally, we found that Sk2 can localize to lysosomal membranes"].
+  - The Sk2 P-element allele is a hypomorph, not a null as first reported [source: PMID:21321100 "The Sk2 P-element mutant reported earlier is a hypomorph and not a null mutant"].
 - Decisions:
   - GO:0046512 sphingosine biosynthetic process (IBA): a sphingosine kinase consumes sphingosine
     and does not make it. Modified to GO:0046519 sphingoid metabolic process. Its parent

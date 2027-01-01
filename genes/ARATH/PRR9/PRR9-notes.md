@@ -9,12 +9,12 @@
 
 ### Key findings
 - PRR family transcripts peak sequentially after dawn: PRR9 -> PRR7 -> PRR5 -> PRR3 -> TOC1
-  [PMID:11100772 "the APRR-mRNAs started accumulating sequentially after dawn with 2-3 h intervals in the order of APRR9-->APRR7-->APRR5-->APRR3-->APRR1"].
-- PRR9 transcription is light-induced via phytochrome [PMID:14634162 "A phytochrome-mediated signaling pathway(s) activates the transcription of APRR9"]; PIL1 is needed for maximal induction [PMID:16891401].
-- Repressor of CCA1/LHY [PMID:20233950 "Here, we demonstrate that PRR9, PRR7, and PRR5 act as transcriptional repressors of CCA1 and LHY."].
-- TPL/TPR corepressor and HDA6 recruitment [PMID:23267111 "a complex of PRR9, TPL, and histone deacetylase 6, can form in vivo"].
-- Also occupies PRR5 output targets [PMID:23027938 "ChIP-quantitative PCR assays indicated that PRR7 and PRR9 bind to the direct-targets of PRR5."].
-- Genetics: the prr9 prr7 prr5 triple mutant is arrhythmic in LL [PMID:15767265 "PRR9/PRR7/PRR5 together act as period-controlling factors"].
+  [source: PMID:11100772 "the APRR-mRNAs started accumulating sequentially after dawn with 2-3 h intervals in the order of APRR9-->APRR7-->APRR5-->APRR3-->APRR1"].
+- PRR9 transcription is light-induced via phytochrome [source: PMID:14634162 "A phytochrome-mediated signaling pathway(s) activates the transcription of APRR9"]; PIL1 is needed for maximal induction [PMID:16891401].
+- Repressor of CCA1/LHY [source: PMID:20233950 "Here, we demonstrate that PRR9, PRR7, and PRR5 act as transcriptional repressors of CCA1 and LHY."].
+- TPL/TPR corepressor and HDA6 recruitment [source: PMID:23267111 "a complex of PRR9, TPL, and histone deacetylase 6, can form in vivo"].
+- Also occupies PRR5 output targets [source: PMID:23027938 "ChIP-quantitative PCR assays indicated that PRR7 and PRR9 bind to the direct-targets of PRR5."].
+- Genetics: the prr9 prr7 prr5 triple mutant is arrhythmic in LL [source: PMID:15767265 "PRR9/PRR7/PRR5 together act as period-controlling factors"].
 - Flowering output: PRR9/7/5 activate CO by repressing CDF1 [PMID:17504813].
 
 ### Decisions

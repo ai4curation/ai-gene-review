@@ -1,7 +1,7 @@
 # URED notes
 
-- Required for urease activation; mutant lacks urease activity [PMID:16244137 "Plants bearing T-DNA or Ds element insertions in either the structural gene for urease or in any of the three putative urease accessory genes AtureD, AtureF, and AtureG lacked the corresponding mRNAs and were defective in urease activity."]
-- Interaction map [PMID:28710280 "In the absence of urease, direct binding of UreD to UreF was observed"; "a direct interaction with urease was only observed for UreD but not for UreF or UreG"; "Co-purification of urease with tagged UreF was only possible in the presence of UreD"]
+- Required for urease activation; mutant lacks urease activity [source: PMID:16244137 "Plants bearing T-DNA or Ds element insertions in either the structural gene for urease or in any of the three putative urease accessory genes AtureD, AtureF, and AtureG lacked the corresponding mRNAs and were defective in urease activity."]
+- Interaction map [source: PMID:28710280 "In the absence of urease, direct binding of UreD to UreF was observed"] [source: PMID:28710280 "a direct interaction with urease was only observed for UreD but not for UreF or UreG"] [source: PMID:28710280 "Co-purification of urease with tagged UreF was only possible in the presence of UreD"]
 - Nickel binding (InterPro2GO) marked over-annotated: no plant data; bacterial UreD binds Ni weakly with Zn competition [PMID:20207756]; bacterial UreF is a fidelity gatekeeper coupling UreG GTPase [PMID:22369361]; nickel carrier in plants is UREG [PMID:28710280].
 
 ## Decisions

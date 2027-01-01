@@ -82,10 +82,8 @@ Source-access provenance: the publisher page for PMID:24217950 was normally cach
 - Four GO:0005794 rows (IDA HPA GO_REF:0000052, IDA PMID:15173188, IDA PMID:20605918, IEA
   GO_REF:0000044), all `located_in`. Changed ACCEPT -> KEEP_AS_NON_CORE on all four.
 - Check: PMID:15173188 (full text cached) shows endogenous LYN co-staining with the trans-Golgi
-  resident GalT in HeLa cells and dispersed with GalT by brefeldin A ["endogenous Lyn present at the
-  Golgi apparatus was dispersed by BFA treatment in accordance with redistribution of GalT into the
-  ER"]; cycloheximide and FRAP show the Golgi pool is newly synthesized LYN en route to the plasma
-  membrane ["suggesting that Lyn barely recycles from the plasma membrane to the Golgi apparatus"].
+  resident GalT in HeLa cells and dispersed with GalT by brefeldin A [source: PMID:15173188 "endogenous Lyn present at the Golgi apparatus was dispersed by BFA treatment in accordance with redistribution of GalT into the ER"]; cycloheximide and FRAP show the Golgi pool is newly synthesized LYN en route to the plasma
+  membrane [source: PMID:15173188 "suggesting that Lyn barely recycles from the plasma membrane to the Golgi apparatus"].
   So the Golgi claim is real and rests on the endogenous protein, but it is a biosynthetic transit
   pool; kinase activity is at the cytoplasmic face of the plasma membrane (core_functions already
   name GO:0009898 and GO:0045121, not the Golgi).

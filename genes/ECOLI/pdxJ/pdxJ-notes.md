@@ -15,16 +15,10 @@ PTN000765245 (PTHR30456, Bacteria level: cytosol, GO:0033856, GO:0008615).
 
 ## Function
 
-- [file:ECOLI/pdxJ/pdxJ-uniprot.txt "Catalyzes the complicated ring closure
-  reaction between the two acyclic compounds 1-deoxy-D-xylulose-5-phosphate
-  (DXP) and 3-amino-2-oxopropyl phosphate (1-amino-acetone-3-phosphate or AAP)
-  to form pyridoxine 5'-phosphate (PNP) and inorganic phosphate."]
-- [PMID:10225425 "These results clarify the previously unknown role of PdxJ in
-  the de novo PLP biosynthetic pathway."]
-- Octamer: [PMID:10944349 "indicate the quaternary assembly of PdxJ into
-  octamers with 422 symmetry."]
-- Genetics: [PMID:1537799 "The pdxJ gene encodes a protein required in the
-  biosynthesis of pyridoxine (vitamin B6)."]
+- [source: file:ECOLI/pdxJ/pdxJ-uniprot.txt "Catalyzes the complicated ring closure reaction between the two acyclic compounds 1-deoxy-D-xylulose-5-phosphate (DXP) and 3-amino-2-oxopropyl phosphate (1-amino-acetone-3-phosphate or AAP) to form pyridoxine 5'-phosphate (PNP) and inorganic phosphate."]
+- [source: PMID:10225425 "These results clarify the previously unknown role of PdxJ in the de novo PLP biosynthetic pathway."]
+- Octamer: [source: PMID:10944349 "indicate the quaternary assembly of PdxJ into octamers with 422 symmetry."]
+- Genetics: [source: PMID:1537799 "The pdxJ gene encodes a protein required in the biosynthesis of pyridoxine (vitamin B6)."]
 
 ## Curation decisions
 

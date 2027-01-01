@@ -59,16 +59,13 @@ what it supports is isoform-specific VEGF164 reception by NRP1. Decision:
 MODIFY to GO:0038085 vascular endothelial growth factor binding (already
 carried by mouse Nrp1 by IPI, PMID:24401374), with a WRONG_TERM source
 defect for the assigning group. A similar KDR-independent VEGF164/NRP1
-signal promotes GnRH neuron survival [PMID:21828096 "it occurs independently
-of KDR, the main VEGF receptor in blood vessels"].
+signal promotes GnRH neuron survival [source: PMID:21828096 "it occurs independently of KDR, the main VEGF receptor in blood vessels"].
 
 ### IBA and IEA rows
 
 Handled as in human NRP1/NRP2: MODIFY to GO:0015026 coreceptor activity, with
 the mouse endothelial evidence that NRP1 complexes with VEGFR2 after binding
-VEGF [PMID:24863063 "NRP1 associates with the receptor tyrosine kinase VEGFR2
-after binding the vascular endothelial growth factor A (VEGF) to enhance
-arteriogenesis"] and promotes VEGFR2 trafficking [PMID:23639442]. The
+VEGF [source: PMID:24863063 "NRP1 associates with the receptor tyrosine kinase VEGFR2 after binding the vascular endothelial growth factor A (VEGF) to enhance arteriogenesis"] and promotes VEGFR2 trafficking [PMID:23639442]. The
 InterPro2GO mapping IPR014648 -> GO:0005021 gets the same CHECK source defect
 as on human NRP1.
 

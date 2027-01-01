@@ -19,13 +19,15 @@ import yaml
 
 from ai_gene_review.validation.local_source_text import PROJECT_ROOT
 from ai_gene_review.validation.quote_check import (
-    DEFAULT_GLOBS,
     EXCLUDED_PARTS,
     Outcome,
     Quote,
     QuoteResult,
     check_quote,
+    default_files,
+    default_markdown_files,
     iter_quotes,
+    markdown_quotes,
 )
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
@@ -53,10 +55,6 @@ class IncomingQuoteResult:
     changed_source: Path
     result: QuoteResult
 
-    @property
-    def blocking(self) -> bool:
-        return self.result.blocking
-
 
 @dataclass(frozen=True)
 class IncomingQuoteParseError:
@@ -65,10 +63,6 @@ class IncomingQuoteParseError:
     record_path: Path
     changed_source: Path
     message: str
-
-    @property
-    def blocking(self) -> bool:
-        return True
 
 
 IncomingIssue = IncomingQuoteResult | IncomingQuoteParseError
@@ -104,8 +98,8 @@ def _ref_mentioned(normalized_ref: str, text_lower: str) -> bool:
     return f"{prefix.lower()}:" in text_lower and identifier.lower() in text_lower
 
 
-def _doi_reference_from_cache(path: Path) -> str | None:
-    """Return the DOI reference id recorded in a DOI cache or signed excerpt bundle."""
+def _reference_from_cache(path: Path, prefix: str) -> str | None:
+    """Return the id recorded in a cached source or signed excerpt bundle, if it has *prefix*."""
     if not path.is_file():
         return None
     text = path.read_text(encoding="utf-8")
@@ -118,7 +112,7 @@ def _doi_reference_from_cache(path: Path) -> str | None:
         text = text[3:end]
     data = yaml.safe_load(text)
     ref = data.get("reference_id") if isinstance(data, dict) else None
-    if isinstance(ref, str) and ref.upper().startswith("DOI:"):
+    if isinstance(ref, str) and ref.lower().startswith(prefix):
         return ref
     return None
 
@@ -166,22 +160,21 @@ def reference_ids_for_source(path: Path, project_root: Path = PROJECT_ROOT) -> s
         if rel.name.startswith("PMID_"):
             refs.add(f"PMID:{rel.stem.removeprefix('PMID_')}")
         elif rel.name.startswith("DOI_"):
-            doi_ref = _doi_reference_from_cache(project_root / rel)
+            doi_ref = _reference_from_cache(project_root / rel, "doi:")
             refs.update(_doi_reference_ids_from_filename(rel))
             if doi_ref:
                 refs.add(doi_ref)
+        elif rel.name.startswith("url_"):
+            page = _reference_from_cache(project_root / rel, "url:")
+            if page:  # reviews write a page's id with or without the prefix
+                refs.update({page, page.removeprefix("url:")})
 
     return refs
 
 
 def default_citing_files(project_root: Path = PROJECT_ROOT) -> list[Path]:
-    """Return curated YAML files whose quotes are checked by repo validators."""
-    files = {
-        path
-        for pattern in DEFAULT_GLOBS
-        for path in project_root.glob(pattern)
-        if not _excluded(path)
-    }
+    """Return curated files whose quotes are checked by repo validators."""
+    files = {*default_files(project_root), *default_markdown_files(project_root)}
     files.update(
         path
         for path in project_root.glob("genes/*/*/*-ai-review.yaml")
@@ -271,9 +264,12 @@ def check_incoming_quotes(
         if _excluded(rel):
             continue
         text = path.read_text(encoding="utf-8")
-        if "supporting_text" not in text:
+        is_markdown = path.suffix == ".md"
+        keys = ("[source:",) if is_markdown else ("supporting_text", "excerpt")
+        if not any(key in text for key in keys):
             continue
-        text_lower = text.lower()
+        # a checklist names a file by its path alone
+        text_lower = text.lower().replace("file_path:", "file:")
         matched_refs = {ref for ref in refs if _ref_mentioned(ref, text_lower)}
         if not matched_refs:
             continue
@@ -282,7 +278,11 @@ def check_incoming_quotes(
             {source for ref in matched_refs for source in by_ref[ref]}
         )
         try:
-            data = yaml.safe_load(text)
+            quotes = (
+                markdown_quotes(text)
+                if is_markdown
+                else list(iter_quotes(yaml.safe_load(text)))
+            )
         except yaml.YAMLError as exc:
             issues.extend(
                 IncomingQuoteParseError(rel, source, f"not valid YAML: {exc}")
@@ -290,7 +290,7 @@ def check_incoming_quotes(
             )
             continue
 
-        for quote in iter_quotes(data):
+        for quote in quotes:
             matched_ref = normalize_reference_id(quote.reference_id)
             if matched_ref not in matched_refs:
                 continue
@@ -312,9 +312,8 @@ def format_issue(issue: IncomingIssue) -> str:
         return f"ERROR {issue.record_path}: changed source {issue.changed_source}: {issue.message}"
 
     q = issue.result.quote
-    tag = "ERROR" if issue.result.blocking else "UNCHECKED"
     return (
-        f"{tag} {issue.record_path}: {q.path} [{q.reference_id}] "
+        f"ERROR {issue.record_path}: {q.path} [{q.reference_id}] "
         f"changed source {issue.changed_source}: {issue.result.detail}"
     )
 
@@ -331,12 +330,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     issues = check_incoming_quotes(diff_source_changes(args.base, args.head))
     for issue in issues:
         print(format_issue(issue))
-    blocking = sum(1 for issue in issues if issue.blocking)
-    print(
-        f"Incoming local-source quotes: {len(issues) - blocking} unchecked; "
-        f"{blocking} blocking"
-    )
-    return 1 if blocking else 0
+    print(f"Incoming local-source quotes: {len(issues)} no longer match")
+    return 1 if issues else 0
 
 
 if __name__ == "__main__":

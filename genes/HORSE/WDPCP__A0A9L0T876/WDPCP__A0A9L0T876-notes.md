@@ -24,10 +24,9 @@ sequence analysis.
   residues 1-660. Its last 96 residues come from an alternative terminal exon that lies in an intron of the
   full-length transcript ENSECAT00000123939.
 - It aligns colinearly with human WDPCP through human 692. It lacks human 693-746, which includes almost all
-  of the PIP-binding last-60-residue tail mapped in mouse [PMID:35427153 "Wdpcp engages PIPs via the last
-  60 C-terminal residues"] and the S708 ciliopathy residue.
+  of the PIP-binding last-60-residue tail mapped in mouse [source: PMID:35427153 "Wdpcp engages PIPs via the last 60 C-terminal residues"] and the S708 ciliopathy residue.
 - The divergence lies inside the C-terminal ~100 residues that are unresolved in the CPLANE cryo-EM maps
-  [PMID:35427153 "we did not observe densities for the N-terminal ~300 residues of HsIntu/MmIntu"]. The
+  [source: PMID:35427153 "we did not observe densities for the N-terminal ~300 residues of HsIntu/MmIntu"]. The
   propeller and solenoid are intact.
 
 **Experimental status in horse.** No horse WDPCP product has any experimental data. Every function in the
@@ -35,8 +34,7 @@ review is inferred from mouse and Xenopus orthologs in SF5 through the PAINT nod
 
 **Decisions.**
 - Cilium organization, establishment of protein localization, axonemal basal plate (IBA + IEA): ACCEPT, core.
-  WDPCP is the recruiting scaffold [PMID:24302887 "indicating Wdpcp is required for recruitment of proteins
-  essential for ciliogenesis"].
+  WDPCP is the recruiting scaffold [source: PMID:24302887 "indicating Wdpcp is required for recruitment of proteins essential for ciliogenesis"].
 - Axoneme (ARBA SubCell): ACCEPT, with independent mouse and Xenopus support.
 - Plasma membrane (ARBA SubCell): MODIFY to cell cortex (lateral correction; no TM segment, cortical/actin
   localization of orthologs). Same as the A0A3Q2KRK8 review.

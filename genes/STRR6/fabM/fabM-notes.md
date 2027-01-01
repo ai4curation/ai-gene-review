@@ -4,9 +4,9 @@
 
 - FabM is a crotonase-fold trans-2/cis-3-decenoyl-ACP isomerase with no
   dehydratase activity
-  [PMID:12237320 "carries out the isomerization of trans-2-decenoyl-ACP to cis-3-decenoyl-ACP, but is not capable of catalyzing the dehydration of beta-hydroxy intermediates"],
+  [source: PMID:12237320 "carries out the isomerization of trans-2-decenoyl-ACP to cis-3-decenoyl-ACP, but is not capable of catalyzing the dehydration of beta-hydroxy intermediates"],
   unrelated to FabA
-  [PMID:12237320 "This tetrameric enzyme, designated FabM, has no similarity to FabA, but rather is a member of the hydratase/isomerase superfamily."].
+  [source: PMID:12237320 "This tetrameric enzyme, designated FabM, has no similarity to FabA, but rather is a member of the hydratase/isomerase superfamily."].
   The branch point therefore follows trans-2-decenoyl-ACP formation.
 - The IBA to fatty acid beta-oxidation (PTN000941828, seeded by mammalian
   ECHS1 orthologs) is removed. The PTHR42964 family review finds the node

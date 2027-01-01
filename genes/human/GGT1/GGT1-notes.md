@@ -14,13 +14,13 @@ cleavage** into a heavy chain and a light chain; the **N-terminal Thr of the lig
 
 - EC assignments in UniProt: **EC 3.4.19.13** (glutathione hydrolase), **EC 2.3.2.2**
   (γ-glutamyltransferase / transpeptidase), **EC 3.4.19.14** (leukotriene-C4 hydrolase).
-  [file:human/GGT1/GGT1-uniprot.txt "EC=3.4.19.13", "EC=2.3.2.2", "EC=3.4.19.14"]
+  [source: file:human/GGT1/GGT1-uniprot.txt "EC=3.4.19.13"] [source: file:human/GGT1/GGT1-uniprot.txt "EC=2.3.2.2"] [source: file:human/GGT1/GGT1-uniprot.txt "EC=3.4.19.14"]
 - Catalytic nucleophile Thr-381 identified by MS with a mechanism-based inhibitor
-  [PMID:17924658 "the first unambiguous identification of Thr381 as the active site nucleophile of human gamma-glutamyltranspeptidase"].
+  [source: PMID:17924658 "the first unambiguous identification of Thr381 as the active site nucleophile of human gamma-glutamyltranspeptidase"].
 - Heterodimer, active site in light chain
-  [file:human/GGT1/GGT1-uniprot.txt "Heterodimer composed of the light and heavy chains. The active"; "site is located in the light chain."].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Heterodimer composed of the light and heavy chains. The active"] [source: file:human/GGT1/GGT1-uniprot.txt "site is located in the light chain."].
 - Autocatalytic cleavage is essential for activation
-  [file:human/GGT1/GGT1-uniprot.txt "the"; "autocatalytic cleavage is essential to the functional activation of the"; "enzyme."].
+  [source: file:human/GGT1/GGT1-uniprot.txt "the"] [source: file:human/GGT1/GGT1-uniprot.txt "autocatalytic cleavage is essential to the functional activation of the"] [source: file:human/GGT1/GGT1-uniprot.txt "enzyme."].
 
 ## Core molecular function
 
@@ -30,19 +30,19 @@ the γ-glutamyl cycle**: it cleaves the **γ-glutamyl bond of extracellular glut
 hydrolyzed by dipeptidases to Cys + Gly). This salvages cysteine for intracellular GSH
 resynthesis.
 
-- FUNCTION [file:human/GGT1/GGT1-uniprot.txt "Cleaves the gamma-glutamyl bond of extracellular glutathione"].
+- FUNCTION [source: file:human/GGT1/GGT1-uniprot.txt "Cleaves the gamma-glutamyl bond of extracellular glutathione"].
 - Reaction: glutathione + H2O = L-cysteinylglycine + L-glutamate (RHEA:28807, EC 3.4.19.13)
-  [file:human/GGT1/GGT1-uniprot.txt "Reaction=glutathione + H2O = L-cysteinylglycine + L-glutamate;"].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Reaction=glutathione + H2O = L-cysteinylglycine + L-glutamate;"].
 - Cysteine/glutathione homeostasis
-  [file:human/GGT1/GGT1-uniprot.txt "Contributes to cysteine homeostasis,"; "glutathione homeostasis and in the conversion of the leukotriene LTC4"].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Contributes to cysteine homeostasis,"] [source: file:human/GGT1/GGT1-uniprot.txt "glutathione homeostasis and in the conversion of the leukotriene LTC4"].
 - Km(GSH) 10.6 µM, physiologically relevant; GSH, GSSG, LTC4 all substrates with similar
   catalytic efficiency; hydrolysis predominates at physiologic pH; transpeptidation only at
   high acceptor concentrations
-  [PMID:21447318 "The Km for hydrolysis with GSH as a substrate was 10.60 ± 0.07 μM"; "Under physiologic conditions, hydrolysis is the predominate reaction catalyzed by GGT1"].
+  [source: PMID:21447318 "The Km for hydrolysis with GSH as a substrate was 10.60 ± 0.07 μM"] [source: PMID:21447318 "Under physiologic conditions, hydrolysis is the predominate reaction catalyzed by GGT1"].
 
 The enzyme also acts as a **transpeptidase (EC 2.3.2.2)**, transferring the γ-glutamyl moiety
 to an acceptor amino acid / dipeptide when these are present at high concentration
-[file:human/GGT1/GGT1-uniprot.txt "can also"; "catalyze a transpeptidation reaction, transferring the gamma-glutamyl"; "moiety to an acceptor amino acid to form a new gamma-glutamyl compound"].
+[source: file:human/GGT1/GGT1-uniprot.txt "can also"] [source: file:human/GGT1/GGT1-uniprot.txt "catalyze a transpeptidation reaction, transferring the gamma-glutamyl"] [source: file:human/GGT1/GGT1-uniprot.txt "moiety to an acceptor amino acid to form a new gamma-glutamyl compound"].
 This is the classic "γ-glutamyl transpeptidase" activity that gives the enzyme its name and is
 the basis of the standard clinical serum-GGT assay.
 
@@ -51,13 +51,13 @@ the basis of the standard clinical serum-GGT assay.
 GGT1 hydrolyzes **leukotriene C4 (LTC4) to LTD4** (EC 3.4.19.14), a step in the cysteinyl
 leukotriene pathway (inflammatory lipid mediators).
 - Reaction: leukotriene C4 + H2O = leukotriene D4 + L-glutamate (RHEA:31563)
-  [file:human/GGT1/GGT1-uniprot.txt "Reaction=leukotriene C4 + H2O = leukotriene D4 + L-glutamate;"].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Reaction=leukotriene C4 + H2O = leukotriene D4 + L-glutamate;"].
 - Km(LTC4) 10.8 µM, comparable to GSH; human GGT1 is actually a MORE active
   γ-glutamyl leukotrienase than GGT5 in vitro
-  [PMID:21447318 "The Km for LTC4 was 10.8 ± 0.1 μM"; "our data demonstrate that human GGT1 is more active as a gamma-glutamyl leukotrienase than human GGT5"].
+  [source: PMID:21447318 "The Km for LTC4 was 10.8 ± 0.1 μM"] [source: PMID:21447318 "our data demonstrate that human GGT1 is more active as a gamma-glutamyl leukotrienase than human GGT5"].
 - Human GGT-deficient patients show complete deficiency of LTD4 biosynthesis: urinary LTC4
   elevated, LTE4 undetectable, and monocytes fail to convert [3H]LTC4 → [3H]LTD4
-  [PMID:14754911 "Our data demonstrate a complete deficiency of LTD4 biosynthesis in patients with a genetic deficiency of GGT"; "The formation of [(3)H]LTD(4) from [(3)H]LTC(4) in monocytes was completely deficient"].
+  [source: PMID:14754911 "Our data demonstrate a complete deficiency of LTD(4) biosynthesis in patients with a genetic deficiency of GGT."] [source: PMID:14754911 "The formation of [(3)H]LTD(4) from [(3)H]LTC(4) in monocytes was completely deficient"].
   This is a human in-vivo IMP-grade demonstration of the LTC4→LTD4 (leukotriene-C4 hydrolase)
   activity and of the role in LTD4 biosynthesis.
 
@@ -65,16 +65,16 @@ GGT1 also cleaves other GSH S-conjugates including the maresin conjugate MCTR1
 [(13R)-S-glutathionyl-...docosahexaenoate], part of specialized pro-resolving mediator
 biosynthesis, and drug/xenobiotic mercapturate (GSH-conjugate) processing (aflatoxin-SG,
 acetaminophen-SG, etc. — see Reactome).
-- [file:human/GGT1/GGT1-uniprot.txt "glutathione conjugates (such as maresin conjugate"].
-- [PMID:27791009 title "Maresin conjugates in tissue regeneration biosynthesis enzymes in human macrophages"] (UniProt-cited; not independently read here).
+- [source: file:human/GGT1/GGT1-uniprot.txt "glutathione conjugates (such as maresin conjugate"].
+- "Maresin conjugates in tissue regeneration biosynthesis enzymes in human macrophages" (PMID:27791009) (title) (UniProt-cited; not independently read here).
 
 ## Localization
 
 - **Plasma membrane**, single-pass type II membrane protein, catalytic domain facing the
   extracellular space (an ectoenzyme); apical/brush-border in polarized epithelia.
-  [file:human/GGT1/GGT1-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"; "Single-pass type II membrane protein"].
+  [source: file:human/GGT1/GGT1-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"] [source: file:human/GGT1/GGT1-uniprot.txt "Single-pass type II membrane protein"].
 - Plasma-membrane localization demonstrated experimentally
-  [PMID:23682772 "fail to localize to the plasma membrane" — re GGT2; hGGT1 by contrast localizes to plasma membrane and is the functional comparator].
+  [source: PMID:23682772 "fail to localize to the plasma membrane"] (— re GGT2; hGGT1 by contrast localizes to plasma membrane and is the functional comparator).
 - Detected in extracellular fluids / exosomes (colostrum, prostatic-secretion exosomes,
   B-cell exosomes) by proteomics — consistent with an ectoenzyme that can be shed/released;
   these are HDA proteomic detections, non-core.
@@ -83,18 +83,18 @@ acetaminophen-SG, etc. — see Reactome).
 
 - **Glutathionuria (GLUTH, MIM:231950)**: rare autosomal-recessive GGT1 deficiency;
   glutathione in urine, mild-moderate intellectual disability, behavioral disturbance
-  [file:human/GGT1/GGT1-uniprot.txt "Glutathionuria (GLUTH) [MIM:231950]"; "generalized gamma-glutamyl"; "transpeptidase deficiency"].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Glutathionuria (GLUTH) [MIM:231950]"] [source: file:human/GGT1/GGT1-uniprot.txt "generalized gamma-glutamyl"] [source: file:human/GGT1/GGT1-uniprot.txt "transpeptidase deficiency"].
   Caused by a large homozygous intragenic GGT1 deletion in one family [PMID:29483667].
 - Elevated **serum GGT** is a widely used clinical biomarker of hepatobiliary disease
   (background, not a GO function).
 - Tissue: kidney and liver enhanced; also pancreas, stomach, intestine, placenta, lung
-  [file:human/GGT1/GGT1-uniprot.txt "Detected in fetal and adult kidney and liver, adult"; "pancreas, stomach, intestine, placenta and lung."].
+  [source: file:human/GGT1/GGT1-uniprot.txt "Detected in fetal and adult kidney and liver, adult"] [source: file:human/GGT1/GGT1-uniprot.txt "pancreas, stomach, intestine, placenta and lung."].
 
 ## Paralog caution (GGT2 / GGT5)
 
 GGT2 (P36268) is 94% identical to GGT1 but does **not** autocleave and is **catalytically
 inactive** — microarray "GGT2 induction" should not be read as functional GGT activity
-[PMID:23682772 "hGGT2 does not encode a functional enzyme"; "do not autocleave into heterodimers, fail to localize to the plasma membrane, and do not metabolize γ-glutamyl substrates"].
+[source: PMID:23682772 "hGGT2 does not encode a functional enzyme"] [source: PMID:23682772 "do not autocleave into heterodimers, fail to localize to the plasma membrane, and do not metabolize γ-glutamyl substrates"].
 The GOA IPI "protein binding" to GGT2P (P36268; PMID:33961781, BioPlex AP-MS) reflects the
 near-identical sequence of the two paralogs and is uninformative about GGT1 function.
 

@@ -36,8 +36,7 @@ read directly.
   CNCC). GO:1990837 projects human O43364 IDA from HT-SELEX (PMID:28473536).
 
 ### Literature (mouse ortholog; same PANTHER subfamily)
-- Hoxa2 represses Six2 directly in second-arch mesenchyme [PMID:15634706 "Hoxa2 binds to this
-  promoter region"].
+- Hoxa2 represses Six2 directly in second-arch mesenchyme [source: PMID:15634706 "Hoxa2 binds to this promoter region"].
 - ChIP-seq: Hoxa2 binds Hox and Pbx-Hox motifs genome-wide [PMID:22223247]; acts as a
   tissue-specific cofactor enhancing Meis binding at second-arch enhancers [PMID:25640223].
 - Knockout: second-arch skeletal elements transformed into first-arch-like elements; cleft

@@ -5,9 +5,7 @@
 - N-terminal hydrophobic signal-anchor (UniProt: "Single-pass type II membrane protein"), so the catalytic
   domain is luminal, as for mammalian UXS1.
 - Uxs mutants were used to study the xylose residues of Notch O-glucose glycans
-  [PMID:27129198 "O-glucose
-trisaccharide (O-glucose-xylose-xylose) are added to many of the Notch EGF-like
-repeats"] (abstract-only in cache).
+  [source: PMID:27129198 "O-glucose trisaccharide (O-glucose-xylose-xylose) are added to many of the Notch EGF-like repeats"] (abstract-only in cache).
 - Decisions: decarboxylase activity and UDP-xylose biosynthesis accepted; IBA cytoplasm modified to Golgi cisterna
   membrane (cytoplasm includes the Golgi, so the term is true but too general; the node's WITH/FROM includes rat Uxs1
   and human UXS1); Golgi membrane modified to Golgi cisterna membrane;

@@ -26,41 +26,29 @@ Patents on isobutene production also use it (cited in that paper, not retrieved)
 
 - Mevalonate 3-kinase (EC 2.7.1.185, RHEA:42884): (R)-mevalonate + ATP =
   (R)-3-phosphomevalonate + ADP + H+.
-  [PMID:25636853 "We discovered that it is not a decarboxylase per se but an ATP-dependent
-  enzyme, mevalonate-3-kinase (M3K), which catalyzes the phosphorylation of MVA to
-  mevalonate-3-phosphate."]
+  [source: PMID:25636853 "We discovered that it is not a decarboxylase per se but an ATP-dependent enzyme, mevalonate-3-kinase (M3K), which catalyzes the phosphorylation of MVA to mevalonate-3-phosphate."]
 - Position of phosphorylation: C3 (tertiary hydroxyl), by 13C-31P coupling.
-  [PMID:25636853 "13C NMR spectrum of the product mixture after phosphorylation of MVA by pure
-  putPtMVD showed splitting at carbons 2 to 4 and 6, consistent with phosphorylation at
-  position 3"]
-- No decarboxylation: [PMID:25636853 "Even after a long incubation time (96 h), isoprenol was
-  not observed, suggesting that putPtMVD does not catalyze MVA decarboxylation per se."]
+  [source: PMID:25636853 "13C NMR spectrum of the product mixture after phosphorylation of MVA by pure putPtMVD showed splitting at carbons 2 to 4 and 6, consistent with phosphorylation at position 3"]
+- No decarboxylation: [source: PMID:25636853 "Even after a long incubation time (96 h), isoprenol was not observed, suggesting that putPtMVD does not catalyze MVA decarboxylation per se."]
 - Substrate range: inactive on MVAPP and MVA-5P; active on MVA (3.01 U/mg).
-  [PMID:25636853 "There was no activity when MVAPP was tested as the substrate."]
-  [PMID:25636853 "However, there was no detectable activity on MVA-5P."]
+  [source: PMID:25636853 "There was no activity when MVAPP was tested as the substrate."]
+  [source: PMID:25636853 "However, there was no detectable activity on MVA-5P."]
 - Kinetics (UniProt, ECO:0000269 PubMed:25636853): Km MVA 131 uM; Km ATP 23 uM; kcat 1.9 s-1
   (MVA). 3-hydroxyisovalerate: Km 2348 uM, kcat 0.1 s-1; 3-hydroxybutyrate: Km 3163 uM, kcat
   0.1 s-1.
 - Side activity: isobutene from 3-HIV via spontaneous decarboxylation of the 3-phospho product.
-  [PMID:25636853 "The enzyme's potential in isobutene formation is due to the conversion of 3-HIV
-  to an unstable 3-phosphate intermediate that undergoes consequent spontaneous decarboxylation
-  to form isobutene."] Roughly 200-fold lower kcat/Km than with mevalonate; judged a promiscuous
+  [source: PMID:25636853 "The enzyme's potential in isobutene formation is due to the conversion of 3-HIV to an unstable 3-phosphate intermediate that undergoes consequent spontaneous decarboxylation to form isobutene."] Roughly 200-fold lower kcat/Km than with mevalonate; judged a promiscuous
   activity of biotechnological rather than physiological interest. No GO row exists for it and
   none was added.
 
 ### Pathway context
 
-- T. acidophilum ortholog Ta1305 (Q9HIN1) is the founding M3K [PMID:24914732 "The product of
-  Ta1305 activity, however, showed splitting at carbons 2–4 and 6, which is consistent with
-  phosphorylation at the 3-OH position (Figure 3C)."]. PTO1356 is 38% identical to TaM3K and
+- T. acidophilum ortholog Ta1305 (Q9HIN1) is the founding M3K [source: PMID:24914732 "The product of Ta1305 activity, however, showed splitting at carbons 2–4 and 6, which is consistent with phosphorylation at the 3-OH position (Figure 3C)."]. PTO1356 is 38% identical to TaM3K and
   only 18-21% to classical MVDs (PMID:25636853).
 - Thermoplasma-type pathway: M3K -> M3P5K (Ta0762) -> MBD (Ta0893; P. torridus PTO0478) -> IPK.
-  [PMID:28004831 "mevalonate 3-kinase (Ta1305) has equally strong homologs (39–67% ID) in all 8
-  thermoplasmatales yet has no detectable homologs in any other organism, suggesting that this
-  pathway is unique to thermoplasmatales."] The P. torridus MBD is UniProt Q6L1T9 (PTO0478), not
+  [source: PMID:28004831 "mevalonate 3-kinase (Ta1305) has equally strong homologs (39–67% ID) in all 8 thermoplasmatales yet has no detectable homologs in any other organism, suggesting that this pathway is unique to thermoplasmatales."] The P. torridus MBD is UniProt Q6L1T9 (PTO0478), not
   PTO1356; its crystal structure is PDB 7T71 (PMID:35690147).
-- In P. torridus the pathway is inferred, not shown in vivo [PMID:25636853 "P. torridus is also
-  likely to contain this new type of MVA pathway (Fig. 7)."].
+- In P. torridus the pathway is inferred, not shown in vivo [source: PMID:25636853 "P. torridus is also likely to contain this new type of MVA pathway (Fig. 7)."].
 
 ### Family placement
 

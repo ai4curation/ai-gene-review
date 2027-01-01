@@ -12,20 +12,11 @@ returns an empty body through the PubMed MCP).
 - GspI-family minor pseudopilin (UniProt "Belongs to the GSP I family"; NCBIfam TIGR01707,
   InterPro IPR010052/IPR003413, Pfam PF02501 T2SSI, PANTHER PTHR38779:SF2). 129 aa, leader 1..6,
   TM 7..27.
-- PilD-processed and N-methylated; inner membrane [PMID:8331069 "Sequence analysis of XcpT-W has
-  shown that these proteins, like mature pilin, contain N-methylphenylalanine as the N-terminal
-  amino acid"; "the precursor forms of XcpT-W are located predominantly in the bacterial inner
-  membrane"].
-- Required for excretion (pddC) [PMID:1309616 "Site-specific mutations within these genes have
-  shown that they are required for protein excretion"].
-- Complexes with His-XcpT [PMID:9282737 "an oligohistidine-tagged XcpT was shown to form
-  stoichiometric complexes with PilA, and with XcpT, U, V and W"].
-- Nucleator of the tip complex [PMID:19828448 "We propose a model in which XcpV(I) is the nucleator
-  that first binds XcpX(K) and XcpW(J) at different sites"].
-- XcpVW core; xcpV mutant has the lowest LasB secretion and is complemented [PMID:30346996 "The
-  absence of either XcpV or -W resulted in the non-functional T2SS"; "The supernatant of the xcpV
-  mutant, containing secreted proteins, displayed the lowest LasB activity, suggesting that the
-  secretion of LasB was significantly compromised."].
+- PilD-processed and N-methylated; inner membrane [source: PMID:8331069 "Sequence analysis of XcpT-W has shown that these proteins, like mature pilin, contain N-methylphenylalanine as the N-terminal amino acid"] [source: PMID:8331069 "the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane"].
+- Required for excretion (pddC) [source: PMID:1309616 "Site-specific mutations within these genes have shown that they are required for protein excretion"].
+- Complexes with His-XcpT [source: PMID:9282737 "an oligohistidine-tagged XcpT was shown to form stoichiometric complexes with PilA, and with XcpT, U, V and W"].
+- Nucleator of the tip complex [source: PMID:19828448 "We propose a model in which XcpV(I) is the nucleator that first binds XcpX(K) and XcpW(J) at different sites"].
+- XcpVW core; xcpV mutant has the lowest LasB secretion and is complemented [source: PMID:30346996 "The absence of either XcpV or -W resulted in the non-functional T2SS"] [source: PMID:30346996 "The supernatant of the xcpV mutant, containing secreted proteins, displayed the lowest LasB activity, suggesting that the secretion of LasB was significantly compromised."].
 
 ### PseudoCAP rows
 

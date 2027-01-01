@@ -6,11 +6,8 @@ No Perplexity/Falcon/OpenAI deep research available (no provider keys); the exis
 OpenScientist report was read. Evidence: reviewed UniProt entry (HAMAP MF_01635) and E. coli
 UbiA literature. No experiment on the KT2440 protein.
 
-- E. coli genetics: [PMID:4552989 "The ubiA(-) mutants were found to lack
-  4-hydroxybenozate octaprenyltransferase activity"] and [PMID:4552989 "Both the side-chain
-  precursor and 4-hydroxybenzoate octaprenyltransferase were shown to be membrane-bound."]
-- Donor flexibility: [PMID:8155731 "Geranyldiphosphate (GPP), all-trans-farnesyldiphosphate
-  (FPP) and all-trans-solanesyldiphosphate (SPP) are accepted as side chain precursors."]
+- E. coli genetics: [source: PMID:4552989 "The ubiA(-) mutants were found to lack 4-hydroxybenozate octaprenyltransferase activity"] and [source: PMID:4552989 "Both the side-chain precursor and 4-hydroxybenzoate octaprenyltransferase were shown to be membrane-bound."]
+- Donor flexibility: [source: PMID:8155731 "Geranyldiphosphate (GPP), all-trans-farnesyldiphosphate (FPP) and all-trans-solanesyldiphosphate (SPP) are accepted as side chain precursors."]
   Solanesyl = C45, the ubiquinone-9 chain of P. putida.
 - UniProt FUNCTION text says "ubiquinone-8 (UQ-8)" and "3-octaprenyl-4-hydroxybenzoate":
   HAMAP rule wording from E. coli; KT2440 makes UQ-9. Not a functional error; GO:0008412 is

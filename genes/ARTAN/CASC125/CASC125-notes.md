@@ -11,14 +11,14 @@ A soluble plant **sesquiterpene synthase** (class I terpene synthase) that conve
 diphosphate.
 
 - UniProt FUNCTION
-  [file:ARTAN/CASC125/CASC125-uniprot.txt "Sesquiterpene cyclase catalyzing the production of beta-farnesene from farnesyl diphosphate. Unable to use geranyl diphosphate as substrate."]
+  [source: file:ARTAN/CASC125/CASC125-uniprot.txt "Sesquiterpene cyclase catalyzing the production of beta-farnesene from farnesyl diphosphate. Unable to use geranyl diphosphate as substrate."]
 - Curated catalytic activity (ECO:0000269, PMID:15896363)
-  [file:ARTAN/CASC125/CASC125-uniprot.txt "Reaction=(2E,6E)-farnesyl diphosphate = (E)-beta-farnesene + diphosphate; Xref=Rhea:RHEA:27425"], EC 4.2.3.47.
+  [source: file:ARTAN/CASC125/CASC125-uniprot.txt "Reaction=(2E,6E)-farnesyl diphosphate = (E)-beta-farnesene + diphosphate; Xref=Rhea:RHEA:27425"], EC 4.2.3.47.
 - Single-product enzyme, no GPP (monoterpene) activity
-  [PMID:15896363 "The recombinant enzyme, produced in Escherichia coli, catalyzed the formation of a single product, beta-farnesene, from farnesyl diphosphate."] and
-  [PMID:15896363 "Geranyl diphosphate is not a substrate for the recombinant enzyme."].
+  [source: PMID:15896363 "The recombinant enzyme, produced in Escherichia coli, catalyzed the formation of a single product, beta-farnesene, from farnesyl diphosphate."] and
+  [source: PMID:15896363 "Geranyl diphosphate is not a substrate for the recombinant enzyme."].
 - Requires Mg(2+); the DDXXD motif binds the catalytic divalent-cation cluster
-  [file:ARTAN/CASC125/CASC125-uniprot.txt "The Asp-Asp-Xaa-Xaa-Asp/Glu (DDXXD/E) motif is important for the catalytic activity, presumably through binding to Mg(2+)."].
+  [source: file:ARTAN/CASC125/CASC125-uniprot.txt "The Asp-Asp-Xaa-Xaa-Asp/Glu (DDXXD/E) motif is important for the catalytic activity, presumably through binding to Mg(2+)."].
 - Cytosolic: plant sesquiterpene synthases are soluble enzymes acting on the cytosolic (mevalonate-derived)
   FPP pool; UniProt locates it to the cytoplasm (ECO:0000305).
 

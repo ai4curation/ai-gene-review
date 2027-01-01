@@ -16,6 +16,6 @@ Module membership: `MODULE:bacterial_c_di_amp_signaling`, `gdpp_pde_activity`.
 
 ## 2026-11-05 — PR #5997 evidence follow-up
 
-The hydrolysis evidence supports the catalytic assignment: [PMID:21909268 "Incubation of c-di-AMP with the recombinant rGdpP84–655 protein resulted in the complete conversion of c-di-AMP to 5′-pApA."]
+The hydrolysis evidence supports the catalytic assignment: [source: PMID:21909268 "Incubation of c-di-AMP with the recombinant rGdpP84–655 protein resulted in the complete conversion of c-di-AMP to 5′-pApA."]
 
 Removed the hydrolysis quotation from the nucleic-acid-binding over-annotation judgment. The judgment assesses unsupported extension from DHHA1-domain membership; it is not a negative RNA-binding assay. The catalytic evidence remains on the catalytic assertion and core function.

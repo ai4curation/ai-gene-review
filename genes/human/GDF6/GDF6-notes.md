@@ -25,10 +25,7 @@ PTHR11848, subfamily SF43), a secreted, disulfide-linked homodimeric BMP/GDF lig
 ## Receptors and signalling
 - GDF6 (=BMP13) signals through BMP **type I** receptors ALK3 (BMPR1A) and ALK6 (BMPR1B) and
   **type II** receptors BMPRII and ActRIIA, activating SMAD1/5/8 (not SMAD2/3)
-  [PMID:16049014 "overexpression of ALK3 or ALK6 conferred ligand signaling by GDF6, GDF7, and
-  BMP10"; "transfection of small hairpin RNA for BMPRII and ActRIIA in MC3T3 cells suppressed the
-  signaling of GDF6, GDF7, and BMP10"; "their ability to induce the phosphorylation of Smad1, but
-  not Smad2"]. Because it uses the activin type II receptor ActRIIA, GDF6 carries an
+  [source: PMID:16049014 "overexpression of ALK3 or ALK6 conferred ligand signaling by GDF6, GDF7, and BMP10"] [source: PMID:16049014 "transfection of small hairpin RNA for BMPRII and ActRIIA in MC3T3 cells suppressed the signaling of GDF6, GDF7, and BMP10"] [source: PMID:16049014 "their ability to induce the phosphorylation of Smad1, but not Smad2"]. Because it uses the activin type II receptor ActRIIA, GDF6 carries an
   `activin receptor signaling pathway` (GO:0032924) IDA alongside the canonical `BMP signaling
   pathway` (GO:0030509); the downstream SMAD1/5/8 output is the BMP branch.
 - UniProt FUNCTION ties chondrogenic and adipogenic differentiation to the same receptor module:
@@ -38,10 +35,7 @@ PTHR11848, subfamily SF43), a secreted, disulfide-linked homodimeric BMP/GDF lig
   ACVR2A and the activation of SMAD1-SMAD5-SMAD8 complex and MAPK14/p38".
 - Antagonised by NOGGIN (NOG). The SYNS4 variant Y444N sits in the TGF-beta domain NOG/type-I
   interface and is NOG-resistant, giving a gain of BMP signalling
-  [PMID:26643732 "Y444N GDF6 was able to stimulate activity of a Smad1/5/8 reporter
-  (IDWT4F-luciferase) in C2C12-ALK6 cells more potently compared with WT GDF6"; "Y444N GDF6
-  displayed increased chondrogenic activity compared with WT GDF6 in micromass cultures"; "addition
-  of NOG inhibited WT GDF6-induced ALP activity ... whereas it had no such effect on GDF6 Y444N"].
+  [source: PMID:26643732 "Y444N GDF6 was able to stimulate activity of a Smad1/5/8 reporter (IDWT4F-luciferase) in C2C12-ALK6 cells more potently compared with WT GDF6"] [source: PMID:26643732 "Y444N GDF6 displayed increased chondrogenic activity compared with WT GDF6 in micromass cultures"] [source: PMID:26643732 "addition of NOG inhibited WT GDF6-induced ALP activity ... whereas it had no such effect on GDF6 Y444N"].
   WT GDF6 itself drives ALP, the SMAD1/5/8 reporter and micromass chondrogenesis — direct evidence
   for the chondrocyte-differentiation and SMAD-regulation annotations.
 
@@ -54,15 +48,13 @@ PTHR11848, subfamily SF43), a secreted, disulfide-linked homodimeric BMP/GDF lig
   BMP signalling.
 - **Eye / retina.** Specifies the dorso-ventral retinal axis and supports photoreceptor survival;
   loss causes retinal apoptosis and underlies Leber congenital amaurosis 17 (LCA17) and isolated
-  microphthalmia 4 (MCOP4) [PMID:23307924 "deficiency of gdf6 results in photoreceptor
-  degeneration"; "we observe retinal apoptosis"]. Note GDF6 **suppresses** retinal apoptosis
+  microphthalmia 4 (MCOP4) [source: PMID:23307924 "deficiency of gdf6 results in photoreceptor degeneration"] [source: PMID:23307924 "we observe retinal apoptosis"]. Note GDF6 **suppresses** retinal apoptosis
   (survival factor); its loss causes apoptosis. The GO:0006915 "apoptotic process" and GO:1990009
   "retinal cell apoptotic process" involved_in annotations (ISS only) misframe this regulatory,
   anti-apoptotic role as participation in apoptosis — marked over-annotated.
 - **Kidney.** gdf6 expressed in Xenopus pronephric tubule and murine ureteric tree; knockdown
   impairs pronephros development; rare heterozygous human variants associate with renal
-  hypodysplasia/fusion [PMID:32737436 "Knockdown of gdf6 in Xenopus laevis resulted in impaired
-  pronephros development"; "Gdf6 expression was observed in the ureteric tree of the murine kidney"].
+  hypodysplasia/fusion [source: PMID:32737436 "Knockdown of gdf6 in Xenopus laevis resulted in impaired pronephros development"] [source: PMID:32737436 "Gdf6 expression was observed in the ureteric tree of the murine kidney"].
   Annotated as `metanephros development` with `acts_upstream_of_or_within` — an upstream
   developmental influence, non-core.
 - **Adipogenesis.** Induces adipogenesis from mesenchymal stem cells via BMPR1A/BMPR2/ACVR2A →

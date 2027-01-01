@@ -28,8 +28,7 @@ unknown.
   (MFS_1). TCDB 2.A.1.13.18. [UniProt:P36032 DR lines]
 - The founding chromosome-XI sequencing paper described the ORF as having "the structure
   of membrane transporters" with similarity to a mammalian putative mevalonate transporter:
-  [PMID:8091865 "The fourth one, part of which is similar to the mammalian putative
-  transporter of mevalonate, has the structure of membrane transporters."]
+  [source: PMID:8091865 "The fourth one, part of which is similar to the mammalian putative transporter of mevalonate, has the structure of membrane transporters."]
 
 ### Membrane topology (experimental, moderate confidence for the specific residue map)
 - UniProt annotates 12 transmembrane helices with cytoplasmic N- and C-termini
@@ -45,46 +44,34 @@ unknown.
   the MCT/SLC16 tree. This is inference, not a direct MCH2 localization result.
 - The functional study noted that at least some Mch proteins reside in intracellular
   membranes (a family-level statement, not MCH2-specific):
-  [PMID:11536335 "intracellular localization studies indicated that at least some of the
-  Mch proteins reside in intracellular membranes."]
+  [source: PMID:11536335 "intracellular localization studies indicated that at least some of the Mch proteins reside in intracellular membranes."]
 
 ### Function — the negative result (this is the load-bearing experimental finding)
 - A quintuple deletion of all five MCH genes (mch1-5Δ) showed **no growth defect** on
   monocarboxylic acids as sole carbon sources, and monocarboxylate uptake/secretion rates
   were indistinguishable from wild type:
-  [PMID:11536335 "A yeast mutant strain deleted for all five MCH genes exhibited no growth
-  defects on monocarboxylic acids as the sole carbon and energy sources. Moreover, the
-  uptake and secretion rates of monocarboxylic acids were indistinguishable from the
-  wild-type strain."]
+  [source: PMID:11536335 "A yeast mutant strain deleted for all five MCH genes exhibited no growth defects on monocarboxylic acids as the sole carbon and energy sources. Moreover, the uptake and secretion rates of monocarboxylic acids were indistinguishable from the wild-type strain."]
 - Conclusion of that paper: the yeast Mch proteins do NOT transport monocarboxylates and
   "perform other functions than do their mammalian counterparts":
-  [PMID:11536335 "It is concluded that the yeast monocarboxylate transporter-homologous
-  proteins perform other functions than do their mammalian counterparts."]
+  [source: PMID:11536335 "It is concluded that the yeast monocarboxylate transporter-homologous proteins perform other functions than do their mammalian counterparts."]
 - UniProt encodes this negative result directly:
-  [UniProt:P36032 "FUNCTION: Probable transporter. Does not act in the transport of
-  monocarboxylic acids across the plasma membrane."]
+  [source: file:yeast/MCH2/MCH2-uniprot.txt "FUNCTION: Probable transporter. Does not act in the transport of monocarboxylic acids across the plasma membrane."]
 - The mch1-5Δ strain had strongly reduced biomass yields in aerobic glucose-limited
   chemostat cultures, which the authors interpreted as pointing to involvement of Mch
   transporters in mitochondrial metabolism — but pyruvate uptake into isolated mitochondria
   was NOT affected in mch1-5Δ, so no direct mitochondrial transport role was established:
-  [PMID:11536335 "The mch1-5 mutant strain showed strongly reduced biomass yields in
-  aerobic glucose-limited chemostat cultures, pointing to the involvement of Mch
-  transporters in mitochondrial metabolism. ... However, pyruvate uptake into isolated
-  mitochondria was not affected in the mch1-5 mutant strain."]
+  [source: PMID:11536335 "The mch1-5 mutant strain showed strongly reduced biomass yields in aerobic glucose-limited chemostat cultures, pointing to the involvement of Mch transporters in mitochondrial metabolism. ... However, pyruvate uptake into isolated mitochondria was not affected in the mch1-5 mutant strain."]
   NB: this is a phenotype of the *quintuple* mutant, not of mch2Δ alone; paralog redundancy
   is unresolved.
 
 ### Paralog context (family-level)
 - Five MCH paralogs (MCH1–MCH5) were named for their similarity to mammalian MCTs.
-  [PMID:11536335 "We have characterized the monocarboxylate permease family of
-  Saccharomyces cerevisiae comprising five proteins."]
+  [source: PMID:11536335 "We have characterized the monocarboxylate permease family of Saccharomyces cerevisiae comprising five proteins."]
 - Only Mch5p has a demonstrated substrate: it is a plasma-membrane **riboflavin (vitamin
   B2)** transporter (facilitated diffusion, Km ≈ 17 µM).
-  [PMID:16204239 "characterize the protein as a plasma membrane transporter for
-  riboflavin"]
+  [source: PMID:16204239 "characterize the protein as a plasma membrane transporter for riboflavin"]
 - The riboflavin paper explicitly states the other MCH paralogs have unrelated functions:
-  [PMID:16204239 "the other members of the MCH gene family appear to have unrelated
-  functions."]
+  [source: PMID:16204239 "the other members of the MCH gene family appear to have unrelated functions."]
   => MCH2's substrate is NOT expected to be riboflavin, and remains unassigned.
 
 ## What is NOT known (the gap)

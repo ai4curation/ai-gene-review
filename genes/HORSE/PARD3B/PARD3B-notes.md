@@ -33,27 +33,18 @@ New review (no prior file). ProtNLM2 predictions were not opened or used.
   Pard3 (RGD:620374) and human PARD3 (Q8TEW0). None of the donors is a PARD3B. PARD3B has
   no experimental process annotations in any species (QuickGO).
 - The PARD3B subfamily has diverged from PARD3 in a way that matters for those transfers:
-  PARD3B does not bind aPKC or (most isoforms) PAR6 [PMID:12459187 "PAR3beta is incapable of
-  binding to any isotypes of PAR6 or aPKC"; PMID:12234671 "No Par3L isoforms and only a subset
-  of Par3 isoforms detectably bind aPKCs"], and the FXR/KR aPKC-binding motif is mutated
-  [PMID:33565714 "In the case of vertebrate PARD3B, both the FXR and KR motifs are mutated"].
+  PARD3B does not bind aPKC or (most isoforms) PAR6 [source: PMID:12459187 "PAR3beta is incapable of binding to any isotypes of PAR6 or aPKC"] [source: PMID:12234671 "No Par3L isoforms and only a subset of Par3 isoforms detectably bind aPKCs"], and the FXR/KR aPKC-binding motif is mutated
+  [source: PMID:33565714 "In the case of vertebrate PARD3B, both the FXR and KR motifs are mutated"].
   The horse protein shares this loss (RESULTS.md: S827→H, KR motif in a gap).
-- PARD3B is lateral/junctional rather than apical [PMID:33565714 "PARD3 and PARD3B have
-  diverged such that PARD3 remains tightly associated with aPKC apically, while PARD3B
-  localises to adherens junctions"].
+- PARD3B is lateral/junctional rather than apical [source: PMID:33565714 "PARD3 and PARD3B have diverged such that PARD3 remains tightly associated with aPKC apically, while PARD3B localises to adherens junctions"].
 
 ### What is known about PARD3B function (same subfamily, transferable to horse)
 
-- Tight junctions: [PMID:12459187 "PAR3beta, expressed intrinsically or extrinsically,
-  localizes to the tight junctions"]; [PMID:24859006 "In mature glands Par3L staining was
-  restricted to the tight junctions of luminal epithelial cells"].
-- Cell cortex: [PMID:24859006 "in the developing glands Par3L was detected at the cell cortex
-  in the cap cells of terminal end buds"]; [PMID:41274508 "Par3L is distributed evenly on the
-  cell cortex"].
+- Tight junctions: [source: PMID:12459187 "PAR3beta, expressed intrinsically or extrinsically, localizes to the tight junctions"]; [source: PMID:24859006 "In mature glands Par3L staining was restricted to the tight junctions of luminal epithelial cells"].
+- Cell cortex: [source: PMID:24859006 "in the developing glands Par3L was detected at the cell cortex in the cap cells of terminal end buds"]; [source: PMID:41274508 "Par3L is distributed evenly on the cell cortex"].
 - Binds PARD6B (some isoforms; PMID:12234671), INSC [PMID:16458856], 14-3-3 via
   phospho-Ser746 [PMID:15721295]; horse conserves the S746 context identically.
-- Binds and restrains LKB1 (STK11) in mouse mammary stem cells [PMID:24859006 "Par3L, but not
-  Par3, binds to the tumour suppressor protein Lkb1 and inhibits its kinase activity"]; binding
+- Binds and restrains LKB1 (STK11) in mouse mammary stem cells [source: PMID:24859006 "Par3L, but not Par3, binds to the tumour suppressor protein Lkb1 and inhibits its kinase activity"]; binding
   maps to the PDZ2-PDZ3 linker, which is 88-93% identical in horse. Inhibition was read out
   indirectly (pAMPK in HEK293T), so I propose kinase binding, not kinase inhibitor activity.
 - Mouse KO: stem cell loss in mammary gland (PMID:24859006); tumours and aberrant spindles in

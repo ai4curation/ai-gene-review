@@ -14,10 +14,7 @@ PIGW is the **GPI inositol acyltransferase** that catalyses the fourth step of G
 the ER: transfer of an acyl group (usually palmitate) from acyl-CoA to the **2-OH of the inositol ring** of
 glucosaminyl-phosphatidylinositol (GlcN-PI), producing GlcN-(acyl)PI.
 
-UniProt FUNCTION [file:human/PIGW/PIGW-uniprot.txt "Acyltransferase that catalyzes the acyl transfer from an
-acyl-CoA at the 2-OH position of the inositol ring of a 6-(alpha-D-glucosaminyl)-1-(1,2-diacyl-sn-glycero-3-
-phospho)-1D-myo-inositol (glucosaminyl phosphatidylinositol, GlcN-PI) ... and participates in the fourth step
-of GPI-anchor biosynthesis"].
+UniProt FUNCTION [source: file:human/PIGW/PIGW-uniprot.txt "Acyltransferase that catalyzes the acyl transfer from an acyl-CoA at the 2-OH position of the inositol ring of a 6-(alpha-D-glucosaminyl)-1-(1,2-diacyl-sn-glycero-3- phospho)-1D-myo-inositol (glucosaminyl phosphatidylinositol, GlcN-PI) ... and participates in the fourth step of GPI-anchor biosynthesis"].
 
 Catalytic activity (RHEA:60496 / RHEA:83759): GlcN-PI + fatty acyl-CoA -> GlcN-(acyl)PI + CoA. The inositol
 acyl group is important for GPI transamidase recognition and is later removed by PGAP1.
@@ -34,8 +31,7 @@ confirmed current in local go.db 2026-07). This is the exact current term to use
 
 ## Localisation
 
-ER membrane, multi-pass. UniProt [file:human/PIGW/PIGW-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic
-reticulum membrane"; "Multi-pass membrane protein"]. GO:0005789 (ER membrane) is the current CC.
+ER membrane, multi-pass. UniProt [source: file:human/PIGW/PIGW-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"] [source: file:human/PIGW/PIGW-uniprot.txt "Multi-pass membrane protein"]. GO:0005789 (ER membrane) is the current CC.
 
 ## Disease
 
@@ -43,8 +39,7 @@ Deficiency causes GPIBD11 (MIM:616025) — inherited GPI deficiency (hyperphosph
 epileptic encephalopathy spectrum). PMID:24367057 (Chiyonobu et al. 2014): first PIGW-deficient patient, West
 syndrome (hypsarrhythmia) + hyperphosphatasia + developmental delay; compound heterozygous NM_178517
 c.211A>C (T71P) and c.499A>G (M167V). Variants reduce GPI-anchored protein surface expression on granulocytes.
-UniProt DISEASE [file:human/PIGW/PIGW-uniprot.txt "developmental delay, intellectual disability, tonic
-seizures associated with hypsarrhythmia, dysmorphic facial features, and elevated serum alkaline phosphatase"].
+UniProt DISEASE [source: file:human/PIGW/PIGW-uniprot.txt "developmental delay, intellectual disability, tonic seizures associated with hypsarrhythmia, dysmorphic facial features, and elevated serum alkaline phosphatase"].
 
 PMID:24367057 abstract is the basis of the two experimental-ish GOA annotations:
 - GO:0072659 (protein localization to plasma membrane) IMP — the reduced surface GPI-AP expression phenotype

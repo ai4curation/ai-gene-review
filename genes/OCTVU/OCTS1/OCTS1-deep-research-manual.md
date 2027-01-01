@@ -20,7 +20,7 @@ OCTS1 has a bipartite domain structure characteristic of glutathione S-transfera
 
 ### Crystal Structure of Octopus S-crystallin (PDB: 5B7C)
 
-Tan et al. (2016) solved the crystal structure of the Q108F mutant of an *O. vulgaris* S-crystallin (OctS4) in complex with GSH at 2.35 Angstrom resolution [PMID:27499004, "We determined the crystal structure of the S-crystallin Q108F mutant at 2.35 A resolution"]. Key structural findings:
+Tan et al. (2016) solved the crystal structure of the Q108F mutant of an *O. vulgaris* S-crystallin (OctS4) in complex with GSH at 2.35 Angstrom resolution [source: file:OCTVU/OCTS1/OCTS1-deep-research-manual.md "We determined the crystal structure of the S-crystallin Q108F mutant at 2.35 A resolution"] (PMID:27499004). Key structural findings:
 
 - **Quaternary structure:** S-crystallin forms a homodimer via crystallographic 2-fold symmetry, burying approximately 1600 square Angstrom of surface area per monomer (vs 1300 square Angstrom for squid GST-sigma) [PMID:27499004]
 - **GSH binding:** A GSH molecule sits in the active site between the N- and C-domains, with a disulfide bond between GSH thiol and Cys112 of S-crystallin [PMID:27499004]
@@ -36,7 +36,7 @@ Before the crystal structure was available, Chuang et al. (1999) constructed a h
 
 ### Structural Lens Protein
 
-S-crystallin 1 is a structural constituent of the cephalopod eye lens. It is one member of a large family of S-crystallins that collectively constitute the major soluble protein mass of the lens, contributing to lens transparency and refractive power [PMID:8587103, "S-crystallins are structural components of squids and octopi eye lens"].
+S-crystallin 1 is a structural constituent of the cephalopod eye lens. It is one member of a large family of S-crystallins that collectively constitute the major soluble protein mass of the lens, contributing to lens transparency and refractive power [source: file:OCTVU/OCTS1/OCTS1-uniprot.txt "S-crystallins are structural components of squids and octopi eye lens"] (PMID:8587103).
 
 ### Residual GST Activity
 
@@ -44,15 +44,15 @@ OCTS1 retains only approximately 1/1000 of the GST enzymatic activity of authent
 
 ### GSH Binding for Protein Stability
 
-A key finding from Tan et al. (2016) is that S-crystallin preferentially binds GSH to enhance its own stability rather than for catalysis. GSH binding increases the melting temperature (Tm) of S-crystallin by 7 degrees Celsius and prevents denaturant-induced aggregation in a dose-dependent manner [PMID:27499004, "S-crystallin is stabilized by glutathione binding to prevent its aggregation; this contrasts with GST-sigma, which do not possess this protection"]. This is significant because GSH is abundant in animal lenses (2-10 mM) [PMID:27499004], and this binding may protect S-crystallin from the aggregation that causes cataracts.
+A key finding from Tan et al. (2016) is that S-crystallin preferentially binds GSH to enhance its own stability rather than for catalysis. GSH binding increases the melting temperature (Tm) of S-crystallin by 7 degrees Celsius and prevents denaturant-induced aggregation in a dose-dependent manner [source: PMID:27499004 "S-crystallin is stabilized by glutathione binding to prevent its aggregation; this contrasts with GST-sigma, which do not possess this protection"]. This is significant because GSH is abundant in animal lenses (2-10 mM) [PMID:27499004], and this binding may protect S-crystallin from the aggregation that causes cataracts.
 
 ## Biological Role
 
 ### Refractive Index Gradient in Cephalopod Lens
 
-Cephalopod lenses have a graded refractive index that follows a parabolic relationship between lens radius and refractive index, allowing the spherical lens to avoid spherical aberration [PMID:28798124]. S-crystallins are differentially expressed in a radial gradient, with different family members present at different concentrations from the lens periphery to the center [PMID:17293312, "S-crystallins are differentially expressed in a radial gradient, suggesting a role in refractive index"].
+Cephalopod lenses have a graded refractive index that follows a parabolic relationship between lens radius and refractive index, allowing the spherical lens to avoid spherical aberration [PMID:28798124]. S-crystallins are differentially expressed in a radial gradient, with different family members present at different concentrations from the lens periphery to the center [source: PMID:17293312 "S-crystallins are differentially expressed in a radial gradient, suggesting a role in refractive index"].
 
-Cai et al. (2017) demonstrated using small-angle X-ray scattering that S-crystallins form colloidal gels at all radial positions in the squid lens. The disordered loops protruding from the protein surface (including the "long loop" insertion between alpha4 and alpha5) serve as low-valence linkers for self-assembly into volumetric materials. Peripheral lens regions with low particle valence form stable gels at low density, while central regions with higher valence gel at higher densities [PMID:28798124, "patchy colloidal physics resulted from an evolutionary radiation of globular S-crystallin proteins"].
+Cai et al. (2017) demonstrated using small-angle X-ray scattering that S-crystallins form colloidal gels at all radial positions in the squid lens. The disordered loops protruding from the protein surface (including the "long loop" insertion between alpha4 and alpha5) serve as low-valence linkers for self-assembly into volumetric materials. Peripheral lens regions with low particle valence form stable gels at low density, while central regions with higher valence gel at higher densities [source: PMID:28798124 "patchy colloidal physics resulted from an evolutionary radiation of globular S-crystallin proteins"].
 
 Recent ultrastructural studies using synchrotron X-ray scattering on squid lenses revealed that an extensive network of membrane-like structures forms a substantial component of both anterior and posterior lens segments, with the posterior segment possessing a noticeably higher refractive index gradient [PMID:39133170].
 
@@ -73,9 +73,9 @@ The S-crystallin family is much larger than initially appreciated:
 
 S-crystallins divide into two functional groups:
 
-1. **Short-loop S-crystallins** (SL11, LopS4, Cry9): Lack the central peptide insertion; expressed at lower levels in the lens; retain some GST activity; considered the earliest descendants from the ancestral GST gene [PMID:8587103, "SL11 and Lops4 have some enzymatic activity with the CDNB substrate"]
+1. **Short-loop S-crystallins** (SL11, LopS4, Cry9): Lack the central peptide insertion; expressed at lower levels in the lens; retain some GST activity; considered the earliest descendants from the ancestral GST gene [source: PMID:8587103 "SL11 and Lops4 have some enzymatic activity with the CDNB substrate"]
 
-2. **Long-loop S-crystallins** (the majority, including abundant lens forms): Contain a variable-length inserted peptide between alpha4 and alpha5 helices; dominantly expressed in the lens; enzymatically inactive [PMID:8587103, "SL20-1 of O. pacificus and Lops12 of L. opalescens (which are encoded by abundant lens mRNAs) have no GST activity"]
+2. **Long-loop S-crystallins** (the majority, including abundant lens forms): Contain a variable-length inserted peptide between alpha4 and alpha5 helices; dominantly expressed in the lens; enzymatically inactive [source: PMID:8587103 "SL20-1 of O. pacificus and Lops12 of L. opalescens (which are encoded by abundant lens mRNAs) have no GST activity"]
 
 OCTS1 is a long-loop S-crystallin with the central peptide insertion.
 
@@ -101,7 +101,7 @@ Tan et al. (2016) experimentally reconstructed the evolutionary trajectory by cr
 
 ### Evolutionary Driving Force
 
-The authors propose that a tradeoff between enzyme activity and protein stability was the major driving force behind S-crystallin evolution: in the lens, it is advantageous for the protein to capture and retain GSH (for stability/anti-aggregation) while minimizing catalytic turnover that would release GSH as a product conjugate [PMID:27499004, "a tradeoff between enzyme activity and the stability of the lens protein might have been one of the major driving force behind lens evolution"].
+The authors propose that a tradeoff between enzyme activity and protein stability was the major driving force behind S-crystallin evolution: in the lens, it is advantageous for the protein to capture and retain GSH (for stability/anti-aggregation) while minimizing catalytic turnover that would release GSH as a product conjugate [source: PMID:27499004 "a tradeoff between enzyme activity and the stability of the lens protein might have been one of the major driving force behind lens evolution"].
 
 ### Positive Selection
 

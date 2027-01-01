@@ -109,12 +109,10 @@ Carried from the optional suggestions on the approving review of ai4curation/ai-
   wound healing (a GO:0009611 descendant), IMP, PMID:31167777 (Lowe et al. 2019, nrp1a knockout
   in heart regeneration). Both abstracts are now cached and quoted on those rows. In the Sato
   abstract nrp1a is expressed in lateral plate mesoderm, not in the crest, and the crest
-  migrating towards it is proposed rather than shown [PMID:16860789 "We propose that a population
-  of sema3D-dependent neural crest cells follow a novel migratory pathway, perhaps toward
-  nrp1A-expressing LPM"]. Both roles are non-core. GO:0001755 stays KEEP_AS_NON_CORE. Following
+  migrating towards it is proposed rather than shown [source: PMID:16860789 "We propose that a population of sema3D-dependent neural crest cells follow a novel migratory pathway, perhaps toward nrp1A-expressing LPM"]. Both roles are non-core. GO:0001755 stays KEEP_AS_NON_CORE. Following
   review on PR 8185, GO:0009611 is MODIFY to GO:0060055 angiogenesis involved in wound healing:
   that descendant is what ZFIN asserts on nrp1a, and the knockout result quoted on the row supports
-  it [PMID:31167777 "The regenerating hearts of nrp1a mutants were less vascularized"]. The two
+  it [source: PMID:31167777 "The regenerating hearts of nrp1a mutants were less vascularized"]. The two
   papers are now also declared in `references` with a `reference_review`.
 - The GO:0017154 IBA row now quotes the `/note="CUB 1"` and `/note="CUB 2"` lines with their
   DOMAIN coordinates.

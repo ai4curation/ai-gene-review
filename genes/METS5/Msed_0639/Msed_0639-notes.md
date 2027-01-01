@@ -9,20 +9,20 @@ web search) and the cited PMIDs are cached in `publications/`.
 - UniProt A4YEG2 (unreviewed), 140 aa, "Methylmalonyl-CoA epimerase", EC 5.1.99.1.
   VOC (vicinal oxygen chelate) fold: PROSITE PS51819, InterPro IPR017515
   (MeMalonyl-CoA_epimerase), NCBIfam TIGR03081 (metmalonyl_epim), CDD cd07249 (MMCE),
-  PANTHER PTHR43048:SF3 [file:METS5/Msed_0639/Msed_0639-uniprot.txt "Methylmalonyl-CoA epimerase"].
+  PANTHER PTHR43048:SF3 [source: file:METS5/Msed_0639/Msed_0639-uniprot.txt "Methylmalonyl-CoA epimerase"].
 - Gene is adjacent to Msed_0638 (MCM catalytic subunit).
 
 ## Literature
 
-- Ramos-Vera et al. 2011: [PMID:21169482 "the conversion of methylmalonyl-CoA to succinyl-CoA, which is catalyzed by methylmalonyl-CoA epimerase and methylmalonyl-CoA mutase (MCM)"].
+- Ramos-Vera et al. 2011: [source: PMID:21169482 "the conversion of methylmalonyl-CoA to succinyl-CoA, which is catalyzed by methylmalonyl-CoA epimerase and methylmalonyl-CoA mutase (MCM)"].
 - Han et al. 2012 (abstract read; full text inaccessible):
-  [PMID:22752162 "the gene encoding MCE (Msed_0639) is adjacent to that encoding the catalytic subunit of MCM-α (Msed_0638)"];
-  [PMID:22752162 "The expression of all three genes was significantly upregulated under autotrophic compared to heterotrophic growth conditions, implying a role in CO(2) fixation."];
-  [PMID:22752162 "MCE is a homodimer and MCM is a heterotetramer (α(2)β(2)) with specific activities of 218 and 2.2 μmol/min/mg, respectively, at 75°C."];
-  [PMID:22752162 "MCE was activated by divalent cations (Ni(2+), Co(2+), and Mg(2+))"];
-  [PMID:22752162 "The two enzymes together catalyzed the two-step conversion of (S)-methylmalonyl-CoA to succinyl-CoA, consistent with their proposed role in the 3-HP/4-HB cycle."];
-  [PMID:22752162 "Based on the highly conserved occurrence of single copies of MCE and MCM in Sulfolobaceae genomes, the M. sedula enzymes are likely to be representatives of these enzymes in the 3-HP/4-HB cycle in crenarchaeal thermoacidophiles."]
-- Loder et al. 2016: [PMID:27771364 "characterization of MCE and MCM was reported previously (Han et al., 2012)"].
+  [source: PMID:22752162 "the gene encoding MCE (Msed_0639) is adjacent to that encoding the catalytic subunit of MCM-α (Msed_0638)"];
+  [source: PMID:22752162 "The expression of all three genes was significantly upregulated under autotrophic compared to heterotrophic growth conditions, implying a role in CO(2) fixation."];
+  [source: PMID:22752162 "MCE is a homodimer and MCM is a heterotetramer (α(2)β(2)) with specific activities of 218 and 2.2 μmol/min/mg, respectively, at 75°C."];
+  [source: PMID:22752162 "MCE was activated by divalent cations (Ni(2+), Co(2+), and Mg(2+))"];
+  [source: PMID:22752162 "The two enzymes together catalyzed the two-step conversion of (S)-methylmalonyl-CoA to succinyl-CoA, consistent with their proposed role in the 3-HP/4-HB cycle."];
+  [source: PMID:22752162 "Based on the highly conserved occurrence of single copies of MCE and MCM in Sulfolobaceae genomes, the M. sedula enzymes are likely to be representatives of these enzymes in the 3-HP/4-HB cycle in crenarchaeal thermoacidophiles."]
+- Loder et al. 2016: [source: PMID:27771364 "characterization of MCE and MCM was reported previously (Han et al., 2012)"].
 
 ## Conclusions
 

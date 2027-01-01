@@ -19,20 +19,16 @@ under that name.
 
 TAFI is the zinc metallocarboxypeptidase zymogen of plasma. Thrombin, and far more
 efficiently the thrombin–thrombomodulin complex, cleaves it at Arg-324 to release the
-active enzyme, which [UniProtKB:Q96IY4 "Cleaves C-terminal arginine or lysine residues from
-biologically active peptides such as kinins or anaphylatoxins in the circulation thereby
-regulating their activities."] and, critically for this batch,
-[UniProtKB:Q96IY4 "Down-regulates fibrinolysis by removing C-terminal lysine residues from
-fibrin that has already been partially degraded by plasmin."] EC 3.4.17.20,
-[UniProtKB:Q96IY4 "Reaction=Release of C-terminal Arg and Lys from a polypeptide."], with
+active enzyme, which [source: file:human/CPB2/CPB2-uniprot.txt "Cleaves C-terminal arginine or lysine residues from biologically active peptides such as kinins or anaphylatoxins in the circulation thereby regulating their activities."] and, critically for this batch,
+[source: file:human/CPB2/CPB2-uniprot.txt "Down-regulates fibrinolysis by removing C-terminal lysine residues from fibrin that has already been partially degraded by plasmin."] EC 3.4.17.20,
+[source: file:human/CPB2/CPB2-uniprot.txt "Reaction=Release of C-terminal Arg and Lys from a polypeptide."], with
 one catalytic zinc per subunit.
 
 Two features make it the hinge between coagulation and fibrinolysis. First, its activator
 is the thrombin–thrombomodulin complex, so the same complex that switches thrombin from
 procoagulant to anticoagulant (through protein C) simultaneously switches on the brake on
 clot lysis — THBD and PROC were reviewed earlier in this campaign. Second, the active
-enzyme is self-limiting: [UniProtKB:Q96IY4 "TAFI/CPB2 is unique among carboxypeptidases in
-that it spontaneously inactivates with a short half-life"], so its effect is a timed window
+enzyme is self-limiting: [source: file:human/CPB2/CPB2-uniprot.txt "TAFI/CPB2 is unique among carboxypeptidases in that it spontaneously inactivates with a short half-life"], so its effect is a timed window
 rather than a persistent state.
 
 Mechanistically it belongs with this batch rather than with the activators. Plasminogen and

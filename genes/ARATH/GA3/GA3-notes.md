@@ -4,12 +4,12 @@
 - Falcon deep research attempted and failed (exit code 1).
 
 ## Function
-- Three oxidations ent-kaurene -> ent-kaurenoic acid (RHEA:32323) [PMID:9952446 "the single enzyme GA3 (ent-kaurene oxidase) catalyzes the three steps of gibberellin biosynthesis from ent-kaurene to ent-kaurenoic acid"].
+- Three oxidations ent-kaurene -> ent-kaurenoic acid (RHEA:32323) [source: PMID:9952446 "the single enzyme GA3 (ent-kaurene oxidase) catalyzes the three steps of gibberellin biosynthesis from ent-kaurene to ent-kaurenoic acid"].
 - ga3-1 lacks KO activity; genomic complementation [PMID:9671797].
 - Mechanism: intermediates retained, first hydroxylation rate-limiting [PMID:20698828].
 
 ## Location
-- Outer face of chloroplast envelope [PMID:11722763 "targeted to the outer face of the chloroplast envelope"]; LOPIT proteomics place it with ER markers [PMID:16618929, PMID:22923678]. Recorded as an open question (plastid envelope vs ER vs contact sites).
+- Outer face of chloroplast envelope [source: PMID:11722763 "targeted to the outer face of the chloroplast envelope"]; LOPIT proteomics place it with ER markers [PMID:16618929, PMID:22923678]. Recorded as an open question (plastid envelope vs ER vs contact sites).
 
 ## Curation decisions
 - Generic P450 MF terms (monooxygenase, GO:0016705, GO:0016709 IBA) -> MODIFY to GO:0052615.

@@ -17,12 +17,7 @@
   MGAT2/MGAT4/MGAT5 branching. Cofactor Mn2+ (UniProt COFACTOR).
 - Originally cloned by complementation of the N-glycosylation defect of the Lec1 CHO
   mutant; the protein is "the medial Golgi transferase that initiates complex
-  N-linked carbohydrate formation" [PMID:1702225 title; abstract: "a human gene
-  encoding N-acetylglucosaminyltransferase I (GlcNAc-TI; EC 2.4.1.101) by
-  complementation of the glycosylation defect in the Lec1 Chinese hamster ovary (CHO)
-  cell mutant ... full-length cDNA encoding human GlcNAc-TI activity. The overall
-  features of the cDNA and deduced protein sequence (445 amino acids) are typical of
-  other Golgi transferases that are type II transmembrane proteins."].
+  N-linked carbohydrate formation" [source: PMID:1702225 "a human gene encoding N-acetylglucosaminyltransferase I (GlcNAc-TI; EC 2.4.1.101) by complementation of the glycosylation defect in the Lec1 Chinese hamster ovary (CHO) cell mutant ... full-length cDNA encoding human GlcNAc-TI activity. The overall features of the cDNA and deduced protein sequence (445 amino acids) are typical of other Golgi transferases that are type II transmembrane proteins."] (title; abstract).
 - Catalytic activity / function re-confirmed in a cell-free glycoenzyme pipeline
   (water-soluble SIMPLEx GTs remodel glycans) [PMID:36280670]; UniProt cites this as
   ECO:0000269 evidence for FUNCTION + CATALYTIC ACTIVITY. The paper's abstract is
@@ -36,9 +31,7 @@
 - Golgi apparatus membrane; medial Golgi. BiFC in live cells shows GnTI (MGAT1) forms
   Golgi-localized homodimers and a functionally relevant medial-Golgi heterodimer
   with GnTII (MGAT2); signal "detected only in the Golgi membranes of live cells"
-  [PMID:20378551 "the BiFC signal with GnTI was detected only in the Golgi membranes
-  of live cells"; "the medial Golgi enzymes GnTI and GnTII also assemble into
-  Golgi-localized homodimers in live cells"]. UniProt SUBCELLULAR LOCATION cites
+  [source: PMID:20378551 "the BiFC signal with GnTI was detected only in the Golgi membranes of live cells"] [source: PMID:20378551 "the medial Golgi enzymes GnTI and GnTII also assemble into Golgi-localized homodimers in live cells"]. UniProt SUBCELLULAR LOCATION cites
   PMID:20378551 for Golgi apparatus membrane.
 - UniProt also lists "Cytoplasm, perinuclear region" from PMID:30983867, where
   MGAT1 co-localizes with BRI3 isoform 1 at the perinuclear region. The perinuclear
@@ -51,10 +44,7 @@
   inhibits MGAT1 in the Golgi via its lumenal domain (regulatory; spermatogenic
   context) [Falcon: huang2015 = PMID:26371591 eLife, NOT in cache → notes only].
 - Interacts with BRI3 (ITM2C/BRI3 isoforms 1>2) by Y2H + co-IP + colocalization
-  [PMID:30983867 "MGAT1 ... were confirmed as interaction partners by using
-  cotransformation in yeast cells and coimmunoprecipitation from mammalian cell
-  lines"; "intense colocalization of BRI3 with MGAT1, especially in the perinuclear
-  area"]. This is the basis of the IPI GO:0005515 "protein binding". BRI3 is a poorly
+  [source: PMID:30983867 "MGAT1 ... were confirmed as interaction partners by using cotransformation in yeast cells and coimmunoprecipitation from mammalian cell lines"] [source: PMID:30983867 "intense colocalization of BRI3 with MGAT1, especially in the perinuclear area"]. This is the basis of the IPI GO:0005515 "protein binding". BRI3 is a poorly
   characterized lysosomal/TNF-pathway protein; the interaction has no established
   link to MGAT1 catalytic function → generic protein binding, over-annotation.
 - Forms homo- and hetero-dimers/multi-enzyme assemblies with other Golgi

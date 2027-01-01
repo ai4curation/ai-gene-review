@@ -8,26 +8,20 @@ support comes from recombinant human PRSII biochemistry: Nosal, Switzer and
 Becker purified PRSI and PRSII after overexpression in an E. coli strain lacking
 the bacterial PRPP synthetase and found that the isoforms differ in MgATP and
 ribose 5-phosphate Km values, pH optima, Mg2+/Pi activation curves and feedback
-inhibition [PMID:8387514, "PRSI and PRSII also differed significantly in Km
-values for MgATP and ribose 5-phosphate"].
+inhibition [source: PMID:8387514 "PRSI and PRSII also differed significantly in Km values for MgATP and ribose 5-phosphate"].
 
 The more recent PRPS2 structural literature confirms the same chemistry and
 explains PRPS2 assembly. Lu et al. solved human PRPS2 filaments with ADP, Pi and
 Mg2+ and found that PRPS2 hexamers are the polymer unit; R301A/R302A mutations
-blocked filament formation and nearly abolished activity [PMID:37248548,
-"A point mutation disrupting the inter-hexamer interaction prevents hPRPS2
-polymerization and results in significantly reduced catalytic activity."].
+blocked filament formation and nearly abolished activity [source: PMID:37248548 "A point mutation disrupting the inter-hexamer interaction prevents hPRPS2 polymerization and results in significantly reduced catalytic activity."].
 Zhang et al. independently solved PRPS2 ligand-bound crystal structures and
 showed that PRPS2 sustains purine nucleotide output under conditions where PRPS1
-is more sensitive to ADP/GDP feedback inhibition [PMID:40295500, "PRPS2
-utilizes four non-conserved key residues to bypass the typical ADP/GDP
-allosteric feedback inhibition"].
+is more sensitive to ADP/GDP feedback inhibition [source: PMID:40295500 "PRPS2 utilizes four non-conserved key residues to bypass the typical ADP/GDP allosteric feedback inhibition"].
 
 The 1989 PRPS2 cDNA paper is useful for identity and conservation but is not the
 strongest support for detailed function. It cloned a full 954-bp coding region
 for 318 residues and noted 99% amino acid identity with rat PRSII
-[PMID:2538352, "The five overlapping clones contained 2457 base pairs (bp)
-covering a 954-bp complete coding region for 318 amino acid residues."].
+[source: PMID:2538352 "The five overlapping clones contained 2457 base pairs (bp) covering a 954-bp complete coding region for 318 amino acid residues."].
 
 ## Annotation decisions
 

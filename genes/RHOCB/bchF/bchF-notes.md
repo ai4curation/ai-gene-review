@@ -12,16 +12,16 @@ carries inline provenance.
   ATCC BAA-309 / NBRC 16581 / SB1003, NCBI taxon 272942.
 - Family: Pfam PF07284 (BCHF), NCBIfam TIGR02020 (BchF), InterPro IPR009905
   ("2-vinyl bacteriochlorophyllide hydratase")
-  [file:genes/RHOCB/bchF/bchF-uniprot.txt "NCBIfam; TIGR02020; BchF; 1."],
-  [file:genes/RHOCB/bchF/bchF-uniprot.txt "Pfam; PF07284; BCHF; 1."].
+  [source: file:RHOCB/bchF/bchF-uniprot.txt "NCBIfam; TIGR02020; BchF; 1."],
+  [source: file:RHOCB/bchF/bchF-uniprot.txt "Pfam; PF07284; BCHF; 1."].
 - UniProt protein existence is **PE 4: Predicted**
-  [file:genes/RHOCB/bchF/bchF-uniprot.txt "PE   4: Predicted;"]; the entry carries no
+  [source: file:RHOCB/bchF/bchF-uniprot.txt "PE 4: Predicted;"]; the entry carries no
   features besides the full-length CHAIN, no TRANSMEM, and no CC FUNCTION. The enzyme name
   uses the legacy "2-vinyl" numbering; current nomenclature is **3-vinyl**
   bacteriochlorophyllide a hydratase (EC 4.2.1.165; UniProt cross-references BRENDA
   4.2.1.165).
 - Pathway assignment is UniPathway UPA00671
-  [file:genes/RHOCB/bchF/bchF-uniprot.txt "PATHWAY: Porphyrin-containing compound metabolism; bacteriochlorophyll biosynthesis (light-independent)."].
+  [source: file:RHOCB/bchF/bchF-uniprot.txt "PATHWAY: Porphyrin-containing compound metabolism; bacteriochlorophyll biosynthesis (light-independent)."].
 
 ## 2. The reaction BchF catalyses
 
@@ -38,9 +38,9 @@ group; BchC then oxidises that to the 3-acetyl group of bacteriochlorophyllide a
 Direct enzymology exists for the **family**, on the *Chlorobaculum tepidum* orthologue:
 BchF and its paralogue BchV, expressed in *E. coli*, hydrate the C3-vinyl group in vitro and
 run the reaction reversibly
-[PMID:36822492 "BchF and BchV enzymes catalyze the hydration of a C3-vinyl to C3-1-hydroxyethyl group"],
-[PMID:36822492 "The results indicated that both BchF and BchV did function as a hydratase/dehydratase and could play a role in the C31-epimerization."],
-[PMID:36822492 "obtained from extracts of Escherichia coli overexpressing the respective genes from Chlorobaculum tepidum"].
+[source: PMID:36822492 "BchF and BchV enzymes catalyze the hydration of a C3-vinyl to C3-1-hydroxyethyl group"],
+[source: PMID:36822492 "The results indicated that both BchF and BchV did function as a hydratase/dehydratase and could play a role in the C31-epimerization."],
+[source: PMID:36822492 "obtained from extracts of Escherichia coli overexpressing the respective genes from Chlorobaculum tepidum"].
 A wider in vitro survey of 3-vinyl hydratases from *Chlorobaculum tepidum*,
 *Chlorobaculum limnaeum*, *Chloroflexus aurantiacus* and *Chloracidobacterium thermophilum*
 found that "All the hydratases showed hydration activities." [PMID:28643169], and notes that
@@ -64,7 +64,7 @@ reference [1] of the UniProt entry and it both sequences and assigns *bchF*:
 
 ("2-vinyl" is the pre-1990s numbering for the same carbon as today's C-3.) The same abstract
 establishes that *R. capsulatus* BChl synthesis runs in the dark:
-[PMID:8385667 "bchN and bchB are required for protochlorophyllide reduction in the dark (along with bchL)"].
+[source: PMID:8385667 "bchN and bchB are required for protochlorophyllide reduction in the dark (along with bchL)"].
 This paper is **not** cited by any GOA row for P26165 — it is the strongest *R. capsulatus*
 evidence for the gene and is uncited.
 

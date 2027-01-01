@@ -11,7 +11,7 @@ thioredoxin fold with a redox-active CXXC (specifically CVVC) motif. The name
 best-supported molecular function, and the Mg2+-transport role is secondary/contested.
 
 - UniProt RecName is "Dolichyl-diphosphooligosaccharide--protein glycosyltransferase
-  subunit MAGT1" [file:human/MAGT1/MAGT1-uniprot.txt, "RecName: Full=Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit MAGT1"].
+  subunit MAGT1" [source: file:human/MAGT1/MAGT1-uniprot.txt "RecName: Full=Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit MAGT1"].
 - UniProt FUNCTION: "Accessory component of the STT3B-containing form of the N-
   oligosaccharyl transferase (OST) complex which catalyzes the transfer of a high
   mannose oligosaccharide ..." and "Specifically required for the glycosylation of a
@@ -30,38 +30,26 @@ best-supported molecular function, and the Mg2+-transport role is secondary/cont
 ## Molecular function / mechanism
 
 - MAGT1 is a subunit of the STT3B (post-translocational) OST isoform, not STT3A
-  [PMID:25135935 "MagT1, an ER-localized thioredoxin homologue, is a subunit of the STT3B
-  isoform of the oligosaccharyltransferase (OST)"].
+  [source: PMID:25135935 "MagT1, an ER-localized thioredoxin homologue, is a subunit of the STT3B isoform of the oligosaccharyltransferase (OST)"].
 - The lumenal active-site CVVC (a thioredoxin CXXC-type) motif is required for
   glycosylation of STT3B-dependent acceptor sites, including sequons bracketed by
-  disulfides or containing an internal Cys (NCT/S) [PMID:25135935 "Mutants that lacked
-  both active site cysteine residues (e.g., MagT1 m1) were not able to fully restore
-  glycosylation"; "the CXXC motif is necessary for MagT1 and TUSC3 activity"]. UniProt
+  disulfides or containing an internal Cys (NCT/S) [source: PMID:25135935 "Mutants that lacked both active site cysteine residues (e.g., MagT1 m1) were not able to fully restore glycosylation"] [source: PMID:25135935 "the CXXC motif is necessary for MagT1 and TUSC3 activity"]. UniProt
   MUTAGEN C87S / C90S: "Reduces N-glycosylation of cysteine-proximal acceptor sites"
   [file:human/MAGT1/MAGT1-uniprot.txt].
 - The predominant in-vivo form is oxidized; MAGT1 forms transient mixed disulfides with
   substrate glycoproteins to delay disulfide bond formation until STT3B glycosylates the
-  acceptor site [PMID:25135935 "The predominant form of MagT1 in vivo is oxidized";
-  "MagT1 can form a transient mixed disulfide with a free thiol in a glycoprotein
-  substrate, thereby delaying disulfide bond formation until STT3B glycosylates the
-  acceptor site"].
+  acceptor site [source: PMID:25135935 "The predominant form of MagT1 in vivo is oxidized"] [source: PMID:25135935 "MagT1 can form a transient mixed disulfide with a free thiol in a glycoprotein substrate, thereby delaying disulfide bond formation until STT3B glycosylates the acceptor site"].
 - MAGT1 also has oxidoreductase-independent functions (substrate recognition) within
-  OST-B [PMID:26864433 "the oxidoreductase subunits are also required for glycosylation
-  of the extreme C-terminal sequons in a SHBG derivative that lacks the C-terminal
-  disulfide5, suggesting that MagT1 or TUSC3 are needed for substrate recognition"].
+  OST-B [source: PMID:26864433 "the oxidoreductase subunits are also required for glycosylation of the extreme C-terminal sequons in a SHBG derivative that lacks the C-terminal disulfide5, suggesting that MagT1 or TUSC3 are needed for substrate recognition"].
 - Cryo-EM: MAGT1 is a distinct subunit of OST-B; STT3B makes contacts to MAGT1
-  [PMID:31831667 "structural differences in the catalytic subunits STT3A and STT3B
-  facilitate contacts to distinct OST subunits, DC2 in OST-A and MAGT1 in OST-B"].
+  [source: PMID:31831667 "structural differences in the catalytic subunits STT3A and STT3B facilitate contacts to distinct OST subunits, DC2 in OST-A and MAGT1 in OST-B"].
 - OST-B / STT3B redundancy: MAGT1 and TUSC3 are functionally interchangeable; loss of
-  MAGT1 up-regulates TUSC3 as a compensatory mechanism [PMID:26864433; PMID:31036665
-  "MAGT1 deficiency is associated with an enhanced expression of TUSC3"].
+  MAGT1 up-regulates TUSC3 as a compensatory mechanism [source: PMID:31036665 "MAGT1 deficiency is associated with an enhanced expression of TUSC3"] (PMID:26864433).
 
 ## Localization
 
 - ER resident: MAGT1 colocalizes with calreticulin (ER lumenal lectin), NOT with the
-  plasma-membrane Na+K+-ATPase [PMID:25135935 "MagT1 colocalizes with calreticulin, a
-  lumenal lectin in the RER"; "Colocalization of MagT1-V5 and calreticulin confirmed
-  that MagT1 is an ER resident protein"]. UniProt SUBCELLULAR LOCATION lists both
+  plasma-membrane Na+K+-ATPase [source: PMID:25135935 "MagT1 colocalizes with calreticulin, a lumenal lectin in the RER"] [source: PMID:25135935 "Colocalization of MagT1-V5 and calreticulin confirmed that MagT1 is an ER resident protein"]. UniProt SUBCELLULAR LOCATION lists both
   Endoplasmic reticulum membrane and Cell membrane (the latter from the older Mg2+
   studies) [file:human/MAGT1/MAGT1-uniprot.txt].
 - Plasma-membrane localization (GO:0005886) comes from the earlier Mg2+-transport work
@@ -74,8 +62,7 @@ best-supported molecular function, and the Mg2+-transport role is secondary/cont
 - Original description as a Mg2+ transporter/channel: Goytain & Quamme 2005
   (PMID:15804357, not cached; cited in UniProt). Zhou & Clapham 2009 (PMID:19717468)
   showed MagT1/TUSC3 knockdown lowers intracellular Mg2+ and morpholino knockdown arrests
-  zebrafish development [PMID:19717468 "Knockdown of either MagT1 or TUSC3 protein
-  significantly lowers the" ...]. UniProt now frames this as an indirect/probable role
+  zebrafish development [source: PMID:19717468 "Knockdown of either MagT1 or TUSC3 protein significantly lowers the"]. UniProt now frames this as an indirect/probable role
   and RecName no longer uses "magnesium transporter" as the primary name.
 - The prevailing interpretation (Gilmore lab; Matsuda-Lennikov 2019, PMID:31337704) is
   that the Mg2+ phenotype is downstream of a glycosylation defect (e.g. hypoglycosylation
@@ -90,9 +77,7 @@ best-supported molecular function, and the Mg2+-transport role is secondary/cont
   [MIM:300853]; loss-of-function truncating variants [file:human/MAGT1/MAGT1-uniprot.txt].
 - MAGT1-CDG / CDG1CC [MIM:301031]: congenital disorder of glycosylation with
   hypoglycosylated serum transferrin; STT3B-dependent post-translational glycosylation is
-  dysfunctional in patients [PMID:31036665 "different substrates, such as GLUT1 and SHBG,
-  demonstrating that the posttranslational glycosylation carried out by the STT3B complex
-  is dysfunctional in all three patients"].
+  dysfunctional in patients [source: PMID:31036665 "different substrates, such as GLUT1 and SHBG, demonstrating that the posttranslational glycosylation carried out by the STT3B complex is dysfunctional in all three patients"].
 - X-linked intellectual disability (V311G): originally proposed (PMID:18455129) but role
   is now questioned; UniProt CAUTION: "its pathological role is questionable
   (PubMed:23871722)" [file:human/MAGT1/MAGT1-uniprot.txt]. The `cognition` (GO:0050890)

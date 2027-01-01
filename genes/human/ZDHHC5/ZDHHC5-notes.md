@@ -9,15 +9,12 @@ PAINT node placement is asserted anywhere in the review.
 
 A 715-residue multi-pass DHHC protein S-acyltransferase (EC 2.3.1.225) whose steady-state pool, unusually
 for the family, is the plasma membrane rather than the ER/Golgi
-[PMID:31402609, "DHHC5 is a PAT that is mainly localised at the plasma membrane"; PMID:38599239,
-"Most human ZDHHCs have been shown to localize to the early biosynthetic pathway (endoplasmic reticulum and
-Golgi), but ZDHHC5 is also localized to the plasma membrane"]. It is held there by S-acylated GOLGA7B and by
+[source: PMID:31402609 "DHHC5 is a PAT that is mainly localised at the plasma membrane"] [source: PMID:38599239 "Most human ZDHHCs have been shown to localize to the early biosynthetic pathway (endoplasmic reticulum and Golgi), but ZDHHC5 is also localized to the plasma membrane"]. It is held there by S-acylated GOLGA7B and by
 Fyn phosphorylation of an endocytic motif in its long cytosolic tail [PMID:31402609; PMID:26334723].
 
 ## Substrates used in the review
 
-- NOD1/NOD2 — [PMID:31649195, "ZDHHC5 was identified as the palmitoyltransferase responsible for this critical
-  posttranslational modification"]; also NOD2 stability against p62-dependent autophagy [PMID:35066577].
+- NOD1/NOD2 — [source: PMID:31649195 "ZDHHC5 was identified as the palmitoyltransferase responsible for this critical posttranslational modification"]; also NOD2 stability against p62-dependent autophagy [PMID:35066577].
 - NLRP3 — LRR-domain palmitoylation promoting NLRP3-NEK7 and assembly [PMID:38092000].
 - Gasdermin D — [PMID:38530158; PMID:38599239]; ZDHHC5 and ZDHHC9 together are the main GSDMD PATs.
 - CD36 [PMID:30605677; PMID:32958780], S1PR1 [PMID:29185452], delta-catenin/GRIP1b [PMID:24562000; PMID:22325201],

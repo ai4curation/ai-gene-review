@@ -14,46 +14,46 @@
 
 ### Discovery - mouse (PMID:27923914, Anderson et al. 2016 Sci Signal; PubMed-verified)
 - Found by screening the mouse genome for the SERCA-binding motif
-  [PMID:27923914 "we used a bioinformatics approach to screen the mouse genome for potential open reading frames containing the SERCA binding motif of MLN, PLN, and SLN"].
+  [source: PMID:27923914 "we used a bioinformatics approach to screen the mouse genome for potential open reading frames containing the SERCA binding motif of MLN, PLN, and SLN"].
 - ER colocalisation with SERCA2b in COS-7 cells
-  [PMID:27923914 "Similar to MLN, PLN, and SLN, ALN and ELN perfectly colocalized with mCherry-SERCA2b in a pattern consistent with the reticulated membranes of the ER"].
+  [source: PMID:27923914 "Similar to MLN, PLN, and SLN, ALN and ELN perfectly colocalized with mCherry-SERCA2b in a pattern consistent with the reticulated membranes of the ER"].
 - Co-IP with SERCA2b, competed by PLN (same binding groove)
-  [PMID:27923914 "All of the micropeptides formed a stable complex with Myc-SERCA2b, but not with the Myc-tag alone"].
+  [source: PMID:27923914 "All of the micropeptides formed a stable complex with Myc-SERCA2b, but not with the Myc-tag alone"].
 - Ca uptake: lowers apparent Ca affinity (KCa) of SERCA3a, no Vmax change
-  [PMID:27923914 "coexpression of ALN or ELN caused a significant reduction in the apparent affinity for Ca2+ of SERCA2b and SERCA3a, respectively"].
+  [source: PMID:27923914 "coexpression of ALN or ELN caused a significant reduction in the apparent affinity for Ca2+ of SERCA2b and SERCA3a, respectively"].
 - Expression: non-muscle epithelia, overlapping SERCA3
-  [PMID:27923914 "ELN expression showed a large degree of overlap with that of SERCA3 in the epithelial cells of the trachea and bronchus, lung, intestine, pancreas, and liver"].
+  [source: PMID:27923914 "ELN expression showed a large degree of overlap with that of SERCA3 in the epithelial cells of the trachea and bronchus, lung, intestine, pancreas, and liver"].
 - All constructs in this paper are mouse (mouse genome screen, 56-aa ELN).
 
 ### Human-sequence experimental evidence
 - PMID:34445594 (Rathod et al. 2021 IJMS, Young lab): recombinant HUMAN ELN
-  [PMID:34445594 "With the exception of MLN, recombinant human peptides were expressed as a maltose-binding protein (MBP) fusion"]
+  [source: PMID:34445594 "With the exception of MLN, recombinant human peptides were expressed as a maltose-binding protein (MBP) fusion"]
   co-reconstituted with purified rabbit SERCA1a
-  [PMID:34445594 "SERCA1a was purified from rabbit skeletal muscle SR and this isoform was used for all functional measurements."]
+  [source: PMID:34445594 "SERCA1a was purified from rabbit skeletal muscle SR and this isoform was used for all functional measurements."]
   lowers Vmax, not KCa
-  [PMID:34445594 "whereas ELN selectively alters the turnover rate (Vmax) of SERCA (Figure 7C)"].
+  [source: PMID:34445594 "whereas ELN selectively alters the turnover rate (Vmax) of SERCA (Figure 7C)"].
   This is a purified two-component system: direct evidence that the human peptide itself
   inhibits the pump. Note the mechanistic discrepancy with the mouse data (KCa effect on
   SERCA3a in cell homogenates vs Vmax effect on SERCA1a in proteoliposomes); both are
   inhibitory. The authors themselves note the isoform caveat
-  [PMID:34445594 "It should be noted that our reconstitution system used SERCA1a, while the primary targets of ALN and ELN are SERCA2b and SERCA3a, respectively."].
+  [source: PMID:34445594 "It should be noted that our reconstitution system used SERCA1a, while the primary targets of ALN and ELN are SERCA2b and SERCA3a, respectively."].
 - PMID:36523160 (Phillips et al. 2023 Biophys J, Robia lab): human sequences
-  [PMID:36523160 "human sequences of all micropeptides (PLB, SLN, DWORF, ALN, and ELN) were labeled using either mCerulean or YFP"];
+  [source: PMID:36523160 "human sequences of all micropeptides (PLB, SLN, DWORF, ALN, and ELN) were labeled using either mCerulean or YFP"];
   ELN homo- and hetero-oligomerises with PLN, SLN, ALN, DWORF (FRET in cells). This is
   the source of UniProt's SUBUNIT annotation (ECO:0000269).
 - PMID:31449798 (Singh et al. 2019 JMB, Robia lab): micropeptides incl. ELN oligomerise
   but bind SERCA as monomers
-  [PMID:31449798 "Micropeptides formed avid homo-oligomers with high-order stoichiometry (n > 2 protomers per homo-oligomer), but it was the monomeric form of all micropeptides that interacted with SERCA."].
+  [source: PMID:31449798 "Micropeptides formed avid homo-oligomers with high-order stoichiometry (n > 2 protomers per homo-oligomer), but it was the monomeric form of all micropeptides that interacted with SERCA."].
   Species of the ELN construct is not stated in the cached text; the 2023 paper later
   comments that mouse sequences are satisfactory models, implying earlier work used mouse.
 - PMID:39921961 (Cunningham et al. 2025 Cell Calcium; abstract only): ELN lowers ER Ca2+
   content in live cells
-  [PMID:39921961 "Sarcolipin (SLN), endoregulin (ELN), and another-regulin (ALN) also decreased ER Ca2+ content, though less potently than PLB."].
+  [source: PMID:39921961 "Sarcolipin (SLN), endoregulin (ELN), and another-regulin (ALN) also decreased ER Ca2+ content, though less potently than PLB."].
   Species of construct not stated in abstract.
 
 ### Physiology
 - No loss-of-function or disease data
-  [PMID:34445594 "There are no current physiological or disease-associated roles for ELN or ALN"].
+  [source: PMID:34445594 "There are no current physiological or disease-associated roles for ELN or ALN"].
 
 ### Comparators (QuickGO, 2026-09-30)
 - PLN (P26678): GO:0042030 ATPase inhibitor activity IDA/IBA/ISS/IEA; GO:0004857 ISS;

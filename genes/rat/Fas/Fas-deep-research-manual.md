@@ -9,9 +9,7 @@ review (`genes/human/FAS/FAS-ai-review.yaml`). Quotes are verbatim from the cach
 
 - Rat Fas (TNFRSF6, CD95, APO-1) is a 324-aa single-pass type I membrane protein: signal
   peptide 1-21, extracellular 22-171 with three TNFR cysteine-rich repeats, TM 172-188,
-  cytoplasmic 189-324 containing a death domain (219-303) [file:rat/Fas/Fas-uniprot.txt,
-  "Contains a death domain involved in the binding of FADD, and maybe to other cytosolic
-  adapter proteins."].
+  cytoplasmic 189-324 containing a death domain (219-303) [source: file:rat/Fas/Fas-uniprot.txt "Contains a death domain involved in the binding of FADD, and maybe to other cytosolic adapter proteins."].
 - UniProt function (by similarity to human P25445): "Receptor for TNFSF6/FASLG. The adapter
   molecule FADD recruits caspase CASP8 to the activated receptor." [file:rat/Fas/Fas-uniprot.txt]
 - Fas does not bind TNF; GO:0005031 "tumor necrosis factor receptor activity" is defined as

@@ -10,15 +10,10 @@ PubMed searches for CdrB found only the founding paper, PMID:20088866.
 
 ### Identity
 
-- CdrB is the TpsB partner of the CdrA adhesin (PA4625) [PMID:20088866 "We have
-  designated PA4625 and PA4624 as cdrA (cyclic diguanylate-regulated TPS partner
-  A) and cdrB"]; cdrAB is a dicistronic, c-di-GMP-induced operon.
+- CdrB is the TpsB partner of the CdrA adhesin (PA4625) [source: PMID:20088866 "We have designated PA4625 and PA4624 as cdrA (cyclic diguanylate-regulated TPS partner A) and cdrB"]; cdrAB is a dicistronic, c-di-GMP-induced operon.
 - Domains: SignalP 1..23; POTRA (PS51779, 71..146); Pfam PF08479 POTRA_2 and
   PF03865 ShlB; InterPro IPR051544 TPS_OM_transporter; PANTHER PTHR34597:SF6.
-  Structure prediction placed it with FhaC [PMID:20088866 "The secondary
-  structure and function of CdrB was predicted by I-TASSER (Zhang, 2008) to be
-  most similar to FhaC which forms a β-barrel channel in the outer membrane for
-  the outward translocation of FHA."]
+  Structure prediction placed it with FhaC [source: PMID:20088866 "The secondary structure and function of CdrB was predicted by I-TASSER (Zhang, 2008) to be most similar to FhaC which forms a β-barrel channel in the outer membrane for the outward translocation of FHA."]
 - The paralog PA0692 (PdtB) sits in the same PAINT node PTN002160772 and was
   reviewed in `genes/PSEAE/PA0692/`; that review accepted the GO:0008320 IBA
   seeded by CdrB.
@@ -26,16 +21,11 @@ PubMed searches for CdrB found only the founding paper, PMID:20088866.
 ### Evidence for the PseudoCAP rows (PMID:20088866, full text read)
 
 - Transport: CdrA was found in supernatants only when cdrB was co-expressed
-  [PMID:20088866 "No CdrA was seen in the supernatant of the strain
-  overexpressing only cdrA, presumably because of the absence of CdrB to
-  transport CdrA across the outer membrane."]; [PMID:20088866 "The detection of
-  CdrA in supernatants was dependent upon CdrB."] These are arabinose-inducible
+  [source: PMID:20088866 "No CdrA was seen in the supernatant of the strain overexpressing only cdrA, presumably because of the absence of CdrB to transport CdrA across the outer membrane."]; [source: PMID:20088866 "The detection of CdrA in supernatants was dependent upon CdrB."] These are arabinose-inducible
   pBADcdrA versus pBADcdrAB constructs in PAO1, not a cdrB deletion.
 - Biofilm: mutants made were cdrA deletions; cdrAB overexpression increased
-  biofilm [PMID:20088866 "Biofilm formation was increased 6.4-fold when cdrAB was
-  overexpressed as compared with the vector control (pMJT-1) (Fig. 4A)."], and
-  [PMID:20088866 "Overexpression of cdrA or cdrB independently does not result in
-  auto-aggregation."] So CdrB's role in biofilm is via secretion of CdrA.
+  biofilm [source: PMID:20088866 "Biofilm formation was increased 6.4-fold when cdrAB was overexpressed as compared with the vector control (pMJT-1) (Fig. 4A)."], and
+  [source: PMID:20088866 "Overexpression of cdrA or cdrB independently does not result in auto-aggregation."] So CdrB's role in biofilm is via secretion of CdrA.
 
 ### Can IMP support an MF?
 

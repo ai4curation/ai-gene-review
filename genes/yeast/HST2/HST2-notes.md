@@ -48,9 +48,7 @@ SGD:S000002517) were UNDECIDED because the paper is abstract-only. SGD's GO
 detail for this reference (`https://www.yeastgenome.org/backend/reference/16051752/go_details`,
 retrieved 2026-10-16) confirms the three HST2 rows and the With partners, and
 shows the same term was also given to HST1 from this paper. The abstract states
-the claim directly [PMID:16051752 "Sir2-independent life-span extension is
-mediated by Hst2, a Sir2 homolog that promotes the stability of repetitive
-ribosomal DNA"]: instability of the tandem rDNA array is recombination between
+the claim directly [source: PMID:16051752 "Sir2-independent life-span extension is mediated by Hst2, a Sir2 homolog that promotes the stability of repetitive ribosomal DNA"]: instability of the tandem rDNA array is recombination between
 repeats, so "promotes rDNA stability" and "negatively regulates mitotic
 recombination" are the same claim. GO has no regulation child of
 `GO:0045458 recombination within rDNA repeats`, so GO:0045950 is as precise as

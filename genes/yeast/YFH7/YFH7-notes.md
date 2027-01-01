@@ -19,14 +19,14 @@ completed, reproducible bioinformatics analysis in `YFH7-bioinformatics/RESULTS.
 ### Enzyme / fold identity (well established, experimental + structural)
 - YFH7 is an **ATP-dependent kinase** of the P-loop NTPase superfamily. The 2008 crystal
   structure paper solved the fold and did enzymology:
-  [PMID:18004758 "Structural and ligand binding analysis combined with enzymatic assays suggest that YFH7 is an ATP-dependent small molecule kinase with new substrate specificity."]
+  [source: PMID:18004758 "Structural and ligand binding analysis combined with enzymatic assays suggest that YFH7 is an ATP-dependent small molecule kinase with new substrate specificity."]
 - Fold assignment: weak similarity to the **PRK/URK/PANK** (phosphoribulokinase / uridine
   kinase / bacterial pantothenate kinase) subfamily of P-loop kinases, with the
   characteristic core, lid, and NMP(bind) subdomains:
-  [PMID:18004758 "yeast YFH7 is a yeast-specific protein showing weak similarity with the phosphoribulokinase/uridine kinase/bacterial pantothenate kinase (PRK/URK/PANK) subfamily of P-loop containing kinases."]
+  [source: PMID:18004758 "yeast YFH7 is a yeast-specific protein showing weak similarity with the phosphoribulokinase/uridine kinase/bacterial pantothenate kinase (PRK/URK/PANK) subfamily of P-loop containing kinases."]
 - A **~100-residue insertion** distinguishes YFH7 from other family members and forms an
   "additional alpha/beta domain of novel topology":
-  [PMID:18004758 "A large insertion of about 100 residues distinguishes YFH7 from other members of the family."]
+  [source: PMID:18004758 "A large insertion of about 100 residues distinguishes YFH7 from other members of the family."]
 - Measured biophysical parameter: **KM = 1178 µM for ATP** (UniProt BIOPHYSICOCHEMICAL
   PROPERTIES, ECO:0000269|PubMed:18004758). This anchors the IDA ATP-turnover annotation.
 
@@ -72,7 +72,7 @@ completed, reproducible bioinformatics analysis in `YFH7-bioinformatics/RESULTS.
 - **The physiological substrate / phosphoacceptor of YFH7 is unknown.** The crystallographers
   could only conclude "**new substrate specificity**" — i.e. it is a small-molecule kinase
   but they could not identify what it phosphorylates:
-  [PMID:18004758 "...an ATP-dependent small molecule kinase with new substrate specificity."]
+  [source: PMID:18004758 "...an ATP-dependent small molecule kinase with new substrate specificity."]
   No substrate has been identified since from sequence, structure, or the bioinformatics
   analysis here.
 - **The pathway / biological process** in which YFH7 acts is undefined. The ER-biogenesis

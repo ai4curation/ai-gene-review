@@ -7,11 +7,11 @@ Session 2026-11-16, DISMECH vision-alignment campaign (complete CSNB).
 - TRP channel, TRPM subfamily; first described as melastatin, a melanocyte/melanoma gene whose
   expression falls with melanoma aggressiveness [PMID:9806836] (mouse genomics; TAS-level only).
 - Bona fide plasma-membrane cation channel, Ca2+/divalent permeable, zinc-inhibited; forms
-  heteromultimers with TRPM3 [PMID:21278253 "TRPM1 proteins are bona fide ion-conducting plasma membrane channels"]
+  heteromultimers with TRPM3 [source: PMID:21278253 "TRPM1 proteins are bona fide ion-conducting plasma membrane channels"]
   (heterologous expression). Mediates Ca2+ entry in HEK293 [PMID:11535825].
 - Retina: the ON-bipolar transduction channel downstream of mGluR6 and Go
-  [PMID:19966281 "TRPM1-L functions as a constitutively active nonselective cation channel and its activity is negatively regulated by Go in the mGluR6 cascade"] (mouse);
-  [PMID:19861548 "TRPM1 is necessary for the depolarizing light response of ON-bipolar cells"] (mouse, macaque localisation);
+  [source: PMID:19966281 "TRPM1-L functions as a constitutively active nonselective cation channel and its activity is negatively regulated by Go in the mGluR6 cascade"] (mouse);
+  [source: PMID:19861548 "TRPM1 is necessary for the depolarizing light response of ON-bipolar cells"] (mouse, macaque localisation);
   human cCSNB with ON-bipolar dysfunction [PMID:19878917, PMID:19896109];
   localised to ON bipolar dendrites in human retina [PMID:19896109].
 - Most TRPM1 in ON-bipolar cells is in the ER of soma/axon/dendrites, not Golgi; dendritic tips hold the

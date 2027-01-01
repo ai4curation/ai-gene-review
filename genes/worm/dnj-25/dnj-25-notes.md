@@ -9,17 +9,17 @@ modules/synaptic_vesicle_endocytosis.yaml.
 
 ## Primary characterization (Greener et al. 2001, abstract only)
 
-- [PMID:11175756 "In vitro, the molecular chaperone Hsc70 uncoats clathrin-coated vesicles in an ATP-dependent process that requires a specific J-domain protein such as auxilin."]
-- [PMID:11175756 "Here we show that C. elegans has a single auxilin homologue that is identical to mammalian auxilin in its in vitro activity."]
-- [PMID:11175756 "When RNA-mediated interference (RNAi) is used to inhibit auxilin expression in C. elegans, oocytes show markedly reduced receptor-mediated endocytosis of yolk protein tagged with green fluorescent protein (GFP)."]
-- [PMID:11175756 "In addition, most of these worms arrest during larval development, exhibit defective distribution of GFP-clathrin in many cell types, and show a marked change in clathrin dynamics, as determined by fluorescence recovery after photobleaching (FRAP)."]
-- [PMID:11175756 "We conclude that auxilin is required for in vivo clathrin-mediated endocytosis and development in C. elegans."]
+- [source: PMID:11175756 "In vitro, the molecular chaperone Hsc70 uncoats clathrin-coated vesicles in an ATP-dependent process that requires a specific J-domain protein such as auxilin."]
+- [source: PMID:11175756 "Here we show that C. elegans has a single auxilin homologue that is identical to mammalian auxilin in its in vitro activity."]
+- [source: PMID:11175756 "When RNA-mediated interference (RNAi) is used to inhibit auxilin expression in C. elegans, oocytes show markedly reduced receptor-mediated endocytosis of yolk protein tagged with green fluorescent protein (GFP)."]
+- [source: PMID:11175756 "In addition, most of these worms arrest during larval development, exhibit defective distribution of GFP-clathrin in many cell types, and show a marked change in clathrin dynamics, as determined by fluorescence recovery after photobleaching (FRAP)."]
+- [source: PMID:11175756 "We conclude that auxilin is required for in vivo clathrin-mediated endocytosis and development in C. elegans."]
 
 ## Later phenotypes (Joseph et al. 2020, full text; found via deep research)
 
-- [PMID:32069276 "leads to increased clathrin accumulation within the hyp7 epidermis, decreased clathrin mobility (in coelomocytes), and molting defects"]
+- [source: PMID:32069276 "leads to increased clathrin accumulation within the hyp7 epidermis, decreased clathrin mobility (in coelomocytes), and molting defects"]
   (sentence begins "Notably, inhibition of DNJ-25, the C. elegans ortholog of auxilin, ...").
-- [PMID:32069276 "Disassembly of the clathrin coat following membrane scission is carried out by the conserved uncoating ATPase Hsc70, together with its co-chaperone(s), auxilin/GAK [29, 71]."]
+- [source: PMID:32069276 "Disassembly of the clathrin coat following membrane scission is carried out by the conserved uncoating ATPase Hsc70, together with its co-chaperone(s), auxilin/GAK [29, 71]."]
 
 ## Synaptic evidence
 

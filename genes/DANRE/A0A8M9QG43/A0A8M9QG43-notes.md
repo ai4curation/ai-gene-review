@@ -15,8 +15,7 @@ although the refreshed uniprot.txt still lists it (`DR GO; GO:0072583;
 P:clathrin-dependent endocytosis; IEA:UniProtKB-ARBA.`). The row was therefore
 converted to `action: NEW` (original_reference_id pointing at the uniprot.txt DR
 line) rather than deleted, because the zebrafish protein has direct in vivo evidence
-for the process [PMID:20082716 "Both zebrafish auxilin and GAK can functionally
-substitute for the Drosophila auxilin"] and the human ortholog carries the term by
+for the process [source: PMID:20082716 "Both zebrafish auxilin and GAK can functionally substitute for the Drosophila auxilin"] and the human ortholog carries the term by
 IBA and IMP.
 
 Row-level changes:
@@ -25,20 +24,16 @@ Row-level changes:
   MARK_AS_OVER_ANNOTATED retained, but the reason is now grounded: the UniRule fires
   on the PROSITE tensin-type phosphatase domain (residues 109-276, predicted
   phosphocysteine Cys218), no auxilin has demonstrated phosphatase activity, human
-  UniProt hedges it ["May act as a protein phosphatase and/or a lipid phosphatase."]
-  and the only functional test of zAux depended on the J domain [PMID:20082716
-  "these J-deletions failed to rescue the extra Elav-positive cell phenotype (Figure
-  4E &4F) and the lethality"].
+  UniProt hedges it [source: file:human/DNAJC6/DNAJC6-uniprot.txt "May act as a protein phosphatase and/or a lipid phosphatase."]
+  and the only functional test of zAux depended on the J domain [source: PMID:20082716 "these J-deletions failed to rescue the extra Elav-positive cell phenotype (Figure 4E &4F) and the lethality"].
 - GO:0016787 hydrolase activity (IEA): REMOVE -> MARK_AS_OVER_ANNOTATED, for
   consistency with the phosphatase row from the same rule; the fold is present, the
   activity is unproven, and the ATPase that powers uncoating belongs to Hsc70.
 - GO:0030136 clathrin-coated vesicle (IEA SubCell): ACCEPT, now supported by the
   SUBCELLULAR LOCATION line and by zAux/clathrin co-localisation and clathrin
-  co-aggregation in HeLa cells [PMID:20082716 "These perinuclear zGAK- and
-  zAux-positive structures showed overlaps with clathrin"].
+  co-aggregation in HeLa cells [source: PMID:20082716 "These perinuclear zGAK- and zAux-positive structures showed overlaps with clathrin"].
 - GO:0005829 cytosol (IDA, ZFIN): ACCEPT -> KEEP_AS_NON_CORE. The observation is a
-  low-expression GFP-zAux pattern in HeLa cells [PMID:20082716 "GFP signals were
-  mostly cytosolic and slightly enriched near the perinuclear regions"]; a soluble
+  low-expression GFP-zAux pattern in HeLa cells [source: PMID:20082716 "GFP signals were mostly cytosolic and slightly enriched near the perinuclear regions"]; a soluble
   pool is expected for a cycling co-chaperone, but the functional site is the coated
   vesicle and the evidence is heterologous overexpression.
 - GO:0048471 perinuclear region of cytoplasm (IDA, ZFIN): ACCEPT -> KEEP_AS_NON_CORE.
@@ -95,7 +90,7 @@ no existing bioinformatics files were touched; there were none).
 
 - PANTHER PTHR23172:SF4 (auxilin) for this entry, the canonical, and human DNAJC6
   (O75061). Bai et al. place zAux with mammalian auxilins rather than zGAK
-  [PMID:20082716 "it is more similar to human and mouse auxilin proteins (Figure 2A)"].
+  [source: PMID:20082716 "it is more similar to human and mouse auxilin proteins (Figure 2A)"].
 - PAINT root PTN000571055 (Eukaryota): IBD clathrin binding, clathrin coat
   disassembly, vesicle, cytoplasm, intracellular membrane-bounded organelle.
   Vertebrate PTN002753975 (Euteleostomi): synaptic vesicle uncoating, postsynaptic
@@ -109,7 +104,7 @@ no existing bioinformatics files were touched; there were none).
 
 - GO:0004721 phosphoprotein phosphatase activity and GO:0016787 hydrolase activity
   (IEA UniRule): MARK_AS_OVER_ANNOTATED -> REMOVE. The bovine auxilin 1 PTEN-like
-  region has no detectable activity [PMID:20826345 "no activity can be detected"],
+  region has no detectable activity [source: PMID:20826345 "no activity can be detected"],
   attributed to the P loop; zebrafish (CSDGR at C218) and human (CLDGR) share the
   same departure from the PTEN CX5R P loop. Contradicted, not merely unproven.
 - GO:0030136 clathrin-coated vesicle: ACCEPT kept, but ARBA SUBCELLULAR LOCATION

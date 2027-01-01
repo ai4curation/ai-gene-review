@@ -40,10 +40,8 @@ prediction-evidence folder was opened or used.
 ### Biology summary, with isoform resolution (what is experimental in Drosophila)
 
 - Loqs-PB (Q9VJY9-1, r3d1-L) has three DRBMs. It binds Dcr-1 through DRBM3 and binds pre-miRNA
-  through DRBM2 [PMID:17666393 "Loqs-PB uses the second dsRNA-binding domain to bind pre-miRNA
-  and the third dsRNA-binding domain to interact with Dcr-1."]. It raises Dcr-1 affinity for
-  pre-miRNA and stimulates miRNA production in vitro [PMID:15985611 "recombinant R3D1-L enhances
-  miRNA production by Dicer-1 in vitro"]. It forms a 1:1 complex with Dcr-1 and shifts the
+  through DRBM2 [source: PMID:17666393 "Loqs-PB uses the second dsRNA-binding domain to bind pre-miRNA and the third dsRNA-binding domain to interact with Dcr-1."]. It raises Dcr-1 affinity for
+  pre-miRNA and stimulates miRNA production in vitro [source: PMID:15985611 "recombinant R3D1-L enhances miRNA production by Dicer-1 in vitro"]. It forms a 1:1 complex with Dcr-1 and shifts the
   Dcr-1 cleavage site of pre-miR-307a (PMID:23063653). Cryo-EM shows the Dcr-1 and Loqs-PB dsRBDs
   forming a belt that positions the scissile bonds (PMID:36182693). Loqs-PB is required for GSC
   maintenance and female fertility, and the knockout is rescued by PB but not PA (PMID:17320391,

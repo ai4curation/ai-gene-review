@@ -19,7 +19,7 @@ intramolecular rather than between subunits.
 
 The 2014 PTS review explains both the relay chemistry and the existence of
 regulatory PTS homologs without transport components
-[PMID:24847021, "These PTSs are therefore probably not involved in carbohydrate transport but carry out only regulatory functions."].
+[source: PMID:24847021 "These PTSs are therefore probably not involved in carbohydrate transport but carry out only regulatory functions."].
 This is essential comparative context: a PTS domain hit does not establish
 fructose uptake. Its account of archaeal PTS also supersedes the broad absence
 claim in the older 2005 comparative survey. The latter remains useful as a

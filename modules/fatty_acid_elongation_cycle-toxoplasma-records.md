@@ -100,4 +100,4 @@ Toxoplasma gondii strain RH ketoacyl-CoA reductase mRNA, partial cds
 
 The published product and the ME49 candidate have the same length. Comparing the translated RH protein [AEX26876.1](https://www.ncbi.nlm.nih.gov/protein/AEX26876.1) to the versioned S8F1P4 sequence above, 341 of 342 positions are identical in an ungapped comparison. Each pair of residues was compared at the same one-based position from the first residue through the last.
 
-The original study leaves catalytic activity open for TgKCR after yeast complementation [PMID:22179608 “We cannot make firm conclusions for TgELO-A and TgKCR that failed to complement.”].
+The original study leaves catalytic activity open for TgKCR after yeast complementation [source: PMID:22179608 "We cannot make firm conclusions for TgELO-A and TgKCR that failed to complement."].

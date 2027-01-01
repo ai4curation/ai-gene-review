@@ -11,29 +11,25 @@
 
 ## Core molecular function
 - Frizzled-family ligand driving canonical (beta-catenin/TCF) Wnt signaling.
-  [file:genes/human/WNT2B/WNT2B-uniprot.txt CC:FUNCTION "Ligand for members of the frizzled
-  family of seven transmembrane receptors. Functions in the canonical Wnt/beta-catenin
-  signaling pathway. Plays a redundant role in embryonic lung development."]
+  [source: file:human/WNT2B/WNT2B-uniprot.txt "Ligand for members of the frizzled family of seven transmembrane receptors. Functions in the canonical Wnt/beta-catenin signaling pathway. Plays a redundant role in embryonic lung development."] (CC:FUNCTION)
 - Direct canonical readout: ventral injection of synthetic WNT2B2 mRNA induced Xenopus axis
   duplication in 90% of embryos, acting through the beta-catenin-TCF pathway
-  [PMID:11741304 "ventral injection of synthetic WNT2B2 mRNA induced axis duplication in 90%
-  of embryos", "activation of the beta-catenin-TCF signaling pathway"]. This grounds the
+  [source: PMID:11741304 "ventral injection of synthetic WNT2B2 mRNA induced axis duplication in 90% of embryos"] [source: PMID:11741304 "activation of the beta-catenin-TCF signaling pathway"]. This grounds the
   GO:0060070 IDA row.
 - Interacts with FZD4 and FZD5 (by similarity to mouse O70283/chick Q98SN7); forms a soluble
   1:1 complex with afamin/AFM that keeps the lipidated ligand water-soluble and active
   [PMID:26902720]. Palmitoleoylation is required for Frizzled binding (UniProt PTM).
 
 ## Localization
-- Secreted, extracellular space / extracellular matrix [UniProt CC:SUBCELLULAR LOCATION
-  "Secreted, extracellular space, extracellular matrix"; EXP secretion PMID:26902720].
+- Secreted, extracellular space / extracellular matrix [source: file:human/WNT2B/WNT2B-uniprot.txt "Secreted, extracellular space, extracellular matrix"] (UniProt CC:SUBCELLULAR LOCATION) (EXP secretion PMID:26902720).
 - HDA proteomic detection in colon-cancer extracellular matrix [PMID:25037231] is consistent
   with the ECM keyword; a specific sub-compartment beyond extracellular region is not the core
   signaling site.
 
 ## Physiological roles (context, non-core)
 - Embryonic lung development: Wnt2/Wnt2b + beta-catenin are necessary and sufficient for lung
-  endoderm specification in mouse [Goss et al. 2009, PMID:19853565 (PMC2763331), not cached;
-  UniProt notes a "redundant role in embryonic lung development" by similarity to mouse].
+  endoderm specification in mouse (Goss et al. 2009, PMID:19853565, PMC2763331, not cached). UniProt gives this role by similarity to mouse
+  [source: file:human/WNT2B/WNT2B-uniprot.txt "redundant role in embryonic lung development"].
 - Intestinal stem-cell/epithelial maintenance: homozygous loss-of-function WNT2B causes
   autosomal-recessive neonatal chronic diarrhea (DIAR9, MIM:618168) with abnormal crypt/villus
   architecture and reduced OLFM4+ intestinal stem cells; patient enteroids cannot be expanded

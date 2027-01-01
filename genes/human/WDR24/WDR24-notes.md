@@ -15,8 +15,7 @@ Sources read:
   exist at HEAD to align with.
 
 Key findings:
-- Core: GATOR2 subunit needed for amino acids to activate mTORC1 [PMID:23723238 "inhibition of GATOR2 subunits
-  (Mios, WDR24, WDR59, Seh1L, and Sec13) suppresses mTORC1 signaling"]; two WDR24 copies in the GATOR2 scaffold
+- Core: GATOR2 subunit needed for amino acids to activate mTORC1 [source: PMID:23723238 "inhibition of GATOR2 subunits (Mios, WDR24, WDR59, Seh1L, and Sec13) suppresses mTORC1 signaling"]; two WDR24 copies in the GATOR2 scaffold
   [PMID:35831510].
 - E3 ligase activity disputed: PMID:36528027 reports WDR24 RING/UBE2D3 K6-ubiquitination of NPRL2 (and calls purified
   activity weak); PMID:35831510 "strongly argue against GATOR2-catalyzed ubiquitin transfer playing a role in mTORC1

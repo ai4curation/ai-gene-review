@@ -13,14 +13,11 @@ PubMed MCP. Read with the cognate sigma review (PA0472 / foxI) for consistency.
   produces its receptor independent of the inducing siderophore, and the foxA promoter is
   constitutively active (higher under iron restriction). The authors: "consistent with a role
   for ... an anti-sigma factor"; FoxR and FiuR "are not required for maximal activities of FoxI
-  and FiuI". [PMID:16484199 "The involvement of this putative regulatory locus in the specific
-  induction of the ferrioxamine B and ferrichrome receptors has been demonstrated"].
-- PMID:35138377 (review, full text): [PMID:35138377 "The regulatory proteins FoxR and FiuR act as
-  anti-sigma factors in that they inhibit the sigma factors FoxI and FiuI"]; the cytoplasmic
+  and FiuI". [source: PMID:16484199 "The involvement of this putative regulatory locus in the specific induction of the ferrioxamine B and ferrichrome receptors has been demonstrated"].
+- PMID:35138377 (review, full text): [source: PMID:35138377 "The regulatory proteins FoxR and FiuR act as anti-sigma factors in that they inhibit the sigma factors FoxI and FiuI"]; the cytoplasmic
   N-terminal fragments have pro-sigma activity.
 - PMID:39138320: the receptor (foxA) imports hydroxamate iron-siderophores.
-- PMID:25809487 (abstract): [PMID:25809487 "In the absence of ferrioxamine, the activity of
-  σ(FoxI) is inhibited by the transmembrane anti-sigma factor FoxR."]; FoxR self-cleaves
+- PMID:25809487 (abstract): [source: PMID:25809487 "In the absence of ferrioxamine, the activity of σ(FoxI) is inhibited by the transmembrane anti-sigma factor FoxR."]; FoxR self-cleaves
   between Gly191 and Thr192 by an N-O acyl rearrangement.
 - UniProt Q9I115: FecR_N, FecR, PIRSF018266, one Phobius TM helix (88-105).
 

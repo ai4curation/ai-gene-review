@@ -904,7 +904,7 @@ PTN002433936 (PTHR33442, 9 reference leaves in 7 organisms; 35 GOA rows in with/
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/ligD/ligD-ai-review.yaml`
 
-Please check the GO:0006269 replication-process assignment at the LigD IBD PTN001627042 against the full PMID:16023671 experiment. The accessible abstract establishes primase chemistry in an NHEJ context, while this GO process is part_of DNA-templated DNA replication. Seed, node and inherited target process assignments remain unresolved without that context. This is a PROBABLE scoping concern, not a removal request or a claim that the seed lacks primase activity.
+Please check the GO:0006269 replication-process assignment at the LigD IBD PTN001627042. The node is the PTHR42705 root, its only seed is M. tuberculosis LigD (P9WNV3), and its descendants are NHEJ LigD and ATP-dependent DNA ligases with no replicative primase, so relocating the IBD would not help. The accessible PMID:16023671 abstract establishes primase chemistry in an NHEJ context, already covered by the GO:0003887 IBD at the same node and by GO:0006303. PROBABLE rather than CONFIRMED because the seed paper's full text was not read; this does not question the seed's primase activity.
 
 ## 68. WRONG_TERM (CONFIRMED, NOT_REPORTED)
 

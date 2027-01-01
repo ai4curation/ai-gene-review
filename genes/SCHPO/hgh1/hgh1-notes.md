@@ -19,8 +19,7 @@ PomBase product: "eEF2 folding chaperone Hgh1". Characterisation status: **"biol
 ## What is KNOWN about the HGH1 family (chiefly from S. cerevisiae Hgh1)
 
 Primary experimental characterization is in **budding yeast** Hgh1 (P48362):
-[PMID:30876804 "Chaperone Function of Hgh1 in the Biogenesis of Eukaryotic Elongation Factor 2",
-Mönkemeyer/Klaips/Balchin/Körner/Hartl/Bracher, Mol Cell 2019].
+"Chaperone Function of Hgh1 in the Biogenesis of Eukaryotic Elongation Factor 2" (PMID:30876804) (Mönkemeyer/Klaips/Balchin/Körner/Hartl/Bracher, Mol Cell 2019).
 Abstract-only cache; key verbatim facts:
 - "the highly conserved protein Hgh1 (FAM203 in humans) is a chaperone that cooperates with TRiC in
   eEF2 folding."

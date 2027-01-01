@@ -8,13 +8,10 @@ prepilin peptidase gene, a symbol collision, not used). The PubMed search API wa
 returning errors that day.
 
 1. Mougous et al. 2007 [PMID:17558395], abstract only (no PMC copy). PpkA is required for
-   H1-T6SS assembly and Hcp1 secretion [PMID:17558395 "We show that a serine-threonine
-   kinase, PpkA, is required for assembly of the H-T6SS and for secretion of Hcp1."];
-   PppA antagonises it [PMID:17558395 "PpkA activity is antagonized by PppA, a Ser-Thr
-   phosphatase."]; both act on Fha1.
+   H1-T6SS assembly and Hcp1 secretion [source: PMID:17558395 "We show that a serine-threonine kinase, PpkA, is required for assembly of the H-T6SS and for secretion of Hcp1."];
+   PppA antagonises it [source: PMID:17558395 "PpkA activity is antagonized by PppA, a Ser-Thr phosphatase."]; both act on Fha1.
 2. Wu et al. 2019 [PMID:31208722], abstract only. 2.10 A crystal structure (PDB 6JKV):
-   PPM core, flexible flap, two Mn ions [PMID:31208722 "PppA harbors a catalytic pocket
-   containing two manganese ions"].
+   PPM core, flexible flap, two Mn ions [source: PMID:31208722 "PppA harbors a catalytic pocket containing two manganese ions"].
 3. UniProt Q9I757: PPM-type phosphatase domain 8-241 (PROSITE PS51746), PANTHER PTHR13832
    (PP2C), Mn-binding residues from PDB 6JKV.
 

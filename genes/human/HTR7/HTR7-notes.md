@@ -11,8 +11,7 @@ Sources read:
   not cached (reactome.org blocked), title left as TODO.
 
 Key findings:
-- Core: Gs-coupled serotonin receptor [PMID:8226867 "5-HT produced a dose-dependent (EC50 = 992 nM) stimulation
-  (approximately 20-fold) of cAMP accumulation in transiently transfected cells"]; at the cell surface independent
+- Core: Gs-coupled serotonin receptor [source: PMID:8226867 "5-HT produced a dose-dependent (EC50 = 992 nM) stimulation (approximately 20-fold) of cAMP accumulation in transiently transfected cells"]; at the cell surface independent
   of N-glycans [PMID:22448645].
 - Proposed vascular relaxant receptor [PMID:8226867]; circadian phase advances in SCN pharmacologically matched
   to 5-HT7 [PMID:8398139] (kept non-core).

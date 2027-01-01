@@ -52,10 +52,8 @@ reviewed as annotations here.
   publication type **Review**). The source of all three PINC TAS rows. It reports
   degenerate-PCR cloning of seven novel receptors and their chromosomal mapping, with no
   ligand or functional assay of any kind:
-  [PMID:8558062 "Using degenerate oligonucleotides and polymerase chain reaction, we"],
-  [PMID:8558062 "that receptors
-  with the highest sequence similarity are closely linked on human chromosomes. This
-  close genetic association suggests a functional relationship as well."]. The receptor
+  [source: PMID:8558062 "Using degenerate oligonucleotides and polymerase chain reaction, we"],
+  [source: PMID:8558062 "that receptors with the highest sequence similarity are closely linked on human chromosomes. This close genetic association suggests a functional relationship as well."]. The receptor
   it describes as "R12" is GPR17 (UniProt cites this paper as reference 1 for the
   genomic sequence of isoform 2). It is the only basis GOA has for
   `GO:0004950` chemokine receptor activity, and the ultimate basis for the inferred
@@ -66,19 +64,15 @@ reviewed as annotations here.
   primarily expressed in the brain is localized on human chromosomal band 2q21" — is
   itself the contemporaneous verdict on the 1996 chemokine-receptor assignment.
 - **PMID:16990797** (Ciana et al. 2006, EMBO J; abstract only). The deorphanization
-  claim: [PMID:16990797 "GPR17, a Gi-coupled orphan receptor at intermediate
-  phylogenetic position between P2Y"] ... "is specifically activated by both families of
+  claim: [source: PMID:16990797 "GPR17, a Gi-coupled orphan receptor at intermediate phylogenetic position between P2Y"] ... "is specifically activated by both families of
   endogenous ligands". EC50 nanomolar for CysLTs, micromolar for uracil nucleotides, by
   [35S]GTPgammaS binding; antisense/antagonist protection in a rat focal ischaemia model.
   This single paper is the `ECO:0000269` evidence behind UniProt's protein name and
   FUNCTION block.
 - **PMID:20148890** (Benned-Jensen & Rosenkilde 2010, Br J Pharmacol; full text). The
   first isoform-resolved pharmacology of the **human** receptor. Both isoforms are
-  constitutively active through Gαi: [PMID:20148890 "both human isoforms of GPR17
-  inhibited a forskolin-induced CREB activity with approximately 75%"],
-  [PMID:20148890 "the presence of this toxin completely reduced the level of
-  [35S]-GTPγS binding to hGPR17-L and -S membranes to the level observed in pcDNA3
-  control membranes"]. Uracil nucleotides activated the short isoform at micromolar
+  constitutively active through Gαi: [source: PMID:20148890 "both human isoforms of GPR17 inhibited a forskolin-induced CREB activity with approximately 75%"],
+  [source: PMID:20148890 "the presence of this toxin completely reduced the level of [35S]-GTPγS binding to hGPR17-L and -S membranes to the level observed in pcDNA3 control membranes"]. Uracil nucleotides activated the short isoform at micromolar
   potency and the long isoform 50- to 170-fold more weakly; the cysteinyl leukotrienes
   neither activated nor bound either isoform. Partial support for the nucleotide claim,
   clear refutation of the leukotriene claim.
@@ -86,97 +80,71 @@ reviewed as annotations here.
   short **human** isoform (sequence identical to NP_001154888.1) HA-tagged and expressed
   in five cell lines: no cAMP, inositol-phosphate, calcium or internalization response
   to UDP, UDP-glucose, UDP-galactose or LTC4, with surface expression verified each time
-  [PMID:23908386 "In all cases, expression of GPR17 at the cell surface was verified by
-  an intact cell RIA"]. The same paper independently reproduces the CysLT1R result:
-  [PMID:23908386 "LTC promoted a 3- to 4-fold increase in inositol phosphate
-  accumulation in CysLTR1-expressing cells, but agonist-stimulated response in cells
-  coexpressing CysLTR1 with GPR17 was reduced by ∼85%."] — with the caveat, which
+  [source: PMID:23908386 "In all cases, expression of GPR17 at the cell surface was verified by an intact cell RIA"]. The same paper independently reproduces the CysLT1R result:
+  [source: PMID:23908386 "LTC promoted a 3- to 4-fold increase in inositol phosphate accumulation in CysLTR1-expressing cells, but agonist-stimulated response in cells coexpressing CysLTR1 with GPR17 was reduced by ∼85%."] — with the caveat, which
   Maekawa did not see, that CysLTR1 surface expression also fell by about half.
 - **PMID:28254957** (Simon et al. 2017, Mol Pharmacol; abstract only; carries a published
   erratum). The most comprehensive negative study: eight assay platforms, three species,
   primary cells included, with co-application and partner-receptor reconstitution tried,
   and no activation by uracil nucleotides or cysteinyl leukotrienes
-  [PMID:28254957 "Herein we report that uracil nucleotides and cysteinyl leukotrienes do
-  not activate human, mouse, or rat GPR17 in various cellular backgrounds, including
-  primary cells"]. It also finds that cangrelor and ticagrelor do not antagonize GPR17,
+  [source: PMID:28254957 "Herein we report that uracil nucleotides and cysteinyl leukotrienes do not activate human, mouse, or rat GPR17 in various cellular backgrounds, including primary cells"]. It also finds that cangrelor and ticagrelor do not antagonize GPR17,
   which undercuts every conclusion resting on cangrelor as a blocking tool, while
   explicitly leaving the myelination role standing
-  [PMID:28254957 "Whereas regulation of central nervous system myelination by GPR17 is
-  well established, verification of activity of its putative endogenous ligands has
-  proven elusive so far."].
+  [source: PMID:28254957 "Whereas regulation of central nervous system myelination by GPR17 is well established, verification of activity of its putative endogenous ligands has proven elusive so far."].
 - **PMID:36214386** (Harrington et al. 2023, Br J Pharmacol; abstract only). Screened 77
   oxysterols; five activate GPR17, including 24(S)-hydroxycholesterol, confirmed in rat
   primary oligodendrocytes, with a brain HPLC fraction containing 24S-HC active in vitro.
-  Opens by stating [PMID:36214386 "Despite multiple claims that the biological ligand has
-  been identified, it remains an orphan receptor."]. A candidate, not a settled ligand.
+  Opens by stating [source: PMID:36214386 "Despite multiple claims that the biological ligand has been identified, it remains an orphan receptor."]. A candidate, not a settled ligand.
 - **PMID:26971834** (Parravicini et al. 2016, Cell Signal; abstract only). The one report
-  of activation by a chemokine: [PMID:26971834 "we demonstrate that GPR17
-  can be activated by SDF-1, a ligand of chemokine receptors CXCR4 and CXCR7"]. From the
+  of activation by a chemokine: [source: PMID:26971834 "we demonstrate that GPR17 can be activated by SDF-1, a ligand of chemokine receptors CXCR4 and CXCR7"]. From the
   laboratory whose nucleotide/CysLT claims did not replicate, using cangrelor as the
   blocking tool, and not independently reproduced. It postdates the 1996 TAS row by
   twenty years and cannot retrospectively support it.
 - **PMID:36105372** (Ye et al. 2022, MedComm; full text). 3.02 Å cryo-EM structure of the
   **human** GPR17–Gi complex in the ligand-free state
-  [PMID:36105372 "We first solved cryo‐EM structure of human GPR17‐Gi complex in the
-  ligand‐free state."], with ECL2 inserted into the orthosteric pocket as a tethered
+  [source: PMID:36105372 "We first solved cryo‐EM structure of human GPR17‐Gi complex in the ligand‐free state."], with ECL2 inserted into the orthosteric pocket as a tethered
   self-agonist; ECL2 point mutants and linker replacements lose constitutive Gi signalling
   without losing surface expression
-  [PMID:36105372 "mutations of C209, Y213, and R214 of ECL2 greatly reduced the
-  constitutive Gi‐mediated cAMP signaling"]. The pocket is lined with hydrophilic
+  [source: PMID:36105372 "mutations of C209, Y213, and R214 of ECL2 greatly reduced the constitutive Gi‐mediated cAMP signaling"]. The pocket is lined with hydrophilic
   residues, which the authors read as pointing to a hydrophilic endogenous ligand — the
   opposite prediction from the oxysterol hypothesis.
 - **PMID:24150254** (Hennen et al. 2013, Sci Signal; full text). The surrogate agonist
   MDL29,951 at recombinant **human** GPR17 (HEK293, CHO and 1321N1 lines) engages Gi, Gs
   and Gq and recruits β-arrestin2; pertussis toxin isolates the Gi arm
-  [PMID:24150254 "pretreatment of cells with the Gαi inhibitor pertussis toxin (PTX)
-  abolished MDL29,951-mediated attenuation of cAMP formation"]. In mouse primary
+  [source: PMID:24150254 "pretreatment of cells with the Gαi inhibitor pertussis toxin (PTX) abolished MDL29,951-mediated attenuation of cAMP formation"]. In mouse primary
   oligodendrocytes it settles the direction of the myelination effect
-  [PMID:24150254 "these data provide evidence that both the presence and activation of
-  GPR17 inhibit the oligodendrocyte maturation program"], with GPR17-null cells as the
+  [source: PMID:24150254 "these data provide evidence that both the presence and activation of GPR17 inhibit the oligodendrocyte maturation program"], with GPR17-null cells as the
   specificity control.
 - **PMID:19838178** (Chen et al. 2009, Nat Neurosci; full text). The mouse genetics.
   Transgenic sustained expression in oligodendrocytes causes a dysmyelinating phenotype
-  [PMID:19838178 "In GPR17 transgenic animals, we observed a significant reduction of Mbp
-  and Plp1 expression in the cerebral white matter region at P14"], while the null is the
-  mirror image [PMID:19838178 "Thus, in vitro and in vivo observations suggest that the
-  loss of GPR17 function accelerates oligodendrocyte precursor differentiation and
-  myelination."]. OPC formation and proliferation are unaffected in both, so the
+  [source: PMID:19838178 "In GPR17 transgenic animals, we observed a significant reduction of Mbp and Plp1 expression in the cerebral white matter region at P14"], while the null is the
+  mirror image [source: PMID:19838178 "Thus, in vitro and in vivo observations suggest that the loss of GPR17 function accelerates oligodendrocyte precursor differentiation and myelination."]. OPC formation and proliferation are unaffected in both, so the
   phenotype is a maturation block, not a precursor defect.
 - **PMID:19561298** (Maekawa et al. 2009, PNAS; abstract only). GPR17 as a constitutive
   negative regulator of CysLT1R: co-transfection abolishes the LTD4 calcium response and
   [3H]LTD4 binding without reducing CysLT1R surface expression; the two receptors
-  co-immunoprecipitate and [PMID:19561298 "colocalize on the cell surface of human
-  peripheral blood monocytes"]; knockdown in **mouse** bone-marrow macrophages raises both
+  co-immunoprecipitate and [source: PMID:19561298 "colocalize on the cell surface of human peripheral blood monocytes"]; knockdown in **mouse** bone-marrow macrophages raises both
   CysLT1R surface protein and the LTD4 calcium flux; GPR17-deficient **mice** show
   increased vascular permeability that a CysLT1R antagonist blocks. Conclusion:
-  [PMID:19561298 "our findings suggest that GPR17 is a ligand-independent, constitutive
-  negative regulator for the CysLT(1)R that suppresses CysLT(1)R-mediated function at the
-  cell membrane."] The species of the receptor used in the co-transfection experiments is
+  [source: PMID:19561298 "our findings suggest that GPR17 is a ligand-independent, constitutive negative regulator for the CysLT(1)R that suppresses CysLT(1)R-mediated function at the cell membrane."] The species of the receptor used in the co-transfection experiments is
   not stated in the abstract; PMID:23908386 reports that Maekawa used human or mouse GPR17.
 - **PMID:34144038** (Conley et al. 2021, J Biol Chem; full text). Nine human GPR17
   missense variants from metabolic-disease cohorts, all on the long isoform numbering.
   Direct evidence on the human protein for both the location
-  [PMID:34144038 "receptor localized on plasma membrane was detected in nonpermeabilized
-  cells"] and the Gi arm [PMID:34144038 "MDL29,951-mediated hGPR17L signaling inhibited
-  forskolin-stimulated cAMP production in a concentration-dependent manner with a pIC50
-  value of 8.52"].
+  [source: PMID:34144038 "receptor localized on plasma membrane was detected in nonpermeabilized cells"] and the Gi arm [source: PMID:34144038 "MDL29,951-mediated hGPR17L signaling inhibited forskolin-stimulated cAMP production in a concentration-dependent manner with a pIC50 value of 8.52"].
 - **PMID:21209081** (Fumagalli et al. 2011, J Biol Chem; abstract only). The dissenting
   direction. In purified rodent OPCs, GPR17 activation inhibits cAMP, and
-  [PMID:21209081 "uracil nucleotides promoted and GPR17 inhibition, by either antagonists
-  or siRNAs, impaired the normal program of OPC differentiation."] — i.e. GPR17 reads as
+  [source: PMID:21209081 "uracil nucleotides promoted and GPR17 inhibition, by either antagonists or siRNAs, impaired the normal program of OPC differentiation."] — i.e. GPR17 reads as
   pro-differentiation in this system. Also establishes the expression window:
   "GPR17 presence was restricted to very early differentiation stages and completely
   segregated from that of mature myelin."
 - **PMID:21956849** (Boda et al. 2011, Glia; abstract only). The in vivo expression
   sequence in rat and mouse cortex, including
-  [PMID:21956849 "As soon as cells exit mitosis, a fraction of
-  NG2-expressing cells displays accumulation of GPR17 protein in the Golgi apparatus."]
+  [source: PMID:21956849 "As soon as cells exit mitosis, a fraction of NG2-expressing cells displays accumulation of GPR17 protein in the Golgi apparatus."]
   — the basis of Affinage's Golgi grounding, and biosynthetic transit rather than a
   demonstrated steady-state residence.
 - **PMID:40544085** (Lewash, Kostenis & Müller 2025, Trends Pharmacol Sci; abstract only).
-  The current field summary: [PMID:40544085 "The orphan G protein-coupled receptor (GPCR)
-  GPR17, whose physiological agonist remains unknown, has emerged as a promising drug
-  target for multiple sclerosis (MS)."] Two of the three authors are from the laboratory
+  The current field summary: [source: PMID:40544085 "The orphan G protein-coupled receptor (GPCR) GPR17, whose physiological agonist remains unknown, has emerged as a promising drug target for multiple sclerosis (MS)."] Two of the three authors are from the laboratory
   that produced the negative pharmacology, so it is not a neutral referee; but a 2026
   medicinal-chemistry literature that still calls the receptor orphan says the same.
 

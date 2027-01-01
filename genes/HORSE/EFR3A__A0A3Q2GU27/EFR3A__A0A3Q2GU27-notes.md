@@ -22,10 +22,10 @@ that paper is.
 
 **Bioinformatics** (EFR3A__A0A3Q2GU27-bioinformatics/compare_to_human.py, RESULTS.md): 98.54%
 identity to human over all 821 residues; Cys6-Cys9 palmitoylation cluster identical
-[PMID:23229899 "palmitoylation-deficient mutants (C6S/C7S/C8S/C9S for EFR3A and C5S/C7S/C8S for EFR3B) were localized in the cytosol"];
-basic patch K50/R53/R61/R68/R70 identical [PMID:24360784 "A conserved basic patch in Efr3, which binds acidic phospholipids, anchors the complex to the plasma membrane."];
+[source: PMID:23229899 "palmitoylation-deficient mutants (C6S/C7S/C8S/C9S for EFR3A and C5S/C7S/C8S for EFR3B) were localized in the cytosol"];
+basic patch K50/R53/R61/R68/R70 identical [source: PMID:24360784 "A conserved basic patch in Efr3, which binds acidic phospholipids, anchors the complex to the plasma membrane."];
 C-terminal TTC7B/FAM126A-binding region 724-787 63/64 identical (I786V)
-[PMID:39705356 "The EFR3A C terminus undergoes a disorder-order transition upon binding to the PI4KA complex, with an unexpected direct interaction with both TTC7B and FAM126A."].
+[source: PMID:39705356 "The EFR3A C terminus undergoes a disorder-order transition upon binding to the PI4KA complex, with an unexpected direct interaction with both TTC7B and FAM126A."].
 
 **Decisions.** Accept all three GOA rows (inferred, not observed, in horse). Add NEW ISS
 GO:0043495 protein-membrane adaptor activity, the activity behind the two IBA rows, as in the

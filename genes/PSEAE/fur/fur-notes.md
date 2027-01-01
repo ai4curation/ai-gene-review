@@ -4,23 +4,16 @@
 
 - UniProt Q03456 (Swiss-Prot, PE 1), ferric uptake regulator, homodimer [UniProt CC SUBUNIT, PubMed
   12581348]. Fur family. Essential in P. aeruginosa, so studies use point mutants selected by manganese
-  resistance [PMID:8885270 "Because the ferric uptake regulator (fur) appears to be an essential gene in
-  Pseudomonas aeruginosa, resistance to manganese was used as an enrichment"].
-- Crystal structure with Zn2+; distinct zinc and iron sites [PMID:12581348 "Here, we present the first
-  crystal structure of Fur from P. aeruginosa in complex with Zn2+ determined at a resolution of 1.8 A."].
+  resistance [source: PMID:8885270 "Because the ferric uptake regulator (fur) appears to be an essential gene in Pseudomonas aeruginosa, resistance to manganese was used as an enrichment"].
+- Crystal structure with Zn2+; distinct zinc and iron sites [source: PMID:12581348 "Here, we present the first crystal structure of Fur from P. aeruginosa in complex with Zn2+ determined at a resolution of 1.8 A."].
 
 ## Function
 
 - Fe(II)-dependent repressor: purified Fur binds Fur boxes and the pvdS and pchR promoters (activators of
-  pyoverdine and pyochelin synthesis), not toxA [PMID:8522528 "are specifically recognized by Fur-Fe(II)
-  are presented, suggesting that PA-Fur represses expression of pchR and pvdS during growth in an
-  iron-replete environment"].
-- At least 24 direct targets found by SELEX-like selection [PMID:8633080 "The expression of at least 24
-  distinct genes of Pseudomonas aeruginosa PAO1 is under direct control of the "ferric uptake regulator"
-  (Fur)."]; haem uptake loci phu and has [PMID:10658665]; fagA-fumC-orfX-sodA operon [PMID:9045799];
-  PrrF1/2 sRNAs, each preceded by a Fur box [PMID:15210934 "a functional Fur box precedes each"].
-- fur point mutants overproduce siderophores; mutant Fur binds pvdS more weakly [PMID:8885270 "The A2 and
-  A4 mutants expressed higher levels of siderophores in iron-deficient media and in iron-replete media."].
+  pyoverdine and pyochelin synthesis), not toxA [source: PMID:8522528 "are specifically recognized by Fur-Fe(II) are presented, suggesting that PA-Fur represses expression of pchR and pvdS during growth in an iron-replete environment"].
+- At least 24 direct targets found by SELEX-like selection [source: PMID:8633080 "The expression of at least 24 distinct genes of Pseudomonas aeruginosa PAO1 is under direct control of the ferric uptake regulator (Fur)."]; haem uptake loci phu and has [PMID:10658665]; fagA-fumC-orfX-sodA operon [PMID:9045799];
+  PrrF1/2 sRNAs, each preceded by a Fur box [source: PMID:15210934 "a functional Fur box precedes each"].
+- fur point mutants overproduce siderophores; mutant Fur binds pvdS more weakly [source: PMID:8885270 "The A2 and A4 mutants expressed higher levels of siderophores in iron-deficient media and in iron-replete media."].
 - fur mutants have more Mn-SOD and less catalase; Fur binds the sodA operon iron boxes [PMID:8763923].
 
 ## Annotation decisions (29 rows)

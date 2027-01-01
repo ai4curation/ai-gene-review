@@ -33,17 +33,17 @@ VanH is the dehydrogenase that supplies the D-hydroxy acid the resistance ligase
 needs. The normal cytoplasm has no useful pool of D-lactate, so the operon
 carries its own D-specific reductase.
 
-[PMID:1931965 "We report purification of VanH to homogeneity, characterization as a D-specific alpha-keto acid dehydrogenase, and comparison with D-lactate dehydrogenases from Leuconostoc mesenteroides and Lactobacillus leichmanii."]
-[PMID:8852545 "Tn1546 encodes the VanH dehydrogenase which reduces pyruvate to D-lactate (D-Lac) and the VanA ligase which catalyses synthesis of the depsipeptide D-alanyl-D-lactate (D-Ala-D-Lac)."]
+[source: PMID:1931965 "We report purification of VanH to homogeneity, characterization as a D-specific alpha-keto acid dehydrogenase, and comparison with D-lactate dehydrogenases from Leuconostoc mesenteroides and Lactobacillus leichmanii."]
+[source: PMID:8852545 "Tn1546 encodes the VanH dehydrogenase which reduces pyruvate to D-lactate (D-Lac) and the VanA ligase which catalyses synthesis of the depsipeptide D-alanyl-D-lactate (D-Ala-D-Lac)."]
 
 That VanH's product is what VanA uses in vivo is shown by the complementation
 experiment in the other direction:
-[PMID:1503450 "D-Lactate added to the culture medium restored the vancomycin resistance of a strain that does not produce the VanH dehydrogenase and therefore appears to be a substrate of VanA in vivo."]
+[source: PMID:1503450 "D-Lactate added to the culture medium restored the vancomycin resistance of a strain that does not produce the VanH dehydrogenase and therefore appears to be a substrate of VanA in vivo."]
 
 The second paper is a protein-engineering and crystallisation study of a
 thioredoxin-VanH fusion whose kinetics match the native enzyme:
-[PMID:9605319 "Michaelis constants for NADPH, NADH, and pyruvate, of approximately 3.5 microM, 19.0 microM, and 1.5 mM, respectively, were comparable to those reported for the native VanH"]
-[PMID:9605319 "Like native VanH, maximum activity of the fusion protein requires the presence of an anion (phosphate or acetate), however, in addition, a strongly reducing environment is needed for optimal efficacy."]
+[source: PMID:9605319 "Michaelis constants for NADPH, NADH, and pyruvate, of approximately 3.5 microM, 19.0 microM, and 1.5 mM, respectively, were comparable to those reported for the native VanH"]
+[source: PMID:9605319 "Like native VanH, maximum activity of the fusion protein requires the presence of an anion (phosphate or acetate), however, in addition, a strongly reducing environment is needed for optimal efficacy."]
 
 ## Why several molecular-function terms are all correct here
 
@@ -82,7 +82,7 @@ the core function is described as a reduction.
 Nothing in GOA connects vanH to antibiotic resistance, although the gene is
 cotranscribed with vanA and vanX under VanS-VanR control and all three are
 required
-[PMID:1556077 "The distal part of the van cluster encodes VanH, VanA, and a third enzyme, VanX, all of which are necessary for resistance."].
+[source: PMID:1556077 "The distal part of the van cluster encodes VanH, VanA, and a third enzyme, VanX, all of which are necessary for resistance."].
 `GO:0046677 response to antibiotic` is proposed as a `NEW` row: it is the most
 specific available term, since GO has no glycopeptide-specific child, and
 functionally equivalent resistance enzymes already carry it in this repository.

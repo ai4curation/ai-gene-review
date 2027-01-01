@@ -12,7 +12,7 @@ Reactome entries, and OLS term lookups.
 - UQCRB is a small, **non-catalytic structural subunit** of mitochondrial respiratory **Complex III** (cytochrome
   b-c1 complex / ubiquinol-cytochrome c oxidoreductase; CIII). The redox catalysis is carried by cytochrome b, the
   Rieske Fe-S protein (UQCRFS1) and cytochrome c1; UQCRB is one of the six low-molecular-weight subunits
-  [UniProt SUBUNIT: "6 low-molecular weight protein subunits UQCRH/QCR6, UQCRB/QCR7, ..."].
+  [source: file:human/UQCRB/UQCRB-uniprot.txt "6 low-molecular weight protein subunits UQCRH/QCR6, UQCRB/QCR7, ..."] (UniProt SUBUNIT).
 - Complex III is an obligate dimer embedded in the mitochondrial inner membrane; it is a peripheral inner-membrane
   protein on the matrix side [UniProt SUBCELLULAR LOCATION]. It forms supercomplexes/megacomplexes with CI and CIV
   [PMID:28844695].

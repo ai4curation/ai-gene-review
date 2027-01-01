@@ -9,10 +9,7 @@ were read as abstracts only.
 ## Identity and family
 
 - rho-1 (Y51H4A.3; WBGene00004357; GeneID 178458) encodes the single C. elegans RhoA
-  ortholog, a 192-residue Rho-family small GTPase [PMID:7798239 "The CeRhoA cDNA isolated
-  in this study encodes a sequence of 192 amino acids residues with 87.6% identity to human
-  RhoA"; "Genomic Southern analysis indicates the presence of a single Rho gene in C.
-  elegans"].
+  ortholog, a 192-residue Rho-family small GTPase [source: PMID:7798239 "The CeRhoA cDNA isolated in this study encodes a sequence of 192 amino acids residues with 87.6% identity to human RhoA"] [source: PMID:7798239 "Genomic Southern analysis indicates the presence of a single Rho gene in C. elegans"].
 - UniProt: "Belongs to the small GTPase superfamily. Rho family." InterPro IPR003578
   (Small_GTPase_Rho), PANTHER PTHR24072, PROSITE PS51420 (RHO). C-terminal CAAX box with
   predicted S-geranylgeranyl Cys189 and removed propeptide 190-192 (by similarity to human

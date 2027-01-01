@@ -8,14 +8,10 @@
   text), multiscale modelling of UbiJ-UbiK2 (PMID:36142227, abstract).
 
 ## Findings
-- yqiC renamed ubiK; required for efficient UQ biosynthesis [PMID:28559279 "we report on the identification
-  of a bacterial gene, yqiC, which is required for efficient UQ biosynthesis, and which we have renamed ubiK"].
-- ubiK mutants accumulate octaprenylphenol and are dispensable anaerobically [PMID:28559279 "both ubiK and
-  ubiJ mutants accumulated octaprenylphenol, an early intermediate of the UQ biosynthetic pathway"].
-- Component of the soluble Ubi metabolon [PMID:30686758 "seven Ubi proteins form the Ubi complex, a stable
-  metabolon that catalyzes the last six reactions of the UQ biosynthetic pathway in Escherichia coli"].
-- Modelling places UbiJ-UbiK2 at the membrane [PMID:36142227 "Our data show that UbiJ-UbiK2 interacts
-  closely with the membrane"].
+- yqiC renamed ubiK; required for efficient UQ biosynthesis [source: PMID:28559279 "we report on the identification of a bacterial gene, yqiC, which is required for efficient UQ biosynthesis, and which we have renamed ubiK"].
+- ubiK mutants accumulate octaprenylphenol and are dispensable anaerobically [source: PMID:28559279 "both ubiK and ubiJ mutants accumulated octaprenylphenol, an early intermediate of the UQ biosynthetic pathway"].
+- Component of the soluble Ubi metabolon [source: PMID:30686758 "seven Ubi proteins form the Ubi complex, a stable metabolon that catalyzes the last six reactions of the UQ biosynthetic pathway in Escherichia coli"].
+- Modelling places UbiJ-UbiK2 at the membrane [source: PMID:36142227 "Our data show that UbiJ-UbiK2 interacts closely with the membrane"].
 
 ## Decisions
 - Bare protein binding IPI rows removed per policy; the UbiJ/metabolon association is represented by

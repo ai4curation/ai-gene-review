@@ -5,9 +5,7 @@
 No deep-research provider was available. Source: cached abstract of PMID:10464226 (PMC full text not
 retrieved).
 
-- [PMID:10464226 "In an in vitro system, purified ACP functioned as acyl acceptor and H(6)-FabD exhibited
-  malonyl-CoA:ACP transacylase activity"]; ts allele [PMID:10464226 "A chromosomal temperature-sensitive
-  fabD mutant was obtained by site-directed mutagenesis that resulted in a W258Q change"].
+- [source: PMID:10464226 "In an in vitro system, purified ACP functioned as acyl acceptor and H(6)-FabD exhibited malonyl-CoA:ACP transacylase activity"]; ts allele [source: PMID:10464226 "A chromosomal temperature-sensitive fabD mutant was obtained by site-directed mutagenesis that resulted in a W258Q change"].
 
 ## PseudoCAP IBA-seed assessment
 

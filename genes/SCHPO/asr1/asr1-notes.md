@@ -12,9 +12,9 @@ The XML evidence keys, model scores, string-match hydration metadata and alignme
 
 LSP: Metal ion binding is a credible consequence of the target zinc-finger architecture. The reviewed sequence record identifies a PHD finger at residues 122-170 through PROSITE-ProRule PRU00146 and an atypical RING region; the actual PHD sequence retains its cysteine/histidine-rich ligand pattern. This is sequence/domain-based inference, not a target zinc-binding experiment or corroboration by ARBA prose. Zinc and zinc-finger annotations already provide the more specific metal identity, and the XML itself records hydration from GO:0008270. The broad metal-ion prediction therefore recovers a known, less precise property rather than a novel function.
 
-[file:SCHPO/asr1/asr1-uniprot.txt "FT   ZN_FING         122..170 FT                   /note="PHD-type" FT                   /evidence="ECO:0000255|PROSITE-ProRule:PRU00146""]
+[source: file:SCHPO/asr1/asr1-uniprot.txt "FT ZN_FING 122..170 FT /note= ... PHD-type ... FT /evidence= ... ECO:0000255|PROSITE-ProRule:PRU00146"]
 
-[file:SCHPO/asr1/asr1-uniprot.txt "     ETCRCVICGR SDHAEVLLLC DGCDDAYHTY CLNMDAVPIE EFYCPNCVLL"]
+[source: file:SCHPO/asr1/asr1-uniprot.txt "ETCRCVICGR SDHAEVLLLC DGCDDAYHTY CLNMDAVPIE EFYCPNCVLL"]
 
 
 ## Research-provider audit
@@ -25,7 +25,7 @@ The Falcon report was read alongside its cited primary studies and the current s
 
 Scope: re-examined all 8 GOA rows, the description and core functions. ProtNLM2 files were not consulted.
 
-Identity: O94400 is the reviewed, full-length (571 aa) canonical UniProt product of SPCC126.07c (asr1); not a fragment, isoform or alternative gene model. RING-type 1 (18-79, atypical), PHD (122-170) and the disordered C-terminal region are all present. [file:SCHPO/asr1/asr1-uniprot.txt "FT   ZN_FING         18..79"]
+Identity: O94400 is the reviewed, full-length (571 aa) canonical UniProt product of SPCC126.07c (asr1); not a fragment, isoform or alternative gene model. RING-type 1 (18-79, atypical), PHD (122-170) and the disordered C-terminal region are all present. [source: file:SCHPO/asr1/asr1-uniprot.txt "ZN_FING 18..79"]
 
 Evolutionary placement (new analysis, `asr1-bioinformatics/RESULTS.md`, `compare_relatives.py`):
 - PANTHER 19.0 puts O94400, human PHRF1 (Q9P1Y6) and K. phaffii Atg35 (C4QVX6) in PTHR12618:SF20, but puts S. cerevisiae Asr1 (Q06834), the PomBase-curated ortholog and ISO donor, in a different family, PTHR45798:SF97 (plant ATL-type RING-H2). S. cerevisiae has no PTHR12618 member.

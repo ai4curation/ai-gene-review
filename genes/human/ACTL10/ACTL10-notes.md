@@ -48,19 +48,15 @@ which affinage missed entirely:
   Leukemia* (J Cancer 2020, full text cached). This is a TCGA correlative study of RNA
   expression and DNA methylation against survival — **no functional experiment,
   no localisation, no biochemistry**. Its own framing confirms the darkness rather than
-  relieving it: [PMID:32742462 "Actin-like 10 (ACTL10) is a member of the actin family;
-  however, to the best of our knowledge, there are very few studies on the ACTL10 gene."]
-  and it closes by saying [PMID:32742462 "future research should focus on investigating the
-  molecular mechanisms"]. It supports **no GO annotation**: a survival correlation is not a
+  relieving it: [source: PMID:32742462 "Actin-like 10 (ACTL10) is a member of the actin family; however, to the best of our knowledge, there are very few studies on the ACTL10 gene."]
+  and it closes by saying [source: PMID:32742462 "future research should focus on investigating the molecular mechanisms"]. It supports **no GO annotation**: a survival correlation is not a
   function.
 - **PMID:35180326** *The Wnt1-Cre2 transgene is active in the male germline* (Genesis 2022).
   Mouse `Actl10` appears only because it sits near the transgene insertion site. Reading the
   whole paragraph (not just the sentence naming the gene) is what makes it usable: it gives
   expression, and explicitly withholds function —
-  [PMID:35180326 "Actl10 and 1700003F12Rik were both enriched in testis at the tissue
-  level"], [PMID:35180326 "Necab3 and Actl10 were moderately expressed"] in spermatids, and
-  [PMID:35180326 "Actl10 and 1700003F12Rik mutant mice have not been linked to germline
-  biology"]. That last is the authors' own statement about the state of knowledge, which is
+  [source: PMID:35180326 "Actl10 and 1700003F12Rik were both enriched in testis at the tissue level"], [source: PMID:35180326 "Necab3 and Actl10 were moderately expressed"] in spermatids, and
+  [source: PMID:35180326 "Actl10 and 1700003F12Rik mutant mice have not been linked to germline biology"]. That last is the authors' own statement about the state of knowledge, which is
   a legitimate thing to cite; it is *not* me inferring an absence.
 - PMID:36160324 (a computational study of actin variation) turned out to contain **no
   ACTL10 mention at all** and is not cited.
@@ -512,7 +508,7 @@ that moment would have silently pulled another branch's row into this PR.
   marked at the same level rather than removed (ACTL7B's route) because its basis is being marked,
   not removed; and it cannot follow ACTL7A's MODIFY to `GO:0030036`, because that was earned by a
   knock-out phenotype and ACTL10 has none —
-  [PMID:35180326 "Actl10 and 1700003F12Rik mutant mice have not been linked to germline biology"].
+  [source: PMID:35180326 "Actl10 and 1700003F12Rik mutant mice have not been linked to germline biology"].
 
 **`core_functions` is left empty.** Per the brief, that claim had to be *tested* rather than
 asserted, and section 4 is the test: the nucleotide site is well enough preserved that no
