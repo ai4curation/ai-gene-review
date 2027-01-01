@@ -65,3 +65,11 @@ PTHR13123:SF8 contains 22 sequences covering 49–49 of the 49 aligned F-box pos
 | Q9D2Y6 | MOUSE | PTHR13123:SF8 | 49 | 30 |
 | R4GBM6 | ANOCA | PTHR13123:SF8 | 49 | 29 |
 | W5NKZ8 | LEPOC | PTHR13123:SF8 | 49 | 29 |
+
+For each subfamily, take the common ancestor of all leaves with that classification and count every descendant leaf in the release tree.
+
+The common ancestor of the 22 PTHR13123:SF8 leaves is PTN002661939, which contains 22 leaves of that subfamily.
+
+The common ancestor of the 21 PTHR13123:SF6 leaves is PTN002661945, which contains 21 leaves of that subfamily.
+
+The common ancestor of the 12 PTHR13123:SF7 leaves is PTN002295006, which contains 55 leaves across all three subfamilies. SF7 has no exclusive clade root.
