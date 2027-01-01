@@ -25,3 +25,32 @@ The iJN1463 putrescine uptake reaction assigns several receptors to the same dis
 ```
 
 The primary ribosome-profiling matrix records 529, 634 and 293 footprints for PP_3719 in three glucose-grown KT2440 cultures. RS-counts.csv contains its header and the full PP_RS19365 row. [Profiling study](https://pubmed.ncbi.nlm.nih.gov/40413180/) · [Deposited matrix](https://raw.githubusercontent.com/jdtibochab/pputidame/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv)
+
+## PANTHER 19.0 tree placement
+
+The three imported annotations are IEA. `just phylo PSEPK PP_3719` reported no IBA rows and produced no gene-level tree file. A direct accession lookup in the release tree for PTHR30222 found no Q88GK2 leaf. InterPro reports an SF12 model match spanning residues 6–363. Its target record gives a subfamily identifier but no target PTN. [InterPro match on Q88GK2](https://www.ebi.ac.uk/interpro/api/entry/panther/PTHR30222/protein/uniprot/Q88GK2/)
+
+PTN002410366 separates the PotF branch (PTN002524385) from PTN002015567, which includes the NspS sensor and the experimentally characterized uptake receptors SpuD and SpuE. E. coli PotD branches outside this group under PTN002410383. The Pseudomonas uptake receptors descend from PTN002410372 within PTN002015567. This topology explains why a sensor name on the subfamily cannot distinguish the process. [PANTHER family tree](https://www.pantherdb.org/services/oai/pantherdb/treeinfo?family=PTHR30222) · [PAO1 mutant uptake measurements](https://pubmed.ncbi.nlm.nih.gov/12081945/) · [NspS signaling study](https://pubmed.ncbi.nlm.nih.gov/24530989/)
+
+The two minimum-cost placements of Q88GK2 were on the stem of PTN000766942 and the terminal edge to PA0295 (PTN002410374) within the PotF branch. Each added 157 substitutions. The next best edge required 163. These are placements inferred for this review. Neither the SF12 match nor this comparison establishes a target-specific experimental seed or a cognate partner.
+
+To reproduce the calculation, run `PYTHONPATH=src python genes/PSEPK/PP_3719/PP_3719-bioinformatics/place_receptor.py` from the repository root with the release database used by `just phylo` and MAFFT 7.505 on PATH. The script adds Q88GK2 to the fixed 113-leaf alignment while preserving all 389 reference columns (354 aligned target residues). It evaluates all 193 reference-tree edges by equal-cost amino-acid parsimony, retaining the original multifurcations and treating gaps as missing states. Each score counts additional substitutions relative to the same tree without Q88GK2. The scores do not estimate branch probabilities.
+
+```text
+113 reference leaves, 193 edges, 389 columns, 354 aligned query residues
+157  PTN008624361 -> PTN000766942 (AN141, 19 descendant leaves)
+157  PTN002524386 -> PTN002410374 (AN161, 1 descendant leaves)
+163  PTN000766942 -> PTN002824622 (AN142, 3 descendant leaves)
+164  PTN000766942 -> PTN000766943 (AN146, 1 descendant leaves)
+168  PTN002410372 -> PTN002410373 (AN153, 1 descendant leaves)
+169  PTN002524385 -> PTN002524386 (AN160, 2 descendant leaves)
+169  PTN002524386 -> PTN002410378 (AN162, 1 descendant leaves)
+170  PTN000766942 -> PTN002410366 (AN147, 15 descendant leaves)
+170  PTN002015567 -> PTN002015577 (AN150, 1 descendant leaves)
+170  PTN002410372 -> PTN002410377 (AN156, 1 descendant leaves)
+P31133: PTN001249912 -> PTN000766935 -> PTN008624361 -> PTN000766942 -> PTN002410366 -> PTN002524385 -> PTN002015570 -> PTN007824380 -> PTN000766953
+P0AFK9: PTN001249912 -> PTN000766935 -> PTN008624361 -> PTN002410383 -> PTN001575706 -> PTN002015582 -> PTN000766975
+Q9KU25: PTN001249912 -> PTN000766935 -> PTN008624361 -> PTN000766942 -> PTN002410366 -> PTN002015567 -> PTN002015577
+Q9I6J1: PTN001249912 -> PTN000766935 -> PTN008624361 -> PTN000766942 -> PTN002410366 -> PTN002015567 -> PTN002410372 -> PTN002410379
+Q9I6J0: PTN001249912 -> PTN000766935 -> PTN008624361 -> PTN000766942 -> PTN002410366 -> PTN002015567 -> PTN002410372 -> PTN002410380
+```
