@@ -1,0 +1,15 @@
+# ESCO1 evidence notes
+
+The human QuickGO export contains 27 submissions. PTHR45884 places ESCO1 and ESCO2 in distinct paralog branches. The human ESCO1 experiments support protein-lysine acetyltransferase activity independently of PAINT. Yeast Eco1 and human ESCO1 modify two conserved lysines in Smc3. [Zhang et al.](https://pubmed.ncbi.nlm.nih.gov/18614053/)
+
+The separation between the paralogs is clearest when the readouts are kept separate. In HeLa cells ESCO1 inactivation has little effect on bulk cohesion despite a large contribution to Smc3 acetylation. In ESCO2-deficient patient cells the loss of ESCO1 aggravates the cohesion defect. In synchronized human cells ESCO1 supplies much of the acetylation at cohesin peaks. [Alomer et al.](https://pubmed.ncbi.nlm.nih.gov/28847955/) · [Faramarz et al.](https://pubmed.ncbi.nlm.nih.gov/31935221/) · [Regional acetylation study](https://pubmed.ncbi.nlm.nih.gov/42965290/)
+
+Human HAP1 knockout and Hi-C data support negative regulation of loop enlargement. A distinct HeLa experiment shows that ESCO1 protects a STAG1 cohesin population from WAPL and thereby stabilizes long-lived loops. The two experiments measure different properties of loops. The fork-speed experiment supports positive regulation of DNA replication through chromatin-bound cohesin. [Loop enlargement](https://pubmed.ncbi.nlm.nih.gov/35710836/) · [STAG1 residence](https://pubmed.ncbi.nlm.nih.gov/32065581/) · [Fork progression](https://pubmed.ncbi.nlm.nih.gov/19907496/)
+
+Reactome represents both enzymes in a nucleoplasmic catalyst set for arm and centromeric cohesin. The original fractionation found little protein in the soluble nucleoplasmic fraction. It supports chromosome association in interphase and mitosis. The two TAS nucleoplasm assignments were evaluated separately. [Hou and Zou](https://pubmed.ncbi.nlm.nih.gov/15958495/)
+
+Mouse oocyte Esco1 has published α-tubulin peptide activity. Human pancreatic cell lines show altered NUFIP2 acetylation after ESCO1 depletion. Neither finding establishes another constitutive human ESCO1 substrate alongside SMC3. The short alternative product has no isoform-specific activity assignment here. [Mouse oocytes](https://pubmed.ncbi.nlm.nih.gov/29361031/) · [NUFIP2 study](https://pubmed.ncbi.nlm.nih.gov/42890791/)
+
+Manual literature searches covered ESCO1, EFO1, hEFO1p, cohesin, SMC3, ESCO2, PDS5, chromatin loops, alternate substrates and the original references in the human export. The automated research providers were unavailable. Source records preserve the exact Reactome participant path and the PDBe ligand record. Full-text excerpts were verified against the original sources.
+
+Irradiation experiments place ESCO1-dependent SMC3 acetylation in an intra-S-phase checkpoint response. They do not identify a separate checkpoint activity of ESCO1. Deletion of its recruitment motifs derepresses neighboring genes, consistent with a local chromatin effect. Both findings are recorded with their experimental contexts. [Checkpoint response](https://pubmed.ncbi.nlm.nih.gov/20501661/) · [Recruitment-motif study](https://pubmed.ncbi.nlm.nih.gov/26305936/)

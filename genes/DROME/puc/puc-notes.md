@@ -22,31 +22,22 @@ protein phosphatase), subfamily SF528.
 ## Biochemistry
 
 - Puc is a VH1-family dual-specificity phosphatase (DUSP/MKP), not a serine/threonine
-  phosphatase of the PPP/PPM families [PMID:9472024 "The latter is mediated by a subset of
-  phosphatases with dual specificity (VH-1 family). Here, we describe a new member of this family
-  encoded by the puckered gene of Drosophila."]; [PMID:34830088 "puc is an immediate-early gene
-  responding to JNK activity, that encodes a dual-specificity MAPK phosphatase that acts to
-  down-regulate DJNK/Bsk activity through dephosphorylation"].
+  phosphatase of the PPP/PPM families [source: PMID:9472024 "The latter is mediated by a subset of phosphatases with dual specificity (VH-1 family). Here, we describe a new member of this family encoded by the puckered gene of Drosophila."]; [source: PMID:34830088 "puc is an immediate-early gene responding to JNK activity, that encodes a dual-specificity MAPK phosphatase that acts to down-regulate DJNK/Bsk activity through dephosphorylation"].
 - Catalytic domain (PROSITE PS50054 dual-specificity phosphatase domain, residues 132-272) with the
   active-site motif HCHAGISRS at 215-223 and the phosphocysteine nucleophile Cys216
   (UniProt FT ACT_SITE 216, PROSITE ProRule). The N-terminal ~130 residues and the region 277-413
   are predicted disordered (MobiDB-lite). Sequence inspection only: a basic stretch
   (KMRIKREAPCLLL, ~51-63) resembles a kinase interaction motif, but no rhodanese domain is
   annotated and no experiment has mapped a docking site.
-- Specificity: JNK-specific among fly MAPKs [PMID:16079158 "Puckered (Puc), the sole Drosophila Jun
-  N-terminal kinase (JNK)-specific MKP"]; [PMID:22266315 "In Drosophila, Puckered has been identified
-  as a DUSP, exhibiting specificity towards the c-Jun-N-terminal kinase (JNK)."]. Puc is also
-  phosphorylated by JNK and p38 and binds both [PMID:22266315 "Finally, phosphorylation of Puckered
-  enhanced its interaction both with JNK and p38."]. ERK signalling (kek-lacZ) is unaffected in puc
+- Specificity: JNK-specific among fly MAPKs [source: PMID:16079158 "Puckered (Puc), the sole Drosophila Jun N-terminal kinase (JNK)-specific MKP"]; [source: PMID:22266315 "In Drosophila, Puckered has been identified as a DUSP, exhibiting specificity towards the c-Jun-N-terminal kinase (JNK)."]. Puc is also
+  phosphorylated by JNK and p38 and binds both [source: PMID:22266315 "Finally, phosphorylation of Puckered enhanced its interaction both with JNK and p38."]. ERK signalling (kek-lacZ) is unaffected in puc
   clones in follicle cells (PMID:17483425 text).
 - Martin-Blanco et al. 1998 full text (not quotable here; secondary summaries and the FlyBase IDA/IMP
   rows): a GST-Puc fusion had phosphatase activity, wild-type embryo extracts had JNK phosphatase
   activity that was absent from puc mutant extracts, and JNK but not ERK activity was elevated in puc
-  mutants. The abstract states [PMID:9472024 "We show that puckered mutations result in the
-  hyperactivation of DJNK, and that overexpression of puc mimics basket mutant phenotypes."].
+  mutants. The abstract states [source: PMID:9472024 "We show that puckered mutations result in the hyperactivation of DJNK, and that overexpression of puc mimics basket mutant phenotypes."].
 - Feedback: puc is the prototype JNK/AP-1 target gene; its induction limits JNK output
-  [PMID:9472024 "JNK signaling has a dual role: to activate an effector, encoded by decapentaplegic,
-  and an element of negative feedback regulation encoded by puckered."].
+  [source: PMID:9472024 "JNK signaling has a dual role: to activate an effector, encoded by decapentaplegic, and an element of negative feedback regulation encoded by puckered."].
 - Turnover: Puc is degraded by the ubiquitin-proteasome system (PMID:22266315 abstract); the IntAct
   IPI with Roadkill/HIB (Q9VFP2-2) comes from the Cul3-HIB degron paper (PMID:19955409).
 
@@ -99,8 +90,7 @@ cells. They are kept as non-core consequences of JNK restraint. Points of disagr
 
 - GO:0007254 JNK cascade (IMP, PMID:9472024): sign correction to negative regulation of JNK cascade.
 - GO:0050778 positive regulation of immune response (IMP, PMID:17681604): puc heterozygotes have
-  enhanced pathogen resistance [PMID:17681604 "We found that puc heterozygous animals, as well as
-  chico homozygous and heterozygous flies, have enhanced pathogen resistance."], so wild-type puc
+  enhanced pathogen resistance [source: PMID:17681604 "We found that puc heterozygous animals, as well as chico homozygous and heterozygous flies, have enhanced pathogen resistance."], so wild-type puc
   limits the response; sign corrected to negative regulation of immune response.
 - GO:0008362 chitin-based embryonic cuticle biosynthetic process (PMID:16079158): the puc cuticle
   phenotype is the consequence of dorsal closure failure/apoptosis, not cuticle synthesis.

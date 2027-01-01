@@ -7,13 +7,13 @@ No deep-research provider used. PMID:22493016 has full text cached (PMC3370607) 
 
 ### Literature
 
-- [PMID:22493016 "Using biochemical and in vivo studies, we show that DipA associates with the membrane and exhibits phosphodiesterase activity but no detectable diguanylate cyclase activity."]
+- [source: PMID:22493016 "Using biochemical and in vivo studies, we show that DipA associates with the membrane and exhibits phosphodiesterase activity but no detectable diguanylate cyclase activity."]
 - PDE assay: His-tagged DipA purified from P. aeruginosa, bis-pNPP and c-di-GMP substrates
-  [PMID:22493016 "Similar low activities were observed when c-di-GMP was used as a substrate"].
+  [source: PMID:22493016 "Similar low activities were observed when c-di-GMP was used as a substrate"].
   Low activity is attributed to partial insolubility; EAL1 and EAL2 alanine mutants fail to
   complement swarming or dispersion and fail to suppress PA4843-induced aggregation.
 - The GGDEF domain is degenerate (ASNEF) and no cyclase activity was detected.
-- Dispersion phenotype is cue-general [PMID:22493016 "to be dispersion deficient in response to glutamate, nitric oxide, ammonium chloride, and mercury chloride."]
+- Dispersion phenotype is cue-general [source: PMID:22493016 "to be dispersion deficient in response to glutamate, nitric oxide, ammonium chloride, and mercury chloride."]
 
 ### Annotation decisions
 

@@ -6,9 +6,7 @@ Deep research providers unavailable in this environment (`just deep-research-fal
 ## Structure / localization
 - Type I single-pass membrane protein; signal 1-21, extracellular 22-319 (mucin-like region 23-140 with
   tandem repeats, then a LAMP-like membrane-proximal domain), TM 320-344, cytoplasmic 345-354.
-  [PMID:7680921 "The cDNA sequence predicts a type I integral membrane protein of 354 residues with a heavily
-  glycosylated extracellular domain of 298 residues"]; [PMID:7680921 "a membrane proximal domain that has
-  significant sequence homology to a family of lysosomal/plasma membrane shuttling proteins known as the lamp 1 group"]
+  [source: PMID:7680921 "The cDNA sequence predicts a type I integral membrane protein of 354 residues with a heavily glycosylated extracellular domain of 298 residues"]; [source: PMID:7680921 "a membrane proximal domain that has significant sequence homology to a family of lysosomal/plasma membrane shuttling proteins known as the lamp 1 group"]
 - UniProt: long isoform = endosome membrane + lysosome membrane; short isoform = cell membrane.
 - Conclusion: predominantly intracellular (late endosome / lysosome membranes), with a minor
   plasma-membrane pool (isoform- and recirculation-dependent). This matters for surface-targeting:

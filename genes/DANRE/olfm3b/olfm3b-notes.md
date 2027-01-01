@@ -16,9 +16,9 @@ None. ZFIN has no curated expression.
 
 ## Mammalian OLFM3
 
-See olfm3a notes: secreted [PMID:12019210 "Both optimedin and myocilin are localized in Golgi and are secreted proteins."];
+See olfm3a notes: secreted [source: PMID:12019210 "Both optimedin and myocilin are localized in Golgi and are secreted proteins."];
 noelins are extracellular AMPA-receptor complex constituents
-[PMID:37591201 "Noelin tetramers tightly assemble with the extracellular domains of AMPARs and interconnect them in a network-like configuration with a variety of secreted and membrane-anchored proteins including Neurexin1, Neuritin1, and Seizure 6-like."].
+[source: PMID:37591201 "Noelin tetramers tightly assemble with the extracellular domains of AMPARs and interconnect them in a network-like configuration with a variety of secreted and membrane-anchored proteins including Neurexin1, Neuritin1, and Seizure 6-like."].
 
 ## Own analyses
 

@@ -6,7 +6,7 @@ cached publications and the UniProt record.
 ## Identity
 - MetRS-m (synonyms Aats-met, Aats-met-m; CG31322/CG8684; FBgn0027083; GeneID 41733) encodes the
   mitochondrial methionyl-tRNA synthetase, 582 aa, with a predicted mitochondrial transit peptide
-  (residues 1-95) [file:DROME/MetRS-m/MetRS-m-uniprot.txt "TRANSIT         1..95"].
+  (residues 1-95) [source: file:DROME/MetRS-m/MetRS-m-uniprot.txt "TRANSIT 1..95"].
 - Class I aminoacyl-tRNA synthetase with HIGH (27-37) and KMSKS (317-321) motifs; NCBIfam TIGR00398 metG;
   PANTHER PTHR43326:SF1 (METHIONINE--TRNA LIGASE, MITOCHONDRIAL).
 - Ortholog of human MARS2; "Aats-met encodes the uncharacterized Drosophila mitochondrial methionyl-tRNA

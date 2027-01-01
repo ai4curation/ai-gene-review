@@ -22,8 +22,7 @@ New GOA rows reviewed:
 
 Flag: the sister row GO:0004622 phosphatidylcholine lysophospholipase A1 activity (IBA) was previously
 MODIFY'd to GO:0102545 B-type glycerophospholipase activity; left unchanged (granularity choice), though
-the lysophospholipase A1 activity is a genuine component of Lpl1's PLB activity [PMID:25014274 "acting on
-all glycerophospholipids primarily at sn-2 position and later at sn-1 position"].
+the lysophospholipase A1 activity is a genuine component of Lpl1's PLB activity [source: PMID:25014274 "acting on all glycerophospholipids primarily at sn-2 position and later at sn-1 position"].
 
 Note: the retired GO:0047372 row (and the `file:CANAL/LPL1/LPL1-goa.tsv` reference finding) quote the GOA
 line `GO:0047372 ... PANTHER:PTN000773837|SGD:S000003112` that was verbatim in the pre-refresh goa.tsv;

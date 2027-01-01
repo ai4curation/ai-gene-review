@@ -5,10 +5,10 @@ nucleokinesis module. Human comparators: SUN1, SUN2.
 
 ## Biology (with provenance)
 
-- Essential SUN protein; SPB-associated throughout mitosis and meiosis [PMID:7744953 "exclusively associated with the spindle pole body (SPB) throughout the mitotic and meiotic cycles"].
-- INM SUN protein pairing with KASH Kms1 to form a LINC [PMID:30462301 "Sad1 is a SUN-domain-containing inner-nuclear-membrane protein, and interacts with a KASH-domain-containing outer-nuclear-membrane Kms1 to form a trans-nuclear-membrane complex"].
+- Essential SUN protein; SPB-associated throughout mitosis and meiosis [source: PMID:7744953 "exclusively associated with the spindle pole body (SPB) throughout the mitotic and meiotic cycles"].
+- INM SUN protein pairing with KASH Kms1 to form a LINC [source: PMID:30462301 "Sad1 is a SUN-domain-containing inner-nuclear-membrane protein, and interacts with a KASH-domain-containing outer-nuclear-membrane Kms1 to form a trans-nuclear-membrane complex"].
 - Mitotic partner Kms2; Sad1-Kms2-Ima1 couple centromeric heterochromatin to microtubules [PMID:18692466].
-- Centromere clustering: Sad1 + Csi1 link centromeres to the INM near the SPB [PMID:23166349 "we have identified two factors of a molecular link that attaches and clusters centromeres at the inner nuclear envelope near the SPB"]; Sad1 residues 2-60 confer centromere-LINC association [PMID:27889481].
+- Centromere clustering: Sad1 + Csi1 link centromeres to the INM near the SPB [source: PMID:23166349 "we have identified two factors of a molecular link that attaches and clusters centromeres at the inner nuclear envelope near the SPB"]; Sad1 residues 2-60 confer centromere-LINC association [PMID:27889481].
 - SPB insertion: Sad1 ring at mitotic entry, first in the ring-assembly order Sad1 > Kms2/Cut12 > Cut11 [PMID:34133218]; "mutation of sad1+ results in SPB insertion errors" [PMID:28619713].
 - Meiosis: Bqt1-Bqt2 bridge Rap1 to Sad1 [PMID:16615890]; bouquet linked to SPB via Sad1-Kms1 LINC [PMID:27889481].
 - DNA damage: Sad1-Kms1 foci at persistent DSBs, coupling to microtubules [PMID:24943839]; basis of GO:1990612.

@@ -8,8 +8,7 @@ APX-1 but wrong for LIN-12.
 
 ## Ligand function
 
-- P2 signal to ABp: [PMID:8674418 "We propose that APX-1 is part or all of the P2 signal that induces ABp to
-  adopt a fate different than ABa."]
+- P2 signal to ABp: [source: PMID:8674418 "We propose that APX-1 is part or all of the P2 signal that induces ABp to adopt a fate different than ABa."]
 - Delta homolog acting with maternal GLP-1 for ABp fate; dorsal-ventral polarity [PMID:8156602]. The GOA
   "anterior/posterior axis specification, embryo" NAS row is changed with MODIFY to dorsal/ventral axis
   specification, because the abstract explicitly says dorsal-ventral.

@@ -9,9 +9,7 @@ No ProtNLM2 files were consulted.
   of five unreviewed quail PAM models (A0A8C2Y9Y4 970, A0A8C2YA38 952, A0A8C2TDQ8 915,
   A0A8C2TGR3 869 aa). No reviewed quail PAM exists.
 - In an alignment with human PAM P19021-1 (973 aa), the quail model lacks all 107 residues of the exon-16 linker
-  (P19021 388-494, VSP_001227). That makes it a PAM-2-like splice form [PMID:26667899 "This
-  endoprotease-sensitive region is not included in the PAM-2 isoform, and PHM and PAL are rarely
-  separated by cleavage."]. The model is not a fragment. The transmembrane and cytosolic
+  (P19021 388-494, VSP_001227). That makes it a PAM-2-like splice form [source: PMID:26667899 "This endoprotease-sensitive region is not included in the PAM-2 isoform, and PHM and PAL are rarely separated by cleavage."]. The model is not a fragment. The transmembrane and cytosolic
   segments are retained, and all Cu (6), Zn (3) and Ca-site ligands are conserved
   (file:COTJA/A0A8C2TBA7/A0A8C2TBA7-bioinformatics/RESULTS-rereview.md).
 

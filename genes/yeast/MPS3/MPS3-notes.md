@@ -4,9 +4,9 @@ Context: budding-yeast SUN comparator for `modules/linc_complex.yaml`. Human com
 
 ## Biology (with provenance)
 
-- Essential INM half-bridge protein; required for first step of SPB duplication in G1; recruits centrin Cdc31 [PMID:12486115 "MPS3 encodes an essential integral membrane protein that localizes to the SPB half-bridge."].
+- Essential INM half-bridge protein; required for first step of SPB duplication in G1; recruits centrin Cdc31 [source: PMID:12486115 "MPS3 encodes an essential integral membrane protein that localizes to the SPB half-bridge."].
 - SUN domain binds Mps2 C-terminus, tethering half-bridge to core SPB [PMID:16923827]; Mps3-Mps2 form a noncanonical, high-stoichiometry LINC at the SPB insertion site; Mps3 is a SPIN component [PMID:30862629].
-- Telomere anchoring in S phase via N-terminal acidic domain binding Sir4 [PMID:18039933 "Mps3 functions as an integral membrane anchor for telomeres"]; Ebp2/Rrs1 cooperate for clustering [PMID:21822217].
+- Telomere anchoring in S phase via N-terminal acidic domain binding Sir4 [source: PMID:18039933 "Mps3 functions as an integral membrane anchor for telomeres"]; Ebp2/Rrs1 cooperate for clustering [PMID:21822217].
 - Directly binds H2A.Z; H2A.Z needed for INM targeting [PMID:21518795].
 - Cohesion establishment with Eco1/Ctf7; Mps3 acetylated by Eco1 [PMID:15355977, PMID:22593213].
 - Meiosis: Ndj1 binds Mps3 N-terminus; bouquet [PMID:17495028]; RPMs need NDJ1, MPS3, CSM4 [PMID:18585352]; heterotrimeric t-LINC Mps3-Mps2-Csm4, Csm4-Mps3 physical interaction not detected by TAP (Mps2 bridges) [PMID:32967926].

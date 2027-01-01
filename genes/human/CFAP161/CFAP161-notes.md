@@ -1,0 +1,15 @@
+# CFAP161 evidence notes
+
+## Structure and physiology
+
+Human CFAP161 is entity 15 in 7UNG, chains E and F (301 residues). The human respiratory doublet reconstruction in 8J07 independently assigns chains 2L, 2M, 2N and 2O to CFAP161. Source records: [7UNG](https://www.ebi.ac.uk/pdbe/entry/pdb/7ung) and [8J07](https://www.ebi.ac.uk/pdbe/entry/pdb/8j07), accessed 2026-12-21. Table S1 and the atomic models accompany PMID:36191189 and PMID:37258679. The two human airway preparations establish membership in the doublet; a whole-cilium motility assay cannot be read out of those structures.
+
+The mouse Q6P8Y0 record carries sperm motility IDAs from PMID:37295417, PMID:37865089 and PMID:37989994. All three also support flagellum and inner-sheath IDAs. The bovine F6RJC2 axonemal microtubule IDA cites PMID:34715025. The mouse sperm studies distinguish filament-forming tektins from proteins anchoring the bundle to the wall (PMID:37989994, Fig. 4). In the Cfap161 knockout, sperm number and motility were unchanged by computer-assisted analysis (PMID:34172766, Table S5). A partial or load-dependent contribution remains possible. The mouse structural assignment and the UniProt SUBUNIT transfer support the corresponding human sperm location. The human sperm reconstruction in PMID:37295417 does not justify importing every mouse MIP.
+
+Zebrafish Q568D2 has a located_in motile cilium IDA from PMID:25139857 and an acts_upstream_of_or_within cilium assembly IMP from PMID:24094744. Mouse Q6P8Y0 has an acts_upstream_of_or_within motile cilium assembly IMP from PMID:34172766. QuickGO source annotations were checked by donor accession on 2026-12-21. The zebrafish knockdown result concerns outer-arm assembly. The mouse and Xenopus genetic disruptions did not reproduce the overt ciliary phenotype. Swiss-Prot CC:FUNCTION identifies an inner protein of the doublets required for beating. The structures establish this protein's membership and the importance of the doublets; they do not establish that loss of CFAP161 prevents beating.
+
+## Molecular function and model scope
+
+QuickGO exact-term checks for GO:0005200 on human CFAP161, EFHC1, CFAP53, CFAP20, SPAG6 and TEKT1/2/5 returned no rows. A human TUBB8 positive control returned the term. Given this annotation practice among inner proteins, the structural role is described in core functions and the anchoring module without proposing a new standalone MF annotation. The family tree distinguishes multiple CFAP161 copies in a doublet repeat from separate genes: human has one reviewed member.
+
+The production GO-CAM activity index contains no entry for human Q6P656 or CFAP161. The existing motile-cilium dynein-arm assembly module models ZMYND10 and CFAP298. The new mouse sperm module describes filament formation and anchoring inside the A tubule; it does not assign an external dynein-arm assembly activity to CFAP161. Perplexity was unavailable in the retained runtime. Manual research included both human structure records, the mouse sperm density and genetics papers, and the zebrafish donor studies.

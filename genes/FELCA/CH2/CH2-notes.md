@@ -14,7 +14,7 @@ Fel d 1 background.
 - Chain 2 pairs with chain 1 (CH1, P30438) via three interchain disulfide bonds to
   form a heterodimer; two heterodimers assemble into the ~35–38 kDa Fel d 1
   heterotetramer
-  [PMID:29643919 "Each dimer consists of two polypeptide chains, chain 1 and chain 2, covalently linked by three disulfide bridges and encoded by two different genes"].
+  [source: PMID:29643919 "Each dimer consists of two polypeptide chains, chain 1 and chain 2, covalently linked by three disulfide bridges and encoded by two different genes"].
 - Three alternatively spliced isoforms: long (CH2L, salivary-gland preferential),
   short (CH2S, skin-preferential), and a truncated form [UniProt ALTERNATIVE PRODUCTS
   + TISSUE SPECIFICITY].
@@ -22,7 +22,7 @@ Fel d 1 background.
 ## Family / fold
 - Member of the **secretoglobin** (uteroglobin) family; contributes to the
   all-α uteroglobin-like fold of the assembled allergen
-  [PMID:29643919 "Fel d 1 belongs to the family of secretoglobins or secretory globins"].
+  [source: PMID:29643919 "Fel d 1 belongs to the family of secretoglobins or secretory globins"].
 - Note: chain 2 sits in a different PANTHER family (PTHR31708) than chain 1
   (PTHR21226), so it did NOT receive the family-propagated "steroid binding"
   IBA/IEA annotation that chain 1 did.
@@ -31,19 +31,19 @@ Fel d 1 background.
 - **Calcium ion binding — experimentally supported.** Chain 2 contributes three
   calcium-coordinating residues (36, 72, 77); the tetramer crystal structure
   resolves two distinct Ca2+-binding sites
-  [PMID:17543334 "the crystal structure of tetrameric Fel d 1 reveals two different calcium-binding sites"].
+  [source: PMID:17543334 "the crystal structure of tetrameric Fel d 1 reveals two different calcium-binding sites"].
   UniProt FUNCTION (shared with chain 1): "Chelates calciums ions and may inhibit
   the activity of calcium-dependent phospholipase A2."
 - **Phospholipase A2 modulation — speculation** (uteroglobin analogy), as for chain 1
-  [PMID:17543334 "let us speculate that Fel d 1 could provoke an allergic response through the modulation of phospholipase A2, by sequestering Ca ions in a similar manner as previously suggested for uteroglobin"].
+  [source: PMID:17543334 "let us speculate that Fel d 1 could provoke an allergic response through the modulation of phospholipase A2, by sequestering Ca ions in a similar manner as previously suggested for uteroglobin"].
 - **Biological function genuinely unknown** for the Fel d 1 complex
-  [PMID:29643919 "The biological function of Fel d 1 is still unknown"].
+  [source: PMID:29643919 "The biological function of Fel d 1 is still unknown"].
 
 ## Localization / expression
 - Secreted [UniProt SUBCELLULAR LOCATION: Secreted].
 - Saliva and sebaceous glands; long form preferentially in salivary gland, short
   form preferentially in skin; sebaceous glands are the main Fel d 1 production site
-  [PMID:29643919 "It is now recognized that the sebaceous glands, and not saliva, are the main production site"].
+  [source: PMID:29643919 "It is now recognized that the sebaceous glands, and not saliva, are the main production site"].
 - → "extracellular region" (GO:0005576) is appropriate.
 
 ## Curation decisions (existing GOA annotations)
@@ -75,13 +75,13 @@ the same primary sources used for CH1:
 - LPS binding + TLR4/TLR2 enhancement (Herre 2013, PMID:23878318): Fel d 1 binds
   LPS and enhances TLR4/TLR2 signaling via CD14/MD2-dependent lipid transfer;
   enhancement is independent of glycosylation status (relevant since chain 2 is the
-  glycosylated chain) [PMID:23878318 "bind to the TLR4 agonist LPS"].
+  glycosylated chain) [source: PMID:23878318 "bind to the TLR4 agonist LPS"].
   → Added NEW: lipopolysaccharide binding (GO:0001530) and positive regulation of
   toll-like receptor 4 signaling pathway (GO:0034145), framed as chain 2's
   contribution to the heterotetramer (UniProt places the same FUNCTION on both
   P30438 and P30440).
 - Ligand binding: Fel d 1 binds fatty acids and steroids (lauric acid, androsterone)
-  [PMID:34026578 "binding with good affinity to some fatty acids and steroids, the best ligands being lauric acid"];
+  [source: PMID:34026578 "binding with good affinity to some fatty acids and steroids, the best ligands being lauric acid"];
   both chains form the hydrophobic cavity. Captured in description/knowledge gaps
   rather than as a chain-2-specific MF.
 - Chain-2 specifics reaffirmed: glycosylated (N-linked tri-antennary), ~10 kDa,

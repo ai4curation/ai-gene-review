@@ -10,7 +10,7 @@ ProtNLM2 prediction files were not opened or used.
   internal Met39 and lacks residues 1-38 (Q8N584 1-22 annotated disordered; Pfam PF10300 on
   Q8N584 spans 35-498, TPR repeats 315-348, 353-386, 485-518). So it is an N-terminally truncated
   alternative gene model, not a domain-lacking fragment
-  [file:MACFA/A0A2K5UJ34/A0A2K5UJ34-bioinformatics/RESULTS-rereview.md "Ungapped identity over the 545 aligned residues is 0.9963"].
+  [source: file:MACFA/A0A2K5UJ34/A0A2K5UJ34-bioinformatics/RESULTS-rereview.md "Ungapped identity over the 545 aligned residues is 0.9963"].
 - No reviewed or longer macaque TTC39C entry exists in UniProt (only A0A2K5UJ40, 75 aa), so the
   "same-gene canonical" relative rule does not apply; the closest canonical product is human
   TTC39C Q8N584.
@@ -26,7 +26,7 @@ ProtNLM2 prediction files were not opened or used.
 
 ### Literature
 - Xu et al. 2015 [PMID:25860617], full text now cached (re-fetched from PMC during this review):
-  ttc39c morphants have fewer/shorter KV cilia ["both the number and length of the KV cilia were significantly reduced in the ttc morphants"],
+  ttc39c morphants have fewer/shorter KV cilia [source: PMID:25860617 "both the number and length of the KV cilia were significantly reduced in the ttc morphants"],
   paralysed pronephric cilia (5.6 Hz vs 42.2 Hz), abnormal otoliths and randomized heart tubes;
   body curvature rescued by MO-resistant mRNA. TTC39C "showed weak association with IFT144 and IFT139,
   two subunits of IFT-A". Localization unknown: "the antibody did not work for immunostaining".

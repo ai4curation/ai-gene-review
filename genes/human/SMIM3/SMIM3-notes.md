@@ -10,17 +10,11 @@ the mouse entry (Q99PE6) and is not experimentally shown for human.
 **Literature.** PubMed `SMIM3[tiab] OR NID67[tiab]` returns 10 papers. Only two say anything
 about the protein:
 
-- Cloning in rat PC12 cells [PMID:11288140 "We now report the cloning of a previously unknown
-  primary response gene, NID67."]. Induced by NGF and FGF, also forskolin, A23187 and ATP. mRNA
-  highest in heart, ovary and adrenal. ORF confirmed by in vitro translation [PMID:11288140 "In
-  vitro transcription and translation reactions confirmed that the ORF we identified produces a
-  6000 Da protein product."]. The ion-channel role is speculation by analogy [PMID:11288140
-  "NID67 may play a similar role in cellular physiology."]. Abstract-only in cache.
-- AML study [PMID:36550462 "Knockdown of SMIM3 inhibited cell proliferation and cell cycle
-  progression, and induced cell apoptosis in AML cells."]; reduced p-PI3K/p-AKT after knockdown.
+- Cloning in rat PC12 cells [source: PMID:11288140 "We now report the cloning of a previously unknown primary response gene, NID67."]. Induced by NGF and FGF, also forskolin, A23187 and ATP. mRNA
+  highest in heart, ovary and adrenal. ORF confirmed by in vitro translation [source: PMID:11288140 "In vitro transcription and translation reactions confirmed that the ORF we identified produces a 6000 Da protein product."]. The ion-channel role is speculation by analogy [source: PMID:11288140 "NID67 may play a similar role in cellular physiology."]. Abstract-only in cache.
+- AML study [source: PMID:36550462 "Knockdown of SMIM3 inhibited cell proliferation and cell cycle progression, and induced cell apoptosis in AML cells."]; reduced p-PI3K/p-AKT after knockdown.
   Correlative, single shRNA approach, no rescue, no mechanism. Not used for any GO term.
-- Mouse 5q- model [PMID:19966810 "Haploinsufficiency of the Cd74-Nid67 interval (containing
-  Rps14, encoding the ribosomal protein S14) caused macrocytic anemia"]. Nid67 is only a deletion
+- Mouse 5q- model [source: PMID:19966810 "Haploinsufficiency of the Cd74-Nid67 interval (containing Rps14, encoding the ribosomal protein S14) caused macrocytic anemia"]. Nid67 is only a deletion
   boundary; phenotype attributed to Rps14/p53.
 - The rest are expression-signature papers (IVDD, OSCC, radiation dose) and 5q- reviews; not
   cached, not informative about function.

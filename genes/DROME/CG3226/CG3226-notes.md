@@ -21,9 +21,8 @@ Only one fly paper (PubMed search "CG3226", "Siah-interacting protein Drosophila
 
 ## Mammalian ortholog (for inference)
 - SIP binds Siah-1 and Skp1, bridging Siah to the F-box protein Ebi for
-  beta-catenin degradation [PMID:11389839 "Siah is physically linked to Ebi by
-  association with a novel Sgt1 homolog SIP that binds Skp1"].
-- Structure: [PMID:16085652 "SIP engages Siah1 by means of two elements"];
+  beta-catenin degradation [source: PMID:11389839 "Siah is physically linked to Ebi by association with a novel Sgt1 homolog SIP that binds Skp1"].
+- Structure: [source: PMID:16085652 "SIP engages Siah1 by means of two elements"];
   "The E3 complex comprises, in addition to Siah1, Siah-interacting protein (SIP),
   the adaptor protein Skp1, and the F-box protein Ebi" - a Siah RING E3, not a
   cullin-based SCF.
@@ -32,10 +31,9 @@ Only one fly paper (PubMed search "CG3226", "Siah-interacting protein Drosophila
   CacyBP/SIP are not tested in flies.
 
 ## S100 taxonomy (re: Wei et al. 2020, PMID:32470107 flag on GO:0044548)
-- [PMID:31837246 "The calcium-binding, vertebrate-specific S100 protein family"]
-- [PMID:18275604 "There is no evidence for S100 proteins in invertebrates"]
-- [PMID:27764152 "All S100 hits were within vertebrates, with the exception of four
-  hits from the tunicate Oikopleura dioica"] - so strictly chordate (vertebrate +
+- [source: PMID:31837246 "The calcium-binding, vertebrate-specific S100 protein family"]
+- [source: PMID:18275604 "There is no evidence for S100 proteins in invertebrates"]
+- [source: PMID:27764152 "All S100 hits were within vertebrates, with the exception of four hits from the tunicate Oikopleura dioica"] - so strictly chordate (vertebrate +
   tunicate) rather than vertebrate-only; none in cephalochordates, echinoderms,
   hemichordates searched.
 - Own check (CG3226-bioinformatics/RESULTS.md): Pfam PF01023 S_100 proteins in

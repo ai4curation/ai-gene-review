@@ -12,6 +12,7 @@ Draft for the geneontology/go-ontology new-term-request template. **Not filed.**
 - **Parent(s) (is_a):** GO:0016779 nucleotidyltransferase activity
 - **Synonyms:** lincosamide adenylyltransferase activity (NARROW); lincomycin nucleotidyltransferase activity (NARROW)
 - **Cross-references:** none found: no EC number and no Rhea reaction for lincosamide nucleotidylation (Rhea searched for lincomycin and clindamycin, 2026-11-27)
+- **Rhea and rhea2go (2026-12-14):** no Rhea reaction and no EC number, so UniProt cannot curate one and rhea2go cannot help: the GO term and a Rhea reaction are both needed. aro2go is the only route for these entries today.
 - **ARO terms that would map to it:** ARO:3000221 lincosamide nucleotidyltransferase (LNU)
 - **Example gene products:** UniProtKB:Q9WVY4 (LinB, Enterococcus faecium (unreviewed)); UniProtKB:P06107 (LinA, Staphylococcus haemolyticus)
 

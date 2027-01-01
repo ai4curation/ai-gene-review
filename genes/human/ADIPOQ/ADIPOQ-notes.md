@@ -56,13 +56,11 @@ the label instead of the source.
 required for multimerization or secretion but determines half-life in
 circulation"*. The paper is a PTM study: it maps sialylated O-linked glycans
 onto adiponectin's **own** threonines and shows that stripping them accelerates
-plasma clearance [PMID:19855092 *"sialylation occurs on previously unidentified
-O-linked glycans on Thr residues of the variable domain in human adiponectin"*].
+plasma clearance [source: PMID:19855092 "sialylation occurs on previously unidentified O-linked glycans on Thr residues of the variable domain in human adiponectin"].
 Adiponectin is the glycoprotein carrying the sugar, not the lectin reading it.
 The only receptor the paper implicates is the hepatic **asialo**glycoprotein
 receptor, which binds *desialylated* adiponectin — the traffic runs the other
-way [PMID:19855092 *"plasma clearance of desialylated adiponectin was
-accelerated compared with that of control adiponectin"*].
+way [source: PMID:19855092 "plasma clearance of desialylated adiponectin was accelerated compared with that of control adiponectin"].
 
 Three corroborations:
 
@@ -97,13 +95,8 @@ the same evidence cannot support a proposition and its negation.
 Reading the two settles which is which, and each paper is unambiguous:
 
 - **PMID:24531262** (Diabetologia 2014) — *"This study demonstrates that
-  adiponectin suppresses thermogenesis"*; knockouts run hotter [PMID:24531262
-  *"The CBTs of adiponectin knockout mice (Adipoq(-/-)) were significantly
-  higher than those of wild type (WT) mice"*]. **Negative only.**
-- **PMID:26166748** (Cell Metab 2015) — [PMID:26166748 *"Chronic cold
-  exposure-induced accumulation of M2 macrophages, activation of beige cells,
-  and thermogenic program were markedly impaired in scWAT of adiponectin
-  knockout (ADN KO) mice"*]. **Positive only.**
+  adiponectin suppresses thermogenesis"*; knockouts run hotter [source: PMID:24531262 "The CBTs of adiponectin knockout mice (Adipoq(-/-)) were significantly higher than those of wild type (WT) mice"]. **Negative only.**
+- **PMID:26166748** (Cell Metab 2015) — [source: PMID:26166748 "Chronic cold exposure-induced accumulation of M2 macrophages, activation of beige cells, and thermogenic program were markedly impaired in scWAT of adiponectin knockout (ADN KO) mice"]. **Positive only.**
 
 **The defect is upstream, not in the human ISS.** Querying mouse `Q60994`
 (fully paginated, 190 annotations) shows `GO:0120162` **IMP** from *both*
@@ -163,8 +156,7 @@ are judged per partner, as they should be:
 
 - **`P01127` PDGFB / PMID:12070119** → `MODIFY` to `GO:0019838 growth factor
   binding`. This is a hypothesis-led human experiment with a measured, selective
-  binding [PMID:12070119 *"Adiponectin specifically bound to (125)I-PDGF-BB and
-  significantly inhibited the association of (125)I-PDGF-BB with HASMCs"*] and
+  binding [source: PMID:12070119 "Adiponectin specifically bound to (125)I-PDGF-BB and significantly inhibited the association of (125)I-PDGF-BB with HASMCs"] and
   an explicit negative control against PDGF-AA and HB-EGF.
 - **`Q96A54` ADIPOR1 / PMID:16622416** → `MODIFY` to `GO:0005102 signaling
   receptor binding`. The reciprocal row exists on ADIPOR1. Caveat recorded: this
@@ -210,9 +202,7 @@ A coherent class, and the largest single group of `MODIFY`s:
 | `GO:0009967` positive regulation of signal transduction | `GO:0033211` adiponectin-activated signaling pathway |
 
 Adiponectin has no catalytic activity; it changes the rate at which responding
-cells oxidise fat and consume glucose, via AdipoR1/R2 and AMPK [PMID:12368907
-*"stimulation of glucose utilization and fatty-acid oxidation by Ad occurs
-through activation of AMPK"*]. The regulation-grade terms already exist and
+cells oxidise fat and consume glucose, via AdipoR1/R2 and AMPK [source: PMID:12368907 "stimulation of glucose utilization and fatty-acid oxidation by Ad occurs through activation of AMPK"]. The regulation-grade terms already exist and
 ADIPOQ already carries several of them, so these are grain corrections with no
 loss of content. The same conflation exists upstream — mouse Adipoq holds
 `GO:0006006` by IDA/IMP and `GO:0019395` by IDA — so it is a shared MGI/UniProt
@@ -236,11 +226,8 @@ Measured, not asserted (`receptor_coverage` in `results.json`):
 | **T-cadherin CDH13 `P55290`** | **no** | **0** of 60 |
 
 T-cadherin is the established receptor for hexameric and HMW adiponectin
-[PMID:15210937 *"We identified T-cadherin as a receptor for the hexameric and
-high-molecular-weight species of adiponectin but not for the trimeric or
-globular species"*] and mediates the M2-macrophage recruitment in PMID:26166748
-[PMID:26166748 *"adiponectin was recruited to the cell surface of M2 macrophages
-via its binding partner T-cadherin"*]. Neither gene records the other.
+[source: PMID:15210937 "We identified T-cadherin as a receptor for the hexameric and high-molecular-weight species of adiponectin but not for the trimeric or globular species"] and mediates the M2-macrophage recruitment in PMID:26166748
+[source: PMID:26166748 "adiponectin was recruited to the cell surface of M2 macrophages via its binding partner T-cadherin"]. Neither gene records the other.
 
 **Why I did not simply propose `GO:0045296 cadherin binding`:** its definition
 is *"Binding to cadherin, a type I membrane protein involved in cell adhesion"*,
@@ -388,5 +375,5 @@ from main, three added, and the two pre-existing duplicates intact.
 ## 2026-11-04 ORGANELLES ER batch 1 (endoplasmic reticulum rows)
 
 - Rows: one GO:0005783 row (ISS GO_REF:0000024 from mouse Q60994, located_in, KEEP_AS_NON_CORE). No ER sub-compartment row.
-- Source check: current mouse Q60994 UniProt subcellular location is only "Secreted {ECO:0000269|PubMed:23209641}" (fetched 2026-11-04 from rest.uniprot.org, not stored), but QuickGO lists an MGI IDA for mouse Q60994 to GO:0005783 from PMID:10444069 (fetched into publications/, full text). That paper shows endogenous ACRP30 in 3T3-L1 adipocytes partly in the ER [PMID:10444069 "whereas some ACRP30 staining overlaps with that of GRP94, and is presumably in the ER, additional ACRP30 staining does not overlap this marker and likely represents protein in peripheral storage vesicles"] and [PMID:10444069 "Thus, the data suggest that insulin stimulates movement of ACRP30 out of the ER."].
+- Source check: current mouse Q60994 UniProt subcellular location is only "Secreted {ECO:0000269|PubMed:23209641}" (fetched 2026-11-04 from rest.uniprot.org, not stored), but QuickGO lists an MGI IDA for mouse Q60994 to GO:0005783 from PMID:10444069 (fetched into publications/, full text). That paper shows endogenous ACRP30 in 3T3-L1 adipocytes partly in the ER [source: PMID:10444069 "whereas some ACRP30 staining overlaps with that of GRP94, and is presumably in the ER, additional ACRP30 staining does not overlap this marker and likely represents protein in peripheral storage vesicles"] and [source: PMID:10444069 "Thus, the data suggest that insulin stimulates movement of ACRP30 out of the ER."].
 - Outcome: KEEP_AS_NON_CORE kept (a real biosynthetic pool shown in the native cell type, so not MARK_AS_OVER_ANNOTATED); reason extended, PMID:10444069 added as reference. No NEW ER lumen row: cleaved signal peptide, no C-terminal retrieval motif (chain ends HDTN), the pool is transit, not residence.

@@ -28,48 +28,48 @@ entries use mature numbering.
 
 **Plasma carrier of glucocorticoids and progesterone.** CBG is a liver-made secreted glycoprotein that
 carries most circulating cortisol.
-[PMID:3299377 "CBG mRNA is relatively abundant in the liver but is also present in the lung, testis, and kidney"]
-[PMID:24424442 "Corticosteroid-binding globulin (CBG) binds more than 90% of circulating cortisol and is a non-inhibitory member of the family of serine protease inhibitors (SERPINS)"]
-[PMID:19011238 "Corticosteroid-binding globulin (CBG) is a non-inhibitory serine proteinase inhibitor (serpin) that transports cortisol and progesterone in blood"]
-[PMID:7195404 "The binding affinities of 21 endogenous steroids for both testosterone-binding globulin (TeBG) and corticosteroid-binding globulin (CBG) were determined under equilibrium conditions"]
-[Reactome:R-HSA-1449687 "functions as a plasma transporter of corticosteroids such as progesterone, aldosterone, cortisol and 11-deoxycorticosterone"]
+[source: PMID:3299377 "CBG mRNA is relatively abundant in the liver but is also present in the lung, testis, and kidney"]
+[source: PMID:24424442 "Corticosteroid-binding globulin (CBG) binds more than 90% of circulating cortisol and is a non-inhibitory member of the family of serine protease inhibitors (SERPINS)"]
+[source: PMID:19011238 "Corticosteroid-binding globulin (CBG) is a non-inhibitory serine proteinase inhibitor (serpin) that transports cortisol and progesterone in blood"]
+[source: PMID:7195404 "The binding affinities of 21 endogenous steroids for both testosterone-binding globulin (TeBG) and corticosteroid-binding globulin (CBG) were determined under equilibrium conditions"]
+[source: Reactome:R-HSA-1449687 "functions as a plasma transporter of corticosteroids such as progesterone, aldosterone, cortisol and 11-deoxycorticosterone"]
 
 **A serpin that is a protease substrate, not an inhibitor.** The serpin fold was recognised from the
-cDNA [PMID:3299377 "there is a remarkable similarity between the amino acid sequences of CBG and of alpha 1-antitrypsin"],
+cDNA [source: PMID:3299377 "there is a remarkable similarity between the amino acid sequences of CBG and of alpha 1-antitrypsin"],
 but the one direct test shows no inhibition:
-[PMID:2370299 "unlike A1-PI, CBG does not alter the activity of this enzyme, but is cleaved by it at a single location close to its carboxy-terminus, and this reduces its molecular size by 5 kDa with the concomitant release of more than 80% of CBG-bound cortisol"].
+[source: PMID:2370299 "unlike A1-PI, CBG does not alter the activity of this enzyme, but is cleaved by it at a single location close to its carboxy-terminus, and this reduces its molecular size by 5 kDa with the concomitant release of more than 80% of CBG-bound cortisol"].
 Neutrophil elastase cuts the reactive-centre loop (RCL) at Val344-Thr345 (mature)
-[PMID:38042488 "rapidly and specifically cleaves the RCL at Val344–Thr345"]; chymotrypsin and
+[source: PMID:38042488 "rapidly and specifically cleaves the RCL at Val344–Thr345"]; chymotrypsin and
 *Pseudomonas aeruginosa* LasB also cut the loop
-[PMID:24424442 "Here we show, for the first time, rapid chymotrypsin cleavage of the RCL of CBG"]
-[PMID:24848868 "Among the bacteria tested, medium from Pseudomonas aeruginosa actively disrupted the cortisol-binding activity of CBG"].
+[source: PMID:24424442 "Here we show, for the first time, rapid chymotrypsin cleavage of the RCL of CBG"]
+[source: PMID:24848868 "Among the bacteria tested, medium from Pseudomonas aeruginosa actively disrupted the cortisol-binding activity of CBG"].
 
 **Serpin S-to-R transition repurposed as a hormone-release switch.** Cleavage inserts the loop into
 beta-sheet A and lowers steroid affinity through helix D and its connecting loop.
-[PMID:18513745 "CBG has adapted an allosteric mechanism of the serpins to allow equilibrated release of the hormones by a flip-flop movement of the intact reactive loop into and out of the beta-sheet"]
-[PMID:17644521 "complete insertion of the proteolytically cleaved RCL into the serpin fold occurs in concert with a displacement and unwinding of helix D that would disrupt the steroid-binding site"]
-[PMID:21325280 "a much larger effect occurs allosterically due to stretching of the connecting loop to the top of the D helix (hD)"]
+[source: PMID:18513745 "CBG has adapted an allosteric mechanism of the serpins to allow equilibrated release of the hormones by a flip-flop movement of the intact reactive loop into and out of the beta-sheet"]
+[source: PMID:17644521 "complete insertion of the proteolytically cleaved RCL into the serpin fold occurs in concert with a displacement and unwinding of helix D that would disrupt the steroid-binding site"]
+[source: PMID:21325280 "a much larger effect occurs allosterically due to stretching of the connecting loop to the top of the D helix (hD)"]
 Affinity also falls with temperature, so fever releases cortisol
-[PMID:23783094 "with a doubling for every 2°C rise in body temperature"]. Whether elastase-cleaved CBG
-circulates is disputed: [PMID:30452386 "Human CBG with a NE-cleaved RCL and low affinity for steroids is absent in blood samples"].
+[source: PMID:23783094 "with a doubling for every 2°C rise in body temperature"]. Whether elastase-cleaved CBG
+circulates is disputed: [source: PMID:30452386 "Human CBG with a NE-cleaved RCL and low affinity for steroids is absent in blood samples"].
 
 **Glycosylation.** Six N-x-S/T sequons (precursor 31, 96, 176, 260, 330, 369; mature 9, 74, 154, 238, 308, 347).
 The glycan at mature Asn238 is needed for steroid binding and the one at Asn347 in the RCL tunes proteolysis.
-[PMID:29273683 "mutations of conserved N-glycosylation sites at N238 in human CBG and N230 in rat CBG disrupt steroid binding"]
-[PMID:27339896 "site-specific CBG N-glycosylation regulates the bioavailability of cortisol in inflamed environments by fine-tuning the RCL proteolysis by endogenous and exogenous elastases"]
+[source: PMID:29273683 "mutations of conserved N-glycosylation sites at N238 in human CBG and N230 in rat CBG disrupt steroid binding"]
+[source: PMID:27339896 "site-specific CBG N-glycosylation regulates the bioavailability of cortisol in inflamed environments by fine-tuning the RCL proteolysis by endogenous and exogenous elastases"]
 
 **Physiology: a buffered reservoir, not only a passive carrier.**
-[PMID:16980625 "The absence of CBG resulted in a lack of corticosterone binding activity in serum and in an approximately 10-fold increase in free corticosterone levels in CBG-null mice"]
-[PMID:16980625 "the mice exhibited increased activity of the pituitary axis of hormonal control, normal levels of gluconeogenetic enzymes, and fatigue, as well as an aggravated response to septic shock"]
-[PMID:20022933 "free corticosterone concentrations are normal at rest but present a reduced surge after stress in transcortin-deficient mice"]
-[PMID:22930537 "the impact of CBG genetic deficiency on various behavioral patterns reported previously stems from a smaller CORT reservoir in blood"]
-[PMID:21054475 "CBG null patients lack a CBG-bound pool of readily releasable cortisol"]
+[source: PMID:16980625 "The absence of CBG resulted in a lack of corticosterone binding activity in serum and in an approximately 10-fold increase in free corticosterone levels in CBG-null mice"]
+[source: PMID:16980625 "the mice exhibited increased activity of the pituitary axis of hormonal control, normal levels of gluconeogenetic enzymes, and fatigue, as well as an aggravated response to septic shock"]
+[source: PMID:20022933 "free corticosterone concentrations are normal at rest but present a reduced surge after stress in transcortin-deficient mice"]
+[source: PMID:22930537 "the impact of CBG genetic deficiency on various behavioral patterns reported previously stems from a smaller CORT reservoir in blood"]
+[source: PMID:21054475 "CBG null patients lack a CBG-bound pool of readily releasable cortisol"]
 The two mouse lines disagree on resting free corticosterone (10-fold raised in PMID:16980625, normal in
 PMID:20022933); both agree that total hormone and the stress surge are reduced.
 Local release by neutrophil elastase is supported in vivo:
-[PMID:39788946 "NE and AAT regulate local tissue glucocorticoid bioavailability in vivo"].
+[source: PMID:39788946 "NE and AAT regulate local tissue glucocorticoid bioavailability in vivo"].
 CBG also shapes adrenal development in a sex-dependent way in rodents
-[PMID:36112420 "sex differences in adrenal growth, morphology and gene expression profiles that emerge during puberty in rats are dependent on concomitant increases in plasma CBG produced by the liver"];
+[source: PMID:36112420 "sex differences in adrenal growth, morphology and gene expression profiles that emerge during puberty in rats are dependent on concomitant increases in plasma CBG produced by the liver"];
 this is an indirect, endocrine-feedback effect and is not treated as a function of the protein.
 
 ## Disease: corticosteroid-binding globulin deficiency (MIM 611489, MONDO:0012675)
@@ -78,29 +78,36 @@ All reported disease alleles are **loss of function**: either no protein (null a
 protein, or protein that binds cortisol weakly or not at all. No gain-of-function and no
 dominant-negative allele is reported, and none is expected for a monomeric carrier: heterozygotes for
 null alleles have about half the normal CBG
-[PMID:11502797 "Plasma immunoreactive corticosteroid-binding globulin was undetectable in null homozygotes, and mean corticosteroid-binding globulin levels were reduced by approximately 50%"]
-[PMID:34308089 "Plasma CBG levels were reduced approximately 50% in the proband and mother"],
+[source: PMID:11502797 "Plasma immunoreactive corticosteroid-binding globulin was undetectable in null homozygotes, and mean corticosteroid-binding globulin levels were reduced by approximately 50%"]
+[source: PMID:34308089 "Plasma CBG levels were reduced approximately 50% in the proband and mother"],
 which is a gene-dosage (haploinsufficiency) effect on the carrier pool. Inheritance is best described
 as semidominant/codominant for the biochemical trait
-[PMID:6499234 "CBG deficiency, a benign condition, is compatible with a codominant or recessive autosomal trait inheritance"].
+[source: PMID:6499234 "CBG deficiency, a benign condition, is compatible with a codominant or recessive autosomal trait inheritance"].
 
-Biochemical hallmark: low total cortisol with normal free cortisol and ACTH.
-[PMID:20610591 "All mutant homozygotes have very low total serum cortisol, but normal free serum cortisol levels"]
-[PMID:10634411 "an increase in the percentage of nonprotein-bound cortisol offsets the low cortisol levels to give approximately normal concentrations of free cortisol in serum"]
+Biochemical hallmark: low total cortisol with usually normal free cortisol and ACTH.
+[source: PMID:20610591 "normal free serum and salivary cortisol and plasma ACTH"]
+[source: PMID:10634411 "normal plasma ACTH levels (38-49 pg/mL; normal, <50 pg/mL)"]
+ACTH is not always normal: two of three CBG Lyon homozygous brothers had a baseline value above the stated
+reference range (109 pg/mL against an upper limit of 81.74; 71.75 against 63.12). The authors did not regard
+the proband's value as a significant elevation
+[source: PMID:40365551 "Baseline ACTH was mildly elevated at 109 pg/mL"]
+[source: PMID:40365551 "the lack of significant ACTH elevation argues against this"].
+[source: PMID:20610591 "All mutant homozygotes have very low total serum cortisol, but normal free serum cortisol levels"]
+[source: PMID:10634411 "an increase in the percentage of nonprotein-bound cortisol offsets the low cortisol levels to give approximately normal concentrations of free cortisol in serum"]
 Clinical picture: fatigue, chronic pain, relative hypotension, with incomplete penetrance.
-[PMID:11502797 "Homozygotes and heterozygote null mutation subjects had a high prevalence of hypotension and fatigue"]
-[PMID:21795453 "Of 12 Lyon participants (four males and eight females), eight (two males and six females) had chronic widespread pain"]
-[PMID:22013108 "often in association with fatigue and chronic pain, albeit with incomplete penetrance"]
+[source: PMID:11502797 "Homozygotes and heterozygote null mutation subjects had a high prevalence of hypotension and fatigue"]
+[source: PMID:21795453 "Of 12 Lyon participants (four males and eight females), eight (two males and six females) had chronic widespread pain"]
+[source: PMID:22013108 "often in association with fatigue and chronic pain, albeit with incomplete penetrance"]
 Penetrance is genuinely low: a secretion-defective allele carried by about 1 in 36 Han Chinese produced no
-clinical difference in pregnancy [PMID:25695888 "reported no unusual clinical symptoms"], and the original
+clinical difference in pregnancy [source: PMID:25695888 "reported no unusual clinical symptoms"], and the original
 report called the condition benign (PMID:6499234).
 
 **Open question (disease mechanism).** Why fatigue and pain arise when free cortisol is normal is
 unresolved. Candidate explanations in the literature: loss of the releasable CBG-bound pool, so the
 stress surge and local delivery are blunted (PMID:21054475, PMID:22930537, PMID:20022933); altered
-ultradian pulsatility [PMID:20610591 "The only biochemical feature to distinguish the symptomatic subject was increased cortisol pulsatility"];
+ultradian pulsatility [source: PMID:20610591 "The only biochemical feature to distinguish the symptomatic subject was increased cortisol pulsatility"];
 ascertainment bias in families found through fatigue clinics. The authors of the largest kindred say so:
-[PMID:11502797 "The mechanism of the association between fatigue and relative hypotension is not established by these studies"].
+[source: PMID:11502797 "The mechanism of the association between fatigue and relative hypotension is not established by these studies"].
 
 ## Variants placed on the protein (from `SERPINA6-bioinformatics/RESULTS.md`)
 
@@ -109,9 +116,9 @@ from its `RESULTS.md`.
 
 - Numbering check: all 20 literature variants have the reported reference residue at the converted
   position. One naming trap: the common polymorphism at canonical Ser246 was first reported the right way
-  round [PMID:1504007 "another which encodes a Ser----Ala substitution at residue 224"]; gnomAD gives
+  round [source: PMID:1504007 "another which encodes a Ser----Ala substitution at residue 224"]; gnomAD gives
   p.Ser246Ala an allele frequency of 0.48. Later papers that write "A224S" swap reference and alternate.
-  `[file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "reference and alternate are swapped relative to the UniProt canonical sequence"]`
+  [source: file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "reference and alternate are swapped relative to the UniProt canonical sequence"]
   (Until the 2026-11-28 review round the input file encoded this variant as A224S, so earlier text and the
   first history record say 19 of 20; the record is now S224A with A224S as a checked alias.)
 - "p.Gly237Val" in PMID:20610591 is mature numbering written with a p. prefix: c.776G>T changes codon 259,
@@ -145,7 +152,7 @@ from its `RESULTS.md`.
 | R64Q / R64W | p.Arg86Gln / p.Arg86Trp | normal (PMID:22337907) | third helix, 21 A | remote | benign |
 | S224A ("A224S") | p.Ser246Ala | normal affinity (PMID:1504007) | exposed strand, 17 A | common polymorphism, AF 0.48 | benign |
 
-`[file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "Of these, pairs whose side chains are in contact (<= 4.5 A, AlphaFold model): H14-H89 (3.24 A); H14-L93 (3.61 A); H89-L93 (3.01 A)"]`
+[source: file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "Of these, pairs whose side chains are in contact (<= 4.5 A, AlphaFold model): H14-H89 (3.24 A); H14-L93 (3.61 A); H89-L93 (3.01 A)"]
 
 Mechanistic reading by class:
 
@@ -163,7 +170,7 @@ Mechanistic reading by class:
 Population genetics agrees with a mild, tolerated loss of function: pLI is 0 and LOEUF is 1.06; 42
 high-confidence loss-of-function alleles are in gnomAD v4 including one homozygote for the Montevideo
 frameshift; Leuven has 3 homozygotes and A51V has 9.
-`[file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "Constraint: pLI = 0; observed/expected loss-of-function = 0.72 (90% CI 0.50-1.06; 19 observed, 26.4 expected)"]`
+[source: file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "Constraint: pLI = 0; observed/expected loss-of-function = 0.72 (90% CI 0.50-1.06; 19 observed, 26.4 expected)"]
 AlphaMissense is uninformative here: 9 of 13 experimentally defective missense variants are scored likely
 benign, including Athens W371S, which abolishes binding. The likely cause is that the gene is under
 almost no purifying selection, so sequence-based predictors see little signal.
@@ -173,11 +180,11 @@ almost no purifying selection, so sequence-based predictors see little signal.
 - **Lyon D367N severity.** PMID:10634411 measured a 4-fold affinity reduction in recombinant protein
   (CHO cells); PMID:22948765 found no measurable cortisol binding of recombinant D367N; and a third
   expression system (293-EBNA) found it nearly inactive and heat-labile
-  [PMID:20226861 "Certain mutants are almost devoid of cortisol binding activity (Q232R and CBG Lyon), some display higher sensitivity for heat inactivation (G335V, Q232R and CBG Lyon)"].
+  [source: PMID:20226861 "Certain mutants are almost devoid of cortisol binding activity (Q232R and CBG Lyon), some display higher sensitivity for heat inactivation (G335V, Q232R and CBG Lyon)"].
   Two of three recombinant studies therefore say near-null. All are abstract-level reads. The structural
   placement (buried carboxylate capping the pocket loop) fits a destabilised, heat-sensitive site.
   PMID:20226861 was pointed out by the companion dismech session and then fetched and read here; it also
-  states [PMID:20226861 "So far no CBG serpin partner protease has been identified."].
+  states [source: PMID:20226861 "So far no CBG serpin partner protease has been identified."].
 - **Resting free corticosterone in Cbg-/- mice**: 10-fold raised (PMID:16980625) versus normal (PMID:20022933).
 - **Review text error.** PMID:41180195 says of Leu93His "this mutation was named CBG A224S"; it is CBG Leuven.
 - **ClinVar.** Lyon and Leuven are "Conflicting classifications of pathogenicity"; given allele
@@ -231,7 +238,7 @@ OpenScientist.
 written without sight of the local analysis and agrees with it on every point that matters for the
 review: non-inhibitory serpin carrier, S-to-R transition repurposed for release, liver-made and
 extracellular, Lyon on the pocket wall and Leuven on helix D.
-`[file:human/SERPINA6/SERPINA6-deep-research-openscientist.md "there is no protease inhibition: the loop is a substrate that is consumed, not a bait that forms the covalent acyl-enzyme complex defining an inhibitory serpin"]`
+[source: file:human/SERPINA6/SERPINA6-deep-research-openscientist.md "there is no protease inhibition: the loop is a substrate that is consumed, not a bait that forms the covalent acyl-enzyme complex defining an inhibitory serpin"]
 Differences checked:
 
 - Its contact distances are shorter than mine (Trp371 1.85 A versus 2.87 A; Asp367 4.08 A versus 4.59 A).
@@ -249,7 +256,7 @@ Differences checked:
 It confirms, from the crystal structures and without sight of my analysis, that mature His14, His89 and
 Leu93 do not contact the steroid (9-15 A away) and that they touch each other. It rejects the stronger
 claim I had floated, that one shared helix D mechanism explains all of these variants:
-`[file:human/SERPINA6/SERPINA6-hypotheses/helix-d-allosteric-variant-cluster/openscientist.md "The claim that one shared allosteric mechanism centred on helix D explains all four substitutions is not supported as written."]`
+[source: file:human/SERPINA6/SERPINA6-hypotheses/helix-d-allosteric-variant-cluster/openscientist.md "The claim that one shared allosteric mechanism centred on helix D explains all four substitutions is not supported as written."]
 
 Its three grounds, and what I checked:
 
@@ -258,7 +265,7 @@ Its three grounds, and what I checked:
 - Tyrosine, the residue H89Y introduces, is the wild-type residue in rodent CBG. Checked in my own
   alignment after adding the count to `02_analyze.py`: rat and mouse CBG have Tyr at this position and so
   do 10 of 73 orthologues. A human-specific context must therefore be needed for H89Y to lower affinity.
-  `[file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "CBG H89Y: 10"]`
+  [source: file:human/SERPINA6/SERPINA6-bioinformatics/RESULTS.md "CBG H89Y: 10"]
 - Only His89 and Leu93 are in helix D; His14 is in the N-terminal segment that packs against it and that
   carries steroid contacts Ala18, Ser19 and Val22. The report proposes that the coupling runs through this
   N-terminal segment and the Phe369-Thr370 strand next to His368 and Trp371, not through the helix D
@@ -275,10 +282,10 @@ report finds the cluster partly solvent-exposed in the cleaved crystal structure
 `SERPINA6-hypotheses/function-hypothesis-go-0004867/openscientist.md`. The job was given only the term,
 its IBA evidence and the reference, with no review decision. Verdict: over-annotated, refuted at the level
 of direct activity, which matches the REMOVE on the three rows.
-`[file:human/SERPINA6/SERPINA6-hypotheses/function-hypothesis-go-0004867/openscientist.md "It does not inhibit serine proteases. CBG is the substrate in every protease experiment published on it"]`
+[source: file:human/SERPINA6/SERPINA6-hypotheses/function-hypothesis-go-0004867/openscientist.md "It does not inhibit serine proteases. CBG is the substrate in every protease experiment published on it"]
 
 - It surfaced a primary source my search missed, which I fetched and read:
-  [PMID:3143075 "Apparently evolution has completely adapted the serpin structure for its new role in these proteins as a transport agent, as there is no evidence of any retained protease inhibitory activity."]
+  [source: PMID:3143075 "Apparently evolution has completely adapted the serpin structure for its new role in these proteins as a transport agent, as there is no evidence of any retained protease inhibitory activity."]
   This is now cited on the removed rows.
 - It agrees with the local analysis on the register (P1 = mature Thr349-Ser350; elastase cuts P6-P5).
 - Its caveat is fair and is adopted: the refutation rests on an explicit negative statement, the
@@ -288,3 +295,11 @@ of direct activity, which matches the REMOVE on the three rows.
   IBA, including SERPINA7, AGT, SERPINB11, SERPINF1 and SERPINH1; the reactive-bond residue is conserved
   in only 12 of 22 SERPINA6 species. It also warns that rat CBG behaves differently (PMID:23300763), so
   the human result should not be transferred across species without checking.
+
+## Reconciliation with the dismech entry (2026-12-18)
+
+Compared with `kb/disorders/Corticosteroid-Binding_Globulin_Deficiency.yaml` in dismech. Core function kept.
+The free cortisol response to stress or ACTH has been measured only in single patients and differs between them:
+high in a symptomatic Lyon heterozygote [source: PMID:17245537 "abnormal high saliva cortisol levels following a standardized stress test"], and in three Lyon homozygous brothers low in the proband, high in an asymptomatic
+sibling [source: PMID:40365551 "low baseline and stimulated serum cortisol and high baseline and stimulated salivary cortisol"] and normal in a symptomatic sibling [source: PMID:40365551 "high baseline and normal stimulated salivary cortisol"]. The abstract of PMID:40365551 describes both siblings as asymptomatic with normal values; its
+Results do not, and the Results are followed.

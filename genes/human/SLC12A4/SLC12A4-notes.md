@@ -7,9 +7,9 @@
 
 ## Core molecular function
 - Mediates electroneutral K+:Cl- symport (cotransport), activated by cell swelling (hypotonic). Net K+ and Cl- EFFLUX under physiological gradients → regulatory volume decrease / cell-volume homeostasis.
-  - [PMID:10913127 "Both KCCs express minimal K(+)-Cl(-) cotransport under isotonic conditions, with significant activation by cell swelling under hypotonic conditions."]; Km(K+) ≈ 25.5 mM.
+  - [source: PMID:10913127 "Both KCCs express minimal K(+)-Cl(-) cotransport under isotonic conditions, with significant activation by cell swelling under hypotonic conditions."]; Km(K+) ≈ 25.5 mM.
   - UniProt CATALYTIC ACTIVITY: K+(in) + chloride(in) = K+(out) + chloride(out) (RHEA:72427); EXP PMID:10913127, IDA PMID:34031912, PMID:35759661.
-  - [PMID:34031912 "Potassium-coupled chloride transporters (KCCs) play crucial roles in regulating cell volume and intracellular chloride concentration."]
+  - [source: PMID:34031912 "Potassium-coupled chloride transporters (KCCs) play crucial roles in regulating cell volume and intracellular chloride concentration."]
 - GO MF: GO:0015379 potassium:chloride symporter activity (verified OLS: K+(out)+Cl-(out)=K+(in)+Cl-(in)).
 
 ## Localization
@@ -18,7 +18,7 @@
 - GO:0005765 lysosomal membrane (HDA, PMID:17897319, lysosomal proteomics) — peripheral; KCCs undergo lysosomal trafficking/degradation (KCC2 PKC site → lysosomal degradation, 34031912). Keep as non-core.
 
 ## Regulation
-- ATP/ADP-binding pocket in the CTD (IDA PMID:34031912) — regulatory, NOT the energy source (secondary active transporter uses K+ gradient). [PMID:34031912 "we map additional phosphorylation sites as well as a previously unknown ATP/ADP-binding pocket in the large C-terminal domain"]. ATP bound via backbone to V730, side chains K699/K707.
+- ATP/ADP-binding pocket in the CTD (IDA PMID:34031912) — regulatory, NOT the energy source (secondary active transporter uses K+ gradient). [source: PMID:34031912 "we map additional phosphorylation sites as well as a previously unknown ATP/ADP-binding pocket in the large C-terminal domain"]. ATP bound via backbone to V730, side chains K699/K707.
 - Phospho-regulated (SPAK/OSR1; WNK3 inhibits — PMID:21613606). Inhibited under isotonic conditions.
 
 ## Annotation decisions (summary)

@@ -24,7 +24,7 @@ produced. Literature was gathered directly from PubMed and cached with `just fet
 - Horse-wide (all models) 17-aa insertion after human 216 and 33-aa C-terminal extension.
 
 ### Literature (human/mouse IRF9, same PANTHER subfamily)
-- ISGF3 gamma (IRF9) is the DNA recognition subunit of ISGF3 [PMID:1630447 "ISGF3 gamma serves as the DNA recognition subunit"].
+- ISGF3 gamma (IRF9) is the DNA recognition subunit of ISGF3 [source: PMID:1630447 "ISGF3 gamma serves as the DNA recognition subunit"].
 - Irf9-null mice: type I and II IFN responses impaired, no ISRE binding [PMID:9078371].
 - IRF9 IAD binds the STAT2 coiled-coil domain; interface required for ISGF3 function [PMID:29317535].
 - Human IRF9 loss-of-function: no ISGF3 formation, impaired antiviral control, severe influenza [PMID:30143481].

@@ -16,33 +16,20 @@ No deep-research provider was available; this is my own literature review
 
 - Identified in a twitching-motility transposon screen; pilM-P mutants lack
   functional fimbriae (twitching, fimbria-specific phage, EM), and PilM shares
-  motifs with FtsA/MreB/actin ATPase domains [PMID:7565110 "PilM-P were found
-  to be required for fimbrial biogenesis by complementation studies using
-  twitching motility and sensitivity to fimbrial-specific phage as indicators
-  of the presence of functional fimbriae"].
+  motifs with FtsA/MreB/actin ATPase domains [source: PMID:7565110 "PilM-P were found to be required for fimbrial biogenesis by complementation studies using twitching motility and sensitivity to fimbrial-specific phage as indicators of the presence of functional fimbriae"].
 - PilM/N/O/P form an inner-membrane alignment subcomplex; PilM, although
   nominally cytoplasmic, co-fractionates with the inner membrane; loss of any
-  component destabilises the others and the PilQ secretin [PMID:19857645
-  "all four proteins, including the nominally cytoplasmic PilM, colocalized to
-  the inner membrane"].
-- The cytoplasmic N-terminal tail of PilN binds PilM [PMID:23457250 "the
-  N-terminal cytoplasmic tail of PilN binds to the actin-like protein PilM,
-  thereby connecting all cellular compartments via the PilMNOPQ protein
-  interaction network"].
+  component destabilises the others and the PilQ secretin [source: PMID:19857645 "all four proteins, including the nominally cytoplasmic PilM, colocalized to the inner membrane"].
+- The cytoplasmic N-terminal tail of PilN binds PilM [source: PMID:23457250 "the N-terminal cytoplasmic tail of PilN binds to the actin-like protein PilM, thereby connecting all cellular compartments via the PilMNOPQ protein interaction network"].
 - Crystal structures of P. aeruginosa PilM and PilM-PilN(1-12) chimera: PilM
   binds ATP; PilN binding monomerises PilM and closes the domain around the
   ATP site; PilM binds PilB and PilT directly (pull-down) and PilC by
-  two-hybrid [PMID:27022027 "Pull-down experiments demonstrated direct
-  interactions of PilM with PilB and PilT"].
-- Thermus PilM binds ATP but no ATP hydrolysis was detected [PMID:21596754
-  "We find no evidence for the catalysis of ATP hydrolysis by PilM"];
-  Myxococcus PilM-N(1-16) binds but does not hydrolyse ATP [PMID:26851283
-  "PilM-N(1-16) was isolated as a monomer that bound but did not hydrolyze ATP"].
+  two-hybrid [source: PMID:27022027 "Pull-down experiments demonstrated direct interactions of PilM with PilB and PilT"].
+- Thermus PilM binds ATP but no ATP hydrolysis was detected [source: PMID:21596754 "We find no evidence for the catalysis of ATP hydrolysis by PilM"];
+  Myxococcus PilM-N(1-16) binds but does not hydrolyse ATP [source: PMID:26851283 "PilM-N(1-16) was isolated as a monomer that bound but did not hydrolyze ATP"].
   So PilM is an ATP-binding, not an ATPase, protein.
 - pilM deletion blocks PilNO disulfide heterodimer formation in vivo
-  [PMID:27474743 "Deletion of genes encoding alignment subcomplex components,
-  PilM or PilP, but not other T4P components, including the motor ATPases PilB
-  or PilT, blocked in vivo formation of disulfide-bonded PilNO heterodimers"].
+  [source: PMID:27474743 "Deletion of genes encoding alignment subcomplex components, PilM or PilP, but not other T4P components, including the motor ATPases PilB or PilT, blocked in vivo formation of disulfide-bonded PilNO heterodimers"].
 
 Summary: PilM is the cytoplasmic, ATP-binding, actin-like component of the
 PilMNOP alignment subcomplex of the type IVa pilus machine. It docks on the

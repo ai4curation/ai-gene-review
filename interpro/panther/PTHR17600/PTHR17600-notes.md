@@ -1,0 +1,7 @@
+# Boca/MESD receptor-folding chaperones
+
+The 40 C-terminal residues of the mouse Q9ERE7 precursor align to 40 residues in chicken Q5ZKK4 and human Q14696, with 25 and 31 identities respectively. Only eight of these mouse positions align to residues of fly Boca Q8T9B6. Human, mouse and chicken all end in REDL. A conserved tail supports sequence continuity across the amniote node. The avian mature-receptor binding activity remains inferred.
+
+Compared the reviewed canonical UniProt precursor sequences by pairwise global alignment to mouse. Match score 2, mismatch −1, gap opening −8, gap extension −0.5. Counts use the final 40 mouse positions and count identities on paired nongap columns. Fly Boca retains an ER retrieval signal (KDEL) despite the much shorter tail. [Human](https://www.uniprot.org/uniprotkb/Q14696/entry) · [Mouse](https://www.uniprot.org/uniprotkb/Q9ERE7/entry) · [Chicken](https://www.uniprot.org/uniprotkb/Q5ZKK4/entry) · [Fly](https://www.uniprot.org/uniprotkb/Q8T9B6/entry)
+
+In fly S2 cells mouse Mesd rescued the secretion defect of LpR2 constructs upon Boca depletion. The mature mouse-protein binding study assigns a separate role to the C-terminal region in binding mature LRP6. This distinguishes conserved ER chaperoning from an extracellular association of the mammalian protein. [Cross-species rescue](https://pubmed.ncbi.nlm.nih.gov/15014448/) · [Mature receptor binding](https://pubmed.ncbi.nlm.nih.gov/16263759/)

@@ -11,8 +11,7 @@
 - mRNA binding (IBA, IDA): ACCEPT. Each row is as precise as its own evidence (family
   IBD; poly(A) interactome capture). The specific activity, mRNA 5'-UTR binding, is added
   as NEW (IDA, PMID:21457370 recombinant protein binding to petL 5' UTR
-  [PMID:21457370 "these putative elements
-were recognized by recombinant PGR3 in vitro"]; PMID:33439244 petL/ndhG 5' UTR binding).
+  [source: PMID:21457370 "these putative elements were recognized by recombinant PGR3 in vitro"]; PMID:33439244 petL/ndhG 5' UTR binding).
 - RNA stabilization -> MODIFY to mRNA stabilization (petL operon mRNA; rpl16-rpl14 3' end).
 - translation / plastid translation (acts_upstream_of_or_within) -> MODIFY to positive
   regulation of translation; PGR3 activates translation of petL, ndhG, rps8 by binding

@@ -7,13 +7,9 @@
   the P67877 UniProtKB/Swiss-Prot entry and local publication caches.
 - GP29 is the Brugia cuticular glutathione-peroxidase homolog. The primary cloning abstract identifies
   gp29 as the major soluble cuticular glycoprotein of lymphatic filariae and as a homolog of glutathione
-  peroxidase, with a predicted signal peptide and two N-linked glycosylation sites [PMID:1631065, "We
-  have cloned and identified the major cuticular glycoprotein (gp29) of lymphatic filarial nematode
-  parasites as a homolog of the antioxidant enzyme glutathione peroxidase."].
+  peroxidase, with a predicted signal peptide and two N-linked glycosylation sites [source: PMID:1631065 "We have cloned and identified the major cuticular glycoprotein (gp29) of lymphatic filarial nematode parasites as a homolog of the antioxidant enzyme glutathione peroxidase."].
 - The modeling paper provides the directly quoteable tetramer evidence for Brugia spp. gp29 but does
-  not biochemically measure B. malayi P67877 substrate preference in the cached abstract [PMID:7681545,
-  "Experimental data showed that Brugia spp. gp29 has four subunits, and a tetrameric form of gp29 has
-  also been modelled."].
+  not biochemically measure B. malayi P67877 substrate preference in the cached abstract [source: PMID:7681545 "Experimental data showed that Brugia spp. gp29 has four subunits, and a tetrameric form of gp29 has also been modelled."].
 - P67877 has a cysteine-type catalytic center: UniProt marks residue 74 as the active site, and the SQ
   block places residue 74 on the cysteine in the local ATYCAYT motif.
 - The closest activity lead is the Brugia pahangi gp29 paper whose title reports heterologous membrane
@@ -25,9 +21,7 @@
   [PMID:8459826].
 - Direct B. malayi excretory-secretory proteomics detected P67877 in microfilarial, adult-female and
   adult-male ESP, supporting extracellular-region annotation and the host-interface antioxidant model
-  [PMID:18958170, "gp29 (P67877), a glutathione peroxidase believed to act as a lipid hydroperoxidase,
-  protecting parasite membranes from peroxidation caused by oxygen free radicals [66]-[68], was
-  identified in all 3 ESP sets."].
+  [source: PMID:18958170 "gp29 (P67877), a glutathione peroxidase believed to act as a lipid hydroperoxidase, protecting parasite membranes from peroxidation caused by oxygen free radicals [66]-[68], was identified in all 3 ESP sets."].
 - C. elegans gpx-5 is the existing worm ortholog review to cross-check. Its review is rightly conservative:
   P67877 and GPX-5 are both cysteine-type GPx-fold proteins without direct reductant assays. The B. malayi
   entry is reviewed in Swiss-Prot and carries EC 1.11.1.9, but that line is untagged, so the safer core

@@ -11,10 +11,10 @@ group from the sn-1 position of **phosphatidylcholine (lecithin)** onto
 **all-trans-retinol**, producing **all-trans-retinyl esters** (the storage form of
 vitamin A and the substrate for the RPE65 isomerohydrolase).
 
-- [file:human/LRAT/LRAT-uniprot.txt "Transfers the acyl group from the sn-1 position of phosphatidylcholine to all-trans retinol, producing all-trans retinyl esters (PubMed:9920938). Retinyl esters are storage forms of vitamin A"]
-- [PMID:9920938 "The enzyme responsible for conversion of all-trans-retinol into retinyl esters, the lecithin retinol acyltransferase (LRAT) has been characterized at the molecular level."]
-- [PMID:9920938 HPLC of product from LRAT-transfected HEK-293 cells: "[3H]all-trans-retinol into authentic [3H]all-trans-retinyl palmitate"] — confirms all-trans-retinol → retinyl palmitate.
-- [PMID:10819989 "The membrane-bound enzyme catalyzes the transfer of an acyl group from the sn-1 position of lecithin to vitamin A to generate retinyl esters."]
+- [source: file:human/LRAT/LRAT-uniprot.txt "Transfers the acyl group from the sn-1 position of phosphatidylcholine to all-trans retinol, producing all-trans retinyl esters (PubMed:9920938). Retinyl esters are storage forms of vitamin A"]
+- [source: PMID:9920938 "The enzyme responsible for conversion of all-trans-retinol into retinyl esters, the lecithin retinol acyltransferase (LRAT) has been characterized at the molecular level."]
+- [source: PMID:9920938 "[3H]all-trans-retinol into authentic [3H]all-trans-retinyl palmitate"] (HPLC of product from LRAT-transfected HEK-293 cells) — confirms all-trans-retinol → retinyl palmitate.
+- [source: PMID:10819989 "The membrane-bound enzyme catalyzes the transfer of an acyl group from the sn-1 position of lecithin to vitamin A to generate retinyl esters."]
 
 EC 2.3.1.135 = phosphatidylcholine--retinol O-acyltransferase. GO:0047173
 (phosphatidylcholine-retinol O-acyltransferase activity) is the precise MF term and
@@ -31,9 +31,9 @@ informative sibling of GO:0047173 under GO:0008374 (O-acyltransferase activity).
 LRAT is a **thiol acyltransferase**; Cys161 is the essential catalytic nucleophile
 (forms an acyl-thioester intermediate). Cys168 also matters (C168A dead, C168S
 active); Cys182/Cys208 are dispensable.
-- [PMID:10819989 "The activities of the C161A and C168A mutants are virtually nil."]
-- [PMID:10819989 "LRAT is a thiol acyltransferase"]
-- [PMID:10819989 "C161 may be the essential nucleophilic residue critical for catalysis."]
+- [source: PMID:10819989 "The activities of the C161A and C168A mutants are virtually nil."]
+- [source: PMID:10819989 "LRAT is a thiol acyltransferase"]
+- [source: PMID:10819989 "C161 may be the essential nucleophilic residue critical for catalysis."]
 - UniProt ACT_SITE annotations: Cys161 "Acyl-thioester intermediate"; His60/Cys72 catalytic (PROSITE PRU01283).
 
 ## Localization
@@ -42,9 +42,9 @@ Endoplasmic reticulum membrane; single-pass membrane protein. Also rough ER,
 endosome/multivesicular body, and perinuclear cytoplasm (by similarity to rodent
 orthologs, in hepatic stellate cells and endothelial cells). Topology: cytoplasmic
 1-194, TM 195-215, lumenal 216-230.
-- [file:human/LRAT/LRAT-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"]
-- [file:human/LRAT/LRAT-uniprot.txt "Single-pass membrane protein"]
-- [file:human/LRAT/LRAT-uniprot.txt "Endosome, multivesicular body"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "Single-pass membrane protein"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "Endosome, multivesicular body"]
 
 The MVB/perinuclear/rough-ER localizations are ISS/IEA transferred from rat
 Q9JI61, based on observations in hepatic stellate cells (retinoid-storing cells)
@@ -52,7 +52,7 @@ Q9JI61, based on observations in hepatic stellate cells (retinoid-storing cells)
 
 ## Biological role / pathway
 
-- PATHWAY: retinol (vitamin A) metabolism [file:human/LRAT/LRAT-uniprot.txt "PATHWAY: Cofactor metabolism; retinol metabolism."]
+- PATHWAY: retinol (vitamin A) metabolism [source: file:human/LRAT/LRAT-uniprot.txt "PATHWAY: Cofactor metabolism; retinol metabolism."]
 - Provides retinyl-ester substrate for RPE65 isomerohydrolase in the RPE → 11-cis-retinal
   chromophore regeneration; critical for vision (visual/retinoid cycle).
 - Retinoid storage in liver (hepatic stellate cells) and intestine.
@@ -64,14 +64,14 @@ Q9JI61, based on observations in hepatic stellate cells (retinoid-storing cells)
 
 High in testis and liver, then RPE, small intestine, prostate, pancreas, colon; low
 in brain. In liver localizes to hepatic stellate cells and endothelial cells.
-- [file:human/LRAT/LRAT-uniprot.txt "Found at high levels in testis and liver, followed by"]
-- [file:human/LRAT/LRAT-uniprot.txt "retinal pigment epithelium, small intestine, prostate, pancreas and"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "Found at high levels in testis and liver, followed by"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "retinal pigment epithelium, small intestine, prostate, pancreas and"]
 
 ## Disease
 
 Biallelic LRAT loss-of-function variants cause **Leber congenital amaurosis 14
 (LCA14, MIM:613341)** / early-onset severe retinal dystrophy / retinitis pigmentosa.
-- [file:human/LRAT/LRAT-uniprot.txt "Leber congenital amaurosis 14 (LCA14)"]
+- [source: file:human/LRAT/LRAT-uniprot.txt "Leber congenital amaurosis 14 (LCA14)"]
 - Variants: S175R (LCA14, loss of function; PMID:11381255), P173L (PMID:17011878).
 - LCA14 / RP references: PMID:11381255, PMID:17011878, PMID:18055821.
 

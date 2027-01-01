@@ -71,4 +71,4 @@ prose (it appears in the proteome dataset), consistent with an HTP localization 
 
 ## 2026-10-11 completion pass (claude-code)
 
-Core MF now contributes_to GO:0097269, matching the curated IDA qualifier and PDSS2. The activity is a property of the PDSS1/PDSS2 heterotetramer [PMID:16262699 "indicates that they consist of heterotetramers"]. Note that GO:0008412 is the COQ2 4-hydroxybenzoate polyprenyltransferase, not PDSS. Status COMPLETE.
+Core MF now contributes_to GO:0097269, matching the curated IDA qualifier and PDSS2. The activity is a property of the PDSS1/PDSS2 heterotetramer [source: PMID:16262699 "indicates that they consist of heterotetramers"]. Note that GO:0008412 is the COQ2 4-hydroxybenzoate polyprenyltransferase, not PDSS. Status COMPLETE.

@@ -3,7 +3,7 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMTN (amelotin) is a secreted enamel basal-lamina protein that promotes hydroxyapatite mineralization.
-- **HA binding:** [PMID:25407797 "The binding affinity of rh-AMTN to HA was found to be comparable to that of amelogenin, the major protein of the forming enamel matrix."]
+- **HA binding:** [source: PMID:25407797 "The binding affinity of rh-AMTN to HA was found to be comparable to that of amelogenin, the major protein of the forming enamel matrix."]
 
 Decisions:
 - **NEW GO:0046848 hydroxyapatite binding (IDA, PMID:25407797).** The ND molecular_function row is REMOVEd as superseded (changed from MODIFY in round 1, following the TIMM21/HSCB precedent).

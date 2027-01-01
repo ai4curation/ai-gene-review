@@ -27,22 +27,22 @@ not have.
 ### PMID:9001210 (Liu, Stanton, Wu, Piwnica-Worms, Mol Cell Biol 1997) — abstract only in cache
 
 - Dual specificity + Thr14 preference + cyclin dependence:
-  [PMID:9001210 "report the isolation of a novel human cDNA encoding a dual-specificity protein kinase (designated Myt1Hu) that preferentially phosphorylates Cdc2 on threonine 14 in a cyclin-dependent manner"]
-- Site logic: [PMID:9001210 "phosphorylation of threonine 14 and tyrosine 15 is inhibitory"]
+  [source: PMID:9001210 "report the isolation of a novel human cDNA encoding a dual-specificity protein kinase (designated Myt1Hu) that preferentially phosphorylates Cdc2 on threonine 14 in a cyclin-dependent manner"]
+- Site logic: [source: PMID:9001210 "phosphorylation of threonine 14 and tyrosine 15 is inhibitory"]
   (versus Thr161, which is activating).
-- Localisation: [PMID:9001210 "Myt1Hu localizes to the endoplasmic reticulum and Golgi complex in HeLa cells"]
+- Localisation: [source: PMID:9001210 "Myt1Hu localizes to the endoplasmic reticulum and Golgi complex in HeLa cells"]
 - Membrane anchor, and the origin of every "nucleus" annotation in this record:
-  [PMID:9001210 "A stretch of hydrophobic and uncharged amino acids located outside the catalytic domain of Myt1Hu is the likely membrane-targeting domain, as its deletion results in the localization of Myt1Hu primarily to the nucleus"]
+  [source: PMID:9001210 "A stretch of hydrophobic and uncharged amino acids located outside the catalytic domain of Myt1Hu is the likely membrane-targeting domain, as its deletion results in the localization of Myt1Hu primarily to the nucleus"]
   — note this is the **mutant**; wild-type protein is not nuclear.
 
 ### PMID:9268380 (Booher, Holman, Fattaey, JBC 1997) — abstract only in cache
 
 - Substrate restriction (the basis of the IDA rows for GO:0004674 and GO:0010972):
-  [PMID:9268380 "We find that human Myt1 phosphorylates and inactivates Cdc2-containing cyclin complexes but not complexes containing Cdk2 or Cdk4"]
+  [source: PMID:9268380 "We find that human Myt1 phosphorylates and inactivates Cdc2-containing cyclin complexes but not complexes containing Cdk2 or Cdk4"]
 - Membrane residence throughout the cycle — decisive against nuclear annotations:
-  [PMID:9268380 "Analysis of endogenous Myt1 demonstrates that it remains membrane-bound throughout the cell cycle"]
-- Mitotic downregulation: [PMID:9268380 "its kinase activity decreased during M phase arrest, when Myt1 became hyperphosphorylated"]
-- Conclusion: [PMID:9268380 "Myt1 inhibits mitosis due to its specificity for Cdc2.cyclin complexes"]
+  [source: PMID:9268380 "Analysis of endogenous Myt1 demonstrates that it remains membrane-bound throughout the cell cycle"]
+- Mitotic downregulation: [source: PMID:9268380 "its kinase activity decreased during M phase arrest, when Myt1 became hyperphosphorylated"]
+- Conclusion: [source: PMID:9268380 "Myt1 inhibits mitosis due to its specificity for Cdc2.cyclin complexes"]
 
 ### PMID:10373560 (Liu, Rothblum-Oviatt, Ryan, Piwnica-Worms, Mol Cell Biol 1999) — full text in cache
 
@@ -50,20 +50,20 @@ This is the only full-text primary paper available, and it is also the IntAct so
 the CDK1 (P06493) and CCNB1 (P14635) interaction rows. It does far more than record a
 binary interaction:
 
-- [PMID:10373560 "The COOH-terminal 63 amino acids of Myt1 were identified as a Cdc2-cyclin B1 interaction domain"]
+- [source: PMID:10373560 "The COOH-terminal 63 amino acids of Myt1 were identified as a Cdc2-cyclin B1 interaction domain"]
 - Residue-level mapping of an RXL motif:
-  [PMID:10373560 "cyclin B1 coimmunoprecipitated with wild-type Myt1 (lane 2) but not the mutant form of Myt1 (lane 3), indicating that residues R, N, and L at positions 486, 487, and 488, respectively, are important for cyclin B1 binding"]
+  [source: PMID:10373560 "cyclin B1 coimmunoprecipitated with wild-type Myt1 (lane 2) but not the mutant form of Myt1 (lane 3), indicating that residues R, N, and L at positions 486, 487, and 488, respectively, are important for cyclin B1 binding"]
 - Docking is required for catalysis:
-  [PMID:10373560 "deletion of the COOH-terminal 63 amino acids of Myt1 impaired the ability of Myt1 to phosphorylate Cdc2 in vitro"]
+  [source: PMID:10373560 "deletion of the COOH-terminal 63 amino acids of Myt1 impaired the ability of Myt1 to phosphorylate Cdc2 in vitro"]
 - Non-catalytic arm:
-  [PMID:10373560 "overproduction of Myt1 perturbs cell cycle progression by sequestering Cdc2-cyclin B1 complexes in the cytoplasm"]
+  [source: PMID:10373560 "overproduction of Myt1 perturbs cell cycle progression by sequestering Cdc2-cyclin B1 complexes in the cytoplasm"]
 - Contrast with the paralogue, and the membrane motif boundaries:
-  [PMID:10373560 "Furthermore, human Myt1 is localized to the endoplasmic reticulum and Golgi complex (40), whereas Wee1 localizes to the nucleus"];
-  [PMID:10373560 "Membrane targeting requires 20 amino acid residues bordered by arginine 378 and histidine 399"]
+  [source: PMID:10373560 "Furthermore, human Myt1 is localized to the endoplasmic reticulum and Golgi complex (40), whereas Wee1 localizes to the nucleus"];
+  [source: PMID:10373560 "Membrane targeting requires 20 amino acid residues bordered by arginine 378 and histidine 399"]
 - How the brake is released:
-  [PMID:10373560 "We found that the mitotic form of Myt1 no longer interacts with Cdc2-cyclin B1 complexes"]
+  [source: PMID:10373560 "We found that the mitotic form of Myt1 no longer interacts with Cdc2-cyclin B1 complexes"]
 - Substrate restriction confirmed against Wee1:
-  [PMID:10373560 "In contrast, Myt1 fails to recognize these complexes as substrates in vitro"]
+  [source: PMID:10373560 "In contrast, Myt1 fails to recognize these complexes as substrates in vitro"]
 
 **Caveat carried into the review:** the sequestration result was obtained on
 *overproduced* Myt1. It is a real activity of the C terminus (kinase-inactive protein
@@ -82,7 +82,7 @@ endogenous levels is untested — hence a suggested experiment rather than a str
   `description` as biology (why replication-stressed cells depend on PKMYT1), not used to
   justify any annotation.
 - Deep research synthesis used for orientation:
-  [file:human/PKMYT1/PKMYT1-deep-research-falcon.md "Human PKMYT1/Q99640 is a membrane-associated WEE-family kinase whose primary physiological role is inhibitory control of cyclin-B-bound CDK1."]
+  [source: file:human/PKMYT1/PKMYT1-deep-research-falcon.md "Human PKMYT1/Q99640 is a membrane-associated WEE-family kinase whose primary physiological role is inhibitory control of cyclin-B-bound CDK1."]
 
 ## 3. Annotation decisions and why
 
@@ -128,7 +128,7 @@ uninformative, never asserting the interaction is false.
   PMID:35271311 ×2) → REMOVE as uninformative. The interactions themselves are the
   well-supported physiological ones; the informative molecular functions now live on the
   PMID:10373560 rows. PMID:32707033 is the only screen whose cached full text names
-  PKMYT1: [PMID:32707033 "we could demonstrate that some of the poorly characterized kinases (NEK9 and PKMYT1) are required for cell shape control"].
+  PKMYT1: [source: PMID:32707033 "we could demonstrate that some of the poorly characterized kinases (NEK9 and PKMYT1) are required for cell shape control"].
 - A protein-kinase-**inhibitor**-activity term (GO:0004860/GO:0030291) was considered for
   the CDK1 row and rejected: PKMYT1's inhibition of CDK1 is principally catalytic, and the
   binding-only component rests on overproduction experiments.
@@ -144,7 +144,7 @@ uninformative, never asserting the interaction is false.
 - **membrane (GO:0016020)** ×3 (HDA, IEA, TAS) — KEEP_AS_NON_CORE. True and characteristic
   of PKMYT1, but the uninformative ancestor of the two specific membrane terms. The HDA row
   is from an NK-cell membrane-proteome survey that explicitly expected peripherally
-  associated proteins: [PMID:19946888 "Isolated membranes were treated with reagents that have been reported to remove peripheral membrane proteins"].
+  associated proteins: [source: PMID:19946888 "Isolated membranes were treated with reagents that have been reported to remove peripheral membrane proteins"].
 - **cytoplasm (GO:0005737)** ×2 (IBA `is_active_in`, IEA) — KEEP_AS_NON_CORE. Correct in
   the broad sense (the catalytic and docking faces are cytosolic; the sequestered cyclin
   B1–CDK1 pool is cytoplasmic) but superseded by the membrane terms.

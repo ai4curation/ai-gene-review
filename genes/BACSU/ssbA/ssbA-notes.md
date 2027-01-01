@@ -25,3 +25,8 @@ Current GO was checked directly through QuickGO. GO0003896 is obsolete as equiva
 - 8: GO:0009295 (IEA, GO_REF:0000044): ACCEPT. This location is consistent with the protein’s chromosome-associated work. SsbA coats the DNA at active chromosomal replication forks and is localized to the nucleoid.
 
 ## Evidence boundaries
+
+
+## 2026-12-13 IBA propagation audit (Batch M)
+- Generated `ssbA-phylo.yaml` (PANTHER 19.0, `PTHR10302`, LUCA root `PTN000033807`, 347 leaves).
+- Added `propagation_review` across all four `IBA` rows (`GO:0003697`, `GO:0006260`, `GO:0008047`, `GO:0009295` — all `NO_FAILURE_CORE`). Notably, `GO:0006260` (`DNA replication`) is seeded solely by Bilateria mitochondrial SSBs (human `SSBP1` `Q04837`, 28.4% identity, and fly `mtSSB` `FBgn0010438`, 29.6% identity), while `GO:0009295` (`nucleoid`) bridges bacterial chromosomal nucleoid (`E. coli` `P0AGE0`, 35.1% identity) and mitochondrial nucleoid SSBs across endosymbiosis.

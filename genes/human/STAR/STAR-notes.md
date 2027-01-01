@@ -23,12 +23,9 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 - PATHWAY: Steroid metabolism; cholesterol metabolism.
 
 ## Localization / mechanism
-- [PMID:12530629 "StAR works only on the OMM ... exerts its biological activity in a cellular
-  location it occupies only transiently, rather than in the location (the matrix) to which it
-  is targeted"]. Constructs immobilizing StAR on the OMM were active; matrix/IMS ones were not.
+- [source: PMID:12530629 "StAR works only on the OMM ... exerts its biological activity in a cellular location it occupies only transiently, rather than in the location (the matrix) to which it is targeted"]. Constructs immobilizing StAR on the OMM were active; matrix/IMS ones were not.
   So although the mature protein ends up in the matrix, its site of ACTION is the OMM.
-- [PMID:17433772 (Miller, review) "StAR moves large amounts of cholesterol from the outer to
-  inner mitochondrial membrane, but acts exclusively on the outer membrane"]; only the
+- [source: PMID:17433772 "StAR moves large amounts of cholesterol from the outer to inner mitochondrial membrane, but acts exclusively on the outer membrane"] (Miller, review); only the
   C-terminal alpha-helix interacts with the OMM; molten-globule transition required for activity.
 - Reactome R-HSA-196126: "STAR steroidogenic acute regulatory protein mediates its delivery to
   the mitochondrial inner membrane"; R-HSA-196108 (Pregnenolone biosynthesis): "Cholesterol
@@ -41,13 +38,10 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 - Expressed in gonads, adrenal cortex, kidney (UniProt TISSUE SPECIFICITY); HPA: adrenal-enriched.
 - Loss of function → congenital lipoid adrenal hyperplasia (Adrenal hyperplasia 1, AH1;
   MIM:201710): impaired synthesis of ALL adrenal and gonadal steroids, lipid accumulation,
-  male pseudohermaphroditism. [PMID:7892608 "In three unrelated individuals ... steroidogenic
-  acute regulatory protein ... was mutated and nonfunctional, providing genetic evidence that
-  this protein is indispensable normal adrenal and gonadal steroidogenesis"].
+  male pseudohermaphroditism. [source: PMID:7892608 "In three unrelated individuals ... steroidogenic acute regulatory protein ... was mutated and nonfunctional, providing genetic evidence that this protein is indispensable normal adrenal and gonadal steroidogenesis"].
 
 ## Function / activity evidence
-- [PMID:7761400 "Human StAR, coexpressed in COS-1 cells with cytochrome P450scc and adrenodoxin,
-  increased pregnenolone synthesis > 4-fold"] — functional steroidogenic activity; also tissue
+- [source: PMID:7761400 "Human StAR, coexpressed in COS-1 cells with cytochrome P450scc and adrenodoxin, increased pregnenolone synthesis > 4-fold"] — functional steroidogenic activity; also tissue
   expression (ovary, testis, kidney) and gene mapping.
 - [PMID:7892608] — genetic (loss-of-function) evidence, glucocorticoid/steroid deficiency.
 
@@ -86,8 +80,8 @@ where CYP11A1 (P450scc) cleaves cholesterol to pregnenolone.
 
 This audit supersedes earlier policy and citation conclusions above. All 44 original rows were assessed; original term/evidence/reference/qualifier fields are unchanged.
 
-- **Actual work:** STAR binds and transfers cholesterol. It supplies the substrate for CYP11A1 and thereby participates in adrenal and gonadal steroidogenesis; it does not oxidize cholesterol. [PMID:12372832, "Thus StAR can transfer cholesterol between synthetic membranes without other protein components found in mitochondria."] Primary vesicle work complements the human cellular reconstitution in PMID:7761400 and human deficiency evidence in PMID:7892608.
-- **Wrong-paralog suspicion corrected:** supported cache refresh of PMID:18403318 recovered full text. StarD1 was actually tested alongside STARD4, with direct cholesterol-binding comparison and a bile-acid synthesis increase after overexpression in primary mouse hepatocytes [PMID:18403318, "rates similar to that observed after StarD1 overexpression (10-fold increase)."]. GO:0070859 is KEEP_AS_NON_CORE, not misattributed. The experiment does not show normal human liver expression or an adrenal bile-acid role.
+- **Actual work:** STAR binds and transfers cholesterol. It supplies the substrate for CYP11A1 and thereby participates in adrenal and gonadal steroidogenesis; it does not oxidize cholesterol. [source: PMID:12372832 "Thus StAR can transfer cholesterol between synthetic membranes without other protein components found in mitochondria."] Primary vesicle work complements the human cellular reconstitution in PMID:7761400 and human deficiency evidence in PMID:7892608.
+- **Wrong-paralog suspicion corrected:** supported cache refresh of PMID:18403318 recovered full text. StarD1 was actually tested alongside STARD4, with direct cholesterol-binding comparison and a bile-acid synthesis increase after overexpression in primary mouse hepatocytes [source: PMID:18403318 "rates similar to that observed after StarD1 overexpression (10-fold increase)."]. GO:0070859 is KEEP_AS_NON_CORE, not misattributed. The experiment does not show normal human liver expression or an adrenal bile-acid role.
 - **Localization:** active STAR acts at the OMM; imported matrix STAR is retained as a non-core location and substrate of turnover. Broad mitochondrion rows refine to both supported compartments. The separate intermembrane-space claim remains UNDECIDED: moving cholesterol across a compartment does not locate the protein there, and OMM activity does not exclude transient import transit. No proteolysis participation is inferred from being a LONP1/AFG3L2 substrate.
 - **Tissue limits:** human STAR expression was reported in adrenal/gonadal contexts but not placenta in PMID:7761400. STAR dependence is not a universal rule for all steroidogenic cells or all vertebrates. Historical suggestions of a compulsory TSPO partnership are not promoted to a core complex.
 - **GO-CAM inspected:** `685de18700001735` general transport, `685de18700001799` gonads, and `68b0f0d000007688` adrenal. The adrenal model places GO:0120020 at GO:0005741 in UBERON:0002369, with cholesterol transport nested within glucocorticoid biosynthesis. These curator roles agree with direct transfer, not enzymatic steroid conversion.
@@ -150,3 +144,28 @@ Counts: 9 MODIFY, 22 ACCEPT, 7 KEEP_AS_NON_CORE, 5 REMOVE, 1 UNDECIDED. No NEW a
 ## Root-organelle correction, 2026-10-26
 
 The supported root mitochondrion annotations are retained as ACCEPT, separately from unchanged subcompartment claims. This supersedes earlier journal wording that refined the root location or treated its breadth as non-core. Original annotation payloads, unrelated review decisions and core functions are preserved. Source-specific rationales distinguish curated location/inference, original experimental annotations and source access limits; no new assay or target-table inspection is claimed.
+
+## 2026-12-14: RHEA:39747 (cholesterol(in) = cholesterol(out)) backing analysis
+
+A staged RHEA->GO mapping (`projects/RHEA/rhea2go.sssom.yaml`) lists RHEA:39747 cholesterol(in) = cholesterol(out) as `NoTermFound` with a provisional target name "cholesterol transmembrane transporter activity". STAR (P49675) carries this reaction in UniProt:
+
+> Reaction=cholesterol(in) = cholesterol(out); Xref=Rhea:RHEA:39747, ChEBI:CHEBI:16113; Evidence={ECO:0000269|PubMed:12530629, ...}
+
+Decision: **STAR is the wrong backer for a "cholesterol transmembrane transporter activity" term, and no new term is proposed here.**
+
+Reasons:
+- STAR is a **soluble START-domain intermembrane transfer protein**, not a transmembrane transporter. It extracts cholesterol from the outer mitochondrial membrane and delivers it across the aqueous intermembrane gap to the inner membrane; it is not an integral-membrane channel/permease and performs no vectorial transport across a single membrane. This review already assigns its molecular function as **GO:0120020 cholesterol transfer activity** (intermembrane transfer with the lipid shielded from the aqueous phase), which is the correct and existing term for what STAR does. RHEA:39747 is therefore already covered for STAR by GO:0120020; there is no gap on this gene.
+- RHEA:39747 is written as a **directionless lipid equilibration** (in = out) and GO handles such lipid(in)=(out) reactions per mechanism with terms that already exist, rather than with a single generic "transmembrane transporter" term:
+  - soluble intermembrane transfer (STAR) -> GO:0120020 cholesterol transfer activity;
+  - intramembrane / leaflet-level carrier (PTCH1) -> GO:0140303 intramembrane lipid carrier activity (the human/PTCH1 review assigns exactly this for its cholesterol(in)=(out) line and explicitly rejects an "out of the cell" transmembrane framing);
+  - bidirectional scrambling (VMP1) -> lipid scramblase / translocation terms;
+  - vectorial membrane-embedded uptake (NPC1L1) -> the human/NPC1L1 review already carries a bespoke proposed term "membrane-embedded sterol uptake channel activity" (proposed parent GO:0022857 transmembrane transporter activity) that it argues is the right home for membrane-embedded sterol conduits, in preference to GO:0120020.
+- Consequently, forcing a generic "cholesterol transmembrane transporter activity" proposal onto any of these reviewed carriers would duplicate or contradict an existing, more accurate term decision in that gene's review. The genuine transmembrane-uptake case (NPC1L1) is already covered by NPC1L1's own pending proposal.
+
+Recommendation to the SSSOM maintainer (not actioned here; the SSSOM file is not edited): RHEA:39747 is better mapped to an existing term chosen by mechanism (broadMatch GO:0120020 for soluble transfer proteins such as STAR, broadMatch GO:0140303 for intramembrane carriers such as PTCH1) or to NPC1L1's pending membrane-embedded sterol uptake term, rather than staged as a new generic "cholesterol transmembrane transporter activity".
+
+### Gap check (go-edit snapshot /tmp/.../go-edit.obo, origin/master 1fa35227b, 2026-12-08)
+- `RHEA:39747` — 0 hits (no GO term carries this reaction xref).
+- Obsoleted sterol-transmembrane terms confirmed obsolete and unusable: GO:0015352 (secondary active sterol transmembrane transporter activity; "there is no evidence that this function exists"), GO:0160188 (sterol:proton antiporter activity; "added in error"), GO:0015248 (sterol transporter activity). A new generic sterol/cholesterol transmembrane transporter MF would re-tread ground GO has already retired.
+- Precedent: GO maps other `lipid(in) = lipid(out)` ATP-driven reactions to leaflet floppase terms (e.g. GO:0090556 phosphatidylserine floppase activity exactMatch RHEA:38567), i.e. GO prefers mechanism-specific membrane-movement terms over a generic "lipid transmembrane transporter".
+- POSITIVE CONTROL: GO:0120020 cholesterol transfer activity is present in the snapshot and is the term this review assigns to STAR; GO:0140303 intramembrane lipid carrier activity is present and is the term the PTCH1 review assigns to its cholesterol(in)=(out) line. The search tooling therefore resolves real cholesterol-movement terms, so the 0-hit result for RHEA:39747 is a true absence of that specific xref, not a tooling failure.

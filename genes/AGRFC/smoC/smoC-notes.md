@@ -7,9 +7,9 @@
 
 ## Literature (PMID:35074914, full text)
 - SmoC annotated as alkanesulfonate monooxygenase but only 30% identical to E. coli SsuD
-  [PMID:35074914 "SmoC is annotated as an alkanesulfonate monooxygenase, though it possesses only 30% sequence identity with the well-characterized alkanesulfonate monooxygenase SsuD, from E. coli."]
+  [source: PMID:35074914 "SmoC is annotated as an alkanesulfonate monooxygenase, though it possesses only 30% sequence identity with the well-characterized alkanesulfonate monooxygenase SsuD, from E. coli."]
 - Coupled sulfite-release assay with SmoA/FMN/NADH; SQ-specific, inactive on SQGro and HEPES
-  [PMID:35074914 "No activity was observed when SQ was replaced with other sulfonates, including SQGro (the precursor to SQ) or HEPES (an unrelated sulfonate) demonstrating that, unlike the promiscuous SsuD, SmoC has high specificity for SQ"]
+  [source: PMID:35074914 "No activity was observed when SQ was replaced with other sulfonates, including SQGro (the precursor to SQ) or HEPES (an unrelated sulfonate) demonstrating that, unlike the promiscuous SsuD, SmoC has high specificity for SQ"]
 - ITC: SQ binds without flavin (Kd 3 uM), SQGro does not.
 - Homodimer (SEC-MALS); 3.4 A structure 7OLF; RoSmoC 1.9 A structure; conserved sulfonate site
   Trp206/Arg236/His238/Tyr341/His343 (RoSmoC numbering).

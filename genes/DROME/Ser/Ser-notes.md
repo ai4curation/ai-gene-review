@@ -8,8 +8,7 @@ strong Mib1 dependence and cis-inhibition; used for corroboration.
 
 ### Key findings
 - Serrate binds the same Notch EGF repeats (11-12) as Delta [PMID:1657403].
-- Ser-Notch affinity is similar to Dl-Notch [PMID:10504334 "the interactions between Serrate and
-  Notch are similar in affinity to those between Delta and Notch"].
+- Ser-Notch affinity is similar to Dl-Notch [source: PMID:10504334 "the interactions between Serrate and Notch are similar in affinity to those between Delta and Notch"].
 - Fringe inhibits responsiveness to Serrate and potentiates Delta [PMID:9202123], restricting
   Ser-Notch signaling to the wing D/V boundary.
 - Conserved intracellular motifs: one Mib1/Neur-interaction motif needed for trans-activation and

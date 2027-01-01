@@ -7,13 +7,13 @@ Fetched with `just fetch-gene PSEAE Q9HW91 --alias pctB` (accession fetch); acce
 ### Identity
 
 - MCP with two TM helices (11-31, 277-297) around a periplasmic dCache_1 (double PDC) ligand binding region, cytoplasmic HAMP and MCPsignal domains (PF02743, PF00672, PF00015; PTHR32089:SF39). Crystal structures 5LT9/5LTO of the LBR.
-- Paralogue of PctA and PctC; arose from an independent pctA duplication in the ancestor of P. aeruginosa [PMID:31964737 "PctA has a broad ligand range and responds to most of the proteinogenic amino acids, whereas PctB and PctC have a much narrower range"].
+- Paralogue of PctA and PctC; arose from an independent pctA duplication in the ancestor of P. aeruginosa [source: PMID:31964737 "PctA has a broad ligand range and responds to most of the proteinogenic amino acids, whereas PctB and PctC have a much narrower range"].
 
 ### Literature
 
-- Seed paper [PMID:9353923 "The pctB and pctC genes complemented the defect in chemotaxis to only seven (Ala, Arg, Glu, Lys, Met, Tyr, Gln) and two (His, Pro) L-amino acids, respectively."] (abstract only). The deletion strain PCT2 lacks pctC-orf1-pctA-pctB.
-- Direct binding [PMID:23650915 "We show that the recombinant ligand binding regions (LBRs) of PctA, PctB and PctC bind 17, 5 and 2 l-amino acids respectively."]; [PMID:23650915 "l-Gln, one of the three amino acids that is not recognized by PctA-LBR, was the most tightly binding ligand to PctB"]; pctB mutant loses L-Gln chemoattraction [PMID:23650915 "Bacteria were efficiently attracted to l-Gln and GABA, but mutation of pctB and pctC, respectively, abolished chemoattraction."] (abstract only).
-- Repellent role [PMID:16233808 "This result demonstrates that PctA, PctB and PctC are also involved in repellent responses to chloroform and methylthiocyanate."].
+- Seed paper [source: PMID:9353923 "The pctB and pctC genes complemented the defect in chemotaxis to only seven (Ala, Arg, Glu, Lys, Met, Tyr, Gln) and two (His, Pro) L-amino acids, respectively."] (abstract only). The deletion strain PCT2 lacks pctC-orf1-pctA-pctB.
+- Direct binding [source: PMID:23650915 "We show that the recombinant ligand binding regions (LBRs) of PctA, PctB and PctC bind 17, 5 and 2 l-amino acids respectively."]; [source: PMID:23650915 "l-Gln, one of the three amino acids that is not recognized by PctA-LBR, was the most tightly binding ligand to PctB"]; pctB mutant loses L-Gln chemoattraction [source: PMID:23650915 "Bacteria were efficiently attracted to l-Gln and GABA, but mutation of pctB and pctC, respectively, abolished chemoattraction."] (abstract only).
+- Repellent role [source: PMID:16233808 "This result demonstrates that PctA, PctB and PctC are also involved in repellent responses to chloroform and methylthiocyanate."].
 
 ### Annotation decisions
 

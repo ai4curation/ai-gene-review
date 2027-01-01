@@ -20,8 +20,7 @@ PMID:25519881, PMID:39749114, PMID:25489104, PMID:18927432, PMID:36115835).
   human Q16690 and rat O54838 in SF40.
 - Domain architecture: N-terminal rhodanese-like (CH2) domain 19-141 containing the
   KIM/NLS region (NLS motif 53-74), C-terminal DSPc catalytic domain 178-319 with the
-  HCXAGXXR signature and catalytic Cys263 [PMID:7961985 "the HCXAGXXR signature
-  sequence for PTPs was located at positions 261-268"]. Crystal structure of the
+  HCXAGXXR signature and catalytic Cys263 [source: PMID:7961985 "the HCXAGXXR signature sequence for PTPs was located at positions 261-268"]. Crystal structure of the
   catalytic domain: PDB 2G6Z [PMID:17078075].
 - PAINT nodes behind IBA rows: PTN000017039 (endoderm formation; covers DUSP1/2/4/5
   of human and mouse; sole experimental donor zebrafish dusp4, ZFIN
@@ -34,17 +33,13 @@ PMID:25519881, PMID:39749114, PMID:25489104, PMID:18927432, PMID:36115835).
 ### Experimentally established in human (or with human protein)
 
 - Dual-specificity phosphatase activity in vitro, highest relative activity toward
-  phospho-ERK1 [PMID:7961985 "Among the substrates tested, B23 displayed the highest
-  relative activity toward phosphorylated extracellular signal regulated kinase-1"].
+  phospho-ERK1 [source: PMID:7961985 "Among the substrates tested, B23 displayed the highest relative activity toward phosphorylated extracellular signal regulated kinase-1"].
 - Both phosphates of the ERK activation-loop pT-E-pY tripeptide removed, pTyr
-  preferred first [PMID:39749114 "Both phosphates of the pT-E-pY tripeptide are
-  dephosphorylated, based on 31P NMR"].
+  preferred first [source: PMID:39749114 "Both phosphates of the pT-E-pY tripeptide are dephosphorylated, based on 31P NMR"].
 - Recombinant human GST-DUSP5 dephosphorylates pERK in vitro [PMID:25519881].
 - ERK2-selective docking via KIM in the N-terminal domain; inactivates ERK2 but not
   JNK or p38; functional NLS; nuclear translocation and sequestration of inactive
-  ERK2, also by catalytically inactive mutant [PMID:15713638 "DUSP5 is an inducible
-  nuclear ERK-specific MAP kinase phosphatase that functions as both an inactivator
-  of and a nuclear anchor for ERK2 in mammalian cells"]. Note: cell work in that
+  ERK2, also by catalytically inactive mutant [source: PMID:15713638 "DUSP5 is an inducible nuclear ERK-specific MAP kinase phosphatase that functions as both an inactivator of and a nuclear anchor for ERK2 in mammalian cells"]. Note: cell work in that
   paper used mammalian cell lines with human DUSP5 constructs.
 - Induction depends on ERK1/2 activation; DUSP5 is an ERK substrate (Thr321, Ser346,
   Ser376); stabilised by ERK2 binding [PMID:19666109].

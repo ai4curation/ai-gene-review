@@ -11,7 +11,7 @@ SPDL1 (also known as CCDC99, Spindly, hSpindly) encodes Protein Spindly, a coile
 - **VERIFIED: REAL** - Published in J Cell Biol 177:1005-1015 (2007). Authors: Griffis ER, Stuurman N, Vale RD. HHMI/UCSF.
 - This is the discovery paper for Spindly. Identified via RNAi screen in Drosophila S2 cells.
 - Key findings: Spindly accumulates on unattached kinetochores; required for SAC silencing in Drosophila; dynein cannot target to kinetochores after Spindly depletion; human homologue identified with similar function.
-- [PMID:17576797 "After the depletion of Spindly, dynein cannot target to kinetochores, and, as a result, cells arrest in metaphase with high levels of kinetochore-bound Mad2 and RZZ."]
+- [source: PMID:17576797 "After the depletion of Spindly, dynein cannot target to kinetochores, and, as a result, cells arrest in metaphase with high levels of kinetochore-bound Mad2 and RZZ."]
 
 ### PMID:19468067 - Chan et al. 2009, J Cell Biol
 - **Title:** "Mitotic control of kinetochore-associated dynein and spindle orientation by human Spindly."
@@ -24,7 +24,7 @@ SPDL1 (also known as CCDC99, Spindly, hSpindly) encodes Protein Spindly, a coile
   - In contrast to Drosophila, hSpindly depletion does NOT abolish removal of MAD2 and ZW10 from KTs
   - Interacts with KNTC1 (Rod) and ZW10 (interactions appear weak/transient)
   - Localizes to outer kinetochore (IDA), spindle pole (IDA), nucleus in interphase (IDA)
-- [PMID:19468067 "hSpindly depletion results in reduced inter-KT tension, unstable KT fibers, an extensive prometaphase delay, and severe chromosome misalignment. Moreover, depletion of hSpindly induces a striking spindle rotation"]
+- [source: PMID:19468067 "hSpindly depletion results in reduced inter-KT tension, unstable KT fibers, an extensive prometaphase delay, and severe chromosome misalignment. Moreover, depletion of hSpindly induces a striking spindle rotation"]
 
 ### PMID:25035494 - McKenney et al. 2014, Science
 - **Title:** "Activation of cytoplasmic dynein motility by dynactin-cargo adapter complexes."
@@ -41,7 +41,7 @@ SPDL1 (also known as CCDC99, Spindly, hSpindly) encodes Protein Spindly, a coile
   - Spindly is monoubiquitinated; USP45 removes this monoubiquitin
   - USP45 has preferential activity on K48 ubiquitin chains
   - USP45 plays a role in cell migration similar to Spindly
-- [PMID:30258100 "Spindly is mono-ubiquitylated and this can be specifically removed by USP45 in its active form but not by the catalytic inactive form"]
+- [source: PMID:30258100 "Spindly is mono-ubiquitylated and this can be specifically removed by USP45 in its active form but not by the catalytic inactive form"]
 
 ### PMID:23382074 - Armour et al. 2013, Mol Cell Biol
 - **Title:** "A high-confidence interaction map identifies SIRT1 as a mediator of acetylation of USP22 and the SAGA coactivator complex."

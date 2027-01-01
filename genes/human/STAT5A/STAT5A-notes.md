@@ -29,7 +29,7 @@ CBP/p300); terminated by SOCS/CIS and phosphatases.
 - UniProt PTM: "Tyrosine phosphorylation is required for DNA-binding activity and
   dimerization. Serine phosphorylation is also required for maximal
   transcriptional activity."
-- [PMID:8631883 "human Stat5 activation is also dependent on Tyr-694 in Stat5A and Tyr-699 in Stat5B, indicating that these tyrosines are required for dimerization"]
+- [source: PMID:8631883 "human Stat5 activation is also dependent on Tyr-694 in Stat5A and Tyr-699 in Stat5B, indicating that these tyrosines are required for dimerization"]
 
 Deep research (falcon) highest-confidence annotation: "STAT5A is a
 receptor-activated DNA-binding transcription factor that mediates cytokine and
@@ -50,23 +50,23 @@ non-redundant context.
 
 All are contexts of the same core Tyr694/SH2/GAS mechanism.
 
-- IL-2: [PMID:7719937 "the principal IL-2-inducible component... designated hStat5"];
-  [PMID:8631883 "both Stat5A and Stat5B are activated by interleukin-2 (IL-2)"];
-  [PMID:8580378 "STAT5 was found to be the predominant STAT transcription factor used by IL-2 in human T cells"].
-- IL-15 (and IL-2): [PMID:7568001 "IL-2 and IL-15 rapidly induced the tyrosine phosphorylation of STAT3 and STAT5"].
-- IL-7 / TSLP: [PMID:20974963 "the role of JAK1 and JAK2 in TSLP-mediated STAT5 phosphorylation... in contrast to the known activation of JAK1 and JAK3 by the related cytokine, IL-7"].
-- IL-9: [PMID:10919676 "STAT5 is an important mediator of IL-9-driven proliferation"].
-- IL-3 (basophils, FcERI): [PMID:22102340 "STAT5 in human basophils is activated through both the IL-3 and the FcepsilonRI signaling pathway"].
-- IL-4 (CD8+ T cells): [PMID:17200144 "IL-4 induces the Jak3-mediated phosphorylation and nuclear migration of STAT1, STAT3, and STAT5"].
-- IL-5 / eosinophils: [PMID:12393707 "STAT5 plays a critical role in eosinophil differentiation of primary human hematopoietic cells"] (STAT5a specifically).
-- Thrombopoietin / Mpl: [PMID:9122198 "unlike STAT3, STAT5 is partially phosphorylated in the absence of any tyrosine residues in the Mpl cytoplasmic domain"].
-- Prolactin / PRLR: [PMID:9516478 "Stat5 is specifically activated by PRL treatment, demonstrating that Stat5 is a physiological substrate downstream of PRLR"];
-  [PMID:20075866 "PIKE-A directly associates with both signal transducer and activator of transcription 5a (STAT5a) and prolactin (PRL) receptor, which is essential for PRL-provoked STAT5a activation"].
-- ERBB4/HER4 (nuclear chaperone, milk-gene expression): [PMID:15534001 "ERBB4 localizes to the nuclei of secretory epithelium while regulating activities of the signal transducer and activator of transcription (STAT) 5A transcription factor essential for milk-gene expression"; "both proteins bind to the endogenous beta-casein promoter"].
+- IL-2: [source: PMID:7719937 "the principal IL-2-inducible component... designated hStat5"];
+  [source: PMID:8631883 "both Stat5A and Stat5B are activated by interleukin-2 (IL-2)"];
+  [source: PMID:8580378 "STAT5 was found to be the predominant STAT transcription factor used by IL-2 in human T cells"].
+- IL-15 (and IL-2): [source: PMID:7568001 "IL-2 and IL-15 rapidly induced the tyrosine phosphorylation of STAT3 and STAT5"].
+- IL-7 / TSLP: [source: PMID:20974963 "the role of JAK1 and JAK2 in TSLP-mediated STAT5 phosphorylation... in contrast to the known activation of JAK1 and JAK3 by the related cytokine, IL-7"].
+- IL-9: [source: PMID:10919676 "STAT5 is an important mediator of IL-9-driven proliferation"].
+- IL-3 (basophils, FcERI): [source: PMID:22102340 "STAT5 in human basophils is activated through both the IL-3 and the FcepsilonRI signaling pathway"].
+- IL-4 (CD8+ T cells): [source: PMID:17200144 "IL-4 induces the Jak3-mediated phosphorylation and nuclear migration of STAT1, STAT3, and STAT5"].
+- IL-5 / eosinophils: [source: PMID:12393707 "STAT5 plays a critical role in eosinophil differentiation of primary human hematopoietic cells"] (STAT5a specifically).
+- Thrombopoietin / Mpl: [source: PMID:9122198 "unlike STAT3, STAT5 is partially phosphorylated in the absence of any tyrosine residues in the Mpl cytoplasmic domain"].
+- Prolactin / PRLR: [source: PMID:9516478 "Stat5 is specifically activated by PRL treatment, demonstrating that Stat5 is a physiological substrate downstream of PRLR"];
+  [source: PMID:20075866 "PIKE-A directly associates with both signal transducer and activator of transcription 5a (STAT5a) and prolactin (PRL) receptor, which is essential for PRL-provoked STAT5a activation"].
+- ERBB4/HER4 (nuclear chaperone, milk-gene expression): [source: PMID:15534001 "ERBB4 localizes to the nuclei of secretory epithelium while regulating activities of the signal transducer and activator of transcription (STAT) 5A transcription factor essential for milk-gene expression"] [source: PMID:15534001 "both proteins bind to the endogenous beta-casein promoter"].
 
 ## Target genes / DNA binding examples
 
-- BCL6 repression: [PMID:16819511 "STAT5 can bind inducibly and regulate transcription at one of these regions, identifying BCL6 as a STAT5 target gene"]. Note: this IPI-with-BCL6 "protein binding" annotation actually describes DNA-binding to the BCL6 gene, not a STAT5A-BCL6 protein complex.
+- BCL6 repression: [source: PMID:16819511 "STAT5 can bind inducibly and regulate transcription at one of these regions, identifying BCL6 as a STAT5 target gene"]. Note: this IPI-with-BCL6 "protein binding" annotation actually describes DNA-binding to the BCL6 gene, not a STAT5A-BCL6 protein complex.
 - beta-casein (CSN2) promoter (Reactome; ERBB4).
 
 ## Protein interactions (mostly generic protein binding, GO:0005515)
@@ -74,12 +74,12 @@ All are contexts of the same core Tyr694/SH2/GAS mechanism.
 Per curation policy, bare GO:0005515 "protein binding" is uninformative and is
 removed (the interaction may be real; removal is about term informativeness, not
 truth). Partners in existing annotations:
-- PTPN1/PTP-1B (P18031), phosphatase-substrate: [PMID:12237455 "IR-like motifs in Trk autophosphorylation domains, and STAT 5 phosphopeptides"] (STAT5 phosphopeptide bound by PTP-1B substrate-trapping mutant).
+- PTPN1/PTP-1B (P18031), phosphatase-substrate: [source: PMID:12237455 "IR-like motifs in Trk autophosphorylation domains, and STAT 5 phosphopeptides"] (STAT5 phosphopeptide bound by PTP-1B substrate-trapping mutant).
 - BCL6 (P41182) via PMID:16819511 (see above; really DNA binding to BCL6 locus).
 - AGAP2/PIKE-A (Q99490-2): PMID:20075866 (real, required for PRL->STAT5a activation).
 - EGFR (P00533): MaMTH PMID:24658140; EGFR-network rewiring PMID:31980649 (HT).
 - TCF12 (Q99081): HuRI interactome PMID:25416956 (HT binary).
-- EBF4 (Q9BQW3): [PMID:35939714 "EBF4 binding to STAT3, STAT5, and MAP kinase 3"] - annotated as GO:0140297 DNA-binding transcription factor binding (informative, kept non-core).
+- EBF4 (Q9BQW3): [source: PMID:35939714 "EBF4 binding to STAT3, STAT5, and MAP kinase 3"] - annotated as GO:0140297 DNA-binding transcription factor binding (informative, kept non-core).
 
 ## Notable / ambiguous annotations
 

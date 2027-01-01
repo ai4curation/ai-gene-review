@@ -19,61 +19,43 @@
   releases Ssb together with nascent chains, and Ssb can be photocross-linked
   to nascent chains. The authors conclude that Ssb contacts both the ribosome
   and nascent polypeptide and prevents misfolding of newly synthesized
-  proteins [PMID:9670014, "We propose that Ssb is a core component of the
-  translating ribosome which interacts with both the nascent polypeptide chain
-  and the ribosome."].
+  proteins [source: PMID:9670014 "We propose that Ssb is a core component of the translating ribosome which interacts with both the nascent polypeptide chain and the ribosome."].
 - Global substrate profiling shows that Ssb preferentially acts on longer,
   slowly translated, aggregation-prone nascent proteins; loss of SSB causes
-  widespread aggregation of newly synthesized proteins [PMID:23332755,
-  "Deletion of SSB leads to widespread aggregation of newly synthesized
-  polypeptides."].
+  widespread aggregation of newly synthesized proteins [source: PMID:23332755 "Deletion of SSB leads to widespread aggregation of newly synthesized polypeptides."].
 - Selective ribosome profiling resolved repeated binding-release cycles on
   degenerate motifs enriched in positively charged and aromatic residues;
   timely engagement as the motif exits the ribosome depends on RAC
-  [PMID:28708998, "Ssb engages most substrates by multiple binding-release
-  cycles to a degenerate sequence enriched in positively charged and aromatic
-  amino acids."].
+  [source: PMID:28708998 "Ssb engages most substrates by multiple binding-release cycles to a degenerate sequence enriched in positively charged and aromatic amino acids."].
 - Cryo-EM and biochemical analysis identify Rpl25/uL23 as the ribosomal
   docking site and show that RAC positions ATP-bound Ssb's substrate-binding
-  domain at the tunnel exit [PMID:41545346, "these structures enable us to
-  delineate the intricate RAC-dependent cycle, which positions the substrate
-  binding domain of Ssb-ATP close to the tunnel exit to receive nascent
-  chains."].
+  domain at the tunnel exit [source: PMID:41545346 "these structures enable us to delineate the intricate RAC-dependent cycle, which positions the substrate binding domain of Ssb-ATP close to the tunnel exit to receive nascent chains."].
 - Ssb has directly measured ATPase activity with unusual kinetics relative to
   Ssa Hsp70s: lower steady-state ATP affinity, higher maximal velocity, and no
   potassium dependence. C-terminal/substrate-binding domains govern these
-  properties [PMID:9860955, "Ssb, however, has an unusually low steady-state
-  affinity for ATP but a higher maximal velocity."].
+  properties [source: PMID:9860955 "Ssb, however, has an unusually low steady-state affinity for ATP but a higher maximal velocity."].
 
 ## Secondary and downstream roles
 
 - Loss of RAC or Ssb1/2 impairs translational fidelity, particularly
-  termination [PMID:15456889, "The mutant strains suffered primarily from a
-  defect in translation termination, while misincorporation was compromised
-  to a lesser extent."].
+  termination [source: PMID:15456889 "The mutant strains suffered primarily from a defect in translation termination, while misincorporation was compromised to a lesser extent."].
 - Deleting SSB1/SSB2 specifically inhibits programmed -1 frameshifting without
-  affecting +1 frameshifting [PMID:16607023, "deletion of Ssb1p/Ssb2p or of
-  Ssz1p/Zuo1p resulted in specific inhibition of -1 PRF"].
+  affecting +1 frameshifting [source: PMID:16607023 "deletion of Ssb1p/Ssb2p or of Ssz1p/Zuo1p resulted in specific inhibition of -1 PRF"].
 - Modern work supports two fidelity mechanisms: direct assistance at
   stalling-prone polylysine sequences and production of structurally competent
-  ribosomes [PMID:31114879, "the RAC/Ssb system promotes the fidelity of
-  translation termination via two distinct mechanisms."]. These processes are
+  ribosomes [source: PMID:31114879 "the RAC/Ssb system promotes the fidelity of translation termination via two distinct mechanisms."]. These processes are
   genuine but downstream/ancillary relative to cotranslational folding.
 - Zuo1 with Ssb participates genetically in rRNA processing and ribosome
-  biogenesis [PMID:20368619, "Zuo1, acting together with its Hsp70 partner,
-  SSB (stress 70 B), also participates in maturation of the 35S rRNA."].
+  biogenesis [source: PMID:20368619 "Zuo1, acting together with its Hsp70 partner, SSB (stress 70 B), also participates in maturation of the 35S rRNA."].
   Nuclear export/rRNA-processing annotations are retained as non-core because
   the evidence is genetic and the primary biochemical site of action is the
   cytosolic ribosome.
 - Ssb1 contains an active nuclear export signal and appears cytosolic at steady
-  state, although it can shuttle through the nucleus [PMID:10347213,
-  "GFP-Ssb1p appeared only in the cytosol."]. Thus cytosol is the core
+  state, although it can shuttle through the nucleus [source: PMID:10347213 "GFP-Ssb1p appeared only in the cytosol."]. Thus cytosol is the core
   localization; nucleus is a non-core/transient localization rather than a
   contradiction.
 - Ssb also has a documented extra-ribosomal glucose-signaling role with Bmh and
-  the SNF1/Glc7 system [PMID:27001512, "the defect in glucose-repression in the
-  absence of Ssb is due to the ability of the chaperone to bridge between the
-  SNF1 and Glc7 complexes."]. This is biologically credible but is not the
+  the SNF1/Glc7 system [source: PMID:27001512 "the defect in glucose-repression in the absence of Ssb is due to the ability of the chaperone to bridge between the SNF1 and Glc7 complexes."]. This is biologically credible but is not the
   primary protein-folding function.
 
 ## Annotation-specific cautions
@@ -119,9 +101,7 @@
   resolves a distinct substrate spectrum or cotranslational folding mechanism
   for one paralog. Foundational and modern studies generally assay “Ssb” or
   delete SSB1 and SSB2 together
-  [file:yeast/SSB1/SSB1-hypotheses/core-function-the-four-amino-acid-differences-between-ssb1-and-ssb2-confer-a-demonstrated-paralo/openscientist.md,
-  "No competing paper asserting a demonstrated Ssb1-vs-Ssb2 functional
-  difference was found."].
+  [source: file:yeast/SSB1/SSB1-hypotheses/core-function-the-four-amino-acid-differences-between-ssb1-and-ssb2-confer-a-demonstrated-paralo/openscientist.md "No competing paper asserting a demonstrated Ssb1-vs-Ssb2 functional difference was found."].
 - The provider-generated sequence artifact confirms substitutions E49Q, M413I,
   C435V, and A436S. Three lie in the substrate-binding domain; C435V is the most
   physicochemically radical. This makes paralog specialization testable, not

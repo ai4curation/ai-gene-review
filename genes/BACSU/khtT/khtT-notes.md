@@ -14,4 +14,4 @@ The same PAINT query subsequently completed successfully: no IRD or IKR loss was
 
 ## 2026-11-04 — PR #5997 review follow-up
 
-Added a NEW cyclic-di-AMP binding recommendation supported by direct ITC and structural measurements, distinct from transporter regulation. [PMID:33790011 "We have confirmed c-di-AMP binding to KhtT and determined the crystal structure of this complex."] This preserves all five source annotation payloads and adds one experimentally demonstrated molecular activity.
+Added a NEW cyclic-di-AMP binding recommendation supported by direct ITC and structural measurements, distinct from transporter regulation. [source: PMID:33790011 "We have confirmed c-di-AMP binding to KhtT and determined the crystal structure of this complex."] This preserves all five source annotation payloads and adds one experimentally demonstrated molecular activity.

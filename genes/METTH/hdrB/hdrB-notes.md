@@ -20,14 +20,11 @@ Cached and read: PMID:17929940 (full text), PMID:28818947 (abstract), PMID:21262
 
 ## Biology
 
-- HdrB carries the active-site cluster [PMID:17929940 "Here we present experimental
-  evidence that the C-terminal CCG domain of HdrB binds this unusual [4Fe-4S] cluster."];
+- HdrB carries the active-site cluster [source: PMID:17929940 "Here we present experimental evidence that the C-terminal CCG domain of HdrB binds this unusual [4Fe-4S] cluster."];
   ligands C153, C193, C194, C234 in M. marburgensis HdrB, all conserved at the same
   positions in O27907 (RESULTS.md).
 - The 2017 structure shows two noncubane clusters at the CCG motifs, with the disulfide
-  clamped between them [PMID:28818947 "HdrB contains two noncubane [4Fe-4S] clusters
-  composed of fused [3Fe-4S]-[2Fe-2S] units sharing 1 iron (Fe) and 1 sulfur (S), which
-  were coordinated at the CCG motifs."]. The 2007 suggestion that the N-terminal CCG domain
+  clamped between them [source: PMID:28818947 "HdrB contains two noncubane [4Fe-4S] clusters composed of fused [3Fe-4S]-[2Fe-2S] units sharing 1 iron (Fe) and 1 sulfur (S), which were coordinated at the CCG motifs."]. The 2007 suggestion that the N-terminal CCG domain
   binds a Zn site is not consistent with both CCG motifs coordinating clusters; recorded as
   a DISPUTED finding. Whether the holoenzyme also has a Zn site cannot be judged from the
   2017 abstract.

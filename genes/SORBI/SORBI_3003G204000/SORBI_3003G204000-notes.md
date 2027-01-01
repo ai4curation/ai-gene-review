@@ -57,9 +57,7 @@ reference is GO_REF:0000002).
   embryo arrest, stunted/disorganized meristems, low cell-division rate,
   aneuploidy and chromosome-segregation defects — i.e. a bona fide NDC80-complex
   kinetochore subunit required for proper mitotic chromosome segregation.
-  [PMID:29356153 Shin et al. 2018 Plant J, "MUN (MERISTEM UNSTRUCTURED),
-  encoding a SPC24 homolog of NDC80 kinetochore complex, affects development
-  through cell division in Arabidopsis thaliana"]
+  "MUN (MERISTEM UNSTRUCTURED), encoding a SPC24 homolog of NDC80 kinetochore complex, affects development through cell division in Arabidopsis thaliana" (PMID:29356153) (Shin et al. 2018 Plant J)
 - AtNUF2 (another NDC80-complex subunit) similarly modulates spindle
   microtubule organization and chromosome segregation in mitosis.
   [PMID:33993566]

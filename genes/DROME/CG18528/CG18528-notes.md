@@ -2,11 +2,11 @@
 
 ## Identity
 - CG18528 is the Drosophila ortholog of human GTPBP3 / yeast MSS1 / bacterial MnmE (TrmE)
-  [file:DROME/CG18528/CG18528-uniprot.txt "tRNA modification GTPase GTPBP3, mitochondrial"].
-- Family: [file:DROME/CG18528/CG18528-uniprot.txt "TrmE GTPase family"]; InterPro
+  [source: file:DROME/CG18528/CG18528-uniprot.txt "tRNA modification GTPase GTPBP3, mitochondrial"].
+- Family: [source: file:DROME/CG18528/CG18528-uniprot.txt "TrmE GTPase family"]; InterPro
   IPR004520 GTPase_MnmE, IPR018948 TrmE N-terminal domain, MnmE helical domain;
   PANTHER PTHR42714:SF2 "TRNA MODIFICATION GTPASE GTPBP3, MITOCHONDRIAL".
-- Predicted location: [file:DROME/CG18528/CG18528-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"].
+- Predicted location: [source: file:DROME/CG18528/CG18528-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"].
 
 ## Literature
 - No Drosophila experimental study of CG18528 is in GOA; every annotation is IEA, IBA or
@@ -29,4 +29,4 @@
   the GO MF term on the partner is "tRNA 5-taurinomethyluridine synthase activity".
 
 ## Deep research (falcon)
-- No CG18528-specific literature. Notes that fly mt-tRNA Lys carries C34 rather than U34 (Tomita et al. 1999), so the fly substrate set differs from mammals: [file:DROME/CG18528/CG18528-deep-research-falcon.md "is that CG18528 is the fly counterpart of GTPBP3: a GTP-dependent factor in the pathway that modifies the anticodon"].
+- No CG18528-specific literature. Notes that fly mt-tRNA Lys carries C34 rather than U34 (Tomita et al. 1999), so the fly substrate set differs from mammals: [source: file:DROME/CG18528/CG18528-deep-research-falcon.md "is that CG18528 is the fly counterpart of GTPBP3: a GTP-dependent factor in the pathway that modifies the anticodon"].

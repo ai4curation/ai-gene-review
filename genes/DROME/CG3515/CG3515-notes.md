@@ -18,7 +18,7 @@ Evolutionary placement: UniProt places Q9VQD1 in PANTHER PTHR19861:SF0 (WD REPEA
 
 New sequence comparison (`CG3515-bioinformatics/RESULTS-rereview.md`, script `compare_swd2_paralogs_rereview.py`): CG3515 is about 36% identical to fly Wdr82 and 35% to human WDR82, while fly Wdr82 and human WDR82 are 69% identical. CG3515 is therefore a rapidly diverging paralog, with a C-terminal extension of about 80 aa. FlyBase DIOPT lists Wdr82 as its top paralog (9/13 methods). The FlyBase testis-specificity index is 4.91 (scale -2.52 to 5.2), and Bgee reports expression in spermatocytes, so the gene is strongly testis-biased.
 
-Literature: Mohan et al. 2011 [PMID:21875999 "Sequence searches and alignments of these proteins with human and yeast proteins revealed that CG17293 is very closely related to Wdr82"] purified fly Set1/COMPASS from S2 cells with tagged dWdr82 (CG17293). A grep of the cached full text finds no mention of CG3515. All fly Wdr82 functional data (COMPASS, H3K4me3) belong to CG17293. Absence from S2-cell complexes is not evidence of loss for a testis-biased paralog.
+Literature: Mohan et al. 2011 [source: PMID:21875999 "Sequence searches and alignments of these proteins with human and yeast proteins revealed that CG17293 is very closely related to Wdr82"] purified fly Set1/COMPASS from S2 cells with tagged dWdr82 (CG17293). A grep of the cached full text finds no mention of CG3515. All fly Wdr82 functional data (COMPASS, H3K4me3) belong to CG17293. Absence from S2-cell complexes is not evidence of loss for a testis-biased paralog.
 
 Decisions:
 - GO:0003682 chromatin binding (IBA): ACCEPT, as a family inference with caveats.

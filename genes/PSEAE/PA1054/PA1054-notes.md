@@ -18,45 +18,27 @@ PA1058 and PA1059 reviewed in the same session.
   "Probable NADH dehydrogenase" is the submitter's name, not a finding.
 - First gene of the six-gene sha cluster PA1054-PA1059. The MnhB Pfam match
   in the C-terminal part matches the A-B fusion found in Gram-negative Mrp
-  operons [PMID:29218041 "This group belongs to bacteria such as Pseudomonas
-  aeruginosa and Vibrio cholerae, in which it appears that the mrpA gene is
-  fused with the mrpB gene encoding a fusion protein"]. So PA1054 = ShaAB.
+  operons [source: PMID:29218041 "This group belongs to bacteria such as Pseudomonas aeruginosa and Vibrio cholerae, in which it appears that the mrpA gene is fused with the mrpB gene encoding a fusion protein"]. So PA1054 = ShaAB.
   Gene order and families give PA1055 = C, PA1056 = D, PA1057 = E,
   PA1058 = F, PA1059 = G.
 
 ### What PMID:16030218 shows for PA1054
 
-- Cluster lacking PA1054 fails to complement E. coli TO114 [PMID:16030218
-  "The gene cluster PA1054 to PA1059, but not the cluster with a deletion of
-  PA1054, complemented a growth defect in the presence of 0.2 M NaCl and a
-  defect in Na+/H+ antiport activity of the Escherichia coli TO114 mutant"].
-- PA1054 disruption in P. aeruginosa [PMID:16030218 "Disruption of PA1054
-  resulted in severe Na+ sensitivity during growth and decreased Na+ efflux
-  activity."] and attenuated virulence [PMID:16030218 "In mice, the deletion
-  mutant of PA1054 also exhibited an attenuated virulence in systemic,
-  pulmonary, and urinary tract infections"].
+- Cluster lacking PA1054 fails to complement E. coli TO114 [source: PMID:16030218 "The gene cluster PA1054 to PA1059, but not the cluster with a deletion of PA1054, complemented a growth defect in the presence of 0.2 M NaCl and a defect in Na+/H+ antiport activity of the Escherichia coli TO114 mutant"].
+- PA1054 disruption in P. aeruginosa [source: PMID:16030218 "Disruption of PA1054 resulted in severe Na+ sensitivity during growth and decreased Na+ efflux activity."] and attenuated virulence [source: PMID:16030218 "In mice, the deletion mutant of PA1054 also exhibited an attenuated virulence in systemic, pulmonary, and urinary tract infections"].
 - So, unlike PA1055-PA1059, PA1054 has a real mutant phenotype. IMP is the
   right code for both PseudoCAP rows on PA1054.
 
 ### Mrp family biology for MrpA
 
-- No antiport with MrpA alone [PMID:29218041 "In previous studies, none of
-  the Mrp antiporters exhibited antiport activity with MrpA or MrpD alone."];
-  complex needed [PMID:20624916 "Antiport activity requires hetero-oligomeric
-  complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG)."].
+- No antiport with MrpA alone [source: PMID:29218041 "In previous studies, none of the Mrp antiporters exhibited antiport activity with MrpA or MrpD alone."];
+  complex needed [source: PMID:20624916 "Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG)."].
 - B. subtilis mrpA deletion is Na+-sensitive and complemented in trans
-  [PMID:21236240 "Deletion of either mrpA or mrpD from the Bacillus subtilis
-  chromosome resulted in a Na+ and pH sensitive growth phenotype."]; model
-  [PMID:21236240 "Presumably, MrpA transports Na+ whereas MrpD transports H+
-  in opposite directions, resulting in antiporter activity."]. The structure
-  gives MrpA a proton path [PMID:36241630 "His248MrpA accepts the proton from
-  Lys353MrpA and delivers it to the conserved Lys/Glu pair of the MrpA
-  subunit"]. The MrpA C-terminal domain is needed at pH 8.4, where complex
-  formation is needed [PMID:24021651 "at pH 8.4, where Mrp-complex formation
-  is needed for function, the C-terminal domain of MrpA was absolutely
-  required"].
-- Archaeal MBH lacks MrpA [PMID:29754813 "MrpA is the only Mrp subunit that
-  does not have a homolog in MBH"].
+  [source: PMID:21236240 "Deletion of either mrpA or mrpD from the Bacillus subtilis chromosome resulted in a Na+ and pH sensitive growth phenotype."]; model
+  [source: PMID:21236240 "Presumably, MrpA transports Na+ whereas MrpD transports H+ in opposite directions, resulting in antiporter activity."]. The structure
+  gives MrpA a proton path [source: PMID:36241630 "His248MrpA accepts the proton from Lys353MrpA and delivers it to the conserved Lys/Glu pair of the MrpA subunit"]. The MrpA C-terminal domain is needed at pH 8.4, where complex
+  formation is needed [source: PMID:24021651 "at pH 8.4, where Mrp-complex formation is needed for function, the C-terminal domain of MrpA was absolutely required"].
+- Archaeal MBH lacks MrpA [source: PMID:29754813 "MrpA is the only Mrp subunit that does not have a homolog in MBH"].
 
 ### PAINT node (PA1054-bioinformatics/RESULTS.md)
 

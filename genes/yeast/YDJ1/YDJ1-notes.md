@@ -3,10 +3,7 @@
 ## 2026-08-28 completion audit
 
 - YDJ1 encodes a type-I DnaJ/Hsp40 co-chaperone whose defining molecular
-  function is stimulation of the Ssa1 Hsp70 ATPase cycle [PMID:1400408, “We
-  report that a purified cytoplasmic Hsp70 homolog from Saccharomyces cerevisiae,
-  Hsp70SSA1, exhibits a weak ATPase activity, which is stimulated by a purified
-  eukaryotic dnaJp homolog (YDJ1p).”]. The InterPro-derived ATP
+  function is stimulation of the Ssa1 Hsp70 ATPase cycle [source: PMID:1400408 "We report that a purified cytoplasmic Hsp70 homolog from Saccharomyces cerevisiae, Hsp70SSA1, exhibits a weak ATPase activity, which is stimulated by a purified eukaryotic dnaJp homolog (YDJ1p)."]. The InterPro-derived ATP
   binding annotation is therefore removed: Ydj1 activates its Hsp70 partner but
   has no ATP-binding/ATPase domain of its own.
 
@@ -37,8 +34,7 @@
   [AmiGO GO:0051082, accessed 2026-08-28](https://amigo.geneontology.org/amigo/term/GO%3A0051082).
   Ydj1 directly supports both:
   it suppressed thermally induced luciferase aggregation and, paired with Ssa1,
-  promoted productive refolding [PMID:9774392, “Ydj1:Ssa1 could promote up to
-  four times more luciferase folding than Sis1:Ssa1.”]. All three GO:0051082
+  promoted productive refolding [source: PMID:9774392 "Ydj1:Ssa1 could promote up to four times more luciferase folding than Sis1:Ssa1."]. All three GO:0051082
   assertions are therefore modified to both evidence-matched successor
   activities, and both activities are represented in the core-function model.
 
@@ -49,9 +45,7 @@
   MOD-curated evidence or labelled a wrong-identifier citation.
 
 - Ydj1's heat-stress quality-control role is directly supported in full text
-  [PMID:25344756, “We found that ubiquitylation of heat-induced substrates
-  requires the Hsp40 co-chaperone Ydj1 that is further associated with Rsp5 upon
-  heat shock.”].
+  [source: PMID:25344756 "We found that ubiquitylation of heat-induced substrates requires the Hsp40 co-chaperone Ydj1 that is further associated with Rsp5 upon heat shock."].
   ERAD and protein targeting to ER are retained as important cellular functions;
   HAP1 regulation, oxygen response, starvation-linked tRNA import, nuclear
   localization, and broad protein transport are retained as specialized non-core
@@ -135,8 +129,7 @@
   ComplexPortal HAP1/Ssa/Ydj1/Sro9 complex assertion. The ARBA and IMP
   `GO:0070585 protein localization to mitochondrion` rows were accepted because
   the original MAS5/YDJ1 paper directly reported mitochondrial protein import
-  defects [PMID:1729605, "The deletion mutant also displayed a modest import
-  defect at 23 degrees C and a substantial import defect at 37 degrees C."].
+  defects [source: PMID:1729605 "The deletion mutant also displayed a modest import defect at 23 degrees C and a substantial import defect at 37 degrees C."].
 - Searched 2025-2026 literature and found no new primary yeast YDJ1 paper that
   changes the curated core Hsp40/Hsp70 co-chaperone model. The 2025 yeast hits
   were either the already cached heterologous small-molecule production study

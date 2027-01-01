@@ -6,20 +6,12 @@ O69787 is the experimentally characterized BetC exemplar.
 ## Evidence
 
 - betC is in the betICBA operon and encodes a choline sulfatase acting on
-  choline-O-sulfate and, more slowly, phosphorylcholine [PMID:9736747 "a new gene
-  (betC) was identified as encoding a choline sulfatase catalyzing the conversion of
-  choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
-- Genetic requirement: [PMID:9736747 "Choline sulfatase activity was absent from betC
-  but not from betB mutants"].
+  choline-O-sulfate and, more slowly, phosphorylcholine [source: PMID:9736747 "a new gene (betC) was identified as encoding a choline sulfatase catalyzing the conversion of choline-O-sulfate and, at a lower rate, phosphorylcholine, into choline."].
+- Genetic requirement: [source: PMID:9736747 "Choline sulfatase activity was absent from betC but not from betB mutants"].
 - Physiology: choline-O-sulfate is converted to glycine betaine and can serve as a
-  sole C, N and S source [PMID:9736747 "S. meliloti also can use this compound as the
-  sole carbon, nitrogen, and sulfur source for growth and that depends on a functional
-  bet locus."].
-- Purified enzyme kinetics and structure [PMID:29458126 "Sinorhizobium meliloti choline
-  sulfatase (SmCS) efficiently catalyzes the hydrolysis of alkyl sulfate
-  choline-O-sulfate"]; the active-site numbering (Cys54/fGly54, His104) matches the
-  O69787 ACT_SITE features [PMID:29458126 "The nucleophile (Cys54/fGly54) is
-  coordinated to His104 and the metal ion."].
+  sole C, N and S source [source: PMID:9736747 "S. meliloti also can use this compound as the sole carbon, nitrogen, and sulfur source for growth and that depends on a functional bet locus."].
+- Purified enzyme kinetics and structure [source: PMID:29458126 "Sinorhizobium meliloti choline sulfatase (SmCS) efficiently catalyzes the hydrolysis of alkyl sulfate choline-O-sulfate"]; the active-site numbering (Cys54/fGly54, His104) matches the
+  O69787 ACT_SITE features [source: PMID:29458126 "The nucleophile (Cys54/fGly54) is coordinated to His104 and the metal ion."].
 - The paper's abstract-level kinetics give kcat/KM 4.8e3 s-1 M-1 for
   choline-O-sulfate vs 12 s-1 M-1 for 4-nitrophenyl sulfate (about 400-fold).
 
@@ -58,3 +50,8 @@ Focused gene validation passed. Preservation is reproducibly checked by `.cache/
 The TreeGrafter inference is plausible and is not contradicted, but soluble sulfatase architecture and absence of transmembrane segments do not identify which side of the membrane contains active enzyme. PMID:29458126 characterizes recombinant 1021/O69787 enzyme, not its native compartment. Native bet-locus physiology in PMID:9736747 concerns 102F34R and does not supply a compartment-resolving assay for 1021; the CECT4857 structural work in PMID:35503214 likewise does not establish native 1021 localization. Downstream glycine-betaine production cannot locate the preceding sulfatase reaction. Retain the machine-sourced row as UNDECIDED and omit the core location, consistently with Ruegeria; molecular-function and choline-formation claims remain supported.
 
 The cytoplasm row is retained as UNDECIDED, and no activity location is asserted in core_functions. Molecular-function verdicts, original annotation payloads, raw sources and genuine provider research remain unchanged. No publication cache was refreshed.
+
+## 2026-12-13 PTHR45953 family review
+
+The TreeGrafter sulfuric ester hydrolase row (PTN000819111) is TOO_GENERAL. The family review keeps that general activity at the LUCA root and does not assign choline-sulfatase activity from the PANTHER family. Choline-sulfatase activity stays on its own accepted row. Cys54 and Glu386 were checked on O69787 sequence version 2.
+

@@ -10,14 +10,11 @@
 
 ### Literature read
 - PMID:20596023 (Haga et al. 2010, Nature) — abstract only in cache. Identifies V2Rp5 (= Vmn2r116)
-  as the receptor for the male tear peptide ESP1 [PMID:20596023 "ESP1 is recognized by a specific
-  vomeronasal receptor, V2Rp5"]; knockout abolishes neural and behavioural responses
-  [PMID:20596023 "In V2Rp5-deficient mice, ESP1 induces neither neural activation nor sexual
-  behaviour."]. Source of both MGI IGI annotations (with Esp1, MGI:3645915).
+  as the receptor for the male tear peptide ESP1 [source: PMID:20596023 "ESP1 is recognized by a specific vomeronasal receptor, V2Rp5"]; knockout abolishes neural and behavioural responses
+  [source: PMID:20596023 "In V2Rp5-deficient mice, ESP1 induces neither neural activation nor sexual behaviour."]. Source of both MGI IGI annotations (with Esp1, MGI:3645915).
 - PMID:23576433 (Yoshinaga et al. 2013, JBC) — full text. Direct, specific binding of ESP1 to the
   recombinant extracellular region (aa 19-584) of V2Rp5; not to ESP4; salt-sensitive, i.e.
-  charge-charge driven [PMID:23576433 "These results indicate that ESP1 specifically binds to the
-  extracellular region of V2Rp5."]. Homology model on mGluR1 places ESP1 in the VFT cleft.
+  charge-charge driven [source: PMID:23576433 "These results indicate that ESP1 specifically binds to the extracellular region of V2Rp5."]. Homology model on mGluR1 places ESP1 in the VFT cleft.
 - PMID:25073926 (Haga-Yamanaka et al. 2014, eLife) — about V1R receptors for female cues; cites the
   ESP1-V2rp5 pair as a single-receptor labelled line. Background only.
 

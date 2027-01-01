@@ -20,10 +20,8 @@
 
 The record places the protein in the PstSCAB phosphate importer:
 
-- [file:GLUOX/pstS/pstS-uniprot.txt "Part of the ABC transporter complex PstSACB involved in
-  phosphate import."] (`CC FUNCTION`, ECO:0000256|ARBA + ECO:0000256|PIRNR:PIRNR002756)
-- [file:GLUOX/pstS/pstS-uniprot.txt "The complex is composed of two ATP-binding proteins (PstB),
-  two transmembrane proteins (PstC and PstA) and a solute-binding protein (PstS)."]
+- [source: file:GLUOX/pstS/pstS-uniprot.txt "Part of the ABC transporter complex PstSACB involved in phosphate import."] (`CC FUNCTION`, ECO:0000256|ARBA + ECO:0000256|PIRNR:PIRNR002756)
+- [source: file:GLUOX/pstS/pstS-uniprot.txt "The complex is composed of two ATP-binding proteins (PstB), two transmembrane proteins (PstC and PstA) and a solute-binding protein (PstS)."]
   (`CC SUBUNIT`)
 
 That subunit composition is exactly the one GO:0055052 describes ("consisting of 5
@@ -40,9 +38,7 @@ lipobox cysteine. This is my own reading of the sequence, not a UniProt feature;
 cleavage position (somewhere in residues 24-27) is not determined, and the Pfam PBP_like_2
 domain (`FT DOMAIN 25..299`) starts at or just inside that c-region, so the mature
 N-terminus is expected near residue 25-28; and (iii) the primary literature on this very system calls
-PstS periplasmic [PMID:40425722 "The transmembrane sub-units PstA and PstC bind to the
-periplasmic phosphate-binding protein, PstS, and to the cytoplasmic signaling protein,
-PstB"]. A `NEW` IC row for GO:0030288 outer membrane-bounded periplasmic space is therefore
+PstS periplasmic [source: PMID:40425722 "The transmembrane sub-units PstA and PstC bind to the periplasmic phosphate-binding protein, PstS, and to the cytoplasmic signaling protein, PstB"]. A `NEW` IC row for GO:0030288 outer membrane-bounded periplasmic space is therefore
 added; the diderm-specific term is used rather than GO:0042597 periplasmic space, matching
 `genes/ECOLI/pstS`. (Note the same
 sentence mis-describes PstB, the ABC ATPase, as "the cytoplasmic signaling protein" — see
@@ -52,27 +48,16 @@ below.)
 
 In Pst-containing bacteria the transporter doubles as the sensor arm of the Pho regulon:
 
-- [PMID:34795278 "Under phosphate-limiting conditions, the PstSCAB phosphate transporter
-  will activate the histidine kinase PhoR, which in turn phosphorylates the transcription
-  factor PhoB and activates the pho regulon, enabling phosphate solubilization and
-  uptake"]
-- [PMID:34795278 "In its natural environment, G. oxydans produces biolixiviants to liberate
-  phosphate from minerals, not metals"]
-- [PMID:34795278 "We speculate that by disrupting pstSCAB or PhoR, we prevent G. oxydans from
-  sensing when there is adequate phosphate in its environment and when to stop producing
-  biolixiviants."]
+- [source: PMID:34795278 "Under phosphate-limiting conditions, the PstSCAB phosphate transporter will activate the histidine kinase PhoR, which in turn phosphorylates the transcription factor PhoB and activates the pho regulon, enabling phosphate solubilization and uptake"]
+- [source: PMID:34795278 "In its natural environment, G. oxydans produces biolixiviants to liberate phosphate from minerals, not metals"]
+- [source: PMID:34795278 "We speculate that by disrupting pstSCAB or PhoR, we prevent G. oxydans from sensing when there is adequate phosphate in its environment and when to stop producing biolixiviants."]
 
 Knockouts of the operon in the *G. oxydans B58* background de-repress acid production and
 improve leaching:
 
-- [PMID:34795278 "The most acidic biolixiviant was produced by a disruption in the phosphate
-  transport gene δpstC at pH 2.09. In fact, 4 of the 11 mutant strains that produced a more
-  acidic biolixiviant were disrupted in genes involved in the phosphate-specific transport
-  system (δpstA, δpstB, δpstC, and δpstS)."]
-- [PMID:40425722 "ΔpstB raised bioleaching by 29.3% over wild-type, while ΔpstS raised
-  bioleaching by 30.1%."]
-- [PMID:40307501 "The analysis shows that ΔpstS, P112:mgdh mutant biolixiviant increases
-  magnesium leaching by an average of 12% over all samples taken between 24 and 96"]
+- [source: PMID:34795278 "The most acidic biolixiviant was produced by a disruption in the phosphate transport gene δpstC at pH 2.09. In fact, 4 of the 11 mutant strains that produced a more acidic biolixiviant were disrupted in genes involved in the phosphate-specific transport system (δpstA, δpstB, δpstC, and δpstS)."]
+- [source: PMID:40425722 "ΔpstB raised bioleaching by 29.3% over wild-type, while ΔpstS raised bioleaching by 30.1%."]
+- [source: PMID:40307501 "The analysis shows that ΔpstS, P112:mgdh mutant biolixiviant increases magnesium leaching by an average of 12% over all samples taken between 24 and 96"]
 
 ### Why none of this becomes a GO annotation here
 

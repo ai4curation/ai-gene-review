@@ -36,8 +36,11 @@ The validator treats both kinds the same: an exact match verifies the quote.
 - `just sync-signed-excerpts <store>/signed_excerpts --check` reports drift
   without writing. It needs a local checkout of the private store, so CI cannot
   run it.
-- `signed_excerpts/**` is in the `infra` CI path filter, so a sync PR
-  re-validates everything that may quote a bundle.
-- A quote verified this way is graded as found. Its `full_text_unavailable`
-  flag, if any, is reported exactly as it would be for a quote found in the
-  cache (see `src/ai_gene_review/validation/full_text_flag.py`).
+- A changed bundle does not re-validate every gene. CI's incoming-quote check
+  (`just validate-incoming-quotes`) rechecks, on every PR and merge-queue run,
+  each quote in any record that cites a changed bundle's reference.
+- A quote verified this way is graded as found. If it carries a
+  `full_text_request`, the request is resolved, whatever its reason: a signed
+  excerpt was written against the full text for that claim. Cached public full
+  text resolves only `VERIFY_SNIPPET_IN_CONTEXT` (see
+  `src/ai_gene_review/validation/full_text_request.py`).

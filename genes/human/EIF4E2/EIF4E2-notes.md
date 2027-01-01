@@ -10,10 +10,8 @@ eIF4F assembly, repressing cap-dependent translation initiation.
   an early step in the initiation. Acts as a repressor of translation initiation ... In
   contrast to EIF4E, it is unable to bind eIF4G (EIF4G1, EIF4G2 or EIF4G3), suggesting that
   it acts by competing with EIF4E and block assembly of eIF4F at the cap"
-- Cap binding structurally confirmed [PMID:17368478 "Structures of the human eIF4E homologous
-  protein, h4EHP, in its m7GTP-bound and unliganded forms."]
-- Original cloning [PMID:9582349 "Cloning and characterization of 4EHP, a novel mammalian
-  eIF4E-related cap-binding protein."]
+- Cap binding structurally confirmed "Structures of the human eIF4E homologous protein, h4EHP, in its m7GTP-bound and unliganded forms." (PMID:17368478)
+- Original cloning "Cloning and characterization of 4EHP, a novel mammalian eIF4E-related cap-binding protein." (PMID:9582349)
 
 ## 4EHP-GIGYF2 module + RQC
 UniProt: "Component of the 4EHP-GYF2 complex ... In association with GIGYF2, assists
@@ -22,17 +20,13 @@ initiation and decreasing the translational load on problematic messages."
 [PMID:32726578 RQC; PMID:22751931 development].
 
 ## miRNA silencing via CCR4-NOT / P-body
-[PMID:28487484 "Here we show that the cap-binding eIF4E-homologous protein 4EHP is an integral
-component of the miRNA-mediated silencing machinery. We demonstrate that the cap-binding
-activity of 4EHP contributes to the translational silencing by miRNAs through the CCR4-NOT
-complex."] Also controls IFNB1 via miR-34a negative feedback. P-body localization.
+[source: PMID:28487484 "Here we show that the cap-binding eIF4E-homologous protein 4EHP is an integral component of the miRNA-mediated silencing machinery. We demonstrate that the cap-binding activity of 4EHP contributes to the translational silencing by miRNAs through the CCR4-NOT complex."] Also controls IFNB1 via miR-34a negative feedback. P-body localization.
 
 ## SARS-CoV-2
 nsp2-GIGYF2 enhances GIGYF2-EIF4E2 binding to repress IFNB1 translation [PMID:35878012].
 
 ## Ubiquitylation by HHARI
-[PMID:14623119 "Human homologue of ariadne promotes the ubiquitylation of translation
-initiation factor 4E homologous protein, 4EHP."] -> GO:0031625 ubiquitin protein ligase
+"Human homologue of ariadne promotes the ubiquitylation of translation initiation factor 4E homologous protein, 4EHP." (PMID:14623119) -> GO:0031625 ubiquitin protein ligase
 binding (HHARI/ARIH1). Real interaction.
 
 ## IMPORTANT annotation caveats

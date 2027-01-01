@@ -5,7 +5,7 @@ Context: plant KASH-side comparator for `modules/linc_complex.yaml`. Human compa
 ## Biology (with provenance)
 
 - WIPs interact with RanGAP1 in vivo; colocalize at NE and cell plate; WIP1 on outer NE by immunogold; wip1 wip2 wip3 dislocates RanGAP1 from root-tip NE [PMID:17600715].
-- WIP-WIT heterocomplex anchors RanGAP1; WIP1 raises WIT1-RanGAP1 binding; no WIP1 self-interaction or WIP1-WIP2a/WIP3 interaction in planta [PMID:18591351 "By contrast, WIP1 does not interact with itself"].
+- WIP-WIT heterocomplex anchors RanGAP1; WIP1 raises WIT1-RanGAP1 binding; no WIP1 self-interaction or WIP1-WIP2a/WIP3 interaction in planta [source: PMID:18591351 "By contrast, WIP1 does not interact with itself"].
 - WIPs are plant KASH proteins binding AtSUN1/2 via the perinuclear tail (C-terminus ...PEPDTVVPT; VVPT deletion reduces SUN binding); required for WIP1 and RanGAP1 NE localization and elongated nuclear shape [PMID:22270916].
 - Cter-SUN and mid-SUN (SUN3) bind the WIP1 KASH domain [PMID:25217773].
 - WIT2 recruits myosin XI-i to SUN-WIP bridges for nuclear shape [PMID:25759303]; myosin XI-i/WIT linker for nuclear movement [PMID:23973298].
@@ -48,5 +48,5 @@ Falcon deep research for WIP1 had not been generated at time of the initial revi
 
 Supersedes the "Homo-/heterodimerization -> UNDECIDED" line above.
 
-- GO:0042803 protein homodimerization activity and GO:0046982 protein heterodimerization activity (IPI, PMID:17600715) are both MARK_AS_OVER_ANNOTATED, not removed. The same laboratory's follow-up study (PMID:18591351, full text cached) did not detect WIP1 self-association or WIP1-WIP2a/WIP3 association in planta, while still invoking a low-abundance WIP1 dimer [PMID:18591351 "we propose that the WIP1 dimer concentration is low and that under wild-type concentrations, WIP1 is not sufficient for RanGAP1 binding"]. No function is tied to WIP-WIP association; WIP1's characterized activities are RanGAP1 anchoring and KASH-type SUN binding.
+- GO:0042803 protein homodimerization activity and GO:0046982 protein heterodimerization activity (IPI, PMID:17600715) are both MARK_AS_OVER_ANNOTATED, not removed. The same laboratory's follow-up study (PMID:18591351, full text cached) did not detect WIP1 self-association or WIP1-WIP2a/WIP3 association in planta, while still invoking a low-abundance WIP1 dimer [source: PMID:18591351 "we propose that the WIP1 dimer concentration is low and that under wild-type concentrations, WIP1 is not sufficient for RanGAP1 binding"]. No function is tied to WIP-WIP association; WIP1's characterized activities are RanGAP1 anchoring and KASH-type SUN binding.
 - Full-text access for PMID:17600715 (Curr Biol 2007, doi:10.1016/j.cub.2007.05.076): `fetch-pmid --force` on 2026-10-15 cached abstract only (no PMC record); Europe PMC lists no PMCID. The original review session also reported a 403 from the publisher page (not re-tested). The original IPI assay was therefore not inspected.

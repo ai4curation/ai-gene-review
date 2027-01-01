@@ -12,8 +12,8 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylglycinamide formyltransferase activity (GO:0004644):
-  [PMID:350869 "Upon addition of glycinamide ribotide, N-formylglycinamide ribotide was formed when N10-formyltetrahydrofolate was present"]
-  [PMID:2185839 "The protein is a monomer of Mr 23,241 and catalyzes a single reaction."]
+  [source: PMID:350869 "Upon addition of glycinamide ribotide, N-formylglycinamide ribotide was formed when N10-formyltetrahydrofolate was present"]
+  [source: PMID:2185839 "The protein is a monomer of Mr 23,241 and catalyzes a single reaction."]
 
 ### Decisions other than ACCEPT
 

@@ -16,19 +16,13 @@ which needed reviewed exemplars outside *Pseudomonas*.
 ## Function
 
 - QueG performs the final step, reducing and deoxygenating epoxyqueuosine at
-  position 34 to queuosine. [file:ECOLI/queG/queG-uniprot.txt "Catalyzes the
-  conversion of epoxyqueuosine (oQ) to queuosine (Q)"]
+  position 34 to queuosine. [source: file:ECOLI/queG/queG-uniprot.txt "Catalyzes the conversion of epoxyqueuosine (oQ) to queuosine (Q)"]
 - It was found by screening the single-gene knockout collection, and is related
-  to the B12-dependent iron-sulfur proteins of halorespiration. [PMID:21502530
-  "we have screened 1,755 single gene knockouts of Escherichia coli and have
-  identified the key final step in the biosynthesis of Q"] [PMID:21502530 "The
-  protein is homologous to B(12)-dependent iron-sulfur proteins involved in
-  halorespiration."]
+  to the B12-dependent iron-sulfur proteins of halorespiration. [source: PMID:21502530 "we have screened 1,755 single gene knockouts of Escherichia coli and have identified the key final step in the biosynthesis of Q"] [source: PMID:21502530 "The protein is homologous to B(12)-dependent iron-sulfur proteins involved in halorespiration."]
 - Cofactors: cob(II)alamin and two [4Fe-4S] clusters per monomer.
-  [file:ECOLI/queG/queG-uniprot.txt "Binds 2 [4Fe-4S] clusters per monomer."]
-  [file:ECOLI/queG/queG-uniprot.txt "Name=cob(II)alamin"]
-- The knockout accumulates the substrate. [file:ECOLI/queG/queG-uniprot.txt
-  "RNA from mutants accumulates epoxyqueuosine and lacks queuosine."]
+  [source: file:ECOLI/queG/queG-uniprot.txt "Binds 2 [4Fe-4S] clusters per monomer."]
+  [source: file:ECOLI/queG/queG-uniprot.txt "Name=cob(II)alamin"]
+- The knockout accumulates the substrate. [source: file:ECOLI/queG/queG-uniprot.txt "RNA from mutants accumulates epoxyqueuosine and lacks queuosine."]
 - Note that the in vitro assay in PMID:21502530 used the *B. subtilis* enzyme
   (P97030); the E. coli evidence is genetic. Both proteins seed the PTHR30002
   PAINT node for `GO:0052693`.

@@ -15,7 +15,7 @@ a fatty acyl-AMP ligase domain that the other pyoverdine NRPSs do not carry.
 
 That extra domain matches what PMID:21892836 shows:
 
-`[PMID:21892836 "We demonstrate herein that the initial module of the nonribosomal peptide synthetase PvdL adds a myristate moiety to the pyoverdine precursor."]`
+[source: PMID:21892836 "We demonstrate herein that the initial module of the nonribosomal peptide synthetase PvdL adds a myristate moiety to the pyoverdine precursor."]
 
 So PvdL initiates pyoverdine assembly by loading a fatty acid onto the growing precursor,
 and the acyl group is removed later by the periplasmic hydrolase PvdQ as one of the final
@@ -88,7 +88,7 @@ required for it, so `involved_in` is right.
 Found after the above was written, and it changes the reading of two rows. PMID:19854904 is
 **not** a *P. aeruginosa* paper: it is Taguchi *et al.* 2010 on *Pseudomonas syringae* pv.
 tabaci 6605, and the mutants it constructs are all in that organism —
-`[PMID:19854904 "predicted pyoverdine synthesis-related genes, pvdJ, pvdL, and fpvA, were"]`
+[source: PMID:19854904 "predicted pyoverdine synthesis-related genes, pvdJ, pvdL, and fpvA, were"]
 mutated there. A deletion phenotype in *P. syringae* cannot be IMP evidence for the PAO1
 gene.
 

@@ -5,9 +5,9 @@
   fetch-gene before it succeeded.
 - GOA: 9 rows, all IBA/IEA; no experimental rows.
 - Literature: PMID:39209556 (C. elegans 80S cryo-EM; uS13 = chain AS of 9CAI)
-  [PMID:39209556 "We also modeled the ribosomal proteins, with the exceptions of those bound to the P- and L-stalks"];
+  [source: PMID:39209556 "We also modeled the ribosomal proteins, with the exceptions of those bound to the P- and L-stalks"];
   PMID:16247027 (RNAi control, sterility)
-  [PMID:16247027 "Depletions of six different ribosomal subunits (RPS-1, -3, -5, -11, -18, and -23) each resulted in penetrant sterility (unpublished data)."].
+  [source: PMID:16247027 "Depletions of six different ribosomal subunits (RPS-1, -3, -5, -11, -18, and -23) each resulted in penetrant sterility (unpublished data)."].
   PubMed hits PMID:11279123 and PMID:9790748 are not about worm RPS-18 (cached by
   the search; used only for background on the absence of a mitochondrial S13).
 - Bioinformatics: contact analysis of 9CAI shows extensive 18S rRNA contacts

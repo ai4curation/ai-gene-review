@@ -32,12 +32,12 @@ cached in `publications/` (PubMed search `EPS8L2[tiab]`, 28 hits, triaged by tit
 Human EPS8L2 cDNA cloned from placenta; experiments used flag-tagged human EPS8L2 in
 293T cells and in mouse fibroblasts / eps8-/- MEFs.
 - Co-IPs with endogenous ABI1; under triple transfection forms ABI1-dependent complex
-  with SOS1 [PMID:14565974 "all of the eps8 family members could be found in association with Abi1 and Sos-1"].
-- Immunocomplexes show Rac-GEF activity (Abi1-dependent) [PMID:14565974 "Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes displayed RacGEF activity"].
+  with SOS1 [source: PMID:14565974 "all of the eps8 family members could be found in association with Abi1 and Sos-1"].
+- Immunocomplexes show Rac-GEF activity (Abi1-dependent) [source: PMID:14565974 "Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes displayed RacGEF activity"].
 - C-terminal fragment binds native SOS1 in vitro.
-- C-terminal fragment binds F-actin directly in co-sedimentation [PMID:14565974 "eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"].
+- C-terminal fragment binds F-actin directly in co-sedimentation [source: PMID:14565974 "eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"].
 - Localises to PDGF-induced F-actin-rich ruffles; rescues PDGF ruffling in eps8-/- MEFs,
-  as efficiently as eps8 [PMID:14565974 "Notably, eps8L2 was as efficient as eps8"].
+  as efficiently as eps8 [source: PMID:14565974 "Notably, eps8L2 was as efficient as eps8"].
 
 EPS8L2 itself is not a GEF: SOS1 is the catalytic subunit. GOA correctly uses
 `contributes_to` for GO:0005085.
@@ -79,10 +79,17 @@ EPS8L2 itself is not a GEF: SOS1 is the catalytic subunit. GOA correctly uses
 
 - actin binding (IBA, IDA) -> MODIFY to actin filament binding (GO:0051015); co-sedimentation
   with F-actin. MGI already carries GO:0051015 ISO from the same paper on mouse.
-- Rho protein signal transduction / regulation thereof -> MODIFY laterally to Rac protein
-  signal transduction (GO:0016601) / positive regulation of Rac protein signal transduction
-  (GO:0035022). Verified with OLS that GO:0016601 is not a descendant of GO:0007266 (the
-  Rho term is now defined as Rho subfamily); the complex activates Rac.
+- Rho protein signal transduction / regulation thereof -> MODIFY under the
+  project-local go-ontology 20864 option-C cleanup recorded in
+  `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified this branch
+  retirement when applied. This is an out-of-branch policy mapping, not an ontology refinement:
+  GO:0016601 positive regulation of Rac protein signal transduction was checked in OLS and is not
+  an is_a/part_of descendant of GO:0007266, and the current replacement GO:1900029 is likewise a
+  concrete process rather than a descendant. PTN000264860 and PMID:14565974 IGI already assert
+  GO:1900029 for the PAINT and experimental rows, and ARBA already asserts GO:1900029 from GO_REF:0000117.
+- The accepted `contributes_to` GO:0005085 rows retain the GEF-complex activity, but GO:0030676
+  Rac guanyl-nucleotide exchange factor activity was merged into GO:0005085, so Rac specificity
+  stays in prose.
 - plasma membrane IBA -> MODIFY to ruffle membrane.
 - stereocilium, stereocilium bundle -> MODIFY to stereocilium tip (part_of chain verified).
 - 8x protein binding -> REMOVE (policy); ABI1 interaction is captured by GEF contributes_to.

@@ -8,7 +8,7 @@
   PMID:21723944; PMID:15247923 and PMID:15282614 are abstract-only.
 - Key judgement: the cytokinesis/central-spindle IMP rows (PMID:12213836, RNAi) are
   contradicted by null alleles he118/he141 (PMID:15247923, PMID:21723944)
-  [PMID:21723944 "we find no evidence supporting a role for cdc-14 function during mitosis"].
+  [source: PMID:21723944 "we find no evidence supporting a role for cdc-14 function during mitosis"].
   These IMP process rows are REMOVEd; the corresponding IBA rows inherited from
   yeast Cdc14/Clp1 (mitotic exit, cytokinesis, MT organisation) are marked
   over-annotated because the worm null shows the inherited mitotic role is not

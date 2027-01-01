@@ -23,15 +23,13 @@
   PR #3381 on main). None of the papers supports a specific binding MF for generic protein
   binding on the ERK2 side.
   - DCC and beta-arrestin2: MODIFY, keeping PR #3381's replacements. DCC
-    [PMID:21070949 "we report that ERK2 directly interacts with DCC"] becomes signaling
-    receptor binding (GO:0005102). Beta-arrestin2 [PMID:19200235 "beta-arrestin2 interacted
-    with both p-ERK and D1 DA receptor"] becomes scaffold protein binding (GO:0097110). The
+    [source: PMID:21070949 "we report that ERK2 directly interacts with DCC"] becomes signaling
+    receptor binding (GO:0005102). Beta-arrestin2 [source: PMID:19200235 "beta-arrestin2 interacted with both p-ERK and D1 DA receptor"] becomes scaffold protein binding (GO:0097110). The
     beta-arrestin2 row is retired in GOA, so its MODIFY is kept only as a record.
   - Cavin-4, DOC1R/CDK2AP2 and caveolin-2: MARK_AS_OVER_ANNOTATED -> REMOVE. Cavin-4
-    [PMID:24567387 "MURC/Cavin-4 bound to α1A- and α1B-ARs as well as ERK1/2 in caveolae"],
-    DOC1R [PMID:12944431 "Using the same screen, we identify another MAPK partner, DOC1R"]
-    and caveolin-2 [PMID:15781236 "Direct interaction between ERK and caveolin-2 was
-    confirmed by immunoprecipitation"] are each a substrate or scaffold partner. Removing
+    [source: PMID:24567387 "MURC/Cavin-4 bound to α1A- and α1B-ARs as well as ERK1/2 in caveolae"],
+    DOC1R [source: PMID:12944431 "Using the same screen, we identify another MAPK partner, DOC1R"]
+    and caveolin-2 [source: PMID:15781236 "Direct interaction between ERK and caveolin-2 was confirmed by immunoprecipitation"] are each a substrate or scaffold partner. Removing
     these rows does not mean the interactions are false.
 - kinase activity (ISO, TAS PMID:11687663) and protein kinase activity (IEA, ISO):
   MARK_AS_OVER_ANNOTATED -> MODIFY to GO:0004707 MAP kinase activity. These terms are too
@@ -47,9 +45,7 @@
 
 ### Other re-audit changes
 - Added `supported_by` to about 135 ACCEPT/KEEP_AS_NON_CORE rows that had none. The
-  quotes come from the cited abstracts where they mention ERK2 (e.g. [PMID:7768935
-  "serine 220 was phosphorylated by p42 MAP kinase in vitro"], [PMID:7889942 "is a
-  nuclear target of two members of the MAP kinase family, ERK1 and ERK2"]) or else
+  quotes come from the cited abstracts where they mention ERK2 (e.g. [source: PMID:7768935 "serine 220 was phosphorylated by p42 MAP kinase in vitro"], [source: PMID:7889942 "is a nuclear target of two members of the MAP kinase family, ERK1 and ERK2"]) or else
   from current UniProt CC text.
 - Replaced the weak deep-research quote ("NHE1 ... membrane scaffold") on the IBA
   cytoplasm and ISO cytosol rows with UniProt localization text.

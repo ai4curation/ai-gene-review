@@ -12,17 +12,13 @@ Direct human aciculin papers support the PGM5 exception. Belkin et al. 1994
 identified a PGM-related 60/63 kDa adherens-junction antigen, found it at focal
 contacts, actin-bundle ends, smooth-muscle dense plaques, cardiomyocyte
 intercalated discs and striated-muscle myotendinous junctions, and reported no
-detectable phosphoglucomutase activity in purified protein [PMID:8175905,
-"the purified proteins have no detectable phosphoglucomutase activity"].
+detectable phosphoglucomutase activity in purified protein [source: PMID:8175905 "the purified proteins have no detectable phosphoglucomutase activity"].
 Moiseeva et al. 1996 cloned the PGM-related protein, showed that the mutase
 active-site consensus is not conserved, and interpreted PGM5 as structural
-rather than enzymatic [PMID:8631316, "encodes a protein with a structural rather
-than an enzymatic role"]. Belkin and Burridge 1995 provides the dystrophin and
+rather than enzymatic [source: PMID:8631316 "encodes a protein with a structural rather than an enzymatic role"]. Belkin and Burridge 1995 provides the dystrophin and
 utrophin association and sarcolemma/myotendinous-junction evidence used to
-interpret the sarcolemmal IBA [PMID:7890770, "concentrated at the sarcolemma
-and at myotendinous junctions"], while the human quadriceps ultrastructure paper
-supports the inner-sarcolemma IDA [PMID:10867799, "aciculin was present along
-the inner surface of muscle plasma membrane"].
+interpret the sarcolemmal IBA [source: PMID:7890770 "concentrated at the sarcolemma and at myotendinous junctions"], while the human quadriceps ultrastructure paper
+supports the inner-sarcolemma IDA [source: PMID:10867799 "aciculin was present along the inner surface of muscle plasma membrane"].
 
 The catalytic InterPro2GO rows mostly reflect fold carryover onto a known
 inactive paralog. `GO:0016868` and `GO:0005975` were removed. The Mg-binding

@@ -22,14 +22,13 @@ bond** at the sn-1 position of plasmanylethanolamine to yield plasmenylethanolam
 
 Two independent 2019/2020 papers identified this orphan gene as PEDS:
 
-- [PMID:31604315 "A bacterial light response reveals an orphan desaturase for human plasmalogen synthesis"]:
+- "A bacterial light response reveals an orphan desaturase for human plasmalogen synthesis" (PMID:31604315):
   "We discovered the plasmanylethanolamine desaturase activity that is essential for vinyl ether bond
   formation in a bacterial enzyme, CarF, which is a homolog of the human enzyme TMEM189." Human
   TMEM189 and other animal homologs functionally replaced the Myxococcus CarF, and
   "knockout of TMEM189 in a human cell line eliminated plasmalogens." (Science; abstract-only in cache,
   `full_text_available: false`.)
-- [PMID:32209662 "The TMEM189 gene encodes plasmanylethanolamine desaturase which introduces the
-  characteristic vinyl ether double bond into plasmalogens"]: "the transmembrane protein 189 gene
+- "The TMEM189 gene encodes plasmanylethanolamine desaturase which introduces the characteristic vinyl ether double bond into plasmalogens" (PMID:32209662): "the transmembrane protein 189 gene
   (TMEM189 ...) encodes PEDS activity"; PEDS "introduces the alk-1′-enyl ether double bond (vinyl ether
   bond) into plasmanylethanolamines, yielding plasmenylethanolamines"; TMEM189 knockout HAP1 cells lose
   PEDS activity and plasmalogens and accumulate the plasmanylethanolamine substrates; Tmem189-KO mice
@@ -58,7 +57,7 @@ Two independent 2019/2020 papers identified this orphan gene as PEDS:
 
 ## Kua / KUA-UEV1 (PEDS1-UBE2V1) — historical
 
-- [PMID:11076860 "Fusion of the human gene for the polyubiquitination coeffector UEV1 with Kua"]:
+- "Fusion of the human gene for the polyubiquitination coeffector UEV1 with Kua" (PMID:11076860):
   named the "Kua" gene (=PEDS1/TMEM189), a "novel class of conserved proteins with juxtamembrane
   histidine-rich motifs"; PEDS1 and UBE2V1 are adjacent genes that can form a fused Kua-UEV protein.
   The abstract reports "both Kua and Kua-UEV localize to cytoplasmic structures" (not resolved to ER

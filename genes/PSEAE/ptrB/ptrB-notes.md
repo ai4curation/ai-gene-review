@@ -14,22 +14,12 @@
 
 - Wu and Jin 2005 (PMID:16109947; strain PAK; full text cached) identified
   ptrB as the PrtR-repressed repressor of the type III secretion system (TTSS)
-  [PMID:16109947 "Expression of ptrB is specifically repressed by PrtR, and
-  mitomycin C-mediated suppression of the TTSS is also abolished in a ptrB
-  mutant strain."; "Therefore, PtrB is a new TTSS repressor that coordinates
-  TTSS repression and pyocin synthesis under the stress of DNA damage."].
+  [source: PMID:16109947 "Expression of ptrB is specifically repressed by PrtR, and mitomycin C-mediated suppression of the TTSS is also abolished in a ptrB mutant strain."] [source: PMID:16109947 "Therefore, PtrB is a new TTSS repressor that coordinates TTSS repression and pyocin synthesis under the stress of DNA damage."].
   Deleting PA0612, not PA0613, restored ExoS production in a prtNR background
-  [PMID:16109947 "PA0612, but not PA0613, is required for TTSS repression in
-  the prtR mutant background."]. PtrB does not bind ExsA in a two-hybrid
-  assay [PMID:16109947 "PtrB has a prokaryotic DskA/TraR C4-type zinc-finger
-  motif but does not directly interact with the master regulator, ExsA."].
-  Mechanism unknown [PMID:16109947 "Whether PtrB exerts its repressor function
-  through interaction with another regulator or through binding to specific
-  DNA sequences present in the TTSS operons or their upstream regulator genes
-  is not known."].
-- Pyocin synthesis is the job of PrtN, not PtrB [PMID:16109947 "PrtN
-  activates the expression of pyocin synthesis genes, while PtrB represses the
-  TTSS genes."]. The paper never mentions secondary metabolites, and pyocins
+  [source: PMID:16109947 "PA0612, but not PA0613, is required for TTSS repression in the prtR mutant background."]. PtrB does not bind ExsA in a two-hybrid
+  assay [source: PMID:16109947 "PtrB has a prokaryotic DskA/TraR C4-type zinc-finger motif but does not directly interact with the master regulator, ExsA."].
+  Mechanism unknown [source: PMID:16109947 "Whether PtrB exerts its repressor function through interaction with another regulator or through binding to specific DNA sequences present in the TTSS operons or their upstream regulator genes is not known."].
+- Pyocin synthesis is the job of PrtN, not PtrB [source: PMID:16109947 "PrtN activates the expression of pyocin synthesis genes, while PtrB represses the TTSS genes."]. The paper never mentions secondary metabolites, and pyocins
   are protein bacteriocins, not secondary metabolites.
 
 ## Participation test

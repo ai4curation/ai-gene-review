@@ -15,19 +15,11 @@ module (`modules/pyridoxal_5_phosphate_biosynthesis.yaml`).
 
 ## Function
 
-- Epd is an E4P dehydrogenase, not a second GAPDH. [PMID:7751290 "We found that
-  the gapB-encoded enzyme is indeed an E4PDH and not a second GA3PDH"]
-- Kinetics on purified enzyme: [PMID:7751290 "E4PDH had an apparent Km value
-  for E4P [Kmapp(E4P)] of 0.96 mM, an apparent kcat catalytic constant for E4P
-  [kcatapp(E4P)] of 200 s-1"]
-- Its product feeds PdxB. [PMID:7751290 "we showed that 4-phosphoerythronate is
-  a likely substrate for the 2-hydroxy-acid dehydrogenase encoded by the pdxB
-  gene."]
-- GAPDH side activity is noise-level. [PMID:9182530 "The rate of oxidation of
-  glyceraldehyde 3-phosphate is 0.12 s-1 and is hydride transfer limiting, at
-  least 2000-fold less efficient compared with that of erythrose 4-phosphate."]
-- Genetics. [PMID:9696782 "gapA epd double mutants lacking the glyceraldehyde
-  3-phosphate and E4P dehydrogenases are auxotrophic for pyridoxine."]
+- Epd is an E4P dehydrogenase, not a second GAPDH. [source: PMID:7751290 "We found that the gapB-encoded enzyme is indeed an E4PDH and not a second GA3PDH"]
+- Kinetics on purified enzyme: [source: PMID:7751290 "E4PDH had an apparent Km value for E4P [Kmapp(E4P)] of 0.96 mM, an apparent kcat catalytic constant for E4P [kcatapp(E4P)] of 200 s-1"]
+- Its product feeds PdxB. [source: PMID:7751290 "we showed that 4-phosphoerythronate is a likely substrate for the 2-hydroxy-acid dehydrogenase encoded by the pdxB gene."]
+- GAPDH side activity is noise-level. [source: PMID:9182530 "The rate of oxidation of glyceraldehyde 3-phosphate is 0.12 s-1 and is hydride transfer limiting, at least 2000-fold less efficient compared with that of erythrose 4-phosphate."]
+- Genetics. [source: PMID:9696782 "gapA epd double mutants lacking the glyceraldehyde 3-phosphate and E4P dehydrogenases are auxotrophic for pyridoxine."]
 
 ## Curation decisions
 

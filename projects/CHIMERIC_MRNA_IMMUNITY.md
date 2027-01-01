@@ -59,31 +59,21 @@ A 2026 study established that regulated transcript fusion produces functional pr
 inflammation, with a trans-spliced **GSDMD:TMEM106A** chimera as the worked example
 [PMID:42686912].
 
-- **What it is.** "we identify a protein-coding chimeric mRNA representing a fusion between
-  the pore-forming protein gasdermin D (GSDMD) ... and a C-terminal domain translated out of
-  frame from Tmem106a (Gsdmd-Tmem106a) in mice" [PMID:42686912]. The GSDMD contribution is
+- **What it is.** [source: PMID:42686912 "we identify a protein-coding chimeric mRNA representing a fusion between the pore-forming protein gasdermin D (GSDMD) ... and a C-terminal domain translated out of frame from Tmem106a (Gsdmd-Tmem106a) in mice"]. The GSDMD contribution is
   its pore-forming portion; the TMEM106A contribution is an **out-of-frame** peptide, i.e.
   not the canonical TMEM106A protein.
 - **How it forms — literally "trans".** The two parent genes sit at **distinct, non-adjacent
   loci** and the fusion is made at the RNA level by **trans-splicing**, not by a DNA
-  translocation or a cis read-through: "Chromatin conformation capture studies reveal that
-  inflammation induces **interchromosomal** DNA interactions, positioning parent genes
-  proximally to facilitate the formation of chimeric mRNA" [PMID:42686912]. The
+  translocation or a cis read-through: [source: PMID:42686912 "Chromatin conformation capture studies reveal that inflammation induces interchromosomal DNA interactions, positioning parent genes proximally to facilitate the formation of chimeric mRNA"]. The
   characterized chimera is the **mouse** *Gsdmd*/*Tmem106a* pair; we have not verified the
   mouse chromosome assignments, and the abstract does not state the splice-site chemistry,
   so no more specific mechanism is asserted here.
 - **When/where.** Inflammasome priming upregulates the chimera in myeloid cells; the protein
   localizes to the plasma membrane [PMID:42686912].
-- **Function.** After inflammasome activation, "GSDMD-TMEM106A directly interacts with
-  canonical GSDMD N termini to accelerate and enhance pore formation and IL-1β release"
-  [PMID:42686912] — i.e. it is a **membrane cofactor that speeds up canonical GSDMD-NT pore
+- **Function.** After inflammasome activation, [source: PMID:42686912 "GSDMD-TMEM106A directly interacts with canonical GSDMD N termini to accelerate and enhance pore formation and IL-1β release"] — i.e. it is a **membrane cofactor that speeds up canonical GSDMD-NT pore
   assembly and pyroptosis**.
-- **In vivo.** "GSDMD-TMEM106A balances host defence and immunopathology in vivo: its loss
-  protects against lethal sepsis but compromises antibacterial defence, whereas
-  overexpression enhances host protection while increasing sepsis lethality" [PMID:42686912].
-- **Scale.** The study runs a discovery pipeline — "long-read direct RNA sequencing with
-  non-targeted and targeted validation to identify chimeric transcripts in macrophages"
-  [PMID:42686912] — so GSDMD:TMEM106A is the worked example out of a larger catalogue. The
+- **In vivo.** [source: PMID:42686912 "GSDMD-TMEM106A balances host defence and immunopathology in vivo: its loss protects against lethal sepsis but compromises antibacterial defence, whereas overexpression enhances host protection while increasing sepsis lethality"].
+- **Scale.** The study runs a discovery pipeline — [source: PMID:42686912 "long-read direct RNA sequencing with non-targeted and targeted validation to identify chimeric transcripts in macrophages"] — so GSDMD:TMEM106A is the worked example out of a larger catalogue. The
   cached record for PMID:42686912 is **abstract-only** (`full_text_available: false`) and the
   abstract gives no catalogue size, so no figure is quoted here. (An earlier draft of this
   page asserted ">30,000 chimeric mRNAs"; that number is not in any source we hold and has

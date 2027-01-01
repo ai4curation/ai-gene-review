@@ -18,9 +18,7 @@
   aa for the KT2440 and ADP1 proteins, and InterPro matches a C-terminal
   FadR/GntR C-terminal-like region (IPR011711, IPR008920) on top of the expected
   ferredoxin, FAD- and NAD-binding domains. The same pattern appears in the
-  Rhodococcus sp. 19070 homologue [PMID:11375157 "The reductase components of
-  these latter dioxygenases, BenC and XylZ, are 201 residues shorter than the
-  deduced BopZ sequence."].
+  Rhodococcus sp. 19070 homologue [source: PMID:11375157 "The reductase components of these latter dioxygenases, BenC and XylZ, are 201 residues shorter than the deduced BopZ sequence."].
 - Whether that extension is a real domain of the native protein or an artefact of
   the gene model is unresolved, so it is recorded as a `suggested_questions`
   entry with a truncation experiment rather than asserted either way. It is also

@@ -1,0 +1,7 @@
+# PP_3624 evidence notes
+
+PP_3624 (Q88GU3, WP_010954466.1, AAN69224.1) is a KT2440 protein with a predicted export peptide followed by a family 3 solute-binding domain. That domain occupies nearly the entire mature polypeptide. The gene has one electronic QuickGO row for extracellular region. The specific ARBA branch assigns a broad location from the family and taxon. The periplasm inference also uses the target's sequence features. [UniProt](https://www.uniprot.org/uniprotkb/Q88GU3/entry) · [Rule and sequence comparison](PP_3624-bioinformatics/RESULTS.md)
+
+Europe PMC searches for PP_3624, Q88GU3, WP_010954466.1 and AAN69224.1 returned no indexed publications. Searches with KT2440, receptor and amino acid yielded no native binding or localization experiment. The ligand and the transport partner of PP_3624 remain unidentified. KEGG K02030 and PANTHER SF6 suggest a polar amino acid receptor, but the immediate neighbors do not form an ABC transporter cassette. The row for PP_3624 in the Borchert et al. native fitness matrix provides no ligand assignment. [KEGG](https://www.kegg.jp/entry/ppu:PP_3624) · [Borchert et al.](https://pubmed.ncbi.nlm.nih.gov/38323821/)
+
+Domínguez-Gil et al. resolved a ligand-binding module and a separate catalytic module in P. aeruginosa MltF. The broad PANTHER family label reflects that two-module enzyme. Only the binding domain is detectable in PP_3624. Neither cell-wall hydrolysis nor membership in a named transport module is established. [MltF primary structure study](https://pubmed.ncbi.nlm.nih.gov/27618662/)

@@ -44,8 +44,7 @@ The Falcon report missed PMID:26453652 target microscopy and reverses the yeast 
 Identity: Q7SCX0 is the full-length canonical product of NCU08110 (771 aa, sequence version 3; SPX 1-151,
 VTC catalytic domain, three C-terminal TM helices 672-763). Not a fragment, isoform or alternative gene
 model. No N. crassa functional assay of polyP synthesis exists; the only target experiment is
-localization [PMID:26453652 "Vacuolar membrane proteins, such as the vacuolar ATPase (VMA-1) and the
-polyphosphate polymerase (VTC-4), were observed in the PVCs."].
+localization [source: PMID:26453652 "Vacuolar membrane proteins, such as the vacuolar ATPase (VMA-1) and the polyphosphate polymerase (VTC-4), were observed in the PVCs."].
 
 Evolutionary grounding (new analysis, vtc-4-bioinformatics/RESULTS-rereview.md, script
 vtc_placement_rereview.py): MAFFT + NJ tree of SPX-VTC proteins puts VTC-4 with C. thermophilum Vtc4
@@ -63,9 +62,7 @@ polyphosphate kinase activity.
 
 Action changes: inositol hexakisphosphate binding ACCEPT -> KEEP_AS_NON_CORE (regulatory SPX ligand
 binding; inositol pyrophosphates are the stronger physiological activators [PMID:27080106]). Vacuolar
-transport kept ACCEPT and now justified by synthesis-coupled polyP import [PMID:25315834 "the VTC complex
-obligatorily couples synthesis of polyP to its import in order to avoid toxic intermediates in the
-cytosol"]; added to core function. All other actions unchanged; reasons added to every row.
+transport kept ACCEPT and now justified by synthesis-coupled polyP import [source: PMID:25315834 "the VTC complex obligatorily couples synthesis of polyP to its import in order to avoid toxic intermediates in the cytosol"]; added to core function. All other actions unchanged; reasons added to every row.
 PMID:25315834 and PMID:27080106 newly cited.
 
 Relative to review next: S. cerevisiae VTC4 (P47075), same Vtc4 clade (PTHR46140:SF1, NJ tree), the

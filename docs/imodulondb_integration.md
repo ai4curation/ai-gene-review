@@ -28,10 +28,11 @@ precision/recall consistency checks. The
 [export manifest](../projects/P_PUTIDA/tf_census/imodulon/manifest.json) records
 exact URLs, retrieval times, SHA-256 hashes, importer hash and validation results.
 
-Legacy E. coli and B. subtilis configuration entries are explicitly unavailable:
-their dataset labels and download routes were not verified to describe matching
-datasets. They require separately versioned adapters before use; the command
-returns an error rather than substituting a differently sized compendium.
+*E. coli* uses PRECISE-1K from the same repository and commit, with checksums
+pinned per file; see [E. coli iModulons from PRECISE-1K](imodulondb_precise1k.md).
+The *B. subtilis* entry is unavailable: its dataset label and download route were
+not verified. Requesting it returns an error rather than substituting another
+compendium.
 
 ## Commands and outputs
 
@@ -42,12 +43,15 @@ uv run python scripts/compare_with_imodulondb_v2.py PSEPK \
   --cache-dir .cache/imodulondb-repaired \
   --export-dataset projects/P_PUTIDA/tf_census/imodulon
 uv run python projects/P_PUTIDA/calibrate_tf_imodulons.py
-uv run pytest -q tests/test_imodulondb.py tests/test_putida_tf_census.py
+just fetch-imodulondb ECOLI
+just compare-imodulondb ECOLI yrhB --offline --top-activities 5 --output-dir /tmp/aigr-imodulondb
+uv run pytest -q tests/test_imodulondb.py tests/test_imodulondb_precise1k.py tests/test_putida_tf_census.py
 ```
 
 Add `--offline` to reuse checked raw downloads without network requests. Cache
 entries are keyed by URL and paired with checksum provenance; missing, incomplete
-or altered entries fail explicitly. Cache location is controlled by `--cache-dir`.
+or altered entries fail explicitly. Cache location is controlled by `--cache-dir`,
+or by `IMODULONDB_CACHE_DIR` to share one cache across checkouts.
 The calibration command works entirely from the committed normalized export and
 local review/metadata inputs; re-export if importer code has changed.
 
@@ -89,12 +93,15 @@ and the KT2440 compendium by [Lim et al. (2022)](https://doi.org/10.1016/j.ymben
 
 The [corrected BenR summary](../projects/P_PUTIDA/tf_census/imodulon/reports/Q88I42.md)
 has **10 published members**, at source threshold **0.12821891758582343**. The
-[historical report](../genes/PSEPK/BenR/BenR-iModulonDB-comparison.md) listed 13 genes
-above an arbitrary 0.05 cutoff. PP_3765, PP_3168 and PP_3792 are not published
-BenR members. Its mechanistic claims require separate literature checks; even
-the corrected membership set is not a direct-target list.
+[gene-folder comparison](../genes/PSEPK/BenR/BenR-iModulonDB-comparison.md) now records
+the correction to the original 13-gene list drawn at an arbitrary 0.05 cutoff.
+PP_3765, PP_3168 and PP_3792 are outside the published BenR set. Claims about
+direct BenR targets require separate promoter evidence.
 
-Next steps are full gene-level GO reviews, structured experimental regulatory
-relationships and new comparisons against those curated target sets. The
+Three follow-up batches have brought ten of the twenty cases to validated
+full GO reviews. Comparing module members against the curated regulatory
+relationships remains open. The
 [bacterial regulon workstream](../projects/TRANSCRIPTION_FACTORS/bacterial-regulon-evidence.md)
-tracks these separately from the completed membership import.
+tracks that comparison.
+The [iModulonDB project](../projects/IMODULONS.md) describes dataset access,
+an E. coli PRECISE-1K example and proposed extensions.

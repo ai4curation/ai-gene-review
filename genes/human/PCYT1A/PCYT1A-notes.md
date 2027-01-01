@@ -10,19 +10,16 @@ cytidylyltransferase A). It catalyzes the second, rate-limiting and regulated st
 the CDP-choline (Kennedy) pathway of phosphatidylcholine (PC) biosynthesis:
 
 - Reaction: phosphocholine + CTP + H(+) = CDP-choline + diphosphate
-  [file:human/PCYT1A/PCYT1A-uniprot.txt "Reaction=phosphocholine + CTP + H(+) = CDP-choline + diphosphate;"]
+  [source: file:human/PCYT1A/PCYT1A-uniprot.txt "Reaction=phosphocholine + CTP + H(+) = CDP-choline + diphosphate;"]
 - Function: "Catalyzes the key rate-limiting step in the CDP-choline pathway for
   phosphatidylcholine biosynthesis"
-  [file:human/PCYT1A/PCYT1A-uniprot.txt "Catalyzes the key rate-limiting step in the CDP-choline"]
+  [source: file:human/PCYT1A/PCYT1A-uniprot.txt "Catalyzes the key rate-limiting step in the CDP-choline"]
 - Pathway: "phosphatidylcholine from phosphocholine: step 1/2"
-  [file:human/PCYT1A/PCYT1A-uniprot.txt "phosphatidylcholine from phosphocholine: step 1/2."]
+  [source: file:human/PCYT1A/PCYT1A-uniprot.txt "phosphatidylcholine from phosphocholine: step 1/2."]
 
 Catalytic activity of the human enzyme is directly supported experimentally:
-[PMID:7918629 "The specific activity of the HCT in COS cell homogenates was the same as
-that of analogously expressed rat liver CT"] (TAS/EXP in GOA), and
-[PMID:30559292 "CTP:phosphocholine cytidylyltransferase (CCT) is the key regulatory
-enzyme in phosphatidylcholine (PC) synthesis and is activated by binding to
-PC-deficient membranes"] (EXP, PMID:30559292). CCTα enzymatic activity, subcellular
+[source: PMID:7918629 "The specific activity of the HCT in COS cell homogenates was the same as that of analogously expressed rat liver CT"] (TAS/EXP in GOA), and
+[source: PMID:30559292 "CTP:phosphocholine cytidylyltransferase (CCT) is the key regulatory enzyme in phosphatidylcholine (PC) synthesis and is activated by binding to PC-deficient membranes"] (EXP, PMID:30559292). CCTα enzymatic activity, subcellular
 localization and tissue specificity were characterized in [PMID:10480912] (IDA).
 
 ## Amphitropic regulation (membrane sensing)
@@ -34,11 +31,9 @@ constrains the active site. In UniProt:
 - "Interconverts between an inactive cytosolic form and an active membrane-bound form"
   and "Activation involves disruption of an inhibitory interaction between helices at the
   base of the active site and the autoinhibitory (AI) region"
-  [file:human/PCYT1A/PCYT1A-uniprot.txt "Activated by anionic lipid vesicles and by oleic acid or"]
+  [source: file:human/PCYT1A/PCYT1A-uniprot.txt "Activated by anionic lipid vesicles and by oleic acid or"]
 - FT REGION 228..287 "Amphipathic"; REGION 272..293 "Autoinhibitory (AI)".
-- Human enzyme is lipid-activated: [PMID:7918629 "The soluble form was
-  activated 3 to 4-fold by anionic phospholipids and by oleic acid or
-  diacylglycerol-containing PC vesicles"].
+- Human enzyme is lipid-activated: [source: PMID:7918629 "The soluble form was activated 3 to 4-fold by anionic phospholipids and by oleic acid or diacylglycerol-containing PC vesicles"].
 
 This membrane sensing underlies the two IEA "regulatory" molecular functions in GOA:
 - molecular function inhibitor activity (GO:0140678) — the AI helix autoinhibits the
@@ -59,8 +54,7 @@ this. GO:0042802 has direct IntAct support (P49585–P49585, self-interaction).
 ## Subcellular location
 
 CCTα (unlike CCTβ isoforms) resides in the nucleus in addition to associating with the ER:
-[PMID:10480912 "CCTalpha which resided in the nucleus in addition to associating with the
-endoplasmic reticulum"]. GOA has IDA nucleus (GO:0005634), IDA ER (GO:0005783), and
+[source: PMID:10480912 "CCTalpha which resided in the nucleus in addition to associating with the endoplasmic reticulum"]. GOA has IDA nucleus (GO:0005634), IDA ER (GO:0005783), and
 IDA/is_active_in ER membrane (GO:0005789) all from PMID:10480912. UniProt subcellular
 location: Cytoplasm/cytosol; Membrane (peripheral); ER membrane (peripheral); Nucleus.
 Nuclear envelope (GO:0005635) is an Ensembl-projected refinement consistent with the
@@ -86,13 +80,11 @@ this gene. Do not read the paper title's β2 focus as a mis-attribution.
 - Congenital generalized lipodystrophy 5 (CGL5, MIM:620680), autosomal recessive.
   Variants V142M, E280del ([PMID:24889630]). E280del removes a residue of the
   autoinhibitory helix and ~4-fold increases constitutive (lipid-independent) activity
-  [PMID:30559292 "E280del, a single amino acid deletion in the autoinhibitory helix
-  increased the"].
+  [source: PMID:30559292 "E280del, a single amino acid deletion in the autoinhibitory helix increased the"].
 
 All disease variants converge on reduced fold stability / solubility and/or altered
 catalysis of the one enzyme — i.e. loss (or dysregulation) of PC-synthesis flux
-[PMID:30559292 "Disease-linked mutations in the phosphatidylcholine regulatory enzyme
-CCTα impair enzymatic activity and fold stability"].
+"Disease-linked mutations in the phosphatidylcholine regulatory enzyme CCTα impair enzymatic activity and fold stability" (PMID:30559292).
 
 ## Protein-binding IPIs (GO:0005515)
 

@@ -11,12 +11,12 @@
 
 - Core MF: transmembrane receptor protein Ser/Thr kinase activity (GO:0004675)
   acting as co-receptor (dual-specificity; Tyr autophosphorylation
-  [PMID:19124768 "all appear to be dual-specificity kinases"]).
+  [source: PMID:19124768 "all appear to be dual-specificity kinases"]).
   General kinase rows (GO:0004672, GO:0004674) MODIFIED to GO:0004675.
 - GO:0004714 (receptor tyrosine kinase) from EC 2.7.10.1 mapping: marked over-
   annotated; Tyr autophosphorylation in vitro is not receptor-TK signalling.
 - Core BPs: BR signalling (accepted, IGI with BRI1/SERK1/BAK1
-  [PMID:22253607 "SERK1, BAK1, and BKK1 are the major players for BR signaling"]),
+  [source: PMID:22253607 "SERK1, BAK1, and BKK1 are the major players for BR signaling"]),
   PRR signalling (NEW, GO:0002221; covers flg22/elf18 PAMPs, Pep1 DAMP and SCOOP
   phytocytokines; SERK4 is a kinase-active co-receptor that transphosphorylates
   with the receptor, so it does work in the pathway; comparator BAK1 carries
@@ -32,7 +32,7 @@
 - Bare protein binding (15 rows): REMOVE per policy; interactions are real
   (ECD screens), informative partner binding captured by GO:0033612 rows.
 - Stomatal development: not added as NEW; SERK4 is the least important SERK in
-  this pathway [PMID:26320950 "descending order of importance from BAK1, SERK2, SERK1 to SERK4"].
+  this pathway [source: PMID:26320950 "descending order of importance from BAK1, SERK2, SERK1 to SERK4"].
 
 ## 2026-10-28 correction: protein phosphorylation row (PR #5674 review)
 

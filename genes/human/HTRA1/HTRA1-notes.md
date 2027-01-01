@@ -1,0 +1,9 @@
+# HTRA1 review notes
+
+Manual review, 2026-12-08. No provider deep-research file was generated for this family; the review uses the fetched UniProt, GOA and PAINT records together with cached primary papers. A 2026-12-09 `just deep-research-perplexity-lite human HTRA1` attempt failed because only the `claude_code` provider was available in this checkout, so the HTRA1 follow-up used targeted PubMed checks of the cached cell-death and TGF-beta primary papers.
+
+HTRA1 is the secreted/extracellular HtrA paralog. The retained core is serine-type endopeptidase activity and proteolysis, anchored by UniProt's curated functional summary and primary HTRA1 biochemical/structural papers such as PMID:9852107, PMID:21297635, PMID:22578544 and PMID:26436840. Extracellular matrix is kept as the core compartment, with broader membrane, plasma-membrane and cytosolic rows treated as non-core locations rather than core protease sites.
+
+The PAINT serine-protease node is sound for HTRA1. The Opisthokonts apoptotic-process nodes are retained for HTRA2, but the HTRA1 branch is unresolved: human ovarian-cancer studies show HTRA1 can promote chemotherapy-induced cytotoxicity and XIAP-linked apoptosis, while the core curated HTRA1 biology is extracellular proteolysis and TGF-beta-pathway regulation rather than a broad endogenous apoptotic effector role.
+
+HTRA1 directly cleaves more than one TGF-beta-pathway component in cached primary papers. PMID:21320870 reports intracellular proTGF-beta1 cleavage and ER-associated degradation, PMID:24040176 reports TGF-beta type II/III receptor cleavage, and PMID:19387015 reports loss of TGF-beta-family signaling repression by CARASIL-associated HTRA1 mutations. I therefore proposed a conservative NEW negative regulation of TGF-beta receptor signaling row, without claiming that HTRA1 directly degrades mature TGF-beta ligand.

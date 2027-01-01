@@ -1,0 +1,42 @@
+history_version: 1
+target:
+  kind: gene
+  slug: TREX1
+  organism: human
+  path: genes/human/TREX1/TREX1-ai-review.yaml
+session:
+  id: 2026-12-17T153909Z-curation-scanner-5e1b05
+  timestamp: '2026-12-17T15:39:09Z'
+  actors:
+  - type: ai_agent
+    name: curation-scanner
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues:
+  - https://github.com/ai4curation/ai-gene-review/issues/3955
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/5937
+  urls: []
+events:
+- type: REVIEW
+  outcome: changed
+  sections:
+  - existing_annotations
+  - references
+  - core_functions
+  summary: Repair two truncated PMID:33476576 quotes that the whole-word quote check
+    now rejects
+  details: |
+    Maintenance pass on PR #5937, which the automated reviewer approved on 2026-12-04 but whose `validation (3.12)` job never went green. The failing run (job 145153251994) died in the `dorny/paths-filter` step with "API rate limit exceeded for installation", i.e. an infrastructure flake rather than a content failure, and `test (3.12)` only reported that gate. Refreshed the branch from main through GitHub's update-branch flow (merged cleanly), then ran `just validate human TREX1` locally against current tooling, which surfaced two genuine quote defects that the earlier run had never reached. Both are PMID:33476576 and both were truncated mid-word, which the whole-word matching introduced by linkml-reference-validator 0.9 now rejects; this review is newer than `conf/lrv_upgrade_baseline.yaml`, so baselining was not an option and the quotes had to be repaired.
+
+    1. "GFP-TREX1 was present at approximately 75% of ruptured MN, while GFP-TREX1" (six occurrences: four `supported_by` entries on the GO:0005789 / GO:0160049 rows, the PMID:33476576 finding on ER tethering, and core_functions[0].supported_by). The quote stopped at "GFP-TREX1" where the source continues "GFP-TREX1DeltaC", so the final token matched only inside a longer word. Extended to "GFP-TREX1 was present at approximately 75% of ruptured MN, while GFP-TREX1DeltaC was never present at MN" (DeltaC written with the Greek capital delta, as in the source). The extension is verbatim and also makes the quote state the contrast the rows rest on: the C-terminally truncated protein never reaches ruptured micronuclei even though it remains catalytically active, which is the evidence that the ER tether, not just catalysis, is required.
+
+    2. "TREX1 deletion was not sufficient to generate a major inflammatory response in untreated, chromosomally stable MCF10A c" in the knowledge gap on which cytosolic DNA pool TREX1 principally clears. Truncated inside "cells"; completed to "... MCF10A cells".
+
+    No curation judgement changed: no action, term, qualifier or reason was touched, and both repairs only lengthen an existing quote to the next word boundary. Verified both strings are verbatim substrings of `publications/PMID_33476576.md` by direct offset lookup before revalidating. `just validate human TREX1` is now clean and `just validate-quotes genes/human/TREX1/TREX1-ai-review.yaml` reports 154 quotes verified, 0 not found, 0 unchecked.
+
+    One of those eight, suggestion (f), the reviewer flagged as the only one with a possible correctness consequence, and it could be settled without changing anything: if GO:0039532 sat under GO:0045824, the GO:0045824 row would be TOO_GENERAL and GO:0045824 would have to come out of core_functions[1].directly_involved_in. The reviewer could not check it offline because `cache/go/terms.csv` carries labels only. Checked it against the GO sqlite snapshot at ~/.data/oaklib/go.db instead: the entailed-edge closure of GO:0160049 has 67 ancestors and GO:0045824 is not among them, while GO:0039532 and GO:0045088 both are. That is exactly what the review's own reason at line 1485-1486 already asserts from QuickGO on 2026-11-03, so the claim is confirmed from a second source and the row and core function stand as written.
+
+    Also added the `curation` label (inherited from issue #3955) and took the PR out of draft, since draft is not a lifecycle signal in this repository. The eight advisory suggestions in the approving review (quote/statement trims on PMID:23979357 and PMID:25848017, the `micronucleus` synonym scope, the cross-aspect GO:0008250 MODIFY, the GO:0045824 ancestor question, and the closer UniProt cytosol support) were deliberately left alone: none is blocking, and reopening them would change curation decisions the reviewer has already signed off on.

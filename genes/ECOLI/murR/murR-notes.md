@@ -11,14 +11,14 @@ PMID:19897902 (abstract only).
   (1-77) and C-terminal SIS domain (128-268) (UniProt P77245).
 - murR is divergent from murQP; the murQ and murR promoters face each other inside the
   intergenic region ("nonoverlapping face-to-face (convergent) promoters")
-  [PMID:18723630 "murR and murQ are divergently orientated and expressed from nonoverlapping face-to-face (convergent) promoters"].
+  [source: PMID:18723630 "murR and murQ are divergently orientated and expressed from nonoverlapping face-to-face (convergent) promoters"].
 
 ### Repression (in vivo)
 - Deleting murR shortens the lag on MurNAc about sixfold and the doubling time about
-  twofold [PMID:18723630 "Hence, inactivation of murR markedly increases growth on MurNAc, indicating that MurR functions as a repressor of the MurNAc pathway."].
-- Chromosomal murQ-lacZ is 20-fold higher in ΔmurR [PMID:18723630 "a 20-fold increase in β-galactosidase activity was determined for murQ-lacZ in TJ105 (Δ murR ) compared to the wild-type background (TJ107)"].
+  twofold [source: PMID:18723630 "Hence, inactivation of murR markedly increases growth on MurNAc, indicating that MurR functions as a repressor of the MurNAc pathway."].
+- Chromosomal murQ-lacZ is 20-fold higher in ΔmurR [source: PMID:18723630 "a 20-fold increase in β-galactosidase activity was determined for murQ-lacZ in TJ105 (Δ murR ) compared to the wild-type background (TJ107)"].
 - Independently confirmed by RT-qPCR in MG1655: ΔmurR raises murQ, murP and pbp4B
-  transcripts [PMID:35640608 "the deletion of murR evidently increased the transcription levels of all three genes"].
+  transcripts [source: PMID:35640608 "the deletion of murR evidently increased the transcription levels of all three genes"].
   So pbp4B (downstream of murP) is also MurR-controlled.
 - Autoregulation: MurR represses murR (murR-lacZ only detectable in ΔmurR)
   [PMID:18723630]; PMID:19897902 additionally reports MurR-dependent stimulation of murR
@@ -27,13 +27,13 @@ PMID:19897902 (abstract only).
 ### Direct, sequence-specific DNA binding
 - EMSA with purified MurR: half-shift of the 363 bp intergenic fragment at 2 nM; only
   reg III (the fragment carrying IR1/IR2) is shifted, not flanking fragments
-  [PMID:18723630 "reg III, but not reg II or reg IV, was retarded by binding to MurR"].
+  [source: PMID:18723630 "reg III, but not reg II or reg IV, was retarded by binding to MurR"].
 - DNase I footprint: single protected region centred at −29 relative to PQ1 covering
   IR1 and IR2, overlapping the murQ −10/−35 elements [PMID:18723630].
 - Cell-free (CFPS) eGFP reporter: MurR represses only when the murR-murQ intergenic
-  region is inserted [PMID:35640608 "This result demonstrated that MurR could efficiently and specifically regulate the expression of eGFP."].
+  region is inserted [source: PMID:35640608 "This result demonstrated that MurR could efficiently and specifically regulate the expression of eGFP."].
 - Oligomer: tetramer by gel filtration/DLS [PMID:18723630] and by SEC and sedimentation
-  velocity [PMID:35640608 "MurR forms a tetramer (125 KDa) rather than a dimer (62 KDa) in solution"].
+  velocity [source: PMID:35640608 "MurR forms a tetramer (125 KDa) rather than a dimer (62 KDa) in solution"].
 - cAMP-CAP binds a weak class I site upstream of the murQ promoter and activates murQ;
   MurR and CAP can bind simultaneously [PMID:18723630].
 
@@ -50,7 +50,7 @@ PMID:19897902 (abstract only).
   PMID:35640608 shows GlcNAc-6P does bind (ITC Kd 17.6 µM) and at very high
   concentration (40 mM) partially disrupts the MurR-DNA complex, but it does not relieve
   repression in the CFPS reporter or in cells
-  [PMID:35640608 "Taken together, in the tested conditions, MurNAc-6-P, but not GlcNAc-6-P, could alleviate the binding of MurR with the operator DNA."].
+  [source: PMID:35640608 "Taken together, in the tested conditions, MurNAc-6-P, but not GlcNAc-6-P, could alleviate the binding of MurR with the operator DNA."].
   Conclusion: MurNAc-6P is the physiological inducer; GlcNAc-6P is a weak binder, not an
   inducer.
 

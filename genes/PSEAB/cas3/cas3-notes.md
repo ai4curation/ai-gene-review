@@ -8,8 +8,7 @@ quote from the cached record in `publications/`.
 
 PA14_33340, 1076 aa, UniProt name "CRISPR-associated nuclease/helicase Cas3 subtype
 I-F/YPEST". It is a **Cas2-Cas3 fusion**, not a bare Cas3:
-[PMID:26586803 "A specific feature of type I-F systems is a fusion of cas2 and cas3
-homologs, which are encoded on separate genes in other CRISPR"]. The InterPro
+[source: PMID:26586803 "A specific feature of type I-F systems is a fusion of cas2 and cas3 homologs, which are encoded on separate genes in other CRISPR"]. The InterPro
 complement reflects this (IPR048823 `Cas3_I-F_Cas2`, IPR006483 Cas3-HD,
 IPR027417 P-loop NTPase), and UniProt places an HD Cas3-type domain at 102–318 and a
 DEAD-box motif at 576–579.
@@ -25,32 +24,22 @@ thing this review has to fix.
 
 Cas3 is the destruction step: the Csy complex finds and verifies the target, then
 recruits Cas3.
-[PMID:28985564 "Formation of the R-loop in both Csy and the related Type I-E Cse
-complexes triggers recruitment of the endonuclease Cas3, which degrades the target
-dsDNA"]. The docking site is the Csy large subunit:
-[PMID:32170016 "The Cas3 protein (P. aeruginosa) was proposed to interact with the
-C-terminal helical bundle of Cas8f"].
+[source: PMID:28985564 "Formation of the R-loop in both Csy and the related Type I-E Cse complexes triggers recruitment of the endonuclease Cas3, which degrades the target dsDNA"]. The docking site is the Csy large subunit:
+[source: PMID:32170016 "The Cas3 protein (P. aeruginosa) was proposed to interact with the C-terminal helical bundle of Cas8f"].
 
 This recruitment step is the target of the anti-CRISPR AcrIF3:
-[PMID:26416740 "The third anti-CRISPR protein operates by binding to the Cas3
-helicase-nuclease and preventing its recruitment to the DNA-bound CRISPR-Cas complex"].
+[source: PMID:26416740 "The third anti-CRISPR protein operates by binding to the Cas3 helicase-nuclease and preventing its recruitment to the DNA-bound CRISPR-Cas complex"].
 The mechanism is structurally resolved on **this** protein:
-[PMID:27455460 "we report the crystal structure of the anti-CRISPR protein AcrF3 in
-complex with Pseudomonas aeruginosa Cas3 (PaCas3)"] and
-[PMID:27455460 "locks PaCas3 in an ADP-bound form, blocks the entrance of the
-DNA-binding tunnel in the helicase domain, and masks the linker region and C-terminal
-domain of PaCas3, thereby preventing recruitment by Cascade and inhibiting the type I-F
-CRISPR-Cas system"].
+[source: PMID:27455460 "we report the crystal structure of the anti-CRISPR protein AcrF3 in complex with Pseudomonas aeruginosa Cas3 (PaCas3)"] and
+[source: PMID:27455460 "locks PaCas3 in an ADP-bound form, blocks the entrance of the DNA-binding tunnel in the helicase domain, and masks the linker region and C-terminal domain of PaCas3, thereby preventing recruitment by Cascade and inhibiting the type I-F CRISPR-Cas system"].
 
 ## Direct evidence for activities, in this protein
 
 **DNA nuclease activity (IDA).** The cryo-EM/biochemistry study of the type I-F complex
 reconstituted Csy + Cas3 + dsDNA in vitro with ATP and Mg(2+), and read out DNA
 cleavage that is strictly Cas3-dependent — the no-Cas3 lane is the negative control:
-[PMID:32170016 "WT AcrF9 inhibits the DNA binding and subsequent Cas3 recruitment of
-the Csy complex, suppressing DNA degradation"] and, on relief of inhibition,
-[PMID:32170016 "We found that these mutations result in much stronger DNA cleavage
-activities of Cas3 compared to the WT AcrF6"]. The Csy complex came from the PA14
+[source: PMID:32170016 "WT AcrF9 inhibits the DNA binding and subsequent Cas3 recruitment of the Csy complex, suppressing DNA degradation"] and, on relief of inhibition,
+[source: PMID:32170016 "We found that these mutations result in much stronger DNA cleavage activities of Cas3 compared to the WT AcrF6"]. The Csy complex came from the PA14
 expression plasmid and the paper identifies the Cas3 as *P. aeruginosa* (quote above),
 so this is direct evidence on the gene product being reviewed.
 
@@ -60,16 +49,9 @@ domain of this protein.
 
 **Both catalytic centres are required in vivo (IMP).** Point mutants in each domain
 abolish function:
-[PMID:26586803 "Point mutations introducing single amino acid substitutions in the
-endonuclease (D124A) and helicase (D576N) domains of the Cas3 protein also prevented
-spacer acquisition"], and independently
-[PMID:21398535 "the core Cas protein Cas3 functions downstream of small crRNA
-production and that this protein requires functional HD (predicted phosphohydrolase)
-and DEXD/H (predicted helicase) domains to suppress biofilm formation in DMS3
-lysogens"]. The Cas2 moiety is separately required:
-[PMID:26586803 "A D124Oc mutation in the cas2+cas3 gene that introduced an ochre stop
-codon instead of aspartate codon at position 124, after the cas2 portion of the fused
-gene, abolished spacer acquisition"].
+[source: PMID:26586803 "Point mutations introducing single amino acid substitutions in the endonuclease (D124A) and helicase (D576N) domains of the Cas3 protein also prevented spacer acquisition"], and independently
+[source: PMID:21398535 "the core Cas protein Cas3 functions downstream of small crRNA production and that this protein requires functional HD (predicted phosphohydrolase) and DEXD/H (predicted helicase) domains to suppress biofilm formation in DMS3 lysogens"]. The Cas2 moiety is separately required:
+[source: PMID:26586803 "A D124Oc mutation in the cas2+cas3 gene that introduced an ochre stop codon instead of aspartate codon at position 124, after the cas2 portion of the fused gene, abolished spacer acquisition"].
 
 ## Curation decisions
 
@@ -108,12 +90,9 @@ pipeline failure, not an ontology convention. Proposing, conservatively:
 
 - `GO:0051607 defense response to virus`. E. coli Cas3 carries it by IMP and IDA, but
   the PA14-specific phenotype runs the other way:
-  [PMID:21398535 "the Yersinia-subtype CRISPR region of Pseudomonas aeruginosa strain
-  UCBPP-PA14 plays no detectable role in viral immunity but instead is required for
-  bacteriophage DMS3-dependent inhibition of biofilm formation"]. Later work shows the
+  [source: PMID:21398535 "the Yersinia-subtype CRISPR region of Pseudomonas aeruginosa strain UCBPP-PA14 plays no detectable role in viral immunity but instead is required for bacteriophage DMS3-dependent inhibition of biofilm formation"]. Later work shows the
   locus *does* restrict other phages
-  [PMID:23242138 "The CRISPR-sensitive phages fail to replicate on PA14 due to the
-  action of the CRISPR/Cas system14, but are able to replicate on PA14"], but that is a
+  [source: PMID:23242138 "The CRISPR-sensitive phages fail to replicate on PA14 due to the action of the CRISPR/Cas system14, but are able to replicate on PA14"], but that is a
   whole-locus (ΔCR/cas) deletion, not a `cas3` allele. With a published negative result
   for this gene and no gene-specific positive one, I leave the term off and raise it as
   a question. `GO:0099048` carries the immunity role without the contested claim.

@@ -32,32 +32,24 @@ See `UBE2F__Q969M7-bioinformatics/RESULTS.md` (script `panther_placement.py`).
 
 ### Literature summary
 
-- Huang et al. 2009 [PMID:19250909 "the previously uncharacterized E2 UBE2F is a
-  NEDD8-conjugating enzyme in vitro and in vivo"; "UBE2M/RBX1 and UBE2F/RBX2 displaying
-  different target cullin specificities"]. Abstract only in cache. UniProt curated
+- Huang et al. 2009 [source: PMID:19250909 "the previously uncharacterized E2 UBE2F is a NEDD8-conjugating enzyme in vitro and in vivo"] [source: PMID:19250909 "UBE2M/RBX1 and UBE2F/RBX2 displaying different target cullin specificities"]. Abstract only in cache. UniProt curated
   statement: "Together with the E3 ubiquitin ligase RNF7/RBX2, specifically neddylates
   cullin-5 (CUL5)" and "Does not neddylate CUL1, CUL2, CUL3, CUL4A or CUL4B".
 - Monda et al. 2013 [PMID:23201271]: DCNL co-E3s recognise the N-acetylated N-terminus
   of UBC12 and UBE2F; "the PONY domains from all 5 DCNL family members potently
   stimulated NEDD8 transfer from UBE2FNAc to RBX2-associated CUL5CTD". DCNL3 shows the
   strongest preference for UBE2F.
-- Stanley et al. 2012 [PMID:23300442 "conjugation of NEDD8 to Cullin-5 by the
-  NEDD8-conjugating enzyme UBE2F is required for HIV Vif-mediated degradation of the host
-  restriction factor APOBEC3G"]; UBE2F knockdown, not UBE2M knockdown, reduces CUL5
+- Stanley et al. 2012 [source: PMID:23300442 "conjugation of NEDD8 to Cullin-5 by the NEDD8-conjugating enzyme UBE2F is required for HIV Vif-mediated degradation of the host restriction factor APOBEC3G"]; UBE2F knockdown, not UBE2M knockdown, reduces CUL5
   neddylation in HEK293T cells; in vitro "CUL5 is completely NEDD8ylated by UBE2F".
-- Zhou et al. 2017 [PMID:27591266 "By promoting CUL5 neddylation, UBE2F/SAG/CUL5
-  tri-complex activates CRL5 (Cullin-RING-ligase-5) to ubiquitylate NOXA via a novel
-  K11, but not K48, linkage"]. SAG = RBX2/RNF7. Downstream NOXA degradation and lung
+- Zhou et al. 2017 [source: PMID:27591266 "By promoting CUL5 neddylation, UBE2F/SAG/CUL5 tri-complex activates CRL5 (Cullin-RING-ligase-5) to ubiquitylate NOXA via a novel K11, but not K48, linkage"]. SAG = RBX2/RNF7. Downstream NOXA degradation and lung
   cancer cell survival are CRL5 outcomes, not UBE2F activities.
 - Zhou et al. 2018 [PMID:29932898]: UBE2M acts as a ubiquitin E2 to target UBE2F for
   degradation, so UBE2F levels are regulated by the parallel UBE2M cascade.
 - Lumpkin et al. 2021 [PMID:33268465]: CUL5 neddylation "sequesters the NEDD8 E2
   (UBE2F) binding site on RBX2".
-- Horn-Ghetko et al. 2024 [PMID:38605244 "CUL9 as unique among RBX1-bound cullins in
-  dependence on the metazoan-specific UBE2F neddylation enzyme"]. Extends UBE2F's
+- Horn-Ghetko et al. 2024 [source: PMID:38605244 "CUL9 as unique among RBX1-bound cullins in dependence on the metazoan-specific UBE2F neddylation enzyme"]. Extends UBE2F's
   substrate range to CUL9-RBX1.
-- Zhang et al. 2025 [PMID:39762645 "UBE2F cooperates with E3 ligase SAG in neddylation of
-  RHEB at K169"]. A non-cullin substrate; single lab, not yet independently confirmed.
+- Zhang et al. 2025 [source: PMID:39762645 "UBE2F cooperates with E3 ligase SAG in neddylation of RHEB at K169"]. A non-cullin substrate; single lab, not yet independently confirmed.
 
 ### Annotation decisions (summary)
 

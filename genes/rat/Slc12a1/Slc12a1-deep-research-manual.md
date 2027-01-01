@@ -22,10 +22,10 @@ inline provenance.
   "bumetanide-sensitive Na(+)-K(+)-Cl- symporter and thiazide-sensitive Na(+)-Cl- cotransporter"
   from rat kidney and "characterized their functional activity in Xenopus laevis oocytes"; the
   transporters "are expressed predominantly in kidney"
-  [PMID:8021284 "Molecular cloning, primary structure, and characterization of two members of the mammalian electroneutral sodium-(potassium)-chloride cotransporter family expressed in kidney"; abstract only].
+  "Molecular cloning, primary structure, and characterization of two members of the mammalian electroneutral sodium-(potassium)-chloride cotransporter family expressed in kidney" (PMID:8021284) (abstract only).
 - Glycosylation: N442/N452 glycosylation required for full activity and surface insertion; Cl-
   affinity and bumetanide sensitivity were measured by 86Rb+ influx in oocytes
-  [PMID:16291577 "Our data demonstrate that NKCC2 is glycosylated"; abstract only].
+  [source: PMID:16291577 "Our data demonstrate that NKCC2 is glycosylated"] (abstract only).
 - NaCl reabsorption by the TAL: "The thick ascending limb of Henle loop reabsorbs ≈ 30% of filtered
   NaCl via the apical Na-K-2Cl cotransporter (NKCC2)" [PMID:23108645, abstract only].
 
@@ -33,7 +33,7 @@ inline provenance.
 
 - Apical plasma membrane and subapical vesicles of rat thick ascending limb (TAL). Surface
   biotinylation and apical immunolabeling with an extracellular-epitope antibody in isolated
-  perfused rat TALs [PMID:19592485 "NKCC2 is located in the apical membrane and subapical vesicles of TALs."; full text].
+  perfused rat TALs [source: PMID:19592485 "NKCC2 is located in the apical membrane and subapical vesicles of TALs."] (full text).
 
 ## Regulation
 
@@ -42,7 +42,7 @@ inline provenance.
 - VAMP2 (not VAMP3) mediates cAMP-stimulated exocytic delivery; NKCC2 co-immunoprecipitates
   with VAMP2 in rat TALs [PMID:25008321, full text].
 - Constitutive endocytosis via dynamin-2, clathrin and lipid rafts sets steady-state surface
-  levels [PMID:22977238 "constitutive endocytosis of NKCC2 controls NaCl absorption in native THALs"].
+  levels [source: PMID:22977238 "constitutive endocytosis of NKCC2 controls NaCl absorption in native THALs"].
 - Phosphorylation: Thr96/Thr101 by SPAK/OSR1 (enhanced in Dahl salt-sensitive rats)
   [PMID:23108645]; Ser126 by AMPK [PMID:17341212, abstract only]; WNK3 increases NKCC2 surface
   expression and phosphorylation [PMID:16275913]. Dephosphorylation by calcineurin A-beta,
@@ -52,6 +52,6 @@ inline provenance.
 
 - NKCC2 is the loop-diuretic (furosemide/bumetanide) target and its loss causes type I Bartter
   syndrome in humans [PMID:16291577 abstract]. It drives the countercurrent urinary-concentrating
-  mechanism [PMID:25967121 "is crucial for NaCl reabsorption in kidney thick ascending limb (TAL) and drives the urine concentrating mechanism"].
+  mechanism [source: PMID:25967121 "is crucial for NaCl reabsorption in kidney thick ascending limb (TAL) and drives the urine concentrating mechanism"].
 - In the medullary TAL, NKCC2 can transport NH4+ in place of K+ (Swiss-Prot P55016 statement,
   by similarity to mouse P55015); not independently verified here.

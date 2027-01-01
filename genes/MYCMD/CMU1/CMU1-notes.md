@@ -11,11 +11,11 @@
 
 ## Findings
 - Secreted chorismate mutase (EC 5.4.99.5; signal peptide 1-21; AroQ eukaryotic CM fold).
-  Abstract: [PMID:21976020 "Here we show that the chorismate mutase Cmu1 secreted by U. maydis is a virulence factor."]
-- Uptake into plant cells and spread: [PMID:21976020 "The enzyme is taken up by plant cells, can spread to neighbouring cells and changes the metabolic status of these cells through metabolic priming."]
-- Host cytosol + interaction with plant CMs, SA phenotype: [PMID:34414650 "Cmu1 is secreted by U. maydis to the plant cytosol and nucleus, interacts with plant CMs, and is needed for full virulence of the pathogen."]; [PMID:34414650 "Infecting plants with a Cmu1 deletion mutant of U. maydis resulted in a 10‐fold increase of SA compared to infection with the wild type (Djamei et al., 2011)."]
-- Mechanistic model (proposed, not flux-traced): [PMID:34414650 "It was proposed that Cmu1 acts in conjunction with a cytosolic plant CM, thereby extracting more chorismate from the plastids, leading to lower substrate availability for plastidic SA biosynthesis."]
-- Kiwellin ZmKWL1 inhibits Cmu1: [PMID:30651637 "Here we show that one of the 20 maize-encoded kiwellins (ZmKWL1) specifically blocks the catalytic activity of Cmu1."]
+  Abstract: [source: PMID:21976020 "Here we show that the chorismate mutase Cmu1 secreted by U. maydis is a virulence factor."]
+- Uptake into plant cells and spread: [source: PMID:21976020 "The enzyme is taken up by plant cells, can spread to neighbouring cells and changes the metabolic status of these cells through metabolic priming."]
+- Host cytosol + interaction with plant CMs, SA phenotype: [source: PMID:34414650 "Cmu1 is secreted by U. maydis to the plant cytosol and nucleus, interacts with plant CMs, and is needed for full virulence of the pathogen."]; [source: PMID:34414650 "Infecting plants with a Cmu1 deletion mutant of U. maydis resulted in a 10‐fold increase of SA compared to infection with the wild type (Djamei et al., 2011)."]
+- Mechanistic model (proposed, not flux-traced): [source: PMID:34414650 "It was proposed that Cmu1 acts in conjunction with a cytosolic plant CM, thereby extracting more chorismate from the plastids, leading to lower substrate availability for plastidic SA biosynthesis."]
+- Kiwellin ZmKWL1 inhibits Cmu1: [source: PMID:30651637 "Here we show that one of the 20 maize-encoded kiwellins (ZmKWL1) specifically blocks the catalytic activity of Cmu1."]
 - UniProt: not allosterically regulated by Trp/Tyr (unlike housekeeping CMs); homodimer;
   heterodimer with ZmCM2; ELR loop 117-140 required for KWL1 binding; R183A/K194A kill activity.
 

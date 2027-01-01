@@ -8,18 +8,12 @@ UniProt record. Most cached papers are abstract-only; full text was available fo
 PMID:9495756, PMID:18316732 and PMID:23417064.
 
 - NuoM is a 14-TM antiporter-like membrane-arm subunit (ND4 homologue)
-  [PMID:21822288 "The fold of the homologous antiporter-like subunits L, M and N is
-  novel"; "Each repeat includes a discontinuous transmembrane helix and forms half of
-  a channel across the membrane."].
-- Conserved NuoM residues are required for coupled activity [PMID:18590697 "The
-  quinone reductase activity was practically lost in K234A, K234R and E144A"].
-- NuoL/M/N likely pump by a common mechanism [PMID:23864658 "It seems likely that
-  NuoL, NuoM, and NuoN pump protons by a similar mechanism."]; turnover cryo-EM
-  proposes protons exit only via NuoL [PMID:36104567 "This mechanism explains why
-  protons exit exclusively from the NuoL subunit"]. Open question recorded.
+  [source: PMID:21822288 "The fold of the homologous antiporter-like subunits L, M and N is novel"] [source: PMID:21822288 "Each repeat includes a discontinuous transmembrane helix and forms half of a channel across the membrane."].
+- Conserved NuoM residues are required for coupled activity [source: PMID:18590697 "The quinone reductase activity was practically lost in K234A, K234R and E144A"].
+- NuoL/M/N likely pump by a common mechanism [source: PMID:23864658 "It seems likely that NuoL, NuoM, and NuoN pump protons by a similar mechanism."]; turnover cryo-EM
+  proposes protons exit only via NuoL [source: PMID:36104567 "This mechanism explains why protons exit exclusively from the NuoL subunit"]. Open question recorded.
 - Ubiquinone binding (IBA + IDA PMID:12730198): azido-Q labelled NuoM
-  [PMID:12730198 "subunit NuoM was heavily labeled, suggesting that this protein houses
-  the Q-binding site"], but structures put the quinone site at Nqo4/6/8 and "there are
+  [source: PMID:12730198 "subunit NuoM was heavily labeled, suggesting that this protein houses the Q-binding site"], but structures put the quinone site at Nqo4/6/8 and "there are
   no cofactors in the membrane" [PMID:23417064]. Marked MARK_AS_OVER_ANNOTATED on
   both rows (not removed: the labelling result itself stands).
 - GO:0003954 rows MODIFY -> GO:0008137 (descendant already carried);

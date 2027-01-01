@@ -24,7 +24,7 @@ No deep-research file exists; the review is built from the cached literature bel
 ### Experimental findings in Arabidopsis (PMID:23166764, Ji et al. 2012, full text)
 - Immunoblot of fractionated chloroplasts: most cpLEPA in thylakoid fraction, stroma:thylakoid ~0.25;
   released by Na2CO3/CaCl2/urea but not NaCl -> peripheral thylakoid membrane association
-  [PMID:23166764 "most of the cpLEPA protein was detected in the thylakoid fractions"].
+  [source: PMID:23166764 "most of the cpLEPA protein was detected in the thylakoid fractions"].
 - T-DNA nulls cplepa-1 (SALK_140697) and cplepa-2: pale green, high chlorophyll fluorescence,
   growth retardation on soil and without sucrose, sensitivity to high light; complemented by 35S::cpLEPA.
 - In vivo [35S]-Met pulse labelling with cycloheximide: synthesis of plastid-encoded PsaA/B, D1,

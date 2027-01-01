@@ -9,12 +9,8 @@
   9585508, 12530961.
 
 ## Key paper PMID:9813088 (Carmena et al. 1998, polo and cytokinesis)
-Full text read. Supports Pav localization in male meiosis: cleavage furrow ["we could readily
-observe the protein in the cleavage furrows at the telophase of both meiotic divisions"], ring of
-the furrow ["Pav-KLP is present in the rings of the cleavage furrows"], ring canals ["In male
-meiosis it persists to become incorporated into the 15 ring canals of the primary spermatocyte
-cyst"], and axonemes ["In addition, Pav-KLP is found associated with some (putative immature)
-axonemes"]. Polo is needed for Pav-KLP relocalization to the midzone.
+Full text read. Supports Pav localization in male meiosis: cleavage furrow [source: PMID:9813088 "we could readily observe the protein in the cleavage furrows at the telophase of both meiotic divisions"], ring of
+the furrow [source: PMID:9813088 "Pav-KLP is present in the rings of the cleavage furrows"], ring canals [source: PMID:9813088 "In male meiosis it persists to become incorporated into the 15 ring canals of the primary spermatocyte cyst"], and axonemes [source: PMID:9813088 "In addition, Pav-KLP is found associated with some (putative immature) axonemes"]. Polo is needed for Pav-KLP relocalization to the midzone.
 
 ## Decisions (summary)
 - Core: kinesin-6 microtubule motor; centralspindlin subunit; spindle midzone assembly and mitotic

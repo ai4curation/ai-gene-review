@@ -5,24 +5,17 @@ Project: NEURAL_CREST_ORIGINS, Tier 4 (missing module members). Reviewed 2026-10
 ## Identity and molecular activity
 
 - Paired box protein Pax-7, Pax3/7 subgroup (paired domain + paired-type homeodomain + OAR tail in isoform 3).
-  1p36; rearranged with FOXO1 in alveolar rhabdomyosarcoma [PMID:9339373 "a rearrangement of the PAX7 gene by
-  chromosomal translocation is frequently found in alveolar rhabdomyosarcoma tumors"].
-- Close paralog of PAX3 [PMID:9339373 "The gene encodes a predicted protein of 520 amino acids that is 47 amino acids
-  longer at the carboxy end than the highly related PAX3 protein"]. UniProt: can bind DNA as a PAX3 heterodimer.
-- Sequence-specific DNA binding of full-length human PAX7 measured by methyl-SELEX [PMID:28473536 "By analysis of 542
-  human TFs with methylation-sensitive SELEX ... we found that there are also many TFs that prefer CpG-methylated
-  sequences"]. Abstract and conclusion do not name PAX7; the IDA row relies on the supplementary motif tables (accepted).
-- Activator / pioneer: in mouse pituitary, Pax7 opens a melanotrope enhancer repertoire [PMID:29358650 "Pax7, by
-  opening a unique repertoire of enhancers, is necessary and sufficient for specification of one pituitary lineage"].
+  1p36; rearranged with FOXO1 in alveolar rhabdomyosarcoma [source: PMID:9339373 "a rearrangement of the PAX7 gene by chromosomal translocation is frequently found in alveolar rhabdomyosarcoma tumors"].
+- Close paralog of PAX3 [source: PMID:9339373 "The gene encodes a predicted protein of 520 amino acids that is 47 amino acids longer at the carboxy end than the highly related PAX3 protein"]. UniProt: can bind DNA as a PAX3 heterodimer.
+- Sequence-specific DNA binding of full-length human PAX7 measured by methyl-SELEX [source: PMID:28473536 "By analysis of 542 human TFs with methylation-sensitive SELEX ... we found that there are also many TFs that prefer CpG-methylated sequences"]. Abstract and conclusion do not name PAX7; the IDA row relies on the supplementary motif tables (accepted).
+- Activator / pioneer: in mouse pituitary, Pax7 opens a melanotrope enhancer repertoire [source: PMID:29358650 "Pax7, by opening a unique repertoire of enhancers, is necessary and sufficient for specification of one pituitary lineage"].
   In chick crest, Pax7 binds and activates the FoxD3 NC1 enhancer (below). In muscle, Pax7 activates Myf5 via
   Carm1/MLL recruitment and Id3 (deep research; mouse). Activator is the dominant mode -> NEW GO:0001228 (ISS).
 
 ## Neural crest / neural plate border role (network layer = border specifier)
 
 - Chick: Pax7 marks a region of gastrula epiblast specified to form crest, and is required for crest markers
-  [PMID:16688176 "This region expresses the transcription factor Pax7 by stage 4 + and later contributes to neural folds
-  and migrating neural crest"; "In chicken embryos, Pax7 is required for neural crest formation in vivo, because
-  blocking its translation inhibits expression of the neural crest markers Slug, Sox9, Sox10 and HNK-1"]. Abstract only.
+  [source: PMID:16688176 "This region expresses the transcription factor Pax7 by stage 4 + and later contributes to neural folds and migrating neural crest"] [source: PMID:16688176 "In chicken embryos, Pax7 is required for neural crest formation in vivo, because blocking its translation inhibits expression of the neural crest markers Slug, Sox9, Sox10 and HNK-1"]. Abstract only.
 - Chick FoxD3 enhancers [PMID:23284303, full text]: "Detailed regulatory analysis shows that initial expression of
   FoxD3 in both cranial and trunk neural crest requires direct input from neural plate border genes, Pax7 and Msx1/2."
   ChIP: "These data demonstrate that Pax7, Msx1 and Ets1 bind in vivo to the NC1 enhancer element in the cranial neural
@@ -33,14 +26,12 @@ Project: NEURAL_CREST_ORIGINS, Tier 4 (missing module members). Reviewed 2026-10
   Pax7 knockdown lowered cranial FoxD3 "but not Sox9 or HNK-1 expression" at HH9.
   The authors themselves call Pax7 "the neural plate border marker".
 - Mouse: Pax7-/- mice have cephalic crest-derived facial malformations, with Pax3 redundancy proposed
-  [PMID:8631261 "Our analysis suggests that the observed phenotype is due to a cephalic neural crest defect"].
-  Lineage tracing: Pax7 descendants contribute more to cranial than trunk crest [PMID:22848431 "we found a higher
-  contribution of Pax7 descendants in the cranial compared to either cardiac or trunk neural crest"], and early
+  [source: PMID:8631261 "Our analysis suggests that the observed phenotype is due to a cephalic neural crest defect"].
+  Lineage tracing: Pax7 descendants contribute more to cranial than trunk crest [source: PMID:22848431 "we found a higher contribution of Pax7 descendants in the cranial compared to either cardiac or trunk neural crest"], and early
   Pax7+ cells are a subset of the crest domain.
 - Module deep research (falcon, read only): chick single-cell data show Pax7+ border cells are not exclusively
   crest-fated (Williams 2022; not cached, not cited in the YAML).
-- Amphioxus: Pax3/7 marks the neural plate border without the crest specifiers [PMID:18562679 "Ectodermal Zic and
-  Pax3/7 expression marks the neural plate border, and amphioxus SoxB1-a expression labels the entire neural plate."].
+- Amphioxus: Pax3/7 marks the neural plate border without the crest specifiers [source: PMID:18562679 "Ectodermal Zic and Pax3/7 expression marks the neural plate border, and amphioxus SoxB1-a expression labels the entire neural plate."].
 
 ### Layer judgement and term level
 
@@ -59,24 +50,17 @@ suggested question: should the direct-binding evidence alone justify `GO:0014034
 
 ## Muscle satellite (stem) cells — major mammalian role
 
-- [PMID:11030621 "Cell culture and electron microscopic analysis revealed a complete absence of satellite cells in
-  Pax7(-/-) skeletal muscle."]
-- Pax3/Pax7 progenitors [PMID:15843801 "In the absence of both Pax3 and Pax7, further muscle development is arrested and
-  only the early embryonic muscle of the myotome forms."]
-- Adult requirement [PMID:24065826 "Here, we demonstrate that Pax7 is an absolute requirement for satellite cell
-  function in adult skeletal muscle."; "Therefore, we conclude that Pax7 is essential for regulating the expansion and
-  differentiation of satellite cells during both neonatal and adult myogenesis."]
-- Human: biallelic PAX7 variants cause myopathy with satellite-cell exhaustion [PMID:31092906 "A lack of PAX7
-  expression was associated with satellite cell pool exhaustion"; "biallelic variants in the master transcription
-  factor PAX7 cause a new type of myopathy that specifically affects satellite cell survival"].
+- [source: PMID:11030621 "Cell culture and electron microscopic analysis revealed a complete absence of satellite cells in Pax7(-/-) skeletal muscle."]
+- Pax3/Pax7 progenitors [source: PMID:15843801 "In the absence of both Pax3 and Pax7, further muscle development is arrested and only the early embryonic muscle of the myotome forms."]
+- Adult requirement [source: PMID:24065826 "Here, we demonstrate that Pax7 is an absolute requirement for satellite cell function in adult skeletal muscle."] [source: PMID:24065826 "Therefore, we conclude that Pax7 is essential for regulating the expansion and differentiation of satellite cells during both neonatal and adult myogenesis."]
+- Human: biallelic PAX7 variants cause myopathy with satellite-cell exhaustion [source: PMID:31092906 "A lack of PAX7 expression was associated with satellite cell pool exhaustion"] [source: PMID:31092906 "biallelic variants in the master transcription factor PAX7 cause a new type of myopathy that specifically affects satellite cell survival"].
 - Decision: satellite cell differentiation rows (ISS/IEA from mouse) are ACCEPTED as core. NEW `GO:0043403` skeletal
   muscle tissue regeneration (ISS from mouse; matches mouse Pax7's IMP term). Not proposed: `GO:0014813`
   satellite cell commitment, a part of the existing satellite cell differentiation term, so it would be redundant.
 
 ## Dorsal neural tube
 
-- Pax3/Pax7 double mutants: [PMID:9858722 "Analysis of Pax3 and Pax7 double mutant mice demonstrates that both genes
-  share redundant functions to restrict ventral neuronal identity in the spinal cord."] -> NEW `GO:0021904` (ISS),
+- Pax3/Pax7 double mutants: [source: PMID:9858722 "Analysis of Pax3 and Pax7 double mutant mice demonstrates that both genes share redundant functions to restrict ventral neuronal identity in the spinal cord."] -> NEW `GO:0021904` (ISS),
   non-core. Mouse Pax7's own `GO:0021904` IDA comes from an FKBP8 paper (PMID:18590716) where Pax7 is a marker.
   The double-mutant paper is better grounding.
 

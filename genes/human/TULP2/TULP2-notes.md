@@ -1,0 +1,8 @@
+# TULP2 manual review notes
+
+Deep-research providers were unavailable during this pass, so these notes summarize the cached primary evidence used for the human TULP2 review.
+
+- PMID:9096357 cloned human TUB, TULP1, and TULP2 and nominated TULP1 and TULP2 as ocular-disease candidates based on retinal expression and map positions. The abstract does not report a TULP2 mutation, localization assay, or visual-function assay, so the visual-perception TAS row is over-annotation-grade.
+- PMID:20889716 is cached as an abstract only. It states that specific tubby-family proteins, notably TULP3, bind the IFT-A complex; it does not show the TULP2 row directly in the accessible text, so the TULP2 complex-binding IDA row remains undecided rather than removed.
+- The PTHR16517 PAINT cilium rows are seeded by TULP1, TUB, TULP3, Drosophila ktub, and C. elegans tub-1, with no SF24 TULP2 seed. Human TULP2 sits three duplications below PTN001047066 on a long branch; the family review leaves the broad cilium row unresolved for SF24 and proposes pruning SF24 only from the protein-localization-to-cilium IBD.
+- 2026-12-11 manual Tulp2 check: MGI records mouse Tulp2 knockout sperm-flagellum, sperm-axoneme and male-infertility phenotypes, and PMID:35619658 reports abnormal sperm-tail morphology, impaired sperm motility, and TEM-visible outer dense fiber defects in two Tulp2 knockout mouse lines. Because sperm flagella are motile cilia, the TULP2 loss could be sperm-cilium biology rather than complete loss of ciliary relevance; I left the broad human cilium IBA undecided, and left the protein-localization-to-cilium row over-annotation-grade because neither cached human TULP2 evidence nor the MGI/literature check establishes direct TULP2 ciliary-cargo localization.

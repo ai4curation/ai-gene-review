@@ -16,12 +16,9 @@ PDXP is one enzyme with two well-characterized, mechanistically distinct catalyt
 - Km for PLP = 2.5 uM; kcat = 1.52 s^-1 (PLP the best substrate); PNP Km 43.4 uM; PMP Km 80.6 uM
   [file:human/PDXP/PDXP-uniprot.txt BIOPHYSICOCHEMICAL PROPERTIES].
 - Cloned/expressed as the human PLP phosphatase; recombinant enzyme mirrors the erythrocyte enzyme
-  [PMID:14522954 "Catalytically active human PLP phosphatase was expressed in Escherichia coli, and
-  characteristics of the recombinant enzyme were similar to those of erythrocyte enzyme"].
+  [source: PMID:14522954 "Catalytically active human PLP phosphatase was expressed in Escherichia coli, and characteristics of the recombinant enzyme were similar to those of erythrocyte enzyme"].
 - Erythrocyte PLP-specific phosphatase; essential active-site cysteine, protected by substrate PLP
-  [PMID:8132548 "Pyridoxal-specific phosphatase purified from human erythrocytes was inactivated by
-  a variety of thiol-specific reagents"; "The presence of pyridoxal phosphate, a substrate, or
-  inorganic phosphate, a competitive inhibitor, protected the enzyme from inactivation"].
+  [source: PMID:8132548 "Pyridoxal-specific phosphatase purified from human erythrocytes was inactivated by a variety of thiol-specific reagents"] [source: PMID:8132548 "The presence of pyridoxal phosphate, a substrate, or inorganic phosphate, a competitive inhibitor, protected the enzyme from inactivation"].
 - By degrading PLP (the active B6 cofactor) it opposes PDXK/PNPO (which make PLP), setting cellular
   PLP levels. GO BP for this is pyridoxal 5'-phosphate catabolic process (GO:0032361).
 
@@ -38,7 +35,7 @@ PDXP is one enzyme with two well-characterized, mechanistically distinct catalyt
   colocalizes with cofilin in motile and dividing cells. Loss of CIN activity blocks phosphocycling
   of cofilin, stabilizes F-actin structures and causes massive cell division defects" [PMID:15580268].
 - Active-site nucleophile Asp25; D25N mutation abolishes protein phosphatase activity
-  [file:human/PDXP/PDXP-uniprot.txt FT MUTAGEN 25 "D->N: Abolishes protein phosphatase activity"].
+  [source: file:human/PDXP/PDXP-uniprot.txt "D->N: Abolishes protein phosphatase activity"] (FT MUTAGEN 25).
 
 ## Cofactor / catalytic mechanism
 - Mg(2+)-dependent HAD phosphatase. "Name=Mg(2+) ... Note=Divalent metal ions. Mg(2+) is the most
@@ -48,7 +45,7 @@ PDXP is one enzyme with two well-characterized, mechanistically distinct catalyt
 - Magnesium ion binding (GO:0000287) is a legitimate core MF supporting both catalytic activities.
 
 ## Quaternary structure & localization
-- Homodimer [file:human/PDXP/PDXP-uniprot.txt SUBUNIT "Homodimer" ECO:0000269|PubMed:14522954].
+- Homodimer [source: file:human/PDXP/PDXP-uniprot.txt "Homodimer"] (SUBUNIT) (ECO:0000269|PubMed:14522954).
 - Cytoplasm/cytosol; also cytoskeleton and (peripherally) ruffle/lamellipodium/cell membrane, where
   it colocalizes with the actin cytoskeleton; dynamic relocalization through mitosis to cell poles,
   cleavage furrow, contractile ring, midbody during cytokinesis

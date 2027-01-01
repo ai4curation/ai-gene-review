@@ -10,7 +10,7 @@
 - Alpha (MCCC1, Q96RQ3) is the biotin-containing (BC + BCCP) subunit that carries carboxybiotin.
 - Holoenzyme = **alpha6-beta6 dodecamer** (~750 kDa); UniProt SUBUNIT: "Probably a dodecamer composed of six biotin-containing alpha subunits (MCCC1) and six beta (MCCC2) subunits." Chu & Cheng (PMID:17360195) report ~500-800 kDa complex, 1:1 alpha:beta stoichiometry.
 - Reaction (EC 6.4.1.4, RHEA:13589): 3-methylbut-2-enoyl-CoA (3-methylcrotonyl-CoA) + HCO3- + ATP -> 3-methyl-(2E)-glutaconyl-CoA + ADP + phosphate + H+.
-- The beta/CT subunit binds the acyl-CoA (3-methylcrotonyl-CoA) substrate and transfers the carboxyl group from carboxybiotin (on MCCC1) [PMID:11170888 full text: "the β subunits contain the binding site for the acyl-CoA substrate"].
+- The beta/CT subunit binds the acyl-CoA (3-methylcrotonyl-CoA) substrate and transfers the carboxyl group from carboxybiotin (on MCCC1) [source: PMID:11170888 "the β subunits contain the binding site for the acyl-CoA substrate"] (full text).
 - Step 2 of L-leucine degradation (UniPathway UPA00363/UER00861); also relevant to isovaleric acid catabolism.
 - Localization: **mitochondrial matrix**; imported via cleavable N-terminal presequence, cleavage Ala22/Tyr23 for MCCbeta (PMID:16023992).
 - Kinetics (recombinant human MCC, PMID:17360195): kcat ~4.0 s-1; KM ATP 45 uM; KM 3-methylcrotonyl-CoA 74 uM.

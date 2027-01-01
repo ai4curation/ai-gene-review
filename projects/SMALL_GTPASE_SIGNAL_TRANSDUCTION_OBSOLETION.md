@@ -38,17 +38,98 @@ annotated only to a generic small-GTPase process.
   regulation of the pathway.
 
 The immediate trigger in this repository was the TSC2/RALGAPA1 discussion in
-PR #7282: GAPs clearly act on small GTPases, but the open policy question is
+PR #7282. GAPs clearly act on small GTPases, and the question was
 whether that should be represented as involvement in
 `GO:0007264`/`GO:0032484`, as negative regulation of a downstream process, or
 only as the molecular function plus the biological process being switched.
 
 ## Status
 
-Updated 2026-12-01: the exact-term inventory, local review join, same-gene
-value-loss triage, five focused value-loss audits, and A/B/C policy option
-counts are complete. The remaining owner decision is which policy option to
-take back to GO, especially for GAP/GDI handling.
+On 2026-12-03, cmungall chose a practical version of **option C** for gene
+reviews in this repository and as the position to take to GO. The inventory,
+same-gene value-loss analysis and focused audits are complete. Row-level
+rework is in progress. The decision was relayed through Ros-orchestrate and
+applied in the [first row-rework PR](https://github.com/ai4curation/ai-gene-review/pull/7543).
+GO tracks the upstream ontology question separately.
+
+## Decision
+
+Keep named pathways that use a GTPase, including septation initiation signaling
+(`GO:0031028`) and its regulation. Drop small GTPase mediated signal transduction
+(`GO:0007264`) and regulation of that process (`GO:0051056`), including positive
+(`GO:0051057`) and negative (`GO:0051058`) regulation. The TSC2 and RALGAPA1
+reviews both carry a `GO:0051056` row marked `UNDECIDED` pending rework. Also drop the generic
+Ras, Rho, Rac, Cdc42, Rab, Ran, Rap, Ral and Arf signal-transduction classes
+and their regulation terms. The table below covers existing rows during rework.
+Apply the same rule to family-level rows on Rheb or Rag proteins. The
+[inventoried terms](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/target_terms.tsv)
+include no separate Rheb or Rag class. Retain TOR signaling where the gene's
+evidence supports it.
+
+Use each gene's evidence to annotate the specific downstream process directly.
+For the GTPase itself, retain its GTPase activity and annotate the transport
+step, cytoskeletal process or named pathway in which the evidence places it.
+For example, the RHOA review maps one experimental Rho signaling row to
+Roundabout signaling and negative regulation of cell migration. Family
+membership alone leaves the choice of process open.
+
+For a GEF or GAP, keep the molecular activity, identify its GTPase with
+`has_input`, and connect the activity to the supported process with `part_of`.
+For a GEF, GAP or GDI, assign the sign for each substrate and downstream process
+in the assayed context. If loss of the regulator decreases the process, the
+regulator **positively regulates** it. If loss of the regulator increases the
+process, the regulator **negatively regulates** it.
+A change in GTP loading alone leaves the direction of the downstream effect open.
+
+The family-level rule applies to GDIs, effectors and scaffolds too. For a GDI,
+retain the demonstrated activity and GTPase partner. Annotate recycling or a
+particular transport step when the evidence places the GDI in it. A signed
+regulation term requires evidence of the direction of the effect on that step.
+For an effector, record the activity it executes and the process it serves.
+For a scaffold, record the partners it brings together and the process that
+assembly supports. Binding alone leaves the downstream process unresolved.
+
+Withdraw local `NEW` proposals for the dropped classes. When the proposal's
+own evidence identifies a specific downstream process, propose that process if
+it is missing, or cite the existing process row. Preserve any supported switch
+relationship in the activity and its substrates. This also applies to a
+family-level term listed under `core_functions.directly_involved_in`.
+
+| Evidence for an incoming family-level BP row | Review action |
+|---|---|
+| The row's own evidence identifies a specific downstream process. | `MODIFY` and name the supported process in `proposed_replacement_terms`. A lateral replacement, such as Rho signaling to Roundabout signaling, can carry the experimental result. |
+| The term is true but imprecise, and a more specific process retained on the same gene entails it through GO `is_a` or `part_of`. | `TOO_GENERAL`. Check entailment before considering over-annotation. For example, retained septation initiation signaling entails the generic parent. A downstream effect alone does not establish entailment. |
+| The source supports a role in the GTPase cycle, and the family-level pathway claim exceeds that evidence, as with the SOS1 InterPro2GO RasGEF mapping. | `MARK_AS_OVER_ANNOTATED`. Record what the source establishes and where the review preserves it. |
+| The source identifies the switch or its effector. The review preserves that relationship and its demonstrated outputs, and the family-level BP row adds no distinct process claim. | `MARK_AS_OVER_ANNOTATED`. RHOA retains its switch activity and stress-fiber and migration roles. ROCK1 and ROCK2 retain their Rho-effector kinase activity and cytoskeletal outputs. This applies even to an experimental row, as in the ROCK2 IDA. |
+| The paper establishes a switch interaction but leaves the downstream process unresolved. | `UNDECIDED`. Keep the original row, its evidence and the unresolved question for follow-up. |
+
+Reserve `REMOVE` for an independently supported judgment that the annotation
+is incorrect. The local policy alone does not justify that action.
+
+For an IBA marked `MARK_AS_OVER_ANNOTATED` or `REMOVE`, run
+`just phylo ORGANISM GENE` and quote the relevant term's node summary from
+`GENE-phylo.yaml` in `review.supported_by`. Include any evidence favoring
+transfer, such as the gene being a seed or lying within the seed clade. Explain
+what the placement supports. When transfer is sound and only the family-level
+BP is over-annotated, record `propagation_review.root_cause: TERM_SCOPING_PROBLEM`
+and `failure_modes: [GRANULARITY_MISMATCH]`, as in the human SOS1 review.
+The RHOA, ROCK1 and ROCK2 `GO:0007266` IBA rows marked `MARK_AS_OVER_ANNOTATED`
+above still need their gene-specific `just phylo` extracts and node-summary quotes.
+
+KCTD10's existing `GO:0035024` IBA is marked `KEEP_AS_NON_CORE` and awaits
+rework. Drop the family-level BP term and preserve the PAINT evidence for the
+CUL3 adaptor's Rho-family substrate relationship in the review's account of
+its mechanism. Separate human IDA rows already record RHOB ubiquitination
+and establishment of the endothelial barrier (`GO:0061028`).
+
+| Fission yeast regulator | Molecular activity and input | Downstream process supported by PomBase |
+|---|---|---|
+| Scd1 | GEF acting on Cdc42 | Establishment of cell polarity (`GO:0030010`). PomBase records both the activity extension and a direct process annotation. |
+| Gap1 | GAP acting on Ras1 | Positive regulation of mating projection assembly (`GO:1902917`). The negative Ras-signaling row in the inventory is a GO_Central IBA. |
+| Rga4 | GAP acting on Cdc42 or Rho2 | The Cdc42 link to positive regulation of establishment of bipolar cell polarity (`GO:0061173`) is inferred from the Cdc42 study and PomBase's separate IMP row ([PMID:18328707](https://pubmed.ncbi.nlm.nih.gov/18328707/)). The GAP activity extension explicitly pairs Rho2 with negative regulation of the cell integrity MAPK cascade (`GO:1903138`). |
+
+The [PomBase case table](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/group_practice_pombase_case_study_terms.tsv)
+lists the evidence codes, activity extensions, assigning groups and publications for these examples.
 
 ## Inventory
 
@@ -128,7 +209,7 @@ lost if the row vanished:
 | Ran | likely replace with nucleocytoplasmic transport terms | ask which cargo transport step the exchange factor enables | ask whether negative regulation of transport is real or whether only the cycle MF is captured | capture nuclear import/export activity or adapter/scaffold role |
 | Rab/ARF | vesicle-mediated or organelle-specific trafficking | a GEF catalyzes nucleotide exchange in the trafficking route it activates | a GAP may terminate a Rab/ARF switch without being a negative regulator of the whole traffic route | keep effector/adaptor terms only when binding recruits or tethers cargo/coat machinery |
 | Rho/Rac/Cdc42 | actin cytoskeleton organization or named polarity/morphogenesis process | positive regulation of the downstream actin or polarity process may fit | GAP/GDI rows need the strongest scrutiny because "turns the GTPase off" can either terminate one process or prime recycling for another | use actin nucleation, kinase cascade, or scaffold process terms when the effector executes them |
-| Ras/Ral/Rap/Rheb/Rag | named kinase/TOR/integrin cascades where known | RS-2 suggests the GEF belongs in the pathway it activates | TSC2/RALGAPA1 is the key open pattern for GAPs | many rows may be ordinary downstream kinase or scaffold activities rather than a GTPase pathway |
+| Ras/Ral/Rap/Rheb/Rag | named kinase/TOR/integrin cascades where known | RS-2 suggests the GEF belongs in the pathway it activates | apply the downstream-process and sign rules separately to TSC2 and RALGAPA1 | many rows may be ordinary downstream kinase or scaffold activities rather than a GTPase pathway |
 | Septation initiation signaling | spindle pole body/septation initiation network process | check Schizosaccharomyces-specific switch terms | check whether GAP rows carry process information beyond SIN regulation | likely model as the mitotic exit/septation network rather than a GTPase family pathway |
 
 ### Local Existing-Annotation Review
@@ -204,7 +285,7 @@ The focused follow-up passes pulled out the cases named in the first triage:
   gap1's only `GO:0046580 negative regulation of Ras protein signal
   transduction` row is a GO_Central IBA rather than a PomBase manual row.
 
-## Candidate Policy Options
+## Options Compared Before The Decision
 
 [Generated policy option counts](SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION/policy_options.md)
 record consequences rather than deciding among the options:
@@ -229,11 +310,12 @@ includes a draft comment for geneontology/go-ontology#20864 that summarizes the
 GAP/GDI, Reactome TAS, experimental, only-BP, and PAINT IBA audits, and the
 three A/B/C policy choices.
 
-## Open Questions
+## Questions For Upstream Implementation
 
-- Should GAPs for trafficking GTPases be modelled as terminators of the
-  switch, participants in the transport route, or only as enzymes that act on
-  a Rab/ARF-family substrate?
+- If GO obsoletes the family-level parent, where should septation initiation
+  signaling and its regulation attach in the ontology?
+- Which transport steps can be assigned to individual Rab/Arf GAPs from
+  evidence identifying the cargo, route or membrane compartment?
 - Can the family-level process terms be replaced by a small number of
   downstream BP mappings, or are several rows irreducible without GO-CAM?
 - Does PAINT need new node-level guidance for IBA rows whose support is a

@@ -38,22 +38,22 @@ residue numbers for this reason.
 ### Identity, hemes and processing
 - OmcZ is made as a 50 kDa precursor (OmcZL) and a 30 kDa mature form (OmcZS);
   OmcZS keeps all eight hemes, one bound by an unusual CX14CH motif
-  [PMID:20400562 "OmcZ(S) is a cleaved product of OmcZ(L) retaining all 8 hemes, including 1 heme with the unusual c-type heme-binding motif CX(14)CH"].
+  [source: PMID:20400562 "OmcZ(S) is a cleaved product of OmcZ(L) retaining all 8 hemes, including 1 heme with the unusual c-type heme-binding motif CX(14)CH"].
 - OmcZS is very thermostable (Tm 94.2 °C) and its hemes span -420 to -60 mV, midpoint
-  about -220 mV vs SHE [PMID:20400562 "the midpoint reduction potential of OmcZ(S) is approximately -220 mV (versus the standard hydrogen electrode [SHE]) with nonequivalent heme groups that cover a large reduction potential range (-420 to -60 mV)"].
+  about -220 mV vs SHE [source: PMID:20400562 "the midpoint reduction potential of OmcZ(S) is approximately -220 mV (versus the standard hydrogen electrode [SHE]) with nonequivalent heme groups that cover a large reduction potential range (-420 to -60 mV)"].
 - Cleavage is done by the subtilisin-like serine protease OzpA (GSU2075, immediately
   downstream); ozpA mutants accumulate OmcZL, make no OmcZS and produce as little
   current as omcZ mutants
-  [PMID:33837010 "the ozpA mutant accumulated OmcZL and did not produce OmcZS, which is thought to be a mature form that is essential for the extracellular electron transfer to the electrode"].
+  [source: PMID:33837010 "the ozpA mutant accumulated OmcZL and did not produce OmcZS, which is thought to be a mature form that is essential for the extracellular electron transfer to the electrode"].
   Cleavage activity is found only in the culture supernatant fraction, so maturation
-  happens outside the cell [PMID:33837010 "only the culture supernatant protein fraction showed OmcZL cleavage activity"].
+  happens outside the cell [source: PMID:33837010 "only the culture supernatant protein fraction showed OmcZL cleavage activity"].
 - omcZ, ozpA and a peptidyl-prolyl cis-trans isomerase gene (GSU2074) form an operon;
   OzpA cleaves native and recombinant OmcZ50 into OmcZ30, which self-assembles into
   filaments indistinguishable from native ones
-  [PMID:36732469 "We found that purified OzpA cleaves both native and recombinant OmcZ50 into OmcZ30 which then self-assembled into nanowires"].
+  [source: PMID:36732469 "We found that purified OzpA cleaves both native and recombinant OmcZ50 into OmcZ30 which then self-assembled into nanowires"].
 - AlphaFold models of the cleaved C-terminal region show Ig-like beta-sandwich domains
   (two in OmcZ of G. sulfurreducens), which agrees with the Pfam IPT/TIG hit at 392-455
-  [DOI:10.1038/s41467-026-78976-x "the cleaved C-terminal regions adopt β-sandwich folds resembling immunoglobulin-like domains, with three such domains in OmcZ2Mv and two in OmcZGs"].
+  [source: DOI:10.1038/s41467-026-78976-x "the cleaved C-terminal regions adopt β-sandwich folds resembling immunoglobulin-like domains, with three such domains in OmcZ2Mv and two in OmcZGs"].
   Gu 2023 describes the same extra domain as resembling a sugar-binding domain and
   proposes that it blocks polymerization until it is removed.
 
@@ -63,24 +63,24 @@ residue numbers for this reason.
   Malvankar lab, PDB 7LQ5, 3.5 Å). Both are helical homopolymers of OmcZ30 with eight
   hemes per subunit. Hemes I-V and VII form a linear chain and heme VI branches off,
   fully exposed to solvent
-  [PMID:36732469 "In OmcZ, haems I–V and VII form a linear, central, electron transport chain whereas haem VI is surface exposed"].
+  [source: PMID:36732469 "In OmcZ, haems I–V and VII form a linear, central, electron transport chain whereas haem VI is surface exposed"].
 - Unlike OmcS and OmcE, there is no heme coordination between subunits, and the heme
   packing differs, which led Wang et al. to propose that cytochrome polymers evolved
-  more than once [PMID:36062910 "conductive cytochrome polymers arose independently on more than one occasion from different ancestral multiheme proteins"].
+  more than once [source: PMID:36062910 "conductive cytochrome polymers arose independently on more than one occasion from different ancestral multiheme proteins"].
 - The heme II CX14CH loop is solvent exposed. Deleting it from reconstituted OmcZ
   lowers the rate of electron transfer to extracellular acceptors (PMID:36732469).
 - Both structures were solved at pH 10.5 in ethanolamine buffer to stop the filaments
   aggregating; the archaeal OmcZ2 structure in Wissink 2026 was the first one solved
-  at near-neutral pH [DOI:10.1038/s41467-026-78976-x "Previous structural studies of OmcZGs required alkaline conditions (ethanolamine buffer, pH 10.5) to prevent extensive filament aggregation in vitro27,28."].
+  at near-neutral pH [source: DOI:10.1038/s41467-026-78976-x "Previous structural studies of OmcZGs required alkaline conditions (ethanolamine buffer, pH 10.5) to prevent extensive filament aggregation in vitro27,28."].
   Gu 2023 report that CD spectra at pH 7 and pH 10.5 are similar.
 
 ### Function: long-range electron transfer to electrodes
 - omcZ deletion cuts maximum current about ten-fold (14.4 to 1.3 mA), and plasmid
   complementation restores it (13.4 mA)
-  [PMID:19461962 "When these mutations were complemented by expressing pilA or omcZ on a plasmid, wild type levels of current production were restored (Table 4)."].
+  [source: PMID:19461962 "When these mutations were complemented by expressing pilA or omcZ on a plasmid, wild type levels of current production were restored (Table 4)."].
   The mutant did not adapt even after more than 50 days.
 - The same deletion has **no effect on growth with fumarate, Fe(III) citrate or Fe(III)
-  oxide** [PMID:19461962 "Deletion of omcZ had no impact on growth with any of these electron acceptors (data not shown)."],
+  oxide** [source: PMID:19461962 "Deletion of omcZ had no impact on growth with any of these electron acceptors (data not shown)."],
   and no effect on biofilm formation when fumarate is the acceptor. So the phenotype is
   specific to electrodes and is not a general growth defect.
 - Purified OmcZS reduces Fe(III) citrate, U(VI), Cr(VI), Au(III), Mn(IV) oxide and
@@ -92,7 +92,7 @@ residue numbers for this reason.
   and that OmcZ is not essential for Fe(III) oxide reduction.
 - Immunogold labelling puts OmcZ in the extracellular matrix, and concentrated at the
   biofilm-electrode interface in electrode-grown biofilms
-  [PMID:23761253 "OmcZ was highly concentrated at the biofilm-electrode interface"].
+  [source: PMID:23761253 "OmcZ was highly concentrated at the biofilm-electrode interface"].
   The omcZ promoter is active uniformly through the biofilm (PMID:22577044), so this
   localization is not explained by where the gene is expressed.
 - The matrix that anchors OmcZ is polysaccharide-dependent: a xap (GSU1501) mutant's

@@ -21,15 +21,12 @@ and the UniProt record.
 - The transcription-repression and TGF-beta terms were propagated from vertebrate-level nodes (PTN001265854 and
   PTN001265856) seeded by MGI Flcn.
 - On QuickGO, mouse Flcn (Q8QZS3) carries GO:0005096 by IBA with `contributes_to`, seeded from LST7. Human IDA rows use
-  enables, which is appropriate because FLCN carries the catalytic Arg164 [PMID:31672913 "First, we identified Arg164
-  of FLCN as a catalytically required arginine residue for GAP activity."].
+  enables, which is appropriate because FLCN carries the catalytic Arg164 [source: PMID:31672913 "First, we identified Arg164 of FLCN as a catalytically required arginine residue for GAP activity."].
 
 ### Experimentally established in human (direct)
-- RagC/D GAP activity of FLCN-FNIP [PMID:24095279 "we identified the FLCN-FNIP complex as a potent GTPase activating
-  protein (GAP) for RagC/D"]. This is supported by the R164A catalytic mutant (PMID:31672913, PMID:31704029) and by
+- RagC/D GAP activity of FLCN-FNIP [source: PMID:24095279 "we identified the FLCN-FNIP complex as a potent GTPase activating protein (GAP) for RagC/D"]. This is supported by the R164A catalytic mutant (PMID:31672913, PMID:31704029) and by
   the GAP-competent structure (PMID:36103527).
-- Substrate-specific TORC1 control of TFEB/TFE3, but not S6K/4E-BP1 [PMID:32612235 "Importantly, expression of
-  active RagCS75L or RagDS77L mutants in FLCN KO cells rescued TFEB phosphorylation"].
+- Substrate-specific TORC1 control of TFEB/TFE3, but not S6K/4E-BP1 [source: PMID:32612235 "Importantly, expression of active RagCS75L or RagDS77L mutants in FLCN KO cells rescued TFEB phosphorylation"].
 - Lysosomal membrane localization in amino acid starvation and cytosol on refeeding (PMID:24081491, PMID:24095279,
   PMID:29848618, PMID:31672913).
 - Secondary functions: perinuclear lysosome clustering via RILP-Rab34 (PMID:27113757); LDHA inhibition
@@ -45,8 +42,7 @@ The adipose browning and thermogenesis terms are kept as non-core. They have a m
 (PMID:27913603: FLCN-mTOR-TFE3-PGC-1beta), but the evidence is from mouse only.
 
 The "negative regulation of TOR signaling" rows are marked as over-annotation. mTORC1 hyperactivation in FLCN-null
-kidney depends on TFEB [PMID:32612235 "TFEB is constitutively nuclear and active in Flcn-KO kidneys and its depletion
-rescues mTORC1 hyperactivation."].
+kidney depends on TFEB [source: PMID:32612235 "TFEB is constitutively nuclear and active in Flcn-KO kidneys and its depletion rescues mTORC1 hyperactivation."].
 
 The "regulation of Ras protein signal transduction" rows are MODIFY to GO:1904263. GO:0007265 is defined for the Ras
 subfamily, and the Rags are not in it.
@@ -88,3 +84,7 @@ All 244 inherited quotation/reference occurrences and 46 resolved pairs are pres
 Repeated statements now have one biological Finding per distinct statement. Remaining exact inherited occurrences are stored under FindingReview.supported_by, with explicit original-to-current occurrence mappings in review_notes and the source guide. This preserves every occurrence without representing ten repetitions as ten findings. The repeated evidence records do not count as independent observations or increase evidence strength. The explicit user campaign no-new-quote and conservation instructions continue to override conflicting local quotation defaults. No validator policy is changed.
 
 The AKT explanation distinguishes the mouse AKT1/2 transcript comparison from human tumor protein/phosphorylation measurements (PMID:19850877). The unchanged PMID:18182616/PMID:19850877 normal caches remain abstract-only; selected original Results and main Methods were recovered separately, as documented with official source URLs in the guide. Exact PANTHER API node metadata now makes the Metazoa-Choanoflagellida placement independently inspectable while preserving the blank taxon in the original IBD GAF. Broad TOR regulation remains TOO_GENERAL because both supported signed descendants are retained; the broad term is correct but redundant.
+
+## 2026-12-06: small-GTPase BP branch rework
+
+The five retained rows in the small-GTPase BP branch are now outside-branch `MODIFY`s under cmungall's option-C policy for go-ontology#20864. The four `GO:0046578 regulation of Ras protein signal transduction` Rag rows remain pointed at `GO:1904263 positive regulation of TORC1 signaling`; the rationale now frames this as replacement of a family-level Ras-superfamily bucket by the specific Rag/mTORC1 output rather than as a narrow Ras-vs-Rag taxonomy fix. The direct `GO:0035024 negative regulation of Rho protein signal transduction` row from PMID:22965878 now points to `GO:0030336 negative regulation of cell migration`, the specific Rho/ROCK-dependent output reported for folliculin-deficient cells. PMID:22965878 also reports disordered cytokinesis after FLCN loss, but this pass does not carry cytokinesis forward because the sign of FLCN's role in the process itself is not clear from the accessible evidence. The broad ARBA `GO:1902532 negative regulation of intracellular signal transduction` row remains `TOO_GENERAL` because FLCN still carries signed negative descendants for TOR, PI3K/AKT and ERK signaling.

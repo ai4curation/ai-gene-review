@@ -7,9 +7,8 @@ Europe PMC / PubMed searches did not find a PA4773-specific biochemical study.
 ## Function
 
 - Prokaryotic class 1a AdoMetDC, pyruvoyl-dependent, self-processing proenzyme
-  [file:PSEAE/speH/speH-uniprot.txt "Catalyzes the decarboxylation of S-adenosylmethionine to S-adenosylmethioninamine (dcAdoMet)"].
-- PA4773-PA4775 are DNA/Mg2+-limitation-induced speD/speE homologs [PMID:22155771 "annotated as homologs of the spermidine
-  synthesis genes speD (PA4773) and speE"]; the mutant phenotypes in the abstract are for PA4774 [PMID:22155771 "Mutation of PA4774"].
+  [source: file:PSEAE/speH/speH-uniprot.txt "Catalyzes the decarboxylation of S-adenosylmethionine to S-adenosylmethioninamine (dcAdoMet)"].
+- PA4773-PA4775 are DNA/Mg2+-limitation-induced speD/speE homologs [source: PMID:22155771 "annotated as homologs of the spermidine synthesis genes speD (PA4773) and speE"]; the mutant phenotypes in the abstract are for PA4774 [source: PMID:22155771 "Mutation of PA4774"].
 
 ## PseudoCAP IBA-seed assessment
 

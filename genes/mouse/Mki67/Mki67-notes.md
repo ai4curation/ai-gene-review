@@ -9,7 +9,7 @@
   (Booth 2014, perichromosomal layer, PP1), PMID:39003739 (Sanz-Flores 2024, abstract only).
 - PMID:20097747, which the batch task flagged as a key experimental paper, is a rat
   myocardial-infarction study that uses Ki-67 only as a cycling-cell marker
-  [PMID:20097747 "Cycling cells were identified with an antibody against nuclear transcription factor Ki-67."].
+  [source: PMID:20097747 "Cycling cells were identified with an antibody against nuclear transcription factor Ki-67."].
   It says nothing about Ki-67 function and is not attached to any GOA row.
 
 ### Key decisions
@@ -19,7 +19,7 @@
 - Proliferation process rows (`cell population proliferation`, `epithelial cell
   proliferation`, `hepatocyte proliferation`, `cholangiocyte proliferation`) are read-outs
   of the perturbed gene's phenotype, not Ki-67 participation, and are contradicted by
-  Sobecki 2016 [PMID:26949251 "Ki-67 mutant mice developed normally and cells lacking Ki-67 proliferated efficiently."].
+  Sobecki 2016 [source: PMID:26949251 "Ki-67 mutant mice developed normally and cells lacking Ki-67 proliferated efficiently."].
   Most are abstract-only, so per project rules they are MARK_AS_OVER_ANNOTATED (not
   REMOVE), each with a source_defects entry to MGI.
 - NOT involved_in cell population proliferation (UniProt IMP, PMID:26949251) accepted.

@@ -14,13 +14,13 @@
 Key decisions:
 
 - Core: CPC scaffold subunit (GO:0032133) that binds and activates AIR-2
-  (GO:0043539) [PMID:12707312 "ICP-1 dramatically stimulates AIR-2 kinase activity."].
+  (GO:0043539) [source: PMID:12707312 "ICP-1 dramatically stimulates AIR-2 kinase activity."].
 - GO:0090307 mitotic spindle assembly (IMP, PMID:11402065) -> MODIFY to
   GO:0051256 mitotic spindle midzone assembly: the same paper says spindle assembly is normal
   until mid-anaphase and the midzone is what is missing.
 - GO:0007079 mitotic chromosome movement towards spindle pole -> MODIFY to GO:0000070
   mitotic sister chromatid segregation. Anaphase A is minor in the C. elegans zygote
-  [PMID:11402065 "chromosomes do not move significantly polewards during anaphase"], and the
+  [source: PMID:11402065 "chromosomes do not move significantly polewards during anaphase"], and the
   RNAi phenotype is a segregation (lagging chromatin) defect, not a poleward-movement defect.
 - ComplexPortal NAS rows for positive regulation of the SAC and of sister chromatid
   separation: no worm evidence in the cited paper; depleted embryos still separate paternal

@@ -5,8 +5,8 @@
 - Member of the DCAF family that serve as substrate-recognition receptors for the CRL4 (DDB1-CUL4-RBX1) cullin-RING E3 ubiquitin ligase.
 
 ## Core function: CRL4(DCAF11) substrate receptor
-- Identified as a Ddb1- and Cul4-associated factor (DCAF). "we identify 18 Ddb1- and Cul4-associated factors (DCAFs), including 14 containing WD40 repeats. DCAFs interact with multiple surfaces on Ddb1, and the interaction of WD40-containing DCAFs with Ddb1 requires a conserved 'WDXR' motif." [PMID:16949367 "we identify 18 Ddb1- and Cul4-associated factors (DCAFs), including 14 containing WD40 repeats"]. DCAF11 co-purified with DDB1 and CUL4A by mass spectrometry; UniProt: "May function as a substrate receptor for CUL4-DDB1 E3 ubiquitin-protein ligase complex" and "Interacts with DDB1 and CUL4A" (ECO:0000269|PubMed:16949367).
-- Molecular architecture of DDB1-CUL4A E3 machinery, in which WD40 DCAFs dock on DDB1 as substrate receptors [PMID:16964240 "Molecular architecture and assembly of the DDB1-CUL4A ubiquitin ligase machinery"].
+- Identified as a Ddb1- and Cul4-associated factor (DCAF). "we identify 18 Ddb1- and Cul4-associated factors (DCAFs), including 14 containing WD40 repeats. DCAFs interact with multiple surfaces on Ddb1, and the interaction of WD40-containing DCAFs with Ddb1 requires a conserved 'WDXR' motif." [source: PMID:16949367 "we identify 18 Ddb1- and Cul4-associated factors (DCAFs), including 14 containing WD40 repeats"]. DCAF11 co-purified with DDB1 and CUL4A by mass spectrometry; UniProt: "May function as a substrate receptor for CUL4-DDB1 E3 ubiquitin-protein ligase complex" and "Interacts with DDB1 and CUL4A" (ECO:0000269|PubMed:16949367).
+- Molecular architecture of DDB1-CUL4A E3 machinery, in which WD40 DCAFs dock on DDB1 as substrate receptors "Molecular architecture and assembly of the DDB1-CUL4A ubiquitin ligase machinery" (PMID:16964240).
 - ComplexPortal: CRL4-DCAF11 E3 ubiquitin ligase complex, CUL4A variant (CPX-2403) and CUL4B variant (CPX-2404) (UniProt DR lines).
 
 ## Substrates / biological roles

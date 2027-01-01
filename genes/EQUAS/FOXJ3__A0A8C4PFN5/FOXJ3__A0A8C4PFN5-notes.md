@@ -29,13 +29,9 @@ review is built from primary literature found by a PubMed `foxj3[tiab]` search (
 ### Literature (mouse / human / Xenopus; nothing on donkey)
 
 - Mouse Foxj3 activates Mef2c via a conserved forkhead binding site; ChIP and reporter
-  assays in C2C12 [PMID:19914232 "Transcriptional assays in C2C12 myoblasts revealed that
-  Foxj3 transcriptionally activates the Mef2c gene in a dose dependent fashion and binds
-  to the conserved FBS."]. Mutants have fewer type I fibres and impaired regeneration.
+  assays in C2C12 [source: PMID:19914232 "Transcriptional assays in C2C12 myoblasts revealed that Foxj3 transcriptionally activates the Mef2c gene in a dose dependent fashion and binds to the conserved FBS."]. Mutants have fewer type I fibres and impaired regeneration.
 - Mouse germ-cell cKOs: Mvh-Cre -> Sertoli-cell-only; Stra8-Cre -> meiotic arrest with
-  reduced mRNA of Rad51, Dmc1, Hormad1 etc. [PMID:27739607 "Thus, we conclude that FOXJ3
-  is required for the survival of spermatogonia and participates in spermatocyte
-  meiosis."]. Abstract-only in cache. This is necessity evidence for a TF; the meiotic
+  reduced mRNA of Rad51, Dmc1, Hormad1 etc. [source: PMID:27739607 "Thus, we conclude that FOXJ3 is required for the survival of spermatogonia and participates in spermatocyte meiosis."]. Abstract-only in cache. This is necessity evidence for a TF; the meiotic
   machinery itself is executed by its target genes.
 - Human FOXJ3 knockdown abolishes cell-cycle oscillation of a forkhead-site reporter
   [PMID:22740631]. Human SELEX/methyl-SELEX motifs [PMID:23332764, PMID:28473536]

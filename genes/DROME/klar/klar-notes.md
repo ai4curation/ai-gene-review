@@ -12,11 +12,11 @@ Context: founding KASH protein; reviewed for `modules/linc_complex.yaml` (KASH v
 - Isoforms: alpha (KASH), beta (lipid-droplet domain), gamma, delta/epsilon (per deep research).
 
 ### Function (with provenance)
-- MTOC-nucleus link for photoreceptor nuclear migration [PMID:14617811 "Here, we show that Klarsicht is required for connecting the microtubule organizing center (MTOC) to the nucleus."].
-- KASH domain needed for perinuclear localization [PMID:15579692 "We find that the KASH domain of Klar is critical for perinuclear localization and for function."].
-- SUN partner Klaroid [PMID:18820457 "Here, we identify Drosophila Klaroid, a SUN protein that tethers Klarsicht."].
-- Isoform targeting [PMID:15647372 "In early embryos, Klar is attached to lipid droplets, a localization mediated by a novel C-terminal domain encoded by an alternatively spliced exon."].
-- Muscle nuclear spacing with Msp300 [PMID:22927463 "A novel MSP-300 nuclear ring assembles and anchors the MTs to the nuclear envelope in a Klar- and MSP-300 KASH–dependent manner, mediating MT astral organization around each nucleus."].
+- MTOC-nucleus link for photoreceptor nuclear migration [source: PMID:14617811 "Here, we show that Klarsicht is required for connecting the microtubule organizing center (MTOC) to the nucleus."].
+- KASH domain needed for perinuclear localization [source: PMID:15579692 "We find that the KASH domain of Klar is critical for perinuclear localization and for function."].
+- SUN partner Klaroid [source: PMID:18820457 "Here, we identify Drosophila Klaroid, a SUN protein that tethers Klarsicht."].
+- Isoform targeting [source: PMID:15647372 "In early embryos, Klar is attached to lipid droplets, a localization mediated by a novel C-terminal domain encoded by an alternatively spliced exon."].
+- Muscle nuclear spacing with Msp300 [source: PMID:22927463 "A novel MSP-300 nuclear ring assembles and anchors the MTs to the nuclear envelope in a Klar- and MSP-300 KASH–dependent manner, mediating MT astral organization around each nucleus."].
 - Kinesin-1 co-IP, oskar RNP restraint [PMID:25049271].
 
 ### Decisions

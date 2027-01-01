@@ -32,13 +32,12 @@ donkey (EQUAS) MITF ortholog A0A9L0JBN5. No ProtNLM2 output was consulted.
 
 ### Experimentally established in human (key evidence)
 - Sequence-specific DNA binding at M-box/E-box: EMSA of WT human MITF
-  [PMID:27889061 "strong M-box (TCATGTG) and E-box (CACGTG) binding"]; tyrosinase family
+  [source: PMID:27889061 "strong M-box (TCATGTG) and E-box (CACGTG) binding"]; tyrosinase family
   M box bound in vitro [PMID:8995290].
 - Transcriptional activation of Pol II target promoters (TYR, TYRP1, MC1R, PRKCB, BEST1,
   c-fos): reporter assays [PMID:8995290, PMID:9647758, PMID:12204775, PMID:16411896,
   PMID:20530484], ChIP at FOS [PMID:14737107].
-- Heterodimerization with TFE3/TFEB [PMID:15507434 "MITF and its related family members
-  TFE3 and TFEB heterodimerize with each other"]; COMMAD mutants dimerize with MiT
+- Heterodimerization with TFE3/TFEB [source: PMID:15507434 "MITF and its related family members TFE3 and TFEB heterodimerize with each other"]; COMMAD mutants dimerize with MiT
   partners and act dominant-negative [PMID:27889061].
 - Localization: predominantly nuclear [PMID:27889061]; cytoplasmic retention by
   phospho-dependent 14-3-3 binding [PMID:16822840]; Rag-dependent recruitment to the

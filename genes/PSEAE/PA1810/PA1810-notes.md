@@ -4,20 +4,20 @@
 
 - UniProt unreviewed entry, 615 aa, SBP_bac_5 (PF00496), Peptide/Ni-binding (IPR030678), PANTHER PTHR30290:SF64. SignalP signal peptide.
 - The opp-fabI operon paper calls the gene oppB but gives no PA numbers. The protein lengths fix the mapping
-  [PMID:23979749 "OppA (609 amino acids) and OppB (615 amino acids) are closely related (42.5% identity in CLUSTALW alignments)"]:
+  [source: PMID:23979749 "OppA (609 amino acids) and OppB (615 amino acids) are closely related (42.5% identity in CLUSTALW alignments)"]:
   Q9I2T3/PA1811 is 609 aa (OppA), Q9I2T4/PA1810 is 615 aa (OppB). PseudoCAP assigned the same IMP row to both loci.
 
 ## Literature
 
 - Opp of P. aeruginosa is a binding protein-dependent ABC importer, oppA oppB oppC oppD oppE then fabI
-  [PMID:23979749 "The first two genes, oppA and oppB , whose coding sequences overlap, contain type I signal peptides; thus, they are probably periplasmic binding proteins."].
+  [source: PMID:23979749 "The first two genes, oppA and oppB , whose coding sequences overlap, contain type I signal peptides; thus, they are probably periplasmic binding proteins."].
 - Both binding proteins are needed and neither substitutes for the other
-  [PMID:23979749 "This mutant analysis also indicated that both OppA and OppB periplasmic binding proteins were required for pacidamycin uptake and that they cannot compensate for each other."].
+  [source: PMID:23979749 "This mutant analysis also indicated that both OppA and OppB periplasmic binding proteins were required for pacidamycin uptake and that they cannot compensate for each other."].
   Here, the pacidamycin-resistant transposon mutant PAM1194 maps to oppB, and the unmarked oppB deletion PAO1284 is highly resistant while still expressing OppA.
 - Opp transports a dipeptide
-  [PMID:23979749 "The Opp system was shown to be a bona fide oligopeptide transport system by demonstrating that transport of PAβN is impaired in opp mutants."].
+  [source: PMID:23979749 "The Opp system was shown to be a bona fide oligopeptide transport system by demonstrating that transport of PAβN is impaired in opp mutants."].
 - The authors suggest a heteromeric binding protein
-  [PMID:23979749 "indicative of an oligomeric binding protein requiring both OppA and OppB subunits"].
+  [source: PMID:23979749 "indicative of an oligomeric binding protein requiring both OppA and OppB subunits"].
 
 Literature search (2026-11-05): the PubMed MCP and NCBI E-utilities returned server errors all session, and
 Europe PMC search was intermittently unavailable (HTTP 503), so the searches for "PA1811", "PA1810" and

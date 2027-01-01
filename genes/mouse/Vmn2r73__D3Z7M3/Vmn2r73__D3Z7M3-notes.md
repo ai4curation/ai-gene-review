@@ -9,8 +9,7 @@ No ProtNLM2 output was opened or used.
 - D3Z7M3 is the 851-residue Ensembl-canonical product (ENSMUST00000077478) of mouse Vmn2r73
   (MGI:3646433, ENSMUSG00000070458). The sibling folder `genes/mouse/Vmn2r73/` reviews A0A3B2WCZ5,
   a 496-residue non-canonical gene model of the same gene that lacks the 7TM domain
-  [file:mouse/Vmn2r73/Vmn2r73-bioinformatics/RESULTS-rereview.md "UniProt records no TRANSMEM feature
-  on A0A3B2WCZ5, against seven on D3Z7M3 (584-606 to 800-822)"].
+  [source: file:mouse/Vmn2r73/Vmn2r73-bioinformatics/RESULTS-rereview.md "UniProt records no TRANSMEM feature on A0A3B2WCZ5, against seven on D3Z7M3 (584-606 to 800-822)"].
 - UniProt D3Z7M3 (unreviewed, PE 4): SignalP signal peptide 1-18, seven Phobius TM helices 584-822,
   Pfam ANF_receptor + NCD3G + 7tm_3, CDD cd15283 7tmC_V2R_pheromone, PANTHER PTHR24061:SF413
   ("VOMERONASAL 2, RECEPTOR 66-RELATED").

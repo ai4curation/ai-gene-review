@@ -9,11 +9,11 @@
 - 13 GOA rows. Key decisions:
   - GO:0003700 (IEA, ISS) -> MODIFY to GO:0000981 (the gene already carries it by IBA; plant
     NF-Y targets are protein-coding Pol II genes such as FT, YUC2, HsfA3)
-    [PMID:27977687 "In the presence of NF-YB2/NF-YC3 dimers, NF-YA2 and NF-YA6 bound the CCAAT probe in a concentration-specific manner"].
+    [source: PMID:27977687 "In the presence of NF-YB2/NF-YC3 dimers, NF-YA2 and NF-YA6 bound the CCAAT probe in a concentration-specific manner"].
   - GO:0006355 (IEA, ISS) -> MODIFY to GO:0006357 (already carried by IBA).
   - Nucleus, CCAAT-binding factor complex, GO:0006357, GO:0000981 -> ACCEPT.
   - GO:0045893 positive regulation (IDA, PMID:25490919) -> ACCEPT but note NF-YA2 also
-    represses targets (YUC2, ARGOS) [PMID:28469131 "Overexpression of NF-YA2 and NF-YA10 decreased contents of endogenous IAA through repressing yuc2 expression."].
+    represses targets (YUC2, ARGOS) [source: PMID:28469131 "Overexpression of NF-YA2 and NF-YA10 decreased contents of endogenous IAA through repressing yuc2 expression."].
   - Response to heat (IDA) -> KEEP_AS_NON_CORE: context role; conflicting direction
     between PMID:23118940 (OE tolerant) and PMID:36050841 (OE sensitive).
   - Double fertilization (IMP, PMID:15634699, abstract only) -> KEEP_AS_NON_CORE, defer to curator;

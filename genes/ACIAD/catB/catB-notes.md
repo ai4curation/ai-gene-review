@@ -11,17 +11,12 @@
 ## Evidence summary
 
 - catB encodes muconate lactonizing enzyme in the A. calcoaceticus catBCDE cluster
-  [PMID:3003031 "catB, muconate lactonizing enzyme (EC 5.5.1.1)"], and the cloned
-  fragment complements P. putida catB mutants [PMID:3003031 "The recombinant plasmid,
-  pAN1, complemented P. putida mutants with lesions in catB, catC, pcaD, and pcaE
-  genes"].
+  [source: PMID:3003031 "catB, muconate lactonizing enzyme (EC 5.5.1.1)"], and the cloned
+  fragment complements P. putida catB mutants [source: PMID:3003031 "The recombinant plasmid, pAN1, complemented P. putida mutants with lesions in catB, catC, pcaD, and pcaE genes"].
 - Substrate specificity of the ADP1 enzyme was measured directly: it converts
   cis,cis-muconate and methyl/fluoro analogues but not chlorinated muconates
-  [PMID:9726873 "the muconate cycloisomerases from Pseudomonas putida PRS2000 and
-  Acinetobacter \"calcoaceticus\" ADP1"; "but not 2-fluoro-, 2-chloro-, 3-chloro-, or
-  2,4-dichloro-cis,cis-muconate"]. This is the basis for removing GO:0018850.
-- catB is induced by muconate via CatM [PMID:7592340 "catA and catB were still
-  inducible by muconate"].
+  [source: PMID:9726873 "the muconate cycloisomerases from Pseudomonas putida PRS2000 and Acinetobacter ... calcoaceticus ... ADP1"] [source: PMID:9726873 "but not 2-fluoro-, 2-chloro-, 3-chloro-, or 2,4-dichloro-cis,cis-muconate"]. This is the basis for removing GO:0018850.
+- catB is induced by muconate via CatM [source: PMID:7592340 "catA and catB were still inducible by muconate"].
 - Family: NCBIfam TIGR02534 (muconate cycloisomerase), PANTHER PTHR48073:SF2,
   PROSITE MR_MLE motifs. Mn(2+) cofactor in UniProt is by similarity to P. putida
   CatB (P08310), whose Mn(2+) site was measured [PMID:6652062].

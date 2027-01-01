@@ -7,8 +7,7 @@ UniProt record and the shared paralog analysis in the aslB folder.
 ## Identity and family
 
 - 385 aa radical SAM + SPASM protein, anSME family; UniProt "Anaerobic
-  sulfatase-maturating enzyme homolog YdeM" [file:ECOLI/ydeM/ydeM-uniprot.txt "Belongs to
-  the radical SAM superfamily. Anaerobic sulfatase-maturating enzyme family."].
+  sulfatase-maturating enzyme homolog YdeM" [source: file:ECOLI/ydeM/ydeM-uniprot.txt "Belongs to the radical SAM superfamily. Anaerobic sulfatase-maturating enzyme family."].
 - All UniProt cluster and SAM features are ECO:0000250 from C. perfringens anSME Q0TTH1.
 - ydeM (b1497) is adjacent to ydeN (b1498, UniProt P77318), an uncharacterized
   sulfatase-family protein whose Ser132 is predicted (by similarity) to become
@@ -18,14 +17,12 @@ UniProt record and the shared paralog analysis in the aslB folder.
 
 ## Literature
 
-- Family definition: [PMID:16766528 "This finding leads to the definition of a new enzyme
-  family of sulfatase-maturating enzymes that we have named anSME"]. Firmicutes enzyme;
+- Family definition: [source: PMID:16766528 "This finding leads to the definition of a new enzyme family of sulfatase-maturating enzymes that we have named anSME"]. Firmicutes enzyme;
   GOA reference for the ISS protein maturation row.
 - K-12 knockouts of aslB, ydeM and yidF do not impair Cys-type sulfatase maturation
-  [PMID:17303125 "these putative anSME are not involved in Cys-type sulfatase maturation"].
+  [source: PMID:17303125 "these putative anSME are not involved in Cys-type sulfatase maturation"].
 - ydeM is among about 30% of E. coli genes whose expression changed after mitomycin C
-  [PMID:11967071 "a large number of genes (nearly 30% of all genes) displayed significant
-  changes in their expression level"]. This is the IEP DNA damage response row.
+  [source: PMID:11967071 "a large number of genes (nearly 30% of all genes) displayed significant changes in their expression level"]. This is the IEP DNA damage response row.
 - PubMed 2026-10-19: no study of purified YdeM; the BL21 AslB co-expression paper
   (PMID:28882567) did not test YdeM.
 

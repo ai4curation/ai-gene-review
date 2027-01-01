@@ -5,13 +5,13 @@ Deep research: `Lst8-deep-research-falcon.md` (falcon; the wrapper reported a 60
 ## Literature journal
 
 - Lst8 is in both complexes but acts only in TORC2 in flies
-  [PMID:22493059 "Here, we demonstrate that Drosophila LST8, the  only conserved TOR-binding protein present in both TORC1 and TORC2, functions  exclusively in TORC2 and is not required for TORC1 activity."]
+  [source: PMID:22493059 "Here, we demonstrate that Drosophila LST8, the only conserved TOR-binding protein present in both TORC1 and TORC2, functions exclusively in TORC2 and is not required for TORC1 activity."]
 - TORC1 activity without Lst8
-  [PMID:22493059 "In mutants lacking  LST8, expression of TOR and RAPTOR, together with their upstream activator Rheb,  was sufficient to provide TORC1 activity and stimulate cell and organ growth."]
+  [source: PMID:22493059 "In mutants lacking LST8, expression of TOR and RAPTOR, together with their upstream activator Rheb, was sufficient to provide TORC1 activity and stimulate cell and organ growth."]
 - TORC2 growth via Myc
-  [PMID:25999153 "Expression of Myc fully rescued growth defects associated with lst8 and rictor mutations, both of which encode essential components of TORC2."]
+  [source: PMID:25999153 "Expression of Myc fully rescued growth defects associated with lst8 and rictor mutations, both of which encode essential components of TORC2."]
 - GOLPH3 interaction
-  [PMID:36435842 "The interaction of dGOLPH3 with Lst8 posits that dGOLPH3 might also regulate mTORC2 activity."]
+  [source: PMID:36435842 "The interaction of dGOLPH3 with Lst8 posits that dGOLPH3 might also regulate mTORC2 activity."]
 
 ## Curation decisions
 

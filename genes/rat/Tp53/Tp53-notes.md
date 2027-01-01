@@ -17,21 +17,21 @@
   CNS/cerebellum/heart development, septum morphogenesis, organismal growth, lymphocyte
   lineage/thymic differentiation) were marked over-annotated. The donor studies are
   compound mutants (Gcn5, Jmjd5, Rps6, Mdm2/Mdm4, PACT, ASPP2) in which p53 *activation*
-  causes the defect [PMID:26334721 "Genetic studies have shown that aberrant activation of p53 signaling leads to embryonic lethality."]
-  [PMID:17000767 "a p53-dependent checkpoint is activated during gastrulation in response to ribosome insufficiency"].
+  causes the defect [source: PMID:26334721 "Genetic studies have shown that aberrant activation of p53 signaling leads to embryonic lethality."]
+  [source: PMID:17000767 "a p53-dependent checkpoint is activated during gastrulation in response to ribosome insufficiency"].
 - Mitochondrial matrix rows (ISO/ISS) kept as non-core:
-  [PMID:22726440 "In response to oxidative stress and ischemia, p53 protein accumulates in the mitochondrial matrix and triggers PTP opening, mPT and necrosis by physical interaction with the critical PTP regulator CypD."]
+  [source: PMID:22726440 "In response to oxidative stress and ischemia, p53 protein accumulates in the mitochondrial matrix and triggers PTP opening, mPT and necrosis by physical interaction with the critical PTP regulator CypD."]
 - Endoplasmic reticulum rows over-annotated (p53 is a substrate of the ER ligase synoviolin)
-  [PMID:17170702 "Synoviolin sequestrated and metabolized p53 in the cytoplasm"].
+  [source: PMID:17170702 "Synoviolin sequestrated and metabolized p53 in the cytoplasm"].
 - Necroptotic process (GO:0070266) MODIFY to programmed necrotic cell death (GO:0097300): the
   p53 mechanism is cyclophilin D/permeability-transition necrosis, not death-receptor necroptosis.
 - Protein import into nucleus, protein stabilization, chromosome organization, histone
   deacetylase regulator activity, gene expression, regulation of tissue remodeling marked
   over-annotated (p53 is cargo/upstream trigger, or the term is generic)
-  [PMID:15657445 "Chromatin binding of p53 at the histone-acetylated SBE/p53RE region promotes the interaction of corepressor SnoN and HDAC complexes"].
+  [source: PMID:15657445 "Chromatin binding of p53 at the histone-acetylated SBE/p53RE region promotes the interaction of corepressor SnoN and HDAC complexes"].
 - UNDECIDED (4):
   - GO:0035861 site of double-strand break (mouse IDA PMID:24550317): the cached paper only
-    mentions 53BP1 ["tumor protein P53 binding protein foci formation"]; possible Trp53bp1 confusion at MGI.
+    mentions 53BP1 [source: PMID:24550317 "tumor protein P53 binding protein foci formation"]; possible Trp53bp1 confusion at MGI.
   - GO:1903799 negative regulation of miRNA processing (PMID:21522133): the paper shows
     p53-dependent miR-29 transcription, not processing.
   - GO:0045861 negative regulation of proteolysis (PMID:23277542): the paper studies
@@ -41,18 +41,18 @@
 
 ### Changed actions on existing rows (7)
 - GO:0005515 protein binding (IPI PMID:11278372, TAFII31): MARK_AS_OVER_ANNOTATED -> MODIFY to
-  GO:0001223 transcription coactivator binding [PMID:11278372 "The coactivator protein TAF(II)31 binds to p53 at the amino-terminal region"].
+  GO:0001223 transcription coactivator binding [source: PMID:11278372 "The coactivator protein TAF(II)31 binds to p53 at the amino-terminal region"].
 - GO:0005515 (IPI PMID:8389468, WT1): MARK_AS_OVER_ANNOTATED -> MODIFY to GO:0061629
-  [PMID:8389468 "WT1 encodes a transcription factor which binds to the EGR1 consensus sequence"].
+  [source: PMID:8389468 "WT1 encodes a transcription factor which binds to the EGR1 consensus sequence"].
 - GO:0005515 (IPI PMID:12464630, nucleostemin): MARK_AS_OVER_ANNOTATED -> REMOVE (generic,
   no more specific MF supported; interaction not disputed).
 - GO:0005515 (IPI PMID:15872011, nucleophosmin, retired): MARK_AS_OVER_ANNOTATED -> REMOVE.
 - GO:0005759 mitochondrial matrix (IEA SL-0170): MODIFY (-> outer membrane) -> KEEP_AS_NON_CORE;
   the earlier "not in the matrix" premise is contradicted by PMID:22726440 and PMID:24101517.
 - GO:0031000 response to caffeine (IEP PMID:16544096): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED;
-  caffeine was used as an ATM inhibitor ["caffeine (ATM kinase inhibitor) inhibited Ser-15 phosphorylation"].
+  caffeine was used as an ATM inhibitor [source: PMID:16544096 "caffeine (ATM kinase inhibitor) inhibited Ser-15 phosphorylation"].
 - GO:0010038 response to metal ion (IEP PMID:17466256): KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED;
-  the platinum drug acts via DNA damage ["attack on DNA, leading to fast activation of p53 and caspase-3"].
+  the platinum drug acts via DNA damage [source: PMID:17466256 "attack on DNA, leading to fast activation of p53 and caspase-3"].
 
 ### Other edits
 - Added `supported_by` (verbatim UniProt CC, deep-research or cited-paper quotes) to 185
@@ -85,8 +85,7 @@ the shared "compound-mutant" mechanism and the borrowed Jmjd5 quote (PMID:263347
 IGI's recorded reference, PMID:17320900, is a Dlk1/Notch adipogenesis cell-culture paper
 (abstract only; no p53, no somites), so no mechanism is taken from it; MGI records the IGI
 partner as Kat2a (MGI:1343101). The nearest readable Kat2a/p53 somite evidence is PMID:17325035
-["We show here that elimination of the p53 tumor suppressor allows Gcn5 −/− embryos to survive
-longer and to develop somites"], which is quoted as such, not as the confirmed source. The row
+[source: PMID:17325035 "We show here that elimination of the p53 tumor suppressor allows Gcn5 −/− embryos to survive longer and to develop somites"], which is quoted as such, not as the confirmed source. The row
 keeps MARK_AS_OVER_ANNOTATED on the participation argument (p53 acts upstream of presomitic
 mesoderm survival under either reading), the source entity is marked UNRESOLVED, PMID:17320900
 is listed in references with a MISCITED reference_review, and the reference mismatch is raised
@@ -96,3 +95,10 @@ of the generic Jmjd5 sentence; MGI records the IGI partner as Lig4 (MGI:1335098)
 GO:0001701 summary no longer says all three donors show lethality from p53 activation: the
 Msh2 donor (PMID:9288110) reports lethality in Msh2/p53 double-null mice, the loss-of-function
 direction. Validation: 0 errors; the pre-existing GO:0001701 consistency warning remains.
+
+Review follow-up 2026-12-08: the ISO `GO:0007265` Ras protein signal
+transduction row transferred from human TP53 was changed from `KEEP_AS_NON_CORE`
+to `MARK_AS_OVER_ANNOTATED`. The human evidence behind this cross-talk is
+oncogenic Ras-induced p53 senescence, so the generic Ras switch term overstates
+rat Tp53 as a Ras-pathway component; `GO:2000774` `positive regulation of
+cellular senescence` is already asserted on p53-specific evidence.

@@ -42,9 +42,13 @@ per-PMID publication caches and history record.
   text is available elsewhere. Full-text reading confirmed that the paper
   assayed CTGF-stimulated ERK1/2 and JNK phosphorylation and JNK/MEK inhibitor
   effects on CTGF-induced alpha2AP expression. The ERK and JNK rows are
-  therefore retained as non-core; the stress-fiber row remains undecided because
-  the cache has no stress-fiber quote and issue #2055 disallows quoting uncached
-  Results text.
+  therefore retained as non-core. For GO:0051496, the original Figure 2
+  fibroblast assay still needs a cache-checkable record of the CTGF and
+  α2-antiplasmin comparisons. An independent experiment in lung epithelial
+  cultures establishes a secondary response to extracellular human CTGF.
+  Figure 8D compares untreated cultures with cultures given recombinant protein
+  and shows incorporation of induced α-smooth muscle actin into actin fibers.
+  [source: PMID:23525012 "Furthermore, deconvoluted z-stack images (Fig. 8D,g–i) show that the induced aSMA is incorporated into the actin filament stress fibers."]
 - The old PMID:10809757 TAS rows are also abstract-only. The extracellular
   matrix row is correct from other CCN2 evidence, but the plasma membrane,
   epidermis development, and response to wounding rows were not treated as
@@ -57,3 +61,7 @@ per-PMID publication caches and history record.
   with the mechanobiology project's Hippo/YAP/TAZ output branch. Those axes are
   downstream outputs of mechanosensing rather than evidence for adding
   `detection of mechanical stimulus` to CCN2 itself.
+
+## Cyclic stretch and CCN2 expression
+
+Kanazawa et al. cultured skin-derived fibroblasts in collagen-coated elastic chambers. After 24 hours of cyclic stretch, CCN2 transcript and protein had both fallen [source: PMID:19863391 "Specifically, the CTGF mRNA and protein levels were 50% and 48% of the control levels, respectively."]. Thus, in this assay the mechanical stimulus decreased the amount of the matricellular protein. The readout was CCN2 production. The experiment leaves open whether CCN2 activity contributes to the cellular response and which upstream pathway controls its expression under this loading regimen.

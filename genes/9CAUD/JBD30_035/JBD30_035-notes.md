@@ -26,21 +26,16 @@ L7P7M1 is the product of gene 35 of *Pseudomonas* phage JBD30, 78 residues, and 
 founding type-I-F anti-CRISPR protein AcrF1/AcrIF1:
 
 - UniProt cross-references the entry to CDD `cd22279` named `AcrIF1` and to Pfam
-  `PF20829` `Acr30-35_AcrF1` [file:9CAUD/JBD30_035/JBD30_035-uniprot.txt
-  "DR   CDD; cd22279; AcrIF1; 1."].
+  `PF20829` `Acr30-35_AcrF1` [source: file:9CAUD/JBD30_035/JBD30_035-uniprot.txt "CDD; cd22279; AcrIF1; 1."].
 - The NMR structure PDB 2LW5 (chain A, residues 1-78) of this entry was deposited under
   the title "Discovery of phage genes that allow evasion of the CRISPR/Cas bacterial
   immune system" by Bondy-Denomy, Maxwell, Pawluk and Davidson, the authors of the
   discovery paper.
 - The discovery paper identifies JBD30 gene 35 as the phage's anti-CRISPR gene
-  [PMID:23242138 "We addressed this issue by performing experiments on JBD30 gene 35."]
+  [source: PMID:23242138 "We addressed this issue by performing experiments on JBD30 gene 35."]
   and shows the gene is required for the phage to grow on a CRISPR-proficient host
-  [PMID:23242138 "a frameshift mutation was introduced into the phage JBD30 anti-CRISPR
-  gene (gene 35). This mutant phage was unable to replicate on wild-type PA14 but still
-  replicated robustly on the ΔCR/cas strain, demonstrating the requirement of the
-  anti-CRISPR gene for replication"].
-- The size matches: [PMID:28340349 "AcrF1 is a small protein (78 residues) composed of a
-  four-stranded antiparallel β-sheet, flanked on one side by two α-helices"].
+  [source: PMID:23242138 "a frameshift mutation was introduced into the phage JBD30 anti-CRISPR gene (gene 35). This mutant phage was unable to replicate on wild-type PA14 but still replicated robustly on the ΔCR/cas strain, demonstrating the requirement of the anti-CRISPR gene for replication"].
+- The size matches: [source: PMID:28340349 "AcrF1 is a small protein (78 residues) composed of a four-stranded antiparallel β-sheet, flanked on one side by two α-helices"].
 
 Host: *Pseudomonas aeruginosa* UCBPP-PA14, which carries a type I-F (Csy) CRISPR-Cas
 system.
@@ -48,20 +43,12 @@ system.
 ## Mechanism: AcrF1 itself inactivates the host surveillance complex
 
 - Discovery/phenotype: five distinct anti-CRISPR genes in *P. aeruginosa* phages
-  [PMID:23242138 "Mutation of the anti-CRISPR gene of a phage rendered it unable to
-  infect bacteria with a functional CRISPR/Cas system"]. Expression of the gene does
+  [source: PMID:23242138 "Mutation of the anti-CRISPR gene of a phage rendered it unable to infect bacteria with a functional CRISPR/Cas system"]. Expression of the gene does
   not reduce crRNA levels or cas gene expression, so the mechanism is post-expression.
 - Biochemistry: AcrF1 is one of the two Acrs that block the DNA-binding step
-  [PMID:26416740 "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do
-  this by interacting with different protein subunits, and using steric or non-steric
-  modes of inhibition."] (abstract-only cache; the two are AcrF1 and AcrF2, the third is
+  [source: PMID:26416740 "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do this by interacting with different protein subunits, and using steric or non-steric modes of inhibition."] (abstract-only cache; the two are AcrF1 and AcrF2, the third is
   AcrF3 acting on Cas3).
-- Structure: [PMID:28340349 "AcrF1 binds to the Cas7f backbone and prevents target
-  binding"], and [PMID:28340349 "The structure presented here explains how two AcrF1
-  proteins (i.e. AcrF1.1 and 1.2) bind to one Csy complex through interactions with four
-  of the six Cas7f subunits"]; sterically, [PMID:28340349 "AcrF1 proteins sits on top of
-  the Cas7.6f and Cas7.4f thumbs, blocking the transition of target DNA from 1 to 2 and
-  segment 3 to 4, respectively."]. Cas7f is Csy3 (UniProtKB:Q02MM1 in PA14). Independent
+- Structure: [source: PMID:28340349 "AcrF1 binds to the Cas7f backbone and prevents target binding"], and [source: PMID:28340349 "The structure presented here explains how two AcrF1 proteins (i.e. AcrF1.1 and 1.2) bind to one Csy complex through interactions with four of the six Cas7f subunits"]; sterically, [source: PMID:28340349 "AcrF1 proteins sits on top of the Cas7.6f and Cas7.4f thumbs, blocking the transition of target DNA from 1 to 2 and segment 3 to 4, respectively."]. Cas7f is Csy3 (UniProtKB:Q02MM1 in PA14). Independent
   structures: PMID:28985564, PMID:28574055 (not cached), both cross-referenced from the
   UniProt entry (PDB 6ANV/6B46 and 5XLO/5XLP).
 
@@ -75,18 +62,10 @@ Full text cached. The paper's subject is type I-F **adaptation** (spacer acquisi
 reconstituted in *E. coli* carrying plasmids for the PA14 cas and csy genes, and shows
 acquisition needs the whole interference machinery. The AcrF1-relevant experiment:
 
-- [PMID:26586803 "To determine if anti-CRISPR proteins also affect spacer acquisition we
-  transformed E. coli (KD604) cells harboring pCas and pCsy plasmids with compatible
-  plasmids expressing distinct anti-CRISPR proteins and monitored spacer acquisition
-  (Figure 4)."]
-- [PMID:26586803 "Spacer acquisition was inhibited in the presence of each of the five
-  different anti-CRISPR proteins tested (acrF1–5, Figure 4)."]
-- Mutant control, which is what makes IMP defensible: [PMID:26586803 "A plasmid bearing a
-  frame-shift mutation in the beginning of the acrF1 anti-CRISPR gene that inactivates its
-  anti-interference function (40) also inactivated the anti-acquisition function."]
-- Conclusion: [PMID:26586803 "We conclude that anti-CRISPR proteins that inhibit CRISPR
-  interference in P. aeruginosa by targeting either the Csy complex or Cas3, also inhibit
-  spacer acquisition."]
+- [source: PMID:26586803 "To determine if anti-CRISPR proteins also affect spacer acquisition we transformed E. coli (KD604) cells harboring pCas and pCsy plasmids with compatible plasmids expressing distinct anti-CRISPR proteins and monitored spacer acquisition (Figure 4)."]
+- [source: PMID:26586803 "Spacer acquisition was inhibited in the presence of each of the five different anti-CRISPR proteins tested (acrF1–5, Figure 4)."]
+- Mutant control, which is what makes IMP defensible: [source: PMID:26586803 "A plasmid bearing a frame-shift mutation in the beginning of the acrF1 anti-CRISPR gene that inactivates its anti-interference function (40) also inactivated the anti-acquisition function."]
+- Conclusion: [source: PMID:26586803 "We conclude that anti-CRISPR proteins that inhibit CRISPR interference in P. aeruginosa by targeting either the Csy complex or Cas3, also inhibit spacer acquisition."]
 
 Two caveats worth recording but not disqualifying: the assay is a heterologous
 reconstitution in *E. coli* rather than the natural PA14 host, and the arm of the system

@@ -28,27 +28,25 @@ No deep-research file exists. The review uses the cached primary literature belo
 ### Literature (read from cache)
 
 - [PMID:14565974 Offenhauser 2004, full text] Human EPS8L2: directly binds F-actin
-  ["eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"]; immunocomplexes
-  have Rac-GEF activity ["Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes
-  displayed RacGEF activity"]; enriched in PDGF-induced ruffles; rescues ruffling in eps8-/- MEFs
-  ["Ectopic expression of eps8, eps8L1, or eps8L2, but not of eps8L3, restored ruffling formation,
-  in response to growth factor stimulation, in eps8 null MEFs"].
-- [PMID:23918390 Furness 2013, full text] Mouse Eps8L2 at stereocilia tips ["Immunofluorescence
-  showed that Eps8L2 was expressed at the tips of cochlear hair cell stereocilia"]; KO causes
-  progressive hearing loss with hair-bundle deterioration ["We conclude that Eps8L2 is required for
-  the long-term maintenance of the staircase structure and mechanosensory function of auditory hair
-  bundles."]. Localization independent of Eps8 and myosin XVa.
+  [source: PMID:14565974 "eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"]; immunocomplexes
+  have Rac-GEF activity [source: PMID:14565974 "Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes displayed RacGEF activity"]; enriched in PDGF-induced ruffles; rescues ruffling in eps8-/- MEFs
+  [source: PMID:14565974 "Ectopic expression of eps8, eps8L1, or eps8L2, but not of eps8L3, restored ruffling formation, in response to growth factor stimulation, in eps8 null MEFs"].
+- [PMID:23918390 Furness 2013, full text] Mouse Eps8L2 at stereocilia tips [source: PMID:23918390 "Immunofluorescence showed that Eps8L2 was expressed at the tips of cochlear hair cell stereocilia"]; KO causes
+  progressive hearing loss with hair-bundle deterioration [source: PMID:23918390 "We conclude that Eps8L2 is required for the long-term maintenance of the staircase structure and mechanosensory function of auditory hair bundles."]. Localization independent of Eps8 and myosin XVa.
 - [PMID:26282398 Dahmani 2015] Human homozygous EPS8L2 frameshift, childhood-onset progressive
   deafness (one family).
 
 ### Decisions
 
 - Actin binding, ruffle membrane, positive regulation of ruffle assembly, stereocilium tip,
-  GEF activity (contributes_to; GO:0030676 Rac GEF is merged into GO:0005085): ACCEPT.
-- Rho protein signal transduction (IBA+IEA) -> MODIFY to Rac protein signal transduction
-  (GO:0016601 is not a descendant of GO:0007266; evidence is for Rac).
-- Regulation of Rho protein signal transduction (IBA+IEA) -> MODIFY to positive regulation of
-  Rac protein signal transduction (GO:0035022).
+  GEF activity (contributes_to; GO:0030676 Rac GEF is merged into GO:0005085, so Rac specificity
+  stays in prose): ACCEPT.
+- Rho protein signal transduction and regulation of Rho protein signal transduction
+  rows -> MODIFY under the project-local go-ontology 20864 option-C cleanup recorded in
+  `projects/SMALL_GTPASE_SIGNAL_TRANSDUCTION_OBSOLETION.md`; GO had not yet ratified this branch
+  retirement when applied. PTN000264860 already supplies GO:1900029 for PAINT, and Ensembl already
+  transfers GO:1900029 from the same human row as the Ensembl branch buckets, so the out-of-branch
+  MODIFYs collapse into existing concrete-process rows.
 - Plasma membrane -> ruffle membrane; cytoplasm -> cytosol; stereocilium / stereocilium bundle
   -> stereocilium tip; plasma membrane bounded cell projection -> stereocilium tip + ruffle membrane.
 - Sensory perception of sound: KEEP_AS_NON_CORE (MGI IDA on mouse; organism-level).

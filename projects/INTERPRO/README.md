@@ -24,7 +24,8 @@ Supporting material for the [InterPro Mapping Review project](../INTERPRO.md).
 - `interpro2go.sssom.yaml` — canonical SSSOM mapping set: the per-(entry, GO term) verdicts
   expressed as proposed edits to InterPro2GO (one row per reviewed `(InterPro entry, GO term)`;
   `exactMatch` = sound, `broadMatch` = over-broad/demote, `exactMatch` + `predicate_modifier: Not`
-  = remove). Source of truth.
+  = remove, whether because the term is wrong for the entry or because it is a true ancestor of a
+  more specific term the same entry already maps; the row's comment says which). Source of truth.
 - `interpro2go.terms.yaml` — **generated** nested term-tuple form (do not edit by hand) for GO
   label validation.
 - `sssom_to_terms.py` — regenerates the `.terms.yaml` from the `.sssom.yaml`.
@@ -41,7 +42,7 @@ and record the result in the row's `comment` as a clause starting "Rule cover (.
 is to put it last, but the test is containment, not position.
 
 This is the procedure for rows added from here on. It is not yet true of the whole set: as of
-2026-11-27, 17 of the 25 removal rows carry the note and **8 do not**, across six entries —
+2026-12-30, 19 of the 27 removal rows carry the note and **8 do not**, across six entries —
 `IPR017682` (`GO:0050660`, `GO:0051536`), `IPR017681` (`GO:0016151`, `GO:0050660`),
 `IPR017679` (`GO:0016151`), `IPR005778` (`GO:0050897`), `IPR002844` and `IPR036080` (both
 `GO:0008901`). Those eight are owed a backfill; until it is done, read the row rather than

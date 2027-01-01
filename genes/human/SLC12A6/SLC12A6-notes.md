@@ -15,7 +15,7 @@ KCC2/SLC12A5, KCC4/SLC12A7).
   7.3 mM [PMID:16048901]. NH4+ can substitute at the K+ site [PMID:12657561].
 - **Activation by cell swelling.** All N-terminal isoforms are activated by
   hypotonic cell swelling and inactive under isotonic conditions
-  [PMID:16048901 "All five NH(2)-terminal isoforms are activated by cell swelling (hypotonic conditions), with no activity under isotonic conditions."].
+  [source: PMID:16048901 "All five NH(2)-terminal isoforms are activated by cell swelling (hypotonic conditions), with no activity under isotonic conditions."].
   Also activated by N-ethylmaleimide, inhibited by DIOA/bumetanide/furosemide
   [PMID:10600773].
 - **Phospho-regulation (WNK-SPAK/OSR1).** Inhibited by phosphorylation at Thr-991
@@ -33,7 +33,7 @@ KCC2/SLC12A5, KCC4/SLC12A7).
 - **Structure/subunit:** homodimer with a domain-swap at the scissor helices;
   heterodimer with KCC2/SLC12A5 [PMID:33199848, PMID:34031912, PMID:33310850].
 - **Interactors:** STK39/SPAK (Q9UEW8) binds and phospho-regulates KCC3
-  [PMID:24655550 "interacts with K-Cl co-transporter 3 (KCC3)"; PMID:40355756];
+  [source: PMID:24655550 "interacts with K-Cl co-transporter 3 (KCC3)"] (PMID:40355756);
   CKB (brain creatine kinase) binds the C-terminus [PMID:18566107]. → protein
   kinase binding (GO:0019901) is the informative MF for the STK39 IPI rows.
 

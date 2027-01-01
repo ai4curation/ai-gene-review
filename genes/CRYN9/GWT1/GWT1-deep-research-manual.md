@@ -1,0 +1,7 @@
+# Evidence for the cryptococcal Gwt1 reaction
+
+Franzot and Doering used endogenous cryptococcal membranes to follow early GPI intermediates. Inositol acylation came after addition of GlcNAc to PI and deacetylation to GlcN-PI. Several fatty acyl groups could transfer directly from acyl-CoA. These observations identify the substrate sequence and donor chemistry independently of assigning a gene to the reaction. [Franzot and Doering, 1999](https://pubmed.ncbi.nlm.nih.gov/10229655/)
+
+Umemura et al. supplied the gene assignment. In budding yeast, restoration of GWT1 restored conversion of GlcN-PI to GlcN-(acyl)PI. The authors then cloned the cryptococcal and fission-yeast homologs and found that Gwt1 itself accounts for the species-dependent donor preference. Their abstract identifies the cloned homolog at species level. The protein transport observation in the same paper concerns the GPI-anchored client Gas1p in budding yeast. The earliest measured trafficking defect was a delay between ER and Golgi. [Umemura et al., 2003](https://pubmed.ncbi.nlm.nih.gov/12714589/)
+
+The similarity-based Q873N0 FUNCTION comment calls the enzyme an acetyltransferase acting on PI. The two experimental papers support fatty acyl transfer to the GlcN-PI intermediate. The record's ER membrane assignment is also inferred by similarity, with eleven predicted transmembrane helices supporting membrane integration. [UniProt Q873N0](https://www.uniprot.org/uniprotkb/Q873N0/entry)

@@ -14,30 +14,30 @@
 ## Mammalian SAMSN1 (HACS1, SLy2, NASH1)
 
 - SH3-SAM adaptor, hematopoietic, human chr21q11.2
-  [PMID:11536050 "HACS1 encodes a 441 amino acid protein that is differentially expressed in hematopoietic cells and has restricted expression in human tissues."]
-  [PMID:11536050 "Immunostaining and cellular fractionation studies localized the HACS1 protein predominantly to the cytoplasm."]
+  [source: PMID:11536050 "HACS1 encodes a 441 amino acid protein that is differentially expressed in hematopoietic cells and has restricted expression in human tissues."]
+  [source: PMID:11536050 "Immunostaining and cellular fractionation studies localized the HACS1 protein predominantly to the cytoplasm."]
 - NASH1 identified in mast cells, nuclear
-  [PMID:11594764 "In consistent with the presence of NLS, Nash1 was localized in the nucleus."]
+  [source: PMID:11594764 "In consistent with the presence of NLS, Nash1 was localized in the nucleus."]
 - Up-regulated in B-cell activation; binds tyrosine-phosphorylated proteins and PIR-B
-  [PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."]
-  [PMID:15381729 "Hacs1 is expressed in the cytoplasm of most of the positive cells but is also present in nuclei of some cells (inset in spleen bottom panel)."]
+  [source: PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."]
+  [source: PMID:15381729 "Hacs1 is expressed in the cytoplasm of most of the positive cells but is also present in nuclei of some cells (inset in spleen bottom panel)."]
 - Mouse knockout: enhanced B-cell responses (source of the IBA for negative regulation of B cell
   activation, MGI:1914992)
-  [PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
-  [PMID:19923443 "This study suggests that Hacs1 is an immunoinhibitory adaptor that might be a useful target for immune suppression therapy."]
+  [source: PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
+  [source: PMID:19923443 "This study suggests that Hacs1 is an immunoinhibitory adaptor that might be a useful target for immune suppression therapy."]
 - SH3 domain binds a motif near ITIM3 of PIRB (NMR structure)
-  [PMID:33188360 "Here, we describe the interaction between the HACS1 SH3 domain and a sequence near the third immunoreceptor tyrosine-based inhibition motif (ITIM3) of the paired immunoglobulin receptor B (PIRB)."]
+  [source: PMID:33188360 "Here, we describe the interaction between the HACS1 SH3 domain and a sequence near the third immunoreceptor tyrosine-based inhibition motif (ITIM3) of the paired immunoglobulin receptor B (PIRB)."]
 - Family: SLy1/SASH3, SLy2/HACS1 (SAMSN1), SASH1/SLy3
-  [PMID:33710696 "Despite their obvious homology, the three SLy/SASH1-members fundamentally differ with regard to their expression and function in intracellular signaling."]
+  [source: PMID:33710696 "Despite their obvious homology, the three SLy/SASH1-members fundamentally differ with regard to their expression and function in intracellular signaling."]
 
 ## Zebrafish / teleost expression
 
 - Retinal bipolar-cell marker in two independent zebrafish scRNA-seq studies:
-  [PMID:37988404 "UMAP plots of vsx1 and samsn1a, known and novel markers of bipolar cells, respectively, showed high counts in cluster 15 (Figure 8E and F)."]
-  [PMID:36047082 "samsn1a , vsx1 , neurod4 (BPs)"]
+  [source: PMID:37988404 "UMAP plots of vsx1 and samsn1a, known and novel markers of bipolar cells, respectively, showed high counts in cluster 15 (Figure 8E and F)."]
+  [source: PMID:36047082 "samsn1a , vsx1 , neurod4 (BPs)"]
 - Channel catfish spleen single-nucleus data place samsn1a in a myeloid cluster (catfish, an
   otophysan like zebrafish; not zebrafish data):
-  [PMID:39325796 "Cluster 11 was defined by upregulated expression of myeloid-related genes such as dbn1 (drebrin 1), foxp4 (forkhead box P4), samsn1a (SAM domain, SH3 domain and nuclear localization signals 1), csf1rb (colony stimulating factor 1 receptor), mafba (MAF bZIP transcription factor B) and csf3r (colony stimulating factor 3 receptor)."]
+  [source: PMID:39325796 "Cluster 11 was defined by upregulated expression of myeloid-related genes such as dbn1 (drebrin 1), foxp4 (forkhead box P4), samsn1a (SAM domain, SH3 domain and nuclear localization signals 1), csf1rb (colony stimulating factor 1 receptor), mafba (MAF bZIP transcription factor B) and csf3r (colony stimulating factor 3 receptor)."]
 - My analysis (file:DANRE/samsn1a/samsn1a-bioinformatics/RESULTS.md):
   - ZFIN curated in situ (Covassin et al. 2006, ZDB-PUB-060927-11): samsn1a in blood, macrophage and
     solid lens vesicle at prim-5. samsn1b: epiphysis (pineal) and retinal photoreceptor layer

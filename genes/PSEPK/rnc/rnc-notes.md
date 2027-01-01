@@ -10,7 +10,7 @@ ortholog. The genome sequence reference is the KT2440 genome paper [PMID:1253446
   yield the immediate precursors to the large and small rRNAs (23S and 16S). Processes
   some mRNAs, and tRNAs when they are encoded in the rRNA operon. Processes pre-crRNA and
   tracrRNA of type II CRISPR loci if present in the organism."
-  [UniProt "Digests double-stranded RNA. Involved in the processing of primary rRNA transcript to yield the immediate precursors to the large and small rRNAs (23S and 16S). Processes some mRNAs, and tRNAs when they are encoded in the rRNA operon."]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "Digests double-stranded RNA. Involved in the processing of primary rRNA transcript to yield the immediate precursors to the large and small rRNAs (23S and 16S). Processes some mRNAs, and tRNAs when they are encoded in the rRNA operon."] (UniProt)
 
 RNase III is a Mg2+-dependent, double-stranded-RNA-specific endoribonuclease. Its principal
 cellular role is the maturation of ribosomal RNA: it makes the initial endonucleolytic
@@ -21,36 +21,36 @@ regulation, contributing to post-transcriptional control of gene expression.
 
 ## CATALYTIC ACTIVITY
 - EC 3.1.26.3.
-  [UniProt "Reaction=Endonucleolytic cleavage to 5'-phosphomonoester.; EC=3.1.26.3;"]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "Reaction=Endonucleolytic cleavage to 5'-phosphomonoester.; EC=3.1.26.3;"] (UniProt)
 - The reaction is an endonucleolytic cleavage of double-stranded RNA producing products
   with 5'-phosphomonoester (and 3'-hydroxyl) termini.
 
 ## COFACTOR
 - Mg(2+) (CHEBI:18420) is required.
-  [UniProt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420;"] (UniProt)
 - Active-site/metal-binding residues annotated by homology: ACT_SITE 44 and 116;
   Mg2+-binding residues 40, 113, 116.
-  [UniProt "ACT_SITE        44" / "BINDING         40" "/ligand=\"Mg(2+)\""]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "ACT_SITE 44"] (UniProt) [source: file:PSEPK/rnc/rnc-uniprot.txt "BINDING 40"] [source: file:PSEPK/rnc/rnc-uniprot.txt "/ligand= ... Mg(2+)"]
 
 ## DOMAIN ARCHITECTURE
 - N-terminal RNase III catalytic domain (residues 5..127) and a C-terminal
   double-stranded-RNA-binding domain (DRBM, residues 154..224).
-  [UniProt "DOMAIN          5..127" "/note=\"RNase III\"" ; "DOMAIN          154..224" "/note=\"DRBM\""]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "DOMAIN 5..127"] (UniProt) [source: file:PSEPK/rnc/rnc-uniprot.txt "/note= ... RNase III"] [source: file:PSEPK/rnc/rnc-uniprot.txt "DOMAIN 154..224"] [source: file:PSEPK/rnc/rnc-uniprot.txt "/note= ... DRBM"]
 - Pfam: PF00035 (dsrm) + PF14622; InterPro IPR011907 (RNase_III), IPR000999
   (RNase_III_dom), IPR014720 (dsRBD_dom). This dual-domain architecture (catalytic +
   dsRNA-binding) is the hallmark of the bacterial RNase III family.
 
 ## SUBUNIT / LOCALIZATION
-- Homodimer. [UniProt "SUBUNIT: Homodimer."]
+- Homodimer. [source: file:PSEPK/rnc/rnc-uniprot.txt "SUBUNIT: Homodimer."] (UniProt)
   The functional enzyme is a homodimer; each catalytic domain contributes to forming the
   two composite processing centers that cleave the two strands of the dsRNA substrate.
   This is the structural basis for the "identical protein binding" (GO:0042802) ARBA
   annotation.
-- Cytoplasm. [UniProt "SUBCELLULAR LOCATION: Cytoplasm"]
+- Cytoplasm. [source: file:PSEPK/rnc/rnc-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"] (UniProt)
 
 ## SIMILARITY
 - "Belongs to the ribonuclease III family."
-  [UniProt "Belongs to the ribonuclease III family."]
+  [source: file:PSEPK/rnc/rnc-uniprot.txt "Belongs to the ribonuclease III family."] (UniProt)
 
 ## GO REVIEW RATIONALE
 Core functions (accept):

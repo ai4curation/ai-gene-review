@@ -25,14 +25,11 @@ the cached publications in `publications/`. Each statement carries its source.
 ## Core biochemistry
 
 - Inhibition of the catalytic subunit and cAMP-triggered release
-  [PMID:21177871 "RII subunits bind to the catalytic subunits and potently
-  inhibit their activity. cAMP causes the dissociation of C subunits from RII
-  subunits and thereby activation of the catalytic subunits."]. In that paper
+  [source: PMID:21177871 "RII subunits bind to the catalytic subunits and potently inhibit their activity. cAMP causes the dissociation of C subunits from RII subunits and thereby activation of the catalytic subunits."]. In that paper
   recombinant RIIalpha titrated onto C subunits limited C activity to ~40%, and
   cAMP restored activity.
 - cAMP binding of RIIalpha measured directly on 8-AHA-cAMP SPR chips
-  [PMID:21177871 "binding of RIIα to cAMP was reduced by 50%" (by the compound
-  FMP-API-1/27)]. Note: SPR used "human PKA regulatory subunit RIIα" and RIIalpha
+  [source: PMID:21177871 "binding of RIIα to cAMP was reduced by 50%"] (by the compound FMP-API-1/27). Note: SPR used "human PKA regulatory subunit RIIα" and RIIalpha
   numbering 1-404 (human length); rat RIIalpha is 401 aa.
 - [3H]cAMP binding to R subunits and RIIalpha protein levels in rat brain
   particulate and cytosolic fractions [PMID:11907174, abstract only].
@@ -40,21 +37,18 @@ the cached publications in `publications/`. Each statement carries its source.
 ## AKAP anchoring (the defining RII property)
 
 - D/D domain forms a hydrophobic groove that docks the AKAP amphipathic helix
-  [PMID:17081990 "A stable, hydrophobic docking groove is formed by the helical
-  interface of two RIIalpha protomers."]; crystal structure of the RIIalpha D/D
+  [source: PMID:17081990 "A stable, hydrophobic docking groove is formed by the helical interface of two RIIalpha protomers."]; crystal structure of the RIIalpha D/D
   bound to the D-AKAP2 helix [PMID:17081990].
 - AKAP partners reported with rat RIIalpha: mAKAP (cardiac myocyte hypertrophy;
   PMID:16306226, abstract only), AKAP15/18 in cardiac T-tubules with CaV1.2
-  [PMID:14569017, full text: "Whereas a clear overlap of Ca V 1.2 channel and
-  RIIα staining was detected along the z -line in the transverse tubules"],
+  [source: PMID:14569017 "Whereas a clear overlap of Ca V 1.2 channel and RIIα staining was detected along the z -line in the transverse tubules"] (full text),
   AKAP15/18 regulated by RII Ser96 phosphorylation [PMID:18550536, abstract only],
-  GSKIP [PMID:20007971 "GSKIP directly interacts with PKA and GSK3beta"],
+  GSKIP [source: PMID:20007971 "GSKIP directly interacts with PKA and GSK3beta"],
   myomegalin [PMID:21569246], dystrobrevin [PMID:17610895], MyRIP [UniProt,
   PMID:17827149], neurobeachin [Reactome R-RNO-9668570].
 - Small-molecule AKAP-PKA disruptor FMP-API-1 binds an allosteric site
   C-terminal to the D/D domain and both displaces RII from AKAPs and activates
-  PKA [PMID:21177871 "The molecules bind to an allosteric site of regulatory
-  subunits of PKA"].
+  PKA [source: PMID:21177871 "The molecules bind to an allosteric site of regulatory subunits of PKA"].
 
 ## Localisation
 
