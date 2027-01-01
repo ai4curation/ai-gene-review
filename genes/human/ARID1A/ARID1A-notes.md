@@ -60,3 +60,10 @@ The TOP2A study maps positive BAF250a association to the full-length and N-termi
 Broad chromatin, DNA-binding, remodeling, coactivation, transcription-regulation and complex-membership annotations are accepted where independent human evidence establishes the same function. Their reasons explicitly retain the original reference and any unrecovered historical assay or target derivation. This differs from declaring an individual uninspected pair table or a specialized neuronal assembly verified. The 13 source-specific interaction uncertainties remain unresolved; known BRG1/BRM associations are acknowledged separately. Genericity alone does not satisfy the user's REMOVE criterion, and no such removals are made. Specialized assembly, repair and developmental assertions remain bounded by their actual evidence.
 
 The unrelated PMID:17340523 remains WRONG_IDENTIFIER and its original annotation remains UNDECIDED. No replacement is guessed. This is a citation error, not a denial of ARID1A transcriptional regulation. The research questions now focus on locus selection, activation versus repression, and the TOP2A interface; unresolved citation and assay provenance remain documented in their reference reviews and annotation reasons.
+
+
+## Human ectoderm commitment — Qu et al., bioRxiv v1 (2026-12-30)
+
+The BRG1 interactome in H1 cells includes ARID1A in the BAF group (Fig. 6a). Recovery by mass spectrometry does not resolve direct contact, complex stoichiometry or a role in ectoderm commitment. [source: DOI:10.64898/2026.12.24.776660 "BRG1 co-immunoprecipitation followed by mass spectrometry in H1 hPSCs. Bubble plot shows BRG1 interactors, with bubble size representing normalized spectral counts."]
+
+The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]

@@ -18,3 +18,12 @@ Deep research could not be generated in this checkout: `just deep-research-falco
 - Core molecular activity: SMARCB1 is a noncatalytic SWI/SNF-family subunit that contributes to ATP-dependent chromatin remodeling through cBAF, pBAF, esBAF and neural BAF assemblies; its conserved C terminus contacts the nucleosome acidic patch and its N-terminal winged-helix domain binds DNA.
 - Core complex and location: SMARCB1 acts in nuclear chromatin as a stable BAF-family chromatin-remodeling subunit. Nucleolus/Pol I, viral-integrase/Tat and pathway-specific transcriptional effects are kept as non-core.
 - Propagation pruning: the fungal Sfh1 PAINT IBD row for RSC-type complex membership should not propagate to human SMARCB1, but the ComplexPortal NAS row for the mammalian PBAF/RSC-type complex is valid because GO:0016586 covers human PBAF as well as fungal RSC.
+
+
+## Human ectoderm commitment — Qu et al., bioRxiv v1 (2026-12-30)
+
+Figure 6b shows SMARCB1 among BAF controls recovered with BRG1 in H1 cells. This co-purification does not establish direct contact with JARID2 or a requirement for SMARCB1 in ectoderm commitment. [source: DOI:10.64898/2026.12.24.776660 "BRG1 physically interacted with BAF subunits and other complexes (e.g., NuRD and spliceosome) identified in past BAF interactome studies"]
+
+The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]
+
+Extended Data Fig. 2b labels SMARCB1 in the pooled screen. The independent perturbation series tested other subunits. Co-purification and screen enrichment together do not show how SMARCB1 contributes to commitment. [source: DOI:10.64898/2026.12.24.776660 "we focused on subunits of the PRC2.2 complex (JARID2) and BAF complex (SMARCC1/BAF155 and SMARCE1/BAF57) as candidate ectoderm commitment regulators"]
