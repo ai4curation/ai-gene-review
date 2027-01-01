@@ -4,36 +4,36 @@
 
 - Human gene **PGGT1B** (HGNC:8895), UniProt **P53609** (PGTB1_HUMAN), 377 aa, chromosome 5.
 - Product: **Geranylgeranyl transferase type-1 subunit beta** (GGTase-I-beta), EC 2.5.1.59
-  [file:human/PGGT1B/PGGT1B-uniprot.txt "RecName: Full=Geranylgeranyl transferase type-1 subunit beta"].
+  [source: file:human/PGGT1B/PGGT1B-uniprot.txt "RecName: Full=Geranylgeranyl transferase type-1 subunit beta"].
 - This is the **catalytic beta subunit** of protein geranylgeranyltransferase type I (GGTase-I).
   The functional enzyme is a **heterodimer of FNTA (alpha, shared with farnesyltransferase) and
-  PGGT1B (beta)** [file:human/PGGT1B/PGGT1B-uniprot.txt "SUBUNIT: Heterodimer of FNTA and PGGT1B. PGGT1B mediates interaction"].
+  PGGT1B (beta)** [source: file:human/PGGT1B/PGGT1B-uniprot.txt "SUBUNIT: Heterodimer of FNTA and PGGT1B. PGGT1B mediates interaction"].
 
 ## Core molecular function
 
 - GGTase-I transfers a **geranylgeranyl (C20 isoprenoid) group from geranylgeranyl diphosphate (GGPP)**
   to the cysteine of a C-terminal **CAAX motif** (X typically Leu/Phe), targeting substrates for membrane
-  association [file:human/PGGT1B/PGGT1B-uniprot.txt "Catalyzes the transfer of a geranyl-geranyl moiety from"].
+  association [source: file:human/PGGT1B/PGGT1B-uniprot.txt "Catalyzes the transfer of a geranyl-geranyl moiety from"].
 - The modified cysteine is at the fourth position from the C-terminus; consensus is Cys-aliphatic-aliphatic-X
-  [file:human/PGGT1B/PGGT1B-uniprot.txt "aliphatic-aliphatic-X. Known substrates include RAC1, RAC2, RAP1A and"].
+  [source: file:human/PGGT1B/PGGT1B-uniprot.txt "aliphatic-aliphatic-X. Known substrates include RAC1, RAC2, RAP1A and"].
 - Catalytic reaction: geranylgeranyl diphosphate + L-cysteinyl-[protein] = S-geranylgeranyl-L-cysteinyl-[protein]
   + diphosphate; EC 2.5.1.59; RHEA:21240
-  [file:human/PGGT1B/PGGT1B-uniprot.txt "geranylgeranyl-L-cysteinyl-[protein] + diphosphate;"].
+  [source: file:human/PGGT1B/PGGT1B-uniprot.txt "geranylgeranyl-L-cysteinyl-[protein] + diphosphate;"].
 - **Zinc metalloenzyme**: binds one catalytic Zn2+ per subunit; the Zn2+ coordinating residues (Asp269, Cys271,
   His321) reside on the beta (PGGT1B) subunit
-  [file:human/PGGT1B/PGGT1B-uniprot.txt "Binds 1 zinc ion per subunit. {ECO:0000250|UniProtKB:P53610};"].
+  [source: file:human/PGGT1B/PGGT1B-uniprot.txt "Binds 1 zinc ion per subunit. {ECO:0000250|UniProtKB:P53610};"].
   Mg2+ is a second cofactor. FT BINDING residues 269/271/321 coordinate Zn(2+) (catalytic); residues 219-221,
   263-266, 272-275 bind GGPP.
 - Best original characterization: Zhang et al. 1994 (PMID:8106351) cloned rat and human GGTase-I beta,
   showed it is composed of a 48-kDa alpha subunit and 43-kDa beta subunit, and that the alpha subunit is
-  shared with farnesyltransferase [PMID:8106351 "The enzyme is composed of a 48-kilodalton alpha subunit and a 43-kilodalton beta subunit."].
-  Yeast counterpart is CDC43 [PMID:8106351 "gene CDC43 is the yeast counterpart of the mammalian GGTase-I beta subunit."].
+  shared with farnesyltransferase [source: PMID:8106351 "The enzyme is composed of a 48-kilodalton alpha subunit and a 43-kilodalton beta subunit."].
+  Yeast counterpart is CDC43 [source: PMID:8106351 "gene CDC43 is the yeast counterpart of the mammalian GGTase-I beta subunit."].
 
 ## Substrates and biological role
 
 - Known direct substrates include the Rho-family / Ras-superfamily small GTPases **RAC1, RAC2, RAP1A, RAP1B**
   (also Rho, Cdc42) — CAAX proteins with X = Leu/Phe
-  [file:human/PGGT1B/PGGT1B-uniprot.txt "aliphatic-aliphatic-X. Known substrates include RAC1, RAC2, RAP1A and"].
+  [source: file:human/PGGT1B/PGGT1B-uniprot.txt "aliphatic-aliphatic-X. Known substrates include RAC1, RAC2, RAP1A and"].
 - Biological process: **protein geranylgeranylation** (GO:0018344), a step in CAAX-box protein maturation
   that governs membrane targeting and signaling of small GTPases.
 - Reactome documents GGTase-I (FNTA:PGGT1B) geranylgeranylating the guanylate-binding proteins **GBP2**
@@ -44,7 +44,7 @@
 
 - Terry, Casey & Beese 2006 (crystallographic + kinetic) analyzed the isoprenoid specificity of GGTase-I
   vs farnesyltransferase (FTase), showing specificity is determined by two beta-subunit residues
-  [PMID:16893176 "this specificity is dependent upon two enzyme residues in the beta subunits of"].
+  [source: PMID:16893176 "this specificity is dependent upon two enzyme residues in the beta subunits of"].
   This is the IDA source for GGTase-I activity / complex / geranylgeranylation on P53609. Note the abstract
   foregrounds FTase-to-GGTase conversion, but the full text characterizes GGTase-I beta (T49beta and F324beta)
   and the recombinant enzyme; the curator (UniProt) read the full text.
@@ -54,7 +54,7 @@
 - All five bare "protein binding" IPI annotations (PMID:24981860, 31209342, 32296183, 33961781, 40205054)
   in GOA are IntAct records whose WITH/FROM is **UniProtKB:P49354 = FNTA**, i.e. they all capture the
   PGGT1B–FNTA heterodimer interaction (the biologically meaningful partner). UniProt records this same
-  interaction with NbExp=12 [file:human/PGGT1B/PGGT1B-uniprot.txt "P53609; P49354: FNTA; NbExp=12; IntAct=EBI-8456634, EBI-602336;"].
+  interaction with NbExp=12 [source: file:human/PGGT1B/PGGT1B-uniprot.txt "P53609; P49354: FNTA; NbExp=12; IntAct=EBI-8456634, EBI-602336;"].
   Several of these papers are large-scale interactome/proteomics screens (Cell Rep 2014 chromatin AP-MS;
   Nat Struct Mol Biol 2019 GGTase3; Nature 2020 HuRI binary interactome; Cell 2021 BioPlex; Nature 2025
   multimodal cell maps) — the FNTA edge is the retained annotation. These are non-core "protein binding":
@@ -66,7 +66,7 @@
 ## Complex / location
 
 - Complex: **CAAX-protein geranylgeranyltransferase complex** (GO:0005953) = the FNTA:PGGT1B GGTase-I
-  heterodimer (ComplexPortal CPX-2157) [file:human/PGGT1B/PGGT1B-uniprot.txt "ComplexPortal; CPX-2157; Protein geranylgeranyl transferase type I complex."].
+  heterodimer (ComplexPortal CPX-2157) [source: file:human/PGGT1B/PGGT1B-uniprot.txt "ComplexPortal; CPX-2157; Protein geranylgeranyl transferase type I complex."].
 - Location: cytosol (GO:0005829), consistent with soluble GGTase-I acting on cytosolic substrate GTPases
   prior to their membrane targeting (Reactome TAS).
 
@@ -109,10 +109,9 @@ with quotable cached text, and four action changes were made:
 
 PMID:31209342 was raised from LOW to MEDIUM relevance: it reports no PGGT1B assay, but it shows
 that FBXL2, which carries a GGTase-I-consensus CaaX motif, is prenylated by GGTase3 instead
-[PMID:31209342 "In cells, FBXL2 is specifically recognized by GGTase3 despite having a typical
-carboxy-terminal CaaX prenylation motif that is predicted to be recognized by GGTase1."]. That
-bounds how much of the motif-predicted substrate repertoire is actually PGGT1B's, and it is now
-one of the suggested experiments.
+[source: PMID:31209342 "In cells, FBXL2 is specifically recognized by GGTase3 despite having a typical carboxy-terminal CaaX prenylation motif that is predicted to be recognized by GGTase1."].
+That bounds how much of the motif-predicted substrate repertoire is actually PGGT1B's, and it is
+now one of the suggested experiments.
 
 Remaining known compliance gaps, all judged unfixable without inventing text: the five GO_REF
 pipeline references and the four large-scale interactome papers carry no PGGT1B-specific
