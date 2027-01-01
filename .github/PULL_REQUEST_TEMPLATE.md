@@ -18,6 +18,13 @@ Thanks for contributing! A few quick notes:
 
 Closes #
 
+## Agent
+
+<!-- For agent-made PRs: the harness (e.g. Claude Code CLI, Claude Code on the web,
+Codex CLI, a GitHub Actions workflow), and the model and reasoning effort where the
+harness allows them. For Claude Code on the web, give the session link instead of the
+model. Write "n/a" for PRs made by hand. See "Pull request descriptions" in CLAUDE.md. -->
+
 ## Validation
 
 <!-- For gene-review PRs, paste the relevant `just validate` output or note "n/a". -->
