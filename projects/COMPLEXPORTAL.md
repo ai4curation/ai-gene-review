@@ -3,9 +3,140 @@ title: "Complex Portal Annotation Correctness"
 maturity: SCOPING
 tags: [PIPELINE]
 species: [human, yeast, DROME, worm, SCHPO, mouse, ECOLI, ARATH, rat]
-genes: [gaa1, CHMP3, BAK1, DFFB, ced-3, PPP3CA, SDHB, ESPL1, MBL2, PDGFA, CLCN7, TERT, CAC2, pstS, DYNC2H1, RPL18A, Actb]
+genes: [gaa1, CHMP3, BAK1, DFFB, ced-3, PPP3CA, SDHB, ESPL1, MBL2, PDGFA, CLCN7, TERT, CAC2, pstS, DYNC2H1, RPL18A, Actb, rpoA, rpoB, rpoC, rpoZ, dnaE, dnaQ, dnaX, holA, holB, holC]
 autolink_gene_symbols: false
 index_group: CROSS_CUTTING
+proposed_ontology_changes:
+- change_type: NODE_MOVE
+  ontology: GO
+  about_node:
+    id: GO:0044776
+    label: "DNA polymerase III, core complex"
+  old_value: GO:0140513
+  subject:
+    id: GO:0140535
+    label: intracellular protein-containing complex
+  predicate: rdfs:subClassOf
+  change_dsl: move GO:0044776 rdfs:subClassOf GO:0140513 from GO:0140513 to GO:0140535
+  justification: >-
+    The core complex is the alpha, epsilon and theta subunits. DNA polymerase III is the
+    bacterial replicase and bacteria have no nucleus, but the term is_a GO:0140513 nuclear
+    protein-containing complex. That parent is part_of the nucleus, which GO limits to
+    eukaryotes, so it brings the wrong only_in_taxon Eukaryota restriction with it, and the move
+    should remove both. If GO also states the restriction on the term itself, that statement
+    should be deleted too. GO:0140535 is already an ancestor of the holoenzyme term GO:0009360,
+    through GO:0042575 DNA polymerase complex, so the part and the whole would then agree.
+    QuickGO holds six annotations to the term, all bacterial and none eukaryotic (2026-12-31).
+    EcoCyc and Complex Portal both use it for E. coli.
+  supported_by:
+  - reference_id: PMID:368075
+    supporting_text: >-
+      DNA polymerase III, the core of the DNA polymerase III holoenzyme, has been purified 28,000-fold to 97% homogeneity from Escherichia coli HMS-83.
+  origin: SELF_PROPOSED
+  confidence: CONFIRMED
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-31'
+  affected_annotations:
+  - genes/ECOLI/dnaE/dnaE-ai-review.yaml
+  - genes/ECOLI/dnaQ/dnaQ-ai-review.yaml
+- change_type: NODE_MOVE
+  ontology: GO
+  about_node:
+    id: GO:0043846
+    label: "DNA polymerase III, clamp loader complex"
+  old_value: GO:0140513
+  subject:
+    id: GO:0140535
+    label: intracellular protein-containing complex
+  predicate: rdfs:subClassOf
+  change_dsl: move GO:0043846 rdfs:subClassOf GO:0140513 from GO:0140513 to GO:0140535
+  justification: >-
+    The definition names the products of dnaX, a bacterial gene, and the chi/psi subcomplex. DNA
+    polymerase III is the bacterial replicase and bacteria have no nucleus, but the term is_a
+    GO:0140513 nuclear protein-containing complex. That parent is part_of the nucleus, which GO
+    limits to eukaryotes, so it brings the wrong only_in_taxon Eukaryota restriction with it,
+    and the move should remove both. If GO also states the restriction on the term itself, that
+    statement should be deleted too. GO:0140535 is already an ancestor of the holoenzyme term
+    GO:0009360, through GO:0042575 DNA polymerase complex, so the part and the whole would then
+    agree. QuickGO holds six annotations to the term, all bacterial and none eukaryotic
+    (2026-12-31).
+  supported_by:
+  - reference_id: PMID:26798827
+    supporting_text: >-
+      We report the first solution structure of the complete seven-subunit clamp loader complex using small angle X-ray scattering.
+  - reference_id: PMID:11525729
+    supporting_text: >-
+      The gamma complex, an AAA+ ATPase, is the bacterial homolog of eukaryotic replication factor C (RFC) that loads the sliding clamp (beta, homologous to PCNA) onto DNA.
+  origin: SELF_PROPOSED
+  confidence: CONFIRMED
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-31'
+  affected_annotations:
+  - genes/ECOLI/dnaX/dnaX-ai-review.yaml
+  - genes/ECOLI/holA/holA-ai-review.yaml
+  - genes/ECOLI/holB/holB-ai-review.yaml
+  - genes/ECOLI/holC/holC-ai-review.yaml
+  - genes/BACSU/dnaX/dnaX-ai-review.yaml
+  - genes/BACSU/holA/holA-ai-review.yaml
+  - genes/BACSU/holB/holB-ai-review.yaml
+- change_type: NODE_MOVE
+  ontology: GO
+  about_node:
+    id: GO:0043847
+    label: "DNA polymerase III, clamp loader chi/psi subcomplex"
+  old_value: GO:0140513
+  subject:
+    id: GO:0140535
+    label: intracellular protein-containing complex
+  predicate: rdfs:subClassOf
+  change_dsl: move GO:0043847 rdfs:subClassOf GO:0140513 from GO:0140513 to GO:0140535
+  justification: >-
+    Chi and psi are subunits of the E. coli clamp loader. DNA polymerase III is the bacterial
+    replicase and bacteria have no nucleus, but the term is_a GO:0140513 nuclear
+    protein-containing complex. That parent is part_of the nucleus, which GO limits to
+    eukaryotes, so it brings the wrong only_in_taxon Eukaryota restriction with it, and the move
+    should remove both. If GO also states the restriction on the term itself, that statement
+    should be deleted too. GO:0140535 is already an ancestor of the holoenzyme term GO:0009360,
+    through GO:0042575 DNA polymerase complex, so the part and the whole would then agree. The
+    term has no direct annotations in QuickGO (2026-12-31), but it is part of the same assembly
+    and has the same misplaced parent.
+  supported_by:
+  - reference_id: PMID:14717711
+    supporting_text: >-
+      In E. coli, the chi:psi heterodimer serves as a bridge between the clamp-loader complex and the single-stranded DNA-binding protein.
+  origin: SELF_PROPOSED
+  confidence: CONFIRMED
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-31'
+- change_type: NODE_MOVE
+  ontology: GO
+  about_node:
+    id: GO:0043845
+    label: "DNA polymerase III, proofreading complex"
+  old_value: GO:0140513
+  subject:
+    id: GO:0140535
+    label: intracellular protein-containing complex
+  predicate: rdfs:subClassOf
+  change_dsl: move GO:0043845 rdfs:subClassOf GO:0140513 from GO:0140513 to GO:0140535
+  justification: >-
+    The proofreading complex is the epsilon and theta subunits. DNA polymerase III is the
+    bacterial replicase and bacteria have no nucleus, but the term is_a GO:0140513 nuclear
+    protein-containing complex. That parent is part_of the nucleus, which GO limits to
+    eukaryotes, so it brings the wrong only_in_taxon Eukaryota restriction with it, and the move
+    should remove both. If GO also states the restriction on the term itself, that statement
+    should be deleted too. GO:0140535 is already an ancestor of the holoenzyme term GO:0009360,
+    through GO:0042575 DNA polymerase complex, so the part and the whole would then agree. The
+    term has no direct annotations in QuickGO (2026-12-31), but it is part of the same assembly
+    and has the same misplaced parent.
+  supported_by:
+  - reference_id: PMID:18663010
+    supporting_text: >-
+      The epsilon-subunit, which contains the proofreading exonuclease site within its N-terminal 185 residues, binds to alpha via a segment of 57 additional C-terminal residues, and also to theta, whose function is less well defined.
+  origin: SELF_PROPOSED
+  confidence: CONFIRMED
+  request_status: NOT_FILED
+  ontology_state_verified: '2026-12-31'
 ---
 
 # Complex Portal Annotation Correctness
@@ -300,7 +431,7 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
   cell-wall proteins, so a GPI-T defect affects the cell wall, but the enzyme does not organise the
   wall. Pushing this term to all five subunits is the substrate/consequence error described in
   CLAUDE.md under "Do not add what curators deliberately declined to add". The existing
-  [gaa1 review](../genes/SCHPO/gaa1/gaa1-ai-review.yaml) already marks it `MARK_AS_OVER_ANNOTATED`.
+  [gaa1 review](../../genes/SCHPO/gaa1/gaa1-ai-review.html) already marks it `MARK_AS_OVER_ANNOTATED`.
 - The other three NAS rows are correct in content but add nothing beyond the IBA rows. The
   existing review marks them `REMOVE` as duplicates. "Correct term, unsupported reference" would be
   a more precise verdict, and we should decide how this project records that.
@@ -351,6 +482,71 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
   a computational paper, while the fly record was curated by IntAct with species-specific
   experimental papers.
 
+## Case 2: terms that cannot apply to the species (*E. coli*)
+
+GO limits some terms to certain organisms, so a CP term can be wrong for a whole complex on taxon
+grounds alone. [`cp_taxon_check.py`](COMPLEXPORTAL/scripts/cp_taxon_check.py) finds these conflicts
+for one species. For *E. coli* K-12 on 2026-12-31 it checked all 725 GO terms behind the 4,114 rows
+that QuickGO lists as assigned by Complex Portal. (Of these rows, 2,820 are on proteins and 1,294 on
+the complexes themselves. The 100 *E. coli* rows in the accuracy section are only those in this repo's
+cached GOA files.) Four terms conflict with GO's taxon rules. Two are CP errors and two are GO errors.
+All the rows are in
+[`data/cp_taxon_conflicts_83333.yaml`](COMPLEXPORTAL/data/cp_taxon_conflicts_83333.yaml).
+
+### CPX-5674, Transcription elongation complex: CP error
+
+- **Members:** rpoA, rpoB, rpoC, rpoZ, nusA, nusB, nusG and rpsJ. The record is inferred by curator
+  (`ECO:0005547`).
+- **Wrong term:** GO:0008023 transcription elongation factor complex. GO's definition on 2026-12-31:
+  "Any protein complex that interacts with RNA polymerase II to increase (positive transcription
+  elongation factor) or reduce (negative transcription elongation factor) the rate of transcription
+  elongation." GO also places it in the nucleoplasm, so it inherits the nucleus's restriction to
+  eukaryotes (`only_in_taxon` NCBITaxon:2759).
+- **Why it is wrong even without the taxon rule:** bacteria do form elongation complexes with NusA, NusB
+  and NusG, so a looser definition could admit some of them. But the term names factors that act on
+  the polymerase, and half of the CPX-5674 proteins are the polymerase itself. For rpoA, rpoB, rpoC
+  and rpoZ the right complex is GO:0000345 cytosolic DNA-directed RNA polymerase complex, which
+  all four already carry.
+- **Pushed to GOA:** `part_of`, NAS, PMID:26132790, on all eight proteins. These are the only
+  bacterial rows for the term in QuickGO, so correcting this one record clears all of them. The
+  cited paper is a review of transcript elongation in bacteria, so the reference is on topic and
+  the term is not.
+- **Verdict:** the [rpoA](../../genes/ECOLI/rpoA/rpoA-ai-review.html),
+  [rpoB](../../genes/ECOLI/rpoB/rpoB-ai-review.html), [rpoC](../../genes/ECOLI/rpoC/rpoC-ai-review.html)
+  and [rpoZ](../../genes/ECOLI/rpoZ/rpoZ-ai-review.html) reviews `REMOVE` the row and record a
+  source defect against CPX-5674. The other four proteins are not reviewed here yet.
+- **Requested change:** remove GO:0008023 from CPX-5674.
+
+### CPX-2855, Fimbrial Tip Complex FimFGH: CP error
+
+- **Wrong term:** GO:0007638 mechanosensory behavior, which GO limits to animals (`only_in_taxon`
+  NCBITaxon:33208).
+- **Pushed to GOA:** `involved_in`, IDA, PMID:18292092, on fimF, fimG and fimH, and on the complex
+  itself. The paper pulls single FimH bonds with an atomic force microscope and shows that force
+  strengthens them (catch bonds). That is a property of an adhesin, not a behaviour. The record
+  already carries GO:0031589 cell-substrate adhesion and GO:0005537 D-mannose binding.
+- **Requested change:** remove GO:0007638 from CPX-2855.
+
+### DNA polymerase III: GO error, CP is right
+
+GO:0044776 DNA polymerase III, core complex and GO:0043846 DNA polymerase III, clamp loader complex
+describe the bacterial replicase, but GO places both under GO:0140513 nuclear protein-containing
+complex, which brings the restriction to eukaryotes with it. The eight CP rows (dnaE, dnaQ, holE; dnaX,
+holA, holB, holC, holD) are correct:
+
+- EcoCyc also annotates dnaE and dnaQ to GO:0044776 (IDA, PMID:368075).
+- Every annotation to the two terms in QuickGO is bacterial, six to each, and none is eukaryotic.
+- This repo's holA and dnaX reviews propose GO:0043846 as a replacement term, so they would break
+  the same rule.
+
+Two related terms with no annotations, GO:0043847 (chi/psi subcomplex) and GO:0043845 (proofreading
+complex), have the same parent. The request to move all four under GO:0140535 intracellular
+protein-containing complex, an ancestor of the holoenzyme term, is in this page's
+`proposed_ontology_changes`. It has not been filed.
+
+**What this means for flagging.** A taxon conflict is a strong reason to look, but the term's
+definition has to be read before the row is rejected, because the rule itself can be wrong.
+
 ## Plan
 
 - [x] First estimate: join CP GOA rows to existing review actions (88% acceptable).
@@ -365,6 +561,13 @@ budding yeast CPX-1275) and four predicted human complexes containing GPAA1.
       them as YAML (for example `projects/COMPLEXPORTAL/complexes/CPX-*.yaml`), joined to the GOA rows.
 - [ ] For NAS rows, flag papers whose cached text does not name the organism or the complex
       (as with PMID:15003443); gene-name matching alone proved weak.
+- [x] Taxon-rule check of CP terms for *E. coli* K-12 (case 2).
+- [ ] Run `cp_taxon_check.py` for the other species and read each conflict.
+- [ ] Report CPX-5674 and CPX-2855 to CP, and file the DNA polymerase III moves with GO.
+- [ ] Re-run `cp_review_join.py`. On 2026-12-30, after the accuracy tables were made, 15 CP rows in
+      *E. coli* reviews got a new verdict: the GO:0008023 rows on rpoA, rpoB, rpoC and rpoZ (to
+      `REMOVE`), nine GO:2000142 rows on rpoA, rpoC and rpoZ (to `KEEP_AS_NON_CORE`), and one
+      GO:0016020 row each on pstA and pstC (to `TOO_GENERAL`).
 - [ ] List the BP terms that CP pushes to all subunits and that describe a downstream outcome rather
       than the complex's own process (cell wall organisation, development, signalling outcomes).
 - [ ] Check CP ECO evidence and template provenance: was the complex inferred from an ortholog
@@ -387,6 +590,7 @@ uv run python $D/scripts/cp_review_join.py /tmp/cp_joined.json $D/data/cp_reject
 uv run python $D/scripts/cp_pmid_usage.py $D/data/cp_pmid_usage.yaml        # GOA-wide PMID usage
 uv run python $D/scripts/cp_pmid_pubtypes.py $D/data/cp_pmid_usage.yaml     # add PubMed types
 uv run python $D/scripts/cp_flag_rules.py /tmp/cp_joined.json $D/data/cp_pmid_usage.yaml $D/data/cp_rule_eval.yaml
+uv run python $D/scripts/cp_taxon_check.py 83333 $D/data/cp_taxon_conflicts_83333.yaml       # case 2
 ```
 
 Step 1 also writes `data/cp_rejected_rows.yaml` (rows whose action is `MARK_AS_OVER_ANNOTATED`,
@@ -397,7 +601,9 @@ and reports any remaining ambiguous matches.
 ## Sources
 
 - Complex Portal web service: `https://www.ebi.ac.uk/intact/complex-ws/complex/CPX-10141`,
-  `.../CPX-2687`, `.../search/gaa1`
+  `.../CPX-2687`, `.../search/gaa1`, `.../CPX-5674`, `.../CPX-2855`
 - QuickGO annotation API for UniProtKB:Q9W464
+- QuickGO annotation and ontology services for case 2 (2026-12-31, GO release 2026-12-16), and the GO
+  release file `go.obo` (2026-07-26) for the parents of the DNA polymerase III terms
 - `genes/SCHPO/gaa1/gaa1-goa.tsv`, `genes/SCHPO/gaa1/gaa1-ai-review.yaml`
 - PMID:15003443, PMID:23250212, PMID:33496978
