@@ -27,7 +27,9 @@ carries Rad55-Rad57 complex as an exact synonym, and its definition covers a
 complex of the Rad51 paralogs RAD51C and XRCC3 or orthologs thereof, so that term
 *is* the Rad55-Rad57 complex, not a human-only class — this matters, because the
 superficially similar `GO:0033063` (BCDX2) is a four-subunit human complex and is
-not.
+not. (Both terms were read from the QuickGO ontology service on 2027-01-01; they are
+stated here rather than quoted, because a GO term definition is not a source this
+repository caches, so a marker naming one could not be checked.)
 
 Budding yeast has only two paralogues
 [source: PMID:22020281 "the budding yeast Saccharomyces cerevisiae contains two clearly identifiable paralogs, Rad55 and Rad57"].
@@ -105,7 +107,8 @@ and a 2026 paper takes that further [PMID:42139978].
 [source: PMID:33421364 "GFP-tagged Rad55-Rad57 forms DNA repair foci in vivo in response to IR"],
 and they are dynamic
 [source: PMID:33421364 "Companion cell biological analysis has verified that Rad55-Rad57 behaves as a highly dynamic component of DSB repair foci in vivo"].
-UniProt records the nucleus, by similarity
+UniProt records the nucleus by curator inference (the ECO:0000305 tag below; sequence
+similarity would be ECO:0000250)
 [source: file:yeast/RAD55/RAD55-uniprot.txt "SUBCELLULAR LOCATION: Nucleus {ECO:0000305}"].
 
 ## Reading the IBA rows (`RAD55-phylo.yaml`)
