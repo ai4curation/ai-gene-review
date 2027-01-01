@@ -6,7 +6,7 @@ with two SANT domains (325-379, 492-547) and disordered/phospho-rich region. ER 
 membrane / microsome membrane.
 
 ## Core function: ER-membrane BiP (HSPA5) co-chaperone + ribosome-associated translation regulator
-- [UniProt FUNCTION "May modulate protein synthesis."] (sparse; By similarity).
+- [source: file:human/DNAJC1/DNAJC1-uniprot.txt "May modulate protein synthesis."] (UniProt FUNCTION) (sparse; By similarity).
 - J domain (lumenal) stimulates BiP/HSPA5 ATPase: [source: PMID:14668352 "its lumenal J-domain stimulates the ATPase activity of the molecular chaperone BiP/GRP78"] (citing Chevalier 2000). => GO:0001671 ATPase
   activator activity TAS PMID:14668352. CORE MF.
 - Cytosolic domain interacts with ribosomes (By similarity) — basis of translation/protein-synthesis

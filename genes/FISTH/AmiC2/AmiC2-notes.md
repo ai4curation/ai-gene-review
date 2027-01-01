@@ -26,8 +26,7 @@ Unlike *Cylindrospermum stagnale* (K9X2S2) and *Chlorogloeopsis fritschii*, whic
 only a **single AmiC** (the AmiC2 ortholog; the AmiC1 exemplar's best hit reverse-maps to
 AmiC2), *F. thermalis* **retains the tandem AmiC1/AmiC2 amidase pair**: this AmiC2
 (**FJSC11DRAFT_3096 / G6FW05**) plus a distinct AmiC1 ortholog **FJSC11DRAFT_3094 / G6FW03**
-[modules/septal_junction/RESULTS.md "*Fischerella thermalis* (Stigonematales) has **both** an
-AmiC2 ortholog (G6FW05 / FJSC11DRAFT_3096) and an AmiC1 ortholog (G6FW03 / FJSC11DRAFT_3094)"].
+[source: file:modules/septal_junction/RESULTS.md "*Fischerella thermalis* (Stigonematales) has **both** an AmiC2 ortholog (G6FW05 / FJSC11DRAFT_3096) and an AmiC1 ortholog (G6FW03 / FJSC11DRAFT_3094)"].
 Because the duplication is present in both *Nostoc/Anabaena* and the deep-branching
 *Fischerella*, the most parsimonious reading is an **ancestral AmiC1/AmiC2 duplication with
 lineage-specific AmiC1 loss** in *Cylindrospermum* and *Chlorogloeopsis*, rather than a

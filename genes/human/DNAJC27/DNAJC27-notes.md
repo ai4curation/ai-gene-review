@@ -6,7 +6,7 @@
 
 ## Function
 - GTPase that can activate the MEK/ERK pathway and induce cell transformation when overexpressed; may act as a nuclear scaffold for MAPK1/ERK2.
-  [UniProt FUNCTION (by similarity to mouse Q8CFP6): "GTPase which can activate the MEK/ERK pathway and induce cell transformation when overexpressed. May act as a nuclear scaffold for MAPK1..."]
+  [source: file:human/DNAJC27/DNAJC27-uniprot.txt "GTPase which can activate the MEK/ERK pathway and induce cell transformation when overexpressed. May act as a nuclear scaffold for MAPK1..."] (UniProt FUNCTION (by similarity to mouse Q8CFP6))
 - RBJ mediates nuclear entrapment of MEK1/MEK2 and prolongs ERK1/2 activation, promoting gastrointestinal carcinogenesis.
   [source: PMID:24746703 "Nucleus-localized RBJ interacts with MEK/ERK and prolongs the duration of MEK/ERK activation."]
 - Interacts directly with MAPK1 (N-terminal region 1-18 required) and with MAP2K1/MEK1 in GTP-bound form (UniProt SUBUNIT).

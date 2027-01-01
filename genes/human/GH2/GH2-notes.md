@@ -14,7 +14,7 @@
   QuickGO by reference (PMID:8943276) and by term (GO:0060397, GO:1901165); OLS for ids.
 - Unreachable here: PANTHER (so no `GH2-phylo.yaml`) and reactome.org. Cached
   `reactome/R-HSA-*.md` summaries exist for 14 of the 16 cited events; ~~read, not quoted~~
-  [Superseded: see "Independent review fixes" — the 14 cached summaries are now quoted on the
+  [Superseded, see Independent review fixes: the 14 cached summaries are now quoted on the
   rows they bear on and their titles are filled in; only R-HSA-1362485 and R-HSA-982765, which
   have no cached file, remain unread].
 
@@ -139,7 +139,7 @@ inference in any case.
   prolactin-receptor events, and 5 extracellular-region rows from growth-hormone-receptor
   events ~~(the SH2B/JAK2 event R-HSA-1675473 was counted on the GHR side)~~ [Superseded: the
   cached summary of R-HSA-1675473 frames that event as prolactin-receptor signalling, so it is
-  counted on the PRLR side; see "Independent review fixes"]. The GHR-side rows are right. The
+  counted on the PRLR side; see Independent review fixes]. The GHR-side rows are right. The
   PRLR-side rows rest on Reactome's
   "prolactin receptor ligands" set, which includes GH; for GH2 specifically the homologous
   human assay gives nil PRLR activity (PMID:17010651), so the extracellular location is still
@@ -152,7 +152,7 @@ inference in any case.
   intended subject is GH1. The term (hormone activity) is nonetheless true of GH2, so the row
   is kept and the citation is flagged as a `WRONG_REFERENCE` query at PROBABLE confidence
   (the reference's own `correctness` was ~~`WRONG_IDENTIFIER`~~ [Superseded: now `MISCITED`; see
-  "Independent review fixes"]):
+  Independent review fixes]):
   the full text was not read, and a 1996 structure paper could in principle mention the
   variant, so this is a CHECK, not a REPOINT. This is the TAS row the brief warned about —
   it does describe GH1, not GH2.

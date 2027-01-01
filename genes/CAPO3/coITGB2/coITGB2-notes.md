@@ -19,8 +19,7 @@ PANTHER tree and the bioRxiv preprint of PMID:32857975.
   (CAOG_05058, aminoacid region 733-835)". The cached PubMed record is abstract only,
   so this identification rests on the preprint, read 2026-10-01.
 - Also named in PMID:35659869 as one of two integrin-beta genes up-regulated in coYki
-  knockout cells ["two integrin-β genes (CAOG_05058 and CAOG_01283) are upregulated in
-  coYki -/- cells"].
+  knockout cells [source: PMID:35659869 "two integrin-β genes (CAOG_05058 and CAOG_01283) are upregulated in coYki -/- cells"].
 
 ## Domain architecture and motifs
 

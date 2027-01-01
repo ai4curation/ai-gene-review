@@ -9,7 +9,7 @@
 
 ## Function 1 — enzyme (PCD / PHS)
 - Catalyzes: (4aS,6R)-4a-hydroxy-L-erythro-5,6,7,8-tetrahydrobiopterin = (6R)-L-erythro-6,7-dihydrobiopterin (quinonoid-BH2) + H2O. RHEA:11920, EC 4.2.1.96. [UniProt CATALYTIC ACTIVITY, P61457]
-- 4a-hydroxy-BH4 (carbinolamine) is generated as an intermediate during aromatic amino acid hydroxylation (e.g. PAH-catalyzed Phe->Tyr). PCBD1 dehydrates it to quinonoid-BH2 which DHPR (QDPR) then reduces back to BH4 — i.e. PCBD1 is part of BH4 REGENERATION (recycling), not de novo synthesis. [UniProt FUNCTION "Involved in tetrahydrobiopterin biosynthesis ... Seems to both prevent the formation of 7-pterins and accelerate the formation of quinonoid-BH2"]
+- 4a-hydroxy-BH4 (carbinolamine) is generated as an intermediate during aromatic amino acid hydroxylation (e.g. PAH-catalyzed Phe->Tyr). PCBD1 dehydrates it to quinonoid-BH2 which DHPR (QDPR) then reduces back to BH4 — i.e. PCBD1 is part of BH4 REGENERATION (recycling), not de novo synthesis. [source: file:human/PCBD1/PCBD1-uniprot.txt "Involved in tetrahydrobiopterin biosynthesis ... Seems to both prevent the formation of 7-pterins and accelerate the formation of quinonoid-BH2"] (UniProt FUNCTION)
 - Deficiency -> primapterinuria / mild transient neonatal hyperphenylalaninemia (HPABH4D, MIM 264070); increased excretion of 7-substituted pterins. [UniProt DISEASE]
 - Substrate-binding residues 61-63 and 78-81 (ECO:0000250). [UniProt FT BINDING]
 

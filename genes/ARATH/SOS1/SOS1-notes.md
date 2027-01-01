@@ -18,7 +18,7 @@ the regulatory/autoinhibitory machinery [UniProt FT TOPO_DOM/TRANSMEM].
 ## Molecular function
 
 - Electroneutral Na+(in)/H+(out) exchange across the plasma membrane.
-  [UniProt FUNCTION "Acts in electroneutral exchange of protons for cations such as Na(+) or Li(+) across plasma membrane"]
+  [source: file:ARATH/SOS1/SOS1-uniprot.txt "Acts in electroneutral exchange of protons for cations such as Na(+) or Li(+) across plasma membrane"] (UniProt FUNCTION)
   [UniProt CATALYTIC ACTIVITY RHEA:29419 Na(+)(in) + H(+)(out) = Na(+)(out) + H(+)(in); Evidence ECO:0000269|PubMed:12239394]
 - Na+ specificity demonstrated functionally: when expressed in a yeast mutant lacking
   endogenous Na+ transporters, SOS1 reduced Na+ accumulation and improved salt tolerance,
@@ -45,7 +45,7 @@ the regulatory/autoinhibitory machinery [UniProt FT TOPO_DOM/TRANSMEM].
 ## Biological processes
 
 - Cytosolic Na+/Li+ detoxification (efflux to apoplast) conferring salt tolerance.
-  [UniProt FUNCTION "Required for cytoplasmic Na(+) and Li(+) detoxification by secreting them from the cytoplasm to the extracellular space"]
+  [source: file:ARATH/SOS1/SOS1-uniprot.txt "Required for cytoplasmic Na(+) and Li(+) detoxification by secreting them from the cytoplasm to the extracellular space"] (UniProt FUNCTION)
   sos1 mutants are >20x more sensitive to NaCl [PMID:12239394 abstract].
 - Long-distance Na+ transport (root-to-shoot) and control of xylem Na+ load. SOS1 is
   expressed in parenchyma cells at the xylem/symplast boundary and regulates xylem sap

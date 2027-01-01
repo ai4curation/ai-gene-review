@@ -25,5 +25,5 @@ GOA publications and the UniProt record.
 
 ## Falcon deep research (added after it completed)
 
-- The Falcon report (file:DROME/18w/18w-deep-research-falcon.md) agrees on the immune phenotype: ["The immune phenotype is therefore best interpreted as secondary to defective tissue development rather than direct microbial recognition."]. This supports MARK_AS_OVER_ANNOTATED for the antibacterial humoral response and immune response rows.
+- The Falcon report (file:DROME/18w/18w-deep-research-falcon.md) agrees on the immune phenotype: [source: file:DROME/18w/18w-deep-research-falcon.md "The immune phenotype is therefore best interpreted as secondary to defective tissue development rather than direct microbial recognition."]. This supports MARK_AS_OVER_ANNOTATED for the antibacterial humoral response and immune response rows.
 - It reports a 2025 study (Alshamsi et al.) in which DNT-2/Spätzle-5 acts genetically through Toll-2 in visual-system neuron survival and targeting. Direct binding was not shown, and the paper was not cached or PMID-resolved in this session, so it is not cited in the review. It is a candidate for a future neurotrophin-receptor annotation. The report also mentions roles in salivary gland invagination and tracheal expression.

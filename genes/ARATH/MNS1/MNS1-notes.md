@@ -20,9 +20,7 @@ primary literature below plus the UniProt record and PANTHER/PAINT files.
   AtMANIb (MNS1) are 1-deoxymannojirimycin-sensitive alpha-mannosidase I enzymes that
   convert Man8GlcNAc2 and Man9GlcNAc2 to Man5GlcNAc2; GFP/DsRed fusions in Golgi stacks;
   single mutants wild-type glycans, double mutant accumulates Man8GlcNAc2 and lacks
-  complex/hybrid N-glycans ["either AtMANIa or AtMANIb can function as the Golgi
-  alpha-mannosidase I that produces the Man(5)GlcNAc(2) N-glycan structure necessary for
-  complex N-glycan synthesis"].
+  complex/hybrid N-glycans [source: PMID:19914916 "either AtMANIa or AtMANIb can function as the Golgi alpha-mannosidase I that produces the Man(5)GlcNAc(2) N-glycan structure necessary for complex N-glycan synthesis"].
 - Liebminger et al. 2009 [PMID:20023195, abstract only]: MNS1/MNS2 Golgi
   alpha-mannosidase I; MNS3 ER-type but also in Golgi-like puncta; "MNS1/2 readily removed
   three alpha1,2-mannose residues from Man(8)GlcNAc(2)"; mns1 mns2 Man8 accumulation; triple

@@ -13,8 +13,7 @@ FlyBase FBgn0038742; GeneID 42364; chromosome 3R. 405 aa, MW 43654.
   [source: PMID:40519079 "Arc42 / Activator-recruited cofactor subunit 42"] (Table 1) [source: PMID:40519079 "Arc42 / ACADS"] (Table 4).
 - UniProt names it "Short-chain specific acyl-CoA dehydrogenase, mitochondrial" (RecName,
   ARBA), AltName "Butyryl-CoA dehydrogenase", EC 1.3.8.1
-  [Arc42-uniprot.txt "RecName: Full=Short-chain specific acyl-CoA dehydrogenase, mitochondrial";
-  "EC=1.3.8.1"; "AltName: Full=Butyryl-CoA dehydrogenase"].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "RecName: Full=Short-chain specific acyl-CoA dehydrogenase, mitochondrial"] [source: file:DROME/Arc42/Arc42-uniprot.txt "EC=1.3.8.1"] [source: file:DROME/Arc42/Arc42-uniprot.txt "AltName: Full=Butyryl-CoA dehydrogenase"].
 
 ## Human ortholog
 
@@ -30,28 +29,24 @@ FlyBase FBgn0038742; GeneID 42364; chromosome 3R. 405 aa, MW 43654.
 
 - Three acyl-CoA dehydrogenase family domains: N-terminal (Pfam PF02771, res 28-140),
   middle (PF02770, 144-239), C-terminal (PF00441, 253-399)
-  [Arc42-uniprot.txt "DOMAIN 28..140 ... Acyl-CoA dehydrogenase/oxidase N-terminal"].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "DOMAIN 28..140 ... Acyl-CoA dehydrogenase/oxidase N-terminal"].
 - CDD cd01158 SCAD_SBCAD (short-chain / short-branched-chain acyl-CoA dehydrogenase subfamily)
-  [Arc42-uniprot.txt "CDD; cd01158; SCAD_SBCAD; 1."].
-- FAD cofactor (flavoprotein) [Arc42-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692"].
-- Belongs to the acyl-CoA dehydrogenase family [Arc42-uniprot.txt "Belongs to the acyl-CoA
-  dehydrogenase family."].
-- PE 1: Evidence at protein level (PeptideAtlas proteomics detection) [Arc42-uniprot.txt
-  "PE   1: Evidence at protein level"].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "CDD; cd01158; SCAD_SBCAD; 1."].
+- FAD cofactor (flavoprotein) [source: file:DROME/Arc42/Arc42-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692"].
+- Belongs to the acyl-CoA dehydrogenase family [source: file:DROME/Arc42/Arc42-uniprot.txt "Belongs to the acyl-CoA dehydrogenase family."].
+- PE 1: Evidence at protein level (PeptideAtlas proteomics detection) [source: file:DROME/Arc42/Arc42-uniprot.txt "PE 1: Evidence at protein level"].
 
 ## UniProt-curated (ARBA) function and catalytic activity
 
 - FUNCTION: short-chain specific acyl-CoA dehydrogenase catalyzes the first step of mitochondrial
   fatty acid beta-oxidation, removing one hydrogen from C-2 and C-3 of straight-chain fatty
   acyl-CoA to form trans-2-enoyl-CoA; acts specifically on C4-C6 acyl-CoAs
-  [Arc42-uniprot.txt "short-chain specific acyl-CoA dehydrogenase acts specifically on acyl-CoAs
-  with saturated 4 to 6 carbons long primary chains"].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "short-chain specific acyl-CoA dehydrogenase acts specifically on acyl-CoAs with saturated 4 to 6 carbons long primary chains"].
 - Catalytic activities (Rhea): butanoyl-CoA (C4, RHEA:24004), pentanoyl-CoA (C5, RHEA:43456),
   hexanoyl-CoA (C6, RHEA:43464) + oxidized ETF -> (2E)-enoyl-CoA + reduced ETF; EC 1.3.8.1
-  [Arc42-uniprot.txt "butanoyl-CoA + oxidized [electron-transfer flavoprotein] + H(+) =
-  (2E)-butenoyl-CoA + reduced [electron-transfer flavoprotein]"].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "butanoyl-CoA + oxidized [electron-transfer flavoprotein] + H(+) = (2E)-butenoyl-CoA + reduced [electron-transfer flavoprotein]"].
 - PATHWAY: Lipid metabolism; mitochondrial fatty acid beta-oxidation
-  [Arc42-uniprot.txt "Lipid metabolism; mitochondrial fatty acid beta-oxidation."].
+  [source: file:DROME/Arc42/Arc42-uniprot.txt "Lipid metabolism; mitochondrial fatty acid beta-oxidation."].
 
 ## Experimental evidence (primary literature)
 

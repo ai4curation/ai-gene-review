@@ -19,4 +19,4 @@
 - Deep research (falcon) failed (OOM) on first attempt.
 
 ## Deep research (falcon) additions
-- Retry produced rod-deep-research-falcon.md: Rod is a kinetochore scaffold/adaptor ["no catalytic reaction or transported substrate is established for Rod"]; Rod is required for robust Zw10-Zwilch association and Mad1-Mad2 accumulation; Spindly links RZZ to dynein.
+- Retry produced rod-deep-research-falcon.md: Rod is a kinetochore scaffold/adaptor [source: file:DROME/rod/rod-deep-research-falcon.md "no catalytic reaction or transported substrate is established for Rod"]; Rod is required for robust Zw10-Zwilch association and Mad1-Mad2 accumulation; Spindly links RZZ to dynein.

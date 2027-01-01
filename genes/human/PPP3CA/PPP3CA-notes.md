@@ -70,13 +70,12 @@ registries). It contains few primary findings about PPP3CA itself.
 
 Adopted (traced to primary papers, cached, quoted):
 - c-Myc as a direct calcineurin substrate (Thr58/Ser62), from Masaki 2023, PMID:37573463
-  [cached; "Calcineurin directly dephosphorylates Thr58 and Ser62 in c-Myc, which inhibit
-  binding to the ubiquitin ligase Fbxw7."]. Used in the description only; the abstract does
+  [source: PMID:37573463 "Calcineurin directly dephosphorylates Thr58 and Ser62 in c-Myc, which inhibit binding to the ubiquitin ligase Fbxw7."] (cached). Used in the description only; the abstract does
   not say which CnA isoform was tested.
 - PPP3CA isoform lengths and genotype-phenotype, from Castiglioni 2024, PMID:39707491
   [cached]. The isoform lengths 521/511/469/289/454 aa match UniProt (isoform 4 = 521 - 232
   aa deletion 87..318). Autoinhibitory-domain variants are gain-of-function and cause ACCIID
-  ["with a gain-of-function mechanism"]. Used in the description.
+  [source: PMID:39707491 "with a gain-of-function mechanism"]. Used in the description.
 - Confirming (no change needed): Ca2+/CaM activation through displacement of the AID, PxIxIT and
   LxVP docking, and NFAT dephosphorylation as the canonical pathway. These were already supported
   by PMID:18384083, PMID:23468591 and PMID:27974827.

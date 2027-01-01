@@ -8,8 +8,7 @@
   studies cgt-1(tm1027) and cgt-3(tm504) only and never mentions cgt-2. It supports the
   pathway context (GlcCer synthesis required for postembryonic development, upstream of
   TORC1) but not any cgt-2-specific claim.
-- Enzyme activity for CGT-2 itself: PMID:21325339 ["Each gene product showed active
-  enzymatic activity when expressed in GM95 cells deficient in glycosphingolipids (GSLs)."]
+- Enzyme activity for CGT-2 itself: PMID:21325339 [source: PMID:21325339 "Each gene product showed active enzymatic activity when expressed in GM95 cells deficient in glycosphingolipids (GSLs)."]
 - cgt-2 is a minor isozyme in vivo [source: PMID:38704027 "deficiency of cgt-3 but not cgt-1 or cgt-2 markedly decreased the abundance of all GlcCers quantified in C. elegans"] and is
   not required for larval development [source: PMID:38704027 "cgt-3;cgt-2 or cgt-1;cgt-2 double mutants did not"].
 - ARBA rows for nematode larval development and regulation of protein localization to

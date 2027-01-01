@@ -17,7 +17,7 @@ human UniProt record Q9BY67 (`CADM1-bioinformatics/human-CADM1-Q9BY67-uniprot.tx
 ### Identity of the benchmark accession
 
 - Horse A0A5F5PGJ5, 417 aa, unreviewed (Ensembl ENSECAP00000047575.1, VGNC:15999), PE 3.
-- [RESULTS.md "The horse CADM1 protein matches human CADM1 at 99.03% identity over 414 paired residues."]
+- [source: file:HORSE/CADM1/CADM1-bioinformatics/RESULTS.md "The horse CADM1 protein matches human CADM1 at 99.03% identity over 414 paired residues."] (RESULTS.md)
 - The only length difference that matters is a 28-residue gap at human 332..359 in the stalk, the
   segment UniProt marks as missing from human isoform 5 (VAR_SEQ 333..360). Horse therefore
   corresponds to the human isoform 5 / SP4 splice form (exons 7/8/11), not the displayed human

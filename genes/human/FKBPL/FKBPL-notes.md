@@ -5,10 +5,7 @@ but NO canonical FKBP-type PPIase catalytic domain -> not a bona fide rotamase (
 
 ## Core biology
 - Hsp90-binding TPR co-chaperone that regulates p21(WAF1/CIP1)/CDKN1A protein stability by
-  binding both Hsp90 and p21 [uniprot "Regulates p21 protein stability by binding to Hsp90 and
-  p21"; PMID:15664193 "Regulation of p21(WAF1/CIP1) stability by WISp39, a Hsp90 binding TPR
-  protein"]. Forms ternary complex with CDKN1A/p21 and HSP90AB1 [uniprot "Forms a ternary complex
-  with CDKN1A/p21 and HSP90AB1/Hsp90"]. K287A/R291A mutations abolish HSP90AB1 binding.
+  binding both Hsp90 and p21 [source: file:human/FKBPL/FKBPL-uniprot.txt "Regulates p21 protein stability by binding to Hsp90 and p21"] (uniprot) [source: PMID:15664193 "Regulation of p21(WAF1/CIP1) stability by WISp39, a Hsp90 binding TPR protein"]. Forms ternary complex with CDKN1A/p21 and HSP90AB1 [source: file:human/FKBPL/FKBPL-uniprot.txt "Forms a ternary complex with CDKN1A/p21 and HSP90AB1/Hsp90"] (uniprot). K287A/R291A mutations abolish HSP90AB1 binding.
 - Stress/radiation response: novel stress-response gene with potential role in induced radioresistance
   "A novel human stress response-related gene with a potential role in induced radioresistance" (PMID:10521921); response to radiation (NAS).
 - Secreted/extracellular anti-angiogenic factor (extracellular region IDA PMID:25767277); FKBPL

@@ -19,7 +19,7 @@
 - Peanut AhNCED1 driven by the AtNCED3 promoter complements the nced3 mutant, restoring drought-induced ABA accumulation [PMID:16870153 abstract] — i.e., the IMP for GO:0006970 response to osmotic stress reflects NCED3's role in producing ABA needed for osmotic-stress responses.
 
 ## Localization
-- Plastid / chloroplast stroma, partially bound to the thylakoid membrane [UniProt "Plastid, chloroplast stroma ... Note=Partially bound to the thylakoid"].
+- Plastid / chloroplast stroma, partially bound to the thylakoid membrane [source: file:ARATH/NCED3/NCED3-uniprot.txt "Plastid, chloroplast stroma ... Note=Partially bound to the thylakoid"] (UniProt).
 - Experimental fractionation: AtNCED3 found in both stroma and thylakoid membrane-bound compartments [source: PMID:12834401 "AtNCED2, AtNCED3, and AtNCED6 are found in both stroma and thylakoid membrane-bound compartments"]. All AtNCEDs are plastid-targeted.
 
 ## Expression / tissue

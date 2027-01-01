@@ -84,8 +84,7 @@ Research journal for the AI GO-annotation review of *C. elegans* **che-13**
 2. **No independent biochemical/enzymatic activity** is known or expected for CHE-13;
    whether the che-3/motility-cargo "entrance" role suggested by UniProt reflects a
    direct CHE-13 cargo-selection activity vs a general IFT-B requirement is unresolved.
-   [UniProt FUNCTION "May be required for ciliary entrance and transport of specific
-   ciliary cargo proteins such as che-3 which are related to motility (PubMed:28479320)"]
+   [source: file:worm/che-13/che-13-uniprot.txt "May be required for ciliary entrance and transport of specific ciliary cargo proteins such as che-3 which are related to motility (PubMed:28479320)"] (UniProt FUNCTION)
 3. **Isoform-specific function.** Two splice isoforms (a/b differ in the first ~119 aa);
    whether the two isoforms have distinct roles/expression is unstudied.
 

@@ -9,7 +9,7 @@ Chromosome 21. Erythrocyte/cytosolic enzyme; one of the most abundant cytosolic 
 - "Destroys radicals which are normally produced within the cells and which are toxic to biological
   systems" [UniProt FUNCTION, PubMed:24140062].
 - Binds 1 copper ion + 1 zinc ion per subunit; copper is catalytic, zinc structural
-  [UniProt COFACTOR, PubMed:17888947 "Binds 1 copper ion per subunit"; "Binds 1 zinc ion per subunit"].
+  [source: file:human/SOD1/SOD1-uniprot.txt "Binds 1 copper ion per subunit"] (UniProt COFACTOR, PubMed:17888947) [source: file:human/SOD1/SOD1-uniprot.txt "Binds 1 zinc ion per subunit"].
 - Homodimer, non-disulfide-linked; unusually stable quaternary structure controlled by metal occupancy
   and disulfide status [UniProt SUBUNIT; PubMed:15326189].
 - Newer (2023) activity: also oxidizes hydrogen sulfide (H2S) to sulfate, EC 1.8.-.-, a H2S/RSS

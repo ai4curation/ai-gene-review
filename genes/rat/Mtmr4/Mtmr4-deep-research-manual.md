@@ -57,6 +57,6 @@ PMID:19125695.
 
 - PMID:19125695 (full text): MTMR4 is a Nedd4 substrate; in rat gastrocnemius 30 d
   after tibial nerve transection, MTMR4 protein falls about 90% while Nedd4 doubles
-  ["MTMR4 decreases approx. 90% with a 2-fold increase in Nedd4 expression"]. This is
+  [source: PMID:19125695 "MTMR4 decreases approx. 90% with a 2-fold increase in Nedd4 expression"]. This is
   expression (protein level) evidence only; no function of MTMR4 in muscle adaptation
   was tested.

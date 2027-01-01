@@ -109,8 +109,7 @@ the α1 quote and gains the in-vivo caveat.
 New row: **GO:0005759 mitochondrial matrix, IC, NEW.** Two papers from one group report a
 mitochondrial pool of MATα1 in hepatocytes [source: PMID:31077594 "Normal human liver showed the presence of MATα1 within the mitochondria"]. In mouse liver, two independent sub-organelle assays agree on the
 matrix — subfractionation with compartment markers, and immunogold EM used specifically to rule out
-contamination ["the presence of MATα1 can be seen as discrete concentric gold particles within the
-mitochondrial matrix and cytosol"] — which is the two-independent-lines bar in `projects/ORGANELLES.md`
+contamination [source: PMID:31077594 "the presence of MATα1 can be seen as discrete concentric gold particles within the mitochondrial matrix and cytosol"] — which is the two-independent-lines bar in `projects/ORGANELLES.md`
 for adding a sub-compartment. The human evidence does not resolve the compartment, so the matrix is
 an inference (IC) for human, and it is a secondary location: `core_functions.locations` stays cytosol.
 There is no targeting sequence, which is itself recorded as a knowledge gap: how the protein gets in,

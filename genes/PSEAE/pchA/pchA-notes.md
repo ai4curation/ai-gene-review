@@ -4,8 +4,8 @@ Isochorismate synthase, first and rate-limiting enzyme of salicylate/pyochelin b
 
 ## Literature
 
-- Gaille, Reimmann & Haas 2003 (PMID:12624097; abstract only): PchA purified to homogeneity from P. aeruginosa ["The PchA protein was purified to apparent electrophoretic homogeneity from a PchA-overexpressing P. aeruginosa strain."]; Mg2+-dependent 52-kDa monomer; ["a K(m) = 4.5 microm and a k(cat) = 43.1 min(-1) were determined for chorismate"]; PchA level limits salicylate formation and its overexpression raises pyochelin.
-- Serino et al. 1995 (PMID:7500944; abstract only): pchBA necessary for salicylate formation; complementation of an E. coli entC mutant needs pchBA; ["a pathway leading from chorismate to isochorismate and then to salicylate plus pyruvate, catalyzed consecutively by the iron-repressible PchA and PchB proteins"].
+- Gaille, Reimmann & Haas 2003 (PMID:12624097; abstract only): PchA purified to homogeneity from P. aeruginosa [source: PMID:12624097 "The PchA protein was purified to apparent electrophoretic homogeneity from a PchA-overexpressing P. aeruginosa strain."]; Mg2+-dependent 52-kDa monomer; [source: PMID:12624097 "a K(m) = 4.5 microm and a k(cat) = 43.1 min(-1) were determined for chorismate"]; PchA level limits salicylate formation and its overexpression raises pyochelin.
+- Serino et al. 1995 (PMID:7500944; abstract only): pchBA necessary for salicylate formation; complementation of an E. coli entC mutant needs pchBA; [source: PMID:7500944 "a pathway leading from chorismate to isochorismate and then to salicylate plus pyruvate, catalyzed consecutively by the iron-repressible PchA and PchB proteins"].
 - QuickGO (2026-11-05): E. coli EntC P0AEJ2 has GO:0008909 by IDA (PMID:2139795, 2684979) and EXP (PMID:17243787, 20079748).
 
 ## Review decisions

@@ -15,9 +15,7 @@ because Bgee has the richest data for this gene in mouse.
     Kalousova et al. 1999, BBRC 259:510 (UniProt RN[3]; cached abstract).
   - It says Pax4 "restrains Arx-dependent subtypes: L (GLP-1), I (CCK),
     K (GIP), G and N cells". PMID:22570716 says the opposite for K, G and N
-    cells: ["Pax4, like Arx, is necessary for the proper development of GIP,
-    Gastrin and Neurotensin cells in the small intestine while
-    Serotonin-producing cells are exclusively Pax4-dependent"].
+    cells: [source: PMID:22570716 "Pax4, like Arx, is necessary for the proper development of GIP, Gastrin and Neurotensin cells in the small intestine while Serotonin-producing cells are exclusively Pax4-dependent"].
 - Cached publications: full text for 19665969, 22570716, 19012751, 24951566,
   40614820 and 26503027. The rest are abstract-only (9121556, 14561778,
   10567552, 10891400, 15930104, 14729487, 14970313, 10197584, 18818287,

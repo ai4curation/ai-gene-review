@@ -20,7 +20,7 @@ HY5 promoter region.
 ## Key structural / functional points
 
 - Seven-bladed beta-propeller; RCC1 sequence/structural homology
-  [UniProt Q9FN03: "AltName: Full=RCC1 domain-containing protein UVR8"; 8x RCC1 REPEAT features].
+  [source: file:ARATH/UVR8/UVR8-uniprot.txt "AltName: Full=RCC1 domain-containing protein UVR8"] (UniProt Q9FN03) (8x RCC1 REPEAT features).
 - HOMODIMER in dark/ground state; UV-B drives monomerization
   [source: PMID:22388820 "UVR8 undergoes an immediate switch from homodimer to monomer, which triggers a signalling pathway for ultraviolet protection"].
 - Trp-285 and Trp-233 are the UV-B chromophore

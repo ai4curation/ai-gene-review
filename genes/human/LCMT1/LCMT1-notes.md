@@ -15,8 +15,7 @@ provenance for every assertion.
 
 LCMT1 is a 334-aa SAM-dependent methyltransferase that esterifies the α-carboxyl
 group of the C-terminal leucine of the PP2A catalytic subunit (Leu309)
-[UniProt Q9UIC8 CC:FUNCTION, "Methylates the carboxyl group of the C-terminal leucine
-residue of protein phosphatase 2A catalytic subunits to form alpha-leucine ester residues."].
+[source: file:human/LCMT1/LCMT1-uniprot.txt "Methylates the carboxyl group of the C-terminal leucine residue of protein phosphatase 2A catalytic subunits to form alpha-leucine ester residues."] (UniProt Q9UIC8 CC:FUNCTION).
 EC 2.1.1.233, RHEA:48544. Kinetics from the original purification: KM 0.1 µM for
 PP2AD, 1.3 µM for AdoMet [UniProt Q9UIC8 CC:BIOPHYSICOCHEMICAL PROPERTIES].
 

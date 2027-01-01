@@ -4,8 +4,7 @@
 
 PP_0076 (Q88RQ3) is a 307-aa signal-peptide-bearing periplasmic binding protein
 with choline/glycine-betaine transporter substrate-binding domains
-[`PP_0076-uniprot.txt`, "FT   SIGNAL          1..20";
-"InterPro; IPR017783; ABC_choline_sub-bd."]. It has no transmembrane helix and
+[source: file:PSEPK/PP_0076/PP_0076-uniprot.txt "SIGNAL 1..20"] [source: file:PSEPK/PP_0076/PP_0076-uniprot.txt "InterPro; IPR017783; ABC_choline_sub-bd."]. It has no transmembrane helix and
 therefore cannot independently provide transmembrane transporter activity.
 
 The adjacent KT2440 `betC` region was implicated in choline-O-sulfate

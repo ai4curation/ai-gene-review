@@ -117,7 +117,7 @@ propagation_review rather than used to challenge the node.
 - Readable rescue: PMID:26418248 (Barrera et al. 2015, PLoS One, PMC4587969, DOI
   10.1371/journal.pone.0138897, full text cached and read): endogenous GlyT1 colocalizes with EEA1
   in a few puncta in untreated mouse retinal sections and vehicle-treated amacrine cultures
-  ["Interestingly, a few discrete puncta showed co-localization between GlyT1 and EEA1"].
+  [source: PMID:26418248 "Interestingly, a few discrete puncta showed co-localization between GlyT1 and EEA1"].
   Supporting abstracts: PMID:19473961 (constitutive endocytosis of transfected GLYT1b into
   transferrin-containing endosomes; PMC2740574 served no text) and PMID:26200505 (BDNF increases
   GlyT staining in endosomes of rat astrocytes, GlyT1 vs GlyT2 not separated).

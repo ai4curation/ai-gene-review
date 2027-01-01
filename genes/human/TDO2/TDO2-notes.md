@@ -103,7 +103,7 @@ and is retained as non-core supporting evidence for oligomerization (the informa
 2. MF: heme binding (GO:0020037) — cofactor; IDA (PMID:27762317, 28285122).
 3. BP: L-tryptophan catabolic process (GO:0006569) — kynurenine pathway; IDA (PMID:27762317).
    Contributes to 'de novo' NAD+ biosynthesis from L-tryptophan (GO:0034354).
-   [GO:0019441 "L-tryptophan catabolic process to L-kynurenine" is OBSOLETE — do not use.]
+   [GO:0019441; not in our copy: L-tryptophan catabolic process to L-kynurenine; is OBSOLETE — do not use]
 4. CC: cytosol (GO:0005829) — IDA/TAS.
 
 ## Action tally rationale

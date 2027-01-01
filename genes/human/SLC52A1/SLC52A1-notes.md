@@ -34,8 +34,8 @@ site (Asn178). PE 1 (protein-level evidence).
   PMID:21089064 (not cited in GOA but in UniProt refs)].
 - **Neofunctionalized urate transport (primate-specific).** PMID:41759742 (full
   text) shows primate/human SLC52A1 transports urate as well as riboflavin
-  ["Functional studies demonstrated the ability of primate SLC52A1"], mediates both
-  uptake and efflux ["the mediation of cellular uptake"], and basolaterally in
+  [source: PMID:41759742 "Functional studies demonstrated the ability of primate SLC52A1"], mediates both
+  uptake and efflux [source: PMID:41759742 "the mediation of cellular uptake"], and basolaterally in
   enterocytes works with ABCG2 (apical/luminal efflux) to secrete urate into the
   intestine. SLC52A1 arose by duplication from SLC52A2 in primates. This grounds the
   IDA GO:0015143 (urate transmembrane transporter activity) and GO:0015747 (urate

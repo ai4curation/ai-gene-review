@@ -30,7 +30,7 @@
 - Acts in de-etiolation and prolonged red-light responses together with PIF4/PIF7 [PMID:18252845 title].
 
 ## Expression / induction (basis of the IEP "response to" annotations)
-- PIF3 mRNA is up-regulated by ABA, ethylene, auxin, salt, cold and heat (this is transcript induction, not necessarily a dedicated functional role) [UniProt INDUCTION: "Up-regulated by abscisic acid (ABA), ethylene (ACC), auxin (IAA), salt (NaCl), cold and heat (PubMed:23708772)"]. The GOA IEP "response to heat/cold/ethylene/auxin/abscisic acid/salt" annotations (PMID:23708772) derive from these expression-induction observations in a review.
+- PIF3 mRNA is up-regulated by ABA, ethylene, auxin, salt, cold and heat (this is transcript induction, not necessarily a dedicated functional role) [source: file:ARATH/PIF3/PIF3-uniprot.txt "Up-regulated by abscisic acid (ABA), ethylene (ACC), auxin (IAA), salt (NaCl), cold and heat (PubMed:23708772)"] (UniProt INDUCTION). The GOA IEP "response to heat/cold/ethylene/auxin/abscisic acid/salt" annotations (PMID:23708772) derive from these expression-induction observations in a review.
 
 ## Negative / refuted associations
 - PIF3 does NOT have a significant role in the circadian clock; over/under-expression does not affect period length or light-resetting [source: PMID:16055924 "overexpression or lack of biologically functional PIF3 does not affect period length of rhythmic gene expression or red-light-induced resetting of the circadian clock"]. Supports the GOA NOT|involved_in GO:0007623 circadian rhythm (IMP) annotation.

@@ -114,9 +114,7 @@ experiment on whether this holds for human OPRM1 and its N40D variant.
   ECO:0000250 to guinea pig P97266 (OPRM_CAVPO, looked up), whose Endosome item is ECO:0000269 to
   PMID:8799185 (Sternini et al. 1996, PNAS, DOI 10.1073/pnas.93.17.9241, PMC38626; PMC served no
   text, abstract cached). The abstract shows endogenous MOR in guinea pig myenteric neurons in
-  endosomes 15 min after etorphine in vivo, blocked by naloxone ["Within 15 min of an
-  intraperitoneal injection of the opiate agonist etorphine, intense MOR-IR was present in
-  vesicle-like structures, which were identified as endosomes by confocal microscopy"].
+  endosomes 15 min after etorphine in vivo, blocked by naloxone [source: PMID:8799185 "Within 15 min of an intraperitoneal injection of the opiate agonist etorphine, intense MOR-IR was present in vesicle-like structures, which were identified as endosomes by confocal microscopy"].
 - Donor-species readable evidence carries the root; KEEP_AS_NON_CORE (ligand-driven pool). No
   stage marker in the readable donor; human data are heterologous overexpression, so no stage row.
 - GOA mismatch: the current GOA file has two ISS GO:0005768 rows from P97266 (dated 20170109 and

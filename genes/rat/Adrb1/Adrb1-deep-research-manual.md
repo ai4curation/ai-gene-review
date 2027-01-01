@@ -73,12 +73,10 @@ carries a provenance tag.
 ## Papers with weak or indirect support for beta1
 
 - PMID:7912752 (PVN-applied agonists and urine output): antidiuresis was mainly beta2-mediated.
-  ["It was suggested that there were predominantly beta 2-adrenoceptors mediating antidiuresis in SHR."]
+  [source: PMID:7912752 "It was suggested that there were predominantly beta 2-adrenoceptors mediating antidiuresis in SHR."]
 - PMID:11408541: zinterol (beta2) effects on I(Ca,L) were not modified by a beta1 antagonist.
 - PMID:18306009: 700 microM landiolol (far above beta1 affinity) contracts trachea via Rho-kinase;
   no evidence the effect is beta1-mediated.
 - PMID:21177871 (AKAP-PKA disruptor FMP-API-1): uses isoproterenol (non-selective) in rat neonatal
   cardiac myocytes and Langendorff hearts; describes the beta-AR-Gs-adenylyl cyclase-PKA cascade but
-  does not discriminate beta1 from beta2. ["Stimulation of EPs with PGE1 or of β-adrenoceptors (β-AR)
-  with adrenergic agonists, such as norepinephrin (NE) or isoproterenol, activates the G protein Gs,
-  which in turn stimulates adenylyl cyclase (AC)."]
+  does not discriminate beta1 from beta2. [source: PMID:21177871 "Stimulation of EPs with PGE1 or of β-adrenoceptors (β-AR) with adrenergic agonists, such as norepinephrin (NE) or isoproterenol, activates the G protein Gs, which in turn stimulates adenylyl cyclase (AC)."]

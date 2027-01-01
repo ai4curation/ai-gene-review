@@ -21,21 +21,14 @@ all are abstract-only except PMID:16984999.
   double-psi beta-barrel "expansin-like EG45" domain (FT DOMAIN 61..167, PROSITE
   PS50842) and a C-terminal Ig-like "expansin-like CBD" domain (FT DOMAIN 181..262,
   PROSITE PS50843). UniProt places it in the expansin family, expansin B subfamily
-  [file:PHLPR/PHLPI/PHLPI-uniprot.txt "SIMILARITY: Belongs to the expansin family.
-  Expansin B subfamily."]. PANTHER: PTHR31692, subfamily SF21.
-- Cloned as the major timothy allergen in 1994 [PMID:7930302 "We isolated and sequenced
-  a timothy grass pollen cDNA coding for the major allergen Phl p I."], with IgE binding
+  [source: file:PHLPR/PHLPI/PHLPI-uniprot.txt "SIMILARITY: Belongs to the expansin family. Expansin B subfamily."]. PANTHER: PTHR31692, subfamily SF21.
+- Cloned as the major timothy allergen in 1994 [source: PMID:7930302 "We isolated and sequenced a timothy grass pollen cDNA coding for the major allergen Phl p I."], with IgE binding
   in 87% of grass-pollen-allergic patients for the recombinant fusion protein
-  [PMID:7930302 "A recombinant Phl p I-beta-galactosidase fusion protein, which bound to
-  IgE in 87% of patients with grass pollen allergy, was produced in Escherichia coli."].
+  [source: PMID:7930302 "A recombinant Phl p I-beta-galactosidase fusion protein, which bound to IgE in 87% of patients with grass pollen allergy, was produced in Escherichia coli."].
   Group-1 grass allergens as a class are bound by IgE in >95% of grass-pollen-allergic
-  patients [PMID:10429184 "These grass group I allergens, to which more than 95% of
-  patients allergic to grass pollen possess IgE antibodies, are highly immunologically
-  crossreactive glycoproteins exclusively expressed in pollen of all grasses."].
+  patients [source: PMID:10429184 "These grass group I allergens, to which more than 95% of patients allergic to grass pollen possess IgE antibodies, are highly immunologically crossreactive glycoproteins exclusively expressed in pollen of all grasses."].
 - The C-terminal 40% is a stable, independently folded, major IgE-reactive domain
-  [PMID:15634345 "Domain elucidation by limited proteolysis and mass spectrometry of the
-  purified recombinant glycoprotein indicates that the C-terminal 40% of Phl p 1, a major
-  IgE-reactive segment, represents a stable domain."], and shares 43% identity with the
+  [source: PMID:15634345 "Domain elucidation by limited proteolysis and mass spectrometry of the purified recombinant glycoprotein indicates that the C-terminal 40% of Phl p 1, a major IgE-reactive segment, represents a stable domain."], and shares 43% identity with the
   group-2/3 grass allergens — i.e. group 2/3 allergens are free-standing copies of this
   expansin CBD domain.
 
@@ -46,42 +39,27 @@ itself in 2001.
 
 - Group-1 allergens are expansin-related wall-loosening agents; maize pollen extract has
   potent expansin-like activity selective for grass walls, attributable at least partly
-  to the maize group-1 allergens [PMID:9177257 "Group I allergens are the major allergens
-  of grass pollen, but their biological function is unknown. These proteins are shown
-  here to be structurally related to expansins, which are able to induce extension (creep)
-  of plant cell walls."].
+  to the maize group-1 allergens [source: PMID:9177257 "Group I allergens are the major allergens of grass pollen, but their biological function is unknown. These proteins are shown here to be structurally related to expansins, which are able to induce extension (creep) of plant cell walls."].
 - **Native, purified Phl p 1 itself has wall-loosening activity.** Li & Cosgrove assayed
   native Phl p 1, Lol p 1 and Zea m 1 side by side: "The proteins had substantial wall
   loosening activity, but no detectable proteolytic activity"
-  [PMID:11488915 "First, we evaluated three purified native group I allergens from timothy
-  grass, ryegrass and maize (Phl p 1, Lol p 1, Zea m 1) using five proteinase assays with
-  a variety of substrates. The proteins had substantial wall loosening activity, but no
-  detectable proteolytic activity."]. This is direct evidence on *this* gene product for
+  [source: PMID:11488915 "First, we evaluated three purified native group I allergens from timothy grass, ryegrass and maize (Phl p 1, Lol p 1, Zea m 1) using five proteinase assays with a variety of substrates. The proteins had substantial wall loosening activity, but no detectable proteolytic activity."]. This is direct evidence on *this* gene product for
   GO:0009828, which GOA currently carries only as an ISS from maize EXPB9 (Q07154).
 - Mechanism, from the maize orthologue EXPB1/Zea m 1: domain 1 is GH45-like but has lost
   the catalytic base, the protein binds wall xylans, and hydrolytic assays are negative
-  [PMID:16984999 "However, EXPB1 lacks a second aspartate that serves as the catalytic
-  base required for hydrolytic activity in GH45 enzymes."; PMID:16984999 "EXPB1 binds to
-  maize cell walls, most strongly to xylans, causing swelling of the cell wall. Tests for
-  hydrolytic activity by EXPB1 with various wall polysaccharides proved negative."].
+  [source: PMID:16984999 "However, EXPB1 lacks a second aspartate that serves as the catalytic base required for hydrolytic activity in GH45 enzymes."] [source: PMID:16984999 "EXPB1 binds to maize cell walls, most strongly to xylans, causing swelling of the cell wall. Tests for hydrolytic activity by EXPB1 with various wall polysaccharides proved negative."].
   β-Expansin treatment of maize silk walls solubilises matrix polysaccharides, dominated
   by glucuronoarabinoxylan, in a process that is not enzymatic
-  [PMID:21749508 "Several tests for lytic activities by β-expansin were negative and
-  polysaccharide solubilization had weak temperature dependence, which indicated a
-  non-enzymatic process."].
+  [source: PMID:21749508 "Several tests for lytic activities by β-expansin were negative and polysaccharide solubilization had weak temperature dependence, which indicated a non-enzymatic process."].
 - The grass-pollen β-expansin branch (EXPB-I) arose within the Poales and its
-  substrate-contact surface is fast-evolving [PMID:25353668 "Accelerated evolution in this
-  branch has remodeled the protein surface in contact with the substrate, potentially for
-  binding highly substituted arabinoxylan."]. Note "potentially": the target polysaccharide
+  substrate-contact surface is fast-evolving [source: PMID:25353668 "Accelerated evolution in this branch has remodeled the protein surface in contact with the substrate, potentially for binding highly substituted arabinoxylan."]. Note "potentially": the target polysaccharide
   of the timothy protein has never been measured.
 
 ### A refuted claim worth recording
 
 Grobe et al. reported that recombinant and native Phl p 1 are papain-related cysteine
 proteinases and proposed proteolysis as the wall-loosening mechanism
-[PMID:10429184 "The recombinant allergen exhibited proteolytic activity when assayed with
-various test systems and substrates, which was also subsequently demonstrated with the
-natural protein, nPhl p 1."], and followed it with a cathepsin-B-relatedness argument
+[source: PMID:10429184 "The recombinant allergen exhibited proteolytic activity when assayed with various test systems and substrates, which was also subsequently demonstrated with the natural protein, nPhl p 1."], and followed it with a cathepsin-B-relatedness argument
 including a His104 mutagenesis result [PMID:11985585]. Li & Cosgrove refuted it directly
 on purified native Phl p 1 with five proteinase assays, showed that proteinases do not
 induce wall extension, and showed that proteinase inhibitors block neither activity
@@ -141,9 +119,7 @@ Comparator check (QuickGO, by term id, 2026-12-30), run before proposing anythin
   Phl p 1's own binding has never been assayed, and the systematic absence across the
   family is a convention, not a gap.
 - A pollination / pollen-tube process term (e.g. GO:0009856, GO:0009860). The
-  stigma-penetration role is explicitly a proposal [PMID:9177257 "We propose that group I
-  allergens facilitate invasion of the pollen tube into the maternal tissues by loosening
-  the cell walls of the grass stigma and style."], no loss-of-function experiment exists
+  stigma-penetration role is explicitly a proposal [source: PMID:9177257 "We propose that group I allergens facilitate invasion of the pollen tube into the maternal tissues by loosening the cell walls of the grass stigma and style."], no loss-of-function experiment exists
   in any grass pollen β-expansin, and neither maize β-expansin carries such a term.
   Rejected; recorded as a knowledge gap instead.
 - `GO:0005199 structural constituent of cell wall` — the one MF used anywhere in the

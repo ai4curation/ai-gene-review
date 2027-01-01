@@ -3,8 +3,8 @@
 UniProt: P35510 (PAL1_ARATH); locus At2g37040; 725 aa. EC 4.3.1.24.
 
 ## Core enzymatic identity
-- Catalyzes the first, rate-limiting step of the phenylpropanoid pathway: non-oxidative deamination of L-phenylalanine to (E)-cinnamate (trans-cinnamic acid) + NH4+. [UniProt P35510 CATALYTIC ACTIVITY: "Reaction=L-phenylalanine = (E)-cinnamate + NH4(+); ... EC=4.3.1.24; Evidence={ECO:0000269|PubMed:15276452}"]
-- Enzyme is a homotetramer with an autocatalytically formed 4-methylidene-imidazol-5-one (MIO) cofactor from an Ala-Ser-Gly motif. [UniProt P35510 PTM/CROSSLNK 211..213 "5-imidazolinone (Ala-Gly)"; SUBUNIT "Homotetramer"]
+- Catalyzes the first, rate-limiting step of the phenylpropanoid pathway: non-oxidative deamination of L-phenylalanine to (E)-cinnamate (trans-cinnamic acid) + NH4+. [source: file:ARATH/PAL1/PAL1-uniprot.txt "Reaction=L-phenylalanine = (E)-cinnamate + NH4(+); ... EC=4.3.1.24; Evidence={ECO:0000269|PubMed:15276452}"] (UniProt P35510 CATALYTIC ACTIVITY)
+- Enzyme is a homotetramer with an autocatalytically formed 4-methylidene-imidazol-5-one (MIO) cofactor from an Ala-Ser-Gly motif. [source: file:ARATH/PAL1/PAL1-uniprot.txt "5-imidazolinone (Ala-Gly)"] (UniProt P35510 PTM/CROSSLNK 211..213) [source: file:ARATH/PAL1/PAL1-uniprot.txt "Homotetramer"] (SUBUNIT)
 - Belongs to the PAL/histidase family (Pfam Lyase_aromatic, TIGR01226 phe_am_lyase). [UniProt SIMILARITY]
 - Recombinant AtPAL1 is catalytically competent for L-Phe deamination; L-Phe is the true physiological substrate (low/undetectable activity on L-Tyr). KM ~64-68 uM for L-Phe. [source: PMID:15276452 "recombinant native AtPAL1, 2, and 4 were demonstrated to be catalytically competent for l-phenylalanine deamination"] [source: PMID:15276452 "establishing that l-Phe is the true physiological substrate"]
 
@@ -25,7 +25,7 @@ UniProt: P35510 (PAL1_ARATH); locus At2g37040; 725 aa. EC 4.3.1.24.
 - These IPI "protein binding" annotations capture PAL1 as the SUBSTRATE of E3-ligase-mediated turnover. They are real interactions but uninformative as a molecular function ("protein binding"); the biologically meaningful description is that PAL1 is regulated by KFB/F-box-mediated ubiquitin-proteasome turnover. Marked over-annotated rather than accepted as core MF.
 
 ## Localization
-- Cytoplasm (no targeting signals; soluble cytosolic enzyme). [UniProt SUBCELLULAR LOCATION "Cytoplasm {ECO:0000305}"]
+- Cytoplasm (no targeting signals; soluble cytosolic enzyme). [source: file:ARATH/PAL1/PAL1-uniprot.txt "Cytoplasm {ECO:0000305}"] (UniProt SUBCELLULAR LOCATION)
 
 ## Curation decisions summary
 - Core MF: GO:0045548 phenylalanine ammonia-lyase activity (ACCEPT EXP/IDA; verified by EC 4.3.1.24 + Rhea:21384).

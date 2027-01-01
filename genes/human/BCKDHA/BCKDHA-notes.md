@@ -110,9 +110,7 @@ Status moved `INITIALIZED` → `COMPLETE`; validation is clean (`✓ Valid`, zer
   research is marked `correctness: UNVERIFIED` because it is an LLM synthesis whose own
   citation keys were not checked — it is used only where UniProt or PMID:10745006
   independently corroborate it. It does cleanly document the subunit division of labour
-  at the cofactor site [file "The E1α subunit provides residues critical for binding the
-  diphosphate portion of thiamine pyrophosphate and associated divalent metal atoms,
-  while E1β subunits contribute residues that bind the thiazolium ring portion"].
+  at the cofactor site [source: file:human/BCKDHA/BCKDHA-deep-research-falcon.md "The E1α subunit provides residues critical for binding the diphosphate portion of thiamine pyrophosphate and associated divalent metal atoms, while E1β subunits contribute residues that bind the thiazolium ring portion"].
 
 **Actions left unchanged after re-checking** — the five bare `protein binding` IPIs stay
 `MARK_AS_OVER_ANNOTATED` (all WITH/FROM P21953; the real content is the α2β2 tetramer,

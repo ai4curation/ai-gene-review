@@ -11,7 +11,7 @@
   - [source: PMID:22465957 "the B-subunit of Pol δ binds equally well to the catalytic subunit of either Pol δ or Pol ζ"]
   - Pol eta binds POLD2 [source: PMID:25662213 "Only POLD2, the B-subunit of Polδ, was found to bind to Polη in a two-hybrid experiment"]
 - POLD2 itself has no polymerase active site; it contributes to DNA-directed DNA polymerase activity of the holoenzyme. The PolD2/PolD3 cocrystal shows no obvious DNA-binding surface [source: PMID:24449906 "shows a primarily negatively charged molecular surface without obvious features for DNA binding"] -> InterPro2GO DNA binding is an over-annotation (same call as the human review genes/human/POLD2).
-- Repair: Pol delta carries out NER synthesis and BIR [human UniProt "DNA polymerase delta carries out approximately half of nucleotide excision"].
+- Repair: Pol delta carries out NER synthesis and BIR [source: file:human/POLD2/POLD2-uniprot.txt "DNA polymerase delta carries out approximately half of nucleotide excision"] (human UniProt).
 - Enzyme activator activity (Ensembl from human): POLD2/POLD3 increase Pol zeta efficiency, but as integral accessory subunits of the polymerase complex, not as a separate regulator; marked as over-annotation.
 - ProtNLM2 GO: DNA replication (LSP, exact term in GOA, less specific than DNA strand elongation involved in DNA replication) and DNA repair (COR; absent from donkey GOA; error-prone TLS is under DNA damage tolerance, not DNA repair, in GO; checked with QuickGO ancestors).
 

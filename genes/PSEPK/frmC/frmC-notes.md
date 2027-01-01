@@ -17,8 +17,7 @@ The same study recovered a PP_3970 mutant in a separate formaldehyde-sensitivity
 screen and called the locus `fhdA` and glutathione-dependent, but it did not
 biochemically assay that assignment. [source: PMID:21261833 "the fhdA gene encoding a glutathione‐dependent formaldehyde dehydrogenase (PP3970)"] The earlier KT2440
 genetic study uses `fdhB` during a comparative sequence-annotation analysis.
-[PMCID:PMC2687156 "The PP0328 gene was annotated as fdhA, whereas the PP3970
-gene was called fdhB (Table 1)."] Its knockout experiment supports a
+[PMCID:PMC2687156; not in our copy: The PP0328 gene was annotated as fdhA, whereas the PP3970 gene was called fdhB (Table 1).] Its knockout experiment supports a
 contribution of PP_3970 to labeled-formaldehyde mineralization, not the proposed
 substrate chemistry or glutathione dependence. [source: PMID:19304846 "The results showed that both enzymes contributed to formaldehyde catabolism."] The current
 exact UniProt record, Q88FV8, instead names the locus `ybdR` and assigns only a

@@ -10,7 +10,7 @@
   - complex: [source: PMID:28814717 "FLAG-tagged ClpX is co-immunoprecipitated with ClpP and DmLRPPRC1 but not DmSLIRP1."]
 - Pareek et al. 2018: [source: PMID:30374414 "overexpression of another matrix protease, ClpP, partially rescued the defects associated with Lon inactivation, possibly by reducing the burden of unfolded mitochondrial proteins."]
 - Per deep research (not cached): ClpP knockout is lethal; tissue loss gives cristae defects and
-  photoreceptor degeneration [ClpP-deep-research-falcon.md "whole-animal ClpP knockout is **lethal**"].
+  photoreceptor degeneration [source: file:DROME/ClpP/ClpP-deep-research-falcon.md "whole-animal ClpP knockout is **lethal**"].
 
 ## Decisions
 - Core MF: serine-type endopeptidase activity in mitochondrial endopeptidase Clp complex.

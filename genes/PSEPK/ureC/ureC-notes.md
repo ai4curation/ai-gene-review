@@ -3,7 +3,7 @@
 ## 2026-08-11
 
 - Q88J04 is reviewed UniProt UreC/PP_2845, the 567-aa alpha chain with EC
-  3.5.1.5 and nickel-binding annotation [`ureC-uniprot.txt`, "Urease subunit alpha"].
+  3.5.1.5 and nickel-binding annotation [source: file:PSEPK/ureC/ureC-uniprot.txt "Urease subunit alpha"].
 - The UreC-equivalent alpha chain contains the urease binickel active center
   [source: PMID:8718850 "each alpha-subunit having an (alpha beta)8-barrel domain containing a binickel active center"]. Nickel binding is therefore retained
   for UreC but removed from UreA.
