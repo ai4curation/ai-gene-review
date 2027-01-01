@@ -142,3 +142,23 @@ fbf-1/fbf-2 named as unmodeled (they tune tra-2/fem-3 translation in the germ
 line; no reviews yet), alongside the already-named sex-1/ceh-39/sea-1 X-signal
 inputs. No new curation: the remaining unmodeled genes are inputs/modulators,
 not cascade steps.
+
+## 2026-12-31 sea-2 completion (last cloned signal element)
+
+sea-2, previously named-but-not-modeled pending a gene review, is now curated
+(17 GOA rows: 12 ACCEPT, 1 KEEP_AS_NON_CORE, 2 TOO_GENERAL, 1
+MARK_AS_OVER_ANNOTATED, 1 REMOVE, plus 2 NEW) and modeled as the SEA-2
+annoton in part 1, bringing the module to 27 annotons (including active units
+and the two variant-state annotons) in 8 parts. Every cloned X:A signal
+element is now modeled; the remaining boundary inputs are sea-3 (genetically
+defined, not molecularly cloned) and sex-2 (partially characterized).
+SEA-2 is an autosomal signal element activator of xol-1, cumulative with
+SEA-1 and opposite in sign to SEX-1/CEH-39/FOX-1 (PMID:23666922). Its annoton
+asserts transcription coactivator activity (GO:0003713), not DNA-binding
+activator activity: SEA-2 associates with xol-1 in vivo but purified SEA-2
+failed xol-1 EMSA. GO:0042464 is not asserted on the annoton
+(MARK_AS_OVER_ANNOTATED in the review, on sign, as for SEA-1/XOL-1); the
+Mediator complex IBA was removed as a MED15 paralog over-transfer (worm
+MED15 is MDT-15). SEA-2's second core function, RNA-binding repression of
+lin-28 in heterochronic timing and lifespan (PMID:21471153), is outside this
+module's boundary.
