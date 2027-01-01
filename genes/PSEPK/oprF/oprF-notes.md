@@ -20,3 +20,7 @@ The review of the pull request for the REMOVE re-review asked for the quotation 
 - Calcium finding: replaced by a statement without a quotation, that the report does not mention calcium.
 
 Each new quotation is a literal substring of the file. The actions and reasons of the rows are unchanged. The five entries for this review in `conf/local_quote_baseline.yaml` are removed. This supersedes the last point of the entry of 2026-12-25 above, which left the quotation as it was.
+
+## 2027-01-01: the quotation from the deep-research file now starts at its subject
+
+The second review of the pull request for the REMOVE re-review (merged on 2026-12-28) noted that the replacement quotation of 2026-12-26 began at the strain name, so that read alone it named the strain as the porin. The span now starts at the subject of the sentence, in its three places (the cell outer membrane and membrane rows, and the first finding of the reference entry): [source: file:PSEPK/oprF/oprF-deep-research-falcon.md "OprF (UniProt Q88L46; oprF/PP_2089) in Pseudomonas putida KT2440 is a major outer membrane OmpA-family porin that modulates general outer membrane permeability and contributes to envelope integrity and cellular robustness"]. The report sets the species name in italics. The quotation leaves the emphasis marks out, and the quote check accepts it with or without them. No action or reason changed.
