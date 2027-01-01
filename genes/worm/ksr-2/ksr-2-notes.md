@@ -2,7 +2,7 @@
 
 Accession G5EDA5. 16 rows reviewed. Tallies: {'ACCEPT': 4, 'KEEP_AS_NON_CORE': 7, 'NEW': 1, 'REMOVE': 4}.
 
-Core: MAP kinase scaffold activity positively regulating LET-60/Ras to MPK-1/ERK signaling, redundantly with KSR-1 in soma and singly in the germline.
+Core: MAP-kinase scaffold activity positively regulating LET-60/Ras to MPK-1/ERK signaling, redundantly with KSR-1 in soma and singly in the germline.
 
 Key provenance (verbatim, checked against the cached source in this PR or on main; abstract-only where the cache is abstract-only):
 - [source: PMID:11882296 "ksr-2, which is required for Ras-mediated signaling during germline meiotic progression and functions redundantly with ksr-1 during development of the excretory system, hermaphrodite vulva, and male spicules"]
