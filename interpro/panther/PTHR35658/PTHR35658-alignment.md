@@ -2,7 +2,7 @@
 
 Map UniProt Q9NYP8 residues 20–219 onto the PANTHER 19.0 family alignment using FamilyAlignment.embedding. Count aligned amino acids and identical amino acids at the 200 mapped columns for each leaf. The start follows the UniProt chain feature. The paper predicts a different cleavage after residue 26. Neither boundary is a cleavage-site measurement.
 
-19 of the 19 SF1 leaves occupy at least 160 of 200 reference columns for the human mature chain. The spotted gar occupies 192 columns and matches the human residue in 72.
+19 of the 19 SF1 leaves occupy at least 190 of 200 reference columns for the human mature chain. The spotted gar occupies 192 columns and matches the human residue in 72.
 
 | Leaf | Protein | Occupied columns | Identical to human |
 |---|---|---:|---:|
