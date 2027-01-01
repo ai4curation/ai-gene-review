@@ -64,7 +64,7 @@ ENDOU (Endonuclease, Poly(U) specific) encodes a uridylate-specific endoribonucl
 ## Disease Associations
 
 ### Cancer Biology
-- **Tumor marker**: Originally identified as a diagnostic tumor marker "putative serine protease with diagnostic significance as a tumor marker" (PMID:2350438)
+- **Tumor marker**: Originally identified as a diagnostic tumor marker [source: PMID:2350438 "putative serine protease with diagnostic significance as a tumor marker"]
 - **Oncofetal expression**: Expression pattern similar to oncofetal antigens (high in tumors and placenta, low in normal adult tissues)
 - **Ovarian cancer**: Particularly elevated in ovarian adenocarcinomas [PMID:6755403]
 - **Diagnostic potential**: Proposed as molecular marker for tumor diagnosis

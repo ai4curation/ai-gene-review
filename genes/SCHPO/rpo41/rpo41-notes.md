@@ -27,11 +27,8 @@ choice not to push promoter binding to the whole clade. The family review interp
 the SF0 placement; no disagreement.
 
 Literature (PMID:21357609, full text): rpo41 deletion is lethal (petite-negative) and reduces mitochondrial
-transcripts with a nuclear control unchanged ["Transcription of the mitochondrial genes was also reduced in the
-rpo41Δ cells compared to wild-type cells"]; overexpression raises them. Purified Rpo41 gives a weak promoter
-band shift alone and a strong super-shift with Mtf1; core-element mutations reduce binding ["Mtf1 and Rpo41 bind
-to the promoters specifically"]. Rpo41 alone or with Mtf1 initiates at the in-vivo start sites ["Rpo41/Mtf1 or
-Rpo41 alone can initiate transcription in vitro"], unlike S. cerevisiae Rpo41. Viability/morphology/membrane
+transcripts with a nuclear control unchanged [source: PMID:21357609 "Transcription of the mitochondrial genes was also reduced in the rpo41Δ cells compared to wild-type cells"]; overexpression raises them. Purified Rpo41 gives a weak promoter
+band shift alone and a strong super-shift with Mtf1; core-element mutations reduce binding [source: PMID:21357609 "Mtf1 and Rpo41 bind to the promoters specifically"]. Rpo41 alone or with Mtf1 initiates at the in-vivo start sites [source: PMID:21357609 "Rpo41/Mtf1 or Rpo41 alone can initiate transcription in vitro"], unlike S. cerevisiae Rpo41. Viability/morphology/membrane
 potential phenotypes are downstream consequences and not annotated as process participation.
 PMID:21727087 (abstract only) is the source of the IDA mitochondrion row; abstract groups the mitochondrial RNA
 polymerase with the PPR proteins localized to mitochondria. An earlier ORFeome screen called Rpo41 "cytoplasmic

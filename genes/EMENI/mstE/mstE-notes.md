@@ -24,14 +24,14 @@ use any ProtNLM2 output.
 ### What is experimentally established for MstE in A. nidulans (PMID:16418173, abstract)
 
 - Low-affinity glucose transporter active in germinating conidia on glucose
-  ["The mstE gene encoding a low affinity glucose transporter active during the germination of Aspergillus nidulans conidia on glucose medium has been identified."].
+  [source: PMID:16418173 "The mstE gene encoding a low affinity glucose transporter active during the germination of Aspergillus nidulans conidia on glucose medium has been identified."].
 - Deletion abolishes low-affinity glucose uptake kinetics, revealing a high-affinity
   system; no morphological phenotype
-  ["Deletion of mstE has no morphological phenotype but results in the absence of low affinity glucose uptake kinetics, the latter being substituted by a high affinity system"].
+  [source: PMID:16418173 "Deletion of mstE has no morphological phenotype but results in the absence of low affinity glucose uptake kinetics, the latter being substituted by a high affinity system"].
 - Expression in hyphae, induced by repressing carbon sources, CreA-dependent
-  ["is dependent on the function of the transcriptional repressor CreA"].
+  [source: PMID:16418173 "is dependent on the function of the transcriptional repressor CreA"].
 - MstE-sGFP at the periphery of conidia and hyphae, consistent with plasma membrane
-  ["fluorescence at the periphery of conidia and hyphae is consistent with MstE location in the plasma membrane"].
+  [source: PMID:16418173 "fluorescence at the periphery of conidia and hyphae is consistent with MstE location in the plasma membrane"].
 - Later work treats MstE as the reference low-affinity system
   [source: PMID:24751997 "Until very recently, the only A. nidulans monosaccharide uptake system to have been characterised biochemically, physiologically and genetically was that of the low-affinity glucose transporter encoded by mstE - genomic locus AN5860"];
   mstE is strongly repressed at low glucose [source: PMID:28361917 "Genes encoding the two transporters AtrA and MstE, presented the highest down-regulation"].

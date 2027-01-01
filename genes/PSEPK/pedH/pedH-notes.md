@@ -94,7 +94,7 @@ acceptor. The expected PQQ-dependent mechanism is:
 - **Function**: Provides metabolic redundancy for VOC utilization
 
 ## Biotechnology Applications  
-[From structural studies: "attractive biocatalyst for oxidation of 5-(hydroxymethyl)furoic acid into 5-formylfuroic acid"]
+[From structural studies; not in our copy: attractive biocatalyst for oxidation of 5-(hydroxymethyl)furoic acid into 5-formylfuroic acid]
 - **Biocatalysis**: Engineered variants for bio-based chemical production
 - **FDCA Production**: Key enzyme in furan-2,5-dicarboxylic acid synthesis pathway
 - **Green Chemistry**: Alternative to terephthalic acid in polymer production

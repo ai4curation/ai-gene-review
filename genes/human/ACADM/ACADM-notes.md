@@ -34,7 +34,7 @@ electron-transfer flavoprotein (ETF).
 - Soluble homotetramer. [source: PMID:3597357 "indicating a homotetrameric structure"] (native MW ~178,000;
   subunit ~44,000). UniProt SUBUNIT: "Homotetramer". Maier et al. confirm recombinant human MCAD elutes
   as a tetramer: [source: PMID:19224950 "Wild-type MCAD was eluted in the tetrameric form with an almost negligible amount of aggregates"].
-- Mitochondrial matrix. [UniProt P11310 SUBCELLULAR LOCATION "Mitochondrion matrix" ECO:...PubMed:16020546].
+- Mitochondrial matrix. [source: file:human/ACADM/ACADM-uniprot.txt "Mitochondrion matrix"] (UniProt P11310 SUBCELLULAR LOCATION) (ECO:...PubMed:16020546).
   N.B. PMID:16020546 is the ACAD9 paper; it reports MCAD localization context only indirectly. UniProt
   cites PubMed:16020546 for the matrix location of MCAD. Mature protein after cleavage of a 25-aa transit peptide.
 - GOA also has a "mitochondrial membrane" IDA (PMID:16020546) and a sperm-nucleus HDA (PMID:21630459) and
@@ -45,8 +45,7 @@ electron-transfer flavoprotein (ETF).
 ## ETF as physiological electron acceptor
 
 - MCAD donates electrons to ETF; structure of the human ETF.MCAD complex solved.
-  [UniProt P11310 "ETF is the electron acceptor that transfers electrons to the main mitochondrial
-  respiratory chain via ETF-ubiquinone oxidoreductase" ECO:...PubMed:15159392, PubMed:25416781].
+  [source: file:human/ACADM/ACADM-uniprot.txt "ETF is the electron acceptor that transfers electrons to the main mitochondrial respiratory chain via ETF-ubiquinone oxidoreductase"] (UniProt P11310) (ECO:...PubMed:15159392, PubMed:25416781).
 - METTL20/ETFbeta-KMT methylation of ETFbeta reduces electron transfer FROM MCAD; this is a regulatory
   observation about ETFbeta, used by GOA to support MCAD's FAO process annotation.
   [source: PMID:25416781 "METTL20-mediated methylation of ETFβ in vitro reduced its ability to receive electrons from the medium chain acyl-CoA dehydrogenase and the glutaryl-CoA dehydrogenase"].

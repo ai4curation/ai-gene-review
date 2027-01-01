@@ -9,11 +9,8 @@ EREB171) AND maize"; "SMOS1 rice AP2 small organ size"; "SMOS1 DLT GRAS brassino
 - UniProt B4FT20 (TrEMBL, PE 2), 412 aa, gene name EREB171, GeneID 100279334, Gramene
   Zm00001eb287100. The EMBL cross-reference EU966890 (ACG39008.1) is the cDNA that Jiang et
   al. identified as the DIL1 (dwarf & irregular leaf1) gene, and the predicted 412 aa
-  polypeptide matches [PMID:22649507 "Only one low copy annotated gene with corresponding EST,
-  an AP2 transcription factor-like gene, was identified within this interval (GeneBank
-  EU966890.1)"; "encoding a putative polypeptide of 412 amino acids"].
-- Also called ZmAP2-5 [PMID:22649507 "DIL1 belongs to the AP2 subfamily (identical to
-  ZmAP2-5 or Unigene ZM.83210 in [17])"].
+  polypeptide matches [source: PMID:22649507 "Only one low copy annotated gene with corresponding EST, an AP2 transcription factor-like gene, was identified within this interval (GeneBank EU966890.1)"] [source: PMID:22649507 "encoding a putative polypeptide of 412 amino acids"].
+- Also called ZmAP2-5 [source: PMID:22649507 "DIL1 belongs to the AP2 subfamily (identical to ZmAP2-5 or Unigene ZM.83210 in [17])"].
 - Domain architecture: one PROSITE AP2/ERF domain (residues 75-141) followed by a degenerate
   second AP2-like repeat (around residues 165-215, "FYRGLPKYRGLLRQLH..."); PANTHER
   PTHR32467:SF32 (AP2-LIKE ETHYLENE-RESPONSIVE TRANSCRIPTION FACTOR SMOS1), i.e. the same

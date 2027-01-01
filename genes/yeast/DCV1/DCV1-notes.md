@@ -24,7 +24,7 @@ grounded in domain/orthology/literature — never invented function.
 - DCV1 sits in the **Sur7/PalI/Rim9 family** of fungal tetraspan plasma-membrane proteins.
 - Its **PANTHER SF3 subfamily** groups it with the canonical **pH-response regulator PalI/Rim9** orthologs across fungi: *A. nidulans* palI (O93956), *S. cerevisiae* **RIM9 (Q04734)**, *C. albicans* RIM9, *N. crassa* prr-5, *S. pombe* mac1 (Q10268), etc. So **DCV1 is a S. cerevisiae paralog of RIM9** within the same subfamily.
 - PANTHER family description (LLM-generated, EBI): the palI/RIM9 family is "involved in the regulation of pH response in various fungi … essential for the proteolytic cleavage of transcription factors, such as RIM101 … Some members may also function as pH sensors." **NOTE: this is an LLM family blurb, `is_reviewed_llm: false` — treat as a hypothesis, not established fact for DCV1.**
-- Paralog by whole-genome duplication (WGD): **TOS7 / YOL019W** (Q08157; PANTHER SF8). [SGD: "DCV1 has a paralog, TOS7, that arose from the whole genome duplication"]
+- Paralog by whole-genome duplication (WGD): **TOS7 / YOL019W** (Q08157; PANTHER SF8). [SGD; not in our copy: DCV1 has a paralog, TOS7, that arose from the whole genome duplication]
 
 ### Cellular localization
 - **Nuclear envelope (GO:0005635)** — **IDA**, assigned by SGD from **PMID:33002606** (date 20201016). [`DCV1-goa.tsv` row]

@@ -40,9 +40,7 @@ defect on a human row.
   proteomics of Catsper1-null vs WT mouse sperm. Core findings, all mouse unless stated:
   - Localisation, and the only human-protein experiment in the paper:
     [source: PMID:31056283 "EFCAB9 is localized to the principal piece of the WT mouse and human sperm tail (Figures 1E and 1F), as are other CatSper subunits, but is not detected in mouse sperm lacking the CatSper channel (Figure 1D)."] The antibody was raised against a mouse peptide
-    chosen to recognise both species ["To produce EFCAB9 antibody recognizing both mouse and
-    human EFCAB9, peptide corresponding to mouse EFCAB9 (137-154, KKQELRDLFHDFDITGDR) was
-    synthesized"]. This is human IDA-grade support for `GO:0097228` and, by entailment, for the
+    chosen to recognise both species [source: PMID:31056283 "To produce EFCAB9 antibody recognizing both mouse and human EFCAB9, peptide corresponding to mouse EFCAB9 (137-154, KKQELRDLFHDFDITGDR) was synthesized"]. This is human IDA-grade support for `GO:0097228` and, by entailment, for the
     motile-cilium/flagellum rows.
   - Ca2+-dependent binding to CATSPERZ through the EF-hands, abolished by the D72N/E160Q
     charge-neutralising mutant: [source: PMID:31056283 "These results confirm that the EF-hands of EFCAB9 mediate Ca2+-sensitive interaction, and EFCAB9, in complex with CatSperζ, can function as a Ca2+ sensor for the CatSper channel."]

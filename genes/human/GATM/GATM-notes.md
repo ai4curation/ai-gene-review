@@ -46,7 +46,7 @@ EC 2.1.4.1. L-arginine:glycine amidinotransferase / transamidinase.
 
 - Expressed broadly; highest in kidney; also liver, pancreas (exocrine acinar cells), heart,
   brain, lung, salivary gland, skeletal muscle. HPA group-enriched kidney/liver/pancreas.
-  [UniProt TISSUE SPECIFICITY: "highest expression in kidney"]
+  [source: file:human/GATM/GATM-uniprot.txt "highest expression in kidney"] (UniProt TISSUE SPECIFICITY)
   [source: PMID:28844881 "GATM is highly expressed in pancreatic exocrine acinar cells"]
 - Feedback repression of AGAT by creatine (classic; not directly in cached abstracts but a
   well-established regulatory feature). Induction: elevated in failing myocardium (PMID:16820567),

@@ -25,8 +25,7 @@
 - [source: PMID:9180081 "A second osmosensor, Sho1p, also activated Pbs2p and Hog1p, but did so through the Ste11p MAPKKK."]
 - Deep research (falcon; Tatebayashi 2020/2023, not cached): Ste11 phosphorylates Pbs2 mainly at
   Thr518, Ssk2/Ssk22 at Ser514+Thr518; Hog1 feeds back on Pbs2 Ser248 (Mosbacher 2023).
-  PP2Cs Ptc1-4 dephosphorylate Pbs2; [file deep-research "Nbp2 recruits Ptc1 to Pbs2, providing
-  interaction specificity for dephosphorylation."]
+  PP2Cs Ptc1-4 dephosphorylate Pbs2; [source: file:yeast/PBS2/PBS2-deep-research-falcon.md "Nbp2 recruits Ptc1 to Pbs2, providing interaction specificity for dephosphorylation."] (deep-research)
 
 ## Scaffold function
 

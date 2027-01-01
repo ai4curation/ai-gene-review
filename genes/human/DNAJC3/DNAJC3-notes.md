@@ -4,11 +4,7 @@ UniProt: Q13217. 504 aa, precursor (signal 1-31). Domain architecture: 9 TPR rep
 C-terminal J domain (394-462). ER-resident HSP40/J-protein (ERdj6). Crystal structure 2Y4T/2Y4U.
 
 ## Dual function: BiP/HSP70 co-chaperone AND eIF2-alpha kinase (PKR/PERK/GCN2) inhibitor
-- [UniProt FUNCTION "Involved in the unfolded protein response (UPR) during endoplasmic reticulum (ER)
-  stress. Acts as a negative regulator of the EIF2AK4/GCN2 kinase activity by preventing the
-  phosphorylation of eIF-2-alpha at 'Ser-52'... Co-chaperone of HSPA8/HSC70, it stimulates its ATPase
-  activity. May inhibit both the autophosphorylation of EIF2AK2/PKR and the ability of EIF2AK2 to
-  catalyze phosphorylation of the EIF2A. May inhibit EIF2AK3/PERK activity."]
+- [source: file:human/DNAJC3/DNAJC3-uniprot.txt "Involved in the unfolded protein response (UPR) during endoplasmic reticulum (ER) stress. Acts as a negative regulator of the EIF2AK4/GCN2 kinase activity by preventing the phosphorylation of eIF-2-alpha at 'Ser-52'... Co-chaperone of HSPA8/HSC70, it stimulates its ATPase activity. May inhibit both the autophosphorylation of EIF2AK2/PKR and the ability of EIF2AK2 to catalyze phosphorylation of the EIF2A. May inhibit EIF2AK3/PERK activity."] (UniProt FUNCTION)
 - PKR inhibition (the original p58IPK function): [source: PMID:8576172 "protein inhibits both the autophosphorylation of PKR and the phosphorylation of the PKR natural substrate, the alpha subunit of eukaryotic initiation factor eIF-2"]; [source: PMID:8576172 "P58 is a member of the tetratricopeptide family"]. => GO:0004860 protein kinase inhibitor activity; GO:0019901 protein kinase binding.
 - ER-stress inducible negative regulator of eIF2alpha: "P58IPK, a novel endoplasmic reticulum stress-inducible protein and potential negative regulator of eIF2alpha signaling" (PMID:12601012).
 - HSC70 co-chaperone: forms trimeric complex with DNAJB1 + HSPA8 (PMID:9920933); J domain mediates

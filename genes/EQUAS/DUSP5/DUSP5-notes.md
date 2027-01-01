@@ -3,7 +3,7 @@
 DONKEY40 cohort. All 11 GOA rows are IEA (TreeGrafter, EC mapping, InterPro2GO, UniRule, Ensembl Compara, combined). No PMIDs were cited by GOA; evidence comes from the human ortholog record, a cached paper, and a sequence comparison.
 
 ## Sequence
-- Donkey 384 aa vs human Q16690 384 aa: [source: file:EQUAS/DUSP5/DUSP5-bioinformatics/RESULTS.md "94.79% identity over 384 paired residues"]. Catalytic Cys conserved: ["ACT_SITE Phosphocysteine intermediate: human [263] C -> donkey [263] C"]. NLS fully conserved: ["22 of 22 human residues in this span are identical"].
+- Donkey 384 aa vs human Q16690 384 aa: [source: file:EQUAS/DUSP5/DUSP5-bioinformatics/RESULTS.md "94.79% identity over 384 paired residues"]. Catalytic Cys conserved: [source: file:EQUAS/DUSP5/DUSP5-bioinformatics/RESULTS.md "ACT_SITE Phosphocysteine intermediate: human [263] C -> donkey [263] C"]. NLS fully conserved: [source: file:EQUAS/DUSP5/DUSP5-bioinformatics/RESULTS.md "22 of 22 human residues in this span are identical"].
 - Script: `DUSP5-bioinformatics/compare.py` (Biopython global alignment); human GOA download in `human-Q16690-quickgo-annotations.tsv`.
 
 ## Function

@@ -5,7 +5,7 @@
 - Decisions: shared Enok complex conventions; NuA4 complex IBA/IDA rows ACCEPT (EAF6 is a shared subunit of MYST complexes), but the DOM-A IPI row (PMID:32432549) set to UNDECIDED after deep research; generic HAT complex IEA MODIFY -> both specific complexes.
 
 ## Deep research (falcon, added after initial review)
-- `Eaf6-deep-research-falcon.md`: strongest fly evidence places Eaf6 in the Enok-Br140-Ing5 complex ["Affinity purification and mass spectrometry of functional, tagged **Br140** recovered **Eaf6 together with Enok and Ing5**."]; Eaf6 mutant hemocytes show mildly reduced H3K23ac (2020 preprint). It reports Eaf6 was absent from the stringent 2020 DOM-A purification (PMID:32432549), while a 2025 preprint links Eaf6 abundance to Tip60. The cached PMID:32432549 text does not mention Eaf6, so the DOM-A IPI row was changed from ACCEPT to UNDECIDED and the NuA4 core function was dropped (raised as a suggested question).
+- `Eaf6-deep-research-falcon.md`: strongest fly evidence places Eaf6 in the Enok-Br140-Ing5 complex [source: file:DROME/Eaf6/Eaf6-deep-research-falcon.md "Affinity purification and mass spectrometry of functional, tagged **Br140** recovered **Eaf6 together with Enok and Ing5**."]; Eaf6 mutant hemocytes show mildly reduced H3K23ac (2020 preprint). It reports Eaf6 was absent from the stringent 2020 DOM-A purification (PMID:32432549), while a 2025 preprint links Eaf6 abundance to Tip60. The cached PMID:32432549 text does not mention Eaf6, so the DOM-A IPI row was changed from ACCEPT to UNDECIDED and the NuA4 core function was dropped (raised as a suggested question).
 
 ## PR 4481 review fixes
 - Core function now carries GO:0010698 as molecular_function alongside contributes_to GO:0043994.

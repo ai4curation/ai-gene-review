@@ -25,5 +25,5 @@ cached publications and the UniProt record.
 ## Localization conclusion (surface benchmark)
 Extracellular: mature ZP3 is the cleaved ectodomain incorporated into the **zona pellucida (egg coat)**, outside
 the oocyte plasma membrane. The precursor is a single-pass type I membrane protein cleaved before the TM
-[UniProt "Proteolytically cleaved before the transmembrane segment to yield"], so plasma-membrane rows are kept
+[source: file:human/ZP3/ZP3-uniprot.txt "Proteolytically cleaved before the transmembrane segment to yield"] (UniProt), so plasma-membrane rows are kept
 as a precursor/trafficking location only, not as the functional site.

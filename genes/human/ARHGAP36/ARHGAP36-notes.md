@@ -184,12 +184,7 @@ The consistent finding across six primary papers is that ARHGAP36 is a **pseudos
 inhibitor of the PKA catalytic subunit**, and that this is how it activates Gli.
 
 - "Bimodal antagonism of PKA signalling by ARHGAP36" (PMID:27713425) (Eccles et al. 2016 Nat Commun) [source: PMID:27713425 "These experiments demonstrate the direct interaction between ARHGAP36 and PKAC, mediated by a pseudosubstrate motif on ARHGAP36."] The inhibition is measured on
-  purified components: ["First, we performed an in vitro kinase assay with recombinant
-  PKAC. Addition of 36i peptide strongly reduced the fraction of phosphorylated PKA
-  substrate (Fig. 3a). A similar extent of kinase inhibition was achieved with equal
-  concentrations of PKI (5–24) peptide."] and concluded ["The above experiments
-  collectively demonstrate that ARHGAP36 is a pseudosubstrate inhibitor of PKAC with
-  potency comparable to PKI."] The motif maps to the N-terminal arginine-rich region
+  purified components: [source: PMID:27713425 "First, we performed an in vitro kinase assay with recombinant PKAC. Addition of 36i peptide strongly reduced the fraction of phosphorylated PKA substrate (Fig. 3a). A similar extent of kinase inhibition was achieved with equal concentrations of PKI (5–24) peptide."] and concluded [source: PMID:27713425 "The above experiments collectively demonstrate that ARHGAP36 is a pseudosubstrate inhibitor of PKAC with potency comparable to PKI."] The motif maps to the N-terminal arginine-rich region
   (R153/R154), **not** to the GAP domain.
 - [PMID:25024229] identified Arhgap36 in a genome-scale cDNA screen as a positive
   regulator of the Hh pathway acting Smo-independently, inhibiting Gli repressor formation
@@ -207,8 +202,7 @@ The papers do not all point the same way at the level of individual steps. Rack 
 Eccles 2016 use overexpression and see increased Gli output. PMID:30598432 looks at the
 endogenous centrosomal pool and finds that ARHGAP36 sitting at the mother centriole keeps
 centrosomal PKAc low, which *prevents* Inversin phosphorylation and *restrains* Smoothened
-ciliary translocation — ["we knocked down ArhGAP36 in WT cells and found that ArhGAP36
-knockdown significantly increased the protein level of PKAc and pInvs"]. PKA has opposing
+ciliary translocation — [source: PMID:30598432 "we knocked down ArhGAP36 in WT cells and found that ArhGAP36 knockdown significantly increased the protein level of PKAc and pInvs"]. PKA has opposing
 roles in the pathway (Gli repressor formation vs Inversin/Smo trafficking), so ARHGAP36
 inhibiting PKA is negative on one arm and positive on the other. Every paper measuring
 pathway **output** (Gli1 levels, Gli reporters, ventral cell fates) reports an increase.

@@ -4,7 +4,7 @@
 - Human gene, HGNC:28093, gene symbol BBIP1. Synonyms: BBIP10, BBS18, NCRNA00081.
 - 92 aa, ~10.5 kDa; smallest of the eight BBSome core subunits. Was historically misannotated
   as a non-coding RNA ("non-protein coding RNA 81") before being recognized as a protein
-  [UniProt A8MTZ0 CAUTION: "Was previously thought to be non-coding and described as 'non-protein coding RNA 81'"].
+  [source: file:human/BBIP1/BBIP1-uniprot.txt "Was previously thought to be non-coding and described as 'non-protein coding RNA 81'"] (UniProt A8MTZ0 CAUTION).
 - Member of the BBIP10 family (Pfam PF14777, InterPro IPR028233). Present exclusively in ciliated organisms.
 - N-terminal region 1–22 is disordered/polar; 4 splice isoforms annotated.
 

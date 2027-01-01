@@ -18,7 +18,7 @@ secreted protein.
   [source: PMID:568483 "Uteroglobin, a steroid-binding protein of the uterine secretion of the rabbit which is induced by progesterone"].
   [source: PMID:281700 "near the progesterone binding site of blastokinin"]. → NEW GO:1990239 steroid hormone binding.
 - Phospholipase A2 inhibitor:
-  [file CC:FUNCTION "It is also a potent inhibitor of phospholipase A2"]. → NEW GO:0019834.
+  [source: file:RABIT/SCGB1A1/SCGB1A1-uniprot.txt "It is also a potent inhibitor of phospholipase A2"] (CC:FUNCTION). → NEW GO:0019834.
 - Secreted; synthesized in uterus and lung; induced by progesterone (UniProt TISSUE SPECIFICITY / INDUCTION).
 
 ## GOA review decisions

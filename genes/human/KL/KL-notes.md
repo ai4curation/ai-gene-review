@@ -14,13 +14,11 @@
   [source: PMID:15135068 "Surprisingly the secreted Klotho was 130 kDa, in contrast to the 70 kDa predicted form"].
 
 ### Core function: FGF23 co-receptor
-- [source: PMID:17086194 "Klotho binds to FGF23"] [source: PMID:17086194 "the concerted action of Klotho and FGFR1(IIIc) reconstitutes the FGF23 receptor"]; Klotho itself cannot signal ["Klotho alone seemed to be incapable of intracellular
-  signalling"]. Abstract only.
+- [source: PMID:17086194 "Klotho binds to FGF23"] [source: PMID:17086194 "the concerted action of Klotho and FGFR1(IIIc) reconstitutes the FGF23 receptor"]; Klotho itself cannot signal [source: PMID:17086194 "Klotho alone seemed to be incapable of intracellular signalling"]. Abstract only.
 - [source: PMID:16436388 "Klotho binds to multiple FGFRs and functions as a cofactor necessary for FGF signaling activation by FGF23"] [source: PMID:16436388 "FGF23 was pulled down with FGFR1c, -3c, and -4 only in the presence of Klotho"].
 - Crystal structure of human FGF23-FGFR1c-alphaKlotho ectodomain ternary complex
   [source: PMID:29342138 "The structure reveals that αKlotho serves as a non-enzymatic scaffold that simultaneously tethers FGFR1c and FGF23 to implement FGF23-FGFR1c proximity and hence stability."]. Soluble ectodomain is
-  also a co-receptor ["demonstrating that αKlothoecto can serve as a bona fide co-receptor to support FGF23
-  signaling in renal proximal tubules"].
+  also a co-receptor [source: PMID:29342138 "demonstrating that αKlothoecto can serve as a bona fide co-receptor to support FGF23 signaling in renal proximal tubules"].
 - FGF19 also binds alphaKlotho in vitro [source: PMID:18829467 "We previously showed that FGF19 can bind to both alpha and betaKlotho"]; FGF23 specificity lies in the FGF C-terminal tail.
 - Human genetics: homozygous H193R causes hyperphosphatemic tumoral calcinosis [source: PMID:17710231 "loss-of-function mutations in human KL impair FGF23 bioactivity, underscoring the essential role of KL in FGF23-mediated phosphate and vitamin D homeostasis in humans"].
 
@@ -28,8 +26,7 @@
 - Tohyama 2004 (mouse KLFc fusion) reported weak beta-glucuronidase activity with 4-MU glucuronide and
   steroid glucuronides [source: PMID:14701853 "An enzymatic activity of Klotho was observed only with 4-methylumbelliferyl beta-D-glucuronide"]. Abstract-only in cache.
 - Chen 2018 (human ectodomain, full text) could not reproduce: [source: PMID:29342138 "Indeed, αKlothoecto failed to hydrolyze substrates for both sialidase and β-glucuronidase in vitro"]; both KL domains lack a
-  catalytic Glu ["Moreover, both KL domains lack one of the key catalytic glutamates deep within the
-  putative catalytic pocket."]; loop conformations "incompatible with an intrinsic glycosidase activity".
+  catalytic Glu [source: PMID:29342138 "Moreover, both KL domains lack one of the key catalytic glutamates deep within the putative catalytic pocket."]; loop conformations "incompatible with an intrinsic glycosidase activity".
 - Deep research (falcon) cites a 2020 structure-function study in which restoring the catalytic glutamates
   increased glucuronidase activity while reducing co-receptor activity; not independently verified here
   (no PMID cached), so not used as evidence.

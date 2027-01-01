@@ -20,9 +20,7 @@ Papers read: PMID:8798570, 9430661, 9499402, 10205170, 11532925, 11713248, 12093
 - EphB1 is a receptor for transmembrane ephrin-B ligands. Ephrin-B1/Fc stimulation drives its
   ubiquitination and lysosomal degradation [source: PMID:18034775 "stimulation of EphB1 with ephrinB1/Fc led to a marked downregulation of EphB1 protein"]; ephrin-B1 oligomers switch
   its signalling [source: PMID:9499402 "Receptor tyrosine phosphorylation was stimulated by both dimeric and clustered multimeric ephrin-B1"].
-- In vivo the preferred ligand at the optic chiasm is ephrin-B2 [source: PMID:22103419 "EphB1 is the preferred receptor of ephrin-B2 and, to a lesser degree, ephrin-B1 in mediating axon guidance at the optic chiasm"]; EphB1 forward signalling, not reverse signalling, is needed ["reverse
-  signaling through the extracellular domain of EphB1 is not required for proper axon pathfinding
-  of retinal axons at the optic chiasm"].
+- In vivo the preferred ligand at the optic chiasm is ephrin-B2 [source: PMID:22103419 "EphB1 is the preferred receptor of ephrin-B2 and, to a lesser degree, ephrin-B1 in mediating axon guidance at the optic chiasm"]; EphB1 forward signalling, not reverse signalling, is needed [source: PMID:22103419 "reverse signaling through the extracellular domain of EphB1 is not required for proper axon pathfinding of retinal axons at the optic chiasm"].
 - Optic chiasm: [source: PMID:12971893 "EphB1 null mice exhibit a dramatically reduced ipsilateral projection"].
 
 ## Signalling partners (all IPI rows)

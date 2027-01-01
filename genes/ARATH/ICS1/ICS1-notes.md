@@ -74,22 +74,19 @@ verifiable GO IDs, so no NEW annotations or proposed_new_terms were added, and n
 UNDECIDED actions required resolution (none were present).
 
 - Quantitative dominance of the ICS1/SA-biosynthesis role:
-  [file "ICS1 contributes ~90% of pathogen-induced SA accumulation"] (with
+  [source: file:ARATH/ICS1/ICS1-deep-research-falcon.md "ICS1 contributes ~90% of pathogen-induced SA accumulation"] (with
   ics1/sid2/eds16 retaining only ~5-10% WT SA), reinforcing GO:0009697 as the
   core process. Added as supporting_text on the IEA SA-biosynthesis annotation
   and on the SA core_function.
 - Enzymatic substrate context: chorismate is
-  [file "a plastid-derived metabolite at the branch point of aromatic compound
-  biosynthesis"] and its product isochorismate
-  [file "is the committed precursor for SA in the Arabidopsis ICS route"].
+  [source: file:ARATH/ICS1/ICS1-deep-research-falcon.md "a plastid-derived metabolite at the branch point of aromatic compound biosynthesis"] and its product isochorismate
+  [source: file:ARATH/ICS1/ICS1-deep-research-falcon.md "is the committed precursor for SA in the Arabidopsis ICS route"].
   Added to GO:0008909 (IEA) and the SA core_function respectively.
 - Chloroplast/plastid localization corroborated:
-  [file "the ICS step is the only SA-biosynthetic step occurring in chloroplasts"].
+  [source: file:ARATH/ICS1/ICS1-deep-research-falcon.md "the ICS step is the only SA-biosynthetic step occurring in chloroplasts"].
   Added to the IEA chloroplast and IEA plastid localization annotations.
 - SAR mechanism: de novo ICS1 induction in distal tissue, not just SA transport,
-  [file "linking local-to-systemic signaling to renewed SA synthesis in distal
-  tissue rather than relying solely on long-distance transport of SA from the
-  infection site"]. Added to both systemic acquired resistance (GO:0009627)
+  [source: file:ARATH/ICS1/ICS1-deep-research-falcon.md "linking local-to-systemic signaling to renewed SA synthesis in distal tissue rather than relying solely on long-distance transport of SA from the infection site"]. Added to both systemic acquired resistance (GO:0009627)
   annotations.
 - Additional context not used as annotation evidence (no verifiable GO IDs from
   GOA/UniProt): plastid-to-cytosol pathway architecture (ICS1 -> EDS5 ->

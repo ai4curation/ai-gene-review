@@ -11,8 +11,7 @@ Evidence summary:
 - The beta1, beta2, and beta5 subunits carry the core proteolytic active sites
   [source: PMID:23495936 "The β1, β2, and β5 subunits contain the proteolytic active sites"].
 - PSMB5's UniProt feature table identifies residues 1-59 as a removed propeptide and
-  Thr60 as the nucleophilic active site [genes/human/PSMB5/PSMB5-uniprot.txt
-  "ACT_SITE        60"].
+  Thr60 as the nucleophilic active site [source: file:human/PSMB5/PSMB5-uniprot.txt "ACT_SITE 60"].
 - Human 20S proteasome activity assays support multicatalytic protease activity
   [source: PMID:27176742 "The proteasome is a multicatalytic protease responsible for the degradation of misfolded proteins"].
 - Structural and inhibitor studies support beta5 chymotrypsin-like activity and

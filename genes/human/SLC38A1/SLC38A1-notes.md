@@ -18,8 +18,7 @@ Key defining features (all consistent with "System A"):
   Q9JM15) for Gln, Ala, Asn, His, Ser, Cys, Met, Gly, Thr, Pro each cotransported
   with Na+.
 - **MeAIB-sensitive** (the System A diagnostic): KM = 890 uM for MeAIB.
-  [UniProt BIOPHYSICOCHEMICAL PROPERTIES; ACTIVITY REGULATION "Inhibited by
-  alpha-(methylamino)isobutyric acid (MeAIB)"]
+  [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Inhibited by alpha-(methylamino)isobutyric acid (MeAIB)"] (UniProt BIOPHYSICOCHEMICAL PROPERTIES; ACTIVITY REGULATION)
 - UniProt FUNCTION: "Symporter that cotransports short-chain neutral amino acids and
   sodium ions from the extracellular to the intracellular side of the cell membrane
   ... The transport is elctrogenic, pH dependent and driven by the Na(+)
@@ -32,12 +31,9 @@ sensitivity settles it as System A.
 
 ## Localization
 
-- **Plasma membrane** (cell membrane), multi-pass. [UniProt SUBCELLULAR LOCATION
-  "Cell membrane {ECO:0000269|PubMed:15054072}"]
+- **Plasma membrane** (cell membrane), multi-pass. [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Cell membrane {ECO:0000269|PubMed:15054072}"] (UniProt SUBCELLULAR LOCATION)
 - In neurons restricted to the **somatodendritic compartment** (perikarya +
-  dendrites), NOT axonal. [UniProt Note "Restricted to the somatodendritic compartment
-  of neurons"; PMID:15054072 "neuronal SNAT1 ir was almost exclusively observed in
-  perikarya and dendritic profiles"]. => axon (GO:0030424, IEA) is over-annotated.
+  dendrites), NOT axonal. [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Restricted to the somatodendritic compartment of neurons"] (UniProt Note) [source: PMID:15054072 "neuronal SNAT1 ir was almost exclusively observed in perikarya and dendritic profiles"]. => axon (GO:0030424, IEA) is over-annotated.
 - Expressed by pyramidal and GABAergic neurons, astrocytes; also placenta, heart,
   lung, muscle, spleen, stomach, testis. [PMID:15054072; PMID:10891391]
 - Detected at the blood-brain barrier endothelium: "ATA1 were found only in hCMEC/D3

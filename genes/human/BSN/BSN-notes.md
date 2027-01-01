@@ -28,59 +28,39 @@ are **not** asserted anywhere in the review.
 ## What rodent bassoon does (primary literature)
 
 - **Discovery / CAZ cytoskeleton.** [source: PMID:9679147 "Here we show that Bassoon, a novel protein of >400,000 Mr, is a new component of the presynaptic cytoskeleton."] and
-  ["At the ultrastructural level, Bassoon is detected in axon terminals of hippocampal
-  neurons where it is highly concentrated in the vicinity of the active zone."] Immunogold
-  of synaptosomes put it ["associated with material interspersed between clear synaptic
-  vesicles, and biochemical studies suggest a tight association with cytoskeletal
-  structures"] — i.e. cytomatrix, not vesicle membrane.
-- **Both synapse classes (rat brain).** [source: PMID:10340516 "Immunoelectron microscopy showed that Bassoon immunoreactivity is found in both asymmetric type 1 and symmetric type 2 synapses."] and, decisively for the postsynaptic-density question, ["Within synaptic
-  terminals, Bassoon appears highly concentrated at sites opposite to postsynaptic
-  densities."]
-- **Retina (rat, rabbit).** [source: PMID:10564375 "bassoon was localized in the outer plexiform layer at ribbon synapses formed by rods and cones but was absent from basal synaptic contacts formed by cones"] and ["As in the brain, bassoon was found at conventional
-  inhibitory GABAergic synapses, made by amacrine cells, but it was absent from the
-  bipolar cell ribbon synapses."] Amacrine cells make presynaptic terminals on dendritic
+  [source: PMID:9679147 "At the ultrastructural level, Bassoon is detected in axon terminals of hippocampal neurons where it is highly concentrated in the vicinity of the active zone."] Immunogold
+  of synaptosomes put it [source: PMID:9679147 "associated with material interspersed between clear synaptic vesicles, and biochemical studies suggest a tight association with cytoskeletal structures"] — i.e. cytomatrix, not vesicle membrane.
+- **Both synapse classes (rat brain).** [source: PMID:10340516 "Immunoelectron microscopy showed that Bassoon immunoreactivity is found in both asymmetric type 1 and symmetric type 2 synapses."] and, decisively for the postsynaptic-density question, [source: PMID:10340516 "Within synaptic terminals, Bassoon appears highly concentrated at sites opposite to postsynaptic densities."]
+- **Retina (rat, rabbit).** [source: PMID:10564375 "bassoon was localized in the outer plexiform layer at ribbon synapses formed by rods and cones but was absent from basal synaptic contacts formed by cones"] and [source: PMID:10564375 "As in the brain, bassoon was found at conventional inhibitory GABAergic synapses, made by amacrine cells, but it was absent from the bipolar cell ribbon synapses."] Amacrine cells make presynaptic terminals on dendritic
   processes, which is the one honest route to a "dendrite" annotation (see below).
 - **Release-site organisation (mouse hair cells).** [source: PMID:21092861 "we studied structure and function of hair cell ribbon synapses following genetic disruption of the presynaptic scaffold protein Bassoon"]; Ca2+ channels fewer and mis-clustered, fast and
   sustained exocytosis reduced, replenishment slightly impaired.
-- **Vesicle reloading (mouse cerebellum).** [source: PMID:21092860 "our data show that the cytomatrix protein Bassoon speeds the reloading of vesicles to release sites at a central excitatory synapse"]. Note ["short-term synaptic depression is enhanced in
-  Bassoon knockout mice during sustained high-frequency trains but basal synaptic
-  transmission is unaffected"] — basal transmission is normal.
+- **Vesicle reloading (mouse cerebellum).** [source: PMID:21092860 "our data show that the cytomatrix protein Bassoon speeds the reloading of vesicles to release sites at a central excitatory synapse"]. Note [source: PMID:21092860 "short-term synaptic depression is enhanced in Bassoon knockout mice during sustained high-frequency trains but basal synaptic transmission is unaffected"] — basal transmission is normal.
 - **Vesicle clustering, not release (mouse).** [source: PMID:20332206 "we propose that piccolo and bassoon play a redundant role in synaptic vesicle clustering in nerve terminals without directly participating in neurotransmitter release"], from EM of double-deficient
   synapses.
-- **Active-zone precursor vesicles (rat).** [source: PMID:22875941 "Our studies show that Piccolo, Bassoon, and ELKS2/CAST exit the trans-Golgi network on a common vesicle that requires Piccolo and Bassoon for its proper assembly"], in ["dissociated hippocampal neurons of
-  Rattus norvegicus"].
-- **Cargo adapter for PTV transport (rat).** [source: PMID:19380881 "we report the direct interaction of Bassoon with dynein light chains (DLCs) DLC1 and DLC2"] and ["Bassoon
-  functions as a cargo adapter for retrograde transport"].
+- **Active-zone precursor vesicles (rat).** [source: PMID:22875941 "Our studies show that Piccolo, Bassoon, and ELKS2/CAST exit the trans-Golgi network on a common vesicle that requires Piccolo and Bassoon for its proper assembly"], in [source: PMID:22875941 "dissociated hippocampal neurons of Rattus norvegicus"].
+- **Cargo adapter for PTV transport (rat).** [source: PMID:19380881 "we report the direct interaction of Bassoon with dynein light chains (DLCs) DLC1 and DLC2"] and [source: PMID:19380881 "Bassoon functions as a cargo adapter for retrograde transport"].
 - **Domain dissection (rat constructs).** [source: PMID:12812759 "An N-terminal region harbors a distinct capacity for N-myristoylation-dependent targeting to synaptic vesicle clusters, but is not incorporated into the CAZ."] This separates the vesicle-cluster association
   from CAZ incorporation and is the reason the synaptic-vesicle row is kept non-core.
 - **E3 ligase restraint (rat).** [source: PMID:23403927 "This phenotype is mediated in part by the E3 ubiquitin ligase Siah1, an interacting partner of Bassoon and Piccolo whose activity is negatively regulated by their conserved zinc finger domains."] This also shows the
   zinc fingers are functional modules, not just signature matches.
 - **Presynaptic autophagy restraint (mouse).** [source: PMID:32364493 "Bassoon knockout neurons show an accumulation of autophagic vacuoles in presynaptic terminals and an autophagy-dependent decrease in SV numbers"]; rescue by re-expressing the N-terminal
-  zinc-finger fragment ["In Bsn KO neurons, the introduction of FU-Bsn609-eGFP reduces the
-  number of RFP-LC3 puncta per axon unit length back to WT levels"] and by Parkin
-  knockdown. Strain: ["Strain, strain background Mus musculus both sexes)Bassoon knockout
-  mice"]. The Affinage file cites the 2020 *Autophagy* commentary (PMID:32718208) on this
+  zinc-finger fragment [source: PMID:32364493 "In Bsn KO neurons, the introduction of FU-Bsn609-eGFP reduces the number of RFP-LC3 puncta per axon unit length back to WT levels"] and by Parkin
+  knockdown. Strain: [not found word for word in our copies: Strain, strain background Mus musculus both sexes)Bassoon knockout mice]. The Affinage file cites the 2020 *Autophagy* commentary (PMID:32718208) on this
   study; the primary paper is PMID:32364493 and is what the review quotes.
-- **Synapse-to-nucleus signalling (rat).** [source: PMID:25652077 "we show that CtBP1 is targeted and/or anchored to presynapses by direct interaction with the active zone scaffolding proteins Bassoon and Piccolo"], which ["restrains the size of the CtBP1 pool available
-  for nuclear import"]. Bassoon stays presynaptic in this model; it is CtBP1 that moves.
-- **D-amino acid oxidase inhibition (rat).** [source: PMID:21700703 "DAO enzymatic activity was significantly inhibited as a result of its interaction with BSN"], co-localised ["in
-  cultured cerebellar granule cells and in synaptic junction membrane protein fractions
-  derived from rat cerebellum"]. This is the sole basis of the human `GO:0004857` and
+- **Synapse-to-nucleus signalling (rat).** [source: PMID:25652077 "we show that CtBP1 is targeted and/or anchored to presynapses by direct interaction with the active zone scaffolding proteins Bassoon and Piccolo"], which [source: PMID:25652077 "restrains the size of the CtBP1 pool available for nuclear import"]. Bassoon stays presynaptic in this model; it is CtBP1 that moves.
+- **D-amino acid oxidase inhibition (rat).** [source: PMID:21700703 "DAO enzymatic activity was significantly inhibited as a result of its interaction with BSN"], co-localised [source: PMID:21700703 "in cultured cerebellar granule cells and in synaptic junction membrane protein fractions derived from rat cerebellum"]. This is the sole basis of the human `GO:0004857` and
   `GO:0050804` ISS rows.
 
 ## Human evidence
 
 - **Sequence and locus only.** [PMID:10329005] cloned and mapped human *BSN* to 3p21 and
-  describes bassoon as ["a novel 420-kDa protein recently identified as a component of the
-  cytoskeleton at presynaptic neurotransmitter release sites"] — a statement about the
+  describes bassoon as [source: PMID:10329005 "a novel 420-kDa protein recently identified as a component of the cytoskeleton at presynaptic neurotransmitter release sites"] — a statement about the
   (rodent) protein carried over to the human gene paper. [PMID:9806829] cloned the same
   cDNA as *ZNF231* and reported brain- and neuron-restricted expression.
 - **Human genetics.** Heterozygous protein-truncating / predicted loss-of-function
-  variants cause adult-onset, non-syndromic obesity [source: PMID:37865656 "rare heterozygous predicted loss of function (pLoF) variants in BSN are associated with higher BMI"] (PMID:38575728). The *Nature Genetics* study also ["explored the plasma proteomic
-  signatures of BSN PTV carriers as well as the functional consequences of BSN deletion in
-  human induced pluripotent stem cell-derived hypothalamic neurons"] and concludes that
-  ["findings implicate degenerative processes in synaptic function in the etiology of
-  adult-onset obesity"]. The abstract does not say what the iPSC-neuron experiment
+  variants cause adult-onset, non-syndromic obesity [source: PMID:37865656 "rare heterozygous predicted loss of function (pLoF) variants in BSN are associated with higher BMI"] (PMID:38575728). The *Nature Genetics* study also [source: PMID:38575728 "explored the plasma proteomic signatures of BSN PTV carriers as well as the functional consequences of BSN deletion in human induced pluripotent stem cell-derived hypothalamic neurons"] and concludes that
+  [source: PMID:38575728 "findings implicate degenerative processes in synaptic function in the etiology of adult-onset obesity"]. The abstract does not say what the iPSC-neuron experiment
   measured and the full text is not cached, so a `full_text_request` is attached to that
   quote: this is the one place where a human cell-based synaptic phenotype could ground an
   experimental annotation.
@@ -94,23 +74,20 @@ are **not** asserted anywhere in the review.
 ## Row-by-row problems found
 
 1. **`GO:0005634` nucleus (TAS, PMID:9806829)** — the cited paper only *predicted*
-   ["two nuclear targeting signals (aa 1011-1028 and aa 1071-1091)"] and concluded
-   ["These features suggest that the new gene encodes a nuclear protein or transcription
-   regulator."] That is a hedged prediction promoted to an assertion, and the next
+   [source: PMID:9806829 "two nuclear targeting signals (aa 1011-1028 and aa 1071-1091)"] and concluded
+   [source: PMID:9806829 "These features suggest that the new gene encodes a nuclear protein or transcription regulator."] That is a hedged prediction promoted to an assertion, and the next
    twenty-five years of work put bassoon in the presynaptic cytomatrix. REMOVE, with a
    `SPECULATION_AS_ASSERTION` defect against PINC. The genuine nuclear connection runs the
    other way: bassoon sequesters CtBP1 *away* from the nucleus [PMID:25652077].
 2. **`GO:0009986` cell surface (IEA, Ensembl from mouse)** — traces to CACAO's row from
    [PMID:21940441], an IL1RAPL1 synaptogenesis study in which bassoon is only the marker:
-   ["knockdown of endogenous IL1RAPL1 in cultured cortical neurons suppressed the
-   accumulation of punctate staining signals for active zone protein Bassoon and decreased
-   the number of dendritic protrusions"]. Bassoon has no signal peptide, no transmembrane
+   [source: PMID:21940441 "knockdown of endogenous IL1RAPL1 in cultured cortical neurons suppressed the accumulation of punctate staining signals for active zone protein Bassoon and decreased the number of dendritic protrusions"]. Bassoon has no signal peptide, no transmembrane
    segment and no extracellular region; a cell-surface location is biologically wrong for
    it. REMOVE.
 3. **`GO:0014069` postsynaptic density (IEA, Ensembl from mouse)** — traces to
    [PMID:17114649], a synaptosomal phosphoproteomics survey. A synaptosome fraction cannot
    separate the presynaptic cytomatrix from the PSD, and immuno-EM puts bassoon
-   ["highly concentrated at sites opposite to postsynaptic densities"] [PMID:10340516].
+   [source: PMID:10340516 "highly concentrated at sites opposite to postsynaptic densities"] [PMID:10340516].
    MARK_AS_OVER_ANNOTATED with an `OTHER`-cause defect naming the fractionation mechanism.
 4. **`GO:0030425` dendrite (IEA + ISS)** — both trace to the same marker-based mouse paper
    ([PMID:21940441]; the mouse dendrite row is BHF-UCL's, the cell-surface row CACAO's).
@@ -118,16 +95,16 @@ are **not** asserted anywhere in the review.
    processes [PMID:10564375]), but the rows' own evidence scores bassoon puncta at
    presynaptic contacts *onto* dendrites. MARK_AS_OVER_ANNOTATED on both, kept consistent.
 5. **`GO:0030672` synaptic vesicle membrane (IEA, UniProt SubCell SL-0260)** — rests on
-   UniProt's ["Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane"] with
-   ["Peripheral membrane protein"], itself `By similarity` from rat, and on an
+   UniProt's [source: file:human/BSN/BSN-uniprot.txt "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane"] with
+   [source: file:human/BSN/BSN-uniprot.txt "Peripheral membrane protein"], itself `By similarity` from rat, and on an
    N-myristoylation that UniProt records as ECO:0000250 and explicitly as
-   ["not sufficient for presynaptic localization"]. No assay resolves bassoon to the
+   [source: file:human/BSN/BSN-uniprot.txt "not sufficient for presynaptic localization"]. No assay resolves bassoon to the
    vesicle membrane leaflet; the supported claim is the vesicle-cluster association
    already carried by `GO:0008021`. MARK_AS_OVER_ANNOTATED (child too specific; parent
    kept).
 6. **`GO:0098685` / `GO:0098982` / `GO:0098882` / `GO:0098978` mouse IDA+IMP rows citing
    PMID:26793095** — that reference is a **review** (`publication_type: REVIEW`;
-   ["Here, we survey our present knowledge..."]), so experimental codes do not fit it; the
+   [source: PMID:26793095 "Here, we survey our present knowledge..."]), so experimental codes do not fit it; the
    primary data are in the papers it surveys. Raised once, as a `WRONG_EVIDENCE_CODE`
    query (CHECK) against **SynGO** on the Schaffer-collateral row — SynGO, not MGI, assigned
    all 48 mouse Bsn annotations citing that reference (QuickGO). The claims themselves are

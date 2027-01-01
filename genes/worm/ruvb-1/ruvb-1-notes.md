@@ -5,8 +5,7 @@
 - No deep-research provider was available; see ruvb-1-deep-research-manual.md.
 - PMID:15340492 (Kniazeva 2004) was read in full. It is an mmBCFA paper whose
   RNAi/GC screen found that C27H6.2(RNAi) raises monounsaturated fatty acids
-  ["C27H6.2(RNAi) does not cause significant changes in mmBCFA but results in an
-  elevation of straight-chain monounsaturated FA and C18:1 n7"]. It has no GOA
+  [source: PMID:15340492 "C27H6.2(RNAi) does not cause significant changes in mmBCFA but results in an elevation of straight-chain monounsaturated FA and C18:1 n7"]. It has no GOA
   row for this gene and does not justify a NEW process term (phenotype only).
 - Key decisions:
   - Core activity: ATP hydrolysis (human RuvBL1 has marginal activity alone,

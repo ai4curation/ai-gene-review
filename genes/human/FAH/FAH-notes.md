@@ -8,8 +8,8 @@ catabolic pathway: hydrolysis of 4-fumarylacetoacetate to fumarate + acetoacetat
 - EC 3.7.1.2, fumarylacetoacetase activity (GO:0004334).
 - Reaction (UniProt/Rhea RHEA:10244): "4-fumarylacetoacetate + H2O = acetoacetate + fumarate + H(+)".
 - GO:0004334 definition (QuickGO, verified): "Catalysis of the reaction: 4-fumarylacetoacetate + H2O = acetoacetate + fumarate + H+."
-- Homodimer; each monomer binds one Ca2+ and one Mg2+ as catalytic cofactors [UniProt COFACTOR/SUBUNIT; Reactome R-HSA-71181 "The enzyme is a homodimer, with each monomer binding one Ca(2+) and one Mg(2+) ion as catalytic cofactors"].
-- Cytosolic; mainly expressed in liver and kidney [UniProt TISSUE SPECIFICITY: "Mainly expressed in liver and kidney. Lower levels are also detected in many other tissues."].
+- Homodimer; each monomer binds one Ca2+ and one Mg2+ as catalytic cofactors [source: Reactome:R-HSA-71181 "The enzyme is a homodimer, with each monomer binding one Ca(2+) and one Mg(2+) ion as catalytic cofactors"] (also UniProt COFACTOR and SUBUNIT).
+- Cytosolic; mainly expressed in liver and kidney [source: file:human/FAH/FAH-uniprot.txt "Mainly expressed in liver and kidney. Lower levels are also detected in many other tissues."] (UniProt TISSUE SPECIFICITY).
 
 ### Direct experimental support for catalysis (human enzyme)
 [source: PMID:1998338 "Transient expression of this FAH cDNA in transfected CV-1 mammalian cells resulted in the synthesis of an immunoreactive protein comigrating with purified human liver FAH on SDS-PAGE and having enzymatic activity as shown by the hydrolysis of the natural substrate fumarylacetoacetate."] — TAS annotation to GO:0004334 (PINC). This is the human FAH cloning/expression paper; abstract-only cache but establishes human FAH catalyzes the FAA hydrolysis reaction and that the in vivo dimer is a homodimer.

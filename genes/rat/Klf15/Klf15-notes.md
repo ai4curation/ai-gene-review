@@ -8,8 +8,7 @@
   collagen biosynthetic process; IMP negative regulation of TGF-beta production; IEP cellular response
   to endothelin). These are not under review here. The IEP row likely comes from PMID:18406357
   (Cullingford 2008), which I read in full: it reports only mRNA downregulation of Klf15 by ET-1 in
-  neonatal rat cardiomyocytes ["Consistent with our microarray data, Klf3, Klf11 and Klf15 were
-  downregulated in response to ET-1"]. The ARBA row GO:1990859 is likely learned from such rows.
+  neonatal rat cardiomyocytes [source: PMID:18406357 "Consistent with our microarray data, Klf3, Klf11 and Klf15 were downregulated in response to ET-1"]. The ARBA row GO:1990859 is likely learned from such rows.
 - Deep research APIs unavailable: manual survey in `Klf15-deep-research-manual.md`.
 - Key decisions:
   - Core MF: GO:0000981 / GO:0001228 with GO:0000978 binding. Generic DNA-binding/TF rows MODIFIED to

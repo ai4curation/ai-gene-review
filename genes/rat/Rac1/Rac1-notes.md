@@ -9,8 +9,7 @@
   [file:rat/Rac1/Rac1-bioinformatics/RESULTS.md]. All ISO/ISS rows are therefore sound as
   transfers; decisions turn on the biology of each term.
 - PMID:20472934 (Dovas et al. 2010): RhoGDIalpha pulldowns from rat embryo fibroblast lysate
-  retain Rac1 ["When Ser-34 was mutated to Asp, there was significantly reduced RhoGDIα binding
-  to RhoA (by around 75%) but not Rac1 or Cdc42."]. Used as support for Rho GDI binding.
+  retain Rac1 [source: PMID:20472934 "When Ser-34 was mutated to Asp, there was significantly reduced RhoGDIα binding to RhoA (by around 75%) but not Rac1 or Cdc42."]. Used as support for Rho GDI binding.
 
 ### Decisions
 

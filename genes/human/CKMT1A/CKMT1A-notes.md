@@ -32,8 +32,7 @@
 - "Exists as an octamer composed of four MTCK homodimers." [UniProt P12532 SUBUNIT; ECO:0000269|PubMed:10737943].
 - Crystal structure of human U-MtCK solved at 2.7 Å (PDB 1QK1) [PMID:10737943; UniProt PDB cross-refs].
 - Mitochondrial CK occurs in two oligomeric forms (dimers and octamers), unlike the exclusively dimeric cytosolic CKs;
-  only the octamer bridges the inner and outer mitochondrial membranes [ScienceDirect "Mitochondrial Creatine Kinase"
-  overview; Biochemistry 1997 bi961838v octamer membrane-binding/cross-linking].
+  only the octamer bridges the inner and outer mitochondrial membranes [source: PMID:10737943 "Mitochondrial Creatine Kinase"] (ScienceDirect) (overview; Biochemistry 1997 bi961838v octamer membrane-binding/cross-linking).
 - Recent cryo-EM structures of the human octamer (PDB 9B04/9B05/9B0T/9B0U/9B14/9B16, ~2.2–2.9 Å) define substrate
   binding, catalysis and covalent-inhibitor binding for the breast-cancer-target mitochondrial CK [bioRxiv
   2024.06.18.598884; UniProt PDB/EMDB cross-refs].

@@ -31,7 +31,7 @@ membrane and the Golgi apparatus:
 - Palmitoylated by the ZDHHC9-GOLGA7 complex; depalmitoylated by ABHD17A/B/C
   [source: PMID:26701913 "ABHD17 catalytic activity is required for N-Ras depalmitoylation and re-localization to internal cellular membranes"] (UniProt PTM).
 - Cys-181-to-Ser mutation abolishes plasma membrane localization
-  [UniProt MUTAGEN 181 "C->S: Loss of plasma membrane localization." (PMID:26701913)].
+  [source: file:human/NRAS/NRAS-uniprot.txt "C->S: Loss of plasma membrane localization."] (UniProt MUTAGEN 181) (PMID:26701913).
 - UniProt SUBCELLULAR LOCATION: Cell membrane (lipid-anchor, cytoplasmic side) and
   Golgi apparatus membrane; "Shuttles between the plasma membrane and the Golgi apparatus."
   Both supported experimentally by PMID:15705808 and PMID:26701913.
@@ -74,10 +74,9 @@ activator; this complex dephosphorylates the inhibitory S259 site on RAF.
 ## Proliferation / disease
 
 - Oncogenic activating mutations at codons 12, 13 and 61 lock NRAS in the GTP-bound state
-  and transform cells [UniProt MISCELLANEOUS "Mutations which change AA 12, 13 or 61 activate
-  the potential of Ras to transform cultured cells and are implicated in a variety of human tumors"].
+  and transform cells [source: file:human/NRAS/NRAS-uniprot.txt "Mutations which change AA 12, 13 or 61 activate the potential of Ras to transform cultured cells and are implicated in a variety of human tumors"] (UniProt MISCELLANEOUS).
   Q61R impairs GTP hydrolysis, trapping NRAS active, and promotes melanomagenesis
-  [UniProt VARIANT 61 "impaired GTP hydrolysis activity, trapping NRAS in a constitutive GTP-bound active conformation; promotes melanomagenesis"].
+  [source: file:human/NRAS/NRAS-uniprot.txt "impaired GTP hydrolysis activity, trapping NRAS in a constitutive GTP-bound active conformation; promotes melanomagenesis"] (UniProt VARIANT 61).
 - Disease associations: juvenile myelomonocytic leukemia (JMML), Noonan syndrome 6,
   RAS-associated autoimmune leukoproliferative disorder (RALD), congenital melanocytic
   nevus syndrome (CMNS), neurocutaneous melanosis, keratinocytic nevus, non-medullary

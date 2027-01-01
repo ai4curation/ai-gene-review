@@ -18,8 +18,8 @@
 ## Function (human ortholog)
 
 - [source: file:EQUAS/EPS8L2/EPS8L2-bioinformatics/human-EPS8L2-Q9H6S3-uniprot.txt "Stimulates guanine exchange activity of SOS1. May play a role in membrane ruffling and remodeling of the actin cytoskeleton."]
-- Complex/actin: [same file "Part of a complex that contains SOS1, ABI1 and EPS8L2. Associates with F-actin."]
-- Hearing: [same file "In the cochlea, is required for stereocilia maintenance in adult hair cells"]; localization [same file "Localizes at the tips of the stereocilia of the inner and outer hair cells."] (by similarity to mouse). Human disease DFNB106 (deafness).
+- Complex/actin: [source: file:EQUAS/EPS8L2/EPS8L2-bioinformatics/human-EPS8L2-Q9H6S3-uniprot.txt "Part of a complex that contains SOS1, ABI1 and EPS8L2. Associates with F-actin."]
+- Hearing: [source: file:EQUAS/EPS8L2/EPS8L2-bioinformatics/human-EPS8L2-Q9H6S3-uniprot.txt "In the cochlea, is required for stereocilia maintenance in adult hair cells"]; localization [source: file:EQUAS/EPS8L2/EPS8L2-bioinformatics/human-EPS8L2-Q9H6S3-uniprot.txt "Localizes at the tips of the stereocilia of the inner and outer hair cells."] (by similarity to mouse). Human disease DFNB106 (deafness).
 
 ## Review decisions (summary)
 

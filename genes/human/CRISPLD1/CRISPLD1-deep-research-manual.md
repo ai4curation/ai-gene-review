@@ -16,8 +16,7 @@ activity and extracellular target are unknown. A focused human iPSC-cardiomyocyt
 provides the clearest functional evidence: CRISPR/Cas9 loss of function increased the
 amplitude of calcium transients and altered their rise and decay kinetics, leading the
 authors to conclude that CRISPLD1 normally inhibits cardiomyocyte calcium cycling
-[PMID:32146539, "This loss-of-function and rescue experiments support the converse
-argument, that CRISPLD1 plays an inhibitory role in CM Ca2+ cycling."]. CRISPLD1 is
+[source: PMID:32146539 "This loss-of-function and rescue experiments support the converse argument, that CRISPLD1 plays an inhibitory role in CM Ca2+ cycling."]. CRISPLD1 is
 also upregulated during the transition from pressure-overload hypertrophy to heart
 failure, but the causal molecular mechanism remains unresolved.
 
@@ -29,8 +28,7 @@ methods can co-enrich soluble secreted proteins or contaminants.
 A human family study of nonsyndromic cleft lip/palate reported statistical interactions
 between CRISPLD1, CRISPLD2, and folate-pathway variants, but explicitly found no
 significant etiologic contribution from CRISPLD1 alone
-[PMID:21254358, "variation in CRISPLD1 alone does not play a significant etiologic
-role in NSCLP"]. It does not establish a direct CRISPLD1 perturbation phenotype, so
+[source: PMID:21254358 "variation in CRISPLD1 alone does not play a significant etiologic role in NSCLP"]. It does not establish a direct CRISPLD1 perturbation phenotype, so
 face morphogenesis should not be treated as a core CRISPLD1 function.
 
 ## Annotation implications

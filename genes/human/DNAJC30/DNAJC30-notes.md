@@ -7,10 +7,10 @@
 ## Function (well-supported)
 - Mitochondrial inner-membrane protein; auxiliary component of the ATP synthase machinery; facilitates ATP synthesis.
   [source: PMID:30318146 "we identify DNAJC30 as an auxiliary component of ATP-synthase machinery"] [source: PMID:30318146 "the 7q11.23 protein DNAJC30, which interacts with mitochondrial ATP-synthase machinery."]
-  [UniProt FUNCTION "Associates with the ATP synthase complex and facilitates ATP synthesis (By similarity)."]
+  [source: file:human/DNAJC30/DNAJC30-uniprot.txt "Associates with the ATP synthase complex and facilitates ATP synthesis (By similarity)."] (UniProt FUNCTION)
 - Chaperone in complex I (NADH:ubiquinone oxidoreductase) "repair": facilitates the efficient exchange/turnover of complex I N-module subunits damaged by reactive oxygen species, integral to a complex I repair mechanism; contributes to complex I functional efficiency.
   [source: PMID:33465056 "DNAJC30 is a chaperone protein needed for the efficient exchange of complex I subunits exposed to reactive oxygen species and integral to a mitochondrial complex I repair mechanism"]
-  [UniProt FUNCTION "May be a chaperone protein involved in the turnover of the subunits of mitochondrial complex I N-module. It facilitates the degradation of N-module subunits damaged by oxidative stress, and contributes to complex I functional efficiency (PubMed:33465056)."]
+  [source: file:human/DNAJC30/DNAJC30-uniprot.txt "May be a chaperone protein involved in the turnover of the subunits of mitochondrial complex I N-module. It facilitates the degradation of N-module subunits damaged by oxidative stress, and contributes to complex I functional efficiency (PubMed:33465056)."] (UniProt FUNCTION)
 
 ## Interactions
 - Direct interaction with MT-ATP6 (P00846) and ATP5MC2 (Q06055); associates with ATP synthase complex (PMID:30318146).

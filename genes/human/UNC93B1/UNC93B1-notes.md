@@ -117,7 +117,7 @@ ACCEPT; consistent with the ER-to-endolysosome trafficking route.
 - Deciding evidence (mouse full text PMID:31546247, cached): Unc93b1 quantified in Lamp1+
   endosomes by SIM in Unc93b1-knockout RAW264.7 cells re-expressing tagged Unc93b1, and
   co-fractionating with TLR9 in CpG-ligand-enriched endosomal fractions, where TLR9 is released
-  ["As predicted, the association of Unc93b1 and TLR9 was weaker in endosomes than in the ER"].
+  [source: PMID:31546247 "As predicted, the association of Unc93b1 and TLR9 was weaker in endosomes than in the ER"].
 - ACCEPT because the release step (end of the carrier-chaperone activity) is shown in the
   endosome and the compartment is resolved as endosomal; the lysosome rows stay KEEP_AS_NON_CORE
   because LAMP1 does not resolve the lysosome. core_functions (protein carrier chaperone) now lists

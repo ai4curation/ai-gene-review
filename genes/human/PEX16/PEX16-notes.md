@@ -23,9 +23,7 @@ First journal entry for this gene. The review already had all actions assigned a
 - **GO:0006625 protein targeting to peroxisome (IMP, PMID:9837814): ACCEPT → MODIFY** with
   `proposed_replacement_terms: GO:0045046`. GO:0006625 lumps what PEX16 does (PMP delivery)
   with what merely fails downstream of it (matrix import, whose machinery is
-  PEX5/PEX13/PEX14). GO:0045046's definition explicitly separates the two ["The targeting of
-  proteins into the peroxisomal membrane. The process is not well understood, but both
-  signals and mechanism differ from those involved in peroxisomal matrix protein import."],
+  PEX5/PEX13/PEX14). GO:0045046's definition explicitly separates the two [not found word for word in our copies: The targeting of proteins into the peroxisomal membrane. The process is not well understood, but both signals and mechanism differ from those involved in peroxisomal matrix protein import.],
   and it is already independently annotated as IMP from PMID:12223482.
 - **GO:0016558 protein import into peroxisome matrix (IMP, PMID:9922452):
   MARK_AS_OVER_ANNOTATED → KEEP_AS_NON_CORE.** The draft objected that matrix import is only
@@ -51,9 +49,7 @@ Cited `file:human/PEX16/PEX16-deep-research-falcon.md` on the GO:0060090 NEW ann
 in `core_functions`. The draft's core-function description already leaned on Lee et al.
 (2024) for the PEX16 loop 132–214 / PEX3 interface and the trimer model, but that paper is
 not in the GOA record and was not cited as a reference — the deep-research file is the
-in-repo source for it. ["The authors propose a **trimeric complex** in which PEX16 anchors
-PEX3 at the peroxisomal membrane, while PEX19 binds PEX3 on the opposite face and can
-deliver PMPs"]
+in-repo source for it. [source: file:human/PEX16/PEX16-deep-research-falcon.md "The authors propose a **trimeric complex** in which PEX16 anchors PEX3 at the peroxisomal membrane, while PEX19 binds PEX3 on the opposite face and can deliver PMPs"]
 
 ### Notable
 

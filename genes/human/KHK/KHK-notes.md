@@ -36,9 +36,7 @@ dietary fructose catabolism (fructolysis)**: fructose + ATP -> fructose-1-phosph
 - Ternary complex (KHK-A + fructose + AMP-PNP): fructose almost completely buried, all five
   hydroxyls H-bond to Asp15/Gly41/Asn42/Asn45/Asp258; AMP-PNP at opposite end of cleft; gamma-
   phosphate tightly bound to GAGD motif (255-258). [PMID:19237742 full text]
-- Cytosolic. [Reactome R-HSA-70333 "Cytosolic ketohexokinase (KHK, also known as fructokinase)
-  catalyzes the reaction of D-fructose (Fru) and ATP to form D-fructose 1-phosphate (Fru 1-P) and
-  ADP."]
+- Cytosolic. [source: Reactome:R-HSA-70333 "Cytosolic ketohexokinase (KHK, also known as fructokinase) catalyzes the reaction of D-fructose (Fru) and ATP to form D-fructose 1-phosphate (Fru 1-P) and ADP."]
 
 ## Disease
 

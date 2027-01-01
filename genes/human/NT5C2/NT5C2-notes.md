@@ -6,7 +6,7 @@ UniProt: P49902 (5NTC_HUMAN). HGNC:8022. 561 aa. Human (NCBITaxon:9606).
 
 NT5C2 is a **cytosolic purine 5'-nucleotidase** (cN-II; also "High Km 5'-nucleotidase",
 "cytosolic IMP/GMP-specific 5'-nucleotidase"). It is a member of the HAD (haloacid
-dehalogenase) superfamily [file:human/NT5C2/NT5C2-uniprot.txt; not found word for word: The tetrameric enzyme is structurally similar to enzymes of the haloacid dehalogenase (HAD) superfamily] [source: file:human/NT5C2/NT5C2-uniprot.txt "Belongs to the 5'(3')-deoxyribonucleotidase family"] (CDD cd07522 HAD_cN-II).
+dehalogenase) superfamily [source: PMID:17405878 "The tetrameric enzyme is structurally similar to enzymes of the haloacid dehalogenase (HAD) superfamily"] (cited before as file:human/NT5C2/NT5C2-uniprot.txt) [source: file:human/NT5C2/NT5C2-uniprot.txt "Belongs to the 5'(3')-deoxyribonucleotidase family"] (CDD cd07522 HAD_cN-II).
 
 Reaction: dephosphorylates **6-hydroxypurine nucleoside 5'-monophosphates**
 [source: file:human/NT5C2/NT5C2-uniprot.txt "Broad specificity cytosolic 5'-nucleotidase that catalyzes the dephosphorylation of 6-hydroxypurine nucleoside 5'-monophosphates"].

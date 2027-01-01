@@ -31,8 +31,7 @@
 
 - **ATPase, cooperative, YscL-regulated.** Purified HisYscN is an ATPase; activity is inhibited by HisYscL
   [source: PMID:16672607 "A biochemical analysis of YscN reveals it to be a highly cooperative ATPase whose activity is inhibited by the addition of YscL."]. The paper frames the system as
-  ["The bacterial energy source for secretion is ATP, which is consumed by an ATPase that couples ATP hydrolysis
-  to the unfolding of secreted proteins and the dissociation of their chaperones just prior to secretion"].
+  [source: PMID:16672607 "The bacterial energy source for secretion is ATP, which is consumed by an ATPase that couples ATP hydrolysis to the unfolding of secreted proteins and the dissociation of their chaperones just prior to secretion"].
   Inhibition is non-competitive/allosteric.
 - **Required for Yop secretion; Walker-A dependent.** A pYV mutant lacking box A is secretion-defective and
   complementable [source: PMID:8132449 "This mutant, impaired in Yop secretion, can be complemented in trans by a cloned yscN gene."]; the Walker-box point mutant is likewise non-functional

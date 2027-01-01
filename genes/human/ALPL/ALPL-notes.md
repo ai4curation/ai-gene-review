@@ -34,18 +34,14 @@ dominant inheritance, so it was added.
 
 Broad specificity, but the physiologically important substrates are few, and the mutant
 panel in PMID:12162492 shows the branches are genetically separable — some alleles keep
-PPiase and lose PLPase activity ["Three mutations ( E174G, E174K, and E281K) were found to
-retain normal or slightly subnormal catalytic efficiency toward pNPP and PPi but not
-against PLP."], which maps onto the skeletal versus seizure arms of the disease.
+PPiase and lose PLPase activity [source: PMID:12162492 "Three mutations ( E174G, E174K, and E281K) were found to retain normal or slightly subnormal catalytic efficiency toward pNPP and PPi but not against PLP."], which maps onto the skeletal versus seizure arms of the disease.
 
 - **PPi** — core. Removing the hydroxyapatite-propagation inhibitor is the reaction that
   explains hypophosphatasia. In matrix vesicles TNAP is the responsible enzyme
   [source: PMID:19874193 "We conclude that TNAP is the enzyme that hydrolyzes both ATP and PP(i) in the MV compartment."].
 - **PLP** — core. Gates cellular vitamin B6 uptake; basis of B6-responsive seizures.
 - **Phosphoethanolamine / phosphocholine** — promoted to core on the strength of the 2025
-  paper [source: PMID:41145834 "Recombinant TNAP hydrolyzes phosphocholine and phosphoethanolamine with similar efficiency than PPi."] plus its physiological readout ["In summary, TNAP is
-  the phosphatase enabling cellular choline uptake during fasting, participating in hepatic
-  lipid metabolism."]. PEA has been known as a TNAP substrate since 1990 and is a
+  paper [source: PMID:41145834 "Recombinant TNAP hydrolyzes phosphocholine and phosphoethanolamine with similar efficiency than PPi."] plus its physiological readout [source: PMID:41145834 "In summary, TNAP is the phosphatase enabling cellular choline uptake during fasting, participating in hepatic lipid metabolism."]. PEA has been known as a TNAP substrate since 1990 and is a
   diagnostic marker; what is new is the choline/VLDL link and the kinetic parity with PPi.
 - **ATP / ADP / AMP** — real but ancillary; shared with ENPP/CD39/CD73. Kept non-core.
 - **N-phosphocreatine** — mouse only (futile creatine cycle in thermogenic fat). Kept

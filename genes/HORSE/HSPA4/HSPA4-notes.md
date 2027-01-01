@@ -34,7 +34,7 @@ Conclusion: A0A9L0S5Z5 is an alternative-splice gene model of horse HSPA4, not t
 
 ### Literature
 
-- [source: PMID:16688212 "Here, we show that members of the Hsp70-related Hsp110 family cooperate with Hsp70 in protein folding in the eukaryotic cytosol."] and ["...suggesting that the nucleotide exchange activity of Sse1p requires a functional ATP binding domain."]
+- [source: PMID:16688212 "Here, we show that members of the Hsp70-related Hsp110 family cooperate with Hsp70 in protein folding in the eukaryotic cytosol."] and [source: PMID:16688212 "...suggesting that the nucleotide exchange activity of Sse1p requires a functional ATP binding domain."]
 - [source: PMID:22990239 "This Hsp110 effect relies on nucleotide exchange, not on ATPase activity, implying ATP-driven chaperoning is not required."]
 - [source: PMID:30521813 "Apg2 shows a biphasic behavior: at low concentration, it stimulates the ATPase cycle of Hsc70..."]
 - [source: PMID:36167183 "Apg2, one of the three cytosolic Hsp110 chaperones in humans, supports reactivation of unordered and ordered protein aggregates by Hsc70 (HspA8)."] The C-terminal extension's helical first part binds the Hsc70 NBD, and its disordered tail downregulates exchange.

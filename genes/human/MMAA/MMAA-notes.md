@@ -18,7 +18,7 @@ the 6 cached primary publications, GOA, and `~/repos/dismech/kb/disorders/Methyl
 - **GTPase / GTP binding.** Crystallized GDP-bound (PDB 2WWW, res 72-418); binds and
   hydrolyzes GTP; GTPase activity is stimulated ~by MMUT (GAP effect).
   [source: PMID:20876572 "We show that MMAA exhibits GTPase activity that is modulated by MUT and that the two proteins interact in vitro and in vivo"]
-  [UniProt CATALYTIC ACTIVITY: "GTP + H2O = GDP + phosphate + H(+); Rhea:RHEA:19669"; ACTIVITY REGULATION "GTPase activity is stimulated by MMUT"]
+  [source: file:human/MMAA/MMAA-uniprot.txt "GTP + H2O = GDP + phosphate + H(+)"] (UniProt CATALYTIC ACTIVITY; RHEA:19669) [source: file:human/MMAA/MMAA-uniprot.txt "GTPase activity is stimulated by MMUT"] (ACTIVITY REGULATION)
   KM(GTP) 42 uM (PMID:28497574), kcat 0.201 min-1. GTP-binding loops at 150-158, 292, 328-330.
 
 - **Gatekeeper / AdoCbl delivery to MMUT (GTP-dependent).** Gates the transfer of

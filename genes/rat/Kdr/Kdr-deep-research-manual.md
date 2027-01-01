@@ -9,29 +9,21 @@ orthologs, which are the donors for most ISO/ISS rows. Provenance is given inlin
 
 - Rat Kdr (RGD:2965, GeneID 25589) encodes vascular endothelial growth factor receptor 2,
   a 1343-aa single-pass type I receptor tyrosine kinase of the CSF-1/PDGF receptor
-  subfamily [UniProtKB:O08775 "Belongs to the protein kinase superfamily. Tyr protein
-  kinase family. CSF-1/PDGF receptor subfamily."].
+  subfamily [source: file:rat/Kdr/Kdr-uniprot.txt "Belongs to the protein kinase superfamily. Tyr protein kinase family. CSF-1/PDGF receptor subfamily."].
 - Seven extracellular Ig-like domains (D2-D3 bind ligand), a transmembrane helix, a split
   tyrosine kinase domain with a kinase insert, and a C-terminal tail carrying docking
-  phosphotyrosines [UniProtKB:O08775 "The second and third Ig-like C2-type
-  (immunoglobulin-like) domains are sufficient for VEGFC binding"].
+  phosphotyrosines [source: file:rat/Kdr/Kdr-uniprot.txt "The second and third Ig-like C2-type (immunoglobulin-like) domains are sufficient for VEGFC binding"].
 
 ## Molecular function
 
 - VEGF receptor activity: ligand (VEGFA, VEGFC, VEGFD) binding drives dimerization and
-  trans-autophosphorylation [UniProtKB:O08775 "Binding of VEGFA, VEGFC or VEGFD leads to
-  dimerization and activation by autophosphorylation on tyrosine residues"].
+  trans-autophosphorylation [source: file:rat/Kdr/Kdr-uniprot.txt "Binding of VEGFA, VEGFC or VEGFD leads to dimerization and activation by autophosphorylation on tyrosine residues"].
 - Rat-specific experiments: cloning of rat Flk-1 from retina; both the full-length and a
   short form lacking the C-terminal half of the kinase domain bind VEGF and signal Ca2+
-  [PMID:9442048 "VEGF induced a biphasic increase of cytoplasmic calcium with both forms
-  in HK 293 transfected cells, indicating that both forms of the VEGF receptor-2/Flk-1 are
-  functional"].
+  [source: PMID:9442048 "VEGF induced a biphasic increase of cytoplasmic calcium with both forms in HK 293 transfected cells, indicating that both forms of the VEGF receptor-2/Flk-1 are functional"].
 - Maturation and substrate: only the mature, fully glycosylated 230 kDa cell-surface form
   is tyrosine phosphorylated on VEGF stimulation, and PLC-gamma is the major substrate
-  [PMID:9160888 "Only this 230 kDa form was rapidly and transiently phosphorylated on
-  tyrosine residues in the presence of VEGF"; "As a major substrate of KDR/Flk-1,
-  PLC-gamma was found to be rapidly tyrosine-phosphorylated and associated with
-  KDR/Flk-1"]. (Assay cells in the abstract are endothelial and NIH3T3; species of the
+  [source: PMID:9160888 "Only this 230 kDa form was rapidly and transiently phosphorylated on tyrosine residues in the presence of VEGF"] [source: PMID:9160888 "As a major substrate of KDR/Flk-1, PLC-gamma was found to be rapidly tyrosine-phosphorylated and associated with KDR/Flk-1"]. (Assay cells in the abstract are endothelial and NIH3T3; species of the
   receptor not stated in the abstract.)
 
 ## Signalling outputs
@@ -50,7 +42,7 @@ orthologs, which are the donors for most ISO/ISS rows. Provenance is given inlin
 ## Vascular physiology (rat)
 
 - KDR is the predominant receptor for VEGF-induced vasodilation and hypotension in
-  conscious rats [PMID:12052848 "KDR is the predominant receptor mediating this effect"].
+  conscious rats [source: PMID:12052848 "KDR is the predominant receptor mediating this effect"].
 - KDR kinase inhibitors block laser-induced choroidal and oxygen-induced retinal
   neovascularization in rats [PMID:15951738]; anti-VEGFR2 antibody TTAC-0001 blocks
   sprouting of rat aortic rings [PMID:25942475].
@@ -65,9 +57,7 @@ orthologs, which are the donors for most ISO/ISS rows. Provenance is given inlin
   after optic nerve transection except for a decrease at 6 h [PMID:20187850].
 - PMID:15885787 is a human pterygium/conjunctiva study (patient tissue), not rat.
 - PMID:20097747 (hyaluronan butyric/retinoic ester, HBR, infarcted rat heart): HBR
-  raises kdr mRNA in rat cardiomyocytes and Stro-1 cells [PMID:20097747 "significantly
-  enhanced the gene expression of VEGF, kdr (encoding a major VEGF receptor), HGF, akt,
-  and pim-1"]. This is expression regulation of Kdr, not a function of the Kdr protein.
+  raises kdr mRNA in rat cardiomyocytes and Stro-1 cells [source: PMID:20097747 "significantly enhanced the gene expression of VEGF, kdr (encoding a major VEGF receptor), HGF, akt, and pim-1"]. This is expression regulation of Kdr, not a function of the Kdr protein.
 
 ## Ortholog donor provenance (QuickGO, 2026-10-28)
 

@@ -15,8 +15,7 @@ is thought to act as a membrane coat/cargo adaptor at cilia.
 ## KNOWN (with provenance)
 
 ### BBSome membership and architecture
-- BBS-4 is part of the BBSome: [UniProt SUBUNIT "Part of BBSome complex, that contains at
-  least bbs-1, bbs-2, bbs-4, bbs-5, osm-12, bbs-8/ttc-8 and bbs-9 (By similarity)"].
+- BBS-4 is part of the BBSome: [source: file:worm/bbs-4/bbs-4-uniprot.txt "Part of BBSome complex, that contains at least bbs-1, bbs-2, bbs-4, bbs-5, osm-12, bbs-8/ttc-8 and bbs-9 (By similarity)"] (UniProt SUBUNIT).
 - Assembly order places BBS4 peripherally, added last: [source: PMID:26150102 "during the assembly of the BBSome, BBS2, 7, and 9 form the core, then BBS1, 5, 8, and finally BBS4 are added in a stepwise manner"].
 - BBS-4 is a TPR protein; BBS5 is a PH-domain protein — the two share no domains yet are
   functionally redundant: [source: PMID:26150102 "BBS4 is a multiple tetratricopeptide repeats (TPR) containing protein, whereas BBS5 is a pleckstrin homology (PH) domain-containing protein ... two BBSome components that share no similar protein domains ... can function redundantly in the context of cilia"].
@@ -52,10 +51,9 @@ is thought to act as a membrane coat/cargo adaptor at cilia.
 
 ### Disease-relevant mutagenesis (worm mimics of human BBS4 alleles)
 - A388E (mimics human pathogenic BBS4 A364E): abolishes BBS-4–BBS-5 interaction and ciliary
-  targeting: [UniProt MUTAGEN 388 "A->E: Abolishes interaction with bbs-5. Unable to target
-  to cilia."], [source: PMID:26150102 "BBS-4A388E, but not BBS-4E107Q, lost ciliary targeting"].
+  targeting: [source: file:worm/bbs-4/bbs-4-uniprot.txt "A->E: Abolishes interaction with bbs-5. Unable to target to cilia."] (UniProt MUTAGEN 388), [source: PMID:26150102 "BBS-4A388E, but not BBS-4E107Q, lost ciliary targeting"].
 - E107Q (mimics weak human BBS4 E85Q, LCA-like): no obvious phenotype; still rescues:
-  [UniProt MUTAGEN 107 "E->Q: No obvious phenotype."], [source: PMID:26150102 "BBS-4E107Q, but not BBS-4A388E, can rescue the ciliogenesis defect in bbs-4; bbs-5 mutants"].
+  [source: file:worm/bbs-4/bbs-4-uniprot.txt "E->Q: No obvious phenotype."] (UniProt MUTAGEN 107), [source: PMID:26150102 "BBS-4E107Q, but not BBS-4A388E, can rescue the ciliogenesis defect in bbs-4; bbs-5 mutants"].
 - Conservation to mammals: human BBS4 and BBS5 also interact directly and redundantly
   downregulate ciliary polycystin-2 [source: PMID:26150102 "human BBS4 and BBS5 interact directly and function redundantly in downregulating ciliary polycystin-2"].
 

@@ -22,8 +22,8 @@
 - "cytoplasm" (IEA, mouse ortholog) and "cell-cell junction" (IEA, mouse ortholog) are not established GLUT2 locations — over-annotation of an integral PM protein.
 
 ## Physiology / disease
-- Expressed in liver, pancreatic β-cells, basolateral intestine and kidney. [UniProt TISSUE SPECIFICITY; HPA "Tissue enriched (liver)"]
-- Rodent β-cell glucose sensor (part of glucose-stimulated insulin secretion); in humans GLUT1/GLUT3 carry more of the β-cell glucose uptake, so the rodent-derived "positive regulation of insulin secretion" IEA is a downstream/indirect physiological role, not GLUT2's molecular core. GLUT2 transports the glucose; the insulin-secretion machinery (glucokinase, K_ATP, exocytosis) performs the regulation. [UniProt FUNCTION "may comprise part of the glucose-sensing mechanism of beta cells (PubMed:8027028)"]
+- Expressed in liver, pancreatic β-cells, basolateral intestine and kidney. [source: file:human/SLC2A2/SLC2A2-uniprot.txt "Tissue enriched (liver)"] (UniProt TISSUE SPECIFICITY; HPA)
+- Rodent β-cell glucose sensor (part of glucose-stimulated insulin secretion); in humans GLUT1/GLUT3 carry more of the β-cell glucose uptake, so the rodent-derived "positive regulation of insulin secretion" IEA is a downstream/indirect physiological role, not GLUT2's molecular core. GLUT2 transports the glucose; the insulin-secretion machinery (glucokinase, K_ATP, exocytosis) performs the regulation. [source: file:human/SLC2A2/SLC2A2-uniprot.txt "may comprise part of the glucose-sensing mechanism of beta cells (PubMed:8027028)"] (UniProt FUNCTION)
 - **Fanconi-Bickel syndrome** (FBS, MIM:227810): autosomal recessive; hepatorenal glycogen accumulation, proximal renal tubular dysfunction, impaired glucose/galactose utilization. FBS variants: p.L389P, p.V423E, p.P417L. [UniProt DISEASE; PMID:10987651; PMID:11044475]
 - NIDDM variant p.V197I abolishes transport activity in oocytes. [source: PMID:8027028 "the highly conservative valine 197-->isoleucine amino acid change abolished transport activity of the Glut2 transporter expressed in Xenopus oocytes"]
 

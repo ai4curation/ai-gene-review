@@ -19,19 +19,18 @@ TGFB1 (P01137) review.
 - Secreted; LAP is "Secreted, extracellular space, extracellular matrix", mature TGF-beta-3 is
   "Secreted". Stored latent in the ECM, tethered via LTBP1 and LRRC32/GARP; released by integrins
   binding the LAP cell-attachment site (261-263).
-- Mature dimer: disulfide-linked homodimer [UniProt "Transforming growth factor beta-3: Homodimer; disulfide-linked (PubMed:8819159)"];
+- Mature dimer: disulfide-linked homodimer [source: file:human/TGFB3/TGFB3-uniprot.txt "Transforming growth factor beta-3: Homodimer; disulfide-linked (PubMed:8819159)"] (UniProt);
   cystine-knot cytokine fold (PDB 1TGJ, 8VSB, etc.).
 - Localization conclusion: secreted cytokine, extracellular region/matrix core location; transient
   cell-surface pool at receptor engagement (plasma membrane) is non-core; platelet alpha-granule
   lumen and ECM are specific non-core storage pools.
 
 ## Function
-- [UniProt "Multifunctional protein that regulates embryogenesis and cell differentiation and is required
-  in various processes such as secondary palate development"].
+- [source: file:human/TGFB3/TGFB3-uniprot.txt "Multifunctional protein that regulates embryogenesis and cell differentiation and is required in various processes such as secondary palate development"] (UniProt).
 - Core molecular function is that of a secreted cytokine/growth factor: the active dimer binds the
   high-affinity type II receptor (TGFBR2) and recruits the type I receptor (TGFBR1/ALK5) to assemble
   the signaling heterotetramer and activate SMAD signaling
-  [UniProt "Once activated following release of LAP, TGF-beta-3 acts by binding to TGF-beta receptors (TGFBR1 and TGFBR2), which transduce signal"].
+  [source: file:human/TGFB3/TGFB3-uniprot.txt "Once activated following release of LAP, TGF-beta-3 acts by binding to TGF-beta receptors (TGFBR1 and TGFBR2), which transduce signal"] (UniProt).
 - Receptor-assembly structural work is largely done on TGF-beta3 itself: the TβR2 ectodomain-TGF-beta3
   crystal [source: PMID:11850637 "TGF-beta initiates receptor assembly by binding with high affinity to the type II receptor"]
   and the full type I + type II complex [source: PMID:18243111 "we report the crystal structure of TGF-beta3 in complex with the extracellular domains of both pairs of receptors"] [source: PMID:18243111 "TGF-beta complexes assemble cooperatively through recruitment of the low-affinity (type I) receptor by the ligand-bound high-affinity (type II) pair"].

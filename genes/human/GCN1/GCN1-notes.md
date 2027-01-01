@@ -5,10 +5,10 @@
 
 ## Core function — two intertwined ribosome-surveillance roles
 1. **Ribosome collision/stall sensor that activates the eIF2alpha kinase GCN2 (EIF2AK4) -> integrated stress response (ISR).**
-   - [GCN1-uniprot.txt "Ribosome collision sensor that plays a key role in the RNF14-RNF25 translation quality control pathway"]
-   - [GCN1-uniprot.txt "acts as a sentinel for colliding ribosomes"]
-   - [GCN1-uniprot.txt "positive activator of the integrated stress response (ISR) by mediating activation of EIF2AK4/GCN2 in response to amino acid starvation"]
-   - [GCN1-uniprot.txt "Interaction with EIF2AK4/GCN2 on translating ribosomes stimulates EIF2AK4/GCN2 kinase activity, leading to phosphorylation of eukaryotic translation initiation factor 2"]
+   - [source: file:human/GCN1/GCN1-uniprot.txt "Ribosome collision sensor that plays a key role in the RNF14-RNF25 translation quality control pathway"]
+   - [source: file:human/GCN1/GCN1-uniprot.txt "acts as a sentinel for colliding ribosomes"]
+   - [source: file:human/GCN1/GCN1-uniprot.txt "positive activator of the integrated stress response (ISR) by mediating activation of EIF2AK4/GCN2 in response to amino acid starvation"]
+   - [source: file:human/GCN1/GCN1-uniprot.txt "Interaction with EIF2AK4/GCN2 on translating ribosomes stimulates EIF2AK4/GCN2 kinase activity, leading to phosphorylation of eukaryotic translation initiation factor 2"]
    - Conserved from yeast: GCN1/GCN20 stimulate GCN2 on translating ribosomes. "Evidence that GCN1 and GCN20, translational regulators of GCN4, function on elongating ribosomes in activation of eIF2alpha kinase GCN2" (PMID:9234705) (title)
    - GCN1 binds the RWD domain of GCN2; IMPACT competes. [source: PMID:36638793 "GCN1 is a conserved ribosome-associated scaffolding protein that binds the RWD domain of the integrated stress response kinase, GCN2"]
 2. **Ribosome collision sensor in the RNF14/RNF25 elongation-factor quality-control pathway (RQC).**
@@ -18,7 +18,7 @@
    - [source: PMID:37651229 "activating a branch of the ribosome-associated quality control network, which involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
 
 ## Localization
-- Cytoplasm; associates with ribosomes / cytosolic ribosome (polysomes, 80S). [GCN1-uniprot.txt "Associates with ribosomes"; PMID:9234705]
+- Cytoplasm; associates with ribosomes / cytosolic ribosome (polysomes, 80S). [source: file:human/GCN1/GCN1-uniprot.txt "Associates with ribosomes"] (PMID:9234705)
 - Membrane (HDA PMID:19946888) and cadherin binding (HDA PMID:25468996) and RNA binding (HDA PMID:22681889) are high-throughput proteomic/mRNA-interactome screens -> non-specific / over-annotation.
 
 ## Annotation notes

@@ -52,20 +52,14 @@ Reviewed 2026-10-07 (claude-code).
   FoxD3, Snail1, with Oct60/Sox3/Vent. The project page's inclusion of Lin28 in the shared programme should
   be sourced to PMID:39060477 and PMID:36182685 instead (supplementary figures of 25931449 were not checked).
 - **Lamprey/Xenopus transcriptomes (PMID:39060477):** lin28 is in the list of pluripotency factors whose
-  relative expression is conserved, "particularly within lamprey animal pole cells" ["These included homologs
-  of id3, tfap2a, foxd3, pax3, zic1, lmo4, hif1a, dlx5, pbx1 (neural crest factors), myc, stat3, foxh1,
-  foxi2, soxB1 (sox2/3), sox11, fgfr4, klf2/4/17, ventx/nanog, brd4, wdr5, lin28, znf281, geminin, yy1, sall4
-  (pluripotency factors)"]. Expression only; blastula-weighted.
+  relative expression is conserved, "particularly within lamprey animal pole cells" [source: PMID:39060477 "These included homologs of id3, tfap2a, foxd3, pax3, zic1, lmo4, hif1a, dlx5, pbx1 (neural crest factors), myc, stat3, foxh1, foxi2, soxB1 (sox2/3), sox11, fgfr4, klf2/4/17, ventx/nanog, brd4, wdr5, lin28, znf281, geminin, yy1, sall4 (pluripotency factors)"]. Expression only; blastula-weighted.
 - **Chick (PMID:36182685):** "neural plate border cells have high expression of several canonical
   pluripotency genes like OCT4 (POU5F3 in chick), SOX2, LIN28A, and KLF5, which are lost at later
   developmental stages".
 - **Chick functional (PMID:30520734, Bhattacharya 2018, full text):** Wnt/Lef1 directly activate a Lin28a
   enhancer; Lin28a MO or CRISPR reduces FoxD3/Sox10; rescued by WT Lin28a and by a let-7 sponge but not by
   mCCHC Lin28a; Lin28b knockdown has no effect; sustained Lin28a keeps multipotency genes on and delays
-  differentiation. ["high levels of Lin28a during early development are necessary for neural crest
-  specification, while its subsequent downregulation is required for silencing of progenitor identity";
-  "the mCCHC Lin28a mutant protein could not restore FoxD3 or Sox10 expression"; "Lin28a, but not Lin28b, is
-  significantly enriched in neural crest cells"]. This is a genuine competence/multipotency role, through
+  differentiation. [source: PMID:30520734 "high levels of Lin28a during early development are necessary for neural crest specification, while its subsequent downregulation is required for silencing of progenitor identity"] [source: PMID:30520734 "the mCCHC Lin28a mutant protein could not restore FoxD3 or Sox10 expression"] [source: PMID:30520734 "Lin28a, but not Lin28b, is significantly enriched in neural crest cells"]. This is a genuine competence/multipotency role, through
   let-7 suppression of direct let-7 targets ("Direct let-7 targets (Pax7, FoxD3, Myc) have seed sequence
   complementarity").
 

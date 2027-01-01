@@ -10,7 +10,7 @@ UniProt P30040. ER-lumenal, non-catalytic PDI-family escort/chaperone. Homodimer
 - Part of a large ER chaperone multiprotein complex with BiP/HSPA5, GRP94/HSP90B1, PDI, ERdj3/DNAJB11, cyclophilin B/PPIB, ERp72/PDIA4, UGGT1, SDF2L1, etc., binding nascent/unfolded Ig heavy chains.
   - [source: PMID:12475965 "large endoplasmic reticulum (ER)-localized multiprotein complex ... associated with unassembled, incompletely folded immunoglobulin heavy chains"]
 - Homodimer (GO:0042803 homodimerization activity).
-- ER lumen localization [file "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen. Melanosome."]; also melanosome, cell surface (platelet), secreted.
+- ER lumen localization [source: file:human/ERP29/ERP29-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum lumen. Melanosome."]; also melanosome, cell surface (platelet), secreted.
 
 ## Other roles (ParkinsonsUK-UCL curated, PMID:22064321 breast cancer model)
 - Cancer cell growth arrest via p38 MAPK activation, p58IPK upregulation; modulates gene expression and protein secretion.

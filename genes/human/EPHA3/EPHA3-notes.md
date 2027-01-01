@@ -56,8 +56,7 @@ hand:
   stimulus, not a response EPHA3 mediates).
 - GO:0070507 regulation of microtubule cytoskeleton organization (PMID:11870224): abstract only
   describes actin/myosin; UNDECIDED.
-- Extracellular region rows reflect the secreted isoform 2 [UniProt "SUBCELLULAR LOCATION:
-  [Isoform 2]: Secreted"]; kept non-core.
+- Extracellular region rows reflect the secreted isoform 2 [source: file:human/EPHA3/EPHA3-uniprot.txt "SUBCELLULAR LOCATION: [Isoform 2]: Secreted"] (UniProt); kept non-core.
 
 ## Follow-up (after PR 8184 merged)
 
