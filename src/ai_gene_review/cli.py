@@ -4551,6 +4551,10 @@ def rank_gocams(
     conflicts with gene reviews, then more QC flags. Models without a review
     are not ranked.
 
+    The assessed and unassessed columns count activities with and without a
+    verdict. Check the status column too: seeded reviews start with every
+    activity UNCERTAIN, so scores of DRAFT and IN_PROGRESS reviews are provisional.
+
     Examples:
         ai-gene-review rank-gocams --min-activities 3 --limit 20
         ai-gene-review rank-gocams -o reports/gocam-ranking.tsv

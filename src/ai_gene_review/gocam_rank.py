@@ -15,9 +15,11 @@ from typing import Any, Iterable, Optional, TextIO
 
 import yaml
 
-from ai_gene_review.render_gocams import iter_review_files, verdict_counts
+from ai_gene_review.render_gocams import VERDICTS, iter_review_files, verdict_counts
 
 VERDICT_WEIGHTS = {"OK": 1.0, "UNCERTAIN": 0.5, "WRONG": 0.0}
+if set(VERDICT_WEIGHTS) != set(VERDICTS):
+    raise ValueError(f"VERDICT_WEIGHTS must weight exactly {VERDICTS}")
 
 # The C loader is several times faster; PyYAML may be built without it.
 _LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
@@ -28,8 +30,9 @@ class RankedModel:
     """One reviewed model's score and the counts behind it (one TSV row).
 
     ``assessed`` and ``unassessed`` count the review's activities with and
-    without a verdict. The score covers only the assessed ones, so a high score
-    beside many unassessed activities means "barely started", not "good".
+    without a verdict; the score covers only the assessed ones. A seeded review
+    gives every activity an UNCERTAIN verdict, so ``status``, not ``unassessed``,
+    tells an unfinished review from a finished one.
     """
 
     score: float

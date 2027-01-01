@@ -79,7 +79,22 @@ def test_cli_prints_tsv_with_limit(gocams: Path) -> None:
         app, ["rank-gocams", "--gocams-dir", str(gocams), "--min-activities", "2", "--limit", "2"]
     )
     assert result.exit_code == 0, result.output
-    rows = list(csv.DictReader(result.stdout.splitlines(), delimiter="\t"))
+    reader = csv.DictReader(result.stdout.splitlines(), delimiter="\t")
+    assert reader.fieldnames == [
+        "score",
+        "model_id",
+        "assessed",
+        "unassessed",
+        "ok",
+        "uncertain",
+        "wrong",
+        "conflicts",
+        "qc_flags",
+        "status",
+        "taxon",
+        "title",
+    ]
+    rows = list(reader)
     assert [(r["model_id"], r["score"]) for r in rows] == [
         ("tie_wrong", "0.500"),
         ("tie_conflict", "0.500"),
