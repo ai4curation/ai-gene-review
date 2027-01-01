@@ -69,6 +69,12 @@ KYTE_DOOLITTLE: dict[str, float] = {
 }
 
 CANONICAL_1433_DISTAL_RE = re.compile(r"[RK].[RK]..[ST][YF]P")
+TM_THRESHOLD = 1.6
+EUTHERIA_ORGS = frozenset(
+    {"HUMAN", "PANTR", "GORGO", "MACMU", "MOUSE", "RAT", "BOVIN", "PIG", "FELCA", "CANLF"}
+)
+TELEOST_ORGS = frozenset({"ORYLA", "DANRE"})
+CURATED_TARGET_ACCS = ("Q92934", "Q61337", "O35147", "Q45KI9", "Q4V925", "A0A8M2B8K5")
 
 
 @dataclass(frozen=True)
@@ -306,7 +312,7 @@ def analyze_family(repo_root: Path) -> list[MemberRecord]:
         max_kd19 = max_hydropathy_window(full_seq, 19)
         cterm35 = full_seq[-35:] if len(full_seq) >= 35 else full_seq
         cterm_kd19 = max_hydropathy_window(cterm35, 19)
-        tm_status = "TM_CANDIDATE" if cterm_kd19 >= 1.6 else "NO_CTERM_TM"
+        tm_status = "TM_CANDIDATE" if cterm_kd19 >= TM_THRESHOLD else "NO_CTERM_TM"
 
         records.append(
             MemberRecord(
@@ -424,12 +430,77 @@ def write_tsv(records: list[MemberRecord], out_tsv: Path) -> None:
             )
 
 
+def _pos_num(pos_res: str) -> str:
+    return pos_res.split(":", 1)[0]
+
+
 def write_results_md(records: list[MemberRecord], out_md: Path) -> None:
     n_total = len(records)
+    n_species = len({r.organism_code for r in records})
+    n_teleost = sum(1 for r in records if r.organism_code in TELEOST_ORGS)
+    n_tetrapod = n_total - n_teleost
+    subfamilies = sorted({r.subfamily for r in records})
+    sf_id = subfamilies[0] if len(subfamilies) == 1 else ", ".join(subfamilies)
+
+    by_acc = {r.uniprot_acc: r for r in records}
+    human = by_acc["Q92934"]
+    mouse = by_acc["Q61337"]
+    rat = by_acc["O35147"]
+    dog = by_acc["Q45KI9"]
+    opossum = by_acc["A0A5F8GA49"]
+    platypus = by_acc["A0A6I8NVP2"]
+    bovin = by_acc["F1MUT9"]
+    pig = by_acc["A0A287AEF3"]
+    felca = by_acc["A0A337SAW2"]
+    badb = by_acc["Q4V925"]
+    bada = by_acc["A0A8M2B8K5"]
+
+    mouse_offset = int(mouse.ser99_pos) - int(human.ser99_pos)
+    rat_offset = int(rat.ser99_pos) - int(human.ser99_pos)
+    badb_offset = int(badb.ser99_pos) - int(human.ser99_pos)
+    bada_offset = int(bada.ser99_pos) - int(human.ser99_pos)
+
+    n_exact = sum(1 for r in records if r.live_uniprot_status.startswith("EXACT"))
+    exact_curated = [
+        acc for acc in CURATED_TARGET_ACCS if by_acc[acc].live_uniprot_status.startswith("EXACT")
+    ]
+    bada_sub = bada.live_uniprot_status.removeprefix("SUBSTITUTION (").removesuffix(")")
+    bovin_live_len = bovin.live_uniprot_status.split("UniProt=")[1].rstrip(")")
+    pig_live_len = pig.live_uniprot_status.split("UniProt=")[1].rstrip(")")
+
     n_bh3 = sum(1 for r in records if r.bh3_status == "INTACT_BH3_AND_S118_SWITCH")
+    pct_bh3 = round(100 * n_bh3 / n_total)
+    core_octa = human.bh3_peptide[-8:]
+    n_octa = sum(1 for r in records if r.bh3_peptide.endswith(core_octa))
+    pct_octa = round(100 * n_octa / n_total)
+
     n_s99 = sum(1 for r in records if r.ser99_status.startswith("CONSERVED"))
+    pct_s99 = round(100 * n_s99 / n_total)
+    n_s99_core_inv = sum(
+        1
+        for r in records
+        if len(r.ser99_window) == 8
+        and r.ser99_window[0] == "R"
+        and r.ser99_window[2] == "R"
+        and r.ser99_window[5:] == "SAP"
+    )
+
     n_s75 = sum(1 for r in records if r.ser75_status == "CONSERVED_1433")
+    eutheria_recs = [r for r in records if r.organism_code in EUTHERIA_ORGS]
+    n_eutheria_s75 = sum(1 for r in eutheria_recs if r.ser75_status == "CONSERVED_1433")
+
+    xen_wins = sorted(
+        {r.ser75_window for r in records if r.organism_code in {"XENLA", "XENTR"}}
+    )
+    oryla = by_acc["A0A3B3HDU2"]
+
     n_no_tm = sum(1 for r in records if r.tm_tail_status == "NO_CTERM_TM")
+    pct_no_tm = round(100 * n_no_tm / n_total)
+    min_cterm_kd19 = min(r.cterm35_kd19 for r in records)
+    max_cterm_kd19 = max(r.cterm35_kd19 for r in records)
+    max_full_kd19 = max(r.max_kd19 for r in records)
+
+    exact_curated_fmt = ", ".join(f"`{acc}`" for acc in exact_curated)
 
     lines: list[str] = [
         "# Non-Circular Sequence and Motif Survey of PANTHER Family `PTHR28540` (BAD)",
@@ -441,40 +512,40 @@ def write_results_md(records: list[MemberRecord], out_md: Path) -> None:
         "  `interpro/panther/PTHR28540/PTHR28540-entries.csv` (Swiss-Prot entry identifiers), and",
         "  `.cache/uniprot_seq/` (raw UniProtKB sequence strings to check release-vs-live sequence",
         "  drift). Zero GOA, PAINT, QuickGO, or UniProt functional text annotations were read.",
-        f"- **Family structure**: `PTHR28540` contains **{n_total} leaves across 16 vertebrate",
-        "  (Euteleostomi) species**, all assigned to the single subfamily `PTHR28540:SF1`",
+        f"- **Family structure**: `PTHR28540` contains **{n_total} leaves across {n_species} vertebrate",
+        f"  (Euteleostomi) species**, all assigned to the single subfamily `{sf_id}`",
         "  (*BCL2-ASSOCIATED AGONIST OF CELL DEATH*; root speciation node `PANTHER:PTN002822469`",
-        "  at `Euteleostomi`, splitting into `Tetrapoda` `PTN009108801` [15 leaves] and",
-        "  `Teleostei` `PTN002004004` [3 leaves, including the *Danio rerio* `bada` / `badb`",
+        f"  at `Euteleostomi`, splitting into `Tetrapoda` `PTN009108801` [{n_tetrapod} leaves] and",
+        f"  `Teleostei` `PTN002004004` [{n_teleost} leaves, including the *Danio rerio* `bada` / `badb`",
         "  duplication pair]).",
         "",
         "## 2. Human vs. Murine Numbering Offset & Release-vs-Live Sequence Concordance",
         "",
-        "- **Critical N-terminal extension offset**: Human `BAD` (`UniProtKB:Q92934`, **168 aa**,",
-        "  sequence version 3) and canine `BAD` (`UniProtKB:Q45KI9`, **167 aa**) initiate at",
-        "  `MFQIPEFEPS...` (`Q92934` Met1 aligns to mouse `Q61337` Met38 / rat `O35147` Met39).",
-        "  Mouse `Bad` (`UniProtKB:Q61337`, **204 aa**) and rat `Bad` (`UniProtKB:O35147`,",
-        "  **205 aa**) carry an upstream 37–38 aa N-terminal extension (`MGTPKQPSLAPAHALGLRKSDPGIRSLGSDAGGRRWRP...`),",
-        "  shifting every homologous residue by **+37 aa in mouse** and **+38 aa in rat**, whereas",
-        "  zebrafish `badb` (`UniProtKB:Q4V925`, **147 aa**) and `bada` (`UniProtKB:A0A8M2B8K5`,",
-        "  **145 aa**) have shorter disordered N-termini (**-15 aa** for `badb` and **-12 aa** for",
+        f"- **Critical N-terminal extension offset**: Human `BAD` (`UniProtKB:Q92934`, **{human.panther_length} aa**,",
+        f"  sequence version 3) and canine `BAD` (`UniProtKB:Q45KI9`, **{dog.panther_length} aa**) initiate at",
+        f"  `MFQIPEFEPS...` (`Q92934` Met1 aligns to mouse `Q61337` Met{mouse_offset + 1} / rat `O35147` Met{rat_offset + 1}).",
+        f"  Mouse `Bad` (`UniProtKB:Q61337`, **{mouse.panther_length} aa**) and rat `Bad` (`UniProtKB:O35147`,",
+        f"  **{rat.panther_length} aa**) carry an upstream {mouse_offset}–{rat_offset} aa N-terminal extension (`MGTPKQPSLAPAHALGLRKSDPGIRSLGSDAGGRRWRP...`),",
+        f"  shifting every homologous residue by **{mouse_offset:+d} aa in mouse** and **{rat_offset:+d} aa in rat**, whereas",
+        f"  zebrafish `badb` (`UniProtKB:Q4V925`, **{badb.panther_length} aa**) and `bada` (`UniProtKB:A0A8M2B8K5`,",
+        f"  **{bada.panther_length} aa**) have shorter disordered N-termini (**{badb_offset:+d} aa** for `badb` and **{bada_offset:+d} aa** for",
         "  `bada` relative to human `Q92934` across the Ser99-BH3 core):",
-        "  - Distal 14-3-3 site: **Human `Ser75`** = **Mouse `Ser112`** = **Rat `Ser113`** = **Dog `Ser74`** = **Opossum `Ser106`** (`RPRLISYP`; diverged in non-therian vertebrates).",
-        "  - Proximal 14-3-3 / Akt site: **Human `Ser99`** = **Mouse `Ser136`** = **Rat `Ser137`** = **Dog `Ser99`** = **Zebrafish `badb` `Ser84`** = **Zebrafish `bada` `Ser87`**.",
-        "  - Core BH3 Leu (h2): **Human `Leu114`** = **Mouse `Leu151`** = **Rat `Leu152`** = **Dog `Leu114`** = **Zebrafish `badb` `Leu99`** = **Zebrafish `bada` `Leu102`**.",
-        "  - BH3 phospho-switch Ser: **Human `Ser118`** = **Mouse `Ser155`** = **Rat `Ser156`** = **Dog `Ser118`** = **Zebrafish `badb` `Ser103`** = **Zebrafish `bada` `Ser106`**.",
-        "  - BH3 salt-bridge Asp: **Human `Asp119`** = **Mouse `Asp156`** = **Rat `Asp157`** = **Dog `Asp119`** = **Zebrafish `badb` `Asp104`** = **Zebrafish `bada` `Asp107`**.",
+        f"  - Distal 14-3-3 site: **Human `Ser{human.ser75_pos}`** = **Mouse `Ser{mouse.ser75_pos}`** = **Rat `Ser{rat.ser75_pos}`** = **Dog `Ser{dog.ser75_pos}`** = **Opossum `Ser{opossum.ser75_pos}`** (`{opossum.ser75_window}`; diverged in non-therian vertebrates).",
+        f"  - Proximal 14-3-3 / Akt site: **Human `Ser{human.ser99_pos}`** = **Mouse `Ser{mouse.ser99_pos}`** = **Rat `Ser{rat.ser99_pos}`** = **Dog `Ser{dog.ser99_pos}`** = **Zebrafish `badb` `Ser{badb.ser99_pos}`** = **Zebrafish `bada` `Ser{bada.ser99_pos}`**.",
+        f"  - Core BH3 Leu (h2): **Human `Leu{_pos_num(human.leu114_pos_res)}`** = **Mouse `Leu{_pos_num(mouse.leu114_pos_res)}`** = **Rat `Leu{_pos_num(rat.leu114_pos_res)}`** = **Dog `Leu{_pos_num(dog.leu114_pos_res)}`** = **Zebrafish `badb` `Leu{_pos_num(badb.leu114_pos_res)}`** = **Zebrafish `bada` `Leu{_pos_num(bada.leu114_pos_res)}`**.",
+        f"  - BH3 phospho-switch Ser: **Human `Ser{_pos_num(human.ser118_pos_res)}`** = **Mouse `Ser{_pos_num(mouse.ser118_pos_res)}`** = **Rat `Ser{_pos_num(rat.ser118_pos_res)}`** = **Dog `Ser{_pos_num(dog.ser118_pos_res)}`** = **Zebrafish `badb` `Ser{_pos_num(badb.ser118_pos_res)}`** = **Zebrafish `bada` `Ser{_pos_num(bada.ser118_pos_res)}`**.",
+        f"  - BH3 salt-bridge Asp: **Human `Asp{_pos_num(human.asp119_pos_res)}`** = **Mouse `Asp{_pos_num(mouse.asp119_pos_res)}`** = **Rat `Asp{_pos_num(rat.asp119_pos_res)}`** = **Dog `Asp{_pos_num(dog.asp119_pos_res)}`** = **Zebrafish `badb` `Asp{_pos_num(badb.asp119_pos_res)}`** = **Zebrafish `bada` `Asp{_pos_num(bada.asp119_pos_res)}`**.",
         "- **PANTHER 19.0 vs. current UniProtKB sequence concordance**:",
-        "  - **14 of 18** leaves (including 5 of our 6 curated target proteins: `Q92934`, `Q61337`, `O35147`, `Q45KI9`, `Q4V925`) are 100% identical in sequence and length between PANTHER 19.0 and live UniProtKB.",
-        "  - **`DANRE bada` (`UniProtKB:A0A8M2B8K5`, 145 aa)** has a single conservative substitution (`V72M`) in UniProt sequence version 2 (2026-01-28) relative to PANTHER 19.0 sequence version 1, located in the disordered linker upstream of `Ser87`; `Ser87` (`RGRSQSAP`) and the entire BH3 helix (`98-109` `YGRQLRRMSDEF`: `Leu102`, `Ser106`, `Asp107`, `Phe109`) are 100% unchanged.",
-        "  - **`BOVIN` (`F1MUT9`) and `PIG` (`A0A287AEF3`)** have updated Ensembl isoform lengths in live UniProtKB (153 aa vs 168 aa, and 168 aa vs 211 aa, respectively), while **`FELCA` (`A0A337SAW2`, 273 aa in PANTHER 19.0)** is now deleted/inactive in live UniProtKB following Ensembl gene-model retirement.",
+        f"  - **{n_exact} of {n_total}** leaves (including {len(exact_curated)} of our {len(CURATED_TARGET_ACCS)} curated target proteins: {exact_curated_fmt}) are 100% identical in sequence and length between PANTHER 19.0 and live UniProtKB.",
+        f"  - **`DANRE bada` (`UniProtKB:A0A8M2B8K5`, {bada.panther_length} aa)** has a single conservative substitution (`{bada_sub}`) in UniProt sequence version 2 (2026-01-28) relative to PANTHER 19.0 sequence version 1, located in the disordered linker upstream of `Ser{bada.ser99_pos}`; `Ser{bada.ser99_pos}` (`{bada.ser99_window}`) and the entire BH3 helix (`{bada.bh3_range}` `{bada.bh3_peptide}`: `Leu{_pos_num(bada.leu114_pos_res)}`, `Ser{_pos_num(bada.ser118_pos_res)}`, `Asp{_pos_num(bada.asp119_pos_res)}`, `Phe{_pos_num(bada.phe121_pos_res)}`) are 100% unchanged.",
+        f"  - **`BOVIN` (`F1MUT9`) and `PIG` (`A0A287AEF3`)** have updated Ensembl isoform lengths in live UniProtKB ({bovin_live_len} aa vs {bovin.panther_length} aa, and {pig_live_len} aa vs {pig.panther_length} aa, respectively), while **`FELCA` (`A0A337SAW2`, {felca.panther_length} aa in PANTHER 19.0)** is now deleted/inactive in live UniProtKB following Ensembl gene-model retirement.",
         "",
         "## 3. Summary of Functional Motif Conservation",
         "",
-        f"- **BH3 amphipathic helix & BH3 phospho-switch (`Q92934` `Y110..F121`, core `L114-R115-R116-M117-S118-D119-E120-F121`)**: **{n_bh3}/{n_total} (100%) intact** across all 18 Euteleostomi members. Remarkably, the 8-residue core octapeptide **`LRRMSDEF`** (`Leu114`–`Phe121` in human `Q92934`) is **18/18 (100%) strictly invariant** across bony fishes, amphibians, monotremes, marsupials, and placental mammals.",
-        f"- **Proximal 14-3-3 / survival-kinase site (`Q92934` `Ser99` in `RGRSRS99AP`)**: **{n_s99}/{n_total} (100%) retained** as an `R-[G/S/P]-R-S-x-S-A-P` phospho-acceptor motif (`Ser99`, `Ala100`, `Pro101`, and the `-5` and `-3` arginines are 18/18 invariant).",
-        f"- **Distal 14-3-3 site (`Q92934` `Ser75` in `RSRHSS75YP`)**: **{n_s75}/{n_total} strictly canonical (`R-x-R-x-x-S-[Y/F]-P`)**, conserved across **Theria** (9/10 Eutheria plus marsupial *Monodelphis domestica* `A0A5F8GA49` `106:S` `RPRLISYP`, with bovine `F1MUT9` carrying `75:S` `RSRHSSYR`). In non-therian vertebrates—monotreme *Ornithorhynchus anatinus* (`A0A6I8NVP2` `82:S` `RAKEPSGR`), amphibians (*Xenopus* `RLRTESAS` / `RLRIESAT`), and teleosts (*Oryzias* `RTRLNSES`, *Danio* `bada` `QVYTVSRW`, *Danio* `badb` `RQRNLSMN`)—the canonical `+1` aromatic / `+2` proline mode-I 14-3-3 clamp is absent across the entire N-terminus, demonstrating that the proximal `Ser99` (`Ser84`/`Ser87` in *Danio*) + `Ser118` (`Ser103`/`Ser106` in *Danio*) pair represents the ancestral Euteleostomi phospho-regulatory module while the distal `Ser75`/`Ser112` site was elaborated in Theria.",
-        f"- **Absence of C-terminal transmembrane tail anchor**: **{n_no_tm}/{n_total} (100%) lack a hydrophobic TM segment** (maximum 19-aa Kyte-Doolittle hydropathy across the C-terminal 35 aa ranges from `-0.947` to `+0.411`, and full-protein max 19-aa window is `+0.442`, far below the `+1.600` single-pass TM threshold), confirming that every `PTHR28540` member is a soluble, non-tail-anchored BH3-only sensitizer.",
+        f"- **BH3 amphipathic helix & BH3 phospho-switch (`Q92934` `Y110..F121`, core `L114-R115-R116-M117-S118-D119-E120-F121`)**: **{n_bh3}/{n_total} ({pct_bh3}%) intact** across all {n_total} Euteleostomi members. Remarkably, the {len(core_octa)}-residue core octapeptide **`{core_octa}`** (`Leu{_pos_num(human.leu114_pos_res)}`–`Phe{_pos_num(human.phe121_pos_res)}` in human `Q92934`) is **{n_octa}/{n_total} ({pct_octa}%) strictly invariant** across bony fishes, amphibians, monotremes, marsupials, and placental mammals.",
+        f"- **Proximal 14-3-3 / survival-kinase site (`Q92934` `Ser{human.ser99_pos}` in `RGRSRS99AP`)**: **{n_s99}/{n_total} ({pct_s99}%) retained** as an `R-[G/S/P]-R-S-x-S-A-P` phospho-acceptor motif (`Ser{human.ser99_pos}`, `Ala{int(human.ser99_pos) + 1}`, `Pro{int(human.ser99_pos) + 2}`, and the `-5` and `-3` arginines are {n_s99_core_inv}/{n_total} invariant).",
+        f"- **Distal 14-3-3 site (`Q92934` `Ser{human.ser75_pos}` in `RSRHSS75YP`)**: **{n_s75}/{n_total} strictly canonical (`R-x-R-x-x-S-[Y/F]-P`)**, conserved across **Theria** ({n_eutheria_s75}/{len(eutheria_recs)} Eutheria plus marsupial *Monodelphis domestica* `A0A5F8GA49` `{opossum.ser75_pos}:{opossum.ser75_res}` `{opossum.ser75_window}`, with bovine `F1MUT9` carrying `{bovin.ser75_pos}:{bovin.ser75_res}` `{bovin.ser75_window}`). In non-therian vertebrates—monotreme *Ornithorhynchus anatinus* (`A0A6I8NVP2` `{platypus.ser75_pos}:{platypus.ser75_res}` `{platypus.ser75_window}`), amphibians (*Xenopus* `{xen_wins[1]}` / `{xen_wins[0]}`), and teleosts (*Oryzias* `{oryla.ser75_window}`, *Danio* `bada` `{bada.ser75_window}`, *Danio* `badb` `{badb.ser75_window}`)—the canonical `+1` aromatic / `+2` proline mode-I 14-3-3 clamp is absent across the entire N-terminus, demonstrating that the proximal `Ser{human.ser99_pos}` (`Ser{badb.ser99_pos}`/`Ser{bada.ser99_pos}` in *Danio*) + `Ser{_pos_num(human.ser118_pos_res)}` (`Ser{_pos_num(badb.ser118_pos_res)}`/`Ser{_pos_num(bada.ser118_pos_res)}` in *Danio*) pair represents the ancestral Euteleostomi phospho-regulatory module while the distal `Ser{human.ser75_pos}`/`Ser{mouse.ser75_pos}` site was elaborated in Theria.",
+        f"- **Absence of C-terminal transmembrane tail anchor**: **{n_no_tm}/{n_total} ({pct_no_tm}%) lack a hydrophobic TM segment** (maximum 19-aa Kyte-Doolittle hydropathy across the C-terminal 35 aa ranges from `{min_cterm_kd19:+.3f}` to `{max_cterm_kd19:+.3f}`, and full-protein max 19-aa window is `{max_full_kd19:+.3f}`, far below the `{TM_THRESHOLD:+.3f}` single-pass TM threshold), confirming that every `PTHR28540` member is a soluble, non-tail-anchored BH3-only sensitizer.",
         "",
         "## 4. Per-Member Motif Table",
         "",
