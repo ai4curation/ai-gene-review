@@ -1,6 +1,7 @@
 """Check every ``supporting_text`` quote in a YAML document, whatever its kind.
 
-Markdown pages are checked too: see ``markdown_quotes`` for how they write a quote.
+Markdown pages that use the quote marker are checked too (``markdown_quotes``), except
+gene notes, which are working notes.
 
 Each validator used to decide for itself which quotes to look at, so a gap in any
 one of them stayed invisible to the others (issue #6021):
@@ -112,7 +113,8 @@ SIDECAR_GLOBS = (
 )
 
 #: Markdown whose quotes are ``[source: ID "exact words"]`` markers (``markdown_quotes``).
-#: Research reports from providers are left out (``_is_our_own``).
+#: Gene notes (``_is_gene_notes``) and research reports from providers (``_is_our_own``)
+#: are left out.
 MARKDOWN_GLOBS = (
     "projects/**/*.md",
     "genes/*/*/**/*.md",
@@ -405,6 +407,17 @@ def default_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
     )
 
 
+def _is_gene_notes(path: Path) -> bool:
+    """Whether a path, relative to the repository, is a gene's working notes.
+
+    >>> [_is_gene_notes(Path(name)) for name in (
+    ...     "genes/human/X/X-notes.md", "genes/human/X/X-pn-notes.md",
+    ...     "genes/human/X/X-bioinformatics/RESULTS.md", "modules/m-notes.md")]
+    [True, True, False, False]
+    """
+    return path.parts[0] == "genes" and path.name.endswith("-notes.md")
+
+
 def _is_our_own(path: Path) -> bool:
     """Whether we wrote a markdown file; the output of a provider or model is kept as it came.
 
@@ -430,6 +443,7 @@ def default_markdown_files(project_root: Path = PROJECT_ROOT) -> List[Path]:
         path
         for path in pages
         if _is_our_own(path)
+        and not _is_gene_notes(path.relative_to(project_root))
         and not any(part in EXCLUDED_PARTS for part in path.parts)
         and holds_markers(path.read_text(errors="replace"))
     )
