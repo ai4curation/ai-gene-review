@@ -163,7 +163,10 @@ It falsified one rule, confirmed another, and exposed two bugs in this script.
 The paper states the CXXCH count for all four *P. calidifontis* proteins that have more
 than two: `A3MW89` 4, `A3MW92` 3, `A3MW94` 8, `A3MW99` 8. Running `heme_motifs()` on
 those four sequences reproduced **4, 3, 8, 8 exactly**, and the proteome-wide screen
-reproduces the paper's own "only four proteins with more than two motifs" exactly (4 = 4).
+reproduces the paper's own count of how many qualify, exactly (4 = 4):
+
+[source: PMID:37290436 "only encodes four proteins having more than two CxxCH heme-binding motifs"]
+
 That was an independent check on the counter against numbers nobody here chose.
 
 **It now returns 4, 4, 8, 8, and that is intended.** The `CXCH` finding below showed the
