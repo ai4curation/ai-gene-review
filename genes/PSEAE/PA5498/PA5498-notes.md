@@ -5,10 +5,10 @@ No deep-research provider was available. Sources: UniProt Q9HT75 (unreviewed), c
 
 ## Function
 
-- High-affinity zinc solute-binding protein of ZnuABC [PMID:26290475 "ZnuA is the high affinity, zinc-specific binding protein"].
-- Delta-znuA: [PMID:26290475 "Metal accumulation analyses revealed a significant 59.6% decrease in cellular Zn2+ due to loss of the SBP"].
-- Binding: [PMID:26290475 "titration with increasing concentrations of ZnuA revealed a KD for Zn2+ of 22.6 ± 6.4 nM"].
-- Growth under zinc depletion: [PMID:24086521 "the inability to express the putative znuA, znuB, or znuC genes resulted in decreased growth at 18 hours"].
+- High-affinity zinc solute-binding protein of ZnuABC [source: PMID:26290475 "ZnuA is the high affinity, zinc-specific binding protein"].
+- Delta-znuA: [source: PMID:26290475 "Metal accumulation analyses revealed a significant 59.6% decrease in cellular Zn2+ due to loss of the SBP"].
+- Binding: [source: PMID:26290475 "titration with increasing concentrations of ZnuA revealed a KD for Zn2+ of 22.6 ± 6.4 nM"].
+- Growth under zinc depletion: [source: PMID:24086521 "the inability to express the putative znuA, znuB, or znuC genes resulted in decreased growth at 18 hours"].
 
 ## PseudoCAP IBA-seed assessment
 

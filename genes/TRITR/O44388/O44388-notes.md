@@ -4,9 +4,7 @@
 
 - Started the TRITR beta-tubulin review with UniProt `O44388`, a Swiss-Prot
   444 aa T. trichiura beta-tubulin sequence traced to EMBL `AF034219` and
-  protein `AAB99949.1` from Bennett et al. 1999 [PMID:10514087 A
-  beta-tubulin gene from Trichuris trichiura., "A beta-tubulin gene from
-  Trichuris trichiura."].
+  protein `AAB99949.1` from Bennett et al. 1999 "A beta-tubulin gene from Trichuris trichiura." (PMID:10514087) (A beta-tubulin gene from Trichuris trichiura).
 - `just paint-losses TRITR O44388` reported that `O44388` is in PANTHER
   `PTHR11588` but not as a leaf of the cached PAINT tree, and found no IRD or
   IKR loss on the gene lineage.

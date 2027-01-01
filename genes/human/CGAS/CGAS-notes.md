@@ -17,8 +17,8 @@ and GTP.
 
 - Discovery / cGAMP synthase activity: cGAS was purified as the cGAMP synthase; "cGAS bound
   to DNA in the cytoplasm and catalyzed cGAMP synthesis" and "purified cGAS catalyzes the
-  synthesis of cGAMP from ATP and GTP" [PMID:23258413 "purified cGAS catalyzes the synthesis of cGAMP from ATP and GTP"].
-  The synthesis requires both ATP and GTP and is DNA-dependent [PMID:23258413 "The synthesis of cGAMP by cGAS required both ATP and GTP, but not CTP or UTP"].
+  synthesis of cGAMP from ATP and GTP" [source: PMID:23258413 "purified cGAS catalyzes the synthesis of cGAMP from ATP and GTP"].
+  The synthesis requires both ATP and GTP and is DNA-dependent [source: PMID:23258413 "The synthesis of cGAMP by cGAS required both ATP and GTP, but not CTP or UTP"].
 - The product is specifically 2',3'-cGAMP with mixed 2'-5'/3'-5' linkages: catalysis
   "involves both the formation of a 2',5' phosphodiester linkage at the GpA step and the
   formation of a 3',5' phosphodiester linkage at the ApG step, producing c[G(2',5')pA(3',5')p]"
@@ -69,8 +69,7 @@ and GTP.
   (PMID:30811988, 31299200, 31544964, 32351706, 32912999, 33051594).
 - Nucleosome binding inactivates cGAS: cGAS binds the histone H2A-H2B acidic patch via an
   arginine anchor, blocking DNA binding/activation — structural basis established by multiple
-  cryo-EM studies [PMID:32911482; PMID:32912999 "two cGAS monomers bridge two NCPs by binding
-  the acidic patch of the histone H2A-H2B dimer and nucleosomal DNA"; PMID:33051594]. This is
+  cryo-EM studies [source: PMID:32912999 "two cGAS monomers bridge two NCPs by binding the acidic patch of the histone H2A-H2B dimer and nucleosomal DNA"] (PMID:32911482) (PMID:33051594). This is
   the mechanism of GO:0031491 nucleosome binding and (uninformatively) chromatin binding.
 - Enzyme-independent nuclear moonlighting function: nuclear cGAS suppresses homologous
   recombination and promotes tumorigenesis: "Here we demonstrate that cGAS inhibits homologous

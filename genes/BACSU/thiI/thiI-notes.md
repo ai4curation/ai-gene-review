@@ -28,8 +28,7 @@ value; #6027 added the value and #6518 re-filed this row onto it.
   to E. coli ThiI puts D189 and K321 at the same positions and C344 at C345, with no
   equivalent of Cys456.
 - Gene inactivation: thiI and the adjacent desulfurase nifZ are required for s4U **but not
-  thiamine** [PMID:22773787 "Gene inactivation experiments in B. subtilis indicate the
-  requirement of ThiI and NifZ for the biosynthesis of 4-thiouridine, but not thiamine"].
+  thiamine** [source: PMID:22773787 "Gene inactivation experiments in B. subtilis indicate the requirement of ThiI and NifZ for the biosynthesis of 4-thiouridine, but not thiamine"].
   ThiI with NifZ makes s4U in vitro. B. subtilis has no canonical IscS.
 - The same pattern holds in an archaeon: M. maripaludis ThiI is needed for s4U but not
   thiamine (PMID:22904325).

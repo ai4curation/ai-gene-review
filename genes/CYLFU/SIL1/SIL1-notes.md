@@ -35,46 +35,30 @@ the Q9SE35 accession. This is the POMC-style case the repo models with
 
 ## The silica-precipitating activity
 
-The founding observation [PMID:10550045 "A set of polycationic peptides (called
-silaffins) isolated from diatom cell walls were shown to generate networks of
-silica nanospheres within seconds when added to a solution of silicic acid."].
+The founding observation [source: PMID:10550045 "A set of polycationic peptides (called silaffins) isolated from diatom cell walls were shown to generate networks of silica nanospheres within seconds when added to a solution of silicic acid."].
 The same paper establishes that the activity depends on the lysine modifications,
-not on the peptide backbone alone [PMID:10550045 "The first lysine bears a
-polyamine consisting of 6 to 11 repeats of the N-methyl-propylamine unit. The
-second lysine was identified as epsilon-N,N-dimethyl-lysine. These modifications
-drastically influence the silica-precipitating activity of silaffins."].
+not on the peptide backbone alone [source: PMID:10550045 "The first lysine bears a polyamine consisting of 6 to 11 repeats of the N-methyl-propylamine unit. The second lysine was identified as epsilon-N,N-dimethyl-lysine. These modifications drastically influence the silica-precipitating activity of silaffins."].
 
 The chemical structure work assigns the activity specifically to the *sil1* gene
-product [PMID:11349130 "Two silica-precipitating peptides, silaffin-1A(1) and-1A(2),
-both encoded by the sil1 gene from the diatom Cylindrotheca fusiformis, were
-extracted from cell walls and purified to homogeneity."] and confirms the in vitro
-activity of the purified peptides [PMID:11349130 "In vitro, both peptides
-precipitate silica nanospheres within seconds when added to a monosilicic acid
-solution."]. Note the verbatim typographic quirk "and-1A(2)" in the cached
+product [source: PMID:11349130 "Two silica-precipitating peptides, silaffin-1A(1) and-1A(2), both encoded by the sil1 gene from the diatom Cylindrotheca fusiformis, were extracted from cell walls and purified to homogeneity."] and confirms the in vitro
+activity of the purified peptides [source: PMID:11349130 "In vitro, both peptides precipitate silica nanospheres within seconds when added to a monosilicic acid solution."]. Note the verbatim typographic quirk "and-1A(2)" in the cached
 abstract — quoted as-is.
 
 Native-state extraction showed the peptides are additionally and essentially
-phosphorylated [PMID:12386330 "Each serine residue was phosphorylated, and this
-high level of phosphorylation is essential for biological activity."], giving a
-zwitterionic peptide that self-assembles [PMID:12386330 "The zwitterionic
-structure of native silaffins enables the formation of supramolecular
-assemblies."]. This matters for how the function should be described: the
+phosphorylated [source: PMID:12386330 "Each serine residue was phosphorylated, and this high level of phosphorylation is essential for biological activity."], giving a
+zwitterionic peptide that self-assembles [source: PMID:12386330 "The zwitterionic structure of native silaffins enables the formation of supramolecular assemblies."]. This matters for how the function should be described: the
 active species is a **self-assembled polyanionic/polycationic aggregate**, and
 the earlier HF-extracted ("natSil"/dephosphorylated) preparations were missing a
 modification required for the native activity.
 
 The mechanistic reading in the literature is templating/acceleration rather than
-catalysis [PMID:11106386 "It is probably this structural element that
-accelerates silicic acid polymerization and promotes production of nanosphere
-networks."]. Note the hedge ("probably") — this is the authors' inference, not a
+catalysis [source: PMID:11106386 "It is probably this structural element that accelerates silicic acid polymerization and promotes production of nanosphere networks."]. Note the hedge ("probably") — this is the authors' inference, not a
 demonstrated mechanism.
 
 ## Localization
 
 Silaffins are cell wall (biosilica) components, and are so tightly held that
-they require HF dissolution of the wall to release [PMID:11106386 "The silaffins
-are tightly associated with the biosilica so that they can only be solubilized
-after dissolution of the cell wall in hydrogen fluoride (HF)."]. This is direct
+they require HF dissolution of the wall to release [source: PMID:11106386 "The silaffins are tightly associated with the biosilica so that they can only be solubilized after dissolution of the cell wall in hydrogen fluoride (HF)."]. This is direct
 evidence for a cell-wall / external encapsulating structure location.
 
 In vivo, silica deposition happens in the **silica deposition vesicle (SDV)**, an
@@ -194,9 +178,7 @@ kept deliberately narrow:
   the HF-insolubility result; changed after review on PR #5636 because HF
   insolubility is a location fact (it is the evidence for the GO:0030312 row)
   and no experiment has measured a contribution to wall integrity. Now anchored
-  on PMID:12386330 [PMID:12386330 "Time-resolved analysis of silica
-  morphogenesis in vitro detected a plastic silaffin-silica phase, which may
-  represent a building material for diatom biosilica."], with the authors'
+  on PMID:12386330 [source: PMID:12386330 "Time-resolved analysis of silica morphogenesis in vitro detected a plastic silaffin-silica phase, which may represent a building material for diatom biosilica."], with the authors'
   "may represent" hedge kept, and HF occlusion as corroboration only. This is the
   *structural* half of the function; the *precipitating* half has no GO term
   and is left to `proposed_new_terms`.

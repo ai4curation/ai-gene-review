@@ -49,11 +49,9 @@
   defining activity is ATP-dependent extraction of proteins from aggregates,
   followed by Hsp70/Hsp40-dependent reactivation. The original resolubilization
   study states that Hsp104 “mediates the resolubilization of heat-inactivated
-  luciferase from insoluble aggregates” [PMID:7984243, “Protein disaggregation
-  mediated by heat-shock protein Hsp104.”]. The reconstitution study further
+  luciferase from insoluble aggregates” "Protein disaggregation mediated by heat-shock protein Hsp104." (PMID:7984243). The reconstitution study further
   reports that, with Hsp40 and Hsp70, Hsp104 reactivates proteins that were
-  denatured and allowed to aggregate [PMID:9674429, “Hsp104, Hsp70, and Hsp40:
-  a novel chaperone system that rescues previously aggregated proteins.”].
+  denatured and allowed to aggregate "Hsp104, Hsp70, and Hsp40: a novel chaperone system that rescues previously aggregated proteins." (PMID:9674429).
   These data justify a NEW annotation to GO:0140545, ATP-dependent protein
   disaggregase activity.
 
@@ -86,25 +84,20 @@
 - Generic protein-binding annotations from the global TAP and chaperone-network
   studies remain marked over-annotated. The full-text chaperone atlas explicitly
   cautions that its TAP-tag interactions are indirect rather than binary
-  [PMID:19536198, “An atlas of chaperone-protein interactions in Saccharomyces
-  cerevisiae: implications to protein folding pathways in the cell.”]. Specific
+  "An atlas of chaperone-protein interactions in Saccharomyces cerevisiae: implications to protein folding pathways in the cell." (PMID:19536198). Specific
   homo-oligomerization and protein-folding-chaperone binding annotations are
   retained separately.
 
 - Nuclear, nuclear-periphery, stress-granule, ER-folding, and TRC/ER-targeting
   annotations are retained as non-core context. Direct microscopy supports a
-  nuclear pool [PMID:10467108, “At normal temperature (25 degrees C), a small
-  amount of Hsp104 was located in the cytoplasm and nucleus.”], and stress-granule
-  recovery requires Hsp104/Hsp70 activity [PMID:24291094, “Coordination of
-  translational control and protein homeostasis during severe heat stress.”].
+  nuclear pool [source: PMID:10467108 "At normal temperature (25 degrees C), a small amount of Hsp104 was located in the cytoplasm and nucleus."], and stress-granule
+  recovery requires Hsp104/Hsp70 activity "Coordination of translational control and protein homeostasis during severe heat stress." (PMID:24291094).
   These roles are credible consequences or specialized deployments of the core
   disaggregation machinery rather than separate defining activities.
 
 - The trehalose-metabolism phenotype remains marked over-annotated: reduced
   trehalose enzyme activities in an hsp104 mutant establish an indirect
-  proteostasis consequence, not a direct metabolic activity [PMID:9797333,
-  “The activities of trehalose-synthesizing and -hydrolyzing enzymes are low in
-  the HSP104 disruption mutant during heat shock.”]. The ARBA intracellular
+  proteostasis consequence, not a direct metabolic activity [source: PMID:9797333 "The activities of trehalose-synthesizing and -hydrolyzing enzymes are low in the HSP104 disruption mutant during heat shock."]. The ARBA intracellular
   organelle lumen annotation is likewise over-annotated because true nuclear
   localization is captured more specifically elsewhere, and an effect on repair
   within the ER does not establish ER-luminal localization.

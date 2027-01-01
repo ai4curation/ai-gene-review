@@ -16,49 +16,49 @@ record, the cached publications in `publications/` (abstract-only for many; see
 ## Core molecular function: tyrosine kinase at integrin adhesions
 
 - Autophosphorylation at Tyr397 is the activating switch and creates the Src docking
-  site [PMID:12391143 "Autophosphorylation of FAK on Tyr-397 is a critical event, allowing binding of Src family kinases and activation of signal transduction pathways"].
-  Note: these experiments used rat FAK isoforms [PMID:12391143 "In all experiments, we used rat FAK + ( 2 ) or isoforms FAK +6,7 , FAK +7 , and FAK +6,7,28"].
-- Substrates: Cas proteins [PMID:9360983 "FAK directly phosphorylates Cas proteins primarily at the YDYVHL sequence that is conserved among all Cas proteins"];
-  N-WASP [PMID:14676198 "N-WASP is phosphorylated by FAK at a conserved tyrosine residue, Tyr(256)"].
-- FAK-Src dual kinase complex [PMID:16919435 "Activated FAK-Src functions to promote cell motility, cell cycle progression and cell survival"];
-  Src binding is through pTyr397-SH2 [PMID:16291744 "Phosphorylation at Tyr-397 activates FAK and creates a binding site for Src family kinases"],
-  with an additional proline-rich/SH3 contact [PMID:21266176 "The interaction between a peptide encompassing the SH3 and SH2 binding motifs of focal adhesion kinase (FAK) and the Src SH3-SH2 domains has been investigated with NMR spectroscopy and calorimetry"].
-- Other pTyr-SH2 partners: GRB2 [PMID:7597091 "tyrosine-phosphorylated pp125FAK directly interacts with the SH2 domain of Grb2"];
-  p120RasGAP [PMID:15077193 "the Y397 residue of FAK plays a role in the formation of this complex and in the activation of Ras"].
+  site [source: PMID:12391143 "Autophosphorylation of FAK on Tyr-397 is a critical event, allowing binding of Src family kinases and activation of signal transduction pathways"].
+  Note: these experiments used rat FAK isoforms [source: PMID:12391143 "In all experiments, we used rat FAK + ( 2 ) or isoforms FAK +6,7 , FAK +7 , and FAK +6,7,28"].
+- Substrates: Cas proteins [source: PMID:9360983 "FAK directly phosphorylates Cas proteins primarily at the YDYVHL sequence that is conserved among all Cas proteins"];
+  N-WASP [source: PMID:14676198 "N-WASP is phosphorylated by FAK at a conserved tyrosine residue, Tyr(256)"].
+- FAK-Src dual kinase complex [source: PMID:16919435 "Activated FAK-Src functions to promote cell motility, cell cycle progression and cell survival"];
+  Src binding is through pTyr397-SH2 [source: PMID:16291744 "Phosphorylation at Tyr-397 activates FAK and creates a binding site for Src family kinases"],
+  with an additional proline-rich/SH3 contact [source: PMID:21266176 "The interaction between a peptide encompassing the SH3 and SH2 binding motifs of focal adhesion kinase (FAK) and the Src SH3-SH2 domains has been investigated with NMR spectroscopy and calorimetry"].
+- Other pTyr-SH2 partners: GRB2 [source: PMID:7597091 "tyrosine-phosphorylated pp125FAK directly interacts with the SH2 domain of Grb2"];
+  p120RasGAP [source: PMID:15077193 "the Y397 residue of FAK plays a role in the formation of this complex and in the activation of Ras"].
 
 ## Adhesion targeting
 
-- Paxillin binding targets FAK to FAs [PMID:7561682 "These findings strongly suggest that pp125FAK is localized to focal adhesions by the direct association with paxillin"].
+- Paxillin binding targets FAK to FAs [source: PMID:7561682 "These findings strongly suggest that pp125FAK is localized to focal adhesions by the direct association with paxillin"].
 - Talin: direct FAT-talin binding; FAK recruits talin to nascent adhesions
-  [PMID:22270917 "The direct binding site for talin on FAK was identified, and a point mutation in FAK (E1015A) prevented talin association and talin localization to nascent adhesions"];
-  [PMID:22270917 "FAK promotes talin recruitment to nascent adhesions occurring independently of talin binding to β1 integrins"].
-- Integrins: [PMID:26763945 "integrin β1 binding to FN is necessary for FAK association with integrin β1 and subsequent FAK activation"];
-  [PMID:27178753 "Activated β4 integrin interacts with FAK and subsequently induces FAK phosphorylation at Tyr397"].
+  [source: PMID:22270917 "The direct binding site for talin on FAK was identified, and a point mutation in FAK (E1015A) prevented talin association and talin localization to nascent adhesions"];
+  [source: PMID:22270917 "FAK promotes talin recruitment to nascent adhesions occurring independently of talin binding to β1 integrins"].
+- Integrins: [source: PMID:26763945 "integrin β1 binding to FN is necessary for FAK association with integrin β1 and subsequent FAK activation"];
+  [source: PMID:27178753 "Activated β4 integrin interacts with FAK and subsequently induces FAK phosphorylation at Tyr397"].
 - Integrin dependence of FAK phosphorylation, even downstream of GPCRs
-  [PMID:9636140 "tyrosine phosphorylation of paxillin and FAK elicited by stimulation of muscarinic m3 receptors with the acetylcholine analog carbachol is inhibited by soluble peptides containing the arginine-glycine-aspartate motif"].
+  [source: PMID:9636140 "tyrosine phosphorylation of paxillin and FAK elicited by stimulation of muscarinic m3 receptors with the acetylcholine analog carbachol is inhibited by soluble peptides containing the arginine-glycine-aspartate motif"].
 
 ## Processes
 
-- Migration via GEF/GAP control of Rho GTPases [PMID:19525103 "FAK is in a unique signaling position to modulate RhoGTPase activity in space and time, thereby affecting various steps (integrin activation, leading edge formation, FA turnover, and trailing edge retraction) needed for efficient directional cell migration"].
-- Survival: PI3K/Akt [PMID:15166238 "Blocking FAK by pharmacologic inhibition or by dominant negative FAK attenuated phosphorylation of p85 subunit of PI3K and Akt"]; anoikis suppression [PMID:22402981].
-- Nuclear scaffold for p53 degradation [PMID:18206965 "These studies define a scaffolding role for nuclear FAK in facilitating cell survival through enhanced p53 degradation under conditions of cellular stress"];
-  direct p53 binding [PMID:15855171 "the N-terminal fragment of FAK directly interacts with the N-terminal transactivation domain of p53"].
-- Development (review): [PMID:20552554 "Various published data supported the role of the molecule in the development of the placenta, as well as of several organ systems, like the musculoskeletal, nervous, cardiovascular, genitourinary and respiratory organ systems"].
+- Migration via GEF/GAP control of Rho GTPases [source: PMID:19525103 "FAK is in a unique signaling position to modulate RhoGTPase activity in space and time, thereby affecting various steps (integrin activation, leading edge formation, FA turnover, and trailing edge retraction) needed for efficient directional cell migration"].
+- Survival: PI3K/Akt [source: PMID:15166238 "Blocking FAK by pharmacologic inhibition or by dominant negative FAK attenuated phosphorylation of p85 subunit of PI3K and Akt"]; anoikis suppression [PMID:22402981].
+- Nuclear scaffold for p53 degradation [source: PMID:18206965 "These studies define a scaffolding role for nuclear FAK in facilitating cell survival through enhanced p53 degradation under conditions of cellular stress"];
+  direct p53 binding [source: PMID:15855171 "the N-terminal fragment of FAK directly interacts with the N-terminal transactivation domain of p53"].
+- Development (review): [source: PMID:20552554 "Various published data supported the role of the molecule in the development of the placenta, as well as of several organ systems, like the musculoskeletal, nervous, cardiovascular, genitourinary and respiratory organ systems"].
 
 ## Premetazoan evidence (ancestral vs animal-specific)
 
-- Canonical FAK is holozoan, not animal-specific: [PMID:20479219 "bona fide FAK are only present in Metazoa and C. owczarzaki"];
-  [PMID:20479219 "C. owczarzaki FAK have all of the functional domains involved in its protein–protein interactions"].
+- Canonical FAK is holozoan, not animal-specific: [source: PMID:20479219 "bona fide FAK are only present in Metazoa and C. owczarzaki"];
+  [source: PMID:20479219 "C. owczarzaki FAK have all of the functional domains involved in its protein–protein interactions"].
 - Choanoflagellates lost it (with integrins and the IPP complex), retaining only a FAK-related kinase domain:
-  [PMID:20479219 "lack both integrin β and α, the full IPP complex, and one of the signaling molecules involved in the integrin adhesome, FAK"];
-  [PMID:20479219 "M. brevicollis has a gene encoding a tyrosine kinase domain that, by phylogenetic analysis, seems to be related to FAK"].
+  [source: PMID:20479219 "lack both integrin β and α, the full IPP complex, and one of the signaling molecules involved in the integrin adhesome, FAK"];
+  [source: PMID:20479219 "M. brevicollis has a gene encoding a tyrosine kinase domain that, by phylogenetic analysis, seems to be related to FAK"].
 - Apusozoan Amastigomonas has most of the adhesome but not FAK or c-Src
-  [PMID:20479219 "including all of the components of the canonical metazoan complex, except for the signaling molecules FAK and c-Src"].
+  [source: PMID:20479219 "including all of the components of the canonical metazoan complex, except for the signaling molecules FAK and c-Src"].
   The authors' preferred scenario is a holozoan origin of the canonical machinery, with the
   alternative that FAK and c-Src were lost in apusozoans.
 - Capsaspora integrin adhesion is functional, but FAK was not examined (abstract only):
-  [PMID:32857975 "during the adherent life stage, C. owczarzaki adheres to surfaces using actin-dependent filopodia"];
-  [PMID:32857975 "We show that integrin β2 and its associated protein vinculin localize as distinct patches in the filopodia"].
+  [source: PMID:32857975 "during the adherent life stage, C. owczarzaki adheres to surfaces using actin-dependent filopodia"];
+  [source: PMID:32857975 "We show that integrin β2 and its associated protein vinculin localize as distinct patches in the filopodia"].
 - Interpretation:
   - Ancestral, inferred from domain conservation only: the FAK domain set (FERM, kinase, FAT) and so,
     plausibly, kinase signalling at integrin adhesions. There is no functional FAK data from any
@@ -74,12 +74,11 @@ record, the cached publications in `publications/` (abstract-only for many; see
 `gocams/index.tsv` has PTK2 in two models, both with GO:0004715 non-membrane spanning protein
 tyrosine kinase activity:
 - 682fbcd000002551 (FAISL): part of GO:0051894 positive regulation of focal adhesion assembly.
-- 689e7a5d00003515 (Ephrin-A1/EPHA2 negative regulation of cell adhesion mediated by integrin):
-  part of GO:0033634 positive regulation of cell-cell adhesion mediated by integrin, in focal adhesion.
-  The model gives FAK a positive role that EphA2/SHP2 suppresses. That is why the GOA row
-  "negative regulation of cell adhesion mediated by integrin" on FAK was marked over-annotated.
-  The cell-cell restriction does not fit the matrix-adhesion assays, so the positive row was
-  modified to GO:0033630.
+- In model 689e7a5d00003515, FAK kinase activity at a focal adhesion is part of GO:0022409, positive regulation of cell-cell adhesion. The model records the automated replacement of GO:0033634 by GO:0022409. Both terms specify adhesion between cells. The model represents the pathway interpretation for both IDAs.
+
+Miao et al. activated EphA2 with ephrin-A1–Fc in PC-3 prostate cells. Figure 2 measured attachment to extracellular matrix. Figure 3 used immobilized ligand to simulate cell contact. The FAK-specific assay in Figure 4 measured the kinase activity of immunoprecipitated FAK. [source: PMID:10655584 "Indeed, EphA2-kinase activation inhibited cell adhesion to fibronectin (Fig. 2a) and laminin (Fig. 2b)."] (Results, Figure 2a,b and Figure 4b legend) [source: PMID:10655584 "FAK from ephrin-A1-stimulated cells exhibited reduced autophosphorylation activity."] ([link](https://www.nature.com/articles/ncb0200_62))
+
+In Figure 5 the phosphatase inhibitor preserved FAK and paxillin phosphorylation and cell spreading. This supports a contribution of FAK inactivation to the inhibitory response and leaves the individual contribution of active FAK unresolved. The GO:0033629 IDA assigns the inhibitory direction to FAK, while the GO:0033634 IDA specifies an intercellular adhesion assay. Both are marked over-annotated on those distinct grounds. QuickGO, checked 2026-12-30, maps obsolete GO:0033630 to GO:0045785, positive regulation of cell adhesion. Its scope includes matrix adhesion, but the phosphatase intervention cannot isolate FAK well enough to propose that replacement as an IDA. [PMID:10655584, Figures 2–5](https://www.nature.com/articles/ncb0200_62)
 
 ## 2026-11-29 mechanobiology alignment
 
@@ -130,3 +129,17 @@ could still exert fluctuating traction on 4.1 kPa gels. These stiffness values
 describe that experiment. The established FAK kinase and paxillin adaptor steps
 in the integrin module supply the signaling context for this rigidity-dependent
 output. [Plotnikov et al., Figures 4 and 6](https://pubmed.ncbi.nlm.nih.gov/23260139/) · [Integrin–FAK–SRC module](../../../modules/integrin_fak_src_signaling.yaml)
+
+## Talin binding and force at individual adhesions
+
+The original interaction study recovered FAK with the chicken talin head in a hamster-cell extract. [source: PMID:9786953 "The GST-chicken talin 1-435 fusion (GST-CT) was made by ligating a BamHI/EcoRI fragment from chicken talin clone A14 into BamHI/EcoRI-digested pGEX-2T (Pharmacia Biotech Inc.)."] (Methods and Figure 4) [source: PMID:9786953 "To confirm and characterize further the interaction between talin and layilin, we tested the ability of GST fusion proteins containing either talin or layilin sequences to bind layilin or talin, respectively, in detergent extracts from CHO cells."] [source: PMID:9786953 "We examined the material bound to the talin and control fibronectin GST-fusions for the presence of other focal contact proteins, and found that FAK bound to talin's NH2-terminal domain (Fig. 4 b, top)."] Lawson et al. then tested the interface directly with translated FAK and a talin fragment. [source: PMID:22270917 "In a direct binding assay, in vitro translated full-length WT but not FAK E1015A formed a complex with the GST-talin F2-F3 FERM domain (Fig. 3 E)."] (Figure 3E)
+
+Zhou et al. measured local traction and FAK staining on fibronectin microposts. In mouse fibroblasts the two FAK signals scaled with traction on stiff posts. Human mesenchymal stem cells also showed this correlation. [source: PMID:33883558 "Mouse embryonic fibroblasts (MEFs) were cultured overnight on fibronectin-coated mPADs of either soft (5 kPa) or stiff (14 kPa) elastic modulus."] (Figure 1 and Supplementary Figure 4) [source: PMID:33883558 "Strikingly, tFAK and pY397-FAK levels both increase linearly with traction force at FAs for cells on stiff substrates (linear regression force-tFAK P < 0.0001; force-pY397-FAK P < 0.0001, Fig. 1r, s), but there is no relationship between force and tFAK (P = 0.1230) or force and pY397-FAK (P = 0.1072) on soft substrates (Fig. 1p, q)."] [source: PMID:33883558 "The linear relationships for force-tFAK and force-pY397-FAK were observed across multiple cells (Supplementary Fig. 3), as well as in human mesenchymal stem cells (Supplementary Fig. 4)."]
+
+The mutant comparison was performed in FAK-null fibroblasts. Wild-type FAK showed local force-dependent recruitment and Tyr397 phosphorylation. E1015A disrupted both relationships despite comparable averages. [source: PMID:33883558 "We next evaluated the role of FAK functional sites on force-FAK signaling coupling using FAK-null fibroblasts expressing eGFP-FAK wild-type (WT) and mutant constructs (Fig. 2j) on stiff (14 kPa) mPADs."] (Figure 2J–N) [source: PMID:33883558 "Consistent with results for wild-type MEFs (Fig. 1r, s), WT FAK-expressing FAK-null cells exhibit force-tFAK and force-pY397-FAK linear relationships (Fig. 2k, l, linear regression force-tFAK P < 0.0001; force-pY397-FAK P < 0.0001)."] [source: PMID:33883558 "In contrast, FAK-null cells expressing the talin-binding mutant FAK E1015A do not show linear coupling between force and tFAK (Fig. 2m, P = 0.0607) and force and pY397-FAK (Fig. 2n, P = 0.0619) at individual FAs, even though the average levels of total traction force (P = 0.0721), tFAK localization (P > 0.9999), and pY397-FAK (P = 0.2785) are not different between WT and E1015A FAK-expressing cells (Supplementary Fig. 8, 9)."]
+
+Pulling on fibronectin-coated beads provided an independent test of the phosphorylation response. The phosphorylated fraction of bead-associated FAK increased with applied force for the wild-type rescue. The E1015A rescue still responded to bead adhesion, with no significant linear dependence on the applied force. [source: PMID:33883558 "After incubating adherent cells with fibronectin-coated magnetic beads for 40 min, a permanent magnet was placed at a defined height over the cells for 10 min to apply external tensile forces to FAs associated with the magnetic beads."] (Figure 4B–D) [source: PMID:33883558 "For cells expressing WT FAK, incubation of beads with no applied magnetic force results in a significant increase in pY397-FAK/tFAK levels compared to suspension cells (Fig. 4b, P = 0.0013). Importantly, the levels of pY397-FAK/tFAK increase linearly with applied magnetic force (Fig. 4b, linear regression P = 0.0489)."] [source: PMID:33883558 "For FAK-null cells expressing the E1015A talin-binding FAK mutant, incubation of beads with no applied magnetic force results in a significant increase in pY397-FAK/tFAK levels compared to suspension cells (Fig. 4d, P = 0.0158). However, there is no relationship between applied magnetic force and pY397-FAK/tFAK levels (Fig. 4d, P = 0.0578)."] The load was applied to an adhesion complex. These experiments establish a talin-dependent step in integrin signaling and leave the identity of the first molecular force sensor open. They do not test muscle stretch. The human stem-cell observation alone does not establish the mutant mechanism in human cells.
+
+For these experiments, the signaling step belongs under the existing integrin-mediated signaling annotation (GO:0007229). Substrate traction correlates with FAK in human cells, and the talin-interface test establishes dependence in mouse fibroblasts. The phenotype of a mutant expressed in those fibroblasts does not establish direct detection by human FAK. An exact-term QuickGO comparison on 2026-12-30 found no GO:0071260 (cellular response to mechanical stimulus) annotation on human PTK2B (Q14289), SRC (P12931) or paxillin (P49023). The separate human L994E durotaxis experiment tests the paxillin interface. [source: PMID:40925952 "Introducing this L994E FAK mutation into human lung fibroblasts significantly impaired durotaxis in vitro (Fig. 4e), confirming its role in mechanosensing."] (Figure 4E) A general response row would add little to the existing kinase and adhesion mechanisms in this review.
+
+Falcon and its Perplexity fallback were unavailable for this session. The evidence assessment above uses the cached primary papers.

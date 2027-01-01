@@ -11,8 +11,7 @@ and is not named as provider-generated deep research.
 ABTB3 (UniProt A6QL63; synonym BTBD11) encodes ankyrin repeat- and BTB/POZ
 domain-containing protein 3. UniProt lists the protein as reviewed, 1104 amino
 acids, with ankyrin repeats, a BTB/POZ domain, a BACK domain, a histone-fold
-signature, and five annotated isoforms [UniProt:A6QL63 "RecName: Full=Ankyrin
-repeat- and BTB/POZ domain-containing protein 3;"].
+signature, and five annotated isoforms [source: file:human/ABTB3/ABTB3-uniprot.txt "RecName: Full=Ankyrin repeat- and BTB/POZ domain-containing protein 3;"].
 
 The PANTHER family fetched during `just fetch-gene human ABTB3` is PTHR46071,
 `Ankyrin repeat and BTB/POZ domain-containing protein`. The reviewed entries in
@@ -23,32 +22,22 @@ Abtb2, and zebrafish abtb3a/abtb3b, supporting conserved ABTB2/3 family context.
 
 The key functional study is the mouse Btbd11 Cell Reports paper by Bygrave et
 al. 2023 [PMID:37261953]. It identifies Btbd11 as an inhibitory
-interneuron-specific postsynaptic protein: [PMID:37261953 "identifying Btbd11
-as an inhibitory interneuron-specific, synapse-enriched protein"]. The abstract
-states that Btbd11 is conserved and binds Psd-95: [PMID:37261953 "Btbd11 is
-highly conserved across species and binds to core postsynaptic proteins,
-including Psd-95."].
+interneuron-specific postsynaptic protein: [source: PMID:37261953 "identifying Btbd11 as an inhibitory interneuron-specific, synapse-enriched protein"]. The abstract
+states that Btbd11 is conserved and binds Psd-95: [source: PMID:37261953 "Btbd11 is highly conserved across species and binds to core postsynaptic proteins, including Psd-95."].
 
 The paper directly supports PDZ-domain binding. The results section states that
 Btbd11 has a PDZ-binding motif and that the conserved C-terminal region is
-important: [PMID:37261953 "Btbd11 contains a PDZ binding motif that interacts
-with PDZ1,2 of Psd-95"] and [PMID:37261953 "The C-terminal region of Btbd11 is
-highly conserved between species"]. The binding assays show dependence on the
-PDZ-binding motif: [PMID:37261953 "Btbd11 could pull down Psd-95-mCherry but
-only when the PBM was present"].
+important: [source: PMID:37261953 "Btbd11 contains a PDZ binding motif that interacts with PDZ1,2 of Psd-95"] and [source: PMID:37261953 "The C-terminal region of Btbd11 is highly conserved between species"]. The binding assays show dependence on the
+PDZ-binding motif: [source: PMID:37261953 "Btbd11 could pull down Psd-95-mCherry but only when the PBM was present"].
 
 The same paper supports glutamatergic synapse localization. Endogenous and
 tagged Btbd11 puncta colocalized with Psd-95 rather than gephyrin, and the paper
-summarizes the result as [PMID:37261953 "These data indicate that Btbd11 is
-localized at glutamatergic synapses."].
+summarizes the result as [source: PMID:37261953 "These data indicate that Btbd11 is localized at glutamatergic synapses."].
 
 Btbd11 also stabilizes Psd-95 at glutamatergic synapses. The relevant heading
-and FRAP result are [PMID:37261953 "Exogenous expression of Btbd11 stabilizes
-Psd-95 at glutamatergic synapses"] and [PMID:37261953 "Psd-95-mCherry FRAP was
-slower in the presence of overexpressed Btbd11"]. Knockout data support a
+and FRAP result are [source: PMID:37261953 "Exogenous expression of Btbd11 stabilizes Psd-95 at glutamatergic synapses"] and [source: PMID:37261953 "Psd-95-mCherry FRAP was slower in the presence of overexpressed Btbd11"]. Knockout data support a
 functional role in glutamatergic signaling onto PV interneurons:
-[PMID:37261953 "Knockout of Btbd11 decreased glutamatergic signaling onto
-parvalbumin-positive interneurons."].
+[source: PMID:37261953 "Knockout of Btbd11 decreased glutamatergic signaling onto parvalbumin-positive interneurons."].
 
 ## GO Review Implications
 

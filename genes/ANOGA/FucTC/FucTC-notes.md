@@ -4,13 +4,13 @@ AGAP000365 corresponds to reviewed UniProtKB Q7QF91 (FUTC_ANOGA). Europe PMC on 
 
 ## Substrate and native product
 
-The study expressed the three mosquito proteins separately in yeast. [PMID:26617287, “The three mosquito fucosyltransferase open reading frames (FucT6, FucTA and FucTC) required for the in vivo biosynthesis of the fucosylated N-glycan epitopes were identified in the Anopheles gambiae genome, cloned and recombinantly expressed in Pichia pastoris.”]
+The study expressed the three mosquito proteins separately in yeast. [source: PMID:26617287 "The three mosquito fucosyltransferase open reading frames (FucT6, FucTA and FucTC) required for the in vivo biosynthesis of the fucosylated N-glycan epitopes were identified in the Anopheles gambiae genome, cloned and recombinantly expressed in Pichia pastoris."]
 
-Purified FucTC distinguishes the two outer-branch acceptors from substrates for the core enzymes. [PMID:26617287, “In the case of the purified Lewis-type fucosyltransferase (AgFucTC), the stronger preference for the LacdiNAc (GalNAcβ1,4GlcNAc) over the LacNAc (Galβ1,4GlcNAc) motif was verified and no activity was determined towards GnGn, GnGnF3 or GnGnF6.”]
+Purified FucTC distinguishes the two outer-branch acceptors from substrates for the core enzymes. [source: PMID:26617287 "In the case of the purified Lewis-type fucosyltransferase (AgFucTC), the stronger preference for the LacdiNAc (GalNAcβ1,4GlcNAc) over the LacNAc (Galβ1,4GlcNAc) motif was verified and no activity was determined towards GnGn, GnGnF3 or GnGnF6."]
 
-Larval glycomics identified the native epitope. [PMID:26617287, “Thus, we demonstrate the presence of a sulphated N-glycan with an antennal β1,3-galactose capping the α1,3-fucosylated LacdiNAc motif.”]
+Larval glycomics identified the native epitope. [source: PMID:26617287 "Thus, we demonstrate the presence of a sulphated N-glycan with an antennal β1,3-galactose capping the α1,3-fucosylated LacdiNAc motif."]
 
-Sulphation order remains open. [PMID:26617287, “Also, due to a lack of the relevant sulphotransferase, we were also not able to investigate the recombinant AgFucTC activity towards acceptor substrates carrying anionic N-glycans in vitro in order to mimic the in vivo products observed in the glycomic analysis.”]
+Sulphation order remains open. [source: PMID:26617287 "Also, due to a lack of the relevant sulphotransferase, we were also not able to investigate the recombinant AgFucTC activity towards acceptor substrates carrying anionic N-glycans in vitro in order to mimic the in vivo products observed in the glycomic analysis."]
 
 ## Mapping and phylogeny
 
@@ -22,11 +22,11 @@ The accompanying source file preserves the current InterPro2GO, EC2GO and subcel
 
 The rule extracts record one matching input condition set for each ARBA rule. ARBA00085834 includes IPR001503, IPR031481 and PTHR48438:SF1. ARBA00028892 includes IPR001503, IPR031481 and IPR038577. These explain how the annotation was generated. The biochemical and native-glycan observations support the decisions.
 
-The expression host was Pichia pastoris GS115, and AgFucTC was purified from the His/FLAG construct. [PMID:26617287, “pPICZα vector constructs were linearised and used to transform Pichia pastoris GS115 competent cells followed by selection on YPDZeo plates [1% (w/v) yeast extract, 2% (w/v) peptone, 2% (w/v) agar, 2% (w/v) glucose, 100 μg/mL zeocin] plates.”] [PMID:26617287, “The concentrates were either mixed with pre-equilibrated 1 mL of Ni-NTA resin (Qiagen) in case of pPICZαHisFLAG constructs (AgFucT6 and AgFucTC) or with 6 mL of Affi-Gel Blue sepharose (Biorad) for the pPICZαFLAG construct (AgFucTA).”]
+The expression host was Pichia pastoris GS115, and AgFucTC was purified from the His/FLAG construct. [source: PMID:26617287 "pPICZα vector constructs were linearised and used to transform Pichia pastoris GS115 competent cells followed by selection on YPDZeo plates [1% (w/v) yeast extract, 2% (w/v) peptone, 2% (w/v) agar, 2% (w/v) glucose, 100 μg/mL zeocin] plates."] [source: PMID:26617287 "The concentrates were either mixed with pre-equilibrated 1 mL of Ni-NTA resin (Qiagen) in case of pPICZαHisFLAG constructs (AgFucT6 and AgFucTC) or with 6 mL of Affi-Gel Blue sepharose (Biorad) for the pPICZαFLAG construct (AgFucTA)."]
 
 ## LacNAc as a secondary acceptor
 
-Table I reports relative conversion of the two antennal substrates by purified AgFucTC. The column order is AgFucTA, AgFucT6, AgFucTC. [PMID:26617287, Table I, “GalGal ND 1% 59% (1F) βGNβGN 1% 1% 70% (2F)”]. The 59% LacNAc conversion and the much lower activity of the core enzymes on that acceptor support a genuine secondary activity. The percentages describe product formation at the assay endpoint.
+Table I reports relative conversion of the two antennal substrates by purified AgFucTC. The column order is AgFucTA, AgFucT6, AgFucTC. [PMID:26617287, Table I; not found word for word in our copy: GalGal ND 1% 59% (1F) βGNβGN 1% 1% 70% (2F)]. The 59% LacNAc conversion and the much lower activity of the core enzymes on that acceptor support a genuine secondary activity. The percentages describe product formation at the assay endpoint.
 
 UniProt Q7QF91 also records the experimental EC assignment in its description, `DE            EC=2.4.1.152 {ECO:0000269|PubMed:26617287};`. The FUNCTION and CATALYTIC ACTIVITY passages give the corresponding substrate and reaction.
 

@@ -16,7 +16,7 @@ of product inhibition by G6P. This makes it a physiological glucose sensor: its
 activity varies steeply across the physiological blood-glucose range, so it sets the
 threshold for glucose-stimulated insulin secretion in the beta cell and controls
 hepatic glucose uptake/glycogen synthesis in the liver
-[PMID:7742312 "KM=6.03 mM for glucose"; UniProt "GCK acts as a glucose sensor in the pancreatic beta cell"].
+[source: file:human/GCK/GCK-uniprot.txt "KM=6.03 mM for glucose"] (PMID:7742312) [source: file:human/GCK/GCK-uniprot.txt "GCK acts as a glucose sensor in the pancreatic beta cell"] (UniProt) (PMID:7742312).
 
 ## Regulation and localization
 
@@ -77,7 +77,7 @@ hepatic glucose uptake/glycogen synthesis in the liver
 - **Mitochondrion corrected.** The earlier notes treated GO:0005739 as hexokinase-family
   over-propagation. That was wrong for the ISS row: its source UniProtKB:P17712 is HXK4_RAT
   (rat glucokinase itself), whose mitochondrion location rests on rat liver fractionation
-  [PMID:16542652 "We confirmed association of glucokinase immunoreactivity with rat liver mitochondria using Percoll gradient centrifugation"]
+  [source: PMID:16542652 "We confirmed association of glucokinase immunoreactivity with rat liver mitochondria using Percoll gradient centrifugation"]
   (following Danial et al. 2003, BAD-glucokinase mitochondrial complex). Both mitochondrion
   rows (ISS, IEA) are now KEEP_AS_NON_CORE: a minor pool, not the main compartment.
   The IBA "cytoplasmic side of mitochondrial outer membrane" stays MARK_AS_OVER_ANNOTATED

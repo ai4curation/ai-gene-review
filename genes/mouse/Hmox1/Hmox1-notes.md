@@ -8,22 +8,16 @@ distinct GO terms; every row carries its own review block, and all rows sharing 
 Heme oxygenase 1, the inducible isozyme of the rate-limiting enzyme of heme catabolism: a 289-residue,
 tail-anchored single-pass type IV membrane protein of the endoplasmic reticulum whose helical catalytic body
 (1-266) faces the cytosol and whose C-terminal helix (267-289) anchors it and drives the oligomers its
-stability and activity need [file:mouse/Hmox1/Hmox1-uniprot.txt "Single-pass type IV membrane protein";
-"The transmembrane domain is necessary for its oligomerization."]. It cleaves the alpha-methene bridge of
+stability and activity need [source: file:mouse/Hmox1/Hmox1-uniprot.txt "Single-pass type IV membrane protein"] [source: file:mouse/Hmox1/Hmox1-uniprot.txt "The transmembrane domain is necessary for its oligomerization."]. It cleaves the alpha-methene bridge of
 heme b with three O2 and three pairs of electrons from NADPH-cytochrome P450 reductase, releasing carbon
 monoxide and ferrous iron and leaving biliverdin IXalpha (EC 1.14.14.18, Rhea:21764). In macrophages it
 performs the bulk of heme-iron recycling, acting on heme delivered to the cytosol by SLC48A1/HRG1
-[PMID:31571584 "Our results establish a direct role for SLC48A1 in transporting heme from the phagolysosomal
-compartments to the cytosol for degradation by HMOX1."]; Hmox1-null mice are anaemic and hypoferremic while
-loading hepatic and renal iron [PMID:9380735 "Hmox1-deficient adult mice developed an anemia associated with
-abnormally low serum iron levels, yet accumulated hepatic and renal iron that contributed to macromolecular
-oxidative damage, tissue injury, and chronic inflammation"]. Because its three products are cytoprotective,
+[source: PMID:31571584 "Our results establish a direct role for SLC48A1 in transporting heme from the phagolysosomal compartments to the cytosol for degradation by HMOX1."]; Hmox1-null mice are anaemic and hypoferremic while
+loading hepatic and renal iron [source: PMID:9380735 "Hmox1-deficient adult mice developed an anemia associated with abnormally low serum iron levels, yet accumulated hepatic and renal iron that contributed to macromolecular oxidative damage, tissue injury, and chronic inflammation"]. Because its three products are cytoprotective,
 its strong stress induction (heme, cadmium, arsenite, phorbol ester, hypoxia, heat, cytokines, infection)
 protects against oxidants, apoptosis and ferroptosis, restrains inflammatory cytokine output, modulates
 autophagy, lowers blood pressure through CO and supports angiogenesis. A cleaved soluble form enters the
-nucleus and activates oxidant-responsive transcription factors without catalysing anything [PMID:17430897
-"HO-1 protein, whether it was enzymatically active or not, mediated activation of oxidant-responsive
-transcription factors, including activator protein-1."].
+nucleus and activates oxidant-responsive transcription factors without catalysing anything [source: PMID:17430897 "HO-1 protein, whether it was enzymatically active or not, mediated activation of oxidant-responsive transcription factors, including activator protein-1."].
 
 ## Sources read
 
@@ -107,11 +101,10 @@ No reference title read `TODO: Fetch title`, so no titles needed filling.
   oxidation, heme catabolic process, intracellular and organismal iron homeostasis, protein
   homodimerization activity, and the endoplasmic reticulum and its membrane. The ER row is accepted rather
   than refined or called general, per the organelle policy: the organelle term remains informative beside the
-  membrane term, and each propagated row was traced to direct human ER evidence [PMID:22419571 "we determined
-  that heme-oxygenase 1 is membrane-bound and faces the cytosol in non-activated macrophages in vivo"].
+  membrane term, and each propagated row was traced to direct human ER evidence [source: PMID:22419571 "we determined that heme-oxygenase 1 is membrane-bound and faces the cytosol in non-activated macrophages in vivo"].
 - **REMOVE (3 rows).** One is the bare `GO:0005515` protein binding IPI, removed under the sanctioned
   protein-binding policy; the partner is FLVCR2/MFSD7C (UniProtKB:Q91X85) and the interaction is not doubted
-  [PMID:32973183 "In contrast, interaction between HMOX1 and MFSD7C was enhanced by heme treatment."]. The
+  [source: PMID:32973183 "In contrast, interaction between HMOX1 and MFSD7C was enhanced by heme treatment."]. The
   other two are wrong-reaction assertions reaching mouse by automated rat transfer: `GO:0004630` D-type
   glycerophospholipase activity (a hydrolase; the donor row is keyed to a Dahl-rat arteriole study,
   PubMed 12511545) and the obsolete `GO:0052869` arachidonate omega-hydroxylase activity (P450 chemistry; the
@@ -119,21 +112,14 @@ No reference title read `TODO: Fetch title`, so no titles needed filling.
   oxygenase). Both carry a `propagation_review` and a `CHECK` source defect to RGD.
 - **MODIFY (2 rows).** Both are lateral corrections, not refinements. `GO:0001525` angiogenesis becomes
   `GO:0045766` positive regulation of angiogenesis: the enzyme is not part of the vessel-building machinery,
-  and the donor evidence is dependence of angiogenesis on HO-1 expression [PMID:12239590 "Our results
-  demonstrated for the first time, that prolactin-mediated angiogenesis and cell proliferation was dependent
-  on HO-1 gene expression."]. `GO:0043065` positive regulation of apoptotic process becomes `GO:0043066`
-  negative regulation: the MGI row's own paper reports the opposite sign [PMID:20705711 "In HO-1(-/-) PTC,
-  however, we observed significantly higher levels of basal autophagy, impaired progression of autophagy, and
-  increased apoptosis after cisplatin."], with a PROBABLE `CHECK` defect to MGI.
+  and the donor evidence is dependence of angiogenesis on HO-1 expression [source: PMID:12239590 "Our results demonstrated for the first time, that prolactin-mediated angiogenesis and cell proliferation was dependent on HO-1 gene expression."]. `GO:0043065` positive regulation of apoptotic process becomes `GO:0043066`
+  negative regulation: the MGI row's own paper reports the opposite sign [source: PMID:20705711 "In HO-1(-/-) PTC, however, we observed significantly higher levels of basal autophagy, impaired progression of autophagy, and increased apoptosis after cisplatin."], with a PROBABLE `CHECK` defect to MGI.
 - **MARK_AS_OVER_ANNOTATED (7 rows, 5 terms).**
   - *An enzyme typed as a structural component.* `GO:0005198` structural molecule activity (IEA and ISO): the
     human IMP behind them is the oligomerisation paper, whose result is already expressed accurately on the
-    homodimerization rows [PMID:19556236 "these data suggest that oligomerization, driven by TMS-TMS
-    interactions, is crucial for the stabilization and function of HO-1 in the ER"].
+    homodimerization rows [source: PMID:19556236 "these data suggest that oligomerization, driven by TMS-TMS interactions, is crucial for the stabilization and function of HO-1 in the ER"].
   - *The wrong direction from one paper.* `GO:0048661` positive regulation of smooth muscle cell
-    proliferation (IEA and ISO): the human IDA source reports growth inhibition only [PMID:17600318 "the HO-1
-    inhibitor, ZnPP-IX, partly reversed the growth-inhibitory effects of BMP4, and overexpression of HO-1 in
-    PASMCs inhibited serum-stimulated [3H]-thymidine incorporation"], and the negative-direction rows from the
+    proliferation (IEA and ISO): the human IDA source reports growth inhibition only [source: PMID:17600318 "the HO-1 inhibitor, ZnPP-IX, partly reversed the growth-inhibitory effects of BMP4, and overexpression of HO-1 in PASMCs inhibited serum-stimulated [3H]-thymidine incorporation"], and the negative-direction rows from the
     same paper are kept.
   - *The wrong apoptotic pathway.* `GO:0008630` intrinsic apoptotic signaling pathway in response to DNA
     damage: the rat IDA (PubMed 11854317) describes CO-dependent germ-cell apoptosis with Fas ligand
@@ -156,7 +142,7 @@ No reference title read `TODO: Fetch title`, so no titles needed filling.
   evolved to perform.
 - **Both autophagy directions kept.** `GO:0016239` and `GO:0016242` come from the same mouse IMP and the paper
   supports both: HO-1-null cells show more basal autophagy but impaired progression of the response
-  [PMID:20705711 "These findings demonstrate that HO-1 inhibits autophagy"], which is why MGI made both rows
+  [source: PMID:20705711 "These findings demonstrate that HO-1 inhibits autophagy"], which is why MGI made both rows
   with the cautious `acts_upstream_of_or_within` qualifier.
 
 ### Source defects filed (4)

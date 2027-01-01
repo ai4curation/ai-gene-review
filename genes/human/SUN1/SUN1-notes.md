@@ -4,11 +4,11 @@
 
 Sources: UniProt O94901, cached GOA-cited publications, PMID:19874786, PMID:17724119, SUN1-deep-research-falcon.md.
 
-- Type II INM protein [PMID:17724119 "Topological analyses indicate that Sun1 is a type II integral protein of the INM"].
-- Binds KASH of nesprins 1-3 [PMID:18396275 "the KASH domains of Nesprins 1, 2 and 3 interact promiscuously with luminal domains of Sun1 and Sun2"].
-- SUN1-KASH1/4/5 6:6 structures [PMID:33393904 "SUN1-KASH4, SUN1-KASH5, and SUN1-KASH1 form 6:6 complexes in solution"]; SUN1-KASH6 9:6 [PMID:38291267].
-- Nucleokinesis/INM, redundant with SUN2 [PMID:19874786 "We show that SUN1 and SUN2 redundantly form complexes with Syne-2 to mediate the centrosome-nucleus coupling during both INM and radial neuronal migration in the cerebral cortex"].
-- NPC distribution [PMID:17724119 "Cells that are either depleted of Sun1 by RNA interference or that overexpress dominant-negative Sun1 fragments exhibit clustering of NPCs"].
+- Type II INM protein [source: PMID:17724119 "Topological analyses indicate that Sun1 is a type II integral protein of the INM"].
+- Binds KASH of nesprins 1-3 [source: PMID:18396275 "the KASH domains of Nesprins 1, 2 and 3 interact promiscuously with luminal domains of Sun1 and Sun2"].
+- SUN1-KASH1/4/5 6:6 structures [source: PMID:33393904 "SUN1-KASH4, SUN1-KASH5, and SUN1-KASH1 form 6:6 complexes in solution"]; SUN1-KASH6 9:6 [PMID:38291267].
+- Nucleokinesis/INM, redundant with SUN2 [source: PMID:19874786 "We show that SUN1 and SUN2 redundantly form complexes with Syne-2 to mediate the centrosome-nucleus coupling during both INM and radial neuronal migration in the cerebral cortex"].
+- NPC distribution [source: PMID:17724119 "Cells that are either depleted of Sun1 by RNA interference or that overexpress dominant-negative Sun1 fragments exhibit clustering of NPCs"].
 - Deep research (Falcon) agrees: core = LINC INM anchor; also NPC/mRNA export (NXF1), meiotic telomere tethering via KASH5, laminopathy modifier. Used as retrieval support only.
 
 Term notes
@@ -37,17 +37,14 @@ Term notes
 ## 2026-12-18 Nuclear positioning and cell-generated traction
 
 Ueda et al. measured the force HeLa cells exerted on deformable silicone. SUN1 depletion reduced
-substrate wrinkling and impaired vinculin recruitment to focal adhesions [PMID:35663386 "the loss of
-SUN1 suppressed the formation of wrinkles, indicating the significantly decreased contractile forces in
-SUN1-depleted cells"]. This identifies a role in generating traction. The rat mandibular loading
+substrate wrinkling and impaired vinculin recruitment to focal adhesions [source: PMID:35663386 "the loss of SUN1 suppressed the formation of wrinkles, indicating the significantly decreased contractile forces in SUN1-depleted cells"]. This identifies a role in generating traction. The rat mandibular loading
 experiment that underlies the human GO:0009612 projection measured the abundance of SUN1 in tissue
 [PMID:24036726]. Neither measurement establishes a loading-evoked activity of SUN1.
 
 Zhu et al. used centrifugation to separate the two directions of homeostatic nuclear positioning in
 mouse wound-edge fibroblasts. Human SUN1 restored forward recentering after Sun1 knockdown. This
 movement depends on nesprin-2G, dynein and microtubules. The study also tested the positioning
-mechanism in undisturbed cells [PMID:28988861 "Both activities were necessary to maintain nuclear
-position in uncentrifuged cells."]. Paralog specificity in this assay is compatible with overlapping
+mechanism in undisturbed cells [source: PMID:28988861 "Both activities were necessary to maintain nuclear position in uncentrifuged cells."]. Paralog specificity in this assay is compatible with overlapping
 SUN1 and SUN2 functions during cortical neuronal migration [PMID:19874786].
 
 ## 2026-12-30 Nuclear pore positioning under basal and loaded conditions

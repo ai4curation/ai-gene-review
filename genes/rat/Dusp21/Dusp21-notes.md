@@ -6,7 +6,7 @@
 - Only one rat experimental row: GO:0005759 mitochondrial matrix IDA from
   PMID:18385140 (Rardin et al. 2008), full text read. Rat testis mitochondria,
   gradient-purified (calreticulin removed), DSP21 peripheral to the IM on the matrix
-  side [PMID:18385140 "DSP21 is localized to mitochondria in testis tissue where it peripherally associates with the IM within the matrix compartment"].
+  side [source: PMID:18385140 "DSP21 is localized to mitochondria in testis tissue where it peripherally associates with the IM within the matrix compartment"].
 - Activity: murine recombinant DSP21 pNPP kinetics and C-to-S loss of activity
   (PMID:18385140); human DUSP21 pTyr > pThr on MAPK peptides (PMID:12408986, abstract);
   STAT3 dephosphorylation in vitro (PMID:39961235, abstract). Core MF chosen as

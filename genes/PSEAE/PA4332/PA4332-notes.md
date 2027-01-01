@@ -10,24 +10,19 @@ helices (see wspR-notes.md).
 
 - Merritt et al. 2007 (PMID:17586642). Cached copy abstract only; full text
   (PMC2168701) read on the PMC web page, excerpts verbatim below. SadC is an
-  inner-membrane DGC [PMID:17586642 "SadC (PA4332), an inner membrane-localized
-  diguanylate cyclase"]. The deletion is defective in biofilm formation and
-  hyperswarms; multicopy sadC promotes sessility [PMID:17586642 "Deletion of the
-  sadC gene results in a strain that is defective in biofilm formation and a
-  hyperswarmer, while multicopy expression of this gene promotes sessility."].
+  inner-membrane DGC [source: PMID:17586642 "SadC (PA4332), an inner membrane-localized diguanylate cyclase"]. The deletion is defective in biofilm formation and
+  hyperswarms; multicopy sadC promotes sessility [source: PMID:17586642 "Deletion of the sadC gene results in a strain that is defective in biofilm formation and a hyperswarmer, while multicopy expression of this gene promotes sessility."].
   It is also deficient in EPS production and has altered flagellar reversals.
   DGC activity: about 10-fold more c-di-GMP on overexpression, and a chimera
   carrying the SadC GGDEF domain makes c-di-GMP in vitro.
 - McCarthy et al. 2017 (PMID:28263305; abstract only). WarA, a c-di-GMP-binding
   methyltransferase in the LPS O-antigen pathway, is a SadC partner
-  [PMID:28263305 "Here, we identify an unrecognized SadC partner, WarA"]. Source
+  [source: PMID:28263305 "Here, we identify an unrecognized SadC partner, WarA"]. Source
   of the GO:0005515 EXP row.
 - Chen et al. 2016 (PMID:26991003; full text cached). The paper is about
   arsenate resistance by GAPDH and the efflux permease ArsJ; SadC, PA4332,
   c-di-GMP and biofilms are not mentioned (grep of the cached text). The
-  abstract states the subject outright [PMID:26991003 "Synergistic interaction of
-  glyceraldehydes-3-phosphate dehydrogenase and ArsJ, a novel organoarsenical
-  efflux permease, confers arsenate resistance."]. The PseudoCAP IDA of
+  abstract states the subject outright "Synergistic interaction of glyceraldehydes-3-phosphate dehydrogenase and ArsJ, a novel organoarsenical efflux permease, confers arsenate resistance." (PMID:26991003). The PseudoCAP IDA of
   GO:1900192 citing it is a wrong reference (CONFIRMED). The intended paper is
   unknown; the term itself is supported by PMID:17586642.
 - Kulasakara et al. 2006 (PMID:16477007): PA4332 gave no detectable c-di-GMP in

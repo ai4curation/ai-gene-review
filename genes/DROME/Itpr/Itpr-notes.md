@@ -38,36 +38,24 @@ only P29993), so the review covers every GOA row on the gene (51 rows).
 
 ## Channel biochemistry
 
-- Cloned fly receptor binds IP3 [PMID:1322910 "The polypeptide encoded by the cDNA was functionally
-  expressed and showed characteristic InsP3-binding activity."]. Fly has one IP3R gene
-  [PMID:16216922 "Drosophila possesses a single insect-specific InsP3 receptor isoform"].
+- Cloned fly receptor binds IP3 [source: PMID:1322910 "The polypeptide encoded by the cDNA was functionally expressed and showed characteristic InsP3-binding activity."]. Fly has one IP3R gene
+  [source: PMID:16216922 "Drosophila possesses a single insect-specific InsP3 receptor isoform"].
 - Single-channel recordings of the head and embryo splice forms in planar bilayers
-  [PMID:15189860 "the major functional properties of DmInsP(3)R (conductance, gating, and
-  sensitivity to InsP(3) and Ca(2+)) are remarkably conserved with the mammalian InsP(3)R1"];
-  a coupling-domain mutant changes Ca2+ regulation [PMID:15189860 "wc703 channels have increased
-  sensitivity to modulation by Ca(2+)"]. So the fly channel is gated by IP3 and regulated by
+  [source: PMID:15189860 "the major functional properties of DmInsP(3)R (conductance, gating, and sensitivity to InsP(3) and Ca(2+)) are remarkably conserved with the mammalian InsP(3)R1"];
+  a coupling-domain mutant changes Ca2+ regulation [source: PMID:15189860 "wc703 channels have increased sensitivity to modulation by Ca(2+)"]. So the fly channel is gated by IP3 and regulated by
   cytosolic Ca2+, as mammalian IP3Rs are; IP3Rs have no EF-hand, and the Ca2+ sites in mammalian
   cryo-EM structures are in the cytoplasmic region (seed PMID:37898605 on human ITPR3).
-- IP3 injection releases Ca2+ in syncytial embryos [PMID:16216922 "Fig. 3 A shows that InsP3
-  receptors are functional in early embryos; the microinjection of InsP3 leads to calcium
-  release."].
+- IP3 injection releases Ca2+ in syncytial embryos [source: PMID:16216922 "Fig. 3 A shows that InsP3 receptors are functional in early embryos; the microinjection of InsP3 leads to calcium release."].
 - GPCR-PLC coupling in S3 cells: the GBP cytokine raises Ins(1,4,5)P3 and its Ca2+ mobilisation needs
-  Itpr [PMID:22928859 "The addition of dsRNA (double-stranded RNA) to knock down expression of the
-  Drosophila Ins(1,4,5)P3 receptor almost completely eliminated mobilization of intracellular Ca2+
-  stores by dGBP."]. In the prothoracic gland a Gq-PLC-IP3R axis controls ecdysone release
-  [PMID:26544939 "these results indicate that the calcium mobilization from intracellular stores
-  through IP3R is regulated by GPCR(s) in the PG"].
+  Itpr [source: PMID:22928859 "The addition of dsRNA (double-stranded RNA) to knock down expression of the Drosophila Ins(1,4,5)P3 receptor almost completely eliminated mobilization of intracellular Ca2+ stores by dGBP."]. In the prothoracic gland a Gq-PLC-IP3R axis controls ecdysone release
+  [source: PMID:26544939 "these results indicate that the calcium mobilization from intracellular stores through IP3R is regulated by GPCR(s) in the PG"].
 
 ## Localization
 
 - ER: GFP-IP3R (functional; rescues the null) labels intracellular membranes and is used as a
-  smooth-ER marker in neurons [PMID:27605706 "we generated an additional SER marker, a GFP-tagged
-  IP3 receptor (UAS-GFP-IP3R)"]; [PMID:27605706 "Thus the tagged IP3R is functional."]; it moves to
-  regenerating axon tips with the smooth ER [PMID:27605706 "After axotomy, GFP-IP3R was often seen to
-  accumulate near the regenerating axon tip"].
-- Muscle: protein in proliferating myoblasts [PMID:7556937 "Our results suggest that in Drosophila
-  the IP3 signalling pathway is used during muscle development, primarily when myoblasts undergo
-  rapid multiplication, in both embryos and pupae."]; mRNA abundant in legs and thorax
+  smooth-ER marker in neurons [source: PMID:27605706 "we generated an additional SER marker, a GFP-tagged IP3 receptor (UAS-GFP-IP3R)"]; [source: PMID:27605706 "Thus the tagged IP3R is functional."]; it moves to
+  regenerating axon tips with the smooth ER [source: PMID:27605706 "After axotomy, GFP-IP3R was often seen to accumulate near the regenerating axon tip"].
+- Muscle: protein in proliferating myoblasts [source: PMID:7556937 "Our results suggest that in Drosophila the IP3 signalling pathway is used during muscle development, primarily when myoblasts undergo rapid multiplication, in both embryos and pupae."]; mRNA abundant in legs and thorax
   (PMID:1322910); muscle-specific RNAi reduces mitochondrial Ca2+ uptake (UniProt DISRUPTION
   PHENOTYPE, PMID:28726639). Together these place the receptor in the muscle ER (the sarcoplasmic
   reticulum), but no fly study names the SR or co-stains an SR marker.
@@ -75,10 +63,8 @@ only P29993), so the review covers every GOA row on the gene (51 rows).
 
 ## Physiology (Ca2+ release in specific cells)
 
-- Flight: mutants flightless; rescued in aminergic neurons [PMID:15356199 "Drosophila mutants for
-  the inositol 1,4,5-trisphosphate (InsP(3)) receptor gene (itpr) are flightless."];
-  [PMID:16899722 "In Drosophila, InsP3R activity is required in aminergic interneurons during pupal
-  development for normal flight behavior."]; insulin-producing neurons also rescue
+- Flight: mutants flightless; rescued in aminergic neurons [source: PMID:15356199 "Drosophila mutants for the inositol 1,4,5-trisphosphate (InsP(3)) receptor gene (itpr) are flightless."];
+  [source: PMID:16899722 "In Drosophila, InsP3R activity is required in aminergic interneurons during pupal development for normal flight behavior."]; insulin-producing neurons also rescue
   (PMID:20107057).
 - Larval feeding and growth via insulin-producing cells (PMID:19680544); adult obesity and
   hyperphagia (PMID:23471909); fat-body IP3R needed for starvation-induced lipolysis and Upd2
@@ -88,12 +74,8 @@ only P29993), so the review covers every GOA row on the gene (51 rows).
 - Autophagy in dying salivary glands (PMID:25306920); ethanol tolerance in perineurial glia
   (PMID:29444420); ER-to-mitochondria Ca2+ transfer in oxidative stress, with MCU (PMID:28726639);
   sugar taste (PMID:16540404).
-- Not phototransduction: [PMID:10833300 "These results indicate that InsP(3)R-mediated store
-  depletion does not underlie TRP and TRPL activation in Drosophila photoreceptors."];
-  [PMID:9208856 "demonstrate that phototransduction, a model PLC pathway thought to require InsP3R,
-  does not require InsP3R for signaling."]; [PMID:28660247 "we found no effect of IP3R RNAi or
-  mutation on photoreceptor responses or Ca2+ signals, indicating that the IP3R plays little or no
-  role in Drosophila phototransduction."].
+- Not phototransduction: [source: PMID:10833300 "These results indicate that InsP(3)R-mediated store depletion does not underlie TRP and TRPL activation in Drosophila photoreceptors."];
+  [source: PMID:9208856 "demonstrate that phototransduction, a model PLC pathway thought to require InsP3R, does not require InsP3R for signaling."]; [source: PMID:28660247 "we found no effect of IP3R RNAi or mutation on photoreceptor responses or Ca2+ signals, indicating that the IP3R plays little or no role in Drosophila phototransduction."].
 
 ## PAINT nodes (PTHR13715, PANTHER 19 tree)
 

@@ -18,33 +18,33 @@ PMID:33712997 (batokine review).
 - **Original characterisation.** Harari et al. 1999 cloned NRG4 and defined it as a growth
   factor acting through ERBB4: "Here we characterize a fourth neuregulin, NRG-4, that acts
   through ErbB-4" and stressed "the strict specificity of this growth factor to ErbB-4"
-  [PMID:10348342 "Here we characterize a fourth neuregulin, NRG-4, that acts through ErbB-4"],
-  [PMID:10348342 "the strict specificity of this growth factor to ErbB-4"]. The EGF-like
+  [source: PMID:10348342 "Here we characterize a fourth neuregulin, NRG-4, that acts through ErbB-4"],
+  [source: PMID:10348342 "the strict specificity of this growth factor to ErbB-4"]. The EGF-like
   domain peptide "can induce growth of interleukin-dependent cells ectopically expressing
   ErbB-4, but not cells expressing the other three ErbB proteins or their combinations"
-  [PMID:10348342 "A synthetic peptide encompassing the full-length EGF-like domain can induce growth of interleukin-dependent cells ectopically expressing ErbB-4, but not cells expressing the other three ErbB proteins or their combinations"].
+  [source: PMID:10348342 "A synthetic peptide encompassing the full-length EGF-like domain can induce growth of interleukin-dependent cells ectopically expressing ErbB-4, but not cells expressing the other three ErbB proteins or their combinations"].
 - **ERBB4-selective ligand.** UniProt: "Low affinity ligand for the ERBB4 tyrosine kinase
   receptor" and "Does not bind to the ERBB1, ERBB2 and ERBB3 receptors"
-  [file:human/NRG4/NRG4-uniprot.txt "Low affinity ligand for the ERBB4 tyrosine kinase receptor."].
+  [source: file:human/NRG4/NRG4-uniprot.txt "Low affinity ligand for the ERBB4 tyrosine kinase receptor."].
   Confirmed experimentally in colon: "NRG4 stimulated phosphorylation of ErbB4 but not other
   ErbB receptors, indicating that this is a specific response"
-  [PMID:23033483 "NRG4 stimulated phosphorylation of ErbB4 but not other ErbB receptors, indicating that this is a specific response"].
+  [source: PMID:23033483 "NRG4 stimulated phosphorylation of ErbB4 but not other ErbB receptors, indicating that this is a specific response"].
   So NRG4 activates ERBB4-ERBB4 homodimers (GO:0038138), not the ERBB2:ERBB3/ERBB3 route of NRG1/2.
 - **Topology / processing.** Pro-NRG4 is a single-pass type I transmembrane protein; the
   extracellular EGF-like domain (res 5–46) is released by proteolysis near the membrane as a
   secreted soluble growth factor. UniProt: "Proteolytic cleavage close to the plasma membrane
   on the external face leads to the release of the soluble growth factor form"
-  [file:human/NRG4/NRG4-uniprot.txt "release of the soluble growth factor form."]; the
+  [source: file:human/NRG4/NRG4-uniprot.txt "release of the soluble growth factor form."]; the
   membrane-bound pro-form "Does not seem to be active"; the processed Neuregulin-4 chain is
   "Secreted". "ERBB receptor binding is elicited entirely by the EGF-like domain."
 - **Survival (not proliferation) in epithelium.** In colonocytes NRG4 "enhanced cell survival
   but not proliferation or migration, and stimulated phosphorylation of the anti-apoptotic
-  mediator Akt but not ERK MAPK" [PMID:23033483 "in contrast to related ligands, NRG4 enhanced cell survival but not proliferation or migration, and stimulated phosphorylation of the anti-apoptotic mediator Akt but not ERK MAPK"];
+  mediator Akt but not ERK MAPK" [source: PMID:23033483 "in contrast to related ligands, NRG4 enhanced cell survival but not proliferation or migration, and stimulated phosphorylation of the anti-apoptotic mediator Akt but not ERK MAPK"];
   protective in experimental colitis and necrotizing enterocolitis, present in human breast milk
-  (McElroy 2014) [PMID:25216938 "Neuregulin-4 (NRG4) is an ErbB4-specific ligand that promotes epithelial cell survival"].
+  (McElroy 2014) [source: PMID:25216938 "Neuregulin-4 (NRG4) is an ErbB4-specific ligand that promotes epithelial cell survival"].
 - **Metabolic / endocrine role.** NRG4 is a brown-adipose-tissue-derived batokine that acts on
   liver to reduce hepatic steatosis and improve insulin sensitivity
-  [PMID:33712997 "In response to BAT thermogenic activation, batokines such as NRG4 and PLTP are released and act to reduce hepatic steatosis and improve insulin sensitivity"].
+  [source: PMID:33712997 "In response to BAT thermogenic activation, batokines such as NRG4 and PLTP are released and act to reduce hepatic steatosis and improve insulin sensitivity"].
   Expressed strongly in pancreas and brown fat (UniProt/HPA tissue-enhanced brain, pancreas).
 
 ## Annotation review summary

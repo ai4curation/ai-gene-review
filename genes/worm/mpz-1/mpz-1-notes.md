@@ -16,8 +16,7 @@
 
 - GO:0032794 GTPase activating protein binding (IPI, WB, PMID:22363657, with
   RHGF-2/Q22354): the partner is a RhoGEF, not a GAP
-  [PMID:22363657 "RHGF-2 GEF activity is specific to RHO-1, the C. elegans RhoA
-  homolog"]. The full text was read; nowhere is RHGF-2 described as a GAP. GO
+  [source: PMID:22363657 "RHGF-2 GEF activity is specific to RHO-1, the C. elegans RhoA homolog"]. The full text was read; nowhere is RHGF-2 described as a GAP. GO
   has no "guanyl-nucleotide exchange factor binding" term, so there is no
   correct sibling to repoint to. REMOVE, with a WRONG_TERM source defect
   (requested_change CHECK) for WormBase. The interaction itself is real.

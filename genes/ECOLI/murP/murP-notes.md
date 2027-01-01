@@ -10,14 +10,14 @@ No deep-research file. Sources: UniProt P77272, PMID:15060041 and PMID:15919996
   phosphocysteine) and EIIC type-1 domain (115-474, 10 TM helices); no EIIA domain
   (UniProt; PROSITE PS51098, PS01035, PS51103).
 - Requires the crr-encoded EIIA-Glc as phosphoryl donor, plus EI and HPr
-  [PMID:15060041 "MurP lacks an EIIA domain and was found to require the activity of the crr-encoded enzyme IIA-glucose (EIIA(Glc)), a component of the major glucose transport system for growth on MurNAc."].
+  [source: PMID:15060041 "MurP lacks an EIIA domain and was found to require the activity of the crr-encoded enzyme IIA-glucose (EIIA(Glc)), a component of the major glucose transport system for growth on MurNAc."].
 
 ### Function
 - Transports and phosphorylates MurNAc to cytoplasmic MurNAc 6-phosphate (EC 2.7.1.192)
-  [PMID:18723630 "The PTS translocates the amino sugar across the cell membrane while phosphorylating it, receiving the phosphate ultimately from phosphoenolpyruvate and yielding intracellular MurNAc-6-phosphate (MurNAc-6-P)."].
+  [source: PMID:18723630 "The PTS translocates the amino sugar across the cell membrane while phosphorylating it, receiving the phosphate ultimately from phosphoenolpyruvate and yielding intracellular MurNAc-6-phosphate (MurNAc-6-P)."].
 - ΔmurP cannot grow on MurNAc; complemented in trans [PMID:15060041].
 - Also takes up anhMurNAc but cannot phosphorylate it (1,6-anhydro ring blocks C6);
-  AnmK then phosphorylates it [PMID:18723630 "AnhydroMurNAc can also be taken up by MurP, but in contrast to MurNAc this sugar is not phosphorylated by the PTS"].
+  AnmK then phosphorylates it [source: PMID:18723630 "AnhydroMurNAc can also be taken up by MurP, but in contrast to MurNAc this sugar is not phosphorylated by the PTS"].
   GO has no anhMurNAc transport term; not annotated.
 - Inner membrane: His6-MurP isolated from membranes [PMID:15060041]; C-terminal
   PhoA/GFP topology mapping of the inner membrane proteome [PMID:15919996].

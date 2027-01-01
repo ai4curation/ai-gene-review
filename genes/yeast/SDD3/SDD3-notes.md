@@ -1,7 +1,7 @@
 # SDD3 (YOL098C / Q12496) — curation notes
 
 Journal for the AI GO-annotation review of the understudied ("dark") *S. cerevisiae*
-gene **SDD3**. Provenance recorded inline as `[PMID:xxxx "verbatim text"]`.
+gene **SDD3**. Provenance recorded inline as `[source: PMID:xxxx "verbatim text"]`.
 
 ## Identity
 

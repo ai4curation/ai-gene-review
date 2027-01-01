@@ -13,24 +13,24 @@
 
 ### Evidence from the S. oneidensis protein
 - AcnD + PrpF, but neither alone, complement an S. enterica prpD mutant on propionate
-  [PMID:14702315 "These results indicate that both acnD and prpF are required to complement a prpD strain of S. enterica ."].
+  [source: PMID:14702315 "These results indicate that both acnD and prpF are required to complement a prpD strain of S. enterica ."].
 - Substrates: citrate, cis-aconitate, 2-MC; not 2-MIC or isocitrate (dehydration half only)
-  [PMID:14702315 "AcnD used citrate, cis -aconitate, and 2-MC as substrates but not 2-MIC or isocitrate, indicating that, like PrpD ( 17 ), AcnD only catalyzes the first half of the aconitase-like reaction."].
-- 2-MC activity ~2.5x citrate [PMID:14702315 "The specific activity of AcnD for 2-MC was approximately 2.5-fold higher than that for citrate."].
-- Fe/S-dependent [PMID:14702315 "AcnD activity was only observed after anoxic reactivation with iron, sulfide, and reductant."];
+  [source: PMID:14702315 "AcnD used citrate, cis -aconitate, and 2-MC as substrates but not 2-MIC or isocitrate, indicating that, like PrpD ( 17 ), AcnD only catalyzes the first half of the aconitase-like reaction."].
+- 2-MC activity ~2.5x citrate [source: PMID:14702315 "The specific activity of AcnD for 2-MC was approximately 2.5-fold higher than that for citrate."].
+- Fe/S-dependent [source: PMID:14702315 "AcnD activity was only observed after anoxic reactivation with iron, sulfide, and reductant."];
   conserves the three cluster-ligating Cys of mitochondrial aconitase
-  [PMID:14702315 "including the three cysteine residues that coordinate the 4Fe/4S cluster of mAcn"].
+  [source: PMID:14702315 "including the three cysteine residues that coordinate the 4Fe/4S cluster of mAcn"].
 - Cannot replace aconitase in the TCA cycle
-  [PMID:14702315 "Hence, it was concluded that the acnD and prpF genes cannot compensate for the lack of aconitase activity required for a functional TCA cycle of S. enterica , at least not to the level required for growth on pyruvate."].
+  [source: PMID:14702315 "Hence, it was concluded that the acnD and prpF genes cannot compensate for the lack of aconitase activity required for a functional TCA cycle of S. enterica , at least not to the level required for growth on pyruvate."].
 
 ### Product identity (disputed)
 - 2004: 13C-NMR peak of the AcnD product matched the PrpD product (2-methyl-cis-aconitate)
-  [PMID:14702315 "The peaks observed with the H 6 PrpD-catalyzed reaction matched exactly the shifts of those seen with the AcnD reaction."].
+  [source: PMID:14702315 "The peaks observed with the H 6 PrpD-catalyzed reaction matched exactly the shifts of those seen with the AcnD reaction."].
 - 2017: HPLC shows different products; aconitases do not use the AcnD product; PrpF
   converts it to 2-methyl-cis-aconitate
-  [PMID:29145506 "The different retention times and chromatographic behavior indicated to us that the dehydration product of SePrpD and SoAcnD were different compounds"]
-  [PMID:29145506 "Neither SeAcnA nor SeAcnB used the SoAcnD reaction product as substrate"]
-  [PMID:29145506 "it is likely that 4-methylaconitate is the product of the AcnD enzyme"].
+  [source: PMID:29145506 "The different retention times and chromatographic behavior indicated to us that the dehydration product of SePrpD and SoAcnD were different compounds"]
+  [source: PMID:29145506 "Neither SeAcnA nor SeAcnB used the SoAcnD reaction product as substrate"]
+  [source: PMID:29145506 "it is likely that 4-methylaconitate is the product of the AcnD enzyme"].
 - UniProt/Rhea record the product as 2-methyl-trans-aconitate (EC 4.2.1.117, RHEA:26522),
   which neither paper determines structurally.
 

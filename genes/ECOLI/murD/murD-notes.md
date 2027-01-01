@@ -8,21 +8,17 @@ web lookups (2026-10-31).
 
 - MurD is UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase (EC 6.3.2.9), second Mur
   ligase; adds D-Glu to UDP-MurNAc-L-Ala (UMA)
-  [PMID:9218784 "UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase (MurD) is a cytoplasmic
-  enzyme involved in the biosynthesis of peptidoglycan which catalyzes the addition of
-  D-glutamate to the nucleotide precursor UDP-N-acetylmuramoyl-L-alanine (UMA)"].
+  [source: PMID:9218784 "UDP-N-acetylmuramoyl-L-alanine:D-glutamate ligase (MurD) is a cytoplasmic enzyme involved in the biosynthesis of peptidoglycan which catalyzes the addition of D-glutamate to the nucleotide precursor UDP-N-acetylmuramoyl-L-alanine (UMA)"].
 - Reaction: UMA + D-Glu + ATP = UDP-MurNAc-L-Ala-D-Glu + ADP + Pi (RHEA:16429)
-  [file:ECOLI/murD/murD-uniprot.txt "Reaction=UDP-N-acetyl-alpha-D-muramoyl-L-alanine + D-glutamate + ATP ="].
+  [source: file:ECOLI/murD/murD-uniprot.txt "Reaction=UDP-N-acetyl-alpha-D-muramoyl-L-alanine + D-glutamate + ATP ="].
 - Mechanism: acyl-phosphate intermediate common to the Mur/FPGS ligase superfamily
-  [PMID:9166795 "both enzyme families proceed through an ordered kinetic mechanism and
-  form product via an acyl phosphate intermediate"].
+  [source: PMID:9166795 "both enzyme families proceed through an ordered kinetic mechanism and form product via an acyl phosphate intermediate"].
 
 ## Kinetics and cofactor
 
 - Km 7.5 uM UMA, 55 uM D-Glu, 138 uM ATP/Mg2+; kcat 931 min-1; <=1000 copies/cell;
   strongly dependent on potassium phosphate and Mg2+; reverse reaction catalysed
-  [PMID:1765076 "The purified activity was highly dependent on the concentration of
-  potassium phosphate and Mg2+"].
+  [source: PMID:1765076 "The purified activity was highly dependent on the concentration of potassium phosphate and Mg2+"].
 - Mg2+ cofactor (UniProt COFACTOR, ECO:0000305 from PMID:1765076). Optimum 5 mM Mg2+.
 - D-Glu is the physiological acceptor (D-stereospecific; substrate pool supplied by MurI
   glutamate racemase). The cached sources do not report L-Glu activity quantitatively.
@@ -42,8 +38,7 @@ web lookups (2026-10-31).
 
 - Essential gene in the dcw cluster (mra region, 2 min). Precursor pathway reconstituted
   in a cell-free system with E. coli Mur enzymes producing UDP-MurNAc-pentapeptide
-  [PMID:24389752 "the activities of Mur enzymes derived from CFPS system were validated by
-  the synthesis of the final product UDP-N-acetylmuramyl pentapeptide"].
+  [source: PMID:24389752 "the activities of Mur enzymes derived from CFPS system were validated by the synthesis of the final product UDP-N-acetylmuramyl pentapeptide"].
 - FEBA fitness data not reachable from this environment (`just fetch-fitness` failed).
 
 ## Keyword-derived process IEAs

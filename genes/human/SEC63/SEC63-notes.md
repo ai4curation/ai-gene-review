@@ -61,12 +61,12 @@ PCLD2 (autosomal dominant polycystic liver disease) caused by SEC63 LoF/truncati
 - Substrate-specificity "rules" for SEC62/SEC63-dependent import directly establish SEC63 client
   selectivity: clients carry signal peptides with longer but less hydrophobic H-regions and lower
   C-region polarity, plus a slowly gating SP and downstream positive-charge cluster
-  [PMID:32133789 "those previously unknown substrates share signal peptides (SP) with comparatively longer but less hydrophobic hydrophobic region of SP and lower carboxy-terminal region of SP (C-region) polarity"].
+  [source: PMID:32133789 "those previously unknown substrates share signal peptides (SP) with comparatively longer but less hydrophobic hydrophobic region of SP and lower carboxy-terminal region of SP (C-region) polarity"].
 - SEC63 J-domain HPD motif is essential: mutating the conserved HPD (H132Q in the Falcon framing;
   H132 in UniProt mutagenesis) abolishes productive BiP interaction and fails to rescue Sec63
   depletion phenotypes (Falcon; consistent with UniProt MUTAGEN H132 and PMID:29719251).
 - Paper explicitly links the SEC62/SEC63 substrate rules to the etiology of SEC63-linked polycystic
-  liver disease [PMID:32133789 "contribute to our understanding of the etiology of SEC63-linked polycystic liver disease"].
+  liver disease [source: PMID:32133789 "contribute to our understanding of the etiology of SEC63-linked polycystic liver disease"].
 - "Dynamic brace" gating model: Sec62/Sec63 can fully open / strongly brace open the Sec61 lateral
   gate, lowering the barrier for nonoptimal signal sequences to initiate translocation
   [Shao 2023, Mol Biol Cell, doi:10.1091/mbc.e21-09-0451 — review; not added as ref, mechanism already in review].

@@ -10,9 +10,7 @@ and the cached abstract of the peripheral-arm structure paper.
   ECO:0000269 PubMed:16469879]
 - The acceptor of T. thermophilus NDH-1 is menaquinone [same CC FUNCTION], so the
   ubiquinone-specific GO:0008137 from InterPro2GO is modified to GO:0016655.
-- FMN within electron transfer distance of cluster N3 [PMID:16469879 "The primary
-  electron acceptor, flavin-mononucleotide, is within electron transfer distance of
-  cluster N3"].
+- FMN within electron transfer distance of cluster N3 [source: PMID:16469879 "The primary electron acceptor, flavin-mononucleotide, is within electron transfer distance of cluster N3"].
 - The ARBA hydrogenase term GO:0016696 (H2 donor) is removed.
 
 ## 2026-12-23 RHEA:57888 term request (generic-quinone, proton-pumping NDH-1)

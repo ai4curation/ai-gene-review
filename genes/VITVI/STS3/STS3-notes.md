@@ -34,53 +34,31 @@ The enzymes diverge only at the **cyclization step**:
 - STS performs an alternative **C2→C7 aldol condensation** plus decarboxylation giving
   the stilbene backbone of resveratrol.
 
-[PMID:10426957 "It produces chalcone by condensing one p-coumaroyl- and three
-malonyl-coenzyme A thioesters into a polyketide reaction intermediate that cyclizes...
-The structure of CHS complexed with resveratrol also suggests how stilbene synthase, a
-related enzyme, uses the same substrates and an alternate cyclization pathway to form
-resveratrol."]
+[source: PMID:10426957 "It produces chalcone by condensing one p-coumaroyl- and three malonyl-coenzyme A thioesters into a polyketide reaction intermediate that cyclizes... The structure of CHS complexed with resveratrol also suggests how stilbene synthase, a related enzyme, uses the same substrates and an alternate cyclization pathway to form resveratrol."]
 
-[PMID:15380179 "Stilbene synthase (STS) and chalcone synthase (CHS) each catalyze the
-formation of a tetraketide intermediate from a CoA-tethered phenylpropanoid starter and
-three molecules of malonyl-CoA, but use different cyclization mechanisms to produce
-distinct chemical scaffolds for a variety of plant natural products... electronic
-effects rather than steric factors balance competing cyclization specificities in CHS
-and STS."] — this is the "aldol switch" study; an "aldol switch" hydrogen-bonding
+[source: PMID:15380179 "Stilbene synthase (STS) and chalcone synthase (CHS) each catalyze the formation of a tetraketide intermediate from a CoA-tethered phenylpropanoid starter and three molecules of malonyl-CoA, but use different cyclization mechanisms to produce distinct chemical scaffolds for a variety of plant natural products... electronic effects rather than steric factors balance competing cyclization specificities in CHS and STS."] — this is the "aldol switch" study; an "aldol switch" hydrogen-bonding
 network (the "thioesterase-like" pocket) in STS reorients the terminal carbonyl to
 favor aldol over Claisen cyclization.
 
-[PMID:10926848 "Chalcone synthase (CHS) and stilbene synthase (STS) catalyse
-condensation reactions of p-coumaroyl-CoA and three C2 units from malonyl-CoA up to a
-common tetraketide intermediate but then catalyse different cyclization reactions to
-produce naringenin chalcone and resveratrol respectively... the G372FGPG loop in CHS
-and STS contribute to a determination of the outcome during cyclization reactions."]
+[PMID:10926848; quoted from the paper, not in our copy: Chalcone synthase (CHS) and stilbene synthase (STS) catalyse condensation reactions of p-coumaroyl-CoA and three C2 units from malonyl-CoA up to a common tetraketide intermediate but then catalyse different cyclization reactions to produce naringenin chalcone and resveratrol respectively... the G372FGPG loop in CHS and STS contribute to a determination of the outcome during cyclization reactions.]
 Note: STS3 contains the FGPG loop (sequence ...LFGFGPGLTIE... near residues 367–377).
 
 STS arose from CHS by convergent evolution multiple independent times across
-stilbene-producing lineages [PMID:22961129 "Stilbene synthases (STSs)... seem to have
-evolved from chalcone synthases (CHSs) several times independently in
-stilbene-producing plants."].
+stilbene-producing lineages [source: PMID:22961129 "Stilbene synthases (STSs)... seem to have evolved from chalcone synthases (CHSs) several times independently in stilbene-producing plants."].
 
 ## The STS gene family in grapevine
 
 Unlike most stilbene-producing plants where STS forms small families of 2–5 paralogs,
 grapevine has an **unusually large STS gene family**. Reannotation of the PN40024
 reference genome yielded **48 STS genes, ≥32 potentially functional**, all encoding
-proteins with bona fide STS activity [PMID:22961129 "Our reannotation of the STS and
-CHS gene families yielded 48 STS genes, including at least 32 potentially functional
-ones. Functional characterization of nine genes representing most of the STS gene
-family diversity clearly indicated that these genes do encode for proteins with STS
-activity."]. STS3 (VIT_16s0100g01030, chromosome 16) is one member of this family;
+proteins with bona fide STS activity [source: PMID:22961129 "Our reannotation of the STS and CHS gene families yielded 48 STS genes, including at least 32 potentially functional ones. Functional characterization of nine genes representing most of the STS gene family diversity clearly indicated that these genes do encode for proteins with STS activity."]. STS3 (VIT_16s0100g01030, chromosome 16) is one member of this family;
 the family is dominated by purifying selection with no strong evidence of neofunctional
-divergence [PMID:22961129 "both STS and CHS evolution are dominated by purifying
-selection, with no evidence for strong selection for new functions among STS genes"].
+divergence [source: PMID:22961129 "both STS and CHS evolution are dominated by purifying selection, with no evidence for strong selection for new functions among STS genes"].
 
 The historically best-characterized grapevine STS gene is *Vst1* (also called StSy);
 "STS3" / *PSV368* / pSV21–pSV25 are early-isolated grape STS cDNAs. The original
 P51071 sequence comes from a stress-/elicitor-induced grape (cv. Optima) cDNA library
-[PMID:1898048 "Several independent cDNA clones for PAL and stilbene synthase were
-isolated from a cDNA library of fungal cell wall-induced grape cells... The stilbene
-synthase cDNA sequence of pSV21 predicted a protein of 392 amino acids and Mr 42,791."].
+[source: PMID:1898048 "Several independent cDNA clones for PAL and stilbene synthase were isolated from a cDNA library of fungal cell wall-induced grape cells... The stilbene synthase cDNA sequence of pSV21 predicted a protein of 392 amino acids and Mr 42,791."].
 
 ## Phytoalexin biology and "defense response"
 
@@ -90,29 +68,20 @@ in response to biotic and abiotic stress.
 
 - STS expression is **elicitor- and stress-inducible**: STS and PAL (phenylalanine
   ammonia-lyase) transcripts are co-induced within 1 h of fungal cell-wall elicitor
-  treatment of grape cell cultures [PMID:1898048 "Both PAL and stilbene synthase mRNA...
-  were induced within 1 h of addition of fungal cell wall preparations to the cell
-  cultures, rose to a maximum by the sixth hour."].
+  treatment of grape cell cultures [source: PMID:1898048 "Both PAL and stilbene synthase mRNA... were induced within 1 h of addition of fungal cell wall preparations to the cell cultures, rose to a maximum by the sixth hour."].
 - STS transcripts and stilbenoid content increase upon **powdery mildew** (Erysiphe /
-  Uncinula necator) infection [PMID:23116673 "transcripts of selected STS genes
-  increased significantly in Cabernet Sauvignon leaves at 24 and 48 h post inoculation
-  with PM spores"; PMID:31531782 "the levels of STS expression and stilbenoids
-  increased in response to powdery mildew infection"].
+  Uncinula necator) infection [source: PMID:23116673 "transcripts of selected STS genes increased significantly in Cabernet Sauvignon leaves at 24 and 48 h post inoculation with PM spores"] [source: PMID:31531782 "the levels of STS expression and stilbenoids increased in response to powdery mildew infection"].
 - Resveratrol is directly antimicrobial: 1.0 mM resveratrol inhibits mycelial growth of
-  *Phytophthora palmivora* in vitro [PMID:15309535 "resveratrol at 1.0 mM inhibited
-  mycelium growth of P. palmivora in vitro"].
+  *Phytophthora palmivora* in vitro [source: PMID:15309535 "resveratrol at 1.0 mM inhibited mycelium growth of P. palmivora in vitro"].
 - **Heterologous transfer confers disease resistance**: expressing grapevine STS genes
   (Vst1) in non-stilbene plants (papaya, tobacco, etc.) raises stilbene content and
-  increases pathogen resistance [PMID:15309535 "the transformed papaya lines exhibited
-  increased resistance to P. palmivora"]. But this is not universal — transgenic white
+  increases pathogen resistance [source: PMID:15309535 "the transformed papaya lines exhibited increased resistance to P. palmivora"]. But this is not universal — transgenic white
   poplar accumulated resveratrol glucosides yet showed **no increased rust resistance**
-  [PMID:15359598 "no increased resistance against the pathogen Melampsora pulcherrima...
-  was observed"], showing that the STS enzyme itself is one biosynthetic input, not the
+  [source: PMID:15359598 "no increased resistance against the pathogen Melampsora pulcherrima... was observed"], showing that the STS enzyme itself is one biosynthetic input, not the
   whole defense program.
 - STS expression is governed by defense-associated transcription factors, notably
   **MYB14/MYB15**, downstream of oxidative burst, Ca2+ influx, MAPK and jasmonate
-  signaling [PMID:26842984 "a RboH-dependent oxidative burst, calcium influx, a MAPK
-  cascade, and jasmonate activated the MYB14 promoter"].
+  signaling [source: PMID:26842984 "a RboH-dependent oxidative burst, calcium influx, a MAPK cascade, and jasmonate activated the MYB14 promoter"].
 
 ### Key curation point — "defense response" (GO:0006952) is process-conflation
 

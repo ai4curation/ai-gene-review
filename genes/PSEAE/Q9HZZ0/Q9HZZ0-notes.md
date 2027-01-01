@@ -6,19 +6,9 @@ Q9HZZ0 is the *Pseudomonas aeruginosa* PAO1 gene PA2854, a Sec-exported
 periplasmic YkuD-family L,D-transpeptidase (PANTHER PTHR30582:SF24). It is the
 anchoring (tether-forming) exemplar of the module. Its activity is directly
 demonstrated: PA2854 attaches the outer-membrane lipoprotein OprI to the
-peptidoglycan sacculus in live cells [PMID:42100858, "We document that the gene
-product of PA2854 is the catalyst that performs this transformation between the
-cell wall and the outer-membrane lipoprotein OprI in live Pseudomonas
-aeruginosa."], and the reaction was reconstituted in vitro with purified
-components, pinning the acceptor residue [PMID:42100858, "Furthermore, we
-reconstitute this reaction in vitro with the use of purified recombinant PA2854,
-OprI, and synthetic samples of the cell-wall peptidoglycan, in each case
-documenting the attachment of the side-chain ε-amino group of Lys83 of OprI to
-the peptide stem of the peptidoglycan."]. The broader P. aeruginosa LDT survey
-assigns the same OprI-anchoring role to this enzyme (LdtPae2) [PMID:37255442, "We
-found that the three P. aeruginosa LDTs catalyze peptidoglycan cross-linking
-(LdtPae1), the anchoring of lipoprotein OprI to the peptidoglycan (LdtPae2), and
-the hydrolysis of the resulting peptidoglycan-OprI amide bond (LdtPae3)."].
+peptidoglycan sacculus in live cells [source: PMID:42100858 "We document that the gene product of PA2854 is the catalyst that performs this transformation between the cell wall and the outer-membrane lipoprotein OprI in live Pseudomonas aeruginosa."], and the reaction was reconstituted in vitro with purified
+components, pinning the acceptor residue [source: PMID:42100858 "Furthermore, we reconstitute this reaction in vitro with the use of purified recombinant PA2854, OprI, and synthetic samples of the cell-wall peptidoglycan, in each case documenting the attachment of the side-chain ε-amino group of Lys83 of OprI to the peptide stem of the peptidoglycan."]. The broader P. aeruginosa LDT survey
+assigns the same OprI-anchoring role to this enzyme (LdtPae2) [source: PMID:37255442 "We found that the three P. aeruginosa LDTs catalyze peptidoglycan cross-linking (LdtPae1), the anchoring of lipoprotein OprI to the peptidoglycan (LdtPae2), and the hydrolysis of the resulting peptidoglycan-OprI amide bond (LdtPae3)."].
 
 ## Strain identity: PAO1 PA2854 vs PA14 LdtPae2
 

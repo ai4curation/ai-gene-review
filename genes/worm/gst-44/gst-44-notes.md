@@ -5,7 +5,7 @@
 - Fetched O45352 (gst-44, F13A7.10, WBGene00001792, GeneID 184405); 11 GOA rows (4 IBA, 6 IEA, 1 IMP).
 - Key primary paper: PMID:40186509 (Kaiser et al. 2025), full text cached. Recombinant GST-44 has
   DHAR, MMA(V) reductase, thioltransferase (HEDS) and cumene-hydroperoxide peroxidase activity, but
-  no CDNB/ethacrynic acid conjugation [PMID:40186509 "For the typical GST substrates 1‐chloro‐2,4‐dinitrobenzene (CDNB) and ethacrynic acid, no GSH‐conjugating activity could be shown (data not shown)."].
+  no CDNB/ethacrynic acid conjugation [source: PMID:40186509 "For the typical GST substrates 1‐chloro‐2,4‐dinitrobenzene (CDNB) and ethacrynic acid, no GSH‐conjugating activity could be shown (data not shown)."].
 - PMID:23593298 (IMP source for GO:0000302): gst-44 RNAi affected arsenite survival only; juglone
   survival 90.0 +/- 3.3% (control 90.8). The WormBase term "response to reactive oxygen species"
   does not match the reported phenotype -> MODIFY to GO:0046685 response to arsenic-containing

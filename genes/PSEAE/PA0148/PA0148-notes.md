@@ -4,7 +4,7 @@ Adenine deaminase (cog1816 group 3, amidohydrolase superfamily), formerly misann
 
 ## Literature
 
-- Goble et al. 2011 (PMID:21710971; full text): purified PA0148 deaminates adenine ["All of these proteins will deaminate adenine to produce hypoxanthine with k(cat)/K(m) values that exceed 10(5) M(-1) s(-1)."]; no activity on adenosine ["Adenosine is not a substrate for any of these enzymes."]; zinc content ["Pa0148 and AAur1117 contained, on average, 0.5 and 0.9 equivalents of Zn2+ per monomer."]; structures with adenine, hypoxanthine, 6-chloropurine; zinc ligands His16, His18, His196, Asp277. The paper does not test the in vivo role (salvage vs catabolism).
+- Goble et al. 2011 (PMID:21710971; full text): purified PA0148 deaminates adenine [source: PMID:21710971 "All of these proteins will deaminate adenine to produce hypoxanthine with k(cat)/K(m) values that exceed 10(5) M(-1) s(-1)."]; no activity on adenosine [source: PMID:21710971 "Adenosine is not a substrate for any of these enzymes."]; zinc content [source: PMID:21710971 "Pa0148 and AAur1117 contained, on average, 0.5 and 0.9 equivalents of Zn2+ per monomer."]; structures with adenine, hypoxanthine, 6-chloropurine; zinc ligands His16, His18, His196, Asp277. The paper does not test the in vivo role (salvage vs catabolism).
 
 ## Review decisions
 

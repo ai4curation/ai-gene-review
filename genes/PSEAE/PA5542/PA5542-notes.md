@@ -8,12 +8,12 @@ failing), so the literature beyond these two papers was not surveyed.
 ## Function
 
 - Purified PA5542 hydrolyses imipenem; zinc stimulates it
-  [PMID:25185138 "Spectrophotometric analyses showed that PA5542 is a Zn(2+)-dependent imipenemase."].
+  [source: PMID:25185138 "Spectrophotometric analyses showed that PA5542 is a Zn(2+)-dependent imipenemase."].
 - Knockout raises, overexpression lowers carbapenem susceptibility
-  [PMID:25185138 "Lack of PA5542 increases P. aeruginosa 59.20 susceptibility to carbapenems and its overexpression reduces E. coli susceptibility to these β-lactams."].
+  [source: PMID:25185138 "Lack of PA5542 increases P. aeruginosa 59.20 susceptibility to carbapenems and its overexpression reduces E. coli susceptibility to these β-lactams."].
 - Structures place PIB-1 in class C beta-lactamases; carbapenems but not cephalosporins are degraded;
   metal ions do not bind the active site but promote more active trimers
-  [PMID:39097051 "These crystal structures show that it belongs to the Class C β-lactamase group"].
+  [source: PMID:39097051 "These crystal structures show that it belongs to the Class C β-lactamase group"].
 - Sequence: SignalP signal peptide 1-25; PF00144 domain 94-408; S-x-x-K motif SVVK at residue 131
   (checked on the UniProt sequence). PANTHER PTHR43283:SF14.
 

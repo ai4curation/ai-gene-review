@@ -44,27 +44,18 @@ Three GOA rows placed Cosmc in the Golgi. The compartment was inherited from its
 client's reaction (Reactome models the Golgi-lumenal transfer). Cosmc's own ER
 residence is not merely asserted in review prose:
 
-- [PMID:21262965 "Here we show that the 18 amino acid transmembrane domain (TMD)
-  of Cosmc is essential for ER localization and confers ER retention to select
-  chimeras."]
-- [PMID:21262965 "Moreover, mutations of a single Cys residue within the TMD of
-  Cosmc prevent formation of disulfide-bonded dimers of Cosmc and eliminate ER
-  retention."]
-- [PMID:18695044 "We show that Cosmc is an endoplasmic reticulum (ER)-localized
-  adenosine triphosphate binding chaperone that binds directly to human
-  T-synthase."]
+- [source: PMID:21262965 "Here we show that the 18 amino acid transmembrane domain (TMD) of Cosmc is essential for ER localization and confers ER retention to select chimeras."]
+- [source: PMID:21262965 "Moreover, mutations of a single Cys residue within the TMD of Cosmc prevent formation of disulfide-bonded dimers of Cosmc and eliminate ER retention."]
+- [source: PMID:18695044 "We show that Cosmc is an endoplasmic reticulum (ER)-localized adenosine triphosphate binding chaperone that binds directly to human T-synthase."]
 
 Note UniProt asserts only the generic "Membrane" and commits to neither
 compartment, so correcting Golgi → ER does not contradict it.
 
 ### Chaperone activity is directly demonstrated
 
-- [PMID:19923218 "These results show that mutated Cosmc is not as effective as
-  soluble wild-type Cosmc in this in vitro assay in assisting refolding activity
-  of T-synthase."] — in vitro refolding on purified protein, which isolates
+- [source: PMID:19923218 "These results show that mutated Cosmc is not as effective as soluble wild-type Cosmc in this in vitro assay in assisting refolding activity of T-synthase."] — in vitro refolding on purified protein, which isolates
   chaperone activity from any catalytic contribution.
-- [PMID:21496458 "These results indicate that Cosmc mediates the co-translational
-  activation of C1GalT"]
+- [source: PMID:21496458 "These results indicate that Cosmc mediates the co-translational activation of C1GalT"]
 
 `GO:0044183 protein folding chaperone` is the term used. **Not** `GO:0051082
 unfolded protein binding`, which an OpenScientist run recommended: that term is

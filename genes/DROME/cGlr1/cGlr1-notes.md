@@ -17,45 +17,38 @@ Drosophila functional analog of vertebrate cGAS, but it senses double-stranded R
 than DNA, and produces the non-canonical cyclic dinucleotide 3'2'-cGAMP.
 
 - Identified by a forward biochemical screen as a dsRNA sensor:
-  [PMID:34261127 "used a forward biochemical screen to identify cGLR1 as a
-  double-stranded RNA sensor in the model organism Drosophila melanogaster"].
+  [source: PMID:34261127 "used a forward biochemical screen to identify cGLR1 as a double-stranded RNA sensor in the model organism Drosophila melanogaster"].
 - RNA recognition activates the nucleotidyltransferase to make 3'2'-cGAMP:
-  [PMID:34261127 "We show that RNA recognition activates Drosophila cGLR1 to synthesize
-  the novel product cG[3'-5']pA[2'-5']p (3'2'-cGAMP)"].
+  [source: PMID:34261127 "We show that RNA recognition activates Drosophila cGLR1 to synthesize the novel product cG[3'-5']pA[2'-5']p (3'2'-cGAMP)"].
 - Ligand specificity: long dsRNA (>30 bp), phosphorylation-independent:
-  [PMID:34261127 "Dm-cGLR1 recognize dsRNAs longer than 30 bp"].
+  [source: PMID:34261127 "Dm-cGLR1 recognize dsRNAs longer than 30 bp"].
 - Enzyme: nucleotidyltransferase using ATP + GTP, Mg2+/Mn2+ cofactor; two-step reaction
   via a linear pppA(2'-5')pG intermediate (UniProt CATALYTIC ACTIVITY / FUNCTION;
   Rhea:RHEA:68344, 68348, 68352). EC 2.7.7.-.
-  [file:genes/DROME/cGlr1/cGlr1-uniprot.txt "Synthesizes 3',2'-cGAMP in a two-step
-  reaction through production of the linear intermediate pppA(2'-5')pG"].
+  [source: file:DROME/cGlr1/cGlr1-uniprot.txt "Synthesizes 3',2'-cGAMP in a two-step reaction through production of the linear intermediate pppA(2'-5')pG"].
 - Second messenger output activates dSTING and NF-κB (Relish):
-  [PMID:34261127 "Genetic mutations to Sting and the NF-κB homologue Relish ablated"]
+  [source: PMID:34261127 "Genetic mutations to Sting and the NF-κB homologue Relish ablated"]
   the 3'2'-cGAMP-induced responses.
 - In vivo antiviral role:
-  [PMID:34261127 "3'2'-cGAMP induces an enhanced antiviral state in vivo that protects
-  from viral infection"].
+  [source: PMID:34261127 "3'2'-cGAMP induces an enhanced antiviral state in vivo that protects from viral infection"].
 
 ## Two-paper concordance (2021)
 
 Holleufer et al. (abstract-only in cache) independently identified both cGLRs and confirmed
 cGLR1 as the dsRNA-activated 3'2'-cGAMP producer:
-[PMID:34261128 "cGLR1 is activated by"] double-stranded RNA to produce 3'2'-cGAMP, and both
+[source: PMID:34261128 "cGLR1 is activated by"] double-stranded RNA to produce 3'2'-cGAMP, and both
 cGLRs "activate Sting- and NF-κB-dependent antiviral immunity in response to infection with
-RNA or DNA viruses" [PMID:34261128 "activate Sting- and NF-κB-dependent antiviral"].
+RNA or DNA viruses" [source: PMID:34261128 "activate Sting- and NF-κB-dependent antiviral"].
 
 ## Cai et al. 2023 (Immunity, PMID:37659413)
 
 - cGLR1-expressing flies produce 2'3'-cGAMP and 3'2'-cGAMP in vivo:
-  [PMID:37659413 "only 2'3'-cGAMP and 3'2'-cGAMP were detected in the hemolymph of flies
-  ectopically expressing cGLR1"] — supports both GO:0140700 (3'2'-cGAMP synthase) and
+  [source: PMID:37659413 "only 2'3'-cGAMP and 3'2'-cGAMP were detected in the hemolymph of flies ectopically expressing cGLR1"] — supports both GO:0140700 (3'2'-cGAMP synthase) and
   GO:0061501 (2'3'-cGAMP synthase) IDA for cGLR1.
 - CDN production is virus-induced and cGLR-dependent:
-  [PMID:37659413 "systemic DCV infection resulted in the induction of 2′3′-cGAMP,
-  3′2′-cGAMP and 2′3′-c-di-GMP"] — supports GO:0098586 cellular response to virus.
+  [source: PMID:37659413 "systemic DCV infection resulted in the induction of 2′3′-cGAMP, 3′2′-cGAMP and 2′3′-c-di-GMP"] — supports GO:0098586 cellular response to virus.
 - cGLR1 also contributes to 2'3'-c-di-GMP production during infection:
-  [PMID:37659413 "cGLR1 contributes to the production of 2′3′-c-di-GMP in the context of a
-  viral infection in flies"].
+  [source: PMID:37659413 "cGLR1 contributes to the production of 2′3′-c-di-GMP in the context of a viral infection in flies"].
 
 ## GO review summary
 

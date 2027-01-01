@@ -14,26 +14,26 @@ SurA is the primary periplasmic chaperone for outer membrane protein (OMP)
 biogenesis. It binds unfolded OMPs emerging from the Sec translocon and escorts
 them across the periplasm to the BAM complex for assembly into the outer membrane.
 
-- [UniProt "Chaperone involved in the correct folding and assembly of outer membrane proteins."]
-- [UniProt "Recognizes specific patterns of aromatic residues and the orientation of their side chains, which are found more frequently in integral outer membrane proteins."]
-- [UniProt "May act in both early periplasmic and late outer membrane-associated steps of protein maturation."]
+- [source: file:PSEPK/surA/surA-uniprot.txt "Chaperone involved in the correct folding and assembly of outer membrane proteins."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "Recognizes specific patterns of aromatic residues and the orientation of their side chains, which are found more frequently in integral outer membrane proteins."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "May act in both early periplasmic and late outer membrane-associated steps of protein maturation."] (UniProt)
 
 SurA additionally possesses peptidyl-prolyl cis-trans isomerase (PPIase / rotamase)
 activity (EC 5.2.1.8), a parvulin-type isomerase activity.
 
-- [UniProt "AltName: Full=Peptidyl-prolyl cis-trans isomerase SurA"]
-- [UniProt "EC=5.2.1.8"]
-- [UniProt "Reaction=[protein]-peptidylproline (omega=180) = [protein]-"]
+- [source: file:PSEPK/surA/surA-uniprot.txt "AltName: Full=Peptidyl-prolyl cis-trans isomerase SurA"] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "EC=5.2.1.8"] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "Reaction=[protein]-peptidylproline (omega=180) = [protein]-"] (UniProt)
 
 Domain architecture and the relationship between PPIase and chaperone activity:
 the PPIase activity resides only in the second parvulin domain, and this catalytic
 activity is dispensable for the chaperone function; the chaperone (holdase) and
 porin-recognition activities reside in the N-terminal region and C-terminal tail.
 
-- [UniProt "The PPIase activity resides only in the second parvulin domain."]
-- [UniProt "The N-terminal region and the C-terminal tail are necessary and sufficient for the chaperone activity of SurA."]
-- [UniProt "The PPIase activity is dispensable for SurA to function as a chaperone."]
-- [UniProt "The N-terminal region and the C-terminal tail are also required for porin recognition."]
+- [source: file:PSEPK/surA/surA-uniprot.txt "The PPIase activity resides only in the second parvulin domain."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "The N-terminal region and the C-terminal tail are necessary and sufficient for the chaperone activity of SurA."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "The PPIase activity is dispensable for SurA to function as a chaperone."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "The N-terminal region and the C-terminal tail are also required for porin recognition."] (UniProt)
 
 Feature/domain evidence: two PpiC (parvulin) domains (residues 164–265 and 275–374)
 plus an N-terminal SurA_N domain; InterPro signatures include IPR023034 (PPIase_SurA),
@@ -45,9 +45,9 @@ family PTHR47637 (CHAPERONE SURA).
 SurA is a periplasmic protein bearing a cleavable N-terminal signal peptide
 (residues 1–13; chain 14–427). It can associate with the outer membrane.
 
-- [UniProt "SUBCELLULAR LOCATION: Periplasm"]
-- [UniProt "Note=Is capable of associating with the outer membrane."]
-- [UniProt "SIGNAL          1..13"]
+- [source: file:PSEPK/surA/surA-uniprot.txt "SUBCELLULAR LOCATION: Periplasm"] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "Note=Is capable of associating with the outer membrane."] (UniProt)
+- [source: file:PSEPK/surA/surA-uniprot.txt "SIGNAL 1..13"] (UniProt)
 
 ## Curation reasoning summary
 

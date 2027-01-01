@@ -7,28 +7,16 @@ Thirty-five of the rows are bare `GO:0005515` protein binding.
 ## What the gene is
 
 A RING-CH (PHD/LAP) E3 ubiquitin ligase of the outer mitochondrial membrane, identified twice in 2006
-as MITOL [PMID:16874301 "In this study, we have identified a novel mitochondrial ubiquitin ligase,
-designated MITOL, which is localized in the mitochondrial outer membrane."] and as MARCH-V
-[PMID:16936636 "Here, we identified human membrane-associated RING-CH (MARCH)-V as a novel
-transmembrane protein of the mitochondrial outer membrane."]. Four transmembrane segments anchor it;
+as MITOL [source: PMID:16874301 "In this study, we have identified a novel mitochondrial ubiquitin ligase, designated MITOL, which is localized in the mitochondrial outer membrane."] and as MARCH-V
+[source: PMID:16936636 "Here, we identified human membrane-associated RING-CH (MARCH)-V as a novel transmembrane protein of the mitochondrial outer membrane."]. Four transmembrane segments anchor it;
 the N-terminal zinc finger faces the cytosol and carries the catalytic activity
-[file:human/MARCHF5/MARCHF5-uniprot.txt "The RING-CH-type zinc finger domain is required for E3 ligase
-activity"].
+[source: file:human/MARCHF5/MARCHF5-uniprot.txt "The RING-CH-type zinc finger domain is required for E3 ligase activity"].
 
-Two substrate groups. Mitochondrial dynamics: FIS1, DNM1L and the mitofusins [PMID:16874301 "We found
-that MITOL associated with and ubiquitinated mitochondrial fission protein hFis1 and Drp1."], with
-mitofusin-1 the substrate that accumulates on depletion [PMID:20103533 "Notably, a significant
-increase in Mfn1 level, but not Mfn2, Drp1 or hFis1 levels, was observed in MARCH5-depleted cells,
-indicating that Mfn1 is a major ubiquitylation substrate."]. Innate immune platforms: RIG-I
-[PMID:31881323 "In an in vivo ubiquitination assay, MARCH5 transfers the Lys 48-linked polyubiquitin
-to Lys 193 and 203 residues of RIG-I."], MAVS [PMID:26246171 "Here we identify the
-mitochondria-resident E3 ligase, MARCH5, as a negative regulator of MAVS aggregates."], STING1
-[PMID:37916870 "We show that MARCH5-mediated ubiquitination of STING prevents the oxidation-induced
-STING polymer formation."] and NLRP3 [PMID:37575012 "Mechanistically, MARCH5 interacts with the NACHT
-domain of NLRP3 and promotes K27-linked polyubiquitination on K324 and K430 residues of NLRP3."]. It
-also generates mitochondria-derived pre-peroxisomes [PMID:39423819 "We report that the outer
-mitochondrial membrane (OMM)-associated E3 Ub ligase MARCH5 is vital for generating
-mitochondria-derived pre-peroxisomes."].
+Two substrate groups. Mitochondrial dynamics: FIS1, DNM1L and the mitofusins [source: PMID:16874301 "We found that MITOL associated with and ubiquitinated mitochondrial fission protein hFis1 and Drp1."], with
+mitofusin-1 the substrate that accumulates on depletion [source: PMID:20103533 "Notably, a significant increase in Mfn1 level, but not Mfn2, Drp1 or hFis1 levels, was observed in MARCH5-depleted cells, indicating that Mfn1 is a major ubiquitylation substrate."]. Innate immune platforms: RIG-I
+[source: PMID:31881323 "In an in vivo ubiquitination assay, MARCH5 transfers the Lys 48-linked polyubiquitin to Lys 193 and 203 residues of RIG-I."], MAVS [source: PMID:26246171 "Here we identify the mitochondria-resident E3 ligase, MARCH5, as a negative regulator of MAVS aggregates."], STING1
+[source: PMID:37916870 "We show that MARCH5-mediated ubiquitination of STING prevents the oxidation-induced STING polymer formation."] and NLRP3 [source: PMID:37575012 "Mechanistically, MARCH5 interacts with the NACHT domain of NLRP3 and promotes K27-linked polyubiquitination on K324 and K430 residues of NLRP3."]. It
+also generates mitochondria-derived pre-peroxisomes [source: PMID:39423819 "We report that the outer mitochondrial membrane (OMM)-associated E3 Ub ligase MARCH5 is vital for generating mitochondria-derived pre-peroxisomes."].
 
 ## Sources read
 

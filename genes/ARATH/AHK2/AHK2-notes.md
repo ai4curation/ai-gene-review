@@ -4,10 +4,10 @@
 
 - Identity checked: UniProt Q9C5U2 AHK2_ARATH, At5g35750, 1176 aa CHASE-domain hybrid histidine kinase.
 - Deep research (`just deep-research-perplexity-lite`) failed in this environment ("All providers failed"); no deep-research file was produced. Review is based on cached publications.
-- One of three cytokinin receptors [PMID:14503005 "Cytokinins are perceived by three histidine kinases--CRE1/WOL/AHK4, AHK2, and AHK3--which initiate intracellular phosphotransfer."].
-- Positive regulator of cytokinin signaling, redundant with AHK3/AHK4 [PMID:15155880 "both AHK2 and AHK3 function as positive regulators for cytokinin signaling similar to AHK4"]; triple mutant is fully cytokinin-insensitive [PMID:15166290 "Plants carrying mutations in all three genes did not show cytokinin responses"].
-- Kinase-favouring receptor: [PMID:16753566 "replacing CRE1 with AHK2, which favors kinase activity, increased cytokinin sensitivity"] -> supports the NOT phosphoprotein phosphatase annotation.
-- Location: mainly ER [PMID:21709172 "the large majority of cytokinin receptors are localized to the ER"]; plasma membrane kept as non-core.
+- One of three cytokinin receptors [source: PMID:14503005 "Cytokinins are perceived by three histidine kinases--CRE1/WOL/AHK4, AHK2, and AHK3--which initiate intracellular phosphotransfer."].
+- Positive regulator of cytokinin signaling, redundant with AHK3/AHK4 [source: PMID:15155880 "both AHK2 and AHK3 function as positive regulators for cytokinin signaling similar to AHK4"]; triple mutant is fully cytokinin-insensitive [source: PMID:15166290 "Plants carrying mutations in all three genes did not show cytokinin responses"].
+- Kinase-favouring receptor: [source: PMID:16753566 "replacing CRE1 with AHK2, which favors kinase activity, increased cytokinin sensitivity"] -> supports the NOT phosphoprotein phosphatase annotation.
+- Location: mainly ER [source: PMID:21709172 "the large majority of cytokinin receptors are localized to the ER"]; plasma membrane kept as non-core.
 - Physiology (non-core): secondary growth/procambium [PMID:19622803], flower development via CUC2/CUC3 [PMID:19913077], cold/ABA [PMID:20463025], drought/salt negative regulation [PMID:18077346], seed germination & chlorophyll retention [PMID:16361392].
 - Flags:
   - GO:0009636 (PMID:17216481): abstract describes the cre1 (AHK4) mutant, not ahk2 -> UNDECIDED.

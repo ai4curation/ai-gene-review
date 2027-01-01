@@ -15,47 +15,27 @@ back empty) and of the UniProt record.
 
 - Outer-membrane autotransporter with an N-terminal GDSL/SGNH esterase passenger
   domain and a C-terminal 12-stranded beta-barrel. Discovered as the residual
-  esterase in a lipase-negative mutant [PMID:10559163 "A lipase-negative deletion
-  mutant of Pseudomonas aeruginosa PAO1 still showed extracellular lipolytic
-  activity toward short-chain p-nitrophenylesters"].
-- Surface exposure of the catalytic domain: [PMID:10559163 "Trypsin treatment of
-  whole cells released a significant amount of esterase, indicating that the
-  enzyme was located in the outer membrane with the catalytic domain exposed to
-  the surface"].
-- Full-length crystal structure (PDB 3KVN): [PMID:20060837 "EstA has a relatively
-  narrow, 12-stranded beta-barrel that is covalently attached to the passenger
-  domain via a long, curved helix"]; [PMID:20060837 "The esterase active-site
-  residues are located at the apical surface of the passenger"].
+  esterase in a lipase-negative mutant [source: PMID:10559163 "A lipase-negative deletion mutant of Pseudomonas aeruginosa PAO1 still showed extracellular lipolytic activity toward short-chain p-nitrophenylesters"].
+- Surface exposure of the catalytic domain: [source: PMID:10559163 "Trypsin treatment of whole cells released a significant amount of esterase, indicating that the enzyme was located in the outer membrane with the catalytic domain exposed to the surface"].
+- Full-length crystal structure (PDB 3KVN): [source: PMID:20060837 "EstA has a relatively narrow, 12-stranded beta-barrel that is covalently attached to the passenger domain via a long, curved helix"]; [source: PMID:20060837 "The esterase active-site residues are located at the apical surface of the passenger"].
 - Substrates: short-chain p-nitrophenyl esters (C4-C6), Tweens, beta-naphthyl
   butyrate; triacylglycerols and acyl-CoAs negligible (UniProt CC FUNCTION, from
-  PMID:17631636 and PMID:20931591). [PMID:20931591 "TesA, EstA and EstP were
-  shown to function as esterases with different affinities and catalytic
-  efficacies towards p-nitrophenyl butyrate"]; [PMID:20931591 "Of all the enzymes
-  tested, only SrLip revealed lipase, phospholipase, esterase, thioesterase and
-  Tweenase activities"]. So EstA is a carboxylesterase (EC 3.1.1.1), not a true
+  PMID:17631636 and PMID:20931591). [source: PMID:20931591 "TesA, EstA and EstP were shown to function as esterases with different affinities and catalytic efficacies towards p-nitrophenyl butyrate"]; [source: PMID:20931591 "Of all the enzymes tested, only SrLip revealed lipase, phospholipase, esterase, thioesterase and Tweenase activities"]. So EstA is a carboxylesterase (EC 3.1.1.1), not a true
   lipase. UniProt kinetics: KM 0.7 mM for p-nitrophenyl butyrate.
 - Family: GDSL autotransporter esterases (EstP of P. putida, ApeE of
-  Salmonella, McaP etc.) [PMID:21598370 "The esterase EstA of Pseudomonas
-  aeruginosa is a typical enzyme of this type"].
+  Salmonella, McaP etc.) [source: PMID:21598370 "The esterase EstA of Pseudomonas aeruginosa is a typical enzyme of this type"].
 
 ## Phenotypes (Wilhelm et al. 2007, PMID:17631636, abstract only)
 
-- [PMID:17631636 "an estA deletion mutant produced only marginal amounts of
-  rhamnolipids"]; overexpression increases rhamnolipid.
-- Motility and biofilm: [PMID:17631636 "the other kinds of motility displayed by
-  P. aeruginosa PAO1, swimming and twitching, were also affected by an estA
-  mutation"].
+- [source: PMID:17631636 "an estA deletion mutant produced only marginal amounts of rhamnolipids"]; overexpression increases rhamnolipid.
+- Motility and biofilm: [source: PMID:17631636 "the other kinds of motility displayed by P. aeruginosa PAO1, swimming and twitching, were also affected by an estA mutation"].
 - Active-site S->A variant (EstA*) does not complement any phenotype
-  [PMID:17631636 "None of the mutant phenotypes could be complemented by
-  expression of EstA*"]. This shows that esterase activity is needed, and (with
+  [source: PMID:17631636 "None of the mutant phenotypes could be complemented by expression of EstA*"]. This shows that esterase activity is needed, and (with
   the 1999 paper) supports the esterase MF; it does not identify the step.
 - UniProt (curated): "the exact role of EstA in these processes is unclear".
-- Overexpression in a mucoid (alginate-producing) strain [PMID:20360178
-  "Overexpression of estA resulted in a loss of twitching motility, although it
-  enhanced the ability to swim and swarm"], and the authors themselves say the
+- Overexpression in a mucoid (alginate-producing) strain [source: PMID:20360178 "Overexpression of estA resulted in a loss of twitching motility, although it enhanced the ability to swim and swarm"], and the authors themselves say the
   effects are "directly or indirectly" exerted.
-- Overexpression raises rhamnolipid titre 3.9-fold [PMID:28837648 "the modified
-  strain produced up to 3.9 times more RMLs than the WT"]; biotechnological, no
+- Overexpression raises rhamnolipid titre 3.9-fold [source: PMID:28837648 "the modified strain produced up to 3.9 times more RMLs than the WT"]; biotechnological, no
   mechanism.
 
 ## Interpretation

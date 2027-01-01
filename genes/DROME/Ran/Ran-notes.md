@@ -12,8 +12,7 @@
 ### Key decisions
 
 - GTPase activity / GTP binding: ACCEPT (core MF; RanGTP is the switch read by importins,
-  exportins and Canoe RA domains [PMID:22024168 "the Canoe RA domains can interact directly
-  with GTP-loaded Ran"]).
+  exportins and Canoe RA domains [source: PMID:22024168 "the Canoe RA domains can interact directly with GTP-loaded Ran"]).
 - Nucleocytoplasmic transport terms (protein import/export, nuclear export, ribosome
   subunit export): ACCEPT/KEEP_AS_NON_CORE. Ran is the directionality determinant.
 - poly(A)+ mRNA export IBA: MARK_AS_OVER_ANNOTATED; seeded by yeast only, metazoan bulk

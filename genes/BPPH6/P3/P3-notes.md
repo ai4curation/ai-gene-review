@@ -6,7 +6,7 @@
 - **Product**: Spike protein P3 (648 AA, 69.2 kDa), encoded on dsRNA segment M.
 
 ## Literature & Functional Evidence
-- **Host receptor recognition (type IV pilus attachment)**: P3 forms the surface-exposed receptor-binding spikes of the enveloped phi6 virion, anchored to the viral membrane via integral membrane fusion protein P6, and attaches specifically to the host type IV pilus to initiate infection [file:BPPH6/P3/P3-uniprot.txt, "FUNCTION: P3 protein is necessary for adsorption onto host cells. Attaches to a type IV pilus of the host."]; [file:BPPH6/P3/P3-uniprot.txt, "SUBCELLULAR LOCATION: Virion membrane; Peripheral membrane protein. Note=The spike protein P3 protrudes from the membrane, where it is anchored by the integral membrane protein P6."].
+- **Host receptor recognition (type IV pilus attachment)**: P3 forms the surface-exposed receptor-binding spikes of the enveloped phi6 virion, anchored to the viral membrane via integral membrane fusion protein P6, and attaches specifically to the host type IV pilus to initiate infection [source: file:BPPH6/P3/P3-uniprot.txt "FUNCTION: P3 protein is necessary for adsorption onto host cells. Attaches to a type IV pilus of the host."]; [source: file:BPPH6/P3/P3-uniprot.txt "SUBCELLULAR LOCATION: Virion membrane; Peripheral membrane protein. Note=The spike protein P3 protrudes from the membrane, where it is anchored by the integral membrane protein P6."].
 
 ## Curation Decisions
 - **ACCEPT**:

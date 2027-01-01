@@ -16,49 +16,31 @@
   charge-relay triad, a single TM helix 999-1021 and short cytosolic tail (UniProt).
 - "Belongs to the peptidase S8 family" (UniProt); a member of the proprotein convertase
   subtilisin/kexin family (PCSK8), but unlike the furin-like PCs it cleaves after non-basic residues
-  with Arg/Lys at P4 (R-X-[hydrophobic]-X↓ / RX(L/V/I)X motifs) [PMID:9990022 "Cleavage specificity
-  studies show that SKI-1 generates a 28-kDa product from the 32-kDa brain-derived neurotrophic
-  factor precursor, cleaving at an RGLT"].
-- Ca2+-dependent serine protease [PMID:10644685 "Our data demonstrate that SKI-1 is a
-  Ca(2+)-dependent proteinase exhibiting optimal cleavage at pH 6.5."].
+  with Arg/Lys at P4 (R-X-[hydrophobic]-X↓ / RX(L/V/I)X motifs) [source: PMID:9990022 "Cleavage specificity studies show that SKI-1 generates a 28-kDa product from the 32-kDa brain-derived neurotrophic factor precursor, cleaving at an RGLT"].
+- Ca2+-dependent serine protease [source: PMID:10644685 "Our data demonstrate that SKI-1 is a Ca(2+)-dependent proteinase exhibiting optimal cleavage at pH 6.5."].
 - Zymogen; propeptide removed by intramolecular autocatalytic cleavage after Leu186 (RRLL186)
-  [PMID:10944850 "the pro-peptide sequence that is released when S1P is self-activated by
-  intramolecular cleavage"]; prosegment fragments remain associated and inhibit the enzyme
-  [PMID:10644685 "recombinant prosegments of SKI-1 inhibit its activity with apparent inhibitor
-  constants of 100-200 nM"].
+  [source: PMID:10944850 "the pro-peptide sequence that is released when S1P is self-activated by intramolecular cleavage"]; prosegment fragments remain associated and inhibit the enzyme
+  [source: PMID:10644685 "recombinant prosegments of SKI-1 inhibit its activity with apparent inhibitor constants of 100-200 nM"].
 
 ## Localization
 
 - Processing of proSKI-1 in the ER; mature enzyme in Golgi and punctate endosome-like structures;
-  a 98 kDa form is shed into the medium [PMID:9990022 "Immunocytochemical analysis of stably
-  transfected HK293 cells shows that SKI-1 is present in the Golgi apparatus and within small
-  punctate structures reminiscent of endosomes."; "Late along the secretory pathway some of the
-  membrane-bound enzyme is shed into the medium as a 98-kDa form."].
-- Golgi is the site of SREBP/ATF6 cleavage [PMID:12782636 "As the Site-1 protease is localized in
-  the Golgi apparatus, both SREBP and ATF6 must relocate to the Golgi apparatus to be cleaved."].
-- A 2022 report claims a mitochondrial pool forming a complex with ETFA/ETFB [PMID:35362222 "we
-  found that S1P is a novel mitochondrial protein that forms a trimeric complex with ETFA/ETFB"].
+  a 98 kDa form is shed into the medium [source: PMID:9990022 "Immunocytochemical analysis of stably transfected HK293 cells shows that SKI-1 is present in the Golgi apparatus and within small punctate structures reminiscent of endosomes."] [source: PMID:9990022 "Late along the secretory pathway some of the membrane-bound enzyme is shed into the medium as a 98-kDa form."].
+- Golgi is the site of SREBP/ATF6 cleavage [source: PMID:12782636 "As the Site-1 protease is localized in the Golgi apparatus, both SREBP and ATF6 must relocate to the Golgi apparatus to be cleaved."].
+- A 2022 report claims a mitochondrial pool forming a complex with ETFA/ETFB [source: PMID:35362222 "we found that S1P is a novel mitochondrial protein that forms a trimeric complex with ETFA/ETFB"].
   Single study; S1P has a canonical ER signal peptide and lumenal catalytic domain, so how a
   mitochondrial pool arises is unexplained. Treated as non-core.
 
 ## Substrates / functions (pleiotropic)
 
 1. SREBP-1/-2: first (luminal-loop) cleavage in regulated intramembrane proteolysis (RIP)
-   [PMID:8674110 "The first, regulated by sterols, occurs in the lumenal loop."; PMID:9809072
-   "Release is initiated by Site-1 protease (S1P), which cleaves SREBPs in the ER luminal loop
-   between two membrane-spanning regions."]. Sterol regulation is exerted through SCAP/INSIG
+   [source: PMID:8674110 "The first, regulated by sterols, occurs in the lumenal loop."] [source: PMID:9809072 "Release is initiated by Site-1 protease (S1P), which cleaves SREBPs in the ER luminal loop between two membrane-spanning regions."]. Sterol regulation is exerted through SCAP/INSIG
    transport control rather than on S1P itself.
-2. ATF6/ATF6B: first cleavage during the UPR [PMID:11163209 "ATF6 is processed by Site-1 protease
-   (S1P) and Site-2 protease (S2P), the enzymes that process SREBPs in response to cholesterol
-   deprivation."]. AEBSF inhibition of S1P blocks ATF6 cleavage [PMID:12782636].
-3. CREB3 family (OASIS/CREB3L1, BBF2H7/CREB3L2, CREB-H/CREB3L3, LUMAN/CREB3) [PMID:16417584
-   "OASIS is processed by Site-1 and -2 proteases (S1P and S2P), enzymes that reside at the Golgi
-   apparatus and process activating transcription factor 6 (ATF6), in response to ER stress."; Reactome
-   R-HSA-8874204, R-HSA-8874206]. BBF2H7 activation drives TANGO1/SEC23A expression and mega-vesicle
+2. ATF6/ATF6B: first cleavage during the UPR [source: PMID:11163209 "ATF6 is processed by Site-1 protease (S1P) and Site-2 protease (S2P), the enzymes that process SREBPs in response to cholesterol deprivation."]. AEBSF inhibition of S1P blocks ATF6 cleavage [PMID:12782636].
+3. CREB3 family (OASIS/CREB3L1, BBF2H7/CREB3L2, CREB-H/CREB3L3, LUMAN/CREB3) [source: PMID:16417584 "OASIS is processed by Site-1 and -2 proteases (S1P and S2P), enzymes that reside at the Golgi apparatus and process activating transcription factor 6 (ATF6), in response to ER stress."] (Reactome R-HSA-8874204, R-HSA-8874206). BBF2H7 activation drives TANGO1/SEC23A expression and mega-vesicle
    collagen export [PMID:30046013].
 4. GNPTAB α/β precursor: S1P cleavage activates GlcNAc-1-phosphotransferase, required for M6P
-   tagging of lysosomal enzymes [PMID:21719679 "Here we found that the α/β-subunit precursor is
-   cleaved by the site-1 protease (S1P)"]. LYSET/TMEM251 is required for efficient processing
+   tagging of lysosomal enzymes [source: PMID:21719679 "Here we found that the α/β-subunit precursor is cleaved by the site-1 protease (S1P)"]. LYSET/TMEM251 is required for efficient processing
    [PMID:36096887].
 5. FAM20C propeptide removal, required for FAM20C secretion and kinase activity in biomineralization
    [PMID:34349020].
@@ -68,9 +50,7 @@
 ## Disease
 
 - Spondyloepiphyseal dysplasia Kondo-Fu type (SEDKF): ~1% residual MBTPS1 gives skeletal dysplasia
-  and elevated plasma lysosomal enzymes but near-normal lipids [PMID:30046013 "We found that the
-  residually expressed S1P is sufficient for lipid homeostasis but not for ER and lysosomal
-  functions, especially in chondrocytes."]; second patient PMID:32857899.
+  and elevated plasma lysosomal enzymes but near-normal lipids [source: PMID:30046013 "We found that the residually expressed S1P is sufficient for lipid homeostasis but not for ER and lysosomal functions, especially in chondrocytes."]; second patient PMID:32857899.
 - CAOP syndrome (cataract, alopecia, oral mucosal disorder, psoriasis-like) [PMID:35362222].
 
 ## Curation decisions summary
@@ -99,11 +79,8 @@ Rows: GO:0005739 IDA (PMID:35362222) and IEA (GO_REF:0000044, SL-0173), both loc
 already. No sub-compartment rows.
 
 Checks (full text of PMID:35362222 cached):
-- Fractionation separated mitochondria from ER and Golgi [PMID:35362222 "Biochemical fractionation of the
-  whole‐cell lysate (WCL), cytosol (Cyto, tubulin), mitochondria (Mito, COX IV), lysosomes (Lyso, LAMP1), Golgi
-  apparatus (Golgi, GM130), endoplasmic reticulum (ER, ERp72)"], so not the crude-pellet/MAM case.
-- Protease protection [PMID:35362222 "S1P could still be detected after elimination of the mitochondrial outer
-  membrane, which indicated that S1P resides in the mitochondrial matrix space"]; partners ETFA/ETFB are matrix.
+- Fractionation separated mitochondria from ER and Golgi [source: PMID:35362222 "Biochemical fractionation of the whole‐cell lysate (WCL), cytosol (Cyto, tubulin), mitochondria (Mito, COX IV), lysosomes (Lyso, LAMP1), Golgi apparatus (Golgi, GM130), endoplasmic reticulum (ER, ERp72)"], so not the crude-pellet/MAM case.
+- Protease protection [source: PMID:35362222 "S1P could still be detected after elimination of the mitochondrial outer membrane, which indicated that S1P resides in the mitochondrial matrix space"]; partners ETFA/ETFB are matrix.
 - UniProt Mitochondrion is curated from PMID:35362222 (ECO:0000269); the IEA mapping is sound.
 
 Outcome: both rows stay KEEP_AS_NON_CORE, reasons record the check. No GO:0005759 row: the matrix reading

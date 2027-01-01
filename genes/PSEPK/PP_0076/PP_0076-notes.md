@@ -4,15 +4,13 @@
 
 PP_0076 (Q88RQ3) is a 307-aa signal-peptide-bearing periplasmic binding protein
 with choline/glycine-betaine transporter substrate-binding domains
-[`PP_0076-uniprot.txt`, "FT   SIGNAL          1..20";
-"InterPro; IPR017783; ABC_choline_sub-bd."]. It has no transmembrane helix and
+[source: file:PSEPK/PP_0076/PP_0076-uniprot.txt "SIGNAL 1..20"] [source: file:PSEPK/PP_0076/PP_0076-uniprot.txt "InterPro; IPR017783; ABC_choline_sub-bd."]. It has no transmembrane helix and
 therefore cannot independently provide transmembrane transporter activity.
 
 The adjacent KT2440 `betC` region was implicated in choline-O-sulfate
 utilization, but the available paper does not individually assay PP_0076 and
 shows that intact choline-O-sulfate still accumulates when `betC` is deleted
-[PMID:17116241, "This mutant still accumulated intact COS but failed to use
-this compound as carbon or nitrogen source."]. The adjacent partner PP_0075 is
+[source: PMID:17116241 "This mutant still accumulated intact COS but failed to use this compound as carbon or nitrogen source."]. The adjacent partner PP_0075 is
 an SLC26A/SulP-STAS protein rather than a canonical ABC permease plus
 nucleotide-binding subunit. A syntenic Pseudomonas BetD homolog is nevertheless
 described by in-silico analysis as a "substrate-binding ABC transporter protein"
@@ -45,8 +43,7 @@ IEA rows; there is no target-specific literature to wait for):
 - GO:0033265 choline binding -> MODIFY to GO:0050997 quaternary ammonium group
   binding. The OpuAC (PF04069) domain supports a quaternary-ammonium ligand class but
   not choline specifically; the locus is induced by choline sulfate in Pseudomonas sp.
-  ATCC19151 [PMID:21369825 "BetR activates betC and betR transcription in the presence
-  of choline sulfate"], so choline-O-sulfate is an equally plausible ligand.
+  ATCC19151 [source: PMID:21369825 "BetR activates betC and betR transcription in the presence of choline sulfate"], so choline-O-sulfate is an equally plausible ligand.
 - GO:0015871 choline transport -> MODIFY to GO:0015697 quaternary ammonium group
   transport, for the same reason.
 - GO:0043190 ABC transporter complex -> MARK_AS_OVER_ANNOTATED: no ABC permease or

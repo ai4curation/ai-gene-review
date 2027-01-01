@@ -9,16 +9,9 @@ were read in full.
 
 ## Literature
 
-- Deletion abolishes CoQ10 [PMID:24911838 "Overall, these data indicate that, like the
-  S. pombe Δdps1, Δdlp1, Δppt1/coq2, Δcoq3, Δcoq7, and Δcoq8 strains described
-  previously, the Δcoq4, Δcoq5, Δcoq6, and Δcoq9 strains are also unable to synthesize
-  CoQ."]
-- Human COQ9 does not complement [PMID:24911838 "Despite the inclusion of a mitochondrial
-  targeting signal within its sequence, HsCOQ9 did not complement the S. pombe Δcoq9
-  mutant (data not shown)."]
-- Ortholog lipid binding [PMID:30661980 "We show that COQ9 repurposes the bacterial TetR
-  fold to bind aromatic isoprenes with high specificity, including CoQ intermediates that
-  likely reside entirely within the bilayer."]
+- Deletion abolishes CoQ10 [source: PMID:24911838 "Overall, these data indicate that, like the S. pombe Δdps1, Δdlp1, Δppt1/coq2, Δcoq3, Δcoq7, and Δcoq8 strains described previously, the Δcoq4, Δcoq5, Δcoq6, and Δcoq9 strains are also unable to synthesize CoQ."]
+- Human COQ9 does not complement [source: PMID:24911838 "Despite the inclusion of a mitochondrial targeting signal within its sequence, HsCOQ9 did not complement the S. pombe Δcoq9 mutant (data not shown)."]
+- Ortholog lipid binding [source: PMID:30661980 "We show that COQ9 repurposes the bacterial TetR fold to bind aromatic isoprenes with high specificity, including CoQ intermediates that likely reside entirely within the bilayer."]
 
 ## Audit decisions (2026-11)
 

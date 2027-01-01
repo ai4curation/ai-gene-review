@@ -35,9 +35,7 @@ report (`CAK1-deep-research-falcon.md`).
 
 - Three groups independently purified/cloned the budding-yeast CAK in 1996. It is a
   monomer, active without a cyclin, active in E. coli, and not part of TFIIH
-  [PMID:8752210 "Unlike CAKs from other organisms, Cak1p is active as a monomer, has
-  full activity when expressed in E. coli, and is not a component of the basal
-  transcription factor, TFIIH."]; it is "most similar in sequence to the Cdks, but
+  [source: PMID:8752210 "Unlike CAKs from other organisms, Cak1p is active as a monomer, has full activity when expressed in E. coli, and is not a component of the basal transcription factor, TFIIH."]; it is "most similar in sequence to the Cdks, but
   unlike them is active as a monomer" [PMID:8752211]; and it is "an unusual
   44-kilodalton protein kinase, Cak1, that is only distantly related to CDKs"
   [PMID:8781234].
@@ -72,10 +70,7 @@ report (`CAK1-deep-research-falcon.md`).
   Thr162 phosphorylation is not essential: kin28-T162A rescues a KIN28 disruption; it
   becomes severe only in a tfb3-ts (MAT1) background [PMID:10373527, results].
 - Selectivity: Pho85 and Srb10 do not depend on Cak1 (deep research, Espinoza 1998).
-- Cak1's sole essential mitotic role is Cdc28 Thr169 [PMID:11739722 "CAK1 encodes a
-  protein kinase in Saccharomyces cerevisiae whose sole essential mitotic role is to
-  activate the Cdc28p cyclin-dependent kinase by phosphorylation of threonine-169 in
-  its activation loop."]; CDC28-43244 (T169E + hyperactivating substitutions) lets
+- Cak1's sole essential mitotic role is Cdc28 Thr169 [source: PMID:11739722 "CAK1 encodes a protein kinase in Saccharomyces cerevisiae whose sole essential mitotic role is to activate the Cdc28p cyclin-dependent kinase by phosphorylation of threonine-169 in its activation loop."]; CDC28-43244 (T169E + hyperactivating substitutions) lets
   cak1-null cells grow [PMID:11739722, results].
 
 ### Cell-cycle phenotype

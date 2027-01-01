@@ -3,8 +3,7 @@
 Q88K34 has convergent HAMAP, EC, Rhea, InterPro, and PANTHER support for
 ribokinase activity. The assigned reaction is D-ribose plus ATP to D-ribose
 5-phosphate, ADP, and a proton
-[file:PSEPK/rbsK/rbsK-uniprot.txt, "CC       Reaction=D-ribose + ATP = D-ribose
-5-phosphate + ADP + H(+);"].
+[source: file:PSEPK/rbsK/rbsK-uniprot.txt "Reaction=D-ribose + ATP = D-ribose 5-phosphate + ADP + H(+);"].
 
 The broad kinase and phosphorus-group-transfer terms are retained only as
 non-core parents. Cytosol is used in the synthesized core; the redundant

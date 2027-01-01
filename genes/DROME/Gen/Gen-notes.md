@@ -11,10 +11,10 @@
 - 3'-5' exonuclease rows (GO:0008310, GO:0008311; IDA PMID:15576351): REMOVE. UniProt CAUTION states the
   activity is probably artifactual (contaminating nucleases); the follow-up with an active-site mutant
   (PMID:17614965) reports only nick-dependent 5'-3' exonuclease, and Bellendir 2017 detected no cleavage of
-  unbranched or nicked duplex [PMID:28369583 "We did not detect cleavage of unbranched dsDNA, nicked duplex DNA, or 3΄ flaps"].
+  unbranched or nicked duplex [source: PMID:28369583 "We did not detect cleavage of unbranched dsDNA, nicked duplex DNA, or 3΄ flaps"].
   Flagged for expert check because the original full text is not cached.
 - Nucleus (IDA, PMID:17614965) vs cytoplasm (IDA, PMID:28369583): both kept as non-core. The later study
-  argues GEN is cytoplasmic in interphase like HsGEN1 [PMID:28369583 "DmGen, like Yen1 and HsGEN1, is primarily or exclusively cytoplasmic during interphase"].
+  argues GEN is cytoplasmic in interphase like HsGEN1 [source: PMID:28369583 "DmGen, like Yen1 and HsGEN1, is primarily or exclusively cytoplasmic during interphase"].
   No location is put in core_functions.
 - UniProt FUNCTION text ("Does not cleave bubble-like or Holliday junction substrates") is outdated with
   respect to HJs: PMID:28369583 shows robust symmetric HJ cleavage. Recorded as a suggested question

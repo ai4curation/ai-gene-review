@@ -34,14 +34,14 @@ The review is built from the cached publications and the UniProt record.
 ### Experimental findings in human (direct evidence)
 
 - Homophilic Ca2+-independent adhesion and cis homodimers (TSLC1-GFP in MDCK)
-  [PMID:12050160 "it forms homodimers through cis interaction within the plane of the cell membranes"].
+  [source: PMID:12050160 "it forms homodimers through cis interaction within the plane of the cell membranes"].
 - Human mast cells: CADM1 is the sole receptor for homotypic mast cell
-  aggregation [PMID:22438059 "CADM1 downregulation abolished homotypic adhesion, indicating that CADM1 is the sole receptor mediating mast cell aggregation"].
-- CRTAM ligand: [PMID:15811952 "CRTAM-Necl-2 interactions promote cytotoxicity of NK cells and interferon gamma (IFN-gamma) secretion of CD8+ T cells in vitro"];
-  structure of the CADM1-CRTAM complex [PMID:23871486 "Necl-2 occupies the CRTAM homodimer interface, making homodimerization impossible"];
-  also [PMID:15781451 "We further show that Necl2 binds Class-I-restricted T-cell-associated molecule (CRTAM)"].
+  aggregation [source: PMID:22438059 "CADM1 downregulation abolished homotypic adhesion, indicating that CADM1 is the sole receptor mediating mast cell aggregation"].
+- CRTAM ligand: [source: PMID:15811952 "CRTAM-Necl-2 interactions promote cytotoxicity of NK cells and interferon gamma (IFN-gamma) secretion of CD8+ T cells in vitro"];
+  structure of the CADM1-CRTAM complex [source: PMID:23871486 "Necl-2 occupies the CRTAM homodimer interface, making homodimerization impossible"];
+  also [source: PMID:15781451 "We further show that Necl2 binds Class-I-restricted T-cell-associated molecule (CRTAM)"].
 - Cytoplasmic tail: PDZ-binding-motif dependent binding to MPP3
-  [PMID:13679854 "This interaction was dependent on the presence of a PDZ-binding motif at the carboxyl terminus of TSLC1"],
+  [source: PMID:13679854 "This interaction was dependent on the presence of a PDZ-binding motif at the carboxyl terminus of TSLC1"],
   MPP3-Dlg-p85 complex and PI3K activation downstream of trans-homophilic
   binding [PMID:24503895]; 4.1B/DAL-1 FERM binding [PMID:12234973, PMID:21131357].
 - Tumour suppressor in NSCLC [PMID:11279526]; this is a cancer phenotype, not a
@@ -49,7 +49,7 @@ The review is built from the cached publications and the UniProt record.
 
 ### Rodent (orthologous, SF2) findings
 
-- Synaptic adhesion and synapse induction: [PMID:12202822 "functions as a homophilic cell adhesion molecule at the synapse"].
+- Synaptic adhesion and synapse induction: [source: PMID:12202822 "functions as a homophilic cell adhesion molecule at the synapse"].
 - Heterophilic adhesion with Necl-1/CADM3 and nectin-3, basolateral
   localisation in gall bladder epithelium [PMID:12826663].
 - Mast cell-nerve attachment (mouse BMMC) [PMID:15905536].

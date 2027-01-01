@@ -15,22 +15,11 @@
 ## Literature
 
 - fimU mutants lack fimbriae and twitching; FimT overexpression can replace it
-  [PMID:8682785 "Isogenic mutants constructed by allelic exchange demonstrated
-  that the fimU gene was required for fimbrial biogenesis and twitching
-  motility"; "overexpression of the fimT gene was found to be able to
-  functionally replace the lack of a fimU gene product"].
+  [source: PMID:8682785 "Isogenic mutants constructed by allelic exchange demonstrated that the fimU gene was required for fimbrial biogenesis and twitching motility"] [source: PMID:8682785 "overexpression of the fimT gene was found to be able to functionally replace the lack of a fimU gene product"].
 - Minor pilins are processed by PilD and incorporated into pili
-  [PMID:20338182 "the minor pilins FimU, PilV, PilW, PilX, and PilE were
-  processed by the pre-pilin peptidase PilD and incorporated throughout the
-  growing pilus filament"]; FimU promotes assembly [PMID:20338182 "with FimU
-  and PilX being implicated as key promoters of pilus assembly on the cell
-  surface"].
+  [source: PMID:20338182 "the minor pilins FimU, PilV, PilW, PilX, and PilE were processed by the pre-pilin peptidase PilD and incorporated throughout the growing pilus filament"]; FimU promotes assembly [source: PMID:20338182 "with FimU and PilX being implicated as key promoters of pilus assembly on the cell surface"].
 - FimU is incorporated independently and couples the priming complex to the
-  major pilin; crystal structure resembles GspH [PMID:25389296 "FimU is
-  incorporated independently of the others and is proposed to couple the
-  putative minor pilin-PilY1 complex to the major subunit."; "our 1.4 Å
-  crystal structure of FimU revealed striking architectural similarity to its
-  T2S ortholog GspH, despite minimal sequence identity"]. The paper also shows
+  major pilin; crystal structure resembles GspH [source: PMID:25389296 "FimU is incorporated independently of the others and is proposed to couple the putative minor pilin-PilY1 complex to the major subunit."] [source: PMID:25389296 "our 1.4 Å crystal structure of FimU revealed striking architectural similarity to its T2S ortholog GspH, despite minimal sequence identity"]. The paper also shows
   that Xcp minor pseudopilins can prime T4P assembly, i.e. the T2S proteins
   cross over into T4P, not that FimU acts in T2S.
 

@@ -8,18 +8,18 @@
 
 ## Core Function Summary
 
-PPP2R1A encodes the major scaffolding (A-alpha) subunit of protein phosphatase 2A (PP2A). The protein contains 15 tandem HEAT repeats forming an elongated horseshoe-shaped structure [PMID:9989501 "The crystal structure of the PR65/Aalpha subunit, at 2.3 A resolution, reveals the conformation of its 15 tandemly repeated HEAT sequences"].
+PPP2R1A encodes the major scaffolding (A-alpha) subunit of protein phosphatase 2A (PP2A). The protein contains 15 tandem HEAT repeats forming an elongated horseshoe-shaped structure [source: PMID:9989501 "The crystal structure of the PR65/Aalpha subunit, at 2.3 A resolution, reveals the conformation of its 15 tandemly repeated HEAT sequences"].
 
-The primary molecular function is scaffolding: the C-terminal HEAT repeats (11-15) bind the catalytic C subunit (PPP2CA/PPP2CB), while the N-terminal repeats (1-10) bind regulatory B subunits [PMID:17055435 "The catalytic subunit recognizes one end of the elongated scaffolding subunit by interacting with the conserved ridges of HEAT repeats 11-15"]. This generates the PP2A holoenzyme heterotrimer.
+The primary molecular function is scaffolding: the C-terminal HEAT repeats (11-15) bind the catalytic C subunit (PPP2CA/PPP2CB), while the N-terminal repeats (1-10) bind regulatory B subunits [source: PMID:17055435 "The catalytic subunit recognizes one end of the elongated scaffolding subunit by interacting with the conserved ridges of HEAT repeats 11-15"]. This generates the PP2A holoenzyme heterotrimer.
 
 PPP2R1A is NOT the catalytic phosphatase -- PPP2CA/PPP2CB perform the actual dephosphorylation. PPP2R1A is the structural scaffold that assembles the holoenzyme.
 
 ## Key Complexes
 
 1. **PP2A core dimer**: PPP2R1A + PPP2CA/PPP2CB (AC dimer) [PMID:17055435]
-2. **PP2A holoenzyme trimer**: PPP2R1A + C subunit + one of many B subunits (B55/B56/PR72/striatin families) [PMID:17174897 "The PP2A holoenzyme consists of a heterodimeric core enzyme, which comprises a scaffolding subunit and a catalytic subunit, and a variable regulatory subunit"]
-3. **INTAC complex**: Integrator + PP2A-AC, a noncanonical PP2A holoenzyme for transcription regulation [PMID:33243860 "we identified a complex containing Integrator and protein phosphatase 2A core enzyme (PP2A-AC), termed INTAC"]
-4. **STRIPAK complex**: PP2AA-C + striatins + STRIP1/2 + MOB4, a noncanonical PP2A complex for Hippo signaling [PMID:33633399 "The striatin-interacting phosphatase and kinase (STRIPAK) complex is a large, multisubunit protein phosphatase 2A (PP2A) assembly"]
+2. **PP2A holoenzyme trimer**: PPP2R1A + C subunit + one of many B subunits (B55/B56/PR72/striatin families) [source: PMID:17174897 "The PP2A holoenzyme consists of a heterodimeric core enzyme, which comprises a scaffolding subunit and a catalytic subunit, and a variable regulatory subunit"]
+3. **INTAC complex**: Integrator + PP2A-AC, a noncanonical PP2A holoenzyme for transcription regulation [source: PMID:33243860 "we identified a complex containing Integrator and protein phosphatase 2A core enzyme (PP2A-AC), termed INTAC"]
+4. **STRIPAK complex**: PP2AA-C + striatins + STRIP1/2 + MOB4, a noncanonical PP2A complex for Hippo signaling [source: PMID:33633399 "The striatin-interacting phosphatase and kinase (STRIPAK) complex is a large, multisubunit protein phosphatase 2A (PP2A) assembly"]
 5. **FAR/SIN/STRIPAK complex**: Same as STRIPAK in yeast/metazoan nomenclature [PMID:18782753]
 
 ## Subcellular Localization
@@ -27,7 +27,7 @@ PPP2R1A is NOT the catalytic phosphatase -- PPP2CA/PPP2CB perform the actual dep
 - **Cytoplasm/Cytosol**: Primary location, by similarity and supported by multiple studies
 - **Nucleus**: Experimental evidence via INTAC complex and CRTC3 studies [PMID:33243860, PMID:34004147, PMID:30611118]
 - **Chromatin**: As part of INTAC complex for transcription regulation [PMID:33243860, PMID:34004147]
-- **Centromere**: During mitosis, for Sgo1 localization and chromosome segregation [PMID:16580887 "PP2A localizes to centromeres in a Bub1-dependent manner"]
+- **Centromere**: During mitosis, for Sgo1 localization and chromosome segregation [source: PMID:16580887 "PP2A localizes to centromeres in a Bub1-dependent manner"]
 - **Lateral plasma membrane**: In neurons, colocalizes with Galpha12 [PMID:15525651]
 - **Dendrites/neuronal cell body**: In neurons [PMID:15525651]
 

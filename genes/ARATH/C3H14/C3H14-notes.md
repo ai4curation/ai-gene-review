@@ -37,22 +37,16 @@ inter-finger spacing, plus an N-terminal leucine-rich NES and a conserved "LS"
 motif [PMID:25228083 full text via Wiley, Introduction/Results].
 
 ### Molecular function evidence
-- **RNA binding, 3'UTR/ARE**: [PMID:25228083 "RNA electrophoretic mobility shift
-  assays (RNA-EMSA) were used to confirm the RIP results and demonstrate that the TZF
-  domain of AtC3H14 is required for the target RNA binding."]. Full text (Wiley):
+- **RNA binding, 3'UTR/ARE**: [source: PMID:25228083 "RNA electrophoretic mobility shift assays (RNA-EMSA) were used to confirm the RIP results and demonstrate that the TZF domain of AtC3H14 is required for the target RNA binding."]. Full text (Wiley):
   in vivo RIP (DEX-inducible AtC3H14-GFP, formaldehyde cross-linked seedlings)
   enriched At1g23850, At3g22600, At3g57510 (ADPG1), At4g19370 (DUF1218); RNA-EMSA
   used 3'UTR fragments of ADPG1 and DUF1218 "containing the ARE motif"; TZF
   deletions abolished binding.
-- **Poly(U) 3'UTR binding with repression**: [PMID:42844995 "the RNA-binding proteins
-  C3H14/C3H15 directly bind this poly(U)-rich region to posttranscriptionally
-  downregulate IAMH2 mRNA levels"]. Full text: RNA-EMSA with MBP-C3H14; dual-LUC with
+- **Poly(U) 3'UTR binding with repression**: [source: PMID:42844995 "the RNA-binding proteins C3H14/C3H15 directly bind this poly(U)-rich region to posttranscriptionally downregulate IAMH2 mRNA levels"]. Full text: RNA-EMSA with MBP-C3H14; dual-LUC with
   a 35S-LUC-IAMH2 3'UTR reporter, where co-expressing C3H14 "further and significantly
   repressed reporter expression"; IAMH2 mRNA elevated in c3h14 c3h15; iamh2 is
   epistatic for low-light hypocotyl length.
-- **mRNA decay machinery**: [PMID:42711403 "C3H14/C3H15 interacts with
-  processing-body proteins and the CCR4-NOT deadenylase complex, and is required for
-  eliminating unwanted transcripts."] (abstract only; I cannot tell which assays,
+- **mRNA decay machinery**: [source: PMID:42711403 "C3H14/C3H15 interacts with processing-body proteins and the CCR4-NOT deadenylase complex, and is required for eliminating unwanted transcripts."] (abstract only; I cannot tell which assays,
   or whether C3H14 or C3H15 was the bait). [PMID:41758611] shows C3H15-DCP1 in
   P-bodies; the abstract does not state this for C3H14.
 - **DNA binding / transcription**: [PMID:35736512] ChIP-qPCR and EMSA show C3H14
@@ -62,12 +56,9 @@ motif [PMID:25228083 full text via Wiley, Introduction/Results].
   fusion autoactivation in yeast) are weaker evidence.
 
 ### Localization
-- Cytoplasmic foci: [PMID:19897605 "the two closest hTTP homologs, At1g66810 and
-  At1g68200, were also localized in cytoplasmic foci"] (35S-GFP in protoplasts,
+- Cytoplasmic foci: [source: PMID:19897605 "the two closest hTTP homologs, At1g66810 and At1g68200, were also localized in cytoplasmic foci"] (35S-GFP in protoplasts,
   Fig. 3B).
-- Cytoplasm and nucleus by fractionation: [PMID:35736512 "both phosphorylated and
-  dephosphorylated forms of C3H14 protein were detected in the cytoplasm, but only the
-  dephosphorylated form was detected in the nucleus"].
+- Cytoplasm and nucleus by fractionation: [source: PMID:35736512 "both phosphorylated and dephosphorylated forms of C3H14 protein were detected in the cytoplasm, but only the dephosphorylated form was detected in the nucleus"].
 
 ### Biological process evidence
 - **Secondary wall**: loss of function (double mutant) gives thinner walls;

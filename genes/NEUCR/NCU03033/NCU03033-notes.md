@@ -46,8 +46,7 @@ ProtNLM2 files were not opened or used.
 - New analysis (compare_core_rereview.py, RESULTS-rereview.md): core identity 77.8% to S. pombe php2,
   76.2% to S. cerevisiae HAP2, 66.1% to human NFYA; no indels, DNA-recognition "YLHESRH.HAMRRPRG.GGRF"
   segment intact.
-- Functional interchangeability of yeast Hap2, A. nidulans HapB and human NF-YA [PMID:19965775 "Moreover,
-  S. cerevisiae Hap2p, A. nidulans HapB and human NF-YA are functionally interchangeable"] supports the
+- Functional interchangeability of yeast Hap2, A. nidulans HapB and human NF-YA [source: PMID:19965775 "Moreover, S. cerevisiae Hap2p, A. nidulans HapB and human NF-YA are functionally interchangeable"] supports the
   family-level transfer.
 
 ### Decisions
@@ -56,7 +55,7 @@ ProtNLM2 files were not opened or used.
   binding (was previously -> GO:0000981, which is not a DNA-binding descendant); GO:0003700 -> GO:0000981;
   GO:0006355 -> GO:0006357; GO:0006351 -> GO:0006357 (lateral correction).
 - Kept "regulation" not "positive regulation": the fungal CBC both activates and represses
-  [PMID:19965775 "AnCF-mediated repression of gene expression was also found"]; in yeast activation is
+  [source: PMID:19965775 "AnCF-mediated repression of gene expression was also found"]; in yeast activation is
   supplied by Hap4.
 - Not transferred: iron/HapX regulon, oxidative-stress role (a HapC property), cellulase, respiration
   targets; N. crassa regulon unmapped.

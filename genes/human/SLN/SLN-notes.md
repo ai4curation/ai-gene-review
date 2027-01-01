@@ -5,30 +5,23 @@
 **Product.** UniProt O00631, 31 aa, PE1, single-pass type II membrane peptide (cytoplasmic 1-7,
 TM 8-26, lumenal 27-31). Canonical protein-coding gene on 11q22-q23; not an alt-ORF, so no
 alternative-ORF naming issue. Lumenal RSYQY tail is conserved (human vs rabbit P42532 vs mouse
-Q9CQD6) [PMID:9367679 "The cytoplasmic and transmembrane sequences are not well conserved among
-the three species, but the lumenal sequence is highly conserved"].
+Q9CQD6) [source: PMID:9367679 "The cytoplasmic and transmembrane sequences are not well conserved among the three species, but the lumenal sequence is highly conserved"].
 
 **Core activity: SERCA inhibition.**
 - Human and rabbit SLN co-expressed with SERCA1 in HEK-293 lower the apparent Ca2+ affinity but
-  raise Vmax [PMID:9575189 "Coexpression of native rabbit SLN or NF-SLN with SERCA1 decreased the
-  apparent affinity of SERCA1 for Ca2+ but stimulated maximal Ca2+ uptake rates (Vmax)"]; the
-  C-terminal tail is essential [PMID:9575189 "Mutations in the C-terminal domain showed that this
-  sequence is critical for SLN function"].
+  raise Vmax [source: PMID:9575189 "Coexpression of native rabbit SLN or NF-SLN with SERCA1 decreased the apparent affinity of SERCA1 for Ca2+ but stimulated maximal Ca2+ uptake rates (Vmax)"]; the
+  C-terminal tail is essential [source: PMID:9575189 "Mutations in the C-terminal domain showed that this sequence is critical for SLN function"].
 - SLN also inhibits SERCA2a and acts synergistically with PLN; it binds PLN and reduces PLN
-  pentamers [PMID:12032137 "NF-SLN binds directly to PLN and that NF-SLN inhibits the formation of
-  PLN pentamers"]. Rabbit NF-SLN, HEK-293 microsomes (abstract only cached).
+  pentamers [source: PMID:12032137 "NF-SLN binds directly to PLN and that NF-SLN inhibits the formation of PLN pentamers"]. Rabbit NF-SLN, HEK-293 microsomes (abstract only cached).
 - Crystal structure of rabbit SERCA1a-SLN complex [PMID:23455424] shows SLN in the PLN/regulin
   groove trapping an E1 state.
-- Human SLN binds human SERCA2 (ATP2A2) and VMP1 competes it away [PMID:28890335 "VMP1 interacts
-  with SERCA and prevents formation of the SERCA/PLN/SLN inhibitory complex"].
+- Human SLN binds human SERCA2 (ATP2A2) and VMP1 competes it away [source: PMID:28890335 "VMP1 interacts with SERCA and prevents formation of the SERCA/PLN/SLN inhibitory complex"].
 - Regulins homo- and hetero-oligomerise (FRET); only monomers bind SERCA [PMID:36523160,
   PMID:31449798].
 - Human physiology: SLN protein falls in human atrial fibrillation while SR Ca uptake rises
   [PMID:21640081] (correlative, consistent with inhibitory role).
 - Mouse: Sln-/- mice cannot defend core temperature in cold; SLN uncouples SERCA ATP hydrolysis
-  from transport (thermogenesis) [PMID:22961106 "sarcolipin (Sln), a newly identified regulator of
-  the sarco/endoplasmic reticulum Ca(2+)-ATPase (Serca) pump, is necessary for muscle-based
-  thermogenesis"]. No equivalent human data.
+  from transport (thermogenesis) [source: PMID:22961106 "sarcolipin (Sln), a newly identified regulator of the sarco/endoplasmic reticulum Ca(2+)-ATPase (Serca) pump, is necessary for muscle-based thermogenesis"]. No equivalent human data.
 
 **MF term choice.** GO:0042030 ATPase inhibitor activity ("Binds to and stops, prevents or reduces
 an ATP hydrolysis activity") vs GO:0141110 transporter inhibitor activity. QuickGO is_a ancestry:

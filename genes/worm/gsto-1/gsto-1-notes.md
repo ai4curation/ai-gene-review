@@ -7,8 +7,7 @@
 - Literature: see gsto-1-deep-research-manual.md. Key papers: PMID:17901115 (abstract only
   cached), PMID:23593298 (full text), PMID:25284791 (full text), PMID:10783391 (abstract).
 - Decisions:
-  - Core MF: GO:0045174 DHAR activity (highest Vmax, KM 184 uM) [PMID:17901115 "displayed
-    significant thiol oxidoreductase and dehydroascorbate reductase activity"].
+  - Core MF: GO:0045174 DHAR activity (highest Vmax, KM 184 uM) [source: PMID:17901115 "displayed significant thiol oxidoreductase and dehydroascorbate reductase activity"].
   - GO:0004364 GST activity: true (CDNB KM/Vmax measured) but "minimal" per authors ->
     KEEP_AS_NON_CORE on all four rows.
   - GO:0050610 methylarsonate reductase (EXP + IEA): UNDECIDED. UniProt CATALYTIC ACTIVITY

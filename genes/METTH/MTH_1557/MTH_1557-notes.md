@@ -33,9 +33,9 @@ fwdHFGDACB, with MTH_1557 at the fwdA position.
 
 ## Two active sites, two half reactions
 
-- [PMID:27846502 "Catalysis is separately performed by subunits FwdBD (FwdB and FwdD), which are related to tungsten-containing formate dehydrogenase, and subunit FwdA, a binuclear metal center carrying amidohydrolase."]
-- [PMID:27846502 "CO2 is first reduced to formate in FwdBD, which then diffuses through a 43-angstrom-long tunnel to FwdA, where it condenses with methanofuran to formyl-methanofuran."]
-- Review confirms the old carbamate model is superseded: [PMID:30120799 "the binding site for methanofuran was some 40 Å removed from the tungsten center, with the two sites connected via a hydrophobic tunnel through which formate, once generated from CO 2 at the tungsten center, diffused to the methanofuran binding site where it was incorporated into product."]
+- [source: PMID:27846502 "Catalysis is separately performed by subunits FwdBD (FwdB and FwdD), which are related to tungsten-containing formate dehydrogenase, and subunit FwdA, a binuclear metal center carrying amidohydrolase."]
+- [source: PMID:27846502 "CO2 is first reduced to formate in FwdBD, which then diffuses through a 43-angstrom-long tunnel to FwdA, where it condenses with methanofuran to formyl-methanofuran."]
+- Review confirms the old carbamate model is superseded: [source: PMID:30120799 "the binding site for methanofuran was some 40 Å removed from the tungsten center, with the two sites connected via a hydrophobic tunnel through which formate, once generated from CO 2 at the tungsten center, diffused to the methanofuran binding site where it was incorporated into product."]
 
 So FwdA performs the C-N bond forming half reaction, formate + methanofuran =
 N-formylmethanofuran + H2O. Written in the hydrolytic direction this is
@@ -59,7 +59,7 @@ contributes_to (pattern 16).
 
 ## Shared subunit of the Mo isoenzyme
 
-- [PMID:8954165 "It is therefore proposed that FmdA and FwdA are encoded by the same gene namely fwdA in the fwd operon."] and the fmd operon lacks fmdA. Review: [PMID:30120799 "The implication is that subunits encoded by the constitutively expressed fwd operon are incorporated into the mature Mo‐containing enzyme under the conditions in which the latter is expressed."]
+- [source: PMID:8954165 "It is therefore proposed that FmdA and FwdA are encoded by the same gene namely fwdA in the fwd operon."] and the fmd operon lacks fmdA. Review: [source: PMID:30120799 "The implication is that subunits encoded by the constitutively expressed fwd operon are incorporated into the mature Mo‐containing enzyme under the conditions in which the latter is expressed."]
 - So FwdA (MTH_1557) is likely part of both Fwd (GO:0044675) and Fmd (GO:0044676). Only the
   Fwd complex membership is added as NEW; Fmd membership is a proposal (strain not stated
   in the abstract) and raised as a question.
@@ -67,7 +67,7 @@ contributes_to (pattern 16).
 
 ## Location
 
-- [PMID:8147868 "Formylmethanofuran dehydrogenase was purified 30-fold from the cytosolic fraction of cell extract of Methanobacterium thermoautotrophicum (Marburg)"] (Mo/W mixture, strain Marburg). The enzyme is a soluble crystallised complex, FwdA has no TM segment. Cytoplasm added (IC), consistent with frhA/mcrA.
+- [source: PMID:8147868 "Formylmethanofuran dehydrogenase was purified 30-fold from the cytosolic fraction of cell extract of Methanobacterium thermoautotrophicum (Marburg)"] (Mo/W mixture, strain Marburg). The enzyme is a soluble crystallised complex, FwdA has no TM segment. Cytoplasm added (IC), consistent with frhA/mcrA.
 
 ## GOA rows
 

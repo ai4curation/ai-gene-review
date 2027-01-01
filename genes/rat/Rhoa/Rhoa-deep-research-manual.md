@@ -13,7 +13,7 @@ UniProt record `Rhoa-uniprot.txt`. Every claim carries its provenance.
   (RHO FAMILY GTPASE) [file:rat/Rhoa/Rhoa-uniprot.txt].
 - The mature protein is C-terminally processed (residues 191-193 removed) and
   geranylgeranylated (CAAX box), which anchors it to the cytoplasmic face of
-  membranes [file:rat/Rhoa/Rhoa-uniprot.txt "Removed in mature form"].
+  membranes [source: file:rat/Rhoa/Rhoa-uniprot.txt "Removed in mature form"].
 - The RhoA protein sequence is identical in rat, mouse and human, so
   biochemistry performed with human or mouse RhoA applies directly to the rat
   protein.

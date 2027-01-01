@@ -6,11 +6,11 @@ Reviewed 2026-12-23. Status DRAFT. All 68 GOA rows reviewed.
 
 Cardiotrophin-like cytokine factor 1 (CLC, NNT-1/BSF-3), a secreted IL-6-family cytokine and the
 second ligand of the CNTF receptor. It binds CNTFRalpha by site 1
-[PMID:15272019 "For site 1, the most crucial residues involved in the interaction are Trp67, Arg170, and Asp174, which interact with CNTFRalpha."],
+[source: PMID:15272019 "For site 1, the most crucial residues involved in the interaction are Trp67, Arg170, and Asp174, which interact with CNTFRalpha."],
 needs CRLF1 or soluble CNTFR for efficient secretion
-[PMID:10966616 "CLF expression was required for CLC secretion, and the complex acted only on cells expressing functional CNTF receptors."],
+[source: PMID:10966616 "CLF expression was required for CLC secretion, and the complex acted only on cells expressing functional CNTF receptors."],
 and is a gp130 activator with B-cell stimulating activity
-[PMID:10500198 "NNT-1/BSF-3 is a gp130 activator with B-cell stimulating capability."].
+[source: PMID:10500198 "NNT-1/BSF-3 is a gp130 activator with B-cell stimulating capability."].
 
 ## Sources and limits
 

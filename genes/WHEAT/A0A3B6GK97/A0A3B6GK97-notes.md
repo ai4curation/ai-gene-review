@@ -37,8 +37,7 @@
 - The patatin/PNPLA domain is a **lipid acyl hydrolase** module using a non-canonical
   **Ser–Asp catalytic dyad** (not the classical Ser-His-Asp triad), with the nucleophilic
   Ser in a Gly-X-Ser-X-Gly–type elbow and an oxyanion hole; established from the potato
-  patatin crystal structure [PMID:12779324 "The Crystal Structure, Mutagenesis, and Activity
-  Studies Reveal that Patatin Is a Lipid Acyl Hydrolase with a Ser-Asp Catalytic Dyad"].
+  patatin crystal structure "The Crystal Structure, Mutagenesis, and Activity Studies Reveal that Patatin Is a Lipid Acyl Hydrolase with a Ser-Asp Catalytic Dyad" (PMID:12779324).
 - Patatin/PNPLA enzymes have broad **non-specific lipolytic acyl hydrolase (LAH)** activity:
   they hydrolyze phospholipids, galactolipids and mono/di-acylglycerols, releasing free fatty
   acids (the UniProt ARBA FUNCTION text for this entry: "Possesses non-specific lipolytic
@@ -47,8 +46,7 @@
 - In plants, several patatin-like proteins (pPLA/PLP) are **pathogen-inducible** and
   contribute to lipid signaling in defense (e.g. Arabidopsis PLP2/PLP7 induced by fungal and
   bacterial pathogens; PLP2 is a cytoplasmic LAH of wide substrate specificity)
-  [PMID:16297072 La Camera et al., Plant J 2005, "A pathogen-inducible patatin-like lipid acyl
-  hydrolase facilitates fungal and bacterial host colonization in Arabidopsis"]. This is the
+  "A pathogen-inducible patatin-like lipid acyl hydrolase facilitates fungal and bacterial host colonization in Arabidopsis" (PMID:16297072) (La Camera et al., Plant J 2005). This is the
   basis for the UniProt "Plant defense" keyword and the ARBA "may play a role in disease
   resistance" statement — **family-level, not demonstrated for this wheat protein.**
 

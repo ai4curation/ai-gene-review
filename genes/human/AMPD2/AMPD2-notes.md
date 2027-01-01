@@ -9,7 +9,7 @@ This review is grounded in the cached UniProt record, the seeded GOA, and cached
 - AMPD2 is the **liver-type ("L") isoform** of AMP deaminase, one of three mammalian AMPD
   paralogs (AMPD1 muscle/"M", AMPD2 liver/"L", AMPD3 erythrocyte/"E"). It is **broadly/
   widely expressed** including brain and neurons, and is **highly expressed in cerebellum**
-  [UniProt TISSUE SPECIFICITY; PMID:23911318 "AMPD2 and -3 with widespread expression"].
+  [source: PMID:23911318 "AMPD2 and -3 with widespread expression"] (UniProt TISSUE SPECIFICITY).
 - **Molecular function:** hydrolytic deamination of AMP to IMP + ammonia (zinc metalloenzyme,
   binds 1 Zn2+ per subunit; homotetramer). EC 3.5.4.6.
   Reaction: AMP + H2O + H(+) = IMP + NH4(+) (RHEA:14777)
@@ -19,11 +19,8 @@ This review is grounded in the cached UniProt record, the seeded GOA, and cached
   feedback inhibition of de novo purine synthesis by adenosine-derived nucleotides,
   maintains the **guanine nucleotide (GTP) pool** — important in neurons/neural progenitors
   for GTP-dependent translation
-  [PMID:23911318 abstract + full text: "we identify AMPD2 as necessary for guanine nucleotide
-  biosynthesis and protein translation"; "there was also corresponding decrease in guanine
-  nucleotides"].
-- **Localization:** cytosolic [Reactome R-HSA-76590 "Cytosolic AMP deaminase (AMPD)";
-  GOA cytosol TAS].
+  [source: PMID:23911318 "we identify AMPD2 as necessary for guanine nucleotide biosynthesis and protein translation"] (abstract + full text) [source: PMID:23911318 "there was also corresponding decrease in guanine nucleotides"].
+- **Localization:** cytosolic [source: Reactome:R-HSA-76590 "Cytosolic AMP deaminase (AMPD)"] (GOA cytosol TAS).
 
 ## Disease
 

@@ -3,19 +3,19 @@
 ## Identity
 - HGNC symbol: NDUFA5; UniProt Q16718 (NDUA5_HUMAN); human (NCBITaxon:9606).
 - Aliases: "NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 5"; "Complex I subunit B13";
-  "CI-13kD-B"; "NADH-ubiquinone oxidoreductase 13 kDa-B subunit" [file:human/NDUFA5/NDUFA5-uniprot.txt "AltName: Full=Complex I subunit B13"].
+  "CI-13kD-B"; "NADH-ubiquinone oxidoreductase 13 kDa-B subunit" [source: file:human/NDUFA5/NDUFA5-uniprot.txt "AltName: Full=Complex I subunit B13"].
 - 116 aa, 13.4 kDa; belongs to "the complex I NDUFA5 subunit family"
-  [file:human/NDUFA5/NDUFA5-uniprot.txt "Belongs to the complex I NDUFA5 subunit family"].
+  [source: file:human/NDUFA5/NDUFA5-uniprot.txt "Belongs to the complex I NDUFA5 subunit family"].
 
 ## Core biology
 NDUFA5 (B13) is an **accessory / supernumerary subunit** of mitochondrial respiratory
 Complex I (NADH:ubiquinone oxidoreductase). Complex I in humans is composed of 45 subunits:
 14 core (conserved bacteria→human, catalytic) plus 31 accessory subunits
-[PMID:27626371 "Bacterial and human complex I share 14 core subunits that are essential for enzymatic function; however, the role and necessity of the remaining 31 human accessory subunits is unclear"].
+[source: PMID:27626371 "Bacterial and human complex I share 14 core subunits that are essential for enzymatic function; however, the role and necessity of the remaining 31 human accessory subunits is unclear"].
 
 UniProt states NDUFA5 is an accessory subunit "believed not to be involved in catalysis"
-[file:human/NDUFA5/NDUFA5-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"];
-[file:human/NDUFA5/NDUFA5-uniprot.txt "chain NADH dehydrogenase (Complex I), that is believed not to be"].
+[source: file:human/NDUFA5/NDUFA5-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"];
+[source: file:human/NDUFA5/NDUFA5-uniprot.txt "chain NADH dehydrogenase (Complex I), that is believed not to be"].
 Thus its honest molecular function is **structural molecule activity (GO:0005198)**, not a
 direct NADH-dehydrogenase / oxidoreductase catalytic activity. It has **no redox cofactor**
 (no FMN, no Fe-S cluster) — those reside on the core subunits (NDUFV1/V2, NDUFS1/S2/S3/S7/S8, etc.).
@@ -26,34 +26,34 @@ not direct `enables`).
 
 ### Localization / topology
 - Mitochondrion inner membrane, peripheral membrane protein, matrix side
-  [file:human/NDUFA5/NDUFA5-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"];
-  [file:human/NDUFA5/NDUFA5-uniprot.txt "Peripheral membrane protein"];
-  [file:human/NDUFA5/NDUFA5-uniprot.txt "Matrix side"].
+  [source: file:human/NDUFA5/NDUFA5-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane"];
+  [source: file:human/NDUFA5/NDUFA5-uniprot.txt "Peripheral membrane protein"];
+  [source: file:human/NDUFA5/NDUFA5-uniprot.txt "Matrix side"].
 - Component of Complex I (part_of GO:0045271 respiratory chain complex I). It sits in the
   peripheral (matrix) arm of the L-shaped holoenzyme — consistent with the matrix-side
   peripheral-membrane topology and its non-membrane-integral, non-catalytic role.
 - Structurally resolved in cryo-EM Complex I structures (PDB 5XTB, 9CWT, 9I4I, 9TI4 etc.,
-  chain H/I) [file:human/NDUFA5/NDUFA5-uniprot.txt "PDB; 5XTB; EM"].
+  chain H/I) [source: file:human/NDUFA5/NDUFA5-uniprot.txt "PDB; 5XTB; EM"].
 
 ### Complex composition evidence
 - Identified as a genuine subunit of purified human Complex I by immunopurification + MS
-  [PMID:12611891 "we can resolve and identify the human"]; [PMID:12611891 "homologues of 42 polypeptides detected so far in the more extensively studied"].
+  [source: PMID:12611891 "we can resolve and identify the human"]; [source: PMID:12611891 "homologues of 42 polypeptides detected so far in the more extensively studied"].
 - Complex I is composed of 45 different subunits
-  [file:human/NDUFA5/NDUFA5-uniprot.txt "Complex I is composed of 45 different subunits"].
+  [source: file:human/NDUFA5/NDUFA5-uniprot.txt "Complex I is composed of 45 different subunits"].
 - Stroud et al. knocked out each accessory subunit; 25 are strictly required for assembly of a
-  functional complex [PMID:27626371 "We show that 25 subunits are strictly"];
-  [PMID:27626371 "required for assembly of a functional complex and 1 subunit is essential for"].
+  functional complex [source: PMID:27626371 "We show that 25 subunits are strictly"];
+  [source: PMID:27626371 "required for assembly of a functional complex and 1 subunit is essential for"].
   Loss of each subunit destabilizes co-module subunits
-  [PMID:27626371 "loss of each subunit affects the stability of other subunits residing in the same"].
+  [source: PMID:27626371 "loss of each subunit affects the stability of other subunits residing in the same"].
 
 ### Biological process
 Complex I transfers electrons from NADH to ubiquinone, coupled to proton translocation across
 the inner membrane, feeding the respiratory chain / oxidative phosphorylation
-[PMID:9878551 "Its main function is the transport of electrons from NADH to ubiquinone, which is"];
-[PMID:9878551 "accompanied by translocation of protons from the mitochondrial matrix to the"].
+[source: PMID:9878551 "Its main function is the transport of electrons from NADH to ubiquinone, which is"];
+[source: PMID:9878551 "accompanied by translocation of protons from the mitochondrial matrix to the"].
 UniProt FUNCTION: "Complex I functions in the transfer of electrons from NADH to the respiratory
 chain. The immediate electron acceptor for the enzyme is believed to be ubiquinone"
-[file:human/NDUFA5/NDUFA5-uniprot.txt "Complex I functions in the transfer of electrons"].
+[source: file:human/NDUFA5/NDUFA5-uniprot.txt "Complex I functions in the transfer of electrons"].
 
 Appropriate BP terms for NDUFA5 as a Complex I subunit:
 - GO:0006120 mitochondrial electron transport, NADH to ubiquinone (core BP)
@@ -63,8 +63,8 @@ Appropriate BP terms for NDUFA5 as a Complex I subunit:
 
 ### Expression
 Expressed in all tissues examined, highest in heart, skeletal muscle and brain
-[file:human/NDUFA5/NDUFA5-uniprot.txt "Expressed in all tissues examined with highest"];
-[PMID:9048877 "Human B13 mRNA expression was observed in all tissues examined with highest levels in heart, skeletal muscle and brain"].
+[source: file:human/NDUFA5/NDUFA5-uniprot.txt "Expressed in all tissues examined with highest"];
+[source: PMID:9048877 "Human B13 mRNA expression was observed in all tissues examined with highest levels in heart, skeletal muscle and brain"].
 
 ## Annotation-by-annotation reasoning
 
@@ -78,7 +78,7 @@ Expressed in all tissues examined, highest in heart, skeletal muscle and brain
 - **GO:0005515 protein binding** (7 IPI rows, from high-throughput interactome / affinity-MS
   screens: PMID:24344204, 27499296, 28514442, 32296183, 32814053, 33961781). The most
   biologically meaningful of these is the interaction with NDUFS3 (UniProtKB:O75489), a
-  co-Complex-I core subunit [file:human/NDUFA5/NDUFA5-uniprot.txt "Q16718; O75489: NDUFS3"].
+  co-Complex-I core subunit [source: file:human/NDUFA5/NDUFA5-uniprot.txt "Q16718; O75489: NDUFS3"].
   Per policy, bare "protein binding" IPI is never REMOVEd → MARK_AS_OVER_ANNOTATED (uninformative
   MF; real function is structural within Complex I).
 

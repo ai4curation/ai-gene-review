@@ -24,8 +24,7 @@ The entry has no gene name — only `OrderedLocusNames=PA0328 {ECO:0000313|EMBL:
 is an unreviewed submitter import — and its protein name is the PROSITE-derived
 "Autotransporter domain-containing protein". The primary paper names it:
 
-[PMID:22927813 "Hence, we have assigned PA0328 with the name AaaA, for arginine-specific
-autotransporter of P. aeruginosa."]
+[source: PMID:22927813 "Hence, we have assigned PA0328 with the name AaaA, for arginine-specific autotransporter of P. aeruginosa."]
 
 Full text is cached and available, which matters for everything below.
 
@@ -40,7 +39,7 @@ Three-domain autotransporter, with the parts in the expected places:
 
 The paper states the general rule and locates the active site accordingly:
 
-[PMID:22927813 "The passenger domains of ATs characteristically bear the functional active site."]
+[source: PMID:22927813 "The passenger domains of ATs characteristically bear the functional active site."]
 
 Peptidase assignment is M28, by two independent signatures
 (`DR   InterPro; IPR007484; Peptidase_M28.`, `DR   Pfam; PF04389; Peptidase_M28; 1.`,
@@ -50,19 +49,14 @@ aminopeptidase.
 
 ## The activity: arginine-specific, metal-dependent aminopeptidase
 
-[PMID:22927813 "AaaA is an AT that is tethered to the surface of P. aeruginosa and specifically
-removes amino terminal arginine from peptides."]
+[source: PMID:22927813 "AaaA is an AT that is tethered to the surface of P. aeruginosa and specifically removes amino terminal arginine from peptides."]
 
 The specificity claim is not merely sequence-based. The paper reports conserved active-site
 residues and then mutates them:
 
-[PMID:22927813 "Predicted active site catalytic and ligand binding site residues are 100%
-conserved between AaaA and the other members of the M28.005 family (Figure 3A,B), strongly
-suggesting that AaaA has an aminopeptidase activity."]
+[source: PMID:22927813 "Predicted active site catalytic and ligand binding site residues are 100% conserved between AaaA and the other members of the M28.005 family (Figure 3A,B), strongly suggesting that AaaA has an aminopeptidase activity."]
 
-[PMID:22927813 "AaaA is a member of the M28 family of aminopeptidases and site directed
-mutagenesis confirms that predicted active site residues of AaaA contribute to arginine
-aminopeptidase activity."]
+[source: PMID:22927813 "AaaA is a member of the M28 family of aminopeptidases and site directed mutagenesis confirms that predicted active site residues of AaaA contribute to arginine aminopeptidase activity."]
 
 The residues mutated are H100, D102, E147, E149, D176, D277, plus a surface-loop control (G89).
 UniProt's own `FT BINDING` features sit at 100, 115, 147, 148, 176 and 277 — four of the six
@@ -82,9 +76,7 @@ IEA `GO:0008235` row could also be refined to `GO:0070006` "because M28 is an am
 rather than a general exopeptidase one", quoting the paper's phrase "the M28 family of
 aminopeptidases". The same paper says, in its introduction:
 
-[PMID:22927813 "The M28 family encompasses both amino and carboxy specific peptidases which
-tetrahedrally coordinate two zinc ligands using residues including histidine, aspartic acid and
-glutamic acid to create their catalytic pocket"]
+[source: PMID:22927813 "The M28 family encompasses both amino and carboxy specific peptidases which tetrahedrally coordinate two zinc ligands using residues including histidine, aspartic acid and glutamic acid to create their catalytic pocket"]
 
 Both sentences are in the text. The one I quoted appears where the paper introduces AaaA's own
 holotypes — SGAP and the *Vibrio* leucine aminopeptidase, which are aminopeptidases — and I read a
@@ -108,12 +100,10 @@ exists in GO for other residues and is absent for arginine. That is an ontology 
 ## Localisation
 
 Shown directly, in two ways. Mutant proteins were fractionated
-([PMID:22927813 "Two of these were localised to the outer membrane (E147 and E149, Figure 2)."]),
+([source: PMID:22927813 "Two of these were localised to the outer membrane (E147 and E149, Figure 2)."]),
 and the paper's conclusion states the surface disposition:
 
-[PMID:22927813 "Clearly AaaA is located on the surface of P. aeruginosa, probably by virtue of its
-AT domain, and has arginine-specific aminopeptidase activity that can be used to release arginine
-to provide a growth fitness advantage."]
+[source: PMID:22927813 "Clearly AaaA is located on the surface of P. aeruginosa, probably by virtue of its AT domain, and has arginine-specific aminopeptidase activity that can be used to release arginine to provide a growth fitness advantage."]
 
 `GO:0019867` outer membrane (IEA from `IPR006315`) is therefore independently supported by data,
 not only by the signature.
@@ -122,9 +112,7 @@ not only by the signature.
 
 The decisive growth experiment:
 
-[PMID:22927813 "Interestingly, and in support of our hypothesis, when the peptide Arg-Gly-Asp was
-included in MMP as the sole source of carbon and nitrogen, the ΔaaaA mutant could not grow
-although the wild type P. aeruginosa PAO1 grew well"]
+[source: PMID:22927813 "Interestingly, and in support of our hypothesis, when the peptide Arg-Gly-Asp was included in MMP as the sole source of carbon and nitrogen, the ΔaaaA mutant could not grow although the wild type P. aeruginosa PAO1 grew well"]
 
 A defined tripeptide, a defined deletion, growth abolished and restored by the wild type. This is
 the cleanest statement of what the enzyme is for.
@@ -151,9 +139,7 @@ no motility assay of any kind. Counting every motility-family word in the cached
 The counts of two are the cached body's own duplication, not two independent mentions: every one
 of them lies in a **single** sentence, and that sentence is about a different protein —
 
-[PMID:22927813 "One of these, the esterase EstA, functions to alter the levels of extracellular
-rhamnolipids, modulates twitching, swimming and swarming motility and influences the formation and
-architecture of biofilms [35], [36]."]
+[source: PMID:22927813 "One of these, the esterase EstA, functions to alter the levels of extracellular rhamnolipids, modulates twitching, swimming and swarming motility and influences the formation and architecture of biofilms [35], [36]."]
 
 EstA is another *P. aeruginosa* autotransporter, introduced in this paper's own background as a
 contrast to AaaA, and even that claim is attributed to references [35] and [36] rather than
@@ -178,8 +164,7 @@ Two further things follow:
 - A **repoint to EstA on this reference would also be wrong.** The EstA motility claim is cited to
   [35],[36]; this paper is not its source. So the correction is a row deletion, not a transfer.
 - Biofilm is the same shape and is *not* annotated, correctly: biofilm appears only as Discussion
-  speculation ([PMID:22927813 "We are currently investigating the biofilm formation of the ΔaaaA
-  mutant in vitro"]), with no assay. Whatever produced the motility row did not produce a biofilm
+  speculation ([source: PMID:22927813 "We are currently investigating the biofilm formation of the ΔaaaA mutant in vitro"]), with no assay. Whatever produced the motility row did not produce a biofilm
   row, which argues for a single mis-keyed annotation rather than a systematic reading of the
   background section.
 
@@ -204,5 +189,5 @@ definition anticipates.
   anaerobic-arginine route.
 - Whether the released arginine is consumed by the bacterium, by host iNOS, or both. The paper
   raises the competition but does not resolve it
-  ([PMID:22927813 "If only some of the released arginine is utilized by"] — the sentence continues
+  ([source: PMID:22927813 "If only some of the released arginine is utilized by"] — the sentence continues
   into an unresolved model).

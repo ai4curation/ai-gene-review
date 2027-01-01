@@ -11,8 +11,7 @@
   leading to homologous desensitization (GO:0002029) and GPCR internalization (GO:0002031).
 - Generic kinase rows (GO:0004672, GO:0004674) MODIFY to GO:0004703. Rhodopsin kinase activity
   (IDA, PMID:9607785) MODIFY to GO:0004703: rhodopsin is the surrogate assay substrate
-  [PMID:9607785 "GRKs4A and B are both functional protein kinases, as demonstrated in a rhodopsin
-  phosphorylation assay."]; source_defects WRONG_TERM (SUSPECTED) recorded.
+  [source: PMID:9607785 "GRKs4A and B are both functional protein kinases, as demonstrated in a rhodopsin phosphorylation assay."]; source_defects WRONG_TERM (SUSPECTED) recorded.
 - GO:0009966 IBA -> MODIFY to GO:0002029 (is_a ancestor checked with OAK).
 - GO:0031623 ISO -> MODIFY to GO:0002031 (is_a child checked with OAK).
 - GO:0007165 signal transduction: GRK4 terminates signalling, it is not a transducer; MARK_AS_OVER_ANNOTATED.

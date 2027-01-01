@@ -35,17 +35,11 @@ same gene and is reviewed separately. No ProtNLM2 file or prediction-evidence fo
 ### What is experimentally established in C. elegans
 
 - Interaction with CUL-4/DDB-1 and repression of SKN-1 protein level, nuclear accumulation and
-  activity [PMID:19273594 "SKN-1 protein levels, nuclear accumulation, and activity are repressed by
-  the WD40 repeat protein WDR-23, which interacts with the CUL-4/DDB-1 ubiquitin ligase to
-  presumably target the transcription factor for proteasomal degradation"]. Note "presumably":
+  activity [source: PMID:19273594 "SKN-1 protein levels, nuclear accumulation, and activity are repressed by the WD40 repeat protein WDR-23, which interacts with the CUL-4/DDB-1 ubiquitin ligase to presumably target the transcription factor for proteasomal degradation"]. Note "presumably":
   direct ubiquitination of SKN-1 by CRL4-WDR-23 is not shown in the abstract.
-- DDB-1 docking motifs are required in vivo [PMID:23555279 "expression of WDR-23(DxR) driven by
-  the endogenous wdr-23 promoter fragment failed to restore wild type aldicarb responsiveness to
-  wdr-23 mutants"].
+- DDB-1 docking motifs are required in vivo [source: PMID:23555279 "expression of WDR-23(DxR) driven by the endogenous wdr-23 promoter fragment failed to restore wild type aldicarb responsiveness to wdr-23 mutants"].
 - Isoform localization: WDR-23A cytoplasmic/outer mitochondrial membrane, WDR-23B nuclear
-  [PMID:23555279 "WDR-23b-GFP was entirely nuclear, whereas WDR-23a-GFP adopted a ring-like
-  pattern of fluorescence in the intestinal cytoplasm"; PMID:31409866 "WDR-23A in the cytoplasm
-  and WDR-23B in the nucleus"]. Both isoforms rescue wdr-23 mutant neuromuscular phenotypes
+  [source: PMID:23555279 "WDR-23b-GFP was entirely nuclear, whereas WDR-23a-GFP adopted a ring-like pattern of fluorescence in the intestinal cytoplasm"] [source: PMID:31409866 "WDR-23A in the cytoplasm and WDR-23B in the nucleus"]. Both isoforms rescue wdr-23 mutant neuromuscular phenotypes
   (Staab), but only WDR-23B suppresses stress resistance / gst-4 induction (Spatola).
 - GEN-1 (Holliday junction resolvase) is a second substrate: Y2H, co-IP in HEK293T and in vitro
   ubiquitin modification with immunoprecipitated WDR-23 isoforms [PMID:31409866].
@@ -78,7 +72,7 @@ same gene and is reviewed separately. No ProtNLM2 file or prediction-evidence fo
 - UniProt FUNCTION says WDR-23 "Inhibits the skn-1-mediated up-regulation of tatn-1"
   (PubMed:31043480). Checked: wdr-23 RNAi raises TATN-1::GFP about 5-fold and TATN-1 enzyme
   activity more than 2-fold, and the induction needs SKN-1
-  [PMID:31043480 "We found that treatment of these worms with wdr-23 RNAi led to a nearly 5-fold increase in the expression of TATN-1::GFP compared with the level seen in worms treated with control RNAi"].
+  [source: PMID:31043480 "We found that treatment of these worms with wdr-23 RNAi led to a nearly 5-fold increase in the expression of TATN-1::GFP compared with the level seen in worms treated with control RNAi"].
 - tatn-1 (tyrosine aminotransferase, which also deaminates oxidised m-tyrosine) is one more
   SKN-1 target gene repressed through WDR-23. It is covered by the existing SKN-1-repression
   rows (e.g. GO:0000122); no new annotation.

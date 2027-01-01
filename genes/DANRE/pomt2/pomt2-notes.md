@@ -11,13 +11,11 @@ review blocks had been rewritten in an earlier interrupted pass; this pass verif
 confirmed zero validation errors, and completed the notes/history records).
 
 - Core activity GO:0004169 (IBA, IEA/EC, IGI): ACCEPT. The zebrafish enzyme was reconstituted
-  directly [PMID:20466645 "only when both zPOMT1 and zPOMT2 were expressed in human embryonic
-  kidney 293T cells were high levels of protein O-mannosyltransferase activity detected"], and
+  directly [source: PMID:20466645 "only when both zPOMT1 and zPOMT2 were expressed in human embryonic kidney 293T cells were high levels of protein O-mannosyltransferase activity detected"], and
   UniProt derives EC 2.4.1.109 from that paper. The zebrafish gene appearing in its own IBA
   WITH/FROM is expected (its IGI seeded the PAINT node), not circular.
 - Core process GO:0035269 (IBA, IGI): ACCEPT; participation is direct (Pomt2 catalyses the
-  initiating mannose transfer) [PMID:20466645 "the IIH6 reactivity was lost in both zPOMT1 and
-  zPOMT2 morphants"; PMID:36499139 "pomt2 mutation resulted in a loss of matriglycan"].
+  initiating mannose transfer) [source: PMID:20466645 "the IIH6 reactivity was lost in both zPOMT1 and zPOMT2 morphants"] [source: PMID:36499139 "pomt2 mutation resulted in a loss of matriglycan"].
 - Generic parents GO:0000030 mannosyltransferase activity, GO:0006493 protein O-linked
   glycosylation and GO:0016020 membrane (InterPro/ARBA IEA): MODIFY to the specific child
   terms already carried (GO:0004169, GO:0035269, GO:0005789).
@@ -25,8 +23,7 @@ confirmed zero validation errors, and completed the notes/history records).
   SUBCELLULAR LOCATION line and the 11-TM topology, not by the FUNCTION line.
 - GO:0045494 photoreceptor cell maintenance (IMP, PMID:36499139, full text cached):
   KEEP_AS_NON_CORE. The protective effect is executed downstream by matriglycan-dependent EYS
-  anchoring [PMID:36499139 "Loss of EYS in the connecting cilium region in pomt2 mutant zebrafish
-  may ultimately cause photoreceptor degeneration."]; Pomt2 itself does no work in photoreceptor
+  anchoring [source: PMID:36499139 "Loss of EYS in the connecting cilium region in pomt2 mutant zebrafish may ultimately cause photoreceptor degeneration."]; Pomt2 itself does no work in photoreceptor
   maintenance. GOA already uses acts_upstream_of_or_within.
 - PMID:20466645 is abstract-only in the cache; all quotes are from the abstract.
 - Validation: zero errors; one residual warning (no deep-research citation), left as is because

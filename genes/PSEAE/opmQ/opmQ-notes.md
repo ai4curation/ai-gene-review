@@ -2,7 +2,7 @@
 
 Literature as in genes/PSEAE/pvdR/pvdR-notes.md (same four PvdRT-OpmQ papers;
 PMID:19906986 full text read, the others abstract only). OpmQ is the OMF lipoprotein
-[PMID:19906986 "Therefore, the entire PvdRT-OpmQ system (i.e., the IM ABC transporter PvdT, the periplasmic fusion protein PvdR, and the OM porin OpmQ) appears to be involved in the transport of PVD from the periplasm to the extracellular milieu."].
+[source: PMID:19906986 "Therefore, the entire PvdRT-OpmQ system (i.e., the IM ABC transporter PvdT, the periplasmic fusion protein PvdR, and the OM porin OpmQ) appears to be involved in the transport of PVD from the periplasm to the extracellular milieu."].
 
 ## PseudoCAP IBA-seed assessment
 

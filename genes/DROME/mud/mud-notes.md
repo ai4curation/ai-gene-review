@@ -7,8 +7,7 @@
   Mud/Pins papers I added (16740476, 16648843, 16648846).
 - Core: Mud is the NuMA/LIN-5 counterpart: a cortical Pins(TPR)-binding, microtubule-binding
   coiled-coil protein that couples cortical polarity cues (Gαi/Pins, Dsh, TCJs/Gliotactin) to
-  dynein-mediated astral microtubule pulling for spindle orientation [PMID:16740476 "Like
-  NuMA, Mud can bind to microtubules and enhance microtubule polymerization."]
+  dynein-mediated astral microtubule pulling for spindle orientation [source: PMID:16740476 "Like NuMA, Mud can bind to microtubules and enhance microtubule polymerization."]
 - DNA binding (IDA, PMID:21855794): full text has no DNA assay; the experiment is
   Pins-TPR binding a fluorescent Mud peptide. Recorded as a FlyBase WRONG_TERM source
   defect; REMOVE.

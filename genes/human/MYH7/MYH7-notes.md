@@ -9,68 +9,42 @@ regions (655-677, 757-771), an IQ motif/lever arm (781-810) that binds the essen
 regulatory light chains, and a coiled-coil rod (839-1935) with four skip residues.
 
 - Expression: main MyHC of ventricles and of slow type 1 skeletal fibres
-  [PMID:14520662 "MYH7 encodes the slow/beta-cardiac myosin heavy chain (MyHC), which is the
-  main MyHC isoform in slow, oxidative, type 1 muscle fibers of skeletal muscle"; "It is also the
-  major MyHC isoform of cardiac ventricles"]; expressed in heart and skeletal muscle
-  [PMID:3021460 "we have found by the same technique that it is also expressed in human skeletal
-  muscle"]. Ventricles are almost exclusively beta-MHC; atria mix alpha and beta
-  [PMID:15621050 "In ventricular tissue, the beta-MHC isoform predominates, whereas in atrial
-  tissue a variable mixture of alpha- and beta-MHC is found"].
+  [source: PMID:14520662 "MYH7 encodes the slow/beta-cardiac myosin heavy chain (MyHC), which is the main MyHC isoform in slow, oxidative, type 1 muscle fibers of skeletal muscle"] [source: PMID:14520662 "It is also the major MyHC isoform of cardiac ventricles"]; expressed in heart and skeletal muscle
+  [source: PMID:3021460 "we have found by the same technique that it is also expressed in human skeletal muscle"]. Ventricles are almost exclusively beta-MHC; atria mix alpha and beta
+  [source: PMID:15621050 "In ventricular tissue, the beta-MHC isoform predominates, whereas in atrial tissue a variable mixture of alpha- and beta-MHC is found"].
 - Complex: hexamer of 2 heavy chains, 2 essential and 2 regulatory light chains (UniProt SUBUNIT).
 
 ## Molecular function: actin-activated ATPase motor
 
 - Recombinant human beta-cardiac S1 has ATPase activity, velocity and intrinsic force
-  [PMID:23798412 "The major change in the R453C human β-cardiac subfragment 1 is a 50% increase in
-  the intrinsic force of the motor compared with wild type"].
-- Patient beta-myosin moves actin in motility assays [PMID:8514894 "Mutant beta-myosin, also shown
-  to be present in skeletal muscle by Western blot analysis, translocated actin filaments slower
-  than normal controls in an in vitro motility assay"].
-- Head = ATPase + actin binding; rod = filament incorporation [PMID:19336582 "Although the head
-  region is responsible for myosin's ATPase and actin binding properties, the rod region functions
-  to incorporate myosin into bipolar thick filaments through charge based interactions between
-  adjacent rods"].
+  [source: PMID:23798412 "The major change in the R453C human β-cardiac subfragment 1 is a 50% increase in the intrinsic force of the motor compared with wild type"].
+- Patient beta-myosin moves actin in motility assays [source: PMID:8514894 "Mutant beta-myosin, also shown to be present in skeletal muscle by Western blot analysis, translocated actin filaments slower than normal controls in an in vitro motility assay"].
+- Head = ATPase + actin binding; rod = filament incorporation [source: PMID:19336582 "Although the head region is responsible for myosin's ATPase and actin binding properties, the rod region functions to incorporate myosin into bipolar thick filaments through charge based interactions between adjacent rods"].
 - Beta-MHC is the slow, economical isoform; ATP use and force kinetics track beta/alpha ratio
-  [PMID:15621050 "Significant linear correlations were found between MHC isoform composition, ATP
-  consumption and rate of force redevelopment"].
+  [source: PMID:15621050 "Significant linear correlations were found between MHC isoform composition, ATP consumption and rate of force redevelopment"].
 - Motor domain structure with omecamtiv mecarbil [PMID:26246073].
 
 ## Thick filament assembly (rod)
 
-- Skip residues guide thick filament assembly [PMID:26150528 "The rod of sarcomeric myosins directs
-  thick filament assembly and is characterized by the insertion of four skip residues that introduce
-  discontinuities in the coiled-coil heptad repeats"].
-- LMM paracrystals reproduce native thick filament spacing [PMID:19336582 "corresponds well to the
-  14.3 nm axial spacing of full-length β-MyHC found in bipolar thick filaments"].
+- Skip residues guide thick filament assembly [source: PMID:26150528 "The rod of sarcomeric myosins directs thick filament assembly and is characterized by the insertion of four skip residues that introduce discontinuities in the coiled-coil heptad repeats"].
+- LMM paracrystals reproduce native thick filament spacing [source: PMID:19336582 "corresponds well to the 14.3 nm axial spacing of full-length β-MyHC found in bipolar thick filaments"].
 
 ## Regulation: interacting-heads motif / super-relaxed state
 
-- Purified human beta-cardiac myosin partly occupies an SRX [PMID:30104387 "Here we show that purified
-  human β-cardiac myosin exists partly in an SRX and may in part correspond to a folded-back
-  conformation of myosin heads observed in muscle fibers around the thick filament backbone"];
-  HCM mutations destabilize, mavacamten promotes it [PMID:30104387 "Mutations that cause
-  hypertrophic cardiomyopathy destabilize this state, while the small molecule mavacamten promotes
-  it"].
-- S2- and MyBP-C-dependent sequestration [PMID:28481356 "we show that both S2 and MyBP-C bind to S1
-  and that phosphorylation of either S1 or MyBP-C weakens these interactions"].
-- HCM mutations at IHM interfaces free heads [PMID:31213605 "lead to a significant increase in the
-  number of heads functionally accessible for interaction with actin"].
-- Cryo-EM IHM structure [PMID:37258552 "To save energy and precisely regulate cardiac contractility,
-  cardiac muscle myosin heads are sequestered in an 'off' state that can be converted to an 'on'
-  state when exertion is increased"].
+- Purified human beta-cardiac myosin partly occupies an SRX [source: PMID:30104387 "Here we show that purified human β-cardiac myosin exists partly in an SRX and may in part correspond to a folded-back conformation of myosin heads observed in muscle fibers around the thick filament backbone"];
+  HCM mutations destabilize, mavacamten promotes it [source: PMID:30104387 "Mutations that cause hypertrophic cardiomyopathy destabilize this state, while the small molecule mavacamten promotes it"].
+- S2- and MyBP-C-dependent sequestration [source: PMID:28481356 "we show that both S2 and MyBP-C bind to S1 and that phosphorylation of either S1 or MyBP-C weakens these interactions"].
+- HCM mutations at IHM interfaces free heads [source: PMID:31213605 "lead to a significant increase in the number of heads functionally accessible for interaction with actin"].
+- Cryo-EM IHM structure [source: PMID:37258552 "To save energy and precisely regulate cardiac contractility, cardiac muscle myosin heads are sequestered in an 'off' state that can be converted to an 'on' state when exertion is increased"].
 - No GO term exists for this regulated state; raised as a suggested question rather than forced
   onto an ill-fitting term.
 
 ## Disease (context only, not GO annotations)
 
 - HCM: ~30% of genotyped cases [PMID:15856146]; head mutations.
-- DCM [PMID:11106718 "Cardiac beta-myosin heavy-chain missense mutations (Ser532Pro and Phe764Leu)
-  ... caused early-onset ventricular dilatation"].
-- LVNC [PMID:18506004 "MYH7 mutations segregated with the disease in 4 autosomal dominant LVNC
-  kindreds"].
-- Laing distal myopathy, distal rod [PMID:15322983 "All five mutations are predicted, by in silico
-  analysis, to locally disrupt the ability of the myosin tail to form the coiled coil, which is its
-  normal structure"].
+- DCM [source: PMID:11106718 "Cardiac beta-myosin heavy-chain missense mutations (Ser532Pro and Phe764Leu) ... caused early-onset ventricular dilatation"].
+- LVNC [source: PMID:18506004 "MYH7 mutations segregated with the disease in 4 autosomal dominant LVNC kindreds"].
+- Laing distal myopathy, distal rod [source: PMID:15322983 "All five mutations are predicted, by in silico analysis, to locally disrupt the ability of the myosin tail to form the coiled coil, which is its normal structure"].
 - Myosin storage myopathy, LMM [PMID:14520662; PMID:16684601; PMID:17336526; recessive form
   PMID:25666907; PMID:19336582].
 

@@ -30,20 +30,12 @@ cached full texts of the two GOA source papers plus a PubMed search
 
 ### Experimental findings in human (what is established in THIS species)
 
-1. Pyruvate transport across the plasma membrane, proton coupled [PMID:28666119
-   "HEK293T cells co-transfected with pyronic and either empty vector control or
-   SLC16A11REF-V5 (Figure S3B) were exposed to pyruvate, resulting in an increase of the
-   fluorescence signal indicative of pyruvate uptake (Figure 3D)."]; H+ co-flux by BCECF
-   ["Following addition and withdrawal of pyruvate, we observed a ~40% increase in the
-   rates of acidification and alkalization, with both phases reciprocal to influx and
-   efflux of pyruvate."]. Bidirectional (influx and efflux). Only observed at neutral pH
-   in this heterologous system. Full substrate range not determined ["we have not
-   catalogued the full range of substrates transported by SLC16A11"].
+1. Pyruvate transport across the plasma membrane, proton coupled [source: PMID:28666119 "HEK293T cells co-transfected with pyronic and either empty vector control or SLC16A11REF-V5 (Figure S3B) were exposed to pyruvate, resulting in an increase of the fluorescence signal indicative of pyruvate uptake (Figure 3D)."]; H+ co-flux by BCECF
+   [source: PMID:28666119 "Following addition and withdrawal of pyruvate, we observed a ~40% increase in the rates of acidification and alkalization, with both phases reciprocal to influx and efflux of pyruvate."]. Bidirectional (influx and efflux). Only observed at neutral pH
+   in this heterologous system. Full substrate range not determined [source: PMID:28666119 "we have not catalogued the full range of substrates transported by SLC16A11"].
 2. Localization: mostly intracellular (ER) membranes when overexpressed, with ~5% at PM
-   [PMID:28666119 "the majority of SLC16A11REF-V5 is associated with intracellular
-   membranes, with a portion (~5%) localized to the plasma membrane (Figure 3C)"];
-   ER colocalization with calnexin in HeLa [PMID:24390345 "SLC16A11-V5 co-localizes
-   with the endoplasmic reticulum membrane protein Calnexin"]. Both are tagged
+   [source: PMID:28666119 "the majority of SLC16A11REF-V5 is associated with intracellular membranes, with a portion (~5%) localized to the plasma membrane (Figure 3C)"];
+   ER colocalization with calnexin in HeLa [source: PMID:24390345 "SLC16A11-V5 co-localizes with the endoplasmic reticulum membrane protein Calnexin"]. Both are tagged
    overexpression.
 3. Basigin (BSG, P35613) interaction by co-IP; BSG knockout reduces PM localization by
    ~80% [PMID:28666119]. T2D-risk coding haplotype weakens the BSG interaction and lowers

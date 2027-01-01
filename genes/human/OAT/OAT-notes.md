@@ -14,7 +14,7 @@ delta-1-pyrroline-5-carboxylate, P5C) and L-glutamate.
 - Reaction (UniProt CATALYTIC ACTIVITY, Rhea:RHEA:25160): "L-ornithine + 2-oxoglutarate =
   L-glutamate 5-semialdehyde + L-glutamate; EC=2.6.1.13"
   [file:human/OAT/OAT-uniprot.txt].
-- FUNCTION: [file:human/OAT/OAT-uniprot.txt "Catalyzes the reversible interconversion of L-ornithine and"]
+- FUNCTION: [source: file:human/OAT/OAT-uniprot.txt "Catalyzes the reversible interconversion of L-ornithine and"]
   (continues "2-oxoglutarate to L-glutamate semialdehyde and L-glutamate.").
 - Cofactor: pyridoxal 5'-phosphate, covalently bound as N6-(pyridoxal phosphate)lysine at
   Lys-292 (active-site Schiff base) [file:human/OAT/OAT-uniprot.txt MOD_RES 292;
@@ -22,12 +22,12 @@ delta-1-pyrroline-5-carboxylate, P5C) and L-glutamate.
 - Pathway: "Amino-acid biosynthesis; L-proline biosynthesis; L-glutamate 5-semialdehyde
   from L-ornithine: step 1/1" (UniPathway UPA00098 / UER00358)
   [file:human/OAT/OAT-uniprot.txt].
-- Quaternary structure: homohexamer [file:human/OAT/OAT-uniprot.txt "Homohexamer."];
+- Quaternary structure: homohexamer [source: file:human/OAT/OAT-uniprot.txt "Homohexamer."];
   confirmed in PMID:23076989 ("the homoexameric enzyme ornithine-delta-aminotransferase").
-- Location: mitochondrion matrix [file:human/OAT/OAT-uniprot.txt "Mitochondrion matrix"];
+- Location: mitochondrion matrix [source: file:human/OAT/OAT-uniprot.txt "Mitochondrion matrix"];
   IDA to mitochondrial matrix in PMID:23076989 (GOA line).
 - Family: class-III PLP-dependent aminotransferase
-  [file:human/OAT/OAT-uniprot.txt "Belongs to the class-III pyridoxal-phosphate-dependent"].
+  [source: file:human/OAT/OAT-uniprot.txt "Belongs to the class-III pyridoxal-phosphate-dependent"].
 
 ## Metabolic role / directionality
 

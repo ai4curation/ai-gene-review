@@ -14,54 +14,34 @@ in `genes/human/SLC10A1/`.
 
 - UniProt P26435 (NTCP_RAT), 362 aa; RGD:3681; paralogue Slc10a2/Asbt = RGD:3682
 - Family: bile acid:sodium symporter (BASS, TC 2.A.28); InterPro IPR002657
-  [`Slc10a1-uniprot.txt` "Belongs to the bile acid:sodium symporter (BASS) (TC 2.A.28)
-  family."]
+  [source: file:rat/Slc10a1/Slc10a1-uniprot.txt "Belongs to the bile acid:sodium symporter (BASS) (TC 2.A.28) family."]
 - Glycosylated, multi-pass membrane protein; seven predicted TM domains in the original
-  cloning paper [PMID:1961729 "coding for a protein of 362 amino acids (calculated
-  molecular mass 39 kDa) with five possible N-linked glycosylation sites and seven putative
-  transmembrane domains"]
+  cloning paper [source: PMID:1961729 "coding for a protein of 362 amino acids (calculated molecular mass 39 kDa) with five possible N-linked glycosylation sites and seven putative transmembrane domains"]
 
 ## Core transport function
 
 - Rat Ntcp was the founding member of the family, cloned by functional expression in
-  Xenopus oocytes [PMID:1961729 "A cDNA encoding the rat liver bile acid uptake system has
-  been isolated by expression cloning in Xenopus laevis oocytes."]
-- It is the hepatocyte Na+/bile acid cotransport system [PMID:1961729 "This uptake process
-  is mediated by a Na+/bile acid cotransport system."] and strictly Na+-dependent
-  [PMID:1961729 "The cloned transporter is strictly sodium-dependent and can be inhibited
-  by various non-bile-acid organic compounds."]
+  Xenopus oocytes [source: PMID:1961729 "A cDNA encoding the rat liver bile acid uptake system has been isolated by expression cloning in Xenopus laevis oocytes."]
+- It is the hepatocyte Na+/bile acid cotransport system [source: PMID:1961729 "This uptake process is mediated by a Na+/bile acid cotransport system."] and strictly Na+-dependent
+  [source: PMID:1961729 "The cloned transporter is strictly sodium-dependent and can be inhibited by various non-bile-acid organic compounds."]
 - Km for taurocholate ~25 uM in the cloning paper (UniProt kinetic annotation), ~34 uM in
-  stably transfected CHO cells [PMID:9486191 "These cells exhibited saturable Na(+)-dependent
-  uptake of [3H]taurocholate [Michaelis constant (K(m)) of approximately 34 microM] that was
-  strongly inhibited by all major bile salts, estrone 3-sulfate, bumetanide, and cyclosporin A."]
+  stably transfected CHO cells [source: PMID:9486191 "These cells exhibited saturable Na(+)-dependent uptake of [3H]taurocholate [Michaelis constant (K(m)) of approximately 34 microM] that was strongly inhibited by all major bile salts, estrone 3-sulfate, bumetanide, and cyclosporin A."]
 - Stoichiometry is 2 Na+ per bile salt in the curated UniProt reaction set (RHEA:71875 and
   relatives), all with `ECO:0000269|PubMed:9486191` or `ECO:0000250|UniProtKB:O97736`.
-- It is the principal hepatic bile acid *importer* [PMID:12105223 "including the principal
-  hepatic bile acid importer, the Na(+)/taurocholate co-transporting polypeptide (Ntcp,
-  Slc10a1)."; PMID:28827769 "The transport of bile acids across the basolateral membrane of
-  the hepatocytes is mainly mediated by the NTCP."]
+- It is the principal hepatic bile acid *importer* [source: PMID:12105223 "including the principal hepatic bile acid importer, the Na(+)/taurocholate co-transporting polypeptide (Ntcp, Slc10a1)."] [source: PMID:28827769 "The transport of bile acids across the basolateral membrane of the hepatocytes is mainly mediated by the NTCP."]
 - Tissue distribution: liver-dominant, with cross-hybridising transcripts in kidney and
-  intestine [PMID:1961729 "Northern blot analysis with the cloned probe revealed
-  crossreactivity with mRNA species from rat kidney and intestine as well as from liver
-  tissues of mouse, guinea pig, rabbit, and man."]
+  intestine [source: PMID:1961729 "Northern blot analysis with the cloned probe revealed crossreactivity with mRNA species from rat kidney and intestine as well as from liver tissues of mouse, guinea pig, rabbit, and man."]
 
 ## Substrate range (rat-specific)
 
 The rat transporter carries all physiological bile salts plus one sulfated steroid, but the
 two xenobiotics tested were **inhibitors, not substrates**:
 
-- [PMID:9486191 "These results show that the cloned Ntcp can mediate Na(+)-dependent uptake
-  of all physiological bile salts as well as of the steroid conjugate estrone 3-sulfate."]
-- [PMID:9486191 "However, there was no detectable Na(+)-dependent uptake of [3H]bumetanide
-  or [3H]cyclosporin A."]
-- [PMID:9486191 "Hence, Ntcp is a multispecific transporter with preference for bile salts
-  and other anionic steroidal compounds."]
+- [source: PMID:9486191 "These results show that the cloned Ntcp can mediate Na(+)-dependent uptake of all physiological bile salts as well as of the steroid conjugate estrone 3-sulfate."]
+- [source: PMID:9486191 "However, there was no detectable Na(+)-dependent uptake of [3H]bumetanide or [3H]cyclosporin A."]
+- [source: PMID:9486191 "Hence, Ntcp is a multispecific transporter with preference for bile salts and other anionic steroidal compounds."]
 - Transcellular transport in the Ntcp/Bsep double transfectant covers the conjugated and
-  unconjugated cholates and chenodeoxycholates but not lithocholate [PMID:15297262
-  "Transcellular transport of cholate, glycocholate, taurochenodeoxycholate,
-  chenodeoxycholate, glycochenodeoxycholate, tauroursodeoxycholate, ursodeoxycholate, and
-  glycoursodeoxycholate, but not that of lithocholate was also observed across the double
-  transfectant."]
+  unconjugated cholates and chenodeoxycholates but not lithocholate [source: PMID:15297262 "Transcellular transport of cholate, glycocholate, taurochenodeoxycholate, chenodeoxycholate, glycochenodeoxycholate, tauroursodeoxycholate, ursodeoxycholate, and glycoursodeoxycholate, but not that of lithocholate was also observed across the double transfectant."]
 
 **This is the one place where the rat evidence does not extend the human picture.** In
 `genes/human/SLC10A1/`, `GO:0071466 cellular response to xenobiotic stimulus` was MODIFIED
@@ -74,15 +54,9 @@ rat row is removed outright rather than redirected.
 ## Polarity / localization
 
 - Basolateral (sinusoidal) domain, shown directly by immunohistochemistry in polarized MDCK
-  monolayers [PMID:15297262 "Immunohistochemical staining demonstrated that Ntcp was
-  expressed at the basolateral domains, whereas Bsep was expressed at the apical domains."]
-- Vectorial basal-to-apical bile salt flux requires Ntcp on the basal side [PMID:15297262
-  "Basal-to-apical transport of taurocholate across the monolayer expressing only Ntcp and
-  that coexpressing Ntcp/Bsep was observed, whereas the flux across the monolayer of control
-  and Bsep-expressing cells was symmetrical."]
-- The physiological context is stated in the same paper [PMID:15297262 "Bile salts are
-  predominantly taken up by hepatocytes via the basolateral Na(+)-taurocholate
-  cotransporting polypeptide (NTCP/SLC10A1)"]
+  monolayers [source: PMID:15297262 "Immunohistochemical staining demonstrated that Ntcp was expressed at the basolateral domains, whereas Bsep was expressed at the apical domains."]
+- Vectorial basal-to-apical bile salt flux requires Ntcp on the basal side [source: PMID:15297262 "Basal-to-apical transport of taurocholate across the monolayer expressing only Ntcp and that coexpressing Ntcp/Bsep was observed, whereas the flux across the monolayer of control and Bsep-expressing cells was symmetrical."]
+- The physiological context is stated in the same paper [source: PMID:15297262 "Bile salts are predominantly taken up by hepatocytes via the basolateral Na(+)-taurocholate cotransporting polypeptide (NTCP/SLC10A1)"]
 - UniProt location: `Cell membrane {ECO:0000250|UniProtKB:Q14973}; Multi-pass membrane
   protein` — i.e. the rat subcellular-location statement is itself an ISS from human, while
   the basolateral specificity rests on the rat/MDCK IDA above.
@@ -94,35 +68,16 @@ mRNA/protein level goes down (occasionally up) in response to inflammation, synt
 estrogen, ethanol, bile-acid load or diet. The mechanisms identified are all upstream
 transcriptional ones, acting *on* the Ntcp promoter:
 
-- Inflammation / IL-1beta via JNK-dependent RXR phosphorylation [PMID:12105223 "IL-1 beta
-  treatment of cultured primary rat hepatocytes markedly reduced Ntcp RNA levels and Ntcp
-  promoter activity in transiently transfected HepG2 cells."; PMID:12105223 "Bile flow is
-  rapidly and markedly reduced in hepatic inflammation, correlating with suppression of
-  critical hepatic bile acid transporter gene expression"]
+- Inflammation / IL-1beta via JNK-dependent RXR phosphorylation [source: PMID:12105223 "IL-1 beta treatment of cultured primary rat hepatocytes markedly reduced Ntcp RNA levels and Ntcp promoter activity in transiently transfected HepG2 cells."] [source: PMID:12105223 "Bile flow is rapidly and markedly reduced in hepatic inflammation, correlating with suppression of critical hepatic bile acid transporter gene expression"]
 - 17alpha-ethinylestradiol (EE) cholestasis: Ntcp is suppressed, and notably its suppression
   is *not* reversed by AMPK inhibition or FXR overexpression, unlike Bsep/Mrp2/Oatp2
-  [PMID:27090119 "Furthermore, the mRNA and protein levels of bile acid transporters, Bsep,
-  Mrp2, Ntcp and Oatp2 were significantly suppressed by EE in a dose-dependent manner";
-  PMID:27090119 "However, the expression of Oatp2 and Ntcp were not significantly
-  up-regulated by pretreatment with CC or over expression of FXR, which indicates other
-  mechanisms might be involved in EE-mediated Oatp2 and Ntcp expression."]
+  [source: PMID:27090119 "Furthermore, the mRNA and protein levels of bile acid transporters, Bsep, Mrp2, Ntcp and Oatp2 were significantly suppressed by EE in a dose-dependent manner"] [source: PMID:27090119 "However, the expression of Oatp2 and Ntcp were not significantly up-regulated by pretreatment with CC or over expression of FXR, which indicates other mechanisms might be involved in EE-mediated Oatp2 and Ntcp expression."]
 - Bile-acid overload (geniposide hepatotoxicity): Ntcp mRNA falls at the toxic dose, read by
-  the authors as feedback restriction of uptake [PMID:28827769 "Geniposide at 300 mg/kg also
-  suppressed hepatic NTCP mRNA expression which could be a negative feedback mechanism to
-  reduce bile acid entry in response to elevated hepatocyte bile acid concentrations";
-  PMID:28827769 "The expression of NTCP mRNA was down-regulated by high dose of Geniposide,
-  but up-regulated by low dose of Geniposide"]
+  the authors as feedback restriction of uptake [source: PMID:28827769 "Geniposide at 300 mg/kg also suppressed hepatic NTCP mRNA expression which could be a negative feedback mechanism to reduce bile acid entry in response to elevated hepatocyte bile acid concentrations"] [source: PMID:28827769 "The expression of NTCP mRNA was down-regulated by high dose of Geniposide, but up-regulated by low dose of Geniposide"]
 - High-fat diet: a nuclear-receptor/transporter expression survey whose stated design is
-  transcriptional [PMID:25612518 "We hypothesised that high fat feeding would alter the gene
-  expression of major hepatic transporters through a dysregulation of the expression of the
-  nuclear receptors."; PMID:25612518 "This suggests that a HFD may induce changes in the
-  hepatobiliary transport and metabolism of endogenous and exogenous compounds."]
+  transcriptional [source: PMID:25612518 "We hypothesised that high fat feeding would alter the gene expression of major hepatic transporters through a dysregulation of the expression of the nuclear receptors."] [source: PMID:25612518 "This suggests that a HFD may induce changes in the hepatobiliary transport and metabolism of endogenous and exogenous compounds."]
 - Alcohol injury / dihydroartemisinin: the paper's own conclusion is about FXR-dependent
-  steatosis, with Ntcp appearing only inside an FXR-target expression panel [PMID:27939985
-  "In summary, DHA significantly improved alcoholic liver injury by inhibiting hepatic
-  steatosis, which was dependent on its activation of FXR in hepatocytes."; PMID:27939985
-  "Results demonstrated that DHA rescued FXR expression and activity in alcoholic rat
-  livers."]
+  steatosis, with Ntcp appearing only inside an FXR-target expression panel [source: PMID:27939985 "In summary, DHA significantly improved alcoholic liver injury by inhibiting hepatic steatosis, which was dependent on its activation of FXR in hepatocytes."] [source: PMID:27939985 "Results demonstrated that DHA rescued FXR expression and activity in alcoholic rat livers."]
 
 ## Curation decisions and their reasoning
 
@@ -144,8 +99,7 @@ transcriptional ones, acting *on* the Ntcp promoter:
    SKILL.md this is exactly the case where one must not cry mis-attribution: taurocholate
    uptake assays in polarized MDCK II cells require a basolateral uptake carrier, so Ntcp
    co-expression and its basolateral immunostaining are very likely documented in the full
-   text the curator read [PMID:17082223 "Removal of glycans decreased taurocholate transport
-   activity as determined in polarized MDCK II cells."]. The claim is independently
+   text the curator read [source: PMID:17082223 "Removal of glycans decreased taurocholate transport activity as determined in polarized MDCK II cells."]. The claim is independently
    established for rat Ntcp anyway by PMID:15297262.
 
 4. **The four IEP "response to X" rows -> REMOVE** (`GO:0031667` response to nutrient levels,
@@ -167,8 +121,7 @@ transcriptional ones, acting *on* the Ntcp promoter:
 
 5. **`GO:0015721` IEP from PMID:28827769 -> ACCEPT**, not removed. Unlike the four above,
    this IEP row's term is one the gene product genuinely executes, and the same paper states
-   it [PMID:28827769 "The transport of bile acids across the basolateral membrane of the
-   hepatocytes is mainly mediated by the NTCP."]. The evidence code is weak for the claim,
+   it [source: PMID:28827769 "The transport of bile acids across the basolateral membrane of the hepatocytes is mainly mediated by the NTCP."]. The evidence code is weak for the claim,
    but the claim is right and is independently supported by IDA (PMID:1961729) and IBA. The
    distinction between this row and row 4 is precisely the participation test: here Ntcp is
    the entity that performs the transport step.

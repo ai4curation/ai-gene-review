@@ -4,8 +4,8 @@
 - UniProt P50521 (HXK2_SCHPO), 455 aa; PANTHER PTHR19443:SF30 "GLUCOKINASE-1-RELATED" [UniProt:P50521]. Naming trap: that PANTHER subfamily name does not mean hxk2 is a glucose-specific glucokinase; it phosphorylates fructose and mannose too.
 
 ## Function
-- Kinetically conventional hexokinase [PMID:8549830 "hexokinase 2, a kinetically conventional hexokinase"]; Km glucose 0.16 mM [PMID:9790975 "A mutation in the similar position of S. pombe hexokinase 2 (Asn196/Ser) increased the Km for glucose from 0.16 mM to 0.56 mM."].
-- Main glucose kinase: [PMID:8549830 "Disruption of hxk1+ had no effect on growth but disruption of hxk2+ doubled the generation time in glucose."]; the double disruptant does not grow on glucose or fructose [PMID:8549830].
+- Kinetically conventional hexokinase [source: PMID:8549830 "hexokinase 2, a kinetically conventional hexokinase"]; Km glucose 0.16 mM [source: PMID:9790975 "A mutation in the similar position of S. pombe hexokinase 2 (Asn196/Ser) increased the Km for glucose from 0.16 mM to 0.56 mM."].
+- Main glucose kinase: [source: PMID:8549830 "Disruption of hxk1+ had no effect on growth but disruption of hxk2+ doubled the generation time in glucose."]; the double disruptant does not grow on glucose or fructose [PMID:8549830].
 - Phosphorylates D-glucose, D-fructose and D-mannose [UniProt:P50521].
 
 ## Location

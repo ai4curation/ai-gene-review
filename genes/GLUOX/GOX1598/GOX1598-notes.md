@@ -162,7 +162,7 @@ no hard-coded residue numbers.
   independently of any identity figure. Tas is *also* the most similar of the five
   references aligned here, at **50.4% identity** — but that ranks those five
   proteins only. It is a solved-structure NADP(H)-dependent aldo-keto reductase
-  [PMID:14517983 "Crystal structure of the Escherichia coli Tas protein, an NADP(H)-dependent aldo-keto reductase."].
+  "Crystal structure of the Escherichia coli Tas protein, an NADP(H)-dependent aldo-keto reductase." (PMID:14517983).
   Tas's own physiological substrate is not established either.
 
   **Withdrawn wording.** Earlier drafts of this file, of `RESULTS.md`, of the
@@ -199,7 +199,7 @@ least two agreeing lines before adding a compartment.
 
 - `GOX1598` as a PubMed query returns **0 hits** (E-utilities, 2026-10-28).
 - The entry's only cited reference is the 621H genome paper
-  [PMID:15665824 "we sequenced the complete genome of G. oxydans 621H."], which
+  [source: PMID:15665824 "we sequenced the complete genome of G. oxydans 621H."], which
   reports the genome, not this gene.
 - Searching *Gluconobacter oxydans* + aldo-keto reductase returns 10 records,
   none of which names GOX1598 or Q5FQK7.
@@ -227,22 +227,22 @@ are errors in CMMMech's own fields, not in GOA/UniProt/InterPro, so they are not
 1. **`GO_1598` is not `GOX1598`.** The experiment is in
    [PMID:40301604] (Marecos et al. 2025, *Commun Biol* 8:682), whose strain is
    *G. oxydans* **NRRL B-58**, a different strain from 621H with its own genome
-   annotation: [PMID:34795278 "Gluconobacter oxydans strain NRRL B-58 (GoB58) was obtained from the American Type Culture Collection (ATTC), Manassas, VA."]
+   annotation: [source: PMID:34795278 "Gluconobacter oxydans strain NRRL B-58 (GoB58) was obtained from the American Type Culture Collection (ATTC), Manassas, VA."]
    and that genome has 3283 ORFs
-   [PMID:34795278 "oxydans B58 genome and identified 3283 open reading frames"],
+   [source: PMID:34795278 "oxydans B58 genome and identified 3283 open reading frames"],
    against 2,432 chromosomal ORFs in 621H
-   [PMID:15665824 "chromosome consists of 2,702,173 base pairs and contains 2,432 open reading"].
+   [source: PMID:15665824 "chromosome consists of 2,702,173 base pairs and contains 2,432 open reading"].
    The `GO_####` and `GOX####` series are unrelated numberings.
 2. **The paper's `GO_1598` is a different enzyme entirely.** Its Table 2 and
    Discussion state
-   [PMID:40301604 "GO_1598 codes for the orotate phosphoribosyltransferase enzyme PyrE which catalyzes the production of orotidine monophosphate (OMP), using phosphoribosyl diphosphate (PRPP) and orotate"].
+   [source: PMID:40301604 "GO_1598 codes for the orotate phosphoribosyltransferase enzyme PyrE which catalyzes the production of orotidine monophosphate (OMP), using phosphoribosyl diphosphate (PRPP) and orotate"].
    Orotate phosphoribosyltransferase is EC 2.4.2.10, a type I PRTase — it is not
    an aldo-keto reductase and shares no fold with Q5FQK7. The 621H counterpart of
    the gene the paper disrupted is **`pyrE` = GOX1998 = UniProtKB:Q5FPG2**
    ("Orotate phosphoribosyltransferase (OPRT) (OPRTase) (EC 2.4.2.10)", UniProt
    REST query on proteome UP000006375). The same collision affects the sibling
    grounding in that record: the paper's `GO_1096` is
-   [PMID:40301604 "GO_1096 codes for the GTP-binding protein TypA which has been linked to stress response"],
+   [source: PMID:40301604 "GO_1096 codes for the GTP-binding protein TypA which has been linked to stress response"],
    whose 621H counterpart is `bipA` = GOX0636 = Q5FT83, *not* the `gcvH`
    (glycine cleavage system H) that CMMMech labels `GO_1096`. The word "glycine"
    does not occur anywhere in PMID:40301604.
@@ -265,7 +265,7 @@ downstream outcome, and GO's `involved_in` requires the gene product to perform
 some of the work of the process. The paper's own proposed mechanism is that
 losing the enzyme leaves more of its **substrate** (orotate) around to chelate
 lanthanides
-[PMID:40301604 "One way that the disruption of GO_1598 could increase bioleaching is by increasing availability of orotate, which is known to chelate metals"] —
+[source: PMID:40301604 "One way that the disruption of GO_1598 could increase bioleaching is by increasing availability of orotate, which is known to chelate metals"] —
 i.e. the metal binding is done by a small molecule, not by the protein, and the
 protein's loss is what helps. Nothing there is participation by the gene product.
 

@@ -7,24 +7,19 @@ No deep-research provider was available; the literature research below was done 
 
 - Identification: fleN ORF between flhF and fliA encodes a 280-aa protein "with an ATP-binding
   motif at its N terminus"; insertion mutants are multiflagellate and FleQ-dependent flagellar
-  promoters are up-regulated [PMID:10629180 "the mutants were multiflagellate, with three to six polar
-  flagella per bacterium as rather than one as in the wild type"]. Full text of this paper is not
+  promoters are up-regulated [source: PMID:10629180 "the mutants were multiflagellate, with three to six polar flagella per bacterium as rather than one as in the wild type"]. Full text of this paper is not
   available to us (abstract only; PMC publisher-restricted).
 - FleN-FleQ interaction (yeast two-hybrid), Walker A K24Q abolishes it; ATP binding still described as
-  putative [PMID:11673434 "Flagellar number in Pseudomonas aeruginosa is controlled by FleN, a putative
-  ATP/GTP binding protein"].
+  putative [source: PMID:11673434 "Flagellar number in Pseudomonas aeruginosa is controlled by FleN, a putative ATP/GTP binding protein"].
 - FleN with FleQ at the pel promoter: FleN binds DNA-bound FleQ and bends DNA; requires ATP but not
-  hydrolysis [PMID:22581773 "FleN is a putative ATPase with a deviant Walker A motif"].
+  hydrolysis [source: PMID:22581773 "FleN is a putative ATPase with a deviant Walker A motif"].
 - Crystal structures (apo and AMP-PNP): ATP binding remodels FleN into a dimer; nucleotide binding,
-  not hydrolysis, is needed to antagonize FleQ [PMID:28065505 "it is nucleotide binding and not hydrolysis
-  by FleN that is necessary to exert an antagonistic effect against FleQ"].
-- FleQ AAA+ / FleN complex: FleN allosterically blocks ATP binding to FleQ [PMID:34669473 "FleN WT
-  completely abolishes the ATPase activity of FleQFL"]; FleN has its own weak ATPase activity
-  [PMID:34669473 "residual activity is similar to the ATPase activity of FleN"].
+  not hydrolysis, is needed to antagonize FleQ [source: PMID:28065505 "it is nucleotide binding and not hydrolysis by FleN that is necessary to exert an antagonistic effect against FleQ"].
+- FleQ AAA+ / FleN complex: FleN allosterically blocks ATP binding to FleQ [source: PMID:34669473 "FleN WT completely abolishes the ATPase activity of FleQFL"]; FleN has its own weak ATPase activity
+  [source: PMID:34669473 "residual activity is similar to the ATPase activity of FleN"].
 - Cryo-EM FleQ-FleN (+/- c-di-GMP): K19A "no longer dimerize or hydrolyze ATP efficiently (at about 16%
   relative to wild-type FleN)"; D48A is "ATP-binding but hydrolysis-incompetent" [PMID:38051770].
-- Localization: FleN fluorescent fusions diffuse [PMID:36622167 "FleN was equally distributed in the
-  cells independent of the terminus to which fluorescent protein was attached"]. No evidence of the
+- Localization: FleN fluorescent fusions diffuse [source: PMID:36622167 "FleN was equally distributed in the cells independent of the terminus to which fluorescent protein was attached"]. No evidence of the
   MinD-like membrane association.
 
 ## Decisions

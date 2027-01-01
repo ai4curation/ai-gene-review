@@ -19,8 +19,8 @@ ProtNLM2 output was not consulted for this pass; everything below rests on the p
 - PANTHER PTHR24221:SF654 (ABCB6). PAINT: PTN008609345 (Opisthokonta) vacuolar membrane, seeded by fly, rat, human, worm; PTN001199916 (Eumetazoa, taxon 6072) ABC-type heme transporter activity, heme binding, heme transport, seeded by human ABCB6 Q9NP58 only. Hmt-1 lies inside both clades.
 
 ### Literature
-- PMID:19001374 (abstract only): DmHMT-1 complements S. pombe hmt-1 Cd2+ hypersensitivity, localizes to the yeast vacuolar membrane, does not transport Cd.PC; the fly genome lacks PCS, so the role is PC-independent ["invoke a PC-independent role for these transporters in Cd2+ detoxification"].
-- PMID:38822018 (full text, newly cached): human ABCB6 core binds Cd(II):GSH and Cd(II):PC2; Cd:GSH stimulates ATPase, E752Q abolishes it, and active ABCB6 protects Sf9 cells from Cd ["also functions as a heavy metal efflux pump"]. So the cadmium role is shared across the clade, not a fly oddity.
+- PMID:19001374 (abstract only): DmHMT-1 complements S. pombe hmt-1 Cd2+ hypersensitivity, localizes to the yeast vacuolar membrane, does not transport Cd.PC; the fly genome lacks PCS, so the role is PC-independent [source: PMID:19001374 "invoke a PC-independent role for these transporters in Cd2+ detoxification"].
+- PMID:38822018 (full text, newly cached): human ABCB6 core binds Cd(II):GSH and Cd(II):PC2; Cd:GSH stimulates ATPase, E752Q abolishes it, and active ABCB6 protects Sf9 cells from Cd [source: PMID:38822018 "also functions as a heavy metal efflux pump"]. So the cadmium role is shared across the clade, not a fly oddity.
 - PMID:35950458: human ABCB6 structures with CPIII and hemin; hemin:GSH stimulates ATPase about sixfold.
 - PMID:17006453 (newly cached): ABCB6 as a mitochondrial outer-membrane porphyrin uptake transporter. PMID:22655043 (newly cached): endogenous ABCB6 is endo/lysosomal, absent from mitochondria, and in the erythrocyte plasma membrane and reticulocyte exosomes. Mitochondrial localization is therefore disputed even in mammals.
 

@@ -11,10 +11,8 @@
   Abstract only: PMID:16054081, PMID:19923421, PMID:17233618, PMID:38373693, PMID:32148064.
 - Key facts:
   - I(GTL-1) (current left in gon-2 mutant intestinal cells) is >60-fold Ca2+ over Na+ selective and
-    Mg2+-permeable [PMID:18299395 "GON-2, GTL-1, and the ORCa channels exhibit a >60-fold selectivity
-    for Ca2+ over Na+"].
-  - GTL-1 alone forms a Ca2+-activated channel in HEK293 excised patches [PMID:32009965 "using excised
-    patches we show that GTL-1 can be activated by internal calcium"].
+    Mg2+-permeable [source: PMID:18299395 "GON-2, GTL-1, and the ORCa channels exhibit a >60-fold selectivity for Ca2+ over Na+"].
+  - GTL-1 alone forms a Ca2+-activated channel in HEK293 excised patches [source: PMID:32009965 "using excised patches we show that GTL-1 can be activated by internal calcium"].
   - gtl-1 single mutants have ~0.4x whole-body Mg2+ [PMID:20221407].
 - Decisions:
   - IBA monoatomic cation channel activity -> MODIFY to calcium channel activity + calcium-activated

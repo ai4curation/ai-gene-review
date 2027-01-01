@@ -19,7 +19,7 @@ analogue L-homoarginine).
   "Reaction=L-arginine(in) = L-arginine(out)"
   [file:human/SLC7A2/SLC7A2-uniprot.txt CC:CATALYTIC ACTIVITY]. Closs et al. show
   hCAT-2B has "transport properties consistent with y+" in Xenopus oocytes
-  [PMID:9174363 "hCAT-1 and hCAT-2B demonstrated transport properties consistent with y+"].
+  [source: PMID:9174363 "hCAT-1 and hCAT-2B demonstrated transport properties consistent with y+"].
 - Substrate ChEBI IDs (verified against the UniProt CATALYTIC ACTIVITY Rhea
   cross-references): L-arginine CHEBI:32682, L-lysine CHEBI:32551,
   L-ornithine CHEBI:46911.
@@ -51,7 +51,7 @@ annotation should be modelled.
 ## Localization
 
 Plasma membrane / cell membrane, multi-pass
-[file:human/SLC7A2/SLC7A2-uniprot.txt CC:SUBCELLULAR LOCATION "Cell membrane"].
+[source: file:human/SLC7A2/SLC7A2-uniprot.txt "Cell membrane"] (CC:SUBCELLULAR LOCATION).
 Confirmed by HPA immunofluorescence (GO_REF:0000052), by the Closs oocyte
 expression (PMID:9174363), and by Yuan et al. who show "SLC7A2 protein was
 exclusively accumulated on GSC membrane, as shown by immunofluorescence"

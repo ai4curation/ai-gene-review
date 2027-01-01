@@ -32,8 +32,7 @@
 - "Exists as an octamer composed of four MTCK homodimers." [UniProt P12532 SUBUNIT; ECO:0000269|PubMed:10737943].
 - Crystal structure of human U-MtCK solved at 2.7 Å (PDB 1QK1) [PMID:10737943; UniProt PDB cross-refs].
 - Mitochondrial CK occurs in two oligomeric forms (dimers and octamers), unlike the exclusively dimeric cytosolic CKs;
-  only the octamer bridges the inner and outer mitochondrial membranes [ScienceDirect "Mitochondrial Creatine Kinase"
-  overview; Biochemistry 1997 bi961838v octamer membrane-binding/cross-linking].
+  only the octamer bridges the inner and outer mitochondrial membranes [source: PMID:10737943 "Mitochondrial Creatine Kinase"] (ScienceDirect) (overview; Biochemistry 1997 bi961838v octamer membrane-binding/cross-linking).
 - Recent cryo-EM structures of the human octamer (PDB 9B04/9B05/9B0T/9B0U/9B14/9B16, ~2.2–2.9 Å) define substrate
   binding, catalysis and covalent-inhibitor binding for the breast-cancer-target mitochondrial CK [bioRxiv
   2024.06.18.598884; UniProt PDB/EMDB cross-refs].
@@ -49,8 +48,7 @@
   process [Eur Biophys J 2010, s00249-010-0600-4].
 - The octamer can simultaneously bind two membranes and promote cardiolipin-dependent lipid transfer between liposomes
   mimicking contact-site composition (≈30 mol% cardiolipin); transfer is lost when cardiolipin is replaced by
-  phosphatidylglycerol [PMC1697860 "Novel Lipid Transfer Property of Two Mitochondrial Proteins that Bridge the Inner
-  and Outer Membranes"].
+  phosphatidylglycerol [PMC1697860; quoted from the paper, not in our copy: Novel Lipid Transfer Property of Two Mitochondrial Proteins that Bridge the Inner and Outer Membranes].
 
 ## Functional coupling to ANT / VDAC and the phosphocreatine shuttle
 
@@ -59,8 +57,7 @@
   matrix-derived ATP and returning ADP for re-phosphorylation; at the outer membrane it associates with VDAC/porin to
   release phosphocreatine to the cytosol [ScienceDirect overview; review framing of the phosphocreatine circuit].
 - This is the "phosphate-loading" limb of the phosphocreatine (creatine/PCr) shuttle, replenishing the cytosolic PCr pool
-  that buffers ATP at sites of high, fluctuating energy demand [PMID:2914937 "support the phosphocreatine shuttle
-  hypothesis"; UniProt FUNCTION].
+  that buffers ATP at sites of high, fluctuating energy demand [source: PMID:2914937 "support the phosphocreatine shuttle hypothesis"] (UniProt FUNCTION).
 
 ## Mitochondrial permeability transition
 

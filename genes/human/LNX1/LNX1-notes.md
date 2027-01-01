@@ -22,18 +22,14 @@ N-terminal RING-type zinc-finger region (UniProt 41–79), a NUMB-binding NPXY m
 (181–184), a MAGEB18-interaction region (186–244), and four C-terminal PDZ domains
 (274–359, 381–464, 507–593, and 638–724). Structural work identifies a wider
 Zn–RING–Zn catalytic module and a dimeric Ubc13/UBE2V2-bound mechanism
-[PMID:29496391, "The RING domain of LNX1 is embedded between two zinc-finger
-motifs (Zn-RING-Zn), both of which are crucial for its ubiquitination activity."].
+[source: PMID:29496391 "The RING domain of LNX1 is embedded between two zinc-finger motifs (Zn-RING-Zn), both of which are crucial for its ubiquitination activity."].
 
 Q8TBB1-2/LNX1p70 replaces residues 1–127 and therefore lacks the entire RING and
 flanking catalytic zinc module. Intrinsic GO:0061630 ubiquitin protein ligase
 activity must not be transferred to p70. The shorter product retains the NPXY
 motif and four PDZ domains and can act as a multivalent scaffold. Human HEK293T
 experiments show that p70 can still promote lower-level ubiquitination of selected
-ligands, plausibly by recruiting other E3s [PMID:29121065, "On this basis we
-propose a model whereby LNX1p70, despite lacking a catalytic RING domain, may
-function as a scaffold to promote ubiquitination of its ligands through recruitment
-of other E3-ligases."].
+ligands, plausibly by recruiting other E3s [source: PMID:29121065 "On this basis we propose a model whereby LNX1p70, despite lacking a catalytic RING domain, may function as a scaffold to promote ubiquitination of its ligands through recruitment of other E3-ligases."].
 
 ## Direct functional evidence
 
@@ -42,20 +38,15 @@ of other E3-ligases."].
 The strongest molecular-function model is isoform-1-specific, PDZ-directed
 ubiquitination. The founding study used mouse Lnx constructs and demonstrates
 RING-dependent NUMB ubiquitination and proteasomal degradation, so it is strong
-orthology evidence rather than direct human-product evidence [PMID:11782429,
-"The isolated RING finger domain was able to function as an E2-dependent, E3
-ubiquitin ligase in vitro and mutation of a conserved cysteine residue within the
-RING domain abolished its activity"]. Direct human structural biochemistry defines
+orthology evidence rather than direct human-product evidence [source: PMID:11782429 "The isolated RING finger domain was able to function as an E2-dependent, E3 ubiquitin ligase in vitro and mutation of a conserved cysteine residue within the RING domain abolished its activity"]. Direct human structural biochemistry defines
 the catalytic Zn–RING–Zn/Ubc13–UBE2V2 module and dimeric transfer mechanism
 [PMID:29496391].
 
 Human SRC is a directly demonstrated PDZ-recruited substrate: its C-terminal ligand
 binds an LNX1 PDZ domain, SRC phosphorylates LNX1, and LNX1 ubiquitinates SRC
-[PMID:17936276, "Moreover, c-Src itself is ubiquitinated by LNX1, suggesting an
-interdependent regulation of c-Src and LNX1."]. Human-cell proteomics further
+[source: PMID:17936276 "Moreover, c-Src itself is ubiquitinated by LNX1, suggesting an interdependent regulation of c-Src and LNX1."]. Human-cell proteomics further
 identifies PPFIA1, KLHL11, KIF7, and ERC2 as LNX1 ubiquitination substrates
-[PMID:29121065, "We show that PPFIA1 (liprin-α1), KLHL11, KIF7 and ERC2 are
-substrates for ubiquitination by LNX1."]. Substrate outcomes are not uniformly
+[source: PMID:29121065 "We show that PPFIA1 (liprin-α1), KLHL11, KIF7 and ERC2 are substrates for ubiquitination by LNX1."]. Substrate outcomes are not uniformly
 degradative: SRC, NUMB, PBK, and SUFU studies support degradation in particular
 contexts, whereas RHOC monoubiquitination is regulatory and activating. Therefore
 the core process is protein ubiquitination, with ubiquitin-dependent proteolysis as
@@ -64,9 +55,7 @@ an important but substrate-specific branch.
 ### PDZ-dependent scaffolding
 
 PMID:16002321 reports that human LNX binds Ski-interacting protein/SNW1 through
-PDZ domains and co-immunoprecipitates with "SKIP" in HEK293 cells [PMID:16002321,
-"The co-immunoprecipitation results suggested that LNX interacted with SKIP in
-HEK293 cells."]. GOA/IntAct instead maps that row to Q9BT40/INPP5K, a different
+PDZ domains and co-immunoprecipitates with "SKIP" in HEK293 cells [source: PMID:16002321 "The co-immunoprecipitation results suggested that LNX interacted with SKIP in HEK293 cells."]. GOA/IntAct instead maps that row to Q9BT40/INPP5K, a different
 protein also aliased SKIP; the homonym discrepancy remains unresolved. The paper's
 `cytoplasm` wording comes
 from in-situ hybridization and describes transcript signal, not protein localization.

@@ -4,10 +4,10 @@ Expected accession Q9VDY5 (isoform C, TrEMBL). `just fetch-gene DROME unc79` fir
 
 ## Literature journal
 
-- unc79 mutants phenocopy na in anesthesia [PMID:17350263 "in Drosophila, mutations that inactivate the unc-79 ortholog produce an na phenotype"]
-  and UNC-79 family proteins control NA levels [PMID:17350263 "biochemical studies show that proteins of the UNC-79 family control NA protein levels by a posttranscriptional mechanism"].
-- Complex [PMID:24223770 "Immunoprecipitation experiments also confirm that UNC79 and UNC80 form a complex with NA in the Drosophila brain."]
-- Circadian [PMID:24223770 "These mutants display severe defects in circadian locomotor rhythmicity that are indistinguishable from na mutant phenotypes."]
+- unc79 mutants phenocopy na in anesthesia [source: PMID:17350263 "in Drosophila, mutations that inactivate the unc-79 ortholog produce an na phenotype"]
+  and UNC-79 family proteins control NA levels [source: PMID:17350263 "biochemical studies show that proteins of the UNC-79 family control NA protein levels by a posttranscriptional mechanism"].
+- Complex [source: PMID:24223770 "Immunoprecipitation experiments also confirm that UNC79 and UNC80 form a complex with NA in the Drosophila brain."]
+- Circadian [source: PMID:24223770 "These mutants display severe defects in circadian locomotor rhythmicity that are indistinguishable from na mutant phenotypes."]
 
 ## Curation decisions
 
@@ -21,4 +21,4 @@ Expected accession Q9VDY5 (isoform C, TrEMBL). `just fetch-gene DROME unc79` fir
 ## PR #4480 revisions
 
 - ND root MF row changed to REMOVE; added a NEW row contributes_to GO:0005272 sodium channel activity (IC, PMID:24223770), matching the core function.
-- Human channelosome structure [PMID:34929720 "NALCN requires FAM155A, UNC79 and UNC80 to function"].
+- Human channelosome structure [source: PMID:34929720 "NALCN requires FAM155A, UNC79 and UNC80 to function"].

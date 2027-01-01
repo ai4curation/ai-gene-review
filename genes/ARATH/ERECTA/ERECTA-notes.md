@@ -4,10 +4,10 @@ Session 2026-10-06 (stomatal_lineage_development module). Folder named ERECTA (U
 
 ## Key findings
 - LRR-RLK: cytoplasmic kinase, TM, extracellular LRRs [PMID:8624444].
-- Primary receptor for EPF2; direct, saturable binding [PMID:22241782]; ER-family triple mutants have clustered stomata [PMID:16002616 "Loss-of-function mutations in all three ER-family genes cause stomatal clustering."].
+- Primary receptor for EPF2; direct, saturable binding [PMID:22241782]; ER-family triple mutants have clustered stomata [source: PMID:16002616 "Loss-of-function mutations in all three ER-family genes cause stomatal clustering."].
 - EPF ligands induce ER-SERK heteromerization; mutual transphosphorylation; SERKs act upstream of the MAPK cascade [PMID:26320950].
 - Plasma membrane localization of functional ERECTA-YFP [PMID:26203655].
-- Inflorescence architecture via YDA-MKK4/5-MPK3/6 [PMID:23263767 "YODA (YDA), a MAPKK kinase, was shown to be upstream of MKK4/MKK5 and downstream of ER in regulating inflorescence architecture"].
+- Inflorescence architecture via YDA-MKK4/5-MPK3/6 [source: PMID:23263767 "YODA (YDA), a MAPKK kinase, was shown to be upstream of MKK4/MKK5 and downstream of ER in regulating inflorescence architecture"].
 - Pleiotropic secondary roles: transpiration efficiency [PMID:16007076], thermotolerance [PMID:26280413], vascular patterning with PXY [PMID:23578929], ovule MMC fate [PMID:37606225], resistance to Ralstonia [PMID:14617092] and Plectosphaerella [PMID:15998304; PMID:19589071].
 
 ## Curation decisions

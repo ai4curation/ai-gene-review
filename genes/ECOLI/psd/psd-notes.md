@@ -15,7 +15,7 @@ review rests on the cached publications and the curated UniProt record.
   peripheral cell-membrane location to this paper.
 - PMID:1093166 (abstract): temperature-sensitive psd mutants accumulate
   phosphatidylserine to 20-40% of phospholipid at 42 degrees
-  [PMID:1093166 "growth ceases, but only after a substantial fraction (20-40%) of the total phospholipid of the cell has been replaced by phosphatidylserine"].
+  [source: PMID:1093166 "growth ceases, but only after a substantial fraction (20-40%) of the total phospholipid of the cell has been replaced by phosphatidylserine"].
 - PMID:3042771 (abstract): two nonidentical subunits from a proenzyme;
   pyruvate prosthetic group at the alpha-subunit amino terminus, derived from
   serine.

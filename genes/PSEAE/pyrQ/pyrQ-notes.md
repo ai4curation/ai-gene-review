@@ -4,26 +4,19 @@
 
 PA5541 is one of **three** dihydroorotase-like (DHOase-like) sequences in *P. aeruginosa*
 PAO1. Brichta et al. settle which is which
-[PMID:15278241 "Pseudomonas aeruginosa PAO1 was shown to contain three pyrC sequences. Two of
-these genes, designated pyrC (PA3527) and pyrC2 (PA5541), encode polypeptides with
-dihydroorotase (DHOase) activity, while the third, pyrC' (PA0401), encodes a DHOase-like
-polypeptide that lacks DHOase activity, but is necessary for the structure and function of
-ATCase."]. So PA5541 is *pyrC2*, an active DHOase; the gene name `pyrQ` on the UniProt entry
+[source: PMID:15278241 "Pseudomonas aeruginosa PAO1 was shown to contain three pyrC sequences. Two of these genes, designated pyrC (PA3527) and pyrC2 (PA5541), encode polypeptides with dihydroorotase (DHOase) activity, while the third, pyrC' (PA0401), encodes a DHOase-like polypeptide that lacks DHOase activity, but is necessary for the structure and function of ATCase."]. So PA5541 is *pyrC2*, an active DHOase; the gene name `pyrQ` on the UniProt entry
 comes from the EMBL submission (`GN Name=pyrQ {ECO:0000313|EMBL:AAG08926.1}`) and is not a
 name used in that paper.
 
 Two lines of evidence in the same paper make the activity claim an activity claim rather than
 a similarity claim:
 
-- Heterologous complementation: [PMID:15278241 "Both pyrC and pyrC2 were cloned and
-  complemented an Escherichia coli pyrC mutant."]
+- Heterologous complementation: [source: PMID:15278241 "Both pyrC and pyrC2 were cloned and complemented an Escherichia coli pyrC mutant."]
 - Genetics in the native organism: single mutants are prototrophic, the double mutant is not
-  [PMID:15278241 "A pyrC, pyrC2 double mutant was also constructed, and this strain had an
-  absolute requirement for pyrimidines."].
+  [source: PMID:15278241 "A pyrC, pyrC2 double mutant was also constructed, and this strain had an absolute requirement for pyrimidines."].
 
 The two are redundant and differentially expressed — *pyrC2* is silent unless *pyrC* is gone
-[PMID:15278241 "While pyrC was found to be constitutively expressed, pyrC2 was expressed only
-in the pyrC mutant background."] — which is why neither single mutant is auxotrophic and why
+[source: PMID:15278241 "While pyrC was found to be constitutively expressed, pyrC2 was expressed only in the pyrC mutant background."] — which is why neither single mutant is auxotrophic and why
 the abstract calls this "the first report of a true DHOase mutant in P. aeruginosa".
 
 ## The problem: an experimentally confirmed DHOase outside the sub-clade PAINT pruned
@@ -156,5 +149,5 @@ double-mutant phenotype explicitly, so no part of the review depends on unread t
 
 ## 2026-12-25: re-review of REMOVE actions
 
-- `GO:0004038 allantoinase activity` (IBA, PTN000909483) stays REMOVE, and the record now shows it as the close call it is. The row's summary in `pyrQ-phylo.yaml` is quoted in full and answered in the reason. By the tree a genuine allantoinase, E. coli AllB, sits in the same branch as pyrQ below the node and is a one-to-one ortholog of it [file:PSEAE/pyrQ/pyrQ-phylo.yaml "By the tree the seeds are 1 one-to-one ortholog and 3 orthologs across horizontal-transfer nodes of pyrQ."]. The removal does not dispute that descent. It holds that this leaf has diverged in function, on the evidence about the gene [PMID:15278241 "Both pyrC and pyrC2 were cloned and complemented an Escherichia coli pyrC mutant."] [PMID:15278241 "A pyrC, pyrC2 double mutant was also constructed, and this strain had an absolute requirement for pyrimidines."] and on the pruning PAINT applied to the neighbouring dihydroorotase clade. Only the abstract of that paper is cached. Taken by itself the tree would keep the term.
-- `GO:0006145 purine nucleobase catabolic process` (IBA, PTN000909483) stays REMOVE, and here the tree supports the removal [file:PSEAE/pyrQ/pyrQ-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000182357, a speciation node at Eukaryota, covering 92 leaves, 2 steps below the PAINT node; pyrQ is outside that clade."].
+- `GO:0004038 allantoinase activity` (IBA, PTN000909483) stays REMOVE, and the record now shows it as the close call it is. The row's summary in `pyrQ-phylo.yaml` is quoted in full and answered in the reason. By the tree a genuine allantoinase, E. coli AllB, sits in the same branch as pyrQ below the node and is a one-to-one ortholog of it [source: file:PSEAE/pyrQ/pyrQ-phylo.yaml "By the tree the seeds are 1 one-to-one ortholog and 3 orthologs across horizontal-transfer nodes of pyrQ."]. The removal does not dispute that descent. It holds that this leaf has diverged in function, on the evidence about the gene [source: PMID:15278241 "Both pyrC and pyrC2 were cloned and complemented an Escherichia coli pyrC mutant."] [source: PMID:15278241 "A pyrC, pyrC2 double mutant was also constructed, and this strain had an absolute requirement for pyrimidines."] and on the pruning PAINT applied to the neighbouring dihydroorotase clade. Only the abstract of that paper is cached. Taken by itself the tree would keep the term.
+- `GO:0006145 purine nucleobase catabolic process` (IBA, PTN000909483) stays REMOVE, and here the tree supports the removal [source: file:PSEAE/pyrQ/pyrQ-phylo.yaml "They all sit in one branch below the node: their common ancestor is PTN000182357, a speciation node at Eukaryota, covering 92 leaves, 2 steps below the PAINT node; pyrQ is outside that clade."].

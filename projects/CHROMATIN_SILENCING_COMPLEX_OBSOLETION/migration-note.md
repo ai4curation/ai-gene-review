@@ -105,8 +105,7 @@ only the catalytic core carries GO:0035098. GO does not annotate PRC2 that way:
 querying QuickGO by term id for GO:0035098 in taxon 9606 (2026-12-24) returns
 PHF1 and PHF19 by IDA, and MTF2, JARID2, AEBP2 and EPOP besides — exactly the
 mammalian Polycomb-like and PRC2.2 accessory subunits. PMID:18854416 draws that
-comparison itself, likening Arabidopsis PHD-PRC2 to "Pcl-PRC2 of Drosophila and
-PHF1-PRC2 of mammals". The query returns positives, so this is not a
+comparison itself, likening Arabidopsis PHD-PRC2 to [source: PMID:18854416 "Pcl-PRC2 of Drosophila and PHF1-PRC2 of mammals"]. The query returns positives, so this is not a
 malformed-query false negative. This audit therefore added a `NEW` GO:0035098 row
 to each of VIN3 and VRN5.
 
@@ -125,9 +124,7 @@ The contrast is DROME Elba1-3 in bucket (c), where the term genuinely is wrong
 and the rows are MODIFYed accordingly.
 
 **SIRT1 is the one in-subtree case, and it was mis-filed.** Its GO:0005677 row
-cites PMID:18485871, which is the paper that named eNoSC ("eNoSC contains
-Nucleomethylin, which binds histone H3 dimethylated Lys9 in the rDNA locus, in a
-complex with SIRT1 and SUV39H1"). GO:0061773 *eNoSc complex* has existed since
+cites PMID:18485871, which is the paper that named eNoSC ([source: PMID:18485871 "eNoSC contains Nucleomethylin, which binds histone H3 dimethylated Lys9 in the rDNA locus, in a complex with SIRT1 and SUV39H1"]). GO:0061773 *eNoSc complex* has existed since
 then and SIRT1 is not annotated to it anywhere in GOA. This is the only row in
 the corpus where the migration is a true refinement down an existing is_a edge.
 
@@ -168,9 +165,7 @@ The Elba rows argue against any name in that family, and against relying on the
 new logical definition.
 
 Elba is a **chromatin boundary factor**, not a silencing complex: PMID:23240086
-reports "the isolation and characterization of a novel developmentally
-restricted boundary factor, Elba" and shows it "requires all three proteins for
-DNA binding and insulator activity". Complex Portal gives its process as
+reports [source: PMID:23240086 "the isolation and characterization of a novel developmentally restricted boundary factor, Elba"] and shows it [source: PMID:23240086 "requires all three proteins for DNA binding and insulator activity"]. Complex Portal gives its process as
 GO:0033696 *heterochromatin boundary formation*, which by definition "forms a
 boundary that limits the spreading of heterochromatin along a chromosome" — the
 opposite end of the process from silencing.

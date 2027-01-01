@@ -23,12 +23,8 @@ No deep-research provider key is configured (checked 2026-11-13). PubMed searche
 
 ## Evidence
 
-- ANME-2d oxidizes methane by reverse methanogenesis with nitrate [PMID:23892779
-  "ANME-2d is capable of independent AOM through reverse methanogenesis using nitrate
-  as the terminal electron acceptor."].
-- ANME-2d MCR structures resemble methanogenic Methanosarcinales MCR [PMID:40913044
-  "these ANMEs have extremely conserved MCR structures, similar to homologs from
-  methanogenic Methanosarcinales"]; a Gln next to the CoM tyrosine is Met in ANME-2d.
+- ANME-2d oxidizes methane by reverse methanogenesis with nitrate [source: PMID:23892779 "ANME-2d is capable of independent AOM through reverse methanogenesis using nitrate as the terminal electron acceptor."].
+- ANME-2d MCR structures resemble methanogenic Methanosarcinales MCR [source: PMID:40913044 "these ANMEs have extremely conserved MCR structures, similar to homologs from methanogenic Methanosarcinales"]; a Gln next to the CoM tyrosine is Met in ANME-2d.
   Our comparison confirms Met347 at P11558 Gln332 in this sequence.
 - Methanogenic MCR runs the reverse reaction [PMID:20520712].
 

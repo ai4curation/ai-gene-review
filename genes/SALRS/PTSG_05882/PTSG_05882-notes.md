@@ -13,11 +13,11 @@ reviewed together in one session for consistency.
 - Signal peptide 1-25. VWFD 149-356, EGF_Teneurin, 8 cadherin (PS50268) domains 703-1597,
   TM 1623-1645, cytoplasmic SH2 1692-1795 (UniProt features).
 - The SH2 domain keeps the FLVR-motif arginine (FIIRDY)
-  [file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "Both SH2 domains keep the arginine of the FLVR"].
+  [source: file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "Both SH2 domains keep the arginine of the FLVR"].
 - The EC repeats have no DXNDN-type calcium motif and no PROSITE CADHERIN_1 match. UniProt
   carries a "lacks conserved residue(s)" caution, so the repeats are divergent.
 - There is no Pfam PF01049 (Cadherin_C), the classical-cadherin beta-catenin-binding domain
-  [file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "None of the four has the classical-cadherin cytoplasmic domain through which classical"].
+  [source: file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "None of the four has the classical-cadherin cytoplasmic domain through which classical"].
 - The architecture (VWD, EGF, EC, TM, SH2) matches *M. brevicollis* MBCDH12 (A9V8Y4). This is a
   possible ortholog pair. PANTHER puts them in different subfamilies (SF422 and SF438).
 
@@ -26,11 +26,11 @@ reviewed together in one session for consistency.
 - There is no experimental literature on this protein. A search of the cached publications
   for PTSG_05882 and EGD74518 found no hits.
 - Choanoflagellates have no classical cadherins
-  [PMID:27189570 "Choanoflagellates, which are thought to be the closest extant eukaryotic relatives of metazoans, also lack classical cadherins"].
+  [source: PMID:27189570 "Choanoflagellates, which are thought to be the closest extant eukaryotic relatives of metazoans, also lack classical cadherins"].
 - S. rosetta colonies have no adherens junctions
-  [PMID:22837400 "even in colony-forming S. rosetta , adjacent cells are linked by cytoplasmic bridges and lack structures that resemble the cadherin-based adherens junctions of metazoans"].
+  [source: PMID:22837400 "even in colony-forming S. rosetta , adjacent cells are linked by cytoplasmic bridges and lack structures that resemble the cadherin-based adherens junctions of metazoans"].
 - Possible premetazoan cadherin roles have been proposed, but none tested
-  [PMID:22837400 "cadherins in unicellular lineages could have adhesive functions other than the regulation of stable cell-cell adhesion, such as during bacterial prey capture, attachment to ECM, attachment to environmental substrates, or gamete recognition"].
+  [source: PMID:22837400 "cadherins in unicellular lineages could have adhesive functions other than the regulation of stable cell-cell adhesion, such as during bacterial prey capture, attachment to ECM, attachment to environmental substrates, or gamete recognition"].
 
 ## Track C: propagation
 

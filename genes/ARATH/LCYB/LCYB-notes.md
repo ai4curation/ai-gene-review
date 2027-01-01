@@ -9,36 +9,30 @@ Arabidopsis thaliana lycopene beta cyclase, chloroplastic. EC 5.5.1.19.
   (deep-research report confirms Q38933 = At3g10230, the one principal LCYB, and
   szl1 was genetically mapped to this structural gene).
 - 501 aa precursor with an N-terminal chloroplast transit peptide (1..48), mature
-  chain 49..501 [file:ARATH/LCYB/LCYB-uniprot.txt "TRANSIT         1..48"].
-- Belongs to the lycopene cyclase family [file:ARATH/LCYB/LCYB-uniprot.txt
-  "Belongs to the lycopene cyclase family"]. Domains: Lycopene_cyclase_b/e
+  chain 49..501 [source: file:ARATH/LCYB/LCYB-uniprot.txt "TRANSIT 1..48"].
+- Belongs to the lycopene cyclase family [source: file:ARATH/LCYB/LCYB-uniprot.txt "Belongs to the lycopene cyclase family"]. Domains: Lycopene_cyclase_b/e
   (IPR010108), FAD/NAD(P)-binding fold (IPR036188). Flavoprotein; NAD(+) binding
   site 85..113.
 
 ## Molecular function (well established)
 
 - Catalyzes the double cyclization that converts all-trans-lycopene to beta-carotene
-  (two beta-ionone rings) [file:ARATH/LCYB/LCYB-uniprot.txt "converts lycopene to
-  beta-carotene and"]. UniProt catalytic activity: "a carotenoid psi-end derivative =
+  (two beta-ionone rings) [source: file:ARATH/LCYB/LCYB-uniprot.txt "converts lycopene to beta-carotene and"]. UniProt catalytic activity: "a carotenoid psi-end derivative =
   a carotenoid beta-end derivative", Rhea:55620, EC 5.5.1.19
-  [file:ARATH/LCYB/LCYB-uniprot.txt "Reaction=a carotenoid psi-end derivative = a
-  carotenoid beta-end"; "EC=5.5.1.19"].
+  [source: file:ARATH/LCYB/LCYB-uniprot.txt "Reaction=a carotenoid psi-end derivative = a carotenoid beta-end"] [source: file:ARATH/LCYB/LCYB-uniprot.txt "EC=5.5.1.19"].
 - Cunningham et al. 1996 (primary functional paper, cached abstract-only,
   full_text_available: false): the beta cyclase "introduces a ring at both ends of
   lycopene to form the bicyclic beta-carotene"; both beta and epsilon cyclases use
   the symmetrical lycopene as substrate; when combined with LCYE the two enzymes
-  convert lycopene to alpha-carotene [PMID:8837512 "introduces a ring at both ends of
-  lycopene to form the bicyclic"; "both enzymes use the linear, symmetrical";
-  "cyclases convert lycopene to alpha-carotene"]. Lycopene cyclization "is a key
-  branch point" of carotenoid biosynthesis [PMID:8837512 "is a key branch point"].
+  convert lycopene to alpha-carotene [source: PMID:8837512 "introduces a ring at both ends of lycopene to form the bicyclic"] [source: PMID:8837512 "both enzymes use the linear, symmetrical"] [source: PMID:8837512 "cyclases convert lycopene to alpha-carotene"]. Lycopene cyclization "is a key
+  branch point" of carotenoid biosynthesis [source: PMID:8837512 "is a key branch point"].
 - Li et al. 2009 (szl1 = point mutation in LCYB, cached abstract-only): "szl1
   contains a point mutation in the lycopene beta-cyclase (LCYB) gene"; "LCYB appears
   to be the major lycopene beta-cyclase and is not involved in neoxanthin synthesis"
   [PMID:19549928]. The mutant enzyme (Gly451Glu, per UniProt MUTAGEN) is hypomorphic:
   szl1 npq1 has low violaxanthin, antheraxanthin, neoxanthin (beta,beta-xanthophylls)
   and accumulates more lutein and alpha-carotene, i.e. flux shifts toward the
-  beta,epsilon branch [PMID:19549928 "have low levels of violaxanthin, antheraxanthin,
-  and neoxanthin"; "they accumulate more lutein and alpha-carotene than the wild type"].
+  beta,epsilon branch [source: PMID:19549928 "have low levels of violaxanthin, antheraxanthin, and neoxanthin"] [source: PMID:19549928 "they accumulate more lutein and alpha-carotene than the wild type"].
 - Mechanistic note (deep research, ruizsola2012 / dellapenna2006): plant LCYB is a
   flavoprotein requiring reduced FAD, but ring formation has NO net redox change — FAD
   assists catalysis (carbocation stabilization), it is not consumed as an oxidant.
@@ -63,7 +57,7 @@ Arabidopsis thaliana lycopene beta cyclase, chloroplastic. EC 5.5.1.19.
   biosynthesis [file:ARATH/LCYB/LCYB-uniprot.txt].
 - Salt/oxidative-stress tolerance (PMID:21471119): overexpression of AtLCY (and
   SeLCY) increases carotenoids and improves salt tolerance by reducing ROS
-  [PMID:21471119 "improved salt tolerance by increasing synthesis of"]. This is a
+  [source: PMID:21471119 "improved salt tolerance by increasing synthesis of"]. This is a
   downstream, gain-of-function/pleiotropic consequence of increased carotenoid pools,
   not a distinct molecular activity — treat as non-core context, keep in
   description/notes rather than a process annotation.

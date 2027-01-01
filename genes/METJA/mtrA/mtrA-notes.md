@@ -21,38 +21,23 @@ work on this protein is the in vitro reconstitution and crystal structure of its
 ## Biology
 
 - Mtr is an eight-subunit membrane complex, MtrA-H, that couples methyl transfer from
-  methyl-H4MPT to CoM with Na+ translocation [PMID:11248186 "catalyzed by a Na(+)-translocating
-  membrane-associated multienzyme complex composed of eight different subunits"].
+  methyl-H4MPT to CoM with Na+ translocation [source: PMID:11248186 "catalyzed by a Na(+)-translocating membrane-associated multienzyme complex composed of eight different subunits"].
 - MtrA carries the corrinoid prosthetic group that is methylated and demethylated; MtrH catalyses
-  the first half-reaction [PMID:10338124 "The 23 kDa subunit MtrA harbors a corrinoid prosthetic
-  group which is methylated and demethylated in the catalytic cycle. We report here that the 34 kDa
-  subunit MtrH catalyzes the methylation reaction."; "shown to exhibit
-  methyltetrahydromethanopterin:cob(I)alamin methyltransferase activity"].
-- Demethylation of MtrA (methyl to CoM) is the Na+-dependent step [PMID:11248186 "demethylation
-  being sodium ion-dependent"].
-- Cobalt ligation: a His of MtrA coordinates Co(II) in the base-off/His-on form [PMID:8898900 "the
-  Co(II) of the prosthetic group is coordinated by a histidine residue of the apoprotein"]. In the
-  structure this is His84 [PMID:27324530 "In MtrA, His84 pointing from a protrusion of loop β3-α3
-  towards the corrinoid ring, was coordinated to Co(III) via NE2"].
+  the first half-reaction [source: PMID:10338124 "The 23 kDa subunit MtrA harbors a corrinoid prosthetic group which is methylated and demethylated in the catalytic cycle. We report here that the 34 kDa subunit MtrH catalyzes the methylation reaction."] [source: PMID:10338124 "shown to exhibit methyltetrahydromethanopterin:cob(I)alamin methyltransferase activity"].
+- Demethylation of MtrA (methyl to CoM) is the Na+-dependent step [source: PMID:11248186 "demethylation being sodium ion-dependent"].
+- Cobalt ligation: a His of MtrA coordinates Co(II) in the base-off/His-on form [source: PMID:8898900 "the Co(II) of the prosthetic group is coordinated by a histidine residue of the apoprotein"]. In the
+  structure this is His84 [source: PMID:27324530 "In MtrA, His84 pointing from a protrusion of loop β3-α3 towards the corrinoid ring, was coordinated to Co(III) via NE2"].
 - Native cofactor in M. jannaschii is 5-hydroxybenzimidazolyl cobamide (factor III), not cobalamin
-  [PMID:27324530 "including M. jannaschii and M. fervidus, contain 5-hydroxybenzimidazolyl cobamide
-  (factor III) rather than 5-dimethylbenzimidazolyl cobamide (cobalamin)"]. The refolded M.
-  jannaschii soluble domain binds cobalamin about 1:1 [PMID:27324530 "The only MtrA protein with an
-  approximately 1:1 cobalamin:protein ratio was the soluble domain of the membrane-associated MtrA
-  from M. jannaschii"], although the crystallised proteolytic fragment was cofactor-free ("colourless
+  [source: PMID:27324530 "including M. jannaschii and M. fervidus, contain 5-hydroxybenzimidazolyl cobamide (factor III) rather than 5-dimethylbenzimidazolyl cobamide (cobalamin)"]. The refolded M.
+  jannaschii soluble domain binds cobalamin about 1:1 [source: PMID:27324530 "The only MtrA protein with an approximately 1:1 cobalamin:protein ratio was the soluble domain of the membrane-associated MtrA from M. jannaschii"], although the crystallised proteolytic fragment was cofactor-free ("colourless
   cobalamin-free crystals"; PDB 5L8X).
 - Topology: one C-terminal TM anchor helix; MtrC, MtrD, MtrE are the polytopic subunits
-  [PMID:27324530 "MtrC, MtrD and MtrE as integral membrane proteins with at least six transmembrane
-  helices, MtrA, MtrB, MtrF and MtrG as peripheral proteins with one transmembrane helix anchor"].
+  [source: PMID:27324530 "MtrC, MtrD and MtrE as integral membrane proteins with at least six transmembrane helices, MtrA, MtrB, MtrF and MtrG as peripheral proteins with one transmembrane helix anchor"].
   In the cryo-EM structure MtrA's C-terminal helix is part of the Mtr(ABFG)3 stalk and the soluble
-  B12 domain is mobile [PMID:38530900 "For MtrA, only the C-terminal anchor helix MtrAc (178:238) was
-  visible but not the soluble MtrA domain (MtrAs) carrying the B12 derivative."].
-- Na+ binding site and pore are in MtrCDE (MtrE) [PMID:38530900 "Putative coenzyme M and Na+ were
-  identified inside or in a side-pocket of a cytoplasmic cavity formed within MtrCDE."]. MtrA is
+  B12 domain is mobile [source: PMID:38530900 "For MtrA, only the C-terminal anchor helix MtrAc (178:238) was visible but not the soluble MtrA domain (MtrAs) carrying the B12 derivative."].
+- Na+ binding site and pore are in MtrCDE (MtrE) [source: PMID:38530900 "Putative coenzyme M and Na+ were identified inside or in a side-pocket of a cytoplasmic cavity formed within MtrCDE."]. MtrA is
   proposed to drive the pump conformationally: methyl-cob(III)amide-MtrA binding induces the
-  inward-facing state, cob(I)amide-MtrA the outward-facing state [PMID:38530900 "Hypothetically,
-  strongly attached methyl-cob(III)amide (His-on) carrying MtrA induces an inward-facing
-  conformation"]. MtrA is the energy-coupling element of the pump, not the ion path.
+  inward-facing state, cob(I)amide-MtrA the outward-facing state [source: PMID:38530900 "Hypothetically, strongly attached methyl-cob(III)amide (His-on) carrying MtrA induces an inward-facing conformation"]. MtrA is the energy-coupling element of the pump, not the ion path.
 
 ## Annotation judgements
 

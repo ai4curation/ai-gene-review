@@ -7,22 +7,17 @@ enzyme-function attribution because it carries the mature beta5 active site.
 Evidence summary:
 
 - The eukaryotic 26S proteasome contains a 20S core particle of 28 subunits capped
-  by 19S regulatory particles [PMID:23495936 "barrel-shaped proteolytic 20S core
-  particle (CP) of 28 subunits"].
+  by 19S regulatory particles [source: PMID:23495936 "barrel-shaped proteolytic 20S core particle (CP) of 28 subunits"].
 - The beta1, beta2, and beta5 subunits carry the core proteolytic active sites
-  [PMID:23495936 "The β1, β2, and β5 subunits contain the proteolytic active sites"].
+  [source: PMID:23495936 "The β1, β2, and β5 subunits contain the proteolytic active sites"].
 - PSMB5's UniProt feature table identifies residues 1-59 as a removed propeptide and
-  Thr60 as the nucleophilic active site [genes/human/PSMB5/PSMB5-uniprot.txt
-  "ACT_SITE        60"].
+  Thr60 as the nucleophilic active site [source: file:human/PSMB5/PSMB5-uniprot.txt "ACT_SITE 60"].
 - Human 20S proteasome activity assays support multicatalytic protease activity
-  [PMID:27176742 "The proteasome is a multicatalytic protease responsible for the
-  degradation of misfolded proteins"].
+  [source: PMID:27176742 "The proteasome is a multicatalytic protease responsible for the degradation of misfolded proteins"].
 - Structural and inhibitor studies support beta5 chymotrypsin-like activity and
-  inhibitor-pocket interpretation [PMID:18565852 "marked changes in chymotrypsin-like
-  proteasome activity"; PMID:25599644 "selectivity for chymotrypsin-like sites"].
+  inhibitor-pocket interpretation [source: PMID:18565852 "marked changes in chymotrypsin-like proteasome activity"] [source: PMID:25599644 "selectivity for chymotrypsin-like sites"].
 - AKIRIN2-mediated nuclear import supports nuclear localization/active-location
-  annotations for assembled proteasomes [PMID:34711951 "directly bind to fully
-  assembled 20S proteasomes to mediate their nuclear import"].
+  annotations for assembled proteasomes [source: PMID:34711951 "directly bind to fully assembled 20S proteasomes to mediate their nuclear import"].
 
 Curation decisions:
 

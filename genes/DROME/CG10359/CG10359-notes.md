@@ -69,10 +69,8 @@ opened or used.
 B7Z0B2 is one of four unreviewed UniProt entries for FBgn0035452; there is no Swiss-Prot entry. It is the longest
 product (485 aa). B7Z0B3 (459 aa), Q9VZN7 (460 aa) and Q95S38 (460 aa, cDNA) lack a 26-residue internal segment
 (B7Z0B2 residues 144-169) upstream of the FReD; all keep the signal peptide and the single FReD, and none has a
-transmembrane segment [file:DROME/CG10359/CG10359-bioinformatics/RESULTS-rereview.md, "B7Z0B2 is therefore a
-full-length isoform of the gene, not a fragment;"]. B7Z0B2 is the PANTHER/GOA representative and is the isoform
-detected in the larval secretome [PMID:42009678 "We removed B7Z0B3 (CG10359) from muscle, because B7Z0B2 (CG10359)
-was identified from muscle/heart/wingdisc/neurons."]. Not a fragment or problematic gene model.
+transmembrane segment [source: file:DROME/CG10359/CG10359-bioinformatics/RESULTS-rereview.md "B7Z0B2 is therefore a full-length isoform of the gene, not a fragment;"]. B7Z0B2 is the PANTHER/GOA representative and is the isoform
+detected in the larval secretome [source: PMID:42009678 "We removed B7Z0B3 (CG10359) from muscle, because B7Z0B2 (CG10359) was identified from muscle/heart/wingdisc/neurons."]. Not a fragment or problematic gene model.
 
 ### Evolutionary placement
 

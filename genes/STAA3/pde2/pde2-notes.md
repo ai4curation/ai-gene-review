@@ -14,7 +14,7 @@ Module membership: `MODULE:bacterial_c_di_amp_signaling`, `pde2_activity`.
 
 ## 2026-11-05 — PR #5997 evidence follow-up
 
-The hydrolysis evidence supports the catalytic assignment: [PMID:27834680 "Although capable of hydrolyzing c-di-AMP, Pde2 preferentially converts linear 5'-phosphadenylyl-adenosine (pApA) to AMP."]
+The hydrolysis evidence supports the catalytic assignment: [source: PMID:27834680 "Although capable of hydrolyzing c-di-AMP, Pde2 preferentially converts linear 5'-phosphadenylyl-adenosine (pApA) to AMP."]
 
 Removed the hydrolysis quotation from the nucleic-acid-binding over-annotation judgment. The judgment assesses unsupported extension from DHHA1-domain membership; it is not a negative RNA-binding assay. The catalytic evidence remains on the catalytic assertion and core function.
 

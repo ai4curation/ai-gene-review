@@ -11,7 +11,7 @@ SYMBOL column. This repository's directory convention is the HGNC symbol, so the
 and `gene_symbol` stay `C11orf98`, with `RSMC` recorded as an alias.
 
 **2. The ORF.** The RSMC microprotein is an **alternative ORF**, not a splice isoform:
-[PMID:41261216 "Since RSMC/C11ORF98 is an alternative ORF of the LBHD1 gene (Fig."] — the
+[source: PMID:41261216 "Since RSMC/C11ORF98 is an alternative ORF of the LBHD1 gene (Fig."] — the
 sentence is truncated by a figure callout, but the claim is unambiguous, and the authors
 confirmed that their RSMC siRNAs leave LBHD1 mRNA unchanged. HGNC records `C11orf48` as the
 previous symbol of **both** C11orf98 (E9PRG8) and **LBHD1** (HGNC:28351, UniProt Q9BQE6),
@@ -26,47 +26,30 @@ not within one.
 
 ## What the 2026 paper shows
 
-[PMID:41261216 "During normal S-phase, PARP1 PARylates a microprotein encoded by the
-alternative ORF C11ORF98, which we designate RSMC (28S rRNA/ribosome and Sororin
-micro-cofactor)."]
+[source: PMID:41261216 "During normal S-phase, PARP1 PARylates a microprotein encoded by the alternative ORF C11ORF98, which we designate RSMC (28S rRNA/ribosome and Sororin micro-cofactor)."]
 
 The chain of evidence:
 
-- Direct, reconstituted interaction with Sororin/CDCA5: [PMID:41261216 "This indicates a
-  direct association between RSMC and Sororin."] from recombinant GST-RSMC and
+- Direct, reconstituted interaction with Sororin/CDCA5: [source: PMID:41261216 "This indicates a direct association between RSMC and Sororin."] from recombinant GST-RSMC and
   6xHis-Flag-Sororin pulldowns.
-- Loss of function causes cohesion defects: [PMID:41261216 "RSMC depletion caused cohesion
-  defects albeit milder than Sororin knockdown (KD), and its direct association with Sororin
-  was indispensable for cohesion."] Knockdown gave ~40% defective cells versus ~80% for
+- Loss of function causes cohesion defects: [source: PMID:41261216 "RSMC depletion caused cohesion defects albeit milder than Sororin knockdown (KD), and its direct association with Sororin was indispensable for cohesion."] Knockdown gave ~40% defective cells versus ~80% for
   Sororin, and combined siRNA plus heterozygous knockout reached ~67%.
-- Mechanism, part 1 — Sororin recruitment: [PMID:41261216 "Together, these data suggest that
-  RSMC enhances the recruitment of Sororin to cohesin on chromatin during S phase in
-  cooperation with ESCO1/2-dependent SMC3 acetylation."]
-- Mechanism, part 2 — stimulating Sororin's anti-Wapl activity: [PMID:41261216 "Through
-  chromatin fractionation and in vitro competitive MST analysis, we showed that RSMC
-  stimulates the anti-Wapl activity of Sororin."]
-- Regulation: [PMID:41261216 "Intriguingly, this interaction was enhanced by S-phase PARP
-  activity via RSMC PARylation, complementing SMC3 acetylation to ensure Sororin's timely
-  chromatin recruitment and anti-Wapl function."]
-- Localisation: [PMID:41261216 "Immunostaining revealed that RSMC was primarily distributed
-  in the nucleus as Sororin (Fig."]
+- Mechanism, part 1 — Sororin recruitment: [source: PMID:41261216 "Together, these data suggest that RSMC enhances the recruitment of Sororin to cohesin on chromatin during S phase in cooperation with ESCO1/2-dependent SMC3 acetylation."]
+- Mechanism, part 2 — stimulating Sororin's anti-Wapl activity: [source: PMID:41261216 "Through chromatin fractionation and in vitro competitive MST analysis, we showed that RSMC stimulates the anti-Wapl activity of Sororin."]
+- Regulation: [source: PMID:41261216 "Intriguingly, this interaction was enhanced by S-phase PARP activity via RSMC PARylation, complementing SMC3 acetylation to ensure Sororin's timely chromatin recruitment and anti-Wapl function."]
+- Localisation: [source: PMID:41261216 "Immunostaining revealed that RSMC was primarily distributed in the nucleus as Sororin (Fig."]
 
 ## The other half of the name: ribosome biogenesis
 
 The "R" in RSMC is not from this paper. C11orf98 was independently found as a component of
-human nucleoplasmic pre-60S particles: [PMID:37491604 "Two new human nuclear factors, L10K
-and C11orf98, were also identified."] UniProt models it in PDB 8INF at 3.0 A in complex with
+human nucleoplasmic pre-60S particles: [source: PMID:37491604 "Two new human nuclear factors, L10K and C11orf98, were also identified."] UniProt models it in PDB 8INF at 3.0 A in complex with
 the pre-60S ribosome and describes it as a possible distal functional ortholog of yeast
 Alb1. The cohesion paper acknowledges this and notes a difference from the yeast case:
-[PMID:41261216 "Nevertheless, human C11ORF98 binds 28S rRNA but not PA2G4 (Arx1 in yeast)
-(Zhang et al, 2023b)."]
+[source: PMID:41261216 "Nevertheless, human C11ORF98 binds 28S rRNA but not PA2G4 (Arx1 in yeast) (Zhang et al, 2023b)."]
 
 The earlier APEX proximity-labelling study is consistent: the top partners were the two
-major nucleolar chaperones, [PMID:28589727 "Two of the most robust C11orf98-associated
-proteins are nucleolin (NCL) and nucleophosmin (NPM1) (Figure 3C)."], and the microprotein
-localises to nucleoli, [PMID:28589727 "Furthermore, the FLAG-tagged C11orf98 microprotein
-overlaps entirely with the HA-tagged NPM1 in the nucleoli, providing additional evidence
-that NPM1 and the C11orf98 microprotein are likely to interact with each other."]
+major nucleolar chaperones, [source: PMID:28589727 "Two of the most robust C11orf98-associated proteins are nucleolin (NCL) and nucleophosmin (NPM1) (Figure 3C)."], and the microprotein
+localises to nucleoli, [source: PMID:28589727 "Furthermore, the FLAG-tagged C11orf98 microprotein overlaps entirely with the HA-tagged NPM1 in the nucleoli, providing additional evidence that NPM1 and the C11orf98 microprotein are likely to interact with each other."]
 
 So this gene has **two** proposed functions from two non-overlapping lines of work: a
 nucleolar/pre-60S ribosome assembly factor, and a nucleoplasmic cofactor for Sororin in

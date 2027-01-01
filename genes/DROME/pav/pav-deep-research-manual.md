@@ -13,13 +13,12 @@ and PubMed searches. Every claim carries inline provenance.
   (MKLP1_Arf_bdg, the KIF23 Arf6-binding domain), and PANTHER PTHR24115:SF600 "KINESIN-LIKE
   PROTEIN KIF23".
 - "pav encodes a kinesin-like protein, PAV-KLP, related to the mammalian MKLP-1"
-  [PMID:9585508 "pav encodes a kinesin-like protein, PAV-KLP, related
-  to the mammalian MKLP-1"].
+  [source: PMID:9585508 "pav encodes a kinesin-like protein, PAV-KLP, related to the mammalian MKLP-1"].
 
 ## Centralspindlin and cytokinesis (core function)
 
 - Pav-KLP with RacGAP50C/Tumbleweed forms the centralspindlin complex
-  [PMID:21187330 "the evolutionarily conserved centralspindlin complex, which is composed of a plus end–directed kinesin 6 protein, dubbed MKLP1 in mammals and Pavarotti kinesin-like protein (Pav-KLP) in Drosophila melanogaster"].
+  [source: PMID:21187330 "the evolutionarily conserved centralspindlin complex, which is composed of a plus end–directed kinesin 6 protein, dubbed MKLP1 in mammals and Pavarotti kinesin-like protein (Pav-KLP) in Drosophila melanogaster"].
   Affinity purification from S2 cells: "Pav-KLP pulled down RacGAP50C and vice versa" [PMID:21187330].
 - pav mutants: "cells of pav mutant embryos undergo normal anaphase but then develop an abnormal
   telophase spindle and fail to undertake cytokinesis"; Peanut, actin and Anillin mislocalize
@@ -27,8 +26,7 @@ and PubMed searches. Every claim carries inline provenance.
 - RNAi in S2 cells disrupts cytokinesis [PMID:12134082]; Pav is "essential for central spindle
   bundling during cytokinesis" [PMID:15958489].
 - RacGAP50C-Pav complexes are proposed to travel on cortical microtubules to the equator and
-  link to the RhoGEF Pebble [PMID:12530961 "RacGAP50C and its binding partner, the Pavarotti
-  kinesin-like protein, regulate microtubule bundling"].
+  link to the RhoGEF Pebble [source: PMID:12530961 "RacGAP50C and its binding partner, the Pavarotti kinesin-like protein, regulate microtubule bundling"].
 - Centralspindlin is required to maintain (not to initially recruit) myosin II at the furrow
   [PMID:16174742].
 - Live imaging of GFP-Pav-KLP: spindle, midzone, cortex and cleavage furrow; an ATP-binding

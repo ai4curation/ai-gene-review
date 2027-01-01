@@ -8,7 +8,7 @@
 
 - One independent 2006 deorphanization study measured direct high-affinity binding: “The binding of LPA to GPR92 was of high affinity (K(D) = 6.4 +/- 0.9 nM) and led to an increase in both phosphoinositide hydrolysis and cAMP production.” [PMID:16651401, abstract]
 - A second study found that “LPA induced concentration-dependent activation of G(12/13) and G(q) and increased cAMP levels.” It also detected “Specific [3H]LPA binding” only in membranes heterologously expressing GPR92. [PMID:16774927, abstract] These establish human-receptor capability in heterologous systems, not fixed branch weights in every native cell.
-- LPAR5 agonism is chemically broader than LPA alone. FPP and LPA activated both Gq/11 and Gs pathways, whereas N-arachidonylglycine activated only Gq/11. [PMID:18499677, abstract, “FPP and lysophosphatidic acid were able to activate both G(q/11)- and G(s)-mediated signaling pathways, whereas NAG activated only the G(q/11)-mediated signaling pathway.”]
+- LPAR5 agonism is chemically broader than LPA alone. FPP and LPA activated both Gq/11 and Gs pathways, whereas N-arachidonylglycine activated only Gq/11. [source: PMID:18499677 "FPP and lysophosphatidic acid were able to activate both G(q/11)- and G(s)-mediated signaling pathways, whereas NAG activated only the G(q/11)-mediated signaling pathway."] (abstract)
 - The comparative structure-activity series ranked agonists as “alkyl glycerol phosphate > LPA > farnesyl phosphates >> N-arachidonoylglycine.” [PMID:19366702, abstract] Thus FPP and NAG are assay-supported agonists, but the evidence does not establish them as universally dominant endogenous ligands.
 - Mutagenesis implicated ligand-contact residues in two studies. The 2008 work identified Thr97, Gly98, Phe101, and Arg267 for FPP/NAG responses; the 2009 work found that R2.60N abolished activation and H4.64E, R6.62A, and R7.32A strongly reduced it. [PMID:18499677; PMID:19366702]
 
@@ -21,7 +21,7 @@
 
 ## Tissue and species boundaries
 
-- The first human survey reported expression mainly in heart, placenta, spleen, brain, lung, and gut, with especially high expression in small-intestinal intraepithelial CD8+ cytotoxic T cells. [PMID:16651401, abstract, “It is the most abundant GPCR activated by LPA found in the small intestinal intraepithelial CD8+ cytotoxic T cells.”]
+- The first human survey reported expression mainly in heart, placenta, spleen, brain, lung, and gut, with especially high expression in small-intestinal intraepithelial CD8+ cytotoxic T cells. [source: PMID:16651401 "It is the most abundant GPCR activated by LPA found in the small intestinal intraepithelial CD8+ cytotoxic T cells."] (abstract)
 - Another survey found broad low expression with enrichment in small intestine, sensory dorsal-root ganglia, embryonic brain, and embryonic stem cells. [PMID:16774927, abstract]
 - The alternative-ligand study reported GPR92/TRPV1 colocalization “in mouse and human DRG.” [PMID:18499677, abstract] This is expression/localization evidence, not proof that every TRPV1-positive human sensory neuron uses the same ligand or downstream branch.
 - The reviewed UniProt record defines no `ALTERNATIVE PRODUCTS` section or curated functional variants. RefSeq lists two protein accessions, but the audited literature does not establish distinct isoform-specific receptor functions; transcript multiplicity must not be converted into isoform biology without direct evidence.
@@ -34,7 +34,7 @@
 
 ## Human platelet-lineage and disease contexts
 
-- Human platelet transcripts and pharmacology suggested an LPAR5 contribution, but antagonist inhibition alone was not fully receptor selective. [PMID:19366702, abstract, “Because LPA(5) transcripts are abundant in human platelets, we tested its antagonists on platelet activation and found that these non-lipid LPA(5) antagonists inhibit platelet activation.”]
+- Human platelet transcripts and pharmacology suggested an LPAR5 contribution, but antagonist inhibition alone was not fully receptor selective. [source: PMID:19366702 "Because LPA(5) transcripts are abundant in human platelets, we tested its antagonists on platelet activation and found that these non-lipid LPA(5) antagonists inhibit platelet activation."] (abstract)
 - Stronger receptor-selective evidence came from human megakaryocytic cells: “Knock-down of individual LPA receptors by siRNA showed that LPA-mediated activation of MK cells was mediated by LPA₅, but not by LPA₁₋₄,₆,₇.” [PMID:21106562, abstract]
 - Human plaque material also induced megakaryocytic-cell shape change that was inhibited after LPAR5 silencing. [PMID:21106562, abstract] This supports a platelet-lineage and atherosclerotic-plaque context, while direct genetic manipulation of mature anucleate platelets was not possible in that design.
 - In EBV-associated nasopharyngeal carcinoma, “we show that one of the LPA receptors, LPA receptor 5 (LPAR5), is down-regulated in primary NPC tissues and that this down-regulation promotes the LPA-induced migration of NPC cell lines.” [PMID:25294670, abstract] This disease result suggests a migration-suppressive role in that context, not a universal normal-tissue function.

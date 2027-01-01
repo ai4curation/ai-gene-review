@@ -2,7 +2,7 @@
 
 ## Core activity
 
-CLK3 is a dual-specificity CLK kinase. PMID:9637771 establishes that human hClk3 is nuclear, displays dual-specificity kinase activity, redistributes SR proteins, and can regulate alternative splicing of a model precursor mRNA [PMID:9637771, "the human Clk2 and Clk3 (hClk2 and 3) are also found within the nucleus and display dual-specificity kinase activity"].
+CLK3 is a dual-specificity CLK kinase. PMID:9637771 establishes that human hClk3 is nuclear, displays dual-specificity kinase activity, redistributes SR proteins, and can regulate alternative splicing of a model precursor mRNA [source: PMID:9637771 "the human Clk2 and Clk3 (hClk2 and 3) are also found within the nucleus and display dual-specificity kinase activity"].
 
 ## Isoforms and localization
 

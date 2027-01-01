@@ -11,12 +11,9 @@ NTF2-like extension (IPR032710 / SSF54427). Length matches the characterised M. 
 relatives SigI (290 aa) and SigJ (312 aa).
 
 **Group.** The NTF2-like (SnoaL-type) C-terminal extension is the hallmark of ECF41 sigma
-factors [PMID:22950025 "In contrast to other ECF σ factors, proteins of group ECF41 contain a
-large C-terminal extension, which is crucial for σ factor activity."]. PANTHER puts Q9KZ33 in
+factors [source: PMID:22950025 "In contrast to other ECF σ factors, proteins of group ECF41 contain a large C-terminal extension, which is crucial for σ factor activity."]. PANTHER puts Q9KZ33 in
 PTHR30173:SF43 "ECF RNA POLYMERASE SIGMA FACTOR SIGI-RELATED" together with M. tuberculosis SigI
-(P9WGH3), which is ECF41 [PMID:32180013 "Mtb-SigI belongs to the ECF41 family of sigma
-factor"]. Streptomyces carries several ECF41 copies [PMID:22950025 "Especially the genus
-Streptomyces contains large numbers of ECF41 σ factors with at least four copies per genome"].
+(P9WGH3), which is ECF41 [source: PMID:32180013 "Mtb-SigI belongs to the ECF41 family of sigma factor"]. Streptomyces carries several ECF41 copies [source: PMID:22950025 "Especially the genus Streptomyces contains large numbers of ECF41 σ factors with at least four copies per genome"].
 Group ECF41 membership is my inference, not stated by a source for SCO7099.
 
 **Evolutionary grounding of the IBA.** The GO:0016987 IBA comes from PTN001249270 seeded by
@@ -31,8 +28,7 @@ SigJ over ~270 aligned residues, including the C-terminal extension; pairwise id
 resolve the subfamily, so I rely on PANTHER's HMM placement.
 
 **Experimental data on SCO7099.** Only one: overexpression transformants could not be obtained
-[PMID:39264300 "Transformants were not obtained for three sigma factors: ... and SCO7099
-(unknown function)"]. Caution: the "SigI" in that paper is the S. coelicolor SigB-family factor,
+[source: PMID:39264300 "Transformants were not obtained for three sigma factors: ... and SCO7099 (unknown function)"]. Caution: the "SigI" in that paper is the S. coelicolor SigB-family factor,
 unrelated to M. tuberculosis ECF SigI. Sekurova et al. 2024 (PMID:39026318, cached) on deletions
 of conserved Streptomyces ECF genes does not mention SCO7099 or ECF41; not cited.
 

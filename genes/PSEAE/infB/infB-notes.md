@@ -6,14 +6,9 @@ Translation initiation factor IF-2, a TRAFAC translational GTPase (HAMAP MF_0010
 
 - Steiner-Mosonyi et al. 2004 (abstract only; no PMC full text): P. aeruginosa
   can initiate translation with both fMet-tRNAfMet and unformylated Met-tRNAfMet,
-  and its IF2 is required for the formylation-independent route [PMID:15385567
-  "Here we show that the Pseudomonas aeruginosa initiation factor IF-2 is
-  required for formylation-independent protein initiation in P. aeruginosa"].
+  and its IF2 is required for the formylation-independent route [source: PMID:15385567 "Here we show that the Pseudomonas aeruginosa initiation factor IF-2 is required for formylation-independent protein initiation in P. aeruginosa"].
   E. coli IF2 could not substitute; changing the charge of the aminoacyl-binding
-  cleft swapped the behaviour [PMID:15385567 "the E. coli IF-2 was made to
-  function in formylation-independent protein initiation in P. aeruginosa by
-  decreasing the positive charge potential of the cleft that binds the amino end
-  of the amino acid attached to the tRNA"]. This is genetic and
+  cleft swapped the behaviour [source: PMID:15385567 "the E. coli IF-2 was made to function in formylation-independent protein initiation in P. aeruginosa by decreasing the positive charge potential of the cleft that binds the amino end of the amino acid attached to the tRNA"]. This is genetic and
   structure-function evidence that PA IF2 acts directly in initiation, and
   supports GO:0006413 (and, by the cleft mutagenesis, initiator tRNA
   discrimination as part of the factor's own activity).

@@ -20,13 +20,10 @@ zinc finger (50-88), an NPXY motif (208-211), and four PDZ domains (233-318,
 339-422, 468-554, and 600-688). The most decisive study used full-length human
 LNX2 and a crystallized 20-147 Zn-RING-Zn module. Full-length LNX2 underwent
 UbcH5-dependent autoubiquitination, and human NUMB was directly
-polyubiquitinated [PMID:26451611, "We observed that human Numb acts as a substrate
-for FL-LNX2 and undergoes polyubiquitination (Figure 2A and 2B)."]. Mutation of
+polyubiquitinated [source: PMID:26451611 "We observed that human Numb acts as a substrate for FL-LNX2 and undergoes polyubiquitination (Figure 2A and 2B)."]. Mutation of
 the N-terminal zinc-binding motif abolished activity, establishing that the
 flanking zinc finger is integral to the catalytic module rather than an
-incidental metal-binding feature [PMID:26451611, "Collectively, these findings
-suggest that the N-terminal Zn finger motif is indispensable for the
-ubiquitination function of FL-LNX2."].
+incidental metal-binding feature [source: PMID:26451611 "Collectively, these findings suggest that the N-terminal Zn finger motif is indispensable for the ubiquitination function of FL-LNX2."].
 
 The isolated Zn-RING-Zn module and full-length LNX2 behave as dimers, but the
 dimer-disrupting Lys109Ala module retained autoubiquitination activity. Therefore
@@ -35,8 +32,7 @@ self-association is a mechanistic property, not an obligate catalytic complex.
 ## Scaffold and partner biology
 
 Lnx2 binds Numb/Numblike through NPXY motifs and oligomerizes through PDZ/PBM and
-RING interactions [PMID:11922143, "Lnx2 and the related Lnx1 are multimodular
-proteins that bind to Numb via their NPXY motifs."]. The source paper concludes
+RING interactions [source: PMID:11922143 "Lnx2 and the related Lnx1 are multimodular proteins that bind to Numb via their NPXY motifs."]. The source paper concludes
 that Lnx proteins may act as molecular scaffolds, but its cached abstract does
 not expose the construct species sufficiently to treat this as direct human
 experimental evidence.

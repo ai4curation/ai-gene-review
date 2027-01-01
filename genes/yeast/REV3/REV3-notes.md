@@ -20,56 +20,44 @@ Reviewed for issue 3963 (yeast DNA repair / chromatin project), translesion-synt
 ## What the protein is
 
 1504 residues, B-family (type-B) DNA polymerase, EC 2.7.7.7
-[file:yeast/REV3/REV3-uniprot.txt "RecName: Full=DNA polymerase zeta catalytic subunit"]. The
+[source: file:yeast/REV3/REV3-uniprot.txt "RecName: Full=DNA polymerase zeta catalytic subunit"]. The
 C-terminal domain carries the two conserved cysteine-rich metal modules of the B-family catalytic
 subunits: a CysA-type zinc finger at 1398–1417 and a CysB motif at 1446–1473
-[file:yeast/REV3/REV3-uniprot.txt "The CysB motif binds 1 4Fe-4S cluster and is required for the
-formation of polymerase complexes."]. Named for the *reversionless* phenotype: *rev* mutants were
+[source: file:yeast/REV3/REV3-uniprot.txt "The CysB motif binds 1 4Fe-4S cluster and is required for the formation of polymerase complexes."]. Named for the *reversionless* phenotype: *rev* mutants were
 isolated as strains that fail to mutate after UV
-[PMID:17248528 title "Mutants of yeast defective in mutation induced by ultraviolet light."].
+"Mutants of yeast defective in mutation induced by ultraviolet light." (PMID:17248528) (title).
 
 ## Core activity: an extender polymerase, not an inserter
 
 Pol ζ was defined as the Rev3–Rev7 complex with DNA polymerase activity that replicates past a
 cis-syn TT cyclobutane dimer at ~10% efficiency, ~10-fold better than Pol α
-[PMID:8658138 "The Rev3 and Rev7 proteins were shown to form a complex with DNA polymerase activity."].
+[source: PMID:8658138 "The Rev3 and Rev7 proteins were shown to form a complex with DNA polymerase activity."].
 
 Its mechanistic niche is **extension from a nucleotide another polymerase inserted opposite the
 lesion**, not the insertion step
-[file:yeast/REV3/REV3-uniprot.txt "Highly inefficient in incorporating nucleotides opposite the AP
-site, but efficiently extends from nucleotides, particularly an A, inserted opposite the lesion"].
+[source: file:yeast/REV3/REV3-uniprot.txt "Highly inefficient in incorporating nucleotides opposite the AP site, but efficiently extends from nucleotides, particularly an A, inserted opposite the lesion"].
 The cleanest demonstration is the (6-4) TT photoproduct, where Pol η inserts G opposite the 3′ T but
 cannot extend, and Pol ζ both extends from that G and inserts the correct A opposite the 5′ T
-[PMID:11313481 "DNA Polzeta, essential for UV induced mutagenesis, efficiently extends from the G
-residue inserted opposite the 3' T of the (6-4) TT lesion by Poleta, and Polzeta inserts the correct
-nucleotide A opposite the 5' T of the lesion."]. Conversely Pol ζ is *not* required for cis-syn TT
-dimer bypass in vivo [file:yeast/REV3/REV3-uniprot.txt "Not required for the bypass of T-T cyclobutane
-dimers (PubMed:10931348)."] — the in vitro bypass of PMID:8658138 is not the in vivo route for that
+[source: PMID:11313481 "DNA Polzeta, essential for UV induced mutagenesis, efficiently extends from the G residue inserted opposite the 3' T of the (6-4) TT lesion by Poleta, and Polzeta inserts the correct nucleotide A opposite the 5' T of the lesion."]. Conversely Pol ζ is *not* required for cis-syn TT
+dimer bypass in vivo [source: file:yeast/REV3/REV3-uniprot.txt "Not required for the bypass of T-T cyclobutane dimers (PubMed:10931348)."] — the in vitro bypass of PMID:8658138 is not the in vivo route for that
 lesion.
 
 Both the error-prone and the error-free faces of this are experimentally grounded in yeast, which is
 why GOA carries both children of translesion synthesis and why both are accepted here:
 
 - **Error-prone**: abasic-site bypass depends on *REV3/REV7/REV1*
-  [PMID:9765213 "The apn1Delta apn2Delta strain displays a highly elevated level of MMS-induced
-  mutagenesis, which is dependent on the REV3, REV7, and REV1 genes."]; 1,N6-ethenoadenine TLS drops
+  [source: PMID:9765213 "The apn1Delta apn2Delta strain displays a highly elevated level of MMS-induced mutagenesis, which is dependent on the REV3, REV7, and REV1 genes."]; 1,N6-ethenoadenine TLS drops
   to 15% of wild type in *rev3Δ*
-  [PMID:20388628 "translesion synthesis was reduced to 14 and 15% of the wild-type level in rev1 and
-  rev3 mutant cells, respectively"].
+  [source: PMID:20388628 "translesion synthesis was reduced to 14 and 15% of the wild-type level in rev1 and rev3 mutant cells, respectively"].
 - **Error-free**: thymine glycol, a frequent oxidative lesion, is bypassed predominantly accurately
   and Pol ζ is required for it
-  [PMID:12514101 "we present genetic and biochemical evidence for the requirement of yeast Polzeta
-  for predominantly error-free replication past thymine glycol (Tg), a DNA lesion formed frequently
-  by free radical attack."].
+  [source: PMID:12514101 "we present genetic and biochemical evidence for the requirement of yeast Polzeta for predominantly error-free replication past thymine glycol (Tg), a DNA lesion formed frequently by free radical attack."].
 
 ## The complex is four subunits, and GO's definition is two
 
 GOA's `GO:0016035` zeta DNA polymerase complex rows include IDAs from PMID:22711820 and PMID:23066099,
 both of which show the complex is **Rev3–Rev7–Pol31–Pol32**
-[PMID:22711820 "Here we show that yeast Polζ is a four-subunit enzyme containing Rev3, Rev7, Pol31,
-and Pol32; in this complex, association with Pol31/Pol32 is mediated via binding of the Rev3 C
-terminus to Pol31."], [PMID:23066099 "Herein, we show that Saccharomyces cerevisiae Pol ζ binds to the
-Pol31 and Pol32 subunits of Pol δ, forming a four-subunit Pol ζ(4) complex (Rev3-Rev7-Pol31-Pol32)."].
+[source: PMID:22711820 "Here we show that yeast Polζ is a four-subunit enzyme containing Rev3, Rev7, Pol31, and Pol32; in this complex, association with Pol31/Pol32 is mediated via binding of the Rev3 C terminus to Pol31."], [source: PMID:23066099 "Herein, we show that Saccharomyces cerevisiae Pol ζ binds to the Pol31 and Pol32 subunits of Pol δ, forming a four-subunit Pol ζ(4) complex (Rev3-Rev7-Pol31-Pol32)."].
 
 GO's text definition still reads "A heterodimeric DNA polymerase complex ... in which the subunits are
 Rev3p and Rev7p" (QuickGO/OLS, checked 2026-12-25). That is the pre-2012 view, and it is contradicted
@@ -82,18 +70,13 @@ mention Pol ζ(2) as the minimal catalytic core, not to split the class.
 
 The CysB [4Fe-4S] cluster is the subunit-recruitment switch, and it is **not annotated in GOA at all**
 — the only metal-binding row is a zinc one. Rev3 itself was assayed:
-[PMID:22119860 "we examined 55Fe binding to HA-tagged Rev3-CTD (amino acids 1374-1504). In this case,
-a significant amount of 55Fe (0.9 ± 0.3 pmol/g) was detected, which dropped to background values upon
-Nfs1 and Nbp35 depletion"], and independently
-[PMID:23066099 "A [4Fe-4S] cluster in Rev3 is essential for the formation of Pol ζ(4) and
-damage-induced mutagenesis."]. UniProt records the cofactor with experimental evidence
-[file:yeast/REV3/REV3-uniprot.txt "Binds 1 [4Fe-4S] cluster. {ECO:0000269|PubMed:22119860}"].
+[source: PMID:22119860 "we examined 55Fe binding to HA-tagged Rev3-CTD (amino acids 1374-1504). In this case, a significant amount of 55Fe (0.9 ± 0.3 pmol/g) was detected, which dropped to background values upon Nfs1 and Nbp35 depletion"], and independently
+[source: PMID:23066099 "A [4Fe-4S] cluster in Rev3 is essential for the formation of Pol ζ(4) and damage-induced mutagenesis."]. UniProt records the cofactor with experimental evidence
+[source: file:yeast/REV3/REV3-uniprot.txt "Binds 1 [4Fe-4S] cluster. {ECO:0000269|PubMed:22119860}"].
 Proposed as the review's one `NEW` row (`GO:0051539`).
 
 The zinc row (`GO:0008270`) comes from a proteome-wide computational survey
-[PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was
-identified using a bioinformatics analysis that combined global domain searches with local motif
-searches."], which is why it is RCA. The claim is nevertheless sound — UniProt places four Zn ligands
+[source: PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified using a bioinformatics analysis that combined global domain searches with local motif searches."], which is why it is RCA. The claim is nevertheless sound — UniProt places four Zn ligands
 in the CysA finger by similarity to Pol3 — but it is a structural/assembly role, hence non-core.
 
 ## Double-strand break repair: the synthesis step, not the pathway
@@ -105,16 +88,12 @@ catalytic subunit, a one-to-one ortholog of REV3 by the tree. So the propagation
 question is only the granularity. The fly gene's own experimental annotation is the **child** term
 `GO:0043150` "DNA synthesis involved in double-strand break repair via homologous recombination" (IMP,
 PMID:22532806, checked in QuickGO 2026-12-25)
-[PMID:22532806 "we found that homologous recombination is impaired in Drosophila lacking DNA
-polymerase zeta and, to a lesser extent, polymerase eta."].
+[source: PMID:22532806 "we found that homologous recombination is impaired in Drosophila lacking DNA polymerase zeta and, to a lesser extent, polymerase eta."].
 
 Yeast's own evidence points the same way and is unusually explicit about the distinction CLAUDE.md's
 participation test asks for: Rev3 does the error-prone *synthesis* during DSB repair but is
 dispensable for the recombination itself
-[PMID:9383049 "in strains deleted for rev3 this DSB-associated reversion of a nonsense mutation was
-greatly decreased"], [PMID:9383049 "However, rev3 strains showed no decrease in HO-stimulated
-recombination, implying that another DNA polymerase also functioned in recombinational repair of a
-DSB."]. Hence `MODIFY` → `GO:0043150`, with both the row's own (phylogenetic) evidence and
+[source: PMID:9383049 "in strains deleted for rev3 this DSB-associated reversion of a nonsense mutation was greatly decreased"], [source: PMID:9383049 "However, rev3 strains showed no decrease in HO-stimulated recombination, implying that another DNA polymerase also functioned in recombinational repair of a DSB."]. Hence `MODIFY` → `GO:0043150`, with both the row's own (phylogenetic) evidence and
 species-specific evidence supporting the deeper term, and the broader term over-stating the role.
 
 ## Localisation
@@ -128,7 +107,7 @@ HO-break-associated reversion) leaves no real doubt that it acts on nuclear DNA,
 accepted; the missing direct localisation is noted rather than used against them.
 
 Mitochondrial localisation rests on a single 2006 report
-[PMID:16452144 "both polymerase zeta and Rev1p were found to be localized in the mitochondria"], which
+[source: PMID:16452144 "both polymerase zeta and Rev1p were found to be localized in the mitochondria"], which
 also reports mtDNA point mutagenesis depending on Pol ζ. Rev3 has no annotated mitochondrial targeting
 sequence in the UniProt record. Kept as non-core (per `projects/ORGANELLES.md`: direct evidence from an
 assay that cannot resolve the sub-compartment, and a location peripheral to the core function), with

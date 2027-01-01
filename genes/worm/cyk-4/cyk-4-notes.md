@@ -4,7 +4,7 @@
 - Literature done manually (see cyk-4-deep-research-manual.md); no deep-research provider run.
 - Key decisions:
   - Bare protein binding with ZEN-4 (two rows) -> MODIFY to kinesin binding (GO:0019894)
-    [PMID:11782313 "The N terminus of CYK-4 binds the central region of ZEN-4, including the neck linker."].
+    [source: PMID:11782313 "The N terminus of CYK-4 binds the central region of ZEN-4, including the neck linker."].
   - Protein binding with ECT-2 -> REMOVE; GEF activator activity (GO:0160124) not justified because
     in vitro stimulation was not detected [PMID:26252513].
   - Diacylglycerol binding IEA -> MARK_AS_OVER_ANNOTATED; the RacGAP1 C1 domain is atypical and binds

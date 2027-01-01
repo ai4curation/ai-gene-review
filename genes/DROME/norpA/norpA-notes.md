@@ -13,8 +13,7 @@
 ### Decisions
 
 - Core MF: PIP2-PLC activity (GO:0004435) [PMID:7759511, PMID:2457447]. Second MF: GAP activity
-  toward Gq-alpha (GO:0005096) [PMID:10806481 "show that PLC functions as a GTPase-activating
-  protein (GAP)"; PMID:18184564].
+  toward Gq-alpha (GO:0005096) [source: PMID:10806481 "show that PLC functions as a GTPase-activating protein (GAP)"] (PMID:18184564).
 - Core BP: GO:0030265 PLC-activating opsin-mediated signaling pathway. GO:0007602
   (phototransduction) and GO:0071482 (cellular response to light) are refined to it.
 - GO:0007200 (PLC-activating GPCR pathway) is kept at that level. NORPA is also the
@@ -33,8 +32,7 @@
   largely dispensable for norpA degeneration, so it is marked over-annotated. Photoreceptor cell
   maintenance is kept as non-core.
 - Circadian rhythm (IGI with cry) is refined to GO:0043153 entrainment by photoperiod.
-- NEW: axon (GO:0030424). Immunostaining of photoreceptor axons in the lamina [PMID:22952921
-  "These results show that PLC, PKC, TRP and TRPL are present in photoreceptor axons."]. No NEW
+- NEW: axon (GO:0030424). Immunostaining of photoreceptor axons in the lamina [source: PMID:22952921 "These results show that PLC, PKC, TRP and TRPL are present in photoreceptor axons."]. No NEW
   process term for neurotransmitter release: the only evidence is a hypomorph phenotype, which
   does not meet the participation bar.
 

@@ -38,37 +38,29 @@ PMID:10699171 (Prakash et al. 2000) is the primary functional paper and is
 abstract-only in our cache (`full_text_available: false`), but the abstract states
 the separability directly:
 
-[PMID:10699171 "Mutation of a conserved arginine residue in the rhoGAP domain
-prevents the loss of stress fibers but has little effect on process outgrowth."]
+[source: PMID:10699171 "Mutation of a conserved arginine residue in the rhoGAP domain prevents the loss of stress fibers but has little effect on process outgrowth."]
 
-[PMID:10699171 "These results suggest that ARHGAP6 has two independent functions:
-one as a GAP with specificity for RhoA and the other as a cytoskeletal protein that
-promotes actin remodeling."]
+[source: PMID:10699171 "These results suggest that ARHGAP6 has two independent functions: one as a GAP with specificity for RhoA and the other as a cytoskeletal protein that promotes actin remodeling."]
 
 The mouse knockout of the rhoGAP domain alone is normal:
 
-[PMID:10699171 "Surprisingly, loss of the rhoGAP function of Arhgap6 does not cause
-any detectable phenotypic or behavioral abnormalities in the mutant mice."]
+[source: PMID:10699171 "Surprisingly, loss of the rhoGAP function of Arhgap6 does not cause any detectable phenotypic or behavioral abnormalities in the mutant mice."]
 
 **A third output, also GAP-independent, is established by the two missed papers.**
 ARHGAP6 binds and activates PLCδ1:
 
-[PMID:18434237 "ARHGAP6 protein bound PLC-delta1 and regulated its activity by
-masking the binding sites for inhibitory phospholipids."]
+[source: PMID:18434237 "ARHGAP6 protein bound PLC-delta1 and regulated its activity by masking the binding sites for inhibitory phospholipids."]
 
-[PMID:18434237 "Under in vitro conditions, ARHGAP6 protein activated PLC-delta1."]
+[source: PMID:18434237 "Under in vitro conditions, ARHGAP6 protein activated PLC-delta1."]
 
-[PMID:18434237 "The activity of PLC in cells overexpressing ARHGAP6 increased
-approximately 6-fold compared to control cells."]
+[source: PMID:18434237 "The activity of PLC in cells overexpressing ARHGAP6 increased approximately 6-fold compared to control cells."]
 
 and a second, independent lab shows that an ARHGAP6 output runs through PLC and
 survives loss of GAP function:
 
-[PMID:19038263 "ARHGAP6 effects were maintained when we introduced a dominant
-negative rho-GTPase, or ARHGAP6 devoid of rhoGAP function, indicating ARHGAP6
-regulation of HERG is independent of rho activation."]
+[source: PMID:19038263 "ARHGAP6 effects were maintained when we introduced a dominant negative rho-GTPase, or ARHGAP6 devoid of rhoGAP function, indicating ARHGAP6 regulation of HERG is independent of rho activation."]
 
-[PMID:19038263 "However, ARHGAP6 lost effectiveness when PLC was inhibited."]
+[source: PMID:19038263 "However, ARHGAP6 lost effectiveness when PLC was inhibited."]
 
 So the picture is one protein with a catalytic RhoA-GAP arm and **two** arms that do
 not need it.
@@ -78,8 +70,7 @@ not need it.
 The GAP-independent actin role is defined entirely by what it is *not* (not
 GAP-dependent) and by cell-biological observation: co-localisation with F-actin
 through an N-terminal region, and recruitment of F-actin into growing processes
-[PMID:10699171 "The ARHGAP6 protein co-localizes with actin filaments through an
-N-terminal domain and recruits F-actin into the growing processes."]. No direct
+[source: PMID:10699171 "The ARHGAP6 protein co-localizes with actin filaments through an N-terminal domain and recruits F-actin into the growing processes."]. No direct
 biochemical activity is demonstrated — no measured actin binding, no nucleation, no
 bundling, no capping. Attaching a GAP molecular function would contradict the very
 evidence that defines the role; attaching an invented structural or binding MF would
@@ -101,8 +92,7 @@ See `ARHGAP6-bioinformatics/RESULTS.md` (`check_arginine_finger.py`).
   The literature's "Arg85" is construct numbering; the offset is 197.
 - **ARHGAP6 RETAINS the arginine finger at R433.** Domain alignment to the anchor
   and UniProt's own `Arginine finger` SITE feature agree, and R433 is the residue
-  the literature mutates: [PMID:19038263 "Mutation of the conserved arginine at
-  position 433 to a glycine (R433G) abolishes the rhoGAP activity of ARHGAP6"].
+  the literature mutates: [source: PMID:19038263 "Mutation of the conserved arginine at position 433 to a glycine (R433G) abolishes the rhoGAP activity of ARHGAP6"].
   All 8 panel members agree between alignment and UniProt feature.
 - **The panel shows residue identity and curated activity are decoupled in both
   directions**, so retention on its own proves nothing:
@@ -116,8 +106,7 @@ What actually supports the GAP call is the functional evidence (the R433G mutant
 fails to clear stress fibres), not the residue. And because R433G is a clean
 loss-of-GAP reagent, it is also what makes the GAP-*independence* claims arguments
 from a working mutant rather than from a residue being present:
-[PMID:19038263 "expression of ARHGAP6R433G, like WT ARHGAP6, significantly reduced
-HERG current amplitude"].
+[source: PMID:19038263 "expression of ARHGAP6R433G, like WT ARHGAP6, significantly reduced HERG current amplitude"].
 
 ## 4. Three BHF-UCL annotations exist in UniProt and are missing from GOA
 
@@ -155,16 +144,12 @@ tier — "shown to bind RAC3 **and stimulate its GTPase activity**" — citing a
 paper, "Li et al. 2016", which resolves to PMID:26628301. That paper's only Rac3
 experiment is a co-IP:
 
-[PMID:26628301 "Co-immunoprecipitation assay was performed to validate the
-interaction between Arhgap6 and Rac3 (Ras-related C3 botulinum toxin substrate 3)."]
+[source: PMID:26628301 "Co-immunoprecipitation assay was performed to validate the interaction between Arhgap6 and Rac3 (Ras-related C3 botulinum toxin substrate 3)."]
 
 It never measures GTPase activity. Reactome's *other* ARHGAP6 event,
 R-HSA-8981637 ("RHOA GAPs"), is by contrast backed by Prakash et al. 2000
 (PMID:10699171) **and** Müller et al. 2020 (PMID:32203420), a family-wide
-substrate-specificity screen [PMID:32203420 "Through a family-wide characterization
-of substrate specificities, interactomes and localization, we reveal at the systems
-level how RhoGEFs and RhoGAPs contextualize and spatiotemporally control Rho
-signalling."].
+substrate-specificity screen [source: PMID:32203420 "Through a family-wide characterization of substrate specificities, interactomes and localization, we reveal at the systems level how RhoGEFs and RhoGAPs contextualize and spatiotemporally control Rho signalling."].
 
 **Action taken: ACCEPT, not REMOVE or MARK_AS_OVER_ANNOTATED.** The GO term
 `GO:0005096` is substrate-agnostic and ARHGAP6 genuinely enables it (for RhoA), so

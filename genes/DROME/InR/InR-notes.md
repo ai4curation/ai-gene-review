@@ -15,32 +15,32 @@
 ## Molecular identity and activity
 
 - Single insulin/IGF receptor of the fly; receptor for DILP1-7
-  [PMID:29491510 "with DILPs 1-7 interacting with a sole insulin-like receptor tyrosine kinase (DInR)"]
-  [PMID:37805602 "In Drosophila, this signalling engages seven insulin-like hormones (DILP1-7) and a single receptor (dmIR)."]
-- Processing: [PMID:7628438 "These subunits assemble into mature INR receptors with the structures alpha 2(beta 170)2 or alpha 2(beta 90)2."]
+  [source: PMID:29491510 "with DILPs 1-7 interacting with a sole insulin-like receptor tyrosine kinase (DInR)"]
+  [source: PMID:37805602 "In Drosophila, this signalling engages seven insulin-like hormones (DILP1-7) and a single receptor (dmIR)."]
+- Processing: [source: PMID:7628438 "These subunits assemble into mature INR receptors with the structures alpha 2(beta 170)2 or alpha 2(beta 90)2."]
   The beta170 form carries a ~60 kDa C-terminal extension; beta90 lacks it.
-- Ligand binding: [PMID:20974844 "Reciprocally, human insulin binds to the Drosophila insulin receptor and induces negative cooperativity as in the human receptor."]
-  [PMID:37805602 "However, dmIR binds three DILP5 molecules in a distinct arrangement, showing also dmIR-specific features."]
+- Ligand binding: [source: PMID:20974844 "Reciprocally, human insulin binds to the Drosophila insulin receptor and induces negative cooperativity as in the human receptor."]
+  [source: PMID:37805602 "However, dmIR binds three DILP5 molecules in a distinct arrangement, showing also dmIR-specific features."]
 - Ligand-activated tyrosine kinase:
-  [PMID:3934169 "We conclude that the insulin-binding and insulin-dependent protein tyrosine kinase activities of the mammalian insulin receptor are conserved in Drosophila."]
-  [PMID:29491510 "The synthetic DILP2 was shown to induce significant DInR phosphorylation and downstream signalling, with it being more potent than human insulin."]
-  [PMID:38071609 "We show that longevity-associated mutations reduce D-IR catalytic activity."]
+  [source: PMID:3934169 "We conclude that the insulin-binding and insulin-dependent protein tyrosine kinase activities of the mammalian insulin receptor are conserved in Drosophila."]
+  [source: PMID:29491510 "The synthetic DILP2 was shown to induce significant DInR phosphorylation and downstream signalling, with it being more potent than human insulin."]
+  [source: PMID:38071609 "We show that longevity-associated mutations reduce D-IR catalytic activity."]
   PANTHER extract: catalytic triad retained (K1405, N1524, D1537).
-- Substrate docking: [PMID:10455177 "INR beta-Myc co-immunoprecipitated a phosphoprotein of 170 kDa identified as insulin receptor substrate-1 (IRS-1), whereas INR betaDelta did not, suggesting that the site of interaction was within the carboxyl-terminal extension."]
-  Direct PI3K docking on beta170: [PMID:7628438 "Mammalian insulin stimulates tyrosine phosphorylation of both types of beta subunits, which in turn allows the beta 170, but not the beta 90 subunit, to bind directly to p85 SH2 domains of PI-3 kinase."]
+- Substrate docking: [source: PMID:10455177 "INR beta-Myc co-immunoprecipitated a phosphoprotein of 170 kDa identified as insulin receptor substrate-1 (IRS-1), whereas INR betaDelta did not, suggesting that the site of interaction was within the carboxyl-terminal extension."]
+  Direct PI3K docking on beta170: [source: PMID:7628438 "Mammalian insulin stimulates tyrosine phosphorylation of both types of beta subunits, which in turn allows the beta 170, but not the beta 90 subunit, to bind directly to p85 SH2 domains of PI-3 kinase."]
   In a chimeric receptor this did not increase PI3K binding over human IR
-  [PMID:7711018 "The chimeric drosophila receptors did not bind more phosphatidylinositol 3-kinase than the human IR"].
-- Negative regulation of the receptor: PTP61F/Dock dephosphorylate InR [PMID:21707536 "We demonstrate that the PTP1B orthologue PTP61F dephosphorylates the Drosophila IR in S2 cells in vitro and attenuates IR-induced eye overgrowth in vivo."]; Lar associates with InR in the lymph gland niche [PMID:31784462].
+  [source: PMID:7711018 "The chimeric drosophila receptors did not bind more phosphatidylinositol 3-kinase than the human IR"].
+- Negative regulation of the receptor: PTP61F/Dock dephosphorylate InR [source: PMID:21707536 "We demonstrate that the PTP1B orthologue PTP61F dephosphorylates the Drosophila IR in S2 cells in vitro and attenuates IR-induced eye overgrowth in vivo."]; Lar associates with InR in the lymph gland niche [PMID:31784462].
 
 ## Biological roles (mostly from mutant phenotypes)
 
-- Growth: [PMID:11250149 "We demonstrate that varying the activity of the Drosophila insulin receptor homolog (DInr) during development regulates organ size by changing cell size and cell number in a cell-autonomous manner."]
-  [PMID:8603594 "The growth deficiency appears to be due to a reduction in cell number, suggesting a role for inr in regulation of cell proliferation during development."]
+- Growth: [source: PMID:11250149 "We demonstrate that varying the activity of the Drosophila insulin receptor homolog (DInr) during development regulates organ size by changing cell size and cell number in a cell-autonomous manner."]
+  [source: PMID:8603594 "The growth deficiency appears to be due to a reduction in cell number, suggesting a role for inr in regulation of cell proliferation during development."]
   Temporal/organ-specific requirements and allometry [PMID:16086608]; prothoracic gland growth sets critical weight [PMID:16182527].
-- Lifespan: [PMID:11292875 "We describe a heteroallelic, hypomorphic genotype of mutant InR, which yields dwarf females with up to an 85% extension of adult longevity and dwarf males with reduced late age-specific mortality."]
-- Metabolism: [PMID:16086608 "Reducing Inr activity after pupariation results in an approximate doubling of free-sugar concentration"];
+- Lifespan: [source: PMID:11292875 "We describe a heteroallelic, hypomorphic genotype of mutant InR, which yields dwarf females with up to an 85% extension of adult longevity and dwarf males with reduced late age-specific mortality."]
+- Metabolism: [source: PMID:16086608 "Reducing Inr activity after pupariation results in an approximate doubling of free-sugar concentration"];
   nutrition coupling [PMID:11832249]; fat body adiposity [PMID:19822665]; oenocyte fasting response [PMID:25472843].
-- Axon guidance (chico-independent): [PMID:12702880 "DInR functions as a guidance receptor for the adapter protein Dock/Nck."]
+- Axon guidance (chico-independent): [source: PMID:12702880 "DInR functions as a guidance receptor for the adapter protein Dock/Nck."]
 - Stem cells and niches: female GSC niche [PMID:19136634, PMID:29549109], GSC division [PMID:19336466], male GSCs [PMID:19384053], ISCs [PMID:25367037], NSC reactivation [PMID:30245208], lymph gland [PMID:22510984, PMID:31784462].
 - Many other rows (sleep, remating, diapause, feeding, wound healing, border cell migration) are tissue-specific outputs of IIS from mutant/RNAi data.
 
@@ -51,7 +51,7 @@
   response to anoxia, peptide hormone secretion, cholesterol homeostasis screen, tracheal screen)
   were MARK_AS_OVER_ANNOTATED. Tissue-specific outputs of InR signalling were KEEP_AS_NON_CORE.
 - PMID:24068890 (full text) shows activation of InR/PI3K/TOR inhibits ddaC dendrite pruning:
-  [PMID:24068890 "activation of the InR/PI3K/TOR pathway alone is sufficient to inhibit ddaC dendrite pruning"].
+  [source: PMID:24068890 "activation of the InR/PI3K/TOR pathway alone is sufficient to inhibit ddaC dendrite pruning"].
   The GOA row "positive regulation of neuron remodeling" was MODIFIED to negative regulation (GO:1904800).
 - PMID:28829944 abstract says TORC1 activation in the eye second mitotic wave is independent of
   insulin; the row (positive regulation of TORC1 signaling) was kept as non-core on general pathway

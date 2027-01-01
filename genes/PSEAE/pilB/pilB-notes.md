@@ -14,27 +14,14 @@ reading of the cached publications, PubMed and the UniProt entry.
 
 ## Function
 
-- pilB, pilC and pilD are needed to make pili [PMID:1971619 "This report
-  describes three novel genes necessary for the formation of pili."].
+- pilB, pilC and pilD are needed to make pili [source: PMID:1971619 "This report describes three novel genes necessary for the formation of pili."].
   PilB function is restricted to pilus biogenesis, unlike PilD
-  [PMID:1671384 "The function of the other two accessory proteins, PilB and
-  PilC, appears to be restricted to pilus biogenesis"].
-- Purified PilB is an ATPase [PMID:18174131 "Assay of purified 6xHis-tagged
-  PilB, PilT and PilU from P. aeruginosa showed that all three proteins have
-  ATPase activities in vitro."]; it powers extension [PMID:18174131 "PilB and
-  PilT are bipolar proteins belonging to the secretion NTPase superfamily, and
-  power pilus extension and retraction, respectively"]; Walker A/B mutations
-  abolish twitching [PMID:18174131 "Mutation of conserved WA or WB residues in
-  any of the three ATPases abrogated twitching motility"].
-- Bipolar, cytoplasmic, PilC-dependent localization [PMID:15659660 "YFP-PilB
-  exhibited diffuse cytoplasmic localization in a pilC mutant, suggesting that
-  PilC is required for polar localization of PilB"].
-- Phage D3112 Tip binds and inhibits PilB [PMID:25049409 "Tip interacts with
-  and blocks the activity of bacterial-encoded PilB, the TFP
-  assembly/extension ATPase"].
-- PilB is the only extension motor [PMID:33593905 "PilB is the only known
-  extension motor, PilT is considered the primary retraction motor, and PilU
-  has been shown to affect retraction"].
+  [source: PMID:1671384 "The function of the other two accessory proteins, PilB and PilC, appears to be restricted to pilus biogenesis"].
+- Purified PilB is an ATPase [source: PMID:18174131 "Assay of purified 6xHis-tagged PilB, PilT and PilU from P. aeruginosa showed that all three proteins have ATPase activities in vitro."]; it powers extension [source: PMID:18174131 "PilB and PilT are bipolar proteins belonging to the secretion NTPase superfamily, and power pilus extension and retraction, respectively"]; Walker A/B mutations
+  abolish twitching [source: PMID:18174131 "Mutation of conserved WA or WB residues in any of the three ATPases abrogated twitching motility"].
+- Bipolar, cytoplasmic, PilC-dependent localization [source: PMID:15659660 "YFP-PilB exhibited diffuse cytoplasmic localization in a pilC mutant, suggesting that PilC is required for polar localization of PilB"].
+- Phage D3112 Tip binds and inhibits PilB [source: PMID:25049409 "Tip interacts with and blocks the activity of bacterial-encoded PilB, the TFP assembly/extension ATPase"].
+- PilB is the only extension motor [source: PMID:33593905 "PilB is the only known extension motor, PilT is considered the primary retraction motor, and PilU has been shown to affect retraction"].
 - UniProt records FimX stimulation of PilB ATPase (PubMed:28854278) and PilC
   interaction (PubMed:23413032); not cached here, used only via the UniProt
   curated text.

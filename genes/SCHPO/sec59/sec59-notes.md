@@ -37,11 +37,11 @@ Polypren_kinase domain (IPR032974).
 
 Evolutionary grounding:
 - PANTHER: PTHR13205:SF15 (DOLICHOL KINASE), the same subfamily as S. cerevisiae SEC59 (P20048, 519 aa)
-  and human DOLK (Q9UPQ8, 538 aa) [file:interpro/panther/PTHR13205/PTHR13205-entries.csv "sec59,504,PTHR13205:SF15,DOLICHOL KINASE"].
+  and human DOLK (Q9UPQ8, 538 aa) [source: file:interpro/panther/PTHR13205/PTHR13205-entries.csv "sec59,504,PTHR13205:SF15,DOLICHOL KINASE"].
 - PAINT node PTN000324722 (taxon:2759) carries GO:0004168, GO:0005789 and GO:0043048 by IBD, seeded by
   SGD:S000004615 (SEC59), Q9UPQ8 (DOLK), Q38DD5 and AT3G45040. Transfer of activity to pombe is therefore
   phylogenetically grounded, not best-hit based.
-- Donor biochemistry: [PMID:1323123 "However, dolichol kinase activity was greatly decreased."];
+- Donor biochemistry: [source: PMID:1323123 "However, dolichol kinase activity was greatly decreased."];
   Dol-P drops to <10% at restrictive temperature and Dol-P-Man synthesis is rescued by exogenous Dol-P.
   [PMID:12213788] human DOLK complements sec59-1 and separates dolichol from DAG kinase activity.
 - Pombe-specific evidence: only the proteome-wide YFP localization (PMID:16823372; ER), curated by UniProt

@@ -28,16 +28,11 @@ No deep-research file exists. The review uses the cached primary literature belo
 ### Literature (read from cache)
 
 - [PMID:14565974 Offenhauser 2004, full text] Human EPS8L2: directly binds F-actin
-  ["eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"]; immunocomplexes
-  have Rac-GEF activity ["Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes
-  displayed RacGEF activity"]; enriched in PDGF-induced ruffles; rescues ruffling in eps8-/- MEFs
-  ["Ectopic expression of eps8, eps8L1, or eps8L2, but not of eps8L3, restored ruffling formation,
-  in response to growth factor stimulation, in eps8 null MEFs"].
-- [PMID:23918390 Furness 2013, full text] Mouse Eps8L2 at stereocilia tips ["Immunofluorescence
-  showed that Eps8L2 was expressed at the tips of cochlear hair cell stereocilia"]; KO causes
-  progressive hearing loss with hair-bundle deterioration ["We conclude that Eps8L2 is required for
-  the long-term maintenance of the staircase structure and mechanosensory function of auditory hair
-  bundles."]. Localization independent of Eps8 and myosin XVa.
+  [source: PMID:14565974 "eps8, eps8L1, and L2, but not eps8L3 could directly associate to F-actin"]; immunocomplexes
+  have Rac-GEF activity [source: PMID:14565974 "Eps8-, eps8L1-, and eps8L2-, but not eps8L3-containing immunocomplexes displayed RacGEF activity"]; enriched in PDGF-induced ruffles; rescues ruffling in eps8-/- MEFs
+  [source: PMID:14565974 "Ectopic expression of eps8, eps8L1, or eps8L2, but not of eps8L3, restored ruffling formation, in response to growth factor stimulation, in eps8 null MEFs"].
+- [PMID:23918390 Furness 2013, full text] Mouse Eps8L2 at stereocilia tips [source: PMID:23918390 "Immunofluorescence showed that Eps8L2 was expressed at the tips of cochlear hair cell stereocilia"]; KO causes
+  progressive hearing loss with hair-bundle deterioration [source: PMID:23918390 "We conclude that Eps8L2 is required for the long-term maintenance of the staircase structure and mechanosensory function of auditory hair bundles."]. Localization independent of Eps8 and myosin XVa.
 - [PMID:26282398 Dahmani 2015] Human homozygous EPS8L2 frameshift, childhood-onset progressive
   deafness (one family).
 

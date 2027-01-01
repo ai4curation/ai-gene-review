@@ -8,12 +8,12 @@ PMID:18086184 shared claim — and it turns out not to belong to that claim at a
 PMID:18086184 (Llamas *et al.* 2008) characterises five cell-surface signalling systems.
 Each such system has three parts:
 
-`[PMID:18086184 "an outer membrane-localized TonB-dependent receptor (TonB-dependent transducer), a cytoplasmic membrane-localized antisigma factor and an extracytoplasmic function (ECF) sigma factor"]`
+[source: PMID:18086184 "an outer membrane-localized TonB-dependent receptor (TonB-dependent transducer), a cytoplasmic membrane-localized antisigma factor and an extracytoplasmic function (ECF) sigma factor"]
 
 The abstract names the sigma factors and, separately, names this system's three genes:
 
-- `[PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed"]`
-- `[PMID:18086184 "the PA1912-PA1911-PA1910 (designated FemI-FemR-FemA in this work) signalling system"]`
+- [source: PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed"]
+- [source: PMID:18086184 "the PA1912-PA1911-PA1910 (designated FemI-FemR-FemA in this work) signalling system"]
 
 So in this paper's own nomenclature **PA1912 = FemI = the ECF sigma factor** and
 **PA1910 = FemA = the TonB-dependent transducer**. Our `femA` is Q9I2J4 = PA1910, the
@@ -49,14 +49,14 @@ assignment, and femA's record.
 
 femA is 804 residues and its record is unambiguous:
 
-- `[file:PSEAE/femA/femA-uniprot.txt "Belongs to the TonB-dependent receptor family."]`
+- [source: file:PSEAE/femA/femA-uniprot.txt "Belongs to the TonB-dependent receptor family."]
   — from PROSITE-ProRule `PRU01360` and `RuleBase:RU003357`, both curated UniRule systems.
-- `[file:PSEAE/femA/femA-uniprot.txt "Cell outer membrane"]`,
-  `[file:PSEAE/femA/femA-uniprot.txt "Multi-pass membrane protein"]`
-- `[file:PSEAE/femA/femA-uniprot.txt "DR   Pfam; PF07715; Plug; 1."]` — the plug domain that
+- [source: file:PSEAE/femA/femA-uniprot.txt "Cell outer membrane"],
+  [source: file:PSEAE/femA/femA-uniprot.txt "Multi-pass membrane protein"]
+- [source: file:PSEAE/femA/femA-uniprot.txt "Pfam; PF07715; Plug; 1."] — the plug domain that
   occludes the β-barrel until a ligand is bound.
-- `[file:PSEAE/femA/femA-uniprot.txt "DR   Pfam; PF07660; STN; 1."]` and
-  `[file:PSEAE/femA/femA-uniprot.txt "DR   InterPro; IPR011662; Secretin/TonB_short_N."]` —
+- [source: file:PSEAE/femA/femA-uniprot.txt "Pfam; PF07660; STN; 1."] and
+  [source: file:PSEAE/femA/femA-uniprot.txt "InterPro; IPR011662; Secretin/TonB_short_N."] —
   the signalling domain that distinguishes a TonB-dependent **transducer** from a plain
   receptor. This is the domain that makes FemA the sensing component of the Fem system, and
   it is why the signalling-receptor and iron-regulation rows below are kept.
@@ -91,7 +91,7 @@ a particularly well-grounded node.
 part of the swap, since regulation sounds like the sigma factor's job, but the transducer
 does part of that work: it binds the siderophore and transmits the signal inward, which is
 what initiates the regulatory cascade. The paper's result for this system is about exactly
-that — `[PMID:18086184 "is involved in the utilization of these heterologous siderophores"]` —
+that — [source: PMID:18086184 "is involved in the utilization of these heterologous siderophores"] —
 and the STN domain is the structural basis for it. This is why femA gets a second core
 function for signalling rather than only the transport one.
 

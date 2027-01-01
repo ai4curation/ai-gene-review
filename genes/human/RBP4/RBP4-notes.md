@@ -6,15 +6,11 @@ RBP4 is the plasma retinol-binding protein, a secreted lipocalin made mainly by
 hepatocytes (also adipocytes). It binds one all-trans-retinol in its calyx and carries
 it in blood as a 1:1 complex with transthyretin (TTR), which keeps the 21 kDa protein
 from glomerular filtration. At target cells it docks to the receptor STRA6, which
-moves retinol into the cell [PMID:17255476 "STRA6 binds to RBP with high affinity and
-has robust vitamin A uptake activity from the vitamin A-RBP complex"; PMID:22665496
-"The plasma membrane protein STRA6 transports vitamin A from its blood carrier retinol
-binding protein (RBP) into cells"]. RBP4 itself is a soluble carrier, not a membrane
+moves retinol into the cell [source: PMID:17255476 "STRA6 binds to RBP with high affinity and has robust vitamin A uptake activity from the vitamin A-RBP complex"] [source: PMID:22665496 "The plasma membrane protein STRA6 transports vitamin A from its blood carrier retinol binding protein (RBP) into cells"]. RBP4 itself is a soluble carrier, not a membrane
 transporter.
 
 - Rbp4-null mice: low serum retinol, impaired vision at weaning, hepatic stores cannot
-  be mobilized [PMID:10469643 "Retinol-binding protein (RBP) is the sole specific
-  transport protein for retinol (vitamin A) in the circulation"]. The eye depends
+  be mobilized [source: PMID:10469643 "Retinol-binding protein (RBP) is the sole specific transport protein for retinol (vitamin A) in the circulation"]. The eye depends
   more than other tissues on RBP-bound retinol [PMID:12484775].
 - Human loss of function (Ile41Asn/Gly74Asp compound heterozygotes; c.111+1G>A
   homozygotes): undetectable serum RBP, about one sixth of normal retinol, night

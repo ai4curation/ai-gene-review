@@ -21,8 +21,7 @@ Yes, and they are now cited from the donor's own experiments rather than from Un
 `GO:0098978`, `GO:0099575`, `GO:2000300` by Ensembl Compara from mouse Q9CZV8, plus the
 GOC inter-ontology `GO:0098793`) all trace to PMID:17803915, where mouse SCRAPPER forms an
 SCF with Skp1/Cullin1 in brain, binds the RIM1 C2B domain directly, ubiquitinates it, and
-restrains vesicle release [PMID:17803915 "Thus, SCRAPPER has an essential function in
-regulating proteasome-mediated degradation of RIM1 required for synaptic tuning."]. Human
+restrains vesicle release [source: PMID:17803915 "Thus, SCRAPPER has an essential function in regulating proteasome-mediated degradation of RIM1 required for synaptic tuning."]. Human
 and mouse are one-to-one orthologs sharing the CAAX motif, so the transfer is sound.
 
 They stay KEEP_AS_NON_CORE, not ACCEPT, because nothing has been shown for the human
@@ -36,9 +35,7 @@ supports it. It remains in `description` and as an explicit open question. Mouse
 
 - **VPS34 axis cited from the paper.** PMID:25593308 was already cached (and already cited
   by the mouse review) but the human review supported the VPS34 core function only through
-  the Falcon report's DOI lead. Now cited directly [PMID:25593308 "Here we show that FBXL20
-  regulates the abundance of Vps34 through SCF complex-mediated ubiquitination and
-  proteasomal degradation in a phosphorylation-dependent manner."]. The report's T159
+  the Falcon report's DOI lead. Now cited directly [source: PMID:25593308 "Here we show that FBXL20 regulates the abundance of Vps34 through SCF complex-mediated ubiquitination and proteasomal degradation in a phosphorylation-dependent manner."]. The report's T159
   framing checks out; the paper attributes that phosphorylation to CDK1.
 - **Protein binding policy.** Five bare `GO:0005515` rows were KEEP_AS_NON_CORE. The four
   high-throughput SKP1 rows are REMOVE; the PR55alpha/PPP2R2A row (PMID:34731788) is MODIFY

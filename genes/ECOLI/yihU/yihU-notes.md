@@ -10,9 +10,7 @@ kinetics paper (Sharma et al. 2020, ACS Catal, DOI 10.1021/acscatal.9b04427) has
 its results are used only through UniProt's curated text (Ref.6, ECO:0000269).
 
 - SLA reductase is the fourth sulfo-EMP reaction [PMID:24463506].
-- kcat 332 s-1, KM 0.3 mM for SLA [PMID:41676062 "exhibits high catalytic proficiency
-  (kcat = 332 ± 9 s−1, KM = 0.3 ± 0.038 mM, kcat/KM = 1,090 ± 120 mM−1 s−1) for SLA
-  reduction (Sharma et al., 2020)"].
+- kcat 332 s-1, KM 0.3 mM for SLA [source: PMID:41676062 "exhibits high catalytic proficiency (kcat = 332 ± 9 s−1, KM = 0.3 ± 0.038 mM, kcat/KM = 1,090 ± 120 mM−1 s−1) for SLA reduction (Sharma et al., 2020)"].
 - NADH-dependent SSA -> GHB reduction in vitro; deletion reduces tolerance to exogenous
   SSA [PMID:19372223]. UniProt (Ref.6): 42,000-fold greater efficiency for SLA than SSA.
 - Homotetramer, dimer of dimers [UniProt SUBUNIT, PubMed:19372223, Ref.6].

@@ -11,20 +11,18 @@ conserved kinetoplastid KMP11 family. The protein was originally discovered as a
 lipophosphoglycan-associated protein and purified from promastigote membranes;
 immunoblotting of subcellular fractions plus surface radioiodination placed the
 protein at the promastigote cell surface membrane, with copy number similar to
-that of lipophosphoglycan [PMID:7826346 "showed this molecule to be associated
-with the promastigote cell surface membrane"].
+that of lipophosphoglycan [source: PMID:7826346 "showed this molecule to be associated with the promastigote cell surface membrane"].
 
 The cloned KMP-11 sequence encodes a small, strongly amphipathic, alpha-helical
 membrane-associated protein. Purified KMP-11 could release carboxyfluorescein
 from liposomes, supporting a direct interaction with lipid bilayers and raising
 the early model that KMP-11 helps regulate the parasite pellicular membrane
-[PMID:7826347 "Evidence in support of KMP-11 association with lipid bilayers"].
+[source: PMID:7826347 "Evidence in support of KMP-11 association with lipid bilayers"].
 
 KMP-11 is also a prominent antigen. A 1994 study showed that purified L.
 donovani KMP-11 strongly stimulates lymph-node cells from primed mice, and that
 primed purified T cells require macrophage antigen presentation before they
-respond to KMP-11 [PMID:7927770 "Primed purified T cells required antigen
-presentation"]. This supports host immune recognition of KMP-11, but not a GO
+respond to KMP-11 [source: PMID:7927770 "Primed purified T cells required antigen presentation"]. This supports host immune recognition of KMP-11, but not a GO
 annotation in which the parasite protein itself executes a defense response or
 directly regulates cell-population proliferation.
 
@@ -32,7 +30,7 @@ Recent direct L. donovani work identified a core infection role. Sannigrahi et
 al. found KMP-11 at the Leishmania surface, showed that the protein forms
 oligomers bridging L. donovani and host macrophage membranes, and generated
 KMP-11 knockout parasites with severe macrophage attachment and invasion
-defects [PMID:39482488 "forms oligomers that bridge LD and host macrophage"].
+defects [source: PMID:39482488 "forms oligomers that bridge LD and host macrophage"].
 The paper connects this entry defect to cholesterol quenching from the host
 macrophage plasma membrane and to KMP-11-mediated membrane fluidity changes.
 

@@ -6,11 +6,11 @@
 
 ## Core function
 - Catalyzes co-translational Nt-acetylation of protein N-terminal methionine residues retained before hydrophobic/bulky residues (Met-Leu, Met-Ile, Met-Phe, Met-Trp, Met-Tyr).
-  [PMID:19398576 "hMak3 acetylates Met-Leu protein N termini in vitro, suggesting a model in which the human NatC complex functions in cotranslational N-terminal acetylation"]
-- NatC associates with ribosomes (cotranslational action). [PMID:19398576 "This complex associates with ribosomes"]
-- Nt-acetylation by NatC shields proteins from degradation. [PMID:37891180 title "N-terminal acetylation shields proteins from degradation and promotes age-dependent motility and longevity"]
-- ARL8B is an in vivo NatC substrate; NAA30 KD alters hArl8b localization. [PMID:19398576 "Knockdown of hMAK3 alters the subcellular localization of the Arf-like GTPase hArl8b, supporting that hArl8b is a hMak3 substrate in vivo"]
-- NatC KD -> p53-dependent apoptosis. [PMID:19398576 "knockdown of NatC subunits results in p53-dependent cell death"]
+  [source: PMID:19398576 "hMak3 acetylates Met-Leu protein N termini in vitro, suggesting a model in which the human NatC complex functions in cotranslational N-terminal acetylation"]
+- NatC associates with ribosomes (cotranslational action). [source: PMID:19398576 "This complex associates with ribosomes"]
+- Nt-acetylation by NatC shields proteins from degradation. "N-terminal acetylation shields proteins from degradation and promotes age-dependent motility and longevity" (PMID:37891180) (title)
+- ARL8B is an in vivo NatC substrate; NAA30 KD alters hArl8b localization. [source: PMID:19398576 "Knockdown of hMAK3 alters the subcellular localization of the Arf-like GTPase hArl8b, supporting that hArl8b is a hMak3 substrate in vivo"]
+- NatC KD -> p53-dependent apoptosis. [source: PMID:19398576 "knockdown of NatC subunits results in p53-dependent cell death"]
 
 ## Localization
 - Cytoplasm (ribosome-associated); also reported nucleus (PMID:25732826, PMID:19398576). Cytosol IDA (HPA).

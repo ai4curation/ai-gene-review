@@ -7,12 +7,12 @@ HBS1L is the **GTPase subunit of the Pelota-HBS1L (Dom34-Hbs1) complex**. It del
 (eRF1-like) to the A site of stalled ribosomes and, via GTP hydrolysis, licenses PELO/ABCE1-driven
 subunit dissociation (ribosome disassembly) in no-go and non-stop decay.
 
-- [file:human/HBS1L/HBS1L-uniprot.txt "GTPase component of the Pelota-HBS1L complex, a complex that recognizes stalled ribosomes and triggers the No-Go Decay (NGD) pathway"]
-- [file:human/HBS1L/HBS1L-uniprot.txt "Component of the Pelota-HBS1L complex, also named Dom34-Hbs1 complex, composed of PELO and HBS1L"]
+- [source: file:human/HBS1L/HBS1L-uniprot.txt "GTPase component of the Pelota-HBS1L complex, a complex that recognizes stalled ribosomes and triggers the No-Go Decay (NGD) pathway"]
+- [source: file:human/HBS1L/HBS1L-uniprot.txt "Component of the Pelota-HBS1L complex, also named Dom34-Hbs1 complex, composed of PELO and HBS1L"]
 - [PMID:21448132] dissociation of stalled complexes by Pelota/Hbs1/ABCE1.
 - [PMID:27863242] cryo-EM defines the complex on stalled ribosomes.
 - [PMID:23667253] Hbs1-Dom34 in non-stop mRNA decay.
-- [PMID:9872408 "The product of the mammalian orthologue of the Saccharomyces cerevisiae HBS1 gene is phylogenetically related to eukaryotic release factor 3 (eRF3) but does not carry eRF3-like activity"] — original characterization: GTP-binding, translation-related, eRF3-like but NO eRF3 (release) activity. NOTE: this paper's TAS annotations for GTP binding / translation / signal transduction are coarse.
+- "The product of the mammalian orthologue of the Saccharomyces cerevisiae HBS1 gene is phylogenetically related to eukaryotic release factor 3 (eRF3) but does not carry eRF3-like activity" (PMID:9872408) — original characterization: GTP-binding, translation-related, eRF3-like but NO eRF3 (release) activity. NOTE: this paper's TAS annotations for GTP binding / translation / signal transduction are coarse.
 
 ## Isoforms
 - Isoform 2 (Q9Y450-2, "HBS1LV3", short splice form) links the **SKI complex and the cytoplasmic exosome** (direct SKIC2 and EXOSC3 binding) [PMID:28204585; PMID:20531386 (human exosome interactions)]. This is a distinct, isoform-specific scaffolding role.

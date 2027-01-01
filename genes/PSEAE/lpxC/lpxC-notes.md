@@ -8,7 +8,7 @@ PMC has no full-text XML for PMC178929.
 
 ### Literature
 
-- [PMID:9068651 "We devised a novel, rapid, and reproducible assay for the deacetylase which facilitated purification of the enzyme in three steps."]
+- [source: PMID:9068651 "We devised a novel, rapid, and reproducible assay for the deacetylase which facilitated purification of the enzyme in three steps."]
   Recombinant P. aeruginosa LpxC is soluble, EDTA-sensitive and reactivated by metal. UniProt cites
   the paper (ECO:0000269) for function, catalytic activity and Zn cofactor.
 

@@ -3,8 +3,8 @@
 Evidence journal (no paid deep research run; built from UniProt and cached abstracts).
 
 - Activity: acetylornithine aminotransferase, EC 2.6.1.11; "catalyzes the conversion of N-acetylglutamate-gamma-semialdehyde (NAGSA) to N-acetylornithine in arginine biosynthesis" [UniProt:P18544]. PLP cofactor; class-III PLP aminotransferase family [UniProt:P18544].
-- Cloning/enzymology: [PMID:2199330 "Genes argD and ARG8, encoding the acetylornithine aminotransferase (ACOAT) subunit in Escherichia coli and Saccharomyces cerevisiae, respectively, have been cloned and sequenced."] Side activity on ornithine: [PMID:2199330 "S. cerevisiae ACOAT transaminates ornithine about as efficiently as E. coli does."]; UniProt notes this is of little physiological importance [UniProt:P18544].
-- Location: mitochondrial matrix; N-terminal transit peptide 1..13 [UniProt:P18544]. Fractionation: the five acetylated-cycle enzymes incl. ACOAT [PMID:205532 "These enzymes were exclusively particulate."] and [PMID:205532 "suggested that these enzymes were associated with the mitochondria."]. Mito proteomics HDA (PMID:16823961, PMID:24769239) concordant.
+- Cloning/enzymology: [source: PMID:2199330 "Genes argD and ARG8, encoding the acetylornithine aminotransferase (ACOAT) subunit in Escherichia coli and Saccharomyces cerevisiae, respectively, have been cloned and sequenced."] Side activity on ornithine: [source: PMID:2199330 "S. cerevisiae ACOAT transaminates ornithine about as efficiently as E. coli does."]; UniProt notes this is of little physiological importance [UniProt:P18544].
+- Location: mitochondrial matrix; N-terminal transit peptide 1..13 [UniProt:P18544]. Fractionation: the five acetylated-cycle enzymes incl. ACOAT [source: PMID:205532 "These enzymes were exclusively particulate."] and [source: PMID:205532 "suggested that these enzymes were associated with the mitochondria."]. Mito proteomics HDA (PMID:16823961, PMID:24769239) concordant.
 
 ## Curation decisions
 - All ACOAT MF, arginine biosynthesis BP, mitochondrion/matrix CC rows accepted.

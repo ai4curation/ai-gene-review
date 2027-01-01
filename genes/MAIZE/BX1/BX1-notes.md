@@ -12,11 +12,9 @@
 ## Key points
 
 - BX1 is a TrpA paralog neofunctionalised as a free indole-3-glycerol phosphate lyase
-  (EC 4.1.2.8), the first step of benzoxazinoid biosynthesis [PMID:9235894 "Bx1 encodes a
-  tryptophan synthase alpha homolog that catalyzes the formation of indole for the
-  production of secondary metabolites rather than tryptophan"].
+  (EC 4.1.2.8), the first step of benzoxazinoid biosynthesis [source: PMID:9235894 "Bx1 encodes a tryptophan synthase alpha homolog that catalyzes the formation of indole for the production of secondary metabolites rather than tryptophan"].
 - It does not interact with TSB and is absent from the native TS complex
-  [PMID:18430213 "No interaction of ZmTSB1 with ZmTSAlike, BX1, or IGL was detectable."],
+  [source: PMID:18430213 "No interaction of ZmTSB1 with ZmTSAlike, BX1, or IGL was detectable."],
   so tryptophan synthase activity (EC 4.2.1.20, IGP + Ser -> Trp) is not a property of
   BX1. The IBA/IEA rows for GO:0004834 and GO:0000162 come from TrpA family membership.
   MODIFY to GO:0033984 and GO:0042432 (indole biosynthetic process) respectively.

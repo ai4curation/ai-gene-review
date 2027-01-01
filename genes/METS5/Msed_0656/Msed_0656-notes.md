@@ -14,35 +14,24 @@ created.
   carries an ARBA lipid metabolic process (GO:0006629) line that is not in the GOA file.
 - M. sedula has several thiolase homologs (Msed_1647, Msed_1290, Msed_0396, Msed_0386,
   Msed_0271, Msed_0270) [PMID:32218776 table 1]. Msed_0386 and Msed_0396 sit in a
-  crotonase/dehydrogenase gene cluster [PMID:32218776 "msed_0386, msed_0396,
-  β-ketothiolases"].
+  crotonase/dehydrogenase gene cluster [source: PMID:32218776 "msed_0386, msed_0396, β-ketothiolases"].
 
 ## Identification (Ramos-Vera et al. 2011, PMID:21169482)
 
 - Msed_0656 was assigned by similarity to the bacterial enzyme and by co-regulation, and
-  the experiment was done on the Thermoproteus ortholog [PMID:21169482 "hospitalis
-  contained a beta-ketothiolase gene (Msed_0656, Tneu_0249, and Igni_1401, respectively)
-  that was highly similar to the eubacterial enzyme"]. [PMID:21169482 "The purified
-  recombinant enzyme catalyzed the expected thiolytic cleavage of acetoacetyl-CoA into
-  two molecules of acetyl-CoA."] That sentence refers to Tneu_0249.
-- [PMID:21169482 "Therefore, these similar genes most likely code for beta-ketothiolase,
-  catalyzing the last step in the two carbon fixation cycles."]
+  the experiment was done on the Thermoproteus ortholog [source: PMID:21169482 "hospitalis contained a beta-ketothiolase gene (Msed_0656, Tneu_0249, and Igni_1401, respectively) that was highly similar to the eubacterial enzyme"]. [source: PMID:21169482 "The purified recombinant enzyme catalyzed the expected thiolytic cleavage of acetoacetyl-CoA into two molecules of acetyl-CoA."] That sentence refers to Tneu_0249.
+- [source: PMID:21169482 "Therefore, these similar genes most likely code for beta-ketothiolase, catalyzing the last step in the two carbon fixation cycles."]
 
 ## Biochemistry (Hawkins et al. 2014, PMID:24532060)
 
 - Recombinant His-tagged Msed_0656 was produced aerobically in E. coli and assayed by the
-  substrate-dependent loss of CoA (DTNB) at 70 C [PMID:24532060 "For the β-ketothiolase,
-  enzyme activity was measured using the discontinuous DTNB assay to measure the
-  substrate-dependent disappearance of CoA at 70°C."]
-- Km for acetoacetyl-CoA [PMID:24532060 "Msed_0656 on acetoacetyl-CoA, 0.18 mM"]. It is
-  the fastest enzyme of the branch [PMID:24532060 "more than 100-fold lower than that of
-  the β-ketothiolase (Msed_0656) (140 μmol −1 min −1 mg −1 )"].
+  substrate-dependent loss of CoA (DTNB) at 70 C [source: PMID:24532060 "For the β-ketothiolase, enzyme activity was measured using the discontinuous DTNB assay to measure the substrate-dependent disappearance of CoA at 70°C."]
+- Km for acetoacetyl-CoA [source: PMID:24532060 "Msed_0656 on acetoacetyl-CoA, 0.18 mM"]. It is
+  the fastest enzyme of the branch [source: PMID:24532060 "more than 100-fold lower than that of the β-ketothiolase (Msed_0656) (140 μmol −1 min −1 mg −1 )"].
 - It is one of the four enzymes used to reconstitute 4HB to acetyl-CoA in vitro
-  [PMID:24532060 "were produced recombinantly in Escherichia coli , combined in vitro ,
-  and shown to convert 4HB to acetyl-CoA"].
+  [source: PMID:24532060 "were produced recombinantly in Escherichia coli , combined in vitro , and shown to convert 4HB to acetyl-CoA"].
 - Liu et al. 2020 call it the characterized beta-ketothiolase, and note that a paralog
-  (Msed_0386) may also contribute [PMID:32218776 "in addition to the characterized
-  β-ketothiolase Msed_0656 gene"].
+  (Msed_0386) may also contribute [source: PMID:32218776 "in addition to the characterized β-ketothiolase Msed_0656 gene"].
 
 ## Assessment
 

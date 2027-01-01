@@ -102,10 +102,10 @@ change — not a reinterpretation of the experiment.
 
 Pcbd1 is a genuine moonlighting protein. As DCoH it binds the HNF1A homeodomain
 transcription factor and stabilises its dimer
-[PMID:1763325 "A dimerization cofactor of HNF-1 alpha (DCoH) was identified that displayed a restricted tissue distribution and did not bind to DNA, but, rather, selectively stabilized HNF-1 alpha dimers"],
+[source: PMID:1763325 "A dimerization cofactor of HNF-1 alpha (DCoH) was identified that displayed a restricted tissue distribution and did not bind to DNA, but, rather, selectively stabilized HNF-1 alpha dimers"],
 and the resulting tetramer is more transcriptionally active without any change in
 DNA binding
-[PMID:1763325 "did not change the DNA binding characteristics of HNF-1 alpha, but enhanced its transcriptional activity"].
+[source: PMID:1763325 "did not change the DNA binding characteristics of HNF-1 alpha, but enhanced its transcriptional activity"].
 Note the specificity control in the same paper: "DCoH did not confer
 transcriptional activation to the GAL4 DNA binding domain" — it is an
 HNF1-directed cofactor, not a generic activation domain.
@@ -142,7 +142,7 @@ human or rat. They are mutually consistent and consistent with the two
 functions (dehydratase in the cytosol where the aromatic amino acid hydroxylases
 generate 4a-hydroxy-BH4; coactivator in the nucleus), so they are accepted
 rather than second-guessed. The human ortholog has the direct evidence
-[PMID:24204001 "Because Pcbd1 was present in the cytosol of renal cells, we hypothesized that the relative abundance of PCBD1 and HNF1B in the kidney may favor the cytosolic localization"].
+[source: PMID:24204001 "Because Pcbd1 was present in the cytosol of renal cells, we hypothesized that the relative abundance of PCBD1 and HNF1B in the kidney may favor the cytosolic localization"].
 
 Redundancy is heavy — nucleus ×6, cytoplasm ×4, cytosol ×3, nucleoplasm ×3,
 GO:0008124 ×4 (+1 after the MODIFY) — across IEA/ISO/ISS/IBA from mouse-rat,

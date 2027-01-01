@@ -18,23 +18,14 @@ which needed reviewed exemplars outside *Pseudomonas*.
 ## Function
 
 - Tgt exchanges guanine 34 for preQ1 in GUN-anticodon tRNAs through a
-  double-displacement mechanism. [file:ECOLI/tgt/tgt-uniprot.txt "Catalyzes the
-  base-exchange of a guanine (G) residue with the queuine precursor
-  7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble
-  position) in tRNAs with GU(N) anticodons"]
-- The purified enzyme performs that exchange. [PMID:8323579 "TGT-catalyzed base
-  exchange of guanosine-34 with preQ1 (7-aminomethyl-7-deazaguanine)"]
+  double-displacement mechanism. [source: file:ECOLI/tgt/tgt-uniprot.txt "Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons"]
+- The purified enzyme performs that exchange. [source: PMID:8323579 "TGT-catalyzed base exchange of guanosine-34 with preQ1 (7-aminomethyl-7-deazaguanine)"]
 - One structural zinc per subunit, needed for oligomerization and tRNA
-  binding. [PMID:7893665 "wild-type TGT contains ca. 0.8 mol of zinc/mol of
-  subunit, determined by atomic emission spectrometry"] [PMID:7893665
-  "cysteines 302, 304, and 307 and histidine 317 are the ligands to the zinc"]
+  binding. [source: PMID:7893665 "wild-type TGT contains ca. 0.8 mol of zinc/mol of subunit, determined by atomic emission spectrometry"] [source: PMID:7893665 "cysteines 302, 304, and 307 and histidine 317 are the ligands to the zinc"]
   Current UniProt maps the fourth ligand to residue 333 instead, from
   structure; the cofactor claim is unaffected either way.
 - Loss of Tgt abolishes queuosine without a growth defect, but costs viability
-  under unfavourable conditions. [PMID:6804468 "indicating that the enzyme is
-  actually involved in the biosynthesis of queuosine in tRNA"] [PMID:6804468
-  "marked reduction of viability when the cells are kept under unsuitable
-  conditions for growth"]
+  under unfavourable conditions. [source: PMID:6804468 "indicating that the enzyme is actually involved in the biosynthesis of queuosine in tRNA"] [source: PMID:6804468 "marked reduction of viability when the cells are kept under unsuitable conditions for growth"]
 
 ## Curation decisions
 

@@ -21,8 +21,7 @@ The direct evidence for CPR6 itself is real, if modest. The abstract of PMID:109
 are the two yeast members, comprises PPIases "which catalyze the cis/trans isomerization
 of prolyl peptide bonds in proteins and possess chaperone activity", and reports that for
 CPR6 specifically the activity is weaker than its paralog's:
-[PMID:10942767 "In contrast, the chaperone activity of Cpr6 is much lower than that of
-Cpr7."].
+[source: PMID:10942767 "In contrast, the chaperone activity of Cpr6 is much lower than that of Cpr7."].
 
 **Important caveat about the refolding claim.** The cached record for PMID:10942767 is
 abstract-only (`full_text_available: false`) and the abstract never uses the word
