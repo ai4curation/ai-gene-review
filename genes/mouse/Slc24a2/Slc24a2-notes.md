@@ -22,28 +22,33 @@ Re-run `just fetch-gene mouse Slc24a2 --force` on a networked machine before mer
 
 ### What the evidence says
 
-- NCKX2 is a coupled exchanger, not a channel. Rat NCKX2 [PMID:11342562 "Our data support a
-  stoichiometry for rat brain NCKX2 of 4 Na(+):(1 Ca(2+) + 1 K(+))."]; rat NCKX2 cloning
-  [PMID:9461611 "demonstrated that NCKX2 is a potassium-dependent sodium/calcium
-  exchanger."]; human and chicken cone NCKX2 [PMID:10662833 "observed strong
-  potassium-dependent Na-Ca exchange activity after heterologous expression of human and
-  chicken cone NCKX cDNAs in cultured insect cells"].
-- The knockout paper (abstract only; full text not reachable) [PMID:16407245 "Analysis of
-  these animals revealed a significant reduction in Ca2+ flux in cortical neurons"]. That is a
-  knockout-versus-wild-type result, so it is IMP evidence, and it is transport evidence, not
-  channel evidence. The same abstract reports "an increase in long term depression".
-- Cones [PMID:27580676 "We conclude that NCKX2 is required for the maintenance of efficient
-  Ca(2+) extrusion from mouse cones."] and [PMID:27580676 "surprisingly, Nckx2(-/-) cones
-  adapted normally in steady background light"]. Full text read.
-- NCKX4 paper, full text read [PMID:28650316 "NCKX4 acts early to limit response amplitude,
-  while NCKX2 acts late to further accelerate response recovery."]. The bright-light finding
-  belongs to NCKX4 [PMID:28650316 "removing NCKX4 shifted the operating range of cones to
-  dimmer background lights"]; the Slc24a2 data are double knockouts.
-- Hippocampus, abstract only [PMID:26410028 "Our data demonstrate that the majority of NCKX2
-  is co-localized with the dendritic marker, microtubule associated protein 2."].
-- Heterologous NCKX assays run the exchanger in reverse [PMID:26631410 "We measured changes to
-  Ca(2+) influx via the reverse exchange mode"], which is why the human-derived "calcium ion
-  import" rows record an assay direction, not the physiological one.
+- NCKX2 is a coupled exchanger, not a channel. Rat NCKX2
+  [source: PMID:11342562 "Our data support a stoichiometry for rat brain NCKX2 of 4 Na(+):(1 Ca(2+) + 1 K(+))."];
+  rat NCKX2 cloning
+  [source: PMID:9461611 "demonstrated that NCKX2 is a potassium-dependent sodium/calcium exchanger."];
+  human and chicken cone NCKX2
+  [source: PMID:10662833 "observed strong potassium-dependent Na-Ca exchange activity after heterologous expression of human and chicken cone NCKX cDNAs in cultured insect cells"].
+- The knockout paper (abstract only; full text not reachable)
+  [source: PMID:16407245 "Analysis of these animals revealed a significant reduction in Ca2+ flux in cortical neurons"].
+  That is a knockout-versus-wild-type result, so it is IMP evidence, and it is transport evidence, not
+  channel evidence. The same abstract reports
+  [source: PMID:16407245 "an increase in long term depression"].
+- Cones
+  [source: PMID:27580676 "We conclude that NCKX2 is required for the maintenance of efficient Ca(2+) extrusion from mouse cones."]
+  and
+  [source: PMID:27580676 "surprisingly, Nckx2(-/-) cones adapted normally in steady background light"].
+  Full text read.
+- NCKX4 paper, full text read
+  [source: PMID:28650316 "NCKX4 acts early to limit response amplitude, while NCKX2 acts late to further accelerate response recovery."].
+  The bright-light finding belongs to NCKX4
+  [source: PMID:28650316 "removing NCKX4 shifted the operating range of cones to dimmer background lights"];
+  the Slc24a2 data are double knockouts.
+- Hippocampus, abstract only
+  [source: PMID:26410028 "Our data demonstrate that the majority of NCKX2 is co-localized with the dendritic marker, microtubule associated protein 2."].
+- Heterologous NCKX assays run the exchanger in reverse
+  [source: PMID:26631410 "We measured changes to Ca(2+) influx via the reverse exchange mode"],
+  which is why the human-derived calcium ion import rows (GO:0070509, GO:0098703) record an assay
+  direction, not the physiological one.
 
 ### QuickGO queries (2026-12-20)
 
@@ -125,7 +130,7 @@ Supersedes the calls above where they differ. The entries above are kept as the 
   relation column. The annotation-reviewer skill says that column plays no part in a review. The two rows
   make one claim from one experiment, so they now get one action, MARK_AS_OVER_ANNOTATED.
 - Reason: the knockout shows that LTP depends on NCKX2, not that NCKX2 carries out a step of LTP
-  [PMID:26410028 "However, the molecular mechanisms underlying these changes have not been established."].
+  [source: PMID:26410028 "However, the molecular mechanisms underlying these changes have not been established."].
 - Learning and memory (GO:0007612, GO:0007613) move from KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED on the
   same test. They are further from what the exchanger does than LTP is.
 - An alternative for LTP would be MODIFY to GO:1900273 positive regulation of long-term synaptic
@@ -136,8 +141,9 @@ Supersedes the calls above where they differ. The entries above are kept as the 
 
 ### Cone evidence that points the other way
 
-- The first knockout paper reports [PMID:16407245 "Surprisingly, there was no obvious loss of photoreceptor
-  function in cones"]. The first pass did not mention it. It is now quoted on the photoresponse recovery row.
+- The first knockout paper reports
+  [source: PMID:16407245 "Surprisingly, there was no obvious loss of photoreceptor function in cones"].
+  The first pass did not mention it. It is now quoted on the photoresponse recovery row.
 - PMID:27580676 explains it: the earlier study read the b-wave, which comes from bipolar cells. Recording
   from the cones directly, in the same knockout line, showed slower recovery. The verdict does not change.
 
@@ -160,8 +166,9 @@ Supersedes the LTP calls above.
   process uses up, a distant consequence of losing the gene, or a screen hit. A gene that only regulates the
   process is MODIFY to the "regulation of" term.
 - The knockout's loss of LTP is a direct defect in LTP, not a distant consequence. The 2015 follow-up
-  suggests that NCKX2's role in plasticity may act through local dendritic Ca2+ [PMID:26410028 "may be
-  mediated by its kinetic effect on the local Ca(2+) concentration"]. On that reading NCKX2 regulates LTP.
+  suggests that NCKX2's role in plasticity may act through local dendritic Ca2+
+  [source: PMID:26410028 "may be mediated by its kinetic effect on the local Ca(2+) concentration"].
+  On that reading NCKX2 regulates LTP.
 - Both GO:0060291 rows (IBA and IMP) are now MODIFY to GO:1900273 positive regulation of long-term synaptic
   potentiation, non-core, with the step stated as unknown. This matches the LTD rows' GO:1900453. The
   2026-12-29 argument against this (only LTD had a sign error) no longer holds under the new test.
@@ -170,3 +177,16 @@ Supersedes the LTP calls above.
 - Learning and memory (GO:0007612, GO:0007613) stay MARK_AS_OVER_ANNOTATED: whole-organism behaviour, with no
   traced path from lost Ca2+ extrusion, is the distant-consequence case.
 - Status stays DRAFT: schema and quote checks are clean, but the ontology check (`--terms`) could not run here.
+
+## 2027-01-01 quote form
+
+- Issue #11401 made the older bracket quote forms an error in every markdown page we write, gene
+  notes included. The 13 `[PMID:12345 "words"]` quotations above are now
+  `[source: PMID:12345 "exact words"]` markers, each on one line (the marker cannot span a line
+  break), with the quoted words unchanged. The bare quotation of the PMID:16407245 abstract now
+  names that paper, and the phrase describing the calcium ion import rows, which was not quoted
+  from anything, lost its quotation marks.
+- `just validate-quotes` verifies all 14 markers against `publications/`: 0 malformed, 0 not found.
+- `origin/main` was merged into the branch so the new check runs here. With the GO download
+  reachable this time, `just validate mouse Slc24a2` passes with `--terms`, which closes the
+  caveat recorded on 2026-12-31. No curation call changed.
