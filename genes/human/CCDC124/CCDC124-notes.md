@@ -26,7 +26,7 @@ Centrosomal staining precedes redistribution to the midbody. The HeLa experiment
 
 [source: PMID:23894443 "However, depletion of Rap2 did not result in a significant increase in percentages of multinucleated cells above scrambled controls (Fig. 8C, D)."]
 
-In human HEK293 and U2OS cells, nucleolar imaging corroborates the NPM1 interaction recovered in the proteomic studies. Ribosome biogenesis remains a possible function for this pool. In HPA, antibodies HPA041708 and HPA046765 recognize separate epitopes and agree on cytosol and plasma membrane in U2OS and U-251MG. [Human Protein Atlas](https://v26.proteinatlas.org/ENSG00000007080-CCDC124/subcellular)
+In human HEK293 and U2OS cells, nucleolar imaging corroborates the NPM1 interaction recovered in the proteomic studies. Ribosome biogenesis remains a possible function for this pool. HPA assigns Enhanced reliability to the cytosol and plasma membrane staining in human cells. The HPA source extract includes the reliability field. The staining leaves the mechanism of membrane association open. [Human Protein Atlas](https://v26.proteinatlas.org/ENSG00000007080-CCDC124/subcellular)
 
 [source: PMID:38029384 "We then identified a novel interaction between the cancer-associated multifunctional nucleolar marker nucleophosmin (Npm1) and Ccdc124, and we characterized this interaction both in HEK293 (human embryonic kidney) and U2OS (osteosarcoma) cells."]
 
