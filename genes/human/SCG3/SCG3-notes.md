@@ -14,7 +14,7 @@ Added human SCG3 stimulated HUVEC proliferation, migration and tube formation. A
 
 ## Other observations
 
-Castello Table S1 identifies the SCG3 protein group among HeLa proteins captured with polyadenylated RNA. The ion-count test supported enrichment. The spectral-count test did not. The result supports a secondary RNA-binding observation at gene resolution, with no RNA substrate or function in granule sorting established. The gene's two UniProt splice products lack separate functional assignments in these assays. The human syntenin-1 binary interaction also lacks a demonstrated physiological role. [Castello et al., Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls) · [HuRI](https://pubmed.ncbi.nlm.nih.gov/32296183/)
+Castello Table S1 identifies the SCG3 protein group among HeLa proteins captured with polyadenylated RNA. The ion-count test supported enrichment. The spectral-count test did not. The group was also present in the control. The mature canonical protein enters the secretory pathway, which separates it from cytoplasmic poly(A) RNA. Table S1 also lists the shorter isoform, which lacks the canonical signal peptide. The experiment assigns neither the signal nor a physiological RNA-binding role to an individual isoform. The human syntenin-1 binary interaction also lacks a demonstrated physiological role. [Castello et al., Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S0092867412005764-mmc1.xls) · [HuRI](https://pubmed.ncbi.nlm.nih.gov/32296183/)
 
 ## Comparator and ontology checks, 2027-01-01
 
@@ -25,3 +25,5 @@ QuickGO identifies NPC2 and STARD4 as cholesterol-binding proteins (IDA, GO:0015
 QuickGO lists VEGFA and FGF2 with IDA for growth factor activity (GO:0008083, a signaling receptor activator activity) and positive regulation of angiogenesis (GO:0045766, a child of regulation of angiogenesis). The human endothelial response is distinct from intracellular sorting. None of the imported rows covers either claim.
 
 The GO-CAM gene-product index has no entry for Q8WXD2. QuickGO has 13 human SCG3 annotations, all without extensions. The PANTHER root includes tetrapods and neopterygians. Mouse and human are one-to-one orthologs. The sequence comparison and nonmammalian studies support common granin ancestry but leave the full scope of cargo specificity, lipid binding and vascular signaling unresolved.
+
+On 2027-01-01 QuickGO recorded that GO:0005615 (extracellular space) was obsoleted on 2026-03-06 because it represents the same concept as extracellular region. OLS lists GO:0005576 as its replacement. The human secretion and fluid glycoproteomics results support soluble extracellular SCG3, and the extracellular growth-factor location uses the current GO:0005576. [QuickGO term history](https://www.ebi.ac.uk/QuickGO/term/GO:0005615) · [OLS replacement record](https://www.ebi.ac.uk/ols4/api/ontologies/go/terms/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FGO_0005615)
