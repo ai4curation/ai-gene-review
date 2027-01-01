@@ -2,7 +2,7 @@
 
 Journal for the GO annotation review of human CLEC4E (Mincle; macrophage-inducible
 C-type lectin; CLECSF9). 36 seeded GOA rows reviewed plus two proposed rows.
-Provenance is inline as `[PMID:nnnn "verbatim text"]`; every quote below was checked
+Provenance is inline as `[source: PMID:nnnn "verbatim text"]`; every quote below was checked
 against the cached `publications/` entry, the cached `reactome/` entry or the named
 file in this folder with the repository's own quote matcher
 (`python -m ai_gene_review.validation.quote_check`).

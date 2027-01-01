@@ -2,7 +2,7 @@
 
 Journal for the GO annotation review of human TICAM2. 78 GOA rows (79 GOA lines; the
 two `GO:0060090` IDA lines from PMID:28630139 collapse to one row). Provenance is given
-inline as `[PMID:xxxxx "<verbatim text>"]`; every quote below was checked against the
+inline as `[source: PMID:xxxxx "<verbatim text>"]`; every quote below was checked against the
 cached `publications/PMID_*.md` entry (allowing for the hard line wraps in the cached
 abstract blocks).
 

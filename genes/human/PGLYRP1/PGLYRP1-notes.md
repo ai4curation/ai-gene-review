@@ -2,7 +2,7 @@
 
 Journal for the GO annotation review of human PGLYRP1 (peptidoglycan recognition
 protein 1; PGRP-S; Tag7). 40 GOA rows reviewed plus one proposed row. Provenance
-is inline as `[PMID:nnnn "verbatim text"]`; every quote below was checked against
+is inline as `[source: PMID:nnnn "verbatim text"]`; every quote below was checked against
 the cached `publications/` entry, the cached `reactome/` entry or the named file in
 this folder with the repository's own quote matcher.
 

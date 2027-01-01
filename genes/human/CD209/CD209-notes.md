@@ -2,7 +2,7 @@
 
 Journal for the GO annotation review of human CD209 (DC-SIGN, DC-SIGN1, CLEC4L). 63 seeded
 GOA rows reviewed plus three proposed rows. Provenance is inline as
-`[PMID:nnnn "verbatim text"]`; every quote in this file and in the review was checked
+`[source: PMID:nnnn "verbatim text"]`; every quote in this file and in the review was checked
 against the cached `publications/` entry, the cached `reactome/` entry or the named file in
 this folder with the repository's own quote matcher
 (`uv run python -m ai_gene_review.validation.quote_check`).

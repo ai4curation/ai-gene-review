@@ -1,8 +1,8 @@
 # DEFB4A (human beta-defensin 2, hBD-2; UniProtKB O15263) — curation notes
 
 Working journal for the GO annotation review of DEFB4A. Appended to as the review proceeded.
-Provenance is given inline as `[PMID:nnnn "quote"]`, `[Reactome:R-HSA-nnnn "quote"]` or
-`[file:... "quote"]`.
+Provenance is given inline as `[source: PMID:nnnn "quote"]`, `[source: Reactome:R-HSA-nnnn "quote"]` or
+`[source: file:... "quote"]`.
 
 ## 1. What the gene is, and the two traps in its identity
 

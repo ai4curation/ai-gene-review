@@ -2,7 +2,7 @@
 
 Journal for the GO annotation review of human CLEC7A (Dectin-1; CD369; beta-glucan
 receptor; CLECSF12; BGR). 111 seeded GOA rows reviewed plus one proposed row.
-Provenance is inline as `[PMID:nnnn "verbatim text"]`; every quote in the review file
+Provenance is inline as `[source: PMID:nnnn "verbatim text"]`; every quote in the review file
 was checked against the cached `publications/` entry, the cached `reactome/` entry or
 the named file in this folder with the repository's own matcher
 (`uv run python -m ai_gene_review.validation.quote_check
