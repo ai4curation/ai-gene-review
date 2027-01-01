@@ -14,11 +14,7 @@ parallel: `genes/SCHPO/cdc10`, `genes/SCHPO/res1`; finished comparators
   complexity region at 113-192.
 - Independently cloned twice in 1994: as res2+ (multicopy suppressor of a res1 null;
   Miyamoto, Tanaka and Okayama) and as pct1+ (a p85cdc10 partner; Zhu, Takeda,
-  Nasmyth and Jones). [PMID:7926774 "We report the cloning of a new gene, pct1+,
-  encoding a 73-kD protein that interacts with p85cdc10 to form an MCB-binding
-  heteromer."] [PMID:7926774 "p73pct1 has centrally located ankyrin repeats and a
-  putative amino-terminal DNA-binding domain that has extensive sequence similarity
-  to the DNA-binding domains of the Saccharomyces cerevisiae SWI4 and MBP1 proteins."]
+  Nasmyth and Jones). [source: PMID:7926774 "We report the cloning of a new gene, pct1+, encoding a 73-kD protein that interacts with p85cdc10 to form an MCB-binding heteromer."] [source: PMID:7926774 "p73pct1 has centrally located ankyrin repeats and a putative amino-terminal DNA-binding domain that has extensive sequence similarity to the DNA-binding domains of the Saccharomyces cerevisiae SWI4 and MBP1 proteins."]
 - Name trap: a second, unrelated *S. pombe* protein is also called Pct1, the
   303-residue RNA 5'-triphosphatase of the mRNA capping machinery. The UniProt
   SUBUNIT line on P41412 ("Interacts with cdc10 and cdk9", PMID:12475973) is the
@@ -30,65 +26,36 @@ parallel: `genes/SCHPO/cdc10`, `genes/SCHPO/res1`; finished comparators
 Res2 is one of the two APSES-domain DNA-binding subunits (with its paralog Res1) of
 the fission yeast MBF/DSC1 complex, the G1/S (Start) transcription factor built
 around the shared Swi6-like subunit Cdc10. The Res2-Cdc10 heteromer binds MCB
-elements but not SCB or E2F sites [PMID:7926774 "The p73pct1/p85cdc10 complex binds
-both in vitro and in vivo to MCB but not SCB or E2F sites."], and the DNA-binding
-activity of the complex maps to the Res2 N-terminus [PMID:24006488 "Res2, which
-contains the DNA-binding activity of the MBF complex in its amino-terminal region"].
+elements but not SCB or E2F sites [source: PMID:7926774 "The p73pct1/p85cdc10 complex binds both in vitro and in vivo to MCB but not SCB or E2F sites."], and the DNA-binding
+activity of the complex maps to the Res2 N-terminus [source: PMID:24006488 "Res2, which contains the DNA-binding activity of the MBF complex in its amino-terminal region"].
 Res1 and Res2 together form the DNA-binding unit of the vegetative complex
-[PMID:24006488 "Res1 and Res2, which form a heterodimeric DNA-binding domain"], and
+[source: PMID:24006488 "Res1 and Res2, which form a heterodimeric DNA-binding domain"], and
 Res2 is retained on Cdc10 even when the complex leaves chromatin after DNA damage
-[PMID:24006488 "As shown in Figure 2B, the interaction between Cdc10 and Res2 was
-well preserved, if not improved, after treating fission yeast cells with MMS."].
+[source: PMID:24006488 "As shown in Figure 2B, the interaction between Cdc10 and Res2 was well preserved, if not improved, after treating fission yeast cells with MMS."].
 
 Two parallel Start systems. res2+ is largely redundant with res1+ in the mitotic
-cycle but is the dominant subunit in meiosis [PMID:8168485 "res2+ is largely
-redundant in function with res1+ and is required for the initiation of mitotic and
-premeiotic DNA synthesis, but has an additional role in meiotic division."]
-[PMID:8168485 "We conclude that the fission yeast contains two functionally
-overlapping parallel 'start' systems, Res1-Cdc10 and Res2-Cdc10, the former of
-which plays a major role in mitotic cycle whereas the latter in meiotic cycle."].
+cycle but is the dominant subunit in meiosis [source: PMID:8168485 "res2+ is largely redundant in function with res1+ and is required for the initiation of mitotic and premeiotic DNA synthesis, but has an additional role in meiotic division."]
+[source: PMID:8168485 "We conclude that the fission yeast contains two functionally overlapping parallel 'start' systems, Res1-Cdc10 and Res2-Cdc10, the former of which plays a major role in mitotic cycle whereas the latter in meiotic cycle."].
 res2+ is nitrogen-starvation/conjugation induced and depends on Cdc10 for activity
-[PMID:8168485 "Unlike res1+, res2+ is highly induced during conjugation and
-strongly depends on cdc10+ for its activity."]; the pct1 deletion is viable with a
-severe meiotic defect [PMID:7926774 "A deletion of pct1+ is not lethal but does
-result in a severe meiotic defect."]. In premeiotic S phase a DSC1-like complex
+[source: PMID:8168485 "Unlike res1+, res2+ is highly induced during conjugation and strongly depends on cdc10+ for its activity."]; the pct1 deletion is viable with a
+severe meiotic defect [source: PMID:7926774 "A deletion of pct1+ is not lethal but does result in a severe meiotic defect."]. In premeiotic S phase a DSC1-like complex
 drives the MCB genes rec8, rec11, cdc18 and cdc22 and requires res2 but not res1
-[PMID:14648198 "We found that cdc10+, res2+, rep1+ and rep2+ are required for
-correct meiotic transcription, while res1+ is not required for this process."]
-[PMID:14648198 "A DSC1-like transcription factor complex that binds to MCB motifs
-was also identified in meiotic cells."]. The conjugation-specific cig2 (cyc17)
-transcript is res2-dependent [PMID:7909513 "This induction is lost in res2- cells,
-whereas the poly(A)+ transcript is significantly reduced in res1- cells."].
+[source: PMID:14648198 "We found that cdc10+, res2+, rep1+ and rep2+ are required for correct meiotic transcription, while res1+ is not required for this process."]
+[source: PMID:14648198 "A DSC1-like transcription factor complex that binds to MCB motifs was also identified in meiotic cells."]. The conjugation-specific cig2 (cyc17)
+transcript is res2-dependent [source: PMID:7909513 "This induction is lost in res2- cells, whereas the poly(A)+ transcript is significantly reduced in res1- cells."].
 
 Coactivator and complex. Rep2 is the activator subunit recruited by the Res2-Cdc10
-DNA-binding unit [PMID:7588609 "Our data suggest that Rep2 is a transcriptional
-activator subunit which interacts with the MCB binding subunit complex formed by
-Res2 and Cdc10."]. Cdc10 purification recovers Res1 and Res2 as the top hits
-[PMID:21132016 "The most enriched proteins in the purification were Cdc10, Res1,
-Res2, as expected"].
+DNA-binding unit [source: PMID:7588609 "Our data suggest that Rep2 is a transcriptional activator subunit which interacts with the MCB binding subunit complex formed by Res2 and Cdc10."]. Cdc10 purification recovers Res1 and Res2 as the top hits
+[source: PMID:21132016 "The most enriched proteins in the purification were Cdc10, Res1, Res2, as expected"].
 
 Activator and repressor. The Baum/Nurse work first showed that Res2 is needed to
-shut S-phase transcription off in G2 [PMID:9303312 "define a new role for res2p,
-previously demonstrated to be important in the meiotic cycle, in switching off
-S-phase transcription during G2 of the mitotic cycle"] [PMID:9303312 "We suggest
-that S-phase transcription is controlled by both activation and repression, and
-that res2p represses transcription in G2 of the cell cycle as a part of the DSC1
-complex."]. The mechanism is docking of negative-feedback regulators on Res2: the
-cyclin Cig2 [PMID:11781565 "Cig2p can bind to Res2p, promote the phosphorylation
-of Res1p and inhibit MBF-dependent gene transcription."] and the Nrm1/Yox1
-corepressor pair [PMID:30635289 "Nrm1 and Yox1 are known to form a dimer that
-suppresses the transcriptional activity of the MBF complex outside of G1 by
-interacting with Res2"] [PMID:21132016 "in the absence of Res1 or Res2, Yox1 was
-not able to bind to Cdc10"]. At the cnp1 (CENP-A) promoter, Res2 occupancy and
-the MCB1 box are what confine transcription to G1 [PMID:30635289 "ChIP analysis
-showed that Nrm1, Yox1, and Res2 bind to the cnp1 promoter ( Figure 4B )."]
-[PMID:30635289 "the nrm1 ∆ res2 ∆ and yox1 ∆ res2 ∆ double mutants display the same
-cnp1 mRNA level as the res2 ∆ single mutant ( Figure 4C ), suggesting that Nrm1 and
-Yox1 suppress cnp1 levels by interacting with Res2."]. The complex is promoter-bound
+shut S-phase transcription off in G2 [source: PMID:9303312 "define a new role for res2p, previously demonstrated to be important in the meiotic cycle, in switching off S-phase transcription during G2 of the mitotic cycle"] [source: PMID:9303312 "We suggest that S-phase transcription is controlled by both activation and repression, and that res2p represses transcription in G2 of the cell cycle as a part of the DSC1 complex."]. The mechanism is docking of negative-feedback regulators on Res2: the
+cyclin Cig2 [source: PMID:11781565 "Cig2p can bind to Res2p, promote the phosphorylation of Res1p and inhibit MBF-dependent gene transcription."] and the Nrm1/Yox1
+corepressor pair [source: PMID:30635289 "Nrm1 and Yox1 are known to form a dimer that suppresses the transcriptional activity of the MBF complex outside of G1 by interacting with Res2"] [source: PMID:21132016 "in the absence of Res1 or Res2, Yox1 was not able to bind to Cdc10"]. At the cnp1 (CENP-A) promoter, Res2 occupancy and
+the MCB1 box are what confine transcription to G1 [source: PMID:30635289 "ChIP analysis showed that Nrm1, Yox1, and Res2 bind to the cnp1 promoter ( Figure 4B )."]
+[source: PMID:30635289 "the nrm1 ∆ res2 ∆ and yox1 ∆ res2 ∆ double mutants display the same cnp1 mRNA level as the res2 ∆ single mutant ( Figure 4C ), suggesting that Nrm1 and Yox1 suppress cnp1 levels by interacting with Res2."]. The complex is promoter-bound
 throughout the cycle, so the switch is a change of state of DNA-bound MBF rather
-than loss of binding [PMID:21132016 "MBF is bound to its target promoters
-throughout the cell cycle ( Wuarin et al, 2002 ), suggesting that MBF activity is
-not due to modulation of its DNA-binding activity."].
+than loss of binding [source: PMID:21132016 "MBF is bound to its target promoters throughout the cell cycle ( Wuarin et al, 2002 ), suggesting that MBF activity is not due to modulation of its DNA-binding activity."].
 
 ## 3. Decision table
 
@@ -139,10 +106,7 @@ not due to modulation of its DNA-binding activity."].
 
 1. **Both activator and repressor MFs kept as core.** Unlike Res1, Res2 is the subunit
    on which the negative-feedback regulators dock, and its loss derepresses most of
-   the regulon in G2. The 2019 paper states the dual nature outright [PMID:30635289
-   "Res2, a DNA-binding protein, together with Res1 and Cdc10, forms the core of the
-   MBF complex, and is involved in both activation and repression of the
-   transcriptional activity"]. GO:0001227 (repressor) and GO:0001228 (activator) are
+   the regulon in G2. The 2019 paper states the dual nature outright [source: PMID:30635289 "Res2, a DNA-binding protein, together with Res1 and Cdc10, forms the core of the MBF complex, and is involved in both activation and repression of the transcriptional activity"]. GO:0001227 (repressor) and GO:0001228 (activator) are
    therefore both accepted and each anchors its own core function. Whether GO:0001227
    overstates an *intrinsic* repressor activity (versus a docking function) is left as
    a suggested question.
@@ -151,22 +115,15 @@ not due to modulation of its DNA-binding activity."].
    GO:0046982 protein heterodimerization activity, mirroring the treatment of
    Mbp1-Swi6, Swi4-Swi6 and Res1-Cdc10 in the sibling reviews; Cig2 (x2) -> GO:0030332
    cyclin binding, since the abstract attributes the direct cyclin contact to Res2;
-   Nrm1 -> GO:0001222 transcription corepressor binding [PMID:18682565 "Nrm1, a
-   corepressor of MBF dependent G 1 -S transcription, is a target of the DNA
-   replication checkpoint kinase Cds1"]; Rep2 -> GO:0001223 transcription coactivator
-   binding [PMID:7588609 "Here we show that the Rep2 zinc finger protein is an
-   essential component of the active Res2-Cdc10 transcriptional regulator complex
-   and likely to play a role in the control of cell cycle 'start'."].
+   Nrm1 -> GO:0001222 transcription corepressor binding [source: PMID:18682565 "Nrm1, a corepressor of MBF dependent G 1 -S transcription, is a target of the DNA replication checkpoint kinase Cds1"]; Rep2 -> GO:0001223 transcription coactivator
+   binding [source: PMID:7588609 "Here we show that the Rep2 zinc finger protein is an essential component of the active Res2-Cdc10 transcriptional regulator complex and likely to play a role in the control of cell cycle 'start'."].
 3. **The single REMOVE is the Swi6-seeded `is_active_in cytoplasm` IBA.** The PAINT
    node PTN000917496 groups the DNA-binding subunits with the shared regulatory
    subunits, and the sole donor for cytoplasm is budding yeast Swi6 (SGD:S000004172),
    whose regulated nucleocytoplasmic shuttling is a Swi6-specific property. Res2 acts
    on promoter chromatin, stays promoter-bound through the cycle, and no cytoplasmic
    function has been described; the same call was made for Res1, Cdc10, Swi4 and
-   Mbp1. The HDA cytoplasm/cytosol rows from the ORFeome screen [PMID:16823372 "Next,
-   we determined the localization of 4,431 proteins, corresponding to approximately
-   90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent
-   protein."] are kept as non-core rather than removed, because they are genuine
+   Mbp1. The HDA cytoplasm/cytosol rows from the ORFeome screen [source: PMID:16823372 "Next, we determined the localization of 4,431 proteins, corresponding to approximately 90% of the fission yeast proteome, by tagging each ORF with the yellow fluorescent protein."] are kept as non-core rather than removed, because they are genuine
    observations, if from over-expressed plasmid constructs.
 4. **Two generality MODIFYs.** GO:0006357 (IDA, founding paper) -> GO:0045944, and
    GO:0051445 -> GO:0051446, both because the direction of the effect is unambiguous
@@ -174,17 +131,11 @@ not due to modulation of its DNA-binding activity."].
    the work as a transcription factor, so a regulation term is the right level.
 5. **Deference on abstract-only rows.** Eleven of the fourteen cited papers are
    abstract-only in the cache. The GO:0000785 chromatin IDA from the Ctp1 paper
-   [PMID:17936710 "Transcription of ctp1(+) is periodic during the cell cycle, with
-   the onset of its expression coinciding with the start of DNA replication."] does
+   [source: PMID:17936710 "Transcription of ctp1(+) is periodic during the cell cycle, with the onset of its expression coinciding with the start of DNA replication."] does
    not mention Res2 in the abstract; it is ACCEPTed with deference to the PomBase
    curator, and the same term is independently supported by full-text ChIP data
-   [PMID:24006488 "Loading of Res1 (left) or Res2 (right) on cdc22 and cdc18
-   promoters was measured by ChIP analysis of chromatin extracts isolated from
-   untreated or MMS-treated"]. Likewise the HDA rows from PMID:16823372 and
-   PMID:40015273 [PMID:40015273 "We created a comprehensive library of 89
-   endogenously tagged S. pombe TFs, mapping their protein and chromatin interactions
-   using immunoprecipitation-mass spectrometry and chromatin immunoprecipitation
-   sequencing."] rest on datasets in which Res2 is not named in the abstract.
+   [source: PMID:24006488 "Loading of Res1 (left) or Res2 (right) on cdc22 and cdc18 promoters was measured by ChIP analysis of chromatin extracts isolated from untreated or MMS-treated"]. Likewise the HDA rows from PMID:16823372 and
+   PMID:40015273 [source: PMID:40015273 "We created a comprehensive library of 89 endogenously tagged S. pombe TFs, mapping their protein and chromatin interactions using immunoprecipitation-mass spectrometry and chromatin immunoprecipitation sequencing."] rest on datasets in which Res2 is not named in the abstract.
 6. **IBA rows with Res2 in its own WITH list** (GO:0000978, GO:0001228, GO:0030907,
    GO:0045944) are accepted as expected: Res2's own experimental rows seeded the IBD.
    Not marked circular.
@@ -219,9 +170,7 @@ with no validator warnings.
   the right clades? This would remove the cytoplasm IBA at source for Res1, Res2,
   Swi4 and Mbp1.
 - The cdc10-129 rescue but not cdc10-null rescue by pct1+ overexpression
-  [PMID:7926774 "Overexpression of pct1+ is sufficient to rescue the growth of the
-  cdc10-129 temperature-sensitive mutant at the restrictive temperature, although it
-  is unable to rescue a cdc10 null mutation."] shows the heterodimer, not Res2 alone,
+  [source: PMID:7926774 "Overexpression of pct1+ is sufficient to rescue the growth of the cdc10-129 temperature-sensitive mutant at the restrictive temperature, although it is unable to rescue a cdc10 null mutation."] shows the heterodimer, not Res2 alone,
   is the functional unit; whether Res2 has any Cdc10-independent DNA-bound role
   remains untested in vivo.
 

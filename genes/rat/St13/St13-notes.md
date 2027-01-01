@@ -8,8 +8,7 @@ GOA changes since the original review:
   confirms GO:0051082 is obsolete ("should be replaced by an activity term such as
   protein folding chaperone (GO:0044183) or unfolded protein holdase activity
   (GO:0140309)"). Resolved as ACCEPT, matching the earlier MODIFY recommendation
-  [PMID:9183013 "The role of Hip as a molecular chaperone has been confirmed by its
-  ability to strongly bind to the reduced, carboxymethylated form of alpha-lactalbumin"].
+  [source: PMID:9183013 "The role of Hip as a molecular chaperone has been confirmed by its ability to strongly bind to the reduced, carboxymethylated form of alpha-lactalbumin"].
 - Retired: GO:0051082 IDA (PMID:9183013); review kept, note added.
 
 Action changes:
@@ -17,8 +16,7 @@ Action changes:
   (protein-binding policy). Abstract-only; the abstract is about CHIP-mediated ERalpha
   degradation and does not support a specific MF such as nuclear receptor binding.
 - GO:0046983 protein dimerization activity (IEA, InterPro Hip_N): MARK_AS_OVER_ANNOTATED
-  -> KEEP_AS_NON_CORE; the claim is accurate [PMID:23812373 "Here we present crystal
-  structures of the dimerization domain"].
+  -> KEEP_AS_NON_CORE; the claim is accurate [source: PMID:23812373 "Here we present crystal structures of the dimerization domain"].
 - GO:0032991 protein-containing complex (IDA x2): MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE;
   generic but not overreaching.
 - GO:0032564 dATP binding (IDA): ACCEPT -> KEEP_AS_NON_CORE (real in vitro observation,
@@ -27,8 +25,7 @@ Action changes:
   QuickGO shows the mouse source (Q99L47) is IEP from PMID:23012479, a transcriptomic
   study of listeriosis; expression change is not participation.
 - Added supported_by quotes to two PMID:7585962 rows that lacked them.
-- Description: oligomeric state now reflects both the SEC tetramer [PMID:9183013 "the
-  chaperone forms a tetramer"] and the structural dimerization-domain data.
+- Description: oligomeric state now reflects both the SEC tetramer [source: PMID:9183013 "the chaperone forms a tetramer"] and the structural dimerization-domain data.
 
 Open questions:
 - Whether GO:0140309 unfolded protein holdase activity would describe the isolated,

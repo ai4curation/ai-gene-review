@@ -18,7 +18,7 @@
 - The only primary fly-protein study is PMID:31907454 (full text). Purified DmSERINC is a hexamer of
   ten-TM protomers held together largely by lipid, with cardiolipin at the interfaces. An acyl chain sits
   in the subdomain-B groove, and PS/cholesterol/sulfatide stabilise the protein
-  ["the cryo-EM map revealed presence of an acyl chain bound at this site"]. Ectopic expression in HEK293T
+  [source: PMID:31907454 "the cryo-EM map revealed presence of an acyl chain bound at this site"]. Ectopic expression in HEK293T
   restricts Nef-deficient HIV-1. That is a heterologous assay and is not annotated as a fly process.
 - Scramblase activity was shown for human SERINC3/5 (PMID:37474505), but those sit in PANTHER subfamilies
   SF51/SF16, while fly Serinc is in SF9 with yeast TMS1, worm Y57E12AL.1 and S. pombe SPAPB1A10.07c.

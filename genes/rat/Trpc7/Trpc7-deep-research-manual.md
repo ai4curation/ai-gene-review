@@ -11,8 +11,7 @@ from cached publications (`publications/PMID_*.md`) and PubMed searches (query `
   A0A8I6GIE6, A0A8I6GIF7, A7L635). GOA keys the RGD and PAINT annotations to F1LQF7 (958 aa);
   A0A8I6GIE6 (904 aa, carries the GeneID cross-reference) has only 5 IEA rows.
 - Caution: an unrelated 1998 human clone called "TRPC7" on chromosome 21q22.3, 1503 aa, highly
-  expressed in brain [PMID:9806837 "We have isolated cDNA clones for a novel human protein, TRPC7
-  (transient receptor potential-related channels), which consists of 1503 amino acid residues"]
+  expressed in brain [source: PMID:9806837 "We have isolated cDNA clones for a novel human protein, TRPC7 (transient receptor potential-related channels), which consists of 1503 amino acid residues"]
   is the melastatin-family channel now named TRPM2, not canonical TRPC7. Papers on "TRPC7" and
   bipolar disorder on chromosome 21 refer to that gene.
 
@@ -21,8 +20,7 @@ from cached publications (`publications/PMID_*.md`) and PubMed searches (query `
 - TRPC7 belongs to the TRPC3/6/7 subfamily of canonical TRP channels: six transmembrane helices
   (Phobius predicts six TM segments, 449-766 in F1LQF7), N-terminal ankyrin repeats and a TRP
   domain (InterPro IPR002153 TRPC_channel, IPR005463 TRPC7_channel; PANTHER PTHR10117:SF9).
-- [PMID:17217055 "TRPC7 is directly activated by diacylglycerol (DAG), one of the PLC products,
-  having high sequence homologywith TRPC3 and TRPC6, which are also activated by DAG."]
+- [source: PMID:17217055 "TRPC7 is directly activated by diacylglycerol (DAG), one of the PLC products, having high sequence homologywith TRPC3 and TRPC6, which are also activated by DAG."]
 
 ## Channel function (mouse and human orthologs)
 

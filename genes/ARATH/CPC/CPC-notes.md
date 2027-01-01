@@ -4,8 +4,8 @@
 - O22059 CPC_ARATH, 94 aa single-repeat R3 MYB, locus AT2G46410.
 
 ## Key findings (with provenance)
-- Cloning: Myb-like domain; cpc has few root hairs; CPC overexpression gives more root hairs and fewer trichomes [PMID:9262483 "Transgenic plants overexpressing CPC had more root hairs and fewer trichomes than normal."]
-- CPC is expressed in non-hair cells, moves to hair-forming cells and represses GL2 [PMID:12403712 "CPC protein moves to the hair-forming cells and represses the GL2 expression"]; movement via plasmodesmata, nuclear accumulation [PMID:16291794].
+- Cloning: Myb-like domain; cpc has few root hairs; CPC overexpression gives more root hairs and fewer trichomes [source: PMID:9262483 "Transgenic plants overexpressing CPC had more root hairs and fewer trichomes than normal."]
+- CPC is expressed in non-hair cells, moves to hair-forming cells and represses GL2 [source: PMID:12403712 "CPC protein moves to the hair-forming cells and represses the GL2 expression"]; movement via plasmodesmata, nuclear accumulation [PMID:16291794].
 - GL3/EGL3 bind CPC; CPC blocks the non-hair pathway in H cells [PMID:14627722]; WER and CPC compete [PMID:21914815]; CPC prevents GL3-WER/EGL3-WER interaction in yeast [PMID:17644729].
 - Trichomes: TRY and CPC act together in lateral inhibition [PMID:12356720]; CPC competes with GL3 homolog R in overexpression rescue [PMID:12356720]; CPC and TRY move between leaf epidermal cells [PMID:18766177].
 - Stomata: CPC promotes hypocotyl stomata with TRY [PMID:19513241].

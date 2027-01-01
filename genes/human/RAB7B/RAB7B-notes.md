@@ -5,8 +5,8 @@
 - Three lysosome (GO:0005764) rows (IBA is_active_in, combined IEA GO_REF:0000120, IDA PMID:20375062)
   moved ACCEPT -> KEEP_AS_NON_CORE; lysosome removed from the myosin II core function's locations.
 - Lines: two abstract-only human papers state a lysosome association positively
-  [PMID:15144907 "By immunofluorescence confocal microscopy, we demonstrate that Rab7b is associated with lysosomal organelles."]
-  [PMID:20375062 "wild-type Rab7b is lysosome associated whereas an activated, GTP-bound form of Rab7b localizes to the Golgi apparatus"].
+  [source: PMID:15144907 "By immunofluorescence confocal microscopy, we demonstrate that Rab7b is associated with lysosomal organelles."]
+  [source: PMID:20375062 "wild-type Rab7b is lysosome associated whereas an activated, GTP-bound form of Rab7b localizes to the Golgi apparatus"].
   Neither abstract names the marker or says whether the protein was endogenous. PMID:15144907 fetched
   (abstract only).
 - The activity is retrograde transport from late endosomes to the TGN; "required for normal lysosome

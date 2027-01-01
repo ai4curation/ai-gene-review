@@ -42,11 +42,11 @@ mouse, and human loss-of-function tumour data. None of it is in GO.
 ## 2. Protein architecture (checked directly against `ABI3BP-uniprot.txt`)
 
 - Signal peptide 1–21; mature chain 22–1068. Secretion is not just predicted: mouse TARSH is
-  demonstrably secreted [PMID:19302145, "We also demonstrate that TARSH is a secreted protein."].
+  demonstrably secreted [source: PMID:19302145 "We also demonstrate that TARSH is a secreted protein."].
 - Two fibronectin type-III domains, 116–214 and 833–926 (PROSITE PRU00316), plus a
   family-specific C-terminal domain (Pfam PF21731 TARSH_C; InterPro IPR049109 TARSH/FNDC1_C).
   No catalytic domain of any kind — consistent with the original description
-  [PMID:11501947, "It possesses an SH3 binding motif, a nuclear targeting sequence, and no catalytic domain."].
+  [source: PMID:11501947 "It possesses an SH3 binding motif, a nuclear targeting sequence, and no catalytic domain."].
 - A very large disordered central region, 384–811 (MobiDB-lite), plus 315–351.
 - N-glycosylated at Asn-37 (experimental, PMID:19159218); GlyConnect lists 25 N-linked glycans
   over 6 sites.
@@ -57,56 +57,43 @@ mouse, and human loss-of-function tumour data. None of it is in GO.
   384–811 region** (4.2 per 100 aa) versus 3 in the remaining 640 residues (0.47 per 100 aa) —
   a ~9-fold enrichment. This is the physical basis of the "SH3-binding motif cluster in the
   middle of the gene" reported for mouse Tarsh
-  [PMID:15752759, "diversity was derived from the SH3-binding motif cluster in the middle of the gene"],
+  [source: PMID:15752759 "diversity was derived from the SH3-binding motif cluster in the middle of the gene"],
   and it is where the alternative splicing happens.
 - *Isoform arithmetic.* Isoform 2 (Q7Z7G0-2) = canonical minus residues 1–607 (VSP_010860)
   plus the 25-residue insertion at position 669 (VSP_010861) = 1068 − 607 + 25 = **486 aa**.
   The original human cDNA that named this gene encodes exactly 486 aa
-  [PMID:11501947, "a predicted open reading frame that encodes 486 amino acids"]. So the
+  [source: PMID:11501947 "a predicted open reading frame that encodes 486 amino acids"]. So the
   Y2H clone recovered with the Nesh/ABI3 SH3 domain as bait was the short C-terminal isoform,
   not the full-length protein.
 - *Thrombin site.* Residue 337 of the canonical sequence is **Arg**, and its context is
   `…E-T-V-P336-R337↓S338-T-K…`. P2 = Pro, P1 = Arg, P1' = Ser is a canonical thrombin
   recognition site. That independently corroborates the reported cleavage
-  [PMID:41839242, "Thrombin hydrolyzed ABI3BP at arginine 337."] rather than taking it on trust.
+  [source: PMID:41839242 "Thrombin hydrolyzed ABI3BP at arginine 337."] rather than taking it on trust.
 
 ## 3. The mechanism the GO record is missing
 
 **Integrin-β1 is the receptor.** In mesenchymal stem cells, Abi3bp binds integrin-β1 and this
 is what switches cells out of proliferation and into differentiation
-[PMID:23666637, "Upon Abi3bp binding to integrin-β1 Src associated with paxillin which inhibited
-proliferation."]. The binding is shown two ways in that paper — co-IP of integrin-β1 with a
+[source: PMID:23666637 "Upon Abi3bp binding to integrin-β1 Src associated with paxillin which inhibited proliferation."]. The binding is shown two ways in that paper — co-IP of integrin-β1 with a
 myc-tagged Abi3bp from conditioned medium, and co-IP of integrin-β1 with *endogenous* Abi3bp
-[PMID:23666637, "immunoprecipitation of endogenous Abi3bp from MSC-GFP-Akt1 cells resulted in the co-precipitation of integrin-β1"] — plus a function-blocking antibody screen in which only the β1 antibody
-had an effect [PMID:23666637, "incubation with the β1 blocking antibody increased phospho-ERK1/2 levels ~3.5-fold."].
+[source: PMID:23666637 "immunoprecipitation of endogenous Abi3bp from MSC-GFP-Akt1 cells resulted in the co-precipitation of integrin-β1"] — plus a function-blocking antibody screen in which only the β1 antibody
+had an effect [source: PMID:23666637 "incubation with the β1 blocking antibody increased phospho-ERK1/2 levels ~3.5-fold."].
 
-The downstream logic is explicit: [PMID:23666637, "In the absence of Abi3bp, the integrin-β1 is
-maintained in a non-active state and the lack of phosphorylated paxillin prevents sequestration of
-Src and ERK at the plasma membrane, leaving these kinases to activate cyclin-d1 and drive
-proliferation."]. So ABI3BP is a **positive regulator of integrin activation** and a
+The downstream logic is explicit: [source: PMID:23666637 "In the absence of Abi3bp, the integrin-β1 is maintained in a non-active state and the lack of phosphorylated paxillin prevents sequestration of Src and ERK at the plasma membrane, leaving these kinases to activate cyclin-d1 and drive proliferation."]. So ABI3BP is a **positive regulator of integrin activation** and a
 **negative regulator of the ERK cascade and of proliferation**.
 
-**Loss of function, in vivo.** [PMID:23666637, "MSCs from Abi3bp knockout mice displayed severe
-deficiencies in osteogenic and adipogenic differentiation."] and
-[PMID:23666637, "In vivo, Abi3bp knockout increased MSC number and proliferation in bone marrow,
-lung, and liver."].
+**Loss of function, in vivo.** [source: PMID:23666637 "MSCs from Abi3bp knockout mice displayed severe deficiencies in osteogenic and adipogenic differentiation."] and
+[source: PMID:23666637 "In vivo, Abi3bp knockout increased MSC number and proliferation in bone marrow, lung, and liver."].
 
-**The same axis in cardiac progenitors.** [PMID:25296984, "In vivo, genetic ablation of the Abi3bp
-gene inhibited CPC differentiation, whereas CPC number and proliferative capacity were increased.
-This correlated with adverse recovery after myocardial infarction."] and
-[PMID:25296984, "Abi3bp controlled CPC differentiation via integrin-β1, protein kinase C-ζ, and
-v-akt murine thymoma viral oncogene homolog."]. The receptor dependence was tested directly:
-[PMID:25296984, "Integrin-β1 blocking antibodies completely abrogated the positive effects of
-re-expression of Abi3bp (Figure 5B)"].
+**The same axis in cardiac progenitors.** [source: PMID:25296984 "In vivo, genetic ablation of the Abi3bp gene inhibited CPC differentiation, whereas CPC number and proliferative capacity were increased. This correlated with adverse recovery after myocardial infarction."] and
+[source: PMID:25296984 "Abi3bp controlled CPC differentiation via integrin-β1, protein kinase C-ζ, and v-akt murine thymoma viral oncogene homolog."]. The receptor dependence was tested directly:
+[source: PMID:25296984 "Integrin-β1 blocking antibodies completely abrogated the positive effects of re-expression of Abi3bp (Figure 5B)"].
 
 **Human loss-of-function evidence.** Re-expression in human thyroid carcinoma lines
-[PMID:18559958, "Re-expression of ABI3BP in thyroid cells resulted in a decrease in transforming
-activity, cell growth, cell viability, migration, invasion, and tumor growth in nude mice."];
-overexpression in human NSCLC lines [PMID:40092729, "Overexpression of ABI3BP in NSCLC cells
-resulted in a substantial reduction in cell growth and motility and induced cell cycle arrest."];
+[source: PMID:18559958 "Re-expression of ABI3BP in thyroid cells resulted in a decrease in transforming activity, cell growth, cell viability, migration, invasion, and tumor growth in nude mice."];
+overexpression in human NSCLC lines [source: PMID:40092729 "Overexpression of ABI3BP in NSCLC cells resulted in a substantial reduction in cell growth and motility and induced cell cycle arrest."];
 and in gallbladder cancer the gene is epigenetically silenced by MALAT1/EZH2
-[PMID:31174563, "the expression of MALAT1 was up-regulated while that of the ABI family member 3
-binding protein (ABI3BP) was down-regulated in GBC tissues and cell lines"].
+[source: PMID:31174563 "the expression of MALAT1 was up-regulated while that of the ABI family member 3 binding protein (ABI3BP) was down-regulated in GBC tissues and cell lines"].
 
 Note the species split: the mechanism (integrin-β1, paxillin, Src, PKCζ, Akt) is **mouse**;
 the growth-suppression phenotype is reproduced in **human** cells by three independent groups
@@ -116,18 +103,12 @@ with human corroboration, not asserted as a human experimental result.
 ## 4. The senescence literature genuinely contradicts itself
 
 This is not a reading error on my part; the field says so out loud
-[PMID:23666637, "Abi3bp has been reported to have both a positive and negative role in senescence [13, 14]."].
+[source: PMID:23666637 "Abi3bp has been reported to have both a positive and negative role in senescence [13, 14]."].
 
-- *Loss of ABI3BP → senescence:* [PMID:19338757, "the reduction of TARSH gene expression by short
-  hairpin RNA (shRNA) system robustly inhibited the MEFs proliferation with increase in
-  senescence-associated beta-galactosidase (SA-beta-gal) activity"] — p53/p21-dependent, in MEFs.
-- *Gain of ABI3BP → senescence:* [PMID:18559958, "ABI3BP re-expression appears to trigger cellular
-  senescence through the p21 pathway."] — human thyroid carcinoma lines.
-- *Loss of ABI3BP → less senescence:* [PMID:40889718, "Downregulation of ABI3BP expression using
-  siRNA significantly inhibited Ang II-induced senescence of VSMC."]; likewise in renal tubular
-  cells [PMID:38812032, "ABI3BP gene knockout not only elevated Klotho expression but also reduced
-  ferroptosis levels."] and in chondrocytes [PMID:41232761, "Its knockdown mitigated IL-1β-induced
-  ECM degradation and reduced the level of senescence-associated markers"].
+- *Loss of ABI3BP → senescence:* [source: PMID:19338757 "the reduction of TARSH gene expression by short hairpin RNA (shRNA) system robustly inhibited the MEFs proliferation with increase in senescence-associated beta-galactosidase (SA-beta-gal) activity"] — p53/p21-dependent, in MEFs.
+- *Gain of ABI3BP → senescence:* [source: PMID:18559958 "ABI3BP re-expression appears to trigger cellular senescence through the p21 pathway."] — human thyroid carcinoma lines.
+- *Loss of ABI3BP → less senescence:* [source: PMID:40889718 "Downregulation of ABI3BP expression using siRNA significantly inhibited Ang II-induced senescence of VSMC."]; likewise in renal tubular
+  cells [source: PMID:38812032 "ABI3BP gene knockout not only elevated Klotho expression but also reduced ferroptosis levels."] and in chondrocytes [source: PMID:41232761 "Its knockdown mitigated IL-1β-induced ECM degradation and reduced the level of senescence-associated markers"].
 
 Both signs are supported by knockdown/knockout experiments in different cell types, so this is
 a real biological conflict (cell-type-dependent, or stress-induced vs replicative senescence),
@@ -139,11 +120,8 @@ in `suggested_questions` / `suggested_experiments` instead.
 
 The gene is named for a binding partner the gene has never been shown to bind as a full-length
 protein. The original clone was a yeast two-hybrid hit against the Nesh (ABI3) SH3 domain
-[PMID:11501947, "By using a conventional two-hybrid technique with an Src homology 3 (SH3) domain
-of Nesh as the bait protein, a novel full-length cDNA was isolated and sequenced from a human
-placenta cDNA library."], and it was the 486-aa short isoform (see §2). Twelve years later the
-caveat was still standing [PMID:23666637, "However, in vivo binding activity between full-length
-Abi3bp and Abi3 awaits confirmation."]. UniProt encodes exactly this hedge:
+[source: PMID:11501947 "By using a conventional two-hybrid technique with an Src homology 3 (SH3) domain of Nesh as the bait protein, a novel full-length cDNA was isolated and sequenced from a human placenta cDNA library."], and it was the 486-aa short isoform (see §2). Twelve years later the
+caveat was still standing [source: PMID:23666637 "However, in vivo binding activity between full-length Abi3bp and Abi3 awaits confirmation."]. UniProt encodes exactly this hedge:
 `CC   -!- SUBUNIT: Probably interacts with ABI3.` — a `Probably`, not an assertion.
 
 Consequently GOA carries **no** protein-binding annotation for ABI3BP–ABI3, and it is correct
@@ -154,9 +132,7 @@ that it does not. I have not proposed one.
 All three `GO:0005201 extracellular matrix structural constituent` rows are RCA from BHF-UCL,
 each citing an ECM-proteomics dataset or protocol:
 
-- PMID:28675934 is a **methods paper** — [PMID:28675934, "We provide here optimized protocols to
-  solubilize ECM proteins from normal or tumor tissues, digest the proteins into peptides, analyze
-  ECM peptides by mass spectrometry, and interpret the mass spectrometric data."] — illustrated on
+- PMID:28675934 is a **methods paper** — [source: PMID:28675934 "We provide here optimized protocols to solubilize ECM proteins from normal or tumor tissues, digest the proteins into peptides, analyze ECM peptides by mass spectrometry, and interpret the mass spectrometric data."] — illustrated on
   breast and ovarian tissue. It establishes a workflow, not ABI3BP's structural role.
 - PMID:20551380 is a human aorta ECM extraction study; PMID:27559042 is atrial glycoproteomics.
 
@@ -167,10 +143,7 @@ cited for the HDA `GO:0031012`/`GO:0005576` rows, which I accept). It does not s
 "The action of a molecule that contributes to the structural integrity of the extracellular
 matrix" (verified against QuickGO). Nobody has measured whether removing ABI3BP changes the
 mechanical integrity of any matrix. The one assembly-relevant experiment is second-hand and is a
-fragment, not the protein: [PMID:23666637, "Computational screening followed by in vitro assays
-identified that a partial fragment of Abi3bp, containing one of the two Fibronectin type-III
-domains found in the full length protein, promoted cell attachment and was capable of assembling
-into an extracellular matrix"] — citing PMID:18757743, whose full text is not retrievable and
+fragment, not the protein: [source: PMID:23666637 "Computational screening followed by in vitro assays identified that a partial fragment of Abi3bp, containing one of the two Fibronectin type-III domains found in the full length protein, promoted cell attachment and was capable of assembling into an extracellular matrix"] — citing PMID:18757743, whose full text is not retrievable and
 whose abstract does not name ABI3BP.
 
 Contrast that with what *has* been measured: receptor binding, receptor activation, and a
@@ -295,10 +268,7 @@ signalling, not adhesion of the cell to the matrix. Plain `GO:0005178` is the ho
   distinguished from its siblings "by matrix residence rather than diffusion", claiming this was
   experimentally grounded because the growth-factor mode had been excluded. That overstated the
   evidence, and evidence in this very file contradicts it: concentrated medium from ABI3BP-expressing
-  cells inhibits MSC proliferation [PMID:23666637, "Concentrated media prepared from HEK293 cells
-  expressing the myc-tagged Abi3bp inhibited proliferation of both MSC and MSC-GFP-Akt1 cells when
-  compared to control concentrated media (Supplementary Figure 3E) further validating the
-  anti-proliferative effect of Abi3bp."], and purified secreted TARSH acts on neurons in dissociated
+  cells inhibits MSC proliferation [source: PMID:23666637 "Concentrated media prepared from HEK293 cells expressing the myc-tagged Abi3bp inhibited proliferation of both MSC and MSC-GFP-Akt1 cells when compared to control concentrated media (Supplementary Figure 3E) further validating the anti-proliferative effect of Abi3bp."], and purified secreted TARSH acts on neurons in dissociated
   culture — the protein demonstrably works at a distance. What the growth-factor control actually
   shows is only that Abi3bp is not a growth-factor-like ERK *agonist*. The proposal now rests on the
   ontology gap alone, which is where its weight always was, with the tethering question moved to

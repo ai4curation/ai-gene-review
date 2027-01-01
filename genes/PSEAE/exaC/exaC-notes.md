@@ -1,8 +1,8 @@
 # exaC (Pseudomonas aeruginosa, Q9ZAA1) notes
 
 ## Gene and family context
-- Cloned and sequenced together with the cytochrome c550 gene (exaB) of the ethanol oxidation system [PMID:10075429 "An ORF encoding a NAD(+)-dependent acetaldehyde dehydrogenase (exaC) was located downstream of the cytochrome c550 gene and in the same orientation."]
-- The same region carries a truncated exaA (quinoprotein ethanol dehydrogenase, PQQ-dependent) and pqqA/pqqB-like ORFs; a cytochrome c550 insertion mutant cannot grow on ethanol [PMID:10075429 "A mutant of P. aeruginosa with an interrupted cytochrome c550 gene was unable to grow on ethanol, which proves that cytochrome c550 is an essential component of the ethanol oxidation system in this organism."]
+- Cloned and sequenced together with the cytochrome c550 gene (exaB) of the ethanol oxidation system [source: PMID:10075429 "An ORF encoding a NAD(+)-dependent acetaldehyde dehydrogenase (exaC) was located downstream of the cytochrome c550 gene and in the same orientation."]
+- The same region carries a truncated exaA (quinoprotein ethanol dehydrogenase, PQQ-dependent) and pqqA/pqqB-like ORFs; a cytochrome c550 insertion mutant cannot grow on ethanol [source: PMID:10075429 "A mutant of P. aeruginosa with an interrupted cytochrome c550 gene was unable to grow on ethanol, which proves that cytochrome c550 is an essential component of the ethanol oxidation system in this organism."]
 - 506 aa; ALDH superfamily (Pfam PF00171 Aldedh, InterPro IPR015590 plus the ALDH Cys/Glu active-site signatures IPR016160/IPR029510, CDD cd07559 ALDH_ACDHII_AcoD-like); active sites annotated at residues 262 (Cys) and 301 (Glu); dedicated NCBIfam model NF050026 "AcaldDHExaC"; PANTHER PTHR43111 / PTHR43111:SF1.
 - UniProt curated statements (ECO:0000269|PubMed:10075429): FUNCTION "Catalyzes the NAD(+)-dependent oxidation of acetaldehyde to acetate."; CATALYTIC ACTIVITY Rhea RHEA:25294 with PhysiologicalDirection=left-to-right; PATHWAY "Alcohol metabolism; ethanol degradation; acetate from ethanol: step 2/2."; INDUCTION by growth on ethanol. Protein existence level 1 (evidence at protein level) — not used as functional support.
 
@@ -23,9 +23,7 @@
 ## PR #5970 review round (2026-11-04)
 
 - PAO1 carries a near-identical exaC paralog, PA4022 (Q9HX05), the first gene of the
-  PA4022-eat-eutBC ethanolamine-catabolic operon [PMID:27325678 "This pathway is encoded
-  by the PA4022-eat-eutBC operon and consists of a transport protein (Eat), an
-  ethanolamine-ammonia lyase (EutBC), and an acetaldehyde dehydrogenase (PA4022)."].
+  PA4022-eat-eutBC ethanolamine-catabolic operon [source: PMID:27325678 "This pathway is encoded by the PA4022-eat-eutBC operon and consists of a transport protein (Eat), an ethanolamine-ammonia lyase (EutBC), and an acetaldehyde dehydrogenase (PA4022)."].
   Pairwise identities (genes/PSEAE/PA4022/PA4022-bioinformatics/RESULTS.md): PA4022 vs
   ExaC Q9ZAA1 98.2%, PA4022 vs PAO1 exaC/PA1984 (Q9I2C4) 98.4%, Q9ZAA1 vs PA1984 99.4%,
   so Q9ZAA1 (strain ATCC 17933) is the ortholog of PA1984 and PA4022 is a paralog.

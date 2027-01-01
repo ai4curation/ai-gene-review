@@ -7,13 +7,10 @@ PMID:17098912 in the cache, PMC1796984; abstract of PMID:15522204).
 ## Literature
 
 - Cipollone et al. 2004 (PMID:15522204; abstract): recombinant RhdA transfers sulfur from
-  thiosulfate to cyanide via a persulfide on Cys230 ["the titration of active Pa RhdA with cyanide
-  indicates the presence of one extra sulfur bound to the Cys230 Sgamma atom per active enzyme
-  molecule"]; Km thiosulfate 1.0 mM (pH 7.3), Km cyanide 14 mM, Vmax 750 umol/min/mg.
+  thiosulfate to cyanide via a persulfide on Cys230 [source: PMID:15522204 "the titration of active Pa RhdA with cyanide indicates the presence of one extra sulfur bound to the Cys230 Sgamma atom per active enzyme molecule"]; Km thiosulfate 1.0 mM (pH 7.3), Km cyanide 14 mM, Vmax 750 umol/min/mg.
 - Cipollone et al. 2007 (PMID:17098912; full text): fractionation with ICDH and beta-lactamase
   markers places RhdA in the cytoplasm; the deletion mutant keeps 12% of cytoplasmic rhodanese
-  activity and is complemented ["remarkable differences were observed at the cytoplasmic level,
-  with PAO1Δ rhdA showing 12% of wild-type activity"]; impaired growth under cyanogenic
+  activity and is complemented [source: PMID:17098912 "remarkable differences were observed at the cytoplasmic level, with PAO1Δ rhdA showing 12% of wild-type activity"]; impaired growth under cyanogenic
   conditions and outcompeted by wild type.
 
 ## Review decisions

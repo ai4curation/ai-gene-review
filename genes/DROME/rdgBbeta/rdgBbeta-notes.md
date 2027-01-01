@@ -28,7 +28,7 @@ The human ortholog PITPNC1 has been characterized biochemically [PMID:22822086].
 - It does **NOT** significantly bind phosphatidylcholine (PC)
 - This distinguishes it from Class I PITPs (PITPalpha, PITPbeta/vibrator/giotto) which bind both PI and PC
 
-[PMID:22822086 "the lipid binding properties of this protein are distinct to Class I PITPs because, besides phosphatidylinositol (PI), RdgBbeta binds and transfers phosphatidic acid (PA) but hardly binds phosphatidylcholine"]
+[source: PMID:22822086 "the lipid binding properties of this protein are distinct to Class I PITPs because, besides PI, RdgBβ binds and transfers phosphatidic acid (PA) but hardly binds phosphatidylcholine."]
 
 PITPNC1/RdgBbeta is the first lipid-binding protein identified that can bind and transfer PA.
 When purified from E. coli, it was preloaded with PA and phosphatidylglycerol.

@@ -17,11 +17,11 @@ four propionate side chains of Fe-coproporphyrin III (coproheme) to vinyl groups
 heme b (protoheme IX). Coproheme serves as both substrate and redox cofactor; the reaction
 proceeds via a three-propionate harderoheme III intermediate.
 
-- [PMID:27936663 "Coproheme decarboxylase catalyzes two sequential oxidative decarboxylations with"]
-  ... with [PMID:27936663 "H2O2 as the oxidant, coproheme III as substrate and cofactor, and heme b as the"] product.
-- [PMID:26083961 "H2O2-dependent manner by the enzyme HemQ. Using the HemQ from Staphylococcus"]
+- [source: PMID:27936663 "Coproheme decarboxylase catalyzes two sequential oxidative decarboxylations with"]
+  ... with [source: PMID:27936663 "H2O2 as the oxidant, coproheme III as substrate and cofactor, and heme b as the"] product.
+- [source: PMID:26083961 "H2O2-dependent manner by the enzyme HemQ. Using the HemQ from Staphylococcus"]
   aureus; the initial decarboxylation yields the harderoheme III isomer as intermediate.
-- Genetic role: [PMID:23737523 "pathway. The ΔhemQ mutant accumulates coproporphyrin specifically under aerobic"]
+- Genetic role: [source: PMID:23737523 "pathway. The ΔhemQ mutant accumulates coproporphyrin specifically under aerobic"]
   conditions; the mutant is a slow-growing small-colony variant rescued by exogenous heme.
   The same paper reports the protein has "very modest reactivity with H2O2 or peracetic
   acid" and no chlorite-dismutase activity.

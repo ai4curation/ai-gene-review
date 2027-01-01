@@ -9,9 +9,9 @@
 - PMID:30276262: AtSQase (RefSeq WP_035199431) GH31 SQase with ERWY motif; PNPSQ kcat 22.3 s-1,
   KM 0.21 mM; no PNPGlc activity; hydrolyzes both SQGro epimers, prefers 2'R; structures 5OHS/5OHY;
   E270/K245 second-shell pair needed for catalysis
-  [PMID:30276262 "AtSQase exhibited high specificity for 4-nitrophenyl α-d-sulfoquinovoside (PNPSQ)"]
+  [source: PMID:30276262 "AtSQase exhibited high specificity for 4-nitrophenyl α-d-sulfoquinovoside (PNPSQ)"]
 - PMID:35074914: identifies Atu3285 (smoI) as that SQase; SmoI-D455N/SQGro complex (7OFX)
-  [PMID:35074914 "We previously reported that Atu3285 (smoI) encodes an SQase that preferentially hydrolyzes 2'R-SQGro, the natural stereoisomer of this glycoside"]
+  [source: PMID:35074914 "We previously reported that Atu3285 (smoI) encodes an SQase that preferentially hydrolyzes 2'R-SQGro, the natural stereoisomer of this glycoside"]
   and SmoC cannot use SQGro, so SmoI must act first.
 
 ## PAINT

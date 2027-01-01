@@ -12,8 +12,7 @@ was read in full.
 - PMID:14679249 (He et al. 2004), full text: pmpM cloned into drug-hypersensitive E. coli KAM32
   raises MICs of fluoroquinolones, benzalkonium chloride, ethidium, TPP and others;
   energy-dependent ethidium efflux is Na+-independent; in everted membrane vesicles benzalkonium
-  drives H+ efflux [PMID:14679249 "Addition of benzalkonium chloride to the assay mixture caused
-  efflux of H + , indicating that H + -benzalkonium chloride antiport took place."]. Deleting
+  drives H+ efflux [source: PMID:14679249 "Addition of benzalkonium chloride to the assay mixture caused efflux of H + , indicating that H + -benzalkonium chloride antiport took place."]. Deleting
   pmpM in the Mex-deficient strain PMX52 lowers MICs of benzalkonium, ethidium, acriflavine and
   TPPCl. No localization, fractionation or topology experiment is reported; the only
   membrane-related data are transport assays in E. coli everted membrane vesicles.
@@ -49,7 +48,7 @@ MATE transporter. No GO_CENTRAL defect. One PSEUDOCAP defect (GO:0098567, CONFIR
 
 ## 2026-12-25: re-review of REMOVE actions
 
-- `GO:0098567 periplasmic side of plasma membrane` (IDA, PMID:14679249, PseudoCAP) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The seed verdict in the table above (WRONG: the paper does not support the row) stands, and so does the CONFIRMED source defect that asks PseudoCAP to replace the term with plasma membrane. What does not stand is the second half of the old reason, that the term "misdescribes a polytopic transporter as located on one face of the membrane". GO defines GO:0098567 as "The leaflet of the plasma membrane that faces the periplasm, including any protein embedded in, attached to, or peripherally associated with it." (local GO database, read on 2026-12-24), so the term is not false of a transporter that spans the membrane; the record predicts 12 transmembrane helices and a multi-pass inner membrane protein [file:PSEAE/pmpM/pmpM-uniprot.txt "Multi-pass membrane protein"]. A claim that is not false and has no experiment behind it is an over-annotation: the membrane data in the paper are transport assays in everted vesicles, which resolve no sidedness.
+- `GO:0098567 periplasmic side of plasma membrane` (IDA, PMID:14679249, PseudoCAP) is now MARK_AS_OVER_ANNOTATED, not REMOVE. The seed verdict in the table above (WRONG: the paper does not support the row) stands, and so does the CONFIRMED source defect that asks PseudoCAP to replace the term with plasma membrane. What does not stand is the second half of the old reason, that the term "misdescribes a polytopic transporter as located on one face of the membrane". GO defines GO:0098567 as "The leaflet of the plasma membrane that faces the periplasm, including any protein embedded in, attached to, or peripherally associated with it." (local GO database, read on 2026-12-24), so the term is not false of a transporter that spans the membrane; the record predicts 12 transmembrane helices and a multi-pass inner membrane protein [source: file:PSEAE/pmpM/pmpM-uniprot.txt "Multi-pass membrane protein"]. A claim that is not false and has no experiment behind it is an over-annotation: the membrane data in the paper are transport assays in everted vesicles, which resolve no sidedness.
 - Compare the wzx review, where the same term is KEEP_AS_NON_CORE because that paper maps periplasmic loops.
 - Action counts are now ACCEPT 4, MODIFY 2, TOO_GENERAL 3, KEEP_AS_NON_CORE 1 and MARK_AS_OVER_ANNOTATED 1.
 

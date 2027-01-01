@@ -7,7 +7,7 @@ a cytosolic trans-prenyltransferase of the mevalonate/isoprenoid pathway.
 
 - UniProt names the protein "Farnesyl pyrophosphate synthase" with two catalytic activities:
   EC 2.5.1.10 ((2E,6E)-farnesyl diphosphate synthase / geranyltranstransferase) and
-  EC 2.5.1.1 (dimethylallyltranstransferase) [file:human/FDPS/FDPS-uniprot.txt "EC=2.5.1.10 {ECO:0000269|PubMed:16684881}" / "EC=2.5.1.1 {ECO:0000269|PubMed:16684881}"].
+  EC 2.5.1.1 (dimethylallyltranstransferase) [source: file:human/FDPS/FDPS-uniprot.txt "EC=2.5.1.10 {ECO:0000269|PubMed:16684881}"] [source: file:human/FDPS/FDPS-uniprot.txt "EC=2.5.1.1 {ECO:0000269|PubMed:16684881}"].
 - FUNCTION: "Key enzyme in isoprenoid biosynthesis which catalyzes the formation of farnesyl diphosphate (FPP),
   a precursor for several classes of essential metabolites including sterols, dolichols, carotenoids, and ubiquinones.
   FPP also serves as substrate for protein farnesylation and geranylgeranylation. Catalyzes the sequential
@@ -25,7 +25,7 @@ a cytosolic trans-prenyltransferase of the mevalonate/isoprenoid pathway.
 
 ## Experimental evidence for catalysis (EC 2.5.1.1 / 2.5.1.10)
 
-[PMID:16684881 "The molecular mechanism of nitrogen-containing bisphosphonates as antiosteoporosis drugs"] —
+"The molecular mechanism of nitrogen-containing bisphosphonates as antiosteoporosis drugs" (PMID:16684881) —
 abstract-only in cache (`full_text_available: false`). Establishes human FPPS as the bisphosphonate target and
 states: "FPPS, a key branchpoint of the mevalonate pathway, catalyzes the successive condensation of isopentenyl
 pyrophosphate with dimethylallyl pyrophosphate and geranyl pyrophosphate." High-resolution X-ray structures of the
@@ -56,7 +56,7 @@ gene variants underlie porokeratosis. Not an existing GO annotation in the GOA s
 
 ## RNA binding (moonlighting candidate)
 
-[PMID:22658674 "Insights into RNA biology from an atlas of mammalian mRNA-binding proteins"] — abstract-only in cache.
+"Insights into RNA biology from an atlas of mammalian mRNA-binding proteins" (PMID:22658674) — abstract-only in cache.
 Proteome-wide "interactome capture" in HeLa; "We identify 860 proteins that qualify as RBPs by biochemical and
 statistical criteria," including many metabolic enzymes. FDPS was among captured proteins → HDA GO:0003723 RNA binding
 annotation. No FDPS-specific RNA-dependent function known; kept as non-core.

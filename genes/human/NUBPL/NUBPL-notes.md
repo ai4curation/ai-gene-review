@@ -2,34 +2,29 @@
 
 UniProt: Q8TB37 (NUBPL_HUMAN). HGNC:20278. Gene synonym C14orf127. 319 aa precursor
 with an N-terminal mitochondrial transit peptide (residues 1-38); mature chain 39-319
-(PRO_0000184950) [file:human/NUBPL/NUBPL-uniprot.txt "TRANSIT 1..38 /note=\"Mitochondrion\""].
+(PRO_0000184950) [source: file:human/NUBPL/NUBPL-uniprot.txt "TRANSIT 1..38 /note= ... Mitochondrion"].
 
 ## Identity / family
 
 - RecName "Iron-sulfur cluster transfer protein NUBPL"; AltNames "IND1 homolog",
-  "Nucleotide-binding protein-like", "huInd1" [file:human/NUBPL/NUBPL-uniprot.txt
-  "RecName: Full=Iron-sulfur cluster transfer protein NUBPL"].
+  "Nucleotide-binding protein-like", "huInd1" [source: file:human/NUBPL/NUBPL-uniprot.txt "RecName: Full=Iron-sulfur cluster transfer protein NUBPL"].
 - Member of the Mrp/NBP35 ATP-binding proteins family — a P-loop NTPase family of
-  Fe-S cluster carrier/assembly factors [file:human/NUBPL/NUBPL-uniprot.txt
-  "Belongs to the Mrp/NBP35 ATP-binding proteins family"].
+  Fe-S cluster carrier/assembly factors [source: file:human/NUBPL/NUBPL-uniprot.txt "Belongs to the Mrp/NBP35 ATP-binding proteins family"].
 - InterPro/Pfam signatures: Mrp/NBP35 ATP-bd (IPR019591), NUBPL-like (IPR044304),
   P-loop NTPase (IPR027417), Mrp-like_CS (IPR000808); PANTHER PTHR42961
   "IRON-SULFUR PROTEIN NUBPL"; CDD cd02037 Mrp_NBP35 [file:human/NUBPL/NUBPL-uniprot.txt].
 
 ## Molecular function
 
-- COFACTOR: binds 1 [4Fe-4S] cluster (ChEBI:49883) [file:human/NUBPL/NUBPL-uniprot.txt
-  "Name=[4Fe-4S] cluster; Xref=ChEBI:CHEBI:49883" / "Note=Binds 1 [4Fe-4S] cluster."].
+- COFACTOR: binds 1 [4Fe-4S] cluster (ChEBI:49883) [source: file:human/NUBPL/NUBPL-uniprot.txt "Name=[4Fe-4S] cluster; Xref=ChEBI:CHEBI:49883"] [source: file:human/NUBPL/NUBPL-uniprot.txt "Note=Binds 1 [4Fe-4S] cluster."].
 - The Fe-S cluster is bound via a conserved CXXC motif; mutagenesis of Cys-244 and
   Cys-247 (C->A double mutant) causes a defect in complex I assembly
-  [file:human/NUBPL/NUBPL-uniprot.txt "MUTAGEN 244 ... Defect in complex I assembly;
-  when associated with A-247."]. The primary paper: "huInd1 can bind an Fe/S cluster
+  [source: file:human/NUBPL/NUBPL-uniprot.txt "MUTAGEN 244 ... Defect in complex I assembly; when associated with A-247."]. The primary paper: "huInd1 can bind an Fe/S cluster
   via a conserved CXXC motif in a labile fashion" [PMID:19752196 abstract].
 - ATP-binding P-loop: BINDING 75..82 ligand ATP (CHEBI:30616), ECO:0000255
-  [file:human/NUBPL/NUBPL-uniprot.txt "BINDING 75..82 /ligand=\"ATP\""]. Sequence has
+  [source: file:human/NUBPL/NUBPL-uniprot.txt "BINDING 75..82 /ligand= ... ATP"]. Sequence has
   the classic Walker-A/P-loop "GKGGVGKS" at ~res 74-81 (SQ line). Keywords include
-  ATP-binding and Nucleotide-binding [file:human/NUBPL/NUBPL-uniprot.txt "KW ...
-  ATP-binding ... Nucleotide-binding"].
+  ATP-binding and Nucleotide-binding [source: file:human/NUBPL/NUBPL-uniprot.txt "... ATP-binding ... Nucleotide-binding"].
 - GO:0140663 "ATP-dependent FeS chaperone activity" is defined as "Binding to and
   delivering metal ions to a target protein, driven by ATP hydrolysis" (OLS/GO). This
   is the most specific MF term matching NUBPL's role as an Fe-S cluster carrier that
@@ -40,8 +35,7 @@ with an N-terminal mitochondrial transit peptide (residues 1-38); mature chain 3
 - Function (UniProt): "Iron-sulfur cluster transfer protein involved in the assembly of
   the mitochondrial membrane respiratory chain NADH dehydrogenase (Complex I) ... May
   deliver one or more Fe-S clusters to complex I subunits" (ECO:0000269|PubMed:19752196)
-  [file:human/NUBPL/NUBPL-uniprot.txt "Iron-sulfur cluster transfer protein involved in
-  the assembly of the mitochondrial membrane respiratory chain NADH dehydrogenase"].
+  [source: file:human/NUBPL/NUBPL-uniprot.txt "Iron-sulfur cluster transfer protein involved in the assembly of the mitochondrial membrane respiratory chain NADH dehydrogenase"].
 - Primary evidence (PMID:19752196, Sheftel et al., MCB 2009): huInd1 is "critically
   required for the assembly of complex I". RNAi knockdown → "strong decreases in complex
   I protein and activity levels, remodeling of respiratory supercomplexes, and alteration
@@ -58,7 +52,7 @@ with an N-terminal mitochondrial transit peptide (residues 1-38); mature chain 3
 ## Localization
 
 - Mitochondrion (SUBCELLULAR LOCATION), ECO:0000269|PubMed:19752196
-  [file:human/NUBPL/NUBPL-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"]. IDA in GOA
+  [source: file:human/NUBPL/NUBPL-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"]. IDA in GOA
   from PMID:19752196 and HPA (GO_REF:0000052). Multiple Reactome TAS + ARBA IEA place it
   in the mitochondrial matrix (GO:0005759), consistent with a matrix-soluble assembly
   factor acting on the peripheral (matrix) arm of Complex I.
@@ -68,8 +62,7 @@ with an N-terminal mitochondrial transit peptide (residues 1-38); mature chain 3
 ## Interactions
 
 - IntAct: NUBPL interacts with NUBP2 (Q9Y5Y2; NbExp=6) and KDM8/JMJD5 isoform
-  (Q8N371-3; NbExp=3) [file:human/NUBPL/NUBPL-uniprot.txt "Q8TB37; Q9Y5Y2: NUBP2" /
-  "Q8TB37; Q8N371-3: KDM8"]. GOA carries these as two bare GO:0005515 "protein binding"
+  (Q8N371-3; NbExp=3) [source: file:human/NUBPL/NUBPL-uniprot.txt "Q8TB37; Q9Y5Y2: NUBP2"] [source: file:human/NUBPL/NUBPL-uniprot.txt "Q8TB37; Q8N371-3: KDM8"]. GOA carries these as two bare GO:0005515 "protein binding"
   IPI rows from PMID:32296183 (HuRI binary interactome). NUBP2 is a cytosolic
   Fe-S-cluster (CIA) NBP35-family paralog; a Y2H interaction with NUBPL does not
   establish a specific mitochondrial molecular function, so bare "protein binding" is an
@@ -81,14 +74,12 @@ with an N-terminal mitochondrial transit peptide (residues 1-38); mature chain 3
 ## Disease
 
 - Mitochondrial complex I deficiency, nuclear type 21 (MC1DN21; MIM:618242), autosomal
-  recessive; variants incl. G56R, D105Y, L193F [file:human/NUBPL/NUBPL-uniprot.txt
-  "Mitochondrial complex I deficiency, nuclear type 21 (MC1DN21)"]. Confirms the
+  recessive; variants incl. G56R, D105Y, L193F [source: file:human/NUBPL/NUBPL-uniprot.txt "Mitochondrial complex I deficiency, nuclear type 21 (MC1DN21)"]. Confirms the
   physiological requirement of NUBPL for Complex I in humans (PMID:20818383, PMID:23553477).
 
 ## Reactome pathway
 
-- DR Reactome R-HSA-6799198 "Complex I biogenesis" [file:human/NUBPL/NUBPL-uniprot.txt
-  "Reactome; R-HSA-6799198; Complex I biogenesis."].
+- DR Reactome R-HSA-6799198 "Complex I biogenesis" [source: file:human/NUBPL/NUBPL-uniprot.txt "Reactome; R-HSA-6799198; Complex I biogenesis."].
 
 ## Curation decisions (summary)
 

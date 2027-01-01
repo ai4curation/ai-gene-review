@@ -20,16 +20,11 @@ returned 500 errors). Primary data:
      in biofilm reduction" and overexpression of PA1107 gave pronounced pellicles.
 2. Merritt et al. 2010 [PMID:20978535], full text cached. Named RoeA. Plasmid PA1107
    raised c-di-GMP 22-fold in a deletion background, the GGAAF mutant did not, and a
-   PleD*-RoeA GGDEF chimera was active in vitro [PMID:20978535 "Both of these
-   chimeras could be purified, but only the construct with the WT GGEEF domain
-   demonstrated in vitro DGC activity (Fig. 2H)."]. Full-length purified RoeA was
+   PleD*-RoeA GGDEF chimera was active in vitro [source: PMID:20978535 "Both of these chimeras could be purified, but only the construct with the WT GGEEF domain demonstrated in vitro DGC activity (Fig. 2H)."]. Full-length purified RoeA was
    inactive in vitro. The deletion reduced biofilm and Pel production in PA14, and
-   swarmed about 2-fold better than WT [PMID:20978535 "the ∆roeA mutant swarms ~2-fold
-   better than the WT"], but flagellar reversal and swimming speed were unchanged.
+   swarmed about 2-fold better than WT [source: PMID:20978535 "the ∆roeA mutant swarms ~2-fold better than the WT"], but flagellar reversal and swimming speed were unchanged.
 3. Eilers et al. 2022 [PMID:35935233] (PAO1 deletion library): ΔroeA lowered global
-   c-di-GMP but, unlike in PA14, increased flow-cell biomass [PMID:35935233 "Only four
-   mutants exhibited elevated biomass measurements, namely PA0847 (Zhang et al.,
-   2019), PA1107 (roeA; Cole and Lee, 2016), PA4367 and PA3825"]. The direction of the
+   c-di-GMP but, unlike in PA14, increased flow-cell biomass [source: PMID:35935233 "Only four mutants exhibited elevated biomass measurements, namely PA0847 (Zhang et al., 2019), PA1107 (roeA; Cole and Lee, 2016), PA4367 and PA3825"]. The direction of the
    biofilm effect therefore depends on strain and assay.
 
 ## PseudoCAP IBA-seed assessment

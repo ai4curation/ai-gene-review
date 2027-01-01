@@ -118,9 +118,7 @@ UniProt accession from the UniProt API.
 
 1. **rab8A** (*D. discoideum*, UniProt P20790, locus DDB_G0280043) — Rab8a
    small GTPase. PMID:22323285 (Essid et al. 2012, *Mol Biol Cell*) is the
-   anchor publication for the new MF term itself: "Rab8a regulates the
-   exocyst-mediated kiss-and-run discharge of the *Dictyostelium*
-   contractile vacuole". This is the cleanest review target — the underlying
+   anchor publication for the new MF term itself: "Rab8a regulates the exocyst-mediated kiss-and-run discharge of the *Dictyostelium* contractile vacuole" (PMID:22323285). This is the cleanest review target — the underlying
    experiment characterised the molecular tethering activity of Rab8a at the
    contractile vacuole / plasma membrane discharge site.
 

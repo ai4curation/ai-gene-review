@@ -6,9 +6,9 @@ Fetch: `just fetch-gene SCHPO cut6` fetched the correct accession (ACAC_SCHPO, P
 - "cut6" = cell untimely torn 6 (a mitotic mutant class) but the gene is acetyl-CoA carboxylase, orthologue of S. cerevisiae ACC1.
 
 ## Evidence
-- [PMID:8769419 "The cut6+ and lsd1+ genes are essential for viability and encode, respectively, acetyl CoA carboxylase and fatty acid synthetase, the key enzymes for fatty acid synthesis"].
-- Mitotic phenotype: [PMID:8769419 "Two fission yeast temperature-sensitive mutants, cut6 and lsd1, show a defect in nuclear division"];
-  [PMID:8769419 "A reduced level of fatty acid thus led to impaired separation of non-chromosomal nuclear components"].
+- [source: PMID:8769419 "The cut6+ and lsd1+ genes are essential for viability and encode, respectively, acetyl CoA carboxylase and fatty acid synthetase, the key enzymes for fatty acid synthesis"].
+- Mitotic phenotype: [source: PMID:8769419 "Two fission yeast temperature-sensitive mutants, cut6 and lsd1, show a defect in nuclear division"];
+  [source: PMID:8769419 "A reduced level of fatty acid thus led to impaired separation of non-chromosomal nuclear components"].
 - Domains/activities by similarity to S. cerevisiae ACC1 (Q00955) [UniProt:P78820]: BC, BCCP, CT; Mn2+, biotin cofactors.
 - Cytoplasm/cytosol: ORFeome (PMID:16823372). Interaction with sad1 (two-hybrid, PMID:14655046; not in GOA).
 

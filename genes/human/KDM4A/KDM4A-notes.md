@@ -12,8 +12,7 @@ events.
 - KDM4A is the JMJD2A/KDM4A branch of PANTHER PTHR10694. Its catalytic JmjN/JmjC
   core places it with the other KDM4 histone lysine demethylases.
 - Hillringhaus et al. assayed the human KDM4A-E catalytic domains and found the
-  key paralog split: [PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as
-  substrates, whereas KDM4D/E only accepted H3K9"]. That supports H3K9me2/me3 and
+  key paralog split: [source: PMID:21914792 "KDM4A/B/C accepted both H3K9 and H3K36 as substrates, whereas KDM4D/E only accepted H3K9"]. That supports H3K9me2/me3 and
   H3K36me2/me3 demethylase activity for KDM4A, and it blocks propagating H3K36
   activity to KDM4D/E.
 - KDM4A has a second chromatin-reader function through its tandem Tudor domain.

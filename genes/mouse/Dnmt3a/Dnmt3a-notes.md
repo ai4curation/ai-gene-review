@@ -30,15 +30,12 @@ its experimental findings will be the reference for transfer to human DNMT3A (Q9
 ### What is experimentally established in mouse (direct evidence)
 
 - DNA C5-methyltransferase activity: unmethylated and hemimethylated substrates are methylated with similar
-  efficiency; CpA is methylated about 2x slower than CpG [PMID:11399089 "a high methylation activity was
-  also found at CpA sites, which are modified only twofold slower than CpG sites"].
-- De novo methylation in ES cells and embryos, with Dnmt3b [PMID:10555141 "Inactivation of both genes by
-  gene targeting blocks de novo methylation in ES cells and early embryos"]. Re-expression rescues
+  efficiency; CpA is methylated about 2x slower than CpG [source: PMID:11399089 "a high methylation activity was also found at CpA sites, which are modified only twofold slower than CpG sites"].
+- De novo methylation in ES cells and embryos, with Dnmt3b [source: PMID:10555141 "Inactivation of both genes by gene targeting blocks de novo methylation in ES cells and early embryos"]. Re-expression rescues
   methylation [PMID:12897133].
-- Germline imprints: germline cKO removes maternal imprints and most paternal imprints [PMID:15215868
-  "both Dnmt3a and Dnmt3L are required for methylation of most imprinted loci in germ cells"]. In
+- Germline imprints: germline cKO removes maternal imprints and most paternal imprints [source: PMID:15215868 "both Dnmt3a and Dnmt3L are required for methylation of most imprinted loci in germ cells"]. In
   prospermatogonia Dnmt3a targets H19 and Dlk1/Gtl2 DMRs, SineB1, IAP and Line1, but satellites need only
-  Dnmt3b [PMID:17616512 "Only Dnmt3b was required for the methylation of the satellite repeats"]. The Zdbf2
+  Dnmt3b [source: PMID:17616512 "Only Dnmt3b was required for the methylation of the satellite repeats"]. The Zdbf2
   DMR depends on Dnmt3a [PMID:20385583]. That paper carries a 2014 expression of concern.
 - PWWP domain: reads H3K36me3 [PMID:20547484] and H3K36me2 [PMID:31485078]. It targets the enzyme to
   pericentric heterochromatin and is needed for major-satellite methylation in ES cells [PMID:15456878].

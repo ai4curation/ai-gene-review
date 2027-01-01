@@ -9,13 +9,13 @@ and the cached publications (all abstract-only). PMID:10978348 (Temple and Rajag
 
 - UniProt P32173, molybdenum cofactor guanylyltransferase, EC 2.7.7.77; synonyms chlB, mob,
   narB; b3857. MobA family (HAMAP MF_00316, PANTHER PTHR19136).
-- Curated function [file:ECOLI/mobA/mobA-uniprot.txt "Transfers a GMP moiety from GTP to Mo-molybdopterin (Mo-MPT) cofactor (Moco or molybdenum cofactor) to form Mo-molybdopterin guanine dinucleotide (Mo-MGD) cofactor."]; also bis-MGD; GTP-specific.
+- Curated function [source: file:ECOLI/mobA/mobA-uniprot.txt "Transfers a GMP moiety from GTP to Mo-molybdopterin (Mo-MPT) cofactor (Moco or molybdenum cofactor) to form Mo-molybdopterin guanine dinucleotide (Mo-MGD) cofactor."]; also bis-MGD; GTP-specific.
 
 ## Evidence
 
-- chlB mutants lack MGD [PMID:1648082 "cells of chlB mutants were found to contain elevated levels of molybdopterin but no detectable molybdopterin guanine dinucleotide"].
-- Defined in vitro bis-MGD assembly into DMSOR [PMID:10978348 "Escherichia coli MobA, molybdopterin-Mo, GTP, and MgCl(2) are required and sufficient for the in vitro activation of purified DMSOR expressed in the absence of MobA."].
-- Structure; GTP in the N-terminal half, MPT site in the C-terminal half [PMID:10978347 "the GTP-binding site is located in the N-terminal half of the molecule"].
+- chlB mutants lack MGD [source: PMID:1648082 "cells of chlB mutants were found to contain elevated levels of molybdopterin but no detectable molybdopterin guanine dinucleotide"].
+- Defined in vitro bis-MGD assembly into DMSOR [source: PMID:10978348 "Escherichia coli MobA, molybdopterin-Mo, GTP, and MgCl(2) are required and sufficient for the in vitro activation of purified DMSOR expressed in the absence of MobA."].
+- Structure; GTP in the N-terminal half, MPT site in the C-terminal half [source: PMID:10978347 "the GTP-binding site is located in the N-terminal half of the molecule"].
 - N-terminal domain sets nucleotide specificity, C-terminal domain the acceptor protein
   (PMID:21081498).
 

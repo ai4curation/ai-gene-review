@@ -6,24 +6,24 @@
   ECO:0000255), heme-thiolate Cys439 (UniProt ECO:0000250). PANTHER PTHR47955:SF15
   (CYTOCHROME P450 71A2-LIKE) per UniProt DR line.
 - Tandem paralog of CYP71A13 (At2g30770) on chromosome 2; ~89% amino-acid identity
-  [PMID:25953104 "CYP71A13 shows 89% identity on the amino acid level compared with CYP71A12, and the corresponding genes are located as tandem copies on chromosome 2."]
-- Third close homolog CYP71A18 [PMID:25953104 "A third homolog, CYP71A18, shares 87% and 85% identity on the amino acid level to CYP71A12 and CYP71A13, respectively."]
+  [source: PMID:25953104 "CYP71A13 shows 89% identity on the amino acid level compared with CYP71A12, and the corresponding genes are located as tandem copies on chromosome 2."]
+- Third close homolog CYP71A18 [source: PMID:25953104 "A third homolog, CYP71A18, shares 87% and 85% identity on the amino acid level to CYP71A12 and CYP71A13, respectively."]
 
 ## Catalytic activity
 
 - Converts indole-3-acetaldoxime (IAOx). In vitro (yeast microsomes), CYP71A12 turns
   IAOx over at a rate similar to CYP71A13 but partitions products differently, favouring
   indole-3-carbaldehyde (IAL/ICHO) + cyanide over the Cys-IAN adduct that leads to camalexin
-  [PMID:24151049 "Although CYP71A12 turned over IAOx at a rate comparable to that of CYP71A13, the final products IAL and Cys-IAN accumulated in different ratios with these two enzymes"]
-  [PMID:24151049 "Conversion to oxidized products at the assay endpoint is illustrative: CYP71A13 produced Cys-IAN (20%) and IAL (2%), while CYP71A12 produced Cys-IAN (3%) and IAL (18%)."]
+  [source: PMID:24151049 "Although CYP71A12 turned over IAOx at a rate comparable to that of CYP71A13, the final products IAL and Cys-IAN accumulated in different ratios with these two enzymes"]
+  [source: PMID:24151049 "Conversion to oxidized products at the assay endpoint is illustrative: CYP71A13 produced Cys-IAN (20%) and IAL (2%), while CYP71A12 produced Cys-IAN (3%) and IAL (18%)."]
 - 18O2 labelling shows monooxygenation via an alpha-hydroxy-IAN (indole cyanohydrin)
-  intermediate [PMID:24151049 "With 97% 18O2, both CYP71A13 and CYP71A12 catalyze incorporation of the isotopic label into IAL (74% and 81% 18O incorporation, respectively, Figure S10), providing clear evidence for an α-hydroxy-IAN intermediate."]
+  intermediate [source: PMID:24151049 "With 97% 18O2, both CYP71A13 and CYP71A12 catalyze incorporation of the isotopic label into IAL (74% and 81% 18O incorporation, respectively, Figure S10), providing clear evidence for an α-hydroxy-IAN intermediate."]
 - Müller et al. 2015: ICHO major product; NADPH-dependent IAN -> ICHO + cyanide
-  [PMID:25953104 "For CYP71A12, after 30 min of enzymatic reaction, ICHO was the major product of the IAOx turnover independent of reduced glutathione addition"]
+  [source: PMID:25953104 "For CYP71A12, after 30 min of enzymatic reaction, ICHO was the major product of the IAOx turnover independent of reduced glutathione addition"]
 - In N. benthamiana reconstitution CYP71A12 can substitute for CYP71A13 (abstract only)
-  [PMID:23830903 "This has provided biochemical evidence for CYP71A12 conducting same reaction as CYP71A13 in the pathway."]
+  [source: PMID:23830903 "This has provided biochemical evidence for CYP71A12 conducting same reaction as CYP71A13 in the pathway."]
 - Rajniak et al. 2015: CYP71A12 is the cyanohydrin-forming step of the 4-OH-ICN pathway
-  [PMID:26352477 "Correlation analysis implicated CYP71A12, a P450 linked to camalexin biosynthesis18, as the most likely candidate gene for the cyanohydrin formation step (SI Table 3)."]
+  [source: PMID:26352477 "Correlation analysis implicated CYP71A12, a P450 linked to camalexin biosynthesis18, as the most likely candidate gene for the cyanohydrin formation step (SI Table 3)."]
 - GO term choice: GO:0047720 indoleacetaldoxime dehydratase activity (IAOx = IAN + H2O)
   is what CYP71A13 carries (IDA, PMID:17573535). CYP71A12 performs the same IAOx turnover
   but the chemistry is a heme-dependent monooxygenation through a cyanohydrin; the net
@@ -34,22 +34,22 @@
 ## Biological roles
 
 ### Indole-3-carboxylic acid (ICOOH/ICA) and 4-OH-ICN branch - the main in vivo role
-- [PMID:25953104 "A major role of CYP71A12 was identified for the inducible biosynthesis of ICOOH ."]
-- [PMID:25953104 "Specifically, the ICOOH methyl ester was reduced to 12% of the wild-type level in AgNO 3 -challenged cyp71a12 leaves."]
-- [PMID:26352477 "all ICN derivatives with the exception of A6 are at ~10% of WT levels in the cyp71A12 mutant, but unaffected in the cyp71A13 and cyp71A18 mutants"]
+- [source: PMID:25953104 "A major role of CYP71A12 was identified for the inducible biosynthesis of ICOOH ."]
+- [source: PMID:25953104 "Specifically, the ICOOH methyl ester was reduced to 12% of the wild-type level in AgNO 3 -challenged cyp71a12 leaves."]
+- [source: PMID:26352477 "all ICN derivatives with the exception of A6 are at ~10% of WT levels in the cyp71A12 mutant, but unaffected in the cyp71A13 and cyp71A18 mutants"]
 - So for ICN/ICA metabolites CYP71A12 is non-redundant, whereas for camalexin
   CYP71A13 is dominant. No GO process term exists for ICOOH or 4-OH-ICN biosynthesis.
 
 ### Camalexin biosynthesis - minor in leaves, major in roots
-- Leaves: [PMID:25953104 "Based on the comparison of cyp71a13 and cyp71a12 cyp71a13 phenotypes, the contribution of CYP71A12 to camalexin formation in leaves is significant but minor in relation to CYP71A13."]
-- Roots, flg22: [PMID:20348432 "Indeed, a cyp71A12 insertion mutant was dramatically impaired for camalexin accumulation in the roots ( Figure 3 )."]
+- Leaves: [source: PMID:25953104 "Based on the comparison of cyp71a13 and cyp71a12 cyp71a13 phenotypes, the contribution of CYP71A12 to camalexin formation in leaves is significant but minor in relation to CYP71A13."]
+- Roots, flg22: [source: PMID:20348432 "Indeed, a cyp71A12 insertion mutant was dramatically impaired for camalexin accumulation in the roots ( Figure 3 )."]
 - Metabolon: CYP71A12 synthesizes indole-3-cyanohydrin used for camalexin
   (PMID:31511315, abstract only): "indole-3-cyanohydrin, which is synthesized by CYP71A12 and especially CYP71A13".
   The metabolon co-IP/FRET data were mostly on CYP71A13/CYP71B15 baits; the IPI with
   CYP71B15 (Q9LW27) is UniProt/IntAct-curated.
 
 ### Defense
-- Pst susceptibility: [PMID:26352477 "Using surface inoculation to mimic the natural infection process, we found that compared to WT, the adult leaves of cyp71A12 and cyp82C2 are more susceptible to the virulent bacterial hemibiotroph Pst (Pseudomonas syringae pv."]
+- Pst susceptibility: [source: PMID:26352477 "Using surface inoculation to mimic the natural infection process, we found that compared to WT, the adult leaves of cyp71A12 and cyp82C2 are more susceptible to the virulent bacterial hemibiotroph Pst (Pseudomonas syringae pv."]
 - Rhizobacterium-induced resistance (Pf.SS101): cyp71A12 among mutants that lose Pst
   resistance induction [PMID:23073694]; note this response is SA-dependent, while GO:0009682
   "induced systemic resistance" is defined as SA-independent - a mismatch.
@@ -65,10 +65,10 @@
   ground any GO annotation.
 
 ### Antifungal immunity and ICA (Pastorczyk et al. 2020, abstract only)
-- [PMID:31411742 "Our results indicate that CYP71A12, but not CYP71A13, is the major enzyme responsible for the accumulation of ICA in Arabidopsis in response to pathogen ingression."]
-- [PMID:31411742 "We also show that both enzymes are key players in the resistance of Arabidopsis against selected filamentous pathogens after they invade."]
+- [source: PMID:31411742 "Our results indicate that CYP71A12, but not CYP71A13, is the major enzyme responsible for the accumulation of ICA in Arabidopsis in response to pathogen ingression."]
+- [source: PMID:31411742 "We also show that both enzymes are key players in the resistance of Arabidopsis against selected filamentous pathogens after they invade."]
 - Downstream ICA pathway: CYP71B6 converts IAN to ICHO/ICOOH and AAO1 oxidizes ICHO
-  [PMID:24728709 "CYP71B6 was expressed in Saccharomyces cerevisiae and shown to efficiently convert indole-3-acetonitrile into ICHO and ICOOH, thereby releasing cyanide."]
+  [source: PMID:24728709 "CYP71B6 was expressed in Saccharomyces cerevisiae and shown to efficiently convert indole-3-acetonitrile into ICHO and ICOOH, thereby releasing cyanide."]
 
 ## Rhea / UniProt / PAINT cross-check
 - UniProt O49340 has no CATALYTIC ACTIVITY/Rhea line (EC 1.14.-.-, ECO:0000305); function
@@ -187,8 +187,7 @@ relative to the previous version:
 
 Provenance from the independent notes: UniProt O49340 function "Converts indole-3-acetaldoxime to indole
 cyanohydrin. Involved in the biosynthetic pathway to 4-hydroxyindole-3-carbonyl nitrile (4-OH-ICN)";
-cyp71A12 ICN derivatives at ~10% of wild type [PMID:26352477 "all ICN derivatives with the exception of A6
-are at ~10% of WT levels in the cyp71A12 mutant, but unaffected in the cyp71A13 and cyp71A18 mutants"];
+cyp71A12 ICN derivatives at ~10% of wild type [source: PMID:26352477 "all ICN derivatives with the exception of A6 are at ~10% of WT levels in the cyp71A12 mutant, but unaffected in the cyp71A13 and cyp71A18 mutants"];
 ICOOH methyl ester at 12% of wild type in AgNO3-challenged cyp71a12 leaves [PMID:25953104].
 
 ## Source-defect re-review (2026-11-10)

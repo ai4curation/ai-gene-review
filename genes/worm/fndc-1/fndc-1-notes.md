@@ -22,26 +22,26 @@ mammalian ortholog: FUNDC1 · Family: FUN14 (Pfam PF04930, InterPro IPR007014).
 ## What is KNOWN in *C. elegans* (peer-reviewed, worm-established)
 
 1. **Contributes to paternal-mitochondria elimination after fertilization.**
-   - [PMID:31233739 "FNDC-1 is strongly expressed in sperm but not oocytes and contributes to paternal mitochondria elimination"]
-   - [PMID:31233739 "loss of fndc-1 retards the rate of paternal mitochondria degradation, but not that of membranous organelles, a nematode specific membrane compartment whose fusion is required for sperm motility"]
+   - [source: PMID:31233739 "FNDC-1 is strongly expressed in sperm but not oocytes and contributes to paternal mitochondria elimination"]
+   - [source: PMID:31233739 "loss of fndc-1 retards the rate of paternal mitochondria degradation, but not that of membranous organelles, a nematode specific membrane compartment whose fusion is required for sperm motility"]
    - Functional read-out that paternal mtDNA persists without fndc-1:
-     [PMID:31233739 "Paternal mitochondrial DNA is normally undetectable in wildtype larva, but can be detected in the cross-progeny of fndc-1 mutant males"]
+     [source: PMID:31233739 "Paternal mitochondrial DNA is normally undetectable in wildtype larva, but can be detected in the cross-progeny of fndc-1 mutant males"]
    - The authors frame this as the **first ubiquitin-independent mitophagy receptor** for
      sperm-mitochondria degradation:
-     [PMID:31233739 "This is the first example of a ubiquitin-independent mitophagy receptor playing a role in the selective degradation of sperm mitochondria"]
+     [source: PMID:31233739 "This is the first example of a ubiquitin-independent mitophagy receptor playing a role in the selective degradation of sperm mitochondria"]
    - fndc-1 is a **second, temporally distinct** route, redundant with an earlier
      ubiquitin-dependent (ubc-18/ubc-16 → proteasome/LGG-1) mechanism:
-     [PMID:31153831 "If paternal mitochondria are not eliminated via this early process, they are eventually removed from the embryo in a process that depends on the mitophagy adaptor protein, fndc-1"]
-     [PMID:31153831 "Thus, there are two redundant, but temporally distinct mechanisms that target paternal mitochondria for elimination in C. elegans"]
+     [source: PMID:31153831 "If paternal mitochondria are not eliminated via this early process, they are eventually removed from the embryo in a process that depends on the mitophagy adaptor protein, fndc-1"]
+     [source: PMID:31153831 "Thus, there are two redundant, but temporally distinct mechanisms that target paternal mitochondria for elimination in C. elegans"]
    - The phenotype is a **delay, not a block** (redundancy) → mild loss-of-function.
 
 2. **Mediates hypoxia-reoxygenation (HR)-induced mitophagy in somatic tissue (body-wall muscle).**
    - Establishes the worm ortholog identity explicitly:
-     [PMID:33416042 "Here, we provide evidence that FNDC-1 is the C. elegans ortholog of FUNDC1, and that its loss protects against injury in a worm model of HR"]
+     [source: PMID:33416042 "Here, we provide evidence that FNDC-1 is the C. elegans ortholog of FUNDC1, and that its loss protects against injury in a worm model of HR"]
    - Protection on *loss* depends on the UPRmt transcription factor ATFS-1:
-     [PMID:33416042 "This protection depends upon ATFS-1, a transcription factor that is central to the mitochondrial unfolded protein response (UPRmt)"]
+     [source: PMID:33416042 "This protection depends upon ATFS-1, a transcription factor that is central to the mitochondrial unfolded protein response (UPRmt)"]
    - FNDC-1 also has a role in non-hypoxic (basal) mitochondrial quality control:
-     [PMID:33416042 "These data support a role for FNDC-1 in non-hypoxic MQC, and further suggest that these changes are prophylactic in relation to subsequent HR"]
+     [source: PMID:33416042 "These data support a role for FNDC-1 in non-hypoxic MQC, and further suggest that these changes are prophylactic in relation to subsequent HR"]
    - (Quantitative HR-mitophagy data — mito-mKeima, mRuby3::FNDC-1 co-localization,
      proteinase-K OMM topology — are in the Lim 2021 full text, not the cached abstract.)
 

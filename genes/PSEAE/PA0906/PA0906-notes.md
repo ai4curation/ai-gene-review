@@ -9,16 +9,12 @@
 
 ## Literature (full text cached, PMC4500232)
 
-- [PMID:26100878 "We therefore reasoned PA0906, which we refer to here as AlpR, might be essential in P.
-  aeruginosa because it represses the expression of genes whose products can be lethal."]
-- [PMID:26100878 "Exposure of P. aeruginosa cells to the antibiotic ciprofloxacin, which leads to DNA
-  damage, resulted in cleavage of wild-type AlpR but not the AlpR mutant AlpR(S153A)"] — DNA-damage
+- [source: PMID:26100878 "We therefore reasoned PA0906, which we refer to here as AlpR, might be essential in P. aeruginosa because it represses the expression of genes whose products can be lethal."]
+- [source: PMID:26100878 "Exposure of P. aeruginosa cells to the antibiotic ciprofloxacin, which leads to DNA damage, resulted in cleavage of wild-type AlpR but not the AlpR mutant AlpR(S153A)"] — DNA-damage
   induced autocleavage dependent on the Ser-Lys dyad serine.
-- [PMID:26100878 "ChIP-Seq with an epitope-tagged version of AlpR revealed that AlpR associates with only
-  two regions of the PAO1 chromosome: the alpR-alpA and alpA-alpB intergenic regions"]
-- [PMID:26100878 "AlpR therefore exerts its effect on expression of these target genes directly."]
-- [PMID:26100878 "Cleavage of AlpR triggers a cell lysis program through de-repression of the alpA gene,
-  which encodes a positive regulator that activates expression of the alpBCDE lysis cassette."]
+- [source: PMID:26100878 "ChIP-Seq with an epitope-tagged version of AlpR revealed that AlpR associates with only two regions of the PAO1 chromosome: the alpR-alpA and alpA-alpB intergenic regions"]
+- [source: PMID:26100878 "AlpR therefore exerts its effect on expression of these target genes directly."]
+- [source: PMID:26100878 "Cleavage of AlpR triggers a cell lysis program through de-repression of the alpA gene, which encodes a positive regulator that activates expression of the alpBCDE lysis cassette."]
 - So AlpR is a direct, DNA-damage-inactivated repressor of alpR and alpA; lysis is executed by the AlpBCDE
   proteins (holin-like AlpB etc.), not by AlpR.
 

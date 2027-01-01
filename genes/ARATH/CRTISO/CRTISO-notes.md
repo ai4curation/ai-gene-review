@@ -8,8 +8,7 @@ carotenoid isomerase. Append, do not rewrite.
 - UniProt Q9M9Y8, `CRTSO_ARATH`, "Prolycopene isomerase, chloroplastic", EC 5.2.1.13,
   synonyms CCR2 (Carotenoid and chloroplast regulation protein 2), CRTISO; locus
   At1g06820, ORF F4H5.10; 595 aa precursor with a 56-residue chloroplast transit
-  peptide [file:ARATH/CRTISO/CRTISO-uniprot.txt "TRANSIT 1..56 /note=\"Chloroplast\"
-  /evidence=\"ECO:0007744|PubMed:22223895\""].
+  peptide [source: file:ARATH/CRTISO/CRTISO-uniprot.txt "TRANSIT 1..56 /note= ... Chloroplast ... /evidence= ... ECO:0007744|PubMed:22223895"].
 - Family: carotenoid/retinoid oxidoreductase family, CrtISO subfamily; PANTHER
   PTHR46313:SF3 "PROLYCOPENE ISOMERASE, CHLOROPLASTIC" (verified in
   `interpro/panther/panther.obo`; Q9M9Y8 is a listed member of PTHR46313:SF3 in
@@ -144,7 +143,7 @@ confirmed by esummary before fetching with `uv run ai-gene-review fetch-pmid`.
 - IPR002937 (amine oxidase domain) -> GO:0016491 oxidoreductase activity: a fold-level
   mapping. CRTISO shares the FAD-binding amine-oxidase fold with CRTI-type desaturases
   and monoamine oxidases but catalyses a cis-trans isomerization with no net redox
-  change [PMID:21209101 "catalyzing non-redox reactions"]; EC 5.2.1.13 is an isomerase
+  change [source: PMID:21209101 "catalyzing non-redox reactions"]; EC 5.2.1.13 is an isomerase
   class, and GO:0046608 sits under GO:0016859 cis-trans isomerase activity, not under
   GO:0016491. REMOVE as a paralog/fold activity the protein does not have (the brief's
   explicit rule for InterPro2GO rows). Note the older Isaacson 2004 model ("reversible

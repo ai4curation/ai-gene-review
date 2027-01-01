@@ -4,9 +4,9 @@ Fetch: `just fetch-gene SCHPO fas1` fetched the correct accession (FAS1_SCHPO, Q
 
 ## Subunit composition (checked against the naming-trap warning)
 - S. pombe fas1 = FAS **beta** subunit, as in S. cerevisiae FAS1:
-  [PMID:9693066 "We have cloned and sequenced the fission yeast (Schizosaccharomyces pombe) fas1+ gene, which encodes the fatty acid synthetase (FAS) beta subunit"],
+  [source: PMID:9693066 "We have cloned and sequenced the fission yeast (Schizosaccharomyces pombe) fas1+ gene, which encodes the fatty acid synthetase (FAS) beta subunit"],
   48.1% identity to budding-yeast beta. Alpha = fas2/lsd1 (Q10289). So the pombe/cerevisiae naming is congruent here.
-- [PMID:9693066 "These results indicate that the FAS complex from S. pombe forms a heterododecameric alpha6beta6 structure"]; ~six FMN per complex.
+- [source: PMID:9693066 "These results indicate that the FAS complex from S. pombe forms a heterododecameric alpha6beta6 structure"]; ~six FMN per complex.
 - Domains [UniProt:Q9UUG0]: AT, MPT, DH (MaoC-like), ER; UniProt also names an "S-acyl fatty acid synthase thioesterase" (EC 3.1.2.14) - not a real chain-release thioesterase in fungal FAS.
 
 ## GO-CAM (gomodel:678073a900002931)

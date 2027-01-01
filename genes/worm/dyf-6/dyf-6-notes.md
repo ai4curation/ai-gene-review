@@ -12,37 +12,37 @@
 ## KNOWN (well-supported)
 
 1. **DYF-6 is an IFT (intraflagellar transport) protein that moves within cilia.**
-   - [PMID:16648645 "Movement of DYF-6::GFP within the ciliated endings of the neurons indicates that DYF-6 is involved in IFT."]
-   - [PMID:16648645 "Anterograde movement appeared more apparent than retrograde movement."]
+   - [source: PMID:16648645 "Movement of DYF-6::GFP within the ciliated endings of the neurons indicates that DYF-6 is involved in IFT."]
+   - [source: PMID:16648645 "Anterograde movement appeared more apparent than retrograde movement."]
 
 2. **DYF-6 is (very likely) an IFT complex B component.** Bell 2006 inferred this from the OSM-6::GFP mislocalization pattern; Yi 2017/ComplexPortal biochemically place it in IFT-B.
-   - [PMID:16648645 "dyf-6 may encode a component of complex B IFT particles"]
-   - [PMID:16648645 "The pattern of OSM-6::GFP in dyf-6 mutants therefore more closely resembles that of a complex B IFT component."]
+   - [source: PMID:16648645 "dyf-6 may encode a component of complex B IFT particles"]
+   - [source: PMID:16648645 "The pattern of OSM-6::GFP in dyf-6 mutants therefore more closely resembles that of a complex B IFT component."]
    - UniProt SUBUNIT + ComplexPortal CPX-1290 (from PMID:28479320) list dyf-6 in IFT-B.
 
 3. **DYF-6 is required to build/maintain sensory cilia; loss foreshortens amphid & phasmid cilia.**
-   - [PMID:16648645 "the cilia of the amphid and phasmid dendritic endings are foreshortened"]
+   - [source: PMID:16648645 "the cilia of the amphid and phasmid dendritic endings are foreshortened"]
    - C. elegans sensory cilia are **non-motile**, so the specific process term is non-motile cilium assembly (GO:1905515, WormBase IMP).
 
 4. **DYF-6 acts cell-autonomously in the amphid sensory neurons; loss causes dye-filling/chemotaxis defects.**
-   - [PMID:16648645 "genes that affect chemotaxis and the ability of certain sensory neurons to take up fluorescent dyes from the environment"]
-   - [PMID:16648645 "genetic mosaic analysis, which indicates that dyf-6 functions in neurons of the amphid sensilla"]
+   - [source: PMID:16648645 "genes that affect chemotaxis and the ability of certain sensory neurons to take up fluorescent dyes from the environment"]
+   - [source: PMID:16648645 "genetic mosaic analysis, which indicates that dyf-6 functions in neurons of the amphid sensilla"]
 
 5. **Expression**: DYF-6::GFP in amphid & phasmid (and IL-region) ciliated neurons, plus hypodermis; expressed hatching→adult incl. dauer.
-   - [PMID:16648645 "DYF-6::GFP is expressed in amphid and phasmid neurons"]
-   - [PMID:16648645 "IFT can be observed in dauer larvae"]
+   - [source: PMID:16648645 "DYF-6::GFP is expressed in amphid and phasmid neurons"]
+   - [source: PMID:16648645 "IFT can be observed in dauer larvae"]
 
 6. **Conservation**: orthologs in fly (CG15161, ciliary) and mammals; human ortholog conserved throughout.
-   - [PMID:16648645 "DYF-6, the product of a complex locus, lacks known motifs, but orthologs are present in flies and mammals."]
-   - [PMID:16648645 "the human ortholog is conserved throughout and begins at the same methionine"]
+   - [source: PMID:16648645 "DYF-6, the product of a complex locus, lacks known motifs, but orthologs are present in flies and mammals."]
+   - [source: PMID:16648645 "the human ortholog is conserved throughout and begins at the same methionine"]
 
 7. **DYF-6/IFT-B is needed for dynein-2 ciliary entry** (retrograde IFT context).
-   - [PMID:28479320 "intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization"] (abstract-only cache; full text is the source of the IFT-B mass-spec membership)
+   - [source: PMID:28479320 "intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization"] (abstract-only cache; full text is the source of the IFT-B mass-spec membership)
 
 ## NOT known / gaps
 
-- **Molecular function of DYF-6/IFT46 is undefined.** No catalytic domain; large disordered N-terminus. Which IFT-B subunit(s) it directly contacts in the worm, and whether it (like Chlamydomonas IFT46, which uses its N-terminal domain to load outer dynein arms) has a cargo-adaptor activity, is not established here. GO MF aspect cannot currently express "structural subunit of IFT-B" (ontology gap). [PMID:16648645 "DYF-6, the product of a complex locus, lacks known motifs"]
-- **Function of the long dyf-6/F46F6.3 fusion isoform is unknown.** [PMID:16648645 "The function, if any, of the larger dyf-6 gene product remains unknown."]
+- **Molecular function of DYF-6/IFT46 is undefined.** No catalytic domain; large disordered N-terminus. Which IFT-B subunit(s) it directly contacts in the worm, and whether it (like Chlamydomonas IFT46, which uses its N-terminal domain to load outer dynein arms) has a cargo-adaptor activity, is not established here. GO MF aspect cannot currently express "structural subunit of IFT-B" (ontology gap). [source: PMID:16648645 "DYF-6, the product of a complex locus, lacks known motifs"]
+- **Function of the long dyf-6/F46F6.3 fusion isoform is unknown.** [source: PMID:16648645 "The function, if any, of the larger dyf-6 gene product remains unknown."]
 - **Whether DYF-6 has any non-ciliary role** (it is also seen in dendrite/perikaryon/cell body) is untested.
 
 ## Annotation-review plan (19 GOA annotations)
@@ -64,17 +64,13 @@ contradict the review:
   binds IFT52, and IFT46–IFT52–IFT88 form a stable ternary core module of IFT-B1 (Lucker et al.
   2010 J Biol Chem; Lv et al. 2017 J Cell Sci; Taschner & Lorentzen 2016). So DYF-6 is not
   partner-less — but these interactions are characterized in Chlamydomonas/human, not the worm,
-  and GO MF has no term for the structural role. [falcon: "IFT46 directly interacts with IFT52
-  through large hydrophobic surfaces at their carboxy-terminal domains"]
+  and GO MF has no term for the structural role. [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "IFT46 directly interacts with IFT52 through large hydrophobic surfaces at their carboxy-terminal domains"] (falcon)
 - **Basal-body targeting**: IFT52 recruits IFT46 to the basal body; the IFT46 C-terminal BBTS3
   segment (~aa 246–321) is the basal-body/ciliary targeting sequence; L285/L286 are key for IFT52
   binding (Lv et al. 2017). Supports the MTOC→ciliary basal body MODIFY.
 - **N-terminal ODA16 cargo-adaptor role is MOTILE-cilia-specific** (Chlamydomonas ODA transport),
   hence NOT expected in C. elegans non-motile sensory cilia — independent support for marking the
-  IBA "motile cilium" annotation as over-annotated. [falcon: "the N-terminal region involved in
-  ODA16 binding is specifically conserved in organisms with motile cilia"; "Since C. elegans
-  possesses only non-motile sensory cilia that lack dynein arms, the ODA transport function of
-  IFT46's N-terminus may be less relevant in nematodes"]
+  IBA "motile cilium" annotation as over-annotated. [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "the N-terminal region involved in ODA16 binding is specifically conserved in organisms with motile cilia"] (falcon) [source: file:worm/dyf-6/dyf-6-deep-research-falcon.md "Since C. elegans possesses only non-motile sensory cilia that lack dynein arms, the ODA transport function of IFT46's N-terminus may be less relevant in nematodes"]
 - **Worm-specific ARL-13 trafficking (NOT in GOA)**: Cevik et al. 2013 report that dyf-6 mutants
   mislocalize the Joubert-syndrome protein ARL-13/ARL13B (reduced in ciliary middle segment,
   accumulates at periciliary membrane), via the IFT46–IFT56 dimer that binds ARL13B (Nozaki et al.

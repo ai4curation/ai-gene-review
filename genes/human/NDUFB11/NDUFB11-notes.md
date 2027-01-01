@@ -8,11 +8,11 @@ protein 17.3 (Np17.3 / p17.3); ORF UNQ111/PRO1064.
 
 - **Accessory / supernumerary (non-catalytic) subunit of Complex I** (mitochondrial
   respiratory chain NADH:ubiquinone oxidoreductase):
-  [file:human/NDUFB11/NDUFB11-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory chain NADH dehydrogenase (Complex I), that is believed not to be involved in catalysis."]
+  [source: file:human/NDUFB11/NDUFB11-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory chain NADH dehydrogenase (Complex I), that is believed not to be involved in catalysis."]
 - Complex I transfers electrons from NADH to ubiquinone:
-  [file:human/NDUFB11/NDUFB11-uniprot.txt "Complex I functions in the transfer of electrons from NADH to the respiratory chain. The immediate electron acceptor for the enzyme is believed to be ubiquinone."]
+  [source: file:human/NDUFB11/NDUFB11-uniprot.txt "Complex I functions in the transfer of electrons from NADH to the respiratory chain. The immediate electron acceptor for the enzyme is believed to be ubiquinone."]
 - Part of the 45-subunit human holoenzyme:
-  [file:human/NDUFB11/NDUFB11-uniprot.txt "Complex I is composed of 45 different subunits"]. FUNCTION evidence anchored to
+  [source: file:human/NDUFB11/NDUFB11-uniprot.txt "Complex I is composed of 45 different subunits"]. FUNCTION evidence anchored to
   PMID:27626371 (ECO:0000269|PubMed:27626371).
 - **Subcellular location: mitochondrion inner membrane; single-pass membrane protein.**
   UniProt: `Mitochondrion inner membrane {ECO:0000269|PubMed:31206022, ECO:0000305|PubMed:12611891}; Single-pass membrane protein`.
@@ -29,7 +29,7 @@ protein 17.3 (Np17.3 / p17.3); ORF UNQ111/PRO1064.
 - **LSDMCA3 / MLS-like** (Linear skin defects with multiple congenital anomalies 3;
   microphthalmia with linear skin defects syndrome): PMID:25772934
   (van Rahden et al. 2015, Am J Hum Genet) —
-  [file:human/NDUFB11/NDUFB11-uniprot.txt "Mutations in NDUFB11, encoding a complex I component of the mitochondrial respiratory chain, cause microphthalmia with linear skin defects syndrome."]
+  [source: file:human/NDUFB11/NDUFB11-uniprot.txt "Mutations in NDUFB11, encoding a complex I component of the mitochondrial respiratory chain, cause microphthalmia with linear skin defects syndrome."]
 - **Histiocytoid cardiomyopathy**: PMID:25921236 (Shehata et al. 2015) — de novo NDUFB11
   truncating variants (VARIANT 85..153 Missing; 108..153 Missing).
 - **Mitochondrial complex I deficiency, nuclear type 30 (MC1DN30)**: PMID:26741492
@@ -42,7 +42,7 @@ protein 17.3 (Np17.3 / p17.3); ORF UNQ111/PRO1064.
 - UniProt SUBUNIT / INTERACTION: Complex I (45 subunits); **Interacts with BCAP31**
   (PMID:31206022). BAP31 (BCAP31) forms an ER–mitochondria bridge that stimulates
   Complex I biogenesis (translocation of NDUFS4); NDUFB11 co-purifies in this context.
-  [PMID:31206022 "Disruption of the BAP31-Tom40 complex inhibits mitochondrial complex I activity"]
+  [source: PMID:31206022 "Disruption of the BAP31-Tom40 complex inhibits mitochondrial complex I activity"]
 - IntAct binary hits (large-scale Y2H / HuRI): CLDN7, EBP, FATE1, GJB1, GPR101, GPR152,
   GPR42, HIBADH, TIMMDC1. Several are ER/membrane proteins from proteome-scale binary
   interactome maps (PMID:25416956, PMID:32296183, PMID:33961781); TIMMDC1 is a Complex I

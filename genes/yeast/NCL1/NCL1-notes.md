@@ -21,9 +21,7 @@ file exists. The review was built from primary literature cached in
   [file:interpro/panther/PTHR22808/PTHR22808-entries.csv]. S. pombe Trm4a (Q9HGQ2)
   is in SF29, human NSUN2 (Q08J23) in SF20, and NSUN4 (Q96CB9, mitochondrial 12S
   rRNA methyltransferase) in SF3.
-- Müller et al. 2019 [PMID:30646830 "S. pombe show an unusual separation of
-  activities of the NSun2/Trm4 enzymes that are united in a single enzyme in other
-  eukaryotes like humans, mice and Saccharomyces cerevisiae"]: ScTrm4 combines the
+- Müller et al. 2019 [source: PMID:30646830 "S. pombe show an unusual separation of activities of the NSun2/Trm4 enzymes that are united in a single enzyme in other eukaryotes like humans, mice and Saccharomyces cerevisiae"]: ScTrm4 combines the
   C34/C48 activities of Trm4a and the C49/C50 activity of Trm4b, so it is a
   co-ortholog of both fission-yeast paralogs. This matters for transfer: the
   multisite specificity of ScTrm4 must NOT be transferred wholesale to either
@@ -37,16 +35,10 @@ file exists. The review was built from primary literature cached in
 
 1. Catalytic activity (IDA/EXP, in vitro recombinant + in vivo deletion):
    SAM-dependent tRNA m5C methyltransferase at C34, C40, C48 and C49
-   [PMID:10445884 "Modification of tRNA occurs at all four positions (34, 40, 48,
-   and 49) at which m5C has been found in yeast tRNAs sequenced so far."]. Sole
-   enzyme for tRNA m5C [PMID:10445884 "Disruption of the ORF YBL024w leads to the
-   complete absence of m5C in total yeast tRNA."]. C34 (tRNA-Leu(CAA)) and C40
-   (tRNA-Phe) require the intron; C48/C49 do not [PMID:30646830 "Trm4 requires
-   the presence of the intron to carry out C34 and C40 methylation, whereas its
-   activity on C48 and C49 is independent of the intron"].
-2. Wobble C34 methylation in vivo, H2O2-inducible [PMID:22760636 "there is a Trm4
-   methyltransferase-dependent increase in the proportion of tRNA(Leu(CAA))
-   containing m(5)C at the wobble position"], driving codon-biased (UUG)
+   [source: PMID:10445884 "Modification of tRNA occurs at all four positions (34, 40, 48, and 49) at which m5C has been found in yeast tRNAs sequenced so far."]. Sole
+   enzyme for tRNA m5C [source: PMID:10445884 "Disruption of the ORF YBL024w leads to the complete absence of m5C in total yeast tRNA."]. C34 (tRNA-Leu(CAA)) and C40
+   (tRNA-Phe) require the intron; C48/C49 do not [source: PMID:30646830 "Trm4 requires the presence of the intron to carry out C34 and C40 methylation, whereas its activity on C48 and C49 is independent of the intron"].
+2. Wobble C34 methylation in vivo, H2O2-inducible [source: PMID:22760636 "there is a Trm4 methyltransferase-dependent increase in the proportion of tRNA(Leu(CAA)) containing m(5)C at the wobble position"], driving codon-biased (UUG)
    translation; trm4Δ is H2O2 hypersensitive and complemented by TRM4.
 3. Domain architecture: N-terminal catalytic domain binds tRNA; C-terminal
    extension enhances catalytic efficiency [PMID:17567576].

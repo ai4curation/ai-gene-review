@@ -9,8 +9,7 @@
 
 - UniProt (ECO:0000269 PubMed:26195800): "Catalyzes the dehydration of 6-deoxy-6-sulfo-D-gluconate
   to 2-dehydro-3,6-dideoxy-6-sulfo-D-gluconate." RHEA:47912, EC 4.2.1.162; induced on SQ.
-- [PMID:41676062 "SG undergoes dehydration catalyzed by 6-deoxy-6-sulfogluconate dehydratase
-  (SG-DH) to form 2-keto-3,6-dideoxy-6-sulfogluconate (KDSG)"].
+- [source: PMID:41676062 "SG undergoes dehydration catalyzed by 6-deoxy-6-sulfogluconate dehydratase (SG-DH) to form 2-keto-3,6-dideoxy-6-sulfogluconate (KDSG)"].
 - IlvD/Edd family (PF00920, PF24877, PROSITE PS00886); [4Fe-4S] cluster and homodimer inferred
   only by similarity to A. brasilense L-arabonate dehydratase AraC (Q1JUQ1; ECO:0000250); no
   cluster or kinetics data for P0DOV7 accessible here, so no cofactor row is added.

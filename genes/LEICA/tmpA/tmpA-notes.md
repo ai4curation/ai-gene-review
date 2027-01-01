@@ -18,21 +18,11 @@ PMID:30789718 is cached with full text (PMC6503667), which is the main source.
 
 ### Biology
 
-- [PMID:30789718 "TmpA, an iron(II)- and 2-(oxo)glutarate-dependent oxygenase
-  misannotated as a γ-butyrobetaine (γbb) hydroxylase, shows no activity toward
-  γbb but efficiently hydroxylates TMAEP."]
-- Pathway: [PMID:30789718 "TmpA hydroxylates TMAEP at C1, thereby providing the
-  substrate for TmpB, which promotes the O2-dependent oxidative cleavage of the
-  C–P bond to yield glycine betaine and phosphate."]
-- Specificity: [PMID:30789718 "Biochemical and spectroscopic evidence
-  demonstrate that TmpA and TmpB are highly specific for their N-trimethylated
-  substrates"]
-- No BBOX activity, tested against a positive control: [PMID:30789718 "TmpA
-  was found neither to consume γbb nor to produce the hydroxylated product,
-  L-carnitine (Figure 1)."]
-- Misannotation across the family: [PMID:30789718 "In almost all cases, the
-  Fe/2OG oxygenase, which we herein designate TmpA, had been annotated as a
-  γ-butyrobetaine hydroxylase (BBOX)."]
+- [source: PMID:30789718 "TmpA, an iron(II)- and 2-(oxo)glutarate-dependent oxygenase misannotated as a γ-butyrobetaine (γbb) hydroxylase, shows no activity toward γbb but efficiently hydroxylates TMAEP."]
+- Pathway: [source: PMID:30789718 "TmpA hydroxylates TMAEP at C1, thereby providing the substrate for TmpB, which promotes the O2-dependent oxidative cleavage of the C–P bond to yield glycine betaine and phosphate."]
+- Specificity: [source: PMID:30789718 "Biochemical and spectroscopic evidence demonstrate that TmpA and TmpB are highly specific for their N-trimethylated substrates"]
+- No BBOX activity, tested against a positive control: [source: PMID:30789718 "TmpA was found neither to consume γbb nor to produce the hydroxylated product, L-carnitine (Figure 1)."]
+- Misannotation across the family: [source: PMID:30789718 "In almost all cases, the Fe/2OG oxygenase, which we herein designate TmpA, had been annotated as a γ-butyrobetaine hydroxylase (BBOX)."]
 - Parallel pathway: PhnY (Fe/2OG, C1 hydroxylation of 2-aminoethylphosphonate)
   and PhnZ (HD-domain diiron, C-P cleavage).
 - UniProt (ECO:0000269): one Fe(2+) per subunit; L-ascorbate cofactor;

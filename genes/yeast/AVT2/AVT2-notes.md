@@ -1,7 +1,7 @@
 # AVT2 (YEL064C / P39981) review notes
 
 Journal of the AI GO-annotation review for *S. cerevisiae* AVT2. Provenance is recorded inline
-as `[PMID:xxxxx "verbatim text"]` or `[SGD/UniProt ...]`.
+as `[source: PMID:xxxxx "verbatim text"]` or `[SGD/UniProt ...]`.
 
 ## Identity (verified)
 
@@ -32,7 +32,7 @@ assignment that is actually in the record.
 ## The AVT family (AVT1-7) — what is known, and what is AVT2-specific
 
 The founding paper is Russnak, Konczal & McIntire 2001, J Biol Chem
-[PMID:11274162 "A family of yeast proteins mediating bidirectional vacuolar amino acid transport"].
+"A family of yeast proteins mediating bidirectional vacuolar amino acid transport" (PMID:11274162).
 `full_text_available: false` in our cache — **abstract only**. Abstract states:
 
 - "Seven genes in Saccharomyces cerevisiae are predicted to code for membrane-spanning proteins

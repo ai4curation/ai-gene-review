@@ -6,7 +6,7 @@ GOA-cited primary literature.
 
 ## Core function
 - **Plasma-membrane magnesium transporter.**
-  [file:human/SLC41A2/SLC41A2-uniprot.txt "Acts as a plasma-membrane magnesium transporter"]
+  [source: file:human/SLC41A2/SLC41A2-uniprot.txt "Acts as a plasma-membrane magnesium transporter"]
   (CC:FUNCTION, ECO:0000269|PubMed:16984228 — Goytain & Quamme 2006 heterologous characterization).
 - Core MF GO:0015095 magnesium ion transmembrane transporter activity; core BP Mg2+ transport /
   Mg2+ TM transport (GO:0015693 IDA PMID:16984228; GO:1903830). Localizes to the plasma membrane

@@ -7,9 +7,9 @@ Extra points from the deep-research report (not cached here, so not used as anno
 - Ciccarelli et al. 2024 (PLoS Genet): sma-2(e502) mutants survive worse on Photorhabdus luminescens. This is a possible future antibacterial-defense annotation; no NEW was added.
 - In the Drechmeria antifungal response, SMA-3 acts without SMA-2 or SMA-4.
 
-- SMA-2 is an R-Smad (dwarfin) of the DBL-1 Sma/Mab pathway [PMID:8570636 "We show that sma-2 functions in the same cells as daf-4, consistent with a role in transducing signals from the receptor."]
-- Core pathway: [PMID:28549065 "The BMP signaling cascade involves extracellular ligands like DBL-1, type I (SMA-6) and type II (DAF-4) receptors, R-Smads (SMA-2 and SMA-3), a co-Smad (SMA-4), and a transcription co-factor (SMA-9) [13–15]."]
-- No direct SMA-2/SMA-3 interaction in yeast two-hybrid [PMID:28549065 "we were unable to detect a direct interaction between SMA-2 and SMA-3 in this assay"]
+- SMA-2 is an R-Smad (dwarfin) of the DBL-1 Sma/Mab pathway [source: PMID:8570636 "We show that sma-2 functions in the same cells as daf-4, consistent with a role in transducing signals from the receptor."]
+- Core pathway: [source: PMID:28549065 "The BMP signaling cascade involves extracellular ligands like DBL-1, type I (SMA-6) and type II (DAF-4) receptors, R-Smads (SMA-2 and SMA-3), a co-Smad (SMA-4), and a transcription co-factor (SMA-9) [13–15]."]
+- No direct SMA-2/SMA-3 interaction in yeast two-hybrid [source: PMID:28549065 "we were unable to detect a direct interaction between SMA-2 and SMA-3 in this assay"]
 - Minor role in tail tip retraction: it only enhances the sma-3 Lep phenotype [PMID:21408209].
 - Pharynx development (IMP) was changed to organ growth, because the pharynx is smaller but morphologically normal [PMID:21868609].
 - I-SMAD binding (IBA) is marked over-annotated. PTHR13703 has no C. elegans member in the SMAD6 (SF28) or SMAD7 (SF44) subfamilies (interpro/panther/PTHR13703/PTHR13703-entries.csv).

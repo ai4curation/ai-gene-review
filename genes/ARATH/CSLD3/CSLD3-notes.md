@@ -35,9 +35,7 @@ record.
 
 1. **Molecular function: UDP-glucose-dependent beta-1,4-glucan synthase.** Purified His-tagged
    CSLD3 from yeast, reconstituted in proteoliposomes, used UDP-Glc, not GDP-Man, and made a
-   product cleaved only by a beta-1,4-specific glucanase [PMID:32169960 "these results
-   strongly support the conclusion that CSLD3 utilizes UDP-Glc as a substrate and synthesizes
-   β-1,4-glucan and not β-1,4-mannan"]. The CSLD3 catalytic domain in a CESA6 chimera rescued
+   product cleaved only by a beta-1,4-specific glucanase [source: PMID:32169960 "these results strongly support the conclusion that CSLD3 utilizes UDP-Glc as a substrate and synthesizes β-1,4-glucan and not β-1,4-mannan"]. The CSLD3 catalytic domain in a CESA6 chimera rescued
    the cesa6 prc1-1 mutant; the TED-motif-dead version did not. The reciprocal chimera (CSLD3
    with the CESA6 catalytic domain) rescued csld3 root hairs [PMID:21765420]. This matches
    GO:0016760 cellulose synthase (UDP-forming) activity.

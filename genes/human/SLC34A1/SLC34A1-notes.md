@@ -4,10 +4,10 @@
 UniProt Q06495, "Sodium-dependent phosphate transport protein 2A"; HGNC SLC34A1. SLC34 (type II NaPi) family, PANTHER PTHR10010; multi-pass apical membrane protein.
 
 ## Core transport function
-Renal apical Na-coupled inorganic-phosphate cotransporter: [file:human/SLC34A1/SLC34A1-uniprot.txt CC:FUNCTION "Involved in actively transporting phosphate into cells via" Na+ cotransport in the renal brush border; "a Na(+):Pi stoichiometry of 3:1 and is electrogenic"; ECO:0000269 PubMed:12324554/20335586/26047794/8327470; KM=0.17 mM]. Catalytic reaction 3 Na+(out) + phosphate(out) = 3 Na+(in) + phosphate(in). Core MF GO:0005436; core BP GO:0035435 / GO:0044341 (Na-dependent) and GO:0055062 phosphate ion homeostasis (IDA x3; NaPi-IIa sets systemic phosphate via renal reabsorption).
+Renal apical Na-coupled inorganic-phosphate cotransporter: [source: file:human/SLC34A1/SLC34A1-uniprot.txt "Involved in actively transporting phosphate into cells via"] (CC:FUNCTION) Na+ cotransport in the renal brush border; [source: file:human/SLC34A1/SLC34A1-uniprot.txt "a Na(+):Pi stoichiometry of 3:1 and is electrogenic"] (ECO:0000269 PubMed:12324554/20335586/26047794/8327470; KM=0.17 mM). Catalytic reaction 3 Na+(out) + phosphate(out) = 3 Na+(in) + phosphate(in). Core MF GO:0005436; core BP GO:0035435 / GO:0044341 (Na-dependent) and GO:0055062 phosphate ion homeostasis (IDA x3; NaPi-IIa sets systemic phosphate via renal reabsorption).
 
 ## Location and regulated trafficking
-Apical brush-border membrane of proximal-tubule cells [CC:SUBCELLULAR LOCATION "Apical cell membrane"; "Localized at the brush border" membranes of the proximal tubules]. Core locations GO:0005886 + GO:0016324 apical (apical IS where NaPi-IIa acts, unlike the non-polarized sites of PiT2). Hormonally regulated: PTH and FGF23 trigger internalization/degradation (-> GO:0005768 endosome, GO:0031982 vesicle KEEP_AS_NON_CORE); dietary phosphate restriction increases it. Apical retention depends on the C-terminal PDZ motif binding NHERF1/PDZK1/MPDZ [CC:SUBUNIT "Interacts with NHERF1"] -> GO:0030165 PDZ domain binding ACCEPT.
+Apical brush-border membrane of proximal-tubule cells [source: file:human/SLC34A1/SLC34A1-uniprot.txt "Apical cell membrane"] [source: file:human/SLC34A1/SLC34A1-uniprot.txt "Localized at the brush border"] (CC:SUBCELLULAR LOCATION) (membranes of the proximal tubules). Core locations GO:0005886 + GO:0016324 apical (apical IS where NaPi-IIa acts, unlike the non-polarized sites of PiT2). Hormonally regulated: PTH and FGF23 trigger internalization/degradation (-> GO:0005768 endosome, GO:0031982 vesicle KEEP_AS_NON_CORE); dietary phosphate restriction increases it. Apical retention depends on the C-terminal PDZ motif binding NHERF1/PDZK1/MPDZ [source: file:human/SLC34A1/SLC34A1-uniprot.txt "Interacts with NHERF1"] (CC:SUBUNIT) -> GO:0030165 PDZ domain binding ACCEPT.
 
 ## Disease
 Loss-of-function: hypophosphatemic nephrolithiasis/osteoporosis, infantile hypercalcemia, Fanconi renotubular syndrome.
@@ -22,7 +22,6 @@ Kept as non-core regulatory responses where NaPi-IIa regulation is established (
   10.1038/sj.ki.5000148; abstract-only, no PMC). Abstract: endogenous NaPi-IIa in rat proximal
   tubule leaves the brush border within 5 min of PTH, passes through clathrin-positive
   compartments and EEA1-positive early endosomes, colocalizes with internalized insulin, and
-  reaches lgp120-positive late endosomes/lysosomes by 45-60 min ["Shortly thereafter, NaPi-IIa
-  appeared in endosomes stained for EEA1 (early endosomal antigen 1)."].
+  reaches lgp120-positive late endosomes/lysosomes by 45-60 min [source: PMID:16514432 "Shortly thereafter, NaPi-IIa appeared in endosomes stained for EEA1 (early endosomal antigen 1)."].
 - Physiological, hormone-triggered pool on the normal degradation route, seen without blocking
   degradation: real endosome pool, KEEP_AS_NON_CORE. EEA1 is one study, so no early-endosome row.

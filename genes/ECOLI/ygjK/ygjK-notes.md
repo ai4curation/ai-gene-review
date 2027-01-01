@@ -8,25 +8,17 @@ Nothing here was named `-deep-research-*.md`.
 
 ## What is solid
 
-- **Measured specificity.** [PMID:18586271, "YgjK showed the highest activity for the
-  *-1,3-glucosidic linkage of nigerose, but also hydrolyzed trehalose, kojibiose, and
-  maltooligosaccharides from maltose to maltoheptaose, although the activities were low."]
+- **Measured specificity.** [source: PMID:18586271 "YgjK showed the highest activity for the *-1,3-glucosidic linkage of nigerose, but also hydrolyzed trehalose, kojibiose, and maltooligosaccharides from maltose to maltoheptaose, although the activities were low."]
   (the asterisks are the cached abstract's substitution for "alpha"). The authors' own
   summary: "These findings suggest that YgjK is a glucosidase with relaxed specificity for
   sugars."
 
-- **Mechanism: inverting, not retaining.** [PMID:27688023, "Glycoside hydrolase family 63
-  (GH63) is composed of inverting α-glycosidases, which act mainly on α-glucosides."] The
+- **Mechanism: inverting, not retaining.** [source: PMID:27688023 "Glycoside hydrolase family 63 (GH63) is composed of inverting α-glycosidases, which act mainly on α-glucosides."] The
   enzyme-product structures show "the glucose pyranose ring might be distorted immediately
   after nucleophilic attack by a water molecule". This matters for term choice: see below.
 
 - **Likely natural substrate.** Glycosynthase mutants pointed to the Glc-alpha1,2-Gal
-  disaccharide [PMID:23826932, "The crystal structure of E727A complexed with the reaction
-  product indicated that the disaccharide bound at the active site was
-  2-O-α-D-glucopyranosyl-α-D-galactopyranose (Glc12Gal)."; "These results suggest that sugars
-  containing the Glc12Gal structure are the most likely candidates for natural substrates of
-  YgjK."], and YgjK hydrolyses it [PMID:27688023, "We previously found that Escherichia coli
-  GH63 enzyme, YgjK, can hydrolyze 2-O-α-d-glucosyl-d-galactose."]. That disaccharide is the
+  disaccharide [source: PMID:23826932 "The crystal structure of E727A complexed with the reaction product indicated that the disaccharide bound at the active site was 2-O-α-D-glucopyranosyl-α-D-galactopyranose (Glc12Gal)."] [source: PMID:23826932 "These results suggest that sugars containing the Glc12Gal structure are the most likely candidates for natural substrates of YgjK."], and YgjK hydrolyses it [source: PMID:27688023 "We previously found that Escherichia coli GH63 enzyme, YgjK, can hydrolyze 2-O-α-d-glucosyl-d-galactose."]. That disaccharide is the
   one animals attach to collagen hydroxylysine.
 
 - **Topology and structure.** UniProt: signal peptide 1-22, mature chain 23-783, N-domain
@@ -115,8 +107,7 @@ above, and the keyword "collagen" is on PMID:23826932 itself. The downstream hal
 unpublished, unreplicated TLC experiment; see `genes/ECOLI/ebgA/ebgA-notes.md` for the full
 provenance, the counter-evidence the page itself reports, and the patent disclosure. **No
 annotation in this review rests on it.** What it does justify is the knowledge-gap entry: the
-physiological substrate of YgjK is explicitly unsettled in the literature [PMID:18586271, "In
-contrast, the functions of the bacterial and archaeal GH63 proteins are unclear."].
+physiological substrate of YgjK is explicitly unsettled in the literature [source: PMID:18586271 "In contrast, the functions of the bacterial and archaeal GH63 proteins are unclear."].
 
 ## Annotation decisions
 

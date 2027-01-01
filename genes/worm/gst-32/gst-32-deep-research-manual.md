@@ -31,9 +31,7 @@ literature search (PubMed MCP plus the cached publication) carried out by the re
 ## Experimental data: PMID:23593298
 
 - Small-scale RNAi screen of 67 glutathione-metabolism genes for survival on 0.15 mM juglone
-  (redox cycler / ROS generator) and 3 mM arsenite [PMID:23593298 Table 2 legend: "F1 L4/young
-  adults of the treated worms were transferred to 0.15 mM juglone and 3 mM arsenite stress
-  plates, respectively"].
+  (redox cycler / ROS generator) and 3 mM arsenite [source: PMID:23593298 "F1 L4/young adults of the treated worms were transferred to 0.15 mM juglone and 3 mM arsenite stress plates, respectively"] (Table 2 legend).
 - gst-32 (Y53F4B.37, clone II-9O18): juglone survival 87.8 +/- 6.9 (control 90.8 +/- 7.4,
   i.e. no effect); arsenite survival 24.0 +/- 13.2 (control 90.0 +/- 5.8, p<0.01).
 - Text: "knockdown of an alpha-class related GST (gst-32), an omega-class GST (gst-44) and an

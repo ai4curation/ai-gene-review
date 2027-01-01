@@ -13,8 +13,7 @@
 
 - Kinase MF: GO:0004674 accepted (IEA, IMP, IDA). The IDA from PMID:17060498 is weakly
   grounded in that paper itself (the authors state it is unclear whether Slik directly
-  phosphorylates Merlin/Moesin [PMID:17060498 "It remains unclear whether Slik itself can
-  directly phosphorylate either protein"]); accepted because direct in vitro kinase activity
+  phosphorylates Merlin/Moesin [source: PMID:17060498 "It remains unclear whether Slik itself can directly phosphorylate either protein"]); accepted because direct in vitro kinase activity
   is shown in PMID:26170449 and PMID:32960945.
 - GO:0106310 protein serine kinase activity (Rhea IEA): all documented sites are Thr
   (Moesin T559, Talin T152, activation-segment Thr); marked over-annotated.

@@ -16,8 +16,7 @@ Only O05542 carries the CATALYTIC ACTIVITY line with experimental evidence
 carry it by similarity to O05542 (ECO:0000250). O05542 is the dehydrogenase
 subunit, binds PQQ and one heme c, and has a cryo-EM structure (PDB 8GY2), so it
 is the backer used here. The isolated subunit II has no enzyme activity
-[PMID:8617755 "Subunit II was a triheme cytochrome c and had no enzyme
-activity"], which is a further reason not to back the term with AdhB.
+[source: PMID:8617755 "Subunit II was a triheme cytochrome c and had no enzyme activity"], which is a further reason not to back the term with AdhB.
 
 ### Deep research
 
@@ -31,35 +30,19 @@ primary papers, all abstract-only in the cache.
 ### Biology
 
 - AdhA is the dehydrogenase subunit (subunit I) of the three-subunit membrane
-  ADH of acetic acid bacteria (AdhA, AdhB, AdhS) [PMID:9055427 "the genes adhA,
-  encoding the 72-kDa dehydrogenase, adhB, encoding the 44-kDa cytochrome c-553
-  (a CO-binding cytochrome c), and adhS, encoding a 15-kDa protein, were
-  cloned"].
-- Role in respiration: [PMID:8617755 "Alcohol dehydrogenase (ADH) of acetic acid
-  bacteria functions as the primary dehydrogenase of the ethanol oxidase
-  respiratory chain, where it donates electrons to ubiquinone."]
-- Division of labour between subunits: [PMID:8617755 "The subunit I/III complex,
-  probably subunit I, contained 1 mol each of pyrroloquinoline quinone and heme c
-  and exhibited significant ferricyanide reductase, but no Q1 reductase
-  activities."] Subunit II restores ubiquinone reduction and carries the
-  ubiquinone-binding site [PMID:8617755 "indicating that subunit II has a
-  ubiquinone-binding site"]. So AdhA alone oxidises ethanol with an artificial
+  ADH of acetic acid bacteria (AdhA, AdhB, AdhS) [source: PMID:9055427 "the genes adhA, encoding the 72-kDa dehydrogenase, adhB, encoding the 44-kDa cytochrome c-553 (a CO-binding cytochrome c), and adhS, encoding a 15-kDa protein, were cloned"].
+- Role in respiration: [source: PMID:8617755 "Alcohol dehydrogenase (ADH) of acetic acid bacteria functions as the primary dehydrogenase of the ethanol oxidase respiratory chain, where it donates electrons to ubiquinone."]
+- Division of labour between subunits: [source: PMID:8617755 "The subunit I/III complex, probably subunit I, contained 1 mol each of pyrroloquinoline quinone and heme c and exhibited significant ferricyanide reductase, but no Q1 reductase activities."] Subunit II restores ubiquinone reduction and carries the
+  ubiquinone-binding site [source: PMID:8617755 "indicating that subunit II has a ubiquinone-binding site"]. So AdhA alone oxidises ethanol with an artificial
   acceptor; the ethanol:ubiquinone reaction (RHEA:26442) is a property of the
   AdhA-AdhB(-AdhS) complex, with AdhA providing the PQQ active site.
 - Genetic evidence that the complex supports the ethanol oxidase chain:
-  [PMID:1646200 "Ethanol oxidase activity, lacking in G. suboxydans subsp.
-  alpha, was entirely restored by reconstituting alcohol dehydrogenase purified
-  from G. suboxydans to the membranes of G. suboxydans subsp. alpha"].
+  [source: PMID:1646200 "Ethanol oxidase activity, lacking in G. suboxydans subsp. alpha, was entirely restored by reconstituting alcohol dehydrogenase purified from G. suboxydans to the membranes of G. suboxydans subsp. alpha"].
 - Second activity, ubiquinol oxidation, at a separate site in the complex
-  [PMID:9878716 "ADH of acetic acid bacteria, which has ubiquinone reduction
-  activity, was shown to have a novel ubiquinol oxidation activity"]; not
-  detectable in isolated subunits [PMID:9878716 "No activity could be detected in
-  the isolated subunit II or subunit I/III complex, but activity was detectable
-  in the reconstituted ADH complex."]. Not modelled as a separate core function
+  [source: PMID:9878716 "ADH of acetic acid bacteria, which has ubiquinone reduction activity, was shown to have a novel ubiquinol oxidation activity"]; not
+  detectable in isolated subunits [source: PMID:9878716 "No activity could be detected in the isolated subunit II or subunit I/III complex, but activity was detectable in the reconstituted ADH complex."]. Not modelled as a separate core function
   here (the electron entry is on AdhB); noted as a question.
-- A tightly bound quinone in the complex [PMID:18838797 "ADH has a high-affinity
-  Q binding site (QH) besides low-affinity Q reduction and QH2 oxidation
-  sites"].
+- A tightly bound quinone in the complex [source: PMID:18838797 "ADH has a high-affinity Q binding site (QH) besides low-affinity Q reduction and QH2 oxidation sites"].
 - UniProt CATALYTIC ACTIVITY: `Reaction=ethanol + a ubiquinone = a ubiquinol +
   acetaldehyde; Xref=Rhea:RHEA:26442`, EC 1.1.5.5, ECO:0000269 (3 papers). No
   PhysiologicalDirection line; the definition follows RHEA left to right, which
@@ -69,9 +52,7 @@ primary papers, all abstract-only in the cache.
 - Location: UniProt SUBCELLULAR LOCATION "Cell membrane; Peripheral membrane
   protein; Periplasmic side" (ECO:0000305). Experimentally cleaved signal
   peptide 1-34 (ECO:0000269 PMID:9055427). The complex is membrane-bound
-  [PMID:7592433 "Alcohol dehydrogenase (ADH) of acetic acid bacteria is a
-  membrane-bound quinohemoprotein-cytochrome c complex involved in vinegar
-  production."].
+  [source: PMID:7592433 "Alcohol dehydrogenase (ADH) of acetic acid bacteria is a membrane-bound quinohemoprotein-cytochrome c complex involved in vinegar production."].
 - ENZYME EC 1.1.5.5 (alcohol dehydrogenase (quinone)): "Only described in acetic
   acid bacteria where it is involved in acetic acid production"; "Electron
   acceptor is membrane ubiquinone"; "The enzyme has two additional subunits, one
@@ -158,8 +139,7 @@ the PQQ active site and enables it as part of the complex.
 
 The ethanol:ubiquinone reaction (RHEA:26442) belongs to the AdhA-AdhB complex:
 the subunit I/III complex has no Q1 reductase activity and the ubiquinone site
-is in AdhB [PMID:8617755 "exhibited significant ferricyanide reductase, but no
-Q1 reductase activities"]. The core function for the proposed term now says
+is in AdhB [source: PMID:8617755 "exhibited significant ferricyanide reductase, but no Q1 reductase activities"]. The core function for the proposed term now says
 AdhA contributes to it, GO:0009055 electron transfer activity is accepted as
 AdhA's subunit-level core function, and a suggested question asks for a
 proposed contributes_to slot in the schema.

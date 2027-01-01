@@ -7,12 +7,12 @@ Reviewed 2026-12-23. Status DRAFT. All 49 GOA rows reviewed; rows sharing a term
 Galectin-1, a homodimeric beta-galactoside-binding lectin with two carbohydrate recognition domains,
 exported from the cytosol without a signal peptide by the TMED10 route and acting in the extracellular
 matrix and on cell surfaces
-[file:human/LGALS1/LGALS1-uniprot.txt "Lectin that binds beta-galactoside and a wide array of complex carbohydrates."]
-[PMID:32272059 "Many cytosolic proteins lacking a signal peptide, called leaderless cargoes, are secreted through unconventional secretion."].
+[source: file:human/LGALS1/LGALS1-uniprot.txt "Lectin that binds beta-galactoside and a wide array of complex carbohydrates."]
+[source: PMID:32272059 "Many cytosolic proteins lacking a signal peptide, called leaderless cargoes, are secreted through unconventional secretion."].
 It kills activated T cells
-[PMID:12730878 "Moreover, hrGAL-1 led to the appearance of apoptotic mononuclear cells in colon tissue when administered in vivo and induced selective apoptosis of TNBS-activated lamina propria T cells in vitro."]
+[source: PMID:12730878 "Moreover, hrGAL-1 led to the appearance of apoptotic mononuclear cells in colon tissue when administered in vivo and induced selective apoptosis of TNBS-activated lamina propria T cells in vitro."]
 and suppresses Th17 differentiation as the ligand of CD69
-[PMID:24752896 "Pulldown followed by mass spectrometry analyses of CD69-binding moieties on DCs identified galectin-1 as a CD69 counterreceptor."].
+[source: PMID:24752896 "Pulldown followed by mass spectrometry analyses of CD69-binding moieties on DCs identified galectin-1 as a CD69 counterreceptor."].
 
 ## Sources and limits
 

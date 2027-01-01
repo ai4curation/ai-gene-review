@@ -22,67 +22,67 @@ could not be read, exactly as in batches 1–2.
 86 aa (mature chain 2–86) early protein, two products from the same ORF by
 alternative in-phase initiation: the 10 kDa "Long" form (P03679-1) and a 6 kDa
 "Short"/delta-1 form (P03679-2) lacking residues 1–34
-[PMID:2526779 "indicating that the 10-kDa protein is the product of gene 1."],
-[PMID:2526779 "corresponds to an internal in-phase initiation event in ORF-6."].
+[source: PMID:2526779 "indicating that the 10-kDa protein is the product of gene 1."],
+[source: PMID:2526779 "corresponds to an internal in-phase initiation event in ORF-6."].
 The same paper mapped gene 1 to ORF-6 by sequencing the ochre mutation in
-sus1(629) [PMID:2526779 "indicating that this ORF corresponds to gene 1."].
+sus1(629) [source: PMID:2526779 "indicating that this ORF corresponds to gene 1."].
 
 Sequence features (UniProt P03679): predicted coiled coil 38–67, hydrophobic
 C-terminus, no transmembrane helix — it is a **peripheral** membrane protein, not
-an integral one [file:BPPH2/1/1-uniprot.txt "Peripheral membrane protein"].
+an integral one [source: file:BPPH2/1/1-uniprot.txt "Peripheral membrane protein"].
 
 ## Core biology: a membrane scaffold that compartmentalises phi29 replication
 
 p1 self-polymerises into protofilament sheets resembling tubulin/FtsZ polymers
-[PMID:9774353 "These structures resemble eukaryotic tubulin and"], and the
+[source: PMID:9774353 "These structures resemble eukaryotic tubulin and"], and the
 authors conclude it is a structural component of a viral-encoded,
 membrane-associated structure
-[PMID:9774353 "propose that protein p1 is a component of a viral-encoded structure that"]
-that supplies an [PMID:9774353 "anchoring site for the viral DNA replication machinery."].
+[source: PMID:9774353 "propose that protein p1 is a component of a viral-encoded structure that"]
+that supplies an [source: PMID:9774353 "anchoring site for the viral DNA replication machinery."].
 
 Assembly determinants are mapped: the coiled-coil residues Leu46/Met53/Leu60
 are required for sheet formation
-[PMID:11283004 "demonstrate that residues Leu(46), Met(53), and Leu(60), but not Leu(39), are"],
+[source: PMID:11283004 "demonstrate that residues Leu(46), Met(53), and Leu(60), but not Leu(39), are"],
 and seven single substitutions in the coiled-coil or hydrophobic region block
-formation of large complexes [PMID:15883018 "required for the self-assembly of gp1."].
+formation of large complexes [source: PMID:15883018 "required for the self-assembly of gp1."].
 Membrane attachment maps to the hydrophobic C-terminus
-[PMID:9193003 "association of protein p1 with membranes was abolished when the C-terminal 43"].
+[source: PMID:9193003 "association of protein p1 with membranes was abolished when the C-terminal 43"].
 
 In infected cells p1 is membrane-associated
-[PMID:11032825 "associated in Bacillus subtilis-infected cells."], has a
+[source: PMID:11032825 "associated in Bacillus subtilis-infected cells."], has a
 peripheral location by immunoEM
-[PMID:12904294 "immunoelectron microscopy studies reveal that p1 has a peripheral"],
+[source: PMID:12904294 "immunoelectron microscopy studies reveal that p1 has a peripheral"],
 and assembles into membrane-associated multimers
-[PMID:12904294 "cells into multimeric structures that are associated with the bacterial"].
+[source: PMID:12904294 "cells into multimeric structures that are associated with the bacterial"].
 Those structures form independently of the rest of the replisome and are
 functional: plasmid-borne p1
-[PMID:12904294 "and supports DNA replication of a p1-lacking mutant phage, suggesting that the"].
-The model is that [PMID:12904294 "assembled on the cell membrane provides a specific site for 29 DNA replication."].
+[source: PMID:12904294 "and supports DNA replication of a p1-lacking mutant phage, suggesting that the"].
+The model is that [source: PMID:12904294 "assembled on the cell membrane provides a specific site for 29 DNA replication."].
 
 p1 binds the primer terminal protein (TP) directly — and the TP-binding and
 membrane/self-assembly functions are separable, since the C-terminally truncated
-p1DeltaC43 still [PMID:11032825 "can interact with the primer terminal protein (TP)"].
+p1DeltaC43 still [source: PMID:11032825 "can interact with the primer terminal protein (TP)"].
 In membrane vesicles from infected cells p1, free TP and a little DNA polymerase
-co-fractionate [PMID:9193003 "role of protein p1 for in vivo phi29 DNA replication, led us to conclude that a"],
+co-fractionate [source: PMID:9193003 "role of protein p1 for in vivo phi29 DNA replication, led us to conclude that a"],
 giving the membrane-associated multiprotein initiation complex model.
 The replisome is proposed to attach to this platform
-[PMID:11032825 "attaches to a membrane-associated p1-based structure."].
+[source: PMID:11032825 "attaches to a membrane-associated p1-based structure."].
 
 Host side: p1-YFP localises to midcell, colocalises with and associates with
-host FtsZ [PMID:23836667 "protein p1 colocalizes with the B. subtilis cell division protein FtsZ and"],
+host FtsZ [source: PMID:23836667 "protein p1 colocalizes with the B. subtilis cell division protein FtsZ and"],
 and midcell targeting is lost without FtsZ. The same paper restates the
-replication phenotype [PMID:23836667 "protein p1, phage 29 DNA replication is impaired."].
+replication phenotype [source: PMID:23836667 "protein p1, phage 29 DNA replication is impaired."].
 
 ## Is p1 required for phi29 DNA replication? Yes, quantitatively
 
-- sus1(629) restrictive infection: [PMID:2526779 "29 protein p1 is needed for the viral DNA replication."]
-- p1 is described as [PMID:9774353 "membrane-associated protein required for in vivo viral DNA replication."]
-- [PMID:12904294 "protein p1 enhances the rate of in vivo viral DNA replication."]
+- sus1(629) restrictive infection: [source: PMID:2526779 "29 protein p1 is needed for the viral DNA replication."]
+- p1 is described as [source: PMID:9774353 "membrane-associated protein required for in vivo viral DNA replication."]
+- [source: PMID:12904294 "protein p1 enhances the rate of in vivo viral DNA replication."]
 - The requirement is temperature-dependent, not absolute: the Meijer et al.
   phi29 review (Microbiol Mol Biol Rev 2001, PMC99027) states replication "was
   severely affected in sus1(629) phage-infected nonsuppressor cells" at 37 °C
   but only slightly lower at 30 °C. An excess of p1 is also inhibitory
-  [PMID:11032825 "of phi29 DNA replication in vivo in a dosage-dependent manner."].
+  [source: PMID:11032825 "of phi29 DNA replication in vivo in a dosage-dependent manner."].
 
 So the honest statement is: p1 is a replication protein whose loss severely
 impairs (but does not formally abolish at all temperatures) viral DNA synthesis.
@@ -94,15 +94,15 @@ row uses — is the more cautious and arguably better-fitting qualifier.
 
 One group (Sophia University; Hirokawa/Makino lab) reports that gp1 represses
 the upstream *dna* genes post-transcriptionally. mRNA level and integrity are
-unchanged [PMID:9480849 "of the polycistronic mRNA were not influenced by the presence of gene 1."],
+unchanged [source: PMID:9480849 "of the polycistronic mRNA were not influenced by the presence of gene 1."],
 gp1 binds RNA in vitro
-[PMID:9480849 "the RNA binding ability of gp1 was demonstrated by in vitro system"],
+[source: PMID:9480849 "the RNA binding ability of gp1 was demonstrated by in vitro system"],
 and the conclusion is that translation of
-[PMID:9480849 "the dna genes was affected by gp1 through binding to mRNA."].
+[source: PMID:9480849 "the dna genes was affected by gp1 through binding to mRNA."].
 The follow-up links self-assembly to this activity
-[PMID:15883018 "to be necessary for the efficient binding to RNA and the translational"]
+[source: PMID:15883018 "to be necessary for the efficient binding to RNA and the translational"]
 and restates that gp1
-[PMID:15883018 "suppresses the synthesis of phi29 DNA polymerase and primer protein in the"].
+[source: PMID:15883018 "suppresses the synthesis of phi29 DNA polymerase and primer protein in the"].
 UniProt curates this as the RNA-binding keyword (refs 6 and 10 of the entry).
 
 Caveat recorded for the reviewer: this is a single laboratory, the target
@@ -118,7 +118,7 @@ The CACAO row is `GO:0039693 viral DNA genome replication`,
 al. 1976). The screen predicted an adjacent-locus / one-paper-many-genes
 failure: a single multi-gene mutant survey spread across many phi29 entries,
 whose abstract (all that is cached) says only
-[PMID:820555 "Mutants in six genes do not synthesize phage DNA."] without naming
+[source: PMID:820555 "Mutants in six genes do not synthesize phage DNA."] without naming
 the six.
 
 **The prediction is wrong for this gene.** The 1976 full text was retrieved
@@ -136,7 +136,7 @@ So the six DNA-negative cistrons are 1, 2, 3, 5, 6 and 17, gene 1 is one of
 them, and the paper individually establishes the annotated term for this gene by
 a named suppressor-sensitive mutant (sus1(629)) scored for phage DNA synthesis —
 a textbook IMP. The same mutant allele is the one Prieto et al. later sequenced
-to prove ORF-6 = gene 1 [PMID:2526779 "indicating that this ORF corresponds to gene 1."],
+to prove ORF-6 = gene 1 [source: PMID:2526779 "indicating that this ORF corresponds to gene 1."],
 which independently confirms that the 1976 "sus1" is this locus and not a
 neighbour. These full-text sentences are **not** quoted in the review's
 `supported_text` fields, because the cached publication record is abstract-only

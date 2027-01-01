@@ -10,8 +10,8 @@ PIGV is GPI mannosyltransferase II (GPI-MT-II). It transfers the **second mannos
 intermediate (Man1-GlcN-(acyl)PI -> Man2-GlcN-(acyl)PI), the seventh step of GPI-anchor
 biosynthesis, on the lumenal face of the ER membrane.
 
-- [PMID:15623507 "Here we report the cloning of PIG-V involved in transferring the second mannose in the GPI anchor. Human PIG-V encodes a 493-amino acid, endoplasmic reticulum (ER) resident protein with eight putative transmembrane regions."] — human PIG-V cloning, ER localization, topology; abstract-only cache but full text carries CATALYTIC ACTIVITY, PATHWAY, SUBCELLULAR LOCATION, TOPOLOGY, and mutagenesis (Trp66, Asp67, PP293-294, Gln308, Trp312) per UniProt RN[6].
-- [PMID:15720390 "A bioinformatics-based strategy identified the essential Saccharomyces cerevisiae Ybr004c protein as a candidate for the second GPI alpha-mannosyltransferase (GPI-MT-II)."] — yeast Ybr004c/GPI18 = ortholog; human homologue complements yeast (IGI with S. cerevisiae P38211/GPI18).
+- [source: PMID:15623507 "Here we report the cloning of PIG-V involved in transferring the second mannose in the GPI anchor. Human PIG-V encodes a 493-amino acid, endoplasmic reticulum (ER) resident protein with eight putative transmembrane regions."] — human PIG-V cloning, ER localization, topology; abstract-only cache but full text carries CATALYTIC ACTIVITY, PATHWAY, SUBCELLULAR LOCATION, TOPOLOGY, and mutagenesis (Trp66, Asp67, PP293-294, Gln308, Trp312) per UniProt RN[6].
+- [source: PMID:15720390 "A bioinformatics-based strategy identified the essential Saccharomyces cerevisiae Ybr004c protein as a candidate for the second GPI alpha-mannosyltransferase (GPI-MT-II)."] — yeast Ybr004c/GPI18 = ortholog; human homologue complements yeast (IGI with S. cerevisiae P38211/GPI18).
 - UniProt CATALYTIC ACTIVITY: RHEA:60488 (Dol-P-Man + Man1-GlcN-acyl-PI -> Man2-GlcN-acyl-PI). EC 2.4.1.-. PATHWAY: Glycolipid biosynthesis; GPI-anchor biosynthesis (UPA00196).
 
 ## GOA MF term

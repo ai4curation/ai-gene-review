@@ -22,16 +22,12 @@
 Section 3.1 above is wrong where it says that the full text of `PMID:11711434` shows **zero
 occurrences** of DNA damage assays. The paper does report a damage screen; what it reports is a
 negative result, and for *SET3* rather than for *HOS4*
-[PMID:11711434 "We also screened Δ set3 strains for sensitivity to the alkylating agents MMS or
-EMS, UV irradiation, bleomycin, hydroxyurea, and heat, and found no viability differences with
-wild-type yeast (data not shown)."], from which the authors conclude
-[PMID:11711434 "Therefore, it is unlikely that Set3 has a direct role in silencing at telomeres and
-mating-type loci, DNA repair, or stress responses."].
+[source: PMID:11711434 "We also screened Δ set3 strains for sensitivity to the alkylating agents MMS or EMS, UV irradiation, bleomycin, hydroxyurea, and heat, and found no viability differences with wild-type yeast (data not shown)."], from which the authors conclude
+[source: PMID:11711434 "Therefore, it is unlikely that Set3 has a direct role in silencing at telomeres and mating-type loci, DNA repair, or stress responses."].
 
 It is also not the only literature on the question. Torres-Machorro et al. place Set3C in the DNA
 damage response as an antagonist of the Esa1 acetyltransferase
-[PMID:26303527 "loss of HOS2 or components of the Set3 complex (Set3C) in which it acts
-specifically suppressed damage sensitivity and restored esa1 histone H4 acetylation"]; which
+[source: PMID:26303527 "loss of HOS2 or components of the Set3 complex (Set3C) in which it acts specifically suppressed damage sensitivity and restored esa1 histone H4 acetylation"]; which
 subunits were tested, and how Hos4 behaved, is in a full text that is not cached here.
 
 Changes made in the review as a result:

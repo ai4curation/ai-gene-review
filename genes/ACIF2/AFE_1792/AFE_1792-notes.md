@@ -4,32 +4,23 @@
 
 - Swiss-Prot entry for the Acidithiobacillus ferrooxidans ATCC 23270 sulfide:quinone
   oxidoreductase. Recombinant enzyme crystallized and characterized by Cherney et al.
-  [PMID:20303979 "Sulfide:quinone oxidoreductase from the acidophilic and chemolithotrophic
-  bacterium Acidithiobacillus ferrooxidans was expressed in Escherichia coli and
-  crystallized"].
-- **Type I (SqrA).** [PMID:23103448 "The greatest amount of information is available for the
-  Type I SQRs (SqrA), which includes those from A. aeolicus and A. ferrooxidans, for which
-  structures are known."] Our pairwise analysis agrees: 41.9% identity to the Aquifex Type I
+  [source: PMID:20303979 "Sulfide:quinone oxidoreductase from the acidophilic and chemolithotrophic bacterium Acidithiobacillus ferrooxidans was expressed in Escherichia coli and crystallized"].
+- **Type I (SqrA).** [source: PMID:23103448 "The greatest amount of information is available for the Type I SQRs (SqrA), which includes those from A. aeolicus and A. ferrooxidans, for which structures are known."] Our pairwise analysis agrees: 41.9% identity to the Aquifex Type I
   SQR (O67931), with the cysteine triad (C128, C160, C356) conserved
   (`AFE_1792-bioinformatics/RESULTS.md`).
-- Mechanism: [PMID:22542586 "The electrons from sulfides are transferred first to the enzyme
-  cofactor, FAD, which, in turn, passes them onto the quinone pool in the membrane."]
-  [PMID:20303979 "Cys356 disulfide acts as a nucleophile that attacks the C4A atom of the FAD
-  cofactor in electron transfer reaction."]
-- Membrane: [PMID:20303979 "a flexible C-terminal domain encompassing two amphipathic helices
-  that are thought to provide for membrane anchoring"].
+- Mechanism: [source: PMID:22542586 "The electrons from sulfides are transferred first to the enzyme cofactor, FAD, which, in turn, passes them onto the quinone pool in the membrane."]
+  [source: PMID:20303979 "Cys356 disulfide acts as a nucleophile that attacks the C4A atom of the FAD cofactor in electron transfer reaction."]
+- Membrane: [source: PMID:20303979 "a flexible C-terminal domain encompassing two amphipathic helices that are thought to provide for membrane anchoring"].
 
 ## Paralogs in A. ferrooxidans
 
 - The genome paper names a *different* locus as the sqr implicated in sulfide oxidation
-  [PMID:19077236 "a sulfide/quinone oxidoreductase encoded by sqr (AFE0267) suggested to be
-  involved in the oxidation of sulfide to sulfur"]. AFE_0267 (B7J411, 375 aa) is only 27.5%
+  [source: PMID:19077236 "a sulfide/quinone oxidoreductase encoded by sqr (AFE0267) suggested to be involved in the oxidation of sulfide to sulfur"]. AFE_0267 (B7J411, 375 aa) is only 27.5%
   identical to AFE_1792 and has no residue aligned to Cys160 (RESULTS.md).
 - So the in vitro evidence (structure, kinetics, mutagenesis) is for AFE_1792. Physiological
   and genetic evidence for SQR involvement in A. ferrooxidans sulfur oxidation has been
   attached to AFE_0267 or to SQR activity of unspecified origin purified from membranes
-  [PMID:21687411 "The enzymatic activity of Sqr (EC 1.8.5.-) has been purified from A.
-  ferrooxidans membranes (Wakai et al., 2007)."]. No knockout of AFE_1792 exists.
+  [source: PMID:21687411 "The enzymatic activity of Sqr (EC 1.8.5.-) has been purified from A. ferrooxidans membranes (Wakai et al., 2007)."]. No knockout of AFE_1792 exists.
 
 ## PANTHER oddity
 

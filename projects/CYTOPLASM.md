@@ -124,7 +124,14 @@ construction.
      qualifier entails it and a `colocalizes_with` cytoplasm row *is* covered by a
      `located_in` cytosol row. A core-function location counts as `is_active_in`,
      because the schema defines it as where the gene product functions. These are
-     the conventions of `action_consistency`.
+     the conventions of `action_consistency`. Because that table is shared, making
+     `colocalizes_with` the weakest (2026-12-12) changed `action_consistency` for
+     every term, not only cytoplasm. Measured on 2026-12-30 over the 480 reviews
+     with a `colocalizes_with` row
+     (`uv run python projects/CYTOPLASM/scripts/colocalizes_with_impact.py`), it
+     added two warnings and removed none. Both are human/APP: its NOT
+     `colocalizes_with` dendrite row now conflicts with its `located_in` dendritic
+     spine and dendritic shaft rows, a real tension under the schema's ordering.
    - **Isoforms.** A row on one isoform is not made `TOO_GENERAL` by a row on
      another, but only when the rows carry `isoform:`. A distinction argued only in
      prose is invisible to the check: MECR's cytoplasm row belongs to cMECR and
@@ -230,7 +237,10 @@ used host cell cytoplasm, 60 host cell plasma membrane and 15 host cell nucleus.
 The one violation was reviewer-written: 9CAUD/darB proposed a `NEW` cytoplasm
 row and named cytoplasm as its core location, and both now read host cell
 cytoplasm. `just validate` warns (`viral_host_terms`) so that a review cannot
-reintroduce one.
+reintroduce one. Because the check rests on GO's axioms, it verifies them when it
+loads: if a GO snapshot stopped restricting cytoplasm, or stopped naming host
+cell cytoplasm as its counterpart, validation fails instead of quietly passing
+every viral row.
 
 ### Out of scope
 

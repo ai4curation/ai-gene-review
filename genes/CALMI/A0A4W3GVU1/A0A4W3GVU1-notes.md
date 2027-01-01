@@ -25,11 +25,11 @@ No notes file existed before this session; this section is the first entry.
   (GO:0043484) IDA, nucleus IDA [PMID:19285943]. Curators chose GO:0043484, not GO:0048024.
 
 ### Literature (mammalian ESRP1; none on the shark protein)
-- [PMID:19285943 "we identified two paralogous epithelial cell-type-specific RNA-binding proteins that are essential regulators of FGFR2 splicing"]
-- [PMID:19285943 "suggesting that they bind specific GU-rich sequence motifs"]
-- [PMID:20711167 "Epithelial splicing regulatory proteins 1 and 2 (ESRP1 and ESRP2) are"] hundreds of ESRP-regulated events.
-- [PMID:36238894 "competing 5′ splice sites at the end of Esrp1 exon 12 lead to the production of ESRP1 isoforms with distinct nuclear or cytoplasmic localization"]
-- [PMID:26371508 "Mice with ablation of Epithelial splicing regulatory protein (Esrp1) develop cleft lip and palate."] — organismal phenotype; not annotated.
+- [source: PMID:19285943 "we identified two paralogous epithelial cell-type-specific RNA-binding proteins that are essential regulators of FGFR2 splicing"]
+- [source: PMID:19285943 "suggesting that they bind specific GU-rich sequence motifs"]
+- [source: PMID:20711167 "Epithelial splicing regulatory proteins 1 and 2 (ESRP1 and ESRP2) are"] hundreds of ESRP-regulated events.
+- [source: PMID:36238894 "competing 5′ splice sites at the end of Esrp1 exon 12 lead to the production of ESRP1 isoforms with distinct nuclear or cytoplasmic localization"]
+- [source: PMID:26371508 "Mice with ablation of Epithelial splicing regulatory protein (Esrp1) develop cleft lip and palate."] — organismal phenotype; not annotated.
 
 ### Changes vs previous review
 - Fixed two supporting_text quotes that were not verbatim in the deep-research file

@@ -12,25 +12,20 @@ PMID:10215859 (Wiley) returned HTTP 403.
 ## Identity
 
 - fchA was first described as `orf4` in the serine-cycle gene cluster
-  [PMID:7961516 "The first of the full open reading frames (orf4) remains
-  unidentified"]. Pomper et al. 1999 purified methenyl-H4F cyclohydrolase and
+  [source: PMID:7961516 "The first of the full open reading frames (orf4) remains unidentified"]. Pomper et al. 1999 purified methenyl-H4F cyclohydrolase and
   identified its gene via N-terminal sequencing (UniProt: "PROTEIN SEQUENCE OF
   1-21" from PMID:10215859).
 
 ## Biochemistry
 
 - M. extorquens AM1 has separate methenyl-H4MPT (Mch) and methenyl-H4F (FchA)
-  cyclohydrolases, each specific for its substrate [PMID:10215859 "Both enzymes,
-  which were specific for their substrates, were purified and characterized"].
+  cyclohydrolases, each specific for its substrate [source: PMID:10215859 "Both enzymes, which were specific for their substrates, were purified and characterized"].
 - FchA: homodimer of 22 kDa subunits, specific activity 100 U/mg, Vmax 330 U/mg,
-  Km 80 uM [PMID:10215859 "The methenyl H4F cyclohydrolase with a specific activity
-  of 100 U x mg-1"]. Not homologous to classical FolD-type cyclohydrolase domains
-  [PMID:10215859 "Its sequence was not similar to that of methenyl H4MPT
-  cyclohydrolases or to that of other methenyl H4F cyclohydrolases"].
+  Km 80 uM [source: PMID:10215859 "The methenyl H4F cyclohydrolase with a specific activity of 100 U x mg-1"]. Not homologous to classical FolD-type cyclohydrolase domains
+  [source: PMID:10215859 "Its sequence was not similar to that of methenyl H4MPT cyclohydrolases or to that of other methenyl H4F cyclohydrolases"].
 - Kim et al. 2022: kinetics show much higher cyclization (10-formyl-H4F ->
   methenyl-H4F) than hydrolysis; crystal structures apo (7VG4) and THF-bound (7VG5);
-  substrate-binding residues verified by mutagenesis [PMID:35051495 "the enzyme has
-  much higher cyclization than hydrolyzation activity"].
+  substrate-binding residues verified by mutagenesis [source: PMID:35051495 "the enzyme has much higher cyclization than hydrolyzation activity"].
 - In vivo direction: during methylotrophic growth the H4F pathway runs formate ->
   10-formyl-H4F -> methenyl-H4F -> methylene-H4F (assimilatory), so the physiological
   direction is cyclization (reverse of the EC 3.5.4.9 hydrolysis as written). GO
@@ -39,14 +34,11 @@ PMID:10215859 (Wiley) returned HTTP 403.
 ## Physiology
 
 - orf4 (fchA) insertion mutants cannot grow on C1 compounds; also fail on C2 unless
-  glyoxylate supplied [PMID:7961516 "Mutants in orf4 were also unable to grow on C2
-  compounds, but growth was restored by glyoxylate"].
-- Pomper et al. propose an anabolic role for FchA [PMID:10215859 "the methenyl-H4F
-  cyclohydrolase an anabolic function in the C1-unit metabolism"].
+  glyoxylate supplied [source: PMID:7961516 "Mutants in orf4 were also unable to grow on C2 compounds, but growth was restored by glyoxylate"].
+- Pomper et al. propose an anabolic role for FchA [source: PMID:10215859 "the methenyl-H4F cyclohydrolase an anabolic function in the C1-unit metabolism"].
 - Crowther et al. 2008: mutants lacking the formate -> methylene-H4F enzymes show
   only minor C1 assimilation into biomass; formate is the main branch point
-  [PMID:18502865 "only minor assimilation into biomass occurred in mutants lacking
-  the methylene H4F synthesis pathway through formate"]. FchA is one of those enzymes
+  [source: PMID:18502865 "only minor assimilation into biomass occurred in mutants lacking the methylene H4F synthesis pathway through formate"]. FchA is one of those enzymes
   (with FtfL and MtdA); the abstract does not name the genes.
 
 ## Localization

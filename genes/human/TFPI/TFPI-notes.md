@@ -5,10 +5,7 @@ Research by hand; no deep-research provider is working for this project.
 
 ## Core function
 
-[UniProtKB:P10646 "FUNCTION: Inhibits factor X (X(a)) directly and, in a Xa-dependent way,
-inhibits VIIa/tissue factor activity, presumably by forming a quaternary Xa/LACI/VIIa/TF
-complex. It possesses an antithrombotic action and also the ability to associate with
-lipoproteins in plasma."]
+[source: file:human/TFPI/TFPI-uniprot.txt "FUNCTION: Inhibits factor X (X(a)) directly and, in a Xa-dependent way, inhibits VIIa/tissue factor activity, presumably by forming a quaternary Xa/LACI/VIIa/TF complex. It possesses an antithrombotic action and also the ability to associate with lipoproteins in plasma."]
 
 The Xa-dependence is the interesting part and is what the annotations do not capture. TFPI's
 second Kunitz domain binds factor Xa; only once that has happened does the first domain

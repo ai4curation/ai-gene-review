@@ -17,11 +17,9 @@ Literature search (Europe PMC, 2026-11-05, mostly 503 errors; PubMed E-utilities
      of c-di-GMP in our assay ( Table 1 ), do not cause an alteration in the biofilm
      phenotype."
 2. Merritt et al. 2010 [PMID:20978535]: a single-crossover PA2870 mutant had no
-   consistent biofilm defect [PMID:20978535 "Only the single-crossover mutation in
-   PA1107 resulted in a consistent observable biofilm defect (not shown)."].
+   consistent biofilm defect [source: PMID:20978535 "Only the single-crossover mutation in PA1107 resulted in a consistent observable biofilm defect (not shown)."].
 3. Eilers et al. 2022 [PMID:35935233]: the PAO1 deletion reduced early attachment
-   [PMID:35935233 "This was clearly observed for 7 mutations, PA0169, PA1120 (yfiN;
-   Malone et al., 2010), PA2870, PA3702"].
+   [source: PMID:35935233 "This was clearly observed for 7 mutations, PA0169, PA1120 (yfiN; Malone et al., 2010), PA2870, PA3702"].
 
 ## PseudoCAP IBA-seed assessment
 

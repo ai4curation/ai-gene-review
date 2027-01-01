@@ -26,9 +26,9 @@ cached in `publications/` (found by a PubMed title/abstract search for TLL1 / Tl
   procollagen VII, myostatin propeptide cleavage) are subfamily-wide. Procollagen
   I-III C-proteinase activity and chordin cleavage are NOT subfamily-wide: Scott et al.
   1999 showed TLL2 lacks pCP activity and does not cleave chordin
-  [PMID:10479448 "mTLL-1 is shown to specifically process procollagen C-propeptides at the physiologically relevant site, while mTLL-2 is shown to lack this activity"].
+  [source: PMID:10479448 "mTLL-1 is shown to specifically process procollagen C-propeptides at the physiologically relevant site, while mTLL-2 is shown to lack this activity"].
   (Note that a later in vitro study reports TLL2 can cleave chordin
-  [PMID:26902455 "we show that TLL-2 can cleave chordin in vitro"], so the chordin
+  [source: PMID:26902455 "we show that TLL-2 can cleave chordin in vitro"], so the chordin
   difference is assay-dependent.) Transfer of the pCP activity therefore needs TLL1
   orthology (TLL1 clade inside SF45), not just SF45 membership.
 - PAINT: the IBA rows come from PTN000013301 (eukaryote-level node; metalloendopeptidase
@@ -42,11 +42,11 @@ cached in `publications/` (found by a PubMed title/abstract search for TLL1 / Tl
 - Human TLL-1 enzyme cleaves human procollagen I and II C-propeptides (Scott et al. 1999,
   as stated in Reactome R-HSA-2002440: "TLL-1 (human types I, II, human enzyme, Scott et
   al. 1999)"); Scott et al. also showed TLL-1 cleaves chordin and counteracts Chordin
-  dorsalisation in Xenopus embryos [PMID:10479448 "BMP-1 and mTLL-1 are shown to cleave Chordin, at sites similar to procollagen C-propeptide cleavage sites, and to counteract dorsalizing effects of Chordin upon overexpression in Xenopus embryos"].
+  dorsalisation in Xenopus embryos [source: PMID:10479448 "BMP-1 and mTLL-1 are shown to cleave Chordin, at sites similar to procollagen C-propeptide cleavage sites, and to counteract dorsalizing effects of Chordin upon overexpression in Xenopus embryos"].
 - Recombinant human TLL1 (cloned from NTERA-2 cells) cleaves chordin and procollagen I;
   ASD6 missense variants reduce activity [PMID:30538173].
 - Human TLL1 cleaves human SLIT2 in S2 cells, requiring furin-type activation
-  [PMID:41626796 "The Tolloid-related protease TLL1 cleaved SLIT2 in cultured cells, with TLL1 requiring activation by furin/prohormone convertases."].
+  [source: PMID:41626796 "The Tolloid-related protease TLL1 cleaved SLIT2 in cultured cells, with TLL1 requiring activation by furin/prohormone convertases."].
 - Human TLL-1 protease domain crystal structure [PMID:18824173].
 - Heterozygous TLL1 variants: ASD6 (loss of function, PMID:18830233, PMID:30538173);
   p.T253A gain of function causing mitral valve prolapse (PMID:39880331).

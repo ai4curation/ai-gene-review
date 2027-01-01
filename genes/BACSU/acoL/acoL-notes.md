@@ -52,5 +52,5 @@ All original non-review annotation fields and both raw files are preserved again
 - Resolved the former UNDECIDED IBA row for GO:0006103 2-oxoglutarate metabolic process as
   MARK_AS_OVER_ANNOTATED. PTN000530299 is seeded by housekeeping E3s of the 2-oxoglutarate
   dehydrogenase complex; AcoL is the acoABCL-cluster E3, and B. subtilis separately encodes PdhD
-  [PMID:20508247 "Bacillus subtilis contains the PDH E1α, E1β, E2, and E3 subunits (encoded by pdhA , pdhB , pdhC , and pdhD , respectively)"].
+  [source: PMID:20508247 "Bacillus subtilis contains the PDH E1α, E1β, E2, and E3 subunits (encoded by pdhA , pdhB , pdhC , and pdhD , respectively)"].
   Treated the same way as the Syntrophotalea AcoL IEA row.

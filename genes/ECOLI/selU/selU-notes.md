@@ -9,14 +9,14 @@ PMID:29862510 abstract only) and the UniProt record.
 ### Function
 - SelU is the tRNA 2-selenouridine synthase: it replaces the 2-thio sulfur of
   mnm5s2U34 (and cmnm5s2U34) in tRNA(Lys), tRNA(Glu) and tRNA(Gln) with selenium
-  from selenophosphate [PMID:14594807 "ybbB is required in vivo for the specific substitution of selenium for sulfur in 2-thiouridine residues in E. coli tRNA"].
+  from selenophosphate [source: PMID:14594807 "ybbB is required in vivo for the specific substitution of selenium for sulfur in 2-thiouridine residues in E. coli tRNA"].
 - The same enzyme geranylates the 2-thio sulfur with geranyl diphosphate, and
   geranylated tRNA is present in vivo and absent from selU mutants
-  [PMID:22983156 "thus confirming that SelU geranylates tRNA containing (c)mnm5s2U using geranyl pyrophosphate as co-substrate"].
+  [source: PMID:22983156 "thus confirming that SelU geranylates tRNA containing (c)mnm5s2U using geranyl pyrophosphate as co-substrate"].
 - In vitro, selenation proceeds through the S-geranyl intermediate: geranylation
   (RHEA:14085) then selenation of geS2U (RHEA:60172, RHEA:60176); no direct
   S2U to Se2U replacement without geranyl diphosphate
-  [PMID:29862510 "No 'direct' S2U-RNA→Se2U-RNA replacement is observed in the presence of SelU/SePO33- only"].
+  [source: PMID:29862510 "No 'direct' S2U-RNA→Se2U-RNA replacement is observed in the presence of SelU/SePO33- only"].
 - UniProt kinetics (PMID:29862510): kcat 0.00014 min-1 for geranylation and
   0.53 min-1 for selenation; the geranylation step is very slow in vitro, which
   is worth noting but does not undercut the in vivo SelU-dependent geranylated

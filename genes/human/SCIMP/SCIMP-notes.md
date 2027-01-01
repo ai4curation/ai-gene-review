@@ -13,17 +13,13 @@ cached with `just fetch-gene-pmids`.
 - Discovery: palmitoylated transmembrane adaptor in B cells and other APCs; localizes to the
   immunological synapse through tetraspanin-enriched microdomains; constitutively bound to Lyn;
   after MHC-II stimulation phosphorylated tyrosines bind SLP65 (positive) and Csk (negative
-  feedback) [PMID:21930792 "When phosphorylated, SCIMP binds to the SLP65 adaptor protein and also
-  to the inhibitory kinase Csk."]. Cached abstract only; finer localization (uropod, leading edge)
+  feedback) [source: PMID:21930792 "When phosphorylated, SCIMP binds to the SLP65 adaptor protein and also to the inhibitory kinase Csk."]. Cached abstract only; finer localization (uropod, leading edge)
   and interaction-domain detail are taken from the UniProt curated text that cites this paper.
 - Mouse knockout: no B cell defect in primary cells; sustained late Dectin-1 signalling and
   cytokine production in BMDCs [PMID:27288407].
 - Non-TIR TLR adaptor: binds TLR4-TIR after LPS, required for TLR4 tyrosine phosphorylation,
-  selectively drives IL-6 and IL-12p40 but not TNF [PMID:28098138 "SCIMP is a non-TIR-containing
-  adaptor, binding directly to the TLR4-TIR domain in response to lipopolysaccharide."].
-- Scaffold for Erk1/2 at ruffles/macropinosomes [PMID:34496234 "SCIMP is a direct scaffold for
-  Erk1/2 in TLR pathways"] and for Syk via pY96/pY120 [PMID:35337798 "Here, we show that SCIMP
-  recruits Syk in response to lipopolysaccharide-mediated TLR4 activation."]; the latter includes a
+  selectively drives IL-6 and IL-12p40 but not TNF [source: PMID:28098138 "SCIMP is a non-TIR-containing adaptor, binding directly to the TLR4-TIR domain in response to lipopolysaccharide."].
+- Scaffold for Erk1/2 at ruffles/macropinosomes [source: PMID:34496234 "SCIMP is a direct scaffold for Erk1/2 in TLR pathways"] and for Syk via pY96/pY120 [source: PMID:35337798 "Here, we show that SCIMP recruits Syk in response to lipopolysaccharide-mediated TLR4 activation."]; the latter includes a
   human THP-1 experiment. SCIMP/SYK mediate TLR4 Y672 (human Y674) phosphorylation [PMID:37058370].
 - A downstream-start translational variant (TV1) in mouse localizes to the Golgi and enhances CpG
   (TLR9) responses [PMID:35201640]; not annotated (overexpression, isoform-specific).

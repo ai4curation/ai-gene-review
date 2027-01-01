@@ -18,10 +18,7 @@ no-data policy does not apply here.
 ## Protein architecture and the catalytic triad (checked on the sequence)
 
 The rat triad was established by site-directed mutagenesis of recombinant repeat 2:
-Ser404, Asp518, His659 [PMID:11401559, "substitution of Ala for Ser404 almost completely
-inactivated the three lipolytic activities of PLB/LIP" and "Asp518 and His659, lying
-within conserved short stretches in the latter group of lipolytic enzymes, were essential
-for activity"]. UniProt places the human active sites at 400, 514 and 655
+Ser404, Asp518, His659 [source: PMID:11401559 "substitution of Ala for Ser404 almost completely inactivated the three lipolytic activities of PLB/LIP"] [source: PMID:11401559 "Asp518 and His659, lying within conserved short stretches in the latter group of lipolytic enzymes, were essential for activity"]. UniProt places the human active sites at 400, 514 and 655
 (`ACT_SITE 400/514/655`, each `ECO:0000250|UniProtKB:O54728`). Reading those positions off
 the displayed Q6P1J6 sequence confirms them: 400 is Ser in `GALGDSLTAGN` (the GDSL block
 runs G398-D399-S400-L401), 514 is Asp in `FIGGNDLCDFC`, 655 is His in `APDCFHFSSKS`. Three

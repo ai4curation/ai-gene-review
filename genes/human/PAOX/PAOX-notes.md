@@ -12,32 +12,32 @@ SAT1 first N1-acetylates spermine/spermidine, then PAOX oxidatively cleaves the
 N1-acetylated substrate.
 
 - N(1)-acetylspermine + O2 + H2O → 3-acetamidopropanal + **spermidine** + H2O2
-  [file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1)-acetylspermine + O2 + H2O = 3-acetamidopropanal +"; EC=1.5.3.13; Rhea:RHEA:25800]
+  [source: file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1)-acetylspermine + O2 + H2O = 3-acetamidopropanal +"] (EC=1.5.3.13; Rhea:RHEA:25800)
 - N(1)-acetylspermidine + O2 + H2O → 3-acetamidopropanal + **putrescine** + H2O2
-  [file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1)-acetylspermidine + O2 + H2O = 3-acetamidopropanal +"; Rhea:RHEA:25812]
+  [source: file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1)-acetylspermidine + O2 + H2O = 3-acetamidopropanal +"] (Rhea:RHEA:25812)
 - N(1),N(12)-diacetylspermine + O2 + H2O → 3-acetamidopropanal + N(1)-acetylspermidine + H2O2
-  [file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1),N(12)-diacetylspermine + O2 + H2O = 3-acetamidopropanal +"; Rhea:RHEA:25868]
+  [source: file:human/PAOX/PAOX-uniprot.txt "Reaction=N(1),N(12)-diacetylspermine + O2 + H2O = 3-acetamidopropanal +"] (Rhea:RHEA:25868)
 
 **Substrate specificity** ranking: N(1)-acetylspermine = N(1)-acetylspermidine >
 N(1),N(12)-diacetylspermine >> spermine; **spermidine is not a substrate**
-[PMID:12477380 "a preference ranking of N1-acetylspermine= N1-acetylspermidine> N1,N12-diacetylspermine>>spermine; spermidine was not acted upon"].
+[source: PMID:12477380 "a preference ranking of N1-acetylspermine= N1-acetylspermidine> N1,N12-diacetylspermine>>spermine; spermidine was not acted upon"].
 This distinguishes PAOX from **spermine oxidase (SMOX/SMO)**, which prefers free
-spermine over N1-acetylspermine [PMID:12477380 "distinctly different from the recently identified spermine oxidase (SMO), which prefers spermine over N1-acetylspermine"].
+spermine over N1-acetylspermine [source: PMID:12477380 "distinctly different from the recently identified spermine oxidase (SMO), which prefers spermine over N1-acetylspermine"].
 PAOX therefore acts on **acetylated** polyamines (the SAT1 products), whereas SMOX acts
 on the free amine. UniProt notes substrate specificity:
-[file:human/PAOX/PAOX-uniprot.txt "acetylspermine = N(1)-acetylspermidine > N(1),N(12)-diacylspermine >>"].
+[source: file:human/PAOX/PAOX-uniprot.txt "acetylspermine = N(1)-acetylspermidine > N(1),N(12)-diacylspermine >>"].
 
 ## Cofactor
 
-Binds 1 FAD per subunit [file:human/PAOX/PAOX-uniprot.txt "Note=Binds 1 FAD per subunit."]. Multiple
+Binds 1 FAD per subunit [source: file:human/PAOX/PAOX-uniprot.txt "Note=Binds 1 FAD per subunit."]. Multiple
 FAD-binding residues annotated (24, 45, 53, 69-70, 247, 472, 481-482) by similarity to
 mouse Q8C0L6. FAD/flavoprotein keyword present. GO cofactor term: FAD (ChEBI:CHEBI:57692).
 
 ## Localization
 
 Peroxisomal. C-terminal tripeptide 509-511 is a **microbody (PTS1) targeting signal**
-[file:human/PAOX/PAOX-uniprot.txt "/note=\"Microbody targeting signal\""]. UniProt
-subcellular location: Peroxisome; Cytoplasm [file:human/PAOX/PAOX-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"].
+[source: file:human/PAOX/PAOX-uniprot.txt "/note= ... Microbody targeting signal"]. UniProt
+subcellular location: Peroxisome; Cytoplasm [source: file:human/PAOX/PAOX-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome"].
 Reactome places PAOX activity in the peroxisomal matrix (R-HSA-141348, R-HSA-141351) and
 also models its peroxisomal import as a PTS1 cargo of PEX5 (R-HSA-9033235/9033236).
 The cytoplasm/cytosol annotations most plausibly reflect the newly-synthesized
@@ -47,23 +47,23 @@ compartment.
 ## Function / regulation of polyamine pools
 
 Overexpression of PAOX in HEK-293 lowered spermine ~30% and raised spermidine 2-4 fold
-[PMID:12477380 "intracellular spermine pools decreased by approx. 30%, whereas spermidine increased 2-4-fold"],
+[source: PMID:12477380 "intracellular spermine pools decreased by approx. 30%, whereas spermidine increased 2-4-fold"],
 consistent with its role in the regulation of intracellular polyamine concentration and as
 a determinant of sensitivity to antitumor polyamine analogs
-[file:human/PAOX/PAOX-uniprot.txt "Plays an important role in the"] /
-[file:human/PAOX/PAOX-uniprot.txt "regulation of polyamine intracellular concentration and has the"].
+[source: file:human/PAOX/PAOX-uniprot.txt "Plays an important role in the"] /
+[source: file:human/PAOX/PAOX-uniprot.txt "regulation of polyamine intracellular concentration and has the"].
 
 Widely expressed; not detected in spleen; lower in neoplastic tissues; induced by polyamine
-analogs [file:human/PAOX/PAOX-uniprot.txt "TISSUE SPECIFICITY: Widely expressed. Not detected in spleen. Expressed"].
+analogs [source: file:human/PAOX/PAOX-uniprot.txt "TISSUE SPECIFICITY: Widely expressed. Not detected in spleen. Expressed"].
 
 ## PMID:16354669 (Järvinen et al. 2006, J Biol Chem) — abstract only
 
 Biochemical/enzymology paper on stereospecific degradation of alpha-methylpolyamines by
 PAO. Confirms natural substrates: "The natural substrates for the enzyme are
 N1-acetylspermidine, N1-acetylspermine, and N1,N12-diacetylspermine"
-[PMID:16354669 "The natural substrates for the enzyme are N1-acetylspermidine, N1-acetylspermine, and N1,N12-diacetylspermine"]
+[source: PMID:16354669 "The natural substrates for the enzyme are N1-acetylspermidine, N1-acetylspermine, and N1,N12-diacetylspermine"]
 and that PAO is "one of the key enzymes in the catabolism of polyamines spermidine and spermine"
-[PMID:16354669 "one of the key enzymes in \nthe catabolism of polyamines spermidine and spermine"].
+[source: PMID:16354669 "one of the key enzymes in the catabolism of polyamines spermidine and spermine"].
 This paper is the GOA source for several human IDA annotations (putrescine biosynthesis,
 positive regulation of spermidine biosynthesis, putrescine/spermidine/spermine catabolic
 process, polyamine oxidase activity). The cached record is abstract-only

@@ -12,23 +12,15 @@ One core function, built around the SH3 domain rather than around localisation:
 - `molecular_function: GO:0030674` protein-macromolecule adaptor activity — PEX13's
   cytoplasmically oriented SH3 domain engages the PTS1 receptor PEX5 and also PEX14, so it
   physically couples the cargo-loaded receptor to the rest of the translocon.
-  [PMID:8858165 "We have identified Pex13p, a novel integral peroxisomal membrane from both
-  yeast and humans that binds the PTS1 receptor via a cytoplasmically oriented SH3 domain."]
-  and [PMID:9653144 "Recombinant Pex14p was specifically recognized by the “import
-  inhibiting” ab-MF3 and bound Pex5p and the Src homology 3 (SH3) domain of Pex13p in
-  ligand blots."]
+  [source: PMID:8858165 "We have identified Pex13p, a novel integral peroxisomal membrane from both yeast and humans that binds the PTS1 receptor via a cytoplasmically oriented SH3 domain."]
+  and [source: PMID:9653144 "Recombinant Pex14p was specifically recognized by the ... import inhibiting ... ab-MF3 and bound Pex5p and the Src homology 3 (SH3) domain of Pex13p in ligand blots."]
 - `contributes_to_molecular_function: GO:0008320` — see below.
 - `directly_involved_in`: GO:0016558 / GO:0016560 / GO:0016561;
   `locations`: GO:0005778; `in_complex`: GO:1990429.
 
 The loss-of-function phenotype is what makes the adaptor reading rather than a generic
 "structural component" reading defensible: the defect is in receptor engagement, not in
-membrane assembly. [PMID:8858165 "loss of Pex13p further reduces the amount of
-peroxisome-associated Pex5p by approximately 40-fold. Furthermore, loss of Pex13p eliminates
-import of peroxisomal matrix proteins that contain either the type-1 or type-2 peroxisomal
-targeting signal but does not affect targeting and insertion of integral peroxisomal
-membrane proteins. We conclude that Pex13p functions as a docking factor for the
-predominantly cytoplasmic PTS1 receptor."]
+membrane assembly. [source: PMID:8858165 "loss of Pex13p further reduces the amount of peroxisome-associated Pex5p by approximately 40-fold. Furthermore, loss of Pex13p eliminates import of peroxisomal matrix proteins that contain either the type-1 or type-2 peroxisomal targeting signal but does not affect targeting and insertion of integral peroxisomal membrane proteins. We conclude that Pex13p functions as a docking factor for the predominantly cytoplasmic PTS1 receptor."]
 
 ### Material changes to existing annotations
 
@@ -37,9 +29,7 @@ predominantly cytoplasmic PTS1 receptor."]
   be ascribed to PEX13. That argument is out of date. Ravindran et al. show that Pex13
   itself phase-separates with Pex5-cargo, that import depends on the aromatic residues of
   the Pex13 IDR, and that import coincides with transient Pex13/Pex14 focusing at the
-  membrane — i.e. PEX13 is conduit-forming, not a peripheral scaffold. [PMID:37165185
-  "cargo import correlates with transient focusing of GFP-Pex13 and GFP-Pex14 on the
-  peroxisome membrane"] The activity is still only exercised within a multi-subunit
+  membrane — i.e. PEX13 is conduit-forming, not a peripheral scaffold. [source: PMID:37165185 "cargo import correlates with transient focusing of GFP-Pex13 and GFP-Pex14 on the peroxisome membrane"] The activity is still only exercised within a multi-subunit
   translocon, so it sits in `contributes_to_molecular_function`, not `molecular_function`.
   Also fixed the term label (GOA writes "transmembrane protein transporter activity"; the
   ontology snapshot used by the term validator writes "protein transmembrane transporter
@@ -68,8 +58,7 @@ predominantly cytoplasmic PTS1 receptor."]
 Cited `file:human/PEX13/PEX13-deep-research-falcon.md` on the GO:0008320 and GO:0016561
 rows and in `core_functions`, where it genuinely informed the decision — it is the source
 that frames PEX13 as the conduit rather than a docking-only factor
-["PEX13 contributes the core **translocation conduit** in the peroxisomal
-docking/translocation module (DTM)"], which is exactly the point on which I reversed the
+[source: file:human/PEX13/PEX13-deep-research-falcon.md "PEX13 contributes the core **translocation conduit** in the peroxisomal docking/translocation module (DTM)"], which is exactly the point on which I reversed the
 GO:0008320 call.
 
 ### Notable

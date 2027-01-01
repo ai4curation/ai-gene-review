@@ -2,12 +2,12 @@
 
 UniProt: O16224 (IRG2_CAEEL). 278 aa. Chromosome V. Gene name irg-2 = "infection
 response gene 2". ORF C49G7.5. This is a research journal; provenance is recorded
-inline as `[PMID:xxxx "verbatim quote"]`.
+inline as `[source: PMID:xxxx "verbatim quote"]`.
 
 ## Identity / disambiguation
 - irg-2 = C49G7.5 = WBGene00016783. Confirmed across sources:
   - UniProt: `GN Name=irg-2 {ECO:0000312|WormBase:C49G7.5}; ORFNames=C49G7.5`.
-  - Irazoqui et al. 2010 gene table lists `[PMID:20617181 "C49G7.5, WBGene00016783, AF016418"]`.
+  - Irazoqui et al. 2010 gene table lists [source: PMID:20617181 "C49G7.5, WBGene00016783, AF016418"].
   - Note the paralogous ORFs in the same cosmid (C49G7.7, C49G7.10) are DIFFERENT
     genes and must not be conflated with irg-2 (=C49G7.5). Several microarray tables
     list C49G7.7 / C49G7.10 separately, so string-matching "C49G7" alone is unsafe.
@@ -29,22 +29,22 @@ inline as `[PMID:xxxx "verbatim quote"]`.
 - Estes et al. 2010 defined the "infection response gene" (irg) class as genes
   "induced in C. elegans by infection with the bacterial pathogen Pseudomonas
   aeruginosa, but ... not induced by an isogenic attenuated gacA mutant"
-  [PMID:20133860 "We focused on genes that are induced in C. elegans by infection with the bacterial pathogen Pseudomonas aeruginosa, but are not induced by an isogenic attenuated gacA mutant."].
+  [source: PMID:20133860 "We focused on genes that are induced in C. elegans by infection with the bacterial pathogen Pseudomonas aeruginosa, but are not induced by an isogenic attenuated gacA mutant."].
   irg-1 is the named reporter of that class; irg-2 is one of the additional class
   members induced by the same virulent-PA14 program. This is the basis of the GOA
   IEP annotations (GO:0140367, GO:0050829), both attributed to PMID:20133860.
 - Troemel et al. 2006 (p38 MAPK microarray study) independently place irg-2 (as
   C49G7.5) among the top P. aeruginosa-induced genes at 4 h
-  [PMID:17096597 "We tested induction of the top five genes upregulated by P. aeruginosa versus E. coli at 4 h"].
+  [source: PMID:17096597 "We tested induction of the top five genes upregulated by P. aeruginosa versus E. coli at 4 h"].
 
 ### 2. Induction is via the ZIP-2 bZIP surveillance pathway
 - Estes et al. 2010: the RNAi TF screen "identified zip-2, a bZIP transcription
   factor that is required for inducing irg-1, as well as several other genes"
-  [PMID:20133860 "This screen identified zip-2, a bZIP transcription factor that is required for inducing irg-1, as well as several other genes, and is important for defense against infection by P. aeruginosa."].
+  [source: PMID:20133860 "This screen identified zip-2, a bZIP transcription factor that is required for inducing irg-1, as well as several other genes, and is important for defense against infection by P. aeruginosa."].
 - Hahm et al. 2020 directly measured irg-2 as a ZIP-2 target: it rises with age and
   the rise is ZIP-2-dependent
-  [PMID:32350153 "the expression of the ZIP-2 targets irg-1 (Figure 2A) and irg-2 (Figure 2B) increased 24.0-fold and 15.5-fold, respectively, from day 1 to day 8 of adulthood"],
-  [PMID:32350153 "indicating that the age-dependent increases in irg-1 and irg-2 expression were largely dependent on ZIP-2."].
+  [source: PMID:32350153 "the expression of the ZIP-2 targets irg-1 (Figure 2A) and irg-2 (Figure 2B) increased 24.0-fold and 15.5-fold, respectively, from day 1 to day 8 of adulthood"],
+  [source: PMID:32350153 "indicating that the age-dependent increases in irg-1 and irg-2 expression were largely dependent on ZIP-2."].
   This is the strongest single-gene, full-text-verified statement about irg-2:
   irg-2 is a bona fide ZIP-2 transcriptional target, not merely a co-regulated
   bystander.
@@ -52,17 +52,17 @@ inline as `[PMID:xxxx "verbatim quote"]`.
 ### 3. Induction is PMK-1 (p38 MAPK) INDEPENDENT
 - Troemel et al. 2006 tested PMK-1-dependence of the top PA-induced genes and found
   irg-2 (C49G7.5) is in the PMK-1-independent set
-  [PMID:17096597 "The remaining two genes (C49G7.5 and F53E10.4) must therefore be induced via a PMK-1"].
+  [source: PMID:17096597 "The remaining two genes (C49G7.5 and F53E10.4) must therefore be induced via a PMK-1"].
 - Consistent with UniProt INDUCTION: dependent on zip-2, independent of pmk-1
   p38MAPK, dbl-1 TGF-beta, and kgb-1 JNK pathways (ECO:0000269|PubMed:20133860).
 
 ### 4. Induction is triggered by translational inhibition (surveillance immunity)
 - Dunbar et al. 2012 showed the zip-2/irg pathway is switched on by pathogen-induced
   block of translation, sensed via endocytosed Exotoxin A
-  [PMID:22520465 "P. aeruginosa infection inhibits mRNA translation in the intestine via the endocytosed translation inhibitor Exotoxin A, which leads to an increase in ZIP-2 protein levels."],
+  [source: PMID:22520465 "P. aeruginosa infection inhibits mRNA translation in the intestine via the endocytosed translation inhibitor Exotoxin A, which leads to an increase in ZIP-2 protein levels."],
   and more generally by "disruption of several core host processes, including
   inhibition of mRNA translation"
-  [PMID:22520465 "In the absence of infection we find that the zip-2/irg-1 pathway is upregulated following disruption of several core host processes, including inhibition of mRNA translation."].
+  [source: PMID:22520465 "In the absence of infection we find that the zip-2/irg-1 pathway is upregulated following disruption of several core host processes, including inhibition of mRNA translation."].
   UniProt attributes irg-2 FUNCTION/INDUCTION by ToxA and cycloheximide to this
   paper (ECO:0000269|PubMed:22520465). NOTE: the cached PMID_22520465.md is
   ABSTRACT-ONLY (full_text_available: false); the abstract names irg-1, not irg-2,
@@ -73,7 +73,7 @@ inline as `[PMID:xxxx "verbatim quote"]`.
 ### 5. Broader expression context
 - HEP annotation (GO:0045087) traces to Shapira et al. 2006, a genome-wide screen
   that found endodermal GATA factor ELT-2 governs intestinal infection responses
-  [PMID:16968778 "Gene expression and functional RNAi-based analyses identified the tissue-specific GATA transcription factor ELT-2 as a major regulator of an early intestinal protective response to infection with the human bacterial pathogen Pseudomonas aeruginosa."].
+  [source: PMID:16968778 "Gene expression and functional RNAi-based analyses identified the tissue-specific GATA transcription factor ELT-2 as a major regulator of an early intestinal protective response to infection with the human bacterial pathogen Pseudomonas aeruginosa."].
   irg-2 is one of the ELT-2/infection-responsive transcripts in that dataset — hence
   the HEP (high-throughput expression pattern) evidence code. This ties irg-2 to the
   intestinal epithelium as the likely site of expression.

@@ -12,7 +12,7 @@
 
 ## Core Biology
 
-jar encodes the sole Drosophila class VI unconventional myosin. Myosin VI is unique among all known myosins because it moves toward the minus (pointed) end of actin filaments, opposite to all other characterized myosins [PMID:12134162 "MyoVI is a pointed-end-directed, actin-based motor protein"]. This reversal in directionality is due to a unique insert in the converter domain that repositions the lever arm.
+jar encodes the sole Drosophila class VI unconventional myosin. Myosin VI is unique among all known myosins because it moves toward the minus (pointed) end of actin filaments, opposite to all other characterized myosins [source: PMID:12134162 "MyoVI is a pointed-end-directed, actin-based motor protein"]. This reversal in directionality is due to a unique insert in the converter domain that repositions the lever arm.
 
 ### Domain Architecture
 
@@ -37,50 +37,50 @@ Four known isoforms from alternative splicing:
 
 ### 1. Cytoplasmic Particle Transport in Embryos
 
-The founding functional study showed that jar/95F myosin catalyzes actin-based, ATP-dependent transport of cytoplasmic particles in living Drosophila embryos [PMID:8202156 "this transport is actin-based, ATP-dependent and catalysed by one such unconventional myosin, the 95F myosin"]. This was the first direct observation of transport by an unconventional myosin in living cells.
+The founding functional study showed that jar/95F myosin catalyzes actin-based, ATP-dependent transport of cytoplasmic particles in living Drosophila embryos [source: PMID:8202156 "this transport is actin-based, ATP-dependent and catalysed by one such unconventional myosin, the 95F myosin"]. This was the first direct observation of transport by an unconventional myosin in living cells.
 
 ### 2. Syncytial Blastoderm Organization
 
-Antibody-inhibition studies showed jar is required for proper pseudocleavage furrow formation, nuclear positioning, and actin cap/furrow organization in the syncytial blastoderm [PMID:7790355 "95F myosin function is required to generate normal actin-based transient membrane furrows"]. Disruption leads to aberrant nuclear morphology, actin cytoskeleton disorganization, and spindle defects.
+Antibody-inhibition studies showed jar is required for proper pseudocleavage furrow formation, nuclear positioning, and actin cap/furrow organization in the syncytial blastoderm [source: PMID:7790355 "95F myosin function is required to generate normal actin-based transient membrane furrows"]. Disruption leads to aberrant nuclear morphology, actin cytoskeleton disorganization, and spindle defects.
 
 ### 3. Spermatid Individualization
 
-jar is essential for spermatogenesis. It localizes to the leading edge of the individualization complex (IC), which resolves shared membranes into individual spermatid membranes [PMID:10588662 "95F myosin is a component of the IC whose function is essential for individualization"]. Partial loss-of-function mutations cause male sterility. jar stabilizes the branched actin network in actin cones (investment cones) that mediate spermatid separation [PMID:16571671 "myosin VI stabilizes a branched actin network in actin structures (cones) that mediate the separation of the syncytial spermatids"]. FRAP experiments showed jar remains bound to F-actin for minutes, suggesting a tethering rather than transport role in cones [PMID:16571671].
+jar is essential for spermatogenesis. It localizes to the leading edge of the individualization complex (IC), which resolves shared membranes into individual spermatid membranes [source: PMID:10588662 "95F myosin is a component of the IC whose function is essential for individualization"]. Partial loss-of-function mutations cause male sterility. jar stabilizes the branched actin network in actin cones (investment cones) that mediate spermatid separation [source: PMID:16571671 "myosin VI stabilizes a branched actin network in actin structures (cones) that mediate the separation of the syncytial spermatids"]. FRAP experiments showed jar remains bound to F-actin for minutes, suggesting a tethering rather than transport role in cones [PMID:16571671].
 
-The cargo-binding domain sites are critical for actin structure specialization during individualization [PMID:21853045 "The head (motor) and globular tail (cargo-binding) domains were both needed for localization at the cone front and dense meshwork formation"].
+The cargo-binding domain sites are critical for actin structure specialization during individualization [source: PMID:21853045 "The head (motor) and globular tail (cargo-binding) domains were both needed for localization at the cone front and dense meshwork formation"].
 
 ### 4. Oogenesis Transport
 
-jar is involved in intra- and intercellular transport during oogenesis. It is found at ring canals and mediates microfilament-dependent transport of particles (including mitochondria) from nurse cells into the oocyte [PMID:9351468 "this unconventional myosin of class VI is involved in the transport processes...myosin-VI molecules located at the rim of the ring canals seem to be involved in particle transport into the oocyte"].
+jar is involved in intra- and intercellular transport during oogenesis. It is found at ring canals and mediates microfilament-dependent transport of particles (including mitochondria) from nurse cells into the oocyte [source: PMID:9351468 "this unconventional myosin of class VI is involved in the transport processes...myosin-VI molecules located at the rim of the ring canals seem to be involved in particle transport into the oocyte"].
 
 ### 5. Neuroblast Asymmetric Division
 
-jar is required for basal targeting of the cell fate determinant Miranda and correct spindle orientation in mitotic neuroblasts [PMID:12586070 "Miranda localization requires the unconventional myosin VI Jaguar (Jar). In jar null mutant embryos, Miranda is delocalized and the spindle is misoriented"]. Miranda directly binds to jar, suggesting active transport of determinants.
+jar is required for basal targeting of the cell fate determinant Miranda and correct spindle orientation in mitotic neuroblasts [source: PMID:12586070 "Miranda localization requires the unconventional myosin VI Jaguar (Jar). In jar null mutant embryos, Miranda is delocalized and the spindle is misoriented"]. Miranda directly binds to jar, suggesting active transport of determinants.
 
 ### 6. Border Cell Migration
 
-jar is required for E-cadherin-mediated border cell migration during oogenesis. It stabilizes E-cadherin and Armadillo (beta-catenin) at the membrane [PMID:12134162 "MyoVI is required for border cell migration where it stabilizes E-cadherin and Arm"].
+jar is required for E-cadherin-mediated border cell migration during oogenesis. It stabilizes E-cadherin and Armadillo (beta-catenin) at the membrane [source: PMID:12134162 "MyoVI is required for border cell migration where it stabilizes E-cadherin and Arm"].
 
 ### 7. Epithelial Morphogenesis and Dorsal Closure
 
-jar plays a role in cell-cell adhesion during dorsal closure. Lethal mutants show detaching cells and irregular epithelial sheets [PMID:15454264 "Myosin VI is crucial for correct cell morphology and maintenance of adhesive cellular contacts within epithelial cell layers"]. Required for egg chamber and imaginal disc morphogenesis [PMID:10523504].
+jar plays a role in cell-cell adhesion during dorsal closure. Lethal mutants show detaching cells and irregular epithelial sheets [source: PMID:15454264 "Myosin VI is crucial for correct cell morphology and maintenance of adhesive cellular contacts within epithelial cell layers"]. Required for egg chamber and imaginal disc morphogenesis [PMID:10523504].
 
 ### 8. Actin-Microtubule Crosstalk
 
-jar co-immunoprecipitates with D-CLIP-190 (homolog of CLIP-170), a microtubule-binding protein. They colocalize in neurons and at the posterior pole of embryos [PMID:9472041 "The association of a myosin and a homologue of a microtubule-binding protein...leads us to speculate that these two proteins may functionally link the actin and microtubule cytoskeletons"].
+jar co-immunoprecipitates with D-CLIP-190 (homolog of CLIP-170), a microtubule-binding protein. They colocalize in neurons and at the posterior pole of embryos [source: PMID:9472041 "The association of a myosin and a homologue of a microtubule-binding protein...leads us to speculate that these two proteins may functionally link the actin and microtubule cytoskeletons"].
 
 ### 9. Mitochondrial Transport Regulation
 
-RNAi depletion of myosin VI in Drosophila neurons increases retrograde mitochondrial transport, suggesting it opposes (rather than promotes) microtubule-based transport, possibly facilitating organelle docking [PMID:20592219 "myosin V and VI play related but distinct roles in regulating MT-based mitochondrial movement: they oppose, rather than complement, protracted MT-based movements and perhaps facilitate organelle docking"].
+RNAi depletion of myosin VI in Drosophila neurons increases retrograde mitochondrial transport, suggesting it opposes (rather than promotes) microtubule-based transport, possibly facilitating organelle docking [source: PMID:20592219 "myosin V and VI play related but distinct roles in regulating MT-based mitochondrial movement: they oppose, rather than complement, protracted MT-based movements and perhaps facilitate organelle docking"].
 
 ### 10. Cargo Binding and Exocytosis
 
-Proteomics identified multiple cargo-binding partners including Cornetto (microtubule-associated protein). jar and Cornetto are both required for Hedgehog secretion, indicating a role in exocytic trafficking [PMID:21368190 "the microtubule-associated protein Cornetto bound myosin VI, and we demonstrated a role for both in secretion of the lipidated morphogen Hedgehog"].
+Proteomics identified multiple cargo-binding partners including Cornetto (microtubule-associated protein). jar and Cornetto are both required for Hedgehog secretion, indicating a role in exocytic trafficking [source: PMID:21368190 "the microtubule-associated protein Cornetto bound myosin VI, and we demonstrated a role for both in secretion of the lipidated morphogen Hedgehog"].
 
 ### 11. Light Chain Partners
 
-- Androcam (Acam): testis-specific light chain for jar. Colocalizes at actin cone leading edges. Binds both IQ-motif light chain binding sites with high affinity [PMID:16790438 "Acam and not CaM acts as a myosin VI light chain in the Drosophila testis"].
-- Essential light chain (ELC, mlc-c/sqh): identified by mass spectrometry as binding partner [PMID:16917818 "We identify four myosins (myosin II, myosin V, myosin VI and myosin VIIA)...as binding partners for the essential light chain"].
+- Androcam (Acam): testis-specific light chain for jar. Colocalizes at actin cone leading edges. Binds both IQ-motif light chain binding sites with high affinity [source: PMID:16790438 "Acam and not CaM acts as a myosin VI light chain in the Drosophila testis"].
+- Essential light chain (ELC, mlc-c/sqh): identified by mass spectrometry as binding partner [source: PMID:16917818 "We identify four myosins (myosin II, myosin V, myosin VI and myosin VIIA)...as binding partners for the essential light chain"].
 - Calmodulin: likely light chain in non-testis tissues.
 
 ## Verification of BioReason References

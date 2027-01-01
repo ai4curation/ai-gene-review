@@ -18,9 +18,7 @@ SGLT5 is a kidney-specific electrogenic Na+/sugar symporter whose physiological
 substrates are **D-mannose and D-fructose** (not glucose).
 
 - Na+-coupled mannose/fructose symport, 1:1 Na+:sugar coupling
-  [file:human/SLC5A10/SLC5A10-uniprot.txt CC:FUNCTION "Electrogenic Na+-coupled
-  sugar symporter that actively transports D-mannose or D-fructose at the plasma
-  membrane, with a Na+ to sugar coupling ratio of 1:1"]. Curated catalytic
+  [source: file:human/SLC5A10/SLC5A10-uniprot.txt "Electrogenic Na+-coupled sugar symporter that actively transports D-mannose or D-fructose at the plasma membrane, with a Na+ to sugar coupling ratio of 1:1"] (CC:FUNCTION). Curated catalytic
   activities: D-mannose(out) + Na+(out) = D-mannose(in) + Na+(in) (RHEA:72907) and
   D-fructopyranose(out) + Na+(out) = D-fructopyranose(in) + Na+(in) (RHEA:72915);
   both ECO:0000269 (PubMed:22212718, 23451068, 24573086).
@@ -31,8 +29,7 @@ substrates are **D-mannose and D-fructose** (not glucose).
   likely evolved to enable renal reabsorption of D-mannose"), plus dietary
   D-fructose reabsorption across the proximal-tubule brush border.
 - Apical cell membrane; multi-pass
-  [file:human/SLC5A10/SLC5A10-uniprot.txt CC:SUBCELLULAR LOCATION "Apical cell
-  membrane"]. Predominantly expressed in kidney.
+  [source: file:human/SLC5A10/SLC5A10-uniprot.txt "Apical cell membrane"] (CC:SUBCELLULAR LOCATION). Predominantly expressed in kidney.
 - Functional papers PubMed:22212718 / 23451068 / 24573086 are **not** cached and
   **not** cited by any GOA row; core-function support here is quoted from the
   curated UniProt FUNCTION/CATALYTIC text (which carries their ECO:0000269 tags).

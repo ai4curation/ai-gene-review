@@ -7,10 +7,7 @@ keys in this session); the review uses the reviewed UniProt record and the four
 cached primary papers (all abstract-only).
 
 - Function: HCHL hydrates feruloyl-CoA and cleaves the hydrated intermediate to
-  vanillin and acetyl-CoA [PMID:9461612 "A gene encoding a novel enoyl-SCoA
-  hydratase/lyase enzyme for the hydration and nonoxidative cleavage of
-  feruloyl-SCoA to vanillin and acetyl-SCoA was isolated and characterized from
-  a strain of Pseudomonas fluorescens."].
+  vanillin and acetyl-CoA [source: PMID:9461612 "A gene encoding a novel enoyl-SCoA hydratase/lyase enzyme for the hydration and nonoxidative cleavage of feruloyl-SCoA to vanillin and acetyl-SCoA was isolated and characterized from a strain of Pseudomonas fluorescens."].
 - Substrate range: 4-coumaroyl-CoA, caffeoyl-CoA and feruloyl-CoA, but not
   cinnamoyl-CoA or sinapinoyl-CoA [PMID:10222033].
 - Structure and mechanism: crotonase fold, hexamer of two stacked trimers

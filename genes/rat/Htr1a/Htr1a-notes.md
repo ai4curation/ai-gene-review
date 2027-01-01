@@ -11,9 +11,7 @@
 ### Key decisions
 
 - Core MF: Gi/o-coupled serotonin receptor activity (GO:0001586). All generic
-  GPCR / serotonin receptor MF rows refined to it [PMID:2156831 "it mediates
-  agonist-induced inhibition of basal and stimulated cAMP accumulation"; PMID:16772521
-  Galpha(o)/Galpha(i3) coupling; PMID:8271204 PTX sensitivity].
+  GPCR / serotonin receptor MF rows refined to it [source: PMID:2156831 "it mediates agonist-induced inhibition of basal and stimulated cAMP accumulation"] (PMID:16772521 Galpha(o)/Galpha(i3) coupling; PMID:8271204 PTX sensitivity).
 - Core BP: adenylate cyclase-inhibiting serotonin receptor signaling pathway (GO:0007198).
   Note GO:0007198 is not a descendant of GO:0007210 "serotonin receptor signaling
   pathway" in the current ontology (it sits under GO:0098664); the GO:0007210 rows are

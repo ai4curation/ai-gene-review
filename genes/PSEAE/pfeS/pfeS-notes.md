@@ -10,10 +10,7 @@ biochemical study of PfeS. The seed paper PMID:8808923 is abstract-only here: th
 
 ### Literature
 
-- PMID:8808923 (Dean, Neshat and Poole 1996): [PMID:8808923 "PfeR (Regulator) and PfeS (Sensor),
-  members of the superfamily of so-called two-component regulatory protein pairs, are required
-  for the enterobactin-inducible production of the ferric enterobactin receptor (PfeA) in
-  Pseudomonas aeruginosa."] The experiments described are on PfeR (knockout, bandshift with the
+- PMID:8808923 (Dean, Neshat and Poole 1996): [source: PMID:8808923 "PfeR (Regulator) and PfeS (Sensor), members of the superfamily of so-called two-component regulatory protein pairs, are required for the enterobactin-inducible production of the ferric enterobactin receptor (PfeA) in Pseudomonas aeruginosa."] The experiments described are on PfeR (knockout, bandshift with the
   pfeA promoter, pfeR-lacZ) and pfeA; no PfeS assay is described in the abstract.
 - UniProt Q04804: two TM helices, periplasmic sensor domain (PDB 3KYZ, residues 28-149), HAMP,
   HisKA with His244 autophosphorylation site (ECO:0000255 PROSITE-ProRule), HATPase. No HPt or

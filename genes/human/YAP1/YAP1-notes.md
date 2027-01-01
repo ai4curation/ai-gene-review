@@ -9,27 +9,27 @@ sister reviews of Capsaspora coYki (`genes/CAPO3/coYki/`) and S. rosetta yorkie
 ## Core molecular function
 
 - YAP1 has no DNA-binding domain. It is a coactivator that pairs with TEADs
-  [PMID:20368466 "interact with YAP (which lacks a DNA-binding domain but contains an activation domain) to form functional heterodimeric transcription factors"].
+  [source: PMID:20368466 "interact with YAP (which lacks a DNA-binding domain but contains an activation domain) to form functional heterodimeric transcription factors"].
 - TEADs are required for YAP-dependent transcription and growth
-  [PMID:18579750 "Here we demonstrate that the TEAD family transcription factors are essential in mediating YAP-dependent gene expression"];
-  [PMID:18579750 "TEAD is also required for YAP-induced cell growth, oncogenic transformation, and epithelial-mesenchymal transition"].
+  [source: PMID:18579750 "Here we demonstrate that the TEAD family transcription factors are essential in mediating YAP-dependent gene expression"];
+  [source: PMID:18579750 "TEAD is also required for YAP-induced cell growth, oncogenic transformation, and epithelial-mesenchymal transition"].
 - Structure of YAP(50-171) bound to TEAD1
-  [PMID:20123905 "The TEAD family of transcription factors binds directly to and mediates YAP-induced gene expression"].
-- WW domain-PPxY interactions: p73 [PMID:11278685 "The WW domain of YAP and the PPPPY motif of p73 are directly involved in the association"];
-  PTPN14 [PMID:22525271 "through the WW domain of YAP and the PPxY domain of PTPN14"];
-  angiomotins [PMID:21187284 "We demonstrate that AMOTL1 and AMOTL2 can regulate YAP1 cytoplasm-to-nucleus translocation through direct protein-protein interaction"].
+  [source: PMID:20123905 "The TEAD family of transcription factors binds directly to and mediates YAP-induced gene expression"].
+- WW domain-PPxY interactions: p73 [source: PMID:11278685 "The WW domain of YAP and the PPPPY motif of p73 are directly involved in the association"];
+  PTPN14 [source: PMID:22525271 "through the WW domain of YAP and the PPxY domain of PTPN14"];
+  angiomotins [source: PMID:21187284 "We demonstrate that AMOTL1 and AMOTL2 can regulate YAP1 cytoplasm-to-nucleus translocation through direct protein-protein interaction"].
 - p73 coactivation after DNA damage
-  [PMID:18280240 "Tyrosine-phosphorylated Yap1 is a more stable protein that displays higher affinity to p73 and selectively coactivates p73 proapoptotic target genes"].
+  [source: PMID:18280240 "Tyrosine-phosphorylated Yap1 is a more stable protein that displays higher affinity to p73 and selectively coactivates p73 proapoptotic target genes"].
 
 ## Regulation (Hippo pathway)
 
 - LATS phosphorylation leads to cytoplasmic retention
-  [PMID:17974916 "Phosphorylation by the Lats tumor suppressor kinase leads to cytoplasmic translocation and inactivation of the YAP oncoprotein"];
-  [PMID:18158288 "LATS1 inactivates YAP oncogenic function by suppressing its transcription regulation of cellular genes via sequestration of YAP in the cytoplasm after phosphorylation of YAP"].
+  [source: PMID:17974916 "Phosphorylation by the Lats tumor suppressor kinase leads to cytoplasmic translocation and inactivation of the YAP oncoprotein"];
+  [source: PMID:18158288 "LATS1 inactivates YAP oncogenic function by suppressing its transcription regulation of cellular genes via sequestration of YAP in the cytoplasm after phosphorylation of YAP"].
 - S127 phosphorylation leads to 14-3-3 binding, and a phosphodegron leads to degradation
-  [PMID:20048001 "which results in YAP 14-3-3 binding and cytoplasmic retention"].
-- Junction and polarity sequestration: [PMID:21145499 "TAZ/YAP dictate the localization of active SMAD complexes"];
-  [PMID:31835537 "Dsg3 formed a complex with phospho-YAP and sequestered it to the plasma membrane"].
+  [source: PMID:20048001 "which results in YAP 14-3-3 binding and cytoplasmic retention"].
+- Junction and polarity sequestration: [source: PMID:21145499 "TAZ/YAP dictate the localization of active SMAD complexes"];
+  [source: PMID:31835537 "Dsg3 formed a complex with phospho-YAP and sequestered it to the plasma membrane"].
 
 ## Subcellular location
 
@@ -39,12 +39,12 @@ sister reviews of Capsaspora coYki (`genes/CAPO3/coYki/`) and S. rosetta yorkie
 ## Animal tissue-level roles (downstream, animal-specific)
 
 - Epidermal stem cell proliferation via TEAD
-  [PMID:21376238 "Yap1 is a critical modulator of epidermal stem cell proliferation and tissue expansion"].
+  [source: PMID:21376238 "Yap1 is a critical modulator of epidermal stem cell proliferation and tissue expansion"].
 - gp130/IL-6 family to Src/Yes to YAP in intestinal regeneration
-  [PMID:25731159 "Through YAP and Notch, intestinal gp130 signalling stimulates epithelial cell proliferation"].
-- Organ size [PMID:21808241 "Extensive research led to the identification of the Hippo tumour-suppressor pathway as a key regulator of organ size in Drosophila and mammals"].
+  [source: PMID:25731159 "Through YAP and Notch, intestinal gp130 signalling stimulates epithelial cell proliferation"].
+- Organ size [source: PMID:21808241 "Extensive research led to the identification of the Hippo tumour-suppressor pathway as a key regulator of organ size in Drosophila and mammals"].
 - MSC fate. Loss of YAP1 alone induced adipogenesis. Separate YAP1 and TAZ rescue arms restored osteogenic differentiation to kindlin-2-depleted human MSCs [PMID:29496737].
-- Ciliogenesis (YAP/TAZ together) [PMID:25849865 "knockdown of YAP/TAZ is sufficient to induce ciliogenesis"].
+- Ciliogenesis (YAP/TAZ together) [source: PMID:25849865 "knockdown of YAP/TAZ is sufficient to induce ciliogenesis"].
 
 **Paralog caution:** many studies (PMID:25849865, PMID:25796446,
 PMID:21145499, PMID:35429439) manipulate YAP and TAZ (WWTR1) together. I accepted
@@ -54,15 +54,15 @@ a suggested question.
 ## Premetazoan evidence: what is ancestral vs animal-specific
 
 - **Ancestral (present in Capsaspora):** TEAD binding and TEAD-dependent coactivation
-  [PMID:22832104 "co-expression of Co-Sd and Co-Yki stimulated the transcription of the HRE-luciferase reporter in Drosophila S2R+ cells"];
-  tandem WW domains and HXRXXS LATS sites [PMID:38729842 "Like Yorkie and YAP, Capsaspora Yorkie (coYki) contains two WW domains (Figure 2)."];
+  [source: PMID:22832104 "co-expression of Co-Sd and Co-Yki stimulated the transcription of the HRE-luciferase reporter in Drosophila S2R+ cells"];
+  tandem WW domains and HXRXXS LATS sites [source: PMID:38729842 "Like Yorkie and YAP, Capsaspora Yorkie (coYki) contains two WW domains (Figure 2)."];
   regulation by cytoplasmic sequestration via the Hippo kinase cascade, and transcriptional
-  output that depends on the TEAD interface [PMID:38517944 "This result indicates that these phenotypes are mediated by the transcriptional activity of coYki."].
+  output that depends on the TEAD interface [source: PMID:38517944 "This result indicates that these phenotypes are mediated by the transcriptional activity of coYki."].
 - **Not ancestral, i.e. an animal recruitment:** control of proliferation and organ size.
-  [PMID:35659869 "we demonstrate that coYki regulates cytoskeletal dynamics at the cell cortex but is dispensable for the proliferation of Capsaspora cells"];
-  [PMID:38729842 "We describe new evidence indicating that the ancestral function of this pathway was not regulation of proliferation, but of cytoskeletal dynamics, and that this pathway function predated the emergence of animals"].
+  [source: PMID:35659869 "we demonstrate that coYki regulates cytoskeletal dynamics at the cell cortex but is dispensable for the proliferation of Capsaspora cells"];
+  [source: PMID:38729842 "We describe new evidence indicating that the ancestral function of this pathway was not regulation of proliferation, but of cytoskeletal dynamics, and that this pathway function predated the emergence of animals"].
 - **Choanoflagellate caveat:** srYki (S. rosetta) TBD is degenerate
-  [PMID:38729842 "with srYki lacking conserved residues within the α2 helix that are critical for YAP-TEAD interaction in mammals"].
+  [source: PMID:38729842 "with srYki lacking conserved residues within the α2 helix that are critical for YAP-TEAD interaction in mammals"].
   The repo's motif scan (`genes/SALRS/yorkie/yorkie-bioinformatics/RESULTS.md`) found no
   LxxLF or PxSFF TEAD-binding motif in F2UDK1. So YAP-TEAD coupling may have diverged or been
   lost in that lineage. This is inconclusive.

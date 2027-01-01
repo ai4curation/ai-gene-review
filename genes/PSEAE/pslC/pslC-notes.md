@@ -16,17 +16,17 @@
 
 - PseudoCAP seed paper (Byrd et al. 2009, full text): in-frame deletions of each
   psl gene; pslC is among 11 genes required for Psl production and attachment
-  [PMID:19659934 "In this study we have demonstrated that eleven of the fifteen psl genes, pslACDEFGHIJKL, are required for Psl synthesis and solid surface attachment."];
+  [source: PMID:19659934 "In this study we have demonstrated that eleven of the fifteen psl genes, pslACDEFGHIJKL, are required for Psl synthesis and solid surface attachment."];
   attachment by crystal violet microtiter assay
-  [PMID:19659934 "The ability of these fifteen mutants to attach to a solid surface was first assessed by crystal violet staining (Fig."].
+  [source: PMID:19659934 "The ability of these fifteen mutants to attach to a solid surface was first assessed by crystal violet staining (Fig."].
   These are mutant phenotypes (IMP), not direct assays of the PslC protein (the
   PseudoCAP row says IDA).
 - Psl structure: a repeating pentasaccharide of D-Man, D-Glc and L-Rha
-  [PMID:19659934 "We also present the first structural analysis of the psl-dependent polysaccharide, which consists of a repeating pentasaccharide containing d-mannose, d-glucose and l-rhamnose"].
+  [source: PMID:19659934 "We also present the first structural analysis of the psl-dependent polysaccharide, which consists of a repeating pentasaccharide containing d-mannose, d-glucose and l-rhamnose"].
 - Review (Franklin et al. 2011): PslC is a soluble predicted GT-2 (GT-A fold,
   inverting) glycosyltransferase whose sugar donor is unknown
-  [PMID:21991261 "The remaining soluble GT, PslC, is predicted to belong to the CAZy GT-2 family, which adopt a GT-A fold and catalyze glycosyl transfer by an inverting mechanism"];
-  [PMID:21991261 "Enzymes in the GT-2 family transfer a wide variety of nucleotide activated sugars (including glucose, rhamnose, and mannose), so it is difficult to speculate which of these substrates PslC specifically recognizes."].
+  [source: PMID:21991261 "The remaining soluble GT, PslC, is predicted to belong to the CAZy GT-2 family, which adopt a GT-A fold and catalyze glycosyl transfer by an inverting mechanism"];
+  [source: PMID:21991261 "Enzymes in the GT-2 family transfer a wide variety of nucleotide activated sugars (including glucose, rhamnose, and mannose), so it is difficult to speculate which of these substrates PslC specifically recognizes."].
 
 ## Interpretation
 

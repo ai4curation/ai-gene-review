@@ -8,7 +8,7 @@
 - Literature checked (cached abstracts; full text available only where the cache says so):
   PMID:15911532, PMID:18304323, PMID:6365916.
 - Core function: 2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase activity (GO:0008666),
-  [PMID:6365916 "The enzyme catalyzes the formation of CoA and N-succinyl-2-amino-6-keto-L-pimelate from succinyl-CoA and tetrahydrodipicolinate."].
+  [source: PMID:6365916 "The enzyme catalyzes the formation of CoA and N-succinyl-2-amino-6-keto-L-pimelate from succinyl-CoA and tetrahydrodipicolinate."].
 - Used as the experimentally characterised E. coli exemplar for its step in
   `modules/lysine_biosynthesis.yaml`; the P. putida KT2440 ortholog is the second,
   family-rule-only exemplar.

@@ -9,7 +9,7 @@ All UniProt quotes below are from `file:human/NDUFB8/NDUFB8-uniprot.txt` (do not
   AltName "Complex I-ASHI" (CI-ASHI); "NADH-ubiquinone oxidoreductase ASHI subunit"
   [file:human/NDUFB8/NDUFB8-uniprot.txt lines 6-9].
 - Belongs to the complex I NDUFB8 subunit family
-  [file:human/NDUFB8/NDUFB8-uniprot.txt "Belongs to the complex I NDUFB8 subunit family."].
+  [source: file:human/NDUFB8/NDUFB8-uniprot.txt "Belongs to the complex I NDUFB8 subunit family."].
 
 ## Function / role (the central point for curation)
 
@@ -17,12 +17,11 @@ All UniProt quotes below are from `file:human/NDUFB8/NDUFB8-uniprot.txt` (do not
   "Accessory subunit of the mitochondrial membrane respiratory / chain NADH dehydrogenase
   (Complex I), that is believed not to be / involved in catalysis." The catalytic activity
   belongs to the whole complex, not this subunit
-  [file:human/NDUFB8/NDUFB8-uniprot.txt lines 187-189; verbatim single-line quote:
-  "chain NADH dehydrogenase (Complex I), that is believed not to be"].
+  [source: file:human/NDUFB8/NDUFB8-uniprot.txt "chain NADH dehydrogenase (Complex I), that is believed not to be"] (lines 187-189; verbatim single-line quote).
   FUNCTION evidence is ECO:0000269|PubMed:27626371.
 - Complex I "functions in the transfer of electrons from NADH to the respiratory chain. The
   immediate electron acceptor for the enzyme is believed to be ubiquinone"
-  [file:human/NDUFB8/NDUFB8-uniprot.txt line 190 "from NADH to the respiratory chain. The immediate electron acceptor for"].
+  [source: file:human/NDUFB8/NDUFB8-uniprot.txt "from NADH to the respiratory chain. The immediate electron acceptor for"] (line 190).
 - **SUBUNIT:** "Complex I is composed of 45 different subunits."
   [file:human/NDUFB8/NDUFB8-uniprot.txt line 192], evidence PubMed:12611891, PubMed:27626371.
 

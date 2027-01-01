@@ -16,39 +16,25 @@
 
 ## H. pylori experimental evidence (not J99 specifically)
 - Jenks et al. 1997 (strain N6 per UniProt O07025 citation): fliI isogenic mutant non-motile,
-  >99% aflagellate, reduced flagellin and hook [PMID:9231413 "An isogenic mutant of fliI was
-  non-motile and synthesised reduced amounts of flagellin and hook protein subunits. The majority
-  (> 99%) of mutant cells were completely aflagellate."]
+  >99% aflagellate, reduced flagellin and hook [source: PMID:9231413 "An isogenic mutant of fliI was non-motile and synthesised reduced amounts of flagellin and hook protein subunits. The majority (> 99%) of mutant cells were completely aflagellate."]
 - Porwollik et al. 1999 (strain CCUG 17874): fliI in operon with virB11, fliQ; fliI mutant
-  aflagellate [PMID:10225855 "Engineered fliI and fliQ mutant strains were completely aflagellate
-  and nonmotile"].
+  aflagellate [source: PMID:10225855 "Engineered fliI and fliQ mutant strains were completely aflagellate and nonmotile"].
 - Lane et al. 2006: FliI residues 1-18 bind FliH; residues 21-91 resemble the F1 N-terminal
-  oligomerization domain; FliH suggested to act as a stator-like component [PMID:16260786
-  "residues 1-18 of FliI were essential for the FliI/FliH interaction"; "This similarity suggests
-  that FliH may function as a molecular stator."]
+  oligomerization domain; FliH suggested to act as a stator-like component [source: PMID:16260786 "residues 1-18 of FliI were essential for the FliI/FliH interaction"] [source: PMID:16260786 "This similarity suggests that FliH may function as a molecular stator."]
 - Dhindwal et al. 2024: H. pylori FlgN (HP1120) chaperone binds FliI and FliI(2-92) with
-  sub-micromolar Kd [PMID:38151822 "FlgN Δ 126–144 , like FliT, binds with sub‐micromolar affinity
-  to the flagellum ATPase FliI or its N‐terminal domain"].
+  sub-micromolar Kd [source: PMID:38151822 "Finally, we demonstrate that FlgNΔ126-144 , like FliT, binds with sub-micromolar affinity to the flagellum ATPase FliI or its N-terminal domain."].
 - No ATPase kinetics measured for H. pylori FliI in cached literature. Deep research (falcon)
   reports a thesis in which H. pylori FliI(E193Q) was monomeric by SEC; not a peer-reviewed source.
 
 ## Homolog (Salmonella) evidence used for inference
 - ATPase activity, Mg2+-dependent, insensitive to F/V/P-type inhibitors; Walker mutants block
-  assembly [PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type
-  ATPases"].
-- Crystal structure: F1 alpha/beta-like fold, hexamer model [PMID:17202259 "a similarity in the
-  mechanism between FliI and F1-ATPase despite the apparently different functions of these
-  proteins"].
-- ATP-induced hexamerization [PMID:19665005 "ATP-binding induces FliI hexamerization"].
-- FliJ is gamma-like and binds the centre of the FliI ring [PMID:21278755 "FliJ promotes the
-  formation of FliI hexamer rings by binding to the center of the ring"].
-- Energetics: export is PMF-driven, FliI dispensable (weak export without it) [PMID:18216858
-  "The rest of the successive unfolding/translocation process of the substrates is driven by proton
-  motive force."; PMID:18216859 "the flagellar secretion apparatus functions as a proton-driven
-  protein exporter and that ATP hydrolysis is not essential for type III secretion"].
+  assembly [source: PMID:8943245 "The activity was not affected by inhibitors of the F-, V- or P-type ATPases"].
+- Crystal structure: F1 alpha/beta-like fold, hexamer model [source: PMID:17202259 "a similarity in the mechanism between FliI and F1-ATPase despite the apparently different functions of these proteins"].
+- ATP-induced hexamerization [source: PMID:19665005 "ATP-binding induces FliI hexamerization"].
+- FliJ is gamma-like and binds the centre of the FliI ring [source: PMID:21278755 "FliJ promotes the formation of FliI hexamer rings by binding to the center of the ring"].
+- Energetics: export is PMF-driven, FliI dispensable (weak export without it) [source: PMID:18216858 "The rest of the successive unfolding/translocation process of the substrates is driven by proton motive force."] [source: PMID:18216859 "the flagellar secretion apparatus functions as a proton-driven protein exporter and that ATP hydrolysis is not essential for type III secretion"].
 - The proton-conducting element is the membrane export gate (FlhA etc.), which is intrinsically a
-  proton–protein antiporter; FliH-FliI brings FliJ to FlhA [PMID:21934659 "the export gate complex
-  by itself is a proton-protein antiporter"].
+  proton–protein antiporter; FliH-FliI brings FliJ to FlhA [source: PMID:21934659 "the export gate complex by itself is a proton-protein antiporter"].
 
 ## Conclusions on ATP-synthase-family GO terms
 - GO:0046933 (TreeGrafter IEA, PTN002689426): QuickGO shows PTN002689426 used only for GO:0046933

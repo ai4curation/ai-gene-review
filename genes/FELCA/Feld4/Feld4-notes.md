@@ -6,7 +6,7 @@ Dir/file alias `Feld4` (UniProt entry ALL4_FELCA has no gene symbol).
 - Secreted **lipocalin** (calycin superfamily); minor cat allergen, binds IgE.
 - Function: odorant/pheromone carrier; acts as a **kairomone** detected by the prey
   vomeronasal organ, inducing fear in mice
-  [file:FELCA/Feld4/Feld4-uniprot.txt "May be a pheromone carrier. Acts as a kairomone, detected by"]
+  [source: file:FELCA/Feld4/Feld4-uniprot.txt "May be a pheromone carrier. Acts as a kairomone, detected by"]
   (UniProt FUNCTION cites PMID:20478258).
 - Curation: ACCEPT odorant binding (IBA/IEA) + extracellular region (IBA/IEA);
   MARK_AS_OVER_ANNOTATED generic small molecule binding (GO:0036094); add NEW
@@ -24,9 +24,9 @@ full shows the opposite inference:
 
 - Recombinant Fel d 4 was expressed **in E. coli as an MBP fusion** — so it carries no
   cat-derived cargo — and
-  [PMID:20478258 "this ligand is sufficient to promote significant defensive behaviors and ACTH release in wild-type mice"],
+  [source: PMID:20478258 "this ligand is sufficient to promote significant defensive behaviors and ACTH release in wild-type mice"],
   with TRPC2-dependent vomeronasal calcium transients and AOB cFos, and
-  [PMID:20478258 "Our analysis indicates that detection of cat Feld4 through the VNO sensory system induces defensive behavior."].
+  [source: PMID:20478258 "Our analysis indicates that detection of cat Feld4 through the VNO sensory system induces defensive behavior."].
 - The experiments therefore show that **the protein is the signal**, not that it binds one.
   The hedged first clause of UniProt's FUNCTION line has no evidence of its own; the single
   `ECO:0000269|PubMed:20478258` tag covers the whole line.

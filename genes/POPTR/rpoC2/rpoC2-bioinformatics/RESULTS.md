@@ -1,6 +1,6 @@
 # White-mustard PEP elongation complex
 
-[PMID:38428394 "Here, we present cryoelectron microscopy (cryo-EM) structures of native 21-subunit PEP and a PEP transcription elongation complex from white mustard (Sinapis alba)."]
+[source: PMID:38428394 "Here, we present cryoelectron microscopy (cryo-EM) structures of native 21-subunit PEP and a PEP transcription elongation complex from white mustard (Sinapis alba)."]
 
 8RDJ model 1, author chain E: DNA-directed RNA polymerase subunit beta''.
 Nearest DNA heavy-atom pair: E:TYR201:CE1 to Y:DC35:OP1, 2.94 Å.

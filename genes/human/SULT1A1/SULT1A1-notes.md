@@ -19,9 +19,7 @@ called HAST1, ST1A3 and aryl sulfotransferase 1. It transfers the sulfonate grou
 of **PAPS (3'-phosphoadenosine 5'-phosphosulfate)** onto the hydroxyl (or amine)
 of small acceptor molecules, releasing PAP.
 
-[file:human/SULT1A1/SULT1A1-uniprot.txt, "Sulfotransferase that utilizes 3'-phospho-5'-adenylyl sulfate
-(PAPS) as sulfonate donor to catalyze the sulfate conjugation of a wide variety of acceptor molecules
-bearing a hydroxyl or an amine group."]
+[source: file:human/SULT1A1/SULT1A1-uniprot.txt "Sulfotransferase that utilizes 3'-phospho-5'-adenylyl sulfate (PAPS) as sulfonate donor to catalyze the sulfate conjugation of a wide variety of acceptor molecules bearing a hydroxyl or an amine group."]
 
 It is an **obligate homodimer** (UniProt SUBUNIT: `Homodimer`, ECO:0000269 from
 PMID:12471039, PMID:16221673, PMID:20417180), dimerising through the conserved
@@ -450,9 +448,7 @@ Three of them bear directly on the iodothyronine story:
 - **[PMID:11739018]** (Li et al. 2001, *J Endocrinol*) — independent replication of the
   substrate ordering in a second laboratory, across both common allozymes, extending the
   series with 3,5-T2 as by far the poorest acceptor:
-  [PMID:11739018 "the preferences of these SULT1A1 allozymes for iodothyronine
-  substrates were the same (3,3'-diiodothyronine (3,3'-T(2))>3', 5',3-triiodothyronine
-  (rT(3))>T(3)>thyroxine (T(4))>>3,5-diiodothyronine (3,5-T(2)))"]. It also shows the
+  [source: PMID:11739018 "the preferences of these SULT1A1 allozymes for iodothyronine substrates were the same (3,3'-diiodothyronine (3,3'-T(2))>3', 5',3-triiodothyronine (rT(3))>T(3)>thyroxine (T(4))>>3,5-diiodothyronine (3,5-T(2)))"]. It also shows the
   Arg213His polymorphism changes catalytic activity and thermostability, **not**
   substrate specificity.
 - **[PMID:15531517]** (Ebmeier & Anderson 2004, *JCEM*) — SULT1A1 activity measured in

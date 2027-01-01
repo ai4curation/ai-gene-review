@@ -35,15 +35,12 @@ literature listed below, which I retrieved by PubMed search and cached with
 
 Experimental in mouse (mouse protein or mouse genetics):
 - Mouse TCL cDNA: GTP-dependent binding to the CRIB domains of Pak1 and WASP, and
-  morphogenic F-actin ruffles in REF-52 fibroblasts [PMID:10967094 "GTP-bound but not
-  GDP-bound TCL protein directly interacts with Cdc42/Rac interacting binding domains,
-  such as those found in PAK and WASP"]. In vitro kinetics were reported in the same
+  morphogenic F-actin ruffles in REF-52 fibroblasts [source: PMID:10967094 "GTP-bound but not GDP-bound TCL protein directly interacts with Cdc42/Rac interacting binding domains, such as those found in PAK and WASP"]. In vitro kinetics were reported in the same
   paper. MGI coded GTPase activity as ISS, which may mean that the kinetic assay used
   the human construct. The abstract alone does not settle this.
 - Rhoj KO / inducible KO / EC-specific KO mice: reduced forward EC migration in aortic
   rings, reduced tip-cell positioning, delayed retinal vascular development, and reduced
-  OIR neovascular tufts [PMID:32347571 "These results indicate that RhoJ is required for
-  VEGF‐dependent forward EC migration in sprouting vessels."]. Delayed retinal
+  OIR neovascular tufts [source: PMID:32347571 "These results indicate that RhoJ is required for VEGF‐dependent forward EC migration in sprouting vessels."]. Delayed retinal
   vascularization was also reported in [PMID:22535667].
 - Rhoj-null mice show perivascular fibronectin deregulation [PMID:32302585].
 - Rhoj blockade or deletion suppresses tumor angiogenesis [PMID:24434213].

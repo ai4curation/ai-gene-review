@@ -19,31 +19,18 @@ The enzyme behind this gene is **haloacetate dehalogenase H-2** of *Moraxella* s
 one of two plasmid-borne haloacetate dehalogenases in that strain.
 
 - Kawasaki et al. 1992 sequenced both structural genes and tied each ORF to a purified
-  enzyme: [PMID:1512562 "Two genes encoding haloacetate dehalogenases, H-1 and H-2, are
-  closely linked on a plasmid from Moraxella sp. strain B."] and [PMID:1512562 "The genes
-  for H-1 and H-2, designated dehH1 and dehH2, respectively, had different sizes (885 bp and
-  675 bp) and G+C contents (58.3% and 53.4%)."]. 675 bp = 224 codons plus stop, matching the
+  enzyme: [source: PMID:1512562 "Two genes encoding haloacetate dehalogenases, H-1 and H-2, are closely linked on a plasmid from Moraxella sp. strain B."] and [source: PMID:1512562 "The genes for H-1 and H-2, designated dehH1 and dehH2, respectively, had different sizes (885 bp and 675 bp) and G+C contents (58.3% and 53.4%)."]. 675 bp = 224 codons plus stop, matching the
   224-aa Q7DI63 sequence.
-- The two enzymes are unrelated: [PMID:1512562 "Sequence analysis revealed no homology
-  between the two genes."] and [PMID:1512562 "We concluded that the dehalogenases H-1 and
-  H-2 have no enzyme-evolutionary relationship."]. DehH1 is an α/β-hydrolase-fold
+- The two enzymes are unrelated: [source: PMID:1512562 "Sequence analysis revealed no homology between the two genes."] and [source: PMID:1512562 "We concluded that the dehalogenases H-1 and H-2 have no enzyme-evolutionary relationship."]. DehH1 is an α/β-hydrolase-fold
   fluoroacetate dehalogenase; DehH2 is a HAD-superfamily (type II / L-DEX-like) enzyme.
-- **DehH2 is not a fluoroacetate dehalogenase**: [PMID:1512562 "H-1 predominantly acts on
-  fluoroacetate, but H-2 does not."] This is the single most important functional fact about
+- **DehH2 is not a fluoroacetate dehalogenase**: [source: PMID:1512562 "H-1 predominantly acts on fluoroacetate, but H-2 does not."] This is the single most important functional fact about
   this protein and is the main thing that distinguishes it from its locus partner.
 - Heterologous expression gives a haloacetate-dependent gain-of-function phenotype:
-  [PMID:7579995 "The dehH2 gene introduced into the cells conferred iodoacetate resistance
-  on them."] and [PMID:7579995 "The haloacetate dehalogenase gene, dehH2, cloned from
-  Moraxella sp. strain B could be used a selection marker gene for vectors in Escherichia
-  coli and Pseudomonas putida."] Iodoacetate is a haloacetate, so this is in-vivo evidence
+  [source: PMID:7579995 "The dehH2 gene introduced into the cells conferred iodoacetate resistance on them."] and [source: PMID:7579995 "The haloacetate dehalogenase gene, dehH2, cloned from Moraxella sp. strain B could be used a selection marker gene for vectors in Escherichia coli and Pseudomonas putida."] Iodoacetate is a haloacetate, so this is in-vivo evidence
   for C–halogen bond hydrolysis by DehH2 in two heterologous hosts.
 - Genomic context: `dehH2` sits on the 8.9-kb class I composite transposon TnHad1 nested
-  inside the class II transposon TnHad2 [PMID:11976102 "The dehH2 gene was carried on an
-  8.9-kb class I composite transposon (TnHad1) that was flanked by two directly repeated
-  copies of IS1071, IS1071L and IS1071R."], on the self-transmissible IncP-1β plasmid pUO1
-  [PMID:14594853 "The self-transmissible plasmid pUO1 from Delftia acidovorans strain B
-  carries two haloacetate-catabolic transposons, TnHad1 and TnHad2, and the mer genes for
-  resistance to mercury."]. The whole haloacetate-catabolic cassette is therefore a mobile,
+  inside the class II transposon TnHad2 [source: PMID:11976102 "The dehH2 gene was carried on an 8.9-kb class I composite transposon (TnHad1) that was flanked by two directly repeated copies of IS1071, IS1071L and IS1071R."], on the self-transmissible IncP-1β plasmid pUO1
+  [source: PMID:14594853 "The self-transmissible plasmid pUO1 from Delftia acidovorans strain B carries two haloacetate-catabolic transposons, TnHad1 and TnHad2, and the mer genes for resistance to mercury."]. The whole haloacetate-catabolic cassette is therefore a mobile,
   horizontally transferable module, which is the interesting property from a bioremediation
   standpoint.
 
@@ -92,24 +79,17 @@ directly with CMMMech.)
    strain B and sequenced by LC-MS/MS in Dodge et al. (2024); catalyzes hydrolytic
    defluorination of alpha-fluorophenylacetic acid and 2-fluoropropionic acid". Dodge et al.
    assayed **DehH1**, not DehH2. The paper's Methods state the enzyme by accession:
-   [PMID:38063407 "Amino acid sequences of fluoroacetate dehalogenases from Rhodopseudomonas
-   palustris strain CGA009 (RPA1163) (GenBank accession OPF91568.1) or Delftia acidovorans
-   strain B (formerly Moraxella sp. strain B) (GenBank accession BAC81979.1) were used to
-   generate codon-optimized gene sequences for expression in Pseudomonas putida"] and
-   [PMID:38063407 "The pre-existing AlphaFold (37, 38) structure of the Delftia defluorinase
-   (UniProt accession Q01398) was used for modeling interactions between the enzyme and
-   different fluorinated ligands."]. GenBank BAC81979.1 and UniProt Q01398 are both DehH1
+   [source: PMID:38063407 "Amino acid sequences of fluoroacetate dehalogenases from Rhodopseudomonas palustris strain CGA009 (RPA1163) (GenBank accession OPF91568.1) or Delftia acidovorans strain B (formerly Moraxella sp. strain B) (GenBank accession BAC81979.1) were used to generate codon-optimized gene sequences for expression in Pseudomonas putida"] and
+   [source: PMID:38063407 "The pre-existing AlphaFold (37, 38) structure of the Delftia defluorinase (UniProt accession Q01398) was used for modeling interactions between the enzyme and different fluorinated ligands."]. GenBank BAC81979.1 and UniProt Q01398 are both DehH1
    (Q01398 = `DEH1_MORSB`, reviewed, "Haloacetate dehalogenase H-1", EC 3.8.1.3, 294 aa;
    BAC81979.1 is cross-referenced from Q7DI61, the TrEMBL DehH1 entry, 294 aa). Neither
    accession appears among Q7DI63's EMBL cross-references (BAB85577.1, BAB85580.1,
    BAC81974.1), and Q7DI63 is 224 aa. The paper's abstract likewise describes a single
-   enzyme: [PMID:38063407 "The present study identified a broader substrate specificity in an
-   enzyme originally studied for its activity on the natural product fluoroacetate."] DehH2 is
+   enzyme: [source: PMID:38063407 "The present study identified a broader substrate specificity in an enzyme originally studied for its activity on the natural product fluoroacetate."] DehH2 is
    not mentioned anywhere in the paper.
 2. **The defluorination claim is specifically contradicted for DehH2.** Beyond being
    mis-attributed, "catalyzes hydrolytic defluorination" is the one activity the primary
-   literature rules out for this enzyme: [PMID:1512562 "H-1 predominantly acts on
-   fluoroacetate, but H-2 does not."] CMMMech should not carry a C–F cleavage claim on
+   literature rules out for this enzyme: [source: PMID:1512562 "H-1 predominantly acts on fluoroacetate, but H-2 does not."] CMMMech should not carry a C–F cleavage claim on
    Q7DI63.
 3. **Internal EC inconsistency.** The protein example lists `ec_numbers: [EC:3.8.1.2]` while
    its `functional_role` free text says "Haloacetate dehalogenase H-2 (EC 3.8.1.3; dehH2)".

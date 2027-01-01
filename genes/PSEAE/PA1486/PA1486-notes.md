@@ -14,13 +14,10 @@
 
 ## Literature
 
-- [PMID:23728237 "We specifically examined β-peptidyl aminopeptidase of Pseudomonas aeruginosa PAO1 (BapF)
-  to assess the effects of mutation of catalytic Ser with Cys or Thr on its catalytic ability."]
-- [PMID:23728237 "Recombinant BapF and its S237C mutant exhibited p-nitroaniline release activity toward
-  β-homo-Gly-p-nitroanilide (βhGly-pNA)"] — direct in vitro aminopeptidase (N-terminal beta-amino acid
+- [source: PMID:23728237 "We specifically examined β-peptidyl aminopeptidase of Pseudomonas aeruginosa PAO1 (BapF) to assess the effects of mutation of catalytic Ser with Cys or Thr on its catalytic ability."]
+- [source: PMID:23728237 "Recombinant BapF and its S237C mutant exhibited p-nitroaniline release activity toward β-homo-Gly-p-nitroanilide (βhGly-pNA)"] — direct in vitro aminopeptidase (N-terminal beta-amino acid
   release) activity of the purified recombinant enzyme.
-- [PMID:23728237 "Wild-type BapF showed βhGly-βhGly-pNA synthetic activity, but the product vanished in a few
-  minutes and converted to free βhGly."] — aminolysis (transpeptidation) in addition to hydrolysis.
+- [source: PMID:23728237 "Wild-type BapF showed βhGly-βhGly-pNA synthetic activity, but the product vanished in a few minutes and converted to free βhGly."] — aminolysis (transpeptidation) in addition to hydrolysis.
 - The cached paper is abstract-only. Earlier BapF work from the Arima group (2010-2011, Appl Environ
   Microbiol / FEBS J) is not in the cache; I did not find it via the PubMed MCP search.
 - No physiological substrate or phenotype is known for PA1486.

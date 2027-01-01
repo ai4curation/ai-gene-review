@@ -2,13 +2,11 @@
 
 - Q88N89 carries the exact phosphoheptose-isomerase reaction, EC 5.3.1.28, and
   GmhA-specific HAMAP/InterPro signatures
-  [file:PSEPK/gmhA/gmhA-uniprot.txt, "Catalyzes the isomerization of
-  sedoheptulose 7-phosphate"].
+  [source: file:PSEPK/gmhA/gmhA-uniprot.txt "Catalyzes the isomerization of sedoheptulose 7-phosphate"].
 - The same record maps Q88N89 to `PTHR30390:SF6` with the label "DNAA
   INITIATOR-ASSOCIATING PROTEIN DIAA", but this conflicts with the exact
   catalytic, pathway, and GmhA-family evidence
-  [file:PSEPK/gmhA/gmhA-uniprot.txt, "PTHR30390:SF6; DNAA
-  INITIATOR-ASSOCIATING PROTEIN DIAA"]. The module therefore uses the
+  [source: file:PSEPK/gmhA/gmhA-uniprot.txt "PTHR30390:SF6; DNAA INITIATOR-ASSOCIATING PROTEIN DIAA"]. The module therefore uses the
   GmhA-specific InterPro selector rather than transferring a DiaA role.
 - The broad carbohydrate-binding rows are not used as core functions; the
   exact GO:0008968 reaction and GO:2001061 product process carry the biological
@@ -19,9 +17,9 @@
 All 8 seeded annotations were reviewed individually. The central assignment remains a predicted GmhA enzyme; there is no direct Q88N89 enzymology in the sources examined.
 
 - HAMAP MF_00067, CDD SIS_GmhA and InterPro IPR004515 support the catalytic GmhA assignment independently of GOA. The broad GmhA/DiaA family alone does not establish catalysis, and the inherited diaA synonym does not establish a DnaA regulatory role. No new replication annotation is added.
-- [PMID:18056714, "Here we report structures of GmhA from Escherichia coli and Pseudomonas aeruginosa in apo, substrate, and product-bound forms"] supports homolog catalytic chemistry and substrate recognition. These are not experiments on KT2440 Q88N89.
+- [source: PMID:18056714 "Here we report structures of GmhA from Escherichia coli and Pseudomonas aeruginosa in apo, substrate, and product-bound forms"] supports homolog catalytic chemistry and substrate recognition. These are not experiments on KT2440 Q88N89.
 - Cytoplasm and zinc binding are accepted as conserved aspects of the core enzyme, with the comparative evidence explicit. Broad sugar-binding rows are retained as substrate recognition, not a separate lectin function. The exact isomerase MF is the single synthesized core activity.
-- [file:PSEPK/gmhA/gmhA-uniprot.txt, "Binds 1 zinc ion per subunit."] is a curated HAMAP cofactor inference. It is not a metal-occupancy measurement on Q88N89. The record's phrase "racemic mixture" is not repeated: alpha/beta heptoses are anomers, not an enantiomeric pair.
+- [source: file:PSEPK/gmhA/gmhA-uniprot.txt "Binds 1 zinc ion per subunit."] is a curated HAMAP cofactor inference. It is not a metal-occupancy measurement on Q88N89. The record's phrase "racemic mixture" is not repeated: alpha/beta heptoses are anomers, not an enantiomeric pair.
 - The two broad metabolic terms are MODIFY to the already annotated GO:2001061. Independent functional text and primary homolog experiments replace DE/EC-label support; circular module and GOA-file references were removed.
 - Falcon research was attempted with perplexity-lite fallback: Falcon authentication failed (403); Perplexity returned 401 insufficient_quota. Logs: `/tmp/adp-gmhA-deep.log`. No generated research file was fabricated; this section records the manual primary-literature review.
 

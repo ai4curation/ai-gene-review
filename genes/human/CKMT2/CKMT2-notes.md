@@ -2,11 +2,11 @@
 
 ## Identity and family
 - HGNC:1996, gene CKMT2, "Creatine kinase S-type, mitochondrial"; AltNames "Sarcomeric mitochondrial creatine kinase" (S-MtCK), "Basic-type mitochondrial creatine kinase" (Mib-CK). EC 2.7.3.2. 419 aa precursor with a 39-residue mitochondrial transit peptide [UniProtKB:P17540].
-- One of two human mitochondrial CK genes: CKMT2 (sarcomeric, heart/skeletal muscle) vs CKMT1 (ubiquitous). Separate nuclear genes; the sarcomeric and ubiquitous cDNAs share ~73% nucleotide / ~80% amino-acid identity but <66% identity with cytosolic CKs [PMID:2324105 "The human sarcomeric and ubiquitous cDNAs share 73% nucleotide and 80% predicted amino acid sequence identities, but have less than 66% identity with the cytosolic creatine kinases."].
+- One of two human mitochondrial CK genes: CKMT2 (sarcomeric, heart/skeletal muscle) vs CKMT1 (ubiquitous). Separate nuclear genes; the sarcomeric and ubiquitous cDNAs share ~73% nucleotide / ~80% amino-acid identity but <66% identity with cytosolic CKs [source: PMID:2324105 "The human sarcomeric and ubiquitous cDNAs share 73% nucleotide and 80% predicted amino acid sequence identities, but have less than 66% identity with the cytosolic creatine kinases."].
 - Belongs to the ATP:guanido phosphotransferase family (phosphagen kinase) [UniProtKB:P17540].
 
 ## Catalytic function
-- Reversibly catalyzes phosphate transfer between ATP and creatine: creatine + ATP = N-phosphocreatine + ADP + H(+) (RHEA:17157, EC 2.7.3.2) [UniProtKB:P17540 "Reaction=creatine + ATP = N-phosphocreatine + ADP + H(+)"].
+- Reversibly catalyzes phosphate transfer between ATP and creatine: creatine + ATP = N-phosphocreatine + ADP + H(+) (RHEA:17157, EC 2.7.3.2) [source: file:human/CKMT2/CKMT2-uniprot.txt "Reaction=creatine + ATP = N-phosphocreatine + ADP + H(+)"].
 - "Creatine kinase isoenzymes play a central role in energy transduction in tissues with large, fluctuating energy demands, such as skeletal muscle, heart, brain and spermatozoa." [UniProtKB:P17540].
 - Direct GO support: creatine kinase activity GO:0004111 (IBA from GO_Central; IEA from RHEA/EC 2.7.3.2; TAS PMID:2324105). Process: phosphocreatine biosynthetic process GO:0046314 (IBA, IEA).
 

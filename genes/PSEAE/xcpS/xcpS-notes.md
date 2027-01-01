@@ -12,22 +12,12 @@ cached with `ai-gene-review fetch-pmid`; all abstract-only.
 
 - GspF-family inner-membrane platform protein of the Xcp T2SS. UniProt: "Belongs to the GSP F
   family"; NCBIfam TIGR02120 (GspF), InterPro IPR011850 (T2SS_GspF), PANTHER PTHR30012:SF0.
-- Similar to type IV pilus PilC [PMID:1588814 "XcpR and XcpS, show similarity to the PilB and
-  PilC proteins required for fimbriae assembly"].
+- Similar to type IV pilus PilC [source: PMID:1588814 "XcpR and XcpS, show similarity to the PilB and PilC proteins required for fimbriae assembly"].
 - Inner-membrane core component; stabilised by XcpR (GspE) and XcpY (GspL) via its cytoplasmic
-  loop; P. putida swap hybrids define species-specific functional domains [PMID:17464073 "One of
-  the core components of the Xcp system is the inner-membrane protein XcpS (GspF)"; "XcpS was
-  shown to be stabilized by co-expression of the XcpR (GspE) and XcpY (GspL) components of the
-  machinery, demonstrating an interaction between these three proteins"; "The cytoplasmic loop of
-  XcpS was found to be involved in the stabilization by XcpR and XcpY"]. UniProt curates the
+  loop; P. putida swap hybrids define species-specific functional domains [source: PMID:17464073 "One of the core components of the Xcp system is the inner-membrane protein XcpS (GspF)"] [source: PMID:17464073 "XcpS was shown to be stabilized by co-expression of the XcpR (GspE) and XcpY (GspL) components of the machinery, demonstrating an interaction between these three proteins"] [source: PMID:17464073 "The cytoplasmic loop of XcpS was found to be involved in the stabilization by XcpR and XcpY"]. UniProt curates the
   topology (cytoplasmic 1..168, periplasmic 190..219, cytoplasmic 240..376) from this paper.
-- XcpRSYZ subcomplex co-purified under native conditions [PMID:16168578 "This subcomplex was also
-  found to interact with XcpR and XcpS to form a XcpRSYZ complex which was isolated under native
-  conditions"].
-- Polar localisation; tagged XcpS is functional [PMID:18832308 "Fusion of the Lumio tag to the C
-  termini of the XcpR and XcpS proteins did not affect the functionality of these proteins";
-  "labelled XcpS was still found to locate at the poles, whereas XcpR was evenly distributed in the
-  cell"].
+- XcpRSYZ subcomplex co-purified under native conditions [source: PMID:16168578 "This subcomplex was also found to interact with XcpR and XcpS to form a XcpRSYZ complex which was isolated under native conditions"].
+- Polar localisation; tagged XcpS is functional [source: PMID:18832308 "Fusion of the Lumio tag to the C termini of the XcpR and XcpS proteins did not affect the functionality of these proteins"] [source: PMID:18832308 "labelled XcpS was still found to locate at the poles, whereas XcpR was evenly distributed in the cell"].
 - Ca2+ binding sites in the cytoplasmic domain are only By-similarity (P45780); not annotated.
 
 I did not find a PAO1 paper whose abstract reports an xcpS single-deletion secretion phenotype;

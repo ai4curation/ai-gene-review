@@ -10,20 +10,20 @@ curated UniProt entry.
 ## Literature
 
 - MexZ is the repressor of the mexXY multidrug efflux operon (aminoglycoside
-  resistance) [PMID:31527038 "The expression of mexXY operon is negatively regulated by MexZ repressor."].
+  resistance) [source: PMID:31527038 "The expression of mexXY operon is negatively regulated by MexZ repressor."].
 - Purified MexZ binds a specific site in the mexZ-mexX intergenic DNA, probably as
-  a dimer [PMID:15336398 "Highly purified MexZ showed direct binding with a specific site of the mexZ-mexX intergenic DNA when probed by a gel retardation assay."];
-  the site is a 20-bp palindrome [PMID:19589837 "MexZ binds to a 20 bp palindromic sequence"].
+  a dimer [source: PMID:15336398 "Highly purified MexZ showed direct binding with a specific site of the mexZ-mexX intergenic DNA when probed by a gel retardation assay."];
+  the site is a 20-bp palindrome [source: PMID:19589837 "MexZ binds to a 20 bp palindromic sequence"].
 - Antibiotic induction of mexXY works through the anti-repressor ArmZ (PA5471),
   which binds MexZ and reduces its DNA binding
-  [PMID:19589837 "interaction between PA5471 and MexZ reduced MexZ DNA-binding ability, leading to mexXY transcription"];
+  [source: PMID:19589837 "interaction between PA5471 and MexZ reduced MexZ DNA-binding ability, leading to mexXY transcription"];
   the ArmZ interface is the MexZ N-terminal DNA-binding domain
-  [PMID:31527038 "the N-terminal part of MexZ, encompassing the DNA-binding domain, is required for interaction with ArmZ"].
+  [source: PMID:31527038 "the N-terminal part of MexZ, encompassing the DNA-binding domain, is required for interaction with ArmZ"].
 - Loss of mexZ raises mexXY expression about 5-fold
-  [PMID:23441219 "In a mutant strain lacking the mexZ gene encoding a repressor of mexXY gene expression, expression of the efflux operon increases modestly (5-fold)"].
+  [source: PMID:23441219 "In a mutant strain lacking the mexZ gene encoding a repressor of mexXY gene expression, expression of the efflux operon increases modestly (5-fold)"].
 - mexZ mutations in CF isolates cause MexXY overproduction and moderate
   aminoglycoside resistance; complementation with mexZ lowers MICs
-  [PMID:15105120 "Complementation of these bacteria with a plasmid-borne mexZ gene dramatically reduced the MICs of AGs"].
+  [source: PMID:15105120 "Complementation of these bacteria with a plasmid-borne mexZ gene dramatically reduced the MICs of AGs"].
 
 ## Annotation notes
 

@@ -43,8 +43,7 @@ None of these is "folic acid vs other folates".
 2. Obsolete GO:0046657 folic acid catabolic process (consider GO:0009397). Its
    9,748 rows come almost entirely from one PANTHER PTHR30575 PAINT node via
    TreeGrafter; the seeds, *E. coli* AbgA/AbgB, hydrolyse
-   p-aminobenzoyl-glutamate, and "Folic acid and a variety of dipeptides served
-   as poor substrates" of the enzyme (PMID:20190044). A new term
+   p-aminobenzoyl-glutamate, and [source: PMID:20190044 "Folic acid and a variety of dipeptides served as poor substrates"] of the enzyme (PMID:20190044). A new term
    "p-aminobenzoyl-glutamate catabolic process" would give AbgAB a correct
    process.
 3. Rename GO:0005542 folic acid binding, GO:0008517/GO:0015884 folic acid

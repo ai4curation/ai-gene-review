@@ -9,8 +9,7 @@ The broad PANTHER family is LacI-related, whereas the assigned subfamily is
 PurR-related. The review therefore supports generic DNA-binding transcription
 repressor activity without asserting ribose as the effector or naming a
 specific target regulon
-[file:PSEPK/rbsR/rbsR-uniprot.txt, "DR   PANTHER; PTHR30146:SF148; HTH-TYPE
-TRANSCRIPTIONAL REPRESSOR PURR-RELATED; 1."].
+[source: file:PSEPK/rbsR/rbsR-uniprot.txt "PANTHER; PTHR30146:SF148; HTH-TYPE TRANSCRIPTIONAL REPRESSOR PURR-RELATED; 1."].
 
 OpenScientist recovered ortholog literature for RbsR-family repression but no
 direct PP_2457 study. It explicitly states: "No dedicated biochemical study of

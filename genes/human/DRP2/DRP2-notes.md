@@ -26,8 +26,7 @@ get propagated at all is the *Schwann cell* one.
 
 ### Human, direct
 
-- **[PMID:26227883** Brennan et al. 2015, Neuromusc Disord, "Absence of Dystrophin Related
-  Protein-2 disrupts Cajal bands in a patient with Charcot-Marie-Tooth disease"**]** — the single
+- **"Absence of Dystrophin Related Protein-2 disrupts Cajal bands in a patient with Charcot-Marie-Tooth disease" (PMID:26227883) (** Brennan et al. 2015, Neuromusc Disord) (**)** — the single
   most informative paper on the human protein; **full text cached**. Hemizygous nonsense
   c.805C>T (Q269*). Localisation in healthy human skin: *"Immunofluorescence studies revealed a
   lack of DRP2 staining in all myelinated nerves obtained from the skin biopsies of our patient
@@ -101,7 +100,7 @@ get propagated at all is the *Schwann cell* one.
 
 ### Not used for annotation
 
-- [PMID:40360616 Chen et al. 2025, Sci Rep, "DRP2 promotes EMT ... for LUAD treatment"] — full
+- [source: PMID:40360616 "DRP2 promotes EMT ... for LUAD treatment"] (Chen et al. 2025, Sci Rep) — full
   text cached; **internally contradictory and low quality**, see the Affinage section below. The
   title and every Results paragraph say DRP2 *promotes* EMT and that knockdown *inhibits*
   migration, invasion and the G1→S transition; the abstract says the opposite (*"DRP2 knockdown

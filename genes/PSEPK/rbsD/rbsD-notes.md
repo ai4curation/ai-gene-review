@@ -2,10 +2,8 @@
 
 Q88K33 is assigned the RHEA:25432 interconversion of beta-D-ribopyranose and
 beta-D-ribofuranose and the specific PANTHER D-ribose-pyranase subfamily
-[file:PSEPK/rbsD/rbsD-uniprot.txt, "DR   PANTHER; PTHR37831:SF1; D-RIBOSE
-PYRANASE; 1."]. The experimentally characterized *E. coli* ortholog catalyzes
-the same conversion [PMID:15060078, "We show that RbsD catalyzes the pyran to
-furan conversion of ribose"].
+[source: file:PSEPK/rbsD/rbsD-uniprot.txt "PANTHER; PTHR37831:SF1; D-RIBOSE PYRANASE; 1."]. The experimentally characterized *E. coli* ortholog catalyzes
+the same conversion [source: PMID:15060078 "We show that RbsD catalyzes the pyran to furan conversion of ribose"].
 
 The electronic `intramolecular lyase activity` row is removed: current
 GO:0062193 descends through `intramolecular transferase activity`, not

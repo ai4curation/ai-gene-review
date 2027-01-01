@@ -15,15 +15,10 @@ Sources read:
 - No PubMed searches were run; the cached set covered the GOA references and the GEF controversy.
 
 Key findings:
-- Core: lipid-anchored scaffold of Ragulator [PMID:29158492 "In the structure, p18 wraps around the three pairs of
-  roadblock heterodimers to tandemly assemble them onto lysosomes."], [PMID:29285400 "The N-terminal region of Lamtor1
-  contains myristoylation and palmitoylation sites, which anchors the Ragulator complex to the lysosomal membrane"].
-- Required for amino acid recruitment and activation of mTORC1 [PMID:20381137 "in cells lacking p14 or p18 or in
-  HEK-293T cells with p14, p18, or MP1 knockdowns, amino acids failed to induce lysosomal recruitment of mTOR"].
+- Core: lipid-anchored scaffold of Ragulator [source: PMID:29158492 "In the structure, p18 wraps around the three pairs of roadblock heterodimers to tandemly assemble them onto lysosomes."], [source: PMID:29285400 "The N-terminal region of Lamtor1 contains myristoylation and palmitoylation sites, which anchors the Ragulator complex to the lysosomal membrane"].
+- Required for amino acid recruitment and activation of mTORC1 [source: PMID:20381137 "in cells lacking p14 or p18 or in HEK-293T cells with p14, p18, or MP1 knockdowns, amino acids failed to induce lysosomal recruitment of mTOR"].
 - Ragulator GEF activity is contested: reported toward RagA/B [PMID:22980980] and as GTP release from RagC
-  [PMID:30181260 "Ragulator triggers GTP release from RagC, thus resolving the locked inactivated state of the Rag
-  GTPases."], but [PMID:29123114 "These results together indicate that the Ragulator complex alone does not function as
-  a GEF for the Rag GTPases."]. GEF contributes_to rows kept as non-core.
+  [source: PMID:30181260 "Ragulator triggers GTP release from RagC, thus resolving the locked inactivated state of the Rag GTPases."], but [source: PMID:29123114 "These results together indicate that the Ragulator complex alone does not function as a GEF for the Rag GTPases."]. GEF contributes_to rows kept as non-core.
 - Cholesterol homeostasis and late endosome dynamics [PMID:20544018] kept as non-core.
 
 Decisions worth a second look:

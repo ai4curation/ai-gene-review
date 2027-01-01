@@ -13,28 +13,18 @@ already used for motB (genes/PSEAE/motB).
   35..58, 170..190, 202..227), PF01618 MotA_ExbB + PF20560 MotA_N, TIGR03818
   MotA1, PTHR30433:SF4.
 - P. aeruginosa has two stators. MotAB is PA4954-PA4953, MotCD is
-  PA1460-PA1461 [PMID:15629949 "One pair of proteins was designated MotAB
-  (PA4954-4953) based on the current annotation of the P. aeruginosa PAO1
-  genome and on the sequence similarity of the P. aeruginosa PA4954-4953
-  proteins to the well-characterized E. coli stator proteins MotAB"].
+  PA1460-PA1461 [source: PMID:15629949 "One pair of proteins was designated MotAB (PA4954-4953) based on the current annotation of the P. aeruginosa PAO1 genome and on the sequence similarity of the P. aeruginosa PA4954-4953 proteins to the well-characterized E. coli stator proteins MotAB"].
   **Caution:** Doyle et al. 2004 (PMID:15375113) use the opposite names, calling
   PA4954-PA4953 *motCD* and PA1460-PA1461 *motAB*.
 - Either stator supports swimming; loss of both MotA homologues abolishes
-  motility [PMID:15375113 "Mutation of both genes encoding the MotA homologs or
-  MotB homologs was sufficient to abolish motility."].
-- The motAB single mutant swarms normally [PMID:15629949 "The Δ motAB mutant is
-  able to swarm as well as the WT in agar concentrations up to 0.7%."]; the
+  motility [source: PMID:15375113 "Mutation of both genes encoding the MotA homologs or MotB homologs was sufficient to abolish motility."].
+- The motAB single mutant swarms normally [source: PMID:15629949 "The Δ motAB mutant is able to swarm as well as the WT in agar concentrations up to 0.7%."]; the
   motCD mutant does not swarm on 0.5% agar or firmer; the double mutant neither
   swims nor swarms.
 - Kuchma et al. 2015 (abstract only) report that motAB mutation *stimulates*
   swarming and relieves c-di-GMP repression
-  [PMID:25349157 "Mutating the motAB genes restores swarming motility to a
-  strain with artificially elevated levels of c-di-GMP as well as stimulates
-  swarming in the wild-type strain, while overexpression of MotA from a plasmid
-  represses swarming motility."].
-- Chemotaxis is intact in stator mutants [PMID:15375113 "Therefore, the radial
-  expansion defect observed for motAB strains in semisolid motility agar cannot
-  be attributed to polar effects that disturb chemotaxis."], so the InterPro2GO
+  [source: PMID:25349157 "Mutating the motAB genes restores swarming motility to a strain with artificially elevated levels of c-di-GMP as well as stimulates swarming in the wild-type strain, while overexpression of MotA from a plasmid represses swarming motility."].
+- Chemotaxis is intact in stator mutants [source: PMID:15375113 "Therefore, the radial expansion defect observed for motAB strains in semisolid motility agar cannot be attributed to polar effects that disturb chemotaxis."], so the InterPro2GO
   chemotaxis row is an over-annotation.
 
 ## PseudoCAP IBA-seed assessment

@@ -3,7 +3,7 @@
 Journal of research for the AI GO-annotation review of *Saccharomyces cerevisiae* SNO2.
 SNO2 is an **understudied ("dark") gene**: nearly all direct functional data are for its
 paralog SNO1 and for the partner SNZ genes; SNO2-specific evidence is sparse. Provenance is
-recorded inline as `[PMID:xxxx "verbatim quote"]` where possible.
+recorded inline as `[source: PMID:xxxx "verbatim quote"]` where possible.
 
 ## Identity and domain architecture (from UniProt P53823)
 

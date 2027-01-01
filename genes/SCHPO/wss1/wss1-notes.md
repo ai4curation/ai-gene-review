@@ -12,9 +12,9 @@ The XML evidence keys, model scores, string-match hydration metadata and alignme
 
 UNC: The reviewed target record places Wss1 in the nucleus and identifies a soluble WLM metalloprotease domain; it does not establish membrane residence. The original XML hydrates the membrane claim from KW-0539, which is the UniProt keyword Nucleus, not a membrane-specific observation. Nuclear residence alone does not entail association with the nuclear envelope, and the family DNA-protein-crosslink repair mechanism does not require a membrane. Nevertheless, lack of a transmembrane helix would not exclude peripheral membrane association, so the broad claim cannot be conclusively refuted solely from these data. Direct membrane fractionation, colocalization or an established membrane-associated complex is missing.
 
-[file:SCHPO/wss1/wss1-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Nucleus {ECO:0000269|PubMed:16823372}."]
+[source: file:SCHPO/wss1/wss1-uniprot.txt "SUBCELLULAR LOCATION: Nucleus {ECO:0000269|PubMed:16823372}."]
 
-[file:SCHPO/wss1/wss1-keyword-KW-0539.json ""name": "Nucleus",     "id": "KW-0539""]
+[file:SCHPO/wss1/wss1-keyword-KW-0539.json, name Nucleus, id KW-0539]
 
 
 ## Research-provider audit
@@ -23,11 +23,11 @@ The Falcon report was read alongside its cited primary studies and the current s
 
 ## 2026-10-21 — Full re-review, independent of the ProtNLM2 predictions
 
-Identity: benchmark accession Q9P7B5 is the canonical, reviewed full-length product of wss1/SPAC521.02 (262 aa, sequence version 2). It is not an isoform, fragment or alternative gene model. It carries the complete WLM domain (8-195), the HExxH...H zinc site (H96/E97/H100/H106) and the C-terminal SIM (235-242) [file:SCHPO/wss1/wss1-uniprot.txt "FT   ACT_SITE        97"].
+Identity: benchmark accession Q9P7B5 is the canonical, reviewed full-length product of wss1/SPAC521.02 (262 aa, sequence version 2). It is not an isoform, fragment or alternative gene model. It carries the complete WLM domain (8-195), the HExxH...H zinc site (H96/E97/H100/H106) and the C-terminal SIM (235-242) [source: file:SCHPO/wss1/wss1-uniprot.txt "ACT_SITE 97"].
 
 Evolutionary grounding: Q9P7B5 and budding-yeast WSS1 (P38838) are both in PANTHER PTHR46622:SF1, and they have identical zinc-ligand spacing. S. pombe has exactly one other WLM protein, O94580 (wss2/wss1b, SPCC1442.07c), and it is in a different PANTHER family, PTHR47795 [file:SCHPO/wss1/wss1-bioinformatics/RESULTS-rereview.md]. This resolves the Falcon report's open question. The S. pombe "Wss1b" crystal-structure and biochemistry data concern the paralog Wss2, not Q9P7B5, and they were not used as subfamily evidence for wss1. Falcon's quoted Wss1b residue numbers (H111/E112/H115/H130) do not map onto the current sequence of either S. pombe protein, so I did not use them.
 
-Target-organism evidence found this round, absent from the previous review: wss1 loss sensitizes cells to formaldehyde and leads to replication defects [PMID:32034465 "loss of Wss1 or Wss2, proteases involved in the removal of DNA-protein crosslinks, sensitizes cells to formaldehyde and leads to replication defects"]. Wss1 and Wss2 also contribute to acetaldehyde tolerance [PMID:27687866 "We also show the involvement of Wss1-related metalloproteases, Wss1 and Wss2, in acetaldehyde tolerance."]. These corroborate the ISO DPC-repair transfer. They are phenotypes, so no new process terms were added from them.
+Target-organism evidence found this round, absent from the previous review: wss1 loss sensitizes cells to formaldehyde and leads to replication defects [source: PMID:32034465 "loss of Wss1 or Wss2, proteases involved in the removal of DNA-protein crosslinks, sensitizes cells to formaldehyde and leads to replication defects"]. Wss1 and Wss2 also contribute to acetaldehyde tolerance [source: PMID:27687866 "We also show the involvement of Wss1-related metalloproteases, Wss1 and Wss2, in acetaldehyde tolerance."]. These corroborate the ISO DPC-repair transfer. They are phenotypes, so no new process terms were added from them.
 
 Donor annotations on P38838 (QuickGO, 2026-10-21) include SUMO-related terms (GO:0016925, GO:0032183, GO:0061665), nuclear envelope, vacuole and GO:1990414. PomBase and PAINT did not transfer any of these to S. pombe, and I treat that omission as deliberate. No NEW terms are proposed.
 

@@ -30,13 +30,10 @@ papers is asserted.
 
 EutE is the acetylating acetaldehyde dehydrogenase of the 17-gene *eut* operon, which lets
 *Salmonella* use ethanolamine as a carbon, nitrogen and energy source when cobalamin is
-available [PMID:3045078, "Ethanolamine can serve as the sole source of carbon and nitrogen
-for Salmonella typhimurium if vitamin B12 is present to serve as a cofactor."]. The pathway
+available [source: PMID:3045078 "Ethanolamine can serve as the sole source of carbon and nitrogen for Salmonella typhimurium if vitamin B12 is present to serve as a cofactor."]. The pathway
 runs ethanolamine → acetaldehyde (EutBC, B12-dependent ethanolamine ammonia-lyase) →
 acetyl-CoA (EutE), and the acetyl-CoA enters the glyoxylate bypass and TCA cycle
-[PMID:16272400, "This report shows that Salmonella enterica catabolizes ethanolamine to
-acetyl-CoA (Ac-CoA), which enters the glyoxylate bypass and tricarboxylic acid cycle for
-the generation of energy and central metabolites."].
+[source: PMID:16272400 "This report shows that Salmonella enterica catabolizes ethanolamine to acetyl-CoA (Ac-CoA), which enters the glyoxylate bypass and tricarboxylic acid cycle for the generation of energy and central metabolites."].
 
 The key point for GO is that EutE is **CoA-acylating**: its product is acetyl-CoA, not
 acetate. Purified SeEutE has both acetaldehyde dehydrogenase (68.07 ± 1.63 µmol/min/mg) and

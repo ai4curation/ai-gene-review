@@ -9,8 +9,7 @@
 ## Key judgments
 - Core MF: protein serine/threonine kinase activity (GO:0004674), with Rac/Cdc42 effector binding
   (small GTPase binding, GO:0031267) and Dock SH3-domain binding (GO:0017124) as the recruitment
-  /activation interfaces [PMID:10399914 "Normal patterns of R cell connectivity require Pak's kinase
-  activity and binding sites for both Dock and Cdc42/Rac"].
+  /activation interfaces [source: PMID:10399914 "Normal patterns of R cell connectivity require Pak's kinase activity and binding sites for both Dock and Cdc42/Rac"].
 - IEA protein kinase activity (GO:0004672) MODIFIED to GO:0004674.
 - Bare protein binding rows with Rac1/Rac2 MODIFIED to small GTPase binding (GDP/GTP-bound Rac
   binding is reported by PMID:8628256 and the Rac-Pak activation link by PMID:10847683); the Robo1
@@ -21,7 +20,7 @@
 - NMJ is_active_in IMP row: accepted alongside the IDA row (claim is true), with a source_defects
   CHECK on the IMP code.
 - Regulation of MAPK cascade IBA: over-annotation; fly Pak does not signal through JNK in dorsal
-  closure [PMID:15581872 "did not affect the JNK cascade"].
+  closure [source: PMID:15581872 "did not affect the JNK cascade"].
 - Cellular response to starvation IBA: fungal/Dictyostelium-seeded node, no fly evidence.
 - Ecdysone/cell-death rows (PMID:24374353, PMID:18757938): kept non-core; Pak acts upstream as a
   secondary response gene. Autophagic cell death marked over-annotated (Pak does not execute the

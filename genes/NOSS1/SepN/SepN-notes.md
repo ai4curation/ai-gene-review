@@ -2,12 +2,12 @@
 
 - **UniProt:** A0ACD7RWW5 (`A0ACD7RWW5_NOSS1`), TrEMBL/unreviewed, 235 aa, 26.7 kDa.
 - **Gene / locus:** `sepN` = `all4109`. Named "SepN" for its **sep**tal localization.
-  [PMID:36470860 "sepN encodes an unknown protein of 235 aa."]
+  [source: PMID:36470860 "sepN encodes an unknown protein of 235 aa."]
 - **Organism:** *Nostoc* sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576), a filamentous,
   heterocyst-forming (diazotrophic) cyanobacterium. NCBITaxon:103690.
 - **Distribution:** a signature protein of filamentous cyanobacteria (Nostocales /
   Oscillatoriales / Stigonematales); **always co-occurs with FraD**.
-  [PMID:36470860 "SepN always co-occurs with FraD."]
+  [source: PMID:36470860 "SepN always co-occurs with FraD."]
 
 ## Function summary
 
@@ -22,7 +22,7 @@ molecular diffusion through the SJ.
 - AlphaFold 3 predicts SepN self-assembles most confidently as a **pentamer**, matching the
   5-fold symmetry of the SJ observed in situ; five SepN copies form the central plug and
   interact with five peripheral FraD anchors.
-  [PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
+  [source: PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
 
 ### Role in the septal junction
 - SepN forms the SJ **plug**; cryo-ET of the `sepN−` mutant shows loss of the plug density,
@@ -31,7 +31,7 @@ molecular diffusion through the SJ.
   cytoplasm.
 - SepN was discovered as the most abundant hit co-immunoprecipitating with FraD and is
   **indispensable for plug formation**.
-  [PMID:36470860 "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc."]
+  "SepN is a septal junction component required for gated cell-cell communication in the filamentous cyanobacterium Nostoc." (PMID:36470860)
 
 ### Loss-of-function phenotypes
 - `sepN−` (neomycin cassette in `sepN`): abnormal cap morphology, **absent plug**, impaired
@@ -54,11 +54,11 @@ family:
 
 - **Conserved homologs occur across filamentous cyanobacteria** — the families
   Oscillatoriophycideae, Nostocaceae, and Stigonematales.
-  [PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
+  [source: PMID:36470860 "Conserved homologs of SepN can be found in filamentous cyanobacteria of the families Oscillatoriaphycideae, Nostocaceae, and Stigonematales."]
 - Previously described as a **signature protein for the order Nostocales**.
 - **Co-occurs with FraD**: by STRING analysis, SepN is (with one exception) always found
   together with FraD, mirroring FraD's own restriction to filamentous cyanobacteria.
-  [PMID:36470860 "SepN always co-occurs with FraD."]
+  [source: PMID:36470860 "SepN always co-occurs with FraD."]
 
 - **PANTHER:** no classification. *Nostoc* sp. PCC 7120 (taxon 103690) is not among
   PANTHER's ~144 reference genomes, and InterPro reports no PANTHER (PTHR) signature for

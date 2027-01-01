@@ -7,8 +7,7 @@ returned PMID:22192836 and PMID:36753877; the PubMed search API was failing that
 
 1. Sanchez et al. 2012 [PMID:22192836], abstract only. PA4921 is the gene for the
    cholinesterase (ChoE) activity of PAO1, an SGNH-hydrolase with a signal peptide
-   [PMID:22192836 "this work demonstrates that the PA4921 gene of the Pseudomonas
-   aeruginosa PAO1 genome is a gene responsible for cholinesterase (ChoE) activity"].
+   [source: PMID:22192836 "this work demonstrates that the PA4921 gene of the Pseudomonas aeruginosa PAO1 genome is a gene responsible for cholinesterase (ChoE) activity"].
    Acetylthiocholine and propionylthiocholine are substrates; butyrylcholine inhibits;
    the purified recombinant enzyme behaves like mammalian AChE kinetically. The authors
    propose an acetylcholinesterase or propionylcholinesterase.

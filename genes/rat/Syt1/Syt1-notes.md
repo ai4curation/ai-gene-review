@@ -12,15 +12,11 @@
 ### Picture of the gene
 
 Syt1 is the vesicular Ca2+ sensor for fast synchronous release
-[PMID:12526776 "in synaptotagmin 1 knockout mice, the fast component of both Ca(2+)- and
-Sr(2+)-induced release is selectively impaired"]. Its C2 domains bind Ca2+ and anionic
-lipids [PMID:8253763 "this C2 domain by itself binds Ca2+ and phospholipids with high
-affinity"], PIP2 [PMID:22447935], and t-SNAREs in a Ca2+-promoted manner
-[PMID:20688915 "rat SYT1, fly SYT1, and fly SYT4 all exhibited weak t-SNARE binding
-activity in the absence of Ca2+ and much stronger binding in the presence of Ca2+"].
+[source: PMID:12526776 "in synaptotagmin 1 knockout mice, the fast component of both Ca(2+)- and Sr(2+)-induced release is selectively impaired"]. Its C2 domains bind Ca2+ and anionic
+lipids [source: PMID:8253763 "this C2 domain by itself binds Ca2+ and phospholipids with high affinity"], PIP2 [PMID:22447935], and t-SNAREs in a Ca2+-promoted manner
+[source: PMID:20688915 "rat SYT1, fly SYT1, and fly SYT4 all exhibited weak t-SNARE binding activity in the absence of Ca2+ and much stronger binding in the presence of Ca2+"].
 It also tethers vesicles before SNAREpin assembly [PMID:22810233] and clamps fusion
-without Ca2+ [PMID:20688915 "this isoform also serves to clamp or inhibit fusion in the
-absence of Ca2+"]; deletion unclamps spontaneous release [PMID:19412166].
+without Ca2+ [source: PMID:20688915 "this isoform also serves to clamp or inhibit fusion in the absence of Ca2+"]; deletion unclamps spontaneous release [PMID:19412166].
 
 ### Main curation decisions
 

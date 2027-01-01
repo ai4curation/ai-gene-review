@@ -16,8 +16,7 @@
 
 **Action.** GO:0047372 resolved to ACCEPT. RHEA:26132 is the reaction 2-arachidonoylglycerol
 + H2O -> glycerol + arachidonate, which the current UniProt record documents
-[UniProtKB:P07687 "Metabolizes the abundant endocannabinoid 2-arachidonoylglycerol (2-AG)
-to free arachidonic acid (AA) and glycerol (By similarity)"] with a matching CATALYTIC
+[source: file:rat/Ephx1/Ephx1-uniprot.txt "Metabolizes the abundant endocannabinoid 2-arachidonoylglycerol (2-AG) to free arachidonic acid (AA) and glycerol (By similarity)"] with a matching CATALYTIC
 ACTIVITY line. Accepted as a genuine secondary MF, not added to core_functions (core
 remains epoxide hydrolase activity). No existing action changed.
 

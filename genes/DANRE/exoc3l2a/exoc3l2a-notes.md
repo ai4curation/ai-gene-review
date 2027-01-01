@@ -30,26 +30,26 @@
 ## Zebrafish literature
 
 - Endothelial expression at 24 hpf (AngioTag TRAP-seq + WISH):
-  [PMID:40613926 "In situ hybridization for three of these genes– exoc3l2a, slc22a7b.1, and bpifc–, confirmed their endothelial-specific expression pattern"].
-  Figure legend gives the stage: [PMID:40613926 "Whole mount in situ hybridization of 24 hpf wild type zebrafish probed for exoc312a"] (sic).
+  [source: PMID:40613926 "In situ hybridization for three of these genes– exoc3l2a, slc22a7b.1, and bpifc–, confirmed their endothelial-specific expression pattern"].
+  Figure legend gives the stage: [source: PMID:40613926 "Whole mount in situ hybridization of 24 hpf wild type zebrafish probed for exoc312a"] (sic).
 - Part of the caudal hematopoietic tissue (CHT) vascular-niche endothelial signature:
-  [PMID:37119815 "There are numerous genes identified by this study that were not previously associated with the HSPC niche, including several with activities related to endocytosis and membrane trafficking: ap1b1, dab2, pxk, exoc3l2a and snx8."]
+  [source: PMID:37119815 "There are numerous genes identified by this study that were not previously associated with the HSPC niche, including several with activities related to endocytosis and membrane trafficking: ap1b1, dab2, pxk, exoc3l2a and snx8."]
 - No mutant, morphant or protein-level study. ZFIN has no curated wild-type expression rows.
 
 ## Mammalian EXOC3L2 (the single-copy ortholog)
 
 - Human endothelial cells: associates with exocyst, needed for VEGFR2 phosphorylation and
-  directional migration [PMID:21566143 "Myc-tagged EXOC3L2 co-precipitates with the exocyst protein EXOC4, and immunofluorescence detection of EXOC3L2 shows partial subcellular colocalization with EXOC4 and EXOC7."]
-  [PMID:21566143 "Finally, we show that exoc3l2 silencing inhibits VEGF receptor 2 phosphorylation and VEGFA-directed migration of cultured endothelial cells."]
-  Vascular expression in mouse brain: [PMID:21566143 "The brain sections were stained for EXOC3l2 together with PECAM and expression of EXOC3l2 was detected in endothelial cells, particularly in the larger vessels"]
+  directional migration [source: PMID:21566143 "Myc-tagged EXOC3L2 co-precipitates with the exocyst protein EXOC4, and immunofluorescence detection of EXOC3L2 shows partial subcellular colocalization with EXOC4 and EXOC7."]
+  [source: PMID:21566143 "Finally, we show that exoc3l2 silencing inhibits VEGF receptor 2 phosphorylation and VEGFA-directed migration of cultured endothelial cells."]
+  Vascular expression in mouse brain: [source: PMID:21566143 "The brain sections were stained for EXOC3l2 together with PECAM and expression of EXOC3l2 was detected in endothelial cells, particularly in the larger vessels"]
 - Mouse knockout: embryonic lethal with hemorrhage; endothelial/hematopoietic (Tie2-Cre)
-  deletion reproduces it [PMID:36362885 "Most of the Exoc3l2 KO embryos died in utero and showed hemorrhage, abnormal heart and brain development."]
-  [PMID:36362885 "Conditional KO animals lacking Exoc3l2 in hematopoietic and endothelial lineages showed similar phenotypes, such as hemorrhage and heart defects, indicating that Exoc3l2 in hematopoietic and endothelial lineages is responsible for normal cardiovascular development."]
-  Dispensable for postnatal retinal angiogenesis [PMID:36362885 "Inducible KO in endothelial cells during postnatal retinal development resulted in normal angiogenesis in the retina, indicating that Exoc3l2 is dispensable for postnatal angiogenesis in the retina."]
-  Mouse expression also in probable cranial neural crest [PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."]
-- Human disease: [PMID:30327448 "We propose that biallelic EXOC3L2 mutations lead to a novel syndrome that affects hindbrain development, kidney and possibly the bone marrow."]
+  deletion reproduces it [source: PMID:36362885 "Most of the Exoc3l2 KO embryos died in utero and showed hemorrhage, abnormal heart and brain development."]
+  [source: PMID:36362885 "Conditional KO animals lacking Exoc3l2 in hematopoietic and endothelial lineages showed similar phenotypes, such as hemorrhage and heart defects, indicating that Exoc3l2 in hematopoietic and endothelial lineages is responsible for normal cardiovascular development."]
+  Dispensable for postnatal retinal angiogenesis [source: PMID:36362885 "Inducible KO in endothelial cells during postnatal retinal development resulted in normal angiogenesis in the retina, indicating that Exoc3l2 is dispensable for postnatal angiogenesis in the retina."]
+  Mouse expression also in probable cranial neural crest [source: PMID:36362885 "GFP expression was also observed in non-endothelial cells, which are most likely cranial neural crest cells (Figure 1c)."]
+- Human disease: [source: PMID:30327448 "We propose that biallelic EXOC3L2 mutations lead to a novel syndrome that affects hindbrain development, kidney and possibly the bone marrow."]
 - Structure: EXOC3L2 is a paralog of M-Sec/TNFAIP2 and may bind RalA; whether it is an
-  exocyst subunit or acts independently is open [PMID:30086153 "Therefore, it will be relevant to determine whether EXOC3 paralogs, particularly M-Sec and EXOC3L2, are interchangeable subunits that are selectively assembled into different functional variants of the exocyst complex, or independent operators."]
+  exocyst subunit or acts independently is open [source: PMID:30086153 "Therefore, it will be relevant to determine whether EXOC3 paralogs, particularly M-Sec and EXOC3L2, are interchangeable subunits that are selectively assembled into different functional variants of the exocyst complex, or independent operators."]
   Note: PMID:30086153 uses "Exoc3l2a" for a *mouse splice variant*; unrelated to the zebrafish gene name.
 - Human EXOC3L2 in GOA (QuickGO, 2026-09-28) has only IEA exocyst/exocytosis rows and IPI
   protein-binding rows; it carries no IBA from PTN000480155, whereas human EXOC3, EXOC3L1,

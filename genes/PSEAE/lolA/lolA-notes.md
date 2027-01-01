@@ -8,14 +8,10 @@ PA2986 (LolCDE permease) reviews of the same paper.
 ## Literature
 
 - Tanaka, Narita & Tokuda 2007 (PMID:17350955, abstract): reconstituted P. aeruginosa LolCDE
-  released lipoproteins to the P. aeruginosa LolA homologue ["When incubated in the presence of
-  ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to
-  the formation of a LolA-lipoprotein complex."], and LolB then inserted them in the outer
+  released lipoproteins to the P. aeruginosa LolA homologue [source: PMID:17350955 "When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of a LolA-lipoprotein complex."], and LolB then inserted them in the outer
   membrane; E. coli LolCDE also transfers lipoproteins to P. aeruginosa LolA.
 - Fernández-Piñar et al. 2015 (PMID:26621210, full text): lolA essential; LolA-depleted cells
-  are SDS-sensitive and partly attenuated in Galleria and mouse infection ["In the whole, this
-  experiment demonstrates that LptH and, to a lesser extent, LolA are the only proteins here
-  investigated with a relevant role in cell envelope stability."]. Necessity evidence only.
+  are SDS-sensitive and partly attenuated in Galleria and mouse infection [source: PMID:26621210 "In the whole, this experiment demonstrates that LptH and, to a lesser extent, LolA are the only proteins here investigated with a relevant role in cell envelope stability."]. Necessity evidence only.
 - E. coli LolA P61316: IDA GO:0044874 (CACAO, PMID:7628437), IDA GO:0030288. The E. coli lolA
   review uses GO:0140598 lipoprotein carrier activity as the core MF.
 

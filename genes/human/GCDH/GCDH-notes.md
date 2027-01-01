@@ -11,7 +11,7 @@ was fabricated.
   a member of the acyl-CoA dehydrogenase family. It catalyses the **oxidative decarboxylation
   of glutaryl-CoA to crotonyl-CoA + CO2**, transferring electrons via FAD to the
   electron-transfer flavoprotein (ETF → ETFDH → respiratory chain).
-  [file:UniProt FUNCTION: "Catalyzes the oxidative decarboxylation of glutaryl-CoA to crotonyl-CoA and CO(2) in the degradative pathway of L-lysine, L-hydroxylysine, and L-tryptophan metabolism. It uses electron transfer flavoprotein as its electron acceptor."]
+  [source: file:human/GCDH/GCDH-uniprot.txt "Catalyzes the oxidative decarboxylation of glutaryl-CoA to crotonyl-CoA and CO(2) in the degradative pathway of L-lysine, L-hydroxylysine, and L-tryptophan metabolism. It uses electron transfer flavoprotein as its electron acceptor."] (FUNCTION)
 - Acts in the **degradative pathway of L-lysine, L-hydroxylysine and L-tryptophan** metabolism.
   UniProt PATHWAY: lysine degradation; tryptophan metabolism.
 - **Homotetramer**, mitochondrion matrix. Precursor with a 44-residue N-terminal mitochondrial

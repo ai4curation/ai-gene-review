@@ -7,40 +7,40 @@ its sister paralog MCM9 it forms a separate hexameric AAA+ helicase, MCM8-9, tha
 homologous recombination (HR).
 
 - Not part of MCM2-7
-  [PMID:12527764 "Overall, our data identify a new Mcm protein, which does not form part of the Mcm2-7 complex"].
+  [source: PMID:12527764 "Overall, our data identify a new Mcm protein, which does not form part of the Mcm2-7 complex"].
 - MCM8 and MCM9 form a complex, in chicken DT40 cells
-  [PMID:22771115 "Mcm8 and Mcm9, forms a complex required for HR repair induced by ICLs."],
+  [source: PMID:22771115 "Mcm8 and Mcm9, forms a complex required for HR repair induced by ICLs."],
   in human cells
-  [PMID:23401855 "We found that MCM8 and MCM9 physically associate with each other and that MCM8 is required for the stability of MCM9 protein in mammalian cells."],
+  [source: PMID:23401855 "We found that MCM8 and MCM9 physically associate with each other and that MCM8 is required for the stability of MCM9 protein in mammalian cells."],
   in mouse (PMID:22771120) and in Xenopus egg extract (PMID:23518502).
 - The purified human complex is a 3'-5' DNA helicase and a DNA-stimulated ATPase that binds
   single-stranded DNA
-  [PMID:37309874 "human MCM8/9 (HsMCM8/9) is an ATP dependent DNA helicase that unwinds fork DNA substrates with a 3'-5' polarity."]
-  [PMID:37309874 "High affinity ssDNA binding occurs in the presence of nucleoside triphosphates, while ATP hydrolysis weakens the interaction with DNA."].
+  [source: PMID:37309874 "human MCM8/9 (HsMCM8/9) is an ATP dependent DNA helicase that unwinds fork DNA substrates with a 3'-5' polarity."]
+  [source: PMID:37309874 "High affinity ssDNA binding occurs in the presence of nucleoside triphosphates, while ATP hydrolysis weakens the interaction with DNA."].
   It is a heterohexamer, a trimer of MCM8-MCM9 heterodimers
-  [PMID:37309874 "The cryo-EM structure of the HsMCM8/9 heterohexamer was solved at 4.3 Å revealing a trimer of heterodimer configuration"]
-  [PMID:38678026 "MCM8-9 unwinds DNA as a hexamer that assembles from dimers on DNA in the presence of ATP."].
+  [source: PMID:37309874 "The cryo-EM structure of the HsMCM8/9 heterohexamer was solved at 4.3 Å revealing a trimer of heterodimer configuration"]
+  [source: PMID:38678026 "MCM8-9 unwinds DNA as a hexamer that assembles from dimers on DNA in the presence of ATP."].
 - HROB (MCM8IP, C17orf53) binds the complex, brings it to damage sites and stimulates unwinding
-  [PMID:31467087 "C17orf53/HROB is an OB-fold-containing factor involved in HR that acts by recruiting the MCM8-MCM9 helicase to sites of DNA damage to promote DNA synthesis."]
-  [PMID:32528060 "Mechanistically, MCM8IP stimulates the helicase activity of MCM8-9."].
+  [source: PMID:31467087 "C17orf53/HROB is an OB-fold-containing factor involved in HR that acts by recruiting the MCM8-MCM9 helicase to sites of DNA damage to promote DNA synthesis."]
+  [source: PMID:32528060 "Mechanistically, MCM8IP stimulates the helicase activity of MCM8-9."].
 - MCM8 has no nuclear localisation signal of its own
-  [PMID:12527764 "hMcm8 localises to the nucleus, although it is devoid of a nuclear localisation signal, suggesting that it binds to a nuclear protein."];
+  [source: PMID:12527764 "hMcm8 localises to the nucleus, although it is devoid of a nuclear localisation signal, suggesting that it binds to a nuclear protein."];
   the signal is in the C-terminal extension of MCM9
-  [PMID:33539926 "is required for the nuclear import of both MCM8 and MCM9."].
+  [source: PMID:33539926 "is required for the nuclear import of both MCM8 and MCM9."].
 
 ## Which step of HR
 
 Three placements have been proposed, and they are not all compatible.
 
 1. Upstream of RAD51, promoting its recruitment
-   [PMID:23401855 "MCM8 and MCM9 proteins are rapidly recruited to DNA damage sites and promote RAD51 recruitment."].
+   [source: PMID:23401855 "MCM8 and MCM9 proteins are rapidly recruited to DNA damage sites and promote RAD51 recruitment."].
 2. At resection, with MRN
-   [PMID:26215093 "MCM8-9 interacts with MRN and is required for the nuclease activity and stable association of MRN with DSBs."].
+   [source: PMID:26215093 "MCM8-9 interacts with MRN and is required for the nuclease activity and stable association of MRN with DSBs."].
 3. Downstream of RAD51, in recombination-associated DNA synthesis
-   [PMID:22771115 "Mcm8-9 works downstream of the FA and BRCA2/Rad51 pathways, and is required for HR that promotes sister chromatid exchanges, probably as a hexameric ATPase/helicase."]
-   [PMID:28487407 "We show that MCM8-9 functions in a homologous recombination-based pathway downstream from RAD51, which is promoted by DSB induction."]
-   [PMID:31467087 "The HROB-MCM8-MCM9 pathway acts redundantly with the HELQ helicase, and cells lacking both HROB and HELQ have severely impaired HR, suggesting that they underpin two major routes for the completion of HR downstream from RAD51."]
-   [PMID:32528060 "MCM8IP-deficient cells exhibit HR defects, especially in long-tract gene conversion, occurring downstream of RAD51 loading, consistent with a role for MCM8IP in HR-dependent DNA synthesis."].
+   [source: PMID:22771115 "Mcm8-9 works downstream of the FA and BRCA2/Rad51 pathways, and is required for HR that promotes sister chromatid exchanges, probably as a hexameric ATPase/helicase."]
+   [source: PMID:28487407 "We show that MCM8-9 functions in a homologous recombination-based pathway downstream from RAD51, which is promoted by DSB induction."]
+   [source: PMID:31467087 "The HROB-MCM8-MCM9 pathway acts redundantly with the HELQ helicase, and cells lacking both HROB and HELQ have severely impaired HR, suggesting that they underpin two major routes for the completion of HR downstream from RAD51."]
+   [source: PMID:32528060 "MCM8IP-deficient cells exhibit HR defects, especially in long-tract gene conversion, occurring downstream of RAD51 loading, consistent with a role for MCM8IP in HR-dependent DNA synthesis."].
 
 The later, genetically cleaner work (auxin degrons, HROB/HELQ epistasis, long-tract gene
 conversion reporters) supports placement 3: MCM8-9 unwinds the donor duplex ahead of the D-loop
@@ -51,17 +51,17 @@ contested, non-core rows.
 ## Replication: claimed, then largely withdrawn
 
 - Early papers put MCM8 in pre-replication complex assembly or elongation
-  [PMID:15684404 "These results suggest that hMCM8 is a crucial component of the pre-RC and that the interaction between hMCM8 and hcdc6 is required for pre-RC assembly."]
+  [source: PMID:15684404 "These results suggest that hMCM8 is a crucial component of the pre-RC and that the interaction between hMCM8 and hcdc6 is required for pre-RC assembly."]
   (also PMID:18072282 for co-localisation with CDC6 at the c-MYC replicator, and
   PMID:15707891 for a Xenopus elongation-helicase claim).
 - Knockout animals and cells are viable and replicate DNA. For the partner MCM9
-  [PMID:21987787 "Ablation of Mcm9 was compatible with cell proliferation and mouse viability, showing that it is nonessential for MCM2-7 loading or DNA replication."];
+  [source: PMID:21987787 "Ablation of Mcm9 was compatible with cell proliferation and mouse viability, showing that it is nonessential for MCM2-7 loading or DNA replication."];
   for both in Xenopus extract
-  [PMID:23518502 "we do not find Mcm9 essential for loading of Mcm2-7 complex onto chromatin during origin licensing nor detect its interaction with Cdt1 origin licensing factor."];
+  [source: PMID:23518502 "we do not find Mcm9 essential for loading of Mcm2-7 complex onto chromatin during origin licensing nor detect its interaction with Cdt1 origin licensing factor."];
   DT40 knockouts of either gene are viable (PMID:22771115).
 - GOA records this as a NOT annotation to DNA replication (IGI with MCM9, PMID:23401855).
 - What remains is HR-dependent DNA synthesis at broken or stalled forks
-  [PMID:28487407 "Remarkably, these cells maintain some DNA synthesis in the absence of MCM2, and this requires the MCM8-9 complex, a paralog of the MCM2-7 replicative helicase."].
+  [source: PMID:28487407 "Remarkably, these cells maintain some DNA synthesis in the absence of MCM2, and this requires the MCM8-9 complex, a paralog of the MCM2-7 replicative helicase."].
 - Reactome still has MCM8 inside the pre-replicative complex: the nucleoplasm TAS rows
   R-HSA-68916, 68917, 68918, 68919, 68940, 68944, 176298 and 176318 are pre-RC events whose
   cached summaries do not name MCM8, and R-HSA-9749215 "MCM8 binds CDC6" rests on PMID:15684404.
@@ -73,7 +73,7 @@ contested, non-core rows.
 
 One primary study reports that MCM9 is needed for mismatch repair and binds the MutS and MutL
 complexes
-[PMID:26300262 "MCM9, a protein involved in replication and homologous recombination, forms a complex with MMR initiation proteins (MSH2, MSH3, MLH1, PMS1, and the clamp loader RFC) and is essential for MMR."].
+[source: PMID:26300262 "MCM9, a protein involved in replication and homologous recombination, forms a complex with MMR initiation proteins (MSH2, MSH3, MLH1, PMS1, and the clamp loader RFC) and is essential for MMR."].
 The abstract speaks of MCM9 and "the MCM9 complex"; it does not name MCM8. Only the abstract is
 cached and the publisher full text could not be fetched with the repository tooling, so the
 MCM8 rows from this paper (MutSalpha, MutSbeta and MutLbeta complex binding by IDA, and the NAS
@@ -81,7 +81,7 @@ row to GO:0070716) are left UNDECIDED.
 
 A second paper is consistent but indirect: ectopic HORMAD1 keeps MCM8-MCM9 out of the nucleus and
 the cells are mismatch-repair deficient
-[PMID:32647118 "HORMAD1 interacts with MCM8-MCM9 complex and prevents its efficient nuclear localization. As a consequence, HORMAD1-expressing cancer cells have reduced MLH1 chromatin binding and DNA mismatch repair defects."].
+[source: PMID:32647118 "HORMAD1 interacts with MCM8-MCM9 complex and prevents its efficient nuclear localization. As a consequence, HORMAD1-expressing cancer cells have reduced MLH1 chromatin binding and DNA mismatch repair defects."].
 It does not test loss of MCM8.
 
 GO:0070716 "mismatch repair involved in maintenance of fidelity involved in DNA-dependent DNA
@@ -92,9 +92,9 @@ for this gene.
 ## Mitochondria
 
 One study reports MCM8 in the mitochondrial matrix, near mtDNA
-[PMID:36355348 "We further show that MCM8, the human ortholog of REC, also localizes to mitochondria and limits the accumulation of mtDNA mutations."]
-[PMID:36355348 "MCM8 in the crude mitochondrial fraction was resistant to proteinase K digestion after the mitochondrial outer membrane was permeabilized"]
-[PMID:36355348 "MCM8 is predominantly in the mitochondrial fraction, although it was also found in cytoplasmic and nuclear fractions"].
+[source: PMID:36355348 "We further show that MCM8, the human ortholog of REC, also localizes to mitochondria and limits the accumulation of mtDNA mutations."]
+[source: PMID:36355348 "MCM8 in the crude mitochondrial fraction was resistant to proteinase K digestion after the mitochondrial outer membrane was permeabilized"]
+[source: PMID:36355348 "MCM8 is predominantly in the mitochondrial fraction, although it was also found in cytoplasmic and nuclear fractions"].
 Direct evidence on the human protein from one group; the UniProt record annotates no
 mitochondrial transit peptide. Kept as non-core. Whether MCM9 (which carries the nuclear localisation signal)
 goes with it is not addressed.
@@ -102,12 +102,12 @@ goes with it is not addressed.
 ## Gametogenesis and disease
 
 - Mouse knockouts of either gene are sterile or subfertile with HR defects
-  [PMID:22771120 "We generated knockout mice for MCM8 and MCM9 and show that deficiency for these genes impairs homologous recombination (HR)-mediated DNA repair during gametogenesis and somatic cells cycles."].
+  [source: PMID:22771120 "We generated knockout mice for MCM8 and MCM9 and show that deficiency for these genes impairs homologous recombination (HR)-mediated DNA repair during gametogenesis and somatic cells cycles."].
 - Human biallelic MCM8 variants cause primary ovarian insufficiency with chromosomal instability
   (PMID:25437880; title "Exome sequencing reveals MCM8 mutation underlies ovarian failure and
   chromosomal instability").
 - Helicase-dead knock-in mice separate the two germline requirements
-  [PMID:42085144 "this activity is dispensable for meiotic recombination but critically required for mitotic HR and primordial germ cell (PGC) development."].
+  [source: PMID:42085144 "this activity is dispensable for meiotic recombination but critically required for mitotic HR and primordial germ cell (PGC) development."].
   So the ovarian insufficiency is explained by loss of the germ-cell pool during primordial germ
   cell proliferation, not by a failure of meiotic recombination as such. This matters for how
   the disease mechanism is described: "meiotic recombination helicase" is not what the mouse

@@ -2,8 +2,8 @@
 
 Deep research: the wrapper reported a falcon timeout (600 s), and the perplexity fallback was unavailable. The review relies on the cached publications and UniProt P45897.
 
-- Co-Smad of the Sma/Mab pathway [PMID:28549065 "a co-Smad (SMA-4)"]. It shares the Sma and Mab phenotypes [PMID:9847239].
-- No constitutive dauer phenotype [PMID:9847239 "However, mutations in sma-6, sma-2, sma-3, or sma-4 do not produce constitutive dauers"]. The dauer IGI and ARBA rows are left UNDECIDED.
+- Co-Smad of the Sma/Mab pathway [source: PMID:28549065 "a co-Smad (SMA-4)"]. It shares the Sma and Mab phenotypes [PMID:9847239].
+- No constitutive dauer phenotype [source: PMID:9847239 "However, mutations in sma-6, sma-2, sma-3, or sma-4 do not produce constitutive dauers"]. The dauer IGI and ARBA rows are left UNDECIDED.
 - Parturition and lifespan rows from PMID:17535251 (abstract-only cache) cannot be verified and are UNDECIDED.
 - Positive regulation of protein catabolic process (from the SMA-3 accumulation feedback, PMID:12397107) is marked over-annotated.
 

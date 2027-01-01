@@ -12,8 +12,7 @@
 ### Key decisions
 
 - GMP kinase activity (TAS x2) and the derived IEA GMP/GDP metabolic process rows: REMOVE.
-  The MAGUK GUK is a protein-interaction domain [PMID:26740169 "Anc-GK1PID has no detectable
-  guanylate kinase activity, but it binds Pins"]; no Dlg kinase assay supports catalysis.
+  The MAGUK GUK is a protein-interaction domain [source: PMID:26740169 "Anc-GK1PID has no detectable guanylate kinase activity, but it binds Pins"]; no Dlg kinase assay supports catalysis.
 - Bare protein binding: Shaker rows -> MODIFY to transmembrane transporter binding (GO:0044325);
   GukH rows -> REMOVE (uninformative; no specific MF term for the GUK-GukH contact).
 - Follicle-cell patterning, EGFR, germ plasm and fate-specification rows from PMID:19948068 are
@@ -34,3 +33,11 @@
 
 - Whether Dlg has a direct molecular activity in basolateral polarity beyond stabilizing Scrib
   cortically (Khoury & Bilder 2020, PMID:32414916).
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- PMID:19948068 re-read. The paper tested whether lost polarity prevents EGFR activation and rejected that explanation
+  [source: PMID:19948068 "However, further studies in this paper disapproved this simple scenario."]. The requirement is
+  cell-autonomous, so the fate, axis and EGFR rows are now KEEP_AS_NON_CORE, not "downstream effects of polarity loss".
+- The cytoskeleton row is UNDECIDED. UniProt cites PMID:1651169 and PMID:10884224, and only their abstracts were readable.
+- Apical junction complex and apical junction assembly are TOO_GENERAL; the septate junction terms already entail them.

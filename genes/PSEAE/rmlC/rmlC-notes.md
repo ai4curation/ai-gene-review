@@ -6,11 +6,9 @@ No deep-research provider was available. PMC full text of PMID:17046787 was not 
 tool; the review uses the cached abstracts of PMID:17046787 and PMID:11065359 and the reviewed UniProt
 entry (curated FUNCTION and binding sites cite PMID:17046787 as experimental).
 
-- Reaction [PMID:17046787 "RmlC catalyzes the epimerization of the C3' and C5' positions of
-  dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose"]; third enzyme of the rhamnose
-  pathway [PMID:17046787 "RmlC is the third enzyme of the rhamnose pathway"].
-- LPS core [PMID:11065359 "rmlC mutants of both serotype O5 and serotype O6 synthesized a truncated core
-  region which was unable to act as an attachment point for either A-band or B-band O antigen"].
+- Reaction [source: PMID:17046787 "RmlC catalyzes the epimerization of the C3' and C5' positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose"]; third enzyme of the rhamnose
+  pathway [source: PMID:17046787 "RmlC is the third enzyme of the rhamnose pathway"].
+- LPS core [source: PMID:11065359 "rmlC mutants of both serotype O5 and serotype O6 synthesized a truncated core region which was unable to act as an attachment point for either A-band or B-band O antigen"].
 
 ## PseudoCAP IBA-seed assessment
 

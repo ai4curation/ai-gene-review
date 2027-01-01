@@ -12,8 +12,8 @@ Deep research providers unavailable (no API keys). Notes from UniProt Q13586 and
 ## Function
 - UniProt FUNCTION (ECO:0000269): "Acts as a Ca(2+) sensor that gates two major inward rectifying Ca(2+) channels at the plasma membrane: Ca(2+) release-activated Ca(2+) (CRAC) channels and arachidonate-regulated Ca(2+)-selective (ARC) channels... Plays a role in mediating store-operated Ca(2+) entry (SOCE)."
 - [PMID:16005298] STIM is the ER Ca2+ sensor essential for store-depletion-triggered Ca2+ influx; "translocation of STIM1 into puncta that accumulated near the plasma membrane".
-- [PMID:19249086 "STIM1 clusters and activates CRAC channels via direct binding of a cytosolic domain to Orai1"].
-- [PMID:17517596 "Stromal interaction molecule 1 (STIM1) has recently been identified ... as an endoplasmic reticulum (ER) Ca 2+ sensor that responds to ER Ca 2+ store depletion and activates Ca 2+ channels in the plasma membrane (PM)"].
+- "STIM1 clusters and activates CRAC channels via direct binding of a cytosolic domain to Orai1" (PMID:19249086).
+- [source: PMID:17517596 "Stromal interaction molecule 1 (STIM1) has recently been identified ... as an endoplasmic reticulum (ER) Ca 2+ sensor that responds to ER Ca 2+ store depletion and activates Ca 2+ channels in the plasma membrane (PM)"].
 - [PMID:26322679] ER-PM junction proteomics: "The ER-resident Ca2+ sensor protein, STIM1".
 
 ## Localization conclusion

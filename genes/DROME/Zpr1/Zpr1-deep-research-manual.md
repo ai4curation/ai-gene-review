@@ -14,30 +14,30 @@ PMID:23029159; "Zpr1 AND (eEF1A OR chaperone)" returns the ortholog literature b
   (ZINC FINGER PROTEIN ZPR1). Protein existence is at transcript level only (PE 2); no
   biochemical work has been done on the fly protein.
 - ZPR1 genes are found across eukaryotes and archaea and are essential
-  [PMID:36630955 "ZPR1 genes are found in organisms spanning the eukaryotic and archaeal domains of life where they perform an essential but poorly-defined role."].
+  [source: PMID:36630955 "ZPR1 genes are found in organisms spanning the eukaryotic and archaeal domains of life where they perform an essential but poorly-defined role."].
 
 ## Drosophila experimental evidence (single paper)
 
 Ruiz, Nikolova & Metzstein 2012 (PMID:23029159, full text cached):
 
 - Allele 31ZZ, from a MARCM X-chromosome mosaic screen, is a nonsense mutation in exon 1
-  [PMID:23029159 "This mutation results in a premature termination codon at amino acid position 58."].
+  [source: PMID:23029159 "This mutation results in a premature termination codon at amino acid position 58."].
   It is lethal and rescued by a genomic transgene and by terminal-cell UAS-cDNA expression.
 - Phenotype in larval tracheal terminal cells: no gas-filled lumen (fully penetrant) and
   loss of tertiary and quaternary branches (variable)
-  [PMID:23029159 "we find that 31ZZ mutants are able to generate a central branch and secondary branches, but fail to undergo tertiary and quaternary branching"].
+  [source: PMID:23029159 "we find that 31ZZ mutants are able to generate a central branch and secondary branches, but fail to undergo tertiary and quaternary branching"].
 - Lumen is initiated but does not mature; the lumen lacks cuticle and is occluded
-  [PMID:23029159 "the conclusion from both our staining and EM analysis is that Zpr1-mutant terminal cells initiate lumen formation, but that progression to a mature, gas-filled lumen is blocked."].
+  [source: PMID:23029159 "the conclusion from both our staining and EM analysis is that Zpr1-mutant terminal cells initiate lumen formation, but that progression to a mature, gas-filled lumen is blocked."].
 - EGFR loss in terminal cells gives the same lumen defect at ~15% penetrance; EGFR
   overexpression gives extra lumens, and Zpr1 loss is epistatic to it
-  [PMID:23029159 "We found that Zpr1 mutant cells that overexpress either the wild-type or the activated form of the EGFR lack gas-filled lumens, and appear essentially identical to Zpr1 mutant cells"].
+  [source: PMID:23029159 "We found that Zpr1 mutant cells that overexpress either the wild-type or the activated form of the EGFR lack gas-filled lumens, and appear essentially identical to Zpr1 mutant cells"].
 - Zpr1 loss is likewise epistatic to activated FGFR (lambda-btl) overexpression
-  [PMID:23029159 "indicating that Zpr1 is epistatic to FGFR overexpression in terminal cell lumen formation."].
+  [source: PMID:23029159 "indicating that Zpr1 is epistatic to FGFR overexpression in terminal cell lumen formation."].
   The authors did not test a Zpr1-Btl physical interaction
-  [PMID:23029159 "interaction with the FGFR has not been directly tested."].
+  [source: PMID:23029159 "interaction with the FGFR has not been directly tested."].
 - Smn RNAi in trachea phenocopies the lumen defect (but not the branching defect).
 - The authors themselves raise eEF1A as one possible mechanism
-  [PMID:23029159 "Alternatively, Zpr1 is also known to interact with the eukaryotic translation elongation factor 1α (EF1α)"].
+  [source: PMID:23029159 "Alternatively, Zpr1 is also known to interact with the eukaryotic translation elongation factor 1α (EF1α)"].
 
 Interpretation: the fly data are tissue-level loss-of-function and epistasis. They show that
 Zpr1 is required in terminal cells for lumen maturation and for fine branching. They do not
@@ -50,19 +50,19 @@ well as a dedicated signal-transduction role.
 ## Ortholog evidence for the molecular function
 
 - Yeast Zpr1 is a dedicated ATP-independent chaperone for eEF1A
-  [PMID:36630955 "Our work uncovers the long-sought-after function of Zpr1 as a bespoke chaperone tailored to the biogenesis of one of the most abundant proteins in the cell."];
+  [source: PMID:36630955 "Our work uncovers the long-sought-after function of Zpr1 as a bespoke chaperone tailored to the biogenesis of one of the most abundant proteins in the cell."];
   without it newly made eEF1A misfolds
-  [PMID:36630955 "Zpr1 depletion causes acute proteotoxicity driven by biosynthesis of misfolded eukaryotic translation elongation factor 1A (eEF1A)."].
+  [source: PMID:36630955 "Zpr1 depletion causes acute proteotoxicity driven by biosynthesis of misfolded eukaryotic translation elongation factor 1A (eEF1A)."].
 - The folding cycle uses client GTP hydrolysis and a co-chaperone, Aim29
-  [PMID:37597513 "folding of eEF1A by Zpr1 requires GTP hydrolysis"].
+  [source: PMID:37597513 "folding of eEF1A by Zpr1 requires GTP hydrolysis"].
 - Mammalian and yeast ZPR1 bind eEF1A
-  [PMID:9852145 "We report that ZPR1 binds to eukaryotic translation elongation factor-1α (eEF-1α)."].
+  [source: PMID:9852145 "We report that ZPR1 binds to eukaryotic translation elongation factor-1α (eEF-1α)."].
 - Mammalian ZPR1 binds the EGFR kinase domain via its zinc fingers and is released on
-  receptor activation [PMID:8650580 "ZPR1 is a zinc finger protein that binds to the cytoplasmic tyrosine kinase domain of the epidermal growth factor receptor (EGFR)."].
+  receptor activation [source: PMID:8650580 "ZPR1 is a zinc finger protein that binds to the cytoplasmic tyrosine kinase domain of the epidermal growth factor receptor (EGFR)."].
 - Mammalian ZPR1 is cytoplasmic in quiescent cells and moves to the nucleus/nucleolus
-  with mitogens [PMID:9763455 "Here we demonstrate that ZPR1 accumulates in the nucleolus of proliferating cells."];
+  with mitogens [source: PMID:9763455 "Here we demonstrate that ZPR1 accumulates in the nucleolus of proliferating cells."];
   it binds SMN and co-localises in gems and Cajal bodies
-  [PMID:11283611 "Here we report that the SMN protein interacts with the zinc-finger protein ZPR1 and that these proteins colocalize in small subnuclear structures, including gems and Cajal bodies."].
+  [source: PMID:11283611 "Here we report that the SMN protein interacts with the zinc-finger protein ZPR1 and that these proteins colocalize in small subnuclear structures, including gems and Cajal bodies."].
 
 ## Annotation-relevant observations
 

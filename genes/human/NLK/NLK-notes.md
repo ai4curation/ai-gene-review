@@ -20,8 +20,7 @@ Sources read:
 Key findings and decisions:
 - Core 1: nuclear Ser/Thr kinase repressing canonical Wnt targets via TCF7L2/LEF1 phosphorylation (UniProt,
   PMID:21454679, PMID:16714285).
-- Core 2: stress-induced mTORC1 inhibition via Raptor S863 [PMID:26588989 "NLK phosphorylates Raptor on S863 to
-  disrupt its interaction with the Rag GTPase"]; TORC1 and osmotic stress rows ACCEPT.
+- Core 2: stress-induced mTORC1 inhibition via Raptor S863 [source: PMID:26588989 "NLK phosphorylates Raptor on S863 to disrupt its interaction with the Rag GTPase"]; TORC1 and osmotic stress rows ACCEPT.
 - MAP kinase activity and MAPK cascade rows KEEP_AS_NON_CORE (atypical MAPK: TQE loop, autophosphorylation, no MAP2K).
 - 19 protein binding rows REMOVE (ATXN1, DAPK3, ZHX3, SMAD4, RCHY1, TFDP1, KRTAP5-9, GRN, QRICH1, KRTAP5-6,
   KRTAP4-2, NDOR1, HTT).

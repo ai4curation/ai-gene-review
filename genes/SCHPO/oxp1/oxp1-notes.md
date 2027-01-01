@@ -6,7 +6,7 @@ Naming trap: UniProt names Q10094 "Uncharacterized protein AC11D3.15" with no ge
 
 ## Evidence
 - 1317 aa; InterPro Hydantoinase_A (IPR002821), Hydantoinase_B (IPR003692), Hydant_A_N; PANTHER PTHR11365:SF2 "5-OXOPROLINASE" [UniProt:Q10094]. Both oxp1 (1317 aa) and oxp2 (1260 aa) are full-length enzymes with A and B regions; they are tandem paralogs (adjacent ORFs SPAC11D3.14c / SPAC11D3.15), NOT a split enzyme.
-- Activity by orthology to S. cerevisiae Oxp1: [PMID:20402795 "OXP1/YKL215c, an uncharacterized ORF of Saccharomyces cerevisiae, encodes a functional ATP-dependent 5-oxoprolinase of 1286 amino acids."]
+- Activity by orthology to S. cerevisiae Oxp1: [source: PMID:20402795 "OXP1/YKL215c, an uncharacterized ORF of Saccharomyces cerevisiae, encodes a functional ATP-dependent 5-oxoprolinase of 1286 amino acids."]
 - Cytosol, ORFeome HDA [PMID:16823372].
 - No S. pombe experimental study found (web search, PomBase gene page summaries only).
 

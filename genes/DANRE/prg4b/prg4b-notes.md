@@ -26,8 +26,7 @@ architecture of mammalian PRG4/lubricin (SMB x2, mucin-like domain, hemopexin), 
 form. PANTHER: PTHR22917:SF1 "PROTEOGLYCAN 4". PE 4 (predicted).
 
 Paralogy: the teleost genome duplication produced prg4a (Dre2) and prg4b (Dre20); spotted gar
-has one prg4 [PMID:27434666 "the teleost genome duplication (TGD) generated Prg4a and Prg4b
-found in extant teleosts"].
+has one prg4 [source: PMID:27434666 "the teleost genome duplication (TGD) generated Prg4a and Prg4b found in extant teleosts"].
 
 ### Literature
 
@@ -35,40 +34,17 @@ Search: Europe PMC `prg4b AND zebrafish` (20 hits) and `(lubricin OR prg4) AND z
 (154 hits, mostly reviews or other species), 2026-12-13. Primary papers with prg4b data:
 
 - Askary et al. 2016, eLife [PMID:27434666], full text read.
-  - Expression: jaw joint-lining cells from 15 dpf through adulthood ["we find that the
-    joint-lining cells of the zebrafish jaw express prg4b starting from 15 dpf and continuing
-    throughout adulthood"]; not at 7 dpf ["Expression of prg4b was not detected in the jaw
-    joint at earlier stages (7 dpf, data not shown)"]; also fin ray-scapula joint, liver,
-    possibly ligaments ["Zebrafish also expressed prg4b outside of joints, including conserved
-    expression with mammalian Prg4 in liver"]. prg4a is broadly cartilaginous, not
-    joint-enriched ["In contrast, the related prg4a gene is not enriched at the jaw joint in
-    either zebrafish or stickleback, instead showing expression throughout cartilage"].
-  - Function (TALEN deletion alleles): no early joint defect ["zebrafish doubly mutant for
-    prg4a and prg4b had no defects in the jaw joint at either 6 dpf or 1 mpf and no gross
-    defects of the adult skeleton"]; progressive degeneration ["By 12 mpf, prg4a-/-; prg4b-/-
-    zebrafish had multiple jaw joint abnormalities, including an acellular matrix at the joint
-    surface, synovial hyperplasia, increased numbers of deep chondrocytes, and in some cases
-    complete erosion of the joint surface accompanied by underlying bone defects"]; prg4b alone
-    is sufficient for the phenotype ["prg4b but not prg4a single mutants displayed
-    ray-scapula fin joint defects and a similar severity of jaw joint defects as double mutants
-    at 12 mpf"]; OARSI grade 5 example is a prg4b single mutant ["Grade 5 – cartilage is
-    completely lost, exposing the bone surface (12 mpf, prg4b-/-)."]. Conclusion ["Our data
-    therefore support a specific requirement for zebrafish Prg4 homologs in the adult
-    maintenance of joints with synovial-like morphology."]. The lubrication mechanism is an
-    inference from mammals, not measured in fish ["We therefore asked whether expression of
-    Prg4 orthologs by cells lining synovial-like joints in ray-finned fishes reflects a
-    conserved requirement of lubricin protein in lubricating and hence maintaining these
-    joints."]; the mammalian protein "encodes a lubricin proteoglycan that forms a
+  - Expression: jaw joint-lining cells from 15 dpf through adulthood [source: PMID:27434666 "we find that the joint-lining cells of the zebrafish jaw express prg4b starting from 15 dpf and continuing throughout adulthood"]; not at 7 dpf [source: PMID:27434666 "Expression of prg4b was not detected in the jaw joint at earlier stages (7 dpf, data not shown)"]; also fin ray-scapula joint, liver,
+    possibly ligaments [source: PMID:27434666 "Zebrafish also expressed prg4b outside of joints, including conserved expression with mammalian Prg4 in liver"]. prg4a is broadly cartilaginous, not
+    joint-enriched [source: PMID:27434666 "In contrast, the related prg4a gene is not enriched at the jaw joint in either zebrafish or stickleback, instead showing expression throughout cartilage"].
+  - Function (TALEN deletion alleles): no early joint defect [source: PMID:27434666 "zebrafish doubly mutant for prg4a and prg4b had no defects in the jaw joint at either 6 dpf or 1 mpf and no gross defects of the adult skeleton"]; progressive degeneration [source: PMID:27434666 "By 12 mpf, prg4a-/-; prg4b-/- zebrafish had multiple jaw joint abnormalities, including an acellular matrix at the joint surface, synovial hyperplasia, increased numbers of deep chondrocytes, and in some cases complete erosion of the joint surface accompanied by underlying bone defects"]; prg4b alone
+    is sufficient for the phenotype [source: PMID:27434666 "prg4b but not prg4a single mutants displayed ray-scapula fin joint defects and a similar severity of jaw joint defects as double mutants at 12 mpf"]; OARSI grade 5 example is a prg4b single mutant [source: PMID:27434666 "Grade 5 – cartilage is completely lost, exposing the bone surface (12 mpf, prg4b-/-)."]. Conclusion [source: PMID:27434666 "Our data therefore support a specific requirement for zebrafish Prg4 homologs in the adult maintenance of joints with synovial-like morphology."]. The lubrication mechanism is an
+    inference from mammals, not measured in fish [source: PMID:27434666 "We therefore asked whether expression of Prg4 orthologs by cells lining synovial-like joints in ray-finned fishes reflects a conserved requirement of lubricin protein in lubricating and hence maintaining these joints."]; the mammalian protein "encodes a lubricin proteoglycan that forms a
     cross-linked network with hyaluronan and Aggrecan".
 - Smeeton et al. 2022, Front Cell Dev Biol [PMID:35127702], full text: prg4b marks the
-  superficial chondrocyte cluster in adult jaw joint scRNA-seq ["The third major chondrocyte
-  cluster expresses superficial-zone articular markers, including lubricin (prg4b), clusterin
-  (clu), and versican (vcana)."].
+  superficial chondrocyte cluster in adult jaw joint scRNA-seq [source: PMID:35127702 "The third major chondrocyte cluster expresses superficial-zone articular markers, including lubricin (prg4b), clusterin (clu), and versican (vcana)."].
 - Blumenkrantz et al. 2025, Nat Commun [PMID:41022785], full text: prg4b used as the marker
-  of regenerated lubricated joints ["we performed smFISH for prg4b, which encodes for a
-  lubricating glycoprotein secreted by articular chondrocytes and synoviocytes"; "regenerated
-  articular cartilage expresses prg4b, the hallmark of superficial hyaline articular
-  cartilage"].
+  of regenerated lubricated joints [source: PMID:41022785 "we performed smFISH for prg4b, which encodes for a lubricating glycoprotein secreted by articular chondrocytes and synoviocytes"] [source: PMID:41022785 "regenerated articular cartilage expresses prg4b, the hallmark of superficial hyaline articular cartilage"].
 - Other hits (PMID:37726321 ligament injury, PMID:41582829 tenocytes) use prg4b only as a
   cluster marker; not cited.
 

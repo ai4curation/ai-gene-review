@@ -12,7 +12,7 @@ for Friederich et al. 2018 (PMID:30283131) was obtained from the GATC review and
 - QRSL1 = human GatA, the amidase-signature subunit of mitochondrial GatCAB (QRSL1-GATB-GATC).
   UniProt active sites: Lys76 and Ser171 (charge relay), Ser195 (acyl-ester intermediate).
 - GatCAB converts Glu-tRNA(Gln) (made by EARS2) to Gln-tRNA(Gln) with glutamine and ATP; GatA hydrolyses
-  glutamine and channels NH3 to GatB [UniProt FUNCTION; PMID:30283131 "In the bacterial GatCAB complex, GatA and GatB possess the catalytic amidase and kinase functions, respectively, while GatC serves as a stabilizing linker between them"].
+  glutamine and channels NH3 to GatB [source: PMID:30283131 "In the bacterial GatCAB complex, GatA and GatB possess the catalytic amidase and kinase functions, respectively, while GatC serves as a stabilizing linker between them"] (UniProt FUNCTION).
 - Human GatCAB identified, siRNA of any subunit accumulates Glu-tRNA(Gln), reconstituted in vitro [PMID:19805282, abstract only].
 - Kohda 2016: QRSL1 patient variants "were associated with severe transamidation activity defects" [PMID:26741492].
 - Friederich 2018: QRSL1 patients (family 2, 3) with lethal cardiomyopathy; mt-tRNA(Gln) charging and

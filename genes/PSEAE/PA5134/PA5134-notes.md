@@ -9,16 +9,16 @@ literature could not be retrieved.
 
 - PA5134 is CtpA, one of two carboxyl-terminal processing proteases (CTPs, peptidase S41A)
   in PAO1, the other being Prc (PA3257)
-  [PMID:24082078 "The P. aeruginosa genome encodes two CTPs annotated as PA3257/Prc and PA5134/CtpA in strain PAO1."].
+  [source: PMID:24082078 "The P. aeruginosa genome encodes two CTPs annotated as PA3257/Prc and PA5134/CtpA in strain PAO1."].
 - CTPs are serine proteases
-  [PMID:21204920 "Carboxy (C)-terminal processing proteases (CTP) are a relatively new group of serine proteases."].
+  [source: PMID:21204920 "Carboxy (C)-terminal processing proteases (CTP) are a relatively new group of serine proteases."].
 - Periplasmic location by fractionation
-  [PMID:21204920 "We show for the first time the subcellular localization of a CTP-3 family protein from Pseudomonas aeruginosa, named CtpA, in the periplasm"];
-  [PMID:24082078 "We have now found that endogenous CtpA is a soluble periplasmic protein"].
+  [source: PMID:21204920 "We show for the first time the subcellular localization of a CTP-3 family protein from Pseudomonas aeruginosa, named CtpA, in the periplasm"];
+  [source: PMID:24082078 "We have now found that endogenous CtpA is a soluble periplasmic protein"].
 - Mutant phenotypes: altered envelope, defective T3SS, attenuated virulence; overexpression
   induces an ECF sigma factor regulon
-  [PMID:24082078 "a ctpA null mutant has specific phenotypes consistent with an altered cell envelope"];
-  [PMID:24082078 "CtpA is essential for the normal function of the type 3 secretion system (T3SS)"].
+  [source: PMID:24082078 "a ctpA null mutant has specific phenotypes consistent with an altered cell envelope"];
+  [source: PMID:24082078 "CtpA is essential for the normal function of the type 3 secretion system (T3SS)"].
 - Signal peptide 1-23 (SignalP); PDZ domain 93-161; Peptidase_S41 (PF03572); PANTHER PTHR32060:SF30 (CtpA).
 
 ## PMID:24928312 is a Staphylococcus aureus paper
@@ -26,7 +26,7 @@ literature could not be retrieved.
 PseudoCAP cites PMID:24928312 for three PA5134 rows (IDA signal transduction, IDA cell wall
 biogenesis, ISS serine-type endopeptidase with E. coli Prc P23865). The abstract is about
 the S. aureus CtpA only
-[PMID:24928312 "Our results represent the first characterization of a C-terminal processing protease in a pathogenic Gram-positive bacterium"].
+[source: PMID:24928312 "Our results represent the first characterization of a C-terminal processing protease in a pathogenic Gram-positive bacterium"].
 It cannot provide IDA evidence for a P. aeruginosa protein, and it reports neither signal
 transduction nor cell wall biogenesis (it reports cell-wall localisation, stress sensitivity
 and virulence). The two IDA rows are removed with CONFIRMED PSEUDOCAP WRONG_REFERENCE
@@ -87,9 +87,9 @@ The review of the pull request for the REMOVE re-review pointed out that the wro
 - What the sections above call a CONFIRMED wrong reference is therefore a probable one. The two defects are now `PROBABLE` with `requested_change: CHECK`, and the reference review of the paper is `UNVERIFIED` instead of `MISCITED`.
 - Both IDA rows are now UNDECIDED. This replaces the two decisions of 2026-12-25 above (MARK_AS_OVER_ANNOTATED for signal transduction, REMOVE kept for cell wall biogenesis), each of which still rested on the abstract. Each row carries a `full_text_request` (FIND_SUPPORT, OPEN).
 - The IBA row on signal transduction is UNDECIDED as well (it was MARK_AS_OVER_ANNOTATED). PA5134 is itself a seed of that row, and the verdict rested on the seed being a confirmed wrong reference; rows that share a term are judged alike. The row now quotes the gene's phylo extract, which it did not before: the node is the root duplication of the family, the three seeds sit in both branches below it, PA5134 is inside the clade they span, Prc is a paralog and CtpB an ortholog across a later duplication in PA5134's own branch. The earlier reason called both CtpB and Prc paralogs, which the extract does not bear out for CtpB. The root cause of the propagation review is `UNRESOLVED` instead of `TERM_SCOPING_PROBLEM`, the self-seed is `UNRESOLVED` instead of `SOURCE_BAD`, and the GO_CENTRAL defect is `PROBABLE`: its request to move the term to the Prc and CtpB clades holds only if the PA5134 seed has no experiment behind it. The topology of the tree check above is unchanged.
-- What is known of P. aeruginosa CtpA speaks against a signalling role, which is why the rows were not kept either: [PMID:30018106 "CtpA overproduction induces an ECF sigma factor that can be activated by the cell wall-inhibitory antibiotic d-cycloserine, but CtpA is unlikely to cleave its anti-sigma factor"]. This does not show what experiment the IDA row records.
+- What is known of P. aeruginosa CtpA speaks against a signalling role, which is why the rows were not kept either: [source: PMID:30018106 "CtpA overproduction induces an ECF sigma factor that can be activated by the cell wall-inhibitory antibiotic d-cycloserine, but CtpA is unlikely to cleave its anti-sigma factor"]. This does not show what experiment the IDA row records.
 
-The cell wall claim is not shown to be wrong for the gene. A P. aeruginosa study that no annotation row cites shows that CtpA degrades four predicted peptidoglycan cross-link hydrolases [PMID:30018106 "We have also identified four proteolytic substrates of CtpA, all of which are uncharacterized proteins predicted to cleave the peptide cross-links within peptidoglycan."], that it needs a lipoprotein partner [PMID:30018106 "LbcA is required for CtpA activity in vivo"], that the ctpA null mutant has fewer cross-links [PMID:30018106 "a ctpA null mutant was found to have fewer peptidoglycan cross-links than the wild type"], and that the accumulation of one substrate explains the type III secretion defect [PMID:30018106 "These data suggest that MepM accumulation was responsible for the defective T3SS of the ΔctpA mutant."]. It was published on 2018-07-17, before PseudoCAP made the row. The defect names it as a candidate for the intended reference only: nothing shows which paper the curator meant.
+The cell wall claim is not shown to be wrong for the gene. A P. aeruginosa study that no annotation row cites shows that CtpA degrades four predicted peptidoglycan cross-link hydrolases [source: PMID:30018106 "We have also identified four proteolytic substrates of CtpA, all of which are uncharacterized proteins predicted to cleave the peptide cross-links within peptidoglycan."], that it needs a lipoprotein partner [source: PMID:30018106 "LbcA is required for CtpA activity in vivo"], that the ctpA null mutant has fewer cross-links [source: PMID:30018106 "a ctpA null mutant was found to have fewer peptidoglycan cross-links than the wild type"], and that the accumulation of one substrate explains the type III secretion defect [source: PMID:30018106 "These data suggest that MepM accumulation was responsible for the defective T3SS of the ΔctpA mutant."]. It was published on 2018-07-17, before PseudoCAP made the row. The defect names it as a candidate for the intended reference only: nothing shows which paper the curator meant.
 
 The paper is now a reference of the review, with its full text in the cache. The abstract and the results on the substrates and on peptidoglycan composition were read. Three statements of the review that it contradicts were brought up to date: the last sentence of the description (substrates not defined), the first suggested question (what are the substrates) and the suggested experiment (substrate trapping with a catalytic-serine mutant, which is the experiment the paper reports).
 

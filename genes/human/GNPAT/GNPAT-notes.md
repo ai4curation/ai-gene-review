@@ -9,8 +9,8 @@ peroxisomal enzyme.
 - Catalyzes: **dihydroxyacetone phosphate (glycerone phosphate, DHAP) + acyl-CoA
   → 1-acylglycerone 3-phosphate (acyl-DHAP) + CoA** (EC 2.3.1.42). This is the
   **first committed step of ether-glycerolipid (plasmalogen) biosynthesis**.
-  [file:human/GNPAT/GNPAT-uniprot.txt "Reaction=dihydroxyacetone phosphate + an acyl-CoA = a 1-acylglycerone"]
-  [file:human/GNPAT/GNPAT-uniprot.txt "Dihydroxyacetonephosphate acyltransferase catalyzing the"]
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "Reaction=dihydroxyacetone phosphate + an acyl-CoA = a 1-acylglycerone"]
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "Dihydroxyacetonephosphate acyltransferase catalyzing the"]
 - The acyl-DHAP product is then handed to AGPS (alkyl-DHAP synthase / alkylglycerone
   phosphate synthase), which replaces the acyl group with a fatty alcohol to create
   the characteristic ether (later vinyl-ether) bond of plasmalogens.
@@ -21,12 +21,12 @@ peroxisomal enzyme.
 ## Subcellular localization
 
 - Peroxisome membrane, peripheral membrane protein, **matrix (lumenal) side**.
-  [file:human/GNPAT/GNPAT-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome membrane"]
-  [file:human/GNPAT/GNPAT-uniprot.txt "Exclusively localized to the"] (…lumenal side of the peroxisomal membrane).
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "SUBCELLULAR LOCATION: Peroxisome membrane"]
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "Exclusively localized to the"] (…lumenal side of the peroxisomal membrane).
 - Has a C-terminal type-1 peroxisomal targeting signal (PTS1). Human C-terminus is
   ...PATAKL; mouse ortholog ends AKL.
-  [PMID:9459311 "containing \na C-terminal type 1 peroxisomal targeting signal"]
-  [PMID:10395968 "peroxisomal targeting signal type 1 (PTS1) at its extreme carboxy-terminus \n(alanine-lysine-leucine, AKL)"]
+  [source: PMID:9459311 "containing a C-terminal type 1 peroxisomal targeting signal"]
+  [source: PMID:10395968 "peroxisomal targeting signal type 1 (PTS1) at its extreme carboxy-terminus (alanine-lysine-leucine, AKL)"]
 - Experimental localization to peroxisome / peroxisomal membrane in human cells:
   PMID:15687349 (EXP/IDA). Consistent Reactome placement in peroxisomal matrix /
   membrane. HDA proteomics also placed it in "membrane" (generic) and peroxisomal
@@ -36,10 +36,10 @@ peroxisomal enzyme.
 ## Quaternary structure
 
 - Native enzyme isolated as a **trimeric complex** from peroxisomes.
-  [PMID:9459311 "isolated as a trimeric complex by \nsucrose density gradient centrifugation"]
+  [source: PMID:9459311 "isolated as a trimeric complex by sucrose density gradient centrifugation"]
 - UniProt: "Part of a heterotrimeric complex composed of GNPAT, AGPS and a modified
   form of GNPAT."
-  [file:human/GNPAT/GNPAT-uniprot.txt "Part of a heterotrimeric complex composed of GNPAT, AGPS and a"]
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "Part of a heterotrimeric complex composed of GNPAT, AGPS and a"]
 - Reactome R-HSA-75879: "The active form of the enzyme is one subunit of a heterotrimer
   with two molecules of the alkylglycerone phosphate synthase (AGPS) enzyme."
 - (An earlier placental-purification paper reported an apparent monomer of ~65 kDa,
@@ -54,11 +54,11 @@ peroxisomal enzyme.
 - **Rescue of DHAPAT-deficient CHO variant (NRel-4) by human DHAPAT cDNA restores
   DHAPAT activity and plasmalogen biosynthesis**; peroxisomal DHAPAT is essential for
   plasmalogen synthesis.
-  [PMID:15687349 "recovered DHAPAT activity and plasmalogen biosynthesis"]
-  [PMID:15687349 "the peroxisomal DHAPAT is essential for the \nbiosynthesis of plasmalogens in animal cells"]
+  [source: PMID:15687349 "recovered DHAPAT activity and plasmalogen biosynthesis"]
+  [source: PMID:15687349 "the peroxisomal DHAPAT is essential for the biosynthesis of plasmalogens in animal cells"]
 - Importantly, GNPAT/DHAPAT does **not** normally contribute to non-ether (diacyl)
   glycerolipid biosynthesis:
-  [PMID:15687349 "peroxisomal DHAPAT does not normally \ncontribute to nonether glycerolipid biosynthesis"]
+  [source: PMID:15687349 "peroxisomal DHAPAT does not normally contribute to nonether glycerolipid biosynthesis"]
   → This argues the "phosphatidic acid biosynthetic process" (GO:0006654) annotation is
   peripheral/non-core for GNPAT, even though acyl-DHAP feeds a minor glycerolipid branch.
 
@@ -66,8 +66,8 @@ peroxisomal enzyme.
 
 - Biallelic GNPAT mutations cause **rhizomelic chondrodysplasia punctata type 2 (RCDP2;
   MIM 222765)** — defective plasmalogen biosynthesis.
-  [file:human/GNPAT/GNPAT-uniprot.txt "Rhizomelic chondrodysplasia punctata 2 (RCDP2)"]
-  [PMID:9536089 "All RCDP type 2 patients \nanalyzed were found to contain mutations in their DHAPAT cDNA"]
+  [source: file:human/GNPAT/GNPAT-uniprot.txt "Rhizomelic chondrodysplasia punctata 2 (RCDP2)"]
+  [source: PMID:9536089 "All RCDP type 2 patients analyzed were found to contain mutations in their DHAPAT cDNA"]
 - Disease variants (e.g. R211H) cause loss of glycerone-phosphate O-acyltransferase
   activity (UniProt VARIANT annotations, PMID:9536089, PMID:11152660).
 

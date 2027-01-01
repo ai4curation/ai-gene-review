@@ -52,11 +52,8 @@ broad localization rather than the defining function.
 
 Autosomal recessive. GAMT deficiency was the first described inborn error of creatine
 metabolism.
-- [PMID:8651275 "In two children with an accumulation of guanidinoacetate in brain and a
-  deficiency of creatine in blood, a severe deficiency of guanidinoacetate methyltransferase
-  (GAMT) activity was detected in the liver."]
-- [PMID:8651275 "It causes a severe developmental delay and extrapyramidal symptoms in early
-  infancy and is treatable by oral substitution with creatine."]
+- [source: PMID:8651275 "In two children with an accumulation of guanidinoacetate in brain and a deficiency of creatine in blood, a severe deficiency of guanidinoacetate methyltransferase (GAMT) activity was detected in the liver."]
+- [source: PMID:8651275 "It causes a severe developmental delay and extrapyramidal symptoms in early infancy and is treatable by oral substitution with creatine."]
 - UniProt DISEASE: "developmental delay and regression, intellectual disability, severe
   disturbance of expressive and cognitive speech, intractable seizures, movement
   disturbances, severe depletion of creatine and phosphocreatine in the brain, and

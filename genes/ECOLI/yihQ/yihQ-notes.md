@@ -14,21 +14,14 @@ session), PMID:24463506 (abstract only), PMID:33791429 (full text), PMID:4167606
 
 ### Function
 
-- YihQ is the first dedicated sulfoquinovosidase [PMID:26878550 "We have identified
-  Escherichia coli YihQ as the first dedicated sulfoquinovosidase and the gateway
-  enzyme to sulfoglycolytic pathways."]
+- YihQ is the first dedicated sulfoquinovosidase [source: PMID:26878550 "We have identified Escherichia coli YihQ as the first dedicated sulfoquinovosidase and the gateway enzyme to sulfoglycolytic pathways."]
 - Retaining GH31 mechanism with D405 nucleophile and D472 acid/base; sulfonate
-  recognised by an RWY triad [PMID:30276262 "a stereochemically retaining glycoside
-  hydrolase that utilizes a classical Koshland retaining mechanism involving a
-  catalytic nucleophilic carboxylate (D405) and acid/base (D472) residue."]
+  recognised by an RWY triad [source: PMID:30276262 "a stereochemically retaining glycoside hydrolase that utilizes a classical Koshland retaining mechanism involving a catalytic nucleophilic carboxylate (D405) and acid/base (D472) residue."]
 - Hydrolyses SQGro, preferring the natural 2'R diastereomer; SQGro supports growth of
-  E. coli [PMID:30276262 "the 2′R stereoisomer, which corresponds to the natural
-  stereochemistry of SQDG, hydrolyzed 6-fold faster than the 2′S stereoisomer"].
-- No other SQase homologues in E. coli [PMID:30276262 "there are no SQase homologues
-  of YihQ within E. coli"].
+  E. coli [source: PMID:30276262 "the 2′R stereoisomer, which corresponds to the natural stereochemistry of SQDG, hydrolyzed 6-fold faster than the 2′S stereoisomer"].
+- No other SQase homologues in E. coli [source: PMID:30276262 "there are no SQase homologues of YihQ within E. coli"].
 - The alpha-SQ product needs mutarotation (YihR) before YihS acts on beta-SQ
-  [PMID:33791429 "it ensures that the α-SQ product of the sulfoquinovosidase YihQ can be
-  efficiently utilized by the SQ-SF isomerase YihS"].
+  [source: PMID:33791429 "it ensures that the α-SQ product of the sulfoquinovosidase YihQ can be efficiently utilized by the SQ-SF isomerase YihS"].
 - Minor alpha-glucosidase activity on alpha-glucosyl fluoride (UniProt CC:FUNCTION,
   PubMed:15294295) - not reviewed as a GO row; no GOA row asserts it.
 

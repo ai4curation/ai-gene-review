@@ -8,13 +8,13 @@
 
 ## Molecular function
 - Multistep phosphorelay Sln1-His576 -> Sln1-Asp1144 -> Ypd1-His64 -> Ssk1-Asp554
-  [PMID:8808622 "This phosphate is then sequentially transferred to Sln1p-Asp-1144, then to Ypd1p-His64, and finally to Ssk1p-Asp554."]
-- Ypd1 binds both Sln1 and Ssk1 [PMID:8808622 "Ypd1p binds to both Sln1p and Ssk1p and mediates the multistep phosphotransfer reaction (phosphorelay)."]
-- Also transfers phosphate to Skn7 [PMID:9843501 "the Sln1 kinase and Ypd1 phosphorelay intermediate regulate the activity of two distinct response regulators, Ssk1p and Skn7p."]
+  [source: PMID:8808622 "This phosphate is then sequentially transferred to Sln1p-Asp-1144, then to Ypd1p-His64, and finally to Ssk1p-Asp554."]
+- Ypd1 binds both Sln1 and Ssk1 [source: PMID:8808622 "Ypd1p binds to both Sln1p and Ssk1p and mediates the multistep phosphotransfer reaction (phosphorelay)."]
+- Also transfers phosphate to Skn7 [source: PMID:9843501 "the Sln1 kinase and Ypd1 phosphorelay intermediate regulate the activity of two distinct response regulators, Ssk1p and Skn7p."]
 - Kinetics: Sln1-R1~P -> Ypd1 29 s-1, Kd 1.4 uM; Ypd1 -> Ssk1-R2 160 s-1, irreversible; Ypd1<->Skn7-R3 reversible
-  [PMID:15628880 "phosphotransfer from YPD1 to SSK1-R2 is very rapid (160 s(-)(1)) and is strongly favored over phosphotransfer to SKN7-R3."]
-- Ypd1 stabilises Ssk1-R2~P ~200-fold [PMID:11073911 "in the presence of YPD1, we found that the half-life of phosphorylated SSK1-R2 was dramatically extended (almost 200-fold longer than in the absence of YPD1)."]
-- Crystal structure of Ypd1 in complex with the Sln1 receiver domain [PMID:14656441 "Here we report the first crystal structure of a prototypical monomeric histidine-containing phosphotransfer (HPt) protein YPD1 in complex with its upstream phosphodonor, the response regulator domain associated with SLN1."]
+  [source: PMID:15628880 "phosphotransfer from YPD1 to SSK1-R2 is very rapid (160 s(-)(1)) and is strongly favored over phosphotransfer to SKN7-R3."]
+- Ypd1 stabilises Ssk1-R2~P ~200-fold [source: PMID:11073911 "in the presence of YPD1, we found that the half-life of phosphorylated SSK1-R2 was dramatically extended (almost 200-fold longer than in the absence of YPD1)."]
+- Crystal structure of Ypd1 in complex with the Sln1 receiver domain [source: PMID:14656441 "Here we report the first crystal structure of a prototypical monomeric histidine-containing phosphotransfer (HPt) protein YPD1 in complex with its upstream phosphodonor, the response regulator domain associated with SLN1."]
 - GO: GO:0009927 histidine phosphotransfer kinase activity ("Serves as a phospho-His intermediate enabling the transfer of phospho group between a hybrid kinase and a response regulator.") exactly fits.
 
 ## Process
@@ -27,8 +27,8 @@
 ## Location
 - GFPx2-Ypd1 in cytoplasm and nucleus, unchanged by osmotic stress or H64Q; heterokaryon assay shows
   nuclear export; nuclear Ypd1 required for Skn7 signalling
-  [PMID:14665464 "Analysis of GFP x2 -Ypd1p revealed that the Ypd1p protein is distributed throughout the cytoplasm and in the nucleus under normal growth conditions."]
-  [PMID:14665464 "These results indicate that nuclear localization of Ypd1p is necessary for signaling to Skn7p."]
+  [source: PMID:14665464 "Analysis of GFP x2 -Ypd1p revealed that the Ypd1p protein is distributed throughout the cytoplasm and in the nucleus under normal growth conditions."]
+  [source: PMID:14665464 "These results indicate that nuclear localization of Ypd1p is necessary for signaling to Skn7p."]
 
 ## Protein binding (GO:0005515) rows
 - Sln1 (P39928), PMID:14656441 co-crystal with Sln1 receiver domain -> MODIFY to GO:0043424 protein

@@ -7,16 +7,13 @@ protein". Locus PA5089. The literature name is **PldB** (also Tle5b).
 
 - PA5089 is *pldB*, and PA3487 is *pldA*: the two loci are distinct genes, both
   phospholipase D-family T6SS effectors. The strain table of
-  [PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]
+  [source: PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]
   gives the locus mapping explicitly, as does its
-  `PAO1ΔrsmAΔpldAtli5a` entry ["Deletion in rsmA, pldA-tli5a (PA3487-PA3488)"].
+  `PAO1ΔrsmAΔpldAtli5a` entry [source: PMID:31417515 "rsmA, pldA-tli5a (PA3487-PA3488)"] (strain table: deletion in both).
 - PldB is followed by three cognate immunity proteins, tli5b1-3 (PA5088-PA5086)
-  [PMID:24832454 "Here we describe the characterization of a P. aeruginosa H3-T6SS-dependent
-  phospholipase D effector, PldB, and its three tightly linked cognate immunity proteins."].
+  [source: PMID:24832454 "Here we describe the characterization of a P. aeruginosa H3-T6SS-dependent phospholipase D effector, PldB, and its three tightly linked cognate immunity proteins."].
 - Secretion requires VgrG5, and killing of competitors is lost without it
-  [PMID:31417515 "Remarkably, PldB secretion was abrogated in absence of VgrG5
-  (Figure 1B, middle panel, lane 5), while PldB-mediated killing was abolished
-  when using attacker strains lacking vgrG5"]. PMID:24832454 attributed delivery
+  [source: PMID:31417515 "Remarkably, PldB secretion was abrogated in absence of VgrG5 (Figure 1B, middle panel, lane 5), while PldB-mediated killing was abolished when using attacker strains lacking vgrG5"]. PMID:24832454 attributed delivery
   to the H3-T6SS; PMID:31417515 re-assigns it to the H2-T6SS. This disagreement
   concerns the secretion system, not the enzyme family.
 
@@ -26,9 +23,7 @@ protein". Locus PA5089. The literature name is **PldB** (also Tle5b).
   predicted active-site residues 642, 644 and 649, Pfam PF00614 (PLDc) and
   InterPro IPR001736.
 - The Tle5 family is defined by the PLD HKD motif
-  [PMID:23552891 "Four of the families (Tle1-4) exhibit the GxSxG motif common in
-  esterases and many lipases, while the fifth (Tle5) possesses dual HxKxxxxD motifs
-  found in PLD enzymes"]. Note that the enzymology in that paper is on Tle5PA =
+  [source: PMID:23552891 "Four of the families (Tle1-4) exhibit the GxSxG motif common in esterases and many lipases, while the fifth (Tle5) possesses dual HxKxxxxD motifs found in PLD enzymes"]. Note that the enzymology in that paper is on Tle5PA =
   PldA (His167/His855), not on PldB. Q9HU94 shows only one PROSITE-detected HKD;
   no in vitro assay of purified PldB was found.
 

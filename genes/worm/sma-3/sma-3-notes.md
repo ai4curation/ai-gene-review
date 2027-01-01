@@ -2,7 +2,7 @@
 
 Deep research: the wrapper reported a falcon timeout and an unavailable fallback, but a falcon job later completed and wrote `sma-3-deep-research-falcon.md`. The review uses that report, the cached publications and UniProt P45896.
 
-- Hypodermal SMA-3 is necessary and sufficient for body size [PMID:12397107 "SMA-3 activity in the hypodermis is necessary and sufficient for normal body size"]
+- Hypodermal SMA-3 is necessary and sufficient for body size [source: PMID:12397107 "SMA-3 activity in the hypodermis is necessary and sufficient for normal body size"]
 - Pharyngeal SMA-3 also contributes to pharynx and body growth [PMID:25480452].
 - Nuclear and cytoplasmic localization; it enters the nuclei of male tail tip cells [PMID:21408209].
 - Antifungal caenacin induction downstream of DBL-1 [PMID:19198592]. Also modelled in GO-CAM 5b91dbd100002241 (SMA-3: GO:0000981, positive regulation of transcription by RNA polymerase II).

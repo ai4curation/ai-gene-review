@@ -11,38 +11,31 @@ proteins (notably ciliary GPCRs and Hedgehog-pathway components) into and out of
 by coupling them to intraflagellar transport (IFT).
 
 - BBSome is a membrane-trafficking coat that sorts membrane proteins to primary cilia
-  [PMID:20603001 "the BBSome constitutes a coat complex that sorts membrane proteins to primary cilia"].
+  [source: PMID:20603001 "the BBSome constitutes a coat complex that sorts membrane proteins to primary cilia"].
 - The BBSome is the major effector of the Arf-like GTPase **ARL6/BBS3**; GTP-bound ARL6 recruits the
   BBSome to the ciliary membrane and the two colocalize at ciliary punctae in an interdependent manner
-  [PMID:20603001 "The BBSome is the major effector of the Arf-like GTPase Arl6/BBS3, and the BBSome
-  and GTP-bound Arl6 colocalize at ciliary punctae in an interdependent manner"].
+  [source: PMID:20603001 "The BBSome is the major effector of the Arf-like GTPase Arl6/BBS3, and the BBSome and GTP-bound Arl6 colocalize at ciliary punctae in an interdependent manner"].
 - Cargo recognition: the ciliary targeting signal of somatostatin receptor 3 (SSTR3) is directly
   recognized by the BBSome to mediate ciliary targeting
-  [PMID:20603001 "the ciliary targeting signal of somatostatin receptor 3 needs to be directly
-  recognized by the BBSome in order to mediate targeting of membrane proteins to cilia"].
+  [source: PMID:20603001 "the ciliary targeting signal of somatostatin receptor 3 needs to be directly recognized by the BBSome in order to mediate targeting of membrane proteins to cilia"].
 
 ### BBS1 as the β-propeller / ARL6-binding subunit
 - Structural work shows BBS1 contains a 7-bladed β-propeller that binds ARL6/BBS3-GTP, providing the
-  membrane-targeting interface of the BBSome [PMID:25402481 "Structural basis for membrane targeting
-  of the BBSome by ARL6"]. The IntAct annotation records direct BBS1–ARL6 (Q9H0F7) interaction.
+  membrane-targeting interface of the BBSome "Structural basis for membrane targeting of the BBSome by ARL6" (PMID:25402481). The IntAct annotation records direct BBS1–ARL6 (Q9H0F7) interaction.
   Disease-causing BBS1 M390R maps to this propeller and weakens ARL6 binding (literature).
 
 ### BBSome assembly and Rab8/ciliary membrane biogenesis
 - BBS1 was identified as part of the original 7-subunit BBSome core that, together with Rab8 GEF
-  (RAB3IP/Rabin8), promotes ciliary membrane biogenesis [PMID:17574030 "A core complex of BBS proteins
-  cooperates with the GTPase Rab8 to promote ciliary membrane biogenesis"; UniProt: "INTERACTION WITH
-  RAB3IP"]. The BBSome associates with the ciliary membrane and binds RAB3IP/Rabin8, the GEF for Rab8;
+  (RAB3IP/Rabin8), promotes ciliary membrane biogenesis "A core complex of BBS proteins cooperates with the GTPase Rab8 to promote ciliary membrane biogenesis" (PMID:17574030) [source: file:human/BBS1/BBS1-uniprot.txt "INTERACTION WITH RAB3IP"] (UniProt) (PMID:17574030). The BBSome associates with the ciliary membrane and binds RAB3IP/Rabin8, the GEF for Rab8;
   Rab8-GTP then promotes docking/fusion of carrier vesicles at the ciliary base (UniProt FUNCTION).
 - BBSome assembly is chaperonin-assisted: BBS6/BBS10/BBS12 + CCT/TRiC mediate assembly of the BBSome
-  [PMID:20080638 "BBS6, BBS10, and BBS12 form a complex with CCT/TRiC family chaperonins and mediate
-  BBSome assembly"; BBS1 IDA part_of BBSome from this paper]. Sequential, intrinsic PPI-driven assembly
+  "BBS6, BBS10, and BBS12 form a complex with CCT/TRiC family chaperonins and mediate BBSome assembly" (PMID:20080638) (BBS1 IDA part_of BBSome from this paper). Sequential, intrinsic PPI-driven assembly
   with the BBS7–BBS2 and chaperonin intermediates [PMID:22500027].
 
 ### Cargo / signaling roles
 - **Hedgehog (SHH):** Loss of BBS genes causes accumulation of Smoothened (SMO) and Patched1 (PTCH1) in
   cilia and a decreased Shh response; BBS genes genetically interact with the IFT pathway to modulate
-  SHH-related developmental phenotypes [PMID:22228099 "the loss of BBS genes in mice result in
-  accumulation of Smoothened and Patched 1 in cilia and have a decreased Shh response"]. NOTE: This is a
+  SHH-related developmental phenotypes [source: PMID:22228099 "the loss of BBS genes in mice result in accumulation of Smoothened and Patched 1 in cilia and have a decreased Shh response"]. NOTE: This is a
   **genetic interaction / cilia-accumulation** study, not a direct binding assay; the "patched binding"
   and "smoothened binding" IPI annotations from this paper are over-interpretations of genetic/trafficking
   data (BBSome regulates SMO/PTCH1 ciliary levels). The IBA propagation of these MF terms is therefore weak.
@@ -52,8 +45,7 @@ by coupling them to intraflagellar transport (IFT).
   LEPR surface trafficking.
 - **Polycystin-1 (PKD1/PC1):** BBS1 (and BBS3) regulate ciliary trafficking of PC1; PC1 interacts with a
   subset of BBSome subunits (BBS1/4/5/8) and only BBS1 depletion/mutation impairs PC1 ciliary trafficking
-  [PMID:24939912 "the ADPKD protein polycystin-1 (PC1) interacts with BBS1, BBS4, BBS5 and BBS8... Only
-  depletion or mutation of BBS1... impairs ciliary trafficking of PC1"]. Supports BBS1 as the principal
+  [source: PMID:24939912 "the ADPKD protein polycystin-1 (PC1) interacts with BBS1, BBS4, BBS5 and BBS8... Only depletion or mutation of BBS1... impairs ciliary trafficking of PC1"]. Supports BBS1 as the principal
   cargo-recognition subunit.
 
 ### Regulation / interactions with NPHP/Cep290 module
