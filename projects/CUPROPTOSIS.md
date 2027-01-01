@@ -164,12 +164,15 @@ The lipoic acid post-translational modification on TCA-cycle E2 enzymes is the
 
 Resolved by the [ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md):
 
-- *Is there (or should there be) a GO term for cuproptosis?* — Yes, since
-  2023-11-01: `GO:0160119` cuproptosis plus `GO:7770152`/`GO:7770153` for negative
-  and positive regulation. The gap is in annotation, not in the ontology: all
-  three have zero annotations in GOA. (`GO:7770152`/`GO:7770153` are not yet in
-  OLS or in `cache/go/terms.csv`, so authored ids in this branch must be checked
-  against QuickGO by hand.)
+- *Is there (or should there be) a GO term for cuproptosis?* — Yes: `GO:0160119`
+  cuproptosis plus `GO:7770152`/`GO:7770153` for negative and positive regulation.
+  The gap is in annotation, not in the ontology: all three have zero annotations
+  in GOA. (`GO:7770152`/`GO:7770153` are new — their definition xref is a
+  September 2026 paper — and are served by QuickGO only, not by OLS4,
+  `api.geneontology.org` or `cache/go/terms.csv`, so authored ids in this branch
+  must be checked against QuickGO's ontology service by hand. The
+  [ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md) carries the
+  transcribed receipt.)
 - *Are FDX1's roles captured by appropriate terms?* — Partly. The P450 shuttle and
   the lipoylation role are both curated as `GO:0009055` electron transfer activity
   in context. The Cu(II)→Cu(I) activity has **no usable MF**: `GO:0008823` cupric
@@ -206,13 +209,17 @@ Still open:
 - [x] Gene folder setup (`just fetch-gene human <GENE>`) — all 17 genes
 - [x] Priority 1 genes reviewed (7/7: FDX1, LIAS, LIPT1, DLD, DLAT, PDHA1, PDHB)
 - [x] Priority 2 genes reviewed (6/6: SLC31A1, ATP7A, ATP7B, ATOX1, MTF1, GLS)
-- [x] Priority 3 genes reviewed (4/4: LIPT2, GCSH, CDKN2A, FDX2)
+- [x] Priority 3 genes reviewed (4/4: LIPT2, GCSH, CDKN2A, FDX2) — CDKN2A's
+  review is complete (no pending rows) but still carries `status: DRAFT`; see the
+  open item below
 - [x] [Pathway summary](CUPROPTOSIS/CUPROPTOSIS-pathway.md) +
   [ontology-gap assessment](CUPROPTOSIS/CUPROPTOSIS-ontology-gaps.md)
 - [ ] File the `GO:0008823`-adjacent cupric-reductase term request, plus the LIPT1
   and GCSH lipoylation-branch requests already drafted in those reviews
 - [ ] Maintainer decision on `GO:7770153` for FDX1 / the lipoylation enzymes
 - [ ] Add the missing FDX1 `GO:0009249` protein lipoylation row
+- [ ] Promote the CDKN2A review out of `DRAFT` (all 79 rows reviewed; the status
+  field is the only thing outstanding)
 - [ ] Promote `modules/cuproptosis.yaml` out of `DRAFT`
 
 ### Reviewed annotation rows by gene

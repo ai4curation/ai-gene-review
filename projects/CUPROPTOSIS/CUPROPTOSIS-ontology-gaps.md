@@ -14,33 +14,77 @@ TCA/lipoylation functions of these genes separate from the copper-induced death
 process.
 
 **All ontology and annotation counts below were checked live against QuickGO and
-OLS on 2026-12-30**; the ids and labels are quoted from those services rather
-than from memory. Counts in a young branch move, so re-check before acting.
+OLS, first on 2026-12-30 and re-checked with receipts on 2027-01-01**; the ids
+and labels are transcribed from those services rather than from memory. Counts in
+a young branch move, so re-check before acting.
 
 ## 1. The terms exist — the branch is simply unused
 
 | Term | Label | Status |
 |------|-------|--------|
-| `GO:0160119` | cuproptosis | live; `is_a` `GO:0012501` programmed cell death; added 2023-11-01 |
-| `GO:7770152` | negative regulation of cuproptosis | live |
-| `GO:7770153` | positive regulation of cuproptosis | live |
+| `GO:0160119` | cuproptosis | live; `is_a` `GO:0012501` programmed cell death; resolves in OLS4 and QuickGO |
+| `GO:7770152` | negative regulation of cuproptosis | live in QuickGO; **not yet served by OLS4 or `api.geneontology.org`** |
+| `GO:7770153` | positive regulation of cuproptosis | live in QuickGO; **not yet served by OLS4 or `api.geneontology.org`** |
 
 `GO:0160119` is defined as "A programmed cell death process that is induced by
 intracellular copper accumulation", with definition xrefs PMID:35298263 (the
 defining *Science* paper) and PMID:35354936 (Tang, Chen & Kroemer, *Cell Res*
 2022). The two regulation children carry the standard regulation definitions.
 
+### Receipt for the two regulation ids
+
+The first draft of this page asserted these two ids from an unreproducible manual
+lookup, which is not good enough: a QuickGO *annotation* search returns a clean
+zero for an id that does not exist, so "the term is live" and "nothing is
+annotated to it" would not have been independent checks. Resolving the ids through
+QuickGO's **ontology** service settles that, and the response is transcribed here
+so a reader does not have to take it on trust
+(`https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:7770152`, retrieved
+2027-01-01):
+
+```json
+{"id":"GO:7770152","isObsolete":false,"name":"negative regulation of cuproptosis",
+ "definition":{"text":"Any process that stops, prevents or reduces the frequency, rate or extent of cuproptosis.",
+               "xrefs":[{"dbCode":"PMID","dbId":"42176908"}]},
+ "aspect":"biological_process","usage":"Unrestricted"}
+{"id":"GO:7770153","isObsolete":false,"name":"positive regulation of cuproptosis",
+ "definition":{"text":"Any process that activates or increases the frequency, rate or extent of cuproptosis.",
+               "xrefs":[{"dbCode":"PMID","dbId":"42176908"}]},
+ "aspect":"biological_process","usage":"Unrestricted"}
+```
+
+The parent corroborates them independently: `GO:0160119`'s own QuickGO record
+lists `GO:7770152` (`negatively_regulates`) and `GO:7770153`
+(`positively_regulates`) as its children. Both ids are non-obsolete, so the zero
+annotation counts below are a property of the branch and not of a bad id.
+
+The definition xref also explains why these two are missing from OLS4 and from
+the local snapshot while `GO:0160119` is present. The xref is
+"CHD4 is a copper sensor linking chromatin remodeling to cuproptosis"
+(PMID:42176908), Wang Y et al., *Free Radic Biol Med* 2026 Sep, verified via
+PubMed esummary on 2027-01-01 — so the regulation children were created only
+months ago and the downstream services have not picked them up yet. This is
+release lag, not a defect in the ids.
+
 So the original project-page question — "is there (or should there be) a GO
 biological-process term for cuproptosis, analogous to `GO:0097707` ferroptosis?"
-— is answered: **yes, since November 2023, with both regulation children.** What
-is missing is not the term but the annotations:
+— is answered: **yes, with both regulation children.** What is missing is not the
+term but the annotations:
 
-| Term (descendants included) | Annotations in GOA, all species |
-|---|---|
-| `GO:0160119` cuproptosis | **0** |
-| `GO:7770152` negative regulation of cuproptosis | **0** |
-| `GO:7770153` positive regulation of cuproptosis | **0** |
-| `GO:0097707` ferroptosis (comparator) | 2857 |
+| Term | Annotations, exact term | Including the regulation closure |
+|---|---|---|
+| `GO:0160119` cuproptosis | **0** | **0** |
+| `GO:7770152` negative regulation of cuproptosis | **0** | **0** |
+| `GO:7770153` positive regulation of cuproptosis | **0** | **0** |
+| `GO:0097707` ferroptosis (comparator) | 16 | 2857 |
+
+All species, QuickGO annotation search, 2027-01-01. The two columns are
+`goUsage=exact` and `goUsage=descendants` with `regulates` added to
+`goUsageRelationships`; the first draft quoted only the 2857 figure against a
+header that said "descendants included", which understated how much of the
+ferroptosis total is regulation rather than the death process itself (2841 of the
+2857 sit under `GO:0110075` regulation of ferroptosis). The cuproptosis rows are
+zero under either query shape.
 
 This matters for how the cohort's reviews read. Under the project's comparator
 rule, a term that no comparator gene carries usually signals a convention rather
@@ -52,12 +96,14 @@ would be its first annotation in GOA.
 
 ### Tooling note
 
-`GO:0160119` resolves in OLS, but `GO:7770152` and `GO:7770153` return 404 there,
-and none of the three appears in this repository's `cache/go/terms.csv`. Authored
-ids in this branch therefore cannot be confirmed by the offline checks — the
-`obsolete_authored_term` signal is mute on them — so they must be verified
-against QuickGO by hand, which is what the MTF1 review recorded and what was
-repeated here.
+None of the three ids appears in this repository's `cache/go/terms.csv`, and
+`GO:7770152`/`GO:7770153` return 404 from OLS4 and from
+`api.geneontology.org/api/ontology/term/` (re-checked 2027-01-01). Authored ids in
+this branch therefore cannot be confirmed by the offline checks — the
+`obsolete_authored_term` signal is mute on them — so they must be verified against
+QuickGO's ontology service by hand, as recorded above. The cache is not refreshed
+here: committed `cache/**/terms.csv` files are regenerated in dedicated refresh
+PRs, and a resolver backed by OLS would not pick these two up yet in any case.
 
 ## 2. Who may carry a cuproptosis term: the participation test
 
@@ -85,14 +131,24 @@ clean three-way split for this cohort:
 
 Because the cuproptosis branch is empty, the sibling branch is the only available
 precedent, and it is unambiguous (human annotations, exact term, QuickGO
-2026-12-30):
+re-checked 2027-01-01):
 
-| Term | Human annotations | Which genes |
-|---|---|---|
-| `GO:0097707` ferroptosis | 4 | GPX4, NINJ1, PRNP |
-| `GO:0110076` negative regulation of ferroptosis | 35 | GPX4, SLC7A11, AIFM2, NFE2L2, HMOX1, FTH1, NQO1, GSTP1, ... |
-| `GO:0160020` positive regulation of ferroptosis | 15 | ACSL4, TMEM164, DHCR7, PCK2, LAMP2, HSPA8, ... |
-| `GO:0110075` regulation of ferroptosis | 1 | SLC39A7 |
+| Term | Human annotations | Genes | Which genes |
+|---|---|---|---|
+| `GO:0097707` ferroptosis | 4 | 3 | PRNP (two gene products), GPX4, NINJ1 |
+| `GO:0110076` negative regulation of ferroptosis | 35 | 21 | GPX4, SLC7A11, AIFM2, NFE2L2, HMOX1, FTH1, NQO1, GSTP1, ... |
+| `GO:0160020` positive regulation of ferroptosis | 15 | 10 | ACSL4, TMEM164, DHCR7, PCK2, LAMP2, HSPA8, ... |
+| `GO:0110075` regulation of ferroptosis | 1 | 1 | SLC39A7 |
+
+A discrepancy worth recording, because it was raised in review against this very
+table: `genes/human/GPX4/GPX4-goa.tsv` as committed carries **no** `GO:0097707`
+row — GPX4's only ferroptosis-branch rows there are two on `GO:0110076`, one IDA
+(PMID:40281343) and one IEA. Live QuickGO does serve a GPX4 `GO:0097707` row, so
+the committed GOA file is simply older than it. The row is IEA on GO_REF:0000107
+(Ensembl Compara ortholog transfer, ECO:0000265), as are both PRNP rows; NINJ1's
+is ISS on GO_REF:0000024. **Not one of the four is experimental.** The same holds
+for the other three rows in the table's first line, so the death term has no
+experimentally supported human annotation at all.
 
 Two readings follow directly:
 
@@ -100,6 +156,9 @@ Two readings follow directly:
    negative-regulation set is dominated by the antioxidant and cystine-import
    genes that set the lipid-peroxide threshold. That is structurally the same
    role MTF1 plays for copper, which supports the MTF1 → `GO:7770152` proposal.
+   The GPX4 split sharpens this rather than weakening it: the canonical threshold
+   setter's *experimental* row (the IDA) is on `GO:0110076`, and its only claim on
+   the death term itself arrived by ortholog transfer.
 2. **Substrate-building enzymes go on *positive* regulation.** ACSL4, which
    esterifies the polyunsaturated fatty acids that are subsequently peroxidized —
    the ferroptosis analogue of the lipoylation machinery — carries `GO:0160020`
@@ -123,22 +182,44 @@ Flagged for a maintainer decision rather than curated either way.
 ### 3.1 Ferredoxin-dependent cupric reduction — a genuine gap
 
 FDX1's copper-reducing activity has no usable GO molecular function. The only
-copper-specific child of `GO:0016722` oxidoreductase activity, acting on metal
-ions is `GO:0008823` cupric reductase (NADH) activity, defined as catalysis of
-"2 Cu2+ + NADH = 2 Cu+ + H+ + NAD+", which sits under `GO:0016723` oxidoreductase
-activity, acting on metal ions, NAD or NADP as acceptor. FDX1 is a matrix
-[2Fe-2S] ferredoxin reduced by ferredoxin reductase; it is not an
-NAD(P)-dependent reductase, so that term is the wrong reaction, not a broader
-one. `GO:0008823` has 5 human annotations, all on the STEAP metalloreductases and
-all propagated (IBA via GO_REF:0000033, ISO via GO_REF:0000107).
+copper-specific descendant of `GO:0016722` oxidoreductase activity, acting on
+metal ions is `GO:0008823` cupric reductase (NADH) activity, defined as catalysis
+of "2 Cu2+ + NADH = 2 Cu+ + H+ + NAD+", which sits under `GO:0016723`
+oxidoreductase activity, acting on metal ions, NAD or NADP as acceptor. FDX1 is a
+matrix [2Fe-2S] ferredoxin reduced by ferredoxin reductase; it is not an
+NAD(P)-dependent reductase, so that term is the wrong reaction, not a broader one.
+`GO:0008823` has 5 human annotations, all on the STEAP metalloreductases
+(STEAP2, STEAP3, STEAP4) and all propagated: IBA via GO_REF:0000033, and IEA —
+not ISO — via GO_REF:0000107, which GOA serves as Ensembl Compara ortholog
+transfer with ECO:0000265 (see `genes/human/STEAP2/STEAP2-goa.tsv`).
+
+The "only copper-specific descendant" claim was the one step the first draft took
+without a check. It holds: `GO:0016722` has 14 descendants over `is_a`
+(QuickGO, 2027-01-01), and apart from `GO:0008823` every substrate-specific one
+is iron (`GO:0004322`, `GO:0000293`, `GO:0052851`, `GO:0140618`, `GO:0047726`,
+`GO:0047852`, `GO:0140571`, `GO:7770068`), mercury (`GO:0016152`) or a corrinoid
+(`GO:0030586`, `GO:0033787`); the remaining two (`GO:0016723`, `GO:0016724`) are
+the acceptor-based groupings.
+
+That enumeration also supplies the precedent the term request needs.
+`GO:0000293` ferric-chelate reductase activity is written donor-agnostically —
+catalysis of "2 Fe3+-chelate + electron donor = 2 Fe2+-chelate + electron
+acceptor" — and carries the two donor-specific variants as its `is_a` children,
+`GO:0052851` (NADPH) and `GO:0140618` (NADH), under the same `GO:0016722`
+grouping. A *cupric reductase activity* parent framed the same way, with
+`GO:0008823` beneath it, would copy an arrangement GO already maintains one
+substrate over. (The iron branch is not tidy — `GO:0000293` also has `GO:0016723`
+and the NADPH-specific `GO:7770068` among its ancestors — so the request should
+propose the donor-agnostic parent on its own merits rather than asking for the
+iron hierarchy to be mirrored exactly.)
 
 Consequence in the curated record: the FDX1 review asserts the Cu(II)→Cu(I)
 activity in its `description` but gives it no core function and no annotation,
 while both of its curated core functions use `GO:0009055` electron transfer
 activity. That is the honest call with the current ontology, and it is the one
 place this project should file a term request — a donor-agnostic *cupric
-reductase activity* parent under `GO:0016722`, or a ferredoxin-dependent sibling
-of `GO:0008823`.
+reductase activity* parent under `GO:0016722` on the `GO:0000293` model, or a
+ferredoxin-dependent sibling of `GO:0008823`.
 
 ### 3.2 Copper-induced lipoyl-protein aggregation — not a gap
 
@@ -195,7 +276,7 @@ The rule the reviews applied, stated for reuse:
 
 | # | Item | Kind | Who decides |
 |---|------|------|-------------|
-| 1 | Request a donor-agnostic *cupric reductase activity* parent, or a ferredoxin-dependent sibling of `GO:0008823`, so FDX1's copper-reducing activity can be annotated | ontology request | GO |
+| 1 | Request a donor-agnostic *cupric reductase activity* parent on the `GO:0000293` model, or a ferredoxin-dependent sibling of `GO:0008823`, so FDX1's copper-reducing activity can be annotated | ontology request | GO |
 | 2 | Submit the LIPT1 and GCSH lipoylation-branch term requests already drafted in the reviews | ontology request | GO |
 | 3 | Decide whether the ACSL4 precedent licenses `GO:7770153` positive regulation of cuproptosis on FDX1 and/or the lipoylation enzymes | curation policy | maintainer |
 | 4 | FDX1 has a curated core function `directly_involved_in` `GO:0009249` protein lipoylation but no GOA row and no `NEW` row proposing one | curation gap | this project |
