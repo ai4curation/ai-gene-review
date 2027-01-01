@@ -34,8 +34,7 @@ modules merged since are not yet counted). 136 now have a matching module, none
 is left to model, 1 (titanium dioxide nanoparticle response) is left without a module
 by decision, 7 have too few curated genes, and 56 are disease or drug pathways and out
 of scope. The modules derived from RGD diagrams, starting with the pilot
-`srebp_signaling` and continuing through fifteen modelling sets (below; the sixteenth to
-nineteenth sets are follow-ups, triage changes and gene reviews, and add no modules), cite
+`srebp_signaling` and continuing through fifteen modelling sets (below; the sixteenth to twenty-sixth sets are follow-ups, triage changes and gene reviews, and add no modules), cite
 their PW pathways as evidence. 86 modules now cite a PW id as evidence (a count over
 all modules, not only those built from RGD diagrams), and each passes schema and module validation.
 
@@ -1418,7 +1417,9 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - Gene reviews for EIF6 (the anti-association factor evicted by the SBDS/EFL1 step),
   SBDS, RIOK1, RIOK2 and RIOK3.
 - 183 rows, of which 30 removed and 14 marked `TOO_GENERAL`. One `NEW` row. Two source
-  defects, one of them an Ensembl Compara propagation onto EIF6's filament rows.
+  defects: a `WRONG_TERM` against UniProt on EIF6, where the HAMAP rule MF_03132 carries
+  `GO:0003743` (corrected to `GO:0043023`), and a `WRONG_STATEMENT` against GOA_EBI on
+  RIOK3 for `GO:0007059`.
 
 ### Twenty-second set: the fibrinolysis core
 
@@ -1459,9 +1460,11 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - Gene reviews for the whole family: F2R (PAR1), F2RL1 (PAR2), F2RL2 (PAR3) and
   F2RL3 (PAR4).
 - 304 rows, 29 removed. Reviewing the four together is what the family needs: the
-  tethered-ligand mechanism is shared, PAR3 is a cofactor for PAR4 rather than a
-  signalling receptor in its own right in human platelets, and the distinction shows
-  up only when the paralogs are read against each other.
+  tethered-ligand mechanism is shared, and PAR3's role is species-dependent in a way that
+  matters for reading its annotations — in mouse platelets Par3 binds thrombin and presents
+  it to Par4 as a cofactor rather than signalling appreciably itself, whereas the human
+  receptor mediates signalling directly. That distinction shows up only when the paralogs,
+  and the species, are read against each other.
 
 ### Twenty-sixth set: the platelet adhesion receptors
 
