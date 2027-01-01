@@ -29,7 +29,9 @@ core_functions:
   anatomical_locations:
     <LIST OF ANATOMICAL LOCATIONS>
   substrates:
-    <LIST OF SUBSTRATES -- only include if not implied by the molecular function>
+    <LIST OF SUBSTRATES -- only include if not implied by the molecular function.
+     For a transcription coactivator or corepressor, list the DNA-binding transcription
+     factors it works through (UniProtKB accessions), not the genes they control.>
   in_complex:
     # The protein-containing complex (a GO:0032991 descendant) that this gene product is an
     # active unit of. Use this -- NOT locations -- for ANY complex term (e.g. ribosome,

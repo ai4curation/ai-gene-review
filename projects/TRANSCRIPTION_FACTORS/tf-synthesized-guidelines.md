@@ -21,6 +21,10 @@ Operational guidelines for GO annotation of transcription regulators, synthesize
 
 **Critical distinction:** coTFs act on dbTFs as input; dbTFs act on target genes as input.
 
+In a gene review, list the dbTFs a coTF acts on in `core_functions[].substrates`, as
+UniProtKB accessions. In a module, use `function.targets`. See
+[disease alignment](dismech-disease-alignment.md#where-the-partner-goes).
+
 ---
 
 ## GO Terms Quick Reference
@@ -170,7 +174,7 @@ Use annotation extensions to capture:
 
 | Relation | Use Case | Example |
 |----------|----------|---------|
-| `has_input` | Target gene of dbTF/coTF | `has_input(UniProtKB:P04637)` |
+| `has_input` | Target gene of a dbTF; the dbTF a coTF acts on | `has_input(UniProtKB:P04637)` |
 | `is_active_in` | Cellular location | `is_active_in(GO:0005634)` nucleus |
 | `occurs_in` | Cell/tissue context | `occurs_in(CL:0000057)` fibroblast |
 

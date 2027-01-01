@@ -7097,7 +7097,7 @@ class CoreFunction(ConfiguredBaseModel):
                        'range': 'GOCellularLocationEnum'}],
          'domain_of': ['ModuleAnnoton', 'CoreFunction']} })
     anatomical_locations: Optional[list[Term]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['ModuleContext', 'CoreFunction']} })
-    substrates: Optional[list[Term]] = Field(default=None, json_schema_extra = { "linkml_meta": {'domain_of': ['MolecularFunctionDescriptor', 'CoreFunction']} })
+    substrates: Optional[list[Term]] = Field(default=None, description="""The molecules this activity acts on, when the molecular function does not already say so (`has input` in GO-CAM). For an enzyme, its substrates. For a transcription coactivator or corepressor, the DNA-binding transcription factors it works through, as UniProtKB accessions; the genes those factors control are not its substrates. In a module, the same partner goes in the function's `targets`.""", json_schema_extra = { "linkml_meta": {'domain_of': ['MolecularFunctionDescriptor', 'CoreFunction']} })
     in_complex: Optional[Term] = Field(default=None, description="""The protein-containing complex (GO:0032991 descendant) that this gene product is an active unit of. Use this — not locations — for complex membership (e.g. ribosome, spliceosome, EMC, signal peptidase complex).""", json_schema_extra = { "linkml_meta": {'bindings': [{'binds_value_of': 'id',
                        'obligation_level': 'REQUIRED',
                        'range': 'GOProteinContainingComplexEnum'}],

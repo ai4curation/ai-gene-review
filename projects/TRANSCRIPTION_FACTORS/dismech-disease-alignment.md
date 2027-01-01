@@ -16,7 +16,44 @@ no core function here to compare with. That is 149 genes, and 148 of them have n
 review at all. Where both sides state an activity, they use the same term in 70 pairs, and
 dismech uses a broader term in 64, mostly GO:0003700 in place of GO:0000981.
 
-No gene review was changed for this page.
+**Agreed since then:** dismech now uses GO:0000981 as its floor and gives the partner of a
+coactivator or corepressor its own node. Here, that partner goes in `substrates`. None of
+the 152 human coregulator core functions recorded one; six now do.
+
+## Where the partner goes
+
+A coactivator or corepressor does not choose its genes. It acts on a transcription factor,
+which does. So the partner is the coregulator's input, and the three resources record it
+like this:
+
+| | Coregulator's partner | Transcription factor's target genes |
+|---|---|---|
+| Gene review | `core_functions[].substrates`, as `UniProtKB:` | Not recorded |
+| Module | `function.targets` on the coregulator's annoton | `function.targets` on the transcription factor's annoton |
+| GO-CAM | `has input` on the coregulator's activity | `has input` on the transcription factor's activity |
+| dismech | A separate node for the partner, with the partner's own activity | `genes:` on the RNA node |
+
+- List a partner only when a source shows the coregulator acting on it. Two or three
+  well-supported partners are enough for a protein with dozens, such as EP300.
+- Use the accession of the DNA-binding protein, not of the complex or the promoter.
+- A dimer partner of a transcription factor is not its substrate. TCF12 is not a substrate
+  of TWIST1.
+
+| Gene | Partner added | Support |
+|---|---|---|
+| CIITA | RFX5 | PMID:10938133 |
+| RFXANK | RFX5 | UniProt subunit text; PMID:10938133 |
+| RFXAP | RFX5 | PMID:20732328, already cited |
+| CREBBP | CREB1, ALX1 | UniProt function text; PMID:12929931, already cited |
+| EP300 | STAT3, HIF1A | PMID:18782771; UniProt subunit text |
+| MRTFA | SRF | UniProt function text and PMID:12397177, already cited |
+
+**Modules.** 7 of 71 coregulator annotons name a target. Five name the transcription
+factor, as in `hif_oxygen_sensing`. Two name DNA and should be checked:
+`beta_catenin_coactivator` in `wnt_signaling` ("TCF/LEF-bound Wnt target promoters") and
+`fri_coactivator` in `vernalization_flc_silencing` ("FLC promoter (via SUF4)"). No module
+covers RFX and CIITA at class II promoters, which `mhc_class_ii_antigen_presentation`
+leaves out on purpose, or TWIST1 and its partners.
 
 ## Why the two should agree
 
@@ -29,6 +66,7 @@ function here turns into a missing or vague mechanism there.
 |---|---|---|
 | Is it a transcription factor, a coregulator or general machinery? | The three classes in the [synthesized guidelines](tf-synthesized-guidelines.md) | Uses the same class; never binds GO:0003700 to a coregulator |
 | Activator or repressor? | GO:0001228 or GO:0001227 only on direct evidence; otherwise GO:0000981 with the process terms | Same, plus a `modifier` for the change in disease |
+| Which transcription factor does a coregulator act on? | `substrates` of the coregulator | Gives the partner its own node |
 | Subunit of a complex? | Own activity in `molecular_function`, shared activity in `contributes_to_molecular_function`, complex in `in_complex` | No "contributes to" relation, so the shared activity goes on a separate node for the complex |
 | Is a GO coregulator annotation enough? | No; it needs a core function | Uses the review's answer over the annotation |
 
@@ -46,6 +84,7 @@ annotation: quote the paper behind it, and apply the participation test as usual
 | TP53 | The review accepts many GO:0000981, GO:0001228 and GO:0003700 rows, but both core functions name only GO:0000976, binding to regulatory DNA. dismech states transcription factor activity. |
 | SKI | On the curated human list of DNA-binding factors, and GO has a direct-assay repressor row (PMID:17469184). The dismech Shprintzen-Goldberg entry treats it as a SMAD corepressor. No human review yet. |
 | BCL11B, CAMTA1 | Core function stops at GO:0003700. Confirm whether the evidence supports GO:0000981. |
+| TWIST1 | Core function covers E-box regulation only. TWIST1 also inhibits the RUNX2 protein (PMID:15030764), which dismech models as its own step. Decide whether that is a second core function (GO:0140416, with RUNX2 as substrate). |
 | IRF9 | Core function names DNA binding, because STAT2 supplies the activation domain. This looks deliberate; dismech should follow it. |
 
 ## Genes to review next
@@ -75,6 +114,10 @@ The full list is `aigr_leads.tsv` in the
 
 ## Plan
 
-- Todo: settle the TP53 core function and review SKI
+- Done: partner rule agreed and applied to the six pilot coactivators
+- Todo: add partners to the other 146 human coregulator core functions, starting with those dismech uses
+- Todo: name the transcription factor in the 64 module annotons that have no target, and check the two that name DNA
+- Todo: consider a module for RFX and CIITA at class II promoters
+- Todo: settle the TP53 and TWIST1 core functions and review SKI
 - Todo: review the ten genes in the table, checking each dismech entry against the result
 - Todo: re-run the dismech audit and update the counts above
