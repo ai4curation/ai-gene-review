@@ -107,8 +107,7 @@ In Figure 5 the phosphatase inhibitor preserved FAK and paxillin phosphorylation
   (Etk/BMX), talin binding.
 - Protein tyrosine phosphatase activity (IMP, PMID:9360983) was modified to tyrosine kinase activity.
   The paper shows FAK phosphorylating Cas, and FAK has no phosphatase domain.
-- UNDECIDED: actin binding (PMID:16803572, abstract silent on FAK); JUN kinase binding (PMID:10925297,
-  abstract describes Jak2, possible JAK/JNK mix-up); two IL-34/macrophage IGI rows (PMID:26754294,
+- UNDECIDED: actin binding (PMID:16803572, abstract silent on FAK); two IL-34/macrophage IGI rows (PMID:26754294,
   abstract silent on FAK); molecular function activator activity (PMID:12467573, structure paper).
 - NEW: peptidyl-tyrosine autophosphorylation (GO:0038083). FAK itself catalyses the Tyr397 step
   (Reactome R-HSA-354073).
@@ -143,3 +142,9 @@ Pulling on fibronectin-coated beads provided an independent test of the phosphor
 For these experiments, the signaling step belongs under the existing integrin-mediated signaling annotation (GO:0007229). Substrate traction correlates with FAK in human cells, and the talin-interface test establishes dependence in mouse fibroblasts. The phenotype of a mutant expressed in those fibroblasts does not establish direct detection by human FAK. An exact-term QuickGO comparison on 2026-12-30 found no GO:0071260 (cellular response to mechanical stimulus) annotation on human PTK2B (Q14289), SRC (P12931) or paxillin (P49023). The separate human L994E durotaxis experiment tests the paxillin interface. [source: PMID:40925952 "Introducing this L994E FAK mutation into human lung fibroblasts significantly impaired durotaxis in vitro (Fig. 4e), confirming its role in mechanosensing."] (Figure 4E) A general response row would add little to the existing kinase and adhesion mechanisms in this review.
 
 Falcon and its Perplexity fallback were unavailable for this session. The evidence assessment above uses the cached primary papers.
+
+## Growth hormone signaling in human neutrophils
+
+Ryu et al. identify the FAK-associated kinase in Figure 5. “Jak2 associates with p125FAK via STAT3 in vivo in human neutrophils.” The reciprocal immunoprecipitations support membership in a complex and leave direct contact unresolved. The BHF-UCL IDA uses GO:0008432, which specifies binding to JUN kinase. This paper assayed Janus kinase 2. [Ryu et al., Figure 5](https://pubmed.ncbi.nlm.nih.gov/10925297/)
+
+The growth hormone receptor signaling row from the same paper has independent experimental support. FAK recovered from hormone-treated neutrophils had increased autophosphorylation activity. This places FAK downstream of the stimulus in these cells and supports retaining GO:0060396 as non-core. [Ryu et al.](https://pubmed.ncbi.nlm.nih.gov/10925297/)
