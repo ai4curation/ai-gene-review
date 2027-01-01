@@ -1876,8 +1876,9 @@ sync-signed-excerpts source *args:
 # places elsewhere. With no arguments it reports; --prune-control-baseline drops
 # entries whose control now places correctly. The file only shrinks.
 [group('QC')]
+[positional-arguments]
 residue-control-baseline *args:
-    uv run python -m ai_gene_review.validation.family_residue_validator {{args}}
+    uv run python -m ai_gene_review.validation.family_residue_validator "$@"
 
 # List kept MF terms whose GO EC class contradicts the protein's UniProt EC
 # (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
