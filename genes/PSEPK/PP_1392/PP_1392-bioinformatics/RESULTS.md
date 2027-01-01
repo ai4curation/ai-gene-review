@@ -2,13 +2,28 @@
 
 PDB 3H2S contains the NADPH-bound LSEI_0698 protein of Lactobacillus casei ATCC 334 expressed in Escherichia coli BL21(DE3)+MAGIC from PET21-23C. The deposited construct has a C-terminal expression tag. Chain A carries NADPH (NDP). Human BLVRB chain A in 1HE4 carries both NADP+ (NAP) and FMN. [3H2S](https://www.rcsb.org/structure/3H2S) · [1HE4](https://www.rcsb.org/structure/1HE4) · [Human BLVRB structure paper](https://pubmed.ncbi.nlm.nih.gov/11224564/)
 
-In the L. casei ATCC 334 complex (3H2S), 21 of 24 NADPH-contacting positions map to PP_1392 and 11 are identical. Three of the four contacts to the adenosine 2′-phosphate retain their identities (Thr9/Thr10, Arg32/Arg33 and Asp33/Asp34), while Lys36 maps to Thr37. The target and LSEI_0698 share 173 occupied PF13460 profile columns with 49 identities.
+In the L. casei ATCC 334 complex (3H2S), 21 of 24 NADPH-contacting positions map to PP_1392 and 11 are identical. The target and LSEI_0698 share 173 occupied PF13460 profile columns with 49 identities. In human BLVRB (1HE4), 23 of 25 NADP+-contacting positions map to PP_1392 and seven are identical. The target and human BLVRB share 168 occupied columns with 40 identities. Of ten human FMN-contacting positions, nine map through the profile and two are identical. The FMN contacts sample one substrate bound by the human enzyme.
 
-In human BLVRB (1HE4), 23 of 25 NADP+-contacting positions map to PP_1392 and seven are identical. Two of the four phosphate contacts are identical (Thr12/Thr10 and Arg35/Arg33), while Arg39 and Arg78 map to Thr37 and Ser74. The target and human BLVRB share 168 occupied columns with 40 identities. Of ten human FMN-contacting positions, nine map through the profile and two are identical. The contact comparison supports conservation of the phosphate pocket more strongly than conservation of the flavin pocket. A conserved arginine supports recognition of a phosphate group. Two of ten contacts in an FMN complex need not represent all interactions with unphosphorylated riboflavin or another CH-NH substrate. The structures allow no estimate of the relative affinities of the two cofactors in KT2440.
+## Adenosine 2′-phosphate contacts
+
+In the L. casei structure, four residues contact the adenosine 2′-phosphate through side chains and zero through the main chain. Three side-chain identities are retained, but only Thr9 and Arg32 of the three residues with side-chain N/O contacts to phosphate oxygen are conserved in PP_1392. In human BLVRB, four residues contact the 2′-phosphate through side chains and zero through the main chain. All four have a side-chain nitrogen or oxygen within 4 Å of a phosphate oxygen. Two are conserved in PP_1392 (Thr12/Thr10 and Arg35/Arg33). The table gives the shortest side-chain heavy-atom distance and the shortest side-chain N/O to phosphate O distance for each residue in chain A. No residue has both a main-chain and a side-chain contact.
+
+| Structure | Reference → PP_1392 | Closest pair (Å) | Closest N/O to O (Å) |
+| --- | --- | --- | --- |
+| 3H2S | Thr9 → Thr10 | OG1–O1X 2.48 | OG1–O1X 2.48 |
+| 3H2S | Arg32 → Arg33 | NH2–O3X 2.87 | NH2–O3X 2.87 |
+| 3H2S | Asp33 → Asp34 | CB–O2X 3.82 | None within 4 Å |
+| 3H2S | Lys36 → Thr37 | NZ–O2X 2.84 | NZ–O2X 2.84 |
+| 1HE4 | Thr12 → Thr10 | OG1–O1X 2.43 | OG1–O1X 2.43 |
+| 1HE4 | Arg35 → Arg33 | NH2–O3X 3.07 | NH2–O3X 3.07 |
+| 1HE4 | Arg39 → Thr37 | CD–O1X 3.22 | NE–O1X 3.90 |
+| 1HE4 | Arg78 → Ser74 | NH2–O1X 2.59 | NH2–O1X 2.59 |
+
+PP_1392 retains one of two basic contacts in 3H2S and one of three in 1HE4. In recombinant human BLVRB, replacing Arg35 with alanine raised the apparent Km for NADPH from 2.4 to 59 µM. This makes the aligned Arg33 relevant, but the human experiment does not test a pocket also lacking the other basic contacts. In 3H2S Asp33 follows the β-strand ending at Val31. PP_1392 Asp34 aligns there, at a potential specificity site for the unphosphorylated adenosine ribose. In 3H2S the only phosphate contact from Asp33 is its Cβ carbon. The aspartate is thus compatible with occupancy by NADPH in that homolog, without supplying a polar contact to the phosphate. Yeast alcohol dehydrogenase provides an independent precedent for an aspartate favoring NAD, in a different protein family. The structures establish which ligands occupy the homologs. The inferred KT2440 function is dinucleotide binding, with NAD(H) and NADP(H) both plausible. [Human BLVRB kinetics](https://pubmed.ncbi.nlm.nih.gov/27897348/) · [Yeast coenzyme specificity](https://pubmed.ncbi.nlm.nih.gov/2054345/)
 
 ## Reproduction
 
-Run the commands below in this directory with the repository environment (PyHMMER 0.12.1). compare_sites.py aligns the current canonical sequences to PF13460.14 and counts protein residues with any heavy atom within 4 Å of a ligand heavy atom in chain A. It maps residues in profile match columns and checks the coordinate residue identities against the reference sequences. The phosphate calculation uses P2B, O1X, O2X and O3X. Target and bacterial sequences are version 1 and human BLVRB is version 3.
+Run the commands below in this directory with the repository environment (PyHMMER 0.12.1). compare_sites.py aligns the current canonical sequences to PF13460.14 and counts protein residues with any heavy atom within 4 Å of a ligand heavy atom in chain A. It maps residues in profile match columns and checks the coordinate residue identities against the reference sequences. The phosphate calculation uses P2B, O1X, O2X and O3X. Protein atoms N, CA, C, O and OXT are main-chain atoms. The polar-contact count requires side-chain N or O within 4 Å of a phosphate oxygen and counts each residue once. Target and bacterial sequences are version 1 and human BLVRB is version 3.
 
 ```sh
 mkdir -p inputs
