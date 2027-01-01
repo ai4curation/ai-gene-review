@@ -3,7 +3,7 @@
 UniProt P55039 (DRG2_HUMAN), Developmentally-regulated GTP-binding protein 2.
 
 ## Family / core function
-DRG2 is a translational GTPase of the TRAFAC class, OBG-HflX-like superfamily, OBG GTPase family (the DRG/Developmentally Regulated GTP-binding protein family) [UniProt SIMILARITY: "Belongs to the TRAFAC class OBG-HflX-like GTPase superfamily. OBG GTPase family."].
+DRG2 is a translational GTPase of the TRAFAC class, OBG-HflX-like superfamily, OBG GTPase family (the DRG/Developmentally Regulated GTP-binding protein family) [source: file:human/DRG2/DRG2-uniprot.txt "Belongs to the TRAFAC class OBG-HflX-like GTPase superfamily. OBG GTPase family."] (UniProt SIMILARITY).
 - UniProt FUNCTION: "Catalyzes the conversion of GTP to GDP through hydrolysis of the gamma-phosphate bond in GTP. When hydroxylated at C-3 of 'Lys-21' by JMJD7, may bind to RNA and play a role in translation."
 - Catalytic activity: GTP + H2O = GDP + phosphate + H+ (RHEA:19669), Mg2+ cofactor [PMID:29915238].
 - DRG GTPases associate with translating ribosomes and partner with DFRP (DRG family regulatory protein) cofactors: DRG2 partners with DFRP2 / RWDD1. The RWDD1 interaction "confers protection to polyubiquitination and proteolytic degradation" (UniProt SUBUNIT, By similarity).

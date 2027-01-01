@@ -11,16 +11,16 @@
 
 ## Sequence
 
-- [RESULTS.md "The donkey GPC3 protein matches human GPC3 at 92.61% identity over 555 paired residues"]
-- [RESULTS.md "The furin-like cleavage site (human R358/S359), the two heparan sulfate attachment serines (human S495, S509) and the GPI-anchor asparagine (human N554) are all conserved in the donkey sequence."]
+- [source: file:EQUAS/GPC3/GPC3-bioinformatics/RESULTS.md "The donkey GPC3 protein matches human GPC3 at 92.61% identity over 555 paired residues"] (RESULTS.md)
+- [source: file:EQUAS/GPC3/GPC3-bioinformatics/RESULTS.md "The furin-like cleavage site (human R358/S359), the two heparan sulfate attachment serines (human S495, S509) and the GPI-anchor asparagine (human N554) are all conserved in the donkey sequence."] (RESULTS.md)
 
 ## Function
 
-- GPI-anchored heparan sulfate proteoglycan [human UniProt "Cell membrane {ECO:0000269|PubMed:14610063}; Lipid-anchor, GPI-anchor"].
-- Wnt: [source: PMID:24496449 "GPC3 stimulates HCC growth by promoting canonical Wnt signaling."]; [human UniProt "Positively regulates the canonical Wnt signaling pathway by binding to the Wnt receptor Frizzled"].
-- Hedgehog: [human UniProt "Negatively regulates the hedgehog signaling pathway when attached via the GPI-anchor to the cell surface by competing with the hedgehog receptor PTC1 for binding to hedgehog proteins"] (by similarity to mouse).
+- GPI-anchored heparan sulfate proteoglycan [source: file:human/GPC3/GPC3-uniprot.txt "Cell membrane {ECO:0000269|PubMed:14610063}; Lipid-anchor, GPI-anchor"] (human UniProt).
+- Wnt: [source: PMID:24496449 "GPC3 stimulates HCC growth by promoting canonical Wnt signaling."]; [source: file:human/GPC3/GPC3-uniprot.txt "Positively regulates the canonical Wnt signaling pathway by binding to the Wnt receptor Frizzled"] (human UniProt).
+- Hedgehog: [source: file:human/GPC3/GPC3-uniprot.txt "Negatively regulates the hedgehog signaling pathway when attached via the GPI-anchor to the cell surface by competing with the hedgehog receptor PTC1 for binding to hedgehog proteins"] (human UniProt) (by similarity to mouse).
 - Processing: [source: PMID:14610063 "This processing is essential for GPC3 modulating Wnt"]; cell movements [source: PMID:14610063 "for supporting embryonic cell movements"].
-- Shedding: [human UniProt "leading to its shedding from the cell surface"].
+- Shedding: [source: file:human/GPC3/GPC3-uniprot.txt "leading to its shedding from the cell surface"] (human UniProt).
 
 ## Review decisions (summary)
 

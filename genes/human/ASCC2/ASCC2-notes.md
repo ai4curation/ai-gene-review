@@ -58,7 +58,7 @@ CONFIRMS / NEW / PROVISIONAL below.
   linkage preference (ITC: monoUb Kd ~57 uM; K63Ub2 ~8.7-10.4 uM; K48Ub2 ~98 uM;
   M1/linear diUb ~400 uM), and N-terminal alpha1-helix residues (E467, S470)
   are required for recruitment to alkylation-damage foci
-  "recognizes adjacent ubiquitins in K63-linked polyubiquitin" (PMID:34971705) (Lombardi 2022). Supports the existing GO:0070530 MODIFY/ACCEPT decisions; no
+  [source: PMID:34971705 "recognizes adjacent ubiquitins in K63-linked polyubiquitin"] (Lombardi 2022). Supports the existing GO:0070530 MODIFY/ACCEPT decisions; no
   change needed, but adds a primary structural reference.
 
 - NEW (ASCC2-ASCC3 scaffold interface; disease principle): A dedicated
@@ -67,7 +67,7 @@ CONFIRMS / NEW / PROVISIONAL below.
   N-terminal arms, and shows somatic cancer mutations at this evolutionarily
   conserved interface reduce ASCC2-ASCC3 affinity -- a "loss of scaffold
   coupling" disease principle rather than loss of helicase catalysis
-  "interaction of DNA repair factors ASCC2 and ASCC3 is affected by somatic cancer mutations" (PMID:33139697) (Jia 2020). This is mechanistic context for the
+  [source: PMID:33139697 "interaction of DNA repair factors ASCC2 and ASCC3 is affected by somatic cancer mutations"] (Jia 2020). This is mechanistic context for the
   ASCC2-ASCC3 interaction (relevant to the GO:0005515 MARK_AS_OVER_ANNOTATED
   decision on PMID:29997253) and to GO:1990391 DNA repair complex. Does not
   change actions; supports representing the interaction via complex/process

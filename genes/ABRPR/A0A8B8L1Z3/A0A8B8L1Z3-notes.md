@@ -32,8 +32,7 @@ This re-review did not open or use any ProtNLM2 prediction file.
 
 ### Literature on the relatives
 - Harris et al. 2018 [source: PMID:30523112 "Ectopic recruitment of DNAJ1 enhanced gene transcription in plants, yeast, and mammals."]: SUVH1 and SUVH3 bind methylated DNA and
-  recruit DNAJ1/DNAJ2 ["DNAJ1 and DNAJ2 lack any discernible methyl-binding domain, but they
-  are robustly associated with SUVH1 and SUVH3"].
+  recruit DNAJ1/DNAJ2 [source: PMID:30523112 "DNAJ1 and DNAJ2 lack any discernible methyl-binding domain, but they are robustly associated with SUVH1 and SUVH3"].
 - Zhao et al. 2019 [source: PMID:30589221 "We demonstrate that the SUVH-SDJ complex components have transcriptional activation activity."].
 - Park et al. 2011 [source: PMID:21700722 "EMF1-EIP9 heterodimers were localized in the nucleus"] [source: PMID:21700722 "EMF1-EIP1, EMF1-EIP6 and EMF1-EIP9 heterodimers were localized in the nucleus"] (abstract wording): eip9 mutants flower early. This is an organismal phenotype and is not
   transferred.

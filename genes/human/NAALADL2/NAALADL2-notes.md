@@ -23,12 +23,9 @@ under scrutiny — but were strengthened as below.
   weaker FUNCTION line ("May be catalytically inactive").
 - **Added the foundational gene paper** PMID:15168106 (Tonkin et al. 2004, Hum Genet;
   fetched full text) as a reference: 1.37 Mb gene at 3q26.3 severed by a CdLS-associated
-  translocation, no CdLS point mutations found ["Mutation screening of NAALADL2 in a panel
-  of CdLS patient DNA samples failed to identify patient-specific mutations"]; homology to
+  translocation, no CdLS point mutations found [source: PMID:15168106 "Mutation screening of NAALADL2 in a panel of CdLS patient DNA samples failed to identify patient-specific mutations"]; homology to
   NAALADase/GCPII and transferrin receptors is low (25–27% identity); expression strongest
-  in kidney and placenta ["strongest expression in kidney and placenta; embryonic
-  expression was largely confined to duodenal and stomach endoderm, mesonephros,
-  metanephros and pancreas"]. Description expanded accordingly.
+  in kidney and placenta [source: PMID:15168106 "strongest expression in kidney and placenta; embryonic expression was largely confined to duodenal and stomach endoderm, mesonephros, metanephros and pancreas"]. Description expanded accordingly.
 
 ### Independent residue check of the pseudoenzyme claim (recorded in the family review)
 

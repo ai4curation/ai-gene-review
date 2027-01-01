@@ -62,8 +62,7 @@ the revertant leaves *smaller* HA. Both constructs degrade HA. So wild-type NMR 
 is a functioning hyaluronidase whose activity the ancestral residue would increase.
 The substitution arose in the NMR/DMR ancestor
 [source: PMID:38052795 "Interestingly, an amino acid replacement A284G occurred in the ancestor of NMR and DMR that overlapped with the strongest positive selection sites A284K identified in SNM and EM (Fig. 3c)."] and lies in the catalytic domain
-[*"All the positively selected sites are located in the GHF domain, which is
-responsible for the hydrolase activity and HA degradation."*]. This is a **quantitative
+[source: PMID:38052795 "All the positively selected sites are located in the GHF domain, which is responsible for the hydrolase activity and HA degradation."]. This is a **quantitative
 attenuation of a retained molecular function**, exactly the case the brief says must
 not be converted into a `REMOVE`.
 
@@ -107,8 +106,7 @@ directly examined."*
 
 The Nature 2013 paper does contain Hyal2 experiments — an overexpression construct that
 abolishes the cancer-resistance phenotype
-[*"naked mole-rat cells expressing H-Ras V12 and SV40 LT and shRNA to HAS2 or
-overexpressing Hyal2 formed tumors in mice"*] and an anti-Hyal2 antibody in the
+[source: PMID:23783513 "naked mole-rat cells expressing H-Ras V12 and SV40 LT and shRNA to HAS2 or overexpressing Hyal2 formed tumors in mice"] and an anti-Hyal2 antibody in the
 antibody list. But the Methods say what was expressed:
 
 > *"Human Hyal2 cDNA was amplified from pCMV6-HYAL2 (sc117754 OriGene)"* [PMID:23783513]
@@ -138,8 +136,7 @@ accumulation in NMR tissues."*
 
 **What it constrains for Hyal2, positively:** it supplies an alternative, better-evidenced
 explanation for the degradation half of the vHMM-HA phenotype
-[*"Naked mole-rats (NMRs) accumulate abundant high-molecular weight hyaluronan (HA) in
-their tissues, suggesting decreased HA degradation."*]. Because the deficit has a
+[source: PMID:39009271 "Naked mole-rats (NMRs) accumulate abundant high-molecular weight hyaluronan (HA) in their tissues, suggesting decreased HA degradation."]. Because the deficit has a
 documented owner elsewhere, the pressure to explain it by inactivating HYAL2 disappears.
 Combined with §2, the NMR degradation deficit looks like TMEM2 loss (plus sharply reduced
 HYAL1 in heart and kidney, PMID:38052795) on a background of a mildly attenuated but

@@ -56,20 +56,16 @@ coordinates), the classic LTTR / target-operon arrangement.
 ## Experimental function of HpdR (from PMID:28496205)
 
 - PpHpdR/PhpdH is highly 3-HP-inducible in heterologous hosts
-  ["PpHpdR/P hpdH are orthogonal and highly inducible by 3-HP in E. coli (12.3- and 23.3-fold,
-  respectively) and Cupriavidus necator (51.5- and 516.6-fold, respectively)"].
+  [source: PMID:28496205 "PpHpdR/P hpdH are orthogonal and highly inducible by 3-HP in E. coli (12.3- and 23.3-fold, respectively) and Cupriavidus necator (51.5- and 516.6-fold, respectively)"].
 - A conserved 40-nt promoter element is needed for HpdR-mediated activation
-  ["a conserved 40-nucleotide sequence in the hpdH promoter, which plays a key role in HpdR-mediated
-  transcription activation"].
-- Direct DNA binding: ["we confirmed in vitro binding of HpdR to the native hpdH promoter region by EMSA"].
+  [source: PMID:28496205 "a conserved 40-nucleotide sequence in the hpdH promoter, which plays a key role in HpdR-mediated transcription activation"].
+- Direct DNA binding: [source: PMID:28496205 "we confirmed in vitro binding of HpdR to the native hpdH promoter region by EMSA"].
   Binding occurs without inducer, suggesting negative autoregulation (inferred, not tested)
-  ["Protein-DNA complex formation occurs even under uninduced conditions likely indicating that HpdR
-  is involved in negative autoregulation of hpdR transcription"].
+  [source: PMID:28496205 "Protein-DNA complex formation occurs even under uninduced conditions likely indicating that HpdR is involved in negative autoregulation of hpdR transcription"].
 - Effector range: 3-HP, and both enantiomers of 3-hydroxybutyrate
-  ["show that it is also induced by both enantiomers of 3-hydroxybutyrate"]; levulinic acid also
+  [source: PMID:28496205 "show that it is also induced by both enantiomers of 3-hydroxybutyrate"]; levulinic acid also
   induces in KT2440 [source: PMID:34508142 "HpdR/PhpdH by 3HP or LA"].
-- Phylogenetic grouping: ["Interestingly, HpdR belongs to group VI, which includes only a few
-  LysR-type proteins."]
+- Phylogenetic grouping: [source: PMID:28496205 "Interestingly, HpdR belongs to group VI, which includes only a few LysR-type proteins."]
 - PP_0056 (BetA-I) and PP_0057 are strongly induced on 1,4-butanediol vs glucose
   [source: PMID:32256468 "These include the GMC family oxidoreductase PP_0056 (BetA-I, along with its associated transporter PP_0057)"], consistent with a 3-hydroxyacid-responsive control of the
   PP_0056-0057 unit (4-hydroxybutyrate is a BDO oxidation intermediate), though HpdR's role there was

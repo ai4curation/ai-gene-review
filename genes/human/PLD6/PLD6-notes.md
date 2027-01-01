@@ -33,12 +33,10 @@ Evidence on the human protein:
   activity. Full text not available to me, so the assay details are not checked.
 - Huang et al. 2011 (PMID:21397848, full text): a PA sensor translocates to
   mitochondria when wild-type, but not H156N or Delta39 cytosolic, MitoPLD is
-  overexpressed ["However, increasing MitoPLD expression to cause PA production
-  induced sensor translocation to the aggregated mitochondria"]. This shows
+  overexpressed [source: PMID:21397848 "However, increasing MitoPLD expression to cause PA production induced sensor translocation to the aggregated mitochondria"]. This shows
   catalysis-dependent PA at the mitochondrial surface; the substrate is not measured
   in this paper, which cites Choi 2006 for cardiolipin. The same paper states the
-  lab could not detect nuclease activity ["As previously reported, we were unable to
-  demonstrate nuclease activities for MitoPLD"].
+  lab could not detect nuclease activity [source: PMID:21397848 "As previously reported, we were unable to demonstrate nuclease activities for MitoPLD"].
 - Zhang et al. 2016 (PMID:26711011): MIGA1/2 stabilize MitoPLD and its dimer;
   UniProt cites it for the catalytic activity (abstract does not describe the assay).
 - Chen et al. 2026 (PMID:41640016): NME3 interacts with PLD6 to generate PA from
@@ -47,14 +45,10 @@ Evidence on the human protein:
 Evidence against / complicating:
 
 - Ipsaro et al. 2012 (PMID:23064227, full text): recombinant soluble dimeric mouse
-  PLD6 (mZuc) showed no cardiolipin hydrolysis by TLC or SRM-MS ["no significant
-  changes in cardiolipin or PA were observed when comparing buffer controls to either
-  wild-type or catalytically inactive mZuc proteins"]; structure resembles PLD-family
+  PLD6 (mZuc) showed no cardiolipin hydrolysis by TLC or SRM-MS [source: PMID:23064227 "no significant changes in cardiolipin or PA were observed when comparing buffer controls to either wild-type or catalytically inactive mZuc proteins"]; structure resembles PLD-family
   nucleases more than phospholipases. Caveat: the construct lacked the TM anchor.
 - Baba et al. 2014 (PMID:24599962, full text): MS lipidomics of mitochondria from
-  MitoPLD-overexpressing HeLa cells showed no PA change ["However, lipid analysis by
-  mass spectrometry failed to show significant changes in the PA content of
-  mitochondria upon overexpression of MitoPLD"].
+  MitoPLD-overexpressing HeLa cells showed no PA change [source: PMID:24599962 "However, lipid analysis by mass spectrometry failed to show significant changes in the PA content of mitochondria upon overexpression of MitoPLD"].
 - Nishimasu et al. 2012 (PMID:23064230): fly and mouse Zuc are ssRNA endonucleases
   producing 5'-monophosphate ends; Voigt et al. 2012 (PMID:23086923): narrow
   ss-nucleic-acid groove at the dimer interface.
@@ -71,8 +65,7 @@ core molecular function.
 ### Single-strand-specific endonuclease (GO:0016891)
 
 - Human PLD6 (aa 36-252) purified and assayed as a nuclease (Philip et al. 2017,
-  PMID:28063496, Frohman lab) ["The nuclease activity of human PLD6, which is
-  sequence independent, can be visualized..."].
+  PMID:28063496, Frohman lab) [source: PMID:28063496 "The nuclease activity of human PLD6, which is sequence independent, can be visualized..."].
 - Mouse/fly orthologs: ssRNA/ssDNA endonuclease, 5' phosphate products, active-site
   mutants lose piRNAs in vivo (PMID:23064230, PMID:23064227); Zuc cleaves at
   consensus motifs in a silkworm cell-free system (PMID:31996847).

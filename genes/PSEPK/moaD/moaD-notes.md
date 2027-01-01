@@ -8,6 +8,6 @@
 - Support cleaned: dropped the UniProt protein-name (DE, ARBA) quote, the ARBA-derived SUBUNIT
   quotes from the PSEPK MoeB/MoaE records and the self-citing GOA table; replaced with PANTHER and
   NCBIfam family lines, the PubMed-tied SUBUNIT line of E. coli MoaD, and PMID:17223713
-  ["which in its active form contains a transferrable sulfur in the form of a thiocarboxylate group"].
+  [source: PMID:17223713 "which in its active form contains a transferrable sulfur in the form of a thiocarboxylate group"].
 - No KT2440 experiment exists; all statements are ortholog/family inferences.
 - Core MF: GO:0097163.

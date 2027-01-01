@@ -7,8 +7,7 @@ that catalyses the ATP-dependent, Mg2+-requiring phosphorylation of
 HMG-CoA reductase in the cytosolic mevalonate/isoprenoid pathway (Rhea:RHEA:17065).
 
 - Catalytic activity + function established by recombinant-enzyme kinetics and
-  mutagenesis: [source: PMID:9325256 "cDNA encoding human mevalonate kinase has been overexpressed and the recombinant enzyme isolated. This stable enzyme is a dimer of 42-kDa subunits"]; catalytic base Asp-204 ["support assignment of a
-  crucial catalytic role to Asp-204"]; Glu-193 implicated in liganding the MgATP
+  mutagenesis: [source: PMID:9325256 "cDNA encoding human mevalonate kinase has been overexpressed and the recombinant enzyme isolated. This stable enzyme is a dimer of 42-kDa subunits"]; catalytic base Asp-204 [source: PMID:9325256 "support assignment of a crucial catalytic role to Asp-204"]; Glu-193 implicated in liganding the MgATP
   cation.
 - Ser-146 catalytic/ATP-orienting role and disease-relevant T243:
   [source: PMID:11278915 "V(max) for S146A is diminished by 4000-fold"], and the

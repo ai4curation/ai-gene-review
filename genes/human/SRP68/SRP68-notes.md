@@ -61,5 +61,5 @@ Biallelic SRP68 variants -> severe congenital neutropenia (SCN10) [PMID:32273475
 ## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
 
 - Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095 curated from PMID:28369529), EXP (PMID:28369529), TAS (PMID:10618370).
-- PMID:28369529 (full text): ["Both wild-type SRP72 and SRP68 showed uniform coincidence with an ER marker"]; F590L loses ER co-localization. PMID:10618370: GFP-SRP68 ["SRP68 also accumulated in the ER, consistent with its affinity for the ER-bound SRP receptor."]. Both are tagged/overexpressed constructs, consistent with the textbook SRP cycle.
+- PMID:28369529 (full text): [source: PMID:28369529 "Both wild-type SRP72 and SRP68 showed uniform coincidence with an ER marker"]; F590L loses ER co-localization. PMID:10618370: GFP-SRP68 [source: PMID:10618370 "SRP68 also accumulated in the ER, consistent with its affinity for the ER-bound SRP receptor."]. Both are tagged/overexpressed constructs, consistent with the textbook SRP cycle.
 - Outcome: all three stay ACCEPT (core, recruited pool where the targeting hand-over happens; AMBRA1 precedent). No TM or signal peptide, so root only.

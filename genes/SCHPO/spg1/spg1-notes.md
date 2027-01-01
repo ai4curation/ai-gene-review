@@ -26,21 +26,18 @@ Abstract-only caches (curators read the full text; I did not): PMID:9203579, 974
   Cdc2; extra Cdc7 bypasses Spg1; Spg1-Cdc7 co-IP and two-hybrid [source: PMID:9203579 "Spg1p and Cdc7p can be coimmunoprecipitated from cell extracts, and interact in the two-hybrid system."].
 - Biochemistry [PMID:9742395]: purified Spg1 binds and hydrolyses GTP; Byr4 alone inhibits
   GTP dissociation and hydrolysis; Byr4 + Cdc16 = two-component GAP; Cdc16 alone inactive;
-  specific (no effect on seven Ypt GTPases) ["Byr4 and Cdc16 form a two-component GAP for
-  the Spg1 GTPase."]. Deep research: >2/min combined dissociation+hydrolysis with Byr4-Cdc16
+  specific (no effect on seven Ypt GTPases) [source: PMID:9742395 "Byr4 and Cdc16 form a two-component GAP for the Spg1 GTPase."]. Deep research: >2/min combined dissociation+hydrolysis with Byr4-Cdc16
   vs ~0.2/min alone.
 - Localisation and nucleotide-state asymmetry [source: PMID:9420333 "We demonstrate that Spg1p localizes to the spindle pole body in interphase and to both spindle poles during mitosis."] [source: PMID:9420333 "Spg1p activity is required for localization of Cdc7p in vivo but not for its kinase activity in vitro."]; GDP-Spg1-preferring antiserum: GTP-Spg1 predominates in mitosis when Cdc7 is on the SPB; Cdc7 asymmetry [source: PMID:9420333 "may be mediated by inactivation of Spg1p on one spindle pole"]. Byr4 sits on SPBs lacking Cdc7; Byr4 overexpression displaces Spg1 and Cdc7
   from SPBs [source: PMID:10799520 "In contrast, Byr4 overexpression prevented Spg1 and Cdc7 localization to SPBs."].
 - Anchoring: Sid4-Cdc11 scaffold; Cdc11 N-terminus binds Spg1 (Morrell 2004, PMID:15062098,
   in UniProt SUBUNIT, not cached). Cached Cdc11 papers: "Spg1p, Sid2p, and Mob1p are detected
   at the SPB throughout the cell cycle" [PMID:12546793].
-- Etd1 [PMID:19736319, full text]: binds Spg1 directly in vitro ["MBP-Etd1 (but not MBP) was
-  specifically pulled down by GST-Spg1"]; partially activated spg1 allele suppresses etd1Δ;
+- Etd1 [PMID:19736319, full text]: binds Spg1 directly in vitro [source: PMID:19736319 "MBP-Etd1 (but not MBP) was specifically pulled down by GST-Spg1"]; partially activated spg1 allele suppresses etd1Δ;
   Etd1 needed for full Spg1 activation in late anaphase when spindle elongation brings the SPB
   to cell tips; "Spg1 is active at just one of the two SPBs during cytokinesis."; Etd1 loss
   from the half-cell with active Spg1 triggers Spg1 inactivation after ring constriction.
-  GEF status open ["Although a GAP for Spg1 is known, no GEF has been identified."; binding
-  persists in excess GppNHp, unlike most GEFs; no co-IP of endogenous proteins].
+  GEF status open [source: PMID:19736319 "Although a GAP for Spg1 is known, no GEF has been identified."] (binding persists in excess GppNHp, unlike most GEFs; no co-IP of endogenous proteins).
 - Meiosis [source: PMID:16787941 "The SIN proteins localise to the spindle pole body in meiosis."];
   SIN mutants complete meiotic divisions but fail to encapsulate nuclei / form spores.
   Network-level phenotype; secondary role.

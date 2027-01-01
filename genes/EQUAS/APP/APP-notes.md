@@ -62,8 +62,7 @@ state this term, for this gene product, at this specificity?
 
 **Wrong-gene donor (GO:0008285).** The only donor is a human IDA assigned by UniProt
 (P05067, PMID:22944668, 2017-04-25). That paper is about the antimicrobial activity of human islet amyloid
-polypeptide (IAPP, amylin) ["Human islet amyloid polypeptide (hIAPP) shows an antimicrobial activity
-towards two types of clinically relevant bacteria."]. Its cached abstract never mentions APP or
+polypeptide (IAPP, amylin) [source: PMID:22944668 "Human islet amyloid polypeptide (hIAPP) shows an antimicrobial activity towards two types of clinically relevant bacteria."]. Its cached abstract never mentions APP or
 amyloid-beta and contains no proliferation assay. The row is now UNDECIDED, with a PROBABLE
 `WRONG_GENE_PRODUCT` source defect on the upstream UniProt row (requested change CHECK; candidate correct
 product IAPP, UniProtKB:P10997, verified by UniProt REST). `genes/human/APP` still ACCEPTs this IDA; that

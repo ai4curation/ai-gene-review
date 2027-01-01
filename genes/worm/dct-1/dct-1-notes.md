@@ -23,9 +23,7 @@ keyword IEAs GO:0006914 and GO:0006915 (GO_REF:0000043).
   LIR-mutant experiment**. The previous description claimed "direct binding to
   LGG-1", which I corrected. GO:0140580 is kept as a NEW proposal, now coded
   ISS rather than IDA.
-- Apoptosis literature: [source: PMID:9824163 "In transiently transfected mammalian cells, ceBNIP3 complexes with CED-9"] and ["CeBNIP3 also efficiently
-  heterodimerizes with the cell death protease proCED-3 by direct binding via
-  the prodomain"]. Cizeau et al. found [source: PMID:11114722 "although ceBNIP3 interacts with CED-9 and CED-3 it kills by a BH3- and caspase-independent mechanism"]. Every experiment in these papers is overexpression in mammalian
+- Apoptosis literature: [source: PMID:9824163 "In transiently transfected mammalian cells, ceBNIP3 complexes with CED-9"] and [source: PMID:9824163 "CeBNIP3 also efficiently heterodimerizes with the cell death protease proCED-3 by direct binding via the prodomain"]. Cizeau et al. found [source: PMID:11114722 "although ceBNIP3 interacts with CED-9 and CED-3 it kills by a BH3- and caspase-independent mechanism"]. Every experiment in these papers is overexpression in mammalian
   cells. I found no in vivo worm study showing dct-1 affects developmental or
   germline apoptosis (web search 2026-10-10 returned none).
 

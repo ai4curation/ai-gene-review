@@ -20,8 +20,7 @@ This review is grounded in the cached UniProt record, the seeded GOA, and cached
   maintains the **guanine nucleotide (GTP) pool** — important in neurons/neural progenitors
   for GTP-dependent translation
   [source: PMID:23911318 "we identify AMPD2 as necessary for guanine nucleotide biosynthesis and protein translation"] (abstract + full text) [source: PMID:23911318 "there was also corresponding decrease in guanine nucleotides"].
-- **Localization:** cytosolic [Reactome R-HSA-76590 "Cytosolic AMP deaminase (AMPD)";
-  GOA cytosol TAS].
+- **Localization:** cytosolic [source: Reactome:R-HSA-76590 "Cytosolic AMP deaminase (AMPD)"] (GOA cytosol TAS).
 
 ## Disease
 

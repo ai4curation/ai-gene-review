@@ -44,12 +44,9 @@ For the FAMILY / paralogs (NOT necessarily THI22):
 Specifically for THI22 (what the primary literature actually says):
 - THI22 is NOT required for thiamine biosynthesis (dispensable; single deletion has no
   thiamine-auxotrophy phenotype in the redundant family context).
-  [UniProt Q06490 FUNCTION "Is not required for thiamine biosynthesis",
-  ECO:0000269|PubMed:10383756]
+  [source: file:yeast/THI22/THI22-uniprot.txt "Is not required for thiamine biosynthesis"] (UniProt Q06490 FUNCTION) (ECO:0000269|PubMed:10383756)
 - No HMP-P kinase activity could be demonstrated for THI22, in contrast to THI20/THI21.
-  [UniProt Q06490 CAUTION "Although highly homologous to the 2 other thiaminase-2 family
-  members THI20 and THI21 in yeast, no hydroxymethylpyrimidine phosphate kinase activity
-  could be demonstrated for this protein", ECO:0000305]
+  [source: file:yeast/THI22/THI22-uniprot.txt "Although highly homologous to the 2 other thiaminase-2 family members THI20 and THI21 in yeast, no hydroxymethylpyrimidine phosphate kinase activity could be demonstrated for this protein"] (UniProt Q06490 CAUTION) (ECO:0000305)
 - THI22 expression is induced by absence of thiamine (like the paralogs).
   [UniProt Q06490 INDUCTION, ECO:0000269|PubMed:10383756]
 

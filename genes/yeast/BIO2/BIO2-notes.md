@@ -2,7 +2,7 @@
 
 ## Identity
 - Biotin synthase, mitochondrial (BioB), EC 2.8.1.6; radical SAM superfamily, biotin synthase family; predicted 16-residue mitochondrial transit peptide; binds a [4Fe-4S] (SAM-binding) and a [2Fe-2S] cluster by similarity [UniProt BIO2 entry, file genes/yeast/BIO2/BIO2-uniprot.txt].
-- Catalyses the last step of biotin synthesis: dethiobiotin -> biotin (sulfur insertion) [UniProt "PATHWAY: Cofactor biosynthesis; biotin biosynthesis; biotin from 7,8-"].
+- Catalyses the last step of biotin synthesis: dethiobiotin -> biotin (sulfur insertion) [source: file:yeast/BIO2/BIO2-uniprot.txt "PATHWAY: Cofactor biosynthesis; biotin biosynthesis; biotin from 7,8-"] (UniProt).
 
 ## Experimental evidence
 - A transposon mutant blocked in the last step of biotin synthesis was disrupted in BIO2 [source: PMID:10525840 "The gene BIO2, encoding a biotin synthase, is shown to be interrupted in this mutant."] (abstract only).

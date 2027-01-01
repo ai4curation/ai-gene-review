@@ -8,17 +8,14 @@ Domains: two FKBP-type PPIase domains (50-138 active; 167-253), three TPR repeat
   heterocomplexes via interaction with HSP90 [source: file:human/FKBP4/FKBP4-uniprot.txt "Immunophilin protein with PPIase and co-chaperone activities. Component of steroid receptors heterocomplexes through interaction with heat-shock protein 90 (HSP90)."].
 - Binds HSP90 via TPR domain; ternary complexes with HSP90/HSP70 and steroid receptors
   (GR/NR3C1, AR, PR, MR/NR3C2). Promotes intracellular trafficking of steroid receptors
-  between cytoplasm and nucleus [uniprot "May play a role in the intracellular trafficking
-  of heterooligomeric forms of steroid hormone receptors between cytoplasm and nuclear
-  compartments."]. FKBP52 is a POSITIVE regulator of GR/AR/PR (contrast FKBP5/FKBP51 which
+  between cytoplasm and nucleus [source: file:human/FKBP4/FKBP4-uniprot.txt "May play a role in the intracellular trafficking of heterooligomeric forms of steroid hormone receptors between cytoplasm and nuclear compartments."] (uniprot). FKBP52 is a POSITIVE regulator of GR/AR/PR (contrast FKBP5/FKBP51 which
   is negative).
 - Recruits dynein motor to receptor-HSP90 complexes, promoting NR3C1 transport to nucleus
-  [uniprot "Interacts with dynein; causes partially NR3C1 transport to the nucleus."].
+  [source: file:human/FKBP4/FKBP4-uniprot.txt "Interacts with dynein; causes partially NR3C1 transport to the nucleus."] (uniprot).
 - PPIase activity controls neuronal growth cones via TRPC1 channel opening
   [source: file:human/FKBP4/FKBP4-uniprot.txt "The isomerase activity controls neuronal growth cones via regulation of TRPC1 channel opening."] (uniprot) (PMID:19945390); F67/D68 mutation reduces catalytic activity toward TRPC1.
 - Regulator of microtubule dynamics by inhibiting MAPT/TAU promotion of microtubule assembly
-  [uniprot "Also acts as a regulator of microtubule dynamics by inhibiting MAPT/TAU ability
-  to promote microtubule assembly."]; C-terminal region (375-458) prevents tubulin polymerization.
+  [source: file:human/FKBP4/FKBP4-uniprot.txt "Also acts as a regulator of microtubule dynamics by inhibiting MAPT/TAU ability to promote microtubule assembly."] (uniprot); C-terminal region (375-458) prevents tubulin polymerization.
 - May have protective role against oxidative stress in mitochondria (shuttles mito->nucleus)
   [source: file:human/FKBP4/FKBP4-uniprot.txt "May have a protective role against oxidative stress in mitochondria."] (uniprot) (PMID:21730050).
 - Inhibited by FK506; binds immunosuppressant FK506 (FKBP = FK506-binding protein).

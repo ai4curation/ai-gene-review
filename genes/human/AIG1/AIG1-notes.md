@@ -122,8 +122,7 @@ cached full text.
 What the paper actually shows is recovery of activity in a 100,000 g membrane pellet
 [source: PMID:27018888 "Both KC01 and JJH260, but not THL or ABC34 also inhibited the FAHFA hydrolase activity of LNCaP cell lysates, which was mostly found in the membrane fraction"] plus six *topology predictors* placing the catalytic residues in TM helices.
 Its only statement resembling a compartment call is explicitly speculative
-["...indicates these enzymes could have evolved to perform hydrolytic chemistry within
-the cell membrane environment"].
+[source: PMID:27018888 "...indicates these enzymes could have evolved to perform hydrolytic chemistry within the cell membrane environment"].
 
 **ADTRP and AIG1 diverge here, and it is the divergence that matters.** ADTRP's
 plasma-membrane call stands independently on PMID:21868574 (imaging + Triton X-114
@@ -134,8 +133,7 @@ whole plasma-membrane claim on this gene rests on a reference that does not make
 
 And the one study that did examine AIG1's localisation places it somewhere else:
 [source: PMID:27040980 "Analyzing the topology of AIG1 in the ER membrane using a protease-protection assay suggested that AIG has five transmembrane domains with a luminal N- and cytosolic C-terminus"], with the functional readout also ER-based
-["AIG1 over-expression slightly increased susceptibility to oxidative stress, which
-correlated with an increased ER Ca(2+) concentration in two different cell lines."].
+[source: PMID:27040980 "AIG1 over-expression slightly increased susceptibility to oxidative stress, which correlated with an increased ER Ca(2+) concentration in two different cell lines."].
 
 I did **not** convert that into an ER annotation. `full_text_available: false` for that
 paper, the abstract does not state the species of the topology construct or the identity
@@ -236,8 +234,7 @@ AIG1 review is self-contained without filing the same request twice.
 - **Retraction / erratum / expression-of-concern.** All eight cited PMIDs were checked via
   `CommentsCorrections/RefType` on each article's own PubMed record (the pubtype query does
   not see Publisher Corrections). One hit: **PMID:21988832 has `ErratumIn: PMID:29254952`**.
-  Read it — it is an author-name correction only ["the authors have noticed that the author
-  name Juncheng Wei was published incorrectly"], with no data change. The interaction row
+  Read it — it is an author-name correction only [source: PMID:29254952 "the authors have noticed that the author name Juncheng Wei was published incorrectly"], with no data change. The interaction row
   is unaffected. Seven others clean.
 - **Reference projection test.** QuickGO by reference: PMID:27018888 annotates
   **8 annotations over exactly 2 entities** (Q9NVV5, Q96IZ2) × 4 terms. That is

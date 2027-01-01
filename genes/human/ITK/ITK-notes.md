@@ -48,10 +48,10 @@ Report: `ITK-deep-research-falcon.md` (completed in this session, ~20 min). Used
 Adopted (traced to primary papers, cached and quoted):
 - PLCG1 substrate selection by phosphotyrosine-independent docking of PLCG1 SH2C onto the ITK kinase domain.
   The report cites a 2008 PhD thesis (Min); the peer-reviewed papers are PMID:17439160, PMID:19955438
-  ["phosphorylation of PLC-gamma1 by Itk requires a direct, phosphotyrosine-independent interaction between the Src homology 2 (SH2) domain of PLC-gamma1 and the kinase domain of Itk"]
+  [source: PMID:19955438 "phosphorylation of PLC-gamma1 by Itk requires a direct, phosphotyrosine-independent interaction between the Src homology 2 (SH2) domain of PLC-gamma1 and the kinase domain of Itk"]
   and PMID:23219468 (docking surface = acidic G-helix patch on ITK). Added to core function 1.
 - Human ITK p.Q17X with CD4 lymphopenia and absent iNKT cells: PMID:25061172
-  ["illustrating that the absence of iNKT-cells is a primary phenotype of ITK deficiency"]. Added to NKT row (still non-core) and description.
+  [source: PMID:25061172 "illustrating that the absence of iNKT-cells is a primary phenotype of ITK deficiency"]. Added to NKT row (still non-core) and description.
 - ITK-Ca2+ switch between Th17 and Treg-like cells (mouse): PMID:39042726. Added as support on the cytokine
   production row, kept non-core (necessity, mouse).
 

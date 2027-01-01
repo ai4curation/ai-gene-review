@@ -211,8 +211,7 @@ is in `suggested_experiments`.
 
 ## Finding 7 — the T-tubule contradiction that dissolved on checking
 
-Initial read: `GO:0030315 T-tubule` NAS from `PMID:17185750` ["In normal skeletal muscle, dysferlin
-and AHNAK colocalize at the sarcolemmal membrane and T-tubules."] is flatly contradicted by
+Initial read: `GO:0030315 T-tubule` NAS from `PMID:17185750` [source: PMID:17185750 "In normal skeletal muscle, dysferlin and AHNAK colocalize at the sarcolemmal membrane and T-tubules."] is flatly contradicted by
 [source: PMID:20833135 "In contrast, no AHNAK expression was detected in the T-tubule system."], and the
 later paper used AHNAK1- and AHNAK2-specific antibodies while the earlier did not — a textbook
 paralogue cross-reactivity artefact.

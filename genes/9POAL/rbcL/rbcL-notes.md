@@ -17,8 +17,7 @@ two molecules of 3-phosphoglycerate (3-PGA) [source: file:9POAL/rbcL/rbcL-unipro
 ### 2. Oxygenase Activity (Photorespiration)
 RuBisCO also catalyzes an oxygenase reaction where O2 competes with CO2 at the same active site, 
 cleaving RuBP into 2-phosphoglycolate and 3-PGA. This initiates the photorespiratory pathway 
-[UniProt P0C512: "the oxidative fragmentation of the pentose substrate in the photorespiration process. 
-Both reactions occur simultaneously and in competition at the same active site"].
+[source: file:9POAL/rbcL/rbcL-uniprot.txt "the oxidative fragmentation of the pentose substrate in the photorespiration process. Both reactions occur simultaneously and in competition at the same active site"] (UniProt P0C512).
 
 ### 3. Enzyme Structure
 - Form I RuBisCO: heterohexadecamer (L8S8) - 8 large subunits (rbcL) and 8 small subunits (rbcS)

@@ -41,7 +41,7 @@ GAT2 substrate; in the GAA study, creatine [source: PMID:29175673 "creatine, a s
 
 ## Tissue / physiology
 
-Expressed in liver, kidney, lung, testis, brain (leptomeninges) [UniProt "Expressed in brain, kidney, lung, liver and testis"; PMID:17502375 "GAT-2 mRNA is present in human"]. GAT-2 is "primarily expressed in the liver, kidney, and other peripheral tissues such as the testis, retina, and lungs" [source: PMID:22932902 "primarily expressed in the liver, kidney, and other peripheral tissues"]. Peripheral GABAergic homeostasis rather than synaptic reuptake is its principal role.
+Expressed in liver, kidney, lung, testis, brain (leptomeninges) [source: file:human/SLC6A13/SLC6A13-uniprot.txt "Expressed in brain, kidney, lung, liver and testis"] (UniProt) [source: PMID:17502375 "GAT-2 mRNA is present in human"]. GAT-2 is "primarily expressed in the liver, kidney, and other peripheral tissues such as the testis, retina, and lungs" [source: PMID:22932902 "primarily expressed in the liver, kidney, and other peripheral tissues"]. Peripheral GABAergic homeostasis rather than synaptic reuptake is its principal role.
 
 ### Blood-brain barrier
 GAT-2 is reported at the leptomeningeal/BBB interface; [source: PMID:22932902 "enriched at the BBB and might thus be a candidate transporter"] for translocation of 5-ALA through the BBB (from the authors' own mRNA data). The GOA "transport across blood-brain barrier" (GO:0150104) row is NAS and cites a general BBB review (PMID:30280653) that does not itself name SLC6A13; the better-supported source is PMID:22932902. The barrier/leptomeningeal role is plausible but peripheral to the core symport function → KEEP_AS_NON_CORE.

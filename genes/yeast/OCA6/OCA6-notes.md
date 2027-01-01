@@ -30,7 +30,7 @@ NASEKVARVS SVSNSLPKLK FHSM                               (201-224)
   ECO:0000255 PROSITE-ProRule PRU00160 — i.e. a rule/profile prediction, NOT experimental).
 - The catalytic P-loop of PTP/DSP enzymes (and of the PFA-DSP family specifically) is the **CX5R** signature:
   the nucleophilic Cys, then five residues, then an invariant Arg that binds the substrate phosphate.
-  [CDD PFA-DSP family: "C x x x x x R" active site, 7 residue positions — https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=350351]
+  [CDD PFA-DSP family; not in our copy: C x x x x x R; active site, 7 residue positions — https://www.ncbi.nlm.nih.gov/Structure/cdd/cddsrv.cgi?uid=350351]
 - **Inline finding: OCA6 has NO intact CX5R motif.** Region around the predicted catalytic Cys is
   `...HYP C(110) YMH C(114) TNGELI I(120) I(121) S...`. Taking Cys114 as the nucleophile, positions 115–120 are
   `T-N-G-E-L-I`; the P-loop +6 position (where the invariant catalytic Arg must sit) is **Ile120, not Arg**.
@@ -73,8 +73,7 @@ NASEKVARVS SVSNSLPKLK FHSM                               (201-224)
    working in a shared pathway rather than providing unique catalysis.
 5. **SGD phenotype survey (large-scale):** oca6Δ shows decreased oxidative-stress resistance, decreased chemical
    resistance, abnormal chemical-compound accumulation, decreased competitive fitness, vacuolar morphology
-   abnormalities. [SGD locus S000002474, https://www.yeastgenome.org/locus/S000002474 — SGD summarizes
-   "biological role is unknown"; molecular function ND].
+   abnormalities. [SGD locus S000002474, https://www.yeastgenome.org/locus/S000002474 — SGD summarizes; not in our copy: biological role is unknown; molecular function ND].
 6. **OCA "complex".** Transcriptional profiles of oca1/oca2/oca3(SIW14)/oca5/oca6 deletion strains are highly
    similar and there is evidence for physical interactions among OCA proteins — hence the "OCA complex" framing.
    [web summary of high-throughput yeast complex/chemical-stress mapping; PMID:22282571 (Hillenmeyer et al. /

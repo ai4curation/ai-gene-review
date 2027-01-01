@@ -4,8 +4,7 @@
 Human CHEK1 encodes checkpoint kinase 1, a 476-aa serine/threonine-protein kinase (EC 2.7.11.1)
 of the CAMK group with an N-terminal catalytic domain (~res 1–265) and a C-terminal autoinhibitory
 regulatory region (AIR). The isolated kinase domain is ~20-fold more active than full-length CHK1,
-consistent with C-terminal autoinhibition [CHEK1-deep-research-falcon.md, chen2000; UniProt DOMAIN
-"The autoinhibitory region (AIR) inhibits the activity of the kinase domain"]. Not to be confused
+consistent with C-terminal autoinhibition [source: file:human/CHEK1/CHEK1-uniprot.txt "The autoinhibitory region (AIR) inhibits the activity of the kinase domain"] (UniProt DOMAIN; also chen2000 in CHEK1-deep-research-falcon.md). Not to be confused
 with CHEK2/Chk2 or the unrelated Csk-homologous tyrosine kinase (MATK/"CHK").
 
 ## Core function

@@ -20,13 +20,8 @@ capillary endothelium (blood–brain barrier), retina, breast and other tissues.
 
 ## Mechanism / molecular function
 
-- Na(+)-independent organic anion transport. [UniProt O94956 CC:FUNCTION, "Mediates
-  the Na(+)-independent transport of steroid sulfate conjugates and other specific organic
-  anions"]; [source: PMID:18501590 "uptake of DHEA-S by OATP2B1 was Na(+)-independent"].
-- Anion exchange / counter-anion efflux (secondary active, electroneutral). [UniProt
-  O94956 CC:FUNCTION, "most likely involves an anion exchange, coupling the cellular uptake
-  of organic substrate with the efflux of an anionic compound"; "Hydrogencarbonate/HCO3(-)
-  acts as a probable counteranion that exchanges for organic anions"]; [source: PMID:19129463 "OATP/Oatp-mediated substrate transport is paralleled by bicarbonate efflux"].
+- Na(+)-independent organic anion transport. [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "Mediates the Na(+)-independent transport of steroid sulfate conjugates and other specific organic anions"] (UniProt O94956 CC:FUNCTION); [source: PMID:18501590 "uptake of DHEA-S by OATP2B1 was Na(+)-independent"].
+- Anion exchange / counter-anion efflux (secondary active, electroneutral). [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "most likely involves an anion exchange, coupling the cellular uptake of organic substrate with the efflux of an anionic compound"] (UniProt O94956 CC:FUNCTION) [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "Hydrogencarbonate/HCO3(-) acts as a probable counteranion that exchanges for organic anions"]; [source: PMID:19129463 "OATP/Oatp-mediated substrate transport is paralleled by bicarbonate efflux"].
 - pH dependence (stimulated at acidic pH). [source: PMID:14610227 "we observed an increase in V(max) with decrease of pH from 7.4 to 5.0"]; [source: PMID:19129463 "a low extracellular pH stimulated transport activity"]. A conserved His in TM3 (His-136) is implicated in pH sensitivity
   (UniProt DOMAIN; PMID:19129463). Note: transport is NOT a classic proton-coupled symport
   in the MCT sense and is Na(+)-, Cl(-)- and glutathione-independent [source: PMID:14610227 "OATP-B-mediated uptake of estrone-3-sulfate was independent of sodium, chloride, bicarbonate, or glutathione"].
@@ -64,8 +59,7 @@ capillary endothelium (blood–brain barrier), retina, breast and other tissues.
 - Sertoli cell basal membrane (blood–testis barrier). [PMID:35307651].
 - Intestinal enterocyte: UniProt flags the apical vs basolateral localization as uncertain.
   Kobayashi et al. report apical [source: PMID:12724351 "OATP-B was immunohistochemically localized at the apical membrane of intestinal epithelial cells in humans"]; Keiser et al. report
-  basolateral [source: PMID:28408210 "Our data provide evidence for a basolateral localization of OATP2B1"]. [UniProt CC:CAUTION "The enterocyte localization of SLCO2B1/OATP2B1 remains
-  uncertain"]. Both apical and basolateral GO rows are therefore retained.
+  basolateral [source: PMID:28408210 "Our data provide evidence for a basolateral localization of OATP2B1"]. [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "The enterocyte localization of SLCO2B1/OATP2B1 remains uncertain"] (UniProt CC:CAUTION). Both apical and basolateral GO rows are therefore retained.
 - Brain capillary endothelium (BBB). [source: PMID:25132355 "OATP2B1 is expressed in endothelial cells of brain capillaries"].
 
 ## Protein–protein interactions (C-terminal PDZ motif)

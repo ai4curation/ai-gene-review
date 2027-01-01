@@ -43,12 +43,9 @@ Nothing about its biochemistry. The record is:
 - **Expression only.** The one paper that studies this gene specifically is
   PMID:34621289 (Xiao et al. 2021, guard-cell-enriched GDSL lipases). It is a
   promoter-GUS / localisation / mutant survey of 19 GGLs. For GGL19 it reports
-  expression and nothing else: ["Ten members (GGL6, GGL8, GGL9, GGL13, GGL16,
-  GGL19, GGL22, GGL23, GGL26, and GGL29) were highly expressed in cotyledons"],
-  ["five GGLs (GGL5, GGL14, GGL17, GGL19, and GGL23) were also expressed in
-  trichomes"], ["GGL19 was expressed in filaments and sepals"], and
-  dehydration-repressed: ["the expression levels of GGL5, GGL6, GGL16, GGL19,
-  GGL22, GGL23, and GGL29 were downregulated"]. GGL19 was **not** among the 13
+  expression and nothing else: [source: PMID:34621289 "Ten members (GGL6, GGL8, GGL9, GGL13, GGL16, GGL19, GGL22, GGL23, GGL26, and GGL29) were highly expressed in cotyledons"],
+  [source: PMID:34621289 "five GGLs (GGL5, GGL14, GGL17, GGL19, and GGL23) were also expressed in trichomes"], [source: PMID:34621289 "GGL19 was expressed in filaments and sepals"], and
+  dehydration-repressed: [source: PMID:34621289 "the expression levels of GGL5, GGL6, GGL16, GGL19, GGL22, GGL23, and GGL29 were downregulated"]. GGL19 was **not** among the 13
   GGLs whose subcellular localisation was tested, and **not** among the mutants
   phenotyped (those were GGL7, GGL14, GGL22, GGL26).
 

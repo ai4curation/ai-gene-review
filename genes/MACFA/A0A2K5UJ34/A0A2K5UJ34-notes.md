@@ -26,7 +26,7 @@ ProtNLM2 prediction files were not opened or used.
 
 ### Literature
 - Xu et al. 2015 [PMID:25860617], full text now cached (re-fetched from PMC during this review):
-  ttc39c morphants have fewer/shorter KV cilia ["both the number and length of the KV cilia were significantly reduced in the ttc morphants"],
+  ttc39c morphants have fewer/shorter KV cilia [source: PMID:25860617 "both the number and length of the KV cilia were significantly reduced in the ttc morphants"],
   paralysed pronephric cilia (5.6 Hz vs 42.2 Hz), abnormal otoliths and randomized heart tubes;
   body curvature rescued by MO-resistant mRNA. TTC39C "showed weak association with IFT144 and IFT139,
   two subunits of IFT-A". Localization unknown: "the antibody did not work for immunostaining".

@@ -3,7 +3,7 @@
 ## 2026-08-11
 
 - Q88J05 is reviewed UniProt UreB/PP_2844, the 105-aa beta structural chain of
-  the UreABC complex [`ureB-uniprot.txt`, "Urease subunit beta"].
+  the UreABC complex [source: file:PSEPK/ureB/ureB-uniprot.txt "Urease subunit beta"].
 - The historical review at `86cf4fd8e9` was used only for comparison. Its
   complex membership survives current review, but the individual `enables`
   qualifier for urease activity does not.

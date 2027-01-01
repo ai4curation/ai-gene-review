@@ -49,8 +49,7 @@ DNA) and the TLR3/TLR4-TRIF pathway.
 ## Apoptosis (secondary, non-transcriptional role)
 - On mitochondria IRF3 can act in a transcription-independent apoptotic pathway: recruited
   by TOMM70:HSP90AA1 and forming a TOMM70:HSP90AA1:IRF3:BAX complex to induce apoptosis
-  [IRF3-uniprot.txt FUNCTION: "is recruited by TOMM70:HSP90AA1 to mitochondrion and forms
-  an apoptosis complex TOMM70:HSP90AA1:IRF3:BAX inducing apoptosis (PubMed:25609812)"].
+  [source: file:human/IRF3/IRF3-uniprot.txt "is recruited by TOMM70:HSP90AA1 to mitochondrion and forms an apoptosis complex TOMM70:HSP90AA1:IRF3:BAX inducing apoptosis (PubMed:25609812)"] (FUNCTION).
 - The active form of IRF-3 induces cell death in macrophages [source: PMID:16846591 "the active form of IRF-3 led to induction of cell death"].
 - PBLD study links IRF3 to virus-triggered mitochondrial apoptosis (K313/315-dependent,
   separable from transcriptional S385/386 function) [source: PMID:39362857 "PBLD mediates virus-triggered mitochondrial apoptosis through its dependence on IRF3 (K313/315)... facilitated virus-induced apoptosis by recruiting the Puma protein to the mitochondria via IRF3."].

@@ -61,7 +61,7 @@ Upheld: GO:0030155 regulation of cell adhesion (adhesion proteins are lost from 
 added the row. CRISPR alleles that express only one isoform show nothing for CED-4L
 [source: PMID:39383227 "the absence of CED-4L did not cause any detectable ectopic VC cell death or maternal-effect lethality on its own nor did it suppress the VC cell survival phenotype of ced-9(n3377) mutants"], and the authors conclude they are "unable to attribute any endogenous
 function to the CED-4L isoform". That paper also frames the older result as overexpression
-["Because a long isoform of CED-4 can prevent cell death when overexpressed"]. A `NEW` row needs a
+[source: PMID:39383227 "Because a long isoform of CED-4 can prevent cell death when overexpressed"]. A `NEW` row needs a
 higher bar than this, so:
 
 - the `NEW` GO:0043066 row for isoform P30429-1 is removed;

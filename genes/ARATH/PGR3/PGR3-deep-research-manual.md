@@ -28,7 +28,7 @@ chloroplast", 8 hits, 2026-10-28).
 ## sRNA footprints (Zhelyazkova et al. 2012, PMID:22156165, full text)
 - The PGR3 binding site upstream of petL is represented by a small RNA footprint, the
   hallmark of protein-mediated protection of processed 5' termini by P-class PPR
-  proteins ["the binding site of PGR3, a PPR protein that stabilizes the petL 5′-terminus in Arabidopsis (14,29), is represented by an sRNA in these same datasets"].
+  proteins [source: PMID:22156165 "the binding site of PGR3, a PPR protein that stabilizes the petL 5′-terminus in Arabidopsis (14,29), is represented by an sRNA in these same datasets"].
 
 ## Additional targets (Rojas et al. 2018, PMID:30125002, full text)
 - PGR3 also binds the rpl14-rps8 intercistronic region, stabilizing a processed 3' end

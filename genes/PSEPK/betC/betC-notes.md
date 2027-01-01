@@ -3,8 +3,7 @@
 ## Evidence boundary
 
 KT2440 BetC (Q88RQ2; PP_0077) is assigned EC 3.1.6.6 and the exact
-choline-sulfatase family signature [`betC-uniprot.txt`, "EC=3.1.6.6";
-"InterPro; IPR017785; Choline-sulfatase."]. The KT2440 genetic study found
+choline-sulfatase family signature [source: file:PSEPK/betC/betC-uniprot.txt "EC=3.1.6.6"] [source: file:PSEPK/betC/betC-uniprot.txt "InterPro; IPR017785; Choline-sulfatase."]. The KT2440 genetic study found
 that a `betC` mutant accumulated intact choline-O-sulfate but could not use it
 as carbon or nitrogen, supporting a central role in utilization rather than
 uptake or osmoprotection [source: PMID:17116241 "This mutant still accumulated intact COS but failed to use this compound as carbon or nitrogen source."].

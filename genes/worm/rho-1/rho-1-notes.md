@@ -9,14 +9,12 @@
 ## Curation decisions worth flagging
 
 - GO:0032794 GTPase activating protein binding (IPI PMID:22363657, with rhgf-2/Q22354):
-  RHGF-2 is a RhoGEF ["RHGF-2 RhoGEF activity is specific to the C. elegans RhoA homolog
-  RHO-1 as determined by direct binding, GDP/GTP exchange" PMID:22363657]. No GO term for
+  RHGF-2 is a RhoGEF [source: PMID:22363657 "RHGF-2 RhoGEF activity is specific to the C. elegans RhoA homolog RHO-1 as determined by direct binding, GDP/GTP exchange"]. No GO term for
   "guanyl-nucleotide exchange factor binding" exists, and binding to its own GEF is part of
   the G protein cycle (GO:0003925). Row removed as wrong term; source defect recorded
   (WormBase).
 - GO:0019901 protein kinase binding (IPI PMID:16391233, with dgk-1): DGK-1 is a
-  diacylglycerol (lipid) kinase ["this pathway requires binding of Rho to the DAG kinase
-  DGK-1" PMID:16391233]. Modified to GO:0019900 kinase binding; source defect recorded.
+  diacylglycerol (lipid) kinase [source: PMID:16391233 "this pathway requires binding of Rho to the DAG kinase DGK-1"]. Modified to GO:0019900 kinase binding; source defect recorded.
   The worm seed for the IBA protein kinase binding row (WB:WBGene00004357) likely derives
   from this mis-termed row, but ortholog seeds (ROCK binding by RhoA) keep the IBA plausible.
 - GO:0005829 cytosol is_active_in (IBA): worm RHO-1 is mostly membrane/cytoskeleton

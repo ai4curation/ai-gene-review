@@ -38,8 +38,7 @@ specificity phosphatase 18" in title, plus targeted searches), October 2026.
 - PMID:18385140 (full text): endogenous DSP18 in gradient-purified rat kidney mitochondria
   (ER marker calreticulin removed), immunogold EM inside mitochondria; subfractionation puts
   it in mitoplast/SMP fractions; trypsin-sensitive in mitoplasts but protected in SMPs; removed
-  by alkaline (not salt) wash. Conclusion ["these results suggest that DSP18 is a mitochondrial
-  IMS protein, which is peripherally associated with the IM predominantly along the cristae"].
+  by alkaline (not salt) wash. Conclusion [source: PMID:18385140 "these results suggest that DSP18 is a mitochondrial IMS protein, which is peripherally associated with the IM predominantly along the cristae"].
 - Internal targeting signal (aa 95-141 of the human/mouse numbering used there); N-terminal
   tags block import, explaining earlier nuclear/cytoplasmic reports from N-tagged constructs
   [source: PMID:18385140 "However, these were overexpression experiments utilizing N-terminal tags which have been shown to commonly disrupt the localization of mitochondrial proteins"].

@@ -20,8 +20,8 @@ publications in `publications/` and a PubMed search ("gck-1 elegans", 6 hits, Oc
   disorganized oogenesis, loss of rachis and increased germ cell apoptosis, independent of the DNA
   damage checkpoint. Loss of GCK-1 increases activated MPK-1 (isoform a) in pachytene; gck-1
   phenotypes depend on MAPK pathway components. GCK-1 N-terminus binds MPK-1a in vitro via an ERK
-  docking site ["These data indicate that GCK-1 and MPK-1 can directly interact through an ERK docking site in the GCK-1 N-terminus"].
-  GCK-1 acts in the germline ["indicating that GCK-1 functions in the germline"].
+  docking site [source: PMID:19826475 "These data indicate that GCK-1 and MPK-1 can directly interact through an ERK docking site in the GCK-1 N-terminus"].
+  GCK-1 acts in the germline [source: PMID:19826475 "indicating that GCK-1 functions in the germline"].
 
 ## Excretory canal and STRIPAK
 - Lant et al. 2015 [PMID:25743393] (abstract only): CCM-3 localizes to the apical membrane of the

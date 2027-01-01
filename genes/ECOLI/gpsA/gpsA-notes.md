@@ -38,17 +38,14 @@ the *sn*-3 stereocentre every bacterial glycerophospholipid backbone carries.
 both cofactor reactions as right-to-left (DHAP reduction)
 [source: file:ECOLI/gpsA/gpsA-uniprot.txt "PhysiologicalDirection=right-to-left"]; Vmax is 78 for
 NADPH-dependent DHAP reduction against 0.47 µmol/min/mg for NADP(+)-dependent G3P oxidation,
-~165-fold [ibid. "Vmax=78 umol/min/mg enzyme for the NADPH-dependent dihydroxyacetone",
-"Vmax=0.47 umol/min/mg enzyme for the NADP(+)-dependent sn-glycerol"]; the enzyme is
-allosterically inhibited by G3P, its *product* in the reductive direction [ibid. "Is
-allosterically inhibited by G3P, the product of"]; and the genetics is decisive — the G3P
+~165-fold [source: file:ECOLI/gpsA/gpsA-uniprot.txt "Vmax=78 umol/min/mg enzyme for the NADPH-dependent dihydroxyacetone"] [source: file:ECOLI/gpsA/gpsA-uniprot.txt "Vmax=0.47 umol/min/mg enzyme for the NADP(+)-dependent sn-glycerol"]; the enzyme is
+allosterically inhibited by G3P, its *product* in the reductive direction [source: file:ECOLI/gpsA/gpsA-uniprot.txt "Is allosterically inhibited by G3P, the product of"]; and the genetics is decisive — the G3P
 auxotrophs were selected in a strain *already unable* to catabolise G3P aerobically
 [source: PMID:4591941 "from a strain which cannot aerobically catabolize G3P. The auxotrophy resulted"]. Losing gpsA causes a requirement for G3P, not a failure to use it. Catabolism of
 G3P in *E. coli* runs through the flavin-linked GlpD (aerobic) and GlpABC (anaerobic)
 systems, which are different proteins in a different family.
 
-The reverse oxidation is real in vitro [ibid. "Can also catalyze the reverse reaction in
-vitro"] but under this project's standing standard — in vivo biology, not in vitro
+The reverse oxidation is real in vitro [source: file:ECOLI/gpsA/gpsA-uniprot.txt "Can also catalyze the reverse reaction in vitro"] but under this project's standing standard — in vivo biology, not in vitro
 promiscuity — it is not a function.
 
 **Dual cofactor use** is genuine and roughly equal: KM 3.4 µM for NADPH, 165 µM for NADP(+),

@@ -12,8 +12,7 @@ labels/aspects/obsolescence were verified directly against the QuickGO REST API.
 ## Verified biology (from UniProt Q96HY7 + PMID:29191460)
 - DHTKD1 = **2-oxoadipate dehydrogenase complex component E1 (E1a / OADH-E1)**, a
   thiamine-diphosphate (ThDP)-dependent enzyme; paralog of OGDH (E1o).
-  [UniProt: "2-oxoadipate dehydrogenase (E1a) component of the 2-oxoadipate
-  dehydrogenase complex (OADHC)"]
+  [source: file:human/DHTKD1/DHTKD1-uniprot.txt "2-oxoadipate dehydrogenase (E1a) component of the 2-oxoadipate dehydrogenase complex (OADHC)"] (UniProt)
 - Catalyzes the **irreversible oxidative decarboxylation of 2-oxoadipate (alpha-
   ketoadipate)** to a glutaryl intermediate that is transferred to the lipoyl group of
   the shared E2 (DLST); overall complex product is glutaryl-CoA + CO2. First / rate-

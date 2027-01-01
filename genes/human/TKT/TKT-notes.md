@@ -18,9 +18,7 @@ NADPH regeneration by feeding excess pentoses back into glycolytic intermediates
 ## Provenance for key assertions
 
 - Function / catalytic activity / ThDP-dependent two-carbon transfer:
-  [UniProt P29401 FUNCTION, "Catalyzes the transfer of a two-carbon ketol group from a
-  ketose donor to an aldose acceptor, via a covalent intermediate with the cofactor
-  thiamine pyrophosphate"]; catalytic activity RHEA:10508, EC 2.2.1.1.
+  [source: file:human/TKT/TKT-uniprot.txt "Catalyzes the transfer of a two-carbon ketol group from a ketose donor to an aldose acceptor, via a covalent intermediate with the cofactor thiamine pyrophosphate"] (UniProt P29401 FUNCTION); catalytic activity RHEA:10508, EC 2.2.1.1.
 - Structure / cofactor / mode of action:
   [source: PMID:20667822 "The crystal structure of human transketolase (TKT), a thiamine diphosphate (ThDP) and Ca(2+)-dependent enzyme that catalyzes the interketol transfer between ketoses and aldoses as part of the pentose phosphate pathway"]. Homodimer; Km values for
   xylulose-5-P/ribose-5-P reported.

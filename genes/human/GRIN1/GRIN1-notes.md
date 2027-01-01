@@ -18,9 +18,7 @@
 
 - Human NMDAR1 expressed in oocytes has the properties of the NMDA receptor [source: PMID:7679115 "Expression in Xenopus oocytes demonstrated that the single protein encoded by the cloned cDNA possesses the electrophysiological and pharmacological properties characteristic of the NMDA receptor, including Ca2+ permeability, voltage-dependent Mg2+ block, and inhibition by selective antagonists such as Zn2+ and channel blockers"].
 - Currents need glycine [source: PMID:7685113 "Oocytes injected with cRNA synthesized from the hNR1 cDNA express glutamate and NMDA-activated currents in the presence of glycine"].
-- GluN1 carries the glycine site, GluN2 the glutamate site [UniProt Q05586 DOMAIN, "The ligand-binding
-  domain (LBD) binds to glycine (GluN1 and GluN3 subunits) and glutamate (GluN2 subunits) and control
-  opening of the channel gate"].
+- GluN1 carries the glycine site, GluN2 the glutamate site [source: file:human/GRIN1/GRIN1-uniprot.txt "The ligand-binding domain (LBD) binds to glycine (GluN1 and GluN3 subunits) and glutamate (GluN2 subunits) and control opening of the channel gate"] (UniProt Q05586 DOMAIN).
 - Receptors are heterotetramers [source: PMID:36309015 "NMDARs are glycine- and glutamate-gated ion channels that exist as heterotetramers composed of obligatory GluN1 and GluN2(A-D) and/or GluN3(A-B)"].
 - With GluN3, GluN1 forms glycine-gated channels [source: PMID:38598639 "Uniquely, NMDARs composed of GluN1 and GluN3 are activated exclusively by glycine"] [source: PMID:11823786 "NR3A or NR3B co-assembles with NR1 to form excitatory glycine receptors that are unaffected by glutamate or NMDA"].
 - GluN1 is needed for GluN2 ER exit and depends on GluN2 for synaptic accumulation [source: PMID:15317856 "GluRepsilon/NR2 subunits strictly require the GluRzeta1/NR1 subunit to exit from endoplasmic reticulum (ER) to the cell surface in vitro and to the postsynapse in vivo"] [source: PMID:15317856 "the GluRzeta1 subunit, by itself, is virtually unable to accumulate at postsynaptic sites, regardless of C-terminal forms"].

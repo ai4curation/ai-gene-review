@@ -16,7 +16,7 @@ Provenance:
 - [source: PMID:19595721 "Furthermore, SLX4 enhances the nuclease activity of SLX1, MUS81, and XPF."]
 - [source: PMID:19596235 "Human SLX4 forms a multiprotein complex with the ERCC4(XPF)-ERCC1, MUS81-EME1, and SLX1 endonucleases and also associates with MSH2/MSH3 mismatch repair complex, telomere binding complex TERF2(TRF2)-TERF2IP(RAP1), the protein kinase PLK1 and the uncharacterized protein C20orf94."]
 - [source: PMID:19596235 "unlike other endonucleases associated with SLX4, the SLX1-SLX4 module promotes symmetrical cleavage of static and migrating Holliday junctions (HJs), identifying SLX1-SLX4 as a HJ resolvase. Thus, SLX4 assembles a modular toolkit for repair of specific"]
-- UniProt FUNCTION: [Q8IY92 "Regulatory subunit that interacts with and increases the activity of different structure-specific endonucleases."]
+- UniProt FUNCTION: [source: file:human/SLX4/SLX4-uniprot.txt "Regulatory subunit that interacts with and increases the activity of different structure-specific endonucleases."] (Q8IY92)
 - [source: PMID:21240275 "SLX4 is a multidomain scaffold protein interacting with three distinct nucleases SLX1, ERCC4/XPF-ERCC1, and MUS81-EME15–7. While the SLX4-SLX1 interaction is largely responsible for the Holliday junction resolvase activity seen in the complex, SLX4 can also stimulate the activity of ERCC4/XPF and MUS81 nucleases, both of which have been previously implicated in the processing of interstrand crosslinks (ICLs)8."]
 
 ## Domains (UniProt Q8IY92 feature table)

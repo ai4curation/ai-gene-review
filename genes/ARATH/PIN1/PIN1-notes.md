@@ -94,8 +94,7 @@ review:
 
 - Disambiguation: the target is the Arabidopsis PIN-FORMED1 auxin transporter (Q9C6B8,
   At1g73590), not the animal PIN1 prolyl isomerase; the 2022 cryo-EM study explicitly
-  references Q9C6B8 ["demonstrates PIN1-mediated auxin (IAA) efflux and inhibitor (NPA)
-  binding, matching the UniProt record provided"].
+  references Q9C6B8 [source: file:ARATH/PIN1/PIN1-deep-research-falcon.md "demonstrates PIN1-mediated auxin (IAA) efflux and inhibitor (NPA) binding, matching the UniProt record provided"].
 - Core MF: PIN1 "exports auxin from the cytosol toward the apoplast" via "a defined
   intracellular binding pocket that coordinates IAA" (apo/IAA-bound/NPA-bound inward-facing
   states); IAA Kd = 83 ± 10 µM vs NPA Kd = 0.15 ± 0.08 µM (ITC, pH 7.0), NPA a competitive
