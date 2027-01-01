@@ -499,9 +499,17 @@ pentaheme nitrite reductases, which are not wires. The authors report the same o
 
 [source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes, implying that this arrangement is an optimal path for efficient electron transfer"]
 
-They draw the opposite inference from it, reading the shared arrangement as evidence that it
-is an efficient transfer path rather than as a limit on what the arrangement can tell you.
-The conclusion below is this project's, not theirs.
+That observation is the authors' own and it does cut against the arrangement being
+wire-specific, which is why it belongs here. What they infer from it is a different question
+from ours: they read the recurrence as showing the arrangement is an efficient path, where
+this project asks what the arrangement can distinguish.
+
+Where the two genuinely part is one step earlier, and the authors are explicit about it:
+
+[source: PMID:37290436 "given the quaternary structure of the ECNs and the highly conserved heme packing, it is very likely that the two archaeal ECNs function in long-distance electron transfer"]
+
+That is reading activity off packing, which is the inference this project has measured and
+rejects. The conclusion below is this project's, not theirs.
 So the geometry places these proteins in the class structurally while establishing nothing
 about the activity, and both reviews record the conductivity as a `knowledge_gaps` entry with
 a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
