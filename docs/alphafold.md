@@ -108,7 +108,7 @@ segment gets a `membrane_placement` row saying that, beside its
 | `context` | Criterion | What the model did |
 |---|---|---|
 | `own_ordered_block` | the longer ordered flank inside the block is < 40 residues | placed the segment apart from any folded body — what an anchor looks like |
-| `shared_ordered_block` | two or more annotated membrane segments overlap the block | placed them together, as it would a polytopic membrane domain |
+| `shared_ordered_block` | two or more annotated membrane segments belong to the block, each overlapping it more than any other | placed them together, as it would a polytopic membrane domain |
 | `within_larger_block` | the only segment in a block, with ≥ 40 ordered residues on the longer side | placed the segment inside a block big enough to fold |
 | `not_in_ordered_block` | no ordered block covers the segment | is not confident enough there to place it at all |
 | `out_of_range` | — | does not reach the segment |
@@ -116,9 +116,15 @@ segment gets a `membrane_placement` row saying that, beside its
 Each row carries the block (`block_start`/`block_end`), its ordered residues on
 each side of the segment (`ordered_before`/`ordered_after`), `segments_in_block`
 and `segments_in_entry`, `linker_before`/`linker_after`, and a `comment` stating
-the reading. The 40-residue threshold is smaller than the smallest domains in SCOP
-or CATH, so the call errs towards reading a block as folded; the **longer** flank
-decides, because a side too short to fold says nothing about the other one.
+the reading. `segments_in_block` counts the segments the block *holds* — the ones
+it overlaps more than any other block does — so a segment edging a residue or two
+across the boundary is not counted twice. A segment the model covers only part of
+carries `clipped: true` with `assessed_start`/`assessed_end`, as a
+`feature_confidence` row does, and its pLDDT and flanks are then measured over the
+covered part alone, which the `comment` says. The 40-residue threshold is smaller
+than the smallest domains in SCOP or CATH, so the call errs towards reading a block
+as folded; the **longer** flank decides, because a side too short to fold says
+nothing about the other one.
 
 `linker_before`/`linker_after` are not adjacency. Both span lists need a run of
 five residues, so a stretch crossing the cutoff every few residues yields no span

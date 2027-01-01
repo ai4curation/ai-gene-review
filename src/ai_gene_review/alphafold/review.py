@@ -262,11 +262,18 @@ def _membrane_comment(row: MembranePlacement) -> str:
             "the segment's own evidence rather than a reading against it."
         )
     block = f"{row.block_start}..{row.block_end}"
+    clipped = (
+        f" The model covers only {row.assessed_start}..{row.assessed_end} of the "
+        "segment, so the confidence and the ordered flanks are measured over that "
+        "part alone."
+        if row.clipped
+        else ""
+    )
     if row.context is MembraneContext.SHARED_ORDERED_BLOCK:
         return (
             f"Ordered block {block} carries {row.segments_in_block} annotated "
             "membrane segments, so the model places them together, as it would a "
-            "polytopic membrane domain."
+            f"polytopic membrane domain.{clipped}"
         )
     if row.context is MembraneContext.OWN_ORDERED_BLOCK:
         linker = (
@@ -286,13 +293,14 @@ def _membrane_comment(row: MembranePlacement) -> str:
             f"{row.ordered_before} ordered residue(s) before it and "
             f"{row.ordered_after} after: the model places it apart from any "
             f"folded body, which is what an anchor looks like.{linker}{others}"
+            f"{clipped}"
         )
     return (
         f"The segment sits inside ordered block {block}, which keeps "
         f"{row.ordered_before} ordered residue(s) before it and "
         f"{row.ordered_after} after -- enough on both sides to fold. The model "
         "places the segment within a folded block rather than apart from one; "
-        "confidence on the segment itself does not distinguish the two."
+        f"confidence on the segment itself does not distinguish the two.{clipped}"
     )
 
 
@@ -331,6 +339,17 @@ def membrane_placement(
     features = sorted(
         record.of_type(*MEMBRANE_FEATURE_TYPES), key=lambda f: (f.start, f.end)
     )
+    # Resolve every segment's block once. A block's segments are the ones it holds
+    # -- those overlapping it more than any other block -- so the count below is by
+    # identity against this mapping, not by overlap: a segment whose own block is
+    # the next one along can edge a residue or two into this one, and counting that
+    # would flip the reading to polytopic.
+    held_by = {
+        id(feature): _containing_block(
+            spans, max(1, feature.start), min(confidence.length, feature.end)
+        )
+        for feature in features
+    }
     rows: list[MembranePlacement] = []
     for feature in features:
         if feature.end < 1 or feature.start > confidence.length:
@@ -348,7 +367,7 @@ def membrane_placement(
             continue
         lo, hi = max(1, feature.start), min(confidence.length, feature.end)
         mean = round(confidence.mean_over(lo, hi), 2)
-        block = _containing_block(spans, lo, hi)
+        block = held_by[id(feature)]
         if block is None:
             rows.append(
                 MembranePlacement(
@@ -367,17 +386,7 @@ def membrane_placement(
             continue
         before = max(0, lo - block.start)
         after = max(0, block.end - hi)
-        # The segments this block *holds*, not the ones that touch it: a segment
-        # whose own block is the next one along can edge a residue or two into
-        # this one, and counting that would flip the reading to polytopic.
-        sharing = sum(
-            1
-            for other in features
-            if _containing_block(
-                spans, max(1, other.start), min(confidence.length, other.end)
-            )
-            is block
-        )
+        sharing = sum(1 for other in features if held_by[id(other)] is block)
         if sharing > 1:
             context = MembraneContext.SHARED_ORDERED_BLOCK
         elif max(before, after) < MIN_FOLDED_FLANK:

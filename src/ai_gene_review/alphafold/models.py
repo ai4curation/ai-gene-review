@@ -120,8 +120,11 @@ class MembranePlacement:
 
     ``block_start``/``block_end`` are the ordered block the segment overlaps most,
     and ``ordered_before``/``ordered_after`` the block's residues on each side of
-    it. ``linker_before``/``linker_after`` say whether a low-confidence span abuts
-    the block, which is how an anchor separated from the folded body reads.
+    it. ``linker_before``/``linker_after`` say whether a low-confidence span
+    separates the block from the sequence beyond it, reading outwards past spans
+    too short to fold -- not whether one abuts the block, which a blip between the
+    block and the real linker would defeat. An anchor separated from the folded
+    body is what carries such a flag.
     """
 
     feature_type: str
@@ -132,6 +135,8 @@ class MembranePlacement:
     block_end: int | None = None
     ordered_before: int | None = None
     ordered_after: int | None = None
+    #: Membrane segments this block holds: those overlapping it more than any
+    #: other block, so a segment edging across the boundary is not counted twice.
     segments_in_block: int = 0
     #: Membrane segments the whole entry carries. A polytopic protein's confidence
     #: dips between helices, so some of its segments land in blocks of their own;

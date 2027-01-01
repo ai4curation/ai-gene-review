@@ -773,10 +773,14 @@ def test_a_clipped_segment_declares_the_part_the_model_covers():
     emitted = _membrane_dict(row)
     assert emitted["clipped"] is True
     assert (emitted["assessed_start"], emitted["assessed_end"]) == (50, 60)
+    # The comment is the field a reviewer quotes, so it says so too: the flanks it
+    # reports are measured over the covered part alone.
+    assert "covers only 50..60 of the segment" in row.comment
     # A segment the model covers entirely says nothing about clipping.
     (whole,) = membrane_placement(record("M" * 60, [Feature("TRANSMEM", 50, 60)]), conf)
     assert whole.clipped is False
     assert "clipped" not in _membrane_dict(whole)
+    assert "covers only" not in whole.comment
 
 
 def test_a_segment_the_model_is_unsure_of_has_no_block():
