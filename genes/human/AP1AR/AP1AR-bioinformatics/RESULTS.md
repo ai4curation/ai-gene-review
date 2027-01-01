@@ -30,4 +30,4 @@ The table compares all 25 proteins in the PANTHER 19.0 alignment with the canoni
 | STRPU | A0A7M7NHG5 | -CLKSC | QFNSLKTQ | WEADF |
 | HELRO | T1FQF3 | CCER-C | DLEWEHEA | WDNDF |
 
-The W and F of the AP-1 ear motif align in 24 of 25 proteins. The Ciona sequence has A at the W position. The W of the kinesin and Arp2/3 binding site also aligns in 24 of 25 proteins, with S in sea urchin. The leech preserves both tryptophans, the terminal phenylalanine and all three aligned cysteines. The horse and opossum lack an aligned N-terminal cysteine cluster. The comparison tests conservation of sites, not binding affinity or loss of function.
+The AP-1 ear motif retains W260 in 24 of 25 proteins and F264 in all 25 (human numbering). The Ciona sequence has A at the W position. The W of the kinesin and Arp2/3 binding site also aligns in 24 of 25 proteins, with S in sea urchin. The leech preserves both tryptophans, the terminal phenylalanine and all three aligned cysteines. The horse and opossum lack an aligned N-terminal cysteine cluster. The comparison tests conservation of sites, not binding affinity or loss of function.

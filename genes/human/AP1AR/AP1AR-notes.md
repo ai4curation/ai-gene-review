@@ -24,7 +24,9 @@ N-terminal lipidation and γ-adaptin binding perform different steps in recruitm
 
 [source: PMID:21525240 "Strikingly, structures containing Gadkin-GFP frequently but often transiently interacted with Lamp1-positive endo-lysosomes (Figure 8B and Supplemental Movie 6)."]
 
-Fractionation tests the inference that the carrier-associated protein resides in soluble cytosol. HPA058115 independently localizes the protein to the Golgi in U2OS. LIFEdb assigns an expressed fusion to transport vesicles. Its clone-specific image remains unverified. Human antibody imaging, ultrastructure and the coated-vesicle fraction provide separate support for carrier association. The full text of the A431 secretion study also distinguishes transient LAMP1 encounters from residence throughout the late endosome.
+Fractionation tests the inference that the carrier-associated protein resides in soluble cytosol. HPA058115 independently localizes the protein to the Golgi in U2OS. LIFEdb assigns an expressed fusion to transport vesicles. Its clone-specific image remains unverified. Human antibody imaging, ultrastructure and the coated-vesicle fraction provide separate support for carrier association. Neubrand et al. counted endogenous Gadkin in HeLa SA:48 cells. The multivesicular profiles contained internalized gold-BSA after a timed chase. The early and late assignments in Table I lack independent stage markers. [source: PMID:15775984 "Quantification revealed that the majority of all of the 2c18‐gold particles (48.2%) were found on late endocytic structures, with a small number of the total on the TGN (3.6%) and early endosomes (4.3%) (Table I )."]
+
+Laulagnier et al. observed little overlap in fixed cells and frequent transient contacts in the live recordings. LAMP1 cannot distinguish late endosomes from lysosomes. The marker evidence supports the endosome at organelle level.
 
 ## Actin regulation and cell type
 
