@@ -2,7 +2,7 @@
 
 Accession G5EEW9. 8 rows reviewed. Tallies: {'ACCEPT': 2, 'KEEP_AS_NON_CORE': 4, 'TOO_GENERAL': 2}.
 
-Core: MAP kinase scaffold activity promoting LIN-45/Raf activation in Ras/MAPK signaling, non-essentially and redundantly with KSR scaffolds.
+Core: MAP-kinase scaffold activity promoting LIN-45/Raf activation in Ras/MAPK signaling, non-essentially and redundantly with KSR scaffolds.
 
 Key provenance (verbatim, checked against the cached source in this PR or on main; abstract-only where the cache is abstract-only):
 - [source: PMID:16085714 "We find that cnk-1 positively regulates multiple Ras signaling events during development, but, unlike Drosophila CNK, cnk-1 does not appear to be essential for signaling"]
