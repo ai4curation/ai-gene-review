@@ -12,13 +12,9 @@ catalytic activities of long-chain fatty acid beta-oxidation:
 - Long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD), EC 1.1.1.211 (step 3)
 The beta subunit (HADHB) carries the 3-ketoacyl-CoA thiolase (step 4).
 
-[UniProt P40939 DE: "Includes: RecName: Full=Long-chain enoyl-CoA hydratase; Short=LCEH;
-EC=4.2.1.17" and "RecName: Full=Long chain 3-hydroxyacyl-CoA dehydrogenase; Short=LCHAD;
-EC=1.1.1.211"]
+[source: file:human/HADHA/HADHA-uniprot.txt "Includes: RecName: Full=Long-chain enoyl-CoA hydratase; Short=LCEH; EC=4.2.1.17"] (UniProt P40939 DE) [source: file:human/HADHA/HADHA-uniprot.txt "RecName: Full=Long chain 3-hydroxyacyl-CoA dehydrogenase; Short=LCHAD; EC=1.1.1.211"]
 
-[UniProt FUNCTION: "the trifunctional enzyme subunit alpha/HADHA described here carries the
-2,3-enoyl-CoA hydratase and the 3-hydroxyacyl-CoA dehydrogenase activities while the
-trifunctional enzyme subunit beta/HADHB bears the 3-ketoacyl-CoA thiolase activity"]
+[source: file:human/HADHA/HADHA-uniprot.txt "the trifunctional enzyme subunit alpha/HADHA described here carries the 2,3-enoyl-CoA hydratase and the 3-hydroxyacyl-CoA dehydrogenase activities while the trifunctional enzyme subunit beta/HADHB bears the 3-ketoacyl-CoA thiolase activity"] (UniProt FUNCTION)
 
 ## Key experimental evidence
 

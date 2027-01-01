@@ -3,12 +3,12 @@
 DONKEY40 cohort. 33 IEA GOA rows; most are Ensembl Compara (GO_REF:0000107) transfers of human experimental annotations; 4 TreeGrafter rows.
 
 ## Sequence
-- [source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/RESULTS.md "89.47% identity over 836 paired residues"]; signal peptide, ZP-domain disulfides and TM helix conserved (["TRANSMEM Helical: human [788, 809] MY -> donkey [773, 794] MY"]).
+- [source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/RESULTS.md "89.47% identity over 836 paired residues"]; signal peptide, ZP-domain disulfides and TM helix conserved ([source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/RESULTS.md "TRANSMEM Helical: human [788, 809] MY -> donkey [773, 794] MY"]).
 
 ## Function
 - [source: PMID:18184661 "The TGF-beta type III receptor (TbetaRIII or betaglycan) is an abundant cell surface proteoglycan that has been well characterized as a TGF-beta and inhibin receptor."]
 - [source: PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"]
-- Human UniProt: [source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/human-Q03167-uniprot.txt "In gonadotrope cells, acts as an inhibin A coreceptor and regulates follicle-stimulating hormone (FSH) levels and female fertility"]; ["Exists both as a membrane-bound form and as soluble form in serum and in the extracellular matrix."]
+- Human UniProt: [source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/human-Q03167-uniprot.txt "In gonadotrope cells, acts as an inhibin A coreceptor and regulates follicle-stimulating hormone (FSH) levels and female fertility"]; [source: file:EQUAS/TGFBR3/TGFBR3-bioinformatics/human-Q03167-uniprot.txt "Exists both as a membrane-bound form and as soluble form in serum and in the extracellular matrix."]
 - Immune response source: [source: PMID:16886151 "We found significant associations with SNPs in IGF1R and genes of the TGF-beta /BMP pathway (BMP6, TGFBR3, BMPR1A, SMAD6 and SMAD3)."] - association only.
 - ECM assembly / gene expression source: [source: PMID:30729664 "TGFBR3 siRNA could increase fibrosis-related genes expression, along with the Smad1 inactivation and Smad3 activation in HAFs."]
 

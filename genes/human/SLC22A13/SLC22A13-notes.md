@@ -48,9 +48,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
 - **PMID:19282870**: ectopic overexpression of ORCTL3 induces apoptosis specifically in
   transformed/tumor cells (H-ras/v-src NRK, HeLa, HEK293T, prostate lines) but not normal cells,
   via an ER-stress mechanism; the ORCTL3-ECFP fusion localized to **ER, Golgi and plasma
-  membrane** ["This fusion protein was found at the endoplasmic reticulum (ER), the Golgi and the
-  plasma membrane ... indicating that the ORCTL3 protein transport conforms to the known internal
-  route of plasma membrane proteins"]. The authors explicitly state apoptosis is **independent of
+  membrane** [source: PMID:19282870 "This fusion protein was found at the endoplasmic reticulum (ER), the Golgi and the plasma membrane ... indicating that the ORCTL3 protein transport conforms to the known internal route of plasma membrane proteins"]. The authors explicitly state apoptosis is **independent of
   transporter activity** and the ER/Golgi signal is biosynthetic transit of a plasma-membrane
   protein, not functional residence. ORCTL3 is down-regulated in renal carcinomas.
   → ER and Golgi IDA rows reflect overexpressed-fusion transit through the secretory pathway, not
@@ -61,9 +59,7 @@ cation transporter family (TC 2.A.1.19). Chromosome 3p21.3.
   source_defect.
 - **PMID:24769897**: ORCTL3 binds and inhibits **stearoyl-CoA desaturase-1 (SCD1)**, reducing the
   desaturation index (18:1n-9/18:0), as the mechanism of its tumour-specific apoptosis; human
-  ORCTL3 is notably weaker than mouse ORCTL3 ["human ORCTL3 interacted slightly weaker than mouse
-  ORCTL3 with SCD1"; "the degree of cell death attainable with human ORCTL3 remained significantly
-  below the mouse ORCTL3"]. The SCD1 interaction/desaturation-index reduction is a real
+  ORCTL3 is notably weaker than mouse ORCTL3 [source: PMID:24769897 "human ORCTL3 interacted slightly weaker than mouse ORCTL3 with SCD1"] [source: PMID:24769897 "the degree of cell death attainable with human ORCTL3 remained significantly below the mouse ORCTL3"]. The SCD1 interaction/desaturation-index reduction is a real
   measurement but observed under overexpression and is peripheral to the renal transport core →
   KEEP_AS_NON_CORE for GO:0045922 negative regulation of fatty acid metabolic process.
 

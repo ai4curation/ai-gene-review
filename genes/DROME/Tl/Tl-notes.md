@@ -63,4 +63,4 @@ context-specific reuse and are kept as non-core.
 
 ## Falcon deep research (added after it completed)
 
-The Falcon report (file:DROME/Tl/Tl-deep-research-falcon.md) agrees with the curation: ["Toll does not directly bind microbial components; instead, upstream pattern-recognition proteins detect PAMPs"]. It raises no evidence for PRR activity or for vertebrate TLR-pathway terms on Tl. No annotation decisions changed.
+The Falcon report (file:DROME/Tl/Tl-deep-research-falcon.md) agrees with the curation: [source: file:DROME/Tl/Tl-deep-research-falcon.md "Toll does not directly bind microbial components; instead, upstream pattern-recognition proteins detect PAMPs"]. It raises no evidence for PRR activity or for vertebrate TLR-pathway terms on Tl. No annotation decisions changed.

@@ -62,8 +62,7 @@ carries its source.
 - gpr-2 (C38C10.4, chromosome III) has no published gpr-2-specific loss-of-function analysis;
   every functional statement in the literature is about GPR-1/2 jointly. The UniProt entry
   (Q03569) records function, interaction with gpr-1 and localization from the same papers
-  as for gpr-1 [Q03569 CC SUBUNIT "Interacts with gpr-1; gpr-1 forms a complex with lin-5 and
-  GDP-bound goa-1"].
+  as for gpr-1 [source: file:worm/gpr-2/gpr-2-uniprot.txt "Interacts with gpr-1; gpr-1 forms a complex with lin-5 and GDP-bound goa-1"] (Q03569 CC SUBUNIT).
 - The GoLoco motif occupies the same position as in GPR-1 (residues 424-445, PROSITE PS50877),
   so the GPR-1/2 GoLoco peptide used for GDI assays (aa 423-461, PMID:18984596) corresponds to
   this region of either paralog.

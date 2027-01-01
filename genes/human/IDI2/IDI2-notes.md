@@ -24,7 +24,7 @@ created.
   - [source: file:human/IDI2/IDI2-uniprot.txt "MOTIF 225..227"] [source: file:human/IDI2/IDI2-uniprot.txt "Microbody targeting signal"]
   - [source: PMID:17202134 "Both isozymes, IDI1 and IDI2 are localized to the peroxisome by a PTS1-dependent pathway."]
   - Reactome models the isomerase step as cytosolic and notes peroxisomal function is
-    unclear: [file:human/IDI2/..., reactome/R-HSA-191382.md; not found word for word: IPP isomerase may also be located in human peroxisomes but its function there is not clear.] The GOA cytosol annotation (TAS, Reactome:R-HSA-191382) is retained as non-core.
+    unclear: [source: Reactome:R-HSA-191382 "IPP isomerase may also be located in human peroxisomes but its function there is not clear."] (file:human/IDI2/..., reactome/R-HSA-191382.md) The GOA cytosol annotation (TAS, Reactome:R-HSA-191382) is retained as non-core.
 - **Tissue specificity**: Skeletal-muscle-specific in humans (distinguishes IDI2 from
   ubiquitous IDI1). [source: file:human/IDI2/IDI2-uniprot.txt "TISSUE SPECIFICITY: Muscle-specific expression."]; HPA "Tissue enriched (skeletal)".
 - **Regulation**: Independent of IDI1, possibly via PPARalpha. [source: PMID:17202134 "IDI2 is regulated independently from IDI1, by a mechanism that may involve PPARalpha."]

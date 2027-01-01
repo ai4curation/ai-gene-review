@@ -5,8 +5,7 @@ Synonyms: CPP32, Yama, apopain, SCA-1. Heterotetramer of two p17 (large) + p12 (
 
 ## Core identity / molecular function
 - CASP3 is a cysteine-dependent aspartate-directed endopeptidase: cleaves substrates after Asp
-  with strict requirement for Asp at P1 and P4 (preferred motif DxxD-|-). [UniProt CATALYTIC ACTIVITY,
-  "Strict requirement for an Asp residue at positions P1 and P4. It has a preferred cleavage sequence of Asp-Xaa-Xaa-Asp-|-"]
+  with strict requirement for Asp at P1 and P4 (preferred motif DxxD-|-). [source: file:human/CASP3/CASP3-uniprot.txt "Strict requirement for an Asp residue at positions P1 and P4. It has a preferred cleavage sequence of Asp-Xaa-Xaa-Asp-|-"] (UniProt CATALYTIC ACTIVITY)
 - It is the principal effector/executioner caspase of apoptosis. Purified as "apopain" responsible
   for PARP cleavage, derived from proenzyme CPP32; related to ICE and C. elegans CED-3. [source: PMID:7596430 "This enzyme, named apopain, is composed of two subunits ... derived from a common proenzyme identified as CPP32 ... apopain/CPP32 is important for the initiation of apoptotic cell death"]
 - Activated by upstream initiator caspases (CASP8, CASP9, CASP10) and granzyme B; PTM section confirms

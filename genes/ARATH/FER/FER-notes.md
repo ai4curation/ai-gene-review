@@ -13,8 +13,7 @@ and kinase domain (7XDV/W/X/Y, 9UBI) exist.
   FERONIA"; EC=2.7.11.1; PROSITE Ser/Thr kinase family; catalytic activity Rhea
   RHEA:17989 (Ser) and RHEA:46608 (Thr). Active-site proton acceptor at Asp-661;
   ATP-binding K-565 (the K565R mutation abolishes kinase activity).
-  [Q9SCZ4 uniprot: "RecName: Full=Receptor-like protein kinase FERONIA"; "EC=2.7.11.1";
-  "MUTAGEN 565 K->R: Loss of kinase activity."]
+  [source: file:ARATH/FER/FER-uniprot.txt "RecName: Full=Receptor-like protein kinase FERONIA"] (Q9SCZ4 uniprot) [source: file:ARATH/FER/FER-uniprot.txt "EC=2.7.11.1"] [source: file:ARATH/FER/FER-uniprot.txt "K->R: Loss of kinase activity."] (MUTAGEN 565)
 - **Genuine active kinase but with kinase-independent (scaffolding) outputs.**
   FER autophosphorylates (IDA in PMID:17673660; in vitro Thr autophosphorylation
   at T559/T664, PMID:36053485). However, kinase-inactive FER rescues the pollen

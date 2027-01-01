@@ -24,10 +24,7 @@ are officially undetermined (GO ND).
   does not name ICY1; the ICY1-specific phenotype is in the full-text tables (curator
   read full text — do not overrule).
 - **Induction:** [PMID:15843968] ICY1 is induced by amino acid starvation
-  (adhesion-inducing conditions). Abstract: ["adhesion can be induced by starvation
-  for amino acids, and depends on the transcriptional activator of the general amino
-  acid control system, Gcn4p"] and ["Twenty-two novel genes were identified as
-  inducible by amino acid starvation"]. ICY1 is among the induced set (full-text
+  (adhesion-inducing conditions). Abstract: [source: PMID:15843968 "adhesion can be induced by starvation for amino acids, and depends on the transcriptional activator of the general amino acid control system, Gcn4p"] and [source: PMID:15843968 "Twenty-two novel genes were identified as inducible by amino acid starvation"]. ICY1 is among the induced set (full-text
   table). UniProt: "Induced by amino acids starvation."
 - **Abundance:** [PMID:14562106] ~4050 molecules/cell in log-phase SD medium
   (UniProt MISCELLANEOUS). Consistent with a real, moderately expressed protein.

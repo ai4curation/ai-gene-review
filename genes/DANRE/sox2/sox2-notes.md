@@ -75,5 +75,4 @@ Changes after an independent reviewer's findings:
   Pou5f1-only quote with one naming SOX-POU sites ("occupies SOX-POU binding sites before the onset of zygotic
   transcription") and added a FIND_SUPPORT full_text_request, since the abstract never names Sox2.
 - Description "zygotically from about 30% epiboly": not in the cached PMID:16408288 abstract, but verified in
-  the cached full text of PMID:20463883 (Okuda et al. 2010, citing Okuda 2006) ["sox3 and sox19a are activated
-  around the 1000-cell stage, and sox2 around the 30% epiboly (30%E) stage"]. Kept.
+  the cached full text of PMID:20463883 (Okuda et al. 2010, citing Okuda 2006) [source: PMID:20463883 "sox3 and sox19a are activated around the 1000-cell stage, and sox2 around the 30% epiboly (30%E) stage"]. Kept.

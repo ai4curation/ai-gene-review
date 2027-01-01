@@ -15,7 +15,7 @@ Reactome entries.
   carboxylate) that demethylates the C4 methyl group(s) of 4,4-dimethyl and
   4alpha-methylsterols — the oxidative part of C4-demethylation during cholesterol
   biosynthesis, working with NSDHL (C4-decarboxylase/3-dehydrogenase) and SC5D etc.
-  [UniProt Q15800 FUNCTION: "demethylation of 4,4-dimethyl and 4alpha-methylsterols, which can be" subsequently metabolized to cholesterol]
+  [source: file:human/MSMO1/MSMO1-uniprot.txt "demethylation of 4,4-dimethyl and 4alpha-methylsterols, which can be"] (UniProt Q15800 FUNCTION) (subsequently metabolized to cholesterol)
 - Uses Fe cation cofactor (ECO:0000305|PubMed:8663358); electron donor cytochrome b5 in
   RHEA reactions.
 - Also metabolizes the vitamin-D analog eldecalcitol (drug metabolism; PubMed:26038696) —

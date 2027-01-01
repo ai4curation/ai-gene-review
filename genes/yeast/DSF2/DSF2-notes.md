@@ -80,7 +80,7 @@ reasonable placeholder but is not independently corroborated for DSF2.
 1. **Genetic:** dsf2 deletion suppresses (rescues) the temperature-sensitivity of mpt5Δ/puf5Δ,
    and partially suppresses its hydroxyurea sensitivity
    [source: PMID:16328373 "identified dsf1 (YEL070W), dsf2 (YBR007C), sir2, sir3, sir4 and swe1"];
-   [UniProt P38213 DISRUPTION PHENOTYPE "Rescues temperature-sensitivity of MPT5 deletion. Partially suppresses the hydroxyurea (HU) sensitivity of MPT5 deletion."].
+   [source: file:yeast/DSF2/DSF2-uniprot.txt "Rescues temperature-sensitivity of MPT5 deletion. Partially suppresses the hydroxyurea (HU) sensitivity of MPT5 deletion."] (UniProt P38213 DISRUPTION PHENOTYPE).
    Note this is a **suppressor genetic interaction**, i.e. loss of DSF2 compensates for loss of
    the Puf5 RNA-binding protein; it does not define DSF2's own molecular function.
 2. **Localization:** Dsf2-GFP localizes to the **bud tip / bud neck** in unperturbed cells and

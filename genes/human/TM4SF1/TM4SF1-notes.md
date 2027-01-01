@@ -8,7 +8,7 @@ Deep research providers unavailable (no API keys). Notes from UniProt P30408 and
   extracellular loop (EC2, ~115-161) carries the N-glycosylation site and is the epitope of the L6 monoclonal
   antibody, i.e. surface-accessible.
 - [source: PMID:7510285 "This protein contains short NH2- and COOH-terminal hydrophilic domains and four hydrophobic regions, each long enough to span the plasma membrane"].
-- [UniProt P30408 "SUBCELLULAR LOCATION: Membrane; Multi-pass membrane protein. Note=Colocalizes with SDCBP2 in the apical region of the cell"].
+- [source: file:human/TM4SF1/TM4SF1-uniprot.txt "SUBCELLULAR LOCATION: Membrane; Multi-pass membrane protein. Note=Colocalizes with SDCBP2 in the apical region of the cell"] (UniProt P30408).
 - Localization conclusion: plasma membrane (multi-pass), apical in epithelia; EC2 loop exposed at the cell
   surface (antibody/therapeutic target). Not intracellular.
 

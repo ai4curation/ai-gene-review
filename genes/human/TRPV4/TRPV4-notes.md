@@ -84,3 +84,13 @@ at cell contacts. Pressure-clamp stretch currents persisted in Trpv4-null
 patches and were attenuated by Piezo1 knockdown. These assays distinguish
 cell–matrix force transmission from stretch applied to an excised patch.
 [Contact deflection and patch stretch, PMID:28135189](https://pubmed.ncbi.nlm.nih.gov/28135189/)
+
+## TRPV4 in the endothelial response to laminar flow
+
+Hong et al. exposed human aortic endothelial monolayers to unidirectional laminar flow. GCaMP imaging revealed focal calcium signals at the downstream end of aligned cells. Adding GSK205 during imaging suppressed calcium activity. In a separate experiment, TRPV4 siRNA reduced eNOS levels and increased nuclear NF-κB p65 in cells exposed to laminar flow. The genetic perturbation supports IMP for GO:0097700. The study establishes a channel-dependent signaling response and leaves the mechanism of initial channel activation open. [Hong et al., Figures 2 and 5 and Supplemental Figure 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11213468/)
+
+Mendoza et al. also found that TRPV4-specific siRNA reduced endothelial calcium influx evoked by shear. Their cached abstract identifies mouse mesenteric arteries in the vasodilation experiment and TRPV4-transfected HEK-293 cells in the reconstitution experiment. It leaves the species of the siRNA-treated endothelial cells unspecified. The human assignment comes from Hong et al. [Mendoza et al.](https://pubmed.ncbi.nlm.nih.gov/19966050/)
+
+The existing GO:0009612 annotation concerns a viscosity challenge. GO:0097700 specifies laminar fluid shear and vascular endothelial cells. QuickGO places it under GO:0097699 and GO:0071498 and returns no more specific is_a or part_of descendants. The GO-CAM index contains no human TRPV4 activity. Reactome explicitly includes the TRPV4 calcium transport reaction R-HSA-9858800 in the human laminar-flow pathway. [QuickGO term](https://www.ebi.ac.uk/QuickGO/term/GO:0097700) · [Reactome pathway](https://reactome.org/content/detail/R-HSA-9856530)
+
+QuickGO exact-term queries on 2026-12-31 found no human GO:0097700 annotation for TRPV4 or the comparator channels PIEZO1, PKD2 and TRPC1. AKT1 and PDPK1 both carry it by TAS from the same Reactome pathway. The proposed TRPV4 annotation rests on the human endothelial experiment.

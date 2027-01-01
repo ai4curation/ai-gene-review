@@ -106,8 +106,7 @@ differ from the earlier provisional notes:
 
 Deep research: the falcon file has since landed. It is used only as a retrieval aid. Note
 that it names His166 as the catalytic nucleophile, which is the E. coli numbering; the
-human structure paper identifies His186 ["confirming that His186 is the site of
-uridylylation" PMID:27005423], which the review uses.
+human structure paper identifies His186 [source: PMID:27005423 "confirming that His186 is the site of uridylylation"], which the review uses.
 
 Status set to COMPLETE.
 

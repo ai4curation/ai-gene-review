@@ -60,9 +60,9 @@ ProtNLM2 output was not opened or used for this section.
 ### Literature (cached this session)
 
 - PMID:1630447 (Veals 1992, abstract): ISGF3-gamma is the DNA-recognition subunit of ISGF3 and binds DNA
-  sequence-specifically ["ISGF3 gamma serves as the DNA recognition subunit"].
+  sequence-specifically [source: PMID:1630447 "ISGF3 gamma serves as the DNA recognition subunit"].
 - PMID:30143481 (Hernandez 2018, full text): IRF9-deficient human cells form GAF but not ISGF3, lose ISRE
-  binding by EMSA and ISRE-reporter activity; rescued by wild-type IRF9 ["These phenotypes are rescued by wild-type IRF9"].
+  binding by EMSA and ISRE-reporter activity; rescued by wild-type IRF9 [source: PMID:30143481 "These phenotypes are rescued by wild-type IRF9"].
 - PMID:11846981 (Reich 2002 review): IRF9 is regulated by nucleocytoplasmic redistribution.
 - PMID:30826365 (second IRF9-deficient family): no abstract text in cache; listed but not used as support.
 - Deep research: `just deep-research-falcon EQUAS IRF9 --fallback perplexity-lite` failed on 2026-10-21

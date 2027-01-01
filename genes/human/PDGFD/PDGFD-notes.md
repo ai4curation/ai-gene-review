@@ -18,9 +18,7 @@ SUBCELLULAR LOCATION: Secreted) and forms a **disulfide-linked homodimer, PDGF-D
 - Secreted as a **latent** full-length dimer (CUB domain still attached), which cannot
   bind the receptor [source: Reactome:R-HSA-382057 "Novel PDGFs both PDGF-CC and PDGF-DD dimers are secreted as latent factors without removal of the N-terminal CUB domain."].
 - **Activation requires extracellular proteolysis** that removes the CUB domain and
-  unmasks the receptor-binding epitopes [UniProt PTM: "Proteolytic removal of the
-  N-terminal CUB domain releasing the core domain is necessary for unmasking the
-  receptor-binding epitopes of the core domain."]. Plasmin and urokinase plasminogen
+  unmasks the receptor-binding epitopes [source: file:human/PDGFD/PDGFD-uniprot.txt "Proteolytic removal of the N-terminal CUB domain releasing the core domain is necessary for unmasking the receptor-binding epitopes of the core domain."] (UniProt PTM). Plasmin and urokinase plasminogen
   activator (uPA) are implicated [Reactome:R-HSA-382061; PMID:15988036].
 - Cleavage sites are after Arg-247/Arg-249; the R247A/R249A double mutant abolishes
   activation [UniProt MUTAGEN 247, 249; PMID:15988036 identifies the uPA cleavage site

@@ -40,8 +40,8 @@ ProtNLM2 output was not consulted. Deep research: only the existing manual synth
 - interpro/panther/PTHR24067/PTHR24067-review.yaml makes no subfamily claim for NCU04302 (family-level coherence note only), so there is no placement disagreement.
 
 ### Literature checked
-- PMID:11600706 (full text): Hus5 is the conjugator required for in vitro Pmt3 modification ["The Pmt3 modification that we detect requires the presence of added Pmt3-GG (the mature form of Pmt3), the activator (Rad31 + Fub2) and the conjugator, Hus5."]; hus5 mutants are sensitive to DNA damage, and Rad22/Rhp51 are sumoylated in vitro.
-- PMID:16168376 (abstract): Hus5 is ChIP-enriched at heterochromatin in a heterochromatin-dependent manner, binding Swi6/Chp2/Clr4 ["chromatin immunoprecipitation (ChIP) revealed that Hus5 was highly enriched in heterochromatic regions in a heterochromatin-dependent manner"].
+- PMID:11600706 (full text): Hus5 is the conjugator required for in vitro Pmt3 modification [source: PMID:11600706 "The Pmt3 modification that we detect requires the presence of added Pmt3-GG (the mature form of Pmt3), the activator (Rad31 + Fub2) and the conjugator, Hus5."]; hus5 mutants are sensitive to DNA damage, and Rad22/Rhp51 are sumoylated in vitro.
+- PMID:16168376 (abstract): Hus5 is ChIP-enriched at heterochromatin in a heterochromatin-dependent manner, binding Swi6/Chp2/Clr4 [source: PMID:16168376 "chromatin immunoprecipitation (ChIP) revealed that Hus5 was highly enriched in heterochromatic regions in a heterochromatin-dependent manner"].
 - Europe PMC search for Neurospora Ubc9/SUMO studies found no gene-specific experimental work on NCU04302.
 
 ### Changes made

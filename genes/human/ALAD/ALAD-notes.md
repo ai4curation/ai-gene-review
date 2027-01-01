@@ -30,7 +30,7 @@ GOA (`ALAD-goa.tsv`), and cached `publications/PMID_*.md` + `reactome/*.md`.
   MIM:612740); loss-of-function variants (G133R, V275M, R240W, A274T, V153M, F12L) shift the
   quaternary equilibrium toward the low-activity hexamer. [PMID:2063868; PMID:17236137]
 - **Lead poisoning**: ALAD is the classic biomarker/target of lead poisoning; Pb2+ inhibits by
-  partially displacing the catalytic zinc. [source: PMID:11032836 "is a main target in lead poisoning"] [PMID:11032836, Reactome R-HSA-190141; quoted from the paper, not in our copy: Lead binds to ALAD enzyme displacing half the zinc ions essential for its catalytic activity and inactivating it]. Supports GO:0032791 lead ion binding (EXP).
+  partially displacing the catalytic zinc. [source: PMID:11032836 "is a main target in lead poisoning"] [source: Reactome:R-HSA-190141 "Lead binds to ALAD enzyme displacing half the zinc ions essential for its catalytic activity and inactivating it"] (PMID:11032836, Reactome R-HSA-190141). Supports GO:0032791 lead ion binding (EXP).
 
 ## Moonlighting / non-catalytic
 

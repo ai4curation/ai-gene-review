@@ -17,10 +17,10 @@ therefore NOT a protease regulatory subunit — it solubilizes and refolds rathe
 degrades proteins. ClpB is central to acquired thermotolerance.
 
 Provenance:
-- [UniProt "Part of a stress-induced multi-chaperone system, it is involved in the recovery of the cell from heat-induced damage, in cooperation with DnaK, DnaJ and GrpE."]
-- [UniProt "Acts before DnaK, in the processing of protein aggregates."]
-- [UniProt "Protein binding stimulates the ATPase activity; ATP hydrolysis unfolds the denatured protein aggregates, which probably helps expose new hydrophobic binding sites on the surface of ClpB-bound aggregates, contributing to the solubilization and refolding of denatured protein aggregates by DnaK"]
-- [UniProt "Belongs to the ClpA/ClpB family."]
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "Part of a stress-induced multi-chaperone system, it is involved in the recovery of the cell from heat-induced damage, in cooperation with DnaK, DnaJ and GrpE."] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "Acts before DnaK, in the processing of protein aggregates."] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "Protein binding stimulates the ATPase activity; ATP hydrolysis unfolds the denatured protein aggregates, which probably helps expose new hydrophobic binding sites on the surface of ClpB-bound aggregates, contributing to the solubilization and refolding of denatured protein aggregates by DnaK"] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "Belongs to the ClpA/ClpB family."] (UniProt)
 
 ## SUBUNIT / STRUCTURE
 
@@ -32,15 +32,15 @@ and a C-terminal domain. The mobile coiled-coil/M-domain motion is essential for
 disaggregation, pulling apart aggregates bound between coiled-coils of adjacent subunits.
 
 Provenance:
-- [UniProt "Homohexamer. The oligomerization is ATP-dependent"]
-- [UniProt "The NBD2 domain is responsible for oligomerization, whereas the NBD1 domain stabilizes the hexamer probably in an ATP-dependent manner."]
-- [UniProt "The movement of the coiled-coil domain is essential for ClpB ability to rescue proteins from an aggregated state, probably by pulling apart large aggregated proteins, which are bound between the coiled-coils motifs of adjacent ClpB subunits in the functional hexamer"]
-- [UniProt "The Clp repeat (R) domain probably functions as a substrate-discriminating domain, recruiting aggregated proteins to the ClpB hexamer and/or stabilizing bound proteins."]
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "Homohexamer. The oligomerization is ATP-dependent"] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "The NBD2 domain is responsible for oligomerization, whereas the NBD1 domain stabilizes the hexamer probably in an ATP-dependent manner."] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "The movement of the coiled-coil domain is essential for ClpB ability to rescue proteins from an aggregated state, probably by pulling apart large aggregated proteins, which are bound between the coiled-coils motifs of adjacent ClpB subunits in the functional hexamer"] (UniProt)
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "The Clp repeat (R) domain probably functions as a substrate-discriminating domain, recruiting aggregated proteins to the ClpB hexamer and/or stabilizing bound proteins."] (UniProt)
 
 ## LOCALIZATION
 
 Cytoplasm.
-- [UniProt "SUBCELLULAR LOCATION: Cytoplasm"]
+- [source: file:PSEPK/clpB/clpB-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"] (UniProt)
 
 ## Core functions (synthesis)
 

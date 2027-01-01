@@ -50,10 +50,7 @@ so inner-membrane calls are treated as over-annotated/non-core localization.
 ## Subunit / interactions
 
 Forms homodimers/multimers; multimerization (not catalytic activity) governs its
-sub-mitochondrial localization. [UniProt SUBUNIT "Can form homodimers/multimers";
-PMID:32770108 "Multimerization (but not the catalytic activity) of P5CS regulates its
-localization"; PMID:26320891 disease mutant "stable and able to interact with wild-type
-P5CS" -> self-association / identical protein binding GO:0042802].
+sub-mitochondrial localization. [source: file:human/ALDH18A1/ALDH18A1-uniprot.txt "Can form homodimers/multimers"] (UniProt SUBUNIT) [source: PMID:32770108 "Multimerization (but not the catalytic activity) of P5CS regulates its localization"] [source: PMID:26320891 "stable and able to interact with wild-type P5CS"] (disease mutant) (-> self-association / identical protein binding GO:0042802).
 IntAct binary interactions (AGTRAP/Q6RW13, CMTM5/Q96DZ9, COQ9/O75208, DARS2/Q6PI48) come
 from high-throughput two-hybrid interactome maps (PMID:25416956 HuRI predecessor;
 PMID:32296183 HuRI) and are generic "protein binding" (GO:0005515) IPI with no

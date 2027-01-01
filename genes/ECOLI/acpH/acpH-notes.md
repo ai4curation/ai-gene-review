@@ -71,8 +71,7 @@ gem-reaction-alignment cache.)
   counterpart, and GO:0051190 prosthetic group catabolic process means breakdown of the
   group, whereas AcpH releases 4'-phosphopantetheine intact. "protein dephosphopantetheinylation"
   is now a proposed_new_terms entry in the review. PMID:2168383 is now cited for the non-core
-  call ["Although it has been postulated to play a role in the regulation of fatty acid
-  synthesis, presently available evidence makes this unlikely"].
+  call [source: PMID:2168383 "Although it has been postulated to play a role in the regulation of fatty acid synthesis, presently available evidence makes this unlikely"].
 - No cellular component row was added. PMID:16107329 calls purified AcpH a soluble protein,
   which on its own is too thin to propose a NEW cytoplasm row.
 

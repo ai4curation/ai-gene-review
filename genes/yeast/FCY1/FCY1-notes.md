@@ -7,7 +7,7 @@ Module: `pyrimidine_salvage` (optional cytosine deamination step), role = cytosi
 - Growth on cytosine [source: PMID:9000374 "restored sensitivity to 5-fluorocytosine and allowed growth on cytosine, as a source of pyrimidine, or ammonium"]
 - Limiting for cytidine use [source: PMID:10501935 "a block in cytosine deaminase (Fcy1p), but not in cytidine deaminase (Cdd1p), constitutes a limiting step in cytidine utilisation as a UMP precursor"]
 - Mechanism (computational) [source: PMID:15535715 "a zinc metalloenzyme of significant biomedical interest"]; Zn, homodimer, many PDB structures [UniProt:Q12178]
-- Yeast DRAP deaminase is Rib2 [UniProt RIB2: "Diaminohydroxyphosphoribosylaminopyrimidine deaminase"].
+- Yeast DRAP deaminase is Rib2 [file:yeast/FCY1/FCY1-uniprot.txt: Diaminohydroxyphosphoribosylaminopyrimidine deaminase] (UniProt RIB2).
 
 ## Decisions
 - IBA GO:0008835 DRAP deaminase (RibD-only donor, deep CDA-superfamily node) REMOVE.

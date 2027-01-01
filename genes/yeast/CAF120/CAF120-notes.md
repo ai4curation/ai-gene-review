@@ -30,8 +30,7 @@ invented function.
   two PH models). This is decisive for judging the IBA "protein kinase activity" annotation
   (see below).
 - Heavily phosphorylated: MOD_RES phosphoserines at S491, S510, S518, S538, S556, S871, S885;
-  S556 and others are **Cdk1 (Cdc28) substrate sites** [ECO:0007744|PubMed:19779198 "Global
-  analysis of Cdk1 substrate phosphorylation sites"]. So CAF120 is a substrate of cell-cycle
+  S556 and others are **Cdk1 (Cdc28) substrate sites** [source: file:yeast/CAF120/CAF120-uniprot.txt "Global analysis of Cdk1 substrate phosphorylation sites"] (ECO:0007744|PubMed:19779198). So CAF120 is a substrate of cell-cycle
   kinases, not itself a kinase.
 - **Paralog SKG3 (YHR133C)** arose from the whole-genome duplication (SGD homology; shared
   IPR058155 PH family). SKG3 is likewise poorly characterized.

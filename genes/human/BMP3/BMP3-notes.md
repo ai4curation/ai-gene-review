@@ -32,15 +32,11 @@ than the SMAD1/5/8 branch used by osteogenic BMPs.
   the signalling type II receptors ACVR2A/ACVR2B; prefers ActRIIB. Grounds the receptor ligand
   activity (GO:0048018) MODIFY of the receptor-binding rows.
 
-- **ActRIIB-dependent SMAD2 signalling (tumour suppression).** [source: PMID:31665064 "These results suggest that BMP3 may bind to ActRIIB at the CRC cell surface to initiate its signaling."] (Wen 2019) and ["Finally, we revealed a signaling mechanism through which BMP3 ligand bound
-  to its receptor ActRIIB to activate SMAD-dependent and SMAD-independent TAK1/JNK pathways to
-  suppress CRC development and progression."] Co-localisation + co-IP of BMP3 with ActRIIB (not
+- **ActRIIB-dependent SMAD2 signalling (tumour suppression).** [source: PMID:31665064 "These results suggest that BMP3 may bind to ActRIIB at the CRC cell surface to initiate its signaling."] (Wen 2019) and [source: PMID:31665064 "Finally, we revealed a signaling mechanism through which BMP3 ligand bound to its receptor ActRIIB to activate SMAD-dependent and SMAD-independent TAK1/JNK pathways to suppress CRC development and progression."] Co-localisation + co-IP of BMP3 with ActRIIB (not
   BMPR2); BMP3 raises p-SMAD2 and p-TAK1/p-JNK but not p-SMAD1/5/8. UniProt FUNCTION/SUBUNIT
   (ECO:0000269|PubMed:31665064) records the ACVR2B interaction.
 
-- UniProt CC FUNCTION [source: file:human/BMP3/BMP3-uniprot.txt "Growth factor of the TGF-beta superfamily that plays an essential role in developmental process by inducing and patterning early skeletal formation and by negatively regulating bone density."] and ["Initiates signaling
-  cascades by associating with type II receptor ACVR2B to activate SMAD2-dependent and
-  SMAD-independent signaling cascades including TAK1 and JNK pathways"]. SUBCELLULAR LOCATION:
+- UniProt CC FUNCTION [source: file:human/BMP3/BMP3-uniprot.txt "Growth factor of the TGF-beta superfamily that plays an essential role in developmental process by inducing and patterning early skeletal formation and by negatively regulating bone density."] and [source: file:human/BMP3/BMP3-uniprot.txt "Initiates signaling cascades by associating with type II receptor ACVR2B to activate SMAD2-dependent and SMAD-independent signaling cascades including TAK1 and JNK pathways"]. SUBCELLULAR LOCATION:
   Secreted. TISSUE SPECIFICITY: adult and fetal cartilage. Homodimer, disulfide-linked
   (PMID:17924656 disulfide bonds).
 

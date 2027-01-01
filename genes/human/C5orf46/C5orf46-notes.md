@@ -219,8 +219,7 @@ Full analysis in `C5orf46-bioinformatics/RESULTS.md`. The short version:
 - **The partner set has exactly one shared property: hydrophobicity.** 11 of 13 are integral
   membrane proteins (44 annotated TM segments across the set); the 2 that are not are SGTA
   and SGTB, the two human members of the SGT family of TPR co-chaperones. **The
-  hydrophobic-client function is curated for SGTA only** — [UniProt SGTA `FUNCTION`: *"binding
-  more rapidly the transmembrane domain of newly synthesized proteins"*] — while SGTB's whole
+  hydrophobic-client function is curated for SGTA only** — [source: file:human/C5orf46/C5orf46-bioinformatics/RESULTS.md "binding more rapidly the transmembrane domain of newly synthesized proteins"] (UniProt SGTA FUNCTION) — while SGTB's whole
   `FUNCTION` is *"Co-chaperone that binds directly to HSC70 and HSP70 and regulates their
   ATPase activity"*, with no hydrophobic-client claim. SGTB is SGTA's paralogue, 55.6%
   identical over the shorter sequence with the same TPR array, so its presence is consistent

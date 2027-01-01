@@ -33,8 +33,7 @@ tatA/tatB/tatC and the six P. putida KT2440 paralogs):
 The first pass accepted TatA 'enables GO:0009977' while the core function used
 contributes_to. Resolved toward contributes_to: reconstituted transport needs
 TatA, TatB and TatC together [PMID:11350936], and the TatA mechanism is still
-hedged in the sources [UniProt "TatA could form the protein-conducting channel
-of the Tat system."; PMID:16027357 "strongly supports the proposal"]. The
+hedged in the sources [source: file:ECOLI/tatA/tatA-uniprot.txt "TatA could form the protein-conducting channel of the Tat system."] (UniProt) [source: PMID:16027357 "strongly supports the proposal"]. The
 TatA 'enables' transporter rows are now MARK_AS_OVER_ANNOTATED with a
 WRONG_QUALIFIER source defect, like TatB/TatC, and the subunit's own activity
 is a proposed term, "Tat translocon conduit assembly activity" (parent

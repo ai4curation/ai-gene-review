@@ -23,22 +23,15 @@ Boswinkle et al. 2026 (bioRxiv preprint, full text cached) assign the function
 
 - In vivo: "we find YhcC is necessary for cmnm5s2U demodification in vivo under anaerobic
   growth"; ΔyhcC grown anoxically accumulates cmnm5s2U and makes no mnm5s2U even though
-  mnmC is present ["Additionally, cmnm5s2U accumulated in tRNAs extracted from the ΔyhcC
-  mutant grown under anoxic conditions despite the presence of mnmC."]; complementation
-  restores mnm5s2U, and a C33A cluster-ligand variant does not ["showing that the
-  conversion of cmnn5s2U to nm5s2U relies on YhcC catalysis"]. Under aerobic growth ΔyhcC
+  mnmC is present [source: PMID:42239373 "Additionally, cmnm5s2U accumulated in tRNAs extracted from the ΔyhcC mutant grown under anoxic conditions despite the presence of mnmC."]; complementation
+  restores mnm5s2U, and a C33A cluster-ligand variant does not [source: PMID:42239373 "showing that the conversion of cmnn5s2U to nm5s2U relies on YhcC catalysis"]. Under aerobic growth ΔyhcC
   has no phenotype, because MnmC1 needs O2.
-- In vitro: purified, [4Fe-4S]-reconstituted YhcC binds tRNA ["found that YhcC binds tRNA
-  with a KD of approximately 5 μM"] and converts cmnm5s2U to nm5s2U ["providing direct in
-  vitro evidence that YhcC catalyzes the cmnm5s2U to nm5s2U reaction on tRNA"], SAM
+- In vitro: purified, [4Fe-4S]-reconstituted YhcC binds tRNA [source: PMID:42239373 "found that YhcC binds tRNA with a KD of approximately 5 μM"] and converts cmnm5s2U to nm5s2U [source: PMID:42239373 "providing direct in vitro evidence that YhcC catalyzes the cmnm5s2U to nm5s2U reaction on tRNA"], SAM
   dependently.
 - Earlier: [PMID:25117543] validated YhcC as a genuine iron-sulfur protein; the preprint
-  restates it ["YhcC has also been confirmed to bind a [4Fe-4S] cluster and is capable of
-  cleaving SAM to methionine and 5'-deoxyadenosine in the presence of a chemical
-  reductant"].
+  restates it [source: PMID:42239373 "YhcC has also been confirmed to bind a [4Fe-4S] cluster and is capable of cleaving SAM to methionine and 5'-deoxyadenosine in the presence of a chemical reductant"].
 - Regulation: FNR-activated anaerobically; gene neighbour arcB.
-- The authors propose renaming the gene ["yhcC should be renamed to mnmL in E. coli and in
-  related facultative anaerobes"]. Review keeps the symbol yhcC (current UniProt/GOA
+- The authors propose renaming the gene [source: PMID:42239373 "yhcC should be renamed to mnmL in E. coli and in related facultative anaerobes"]. Review keeps the symbol yhcC (current UniProt/GOA
   nomenclature).
 - Family context: MnmL was identified in B. subtilis and S. mutans as the YtqA-subgroup
   rSAM enzyme needed for mnm5s2U [source: PMID:38551342 "a member of the YtqA subgroup of the radical Sam superfamily was found to be involved in the synthesis of mnm5s2U in both Bacillus subtilis and Streptococcus mutans. This protein, renamed MnmL"].

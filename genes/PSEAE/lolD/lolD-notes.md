@@ -4,7 +4,7 @@ ATPase subunit of the LolCDE lipoprotein-release complex (operon PA2988 permease
 
 ## Literature
 
-- Tanaka, Narita & Tokuda 2007 (PMID:17350955; abstract only): purified P. aeruginosa LolCDE reconstituted into proteoliposomes released lipoproteins with ATP and LolA ["When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of a LolA-lipoprotein complex."]; LolB then put them in the outer membrane ["Lipoproteins were then incorporated into the outer membrane depending on a LolB homologue."]; Lys3-Ser4 lipoproteins stay in the inner membrane.
+- Tanaka, Narita & Tokuda 2007 (PMID:17350955; abstract only): purified P. aeruginosa LolCDE reconstituted into proteoliposomes released lipoproteins with ATP and LolA [source: PMID:17350955 "When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of a LolA-lipoprotein complex."]; LolB then put them in the outer membrane [source: PMID:17350955 "Lipoproteins were then incorporated into the outer membrane depending on a LolB homologue."]; Lys3-Ser4 lipoproteins stay in the inner membrane.
 - QuickGO (2026-11-05), E. coli LolD P75957: GO:0044874 IDA (PMID:17509078, ComplexPortal), IMP (PMID:10783239, CACAO); GO:0089705 IDA (PMID:10783239); GO:0140306 lipoprotein releasing activity IDA/IMP; GO:0043190 IPI.
 - GO:0140306 is_a GO:0140318 protein transporter activity / GO:0005215 transporter activity, not GO:0022857 transmembrane transporter activity (OAK, go.db). GO:0089705 is not an ancestor of GO:0044874.
 

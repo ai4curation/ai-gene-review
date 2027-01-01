@@ -12,15 +12,15 @@ ATP-dependent specificity/recognition factor that selects substrate proteins,
 unfolds them, and translocates them into the ClpP peptidase chamber for
 degradation. In the absence of ClpP it can act as a standalone chaperone.
 
-- [UniProt "ATP-dependent specificity component of the Clp protease. It directs the protease to specific substrates. Can perform chaperone functions in the absence of ClpP."]
+- [source: file:PSEPK/clpX/clpX-uniprot.txt "ATP-dependent specificity component of the Clp protease. It directs the protease to specific substrates. Can perform chaperone functions in the absence of ClpP."] (UniProt)
 
 The protein contains an N-terminal C4-type zinc-binding domain (ZB domain),
 involved in substrate/adaptor recognition, and a central AAA+ ATPase module with
 a P-loop / Walker A nucleotide-binding site that binds and hydrolyzes ATP to
 power unfolding and translocation.
 
-- ZB domain: [UniProt "DOMAIN          19..72 /note=\"ClpX-type ZB\""]
-- ATP-binding (Walker A) site: [UniProt "BINDING         137..144 /ligand=\"ATP\""]
+- ZB domain: [source: file:PSEPK/clpX/clpX-uniprot.txt "DOMAIN 19..72 /note= ... ClpX-type ZB"] (UniProt)
+- ATP-binding (Walker A) site: [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 137..144 /ligand= ... ATP"] (UniProt)
 
 ## SUBUNIT
 
@@ -29,22 +29,22 @@ onto one or two heptameric ClpP rings (14 ClpP subunits) to form the ClpXP
 protease, a barrel-like structure with an internal proteolytic chamber that
 resembles the architecture of the eukaryotic proteasome.
 
-- [UniProt "Component of the ClpX-ClpP complex. Forms a hexameric ring that, in the presence of ATP, binds to fourteen ClpP subunits assembled into a disk-like structure with a central cavity, resembling the structure of eukaryotic proteasomes."]
+- [source: file:PSEPK/clpX/clpX-uniprot.txt "Component of the ClpX-ClpP complex. Forms a hexameric ring that, in the presence of ATP, binds to fourteen ClpP subunits assembled into a disk-like structure with a central cavity, resembling the structure of eukaryotic proteasomes."] (UniProt)
 
 ## COFACTOR
 
 - Zinc: N-terminal C4-type zinc finger coordinated by four cysteines.
-  - [UniProt "BINDING         31 /ligand=\"Zn(2+)\""]
-  - [UniProt "BINDING         34 /ligand=\"Zn(2+)\""]
-  - [UniProt "BINDING         53 /ligand=\"Zn(2+)\""]
-  - [UniProt "BINDING         56 /ligand=\"Zn(2+)\""]
+  - [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 31 /ligand= ... Zn(2+)"] (UniProt)
+  - [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 34 /ligand= ... Zn(2+)"] (UniProt)
+  - [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 53 /ligand= ... Zn(2+)"] (UniProt)
+  - [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 56 /ligand= ... Zn(2+)"] (UniProt)
 - ATP: bound and hydrolyzed at the AAA+ Walker A P-loop (residues 137-144).
-  - [UniProt "BINDING         137..144 /ligand=\"ATP\""]
+  - [source: file:PSEPK/clpX/clpX-uniprot.txt "BINDING 137..144 /ligand= ... ATP"] (UniProt)
 
 ## SIMILARITY / CLASSIFICATION
 
-- [UniProt "Belongs to the ClpX chaperone family."]
-- Keywords: [UniProt "ATP-binding; Chaperone; Metal-binding; Nucleotide-binding; Reference proteome; Zinc."]
+- [source: file:PSEPK/clpX/clpX-uniprot.txt "Belongs to the ClpX chaperone family."] (UniProt)
+- Keywords: [source: file:PSEPK/clpX/clpX-uniprot.txt "ATP-binding; Chaperone; Metal-binding; Nucleotide-binding; Reference proteome; Zinc."] (UniProt)
 - Domains/families: AAA+ ATPase core (Pfam PF07724 AAA_2), ClpB_D2-small
   (PF10431), zf-C4_ClpX zinc finger (PF06689); NCBIfam TIGR00382 clpX.
 

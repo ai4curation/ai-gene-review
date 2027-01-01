@@ -29,11 +29,9 @@ No ProtNLM2 output was consulted for this review.
 ### Experimental findings in mouse (species-specific)
 
 - Garcia-Gonzalo et al. 2011 [PMID:21725307]: Tctn1-LAP purification and co-IP place
-  Cc2d2a in the Tectonic complex ["Tctn1 interacted with Tctn2, Tctn3, Mks1, Cc2d2a and
-  B9d1"]; Cc2d2a localizes to TZ independently of Tctn1; gene-trap null embryos have
+  Cc2d2a in the Tectonic complex [source: PMID:21725307 "Tctn1 interacted with Tctn2, Tctn3, Mks1, Cc2d2a and B9d1"]; Cc2d2a localizes to TZ independently of Tctn1; gene-trap null embryos have
   randomized L/R axes, holoprosencephaly, microphthalmia; tissue-specific loss of cilia;
-  null MEFs lack ciliary AC3 and Pkd2 and have reduced ciliary Smo ["an effect that was
-  even stronger in Cc2d2a−/− MEFs"].
+  null MEFs lack ciliary AC3 and Pkd2 and have reduced ciliary Smo [source: PMID:21725307 "an effect that was even stronger in Cc2d2a−/− MEFs"].
 - Chih et al. 2012 [PMID:22179047] (abstract only): nine-protein TZ complex; TMEM231, B9D1
   and CC2D2A TZ localizations "dependent on one another and on Sept2"; complex acts as a
   diffusion barrier.

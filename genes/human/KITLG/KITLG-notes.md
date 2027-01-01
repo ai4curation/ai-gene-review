@@ -12,9 +12,7 @@ cytokine-like core IPR009079). [UniProt P21583 SIMILARITY, DOMAIN]
 
 The protein is synthesized as a type-I single-pass transmembrane precursor (signal 1-25,
 extracellular 26-214, TM 215-237, cytoplasmic 238-273). A soluble form (sKITLG, residues
-26-190) is produced by proteolytic cleavage of the extracellular domain. [UniProt P21583
-FT/PTM: "A soluble form (sKITLG) is produced by proteolytic processing of isoform 1 in the
-extracellular domain"]
+26-190) is produced by proteolytic cleavage of the extracellular domain. [source: file:human/KITLG/KITLG-uniprot.txt "A soluble form (sKITLG) is produced by proteolytic processing of isoform 1 in the extracellular domain"] (UniProt P21583 FT/PTM)
 
 Three isoforms exist by alternative splicing. Isoform 1 (SCF248) retains the protease-sensitive
 exon-6-encoded region and is efficiently shed to give soluble SCF; isoform 2 (SCF220) lacks
@@ -27,9 +25,7 @@ form: [source: PMID:10049787 "Sequencing osteoblast SCF cDNAs showed that exon 6
 SCF is biologically active as a non-covalent homodimer; the dimer binds two KIT ectodomains,
 bringing two receptors together and triggering trans-autophosphorylation. This is established
 at atomic resolution: [source: PMID:17662946 "The structures show that KIT dimerization is driven by SCF binding whose sole role is to bring two KIT molecules together."]. The KITLG:KIT complex
-is a heterotetramer (two KITLG + two KIT). [UniProt P21583 SUBUNIT: "Heterotetramer with KIT,
-binding two KIT molecules; thereby mediates KIT dimerization and subsequent activation by
-autophosphorylation"].
+is a heterotetramer (two KITLG + two KIT). [source: file:human/KITLG/KITLG-uniprot.txt "Heterotetramer with KIT, binding two KIT molecules; thereby mediates KIT dimerization and subsequent activation by autophosphorylation"] (UniProt P21583 SUBUNIT).
 
 Core molecular activities:
 - **stem cell factor receptor binding** (GO:0005173) — KIT-specific ligand/receptor binding.
@@ -57,9 +53,7 @@ KITLG functions extracellularly, either tethered to the producing cell's plasma 
 - **Hematopoiesis / positive regulation of hematopoietic progenitor differentiation and
   proliferation**: SCF augments myeloid and lymphoid progenitor proliferation and synergizes
   with CSFs. [PMID:2208279 (quote above)]. Embryonic/fetal hemopoiesis annotation via
-  PMID:21149635 (DFLAT). SCF is a core niche cytokine for KIT+ HSPCs. [deep-research falcon:
-  "supports KIT-positive hematopoietic stem and progenitor-cell survival, retention,
-  maintenance, proliferation, lineage differentiation"].
+  PMID:21149635 (DFLAT). SCF is a core niche cytokine for KIT+ HSPCs. [source: file:human/KITLG/KITLG-deep-research-falcon.md "supports KIT-positive hematopoietic stem and progenitor-cell survival, retention, maintenance, proliferation, lineage differentiation"] (deep-research falcon).
 - **Positive regulation of cell population proliferation**: growth-factor activity on KIT+
   cells (mast cells, melanocytes, germ cells, hematopoietic progenitors). PMID:2208279;
   IBA (GO_REF:0000033); IDA PMID:9722506.

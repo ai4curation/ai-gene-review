@@ -28,8 +28,7 @@ Human dihydrolipoyl dehydrogenase (DLD), the **E3** component. Shared, pleiotrop
 
 ## Disease
 - DLD deficiency (DLDD, MIM 246900): combined deficiency of PDH + OGDH + BCKDH (and OADH).
-  MSUD variant + lactic acidosis + alpha-ketoglutaric aciduria. [UniProt DISEASE; dismech
-  Maple_Syrup_Urine_Disease.yaml "deficiency in the shared E3 subunit (DLD) produces..."]
+  MSUD variant + lactic acidosis + alpha-ketoglutaric aciduria. [UniProt DISEASE; dismech Maple_Syrup_Urine_Disease.yaml; not found word for word: deficiency in the shared E3 subunit (DLD) produces...]
 
 ## Annotation strategy
 - Core MF: GO:0004148 (many EXP/IDA/IMP/IBA/TAS lines — ACCEPT).
@@ -63,9 +62,7 @@ adds, and what was done with each item:
 - **Glycine cleavage system L protein.** The review described this role in prose but had no
   process annotation, and GOA has none for human or mouse DLD. Added NEW GO:0019464
   glycine decarboxylation via glycine cleavage system, because DLD catalyses the final step.
-  Support: Reactome R-HSA-5694018 ["The last step in the glycine cleavage system is the
-  reoxidation of the reduced lipoate (dihydrolipoyl group) attached to the H protein
-  (GCSH:DHLL) catalysed by the L protein (mitochondrial dihydrolipoyl dehydrogenase, DLD)"].
+  Support: Reactome R-HSA-5694018 [source: Reactome:R-HSA-5694018 "The last step in the glycine cleavage system is the reoxidation of the reduced lipoate (dihydrolipoyl group) attached to the H protein (GCSH:DHLL) catalysed by the L protein (mitochondrial dihydrolipoyl dehydrogenase, DLD)"].
   Comparator: yeast LPD1 and E. coli lpdA carry GO:0019464 in QuickGO. Added to
   core_functions.
 - **Diaphorase / ROS moonlighting** (NADH oxidation with O2, Fe3+, NO or ubiquinone as

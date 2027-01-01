@@ -39,13 +39,8 @@ membrane-anchored Gα subunits.
   Gß RACK-1, while infection specifically involves the Tribbles-like kinase NIPI-3".
 - **Gain-of-function drives the effector program:** epidermis-restricted expression of active
   GPA-12* (Pcol-19::GPA-12*) causes marked constitutive Pnlp-29::GFP expression
-  ["In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very
-  marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage
-  onwards"] and constitutive nlp/cnc transcript induction ["the transgenic strain exhibited an
-  elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
-  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant ["When we crossed the
-  Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the
-  Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
+  [source: PMID:22470487 "In uninfected transgenic worms carrying the Pcol-19::GPA-12* construct, we observed a very marked increase in the expression of Pnlp-29::GFP in the epidermis from the late L4 stage onwards"] and constitutive nlp/cnc transcript induction [source: PMID:22470487 "the transgenic strain exhibited an elevated constitutive expression of nlp-29, nlp-31 and nlp-34, and cnc-1, cnc-4"]; this
+  effect is abrogated in a nipi-4 (downstream pseudokinase) mutant [source: PMID:22470487 "When we crossed the Pcol-19::GPA-12* transgene into nipi-4(fr106) mutant, the elevated expression of the Pnlp-29::GFP reporter provoked by the active form of GPA-12 was abrogated"] (all
   PMID:22470487). → supports **positive regulation of gene expression (GO:0010628, IMP)**.
 - **GO-CAM causal structure** (gomodel:5b91dbd100002057, "Antifungal innate immune response in
   the hypodermis via MAPK cascade"): GPA-12 activity is causally **upstream, positive effect**

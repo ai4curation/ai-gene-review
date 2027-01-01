@@ -14,8 +14,8 @@ This review did not use the ProtNLM2 predictions or the prediction-evidence file
 - PAINT did not propagate innate immune response to the mammalian UBE2L6 node, although human O14933 has a UniProt IDA for it. I treat that omission as deliberate.
 
 ### Literature
-- [source: PMID:15131269 "We therefore conclude that UbcH8 serves as a major E2 enzyme for ISG15 conjugation in vivo ."]. The same paper shows a ubiquitin E2 role: ["Rsp5p catalyzed efficient polyubiquitination of WBP2 in the presence of E1 Ub and UbcH8"]. UbcH7 (UBE2L3) forms only about 5% as much ISG15 thioester as UbcH8, so ISG15 functions should not be transferred to the paralog.
-- The human innate immune response IDA comes from PMID:28724761. That paper's UBE2L6 result is negative: ["We also observed that loss of ISGylating enzymes (UBE1L and UBE2L6) did not affect the HEV type I IFN sensitivity."]. This is a donor-side problem, recorded in suggested_questions.
+- [source: PMID:15131269 "We therefore conclude that UbcH8 serves as a major E2 enzyme for ISG15 conjugation in vivo ."]. The same paper shows a ubiquitin E2 role: [source: PMID:15131269 "Rsp5p catalyzed efficient polyubiquitination of WBP2 in the presence of E1 Ub and UbcH8"]. UbcH7 (UBE2L3) forms only about 5% as much ISG15 thioester as UbcH8, so ISG15 functions should not be transferred to the paralog.
+- The human innate immune response IDA comes from PMID:28724761. That paper's UBE2L6 result is negative: [source: PMID:28724761 "We also observed that loss of ISGylating enzymes (UBE1L and UBE2L6) did not affect the HEV type I IFN sensitivity."]. This is a donor-side problem, recorded in suggested_questions.
 
 ### Changes from the previous review
 - ATP binding and ligase activity: REMOVE kept. UniProt quotes based only on ARBA were replaced with primary literature.

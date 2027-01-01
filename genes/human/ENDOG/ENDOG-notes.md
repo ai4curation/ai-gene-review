@@ -177,13 +177,11 @@ residents such as CHCHD4 and TIMM13. That rests on a cysteine count anyone can r
 
 It does not settle the compartment, and the run is clear about why. The presequence route
 delivers to both destinations
-[same file "Many IMS proteins (DIABLO/SMAC, HTRA2) are delivered by the same presequence
-machinery, then arrested or sorted into the IMS"], and its classifier failed on exactly
-those proteins while reaching only [same file "LOO-CV accuracy = 60.0% (9/15)"] against a
+[source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "Many IMS proteins (DIABLO/SMAC, HTRA2) are delivered by the same presequence machinery, then arrested or sorted into the IMS"], and its classifier failed on exactly
+those proteins while reaching only [source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "LOO-CV accuracy = 60.0% (9/15)"] against a
 53% majority-class baseline. The presequence signature is also shared with EXOG, so it is a
 family trait, not a discriminator. A dual or regulated localization fits everything computed
-[same file "reconciles all observations and is not excluded by any sequence feature computed
-here"].
+[source: file:human/ENDOG/ENDOG-hypotheses/submitochondrial-localization-ims-vs-matrix/openscientist.md "reconciles all observations and is not excluded by any sequence feature computed here"].
 
 Two limitations it stated plainly rather than papering over: no external localization
 predictor was reachable (DeepMito returned 404, MitoFates refused the connection), so the

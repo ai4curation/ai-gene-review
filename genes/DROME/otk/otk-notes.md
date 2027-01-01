@@ -46,8 +46,7 @@ intracellular kinase-homology domain, the fly ortholog of vertebrate PTK7. It wa
   These are fly photoreceptors (R cells), not vertebrate retinal ganglion cells, so the UniProt
   row for GO:0031290 retinal ganglion cell axon guidance should be GO:0072499 photoreceptor cell
   axon guidance (FlyBase already uses that term from PMID:25652545).
-- [source: PMID:32187531 "We failed to detect direct binding between Drosophila Plexin A (PlexA) and OTK, which was suggested previously."] and ["Taken together, our results suggest that instead of
-  interacting with PlexA, the OTK ectodomain directly and specifically interacts with Sema1a."]
+- [source: PMID:32187531 "We failed to detect direct binding between Drosophila Plexin A (PlexA) and OTK, which was suggested previously."] and [source: PMID:32187531 "Taken together, our results suggest that instead of interacting with PlexA, the OTK ectodomain directly and specifically interacts with Sema1a."]
   This undercuts the GO:0030215 semaphorin receptor binding row (TAS from a 2002 review). GO has no
   "semaphorin binding" molecular function term.
 - [source: PMID:32187531 "we found that OTK binds heparin and heparan sulfate with apparent KD values in the micromolar range, while no binding was observed for chondroitin sulfate."] Added as a NEW

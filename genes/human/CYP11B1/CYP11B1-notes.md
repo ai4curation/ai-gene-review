@@ -24,21 +24,20 @@
 - CYP11B1 and CYP11B2 are >93% identical at the protein level. [source: PMID:15026188 "their primary structure is 93% identical"] [source: PMID:2256920 "93% identical"]
 - CYP11B1 is the GLUCOCORTICOID-branch enzyme; CYP11B2 is the MINERALOCORTICOID/aldosterone-branch enzyme.
 - CYP11B1 has only weak 18-hydroxylase and NO 18-oxidase activity, so it CANNOT make aldosterone.
-  [file quote "Due to its lack of 18-oxidation activity, it is incapable of generating" aldosterone;
-   PMID:2256920 "P-450(11)beta substantially fails to catalyze the reaction to form aldosterone"]
+  [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Due to its lack of 18-oxidation activity, it is incapable of generating"] (aldosterone) [source: PMID:2256920 "P-450(11)beta substantially fails to catalyze the reaction to form aldosterone"]
 - Consequence for review: "aldosterone biosynthetic process" annotations on CYP11B1 are
   over-annotations (belongs to CYP11B2 / bovine CYP11B1 which is bifunctional). The IBA MF
   term "corticosterone 18-monooxygenase activity" reflects a weak residual activity; keep
   non-core.
 
 ## Localization
-- Mitochondrion inner membrane, peripheral membrane protein. [file "Mitochondrion inner membrane"]
+- Mitochondrion inner membrane, peripheral membrane protein. [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Mitochondrion inner membrane"]
 - HTP mitochondrial proteome (PMID:34800366) supports mitochondrial localization.
 - IC (PMID:8506298) and TAS (PMID:15026188, Reactome) support inner-membrane.
 
 ## Tissue / regulation
 - Expressed in zona fasciculata/reticularis of the adrenal cortex.
-  [file "Expressed in the zona fasciculata/reticularis of"]
+  [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Expressed in the zona fasciculata/reticularis of"]
 - ACTH (peptide hormone) is the primary trophic/transcriptional stimulus -> supports
   "cellular response to peptide hormone stimulus".
 - NRSF/NRSE regulates CYP11B1 and CYP11B2 transcription; K+ and angiotensin II augment

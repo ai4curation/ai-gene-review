@@ -18,11 +18,11 @@ Every assertion below carries inline provenance.
 The task brief anticipated a GT15/MNN1 alpha-1,3-mannosyltransferase. **This is not what
 the record shows.** MNN14 is NOT in the MNN1/GT15 family.
 
-- UniProt SIMILARITY: "Belongs to the **MNN4 family**." [UniProt P40355, "SIMILARITY: Belongs to the MNN4 family."]
+- UniProt SIMILARITY: "Belongs to the **MNN4 family**." [source: file:yeast/MNN14/MNN14-uniprot.txt "SIMILARITY: Belongs to the MNN4 family."] (UniProt P40355)
 - InterPro: **IPR009644** (FKTN/MNN-like).
-  [UniProt P40355, "InterPro; IPR009644; FKTN/MNN-like."].
+  [source: file:yeast/MNN14/MNN14-uniprot.txt "InterPro; IPR009644; FKTN/MNN-like."] (UniProt P40355).
 - PANTHER: PTHR15407 (FUKUTIN-RELATED)
-  [UniProt P40355, "PANTHER; PTHR15407; FUKUTIN-RELATED; 1."].
+  [source: file:yeast/MNN14/MNN14-uniprot.txt "PANTHER; PTHR15407; FUKUTIN-RELATED; 1."] (UniProt P40355).
 
 So MNN14 sits in the fukutin-related/MNN-like family shared by MNN4 and the metazoan
 fukutin (FKTN)/FKRP ribitol-phosphate transferases, distinct from the
@@ -36,8 +36,7 @@ KRE2/MNT1/GT15 mannosyltransferases.
 ### DXD motif (catalytic-motif reasoning)
 - MOTIF 498..500 "DXD" [ECO:0000250|UniProtKB:P36044] — inferred by similarity to MNN4 (P36044).
 - UniProt DOMAIN comment: "The conserved DXD motif is essential for the function, which could
-  be an indication that MNN14 has transferase activity." [UniProt P40355,
-  "The conserved DXD motif is essential for the function, which could be an indication that MNN14 has transferase activity."]
+  be an indication that MNN14 has transferase activity." [source: file:yeast/MNN14/MNN14-uniprot.txt "The conserved DXD motif is essential for the function, which could be an indication that MNN14 has transferase activity."] (UniProt P40355)
 - DXD motifs coordinate a divalent cation and the nucleotide-sugar in many GT-A / phosphotransferase
   enzymes. Its presence is *consistent with*, but does NOT prove, a catalytic transferase role for
   MNN14 — see knowledge gap. The same wording is used for MNN4, whose curated MF is *regulator*,
@@ -53,11 +52,11 @@ KRE2/MNT1/GT15 mannosyltransferases.
   [source: PMID:28101612 "Double disruption of MNN4 and MNN14 genes was enough to eliminate N-glycan mannosylphosphorylation."]
 - Biotechnology relevance: eliminating mannosylphosphate (an och1Δmnn1Δmnn4Δmnn14Δ strain) is a
   step toward human-compatible glycoproteins in yeast. [PMID:28101612 abstract]
-- INDUCTION: expression is repressed by RIM101 [UniProt P40355, "Expression is repressed by RIM101."],
+- INDUCTION: expression is repressed by RIM101 [source: file:yeast/MNN14/MNN14-uniprot.txt "Expression is repressed by RIM101."] (UniProt P40355),
   from PMID:12509465 (Lamb & Mitchell 2003; Rim101 represses NRG1/SMP1). This is a regulatory-network
   observation, not a molecular function.
 - Localization: **Golgi apparatus membrane** (ECO:0000305; by SubCell + topology; IEA in GOA).
-  [UniProt P40355, "SUBCELLULAR LOCATION: Golgi apparatus membrane"]
+  [source: file:yeast/MNN14/MNN14-uniprot.txt "SUBCELLULAR LOCATION: Golgi apparatus membrane"] (UniProt P40355)
 
 ### NOT known (the real gaps)
 - **In-vivo division of labour with MNN4 is unresolved.** MNN14 has intrinsic
