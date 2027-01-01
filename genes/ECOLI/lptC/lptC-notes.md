@@ -9,7 +9,7 @@
 - Style/consistency model: `genes/PSEPK/lptC/lptC-ai-review.yaml`.
 
 ## Key points
-- Bitopic IM protein with a periplasmic beta-jellyroll [PMID:30894744 "LptC has a single N-terminal TM helix (TMC) and a periplasmic β-jellyroll domain (C-bjr)."].
+- Bitopic IM protein with a periplasmic beta-jellyroll [source: PMID:30894744 "LptC has a single N-terminal TM helix (TMC) and a periplasmic β-jellyroll domain (C-bjr)."].
 - Binds LPS; LptA displaces LPS from LptC but not vice versa [PMID:20720015].
 - The LptC TM helix inserts between LptF and LptG, and LptC inhibits LptB2FG ATPase in nanodiscs [PMID:30894744]. This regulatory role is not asserted as a GO MF; it is raised in suggested_questions.
 - LptBFGC stoichiometry is 2:1:1:1 [PMID:20720015], so the LptC dimer seen on overexpression [PMID:21169485] is marked over-annotated.

@@ -106,8 +106,14 @@ def _open_arm_violations(record: dict) -> list[str]:
     if record["perturbation_coverage"] != "AS_STATED":
         return []
     claims = record.get("claims", [])
+    arms = record.get("unseen_arms_considered") or []
+    if not arms:
+        # No arm reasoning at all: any NOT_SUPPORTED claim is unjustified.
+        return sorted(
+            {c.get("id", c["claim"]) for c in claims if c["verdict"] == "NOT_SUPPORTED"}
+        )
     bad = []
-    for arm in record["unseen_arms_considered"]:
+    for arm in arms:
         if not arm["could_change_verdict"]:
             continue
         scope = set(arm.get("affects_claims", []))
@@ -136,6 +142,54 @@ def test_unseen_arm_scope_spares_claims_it_cannot_touch():
     ]
     record["claims"][3]["verdict"] = "NOT_SUPPORTED"
     assert _open_arm_violations(record) == []
+
+
+def test_scoped_arm_blocks_the_claim_it_names():
+    record = _examples()["records"][0]
+    record["unseen_arms_considered"] = [
+        arm for arm in record["unseen_arms_considered"] if arm["kind"] == "INHIBITOR"
+    ]
+    record["claims"][5]["verdict"] = "NOT_SUPPORTED"
+    assert record["claims"][5]["id"] == "caspase-activity-required"
+    assert _open_arm_violations(record) == ["caspase-activity-required"]
+
+
+def test_arm_that_cannot_change_a_verdict_blocks_nothing():
+    record = _examples()["records"][0]
+    # Built inline: the frozen example predates the live record's STIMULUS arm.
+    record["unseen_arms_considered"] = [
+        {
+            "kind": "STIMULUS",
+            "could_change_verdict": False,
+            "reason": "A further drug or dose arm would not separate the caspases.",
+        }
+    ]
+    for claim in record["claims"]:
+        claim["verdict"] = "NOT_SUPPORTED"
+    assert _open_arm_violations(record) == []
+
+
+def test_missing_or_empty_arm_list_flags_not_supported_claims():
+    record = _examples()["records"][0]
+    record["claims"][0]["verdict"] = "NOT_SUPPORTED"
+    for arms in (None, []):
+        if arms is None:
+            record.pop("unseen_arms_considered", None)
+        else:
+            record["unseen_arms_considered"] = arms
+        assert _open_arm_violations(record) == [record["claims"][0]["claim"]]
+
+
+def test_as_stated_record_rejects_empty_unseen_arm_list():
+    data = _examples()
+    data["records"][0]["unseen_arms_considered"] = []
+    assert validate(data, SCHEMA, TARGET).results
+
+
+def test_claim_ids_are_unique_within_a_record():
+    for record in _examples()["records"]:
+        ids = [c["id"] for c in record.get("claims", []) if "id" in c]
+        assert len(ids) == len(set(ids)), record["id"]
 
 
 def test_affects_claims_names_existing_claims():

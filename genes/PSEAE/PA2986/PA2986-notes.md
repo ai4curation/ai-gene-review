@@ -9,8 +9,7 @@ seeds). See PA2988-notes.md for the shared literature summary.
 
 - Tanaka, Narita & Tokuda 2007 (PMID:17350955; abstract only): purified P. aeruginosa LolCDE
   reconstituted in proteoliposomes released lipoproteins to LolA in an ATP-dependent manner
-  ["When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue
-  released lipoproteins, leading to the formation of a LolA-lipoprotein complex."].
+  [source: PMID:17350955 "When incubated in the presence of ATP and a LolA homologue, the reconstituted LolCDE homologue released lipoproteins, leading to the formation of a LolA-lipoprotein complex."].
 - UniProt Q9HZL8 (unreviewed): four Phobius TM helices, MacB-like periplasmic core, TIGR02212.
 
 ## Review decisions

@@ -18,12 +18,9 @@
   6-deoxy-6-sulfo-D-glucono-1,5-lactone, with a strong preference for NAD(+) as the electron
   acceptor." Reaction RHEA:47896, EC 1.1.1.390. Km 0.5 mM SQ with NAD+, kcat 33.8 s-1;
   NADP+ much poorer (kcat 1.4 s-1).
-- Pathway: [PMID:26195800 "It involves an NAD(+)-dependent SQ dehydrogenase,
-  6-deoxy-6-sulfogluconolactone (SGL) lactonase, 6-deoxy-6-sulfogluconate (SG) dehydratase, and
-  2-keto-3,6-dideoxy-6-sulfogluconate (KDSG) aldolase."] — reconstituted in vitro from five
+- Pathway: [source: PMID:26195800 "It involves an NAD(+)-dependent SQ dehydrogenase, 6-deoxy-6-sulfogluconolactone (SGL) lactonase, 6-deoxy-6-sulfogluconate (SG) dehydratase, and 2-keto-3,6-dideoxy-6-sulfogluconate (KDSG) aldolase."] — reconstituted in vitro from five
   heterologously produced enzymes; the protein is strongly induced during growth on SQ.
-- Structure/kinetics [PMID:39840830 "PpSQDH is a tetrameric enzyme belonging to the short-chain
-  dehydrogenase/reductase (SDR) superfamily with a strong preference for NAD+ over NADP+."];
+- Structure/kinetics [source: PMID:39840830 "PpSQDH is a tetrameric enzyme belonging to the short-chain dehydrogenase/reductase (SDR) superfamily with a strong preference for NAD+ over NADP+."];
   "This corresponds to a million-fold preference for NAD+ in terms of (kcat/KM)app values.";
   ordered mechanism with NAD+ binding first; catalytic tetrad Asn119-Ser147-Tyr160-Lys164; Arg152
   forms the sulfonate pocket; Asp45 confers NAD(H) specificity.

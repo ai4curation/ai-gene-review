@@ -25,8 +25,7 @@ files were not opened and are not used as evidence.
   node; no PANTHER family review under interpro/panther/ for PTHR48135.
 - Pairwise: significant similarity to phage P1 KilA (P19653) KilA-N region (z 7.4); none
   detectable to Mbp1 APSES domain 1-124 (z 1.25). The APSES link is superfamily-level only
-  (Iyer et al. 2002 [PMID:11897024 "The KilA-N domain is suggested to
-  be homologous to the fungal DNA-binding APSES domain."]).
+  (Iyer et al. 2002 [source: PMID:11897024 "The KilA-N domain is suggested to be homologous to the fungal DNA-binding APSES domain."]).
 - P1 KilA itself has no experimental molecular function (UniProt: lethal/plasmid
   establishment phenotype only; DNA binding there is IEA from keyword).
 

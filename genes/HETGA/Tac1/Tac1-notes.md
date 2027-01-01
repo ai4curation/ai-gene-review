@@ -16,48 +16,33 @@ would push a reviewer towards `REMOVE` on the molecular-function annotation.
 It is an over-simplification, and the primary papers are careful in a way that their
 own titles are not. Every primary source qualifies the absence by **tissue**:
 
-- [PMID:18232734 "naturally lack substance P (SP) and calcitonin gene-related peptide
-  (CGRP) in the skin innervation"] — note "in the skin innervation".
-- [PMID:18232734 "We initially found that the neuropeptides SP and CGRP are both missing
-  from naked mole-rat nociceptors innervating the skin"]
-- [PMID:20497578 "We have previously shown that naked mole-rats naturally lack substance
-  P (SP) in cutaneous C-fibers, but that the neurokinin-1 receptor is expressed in the
-  superficial spinal cord"]
-- [PMID:32478202 "naked mole-rats do not express neuropeptides, such as Substance P and
-  calcitonin gene-related peptide in their cutaneous C-fibers, effectively making the
-  peptidergic pain pathway hypofunctional"]
-- [PMID:32880221 "NMRs also lack calcitonin gene-related peptide (CGRP) and substance P
-  in nociceptive C fibers"]
+- [source: PMID:18232734 "naturally lack substance P (SP) and calcitonin gene-related peptide (CGRP) in the skin innervation"] — note "in the skin innervation".
+- [source: PMID:18232734 "We initially found that the neuropeptides SP and CGRP are both missing from naked mole-rat nociceptors innervating the skin"]
+- [source: PMID:20497578 "We have previously shown that naked mole-rats naturally lack substance P (SP) in cutaneous C-fibers, but that the neurokinin-1 receptor is expressed in the superficial spinal cord"]
+- [source: PMID:32478202 "naked mole-rats do not express neuropeptides, such as Substance P and calcitonin gene-related peptide in their cutaneous C-fibers, effectively making the peptidergic pain pathway hypofunctional"]
+- [source: PMID:32880221 "NMRs also lack calcitonin gene-related peptide (CGRP) and substance P in nociceptive C fibers"]
 
 And the absence is quantitative rather than absolute even within that compartment:
 
-- [PMID:32206859 "in the naked mole-rat, unmyelinated fibers in the skin were observed
-  to be virtually devoid of SP and CGRP immunostaining"]
-- [PMID:32206859 "intense CGRP and SP immunoreactivity were essentially absent from
-  small diameter"] (i.e. likely nociceptive) neurons.
+- [source: PMID:32206859 "in the naked mole-rat, unmyelinated fibers in the skin were observed to be virtually devoid of SP and CGRP immunostaining"]
+- [source: PMID:32206859 "intense CGRP and SP immunoreactivity were essentially absent from small diameter"] (i.e. likely nociceptive) neurons.
 
 The decisive sentence, which appears in the discussion of the very paper whose title
 says "an animal naturally lacking substance P", is this:
 
-- [PMID:21200438 "although SP is absent from naked mole-rat cutaneous C-fibers, both SP
-  and CGRP have been identified in presumptive sensory fibers in the viscera"]
-- [PMID:21200438 "The presence of SP and CGRP in some sensory afferents suggests that
-  peptidergic neurotransmission does occur in the naked mole-rat"]
+- [source: PMID:21200438 "although SP is absent from naked mole-rat cutaneous C-fibers, both SP and CGRP have been identified in presumptive sensory fibers in the viscera"]
+- [source: PMID:21200438 "The presence of SP and CGRP in some sensory afferents suggests that peptidergic neurotransmission does occur in the naked mole-rat"]
 
 So the accurate statement is: **substance P immunoreactivity is absent from cutaneous
 sensory fibres and small-diameter DRG/TG somata; it is present elsewhere, including
-visceral afferents.** Corroborating, in the colon: [PMID:31992138 "CGRP-positive
-extrinsic neuronal varicosities were identified encircling and tracking with blood
-vessels within the mesentery supplying the distal colon of NMR"]. The
+visceral afferents.** Corroborating, in the colon: [source: PMID:31992138 "CGRP-positive extrinsic neuronal varicosities were identified encircling and tracking with blood vessels within the mesentery supplying the distal colon of NMR"]. The
 peptidergic system is regionally reorganised, not abolished.
 
 The "myths" paper (PMID:34476892) does not list "naked mole-rats lack substance P"
 among its 28 myths, so it does not adjudicate this claim directly. It does treat the
 adjacent over-statement in exactly the way argued here — Myth 10 is "naked mole-rats
-feel no pain", and the response emphasises the word *selective*: [PMID:34476892 "Normal
-nocifensive responses were reported for noxious heat and mechanical stimuli"]. It also
-records that naked mole-rats [PMID:34476892 "have diminished substance P signalling
-under hypercapnia"] — *diminished*, and condition-dependent, not absent.
+feel no pain", and the response emphasises the word *selective*: [source: PMID:34476892 "Normal nocifensive responses were reported for noxious heat and mechanical stimuli"]. It also
+records that naked mole-rats [source: PMID:34476892 "have diminished substance P signalling under hypercapnia"] — *diminished*, and condition-dependent, not absent.
 
 ## 2. The gene and the protein are intact — sequence evidence
 
@@ -81,8 +66,7 @@ which touch substance P or neurokinin A. Both tachykinin cores end in the `F-x-G
 consensus that the GO definition of `GO:0007217` uses to *define* a tachykinin, and
 both are immediately followed by `G-K-R` — the Gly that donates the obligatory
 C-terminal amide plus the dibasic prohormone-convertase site. UniProt's own keywords
-agree that processing is expected: [file:HETGA/Tac1/Tac1-uniprot.txt "Cleavage on pair
-of basic residues"] and the `Amidation` keyword.
+agree that processing is expected: [source: file:HETGA/Tac1/Tac1-uniprot.txt "Cleavage on pair of basic residues"] and the `Amidation` keyword.
 
 Three consequences:
 
@@ -92,8 +76,7 @@ Three consequences:
    splice forms the naked mole rat actually transcribes: the entry declares no
    `ALTERNATIVE PRODUCTS`, and all three cross-referenced RefSeq proteins carry this one
    sequence. Alpha/beta/gamma/delta usage in this species is unestablished.
-2. The gene is transcribed: [file:HETGA/Tac1/Tac1-uniprot.txt "Expressed in hypothalamus
-   and 3 other cell types or tissues."] (Bgee, `ENSHGLG00000001397`).
+2. The gene is transcribed: [source: file:HETGA/Tac1/Tac1-uniprot.txt "Expressed in hypothalamus and 3 other cell types or tissues."] (Bgee, `ENSHGLG00000001397`).
 3. Nothing in the protein is broken. The "lack of substance P" is a statement about
    *where the peptide is made*, not about what the protein is or does.
 
@@ -105,44 +88,26 @@ them*, because researchers have repeatedly added substance P back and watched th
 pathway work.
 
 - **NK1R is present and functional in naked mole-rat spinal cord.**
-  [PMID:18232734 "we were able to detect the neurokinin-1 (NK1) receptor
-  immunoreactivity in naked mole-rat superficial spinal cord neurons"];
-  [PMID:32206859 "The neurokinin-1 receptor (NK1R) for SP is only present in the
-  superficial dorsal horn of the naked mole-rat spinal cord"].
-- **Exogenous substance P engages it.** [PMID:21200438 "SP also sensitized foot
-  withdrawal responses in naked mole-rats, an effect most clearly observed at the
-  highest dose tested"], and the effect is reversed by the NK1R antagonist GR-82334:
-  [PMID:21200438 "This shows that NK1 receptors function normally in the naked
-  mole-rat"]. Also [PMID:21200438 "These results indicate that spinal neurons in naked
-  mole-rats have functional SP and NMDA receptors, but that these receptors do not
-  participate in heat-evoked foot withdrawal unless SP is experimentally introduced"].
+  [source: PMID:18232734 "we were able to detect the neurokinin-1 (NK1) receptor immunoreactivity in naked mole-rat superficial spinal cord neurons"];
+  [source: PMID:32206859 "The neurokinin-1 receptor (NK1R) for SP is only present in the superficial dorsal horn of the naked mole-rat spinal cord"].
+- **Exogenous substance P engages it.** [source: PMID:21200438 "SP also sensitized foot withdrawal responses in naked mole-rats, an effect most clearly observed at the highest dose tested"], and the effect is reversed by the NK1R antagonist GR-82334:
+  [source: PMID:21200438 "This shows that NK1 receptors function normally in the naked mole-rat"]. Also [source: PMID:21200438 "These results indicate that spinal neurons in naked mole-rats have functional SP and NMDA receptors, but that these receptors do not participate in heat-evoked foot withdrawal unless SP is experimentally introduced"].
 - **Substance P rescues the missing behaviours.** Itch:
-  [PMID:20497578 "following intrathecal SP administration, naked mole-rats displayed
-  robust scratching behavior in response to histamine that was significantly greater
-  than after intrathecal saline"], via
-  [PMID:20497578 "We propose that addition of SP activates superficially located
-  neurons expressing neurokinin-1 receptors and thus increases the excitatory drive
-  into the superficial laminae"]. Inflammatory pain:
-  [PMID:32478202 "here we showed that intrathecal SP administration enhanced the
-  formalin-induced pain response in naked mole-rats, suggesting that activation of the
-  peptidergic pathway is important for the full behavioral response"].
+  [source: PMID:20497578 "following intrathecal SP administration, naked mole-rats displayed robust scratching behavior in response to histamine that was significantly greater than after intrathecal saline"], via
+  [source: PMID:20497578 "We propose that addition of SP activates superficially located neurons expressing neurokinin-1 receptors and thus increases the excitatory drive into the superficial laminae"]. Inflammatory pain:
+  [source: PMID:32478202 "here we showed that intrathecal SP administration enhanced the formalin-induced pain response in naked mole-rats, suggesting that activation of the peptidergic pathway is important for the full behavioral response"].
 - **The strongest evidence of all is a gene-level add-back.**
-  [PMID:18232734 "we used a neurotropic herpes virus engineered to express the
-  preprotachykinin gene (PPT) to infect naked mole-rat DRG neurons innervating one
-  paw"] and [PMID:18232734 "We used a neurotropic virus to reintroduce PPT gene
-  expression into naked mole-rat sensory neurons and found that capsaicin could now
-  induce thermal hyperalgesia in the treated mole-rats"]. Expressing *the gene this
+  [source: PMID:18232734 "we used a neurotropic herpes virus engineered to express the preprotachykinin gene (PPT) to infect naked mole-rat DRG neurons innervating one paw"] and [source: PMID:18232734 "We used a neurotropic virus to reintroduce PPT gene expression into naked mole-rat sensory neurons and found that capsaicin could now induce thermal hyperalgesia in the treated mole-rats"]. Expressing *the gene this
   review is about* in naked mole-rat neurons restores tachykinin-dependent
   nociceptive signalling in the intact animal. (Caveat recorded honestly: the construct
   carried a **rat** β-PPT cDNA, so this establishes that the naked mole-rat downstream
   pathway is competent, not that the naked mole-rat protein was the one assayed.)
 
 Mechanism, as understood by the authors of the naked-mole-rat work:
-[PMID:21200438 "the binding of SP to NK1 receptors, which leads to phospholipase C
-(PLC) activation and subsequent IP3-mediated calcium release"] — this is a general
+[source: PMID:21200438 "the binding of SP to NK1 receptors, which leads to phospholipase C (PLC) activation and subsequent IP3-mediated calcium release"] — this is a general
 mechanistic statement citing prior work, not a naked-mole-rat measurement, and I have
 treated it as such. It agrees with UniProt for this entry:
-[file:HETGA/Tac1/Tac1-uniprot.txt "activation of G(q) and phosphatidylinositol"]
+[source: file:HETGA/Tac1/Tac1-uniprot.txt "activation of G(q) and phosphatidylinositol"]
 hydrolysis by phospholipase C.
 
 ## 4. The curation question: does a tissue-restricted absence change a GO annotation?
@@ -173,10 +138,9 @@ Where the naked-mole-rat finding *does* legitimately bear on curation is on the
 **organism-level physiology term**, `GO:0006954` inflammatory response. In other
 mammals a large part of the tachykinin contribution to inflammation is *neurogenic* —
 substance P released from peptidergic cutaneous C-fibre terminals
-([PMID:32478202 "In most mammals, TRPV1+ peptidergic C-fibers synapse in lamina I of
-the spinal cord where the neurokinin I receptor (NK1r) for SP is also expressed"]) —
+([source: PMID:32478202 "In most mammals, TRPV1+ peptidergic C-fibers synapse in lamina I of the spinal cord where the neurokinin I receptor (NK1r) for SP is also expressed"]) —
 and that arm is precisely the one documented to be hypofunctional here
-([PMID:32478202 "effectively making the peptidergic pain pathway hypofunctional"], and
+([source: PMID:32478202 "effectively making the peptidergic pain pathway hypofunctional"], and
 the selective inflammatory-pain insensitivity of PMID:18232734). The term is still
 defensible — the capability is retained and is unmasked by SP add-back — but it is not
 a *core* function of this protein in this animal. Hence `KEEP_AS_NON_CORE`, not
@@ -213,21 +177,13 @@ Two provider records are present in the folder, and they perform very differentl
 2026-09-02, 23 citations). I read it after forming the argument in §4 from the primary
 papers, and it reaches the same conclusion by the same route:
 
-- [file:HETGA/Tac1/Tac1-deep-research-falcon.md "In the naked mole-rat, the coding locus
-  is apparently intact, but SP expression is selectively absent from cutaneous peptidergic
-  C-fibers."]
-- [file:HETGA/Tac1/Tac1-deep-research-falcon.md "This should not be generalized to
-  complete organism-wide absence: SP- and CGRP-positive presumptive sensory fibers have
-  been reported in visceral tissues, suggesting tissue- or neuronal-subtype-specific
-  regulation"]
+- [source: file:HETGA/Tac1/Tac1-deep-research-falcon.md "In the naked mole-rat, the coding locus is apparently intact, but SP expression is selectively absent from cutaneous peptidergic C-fibers."]
+- [source: file:HETGA/Tac1/Tac1-deep-research-falcon.md "This should not be generalized to complete organism-wide absence: SP- and CGRP-positive presumptive sensory fibers have been reported in visceral tissues, suggesting tissue- or neuronal-subtype-specific regulation"]
 
 It also handles the identity check properly — it explicitly separates Tac1 from Tac2 and
 does not drift onto the *C. elegans* / *Candida* / rice homonyms that swamp the affinage
 record. And it flags its own orthology-based inferences as inferences, e.g. on the
-neurokinin A arm: [file:HETGA/Tac1/Tac1-deep-research-falcon.md "Production of NKA or
-extended NKA peptides is biologically plausible from mammalian conservation but should
-remain annotated as **predicted** until naked-mole-rat transcript isoforms and endogenous
-processed peptides are established by long-read RNA sequencing and targeted peptidomics."]
+neurokinin A arm: [source: file:HETGA/Tac1/Tac1-deep-research-falcon.md "Production of NKA or extended NKA peptides is biologically plausible from mammalian conservation but should remain annotated as **predicted** until naked-mole-rat transcript isoforms and endogenous processed peptides are established by long-read RNA sequencing and targeted peptidomics."]
 That is exactly the standard I applied to the `GO:0031837` proposal.
 
 Two leads it supplied that the cached corpus does not contain, recorded here rather than
@@ -239,12 +195,10 @@ curated because neither is verifiable from the local cache:
    PMID recovered, so nothing here rests on it; it should be fetched before any future
    revision of this gene.
 2. **CAP-TAC1** (Wiggenhorn et al. 2023, *Nat Commun*, doi:10.1038/s41467-023-43857-0) —
-   [file:HETGA/Tac1/Tac1-deep-research-falcon.md "an N-terminally pyroglutamylated and
-   C-terminally amidated TAC1-derived circulating peptide"] reported as a nanomolar
+   [source: file:HETGA/Tac1/Tac1-deep-research-falcon.md "an N-terminally pyroglutamylated and C-terminally amidated TAC1-derived circulating peptide"] reported as a nanomolar
    agonist at multiple tachykinin receptors in mouse and human plasma. This is a *third*
    class of product from the TAC1 locus, beyond substance P and the neurokinin A series.
-   The report is explicit that [file:HETGA/Tac1/Tac1-deep-research-falcon.md "CAP-TAC1 has
-   **not been demonstrated in *H. glaber***"], so it is not annotated here, but it raises
+   The report is explicit that [source: file:HETGA/Tac1/Tac1-deep-research-falcon.md "CAP-TAC1 has **not been demonstrated in *H. glaber***"], so it is not annotated here, but it raises
    a real question: an animal described as lacking substance P in skin could still carry a
    systemic tachykinin tone nobody has measured. Added to `suggested_questions`.
 

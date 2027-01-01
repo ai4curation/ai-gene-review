@@ -18,7 +18,7 @@ searches and the cached publications in `publications/`.
 - UniProt Q9XVS0 is an unreviewed TrEMBL entry, 316 aa, named by PIRNR rule
   "Fatty acid 2-hydroxylase"; it belongs to the sterol desaturase family, SCS7 subfamily
   (PIRSF005149; InterPro IPR014430 Scs7; PANTHER PTHR12863:SF1 FATTY ACID 2-HYDROXYLASE)
-  [file:worm/fath-1/fath-1-uniprot.txt "Belongs to the sterol desaturase family. SCS7 subfamily."].
+  [source: file:worm/fath-1/fath-1-uniprot.txt "Belongs to the sterol desaturase family. SCS7 subfamily."].
 - Domain architecture: N-terminal cytochrome b5 heme-binding domain (residues 1-78, axial
   heme ligands at 29 and 61) and a C-terminal fatty acid hydroxylase domain (PF04116) with
   four predicted (Phobius) transmembrane helices (128-149, 161-182, 219-237, 243-267) and
@@ -35,9 +35,7 @@ searches and the cached publications in `publications/`.
   with moderate enrichment in the nuclei" [PMID:30184537]. This is a whole-cell resolution
   observation; no ER co-marker was used.
 - fath-1 RNAi from L1 causes growth retardation and shortened lifespan; intestine-specific RNAi
-  phenocopies systemic RNAi, epidermis-specific RNAi does not [PMID:30184537 "When fath-1 was
-  inactivated only in the intestine, it affected the worm growth in a similar degree as when
-  systemic knockdown was applied."].
+  phenocopies systemic RNAi, epidermis-specific RNAi does not [source: PMID:30184537 "When fath-1 was inactivated only in the intestine, it affected the worm growth in a similar degree as when systemic knockdown was applied."].
 - Product rescue: "(R)-2-OH FA supplement nicely rescued the growth defect caused by fath-1 RNAi,
   while (S)-2-OH FA did not" [PMID:30184537]. This is genetic/chemical-complementation
   evidence that the in vivo product is an (R)-2-hydroxy fatty acid; no enzyme assay with
@@ -54,9 +52,7 @@ searches and the cached publications in `publications/`.
 - "fath-1(C25A1.5) encodes a homolog of mammalian fatty acid 2-hydrolase (FA2H) responsible for the
   synthesis of the FA side chain of ceramides" [PMID:23705068] ("hydrolase" is a typo for hydroxylase).
 - fath-1 RNAi causes L1 arrest that is not rescued by d17iso-sphinganine, like cgt-1;cgt-3, and
-  is suppressed by nprl-3(ku540) [PMID:23705068 "As shown above, RNAi of fath-1, or mutating both
-  cgt-1 and cgt-3, caused larval arrest that could not be rescued by feeding with either mmBCFAs or
-  d17iso-SPA"]. The authors place FATH-1 upstream of d17iso-glucosylceramide in a
+  is suppressed by nprl-3(ku540) [source: PMID:23705068 "As shown above, RNAi of fath-1, or mutating both cgt-1 and cgt-3, caused larval arrest that could not be rescued by feeding with either mmBCFAs or d17iso-SPA"]. The authors place FATH-1 upstream of d17iso-glucosylceramide in a
   sphingolipid-TORC1 pathway controlling postembryonic development. Evidence is epistatic,
   not biochemical.
 

@@ -16,12 +16,10 @@ An earlier version of this review said flatly that loss of GPV "increases thromb
 this file had **zero** provenance markers, against CLAUDE.md's requirement to record provenance for
 assertions. A reviewer caught all three. The literature is split:
 
-[PMID:10557321 "GP V -/- platelets were hyperresponsive to thrombin, resulting in increased fibrinogen
-binding and an increased aggregation response."] — Ramakrishnan et al., PNAS 1999, which concludes GPV is a
+[source: PMID:10557321 "GP V -/- platelets were hyperresponsive to thrombin, resulting in increased fibrinogen binding and an increased aggregation response."] — Ramakrishnan et al., PNAS 1999, which concludes GPV is a
 negative modulator of platelet activation.
 
-[PMID:10590056 "Platelet aggregation and ATP secretion in response to low and high concentrations of
-thrombin were not decreased in GPV-deficient platelets compared with wild-type."] — Kahn et al., Blood
+[source: PMID:10590056 "Platelet aggregation and ATP secretion in response to low and high concentrations of thrombin were not decreased in GPV-deficient platelets compared with wild-type."] — Kahn et al., Blood
 1999, which concludes GPV is not necessary for robust thrombin signalling.
 
 Both are 1999 knockout papers in strong journals and they disagree directly. The review now cites both and

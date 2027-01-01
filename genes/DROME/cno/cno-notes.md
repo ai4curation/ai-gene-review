@@ -5,7 +5,7 @@
 - fetch-gene resolved A0A0B4KF82 (FlyBase FBgn0259212, GeneID 40620) as requested; 21 GOA rows.
 - Deep research API unavailable; manual summary in cno-deep-research-manual.md.
 - Key paper PMID:22024168 (Wee et al. 2011) read in full: Canoe PBD (aa 1755-1950) directly binds
-  Pins TPR [PMID:22024168 "We conclude that the CanoePBD directly binds the PinsTPR domain"]; RA
+  Pins TPR [source: PMID:22024168 "We conclude that the CanoePBD directly binds the PinsTPR domain"]; RA
   domains bind RanGTP; Canoe/RanGTP required for Mud cortical recruitment and Pins(TPR)/Mud spindle
   orientation in S2 induced-polarity assay.
 - Supporting entities: FBgn0020255 = Ran, FBgn0040080 = pins, FBgn0000229 = bsk,

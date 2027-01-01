@@ -66,7 +66,8 @@ Two standing rules from the annotation-reviewer skill that apply to every review
   judges each row on "does this gene product execute a function in this process". The
   tsv never needs to be opened; if it is, ignore the gene-product-to-term relationship
   type (QUALIFIER column), including every `acts_upstream_of*` value: judge the GO term
-  in its own right. The only annotation flags that matter are NOT
+  in its own right, by the participation test in CLAUDE.md ("Ignore the `acts_upstream_of*`
+  qualifiers"). The only annotation flags that matter are NOT
   (`negated: true`) and `qualifier: contributes_to`, which must be respected.
   Ortholog source reviews (e.g. `genes/human/<GENE>/`) are in scope when the defect
   is on the donor side.

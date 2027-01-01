@@ -5,51 +5,51 @@ UniProt: P19623 (SPEE_HUMAN). Gene: SRM (synonyms SPS1, SRML1). 302 aa. Chromoso
 ## Core identity and function
 
 SRM is human **spermidine synthase** (EC 2.5.1.16), also called **putrescine aminopropyltransferase**
-[file:human/SRM/SRM-uniprot.txt "RecName: Full=Spermidine synthase"; "EC=2.5.1.16"; "AltName: Full=Putrescine aminopropyltransferase"].
+[source: file:human/SRM/SRM-uniprot.txt "RecName: Full=Spermidine synthase"] [source: file:human/SRM/SRM-uniprot.txt "EC=2.5.1.16"] [source: file:human/SRM/SRM-uniprot.txt "AltName: Full=Putrescine aminopropyltransferase"].
 
 It catalyzes the committed aminopropyl-transfer step of spermidine biosynthesis: it transfers an
 aminopropyl group from **decarboxylated S-adenosylmethionine (dcSAM)** onto **putrescine**, producing
 **spermidine** plus **5'-methylthioadenosine (MTA)**
-[file:human/SRM/SRM-uniprot.txt "Catalyzes the production of spermidine from putrescine and"; "decarboxylated S-adenosylmethionine (dcSAM)"].
+[source: file:human/SRM/SRM-uniprot.txt "Catalyzes the production of spermidine from putrescine and"] [source: file:human/SRM/SRM-uniprot.txt "decarboxylated S-adenosylmethionine (dcSAM)"].
 
 Catalytic reaction (UniProt / Rhea RHEA:12721):
 `S-adenosyl 3-(methylsulfanyl)propylamine + putrescine = S-methyl-5'-thioadenosine + spermidine + H+`
-[file:human/SRM/SRM-uniprot.txt "Reaction=S-adenosyl 3-(methylsulfanyl)propylamine + putrescine = S-"].
+[source: file:human/SRM/SRM-uniprot.txt "Reaction=S-adenosyl 3-(methylsulfanyl)propylamine + putrescine = S-"].
 
 Substrate specificity: strong preference for putrescine as the amine acceptor; **very low** activity
 toward spermidine and **very low** activity toward 1,3-diaminopropane
-[file:human/SRM/SRM-uniprot.txt "Has a strong preference"; "for putrescine as substrate, and has very low activity towards 1,3-"; "Has extremely low activity towards spermidine."].
+[source: file:human/SRM/SRM-uniprot.txt "Has a strong preference"] [source: file:human/SRM/SRM-uniprot.txt "for putrescine as substrate, and has very low activity towards 1,3-"] [source: file:human/SRM/SRM-uniprot.txt "Has extremely low activity towards spermidine."].
 Aminopropyltransferases as a class "transfer aminopropyl groups from decarboxylated S-adenosylmethionine
 to amine acceptors, forming polyamines" and human spermidine synthase "is highly specific for putrescine
-as the amine acceptor" [PMID:17585781 "Aminopropyltransferases transfer aminopropyl groups from"; "S-adenosylmethionine to amine acceptors, forming polyamines"; "which is highly specific for putrescine as the amine acceptor"].
+as the amine acceptor" [source: PMID:17585781 "Aminopropyltransferases transfer aminopropyl groups from"] [source: PMID:17585781 "S-adenosylmethionine to amine acceptors, forming polyamines"] [source: PMID:17585781 "which is highly specific for putrescine as the amine acceptor"].
 
 Kinetics (PubMed:17585781, quoted in UniProt): KM = 20 uM for putrescine; KM = 0.9 uM for
 S-adenosylmethioninamine (dcSAM); kcat ~1.9 sec^-1
-[file:human/SRM/SRM-uniprot.txt "KM=20 uM for putrescine"; "KM=0.9 uM for S-adenosylmethioninamine"].
+[source: file:human/SRM/SRM-uniprot.txt "KM=20 uM for putrescine"] [source: file:human/SRM/SRM-uniprot.txt "KM=0.9 uM for S-adenosylmethioninamine"].
 
 Activity regulation: "thought to be regulated mainly by the availability of decarboxylated
 S-adenosylmethionine" (i.e. by AMD1/SAMDC output)
-[file:human/SRM/SRM-uniprot.txt "the availability of decarboxylated S-adenosylmethionine"].
+[source: file:human/SRM/SRM-uniprot.txt "the availability of decarboxylated S-adenosylmethionine"].
 
 ## Pathway / metabolic context
 
 Pathway assignment: "Amine and polyamine biosynthesis; spermidine biosynthesis; spermidine from
 putrescine: step 1/1" — i.e. the single, dedicated enzymatic step producing spermidine from putrescine
-[file:human/SRM/SRM-uniprot.txt "spermidine from putrescine: step 1/1"].
+[source: file:human/SRM/SRM-uniprot.txt "spermidine from putrescine: step 1/1"].
 Reactome places SRM in "Metabolism of polyamines" (R-HSA-351202) and as the reaction "Putrescine +
 dc-Adenosyl methionine => Spermidine + 5'-methylthioadenosine" (R-HSA-351215)
-[reactome:R-HSA-351215 "Spermidine synthase (SRM) carries out the final step of spermidine biosynthesis,"].
+[source: Reactome:R-HSA-351215 "Spermidine synthase (SRM) carries out the final step of spermidine biosynthesis,"].
 
 ## Structure / oligomeric state
 
 Member of the **spermidine/spermine synthase (aminopropyltransferase) family**; PABS domain; SAM-dependent
 methyltransferase-like (Rossmann) fold plus an N-terminal tetramerization domain
-[file:human/SRM/SRM-uniprot.txt "Belongs to the spermidine/spermine synthase family."].
+[source: file:human/SRM/SRM-uniprot.txt "Belongs to the spermidine/spermine synthase family."].
 Solved by X-ray crystallography (PDB 2O05, 2O06, 2O07, 2O0L, 3RW9) in complexes with spermidine,
 putrescine, MTA and S-adenosylmethioninamine; these structures established the catalytic mechanism and
-the structural basis of putrescine specificity [PMID:17585781 "provide a"; "general mechanistic hypothesis for the aminopropyl transfer reaction. The"; "structural basis for the specificity of the spermidine"].
-**Oligomeric state: homodimer or homotetramer** [file:human/SRM/SRM-uniprot.txt "Homodimer or homotetramer."].
-Active-site proton acceptor at residue 173 (PROSITE) [file:human/SRM/SRM-uniprot.txt "Proton acceptor"].
+the structural basis of putrescine specificity [source: PMID:17585781 "provide a"] [source: PMID:17585781 "general mechanistic hypothesis for the aminopropyl transfer reaction. The"] [source: PMID:17585781 "structural basis for the specificity of the spermidine"].
+**Oligomeric state: homodimer or homotetramer** [source: file:human/SRM/SRM-uniprot.txt "Homodimer or homotetramer."].
+Active-site proton acceptor at residue 173 (PROSITE) [source: file:human/SRM/SRM-uniprot.txt "Proton acceptor"].
 
 ## Localization
 
@@ -61,7 +61,7 @@ targeting features.
 
 The human SRM gene is on chromosome 1, comprises 8 exons / 7 introns, ~5.8 kb, GC-rich TATA-less promoter;
 transient expression of the genomic clone restored spermidine synthase activity in CHO cells with low
-endogenous activity — confirming it is a functional gene [PMID:2069720 "the gene comprised"; "of 5,818 nucleotides"; "revealed that the gene was"; "transiently expressed and hence in all likelihood represents a functional gene."].
+endogenous activity — confirming it is a functional gene [source: PMID:2069720 "the gene comprised"] [source: PMID:2069720 "of 5,818 nucleotides"] [source: PMID:2069720 "revealed that the gene was"] [source: PMID:2069720 "transiently expressed and hence in all likelihood represents a functional gene."].
 This paper (TAS in GOA for GO:0004766) is essentially a gene-structure/chromosomal-localization paper; it
 identifies SRM as spermidine synthase (EC 2.5.1.16) but does not itself provide direct enzyme-mechanism
 data — the mechanistic/enzymological evidence comes from PMID:17585781.
@@ -70,8 +70,8 @@ data — the mechanistic/enzymological evidence comes from PMID:17585781.
 
 UniProt INTERACTION section:
 - P19623–P19623 (self, NbExp=6) — homodimer/homotetramer, consistent with GO:0042802 identical protein
-  binding and GO:0042803 protein homodimerization activity [file:human/SRM/SRM-uniprot.txt "P19623; P19623: SRM; NbExp=6"].
-- P19623–P54274 (TERF1, NbExp=2) [file:human/SRM/SRM-uniprot.txt "P19623; P54274: TERF1; NbExp=2"].
+  binding and GO:0042803 protein homodimerization activity [source: file:human/SRM/SRM-uniprot.txt "P19623; P19623: SRM; NbExp=6"].
+- P19623–P54274 (TERF1, NbExp=2) [source: file:human/SRM/SRM-uniprot.txt "P19623; P54274: TERF1; NbExp=2"].
 
 GOA IPI annotations:
 - GO:0005515 protein binding, PMID:21044950 (WITH/FROM P54274 = TERF1). PMID:21044950 is a genome-wide YFP

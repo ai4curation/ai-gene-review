@@ -34,17 +34,13 @@ tubulin family.
 
 ### Experimental findings on this gene product in D. melanogaster
 
-1. **It is the ubiquitous, constitutively expressed beta-tubulin.** [PMID:3119300 "The beta 1 tubulin
-   gene of Drosophila is constitutively expressed, whereas the beta 2 tubulin is expressed specifically
-   in the testes."] It is maternally supplied: mRNA is present in nurse cells and evenly distributed in
-   early embryos [PMID:3125412 "beta 1 tubulin mRNA to be maternally expressed in the nurse cells of the
-   egg chambers and evenly distributed during early embryogenesis"].
+1. **It is the ubiquitous, constitutively expressed beta-tubulin.** [source: PMID:3119300 "The beta 1 tubulin gene of Drosophila is constitutively expressed, whereas the beta 2 tubulin is expressed specifically in the testes."] It is maternally supplied: mRNA is present in nurse cells and evenly distributed in
+   early embryos [source: PMID:3125412 "beta 1 tubulin mRNA to be maternally expressed in the nurse cells of the egg chambers and evenly distributed during early embryogenesis"].
 2. **It is incorporated into mitotic spindles.** Isotype-specific antibodies were used.
-   [PMID:1903298 "Maternally expressed beta 1 tubulin is incorporated into mitotic spindles."] Later
+   [source: PMID:1903298 "Maternally expressed beta 1 tubulin is incorporated into mitotic spindles."] Later
    expression is strong in the CNS, chordotonal organs and apodemes (same paper). In testis, beta1 is
    the only beta isotype in the early mitotic stages of spermatogenesis, and it is a major component of
-   cyst cells [PMID:8246879 "In the early, mitotically active stages of spermatogenesis, only the beta 1
-   tubulin isotype is expressed."].
+   cyst cells [source: PMID:8246879 "In the early, mitotically active stages of spermatogenesis, only the beta 1 tubulin isotype is expressed."].
 3. **It is required for microtubules to exist in fat body cells.** [PMID:32066907] RNAi against
    tubulin subunits "significantly disrupted MTs", and the extended data name the reagent as
    "β-Tub56D RNAi". UniProt's curated disruption phenotype states that "RNAi-mediated knockdown

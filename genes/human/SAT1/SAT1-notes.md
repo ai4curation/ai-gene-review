@@ -12,7 +12,7 @@ producing N1-acetylspermine / N1-acetylspermidine + CoA. The N1-acetylated produ
 then either exported from the cell or oxidized by acetylpolyamine oxidase (PAOX), driving
 back-conversion spermine → spermidine → putrescine.
 
-- FUNCTION [file:human/SAT1/SAT1-uniprot.txt "Enzyme which catalyzes the acetylation of polyamines"].
+- FUNCTION [source: file:human/SAT1/SAT1-uniprot.txt "Enzyme which catalyzes the acetylation of polyamines"].
   Substrate specificity norspermidine = spermidine >> spermine > N(1)-acetylspermine
   (PubMed:17516632). "This highly regulated enzyme allows a fine attenuation of the
   intracellular concentration of polyamines"; "Also involved in the regulation of polyamine
@@ -26,9 +26,9 @@ back-conversion spermine → spermidine → putrescine.
   kcat 8.7 s-1 (spermidine), 5 s-1 (spermine); pH optimum 8.0 (PubMed:15283699, 17516632).
 - PATHWAY (UniProt): "Amine and polyamine degradation; putrescine degradation;
   N-acetylputrescine from putrescine: step 1/1." UniPathway UPA00188/UER00363.
-- SUBUNIT: Homodimer [file:human/SAT1/SAT1-uniprot.txt "Homodimer"]
+- SUBUNIT: Homodimer [source: file:human/SAT1/SAT1-uniprot.txt "Homodimer"]
   (PubMed:16455797, 16544326, 17516632).
-- SUBCELLULAR LOCATION: [file:human/SAT1/SAT1-uniprot.txt "Cytoplasm, cytosol"]
+- SUBCELLULAR LOCATION: [source: file:human/SAT1/SAT1-uniprot.txt "Cytoplasm, cytosol"]
   (PubMed:1985966, 2241897).
 - DISEASE: Overexpression of SAT1 and consequent putrescine accumulation might play a role
   in keratosis follicularis spinulosa decalvans (KFSD) [PubMed:12215835; UniProt DISEASE note].
@@ -42,7 +42,7 @@ back-conversion spermine → spermidine → putrescine.
   catabolism of polyamines. This enzyme is highly inducible by several stimuli, including
   the natural polyamines and their structural analogues." This is the original SAT1 cDNA
   characterization and the source of the TAS diamine-N-acetyltransferase annotation. Highly
-  relevant, verified. [PMID:1985966 "rate-limiting enzyme in the catabolism of polyamines"]
+  relevant, verified. [source: PMID:1985966 "rate-limiting enzyme in the catabolism of polyamines"]
 
 - **PMID:16455797** (Bewley et al. 2006, PNAS, crystal structures): "Spermidine/spermine
   N1-acetyltransferase (SSAT) is a key enzyme in the control of polyamine levels in human
@@ -50,8 +50,8 @@ back-conversion spermine → spermidine → putrescine.
   mutant human SSAT structures with CoA/AcCoA/spermine/inhibitor; homodimer; Y140F mutant
   reduces activity ~95%. Also reports self-acetylation of Lys26. Directly establishes the
   catalytic MF and homodimer. Source of the EXP diamine-N-acetyltransferase annotation and
-  IPI identical-protein-binding (homodimer). [PMID:16455797 "a key enzyme in the control"];
-  [PMID:16455797 "SSAT was found to self-acetylate lysine-26"].
+  IPI identical-protein-binding (homodimer). [source: PMID:16455797 "a key enzyme in the control"];
+  [source: PMID:16455797 "SSAT was found to self-acetylate lysine-26"].
 
 - **PMID:17516632** (Hegde et al. 2007, Biochemistry, mechanism + structure): "The
   N1-acetylation of spermidine and spermine by spermidine/spermine acetyltransferase (SSAT)
@@ -59,8 +59,8 @@ back-conversion spermine → spermidine → putrescine.
   Random sequential kinetic mechanism; ternary complex; Tyr140 general acid, Glu92 general
   base; pH-activity bell-shaped. Source of the second EXP diamine-N-acetyltransferase
   annotation and the definitive kinetic/mechanistic characterization.
-  [PMID:17516632 "The N1-acetylation of spermidine and spermine by spermidine/spermine"];
-  [PMID:17516632 "crucial step in the regulation of the cellular"].
+  [source: PMID:17516632 "The N1-acetylation of spermidine and spermine by spermidine/spermine"];
+  [source: PMID:17516632 "crucial step in the regulation of the cellular"].
 
 - **PMID:15283699** (Coleman et al. 2004, Biochem J). IMPORTANT: the paper's *primary*
   subject is **SSAT2 (SAT2, a paralog)**, and it concludes SSAT2 is NOT a polyamine catabolic
@@ -74,8 +74,7 @@ back-conversion spermine → spermidine → putrescine.
   N-acetyltransferase activity) — the full text characterizes SSAT1 activity as the reference
   standard. However the IDA to **GO:0006596 polyamine BIOSYNTHETIC process is wrong-direction**
   (SSAT1 is catabolic, not biosynthetic) — MODIFY to polyamine catabolic process.
-  [PMID:15283699 "short-lived polyamine"]; [PMID:15283699 "inducible by polyamines and
-  polyamine analogues"]; [PMID:15283699 "plays an important role in polyamine homoeostasis"].
+  [source: PMID:15283699 "short-lived polyamine"]; [source: PMID:15283699 "inducible by polyamines and polyamine analogues"]; [source: PMID:15283699 "plays an important role in polyamine homoeostasis"].
 
 - **PMID:11866539** (Aitkenhead et al. 2002, Microvasc Res): in-vitro angiogenesis model
   (EC tube formation in 3D collagen); representational difference analysis identified genes
@@ -83,7 +82,7 @@ back-conversion spermine → spermidine → putrescine.
   This is an IEP expression-correlation annotation to GO:0001525 angiogenesis. The abstract
   foregrounds ESM-1/βig-h3/NrCAM; SAT1 is a co-identified upregulated transcript, not shown
   to have a causal angiogenic function. Keep as non-core (expression association, not the
-  enzyme's evolved role). [PMID:11866539 "2- to 10-fold upregulation"].
+  enzyme's evolved role). [source: PMID:11866539 "2- to 10-fold upregulation"].
 
 - **Reactome R-HSA-351200 "Interconversion of polyamines"**, **R-HSA-351207 "Spermine =>
   N-acetylated spermine"**, **R-HSA-351208 "Spermidine => N-acetylated spermidine"**: model

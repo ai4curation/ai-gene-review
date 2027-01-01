@@ -9,22 +9,22 @@
 
 ## Primary Function
 
-BenR is a **transcriptional activator** that regulates aromatic compound degradation in response to benzoate [file:BenR-deep-research-claudecode.md "BenR is a chromosomally-encoded transcriptional regulator that controls expression of genes involved in aromatic compound degradation"]
+BenR is a **transcriptional activator** that regulates aromatic compound degradation in response to benzoate [file:BenR-deep-research-claudecode.md; not found word for word: BenR is a chromosomally-encoded transcriptional regulator that controls expression of genes involved in aromatic compound degradation]
 
 ### Core Molecular Functions:
 1. **DNA-binding transcription factor activity**: Direct binding to promoter DNA sequences
-2. **Sequence-specific DNA binding**: Recognizes direct repeat motifs (TGCA-N₆-GGNTA) in target promoters [file:BenR-deep-research-claudecode.md "The benA promoter region contains a direct repeat sequence between nucleotides −68 and −34 that matches the XylS binding site"]
-3. **Effector-responsive regulation**: Benzoate acts as allosteric effector [file:BenR-deep-research-perplexity.md "BenR requires benzoate as an allosteric effector molecule"]
+2. **Sequence-specific DNA binding**: Recognizes direct repeat motifs (TGCA-N₆-GGNTA) in target promoters [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "The benA promoter region contains a direct repeat sequence between nucleotides −68 and −34 that matches the XylS binding site"]
+3. **Effector-responsive regulation**: Benzoate acts as allosteric effector [source: file:PSEPK/BenR/BenR-deep-research-perplexity.md "BenR requires benzoate as an allosteric effector molecule"]
 
 ## Structural Features
 
 ### Domain Architecture
-- **N-terminal domain** (~200 aa): Effector binding and dimerization [file:BenR-deep-research-claudecode.md "N-terminal domain (~200 amino acids): Variable region responsible for effector binding and dimerization"]
-- **C-terminal domain** (~99 aa, residues 215-316): HTH DNA-binding domain [file:BenR-uniprot.txt "HTH araC/xylS-type domain 215..316"]
+- **N-terminal domain** (~200 aa): Effector binding and dimerization [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "N-terminal domain (~200 amino acids): Variable region responsible for effector binding and dimerization"]
+- **C-terminal domain** (~99 aa, residues 215-316): HTH DNA-binding domain [file:BenR-uniprot.txt; not found word for word: HTH araC/xylS-type domain 215..316]
 - **Linker region**: Connects domains
 
 ### Homology
-- 62% amino acid identity to XylS [file:BenR-deep-research-claudecode.md "BenR shows 62% amino acid sequence identity to XylS"]
+- 62% amino acid identity to XylS [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "BenR shows 62% amino acid sequence identity to XylS"]
 - Member of AraC/XylS family (PTHR46796)
 
 ## Biological Process
@@ -32,39 +32,39 @@ BenR is a **transcriptional activator** that regulates aromatic compound degrada
 ### Direct Targets - ben Operon
 BenR directly activates the **benABCD** operon encoding benzoate degradation enzymes:
 
-1. **benA, benB, benC**: Benzoate 1,2-dioxygenase (Rieske-type) - converts benzoate → benzoate-cis-diol [file:BenR-deep-research-claudecode.md "benA, benB, benC: Encode the three components of benzoate 1,2-dioxygenase"]
-2. **benD**: cis-diol dehydrogenase - converts benzoate-cis-diol → catechol [file:BenR-deep-research-claudecode.md "benD: Encodes cis-diol dehydrogenase, which converts benzoate-cis-diol to catechol"]
+1. **benA, benB, benC**: Benzoate 1,2-dioxygenase (Rieske-type) - converts benzoate → benzoate-cis-diol [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "benA, benB, benC: Encode the three components of benzoate 1,2-dioxygenase"]
+2. **benD**: cis-diol dehydrogenase - converts benzoate-cis-diol → catechol [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "benD: Encodes cis-diol dehydrogenase, which converts benzoate-cis-diol to catechol"]
 3. **benK**: Benzoate permease (transport)
 4. **benF**: Porin-like protein
 5. **benE**: Membrane protein
 
 ### β-Ketoadipate Pathway Integration
-The ben genes are part of the **β-ketoadipate (ortho-cleavage) pathway** [file:BenR-deep-research-perplexity.md "The genes regulated by BenR are components of the β-ketoadipate pathway"]
+The ben genes are part of the **β-ketoadipate (ortho-cleavage) pathway** [file:BenR-deep-research-perplexity.md; not found word for word: The genes regulated by BenR are components of the β-ketoadipate pathway]
 
 **Pathway**: Benzoate → Benzoate-cis-diol → Catechol → cis,cis-muconate → β-ketoadipate → Acetyl-CoA + Succinyl-CoA
 
 ### Multi-Pathway Regulation
-BenR regulates at least three aromatic degradation pathways [file:BenR-deep-research-claudecode.md "BenR regulates at least three distinct aromatic acid degradation pathways"]:
+BenR regulates at least three aromatic degradation pathways [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "BenR regulates at least three distinct aromatic acid degradation pathways"]:
 
 1. **Benzoate degradation**: Activates chromosomal benABCD
 2. **Methylbenzoate degradation**: Activates plasmid-encoded genes
-3. **4-Hydroxybenzoate repression**: Indirectly represses pcaK (4-HBA transport) [file:BenR-deep-research-claudecode.md "Indirect repression of pcaK"]
+3. **4-Hydroxybenzoate repression**: Indirectly represses pcaK (4-HBA transport) [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "Indirect repression of pcaK"]
 
-This creates **hierarchical substrate utilization** - cells preferentially degrade benzoate over 4-HBA [file:BenR-deep-research-claudecode.md "P. putida preferentially degrades benzoate"]
+This creates **hierarchical substrate utilization** - cells preferentially degrade benzoate over 4-HBA [file:BenR-deep-research-claudecode.md; not found word for word: P. putida preferentially degrades benzoate]
 
 ## Regulatory Mechanism
 
 ### Effector-Induced Activation
-1. **Inactive state** (no benzoate): N-terminal domain inhibits C-terminal DNA-binding domain through intramolecular interactions [file:BenR-deep-research-claudecode.md "N-terminal domain interacts with and inhibits the C-terminal DNA-binding domain"]
+1. **Inactive state** (no benzoate): N-terminal domain inhibits C-terminal DNA-binding domain through intramolecular interactions [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "N-terminal domain interacts with and inhibits the C-terminal DNA-binding domain"]
 2. **Active state** (benzoate present):
    - Benzoate binds to N-terminal domain
    - Conformational change releases intramolecular inhibition
    - Promotes stable dimerization
    - BenR dimers bind to direct repeat sequences in target promoters
-   - 15-fold increase in transcription [file:BenR-deep-research-perplexity.md "15-fold increase in β-galactosidase activity"]
+   - 15-fold increase in transcription [source: file:PSEPK/BenR/BenR-deep-research-perplexity.md "15-fold increase in β-galactosidase activity"]
 
 ### Higher-Level Regulation: Crc Control
-BenR is subject to **translational repression** by Crc (catabolite repression control) [file:BenR-deep-research-claudecode.md "BenR itself is subject to regulation by Crc"]:
+BenR is subject to **translational repression** by Crc (catabolite repression control) [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "BenR itself is subject to regulation by Crc"]:
 
 - Crc binds to 5' UTR of benR mRNA
 - Inhibits translation (not transcription)
@@ -73,24 +73,24 @@ BenR is subject to **translational repression** by Crc (catabolite repression co
 
 ## Cellular Localization
 
-**Cytoplasm** [file:BenR-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"] - where it interacts with chromosomal DNA and RNA polymerase
+**Cytoplasm** [source: file:PSEPK/BenR/BenR-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"] - where it interacts with chromosomal DNA and RNA polymerase
 
 ## Experimental Evidence
 
 ### Genetic Evidence
-- benR null mutants cannot grow on benzoate [file:BenR-deep-research-claudecode.md "benR mutants are unable to grow on benzoate as sole carbon source"]
-- Essential for benzoate utilization [file:BenR-deep-research-perplexity.md "essential for benzoate metabolism"]
+- benR null mutants cannot grow on benzoate [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "benR mutants are unable to grow on benzoate as sole carbon source"]
+- Essential for benzoate utilization [file:BenR-deep-research-perplexity.md; not found word for word: essential for benzoate metabolism]
 
 ### Biochemical Evidence
-- DNase I footprinting shows direct DNA binding to benA promoter [file:BenR-deep-research-perplexity.md "DNase I footprinting analysis revealed that BenR protects specific sequences"]
-- benA-lacZ fusions show 15-fold induction by benzoate, abolished in benR mutants [file:BenR-deep-research-perplexity.md "15-fold increase in β-galactosidase activity"]
-- Heterologous expression in E. coli shows 25-fold activation [file:BenR-deep-research-perplexity.md "25-fold increase in β-galactosidase expression"]
+- DNase I footprinting shows direct DNA binding to benA promoter [file:BenR-deep-research-perplexity.md; not found word for word: DNase I footprinting analysis revealed that BenR protects specific sequences]
+- benA-lacZ fusions show 15-fold induction by benzoate, abolished in benR mutants [source: file:PSEPK/BenR/BenR-deep-research-perplexity.md "15-fold increase in β-galactosidase activity"]
+- Heterologous expression in E. coli shows 25-fold activation [source: file:PSEPK/BenR/BenR-deep-research-perplexity.md "25-fold increase in β-galactosidase expression"]
 
 ## Biotechnological Applications
 
 ### Documented Uses
-1. **Promoter engineering**: Modified Pben promoter for expanded effector specificity [file:BenR-deep-research-claudecode.md "Shaw et al. (2012) demonstrated that the BenR-Pben system can be engineered"]
-2. **Cell-free biosensors**: >200-fold dynamic range for benzoate detection [file:BenR-deep-research-claudecode.md "Voyvodic et al. (2019) successfully repurposed BenR...>200-fold dynamic range"]
+1. **Promoter engineering**: Modified Pben promoter for expanded effector specificity [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "Shaw et al. (2012) demonstrated that the BenR-Pben system can be engineered"]
+2. **Cell-free biosensors**: >200-fold dynamic range for benzoate detection [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "Voyvodic et al. (2019) successfully repurposed BenR...>200-fold dynamic range"]
 3. **Metabolic transducers**: Converting other compounds (hippuric acid, cocaine) to benzoate for detection
 4. **Synthetic biology logic gates**: OR-gate behavior with multiple effectors
 
@@ -99,16 +99,16 @@ BenR is subject to **translational repression** by Crc (catabolite repression co
 ### BenR vs XylS (P. putida)
 - 62% identity, but different effector specificity
 - Both are AraC/XylS family
-- Pben promoter evolved to avoid XylS cross-activation [file:BenR-deep-research-claudecode.md "Pben promoter has evolved remarkable specificity"]
+- Pben promoter evolved to avoid XylS cross-activation [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "Pben promoter has evolved remarkable specificity"]
 
 ### BenR vs BenM (Acinetobacter)
 - BenM is LysR-type regulator (different family)
 - BenM recognizes two effectors (benzoate + muconate) with synergy
-- **Convergent evolution** - different protein scaffolds, same regulatory outcome [file:BenR-deep-research-perplexity.md "convergent evolution of regulatory mechanisms"]
+- **Convergent evolution** - different protein scaffolds, same regulatory outcome [source: file:PSEPK/BenR/BenR-deep-research-perplexity.md "convergent evolution of regulatory mechanisms"]
 
 ## Conservation
 
-BenR homologs exist across Pseudomonas species [file:BenR-deep-research-claudecode.md "BenR homologs exist across Pseudomonas species"]:
+BenR homologs exist across Pseudomonas species [source: file:PSEPK/BenR/BenR-deep-research-claudecode.md "BenR homologs exist across Pseudomonas species"]:
 - P. putida KT2440 (this gene)
 - P. fluorescens MB214
 - P. aeruginosa

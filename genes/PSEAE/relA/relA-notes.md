@@ -11,24 +11,16 @@
 ## Function
 
 - RelA is the ribosome-associated (p)ppGpp synthetase activated by uncharged tRNA during amino-acid
-  starvation [PMID:15385461 "During amino acid starvation, production of the nucleotides guanosine
-  tetraphosphate and guanosine pentaphosphate (ppGpp and pppGpp, respectively) is enhanced via the
-  ribosome-associated RelA protein"].
+  starvation [source: PMID:15385461 "During amino acid starvation, production of the nucleotides guanosine tetraphosphate and guanosine pentaphosphate (ppGpp and pppGpp, respectively) is enhanced via the ribosome-associated RelA protein"].
 - In PAO1 a relA mutant makes no detectable (p)ppGpp after serine hydroxamate (serine starvation), and
-  multicopy relA restores synthesis even without inducer [PMID:15385461 "ppGpp and pppGpp were
-  undetectable in the relA mutant, whereas wild-type PAO1 produced high levels of ppGpp and pppGpp"; "We
-  were also able to restore ppGpp and pppGpp production through overexpressing the relA gene"].
+  multicopy relA restores synthesis even without inducer [source: PMID:15385461 "ppGpp and pppGpp were undetectable in the relA mutant, whereas wild-type PAO1 produced high levels of ppGpp and pppGpp"] [source: PMID:15385461 "We were also able to restore ppGpp and pppGpp production through overexpressing the relA gene"].
 - Downstream phenotypes of relA loss (reduced Drosophila virulence, altered 3-oxo-C12-HSL and PQS, more
   pyocyanin, less elastase, lower RpoS) are consequences of the alarmone, not RelA's own processes
   [PMID:15385461 abstract].
 - SpoT supplies (p)ppGpp under carbon/other starvation and in stationary phase; relA spoT double mutant
-  is ppGpp-null under all conditions [PMID:21788391 "no (p)ppGpp synthesis could be detected in the relA
-  spoT double mutant under any growth condition tested"; PMID:18776018 abstract "accumulation of ppGpp in
-  the wild type and the DeltarelA mutant in stationary phase, indicating a SpoT-derived control"].
+  is ppGpp-null under all conditions [source: PMID:21788391 "no (p)ppGpp synthesis could be detected in the relA spoT double mutant under any growth condition tested"] [source: PMID:18776018 "accumulation of ppGpp in the wild type and the DeltarelA mutant in stationary phase, indicating a SpoT-derived control"] (abstract).
 - Hydrolase: in beta/gamma-proteobacteria RelA lost (p)ppGpp hydrolase activity after the Rel
-  duplication; SpoT kept it [PMID:21858139 "Rel[HS] and SpoT[HS] are well conserved in residues that line
-  the HD binding pocket, while RelA is clearly more divergent, consistent with its loss of hydrolase
-  activity"]. No hydrolase activity has been reported for P. aeruginosa RelA; I did not test the HD
+  duplication; SpoT kept it [source: PMID:21858139 "Rel[HS] and SpoT[HS] are well conserved in residues that line the HD binding pocket, while RelA is clearly more divergent, consistent with its loss of hydrolase activity"]. No hydrolase activity has been reported for P. aeruginosa RelA; I did not test the HD
   motif directly.
 
 ## Annotation decisions

@@ -20,10 +20,10 @@ Started 2026-11-18, as a follow-up to the evolutionary reviews of the succinyl-C
 ## UniProt record (entry version 125, sequence version 1)
 
 - Reviewed entry SUCB1_DICDI, protein existence level 3 (inferred from homology). The entry cites only the two genome papers (PMID:12097910, PMID:15875012).
-- Every functional statement carries the HAMAP rule MF_03220 as its evidence; none is experimental. [file:DICDI/scsC/scsC-uniprot.txt "The beta subunit provides nucleotide specificity of the enzyme and binds the substrate succinate, while the binding sites for coenzyme A and phosphate are found in the alpha subunit."]
-- [file:DICDI/scsC/scsC-uniprot.txt "Reaction=succinate + ATP + CoA = succinyl-CoA + ADP + phosphate;"]
-- [file:DICDI/scsC/scsC-uniprot.txt "Heterodimer of an alpha and a beta subunit. The beta subunit determines specificity for ATP."]
-- [file:DICDI/scsC/scsC-uniprot.txt "Belongs to the succinate/malate CoA ligase beta subunit family. ATP-specific subunit beta subfamily."]
+- Every functional statement carries the HAMAP rule MF_03220 as its evidence; none is experimental. [source: file:DICDI/scsC/scsC-uniprot.txt "The beta subunit provides nucleotide specificity of the enzyme and binds the substrate succinate, while the binding sites for coenzyme A and phosphate are found in the alpha subunit."]
+- [source: file:DICDI/scsC/scsC-uniprot.txt "Reaction=succinate + ATP + CoA = succinyl-CoA + ADP + phosphate;"]
+- [source: file:DICDI/scsC/scsC-uniprot.txt "Heterodimer of an alpha and a beta subunit. The beta subunit determines specificity for ATP."]
+- [source: file:DICDI/scsC/scsC-uniprot.txt "Belongs to the succinate/malate CoA ligase beta subunit family. ATP-specific subunit beta subfamily."]
 - Predicted features from the rule: transit peptide 1..17, chain 18..445, ATP-grasp domain 43..270, ATP at 80 and 87..89, Mg(2+) at 240 and 254, substrate shared with the alpha subunit at 305 and 362..364.
 - Family cross-references: PANTHER PTHR11815:SF1, HAMAP MF_03220 (Succ_CoA_betaA_euk), InterPro IPR034723, Pfam PF08442 and PF00549.
 
@@ -55,11 +55,11 @@ Not read: the full text of PMID:20013782 (2-D DIGE mitochondrial proteome, 96 pr
 
 All of these papers are abstract-only in the cache.
 
-- The purified enzyme uses GTP. [PMID:7771809 "We have previously shown that the enzyme purified from growing D. discoideum is a GTP-utilizing enzyme"]
-- The partially purified alpha subunit is phosphorylated with GTP and little or not at all with ATP; crude preparations accept both. [PMID:8448193 "In crude sample preparations, p36 could be phosphorylated by both ATP or GTP"] [PMID:8448193 "Partially purified p36 retained its ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP"]
-- A second laboratory also saw both nucleotides label the alpha subunit in crude mitochondrial fractions. [PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as phosphoryl donors"]
-- The enzyme is an alpha/beta dimer. [PMID:8240297 "Gel-filtration analyses indicate that SCS in our system behaves as a non-interacting alpha beta dimer"] This does not say which beta subunit.
-- The alpha subunit has a cleaved 16-residue targeting sequence and is a single-copy gene. [PMID:7771809 "Direct amino acid sequence data indicate that the first 16 amino acids encoded by the cDNA comprise a mitochondrial targeting sequence"] [PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is developmentally regulated"]
+- The purified enzyme uses GTP. [source: PMID:7771809 "We have previously shown that the enzyme purified from growing D. discoideum is a GTP-utilizing enzyme"]
+- The partially purified alpha subunit is phosphorylated with GTP and little or not at all with ATP; crude preparations accept both. [source: PMID:8448193 "In crude sample preparations, p36 could be phosphorylated by both ATP or GTP"] [source: PMID:8448193 "Partially purified p36 retained its ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP"]
+- A second laboratory also saw both nucleotides label the alpha subunit in crude mitochondrial fractions. [source: PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as phosphoryl donors"]
+- The enzyme is an alpha/beta dimer. [source: PMID:8240297 "Gel-filtration analyses indicate that SCS in our system behaves as a non-interacting alpha beta dimer"] This does not say which beta subunit.
+- The alpha subunit has a cleaved 16-residue targeting sequence and is a single-copy gene. [source: PMID:7771809 "Direct amino acid sequence data indicate that the first 16 amino acids encoded by the cDNA comprise a mitochondrial targeting sequence"] [source: PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is developmentally regulated"]
 
 What this means for scsC:
 
@@ -71,8 +71,8 @@ What this means for scsC:
 
 I downloaded the supplementary tables of PMC9118663 from Europe PMC on 2026-11-18 and read the rows for Q55AI5 myself. The values are in the spreadsheets and not in the cached text, so they cannot be quoted.
 
-- Design. [PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"]
-- Classification. [PMID:35602934 "we assessed the probability of a protein localizing to mitochondria by comparing its relative enrichment in mitochondrial preparations to a list of 47 authentic mitochondrial proteins that include components of electron transport chain complexes and enzymes in the citric acid cycle"] [PMID:35602934 "We chose an RER cutoff of 0.392"]
+- Design. [source: PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"]
+- Classification. [source: PMID:35602934 "we assessed the probability of a protein localizing to mitochondria by comparing its relative enrichment in mitochondrial preparations to a list of 47 authentic mitochondrial proteins that include components of electron transport chain complexes and enzymes in the citric acid cycle"] [source: PMID:35602934 "We chose an RER cutoff of 0.392"]
 - Values for Q55AI5 (DDB_G0271842):
   - Table S2: enrichment ratios crude/lysate 0.781, pure/lysate 0.854, pure/crude 1.093. The pure/lysate value is the RER.
   - Table S4: RER 0.854, probability 1 of belonging to the mitochondrial cluster.
@@ -84,7 +84,7 @@ I downloaded the supplementary tables of PMC9118663 from Europe PMC on 2026-11-1
 - The same tables give RER 1.021 for scsA and 0.799 for scsB (from the scsB review, which read them directly). All three SCS subunits are in purified mitochondria of axenically growing AX2 cells.
 - Limits: whole-organelle proteomics, no sub-mitochondrial resolution, no information on activity or on the partner of scsC.
 
-A second proteome, PMID:33923051 (full text in the cache), reports only the alpha subunit among SCS subunits: [PMID:33923051 "succinate-CoA ligase (XP_636263.1)"]. The text does not contain scsC or its RefSeq accession XP_645537.1.
+A second proteome, PMID:33923051 (full text in the cache), reports only the alpha subunit among SCS subunits: [source: PMID:33923051 "succinate-CoA ligase (XP_636263.1)"]. The text does not contain scsC or its RefSeq accession XP_645537.1.
 
 A lead that is not literature: the dictyBase developmental proteome viewer has an entry for scsC at all five life-cycle stages, at abundance similar to scsB and scsA. The preparatory search read it from the dictyBase site and did not resolve its publication, so it is not cited in the review.
 
@@ -93,26 +93,26 @@ A lead that is not literature: the dictyBase developmental proteome viewer has a
 - PANTHER PTHR11815, subfamily SF1. Path from the root: PTN000212531 (LUCA) > PTN000212530 (duplication) > PTN008330414 (the A daughter, 63 leaves), which holds human SUCLA2, yeast LSC2 and S. pombe SPCC1620.08.
 - scsC is not below PTN000929335, the node where PAINT places the gain of GDP-forming activity and the loss of ADP-forming activity. Its paralog scsB is.
 - PAINT annotations that reach this leaf (`interpro/panther/PTHR11815/PTHR11815-paint.tsv`): ADP-forming activity, tricarboxylic acid cycle, succinyl-CoA metabolic process and succinate-CoA ligase complex from the LUCA node PTN000212531; mitochondrion from the duplication node PTN000212530.
-- Independent trees. [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| Dictyostelium Q55AI5 (Pro) | A daughter | with SUCLA2 | 127 / 59 / 14 | with SUCLA2 |"] Q55AI5 is with SUCLA2 in 127 of 200 neighbor-joining bootstrap trees, with SUCLG2 in 59 and outside both in 14; the maximum-likelihood tree places it with SUCLA2.
-- The maximum-likelihood clade that joins it to SUCLA2 has 24 sequences and ultrafast bootstrap 98, and is found in 33 of 200 neighbor-joining bootstrap trees. [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| human SUCLA2 and the Dictyostelium Pro20 gene | 24: the 16 above, Monosiga A9UTU9 (Gly20), Dictyostelium Q55AI5, Phytophthora H3GTW5, Thalassiosira B8BS06, three Paramecium Pro20 genes and Plasmodium Q8ILE9; no Gln20 sequence | 98 to 98 | 33/200 |"]
+- Independent trees. [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| Dictyostelium Q55AI5 (Pro) | A daughter | with SUCLA2 | 127 / 59 / 14 | with SUCLA2 |"] Q55AI5 is with SUCLA2 in 127 of 200 neighbor-joining bootstrap trees, with SUCLG2 in 59 and outside both in 14; the maximum-likelihood tree places it with SUCLA2.
+- The maximum-likelihood clade that joins it to SUCLA2 has 24 sequences and ultrafast bootstrap 98, and is found in 33 of 200 neighbor-joining bootstrap trees. [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "| human SUCLA2 and the Dictyostelium Pro20 gene | 24: the 16 above, Monosiga A9UTU9 (Gly20), Dictyostelium Q55AI5, Phytophthora H3GTW5, Thalassiosira B8BS06, three Paramecium Pro20 genes and Plasmodium Q8ILE9; no Gln20 sequence | 98 to 98 | 33/200 |"]
 - So the A-type placement of scsC agrees between PANTHER and the maximum-likelihood tree, and is only moderately supported by neighbor joining. It is weaker than for yeast LSC2 (197 of 200). scsC is not in the 16-sequence fungal and animal clade with ultrafast bootstrap 100.
 - Pairwise identity does not help: scsC is 57.9% identical to its paralog scsB, 54.6% to human SUCLA2 and 52.8% to human SUCLG2 (`scsC-bioinformatics/RESULTS.md`).
 - The family review of PTHR11815 rates the placement of ADP-forming activity at the LUCA node as needing pruning for leaves other than scsC, and says that the term holds for the A-type lineage. Its description of SF1 says "ADP-forming where assayed (S. cerevisiae, animal SUCLA2)". The Dictyostelium member is not assayed.
 
 ## Family-level evidence on nucleotide specificity
 
-- Yeast, the closest assayed A-type enzyme: [PMID:9874242 "The yeast succinyl-CoA ligase was shown to utilize ATP but not GTP for succinyl-CoA synthesis"]
-- Pigeon enzymes (abstract only): [PMID:9765290 "Two succinyl-CoA synthetases, one highly specific for GTP/GDP and the other for ATP/ADP, have been purified to homogeneity from pigeon liver and breast muscle"]
-- Position 20 does not decide nucleotide use alone. [file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "The residue therefore does not by itself decide nucleotide use for an unassayed subunit."] Blastocystis (full text): [PMID:18452512 "Although analysis of residues inside the nucleotide-binding site suggests that Blastocystis SCS is GTP-specific, we demonstrate that it is ATP-specific."] Thermus aquaticus SCS has Pro20 and prefers GTP (stated in the LSC2 analysis from PMID:22751660, which I did not read for this review).
+- Yeast, the closest assayed A-type enzyme: [source: PMID:9874242 "The yeast succinyl-CoA ligase was shown to utilize ATP but not GTP for succinyl-CoA synthesis"]
+- Pigeon enzymes (abstract only): [source: PMID:9765290 "Two succinyl-CoA synthetases, one highly specific for GTP/GDP and the other for ATP/ADP, have been purified to homogeneity from pigeon liver and breast muscle"]
+- Position 20 does not decide nucleotide use alone. [source: file:yeast/LSC2/LSC2-bioinformatics/RESULTS.md "The residue therefore does not by itself decide nucleotide use for an unassayed subunit."] Blastocystis (full text): [source: PMID:18452512 "Although analysis of residues inside the nucleotide-binding site suggests that Blastocystis SCS is GTP-specific, we demonstrate that it is ATP-specific."] Thermus aquaticus SCS has Pro20 and prefers GTP (stated in the LSC2 analysis from PMID:22751660, which I did not read for this review).
 
 ## N-terminus and sub-mitochondrial location
 
 Analysis in `scsC-bioinformatics/` (script `nterm_extension.py`, results in `results.yaml` and `RESULTS.md`).
 
-- Six reference beta subunits (human SUCLA2, human, pig and mouse SUCLG2, yeast LSC2, E. coli SucC) place their mature start on Leu35 of Q55AI5. [file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "Six of the seven references with a mature start place it on Leu35 of Q55AI5."]
-- The 34 residues ahead of Leu35 are basic and have no acidic residue. [file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "They contain 7 basic residues (Lys or Arg), no acidic residue (Asp or Glu), 9 Ser or Thr and 13 hydrophobic residues"]
+- Six reference beta subunits (human SUCLA2, human, pig and mouse SUCLG2, yeast LSC2, E. coli SucC) place their mature start on Leu35 of Q55AI5. [source: file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "Six of the seven references with a mature start place it on Leu35 of Q55AI5."]
+- The 34 residues ahead of Leu35 are basic and have no acidic residue. [source: file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "They contain 7 basic residues (Lys or Arg), no acidic residue (Asp or Glu), 9 Ser or Thr and 13 hydrophobic residues"]
 - Position 20 of the mature subunit is Pro54.
-- The transit peptide in the UniProt record is 1..17, from the family rule. It is half the length of the extension. [file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "The transit peptide in the UniProt record (1..17) is half the length of the extension."] The cleavage site has not been measured, so this is an open point and not an error in the record.
+- The transit peptide in the UniProt record is 1..17, from the family rule. It is half the length of the extension. [source: file:DICDI/scsC/scsC-bioinformatics/RESULTS.md "The transit peptide in the UniProt record (1..17) is half the length of the extension."] The cleavage site has not been measured, so this is an open point and not an error in the record.
 - TargetP-2.0 predicts a mitochondrial targeting peptide (Table S1 and Table S5 of PMID:35602934). The paralog scsB is predicted OTHER in the same tables.
 
 Reasoning for a mitochondrial matrix row (inferred by curator, added beside the three mitochondrion rows):

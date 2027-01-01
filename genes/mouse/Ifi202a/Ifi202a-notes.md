@@ -7,13 +7,11 @@ entry is Ifi202 with Ifi202a/Ifi202b as synonyms (the locus is duplicated in mou
 
 ## Architecture explains everything
 
-Two HIN domains, **no pyrin domain**. [PMID:23850291, "only HIN1 of p202 binds double-stranded DNA (dsDNA), while
-HIN2 forms a homotetramer"]; HIN1 binds dsDNA on the face opposite the AIM2/IFI16 site and
-[PMID:24419611, "binds DNA more tightly than does AIM2 HIN"]; tetramerisation "provided enhanced avidity for dsDNA".
+Two HIN domains, **no pyrin domain**. [source: PMID:23850291 "only HIN1 of p202 binds double-stranded DNA (dsDNA), while HIN2 forms a homotetramer"]; HIN1 binds dsDNA on the face opposite the AIM2/IFI16 site and
+[source: PMID:24419611 "binds DNA more tightly than does AIM2 HIN"]; tetramerisation "provided enhanced avidity for dsDNA".
 So p202 out-competes AIM2 for ligand but cannot nucleate ASC - a dominant-negative by construction. Second route:
-[PMID:23850291, "HIN2 of p202 interacts with the AIM HIN domain"], preventing dsDNA-dependent ASC clustering.
-Knockdown confirms the direction: [PMID:19131592, "Knockdown studies showed p202 to be an inhibitor of DNA-induced
-caspase activation"], while AIM2 "was required for caspase activation by cytoplasmic dsDNA".
+[source: PMID:23850291 "HIN2 of p202 interacts with the AIM HIN domain"], preventing dsDNA-dependent ASC clustering.
+Knockdown confirms the direction: [source: PMID:19131592 "Knockdown studies showed p202 to be an inhibitor of DNA-induced caspase activation"], while AIM2 "was required for caspase activation by cytoplasmic dsDNA".
 
 ## The sign-inversion problem (GO:0002218)
 

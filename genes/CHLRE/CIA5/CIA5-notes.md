@@ -18,32 +18,25 @@
 ## Identity and structure
 
 - Cloned independently as Ccm1 and Cia5 in back-to-back PNAS papers.
-  [PMID:11287669 "we isolated a nuclear regulatory gene, Ccm1, encoding a 699-aa
-  hydrophilic protein with a putative zinc-finger motif in its N-terminal region and
-  a Gln repeat characteristic of transcriptional activators"]
-- cia5 lesion is His54 in the zinc finger. [PMID:11287669 "His-54 within the putative
-  zinc-finger motif of the CCM1 is crucial to its regulatory function"]
-- Two zinc sites, each binding 1 Zn. [PMID:18202004 "1 mol of zinc is bound to 1 mol
-  of amino acid regions 1-71 and 72-101 of CCM1, respectively"]; C2H2 finger at
-  ~35-70 [PMID:42448334 "one in a C2H2 zinc finger between amino acids 35 and 70"].
+  [source: PMID:11287669 "we isolated a nuclear regulatory gene, Ccm1, encoding a 699-aa hydrophilic protein with a putative zinc-finger motif in its N-terminal region and a Gln repeat characteristic of transcriptional activators"]
+- cia5 lesion is His54 in the zinc finger. [source: PMID:11287669 "His-54 within the putative zinc-finger motif of the CCM1 is crucial to its regulatory function"]
+- Two zinc sites, each binding 1 Zn. [source: PMID:18202004 "1 mol of zinc is bound to 1 mol of amino acid regions 1-71 and 72-101 of CCM1, respectively"]; C2H2 finger at
+  ~35-70 [source: PMID:42448334 "one in a C2H2 zinc finger between amino acids 35 and 70"].
 - Complex of 290-580 kDa [PMID:18202004].
 - Volvox ortholog, 51% identity, conserved zinc region, putative NLS/NES, C-terminal
   LXXLL [PMID:21253860]. Lineage-restricted [PMID:42488443].
 
 ## Expression / regulation of CIA5 itself
 
-- mRNA and protein constitutive in high and low CO2 [PMID:11309511 "is present
-  constitutively in low and high CO2 conditions"]; therefore thought to be activated
+- mRNA and protein constitutive in high and low CO2 [source: PMID:11309511 "is present constitutively in low and high CO2 conditions"]; therefore thought to be activated
   post-translationally [PMID:22634760].
 - C-terminal 54-aa truncation complements but causes constitutive expression of
   CO2-responsive genes [PMID:11309511].
-- Degraded by proteasome under Zn deficiency [PMID:42448334 "its encoded protein
-  undergoes proteasomal degradation under Zn deficiency"].
+- Degraded by proteasome under Zn deficiency [source: PMID:42448334 "its encoded protein undergoes proteasomal degradation under Zn deficiency"].
 
 ## Localization
 
-- Nuclear: CCM1-mGold in ccm1-1 [PMID:41637450 "Confocal microscopy revealed strong
-  nuclear signals in both transformants under HC and VLC conditions (Fig. 3A)."].
+- Nuclear: CCM1-mGold in ccm1-1 [source: PMID:41637450 "Confocal microscopy revealed strong nuclear signals in both transformants under HC and VLC conditions (Fig. 3A)."].
   Earlier report (Wang et al. 2005, Can J Bot; not in PubMed) cited by PMID:42448334.
 
 ## Interactors

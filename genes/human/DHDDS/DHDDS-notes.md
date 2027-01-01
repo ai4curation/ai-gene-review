@@ -16,7 +16,7 @@ to **dolichyl phosphate (Dol-P)**, the essential glycan carrier lipid for N-link
 glycosylation, O-mannosylation and GPI-anchor synthesis in the ER.
 
 - EC 2.5.1.87; Rhea RHEA:53008. Requires **Mg2+** (1 per subunit).
-  [file:human/DHDDS/DHDDS-uniprot.txt "EC=2.5.1.87"; "Name=Mg(2+)"]
+  [source: file:human/DHDDS/DHDDS-uniprot.txt "EC=2.5.1.87"] [source: file:human/DHDDS/DHDDS-uniprot.txt "Name=Mg(2+)"]
 - Reaction: "n isopentenyl diphosphate + (2E,6E)-farnesyl diphosphate = a di-trans,poly-cis-polyprenyl diphosphate + n diphosphate"
   [file:human/DHDDS/DHDDS-uniprot.txt].
 - FUNCTION: "With NUS1, forms the dehydrodolichyl diphosphate synthase (DDS) complex,

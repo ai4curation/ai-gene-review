@@ -17,14 +17,11 @@ No ProtNLM2 output was opened or used.
 ### Experimental evidence in mouse
 - **Lysine catabolism / AASA dehydrogenase (IMP).** In constitutive Aldh7a1-KO mice, the metabolites
   upstream of the ALDH7A1 step (P6C, α-AASA, pipecolic acid) build up in brain and liver
-  [PMID:32969477 "three upstream lysine catabolic products (P6C, α-AASA and PIP) accumulated in
-  significantly higher concentrations in brain and liver tissues of KO mice"]. A second KO study confirms
-  tissue-specific changes in lysine metabolism [PMID:39661514 abstract only, "of tissues from
-  Aldh7a1-deficient mice, which reveal tissue-specific differences"]. No purified mouse enzyme assay
+  [source: PMID:32969477 "three upstream lysine catabolic products (P6C, α-AASA and PIP) accumulated in significantly higher concentrations in brain and liver tissues of KO mice"]. A second KO study confirms
+  tissue-specific changes in lysine metabolism [source: PMID:39661514 "of tissues from Aldh7a1-deficient mice, which reveal tissue-specific differences"] (abstract only). No purified mouse enzyme assay
   was found, so the mouse MF rests on substrate accumulation in vivo plus orthology to human.
 - **Location (mouse tissue).** Fractionation of mouse liver and kidney found the protein in nuclei,
-  mitochondria and cytosol but not in microsomes [PMID:20207735 "Subcellular fractionation of liver and
-  kidney revealed ALDH7A1 localization in nuclei, mitochondria, and cytosol"]. Immunohistochemistry of
+  mitochondria and cytosol but not in microsomes [source: PMID:20207735 "Subcellular fractionation of liver and kidney revealed ALDH7A1 localization in nuclei, mitochondria, and cytosol"]. Immunohistochemistry of
   mouse heart, liver and kidney showed cytosolic and nuclear staining. Mouse has two transcript classes,
   one with and one without the 28-aa mitochondrial presequence (isoform 1 = mALDH7A1_v2, mitochondrial;
   isoform 2 = mALDH7A1_v1, non-mitochondrial).

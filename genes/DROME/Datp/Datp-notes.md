@@ -25,25 +25,25 @@
 ## Summary of evidence
 
 - Recombinant Apf/Datp is a heat-stable 16.6 kDa Nudix hydrolase specific for diadenosine
-  polyphosphates [PMID:17344088 "we have expressed and characterized a heat stable, 16.6kDa Nudix hydrolase (Apf) that specifically metabolizes these nucleotides from a Drosophila melanogaster cDNA"].
+  polyphosphates [source: PMID:17344088 "we have expressed and characterized a heat stable, 16.6kDa Nudix hydrolase (Apf) that specifically metabolizes these nucleotides from a Drosophila melanogaster cDNA"].
 - Ap4A -> ATP + AMP; Km 9 uM, kcat 43 s-1 (pH 6.5, Zn2+); Km 12 uM, kcat 13 s-1 (pH 7.5, Mg2+)
-  [PMID:17344088 "diadenosine tetraphosphate is hydrolysed to ATP and AMP with K(m), k(cat) and k(cat)/K(m) values 9microM, 43s(-1) and 4.8microM(-1)s(-1)"].
+  [source: PMID:17344088 "diadenosine tetraphosphate is hydrolysed to ATP and AMP with K(m), k(cat) and k(cat)/K(m) values 9microM, 43s(-1) and 4.8microM(-1)s(-1)"].
 - Always produces an NTP; substrate preference depends on pH and metal
-  [PMID:17344088 "Apf always produces an NTP product, with substrate preference depending on pH and divalent ion (Zn(2+) or Mg(2+))"].
-- Ap6A -> ATP efficiently only at pH 7.5 with Mg2+ [PMID:17344088 "diadenosine hexaphosphate is efficiently hydrolysed to ATP only at pH 7.5 with 20mMMg(2+)"].
+  [source: PMID:17344088 "Apf always produces an NTP product, with substrate preference depending on pH and divalent ion (Zn(2+) or Mg(2+))"].
+- Ap6A -> ATP efficiently only at pH 7.5 with Mg2+ [source: PMID:17344088 "diadenosine hexaphosphate is efficiently hydrolysed to ATP only at pH 7.5 with 20mMMg(2+)"].
 - Fluoride inhibition with Mg2+ only (MgF3- transition-state analogue)
-  [PMID:17344088 "supporting the view that inhibition involves a specific, MgF(3)(-)-containing transition state analogue complex"].
-- Expression highest in embryos and adult females [PMID:17344088 "Apf mRNA levels to be highest in embryos and adult females"].
+  [source: PMID:17344088 "supporting the view that inhibition involves a specific, MgF(3)(-)-containing transition state analogue complex"].
+- Expression highest in embryos and adult females [source: PMID:17344088 "Apf mRNA levels to be highest in embryos and adult females"].
 - Apf-EGFP predominantly nuclear, apparent euchromatin/facultative heterochromatin association
-  [PMID:17344088 "Subcellular localization with Apf-EGFP fusion constructs reveals Apf to be predominantly nuclear, having an apparent preferential association with euchromatin and facultative heterochromatin."].
+  [source: PMID:17344088 "Subcellular localization with Apf-EGFP fusion constructs reveals Apf to be predominantly nuclear, having an apparent preferential association with euchromatin and facultative heterochromatin."].
 - An earlier embryonic Ap4A hydrolase activity (26 kDa, Co2+-stimulated, Zn2+-inhibited) peaked
   1.5 h after fertilization and was speculatively linked to nuclear division
-  [PMID:2558922 "The profile of activity is compatible with its involvement in the regulation of nuclear division."];
-  Winward et al. say Apf is distinguishable from it [PMID:17344088 "with features that distinguish it from a previously reported bis (5'-nucleosyl)-tetraphosphatase hydrolase activity from Drosophila embryos"].
+  [source: PMID:2558922 "The profile of activity is compatible with its involvement in the regulation of nuclear division."];
+  Winward et al. say Apf is distinguishable from it [source: PMID:17344088 "with features that distinguish it from a previously reported bis (5'-nucleosyl)-tetraphosphatase hydrolase activity from Drosophila embryos"].
   The FlyBase/Alliance comment "Datp is involved in the activation of nuclear division" probably
   derives from this; it is not used as evidence here.
 - Ap4A levels in Drosophila cells: sub-micromolar, rising under heat shock and high cadmium
-  [PMID:4066685 "Upon heat-shock from 19 to 37 degrees C, Ap4A, Ap3A, and Ap3G increase up to 2.2, 3, and 3.3 times their initial levels, respectively."].
+  [source: PMID:4066685 "Upon heat-shock from 19 to 37 degrees C, Ap4A, Ap3A, and Ap3G increase up to 2.2, 3, and 3.3 times their initial levels, respectively."].
 - FlyBase auto-summary (FB2026_03): 8 alleles; phenotypic classes "fertile; partially lethal;
   viable; abnormal pain response" (the nociception class presumably from a large-scale screen;
   not followed up here).
@@ -76,12 +76,12 @@ gene identity (Datp = Apf = CG31713 = Q4V6M1) and found no fly literature beyond
 PMID:17344088. Additions, none of which change a curation decision:
 
 - 48.6% full-length identity to human NUDT2 (P50583) with a conserved Nudix box
-  [file:DROME/Datp/Datp-deep-research-openscientist.md "gives **68 of 140 aligned positions identical = 48.6% identity**"];
+  [source: file:DROME/Datp/Datp-deep-research-openscientist.md "gives **68 of 140 aligned positions identical = 48.6% identity**"];
   Nudix box R50-E51-T52-K53-E54-E55-A56-G57 (consistent with the UniProt sequence; MOTIF 36..57).
 - AlphaFold AF-Q4V6M1-F1 high-confidence single Nudix domain (pLDDT 94.9), predicted
   three-glutamate metal site (model-based, not experimental).
 - States no loss-of-function phenotypes are published
-  [file:DROME/Datp/Datp-deep-research-openscientist.md "There are no published loss-of-function (mutant/RNAi/CRISPR) phenotypes establishing what Datp does for the organism"];
+  [source: file:DROME/Datp/Datp-deep-research-openscientist.md "There are no published loss-of-function (mutant/RNAi/CRISPR) phenotypes establishing what Datp does for the organism"];
   note FlyBase nonetheless lists 8 alleles with "viable/fertile/partially lethal/abnormal
   pain response" classes (likely large-scale screens), so this should be checked.
 - Ap4A signaling context (LysRS synthesis, Hint1-MITF, STING) is mammalian; not used as

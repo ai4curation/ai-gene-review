@@ -13,52 +13,33 @@
   physiologically defined reaction is tyrosine phosphorylation of Cdc28 Tyr19.
 
 ### Core biology
-- Founding paper: [PMID:8253069 "Swe1 immunoprecipitates were capable of tyrosine phosphorylating and
-  inactivating p34CDC28 complexed with Clb2, a G2-type cyclin, but not p34CDC28 complexed with Cln2, a
-  G1-type cyclin"]; [PMID:8253069 "SWE1 overexpression arrests cells in G2 with short spindles whereas
-  deletion of SWE1 did not alter the cell cycle but did eliminate the G2 delay observed in mih1- mutants"].
+- Founding paper: [source: PMID:8253069 "Swe1 immunoprecipitates were capable of tyrosine phosphorylating and inactivating p34CDC28 complexed with Clb2, a G2-type cyclin, but not p34CDC28 complexed with Cln2, a G1-type cyclin"]; [source: PMID:8253069 "SWE1 overexpression arrests cells in G2 with short spindles whereas deletion of SWE1 did not alter the cell cycle but did eliminate the G2 delay observed in mih1- mutants"].
   So: dispensable in an unperturbed cycle, opposed by Mih1 (Cdc25).
-- Morphogenesis checkpoint effector: [PMID:8930890 "We show that the ability of this checkpoint to delay
-  nuclear division requires the SWE1 gene, encoding a protein kinase that inhibits the master cell cycle
-  regulatory kinase Cdc28."]; the checkpoint monitors actin: [PMID:9744879 "Thus, myo2-66 and tpm1Δ
-  mutants experienced a cell cycle delay resulting from Cdc28p tyrosine phosphorylation (reversible by
-  Swe1p elimination or Mih1p overexpression)."] and Lat-A arrest is Swe1-dependent [PMID:9744879 "This
-  block to nuclear division was Swe1p dependent because swe1Δ cells completed nuclear division by 2 h"].
-- Localisation: [PMID:10805747 "In budded wild-type cells, Swe1p was detected only in the nucleus (12% of
-  the cells examined), only at the neck (23% of the cells), or at both locations (39% of the cells)"];
-  [PMID:10805747 "the neck localization of Swe1p requires both Hsl1p and Hsl7p, as well as the septins"];
-  [PMID:10805747 "The stabilized Swe1p in hsl1 and hsl7 mutants accumulated in the nucleus, which
-  presumably facilitates its inhibition of nuclear Clb-Cdc28p complexes."]. The neck is where Swe1 is
+- Morphogenesis checkpoint effector: [source: PMID:8930890 "We show that the ability of this checkpoint to delay nuclear division requires the SWE1 gene, encoding a protein kinase that inhibits the master cell cycle regulatory kinase Cdc28."]; the checkpoint monitors actin: [source: PMID:9744879 "Thus, myo2-66 and tpm1Δ mutants experienced a cell cycle delay resulting from Cdc28p tyrosine phosphorylation (reversible by Swe1p elimination or Mih1p overexpression)."] and Lat-A arrest is Swe1-dependent [source: PMID:9744879 "This block to nuclear division was Swe1p dependent because swe1Δ cells completed nuclear division by 2 h"].
+- Localisation: [source: PMID:10805747 "In budded wild-type cells, Swe1p was detected only in the nucleus (12% of the cells examined), only at the neck (23% of the cells), or at both locations (39% of the cells)"];
+  [source: PMID:10805747 "the neck localization of Swe1p requires both Hsl1p and Hsl7p, as well as the septins"];
+  [source: PMID:10805747 "The stabilized Swe1p in hsl1 and hsl7 mutants accumulated in the nucleus, which presumably facilitates its inhibition of nuclear Clb-Cdc28p complexes."]. The neck is where Swe1 is
   inactivated/degraded; the nucleus is where it acts on Clb-Cdc28.
-- Feedback with its substrate: [PMID:16096060 "Phosphorylation of Swe1 by Cdk1 activates Swe1 and is
-  required for formation of a stable Swe1-Cdk1 complex that maintains Cdk1 in the inhibited state."]
-- Cdc5 (Polo) interaction: [PMID:11438652 "Our work shows that Cdc5, the Polo kinase in budding yeast,
-  interacts with Swe1."]; Cdc5 overproduction modifies Swe1 and suppresses Swe1-dependent hsl1/hsl7
+- Feedback with its substrate: [source: PMID:16096060 "Phosphorylation of Swe1 by Cdk1 activates Swe1 and is required for formation of a stable Swe1-Cdk1 complex that maintains Cdk1 in the inhibited state."]
+- Cdc5 (Polo) interaction: [source: PMID:11438652 "Our work shows that Cdc5, the Polo kinase in budding yeast, interacts with Swe1."]; Cdc5 overproduction modifies Swe1 and suppresses Swe1-dependent hsl1/hsl7
   phenotypes. Later work (Asano 2005, Sakchaisri 2004 — not cached) shows Cla4 -> Clb2-Cdc28 -> Cdc5
   sequential phosphorylation drives SCF(Met30)-dependent degradation (UniProt PTM section).
 
 ### Secondary roles
-- Meiosis: pachytene checkpoint [PMID:10619027 "In S. cerevisiae, this checkpoint requires Swe1, which
-  phosphorylates and inactivates the cyclin-dependent kinase Cdc28."]; 2026 update [PMID:41927924 "We
-  show that Swe1 is required for checkpoint maintenance but not activation."], with zip1Δ swe1Δ genetics
-  [PMID:41927924 "checkpoint signaling is initially triggered in zip1Δ swe1Δ, but it is prematurely
-  downregulated, allowing faster and more efficient meiotic progression compared to zip1Δ"]. Cdc5 drives
+- Meiosis: pachytene checkpoint [source: PMID:10619027 "In S. cerevisiae, this checkpoint requires Swe1, which phosphorylates and inactivates the cyclin-dependent kinase Cdc28."]; 2026 update [source: PMID:41927924 "We show that Swe1 is required for checkpoint maintenance but not activation."], with zip1Δ swe1Δ genetics
+  [source: PMID:41927924 "checkpoint signaling is initially triggered in zip1Δ swe1Δ, but it is prematurely downregulated, allowing faster and more efficient meiotic progression compared to zip1Δ"]. Cdc5 drives
   Swe1 degradation independently of CDK in meiosis (unlike mitosis).
-- SPB separation: [PMID:8887667 "We also find that the overexpression of SWE1, the budding-yeast homolog
-  of wee1, also leads to a failure to segregate SPBs."] — overexpression phenotype, downstream of Cdc28
+- SPB separation: [source: PMID:8887667 "We also find that the overexpression of SWE1, the budding-yeast homolog of wee1, also leads to a failure to segregate SPBs."] — overexpression phenotype, downstream of Cdc28
   Tyr19 inhibition.
 - Cell size: swe1Δ scored in the genome-wide size screen [PMID:12089449]; abstract does not name SWE1.
   Harvey & Kellogg 2003 (PMID:12593792, not cached) show swe1Δ cells are smaller — real but modest effect
   in budding yeast, where Start dominates size control.
-- Re-entry after G1 arrest: [PMID:15107621 "Our data suggest that Swe1 is required for timely entry into
-  cell cycle after a G1 arrest caused by impairment in pre-60S biogenesis and in protein synthesis."],
-  and [PMID:15107621 "such a prolonged delay is independent of the Tyr19 phosphorylation in Cdc28"].
+- Re-entry after G1 arrest: [source: PMID:15107621 "Our data suggest that Swe1 is required for timely entry into cell cycle after a G1 arrest caused by impairment in pre-60S biogenesis and in protein synthesis."],
+  and [source: PMID:15107621 "such a prolonged delay is independent of the Tyr19 phosphorylation in Cdc28"].
   Mechanism unknown.
-- Sphingolipids: [PMID:26634277 "Deletion of the Swe1 kinase renders mutant cells sensitive to serine
-  palmitoyltransferase inhibition due to impaired sphingoid long-chain base synthesis."]; orm1Δ orm2Δ
+- Sphingolipids: [source: PMID:26634277 "Deletion of the Swe1 kinase renders mutant cells sensitive to serine palmitoyltransferase inhibition due to impaired sphingoid long-chain base synthesis."]; orm1Δ orm2Δ
   suppresses; cdc28-Y19F phenocopies swe1Δ; the Orm2-phosphorylation mechanism is "presumably"
-  [PMID:26634277 "Here we show that the Swe1 checkpoint kinase positively regulates SPT, presumably by
-  phosphorylating Orm2, independently of Ypk1."]. Genetic, not biochemical; possibly routed through CDK.
+  [source: PMID:26634277 "Here we show that the Swe1 checkpoint kinase positively regulates SPT, presumably by phosphorylating Orm2, independently of Ypk1."]. Genetic, not biochemical; possibly routed through CDK.
 
 ### Grading decisions (42 GOA rows)
 - ACCEPT (19): tyrosine kinase (IBA/IDA/IEA), protein kinase (HDA/IEA), ATP binding, nucleus (x4), bud

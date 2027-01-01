@@ -56,9 +56,7 @@ reasoned localization-grounded description and minimal core_functions — no inv
   (the Results/Tables where YKL039W would be individually listed were not captured in the
   HTML extraction), so I cannot quote "PTM1"/"YKL039W" verbatim from the cache. The paper's
   scope is directly on-point:
-  [PMID:16107716 "we immunoisolated vesicles carrying either of the SNAREs Sed5 or Tlg2, the
-  markers of the early and late Golgi compartments, respectively, and analyzed the membrane
-  proteins"]. The localization annotation itself is a curator-made experimental (SGD/UniProt)
+  [source: PMID:16107716 "we immunoisolated vesicles carrying either of the SNAREs Sed5 or Tlg2, the markers of the early and late Golgi compartments, respectively, and analyzed the membrane proteins"]. The localization annotation itself is a curator-made experimental (SGD/UniProt)
   call from full text; I defer to it.
 
 ### Post-translational modification (experimental, large-scale)
@@ -97,16 +95,13 @@ is MEDIUM and localization/mechanism claims are transferred cautiously):
 
 - **TMEM87A cryo-EM structure**, Hoel et al. 2022 eLife [PMID:36373655]:
   - Family = GOLD domain + GPCR-like 7TM; proposed common trafficking role:
-    [PMID:36373655 "structurally homologous GOST proteins could serve a common role in trafficking"].
-  - Not a channel: [PMID:36373655 "We conclude that under these conditions, TMEM87A does not
-    form a mechanosensitive ion channel"].
-  - Probably not a GPCR: [PMID:36373655 "these differences suggest that TMEM87A may not
-    couple to G proteins or arrestins like canonical GPCRs"].
+    [source: PMID:36373655 "structurally homologous GOST proteins could serve a common role in trafficking"].
+  - Not a channel: [source: PMID:36373655 "We conclude that under these conditions, TMEM87A does not form a mechanosensitive ion channel"].
+  - Probably not a GPCR: [source: PMID:36373655 "these differences suggest that TMEM87A may not couple to G proteins or arrestins like canonical GPCRs"].
 - **GPR180 / GOST review+structure**, 2024 Commun Biol [PMID:39609618]:
-  - [PMID:39609618 "Little is known about ligands and the exact function of GOST proteins"].
-  - [PMID:39609618 "it was speculated that GOST proteins might function as trafficking
-    chaperones for membrane-associated cargo"].
-  - [PMID:39609618 "The functional role of GOST proteins is still enigmatic"].
+  - [source: PMID:39609618 "Little is known about ligands and the exact function of GOST proteins"].
+  - [source: PMID:39609618 "it was speculated that GOST proteins might function as trafficking chaperones for membrane-associated cargo"].
+  - [source: PMID:39609618 "The functional role of GOST proteins is still enigmatic"].
 
 Mammalian family members have specific reported roles (GPR107: retrograde toxin transport,
 receptor recycling; GPR108: AAV transduction; WLS: Wnt secretion chaperone) but these map to

@@ -9,8 +9,7 @@
   `Lam-deep-research-manual.md` from the 35 cached papers (10 with full text, the rest
   abstract-only).
 - PMID:19273613 (Megator spindle matrix) was read: it is not cited in GOA for Lam, and its
-  only Lam content is that lamin B persists around the S2-cell spindle ["In this study, we
-  used immunofluorescence to show that lamin B is not fully disintegrated at this stage"].
+  only Lam content is that lamin B persists around the S2-cell spindle [source: PMID:19273613 "In this study, we used immunofluorescence to show that lamin B is not fully disintegrated at this stage"].
   It corroborates the spindle-envelope localization (spindle pole row), nothing more.
 
 ### Decisions

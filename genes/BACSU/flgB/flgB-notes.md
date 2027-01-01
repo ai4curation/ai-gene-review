@@ -22,11 +22,8 @@ is experimental and in this organism.
   which is what lands the same `GO:0030694` mapping on the hook protein FlgG
   (see `genes/BACSU/flgG/flgG-notes.md`).
 - The hook-basal body complex of *B. subtilis* was purified and its components
-  identified by N-terminal sequencing [PMID:9159525 "The purified HBB complex
-  consisted of the inner (M and S) rings, a rod and a hook."], and FlgB is among
-  them [PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as
-  revealed by two-dimensional gel analysis." — the cached abstract renders FlgB as
-  "FIgB"]. UniProt cites this paper with `ECO:0000269` for both the FUNCTION and
+  identified by N-terminal sequencing [source: PMID:9159525 "The purified HBB complex consisted of the inner (M and S) rings, a rod and a hook."], and FlgB is among
+  them [source: PMID:9159525 "The band at 20 kDa was a mixture of FIgB and FIgC, as revealed by two-dimensional gel analysis."] — the cached abstract renders FlgB as [source: PMID:9159525 "FIgB"]. UniProt cites this paper with `ECO:0000269` for both the FUNCTION and
   the SUBCELLULAR LOCATION line, so the basal body location on this entry is
   experimentally grounded rather than transferred.
 - The rod assignment specifically is also author-stated, by the same group that
@@ -42,15 +39,11 @@ Both come from the operon-wide screen in PMID:25313396. The *flgB* deletion is
 strain DS4680, and it appears in the swarm expansion assay, the σD-dependent gene
 expression assay (DK1856) and the FlgM secretion assay (DK717). It is in the class
 of 20 mutants defective for both swarming and σD-dependent gene expression
-[PMID:25313396 "Mutation of 24 of the 32 fla-che operon genes resulted in severe
-swarming motility defects." / "The remaining 20 genes were defective for both
-swarming and σD-dependent gene expression" — full text, not cacheable]. Both rows
+[source: PMID:25313396 "Mutation of 24 of the 32 fla-che operon genes resulted in severe swarming motility defects."] [source: PMID:25313396 "The remaining 20 genes were defective for both swarming and σ D -dependent gene expression"] — full text, not cacheable. Both rows
 are sound; neither needed correction.
 
 An independent line supports flagellar assembly in the annotated strain itself:
-a 168-background *flgB* knockout has no flagellum [PMID:12813063 "The surface
-properties were different for the strains possessing flagella on their cells and
-strain FlgB, having no flagellum, due to knockout of the corresponding gene."].
+a 168-background *flgB* knockout has no flagellum [source: PMID:12813063 "The surface properties were different for the strains possessing flagella on their cells and strain FlgB, having no flagellum, due to knockout of the corresponding gene."].
 That matters because the PMID:25313396 strains are all in the undomesticated 3610
 background, which swarms, while the annotated accession is the domesticated 168
 reference.

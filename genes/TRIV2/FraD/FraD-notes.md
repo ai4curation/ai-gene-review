@@ -49,17 +49,17 @@ exchange.
 
 - In PCC 7120, structural modeling positions FraD as the membrane-spanning anchor with a
   periplasmic domain that surrounds the SepN plug of the septal junction
-  [PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."].
+  [source: PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."].
   The determination combined cryo-electron tomography, AlphaFold 3 and molecular dynamics
-  [PMID:42424141 "we combine cryo-electron tomography, AlphaFold 3 structure prediction, and molecular dynamics simulation"].
+  [source: PMID:42424141 "we combine cryo-electron tomography, AlphaFold 3 structure prediction, and molecular dynamics simulation"].
 - The FraD periplasmic domain is required for septal-junction assembly and function
-  [PMID:42424141 "Functional analyses demonstrate that the FraD periplasmic domain is required for proper nanopore formation, SJ assembly, and diazotrophic growth."].
+  [source: PMID:42424141 "Functional analyses demonstrate that the FraD periplasmic domain is required for proper nanopore formation, SJ assembly, and diazotrophic growth."].
 - FraD localizes to the intercellular septa (GFP fusions) in PCC 7120
-  [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
+  [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
   and *fra* mutants are defective in gated intercellular exchange
-  [PMID:20487302 "hampered in the intercellular transfer of the fluorescent probe calcein"],
+  [source: PMID:20487302 "hampered in the intercellular transfer of the fluorescent probe calcein"],
   failing diazotrophic growth despite forming heterocysts
-  [PMID:20487302 "did not grow diazotrophically, although they formed heterocysts"].
+  [source: PMID:20487302 "did not grow diazotrophically, although they formed heterocysts"].
 
 ### Topology (Q3MGQ1, Phobius / UniProt features)
 UniProt Q3MGQ1 is annotated Membrane / Transmembrane with four Phobius-predicted helices
@@ -78,7 +78,7 @@ filamentous, heterocyst-forming cyanobacteria:
 - **Pfam PF17310** — DUF5357 ("Family of unknown function").
 - **NCBIfam NF037953** — dedicated FraD HMM ("frad").
 - The family co-occurs phylogenetically with its septal-junction plug partner SepN
-  [PMID:36470860 "SepN always co-occurs with FraD."].
+  [source: PMID:36470860 "SepN always co-occurs with FraD."].
 
 The family's restriction to multicellular (filamentous, heterocyst-forming) cyanobacteria
 and absence from unicellular cyanobacteria and all other bacteria is consistent with a

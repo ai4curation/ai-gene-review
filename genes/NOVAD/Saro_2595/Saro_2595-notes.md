@@ -6,14 +6,14 @@ The normally fetched UniProt record identifies Q2G542 as Saro_2595 in Novosphing
 
 Saro_2595 encodes NaGSTNu, a homodimeric Nu-class glutathione transferase-family enzyme that removes glutathione from both stereoisomers of beta-glutathionyl-gamma-hydroxypropiovanillone in Novosphingobium aromaticivorans F199. Using a second glutathione molecule, it produces gamma-hydroxypropiovanillone and glutathione disulfide. This intracellular deglutathionylation step completes the conversion of glutathionylated intermediates generated during beta-aryl ether cleavage; native deletion experiments establish its requirement for complete GGE metabolism. It accepts both epimers but has a higher measured catalytic efficiency for the beta(S) substrate.
 
-- The native knockout targets Saro_2595, which encodes NaGSTNu. [PMID:29449375 "we generated an N. aromaticivorans strain (12444Δ2595) lacking Saro_2595, the gene that encodes NaGSTNu."]
-- NaGSTNu removes glutathione from both GS-HPV stereoisomers. [PMID:29449375 "We found that recombinant NaGSTNu cleaved both stereoisomers of GS-HPV in vitro"]
-- The beta(S) epimer has approximately fourfold higher measured catalytic efficiency. [PMID:29449375 "resulting in a ∼4-fold higher kcat/Km with the β(S)-isomer"]
-- Deglutathionylation yields HPV and GSSG using a second glutathione. [PMID:29449375 "the glutathione moiety is removed from GS-HPV and combined with another GSH, producing hydroxypropiovanillone (HPV) and glutathione disulfide (GSSG)."]
-- Native genetics establishes that NaGSTNu is required for complete GGE metabolism. [PMID:29449375 "These results show that NaGSTNu is necessary for complete GGE metabolism by N. aromaticivorans."]
-- The characterized enzyme is a homodimer with GST-domain architecture. [PMID:29449375 "NaGSTNu is a homodimer; each subunit contains a characteristic N-terminal GST1 (thioredoxin-like) domain"]
-- The GSH-activation mechanism is proposed from structural placement and mutational evidence, not directly observed thiolate chemistry. [PMID:29449375 "We propose that the thiol of a GSH molecule in the GSH1 active-site position of NaGSTNu is activated by hydrogen-bonding with the side-chain hydroxyl of Thr51 (3.0 Å) and the side-chain amide of Asn53 (3.2 Å)"]
-- The fetched protein has the recorded family/domain classification PTHR44051:SF22 (DISULFIDE-BOND OXIDOREDUCTASE YGHU); this membership alone does not establish its substrate stereospecificity. [file:NOVAD/Saro_2595/Saro_2595-uniprot.txt "DR PANTHER; PTHR44051:SF22; DISULFIDE-BOND OXIDOREDUCTASE YGHU; 1."]
+- The native knockout targets Saro_2595, which encodes NaGSTNu. [source: PMID:29449375 "we generated an N. aromaticivorans strain (12444Δ2595) lacking Saro_2595, the gene that encodes NaGSTNu."]
+- NaGSTNu removes glutathione from both GS-HPV stereoisomers. [source: PMID:29449375 "We found that recombinant NaGSTNu cleaved both stereoisomers of GS-HPV in vitro"]
+- The beta(S) epimer has approximately fourfold higher measured catalytic efficiency. [source: PMID:29449375 "resulting in a ∼4-fold higher kcat/Km with the β(S)-isomer"]
+- Deglutathionylation yields HPV and GSSG using a second glutathione. [source: PMID:29449375 "the glutathione moiety is removed from GS-HPV and combined with another GSH, producing hydroxypropiovanillone (HPV) and glutathione disulfide (GSSG)."]
+- Native genetics establishes that NaGSTNu is required for complete GGE metabolism. [source: PMID:29449375 "These results show that NaGSTNu is necessary for complete GGE metabolism by N. aromaticivorans."]
+- The characterized enzyme is a homodimer with GST-domain architecture. [source: PMID:29449375 "NaGSTNu is a homodimer; each subunit contains a characteristic N-terminal GST1 (thioredoxin-like) domain"]
+- The GSH-activation mechanism is proposed from structural placement and mutational evidence, not directly observed thiolate chemistry. [source: PMID:29449375 "We propose that the thiol of a GSH molecule in the GSH1 active-site position of NaGSTNu is activated by hydrogen-bonding with the side-chain hydroxyl of Thr51 (3.0 Å) and the side-chain amide of Asn53 (3.2 Å)"]
+- The fetched protein has the recorded family/domain classification PTHR44051:SF22 (DISULFIDE-BOND OXIDOREDUCTASE YGHU); this membership alone does not establish its substrate stereospecificity. [source: file:NOVAD/Saro_2595/Saro_2595-uniprot.txt "PANTHER; PTHR44051:SF22; DISULFIDE-BOND OXIDOREDUCTASE YGHU; 1."]
 
 ### Ontology and evidence limits
 

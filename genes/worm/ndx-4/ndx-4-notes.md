@@ -3,17 +3,17 @@
 ## Summary of evidence
 
 - Asymmetrical Ap4A hydrolase (Nudix family), the worm counterpart of human NUDT2.
-  [PMID:11738085 "It hydrolyses Ap4A with a K(m) of 7 microM and k(cat) of 27 s(-1) producing AMP and ATP as products."]
+  [source: PMID:11738085 "It hydrolyses Ap4A with a K(m) of 7 microM and k(cat) of 27 s(-1) producing AMP and ATP as products."]
 - Activity also present in adult worm extracts.
-  [PMID:11738085 "Asymmetrically cleaving diadenosine 5',5\"'-P(1),P(4)-tetraphosphate (Ap4A) hydrolase activity has been detected in extracts of adult Caenorhabditis elegans"]
+  [source: PMID:11738085 "Asymmetrically cleaving diadenosine ... tetraphosphate (Ap4A) hydrolase activity has been detected in extracts of adult Caenorhabditis elegans"]
 - Broad (di)adenosine polyphosphate substrate range (>=4 phosphates), not Ap3A; ATP is always a product.
-  [PMID:11738085 "always generating ATP as one of the products"]
+  [source: PMID:11738085 "always generating ATP as one of the products"]
 - Crystal structures (free, 2.0 A; binary complex, 1.8 A); monomer with Nudix fold.
-  [PMID:11937063 "The structures reveal that the enzyme has the mixed alpha/beta fold of the Nudix family"]
+  [source: PMID:11937063 "The structures reveal that the enzyme has the mixed alpha/beta fold of the Nudix family"]
 - Mutagenesis: Glu56, Glu52, Glu103 catalytic; P1/P4 phosphate contacts sufficient for binding.
-  [PMID:12475970 "interactions with the P(1)- and P(4)-phosphates are minimum and sufficient requirements for substrate binding"]
+  [source: PMID:12475970 "interactions with the P(1)- and P(4)-phosphates are minimum and sufficient requirements for substrate binding"]
 - Secondary in vitro PRPP pyrophosphatase activity using the same active site.
-  [PMID:12370170 "Active site mutants of the Caenorhabditis elegans diadenosine tetraphosphate hydrolase had no activity, confirming that the same active site is responsible for nucleotide and PRPP hydrolysis."]
+  [source: PMID:12370170 "Active site mutants of the Caenorhabditis elegans diadenosine tetraphosphate hydrolase had no activity, confirming that the same active site is responsible for nucleotide and PRPP hydrolysis."]
 
 ## Curation decisions
 
@@ -106,7 +106,7 @@ NDX-4 1.51 uM, 37 C, 30 min; "-" means <5% hydrolysis):
   (8-oxo-GTP + H2O = 8-oxo-GDP + phosphate), but with no discrimination against GTP it is not
   proposed as an annotation; it is raised as a suggested question instead.
 - ndx-4(ok1003) adults are more sensitive to menadione bisulphite, and ndx-1/ndx-2 double RNAi
-  makes this worse: [PMID:24435662 "Double knockdown of ndx-1 and ndx-2 in ndx-4 mutants resulted in significantly lower survival, suggesting that NDX-1, NDX-2 and NDX-4 co-ordinately participate in sanitisation of the nucleotide pool."]
+  makes this worse: [source: PMID:24435662 "Double knockdown of ndx-1 and ndx-2 in ndx-4 mutants resulted in significantly lower survival, suggesting that NDX-1, NDX-2 and NDX-4 co-ordinately participate in sanitisation of the nucleotide pool."]
 
 ### Chatterjee et al. 2014 (PMID:24347047), abstract only
 
@@ -143,3 +143,13 @@ primary data:
 - Rejected: its lead to add GO:0006281 DNA repair; nucleotide-pool hydrolysis is not DNA repair,
   and the support is necessity-type evidence.
 - It said kinetics were missing; Arczewska Table 1 supplies them (the run did not read that paper's full text).
+
+## Session 2026-12-26 (claude-code): re-check of the REMOVE and over-annotated rows
+
+Scope: every non-`protein binding` row that this review rejected, checked against the GOA row, the
+way the resource annotated the whole paper (QuickGO by reference), and the paper itself.
+
+Changed:
+- GO:0006915 apoptotic process (TAS, PMID:11937063): REMOVE -> MARK_AS_OVER_ANNOTATED. The authors do make the statement that a TAS needs, though it is hedged, and the paper is abstract-only, so REMOVE was too strong. The human NUDT2 review cited the old verdict; its sentence was updated.
+
+Upheld: the AMP, ADP and ATP biosynthetic process rows. The enzyme releases these nucleotides when it degrades Ap4A, which is a catabolic process.

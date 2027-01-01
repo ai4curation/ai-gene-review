@@ -8,17 +8,11 @@ UniProt record. Most cached primary papers are abstract-only; experimental GOA r
 whose full text was not seen are deferred to the curator.
 
 Key evidence:
-- NuoK E-channel glutamates are needed for coupling: [PMID:15996109 "Mutations of nearly
-  perfectly conserved Glu-36 lead to almost null activities of coupled electron transfer
-  with a concomitant loss of generation of electrochemical gradient."]
-- Membrane-arm structure: [PMID:21822288 "It includes six subunits, NuoL, NuoM, NuoN,
-  NuoA, NuoJ and NuoK, with 55 transmembrane helices."]; E-channel: [PMID:36920092
-  "ND3/NuoA, ND6/NuoJ and ND4L/NuoK, which form, together with part of ND1, the E-channel
-  containing key glutamates"]
+- NuoK E-channel glutamates are needed for coupling: [source: PMID:15996109 "Mutations of nearly perfectly conserved Glu-36 lead to almost null activities of coupled electron transfer with a concomitant loss of generation of electrochemical gradient."]
+- Membrane-arm structure: [source: PMID:21822288 "It includes six subunits, NuoL, NuoM, NuoN, NuoA, NuoJ and NuoK, with 55 transmembrane helices."]; E-channel: [source: PMID:36920092 "ND3/NuoA, ND6/NuoJ and ND4L/NuoK, which form, together with part of ND1, the E-channel containing key glutamates"]
 - YidC-dependent insertion (basis of the IPI protein binding row, removed under the
-  protein-binding policy): [PMID:19959836 "YidC is essential for the insertion of subunit K"]
-- Electrogenic NDH-1 vs NDH-2: [PMID:3122832 "NADH dh II) that reacts with NADH
-  exclusively whose turnover does not lead to generation of a H+ electrochemical gradient"]
+  protein-binding policy): [source: PMID:19959836 "YidC is essential for the insertion of subunit K"]
+- Electrogenic NDH-1 vs NDH-2: [source: PMID:3122832 "NADH dh II) that reacts with NADH exclusively whose turnover does not lead to generation of a H+ electrochemical gradient"]
 
 Decisions:
 - GO:0050136 (non-electrogenic) REMOVE: wrong UniRule-to-GO mapping for proton-pumping NDH-1.

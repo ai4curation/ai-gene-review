@@ -11,9 +11,9 @@ cached literature.
 ## Biology
 
 - PLP-dependent decarboxylative condensation of L-alanine with pimeloyl-CoA; first committed
-  step of biotin synthesis. [PMID:10642176 "This is the first committed step in biotin biosynthesis."]
-- Homodimer; apo and PLP structures. [PMID:9813126 "The protein is a symmetrical homodimer"]
-- Physiological donor is pimeloyl-ACP. [PMID:20693992 "We believe that pimeloyl-ACP rather than pimeloyl-CoA is the physiological substrate of BioF."]
+  step of biotin synthesis. [source: PMID:10642176 "This is the first committed step in biotin biosynthesis."]
+- Homodimer; apo and PLP structures. [source: PMID:9813126 "The protein is a symmetrical homodimer"]
+- Physiological donor is pimeloyl-ACP. [source: PMID:20693992 "We believe that pimeloyl-ACP rather than pimeloyl-CoA is the physiological substrate of BioF."]
 
 ## Decisions
 

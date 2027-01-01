@@ -171,7 +171,7 @@ an experimental row is not called wrong-gene unless the abstract itself says so.
 | SOCS3 | protein kinase inhibitor activity; cytoplasmic side of plasma membrane (IDA) | PMID:9727029, SOCS-2 and the IGF-I receptor | **Query**, as for FLNC; actions unchanged. The activity is well supported for SOCS3 by other evidence. |
 | NLRP3 | inflammatory response (IMP) | PMID:12093792, PAN2 (NLRP4) | **Query**, as for FLNC; the abstract names Cryopyrin only as a protein PAN2 resembles. Action unchanged. |
 | NLRP3 | NF-kappaB regulation (IPI) | PMID:15817483, PYPAF3 | **False positive.** The abstract discusses PYPAF1, an NLRP3 synonym. A parser bug missed synonyms that wrap onto a later `GN` line; it is fixed and tested. |
-| AURKC | seven rows (TAS) | PMID:19774610, review on Aurora A | **False positive.** The review covers "aurora kinases A, B, and C"; the name check does not match "Aurora C" against AURKC. |
+| AURKC | seven rows (TAS) | PMID:19774610, review on Aurora A | **False positive.** The review covers [source: PMID:19774610 "aurora kinases A, B, and C"]; the name check does not match "Aurora C" against AURKC. |
 
 So one of six leads was confirmed, three need the full text, and two were detector
 false positives. The two false-positive patterns, wrapped synonyms
@@ -258,7 +258,7 @@ highest-scoring one.
 | human/DLG3 | kinase binding (IDA, MGI) | **Wrong evidence code, confirmed.** The PMC full text used mouse SAP102 (Dlg3) and rat DGKι constructs and rodent brain. `WRONG_EVIDENCE_CODE` / `CHECK`. |
 | human/GNAQ | PLC-activating GPCR pathway (IDA, UniProt) | **Wrong evidence code**, probable. The paper is cited by mouse Gnaq for its structure and mutagenesis, not by human GNAQ. |
 | human/PPP3CA | two TAS rows (UniProt) | **Wrong reference.** PMID:2556704 cloned the two PPP3CB isoforms (its proline run and 18-residue insert are PPP3CB features). `WRONG_REFERENCE` / `PROBABLE`; quotes swapped to PPP3CA papers. The flagged CHP2 rows need no change. |
-| human/JAK1 | protein tyrosine kinase activity (EXP, Reactome) | **Wrong reference.** PMID:1386289 identifies TYK2 and never names JAK1. `WRONG_REFERENCE` / `PROBABLE`; quote swapped. Its seven flagged rows on PMID:8272873 are false positives: that abstract names "all known members of the Jak-Tyk family". |
+| human/JAK1 | protein tyrosine kinase activity (EXP, Reactome) | **Wrong reference.** PMID:1386289 identifies TYK2 and never names JAK1. `WRONG_REFERENCE` / `PROBABLE`; quote swapped. Its seven flagged rows on PMID:8272873 are false positives: that abstract names [source: PMID:8272873 "all known members of the Jak-Tyk family"]. |
 | human/AP2M1, DROME/EloC, DROME/Med | IDA rows | **Query.** The abstracts image other adaptins (AP2M1), name only Slim and mammalian KLHDC10 (EloC, filed as an evidence-code query), or concern Schnurri and Mad (Med, two rows). `SUSPECTED`; actions unchanged. |
 | human/AP3S2, human/JAK2, human/SRPRB, DROME/CycA, DROME/GstO1, DROME/GstO2, DROME/Prx4, DROME/RfC4 | various | **False positives or no change.** The cached full texts assay the gene itself (σ3B, cyclin A, the Omega GSTs, dPrx4), the abstract names the gene's family (JAK2), the evidence code already records mixed species (SRPRB), or the TAS rows rest on a statement about the whole complex (RfC4). |
 
@@ -410,8 +410,7 @@ So of 20 leads: none is a wrong-gene annotation, 1 is a probable wrong evidence 
 3 are queries (ALDOA, FRK1, RfC4), and 16 are false positives.
 
 **A side lead.** Checking HSP17.7 turned up the reverse case. The HSP17.7 paper (PMID:11576425)
-defines its protein in the abstract as "the cytosolic class II smHSP in Arabidopsis thaliana
-(At-HSP17.6A)", and TAIR annotated it on HSP17.7 (O81822, class II), whose ENA mRNA is titled
+defines its protein in the abstract as [source: PMID:11576425 "the cytosolic class II smHSP in Arabidopsis thaliana (At-HSP17.6A)"], and TAIR annotated it on HSP17.7 (O81822, class II), whose ENA mRNA is titled
 heat shock protein 17.6A. UniProt cites the paper on Q9XIE3, a class I sHSP that UniProt named
 HSP17.6A, and five UniProt rows from it sit on that protein. They now carry a
 `WRONG_GENE_PRODUCT` / `CHECK` query (`PROBABLE`) in the HSP17.6A review, naming O81822 as the

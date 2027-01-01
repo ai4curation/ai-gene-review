@@ -2,8 +2,8 @@
 
 ## Literature
 
-- PA3721 was identified as nalC by transposon mutagenesis of nalC-type MexAB-OprM hyperexpressers; it represses the divergent PA3720-PA3719 operon [PMID:15387820 "PA3720-PA3719, whose expression was negatively regulated by PA3721"], and its effect on MexAB-OprM runs through PA3719 [PMID:15387820 "Thus, the nalC (PA3721) mutation serves only to enhance PA3720-PA3719 expression"]. PA3719 is the ArmR anti-repressor of MexR.
-- Purified NalC binds an inverted repeat at the PA3720-armR promoter; PCP releases it [PMID:22393435 "The NalC binding site was localized to an inverted repeat (IR) sequence upstream of PA3720-armR"]. Full text read: the nalC mutant K1454 shows increased PA3720-armR expression [PMID:22393435 "although the mutant showed the expected increase in PA3720-armR expression compared with its wild type parent K767"].
+- PA3721 was identified as nalC by transposon mutagenesis of nalC-type MexAB-OprM hyperexpressers; it represses the divergent PA3720-PA3719 operon [source: PMID:15387820 "PA3720-PA3719, whose expression was negatively regulated by PA3721"], and its effect on MexAB-OprM runs through PA3719 [source: PMID:15387820 "Thus, the nalC (PA3721) mutation serves only to enhance PA3720-PA3719 expression"]. PA3719 is the ArmR anti-repressor of MexR.
+- Purified NalC binds an inverted repeat at the PA3720-armR promoter; PCP releases it [source: PMID:22393435 "The NalC binding site was localized to an inverted repeat (IR) sequence upstream of PA3720-armR"]. Full text read: the nalC mutant K1454 shows increased PA3720-armR expression [source: PMID:22393435 "although the mutant showed the expected increase in PA3720-armR expression compared with its wild type parent K767"].
 
 Search: PubMed metadata for GOA-cited PMIDs; PMID:22393435 full text cached and read.
 

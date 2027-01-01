@@ -43,7 +43,7 @@ test-full: test pytest-integration test-examples
 pytest_workers := if env("CI", "") == "" { "" } else { "-n logical --dist loadfile" }
 
 pytest:
-  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests
+  uv run pytest {{pytest_workers}} --durations=25 tests packages/aigr-benchmark/tests packages/aigr-bio/tests
 
 # Run the Node tests for the GitHub Actions guard scripts (.github/scripts/).
 # Kept out of `just test` so a missing node does not break the Python workflow;
@@ -64,10 +64,10 @@ rerecord-cassettes:
 	uv run pytest -m integration --vcr-record=all -x -v
 
 doctest:
-  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
+  uv run pytest {{pytest_workers}} --doctest-modules src packages/aigr-benchmark/src packages/aigr-bio/src projects/INTERPRO/extract_suspect_interpro_mappings.py scripts/retry_failed_reviews.py
 
 mypy:
-  uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
+  uv run mypy src tests packages/aigr-benchmark/src packages/aigr-benchmark/tests packages/aigr-bio/src packages/aigr-bio/tests --exclude "src/ai_gene_review/(datamodel|tools|export)/" --exclude "packages/aigr-benchmark/src/aigr_benchmark/datamodel/"
 
 format:
 	uv run ruff check .
@@ -186,9 +186,10 @@ validate-rhea-mappings:
 	uv run python projects/RHEA/sssom_to_terms.py projects/RHEA/rhea2go.sssom.yaml -o projects/RHEA/rhea2go.terms.yaml
 	uv run linkml-term-validator validate-data projects/RHEA/rhea2go.terms.yaml -s src/ai_gene_review/schema/rhea_go_mapping.yaml -t RHEAGOMappingSet --labels -c conf/oak_config.yaml
 
-# Audit RHEA mappings on proposed GO terms across all gene reviews and modules against each other and the
-# staged rhea2go set: inverted broadMatch (ERROR), duplicate requests for one reaction, proposals
-# for reactions already mapped, staged NoTermFound rows with no request or a different predicate.
+# Checks: a term broadMatching a reaction (WARNING; usually an inverted narrowMatch), duplicate
+# requests for one reaction, proposals for reactions already mapped, and staged NoTermFound rows
+# with no request. --strict also fails on WARNINGs.
+# Audit RHEA mappings on proposed GO terms in reviews and modules against the staged rhea2go set
 [positional-arguments]
 audit-rhea-review-mappings *ARGS:
 	uv run python -m ai_gene_review.validation.rhea_review_mappings "$@"

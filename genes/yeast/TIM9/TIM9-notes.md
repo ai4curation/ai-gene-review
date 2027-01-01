@@ -8,10 +8,7 @@
 
 - TIM9 and TIM10 form the soluble IMS chaperone shuttle, but their roles are not
   assumed to be identical at the subunit level. The intact complex binds carrier
-  precursor and exhibits chaperone activity [PMID:12138093, “the reconstituted
-  TIM10 complex is functional because it bound to the physiological substrate
-  ADP/ATP carrier and displayed chaperone activity in refolding the model
-  substrate firefly luciferase.”]. Deep research notes that isolated Tim10 binds
+  precursor and exhibits chaperone activity [source: PMID:12138093 "the reconstituted TIM10 complex is functional because it bound to the physiological substrate ADP/ATP carrier and displayed chaperone activity in refolding the model substrate firefly luciferase."]. Deep research notes that isolated Tim10 binds
   AAC more strongly than isolated Tim9, supporting a comparatively stronger
   structural contribution from Tim9 while retaining a functional role in the
   assembled holdase/transporter.

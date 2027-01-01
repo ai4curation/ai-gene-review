@@ -5,8 +5,7 @@
 CFLAR encodes cellular FLICE-like inhibitory protein, a tandem-DED regulator of
 FADD/CASP8 death-effector assemblies. It is not an active caspase: the original
 Casper abstract explicitly states that "Casper is not a caspase" because it
-lacks several conserved caspase residues [PMID:9208847, "Casper is a FADD- and
-caspase-related inducer of apoptosis"], and the UniProt record likewise notes
+lacks several conserved caspase residues "Casper is a FADD- and caspase-related inducer of apoptosis" (PMID:9208847), and the UniProt record likewise notes
 that the caspase domain lacks catalytic active-site residues. I therefore
 removed IBA and InterPro2GO cysteine endopeptidase / proteolysis rows that were
 propagated from active caspases to catalytically inactive c-FLIP.
@@ -14,11 +13,9 @@ propagated from active caspases to catalytically inactive c-FLIP.
 The core physical function is recruitment into death-effector-domain complexes.
 The Irmler c-FLIP paper reports that "FLIPs and FLIP(L) interact with the
 adaptor protein FADD and the protease FLICE" and inhibit death-receptor
-apoptosis [PMID:9217161, "Inhibition of death receptor signals by cellular
-FLIP"]. The 2024 structural paper directly solved human
+apoptosis "Inhibition of death receptor signals by cellular FLIP" (PMID:9217161). The 2024 structural paper directly solved human
 FADD-procaspase-8-cFLIP DED complexes and shows how FADD and c-FLIP assemble
-CASP8-containing complexes [PMID:38710704, "Deciphering DED assembly mechanisms
-in FADD-procaspase-8-cFLIP complexes regulating apoptosis"]. Existing FADD,
+CASP8-containing complexes "Deciphering DED assembly mechanisms in FADD-procaspase-8-cFLIP complexes regulating apoptosis" (PMID:38710704). Existing FADD,
 CASP8, and CASP10 rows were therefore narrowed where possible from generic
 `protein binding` to `GO:0035877 death effector domain binding`.
 
@@ -28,9 +25,7 @@ that forms limited-activity CASP8 or CASP10 heterodimers, while DED-only
 FLIP(S) blocks DISC-dependent CASP8 processing. The ripoptosome paper identified
 a RIP1/FADD/CASP8/CASP10/cFLIP platform and reported that "cFLIP(L) prevents
 Ripoptosome formation, whereas, intriguingly, cFLIP(S) promotes Ripoptosome
-assembly" [PMID:21737330, "cIAPs block Ripoptosome formation, a RIP1/caspase-8
-containing intracellular cell death complex differentially regulated by cFLIP
-isoforms"]. I kept the bidirectional `GO:0060544 regulation of necroptotic
+assembly" "cIAPs block Ripoptosome formation, a RIP1/caspase-8 containing intracellular cell death complex differentially regulated by cFLIP isoforms" (PMID:21737330). I kept the bidirectional `GO:0060544 regulation of necroptotic
 process` row, proposed the more specific FLIP(L)-leaning
 `GO:0060546 negative regulation of necroptotic process`, and described FLIP(L)
 versus FLIP(S) in `functional_isoforms`.

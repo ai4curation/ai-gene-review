@@ -6,41 +6,21 @@
   Single TM segment 19-39 (ECO:0000255), short cytoplasmic N-terminal tail,
   periplasmic coiled-coil + ferredoxin-like domain. Pfam PF05137 PilN,
   PANTHER PTHR40278:SF2 (type IV pilus inner membrane component PilN).
-- Second gene of the pilMNOPQ operon [PMID:7565110 "This region contains four
-  genes: pilM-P"].
+- Second gene of the pilMNOPQ operon [source: PMID:7565110 "This region contains four genes: pilM-P"].
 
 ## Literature
 
 - Mutants lack functional fimbriae: transposon screen for loss of twitching;
-  complementation; phage sensitivity; EM [PMID:7565110 "PilM-P were found to be
-  required for fimbrial biogenesis by complementation studies using twitching
-  motility and sensitivity to fimbrial-specific phage as indicators of the
-  presence of functional fimbriae."; "This was confirmed by electron
-  microscopy."]. PilN predicted inner-membrane [PMID:7565110 "PilN and PilO have
-  long internal hydrophobic domains which may serve to localize them to the
-  cytoplasmic membrane"] and resembles the T2SS GspL protein XpsL.
-- Inner membrane location, PilMNOP complex [PMID:19857645 "all four proteins,
-  including the nominally cytoplasmic PilM, colocalized to the inner
-  membrane"]; interdependent stability [PMID:19857645 "loss of one component
-  has a negative impact on the levels of other members of the putative
-  complex"]. UniProt: "Cell inner membrane {ECO:0000269|PubMed:19857645}";
+  complementation; phage sensitivity; EM [source: PMID:7565110 "PilM-P were found to be required for fimbrial biogenesis by complementation studies using twitching motility and sensitivity to fimbrial-specific phage as indicators of the presence of functional fimbriae."] [source: PMID:7565110 "This was confirmed by electron microscopy."]. PilN predicted inner-membrane [source: PMID:7565110 "PilN and PilO have long internal hydrophobic domains which may serve to localize them to the cytoplasmic membrane"] and resembles the T2SS GspL protein XpsL.
+- Inner membrane location, PilMNOP complex [source: PMID:19857645 "all four proteins, including the nominally cytoplasmic PilM, colocalized to the inner membrane"]; interdependent stability [source: PMID:19857645 "loss of one component has a negative impact on the levels of other members of the putative complex"]. UniProt: "Cell inner membrane {ECO:0000269|PubMed:19857645}";
   "Deletion mutants lack surface pili."
-- Periplasmic PilN/PilO heterodimer [PMID:19857646 "the periplasmic domains of
-  PilN and PilO interact to form a heterodimer"].
+- Periplasmic PilN/PilO heterodimer [source: PMID:19857646 "the periplasmic domains of PilN and PilO interact to form a heterodimer"].
 - PilN cytoplasmic tail binds PilM; PilNOP links to PilQ via PilP
-  [PMID:23457250 "the N-terminal cytoplasmic tail of PilN binds to the
-  actin-like protein PilM"]; conserved N-terminal residues needed for
-  twitching, phage sensitivity and surface PilA [PMID:23457250 "Constructs
-  expressing the PilN_N5A variant or deletion constructs lacking residues 2 to
-  9 or 4 to 18 did not restore twitching motility, phage sensitivity, or
-  surface PilA in a pilN mutant"].
-- PilN binding monomerises PilM and alters its ATP site [PMID:27022027 "upon
-  PilN binding, there is a large domain closure in PilM that alters its ATP
-  binding site"].
+  [source: PMID:23457250 "the N-terminal cytoplasmic tail of PilN binds to the actin-like protein PilM"]; conserved N-terminal residues needed for
+  twitching, phage sensitivity and surface PilA [source: PMID:23457250 "Constructs expressing the PilN_N5A variant or deletion constructs lacking residues 2 to 9 or 4 to 18 did not restore twitching motility, phage sensitivity, or surface PilA in a pilN mutant"].
+- PilN binding monomerises PilM and alters its ATP site [source: PMID:27022027 "upon PilN binding, there is a large domain closure in PilM that alters its ATP binding site"].
 - PilN/PilO homo- and heterodimers in vivo; some locked configurations abolish
-  twitching [PMID:27474743 "certain covalent homo- or heterodimers eliminated
-  twitching motility, suggesting that specific PilNO configurations are
-  essential for T4P function"].
+  twitching [source: PMID:27474743 "certain covalent homo- or heterodimers eliminated twitching motility, suggesting that specific PilNO configurations are essential for T4P function"].
 
 ## GO term check
 

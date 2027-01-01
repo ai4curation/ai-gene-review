@@ -40,13 +40,11 @@ obesity, polydactyly, renal malformation, hypogenitalism, and intellectual disab
   to nonmembranous centriolar satellites in the cytoplasm but also to the membrane of the
   cilium ... required for ciliogenesis but ... dispensable for centriolar satellite
   function. This ciliogenic function is mediated in part by the Rab8 GDP/GTP exchange
-  factor." [PMID:17574030 "BBSome ... required for ciliogenesis"] — establishes BBSome
+  factor." [source: PMID:17574030 "BBSome ... required for ciliogenesis"] — establishes BBSome
   membership (IDA), ciliary membrane localization, and ciliary membrane biogenesis role.
 - BBSome mediates protein trafficking to the ciliary membrane; all BBSome subunits + ARL6
   required for BBSome ciliary entry; BBSome (with LZTFL1) regulates ciliary trafficking of
-  Smoothened/SHH signaling. BBS7 specifically interacts with SMO. [PMID:22072986
-  "BBS proteins and LZTFL1 regulate ciliary trafficking of ... Smoothened"; UniProt SUBUNIT
-  "Interacts with SMO"]
+  Smoothened/SHH signaling. BBS7 specifically interacts with SMO. [source: PMID:22072986 "BBS proteins and LZTFL1 regulate ciliary trafficking of ... Smoothened"] [source: file:human/BBS7/BBS7-uniprot.txt "Interacts with SMO"] (UniProt SUBUNIT) (PMID:22072986)
 
 ## Assembly / chaperonin client
 - "BBS7 interacts with BBS2 and becomes part of a BBS7-BBS2-BBS9 assembly intermediate

@@ -8,15 +8,15 @@ Context: meiotic/embryonic SUN protein partnering the KASH protein ZYG-12; revie
 ### Identity
 - Q20924, F57B1.2, also matefin/MTF-1. UniProt PANTHER PTHR12911:SF2 ("SUN DOMAIN-CONTAINING
   PROTEIN 1"), i.e. the SUN1-like subfamily, distinct from UNC-84 (PTHR12911:SF8, Koi-like).
-- Type II INM protein [PMID:19759181 "SUN-1 is a type II inner nuclear membrane protein"].
+- Type II INM protein [source: PMID:19759181 "SUN-1 is a type II inner nuclear membrane protein"].
 
 ### Function (with provenance)
 - Binds ZYG-12 mini-KASH through a luminal region outside the SUN domain
-  [PMID:19759181 "The proteins interact in the luminal space of the nuclear envelope via the ZYG-12 mini KASH domain and a region of SUN-1 that does not include the SUN domain."].
-- Embryonic centrosome-nucleus attachment [PMID:14697201 "We propose that dynein and ZYG-12 move the centrosomes toward the nucleus, followed by a ZYG-12/SUN-1-dependent anchorage."].
-- Meiotic pairing: [PMID:17543861 "the absence of presynaptic homolog alignment"];
-  [PMID:19913287 "These connections through the intact nuclear envelope require the SUN/KASH domain protein pair SUN-1 and ZYG-12."] (fetched this session, PubMed-verified);
-  [PMID:19913286 "They bridge the nuclear envelope, connecting the cytoplasm and the nucleoplasm to transmit forces that allow chromosome movement and homolog pairing and prevent nonhomologous synapsis."] (fetched, abstract only).
+  [source: PMID:19759181 "The proteins interact in the luminal space of the nuclear envelope via the ZYG-12 mini KASH domain and a region of SUN-1 that does not include the SUN domain."].
+- Embryonic centrosome-nucleus attachment [source: PMID:14697201 "We propose that dynein and ZYG-12 move the centrosomes toward the nucleus, followed by a ZYG-12/SUN-1-dependent anchorage."].
+- Meiotic pairing: [source: PMID:17543861 "the absence of presynaptic homolog alignment"];
+  [source: PMID:19913287 "These connections through the intact nuclear envelope require the SUN/KASH domain protein pair SUN-1 and ZYG-12."] (fetched this session, PubMed-verified);
+  [source: PMID:19913286 "They bridge the nuclear envelope, connecting the cytoplasm and the nucleoplasm to transmit forces that allow chromosome movement and homolog pairing and prevent nonhomologous synapsis."] (fetched, abstract only).
 - Embryonic telomere anchoring with POT-1 [PMID:24297748].
 - CED-4 NE receptor in apoptosis [PMID:16938876] (single study).
 - Centrosome duplication suppressor [PMID:17446307].

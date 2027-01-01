@@ -2,9 +2,9 @@
 
 ## Identity
 - CG4610 is the Drosophila ortholog of human MTO1 / yeast MTO1 / bacterial MnmG (GidA)
-  [file:DROME/CG4610/CG4610-uniprot.txt "Belongs to the MnmG family"]; PANTHER
+  [source: file:DROME/CG4610/CG4610-uniprot.txt "Belongs to the MnmG family"]; PANTHER
   PTHR11806:SF0 "PROTEIN MTO1 HOMOLOG, MITOCHONDRIAL".
-- FAD cofactor predicted [file:DROME/CG4610/CG4610-uniprot.txt "Name=FAD"].
+- FAD cofactor predicted [source: file:DROME/CG4610/CG4610-uniprot.txt "Name=FAD"].
 - UniProt entry is unreviewed (TrEMBL) with no subcellular-location comment; mitochondrial
   location rests on orthology (IBA/ISS).
 
@@ -25,7 +25,6 @@
 
 ## Deep research (falcon)
 - Falcon found no CG4610-specific literature; it stresses that substrate (glycine vs taurine)
-  and localization are untested in flies: [file:DROME/CG4610/CG4610-deep-research-falcon.md
-  "A mitochondrial tRNA-modification role is plausible because the characterized yeast and human eukaryotic MnmG-family systems act in mitochondria"].
+  and localization are untested in flies: [source: file:DROME/CG4610/CG4610-deep-research-falcon.md "A mitochondrial tRNA-modification role is plausible because the characterized yeast and human eukaryotic MnmG-family systems act in mitochondria"].
 - Yeast MSS1-MTO1 makes glycine-derived cmnm5U34, whereas human mitochondrial GTPBP3-MTO1 uses
   taurine (Maes et al. 2025 cited therein).

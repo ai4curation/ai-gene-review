@@ -3,10 +3,7 @@
 ## 2026-09-02 Update: GO:0006979 (response to oxidative stress) re-audit
 
 Audited the existing `REMOVE` decision for the NAS annotation GO:0006979 (response to
-oxidative stress), sourced to PMID:26527276 [PMID:26527276 "Here, we show that the yeast
-PKM2 homolog, Pyk1, is a part of a novel protein complex named SESAME (Serine-responsive
-SAM-containing Metabolic Enzyme complex), which contains serine metabolic enzymes, SAM
-(S-adenosylmethionine) synthetases, and an acetyl-CoA synthetase"].
+oxidative stress), sourced to PMID:26527276 [source: PMID:26527276 "Here, we show that the yeast PKM2 homolog, Pyk1, is a part of a novel protein complex named SESAME (Serine-responsive SAM-containing Metabolic Enzyme complex), which contains serine metabolic enzymes, SAM (S-adenosylmethionine) synthetases, and an acetyl-CoA synthetase"].
 
 The cached record for PMID:26527276 is abstract-only (`full_text_available: false`), and
 the abstract itself does not mention oxidative stress at all. The prior review pass used

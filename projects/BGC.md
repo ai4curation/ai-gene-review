@@ -123,7 +123,7 @@ For each protein in a selected complex:
    uniprot, and goa files. **Record the GenBank→UniProt mapping in
    `<GENE>-notes.md`** (do not guess identifiers).
 2. Deep-research the gene/pathway; capture provenance inline
-   (`[PMID:xxxxx "supporting text"]`) in `<GENE>-notes.md`.
+   (`[source: PMID:xxxxx "supporting text"]`) in `<GENE>-notes.md`.
 3. Review existing GOA annotations per the standard guidelines (ACCEPT /
    KEEP_AS_NON_CORE / MODIFY / MARK_AS_OVER_ANNOTATED / REMOVE / UNDECIDED). Do
    **not** REMOVE experimental annotations on the basis of cached abstracts alone.
@@ -234,7 +234,7 @@ annotation failure mode from a different protein family:
   **polyketide** terms (GO:0016218 polyketide synthase activity, GO:1901112
   actinorhodin biosynthetic process) — here GO already has the right terms, so no new
   term was needed (unlike PqsBC's EC 2.3.1.230).
-- **Non-catalytic KSβ/CLF (actI-ORF2)** "does not have an active site" (PMID:15286722)
+- **Non-catalytic KSβ/CLF (actI-ORF2)** [source: PMID:15286722 "does not have an active site"]
   yet was IEA-annotated `enables acyltransferase activity` → MARK_AS_OVER_ANNOTATED,
   with GO:0034082 (type II PKS complex) and GO:1901112 added as the accurate roles,
   plus a proposed "polyketide chain length factor activity" MF term.
@@ -283,11 +283,7 @@ regulation (PMID:42469370, 2026) and one of the fungal terrein cluster
 fetched before any point below is used as annotation evidence.
 
 **1. Complexes constrain the backbone; tailoring enzymes vary it.** In modular
-systems, "highly evolved protein-protein interactions [36,44–50] within modular
-enzymes typically constrain PKSs and NRPSs to the production of only one or a
-handful of core backbones", while "different products mostly result from
-variable or incomplete tailoring reactions acting on the same backbone"
-(PMID:42124485). The project's choice of core condensing/assembly complexes as
+systems, [source: PMID:42124485 "highly evolved protein-protein interactions [36,44–50] within modular enzymes typically constrain PKSs and NRPSs to the production of only one or a handful of core backbones"], while [source: PMID:42124485 "different products mostly result from variable or incomplete tailoring reactions acting on the same backbone"]. The project's choice of core condensing/assembly complexes as
 annotation units is thus the stable end of the spectrum. The corollary is a
 caution: compound-specific MF or BP terms are riskiest on **tailoring enzymes**,
 which is where our remaining queued pairs (ActVA region, nosiheptide maturation)
@@ -296,19 +292,13 @@ sit.
 **2. Substrate specificity can drift between related copies, but unevenly.**
 The diversification evidence in PMID:42124485 is mostly about the core
 assembly-line enzymes, and it cuts both ways. For NRPS adenylation domains,
-"point mutations can also alter the substrate specificity of NRPSs, often
-resulting in promiscuous variants", and intra-BGC gene conversion
-"‘copy-pastes’ sequences from one gene to another within the same BGC, often
-changing the encoded enzymatic functions" (PMID:42124485). But the same
-paragraph adds: "In contrast, phylogenetic analyses of AT domains from modular
-PKSs suggest that point mutations do not normally change the building block
-these domains select" (PMID:42124485) — so specificity is not uniformly labile
+[source: PMID:42124485 "point mutations can also alter the substrate specificity of NRPSs, often resulting in promiscuous variants"], and intra-BGC gene conversion
+[source: PMID:42124485 "‘copy-pastes’ sequences from one gene to another within the same BGC, often changing the encoded enzymatic functions"]. But the same
+paragraph adds: [source: PMID:42124485 "In contrast, phylogenetic analyses of AT domains from modular PKSs suggest that point mutations do not normally change the building block these domains select"] — so specificity is not uniformly labile
 even within core enzymes, which reinforces point 1 for PKS AT domains. For
 tailoring enzymes the cited claim is a different one, cross-cluster
 promiscuity rather than allelic divergence: a *Streptomyces* essay proposes
-that "tailoring enzymes such as the monooxygenase (example B) and the
-glucosyltransferase (example A) are not limited to their own BGC but can
-interact with the PKSs encoded elsewhere in the genome" (PMID:42388094) — a
+that [source: PMID:42388094 "tailoring enzymes such as the monooxygenase (example B) and the glucosyltransferase (example A) are not limited to their own BGC but can interact with the PKSs encoded elsewhere in the genome"] — a
 hypothesis in that paper, not an established result. Practical consequence for
 us: treat an IBA or ISS that transfers a *specific* substrate/product term
 between allelic or HGT-acquired copies with caution wherever the evidence
@@ -317,22 +307,15 @@ substrates from other clusters), and do not assume the same caution applies
 to PKS AT domains, whose building-block selection appears conserved. Prefer the
 donor-independent activity term (e.g. the oxidoreductase or glycosyltransferase
 class) unless the specific product was assayed for *that* protein. The same
-logic applies to heterologous-expression literature, where "host enzymes acting
-on pathway intermediates (e.g. promiscuous tailoring enzymes, host-encoded
-cytochrome P450s, or glycosyltransferases) may generate modified metabolites
-that are not detected in the native host" (PMID:41847751) — a novel congener
+logic applies to heterologous-expression literature, where [source: PMID:41847751 "host enzymes acting on pathway intermediates (e.g. promiscuous tailoring enzymes, host-encoded cytochrome P450s, or glycosyltransferases) may generate modified metabolites that are not detected in the native host"] — a novel congener
 seen in a heterologous host does not license a product-specific term on the
-cluster's own enzyme. HGT itself is "now well acknowledged but also properly
-dimensioned in the context of vertical evolution" (PMID:42619353), which is the
+cluster's own enzyme. HGT itself is [source: PMID:42619353 "now well acknowledged but also properly dimensioned in the context of vertical evolution"], which is the
 right frame for reading an IBA node placement over a mobilisable cluster.
 
 **3. Cluster-situated regulators: annotate the regulation, and do not assume the
 ortholog regulates the same cluster.** Pathway-specific transcription factors
-"act as dedicated switches to coordinate expression of all biosynthetic genes"
-(PMID:42469370), but their target can be rewired between relatives: a XanC
-homologue "no longer controls xanthocillin but instead activates the entirely
-different citrinin BGC", so "the function of a PSTF is context-dependent and can
-diverge even between related species" (PMID:42469370). For curation this means
+[source: PMID:42469370 "act as dedicated switches to coordinate expression of all biosynthetic genes"], but their target can be rewired between relatives: a XanC
+homologue [source: PMID:42469370 "no longer controls xanthocillin but instead activates the entirely different citrinin BGC"], so [source: PMID:42469370 "the function of a PSTF is context-dependent and can diverge even between related species"]. For curation this means
 (a) orthology alone does not transfer a *cluster-specific* regulation term, and
 (b) a regulator belongs on a regulation-of-expression term plus, where the
 evidence supports it, regulation of the biosynthetic process — not on the
@@ -340,47 +323,33 @@ biosynthetic process itself, which the enzymes perform (the CLAUDE.md
 participation test: a product is `involved_in` a process only if it does some
 of the work of that process). In the terrein cluster the
 TerR-binding motifs are informative about scope rather than activity: they
-"were not detected in the promoter regions of terG, terH, and terI, which are
-dispensable for terrein production" (PMID:41614020).
+[source: PMID:41614020 "were not detected in the promoter regions of terG, terH, and terI, which are dispensable for terrein production"].
 
 **4. γ-butyrolactone receptors are a distinct, under-annotated MF class.** The
 *Streptomyces* lactone-signalling systems comprise a signal synthase (AfsA
 family, Pfam03756), a TetR-family receptor and often a "pseudo-receptor":
-"some of them (termed as ‘pseudo-receptors’) act as negative regulators for
-antibiotic production" (PMID:42494319). Two statements in that review are
+[source: PMID:42494319 "some of them (termed as ‘pseudo-receptors’) act as negative regulators for antibiotic production"]. Two statements in that review are
 directly about annotation transfer. First, ligand identity does not follow from
-sequence: "their specific ligands are unable to predict in terms of their amino
-acid sequence homology" (PMID:42494319) — so a specific signalling-molecule
+sequence: [source: PMID:42494319 "their specific ligands are unable to predict in terms of their amino acid sequence homology"] — so a specific signalling-molecule
 binding MF should not be propagated by similarity between receptor homologues.
-Second, genomic context is usually a good guide — the system "is generally
-predictable due to their vicinal genetic location" (PMID:42494319) — but not
-always: the A-factor system belongs to the stand-alone type, which "is rare
-distribution in Streptomyces" (PMID:42494319), and there "it is difficult to
-predict the functional receptor genes on the basis of genetic locus of signaling-molecule/receptor system" (PMID:42494319).
-The mechanism is well defined where it has been tested: "Its cognate receptor,
-ScbR, is a TetR-family repressor that binds directly to the promoter of kasO
-(also known as cpkO), the PSTF for a cryptic polyketide BGC" (PMID:42469370).
+Second, genomic context is usually a good guide — the system [source: PMID:42494319 "is generally predictable due to their vicinal genetic location"] — but not
+always: the A-factor system belongs to the stand-alone type, which [source: PMID:42494319 "is rare distribution in Streptomyces"], and there [source: PMID:42494319 "it is difficult to predict the functional receptor genes on the basis of genetic locus of signaling-molecule/receptor system"].
+The mechanism is well defined where it has been tested: [source: PMID:42469370 "Its cognate receptor, ScbR, is a TetR-family repressor that binds directly to the promoter of kasO (also known as cpkO), the PSTF for a cryptic polyketide BGC"].
 A QuickGO/OLS check (2026-10-06) found **no GO molecular-function term for
 γ-butyrolactone / A-factor binding**, and no term for EC 2.3.1.277 (the AfsA
 reaction), while GOA gives ScbA (Q7AKF0) and AfsA (B1VN93) only IEA
 `transferase activity`. Both are `proposed_new_terms` candidates.
 
 **5. Non-catalytic activating partners extend beyond our current exemplars.**
-MbtH-like proteins are the NRPS version of the project's pattern — "PacL showed
-no adenylation activity unless combined with the MLP PacJ" (PMID:42210863) — as
-are type II thioesterases, which "function as proofreading enzymes to remove
-aberrant acyl groups from stalled carrier proteins" (PMID:42210863) and so act
+MbtH-like proteins are the NRPS version of the project's pattern — [source: PMID:42210863 "PacL showed no adenylation activity unless combined with the MLP PacJ"] — as
+are type II thioesterases, which [source: PMID:42210863 "function as proofreading enzymes to remove aberrant acyl groups from stalled carrier proteins"] and so act
 on the assembly line without being part of the chain-extension chemistry.
 
 **6. Interacting sequential enzymes are a separate case.** The fungal terrein
 cluster offers a contrasting pair in which *both* partners are catalytic:
-"TerA and TerB act collaboratively, and a close interaction between the two was
-proposed" (PMID:41614020), yet "TerB reduces 2,3-dehydro-6-hydroxymellein to
-6-hydroxymellein (Figure 1)" (PMID:41614020). Here each protein carries its own
+[source: PMID:41614020 "TerA and TerB act collaboratively, and a close interaction between the two was proposed"], yet [source: PMID:41614020 "TerB reduces 2,3-dehydro-6-hydroxymellein to 6-hydroxymellein (Figure 1)"]. Here each protein carries its own
 activity term and the interaction is best read as substrate channeling, not
-activation of a non-catalytic subunit. Separately, TerA's "low extension cycle specificity enables adding two
-to four extender units, leading to different chain length products"
-(PMID:41614020) — a documented case where one PKS yields several products, so a
+activation of a non-catalytic subunit. Separately, TerA's [source: PMID:41614020 "low extension cycle specificity enables adding two to four extender units, leading to different chain length products"] — a documented case where one PKS yields several products, so a
 single product-specific MF term would be wrong.
 
 ## Caveats when using the predictions as evidence

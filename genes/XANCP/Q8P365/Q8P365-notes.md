@@ -21,9 +21,7 @@ Evolutionary grounding (PANTHER 19 tree; see Q8P365-bioinformatics/RESULTS-rerev
 - Pairwise alignment to P06610 gives 49% identity. Cp C37 and Cr C83 are conserved, as
   are Q71, W143 and N144.
 
-E. coli BtuE literature [PMID:20621065 "Purified BtuE decomposes in vitro hydrogen
-peroxide in a glutathione-dependent manner"; "BtuE uses preferentially thioredoxins A or
-C as reducing agents irrespective of the peroxide substrate"]. Substrates include H2O2
+E. coli BtuE literature [source: PMID:20621065 "Purified BtuE decomposes in vitro hydrogen peroxide in a glutathione-dependent manner"] [source: PMID:20621065 "BtuE uses preferentially thioredoxins A or C as reducing agents irrespective of the peroxide substrate"]. Substrates include H2O2
 and cumene, tert-butyl and linoleic acid hydroperoxides. btuE is induced by oxidative
 stress elicitors. The protein named BtuE is not involved in B12 transport, despite the
 btuCED operon name.

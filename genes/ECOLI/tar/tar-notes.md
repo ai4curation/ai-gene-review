@@ -8,12 +8,12 @@
 - Tried Europe PMC / NCBI PMC full text for PMC2593199 (PMID:18931127), PMC3111312 (PMID:21606342), PMC52936 (PMID:1660136): Europe PMC returned HTTP 500; NCBI efetch says the publisher does not allow full-text download. All GOA papers except PMID:19547746 are abstract-only in the cache.
 
 ### Evidence summary (provenance)
-- Receptor activity: [file:ECOLI/tar/tar-uniprot.txt "Receptor for the attractant L-aspartate and related amino and dicarboxylic acids."]; transmembrane signaling [PMID:1660136 "The ability of an 18-18' cross-linked dimer to transmit an aspartate-induced transmembrane signal is also supportive of such an extended helix."]
-- Genetics: [PMID:333433 "responses to a complementary set of stimuli are defective in tar mutants"]; [PMID:333434 "CheM(-) mutants show chemotaxis toward some attractants (Tar(-) phenotype)"]
-- Membrane: [PMID:334749 "The motA, motB, cheM, and cheD gene products were found to be confined exclusively to the inner cytoplasmic membrane fraction"]
-- Ternary complex: [PMID:1326408 "Receptor directly bound CheW, but receptor-CheA binding was dependent upon the presence of CheW."]; core unit [PMID:21606342 "Purified complexes contained two receptor trimers of dimers and two CheW for each CheA dimer"]
-- Polar arrays: [PMID:19547746 "Consistent with previous studies [4],[17],[40],[41], the largest clusters are found predominantly at cell poles."]
-- Adaptational assistance: [PMID:15916610 "Using membrane vesicles containing both high-abundance receptor Tar and low-abundance receptor Trg, we observed effective assistance in vitro for all three adaptational modifications: methylation, demethylation and deamidation."]
+- Receptor activity: [source: file:ECOLI/tar/tar-uniprot.txt "Receptor for the attractant L-aspartate and related amino and dicarboxylic acids."]; transmembrane signaling [source: PMID:1660136 "The ability of an 18-18' cross-linked dimer to transmit an aspartate-induced transmembrane signal is also supportive of such an extended helix."]
+- Genetics: [source: PMID:333433 "responses to a complementary set of stimuli are defective in tar mutants"]; [source: PMID:333434 "CheM(-) mutants show chemotaxis toward some attractants (Tar(-) phenotype)"]
+- Membrane: [source: PMID:334749 "The motA, motB, cheM, and cheD gene products were found to be confined exclusively to the inner cytoplasmic membrane fraction"]
+- Ternary complex: [source: PMID:1326408 "Receptor directly bound CheW, but receptor-CheA binding was dependent upon the presence of CheW."]; core unit [source: PMID:21606342 "Purified complexes contained two receptor trimers of dimers and two CheW for each CheA dimer"]
+- Polar arrays: [source: PMID:19547746 "Consistent with previous studies [4],[17],[40],[41], the largest clusters are found predominantly at cell poles."]
+- Adaptational assistance: [source: PMID:15916610 "Using membrane vesicles containing both high-abundance receptor Tar and low-abundance receptor Trg, we observed effective assistance in vitro for all three adaptational modifications: methylation, demethylation and deamidation."]
 
 ### Decisions
 - Module MF GO:0004888 transmembrane signaling receptor activity: SUPPORTED (IBA, IEA, IMP rows accepted; core function).

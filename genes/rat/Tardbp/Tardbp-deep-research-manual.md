@@ -39,31 +39,19 @@ from the cached publications in `publications/` (PMIDs below), with inline prove
 ## Orthologue (human/mouse) literature underlying ISO/IEA rows
 
 - Splicing regulation: TDP-43 binds UG-rich clusters and controls alternative splicing in a
-  position-dependent manner [PMID:21358640 "we found that TDP-43 preferentially bound long
-  clusters of UG-rich sequences in vivo"]; it represses non-conserved cryptic exons
-  [PMID:26250685 "we found that TDP-43 repressed the splicing of nonconserved cryptic exons,
-  maintaining intron integrity"]; first identified on CFTR exon 9 [PMID:11285240 "We have
-  identified TDP-43, a nuclear protein not previously described to bind RNA, as the factor
-  binding specifically to the (TG)m sequence"].
-- Autoregulation and mRNA decay: mouse brain CLIP-seq [PMID:21358643 "TDP-43 autoregulates its
-  synthesis, in part by directly binding and enhancing splicing of an intron in the 3'
-  untranslated region of its own transcript, thereby triggering nonsense-mediated RNA
-  degradation"]; [PMID:21131904 "The RNA-binding properties of TDP-43 are essential for the
-  autoregulatory activity through binding to 3' UTR sequences in its own mRNA."]; tau mRNA
-  [PMID:28335005 "Our findings indicate that TDP-43 suppresses tau expression by promoting the
-  instability of its mRNA."]. Stabilisation of NFL mRNA via 3'-UTR [PMID:17481916].
-- DNA binding: TAR DNA of HIV-1 [PMID:7745706 "TDP-43 bound strongly to double-stranded TAR DNA
-  via its ribonucleoprotein protein-binding motifs"]; ssDNA binding to the prion-like domain
+  position-dependent manner [source: PMID:21358640 "we found that TDP-43 preferentially bound long clusters of UG-rich sequences in vivo"]; it represses non-conserved cryptic exons
+  [source: PMID:26250685 "we found that TDP-43 repressed the splicing of nonconserved cryptic exons, maintaining intron integrity"]; first identified on CFTR exon 9 [source: PMID:11285240 "We have identified TDP-43, a nuclear protein not previously described to bind RNA, as the factor binding specifically to the (TG)m sequence"].
+- Autoregulation and mRNA decay: mouse brain CLIP-seq [source: PMID:21358643 "TDP-43 autoregulates its synthesis, in part by directly binding and enhancing splicing of an intron in the 3' untranslated region of its own transcript, thereby triggering nonsense-mediated RNA degradation"]; [source: PMID:21131904 "The RNA-binding properties of TDP-43 are essential for the autoregulatory activity through binding to 3' UTR sequences in its own mRNA."]; tau mRNA
+  [source: PMID:28335005 "Our findings indicate that TDP-43 suppresses tau expression by promoting the instability of its mRNA."]. Stabilisation of NFL mRNA via 3'-UTR [PMID:17481916].
+- DNA binding: TAR DNA of HIV-1 [source: PMID:7745706 "TDP-43 bound strongly to double-stranded TAR DNA via its ribonucleoprotein protein-binding motifs"]; ssDNA binding to the prion-like domain
   [PMID:26735904].
 - Phase separation: the CTD alpha-helical segment drives LLPS [PMID:27545621, PMID:29511089].
 - Amyloid-like assemblies: physiological myo-granules in regenerating muscle [PMID:30464263].
-- Circadian/CRY stability: [PMID:27123980 "TDP-43 stabilized CRY1 and CRY2, and its knockdown also
-  shortened the circadian period in cultured cells."].
+- Circadian/CRY stability: [source: PMID:27123980 "TDP-43 stabilized CRY1 and CRY2, and its knockdown also shortened the circadian period in cultured cells."].
 - Knockdown phenotypes in human cells (nuclear shape, cell cycle, apoptosis) via Cdk6 repression
   [PMID:18305152].
 - Mitochondrial localisation in disease and with overexpression [PMID:27348499].
 - Nuclear retention of TDP-43 by CHCHD10 [PMID:28585542]: TDP-43 is the cargo in this study, not a
   regulator of nuclear import.
-  Correction on re-review: the same paper also reports the reverse direction, [PMID:28585542 "TDP-43
-  promoted the nuclear localization of CHCHD10 in a retrograde signalling manner"], which is what the
+  Correction on re-review: the same paper also reports the reverse direction, [source: PMID:28585542 "TDP-43 promoted the nuclear localization of CHCHD10 in a retrograde signalling manner"], which is what the
   mouse protein-import annotation (has_input Chchd10) records.

@@ -19,31 +19,22 @@ PANTHER family **PTHR14564** "MICOS COMPLEX SUBUNIT MIC26 / MIC27 FAMILY MEMBER"
 holds two mammalian paralogues, MIC26 (APOO, Q9BUR5, 198 aa) and MIC27 (APOOL, Q6UXV4, 268 aa);
 PANTHER's representative-member list for the family gives one member per invertebrate genome it
 covers (*C. elegans* moma-1 Q21154, *D. melanogaster* Mic26-27 / CG5903 Q9VEY5), and the fly protein
-is treated in the literature as the single MIC26/MIC27 orthologue. Huynen et al. place the pair late: [PMID:26477565 "In contrast, Mic23 and Mic27
-appear to be the youngest MICOS proteins, as they only occur in opisthokonts."]
+is treated in the literature as the single MIC26/MIC27 orthologue. Huynen et al. place the pair late: [source: PMID:26477565 "In contrast, Mic23 and Mic27 appear to be the youngest MICOS proteins, as they only occur in opisthokonts."]
 
 Topology (UniProt FT, evidence ECO:0000255 except where noted): TRANSIT 1–27 (mitochondrion),
 TOPO_DOM 28–110 intermembrane, TRANSMEM 111–129, TOPO_DOM 130–137 matrix, TRANSMEM 138–155,
 TOPO_DOM 156–268 intermembrane, disordered 187–268, phosphoserine at 204
-(ECO:0007744|PubMed:24275569). Weber et al. saw the same architecture: [PMID:23704930 "APOOL
-contains two hydrophobic stretches which are predicted to represent transmembrane helices"].
+(ECO:0007744|PubMed:24275569). Weber et al. saw the same architecture: [source: PMID:23704930 "APOOL contains two hydrophobic stretches which are predicted to represent transmembrane helices"].
 
 ## 2. Localization — settled, and settled against the name
 
 Weber et al. 2013 did the whole ladder in HeLa/143B cells. Immunofluorescence plus subcellular
-fractionation: [PMID:23704930 "Endogenous APOOL was found to be entirely absent in the cytosolic
-fraction and instead was detected in the mitochondrial fraction."] Alkaline carbonate extraction:
-[PMID:23704930 "APOOL was found to remain fully in the membrane fraction whereas the chaperone
-mtHsp60 was released efficiently, yet not completely, to the soluble fraction"] — i.e. integral or
-tightly membrane-associated. Protease protection with graded digitonin: [PMID:23704930 "Taken
-together, we conclude that APOOL is located in the intermembrane space consistent with the proposed
-location of the Mitofilin/MINOS complex."]
+fractionation: [source: PMID:23704930 "Endogenous APOOL was found to be entirely absent in the cytosolic fraction and instead was detected in the mitochondrial fraction."] Alkaline carbonate extraction:
+[source: PMID:23704930 "APOOL was found to remain fully in the membrane fraction whereas the chaperone mtHsp60 was released efficiently, yet not completely, to the soluble fraction"] — i.e. integral or
+tightly membrane-associated. Protease protection with graded digitonin: [source: PMID:23704930 "Taken together, we conclude that APOOL is located in the intermembrane space consistent with the proposed location of the Mitofilin/MINOS complex."]
 
 Lubeck et al. 2023 closed the secreted-isoform question for the whole family, in four human cell
-lines with four antibodies plus tagged constructs: [PMID:37279200 "We further excluded the presence
-of a glycosylated, high-molecular weight MIC27 protein."] and [PMID:37279200 "Taken together, we
-conclude that both MIC26 and MIC27 are exclusively localized in mitochondria and that the observed
-phenotypes reported previously are exclusively due to their mitochondrial function."] The 55 kDa
+lines with four antibodies plus tagged constructs: [source: PMID:37279200 "We further excluded the presence of a glycosylated, high-molecular weight MIC27 protein."] and [source: PMID:37279200 "Taken together, we conclude that both MIC26 and MIC27 are exclusively localized in mitochondria and that the observed phenotypes reported previously are exclusively due to their mitochondrial function."] The 55 kDa
 "secreted apolipoprotein O" band that motivated the family name turned out to be a non-specific
 antibody signal.
 
@@ -51,9 +42,7 @@ This matters because GOA carries two Reactome TAS rows placing APOOL in the **ex
 and the **platelet alpha granule lumen**. I traced them: Reactome still lists Q6UXV4 among the 27
 participants of *Platelet degranulation* (R-HSA-114608), with entities R-HSA-8863003 (platelet alpha
 granule lumen) and R-HSA-8862979 (extracellular region); the reaction's only PubMed-backed literature
-reference is Coppinger et al. 2004, a thrombin-releasate shotgun proteomics screen: [PMID:14630798
-"Using a proteomics approach, we have identified more than 300 proteins released by human platelets
-following thrombin activation."] That is a 2004 bulk list, nine years before anyone knew the protein
+reference is Coppinger et al. 2004, a thrombin-releasate shotgun proteomics screen: [source: PMID:14630798 "Using a proteomics approach, we have identified more than 300 proteins released by human platelets following thrombin activation."] That is a 2004 bulk list, nine years before anyone knew the protein
 was mitochondrial. Reactome itself now *also* carries Q6UXV4 as R-HSA-8949612 "APOOL (MIC27)" in the
 mitochondrial inner membrane under *Cristae formation* (R-HSA-8949613), so the platelet placement is
 a stale duplicate rather than a claim Reactome is defending.
@@ -66,24 +55,14 @@ carrying no APOOL-specific observation at all.
 ## 3. Complex membership
 
 - **MICOS.** Weber et al. reciprocal co-IP from digitonin-solubilised HeLa mitochondria:
-  [PMID:23704930 "These experiments revealed that APOOL is co-purified with Mitofilin, MINOS1, and
-  SAMM50"]. Guarani et al. recovered it in MICOS IP-MS from 293T and HCT116:
-  [PMID:25997101 "The result elicited the generation of an interaction map containing 13 nodes and
-  20 edges (interactions) (Figure 1C), wherein we identified 5 core MICOS subunits (MIC60, MIC19,
-  MIC25, MIC26 and MIC27), 3 OM known interactors (SAMM50, MTX1 and MTX2) as well as the chaperone
-  DNAJC11 and TMEM11 in association with QIL1."] Ott et al. and Koob et al. agree. UniProt's SUBUNIT
+  [source: PMID:23704930 "These experiments revealed that APOOL is co-purified with Mitofilin, MINOS1, and SAMM50"]. Guarani et al. recovered it in MICOS IP-MS from 293T and HCT116:
+  [source: PMID:25997101 "The result elicited the generation of an interaction map containing 13 nodes and 20 edges (interactions) (Figure 1C), wherein we identified 5 core MICOS subunits (MIC60, MIC19, MIC25, MIC26 and MIC27), 3 OM known interactors (SAMM50, MTX1 and MTX2) as well as the chaperone DNAJC11 and TMEM11 in association with QIL1."] Ott et al. and Koob et al. agree. UniProt's SUBUNIT
   block lists MIC27 among "at least MICOS10/MIC10, CHCHD3/MIC19, CHCHD6/MIC25, APOOL/MIC27,
   IMMT/MIC60, APOO/MIC23/MIC26 and MICOS13/MIC13".
 - **Within MICOS, MIC27 belongs to the MIC10 subcomplex**, not the MIC60 module. MIC13/QIL1 is what
-  puts it there: [PMID:25997101 "Using quantitative proteomics, we show that loss of QIL1 resulted in
-  MICOS disassembly with the accumulation of a MIC60-MIC19-MIC25 sub-complex and degradation of
-  MIC10, MIC26, and MIC27."] and independently [PMID:27479602 "MIC13 is required for the assembly of
-  MIC10, MIC26, and MIC27 into the MICOS complex."]
+  puts it there: [source: PMID:25997101 "Using quantitative proteomics, we show that loss of QIL1 resulted in MICOS disassembly with the accumulation of a MIC60-MIC19-MIC25 sub-complex and degradation of MIC10, MIC26, and MIC27."] and independently [source: PMID:27479602 "MIC13 is required for the assembly of MIC10, MIC26, and MIC27 into the MICOS complex."]
 - **MIB, not SAM.** Huynen et al.'s complexome profiling resolves three nested forms:
-  [PMID:26477565 "We find three main forms of the complex: A) The MICOS complex, containing all the
-  MICOS proteins, B) a membrane bridging subcomplex, containing in addition SAMM50, MTX2 and the
-  previously uncharacterized MTX3, and C) the complete MIB complex containing in addition DNAJC11 and
-  MTX1."] MIC27 is in (A) and therefore in (C); SAMM50/MTX2 are what get *added* on top of MICOS.
+  [source: PMID:26477565 "We find three main forms of the complex: A) The MICOS complex, containing all the MICOS proteins, B) a membrane bridging subcomplex, containing in addition SAMM50, MTX2 and the previously uncharacterized MTX3, and C) the complete MIB complex containing in addition DNAJC11 and MTX1."] MIC27 is in (A) and therefore in (C); SAMM50/MTX2 are what get *added* on top of MICOS.
   GOA nonetheless carries `part_of GO:0001401 SAM complex` HDA from this very paper. GO:0001401 is
   defined as "A large complex of the mitochondrial outer membrane that mediates sorting of some
   imported proteins to the outer membrane and their assembly in the membrane" (QuickGO). An inner
@@ -94,9 +73,7 @@ carrying no APOOL-specific observation at all.
 
 ## 4. Molecular function: cardiolipin binding, and the hole in GOA
 
-The one molecular activity ever demonstrated for this protein: [PMID:23704930 "GST-APOOL-HIS6 was
-found to bind specifically to cardiolipin (CL) but not to any of the other lipids tested, notably
-not even to phosphatidylglycerol the precursor of cardiolipin"] — recombinant, affinity-purified,
+The one molecular activity ever demonstrated for this protein: [source: PMID:23704930 "GST-APOOL-HIS6 was found to bind specifically to cardiolipin (CL) but not to any of the other lipids tested, notably not even to phosphatidylglycerol the precursor of cardiolipin"] — recombinant, affinity-purified,
 GST non-fusion control negative on every lipid, triplicate lipid strips.
 
 **GOA has no molecular function for APOOL except three bare `GO:0005515 protein binding` IPI rows.**
@@ -104,11 +81,7 @@ GO:1901612 `cardiolipin binding` exists and is not obsolete (QuickGO: "Binding t
 `isObsolete: false`). Neither GOA nor the UniProt `DR GO` block carries it. This is the single
 clearest gap in the record and is the one NEW row I add.
 
-Mechanistic corroboration (computational, 2026): [PMID:42647630 "We found that the MIC10 proteins
-Mic10, Mic26, and Mic27 strongly recruit cardiolipin at conserved positive loop motifs, driving
-oligomerization of these subunits and resulting in the stabilization of curvature in model
-membranes."] and [PMID:42647630 "Similar levels of CDL2 interaction were observed with Mic27, having
-83% CDL2 occupancy at the connecting loop."] This is AlphaFold3 + coarse-grained/atomistic MD, not
+Mechanistic corroboration (computational, 2026): [source: PMID:42647630 "We found that the MIC10 proteins Mic10, Mic26, and Mic27 strongly recruit cardiolipin at conserved positive loop motifs, driving oligomerization of these subunits and resulting in the stabilization of curvature in model membranes."] and [source: PMID:42647630 "Similar levels of CDL2 interaction were observed with Mic27, having 83% CDL2 occupancy at the connecting loop."] This is AlphaFold3 + coarse-grained/atomistic MD, not
 experiment, and I treat it as such.
 
 **Bioinformatics (this review).** `APOOL-bioinformatics/loop_conservation.py` tests the "conserved
@@ -134,28 +107,18 @@ human genetics contradicts transferring it.
 
 Three human perturbation studies, and they do not all agree.
 
-1. **Weber 2013, miRNA knockdown, HeLa/143B.** [PMID:23704930 "The frequency of mitochondrial
-   sections showing cristae with small concentric structures that appeared branched and
-   interconnected was significantly increased upon downregulation of APOOL"], plus grossly reduced
+1. **Weber 2013, miRNA knockdown, HeLa/143B.** [source: PMID:23704930 "The frequency of mitochondrial sections showing cristae with small concentric structures that appeared branched and interconnected was significantly increased upon downregulation of APOOL"], plus grossly reduced
    basal OCR. Overexpression gave the reciprocal perturbation (abstract: "Overexpression of APOOL led
    to fragmentation of mitochondria, a reduced basal oxygen consumption rate, and altered cristae
    morphology"). Both directions are perturbation-of-level experiments — IMP-grade, not IDA, and the
    overexpression arm is ectopic.
-2. **Ott 2015, inducible shRNA knockdown, HeLa — negative.** [PMID:25781180 "knockdown of
-   Mic25/CHCHD6 or of Mic27/ApoOL had no visible effect on cristae morphology"], and their headline
-   conclusion [PMID:25781180 "Mic25/CHCHD6, Mic27/ApoOL and Mic23/ApoO appear to be periphery
-   subunits of the MICOS complex, because their depletion does not affect cristae morphology or
-   stability of other components."] They note the disagreement with Weber themselves.
+2. **Ott 2015, inducible shRNA knockdown, HeLa — negative.** [source: PMID:25781180 "knockdown of Mic25/CHCHD6 or of Mic27/ApoOL had no visible effect on cristae morphology"], and their headline
+   conclusion [source: PMID:25781180 "Mic25/CHCHD6, Mic27/ApoOL and Mic23/ApoO appear to be periphery subunits of the MICOS complex, because their depletion does not affect cristae morphology or stability of other components."] They note the disagreement with Weber themselves.
 3. **Anand 2020, CRISPR knockouts and the double knockout, HAP1 — resolves it.** This is the study
    that reconciles 1 and 2, because it counts crista junctions rather than scoring morphology, and
    because it removes the confound both earlier studies had: MIC26 and MIC27 regulate each other's
-   levels, so a single depletion is partially compensated. [PMID:32788226 "We observed that both SKOs
-   and DKO cells show significantly reduced CJs per mitochondrial section compared with the
-   controls"] and [PMID:32788226 "In addition, the number of cristae per mitochondrial section was
-   significantly reduced in all the KO cells compared with control, with a slightly more pronounced
-   reduction in DKO cells compared with SKOs"]. The onion-stack MICOS signature appears only in the
-   DKO; the single MIC27 KO gives [PMID:32788226 "Longitudinal and vesicular cristae were more
-   prevalent in MIC26 KO and MIC27 KO, respectively"].
+   levels, so a single depletion is partially compensated. [source: PMID:32788226 "We observed that both SKOs and DKO cells show significantly reduced CJs per mitochondrial section compared with the controls"] and [source: PMID:32788226 "In addition, the number of cristae per mitochondrial section was significantly reduced in all the KO cells compared with control, with a slightly more pronounced reduction in DKO cells compared with SKOs"]. The onion-stack MICOS signature appears only in the
+   DKO; the single MIC27 KO gives [source: PMID:32788226 "Longitudinal and vesicular cristae were more prevalent in MIC26 KO and MIC27 KO, respectively"].
 
 So: **MIC27 loss does reduce crista junctions in human cells**, Ott's negative result reflects the
 insensitivity of qualitative morphology scoring under paralogue compensation, and `cristae formation`
@@ -164,13 +127,10 @@ supports only by IBA, InterPro IEA and a ComplexPortal NAS.
 
 Two things Anand 2020 shows that constrain how far to go:
 
-- [PMID:32788226 "MIC26 and MIC27 are dispensable for the stability and integration of the remaining
-  MICOS subunits into the complex suggesting that they assemble late into the MICOS complex."] MIC27
+- [source: PMID:32788226 "MIC26 and MIC27 are dispensable for the stability and integration of the remaining MICOS subunits into the complex suggesting that they assemble late into the MICOS complex."] MIC27
   is therefore **not** a scaffold holding MICOS together in human cells — GO:0140378 protein complex
   scaffold activity would be wrong.
-- The OXPHOS phenotype is cooperative and is proposed to be lipid-mediated: [PMID:32788226 "While
-  cardiolipin was reduced in DKO cells, overexpression of cardiolipin synthase in DKO restores the
-  stability of RCs/SC."] The authors' own framing is "perhaps by modulating the cardiolipin levels".
+- The OXPHOS phenotype is cooperative and is proposed to be lipid-mediated: [source: PMID:32788226 "While cardiolipin was reduced in DKO cells, overexpression of cardiolipin synthase in DKO restores the stability of RCs/SC."] The authors' own framing is "perhaps by modulating the cardiolipin levels".
   A DKO-only, plausibly indirect effect is not a `directly_involved_in` for MIC27; it belongs in the
   knowledge gaps.
 
@@ -189,10 +149,7 @@ biology (Anand 2020 directly contradicts the transfer of the scaffolding claim):
   curvature" — yeast.
 - Friedman et al. 2015 (PMID:25918844): "Our data indicate that Mic27/Mic10/Mic12 assembles at
   cristae junctions in a respiratory complex- and cardiolipin-dependent manner" — yeast.
-- *Drosophila*, single-copy member: [PMID:33268479 "We found that CG5903/MIC26-MIC27 colocalizes and
-  functions with Mitofilin/MIC60 and QIL1/MIC13 as a Drosophila MICOS component; knocking down
-  expression of any of these three genes predictably altered mitochondrial morphology, causing loss of
-  cristae junctions, and disruption of cristae packing."] This is the experimental grounding behind
+- *Drosophila*, single-copy member: [source: PMID:33268479 "We found that CG5903/MIC26-MIC27 colocalizes and functions with Mitofilin/MIC60 and QIL1/MIC13 as a Drosophila MICOS component; knocking down expression of any of these three genes predictably altered mitochondrial morphology, causing loss of cristae junctions, and disruption of cristae packing."] This is the experimental grounding behind
   the `FB:FBgn0038400` IBD seed.
 
 The human-versus-yeast split is the reason I do not promote the `protein binding` IPIs to an

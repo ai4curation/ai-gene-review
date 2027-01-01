@@ -5,8 +5,8 @@
 Context: comparative dynein heavy chain member of `modules/nucleokinesis.yaml` (human DYNC1H1 reviewed).
 
 Key evidence
-- Cloned as nud gene; cytoplasmic dynein heavy chain, 52% identical to rat [PMID:8134356 "Our study provides in vivo evidence that dynein, a microtubule motor molecule, plays a role in the nuclear migration process."].
-- Null viable; backup motors for nuclear migration/division [PMID:7568239 "This suggests that there are redundant backup motor proteins for both nuclear migration and nuclear division."].
+- Cloned as nud gene; cytoplasmic dynein heavy chain, 52% identical to rat [source: PMID:8134356 "Our study provides in vivo evidence that dynein, a microtubule motor molecule, plays a role in the nuclear migration process."].
+- Null viable; backup motors for nuclear migration/division [source: PMID:7568239 "This suggests that there are redundant backup motor proteins for both nuclear migration and nuclear division."].
 - Hyphal tip / plus-end comets; HC-IC interdependence [PMID:11972777]; plus-end accumulation needs kinesin-1 KinA [PMID:12686603].
 - ATPase measured on purified dynein; nudF-suppressor alleles in stem/AAA4 [PMID:17237507].
 - Walker A mutant binds along MTs; plus-end localization not required for ATPase activation [PMID:20876661].

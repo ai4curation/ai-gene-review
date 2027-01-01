@@ -20,14 +20,10 @@ result.
 
 - *Pseudomonas putida* KT2440 produces pyoverdine as its primary siderophore and no
   evidence for a second siderophore was reported in the surveyed KT2440 iron
-  acquisition studies [PMID:19459056 "Siderophore-mediated iron acquisition in the
-  entomopathogenic bacterium Pseudomonas entomophila L48 and its close relative
-  Pseudomonas putida KT2440"].
+  acquisition studies "Siderophore-mediated iron acquisition in the entomopathogenic bacterium Pseudomonas entomophila L48 and its close relative Pseudomonas putida KT2440" (PMID:19459056).
 - KT2440 pyoverdine secretion increases in response to iron limitation and depends on
   multiple efflux systems, including PvdRT-OpmQ and partially redundant RND pumps
-  [PMID:30346656 "PvdRT-OpmQ and MdtABC-OpmB efflux systems are involved in
-  pyoverdine secretion in Pseudomonas putida KT2440"; PMID:37800935 "The RND efflux
-  system ParXY affects siderophore secretion in Pseudomonas putida KT2440"].
+  "PvdRT-OpmQ and MdtABC-OpmB efflux systems are involved in pyoverdine secretion in Pseudomonas putida KT2440" (PMID:30346656) [source: file:PSEPK/pvdS/pvdS-deep-research-manual.md "The RND efflux system ParXY affects siderophore secretion in Pseudomonas putida KT2440"] (PMID:37800935).
 - Pyoverdine output in KT2440 is also connected to physiology beyond simple iron
   starvation, including aromatic substrate utilization, arginine/polyamine
   metabolism, oxidative stress, and carbon-routing changes under iron limitation

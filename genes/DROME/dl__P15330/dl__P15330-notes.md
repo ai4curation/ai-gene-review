@@ -4,17 +4,17 @@ Reviewed together with Dif (P98149) for the INNATE_IMMUNITY project (batch 1, To
 
 ## Biology (with provenance)
 
-- Rel homology domain TF; DNA binding through the rel domain [PMID:1988156 "We present evidence that the DNA-binding activity of the dl protein is mediated by the region of homology (the rel domain) conserved in the rel and NF-kappa B proteins."]
-- Morphogen: nuclear gradient specifies D/V fates [PMID:2598266 "My findings suggest that nuclear localization is critical for dorsal to function as a morphogen and that the distribution of the dorsal protein determines cell fate along the dorsal-ventral axis."]
-- Activator of twist [PMID:1648449 "by transient cotransfection assays, we show that the dorsal protein specifically activates expression from the twist promoter."]
-- Repressor at zen VRR via Groucho [PMID:9774673 "This complex includes Dorsal, Gro, and additional DNA binding proteins, which appear to convert Dorsal from an activator to a repressor by enabling it to recruit Gro to the template."]
-- Cactus retains Dorsal in cytoplasm [PMID:9025065 "As in the case for I kappa B and NF-kappa B, Cactus inhibits Dorsal by retaining it in the cytoplasm."]
-- Toll/Tube/Pelle relay releases Dorsal [PMID:9367441 "free Dorsal translocates into nuclei and directs expression of ventral fates."]
-- Larval immunity, redundant with Dif [PMID:10369678 "This result suggests a functional redundancy between both Rel proteins in the control of drosomycin gene expression in the larvae of Drosophila."]
-- Obligate dimers; all homo/heterodimer combinations with Dif and Relish form [PMID:20679214 "The results show that all combinations of homo- and heterodimers are formed, but with varying degrees of efficiency."]
-- Hemocytes [PMID:17060622 "Specific expression of Dif or dorsal in the blood cell lineage is sufficient to restore blood cell number, clear microbes, and allow survival to the adult stage."]
-- Dorsal B at NMJ, no nuclear translocation [PMID:26167685 "Dorsal B interacts with and stabilizes Cactus at the neuromuscular junction, but exhibits Cactus independent localization and an absence of detectable nuclear translocation."]
-- The fly IKKbeta (ird5) is not needed for Cactus degradation in D/V patterning [PMID:11156609 "ird5/DmIkk β homozygous mutant females are fertile, demonstrating that this gene is not required for degradation of Cactus during dorsal-ventral patterning in the embryo."]
+- Rel homology domain TF; DNA binding through the rel domain [source: PMID:1988156 "We present evidence that the DNA-binding activity of the dl protein is mediated by the region of homology (the rel domain) conserved in the rel and NF-kappa B proteins."]
+- Morphogen: nuclear gradient specifies D/V fates [source: PMID:2598266 "My findings suggest that nuclear localization is critical for dorsal to function as a morphogen and that the distribution of the dorsal protein determines cell fate along the dorsal-ventral axis."]
+- Activator of twist [source: PMID:1648449 "by transient cotransfection assays, we show that the dorsal protein specifically activates expression from the twist promoter."]
+- Repressor at zen VRR via Groucho [source: PMID:9774673 "This complex includes Dorsal, Gro, and additional DNA binding proteins, which appear to convert Dorsal from an activator to a repressor by enabling it to recruit Gro to the template."]
+- Cactus retains Dorsal in cytoplasm [source: PMID:9025065 "As in the case for I kappa B and NF-kappa B, Cactus inhibits Dorsal by retaining it in the cytoplasm."]
+- Toll/Tube/Pelle relay releases Dorsal [source: PMID:9367441 "free Dorsal translocates into nuclei and directs expression of ventral fates."]
+- Larval immunity, redundant with Dif [source: PMID:10369678 "This result suggests a functional redundancy between both Rel proteins in the control of drosomycin gene expression in the larvae of Drosophila."]
+- Obligate dimers; all homo/heterodimer combinations with Dif and Relish form [source: PMID:20679214 "The results show that all combinations of homo- and heterodimers are formed, but with varying degrees of efficiency."]
+- Hemocytes [source: PMID:17060622 "Specific expression of Dif or dorsal in the blood cell lineage is sufficient to restore blood cell number, clear microbes, and allow survival to the adult stage."]
+- Dorsal B at NMJ, no nuclear translocation [source: PMID:26167685 "Dorsal B interacts with and stabilizes Cactus at the neuromuscular junction, but exhibits Cactus independent localization and an absence of detectable nuclear translocation."]
+- The fly IKKbeta (ird5) is not needed for Cactus degradation in D/V patterning [source: PMID:11156609 "ird5/DmIkk β homozygous mutant females are fertile, demonstrating that this gene is not required for degradation of Cactus during dorsal-ventral patterning in the embryo."]
 
 ## Key curation decisions
 
@@ -26,7 +26,7 @@ Reviewed together with Dif (P98149) for the INNATE_IMMUNITY project (batch 1, To
 6. **NEW**: GO:0001227 DNA-binding transcription repressor activity, RNA pol II-specific and GO:0000122 negative regulation of transcription by RNA pol II. Dorsal's repression of zen/dpp via the VRR is textbook biology, it is Dorsal's own DNA-binding activity, and it is absent from GOA. The other NEW candidates did not pass the participation test and were not added.
 7. **Rows citing papers whose cached abstract does not mention Dorsal** (PMID:9806924 Apterous/FMRFa, PMID:12748300 CtBP, PMID:12556495 dTRAP80/Dif): these are abstract-only, and the functions (DNA binding, nucleus) are well established, so they were ACCEPTed in deference to the curator, per CLAUDE.md.
 8. NMJ, subsynaptic reticulum, hemocyte, PNS, melanization and immune-response rows are kept as non-core.
-9. GO:0002225 (positive regulation of antimicrobial peptide production) is KEEP_AS_NON_CORE for dl, but ACCEPT for Dif. Dif alone is required in adults; Dorsal's role is larval and redundant [PMID:10843389 "DIF alone is required for the antifungal response in adults, but is redundant in larvae with Dorsal"].
+9. GO:0002225 (positive regulation of antimicrobial peptide production) is KEEP_AS_NON_CORE for dl, but ACCEPT for Dif. Dif alone is required in adults; Dorsal's role is larval and redundant [source: PMID:10843389 "DIF alone is required for the antifungal response in adults, but is redundant in larvae with Dorsal"].
 
 ## Deep research
 

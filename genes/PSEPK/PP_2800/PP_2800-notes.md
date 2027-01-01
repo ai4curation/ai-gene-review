@@ -3,8 +3,7 @@
 PP_2800 (`Q88J49`) is an unreviewed class III PLP-dependent aminotransferase.
 UniProt supplies the submitted product name `Diaminobutyrate-2-oxoglutarate
 transaminase`, but no experimental reference, gene name, or EC number
-[file:PSEPK/PP_2800/PP_2800-uniprot.txt, "SubName:
-Full=Diaminobutyrate-2-oxoglutarate transaminase"]. Its two GOA rows are broad
+[source: file:PSEPK/PP_2800/PP_2800-uniprot.txt "SubName: Full=Diaminobutyrate-2-oxoglutarate transaminase"]. Its two GOA rows are broad
 family-derived annotations for transaminase activity and PLP binding.
 
 The pyoverdine-cluster enzyme PvdH is a distinct paralog at PP_4223. UniProt

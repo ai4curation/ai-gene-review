@@ -36,18 +36,18 @@ functional literature was found; every function below is inferred.
   - PTN008678717 (Tetrapoda, SLC27A2+SLC27A5): GO:0008206 bile acid metabolic process.
   - GO:0047747 cholate-CoA ligase and GO:0031957 VLCFA-CoA ligase are not placed at any node.
     Not placing cholate-CoA ligase at PTN008678717 is correct, since SLC27A2 does not activate cholate
-    [PMID:10749848 "Other long- and very long-chain acyl-CoA synthetases were incapable of activating cholate"].
+    [source: PMID:10749848 "Other long- and very long-chain acyl-CoA synthetases were incapable of activating cholate"].
     Horse inherits it via SF25 one-to-one orthology (Ensembl Compara projection), not via a PAINT node.
 - Horse has no IBA rows in GOA; the GOA set is Ensembl Compara (GO_REF:0000107), EC/SubCell
   mapping and inter-ontology inference.
 
 ### Biology (orthologs in SF25)
-- Cholate:CoA ligase, human [PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"];
-  wider bile acid substrates [PMID:11980911 "this enzyme also activates chenodeoxycholate, the secondary bile acids"].
-- In vivo, mouse: [PMID:16618417 "the majority of gallbladder bile acids was unconjugated"], with
+- Cholate:CoA ligase, human [source: PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"];
+  wider bile acid substrates [source: PMID:11980911 "this enzyme also activates chenodeoxycholate, the secondary bile acids"].
+- In vivo, mouse: [source: PMID:16618417 "the majority of gallbladder bile acids was unconjugated"], with
   total bile acids unchanged, i.e. recycling/re-conjugation, not de novo synthesis.
-- LC/VLC acyl-CoA synthetase, ER, human [PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"].
-- Basal plasma membrane and LCFA uptake, mouse [PMID:16618416 "localized to the basal plasma membrane of hepatocytes"].
+- LC/VLC acyl-CoA synthetase, ER, human [source: PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"].
+- Basal plasma membrane and LCFA uptake, mouse [source: PMID:16618416 "localized to the basal plasma membrane of hepatocytes"].
 - Body weight phenotype of the knockout (PMID:16618417) is downstream; not annotated.
 
 ### Decisions

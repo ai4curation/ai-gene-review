@@ -18,13 +18,9 @@ literature work below was done by hand:
 ## Ligand class
 
 - EPHA2 is an ephrin-A receptor. Ephrin-A1 activation of endogenous EPHA2 recruits SHP2 and
-  inactivates integrins [PMID:10655584 "Within one minute after stimulation of EphA2 with its
-  ligand, ephrin-A1, the protein tyrosine phosphatase SHP2 is recruited to EphA2"].
-- Structures with ephrin-A1 and ephrin-A5 [PMID:19525919 "we present the crystal structures of
-  an A-class complex between EphA2 and ephrin-A1 and of unbound EphA2"; PMID:20505120 "complexes
-  with ephrin-A1 and A5 as the base unit of an Eph cluster"].
-- Ephrin-B3 binds EPHA2 in lung cancer cells [PMID:27533087 "We demonstrate that Ephrin B3
-  directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"]; the abstract does not show
+  inactivates integrins [source: PMID:10655584 "Within one minute after stimulation of EphA2 with its ligand, ephrin-A1, the protein tyrosine phosphatase SHP2 is recruited to EphA2"].
+- Structures with ephrin-A1 and ephrin-A5 [source: PMID:19525919 "we present the crystal structures of an A-class complex between EphA2 and ephrin-A1 and of unbound EphA2"] [source: PMID:20505120 "complexes with ephrin-A1 and A5 as the base unit of an Eph cluster"].
+- Ephrin-B3 binds EPHA2 in lung cancer cells [source: PMID:27533087 "We demonstrate that Ephrin B3 directly binds the EphAs EphA2, EphA3, EphA4, and EphA5"]; the abstract does not show
   ephrin-B3-driven EPHA2 kinase activation, so no ephrin-B receptor term is proposed.
 - Under the GO decision that ligand-named receptor terms are kept as `is_a` GO:0004714 (noted in
   go-ontology 33056), GO:0005004 GPI-linked ephrin receptor activity is the accurate term for
@@ -35,19 +31,14 @@ literature work below was done by hand:
 ## Two signalling modes
 
 - Ligand-dependent forward signalling inhibits adhesion, migration and ERK
-  [PMID:20861311 "Although contact-dependent EphA2 activation was required for dampening
-  Erk1/2-MAPK signaling after a calcium switch in primary human epidermal keratinocytes"].
-- Ligand-independent, Ser897-phosphorylated EPHA2 promotes migration [PMID:19573808 "These data
-  suggest that EphA2 has both ligand-independent stimulatory effects and ligand-dependent
-  inhibitory effects on chemotactic cell migration"; PMID:26158630 RSK phosphorylates S897;
-  PMID:27385333 PKA phosphorylates S897].
+  [source: PMID:20861311 "Although contact-dependent EphA2 activation was required for dampening Erk1/2-MAPK signaling after a calcium switch in primary human epidermal keratinocytes"].
+- Ligand-independent, Ser897-phosphorylated EPHA2 promotes migration [source: PMID:19573808 "These data suggest that EphA2 has both ligand-independent stimulatory effects and ligand-dependent inhibitory effects on chemotactic cell migration"] (PMID:26158630 RSK phosphorylates S897; PMID:27385333 PKA phosphorylates S897).
 - Migration, chemotaxis and lamellipodium rows are kept as non-core cellular outcomes.
 
 ## Row-level decisions worth flagging
 
 - GO:0046058 cAMP metabolic process (IMP, UniProt, PMID:27385333): full text shows cAMP/PKA acting
-  on EPHA2, not EPHA2 acting on cAMP [PMID:27385333 "The β2-adrenoceptor/cAMP/PKA axis promotes
-  EphA2 phosphorylation on S897 and several nearby residues"]. REMOVE, with a PROBABLE WRONG_TERM
+  on EPHA2, not EPHA2 acting on cAMP [source: PMID:27385333 "The β2-adrenoceptor/cAMP/PKA axis promotes EphA2 phosphorylation on S897 and several nearby residues"]. REMOVE, with a PROBABLE WRONG_TERM
   source defect (CHECK) to UniProt.
 - GO:0019838 growth factor binding (IPI, ARUK-UCL, PMID:22568954): ephrin-Fc pull-down of Eph
   receptors; ephrins are not growth factors. MODIFY to GO:0005004.

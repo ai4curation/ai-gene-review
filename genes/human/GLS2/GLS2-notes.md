@@ -6,29 +6,29 @@ UniProt: Q9UI32 (GLSL_HUMAN). Gene: GLS2 (synonym GA). Human, NCBITaxon:9606.
 
 - GLS2 is the **liver-type / L-type phosphate-activated glutaminase** (glutaminase 2),
   distinct from the kidney-type GLS. RecName "Glutaminase liver isoform, mitochondrial";
-  EC 3.5.1.2 [file:human/GLS2/GLS2-uniprot.txt "RecName: Full=Glutaminase liver isoform, mitochondrial"].
+  EC 3.5.1.2 [source: file:human/GLS2/GLS2-uniprot.txt "RecName: Full=Glutaminase liver isoform, mitochondrial"].
 - Catalyzes the phosphate-activated hydrolysis of L-glutamine to L-glutamate + ammonium:
   `L-glutamine + H2O = L-glutamate + NH4(+)` (Rhea:15889, EC 3.5.1.2)
-  [file:human/GLS2/GLS2-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Reaction=L-glutamine + H2O = L-glutamate + NH4(+)"].
   GO:0004359 "glutaminase activity" is defined exactly as this reaction (OLS: "Catalysis of the reaction: L-glutamine + H2O = L-glutamate + NH4+.").
 - 602 aa precursor with an N-terminal mitochondrial transit peptide (residues 1–14)
-  [file:human/GLS2/GLS2-uniprot.txt "TRANSIT         1..14"], catalytic glutaminase domain,
+  [source: file:human/GLS2/GLS2-uniprot.txt "TRANSIT 1..14"], catalytic glutaminase domain,
   and a C-terminal pair of ankyrin repeats (ANK 1 518–547, ANK 2 552–581)
-  [file:human/GLS2/GLS2-uniprot.txt "REPEAT          518..547"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "REPEAT 518..547"].
 - Quaternary structure: homotetramer, dimer of dimers
-  [file:human/GLS2/GLS2-uniprot.txt "Homotetramer, dimer of dimers (Probable)"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Homotetramer, dimer of dimers (Probable)"].
 
 ## Subcellular location and tissue distribution
 
-- Mitochondrion [file:human/GLS2/GLS2-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"];
+- Mitochondrion [source: file:human/GLS2/GLS2-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion"];
   experimentally localized to mitochondria (IDA, MGI) and to mitochondrial matrix (Reactome, ARBA).
 - Liver-enriched; also brain and pancreas; not in heart, placenta, lung, skeletal muscle, kidney
-  [file:human/GLS2/GLS2-uniprot.txt "Highly expressed in liver. Expressed in brain and"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Highly expressed in liver. Expressed in brain and"].
   Originally cloned from ZR-75 breast-cancer cells and shown to be the liver-type isoenzyme,
   present in liver, brain and pancreas by Northern blot
-  [PMID:10620514 "the gene is present in human liver, brain and pancreas"].
+  [source: PMID:10620514 "the gene is present in human liver, brain and pancreas"].
 - Expression significantly reduced in hepatocellular carcinomas
-  [file:human/GLS2/GLS2-uniprot.txt "Expression is significantly reduced in hepatocellular"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Expression is significantly reduced in hepatocellular"].
 
 ## Function: p53 target, energy metabolism, antioxidant defense
 
@@ -52,9 +52,9 @@ UniProt: Q9UI32 (GLSL_HUMAN). Gene: GLS2 (synonym GA). Human, NCBITaxon:9606.
   Promotes mitochondrial respiration and increases ATP generation ... by catalyzing the
   synthesis of glutamate and alpha-ketoglutarate. Increases cellular anti-oxidant function via
   NADH and glutathione production. May play a role in preventing tumor proliferation."
-  [file:human/GLS2/GLS2-uniprot.txt "Plays an important role in the regulation of glutamine"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Plays an important role in the regulation of glutamine"].
 - Induced by p53 at protein and mRNA level under stressed and non-stressed conditions
-  [file:human/GLS2/GLS2-uniprot.txt "Up-regulated by P53 (at protein and mRNA level) under both"].
+  [source: file:human/GLS2/GLS2-uniprot.txt "Up-regulated by P53 (at protein and mRNA level) under both"].
 - Tumor-suppressive tendency (opposite of oncogenic GLS/kidney-type in some contexts): GLS2 lost
   in HCC and brain tumors; overexpression reduces colony formation (Hu 2010 discussion).
 
@@ -68,9 +68,8 @@ non-core.
 
 - The C-terminal `-ESXV` motif of human glutaminase L mediates PDZ-domain interactions with
   alpha1-syntrophin (SNTA1) and a glutaminase-interacting protein (GIP = TAX1BP3), shown by
-  yeast two-hybrid [PMID:11163757 "association with human"; "the sequence -ESXV as essential for
-  the interaction"]. UniProt records the SNTA1/TAX1BP3 interactions
-  [file:human/GLS2/GLS2-uniprot.txt "Interacts with the PDZ domain of TAX1BP3"].
+  yeast two-hybrid [source: PMID:11163757 "association with human"] [source: PMID:11163757 "the sequence -ESXV as essential for the interaction"]. UniProt records the SNTA1/TAX1BP3 interactions
+  [source: file:human/GLS2/GLS2-uniprot.txt "Interacts with the PDZ domain of TAX1BP3"].
   The GOA IPI for PMID:11163757 uses WITH=UniProtKB:O14907 (TAX1BP3).
 - High-throughput IntAct interactions: PMID:32296183 (HuRI binary interactome) with O00291 (HIP1)
   and Q6GPH4 (XAF1); PMID:33961781 (BioPlex) with O00291 (HIP1). These are "protein binding"

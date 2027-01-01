@@ -8,11 +8,7 @@ DKK4 is the least heavily annotated of the human conventional Dickkopf
 paralogs, but it fits the secreted LRP5/6-binding Wnt-antagonist profile. The
 original human Dickkopf-family study reported that DKK-family proteins are
 secreted from transfected 293T cells and that human DKK4, like DKK1, suppresses
-Wnt-induced secondary-axis induction in Xenopus embryos [PMID:10570958, "Members
-of the Dkk-related family display unique patterns of mRNA expression in human
-and mouse tissues, and are secreted when expressed in 293T cells"] [PMID:10570958,
-"hDkk-1 and hDkk-4, but not hDkk-2, hDkk-3 or Sgy, suppress Wnt-induced
-secondary axis induction in Xenopus embryos"].
+Wnt-induced secondary-axis induction in Xenopus embryos [source: PMID:10570958 "Members of the Dkk-related family display unique patterns of mRNA expression in human and mouse tissues, and are secreted when expressed in 293T cells"] [source: PMID:10570958 "hDkk-1 and hDkk-4, but not hDkk-2, hDkk-3 or Sgy, suppress Wnt-induced secondary axis induction in Xenopus embryos"].
 
 The PAINT extracellular-region placement applies to DKK4, though the
 PTHR12113-root location is broader than necessary because DKKL1 has lost the

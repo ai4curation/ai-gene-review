@@ -7,13 +7,7 @@ structures (PDB 9K6L, 9KPD, 9KPE, 9KPF; see genes/human/TAS2R16/TAS2R16-uniprot.
 
 ## Core function
 Bitter chemoreceptor for beta-D-glycopyranosides (salicin-type). Founding paper:
-[PMID:12379855 "Here we report that a human member of this family, TAS2R16, is
-present in taste receptor cells on the tongue and is activated by bitter
-beta-glucopyranosides."] and [PMID:12379855 "Bitter compounds consisting of a
-hydrophobic residue attached to glucose by a beta-glycosidic bond activate
-TAS2R16."]. Broader receptive-range profiling: [PMID:20022913 "we have
-challenged 25 human taste 2 receptors (hTAS2Rs) with 104 natural or synthetic
-bitter chemicals in a heterologous expression system."]
+[source: PMID:12379855 "Here we report that a human member of this family, TAS2R16, is present in taste receptor cells on the tongue and is activated by bitter beta-glucopyranosides."] and [source: PMID:12379855 "Bitter compounds consisting of a hydrophobic residue attached to glucose by a beta-glycosidic bond activate TAS2R16."]. Broader receptive-range profiling: [source: PMID:20022913 "we have challenged 25 human taste 2 receptors (hTAS2Rs) with 104 natural or synthetic bitter chemicals in a heterologous expression system."]
 
 Deep research (falcon/Edison, `TAS2R16-deep-research-falcon.md`) adds detail
 on the structure-function work (Thomas et al. 2017, Sci Rep, 573 receptor

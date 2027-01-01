@@ -8,11 +8,11 @@ so no further literature could be retrieved.
 ## Function
 
 - PA1014 is required for LPS outer-core biosynthesis and was renamed wapB
-  [PMID:21441506 "Here, we show that a previously uncharacterized gene, pa1014, is involved in outer core biosynthesis"].
+  [source: PMID:21441506 "Here, we show that a previously uncharacterized gene, pa1014, is involved in outer core biosynthesis"].
 - The mutant core lacks the terminal beta-1,2-linked glucose; complementation restores it
-  [PMID:21441506 "revealed that the core OS of the wapB mutant lacked the terminal β-1,2-linked-d-glucose residue"].
+  [source: PMID:21441506 "revealed that the core OS of the wapB mutant lacked the terminal β-1,2-linked-d-glucose residue"].
 - Gain of function in 11 IATS serotypes lacking Glc(IV); the authors conclude a 1,2-glucosyltransferase
-  [PMID:21441506 "Our results strongly suggested that wapB encodes a 1,2-glucosyltransferase."].
+  [source: PMID:21441506 "Our results strongly suggested that wapB encodes a 1,2-glucosyltransferase."].
 - Domain: GT2-like (InterPro IPR001173), nucleotide-diphospho-sugar transferase fold (IPR029044); PANTHER PTHR43685:SF2.
 
 ## PseudoCAP IBA-seed assessment

@@ -9,11 +9,7 @@ EI/HPr/EIIA partner.
 ## Literature (no deep-research provider; own reading, 2026-11-05)
 
 - Johnson et al. 2008 (full text, PMC2542419): Biolog screen of 78 transporter
-  mutants. [PMID:18833300 "Knockouts in either PA3760 or PA3761 were defective
-  in growth on N-acetylglucosamine as a sole carbon source, based on both Biolog
-  and growth data (Table 2)."] and [PMID:18833300 "As for the fructose PTS
-  genes, expression of the N-acetylglucosamine PTS genes was induced by their
-  apparent transported substrate (Table 3)."] The genes sit at the end of a
+  mutants. [source: PMID:18833300 "Knockouts in either PA3760 or PA3761 were defective in growth on N-acetylglucosamine as a sole carbon source, based on both Biolog and growth data (Table 2)."] and [source: PMID:18833300 "As for the fructose PTS genes, expression of the N-acetylglucosamine PTS genes was induced by their apparent transported substrate (Table 3)."] The genes sit at the end of a
   glucosamine utilisation operon. The mutant is listed under strain PAK.
 - E. coli NagE (P09323), the other node seed: GO:0015764 IDA PMID:4919472,
   GO:0090586 IDA/EXP PMID:3056518, GO:0009401 IDA (EcoCyc; QuickGO 2026-11-05).

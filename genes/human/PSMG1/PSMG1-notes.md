@@ -7,8 +7,8 @@ Hirano and colleagues identified PAC1 and PAC2 on precursors of the mammalian 20
 The Human Protein Atlas reports the following locations for PSMG1 (ENSG00000183527). The images locate the protein. They do not measure the compartment in which α-ring assembly occurs. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000183527-PSMG1/subcellular)
 
 Gene = "PSMG1"
-Subcellular main location = ["Golgi apparatus", "Cytosol"]
-Subcellular additional location = ["Nucleoplasm"]
+Subcellular main location = (Golgi apparatus, Cytosol)
+Subcellular additional location = (Nucleoplasm)
 
 The mouse Psmg1 entry Q9JK23 has an IDA proteasome-binding annotation from the conditional knockout study. The human precursor-binding experiment independently supports the recipient. [Mouse experiments](https://pubmed.ncbi.nlm.nih.gov/20498273/) · [Mouse annotation](https://www.ebi.ac.uk/QuickGO/annotations?geneProductId=Q9JK23&goId=GO:0070628)
 

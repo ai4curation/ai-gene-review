@@ -28,35 +28,20 @@ missing provider output.
 
 ### Biology
 
-- Reaction: [file:ECOLX/wbbD/wbbD-uniprot.txt "Reaction=N-acetyl-alpha-D-glucosaminyl-di-trans,octa-cis-undecaprenyl
-  diphosphate + UDP-alpha-D-galactose = beta-D-Gal-(1->3)-alpha-D-GlcNAc-di-trans,octa-cis-undecaprenyl
-  diphosphate + UDP + H(+);"] (RHEA:36747, EC 2.4.1.303).
-- Function: [file:ECOLX/wbbD/wbbD-uniprot.txt "Catalyzes the addition of Gal, the
-  second sugar moiety of the O7-antigen repeating unit, to
-  GlcNAc-pyrophosphate-undecaprenol."]
-- Direct assay and linkage: [PMID:15625181 "The galactosyltransferase catalyzed
-  the transfer of Gal from UDP-Gal to the GlcNAc residue of a
-  GlcNAc-pyrophosphate-lipid acceptor."] and [PMID:15625181 "followed by HPLC and
-  NMR analyses, revealed a disaccharide with the structure Gal beta1-3GlcNAc."]
-- Genetics: [PMID:15625181 "A mutant strain with a defective wbbD gene was unable
-  to form O7 LPS and lacked this specific galactosyltransferase activity."] The
+- Reaction: [source: file:ECOLX/wbbD/wbbD-uniprot.txt "Reaction=N-acetyl-alpha-D-glucosaminyl-di-trans,octa-cis-undecaprenyl diphosphate + UDP-alpha-D-galactose = beta-D-Gal-(1->3)-alpha-D-GlcNAc-di-trans,octa-cis-undecaprenyl diphosphate + UDP + H(+);"] (RHEA:36747, EC 2.4.1.303).
+- Function: [source: file:ECOLX/wbbD/wbbD-uniprot.txt "Catalyzes the addition of Gal, the second sugar moiety of the O7-antigen repeating unit, to GlcNAc-pyrophosphate-undecaprenol."]
+- Direct assay and linkage: [source: PMID:15625181 "The galactosyltransferase catalyzed the transfer of Gal from UDP-Gal to the GlcNAc residue of a GlcNAc-pyrophosphate-lipid acceptor."] and [source: PMID:15625181 "followed by HPLC and NMR analyses, revealed a disaccharide with the structure Gal beta1-3GlcNAc."]
+- Genetics: [source: PMID:15625181 "A mutant strain with a defective wbbD gene was unable to form O7 LPS and lacked this specific galactosyltransferase activity."] The
   normal phenotype was restored by the cloned gene.
-- Acceptor specificity: [PMID:18536883 "The enzyme utilizes
-  undecaprenol-pyrophosphate-GlcNAc as a natural acceptor substrate, but can also
-  transfer Gal to GlcNAcalpha-PO(3)-PO(3)-(CH(2))(11)-O-phenyl (GlcNAc-PP-PhU)."]
-  and [PMID:18536883 "The results indicate that the bacterial WbbD enzyme has a
-  distinct specificity for GlcNAc-PP-lipid, and that WbbD recognition of its
-  acceptor substrate is very different from that of the ubiquitous mammalian
-  beta4-galactosyltransferase I."] This is why the proposed term is
+- Acceptor specificity: [source: PMID:18536883 "The enzyme utilizes undecaprenol-pyrophosphate-GlcNAc as a natural acceptor substrate, but can also transfer Gal to GlcNAcalpha-PO(3)-PO(3)-(CH(2))(11)-O-phenyl (GlcNAc-PP-PhU)."]
+  and [source: PMID:18536883 "The results indicate that the bacterial WbbD enzyme has a distinct specificity for GlcNAc-PP-lipid, and that WbbD recognition of its acceptor substrate is very different from that of the ubiquitous mammalian beta4-galactosyltransferase I."] This is why the proposed term is
   acceptor-specific rather than a generic GlcNAc beta-1,3-galactosyltransferase
   term: analogues without the pyrophosphate or the lipid are not substrates and
   do not bind.
 - Metal and pH: Mn(2+) with ECO:0000269, "Can also use other divalent metal
   cations", optimum pH 7. No metal-binding site is annotated, so no manganese
   ion binding row is added; raised as a question instead.
-- Location: [file:ECOLX/wbbD/wbbD-uniprot.txt "SUBCELLULAR LOCATION: Cell inner
-  membrane"], Peripheral membrane protein, [file:ECOLX/wbbD/wbbD-uniprot.txt
-  "Cytoplasmic side"], all ECO:0000269 PubMed:15625181. There is no
+- Location: [source: file:ECOLX/wbbD/wbbD-uniprot.txt "SUBCELLULAR LOCATION: Cell inner membrane"], Peripheral membrane protein, [source: file:ECOLX/wbbD/wbbD-uniprot.txt "Cytoplasmic side"], all ECO:0000269 PubMed:15625181. There is no
   transmembrane segment in the record.
 - Family: glycosyltransferase family 2 (ECO:0000305), CAZy GT2, InterPro
   IPR001173. That signature has no InterPro2GO mapping (checked in

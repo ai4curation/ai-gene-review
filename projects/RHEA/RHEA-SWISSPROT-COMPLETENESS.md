@@ -177,21 +177,27 @@ reaction is a question for Rhea, not something we can settle here.
 
 **What this changes here.**
 
-- No term request is recorded for these three reactions. Each staged proposal ("ammonium
-  transmembrane transporter activity", "thiocyanate transmembrane transporter activity",
-  "cholesterol transmembrane transporter activity"), as an `exactMatch`, would project a substrate-
-  specific transport function onto channels whose NH4+ or SCN- permeation is incidental, and, for
-  cholesterol, onto transfer proteins and scramblases that do not move it across a membrane. The
-  staged broader rows (GO:0022857, GO:0022857, GO:0005215) remain the honest mapping until the
-  reactions are split or scoped.
-- RHEA:28747 does have function-bearing carriers. An Rh-protein review (RHCG or RHBG) is the right
-  place to decide whether the reaction is covered by GO:0008519 ammonium channel activity, or needs
-  a new term with a `narrowMatch` rather than an `exactMatch`. GO:0008519 was itself named "ammonium
-  transmembrane transporter activity" until GO renamed it and narrowed its definition to channels on
-  2024-05-01 (QuickGO term history); the old name survives as a BROAD synonym, so the generic
-  transporter term the staged proposal asks for is in effect what GO:0008519 meant before 2024.
+- Term requests are now recorded for all three, each mapped with `skos:narrowMatch` rather than
+  `exactMatch`. The reaction is then one case of the term, and the request does not claim that
+  every carrier has the function. The requests are "ammonium transmembrane transporter
+  activity" on human/CHRNA7, "thiocyanate transmembrane transporter activity" on human/SLC1A4, and
+  "cholesterol intramembrane carrier activity", under GO:0140303 rather than a transmembrane
+  transporter term, on human/PTCH1. Neither CHRNA7 nor SLC1A4 gains an annotation from its request
+  now. CHRNA7's NH4+ permeation stays a side permeability. SLC1A4 keeps chloride channel activity for
+  the conductance, and its review defers a thiocyanate row from the same IDA until GO creates the
+  term, since a NEW row cannot carry an NTR id. As an `exactMatch`, any of these would project a substrate-specific function onto
+  channels whose permeation is incidental, and, for cholesterol, onto transfer proteins and
+  scramblases that do not move it across a membrane. The staged broader rows (GO:0022857,
+  GO:0022857, GO:0005215) stay as they are until the reactions are split or scoped.
+- RHEA:28747 does have function-bearing carriers, and an Rh-protein review (RHCG or RHBG) would be
+  a better backer for the ammonium request than CHRNA7. Such a review is also the right place to
+  decide whether the reaction is covered by GO:0008519 ammonium channel activity. GO:0008519 was
+  itself named "ammonium transmembrane transporter activity" until GO renamed it and narrowed its
+  definition to channels on 2024-05-01 (QuickGO term history). The old name survives as a BROAD
+  synonym, so the generic transporter term being requested is in effect what GO:0008519 meant
+  before 2024.
 - The fourth reaction held back for a decision, RHEA:77711 (heme-protein nitrite reductase), has no
-  such problem: its carriers are globins that perform the reaction. It is backed by a new MB
+  such problem: its carriers are globins that perform the reaction. It is backed by the human/MB
   (myoglobin) review.
 
 **Feedback worth sending upstream** (not sent; recorded for the project lead):

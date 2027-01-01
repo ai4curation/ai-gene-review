@@ -2,8 +2,8 @@
 
 ## Literature
 
-- RocA1 was found in a transposon screen for loci controlling cupB/cupC fimbrial gene expression; it is the response regulator of the RocS1-RocR-RocA1 system [PMID:15659157 "RocS1 is a sensor kinase, RocA1 is a DNA binding response regulator that activates cup genes, and RocR is an antagonist of RocA1 activity"].
-- RocS1 interacts with the receiver domain of RocA1 and activates it through a phosphorelay [PMID:15659157 "the sensor kinase activates its cognate response regulator through a phosphorelay pathway"].
+- RocA1 was found in a transposon screen for loci controlling cupB/cupC fimbrial gene expression; it is the response regulator of the RocS1-RocR-RocA1 system [source: PMID:15659157 "RocS1 is a sensor kinase, RocA1 is a DNA binding response regulator that activates cup genes, and RocR is an antagonist of RocA1 activity"].
+- RocS1 interacts with the receiver domain of RocA1 and activates it through a phosphorelay [source: PMID:15659157 "the sensor kinase activates its cognate response regulator through a phosphorelay pathway"].
 - Domain architecture (UniProt Q9HX68): N-terminal receiver (PF00072), C-terminal LuxR-type HTH (GerE, PF00196); PANTHER PTHR43214 (NarL/FixJ family response regulators).
 - RocR, the EAL-domain antagonist, is reviewed in `genes/PSEAE/rocR/`.
 

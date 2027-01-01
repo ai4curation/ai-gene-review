@@ -25,9 +25,9 @@ cached GOA publications plus four key papers fetched with `just fetch-pmid`
 
 ### What is experimentally established in mouse (for transfer)
 - Sequence-specific binding of Pol II cis-regulatory DNA:
-  - the Six2 promoter [PMID:15634706 "Hoxa2 binds to this promoter region"];
-  - the Robo2 Hox-Pbx site by ChIP [PMID:18547144 "Robo2 is a direct target of Hoxa2 in vivo"];
-  - genome-wide ChIP-seq [PMID:22223247 "Hox and Pbx-Hox recognition sequences"].
+  - the Six2 promoter [source: PMID:15634706 "Hoxa2 binds to this promoter region"];
+  - the Robo2 Hox-Pbx site by ChIP [source: PMID:18547144 "Robo2 is a direct target of Hoxa2 in vivo"];
+  - genome-wide ChIP-seq [source: PMID:22223247 "Hox and Pbx-Hox recognition sequences"].
 - Co-occupancy with Meis/Pbx and enhancement of Meis binding [PMID:25640223].
 - Repression (Six2) and activation (Krox20 element C, Robo2).
 - Nuclear localization by IHC [PMID:10536059].

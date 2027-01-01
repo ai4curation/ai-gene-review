@@ -18,21 +18,15 @@ and three NirJ biochemistry papers found by PubMed search and cached with `just 
 
 ## Literature
 
-- Genetics in *P. aeruginosa*: [PMID:8982003 "Insertional mutation and complementation analyses showed that
-  all of the nirFDLGHJE genes were necessary for the biosynthesis of heme d1."]. Polarity on the downstream
+- Genetics in *P. aeruginosa*: [source: PMID:8982003 "Insertional mutation and complementation analyses showed that all of the nirFDLGHJE genes were necessary for the biosynthesis of heme d1."]. Polarity on the downstream
   *nirE* is a concern for an insertion in an operon, but complementation was performed (details not visible
   in the abstract).
-- Radical SAM nature: [PMID:20420837 "The purified protein was found to contain a 4Fe-4S centre, in line
-  with the prediction that it belongs to the radical SAM class of enzymes."]
-- Activity (ortholog, abstract does not name the organism): [PMID:29076625 "we show that NirJ indeed
-  catalyzes the removal of the two propionate side chains under simultaneous SAM cleavage."]; substrate
-  [PMID:29076625 "NirJ tightly binds its substrate 12,18-didecarboxysiroheme"].
+- Radical SAM nature: [source: PMID:20420837 "The purified protein was found to contain a 4Fe-4S centre, in line with the prediction that it belongs to the radical SAM class of enzymes."]
+- Activity (ortholog, abstract does not name the organism): [source: PMID:29076625 "we show that NirJ indeed catalyzes the removal of the two propionate side chains under simultaneous SAM cleavage."]; substrate
+  [source: PMID:29076625 "NirJ tightly binds its substrate 12,18-didecarboxysiroheme"].
 - Mechanism (*Dinoroseobacter shibae* NirJ): auxiliary [4Fe-4S] cluster and acrylate byproduct
-  [PMID:40318205 "Here, we demonstrate by Mössbauer spectroscopy that NirJ contains a [4Fe-4S] cluster
-  ligated by cysteine residues as its auxiliary cluster."]; [PMID:40318205 "We show that acrylate is
-  released during the NirJ reaction as the cleavage byproduct"]. NirJ is related to AhbC of the
-  siroheme-dependent (alternative) heme b pathway, which acts on the same substrate [PMID:40318205 "Thus,
-  NirJ and AhbC use the same substrate."].
+  [source: PMID:40318205 "Here, we demonstrate by Mössbauer spectroscopy that NirJ contains a [4Fe-4S] cluster ligated by cysteine residues as its auxiliary cluster."]; [source: PMID:40318205 "We show that acrylate is released during the NirJ reaction as the cleavage byproduct"]. NirJ is related to AhbC of the
+  siroheme-dependent (alternative) heme b pathway, which acts on the same substrate [source: PMID:40318205 "Thus, NirJ and AhbC use the same substrate."].
 
 ## Is heme d1 'heme' in GO?
 

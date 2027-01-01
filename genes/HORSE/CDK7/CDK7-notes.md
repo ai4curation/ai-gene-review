@@ -20,8 +20,8 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research HORSE
 ### Identity of the benchmark accession (alternative gene model)
 
 - A0A9L0R074 (415 aa, TrEMBL, no gene name) is one of eight UniProt models of the horse CDK7 gene (Ensembl ENSECAG00000014570). None is Swiss-Prot reviewed. K9K3U4 (346 aa, PE=2, from mRNA JL616500) is the transcript-supported product and has the same length and C-terminus as human CDK7 P50613 (346 aa).
-- A0A9L0R074 and K9K3U4 are identical for residues 1-338; K9K3U4 then ends GLPKKLIF (as human), whereas A0A9L0R074 continues with a 77-residue segment (VAVKIQLSHHRHW...LLPKNWP) that has no counterpart in human CDK7 [file:HORSE/CDK7/CDK7-bioinformatics/RESULTS-rereview.md "A0A9L0R074 and K9K3U4 are identical for residues 1-338."]. It is therefore an alternative 3'-end gene model (alternative or read-through terminal exon), not a fragment.
-- The kinase domain (human 12-295) is complete; K41, D137 (catalytic), D155 (DFG), S164 and the T-loop T170 are conserved [file:HORSE/CDK7/CDK7-bioinformatics/RESULTS-rereview.md "| A0A9L0R074 | 415 | 95.38 | 1-346 | 0 | 69 | K41 | D137 | D155 | S164 | T170 |"]. Only the last 8 human residues are replaced; nothing known to be required for cyclin H/MAT1 binding or catalysis is lost, but the extra segment is uncharacterised.
+- A0A9L0R074 and K9K3U4 are identical for residues 1-338; K9K3U4 then ends GLPKKLIF (as human), whereas A0A9L0R074 continues with a 77-residue segment (VAVKIQLSHHRHW...LLPKNWP) that has no counterpart in human CDK7 [source: file:HORSE/CDK7/CDK7-bioinformatics/RESULTS-rereview.md "A0A9L0R074 and K9K3U4 are identical for residues 1-338."]. It is therefore an alternative 3'-end gene model (alternative or read-through terminal exon), not a fragment.
+- The kinase domain (human 12-295) is complete; K41, D137 (catalytic), D155 (DFG), S164 and the T-loop T170 are conserved [source: file:HORSE/CDK7/CDK7-bioinformatics/RESULTS-rereview.md "| A0A9L0R074 | 415 | 95.38 | 1-346 | 0 | 69 | K41 | D137 | D155 | S164 | T170 |"]. Only the last 8 human residues are replaced; nothing known to be required for cyclin H/MAT1 binding or catalysis is lost, but the extra segment is uncharacterised.
 - New analysis: `CDK7-bioinformatics/compare_models_rereview.py` (inputs `horse_CDK7_models-rereview.fasta`; outputs `RESULTS-rereview.md`, `results-rereview.json`). Existing RESULTS.md left unchanged.
 
 ### Evolutionary grounding
@@ -32,10 +32,10 @@ ProtNLM2 output was not opened or used. Deep research: `just deep-research HORSE
 
 ### Key literature (human ortholog)
 
-- CDK7-cyclin H is a TFIIH component [PMID:7533895 "complex (Cdk7 and cyclin H) as a component of TFIIH after extensive purification"].
-- Core-like TFIIH* lacks CAK; CAK sits in ERCC2/CAK [PMID:8692841 "TFIIH* consists of a subset of the TFIIH complex proteins including ERCC3 (XPB), p62, p44, p41, and p34 but is devoid of detectable levels of ERCC2 (XPD) and CAK."]. Basis for MODIFY of the TFIIH core complex projection to TFIIH holo complex.
-- Ser5/Ser7 CTD kinase [PMID:26257281 "Cdk7 phosphorylates Ser5 and Ser7 residues"].
-- CDK4/6-activating kinase, G1 progression [PMID:23622515 "Here we show that Cdk7 is a Cdk4- and Cdk6-activating kinase in"].
+- CDK7-cyclin H is a TFIIH component [source: PMID:7533895 "complex (Cdk7 and cyclin H) as a component of TFIIH after extensive purification"].
+- Core-like TFIIH* lacks CAK; CAK sits in ERCC2/CAK [source: PMID:8692841 "TFIIH* consists of a subset of the TFIIH complex proteins including ERCC3 (XPB), p62, p44, p41, and p34 but is devoid of detectable levels of ERCC2 (XPD) and CAK."]. Basis for MODIFY of the TFIIH core complex projection to TFIIH holo complex.
+- Ser5/Ser7 CTD kinase [source: PMID:26257281 "Cdk7 phosphorylates Ser5 and Ser7 residues"].
+- CDK4/6-activating kinase, G1 progression [source: PMID:23622515 "Here we show that Cdk7 is a Cdk4- and Cdk6-activating kinase in"].
 
 ### Decisions changed vs the previous pass
 

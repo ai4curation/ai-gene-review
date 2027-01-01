@@ -50,9 +50,9 @@ One-to-one mouse orthology, the three location mappings and the human CC FUNCTIO
 
 ## Scaffolds for cholinesterase tetramers
 
-The ColQ WAT/PRAD structure places four catalytic tails around the scaffold. [PMID:15526038, “The WAT chains are related by an approximately 4-fold screw axis around the PRAD.”] The corresponding PRiMA assembly was tested separately. [PMID:22750213, “The assembly of AChE tetramers with PRiMA requires the presence of a C-terminal "t-peptide" in the AChE catalytic subunit (AChE(T)).”]
+The ColQ WAT/PRAD structure places four catalytic tails around the scaffold. [source: PMID:15526038 "The WAT chains are related by an approximately 4-fold screw axis around the PRAD."] The corresponding PRiMA assembly was tested separately. [source: PMID:22750213 "The assembly of AChE tetramers with PRiMA requires the presence of a C-terminal ... t-peptide ... in the AChE catalytic subunit (AChE(T))."]
 
-A RAPH1-derived peptide provides the organizing structure in a soluble BChE system. [PMID:18076380, “A proline-rich peptide of 17 amino acids derived from lamellipodin drove the assembly of human BChE secreted from CHO (Chinese-hamster ovary) cells into tetramers.”]
+A RAPH1-derived peptide provides the organizing structure in a soluble BChE system. [source: PMID:18076380 "A proline-rich peptide of 17 amino acids derived from lamellipodin drove the assembly of human BChE secreted from CHO (Chinese-hamster ovary) cells into tetramers."]
 
 On 2026-12-27, QuickGO annotation/search with goId=GO:0051262 and goUsage=exact returned 109 human, 100 mouse and 77 rat annotations. TP53 was positive in each species. Searches by UniProt gene product accession found zero exact-term rows for each of COLQ, RAPH1, PRIMA1, ACHE and BCHE across the three species. Removing the term filter returned annotations for every gene, including the following from the model organism databases.
 

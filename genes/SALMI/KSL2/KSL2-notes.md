@@ -27,28 +27,19 @@ is cached with full text.
 
 ### Biology
 
-- Reaction: [file:SALMI/KSL2/KSL2-uniprot.txt "Reaction=ent-8alpha-hydroxylabd-13-en-15-yl
-  diphosphate = ent-13-epi-manoyl oxide + diphosphate;"] (RHEA:18721,
+- Reaction: [source: file:SALMI/KSL2/KSL2-uniprot.txt "Reaction=ent-8alpha-hydroxylabd-13-en-15-yl diphosphate = ent-13-epi-manoyl oxide + diphosphate;"] (RHEA:18721,
   EC 4.2.3.186, ECO:0000269 PubMed:26077765).
-- Function: [file:SALMI/KSL2/KSL2-uniprot.txt "Catalyzes the conversion of
-  ent-8alpha-hydroxylabd-13-en-15-yl diphosphate to ent-13-epi-manoyl oxide"]
-  and [file:SALMI/KSL2/KSL2-uniprot.txt "Involved in diterpenoid biosynthesis"].
-- Pathway assignment in the species: [PMID:26077765 "the unique production of
-  ent-13-epi-manoyl oxide by SmCPS4 and S. miltiorrhiza kaurene synthase-like2
-  in floral sepals"]. The same abstract assigns the hormone branch elsewhere:
-  [PMID:26077765 "The conserved SmCPS5 is involved in gibberellin plant hormone
-  biosynthesis."] That pair of statements is what makes the TreeGrafter
+- Function: [source: file:SALMI/KSL2/KSL2-uniprot.txt "Catalyzes the conversion of ent-8alpha-hydroxylabd-13-en-15-yl diphosphate to ent-13-epi-manoyl oxide"]
+  and [source: file:SALMI/KSL2/KSL2-uniprot.txt "Involved in diterpenoid biosynthesis"].
+- Pathway assignment in the species: [source: PMID:26077765 "the unique production of ent-13-epi-manoyl oxide by SmCPS4 and S. miltiorrhiza kaurene synthase-like2 in floral sepals"]. The same abstract assigns the hormone branch elsewhere:
+  [source: PMID:26077765 "The conserved SmCPS5 is involved in gibberellin plant hormone biosynthesis."] That pair of statements is what makes the TreeGrafter
   gibberellin row an over-annotation for this gene.
-- Metal dependence: [file:SALMI/KSL2/KSL2-uniprot.txt "The Asp-Asp-Xaa-Xaa-Asp/Glu
-  (DDXXD/E) motif is important for the catalytic activity, presumably through
-  binding to Mg(2+)."] UniProt records the DDXXD motif at 550-554 and three
+- Metal dependence: [source: file:SALMI/KSL2/KSL2-uniprot.txt "The Asp-Asp-Xaa-Xaa-Asp/Glu (DDXXD/E) motif is important for the catalytic activity, presumably through binding to Mg(2+)."] UniProt records the DDXXD motif at 550-554 and three
   Mg(2+) sites per subunit, by similarity to UniProtKB:Q40577 (ECO:0000250).
-- Location: [file:SALMI/KSL2/KSL2-uniprot.txt "SUBCELLULAR LOCATION: Plastid,
-  chloroplast"], with TRANSIT 1..49 "Chloroplast" (ECO:0000255). No imaging
+- Location: [source: file:SALMI/KSL2/KSL2-uniprot.txt "SUBCELLULAR LOCATION: Plastid, chloroplast"], with TRANSIT 1..49 "Chloroplast" (ECO:0000255). No imaging
   experiment exists for this protein; the location is prediction-level but
   agrees with the plastidial upstream pathway.
-- Gene identification and expression: [PMID:22291132 "while the levels of SmKSL2
-  are similar in all of the tissues analysed"]. That paper reports no assay and
+- Gene identification and expression: [source: PMID:22291132 "while the levels of SmKSL2 are similar in all of the tissues analysed"]. That paper reports no assay and
   the gene model it describes is partial; the entry's SEQUENCE CAUTION flags
   AEZ55689.1 as an erroneous gene model prediction. No `gene_model_issues` entry
   is added, because the caution concerns a superseded submission rather than the

@@ -35,9 +35,7 @@ This is the catalytic chain. The bimetallic Ni–Fe centre at which H2 is hetero
 cleaved is built entirely from large-subunit residues. The entry's `FT BINDING` features
 annotate, exactly, **Ni(2+) at 72, 75 and 537**, **Fe cation at 75 and 540**, and
 structural **Mg(2+) at 53, 489 and 543**
-[UniProtKB:Q9L868 `FT BINDING 72 /ligand="Ni(2+)"`; `FT BINDING 75 /ligand="Fe cation"`;
-`FT BINDING 75 /ligand="Ni(2+)"`; `FT BINDING 537 /ligand="Ni(2+)"`;
-`FT BINDING 540 /ligand="Fe cation"`]. Position 75 carries both features, which is
+[source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Ni(2+)"] (`FT BINDING 72 /ligand=) [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Fe cation"] (`; `FT BINDING 75 /ligand=) [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Ni(2+)"] (`; `FT BINDING 75 /ligand=) [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Ni(2+)"] (`; `FT BINDING 537 /ligand=) [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Fe cation"] (`; `FT BINDING 540 /ligand=). Position 75 carries both features, which is
 why it appears in each list.
 The four cysteines are 72 and 75 (the N-terminal CxxC) and 537 and 540 (the C-terminal
 DPCxxC). That all four coordinate the nickel, and that 75 and 540 are the **bridging**
@@ -79,10 +77,10 @@ further defects, one per contradicted `DISULFID` feature, are filed on the same 
 
 The structural work on this enzyme resolves the nickel ligand Cys536 in three rotamers
 and reports a partially occupied bridging sulfur, i.e. a partly activated active site
-[PMID:11191224 "a three-fold disorder was observed for Cys536 which binds to the nickel atom"].
+[source: PMID:11191224 "a three-fold disorder was observed for Cys536 which binds to the nickel atom"].
 The electrons released are passed through the iron–sulfur relay of the small subunit to
 the tetrahaem cytochrome c3
-[PMID:11191224 "its physiological partner, the tetrahaem cytochrome c3 from the same organism"],
+[source: PMID:11191224 "its physiological partner, the tetrahaem cytochrome c3 from the same organism"],
 which is the reaction GO:0047806 / EC 1.12.2.1 describes.
 
 Localisation: the entry's `SUBCELLULAR LOCATION: Periplasm` is ARBA-derived (an
@@ -141,7 +139,7 @@ this review supports. Two notes (CMMMech is not edited here):
      Ni/Fe-ligating Cys537 and Cys540 inside the motif
      [UniProtKB:Q9L868 `SQ SEQUENCE   543 AA`].
    - **His543, the final residue, is an annotated `Mg(2+)` ligand with structure-derived
-     evidence** [UniProtKB:Q9L868 `FT BINDING 543 /ligand="Mg(2+)" /evidence="ECO:0000256|PIRSR:PIRSR601501-1, ECO:0007829|PDB:1E3D"`].
+     evidence** [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "Mg(2+)"] (`FT BINDING 543 /ligand=) [source: file:DESDE/Q9L868/Q9L868-uniprot.txt "ECO:0000256|PIRSR:PIRSR601501-1, ECO:0007829|PDB:1E3D"] (/evidence=).
      The structural Mg site of these subunits is ligated by the C-terminal His of the
      *mature* chain: `UniProtKB:P21852` annotates `CHAIN 1..552` with `FT BINDING 552
      /ligand="Mg(2+)"`, its last mature residue. A sequencing truncation would not stop at
@@ -246,9 +244,9 @@ reinterpretation: the features assert bonds the cited structure does not contain
 
 The Pd(II)-reduction evidence remains indirect for this subunit: Lloyd et al. used strain
 ATCC 29577 and inferred hydrogenase involvement from H2 dependence and Cu2+ pretreatment
-[PMID:9797331 "the lack of molecular genetic studies on D. desulfuricans makes confirmation with specific deletion mutants difficult, but the involvement of hydrogenase activity is strongly implicated"],
+[source: PMID:9797331 "the lack of molecular genetic studies on D. desulfuricans makes confirmation with specific deletion mutants difficult, but the involvement of hydrogenase activity is strongly implicated"],
 and the mutant work is in a different species
-[PMID:18689514 "Wild-type Desulfovibrio fructosivorans and three hydrogenase-negative mutants reduced Pd(II) to Pd(0)."].
+[source: PMID:18689514 "Wild-type Desulfovibrio fructosivorans and three hydrogenase-negative mutants reduced Pd(II) to Pd(0)."].
 No metal-reduction GO annotation is proposed on that basis.
 
 ## Tooling note

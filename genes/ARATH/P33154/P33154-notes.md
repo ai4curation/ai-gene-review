@@ -9,11 +9,9 @@
 - Key paper PMID:37542077 (full text): PR1 is the pro-protein of the phytocytokine CAPE9,
   released by XCP1 cleavage after the CNYD motif; pr1 CRISPR mutant lacks systemic
   immunity; complementation needs the cleavage site and the CAPE9 sequence
-  [PMID:37542077 "both CNYD and CAPE domains for proteolytic production of AtCAPE9 from PR1
-  are crucial for eliciting Arabidopsis systemic immunity"].
+  [source: PMID:37542077 "both CNYD and CAPE domains for proteolytic production of AtCAPE9 from PR1 are crucial for eliciting Arabidopsis systemic immunity"].
 - PMID:23144921 (full text) read: PR1 only used as SA marker; transcript down under drought
-  [PMID:23144921 "only the expression level of PR1, which is associated with the salicylic
-  acid pathway, decreased under drought stress"].
+  [source: PMID:23144921 "only the expression level of PR1, which is associated with the salicylic acid pathway, decreased under drought stress"].
 - IPI protein binding row (PMID:37542077) has With/From = AGI_LocusCode:AT2G14610 (PR1
   itself). The paper does not test PR1 self-association; the interaction assayed is with
   XCP1 (At4g35350) (Fig. 5 "interaction with PR1-eYFP"). Recorded as WRONG_WITH_FROM.

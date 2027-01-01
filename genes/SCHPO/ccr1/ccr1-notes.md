@@ -3,16 +3,16 @@
 Fetched accession verified: `AC   P36587` (NCPR_SCHPO, 678 aa) [UniProt:P36587].
 
 ## Identity and domain architecture
-- NADPH--cytochrome P450 reductase, EC 1.6.2.4; HAMAP MF_03212 family rule [UniProt:P36587 "This enzyme is required for electron transfer from NADP to cytochrome P450 in microsomes"].
+- NADPH--cytochrome P450 reductase, EC 1.6.2.4; HAMAP MF_03212 family rule [source: file:SCHPO/ccr1/ccr1-uniprot.txt "This enzyme is required for electron transfer from NADP to cytochrome P450 in microsomes"].
 - Flavodoxin (FMN) N-terminal module + FNR-like FAD/NADPH C-terminal module; PANTHER PTHR19384:SF17 (NADPH--CYTOCHROME P450 REDUCTASE) [UniProt:P36587].
 - Location by rule: ER membrane, single-pass, cytoplasmic side; HAMAP also lists mitochondrial outer membrane and cell membrane (these derive from the S. cerevisiae Ncp1 template, not from S. pombe data) [UniProt:P36587].
 - Genome-wide YFP localisation (Matsuyama 2006, HDA) places Ccr1 at the ER (PomBase GOA row GO:0005783 HDA PMID:16823372). Abstract-only in cache.
 
 ## S. pombe experimental evidence
-- Liu et al. 2020 (PMID:32571823, full text): ccr1/cls1 isolated in a clotrimazole-hypersensitivity screen; deletion hypersensitive to azoles, terbinafine and fenpropimorph [PMID:32571823 "the Δ ccr1 cells exhibited hypersensitivity to all these drugs"]. Clotrimazole acts on erg11 (CYP51) [PMID:32571823 "which functions by disrupting ergosterol biosynthesis through inhibition of the cytochrome P450-dependent enzyme lanosterol 14-α-demethylase"].
-- Same paper measures microsomal NADPH-cytochrome c reductase activity attributed to Ccr1 and its inhibition by tamoxifen [PMID:32571823 "the results showed that TAM inhibited NADPH-cytochrome P450 reductase activities in a dose-dependent manner"].
-- Pleiotropic phenotypes (cell wall integrity, vacuole fusion, Ca2+/calcineurin) are downstream consequences, not separate activities [PMID:32571823 "Ccr1 and calcineurin are required in parallel for the regulation of cell wall integrity"].
-- Neunzig et al. 2013 (PMID:23737303, abstract only): coexpressed ccr1 supports human microsomal CYPs in S. pombe [PMID:23737303 "CYP2D6 displayed its highest activity when coexpressed with ccr1"]. Basis of PomBase IMP for GO:0003958 and of the GO-CAM edge ccr1 -> erg11.
+- Liu et al. 2020 (PMID:32571823, full text): ccr1/cls1 isolated in a clotrimazole-hypersensitivity screen; deletion hypersensitive to azoles, terbinafine and fenpropimorph [source: PMID:32571823 "the Δ ccr1 cells exhibited hypersensitivity to all these drugs"]. Clotrimazole acts on erg11 (CYP51) [source: PMID:32571823 "which functions by disrupting ergosterol biosynthesis through inhibition of the cytochrome P450-dependent enzyme lanosterol 14-α-demethylase"].
+- Same paper measures microsomal NADPH-cytochrome c reductase activity attributed to Ccr1 and its inhibition by tamoxifen [source: PMID:32571823 "the results showed that TAM inhibited NADPH-cytochrome P450 reductase activities in a dose-dependent manner"].
+- Pleiotropic phenotypes (cell wall integrity, vacuole fusion, Ca2+/calcineurin) are downstream consequences, not separate activities [source: PMID:32571823 "Ccr1 and calcineurin are required in parallel for the regulation of cell wall integrity"].
+- Neunzig et al. 2013 (PMID:23737303, abstract only): coexpressed ccr1 supports human microsomal CYPs in S. pombe [source: PMID:23737303 "CYP2D6 displayed its highest activity when coexpressed with ccr1"]. Basis of PomBase IMP for GO:0003958 and of the GO-CAM edge ccr1 -> erg11.
 - PomBase: deletion viable; phenotypes include sensitivity to clotrimazole, fluconazole, terbinafine (PomBase gene page API, accessed 2026-10-06).
 
 ## Ortholog consistency

@@ -1,12 +1,12 @@
 # MAM1 (At5g23010, Q9FG67) review notes
 
 ## Activity
-- Condensing enzyme of the first two Met chain-elongation cycles: [PMID:14740211 "MAM1, one of two similar genes in the A. thaliana ecotype Columbia, encodes a MAMS catalyzing the condensing reactions of the first two elongation cycles but not those of further cycles."]
-- Neofunctionalized from MAMa/MAM2: [PMID:16754868 "Thus, Col-0 MAM1 controls the committed step in both the first and second round of methionine carbon chain elongation"].
-- NO IPMS activity: [PMID:14740211 "However, the MAM1 protein does not show activity with the substrates of any of these other enzymes, and was chromatographically separable from isopropylmalate synthase in extracts of A. thaliana."] and no E. coli IPMS complementation [PMID:15155874 "Only the expression of MAML-3 restored the ability of the mutant to grow in the absence of Leu."]. True IPMSs are IPMS1/IPMS2 [PMID:17189332].
+- Condensing enzyme of the first two Met chain-elongation cycles: [source: PMID:14740211 "MAM1, one of two similar genes in the A. thaliana ecotype Columbia, encodes a MAMS catalyzing the condensing reactions of the first two elongation cycles but not those of further cycles."]
+- Neofunctionalized from MAMa/MAM2: [source: PMID:16754868 "Thus, Col-0 MAM1 controls the committed step in both the first and second round of methionine carbon chain elongation"].
+- NO IPMS activity: [source: PMID:14740211 "However, the MAM1 protein does not show activity with the substrates of any of these other enzymes, and was chromatographically separable from isopropylmalate synthase in extracts of A. thaliana."] and no E. coli IPMS complementation [source: PMID:15155874 "Only the expression of MAML-3 restored the ability of the mutant to grow in the absence of Leu."]. True IPMSs are IPMS1/IPMS2 [PMID:17189332].
 
 ## Genetics
-- GSL-ELONG / GSM1 locus; missense mutants lack C4 glucosinolates [PMID:11706188 "Two allelic mutants deficient in four-carbon side-chain glucosinolates were shown to contain independent missense mutations within this gene."]; gsm1-1 = TU1 [PMID:17369439 "gsm 1 - 1 = TU1 ) lacking a functional MAM1 allele"].
+- GSL-ELONG / GSM1 locus; missense mutants lack C4 glucosinolates [source: PMID:11706188 "Two allelic mutants deficient in four-carbon side-chain glucosinolates were shown to contain independent missense mutations within this gene."]; gsm1-1 = TU1 [source: PMID:17369439 "gsm 1 - 1 = TU1 ) lacking a functional MAM1 allele"].
 
 ## Curation decisions
 - REMOVE: IBA GO:0003852 2-isopropylmalate synthase activity and IBA GO:0009098 L-leucine biosynthetic process (paralog over-propagation from PTN000031336; target-specific evidence of loss). propagation_review added.

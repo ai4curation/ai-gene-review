@@ -11,8 +11,7 @@ plus the GOA-cited papers). Provenance is given inline.
   [file:worm/gsto-1/gsto-1-uniprot.txt]. InterPro IPR005442 (GST_omega), PANTHER
   PTHR43968:SF6.
 - Omega GSTs were defined as a class in mammals and C. elegans by Board et al.
-  [PMID:10783391 "Glutathione S-transferases (GSTs) of the new class, named Omega, exist
-  in several mammalian species and Caenorhabditis elegans"]. Human GSTO1-1 "exhibits
+  [source: PMID:10783391 "Glutathione S-transferases (GSTs) of the new class, named Omega, exist in several mammalian species and Caenorhabditis elegans"]. Human GSTO1-1 "exhibits
   glutathione-dependent thiol transferase and dehydroascorbate reductase activities
   characteristic of the glutaredoxins" and has an active-site cysteine that can form a
   disulfide with glutathione [PMID:10783391].
@@ -42,9 +41,7 @@ plus the GOA-cited papers). Provenance is given inline.
 - Intestine-specific: "localized the protein exclusively in the intestine of all
   postembryonic stages of C. elegans" [PMID:17901115]. Expression depends on a GATA
   site and ELT-2 [PMID:17901115], and is stress-inducible.
-- Hypoxia induces gsto-1 via TORC1/ELT-2 in the intestine [PMID:25284791 "Of particular
-  interest was the identification of GSTO-1, an intestinal omega-class glutathione
-  S-transferase (GST), whose induction under hypoxia was abrogated by ELT-2 RNAi"].
+- Hypoxia induces gsto-1 via TORC1/ELT-2 in the intestine [source: PMID:25284791 "Of particular interest was the identification of GSTO-1, an intestinal omega-class glutathione S-transferase (GST), whose induction under hypoxia was abrogated by ELT-2 RNAi"].
 - Transcriptional induction is also reported by drug/probiotic studies (PMID:41414713,
   PMID:39825644); these are expression-only and not used for annotation.
 
@@ -60,8 +57,7 @@ plus the GOA-cited papers). Provenance is given inline.
   control vector, i.e. no arsenite effect under those conditions, in contrast with
   PMID:17901115. Juglone "generate[s] superoxide anion from molecular oxygen during
   metabolism" [PMID:23593298].
-- GSTO-1 is required for lifespan extension after transient hypoxia [PMID:25284791
-  "uncover that GSTO-1 is required for lifespan under hypoxia"] and "loss of GSTO-1
+- GSTO-1 is required for lifespan extension after transient hypoxia [source: PMID:25284791 "uncover that GSTO-1 is required for lifespan under hypoxia"] and "loss of GSTO-1
   increases the sensitivity of C. elegans to mitochondrial ROS generating agents, such
   as paraquat (PQ)" [PMID:25284791].
 

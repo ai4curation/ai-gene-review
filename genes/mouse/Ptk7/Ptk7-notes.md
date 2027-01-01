@@ -31,20 +31,13 @@ directly (full text where `full_text_available: true`, otherwise abstract only).
   Mouse Ptk7 currently carries no IBA rows at all.
 - The kinase-homology domain (788-1058) carries ALG in place of the DFG motif
   (sequence `...RQVKVSALGLSKDVY...` in the mouse sequence), as stated for PTK7 by
-  Andreeva et al. [PMID:24703874 "predicted to lack endogenous kinase activity because the
-  invariant 'DFG' motif essential for correct positioning of ATP is replaced with 'ALG'"].
+  Andreeva et al. [source: PMID:24703874 "predicted to lack endogenous kinase activity because the invariant 'DFG' motif essential for correct positioning of ATP is replaced with 'ALG'"].
 
 ### Mouse experimental findings (species-specific)
 
-- Catalytically dead: [PMID:15019986 "Mouse PTK7 was shown to be phosphorylated neither by
-  itself nor by other protein tyrosine kinases. In addition, its expression did not affect
-  the phospho-tyrosine level of cellular proteins in COS-1 cells."]
-- PCP regulator, genetic interaction with Vangl2 [PMID:15229603 "disrupts neural tube
-  closure and stereociliary bundle orientation, and shows genetic interactions with a
-  mutation in the mouse Van Gogh homologue vangl2"].
-- Convergent extension in mesoderm [PMID:19439496 "In embryos mutant for PTK7, ... the
-  normal cell elongation and alignment upon leaving the primitive streak, the subsequent
-  polarized protrusive activity, and CE and axial elongation all failed"].
+- Catalytically dead: [source: PMID:15019986 "Mouse PTK7 was shown to be phosphorylated neither by itself nor by other protein tyrosine kinases. In addition, its expression did not affect the phospho-tyrosine level of cellular proteins in COS-1 cells."]
+- PCP regulator, genetic interaction with Vangl2 [source: PMID:15229603 "disrupts neural tube closure and stereociliary bundle orientation, and shows genetic interactions with a mutation in the mouse Van Gogh homologue vangl2"].
+- Convergent extension in mesoderm [source: PMID:19439496 "In embryos mutant for PTK7, ... the normal cell elongation and alignment upon leaving the primitive streak, the subsequent polarized protrusive activity, and CE and axial elongation all failed"].
 - chuzhoi allele: craniorachischisis, CE defect, OHC orientation, heart & lung defects,
   genetic interaction with Vangl2 Lp and Celsr1 Crsh; Ptk7 protein in cell membranes
   [PMID:20704721].

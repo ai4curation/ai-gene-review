@@ -3,16 +3,16 @@
 - B0AT2 is a Na+-dependent, Cl--independent, concentrative symporter for small hydrophobic
   neutral amino acids, with a strong preference for branched-chain amino acids (Leu, Val, Ile)
   plus Met; also carries proline (electrogenic 1:1 proline:Na+) and several low-affinity neutral
-  amino acids [PMID:16226721 "SBAT1 exhibited a strong preference for branched-chain amino acids (BCAA) and methionine"].
+  amino acids [source: PMID:16226721 "SBAT1 exhibited a strong preference for branched-chain amino acids (BCAA) and methionine"].
 - Brain-restricted expression; proposed to supply amino-acid (BCAA) nitrogen for neurotransmitter
   biosynthesis. Surface density is PKC-regulated
-  [PMID:16226721 "PKC activation reduced the plasma-membrane population of SBAT1 protein"].
+  [source: PMID:16226721 "PKC activation reduced the plasma-membrane population of SBAT1 protein"].
 
 ## Neurotransmitter-exclusion argument
 - The NAS/TAS neurotransmitter-transporter rows derive from pre-functional SLC6 family placement
-  [PMID:11112352 "the substrates transported by these transporters remain unknown"]. Functional
+  [source: PMID:11112352 "the substrates transported by these transporters remain unknown"]. Functional
   characterization shows B0AT2 EXCLUDES neurotransmitters
-  [PMID:16226721 "SBAT1 excluded aromatic or charged amino acids, beta-amino acids, glycine, and GABA."].
+  [source: PMID:16226721 "SBAT1 excluded aromatic or charged amino acids, beta-amino acids, glycine, and GABA."].
 - Because glycine and GABA are explicitly excluded, GO:0005326 neurotransmitter transmembrane
   transporter activity is FALSE for this gene (not merely over-reaching) → changed to REMOVE.
   GO:0006836 neurotransmitter transport (process) rows — the NAS row and the Reactome TAS row —

@@ -8,17 +8,17 @@ and the cached publications (all abstract-only except PMID:18304323 and PMID:245
 
 - UniProt P12281, molybdopterin molybdenumtransferase, EC 2.10.1.1; synonyms bisB, chlE,
   narE; b0827. MoeA family (PANTHER PTHR10192, Pfam MoeA_N / MoCF_biosynth / MoeA_C).
-- Curated function [file:ECOLI/moeA/moeA-uniprot.txt "Catalyzes the insertion of molybdate into adenylated molybdopterin with the concomitant release of AMP."] (ECO:0000269, PMID:15632135).
+- Curated function [source: file:ECOLI/moeA/moeA-uniprot.txt "Catalyzes the insertion of molybdate into adenylated molybdopterin with the concomitant release of AMP."] (ECO:0000269, PMID:15632135).
 
 ## Biochemistry
 
 - Purified MoeA ligates Mo (and less well W) to MPT; MogA stimulates with ATP/Mg
-  [PMID:15632135 "MoeA is responsible for mediating molybdenum ligation to molybdopterin, whereas MogA stimulates this activity in an ATP-dependent manner"].
+  [source: PMID:15632135 "MoeA is responsible for mediating molybdenum ligation to molybdopterin, whereas MogA stimulates this activity in an ATP-dependent manner"].
   The later identification of MPT-AMP as the MogA product explains the ATP dependence.
 - moeA(-) and mogA(-) cells make MPT but cannot insert Mo
-  [PMID:12006571 "moeA(-) and mogA(-) cells are able to synthesize molybdopterin, but both are deficient in molybdenum incorporation"].
+  [source: PMID:12006571 "moeA(-) and mogA(-) cells are able to synthesize molybdopterin, but both are deficient in molybdenum incorporation"].
 - Structures: dimer, active site across the interface
-  [PMID:11525167 "The active form of MoeA is a dimer"]; PMID:11428898 also shows a dimer and
+  [source: PMID:11525167 "The active form of MoeA is a dimer"]; PMID:11428898 also shows a dimer and
   domain 3 resembling MogA. Mg2+ bound per subunit (UniProt COFACTOR, PMID:11428898).
 - PMID:9515915 (sulfide suppression, thiomolybdate model) is historical context.
 

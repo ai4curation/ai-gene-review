@@ -14,20 +14,12 @@ route, both O-methylation annotons).
 
 ## Function
 
-- UbiG catalyses both O-methylations. [PMID:10419476 "E. coli UbiGp was
-  purified and found to catalyze both O-methylation steps."]
+- UbiG catalyses both O-methylations. [source: PMID:10419476 "E. coli UbiGp was purified and found to catalyze both O-methylation steps."]
 - The first bacterial substrate is 2-polyprenyl-6-hydroxyphenol; in vitro UbiG
-  also methylates the eukaryotic (carboxylated) analogue. [PMID:8703953 "UbiG
-  methylates both the derivative of the eukaryotic intermediate,
-  3,4-dihydroxy-5-farnesylbenzoate, as well as that of the E. coli
-  intermediate, 2-farnesyl-6-hydroxyphenol."]
-- UbiG is part of the soluble Ubi metabolon. [PMID:30686758 "We purify the Ubi
-  complex from cytoplasmic extracts and demonstrate that UQ biosynthesis occurs
-  in this fraction"]
+  also methylates the eukaryotic (carboxylated) analogue. [source: PMID:8703953 "UbiG methylates both the derivative of the eukaryotic intermediate, 3,4-dihydroxy-5-farnesylbenzoate, as well as that of the E. coli intermediate, 2-farnesyl-6-hydroxyphenol."]
+- UbiG is part of the soluble Ubi metabolon. [source: PMID:30686758 "We purify the Ubi complex from cytoplasmic extracts and demonstrate that UQ biosynthesis occurs in this fraction"]
 - UbiG binds PG/CL membranes via a conserved insertion needed in vivo.
-  [PMID:26251450 "Mutation of the key residues renders UbiG unable to
-  efficiently bind liposome in vitro and the mutant fails to rescue the
-  phenotype of ΔubiG strain in vivo."]
+  [source: PMID:26251450 "Mutation of the key residues renders UbiG unable to efficiently bind liposome in vitro and the mutant fails to rescue the phenotype of ΔubiG strain in vivo."]
 
 ## Decisions worth flagging
 

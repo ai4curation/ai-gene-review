@@ -17,7 +17,7 @@
   GO:0004708 MAP kinase kinase activity (MKK4 is dual-specificity, so Ser/Thr-only is also not
   quite right).
 - MAPK cascade ISO rows -> MODIFY to JNK cascade + p38MAPK cascade. Note that
-  [PMID:20550965 "MKK4 is not a physiologically relevant activator of p38"] in the ischaemic heart;
+  [source: PMID:20550965 "MKK4 is not a physiologically relevant activator of p38"] in the ischaemic heart;
   the p38 role is stimulus-dependent and minor.
 - positive regulation of JNK cascade (IDA, PMID:17064355): MKK4 is a component of the cascade,
   not a regulator of it -> MARK_AS_OVER_ANNOTATED.

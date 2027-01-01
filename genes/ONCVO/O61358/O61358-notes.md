@@ -5,10 +5,7 @@
 - Started the ONCVO beta-tubulin review with UniProt `O61358`, a 448 aa
   full-length *O. volvulus* beta-tubulin sequence in PANTHER `PTHR11588`.
   UniProt traces the entry to EMBL `AF019885` / protein `AAC13548.1` from the
-  Geary et al. filarial cDNA study [PMID:9576511 Cloning and characterization
-  of cDNAs encoding beta-tubulin from Dirofilaria immitis and Onchocerca
-  volvulus., "We cloned and characterized cDNAs encoding beta-tubulin from 2
-  filariae, Dirofilaria immitis and Onchocerca volvulus"].
+  Geary et al. filarial cDNA study [source: PMID:9576511 "We cloned and characterized cDNAs encoding beta-tubulin from 2 filariae, Dirofilaria immitis and Onchocerca volvulus"] (Cloning and characterization of cDNAs encoding beta-tubulin from Dirofilaria immitis and Onchocerca volvulus).
 - `just paint-losses ONCVO O61358` reported that `O61358` is in PANTHER
   `PTHR11588` but not as a leaf of the cached PAINT tree, and found no IRD or
   IKR loss on the gene lineage.
@@ -29,15 +26,11 @@
   the direct evidence for O61358 is the conserved beta-tubulin sequence, not an
   *O. volvulus* sensory assay. I removed the egg-laying behavior transfer
   because Engelbrecht and Schulz-Key directly observed adult *O. volvulus*
-  females expelling microfilariae [PMID:6087508 Observations on adult
-  Onchocerca volvulus maintained in vitro., "Up to 4,000 microfilariae were
-  expelled by each female per day"], so the egg-laying behavior term does not
+  females expelling microfilariae [source: PMID:6087508 "Up to 4,000 microfilariae were expelled by each female per day"] (Observations on adult Onchocerca volvulus maintained in vitro), so the egg-laying behavior term does not
   fit filarial release of first-stage larvae.
 - Geary et al. reported that all four filarial beta-tubulins considered in
   their comparison encoded Phe at the codon-200 site associated with
-  benzimidazole resistance [PMID:9576511 Cloning and characterization of cDNAs
-  encoding beta-tubulin from Dirofilaria immitis and Onchocerca volvulus., "All
-  4 filarial beta-tubulins are predicted to encode phe at this position"].
+  benzimidazole resistance [source: PMID:9576511 "All 4 filarial beta-tubulins are predicted to encode phe at this position"] (Cloning and characterization of cDNAs encoding beta-tubulin from Dirofilaria immitis and Onchocerca volvulus).
   That residue is consistent with a benzimidazole-sensitive beta-tubulin
   sequence, so the remaining gap is not O61358's local codon 200 but whether
   this cloned isotype is a drug-engaged target in adult *O. volvulus*.

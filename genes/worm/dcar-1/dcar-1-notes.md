@@ -24,32 +24,21 @@ functional contexts, in two tissues:
 - **7-TM class A GPCR.** UniProt/InterPro: 7 predicted TM helices, GPCR family 1 profile
   domain (PS50262), CDD 7tm_classA_rhodopsin-like, PANTHER PTHR24243. FunFam name
   "DihydroCaffeic Acid Receptor". Reactome links it to "G alpha (q) signalling events".
-- **Innate immune receptor.** [PMID:25086774 "we identified the G protein-coupled receptor
-  (GPCR) DCAR-1 as being required for the response to fungal infection and wounding."] Sole
+- **Innate immune receptor.** [source: PMID:25086774 "we identified the G protein-coupled receptor (GPCR) DCAR-1 as being required for the response to fungal infection and wounding."] Sole
   hit from an RNAi screen of 1,150 GPCR genes for reduced nlp-29p::gfp AMP induction; two
   null alleles (tm2484, nj66) confirm. dcar-1 mutants are markedly more susceptible to
   *D. coniospora* while having normal development/longevity and normal resistance to
   *P. aeruginosa*.
-- **Acts via p38 MAPK / GPA-12 in epidermis.** [PMID:25086774 "DCAR-1 acted in the
-  epidermis to regulate the expression of antimicrobial peptides via a conserved p38
-  mitogen-activated protein kinase pathway."] [PMID:25086774 "dcar-1 alone acts upstream
-  or in parallel to GPA-12"]. Methods list gpa-12(pk322), tir-1(tm3036), pmk-1(km25),
+- **Acts via p38 MAPK / GPA-12 in epidermis.** [source: PMID:25086774 "DCAR-1 acted in the epidermis to regulate the expression of antimicrobial peptides via a conserved p38 mitogen-activated protein kinase pathway."] [source: PMID:25086774 "dcar-1 alone acts upstream or in parallel to GPA-12"]. Methods list gpa-12(pk322), tir-1(tm3036), pmk-1(km25),
   tpa-1(fr1) epistasis strains — this is the GPA-12→TIR-1→p38/PMK-1 cassette. Links to the
   already-reviewed **gpa-12** (Gα12/13 ortholog).
-- **Endogenous ligand = HPLA (a DAMP).** [PMID:25086774 "the tyrosine derivative
-  4-hydroxyphenyllactic acid (HPLA) as an endogenous ligand"]. Identified by comparative
+- **Endogenous ligand = HPLA (a DAMP).** [source: PMID:25086774 "the tyrosine derivative 4-hydroxyphenyllactic acid (HPLA) as an endogenous ligand"]. Identified by comparative
   metabolomics: HPLA present at low level in controls, increased upon infection and in
-  cuticle-defective dpy-10 mutants. [PMID:25086774 "HPLA can act through DCAR-1 to regulate
-  the epidermal innate immune response"]. [PMID:25086774 "HPLA appears to act as a DAMP, to
-  the best of our knowledge, the first described for C. elegans."]
-- **Exogenous ligand = DHCA.** [PMID:25086774 "Dihydrocaffeic acid (DHCA) has been described
-  as a potent ligand for DCAR-1 in both in vivo and in heterologous Xenopus oocyte assays"].
-  Original identification: [PMID:22090488 "we identified a candidate dihydrocaffeic acid
-  receptor (DCAR), DCAR-1. DCAR-1 is a novel seven-transmembrane protein that is expressed
-  in the ASH avoidance sensory neurons of C. elegans."]
+  cuticle-defective dpy-10 mutants. [source: PMID:25086774 "HPLA can act through DCAR-1 to regulate the epidermal innate immune response"]. [source: PMID:25086774 "HPLA appears to act as a DAMP, to the best of our knowledge, the first described for C. elegans."]
+- **Exogenous ligand = DHCA.** [source: PMID:25086774 "Dihydrocaffeic acid (DHCA) has been described as a potent ligand for DCAR-1 in both in vivo and in heterologous Xenopus oocyte assays"].
+  Original identification: [source: PMID:22090488 "we identified a candidate dihydrocaffeic acid receptor (DCAR), DCAR-1. DCAR-1 is a novel seven-transmembrane protein that is expressed in the ASH avoidance sensory neurons of C. elegans."]
 - **Localization.** Apical plasma membrane in hyp7 epidermis:
-  [PMID:25086774 "dcar-1 was expressed on the apical surface in the major epidermal
-  syncytium, hyp7"] (IDA, GO:0016324). Neuronal expression in ASH/ASI/PVQ (ciliated sensory
+  [source: PMID:25086774 "dcar-1 was expressed on the apical surface in the major epidermal syncytium, hyp7"] (IDA, GO:0016324). Neuronal expression in ASH/ASI/PVQ (ciliated sensory
   neurons); WormBase IDA GO:0097730 non-motile cilium from PMID:22090488 (abstract-only in
   cache; the cilium sub-localization is not stated in the abstract but was curated by
   WormBase from the full text — trust the curator).
@@ -58,32 +47,24 @@ functional contexts, in two tissues:
   even without a pathogen (GO:0009611 response to wounding, IMP).
 - **Cell-autonomous, tissue-separable.** Epidermal (col-12p) but not neuronal (sra-6p)
   expression rescues AMP induction/immunity; conversely neuronal expression rescues the
-  avoidance phenotype. [PMID:25086774 "dcar-1 acts in an epidermis-specific and
-  cell-autonomous manner to regulate AMP gene expression and defense against infection"].
-- **Phylogenetically nematode-restricted.** [PMID:25086774 "Clear homologs of DCAR-1 can be
-  found in nematode genomes, but not in other animals'"].
+  avoidance phenotype. [source: PMID:25086774 "dcar-1 acts in an epidermis-specific and cell-autonomous manner to regulate AMP gene expression and defense against infection"].
+- **Phylogenetically nematode-restricted.** [source: PMID:25086774 "Clear homologs of DCAR-1 can be found in nematode genomes, but not in other animals'"].
 
 ## NOT known / open (for knowledge_gaps)
 
 - **Structural basis of HPLA/DHCA sensing is unknown.** No direct binding data, no structure,
   and the ligand-binding pocket / residues are undefined. HPLA binding is inferred from
   correlative genetics + metabolomics, not a direct receptor-binding assay:
-  [PMID:25086774 "We provide strong correlative evidence that HPLA is an endogenous ligand
-  for DCAR-1. Proving this definitively is not straightforward"]. Whether DCAR-1 is even the
+  [source: PMID:25086774 "We provide strong correlative evidence that HPLA is an endogenous ligand for DCAR-1. Proving this definitively is not straightforward"]. Whether DCAR-1 is even the
   direct HPLA receptor (vs an upstream sensor) is not biochemically proven.
 - **Whether DCAR-1 has other (neuropeptide or microbial) ligands / roles is unknown.** Its
   natural neuronal ligand and whether it detects any microbe-associated molecular pattern are
-  undetermined: [PMID:25086774 "It is not known whether any GPCR recognizes specific
-  microbe-associated molecular patterns."] A speculated second role in pathogen-avoidance
+  undetermined: [source: PMID:25086774 "It is not known whether any GPCR recognizes specific microbe-associated molecular patterns."] A speculated second role in pathogen-avoidance
   behavior is unproven.
-- **HPLA biosynthesis / how infection raises HPLA is uncharacterized.** [PMID:25086774
-  "Although its biosynthetic pathway has not been characterized in any eukaryote, HPLA is
-  likely derived from tyrosine"]; whether the fungus contributes to HPLA or it is purely host
+- **HPLA biosynthesis / how infection raises HPLA is uncharacterized.** [source: PMID:25086774 "Although its biosynthetic pathway has not been characterized in any eukaryote, HPLA is likely derived from tyrosine"]; whether the fungus contributes to HPLA or it is purely host
   damage-derived is an open question.
 - **Nematode-restricted receptor with a conserved-metabolite ligand** — whether an
-  HPLA/DAMP-sensing receptor exists outside nematodes is unknown: [PMID:25086774 "It could be
-  that receptor(s) for HPLA exist outside the nematode phylum, but are not recognizable from
-  their primary sequence."]
+  HPLA/DAMP-sensing receptor exists outside nematodes is unknown: [source: PMID:25086774 "It could be that receptor(s) for HPLA exist outside the nematode phylum, but are not recognizable from their primary sequence."]
 
 ## Annotation review plan (existing_annotations)
 

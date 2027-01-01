@@ -19,37 +19,25 @@ SGLT2 is the kidney-specific, electrogenic Na+/D-glucose cotransporter responsib
 for the bulk of glucose reabsorption from the glomerular filtrate.
 
 - Electrogenic Na+-coupled D-glucose symport, 1:1 Na+:sugar coupling
-  [file:human/SLC5A2/SLC5A2-uniprot.txt CC:FUNCTION "Electrogenic Na(+)-coupled
-  sugar symporter that actively transports D-glucose at the plasma membrane, with
-  a Na(+) to sugar coupling ratio of 1:1"]. Curated catalytic activity
+  [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Electrogenic Na(+)-coupled sugar symporter that actively transports D-glucose at the plasma membrane, with a Na(+) to sugar coupling ratio of 1:1"] (CC:FUNCTION). Curated catalytic activity
   D-glucose(out) + Na+(out) = D-glucose(in) + Na+(in), RHEA:70571.
 - Low-affinity, high-capacity transporter, in contrast to the high-affinity SGLT1
-  [PMID:20980548 "hSGLT2 works at 50% capacity and becomes saturated only when
-  glucose is" ≥35 mM].
+  [source: PMID:20980548 "hSGLT2 works at 50% capacity and becomes saturated only when glucose is ≥35 mM"].
 - Primary physiological role: renal D-glucose reabsorption in the early proximal
-  tubule [file:human/SLC5A2/SLC5A2-uniprot.txt CC:FUNCTION "Has a primary role in
-  D-glucose reabsorption from glomerular filtrate across the brush border of the
-  early proximal tubules of the kidney"; PMID:20980548 "responsible for the bulk
-  of glucose reabsorption in the kidney proximal convoluted tubule"].
+  tubule [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Has a primary role in D-glucose reabsorption from glomerular filtrate across the brush border of the early proximal tubules of the kidney"] (CC:FUNCTION) [source: PMID:20980548 "responsible for the bulk of glucose reabsorption in the kidney proximal convoluted tubule"].
 - Apical (brush-border) plasma membrane
-  [file:human/SLC5A2/SLC5A2-uniprot.txt CC:SUBCELLULAR LOCATION "Apical cell
-  membrane"].
+  [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Apical cell membrane"] (CC:SUBCELLULAR LOCATION).
 - Requires the single-TM accessory subunit MAP17/PDZK1IP1 for full activity;
   forms a heterodimer via TM13
-  [file:human/SLC5A2/SLC5A2-uniprot.txt CC:FUNCTION "Unlike SLC5A1/SGLT1, requires
-  the auxiliary protein PDZK1IP1/MAP17 for full transporter activity";
-  CC:SUBUNIT "Forms a heterodimer (via TM13) with PDZK1IP1"]. Characterised
+  [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Unlike SLC5A1/SGLT1, requires the auxiliary protein PDZK1IP1/MAP17 for full transporter activity"] (CC:FUNCTION) [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Forms a heterodimer (via TM13) with PDZK1IP1"] (CC:SUBUNIT). Characterised
   functionally in PMID:28592437 and structurally in PMID:34880493, PMID:37217492,
   PMID:38057552.
 - The AMG (α-methyl-D-glucopyranoside) transport / alpha-glucoside rows reflect
   the standard non-metabolizable SGLT substrate analog used to assay transport
-  [PMID:20980548 "α-methyl- d -glucopyranoside (αMDG, GE Healthcare Life Sciences,
-  Piscataway, NJ)"].
+  [source: PMID:20980548 "α-methyl- d -glucopyranoside (αMDG, GE Healthcare Life Sciences, Piscataway, NJ)"].
 - Target of the gliflozin anti-diabetic drugs (empagliflozin, dapagliflozin,
   canagliflozin, sotagliflozin) and of the natural inhibitor phlorizin
-  [file:human/SLC5A2/SLC5A2-uniprot.txt CC:ACTIVITY REGULATION "Inhibited by
-  natural product phlorizin and diabetic drugs, including empagliflozin and
-  dapagliflozin, canagliflozin, and sotagliflozin"].
+  [source: file:human/SLC5A2/SLC5A2-uniprot.txt "Inhibited by natural product phlorizin and diabetic drugs, including empagliflozin and dapagliflozin, canagliflozin, and sotagliflozin"] (CC:ACTIVITY REGULATION).
 - Disease: familial renal glucosuria (GLYS), loss of function.
 
 ## Annotation decisions (41 GOA rows)

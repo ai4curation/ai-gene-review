@@ -437,6 +437,13 @@ function-requirements command *args:
 gocam-lint *args:
     uv run ai-gene-review gocam-lint "$@"
 
+# Rank reviewed GO-CAM models worst to best by mean activity verdict (TSV)
+# Example: just rank-gocams --min-activities 3 --limit 20
+# Example: just rank-gocams -o reports/gocam-ranking.tsv
+[positional-arguments]
+rank-gocams *args:
+    uv run ai-gene-review rank-gocams "$@"
+
 # Check GO-CAM activity locations against the disjoint compartment model
 # (unresolved occurs_in terms; causal edges between non-adjacent compartments)
 # Example: just gocam-compartments 59cc772c00000000
@@ -583,6 +590,24 @@ test-aigr-benchmark-isolated:
     (cd packages/aigr-benchmark && "$work/venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests)
     "$work/venv/bin/aigr-benchmark" validate benchmarks/human-goa-2025-06/human-goa-2025-06.yaml --class Benchmark
 
+# Build aigr-bio, install the wheel alone in fresh environments, and run its tests and
+# doctests there, on the oldest Python it supports and on this repository's.
+test-aigr-bio-isolated:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    work="$(mktemp -d)"
+    trap 'rm -rf "$work"' EXIT
+    uv build --package aigr-bio --wheel --out-dir "$work/dist"
+    for version in 3.10 3.12; do
+        venv="$work/venv-$version"
+        uv venv -q --python "$version" "$venv"
+        uv pip install -q --python "$venv" "$work"/dist/*.whl pytest
+        if "$venv/bin/python" -c "import ai_gene_review" 2>/dev/null; then
+            echo "aigr-bio pulled in ai-gene-review" >&2; exit 1
+        fi
+        (cd packages/aigr-bio && "$venv/bin/python" -I -m pytest -q -p no:cacheprovider -c pyproject.toml --rootdir . tests --pyargs aigr_bio)
+    done
+
 # Regenerate the benchmark schema's JSON Schema and Pydantic model (commit both).
 # Run from the package's src/ so the recorded source_file does not depend on the checkout.
 gen-benchmark-models:
@@ -630,27 +655,32 @@ check-upstream-refs +files:
 sequence-read organism gene *args:
     uv run ai-gene-review sequence-read run "$@"
 
-# Download a gene's AlphaFold model (prediction record + PDB) into the git-ignored
-# .cache/alphafold/<ACC>/. Reads the accession from the gene's cached UniProt record.
+# Download an AlphaFold model (prediction record + PDB) into the git-ignored
+# .cache/alphafold/<ACC>/. Takes either a gene folder, whose cached UniProt record
+# supplies the accession, or a bare accession for a protein outside genes/ (a rule
+# member, say), whose UniProt record is cached alongside the model.
 # Example: just afdb-fetch human PTEN
+# Example: just afdb-fetch P9WIE5
 [positional-arguments]
-afdb-fetch organism gene *args:
+afdb-fetch target *args:
     uv run ai-gene-review alphafold fetch "$@"
 
-# Report how confidently the cached AlphaFold model places the gene's curated
+# Report how confidently the cached AlphaFold model places a protein's curated
 # features (active and binding sites, domains, TM segments), plus its ordered and
 # low-confidence spans. Cache-only, so run `just afdb-fetch` first. pLDDT is the
 # model's confidence in its own coordinates, never evidence for or against a function.
 # Example: just afdb-report human PTEN
 # Example: just afdb-report human PTEN --output /tmp/PTEN-afdb.yaml
+# Example: just afdb-report P9WIE5
 [positional-arguments]
-afdb-report organism gene *args:
+afdb-report target *args:
     uv run ai-gene-review alphafold report "$@"
 
-# Say whether a gene's AlphaFold model is already in the cache, without fetching.
+# Say whether a protein's AlphaFold model is already in the cache, without fetching.
 # Example: just afdb-cache-status human PTEN
+# Example: just afdb-cache-status P9WIE5
 [positional-arguments]
-afdb-cache-status organism gene *args:
+afdb-cache-status target *args:
     uv run ai-gene-review alphafold cache-status "$@"
 
 # Generic provider-selecting entry point documented in AGENTS.md and automation prompts.
@@ -1551,8 +1581,7 @@ validate-modules *files: ensure-panther-members
     #  - each supporting_text quote, in any slot (source_id, reference_id,
     #    findings), must be a verbatim (normalized) substring of its source:
     #    publications/ for PMID/DOI, the file on disk for file:/Reactome: (#6021).
-    # Quote failures are errors unless listed in conf/quote_check_baseline.yaml;
-    # quotes citing a source with no readable text are summarised as a warning.
+    # Every quote failure is an error.
     scripts/in_shards.sh uv run python -m ai_gene_review.validation.module_validator -- "${files[@]}" || rc=1
     exit "$rc"
 
@@ -1762,14 +1791,6 @@ validate-changed *files:
             for review in "$(dirname "$f")"/*-ai-review.yaml; do
                 [[ -f "$review" ]] && existing+=("$review")
             done
-        elif [[ "$f" == conf/local_quote_baseline.yaml || "$f" == conf/lrv_upgrade_baseline.yaml ]]; then
-            # An entry only excuses one quote in one file: validate the reviews
-            # whose entries differ from $BASE_SHA (default: HEAD, so only
-            # uncommitted baseline edits count in a local run).
-            reviews=$(uv run python -m ai_gene_review.validation.ci_scope baselined-reviews "$f" --base "${BASE_SHA:-HEAD}") || exit 1
-            while IFS= read -r review; do
-                [[ -n "$review" ]] && existing+=("$review")
-            done <<< "$reviews"
         elif [[ ! -f "$f" ]]; then
             echo "Skipping deleted/missing file: $f"
         else
@@ -1802,15 +1823,12 @@ validate-changed *files:
     fi
     echo "✓ All changed files passed validation."
 
-# conf/local_quote_baseline.yaml lists known non-verbatim file:/Reactome: quotes
-# (reported as warnings; any other failing quote is an error).
 # Check every supporting_text quote outside gene reviews against its source
-# (modules, family reviews, GO-CAM reviews, rules, projects; see
-# ai_gene_review.validation.quote_check). Failures block unless listed in
-# conf/quote_check_baseline.yaml, which only shrinks. Pass files to narrow it.
+# (modules, family reviews, GO-CAM reviews, rules, projects, evidence files), and every
+# [source: ID "exact words"] marker in the markdown we write; see
+# ai_gene_review.validation.quote_check. Every failure is an error. Pass files to narrow it.
 # Example: just validate-quotes
-#          just validate-quotes modules/notch_signaling.yaml --show-unchecked
-#          just validate-quotes --prune-baseline
+#          just validate-quotes modules/notch_signaling.yaml
 [group('QC')]
 [positional-arguments]
 validate-quotes *args:
@@ -1874,33 +1892,6 @@ sync-signed-excerpts source *args:
     set -eu
     uv run linkml-reference-validator excerpts sync --source "$1" --signed-excerpts-dir signed_excerpts \
         --config "{{ref_validator_config}}" "${@:2}"
-
-# Example: just lrv-upgrade-baseline scan
-#          just lrv-upgrade-baseline prune
-# Count quotes and titles listed in conf/lrv_upgrade_baseline.yaml (the grace
-# baseline for failures linkml-reference-validator 0.9 introduced) by cause, and
-# drop entries that now pass. The file only shrinks.
-[group('QC')]
-[positional-arguments]
-lrv-upgrade-baseline *args:
-    uv run python -m ai_gene_review.validation.lrv_upgrade_baseline "$@"
-
-# Example: just quote-repair dry-run --jobs 6
-#          just quote-repair apply genes/human/TP53/TP53-ai-review.yaml
-#          just quote-repair prune
-# Find quotes that are not verifiable evidence (baselines ignored), repair them, and shrink the baselines
-[group('QC')]
-[positional-arguments]
-quote-repair *args:
-    uv run python -m ai_gene_review.tools.quote_repair "$@"
-
-# Example: just local-quote-baseline --prune
-#          just local-quote-baseline --report reports/local-quote-failures.yaml
-# Measure or shrink the baseline of known non-verbatim file:/Reactome: quotes
-[group('QC')]
-[positional-arguments]
-local-quote-baseline *args:
-    uv run python scripts/local_quote_baseline.py "$@"
 
 # List kept MF terms whose GO EC class contradicts the protein's UniProt EC
 # (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
@@ -3766,7 +3757,7 @@ validate-families *files: ensure-panther-members
         --schema src/ai_gene_review/schema/family_review.yaml \
         --target-class FamilyReview --config conf/reference_validator_config.yaml -- "${files[@]}" || rc=1
     echo "Validating file:/Reactome: supporting_text quotes against their local sources..."
-    # The reference validator above skips file: and Reactome: (skip_prefixes), so
+    # The reference validator above does not read file: and Reactome:, so
     # without this step the families' ~6,000 file: quotes were never read (#6021).
     uv run python -m ai_gene_review.validation.quote_check "${files[@]}" || rc=1
     echo "Validating curated residue sites against UniProt sequences..."

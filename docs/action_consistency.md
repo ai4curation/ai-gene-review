@@ -156,10 +156,16 @@ KEEP_AS_NON_CORE and NEW rows on the same term and is not compared with them. Wh
 another row on the term doubts it (REMOVE, MARK_AS_OVER_ANNOTATED, TOO_GENERAL,
 UNDECIDED, or a MODIFY to a different term), the relation-only row rejoins the
 comparison under its own label, `MODIFY (relation only)`, so the conflict is reported
-even against a MODIFY that moves another row off the term.
+even against a MODIFY that moves another row off the term. The older warning's other
+exemptions still apply after it rejoins: a REMOVE anchored to a reference that no kept row
+cites, and a term whose rows are all IPI with distinct references, are not reported.
 
 ### Known limitations
 
+- The older `inconsistent_review_actions` warning compares action names only. Two MODIFY
+  rows on one term never conflict, even when they replace it with different terms
+  (`MODIFY -> A` beside `MODIFY -> B`). The one exception is the relation-only MODIFY,
+  which is compared under its own label (see above).
 - Hierarchical rules compare rows only when the specific row's qualifier carries up to
   the general row's (`located_in` a part is `located_in` the whole but not
   `is_active_in` it; `contributes_to` does not entail `enables`). A row with no

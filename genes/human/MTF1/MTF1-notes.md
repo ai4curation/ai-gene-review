@@ -19,8 +19,7 @@ renamed to one.
   subfamily `PTHR46179:SF25`. InterPro signatures are generic C2H2
   (`IPR013087`, Pfam `PF00096` ×6) — i.e. the family signature says "zinc finger
   transcription factor" and nothing about metal sensing.
-- Cloned from human liver cDNA in 1994: [PMID:8065932 "Human MTF-1 is a protein of 753
-  amino acids with 93% amino acid sequence identity to mouse MTF-1"], with "an extension
+- Cloned from human liver cDNA in 1994: [source: PMID:8065932 "Human MTF-1 is a protein of 753 amino acids with 93% amino acid sequence identity to mouse MTF-1"], with "an extension
   of 78 amino acids at the C-terminus without counterpart in the mouse"; mapped to
   1p32-34. The same paper shows human MTF-1 "strongly bind[s] to a consensus MRE of
   metallothionein promoters" and that "human MTF-1 is more effective than the mouse

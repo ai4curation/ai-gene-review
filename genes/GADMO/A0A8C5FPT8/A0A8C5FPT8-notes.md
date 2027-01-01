@@ -29,11 +29,11 @@ No ProtNLM2 files or prediction-evidence folders were consulted.
   as TBC1D14.
 
 ### Literature (human ortholog)
-- [PMID:22613832 "TBC1D14 binds specifically to both Rab11a and 11b but not to any of the other 55 Rabs tested"]
-- [PMID:22613832 "We then performed a GAP assay screen using a panel of 47 Rabs loaded with [32P]GTP but were unable to detect GAP activity with either recombinant GST-TBC1D14"]
-- [PMID:22613832 "Amino acid starvation causes TBC1D14 to relocalize from REs to the"] Golgi complex.
-- [PMID:26711178 "We also demonstrate that TBC1D14 is required for activation of RAB1 through its TRAPP‐binding ability."]
-- [PMID:26711178 "We show here TBC1D14 acts as a negative regulator of autophagy by modulating the contribution of both RE and Golgi membranes to the growing autophagosome through its interaction with Rab11 and TRAPPIII."]
+- [source: PMID:22613832 "TBC1D14 binds specifically to both Rab11a and 11b but not to any of the other 55 Rabs tested"]
+- [source: PMID:22613832 "We then performed a GAP assay screen using a panel of 47 Rabs loaded with [32P]GTP but were unable to detect GAP activity with either recombinant GST-TBC1D14"]
+- [source: PMID:22613832 "Amino acid starvation causes TBC1D14 to relocalize from REs to the"] Golgi complex.
+- [source: PMID:26711178 "We also demonstrate that TBC1D14 is required for activation of RAB1 through its TRAPP‐binding ability."]
+- [source: PMID:26711178 "We show here TBC1D14 acts as a negative regulator of autophagy by modulating the contribution of both RE and Golgi membranes to the growing autophagosome through its interaction with Rab11 and TRAPPIII."]
 
 ### Changes from the previous review
 - GTPase activator activity: changed from UNDECIDED to MARK_AS_OVER_ANNOTATED. The ortholog

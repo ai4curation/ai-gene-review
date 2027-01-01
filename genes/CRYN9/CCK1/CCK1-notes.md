@@ -14,8 +14,7 @@ features.
 Wang et al. identified Cck1 as a C. neoformans casein kinase I protein and
 showed that it could partly complement the S. cerevisiae `yck1 yck2`
 temperature-sensitive mutant; in the same heterologous system, GFP-Cck1 was
-found at the cell membrane [PMID:21926330, "Cck1 expression partially rescued",
-"GFP-Cck1 protein was localized at the cell membrane"]. The committed
+found at the cell membrane [PMID:21926330; quoted from the paper, not in our copy: Cck1 expression partially rescued | GFP-Cck1 protein was localized at the cell membrane]. The committed
 `PMID_21926330.md` cache is abstract-only even though a PMC ID is present, so
 the heterologous complementation and localization snippets were checked against
 the ASM full text and stored as `supporting_text_fulltext`.
@@ -24,8 +23,7 @@ The C. neoformans phenotypes in Wang et al. support CCK1 as a stress-pathway
 kinase rather than a structural wall enzyme: cck1-null strains were
 hypersensitive to SDS, osmotic stress, and oxidative stress, were defective in
 mating, had altered Mpk1 and Hog1 phosphorylation, and were attenuated in a
-murine infection model [PMID:21926330, "Cck1 regulates the phosphorylation of
-both Mpk1 and Hog1"].
+murine infection model [source: PMID:21926330 "Cck1 regulates the phosphorylation of both Mpk1 and Hog1"].
 
 The Mpk1/Hog1 phospho-blots justify adding `GO:0043408 regulation of MAPK
 cascade`, but the review still stops the catalytic/process chain at generic

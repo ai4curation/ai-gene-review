@@ -6,14 +6,10 @@ subfamily line.
 
 ## Notch role: Fringe O-fucose beta1,3-GlcNAc-transferase (signal-receiving cell)
 
-- Activity [PMID:10935626 "Drosophila and mammalian Fringe proteins possess a fucose-specific
-  beta1,3 N-acetylglucosaminyltransferase activity that initiates elongation of O-linked
-  fucose residues attached to epidermal growth factor-like sequence repeats of Notch."];
-  [PMID:10935637 "Fringe catalyses the addition of N-acetylglucosamine to fucose"].
+- Activity [source: PMID:10935626 "Drosophila and mammalian Fringe proteins possess a fucose-specific beta1,3 N-acetylglucosaminyltransferase activity that initiates elongation of O-linked fucose residues attached to epidermal growth factor-like sequence repeats of Notch."];
+  [source: PMID:10935637 "Fringe catalyses the addition of N-acetylglucosamine to fucose"].
 - Acts in Golgi, DxD motif required; secreted form inactive [PMID:10899003].
-- Sufficiency of GlcNAc addition: [PMID:17923477 "the addition of N-acetylglucosamine onto
-  O-fucose in vitro is sufficient both to enhance Notch binding to the Delta ligand and to
-  inhibit Notch binding to the Serrate ligand."]
+- Sufficiency of GlcNAc addition: [source: PMID:17923477 "the addition of N-acetylglucosamine onto O-fucose in vitro is sufficient both to enhance Notch binding to the Delta ligand and to inhibit Notch binding to the Serrate ligand."]
 - Site selectivity on Notch EGF repeats [PMID:27268051]; also modifies Dl/Ser in vitro
   [PMID:12036964]; in vivo Fng product extended with GlcA [PMID:18725413].
 - Genetic: cell-autonomously inhibits Ser response and potentiates Dl response

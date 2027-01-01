@@ -11,17 +11,11 @@
   IKR loss on the gene lineage.
 - The review treats `A2TF56` as a complete H. contortus beta-tubulin
   isotype-1 sequence, not as the older beta 12-16, beta 12-164 or beta 8-9
-  cDNAs cloned in the Geary et al. 1992 study [PMID:1741017 Three
-  beta-tubulin cDNAs from the parasitic nematode Haemonchus contortus., "We
-  have cloned and sequenced three beta-tubulin cDNAs from this organism, beta
-  12-16, beta 12-164, and beta 8-9."].
+  cDNAs cloned in the Geary et al. 1992 study [source: PMID:1741017 "We have cloned and sequenced three beta-tubulin cDNAs from this organism, beta 12-16, beta 12-164, and beta 8-9."] (Three beta-tubulin cDNAs from the parasitic nematode Haemonchus contortus).
 - Kwa et al. 1993 supports H. contortus beta-tubulin isotype-1 as a key
   benzimidazole-resistance locus: resistant populations usually retained one
   beta-tubulin isotype-1 gene and the retained selected fragments were
-  transcribed and SL1-spliced [PMID:8366887 Molecular characterisation of
-  beta-tubulin genes present in benzimidazole-resistant populations of
-  Haemonchus contortus., "There was a reduction in beta-tubulin isotype 1
-  genes to usually one, in BZ-resistant populations."]. This supports the
+  transcribed and SL1-spliced [source: PMID:8366887 "There was a reduction in beta-tubulin isotype 1 genes to usually one, in BZ-resistant populations."] (Molecular characterisation of beta-tubulin genes present in benzimidazole-resistant populations of Haemonchus contortus). This supports the
   anthelmintic-target lane, but it does not directly assay the later `A2TF56`
   allele.
 - A2TF56's direct GenBank record does not assign a community gene symbol beyond

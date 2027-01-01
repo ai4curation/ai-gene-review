@@ -11,14 +11,7 @@ PTHR30363 (SrlR-related). Unreviewed UniProt entry. Located between glmS
 - Ramos-Aires et al. 2004 (abstract only; PMC353099 listed but the PubMed MCP
   returned no full text on 2026-11-05). A Tn501 insertion in PA5550 (mutant
   19A) gave broad antibiotic hypersusceptibility and a pleiotropic phenotype
-  [PMID:14982774 "Light microscopy of the mutant strain revealed abnormal
-  morphology characterized by large, filamentous cells."; "The drug
-  supersusceptibility of 19A was accompanied by loss of motility, reduced
-  resistance to osmotic and heat shock stress, and impaired growth at low
-  temperatures."]. GlmR represses glmS [PMID:14982774 "We showed that GlmR
-  represses the transcription of the adjacent glmS homologue (PA5549) in P.
-  aeruginosa, possibly affecting the pool of precursors for peptidoglycan and
-  LPS synthesis."].
+  [source: PMID:14982774 "Light microscopy of the mutant strain revealed abnormal morphology characterized by large, filamentous cells."] [source: PMID:14982774 "The drug supersusceptibility of 19A was accompanied by loss of motility, reduced resistance to osmotic and heat shock stress, and impaired growth at low temperatures."]. GlmR represses glmS [source: PMID:14982774 "We showed that GlmR represses the transcription of the adjacent glmS homologue (PA5549) in P. aeruginosa, possibly affecting the pool of precursors for peptidoglycan and LPS synthesis."].
 - The repression of glmS is the only target-level finding. Effects on cell
   shape, motility and stress tolerance are consequences of a cell-envelope
   defect in a pleiotropic mutant, not demonstrated regulatory roles of GlmR.

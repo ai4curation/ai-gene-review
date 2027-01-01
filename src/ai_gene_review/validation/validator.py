@@ -69,7 +69,7 @@ from ai_gene_review.validation.uniprot_quote_source import (
     validate_uniprot_quote_sources,
 )
 from ai_gene_review.validation.goa_support import validate_goa_support
-from ai_gene_review.validation.lrv_upgrade_baseline import baseline_note, baselined_cause
+from ai_gene_review.validation.quote_check import validate_quote_sources_exist
 from ai_gene_review.validation.tree_evidence import check_tree_evidence
 from ai_gene_review.validation.obsolete_authored_terms import (
     build_label_lookup,
@@ -262,12 +262,6 @@ def validate_reference_finding_supporting_text(
                 suggestion = (
                     "Replace the quote with an exact substring from the cached publication"
                 )
-            # A failure listed in the linkml-reference-validator 0.9 upgrade baseline
-            # is a warning for its grace period; the baseline only shrinks.
-            cause = baselined_cause(path, reference_id, supporting_text)
-            if cause is not None:
-                severity = ValidationSeverity.WARNING
-                message += baseline_note(cause)
             report.add_issue(
                 severity,
                 f"{prefix} for {reference_id}: {message}",
@@ -430,9 +424,10 @@ def validate_gene_review(
         )
         # Local sources need no network, so this runs even when reference
         # validation is off (validate-all's best-practices pass): the external
-        # validator skips file: and Reactome: quotes entirely.
-        validate_local_source_quotes(data, report, yaml_file_path)
-        validate_uniprot_quote_sources(data, report, yaml_file=yaml_file_path)
+        # validator does not read file: and Reactome: quotes.
+        validate_local_source_quotes(data, report)
+        validate_quote_sources_exist(data, report)
+        validate_uniprot_quote_sources(data, report)
         validate_record_sections(data, report)
         validate_goa_support(data, report, yaml_file_path)
         validate_statement_defects(data, report)
@@ -558,8 +553,9 @@ def check_best_practices_rules(
     if check_ontology and yaml_file is not None:
         check_ec_class_consistency(data, report, Path(yaml_file), go_term_ecs())
         # GO restricts intracellular terms to cellular organisms; a viral protein's
-        # location is stated with the host-cell terms (projects/CYTOPLASM.md).
-        check_viral_host_terms(data, report, Path(yaml_file), go_viral_lookup())
+        # location is stated with the host-cell terms (projects/CYTOPLASM.md). The
+        # factory is passed uncalled: the GO lookup is built only for a viral review.
+        check_viral_host_terms(data, report, Path(yaml_file), go_viral_lookup)
     if has_paint_losses(data):
         from ai_gene_review.validation.module_validator import load_paint_index
 

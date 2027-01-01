@@ -18,7 +18,7 @@ PTN000246517; P56706 is inside the clade and among the GO:0005576/GO:0060070 IBD
 ## Pathway assignment
 - Primarily CANONICAL (GO:0060070): Wnt-Frizzled interaction mapping and beta-catenin reporter
   activity [PMID:28733458]; activates canonical signaling in hippocampal neurons increasing
-  presynaptic inputs [PMID:18986540 "Wnt7a and Wnt7b activate canonical signaling"]; cortical
+  presynaptic inputs [source: PMID:18986540 "Wnt7a and Wnt7b activate canonical signaling"]; cortical
   progenitor maturation with Wnt7a [PMID:12843296]. UniProt/ISS canonical + CNS angiogenesis/BBB
   via RECK [PMID:30026314].
 - PCP (GO:0060071) and JNK cascade are carried as ISS/IBA; real but non-core for this

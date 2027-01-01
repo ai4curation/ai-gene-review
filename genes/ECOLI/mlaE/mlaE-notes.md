@@ -7,26 +7,21 @@
 
 ## Identity and topology
 - MlaE (YrbE) is the 260-residue integral inner-membrane permease (TMD) of the MlaFEDB ABC transporter;
-  member of the MlaE permease family (Pfam PF02405; NCBIfam TIGR00056) [file:ECOLI/mlaE/mlaE-uniprot.txt
-  "Belongs to the MlaE permease family."].
+  member of the MlaE permease family (Pfam PF02405; NCBIfam TIGR00056) [source: file:ECOLI/mlaE/mlaE-uniprot.txt "Belongs to the MlaE permease family."].
 - Inner-membrane location: global topology mapping placed the C terminus in the cytoplasm
   [PMID:15919996, abstract only]; UniProt "Cell inner membrane {ECO:0000269|PubMed:15919996".
   Membrane proteomics of an E. coli K-12 inner-membrane fraction [PMID:17309111, abstract only].
 
 ## Complex
-- MlaF, MlaE, MlaD and MlaB form a stable complex [PMID:27529189 "We conclude that MlaF, MlaE, MlaD and
-  MlaB form a stable complex."]; stoichiometry MlaF2E2D6B2.
+- MlaF, MlaE, MlaD and MlaB form a stable complex [source: PMID:27529189 "We conclude that MlaF, MlaE, MlaD and MlaB form a stable complex."]; stoichiometry MlaF2E2D6B2.
 - Cryo-EM: "A homohexameric ring of MCE domains from MlaD sits atop the periplasmic end of MlaE like a
   crown." [PMID:33236984]. MlaE is distantly related to the TMDs of LptFG / MacB and ABCA/ABCG.
 - MlaD modulates complex ATPase "via its interaction with MlaE" [PMID:27529189].
 
 ## Substrate binding (key MF evidence)
-- [PMID:33236984 "Additional density was apparent in the outward-open pocket of MlaE, which is the right
-  size and shape to accommodate two diacyl phospholipids"].
-- In vivo photocrosslinking with BPA at pocket residues: [PMID:33236984 "Thus, the phospholipid-binding
-  site observed in our MlaFEDB structure is occupied by phospholipids in vivo."]
-- Continuous pathway: [PMID:33236984 "A continuous transport pathway extends from the MlaE
-  substrate-binding site, through the channel of MlaD, and into the periplasm."]
+- [source: PMID:33236984 "Additional density was apparent in the outward-open pocket of MlaE, which is the right size and shape to accommodate two diacyl phospholipids"].
+- In vivo photocrosslinking with BPA at pocket residues: [source: PMID:33236984 "Thus, the phospholipid-binding site observed in our MlaFEDB structure is occupied by phospholipids in vivo."]
+- Continuous pathway: [source: PMID:33236984 "A continuous transport pathway extends from the MlaE substrate-binding site, through the channel of MlaD, and into the periplasm."]
 - Tang et al. 2021 [PMID:33199922, abstract only] also solved E. coli MlaFEDB with phospholipid bound
   and built a proteoliposome MlaFEDB/MlaC/MlaA-OmpF transport system.
 

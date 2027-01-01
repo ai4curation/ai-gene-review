@@ -89,9 +89,7 @@ was retired; its Falcon deep research was moved here unchanged as
 ### Identity of D9J262 (corrects both earlier reviews and the deep research)
 - D9J262 (D9J262_9ARCH) is a 208-aa **fragment** from environmental clone
   SF_AOA_C12 (UniProt `RC   STRAIN=SF_AOA_C12`), sequenced in a shrimp
-  aquaculture biofilter survey [PMID:22775980 "Analysis of bacterial and archaeal
-  amoA gene sequences revealed that most ammonia oxidizers were related to
-  Nitrosomonas marina and Nitrosopumilus maritimus."]. It is assigned to the
+  aquaculture biofilter survey [source: PMID:22775980 "Analysis of bacterial and archaeal amoA gene sequences revealed that most ammonia oxidizers were related to Nitrosomonas marina and Nitrosopumilus maritimus."]. It is assigned to the
   species-level taxon 338192, not to strain SCM1.
 - The deep research equates D9J262 with SCM1 locus Nmar_1500. That is wrong:
   Nmar_1500 is UniProt A9A4U2 (A9A4U2_NITMS, 216 aa; UniProt REST query for
@@ -113,15 +111,11 @@ was retired; its Falcon deep research was moved here unchanged as
   (AMOA_NITEU) carries GO:0018597 by EXP (PMID:19453274) and GO:0004497 by
   IDA/IMP in QuickGO (2026-10-15). The activity belongs to the complex; the
   catalytic copper site has not been assigned to a subunit
-  [PMID:36721060 "no structural studies have been successfully carried out for
-  any AMO complex, bacterial or archaeal"].
+  [source: PMID:36721060 "no structural studies have been successfully carried out for any AMO complex, bacterial or archaeal"].
 - **Membrane** (both: NEW GO:0016020) -> **NEW GO:0005886 plasma membrane**
   (ISS). Five Phobius TM helices; AMO subunits are among the most abundant
-  membrane-fraction proteins in AOA [PMID:36721060 "AMO subunits (AmoA, AmoB,
-  and AmoC) were among the most abundant proteins (22% of iBAQ normalized
-  intensity) detected overall in these membrane fractions."]; AOA have one cell
-  membrane plus S-layer [PMID:36721060 "rely on a proteinaceous S-layer rather
-  than an outer membrane to create a pseudo-periplasmic space"]. Q04507 has
+  membrane-fraction proteins in AOA [source: PMID:36721060 "AMO subunits (AmoA, AmoB, and AmoC) were among the most abundant proteins (22% of iBAQ normalized intensity) detected overall in these membrane fractions."]; AOA have one cell
+  membrane plus S-layer [source: PMID:36721060 "rely on a proteinaceous S-layer rather than an outer membrane to create a pseudo-periplasmic space"]. Q04507 has
   plasma membrane by EXP.
 - **GO:0019329 ammonia oxidation** and **GO:0019409 aerobic respiration, using
   ammonia as electron donor** (amoA: NEW, NAS, no reference) -> **dropped**.
@@ -139,8 +133,7 @@ was retired; its Falcon deep research was moved here unchanged as
   does not split processes by taxon. Replaced by a proposed CC term "ammonia
   monooxygenase complex" (parent GO:1990204 oxidoreductase complex, analogous
   to GO:0015050 methane monooxygenase complex), supported by the AmoABCXYZ
-  composition [PMID:36721060 "Besides the known AmoABC subunits and the earlier
-  predicted AmoX, two new protein subunits, AmoY and AmoZ, were identified."].
+  composition [source: PMID:36721060 "Besides the known AmoABC subunits and the earlier predicted AmoX, two new protein subunits, AmoY and AmoZ, were identified."].
 
 ### Citation problems in the earlier notes above
 The "Key Publications" list above cites PMIDs that resolve (PubMed esummary,

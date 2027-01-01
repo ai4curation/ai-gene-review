@@ -179,3 +179,26 @@ identify the ligands and their author chains independently of the paper abstract
 | B | Q8IDW0 | MG (E) | TPP (F) |
 
 MG denotes MAGNESIUM ION and TPP denotes THIAMINE DIPHOSPHATE in the deposition.
+
+## LytB placement in the live PTHR30426 tree, 2026-12-30
+
+Run `python3 -I paint_node_placement.py PTHR30426 --targets Q8I295 P62623` from this directory.
+The script compares the live PANTHER tree with the three IBD entries in the committed
+PTHR30426 PAINT table. Its output on this date was:
+
+```text
+## PTHR30426
+
+- root node: PTN000764787 (taxonomic_range LUCA); leaves: 31
+
+| node | in tree | type | event | taxonomic range | leaves | subfamilies (leaf count) | terms |
+|---|---|---|---|---|---|---|---|
+| PTN000764789 | yes | INTERNAL | SPECIATION | Eubacteria | 29 | PTHR30426:SF0 (29) | GO:0005829,GO:0051745,GO:0019288 |
+
+- target Q8I295 (LytB, Plasmodium falciparum, PTHR30426:SF1): annotated ancestors none
+- target P62623 (ispH, Escherichia coli, PTHR30426:SF0): annotated ancestors PTN000764789
+```
+
+The live tree labels the parasite leaf SF1. The [cached UniProt record](../../../genes/PLAF7/LytB/LytB-uniprot.txt)
+assigns Q8I295 to SF0, the sole subfamily in the [cached family metadata](../../../interpro/panther/PTHR30426/PTHR30426-metadata.yaml).
+The two target lines above establish which leaf inherits the bacterial annotations independently of those subfamily labels.

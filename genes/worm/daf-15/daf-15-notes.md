@@ -5,10 +5,10 @@
 
 ## Evidence notes
 
-- DAF-15 = Raptor ortholog [PMID:15253933 "The daf-15 (raptor) and let-363 (CeTOR) mutants shift metabolism to accumulate fat, and raptor mutations extend adult life span."]
-- TORC1 membership in worm [PMID:18804378 "C. elegans possesses homologues of TOR complex 1 (TORC1) components, including TOR kinase (let-363 [21]), Raptor (daf-15; [15]) and LST8"]
-- Functional TORC1 activation through DAF-15 fusion [PMID:23705068 "We fused a 22-amino acid fragment of the C-terminal end of rap-1 to the C-terminal end of daf-15 and named it daf-15::rap-1(22)."; "This indicates that hyperactivation of TORC1 was sufficient to support L1 growth in mmBCFA-depleted animals."]
-- Lifespan IGI: let-363+daf-15 RNAi from L4 extends lifespan, pha-4 dependent [PMID:18804378 "Reduction of let-363 and daf-15 together led to a statistically-significant increase in lifespan in 3/4 experiments"].
+- DAF-15 = Raptor ortholog [source: PMID:15253933 "The daf-15 (raptor) and let-363 (CeTOR) mutants shift metabolism to accumulate fat, and raptor mutations extend adult life span."]
+- TORC1 membership in worm [source: PMID:18804378 "C. elegans possesses homologues of TOR complex 1 (TORC1) components, including TOR kinase (let-363 [21]), Raptor (daf-15; [15]) and LST8"]
+- Functional TORC1 activation through DAF-15 fusion [source: PMID:23705068 "We fused a 22-amino acid fragment of the C-terminal end of rap-1 to the C-terminal end of daf-15 and named it daf-15::rap-1(22)."] [source: PMID:23705068 "This indicates that hyperactivation of TORC1 was sufficient to support L1 growth in mmBCFA-depleted animals."]
+- Lifespan IGI: let-363+daf-15 RNAi from L4 extends lifespan, pha-4 dependent [source: PMID:18804378 "Reduction of let-363 and daf-15 together led to a statistically-significant increase in lifespan in 3/4 experiments"].
 - Dauer IMP: daf-15(m81) dauer-like larvae [PMID:3350212, abstract only].
 
 ## Decisions

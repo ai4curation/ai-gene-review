@@ -23,15 +23,12 @@ through serine/threonine-kinase receptors and SMAD2/3.
 NODAL signals through the activin type I and type II serine/threonine-kinase
 receptors, and uniquely requires the EGF-CFC co-receptor Cripto (TDGF1)/Cryptic:
 
-- [PMID:21656830 "Nodal, like activins, binds as a dimer to type I (ALK4/ActRIB) and
-  type II serine-threonine kinase receptors (ActRIIA or ActRIIB) and triggers
-  downstream phosphorylation of Smad2 and Smad3"]. Type I receptors ALK4 (ACVR1B)
+- [source: PMID:21656830 "Nodal, like activins, binds as a dimer to type I (ALK4/ActRIB) and type II serine-threonine kinase receptors (ActRIIA or ActRIIB) and triggers downstream phosphorylation of Smad2 and Smad3"]. Type I receptors ALK4 (ACVR1B)
   and ALK7 (ACVR1C); type II ActRIIA/ActRIIB (ACVR2A/ACVR2B).
-- [PMID:21656830 "Nodal is unique among the TGFβ superfamily, because it requires
-  co-receptors from the EGF-CFC family to potentiate activin receptor signaling"]
+- [source: PMID:21656830 "Nodal is unique among the TGFβ superfamily, because it requires co-receptors from the EGF-CFC family to potentiate activin receptor signaling"]
   (Cripto-1 / Cryptic).
-- [PMID:15150278 "ALK7 is a type I receptor for Nodal"]; and
-  [PMID:21356369 "Nodal signals through activin receptor-like kinase 7"].
+- [source: PMID:15150278 "ALK7 is a type I receptor for Nodal"]; and
+  [source: PMID:21356369 "Nodal signals through activin receptor-like kinase 7"].
 
 The activin type I receptors (ALK4/ALK7) are signalling Ser/Thr-kinase receptors,
 so the two GO:0070698 "type I activin receptor binding" rows are receptor-specific
@@ -58,7 +55,7 @@ second ligand MF, as in TGFB1.
 
 - [PMID:21116837] annotates cytokine activity (IDA) and nodal signaling pathway
   (IDA) on the gene (glioma knockdown/overexpression study).
-- [PMID:21159651 "the embryonic morphogen Nodal"] — NAS basis for morphogen activity.
+- [source: PMID:21159651 "the embryonic morphogen Nodal"] — NAS basis for morphogen activity.
 
 ## Developmental and disease roles (downstream / non-core for a ligand)
 
@@ -70,24 +67,17 @@ second ligand MF, as in TGFB1.
   G260R, R275C, V284F all "decrease in signal transduction"). These are the signature
   developmental outcomes of nodal signalling but are downstream of the ligand's core
   MF, so KEEP_AS_NON_CORE (mirrors TGFB1's treatment of developmental programs).
-- **Endoderm / pluripotency**: [PMID:21741376 "Endoderm commitment is controlled by
-  the TGF-β superfamily member, Nodal, which utilizes the transcription factors,
-  SMAD2/3, SMAD4 and FOXH1, to drive target gene expression"] → GO:0035987 endodermal
-  cell differentiation, GO:0048382, GO:0060391, GO:0045944. [PMID:21630377
-  "Activin/Nodal signaling is necessary to maintain pluripotency of human embryonic
-  stem cells (hESCs) and to induce their differentiation toward endoderm"] →
+- **Endoderm / pluripotency**: [source: PMID:21741376 "Endoderm commitment is controlled by the TGF-β superfamily member, Nodal, which utilizes the transcription factors, SMAD2/3, SMAD4 and FOXH1, to drive target gene expression"] → GO:0035987 endodermal
+  cell differentiation, GO:0048382, GO:0060391, GO:0045944. [source: PMID:21630377 "Activin/Nodal signaling is necessary to maintain pluripotency of human embryonic stem cells (hESCs) and to induce their differentiation toward endoderm"] →
   GO:2000036 regulation of stem cell population maintenance (TAS).
-- **Placenta / trophoblast**: [PMID:15150278 "Nodal, acting through ALK7 and Smad2/3,
-  inhibits proliferation and induces apoptosis in human trophoblast cells"] →
+- **Placenta / trophoblast**: [source: PMID:15150278 "Nodal, acting through ALK7 and Smad2/3, inhibits proliferation and induces apoptosis in human trophoblast cells"] →
   GO:0097190 apoptotic signaling pathway, GO:1901383 neg reg chorionic trophoblast
-  proliferation. [PMID:21356369 "Overexpression of Nodal or constitutively active
-  ALK7 decreased cell migration and invasion"] → GO:1901164 neg reg trophoblast
+  proliferation. [source: PMID:21356369 "Overexpression of Nodal or constitutively active ALK7 decreased cell migration and invasion"] → GO:1901164 neg reg trophoblast
   migration, GO:0001890 placenta development.
 - **Cancer reactivation (tumour context, non-core)**: glioma angiogenesis/VEGF
-  [PMID:21116837 "knockdown of Nodal suppresses glioma angiogenesis by inhibition of
-  VEGF"] → GO:0045766 pos reg angiogenesis, GO:0010575 pos reg VEGF production,
+  [source: PMID:21116837 "knockdown of Nodal suppresses glioma angiogenesis by inhibition of VEGF"] → GO:0045766 pos reg angiogenesis, GO:0010575 pos reg VEGF production,
   GO:0070374 pos reg ERK1/ERK2 cascade, GO:0022409 pos reg cell-cell adhesion.
-  Prostate [PMID:21656830 "Nodal attenuated AR signaling"] → GO:0060766 neg reg
+  Prostate [source: PMID:21656830 "Nodal attenuated AR signaling"] → GO:0060766 neg reg
   androgen receptor signaling, GO:0050679 pos reg epithelial cell proliferation.
 
 ## Annotation plan summary

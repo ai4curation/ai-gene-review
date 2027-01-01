@@ -20,7 +20,8 @@ Overrides (the review departs from the projection):
   GENERAL    TOO_GENERAL
 
 Kept:
-  AGREE      ACCEPT or KEEP_AS_NON_CORE, and no contributes_to row for the term
+  AGREE      ACCEPT or KEEP_AS_NON_CORE, where either the row itself is contributes_to or no
+             contributes_to row exists for the term
   REFINE     MODIFY to a descendant (the projection is true but general)
   BOTH_RELATIONS
              ACCEPT or KEEP_AS_NON_CORE, while another row for the same term (from GOA or

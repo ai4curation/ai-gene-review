@@ -2,8 +2,8 @@
 
 ## Identity
 - Small non-catalytic GatC subunit of mitochondrial GatCAB (human GATC ortholog).
-  [file:DROME/GatC/GatC-uniprot.txt "This subunit probably forms a belt"].
-- Named in [PMID:26761199 "CG5463 and CG33649 genes – we propose to name the latter two GatB and GatC, respectively"].
+  [source: file:DROME/GatC/GatC-uniprot.txt "This subunit probably forms a belt"].
+- Named in [source: PMID:26761199 "CG5463 and CG33649 genes – we propose to name the latter two GatB and GatC, respectively"].
 - No fly experimental data.
 
 ## Decisions
@@ -14,4 +14,4 @@
   (comparator check via QuickGO), so the core function lists complex + process only.
 
 ## Deep research (falcon)
-- GatC is the predicted non-catalytic assembly subunit: [file:DROME/GatC/GatC-deep-research-falcon.md "rather than an independently acting glutaminyl-tRNA synthetase"].
+- GatC is the predicted non-catalytic assembly subunit: [source: file:DROME/GatC/GatC-deep-research-falcon.md "rather than an independently acting glutaminyl-tRNA synthetase"].

@@ -11,10 +11,10 @@ structure) is not cached.
   (IPR012727); PANTHER PTHR13847:SF289 (GLYCINE OXIDASE).
 
 ## Function
-- Oxidative deamination [PMID:11744710 "it has been clearly shown that GO catalyzes the oxidative deamination of primary and secondary amines"].
-- Substrates [PMID:9827558 "This protein effectively catalyzed the oxidation of sarcosine (N-methylglycine), N-ethylglycine and glycine."]; Km 46-81 mM for D-proline/D-alanine (UniProt kinetics).
-- Thiamine role [PMID:12627963 "we demonstrate that ThiO is required for the biosynthesis of the thiazole moiety of thiamin pyrophosphate"]; disruption -> thiazole auxotrophy (UniProt DISRUPTION PHENOTYPE).
-- Physiological substrate glycine [PMID:19864430 "more active on glyphosate than on the physiological substrate glycine"].
+- Oxidative deamination [source: PMID:11744710 "it has been clearly shown that GO catalyzes the oxidative deamination of primary and secondary amines"].
+- Substrates [source: PMID:9827558 "This protein effectively catalyzed the oxidation of sarcosine (N-methylglycine), N-ethylglycine and glycine."]; Km 46-81 mM for D-proline/D-alanine (UniProt kinetics).
+- Thiamine role [source: PMID:12627963 "we demonstrate that ThiO is required for the biosynthesis of the thiazole moiety of thiamin pyrophosphate"]; disruption -> thiazole auxotrophy (UniProt DISRUPTION PHENOTYPE).
+- Physiological substrate glycine [source: PMID:19864430 "more active on glyphosate than on the physiological substrate glycine"].
 - Note conflict: PMID:26875494 (P. putida paper) states B. subtilis ThiO prefers D-proline; the B. subtilis
   kinetics (Km 46 mM D-proline vs ~1 mM glycine) do not support that as a physiological preference.
 

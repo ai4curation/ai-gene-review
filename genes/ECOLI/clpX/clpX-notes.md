@@ -11,30 +11,30 @@ CACAO papers (PMID:21317324, PMID:11278349) on 2026-10-29 but returned only a
 
 - ClpX is the AAA+ unfoldase / specificity subunit of the ClpXP protease. It was first
   purified as a lambda O-degrading activity together with ClpP
-  [PMID:8226769 "These results suggest that ClpX protein directs ClpP protease to specific substrates."].
+  [source: PMID:8226769 "These results suggest that ClpX protein directs ClpP protease to specific substrates."].
 - Hexameric ring, stabilised by ATP; ClpP double heptamer docked by one or two ClpX rings
-  [PMID:9575205 "ClpX subunits (Mr 46, 000) associate to form a six-membered ring (Mr approximately 280, 000) that is stabilized by binding of ATP or nonhydrolyzable analogs of ATP."].
+  [source: PMID:9575205 "ClpX subunits (Mr 46, 000) associate to form a six-membered ring (Mr approximately 280, 000) that is stabilized by binding of ATP or nonhydrolyzable analogs of ATP."].
 - ClpX binding increases ClpP peptidase activity (activator role)
-  [PMID:9575205 "ClpX and ClpA interactions with ClpP result in structurally analogous complexes and induce similar conformational changes that affect the accessibility and the catalytic efficiency of ClpP active sites."].
+  [source: PMID:9575205 "ClpX and ClpA interactions with ClpP result in structurally analogous complexes and induce similar conformational changes that affect the accessibility and the catalytic efficiency of ClpP active sites."].
 - N-terminal C4 zinc-binding domain; Zn(II) required for oligomerisation, ClpP binding
-  and proteolysis [PMID:11278349 "ClpX, free of Zn(II), cannot oligomerize, bind to ClpP, or participate in ClpXP-dependent proteolysis."].
+  and proteolysis [source: PMID:11278349 "ClpX, free of Zn(II), cannot oligomerize, bind to ClpP, or participate in ClpXP-dependent proteolysis."].
 - Mechanical unfolding: ATP consumption scales with substrate stability
-  [PMID:12941278 "endows ClpX with a robust unfolding activity required for its biological roles in degradation and complex disassembly."];
+  [source: PMID:12941278 "endows ClpX with a robust unfolding activity required for its biological roles in degradation and complex disassembly."];
   optical-trap observation of unfolding by ClpX alone and ClpXP
-  [PMID:21529717 "We report direct observations of mechanical, force-induced protein unfolding by the ClpX unfoldase from E. coli, alone, and in complex with the ClpP peptidase."].
+  [source: PMID:21529717 "We report direct observations of mechanical, force-induced protein unfolding by the ClpX unfoldase from E. coli, alone, and in complex with the ClpP peptidase."].
 - Asymmetric hexamer structures, nucleotide-loadable/unloadable subunits
   [PMID:19914167; PMID:23622246; PMID:25866879].
 
 ## Substrates and adaptors
 
 - SsrA-tagged proteins degraded by ClpXP and ClpAP in vitro with purified components
-  [PMID:9573050 "required a substrate with a wild-type SsrA tail, the presence of both ClpP and either ClpA or ClpX, and ATP."].
+  [source: PMID:9573050 "required a substrate with a wild-type SsrA tail, the presence of both ClpP and either ClpA or ClpX, and ATP."].
 - SspB adaptor docks via its disordered C-terminal peptide
-  [PMID:14536075 "A synthetic peptide containing the 10 C-terminal residues of SspB binds ClpX, stimulates its ATPase activity"].
+  [source: PMID:14536075 "A synthetic peptide containing the 10 C-terminal residues of SspB binds ClpX, stimulates its ATPase activity"].
 - RseA(1-108) degradation releases sigma-E (extracytoplasmic stress)
-  [PMID:15371343 "ClpXP functions in concert with SspB to efficiently recognize and degrade RseA(1-108), and thereby releases sigma(E)."].
+  [source: PMID:15371343 "ClpXP functions in concert with SspB to efficiently recognize and degrade RseA(1-108), and thereby releases sigma(E)."].
 - FtsZ is a substrate; ClpX N-domain recognises polymers [PMID:19541655];
-  genetic interplay with division mutants [PMID:21317324 "Our results demonstrate that ClpXP modulates division in cells lacking MinC by a mechanism that requires ATP-dependent degradation."].
+  genetic interplay with division mutants [source: PMID:21317324 "Our results demonstrate that ClpXP modulates division in cells lacking MinC by a mechanism that requires ATP-dependent degradation."].
 - UvrA degraded by ClpXP after UV recovery [PMID:19183285].
 
 ## CACAO rows (assigned_by CACAO)

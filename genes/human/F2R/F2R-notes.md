@@ -5,8 +5,7 @@ F2RL1, F2RL2 and F2RL3. 110 GOA rows. Research by hand.
 
 ## Core function
 
-[UniProtKB:P25116 "FUNCTION: High affinity receptor that binds the activated thrombin, leading to calcium
-release from intracellular stores (PubMed:1672265, PubMed:8136362)."]
+[source: file:human/F2R/F2R-uniprot.txt "FUNCTION: High affinity receptor that binds the activated thrombin, leading to calcium release from intracellular stores (PubMed:1672265, PubMed:8136362)."]
 
 PAR1 is the prototype and the *high-affinity* thrombin receptor: it carries a hirudin-like sequence that
 binds thrombin's exosite I, which is exactly what PAR4 lacks and why PAR4 needs far more thrombin. Thrombin

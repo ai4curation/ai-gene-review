@@ -8,10 +8,10 @@ heptosyltransferase mutant", 2026-11-05) returned no hits (search service failin
 ## Function
 
 - Cloned by complementing a Salmonella waaC mutant with a PAO1 library
-  [PMID:9171387 "Two plasmids, pCOREc1 and pCOREc2, which restored smooth LPS production in the waaC mutant, were isolated."].
+  [source: PMID:9171387 "Two plasmids, pCOREc1 and pCOREc2, which restored smooth LPS production in the waaC mutant, were isolated."].
 - 53% identity to Salmonella WaaC; 40-kDa product seen by maxicell expression; chromosomal knockouts
   could not be isolated (only merodiploids), suggesting the gene is needed for viability in PAO1
-  [PMID:9171387 "Despite multiple attempts to isolate true knockout mutants, all transconjugants were identified as merodiploids."].
+  [source: PMID:9171387 "Despite multiple attempts to isolate true knockout mutants, all transconjugants were identified as merodiploids."].
 - UniProt (by similarity to E. coli WaaC P24173): adds the first heptose to Kdo2-lipid A, EC 2.4.99.23;
   peripheral inner-membrane protein, cytoplasmic side. Family: GT9; NCBIfam TIGR02193 heptsyl_trn_I;
   InterPro IPR011908 LipoPS_heptosylTferase-I.

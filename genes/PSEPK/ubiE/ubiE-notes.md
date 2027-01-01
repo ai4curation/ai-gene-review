@@ -5,8 +5,7 @@
 No Perplexity/Falcon/OpenAI deep research (no provider keys); OpenScientist gene and pathway
 reports read. Reviewed UniProt entry (HAMAP MF_01813). No KT2440 experiment.
 
-- E. coli: [PMID:9045837 "provide evidence that it is required for the C methylation reactions
-  in both ubiquinone and menaquinone biosynthesis."]
+- E. coli: [source: PMID:9045837 "provide evidence that it is required for the C methylation reactions in both ubiquinone and menaquinone biosynthesis."]
 - KT2440 has no menaquinone pathway: project pathway report "not present in KT2440 (proteome
   searches for *menA* and *menD* return zero hits)". Hence menaquinone biosynthesis REMOVE (with
   a UniProt source defect for the unconditional HAMAP rule) and demethylmenaquinone

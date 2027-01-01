@@ -12,11 +12,8 @@ Gs at the plasma membrane to stimulate adenylyl cyclase and cAMP signaling. UniP
 core function as "G protein-coupled receptor for catecholamines that couples to G(s) proteins to
 activate adenylate cyclase and cAMP-dependent pathway", and Mason et al. showed that the Arg389
 receptor variant has higher isoproterenol-stimulated adenylyl cyclase activity and enhanced Gs
-coupling [PMID:10212248 "maximal isoproterenol-stimulated levels were markedly higher for the
-Arg-389"; PMID:10212248 "consistent with enhanced coupling to Gs and increased adenylyl cyclase
-activation"]. Pak et al. further showed that agonist-activated beta1-AR signals through Gs alpha and
-cAMP to a directly associated CNrasGEF/RAPGEF2 PDZ protein [PMID:12391161 "the activation is
-transduced via Gsalpha and not via Gbetagamma"].
+coupling [source: PMID:10212248 "maximal isoproterenol-stimulated levels were markedly higher for the Arg-389"] [source: PMID:10212248 "consistent with enhanced coupling to Gs and increased adenylyl cyclase activation"]. Pak et al. further showed that agonist-activated beta1-AR signals through Gs alpha and
+cAMP to a directly associated CNrasGEF/RAPGEF2 PDZ protein [source: PMID:12391161 "the activation is transduced via Gsalpha and not via Gbetagamma"].
 
 The 680ad14200003171 GO-CAM uses ADRB1 with `GO:0004940` beta1-adrenergic receptor activity at the
 plasma membrane in `GO:0007189` adenylate cyclase-activating GPCR signaling. That activity agrees

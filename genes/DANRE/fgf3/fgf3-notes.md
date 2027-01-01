@@ -20,20 +20,20 @@
 
 ## Identity
 
-- 256 aa, signal peptide 1-18, secreted [file:DANRE/fgf3/fgf3-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
-  FGF7 subfamily with Fgf10 [PMID:23404108 "Fgf3 and Fgf10, the subject of this work, belong to the same subfamily, the FGF7 subfamily."].
-- lia (t24152) is the null allele used in most mutant work [PMID:15229178 "analyzing lia/fgf3 null mutants"].
+- 256 aa, signal peptide 1-18, secreted [source: file:DANRE/fgf3/fgf3-uniprot.txt "SUBCELLULAR LOCATION: Secreted"].
+  FGF7 subfamily with Fgf10 [source: PMID:23404108 "Fgf3 and Fgf10, the subject of this work, belong to the same subfamily, the FGF7 subfamily."].
+- lia (t24152) is the null allele used in most mutant work [source: PMID:15229178 "analyzing lia/fgf3 null mutants"].
   Other alleles: t26212 (PMID:24677486), t24149 (PMID:19823566).
 - The redundancy seen in the papers below is with fgf8a, fgf10a/fgf10b and fgf24. I did not check
   whether a teleost-duplicate fgf3 paralogue exists; none is used in any cited paper.
 
 ## Biochemistry
 
-- [PMID:8622866 "Receptor binding experiments indicate that ZFGF3 has a higher affinity for the IIIb rather than the IIIc isoform of FGFR2"]
-- [PMID:8622866 "These proteins associate strongly with the extracellular matrix but are quantitatively released into the culture medium in the presence of heparin"]
-- [PMID:8622866 "ZFGF3 shows a restricted mitogenic potential and a reduced transforming activity on NIH3T3 cells compared to XFGF3"]
-- In vivo receptors (genetic): [PMID:30681411 "Therefore, fgf3 likely signals via fgfr1a and fgfr2 receptors."]
-- MAPK: [PMID:15342476 "Fgf signals from r4, acting through the MapK pathway, then cooperate with Vhnf1 to activate val expression and subsequent r5 and r6 development."]
+- [source: PMID:8622866 "Receptor binding experiments indicate that ZFGF3 has a higher affinity for the IIIb rather than the IIIc isoform of FGFR2"]
+- [source: PMID:8622866 "These proteins associate strongly with the extracellular matrix but are quantitatively released into the culture medium in the presence of heparin"]
+- [source: PMID:8622866 "ZFGF3 shows a restricted mitogenic potential and a reduced transforming activity on NIH3T3 cells compared to XFGF3"]
+- In vivo receptors (genetic): [source: PMID:30681411 "Therefore, fgf3 likely signals via fgfr1a and fgfr2 receptors."]
+- MAPK: [source: PMID:15342476 "Fgf signals from r4, acting through the MapK pathway, then cooperate with Vhnf1 to activate val expression and subsequent r5 and r6 development."]
 - Preprint (not citable as PMID, not in YAML): Durdu et al. 2025, bioRxiv DOI 10.1101/2025.07.24.666518,
   report nuclear accumulation of Fgf3 in producing cells of the lateral line primordium and a
   cell-autonomous repressive role of the nuclear pool. Raised as a suggested question.
@@ -41,25 +41,25 @@
 ## Main developmental roles (with provenance)
 
 - Otic placode induction, with Fgf8:
-  [PMID:11437442 "Injection of fgf3-MO into ace/ace mutants causes much more severe reduction or complete loss of otic tissue."]
-  [PMID:12385757 "Joint inactivation of Fgf3 and Fgf8 by mutation or antisense-morpholino injection causes failure of placode formation and results in ear-less embryos"]
-  [PMID:14757644 "We demonstrate that localized misexpression of either Fgf3 or Fgf8 is sufficient to induce ectopic otic placodes and vesicles, even in embryos lacking Wnt8."]
-  fgf3 alone has a small otic effect [PMID:24677486 "Loss of fgf3 alone caused only 5% reduction in the size of the otic placode and vesicle"].
-- Otic patterning: [PMID:21831919 "In lia(-/-) (fgf3(-/-)) mutants, anterior otic character is reduced, but not lost altogether."]
-  [PMID:12399318 "Thus, the inner ear defects observed in val/val mutants appear to result from ectopic expression of fgf3 in the hindbrain."]
-  Utricular macula [PMID:17013878 "Otic expression of pax5 requires pax2a and fgf3, mutations in which cause vestibular defects, albeit by distinct mechanisms."]
-- Hindbrain r4 signalling centre: [PMID:12135921 "Two signaling molecules, FGF3 and FGF8, which are both expressed early in r4, are together required for the development of rhombomeres adjacent to r4, particularly r5 and r6."]
+  [source: PMID:11437442 "Injection of fgf3-MO into ace/ace mutants causes much more severe reduction or complete loss of otic tissue."]
+  [source: PMID:12385757 "Joint inactivation of Fgf3 and Fgf8 by mutation or antisense-morpholino injection causes failure of placode formation and results in ear-less embryos"]
+  [source: PMID:14757644 "We demonstrate that localized misexpression of either Fgf3 or Fgf8 is sufficient to induce ectopic otic placodes and vesicles, even in embryos lacking Wnt8."]
+  fgf3 alone has a small otic effect [source: PMID:24677486 "Loss of fgf3 alone caused only 5% reduction in the size of the otic placode and vesicle"].
+- Otic patterning: [source: PMID:21831919 "In lia(-/-) (fgf3(-/-)) mutants, anterior otic character is reduced, but not lost altogether."]
+  [source: PMID:12399318 "Thus, the inner ear defects observed in val/val mutants appear to result from ectopic expression of fgf3 in the hindbrain."]
+  Utricular macula [source: PMID:17013878 "Otic expression of pax5 requires pax2a and fgf3, mutations in which cause vestibular defects, albeit by distinct mechanisms."]
+- Hindbrain r4 signalling centre: [source: PMID:12135921 "Two signaling molecules, FGF3 and FGF8, which are both expressed early in r4, are together required for the development of rhombomeres adjacent to r4, particularly r5 and r6."]
 - Epibranchial placodes: induction with Fgf8 from cephalic mesoderm
-  [PMID:17215310 "zebrafish embryos mutant for fgf3 and fgf8 do not express early EB placode markers, including foxi1 and pax2a"];
-  neurogenesis from endoderm [PMID:16077091 "Using a morpholino knockdown approach, we find that fgf3 is required for the majority of placode cells to undergo neurogenesis."];
-  maturation with Fgf10a [PMID:24358375 "Expression analysis and mosaic rescue experiments demonstrate that Fgf3 signal is derived from the endoderm"].
+  [source: PMID:17215310 "zebrafish embryos mutant for fgf3 and fgf8 do not express early EB placode markers, including foxi1 and pax2a"];
+  neurogenesis from endoderm [source: PMID:16077091 "Using a morpholino knockdown approach, we find that fgf3 is required for the majority of placode cells to undergo neurogenesis."];
+  maturation with Fgf10a [source: PMID:24358375 "Expression analysis and mosaic rescue experiments demonstrate that Fgf3 signal is derived from the endoderm"].
 - Pituitary / hypothalamus:
-  [PMID:15229178 "Fgf3 signaling from the ventral diencephalon is required in a non-cell autonomous fashion to induce the expression of lim3, pit1 and other pituitary-specific genes in the underlying adenohypophyseal progenitor cells."]
-  [PMID:18514643 "hypomorphic FGF3 down-regulation induces specific defects of pars intermedia POMC cells while pomc, growth hormone and prolactin expression remain intact in the pars distalis"]
-  [PMID:31036752 "Using three different approaches for genetic manipulation, we identify Fgf3 as the main Fgf ligand critical for development of serotonergic as well as dopaminergic CSF-c cells and arginine vasopressin (avp)-expressing cells located in the posterior hypothalamus."]
-- Pharyngeal skeleton: [PMID:14651935 "Inhibition of Fgf3 results in the complete absence of cartilage elements that normally form in the third, fourth, fifth, and sixth pharyngeal arches, while those of the first, second, and seventh arches are largely unaffected."]
-- Lateral line: [PMID:18583612 "fgf3/10 signals localized to the leading zone are required for rosette formation, atoh1a expression, and primordium migration"];
-  neuromasts [PMID:30681411 "During both homeostasis and regeneration, proliferation is significantly increased in fgf3-/- neuromasts"].
+  [source: PMID:15229178 "Fgf3 signaling from the ventral diencephalon is required in a non-cell autonomous fashion to induce the expression of lim3, pit1 and other pituitary-specific genes in the underlying adenohypophyseal progenitor cells."]
+  [source: PMID:18514643 "hypomorphic FGF3 down-regulation induces specific defects of pars intermedia POMC cells while pomc, growth hormone and prolactin expression remain intact in the pars distalis"]
+  [source: PMID:31036752 "Using three different approaches for genetic manipulation, we identify Fgf3 as the main Fgf ligand critical for development of serotonergic as well as dopaminergic CSF-c cells and arginine vasopressin (avp)-expressing cells located in the posterior hypothalamus."]
+- Pharyngeal skeleton: [source: PMID:14651935 "Inhibition of Fgf3 results in the complete absence of cartilage elements that normally form in the third, fourth, fifth, and sixth pharyngeal arches, while those of the first, second, and seventh arches are largely unaffected."]
+- Lateral line: [source: PMID:18583612 "fgf3/10 signals localized to the leading zone are required for rosette formation, atoh1a expression, and primordium migration"];
+  neuromasts [source: PMID:30681411 "During both homeostasis and regeneration, proliferation is significantly increased in fgf3-/- neuromasts"].
 
 ## Reference problems found
 

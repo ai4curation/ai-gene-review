@@ -22,15 +22,10 @@ the review is self-documenting if that job lands late.
 The protein is RifI2, a divergent member of the shikimate dehydrogenase (SDH)
 structural family, kinetically distinct from the canonical biosynthetic AroE:
 
-- [PMID:23142411 "RifI2 exhibits much lower activity using shikimate as a substrate
-  than AroE, and a strong preference for NAD(+) instead of NADP(+) as a cofactor."]
-- [PMID:23142411 "Moreover, the enzyme has only trace activity using quinate, unlike
-  YdiB."] — so it is not the quinate-catabolic family member either.
-- [PMID:23142411 "Here, we have determined the crystal structure of an SDH homolog
-  belonging to the RifI class, a group of enzymes with proposed roles in antibiotic
-  biosynthesis."]
-- [file:PSEPK/PP_2608/PP_2608-uniprot.txt "X-RAY CRYSTALLOGRAPHY (2.15 ANGSTROMS) IN
-  COMPLEX WITH MN(2+) AND NAD(+)."] — PDB:4K28.
+- [source: PMID:23142411 "RifI2 exhibits much lower activity using shikimate as a substrate than AroE, and a strong preference for NAD(+) instead of NADP(+) as a cofactor."]
+- [source: PMID:23142411 "Moreover, the enzyme has only trace activity using quinate, unlike YdiB."] — so it is not the quinate-catabolic family member either.
+- [source: PMID:23142411 "Here, we have determined the crystal structure of an SDH homolog belonging to the RifI class, a group of enzymes with proposed roles in antibiotic biosynthesis."]
+- [source: file:PSEPK/PP_2608/PP_2608-uniprot.txt "X-RAY CRYSTALLOGRAPHY (2.15 ANGSTROMS) IN COMPLEX WITH MN(2+) AND NAD(+)."] — PDB:4K28.
 
 ## Curation reasoning
 
@@ -138,8 +133,6 @@ not a deletion request, because only the abstract of PMID:23142411 is cached her
   is kept normally.
 - The Mn(2+) question stays a `suggested_question`. Worth noting as context that the
   SDH-L paper tested Zn(2+), Ca(2+), Mg(2+) and Mn(2+) on HI0607 and found no rate
-  enhancement, and that EDTA had no effect [PMID:15735308 "EDTA did not affect the
-  reaction rate, indicating that there is no divalent metal dependence on the reaction
-  mechanism."]. That is a different protein and a different class, so it does not
+  enhancement, and that EDTA had no effect [source: PMID:15735308 "EDTA did not affect the reaction rate, indicating that there is no divalent metal dependence on the reaction mechanism."]. That is a different protein and a different class, so it does not
   settle the 4K28 sites, but it is consistent with the suspicion that they are
   crystallisation-derived.

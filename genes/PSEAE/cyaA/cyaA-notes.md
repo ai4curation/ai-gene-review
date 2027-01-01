@@ -8,14 +8,11 @@ cyclase class-I N-terminal", second, third and fourth regions).
 
 - Wolfgang et al. 2003 (abstract only; Dev Cell, not in PMC): microarray study
   of the TTSS regulon; mutants unable to make cAMP were profiled
-  [PMID:12586068 "Transcriptome analysis of mutants lacking the ability to
-  synthesize cAMP or the cAMP binding protein Vfr"]. The abstract does not name
+  [source: PMID:12586068 "Transcriptome analysis of mutants lacking the ability to synthesize cAMP or the cAMP binding protein Vfr"]. The abstract does not name
   cyaA; the PseudoCAP IMP rows for cyaA likely come from the cyaA cyaB double
   mutant, which I could not check.
 - Topal et al. 2012 (full text, PMC3269522): P. aeruginosa has three ACs
-  [PMID:22226839 "The two other P. aeruginosa ACs, CyaA and CyaB, belong to
-  Class I and III, respectively."]; CyaB dominates [PMID:22226839 "CyaB
-  activity indeed accounts for the majority of intracellular cAMP"]; "As yet,
+  [source: PMID:22226839 "The two other P. aeruginosa ACs, CyaA and CyaB, belong to Class I and III, respectively."]; CyaB dominates [source: PMID:22226839 "CyaB activity indeed accounts for the majority of intracellular cAMP"]; "As yet,
   the role of P. aeruginosa CyaA is unknown."
 - PubMed MCP and NCBI eutils returned errors on 2026-11-05; a Europe PMC search
   ("cyaA" AND "cyaB" AND aeruginosa) found no CyaA-focused biochemical paper.

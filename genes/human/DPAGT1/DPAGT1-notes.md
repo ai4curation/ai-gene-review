@@ -10,11 +10,11 @@ Review grounded in DPAGT1-uniprot.txt, DPAGT1-goa.tsv, and cached publications.
   assembly for N-linked glycosylation. On the cytosolic face of the ER membrane it
   transfers GlcNAc-1-P from UDP-GlcNAc onto dolichyl phosphate (Dol-P), yielding
   GlcNAc-PP-dolichol (Dol-PP-GlcNAc).
-  [PMID:29459785 "catalyzes the first and committed step of N-linked glycosylation on the cytosolic face of endoplasmic reticulum (ER) membrane"]
-  [PMID:30388443 "It catalyzes the transfer of an N-acetyl-D-glucosamine-1-phosphoryl unit (GlcNAc-1-P) from UDP-N-acetyl glucosamine (UDP-GlcNAc) onto dolichyl phosphate (Dol-P)"]
+  [source: PMID:29459785 "catalyzes the first and committed step of N-linked glycosylation on the cytosolic face of endoplasmic reticulum (ER) membrane"]
+  [source: PMID:30388443 "It catalyzes the transfer of an N-acetyl-D-glucosamine-1-phosphoryl unit (GlcNAc-1-P) from UDP-N-acetyl glucosamine (UDP-GlcNAc) onto dolichyl phosphate (Dol-P)"]
 - Mg2+-dependent; homodimer; 10 TM helices; inhibited competitively by tunicamycin
   (structural analog / competitor of UDP-GlcNAc). PDB structures 5LEV/5O5E/6BW5/6BW6/6FM9/6FWZ.
-  [PMID:29459785 "Magnesium is a required cofactor for GPT"]
+  [source: PMID:29459785 "Magnesium is a required cofactor for GPT"]
 - GO MF term used by GOA and for core_functions: GO:0003975
   "UDP-N-acetylglucosamine-dolichyl-phosphate N-acetylglucosaminephosphotransferase activity"
   (label confirmed current in local go.db).
@@ -82,5 +82,5 @@ This follow-up reproduces four additional words from the existing UniProt source
 
 - Row: GO:0005794 IEA is_active_in (GO_REF:0000107, Ensembl projection from mouse P42867). UNDECIDED changed to MARK_AS_OVER_ANNOTATED.
 - QuickGO (checked 2026-11-15): the donor is an MGI IPI is_active_in GO:0005794 on P42867 (Dpagt1), with Q8BH26 (Lyset/Tmem251), PMID:36074821, dated 2025-01-28. Mouse Gnptab (Q69ZN6) has no annotation from this paper.
-- PMID:36074821 (full main text cached) is about LYSET retaining the GNPTAB/GNPTG GlcNAc-1-phosphotransferase in the Golgi [PMID:36074821 "Our results support a model in which LYSET is essential for the activity of GlcNAc-1-phosphotransferase by binding to it and retaining it in the Golgi apparatus."]; DPAGT1 is never named. UniProt lists "Gnpta" as a synonym of mouse Dpagt1 (P42867) and of Gnptab (Q69ZN6). Probable name collision: recorded as a PROBABLE WRONG_GENE_PRODUCT source defect for MGI (candidate Q69ZN6). Supplement not read.
+- PMID:36074821 (full main text cached) is about LYSET retaining the GNPTAB/GNPTG GlcNAc-1-phosphotransferase in the Golgi [source: PMID:36074821 "Our results support a model in which LYSET is essential for the activity of GlcNAc-1-phosphotransferase by binding to it and retaining it in the Golgi apparatus."]; DPAGT1 is never named. UniProt lists "Gnpta" as a synonym of mouse Dpagt1 (P42867) and of Gnptab (Q69ZN6). Probable name collision: recorded as a PROBABLE WRONG_GENE_PRODUCT source defect for MGI (candidate Q69ZN6). Supplement not read.
 - DPAGT1 acts on the cytosolic face of the ER membrane [PMID:29459785]; no Golgi data on DPAGT1 itself.

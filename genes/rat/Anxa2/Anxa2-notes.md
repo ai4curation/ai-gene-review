@@ -6,12 +6,12 @@
 - Key rat paper PMID:19193640 (full text): Rat-1 R1LA29 cells; supports ruffle, cell
   cortex, macropinosome, Rab11-positive perinuclear vesicles (recycling endosome),
   and IMP for v-Src plasma membrane targeting
-  [PMID:19193640 "annexin 2 is absolutely required for the association of activated v-Src with this compartment"].
+  [source: PMID:19193640 "annexin 2 is absolutely required for the association of activated v-Src with this compartment"].
   The "positive regulation of fibroblast proliferation" IMP is based on
   anchorage-independent growth of v-Src transformed cells in soft agar, an indirect
   readout; marked as over-annotation rather than removed.
 - PMID:14734570: PI(4,5)P2 binding (recombinant protein; RBL cells for in vivo
-  co-localization) [PMID:14734570 "recombinant annexin 2 binds to phosphatidylinositol 4,5-bisphosphate"].
+  co-localization) [source: PMID:14734570 "recombinant annexin 2 binds to phosphatidylinositol 4,5-bisphosphate"].
 - Phospholipase A2 inhibitor annotations: classical annexin "lipocortin" activity is
   generally attributed to substrate (phospholipid) sequestration in vitro; treated as
   over-annotation.

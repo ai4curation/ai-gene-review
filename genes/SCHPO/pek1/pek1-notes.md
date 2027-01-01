@@ -25,13 +25,13 @@ NEUCR/mek-1 (Q7RYZ6). No ProtNLM2 output was consulted.
 
 ### Experimental evidence in S. pombe
 - Identified as MAPKK for Pmk1; unphosphorylated Pek1 inhibits, Mkh1-phosphorylated
-  Pek1 activates [PMID:10365961 "Mkh1, an upstream MAPKK kinase (MAPKKK), converts Pek1 from being an inhibitor to an activator."]
+  Pek1 activates [source: PMID:10365961 "Mkh1, an upstream MAPKK kinase (MAPKKK), converts Pek1 from being an inhibitor to an activator."]
 - Skh1 = Pek1; two-hybrid ternary complex Mkh1-Skh1-Spm1; identical deletion phenotypes;
-  Skh1-DD drives Spm1 Tyr phosphorylation [PMID:10591634 "We also show that HA-Spm1 is hyper-phosphorylated on tyrosine residues in cells co-expressing the activated HA-Skh1(DD) protein."]
+  Skh1-DD drives Spm1 Tyr phosphorylation [source: PMID:10591634 "We also show that HA-Spm1 is hyper-phosphorylated on tyrosine residues in cells co-expressing the activated HA-Skh1(DD) protein."]
 - Stress-induced Pmk1 activation fully Pek1-dependent; Pek1 cytoplasmic + septum
-  [PMID:16291757 "Mkh1 and Pek1 were also found at the septum"]
-- In vitro: purified Pek1-DD stimulates GST-Pmk1 [PMID:17881729 "The results clearly showed that the addition of purified Pek1 DD markedly stimulated the kinase activity of GST-Pmk1"]
-- Calcineurin/Ca2+ effects are Pmk1-dependent outputs [PMID:16928959 "Knockout of the pmk1 + gene also abolished the effect of Pek1 DD overexpression"]
+  [source: PMID:16291757 "Mkh1 and Pek1 were also found at the septum"]
+- In vitro: purified Pek1-DD stimulates GST-Pmk1 [source: PMID:17881729 "The results clearly showed that the addition of purified Pek1 DD markedly stimulated the kinase activity of GST-Pmk1"]
+- Calcineurin/Ca2+ effects are Pmk1-dependent outputs [source: PMID:16928959 "Knockout of the pmk1 + gene also abolished the effect of Pek1 DD overexpression"]
 - TEY sites T186/Y188 of Pmk1 [PMID:35049972 review].
 
 ### Established in S. pombe vs inferred

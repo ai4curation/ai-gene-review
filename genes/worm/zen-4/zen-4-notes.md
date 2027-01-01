@@ -10,10 +10,9 @@
 ## Key decisions
 
 - Motor MF: PMID:25875822 shows ZEN-4 alone moves to plus ends and glides microtubules
-  ["Both Z601mAG and Z601mAG/C120 move to the plus end."]. So the IEA motor rows are MODIFIED
+  [source: PMID:25875822 "Both Z601mAG and Z601mAG/C120 move to the plus end."]. So the IEA motor rows are MODIFIED
   to plus-end-directed microtubule motor activity (GO:0008574), which is the core MF.
-- Antiparallel bundling needs CYK-4 ["In vitro, neither MKLP1 alone nor CYK4 alone can
-  efficiently bundle microtubules."]: bundling is a complex-level activity; represented as
+- Antiparallel bundling needs CYK-4 [source: PMID:25875822 "In vitro, neither MKLP1 alone nor CYK4 alone can efficiently bundle microtubules."]: bundling is a complex-level activity; represented as
   centralspindlin complex (NEW, GO:0097149) plus microtubule binding, and BP mitotic spindle
   midzone assembly.
 - Mitotic cytokinesis (GO:0000281) is absent from GOA; added as NEW IMP from PMID:9693365.

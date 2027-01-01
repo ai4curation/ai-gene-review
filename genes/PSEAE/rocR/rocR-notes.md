@@ -7,21 +7,15 @@ RocR is a 392-aa response regulator with an N-terminal receiver (REC) domain
 RocS1-RocR-RocA1 (SadARS) system.
 
 - Purified RocR hydrolyses c-di-GMP by a Mg2+-assisted general-base mechanism
-  [PMID:18344366 "RocR, an EAL domain protein that regulates the expression of
-  virulence genes and biofilm formation in Pseudomonas aeruginosa PAO-1, catalyzes
-  the hydrolysis of cyclic di-GMP by using a general base-catalyzed mechanism with
-  the assistance of Mg(2+) ion"]. UniProt records Km 3.2 uM and kcat 0.67/s, and
+  [source: PMID:18344366 "RocR, an EAL domain protein that regulates the expression of virulence genes and biofilm formation in Pseudomonas aeruginosa PAO-1, catalyzes the hydrolysis of cyclic di-GMP by using a general base-catalyzed mechanism with the assistance of Mg(2+) ion"]. UniProt records Km 3.2 uM and kcat 0.67/s, and
   no activity on cAMP or cGMP.
 - Loop 6 of the EAL domain and the D56 phosphorylation site modulate activity
-  [PMID:19376848 "the catalytic activity of RocR was affected by mutating the
-  putative phosphorylation site (D56N) in the phosphoreceiver domain"].
+  [source: PMID:19376848 "the catalytic activity of RocR was affected by mutating the putative phosphorylation site (D56N) in the phosphoreceiver domain"].
 - The crystal structure (R286W mutant) is an unusual tetramer, and RocR is
-  tetrameric in solution [PMID:22753070 "a finding consistent with the observation
-  that RocR forms tetramers in solution"]. RocR has no predicted transmembrane
+  tetrameric in solution [source: PMID:22753070 "a finding consistent with the observation that RocR forms tetramers in solution"]. RocR has no predicted transmembrane
   segment in UniProt; it is a soluble cytoplasmic response regulator.
 - Genetics: RocR antagonises RocA1, the DNA-binding activator of cupB/cupC
-  [PMID:15659157 "RocA1 is a DNA binding response regulator that activates cup
-  genes, and RocR is an antagonist of RocA1 activity"]. The SadARS system is needed
+  [source: PMID:15659157 "RocA1 is a DNA binding response regulator that activates cup genes, and RocR is an antagonist of RocA1 activity"]. The SadARS system is needed
   for late biofilm maturation and type III secretion gene expression
   [PMID:15687209].
 - Kulesekara et al. 2006 (PMID:16477007). I read the full text on the PMC web page
@@ -51,8 +45,7 @@ cross-referenced from bifA, PA2133, PA2200 and nbdA.
    (`.cache/paint/leaf.gaf.gz`, queried 2026-11-05) shows IBA GO:0071111 from this
    node on E. coli CsrD (P13518), YdiV (P76204), Salmonella YdiV (Q8ZPS6) and BluF
    (P75990), with no NOT annotation. CsrD is experimentally not a c-di-GMP PDE
-   [PMID:16980588 "These results suggested that the EAL domain of CsrD activity does
-   not hydrolyze c-di-GMP."]. UniProt describes YdiV as an anti-FlhD4C2 factor and
+   [source: PMID:16980588 "These results suggested that the EAL domain of CsrD activity does not hydrolyze c-di-GMP."]. UniProt describes YdiV as an anti-FlhD4C2 factor and
    BluF as a blue-light BluR antirepressor. The node term is right for the clade as a
    whole, and the IBD does not depend on any one P. aeruginosa seed; what is missing
    is NOT/loss annotations on the degenerate branches. Confidence PROBABLE.

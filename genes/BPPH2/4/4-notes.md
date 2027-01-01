@@ -35,27 +35,27 @@
 - 125-residue early protein; the master regulator of the phi29 early-to-late switch.
   Phage gene expression is read out by the **host** *B. subtilis* sigma-A RNA
   polymerase, with no phage-encoded polymerase and no phage sigma factor
-  [PMID:21614197 "Phage Ø29 gene expression is directed by the Bacillus subtilis σ A -RNAP"].
+  [source: PMID:21614197 "Phage Ø29 gene expression is directed by the Bacillus subtilis σA-RNAP"].
 - Genome organisation: early genes at both genome ends, late genes in the middle
-  [PMID:21614197 "Genes coding for structural proteins and for proteins involved in morphogenesis and cell lysis, centered in the genome, are coded in the complementary DNA strand and are transcribed at later times of infection."]
-  and [PMID:21614197 "Late genes are expressed from a single promoter, A3."]
+  [source: PMID:21614197 "Genes coding for structural proteins and for proteins involved in morphogenesis and cell lysis, centered in the genome, are coded in the complementary DNA strand and are transcribed at later times of infection."]
+  and [source: PMID:21614197 "Late genes are expressed from a single promoter, A3."]
 - p4 binds specific sites and both activates A3 and represses A2b/A2c
-  [PMID:21614197 "Protein p4 binds to specific target sites and is required for the activation of the late promoter A3 and for the repression of early promoters A2b and A2c"].
+  [source: PMID:21614197 "Protein p4 binds to specific target sites and is required for the activation of the late promoter A3 and for the repression of early promoters A2b and A2c"].
 - Activation: p4 bound between -50 and -100 relative to the A3 start bends the promoter
   and stabilises RNAP as a **closed complex**
-  [PMID:2107318 "binds to a region of the A3 promoter, located between nucleotides -50 and -100"],
-  [PMID:8617213 "Activation involves stabilization of RNA polymerase (RNAP) at the A3 promoter as a closed complex"].
+  [source: PMID:2107318 "binds to a region of the A3 promoter, located between nucleotides -50 and -100"],
+  [source: PMID:8617213 "Activation involves stabilization of RNA polymerase (RNAP) at the A3 promoter as a closed complex"].
   A3 cannot be used without p4, having a poor -35 element
-  [PMID:11689446 "RNAP binds to promoters A2c and A2b, but not to promoter A3 that lacks a –35 element"].
+  [source: PMID:11689446 "RNAP binds to promoters A2c and A2b, but not to promoter A3 that lacks a –35 element"].
 - Repression: at A2c, p4 binds immediately upstream of RNAP and blocks **promoter
   clearance** rather than RNAP binding
-  [PMID:8799127 "represses the strong viral A2c promoter (PA2c) by preventing promoter clearance; it allows RNA polymerase to bind to the promoter and form an initiated complex, but the elongation step is not reached."].
+  [source: PMID:8799127 "represses the strong viral A2c promoter (PA2c) by preventing promoter clearance; it allows RNA polymerase to bind to the promoter and form an initiated complex, but the elongation step is not reached."].
   At A2b the p4(-p6) complex **displaces** RNAP
-  [PMID:11689446 "Concomitantly, the RNAP-derived hypersensitive band at promoter A2b disappeared (band at –134; compare lanes n and p), indicating displacement of RNAP."].
+  [source: PMID:11689446 "Concomitantly, the RNAP-derived hypersensitive band at promoter A2b disappeared (band at –134; compare lanes n and p), indicating displacement of RNAP."].
 - Both activation and repression run through one contact, to the **C-terminal domain of
   the RNAP alpha subunit**, mainly via p4 Arg120
-  [PMID:8617213 "Mutation of protein p4 residue Arg120, which relieves the contact between the two proteins, leads to a loss of repression."],
-  [PMID:8799127 "Protein p4 could form a complex at PA2c with purified wild-type alpha subunit, but not with a deletion mutant lacking the 15 C-terminal residues."].
+  [source: PMID:8617213 "Mutation of protein p4 residue Arg120, which relieves the contact between the two proteins, leads to a loss of repression."],
+  [source: PMID:8799127 "Protein p4 could form a complex at PA2c with purified wild-type alpha subunit, but not with a deletion mutant lacking the 15 C-terminal residues."].
   UniProt curates MUTAGEN 120 "R->Q: 80% loss of transcription activation from the A3
   promoter and 80% loss of transcription repression from the A2c promoter. Complete loss
   of interaction with host RNAP." with ECO:0000269|PubMed:8617213.
@@ -64,12 +64,12 @@
   6 bp arms separated by a 15 bp spacer, and sites 1 and 3 overlap the -35 boxes of A2c
   and A2b (PMID:12426390 full text, Figures 1A and 6A).
 - In vivo a gene-4 nonsense mutant abolishes the switch
-  [PMID:11689446 "In bacteria harbouring a nonsense mutant in gene 4, transcription from promoters A2b and A2c increases steadily during infection while the transcripts arising from promoter A3 are almost undetectable"].
+  [source: PMID:11689446 "In bacteria harbouring a nonsense mutant in gene 4, transcription from promoters A2b and A2c increases steadily during infection while the transcripts arising from promoter A3 are almost undetectable"].
 - p4 works with the nucleoid protein p6: the two bind cooperatively over the ~200 bp
   A2c-A3 region
-  [PMID:12426390 "Proteins p6 and p4 bind cooperatively to an approximately 200 bp DNA region located between the late A3 and the early A2c promoters"],
+  [source: PMID:12426390 "Proteins p6 and p4 bind cooperatively to an approximately 200 bp DNA region located between the late A3 and the early A2c promoters"],
   and the complex needs the p4 C-terminus
-  [PMID:12426390 "We show that stable assembly of this complex requires interaction between protein p6 and the C-terminus of protein p4."].
+  [source: PMID:12426390 "We show that stable assembly of this complex requires interaction between protein p6 and the C-terminus of protein p4."].
 - **p4 is neither a sigma factor nor a polymerase.** It is not a subunit of RNAP: it is a
   DNA-site-bound regulator that touches alpha-CTD from outside the holoenzyme and stays
   on its site rather than being released at elongation. The "sigma-like" reading is a
@@ -91,7 +91,7 @@ Gene 4 cannot be the 1976 lysis cistron, and this follows from the abstract alon
 1. The paper reports a **single** lysis cistron, and two entries got the row.
 2. The mutant's phenotype was *delayed lysis with a normal or higher burst after
    artificial lysis*
-   [PMID:820555 "Mutants in this gene give place, under restrictive conditions, to delayed lysis and produce, after artificial lysis, a burst size similar or higher than that obtained after wild-type phage infection."].
+   [source: PMID:820555 "Mutants in this gene give place, under restrictive conditions, to delayed lysis and produce, after artificial lysis, a burst size similar or higher than that obtained after wild-type phage infection."].
    A gene-4 nonsense mutant makes **no late transcripts at all** (PMID:11689446, quoted
    above), hence no capsid, scaffold, tail or packaging proteins, hence no burst to
    release. The reported phenotype excludes gene 4 by construction.
@@ -106,11 +106,11 @@ lines point at **gene 14**:
 
 - it is the gene with a *sus* allele in that region, and that allele is the one the 1976
   screen would have carried
-  [PMID:3027653 "The g14 open reading frame (ORF) was confirmed by sequencing a sus14(1241) mutant."];
+  [source: PMID:3027653 "The g14 open reading frame (ORF) was confirmed by sequencing a sus14(1241) mutant."];
 - its product is the one shown to be required for lysis
-  [PMID:8432697 "Phage phi 29 gene 14, the product of which is required for efficient lysis of Bacillus subtilis, was cloned in Escherichia coli."];
+  [source: PMID:8432697 "Phage phi 29 gene 14, the product of which is required for efficient lysis of Bacillus subtilis, was cloned in Escherichia coli."];
 - it is the holin, gene 15 being the lysozyme it releases
-  [PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29 encodes the holin function, whereas the downstream gene 15 codes for a lysozyme."],
+  [source: PMID:7831803 "The 131-codon gene 14 of Bacillus subtilis phage phi 29 encodes the holin function, whereas the downstream gene 15 codes for a lysozyme."],
   and delayed lysis with an undiminished burst is the canonical holin-null phenotype.
 
 So the row belongs on **P11188 (gene 14)**, which carries no CACAO row at all, and not on

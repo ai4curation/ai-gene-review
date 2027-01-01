@@ -10,10 +10,10 @@ only), so the full text of the seed paper was not read. No deep-research provide
 - A PA14 transposon screen found gbcA (PA5410) and gbcB (PA5411) mutants that grow on
   dimethylglycine but not glycine betaine; 13C-choline NMR showed the genes are needed
   for GB to DMG conversion
-  [PMID:17951379 "strains with mutations in two genes, gbcA (PA5410) and gbcB (PA5411), were capable of growth on dimethylglycine (DMG), a catabolic product of GB, but not on GB itself"];
-  [PMID:17951379 "Subsequent nuclear magnetic resonance (NMR) experiments with 1,2-(13)C-labeled choline indicated that these genes are necessary for conversion of GB to DMG."].
+  [source: PMID:17951379 "strains with mutations in two genes, gbcA (PA5410) and gbcB (PA5411), were capable of growth on dimethylglycine (DMG), a catabolic product of GB, but not on GB itself"];
+  [source: PMID:17951379 "Subsequent nuclear magnetic resonance (NMR) experiments with 1,2-(13)C-labeled choline indicated that these genes are necessary for conversion of GB to DMG."].
 - gbcA/gbcB induction by GB or DMG depends on GbdR
-  [PMID:17951379 "that is required for growth on GB and DMG and for the induction of gbcA, gbcB, and dgcAB in response to GB or DMG"].
+  [source: PMID:17951379 "that is required for growth on GB and DMG and for the induction of gbcA, gbcB, and dgcAB in response to GB or DMG"].
 - GbcB is the reductase component of a two-component Rieske-type glycine betaine
   monooxygenase (GbcA is the oxygenase). Domain architecture: N-terminal FAD-binding
   FR-type domain (PF00970), NAD-binding domain (PF00175), C-terminal plant-type

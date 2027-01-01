@@ -8,7 +8,7 @@
   (abstract), and the PTHR11358 family review.
 - Function: formimidoylglutamase (EC 3.5.3.8), N-formimidoyl-L-glutamate + H2O
   = formamide + L-glutamate; Mn(2+) cofactor, alkaline pH optimum
-  [file:BACSU/hutG/hutG-uniprot.txt "Reaction=N-formimidoyl-L-glutamate + H2O = formamide + L-glutamate;"].
+  [source: file:BACSU/hutG/hutG-uniprot.txt "Reaction=N-formimidoyl-L-glutamate + H2O = formamide + L-glutamate;"].
 - Family: PTHR11358:SF35 FORMIMIDOYLGLUTAMASE within the arginase/agmatinase
   ureohydrolase family. The agmatinase and putrescine-biosynthesis IBAs come
   from PTN000144486, which sits above SF35; they are over-propagations for a

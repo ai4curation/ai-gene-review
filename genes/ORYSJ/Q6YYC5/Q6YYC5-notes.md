@@ -26,8 +26,7 @@ No notes file existed before this session. ProtNLM2 prediction files were not op
 ### Corrections to the previous review
 - The prior file called AT1G79380/Q9SAL0 "RGLG1" in places; it is RGLG4.
 - It said AtRGLG4 showed in vitro auto-ubiquitination; the PMID:27497447 abstract reports
-  auto-ubiquitination for RGLG3 and GRXS17 ubiquitination with UBC30 ["GRXS17 is ubiquitinated and degraded
-  in an RGLG3- and RGLG4-dependent manner in planta"].
+  auto-ubiquitination for RGLG3 and GRXS17 ubiquitination with UBC30 [source: PMID:27497447 "GRXS17 is ubiquitinated and degraded in an RGLG3- and RGLG4-dependent manner in planta"].
 - It claimed a myristoylation-compatible N-terminus implying plasma-membrane association. Q6YYC5 starts
   MGGVIG: position 6 is Gly, not the Ser/Thr of the N-myristoylation consensus (AtRGLG1 MGGGNS, AtRGLG2
   MGTGNS). Claim dropped.

@@ -26,21 +26,14 @@ here, so no provider file was generated.
 ### Evidence
 
 - Localization (thesis, unrefereed): N- and C-terminal GFP fusions of DdMVK expressed in amoebae are
-  cytosolic, despite a putative N-terminal PTS2 (KIILFGEHA) [thesis "Fluorescence in amoebae
-  transformed with either of the two constructs was in the cytosol"; "Hence, it appears that the
-  putative PTS2 does not direct DdMVK to the peroxisomes."]. In the same work PMK (via a C-terminal
+  cytosolic, despite a putative N-terminal PTS2 (KIILFGEHA) [thesis; not in our copy: Fluorescence in amoebae transformed with either of the two constructs was in the cytosol; Hence, it appears that the putative PTS2 does not direct DdMVK to the peroxisomes.]. In the same work PMK (via a C-terminal
   PTS1, -PKL) and FDP synthase are peroxisomal, HMG-CoA reductase is in the ER, and MVK, MVD,
   HMGS isozyme A and IDI are cytosolic. FDP synthase was published as peroxisomal (PTS2-dependent)
-  [PMID:22849378 "A fusion protein between FDPS and GFP (green fluorescent protein) was found, in
-  D. discoideum, to localize to peroxisomes"].
+  [source: PMID:22849378 "A fusion protein between FDPS and GFP (green fluorescent protein) was found, in D. discoideum, to localize to peroxisomes"].
 - These are overexpressed fusions without endogenous-protein confirmation, but two fusion
   orientations agree, and cytosolic MVK matches human MVK, whose cytosolic location was shown for
-  the endogenous protein [PMID:14730012 "We exclusively found a cytosolic localisation of both
-  endogenous human MK"].
-- Sterols: Dictyostelium makes dictyosterol by way of cycloartenol, a plant-like route [PMID:11607106
-  "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol
-  rather than lanosterol"]; [PMID:10783001 "Presented here is the first cycloartenol synthase gene
-  identified from a protist, the cellular slime mold Dictyostelium discoideum."].
+  the endogenous protein [source: PMID:14730012 "We exclusively found a cytosolic localisation of both endogenous human MK"].
+- Sterols: Dictyostelium makes dictyosterol by way of cycloartenol, a plant-like route [source: PMID:11607106 "the stereochemical outcome of squalene oxide cyclization leads to the production of cycloartenol rather than lanosterol"]; [source: PMID:10783001 "Presented here is the first cycloartenol synthase gene identified from a protist, the cellular slime mold Dictyostelium discoideum."].
 - Function assignment is by orthology to human and rat MVK (UniProt FUNCTION, CATALYTIC ACTIVITY,
   COFACTOR and binding sites are all ECO:0000250), NCBIfam TIGR00549 and PANTHER SF2.
 

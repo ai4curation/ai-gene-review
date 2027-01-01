@@ -35,13 +35,13 @@ gene itself are limited to transposon disruption phenotypes (Glass 2006, via Kar
   PdhA/PdhB (E1), PdhC (E2) and LplA. There is no 2-oxoglutarate dehydrogenase,
   BCKDH or glycine-cleavage system. pdhD is in a contiguous lplA-pdhD-pdhC-pdhB-pdhA-nox
   block (MG270-MG275).
-- Mollicutes lack the TCA cycle [PMID:9439886 "Mollicutes have no cytochromes or the TCA cycle except for malate dehydrogenase activity."].
-- Ortholog in M. pneumoniae (MPN390): [PMID:25978044 "The components are encoded by the genes pdhA (mpn393), pdhB (mpn392), pdhC (mpn391) and pdhD (mpn390)"];
+- Mollicutes lack the TCA cycle [source: PMID:9439886 "Mollicutes have no cytochromes or the TCA cycle except for malate dehydrogenase activity."].
+- Ortholog in M. pneumoniae (MPN390): [source: PMID:25978044 "The components are encoded by the genes pdhA (mpn393), pdhB (mpn392), pdhC (mpn391) and pdhD (mpn390)"];
   PDHD found among cytosolic and membrane-associated proteins but not surface-exposed
-  [PMID:25978044 "In contrast to PDHA-C, PDHD does not appear to be surface-located."].
+  [source: PMID:25978044 "In contrast to PDHA-C, PDHD does not appear to be surface-located."].
   The recombinant protein bound plasminogen in vitro, but this was not confirmed on
   whole cells; no moonlighting annotation is warranted for MG271.
-- PDH activity exists in mollicutes: M. hyopneumoniae [PMID:14597175 "Since previous studies have shown pyruvate dehydrogenase activity in M. hyopneumoniae"].
+- PDH activity exists in mollicutes: M. hyopneumoniae [source: PMID:14597175 "Since previous studies have shown pyruvate dehydrogenase activity in M. hyopneumoniae"].
 - PAINT: all three IBA rows come from PTN000530299 (family root, LUCA). pdhD is in
   SF160 with E. coli Lpd (nearest seed, 32% identity), inside the seed clade, no PAINT
   loss on the path (`just paint-losses MYCGE pdhD`: none).

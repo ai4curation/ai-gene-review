@@ -29,15 +29,9 @@
   split.
 
 - S. cerevisiae HSP78 provides the experimental orthology anchor for the
-  Candida row set: matrix localization [PMID:8413229, "Submitochondrial
-  fractionation showed that hsp78 is a soluble protein located in the
-  mitochondrial matrix."], Hsp70-system-dependent substrate reactivation
-  [PMID:11734006, "Studies on the chaperone activity of Hsp78 show that its
-  cooperation with the mitochondrial Hsp70 system, consisting of Ssc1p, Mdj1p
-  and Mge1p, is needed for the efficient reactivation of substrate proteins."],
-  and ATP-dependent disaggregation [PMID:16460754, "The ATP-dependent
-  disaggregation activity of Hsp78 was capable of reversing the preprotein
-  import defect of a destabilized mutant form of Ssc1."].
+  Candida row set: matrix localization [source: PMID:8413229 "Submitochondrial fractionation showed that hsp78 is a soluble protein located in the mitochondrial matrix."], Hsp70-system-dependent substrate reactivation
+  [source: PMID:11734006 "Studies on the chaperone activity of Hsp78 show that its cooperation with the mitochondrial Hsp70 system, consisting of Ssc1p, Mdj1p and Mge1p, is needed for the efficient reactivation of substrate proteins."],
+  and ATP-dependent disaggregation [source: PMID:16460754 "The ATP-dependent disaggregation activity of Hsp78 was capable of reversing the preprotein import defect of a destabilized mutant form of Ssc1."].
 
 - Added a conservative ISO-style `NEW` `GO:0140545 ATP-dependent protein
   disaggregase activity` row from SGD HSP78, because the current Candida GOA

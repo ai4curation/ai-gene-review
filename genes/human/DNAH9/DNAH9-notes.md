@@ -5,14 +5,9 @@ Falcon deep research failed twice ("Failed to authenticate"); no deep-research
 file. Review based on cached publications and UniProt.
 
 ## Biology summary (with provenance)
-- Beta heavy chain of distal type 2 ODAs with DNAH5 [PMID:30471717 "DNAH9 and its
-  partner heavy chain DNAH5 localize to type 2 ODAs of the distal cilium"].
-- Distal versus proximal paralog split with DNAH11 [PMID:30471718 "Both signals do
-  not overlap indicating a distinct distal and proximal localization of
-  β-heavy chain paralogs DNAH9 (green) and DNAH11 (magenta), respectively."].
-- Binds docking complex subunit ODAD1/CCDC114 via DHC1 region [PMID:30471718
-  "docking of ODAs type 2 occurs via direct interaction of DNAH9 with the docking
-  complex protein CCDC114"]; co-IP with DNAH5 fragments and DNAI2.
+- Beta heavy chain of distal type 2 ODAs with DNAH5 [source: PMID:30471717 "DNAH9 and its partner heavy chain DNAH5 localize to type 2 ODAs of the distal cilium"].
+- Distal versus proximal paralog split with DNAH11 [source: PMID:30471718 "Both signals do not overlap indicating a distinct distal and proximal localization of β-heavy chain paralogs DNAH9 (green) and DNAH11 (magenta), respectively."].
+- Binds docking complex subunit ODAD1/CCDC114 via DHC1 region [source: PMID:30471718 "docking of ODAs type 2 occurs via direct interaction of DNAH9 with the docking complex protein CCDC114"]; co-IP with DNAH5 fragments and DNAI2.
 - Loss: reduced beat frequency, subtle distal waveform defect [PMID:30471717].
 - Expressed in nodal pit cells (mouse) [PMID:30471718].
 - Early expression in airway ciliogenesis [PMID:11104725, PMID:11839535].

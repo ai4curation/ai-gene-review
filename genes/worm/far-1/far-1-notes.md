@@ -18,10 +18,7 @@
 - PMID:12502713 is the direct *C. elegans* FAR biochemical paper: recombinant
   Ce-FAR-1 through Ce-FAR-6 bound the fatty-acid probes DAUDA and
   cis-parinaric acid and retinol in fluorescence-based assays with micromolar
-  dissociation constants [PMID:12502713 The FAR protein family of the nematode
-  Caenorhabditis elegans. Differential lipid binding properties, structural
-  characteristics, and developmental regulation., "Ce-FAR-1 to -6 bound
-  DAUDA"].
+  dissociation constants [source: PMID:12502713 "Ce-FAR-1 to -6 bound DAUDA"] (The FAR protein family of the nematode Caenorhabditis elegans. Differential lipid binding properties, structural characteristics, and developmental regulation).
 - The WormBase gene description states that far-1 expression is highest in L3
   stage larvae and adult males. The cached PMID:12502713 abstract says the
   Ce-FAR genes were differentially transcribed and names Ce-far-3, Ce-far-4,

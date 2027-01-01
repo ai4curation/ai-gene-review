@@ -3,12 +3,9 @@
 E. coli `glpF` encodes an inner-membrane aquaglyceroporin/glycerol facilitator
 that conducts glycerol through a passive pore. The crystal structure placed
 glycerol molecules in single file in the GlpF channel and showed three and a
-half membrane-spanning helices in each repeat [PMID:11039922, "We report the
-crystal structure of the Escherichia coli glycerol facilitator (GlpF) with its
-primary permeant substrate glycerol"]. A follow-up structure modeled GlpF with
+half membrane-spanning helices in each repeat [source: PMID:11039922 "We report the crystal structure of the Escherichia coli glycerol facilitator (GlpF) with its primary permeant substrate glycerol"]. A follow-up structure modeled GlpF with
 bound water and explained the aquaporin-family selectivity architecture
-[PMID:11964478, "We have determined the structure of the Escherichia coli
-aquaglyceroporin GlpF with bound water"].
+[source: PMID:11964478 "We have determined the structure of the Escherichia coli aquaglyceroporin GlpF with bound water"].
 
 Classic E. coli genetics and transport work supports the GO biological-process
 annotation to glycerol transmembrane transport: wild-type cells have an
@@ -42,8 +39,7 @@ that GlpF performs an E. coli cellular mercury-response process.
   to REMOVE, with source_defects (UNIPROT, CHECK). UniProt's own curated
   FUNCTION text says GlpF is "less well permeated by water (PubMed:11226336)",
   the structure/MD paper shows a water single file and a mutant with increased
-  water permeability [PMID:11964478 "an increased water permeability for the
-  W48F/F200T mutant"], and the PubMed abstract of PMID:11226336 (not cached;
+  water permeability [source: PMID:11964478 "an increased water permeability for the W48F/F200T mutant"], and the PubMed abstract of PMID:11226336 (not cached;
   checked on PubMed) reports purified GlpF raising proteoliposome water
   permeability up to 10-fold. A positive water-channel term was not proposed;
   recorded as a suggested question.

@@ -27,19 +27,12 @@ below.
 
 ### Key literature (orthologs)
 
-- Rat phogrin: [PMID:20097759 "phogrin is able to dephosphorylate specific inositol phospholipids,
-  including phosphatidylinositol (PI) 3-phosphate and PI 4,5-diphosphate but not PI 3,4,5-trisphosphate."]
-  and [PMID:20097759 "The PIPase activity of phogrin depended on the catalytic site cysteine and
-  correlated with effects on glucose-stimulated insulin secretion."]
-- Human: [PMID:26620550 "PTPRN2 belongs to the protein tyrosine phosphatase family, but does not exhibit
-  activity against phosphoprotein substrates due to several critical amino acid variations in the PTP
-  domain (Magistrelli et al, 1996)."]
-- Mouse knockout: [PMID:15220191 "The IA-2beta(-/-) mice, in contrast to wild-type controls, showed mild
-  glucose intolerance and impaired glucose-stimulated insulin secretion."];
-  [PMID:21732083 "Islets from single and DKO mice all showed a significant decrease in insulin content,
-  insulin secretion and the number and half-life of DCV"]
-- Mouse brain: [PMID:19361477 "IA-2beta, but not IA-2, co-purifies with fractions rich in synaptic
-  vesicles (SV)"]. Neurotransmitter release defects are from the double knockout; PAINT did not place
+- Rat phogrin: [source: PMID:20097759 "phogrin is able to dephosphorylate specific inositol phospholipids, including phosphatidylinositol (PI) 3-phosphate and PI 4,5-diphosphate but not PI 3,4,5-trisphosphate."]
+  and [source: PMID:20097759 "The PIPase activity of phogrin depended on the catalytic site cysteine and correlated with effects on glucose-stimulated insulin secretion."]
+- Human: [source: PMID:26620550 "PTPRN2 belongs to the protein tyrosine phosphatase family, but does not exhibit activity against phosphoprotein substrates due to several critical amino acid variations in the PTP domain (Magistrelli et al, 1996)."]
+- Mouse knockout: [source: PMID:15220191 "The IA-2beta(-/-) mice, in contrast to wild-type controls, showed mild glucose intolerance and impaired glucose-stimulated insulin secretion."];
+  [source: PMID:21732083 "Islets from single and DKO mice all showed a significant decrease in insulin content, insulin secretion and the number and half-life of DCV"]
+- Mouse brain: [source: PMID:19361477 "IA-2beta, but not IA-2, co-purifies with fractions rich in synaptic vesicles (SV)"]. Neurotransmitter release defects are from the double knockout; PAINT did not place
   neurotransmitter secretion on the family node, so it is not added here.
 
 ### Decisions

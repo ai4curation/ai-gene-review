@@ -9,8 +9,8 @@ the UniProt record directly.
 
 ## Literature used
 
-- Menezes et al. 2015, COXPD34 [PMID:25556185 "MRPS7 is a 12S ribosomal RNA-binding subunit of the small mitochondrial ribosomal subunit, and is required for the assembly of the small ribosomal subunit"]; rescue in patient fibroblasts [PMID:25556185 "Exogenous expression of wild-type MRPS7 in patient fibroblasts rescued complexes I and IV activities"].
-- Amunts et al. 2015, human mitoribosome cryo-EM [PMID:25838379 "The head domain of the small subunit, particularly the messenger (mRNA) channel, is highly remodeled"] (abstract only).
+- Menezes et al. 2015, COXPD34 [source: PMID:25556185 "MRPS7 is a 12S ribosomal RNA-binding subunit of the small mitochondrial ribosomal subunit, and is required for the assembly of the small ribosomal subunit"]; rescue in patient fibroblasts [source: PMID:25556185 "Exogenous expression of wild-type MRPS7 in patient fibroblasts rescued complexes I and IV activities"].
+- Amunts et al. 2015, human mitoribosome cryo-EM [source: PMID:25838379 "The head domain of the small subunit, particularly the messenger (mRNA) channel, is highly remodeled"] (abstract only).
 - Greber and Ban 2016 review [PMID:27023846] (abstract only).
 
 ## Curation decisions

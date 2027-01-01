@@ -23,10 +23,16 @@ def _kinds(findings) -> list[str]:
     return [f.kind for f in findings]
 
 
-def test_broad_match_to_reaction_is_an_error():
+def test_broad_match_to_reaction_is_a_warning():
+    """Usually an inverted narrowMatch, but legitimate for a Rhea reaction over a class.
+
+    A term for one member of a compound class is narrower than a Rhea reaction written for
+    the whole class (a menaquinone term against a reaction for "a quinone"); a hard error
+    would force such a mapping to be mis-encoded. No corpus mapping does this today.
+    """
     findings = audit([_m("protein UMPylase activity", "skos:broadMatch", "RHEA:1")], [])
     assert _kinds(findings) == ["broad_match_to_reaction"]
-    assert findings[0].severity == "ERROR"
+    assert findings[0].severity == "WARNING"
 
 
 @pytest.mark.parametrize(
@@ -95,21 +101,18 @@ def test_unbacked_no_term_row():
 
 
 @pytest.mark.parametrize(
-    ("staged", "review", "expected"),
-    [
-        ("skos:exactMatch", "skos:exactMatch", []),
-        ("skos:exactMatch", "skos:narrowMatch", []),
-        ("skos:exactMatch", "skos:closeMatch", ["predicate_disagreement"]),
-        ("skos:closeMatch", "skos:closeMatch", []),
-        ("skos:closeMatch", "skos:exactMatch", ["predicate_disagreement"]),
-    ],
+    "review",
+    ["skos:exactMatch", "skos:narrowMatch", "skos:closeMatch", "skos:relatedMatch"],
 )
-def test_no_term_row_predicate_comparison(staged, review, expected):
+def test_backed_no_term_row_is_not_reported_whatever_the_review_predicate(review):
+    """``exactMatch sssom:NoTermFound`` says no exact GO term exists, which stays true
+    when the backing request is only a close or related match (RHEA:26522, RHEA:42624).
+    """
     findings = audit(
         [_m("x activity", review, "RHEA:6")],
-        [StagedRow("RHEA:6", staged, "sssom:NoTermFound")],
+        [StagedRow("RHEA:6", "skos:exactMatch", "sssom:NoTermFound")],
     )
-    assert _kinds(findings) == expected
+    assert findings == []
 
 
 def _write_review(path: Path, mappings: list[dict]) -> None:
@@ -165,7 +168,7 @@ def test_collect_and_main_end_to_end(tmp_path, capsys):
     empty_modules = tmp_path / "no-modules"
     empty_modules.mkdir()
     argv = ["--genes-dir", str(genes), "--sssom", str(sssom)]
-    assert main(argv + ["--modules-dir", str(empty_modules)]) == 1
+    assert main(argv + ["--modules-dir", str(empty_modules)]) == 0
     out = capsys.readouterr().out
     assert "broad_match_to_reaction\tRHEA:10" in out
     assert "unbacked_no_term_row\tRHEA:11" in out
@@ -187,9 +190,11 @@ def test_collect_and_main_end_to_end(tmp_path, capsys):
         ]
     }
     (modules / "pathway.yaml").write_text(yaml.safe_dump(module), encoding="utf-8")
-    assert main(argv + ["--modules-dir", str(modules)]) == 1
+    assert main(argv + ["--modules-dir", str(modules)]) == 0
     out = capsys.readouterr().out
     assert "unbacked_no_term_row" not in out
+    # The broadMatch WARNING fails the run only under --strict.
+    assert main(argv + ["--modules-dir", str(modules), "--strict"]) == 1
 
 
 def test_duplicate_staged_rows_are_read_once(tmp_path):

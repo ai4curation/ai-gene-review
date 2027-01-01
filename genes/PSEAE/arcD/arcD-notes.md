@@ -14,20 +14,20 @@
 - Discovery: arcD ORF upstream of arcABC encodes a hydrophobic membrane protein;
   arcD mutants cannot use external arginine as an energy source; antiport was
   *proposed* from the coupling of arginine uptake and ornithine release
-  [PMID:2158926 "Mutations in arcD rendered the cells unable to utilize extracellular arginine as an energy source."];
-  [PMID:2158926 "it is proposed that arcD specifies an arginine: ornithine antiporter or a part thereof"].
+  [source: PMID:2158926 "Mutations in arcD rendered the cells unable to utilize extracellular arginine as an energy source."];
+  [source: PMID:2158926 "it is proposed that arcD specifies an arginine: ornithine antiporter or a part thereof"].
 - Direct transport assays: E. coli membrane vesicles carrying arcD and
   proteoliposomes with reconstituted ArcD
-  [PMID:1311296 "These proteoliposomes mediate a stoichiometric exchange between arginine and ornithine."];
+  [source: PMID:1311296 "These proteoliposomes mediate a stoichiometric exchange between arginine and ornithine."];
   exchange is much faster than PMF-driven uptake
-  [PMID:1311296 "The exchange was several orders of magnitude faster than proton motive force-driven transport."];
-  lysine can also exchange [PMID:1311296 "Accumulated ornithine was readily exchangeable for external arginine or lysine."].
+  [source: PMID:1311296 "The exchange was several orders of magnitude faster than proton motive force-driven transport."];
+  lysine can also exchange [source: PMID:1311296 "Accumulated ornithine was readily exchangeable for external arginine or lysine."].
 - Localization and topology: Caa-tagged ArcD in the P. aeruginosa inner membrane;
   N terminus cytoplasmic, C terminus periplasmic
-  [PMID:8449902 "permitted the localization, by immunoblotting, of the hybrid protein in the inner membrane of P. aeruginosa"].
+  [source: PMID:8449902 "permitted the localization, by immunoblotting, of the hybrid protein in the inner membrane of P. aeruginosa"].
 - Relevant comparator: Chlamydophila pneumoniae AaxC, a member of the same clade,
   exchanges arginine for agmatine and is not inhibited by ornithine
-  [PMID:18790867 "The chlamydial AaxC transporter was resistant to cadaverine, L-lysine and L-ornithine, which inhibit the E. coli AdiC antiporter."].
+  [source: PMID:18790867 "The chlamydial AaxC transporter was resistant to cadaverine, L-lysine and L-ornithine, which inhibit the E. coli AdiC antiporter."].
 
 ## PseudoCAP IBA-seed assessment
 

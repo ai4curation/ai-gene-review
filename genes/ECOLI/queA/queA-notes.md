@@ -19,20 +19,12 @@ which needed reviewed exemplars outside *Pseudomonas*.
 ## Function
 
 - QueA transfers and isomerizes the AdoMet ribosyl moiety onto preQ1 at
-  position 34, giving epoxyqueuosine. [file:ECOLI/queA/queA-uniprot.txt
-  "Transfers and isomerizes the ribose moiety from AdoMet to the
-  7-aminomethyl group of 7-deazaguanine (preQ1-tRNA) to give epoxyqueuosine
-  (oQ-tRNA)."]
-- One AdoMet-dependent step does the whole job. [PMID:8347586 "The enzyme QueA
-  synthesizes oQ from preQ1 in a single S-adenosylmethionine- (AdoMet-)
-  requiring step"] [PMID:8347586 "We propose that QueA is an
-  S-adenosylmethionine:tRNA ribosyltransferase-isomerase."]
-- Ordered sequential bi-ter mechanism, preQ1-tRNA first. [PMID:12731872 "fully
-  ordered sequential bi-ter kinetic mechanism in which preQ(1)-tRNA(Tyr) binds
-  first followed by AdoMet"]
+  position 34, giving epoxyqueuosine. [source: file:ECOLI/queA/queA-uniprot.txt "Transfers and isomerizes the ribose moiety from AdoMet to the 7-aminomethyl group of 7-deazaguanine (preQ1-tRNA) to give epoxyqueuosine (oQ-tRNA)."]
+- One AdoMet-dependent step does the whole job. [source: PMID:8347586 "The enzyme QueA synthesizes oQ from preQ1 in a single S-adenosylmethionine- (AdoMet-) requiring step"] [source: PMID:8347586 "We propose that QueA is an S-adenosylmethionine:tRNA ribosyltransferase-isomerase."]
+- Ordered sequential bi-ter mechanism, preQ1-tRNA first. [source: PMID:12731872 "fully ordered sequential bi-ter kinetic mechanism in which preQ(1)-tRNA(Tyr) binds first followed by AdoMet"]
 - The gene was found by complementing a queuosine mutation downstream of Tgt.
-  [PMID:1706703 "This gene was designated queA."]
-- Monomer. [file:ECOLI/queA/queA-uniprot.txt "SUBUNIT: Monomer."]
+  [source: PMID:1706703 "This gene was designated queA."]
+- Monomer. [source: file:ECOLI/queA/queA-uniprot.txt "SUBUNIT: Monomer."]
 
 ## Curation decisions
 

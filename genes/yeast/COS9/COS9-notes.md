@@ -11,8 +11,7 @@ separate COS9-specific evidence from family-level evidence.
 
 - Subtelomeric location on chromosome XI (YKL219W). The COS family resides in subtelomeric regions
   of 9 of the 16 yeast chromosomes and comprises COS1–COS10 and COS12 (plus pseudogenes)
-  [PMID:25942624 "found in subtelomeric regions within 9 of the 16 yeast chromosomes"; "The 11 COS
-  genes, COS1 – COS10 and COS12, are remarkably similar at both the protein and nucleotide level"].
+  [source: PMID:25942624 "found in subtelomeric regions within 9 of the 16 yeast chromosomes"] [source: PMID:25942624 "The 11 COS genes, COS1 – COS10 and COS12, are remarkably similar at both the protein and nucleotide level"].
 - 407 aa protein, MW ~48.5 kDa (UniProt P36034).
 
 ## Domain / sequence analysis (inline, from UniProt P36034 + own counts)
@@ -24,9 +23,7 @@ separate COS9-specific evidence from family-level evidence.
   internal duplication that gives the family its name (DUP = DUPlicated).
 - **Topology:** UniProt annotates 3 predicted TM helices (75–95, 98–118, 261–281) by sequence analysis
   (ECO:0000255). The literature model for the family is **4 membrane-spanning segments** bridging 2
-  small extracellular loops with large cytosolic N- and C-terminal tails [PMID:25942624 "predicted to
-  form 4 membrane spanning segments that bridge 2 small extracellular loops and larger cytosolic N and
-  C-terminal tails"]. Multi-pass membrane protein is well supported; exact TM count (3 vs 4) is a
+  small extracellular loops with large cytosolic N- and C-terminal tails [source: PMID:25942624 "predicted to form 4 membrane spanning segments that bridge 2 small extracellular loops and larger cytosolic N and C-terminal tails"]. Multi-pass membrane protein is well supported; exact TM count (3 vs 4) is a
   prediction-dependent detail.
 - **Lysine content (own count on P36034 sequence):** 34 Lys / 407 = **8.4%**, consistent with the
   family observation that "Cos proteins also have a very high proportion of lysines (9% of all
@@ -35,8 +32,7 @@ separate COS9-specific evidence from family-level evidence.
   ubiquitination and the proposed "supply Ub in trans" mechanism — but note this is a **family-level
   mechanistic inference**; COS9's own ubiquitination sites have not been mapped.
 - **TMD composition:** the family model invokes "atypical" polar/arginine residues in the TMDs as
-  functionally important for cargo trapping [PMID:25942624 "Cos proteins have many residues within
-  their TMDs that are atypical for such hydrophobic stretches"]. COS9's UniProt-predicted TM segments
+  functionally important for cargo trapping [source: PMID:25942624 "Cos proteins have many residues within their TMDs that are atypical for such hydrophobic stretches"]. COS9's UniProt-predicted TM segments
   are largely hydrophobic with a couple of embedded lysines; a full TMD-polarity analysis was not the
   focus here.
 - No catalytic domain, no signal peptide beyond the membrane-integration signals; molecular function

@@ -7,18 +7,17 @@ validation uses.
 
 from pathlib import Path
 
+import copy
 import pytest
 import yaml
 
 from ai_gene_review.validation import (
     ValidationSeverity,
-    local_source_text,
     validate_gene_review,
 )
 from ai_gene_review.validation.local_source_text import (
     CHECK_TYPE,
     find_local_quote_failures,
-    quote_digest,
     quote_matches,
     validate_local_source_quotes,
 )
@@ -118,30 +117,57 @@ def test_edited_source_is_reread(tmp_path):
     assert find_local_quote_failures(data, tmp_path) == []
 
 
-@pytest.mark.parametrize(
-    "listed,severity",
-    [(True, ValidationSeverity.WARNING), (False, ValidationSeverity.ERROR)],
-)
-def test_baselined_failures_are_warnings(tmp_path, monkeypatch, listed, severity):
-    """A failing quote listed for its review only warns; an unlisted one is an error."""
+@pytest.mark.parametrize("name,quote,failures", [
+    ("X-deep-research-falcon.md", "model: Edison Scientific Literature", 1),
+    ("X-deep-research.md", "model: Edison Scientific Literature", 1),
+    ("X-deep-research-falcon.md", "X binds zinc", 0),
+    # a rule in the body is not the end of the header
+    ("X-deep-research-falcon.md", "X is nuclear", 0),
+    ("X-notes.md", "model: Edison Scientific Literature", 0),
+])
+def test_deep_research_header_is_not_part_of_the_report(tmp_path, name, quote, failures):
+    source = tmp_path / "genes" / name
+    source.parent.mkdir()
+    source.write_text("---\nprovider: falcon\nmodel: Edison Scientific Literature\n---\n\nX binds zinc.\n\n---\n\nX is nuclear.\n")
+    data = _review([{"reference_id": f"file:{name}", "supporting_text": quote}])
+    assert len(find_local_quote_failures(data, tmp_path)) == failures
+
+
+def test_failing_quote_is_an_error(tmp_path):
     root = tmp_path.resolve()
     (root / "genes").mkdir()
     (root / "genes" / "notes.md").write_text("what the notes say")
-    reference_id, quote = "file:notes.md", "an invented quote zzqq"
-    entries = {"genes/X-ai-review.yaml": {quote_digest(reference_id, quote)}}
-    monkeypatch.setattr(
-        local_source_text, "_baseline", lambda: entries if listed else {}
-    )
     report = ValidationReport(is_valid=True)
     validate_local_source_quotes(
-        _review([{"reference_id": reference_id, "supporting_text": quote}]),
+        _review([{"reference_id": "file:notes.md", "supporting_text": "an invented quote zzqq"}]),
         report,
-        yaml_file=root / "genes" / "X-ai-review.yaml",
         project_root=root,
     )
-    assert [(i.check_type, i.severity) for i in report.issues] == [(CHECK_TYPE, severity)]
+    assert [(i.check_type, i.severity) for i in report.issues] == [(CHECK_TYPE, ValidationSeverity.ERROR)]
 
 
 def test_quote_matches_uses_validator_normalisation():
     path = FROZEN_REPO / "genes" / "human" / "TP53" / "TP53-uniprot.txt"
     assert quote_matches("subcellular location:   [isoform 1]: NUCLEUS", path)
+
+
+@pytest.mark.parametrize("container", [
+    {"knowledge_gaps": [{"provenance": None}]},
+    {"core_functions": [{"knowledge_gaps": [{"provenance": None}]}]},
+    {"existing_annotations": [{"review": {"knowledge_gaps": [{"provenance": None}]}}]},
+])
+@pytest.mark.parametrize("quote,errors", [("a stated unknown", 0), ("an invented unknown", 1)])
+def test_knowledge_gap_provenance_quotes_are_checked(tmp_path, container, quote, errors):
+    """The gene-review check once read only supported_by lists and reference findings."""
+    (tmp_path / "genes").mkdir()
+    (tmp_path / "genes/notes.md").write_text("The paper names a stated unknown here.")
+    data = copy.deepcopy(container)
+    node = data
+    while "provenance" not in node:
+        node = next(iter(node.values()))
+        node = node[0] if isinstance(node, list) else node
+    node["provenance"] = [{"reference_id": "file:notes.md", "supporting_text": quote}]
+    report = ValidationReport(file_path=tmp_path / "x.yaml", is_valid=True)
+    validate_local_source_quotes(data, report, project_root=tmp_path)
+    assert [i.severity for i in report.issues] == [ValidationSeverity.ERROR.value] * errors
+    assert all(i.path.endswith("knowledge_gaps[0].provenance[0].supporting_text") for i in report.issues)

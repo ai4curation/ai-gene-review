@@ -9,12 +9,12 @@ for PMC1925246; PMID:10930727 has no PMC copy). A PubMed search for further WbpI
 
 - The serotype O5 B-band O antigen contains di-N-acetylated mannosaminuronic acids. Knockout
   of wbpI abolishes B-band LPS, and E. coli wecB cannot replace it
-  [PMID:10930727 "Specific knockout mutations in the putative UDP-D-N-acetylglucosamine (UDP-D-GlcNAc) epimerase gene, wbpI, or the putative UDP-D-N-acetylmannosamine dehydrogenase gene, wbpA, resulted in strains that no longer produced B-band lipopolysaccharide, confirming the essential roles of these genes in B-band O antigen synthesis."];
-  [PMID:10930727 "These results imply that the P. aeruginosa UDP-D-GlcNAc precursor may be di-N-acetylated prior to further modification, preventing the E. coli enzymes from recognizing it as a substrate."].
+  [source: PMID:10930727 "Specific knockout mutations in the putative UDP-D-N-acetylglucosamine (UDP-D-GlcNAc) epimerase gene, wbpI, or the putative UDP-D-N-acetylmannosamine dehydrogenase gene, wbpA, resulted in strains that no longer produced B-band lipopolysaccharide, confirming the essential roles of these genes in B-band O antigen synthesis."];
+  [source: PMID:10930727 "These results imply that the P. aeruginosa UDP-D-GlcNAc precursor may be di-N-acetylated prior to further modification, preventing the E. coli enzymes from recognizing it as a substrate."].
 - Purified His6-WbpI 2-epimerizes UDP-GlcNAc3NAcA to UDP-ManNAc3NAcA (CE and NMR), and does
   not use UDP-GlcNAc
-  [PMID:17346239 "Neither enzyme utilized UDP-alpha-D-GlcNAc, UDP-alpha-D-GlcNAcA (UDP-2-acetamido-2,3-dideoxy-alpha-D-glucuronic acid) or UDP-alpha-D-GlcNAc3NAc (UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucose) as substrates."];
-  [PMID:17346239 "Data collected from one- and two-dimensional NMR experiments showed that His6-WbpI catalysed the 2-epimerization of UDP-alpha-D-GlcNAc3NAcA, converting it into UDP-alpha-D-ManNAc3NAcA."].
+  [source: PMID:17346239 "Neither enzyme utilized UDP-alpha-D-GlcNAc, UDP-alpha-D-GlcNAcA (UDP-2-acetamido-2,3-dideoxy-alpha-D-glucuronic acid) or UDP-alpha-D-GlcNAc3NAc (UDP-2,3-diacetamido-2,3-dideoxy-alpha-D-glucose) as substrates."];
+  [source: PMID:17346239 "Data collected from one- and two-dimensional NMR experiments showed that His6-WbpI catalysed the 2-epimerization of UDP-alpha-D-GlcNAc3NAcA, converting it into UDP-alpha-D-ManNAc3NAcA."].
 - The reaction is EC 5.1.3.23, RHEA:24764 (UniProt CC:CATALYTIC ACTIVITY, ECO:0000269,
   PubMed:17346239). GO has no term for it: go-basic.obo (`.cache/paint`, 2026-11-05) has no
   term with EC:5.1.3.23 or RHEA:24764 xrefs. GO:0008761 is defined as UDP-GlcNAc =

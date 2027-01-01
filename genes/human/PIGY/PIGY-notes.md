@@ -10,15 +10,11 @@ biosynthesis: transfer of GlcNAc from UDP-GlcNAc onto phosphatidylinositol to gi
 
 - Defining paper: Murakami et al. 2005 (PMID:16162815), abstract-only in cache
   (`full_text_available: false`).
-  - [PMID:16162815 "Here, we report that human GPI-GnT requires another component, termed
-    PIG-Y, a 71 amino acid protein with two transmembrane domains."]
-  - [PMID:16162815 "PIG-Y appeared to be directly associated with PIG-A, implying that PIG-Y
-    is the key molecule that regulates GPI-GnT activity by binding directly to the catalytic
-    subunit PIG-A."]
-  - [PMID:16162815 "We did not obtain evidence for a functional linkage between GPI-GnT and ras
-    GTPases in mammalian cells as has been reported for yeast cells."] -> explicitly argues
+  - [source: PMID:16162815 "Here, we report that human GPI-GnT requires another component, termed PIG-Y, a 71 amino acid protein with two transmembrane domains."]
+  - [source: PMID:16162815 "PIG-Y appeared to be directly associated with PIG-A, implying that PIG-Y is the key molecule that regulates GPI-GnT activity by binding directly to the catalytic subunit PIG-A."]
+  - [source: PMID:16162815 "We did not obtain evidence for a functional linkage between GPI-GnT and ras GTPases in mammalian cells as has been reported for yeast cells."] -> explicitly argues
     against a Ras/GTPase functional role.
-  - [PMID:16162815 "A complex of six components was formed without PIG-Y."] -> PIG-Y is a
+  - [source: PMID:16162815 "A complex of six components was formed without PIG-Y."] -> PIG-Y is a
     required accessory/regulatory subunit, not part of the catalytic minimal core assembly.
 
 - UniProt (Q3MUY2):

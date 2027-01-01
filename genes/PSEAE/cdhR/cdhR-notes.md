@@ -10,8 +10,8 @@ PMC searches failed on 2026-11-05 (server errors), so later CdhR papers could no
   GATase1_AraC_ArgR_like domain), PANTHER PTHR43130.
 - Required for growth on carnitine and for carnitine induction of the PA5388-PA5384 (cdh)
   transcripts
-  [PMID:19406895 "The PA5389 and PA1998 transcription factors are required for growth on carnitine."];
-  [PMID:19406895 "PA5389 is required for induction of the PA5388-PA5384 transcripts in response to carnitine"].
+  [source: PMID:19406895 "The PA5389 and PA1998 transcription factors are required for growth on carnitine."];
+  [source: PMID:19406895 "PA5389 is required for induction of the PA5388-PA5384 transcripts in response to carnitine"].
 - UniProt curated function (ECO:0000269, PubMed:19406895): "Induces the transcription of the
   PA5384-PA5388 operon in response to carnitine."
 - No direct DNA-binding data are in the sources read here; DNA binding rests on the AraC HTH domain.

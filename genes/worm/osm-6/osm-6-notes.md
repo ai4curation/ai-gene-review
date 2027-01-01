@@ -23,37 +23,25 @@ the GATase-like fold is used structurally, not enzymatically (consistent with a 
 
 - **Structural subunit of the IFT-B complex.** In *Chlamydomonas*, the 16S IFT "raft" (IFT particle)
   contains ≥16 polypeptides, two of which are homologues of the *C. elegans* OSM-1 and OSM-6 proteins
-  required for sensory ciliary function [PMID:10545497 "the basic subunit of IFT rafts is a 16S
-  multiprotein complex containing at least 16 polypeptides, two of which share sequence homology with
-  the OSM-1 and OSM-6 proteins that are required for sensory ciliary function in C. elegans"].
+  required for sensory ciliary function [source: PMID:10545497 "the basic subunit of IFT rafts is a 16S multiprotein complex containing at least 16 polypeptides, two of which share sequence homology with the OSM-1 and OSM-6 proteins that are required for sensory ciliary function in C. elegans"].
   OSM-6 is explicitly "the ortholog of human IFT52" and is used as the canonical GFP-tagged **IFT-B
-  component** reporter [PMID:22922713 "the GFP-tagged IFT-B component OSM-6 (the ortholog of human
-  IFT52)"].
+  component** reporter [source: PMID:22922713 "the GFP-tagged IFT-B component OSM-6 (the ortholog of human IFT52)"].
 
 - **Cargo of the IFT motors / moves by IFT.** OSM-6::GFP moves anterogradely (kinesin-II driven) and
   retrogradely along cilia. Kinesin-II and its cargo OSM-1 and OSM-6 all move at ~1.1 µm/s in the
-  retrograde direction along cilia and dendrites [PMID:10545497 "OSM-1 and OSM-6, all move at
-  approximately 1.1 microm/s in the retrograde direction along cilia and dendrites"]. Retrograde
-  movement in cilia (but not dendrites) requires the CHE-3 (DHC1b/dynein-2) motor [PMID:10545497
-  "the class DHC1b cytoplasmic dynein, CHE-3, is specifically responsible for the retrograde transport
-  of the anterograde motor, kinesin-II, and its cargo within sensory cilia"]. Ciliary entry of dynein-2
-  itself depends on an intact IFT-B complex [PMID:28479320 "Disruption of the dynein-2 tail domain,
-  light intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary
-  localization"].
+  retrograde direction along cilia and dendrites [source: PMID:10545497 "OSM-1 and OSM-6, all move at approximately 1.1 microm/s in the retrograde direction along cilia and dendrites"]. Retrograde
+  movement in cilia (but not dendrites) requires the CHE-3 (DHC1b/dynein-2) motor [source: PMID:10545497 "the class DHC1b cytoplasmic dynein, CHE-3, is specifically responsible for the retrograde transport of the anterograde motor, kinesin-II, and its cargo within sensory cilia"]. Ciliary entry of dynein-2
+  itself depends on an intact IFT-B complex [source: PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization"].
 
 - **Required for cilium (axoneme) assembly.** osm-6 mutants have normal transition zones but severely
   shortened axonemes with ectopic doublet microtubules assembling proximal to the cilium
-  [PMID:2428682 "The cilia in che-13 (e1805), osm-1 (p808), osm-5 (p813), and osm-6 (p811) mutants have
-  normal transition zones and severely shortened axonemes. Doublet-microtubules, attached to the
-  membrane by Y links, assemble ectopically proximal to the cilia in these mutants"]. Cloning +
+  [source: PMID:2428682 "The cilia in che-13 (e1805), osm-1 (p808), osm-5 (p813), and osm-6 (p811) mutants have normal transition zones and severely shortened axonemes. Doublet-microtubules, attached to the membrane by Y links, assemble ectopically proximal to the cilia in these mutants"]. Cloning +
   transformation rescue + genetic mosaics show osm-6 acts **cell-autonomously** in ciliated sensory
-  neurons [PMID:9475731 "we conclude from an analysis of genetic mosaics that osm-6 acts cell
-  autonomously in affecting cilium structure"].
+  neurons [source: PMID:9475731 "we conclude from an analysis of genetic mosaics that osm-6 acts cell autonomously in affecting cilium structure"].
 
 - **Localization.** OSM-6::GFP is expressed exclusively in ciliated sensory neurons; the fusion rescues
   the mutant and accumulates in cytoplasm including processes and dendritic endings where cilia sit
-  [PMID:9475731 "The OSM-6::GFP protein was localized to cytoplasm, including processes and dendritic
-  endings where sensory cilia are situated"]. Expression is controlled by the RFX transcription factor
+  [source: PMID:9475731 "The OSM-6::GFP protein was localized to cytoplasm, including processes and dendritic endings where sensory cilia are situated"]. Expression is controlled by the RFX transcription factor
   DAF-19: "in the case of daf-19, reduced OSM-6::GFP accumulation" [PMID:9475731]. Experimentally
   localized to: non-motile (sensory) cilium and transition zone [PMID:10545497], ciliary basal body
   [PMID:22922713], and neuronal cell body [PMID:9475731]. Used as a ciliary IFT marker in RAB-28 work
@@ -69,16 +57,12 @@ of OSM-6:
   and the IMP is a WormBase curator annotation.)
 - **Chemotaxis / chemosensation defect** and dye-filling defect [PMID:2428682].
 - **Mechanosensation defect** — nose-touch response requires intact ciliated sensory endings
-  [PMID:8460126 "Mutant animals that have defective ciliated sensory endings ... fail to respond to
-  touch to the nose"] (osm-6 mutants are among such ciliary-defective animals; WB IMP).
+  [source: PMID:8460126 "Mutant animals that have defective ciliated sensory endings ... fail to respond to touch to the nose"] (osm-6 mutants are among such ciliary-defective animals; WB IMP).
 - **Dauer formation** — osm-6 is one of the cilium-structure genes acting at a single step in the
-  chemosensory dauer pathway [PMID:1732156 "Dauer-defective mutations in nine genes cause structurally
-  defective chemosensory cilia, thereby blocking chemosensation"]; IGI with a daf gene.
+  chemosensory dauer pathway [source: PMID:1732156 "Dauer-defective mutations in nine genes cause structurally defective chemosensory cilia, thereby blocking chemosensation"]; IGI with a daf gene.
 - **Salt-sensing circuit** — hypomorphic osm-6 mutants lack functional sensory cilia and therefore
   have greatly reduced ASEL/AWC salt responses; cell-autonomous cilium rescue restores sensing
-  [PMID:24013594 "We analyzed hypomorphic osm-6 mutants that lack functional sensory cilia (dendritic
-  endings) and found them to have greatly reduced ASEL salt responses and AWCON salt and odor
-  responses"]. The GO:1902075 "cellular response to salt" IMP here reflects this indirect ciliary
+  [source: PMID:24013594 "We analyzed hypomorphic osm-6 mutants that lack functional sensory cilia (dendritic endings) and found them to have greatly reduced ASEL salt responses and AWCON salt and odor responses"]. The GO:1902075 "cellular response to salt" IMP here reflects this indirect ciliary
   requirement, not a salt-signalling activity of OSM-6.
 
 ## What is NOT known (knowledge gaps)

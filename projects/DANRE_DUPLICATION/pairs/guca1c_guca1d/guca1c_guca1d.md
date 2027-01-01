@@ -30,8 +30,8 @@ visual phenotype, so redundancy is suspected but untested.
 ([output.txt](../../../../genes/DANRE/guca1c/guca1c-bioinformatics/output.txt), section 0): gcap1 = guca1aa,
 gcap2 = guca1b, gcap3 = guca1c, gcap4 = guca1d, gcap5 = guca1ab.1 (formerly guca1e), gcap7 = guca1g. zGCAP5 belongs
 to the GCAP1 subfamily and zGCAP7 to GCAP2; only zGCAP3 and zGCAP4 are GCAP3 co-orthologs:
-[PMID:30257895 "A third isoform, GCAP3 (encoded by GUCA1C), occurs in many species, and is expressed only in cones, at least in human and zebrafish [28]; in the latter species, both 3R duplicates (zGCAP3 and zGCAP4, here referred to as GCAP3a and GCAP3b) are cone-specific [24,28,29]."]
-[PMID:30257895 "In zebrafish, an isoform that we identify here as one member of the pair of GCAP1 duplicates (zGCAP5, here referred to as GCAP1b) is cone-specific [23,24]."]
+[source: PMID:30257895 "A third isoform, GCAP3 (encoded by GUCA1C), occurs in many species, and is expressed only in cones, at least in human and zebrafish [28]; in the latter species, both 3R duplicates (zGCAP3 and zGCAP4, here referred to as GCAP3a and GCAP3b) are cone-specific [24,28,29]."]
+[source: PMID:30257895 "In zebrafish, an isoform that we identify here as one member of the pair of GCAP1 duplicates (zGCAP5, here referred to as GCAP1b) is cone-specific [23,24]."]
 
 ## 1. Evidence the pair comes from the TGD
 
@@ -48,9 +48,9 @@ identical to its own medaka ortholog and 78% to the other one
 
 **Literature.** Lamb & Hunt call the pair the 3R (teleost genome duplication) duplicates of GCAP3 (quote above).
 Morales-Camara et al. also place them on different chromosomes:
-[PMID:32422965 "Two orthologous genes—guca1c and guca1d—have been identified in the zebrafish genome on chromosomes 15 and 21, respectively."]
+[source: PMID:32422965 "Two orthologous genes—guca1c and guca1d—have been identified in the zebrafish genome on chromosomes 15 and 21, respectively."]
 The GCAP3 locus is unusual: in gar it seems to have moved, and no conserved neighbours were found across taxa:
-[PMID:30257895 "We were not able to identify a consistent chromosomal relationship between GCAP3 and other gene families, when examined across taxa."]
+[source: PMID:30257895 "We were not able to identify a consistent chromosomal relationship between GCAP3 and other gene families, when examined across taxa."]
 
 **Synteny (my check).** Two neighbouring gene pairs are retained next to both copies: tgfb1a/tgfb1b and
 lpar6a/lpar6b lie within 1.5 Mb of guca1c and guca1d respectively, in both scan directions
@@ -69,16 +69,16 @@ neighbouring gene pairs. Synteny cannot add more because the GCAP3 neighbourhood
 - **Architecture.** Both keep the N-myristoylation glycine and intact Ca2+-binding loops in EF2-EF4 (positions 1, 3,
   5 and 12 of each loop), as in gar and medaka ([RESULTS.md](../../../../genes/DANRE/guca1c/guca1c-bioinformatics/RESULTS.md)).
 - **Both activate the cyclase.** In one assay of all six zebrafish GCAPs:
-  [PMID:21829700 "Isoforms 1-4 were strong, 5 and 7 were weak activators of membrane bound guanylate cyclase."]
+  [source: PMID:21829700 "Isoforms 1-4 were strong, 5 and 7 were weak activators of membrane bound guanylate cyclase."]
   With native zebrafish retinal membranes, both gave highly significant Ca2+-dependent activation:
-  [PMID:23940527 "Differences of activities in the presence of zGCAPs were highly significant: zGCAP3 (t = 9.53, ***P≤0.001); zGCAP4 (t = 10.26, ***P≤0.001)"]
+  [source: PMID:23940527 "Differences of activities in the presence of zGCAPs were highly significant: zGCAP3 (t = 9.53, ***P≤0.001); zGCAP4 (t = 10.26, ***P≤0.001)"]
 - **They differ in Ca2+ sensitivity.**
-  [PMID:21829700 "The IC50 values of zGCAPs could be separated in two groups; one group consisting of zGCAP1, 2, and 3 had IC50 values around 30 nM free [Ca2+], the second group of zGCAP4, 5 and 7 had IC50 values between 180 and 520 nM centered around 400 nM (Table 2 and Figure 3)."]
-  [PMID:18777180 "zGCAP4 was a strong activator of membrane-bound guanylate cyclases from bovine and zebrafish retina, showing half-maximal activation at 520-570 nM free Ca(2+) concentration."]
+  [source: PMID:21829700 "The IC50 values of zGCAPs could be separated in two groups; one group consisting of zGCAP1, 2, and 3 had IC50 values around 30 nM free [Ca2+], the second group of zGCAP4, 5 and 7 had IC50 values between 180 and 520 nM centered around 400 nM (Table 2 and Figure 3)."]
+  [source: PMID:18777180 "zGCAP4 was a strong activator of membrane-bound guanylate cyclases from bovine and zebrafish retina, showing half-maximal activation at 520-570 nM free Ca(2+) concentration."]
   They also differ in Ca2+ binding: zGCAP3 has three high-affinity sites, the other zGCAPs two:
-  [PMID:26061947 "In all zGCAPs at least two binding sites exhibited high affinities for Ca2+ with KD values in the submicromolar range (KD1 and KD2 in Table 2), for zGCAP3 also the third site (KD3) showed high affinity for Ca2+, whereas for other zGCAPs the affinity of KD3 was in the micromolar range."]
+  [source: PMID:26061947 "In all zGCAPs at least two binding sites exhibited high affinities for Ca2+ with KD values in the submicromolar range (KD1 and KD2 in Table 2), for zGCAP3 also the third site (KD3) showed high affinity for Ca2+, whereas for other zGCAPs the affinity of KD3 was in the micromolar range."]
 - **Ancestral state.** Not measured. Human GCAP3, assayed in a different system, is half-maximal at 0.52 uM:
-  [PMID:35328663 "mGCAP3 displayed a half-maximal activation of GC1 (IC50) at 0.52 µM Ca2+, thus similar to the values reported in previous studies for hGCAP1 (0.26–0.59 µM [26,45]."]
+  [source: PMID:35328663 "mGCAP3 displayed a half-maximal activation of GC1 (IC50) at 0.52 µM Ca2+, thus similar to the values reported in previous studies for hGCAP1 (0.26–0.59 µM [26,45]."]
   Because mammalian GCAP1 values in that system are also several-fold above the zebrafish GCAP1 value in the Koch
   lab assay, the numbers cannot be compared across labs, and gar GCAP3 has not been assayed.
 
@@ -89,25 +89,25 @@ annotated Ca2+-binding positions differs between the copies.
 ## 3. Expression
 
 - **Cone-specific, both copies.**
-  [PMID:11860507 "These results suggest that zGCAP3 is expressed in all four types of cone photoreceptors, but not in rods."]
-  [PMID:15486694 "The digoxigenin-labeled zGCAP4 antisense RNA probe hybridized specifically to the myoid region of double cones and long single cones protrude above the external limiting membrane."]
-  [PMID:15486694 "Only minimal signal was observed in short single cones."]
+  [source: PMID:11860507 "These results suggest that zGCAP3 is expressed in all four types of cone photoreceptors, but not in rods."]
+  [source: PMID:15486694 "The digoxigenin-labeled zGCAP4 antisense RNA probe hybridized specifically to the myoid region of double cones and long single cones protrude above the external limiting membrane."]
+  [source: PMID:15486694 "Only minimal signal was observed in short single cones."]
 - **Same onset.**
-  [PMID:19168097 "Transcripts of three cone specific guanylate cyclase-activating proteins (zGCAP3, zGCAP4 and zGCAP7) were also detected at 3-4 dpf."]
+  [source: PMID:19168097 "Transcripts of three cone specific guanylate cyclase-activating proteins (zGCAP3, zGCAP4 and zGCAP7) were also detected at 3-4 dpf."]
 - **Adult single-cell data (my reanalysis of GSE175929).** guca1c is in all cones of every type at 57-75 CP10K;
   guca1d in 80-98% of cones at 3.5-6.8 CP10K, lowest in UV cones. Rod signal of both is at the ambient level of the
   cone transducin gnat2 ([scrna_output.txt](../../../../genes/DANRE/guca1c/guca1c-bioinformatics/scrna_output.txt)).
   The published analysis of these data did not list the pair among cone-subtype partitioned genes; it named
   guca1e/guca1e.2 instead:
-  [PMID:34462505 "Additionally, we found multiple pairs of paralogous genes that were differentially enriched between UV cones (grk7b, cngb3.2, and guca1e) and other cone types (grk7a, cngb3.1, and guca1e.2)."]
+  [source: PMID:34462505 "Additionally, we found multiple pairs of paralogous genes that were differentially enriched between UV cones (grk7b, cngb3.2, and guca1e) and other cone types (grk7a, cngb3.1, and guca1e.2)."]
 - **Protein.** zGCAP3 is abundant in cones:
-  [PMID:23940527 "Although transcription and protein expression levels of zGC3 are similar to that of the cyclase regulator guanylate cyclase-activating protein 3 (zGCAP3), we surprisingly found that zGCAP3 is present in a 28-fold molar excess over zGC3 in zebrafish retinae."]
+  [source: PMID:23940527 "Although transcription and protein expression levels of zGC3 are similar to that of the cyclase regulator guanylate cyclase-activating protein 3 (zGCAP3), we surprisingly found that zGCAP3 is present in a 28-fold molar excess over zGC3 in zebrafish retinae."]
   No zGCAP4 antibody data exist.
 - **Whole larva (E-ERAD-475).** Both are off before hatching; at 3-5 dpf guca1c is 3 TPM and guca1d 5-8 TPM, so the
   larval ratio differs from the adult one ([output.txt](../../../../genes/DANRE/guca1c/guca1c-bioinformatics/output.txt), section 4).
 - **Pre-duplication state.** Spotted gar GCAP3 has a Bgee RNA-seq call in the eye (97.7) and only low calls
   elsewhere. Lamb & Hunt detected GCAP3 transcripts in both gar and bowfin:
-  [PMID:30257895 "Interestingly, in both bowfin and Florida gar we found transcripts for all six jawed vertebrate isoforms, though GCAP3 and GCAP2-B were present at lower levels than the other four isoforms (GCAP1, GCAP1-L, GCAP2 and GCAP2-A)."]
+  [source: PMID:30257895 "Interestingly, in both bowfin and Florida gar we found transcripts for all six jawed vertebrate isoforms, though GCAP3 and GCAP2-B were present at lower levels than the other four isoforms (GCAP1, GCAP1-L, GCAP2 and GCAP2-A)."]
   Human GCAP3 is cone-specific (PMID:11860507). The ancestral gene was therefore a cone gene, and both copies kept
   that; no gar data resolve cone subtypes.
 
@@ -119,13 +119,13 @@ against guca1d. No expression domain is copy-specific.
 **guca1c**
 
 - Morpholino knockdown abolished zGCAP3 but left larval optokinetic and optomotor responses normal:
-  [PMID:23940527 "No significant differences in behavioral responses among wild type, morphants and control morphants were found, indicating that a loss of zGCAP3 has no consequences in primary visual processing in the larval retina despite its prominent expression pattern."]
+  [source: PMID:23940527 "No significant differences in behavioral responses among wild type, morphants and control morphants were found, indicating that a loss of zGCAP3 has no consequences in primary visual processing in the larval retina despite its prominent expression pattern."]
   The authors attribute this to other GCAPs, naming zGCAP4:
-  [PMID:23940527 "A good substitute for zGCAP3 might be zGCAP4, because its transcripts are also detected at 3.5 dpf [8] and it is a strong activator of membrane bound GCs with a similar apparent affinity for GCs [17], [20]."]
+  [source: PMID:23940527 "A good substitute for zGCAP3 might be zGCAP4, because its transcripts are also detected at 3.5 dpf [8] and it is a strong activator of membrane bound GCs with a similar apparent affinity for GCs [17], [20]."]
 - CRISPR knockout (premature stop; mRNA below 40% of wild type), studied for a glaucoma link:
-  [PMID:32422965 "One of the most interesting phenotypic findings in guca1c KO animals was the upregulation of GFAP in Müller cells, and the evidence of apoptosis in some ganglion, indicating the existence of gliosis and glaucoma-like alterations associated with GCAP3 LoF."]
+  [source: PMID:32422965 "One of the most interesting phenotypic findings in guca1c KO animals was the upregulation of GFAP in Müller cells, and the evidence of apoptosis in some ganglion, indicating the existence of gliosis and glaucoma-like alterations associated with GCAP3 LoF."]
   Cone physiology was not measured, and guca1d was not examined:
-  [PMID:32422965 "Because there is no evidence of functional divergence among these genes, we prioritized guca1c LoF analysis in our study, although possible compensatory phenotypic effects by guca1d on a guca1c KO background cannot be disregarded."]
+  [source: PMID:32422965 "Because there is no evidence of functional divergence among these genes, we prioritized guca1c LoF analysis in our study, although possible compensatory phenotypic effects by guca1d on a guca1c KO background cannot be disregarded."]
 
 **guca1d**
 

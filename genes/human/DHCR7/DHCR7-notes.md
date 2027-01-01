@@ -6,10 +6,8 @@ the ER-membrane enzyme catalysing the FINAL step of the Kandutsch-Russell arm of
 biosynthesis: NADPH-dependent reduction of the C7-C8 double bond of 7-dehydrocholesterol (7-DHC)
 to cholesterol.
 
-- Cloning/expression + catalytic activity: [PMID:9465114 "The Delta7-sterol reductase is the
-  ultimate enzyme of cholesterol biosynthesis in vertebrates and is absent from yeast."] and
-  [PMID:9465114 "Microsomes from Saccharomyces cerevisiae strains heterologously expressing the
-  human cDNA remove the C7-8 double bond in 7-dehydrocholesterol."]; "The conversion to
+- Cloning/expression + catalytic activity: [source: PMID:9465114 "The Delta7-sterol reductase is the ultimate enzyme of cholesterol biosynthesis in vertebrates and is absent from yeast."] and
+  [source: PMID:9465114 "Microsomes from Saccharomyces cerevisiae strains heterologously expressing the human cDNA remove the C7-8 double bond in 7-dehydrocholesterol."]; "The conversion to
   cholesterol depends on NADPH".
 - UniProt FUNCTION: "Oxidoreductase that catalyzes the last step of the cholesterol synthesis
   pathway, which transforms cholesta-5,7-dien-3beta-ol (7-dehydrocholesterol,7-DHC) into
@@ -20,25 +18,19 @@ to cholesterol.
   0047598 throughout). QuickGO confirms GO:0047598 label + non-obsolete.
 
 7-DHC is also the precursor of vitamin D3, so DHCR7 partitions 7-DHC between cholesterol and
-vitamin D synthesis [PMID:25637936 "DHCR7 is important for both cholesterol and vitamin D
-synthesis"; "as 7DHC can be converted into cholesterol or vitamin D, DHCR7 represents a switch
-between these vital molecules in skin cells exposed to UVB"].
+vitamin D synthesis [source: PMID:25637936 "DHCR7 is important for both cholesterol and vitamin D synthesis"] [source: PMID:25637936 "as 7DHC can be converted into cholesterol or vitamin D, DHCR7 represents a switch between these vital molecules in skin cells exposed to UVB"].
 
 ## Localization
-ER membrane, multi-pass. [PMID:9878250 "these two related proteins are in the endoplasmic
-reticulum"]. UniProt SUBCELLULAR LOCATION: Endoplasmic reticulum membrane; Multi-pass membrane
+ER membrane, multi-pass. [source: PMID:9878250 "these two related proteins are in the endoplasmic reticulum"]. UniProt SUBCELLULAR LOCATION: Endoplasmic reticulum membrane; Multi-pass membrane
 protein. HPA IDA -> ER. IDA PMID:9878250 also assigns nuclear outer membrane (contiguous with
 ER/nuclear envelope) and ER. 7 predicted TM helices. Note GO:0005640 nuclear outer membrane is
 part of ER envelope continuum — plausible but non-core.
 
 ## DHCR24 / TMEM147 interactions
 - Interacts physically+functionally with DHCR24 (Q15392), the other terminal reductase; DHCR24
-  knockdown ablates DHCR7 activity [PMID:25637936 "24-Dehydrocholesterol reductase (DHCR24) and
-  7-dehydrocholesterol reductase (DHCR7) coimmunoprecipitate, and when the DHCR24 gene is knocked
-  down by siRNA, DHCR7 activity is also ablated."]. IPI to Q15392 is DHCR24 -> keep as
+  knockdown ablates DHCR7 activity [source: PMID:25637936 "24-Dehydrocholesterol reductase (DHCR24) and 7-dehydrocholesterol reductase (DHCR7) coimmunoprecipitate, and when the DHCR24 gene is knocked down by siRNA, DHCR7 activity is also ablated."]. IPI to Q15392 is DHCR24 -> keep as
   interaction, but bare 'protein binding' is uninformative; MARK_AS_OVER_ANNOTATED.
-- Interacts with TMEM147 (Q9BVK8) [PMID:32694168 "TMEM147 also physically interacts with the key
-  sterol reductase DHCR7"]. IPI 'protein binding' -> MARK_AS_OVER_ANNOTATED.
+- Interacts with TMEM147 (Q9BVK8) [source: PMID:32694168 "TMEM147 also physically interacts with the key sterol reductase DHCR7"]. IPI 'protein binding' -> MARK_AS_OVER_ANNOTATED.
 
 ## Cholesterol-5,6-oxide hydrolase (ChEH) / AEBS — GO:0033963
 IMP PMID:20615952: DHCR7 + EBP (D8D7I) together reconstitute cholesterol-5,6-epoxide hydrolase
@@ -52,9 +44,7 @@ and its full text supports it — treat accordingly.
 
 ## Ferroptosis — GO:0160020 positive regulation of ferroptosis
 Two 2024 Nature papers (IMP): DHCR7 is pro-ferroptotic because it consumes the anti-ferroptotic
-metabolite 7-DHC. [PMID:38297129 "we identify proferroptotic activity of 7-dehydrocholesterol
-reductase (DHCR7) and an unexpected prosurvival function of its substrate, 7-dehydrocholesterol
-(7-DHC)"]. [PMID:38297130 "DHCR7 functions as a pro-ferroptotic gene"]. Real, experimentally
+metabolite 7-DHC. [source: PMID:38297129 "we identify proferroptotic activity of 7-dehydrocholesterol reductase (DHCR7) and an unexpected prosurvival function of its substrate, 7-dehydrocholesterol (7-DHC)"]. [source: PMID:38297130 "DHCR7 functions as a pro-ferroptotic gene"]. Real, experimentally
 supported regulatory role (via depleting a radical-trapping sterol); non-core relative to the
 biosynthetic function. KEEP_AS_NON_CORE.
 

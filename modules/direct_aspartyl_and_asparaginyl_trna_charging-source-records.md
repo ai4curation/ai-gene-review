@@ -4,29 +4,29 @@ Database records were checked on 27 December 2026. The UniSave links pin the pro
 
 ## Primary evidence
 
-The structure study used yeast AspRS and its substrates. [PMID:8313877 “The crystal structures of the various complexes formed by yeast aspartyl-tRNA synthetase (AspRS) and its substrates provide snapshots of the active site corresponding to different steps of the aminoacylation reaction.”]
+The structure study used yeast AspRS and its substrates. [source: PMID:8313877 "The crystal structures of the various complexes formed by yeast aspartyl-tRNA synthetase (AspRS) and its substrates provide snapshots of the active site corresponding to different steps of the aminoacylation reaction."]
 
-The authors added ATP or AMPPcP and aspartate to yeast AspRS–tRNA crystals. [PMID:8313877 “Native crystals of the binary complex tRNA-AspRS were soaked in solutions containing the two other substrates, ATP (or its analog AMPPcP) and aspartic acid.”]
+The authors added ATP or AMPPcP and aspartate to yeast AspRS–tRNA crystals. [source: PMID:8313877 "Native crystals of the binary complex tRNA-AspRS were soaked in solutions containing the two other substrates, ATP (or its analog AMPPcP) and aspartic acid."]
 
-The crystal reaction yielded the adenylate intermediate or aspartyl-tRNA. [PMID:8313877 “When all substrates are present in the crystal, this leads to the formation of the aspartyl-adenylate and/or the aspartyl-tRNA.”]
+The crystal reaction yielded the adenylate intermediate or aspartyl-tRNA. [source: PMID:8313877 "When all substrates are present in the crystal, this leads to the formation of the aspartyl-adenylate and/or the aspartyl-tRNA."]
 
-Complementation identified a cytosolic AsnRS in budding yeast. [PMID:9605503 “Exploiting the asparagine auxotrophy of the Saccharomyces cerevisiae mutant strain 8556a, we have isolated the gene for the cytosolic asparaginyl-tRNA synthetase (AsnRS) of S. cerevisiae, by functional complementation of the mutation affecting this strain.”]
+Complementation identified a cytosolic AsnRS in budding yeast. [source: PMID:9605503 "Exploiting the asparagine auxotrophy of the Saccharomyces cerevisiae mutant strain 8556a, we have isolated the gene for the cytosolic asparaginyl-tRNA synthetase (AsnRS) of S. cerevisiae, by functional complementation of the mutation affecting this strain."]
 
-The authors identified the gene as DED81. [PMID:9605503 “The isolated gene could be identified to the open reading frame YHR019, called DED81, located on chromosome VIII.”]
+The authors identified the gene as DED81. [source: PMID:9605503 "The isolated gene could be identified to the open reading frame YHR019, called DED81, located on chromosome VIII."]
 
-Recombinant budding yeast AsnRS charged unfractionated yeast tRNA with asparagine. [PMID:9605503 “We showed that the recombinant S. cerevisiae AsnRS was able to charge unfractionated yeast tRNA, but not E. coli tRNA, with asparagine.”]
+Recombinant budding yeast AsnRS charged unfractionated yeast tRNA with asparagine. [source: PMID:9605503 "We showed that the recombinant S. cerevisiae AsnRS was able to charge unfractionated yeast tRNA, but not E. coli tRNA, with asparagine."]
 
-The study examined cytosolic AspRS from P. falciparum. [PMID:19443655 “This article focuses on the atypical functional and structural properties of Plasmodium falciparum cytosolic AspRS, the causative parasite of human malaria.”]
+The study examined cytosolic AspRS from P. falciparum. [source: PMID:19443655 "This article focuses on the atypical functional and structural properties of Plasmodium falciparum cytosolic AspRS, the causative parasite of human malaria."]
 
-The study compared wild-type and mutant parasite AspRS activity with that of yeast and human enzymes. [PMID:19443655 “Comparison of the tRNA aminoacylation activity of wild-type and mutant parasite AspRSs with those of yeast and human AspRSs revealed unique properties.”]
+The study compared wild-type and mutant parasite AspRS activity with that of yeast and human enzymes. [source: PMID:19443655 "Comparison of the tRNA aminoacylation activity of wild-type and mutant parasite AspRSs with those of yeast and human AspRSs revealed unique properties."]
 
-The AsnRS study examined P. falciparum. [PMID:24196969 “Genome sequencing revealed an extreme AT-rich genome and a profusion of asparagine repeats associated with low complexity regions (LCRs) in proteins of the malarial parasite Plasmodium falciparum.”]
+The AsnRS study examined P. falciparum. [source: PMID:24196969 "Genome sequencing revealed an extreme AT-rich genome and a profusion of asparagine repeats associated with low complexity regions (LCRs) in proteins of the malarial parasite Plasmodium falciparum."]
 
-The authors examined asparaginyl-tRNA synthetase activity in vitro. [PMID:24196969 “Here, we studied tRNA(Asn) accumulation as well as the catalytic capacities of the asparaginyl-tRNA synthetase of the parasite in vitro.”]
+The authors examined asparaginyl-tRNA synthetase activity in vitro. [source: PMID:24196969 "Here, we studied tRNA(Asn) accumulation as well as the catalytic capacities of the asparaginyl-tRNA synthetase of the parasite in vitro."]
 
-The genome study examined a type II C. parvum isolate. [PMID:15044751 “We report the complete genome sequence of C. parvum, type II isolate.”]
+The genome study examined a type II C. parvum isolate. [source: PMID:15044751 "We report the complete genome sequence of C. parvum, type II isolate."]
 
-C. parvum lacks an apicoplast and a mitochondrial genome. [PMID:15044751 “In contrast to Plasmodium and Toxoplasma, the parasite lacks an apicoplast and its genome, and possesses a degenerate mitochondrion that has lost its genome.”]
+C. parvum lacks an apicoplast and a mitochondrial genome. [source: PMID:15044751 "In contrast to Plasmodium and Toxoplasma, the parasite lacks an apicoplast and its genome, and possesses a degenerate mitochondrion that has lost its genome."]
 
 ## Database records
 

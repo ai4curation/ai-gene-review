@@ -57,25 +57,15 @@ What the class does, from the full text:
 - It oxidises shikimate with NADP(+), k_cat 0.2 s⁻¹, Km 234 µM shikimate / 37 µM NADP(+).
 - That is ~1000-fold below *E. coli* AroE (236.7 s⁻¹) and comparable to YdiB (0.117 s⁻¹).
 - It does **not** accept quinate with either cofactor, so it is not YdiB-class either.
-- It is strictly NADP(+)-dependent: [PMID:15735308 "HI0607 was very specific for NADP + and
-  did not utilize NAD + as a cofactor."] The structural basis in HI0607 is Arg-151 contacting
-  the 2'-phosphate; note the paper's wording is [PMID:15735308 "Arg-151 of HI0607 is conserved
-  among AroE and some SDH-L proteins from different organisms."] — *some*, not all. Whether
+- It is strictly NADP(+)-dependent: [source: PMID:15735308 "HI0607 was very specific for NADP + and did not utilize NAD + as a cofactor."] The structural basis in HI0607 is Arg-151 contacting
+  the 2'-phosphate; note the paper's wording is [source: PMID:15735308 "Arg-151 of HI0607 is conserved among AroE and some SDH-L proteins from different organisms."] — *some*, not all. Whether
   PP_3768 retains it was not checked, and the review makes no residue claim about it.
-- The authors' own reading: [PMID:15735308 "This low turnover rate can be attributed to
-  substrate specificity, indicating that shikimate may not be the biological substrate for
-  the SDH-L enzyme."] and [PMID:15735308 "These observations indicate that the SDH-L protein
-  shares kinetic and structural properties with both AroE and YdiB shikimate dehydrogenases
-  but may have an unrelated biological function."]
-- Their conclusion on role: [PMID:15735308 "Because SDH-L catalyzes the oxidation of
-  shikimate and is only present in distinct classes of pathogenic organisms, it is likely
-  that this enzyme is involved in a novel branch from the shikimate pathway."]
-- And the paralog context that makes it decisive: [PMID:15735308 "Aside from HI0607, the
-  AroE (HI0655) enzyme was also identified in H. influenzae"] — the archetype is *not* its
+- The authors' own reading: [source: PMID:15735308 "This low turnover rate can be attributed to substrate specificity, indicating that shikimate may not be the biological substrate for the SDH-L enzyme."] and [source: PMID:15735308 "These observations indicate that the SDH-L protein shares kinetic and structural properties with both AroE and YdiB shikimate dehydrogenases but may have an unrelated biological function."]
+- Their conclusion on role: [source: PMID:15735308 "Because SDH-L catalyzes the oxidation of shikimate and is only present in distinct classes of pathogenic organisms, it is likely that this enzyme is involved in a novel branch from the shikimate pathway."]
+- And the paralog context that makes it decisive: [source: PMID:15735308 "Aside from HI0607, the AroE (HI0655) enzyme was also identified in H. influenzae"] — the archetype is *not* its
   own organism's biosynthetic enzyme, exactly as PP_3768 is not KT2440's (PP_0074 is).
 - Not a metalloenzyme: Zn²⁺, Ca²⁺, Mg²⁺ and Mn²⁺ gave no rate enhancement, and
-  [PMID:15735308 "EDTA did not affect the reaction rate, indicating that there is no
-  divalent metal dependence on the reaction mechanism."]
+  [source: PMID:15735308 "EDTA did not affect the reaction rate, indicating that there is no divalent metal dependence on the reaction mechanism."]
 - Soluble dimer by gel filtration, consistent with the cytosol row.
 
 ## Changes made
@@ -170,8 +160,7 @@ and all three were acted on. None changed a verdict.
    dedicated enzyme in the organism, ~10³-fold below AroE, no in vivo phenotype. Two answers,
    both already available: the tiers judge a *measured* activity and there is none on this
    protein or on any *Pseudomonas* SDH-L, so what they would be ranking is an inference; and
-   0.2 s⁻¹ is not noise in absolute terms — [PMID:15735308 "but it was comparable with the
-   published rate for E. coli YdiB (0.117 s −1 )"], and nobody demotes YdiB.
+   0.2 s⁻¹ is not noise in absolute terms — [source: PMID:15735308 "but it was comparable with the published rate for E. coli YdiB (0.117 s −1 )"], and nobody demotes YdiB.
 
 2. **The positive tree point is now cited.** The `GO:0004764` root IBD has seven seeds
    spanning both branches below its node — "Seeds: 7 of 7 resolved to leaves of this tree.

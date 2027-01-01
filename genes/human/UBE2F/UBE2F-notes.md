@@ -66,9 +66,7 @@ PANTHER/PAINT evidence. No ProtNLM2 file or prediction-evidence folder was opene
   tail (FIERTFN) follows, with only 2/7 identity to canonical 179-185
   (UBE2F-bioinformatics/RESULTS.md, alignment.txt).
 - Retained: the N-terminal UBA3-docking extension (canonical "Interaction with UBA3" region 1-29),
-  the N-acetyl-Met1/Leu2/Leu4 surface that binds the DCNL PONY domain [PMID:23201271
-  "LC-MS/MS analysis revealed UBE2F as retaining its N-terminal methionine and being
-  N-terminally acetylated"], and the first ~60 residues of the UBC fold (helix 1 and beta 1-4).
+  the N-acetyl-Met1/Leu2/Leu4 surface that binds the DCNL PONY domain [source: PMID:23201271 "LC-MS/MS analysis revealed UBE2F as retaining its N-terminal methionine and being N-terminally acetylated"], and the first ~60 residues of the UBC fold (helix 1 and beta 1-4).
 - Lost: the HPN motif (His106-Pro107-Asn108) and catalytic Cys116 (C116 mutagenesis abolishes
   NEDD8 conjugation on Q969M7), plus the C-terminal helices of the UBC core. UniProt's PROSITE
   rule PRU00388 carries the matching CAUTION ("Lacks conserved residue(s) required for the

@@ -12,7 +12,7 @@ DONKEY40 cohort review. Unreviewed TrEMBL entry, 739 aa, "Protein transport prot
 - 99.32% identity to human SEC23A over 739 aligned residues; lacks a 26-residue segment corresponding to human 554-579; Zn-finger Cys61/66/85/88 conserved [file:EQUAS/SEC23A/SEC23A-bioinformatics/RESULTS.md].
 
 ## Biology
-- COPII inner-coat component: deforms ER membrane into vesicles and selects cargo [human UniProt "Component of the coat protein complex II (COPII)"].
+- COPII inner-coat component: deforms ER membrane into vesicles and selects cargo [source: file:human/SEC23A/SEC23A-uniprot.txt "Component of the coat protein complex II (COPII)"] (human UniProt).
 - Sar1 GAP: "The outer coat stimulates the GTPase-activating protein Sec23 which activates Sar1 GTP hydrolysis" [PMID:21235735].
 - Location: COPII vesicle membrane, ER membrane, cytosol, enriched at ER exit sites [human UniProt, PMID:8898360 via UniProt evidence].
 - Sec23/24 recruits SEC22B cargo into COPII vesicles [human UniProt SUBUNIT].

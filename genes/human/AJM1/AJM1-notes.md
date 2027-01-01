@@ -26,8 +26,8 @@ curatorial reading differs.
 
 **falcon, given the same ambiguous symbol, handled it correctly**, which is a useful contrast:
 
-> [file:genes/human/AJM1/AJM1-deep-research-falcon.md "However, **the literature is limited for this specific human protein**. Most detailed AJM-1 literature concerns the *Caenorhabditis elegans* ortholog."]
-> [file:genes/human/AJM1/AJM1-deep-research-falcon.md "Human AJM1 is a poorly characterized, probably non-enzymatic protein whose conserved domains and nematode ortholog suggest a structural or scaffolding role at cell–cell junctions. Direct validation of this role in human cells remains inadequate."]
+> [source: file:human/AJM1/AJM1-deep-research-falcon.md "However, **the literature is limited for this specific human protein**. Most detailed AJM-1 literature concerns the *Caenorhabditis elegans* ortholog."]
+> [source: file:human/AJM1/AJM1-deep-research-falcon.md "Human AJM1 is a poorly characterized, probably non-enzymatic protein whose conserved domains and nematode ortholog suggest a structural or scaffolding role at cell–cell junctions. Direct validation of this role in human cells remains inadequate."]
 
 ## The headline: eight rows, one worm protein
 
@@ -53,8 +53,8 @@ So: inference on inference, no measurement at any step. The worm *does* have one
 grounded ciliary annotation — `GO:0036064` ciliary basal body (IDA) — from the Girdin paper. But
 that paper scopes the mechanism explicitly:
 
-> [PMID:27623382 "C. elegans Girdin also regulates localization of the apical junction component AJM-1, suggesting that in nematodes Girdin may position BBs via rootletin- and AJM-1-dependent anchoring to the cytoskeleton and plasma membrane, respectively."]
-> [PMID:27623382 "Together, our results describe a conserved role for Girdin in BB positioning and ciliogenesis."]
+> [source: PMID:27623382 "C. elegans Girdin also regulates localization of the apical junction component AJM-1, suggesting that in nematodes Girdin may position BBs via rootletin- and AJM-1-dependent anchoring to the cytoskeleton and plasma membrane, respectively."]
+> [source: PMID:27623382 "Together, our results describe a conserved role for Girdin in BB positioning and ciliogenesis."]
 
 The conserved claim is about **Girdin**, not AJM-1; the AJM-1 mechanism is "in nematodes". So the
 best ciliary evidence in the donor names a *different compartment* and *disclaims transfer*.
@@ -67,7 +67,7 @@ technique for all-electronic genes.
 
 I suspected `GO:0043296 apical junction complex` of a lineage mismatch: the nematode CeAJ is not
 built from vertebrate parts, and falcon says so too
-[file:genes/human/AJM1/AJM1-deep-research-falcon.md "Mammalian junctional complexes differ from the nematode CeAJ; functional conservation remains untested."].
+[source: file:human/AJM1/AJM1-deep-research-falcon.md "Mammalian junctional complexes differ from the nematode CeAJ; functional conservation remains untested."].
 
 Checking the **term definition** rather than the label killed the objection. GO:0043296 is
 deliberately written to span both: the vertebrate tight junction/zonula adherens/desmosome unit
@@ -91,7 +91,7 @@ architecture is structurally resolved.)
 
 The founding paper places AJM-1 **basal to** the cadherin-catenin complex:
 
-> [PMID:11715019 "We have characterized the novel coiled-coil protein AJM-1, which localizes to an apical junctional domain of Caenorhabditis elegans epithelia basal to the HMR-HMP (cadherin-catenin) complex."]
+> [source: PMID:11715019 "We have characterized the novel coiled-coil protein AJM-1, which localizes to an apical junctional domain of Caenorhabditis elegans epithelia basal to the HMR-HMP (cadherin-catenin) complex."]
 
 So `GO:0005912 adherens junction` is a neighbouring-domain description, not a claim that AJM-1 is
 a cadherin-complex component. Kept, but flagged in the row.

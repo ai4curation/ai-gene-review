@@ -25,8 +25,7 @@ Context: reviewed as the experimentally characterised reference for HORSE/ENTR1
 
 ### Literature (human unless stated)
 - PMID:23108400 (abstract only): early/recycling endosomes; midbody in cytokinesis; PTPN13 and
-  GIT1 complex; multinucleation on over/under-expression ["Overexpression as well as
-  downregulation correlates with the generation of multinucleate cells."].
+  GIT1 complex; multinucleation on over/under-expression [source: PMID:23108400 "Overexpression as well as downregulation correlates with the generation of multinucleate cells."].
 - PMID:25278552 (full text): VPS35 interactome; colocalizes with VPS35; knockdown reduces GLUT1
   surface/total levels, minor effects on CD97 and TRAILR1.
 - PMID:27767179 (full text): basal body and centrosome localization via aa 1-100; IFT88
@@ -34,9 +33,7 @@ Context: reviewed as the experimentally characterised reference for HORSE/ENTR1
   IMCD3); polycystin-2 ciliary localization reduced, Rab8 unaffected.
 - PMID:31308371 (full text, not in GOA): ENTR1/PTPN13/dysbindin promote sorting of Fas into
   intraluminal vesicles and lysosomes; ENTR1 depletion increases Fas recycling and surface
-  levels; ENTR1 cleaved by caspases at aa 236 ["ENTR1 regulates, via binding to the coiled
-  coil domain protein Dysbindin, the delivery of Fas from endosomes to lysosomes thereby
-  controlling termination of Fas signal transduction."]. Basis for NEW GO:0008333.
+  levels; ENTR1 cleaved by caspases at aa 236 [source: PMID:31308371 "ENTR1 regulates, via binding to the coiled coil domain protein Dysbindin, the delivery of Fas from endosomes to lysosomes thereby controlling termination of Fas signal transduction."]. Basis for NEW GO:0008333.
 - PMID:38849673 (full text; mouse cells/tissue): DLG1 upstream of SDCCAG3 and IFT20 in ciliary
   PC2 targeting; SDCCAG3-IFT20 complex.
 - PMID:27373827 (abstract; mouse protein, HeLa assay): Arf6 binding via C-terminal 101 aa,

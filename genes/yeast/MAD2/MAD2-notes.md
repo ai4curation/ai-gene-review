@@ -1,7 +1,7 @@
 # MAD2 (YJL030W) — S. cerevisiae — Curation Notes
 
 Journal of research and reasoning for the AI GO-annotation review of budding yeast Mad2
-(UniProt P40958). Provenance recorded inline as [PMID:NNNN "quoted text"].
+(UniProt P40958). Provenance recorded inline as `[source: PMID:NNNN "quoted text"]`.
 
 ## Identity
 
@@ -11,11 +11,9 @@ Journal of research and reasoning for the AI GO-annotation review of budding yea
   `modules/metaphase_anaphase_transition_and_mitotic_exit.yaml`, where Mad2 is the
   closed-Mad2 active unit of the MCC).
 - Historical note: the original MAD screen paper reports cloning "MAD2" as a putative
-  calcium-binding protein whose disruption is lethal [PMID:1651172 "We cloned MAD2, which
-  encodes a putative calcium-binding protein whose disruption is lethal."]. That clone was
+  calcium-binding protein whose disruption is lethal [source: PMID:1651172 "We cloned MAD2, which encodes a putative calcium-binding protein whose disruption is lethal."]. That clone was
   not the checkpoint gene; the real MAD2 (YJL030W, 196 aa, non-essential) was cloned by
-  Chen et al. 1999 [PMID:10436016 "We have cloned the MAD2 gene, which encodes a protein
-  of 196 amino acids that remains at a constant level during the cell cycle."]. Do not
+  Chen et al. 1999 [source: PMID:10436016 "We have cloned the MAD2 gene, which encodes a protein of 196 amino acids that remains at a constant level during the cell cycle."]. Do not
   cite PMID:1651172 for MAD2 identity.
 
 ## Deep research status
@@ -51,53 +49,21 @@ the description and suggested questions, never as `supporting_by` evidence.
 ## KNOWN (evidence-supported)
 
 1. **Mad1-Mad2 complex.** Tight, cell-cycle-independent, required for checkpoint function
-   [PMID:10436016 "Gel filtration and co-immunoprecipitation analyses reveal that Mad2p
-   tightly associates with another spindle checkpoint component, Mad1p."; "association of
-   Mad2p with Mad1p is critical for checkpoint function and for hyperphosphorylation of
-   Mad1p."]. Mad2p is also needed for Mad1 to form its complex with Bub1-Bub3
-   [PMID:10837255 "We find that formation of this complex requires Mad2p and Mps1p but not
-   Mad3p or Bub2p."].
+   [source: PMID:10436016 "Gel filtration and co-immunoprecipitation analyses reveal that Mad2p tightly associates with another spindle checkpoint component, Mad1p."] [source: PMID:10436016 "association of Mad2p with Mad1p is critical for checkpoint function and for hyperphosphorylation of Mad1p."]. Mad2p is also needed for Mad1 to form its complex with Bub1-Bub3
+   [source: PMID:10837255 "We find that formation of this complex requires Mad2p and Mps1p but not Mad3p or Bub2p."].
 2. **Kinetochore recruitment.** Mps1 phosphorylates Bub1, which recruits Mad1; the
-   reconstitution needs Mad2 [PMID:24402315 "The Mad1 interaction with Bub1 and
-   kinetochores can be reconstituted in the presence of Mps1 and Mad2."; "In contrast to
-   Bub1 and Bub3, Mad2 was required for the association of Mad1 with the
-   Bub1(M)-Spc105-6A fusion kinetochores"]. Quantitatively, [PMID:27170178 "the
-   kinetochore recruits two Mad1-Mad2 heterotetramers for every Bub3-Bub1 molecule."].
-3. **Cdc20 is the target.** [PMID:9461437 "Mad2 and Mad3 coprecipitated with Cdc20 at all
-   stages of the cell cycle. The binding of Mad2 depended on Mad1 and that of Mad3 on Mad1
-   and Mad2."; "Mutants in Cdc20 that were resistant to the spindle checkpoint no longer
-   bound Mad proteins, suggesting that Cdc20 is the target of the spindle checkpoint."].
-4. **MCC and Mad2-Cdc20 subcomplex.** [PMID:11726501 "co-fractionation experiments
-   suggest that Mad2, Mad3 and Bub3 may be concomitantly present in protein complexes with
-   Cdc20."]; [PMID:10704439 "From this we conclude that Mad2p function is essential for a
-   stable Mad3p–Cdc20p interaction, probably because it is itself part of the complex"];
-   [PMID:15879521 "There is a small amount of Mad2-Mad3-Bub3-Cdc20 and a much larger
-   amount of a complex that contains Mad2-Cdc20."; "The kinetochore is not required to
-   form either complex."].
-5. **Molecular activity: APC/C-Cdc20 ubiquitin ligase inhibition.** [PMID:22940250 "We
-   found that Mad2 alone inhibited Cdc20 binding and autoubiquitination."; "Studies with
-   purified proteins revealed that Mad2 and Mad3-Bub3 synergize to effectively inhibit
-   securin ubiquitination, while at the same time promoting Cdc20 autoubiquitination."].
+   reconstitution needs Mad2 [source: PMID:24402315 "The Mad1 interaction with Bub1 and kinetochores can be reconstituted in the presence of Mps1 and Mad2."] [source: PMID:24402315 "In contrast to Bub1 and Bub3, Mad2 was required for the association of Mad1 with the Bub1(M)-Spc105-6A fusion kinetochores"]. Quantitatively, [source: PMID:27170178 "the kinetochore recruits two Mad1-Mad2 heterotetramers for every Bub3-Bub1 molecule."].
+3. **Cdc20 is the target.** [source: PMID:9461437 "Mad2 and Mad3 coprecipitated with Cdc20 at all stages of the cell cycle. The binding of Mad2 depended on Mad1 and that of Mad3 on Mad1 and Mad2."] [source: PMID:9461437 "Mutants in Cdc20 that were resistant to the spindle checkpoint no longer bound Mad proteins, suggesting that Cdc20 is the target of the spindle checkpoint."].
+4. **MCC and Mad2-Cdc20 subcomplex.** [source: PMID:11726501 "co-fractionation experiments suggest that Mad2, Mad3 and Bub3 may be concomitantly present in protein complexes with Cdc20."]; [source: PMID:10704439 "From this we conclude that Mad2p function is essential for a stable Mad3p–Cdc20p interaction, probably because it is itself part of the complex"];
+   [source: PMID:15879521 "There is a small amount of Mad2-Mad3-Bub3-Cdc20 and a much larger amount of a complex that contains Mad2-Cdc20."] [source: PMID:15879521 "The kinetochore is not required to form either complex."].
+5. **Molecular activity: APC/C-Cdc20 ubiquitin ligase inhibition.** [source: PMID:22940250 "We found that Mad2 alone inhibited Cdc20 binding and autoubiquitination."] [source: PMID:22940250 "Studies with purified proteins revealed that Mad2 and Mad3-Bub3 synergize to effectively inhibit securin ubiquitination, while at the same time promoting Cdc20 autoubiquitination."].
    Note the sign change: Mad2 alone inhibits Cdc20 autoubiquitination; only with
    Mad3-Bub3 does the complex promote it.
-6. **Checkpoint phenotype.** [PMID:10436016 "When spindle assembly is disrupted, the
-   budding yeast mad and bub mutants fail to arrest and rapidly lose viability."];
-   [PMID:15879521 "We use conditional mutants to show that both Mad2 and Mad3 are
-   essential for establishment and maintenance of the spindle checkpoint."].
-7. **Topo II checkpoint.** [PMID:16651657 "The G2/M delay seen in top2-B44 was completely
-   bypassed, however, by the deletion of MAD2, indicating that Mad2 is a component of the
-   checkpoint system that induced a G2/M delay as a consequence of limited Topo II
-   function."; "checkpoint activation is not the result of failed chromosome
-   biorientation or a lack of spindle tension."].
-8. **BIR.** [PMID:41398407 "We discovered that DDC-induced cell cycle arrest alone is
-   insufficient for BIR success; rather, successful BIR completion requires the SAC to
-   prolong G2/M arrest."; "Therefore, an alternative mechanism may activate the SAC
-   during BIR."].
-9. **Tyc1 in vitro study.** [PMID:42353152 "Tyc1p polymers that were formed in the
-   presence of Mad2p in association with a Mad2-binding motif peptide were able to suppress
-   Taxol-stabilized microtubule depolymerization that was induced by exposure to ice-cold
-   CaCl2."; "When only [Mad2p-6xhis + DQ36] was added to the samples, no microtubules were
-   observed after ice-cold CaCl2 treatment."].
+6. **Checkpoint phenotype.** [source: PMID:10436016 "When spindle assembly is disrupted, the budding yeast mad and bub mutants fail to arrest and rapidly lose viability."];
+   [source: PMID:15879521 "We use conditional mutants to show that both Mad2 and Mad3 are essential for establishment and maintenance of the spindle checkpoint."].
+7. **Topo II checkpoint.** [source: PMID:16651657 "The G2/M delay seen in top2-B44 was completely bypassed, however, by the deletion of MAD2, indicating that Mad2 is a component of the checkpoint system that induced a G2/M delay as a consequence of limited Topo II function."] [source: PMID:16651657 "checkpoint activation is not the result of failed chromosome biorientation or a lack of spindle tension."].
+8. **BIR.** [source: PMID:41398407 "We discovered that DDC-induced cell cycle arrest alone is insufficient for BIR success; rather, successful BIR completion requires the SAC to prolong G2/M arrest."] [source: PMID:41398407 "Therefore, an alternative mechanism may activate the SAC during BIR."].
+9. **Tyc1 in vitro study.** [source: PMID:42353152 "Tyc1p polymers that were formed in the presence of Mad2p in association with a Mad2-binding motif peptide were able to suppress Taxol-stabilized microtubule depolymerization that was induced by exposure to ice-cold CaCl2."] [source: PMID:42353152 "When only [Mad2p-6xhis + DQ36] was added to the samples, no microtubules were observed after ice-cold CaCl2 treatment."].
 
 ## Decisions and reasoning
 

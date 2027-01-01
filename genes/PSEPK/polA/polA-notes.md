@@ -22,13 +22,9 @@ use the UniProt record, the cached E. coli Pol I literature and a local alignmen
 
 ## E. coli ortholog evidence used
 
-- Gap filling and primer replacement [PMID:6262323 "E. coli DNA polymerase I was needed to fill
-  the short gap left by DNA polymerase III holoenzyme, and to remove the primer and replace it
-  with DNA."].
-- Klenow polymerase catalytic residues [PMID:2201688 "Mutations in the second cluster of
-  residues, Gln849, Arg668, and Asp882, cause a large decrease in kcat"].
-- Klenow exonuclease-site mutants [PMID:2832946 "two mutant proteins lacking 3',5'-exonuclease
-  activity but having normal polymerase activity"].
+- Gap filling and primer replacement [source: PMID:6262323 "E. coli DNA polymerase I was needed to fill the short gap left by DNA polymerase III holoenzyme, and to remove the primer and replace it with DNA."].
+- Klenow polymerase catalytic residues [source: PMID:2201688 "Mutations in the second cluster of residues, Gln849, Arg668, and Asp882, cause a large decrease in kcat"].
+- Klenow exonuclease-site mutants [source: PMID:2832946 "two mutant proteins lacking 3',5'-exonuclease activity but having normal polymerase activity"].
 
 ## Decisions
 

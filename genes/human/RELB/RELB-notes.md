@@ -20,8 +20,7 @@ are core. The RelB-deficiency lymphocyte row was kept as a non-core immune
 development phenotype because the cited human deficiency report established
 that RelB is required for T- and B-lymphocyte maturation and function
 [PMID:26385063]. The TLR3/IFN-beta repression rows were also kept as a direct
-but stimulus-specific RelB/c-Rel regulatory context [PMID:22065573, "RelB and
-cRel negatively regulate Toll-like receptor 3-mediated"].
+but stimulus-specific RelB/c-Rel regulatory context [source: PMID:22065573 "RelB and cRel negatively regulate Toll-like receptor 3-mediated"].
 
 The broad PAINT canonical NF-kappaB signaling row was kept as non-core because
 RelB can work in p50-containing transcriptional complexes, but the curated core

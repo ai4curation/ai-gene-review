@@ -17,45 +17,26 @@ PMID:36598938 and PMID:37212693) and the reviewed UniProt entry. PMIDs 9230304,
   "Catalyzes ATP-driven homologous pairing and strand exchange of DNA molecules
   necessary for DNA recombinational repair" and "Polymerizes non-specifically on
   ssDNA to form filaments; filament formation requires ATP or ATP-gamma-S."
-- ssDNA and dsDNA binding: [PMID:7021553 "The recA protein of Escherichia coli binds
-  both single- (SS) and double-stranded (DS) DNA"]; "SS DNA binds to recA protein in
+- ssDNA and dsDNA binding: [source: PMID:7021553 "The recA protein of Escherichia coli binds both single- (SS) and double-stranded (DS) DNA"]; "SS DNA binds to recA protein in
   the absence of a nucleoside triphosphate".
-- DNA-dependent ATPase: [PMID:7021552 "Both single- and double-stranded DNA stimulate
-  the hydrolysis of ATP catalyzed by the recA protein of Escherichia coli."]
-  ATP is an allosteric effector: [PMID:1731253 "ATP-bound recA protein has a high
-  affinity for DNA, whereas the ADP-bound form has a low affinity."]
-- Presynaptic filament loading: by RecBCD at chi on DSB ends [PMID:9230304 "the
-  translocating RecBCD enzyme, which has been activated by chi, coordinates the
-  preferential loading of the homologous pairing protein, RecA, onto the resultant
-  single-stranded DNA downstream of chi"], via the RecB nuclease domain
-  [PMID:16483938 "the C-terminal nuclease domain of the RecB subunit (RecBnuc) forms
-  stable complexes with RecA"]; and by RecFOR at postreplication gaps [PMID:37212693
-  "The formation of a RecA filament in the gap, a step often referred to as
-  presynapsis, occurs with the aid of the RecF, RecO, and RecR proteins"]. SSB
-  must be displaced [PMID:19820696 "Diffusional migration of SSB helps in the local
-  displacement of SSB by an elongating RecA filament."]
-- Recombinational repair pathways [PMID:10585965 "daughter-strand gaps are closed by
-  the RecF pathway, while disintegrated replication forks are reestablished by the
-  RecBCD pathway."]
-- SOS co-protease (RecA*): [PMID:21764927 "In SOS induction, the RecA filament
-  functions as a coprotease, enabling the autodigestion of the LexA repressor."]
-  Structures: [PMID:36598938 "The RecA filaments stimulate the autocleavage of LexA,
-  the repressor of more than 50 SOS genes, and activate the SOS response."] and
+- DNA-dependent ATPase: [source: PMID:7021552 "Both single- and double-stranded DNA stimulate the hydrolysis of ATP catalyzed by the recA protein of Escherichia coli."]
+  ATP is an allosteric effector: [source: PMID:1731253 "ATP-bound recA protein has a high affinity for DNA, whereas the ADP-bound form has a low affinity."]
+- Presynaptic filament loading: by RecBCD at chi on DSB ends [source: PMID:9230304 "the translocating RecBCD enzyme, which has been activated by chi, coordinates the preferential loading of the homologous pairing protein, RecA, onto the resultant single-stranded DNA downstream of chi"], via the RecB nuclease domain
+  [source: PMID:16483938 "the C-terminal nuclease domain of the RecB subunit (RecBnuc) forms stable complexes with RecA"]; and by RecFOR at postreplication gaps [source: PMID:37212693 "The formation of a RecA filament in the gap, a step often referred to as presynapsis, occurs with the aid of the RecF, RecO, and RecR proteins"]. SSB
+  must be displaced [source: PMID:19820696 "Diffusional migration of SSB helps in the local displacement of SSB by an elongating RecA filament."]
+- Recombinational repair pathways [source: PMID:10585965 "daughter-strand gaps are closed by the RecF pathway, while disintegrated replication forks are reestablished by the RecBCD pathway."]
+- SOS co-protease (RecA*): [source: PMID:21764927 "In SOS induction, the RecA filament functions as a coprotease, enabling the autodigestion of the LexA repressor."]
+  Structures: [source: PMID:36598938 "The RecA filaments stimulate the autocleavage of LexA, the repressor of more than 50 SOS genes, and activate the SOS response."] and
   "During the late phase of SOS response, the RecA filaments stimulate the
   autocleavage of UmuD and λ repressor CI". LexA binds only the activated filament
-  [PMID:2554312 "Purified LexA protein bound tightly to these activated RecA columns,
-  whereas the LexA protein bound poorly to RecA-agarose alone."]. Separation of
-  function mutants [PMID:21912525 "Mutation analysis at these sites disrupted either
-  recombination or LexA cleavage."].
-- Pol V mutasome subunit: [PMID:19606142 "RecA* transfers a single RecA-ATP
-  stoichiometrically from its DNA 3'-end to free pol V (UmuD'(2)C) to form an active
-  mutasome (pol V Mut) with the composition UmuD'(2)C-RecA-ATP."]; the UmuC contact
+  [source: PMID:2554312 "Purified LexA protein bound tightly to these activated RecA columns, whereas the LexA protein bound poorly to RecA-agarose alone."]. Separation of
+  function mutants [source: PMID:21912525 "Mutation analysis at these sites disrupted either recombination or LexA cleavage."].
+- Pol V mutasome subunit: [source: PMID:19606142 "RecA* transfers a single RecA-ATP stoichiometrically from its DNA 3'-end to free pol V (UmuD'(2)C) to form an active mutasome (pol V Mut) with the composition UmuD'(2)C-RecA-ATP."]; the UmuC contact
   surface is residues 112-117 [PMID:25811184].
 - Other partners (non-core): MutL inhibits RecA ATPase [PMID:22001225]; RecA binds
   AlkB and stimulates its repair [PMID:27378775]; DinI stabilises filaments
   [PMID:36598938].
-- Non-SOS role in swarming [PMID:17391508 "the RecA effect on swarming does not
-  require induction of the SOS response"].
+- Non-SOS role in swarming [source: PMID:17391508 "the RecA effect on swarming does not require induction of the SOS response"].
 - IR resistance alleles [PMID:24596148]; recA is itself LexA-regulated and
   damage-induced [PMID:10760155, PMID:11967071].
 

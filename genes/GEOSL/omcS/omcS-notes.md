@@ -30,9 +30,9 @@
 ### What it is
 - Purified OmcS is 47015 Da with six low-spin bis-histidinyl hexacoordinated hemes and a
   midpoint potential of -212 mV
-  [PMID:21236241 "Purified OmcS had a molecular mass of 47015 Da, and six low-spin bis-histidinyl hexacoordinated heme groups. Its midpoint redox potential was -212 mV."].
+  [source: PMID:21236241 "Purified OmcS had a molecular mass of 47015 Da, and six low-spin bis-histidinyl hexacoordinated heme groups. Its midpoint redox potential was -212 mV."].
 - It is **loosely bound, not membrane-integrated**
-  [PMID:21236241 "OmcS, an abundant c-type cytochrome that is only loosely bound to the outer surface"],
+  [source: PMID:21236241 "OmcS, an abundant c-type cytochrome that is only loosely bound to the outer surface"],
   and was originally found among proteins "easily sheared from the outer surfaces of intact
   cells" [PMID:16332857].
 - Secondary structure is mostly disordered: about 10% alpha-helix (PMID:21236241).
@@ -40,26 +40,26 @@
 ### What it does
 - Dithionite-reduced OmcS passes electrons to insoluble Fe(III) oxide, Mn(IV) oxide and
   humic substances
-  [PMID:21236241 "Dithionite-reduced OmcS was able to transfer electrons to a variety of substrates of environmental importance including insoluble Fe(III) oxide, Mn(IV) oxide and humic substances."].
+  [source: PMID:21236241 "Dithionite-reduced OmcS was able to transfer electrons to a variety of substrates of environmental importance including insoluble Fe(III) oxide, Mn(IV) oxide and humic substances."].
   Stopped-flow rates: 25.2 s⁻¹ with AQDS, 2.9 s⁻¹ with Fe(III) citrate, with hyperbolic
   dependence on substrate concentration. **This is oxidation of the pre-reduced protein,
   i.e. stoichiometric electron delivery, not demonstrated catalytic turnover** — the
   distinction matters for whether a metal-reductase term is warranted (see below).
 - Deleting omcS abolishes Fe(III) oxide reduction while leaving soluble acceptors intact
-  [PMID:16332857 "When either omcS or omcE was deleted, G. sulfurreducens could no longer reduce Fe(III) oxide but could still reduce soluble electron acceptors, including Fe(III) citrate."],
+  [source: PMID:16332857 "When either omcS or omcE was deleted, G. sulfurreducens could no longer reduce Fe(III) oxide but could still reduce soluble electron acceptors, including Fe(III) citrate."],
   and expressing omcS in trans restores it. OmcT cannot substitute: Fe(III) oxide is not
   reduced when omcT is expressed but OmcS is absent (PMID:16332857).
 - OmcS is essential for direct interspecies electron transfer, and is massively induced in
   DIET cocultures
-  [PMID:23377933 "Transcript abundance for the pilus-associated cytochrome OmcS, which is essential for DIET but not for HIT, was 240-fold higher in the cocultures with G. metallireducens than in cocultures with P. carbinolicus."].
+  [source: PMID:23377933 "Transcript abundance for the pilus-associated cytochrome OmcS, which is essential for DIET but not for HIT, was 240-fold higher in the cocultures with G. metallireducens than in cocultures with P. carbinolicus."].
 
 ### Where it is, and why the answer changed
 - 2010: immunogold puts OmcS along the pili
-  [PMID:20400557 "Immunogold localization revealed that OmcS, a cytochrome that is required for Fe(III) oxide reduction by Geobacter sulfurreducens, was localized along the pili."].
+  [source: PMID:20400557 "Immunogold localization revealed that OmcS, a cytochrome that is required for Fe(III) oxide reduction by Geobacter sulfurreducens, was localized along the pili."].
   The authors read the spacing as OmcS handing electrons *from* pili to Fe(III) oxide
   rather than conducting along them (PMID:20400557).
 - 2019: cryo-EM shows the conductive filaments are not pili at all but polymers of OmcS
-  [PMID:30951668 "G. sulfurreducens nanowires are assembled by micrometer-long polymerization of the hexaheme cytochrome OmcS, with hemes packed within ∼3.5-6 Å of each other."],
+  [source: PMID:30951668 "G. sulfurreducens nanowires are assembled by micrometer-long polymerization of the hexaheme cytochrome OmcS, with hemes packed within ∼3.5-6 Å of each other."],
   with inter-subunit heme stacking and heme axial coordination by histidines from the
   neighbouring subunit. WT OmcS filaments are 100-fold more conductive than filaments from
   a ΔomcS strain [PMID:30951668]. The paper states plainly that
@@ -67,7 +67,7 @@
   [PMID:30951668].
 - 2021: OmcS reaches the extracellular fraction only via the PilA-N/PilA-C filament; in
   ΔpilA-N cells it stays in the periplasm
-  [PMID:34471289 "Our subcellular localization experiments revealed that both OmcS and OmcZ are present in the extracellular fraction of wild-type cells but remain in the periplasm for ΔpilA-N cells"].
+  [source: PMID:34471289 "Our subcellular localization experiments revealed that both OmcS and OmcZ are present in the extracellular fraction of wild-type cells but remain in the periplasm for ΔpilA-N cells"].
 
 **Consequence for the CC annotations.** The mature, functional OmcS is a polymerised
 extracellular filament attached to the cell surface. It has no transmembrane segment and no
@@ -82,7 +82,7 @@ than false.
 ### Conductivity and the wider dispute
 - Ye et al. 2022 separate the roles: OmcS filaments are conductive but not structural,
   pili structural but not conductive
-  [PMID:35164556 "the OmcS nanowire played a conductive but not a structural function in facilitating electron transfer in the biofilm"].
+  [source: PMID:35164556 "the OmcS nanowire played a conductive but not a structural function in facilitating electron transfer in the biofilm"].
 - Jiang et al. 2023 find ΔomcS impaired for ferrihydrite and for coculture, but able to
   regain anode reduction [PMID:37881251].
 - As with OmcZ, the absolute conductivity values and the conduction mechanism are disputed

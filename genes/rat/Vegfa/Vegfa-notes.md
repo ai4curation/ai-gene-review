@@ -14,8 +14,7 @@
 
 - Core: extracellular VEGFR1/VEGFR2/NRP1 ligand with growth-factor, chemoattractant and
   heparin/ECM-binding activities; drives angiogenesis, endothelial proliferation and
-  migration and vascular permeability [PMID:7929439 "binds to two structurally related
-  tyrosine kinase receptors denoted Flt1 and KDR"; PMID:16230500; PMID:16793871].
+  migration and vascular permeability [source: PMID:7929439 "binds to two structurally related tyrosine kinase receptors denoted Flt1 and KDR"] (PMID:16230500; PMID:16793871).
 - GO:0007200 (PLC-activating GPCR signalling) is a wrong term: the human source
   (PMID:18059339) describes VEGFR2/PKC signalling; VEGF receptors are RTKs. Removed and
   recorded as a source defect.

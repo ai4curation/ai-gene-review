@@ -78,36 +78,23 @@ L. lactis yxcA. So the family names, like the eggNOG
 - Plasmalogens are vinyl-ether (1-alk-1'-enyl, 2-acyl) glycerophospholipids.
   In anaerobic bacteria they are made by reducing the sn-1 ester of a diacyl
   lipid. This differs from the aerobic route, which oxidizes an ether
-  [PMID:33350306 "anaerobic plasmalogen biosynthesis uses the reductive
-  conversion of an ester to an aldehyde equivalent"].
+  [source: PMID:33350306 "anaerobic plasmalogen biosynthesis uses the reductive conversion of an ester to an aldehyde equivalent"].
 - In C. perfringens the pls operon encodes PlsA (Act1, Act2, Red1) and PlsR
   (Red2). Deleting the operon abolishes plasmalogens, and expressing it in
-  E. coli confers them [PMID:33350306 "Heterologous expression of the C.
-  perfringens pls operon in E. coli conferred the ability to produce
-  plasmalogens"].
+  E. coli confers them [source: PMID:33350306 "Heterologous expression of the C. perfringens pls operon in E. coli conferred the ability to produce plasmalogens"].
 - In facultative anaerobes the four domains are fused into one chain
-  [PMID:33350306 "The E. faecalis gene EF1327 encodes all activation and
-  reduction/dehydration domains as a single polypeptide (PlsA)"]. EF1327
-  alone is sufficient in E. coli [PMID:33350306 "we observed plasmalogen
-  production in E. coli harboring the pPlsEF plasmid"].
+  [source: PMID:33350306 "The E. faecalis gene EF1327 encodes all activation and reduction/dehydration domains as a single polypeptide (PlsA)"]. EF1327
+  alone is sufficient in E. coli [source: PMID:33350306 "we observed plasmalogen production in E. coli harboring the pPlsEF plasmid"].
 - **Lactococcus, directly:** PMID:41427725 found plasmalogens in 4 of the
-  5 L. cremoris strains tested [PMID:41427725 "Out of the 38 facultative anaerobic
-  Lactobacillales strains tested, 11 were identified as plasmalogen
-  producers"]. The authors cloned plsA from L. cremoris ATCC BAA-493
-  (LACR_2543, 4,311 bp) [PMID:41427725 "These were named plsAK4 (4,248 bp),
-  plsABAA493 (4,311 bp), and plsAsuis (4,920 bp), respectively."]. Expressing
+  5 L. cremoris strains tested [source: PMID:41427725 "Out of the 38 facultative anaerobic Lactobacillales strains tested, 11 were identified as plasmalogen producers"]. The authors cloned plsA from L. cremoris ATCC BAA-493
+  (LACR_2543, 4,311 bp) [source: PMID:41427725 "These were named plsAK4 (4,248 bp), plsABAA493 (4,311 bp), and plsAsuis (4,920 bp), respectively."]. Expressing
   it in E. coli (strain PlsLc) gave plasmalogens under both aerobic and
-  anaerobic conditions [PMID:41427725 "Both PlsLc and PlsBs produced
-  plasmalogens, as evidenced by the detection of aldehydes in the lipid
-  extracts after acid hydrolysis"]. The empty vector gave none.
+  anaerobic conditions [source: PMID:41427725 "Both PlsLc and PlsBs produced plasmalogens, as evidenced by the detection of aldehydes in the lipid extracts after acid hydrolysis"]. The empty vector gave none.
 - **Caveat:** the type strain JCM16167T makes no plasmalogen although it
-  carries a plsA homolog, RU89_GL001778 [PMID:41427725 "Notably, of the five
-  L. cremoris strains tested, only the type strain JCM16167T did not produce
-  plasmalogen."]. No L. lactis subsp. lactis strain was among the 38
+  carries a plsA homolog, RU89_GL001778 [source: PMID:41427725 "Notably, of the five L. cremoris strains tested, only the type strain JCM16167T did not produce plasmalogen."]. No L. lactis subsp. lactis strain was among the 38
   tested. Non-production by one strain is most likely regulatory: a
   TetR/AcrR-like regulator sits directly upstream of pls in facultative
-  anaerobes [PMID:33350306 "a TetR/AcrR-like transcriptional regulator
-  (EF1326) directly upstream of the pls gene (EF1327)"]. That the enzyme
+  anaerobes [source: PMID:33350306 "a TetR/AcrR-like transcriptional regulator (EF1326) directly upstream of the pls gene (EF1327)"]. That the enzyme
   works is shown directly by heterologous expression, so the caveat bears
   on whether L. lactis IL1403 makes plasmalogens in vivo. It does not bear
   on the function of the protein.
@@ -122,21 +109,15 @@ L. lactis yxcA. So the family names, like the eggNOG
 - Mechanism (proposed, by analogy to BCR/HAD enzymes; not shown
   biochemically): ATP-driven electron transfer from the activator domains
   makes a ketyl radical at the sn-1 ester, followed by a second reduction and
-  a final dehydration [PMID:33350306 "The sequence would involve an initial
-  reduction of the sn-1 linked ester to a ketyl radical anion, protonation, a
-  second reduction-protonation sequence, and a final dehydration"]. The
+  a final dehydration [source: PMID:33350306 "The sequence would involve an initial reduction of the sn-1 linked ester to a ketyl radical anion, protonation, a second reduction-protonation sequence, and a final dehydration"]. The
   electron donor is presumed to be ferredoxin, as in HAD/BCR. Neither the
   donor nor the in vitro activity has been shown for any PlsA.
-- Iron-sulfur cluster: the Act-domain cysteines are conserved [PMID:33350306
-  "Act1 and Act2 also share conserved cysteines for iron–sulfur cluster
-  ligation with HAD and BCR activation domains"]. Eight of the nine
+- Iron-sulfur cluster: the Act-domain cysteines are conserved [source: PMID:33350306 "Act1 and Act2 also share conserved cysteines for iron–sulfur cluster ligation with HAD and BCR activation domains"]. Eight of the nine
   cysteines in Q9CDI2 residues 1-620 are conserved in EF1327 and in
   C. perfringens PlsA (RESULTS.md). The cluster itself has not been observed
   experimentally.
 - Oxygen: the E. faecalis enzyme works only anaerobically. The L. cremoris
-  enzyme is unusually oxygen tolerant [PMID:41427725 "the PlsLc strain
-  produced more than three times the amount of plasmalogen as the other
-  strains, even under aerobic conditions"]. The authors attribute this to a
+  enzyme is unusually oxygen tolerant [source: PMID:41427725 "the PlsLc strain produced more than three times the amount of plasmalogen as the other strains, even under aerobic conditions"]. The authors attribute this to a
   C-terminal helix, using AlphaFold3 models only.
 - The plasmalogen-producing E. coli strain had lower ROS and better
   tolerance of 1 M NaCl (PMID:41427725). These are effects of the lipid in a
@@ -158,10 +139,7 @@ L. lactis yxcA. So the family names, like the eggNOG
 - MF: GO:0051539 4 iron, 4 sulfur cluster binding (NEW, ISS; supporting,
   not in core_functions). It is based on the conserved cysteines and the
   BCR/HAD family property. In M. elsdenii MeHAD, a combined mutant of the
-  four predicted ligand cysteines is inactive [PMID:37348645 "The
-  four-cysteine (Cys125, Cys164, Cys445 and Cys484) site-mutant of MeHAD,
-  which were predicted binding to the [4Fe-4S] cluster, was unable to
-  synthesize plasmalogens"]. In the global alignment computed in
+  four predicted ligand cysteines is inactive [source: PMID:37348645 "The four-cysteine (Cys125, Cys164, Cys445 and Cys484) site-mutant of MeHAD, which were predicted binding to the [4Fe-4S] cluster, was unable to synthesize plasmalogens"]. In the global alignment computed in
   yxcA-bioinformatics/RESULTS.md (48.7% identity) these are Q9CDI2 C126,
   C165, C445 and C484. The PMID:37348645 record is abstract-only. The cluster itself has not been
   observed on any PlsA.
