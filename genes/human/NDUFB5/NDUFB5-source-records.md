@@ -62,15 +62,7 @@ The chain assignments in the front matter give the accession, author chain, labe
 
 ## Human membrane-arm contacts
 
-Minimum distances from the heavy atoms of NDUFB5 (author chain a) to the heavy atoms of each named protein were calculated from the deposited ATOM coordinates, matching author chains to their SIFTS accessions. Distances in the 3.7 Å model describe adjacency. [5XTD coordinates](https://files.rcsb.org/download/5XTD.cif.gz)
-
-| Accession | Protein | Author chain | Minimum distance (Å) |
-|---|---|---|---:|
-| P03905 | NU4M_HUMAN | r | 2.11 |
-| P03915 | NU5M_HUMAN | l | 3.26 |
-| O96000 | NDUBA_HUMAN | d | 2.25 |
-| Q9NX14 | NDUBB_HUMAN | e | 2.24 |
-| O00217 | NDUS8_HUMAN | B | 48.14 |
+The [5XTD contact analysis](NDUFB5-bioinformatics/RESULTS.md) documents chain mapping, contact counts and model resolution. The [measurement table](NDUFB5-bioinformatics/contacts.tsv) contains the output of the reproducible analysis.
 
 ## Human Protein Atlas
 
