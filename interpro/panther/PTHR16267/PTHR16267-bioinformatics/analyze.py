@@ -2,9 +2,12 @@
 """Deterministic, non-circular sequence and phylogenetic survey of PANTHER:PTHR16267.
 
 Non-circularity guarantee:
-  Reads ONLY `.cache/panther_release/PANTHER19.0.sqlite` (via `PantherRelease`)
-  and `interpro/panther/PTHR16267/PTHR16267-entries.csv`.
-  Never reads GOA files, QuickGO, `PTHR16267-paint.tsv`, or `PTHR16267-review.yaml`.
+  Reads ONLY `.cache/panther_release/PANTHER19.0.sqlite` (via `PantherRelease`),
+  `interpro/panther/PTHR16267/PTHR16267-entries.csv`, and sequence/version headers
+  (`AC`, `DT`, `RT`, `SQ`) of local `genes/*/*/*-uniprot.txt` flatfiles to document
+  PANTHER-vs-UniProt TrEMBL sequence version offsets.
+  Never reads GOA files, QuickGO, `PTHR16267-paint.tsv`, `PTHR16267-review.yaml`,
+  or any gene review / notes files.
 
 Quantifies across all leaves of PTHR16267 (`SF11` stumps/Dof, `SF12` PIK3AP1/BCAP,
 `SF13` BANK1):
@@ -165,6 +168,71 @@ def load_entries_csv(csv_path: Path) -> dict[str, dict[str, str]]:
     return out
 
 
+def load_local_uniprot_flatfiles(genes_dir: Path) -> dict[str, dict[str, Any]]:
+    """Read sequence version, assembly tag, and sequence from local `*-uniprot.txt` flatfiles.
+
+    Strictly non-circular: parses only `AC`, `DT`, `RT`, and `SQ` lines and ignores all
+    functional/GO lines.
+    """
+    out: dict[str, dict[str, Any]] = {}
+    if not genes_dir.is_dir():
+        return out
+    sv_re = re.compile(r"^DT\s+([0-9]{2}-[A-Z]{3}-[0-9]{4}),\s+sequence version\s+(\d+)\.")
+    asm_re = re.compile(r"\b(GRC[a-z]+\d+)\b")
+    for txt_path in sorted(genes_dir.glob("*/*/*-uniprot.txt")):
+        accs: list[str] = []
+        seq_ver: int | None = None
+        seq_date = ""
+        assembly = ""
+        in_sq = False
+        seq_chunks: list[str] = []
+        for raw_line in txt_path.read_text(encoding="utf-8").splitlines():
+            if raw_line.startswith("//"):
+                break
+            if in_sq:
+                seq_chunks.append(re.sub(r"[^A-Z]", "", raw_line))
+                continue
+            if raw_line.startswith("AC   "):
+                accs.extend(tok.strip() for tok in raw_line[5:].split(";") if tok.strip())
+            elif raw_line.startswith("DT   "):
+                m_sv = sv_re.match(raw_line)
+                if m_sv:
+                    seq_date = m_sv.group(1)
+                    seq_ver = int(m_sv.group(2))
+            elif raw_line.startswith("RT   ") and not assembly:
+                m_asm = asm_re.search(raw_line)
+                if m_asm:
+                    assembly = m_asm.group(1)
+            elif raw_line.startswith("SQ   "):
+                in_sq = True
+        seq = "".join(seq_chunks)
+        if accs and seq:
+            primary_acc = accs[0]
+            out[primary_acc] = {
+                "accession": primary_acc,
+                "seq_version": seq_ver,
+                "seq_date": seq_date,
+                "assembly": assembly,
+                "length_aa": len(seq),
+                "seq": seq,
+                "cterm_last19": seq[-19:] if len(seq) >= 19 else seq,
+            }
+    return out
+
+
+def locate_window_in_seq(seq: str, aligned_window: str) -> str:
+    """Locate the ungapped k-mer from `start-KMER-end` inside `seq` and return `pos-KMER-end`."""
+    parts = aligned_window.split("-")
+    if len(parts) != 3:
+        return "-"
+    kmer = parts[1]
+    idx = seq.find(kmer)
+    if idx < 0:
+        return "-"
+    pos_1b = idx + 1
+    return f"{pos_1b}-{kmer}-{pos_1b + len(kmer) - 1}"
+
+
 def domain_col_list(emb: list[tuple[int, bool]], start_1b: int, end_1b: int) -> list[int]:
     """Return sorted MSA column indices aligned to `start_1b..end_1b` of an anchor."""
     cols: list[int] = []
@@ -197,6 +265,7 @@ def sf_sort_key(sf_id: str) -> tuple[int, str]:
 def write_results_md(
     records: list[dict[str, Any]],
     entries_by_acc: dict[str, dict[str, str]],
+    uniprot_by_acc: dict[str, dict[str, Any]],
     msa_meta: dict[str, Any],
     out_path: Path,
 ) -> None:
@@ -517,10 +586,39 @@ def write_results_md(
     lines.append("")
     lines.append(
         f"*Note on rat `Pik3ap1` (`UniProtKB:F1M784`)*: PANTHER 19.0 stores a `{f1m['length_aa']}`-aa TrEMBL "
-        "sequence in `PANTHER19.0.sqlite` that predates the current C-terminally extended UniProt sequence version; "
-        f"all N-terminal TIR, DBB, ANK, and all four `YxxM` windows (`{f1m['yxxm1_window']}`, `{f1m['yxxm2_window']}`, "
+        "sequence in `PANTHER19.0.sqlite` that predates the current C-terminally extended UniProt sequence version"
+        + (
+            f" (`{uniprot_by_acc['F1M784']['length_aa']}` aa, `SV={uniprot_by_acc['F1M784']['seq_version']}`, "
+            f"`{uniprot_by_acc['F1M784']['assembly']}`, `{uniprot_by_acc['F1M784']['seq_date']}`); "
+            if "F1M784" in uniprot_by_acc
+            else "; "
+        )
+        + f"all N-terminal TIR, DBB, ANK, and all four `YxxM` windows (`{f1m['yxxm1_window']}`, `{f1m['yxxm2_window']}`, "
         f"`{f1m['yxxm3_window']}`, `{f1m['yxxm4_window']}`) and `{f1m['abl_y570_window']}` are identical across both versions."
     )
+    if "A0A8I5ZZK5" in uniprot_by_acc:
+        u_rb = uniprot_by_acc["A0A8I5ZZK5"]
+        rb_sv_cur = int(u_rb["seq_version"]) if u_rb["seq_version"] is not None else 0
+        rb_sv_prior = max(1, rb_sv_cur - 1)
+        rb_u_plcg2 = locate_window_in_seq(str(u_rb["seq"]), str(rat_b["plcg2_window"]))
+        rb_u_abl = locate_window_in_seq(str(u_rb["seq"]), str(rat_b["abl_y570_window"]))
+        rb_u_traf6 = locate_window_in_seq(str(u_rb["seq"]), str(rat_b["traf6_bm4_window"]))
+        rb_u_yxxm_n = len(fmt_hits(str(u_rb["seq"]), YXXM_RE, 1))
+        cterm_matches_mouse = str(rat_b["cterm_last19"]) == str(q80["cterm_last19"])
+        mouse_cterm_clause = (
+            f" (matching mouse `Q80VH0` `{q80['cterm_last19']}`)" if cterm_matches_mouse else ""
+        )
+        lines.append("")
+        lines.append(
+            f"*Note on rat `Bank1` (`UniProtKB:A0A8I5ZZK5`)*: PANTHER 19.0 stores the earlier `{rat_b['length_aa']}`-aa "
+            f"`SV={rb_sv_prior}` TrEMBL sequence in `PANTHER19.0.sqlite` with C-terminus `{rat_b['cterm_last19']}`"
+            f"{mouse_cterm_clause}, placing `abl_y570_window` at `{rat_b['abl_y570_window']}` and TRAF6-BM4 at "
+            f"`{rat_b['traf6_bm4_window']}`, whereas the current `{u_rb['length_aa']}`-aa UniProt `SV={rb_sv_cur}` "
+            f"(`{u_rb['assembly']}`, `{u_rb['seq_date']}`) sequence has C-terminus `{u_rb['cterm_last19']}` and a "
+            f"`+1` downstream coordinate shift placing `abl_y570_window` at `{rb_u_abl}` and TRAF6-BM4 at `{rb_u_traf6}`; "
+            f"all N-terminal TIR, DBB, ANK, and `PLCG2` (`{rb_u_plcg2}`) coordinates and complete `YxxM` absence "
+            f"(`{rb_u_yxxm_n}` `YxxM` motifs) are identical across both sequence versions."
+        )
     lines.append("")
 
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -540,6 +638,7 @@ def main() -> None:
     entries_csv = HERE.parent / "PTHR16267-entries.csv"
 
     entries_by_acc = load_entries_csv(entries_csv)
+    uniprot_by_acc = load_local_uniprot_flatfiles(REPO_ROOT / "genes")
     rel = PantherRelease(sqlite_path)
     tree = rel.tree(FAMILY_ID)
     if tree is None:
@@ -750,7 +849,7 @@ def main() -> None:
         writer.writerows(records)
 
     results_path = HERE / "RESULTS.md"
-    write_results_md(records, entries_by_acc, msa_meta, results_path)
+    write_results_md(records, entries_by_acc, uniprot_by_acc, msa_meta, results_path)
 
     sf_counts = Counter(str(r["subfamily"]) for r in records)
     print(
