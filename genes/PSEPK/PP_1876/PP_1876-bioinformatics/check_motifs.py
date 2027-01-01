@@ -1,4 +1,4 @@
-"""Compare the Walker motifs of three DUF815 proteins in PF05673 match states."""
+"""Compare candidate Walker motifs of DUF815 proteins in PF05673 match states."""
 
 import argparse
 import gzip
@@ -11,18 +11,21 @@ from pyhmmer import easel, hmmer, plan7
 
 def locate(row, pattern):
     sequence = "".join(char.upper() for char in row if char.isalpha())
-    (match,) = re.finditer(pattern, sequence)
-    columns = []
-    position = 0
+    states = []
     state = 0
     for char in row:
         if char.isupper() or char == "-":
             state += 1
         if char.isalpha():
-            position += 1
-            if match.start() < position <= match.end():
-                columns.append(state if char.isupper() else None)
-    return match.start() + 1, match.group(), columns
+            states.append(state if char.isupper() else None)
+
+    matches = []
+    motif = re.compile(pattern)
+    for start in range(len(sequence)):
+        match = motif.match(sequence, start)
+        if match:
+            matches.append((start + 1, match.group(), states[start:match.end()]))
+    return matches
 
 
 def main():
@@ -49,10 +52,12 @@ def main():
             ("Walker A", r"[GA]....GK[ST]"),
             ("Walker B-like", r"[ILVMFC]{4}D[DE]"),
         ]:
-            start, motif, states = locate(row, pattern)
-            print(
-                f"  {label} {start}..{start + len(motif) - 1} {motif} profile states {states}"
-            )
+            matches = locate(row, pattern)
+            if not matches:
+                print(f"  {label}: no match")
+            for start, motif, states in matches:
+                end = start + len(motif) - 1
+                print(f"  {label} {start}..{end} {motif} profile states {states}")
 
 
 if __name__ == "__main__":
