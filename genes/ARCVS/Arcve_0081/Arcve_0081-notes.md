@@ -55,10 +55,11 @@ resources cannot classify this class.
     respires sulfite: a reader could take the label as a functional assignment that happens to match
     the organism's physiology.
   - InterPro's own name for the same family, cached in this repository, is
-    **"Multiheme Cytochrome Electron Transporters"** (`interpro/panther/PTHR35038/PTHR35038-metadata.yaml`),
+    
+    [source: file:interpro/panther/PTHR35038/PTHR35038-metadata.yaml "Multiheme Cytochrome Electron Transporters"],
     which describes it well. So the better name already exists upstream; the UniProt cross-reference
     shows a stale one.
-  - OmcE's subfamily name, "surface localized decaheme cytochrome c lipoprotein", does not describe a
+  - OmcE's subfamily name (PANTHER records it in capitals) does not describe a
     tetraheme protein with no lipid anchor either.
 - **No `source_defects` entry is asserted** on this. The claim that would need making — that the
   placement is wrong — is not supported; the grouping looks right and only the labels are off. A
