@@ -328,8 +328,8 @@ def heme_links(path: Path) -> dict[str, list[tuple[str, int]]]:
     return {k: sorted(v, key=lambda x: x[1]) for k, v in out.items()}
 
 
-def modelled_residues(path: Path) -> dict[int, str]:
-    """Polymer residues the deposition builds: author number -> residue name.
+def modelled_residues(path: Path) -> dict[tuple[str, int], str]:
+    """Polymer residues the deposition builds: (chain, author number) -> residue name.
 
     An unlinked residue and an unbuilt one are different claims, and `struct_conn`
     cannot tell them apart, so the caller needs to know what is actually there.
@@ -339,16 +339,25 @@ def modelled_residues(path: Path) -> dict[int, str]:
     that disagreed with the UniProt sequence would still find every position
     somewhere in `atom_site` -- on a heme, a ligand or a water -- and report a
     confident, wrong "present".
+
+    Keyed by chain as well, because one residue number in two chains would otherwise
+    collapse into a single entry and the last row read would decide the name. Both
+    archaeal depositions hold one chain, so this changes nothing for them; it is the
+    multi-chain filaments the same function is pointed at that it protects. Alternate
+    locations of one residue share its `label_comp_id`, so collapsing those is safe.
     """
-    out: dict[int, str] = {}
+    out: dict[tuple[str, int], str] = {}
     for cols, fields in atom_site_rows(path):
         if "auth_seq_id" not in cols or "label_comp_id" not in cols:
             break
         if cols.get("group_PDB") is not None and fields[cols["group_PDB"]] != "ATOM":
             continue
+        chain_key = "auth_asym_id" if "auth_asym_id" in cols else "label_asym_id"
         try:
-            out[int(fields[cols["auth_seq_id"]])] = fields[cols["label_comp_id"]]
-        except ValueError:
+            out[(fields[cols[chain_key]], int(fields[cols["auth_seq_id"]]))] = fields[
+                cols["label_comp_id"]
+            ]
+        except (ValueError, KeyError):
             continue
     return out
 
@@ -399,7 +408,9 @@ def report(entry: str, cache: Path) -> None:
                 pos + i
                 for motif, pos in motifs
                 for i, ch in enumerate(motif)
-                if ch == "C" and built.get(pos + i) != "CYS"
+                if ch == "C" and not any(
+                    comp == "CYS" for (_, seq), comp in built.items() if seq == pos + i
+                )
             ]
             print(
                 "    motif Cys built    : "

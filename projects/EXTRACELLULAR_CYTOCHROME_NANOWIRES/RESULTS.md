@@ -272,9 +272,13 @@ attachment motifs require, so a silent parser cannot be mistaken for a silent mo
 
 ```
 8E5F  PcECN  (A3MW92), Pyrobaculum calidifontis
+    4 hemes over 1 chain(s) = 4 per protomer
+    all chains pooled : median 10.4 A  (min 9.4, max 12.3)  IQR 9.4-12.1
     motif Cys built    : all 8 present in the model
     modelled links    : 2 of 8 the motifs require covalent Cys [88, 113]; 7 axial His [30, 38, 89, 104, 116, 120, 308]
 8E5G  AvECN  (F2KMU8), Archaeoglobus veneficus
+    4 hemes over 1 chain(s) = 4 per protomer
+    all chains pooled : median 9.4 A  (min 9.4, max 9.4)  IQR 9.4-9.4
     motif Cys built    : all 8 present in the model
     modelled links    : 6 of 8 the motifs require covalent Cys [46, 49, 81, 115, 118, 185]; 5 axial His [50, 64, 85, 119, 189]
 ```
