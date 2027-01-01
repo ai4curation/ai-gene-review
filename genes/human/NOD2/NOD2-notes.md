@@ -149,24 +149,38 @@ Applied the protein-binding policy exactly: never `MARK_AS_OVER_ANNOTATED`;
 otherwise `REMOVE` as uninformative, stating each time that removal does not
 mean the interaction is false; `UNDECIDED` where it cannot be adjudicated.
 
-**2 MODIFY → `GO:0050700` CARD domain binding**, and only where the cited paper
-maps the domain itself:
+**6 MODIFY**, and only where the cited paper maps the contact surface itself.
+Two go to `GO:0050700` CARD domain binding:
 
 - PMID:18511561 (CASP1) [PMID:18511561 "We found that NOD2 through its N-terminal caspase recruitment domain directly binds and activates caspase-1 to trigger IL-1beta processing and secretion in MDP-stimulated macrophages"]
 - PMID:19337385 (RIPK2) [PMID:19337385 "A RIPK2 interaction could only be observed with a construct comprising both N-terminal CARD domains of NOD2."]
 
-**48 REMOVE.** Every one is a bare `GO:0005515` row — confirmed by counting:
-the REMOVE set contains no other term. Several deserved a specific reason for
-*not* being upgraded rather than a boilerplate one:
+The other four go to the domain the partner actually presents: two to
+`GO:0032089` NACHT domain binding (NLRC4/CLAN), one to `GO:0030275` LRR domain
+binding (ERBIN), one to `GO:0071987` WD40-repeat domain binding (ATG16L1). Those
+three cases are set out in the bullets below, because an earlier pass of this
+review removed them on the mistaken ground that GO had no term for the domain
+engaged.
 
-- **ERBIN** (4 rows): tempting to call CARD domain binding, but the contact runs
-  the wrong way — NOD2 supplies the CARD and ERBIN supplies the LRR
-  [PMID:16714539 "the LRR of Erbin and the caspase activating and recruiting domains of Nod2 were necessary for this interaction"].
-  GO:0050700 means binding *to* a CARD, so it would be wrong here.
+**44 REMOVE.** Every one is a bare `GO:0005515` row — confirmed by counting:
+the REMOVE set contains no other term. Several rows deserved a specific reason,
+either for the domain term they were upgraded to or for *not* being upgraded:
+
+- **ERBIN** (4 rows): `GO:0050700` CARD domain binding is tempting but wrong,
+  because the contact runs the other way — NOD2 supplies the CARD and ERBIN
+  supplies the LRR
+  [PMID:16714539 "the LRR of Erbin and the caspase activating and recruiting domains of Nod2 were necessary for this interaction"],
+  and GO:0050700 means binding *to* a CARD. The domain NOD2 binds here is an
+  LRR, so the PMID:16714539 row, which maps the contact, is MODIFY →
+  `GO:0030275` LRR domain binding. The two PMID:16203728 rows and the
+  PMID:30833792 interactome row map no interface of their own and stay REMOVE.
 - **NLRC4/CLAN**: the abstract of PMID:11472070 reads as CARD–CARD, but the
   fuller follow-up attributes the contact to NACHT–NACHT
   [PMID:15107016 "Through heterotypic NACHT-domain interactions, CLAN was found to associate with Nod1, Nod2 and NAC"],
-  for which GO has no term. Removed, not upgraded.
+  and GO does have a term for that, so both NLRC4/CLAN rows are MODIFY →
+  `GO:0032089` NACHT domain binding. The second PMID:15107016 row, whose partner
+  is CASP1, stays REMOVE: in that paper the NOD2–pro-caspase-1 complexes are
+  bridged by CLAN rather than shown as a direct contact.
 - **NLRP3 / NLRP12**: NOD2 contributes its CARDs, but those partners carry pyrin
   domains, so GO:0050700 would misdescribe the contact.
 - **Four further RIPK2 rows** (PMIDs 21931826, 22829933, 27812135, 35273242):
@@ -177,8 +191,10 @@ the REMOVE set contains no other term. Several deserved a specific reason for
 - **ATG16L1** (PMID:23376921): functionally the most important interaction in
   the set — UniProt records a dedicated binding motif on its strength
   [file:human/NOD2/NOD2-uniprot.txt "DOMAIN: The ATG16L1-binding motif mediates interaction with ATG16L1."]
-  — but GO has no ATG16L1- or WD40-repeat-binding term, so there is nothing to
-  modify to. Raised as a suggested question instead.
+  — and while GO mints no per-protein "ATG16L1 binding" term, it does have one
+  for the domain engaged, so the row is MODIFY → `GO:0071987` WD40-repeat domain
+  binding rather than removed. The broader question of how to annotate the
+  autophagy role is still raised as a suggested question.
 - **VCP** (PMID:35273242): CARD1-dependent and variant-sensitive
   [PMID:35273242 "Immunoprecipitation-coupled mass spectrometry unveiled the ATPase valosin-containing protein (VCP) as novel interaction partner of wildtype NOD2, while the binding to the NOD2 variant p.E54K was abrogated."],
   but VCP contributes an AAA-ATPase domain, not a CARD.
@@ -413,11 +429,11 @@ working tree; the resolution check reported no unresolvable references.
 | action | n |
 |---|---|
 | ACCEPT | 95 |
-| REMOVE | 48 (all bare `GO:0005515`) |
+| REMOVE | 44 (all bare `GO:0005515`) |
 | KEEP_AS_NON_CORE | 35 |
 | TOO_GENERAL | 25 |
 | MARK_AS_OVER_ANNOTATED | 7 |
-| MODIFY | 6 |
+| MODIFY | 10 |
 | UNDECIDED | 2 |
 | NEW | 2 |
 
