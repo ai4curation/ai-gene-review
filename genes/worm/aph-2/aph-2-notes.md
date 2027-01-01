@@ -11,3 +11,5 @@ Core call: Nicastrin subunit of gamma-secretase at the cell surface: essential n
 Boundary/deferrals: reviewed family members on main (lag-1, lag-2, apx-1, sel-8/lag-3,
 sel-12, sup-17, lin-12, glp-1) were not re-curated; peripheral DSL ligands
 (arg-1, dsl-1..dsl-7) are module annotons without individual reviews in this batch.
+
+Claude-review fix (PR #11561): PMID:11792846 (full text, already in this PR) now cited for APH-2 surface localization, Aph pharynx/embryo phenotypes, cell-fate and egg-laying rows, replacing decorative abstract-only PMID:10804188 quotes; contributes_to NEW regrounded on the essential-subunit/catalyzes sentence.
