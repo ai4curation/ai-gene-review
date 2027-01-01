@@ -277,7 +277,7 @@ defects above do, but for a weaker reason. The marker-allele case has no
 candidate value at all. The complex case has two partial ones:
 `OVER_PROPAGATION` is written for a clade, family or node rather than a
 complex, yet its fix clause describes this exactly, and across the corpus the
-same mechanism is recorded under four different causes, with more than a
+same mechanism is recorded under four different causes, with about a
 third of the defects giving none at all. The breakdown is deliberately not
 restated here: it moves whenever a review lands, which is how the figures in
 this paragraph went stale once already. The companion section carries it,
