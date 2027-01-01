@@ -44,7 +44,9 @@ def main():
         if c == "teleost" and org in FISH:
             seqs[f"A5_fish_{org}"] = s
         if c == "amphibian":
-            seqs[f"A5_frog_{org}"] = s
+            # Labelled by clade, not by order: the set includes caecilians (Geotrypetes,
+            # Microcaecilia) as well as frogs.
+            seqs[f"A5_amph_{org}"] = s
     seqs.pop("A5_zfish", None)
     with ThreadPoolExecutor(6) as ex:
         seqs.update(dict(ex.map(fetch, EXTRA.items())))
