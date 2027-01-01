@@ -1,0 +1,54 @@
+# Bioinformatics Survey of PANTHER Family PTHR12329 (BCL2-ASSOCIATED ATHANOGENE)
+
+## Scope and Non-Circular Methodology
+
+`analyze.py` surveys all 356 leaves of `PANTHER:PTHR12329` (*BCL2-ASSOCIATED ATHANOGENE*) directly from the local `PANTHER 19.0` TreeGrafter bundle (`.cache/panther_release/PANTHER19.0.sqlite`: tree topology, 238-column family multiple sequence alignment, and full-length leaf sequences) together with Swiss-Prot review metadata from `PTHR12329-entries.csv` (19 reviewed Swiss-Prot proteins). No GOA, QuickGO, or PAINT annotation files are read by `analyze.py`. Per-leaf alignment coverage, 1-based sequence coordinates (`embed_row`), Hsp70-NBD binding pentad identities, and accessory domain/motif counts are written to `member_motifs.tsv`.
+
+## Tree Topology and Taxonomic Partition
+
+In `PANTHER 19.0`, root node `AN0` (`PANTHER:PTN008994080`, 356 leaves across 21 named subfamilies) splits into two N-terminally truncated *Citrus sinensis* TrEMBL models (`AN663` / `PANTHER:PTN007569622`, `PTHR12329:SF48`, 2 leaves) and the main eukaryotic speciation node `AN1` (`PANTHER:PTN001748630`, `Eukaryota`, 354 leaves). `AN1` bifurcates into:
+
+1. **Opisthokont clade `AN2` (`PANTHER:PTN000269156`, `Opisthokonts`, 99 leaves)**:
+   - `AN185` (`PANTHER:PTN001389682`, `Dikarya`, 6 leaves in `PTHR12329:SF16`), including *Schizosaccharomyces pombe* `bag101` (`O60125`) and `bag102` (`O59739`).
+   - Metazoan duplication node `AN3` (`PANTHER:PTN001748629`, 93 leaves), which separates the canonical UBL-BAG `BAG1`/`bag-1` lineage (`AN4` / `PANTHER:PTN001047342`, `Eumetazoa`, 27 leaves in `PTHR12329:SF16`, including human `BAG1` `Q99933`, mouse `Bag1` `Q60739`, and *Caenorhabditis elegans* `bag-1` `O44739`) from the UBL-less metazoan `starvin`/`BAG3`/`BAG4`/`BAG5` clade (`AN57` / `PANTHER:PTN000960763`, `Eumetazoa`, 66 leaves).
+   - Within `AN57` (`PANTHER:PTN000960763`, 66 leaves), 10 cnidarian and invertebrate bilaterian leaves retain the ancestral `PTHR12329:SF5` (*STARVIN, ISOFORM E*) assignment—including *Drosophila melanogaster* `stv` (`A8JNS4`), *Branchiostoma floridae* `A0A9J7KEK5`, and *Ciona intestinalis* `H2XMA8`—while vertebrate duplications give rise to three paralogous subfamilies: `PTHR12329:SF2` (`PANTHER:PTN002643386`, `BAG5`, 22 leaves), `PTHR12329:SF12` (`PANTHER:PTN002643393`, `BAG3`, 16 leaves), and `PTHR12329:SF10` (`PANTHER:PTN002643381`, `BAG4`, 18 leaves).
+2. **SAR + Viridiplantae UBL-BAG clade `AN196` (`PANTHER:PTN008338710`, 255 leaves)**:
+   - Comprises 1 oomycete partial model (`H3GK82`, *Phytophthora ramorum*) and `AN198` (`PANTHER:PTN008536478`, `Streptophyta`, 254 leaves), diversifying across land plants into 16 Viridiplantae UBL-BAG subfamilies (`SF11` *AtBAG1* `Q0WUQ1`, `SF17`, `SF20`, `SF32`, `SF33` *AtBAG2* `Q0WPX7`, `SF36`, `SF37`, `SF38`, `SF40` *AtBAG4* `Q8RX71`, `SF42`, `SF43`, `SF44`, `SF45`, `SF46`, `SF49`, `SF50` *AtBAG3* `Q9LYP4`, plus 53 basal/paraphyletic plant leaves retaining the `SF16` label).
+   - Notably, plant calmodulin-binding `IQ`-motif BAG proteins (*Arabidopsis* `AtBAG5`–`AtBAG7`), human BNB-domain `BAG2`, and human `BAG6`/`BAT3` are absent from `PTHR12329` and reside in separate PANTHER families.
+
+## BAG-Domain MSA Coverage and Fragment Separation
+
+Across the 46 match columns spanning the Hsp70-NBD-binding $\alpha2$–$\alpha3$ hairpin (`cols 175..220`, corresponding to `O95429` `Lys407..Lys454`), 333 of 356 leaves (93.5%) achieve high coverage (`a2a3_cov >= 0.80`), whereas 23 leaves (6.5%) are low-coverage unreviewed TrEMBL gene-prediction fragments (`a2a3_cov < 0.80`, including 14 N-terminal-only UBL fragments with `a2a3_cov = 0.000` such as `H3GK82`, `A0A0P0WEX6`, `U5CZC4`, and `A0A1D6HZW7`, plus partial models such as chimpanzee `A0A2I3SME7` in `SF10` with `a2a3_cov = 0.761` lacking $\alpha2$ `Glu414`). All 19 Swiss-Prot reviewed entries and all 9 in-repo curated family members (`O95429`, `Q99933`, `O95817`, `O44739`, `Q9UL15`, `Q8CI61`, `Q8CI32`, `A8JNS4`, `Q0WUQ1`) have complete `a2a3_cov = 1.000`.
+
+## Conservation of the $\alpha2$–$\alpha3$ Hsp70-NBD Binding Pentad
+
+Crystal and NMR structures of mammalian and plant BAG:Hsp70-NBD complexes (`BAG1`:Hsc70 `PDB:1HX1`, `BAG4`/SODD `PDB:1M62`, `BAG5` BD5:Hsp70 `PDB:3A8Y`, and `AtBAG1`:Hsc70 `PDB:4HWC`) together with site-directed mutagenesis of human `BAG4` (`O95429`: `E414A`, `D424A`, `R438A/K439A`, `Q446A`) define five solvent-exposed electrostatic and polar positions on helices $\alpha2$ and $\alpha3$ that bridge subdomains IB and IIB of the Hsp70 ATPase domain to promote ADP dissociation:
+
+| Site (`O95429` anchor) | MSA col | All 356 leaves | High-coverage leaves (`n = 333`) | Coordinates in curated members |
+|---|---:|---|---|---|
+| `a2_glu` (`Glu414`) | 182 | `E:324, -:14, D:8, G:4, H:2` | `E:316, D:7` (`323/333 = 97.0%` acidic) | `O95429 E414`, `Q8CI61 E414`, `Q99933 E283`, `O44739 E145`, `O95817 E456`, `Q9UL15 E400`, `Q8CI32 E400`, `A8JNS4 E501`, `Q0WUQ1 E198` |
+| `a2_asp` (`Asp424`) | 192 | `D:327, -:14, E:14, N:1` | `D:320, E:12` (`332/333 = 99.7%` acidic) | `O95429 D424`, `Q8CI61 D424`, `Q99933 D293`, `O44739 D155`, `O95817 D466`, `Q9UL15 D410`, `Q8CI32 D410`, `A8JNS4 D511`, `Q0WUQ1 D208` |
+| `a3_arg` (`Arg438`) | 204 | `R:289, K:47, -:19, I:1` | `R:285, K:45` (`330/333 = 99.1%` basic) | `O95429 R438`, `Q8CI61 R438`, `Q99933 R308`, `O44739 R176`, `O95817 R480`, `Q9UL15 R424`, `Q8CI32 R424`, `A8JNS4 R525`, `Q0WUQ1 R220` |
+| `a3_basic` (`Lys439`) | 205 | `K:195, R:107, N:20, -:18, G:6, T:4` | `K:193, R:105` (`298/333 = 89.5%` basic) | `O95429 K439`, `Q8CI61 K439`, `Q99933 K309`, `O44739 K177`, `O95817 R481`, `Q9UL15 K425`, `Q8CI32 K425`, `A8JNS4 K526`, `Q0WUQ1 K221` |
+| `a3_gln` (`Gln446`) | 212 | `Q:319, -:27, N:6, H:2, E:2` | `Q:318, N:6, E:2` (`326/333 = 97.9%` `Q/N/E`) | `O95429 Q446`, `Q8CI61 Q446`, `Q99933 Q316`, `O44739 Q184`, `O95817 Q488`, `Q9UL15 Q432`, `Q8CI32 Q432`, `A8JNS4 Q533`, `Q0WUQ1 Q228` |
+
+Key lineage-specific substitutions among the 333 high-coverage leaves:
+- All 9 curated members retain the strict canonical `E–D–R–[KR]–Q` pentad (`16/16` in `SF12` `BAG3`, `16/17` in `SF10` `BAG4`, `19/22` in `SF2` `BAG5` with *Xenopus* `bag5` carrying conservative `Q -> N` at `col 212` so `22/22` retain the permissive pentad, `69/78` strict and `74/78` permissive in `SF16` `BAG1`, `6/10` strict and `9/10` permissive in `SF5` `stv`, and `53/65` strict and `57/65` permissive in `SF11` *AtBAG1*).
+- Angiosperm clade `PTHR12329:SF17` (`OS04G0619900 PROTEIN`, 31 leaves, 28 high-coverage) systematically replaces the `R–[KR]` basic dyad at `cols 204–205` with `K–N` (or `K–[ITSH]`: `27/28` non-basic at `col 205`) while preserving `E/D` at `cols 182` and `192` and `Q` at `col 212`.
+- Brassicaceae clade `PTHR12329:SF33` (*AtBAG2* `Q0WPX7`, 3 leaves) carries `K192–K193` at `cols 204–205`, and *Arabidopsis* `Q0WPX7` replaces `Gln` at `col 212` with `His200` (`E170–D180–K192–K193–H200`).
+
+## Subfamily Accessory Domain and Hydropathy Architecture
+
+Scanning full-length sequences upstream of the C-terminal BAG bundle (`member_motifs.tsv`) partitions `PTHR12329` into four distinct domain architectures:
+
+1. **N-terminal Ubiquitin-Like (UBL) + C-terminal BAG (`SF16` and 16 plant `AtBAG1–4` subfamilies)**:
+   - The canonical $\beta$-grasp UBL core (`cols 60..130`) is present in `78/86` `SF16` leaves (including human `BAG1` `Q99933`, worm `bag-1` `O44739`, and fission yeast `bag101` `O60125`) and across all full-length land-plant subfamilies (`68/71` `SF11` *AtBAG1*, `31/31` `SF17`, `9/9` `SF20`, `10/10` `SF32`, `3/3` `SF33` *AtBAG2*, `13/15` `SF36`, `4/4` `SF37`, `10/10` `SF38`, `16/19` `SF40` *AtBAG4*, `3/3` `SF42`, `3/3` `SF43`, `2/2` `SF44`, `2/3` `SF45`, `3/3` `SF46`, `10/11` `SF49`, `5/5` `SF50` *AtBAG3*), coupling Hsp70 client release to the 26S proteasome.
+2. **CASA Chaperone-Assisted Selective Autophagy Scaffolds (`SF12` `BAG3` and `SF5` `starvin`)**:
+   - Vertebrate `PTHR12329:SF12` (`BAG3`, 16 leaves) completely lacks a UBL domain (`0/16`), carries an N-terminal canonical WW domain (`W[A-Z]{9,13}[FYW]{2,3}[A-Z]{7,10}W[A-Z]{2}P`) in `15/16` leaves (`26–52` in human `O95817`, `28–54` in mouse `Q9JLV1`; absent only in N-terminally altered pig TrEMBL model `F1S415`), and retains $\ge 2$ N-terminal sHSP (`HSPB8`)-binding `[ILV]PV` tripeptides in `16/16` leaves (`96:IPV` and `208:IPV` in `O95817`).
+   - Invertebrate `PTHR12329:SF5` (`starvin`, 10 leaves) likewise lacks UBL in bilaterians (`8/10`; 2 cnidarian *Nematostella*/*Trichoplax* sequences retain divergent UBL-like N-termini); chordate/spiralian `SF5` orthologs (`CIOIN` `H2XMA8`, `BRAFL` `A0A9J7KEK5`, `HELRO` `T1FS72`) conserve the N-terminal WW domain (`22–48`, `24–50`, `23–49`) and tandem `IPV` motifs (`119:IPV;170:IPV` in `H2XMA8`, `75:IPV;114:IPV` in `A0A9J7KEK5`), whereas *Drosophila melanogaster* `stv` Isoform E (`A8JNS4`, 635 aa) lacks the WW module but retains two N-terminal `[ILV]PV` motifs (`32:IPV` and `448:VPV`) upstream of its C-terminal BAG domain (`466–543`).
+3. **Disordered Pro/Ser/Tyr-Rich + Short BAG (`SF10` `BAG4` / SODD)**:
+   - Vertebrate `PTHR12329:SF10` (18 leaves) lacks UBL, WW (`0/18`), tandem BAG repeats (`0/18`), and dual `IPV` motifs (`0/18`, carrying only a single N-terminal `28:VPV` in mammals), pairing a ~375-aa low-complexity Pro/Ser/Gly/Tyr-rich N-terminal region (`max_kd19 = 0.295` in human `O95429` and `0.389` in mouse `Q8CI61`) with a compact C-terminal three-helix BAG bundle.
+4. **Quintuple Tandem BAG Architecture (`SF2` `BAG5`)**:
+   - Vertebrate `PTHR12329:SF2` (22 leaves) lacks UBL, WW, and Pro-rich disorder (`< 7%` Proline across the ~355-aa N-terminal region) and uniquely packs four upstream amphipathic three-helix BAG repeats (`BD1`–`BD4`, detected in `22/22` leaves) ahead of the canonical Hsp70-exchange C-terminal fifth BAG domain (`BD5`, `365–442` in human `Q9UL15` and mouse `Q8CI32`).
+5. **Membrane Hydropathy (`max_kd19`), N-Terminal Extensions, and Calmodulin `IQ` Scan**:
+   - Zero of the 356 `PTHR12329` leaves carry a C-terminal tail-anchor transmembrane helix (`0/356` with `cterm_tm = yes` at the Kyte-Doolittle `max_kd19 >= 1.8` threshold; all 9 curated members have `max_kd19` between `0.295` and `1.453`), whereas fission yeast `bag102` (`O59739`, `PomBase:SPBC530.03c` in `SF16`) carries a lineage-specific N-terminal transmembrane span (`max_kd19 = 1.842` at residues `13–31`). Within `SF16`, *Caenorhabditis elegans* `bag-1` (`O44739`, 210 aa, `max_kd19 = 0.826`) is a minimal soluble UBL-BAG protein lacking both the N-terminal transmembrane helix of *S. pombe* `bag102` (`O59739`) and the N-terminal nuclear-localization extension of vertebrate `BAG1` (`Q99933`, 345 aa). Only 1 unreviewed cnidarian leaf (`A7RG52`, *Nematostella vectensis*) matches the strict proline-free `IQ` regex (`160:LQSIREQSQK`), confirming that plant calmodulin-binding `AtBAG5–7` proteins are excluded from `PTHR12329`.
