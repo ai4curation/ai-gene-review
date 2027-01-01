@@ -416,31 +416,8 @@ in PubMed on 2026-11-15, and the queries and hits are appended to its notes file
   carried by the chloroplast IEA row and the chloroplast stroma IC row. All
   three are `ACCEPT` with `nd_case: INFERABLE`.
 
-**`UNDECIDED` rows (2026-12-31).** Four `UNDECIDED` ND rows had no `nd_case`.
-Each gene was searched in PubMed on 2026-12-31; for the two fission-yeast genes
-the PomBase phenotype file was read as well. The queries and results are
-appended to each notes file.
-
-- **Stale (1).** yeast/DCV1 BP: the SGD ND dates from 2013, and a 2023 study of
-  the dcv1 deletion (PMID:36601911) finds defects in front-domain polarity,
-  pheromone-gradient tracking and cell fusion. `REMOVE` with `nd_case: STALE`;
-  the specific process term is left for curation from the full text.
-- **Inferable (1).** ARATH/CASPL4C1 CC: no paper localizes the Arabidopsis
-  protein. The plasma-membrane location rests on the watermelon ortholog and the
-  family's topology, and is carried by the plasma membrane IEA row. `ACCEPT`.
-- **True gap (2).** SCHPO/mug151 BP: PomBase records mug151 deletion phenotypes
-  from four papers (viability, morphology, chemical screens) and none from the
-  meiotic screen UniProt cites for a role in meiosis. The review already had a
-  `BP_DARK` gap. SCHPO/cbh1 BP: the papers give necessity phenotypes (reduced
-  centromeric silencing, minichromosome loss, redundant missegregation with
-  Abp1), the phenotype-only flavour of N4, and PomBase annotates no process; a
-  `BP_DARK` gap asking whether Cbh1 itself does any of the work is added. Both
-  `ACCEPT`.
-
-The decisions pin `restore_from: 1596bee52e` (main on 2026-12-31), because the
-older restore commits hold an earlier wording of the mug151 row. Decisions may
-also carry a `reason` that replaces the generated text, used here where the
-generated premise (all the evidence is inferred or from other species) is false.
+**Not yet swept.** Four `UNDECIDED` ND rows have no `nd_case`:
+ARATH/CASPL4C1 CC, SCHPO/cbh1 BP, SCHPO/mug151 BP and yeast/DCV1 BP.
 
 ## Plan
 
@@ -450,7 +427,7 @@ generated premise (all the evidence is inferred or from other species) is false.
 - [x] Re-action pass (above)
 - [x] Mouse Krtap rows from main (above)
 - [x] Decide the 5 rows merged after the pass (above)
-- [x] Decide the 4 `UNDECIDED` ND rows (above)
+- [ ] Decide the 4 `UNDECIDED` ND rows (above)
 - [ ] Classify the 217 `ACCEPT` rows with no `nd_case` by reading (counted in
       the inventory's `nd_case` table); gap-less `aspect_empty` rows are
       expected to be N4 and gain `BIOLOGY` gaps
