@@ -17,81 +17,51 @@ phi29 DNA polymerase is the single-subunit, 575-residue family-B
 ("alpha-like") replicase that carries out the whole of phi29 genome
 replication. UniProt gives it two EC numbers, each with experimental
 evidence: EC 2.7.7.7 from PMID:3863101 and EC 3.1.11.- from PMID:2790959
-[file:BPPH2/2/2-uniprot.txt "EC=2.7.7.7 {ECO:0000269|PubMed:3863101};"].
+[source: file:BPPH2/2/2-uniprot.txt "EC=2.7.7.7 {ECO:0000269|PubMed:3863101};"].
 
 Three catalytic activities in one chain, per the curated FUNCTION line
-[file:BPPH2/2/2-uniprot.txt "This polymerase possesses three enzymatic
-activities: DNA synthesis (polymerase), primer terminal protein (TP)
-deoxynucleotidylation, which is the formation of a covalent linkage
-(phosphoester) between the hydroxyl group of a specific serine residue in TP
-and 5'-dAMP, a reaction directed by the second T at the 3' end, and 3' to 5'
-exonuclease activity"]:
+[source: file:BPPH2/2/2-uniprot.txt "This polymerase possesses three enzymatic activities: DNA synthesis (polymerase), primer terminal protein (TP) deoxynucleotidylation, which is the formation of a covalent linkage (phosphoester) between the hydroxyl group of a specific serine residue in TP and 5'-dAMP, a reaction directed by the second T at the 3' end, and 3' to 5' exonuclease activity"]:
 
 1. **DNA-templated DNA polymerisation.** Highly processive and strand
    displacing with no accessory proteins: >70 kb products on primed M13
-   [PMID:2498321 "the phi 29 DNA polymerase is able to synthesize DNA chains
-   greater than 70 kilobase pairs"], and
-   [PMID:2498321 "the phi 29 DNA polymerase is highly processive in the
-   absence of any accessory protein; 2) the polymerase itself is able to
-   produce strand displacement coupled to the polymerization process"]. The
+   [source: PMID:2498321 "the phi 29 DNA polymerase is able to synthesize DNA chains greater than 70 kilobase pairs"], and
+   [source: PMID:2498321 "the phi 29 DNA polymerase is highly processive in the absence of any accessory protein; 2) the polymerase itself is able to produce strand displacement coupled to the polymerization process"]. The
    crystal structure explains both: a tunnel too narrow for duplex DNA forces
    strand separation ahead of the active site, and the enzyme encircles both
    downstream template and upstream duplex
-   [PMID:15546620 "This tunnel is too small to accommodate double-stranded DNA
-   and requires the separation of template and nontemplate strands"],
-   [PMID:15546620 "The high processivity of phi29 DNA polymerase may be
-   explained by its topological encirclement of both the downstream template and
-   the upstream duplex DNA"].
+   [source: PMID:15546620 "This tunnel is too small to accommodate double-stranded DNA and requires the separation of template and nontemplate strands"],
+   [source: PMID:15546620 "The high processivity of phi29 DNA polymerase may be explained by its topological encirclement of both the downstream template and the upstream duplex DNA"].
 2. **Terminal-protein deoxynucleotidylation (protein-primed initiation).**
    The polymerase forms a heterodimer with free terminal protein p3 and
    covalently attaches the first dAMP to the hydroxyl of p3 Ser-232. This is
    catalysis performed *by the polymerase*, on a protein acceptor, and it
    happens even without DNA
-   [PMID:1730646 "the phi 29 DNA polymerase, in the absence of DNA, is able
-   to catalyze the formation of a covalent complex between the phi 29 terminal
-   protein (TP) and 5'-dAMP"], with the same linkage chemistry and the same
+   [source: PMID:1730646 "the phi 29 DNA polymerase, in the absence of DNA, is able to catalyze the formation of a covalent complex between the phi 29 terminal protein (TP) and 5'-dAMP"], with the same linkage chemistry and the same
    Ser232/YCDTD-motif requirements as genuine initiation
-   [PMID:1730646 "the same specificity for TP Ser232 as the OH donor and the
-   involvement of the YCDTD amino acid motif"]. Initiation is directed by an
+   [source: PMID:1730646 "the same specificity for TP Ser232 as the OH donor and the involvement of the YCDTD amino acid motif"]. Initiation is directed by an
    internal template thymine, with sliding-back recovery of the terminal
-   nucleotides [PMID:19011105 "the DNA polymerase, in a template-instructed
-   reaction, adds 5'-dAMP to a molecule of terminal protein (TP) to form the
-   initiation product TP-dAMP"]. The polymerase:TP structure shows the TP
+   nucleotides [source: PMID:19011105 "the DNA polymerase, in a template-instructed reaction, adds 5'-dAMP to a molecule of terminal protein (TP) to form the initiation product TP-dAMP"]. The polymerase:TP structure shows the TP
    priming domain occupying the cleft duplex DNA will later use, which is
    also why initiation is confined to the genome ends
-   [PMID:16511564 "a third domain containing the priming serine occupying the
-   same binding cleft in the polymerase as duplex DNA does during elongation"],
-   [PMID:16511564 "this heterodimer of polymerase and terminal protein cannot
-   accommodate upstream template DNA, thereby explaining its specificity for
-   initiating DNA synthesis only at the ends of the bacteriophage genome"].
+   [source: PMID:16511564 "a third domain containing the priming serine occupying the same binding cleft in the polymerase as duplex DNA does during elongation"],
+   [source: PMID:16511564 "this heterodimer of polymerase and terminal protein cannot accommodate upstream template DNA, thereby explaining its specificity for initiating DNA synthesis only at the ends of the bacteriophage genome"].
    **GO has no molecular function term for this activity.** Searches of
    QuickGO found only `GO:0018175 protein nucleotidylation` (a BP) and
    `GO:0018117 protein adenylylation`; neither is a nucleotidyltransferase MF
    and neither is template-directed. Filed as `proposed_new_terms`.
 3. **3'-5' exonuclease / proofreading.** A separate N-terminal active site,
    identified by site-directed mutagenesis of the conserved Exo motifs
-   [PMID:2790959 "Site-directed mutagenesis at the predicted exonuclease
-   active site of the phi 29 DNA polymerase, a model enzyme for prokaryotic
-   and eukaryotic alpha-like DNA polymerases, specifically
-   inactivated the 3'----5' exonuclease activity of the enzyme"]. UniProt localises it to
-   residues 1-191 [file:BPPH2/2/2-uniprot.txt "The N-terminus contains the
-   3'-5' exonuclease activity and strand displacement ability"], and editing
+   [source: PMID:2790959 "Site-directed mutagenesis at the predicted exonuclease active site of the phi 29 DNA polymerase, a model enzyme for prokaryotic and eukaryotic alpha-like DNA polymerases, specifically inactivated the 3'----5' exonuclease activity of the enzyme"]. UniProt localises it to
+   residues 1-191 [source: file:BPPH2/2/2-uniprot.txt "The N-terminus contains the 3'-5' exonuclease activity and strand displacement ability"], and editing
    is intramolecular, the primer travelling between the two active sites
-   without dissociating [file:BPPH2/2/2-uniprot.txt "DNA polymerase edits the
-   polymerization errors using an intramolecular pathway as the primer
-   terminus travels from one active site to the other without dissociation
-   from the DNA"]. The substrate is a free 3' terminus of single-stranded
+   without dissociating [source: file:BPPH2/2/2-uniprot.txt "DNA polymerase edits the polymerization errors using an intramolecular pathway as the primer terminus travels from one active site to the other without dissociation from the DNA"]. The substrate is a free 3' terminus of single-stranded
    DNA, and separate metal sites serve the two activities
-   [PMID:1310035 "The results obtained support the existence of independent
-   metal binding sites for the synthetic and degradative activities of phi 29
-   DNA polymerase"].
+   [source: PMID:1310035 "The results obtained support the existence of independent metal binding sites for the synthetic and degradative activities of phi 29 DNA polymerase"].
 
 Mg2+ is the cofactor, with eight curated `FT BINDING` sites (145, 169, 249,
 250, 456, 458), several marked catalytic and backed by PDB 1XI1/2PYJ and by
 PMID:9784372. Protein-primed initiation specifically prefers Mn2+
-[PMID:1310035 "the initiation of DNA polymerization using a protein as a
-primer, a special synthetic activity carried out by phi 29 DNA polymerase,
-exhibited a strong preference for Mn2+ as metal activator"].
+[source: PMID:1310035 "the initiation of DNA polymerization using a protein as a primer, a special synthetic activity carried out by phi 29 DNA polymerase, exhibited a strong preference for Mn2+ as metal activator"].
 
 ## The two CACAO papers
 
@@ -102,20 +72,14 @@ papers** shared with other numerically-named phi29 entries (`grep` over
 
 - **PMID:6402761** (Blanco, Garcia, Penalva & Salas 1983, NAR) is *titled*
   for this gene and its headline result is about this gene
-  [PMID:6402761 "The formation of the initiation complex is completely
-  dependent on the presence of a functional gene 2 product, in addition to
-  protein p3 and phi29 DNA-protein p3 as template."]. The design is
+  [source: PMID:6402761 "The formation of the initiation complex is completely dependent on the presence of a functional gene 2 product, in addition to protein p3 and phi29 DNA-protein p3 as template."]. The design is
   mutant-extract complementation
-  [PMID:6402761 "extracts from B. subtilis infected with phi29 mutants in
-  genes 2, 3, 5, 6 and 17, involved in DNA synthesis, have been used"], which
+  [source: PMID:6402761 "extracts from B. subtilis infected with phi29 mutants in genes 2, 3, 5, 6 and 17, involved in DNA synthesis, have been used"], which
   is what makes IMP the right evidence code. The paper also *excludes* genes
   5, 6 and 17 from the initiation step, so it is a differentiating survey, not
-  a blanket one [PMID:6402761 "The products of genes 5, 6 and 17 do not seem
-  to be needed in the formation of the initiation complex."].
+  a blanket one [source: PMID:6402761 "The products of genes 5, 6 and 17 do not seem to be needed in the formation of the initiation complex."].
 - **PMID:820555** (Carrascosa et al. 1976, Eur J Biochem) is the cistron-to-
-  protein mapping paper [PMID:820555 "Mutants in six genes do not synthesize
-  phage DNA."], [PMID:820555 "The protein products of 10 out of the 17
-  cistrons detected in the genome of phage phi29 have been identified."]. It
+  protein mapping paper [source: PMID:820555 "Mutants in six genes do not synthesize phage DNA."], [source: PMID:820555 "The protein products of 10 out of the 17 cistrons detected in the genome of phage phi29 have been identified."]. It
   does not name gene 2 in the abstract, but gene 2 is beyond question one of
   the DNA-synthesis cistrons: the companion in vitro work used gene 2 mutant
   extracts and showed the requirement directly (PMID:6402761), and the
@@ -173,17 +137,10 @@ available for the dNTP site; raised in `suggested_questions`.
 ## Relation to the rest of the phage
 
 Protein-primed replication needs only p2 and p3 in vitro
-[PMID:3863101 "A system that replicates bacteriophage phi 29 DNA with protein
-p3 covalently attached to the two 5' ends, using as the only proteins the phi
-29 DNA polymerase and the terminal protein, is described."], and the same
+[source: PMID:3863101 "A system that replicates bacteriophage phi 29 DNA with protein p3 covalently attached to the two 5' ends, using as the only proteins the phi 29 DNA polymerase and the terminal protein, is described."], and the same
 paper shows p2 is responsible for both the initiation complex and elongation
-to full length [PMID:3863101 "the phi 29 DNA polymerase functions, not only
-in the formation of the p3-dAMP covalent initiation complex but also in the
-elongation of the latter, as the only DNA polymerase to produce full-length
-phi 29 DNA"]. Host DNA polymerase III, gyrase and RNA polymerase inhibitors do
-not affect initiation [PMID:6402761 "Inhibitors of the host DNA polymerase
-III, DNA gyrase or RNA polymerase had no effect on the formation of the
-protein p3-dAMP complex"], so the phage replicase is genuinely autonomous.
+to full length [source: PMID:3863101 "the phi 29 DNA polymerase functions, not only in the formation of the p3-dAMP covalent initiation complex but also in the elongation of the latter, as the only DNA polymerase to produce full-length phi 29 DNA"]. Host DNA polymerase III, gyrase and RNA polymerase inhibitors do
+not affect initiation [source: PMID:6402761 "Inhibitors of the host DNA polymerase III, DNA gyrase or RNA polymerase had no effect on the formation of the protein p3-dAMP complex"], so the phage replicase is genuinely autonomous.
 In vivo, p5 (SSB) and p6 (nucleoid protein) stimulate replication, but
 neither is needed for initiation (PMID:6402761, above).
 

@@ -11,30 +11,21 @@ the manual literature review for `A0A1S4GMU2`, the UniProtKB/Swiss-Prot
 - Arora et al. named `AGAP004803` as *Anopheles gambiae* sporozoite-associated
   protein after a salivary sporozoite mass-spectrometry screen and detected the
   protein in uninfected and *Plasmodium berghei*-infected mosquito saliva
-  [PMID:34903042, "Mass spectrometry analysis of sporozoites that were
-  collected from the saliva of Plasmodium-infected mosquitoes led to the
-  identification of AGAP004803, which has now been named Anopheles gambiae
-  sporozoite-associated protein (AgSAP). Although AgSAP was present in saliva
-  from uninfected as well as Plasmodium berghei-infected A. gambiae mosquitoes"].
+  [source: PMID:34903042 "Mass spectrometry analysis of sporozoites that were collected from the saliva of Plasmodium-infected mosquitoes led to the identification of AGAP004803, which has now been named Anopheles gambiae sporozoite-associated protein (AgSAP). Although AgSAP was present in saliva from uninfected as well as Plasmodium berghei-infected A. gambiae mosquitoes"].
 - Native AgSAP was detected on the surface of most *P. berghei* salivary-gland
   sporozoites by antibody staining and flow cytometry, recombinant AgSAP bound
   *P. berghei* sporozoites while two His-tagged control proteins did not, and
   anti-AgSAP staining also detected the protein on *P. falciparum* sporozoites
-  isolated from infected mosquitoes [PMID:34903042, "AgSAP was found to bind to
-  sporozoites, as observed using fluorescence microscopy, while no such binding
-  was seen with IL-15 or PGLYRP1"].
+  isolated from infected mosquitoes [source: PMID:34903042 "AgSAP was found to bind to sporozoites, as observed using fluorescence microscopy, while no such binding was seen with IL-15 or PGLYRP1"].
 - Endogenous AgSAP expression matters during mosquito-borne challenge: >90%
   salivary-gland RNAi knockdown in *P. berghei*-infected mosquitoes reduced the
   mouse liver parasite burden after bites, while AgSAP immunization or passive
-  antiserum also reduced the burden [PMID:34903042, "After the silencing of
-  AgSAP, the bites from infected Anopheles mosquitoes caused a 2-fold reduction
-  in the Plasmodium burden in the mouse liver"].
+  antiserum also reduced the burden [source: PMID:34903042 "After the silencing of AgSAP, the bites from infected Anopheles mosquitoes caused a 2-fold reduction in the Plasmodium burden in the mouse liver"].
 - Recombinant AgSAP directly bound heparan sulfate in an ELISA, bound Jurkat
   cells that carry heparan sulfate proteoglycans more strongly than mosquito
   GILT or PGLYRP1 control proteins, inhibited the PMA-ionomycin Jurkat NFAT/TNF
   response, and reduced multiple inflammatory readouts after intradermal
-  injection into mouse ears [PMID:34903042, "In an ELISA, we show that
-  recombinant AgSAP binds to heparan sulfate"].
+  injection into mouse ears [source: PMID:34903042 "In an ELISA, we show that recombinant AgSAP binds to heparan sulfate"].
 
 ## GO curation notes
 

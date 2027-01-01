@@ -16,11 +16,7 @@ pathway term). Cited papers are cached under `publications/`.
   Q13519 FT lines). Processed at paired basic residues.
 - The human, mouse and rat genes were cloned by Mollereau et al.; the gene
   organisation matches proenkephalin, prodynorphin and POMC, and is predominantly
-  transcribed in brain and spinal cord [PMID:8710928 "Nociceptin is derived from a
-  larger precursor, prepronociceptin (PPNOC), whose human, mouse, and rat genes we
-  have now isolated."; "Northern blot analysis shows that the PPNOC gene is
-  predominantly transcribed in the central nervous system (brain and spinal
-  cord)"]. The peptides are conserved between murine and human species
+  transcribed in brain and spinal cord [source: PMID:8710928 "Nociceptin is derived from a larger precursor, prepronociceptin (PPNOC), whose human, mouse, and rat genes we have now isolated."] [source: PMID:8710928 "Northern blot analysis shows that the PPNOC gene is predominantly transcribed in the central nervous system (brain and spinal cord)"]. The peptides are conserved between murine and human species
   [PMID:8710928].
 - PANTHER: PTHR11438 (proenkephalin/prodynorphin/prepronociceptin), subfamily
   PTHR11438:SF2 (PREPRONOCICEPTIN); PAINT node PTN000153716 seeds opioid peptide
@@ -29,16 +25,10 @@ pathway term). Cited papers are cached under `publications/`.
 ## Nociceptin / orphanin FQ: ligand of OPRL1 (NOP)
 
 - Isolated as the endogenous agonist of the orphan ORL1 receptor, which it
-  activates to inhibit adenylate cyclase [PMID:7566152 "Taken together, these data
-  indicate that the newly discovered heptadecapeptide is an endogenous agonist of
-  the ORL1 receptor and that it may be endowed with pro-nociceptive properties."];
-  [PMID:7481766 "Nanomolar concentrations of orphanin FQ inhibited
-  forskolin-stimulated adenylyl cyclase activity in cells transfected with
-  LC132."].
+  activates to inhibit adenylate cyclase [source: PMID:7566152 "Taken together, these data indicate that the newly discovered heptadecapeptide is an endogenous agonist of the ORL1 receptor and that it may be endowed with pro-nociceptive properties."];
+  [source: PMID:7481766 "Nanomolar concentrations of orphanin FQ inhibited forskolin-stimulated adenylyl cyclase activity in cells transfected with LC132."].
 - Not an opioid in the pharmacological sense: its action is insensitive to opioid
-  ligands and it does not activate the classical opioid receptors [PMID:7481766
-  "This inhibitory activity was not affected by the addition of opioid ligands, nor
-  did the peptide activate opioid receptors."]. Reactome likewise calls ORL1 "not a
+  ligands and it does not activate the classical opioid receptors [source: PMID:7481766 "This inhibitory activity was not affected by the addition of opioid ligands, nor did the peptide activate opioid receptors."]. Reactome likewise calls ORL1 "not a
   typical opioid receptor" (Reactome:R-HSA-374723).
 - GO places nociceptin receptor activity (GO:0001626) under G protein-coupled opioid
   receptor activity, and the definition of GO:0038003 counts the nociceptin opioid
@@ -48,20 +38,14 @@ pathway term). Cited papers are cached under `publications/`.
   opiate-like effect, which nociceptin lacks; the PAINT family-level IBA to that
   term is therefore an over-annotation for PNOC.
 - Human data: human neutrophils express and secrete nociceptin, and nociceptin
-  lowers cAMP in neutrophils through NociR [PMID:12950177 "freshly isolated PMNs
-  were found to express and secrete nociceptin following degranulation"; "nociceptin
-  prevented intracellular accumulation of cAMP in fMLP-stimulated PMNs, an effect
-  mimicked by the specific NociR synthetic agonist, Ro 64-6198."]; human ORL1
+  lowers cAMP in neutrophils through NociR [source: PMID:12950177 "freshly isolated PMNs were found to express and secrete nociceptin following degranulation"] [source: PMID:12950177 "nociceptin prevented intracellular accumulation of cAMP in fMLP-stimulated PMNs, an effect mimicked by the specific NociR synthetic agonist, Ro 64-6198."]; human ORL1
   reporter assay [PMID:10419552].
 - Behaviour/physiology: intracerebroventricular nociceptin is hyperalgesic /
-  anti-analgesic and reduces locomotion [PMID:7481766 "Thus, orphanin FQ may act as
-  a transmitter in the brain by modulating nociceptive and locomotor behavior."].
+  anti-analgesic and reduces locomotion [source: PMID:7481766 "Thus, orphanin FQ may act as a transmitter in the brain by modulating nociceptive and locomotor behavior."].
   Pnoc-null mice show increased anxiety, impaired stress adaptation and an elevated
-  basal pain threshold [PMID:10468628 "OFQ/N-null mice show elevated basal pain
-  threshold but develop normal stress-induced analgesia."].
+  basal pain threshold [source: PMID:10468628 "OFQ/N-null mice show elevated basal pain threshold but develop normal stress-induced analgesia."].
 - Nocistatin, from the same precursor, opposes nociceptin and does not bind NOP
-  [PMID:9521323 "Although nocistatin does not bind to the nociceptin receptor, it
-  binds to the membrane of mouse brain and of spinal cord with high affinity."];
+  [source: PMID:9521323 "Although nocistatin does not bind to the nociceptin receptor, it binds to the membrane of mouse brain and of spinal cord with high affinity."];
   its receptor is unknown (knowledge gap).
 
 ## Curation decisions summary

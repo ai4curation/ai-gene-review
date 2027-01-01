@@ -10,9 +10,7 @@ consistent). Module: `modules/camalexin_biosynthesis.yaml`, annoton
 
 ### Activity
 - Hull et al. 2000 cloned CYP79B2 and CYP79B3 and showed both convert Trp to IAOx
-  in E. coli membrane extracts [PMID:10681464 "We have identified two Arabidopsis
-  cytochrome P450s (CYP79B2 and CYP79B3) that can convert Trp to
-  indole-3-acetaldoxime (IAOx), a precursor to IAA and indole glucosinolates."].
+  in E. coli membrane extracts [source: PMID:10681464 "We have identified two Arabidopsis cytochrome P450s (CYP79B2 and CYP79B3) that can convert Trp to indole-3-acetaldoxime (IAOx), a precursor to IAA and indole glucosinolates."].
   Only the abstract is cached; deep research (Fig. 2C) confirms CYP79B3 was assayed
   directly, not by inference from CYP79B2.
 - UniProt: EC 1.14.14.156, RHEA:33279, reaction uses reduced
@@ -25,18 +23,12 @@ consistent). Module: `modules/camalexin_biosynthesis.yaml`, annoton
 
 ### Pathways (shared IAOx branch point)
 - Camalexin and indole glucosinolates: double mutant devoid of both; labelled IAOx
-  is incorporated into camalexin [PMID:15148388 "These results demonstrate that only
-  CYP79B2 and CYP79B3 contribute significantly to the IAOx pool from which camalexin
-  and indole glucosinolates are synthesized."].
-- Paralog difference: [PMID:15148388 "the transcript level of CYP79B2, but not
-  CYP79B3, is increased upon induction of camalexin by silver nitrate"]. So CYP79B2
+  is incorporated into camalexin [source: PMID:15148388 "These results demonstrate that only CYP79B2 and CYP79B3 contribute significantly to the IAOx pool from which camalexin and indole glucosinolates are synthesized."].
+- Paralog difference: [source: PMID:15148388 "the transcript level of CYP79B2, but not CYP79B3, is increased upon induction of camalexin by silver nitrate"]. So CYP79B2
   is the main pathogen-induced contributor; CYP79B3 still catalyses the same step.
-- IAA: [PMID:12464638 "cyp79B2 cyp79B3 double mutants have reduced levels of IAA and
-  show growth defects consistent with partial auxin deficiency."]; root IAA synthesis
-  reduced [PMID:15772288 "Root-localized IAA synthesis was diminished in a cyp79B2
-  cyp79B3 double knockout"]. Minor route; non-core.
-- CYP79B3-GUS in roots around lateral root primordia [PMID:15772288 "CYP79B3 -GUS was
-  expressed in cells of the primary root that surround LRP"].
+- IAA: [source: PMID:12464638 "cyp79B2 cyp79B3 double mutants have reduced levels of IAA and show growth defects consistent with partial auxin deficiency."]; root IAA synthesis
+  reduced [source: PMID:15772288 "Root-localized IAA synthesis was diminished in a cyp79B2 cyp79B3 double knockout"]. Minor route; non-core.
+- CYP79B3-GUS in roots around lateral root primordia [source: PMID:15772288 "CYP79B3 -GUS was expressed in cells of the primary root that surround LRP"].
 
 ### Localization
 - UniProt: single-pass membrane protein (TM 22-42), signal anchor typical of ER P450s.
@@ -55,13 +47,10 @@ consistent). Module: `modules/camalexin_biosynthesis.yaml`, annoton
   CYP79B3 makes a precursor; the antifungal work is done by camalexin and indole
   glucosinolate hydrolysis products (PAD3, PEN2, CYP81F2 sides).
 - SAR (GO:0010112, IEP, Truman 2010, abstract only): indole compounds implicated in
-  SAR [PMID:20081042 "our data provide compelling evidence for a role of
-  indole-derived compounds, but not auxin itself, in the establishment and
-  maintenance of systemic immunity"]. An expression change does not show that a
+  SAR [source: PMID:20081042 "our data provide compelling evidence for a role of indole-derived compounds, but not auxin itself, in the establishment and maintenance of systemic immunity"]. An expression change does not show that a
   biosynthetic enzyme regulates SAR -> MARK_AS_OVER_ANNOTATED.
 - Wounding (IEP, PMID:17675405): microarray list of JA-dependent wound-inducible
   genes; CYP79B3 not named in main text (presumably in supplementary list). Kept
   non-core; JA/wound inducibility of CYP79B3 is consistent with deep research
   (MeJA 3.5-fold induction, Mikkelsen 2003).
-- Aphid (IEP, PMID:23144921): [PMID:23144921 "B. brassicae induced expression of
-  CYP79B2 and CYP79B3 under drought and water-logged conditions"]. Non-core.
+- Aphid (IEP, PMID:23144921): [source: PMID:23144921 "B. brassicae induced expression of CYP79B2 and CYP79B3 under drought and water-logged conditions"]. Non-core.

@@ -21,7 +21,7 @@ HORSE/ATG3 (A0A3Q2L0A4) ProtNLM2 benchmark gene. No ProtNLM2 output was consulte
 
 ### What is experimentally established in human
 - E2 activity for Atg8 family (GATE-16, GABARAP, MAP-LC3), Cys264 thioester
-  [PMID:11825910 "hApg3p is an E2-like enzyme essential for three human Apg8p homologues"].
+  [source: PMID:11825910 "hApg3p is an E2-like enzyme essential for three human Apg8p homologues"].
 - E1/E3 binding sites overlap; ATG3 cycles between ATG7 and E3 [PMID:24186333]; ATG12-binding
   segment needed for E3 interaction and LC3 lipidation [PMID:24191030]; ATG7-interacting region
   [PMID:26043688].

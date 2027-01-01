@@ -7,9 +7,7 @@
   homology).
 - Functionally characterised as an **LTA primase** (not a polymer synthase):
   it transfers the first glycerolphosphate onto the glycolipid anchor to make
-  GroP-Glc2-DAG [PMID:21255105 "YvgJ functions as an LTA primase, transferring
-  the initial glycerolphosphate subunit onto the glycolipid anchor and therefore
-  producing GroP-Glc2-DAG"]. A strain expressing YvgJ only makes no LTA polymer.
+  GroP-Glc2-DAG [source: PMID:21255105 "YvgJ functions as an LTA primase, transferring the initial glycerolphosphate subunit onto the glycolipid anchor and therefore producing GroP-Glc2-DAG"]. A strain expressing YvgJ only makes no LTA polymer.
   It is the B. subtilis counterpart of L. monocytogenes primase Lmo0644.
 - Mn2+-dependent PG hydrolysis in vitro like the other three; does not restore
   S. aureus LTA synthesis [PMID:17483484].

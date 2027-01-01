@@ -9,15 +9,12 @@ cached primary papers, PubMed and a genome-context analysis
 
 - 292 aa radical SAM protein in the PFL-activating-enzyme family (PANTHER PTHR30352:SF4;
   PIRSF000371; NCBIfam NF007483). The CX3CX2C radical SAM cysteines (C47, C51, C54) and
-  the SAM-binding residues are annotated by similarity to PflA [file:ECOLI/pflC/pflC-uniprot.txt
-  "/evidence=\"ECO:0000250|UniProtKB:P0A9N4\""]. Unlike PflA, it has one 4Fe-4S
-  ferredoxin-type domain (62-96) [file:ECOLI/pflC/pflC-uniprot.txt "4Fe-4S ferredoxin-type"].
+  the SAM-binding residues are annotated by similarity to PflA [source: file:ECOLI/pflC/pflC-uniprot.txt "/evidence= ... ECO:0000250|UniProtKB:P0A9N4"]. Unlike PflA, it has one 4Fe-4S
+  ferredoxin-type domain (62-96) [source: file:ECOLI/pflC/pflC-uniprot.txt "4Fe-4S ferredoxin-type"].
 - UniProt names it "Pyruvate formate-lyase 2-activating enzyme" with EC 1.97.1.4. The
-  function statement is by similarity only [file:ECOLI/pflC/pflC-uniprot.txt "Activation of
-  pyruvate formate-lyase 2 under anaerobic conditions"; evidence ECO:0000250]. PE level 3.
+  function statement is by similarity only [source: file:ECOLI/pflC/pflC-uniprot.txt "Activation of pyruvate formate-lyase 2 under anaerobic conditions"] (evidence ECO:0000250). PE level 3.
 - Most GRE activases have an auxiliary ferredoxin-like domain, whereas PFL-AE and the
-  RNR activase have only the radical SAM domain [PMID:42361324 "Notably, PFL-AE and class III
-  ribonucleotide reductase (RNR)-AE solely contain the RS domain."].
+  RNR activase have only the radical SAM domain [source: PMID:42361324 "Notably, PFL-AE and class III ribonucleotide reductase (RNR)-AE solely contain the RS domain."].
 
 ## Partner GRE: PflD (P32674, yijL), not a pyruvate formate-lyase
 
@@ -25,21 +22,17 @@ cached primary papers, PubMed and a genome-context analysis
   cluster [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md]. The cluster was first described
   as encoding "homologues of pyruvate formate-lyase and its activating enzyme"
   [PMID:7773398, abstract].
-- PflD is a C-O lyase of 1,5-anhydromannitol 6-phosphate, not a PFL [PMID:39283600 "YbiW and
-  PflD catalyze ring-opening C-O cleavage of 1,5-anhydroglucitol-6-phosphate (AG6P) and
-  1,5-anhydromannitol-6-phosphate (AM6P), respectively"]. The product
+- PflD is a C-O lyase of 1,5-anhydromannitol 6-phosphate, not a PFL [source: PMID:39283600 "YbiW and PflD catalyze ring-opening C-O cleavage of 1,5-anhydroglucitol-6-phosphate (AG6P) and 1,5-anhydromannitol-6-phosphate (AM6P), respectively"]. The product
   1-deoxyfructose-6-phosphate is split by FsaA/FsaB and reduced by GldA ("anhydroglycolysis"),
   and the pathway supports anaerobic growth on AG and AM [PMID:39283600]. fsaB and gldA are
   divergently encoded 6-7 genes upstream of pflD-pflC
   [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md].
-- In vitro radical loading of PflD was low [PMID:42361324 "the newly characterized C–O lyases
-  YbiW and PflD (0.02 and 0.06 radicals per monomer, respectively)"]. The cached abstract and
+- In vitro radical loading of PflD was low [source: PMID:42361324 "the newly characterized C–O lyases YbiW and PflD (0.02 and 0.06 radicals per monomer, respectively)"]. The cached abstract and
   the review do not say which activase was used. The JACS full text was not accessible
   (publisher 403), so I could not verify whether PflC itself was tested.
 - PflD and YbiW share the Gly-loop heptamer RVAGYSA. PFL and TdcE, the known PflA
   substrates, have RVSGYAV [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md]. Activase
-  specificity tracks the Gly-loop sequence [PMID:42361324 "These results suggest that GRE-AE
-  specificity for its partner GRE is dependent upon Gly loop sequence."].
+  specificity tracks the Gly-loop sequence [source: PMID:42361324 "These results suggest that GRE-AE specificity for its partner GRE is dependent upon Gly loop sequence."].
 - PflC and YbiY are each other's closest paralogs (37.3% identity), and PflD and YbiW
   likewise (41.3%) [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md].
 

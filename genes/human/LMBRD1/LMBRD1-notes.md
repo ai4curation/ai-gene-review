@@ -11,10 +11,8 @@ LMBRD1 encodes LMBD1 (Lysosomal cobalamin transport escort protein LMBD1), a 540
 
 - Identified as the gene mutated in the **cblF** inborn error of vitamin B12 (cobalamin) metabolism;
   in cblF, free cobalamin accumulates in lysosomes, hindering its conversion to the cofactors
-  adenosylcobalamin (AdoCbl) and methylcobalamin (MeCbl). [PMID:19136951 "In the cblF inborn error of
-  vitamin B(12) metabolism, free vitamin accumulates in lysosomes, thus hindering its conversion to
-  cofactors."] The paper concludes "LMBD1 is a lysosomal membrane exporter for cobalamin."
-  [PMID:19136951 "suggests that LMBD1 is a lysosomal membrane exporter for cobalamin"]
+  adenosylcobalamin (AdoCbl) and methylcobalamin (MeCbl). [source: PMID:19136951 "In the cblF inborn error of vitamin B(12) metabolism, free vitamin accumulates in lysosomes, thus hindering its conversion to cofactors."] The paper concludes "LMBD1 is a lysosomal membrane exporter for cobalamin."
+  [source: PMID:19136951 "suggests that LMBD1 is a lysosomal membrane exporter for cobalamin"]
 - Disease: Methylmalonic aciduria and homocystinuria, cblF type (MAHCF, MIM:277380), autosomal
   recessive. (UniProt DISEASE.)
 
@@ -22,18 +20,13 @@ LMBRD1 encodes LMBD1 (Lysosomal cobalamin transport escort protein LMBD1), a 540
 
 - **ABCD4 escort/targeting**: LMBD1 interacts with the half-ABC transporter ABCD4 (O14678) on the ER
   membrane and is required to translocate ABCD4 from the ER to lysosomes; loss of LMBD1 lysosomal
-  targeting mislocalizes ABCD4. [PMID:27456980 "the translocation of ABCD4 from the endoplasmic
-  reticulum to lysosomes requires, at least in part, the lysosomal membrane protein LMBD1"]. Confirmed
-  by FRET / rescue in [PMID:28572511 "ABCD4 lysosomal targeting depends on co-expression of, and
-  interaction with, LMBD1"].
+  targeting mislocalizes ABCD4. [source: PMID:27456980 "the translocation of ABCD4 from the ER to lysosomes requires, at least in part, the lysosomal membrane protein LMBD1."]. Confirmed
+  by FRET / rescue in [source: PMID:28572511 "ABCD4 lysosomal targeting depends on co-expression of, and interaction with, LMBD1"].
 - **Complex with ABCD4 + MMACHC** for vectorial handoff of lysosomal B12 to the cytosolic processing
-  protein MMACHC (Q9Y4U1). [PMID:25535791 "the cytoplasmic vitamin B(12)-processing protein MMACHC
-  also interacts with LMBD1 and ABCD4 with low nanomolar affinity"; "membrane-bound LMBD1 and ABCD4
-  facilitate the vectorial delivery of lysosomal vitamin B(12) to cytoplasmic MMACHC"].
+  protein MMACHC (Q9Y4U1). [source: PMID:25535791 "the cytoplasmic vitamin B(12)-processing protein MMACHC also interacts with LMBD1 and ABCD4 with low nanomolar affinity"] [source: PMID:25535791 "membrane-bound LMBD1 and ABCD4 facilitate the vectorial delivery of lysosomal vitamin B(12) to cytoplasmic MMACHC"].
 - **Who does the actual transport?** In vitro reconstitution shows **ABCD4 alone** (ATP-dependent)
   transports cobalamin across liposomal membranes, and **LMBD1 has no cobalamin transport activity**
-  on its own. [PMID:33845046 "LMBD1 exhibited no cobalamin transport activity"; "LMBD1 itself had
-  neither ATPase nor cobalamin transport activities"]. So LMBD1's core, verified role is as the
+  on its own. [source: PMID:33845046 "LMBD1 exhibited no cobalamin transport activity"] [source: PMID:33845046 "LMBD1 itself had neither ATPase nor cobalamin transport activities"]. So LMBD1's core, verified role is as the
   lysosomal-membrane escort/chaperone that delivers and stabilizes ABCD4 (and organizes the
   LMBD1:ABCD4:MMACHC handoff), rather than as the catalytic transporter subunit.
 - Reactome models the exporter as the **ABCD4:LMBRD1** complex; notes "ABCD4 by itself in liposomes can

@@ -5,10 +5,10 @@
 - Deep research FAILED (falcon timeout; perplexity fallback not configured). No deep-research file was written. The review uses cached publications and PubMed.
 
 ## Key findings
-- Biochemical RdRP: [PMID:18007599 "The RRF-1 complex is predominantly responsible for the RdRP activity, and synthesizes secondary-type siRNA molecules in a Dicer-independent manner."]
-- Mutator foci: [PMID:22713602 "The RdRP RRF-1 colocalizes with MUT-16 at Mutator foci, suggesting a role for Mutator foci in siRNA amplification."]; purified mutator complexes make siRNAs in vitro [PMID:24684932].
-- pUG templates: [PMID:32499657 "Together, these data show that the RdRP RRF-1 interacts with UG repeat RNAs"].
-- Soma: [PMID:21396820 "The secondary step involves the activity of the RdRP RRF-1 in the soma"].
+- Biochemical RdRP: [source: PMID:18007599 "The RRF-1 complex is predominantly responsible for the RdRP activity, and synthesizes secondary-type siRNA molecules in a Dicer-independent manner."]
+- Mutator foci: [source: PMID:22713602 "The RdRP RRF-1 colocalizes with MUT-16 at Mutator foci, suggesting a role for Mutator foci in siRNA amplification."]; purified mutator complexes make siRNAs in vitro [PMID:24684932].
+- pUG templates: [source: PMID:32499657 "Together, these data show that the RdRP RRF-1 interacts with UG repeat RNAs"].
+- Soma: [source: PMID:21396820 "The secondary step involves the activity of the RdRP RRF-1 in the soma"].
 
 ## Curation decisions
 - Protein binding (DRH-3) was modified to DEAD/H-box RNA helicase binding. Nucleotidyltransferase activity was modified to RNA-directed RNA polymerase activity.

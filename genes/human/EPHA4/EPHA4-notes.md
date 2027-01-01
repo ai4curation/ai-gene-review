@@ -17,9 +17,7 @@ hand:
 
 ## Ligand class: both
 
-- EPHA4 binds both classes with high affinity [PMID:19836338 "is the only currently known class A
-  Eph receptor that binds both A and B class ephrins with high affinity"; structures with
-  ephrin-A2 and ephrin-B2]; EphA4/ephrin-B2 complex [PMID:19875447]; complexes with ephrin-B3 and
+- EPHA4 binds both classes with high affinity [source: PMID:19836338 "is the only currently known class A Eph receptor that binds both A and B class ephrins with high affinity"] (structures with ephrin-A2 and ephrin-B2); EphA4/ephrin-B2 complex [PMID:19875447]; complexes with ephrin-B3 and
   ephrin-A5 [PMID:23812375].
 - GO:0005004 and GO:0005005 rows (IEA, ISS, IBA) are all ACCEPTED. The GO:0005005 IBA seeds
   include mouse Epha4, the one-to-one ortholog.
@@ -43,8 +41,7 @@ hand:
 ## Unverifiable
 
 - GO:0001540 amyloid-beta binding (TAS, PMID:26871627): the review abstract does not mention
-  EPHA4. Amyloid-beta oligomers activate EPHA4 [PMID:24658113 "EphA4 tyrosine phosphorylation
-  (activation) is increased in cultured neurons and synaptoneurosomes exposed to AβOs"], but
+  EPHA4. Amyloid-beta oligomers activate EPHA4 [source: PMID:24658113 "EphA4 tyrosine phosphorylation (activation) is increased in cultured neurons and synaptoneurosomes exposed to AβOs"], but
   activation is not binding. UNDECIDED.
 
 ## Cancer-line phenotypes

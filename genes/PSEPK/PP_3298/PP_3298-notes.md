@@ -3,10 +3,9 @@
 ## 2026-07-20
 
 - Target identity: PP_3298 / UniProtKB Q88HQ5, an unreviewed 167-aa protein
-  submitted only as a CinA domain protein [UniProtKB:Q88HQ5, "SubName:
-  Full=CinA domain protein"].
+  submitted only as a CinA domain protein [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "SubName: Full=CinA domain protein"].
 - Domain evidence: the target carries IPR036653, IPR008136, PF02464, and
-  TIGR00199 [UniProtKB:Q88HQ5, "NCBIfam; TIGR00199; PncC_domain; 1."]. The
+  TIGR00199 [source: file:PSEPK/PP_3298/PP_3298-uniprot.txt "NCBIfam; TIGR00199; PncC_domain; 1."]. The
   local KT2440 partition places it in `orphan:domain_only_no_pathway`, so it was
   added as a manual pathway hole-fill rather than recovered from ppu00760.
 - Annotation evidence: the fetched GOA file contains no annotation rows, and
@@ -18,9 +17,7 @@
   not transferred here.
 - Family caution: characterized bacterial PncC proteins establish that the
   family can deamidate NMN, but the same study explicitly reports inactive
-  family members [PMID:21953451, "The PncC family also comprises a few members
-  with a nonfunctional PncC domain, bearing multiple mutations and
-  deletions."].
+  family members [source: PMID:21953451 "The PncC family also comprises a few members with a nonfunctional PncC domain, bearing multiple mutations and deletions."].
 - Curation decision: include PP_3298 in the batch and module knowledge gap as
   an unresolved CinA-C/PncC-family paralog. Do not place it in the catalytic
   module graph, assign GO:0019159, or describe it as an NMN deamidase without
@@ -34,7 +31,6 @@
   alignment or query artifact was retained. It also acknowledges that Q88HQ5
   has no direct experiment, homology is moderate, family members can be
   inactive, and substrate specificity is untested
-  [file:PSEPK/PP_3298/PP_3298-deep-research-openscientist.md, "No direct
-  experimental characterization of PP_3298."]. It does not compare Q88ME5/pncC,
+  [source: file:PSEPK/PP_3298/PP_3298-deep-research-openscientist.md "No direct experimental characterization of PP_3298."]. It does not compare Q88ME5/pncC,
   the better-annotated paralog in the same proteome. The stronger assignment is
   therefore rejected pending a direct product-forming specificity assay.

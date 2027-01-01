@@ -22,8 +22,7 @@ publications in `publications/` and the UniProt record. Provenance is inline.
 
 ## Biological role
 - Prevents ectopic H3K9me2 and CHG methylation on transcribed genes; the hypermethylation of ibm1
-  depends on KYP/SUVH4 and CMT3 [PMID:20834229; PMID:19262562 "IBM1 prevents the CHG methylation in
-  genes, but not in transposons."].
+  depends on KYP/SUVH4 and CMT3 [source: PMID:19262562 "IBM1 prevents the CHG methylation in genes, but not in transposons."] (PMID:20834229).
 - Directly demethylates H3K9 at RDR2 and DCL3, keeping them expressed; indirectly affects RdDM
   targets [PMID:22772985].
 - Developmental defects of ibm1 (leaf, flower, pollen, fertility) depend on H3K9 methylation

@@ -14,27 +14,14 @@
   GO:0009898 part_of GO:0005886.
 
 ### Biology (with provenance)
-- CheB is the receptor methylesterase: [PMID:358191 "This enzyme catalyzes the hydrolysis of
-  gamma-glutamyl methyl ester residues from membrane-bound 60,000-molecular weight proteins
-  that are essential for chemotaxis."] and [PMID:358191 "the methylesterase is a product of the
-  cheX gene in Salmonella and the cheB gene in E. coli"].
-- Activity is regulated by stimuli: [PMID:392505 "Both methods showed that addition of
-  attractants causes a transient inhibition of MCP demethylation."]
-- Activation by CheA phosphorylation: [PMID:2188960 "activation of the methylesterase activity
-  of CheB involves phosphorylation of CheB by CheA"]; [PMID:3280143 "the phosphate group on CheA
-  can be rapidly transferred to CheB, a protein involved in adaptation to stimuli"].
-- CheA binding: [PMID:7578071 "CheB bound to CheA1-233 with a KD of 3.2 microM, and also bound
-  to intact CheA with the same affinity."]
-- Deamidase: [PMID:6304723 "suggests that CheB-dependent modification of MCPI is the enzymatic
-  deamidation of glutamine to methyl-accepting glutamic acid"]; [PMID:2033064 "The other two
-  sites are glutamines and two methyl-accepting sites are created by two distinct
-  deamidations."]
-- Receptor docking: [PMID:10485883 "CheB bound specifically to an affinity column carrying the
-  isolated pentapeptide, implying that in the intact receptor the pentapeptide serves as a
-  docking site for the methylesterase/deamidase"].
-- Location: [PMID:334749 "The cheB, cheX, cheZ, and cheA (76,000 daltons) proteins, however,
-  were distributed in both the cytoplasm and the inner membrane fractions."]
-- Phenotype: [PMID:353036 "cheB or cheZ mutants exhibited very high tumbling rates"].
+- CheB is the receptor methylesterase: [source: PMID:358191 "This enzyme catalyzes the hydrolysis of gamma-glutamyl methyl ester residues from membrane-bound 60,000-molecular weight proteins that are essential for chemotaxis."] and [source: PMID:358191 "the methylesterase is a product of the cheX gene in Salmonella and the cheB gene in E. coli"].
+- Activity is regulated by stimuli: [source: PMID:392505 "Both methods showed that addition of attractants causes a transient inhibition of MCP demethylation."]
+- Activation by CheA phosphorylation: [source: PMID:2188960 "activation of the methylesterase activity of CheB involves phosphorylation of CheB by CheA"]; [source: PMID:3280143 "the phosphate group on CheA can be rapidly transferred to CheB, a protein involved in adaptation to stimuli"].
+- CheA binding: [source: PMID:7578071 "CheB bound to CheA1-233 with a KD of 3.2 microM, and also bound to intact CheA with the same affinity."]
+- Deamidase: [source: PMID:6304723 "suggests that CheB-dependent modification of MCPI is the enzymatic deamidation of glutamine to methyl-accepting glutamic acid"]; [source: PMID:2033064 "The other two sites are glutamines and two methyl-accepting sites are created by two distinct deamidations."]
+- Receptor docking: [source: PMID:10485883 "CheB bound specifically to an affinity column carrying the isolated pentapeptide, implying that in the intact receptor the pentapeptide serves as a docking site for the methylesterase/deamidase"].
+- Location: [source: PMID:334749 "The cheB, cheX, cheZ, and cheA (76,000 daltons) proteins, however, were distributed in both the cytoplasm and the inner membrane fractions."]
+- Phenotype: [source: PMID:353036 "cheB or cheZ mutants exhibited very high tumbling rates"].
 
 ### Decisions (34 rows)
 - MF core: GO:0008984 methylesterase (6 rows ACCEPT), GO:0050568 glutaminase (5 rows ACCEPT),

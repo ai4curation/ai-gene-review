@@ -4,8 +4,8 @@ PA3678 is the mexL locus, divergent from mexJK (PA3677-PA3676). UniProt carries 
 
 ## Literature
 
-- MexL is a TetR-family repressor of mexJK [PMID:12193619 "Expression of this operon is negatively regulated by the product of mexL, a gene located upstream of and transcribed divergently from mexJK"]; a triclosan-resistant mutant carries a substitution in the MexL HTH.
-- Purified MexL is a tetramer and binds the 94-bp mexL-mexJ intergenic region [PMID:15855505 "Gel mobility shift and footprinting assays demonstrated that MexL, but not MexL(A47D), binds specifically to the 94-bp mexL-mexJ intergenic region"], regulating both mexL and mexJK [PMID:15855505 "consistent with MexL regulating the expression of both mexL and mexJK, which was ascertained by gene fusion analyses"].
+- MexL is a TetR-family repressor of mexJK [source: PMID:12193619 "Expression of this operon is negatively regulated by the product of mexL, a gene located upstream of and transcribed divergently from mexJK"]; a triclosan-resistant mutant carries a substitution in the MexL HTH.
+- Purified MexL is a tetramer and binds the 94-bp mexL-mexJ intergenic region [source: PMID:15855505 "Gel mobility shift and footprinting assays demonstrated that MexL, but not MexL(A47D), binds specifically to the 94-bp mexL-mexJ intergenic region"], regulating both mexL and mexJK [source: PMID:15855505 "consistent with MexL regulating the expression of both mexL and mexJK, which was ascertained by gene fusion analyses"].
 
 Search: PubMed metadata/abstracts for GOA-cited PMIDs (abstract-only caches).
 

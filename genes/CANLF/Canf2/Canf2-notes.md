@@ -9,7 +9,7 @@ generic small molecule binding. Core: odorant binding lipocalin (characterized -
   Lipocalin family." They now carry the PTN000152998 tree reading (Eutheria, 42 leaves, 5
   rodent MUP/OBP seeds in one Murinae branch, Can f 2 outside it at 31% identity) **and**
   the crystal structure
-  [PMID:20621650 "Although the rCan f 2 calyx is nearly identical with the aero-allergens MUP1, Equ c 1 and A2U from mouse, horse and rat, respectively"].
+  [source: PMID:20621650 "Although the rCan f 2 calyx is nearly identical with the aero-allergens MUP1, Equ c 1 and A2U from mouse, horse and rat, respectively"].
   Action unchanged (ACCEPT) — the earlier verdict was right, the support was thin.
 - **`GO:0036094` relabelled** to KEEP_AS_NON_CORE (see Bosd2 note for why TOO_GENERAL is
   unavailable for the odorant-binding genes).

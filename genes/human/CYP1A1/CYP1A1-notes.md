@@ -13,28 +13,28 @@ The review is grounded in CYP1A1-uniprot.txt, the seeded GOA, cached `publicatio
 MCP was used to fetch metadata/abstracts for PMID:19965576 and PMID:22736759.
 
 ## Core biology (with provenance)
-- P450 monooxygenase: [file:human/CYP1A1/CYP1A1-uniprot.txt "A cytochrome P450 monooxygenase involved in the metabolism of"]
+- P450 monooxygenase: [source: file:human/CYP1A1/CYP1A1-uniprot.txt "A cytochrome P450 monooxygenase involved in the metabolism of"]
   various endogenous substrates (fatty acids, steroid hormones, vitamins) plus xenobiotics; inserts one
   O atom using NADPH-cytochrome P450 reductase electrons.
-- Estrogen hydroxylation: chiefly 2-OH of E2/E1. [PMID:11555828 "CYP1A2 showed the highest 2-hydroxylation activity,"]
-  followed by CYP1A1; [PMID:15805301 "All CYP1A1 variants catalyzed the formation of 2-, 4-, 6alpha-,"]
+- Estrogen hydroxylation: chiefly 2-OH of E2/E1. [source: PMID:11555828 "CYP1A2 showed the highest 2-hydroxylation activity,"]
+  followed by CYP1A1; [source: PMID:15805301 "All CYP1A1 variants catalyzed the formation of 2-, 4-, 6alpha-,"]
   and 15alpha-hydroxylated estrogens, 2-OH the major product.
-- PUFA oxidation: AA mainly (omega-1)-hydroxylated (19-OH-AA), minor epoxygenase; [PMID:15041462 "17,18-olefinic bond of EPA was epoxidized to 17(R),18(S)-EETeTr with nearly"]
+- PUFA oxidation: AA mainly (omega-1)-hydroxylated (19-OH-AA), minor epoxygenase; [source: PMID:15041462 "17,18-olefinic bond of EPA was epoxidized to 17(R),18(S)-EETeTr with nearly"]
   absolute regio/stereoselectivity. [PMID:15041462] also reports "The absence of omega-hydroxylation for
   both substrates" — so CYP1A1 is an omega-1, not omega, hydroxylase (relevant to GO:0102033 below).
-- DHA/omega-3 epoxidation: [PMID:19965576 "respectively, was preferentially epoxidized."] (the last double
+- DHA/omega-3 epoxidation: [source: PMID:19965576 "respectively, was preferentially epoxidized."] (the last double
   bond, omega6 in AA or omega3 in EPA and DHA). UniProt records RHEA:52120 (19,20-epoxide) and RHEA:52124
   (diastereomer) for DHA with ECO:0000269|PubMed:19965576. According to PubMed, DOI 10.1194/jlr.M003061.
-- AA epoxidation to EETs: [PMID:20972997 "P4502D6-, P4501A1-, and P4501B1-mediated conversion of AA into EETs and to"]
+- AA epoxidation to EETs: [source: PMID:20972997 "P4502D6-, P4501A1-, and P4501B1-mediated conversion of AA into EETs and to"]
   DHETs; 8,9-/11,12-/14,15-EET.
-- Retinol oxidation: [PMID:10681376 "CYP1A1 and CYP1B1 SUPERSOMES both exhibited exceptionally high"]
+- Retinol oxidation: [source: PMID:10681376 "CYP1A1 and CYP1B1 SUPERSOMES both exhibited exceptionally high"]
   activities; may contribute to extrahepatic retinoic-acid synthesis.
 - Vitamin D 24-hydroxylation: CYP3A4 paper notes CYP1A1 had high 24-hydroxylase activity toward
   1-alpha-OH-vitamin D2 [PMID:15546903]. According to PubMed, DOI 10.1210/jc.2004-0966. KEEP_AS_NON_CORE
   (mouse review marked this over-annotated for lack of direct mouse data; the human IDA is direct, so
   this review differs and says so in the row reason).
 - Xenobiotic metabolism: AHR target gene; CYP1A1 among enzymes tested for acetaminophen bioactivation
-  [PMID:19219744 "using nine human recombinant CYP enzymes: CYP1A1, CYP1A2, CYP2A6, CYP2B6,"].
+  [source: PMID:19219744 "using nine human recombinant CYP enzymes: CYP1A1, CYP1A2, CYP2A6, CYP2B6,"].
 - Location: ER membrane (microsomal) primary; a bimodally targeted mitochondrial pool imported via
   TOMM40 (UniProt SUBCELLULAR LOCATION / SUBUNIT, by similarity to rat P00185).
 

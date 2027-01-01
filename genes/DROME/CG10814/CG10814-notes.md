@@ -4,7 +4,7 @@
   gamma-butyrobetaine dioxygenase (BBOX1). No Drosophila publications are attached to its GOA
   rows; all annotations are ISS/IEA.
 - UniProt: gamma-BBH/TMLD family, PANTHER PTHR10696:SF33 "GAMMA-BUTYROBETAINE DIOXYGENASE"
-  [file:DROME/CG10814/CG10814-uniprot.txt "PANTHER; PTHR10696:SF33; GAMMA-BUTYROBETAINE DIOXYGENASE; 1."],
+  [source: file:DROME/CG10814/CG10814-uniprot.txt "PANTHER; PTHR10696:SF33; GAMMA-BUTYROBETAINE DIOXYGENASE; 1."],
   Fe(II) and ascorbate cofactors and carnitine biosynthesis pathway assigned by ARBA.
 - Pathway context (mammals): "Reactions 1 and 4 are catalyzed by two Fe2+-dependent dioxygenases:
   TML dioxygenase (TMLD) and γ-butyrobetaine dioxygenase (BBD), which are related by homology"

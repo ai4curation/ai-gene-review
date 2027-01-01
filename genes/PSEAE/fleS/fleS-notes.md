@@ -10,15 +10,11 @@ autocatalysis"`, PROSITE rule evidence). The gene lies in the *fleSR* operon ups
 Primary data, Ritchings et al. 1995 [PMID:7591148], **abstract only** — PMC173697 is a scanned
 article and the PubMed MCP returns no body text:
 
-- FleS was identified by sequence: [PMID:7591148 "FleS has a predicted molecular mass of 43.87
-  kDa and shows strong homology to histidine kinases which in other two-component systems have
-  been shown to be sensor proteins"].
+- FleS was identified by sequence: [source: PMID:7591148 "FleS has a predicted molecular mass of 43.87 kDa and shows strong homology to histidine kinases which in other two-component systems have been shown to be sensor proteins"].
 - All experiments listed in the abstract are on *fleR*: a gentamicin-cassette insertion
-  [PMID:7591148 "A nonpiliated mutant of P. aeruginosa PAK containing a gentamicin cassette in
-  fleR is nonmotile and nonadhesive"], its complementation, a flagellin Western blot and EM of
+  [source: PMID:7591148 "A nonpiliated mutant of P. aeruginosa PAK containing a gentamicin cassette in fleR is nonmotile and nonadhesive"], its complementation, a flagellin Western blot and EM of
   the *fleR* mutant.
-- The system-level conclusion is stated as a belief: [PMID:7591148 "The fleSR system is believed
-  to control both flagellar synthesis and adhesion to mucin"].
+- The system-level conclusion is stated as a belief: [source: PMID:7591148 "The fleSR system is believed to control both flagellar synthesis and adhesion to mucin"].
 
 UniProt cites PubMed:30877999 (not cached) for a *fleS* mutant with a severe swimming defect and
 for FleS/FleR control of flagellar synthesis, adhesion, swarming, motility and antibiotic

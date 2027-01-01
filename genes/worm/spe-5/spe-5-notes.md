@@ -1,7 +1,7 @@
 # spe-5 (V-type proton ATPase subunit B 2; VATB2_CAEEL, Q9N5A0)
 
 ## Identity & Subfamily Placement
-- **Gene / UniProt**: *Caenorhabditis elegans* `spe-5` (`Y110A7A.12`, `WB:WBGene00004959`, `UniProtKB:Q9N5A0`, 501 aa, sequence version 1), an autosomal (chromosome I) male-germline-enriched V-ATPase V1 non-catalytic B-subunit paralog [PMID:22446317, "We determined that spe-5, which is on chromosome I, encodes one of two V-ATPase B paralogous subunits."].
+- **Gene / UniProt**: *Caenorhabditis elegans* `spe-5` (`Y110A7A.12`, `WB:WBGene00004959`, `UniProtKB:Q9N5A0`, 501 aa, sequence version 1), an autosomal (chromosome I) male-germline-enriched V-ATPase V1 non-catalytic B-subunit paralog [source: PMID:22446317 "We determined that spe-5, which is on chromosome I, encodes one of two V-ATPase B paralogous subunits."].
 - **PANTHER subfamily**: `PANTHER:PTHR43389:SF2` (`PTN000389757`, leaf `PTN000389759`), a *Caenorhabditis*-specific duplication branch (`C. elegans` `spe-5` + `C. briggsae` `A8XMY2`) derived alongside the X-linked ubiquitous somatic paralog `vha-12` (`F20B6.2`, `UniProtKB:Q19626`, `PTHR43389:SF4`) [file:worm/spe-5/spe-5-phylo.yaml; PMID:22446317].
 - **Key sequence determinants**: Retains the invariant inter-subunit arginine finger `Arg392` (`PANTHER:PTHR43389#arg_finger`), the catalytic-cleft aromatic `Tyr363` (`PANTHER:PTHR43389#catalytic_cleft_aromatic`), and the non-catalytic `GLPHN` loop `His193`/`Asn194` (`PANTHER:PTHR43389#noncatalytic_loop`) despite elevated sequence divergence (`83%` identity to `VHA-12`, branch length `0.839` from `PTN000389697`) [PMID:22446317; file:worm/spe-5/spe-5-phylo.yaml].
 

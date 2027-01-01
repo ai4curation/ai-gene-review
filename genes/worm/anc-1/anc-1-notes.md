@@ -14,13 +14,13 @@ Context: giant KASH protein, nesprin-1/2 ortholog; reviewed for `modules/linc_co
   BAG-domain InterPro match (IPR003103) that drives the chaperone-binding IEA.
 
 ### Function (with provenance)
-- Anchors nuclei and mitochondria [PMID:6889924 "We have isolated five mutants in which the nuclei of certain epithelial cells are not elastically anchored but float freely within the cytoplasm."].
-- Classical model: KASH-UNC-84 plus CH-actin [PMID:12169658 "Thus, ANC-1 may connect nuclei to the cytoskeleton by interacting with UNC-84 at the nuclear envelope and with actin in the cytoplasm."].
+- Anchors nuclei and mitochondria [source: PMID:6889924 "We have isolated five mutants in which the nuclei of certain epithelial cells are not elastically anchored but float freely within the cytoplasm."].
+- Classical model: KASH-UNC-84 plus CH-actin [source: PMID:12169658 "Thus, ANC-1 may connect nuclei to the cytoskeleton by interacting with UNC-84 at the nuclear envelope and with actin in the cytoplasm."].
 - Revised model (Hao et al. 2021, PMID:33860766, fetched this session, PubMed-verified): CH domains
-  dispensable ["Thus, the CH domains of ANC-1 are not required for hyp7 nuclear anchorage."]; KASH
-  deletion mild, like unc-84 null ["Two independent anc-1(ΔKASH) mutants exhibited mild nuclear anchorage defects similar to those observed in unc-84(null) mutants"];
+  dispensable [source: PMID:33860766 "Thus, the CH domains of ANC-1 are not required for hyp7 nuclear anchorage."]; KASH
+  deletion mild, like unc-84 null [source: PMID:33860766 "Two independent anc-1(ΔKASH) mutants exhibited mild nuclear anchorage defects similar to those observed in unc-84(null) mutants"];
   ANC-1 on ER membranes; ER, mitochondria and lipid droplets unanchored in nulls.
-- SUN-KASH cysteines matter for ANC-1 anchorage [PMID:30245107 "Mutations of conserved cysteines in SUN or KASH disrupted ANC-1-dependent nuclear anchorage in C. elegans"] (fetched this session).
+- SUN-KASH cysteines matter for ANC-1 anchorage [source: PMID:30245107 "Mutations of conserved cysteines in SUN or KASH disrupted ANC-1-dependent nuclear anchorage in C. elegans"] (fetched this session).
 - Mild pronuclear migration role [PMID:21798253].
 
 ### Decisions

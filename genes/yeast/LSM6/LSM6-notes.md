@@ -32,25 +32,19 @@ papers) and the curated UniProt record.
 ### Experimentally established in S. cerevisiae (direct evidence on Lsm6)
 
 - U6 snRNA association / Lsm2-8: Lsm proteins co-IP U6 and pre-RNase P RNA
-  [PMID:10369684 "Immunoprecipitation revealed that an evolutionarily related subgroup of seven
-  Sm-like proteins is directly associated with the nuclear U6 and pre-RNase P RNAs."]; purified U6
-  snRNP = U6 snRNA + Prp24 + 7 LSm proteins [PMID:11720284 "The U6 snRNP is composed of the U6
-  snRNA, Prp24, and the 7 Sm-Like (LSM) proteins."].
-- Tri-snRNP: Lsm6p identified by MS in purified tri-snRNP [PMID:10449419 "These include four
-  Sm-like proteins (Lsm2p, Lsm5p, Lsm6p and Lsm7p)"]; also PMID:10377396 ("a set of U6 snRNP
+  [source: PMID:10369684 "Immunoprecipitation revealed that an evolutionarily related subgroup of seven Sm-like proteins is directly associated with the nuclear U6 and pre-RNase P RNAs."]; purified U6
+  snRNP = U6 snRNA + Prp24 + 7 LSm proteins [source: PMID:11720284 "The U6 snRNP is composed of the U6 snRNA, Prp24, and the 7 Sm-Like (LSM) proteins."].
+- Tri-snRNP: Lsm6p identified by MS in purified tri-snRNP [source: PMID:10449419 "These include four Sm-like proteins (Lsm2p, Lsm5p, Lsm6p and Lsm7p)"]; also PMID:10377396 ("a set of U6 snRNP
   specific Sm proteins").
 - Lsm2-8 ring structure (Lsm6 is a ring subunit; 3' U residues contacted by Lsm3/2/8/4)
   [PMID:24240276]; Lsm6 R74 (invariant Arg) needed for high-affinity U-rich 3'-end binding
-  [PMID:24513854 "mutation of the conserved Arg to Ala in any of the Lsm6/3/2/8/4 subunits results
-  in drastic reduction of binding affinity"]. Lsm2-8 accelerates Prp24-mediated U4/U6 annealing
+  [source: PMID:24513854 "mutation of the conserved Arg to Ala in any of the Lsm6/3/2/8/4 subunits results in drastic reduction of binding affinity"]. Lsm2-8 accelerates Prp24-mediated U4/U6 annealing
   [PMID:29717126].
 - Lsm1-7 / mRNA decay: Lsm1-7 is a distinct complex associated with Pat1 and Xrn1; lsm6 deletion
-  stabilises reporter mRNAs that accumulate capped [PMID:10747033 "Deletions of LSM1, 6, 7 and
-  PAT1 genes increased the half-life of reporter mRNAs."]; Lsm1-7 mutations inhibit decapping
+  stabilises reporter mRNAs that accumulate capped [source: PMID:10747033 "Deletions of LSM1, 6, 7 and PAT1 genes increased the half-life of reporter mRNAs."]; Lsm1-7 mutations inhibit decapping
   [PMID:10761922]. Crystal structures place Lsm6 in the Lsm1-2-3-6-5-7-4 ring [PMID:24139796,
   PMID:24513854].
-- Nuclear mRNA decay: lsm6 deletion stabilises nucleus-retained mRNAs [PMID:15485930 "strongly
-  stabilized in strains lacking Lsm6p or the nucleus-specific Lsm8p protein"]. Not annotated in
+- Nuclear mRNA decay: lsm6 deletion stabilises nucleus-retained mRNAs [source: PMID:15485930 "strongly stabilized in strains lacking Lsm6p or the nucleus-specific Lsm8p protein"]. Not annotated in
   GOA; not added as NEW (see below).
 - Lsm2-7 / snR5 in nucleolus [PMID:15075370].
 

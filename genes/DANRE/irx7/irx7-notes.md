@@ -24,26 +24,26 @@ Synonyms in the literature: iro7, ziro7, Iroquois7.
 - Iroquois-class TALE homeodomain (FT DOMAIN 102..165, PROSITE PS50071; InterPro
   IPR003893 Iroquois_homeo, IPR008422 KN_HD); PANTHER PTHR11211:SF41 "IROQUOIS HOMEOBOX 7".
 - A fish-specific Irx gene, not in any tetrapod genome
-  [PMID:26555055 "Remarkably, the existence of a hyoid joint only in fishes precisely correlates with presence of the irx7 gene in all sequenced fish genomes (including coelacanths) but not in any known tetrapod genome."]
+  [source: PMID:26555055 "Remarkably, the existence of a hyoid joint only in fishes precisely correlates with presence of the irx7 gene in all sequenced fish genomes (including coelacanths) but not in any known tetrapod genome."]
   It is likely a remnant of a third Irx cluster
-  [PMID:34338288 "the single fish-specific irx7 gene, likely an evolutionary remnant of a third Irx cluster"].
+  [source: PMID:34338288 "the single fish-specific irx7 gene, likely an evolutionary remnant of a third Irx cluster"].
 - No direct biochemistry on Irx7 protein: no DNA-binding assay (the col2a1a EMSA used Irx5a),
   no localisation study. Nuclear location and DNA binding rest on the homeodomain.
 
 ## Hindbrain and neural plate
 
 - Expressed from early epiboly in the dorsal embryo, then in neural plate stripes
-  [PMID:11731254 "ziro7 is expressed at early epiboly stages in the dorsal half"].
+  [source: PMID:11731254 "ziro7 is expressed at early epiboly stages in the dorsal half"].
 - iro7 knockdown: trigeminal placode neurons lost; with iro1, neural crest and isthmic organizer
   defects; repressor-form fusions suggest repressor activity
-  [PMID:11973265 "iro1 and iro7 are likely to function as repressors in establishment of the isthmic organizer and neural crest"]
+  [source: PMID:11973265 "iro1 and iro7 are likely to function as repressors in establishment of the isthmic organizer and neural crest"]
   (abstract only; not annotated in GOA).
 - r4/r5 boundary set by mutual repression with vhnf1; Mauthner neuron formation requires iro7
-  [PMID:15175248 "it is essential for the formation of the Mauthner neurons in r4"] (abstract only).
+  [source: PMID:15175248 "it is essential for the formation of the Mauthner neurons in r4"] (abstract only).
 - With Irx1b, required for r1-r4 formation and krox20 activation in r3, acting with Meis via
   krox20 element C [PMID:19152797] (abstract only).
 - All hindbrain/neural evidence is morpholino-based. The 2015 TALEN mutants did not show the
-  morpholino body-axis defects [PMID:26555055 "We did not, however, observe the body axis defects reported using irx7 morpholinos, although we cannot exclude residual Irx7 protein in our mutants"].
+  morpholino body-axis defects [source: PMID:26555055 "We did not, however, observe the body axis defects reported using irx7 morpholinos, although we cannot exclude residual Irx7 protein in our mutants"].
   Nobody has re-examined the hindbrain in irx7 mutants, as far as the search found.
 
 ## Retina
@@ -52,7 +52,7 @@ Synonyms in the literature: iro7, ziro7, Iroquois7.
   genes, irx7 among them, were Brg1-regulated, and the abstract says the Irx family was
   followed up. ZFIN annotated three IMP rows from it. Full text not accessible here. The 2012
   paper confirms an earlier irx7 knockdown with retinal defects in this reference [8]
-  [PMID:22540019 "Together with the issues in retinal development in an initial Irx7 knockdown [8]"];
+  [source: PMID:22540019 "Together with the issues in retinal development in an initial Irx7 knockdown [8]"];
   [8] is identified as the Smarca4 microarray study by the intro text
   ("A recent microarray study of chromatin remodeling on zebrafish retinal differentiation have identified 731 genes regulated by Smarca4").
 - PMID:22540019 (full text): irx7 expressed in the prospective INL; two morpholinos (splice and
@@ -67,7 +67,7 @@ Synonyms in the literature: iro7, ziro7, Iroquois7.
   Bmp. irx7 TALEN mutants (el538, el540) lose the hyoid joint (63% single, 100% with irx5a),
   with raised col2a1a, acana, Col2a1 and Alcian staining at the joint, reduced trps1:GFP, and a
   shorter symplectic. Defects are confined to the hyoid joint
-  [PMID:26555055 "Some irx7el538; irx5ael574 double mutants were adult viable despite the persistence of the fused hyoid joint (Figure 2G), with no apparent defects in other joints (including the jaw joint)."]
+  [source: PMID:26555055 "Some irx7el538; irx5ael574 double mutants were adult viable despite the persistence of the fused hyoid joint (Figure 2G), with no apparent defects in other joints (including the jaw joint)."]
   Misexpressed Irx7 blocks cartilage matrix cell-autonomously in vivo and in ATDC5 cells.
   An R2 col2a1a enhancer is derepressed in irx7 mutants; partial deletion of its first Irx
   site causes ectopic expression in the hyoid joint; EMSA shows Irx5a (not Irx7) and Sox9a

@@ -5,9 +5,7 @@
 - UniProt Q8MMJ3 (TrEMBL, Q8MMJ3_STRPU, "Even-skipped-like protein") is the mRNA
   AF517551 / AAM53251 cloned from endomesoderm cDNA by Ransick et al. 2002, the
   paper that discovered Speve in a differential macroarray screen for
-  beta-catenin-dependent zygotic endomesoderm genes [PMID:12027439 "Seven transcript
-  species were identified that responded sharply to injection of Cad mRNA, and that
-  are not represented in maternal mRNA. Six of those encode transcription factors."].
+  beta-catenin-dependent zygotic endomesoderm genes [source: PMID:12027439 "Seven transcript species were identified that responded sharply to injection of Cad mRNA, and that are not represented in maternal mRNA. Six of those encode transcription factors."].
   The GRN literature calls the gene eve / Sp-eve / Speve. 297 aa; homeodomain at
   143-203 (PROSITE PS50071). PANTHER PTHR46294 / SF4 (family id not asserted in the
   review; see CLAUDE.md on PANTHER labels). UniProt gene id 373529 (NM_214651).
@@ -29,7 +27,7 @@
   at early blastula stages" [PMID:19895806].
 - Cui et al. 2014: "eve expression is specific to all cells of the veg1 lineage from
   15 h on" [PMID:25385617]; Eve is expressed in both veg1 endoderm and veg1 ectoderm
-  [PMID:33484703 "Eve and Wnt5 are expressed in both Veg1 endoderm and Veg1 ectoderm"].
+  [source: PMID:33484703 "Eve and Wnt5 are expressed in both Veg1 endoderm and Veg1 ectoderm"].
 
 ## Inputs (cis-regulatory and perturbation)
 
@@ -55,12 +53,9 @@
   presence of levels of Tcf/β-catenin sufficient to support expression of the veg2
   endoderm genes." [PMID:19895806].
 - Wnt inputs: C59 (Porcupine inhibitor) and Wnt1/Wnt16 MASO reduce eve in veg1
-  endoderm [PMID:25385617 "injection of Wnt16 MASO decreased the expression levels of
-  only hox11/13b and eve"].
+  endoderm [source: PMID:25385617 "injection of Wnt16 MASO decreased the expression levels of only hox11/13b and eve"].
 - Post-transcriptional: miR-31 directly suppresses Eve; de-repression or Eve
-  overexpression perturbs PMC patterning and skeletogenesis [PMID:33484703 "Removal of
-  miR-31 suppression of Eve and overexpression of Eve result in skeletogenic and PMC
-  patterning defects."].
+  overexpression perturbs PMC patterning and skeletogenesis [source: PMID:33484703 "Removal of miR-31 suppression of Eve and overexpression of Eve result in skeletogenic and PMC patterning defects."].
 
 ## Outputs (what Eve does)
 

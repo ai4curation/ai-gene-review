@@ -27,17 +27,9 @@
 - LITAFD lacks the entire N-terminal proline-rich region of LITAF.
 
 ### What the parent family does
-- LITAF is a zinc-binding monotopic membrane protein: [PMID:27582497 "Recombinant LITAF
-  contains 1 mol/mol zinc, while mutation of predicted zinc-binding residues disrupts
-  LITAF membrane association."] and [PMID:27582497 "we conclude that LITAF is a monotopic
-  membrane protein whose membrane integration is stabilised by a zinc finger"].
-- Topology is conserved: [PMID:27582497 "The related human protein, CDIP1 (cell death
-  involved p53 target 1), displays identical membrane topology, suggesting that this mode
-  of membrane integration is conserved in LITAF family proteins."]
-- Compartments: [PMID:27582497 "Endogenous LITAF localised partially to EEA1-positive
-  early endosomes and more extensively to LAMP1-positive late endosomes/lysosomes
-  (Figure 2A)."]; CDIP1 [PMID:27582497 "epitope-tagged CDIP1 localised predominantly to
-  CD63-positive late endosomes as well as to LAMP1-positive compartments"].
+- LITAF is a zinc-binding monotopic membrane protein: [source: PMID:27582497 "Recombinant LITAF contains 1 mol/mol zinc, while mutation of predicted zinc-binding residues disrupts LITAF membrane association."] and [source: PMID:27582497 "we conclude that LITAF is a monotopic membrane protein whose membrane integration is stabilised by a zinc finger"].
+- Topology is conserved: [source: PMID:27582497 "The related human protein, CDIP1 (cell death involved p53 target 1), displays identical membrane topology, suggesting that this mode of membrane integration is conserved in LITAF family proteins."]
+- Compartments: [source: PMID:27582497 "Endogenous LITAF localised partially to EEA1-positive early endosomes and more extensively to LAMP1-positive late endosomes/lysosomes (Figure 2A)."]; CDIP1 [source: PMID:27582497 "epitope-tagged CDIP1 localised predominantly to CD63-positive late endosomes as well as to LAMP1-positive compartments"].
 
 ### Annotation decisions (6 GOA rows)
 - GO:0008270 zinc ion binding (IBA, PTN000591207; LITAF has IDA from PMID:27582497):

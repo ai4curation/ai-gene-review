@@ -10,16 +10,16 @@ domain, no transmembrane segment, and no recognisable enzymatic motif. It is the
 human member of the Suppressor of fused family (PANTHER PTHR10928; UniProt SIMILARITY:
 "Belongs to the SUFU family"). It was cloned in parallel by two groups in 1999 as the
 vertebrate homolog of *Drosophila* Su(fu)
-[PMID:10559945 "Here we identify the human Suppressor-of-Fused (SUFUH) complementary DNA and show that the gene product interacts physically with the transcriptional effector GLI-1, can sequester GLI-1 in the cytoplasm, but can also interact with GLI-1 on DNA."]
+[source: PMID:10559945 "Here we identify the human Suppressor-of-Fused (SUFUH) complementary DNA and show that the gene product interacts physically with the transcriptional effector GLI-1, can sequester GLI-1 in the cytoplasm, but can also interact with GLI-1 on DNA."]
 and
-[PMID:10564661 "Two alternatively spliced isoforms of hSu(fu) were identified, predicting proteins of 433 and 484 amino acids, with a calculated molecular mass of 48 and 54 kDa, respectively."].
+[source: PMID:10564661 "Two alternatively spliced isoforms of hSu(fu) were identified, predicting proteins of 433 and 484 amino acids, with a calculated molecular mass of 48 and 54 kDa, respectively."].
 The two isoforms differ only by a 52-residue C-terminal extension
-[PMID:10564661 "The two proteins differ only by the inclusion or exclusion of a 52-amino-acid extension at the carboxy terminus."],
+[source: PMID:10564661 "The two proteins differ only by the inclusion or exclusion of a 52-amino-acid extension at the carboxy terminus."],
 and sequence identity to the fly protein is modest
-[PMID:10564661 "exhibits an overall 37% sequence identity (63% similarity) with the Drosophila protein and 97% sequence identity with the mouse Su(fu)"].
+[source: PMID:10564661 "exhibits an overall 37% sequence identity (63% similarity) with the Drosophila protein and 97% sequence identity with the mouse Su(fu)"].
 
 A striking asymmetry: the fly protein is dispensable, the mammalian one is essential.
-[PMID:24311597 "Whilst being completely dispensable for Drosophila embryogenesis, this protein is absolutely essential for mammalian development, since knockout of Sufu in mice leads to continuous ligand-independent Hh signalling activity and embryonic lethality at ∼E9.5"]. This matters for the review: the
+[source: PMID:24311597 "Whilst being completely dispensable for Drosophila embryogenesis, this protein is absolutely essential for mammalian development, since knockout of Sufu in mice leads to continuous ligand-independent Hh signalling activity and embryonic lethality at ∼E9.5"]. This matters for the review: the
 ancestral PAINT node assertion is about the *mechanism* (sequestering GLI/Ci), not about
 the phenotypic weight of the gene in any one lineage.
 
@@ -32,16 +32,16 @@ by sequestering the GLI (GI1, GLI2 and GLI3) transcription factors in the cytopl
 citing eleven primary papers.
 
 The DYRK2 paper states the mechanism plainly:
-[PMID:38968120 "Another negative regulator, SUFU, inhibits Hh signaling by retaining GLI2 and GLI3 in the cytoplasm and blocking their nuclear translocation."]
+[source: PMID:38968120 "Another negative regulator, SUFU, inhibits Hh signaling by retaining GLI2 and GLI3 in the cytoplasm and blocking their nuclear translocation."]
 
 The structural work defines the interface. Full-length human SUFU alternates between an
 open and a closed state, clamping a short conserved GLI motif:
-[PMID:24311597 "Upon GLI binding, SUFU undergoes a large conformational change in which the N- and C-terminal domains come together to clamp highly conserved GLI residues"]
+[source: PMID:24311597 "Upon GLI binding, SUFU undergoes a large conformational change in which the N- and C-terminal domains come together to clamp highly conserved GLI residues"]
 and the minimal recognition element is SYGHL
-[PMID:24311597 "Moreover, the tight packing of the leucine next to the histidine in GLI with SUFU residues, coupled with the importance of this leucine in the protection of SUFU from deuteration, strongly suggest that the minimal SUFU binding motif in GLI encompasses the amino acids SYGHL."].
+[source: PMID:24311597 "Moreover, the tight packing of the leucine next to the histidine in GLI with SUFU residues, coupled with the importance of this leucine in the protection of SUFU from deuteration, strongly suggest that the minimal SUFU binding motif in GLI encompasses the amino acids SYGHL."].
 The independent structure paper reaches the same two-state picture and, importantly,
 shows that breaking the interface breaks *all* of SUFU's downstream effects at once:
-[PMID:24217340 "Mutations of critical interface residues disrupt the Sufu-Gli complex and prevent Sufu from repressing Gli-mediated transcription, tethering Gli in the cytoplasm and protecting Gli from the 26S proteasome-mediated degradation."]
+[source: PMID:24217340 "Mutations of critical interface residues disrupt the Sufu-Gli complex and prevent Sufu from repressing Gli-mediated transcription, tethering Gli in the cytoplasm and protecting Gli from the 26S proteasome-mediated degradation."]
 
 That last sentence is the key curation fact. Transcriptional repression, cytoplasmic
 tethering and protection from degradation are not three separate activities — they are
@@ -51,9 +51,9 @@ consequences rather than independent functions.
 
 An intrinsically disordered loop (IDR) in SUFU is the element through which upstream
 signal is relayed:
-[PMID:24311597 "Collectively, these results imply that the IDR in SUFU is dispensable for GLI binding and repression activity in cells without upstream pathway activation."]
+[source: PMID:24311597 "Collectively, these results imply that the IDR in SUFU is dispensable for GLI binding and repression activity in cells without upstream pathway activation."]
 Deleting it makes repression constitutive and SMO-agonist-resistant
-[PMID:24311597 "While activation of cells with SMO agonist (SAG), a Hh pathway activator upstream to SUFU, overrode repression by the full-length protein, it failed to reactivate the pathway in the presence of SUFU-Δ or SUFU-SH (p ≤ 0."].
+[source: PMID:24311597 "While activation of cells with SMO agonist (SAG), a Hh pathway activator upstream to SUFU, overrode repression by the full-length protein, it failed to reactivate the pathway in the presence of SUFU-Δ or SUFU-SH"].
 
 ## 3. Second mechanism — promoting GLI3 processing to the repressor form
 
@@ -64,15 +64,15 @@ into transcription repressor GLI3R: SUFU participates to GLI3 processing by prom
 recruitment of GSK3B to GLI3 (PubMed:24311597, PubMed:28965847)."
 
 The Joubert-syndrome paper provides the human loss-of-function test:
-[PMID:28965847 "Functional studies on cellular models and fibroblasts showed that both variants significantly reduced SUFU stability and its capacity to bind GLI3 and promote its cleavage into the repressor form GLI3R."]
+[source: PMID:28965847 "Functional studies on cellular models and fibroblasts showed that both variants significantly reduced SUFU stability and its capacity to bind GLI3 and promote its cleavage into the repressor form GLI3R."]
 with the pathway-level consequence
-[PMID:28965847 "In turn, this impaired SUFU-mediated repression of the SHH pathway, as shown by altered expression levels of several target genes."]
+[source: PMID:28965847 "In turn, this impaired SUFU-mediated repression of the SHH pathway, as shown by altered expression levels of several target genes."]
 
 This is the evidence base for `GO:0010954 positive regulation of protein processing` and
 for the adaptor-activity term `GO:0030674` — SUFU physically links GLI to the kinases and
 ubiquitin machinery that process it. The adaptor reading goes back to the original
 characterisation:
-[PMID:10564661 "The data further suggest that Su(fu) can act by binding to Gli and inhibiting Gli-mediated transactivation as well as by serving as an adaptor protein, which links Gli to the Slimb-dependent proteasomal degradation pathway."]
+[source: PMID:10564661 "The data further suggest that Su(fu) can act by binding to Gli and inhibiting Gli-mediated transactivation as well as by serving as an adaptor protein, which links Gli to the Slimb-dependent proteasomal degradation pathway."]
 
 ## 4. How SUFU is released — the inputs
 
@@ -86,22 +86,22 @@ only because the cited papers are the evidence for SUFU's own annotations.
   PMID:10806483 is title-only, so the UniProt statement is the usable provenance.
 - **ULK3.** A reciprocal-inhibition relationship, and the basis of the one
   `GO:0019901 protein kinase binding` annotation:
-  [PMID:20643644 "We demonstrate that Ulk3 through its kinase domain interacts with Suppressor of Fused (Sufu), a protein required for negative regulation of Gli proteins. Sufu blocks Ulk3 autophosphorylation and abolishes its ability to phosphorylate and positively regulate Gli proteins."]
+  [source: PMID:20643644 "We demonstrate that Ulk3 through its kinase domain interacts with Suppressor of Fused (Sufu), a protein required for negative regulation of Gli proteins. Sufu blocks Ulk3 autophosphorylation and abolishes its ability to phosphorylate and positively regulate Gli proteins."]
   Note the direction: SUFU inhibits the kinase, not the other way round, and the
   Sufu-Ulk3 complex promotes GLI2 repressor formation
-  [PMID:20643644 "We demonstrate that the Sufu-Ulk3 complex, when co-expressed with Gli2, promotes generation of the Gli2 repressor form"].
+  [source: PMID:20643644 "We demonstrate that the Sufu-Ulk3 complex, when co-expressed with Gli2, promotes generation of the Gli2 repressor form"].
 - **DYRK2 at the ciliary base.**
-  [PMID:38968120 "This phosphorylation induces the dissociation of GLI2/GLI3 from suppressor, SUFU, and their translocation into the nucleus."]
+  [source: PMID:38968120 "This phosphorylation induces the dissociation of GLI2/GLI3 from suppressor, SUFU, and their translocation into the nucleus."]
   with a direct affinity measurement
-  [PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU, with a KD of 5."]
+  [source: PMID:38968120 "In contrast, the phospho-GLI3S313309–345 peptide demonstrated reduced binding to SUFU"]
 - **ERK2/MAPK crosstalk.**
-  [PMID:35831023 "Here we show that MAP kinase-mediated phosphorylation weakens the binding of the GLI1 transcription factor to its negative regulator SUFU."]
+  [source: PMID:35831023 "Here we show that MAP kinase-mediated phosphorylation weakens the binding of the GLI1 transcription factor to its negative regulator SUFU."]
   quantitatively
-  [PMID:35831023 "these phosphorylations cooperate to weaken the affinity of GLI1-SUFU binding by over 25-fold"].
+  [source: PMID:35831023 "these phosphorylations cooperate to weaken the affinity of GLI1-SUFU binding by over 25-fold"].
 - **mTOR/S6K1 crosstalk.**
-  [PMID:22439934 "we found that an activated mTOR/S6K1 pathway promotes Gli1 transcriptional activity and oncogenic function through S6K1-mediated Gli1 phosphorylation at Ser84, which releases Gli1 from its endogenous inhibitor, SuFu"]
+  [source: PMID:22439934 "we found that an activated mTOR/S6K1 pathway promotes Gli1 transcriptional activity and oncogenic function through S6K1-mediated Gli1 phosphorylation at Ser84, which releases Gli1 from its endogenous inhibitor, SuFu"]
 - **SCF(FBXL17)-mediated turnover of SUFU itself.**
-  [PMID:27234298 "Here, we show that Fbxl17 (F-box and leucine-rich repeat protein 17) targets Sufu for proteolysis in the nucleus. The ubiquitylation of Sufu, mediated by Fbxl17, allows the release of Gli1 from Sufu for proper Hh signal transduction."]
+  [source: PMID:27234298 "Here, we show that Fbxl17 (F-box and leucine-rich repeat protein 17) targets Sufu for proteolysis in the nucleus. The ubiquitylation of Sufu, mediated by Fbxl17, allows the release of Gli1 from Sufu for proper Hh signal transduction."]
   UniProt localises the site: "Polyubiquitinated at Lys-257 by the SCF(FBXL17) complex".
   This is the one interaction row where SUFU is the *substrate* of an E3, which makes
   `ubiquitin protein ligase binding` the informative replacement for generic protein
@@ -124,7 +124,7 @@ of GLI:SUFU complexes to the ciliary base"; R-HSA-5610767, the IFT-B counterpart
 tip; R-HSA-5635860 "GLI:SUFU translocates to the ciliary tip in response to Hh signaling").
 The DYRK2 work places the relevant phosphorylation at the ciliary base and observes SUFU
 mislocalisation when the kinase is lost
-[PMID:38968120 "In our previous study, GLI2, GLI3, and SUFU showed abnormal localization in Dyrk2−/− MEFs, whereas SMO localization remained unaffected (28)."].
+[source: PMID:38968120 "In our previous study, GLI2, GLI3, and SUFU showed abnormal localization in Dyrk2−/− MEFs, whereas SMO localization remained unaffected (28)."].
 So `cilium`, `ciliary base` and `ciliary tip` are all defensible; the cytoplasmic/nuclear
 pools remain the sites of the core activity.
 

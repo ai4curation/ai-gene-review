@@ -21,43 +21,30 @@ USA 1989 Nov;86(21):8462-6. Abstract only in cache (`full_text_available: false`
 ## What the 2026 paper establishes
 
 MEA1 is an AP-1 assembly chaperone, not a testis protein:
-[PMID:41559075 "Here, we identified Male-Enhanced Antigen 1 (MEA1), a previously uncharacterized
-protein, as a critical AP1 regulator."]
-[PMID:41559075 "Mechanistically, MEA1 acts as a bi-handed chaperone, simultaneously engaging and
-stabilizing the μ1 and β1 subunits of AP1."]
+[source: PMID:41559075 "Here, we identified Male-Enhanced Antigen 1 (MEA1), a previously uncharacterized protein, as a critical AP1 regulator."]
+[source: PMID:41559075 "Mechanistically, MEA1 acts as a bi-handed chaperone, simultaneously engaging and stabilizing the μ1 and β1 subunits of AP1."]
 
 Direct binding and stabilization, reconstituted in E. coli (a background with no endogenous AP1
 or MEA1, so this is not an indirect cellular effect):
-[PMID:41559075 "These results demonstrate that MEA1 directly binds to μ1 and β1, and stabilizes
-them in a soluble state."]
+[source: PMID:41559075 "These results demonstrate that MEA1 directly binds to μ1 and β1, and stabilizes them in a soluble state."]
 
 Two independent hands, mapped to separate domains:
-[PMID:41559075 "Pull-down assays showed that MEA1-NTD bound and stabilized μ1 to a similar extent
-as FL MEA1, whereas MEA1-CTD neither bound nor stabilized μ1"]
-[PMID:41559075 "Conversely, MEA1-CTD, but not NTD, bound and stabilized β1"]
+[source: PMID:41559075 "Pull-down assays showed that MEA1-NTD bound and stabilized μ1 to a similar extent as FL MEA1, whereas MEA1-CTD neither bound nor stabilized μ1"]
+[source: PMID:41559075 "Conversely, MEA1-CTD, but not NTD, bound and stabilized β1"]
 
 Loss of function:
-[PMID:41559075 "Interestingly, immunoblotting revealed that all four AP1 subunits—γ, β1, μ1, and
-σ1—were strongly reduced in MEA1 KO cells compared to WT controls"]
-[PMID:41559075 "MEA1 loss resulted in depletion of AP1 subunits, impaired trafficking of
-AP1-dependent cargoes, and defective termination of STING signaling."]
+[source: PMID:41559075 "Interestingly, immunoblotting revealed that all four AP1 subunits—γ, β1, μ1, and σ1—were strongly reduced in MEA1 KO cells compared to WT controls"]
+[source: PMID:41559075 "MEA1 loss resulted in depletion of AP1 subunits, impaired trafficking of AP1-dependent cargoes, and defective termination of STING signaling."]
 
 Cytosolic, and released before the adaptor reaches the membrane:
-[PMID:41559075 "Confocal imaging revealed that both MEA1 and AAGAB displayed diffuse cytosolic
-localization"]
-[PMID:41559075 "cell fractionation showed that the transferrin receptor (TfR) and AP1 γ subunit
-were exclusively in the membrane fraction, whereas MEA1 and AAGAB were confined to the soluble
-cytosolic fraction along with glyceraldehyde 3-phosphate dehydrogenase (GAPDH), a cytosolic
-marker"]
-[PMID:41559075 "In agreement with this, structural modeling showed that MEA1 occupies the
-γ-binding site on β1"]
+[source: PMID:41559075 "Confocal imaging revealed that both MEA1 and AAGAB displayed diffuse cytosolic localization"]
+[source: PMID:41559075 "cell fractionation showed that the transferrin receptor (TfR) and AP1 γ subunit were exclusively in the membrane fraction, whereas MEA1 and AAGAB were confined to the soluble cytosolic fraction along with glyceraldehyde 3-phosphate dehydrogenase (GAPDH), a cytosolic marker"]
+[source: PMID:41559075 "In agreement with this, structural modeling showed that MEA1 occupies the γ-binding site on β1"]
 
 Specificity:
-[PMID:41559075 "suggesting that MEA1 plays a limited role in AP2 regulation."]
-[PMID:41559075 "Expression levels of AP3, AP4, and AP5 remained unchanged"]
-[PMID:41559075 "These results demonstrate that MEA1 is critical for maintaining the integrity of
-the AP1 adaptor complex, and suggest that its function is primarily dedicated to AP1, without
-broadly regulating adaptor protein complexes."]
+[source: PMID:41559075 "suggesting that MEA1 plays a limited role in AP2 regulation."]
+[source: PMID:41559075 "Expression levels of AP3, AP4, and AP5 remained unchanged"]
+[source: PMID:41559075 "These results demonstrate that MEA1 is critical for maintaining the integrity of the AP1 adaptor complex, and suggest that its function is primarily dedicated to AP1, without broadly regulating adaptor protein complexes."]
 
 ## How MEA1 differs from AAGAB (cross-check against genes/human/AAGAB/AAGAB-ai-review.yaml)
 
@@ -78,13 +65,9 @@ consistently on those points. The differences are specific and worth stating pre
 Both are called "bi-handed" in the 2026 paper, meaning each grips two different subunits at once.
 The mechanism the paper adds is that the two chaperones work on complementary halves and neither
 hands off to the other:
-[PMID:41559075 "The MEA1-stabilized μ1 and β1 collide with the γ and σ1 subunits stabilized by
-Alpha- and Gamma-Adaptin Binding Protein (AAGAB), another bi-handed chaperone, leading to
-formation of the tetrameric AP1 adaptor and release of both chaperones."]
-[PMID:41559075 "MEA1 and AAGAB did not interact directly when tested using recombinant proteins"]
-[PMID:41559075 "These findings support a dual-chaperone collision model, in which MEA1:μ1:β1 and
-AAGAB:γ:σ1 collide without stably associating with each other, and both MEA1 and AAGAB are
-released upon formation of the full AP1 tetramer"]
+[source: PMID:41559075 "The MEA1-stabilized μ1 and β1 collide with the γ and σ1 subunits stabilized by Alpha- and Gamma-Adaptin Binding Protein (AAGAB), another bi-handed chaperone, leading to formation of the tetrameric AP1 adaptor and release of both chaperones."]
+[source: PMID:41559075 "MEA1 and AAGAB did not interact directly when tested using recombinant proteins"]
+[source: PMID:41559075 "These findings support a dual-chaperone collision model, in which MEA1:μ1:β1 and AAGAB:γ:σ1 collide without stably associating with each other, and both MEA1 and AAGAB are released upon formation of the full AP1 tetramer"]
 
 So AAGAB's mechanism as recorded in its review (sequential hand-off to a downstream chaperone,
 for AP-2) and MEA1's (collision of two independently loaded hemicomplexes, for AP-1) are
@@ -118,16 +101,11 @@ altitude.
 `GO:0007283 spermatogenesis` (IEA from InterPro IPR009685, and TAS from PMID:2813404) and
 `GO:0008584 male gonad development` (TAS from PMID:2813404) all trace to the same 1989 paper,
 whose own conclusion is explicitly a hypothesis from an expression pattern:
-[PMID:2813404 "The genetic conservation and testis-specific expression of the MEA gene support
-the hypothesis that it plays an important role in mammalian spermatogenesis and/or testis
-development."]
+[source: PMID:2813404 "The genetic conservation and testis-specific expression of the MEA gene support the hypothesis that it plays an important role in mammalian spermatogenesis and/or testis development."]
 The same abstract records that the transcript is present in most tissues:
-[PMID:2813404 "Although the Mea gene was transcribed as a 1-kilobase mRNA in most tissues, it
-was expressed at the highest level in adult testis."]
+[source: PMID:2813404 "Although the Mea gene was transcribed as a 1-kilobase mRNA in most tissues, it was expressed at the highest level in adult testis."]
 and the 2026 paper is explicit that the testis association is a naming artefact:
-[PMID:41559075 "Although initially cloned from a testis cDNA library (hence its name)38, MEA1 is
-ubiquitously expressed across tissue types and is detected in all examined human cell lines39,40,
-indicating a general cellular role."]
+[source: PMID:41559075 "Although initially cloned from a testis cDNA library (hence its name)38, MEA1 is ubiquitously expressed across tissue types and is detected in all examined human cell lines39,40, indicating a general cellular role."]
 
 Action taken: `MARK_AS_OVER_ANNOTATED` for all three. No functional experiment has ever tested
 MEA1 in spermatogenesis in any species, so these are annotations from enriched expression plus a
@@ -145,8 +123,7 @@ Three of the four `GO:0005515 protein binding` rows name partners that are now i
 
 So the binary interactome had MEA1-μ1 and MEA1-β2 on record years before anyone knew what they
 meant, and the 2026 paper independently recovers both:
-[PMID:41559075 "Besides μ1 and β1, the interactome of MEA1 also included the β2 and μ2 subunits
-of AP2 (BioGRID)37, a central regulator of clathrin-mediated endocytosis18,43–47."]
+[source: PMID:41559075 "Besides μ1 and β1, the interactome of MEA1 also included the β2 and μ2 subunits of AP2 (BioGRID)37, a central regulator of clathrin-mediated endocytosis18,43–47."]
 They are still marked over-annotated, because bare `protein binding` conveys none of this; the
 content is moved into the molecular-function and core-function entries.
 

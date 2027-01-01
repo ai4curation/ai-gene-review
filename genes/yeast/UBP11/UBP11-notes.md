@@ -25,18 +25,18 @@ unknown. These notes record what is KNOWN vs NOT-KNOWN with provenance.
 - Ubp11p was assayed directly for deubiquitinating activity. In the synthetic-substrate
   study, yeast Ubps 1p, 2p, 3p, 6p, **11p**, and 15p and Yuh1p were "expressed in
   Escherichia coli" and their catalytic capacities assessed against ubiquitin fusions
-  [PMID:10527495 "yeast \nUbps 1p, 2p, 3p, 6p, 11p, and 15p and Yuh1p"]. This is the basis
+  [source: PMID:10527495 "yeast Ubps 1p, 2p, 3p, 6p, 11p, and 15p and Yuh1p"]. This is the basis
   of the SGD **IDA** annotation to GO:0004843 (cysteine-type deubiquitinase activity).
   - Nuance on specificity: in that same study, **isopeptidase** activity
     (cleavage of ubiquitin-(εN)-lysine) was "only associated with Yuh1p, Unp,
-    Ubp1p, and Ubp2p" [PMID:10527495 "isopeptidase activity \n[ubiquitin-(epsilonN)-lysine cleavage] was only \nassociated with Yuh1p, Unp, \nUbp1p, and Ubp2p"]. UBP11 was NOT in the
+    Ubp1p, and Ubp2p" [source: PMID:10527495 "isopeptidase activity [ubiquitin-(epsilonN)-lysine cleavage] was only associated with Yuh1p, Unp, Ubp1p, and Ubp2p"]. UBP11 was NOT in the
     isopeptidase-positive set — i.e., its in vitro activity profile against these
     particular synthetic substrates was limited. This does not negate the deubiquitinase
     MF (it cleaves ubiquitin fusions / linear extensions) but flags that the physiological
     linkage/substrate specificity is undefined.
 - Family-level confirmation: of the 17 potential yeast DUB genes, "14 of the 17 Dubs have
   now been shown to have ubiquitin-cleaving activity" including Ubp11p
-  [PMID:11076031 "14 of the 17 Dubs have now been shown to have \nubiquitin-cleaving activity"].
+  [source: PMID:11076031 "14 of the 17 Dubs have now been shown to have ubiquitin-cleaving activity"].
 
 ## Biological process / phenotype / localization (NOT KNOWN)
 
@@ -46,7 +46,7 @@ unknown. These notes record what is KNOWN vs NOT-KNOWN with provenance.
 - Amerik, Li & Hochstrasser systematically deleted each of the 17 yeast DUB genes:
   "none of the mutants is lethal or strongly growth defective under standard conditions,
   although a number have detectable abnormalities"
-  [PMID:11076031 "none of the \nmutants is lethal or strongly growth defective under standard \nconditions"]. So *ubp11Δ* has no strong single-mutant phenotype — the classic
+  [source: PMID:11076031 "none of the mutants is lethal or strongly growth defective under standard conditions"]. So *ubp11Δ* has no strong single-mutant phenotype — the classic
   signature of a redundant / condition-specific DUB.
 - The GOA localization terms (nucleus GO:0005634, cytosol GO:0005829) are **IBA only**
   (phylogenetic propagation from the USP family), not experimentally determined for

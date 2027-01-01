@@ -2,10 +2,10 @@
 
 ## Evidence retained
 
-- The original R. capsulatus study cloned adjacent xdhA and xdhB open reading frames encoding xanthine dehydrogenase and predicted two [2Fe-2S] clusters plus FAD on XdhA [PMID:9515710, "sites for two [2Fe-2S] clusters and FAD"].
-- The purified enzyme is a heterotetramer rather than an XdhA-only catalyst [PMID:9515710, "alpha2beta2-subunit structure."].
-- The resolved R. capsulatus XDH structure assigns the two [2Fe2S] clusters and FAD cofactor to the 50-kDa XdhA subunit [PMID:19109249, "XdhA subunit harbors two [2Fe2S] clusters as well as a FAD cofactor"].
-- The assembled enzyme oxidizes hypoxanthine to xanthine and xanthine to urate with concomitant NAD+ reduction [PMID:11796116, "catalyzes the oxidation of hypoxanthine to xanthine"].
+- The original R. capsulatus study cloned adjacent xdhA and xdhB open reading frames encoding xanthine dehydrogenase and predicted two [2Fe-2S] clusters plus FAD on XdhA [source: PMID:9515710 "sites for two [2Fe-2S] clusters and FAD"].
+- The purified enzyme is a heterotetramer rather than an XdhA-only catalyst [source: PMID:9515710 "alpha2beta2-subunit structure."].
+- The resolved R. capsulatus XDH structure assigns the two [2Fe2S] clusters and FAD cofactor to the 50-kDa XdhA subunit [source: PMID:19109249 "XdhA subunit harbors two [2Fe2S] clusters as well as a FAD cofactor"].
+- The assembled enzyme oxidizes hypoxanthine to xanthine and xanthine to urate with concomitant NAD+ reduction [source: PMID:11796116 "catalyzes the oxidation of hypoxanthine to xanthine"].
 
 ## Curation decisions
 

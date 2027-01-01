@@ -5,7 +5,7 @@ activator of conidiation. Upstream-activation tier of the
 `conidiation_regulatory_cascade` module.
 
 - Required for the extracellular developmental signal; fluG-null = fluffy/aconidial.
-  [PMID:7926755 "The Aspergillus nidulans fluG gene is required for production of an extracellular developmental signal and is related to prokaryotic glutamine synthetase I"].
+  "The Aspergillus nidulans fluG gene is required for production of an extracellular developmental signal and is related to prokaryotic glutamine synthetase I" (PMID:7926755).
 - UniProt: "May function as a GSI-related enzyme in synthesizing a small" signal —
   i.e. classical glutamine synthetase activity is putative, not demonstrated
   (A. nidulans glutamine synthesis is via GlnA). GO:0004356 / GO:1901704 kept

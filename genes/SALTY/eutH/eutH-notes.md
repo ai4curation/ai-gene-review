@@ -1,17 +1,17 @@
 # eutH (Salmonella Typhimurium LT2, P41796) notes
 
 ## Gene and family context
-- Member of the 17-gene *eut* operon, induced by ethanolamine plus adenosylcobalamin; only six *eut* genes are needed for aerobic growth on ethanolamine under standard conditions [PMID:10464203 "Nonpolar insertion and deletion mutations made with the Tn10-derived transposable element T-POP showed that at least 10 of the 11 previously undetected eut genes have no Eut phenotype under the conditions tested."]
-- Ethanolamine serves as sole C and N source only with vitamin B12, the cofactor of ethanolamine ammonia-lyase [PMID:3045078 "Ethanolamine can serve as the sole source of carbon and nitrogen for Salmonella typhimurium if vitamin B12 is present to serve as a cofactor."]
-- First described as a hydrophobic permease-like protein [PMID:7868611 "The hydrophobic protein encoded by the eutH gene possesses some characteristics of bacterial permeases and might therefore be involved in the transport of ethanolamine."]
+- Member of the 17-gene *eut* operon, induced by ethanolamine plus adenosylcobalamin; only six *eut* genes are needed for aerobic growth on ethanolamine under standard conditions [source: PMID:10464203 "Nonpolar insertion and deletion mutations made with the Tn10-derived transposable element T-POP showed that at least 10 of the 11 previously undetected eut genes have no Eut phenotype under the conditions tested."]
+- Ethanolamine serves as sole C and N source only with vitamin B12, the cofactor of ethanolamine ammonia-lyase [source: PMID:3045078 "Ethanolamine can serve as the sole source of carbon and nitrogen for Salmonella typhimurium if vitamin B12 is present to serve as a cofactor."]
+- First described as a hydrophobic permease-like protein [source: PMID:7868611 "The hydrophobic protein encoded by the eutH gene possesses some characteristics of bacterial permeases and might therefore be involved in the transport of ethanolamine."]
 - PANTHER family PTHR40089 (ETHANOLAMINE UTILIZATION PROTEIN EUTH), single subfamily PTHR40089:SF1; InterPro IPR007441, Pfam PF04346, PIRSF019466, TCDB 9.A.28.1.1 "ethanolamine facilitator (Eaf) family"; eleven predicted TM helices (ECO:0000255) in the UniProt record.
 
 ## Function
-- EutH facilitates diffusion of the uncharged ethanolamine species; the protonated form does not enter cells, and the uncharged fraction depends on pH (pK 9.5) [PMID:15466042 "Evidence is presented that protonated ethanolamine (Eth0) does not enter cells, while uncharged ethanolamine (Eth0) diffuses freely across the membrane."]
-- Conditional requirement with a quantitative threshold [PMID:15466042 "When a lowered pH and/or ethanolamine concentration reduced the Eth0 concentration below 25 microM, EutH was needed to facilitate diffusion."]
-- Behaves like a transporter also in conferring ethanolamine toxicity [PMID:15466042 "As predicted for a transporter, EutH contributed to the toxicity of ethanolamine seen under some conditions"]
-- Membrane protein by YFP fusion [PMID:15466042 "fusion of EutH to fluorescent Yfp protein provided evidence that EutH is a membrane protein."]; UniProt curates the location as cell inner membrane from that work.
-- In vivo relevance: acid-dependent role in the macrophage vacuole, conserved in *Listeria monocytogenes* [PMID:29531136 "Furthermore, in agreement with EutH being important in the acidic environment, neutralization of the vacuole abolished the requirement for EutH."] and important for dissemination rather than local intestinal infection.
+- EutH facilitates diffusion of the uncharged ethanolamine species; the protonated form does not enter cells, and the uncharged fraction depends on pH (pK 9.5) [source: PMID:15466042 "Evidence is presented that protonated ethanolamine (Eth0) does not enter cells, while uncharged ethanolamine (Eth0) diffuses freely across the membrane."]
+- Conditional requirement with a quantitative threshold [source: PMID:15466042 "When a lowered pH and/or ethanolamine concentration reduced the Eth0 concentration below 25 microM, EutH was needed to facilitate diffusion."]
+- Behaves like a transporter also in conferring ethanolamine toxicity [source: PMID:15466042 "As predicted for a transporter, EutH contributed to the toxicity of ethanolamine seen under some conditions"]
+- Membrane protein by YFP fusion [source: PMID:15466042 "fusion of EutH to fluorescent Yfp protein provided evidence that EutH is a membrane protein."]; UniProt curates the location as cell inner membrane from that work.
+- In vivo relevance: acid-dependent role in the macrophage vacuole, conserved in *Listeria monocytogenes* [source: PMID:29531136 "Furthermore, in agreement with EutH being important in the acidic environment, neutralization of the vacuole abolished the requirement for EutH."] and important for dissemination rather than local intestinal infection.
 
 ## Review decisions (2026-11-04)
 - Core: ethanolamine transmembrane transporter activity (GO:0034228), directly involved in ethanolamine transport (GO:0034229), located in plasma membrane (GO:0005886, i.e. the Gram-negative inner membrane).

@@ -11,26 +11,23 @@
 
 ## Function (genetic, not biochemical)
 - Identified by genome comparison and MnxR regulation; deletion of each MCO alone leaves
-  oxidation, the double deletion abolishes it [PMID:23124227 "loss of oxidation was attained only upon deletion of
-both genes"; "PputGB1_2447 and PputGB1_2665 encode two
-MCOs that are independently capable of oxidizing both Mn(II) and Mn(III)"].
+  oxidation, the double deletion abolishes it [source: PMID:23124227 "loss of oxidation was attained only upon deletion of both genes"] [source: PMID:23124227 "PputGB1_2447 and PputGB1_2665 encode two MCOs that are independently capable of oxidizing both Mn(II) and Mn(III)"].
 - Strains retaining only MnxG oxidize Mn(III)-citrate and Mn(III)-DFOB
-  [PMID:29706936 "Evidence of Mn(III)-L oxidation by MnxG and McoA, but not MopA suggests that this step may be predominately MCO driven, at least in the absence of light."].
+  [source: PMID:29706936 "Evidence of Mn(III)-L oxidation by MnxG and McoA, but not MopA suggests that this step may be predominately MCO driven, at least in the absence of light."].
 - MnxG drives initial oxide precipitation, mnxG is induced at low Mn(II)
-  [PMID:40122939 "we find that MnxG is responsible for the initial precipitation of Mn oxides"];
-  [PMID:40470839 "with an increasing proportion of cells expressing
-mnxG (<10 μM) and then mcoA (>10 to 500 μM)"].
-- No biochemistry on the GB-1 enzyme [PMID:42757987 "While the biochemical characteristics of MnxG and McoA from P. putida GB-1 have not been investigated"].
-- Localization not determined [PMID:27084014 "the cellular localization of MnxG and McoA is unknown, although the proteins are likely exported"];
-  review infers Sec export from the signal peptide [PMID:42757987 "Both MnxG and McoA possess amino-terminal Sec system signal peptides, indicating that they are transported across the cell membrane by the Sec system"].
+  [source: PMID:40122939 "we find that MnxG is responsible for the initial precipitation of Mn oxides"];
+  [source: PMID:40470839 "with an increasing proportion of cells expressing mnxG (<10 μM) and then mcoA (>10 to 500 μM)"].
+- No biochemistry on the GB-1 enzyme [source: PMID:42757987 "While the biochemical characteristics of MnxG and McoA from P. putida GB-1 have not been investigated"].
+- Localization not determined [source: PMID:27084014 "the cellular localization of MnxG and McoA is unknown, although the proteins are likely exported"];
+  review infers Sec export from the signal peptide [source: PMID:42757987 "Both MnxG and McoA possess amino-terminal Sec system signal peptides, indicating that they are transported across the cell membrane by the Sec system"].
   No CC term added (single line of evidence, no assay).
 
 ## Relationship to McoA and MopA (paralogy)
 - MnxG and McoA are both MCOs but not recent paralogs: different copper-domain
-  arrangement [PMID:42757987 "The arrangement of these Cu-binding domains also differs between the two proteins, suggesting they did not arise by gene duplication"].
+  arrangement [source: PMID:42757987 "The arrangement of these Cu-binding domains also differs between the two proteins, suggesting they did not arise by gene duplication"].
 - MopA (PputGB1_3353) is an animal heme peroxidase with RTX Ca-binding domains,
   unrelated in fold to the MCOs: functional redundancy, not paralogy
-  [PMID:27084014 "Mass spectrometry and directed mutagenesis identified this protein as MopA, an animal heme peroxidase"].
+  [source: PMID:27084014 "Mass spectrometry and directed mutagenesis identified this protein as MopA, an animal heme peroxidase"].
 
 ## EC 1.16.3.3 (ExplorEnz, looked up 2026-10-28)
 The load-bearing claim behind the proposed term, recorded here verbatim-ish so it need
@@ -51,7 +48,7 @@ which is independent corroboration of this gene's identity on top of the GB-1 ge
 product, in the ExplorEnz entry's own canonical form (4 Mn2+ + 2 O2 + 4 H2O = 4 Mn(IV)O2 +
 8 H+; an earlier draft wrote the same reaction halved), and the one-electron steps are kept
 in `justification` as mechanism, matching
-[PMID:42757987 "Sequential one-electron oxidation reactions occur along the tunnel, with Mn(IV) ultimately condensing into MnO2 nanoparticles"].
+[source: PMID:42757987 "Sequential one-electron oxidation reactions occur along the tunnel, with Mn(IV) ultimately condensing into MnO2 nanoparticles"].
 
 ## GO
 - Only GOA row: copper ion binding (IEA InterPro) -> ACCEPT.
@@ -74,7 +71,7 @@ in `justification` as mechanism, matching
   the cited source: no complementation is reported there, and "dominant" is supported
   by Gehin et al. 2025 (initial precipitation) rather than by Wright 2018.
 - functional_role says MnxG catalyzes "two-electron oxidation"; MCOs transfer electrons
-  one at a time, Mn(II)->Mn(III)->Mn(IV) [PMID:42757987 "Both MnxG and McoA can oxidize Mn(II) to Mn(III) and Mn(III) to Mn(IV), resulting in a Mn(IV) oxide product."].
+  one at a time, Mn(II)->Mn(III)->Mn(IV) [source: PMID:42757987 "Both MnxG and McoA can oxidize Mn(II) to Mn(III) and Mn(III) to Mn(IV), resulting in a Mn(IV) oxide product."].
   "Catalyzing" should be qualified as genetically inferred: the enzyme has not been
   purified (quote above).
 - "Primary multicopper oxidase" is reasonable only at low Mn(II); McoA dominates at higher

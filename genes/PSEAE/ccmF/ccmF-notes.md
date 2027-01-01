@@ -2,8 +2,8 @@
 
 ## Literature (own research, 2026-11-05)
 
-- System I cytochrome c maturation: CcmF with CcmH is the heme lyase; CcmF accepts heme from holo-CcmE [PMID:19629033 "Given the published interaction of holoCcmE with CcmF"]. E. coli CcmF is a b-type cytochrome and quinol:heme oxidoreductase [PMID:19629033 "CcmF, shown to have 13 TMDs, is therefore a cytochrome b , and we show that it acts in vitro as a quinol:haem oxidoreductase"]; [PMID:19629033 "A completely conserved histidine in TMD5 of CcmF is an axial ligand to this haem"].
-- P. aeruginosa ccmF insertion mutant: milder pleiotropic phenotypes than ccmC [PMID:18174132 "The ccmC mutant, and to a lesser extent the ccmF mutant, showed a range of other phenotypic changes."]; reduced [Fe-S] clusters in both.
+- System I cytochrome c maturation: CcmF with CcmH is the heme lyase; CcmF accepts heme from holo-CcmE [source: PMID:19629033 "Given the published interaction of holoCcmE with CcmF"]. E. coli CcmF is a b-type cytochrome and quinol:heme oxidoreductase [source: PMID:19629033 "CcmF, shown to have 13 TMDs, is therefore a cytochrome b , and we show that it acts in vitro as a quinol:haem oxidoreductase"]; [source: PMID:19629033 "A completely conserved histidine in TMD5 of CcmF is an axial ligand to this haem"].
+- P. aeruginosa ccmF insertion mutant: milder pleiotropic phenotypes than ccmC [source: PMID:18174132 "The ccmC mutant, and to a lesser extent the ccmF mutant, showed a range of other phenotypic changes."]; reduced [Fe-S] clusters in both.
 - All five PseudoCAP IMP rows (pyoverdine, catalase, twitching, swimming, swarming) cite PMID:16824107 (Feissner et al. 2006, CcmABC/holo-CcmE release; abstract does not mention CcmF). Same mis-keying as on ccmC (genes/PSEAE/ccmC); re-key to PMID:18174132, PROBABLE (abstract-only).
 - Treatment follows the ccmC review: catalase REMOVE (CONFIRMED WRONG_TERM), pyoverdine and swimming MARK_AS_OVER_ANNOTATED, twitching and swarming REMOVE (PROBABLE).
 - PMID:16824107 and PMID:18174132 are abstract-only; full text not retrievable this session.

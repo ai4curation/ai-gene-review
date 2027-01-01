@@ -24,11 +24,11 @@ failed. No deep-research file exists. The review is based on the cached abstract
 
 ### Experimentally established in S. cerevisiae
 - Nuclear localisation of HAP2-lacZ fusion; lexA-HAP2 activates transcription
-  [PMID:3547076 "a bifunctional HAP2-beta-galactosidase fusion gene was localized to the yeast nucleus"].
+  [source: PMID:3547076 "a bifunctional HAP2-beta-galactosidase fusion gene was localized to the yeast nucleus"].
 - HAP2 and HAP3 associate without DNA to form an activation complex at CYC1 UAS2
-  [PMID:2832951 "HAP2 and HAP3 associate in the absence of DNA to form a multisubunit activation complex"].
+  [source: PMID:2832951 "HAP2 and HAP3 associate in the absence of DNA to form a multisubunit activation complex"].
 - HAP2/3/5 heterotrimer is required and sufficient for CCAAT binding
-  [PMID:7828851 "purified recombinant HAP2, HAP3, and HAP5 are able to reconstitute CCAAT-binding activity in mobility shift analysis"].
+  [source: PMID:7828851 "purified recombinant HAP2, HAP3, and HAP5 are able to reconstitute CCAAT-binding activity in mobility shift analysis"].
 - HAP2 DNA-binding domain: 21 residues; R199L changes specificity; it forms a hybrid DNA-binding domain
   with HAP3 [PMID:8223474].
 - One-step assembly of Hap2/3/5; Hap4 joins only after DNA binding; Hap4 supplies the activation domain

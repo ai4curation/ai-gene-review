@@ -10,9 +10,9 @@ It has its own HGNC symbol, so the standard folder convention applies.
 **Bioinformatics** (SEPTIN14P20-bioinformatics/RESULTS.md): RBRP 1-47 is 47/47 identical to
 SEPTIN14 383-429; only residues 48-71 are unique. The IGF2BP1-binding residue Gly-19 is septin
 sequence (SEPTIN14 Gly-401). This contradicts the paper's statement
-[PMID:32245947 "Sequence comparisons did not identify homologs of LINC00266-1 or the RBRP peptide in any other species, and there were no matching proteins and known domains/motifs in RBRP, indicating that RBRP is an uncharacterized peptide."]
+[source: PMID:32245947 "Sequence comparisons did not identify homologs of LINC00266-1 or the RBRP peptide in any other species, and there were no matching proteins and known domains/motifs in RBRP, indicating that RBRP is an uncharacterized peptide."]
 The endogenous MS used a custom database
-[PMID:32245947 "For the identification of exogenous and endogenous RBRP peptide, protein identification was performed using the Mascot (version 2.6.2) program against our generated RBRP protein database with the default parameters."]
+[source: PMID:32245947 "For the identification of exogenous and endogenous RBRP peptide, protein identification was performed using the Mascot (version 2.6.2) program against our generated RBRP protein database with the default parameters."]
 so SEPTIN14-shared peptides cannot be excluded; the antibody epitope (TDTKKDKHPDPY) is
 8/12 SEPTIN14-shared.
 
@@ -23,9 +23,9 @@ not about the peptide; not cited in the review). One-paper peptide.
 Key claims, PMID:32245947 (full text, PMC7125119):
 - RNase-resistant IGF2BP1 binding via KH3-4; G19A abolishes it.
 - Recombinant RBRP increases recombinant IGF2BP1 binding to m6A RNA
-  [PMID:32245947 "Collectively, RBRP enhances the m6A recognition by IGF2BP1 on RNAs."]
+  [source: PMID:32245947 "Collectively, RBRP enhances the m6A recognition by IGF2BP1 on RNAs."]
 - MYC mRNA stabilisation, IGF2BP1/METTL14/m6A-site dependent; rescue by WT but not G19A
-  [PMID:32245947 "Thus, RBRP strengthens the recruitment of the RNA stabilizers HuR, MATR3, and PABPC1 to m6A-c-Myc CRD RNAs, to promote the stability of c-Myc mRNA and upregulate the c-Myc levels."]
+  [source: PMID:32245947 "Thus, RBRP strengthens the recruitment of the RNA stabilizers HuR, MATR3, and PABPC1 to m6A-c-Myc CRD RNAs, to promote the stability of c-Myc mRNA and upregulate the c-Myc levels."]
 
 **Decisions.** 3 rows. protein binding (IPI, IGF2BP1) -> MODIFY to GO:0140677 molecular
 function activator activity (supported by recombinant in vitro data). mRNA stabilization and

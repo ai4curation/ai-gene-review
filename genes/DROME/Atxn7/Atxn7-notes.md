@@ -12,36 +12,25 @@ only the disputed row.
 ## What the gene is
 
 Atxn7 is the fly ataxin-7/Sgf73 orthologue and a stable subunit of SAGA
-[PMID:24493646 "Biochemical analysis, including affinity purification,
-multidimensional protein identification technology (MudPIT) proteomic analysis, and
-gel filtration chromatography, establish that Ataxin-7 is a stable component of the
-SAGA chromatin remodeling complex."]. Within SAGA it is the interface that holds the
+[source: PMID:24493646 "Biochemical analysis, including affinity purification, multidimensional protein identification technology (MudPIT) proteomic analysis, and gel filtration chromatography, establish that Ataxin-7 is a stable component of the SAGA chromatin remodeling complex."]. Within SAGA it is the interface that holds the
 deubiquitinase module on the complex
-[PMID:31348003 "Within SAGA, the Atxn7 amino terminus anchors Non-stop, a
-deubiquitinase, to the complex."]. UniProt curates the same role from the fly papers
-[file:DROME/Atxn7/Atxn7-uniprot.txt "Acts as a tether connecting the not/nonstop-containing
-deubiquitinase"].
+[source: PMID:31348003 "Within SAGA, the Atxn7 amino terminus anchors Non-stop, a deubiquitinase, to the complex."]. UniProt curates the same role from the fly papers
+[source: file:DROME/Atxn7/Atxn7-uniprot.txt "Acts as a tether connecting the not/nonstop-containing deubiquitinase"].
 
 It is nuclear and chromatin-bound, colocalizing with Pol II on polytene chromosomes
-[PMID:24493646 "Analysis of polytene chromosomes showed colocalization between
-Ataxin-7 and Pol II (wild type [WT])."].
+[source: PMID:24493646 "Analysis of polytene chromosomes showed colocalization between Ataxin-7 and Pol II (wild type [WT])."].
 
 Unlike budding yeast, where loss of Sgf73 inactivates the deubiquitinase, in flies the
 released module stays active
-[PMID:33004486 "In contrast to yeast, in humans and Drosophila the anchoring subunit
-Ataxin-7 is completely dispensable for DUB module enzymatic activity"], and the freed
+[source: PMID:33004486 "In contrast to yeast, in humans and Drosophila the anchoring subunit Ataxin-7 is completely dispensable for DUB module enzymatic activity"], and the freed
 Non-stop also acts on non-histone substrates such as the WAVE subunit SCAR
-[PMID:31348003 "This suggests Atxn7 retains a pool of Non-stop that can be freed to
-interact with SCAR."].
+[source: PMID:31348003 "This suggests Atxn7 retains a pool of Non-stop that can be freed to interact with SCAR."].
 
 ## The disputed row: GO:0036285 SAGA complex assembly (IMP, PMID:24493646)
 
 What the paper actually shows is a change in the composition of SAGA in a mutant:
-[PMID:24493646 "The elution profile of SAGA was tracked by immunoblotting for Ada2B
-and revealed a reduced size, suggesting that SAGA complex members were lost in the
-absence of Ataxin-7"] and
-[PMID:24493646 "We found that Non-stop association with Gcn5 was robust in wild-type
-extracts but nearly absent when Ataxin-7 was reduced"].
+[source: PMID:24493646 "The elution profile of SAGA was tracked by immunoblotting for Ada2B and revealed a reduced size, suggesting that SAGA complex members were lost in the absence of Ataxin-7"] and
+[source: PMID:24493646 "We found that Non-stop association with Gcn5 was robust in wild-type extracts but nearly absent when Ataxin-7 was reduced"].
 
 That is tethering of a resident subunit, not participation in building the complex.
 
@@ -77,18 +66,14 @@ curator wrote; it is a useful statement of the reading followed here, nothing mo
 Raised by this PR's automated review, and it is a fair hit. SGD annotates
 *S. cerevisiae* `SGF73` — fly Atxn7's orthologue — to `GO:0065003`
 protein-containing complex assembly by IMP, from
-[PMID:19226466 "We demonstrate that Sgf73 is required to recruit the histone
-deubiquitination module into both SAGA and the related SliK(SALSA) complex, and to
-maintain levels of histone ubiquitination, which is necessary for regulation of
-transcription at a number of genes."]. That is the same job this review calls
+[source: PMID:19226466 "We demonstrate that Sgf73 is required to recruit the histone deubiquitination module into both SAGA and the related SliK(SALSA) complex, and to maintain levels of histone ubiquitination, which is necessary for regulation of transcription at a number of genes."]. That is the same job this review calls
 tethering, in the orthologue, carrying the term.
 
 Two things separate the rows, and the first is the one that does the work:
 
 1. **The yeast paper did the experiment the fly paper did not.** Sgf73 supplied in
    trans incorporates into the complex and pulls the module back in
-   [PMID:19226466 "Highlighted rows indicate the proteins that are recruited back
-   into the complex after the addition of Sgf73."]. That is a recruitment result, not
+   [source: PMID:19226466 "Highlighted rows indicate the proteins that are recruited back into the complex after the addition of Sgf73."]. That is a recruitment result, not
    a composition change in a deletion, and recruitment is exactly what the permissive
    reading asks for.
 2. **In the fly the module is released intact and active**, with Non-stop and Gcn5 at

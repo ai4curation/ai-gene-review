@@ -8,14 +8,11 @@ Key cached papers:
 
 - Li et al. 2023 identified CZ66 as an inhibitor that points to Erg251 as the
   C-4 sterol methyl oxidase responsible for 14-methylsterol production under
-  fluconazole stress [PMID:36475771, "The mechanism of action of CZ66 is
-  targeting the C-4 sterol methyl oxidase, encoded by the ERG251 gene"].
+  fluconazole stress [source: PMID:36475771 "The mechanism of action of CZ66 is targeting the C-4 sterol methyl oxidase, encoded by the ERG251 gene"].
 - Todd et al. 2024 found recurrent ERG251 mutations during fluconazole
   adaptation and showed that ERG251 disruption changes sterol composition and
   has pleiotropic effects on azole susceptibility, filamentation and stress
-  responses [PMID:39078851, "The altered sterol composition of the ERG251
-  mutants had pleiotropic effects on transcription, filamentation, and stress
-  responses"].
+  responses [source: PMID:39078851 "The altered sterol composition of the ERG251 mutants had pleiotropic effects on transcription, filamentation, and stress responses"].
 
 Re-review notes:
 

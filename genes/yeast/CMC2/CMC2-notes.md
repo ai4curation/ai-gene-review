@@ -9,9 +9,7 @@ associated with the inner membrane and is required for cytochrome c oxidase
 biogenesis. The key target-specific paper remains Horn et al. 2010, which reports
 that Cmc2 localizes to the mitochondrial inner membrane facing the IMS and that
 COX activity and cellular respiration are undetectable in `cmc2` mutants
-[PMID:20220131 "In the absence of Cmc2, cytochrome c oxidase activity measured
-spectrophotometrically and cellular respiration measured polarographically are
-undetectable"].
+[source: PMID:20220131 "In the absence of Cmc2, cytochrome c oxidase activity measured spectrophotometrically and cellular respiration measured polarographically are undetectable"].
 
 ### Source refresh
 

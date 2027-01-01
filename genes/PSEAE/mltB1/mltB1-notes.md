@@ -10,10 +10,10 @@ deep-research provider was used.
 - Blackburn & Clarke 2002 (PMID:11790124, abstract only): of two P. aeruginosa MltB homologs expressed
   in E. coli with [3H]palmitate, only one was labelled; this lipoprotein was named MltB, and a truncated
   form lacking the first 17 residues including Cys17 (sMltB) was purified in soluble form.
-  [PMID:11790124 "Both enzymes produced the same three major soluble products which were identified as anhydromuropeptides based on ESI-MS analysis"].
+  [source: PMID:11790124 "Both enzymes produced the same three major soluble products which were identified as anhydromuropeptides based on ESI-MS analysis"].
   PA4444 (Q9HVX3) has a lipobox with lipidated Cys17 (UniProt FT LIPID 17, PROSITE-ProRule PRU00303),
   matching the paper's Cys17; PA4001 has no lipobox. So MltB in the paper is PA4444 (MltB1).
-- Legaree & Clarke 2008 (PMID:18708507): [PMID:18708507 "One, MltB, is a lipoprotein, whereas three other homologues are produced in soluble form"].
+- Legaree & Clarke 2008 (PMID:18708507): [source: PMID:18708507 "One, MltB, is a lipoprotein, whereas three other homologues are produced in soluble form"].
 
 ### Annotation decisions
 

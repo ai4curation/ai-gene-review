@@ -1,6 +1,6 @@
 # PTHR15532 alignment at the human DSE catalytic positions
 
-PANTHER 19.0 TreeGrafter family tree, match-column alignment and release sequences. Anchor on human DS-epi1 Q9UL01, whose proposed catalytic triad is His205, Tyr261 and Tyr473 [PMID:33815739, “the catalytic triad His205, Tyr261 and Tyr473”]. Coordinates refer to the release sequence for each accession, including the 1,212-residue Q8IZU8 sequence. They are independent of numbering in earlier DSEL constructs.
+PANTHER 19.0 TreeGrafter family tree, match-column alignment and release sequences. Anchor on human DS-epi1 Q9UL01, whose proposed catalytic triad is His205, Tyr261 and Tyr473 [source: PMID:33815739 "the catalytic triad His205, Tyr261 and Tyr473"]. Coordinates refer to the release sequence for each accession, including the 1,212-residue Q8IZU8 sequence. They are independent of numbering in earlier DSEL constructs.
 
 To reproduce, load PTHR15532 with PantherRelease.tree, alignment and sequences. Construct FamilyAlignment from those inputs. Find the three match columns with unambiguous Q9UL01 embedding positions 205, 261 and 473 (one-based columns 203, 258 and 470). For every leaf, report the aligned letters and the full-length coordinates given by that leaf’s embedding. A question mark denotes an ambiguous position.
 

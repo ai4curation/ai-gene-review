@@ -12,13 +12,13 @@ searches. No `-deep-research-*.md` file was produced.
   (ECO:0000255). LpxD subfamily of the transferase hexapeptide repeat family;
   InterPro IPR007691 (LpxD); PANTHER PTHR43378:SF2.
 - One of two Arabidopsis LpxD paralogs on chromosome 4
-  [PMID:21709257 "Two AtLpxD orthologs (designated AtLxpD1 and AtLpxD2) were encoded on chromosome 4"],
-  [PMID:21709257 "these proteins share 41 and 34% identity with E. coli LpxD ( Table 1 ), with conservation of key catalytic residues"].
+  [source: PMID:21709257 "Two AtLpxD orthologs (designated AtLxpD1 and AtLpxD2) were encoded on chromosome 4"],
+  [source: PMID:21709257 "these proteins share 41 and 34% identity with E. coli LpxD ( Table 1 ), with conservation of key catalytic residues"].
 
 ## Sequence divergence from LpxD
 
-- [PMID:21709257 "R293 is conserved between E. coli LpxD and AtLpxD2, but is replaced by lysine in AtLpxD1."]
-- [PMID:21709257 "AtLpxD1 also lacks two aromatic residues in its N-terminal domain that are required for acceptor substrate binding"]
+- [source: PMID:21709257 "R293 is conserved between E. coli LpxD and AtLpxD2, but is replaced by lysine in AtLpxD1."]
+- [source: PMID:21709257 "AtLpxD1 also lacks two aromatic residues in its N-terminal domain that are required for acceptor substrate binding"]
 - Own check (`LPXD1-bioinformatics/RESULTS.md`, global alignment against E. coli
   P21645): catalytic H239 is conserved in both paralogs (LPXD1 H217, LPXD2 H216);
   R293 maps to LPXD1 K271 and LPXD2 R270, confirming the R293K substitution on the
@@ -30,24 +30,24 @@ searches. No `-deep-research-*.md` file was produced.
 ## Mutant chemistry: no lipid X phenotype
 
 - atlpxd1-1 (CS855902, Wisconsin DsLox, Col-0) is a homozygous null.
-- [PMID:21709257 "The lipid X level in the atlpxd1-1 mutant was not reduced from that of wild type"]
-- [PMID:21709257 "Introducing the atlpxd1-1 mutation into the atlpxb-1 mutant background did not lower its elevated lipid X levels"]
+- [source: PMID:21709257 "The lipid X level in the atlpxd1-1 mutant was not reduced from that of wild type"]
+- [source: PMID:21709257 "Introducing the atlpxd1-1 mutation into the atlpxb-1 mutant background did not lower its elevated lipid X levels"]
 - In contrast, LPXD2 loss abolishes lipid X; residual lipid X in atlpxd2 atlpxb:
-  [PMID:21709257 "The presence of some residual lipid X in this setting leaves open the possibility that AtLpxD1 generates a small portion of the lipid X pool."]
+  [source: PMID:21709257 "The presence of some residual lipid X in this setting leaves open the possibility that AtLpxD1 generates a small portion of the lipid X pool."]
 - Alternative role suggested by the authors:
-  [PMID:21709257 "At present, we cannot exclude the intriguing possibility that AtLpxD1 has LpxA activity"]
+  [source: PMID:21709257 "At present, we cannot exclude the intriguing possibility that AtLpxD1 has LpxA activity"]
   (atlpxa mutants keep about 21% of lipid X).
 - The UniProt disruption-phenotype line ("plants lacking LPXD1 accumulate very low
   levels of 2,3-diacylglucosamine-1-phosphate") does not match the paper text,
   which says lipid X is not reduced.
 - No visible phenotype:
-  [PMID:21709257 "All null mutants and RNAi knock-down lines were viable and showed no obvious phenotypic differences compared to wild-type plants."]
+  [source: PMID:21709257 "All null mutants and RNAi knock-down lines were viable and showed no obvious phenotypic differences compared to wild-type plants."]
 
 ## Localisation
 
-- [PMID:21709257 "However, 5′-terminal fusions of AtLpxD1, AtLpxD2, AtLpxB, and AtLpxK to GFP showed the same mitochondrial pattern as full-length AtLpxA and AtLpxC"]
+- [source: PMID:21709257 "However, 5′-terminal fusions of AtLpxD1, AtLpxD2, AtLpxB, and AtLpxK to GFP showed the same mitochondrial pattern as full-length AtLpxA and AtLpxC"]
   (full-length fusions too dim to image). Not chloroplast:
-  [PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts"].
+  [source: PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts"].
 
 ## Other literature
 

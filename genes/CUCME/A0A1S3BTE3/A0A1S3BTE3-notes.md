@@ -7,7 +7,7 @@ ProtNLM2 files were not opened or used.
 ### Identity
 - A0A1S3BTE3 is the 492-aa product XP_008451774.1 of LOC103492960 (chromosome 7). Its 492-aa
   length and 56.6 kDa MW match CmMAPK19 (MELO3C016139) in the melon MAPK survey
-  [PMID:32407323 "the remaining 7 members were assigned to group D (CmMAPK9-1, CmMAPK9-2, CmMAPK9-4, CmMAPK16, CmMAPK19, CmMAPK20-1 and CmMAPK20-2)"].
+  [source: PMID:32407323 "the remaining 7 members were assigned to group D (CmMAPK9-1, CmMAPK9-2, CmMAPK9-4, CmMAPK16, CmMAPK19, CmMAPK20-1 and CmMAPK20-2)"].
 - It is not a fragment. Of the four UniProt entries for LOC103492960 (A0A1S3BTE3 492 aa,
   A0A1S3BRP7 423, A0A1S3BSC0 422, A0A1S3BS89 410), it is the longest. None is reviewed, so
   there is no separate canonical product to review. The kinase domain (25-316) is complete.
@@ -36,9 +36,9 @@ ProtNLM2 files were not opened or used.
 - Supporting quotes no longer rely on ARBA-derived UniProt text (name, EC, Rhea reactions,
   "Belongs to" note). Support now comes from PROSITE/CDD signatures, the ProRule binding
   site, the new phylogeny and PMID:32407323.
-- The MPK18 microtubule function [PMID:19392697 "Mutant mpk18 seedlings show defects in microtubule-related functions, and have moderately stabilized microtubules."]
+- The MPK18 microtubule function [source: PMID:19392697 "Mutant mpk18 seedlings show defects in microtubule-related functions, and have moderately stabilized microtubules."]
   is not transferred, because the subfamily is unresolved. MKKK20 can phosphorylate MPK18
-  directly [PMID:28848569 "In vitro phosphorylation assays showed that MKKK20 phosphorylates both MKK3 and MPK18."],
+  directly [source: PMID:28848569 "In vitro phosphorylation assays showed that MKKK20 phosphorylates both MKK3 and MPK18."],
   so the upstream wiring of this clade may be non-canonical.
 - The falcon deep research is generic (plant MAPK reviews) and adds no gene-specific
   evidence.

@@ -15,7 +15,7 @@ ProtNLM2 output was not opened or used.
   ~20 aa C-terminal tail. Aligns to human GAS7 O60861 residues 43-476 at 72.5% identity and
   to mouse Gas7 Q60780 1-421 at 73.9%. No SH3 domain; no canonical WW motif detected.
   Mouse/human GAS7 isoforms differ in exactly these N-terminal modules
-  [PMID:31628328 "In addition to the F-BAR domain, GAS7b possess a WW domain, and GAS7cb and GAS7c possesses a WW and an SH3 domain, while GAS7d contains only the F-BAR domain."].
+  [source: PMID:31628328 "In addition to the F-BAR domain, GAS7b possess a WW domain, and GAS7cb and GAS7c possesses a WW and an SH3 domain, while GAS7d contains only the F-BAR domain."].
 - PANTHER PTHR23065:SF57 (GROWTH ARREST-SPECIFIC PROTEIN 7), same subfamily as human,
   mouse and rat GAS7 (interpro/panther/PTHR23065/PTHR23065-entries.csv). Family review
   interpro/panther/PTHR23065/PTHR23065-review.yaml records the same SF57 placement; no
@@ -32,9 +32,9 @@ term sets in PTHR23065-paint.tsv show three ancestral IBD nodes feed them:
   (MGI:1202388).
 The clathrin terms therefore come from the muniscin (FCHO) branch. FCHO function at
 clathrin-coated pits depends on parts GAS7 lacks: the C-terminal muHD
-[PMID:22484487 "Precise deposition of FCHO1 at clathrin foci therefore depends, in part, on the C-terminal μHD."]
+[source: PMID:22484487 "Precise deposition of FCHO1 at clathrin foci therefore depends, in part, on the C-terminal μHD."]
 and an AP2-activating linker motif
-[PMID:25303366 "amino acid motif, found in both FCHo and SGIP proteins, that directly binds AP2."].
+[source: PMID:25303366 "amino acid motif, found in both FCHo and SGIP proteins, that directly binds AP2."].
 No GAS7 experimental study reports clathrin-pit localization or a role in clathrin-mediated
 endocytosis; the GAS7 paper explicitly contrasts phagocytosis with clathrin endocytosis and
 shows GAS7 sheets on flat membranes [PMID:31628328]. I treat the clathrin terms as

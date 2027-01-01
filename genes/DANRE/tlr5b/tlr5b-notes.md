@@ -23,18 +23,18 @@ there is no experimental annotation on this entry at all.
 
 - Zebrafish has duplicated tlr5, and the two products work as an obligate
   heterodimer rather than as independent homodimeric receptors:
-  [PMID:29555749 "zebrafish ( Danio rerio ) TLR5 unexpectedly signals as a heterodimer composed of the duplicated gene products drTLR5b and drTLR5a"].
+  [source: PMID:29555749 "zebrafish ( Danio rerio ) TLR5 unexpectedly signals as a heterodimer composed of the duplicated gene products drTLR5b and drTLR5a"].
   Flagellin is the ligand, and signalling is improved by the trafficking chaperone:
-  [PMID:29555749 "Flagellin-induced signaling by the zebrafish TLR5 heterodimer increased in the"]
-  [PMID:29555749 "presence of the TLR trafficking chaperone UNC93B1"]. Neither
+  [source: PMID:29555749 "Flagellin-induced signaling by the zebrafish TLR5 heterodimer increased in the"]
+  [source: PMID:29555749 "presence of the TLR trafficking chaperone UNC93B1"]. Neither
   paralogue worked alone:
-  [PMID:29555749 "Even after expression of drUNC93B1, which led to redistribution and more robust NF-κB activation by the heterodimeric receptor, individual drTLR5a and drTLR5b did not operate as homodimers"].
+  [source: PMID:29555749 "Even after expression of drUNC93B1, which led to redistribution and more robust NF-κB activation by the heterodimeric receptor, individual drTLR5a and drTLR5b did not operate as homodimers"].
 - Direct flagellin binding by this gene product is established structurally: the
   reference crystal structure of a TLR5-flagellin complex is of the zebrafish
-  protein — [PMID:22344444 "we determined the crystal structure"]
-  [PMID:22344444 "of zebrafish TLR5 (as a variable lymphocyte receptor hybrid protein) in complex"]
-  [PMID:22344444 "with the D1/D2/D3 fragment of Salmonella flagellin, FliC, at 2.47 angstrom"]
-  resolution, and [PMID:22344444 "TLR5 interacts primarily with the three helices of the FliC D1"]
+  protein — [source: PMID:22344444 "we determined the crystal structure"]
+  [source: PMID:22344444 "of zebrafish TLR5 (as a variable lymphocyte receptor hybrid protein) in complex"]
+  [source: PMID:22344444 "with the D1/D2/D3 fragment of Salmonella flagellin, FliC, at 2.47 angstrom"]
+  resolution, and [source: PMID:22344444 "TLR5 interacts primarily with the three helices of the FliC D1"]
   domain. The construct used was the TLR5b ectodomain (drTLR5-ECD), as the 2018
   paper notes when it says the crystallised fragment of zebrafish TLR5b "serves as a
   model structure for the homodimeric TLR5–flagellin interaction".
@@ -44,7 +44,7 @@ there is no experimental annotation on this entry at all.
   conserved as a function while the contact details are not interchangeable.
 - A commentary on grass carp work reports that teleost TLR5b homodimers can respond
   to double-stranded RNA and signal to interferon-stimulated response elements
-  [PMID:35762506 "However, TLR5b homodimers are able to respond to dsRNA to trigger antiviral transcriptional programs."],
+  [source: PMID:35762506 "However, TLR5b homodimers are able to respond to dsRNA to trigger antiviral transcriptional programs."],
   a capacity absent from mammalian TLR5. This is a secondary source about
   *Ctenopharyngodon idella*, so it is recorded as a question and an experiment to
   do in zebrafish, not as an annotation.
@@ -83,23 +83,23 @@ heterodimerisation with the paralogue as the distinguishing feature, UNC93B1-dep
 trafficking, MyD88-dependent signalling to NF-kappa-B, teleost tandem duplication with
 subfunctionalisation, and explicit caution that the grass carp dsRNA result has not been
 shown for zebrafish —
-[file:DANRE/tlr5b/tlr5b-deep-research-falcon.md "However, this dual-ligand capability has not been directly demonstrated for zebrafish TLR5b"],
+[source: file:DANRE/tlr5b/tlr5b-deep-research-falcon.md "However, this dual-ligand capability has not been directly demonstrated for zebrafish TLR5b"],
 which is exactly why the review made no dsRNA or interferon annotation.
 
 Additions taken up, verified in primary papers:
 
 - **In vivo loss-of-function evidence, which the review lacked entirely**
   (`publications/PMID_26208853.md`, full text). Morpholino knockdown in zebrafish embryos:
-  [PMID:26208853 "Our results revealed that abrogation of both tlr5a and tlr5b effectively prevented the il1b up-regulation observed in control embryos upon flagellin stimulation"],
+  [source: PMID:26208853 "Our results revealed that abrogation of both tlr5a and tlr5b effectively prevented the il1b up-regulation observed in control embryos upon flagellin stimulation"],
   with the informative asymmetry that there was
-  [PMID:26208853 "a complete block of induction of il1b by injection with flagellin and a partial effect of the tlr5b morpholino"].
+  [source: PMID:26208853 "a complete block of induction of il1b by injection with flagellin and a partial effect of the tlr5b morpholino"].
   A partial single-paralogue effect is what an obligate heterodimer predicts. Added to the
   GO:0034146 row and to `core_functions.supported_by`; until now every line of evidence for
   this gene came from heterologous expression or crystallography.
 - **The vesicular compartment is identifiable, if not annotatable.** The primary paper's marker
   data were more specific than the review's wording allowed: the paralogues associated more with
   LAMP-1 than with EEA-1 positive vesicles, and
-  [PMID:29555749 "drUNC93B1 enhanced relocalization of both receptors toward LAMP-1–specific compartments"]
+  [source: PMID:29555749 "drUNC93B1 enhanced relocalization of both receptors toward LAMP-1–specific compartments"]
   coinciding with increased flagellin responsiveness. Recorded in the GO:0016020 reason. The
   location annotation is deliberately still the generic `membrane`, because this is
   overexpression in a heterologous line; the existing suggested question and localisation

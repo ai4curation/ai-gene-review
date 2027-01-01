@@ -10,29 +10,20 @@
   pancreas).
 
 ## Core molecular function
-- Frizzled-family ligand [file:genes/human/WNT16/WNT16-uniprot.txt CC:FUNCTION "Ligand for
-  members of the frizzled family of seven transmembrane receptors. Probable developmental
-  protein. May be a signaling molecule which affects the development of discrete regions of
-  tissues. Is likely to signal over only few cell diameters"]. UniProt hedges this function
+- Frizzled-family ligand [source: file:human/WNT16/WNT16-uniprot.txt "Ligand for members of the frizzled family of seven transmembrane receptors. Probable developmental protein. May be a signaling molecule which affects the development of discrete regions of tissues. Is likely to signal over only few cell diameters"] (CC:FUNCTION). UniProt hedges this function
   (Probable/May be/likely/By similarity), so the description is hedged accordingly.
 - Palmitoleoylation is required for Frizzled binding (UniProt PTM). Secreted, extracellular
   space / extracellular matrix [UniProt CC:SUBCELLULAR LOCATION]; directly detected in
-  conditioned medium / as a secreted protein [PMID:10500199; PMID:19951988 "WNT16B, a member
-  of the WNT family of secreted proteins"].
+  conditioned medium / as a secreted protein [source: PMID:19951988 "WNT16B, a member of the WNT family of secreted proteins"] (PMID:10500199).
 
 ## Pathway usage is context-dependent
 - WNT16 engages BOTH canonical and non-canonical outputs depending on cell type.
   - Canonical (beta-catenin/TCF): the family IBA places WNT16 on GO:0060070; in bone,
     osteoblast WNT16 signals through both canonical and non-canonical pathways
-    [Movérare-Skrtic et al. 2014, PMID:25038830 (PMC4392888), not cached: "The signaling
-    pathway activated by WNT16 in osteoclast progenitors is noncanonical, whereas the pathway
-    activated in osteoblasts is both canonical and non-canonical"].
+    [PMID:25038830, PMC4392888; quoted from the paper, not in our copy: The signaling pathway activated by WNT16 in osteoclast progenitors is noncanonical, whereas the pathway activated in osteoblasts is both canonical and non-canonical] (Movérare-Skrtic et al. 2014).
   - Non-canonical: in primary human epidermal keratinocytes WNT16B did NOT stabilise
     beta-catenin or activate LEF/TCF reporters, but activated the JNK cascade
-    [PMID:17200136 "Cellular expression of WNT16B neither stabilised beta-catenin nor activated
-    the lymphoid enhancer factor or T-cell factor transcriptional reporter ... WNT16B activated
-    the Jun-N-terminal kinase cascade suggesting the activation of a non-canonical WNT signalling
-    pathway"].
+    [source: PMID:17200136 "Cellular expression of WNT16B neither stabilised beta-catenin nor activated the lymphoid enhancer factor or T-cell factor transcriptional reporter ... WNT16B activated the Jun-N-terminal kinase cascade suggesting the activation of a non-canonical WNT signalling pathway"].
   - Senescence: WNT16B is overexpressed in replicative/stress/oncogene-induced senescence,
     is required for p21(WAF1) transactivation, and regulates the PI3K/AKT pathway
     [PMID:19951988].

@@ -36,11 +36,9 @@ publications (29 PMIDs via `just fetch-gene-pmids`) and the UniProt record.
 
 ### Experimentally established in S. cerevisiae (the reference set for transfer)
 
-1. Obligate N-BAR heterodimer with Rvs161 [PMID:20610658 "Because Rvs161 and
-   Rvs167 form an obligate heterodimer"; PMID:9434108 two-hybrid + co-IP].
+1. Obligate N-BAR heterodimer with Rvs161 [source: PMID:20610658 "Because Rvs161 and Rvs167 form an obligate heterodimer"] (PMID:9434108 two-hybrid + co-IP).
 2. Rvs161-Rvs167 complex binds liposomes and tubulates them in vitro
-   [PMID:20610658 "the purified Rvs161-Rvs167 complex binds to liposomes in a
-   curvature-independent manner and promotes tubule formation in vitro"].
+   [source: PMID:20610658 "the purified Rvs161-Rvs167 complex binds to liposomes in a curvature-independent manner and promotes tubule formation in vitro"].
 3. Rvs167 N-BAR binds calmodulin; calmodulin enhances tubulation and
    constriction; CaM-binding mutants are defective in endocytic vesicle
    release [PMID:27093085].

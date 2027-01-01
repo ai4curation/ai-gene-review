@@ -7,7 +7,7 @@ ProtNLM2 output was not opened or used.
 ### Identity
 - The benchmark accession E1JIT1 is **Gpdh3-PB** (1291 aa), one of three FlyBase products of
   Gpdh3/CG43343 (FBgn0263048): PA = Q8IN06 (1304 aa), PB = E1JIT1 (1291 aa), PC = Q9VD20 (1303 aa)
-  [file:DROME/Gpdh3/Gpdh3-flybase.txt "Gpdh3-PB FBpp0297799 144.8 1291 4.81 E1JIT1 NP_001163685 ACZ94981"].
+  [source: file:DROME/Gpdh3/Gpdh3-flybase.txt "Gpdh3-PB FBpp0297799 144.8 1291 4.81 E1JIT1 NP_001163685 ACZ94981"].
 - None of the three is Swiss-Prot reviewed. PANTHER uses Q8IN06 (PA) as the gene's tree leaf, and the
   gene-level IBA/ISS annotations (cytosol ISS, IBA GO:0047952 and GO:0006072) sit on Q8IN06, not E1JIT1.
 - PB is a genuine alternative isoform, not a fragment. Compared with PA it replaces the 14-residue
@@ -25,7 +25,7 @@ ProtNLM2 output was not opened or used.
   (GO:0006072, GO:0005829). I read this as a deliberate PAINT decision and did not REMOVE anything on
   the basis of family placement.
 - Bao & Friedrich 2020 list Gpdh2 and Gpdh3 as testis-biased, long-branch paralogs of the
-  muscle-specific cytosolic Gpdh1 [PMID:33083121 "Glycerol 3 phosphate dehydrogenaseGpdh1cytosolicmuscle specific0Gpdh211Gpdh311"].
+  muscle-specific cytosolic Gpdh1 [PMID:33083121; not found word for word in our copy: Glycerol 3 phosphate dehydrogenaseGpdh1cytosolicmuscle specific0Gpdh211Gpdh311].
   This fits Bgee's top tissue, early-mid elongation-stage spermatids.
 
 ### Residue-level divergence (new analysis, compare_isoforms_rereview.py / survey_orthologs_rereview.py)

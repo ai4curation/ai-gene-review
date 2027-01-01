@@ -12,7 +12,7 @@ COQ2 is **4-hydroxybenzoate polyprenyltransferase, mitochondrial** (para-hydroxy
 - Catalytic activity (Rhea RHEA:44504): "an all-trans-polyprenyl diphosphate + 4-hydroxybenzoate = a 4-hydroxy-3-(all-trans-polyprenyl)benzoate + diphosphate; EC=2.5.1.39" [file:human/COQ2/COQ2-uniprot.txt]. Human-specific decaprenyl form is RHEA:44564.
 - COFACTOR: Mg(2+) [file:human/COQ2/COQ2-uniprot.txt].
 - PATHWAY: "Cofactor biosynthesis; ubiquinone biosynthesis." (UniPathway UPA00232) [file:human/COQ2/COQ2-uniprot.txt].
-- This is the committed prenylation/condensation step attaching the aromatic ring (4-HB) to the isoprenoid tail made by PDSS1/PDSS2, producing 3-decaprenyl-4-hydroxybenzoate (DHB) [Reactome R-HSA-2162192, "COQ2 catalyses the combination of 4-hydroxybenzoic acid ... with the polyisoprenoid tail all-trans-decaprenyl diphosphate ... to form 3-decaprenyl-4-hydroxybenzoate (DHB)"].
+- This is the committed prenylation/condensation step attaching the aromatic ring (4-HB) to the isoprenoid tail made by PDSS1/PDSS2, producing 3-decaprenyl-4-hydroxybenzoate (DHB) [source: Reactome:R-HSA-2162192 "COQ2 catalyses the combination of 4-hydroxybenzoic acid ... with the polyisoprenoid tail all-trans-decaprenyl diphosphate ... to form 3-decaprenyl-4-hydroxybenzoate (DHB)"].
 
 ## Subcellular location and topology
 

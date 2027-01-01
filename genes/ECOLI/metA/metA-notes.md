@@ -2,9 +2,9 @@
 
 No deep-research file; literature from UniProt references and Europe PMC search (2026-11-13).
 
-- Succinyl-CoA specific, ping-pong via succinyl-cysteine [PMID:10572016 "This suggests the presence of an active site cysteine which forms a succinyl-cysteine intermediate during enzymatic turnover."]; UniProt "Cannot use acetyl-CoA (PubMed:10572016)."
+- Succinyl-CoA specific, ping-pong via succinyl-cysteine [source: PMID:10572016 "This suggests the presence of an active site cysteine which forms a succinyl-cysteine intermediate during enzymatic turnover."]; UniProt "Cannot use acetyl-CoA (PubMed:10572016)."
 - Catalytic Cys142, His235, Lys47 [PMID:17302437]; Cys-His-Glu triad and substrate-binding Arg/Lys [PMID:17442255].
-- Feedback inhibition by methionine [PMID:35084172 "the enzyme is noncompetitively inhibited by methionine with a Ki value of 2.44 mM"]. Transcription from P1 repressed by methionine (UniProt INDUCTION, PMID:6094503).
+- Feedback inhibition by methionine [source: PMID:35084172 "the enzyme is noncompetitively inhibited by methionine with a Ki value of 2.44 mM"]. Transcription from P1 repressed by methionine (UniProt INDUCTION, PMID:6094503).
 - Thermolabile, aggregates above 44 C, limits growth at high temperature [PMID:12453224].
 - MetA fold PTHR20919 / PTHR20919:SF0; NCBIfam TIGR01001 MetA_succinyl; HAMAP MF_00295. PAINT IBD PTN000467771 (taxon Bacteria) seeded only by P07623.
 

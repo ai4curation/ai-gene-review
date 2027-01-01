@@ -22,7 +22,7 @@ and the thin literature — never invented function.
 - **Family**: BCAP29/BCAP31 (BAP29/BAP31) family. Pfam PF05529 (Bap31); InterPro IPR008417
   (BAP29/BAP31) + IPR040463 (BAP29/BAP31_N); PANTHER PTHR12701 ("BCR-ASSOCIATED PROTEIN, BAP"),
   subfamily PTHR12701:SF19 ("ENDOPLASMIC RETICULUM TRANSMEMBRANE PROTEIN 1-RELATED").
-  [file:yeast/YET2/YET2-uniprot.txt "SIMILARITY: Belongs to the BCAP29/BCAP31 family"]
+  [source: file:yeast/YET2/YET2-uniprot.txt "SIMILARITY: Belongs to the BCAP29/BCAP31 family"]
 - **Topology** (small, 160 aa, ~19 kDa): three predicted TM helices — TM1 3–23, TM2 46–66,
   TM3 104–124 — with N-terminus lumenal (1–2), a cytoplasmic loop 24–45, a large lumenal loop
   67–103, and a C-terminal cytoplasmic tail 125–160. This is the canonical BAP31-type
@@ -32,8 +32,7 @@ and the thin literature — never invented function.
   (`...KEKLRRKQKYLEELQKKKF`), consistent with the coiled-coil "cytosolic" region that in
   mammalian BAP31 mediates protein–protein interactions and apoptosis signaling.
 - **C-terminal di-lysine ER-retrieval motif**: MOTIF 157–160 (di-lysine motif). The tail ends
-  `...QKKKF`, a KKxx-type COPI-retrieval signal. [file:yeast/YET2/YET2-uniprot.txt "The
-  di-lysine motif confers endoplasmic reticulum localization for type I membrane proteins"]
+  `...QKKKF`, a KKxx-type COPI-retrieval signal. [source: file:yeast/YET2/YET2-uniprot.txt "The di-lysine motif confers endoplasmic reticulum localization for type I membrane proteins"]
   → strong structural basis for steady-state ER-membrane residence.
 - UniProt FUNCTION (from Ref. 3 = Toikkanen 2006): "May play a role in anterograde transport
   of membrane proteins from the endoplasmic reticulum to the Golgi." Note the hedge "May" —
@@ -212,10 +211,8 @@ triple-pass ER membrane architecture and the C-terminal di-lysine motif.
 
 The two ERAD/process IBAs, `GO:0030970` and `GO:2000060`, remain
 `KEEP_AS_NON_CORE` with `NO_FAILURE_NON_CORE`: the 2008 human BCAP31 paper
-directly supports the source-side ERAD biology [PMID:18555783 "promotes its
-retrotranslocation from the ER and degradation by the cytoplasmic 26S proteasome
-system"], the 2010 yeast Yet1/Yet3 paper places the related yeast complex at the
-Sec translocon [PMID:20378542 "association with the ER translocation apparatus"],
+directly supports the source-side ERAD biology [source: PMID:18555783 "promotes its retrotranslocation from the ER and degradation by the cytoplasmic 26S proteasome system"], the 2010 yeast Yet1/Yet3 paper places the related yeast complex at the
+Sec translocon [source: PMID:20378542 "association with the ER translocation apparatus"],
 and no YET2-specific loss evidence argues that the broad BAP29/BAP31-family
 placement must be moved above Yet2p. These rows should stay non-core until a
 physiological Yet2p client or pathway is experimentally established.

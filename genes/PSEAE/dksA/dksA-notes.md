@@ -6,25 +6,18 @@
   MF_00926). N-terminal coiled-coil (DksA_N, PF21157) and C4 zinc finger (PF01258; Zn ligands Cys111,
   114, 132, 135 by HAMAP). PANTHER PTHR33823:SF2. NCBIfam TIGR02420.
 - PAO1 also encodes the Zn-independent paralog DksA2 (PA5536, Q9HT38), Zur-repressed, which can substitute
-  for DksA [PMID:21255113 "DksA2 can functionally substitute for the canonical DksA in vivo in Escherichia
-  coli and P. aeruginosa"].
+  for DksA [source: PMID:21255113 "DksA2 can functionally substitute for the canonical DksA in vivo in Escherichia coli and P. aeruginosa"].
 
 ## Function
 
 - DksA binds RNA polymerase (secondary channel in E. coli) and, with ppGpp, alters initiation at target
-  promoters [PMID:21255113 "DksA is a global transcriptional regulator that directly interacts with RNA
-  polymerase (RNAP) and, in conjunction with an alarmone ppGpp, alters transcription initiation at target
-  promoters"].
+  promoters [source: PMID:21255113 "DksA is a global transcriptional regulator that directly interacts with RNA polymerase (RNAP) and, in conjunction with an alarmone ppGpp, alters transcription initiation at target promoters"].
 - In P. aeruginosa, DksA represses rRNA transcription in exponential growth and stringent conditions; the
   dksA mutant overproduces rRNA without changing ppGpp; ChIP places DksA at rRNA promoters together with
   RNAP; DksA co-purifies with RNAP subunits; with ppGpp it increases RNAP binding to rRNA promoters in band
-  shifts [PMID:15853892 abstract "DksA, a protein with pleiotropic effects, is a negative regulator of rRNA
-  transcription both during exponential growth and stringent conditions"; "Moreover DksA can be copurified
-  with RNAP subunits in vivo"]. Abstract only in the cache.
+  shifts [source: PMID:15853892 "DksA, a protein with pleiotropic effects, is a negative regulator of rRNA transcription both during exponential growth and stringent conditions"] (abstract) [source: PMID:15853892 "Moreover DksA can be copurified with RNAP subunits in vivo"]. Abstract only in the cache.
 - Multicopy dksA suppresses elastase and rhamnolipid production by inhibiting rhlI transcription; the
-  authors judge the effects on lasB and rhlAB indirect [PMID:11160083 "It therefore appears that dksA does
-  not inhibit the expression of lasB and rhlAB directly but affects both elastase and rhamnolipid
-  production indirectly by the inhibition of rhlI transcription"].
+  authors judge the effects on lasB and rhlAB indirect [source: PMID:11160083 "It therefore appears that dksA does not inhibit the expression of lasB and rhlAB directly but affects both elastase and rhamnolipid production indirectly by the inhibition of rhlI transcription"].
 - An STM screen found dksA required for anaerobic nitrate and nitrite respiration [PMID:18203836
   abstract]; mechanism not shown.
 

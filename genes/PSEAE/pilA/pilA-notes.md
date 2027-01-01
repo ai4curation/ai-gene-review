@@ -10,32 +10,16 @@
 
 ## Literature
 
-- Fibre structure: cryo-EM of the native PAO1 pilus [PMID:39666767 "PilA
-  subunits constituting the T4P exhibit a classical pilin fold featuring an
-  extended N-terminal α-helix linked to a C-terminal globular β-sheet-containing
-  domain, which are packed tightly along the pilus"]; the globular domain coats
-  the fibre surface [PMID:39666767 "The α-helical core of the pilus is
-  surrounded by the C-terminal globular domain of PilA that coats the outer
-  surface of the pilus, mediating interactions with the surrounding
-  environment."].
-- Inner-membrane pool regulates its own transcription via PilS [PMID:27162347
-  "We suggest that direct interactions between PilA and PilS in the inner
-  membrane reduce pilA transcription when PilA levels are high."].
+- Fibre structure: cryo-EM of the native PAO1 pilus [source: PMID:39666767 "PilA subunits constituting the T4P exhibit a classical pilin fold featuring an extended N-terminal α-helix linked to a C-terminal globular β-sheet-containing domain, which are packed tightly along the pilus"]; the globular domain coats
+  the fibre surface [source: PMID:39666767 "The α-helical core of the pilus is surrounded by the C-terminal globular domain of PilA that coats the outer surface of the pilus, mediating interactions with the surrounding environment."].
+- Inner-membrane pool regulates its own transcription via PilS [source: PMID:27162347 "We suggest that direct interactions between PilA and PilS in the inner membrane reduce pilA transcription when PilA levels are high."].
 - pilA mutant (strain PAK) lacks pili and twitching; reduced association with
-  and invasion of corneal epithelial cells [PMID:12933890 "The pilA mutant is
-  twitching motility negative because it lacks pili and thus was used as a
-  control to distinguish the contributions of pili and their twitching
-  motility function."].
+  and invasion of corneal epithelial cells [source: PMID:12933890 "The pilA mutant is twitching motility negative because it lacks pili and thus was used as a control to distinguish the contributions of pili and their twitching motility function."].
 - Attachment: SPR shows pilA mutants are defective in attachment
-  [PMID:16849183 "Both mutants lacking pili (pilA), and those possessing an
-  overabundance of pili (pilT), showed reduced SPR measured attachment
-  compared with the wild-type PAO1 strain."].
-- Biofilm caps formed by pilus-driven migration [PMID:14507363 "The migrating
-  bacteria form the mushroom caps by climbing the stalks and aggregating on the
-  tops in a process which is driven by type-IV pili."].
+  [source: PMID:16849183 "Both mutants lacking pili (pilA), and those possessing an overabundance of pili (pilT), showed reduced SPR measured attachment compared with the wild-type PAO1 strain."].
+- Biofilm caps formed by pilus-driven migration [source: PMID:14507363 "The migrating bacteria form the mushroom caps by climbing the stalks and aggregating on the tops in a process which is driven by type-IV pili."].
 - Host Ca2+ signalling via CAMLG: yeast two-hybrid and over-expression of pilA
-  inside BEAS-2B cells [PMID:23266901 "Overexpression of the pilA gene in
-  BEAS-2B cells resulted in a significant increase in cytoplasmic Ca(2+)"].
+  inside BEAS-2B cells [source: PMID:23266901 "Overexpression of the pilA gene in BEAS-2B cells resulted in a significant increase in cytoplasmic Ca(2+)"].
   Host ER membrane location (UniProt EXP) comes from this paper; it reflects
   heterologous expression of PilA inside host cells, not a demonstrated
   delivery route during infection.
@@ -44,8 +28,7 @@
   different-strain orthologue (both group II pilins). The location claim is
   nevertheless certain for PAO1 PilA (PMID:39666767).
 - PMID:9224878 (Alm and Mattick 1997, Gene) reads, from its abstract, as a
-  review of type 4 fimbrial genes [PMID:9224878 "Thus far over 30 genes have
-  been characterized"]. The full text (supplied by the user, read 2026-11-05)
+  review of type 4 fimbrial genes [source: PMID:9224878 "Thus far over 30 genes have been characterized"]. The full text (supplied by the user, read 2026-11-05)
   is largely an overview, but its Fig. 1 is a twitching assay of the PAK wild
   type and a pilA mutant, so the PseudoCAP IMP is supported. The suspected
   evidence-code defect (2026-10-29 audit) was removed.

@@ -37,20 +37,20 @@ based on the literature read directly (PubMed search for "ttc39c OR TTC39C",
 
 - Morpholino screen of ten TTC genes. ttc39c MO: more than 84% curved bodies,
   rescued by MO-resistant ttc39c mRNA (the rescue was scored for body curvature).
-  [PMID:25860617 "the body curvature phenotypes of the morphants were rescued upon coinjection of the corresponding MO-resistant mRNA of zebrafish ttc4, -9c, -36, or -39c, but not of the mRNA of EGFP"]
+  [source: PMID:25860617 "the body curvature phenotypes of the morphants were rescued upon coinjection of the corresponding MO-resistant mRNA of zebrafish ttc4, -9c, -36, or -39c, but not of the mRNA of EGFP"]
 - The ttc39a morphant (paralog, different subfamily) was below the 17% abnormality
   threshold. That is a useful internal contrast with ttc39c.
 - Otoliths abnormal in more than 75% of morphants; heart tube misoriented in more than 64% of
   ttc39c morphants.
 - Kupffer's vesicle cilia were reduced in number and length; pronephric cilia were
   disorganized at 24 hpf and largely paralyzed at 60 hpf (CBF 5.6 Hz vs 42.2 Hz in controls).
-  [PMID:25860617 "both the number and length of the KV cilia were significantly reduced in the ttc morphants"]
-  [PMID:25860617 "5.6 ± 1.8 Hz for ttc39c morphants"]
+  [source: PMID:25860617 "both the number and length of the KV cilia were significantly reduced in the ttc morphants"]
+  [source: PMID:25860617 "5.6 ± 1.8 Hz for ttc39c morphants"]
 - The authors speculate a role in axonemal dynein arm assembly/activity; this is not tested.
 - Mouse TTC39C (FLAG, in HEK293T plus testis lysate): weak co-IP with IFT144 and
   IFT139 (IFT-A). The antibody failed in immunostaining, so localization is unknown.
-  [PMID:25860617 "TTC39c showed weak association with IFT144 and IFT139, two subunits of IFT-A"]
-  [PMID:25860617 "As to TTC39c, we were not sure of its subcellular localization because the antibody did not work for immunostaining."]
+  [source: PMID:25860617 "TTC39c showed weak association with IFT144 and IFT139, two subunits of IFT-A"]
+  [source: PMID:25860617 "As to TTC39c, we were not sure of its subcellular localization because the antibody did not work for immunostaining."]
 - All of the zebrafish evidence is morpholino knockdown. No stable mutant has been reported.
 
 ### Mammalian evidence (not zebrafish)

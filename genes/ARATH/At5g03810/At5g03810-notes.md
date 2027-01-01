@@ -64,9 +64,7 @@ The analysis is the same as for its 171-leaf-clade relative AT3G16370 (see
 3. **The clade does contain one genuine biosynthetic member, which the estA
    review missed.** OSP1 / AT2G04570 (UniProtKB:Q9SJB4, PTHR45642:SF32) is a
    leaf of the same node and is experimentally tied to cuticular wax synthesis
-   [PMID:32542680 "significant reduction in leaf wax synthesis and occlusion of
-   stomata, leading to"; "demonstrated that OSP1 possesses thioesterase activity,
-   particularly on C22:0"], curated by TAIR as GO:0016297 IDA with no BP term.
+   [source: PMID:32542680 "significant reduction in leaf wax synthesis and occlusion of stomata, leading to"] [source: PMID:32542680 "demonstrated that OSP1 possesses thioesterase activity, particularly on C22:0"], curated by TAIR as GO:0016297 IDA with no BP term.
    So the estA review's claim that the clade "offers no positive evidence for a
    biosynthetic process" needs correcting.
 4. **It still does not license this row.** OSP1's role is angiosperm-specific

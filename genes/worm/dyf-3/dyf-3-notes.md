@@ -17,49 +17,36 @@ PTHR21547, Pfam Cluap1). dyf-11 is the true IFT54/TRAF3IP1 ortholog.
 - Structural features (UniProt): a long coiled-coil region (residues 176-306) and a
   C-terminal disordered, acidic region (328-382). No catalytic domain; no enzyme
   classification.
-- Named "qilin" in some IFT literature: [PMID:25443296 "all IFT-B subunits, including
-  the suspected subunit CLUAP1/DYF-3/qilin (Ou et al., 2005b), co-purified with
-  IFT27[K68A] and with IFT27"].
+- Named "qilin" in some IFT literature: [source: PMID:25443296 "all IFT-B subunits, including the suspected subunit CLUAP1/DYF-3/qilin (Ou et al., 2005b), co-purified with IFT27[K68A] and with IFT27"].
 
 ## KNOWN (well supported)
 
 ### 1. Required for sensory cilium formation / ciliogenesis (C. elegans, experimental)
 - dyf-3 mutants are Dyf (dye-filling defective) and have structurally abnormal cilia.
-  [PMID:15713455 "we analyzed dyf-3 mutants that are defective in uptake of a fluorescent
-  dye and abnormal in sensory cilium structure"].
+  [source: PMID:15713455 "we analyzed dyf-3 mutants that are defective in uptake of a fluorescent dye and abnormal in sensory cilium structure"].
 - Loss of dyf-3 stunts cilia and causes ectopic posterior neuronal projections.
-  [PMID:15713455 "the mutant has stunted cilia and abnormal posterior projections in
-  some sensory neurons"].
+  [source: PMID:15713455 "the mutant has stunted cilia and abnormal posterior projections in some sensory neurons"].
 - UniProt DISRUPTION PHENOTYPE: "Cilia of at least eight pairs of amphid neurons from
   mutant dyf(m185) animals are truncated at a middle segment, and empty amphidial
   sockets were seen indicating cilium structural abnormalities."
 - GOA: cilium assembly (GO:0060271) IDA from PMID:15713455.
 
 ### 2. Component of the intraflagellar transport (IFT) complex B
-- The dyf-3 gene product was predicted early on to act in IFT: [PMID:15713455 "DYF-3 may
-  be involved in the intraflagellar transport system"].
+- The dyf-3 gene product was predicted early on to act in IFT: [source: PMID:15713455 "DYF-3 may be involved in the intraflagellar transport system"].
 - UniProt FUNCTION/SUBUNIT (from PMID:28479320): "Component of the intraflagellar
   transport (IFT) complex B ... IFT complex B composed of at least che-2, che-13,
   dyf-1, dyf-3, dyf-6, dyf-11, dyf-13, ift-20, ift-74, ift-81, ifta-2, osm-1, osm-5
   and osm-6."
 - Vertebrate ortholog IFT38/CLUAP1 is an integral component of the IFT-B *peripheral*
-  subcomplex: [PMID:26980730 "we identified TTC26/IFT56 and Cluap1/IFT38, neither of
-  which was included with certainty in previous models of the IFT-B complex, as
-  integral components of the core and peripheral subcomplexes, respectively"].
-- Function depends on binding to other IFT-B subunits: [PMID:26980730 "a ciliogenesis
-  defect of Cluap1-deficient mouse embryonic fibroblasts was rescued by exogenous
-  expression of wild-type Cluap1 but not by mutant Cluap1 lacking the binding ability
-  to other IFT-B components"].
-- Co-purifies with the IFT-B complex: [PMID:25443296 "all IFT-B subunits, including the
-  suspected subunit CLUAP1/DYF-3/qilin ... co-purified with IFT27"].
+  subcomplex: [source: PMID:26980730 "we identified TTC26/IFT56 and Cluap1/IFT38, neither of which was included with certainty in previous models of the IFT-B complex, as integral components of the core and peripheral subcomplexes, respectively"].
+- Function depends on binding to other IFT-B subunits: [source: PMID:26980730 "a ciliogenesis defect of Cluap1-deficient mouse embryonic fibroblasts was rescued by exogenous expression of wild-type Cluap1 but not by mutant Cluap1 lacking the binding ability to other IFT-B components"].
+- Co-purifies with the IFT-B complex: [source: PMID:25443296 "all IFT-B subunits, including the suspected subunit CLUAP1/DYF-3/qilin ... co-purified with IFT27"].
 - GOA: intraciliary transport particle B (GO:0030992), intraciliary transport
   (GO:0042073), cilium (GO:0005929) — IBA and NAS/ComplexPortal.
 
 ### 3. Role in ciliary entry/retrograde transport of dynein-2 cargo (che-3)
 - PMID:28479320 (Yi et al 2017) shows IFT-B is required for ciliary entry of dynein-2:
-  [PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or
-  intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization,
-  revealing their important roles in ciliary entry of dynein-2"].
+  [source: PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization, revealing their important roles in ciliary entry of dynein-2"].
 - UniProt FUNCTION (from PMID:28479320): "May be required for ciliary entrance and
   transport of specific ciliary cargo proteins such as che-3 which are related to
   motility." (che-3 = cytoplasmic dynein heavy chain / dynein-2). Note UniProt says
@@ -67,10 +54,7 @@ PTHR21547, Pfam Cluap1). dyf-11 is the true IFT54/TRAF3IP1 ortholog.
   sensory cilia — the "motile" wording is generic CLUAP1-family text.
 
 ### 4. Localization: ciliated sensory neurons (dendrite, cell body, axon, cilium)
-- Expressed in a defined set of ciliated chemosensory neurons: [PMID:15713455
-  "Expression of a functional dyf-3...gfp fusion gene is detected in 26 chemosensory
-  neurons, including six IL2 neurons, eight pairs of amphid neurons (ASE, ADF, ASG,
-  ASH, ASI, ASJ, ASK and ADL) and two pairs of phasmid neurons (PHA and PHB)"].
+- Expressed in a defined set of ciliated chemosensory neurons: [source: PMID:15713455 "fusion gene is detected in 26 chemosensory neurons"].
 - UniProt SUBCELLULAR LOCATION: axon, cilium, dendrite (all IDA from PMID:15713455).
 - GOA IDA (PMID:15713455): axon (GO:0030424), dendrite (GO:0030425), cell projection
   (GO:0042995), neuronal cell body (GO:0043025). These reflect the pan-neuronal
@@ -78,9 +62,8 @@ PTHR21547, Pfam Cluap1). dyf-11 is the true IFT54/TRAF3IP1 ortholog.
   is the site of function.
 
 ### 5. Cell-autonomous, DAF-19/RFX–regulated ciliary gene
-- [PMID:15713455 "dyf-3 acts cell-autonomously for fluorescent dye uptake"].
-- [PMID:15713455 "Reduction of dyf-3...gfp expression in a daf-19 mutant suggests that
-  dyf-3 expression is regulated by DAF-19 transcription factor"]. (X-box/RFX ciliary
+- [source: PMID:15713455 "dyf-3 acts cell-autonomously for fluorescent dye uptake"].
+- [source: PMID:15713455 "suggests that dyf-3 expression is regulated by DAF-19 transcription factor"]. (X-box/RFX ciliary
   gene battery — consistent with a dedicated ciliary component.)
 
 ### 6. Required for cilia-dependent sensory behaviors (downstream/indirect)

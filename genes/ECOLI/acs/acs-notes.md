@@ -30,21 +30,17 @@ Mg(2+)-dependent, pH optimum 8.5, KM 0.2 mM acetate / 0.2 mM CoA / 0.15 mM ATP
 CC:BIOPHYSICOCHEMICAL PROPERTIES].
 
 The original enzymological identification of this activity in *E. coli* is Brown,
-Jones-Mortimer & Kornberg: [PMID:21941 "An inducible acetyl-CoA synthetase [acetate: CoA
-ligase (AMP-forming); EC 6.2.1.1] effects this uptake of acetate"].
+Jones-Mortimer & Kornberg: [source: PMID:21941 "An inducible acetyl-CoA synthetase [acetate: CoA ligase (AMP-forming); EC 6.2.1.1] effects this uptake of acetate"].
 
 ## 2. Gene identification and the acetate-activation role (PMID:7751300)
 
 Kumari *et al.* cloned the ORF, deleted it, and purified the product:
 
-- [PMID:7751300 "we conclude that this open reading frame encodes the acetate-activating
-  enzyme, Acs"]
-- [PMID:7751300 "the E. coli enzyme activated acetate across a wide range of
-  concentrations in a coenzyme A-dependent manner"] — the IDA basis for
+- [source: PMID:7751300 "we conclude that this open reading frame encodes the acetate-activating enzyme, Acs"]
+- [source: PMID:7751300 "the E. coli enzyme activated acetate across a wide range of concentrations in a coenzyme A-dependent manner"] — the IDA basis for
   `GO:0003987 acetyl-CoA synthetase activity`.
-- [PMID:7751300 "those deleted for acs grew poorly on low concentrations"] (≤10 mM
-  acetate) and [PMID:7751300 "those deleted for acs, ackA, and pta did not grow on acetate
-  at any concentration tested"] — the IMP basis for `GO:0045733 acetate catabolic process`.
+- [source: PMID:7751300 "those deleted for acs grew poorly on low concentrations"] (≤10 mM
+  acetate) and [source: PMID:7751300 "those deleted for acs, ackA, and pta did not grow on acetate at any concentration tested"] — the IMP basis for `GO:0045733 acetate catabolic process`.
 
 Acs is the high-affinity (low-acetate) arm of acetate activation; AckA–Pta is the
 low-affinity (high-acetate) arm. UniProt's disruption phenotype records the same split
@@ -60,14 +56,11 @@ PMID:10894724].
 
 E. coli Acs also activates propionate, and is required for growth on it:
 
-- [PMID:24835953 "deletion of acs in E. coli results in blockage of propionate
-  utilization"]
-- [PMID:24835953 "reversible acetylation also modulates the propionyl-CoA synthetase
-  activity of Acs"]
+- [source: PMID:24835953 "deletion of acs in E. coli results in blockage of propionate utilization"]
+- [source: PMID:24835953 "reversible acetylation also modulates the propionyl-CoA synthetase activity of Acs"]
 
 Together with the EcoCyc IDA row on `GO:0050218 propionate-CoA ligase activity` from the
-purified-enzyme characterization [PMID:15327942 "The enzyme exhibited characteristics
-typical of prokaryotic Acs enzymes"], this makes short-chain (C2/C3) acyl-CoA ligase
+purified-enzyme characterization [source: PMID:15327942 "The enzyme exhibited characteristics typical of prokaryotic Acs enzymes"], this makes short-chain (C2/C3) acyl-CoA ligase
 activity a real, second catalytic capability rather than a stray in-vitro promiscuity.
 
 ## 4. Acs is a *substrate* of protein acetylation, and is regulated by it
@@ -76,8 +69,7 @@ This is the best-documented protein-acetylation link for Acs, and it runs the op
 way from the CACAO rows:
 
 - Acs Lys609 (the active-site lysine) is acetylated by the GNAT acetyltransferase
-  Pat/PatZ/YfiQ, which inactivates the enzyme: [PMID:15236963 "The Pat enzyme uses
-  acetyl-CoA as substrate to modify residue Lys609 of Acs"] (*Salmonella*; the
+  Pat/PatZ/YfiQ, which inactivates the enzyme: [source: PMID:15236963 "The Pat enzyme uses acetyl-CoA as substrate to modify residue Lys609 of Acs"] (*Salmonella*; the
   *E. coli* orthologue PatZ is structurally characterized in [PMID:40498448]).
 - The sirtuin CobB deacetylates Lys609 and thereby activates Acs; Acs and CobB form a
   1:1 complex [file:ECOLI/acs/acs-uniprot.txt, CC:PTM, CC:SUBUNIT; PMID:15019790;
@@ -90,35 +82,24 @@ So in the Pat/CobB axis Acs is the modified protein, not the modifier.
 A single group (Eisenbach/Wolfe and co-workers) reported that Acs acetylates the
 chemotaxis response regulator CheY:
 
-- [PMID:1390767 "Acetylated CheY was stable in the presence of the strong nucleophiles
-  hydroxylamine or ethanolamine, indicative of N-acetylation"] — but note the paper's own
+- [source: PMID:1390767 "Acetylated CheY was stable in the presence of the strong nucleophiles hydroxylamine or ethanolamine, indicative of N-acetylation"] — but note the paper's own
   title attributes the chemistry to *acetyladenylate or its derivative*, i.e. to the
   small-molecule intermediate Acs produces, not unambiguously to Acs as an enzyme.
-- [PMID:15327942 "it could use either acetate or AcCoA as an acetyl donor for CheY
-  acetylation"]; [PMID:15327942 "the acetylation sites of CheY are clustered at the C
-  terminus of the protein, with lysine residues 91, 92, 109, 119, 122 and 126 being the
-  main acetylation sites"]; [PMID:15327942 "The Acs-catalyzed acetylation of CheY was
-  reversible"].
-- [PMID:11359578 "The Deltaacs mutant exhibited much reduced sensitivity to chemotactic
-  stimuli"] — the in-vivo chemotaxis phenotype.
-- [PMID:16630631 "Like CheY acetylated by Acs, autoacetylated CheY could be deacetylated
-  by Acs"] — the reverse direction, used as the basis of the CACAO
+- [source: PMID:15327942 "it could use either acetate or AcCoA as an acetyl donor for CheY acetylation"]; [source: PMID:15327942 "the acetylation sites of CheY are clustered at the C terminus of the protein, with lysine residues 91, 92, 109, 119, 122 and 126 being the main acetylation sites"]; [source: PMID:15327942 "The Acs-catalyzed acetylation of CheY was reversible"].
+- [source: PMID:11359578 "The Deltaacs mutant exhibited much reduced sensitivity to chemotactic stimuli"] — the in-vivo chemotaxis phenotype.
+- [source: PMID:16630631 "Like CheY acetylated by Acs, autoacetylated CheY could be deacetylated by Acs"] — the reverse direction, used as the basis of the CACAO
   `protein lysine deacetylase activity` row.
 
 Three caveats, all from independent work:
 
 1. **The Δacs chemotaxis phenotype did not replicate.** Li *et al.*, testing the same
    semi-solid-agar assay in W3110 and in the AJW613/AJW803 pair, found
-   [PMID:20345663 "In contrast, the Δacs mutant was indistinguishable from the W3110
-   parental strain"]. They attribute the chemotaxis effect to CobB-mediated CheY
+   [source: PMID:20345663 "In contrast, the Δacs mutant was indistinguishable from the W3110 parental strain"]. They attribute the chemotaxis effect to CobB-mediated CheY
    deacetylation instead. This directly disputes PMID:11359578 and the
    phenotype sentence in PMID:16630631.
-2. **CheY is acetylated without Acs.** [PMID:16630631 "this protein is partially
-   acetylated in spite of the absence of Acs, suggesting that CheY can be
-   post-translationally acetylated in vivo by additional means"] — the same paper shows
+2. **CheY is acetylated without Acs.** [source: PMID:16630631 "this protein is partially acetylated in spite of the absence of Acs, suggesting that CheY can be post-translationally acetylated in vivo by additional means"] — the same paper shows
    CheY autoacetylates from AcCoA at a rate comparable to the Acs-mediated rate.
-3. **Most bacterial lysine acetylation is non-enzymatic.** [PMID:23830618 "AcP can
-   chemically acetylate lysine residues in vitro"], and global acetylation tracks
+3. **Most bacterial lysine acetylation is non-enzymatic.** [source: PMID:23830618 "AcP can chemically acetylate lysine residues in vitro"], and global acetylation tracks
    acetyl-phosphate levels rather than acetyltransferase activity. Since Acs makes
    acetyl-adenylate and acetyl-CoA, an Acs-dependent increase in CheY acetylation can
    arise from acyl-donor supply rather than from catalysis by Acs. The dedicated
@@ -137,8 +118,7 @@ directions of this one reaction.
 ## 6. Localization
 
 Cytoplasmic/cytosolic. The IDA row rests on the *E. coli* cytosolic proteome
-[PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the
-Escherichia coli strain MC4100"]; Acs itself is named only in that paper's supplementary
+[source: PMID:18304323 "we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100"]; Acs itself is named only in that paper's supplementary
 abundance table, not in the cached body text, so the row is accepted on EcoCyc's reading
 of the supplementary data plus the absence of any TM segment, signal peptide or membrane
 feature in `acs-uniprot.txt`.

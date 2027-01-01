@@ -15,14 +15,14 @@ elongation of stalled nascent chains using mainly Ala-charged tRNA delivered to 
 - UniProt FUNCTION: "NEMF mediates CAT tailing by recruiting alanine-charged tRNA to the A-
   site and directing the elongation of stalled nascent chains independently of mRNA or 40S
   subunits, leading to non-templated C-terminal alanine extensions (CAT tails)."
-- [PMID:33406423 "NEMF, a mammalian RQC2 homolog, modifies translation products of nonstop mRNAs ... with a C-terminal tail mainly composed of alanine"]
-- [PMID:33909987 "mammalian NEMF has an additional, Listerin-independent proteolytic role, which, as in bacteria, is mediated by tRNA-Ala binding and Ala tailing"]
+- [source: PMID:33406423 "NEMF, a mammalian RQC2 homolog, modifies translation products of nonstop mRNAs ... with a C-terminal tail mainly composed of alanine"]
+- [source: PMID:33909987 "mammalian NEMF has an additional, Listerin-independent proteolytic role, which, as in bacteria, is mediated by tRNA-Ala binding and Ala tailing"]
 
 ## Mechanistic role in two RQC branches
 - RQC-L (canonical): CAT tailing exposes lysines for LTN1-dependent ubiquitination.
 - RQC-C (alternative): Ala tail forms a C-degron recognized by CRL2(KLHDC10) and RCHY1/PIRH2
   C-end-rule E3 ligases.
-- [PMID:33909987 "we identify the CRL2KLHDC10 E3 ligase complex and the novel C-end rule E3, Pirh2/Rchy1, as bona fide RQC pathway components that directly bind to Ala-tailed ribosome stalling products"]
+- [source: PMID:33909987 "we identify the CRL2KLHDC10 E3 ligase complex and the novel C-end rule E3, Pirh2/Rchy1, as bona fide RQC pathway components that directly bind to Ala-tailed ribosome stalling products"]
 
 ## MF annotations
 - GO:0000049 tRNA binding (IBA) — supported; NEMF binds peptidyl-tRNA and recruits aminoacyl-tRNA.

@@ -12,10 +12,8 @@
   retrotransposon (~40 intact and 200-300 fragmented copies), clustered at centromeres
   [PMID:32170321].
 - ORF numbering differs between papers. Cappello et al. 1985 call the RT-bearing ORF
-  "ORF3" [PMID:2416457 "The conserved reading frame (ORF3) contains a 200 amino acid region
-  that bears significant homology to retrovirus reverse transcriptase"]; Hammann/Winckler
-  papers call it ORF2 (RT, RH, MT) with the YR in ORF3 [PMID:29051748 "ORF2 overlaps with ORF3
-  and encodes RT, RH and methyl transferase (MT) domains, while ORF3 contains the YR"], or
+  "ORF3" [source: PMID:2416457 "The conserved reading frame (ORF3) contains a 200 amino acid region that bears significant homology to retrovirus reverse transcriptase"]; Hammann/Winckler
+  papers call it ORF2 (RT, RH, MT) with the YR in ORF3 [source: PMID:29051748 "ORF2 overlaps with ORF3 and encodes RT, RH and methyl transferase (MT) domains, while ORF3 contains the YR"], or
   ORF III [PMID:24369430]. The protein is the same: RT + RNase H + C-terminal MT-like region.
 
 ### Domains and family (UniProt/InterPro, checked with HMMER)

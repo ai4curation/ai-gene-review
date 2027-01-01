@@ -18,30 +18,24 @@ halves: `PF00076 RRM_1` ×2 and `PF11627 HnRNPA1_LC`. UniProt lists three isofor
 A1-A (P09651-2) "twenty times more abundant than isoform A1-B" (`CC MISCELLANEOUS`).
 
 Curated function statement, tied to publications rather than to a rule
-[file:human/HNRNPA1/HNRNPA1-uniprot.txt, "Involved in the packaging of pre-mRNA into hnRNP
-particles, transport of poly(A) mRNA from the nucleus to the cytoplasm and modulation of
-splice site selection (PubMed:17371836)"].
+[source: file:human/HNRNPA1/HNRNPA1-uniprot.txt "Involved in the packaging of pre-mRNA into hnRNP particles, transport of poly(A) mRNA from the nucleus to the cytoplasm and modulation of splice site selection (PubMed:17371836)"].
 
 ## Core activity: sequence-specific pre-mRNA binding and splice-site choice
 
 - hnRNP A1 and A2 are "RNA binding proteins with well established roles as sequence-specific
   repressors of splicing", and on the PKM pre-mRNA the binding site is intronic:
-  [PMID:20010808 "These data confirm the presence of an inhibitory hnRNPA1/hnRNPA2 binding
-  site immediately downstream of the E9 5′ splice site."] Depleting hnRNPA1/A2 shifts PKM
+  [source: PMID:20010808 "These data confirm the presence of an inhibitory hnRNPA1/hnRNPA2 binding site immediately downstream of the E9 5′ splice site."] Depleting hnRNPA1/A2 shifts PKM
   splicing towards PKM1, so the binding is functional, not incidental.
 - The same intronic interaction is the target of a micropeptide: the HOXB-AS3 peptide
   "antagonizes the hnRNP A1-mediated regulation of pyruvate kinase M (PKM) splicing by
   blocking the binding of the ariginine residues in RGG motif of hnRNP A1 to the sequences
   flanking PKM exon 9" [PMID:28985503] (the misspelling of "arginine" is in the source).
-- Splice-site antagonism also runs through partner proteins: [PMID:17371836 "Finally, Sam68
-  interacted with heterogenous nuclear RNP (hnRNP) A1, and depletion of hnRNP A1 or
-  mutations that impair this interaction attenuated Bcl-x(s) splicing."]
+- Splice-site antagonism also runs through partner proteins: [source: PMID:17371836 "Finally, Sam68 interacted with heterogenous nuclear RNP (hnRNP) A1, and depletion of hnRNP A1 or mutations that impair this interaction attenuated Bcl-x(s) splicing."]
 - RAGE (AGER) alternative splicing is hnRNP A1-dependent and responds to glucose
   deprivation [PMID:25689357]; this is the source of both the `GO:0000381` IMP and the
   `GO:0042149` cellular response to glucose starvation IMP.
 - Structural membership of the spliceosome is curated from the C-complex purification
-  [file:human/HNRNPA1/HNRNPA1-uniprot.txt, "Identified in the spliceosome C complex
-  (PubMed:11991638)"], consistent with the earlier spliceosome mass-spectrometry
+  [source: file:human/HNRNPA1/HNRNPA1-uniprot.txt "Identified in the spliceosome C complex (PubMed:11991638)"], consistent with the earlier spliceosome mass-spectrometry
   characterisation [PMID:9731529].
 
 ## Shuttling and mRNA export
@@ -77,9 +71,7 @@ separation.
   effectively recruit the IDRs of Lsm4, Pub1, eIF4GII and Fus" and "Thus, hnRNPA1 can
   undergo IDR-dependent LLPS on its own at low ionic strength" [PMID:26412307].
 - Disease context: the PrLD steric-zipper mutations accelerate fibrillisation and SG
-  recruitment, assayed for hnRNPA1 alongside hnRNPA2 [PMID:23455423 "Similar results were
-  obtained upon examination of endogenous hnRNPA1 as well as exogenous wild-type and mutant
-  hnRNPA1"]; the flail-arm ALS P288S variant in the PY-NLS gives "cytoplasmic inclusions
+  recruitment, assayed for hnRNPA1 alongside hnRNPA2 [source: PMID:23455423 "Similar results were obtained upon examination of endogenous hnRNPA1 as well as exogenous wild-type and mutant hnRNPA1"]; the flail-arm ALS P288S variant in the PY-NLS gives "cytoplasmic inclusions
   that colocalized with stress granules in transfected cells" [PMID:27694260].
 
 ### Comparator check before proposing

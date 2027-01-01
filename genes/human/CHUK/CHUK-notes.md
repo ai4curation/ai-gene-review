@@ -19,44 +19,26 @@ tree extract.
 - Ser/Thr kinase of the IKK subfamily; N-terminal kinase domain, leucine zipper,
   helix-loop-helix and C-terminal NEMO-binding region (UniProt DOMAIN comment).
 - Activation-loop Ser176/Ser180 phosphorylation activates it; NIK preferentially
-  phosphorylates IKK-alpha over IKK-beta [PMID:9520446 "NIK preferentially
-  phosphorylates IKK-alpha over IKK-beta, leading to the activation of IKK-alpha kinase
-  activity"].
+  phosphorylates IKK-alpha over IKK-beta [source: PMID:9520446 "NIK preferentially phosphorylates IKK-alpha over IKK-beta, leading to the activation of IKK-alpha kinase activity"].
 - Cryo-EM / crystal structures of human IKK1 dimers and hexamers; the hexamer
-  interface is needed for p100 processing [PMID:27851956 "the surface that supports
-  hexamer formation is critical for IKK1-dependent cellular processing of p100 to p52,
-  the hallmark of non-canonical NF-κB signaling"].
+  interface is needed for p100 processing [source: PMID:27851956 "the surface that supports hexamer formation is critical for IKK1-dependent cellular processing of p100 to p52, the hallmark of non-canonical NF-κB signaling"].
 
 ## IkappaB kinase activity and the canonical IKK complex
 
 - Identified as a NIK-interacting kinase that phosphorylates IkBa on Ser32/Ser36
-  [PMID:9244310 "CHUK specifically phosphorylates IkappaB-alpha on both serine 32 and
-  serine 36"].
+  [source: PMID:9244310 "CHUK specifically phosphorylates IkappaB-alpha on both serine 32 and serine 36"].
 - Co-purified with IKK-beta in the cytokine-inducible IKK signalsome
-  [PMID:9346484 "Two components of the IKK signalsome, IKK-1 and IKK-2, were identified
-  as closely related protein serine kinases"]; [PMID:9252186 "A component of IKK was
-  molecularly cloned and identified as a serine kinase"].
-- IKK-alpha has much lower activity toward IkBa than IKK-beta [PMID:10747982
-  "IKKbeta has a 10-20-fold higher level of kinase activity for IkappaBalpha than does
-  IKKalpha"] and is dispensable for cytokine-induced IkB degradation in mouse cells
-  [PMID:10195896 "IKKalpha was not required for activation of IKK and degradation of
-  IkappaB by proinflammatory stimuli"]. So CHUK is a genuine catalytic subunit of the
+  [source: PMID:9346484 "Two components of the IKK signalsome, IKK-1 and IKK-2, were identified as closely related protein serine kinases"]; [source: PMID:9252186 "A component of IKK was molecularly cloned and identified as a serine kinase"].
+- IKK-alpha has much lower activity toward IkBa than IKK-beta [source: PMID:10747982 "IKKbeta has a 10-20-fold higher level of kinase activity for IkappaBalpha than does IKKalpha"] and is dispensable for cytokine-induced IkB degradation in mouse cells
+  [source: PMID:10195896 "IKKalpha was not required for activation of IKK and degradation of IkappaB by proinflammatory stimuli"]. So CHUK is a genuine catalytic subunit of the
   canonical IKK complex, but IKK-beta carries most of the canonical IkB kinase load.
 
 ## Non-canonical (alternative) NF-kappaB: the IKK-alpha-specific core function
 
 - IKK-alpha is required for p100 (NFKB2) processing, B-cell maturation and secondary
-  lymphoid organ formation, and preferentially phosphorylates p100 [PMID:11520989
-  "IKKalpha is required for B cell maturation, formation of secondary lymphoid organs,
-  increased expression of certain NF-kappaB target genes, and processing of the
-  NF-kappaB2 (p100) precursor"; "IKKalpha preferentially phosphorylates NF-kappaB2, and
-  this activity requires its phosphorylation by upstream kinases, one of which may be
-  NF-kappaB-inducing kinase (NIK)"].
-- NIK drives site-specific phosphorylation and ubiquitination of p100 [PMID:11239468
-  "NIK induces p100 processing by stimulating site-specific phosphorylation and
-  ubiquitination of this precursor protein"].
-- Negative feedback: IKK-alpha phosphorylates and destabilizes NIK [PMID:20501937
-  "phosphorylation of NIK by IKKalpha destabilized NIK"].
+  lymphoid organ formation, and preferentially phosphorylates p100 [source: PMID:11520989 "IKKalpha is required for B cell maturation, formation of secondary lymphoid organs, increased expression of certain NF-kappaB target genes, and processing of the NF-kappaB2 (p100) precursor"] [source: PMID:11520989 "IKKalpha preferentially phosphorylates NF-kappaB2, and this activity requires its phosphorylation by upstream kinases, one of which may be NF-kappaB-inducing kinase (NIK)"].
+- NIK drives site-specific phosphorylation and ubiquitination of p100 [source: PMID:11239468 "NIK induces p100 processing by stimulating site-specific phosphorylation and ubiquitination of this precursor protein"].
+- Negative feedback: IKK-alpha phosphorylates and destabilizes NIK [source: PMID:20501937 "phosphorylation of NIK by IKKalpha destabilized NIK"].
 - The functional unit here is a NIK-activated IKK-alpha homodimer, not the
   NEMO-containing canonical complex (UniProt FUNCTION; Reactome "active NIK:p-IKKA
   dimer" events).
@@ -68,13 +50,9 @@ tree extract.
 ## Negative regulation of canonical NF-kappaB / inflammation
 
 - IKK-alpha phosphorylates TAX1BP1 to assemble the A20 ubiquitin-editing complex
-  [PMID:21765415 "IKKα therefore serves a key role in the negative feedback of NF-κB
-  canonical signaling by orchestrating assembly of the A20 ubiquitin-editing complex to
-  limit inflammatory gene activation"].
+  [source: PMID:21765415 "IKKα therefore serves a key role in the negative feedback of NF-κB canonical signaling by orchestrating assembly of the A20 ubiquitin-editing complex to limit inflammatory gene activation"].
 - In macrophages IKK-alpha accelerates RelA and c-Rel turnover and their removal from
-  promoters [PMID:15858576 "IKKalpha contributes to suppression of NF-kappaB activity by
-  accelerating both the turnover of the NF-kappaB subunits RelA and c-Rel, and their
-  removal from pro-inflammatory gene promoters"].
+  promoters [source: PMID:15858576 "IKKalpha contributes to suppression of NF-kappaB activity by accelerating both the turnover of the NF-kappaB subunits RelA and c-Rel, and their removal from pro-inflammatory gene promoters"].
 - Consequence for review: CHUK both promotes and limits canonical NF-kB output; the
   "positive regulation of canonical NF-kappaB signal transduction" rows are true but
   partial, and are kept as non-core.
@@ -82,15 +60,9 @@ tree extract.
 ## Nuclear / chromatin roles
 
 - Nuclear IKK-alpha is recruited with RelA to NF-kB-responsive promoters and mediates
-  histone H3 phosphorylation [PMID:12789342 "IKK-alpha interacts with CREB-binding
-  protein and in conjunction with Rel A is recruited to NF-kappaB-responsive promoters
-  and mediates the cytokine-induced phosphorylation and subsequent acetylation of
-  specific residues in histone H3"].
+  histone H3 phosphorylation [source: PMID:12789342 "IKK-alpha interacts with CREB-binding protein and in conjunction with Rel A is recruited to NF-kappaB-responsive promoters and mediates the cytokine-induced phosphorylation and subsequent acetylation of specific residues in histone H3"].
 - Independent confirmation: direct in vitro H3 phosphorylation and loss of
-  promoter-specific H3S10 phosphorylation in IKK-alpha-deficient cells [PMID:12789343
-  "NF-kappaB-regulated gene expression is suppressed by the loss of IKK-alpha and this
-  correlates with a complete loss of gene-specific phosphorylation of histone H3 on
-  serine 10"; "IKK-alpha can directly phosphorylate histone H3 in vitro"].
+  promoter-specific H3S10 phosphorylation in IKK-alpha-deficient cells [source: PMID:12789343 "NF-kappaB-regulated gene expression is suppressed by the loss of IKK-alpha and this correlates with a complete loss of gene-specific phosphorylation of histone H3 on serine 10"] [source: PMID:12789343 "IKK-alpha can directly phosphorylate histone H3 in vitro"].
 - GOA has the nucleus location (EXP, PMID:12789342) but no histone kinase MF; GO:0035175
   histone H3S10 kinase activity is proposed as NEW.
 - Also phosphorylates CREBBP, NCOA3 and FOXO3 (UniProt FUNCTION); not separately
@@ -98,30 +70,19 @@ tree extract.
 
 ## Type I interferon (TLR7/9 in pDC; mouse)
 
-- [PMID:16612387 "TLR7/9-induced IFN-alpha production was severely impaired in
-  IKK-alpha-deficient plasmacytoid dendritic cells"; "IKK-alpha associated with and
-  phosphorylated IRF-7"]. Supports the IFN-alpha production / response to virus rows as
+- [source: PMID:16612387 "TLR7/9-induced IFN-alpha production was severely impaired in IKK-alpha-deficient plasmacytoid dendritic cells"] [source: PMID:16612387 "IKK-alpha associated with and phosphorylated IRF-7"]. Supports the IFN-alpha production / response to virus rows as
   non-core.
 
 ## Epidermis, skeletal and craniofacial morphogenesis (largely kinase-independent; mouse)
 
 - Ikka-null mice: limb/skeletal patterning and keratinocyte proliferation and
-  differentiation defects [PMID:10195896 "loss of IKKalpha interfered with multiple
-  morphogenetic events, including limb and skeletal patterning and proliferation and
-  differentiation of epidermal keratinocytes"].
-- Not via IkB kinase activity or NF-kB [PMID:11287960 "the unique function of IKKalpha
-  in control of keratinocyte differentiation is not exerted through its IkappaB kinase
-  activity or through NF-kappaB"].
+  differentiation defects [source: PMID:10195896 "loss of IKKalpha interfered with multiple morphogenetic events, including limb and skeletal patterning and proliferation and differentiation of epidermal keratinocytes"].
+- Not via IkB kinase activity or NF-kB [source: PMID:11287960 "the unique function of IKKalpha in control of keratinocyte differentiation is not exerted through its IkappaB kinase activity or through NF-kappaB"].
 - Skeletal defects are secondary to failed epidermal differentiation
-  [PMID:15071597 "Its kinase activity is required for lymphoid organogenesis and mammary
-  gland development, whereas a kinase-independent activity is required for epidermal
-  keratinocyte differentiation"].
-- Mechanism proposed: nuclear IKK-alpha as a coregulator of Smad2/3 [PMID:18268325
-  "Cell-cycle exit and differentiation of suprabasal epidermal keratinocytes require
-  nuclear IkappaB kinase alpha (IKKalpha), but not its protein kinase activity"].
+  [source: PMID:15071597 "Its kinase activity is required for lymphoid organogenesis and mammary gland development, whereas a kinase-independent activity is required for epidermal keratinocyte differentiation"].
+- Mechanism proposed: nuclear IKK-alpha as a coregulator of Smad2/3 [source: PMID:18268325 "Cell-cycle exit and differentiation of suprabasal epidermal keratinocytes require nuclear IkappaB kinase alpha (IKKalpha), but not its protein kinase activity"].
 - Human genetics: lethal fetal encasement (Cocoon syndrome) with loss of CHUK
-  [PMID:20961246 "CHUK has an essential role in the development of skin epidermis and
-  its derivatives, along with various other morphogenetic events"]; also BPS2
+  [source: PMID:20961246 "CHUK has an essential role in the development of skin epidermis and its derivatives, along with various other morphogenetic events"]; also BPS2
   (UniProt DISEASE).
 - Curation decision: no NEW epidermis / keratinocyte differentiation BP row. The work
   CHUK does in the process is not established (kinase-independent, via a soluble factor
@@ -131,8 +92,7 @@ tree extract.
 ## Muscle
 
 - Rat L6E9 myoblasts: IKK-alpha required for IGF-II-induced differentiation
-  [PMID:11279241 "IKKalpha is required for IGF-II-dependent myoblast differentiation,
-  whereas IKKbeta is not essential for this process"]. Supports the Ensembl-transferred
+  [source: PMID:11279241 "IKKalpha is required for IGF-II-dependent myoblast differentiation, whereas IKKbeta is not essential for this process"]. Supports the Ensembl-transferred
   striated muscle cell differentiation row as non-core.
 
 ## Rat IEP-derived Ensembl Compara rows

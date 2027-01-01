@@ -165,8 +165,8 @@ PMID:23209751 records the correction.
 REMOVE claimed more than the data show. XoxF1 does bind calcium — it is just not
 productive:
 
-- [PMID:23209751 "The purified enzyme contained 0.91 atoms of La3+ and 0.39 atoms of Ca2+ per dimer"], falling to 0.10 Ca2+ after EDTA while La3+ stays at 1.24.
-- [PMID:32366463 "XoxF1 and XoxF1 D320A, when produced in the absence of La3+, coordinated Ca2+ but exhibited little or no catalytic activity"].
+- [source: PMID:23209751 "The purified enzyme contained 0.91 atoms of La3+ and 0.39 atoms of Ca2+ per dimer"], falling to 0.10 Ca2+ after EDTA while La3+ stays at 1.24.
+- [source: PMID:32366463 "XoxF1 and XoxF1 D320A, when produced in the absence of La3+, coordinated Ca2+ but exhibited little or no catalytic activity"].
 - UniProt: "Is inactive when binding Ca(2+) ions in the absence of La(3+)".
 
 So the evidence establishes a **functional metal distinction, not an inability to bind**.

@@ -26,17 +26,11 @@ in this repository were read for phenazine-pathway context.
 ### What PMID:2153661 (the seed reference) shows
 
 - Essar et al. cloned, sequenced and insertionally inactivated both gene pairs
-  and returned them to the chromosome [PMID:2153661 "The other anthranilate
-  synthase enzyme, encoded by phnA and phnB, participates in the synthesis of
-  pyocyanin, the characteristic phenazine pigment of the organism"].
+  and returned them to the chromosome [source: PMID:2153661 "The other anthranilate synthase enzyme, encoded by phnA and phnB, participates in the synthesis of pyocyanin, the characteristic phenazine pigment of the organism"].
 - The functional evidence for anthranilate synthase activity is heterologous
-  complementation [PMID:2153661 "The cloned phnA phnB gene pair complements trpE
-  and trpE(G) mutants of Escherichia coli"], and the pigment evidence is a
-  partial phenotype [PMID:2153661 "phnA mutants retain a low level of pyocyanin
-  production"] that becomes complete only in combination
-  [PMID:2153661 "Introduction of an inactivated trpE gene into a phnA mutant
-  abolished residual pyocyanin production, suggesting that the trpE trpG gene
-  products are capable of providing some anthranilate for pyocyanin synthesis"].
+  complementation [source: PMID:2153661 "The cloned phnA phnB gene pair complements trpE and trpE(G) mutants of Escherichia coli"], and the pigment evidence is a
+  partial phenotype [source: PMID:2153661 "phnA mutants retain a low level of pyocyanin production"] that becomes complete only in combination
+  [source: PMID:2153661 "Introduction of an inactivated trpE gene into a phnA mutant abolished residual pyocyanin production, suggesting that the trpE trpG gene products are capable of providing some anthranilate for pyocyanin synthesis"].
   Swiss-Prot records the phnB-side phenotype as
   "Single disruption in strain PA04290 results in decreased pyocyanine synthesis
   (PubMed:2153661)" [file:PSEAE/phnB/phnB-uniprot.txt].
@@ -49,32 +43,17 @@ in this repository were read for phenazine-pathway context.
 This is the crux of the "debated" point in the worklist, and the literature has
 settled it:
 
-- Palmer et al. state it directly [PMID:23449919 "At the time it was believed
-  that PhnAB generated anthranilate for pyocyanin production, but later work
-  determined that anthranilate is instead a precursor for PQS production, which
-  is required to induce genes for pyocyanin biosynthesis"], and
-  [PMID:23449919 "Based on its organization in an operon and
-  quinolone-dependent regulation, PhnAB has probably evolved to generate
-  anthranilate for quinolone biosynthesis"].
+- Palmer et al. state it directly [source: PMID:23449919 "At the time it was believed that PhnAB generated anthranilate for pyocyanin production, but later work determined that anthranilate is instead a precursor for PQS production, which is required to induce genes for pyocyanin biosynthesis"], and
+  [source: PMID:23449919 "Based on its organization in an operon and quinolone-dependent regulation, PhnAB has probably evolved to generate anthranilate for quinolone biosynthesis"].
 - PhnAB is the dominant source of that anthranilate under the conditions where
-  PQS is made [PMID:23449919 "No detectable PQS was produced by Δ phnAB ,
-  indicating that PhnAB is the anthranilate synthase responsible for PQS
-  production in the presence of phenylalanine and tyrosine"], restored by feeding
-  anthranilate [PMID:23449919 "Consistent with Farrow and Pesci’s observations,
-  Δ phnAB PQS production is restored upon growth with anthranilate"], with
+  PQS is made [source: PMID:23449919 "No detectable PQS was produced by Δ phnAB , indicating that PhnAB is the anthranilate synthase responsible for PQS production in the presence of phenylalanine and tyrosine"], restored by feeding
+  anthranilate [source: PMID:23449919 "Consistent with Farrow and Pesci’s observations, Δ phnAB PQS production is restored upon growth with anthranilate"], with
   tryptophan catabolism as the alternative route
-  [PMID:17337571 "This compound can be derived from the conversion of chorismate
-  to anthranilate by an anthranilate synthase or through the degradation of
-  tryptophan via the anthranilate branch of the kynurenine pathway"].
+  [source: PMID:17337571 "This compound can be derived from the conversion of chorismate to anthranilate by an anthranilate synthase or through the degradation of tryptophan via the anthranilate branch of the kynurenine pathway"].
 - The phenazine core itself is built from chorismate without passing through
   anthranilate: PhzE is an ADIC synthase, not an anthranilate synthase
-  [PMID:21454481 "PhzE utilizes chorismate and glutamine to synthesize
-  2-amino-2-desoxyisochorismate (ADIC) in the first step of phenazine
-  biosynthesis"], and the distinction has been checked against a close homologue
-  [PMID:18646313 "PhzE has the sequence signature of an anthranilate synthase,
-  but recent evidence indicates that it catalyzes the production of
-  2-amino-2-deoxyisochorismate [corrected] (ADIC), an intermediate in the
-  two-step anthranilate synthase reaction, not anthranilate"].
+  [source: PMID:21454481 "PhzE utilizes chorismate and glutamine to synthesize 2-amino-2-desoxyisochorismate (ADIC) in the first step of phenazine biosynthesis"], and the distinction has been checked against a close homologue
+  [source: PMID:18646313 "PhzE has the sequence signature of an anthranilate synthase, but recent evidence indicates that it catalyzes the production of 2-amino-2-deoxyisochorismate [corrected] (ADIC), an intermediate in the two-step anthranilate synthase reaction, not anthranilate"].
 - UniProt's current FUNCTION line says the same thing, with experimental evidence
   codes: PhnAB makes "anthranilate, a precursor for Pseudomonas quinolone signal
   (2-heptyl-3-hydroxy-4-quinolone; PQS) production which is required to induce
@@ -88,12 +67,10 @@ induction, which is the textbook shape of an indirect phenotype.
 
 PhnAB and TrpEG are interchangeable in principle but differentially regulated:
 trpE deletion revertants with a non-feedback-inhibited anthranilate synthase
-arise from PhnAB [PMID:2153661 "The anthranilate synthase of these revertants is
-not feedback inhibited by tryptophan, suggesting that it arises from PhnAB"], and
+arise from PhnAB [source: PMID:2153661 "The anthranilate synthase of these revertants is not feedback inhibited by tryptophan, suggesting that it arises from PhnAB"], and
 "Double phnA-phnB deletions are tryptophan prototrophs"
 [file:PSEAE/phnB/phnB-uniprot.txt]. Palmer et al. explain the asymmetry by
-expression timing [PMID:23449919 "At low cell densities PhnAB expression is low
-and TrpEG is the primary anthranilate synthase enzyme present"]. So the
+expression timing [source: PMID:23449919 "At low cell densities PhnAB expression is low and TrpEG is the primary anthranilate synthase enzyme present"]. So the
 tryptophan-pathway IBA is defensible but not this gene's physiological job.
 
 ### PAINT nodes (phnB-bioinformatics/RESULTS.md)

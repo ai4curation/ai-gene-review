@@ -1,7 +1,7 @@
 # SWI6 (P09959, YLR182W) — curation notes
 
 Working journal for the GO annotation review of *Saccharomyces cerevisiae* SWI6.
-Inline citations use `[PMID:NNN "verbatim text"]`; all quoted text is from the cached
+Inline citations use `[source: PMID:NNN "verbatim text"]`; all quoted text is from the cached
 `publications/PMID_*.md` files. Note that many of the older papers are abstract-only in
 the cache (1465410, 16429126, 18268013, 1832338, 25112483, 2649246, 3542227, 8372350,
 8423776, 8590795, 9628912, 9719633); full text is cached for 10490612, 12697814,
@@ -17,61 +17,30 @@ deep-research file makes the same distinction.
 ## Synthesised picture
 
 - **Shared subunit of two G1/S transcription factors.** SBF = Swi4-Swi6, MBF = Mbp1-Swi6
-  [PMID:10490612 "Swi4 and Mbp1 are the DNA binding components of SBF and MBF,
-  respectively."]; [PMID:8372350 "MBF contains Swi6 and a 120-kilodalton protein (p120)."].
-- **No DNA-binding activity of its own.** [PMID:10490612 "In contrast, Swi6 has no DNA
-  binding activity but is present in the SBF complex because of its interaction with Swi4
-  via the carboxy-terminal regions (CTRs) of the two proteins"]; [PMID:1465410 "we propose
-  that Swi4 is responsible for binding to the SCB sequence while Swi6, through its
-  association with Swi4, regulates activity of the complex."].
+  [source: PMID:10490612 "Swi4 and Mbp1 are the DNA binding components of SBF and MBF, respectively."]; [source: PMID:8372350 "MBF contains Swi6 and a 120-kilodalton protein (p120)."].
+- **No DNA-binding activity of its own.** [source: PMID:10490612 "In contrast, Swi6 has no DNA binding activity but is present in the SBF complex because of its interaction with Swi4 via the carboxy-terminal regions (CTRs) of the two proteins"]; [source: PMID:1465410 "we propose that Swi4 is responsible for binding to the SCB sequence while Swi6, through its association with Swi4, regulates activity of the complex."].
 - **But required for the complex to bind DNA.** Swi6 relieves the Swi4 C-terminal
-  auto-inhibition [PMID:10490612 "The interaction of the carboxy-terminal region of Swi4
-  with Swi6 alleviates this inhibition, allowing Swi4 to bind DNA."], and Swi6 TPLH-repeat
-  or leucine-zipper mutants form the complex but cannot bind DNA [PMID:8423776 "Deletion of
-  the lucine zipper motif in SWI6 also allows SWI4/6 complex formation, but it eliminates
-  the DNA-binding ability of the SWI4/6 complex."]. This is exactly a `contributes_to`
+  auto-inhibition [source: PMID:10490612 "The interaction of the carboxy-terminal region of Swi4 with Swi6 alleviates this inhibition, allowing Swi4 to bind DNA."], and Swi6 TPLH-repeat
+  or leucine-zipper mutants form the complex but cannot bind DNA [source: PMID:8423776 "Deletion of the lucine zipper motif in SWI6 also allows SWI4/6 complex formation, but it eliminates the DNA-binding ability of the SWI4/6 complex."]. This is exactly a `contributes_to`
   relationship to sequence-specific DNA binding.
-- **Carries the activation regions.** [PMID:9719633 "Within the central region, a 141
-  residue segment that is capable of transcriptional activation encompasses a structural
-  domain of approximately 85 residues."] and a second C-terminal activator next to the
-  heteromerisation sequences [PMID:9719633 "A second protease sensitive region connects the
-  ANK domain to the remaining 30 kDa C-terminal portion of Swi6 which contains a second
-  transcriptional activator and sequences required for heteromerisation with Swi4 or
-  Mbp1."]. Kim and Levin call it "the transcriptional activation component of SBF"
-  [PMID:20641022 "Additionally, Swi6 is the transcriptional activation component of SBF
-  (Sedgwick et al., 1998)."].
+- **Carries the activation regions.** [source: PMID:9719633 "Within the central region, a 141 residue segment that is capable of transcriptional activation encompasses a structural domain of approximately 85 residues."] and a second C-terminal activator next to the
+  heteromerisation sequences [source: PMID:9719633 "A second protease sensitive region connects the ANK domain to the remaining 30 kDa C-terminal portion of Swi6 which contains a second transcriptional activator and sequences required for heteromerisation with Swi4 or Mbp1."]. Kim and Levin call it "the transcriptional activation component of SBF"
+  [source: PMID:20641022 "Additionally, Swi6 is the transcriptional activation component of SBF (Sedgwick et al., 1998)."].
 - **G1/S.** swi4 swi6 double mutants die because CLN1/CLN2 transcription fails
-  [PMID:1832338 "We show that the essential role of SWI4 and SWI6 is to ensure the activity
-  of G1-specific cyclin genes."]; mbp1 swi4 double mutants are likewise inviable
-  [PMID:8372350 "Strains deleted for both MBP1 and SWI4 were inviable, demonstrating that
-  transcriptional activation by MBF and SBF has an important role in the transition from G1
-  to S phase."].
+  [source: PMID:1832338 "We show that the essential role of SWI4 and SWI6 is to ensure the activity of G1-specific cyclin genes."]; mbp1 swi4 double mutants are likewise inviable
+  [source: PMID:8372350 "Strains deleted for both MBP1 and SWI4 were inviable, demonstrating that transcriptional activation by MBF and SBF has an important role in the transition from G1 to S phase."].
 - **Localization cycle.** Nuclear in late M/G1, cytoplasmic from late G1 to late M when
-  Ser160 is phosphorylated [PMID:8590795 "Phosphorylation of serine 160 persists from late
-  G1 until late M phase, and Swi6 is predominantly cytoplasmic during this time."];
-  Msn5-dependent export in G2/M is needed to re-set SBF [PMID:12697814 "In conclusion,
-  these results strongly suggest that the export of Swi6p to the cytoplasm by Msn5p is
-  essential for SBF activity."]; Ess1 acts on the phospho-Ser-Pro NLS [PMID:24470217 "In
-  contrast, Swi6-GFP fluorescence in ess1H164R mutant cells was diffuse at all stages of the
-  cell cycle, with signal in both the nucleus and the cytoplasm, indicative of a defect in
-  nuclear localization."]. ChIP shows nuclear Swi6 on the CLN2 promoter [PMID:12697814
-  "Swi6p immunoprecipitated from wild-type cells specifically purified a DNA fragment
-  corresponding to the promoter of the CLN2 gene, indicating that, as expected, Swi6p is
-  bound to the DNA."].
+  Ser160 is phosphorylated [source: PMID:8590795 "Phosphorylation of serine 160 persists from late G1 until late M phase, and Swi6 is predominantly cytoplasmic during this time."];
+  Msn5-dependent export in G2/M is needed to re-set SBF [source: PMID:12697814 "In conclusion, these results strongly suggest that the export of Swi6p to the cytoplasm by Msn5p is essential for SBF activity."]; Ess1 acts on the phospho-Ser-Pro NLS [source: PMID:24470217 "In contrast, Swi6-GFP fluorescence in ess1H164R mutant cells was diffuse at all stages of the cell cycle, with signal in both the nucleus and the cytoplasm, indicative of a defect in nuclear localization."]. ChIP shows nuclear Swi6 on the CLN2 promoter [source: PMID:12697814 "Swi6p immunoprecipitated from wild-type cells specifically purified a DNA fragment corresponding to the promoter of the CLN2 gene, indicating that, as expected, Swi6p is bound to the DNA."].
 - **Corepressor / Cln3 interface.** Sin3 (Rpd3L) at CLN2 depends on Swi6 but not Swi4, and
-  Cln3 co-IPs with Swi6 in a Swi4-dependent way [PMID:19823669 "We found that Cln3
-  co-immunoprecipitates with the Swi6 component of SBF, and that this co-immunoprecipitation
-  depends on Swi4 (Figure 6)."].
+  Cln3 co-IPs with Swi6 in a Swi4-dependent way [source: PMID:19823669 "We found that Cln3 co-immunoprecipitates with the Swi6 component of SBF, and that this co-immunoprecipitation depends on Swi4 (Figure 6)."].
 - **Cell-wall stress (Mpk1/Slt2).** Swi4-Mpk1 binds FKS2 without Swi6, but initiation needs
-  Swi6 [PMID:18268013 "This complex then recruits Swi6 to activate transcription."];
+  Swi6 [source: PMID:18268013 "This complex then recruits Swi6 to activate transcription."];
   reporters for FKS2, CHA1, YKR013w, YLR042c are induced by heat/Congo Red/CFW/Zymolyase
   and are "strictly dependent on both SWI4 and SWI6" [PMID:20641022]; heat is the strongest
-  inducer [PMID:20641022 "in general, elevated growth temperature was the strongest inducer
-  for all of the reporters"].
+  inducer [source: PMID:20641022 "in general, elevated growth temperature was the strongest inducer for all of the reporters"].
 - **Meiosis.** swi6 null: reduced spore viability and recombination, reduced RAD51/RAD54
-  transcripts, dosage-dependent [PMID:9628912 "These results suggest that SWI6 enhances the
-  expression level of the recombination genes in meiosis in a dosage-dependent manner, which
-  results in an effect on the frequency of meiotic recombination."].
+  transcripts, dosage-dependent [source: PMID:9628912 "These results suggest that SWI6 enhances the expression level of the recombination genes in meiosis in a dosage-dependent manner, which results in an effect on the frequency of meiotic recombination."].
 
 ## Decisions on the non-trivial rows
 

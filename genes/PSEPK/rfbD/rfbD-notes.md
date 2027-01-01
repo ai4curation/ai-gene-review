@@ -9,7 +9,7 @@ kept as non-core downstream product-use context. Cluster context supports rfbD
 as the committed final reductase. Final actions: 3 ACCEPT,
 1 KEEP_AS_NON_CORE; no PENDING or unresolved row.
 
-Provenance: [UniProt Q88LZ2, "Catalyzes the reduction of dTDP-6-deoxy-L-lyxo-4-hexulose to yield dTDP-L-rhamnose"] and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
+Provenance: [source: file:PSEPK/rfbD/rfbD-uniprot.txt "Catalyzes the reduction of dTDP-6-deoxy-L-lyxo-4-hexulose to yield dTDP-L-rhamnose"] (UniProt Q88LZ2) and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
 
 ## Completion pass (2026-11-10, dTDP-L-rhamnose module)
 

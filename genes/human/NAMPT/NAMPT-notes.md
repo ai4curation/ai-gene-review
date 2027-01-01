@@ -10,8 +10,8 @@ nicotinamide with 5-phospho-alpha-D-ribose 1-diphosphate (PRPP) to yield
 nicotinamide mononucleotide (NMN), the immediate precursor of NAD+.
 
 UniProt FUNCTION:
-[file:human/NAMPT/NAMPT-uniprot.txt "Catalyzes the condensation of nicotinamide with 5-"] +
-[file:human/NAMPT/NAMPT-uniprot.txt "phosphoribosyl-1-pyrophosphate to yield nicotinamide mononucleotide, an"] +
+[source: file:human/NAMPT/NAMPT-uniprot.txt "Catalyzes the condensation of nicotinamide with 5-"] +
+[source: file:human/NAMPT/NAMPT-uniprot.txt "phosphoribosyl-1-pyrophosphate to yield nicotinamide mononucleotide, an"] +
 "intermediate in the biosynthesis of NAD. It is the rate limiting component in the
 mammalian NAD biosynthesis pathway." (UniProt wraps these lines with the `CC` prefix;
 each verbatim quote below is confined to a single line.)
@@ -31,8 +31,8 @@ EC/MF is well supported experimentally by crystal structures with substrate/prod
 and inhibitor FK866 [PMID:16783377] and by mechanistic/phosphoenzyme studies
 [PMID:19666527]. Catalytic residues D219 (substrate specificity), H247
 (phosphohistidine, activated by ATP), R311 are established by mutagenesis
-[PMID:16783377 "Asp219 is a determinant of substrate specificity"] and
-[PMID:19666527 "ATP-phosphorylation of an active-site histidine causes catalytic activation, increasing NAM affinity by"].
+[source: PMID:16783377 "Asp219 is a determinant of substrate specificity"] and
+[source: PMID:19666527 "ATP-phosphorylation of an active-site histidine causes catalytic activation, increasing NAM affinity by"].
 
 ## Two forms: intracellular (iNAMPT) enzyme vs secreted (eNAMPT/visfatin) cytokine
 
@@ -45,14 +45,14 @@ Verbatim single-line quotes:
 
 Origin of the "visfatin"/PBEF names: originally cloned as a secreted pre-B-cell
 colony-enhancing factor (PBEF), a putative cytokine synergizing with SCF+IL-7 for
-pre-B colony formation [PMID:8289818 "define PBEF as a novel cytokine which acts on early B-lineage precursor cells"].
+pre-B colony formation [source: PMID:8289818 "define PBEF as a novel cytokine which acts on early B-lineage precursor cells"].
 Note PBEF itself had no direct colony activity — it synergized:
-[PMID:8289818 "PBEF itself had no activity but synergized the pre-B-cell colony formation activity of stem"].
+[source: PMID:8289818 "PBEF itself had no activity but synergized the pre-B-cell colony formation activity of stem"].
 
 The "visfatin = insulin-mimetic hormone" claim is CONTESTED. Revollo et al. showed
 eNAMPT does NOT exert insulin-mimetic effects but instead has robust NAD-biosynthetic
 activity and acts systemically via NMN:
-[PMID:17983582 "eNampt does not exert insulin-mimetic effects in vitro or in vivo but rather exhibits robust NAD"].
+[source: PMID:17983582 "eNampt does not exert insulin-mimetic effects in vitro or in vivo but rather exhibits robust NAD"].
 GOA correctly records the insulin-receptor-signaling and adipose-development
 annotations from this paper as NOT (negated). Keep as negated.
 
@@ -61,11 +61,11 @@ annotations from this paper as NOT (negated). Keep as negated.
 Romacho et al.: extracellular PBEF/NAMPT/visfatin induces iNOS in human aortic
 smooth muscle cells via ERK1/2 -> NF-kappaB, and this depends on its intrinsic NAMPT
 enzymatic activity (NMN mimics the effect; the NAMPT inhibitor APO866 blocks it):
-[PMID:19727662 "Through its intrinsic NAMPT"] + "activity, ePBEF/NAMPT/visfatin appears to be a direct contributor to vascular inflammation".
+[source: PMID:19727662 "Through its intrinsic NAMPT"] + "activity, ePBEF/NAMPT/visfatin appears to be a direct contributor to vascular inflammation".
 Verbatim single-line quotes:
 - "ePBEF/NAMPT/visfatin (10-250 ng/ml) induced iNOS in a"
 - "triggered a biphasic ERK 1/2 activation"
-- "elicited a sustained \nactivation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
+- "elicited a sustained activation of NF-kappaB" -> use "activation of NF-kappaB and triggered a biphasic ERK 1/2 activation." (single line 70)
 - "exogenous nicotinamide mononucleotide, the product"
 - "of NAMPT activity, mimicked NF-kappaB activation and iNOS induction by"
 
@@ -80,13 +80,13 @@ treat the signaling/inflammation BP terms as KEEP_AS_NON_CORE.
 - Cytosol/cytoplasm: primary site of the NAD-salvage enzyme. Reactome TAS + ISS from
   mouse ortholog Q99KQ4. ACCEPT cytosol as core.
 - Nucleus: intranuclear granular pattern in non-inflamed endothelial cells
-  [PMID:24130902 "visfatin predominantly showed an intra-nuclear granular pattern"] and
+  [source: PMID:24130902 "visfatin predominantly showed an intra-nuclear granular pattern"] and
   UniProt SUBCELLULAR LOCATION "Nucleus {ECO:0000269|PubMed:24130902}". Real; the
   enzyme supplies NAD to nuclear NAD-consumers (sirtuins, PARPs). KEEP_AS_NON_CORE.
 - Secreted / extracellular region: eNAMPT/visfatin is genuinely released despite
   lacking a signal peptide; secreted into milk at ~100x serum levels
-  [PMID:21741723 "visfatin is abundantly secreted into"] and by inflamed endothelium
-  [PMID:24130902 "IL-1β promoted \nvisfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
+  [source: PMID:21741723 "visfatin is abundantly secreted into"] and by inflamed endothelium
+  [source: PMID:24130902 "IL-1β promoted visfatin secretion"]. KEEP_AS_NON_CORE (secreted form).
 - Extracellular exosome (GO:0070062): HDA from two large exosome-proteomics datasets
   [PMID:23533145 prostatic-secretion exosomes; PMID:20458337 B-cell exosomes]. These
   are high-throughput proteomic detections; keep as non-core.
@@ -103,13 +103,12 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 
 - GO:0005515 protein binding, IPI PMID:18486613: PBEF interacts with FTL (P02792),
   IFITM3 (Q01628), MT-ND1 (P03886) in pulmonary endothelial cells (oxidative-stress
-  context). [PMID:18486613 "interactions between PBEF and NADH dehydrogenase subunit"].
+  context). [source: PMID:18486613 "interactions between PBEF and NADH dehydrogenase subunit"].
   Bare "protein binding" — uninformative MF; MARK_AS_OVER_ANNOTATED (do not REMOVE, IPI).
 - GO:0005515 protein binding, IPI PMID:32296183: HuRI binary interactome (high-throughput
   Y2H); interactor USP49 (Q70CQ1-2). MARK_AS_OVER_ANNOTATED.
 - GO:0042802 identical protein binding, IPI PMID:16783377 and PMID:19666527: NAMPT is a
-  homodimer, well supported [PMID:16783377 "SUBUNIT" homodimer; from UniProt
-  "Homodimer. {ECO:0000269|PubMed:16783377}."]. Homodimerization is functionally real
+  homodimer, well supported [source: file:human/NAMPT/NAMPT-uniprot.txt "SUBUNIT"] (PMID:16783377) [source: file:human/NAMPT/NAMPT-uniprot.txt "Homodimer. {ECO:0000269|PubMed:16783377}."] (homodimer; from UniProt) (PMID:16783377). Homodimerization is functionally real
   (the FK866 site and active site lie at the dimer interface), so ACCEPT / KEEP_AS_NON_CORE
   rather than over-annotated. GO:0042802 IEA (GO_REF:0000120) is redundant with these.
 
@@ -117,7 +116,7 @@ Real but derivative of enzymatic NAD output; KEEP_AS_NON_CORE.
 
 This paper is primarily about HCLS1/HAX1/LEF-1 in granulopoiesis. It references the
 Nampt-NAD+-SIRT1 pathway as an upstream trigger of G-CSF-induced granulopoiesis
-[PMID:23001182 "G-SCF induces granulopoiesis via upregulation \nof the Nampt-NAD+-SIRT1 pathway"],
+[source: PMID:23001182 "G-SCF induces granulopoiesis via upregulation of the Nampt-NAD+-SIRT1 pathway"],
 but NAMPT is treated as a pathway component whose mRNA is measured as a control; the
 paper does not demonstrate NAMPT acting directly as a Pol II transcriptional activator.
 The BHF-UCL IDA "positive regulation of transcription by RNA polymerase II" is an

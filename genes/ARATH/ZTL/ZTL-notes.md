@@ -18,8 +18,7 @@ This is the LOV-domain F-box family (ZTL/FKF1/LKP2): an N-terminal blue-light-ab
 domain fused to an F-box and C-terminal Kelch repeats — the LOV domain confers blue-light
 photoreception, the F-box recruits SKP1/CUL1 to form an SCF E3 ubiquitin ligase, and the Kelch
 repeats provide the substrate-binding surface
-[WebSearch / Ito et al., Molecular Plant 2012, PMID:22402262 "LOV domain-containing F-box
-proteins: light-dependent protein degradation modules in Arabidopsis"].
+"LOV domain-containing F-box proteins: light-dependent protein degradation modules in Arabidopsis" (PMID:22402262) (WebSearch / Ito et al., Molecular Plant 2012).
 
 ## Core function (synthesis)
 ZTL is a blue-light photoreceptor F-box protein. As the substrate-recognition subunit of an
@@ -30,16 +29,14 @@ with GIGANTEA (GI), which stabilizes ZTL in a blue-light-enhanced manner.
 
 ## Key literature (verified via PubMed search; ZTL-specific)
 
-- [PMID:14654842 Más, Kim, Somers, Kay, Nature 2003 "Targeted degradation of TOC1 by ZTL
-  modulates circadian function in Arabidopsis thaliana"] — Genetic + molecular evidence that
+- "Targeted degradation of TOC1 by ZTL modulates circadian function in Arabidopsis thaliana" (PMID:14654842) (Más, Kim, Somers, Kay, Nature 2003) — Genetic + molecular evidence that
   ZTL controls proteasome-dependent degradation of TOC1. "The dark-dependent degradation of
   TOC1 protein requires functional ZTL, and is prevented by inhibiting the proteasome pathway";
   "the physical interaction of TOC1 with ZTL is abolished by the ztl-1 mutation, resulting in
   constitutive levels of TOC1 protein." (Establishes circadian period control via TOC1
   degradation; ubiquitin-dependent protein catabolism; circadian rhythm.)
 
-- [PMID:17704763 Kim et al., Nature 2007 "ZEITLUPE is a circadian photoreceptor stabilized by
-  GIGANTEA in blue light"] — Establishes ZTL as a bona fide blue-light photoreceptor.
+- "ZEITLUPE is a circadian photoreceptor stabilized by GIGANTEA in blue light" (PMID:17704763) (Kim et al., Nature 2007) — Establishes ZTL as a bona fide blue-light photoreceptor.
   "GIGANTEA (GI) is essential to establish and sustain oscillations of ZTL by a direct
   protein-protein interaction"; "The ZTL-GI interaction is strongly and specifically enhanced
   by blue light, through the amino-terminal flavin-binding LIGHT, OXYGEN OR VOLTAGE (LOV)
@@ -47,24 +44,20 @@ with GIGANTEA (GI), which stabilizes ZTL in a blue-light-enhanced manner.
   stability through a blue-light-enhanced GI interaction." ZTL is localized mainly in the
   cytoplasm. (Supports response to blue light + photoreceptor activity, LOV/FMN.)
 
-- [PMID:17693530 Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007 "Targeted Degradation of
-  PSEUDO-RESPONSE REGULATOR5 by an SCF^ZTL Complex Regulates Clock Function and
-  Photomorphogenesis in Arabidopsis thaliana"] — "the Pseudo-Receiver (PR) domain of PRR5
+- "Targeted degradation of PSEUDO-RESPONSE REGULATOR5 by an SCFZTL complex regulates clock function and photomorphogenesis in Arabidopsis thaliana" (PMID:17693530; Kiba, Henriques, Sakakibara, Chua, Plant Cell 2007) — "the Pseudo-Receiver (PR) domain of PRR5
   interacts directly with the F-box protein ZEITLUPE (ZTL) in vitro and in vivo, and ZTL
   targets PRR5 for degradation by 26S proteasomes in the circadian clock and in early
   photomorphogenesis." Explicitly demonstrates an SCF^ZTL E3 ligase complex. (Supports protein
   ubiquitination + ubiquitin-dependent catabolism via SCF complex.)
 
-- [PMID:24004949 Kim et al., Development 2013 "The F-box protein ZEITLUPE controls stability
-  and nucleocytoplasmic partitioning of GIGANTEA"] — ZTL and GI heterodimerize in the cytosol;
+- "The F-box protein ZEITLUPE controls stability and nucleocytoplasmic partitioning of GIGANTEA" (PMID:24004949) (Kim et al., Development 2013) — ZTL and GI heterodimerize in the cytosol;
   ZTL is "localized mainly in the cytoplasm and prevents nuclear localization of GI." (Bears on
   subcellular location: cytoplasm/cytosol is the predominant site of action.)
 
 ## Notes on subcellular location
 The GOA "nucleus" annotation (GO:0005634) is an IEA from UniProtKB SubCell mapping
 (GO_REF:0000044). Experimental literature places ZTL predominantly in the cytoplasm/cytosol,
-where it heterodimerizes with GI [PMID:17704763; PMID:24004949 "localized mainly in the
-cytoplasm"]. Its substrates TOC1 and PRR5 are nucleocytoplasmic; ZTL itself is reported mainly
+where it heterodimerizes with GI [PMID:17704763, PMID:24004949; quoted from the paper, not in our copy: localized mainly in the cytoplasm]. Its substrates TOC1 and PRR5 are nucleocytoplasmic; ZTL itself is reported mainly
 cytoplasmic. The bare "nucleus"-only IEA is therefore an incomplete/likely-inaccurate location
 call. Kept as UNDECIDED rather than asserting a confident REMOVE, since cytoplasmic SCF action
 on shuttling clock proteins does not exclude some nuclear pool, and this is an electronic call
@@ -125,8 +118,7 @@ LOCATION "Nucleus. Cytoplasm. Note=Nuclear after 9 hours of illumination (aftern
 days). Cytoplasmic when plant have been subsequently grown 16 hours in light and 5 hours in dark
 (early morning of long days)", citing PubMed 10998191, 17704763 and 21518052. So ZTL has a
 time-of-day-dependent nuclear pool, as well as its predominant cytosolic localization, where it
-binds GI [PMID:24004949 "the levels of ZTL, a cytosolic protein, help govern the abundance and
-distribution of GI in the cytosol and nucleus"]. Its substrates TOC1 and PRR5 are nuclear clock
+binds GI [source: PMID:24004949 "the levels of ZTL, a cytosolic protein, help govern the abundance and distribution of GI in the cytosol and nucleus"]. Its substrates TOC1 and PRR5 are nuclear clock
 proteins. The nucleus row is therefore correct but not the principal site of ZTL activity:
 KEEP_AS_NON_CORE. Cytoplasm stays the core location, and is proposed as a NEW row.
 
@@ -140,7 +132,7 @@ re-fetched with `just fetch-gene ARATH Q94BT6 --alias ZTL`; the folder name stay
 
 Why: F4KAN2 is an alternative gene model of the same locus (At5g57360), not a different gene.
 Q94BT6 is the reviewed entry, matches the cloned 609-aa ZEITLUPE polypeptide
-[PMID:10847686 "Map-based cloning of ZTL identified a novel 609 amino acid polypeptide"], and
+[source: PMID:10847686 "Map-based cloning of ZTL identified a novel 609 amino acid polypeptide"], and
 carries all of the experimental GOA annotations (46 rows from QuickGO on 2026-10-06, against 5
 electronic rows for F4KAN2).
 
@@ -168,16 +160,13 @@ former reviewer NEW rows are no longer needed, because Q94BT6 GOA already has th
 New decisions on Q94BT6 rows:
 - Protein binding with GIGANTEA (PMID:17704763) and CRY1 (PMID:11260718): REMOVE as
   uninformative; the GI interaction's functional content is captured by the GO:0009882 IDA row
-  from the same paper [PMID:17704763 "These data establish ZTL as a blue-light photoreceptor,
-  which facilitates its own stability through a blue-light-enhanced GI interaction"].
-- SCF ubiquitin ligase complex (IPI, IBA) ACCEPT [PMID:15447654 "demonstrates that ZTL can
-  assemble into an SCF complex in vivo"].
+  from the same paper [source: PMID:17704763 "These data establish ZTL as a blue-light photoreceptor, which facilitates its own stability through a blue-light-enhanced GI interaction"].
+- SCF ubiquitin ligase complex (IPI, IBA) ACCEPT [source: PMID:15447654 "demonstrates that ZTL can assemble into an SCF complex in vivo"].
 - SCF-dependent proteasomal ubiquitin-dependent protein catabolic process (IC PMID:14654842)
   ACCEPT and used in core_functions.
 - flower development (IMP), response to red light (IMP), entrainment of circadian clock by
   photoperiod (IMP): KEEP_AS_NON_CORE (indirect, clock-mediated effects)
-  [PMID:16428597 "ztl mutations affect both circadian and developmental responses to red light,
-  possibly through ZTL interaction with PHYTOCHROME B (PHYB)"].
+  [source: PMID:16428597 "ztl mutations affect both circadian and developmental responses to red light, possibly through ZTL interaction with PHYTOCHROME B (PHYB)"].
 
 ## 2026-10-06 — Catabolism rows narrowed to GO:0031146
 

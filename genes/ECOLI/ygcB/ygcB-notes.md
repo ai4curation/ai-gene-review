@@ -19,7 +19,7 @@ Deep research via the `deep-research` command was not possible in this environme
   the E. coli K-12 CRISPR/cas system "comprises eight cas genes: cas3 (predicted
   HD-nuclease fused to a DEAD-box helicase), five genes designated casABCDE, cas1
   (predicted integrase) (13), and the endoribonuclease gene cas2"
-  [PMID:18703739 "cas3 (predicted HD-nuclease fused to a DEAD-box helicase)"].
+  [source: PMID:18703739 "cas3 (predicted HD-nuclease fused to a DEAD-box helicase)"].
 
 This is the key fact for adjudicating the annotation set: the helicase half of Cas3 is a
 superfamily-2 (DEAD/DEAH-box-like) helicase module, which is what the InterPro and
@@ -34,45 +34,34 @@ interference. It is the destruction step of the type I-E system.
 - Genetic requirement: a strain expressing only Cascade is not protected, whereas
   "strains that expressed Cascade and Cas3 were much less sensitive to phage infection"
   and the resistance was lost without Cascade, "proving that both Cascade and Cas3 are
-  required in this process" [PMID:18703739 "strains that expressed Cascade and Cas3 were
-  much less sensitive to phage infection"], [PMID:18703739 "proving that both Cascade and
-  Cas3 are required in this process"].
+  required in this process" [source: PMID:18703739 "strains that expressed Cascade and Cas3 were much less sensitive to phage infection"], [source: PMID:18703739 "proving that both Cascade and Cas3 are required in this process"].
 - Cas3 acts downstream of crRNA-guided target recognition, not as part of it:
   "Assisted by the helicase Cas3, these mature CRISPR RNAs then serve as small guide RNAs
   that enable Cascade to interfere with virus proliferation."
-  [PMID:18703739 "Assisted by the helicase Cas3, these mature CRISPR RNAs then serve as
-  small guide RNAs that enable Cascade to interfere with virus proliferation."].
+  [source: PMID:18703739 "Assisted by the helicase Cas3, these mature CRISPR RNAs then serve as small guide RNAs that enable Cascade to interfere with virus proliferation."].
 - Recruitment is via the Cascade large subunit after target licensing:
-  [PMID:22521689 "After Cascade-mediated R loop formation, the Cse1 subunit recruits Cas3,
-  which catalyzes nicking of target DNA through its HD-nuclease domain."].
+  [source: PMID:22521689 "After Cascade-mediated R loop formation, the Cse1 subunit recruits Cas3, which catalyzes nicking of target DNA through its HD-nuclease domain."].
 - Point mutants in the HD domain lose immunity *in vivo*: H74A, D75A, K78A, K320N and
   D452N all give "Loss of CRISPR immunity to lambda DNA and of CRISPR-mediated plasmid
   curing" [file:ECOLI/ygcB/ygcB-uniprot.txt]. The helicase-motif mutant K320N "Nicks
   target plasmid DNA but does not degrade it", which separates the nicking step from the
   processive degradation step [file:ECOLI/ygcB/ygcB-uniprot.txt].
 - A mutant protein defective in the conserved motif raises phage sensitivity in vivo
-  [PMID:21699496 "Cells expressing the mutant Cas3 protein are more sensitive to plaque
-  formation by the phage λvir"].
+  [source: PMID:21699496 "Cells expressing the mutant Cas3 protein are more sensitive to plaque formation by the phage λvir"].
 
 ## The three demonstrated catalytic activities
 
 1. **Single-stranded DNA endonuclease (nicking).** The HD domain nicks the target.
-   [PMID:22521689 "After Cascade-mediated R loop formation, the Cse1 subunit recruits
-   Cas3, which catalyzes nicking of target DNA through its HD-nuclease domain."]
+   [source: PMID:22521689 "After Cascade-mediated R loop formation, the Cse1 subunit recruits Cas3, which catalyzes nicking of target DNA through its HD-nuclease domain."]
    In the direct assay on a partially single-stranded substrate,
-   [PMID:22521689 "reveals that Cas3 has endonuclease and 3′ to 5′ exonuclease activity
-   on the single stranded region of the DNA substrate"]. Cleavage is confined to the
+   [source: PMID:22521689 "reveals that Cas3 has endonuclease and 3′ to 5′ exonuclease activity on the single stranded region of the DNA substrate"]. Cleavage is confined to the
    single-stranded region, so `GO:0000014` (single-stranded DNA endonuclease activity) is
    exactly right and is not an over-call.
 
 2. **3′→5′ exonuclease on single-stranded DNA.** Same assay, same quote. The direction and
    the processivity are restated in the discussion
-   [PMID:22521689 "The exonucleolytic degradation of target DNA by Cas3 in the 3′ to 5′
-   direction is in line with the reported activities of the helicase MjaCas3′ and the
-   nuclease MjaCas3″"] and in the summary
-   [PMID:22521689 "Altogether, these data demonstrate that during type I CRISPR-interference
-   in E. coli target DNA recognition by Cascade is followed by Cas3-mediated DNA nicking
-   and progressive ATP-dependent degradation of target DNA in the 3′ to 5′ direction."].
+   [source: PMID:22521689 "The exonucleolytic degradation of target DNA by Cas3 in the 3′ to 5′ direction is in line with the reported activities of the helicase MjaCas3′ and the nuclease MjaCas3″"] and in the summary
+   [source: PMID:22521689 "Altogether, these data demonstrate that during type I CRISPR-interference in E. coli target DNA recognition by Cascade is followed by Cas3-mediated DNA nicking and progressive ATP-dependent degradation of target DNA in the 3′ to 5′ direction."].
    GOA records the generic `GO:0008296` (3'-5'-DNA exonuclease activity); GO also has
    `GO:0008310` single-stranded DNA 3'-5' DNA exonuclease activity, which is a descendant
    of `GO:0008296` (QuickGO ancestor query: GO:0008310 ancestors include GO:0008296) and
@@ -80,17 +69,12 @@ interference. It is the destruction step of the type I-E system.
    substantive refinement I propose on the function set.
 
 3. **ATP-dependent DNA/RNA (R-loop) helicase, plus ATP-independent annealing.**
-   [PMID:21699496 "purified E. coli Cas3 catalyses ATP-independent annealing of RNA with
-   DNA forming R-loops, hybrids of RNA base-paired into duplex DNA"] and
-   [PMID:21699496 "ATP abolishes Cas3 R-loop formation and instead powers Cas3 helicase
-   unwinding of the invading RNA strand of a model R-loop substrate"]. Magnesium is a
+   [source: PMID:21699496 "purified E. coli Cas3 catalyses ATP-independent annealing of RNA with DNA forming R-loops, hybrids of RNA base-paired into duplex DNA"] and
+   [source: PMID:21699496 "ATP abolishes Cas3 R-loop formation and instead powers Cas3 helicase unwinding of the invading RNA strand of a model R-loop substrate"]. Magnesium is a
    cofactor of the annealing reaction
-   [PMID:21699496 "R-loop formation by Cas3 requires magnesium as a co-factor and is
-   inactivated by mutagenesis of a conserved amino acid motif"]. The two activities work
+   [source: PMID:21699496 "R-loop formation by Cas3 requires magnesium as a co-factor and is inactivated by mutagenesis of a conserved amino acid motif"]. The two activities work
    together on the target:
-   [PMID:22521689 "The target is then progressively unwound and cleaved by the joint
-   ATP-dependent helicase activity and Mg(2+)-dependent HD-nuclease activity of Cas3,
-   leading to complete target DNA degradation and invader neutralization."].
+   [source: PMID:22521689 "The target is then progressively unwound and cleaved by the joint ATP-dependent helicase activity and Mg(2+)-dependent HD-nuclease activity of Cas3, leading to complete target DNA degradation and invader neutralization."].
 
    The substrate of the unwinding reaction is an RNA strand base-paired into duplex DNA —
    an RNA:DNA hybrid. `GO:0033677` "DNA/RNA helicase activity" is defined as "Unwinding of
@@ -115,8 +99,7 @@ and Cas3 is a Cas3-subfamily protein whose helicase module has been repurposed. 
 divergence is documented rather than assumed — `GO:0003724` requires "Unwinding of an RNA
 helix" (QuickGO), and neither primary paper reports Cas3 acting on an RNA duplex. What is
 reported is unwinding of the *RNA strand of an RNA:DNA hybrid*
-[PMID:21699496 "ATP abolishes Cas3 R-loop formation and instead powers Cas3 helicase
-unwinding of the invading RNA strand of a model R-loop substrate"], which is `GO:0033677`,
+[source: PMID:21699496 "ATP abolishes Cas3 R-loop formation and instead powers Cas3 helicase unwinding of the invading RNA strand of a model R-loop substrate"], which is `GO:0033677`,
 a sibling of `GO:0003724` under `GO:0004386` and not a descendant of it (QuickGO ancestor
 query on GO:0033677 returns GO:0004386, GO:0008094, GO:0008186, GO:0016853 — no
 GO:0003724). The right call is therefore `MODIFY` to the term for the reaction that was
@@ -144,9 +127,7 @@ same system, annotated from the very same papers, standing in the *same* role �
 participants in the three-stage CRISPR process. They all carry the term; Cas3 alone does
 not. And Cas3 unambiguously performs work in the process rather than merely being required
 for it: it is the enzyme that nicks, unwinds and degrades the target
-[PMID:22521689 "The target is then progressively unwound and cleaved by the joint
-ATP-dependent helicase activity and Mg(2+)-dependent HD-nuclease activity of Cas3, leading
-to complete target DNA degradation and invader neutralization."]. `GO:0099048` is also not
+[source: PMID:22521689 "The target is then progressively unwound and cleaved by the joint ATP-dependent helicase activity and Mg(2+)-dependent HD-nuclease activity of Cas3, leading to complete target DNA degradation and invader neutralization."]. `GO:0099048` is also not
 redundant with `GO:0051607`: QuickGO ancestor queries show the two are independent
 branches under `GO:0006952` (GO:0099048 sits under GO:0098542/GO:0099046; GO:0051607 under
 GO:0009615), neither being an ancestor of the other. This is a genuine curation gap and the

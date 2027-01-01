@@ -15,7 +15,7 @@ isolated Complex I deficiency.
 ## Structural / domain evidence (from UniProt A1L188)
 
 - 74 aa; CHCH domain (residues 22–69) with two Cx9C motifs (25–35, 51–61) and two disulfide
-  bonds (25↔61, 35↔51). [file:human/NDUFAF8/NDUFAF8-uniprot.txt "DOMAIN 22..69 /note=\"CHCH\""]
+  bonds (25↔61, 35↔51). [source: file:human/NDUFAF8/NDUFAF8-uniprot.txt "DOMAIN 22..69 /note= ... CHCH"]
 - Keyword "Disulfide bond"; the twin-Cx9C/CHCH architecture is the hallmark of a MIA40/CHCHD4
   disulfide-relay import substrate.
 - No enzymatic/EC annotation; despite the RecName "NADH dehydrogenase [ubiquinone] 1 alpha

@@ -19,8 +19,7 @@ based on the 17 cached GOA publications (11 full text, 6 abstract-only).
   `interpro/panther/PTHR10623/PTHR10623-paint.tsv`). Eb1 (FB:FBgn0027066) is itself an
   experimental seed for GO:0051010 microtubule plus-end binding and GO:0051225 spindle assembly.
 - The functions treated as core are all shown experimentally in Drosophila: plus-end comets
-  [PMID:12213835 "Dm EB1 staining clearly coincided with individual microtubules and exhibited a
-  comet-like gradient of staining"], loss of dynamics after RNAi [PMID:12213835], recruitment of
+  [source: PMID:12213835 "Dm EB1 staining clearly coincided with individual microtubules and exhibited a comet-like gradient of staining"], loss of dynamics after RNAi [PMID:12213835], recruitment of
   Sentin [PMID:21646401], Shot [PMID:15699215] and CLIP-190 [PMID:16105886], and spindle
   defects [PMID:12213835].
 - Not established in flies: the cargo-binding crystal structure and mutagenesis in PMID:15699215
@@ -37,8 +36,7 @@ based on the 17 cached GOA publications (11 full text, 6 abstract-only).
 - MARK_AS_OVER_ANNOTATED (organismal or indirect phenotypes): sensory perception of sound,
   locomotory behavior, flight behavior, wound healing, melanotic encapsulation, and pseudocleavage.
   For pseudocleavage, the authors themselves argue that the defects are secondary to spindle
-  disruption [PMID:19279137 "these caps were associated with, and might be the result of, severe
-  spindle disruptions"].
+  disruption [source: PMID:19279137 "these caps were associated with, and might be the result of, severe spindle disruptions"].
 - REMOVE: the three GO:0005515 protein binding rows (Shot, DIA, CG32371), under the protein-binding
   policy.
 

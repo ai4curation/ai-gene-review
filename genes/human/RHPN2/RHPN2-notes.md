@@ -15,14 +15,11 @@ papers: PMID:12221077, 12473120, 17054945, 15767687, 22445486 (full text), 23774
 
 ### Experimentally established for RHPN2 (human protein unless stated)
 - Rho binding: nucleotide-independent RhoA binding by GST capture; E58/N59 mutation abolishes it
-  [PMID:12221077 "Glutathione S-transferase-capture experiments revealed that Rhophilin-1 and
-  Rhophilin-2 interacted with both GDP- and GTP-bound RhoA in vitro"]. GTP-RhoB-selective binding
-  by Y2H/co-IP [PMID:12473120 "p76RBE is a specific binding protein of RhoB and binds selectively
-  to the GTP-bound form of this small GTPase"]. The two studies disagree about RhoA.
+  [source: PMID:12221077 "Glutathione S-transferase-capture experiments revealed that Rhophilin-1 and Rhophilin-2 interacted with both GDP- and GTP-bound RhoA in vitro"]. GTP-RhoB-selective binding
+  by Y2H/co-IP [source: PMID:12473120 "p76RBE is a specific binding protein of RhoB and binds selectively to the GTP-bound form of this small GTPase"]. The two studies disagree about RhoA.
 - Stress fibres: overexpression in HeLa dissolves stress fibres, which needs the BRO1 and PDZ
   domains; RhoA-GTP rises rather than falls [PMID:12221077]. Confirmed in HeLa cells, where the
-  PDZ lipid-binding mutants K576/K579 are inactive [PMID:22445486 "both mutations abrogated the
-  activity of rhophilin-2 to disassemble stress fibers"]. Both are overexpression studies.
+  PDZ lipid-binding mutants K576/K579 are inactive [source: PMID:22445486 "both mutations abrogated the activity of rhophilin-2 to disassemble stress fibers"]. Both are overexpression studies.
 - Lipid binding: the PDZ domain binds anionic lipids non-specifically [PMID:22445486].
 - Localization: cytoplasmic and perinuclear, at the plasma membrane via the PDZ domain, and
   recruited by activated RhoB to CD63+ late endosomes in a BRO1-dependent way [PMID:12473120,

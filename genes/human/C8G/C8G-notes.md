@@ -2,13 +2,13 @@
 
 C8 gamma is the one subunit of the six whose contribution is not required. Reconstitution
 against Gram-negative bacteria shows it enhances killing without being needed for it
-[PMID:12413696 "(4) C8 gamma enhances, but is not required for C8 bactericidal activity."],
+[source: PMID:12413696 "(4) C8 gamma enhances, but is not required for C8 bactericidal activity."],
 and the same was already known for haemolysis
-[PMID:12413696 "These studies also determined that C8 gamma is not required for expression of MAC hemolytic activity."].
+[source: PMID:12413696 "These studies also determined that C8 gamma is not required for expression of MAC hemolytic activity."].
 Structurally it is real and well placed: one copy sits on the interior of the rim
-[PMID:26841837 "The globular density for C8γ on the interior of the rim demonstrates that one C8 heterotrimer is present and confirms the orientation of the disulfide-linked C8α CDC/MACPF."],
+[source: PMID:26841837 "The globular density for C8γ on the interior of the rim demonstrates that one C8 heterotrimer is present and confirms the orientation of the disulfide-linked C8α CDC/MACPF."],
 wedged between C5b8 and the C9 ring, where it braces the barrel
-[PMID:30552328 "Together with C8γ, wedged between C5b8 and C9, this scaffold provides a structural support that maintains the curvature of an otherwise unsupported tall and flexible giant β-barrel pore."].
+[source: PMID:30552328 "Together with C8γ, wedged between C5b8 and C9, this scaffold provides a structural support that maintains the curvature of an otherwise unsupported tall and flexible giant β-barrel pore."].
 
 This review therefore accepts complex membership and complement activation as core for
 C8G, but keeps its pore-channel contribution and its role in killing as non-core, and

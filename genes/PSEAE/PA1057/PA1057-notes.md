@@ -14,39 +14,24 @@ scanned PDF with no text. The same paper also seeds the subunit C IBD
   12-30, 36-57, 69-88). InterPro IPR002758 Cation_antiport_E; Pfam PF01899
   (MNHE); PANTHER PTHR34584:SF1 [file:PSEAE/PA1057/PA1057-uniprot.txt].
 - Fourth gene of the six-gene sha cluster PA1054-PA1059 (shaABCDEFG with
-  shaA and shaB fused in Gram-negative Mrp operons [PMID:29218041 "in which
-  it appears that the mrpA gene is fused with the mrpB gene encoding a fusion
-  protein"]). By gene order and family, PA1057 = ShaE (MrpE); the abstract
+  shaA and shaB fused in Gram-negative Mrp operons [source: PMID:29218041 "in which it appears that the mrpA gene is fused with the mrpB gene encoding a fusion protein"]). By gene order and family, PA1057 = ShaE (MrpE); the abstract
   names only PA1054 explicitly, so the mapping is an inference.
 
 ### What PMID:16030218 shows
 
 - Whole-cluster complementation of E. coli TO114, lost when PA1054 is deleted
-  [PMID:16030218 "The gene cluster PA1054 to PA1059, but not the cluster with
-  a deletion of PA1054, complemented a growth defect in the presence of 0.2 M
-  NaCl and a defect in Na+/H+ antiport activity of the Escherichia coli TO114
-  mutant lacking the three major Na+/H+ antiporters"].
-- The abstract reports disruption of PA1054 only [PMID:16030218 "We disrupted PA1054 (a shaA
-  homologue gene) and determined its effect on Na+ tolerance during growth,
-  Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1057 mutant (full text not read).
+  [source: PMID:16030218 "The gene cluster PA1054 to PA1059, but not the cluster with a deletion of PA1054, complemented a growth defect in the presence of 0.2 M NaCl and a defect in Na+/H+ antiport activity of the Escherichia coli TO114 mutant lacking the three major Na+/H+ antiporters"].
+- The abstract reports disruption of PA1054 only [source: PMID:16030218 "We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice."]. The abstract describes no PA1057 mutant (full text not read).
 
 ### MrpE in the family
 
 - Needed for normal membrane levels of other subunits and for complex
-  formation in B. pseudofirmus [PMID:20624916 "The results extended
-  indications that MrpE is required for normal membrane levels of other Mrp
-  proteins and for complex formation."]. MrpE-T113Y abolishes antiport and
-  complex [PMID:29218041 "In category 1, MrpD-D75A, MrpD-R258A, MrpE-T113Y,
-  and MrpF-D32A were studied, and their Na+/H+ antiport activity was found to
-  be completely lost, with no Mrp complex detected."].
+  formation in B. pseudofirmus [source: PMID:20624916 "The results extended indications that MrpE is required for normal membrane levels of other Mrp proteins and for complex formation."]. MrpE-T113Y abolishes antiport and
+  complex [source: PMID:29218041 "In category 1, MrpD-D75A, MrpD-R258A, MrpE-T113Y, and MrpF-D32A were studied, and their Na+/H+ antiport activity was found to be completely lost, with no Mrp complex detected."].
 - But in B. subtilis MrpE was reported dispensable for ion transport
-  [PMID:29218041 "However, in B. subtilis, it was reported that MrpE is
-  dispensable for ion transport activity"].
+  [source: PMID:29218041 "However, in B. subtilis, it was reported that MrpE is dispensable for ion transport activity"].
 - Structure: two short TMHs plus a cytoplasmic domain; one model has Na+
-  entering via MrpE [PMID:36241630 "Steiner and Sazanov propose that
-  trans-membrane proton transfer is carried out by the MrpA and MrpD subunits
-  while sodium is taken up from the cytoplasm by MrpE and released to the
-  periplasm at the interface of MrpA, MrpC, and MrpD"].
+  entering via MrpE [source: PMID:36241630 "Steiner and Sazanov propose that trans-membrane proton transfer is carried out by the MrpA and MrpD subunits while sodium is taken up from the cytoplasm by MrpE and released to the periplasm at the interface of MrpA, MrpC, and MrpD"].
 
 ### Annotation decisions (summary)
 

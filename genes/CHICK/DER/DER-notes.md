@@ -10,15 +10,15 @@ the UniProt record.
 
 ### Experimental evidence in chicken (native enzyme, liver)
 - Purified and crystallised from chicken liver; tetramer of ~22 kDa subunits; contains
-  bound NADP+ [PMID:7358641 "The enzyme was found to contain up to 3 molecules of NADP+ per enzyme"].
-- Activity: [PMID:7358641 "The enzyme was shown to catalyze the reduction of D-erythrulose to D-threitol with the concomitant oxidation of NAD(P)H to NAD(P)+, and was highly specific to D-erythrulose with an apparent Km of 0.38 mM"];
+  bound NADP+ [source: PMID:7358641 "The enzyme was found to contain up to 3 molecules of NADP+ per enzyme"].
+- Activity: [source: PMID:7358641 "The enzyme was shown to catalyze the reduction of D-erythrulose to D-threitol with the concomitant oxidation of NAD(P)H to NAD(P)+, and was highly specific to D-erythrulose with an apparent Km of 0.38 mM"];
   NADPH preferred over NADH (Km 7.9 uM vs 67 uM).
-- Also reduces alpha-diketones such as diacetyl [PMID:9538249 "it can catalyze reduction of not only D-erythrulose but also such diketones as diacetyl"].
+- Also reduces alpha-diketones such as diacetyl [source: PMID:9538249 "it can catalyze reduction of not only D-erythrulose but also such diketones as diacetyl"].
   Diacetyl -> acetoin is a ketone -> secondary alcohol reduction, i.e. GO:0004090 carbonyl
   reductase (NADPH) activity (def: "a secondary alcohol + NADP+ = a ketone + H+ + NADPH").
   Acetoin stereochemistry is not stated in the abstract, so the stereo-specific diacetyl
   reductase terms are not proposed.
-- Kidney and liver predominant [PMID:9538249 "D-Erythrulose reductase was predominantly located in the kidney and the liver of the chicken"].
+- Kidney and liver predominant [source: PMID:9538249 "D-Erythrulose reductase was predominantly located in the kidney and the liver of the chicken"].
 - cDNA cloned from liver; 246 aa; identity of cDNA with the purified enzyme anchored by
   peptide sequencing (UniProt RP line: protein sequence of 32-56, 175-193, 211-225)
   [PMID:12200544]. >60% identity to mouse tetrameric lung carbonyl reductase (Cbr2), but

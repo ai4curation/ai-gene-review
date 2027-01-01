@@ -16,34 +16,24 @@ RGD and 6 to the fly IMP. Only the two IMPs are experimental.
 ## What the gene is
 
 TAF10 is a small histone-fold protein shared between TFIID and SAGA
-[PMID:28893950 "Among the metazoan TAFs, TAF9, TAF10 and TAF12 are also shared by
-Spt-Ada-Gcn5-acetyl transferase (SAGA) complex"]. It has no catalytic activity; it is
+[source: PMID:28893950 "Among the metazoan TAFs, TAF9, TAF10 and TAF12 are also shared by Spt-Ada-Gcn5-acetyl transferase (SAGA) complex"]. It has no catalytic activity; it is
 an interface
-[PMID:28893950 "TAF10 does not exhibit any enzymatic activity but serves as an
-interface allowing interaction with other TAFs"], dimerising through its histone fold
-[PMID:28893950 "TAF10 heterodimerizes with TAF3 or TAF8 within TFIID and with
-SUPT7L/ST65G within SAGA"]. The same pairings carry it into the nucleus, since it has
+[source: PMID:28893950 "TAF10 does not exhibit any enzymatic activity but serves as an interface allowing interaction with other TAFs"], dimerising through its histone fold
+[source: PMID:28893950 "TAF10 heterodimerizes with TAF3 or TAF8 within TFIID and with SUPT7L/ST65G within SAGA"]. The same pairings carry it into the nucleus, since it has
 no NLS of its own
-[PMID:28893950 "Nuclear import of TAF10 is absolutely dependent on heterodimerization
-with its partners since TAF10 does not have a nuclear localization signal (NLS)"].
+[source: PMID:28893950 "Nuclear import of TAF10 is absolutely dependent on heterodimerization with its partners since TAF10 does not have a nuclear localization signal (NLS)"].
 
 The TAF8 pairing happens co-translationally, with TAF10 as the active partner
-[PMID:30988355 "these results suggest that mature TAF10 binds to the polysome-bound
-nascent TAF8 protein, and that the respective N- (in TAF8) and C-terminal (in TAF10)
-HFDs are driving co-translational dimerization"], and TAF10 is needed for its partners
+[source: PMID:30988355 "these results suggest that mature TAF10 binds to the polysome-bound nascent TAF8 protein, and that the respective N- (in TAF8) and C-terminal (in TAF10) HFDs are driving co-translational dimerization"], and TAF10 is needed for its partners
 to survive at all
-[PMID:39352809 "TAF10 depletion resulted in the loss of SUPT7L expression (Figure 2A),
-indicating that TAF10 is required for the stability of its two HFD partners, TAF8 and
-SUPT7L"].
+[source: PMID:39352809 "TAF10 depletion resulted in the loss of SUPT7L expression (Figure 2A), indicating that TAF10 is required for the stability of its two HFD partners, TAF8 and SUPT7L"].
 
 ## The disputed row: GO:0036285 SAGA complex assembly (IMP, PMID:28893950)
 
 The row's own evidence is strong but of the shape the 2018 cleanup threads warned
 about (go-annotation 2213: "It doesn't mean that that subunit assembles it") — the
 complex is absent in the mutant
-[PMID:28893950 "In both mutant TRRAP (Fig. 3B) and SUPT3 (Fig. 3C) IP, we observed a
-dramatic reduction in the amount of SAGA subunits co-immunoprecipitated, clearly
-showing a defect in the assembly of SAGA."].
+[source: PMID:28893950 "In both mutant TRRAP (Fig. 3B) and SUPT3 (Fig. 3C) IP, we observed a dramatic reduction in the amount of SAGA subunits co-immunoprecipitated, clearly showing a defect in the assembly of SAGA."].
 
 The row is nevertheless kept (`ACCEPT`), for two reasons.
 
@@ -64,9 +54,7 @@ subunit distinction), and the final comment does not say which test was applied.
 engages the nascent TAF8 chain (a defined step in an ordered pathway) and its
 depletion abolishes SUPT7L, its histone-fold partner in the SAGA core octamer. The SAGA assembly defect has since been
 reproduced in mouse ESCs
-[PMID:39352809 "Immunoprecipitation coupled with mass spectrometry (IP-MS) using
-antibodies against SUPT20H, a core SAGA subunit, confirmed that SAGA is not assembled
-in the absence of TAF10 and/or SUPT7L"].
+[source: PMID:39352809 "Immunoprecipitation coupled with mass spectrometry (IP-MS) using antibodies against SUPT20H, a core SAGA subunit, confirmed that SAGA is not assembled in the absence of TAF10 and/or SUPT7L"].
 
 Weak links, recorded in the row and in `suggested_experiments`: the co-translational
 demonstration is for TAF8 (so for TFIID), while for SUPT7L the evidence is loss of the
@@ -107,12 +95,8 @@ the underlying consortium decision is cited with them.
   over-annotated — nothing puts TAF10 in the acetyl-transfer chemistry. The
   `GO:0016251` general-initiation-factor rows are kept, because TAF10's own part *is*
   in the mechanism that term names: SETD7 methylation raises its Pol II affinity
-  [PMID:15099517 "Methylated TAF10 has an increased affinity for RNA polymerase II,
-  pointing to a direct role of this modification in preinitiation complex
-  formation."], and its depletion costs Pol II pausing
-  [PMID:39352809 "These partial complexes support TBP recruitment at promoters and
-  nascent Pol II transcription at most genes early after depletion, but importantly,
-  TAF10 is necessary for efficient Pol II pausing."].
+  [source: PMID:15099517 "Methylated TAF10 has an increased affinity for RNA polymerase II, pointing to a direct role of this modification in preinitiation complex formation."], and its depletion costs Pol II pausing
+  [source: PMID:39352809 "These partial complexes support TBP recruitment at promoters and nascent Pol II transcription at most genes early after depletion, but importantly, TAF10 is necessary for efficient Pol II pausing."].
 
 ## Phenotype rows: three downgrades
 
@@ -121,12 +105,11 @@ The conditional-knockout rows from PMID:28893950 are mostly kept as non-core
 
 - **`GO:0001756` somitogenesis** — the paper's title says the complexes are
   *dispensable* for early somitogenesis, and the quantitative result is
-  [PMID:28893950 "Although no significant statistical differences could be detected,
-  mutant embryos tend to have half a somite less than the other genotypes."], with
+  [source: PMID:28893950 "Although no significant statistical differences could be detected, mutant embryos tend to have half a somite less than the other genotypes."], with
   segmentation markers unaffected. Marked over-annotated.
 - **`GO:0001892` embryonic placenta development** and **`GO:1905069` allantois
   development** — the only statement in the source is
-  [PMID:28893950 "and a degeneration of the allantois and placenta (data not shown)"].
+  [source: PMID:28893950 "and a degeneration of the allantois and placenta (data not shown)"].
   No figure, markers or counts. Marked over-annotated, with an experiment suggested to
   settle it either way.
 - `GO:0006915` apoptotic process is also over-annotated: death of cells deprived of an

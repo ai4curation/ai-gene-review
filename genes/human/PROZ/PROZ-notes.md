@@ -16,15 +16,10 @@ Protein Z has the architecture of a vitamin K-dependent coagulation protease —
 two EGF-like domains, peptidase S1 domain (175-400) — and none of the activity. UniProt
 says so in a CAUTION, which is the kind of statement that settles a review:
 
-[UniProtKB:P22891 "CAUTION: Although related to peptidase S1 family vitamin K-dependent
-clotting factors, it has lost two of the essential catalytic residues and therefore lacks
-protease activity."]
+[source: file:human/PROZ/PROZ-uniprot.txt "CAUTION: Although related to peptidase S1 family vitamin K-dependent clotting factors, it has lost two of the essential catalytic residues and therefore lacks protease activity."]
 
 The record carries **no `ACT_SITE` features at all**, unlike every genuine protease in the
-family. What it actually does is act as a cofactor: [UniProtKB:P22891 "FUNCTION: Appears to
-assist hemostasis by binding thrombin and promoting its association with phospholipid
-vesicles. Inhibits activity of the coagulation protease factor Xa in the presence of
-SERPINA10, calcium and phospholipids."]
+family. What it actually does is act as a cofactor: [source: file:human/PROZ/PROZ-uniprot.txt "FUNCTION: Appears to assist hemostasis by binding thrombin and promoting its association with phospholipid vesicles. Inhibits activity of the coagulation protease factor Xa in the presence of SERPINA10, calcium and phospholipids."]
 
 GOA nevertheless annotates `GO:0004252` serine-type endopeptidase activity and `GO:0006508`
 proteolysis, each by IBA and by InterPro2GO.
@@ -91,9 +86,7 @@ a catalytic-domain signature will misfire on every pseudoenzyme in the family.
 `GO:0007596` blood coagulation is **kept as non-core** rather than corrected laterally,
 which is a deliberate departure from how the fibrinolysis batch handled the equivalent rows.
 Protein Z's effect is anticoagulant, so a signed term would be the negative one — but this row's own evidence does not establish a direction, which is the test the project sets for a
-MODIFY's replacement. The curated function asserts both directions at once: protein Z [UniProtKB:P22891 "FUNCTION: Appears to assist hemostasis by binding thrombin
-and promoting its association with phospholipid vesicles"] (pro-coagulant) and [UniProtKB:P22891 "Inhibits
-activity of the coagulation protease factor Xa in the presence of SERPINA10, calcium and phospholipids"]
+MODIFY's replacement. The curated function asserts both directions at once: protein Z [source: file:human/PROZ/PROZ-uniprot.txt "FUNCTION: Appears to assist hemostasis by binding thrombin and promoting its association with phospholipid vesicles"] (pro-coagulant) and [source: file:human/PROZ/PROZ-uniprot.txt "Inhibits activity of the coagulation protease factor Xa in the presence of SERPINA10, calcium and phospholipids"]
 (anticoagulant). It is the pro-haemostatic half that makes the sign indeterminate, so neither
 signed term is the replacement. (Correction, 2026-12-27: this sentence previously gave two other tests - that the gene has no signed
 row to point at, and that no asserted replacement in this review reaches it. Both are superseded; the review file

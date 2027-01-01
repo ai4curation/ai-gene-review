@@ -12,7 +12,7 @@
 - Core: NPC basket scaffold (structural constituent of nuclear pore); SAC spatial regulator (Mad1 docking
   at NPC, Mad2/Mps1 kinetochore recruitment, spindle matrix); attenuator of MSL-dependent X transcription.
 - Indirect mitotic phenotypes marked over-annotated: spindle elongation and metaphase plate congression
-  defects are rescued by delaying anaphase with MG132 [PMID:19273613 "We found no difference in half-spindle elongation velocity between Mtor RNAi (0.7 ± 0.1 µm/min) and control cells (0.7 ± 0.2 µm/min) treated with MG132"].
+  defects are rescued by delaying anaphase with MG132 [source: PMID:19273613 "We found no difference in half-spindle elongation velocity between Mtor RNAi (0.7 ± 0.1 µm/min) and control cells (0.7 ± 0.2 µm/min) treated with MG132"].
 - Reduced mitotic index after RNAi (PMID:15356261) was annotated as positive regulation of mitotic
   nuclear division / cell division; later work explains it as faster, checkpoint-weakened mitosis.
 - NOT regulation of chromosome segregation (FlyBase, PMID:19273613) conflicts logically with SAC

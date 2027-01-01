@@ -12,25 +12,25 @@ make KatG a central component of the cellular defense against oxidative/H2O2 str
 
 ## Provenance (verbatim)
 
-- FUNCTION: [UniProt "Bifunctional enzyme with both catalase and broad-spectrum"] /
-  [UniProt "peroxidase activity."]
-- CATALYTIC ACTIVITY (peroxidatic): [UniProt "Reaction=H2O2 + AH2 = A + 2 H2O"]
-- CATALYTIC ACTIVITY (catalatic): [UniProt "Reaction=2 H2O2 = O2 + 2 H2O"]
-- EC number: [UniProt "EC=1.11.1.21"]
-- COFACTOR: [UniProt "Name=heme b; Xref=ChEBI:CHEBI:60344"] with
-  [UniProt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per dimer."]
+- FUNCTION: [source: file:PSEPK/katG/katG-uniprot.txt "Bifunctional enzyme with both catalase and broad-spectrum"] (UniProt) /
+  [source: file:PSEPK/katG/katG-uniprot.txt "peroxidase activity."] (UniProt)
+- CATALYTIC ACTIVITY (peroxidatic): [source: file:PSEPK/katG/katG-uniprot.txt "Reaction=H2O2 + AH2 = A + 2 H2O"] (UniProt)
+- CATALYTIC ACTIVITY (catalatic): [source: file:PSEPK/katG/katG-uniprot.txt "Reaction=2 H2O2 = O2 + 2 H2O"] (UniProt)
+- EC number: [source: file:PSEPK/katG/katG-uniprot.txt "EC=1.11.1.21"] (UniProt)
+- COFACTOR: [source: file:PSEPK/katG/katG-uniprot.txt "Name=heme b; Xref=ChEBI:CHEBI:60344"] (UniProt) with
+  [source: file:PSEPK/katG/katG-uniprot.txt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per dimer."] (UniProt)
 - Heme iron ligation: BINDING residue 285 is the
-  [UniProt "axial binding residue"] for the heme b Fe.
-- Active site: [UniProt "ACT_SITE        91"] noted as
-  [UniProt "Proton acceptor"].
-- SUBUNIT: [UniProt "Homodimer or homotetramer."]
-- PTM / Trp-Tyr-Met crosslink: [UniProt "Formation of the three residue Trp-Tyr-Met cross-link is important"]
-  / [UniProt "for the catalase, but not the peroxidase activity of the enzyme."]
+  [source: file:PSEPK/katG/katG-uniprot.txt "axial binding residue"] (UniProt) for the heme b Fe.
+- Active site: [source: file:PSEPK/katG/katG-uniprot.txt "ACT_SITE 91"] (UniProt) noted as
+  [source: file:PSEPK/katG/katG-uniprot.txt "Proton acceptor"] (UniProt).
+- SUBUNIT: [source: file:PSEPK/katG/katG-uniprot.txt "Homodimer or homotetramer."] (UniProt)
+- PTM / Trp-Tyr-Met crosslink: [source: file:PSEPK/katG/katG-uniprot.txt "Formation of the three residue Trp-Tyr-Met cross-link is important"] (UniProt)
+  / [source: file:PSEPK/katG/katG-uniprot.txt "for the catalase, but not the peroxidase activity of the enzyme."] (UniProt)
   This signature covalent crosslink (residues 90/244/270) is the hallmark of the
   catalase-peroxidase subfamily and is required specifically for catalatic turnover.
-- SIMILARITY: [UniProt "Belongs to the peroxidase family. Peroxidase/catalase"] /
-  [UniProt "subfamily."]
-- Keywords: [UniProt "Heme; Hydrogen peroxide; Iron; Metal-binding; Oxidoreductase; Peroxidase;"]
+- SIMILARITY: [source: file:PSEPK/katG/katG-uniprot.txt "Belongs to the peroxidase family. Peroxidase/catalase"] (UniProt) /
+  [source: file:PSEPK/katG/katG-uniprot.txt "subfamily."] (UniProt)
+- Keywords: [source: file:PSEPK/katG/katG-uniprot.txt "Heme; Hydrogen peroxide; Iron; Metal-binding; Oxidoreductase; Peroxidase;"] (UniProt)
 
 ## Annotation assessment notes
 

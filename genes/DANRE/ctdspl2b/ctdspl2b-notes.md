@@ -11,8 +11,8 @@
 
 ## Key mammalian evidence (see ctdspl2a-notes.md)
 
-- [PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
-- [PMID:28851713 "In this study, we discovered a nuclear phosphatase, SCP4/CTDSPL2 (SCP4), that dephosphorylated FoxO1/3a and promoted FoxO1/3a transcription activity."]
+- [source: PMID:26920047 "SCP4 exhibited Ser5-preferential CTD phosphatase activity in vitro, while small interfering RNA-mediated SCP4 knockdown in HeLa cells increased phosphorylation levels of Pol II at Ser5 and Ser7, but not at Ser2."]
+- [source: PMID:28851713 "In this study, we discovered a nuclear phosphatase, SCP4/CTDSPL2 (SCP4), that dephosphorylated FoxO1/3a and promoted FoxO1/3a transcription activity."]
 
 ## My analysis (file:DANRE/ctdspl2a/ctdspl2a-bioinformatics/RESULTS.md)
 

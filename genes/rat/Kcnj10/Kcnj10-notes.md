@@ -11,8 +11,7 @@
   19665991, 17942730, 26546361, 31736353.
 - PMID:19665991 (Shang et al. 2009) is about Xenopus tropicalis Kir5.1 but uses rat Kir4.1
   as a reference throughout: rat Kir4.1 homomers give inward rectifier currents, rat
-  Kir4.1/Kir5.1 tandems give heteromeric channels with sublevels [PMID:19665991 "Fig. 2C shows
-  that ratKir4.1/XtKir5.1 heteromeric channels also exhibited markedly long S1 sublevels"].
+  Kir4.1/Kir5.1 tandems give heteromeric channels with sublevels [source: PMID:19665991 "Fig. 2C shows that ratKir4.1/XtKir5.1 heteromeric channels also exhibited markedly long S1 sublevels"].
   It supports the core MF; not in GOA.
 
 ### Decisions
@@ -25,7 +24,7 @@
 - GO:0005515 MLC1 pull-down: REMOVE per protein-binding policy.
 - GO:0098793 presynapse IEA: REMOVE. Derived by inter-ontology logic from glutamate reuptake,
   itself an indirect annotation; Kir4.1 is glial (astrocytes, oligodendrocytes, Mueller cells)
-  [PMID:15310750 "Kir4.1/5.1 and Kir4.1 expression appeared to occur only in astrocytes"].
+  [source: PMID:15310750 "Kir4.1/5.1 and Kir4.1 expression appeared to occur only in astrocytes"].
 - Glutamate uptake rows (IMP rat, ISO mouse): MARK_AS_OVER_ANNOTATED. Kir4.1 does not move
   glutamate; the effect is through membrane hyperpolarisation driving EAATs, which the
   authors themselves say.

@@ -11,11 +11,11 @@ read as abstracts.
 ### Literature
 
 - Two NRPS modules (C-A-PCP x2) plus a C-terminal thioesterase (PF00975), PTHR45527.
-- [PMID:15271355 "PvdD, a nonribosomal peptide synthetase (NRPS) of Pseudomonas aeruginosa PAO1, incorporates two L-threonines into the siderophore pyoverdine."]
-- [PMID:15271355 "A pvdD mutant did not synthesize pyoverdine and lacked a high Mr iron-regulated cytoplasmic protein (IRCP)."]
-- [PMID:12700264 "L-Threonine, one of the amino acid residues in pyoverdine(PAO), was an effective substrate for the recombinant protein in ATP-PP(i) exchange assays, showing that PvdD has peptide synthetase activity."]
+- [source: PMID:15271355 "PvdD, a nonribosomal peptide synthetase (NRPS) of Pseudomonas aeruginosa PAO1, incorporates two L-threonines into the siderophore pyoverdine."]
+- [source: PMID:15271355 "A pvdD mutant did not synthesize pyoverdine and lacked a high Mr iron-regulated cytoplasmic protein (IRCP)."]
+- [source: PMID:12700264 "L-Threonine, one of the amino acid residues in pyoverdine(PAO), was an effective substrate for the recombinant protein in ATP-PP(i) exchange assays, showing that PvdD has peptide synthetase activity."]
   The abstract describes only the purified first module, no mutant.
-- [PMID:9770291 "lasR mutants were not altered with respect to expression of the pvdD gene involved in the synthesis of the peptide portion of pyoverdine"]
+- [source: PMID:9770291 "lasR mutants were not altered with respect to expression of the pvdD gene involved in the synthesis of the peptide portion of pyoverdine"]
   pvdD is an expression read-out in this quorum-sensing paper.
 
 ### Decisions

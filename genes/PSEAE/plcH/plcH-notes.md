@@ -3,36 +3,21 @@
 ## Summary of the literature
 
 PlcH (PHLC_PSEAE, reviewed) is a 730-residue precursor with a 38-residue signal peptide and a
-mature chain 39-730. UniProt: [file:PSEAE/plcH/plcH-uniprot.txt "Hydrolyzes sphingomyelin in
-addition to phosphatidylcholine."] and "Predicted to be exported by the Tat system". PANTHER places
+mature chain 39-730. UniProt: [source: file:PSEAE/plcH/plcH-uniprot.txt "Hydrolyzes sphingomyelin in addition to phosphatidylcholine."] and "Predicted to be exported by the Tat system". PANTHER places
 it in PTHR31956 (non-specific phospholipase C-related), with the plant NPC enzymes and the
 *M. tuberculosis* PlcA-D proteins — the superfamily the 2002 paper names.
 
 Primary data:
 
-1. Stonehouse et al. 2002 [PMID:12410824], abstract read. [PMID:12410824 "In this report we
-   describe the 1,500-fold purification and characterization of the haemolytic phospholipase C
-   (PLC) of Pseudomonas aeruginosa"]; the enzyme purifies as a 1:1 PlcH-PlcR2 heterodimer;
-   [PMID:12410824 "PlcHR2 is only active on choline-containing phospholipids. It is equally
-   active on phosphatidylcholine (PC) and sphingomyelin (SM) and is able to hydrolyse
-   plasmenylcholine phospholipids (plasmalogens)"]; and on haemolysis, [PMID:12410824 "While
-   calcium has no detectable effect on enzymatic activity, it inhibits the haemolytic activity of
-   PlcHR2"] — i.e. haemolysis by the purified enzyme was measured.
-2. Ostroff, Vasil & Vasil 1990 [PMID:2120196], abstract read: [PMID:2120196 "PLC-H hydrolyzes
-   sphingomyelin in addition to phosphatidylcholine"], while PLC-N also acts on
+1. Stonehouse et al. 2002 [PMID:12410824], abstract read. [source: PMID:12410824 "In this report we describe the 1,500-fold purification and characterization of the haemolytic phospholipase C (PLC) of Pseudomonas aeruginosa"]; the enzyme purifies as a 1:1 PlcH-PlcR2 heterodimer;
+   [source: PMID:12410824 "PlcHR2 is only active on choline-containing phospholipids. It is equally active on phosphatidylcholine (PC) and sphingomyelin (SM) and is able to hydrolyse plasmenylcholine phospholipids (plasmalogens)"]; and on haemolysis, [source: PMID:12410824 "While calcium has no detectable effect on enzymatic activity, it inhibits the haemolytic activity of PlcHR2"] — i.e. haemolysis by the purified enzyme was measured.
+2. Ostroff, Vasil & Vasil 1990 [PMID:2120196], abstract read: [source: PMID:2120196 "PLC-H hydrolyzes sphingomyelin in addition to phosphatidylcholine"], while PLC-N also acts on
    phosphatidylserine. This is the paper behind the PseudoCAP GO:0016298 lipase row.
 3. Luberto et al. 2003 [PMID:12799377], abstract read: SM synthase activity is secreted
-   [PMID:12799377 "SM synthase-like activity was found secreted in the culture medium of P.
-   aeruginosa"], and [PMID:12799377 "Second, purified PlcH showed SM synthase activity"], lost in
+   [source: PMID:12799377 "SM synthase-like activity was found secreted in the culture medium of P. aeruginosa"], and [source: PMID:12799377 "Second, purified PlcH showed SM synthase activity"], lost in
    *plcH* operon knockouts.
-4. Voulhoux et al. 2001 [PMID:11726509], abstract read: [PMID:11726509 "two substrates for the
-   Pseudomonas aeruginosa secreton, both phospholipases, use the twin-arginine translocation
-   (Tat) system"]. PlcH is cargo of the Xcp T2SS.
-5. Jackson et al. 2013 [PMID:23667230], **full text cached and read**: [PMID:23667230
-   "Pseudomonas aeruginosa hemolytic phospholipase C (PlcH) degrades phosphatidylcholine (PC), an
-   abundant lipid in cell membranes and lung surfactant"] and [PMID:23667230 "A ΔplcHR mutant,
-   known to be defective in virulence in animal models, was less able to colonize epithelial cell
-   monolayers and was defective in biofilm formation on plastic when grown in lung surfactant"].
+4. Voulhoux et al. 2001 [PMID:11726509], abstract read: [source: PMID:11726509 "two substrates for the Pseudomonas aeruginosa secreton, both phospholipases, use the twin-arginine translocation (Tat) system"]. PlcH is cargo of the Xcp T2SS.
+5. Jackson et al. 2013 [PMID:23667230], **full text cached and read**: [source: PMID:23667230 "Pseudomonas aeruginosa hemolytic phospholipase C (PlcH) degrades phosphatidylcholine (PC), an abundant lipid in cell membranes and lung surfactant"] and [source: PMID:23667230 "A ΔplcHR mutant, known to be defective in virulence in animal models, was less able to colonize epithelial cell monolayers and was defective in biofilm formation on plastic when grown in lung surfactant"].
    PC catabolites choline and glycine betaine activate the Anr regulon. **No haemolysis assay
    appears anywhere in the cached text**, which matters for the GO:0044179 IMP row keyed to it.
 

@@ -11,22 +11,17 @@ Sources checked:
 - Reactome cached entries for the NHEJ ligation reactions and HIV 2-LTR circle formation.
 - UniProt P49917 record.
 - Context: telomere end-joining pathway choice (module and GO-CAM review proposed in ai4curation/ai-gene-review#5904; not on this branch and not used as evidence): LIG4 as the ligase of the
-  classical-NHEJ route that fuses telomeres lacking TRF2 [PMID:28216226 "Classical-NHEJ-mediated repair of
-  telomeres lacking TRF2 requires phosphorylated NBS1S432 to activate ATM"].
+  classical-NHEJ route that fuses telomeres lacking TRF2 [source: PMID:28216226 "Classical-NHEJ-mediated repair of telomeres lacking TRF2 requires phosphorylated NBS1S432 to activate ATM"].
 
 ## Key findings
 
-- ATP-dependent nick sealing; purified from HeLa nuclei [PMID:8798671 "The purified protein
-  effectively joins single-strand breaks in a double-stranded polydeoxynucleotide in an
-  ATP-dependent reaction."]. Crystal structures of catalytic core on nicked DNA
-  [PMID:29980672 "a dynamic LigIV DNA encirclement mechanism"]. Mg2+ cofactor (PMID:29980672
+- ATP-dependent nick sealing; purified from HeLa nuclei [source: PMID:8798671 "The purified protein effectively joins single-strand breaks in a double-stranded polydeoxynucleotide in an ATP-dependent reaction."]. Crystal structures of catalytic core on nicked DNA
+  [source: PMID:29980672 "a dynamic LigIV DNA encirclement mechanism"]. Mg2+ cofactor (PMID:29980672
   metal screen).
 - Obligate partner XRCC4 (BRCT-linker interface, PMID:19332554), stimulates ligation
-  [PMID:9242410 "Ligation of DNA double-strand breaks in a cell-free system by DNA ligase IV
-  is increased fivefold by purified XRCC4"]. XRCC4 imports and stabilizes LIG4
+  [source: PMID:9242410 "Ligation of DNA double-strand breaks in a cell-free system by DNA ligase IV is increased fivefold by purified XRCC4"]. XRCC4 imports and stabilizes LIG4
   (PMID:21982441) and LIG4 reciprocally controls XRCC4 nuclear localization (PMID:24984242).
-- Ligase of classical NHEJ and V(D)J recombination [PMID:9809069 "DNA ligase IV is the
-  activity responsible for the ligation step in NHEJ and in V(D)J recombination."]. Flexible
+- Ligase of classical NHEJ and V(D)J recombination [source: PMID:9809069 "DNA ligase IV is the activity responsible for the ligation step in NHEJ and in V(D)J recombination."]. Flexible
   ligase that ligates incompatible ends and across gaps (PMID:17290226). Component of NHEJ
   supercomplexes with Ku, DNA-PKcs, XRCC4, XLF (PMID:34352203, PMID:25941166).
 - LIG4 is dispensable for viability in human HCT116 cells; needed for TRF2-dominant-negative

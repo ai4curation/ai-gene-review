@@ -29,9 +29,7 @@ argument):
   `FT   DOMAIN          349..475` "Thioredoxin 2" (FT lines verbatim from the
   respective `-uniprot.txt` files). An earlier draft listed this as a
   *discriminating* argument; that was wrong, because the same layout is shared
-  with PDIA3 [PMID:17507649 "In PDI, these domains have an a-b-b′-a′
-  organization. PDIp, ERp57, and PDILT share the same domain structure with
-  PDI"] — ERp57 *is* PDIA3. What the matched FT lines do establish is that
+  with PDIA3 [source: PMID:17507649 "In PDI, these domains have an a-b-b′-a′ organization. PDIp, ERp57, and PDILT share the same domain structure with PDI"] — ERp57 *is* PDIA3. What the matched FT lines do establish is that
   Pdi1p is a canonical **two-active-site** PDI, which rules out the b-type-only
   and single-a-domain family members (ERp27, ERp29 and similar) but says
   nothing about P4HB versus PDIA3.
@@ -66,11 +64,7 @@ Evidence that does discriminate:
   with CALR (P30101; these P30101 lines are quoted from the same UniProt REST
   record fetched on 2026-09-04 that the EC check above used). Yeast has no such
   calnexin/calreticulin-partnered PDI specialization for Pdi1p. This split is independently corroborated in the
-  literature [PMID:17507649 "ERp57 interacts with a specific set of
-  glycosylated proteins that are recruited via its interaction with the lectins
-  calnexin/calreticulin ( Oliver et al. , 1997 ; Jessop et al. , 2007 ) and is
-  a component of the major histocompatibility complex (MHC) class I loading
-  complex"], against PDI itself catalyzing "in vitro redox reactions in a wide
+  literature [source: PMID:17507649 "ERp57 interacts with a specific set of glycosylated proteins that are recruited via its interaction with the lectins calnexin/calreticulin ( Oliver et al. , 1997 ; Jessop et al. , 2007 ) and is a component of the major histocompatibility complex (MHC) class I loading complex"], against PDI itself catalyzing "in vitro redox reactions in a wide
   variety of substrates". This is the decisive argument in this audit.
 - Caveat on framing: the PDI family expanded independently in the fungal and
   metazoan lineages, so this is best stated as "closest human counterpart"

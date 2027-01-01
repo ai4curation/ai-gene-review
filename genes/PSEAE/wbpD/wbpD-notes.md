@@ -16,21 +16,14 @@ publications).
 - Step 4 of the five-enzyme Wbp pathway UDP-GlcNAc -> (WbpA, C6 dehydrogenase) UDP-GlcNAcA ->
   (WbpB/WbpE, C3 dehydrogenase/aminotransferase pair) UDP-GlcNAc3NA -> (WbpD) UDP-GlcNAc3NAcA ->
   (WbpI, C2 epimerase) UDP-ManNAc3NAcA, the donor for the D-ManNAc3NAcA residue of the B-band
-  O-antigen repeat [PMID:19348502 "It is then hypothesized that the C3-dehydrogenase WbpB,
-  aminotransferase WbpE, and acetyltransferase WbpD sequentially convert UDP-GlcNAcA into
-  UDP-2,3-diacetamido-2,3-dideoxy-d-glucuronic acid (UDP-GlcNAc(3NAc)A)"].
+  O-antigen repeat [source: PMID:19348502 "It is then hypothesized that the C3-dehydrogenase WbpB, aminotransferase WbpE, and acetyltransferase WbpD sequentially convert UDP-GlcNAcA into UDP-2,3-diacetamido-2,3-dideoxy-d-glucuronic acid (UDP-GlcNAc(3NAc)A)"].
 - 2005 genetics: knockout lacks long-chain B-band O antigen and semi-rough LPS; His6-WbpD is
   trimeric and binds acetyl-CoA; no substrate available so no activity assay; K136A partially
-  complements [PMID:16102001 "As a substrate for studying the enzymatic activity of WbpD is
-  unavailable at present"; "His6-WbpD has trimeric organization"].
+  complements [source: PMID:16102001 "As a substrate for studying the enzymatic activity of WbpD is unavailable at present"] [source: PMID:16102001 "His6-WbpD has trimeric organization"].
 - 2009 biochemistry (two groups): MS detection of the WbpD product in coupled WbpB/WbpE/WbpD
-  reactions and NMR structure of UDP-GlcNAc3NAcA [PMID:19282284 "in reactions involving WbpB,
-  WbpE, and WbpD, an ion consistent with the expected product of WbpD (UDP-d-GlcNAc3NAcA) was
-  identified"]; kinetics, Km 107 uM, kcat 2.9 x 10^3 min-1 [PMID:19348502 "we confirm that WbpD
-  catalyzes the acetylation of UDP-GlcNAc(3NH(2))A to give UDP-GlcNAc(3NAc)A"].
+  reactions and NMR structure of UDP-GlcNAc3NAcA [source: PMID:19282284 "in reactions involving WbpB, WbpE, and WbpD, an ion consistent with the expected product of WbpD (UDP-d-GlcNAc3NAcA) was identified"]; kinetics, Km 107 uM, kcat 2.9 x 10^3 min-1 [source: PMID:19348502 "we confirm that WbpD catalyzes the acetylation of UDP-GlcNAc(3NH(2))A to give UDP-GlcNAc(3NAc)A"].
 - Bordetella pertussis WlbB is a functional homolog (cross-complements P. aeruginosa wbpD)
-  [PMID:18621892 "the genes that encode the putative oxidase, transaminase, N-acetyltransferase,
-  and epimerase enzymes in B. pertussis are functional homologs of those in P. aeruginosa"].
+  [source: PMID:18621892 "the genes that encode the putative oxidase, transaminase, N-acetyltransferase, and epimerase enzymes in B. pertussis are functional homologs of those in P. aeruginosa"].
 
 ## Is WbpD in "UDP-glucuronate biosynthetic process"?
 

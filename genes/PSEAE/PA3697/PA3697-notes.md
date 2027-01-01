@@ -14,9 +14,7 @@ No deep-research provider was available; this is a manual literature review
   keywords are ARBA predictions only (unvetted).
 - The MATCAP domain is named after the animal microtubule-associated tyrosine
   carboxypeptidase, a metalloprotease that detyrosinates alpha-tubulin
-  [PMID:35482892 "We used haploid genetic screens to identify an unannotated
-  protein, microtubule associated tyrosine carboxypeptidase (MATCAP), as a
-  remaining detyrosinating enzyme."]. Bacterial members have no characterised
+  [source: PMID:35482892 "We used haploid genetic screens to identify an unannotated protein, microtubule associated tyrosine carboxypeptidase (MATCAP), as a remaining detyrosinating enzyme."]. Bacterial members have no characterised
   activity; tubulin is absent from P. aeruginosa, so the animal substrate does
   not transfer. No activity is proposed here.
 
@@ -34,8 +32,7 @@ No deep-research provider was available; this is a manual literature review
   (affinity isolation could be indirect or nonspecific) cannot be judged from
   the abstract.
 - Koskenkorva-Frank and Kallio 2009 (PMID:19767835): ROS-induced fhp promoter
-  activity also depended on FhpR, PA0779 and PA3697 [PMID:19767835 "ROS-induced
-  fhp promoter activity was dependent on FhpR, PA0779, and PA3697 regulators."].
+  activity also depended on FhpR, PA0779 and PA3697 [source: PMID:19767835 "ROS-induced fhp promoter activity was dependent on FhpR, PA0779, and PA3697 regulators."].
   Again a promoter-reporter phenotype.
 - PubMed searches for PA3697 return only these two papers.
 

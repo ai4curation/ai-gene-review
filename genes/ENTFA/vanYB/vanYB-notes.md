@@ -22,9 +22,9 @@ A single-pass membrane D,D-carboxypeptidase of the peptidase M15B family, encode
 in the vanB cluster of E. faecalis V583 and induced by vancomycin through
 VanS(B)-VanR(B).
 
-[PMID:8631706 "Upstream from the structural genes for these proteins were the vanY(B) gene encoding a D,D-carboxypeptidase and an open reading frame vanW with an unknown function."]
-[PMID:8631706 "Vancomycin, but not teicoplanin, was an inducer, which explains teicoplanin susceptibility of VanB-type enterococci."]
-[PMID:30016658 "Enterococcus faecalis VanYB in the VanB-type operon is a d,d-carboxypeptidase that recognizes the peptidyl-d-Ala4-d-Ala5 extremity of peptidoglycan and hydrolyses the terminal d-Ala on the extracellular side of the cell wall, thereby increasing the level of glycopeptide antibiotics resistance."]
+[source: PMID:8631706 "Upstream from the structural genes for these proteins were the vanY(B) gene encoding a D,D-carboxypeptidase and an open reading frame vanW with an unknown function."]
+[source: PMID:8631706 "Vancomycin, but not teicoplanin, was an inducer, which explains teicoplanin susceptibility of VanB-type enterococci."]
+[source: PMID:30016658 "Enterococcus faecalis VanYB in the VanB-type operon is a d,d-carboxypeptidase that recognizes the peptidyl-d-Ala4-d-Ala5 extremity of peptidoglycan and hydrolyses the terminal d-Ala on the extracellular side of the cell wall, thereby increasing the level of glycopeptide antibiotics resistance."]
 
 Zinc dependence is established structurally (crystal structures with zinc,
 three zinc ligands at His188, Asp195 and His241 as recorded by UniProt, catalytic

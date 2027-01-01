@@ -22,56 +22,34 @@ subcomplex paper already used by the existing T. brucei REL1 review.
 ## Function
 
 - RNA editing in kinetoplastid mitochondria inserts and deletes uridylates in
-  pre-mRNAs under guide RNA direction [PMID:11134327 "RNA editing in
-  kinetoplastid mitochondria inserts and deletes uridylates at multiple sites in
-  pre-mRNAs as directed by guide RNAs."].
+  pre-mRNAs under guide RNA direction [source: PMID:11134327 "RNA editing in kinetoplastid mitochondria inserts and deletes uridylates at multiple sites in pre-mRNAs as directed by guide RNAs."].
 - Panigrahi et al. identified TbMP48 together with TbMP52 in the enriched RNA
-  editing complex [PMID:11134327 "Another novel protein, TbMP48, which is
-  similar to TbMP52, and its gene were also identified in the enriched complex."]
+  editing complex [source: PMID:11134327 "Another novel protein, TbMP48, which is similar to TbMP52, and its gene were also identified in the enriched complex."]
   and concluded that both proteins are editosome components
-  [PMID:11134327 "These results suggest that TbMP52 and TbMP48 are components of
-  the RNA editing complex."].
+  [source: PMID:11134327 "These results suggest that TbMP52 and TbMP48 are components of the RNA editing complex."].
 - McManus et al. identified 48 and 52 kDa candidate RNA ligases as editosome
-  catalytic components [PMID:11233974 "Here we describe the identification of
-  two candidate RNA ligases (48 and 52 kDa) that are core catalytic components
-  of the T. brucei ribonucleoprotein editing complex."] and showed that tagged
+  catalytic components [source: PMID:11233974 "Here we describe the identification of two candidate RNA ligases (48 and 52 kDa) that are core catalytic components of the T. brucei ribonucleoprotein editing complex."] and showed that tagged
   48 kDa REL2 localizes to the mitochondrion, associates with RNA editing
-  complexes, and adenylates with ATP [PMID:11233974 "When expressed in
-  trypanosomes as an epitope-tagged fusion protein, the recombinant ligase
-  localizes to the mitochondrion, associates with RNA editing complexes, and
-  adenylates with ATP."].
+  complexes, and adenylates with ATP [source: PMID:11233974 "When expressed in trypanosomes as an epitope-tagged fusion protein, the recombinant ligase localizes to the mitochondrion, associates with RNA editing complexes, and adenylates with ATP."].
 - Tagged-ligase purification separated the ligase paralogs into functional
   subcomplexes: the REL1 subcomplex catalyzed precleaved deletion editing,
   whereas the REL2 subcomplex catalyzed precleaved insertion editing
-  [PMID:14536071 "A purified TbREL1 subcomplex catalyzed precleaved deletion
-  editing in vitro, while a purified TbREL2 subcomplex catalyzed precleaved
-  insertion editing in vitro."]. The REL2 subcomplex contained the TbMP57
+  [source: PMID:14536071 "A purified TbREL1 subcomplex catalyzed precleaved deletion editing in vitro, while a purified TbREL2 subcomplex catalyzed precleaved insertion editing in vitro."]. The REL2 subcomplex contained the TbMP57
   terminal uridylyl transferase and was coordinated by TbMP81
-  [PMID:14536071 "The TbREL2 subcomplex had a different composition, contained
-  the TbMP57 terminal uridylyl transferase, and appeared to be coordinated by
-  the TbMP81 zinc finger protein."].
+  [source: PMID:14536071 "The TbREL2 subcomplex had a different composition, contained the TbMP57 terminal uridylyl transferase, and appeared to be coordinated by the TbMP81 zinc finger protein."].
 - Gao and Simpson then found that REL1 down-regulation inhibited both insertion
   and deletion editing and summarized prior REL2 genetics as nonessential in
-  procyclic cells [PMID:12748175 "Together with the evidence that
-  down-regulation of REL2 has no effect on cell growth or on RNA editing in vivo
-  or in vitro, these data suggest that the REL1 RNA ligase may be active in vivo
-  in both U-insertion and U-deletion editing. The in vivo biological role of REL2
-  remains obscure."].
+  procyclic cells [source: PMID:12748175 "Together with the evidence that down-regulation of REL2 has no effect on cell growth or on RNA editing in vivo or in vitro, these data suggest that the REL1 RNA ligase may be active in vivo in both U-insertion and U-deletion editing. The in vivo biological role of REL2 remains obscure."].
 - A later protein-protein interaction map of ~20S editosomes is consistent with
   this architecture: the common set includes two RNA ligases and OB-fold
   subunits that connect the U-addition/removal and ligation subcomplexes
-  [PMID:20018860 "These ~20S editosomes have a common set of 12 proteins,
-  including enzymes for uridylyl (U) removal and addition, 2 RNA ligases, 2
-  proteins with RNase III-like domains, and 6 proteins with predicted
-  oligonucleotide binding (OB) folds."].
+  [source: PMID:20018860 "These ~20S editosomes have a common set of 12 proteins, including enzymes for uridylyl (U) removal and addition, 2 RNA ligases, 2 proteins with RNase III-like domains, and 6 proteins with predicted oligonucleotide binding (OB) folds."].
 
 ## Localization
 
 - REL2 is mitochondrial by direct epitope-tagged localization in the 48 kDa RNA
   ligase paper and by TrypTag genome-wide fluorescent tagging
-  [PMID:36804636 "Here, using fluorescence microscopy and cell lines expressing
-  endogenously tagged proteins, we mapped the subcellular localization of 89% of
-  the T. brucei proteome, a resource we call TrypTag."]. It also has a predicted
+  [source: PMID:36804636 "Here, using fluorescence microscopy and cell lines expressing endogenously tagged proteins, we mapped the subcellular localization of 89% of the T. brucei proteome, a resource we call TrypTag."]. It also has a predicted
   N-terminal mitochondrial transit peptide.
 - The live TrypTag JSON record for `Tb927.1.3030` lists one successful
   C-terminal localization call, `mitochondrion`, and no `kinetoplast` call;
@@ -84,9 +62,7 @@ subcomplex paper already used by the existing T. brucei REL1 review.
   GeneDB/TrypTag and ARBA kinetoplast rows as non-core.
 - The Zhang et al. MitoCarta SVM row and the Gazestani et al. co-fractionation
   row are accepted only as secondary, genome-scale support that agrees with
-  stronger direct editosome evidence [PMID:26991453 "The TbCFHC net suggested
-  the physical association of 49 protein groups (50 proteins) with the RNA
-  editing machinery of T. brucei in the procyclic life stage (S6 Table)."].
+  stronger direct editosome evidence [source: PMID:26991453 "The TbCFHC net suggested the physical association of 49 protein groups (50 proteins) with the RNA editing machinery of T. brucei in the procyclic life stage (S6 Table)."].
 
 ## Curation decisions
 

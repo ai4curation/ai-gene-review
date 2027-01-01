@@ -7,9 +7,7 @@ node placement is asserted.
 ## What the gene is
 
 An ER/Golgi-membrane DHHC acyltransferase that, with GOLGA7/GCP16, is *the* RAS palmitoyltransferase
-[PMID:38182928, "Palmitoylation of cysteine residues at the C-terminal hypervariable regions in human HRAS and NRAS,
-which is necessary for RAS signaling, is catalyzed by the acyltransferase DHHC9 in complex with its accessory protein
-GCP16."]. The same paper shows GCP16 stabilising the enzyme without entering catalysis, which is what makes the
+[source: PMID:38182928 "Palmitoylation of cysteine residues at the C-terminal hypervariable regions in human HRAS and NRAS, which is necessary for RAS signaling, is catalyzed by the acyltransferase DHHC9 in complex with its accessory protein GCP16."]. The same paper shows GCP16 stabilising the enzyme without entering catalysis, which is what makes the
 `GO:0002178` palmitoyltransferase-complex rows and the complex-level `GO:0043849` activity rows right.
 
 ## The pyroptosis rows, and a source defect

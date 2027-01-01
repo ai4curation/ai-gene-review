@@ -8,26 +8,17 @@ Literature names: **PldA**, Tle5a.
 - PldA is a eukaryotic-type phospholipase D with calcium-regulated activity,
   localised to the periplasm of the producing cell, and the gene is present
   only in some strains, always linked to vgrA1 and ORF4
-  [PMID:11136451 "The pldA gene was cloned and shown to express an approximately
-  116 kDa protein with calcium-regulated PLD activity that is localized to the
-  periplasm."].
+  [source: PMID:11136451 "The pldA gene was cloned and shown to express an approximately 116 kDa protein with calcium-regulated PLD activity that is localized to the periplasm."].
 - PldA is Tle5PA: purified protein releases choline from phosphatidylcholine in
   a manner that depends on a catalytic histidine
-  [PMID:23552891 "Consistent with prior observations, Tle5PA catalyzes the release
-  of choline from phosphatidylcholine (PC), in a manner dependent upon a predicted
-  catalytic histidine residue (His855)"], and in vivo its unchecked action
+  [source: PMID:23552891 "Consistent with prior observations, Tle5PA catalyzes the release of choline from phosphatidylcholine (PC), in a manner dependent upon a predicted catalytic histidine residue (His855)"], and in vivo its unchecked action
   converts phosphatidylethanolamine to phosphatidic acid in the target cell
-  [PMID:23552891 "Taken together, these data strongly suggest that Tle5PA-imposed
-  cell death occurs through PA accumulation via PLD activity, primarily directed
-  against PE."].
+  [source: PMID:23552891 "Taken together, these data strongly suggest that Tle5PA-imposed cell death occurs through PA accumulation via PLD activity, primarily directed against PE."].
 - The crystal structure confirms the eukaryotic-like HKD catalytic core
-  [PMID:36216841 "As noted, as a member of the PLD family, PldA possesses the highly
-  conserved HxK(xxxx)nD consensus sequence."] and broad phospholipid substrate
+  [source: PMID:36216841 "As noted, as a member of the PLD family, PldA possesses the highly conserved HxK(xxxx)nD consensus sequence."] and broad phospholipid substrate
   tolerance.
 - Delivery into prey cells requires VgrG4b and the H2-T6SS
-  [PMID:31417515 "Here, we show that the lack of PldA secretion is solely due to the
-  absence of VgrG4b since PldA release is restored by complementing the vgrG4b mutant
-  (Figure 1A, middle panel, lane 6)."].
+  [source: PMID:31417515 "Here, we show that the lack of PldA secretion is solely due to the absence of VgrG4b since PldA release is restored by complementing the vgrG4b mutant (Figure 1A, middle panel, lane 6)."].
 - UniProt Q9HYC2 has two PLD phosphodiesterase domains (162-189, 850-877) with
   predicted active-site residues 167/169/174 and 855/857/862 - matching His167
   and His855 of the Russell et al. mutagenesis.
@@ -35,12 +26,9 @@ Literature names: **PldA**, Tle5a.
 ## Locus identity: PA3487 is pldA, PA5089 is pldB
 
 The strain table of PMID:31417515 lists `pldA (PA3487)` and `pldB (PA5089)`
-separately ["Deletion in rsmA, pldA-tli5a (PA3487-PA3488)"; "vgrG5 (PA5090, blue)
-is encoded directly upstream of pldB (PA5089, cyan)"]. This matters because the
+separately [source: PMID:31417515 "rsmA, pldA-tli5a (PA3487-PA3488)"] (strain table: deletion in both) [source: PMID:31417515 "vgrG5 (PA5090, blue) is encoded directly upstream of pldB (PA5089, cyan)"]. This matters because the
 PseudoCAP seed row on PA3487 cites PMID:24832454, whose abstract states that the
-work characterises PldB ["Here we describe the characterization of a P. aeruginosa
-H3-T6SS-dependent phospholipase D effector, PldB, and its three tightly linked
-cognate immunity proteins."]. The claim (PldA is a phospholipase D) is true and
+work characterises PldB [source: PMID:24832454 "Here we describe the characterization of a P. aeruginosa H3-T6SS-dependent phospholipase D effector, PldB, and its three tightly linked cognate immunity proteins."]. The claim (PldA is a phospholipase D) is true and
 well supported by PMID:11136451 and PMID:23552891; it is the citation that is
 misdirected, so this is recorded as a `PSEUDOCAP` `WRONG_REFERENCE` defect rather
 than a change of action. Confidence is `PROBABLE`: the abstract positively states

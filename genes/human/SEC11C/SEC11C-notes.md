@@ -45,8 +45,7 @@ the review: Liaci 2021 SPC cryo-EM (PMID:34388369), the Zanotti/Feige SPC qualit
 (PMID:28423309). All already incorporated.
 
 - NEW reference added: Cui et al. 2015, competitive inhibition of ER signal peptidase by
-  non-cleavable preprotein cargos [PMID:26446786 "it binds to the catalytic SPase subunit SEC11A,
-  inhibiting SPase activity in a dose-dependent manner"]. PubMed-verified (DOI 10.1074/jbc.M115.692350,
+  non-cleavable preprotein cargos [source: PMID:26446786 "it binds to the catalytic SPase subunit SEC11A, inhibiting SPase activity in a dose-dependent manner"]. PubMed-verified (DOI 10.1074/jbc.M115.692350,
   J Biol Chem 2015). Note: the abstract names SEC11A (not SEC11C) as the bound catalytic subunit, so
   relevance to SEC11C is LOW (background for the conserved eukaryotic SPase catalytic mechanism and
   druggability). Not in GOA; no new GO annotation.

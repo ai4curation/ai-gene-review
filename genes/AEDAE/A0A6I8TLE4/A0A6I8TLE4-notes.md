@@ -20,9 +20,9 @@ No ProtNLM2 files or prediction-evidence folders were opened or used.
 
 ### Literature on relatives
 
-- Raskol (CG42684): [PMID:30763317 "In Drosophila stage 8 embryos, before BCs have delaminated, Raskol localized to the cell membrane of BCs and PCs and was enriched at the PC apical membrane"]; it colocalises with DE-cad and regulates border-cell adhesion and actin protrusions. GAP activity is inferred, not measured. The adhesion and border-cell migration phenotypes are RNAi phenotypes in fly and were not transferred.
-- gap-2: [PMID:9619631 "GAP-2 appears to function as a negative regulator of LET-60 Ras during larval development"].
-- BUD2: [PMID:8371782 "Bud2p purified from yeast stimulates GTP hydrolysis by Bud1p"].
+- Raskol (CG42684): [source: PMID:30763317 "In Drosophila stage 8 embryos, before BCs have delaminated, Raskol localized to the cell membrane of BCs and PCs and was enriched at the PC apical membrane"]; it colocalises with DE-cad and regulates border-cell adhesion and actin protrusions. GAP activity is inferred, not measured. The adhesion and border-cell migration phenotypes are RNAi phenotypes in fly and were not transferred.
+- gap-2: [source: PMID:9619631 "GAP-2 appears to function as a negative regulator of LET-60 Ras during larval development"].
+- BUD2: [source: PMID:8371782 "Bud2p purified from yeast stimulates GTP hydrolysis by Bud1p"].
 
 ### Deep research
 

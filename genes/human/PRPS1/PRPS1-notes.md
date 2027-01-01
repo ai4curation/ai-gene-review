@@ -5,12 +5,12 @@ UniProtKB:P60891, human PRPS1 (ribose-phosphate pyrophosphokinase 1 / PRPP synth
 ## Core function (well established)
 - Catalyzes transfer of the beta,gamma-diphosphoryl group of ATP to ribose-5-phosphate:
   D-ribose 5-phosphate + ATP = 5-phospho-alpha-D-ribose 1-diphosphate (PRPP) + AMP + H+
-  (RHEA:15609) [file:human/PRPS1/PRPS1-uniprot.txt "Catalyzes the synthesis of phosphoribosylpyrophosphate (PRPP)"].
+  (RHEA:15609) [source: file:human/PRPS1/PRPS1-uniprot.txt "Catalyzes the synthesis of phosphoribosylpyrophosphate (PRPP)"].
 - PRPP is the activated precursor used by de novo and salvage purine, pyrimidine, and pyridine
   (NAD) nucleotide biosynthesis; PRPS1 is the metabolic bridge from the pentose phosphate pathway
-  (ribose-5-P) into nucleotide metabolism [PMID:16939420 "PRPP (phosphoribosylpyrophosphate) is an important metabolite essential for"].
+  (ribose-5-P) into nucleotide metabolism [source: PMID:16939420 "PRPP (phosphoribosylpyrophosphate) is an important metabolite essential for"].
 - Mg2+-dependent; activated by inorganic phosphate; feedback-inhibited by ADP/GDP
-  [file:human/PRPS1/PRPS1-uniprot.txt "Activated by magnesium and inorganic phosphate."]; KM 23 uM ATP, 54 uM R5P (PMID:7593598).
+  [source: file:human/PRPS1/PRPS1-uniprot.txt "Activated by magnesium and inorganic phosphate."]; KM 23 uM ATP, 54 uM R5P (PMID:7593598).
 - Cytosolic. Assembles as homodimer; active form probably a hexamer of 3 homodimers (crystal structure PMID:16939420).
 
 ## Disease (dosage-sensitive, bidirectional)

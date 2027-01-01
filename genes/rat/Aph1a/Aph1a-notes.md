@@ -5,8 +5,7 @@
 - No deep research available; manual summary in Aph1a-deep-research-manual.md.
 - Key experimental rat data: PMID:20126630 (rat brain fractionation; Aph-1aL in synaptic
   membrane, synaptic vesicle, endosome-enriched fractions) and PMID:20145246 (endogenous
-  rat Aph-1 binds Jagged-1 in E13 embryo microsomes [PMID:20145246 "we were able to observe
-  an interaction between endogenous Jagged-1 and endogenous Aph-1"]).
+  rat Aph-1 binds Jagged-1 in E13 embryo microsomes [source: PMID:20145246 "we were able to observe an interaction between endogenous Jagged-1 and endogenous Aph-1"]).
 - Core function modelled as in human APH1A review: protein-macromolecule adaptor
   (assembly scaffold) plus contributes_to aspartic endopeptidase activity, intramembrane
   cleaving (presenilin is the catalytic subunit).

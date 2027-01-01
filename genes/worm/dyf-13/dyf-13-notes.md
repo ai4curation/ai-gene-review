@@ -20,18 +20,13 @@ et al. 1995 dye-filling-defective screen.
 
 ### Core identity: a novel core IFT component required for cilium function
 - dyf-13 was cloned by Blacque et al. 2005 and shown to be the gene disrupted in dyf-13(mn396):
-  [PMID:15916950 "we demonstrate that the ciliary structural defect of C. elegans dyf-13(mn396)
-  mutants is caused by a mutation in C27H5.7a"]. The gene product **undergoes IFT** like other
-  IFT proteins: [PMID:15916950 "One of these, C27H5.7a, encodes a ciliary protein that undergoes
-  IFT. As with other IFT proteins, its ciliary localization and transport is disrupted by
-  mutations in IFT and bbs genes."] Conclusion of that paper:
-  [PMID:15916950 "DYF-13, an evolutionarily conserved protein, is a novel core IFT component
-  required for cilia function."]
+  [source: PMID:15916950 "we demonstrate that the ciliary structural defect of C. elegans dyf-13(mn396) mutants is caused by a mutation in C27H5.7a"]. The gene product **undergoes IFT** like other
+  IFT proteins: [source: PMID:15916950 "One of these, C27H5.7a, encodes a ciliary protein that undergoes IFT. As with other IFT proteins, its ciliary localization and transport is disrupted by mutations in IFT and bbs genes."] Conclusion of that paper:
+  [source: PMID:15916950 "DYF-13, an evolutionarily conserved protein, is a novel core IFT component required for cilia function."]
 
 ### Localization: cilium / undergoes IFT
 - DYF-13::GFP is a bona fide IFT reporter that localizes along amphid channel cilia (TZ, middle
-  and distal segments) and is transported: [PMID:18316409 "Localization of both DYF-1∷GFP (g1–g3)
-  and DYF-13∷GFP (g1–g4) appears normal."] (used as an IFT reporter, strain Ex[DYF-13∷GFP]).
+  and distal segments) and is transported: [source: PMID:18316409 "Localization of both DYF-1∷GFP (g1–g3) and DYF-13∷GFP (g1–g4) appears normal."] (used as an IFT reporter, strain Ex[DYF-13∷GFP]).
 - UniProt SUBCELLULAR LOCATION: Cell projection, cilium (by similarity to mouse Q5PR66).
 - ComplexPortal (NAS, PMID:28479320) locates it to the cilium.
 
@@ -40,13 +35,9 @@ et al. 1995 dye-filling-defective screen.
   mass spectrometry: UniProt SUBUNIT: "Component of the IFT complex B composed of at least che-2,
   che-13, dyf-1, dyf-3, dyf-6, dyf-11, dyf-13, ift-20, ift-74, ift-81, ifta-2, osm-1, osm-5 and
   osm-6" {ECO:0000269|PubMed:28479320}. The paper shows disruption of the IFT-B complex abolishes
-  dynein-2's ciliary localization: [PMID:28479320 "Disruption of the dynein-2 tail domain, light
-  intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary
-  localization, revealing their important roles in ciliary entry of dynein-2."]
+  dynein-2's ciliary localization: [source: PMID:28479320 "Disruption of the dynein-2 tail domain, light intermediate chain, or intraflagellar transport (IFT)-B complex abolishes dynein-2's ciliary localization, revealing their important roles in ciliary entry of dynein-2."]
 - Mammalian TTC26/IFT56 was assigned to the IFT-B core subcomplex by Katoh et al. 2016:
-  [PMID:26980730 "we identified TTC26/IFT56 and Cluap1/IFT38, neither of which was included with
-  certainty in previous models of the IFT-B complex, as integral components of the core and
-  peripheral subcomplexes, respectively."]
+  [source: PMID:26980730 "we identified TTC26/IFT56 and Cluap1/IFT38, neither of which was included with certainty in previous models of the IFT-B complex, as integral components of the core and peripheral subcomplexes, respectively."]
 
 ### Function: anterograde transport / cilium assembly
 - UniProt FUNCTION: "Component of the intraflagellar transport (IFT) complex B required for
@@ -58,22 +49,14 @@ et al. 1995 dye-filling-defective screen.
 - Disruption phenotype (structural): UniProt DISRUPTION PHENOTYPE "Structural cilia defect: cilia
   are short and lack distal portions." {ECO:0000269|PubMed:15916950}. Consistent with an IFT-B/
   anterograde defect (distal-segment loss).
-- The dyf-13 mutant shows partial IFT-cargo defects: [PMID:18316409 "The dyf-13 mutant, similar to
-  nphp-4 animals, occasionally lacks OSM-6∷GFP in amphid distal segments (Blacque et al., 2005;
-  Ou et al., 2005)."]
+- The dyf-13 mutant shows partial IFT-cargo defects: [source: PMID:18316409 "The dyf-13 mutant, similar to nphp-4 animals, occasionally lacks OSM-6∷GFP in amphid distal segments (Blacque et al., 2005; Ou et al., 2005)."]
 
 ### Dye-filling / sensory phenotype and X-box regulation
 - Named for the Dyf (dye-filling defective) phenotype indicative of general cilium structural
-  defects; part of the dyf-1..dyf-13 class: [PMID:16957054 "this class of ciliary mutants, which
-  is comprised of 13 members, dyf-1 to dyf-13."] dyf-13 is a DAF-19/RFX X-box-regulated ciliary
-  gene, cloned via the X-box motif: [PMID:16957054 "threedyfgenes (dyf-1,dyf-3anddyf-13) were
-  cloned and their importance for the development of cilia has been demonstrated"].
+  defects; part of the dyf-1..dyf-13 class: [source: PMID:16957054 "this class of ciliary mutants, which is comprised of 13 members, dyf-1 to dyf-13."] dyf-13 is a DAF-19/RFX X-box-regulated ciliary
+  gene, cloned via the X-box motif: [source: PMID:16957054 "Recently, three dyf genes ( dyf-1 , dyf-3 and dyf-13 ) were cloned and their importance for the development of cilia has been demonstrated"].
 - Conserved IFT component enriched in the Chlamydomonas flagellar proteome:
-  [PMID:18369462 "several other proteins associated with and necessary for the function of the IFT
-  machinery and cilium formation have been discovered in C. elegans , namely DYF-1 [32] DYF-2 [33],
-  DYF-3 [34], DYF-13 [35], and IFTA-1 [36]. Like known IFT particle subcomplex A/B components,
-  orthologs of these C. elegans proteins are enriched within the membrane-plus-matrix fraction of
-  the recently identified Chlamydomonas flagellar proteome"].
+  [source: PMID:18369462 "several other proteins associated with and necessary for the function of the IFT machinery and cilium formation have been discovered in C. elegans , namely DYF-1 [32] DYF-2 [33], DYF-3 [34], DYF-13 [35], and IFTA-1 [36]. Like known IFT particle subcomplex A/B components, orthologs of these C. elegans proteins are enriched within the membrane-plus-matrix fraction of the recently identified Chlamydomonas flagellar proteome"].
 
 ## NOT known / open questions
 

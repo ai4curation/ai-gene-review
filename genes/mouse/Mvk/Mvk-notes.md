@@ -33,40 +33,25 @@ PMID:39844257, PMID:38247867, PMID:42240661 and PMID:23376535 (full text).
 ## Mouse biology
 
 - Catalytic activity in mouse tissue. Mvk+/- mice have about half of liver MK activity and no
-  Mvk-/- pups are born [PMID:18008182 "Deletion of one Mvk allele (Mvk (+/-)) yielded viable mice
-  with significantly reduced liver Mvk enzyme activity; multiple matings failed to produce Mvk (-/-)
-  mice"]. CRISPR alleles (V377I, frameshifts) titrate MK activity in liver and bone marrow
-  [PMID:36189795 "Consistent with the Δ91 mutation causing complete loss of function, heterozygous
-  Mvk+/Δ91 mice had approximately 50% normal MK activity in liver homogenates compared with wild-type
-  counterparts"]. Activity was assayed in a 10,000 g supernatant of tissue homogenate
-  [PMID:36189795 "After centrifuging (10,000g for 30 minutes, 4°C), MK activity in the supernatant
-  was measured"], which is not a subcellular localization experiment.
+  Mvk-/- pups are born [source: PMID:18008182 "Deletion of one Mvk allele (Mvk (+/-)) yielded viable mice with significantly reduced liver Mvk enzyme activity; multiple matings failed to produce Mvk (-/-) mice"]. CRISPR alleles (V377I, frameshifts) titrate MK activity in liver and bone marrow
+  [source: PMID:36189795 "Consistent with the Δ91 mutation causing complete loss of function, heterozygous Mvk+/Δ91 mice had approximately 50% normal MK activity in liver homogenates compared with wild-type counterparts"]. Activity was assayed in a 10,000 g supernatant of tissue homogenate
+  [source: PMID:36189795 "After centrifuging (10,000g for 30 minutes, 4°C), MK activity in the supernatant was measured"], which is not a subcellular localization experiment.
 - Pathway consequence in vivo. Low-activity mice accumulate mevalonic acid and unprenylated small
-  GTPases [PMID:36189795 "Compound heterozygous mice recapitulated the characteristic biochemical
-  phenotype of MKD, with increased plasma mevalonic acid and clear buildup of unprenylated GTPases in
-  PBMCs, splenocytes, and bone marrow"]; elevated body temperature worsens the defect
-  [PMID:36189795 "Elevated temperature dramatically but reversibly exacerbated the deficit in the
-  mevalonate pathway and the defective prenylation in vitro and in vivo"]. Inflammation is a
-  downstream consequence [PMID:36189795 "The inflammatory response to LPS was enhanced in compound
-  heterozygous mice"].
+  GTPases [source: PMID:36189795 "Compound heterozygous mice recapitulated the characteristic biochemical phenotype of MKD, with increased plasma mevalonic acid and clear buildup of unprenylated GTPases in PBMCs, splenocytes, and bone marrow"]; elevated body temperature worsens the defect
+  [source: PMID:36189795 "Elevated temperature dramatically but reversibly exacerbated the deficit in the mevalonate pathway and the defective prenylation in vitro and in vivo"]. Inflammation is a
+  downstream consequence [source: PMID:36189795 "The inflammatory response to LPS was enhanced in compound heterozygous mice"].
 - Peroxisome independence. In Pex5-/- (Zellweger) mouse liver the cholesterol-pathway enzymes keep
-  their activity [PMID:11792727 "We found that all enzymes measured, including putative peroxisomal
-  enzymes, are at least as active in the peroxisome-deficient Zellweger mice as in control mice"].
+  their activity [source: PMID:11792727 "We found that all enzymes measured, including putative peroxisomal enzymes, are at least as active in the peroxisome-deficient Zellweger mice as in control mice"].
 
 ## Localization: the peroxisome rows
 
 - Every peroxisome row on mouse Mvk is synthesis (ISS and ISO from rat P17256/RGD:621295, and the
   UniProt SubCell keyword IEA, which itself rests on the rat by-similarity line). No mouse
   experiment places MVK in peroxisomes.
-- The rat source is direct but disputed: [PMID:1312092 "we demonstrate the presence of mevalonate
-  kinase in rat liver peroxisomes and in the cytosol"], [PMID:7904598 "there is only one mevalonate
-  kinase protein that is predominantly localized in peroxisomes"]; the same lab later reported
+- The rat source is direct but disputed: [source: PMID:1312092 "we demonstrate the presence of mevalonate kinase in rat liver peroxisomes and in the cytosol"], [source: PMID:7904598 "there is only one mevalonate kinase protein that is predominantly localized in peroxisomes"]; the same lab later reported
   human cells too [PMID:17180682]. Human MK was found only in the cytosol by fractionation,
-  digitonin, IF and immuno-EM [PMID:14730012 "No indication of a peroxisomal localisation was
-  obtained"], and a 2026 historical review frames rat and human as differing
-  [PMID:42240661 "In contrast to rat liver (Krisans 1996) the three enzymes of mevalonate metabolism
-  (i.e. mevalonate kinase, mevalonate pyrophosphate decarboxylase, and phosphomevalonate kinase)
-  were, in human liver, observed in the cytosol, not in peroxisomes"].
+  digitonin, IF and immuno-EM [source: PMID:14730012 "No indication of a peroxisomal localisation was obtained"], and a 2026 historical review frames rat and human as differing
+  [source: PMID:42240661 "In contrast to rat liver (Krisans 1996) the three enzymes of mevalonate metabolism (i.e. mevalonate kinase, mevalonate pyrophosphate decarboxylase, and phosphomevalonate kinase) were, in human liver, observed in the cytosol, not in peroxisomes"].
 - Mouse MVK has no C-terminal PTS1 (ends ...QALGL). Its N-terminus contains K13-V14-x5-H20-A21,
   which fits the PTS2 consensus pattern; that is a sequence observation only, not shown to target.
 - Decision: MARK_AS_OVER_ANNOTATED on all three peroxisome rows (not REMOVE, because the rat source
@@ -75,11 +60,8 @@ PMID:39844257, PMID:38247867, PMID:42240661 and PMID:23376535 (full text).
 
 ## Rat moonlighting: LH-receptor mRNA binding
 
-- Rat ovarian LRBP was identified as MVK [PMID:14749336 "the data support the novel function of rat
-  mevalonate kinase as a LHR mRNA-binding protein in the post-transcriptional regulation of LH
-  receptor expression in the ovary"], binding is sequence-specific [PMID:16263716 "This mutation of
-  LBS has been shown to render it incapable of interacting with LRBP"] and it inhibits translation
-  in vitro [PMID:16263716 "The addition of LRBP inhibited LHR mRNA translation"]. Later work frames
+- Rat ovarian LRBP was identified as MVK [source: PMID:14749336 "the data support the novel function of rat mevalonate kinase as a LHR mRNA-binding protein in the post-transcriptional regulation of LH receptor expression in the ovary"], binding is sequence-specific [source: PMID:16263716 "This mutation of LBS has been shown to render it incapable of interacting with LRBP"] and it inhibits translation
+  in vitro [source: PMID:16263716 "The addition of LRBP inhibited LHR mRNA translation"]. Later work frames
   the effect as decapping and P-body decay [PMID:23376535]. All of this is rat (and some human
   granulosa-cell) work; no mouse study was found. Kept the binding rows as non-core, the
   translation-regulation row as over-annotated for mouse.
@@ -91,8 +73,7 @@ MGI GO-CAM models 67c10cc400008232 (via desmosterol), 682fbcd000004876 (via lath
 68b0f0d000003768 (GGPP). In those models the evidence for "IPP biosynthesis part_of zymosterol
 biosynthesis part_of cholesterol biosynthesis" sits on the process-to-process edges, and the GAF
 export gives that evidence to every enzyme in the model. The papers are about other genes:
-Hsd17b7 knockout [PMID:18669642 "we generated a knockout mouse model with targeted deletions of
-exons 1-4 of this gene"], HMGCS1 inhibition by ursolic acid (PMID:35671633), liver Hmgcr deletion
+Hsd17b7 knockout [source: PMID:18669642 "we generated a knockout mouse model with targeted deletions of exons 1-4 of this gene"], HMGCS1 inhibition by ursolic acid (PMID:35671633), liver Hmgcr deletion
 (PMID:33109681) and hepatic Acat2 overexpression (PMID:36378328). The WITH allele MGI:3811923 is
 Hsd17b7<tm1Gibo> (Alliance allele API, 2026-11-18). The claims (Mvk acts in the pathway that feeds
 cholesterol and GGPP) are right; the evidence code IMP is not about an Mvk mutant. Recorded once,

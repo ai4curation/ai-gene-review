@@ -6,15 +6,15 @@ Sources checked: the UniProt record P62136 (CC FUNCTION, SUBUNIT, SUBCELLULAR LO
 
 ## Key findings
 
-- Catalytic subunit with no intrinsic selectivity: [PMID:35768504 "although PP1C in isolation lacks intrinsic substrate selectivity"]
-- SMP complex: [PMID:35830882 "The MRAS-SHOC2-PP1C holophosphatase dephosphorylates RAF at serine 259"]
-- PNUTS-PP1 and pause release: [PMID:39603240 "PNUTS-PP1 promotes pause release by dephosphorylating multiple substrates, including the 7SK small nuclear ribonucleoprotein particle (snRNP) subunit MEPCE"]
-- PNUTS-PP1 and termination: [PMID:31677974 "We report that PNUTS-PP1 phosphatase is a negative regulator of RNA polymerase II (Pol II) elongation rate."]
-- PTW/PP1 complex: [PMID:20516061 "a stable multimeric complex composed of regulatory subunits PNUTS, Tox4, and Wdr82 and a PP1 catalytic subunit (denoted as the PTW/PP1 phosphatase complex)"]
-- eIF2alpha phosphatase: [PMID:26095357 "Here, we report detailed structural and functional analyses of the GADD34:PP1 holoenzyme and its recruitment of eIF2α."]
-- NBS1 at telomeres: [PMID:28216226 "The phosphatase PP1-α de-phosphorylates mNBS1S433 to promote interaction between NBS1 and TRF2"]
-- Location: [PMID:17965019 "PP1alpha is primarily nuclear and largely excluded from nucleoli"]
-- Metal: [PMID:30403291 "The phosphatase requires divalent metal cations for catalytic activity and contains iron naturally."]
+- Catalytic subunit with no intrinsic selectivity: [source: PMID:35768504 "although PP1C in isolation lacks intrinsic substrate selectivity"]
+- SMP complex: [source: PMID:35830882 "The MRAS-SHOC2-PP1C holophosphatase dephosphorylates RAF at serine 259"]
+- PNUTS-PP1 and pause release: [source: PMID:39603240 "PNUTS-PP1 promotes pause release by dephosphorylating multiple substrates, including the 7SK small nuclear ribonucleoprotein particle (snRNP) subunit MEPCE"]
+- PNUTS-PP1 and termination: [source: PMID:31677974 "We report that PNUTS-PP1 phosphatase is a negative regulator of RNA polymerase II (Pol II) elongation rate."]
+- PTW/PP1 complex: [source: PMID:20516061 "a stable multimeric complex composed of regulatory subunits PNUTS, Tox4, and Wdr82 and a PP1 catalytic subunit (denoted as the PTW/PP1 phosphatase complex)"]
+- eIF2alpha phosphatase: [source: PMID:26095357 "Here, we report detailed structural and functional analyses of the GADD34:PP1 holoenzyme and its recruitment of eIF2α."]
+- NBS1 at telomeres: [source: PMID:28216226 "The phosphatase PP1-α de-phosphorylates mNBS1S433 to promote interaction between NBS1 and TRF2"]
+- Location: [source: PMID:17965019 "PP1alpha is primarily nuclear and largely excluded from nucleoli"]
+- Metal: [source: PMID:30403291 "The phosphatase requires divalent metal cations for catalytic activity and contains iron naturally."]
 
 ## Curation decisions
 

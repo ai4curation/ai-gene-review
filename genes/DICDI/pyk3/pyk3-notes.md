@@ -23,14 +23,13 @@
 - Vu et al. 2014 [PMID:24587195, full text]: pyk3-, phg2- and double nulls (Ax2): reduced
   sorbitol/8-Br-cGMP/BHQ-induced transcription of STATc targets, reduced phospho-STATc
   (Tyr922), delayed GFP-STATc nuclear translocation; Pyk3 is not the PTP3 S448/S747 kinase
-  ["These results exclude Pyk3 as a specific inhibitor of PTP3"]. No Pyk3 kinase assay in
+  [source: PMID:24587195 "These results exclude Pyk3 as a specific inhibitor of PTP3"]. No Pyk3 kinase assay in
   this paper (the IDA PTK annotation from it is weakly grounded; activity itself is well
   established elsewhere).
 - Araki et al. 2014 [PMID:25143406, full text, MBoC]: key paper. Pyk2 and Pyk3 are
   redundant stress-activated STATc tyrosine kinases ("single null mutants are only marginally
   impaired, but the double mutant is nonactivatable"). Recombinant Pyk3 autophosphorylates
-  on tyrosine; K1084A (TKL domain ATP-site) abolishes it ["Tyrosine phosphorylation of Pyk3
-  was ablated when K1084 ..."]. GST-Pyk3-KI alone phosphorylates His-STATc on Y922; KII
+  on tyrosine; K1084A (TKL domain ATP-site) abolishes it [source: PMID:25143406 "Tyrosine phosphorylation of Pyk3 was ablated when K1084 ..."]. GST-Pyk3-KI alone phosphorylates His-STATc on Y922; KII
   pseudokinase inhibits KI (JAK JH2-like). Myc-Pyk3 IP kinase assays: sorbitol/8Br-cGMP
   induce STATc kinase activity. pTyr-dependent binding of STATc SH2 domain to Pyk3 (R831A
   in STATc SH2 abolishes; Y922F has no effect). Pyk3 negligible activity on MBP (argues

@@ -61,13 +61,10 @@ AC8 is one of the two calmodulin-stimulated membrane adenylyl cyclases (with AC1
 Architecture: two cassettes of six transmembrane helices, each followed by a
 cytoplasmic cyclase (C1a/C2a) domain; the catalytic site lies at the C1a/C2a
 interface and needs both halves. AC8 is unusual in having long N- and C-terminal
-tails [PMID:8076676, "Type VIII adenylyl cyclase is unique in that it has both a
-long carboxy terminal and a long amino terminal tail."]. It carries two
+tails [source: PMID:8076676 "Type VIII adenylyl cyclase is unique in that it has both a long carboxy terminal and a long amino terminal tail."]. It carries two
 calmodulin-binding elements — a 1-5-8-14 motif in the N terminus and an IQ-like
 motif in the C terminus — and CaM binding at the C-terminal IQ-like motif relieves
-an N/C autoinhibitory association [PMID:19305019, "We additionally find that the N
-and C termini of AC8 interact, which is an association specifically abrogated by
-fully Ca(2+)-bound, but not Ca(2+)-free, CaM."]. The bovine enzyme has been solved
+an N/C autoinhibitory association [source: PMID:19305019 "We additionally find that the N and C termini of AC8 interact, which is an association specifically abrogated by fully Ca(2+)-bound, but not Ca(2+)-free, CaM."]. The bovine enzyme has been solved
 by cryo-EM bound to Gαs and forskolin, with LiP-MS/XL-MS mapping of the CaM, Gαs
 and Gβγ interfaces [PMID:38351373].
 

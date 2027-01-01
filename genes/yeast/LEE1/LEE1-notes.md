@@ -16,12 +16,10 @@ orthology, and the (sparse) literature. No invented function.
 - **Zinc/metal-binding is domain-defensible**: CCCH zinc fingers coordinate Zn2+ via 3 Cys + 1 His.
   KW: Metal-binding, Zinc, Zinc-finger. LEE1 was independently identified as one of 582 known/potential
   zinc-binding proteins in a proteome-wide bioinformatic+MS survey of the yeast zinc proteome
-  [PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified
-  using a bioinformatics analysis that combined global domain searches with local motif searches."] —
+  [source: PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified using a bioinformatics analysis that combined global domain searches with local motif searches."] —
   this is the source of the RCA GO:0008270 (zinc ion binding) annotation.
 - **Phosphoprotein**: phosphoserine at Ser-21, Ser-30, Ser-282 detected in large-scale phosphoproteomics.
-  Ser-21/30/282 are Cdk1-substrate-related sites [PMID:19779198, "Global analysis of Cdk1 substrate
-  phosphorylation sites"]. N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
+  Ser-21/30/282 are Cdk1-substrate-related sites "Global analysis of Cdk1 substrate phosphorylation sites" (PMID:19779198). N-terminal region (1–25) is disordered (MobiDB-lite), polar-residue biased.
 - **PANTHER family**: PTHR11224 MAKORIN-RELATED; subfamily **PTHR11224:SF10** (IP09428P-RELATED)
   [interpro/panther/PTHR11224 cached data]. eggNOG KOG1039.
 - **Viable null**; documented deletion phenotypes at SGD (all from high-throughput screens): altered
@@ -64,8 +62,7 @@ fingers + a **C3HC4 RING** domain that is the actual ubiquitin-transfer (catalyt
 **Critical finding: LEE1 has NO RING domain.** Its full InterPro/Pfam complement is only CCCH zinc
 fingers (IPR000571, IPR036855, IPR041367, PF00642, PF18044) plus MKRN-like (IPR045072). Direct
 InterPro API query on Q02799 returns **no zf-C3HC4 / RING-type (IPR001841) signature**
-[EBI InterPro API entry/all/protein/uniprot/Q02799, verified 2026-07-05: "this protein does not
-contain a RING domain"]. LEE1 is 301 aa; the metazoan makorin seeds are longer (MKRN1/2/3 ~400+ aa)
+[EBI InterPro API entry/all/protein/uniprot/Q02799, verified 2026-07-05; not in our copy: this protein does not contain a RING domain]. LEE1 is 301 aa; the metazoan makorin seeds are longer (MKRN1/2/3 ~400+ aa)
 and carry the RING.
 
 LEE1's PANTHER subfamily **SF10** is heterogeneous — it contains true RING-makorins (plant MKRN,

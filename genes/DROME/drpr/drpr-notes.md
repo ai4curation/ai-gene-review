@@ -9,36 +9,36 @@ sorted by citations, 2026-10-26), the UniProt record and cached publications.
 - Single-pass type I transmembrane receptor (signal peptide 1-16, TM 801-821),
   extracellular EMI domain followed by many atypical EGF/laminin-EGF repeats;
   InterPro IPR042635 MEGF10/SREC1/2-like; sole fly homolog of MEGF10/11/12 and
-  ortholog of C. elegans CED-1 [PMID:25111228 "drpr is the sole Drosophila homolog of the human genes MEGF10, MEGF11, and MEGF12 (JEDI, PEAR)"].
+  ortholog of C. elegans CED-1 [source: PMID:25111228 "drpr is the sole Drosophila homolog of the human genes MEGF10, MEGF11, and MEGF12 (JEDI, PEAR)"].
 - Intracellular domain carries an NPxY motif (CED-6 adaptor) and an ITAM
   (Src42A phosphorylation, Shark recruitment)
-  [PMID:18432193 "Drosophila Shark, a non-receptor tyrosine kinase similar to mammalian Syk and Zap-70, binds Draper through an immunoreceptor tyrosine-based activation motif (ITAM) in the Draper intracellular domain"];
-  [PMID:23337816 "indicating a role of the motif NPxY, but not YxxL, in Draper-mediated phagocytosis"].
+  [source: PMID:18432193 "Drosophila Shark, a non-receptor tyrosine kinase similar to mammalian Syk and Zap-70, binds Draper through an immunoreceptor tyrosine-based activation motif (ITAM) in the Draper intracellular domain"];
+  [source: PMID:23337816 "indicating a role of the motif NPxY, but not YxxL, in Draper-mediated phagocytosis"].
 - Isoforms: Draper-I (B, displayed, activating, ITAM) vs Draper-II (A,
   ITIM-like, inhibitory via the phosphatase Csw)
-  [PMID:22426252 "Draper-I promotes engulfment of axonal debris through an immunoreceptor tyrosine-based activation motif (ITAM). In contrast, Draper-II, an alternative splice variant, potently inhibits glial engulfment function."].
+  [source: PMID:22426252 "Draper-I promotes engulfment of axonal debris through an immunoreceptor tyrosine-based activation motif (ITAM). In contrast, Draper-II, an alternative splice variant, potently inhibits glial engulfment function."].
 
 ## Ligands (recognition)
 
 - Phosphatidylserine, directly, via the EMI/NIM N-terminal region
-  [PMID:23420848 "Draper is a phosphatidylserine-binding receptor for phagocytosis"].
+  [source: PMID:23420848 "Draper is a phosphatidylserine-binding receptor for phagocytosis"].
   PS-coated beads alone trigger Draper microclusters and engulfment in S2 cells
-  [PMID:30139739 "PS-ligated Draper forms dynamic microclusters that recruit cytosolic effector proteins"].
+  [source: PMID:30139739 "PS-ligated Draper forms dynamic microclusters that recruit cytosolic effector proteins"].
 - PS bridging by the secreted chemokine-like Orion for neuron debris
-  [PMID:37276397 "it is supplied cell-non-autonomously to coat PS-exposing dendrites and to mediate interactions between PS and Drpr"].
+  [source: PMID:37276397 "it is supplied cell-non-autonomously to coat PS-exposing dendrites and to mediate interactions between PS and Drpr"].
 - Pretaporter (ER protein relocated to apoptotic cell surface)
-  [PMID:19927123 "Pretaporter relocates from the endoplasmic reticulum to the cell surface during apoptosis to serve as a ligand for Draper"].
-- S. aureus lipoteichoic acid [PMID:19890048 "lipoteichoic acid bound to the extracellular region of Draper"].
+  [source: PMID:19927123 "Pretaporter relocates from the endoplasmic reticulum to the cell surface during apoptosis to serve as a ligand for Draper"].
+- S. aureus lipoteichoic acid [source: PMID:19890048 "lipoteichoic acid bound to the extracellular region of Draper"].
 
 ## Signalling
 
 - Src42A -> Draper ITAM phosphorylation -> Shark [PMID:18432193].
 - CED-6 adaptor via NPxY; junctophilin Undertaker / Ca2+ homeostasis
-  [PMID:18984163 "link Draper-mediated phagocytosis to Ca2+ homeostasis"].
+  [source: PMID:18984163 "link Draper-mediated phagocytosis to Ca2+ homeostasis"].
 - TRAF4 binds the intracellular domain -> MSN -> JNK -> dAP-1/STAT92E transcription
-  in reactive glia [PMID:28165006 "TRAF4 physically associates with the Draper intracellular domain in the region of the NPXY motif"].
+  in reactive glia [source: PMID:28165006 "TRAF4 physically associates with the Draper intracellular domain in the region of the NPXY motif"].
 - Positive feedback: JNK/AP-1 and STAT92E up-regulate draper after injury
-  [PMID:23618811 "a primary role for the glial Slipper/Tak1 →MKK4 →dJNK →dAP-1 signaling cascade appears to be activation of draper expression after axon injury"];
+  [source: PMID:23618811 "a primary role for the glial Slipper/Tak1 →MKK4 →dJNK →dAP-1 signaling cascade appears to be activation of draper expression after axon injury"];
   insulin-like signalling also induces draper [PMID:27498858].
 
 ## Biological contexts (all phagocytic or damage-sensing)
@@ -46,7 +46,7 @@ sorted by citations, 2026-10-26), the UniProt record and cached publications.
 1. Embryonic hemocytes/macrophages: apoptotic cell engulfment [PMID:15342648].
 2. Embryonic glia: apoptotic neuron clearance downstream of SIMU; in drpr mutants
    corpses are engulfed but accumulate undegraded inside glia
-   [PMID:18455990 "drpr primarily required for the degradation of cell corpses"].
+   [source: PMID:18455990 "drpr primarily required for the degradation of cell corpses"].
 3. Glia, metamorphosis: mushroom body axon pruning debris
    [PMID:16772168, PMID:16772170].
 4. Adult glia (ensheathing/cortex): Wallerian degeneration debris after axotomy
@@ -56,7 +56,7 @@ sorted by citations, 2026-10-26), the UniProt record and cached publications.
 6. Epidermal cells engulf degenerating dendrites [PMID:24412417].
 7. Ovarian follicle cells engulf dying germline (nurse) cells; Draper -> JNK
    [PMID:22992958]; Draper on phagocytic cup and nascent phagosomes
-   [PMID:27347682 "The phagocytic receptor Draper is present on the phagocytic cup and on nascent, phosphatidylinositol 3-phosphate (PI(3)P)- and Rab7-positive phagosomes"].
+   [source: PMID:27347682 "The phagocytic receptor Draper is present on the phagocytic cup and on nascent, phosphatidylinositol 3-phosphate (PI(3)P)- and Rab7-positive phagosomes"].
 8. Salivary gland: cell-autonomous requirement for autophagy during cell death
    [PMID:20577216].
 9. Cell competition: winner cells engulf Minute losers [PMID:17574031].

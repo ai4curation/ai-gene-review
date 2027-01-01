@@ -21,6 +21,6 @@
   our motif scan). MARK_AS_OVER_ANNOTATED; carbohydrate binding untested.
 - Not proposed as NEW: defense response to Gram-negative bacterium / innate immune response.
   Evidence is induction (expression) plus one survival phenotype of a deletion mutant
-  [PMID:30177956 "clec-67 mutants had one of the highest hazards in response to JCMS"]; this
+  [source: PMID:30177956 "clec-67 mutants had one of the highest hazards in response to JCMS"]; this
   does not show that CLEC-67 itself performs a step of defense, so the NEW bar is not met.
   Raised as a suggested question/experiment.

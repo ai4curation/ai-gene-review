@@ -20,9 +20,10 @@ manifest:
 # AlphaFold Database Integration for Gene Annotation Review
 
 **Bottom line:** A monomer pipeline exists and has been piloted; the complex half
-and the schema question are still open. `ai-gene-review alphafold` fetches a
-gene's AFDB model by UniProt accession and reports how confidently the model
-places each curated feature a GO claim might rest on — an active site, a binding
+and the schema question are still open. `ai-gene-review alphafold` fetches an
+AFDB model — for a gene folder, or for a bare accession with no folder here, which
+is how a rule's members are reached — and reports how confidently the model
+places each curated feature a GO claim might rest on: an active site, a binding
 residue, a transmembrane helix, a domain. The
 [ten-gene pilot](ALPHAFOLD/plddt-placement-pilot.md) answers this page's third
 action item: on ten reviews picked because the call turned on such a feature, the
@@ -33,7 +34,12 @@ incidental — pLDDT cannot distinguish a dead active site from a live one, and 
 substituted catalytic residue is no longer annotated as an active site, so a
 feature-driven check never looks at it. Claims about **architecture** (a truncated
 kinase domain, a transmembrane helix present or absent) are the ones it does
-address. Still undone: predicted complexes, rule-review coverage, and any schema
+address. The report also now places **disulfide pairings** from the coordinates
+themselves — the first check here read from geometry rather than from confidence —
+and on a twelve-entry sweep it was quiet almost everywhere (141 of 151 pairings
+`bonded`), which is itself the finding: AlphaFold trained on the structures those
+bonds were curated from. Still undone: predicted complexes, rule-review coverage,
+catalytic-site geometry, and any schema
 field for structural evidence. The one worked complex use is in the
 [BGC project](BGC.md), where predicted complexes from a published AF3 screen
 corroborated three experimentally known enzyme complexes; AlphaFold models also
@@ -148,6 +154,17 @@ and low-confidence spans, and one row per curated feature — `ACT_SITE`,
 emitted for an AFDB fragment, a model built on another sequence version or
 isoform, cleaved segments, and an entry below `PE 1`.
 
+`DISULFID` is handled separately, because a pairing cannot be judged from
+confidence at all: averaging pLDDT over the range between the two cysteines
+scores the intervening loop. Each pairing instead gets an Sγ–Sγ and a Cα–Cα
+distance and a `bonded` / `adjacent` / `separated` / `unpaired` verdict read from
+the coordinates. Two refinements came out of running it on real entries: an
+`/note="Alternate"` pairing is flagged as one of a mutually exclusive set, since
+a single model forms one of them and necessarily leaves the others open (ENDOU,
+six of fourteen rows), and an interchain row reports the distance to the nearest
+modelled cysteine instead of a pair distance, which is all a monomer can say
+about it (ARTN Cys187, 7.62 Å, so the model leaves it free).
+
 Steps 3 and 4 are deliberately **not** automated. The pilot's reading is that a
 verdict means different things for different feature types — `likely_disordered`
 is a red flag on a domain and the expected state for a linear motif or a protease
@@ -174,13 +191,13 @@ Tracker: issue 3959.
 
 - [x] Add AFDB lookup to the gene review bioinformatics pipeline (fetch structure per UniProt ID) — `ai-gene-review alphafold fetch`
 - [x] Create a skill or script that extracts structural features relevant to GO term validation — `ai-gene-review alphafold report`
-- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, which first needs the CLI to accept a bare accession rather than a gene folder.
+- [x] Pilot: does structural evidence change the review outcome? — [ten gene reviews](ALPHAFOLD/plddt-placement-pilot.md); it changed none. Still to do on **ARBA/UniRule** cases, now unblocked: the CLI takes a bare accession as of issue 3959.
 - [ ] Explore using AFDB quaternary structures for complex membership validation
 - [x] Evaluate whether pLDDT-based disorder prediction adds value for flagging incorrect domain annotations — yes, but narrowly: it separates ordered modules from disordered context (ATXN7L3B) and mature chains from pro-regions (ARTN), and says nothing about whether a confidently folded domain is active
 - [ ] Consider adding structural evidence as a field in the gene review YAML schema — the pilot argues against a field for now: nothing in the report supports an annotation on its own
 
 Opened by the pilot:
 
-- [ ] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on
+- [x] Accept a bare UniProt accession, so rule members outside `genes/` can be reported on — `just afdb-fetch P9WIE5` / `just afdb-report P9WIE5`; the accession form caches the UniProt flat file beside the model, since there is no gene folder to read one from
 - [ ] Catalytic-site **geometry**, not just confidence — the check every pseudoenzyme case needed and none got (active-site distances, or Foldseek against a characterised active homolog)
-- [ ] Place `DISULFID` pairings by Cα–Cα distance (ARTN's cystine knot is the worked case)
+- [x] Place `DISULFID` pairings by Cα–Cα distance (ARTN's cystine knot is the worked case) — done by Sγ–Sγ with Cα–Cα beside it and as the fallback; ARTN's three knot bonds all come out `bonded` at 2.03–2.04 Å and its interchain Cys187 `unpaired`. On twelve disulfide-rich entries (151 pairings) the only pairing flagged was PROS1 161–171, a `PROSITE-ProRule` bond the model leaves 5.73 Å open at pLDDT 89

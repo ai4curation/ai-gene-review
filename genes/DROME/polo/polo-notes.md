@@ -17,7 +17,7 @@
   activity` (GO:0004674), which the gene already carries (IBA, IDA PMID:8890161).
 - `mitotic cell cycle` (GO:0000278) rows -> MODIFY to `mitotic spindle organization`
   (GO:0007052); spindle-pole/branched spindle phenotypes are the specific supported outcome
-  [PMID:3417791 "Embryos from homozygous polo females have aberrant mitotic spindles that are highly branched and have broad poles"].
+  [source: PMID:3417791 "Embryos from homozygous polo females have aberrant mitotic spindles that are highly branched and have broad poles"].
 - `spindle` -> MODIFY to `spindle midzone` + `spindle pole` (both shown).
 - `intracellular protein localization` (PMID:9813088, Pav-KLP fails to reach midzone in
   polo1 spermatocytes) -> MODIFY to `protein localization to meiotic spindle midzone` (GO:1903096).
@@ -25,7 +25,7 @@
   both are downstream consequences (fewer cytokinesis events; failed pronuclear migration).
 - Developmental terms (heart, larval muscle, neuroblast proliferation, oocyte fate) kept as non-core.
 - Protein binding rows (Mtrm, Gwl) removed per protein-binding policy; the interactions are real
-  [PMID:18052611 "Mtrm binds to Polo with an approximate stoichiometry of 1:1"].
+  [source: PMID:18052611 "Mtrm binds to Polo with an approximate stoichiometry of 1:1"].
 - No NEW annotations proposed. Cytokinesis (GO:0000281 mitotic cytokinesis) is well
   supported for fly cells (PMID:16412419 myosin recruitment) but the existing actomyosin
   ring assembly and male meiosis cytokinesis rows already capture Polo's cytokinesis role.

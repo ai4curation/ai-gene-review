@@ -8,19 +8,19 @@ ATP6V1B2 encodes the non-catalytic B subunit of the V1 peripheral domain of the 
 
 The B2 subunit is the non-catalytic component of the catalytic AB heterodimer. While the catalytic site is on subunit A (ATP6V1A), the B subunit contributes to the structural integrity and regulation of the catalytic hexameric ring and the overall V1 complex assembly.
 
-[PMID:33065002 "The V 1 ATPase is composed of three copies of subunits A, B, E, and G, and one copy of subunit C, D, F, and H"]
+[source: PMID:33065002 "The V 1 ATPase is composed of three copies of subunits A, B, E, and G, and one copy of subunit C, D, F, and H"]
 
-[PMID:2145275 "The B subunit (approximately 60 kDa) of the vacuolar H(+)-ATPase is one of the two major subunits comprising the hydrophilic catalytic complex of the enzyme."]
+[source: PMID:2145275 "The B subunit (approximately 60 kDa) of the vacuolar H(+)-ATPase is one of the two major subunits comprising the hydrophilic catalytic complex of the enzyme."]
 
 ## Brain isoform vs. kidney isoform
 
 ATP6V1B2 (B2) is the brain isoform of the B subunit, ubiquitously expressed. It was originally identified from human brain cDNA and is 90% identical at the amino acid level to the kidney isoform B1 (ATP6V1B1). The kidney isoform B1 is more specifically expressed in renal intercalated cells where it plays a critical role in urinary proton secretion; mutations in B1 cause distal renal tubular acidosis (dRTA).
 
-[PMID:2145275 "We conclude that the B subunit cDNAs from human kidney and brain represent different isoforms. This is the first demonstration of an isoform of a vacuolar H(+)-ATPase subunit."]
+[source: PMID:2145275 "We conclude that the B subunit cDNAs from human kidney and brain represent different isoforms. This is the first demonstration of an isoform of a vacuolar H(+)-ATPase subunit."]
 
 ATP6V1B2 can partially compensate for B1 (ATP6V1B1) in renal intercalated cells under baseline conditions but cannot fully compensate under acid load.
 
-[file:human/ATP6V1B2/ATP6V1B2-uniprot.txt "In renal intercalated cells, can partially compensate the lack of ATP6V1B1 and mediate secretion of protons (H+) into the urine under base-line conditions but not in conditions of acid load"]
+[source: file:human/ATP6V1B2/ATP6V1B2-uniprot.txt "In renal intercalated cells, can partially compensate the lack of ATP6V1B1 and mediate secretion of protons (H+) into the urine under base-line conditions but not in conditions of acid load"]
 
 ## Subcellular localizations
 
@@ -31,7 +31,7 @@ ATP6V1B2 is localized to:
 - Synaptic vesicle membrane (by similarity with rat B2)
 - Clathrin-coated vesicle membrane (by similarity)
 
-[PMID:29993276 "Abundant H+-ATPase B1 subunit immunoreactivity was observed in the human kidney. As expected, intercalated cells showed the strongest signal, but significant signal was also observed in apical membrane domains of the distal nephron, including TAL, macula densa, and DCT."]
+[source: PMID:29993276 "Abundant H+-ATPase B1 subunit immunoreactivity was observed in the human kidney. As expected, intercalated cells showed the strongest signal, but significant signal was also observed in apical membrane domains of the distal nephron, including TAL, macula densa, and DCT."]
 
 Note: PMID:29993276 is primarily about B1 (ATP6V1B1), not B2. The paper notes that B2 is also expressed in TAL and DCT. The apical plasma membrane IDA annotation for ATP6V1B2 in GOA comes from this paper but is based on B1 antibody data showing B2 co-localization patterns.
 
@@ -43,7 +43,7 @@ ATP6V1B2 is the ubiquitously expressed B subunit. The kidney paper (PMID:2999327
 
 ATP6V1B2 was detected in early melanosomes by mass spectrometry (PMID:12643545). V-ATPase is required for melanosome acidification, which controls melanin biosynthesis.
 
-[PMID:12643545 "Melanin is a heterogeneous biopolymer produced only by specific cells termed melanocytes, which synthesize and deposit the pigment in specialized membrane-bound organelles known as melanosomes."]
+[source: PMID:12643545 "Melanin is a heterogeneous biopolymer produced only by specific cells termed melanocytes, which synthesize and deposit the pigment in specialized membrane-bound organelles known as melanosomes."]
 
 ## Disease associations
 
@@ -51,7 +51,7 @@ ATP6V1B2 was detected in early melanosomes by mass spectrometry (PMID:12643545).
 
 **ZLS2 (Zimmermann-Laband syndrome 2, MIM:616455)**: Caused by dominant mutations in ATP6V1B2. Characterized by facial dysmorphism, gingival enlargement, hypoplasia or aplasia of terminal phalanges/nails, hypertrichosis, joint hyperextensibility, and hepatosplenomegaly. Some patients have intellectual disability with or without epilepsy. ZLS2 is caused by p.Arg485Pro variant (PMID:25915598). KCNH1 mutations cause the allelic Zimmermann-Laband syndrome type 1.
 
-[PMID:25915598 paper: "Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome"]
+"Mutations in KCNH1 and ATP6V1B2 cause Zimmermann-Laband syndrome" (PMID:25915598) (paper)
 
 ## Protein interactions
 

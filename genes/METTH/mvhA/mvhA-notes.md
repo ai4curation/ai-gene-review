@@ -21,18 +21,13 @@ PMID:8119281 (abstract), PMID:21262829 (full text), PMID:28818947 (abstract).
 
 ## Biology
 
-- The Delta H mvhDGAB genes form an operon [PMID:2654933 "These genes, together with a
-  fourth open reading frame designated mvhB, are tightly linked and appear to form an operon
-  that is transcribed starting 42 base pairs upstream of mvhD."].
+- The Delta H mvhDGAB genes form an operon [source: PMID:2654933 "These genes, together with a fourth open reading frame designated mvhB, are tightly linked and appear to form an operon that is transcribed starting 42 base pairs upstream of mvhD."].
 - Mvh (MvhA, MvhG, MvhD) is the hydrogenase that feeds Hdr; its only known role is to supply
-  Hdr with electrons [PMID:12856108 "the only function of Mvh is to provide reducing
-  equivalents for heterodisulfide reductase and that the MvhD subunit is an electron transfer
-  protein that forms the contact site to heterodisulfide reductase"]. The 51/41/17-kDa
+  Hdr with electrons [source: PMID:12856108 "the only function of Mvh is to provide reducing equivalents for heterodisulfide reductase and that the MvhD subunit is an electron transfer protein that forms the contact site to heterodisulfide reductase"]. The 51/41/17-kDa
   subcomplex holds the nickel and has F420-non-reducing (viologen-reducing) hydrogenase
   activity [PMID:8119281].
 - Ferredoxin is reduced by the complex only when the heterodisulfide is reduced at the same
-  time [PMID:21262829 "Cell extracts of M. marburgensis catalyzed the reduction of Fd from C.
-  pasteurianum with H 2 at significant rates only in the presence of CoM-S-S-CoB"].
+  time [source: PMID:21262829 "Cell extracts of M. marburgensis catalyzed the reduction of Fd from C. pasteurianum with H 2 at significant rates only in the presence of CoM-S-S-CoB"].
 
 ## Decision on GO:0008901 ferredoxin hydrogenase activity (IEA, IPR018194)
 

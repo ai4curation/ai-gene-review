@@ -13,16 +13,14 @@
 
 - MF: HECT E3 `ubiquitin protein ligase activity` (GO:0061630) is core; the IDA/IEA rows on
   the parent `ubiquitin-protein transferase activity` are MODIFY to GO:0061630.
-  [PMID:20159449 "The ubiquitination of Rap2A was abolished when catalytically inactive
-  instead of WT Nedd4-1 was used"]
+  [source: PMID:20159449 "The ubiquitination of Rap2A was abolished when catalytically inactive instead of WT Nedd4-1 was used"]
 - `proline-rich region binding` accepted as the WW-domain/PY-motif substrate recognition
-  mechanism, with rat experimental support [PMID:8665844 "the rNedd4-WW domains mediate this
-  association by binding to the P2 regions, which include the PY motifs (XPPXY)"].
+  mechanism, with rat experimental support [source: PMID:8665844 "the rNedd4-WW domains mediate this association by binding to the P2 regions, which include the PY motifs (XPPXY)"].
 - Channel inhibitor terms: Nedd4 lowers ENaC/K channel activity by ubiquitination-dependent
   removal, not by direct gating block; kept as non-core (IBA respected) with that caveat.
   The parent `channel inhibitor activity` is TOO_GENERAL relative to the sodium term.
 - PMID:19125695 (key paper): rat data are an expression change in denervated gastrocnemius
-  [PMID:19125695 "MTMR4 decreases approx. 90% with a 2-fold increase in Nedd4 expression"];
+  [source: PMID:19125695 "MTMR4 decreases approx. 90% with a 2-fold increase in Nedd4 expression"];
   the IEP `response to denervation involved in regulation of muscle adaptation` is kept as
   non-core. The MTMR4 ubiquitination assays used human proteins.
 - PMID:11248052 `immune response` IEP: raft partitioning of Nedd4 in RBL cells is a

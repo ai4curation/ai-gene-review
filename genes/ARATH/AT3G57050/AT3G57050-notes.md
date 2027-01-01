@@ -16,7 +16,6 @@
 - Molecular adaptor activity (EXP, DisProt, PMID:11402193) was marked over-annotated, with a SUSPECTED source defect
   for DisProt. Nothing in the structure paper indicates bridging.
 - L-methionine biosynthetic process (IDA) was changed by MODIFY to 'de novo' L-methionine biosynthetic process (GO:0071266, carried via TAS).
-- Cysteine desulfhydrase / H2S production [PMID:35472754 "The recombinant CBL activity in vitro revealed that CBL produced
-  H2S using L-cysteine as a substrate."]: not proposed as NEW, because dedicated DES1 exists and in vivo weighting is unclear.
+- Cysteine desulfhydrase / H2S production [source: PMID:35472754 "The recombinant CBL activity in vitro revealed that CBL produced H2S using L-cysteine as a substrate."]: not proposed as NEW, because dedicated DES1 exists and in vivo weighting is unclear.
 - Developmental phenotypes [PMID:31002461] are downstream of methionine/SAM supply, which is rescued by Met, so no development BP was added.
 - Family: PTHR11808:SF50 (eukaryotic CBL subfamily, shared with S. pombe cbl1); not PTHR43500 (E. coli MetC).

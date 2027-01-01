@@ -27,8 +27,7 @@ canonical ligand worked example genes/human/TGFB1.
 
 ## Function and receptor usage (core biology)
 - Oocyte-specific expression: GDF-9 mRNA localized "exclusively to oocytes ... at all stages
-  of follicular development, except in primordial follicles" [PMID:7760846 "we have localized
-  the expression of GDF-9 messenger RNA (mRNA) exclusively to oocytes"].
+  of follicular development, except in primordial follicles" [source: PMID:7760846 "we have localized the expression of GDF-9 messenger RNA (mRNA) exclusively to oocytes"].
 - Required for folliculogenesis: GDF9-null female mice show "a block in follicular development
   beyond the primary one-layer follicle stage which leads to complete infertility ... the first
   oocyte-derived growth factor required for somatic cell function in vivo" [PMID:8849725]. This
@@ -43,14 +42,12 @@ canonical ligand worked example genes/human/TGFB1.
   granulosa cells" [PMID:19505950]. Confirms GO:0007179 (TGF-beta receptor signaling pathway)
   and GO:0007178 (cell-surface receptor serine/threonine kinase pathway). SMAD/pathway use is
   independently confirmed in human granulosa cells via the ALK5 inhibitor SB-431542 and SMAD3
-  [PMID:19366876 "a specific inhibitor to activin receptor-like kinase 5 (ALK5; SB-431542)" ...
-  "via both Smad-dependent and Smad-independent pathways"].
+  [source: PMID:19366876 "a specific inhibitor to activin receptor-like kinase 5 (ALK5; SB-431542)"] [source: PMID:19366876 "via both Smad-dependent and Smad-independent pathways"].
 
 ## Cooperativity with BMP15 (note for coordinator / cumulin)
 - GDF9 and BMP15 are the two oocyte-secreted TGF-beta ligands; they are co-regulated and can
   act as a GDF9:BMP15 heterodimer ("cumulin"). Heath 2017 engineered a "human (h) BMP15:GDF9
-  heterodimer (cumulin)" and reviewed receptor interactions [PMID:28733348 "oocyte-secreted
-  factors with demonstrable effects on ovarian follicular development and ovulation rate"].
+  heterodimer (cumulin)" and reviewed receptor interactions [source: PMID:28733348 "oocyte-secreted factors with demonstrable effects on ovarian follicular development and ovulation rate"].
 - Fenwick 2013: individually GDF9 and BMP15 promote preantral follicle growth; GDF9 signals via
   ALK5/SMAD2/3 (ALK5 inhibitor blocks it) and in combination with BMP15 growth is increased
   "significantly more than with either ligand alone" [PMID:23782946]. GDF9 (SMAD2/3) and BMP15

@@ -18,37 +18,20 @@ MCP returned no PMC full text for PMC4553816 beyond the abstract and Significanc
 
 ## Literature
 
-- Discovery: *P. aeruginosa* makes alanyl-PG under acidic growth [PMID:19087229 "The opportunistic bacterium
-  Pseudomonas aeruginosa synthesizes significant amounts of an additional phospholipid, identified as 2'
-  alanyl-phosphatidylglycerol (A-PG), when exposed to acidic growth conditions."]. Deletion abolishes it
-  [PMID:19087229 "The P. aeruginosa deletion mutant DeltaPA0920 failed to synthesize A-PG."] and
-  heterologous expression confers it on *E. coli* [PMID:19087229 "Heterologous overproduction of PA0920 in
-  Escherichia coli resulted in the formation of significant amounts of A-PG, otherwise not synthesized by E.
-  coli."]. In vitro activity [PMID:19087229 "tRNA(Ala)-dependent catalysis was demonstrated."]; inner
-  membrane location [PMID:19087229 "The enzyme was identified as an integral component of the inner
-  membrane."]; acid-induced transcription [PMID:19087229 "indicated a 4.4-fold acid-activated
-  transcription"].
-- Mechanism: the C-terminal domain is the minimal catalytic core [PMID:21392131 "identify the minimal core
-  domain of this transmembrane protein, which is capable of alanyl-phosphatidylglycerol biosynthesis"]; the
-  PG head group is specifically recognised [PMID:21392131 "the polar head group of the phospholipid is
-  specifically recognized by the enzyme"]. Immunogold places the epitope at the cytosolic face of the inner
-  membrane [PMID:21392131 "almost exclusively decorate the cytosolic part of the inner membrane"].
+- Discovery: *P. aeruginosa* makes alanyl-PG under acidic growth [source: PMID:19087229 "The opportunistic bacterium Pseudomonas aeruginosa synthesizes significant amounts of an additional phospholipid, identified as 2' alanyl-phosphatidylglycerol (A-PG), when exposed to acidic growth conditions."]. Deletion abolishes it
+  [source: PMID:19087229 "The P. aeruginosa deletion mutant DeltaPA0920 failed to synthesize A-PG."] and
+  heterologous expression confers it on *E. coli* [source: PMID:19087229 "Heterologous overproduction of PA0920 in Escherichia coli resulted in the formation of significant amounts of A-PG, otherwise not synthesized by E. coli."]. In vitro activity [source: PMID:19087229 "tRNA(Ala)-dependent catalysis was demonstrated."]; inner
+  membrane location [source: PMID:19087229 "The enzyme was identified as an integral component of the inner membrane."]; acid-induced transcription [source: PMID:19087229 "indicated a 4.4-fold acid-activated transcription"].
+- Mechanism: the C-terminal domain is the minimal catalytic core [source: PMID:21392131 "identify the minimal core domain of this transmembrane protein, which is capable of alanyl-phosphatidylglycerol biosynthesis"]; the
+  PG head group is specifically recognised [source: PMID:21392131 "the polar head group of the phospholipid is specifically recognized by the enzyme"]. Immunogold places the epitope at the cytosolic face of the inner
+  membrane [source: PMID:21392131 "almost exclusively decorate the cytosolic part of the inner membrane"].
 - Structure (the PseudoCAP-cited paper): crystal structure of the A-PGS catalytic domain, tunnel for PG and
-  aminoacyl-tRNA, substrate recognition with misacylated tRNAs [PMID:26261323 "Here we present the X-ray
-  crystallographic structure of the catalytic domain of A-PGS from the opportunistic human pathogen
-  Pseudomonas aeruginosa."]; [PMID:26261323 "Substrate recognition of A-PGS versus L-PGS was investigated
-  using misacylated tRNA variants."]. "Lipid homeostasis" appears only in the general framing
-  [PMID:26261323 "Lipid homeostasis is a fundamental process for understanding antimicrobial
-  susceptibility."]; the paper does not measure lipid levels or their maintenance in cells.
-- Specificity: P. aeruginosa naturally makes A-PG, not L-PG [PMID:22267511 "chimeric mutant strains
-  producing lysyl-phosphatidylglycerol (L-PG) instead of the naturally occurring alanyl-phosphatidylglycerol
-  (A-PG)"]. A-PGS and L-PGS specificity is not encoded in an obvious motif [PMID:22267511 "the specificity of
-  an individual enzyme is not reflected in terms of a characteristic sequence motif"], a caution for
+  aminoacyl-tRNA, substrate recognition with misacylated tRNAs [source: PMID:26261323 "Here we present the X-ray crystallographic structure of the catalytic domain of A-PGS from the opportunistic human pathogen Pseudomonas aeruginosa."]; [source: PMID:26261323 "Substrate recognition of A-PGS versus L-PGS was investigated using misacylated tRNA variants."]. "Lipid homeostasis" appears only in the general framing
+  [source: PMID:26261323 "Lipid homeostasis is a fundamental process for understanding antimicrobial susceptibility."]; the paper does not measure lipid levels or their maintenance in cells.
+- Specificity: P. aeruginosa naturally makes A-PG, not L-PG [source: PMID:22267511 "chimeric mutant strains producing lysyl-phosphatidylglycerol (L-PG) instead of the naturally occurring alanyl-phosphatidylglycerol (A-PG)"]. A-PGS and L-PGS specificity is not encoded in an obvious motif [source: PMID:22267511 "the specificity of an individual enzyme is not reflected in terms of a characteristic sequence motif"], a caution for
   propagating the alanyl-specific term by phylogeny.
 - Homeostasis is set by a second enzyme: the periplasmic A-PG hydrolase PA0919, encoded downstream, tunes
-  A-PG levels [PMID:23792962 "Analysis of the polar lipid content of the deletion mutant ΔPA0919 indicated
-  significantly enlarged levels of alanyl-PG."]; [PMID:23792962 "The elucidated enzymatic activity implies a
-  new regulatory circuit for the appropriate tuning of cellular alanyl-PG concentrations."].
+  A-PG levels [source: PMID:23792962 "Analysis of the polar lipid content of the deletion mutant ΔPA0919 indicated significantly enlarged levels of alanyl-PG."]; [source: PMID:23792962 "The elucidated enzymatic activity implies a new regulatory circuit for the appropriate tuning of cellular alanyl-PG concentrations."].
 
 ## Is 'phospholipid homeostasis' PA0920's own process?
 

@@ -8,28 +8,27 @@ genes/human/TGFB1.
 ## Identity / processing / localization
 - Bone morphogenetic protein 2 (BMP-2, BMP-2A), UniProt P12643, 396 aa precursor. Secreted
   growth factor of the TGF-beta superfamily (PANTHER PTHR11848:SF143; Pfam TGF_beta PF00019 +
-  TGFb_propeptide PF00688). [file:human/BMP2/BMP2-uniprot.txt, CC:SIMILARITY, "Belongs to the TGF-beta family."]
+  TGFb_propeptide PF00688). [source: file:human/BMP2/BMP2-uniprot.txt "Belongs to the TGF-beta family."] (CC:SIMILARITY)
 - Made as a precursor: signal peptide 1-23, propeptide 24-282 (cleaved by PCSK5/PC6), mature
   chain 283-396. Disulfide-linked homodimer (cystine-knot cytokine fold). [file:human/BMP2/BMP2-uniprot.txt, FT:CHAIN]
-  PC6/PCSK5 processing is required for activation during decidualization [PMID:20555025 title,
-  "Posttranslational activation of bone morphogenetic protein 2 is mediated by proprotein convertase 6 during decidualization for pregnancy establishment."].
-- Subcellular location: Secreted. [file:human/BMP2/BMP2-uniprot.txt, CC:SUBCELLULAR LOCATION, "Secreted."]
+  PC6/PCSK5 processing is required for activation during decidualization "Posttranslational activation of bone morphogenetic protein 2 is mediated by proprotein convertase 6 during decidualization for pregnancy establishment." (PMID:20555025) (title).
+- Subcellular location: Secreted. [source: file:human/BMP2/BMP2-uniprot.txt "Secreted."] (CC:SUBCELLULAR LOCATION)
   It acts extracellularly / at the cell surface; it is not an intrinsic membrane or cytosolic
   protein. The single Ensembl IEA "is_active_in plasma membrane" row is an ortholog transfer and
   over-states the location for a secreted ligand (its sites of action, extracellular region and
   cell surface, are captured by their own rows). BMP-2 binds cell-surface heparan sulfate
-  proteoglycans [PMID:22227436, "we confirmed that BMP-2 bound to endogenous HSPGs present on the cell surface"].
+  proteoglycans [source: PMID:22227436 "we confirmed that BMP-2 bound to endogenous HSPGs present on the cell surface"].
 
 ## Core function: secreted BMP ligand -> BMPR1A/BMPR2 -> SMAD1/5/8
-- [file:human/BMP2/BMP2-uniprot.txt, CC:FUNCTION, "Growth factor of the TGF-beta superfamily that plays essential roles in many developmental processes, including cardiogenesis, neurogenesis, and osteogenesis"].
-- [file:human/BMP2/BMP2-uniprot.txt, CC:FUNCTION, "Initiates the canonical BMP signaling cascade by associating with type I receptor BMPR1A and type II receptor BMPR2"].
-- [file:human/BMP2/BMP2-uniprot.txt, CC:FUNCTION, "Once all three components are bound together in a complex at the cell surface, BMPR2 phosphorylates and activates BMPR1A"].
-- [file:human/BMP2/BMP2-uniprot.txt, CC:FUNCTION, "propagates signal by phosphorylating SMAD1/5/8 that travel to the nucleus and act as activators and repressors of transcription of target genes"].
+- [source: file:human/BMP2/BMP2-uniprot.txt "Growth factor of the TGF-beta superfamily that plays essential roles in many developmental processes, including cardiogenesis, neurogenesis, and osteogenesis"] (CC:FUNCTION).
+- [source: file:human/BMP2/BMP2-uniprot.txt "Initiates the canonical BMP signaling cascade by associating with type I receptor BMPR1A and type II receptor BMPR2"] (CC:FUNCTION).
+- [source: file:human/BMP2/BMP2-uniprot.txt "Once all three components are bound together in a complex at the cell surface, BMPR2 phosphorylates and activates BMPR1A"] (CC:FUNCTION).
+- [source: file:human/BMP2/BMP2-uniprot.txt "propagates signal by phosphorylating SMAD1/5/8 that travel to the nucleus and act as activators and repressors of transcription of target genes"] (CC:FUNCTION).
 - A serine/threonine-kinase receptor that specifically binds BMP-2/BMP-4 was cloned by
-  [PMID:7811286, "we describe the molecular cloning and characterization of a mammalian receptor, CFK-43a, which specifically binds BMP-2 and BMP-4. This molecule is a member of the serine/threonine kinase receptor family"].
+  [source: PMID:7811286 "we describe the molecular cloning and characterization of a mammalian receptor, CFK-43a, which specifically binds BMP-2 and BMP-4. This molecule is a member of the serine/threonine kinase receptor family"].
 - Structure of BMP-2 bound to BMPR-IA defined the type I receptor epitope; L51P (mature
   numbering; Leu333 in the precursor) abolishes type I receptor binding
-  [PMID:15064755, "The BMP-2 variant L51P was deficient in type I receptor binding only"].
+  [source: PMID:15064755 "The BMP-2 variant L51P was deficient in type I receptor binding only"].
 - Core MF is set to GO:0005125 cytokine activity, mirroring TGFB1 and the superfamily entries in
   the project (BMP7, MSTN, GDF11, etc.). GO:0008083 growth factor activity (IDA PMID:22227436, IEA
   InterPro) is equally well supported here ("Growth factor of the TGF-beta superfamily..."), and
@@ -49,8 +48,8 @@ genes/human/TGFB1.
   row whose WITH is TGFBR3) are KEEP_AS_NON_CORE, applying the proposed co-receptor carve-out
   (TGFB1/betaglycan, #8097). This is the first RGM-family instance of the carve-out; flagged to
   the coordinator.
-  - TGFBR3 binds multiple BMPs: [PMID:18184661, "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"], and "TbetaRIII also enhances ligand binding to the BMP type I receptors".
-  - Hemojuvelin is an RGM-family BMP co-receptor: [PMID:16604073, "Hemojuvelin is a member of the repulsive guidance molecule (RGM) family, which also includes the bone morphogenetic protein (BMP) coreceptors RGMA and DRAGON (RGMB)"] and "hemojuvelin is a BMP coreceptor".
+  - TGFBR3 binds multiple BMPs: [source: PMID:18184661 "TbetaRIII directly and specifically binds to multiple members of the BMP subfamily, including BMP-2, BMP-4, BMP-7, and GDF-5"], and "TbetaRIII also enhances ligand binding to the BMP type I receptors".
+  - Hemojuvelin is an RGM-family BMP co-receptor: [source: PMID:16604073 "Hemojuvelin is a member of the repulsive guidance molecule (RGM) family, which also includes the bone morphogenetic protein (BMP) coreceptors RGMA and DRAGON (RGMB)"] and "hemojuvelin is a BMP coreceptor".
 - Extracellular antagonists/modulators that appear as bare protein-binding (GO:0005515) partners
   (REMOVEd under the protein-binding policy as uninformative): noggin/NOG (Q13253), FSTL1
   (Q12841), fibrillin FBN1/FBN2 (P35555/P35556), TNFAIP6/TSG-6 (P98066), SCUBE3 (Q8IX30),
@@ -62,17 +61,17 @@ genes/human/TGFB1.
 ## Iron homeostasis / hepcidin (BMP-SMAD axis)
 - BMP-2 (and the BMP2/6 heterodimer) induce hepcidin (HAMP) via BMPR1A/ALK3 and hemojuvelin,
   linking BMP signaling to systemic iron homeostasis.
-  [file:human/BMP2/BMP2-uniprot.txt, CC:FUNCTION, "Also acts to promote expression of HAMP, via the interaction with its receptor BMPR1A/ALK3"];
-  [file:human/BMP2/BMP2-uniprot.txt, CC:SUBUNIT, "Forms heterodimers with BMP6 in vitro; the heterodimer then binds to its receptor BMPR1A /ALK3 and may induce HAMP expression"];
-  [PMID:16604073 title, "Bone morphogenetic protein signaling by hemojuvelin regulates hepcidin expression."];
-  [PMID:31800957 title, "Erythroferrone lowers hepcidin by sequestering BMP2/6 heterodimer from binding to the BMP type I receptor ALK3."].
+  [source: file:human/BMP2/BMP2-uniprot.txt "Also acts to promote expression of HAMP, via the interaction with its receptor BMPR1A/ALK3"] (CC:FUNCTION);
+  [source: file:human/BMP2/BMP2-uniprot.txt "Forms heterodimers with BMP6 in vitro; the heterodimer then binds to its receptor BMPR1A /ALK3 and may induce HAMP expression"] (CC:SUBUNIT);
+  "Bone morphogenetic protein signaling by hemojuvelin regulates hepcidin expression." (PMID:16604073) (title);
+  "Erythroferrone lowers hepcidin by sequestering BMP2/6 heterodimer from binding to the BMP type I receptor ALK3." (PMID:31800957) (title).
   GO:0006879 intracellular iron ion homeostasis (IDA PMID:31800957) is a real downstream systemic
   role, kept non-core.
 
 ## "Phosphatase activator activity" is an ALP read-out, not a direct MF
 - GO:0019211 phosphatase activator activity (IDA, PMID:9213002, MGI) rests on the classic
   osteoblast-differentiation read-out: rhBMP-2 treatment raised alkaline phosphatase (ALP) activity
-  in bone-marrow stromal cells ~40-fold. [PMID:9213002, "upon treatment with rhBMP-2, the level of the alkaline phosphatase activity increased approximately 40-fold."]
+  in bone-marrow stromal cells ~40-fold. [source: PMID:9213002 "upon treatment with rhBMP-2, the level of the alkaline phosphatase activity increased approximately 40-fold."]
   ALP induction is a downstream differentiation marker, not BMP-2 directly enabling a phosphatase.
   Marked as over-annotated (MARK_AS_OVER_ANNOTATED) for the MF; the paired BP row GO:0010922
   positive regulation of phosphatase activity is kept non-core.

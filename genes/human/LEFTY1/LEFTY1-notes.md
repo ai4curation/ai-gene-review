@@ -12,10 +12,7 @@ Nodal pathway. Two documented (non-exclusive) molecular modes:
 - binding Nodal directly, and
 - binding the EGF-CFC co-receptor Cripto (TDGF1) / Cryptic, blocking assembly of
   the Nodal–activin-receptor complex.
-[PMID:15062104 Chen & Shen 2004 "Two modes by which Lefty proteins inhibit nodal
-signaling" — "Lefty can inhibit signaling by Nodal but not by Activin or TGFbeta1,
-which are EGF-CFC independent"; Lefty inhibits Nodal via interaction with EGF-CFC
-coreceptors]. Reactome models this as "LEFTY binds the EGF-CFC coreceptor in the
+"Two modes by which Lefty proteins inhibit nodal signaling" (PMID:15062104) (Chen & Shen 2004) [source: PMID:15062104 "Lefty can inhibit signaling by Nodal but not by Activin or TGFbeta1, which are EGF-CFC independent"] (Lefty inhibits Nodal via interaction with EGF-CFC coreceptors). Reactome models this as "LEFTY binds the EGF-CFC coreceptor in the
 NODAL ... pathway" (R-HSA-1181351, R-HSA-1433617 Regulation of signaling by NODAL).
 Consequently, agonist-ligand MF terms (cytokine activity GO:0005125, growth factor
 activity GO:0008083) are over-annotations propagated from agonist paralogs; the
@@ -42,10 +39,7 @@ review's treatment of activin antagonism. GO:0038103 and GO:1900146 are OBSOLETE
   chain 77-366; cystine-knot disulfides; N-glyc at 158. PE 1 (protein level).
 
 ## Left-right axis determination (core developmental process)
-[PMID:10053005 Kosaki 1999 abstract — "Two family members, Lefty1 and Lefty2, are
-expressed exclusively on the left side of the mouse embryo by 8.0 days post
-coitum"; "mice homozygous for a Lefty1 null allele manifest LR malformations and
-misexpress Lefty2"]. Lefty1-/- mice show LR malformations (bilateral expression of
+[source: PMID:10053005 "Two family members, Lefty1 and Lefty2, are expressed exclusively on the left side of the mouse embryo by 8.0 days post coitum"] (Kosaki 1999 abstract) [source: PMID:10053005 "mice homozygous for a Lefty1 null allele manifest LR malformations and misexpress Lefty2"]. Lefty1-/- mice show LR malformations (bilateral expression of
 left-side genes). Core process = determination of left/right symmetry (GO:0007368,
 already annotated ISS). Heart morphogenesis and A/P axis specification are
 downstream/secondary developmental consequences (non-core).

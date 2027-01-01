@@ -7,13 +7,9 @@ dehydrogenase") returned no hits. Cached PMID:17021207 full text read.
 ## Literature
 
 - PMID:17021207 (Sonawane et al. 2006, Appl Environ Microbiol), the only paper GOA cites for
-  this gene: the AauR-AauS two-component system of Pseudomonas putida KT2440 ["Here, we show
-  that the two-component system encoded by PP1067-PP1066 ( aauS-aauR ) is required for efficient
-  growth of P. putida KT2440 on acidic amino acids (Glu and Asp) and their amides (Gln and
-  Asn)."]. Enzymes assayed: PGA, aspartase, glutamate dehydrogenase, glutamine synthetase,
+  this gene: the AauR-AauS two-component system of Pseudomonas putida KT2440 [source: PMID:17021207 "Here, we show that the two-component system encoded by PP1067-PP1066 ( aauS-aauR ) is required for efficient growth of P. putida KT2440 on acidic amino acids (Glu and Asp) and their amides (Gln and Asn)."]. Enzymes assayed: PGA, aspartase, glutamate dehydrogenase, glutamine synthetase,
   GOGAT. DadA, PA5084 and D-amino acid dehydrogenase are not mentioned anywhere in the text.
-- PMID:21378189 (paralog DadA1): the dadA1 mutant alone loses D-Ala use, and DadA1 is ["the
-  enzyme solely responsible for the proposed D-amino acid dehydrogenase activity"], so DadA2
+- PMID:21378189 (paralog DadA1): the dadA1 mutant alone loses D-Ala use, and DadA1 is [source: PMID:21378189 "the enzyme solely responsible for the proposed D-amino acid dehydrogenase activity"], so DadA2
   does not substitute under those conditions.
 - UniProt Q9HU99: HAMAP MF_01202 DadA, FAD cofactor by similarity; function by similarity only.
 

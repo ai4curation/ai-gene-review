@@ -9,12 +9,12 @@ returned no body for PMC3754559); PMID:19088322 and PMID:28186120 have cached fu
 ### Literature
 
 - MucR is an inner-membrane MHYT-GGDEF-EAL protein; LacZ/PhoA fusions place the GGDEF/EAL
-  C-terminus in the cytosol [PMID:19088322 "Translational reporter enzyme fusions with LacZ and PhoA suggested that MucR is located in the cytoplasmic membrane with a cytosolic C terminus."]
+  C-terminus in the cytosol [source: PMID:19088322 "Translational reporter enzyme fusions with LacZ and PhoA suggested that MucR is located in the cytoplasmic membrane with a cytosolic C terminus."]
 - MucR drives alginate production through a localized c-di-GMP pool near Alg44; deletion of the
-  GGDEF domain abolishes function [PMID:19088322 "Deletion of the proposed C-terminal GGDEF domain abolished MucR function."]
-- Bifunctional in vitro [PMID:23729646 "In contrast, MucR displayed both diguanylate cyclase and PDE activity in vitro, which seemed regulated in a growth-dependent manner in vivo."]
-- Dispersion phenotype in response to NO and glutamate [PMID:23729646 "Inactivation of mucR impaired biofilm dispersion in response to NO and glutamate"]. Unlike NbdA, MucR is not shown to be NO-induced; the NO-response row is a phenotype shared with another cue.
-- Crystal structures of the MucR EAL domain with c-di-GMP and Mg2+ [PMID:28186120 "We have studied the EAL signature motif-containing phosphodiesterase domains from the Pseudomonas aeruginosa proteins PA3825 (PA3825EAL) and PA1727 (MucREAL)."]
+  GGDEF domain abolishes function [source: PMID:19088322 "Deletion of the proposed C-terminal GGDEF domain abolished MucR function."]
+- Bifunctional in vitro [source: PMID:23729646 "In contrast, MucR displayed both diguanylate cyclase and PDE activity in vitro, which seemed regulated in a growth-dependent manner in vivo."]
+- Dispersion phenotype in response to NO and glutamate [source: PMID:23729646 "Inactivation of mucR impaired biofilm dispersion in response to NO and glutamate"]. Unlike NbdA, MucR is not shown to be NO-induced; the NO-response row is a phenotype shared with another cue.
+- Crystal structures of the MucR EAL domain with c-di-GMP and Mg2+ [source: PMID:28186120 "We have studied the EAL signature motif-containing phosphodiesterase domains from the Pseudomonas aeruginosa proteins PA3825 (PA3825EAL) and PA1727 (MucREAL)."]
 
 ### Annotation decisions
 

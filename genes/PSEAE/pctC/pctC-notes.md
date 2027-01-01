@@ -7,14 +7,14 @@ Fetched with `just fetch-gene PSEAE Q9HW93 --alias pctC` (accession fetch); acce
 ### Identity
 
 - MCP with two TM helices (11-31, 280-300) around a periplasmic dCache_1 ligand binding region, cytoplasmic HAMP and MCPsignal domains (PF02743, PF00672, PF00015; PTHR32089:SF39). LBR structure 5LTV.
-- Paralogue of PctA, from a pctA duplication in the ancestor of the genus Pseudomonas [PMID:31964737 "PctA has a broad ligand range and responds to most of the proteinogenic amino acids, whereas PctB and PctC have a much narrower range"].
+- Paralogue of PctA, from a pctA duplication in the ancestor of the genus Pseudomonas [source: PMID:31964737 "PctA has a broad ligand range and responds to most of the proteinogenic amino acids, whereas PctB and PctC have a much narrower range"].
 
 ### Literature
 
-- Seed paper [PMID:9353923 "The pctB and pctC genes complemented the defect in chemotaxis to only seven (Ala, Arg, Glu, Lys, Met, Tyr, Gln) and two (His, Pro) L-amino acids, respectively."] (abstract only).
-- Direct binding of two amino acids and GABA [PMID:23650915 "In addition, PctC-LBR recognized GABA but not any other structurally related compound."]; pctC mutant loses GABA taxis [PMID:23650915 "Bacteria were efficiently attracted to l-Gln and GABA, but mutation of pctB and pctC, respectively, abolished chemoattraction."].
-- Histamine chemotaxis without histamine binding [PMID:30425146 "This chemotactic response is mediated by the concerted action of the TlpQ, PctA, and PctC chemoreceptors"]; full text: pctC in trans restored histamine chemotaxis of the deletion strain.
-- Repellent role [PMID:16233808 "This result demonstrates that PctA, PctB and PctC are also involved in repellent responses to chloroform and methylthiocyanate."].
+- Seed paper [source: PMID:9353923 "The pctB and pctC genes complemented the defect in chemotaxis to only seven (Ala, Arg, Glu, Lys, Met, Tyr, Gln) and two (His, Pro) L-amino acids, respectively."] (abstract only).
+- Direct binding of two amino acids and GABA [source: PMID:23650915 "In addition, PctC-LBR recognized GABA but not any other structurally related compound."]; pctC mutant loses GABA taxis [source: PMID:23650915 "Bacteria were efficiently attracted to l-Gln and GABA, but mutation of pctB and pctC, respectively, abolished chemoattraction."].
+- Histamine chemotaxis without histamine binding [source: PMID:30425146 "This chemotactic response is mediated by the concerted action of the TlpQ, PctA, and PctC chemoreceptors"]; full text: pctC in trans restored histamine chemotaxis of the deletion strain.
+- Repellent role [source: PMID:16233808 "This result demonstrates that PctA, PctB and PctC are also involved in repellent responses to chloroform and methylthiocyanate."].
 
 ### Annotation decisions
 

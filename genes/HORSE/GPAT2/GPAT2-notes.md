@@ -41,19 +41,13 @@ uses the cached primary literature on mouse Gpat2 and UniProt records.
 
 - Cloning from mouse testis; NEM-sensitive GPAT activity rises 30% on
   overexpression; mitochondrial by confocal microscopy; oleate into TAG up 84%
-  [PMID:17689486 "When Cos-7 cells were transiently transfected with GPAT2,
-  NEM-sensitive GPAT activity increased 30%. Confocal microscopy confirmed a
-  mitochondrial location."].
+  [source: PMID:17689486 "When Cos-7 cells were transiently transfected with GPAT2, NEM-sensitive GPAT activity increased 30%. Confocal microscopy confirmed a mitochondrial location."].
 - Independent cloning (as xGPAT1): membrane fraction, GPAT activity in CHO-K1
-  [PMID:17013544 "xGPAT1 was distributed in the membrane fraction and showed GPAT
-  activity when epitope-tagged xGPAT1 was expressed in Chinese hamster ovary
-  (CHO)-K1 cells."].
+  [source: PMID:17013544 "xGPAT1 was distributed in the membrane fraction and showed GPAT activity when epitope-tagged xGPAT1 was expressed in Chinese hamster ovary (CHO)-K1 cells."].
 - Topology: two TM segments, N and C termini cytosolic [PMID:22285183].
 - Arachidonoyl-CoA preference; GPAT and AGPAT activity rise 2-fold; authors say
   the AGPAT rise may be secondary and cannot exclude dual activity
-  [PMID:22905194 "These findings suggest that the increase in PA may be due to an
-  AGPAT activity for this heterologously-expressed protein, but we cannot exclude
-  the possibility that the protein has dual enzymatic activities."].
+  [source: PMID:22905194 "These findings suggest that the increase in PA may be due to an AGPAT activity for this heterologously-expressed protein, but we cannot exclude the possibility that the protein has dual enzymatic activities."].
 - piRNA: Gpat2 binds MILI/PIWIL2 in germline stem cells; knockdown impairs
   primary piRNA production; catalytic HXXXXD mutants rescue, so the role does not
   need acyltransferase activity; authors propose a scaffold on the outer

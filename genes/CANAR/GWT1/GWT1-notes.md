@@ -19,31 +19,24 @@ so IRD/IKR losses cannot be assessed on this lineage.
 
 - Umemura et al. used S. cerevisiae gwt1 and Deltagwt1 mutants to show that GWT1
   is required for formation of GlcN-(acyl)PI from GlcN-PI during GPI-anchor
-  synthesis [PMID:12714589, "GWT1 is required for acylation of inositol during
-  the GPI synthetic pathway"].
+  synthesis [source: PMID:12714589 "GWT1 is required for acylation of inositol during the GPI synthetic pathway"].
 - Watanabe et al. showed that E1210 inhibited C. albicans and A. fumigatus Gwt1
   inositol-acylation activity while sparing human Pig-Wp at the tested
-  concentrations [PMID:22143530, "E1210 inhibited the inositol acylation
-  activity of C. albicans Gwt1p and A. fumigatus Gwt1p"].
+  concentrations [source: PMID:22143530 "E1210 inhibited the inositol acylation activity of C. albicans Gwt1p and A. fumigatus Gwt1p"].
 - McLellan et al. identified gepinacin as a selective fungal Gwt1 inhibitor and
   used the compound to show that disrupting GPI-anchor synthesis causes ER stress
-  and unmasks cell-wall beta-glucan in C. albicans [PMID:22724584, "selectively
-  inhibits Gwt1, a critical acyltransferase required for the biosynthesis of
-  fungal GPI anchors"].
+  and unmasks cell-wall beta-glucan in C. albicans [source: PMID:22724584 "selectively inhibits Gwt1, a critical acyltransferase required for the biosynthesis of fungal GPI anchors"].
 - Hager et al. tested APX001A/manogepix against 16 C. auris clinical isolates and
   APX001/fosmanogepix in an immunocompromised mouse model of disseminated C.
-  auris infection [PMID:29311065, "APX001A demonstrated significantly lower MIC50
-  and MIC90 values"].
+  auris infection [source: PMID:29311065 "APX001A demonstrated significantly lower MIC50 and MIC90 values"].
 - Kapoor et al. found that serial broth passage produced at most two-fold
   manogepix MIC shifts in C. auris and connected a conserved Gwt1 valine to
   reduced manogepix susceptibility in C. glabrata, C. albicans, and S. cerevisiae
-  Gwt1 proteins [PMID:31611349, "all demonstrated reduced susceptibility to MGX
-  versus control strains"].
+  Gwt1 proteins [source: PMID:31611349 "all demonstrated reduced susceptibility to MGX versus control strains"].
 - Hirayama et al. selected a stable C. auris isolate with elevated manogepix MIC
   and used reciprocal CRISPR-Cas9 editing to show that GWT1 A397T modestly
   reduced manogepix susceptibility, TAC1B F214I had a larger effect, and the
-  combined substitutions had the largest effect [PMID:42678188, "GWT1 A397T,
-  TAC1B F214I, and the combined substitutions increased the MIC"].
+  combined substitutions had the largest effect [source: PMID:42678188 "GWT1 A397T, TAC1B F214I, and the combined substitutions increased the MIC"].
 
 ## Review decisions
 

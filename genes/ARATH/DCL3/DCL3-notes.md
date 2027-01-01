@@ -13,8 +13,7 @@ available; manual synthesis is in `DCL3-deep-research-manual.md`.
 - Core BP: siRNA processing (GO:0030422) and gene silencing by siRNA-directed DNA methylation
   (GO:0080188). The TAIR IMP row for GO:0044027 (CpG island methylation) is modified to
   GO:0080188: DCL3 loss affects asymmetric non-CG methylation at repeats/transposons
-  [PMID:15024409 "In the dcl3-1 mutant, however, cytosine methylation was decreased only at
-  asymmetric sites"], not promoter CpG islands. Recorded as a WRONG_TERM source defect
+  [source: PMID:15024409 "In the dcl3-1 mutant, however, cytosine methylation was decreased only at asymmetric sites"], not promoter CpG islands. Recorded as a WRONG_TERM source defect
   (PROBABLE).
 - DCL3 does the work in RdDM (it catalyses the siRNA biogenesis phase that GO:0080188's
   definition includes), so the process term passes the NEW/participation bar.

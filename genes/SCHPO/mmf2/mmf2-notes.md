@@ -43,12 +43,12 @@
    RidA proteins hydrolyze the reactive enamine 2-aminoacrylate (2AA) and related
    enamines/imines (e.g. 2-iminopropanoate/2-iminobutanoate) to the corresponding
    2-oxo (keto) acids, pre-empting metabolite damage.
-   [PMID:29487232 "RidA family proteins are deaminases that hydrolyze the reactive enamine 2-aminoacrylate (2AA), and other enamine/imine substrates, to ketoacids"]
-   [PMID:25975565 "The Rid1, Rid2, and Rid3 subfamilies retain the conserved arginine and glutamate residues found in RidA"]
+   [source: PMID:29487232 "RidA proteins are deaminases that hydrolyze the reactive enamine 2-aminoacrylate (2AA), and other enamine/imine substrates, to ketoacids"]
+   [source: PMID:25975565 "The Rid1, Rid2, and Rid3 subfamilies retain the conserved arginine and glutamate residues found in RidA"]
    Direct work on human RIDA confirms that a eukaryotic ortholog deaminates reactive
-   enamine-imine intermediates [PMID:33916919 "We found that hRIDA was able to deaminate reactive enamine-imine intermediates"].
+   enamine-imine intermediates [source: PMID:33916919 "We found that hRIDA was able to deaminate reactive enamine-imine intermediates"].
    A duplicated salmon RidA pair retained imine-deaminase activity but diverged in
-   substrate preference [PMID:32576850 "Both proteins exhibited in vitro imine deaminase activity, but markedly different substrate specificity."], supporting the activity class while preserving the mmf2 substrate-specificity caveat.
+   substrate preference [source: PMID:32576850 "Both proteins exhibited in vitro imine deaminase activity, but markedly different substrate specificity."], supporting the activity class while preserving the mmf2 substrate-specificity caveat.
 2. **Mitochondrial (matrix) localization** — UniProt has a predicted N-terminal
    mitochondrial transit peptide (Flags: Precursor; KW Transit peptide) and
    SUBCELLULAR LOCATION Mitochondrion + Cytoplasm. PomBase/GOA: mitochondrial matrix
@@ -58,13 +58,13 @@
    Mmf1p is a mitochondrial-matrix RidA protein; deletion causes loss of mtDNA and a
    growth defect (Δmmf1 → rho0 petite). The paralog Hmf1p (cytoplasmic) has no visible
    deletion phenotype but can functionally replace Mmf1p when routed to mitochondria.
-   [PMID:11003673 "Mmf1p is a mitochondrial matrix factor" ... "Deltammf1 cells lose mitochondrial DNA (mtDNA) and have a decreased growth rate, while Deltahmf1 cells do not display any visible phenotype"]
+   [source: PMID:11003673 "Mmf1p is a mitochondrial matrix factor"] [source: PMID:11003673 "Deltammf1 cells lose mitochondrial DNA (mtDNA) and have a decreased growth rate, while Deltahmf1 cells do not display any visible phenotype"]
    Mechanistically, Mmf1p maintains mtDNA **indirectly** by deaminating 2AA generated
    by mitochondrial PLP-dependent serine/threonine dehydratases (Ilv1p, Cha1p); without
    Mmf1p, 2AA accumulates and damages PLP enzymes (incl. iron-metabolism enzymes),
    destabilizing the mitochondrial genome. Human UK114 can substitute for Mmf1p.
-   [PMID:29487232 "The RidA family protein Mmf1p deaminates 2-aminoacrylate, preempting metabolic stress and loss of the mitochondrial genome"]
-   [PMID:29487232 "Mmf1p indirectly contributes to mitochondrial DNA maintenance by preventing 2-aminoacrylate stress derived from mitochondrial amino acid metabolism"]
+   [source: PMID:29487232 "The RidA family protein Mmf1p deaminates 2-aminoacrylate, preempting metabolic stress and loss of the mitochondrial genome"]
+   [source: PMID:29487232 "Mmf1p indirectly contributes to mitochondrial DNA maintenance by preventing 2-aminoacrylate stress derived from mitochondrial amino acid metabolism"]
 
 ## What is NOT known (gaps specific to pombe mmf2)
 
@@ -86,9 +86,7 @@
   or simply pre-import protein; not experimentally resolved for pombe.
 - **Paralog boundary:** S. pombe encodes Pmf1p/mmf1 and Hpm1p/mmf2. PMID:12185840
   names both proteins but reports mitochondrial/cytoplasmic localization and
-  S. cerevisiae complementation only for Pmf1p [PMID:12185840 "In this organism two
-  p14.5 homologous proteins are present: Pmf1p (pombe mitochondrial factor 1) and Hpm1p
-  (homologous Pmf1p factor 1)."]. Those experiments must not be presented as direct
+  S. cerevisiae complementation only for Pmf1p [source: PMID:12185840 "In this organism two p14.5 homologous proteins are present: Pmf1p (pombe mitochondrial factor 1) and Hpm1p (homologous Pmf1p factor 1)."]. Those experiments must not be presented as direct
   evidence for mmf2. Functional redundancy or division of labor between the paralogs,
   and which serine/threonine dehydratases generate mmf2's substrate, remain open.
 
@@ -123,10 +121,9 @@ PANTHER PTHR11803:SF58 **PROTEIN HMF1-RELATED**, named after the cytosolic buddi
 paralog, whereas the matrix ISO and much of the physiological analogy use mitochondrial
 Mmf1p. A subfamily name alone does not settle orthology, but the PAINT/PANTHER tree
 placement must be reconciled before treating either branch as definitive.
-[mmf2-uniprot.txt "DR   PANTHER; PTHR11803:SF58; PROTEIN HMF1-RELATED; 1."]
+[source: file:SCHPO/mmf2/mmf2-uniprot.txt "PANTHER; PTHR11803:SF58; PROTEIN HMF1-RELATED; 1."]
 
 An OpenScientist hypothesis review independently reached the same bounded conclusion:
 GO:0120241 is supported for mmf2 as an inferred ISS/ISO annotation, not as IDA, and
 the direct S. pombe Pmf1p experiments must not be transferred across the paralog
-boundary. [file:SCHPO/mmf2/mmf2-hypotheses/core-function-schizosaccharomyces-pombe-mmf2-is-a-mitochondrial-rid-family-enzyme-whose-specific/openscientist.md
-"The seed hypothesis is **supported**"]
+boundary. [source: file:SCHPO/mmf2/mmf2-hypotheses/core-function-schizosaccharomyces-pombe-mmf2-is-a-mitochondrial-rid-family-enzyme-whose-specific/openscientist.md "The seed hypothesis is **supported**"]

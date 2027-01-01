@@ -2,7 +2,7 @@
 
 ## 2026-10-05 review (PAINT, affinage)
 
-- Subunit e of complex V F(o). Dimer stabilization [PMID:42138716 "ATP5I maintains the stability of F₁F₀-ATP synthase dimers, which is crucial for shaping cristae morphology."].
+- Subunit e of complex V F(o). Dimer stabilization [source: PMID:42138716 "ATP5I maintains the stability of F₁F₀-ATP synthase dimers, which is crucial for shaping cristae morphology."].
 - [Superseded by the revision sections below.] Original call: proton transporter activity (IEA) over-annotated; proton transport (IEA) and complex binding (IEA) non-core. The round-1 revision makes all three over-annotated and drops the 'not in the proton path' argument.
 - No NEW cristae-formation or assembly term. Comparator check: QuickGO shows none of the dimer-associated F(o) subunits (ATP5MG/g, ATP5MK/k, ATP5MF/f, ATP5PD/d) carries GO:0042407, GO:0033615 or GO:0065003. Raised as a suggested question.
 - Four Y2H/pull-down IPIs (FOS twice, SPG21, CIDEB) removed under policy.

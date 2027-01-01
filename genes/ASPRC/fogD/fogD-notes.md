@@ -11,9 +11,9 @@
 
 ## The fog Biosynthetic Gene Cluster
 
-The fog (flavoglaucin) gene cluster contains 9 genes (fogA-fogI) and was characterized by Nies et al. (2020) [PMID:32134669, DOI:10.1021/acs.orglett.0c00440, "The biosynthetic pathway of the prenylated salicylaldehyde flavoglaucin and congeners in *Aspergillus ruber* was elucidated by genome mining, heterologous expression, precursor feeding, and biochemical characterization"]. The cluster produces prenylated salicylaldehyde derivatives: flavoglaucin, dihydroauroglaucin, auroglaucin, and aspergin.
+The fog (flavoglaucin) gene cluster contains 9 genes (fogA-fogI) and was characterized by Nies et al. (2020) [source: PMID:32134669 "The biosynthetic pathway of the prenylated salicylaldehyde flavoglaucin and congeners in *Aspergillus ruber* was elucidated by genome mining, heterologous expression, precursor feeding, and biochemical characterization"] (DOI:10.1021/acs.orglett.0c00440). The cluster produces prenylated salicylaldehyde derivatives: flavoglaucin, dihydroauroglaucin, auroglaucin, and aspergin.
 
-The genome of *A. ruber* CBS 135680 was sequenced by Kis-Papo et al. (2014) [PMID:24811710, DOI:10.1038/ncomms4745, "Genomic adaptations of the halophilic Dead Sea filamentous fungus Eurotium rubrum"].
+The genome of *A. ruber* CBS 135680 was sequenced by Kis-Papo et al. (2014) "Genomic adaptations of the halophilic Dead Sea filamentous fungus Eurotium rubrum" (PMID:24811710) (DOI:10.1038/ncomms4745).
 
 ## fogD's Role in Biosynthesis
 

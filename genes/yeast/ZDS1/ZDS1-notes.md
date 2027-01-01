@@ -83,17 +83,17 @@ GOA refresh housekeeping:
 Molecular-function conclusion: protein phosphatase regulator activity
 (GO:0019888) is the core MF, and the inhibitor rows (IBA/IMP/IGI) are MODIFY to it.
 - Evidence for inhibition (context: mitotic exit, overexpression):
-  [PMID:18762578 "The PP2ACdc55 phosphatase-specific activity decreased to about half of its initial value in response to Zds1 induction"];
-  [PMID:18762578 "Our results suggest that these proteins may act as separase-regulated PP2A(Cdc55) inhibitors."]
+  [source: PMID:18762578 "The PP2ACdc55 phosphatase-specific activity decreased to about half of its initial value in response to Zds1 induction"];
+  [source: PMID:18762578 "Our results suggest that these proteins may act as separase-regulated PP2A(Cdc55) inhibitors."]
 - Evidence for activation/targeting (context: mitotic entry):
-  [PMID:21119008 "Thus, Zds1/2 activate PP2ACdc55-dependent dephosphorylation of Mih1."];
-  [PMID:21119008 "which suggests that they can play both positive and negative roles in the regulation of PP2ACdc55"];
-  [PMID:21536748 "Zds1/Zds2 promote Cdc55-PP2A function for mitotic entry, whereas Zds1/Zds2 inhibit Cdc55-PP2A function during mitotic exit."]
+  [source: PMID:21119008 "Thus, Zds1/2 activate PP2ACdc55-dependent dephosphorylation of Mih1."];
+  [source: PMID:21119008 "which suggests that they can play both positive and negative roles in the regulation of PP2ACdc55"];
+  [source: PMID:21536748 "Zds1/Zds2 promote Cdc55-PP2A function for mitotic entry, whereas Zds1/Zds2 inhibit Cdc55-PP2A function during mitotic exit."]
 - The Queralt lab itself retreated from the direct-inhibitor model:
-  [PMID:22427694 "Therefore, it seems unlikely that Zds1p and Zds2p act as direct inhibitory components of the PP2ACdc55 complex."]
-- Binding: [PMID:22427694 "Zds1p physically interacts with, and regulates the localization of, Cdc55p through the Zds_C motif."];
-  Zds2 binds Cdc55 directly in vitro [PMID:20980617 "ZH4 is shown by protein affinity assays to be necessary and sufficient for interaction with Cdc55p"].
-- Family scope: [PMID:24800822 "Zds1-family proteins are found only in fungi but not in higher eukaryotes."]
+  [source: PMID:22427694 "Therefore, it seems unlikely that Zds1p and Zds2p act as direct inhibitory components of the PP2ACdc55 complex."]
+- Binding: [source: PMID:22427694 "Zds1p physically interacts with, and regulates the localization of, Cdc55p through the Zds_C motif."];
+  Zds2 binds Cdc55 directly in vitro [source: PMID:20980617 "ZH4 is shown by protein affinity assays to be necessary and sufficient for interaction with Cdc55p"].
+- Family scope: [source: PMID:24800822 "Zds1-family proteins are found only in fungi but not in higher eukaryotes."]
 - I found no published Zds-derived peptide that inhibits PP2A-Cdc55 in vitro
   (PubMed search for (Zds1 OR Zds2) AND (Cdc55 OR PP2A) returned 12 papers, none
   with such an experiment). The only activity measurement is the immunopurified
@@ -104,9 +104,9 @@ Comparator check (QuickGO, taxon 559292): ESP1 (IMP/IGI), LTE1 (IMP), GLC7 (IGI)
 and NUD1 carry GO:0031536, and CDC55 carries GO:0001100 negative regulation of
 exit from mitosis. Zds1 is a regulator that does the regulatory work, acting
 through PP2A-Cdc55 on Net1 phosphorylation
-[PMID:18762578 "Zds1 and Zds2 are required downstream of separase to facilitate nucleolar Cdc14 release."].
+[source: PMID:18762578 "Zds1 and Zds2 are required downstream of separase to facilitate nucleolar Cdc14 release."].
 
 Rim15/TORC1 links: no primary paper linking Zds1 to Rim15 was found. In that
 module, the PP2A-Cdc55 inhibitors are the endosulfines Igo1/Igo2
-[PMID:24800822 "Igo1/Igo2 can inhibit Cdc55 in early mitosis, but their contribution to Cdc55 regulation is relatively minor compared with the role of Zds1/Zds2"].
+[source: PMID:24800822 "Igo1/Igo2 can inhibit Cdc55 in early mitosis, but their contribution to Cdc55 regulation is relatively minor compared with the role of Zds1/Zds2"].
 No Rim15-related annotation was proposed.

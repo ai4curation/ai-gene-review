@@ -36,32 +36,23 @@ the UniProt record.
 - Human TSEN15 (Q8WW01) is in a different PANTHER family (PTHR28582), sharing only the
   Pfam Sen15 domain. Human structural results are used here only at the level of complex
   architecture and are not transferred as SEN15-specific functions. Song & Markley give
-  20% identity between human and S. cerevisiae Sen15 [PMID:17166513 "it shows only 23% and
-  20% sequence identities, respectively, to two yeast orthologs, Sp Sen15 from
-  Schizosaccharomyces pombe and Sc Sen15 from Saccharomyces cerevisiae."], and S. cerevisiae
-  Sen15 lacks the archaeal N-terminal domain [PMID:17166513 "the N-terminal domain of
-  MJ_endo ( β 1 , β 2 , α 1 , β 3 and β 4 ) has been deleted in Sc Sen15 and ST_endo2"].
+  20% identity between human and S. cerevisiae Sen15 [source: PMID:17166513 "it shows only 23% and 20% sequence identities, respectively, to two yeast orthologs, Sp Sen15 from Schizosaccharomyces pombe and Sc Sen15 from Saccharomyces cerevisiae."], and S. cerevisiae
+  Sen15 lacks the archaeal N-terminal domain [source: PMID:17166513 "the N-terminal domain of MJ_endo ( β 1 , β 2 , α 1 , β 3 and β 4 ) has been deleted in Sc Sen15 and ST_endo2"].
 
 ### What is experimentally established in S. cerevisiae
 
-1. Subunit of the tRNA-splicing endonuclease, and essential [PMID:9200603 "We have cloned
-   the genes encoding all four protein subunits of endonuclease. Each gene is essential."]
+1. Subunit of the tRNA-splicing endonuclease, and essential [source: PMID:9200603 "We have cloned the genes encoding all four protein subunits of endonuclease. Each gene is essential."]
    (abstract only in cache; UniProt records N-terminal protein sequencing of Sen15 from the
    purified enzyme: "CHARACTERIZATION, PROTEIN SEQUENCE OF 1-11, AND SUBUNIT").
-2. Not a catalytic subunit: the 5' and 3' active sites are Sen2 and Sen34 [PMID:9200603 "the
-   eucaryal tRNA splicing endonuclease contains two functionally independent active sites for
-   cleavage of the 5' and 3' splice sites, encoded by SEN2 and SEN34, respectively."]. The 5'
-   site is a composite active site that also uses Sen34 residues [PMID:16710424 "catalysis at
-   the 5' splice site requires the conserved cation-pi sandwich derived from the Sen34 subunit
-   in addition to the catalytic triad of Sen2"]; Sen15 has no reported catalytic residues.
+2. Not a catalytic subunit: the 5' and 3' active sites are Sen2 and Sen34 [source: PMID:9200603 "the eucaryal tRNA splicing endonuclease contains two functionally independent active sites for cleavage of the 5' and 3' splice sites, encoded by SEN2 and SEN34, respectively."]. The 5'
+   site is a composite active site that also uses Sen34 residues [source: PMID:16710424 "catalysis at the 5' splice site requires the conserved cation-pi sandwich derived from the Sen34 subunit in addition to the catalytic triad of Sen2"]; Sen15 has no reported catalytic residues.
 3. Direct partner of Sen34 (two-hybrid; UniProt SUBUNIT "Interacts directly with SEN34",
    ECO:0000269 PMID:9200603; summarized in PMID:17166513 "Yeast two-hybrid analysis further
    showed strong interactions between Sen2 and Sen54 and between Sen34 and Sen15"). Large-scale
    affinity-purification MS (PMID:37968396) is the second GO:0005515 IPI source, also with SEN34.
 4. Localization: the endonuclease (assayed via Sen2p, Sen54p and enzyme activity, not Sen15p
    directly) is peripherally associated with the cytosolic face of the mitochondrial outer
-   membrane [PMID:12925762 "The endonuclease is peripherally associated with the cytosolic
-   surface of the outer mitochondrial membrane."], with "only a small amount, if any, of the
+   membrane [source: PMID:12925762 "The endonuclease is peripherally associated with the cytosolic surface of the outer mitochondrial membrane."], with "only a small amount, if any, of the
    enzyme" in the nucleus. Fractionation separated the enzyme from ER (Sec63p) and nuclear
    markers. UniProt's "Endomembrane system" and "Nucleus" lines for Sen15 cite this same
    paper; neither is well supported for Sen15 specifically.

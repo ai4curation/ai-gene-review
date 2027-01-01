@@ -6,24 +6,24 @@
 
 - UniProt Q9UT98, "NADH kinase pos5, mitochondrial", 386 aa, PE 3 (inferred from
   homology). Curated function is by similarity to S. cerevisiae Pos5
-  [file:SCHPO/pos5/pos5-uniprot.txt "Phosphorylates both NADH and NAD(+), with a preference for NADH."].
+  [source: file:SCHPO/pos5/pos5-uniprot.txt "Phosphorylates both NADH and NAD(+), with a preference for NADH."].
 - Family: NAD kinase family (Pfam PF01513 NAD_kinase, PF20143 NAD_kinase_C; PANTHER
   PTHR20275:SF26 "NADH KINASE POS5, MITOCHONDRIAL"; HAMAP MF_00361)
-  [file:SCHPO/pos5/pos5-uniprot.txt "Belongs to the NAD kinase family."].
+  [source: file:SCHPO/pos5/pos5-uniprot.txt "Belongs to the NAD kinase family."].
 - Predicted transit peptide 1..42 (ECO:0000255). The paper instead aligns the S. pombe
   N-terminus to the 62-residue ScPos5 transit peptide and places the corresponding
-  boundary at residue 83 [PMID:41926382 "The mitochondrial transit peptide in S. cerevisiae Pos5p was 62 amino acids from the N-terminus, and its homologous position is 83 amino acids in S. pombe Pos5."].
+  boundary at residue 83 [source: PMID:41926382 "The mitochondrial transit peptide in S. cerevisiae Pos5p was 62 amino acids from the N-terminus, and its homologous position is 83 amino acids in S. pombe Pos5."].
 - 37% identity with ScPos5, conserved NAD kinase motifs (GGDG ATP-binding motif)
-  [PMID:41926382 "S. pombe pos5 gene is predicted to encode a mitochondrial NAD(H) kinase because the Pos5 protein shares 37% identity with S. cerevisiae Pos5"].
+  [source: PMID:41926382 "S. pombe pos5 gene is predicted to encode a mitochondrial NAD(H) kinase because the Pos5 protein shares 37% identity with S. cerevisiae Pos5"].
 
 ### S. cerevisiae Pos5 (ortholog; background, not S. pombe evidence)
 
 - Outten & Culotta 2003 (PMID:12727869, abstract only): recombinant ScPos5 has NADH
   kinase activity and is in the matrix
-  [PMID:12727869 "recombinant Pos5p has NADH kinase activity"]
-  [PMID:12727869 "is localized to the mitochondrial matrix of yeast and appears to be important"];
+  [source: PMID:12727869 "recombinant Pos5p has NADH kinase activity"]
+  [source: PMID:12727869 "is localized to the mitochondrial matrix of yeast and appears to be important"];
   required for oxidative stress resistance, arginine biosynthesis and mitochondrial iron
-  homeostasis [PMID:12727869 "to a broad range of oxidative stress conditions, arginine biosynthesis and"].
+  homeostasis [source: PMID:12727869 "to a broad range of oxidative stress conditions, arginine biosynthesis and"].
 - These ScPos5 data are the PAINT seed (SGD:S000006109) of the three IBA rows.
 
 ### What Nishihara et al. 2026 showed — S. pombe results
@@ -32,48 +32,48 @@ All results below are in S. pombe unless marked [Sc].
 
 1. **CoQ10 deficiency of Δpos5.** Found in a Bioneer deletion-library screen; a
    freshly constructed Δpos5 (RYP7) has 0.2-fold of WT CoQ10
-   [PMID:41926382 "CoQ levels in the Δpos5 strain of our construct were decreased to 0.2-fold of those in the wild-type strain"].
+   [source: PMID:41926382 "CoQ levels in the Δpos5 strain of our construct were decreased to 0.2-fold of those in the wild-type strain"].
 2. **Not a secondary effect of respiratory failure** (Δcyc1 control)
-   [PMID:41926382 "The Δcyc1 strain did not show a marked decrease in CoQ levels, suggesting that respiratory deficiency alone does not account for the low CoQ level in the Δpos5 strain."].
+   [source: PMID:41926382 "The Δcyc1 strain did not show a marked decrease in CoQ levels, suggesting that respiratory deficiency alone does not account for the low CoQ level in the Δpos5 strain."].
    Authors still cannot exclude an indirect Fe-S route
-   [PMID:41926382 "While we cannot rule out a possibility that Pos5 deficiency indirectly affects CoQ levels via impaired Fe-S cluster biogenesis"].
+   [source: PMID:41926382 "While we cannot rule out a possibility that Pos5 deficiency indirectly affects CoQ levels via impaired Fe-S cluster biogenesis"].
 3. **Phenotypes of CoQ-deficient S. pombe**: no growth on glycerol/ethanol, H2O2
    sensitivity, slow growth on minimal medium
-   [PMID:41926382 "The Δpos5 strain failed to grow on YEGES medium containing glycerol and ethanol as non-fermentable carbon sources and showed retarded growth on YES containing hydrogen peroxide as well as on minimal medium"];
+   [source: PMID:41926382 "The Δpos5 strain failed to grow on YEGES medium containing glycerol and ethanol as non-fermentable carbon sources and showed retarded growth on YES containing hydrogen peroxide as well as on minimal medium"];
    high sulfide (brown colonies on CuSO4)
-   [PMID:41926382 "When grown on YES containing CuSO4, Δpos5 colonies also developed a brown coloration, similar to the Δdps1 strain"];
-   round cell morphology [PMID:41926382 "Δpos5 cells showed a round morphology"].
+   [source: PMID:41926382 "When grown on YES containing CuSO4, Δpos5 colonies also developed a brown coloration, similar to the Δdps1 strain"];
+   round cell morphology [source: PMID:41926382 "Δpos5 cells showed a round morphology"].
 4. **Arginine auxotrophy** partially rescued by arginine (S1 Fig), attributed to NADPH
-   use by Arg11 [PMID:41926382 "This is due to the requirement of NADPH for Arg11-catalyzed reaction in arginine biosynthesis."].
+   use by Arg11 [source: PMID:41926382 "This is due to the requirement of NADPH for Arg11-catalyzed reaction in arginine biosynthesis."].
 5. **ScPOS5 complements Δpos5 CoQ** (chromosomally integrated, P41nmt1)
-   [PMID:41926382 "CoQ levels in the NSP7 strain were recovered to 0.9-fold of that observed in the Δpos5 + pos5 strain (NSP11)"].
+   [source: PMID:41926382 "CoQ levels in the NSP7 strain were recovered to 0.9-fold of that observed in the Δpos5 + pos5 strain (NSP11)"].
 6. **Mitochondrial NADP(H) is reduced** in mitochondria-enriched fractions of Δpos5
-   [PMID:41926382 "Mitochondrial NADP+ level and total NADP(H) level in Δpos5 were decreased to 0.6- and 0.8-fold, respectively, of those in the wild-type strain"].
+   [source: PMID:41926382 "Mitochondrial NADP+ level and total NADP(H) level in Δpos5 were decreased to 0.6- and 0.8-fold, respectively, of those in the wild-type strain"].
    Caveat: modest reduction; crude mitochondrial fraction; no enzyme assay of SpPos5.
 7. **Localisation.** Endogenous C-terminal GFP fusion was mislocalised and
-   non-functional [PMID:41926382 "The Pos5-GFP signal did not show the expected mitochondrial localization pattern"];
+   non-functional [source: PMID:41926382 "The Pos5-GFP signal did not show the expected mitochondrial localization pattern"];
    plasmid-expressed Pos5-GFP co-localised with MitoTracker
-   [PMID:41926382 "The Pos5-GFP fluorescence overlapped with the MitoTracker Red FM signal (Fig 5), indicating that Pos5 localizes to mitochondria as a mitochondrial NAD(H) kinase"].
+   [source: PMID:41926382 "The Pos5-GFP fluorescence overlapped with the MitoTracker Red FM signal (Fig 5), indicating that Pos5 localizes to mitochondria as a mitochondrial NAD(H) kinase"].
    No sub-mitochondrial fractionation.
 8. **Mitochondrial NAD kinase activity is what matters**: N-terminally truncated Pos5
    (ΔMTS83) and cytosolic ScUtr1 fail, while ScUtr1 fused to the SpCoq3 MTS rescues
-   [PMID:41926382 "CoQ quantification showed that only MTS36UTR1 restored CoQ production, whereas neither ΔMTS83pos5 nor UTR1 could recover CoQ levels in the Δpos5 strain"].
+   [source: PMID:41926382 "CoQ quantification showed that only MTS36UTR1 restored CoQ production, whereas neither ΔMTS83pos5 nor UTR1 could recover CoQ levels in the Δpos5 strain"].
    This is the strongest (indirect) evidence that the S. pombe protein acts as an
    NAD(H) kinase in mitochondria: the defect is rescued by an unrelated NAD kinase
    only if it is targeted to mitochondria.
 9. **Coq6 is not the limiting step**: coq6 overexpression does not help
-   [PMID:41926382 "However, CoQ levels in the Δpos5 strain overexpressing coq6 were comparable to that in the Δpos5 strain integrating a vector"];
+   [source: PMID:41926382 "However, CoQ levels in the Δpos5 strain overexpressing coq6 were comparable to that in the Δpos5 strain integrating a vector"];
    VA tends to help (not significant)
-   [PMID:41926382 "Although statistical difference was not observed, the addition of VA tended to increase CoQ levels in the Δpos5 strain"];
+   [source: PMID:41926382 "Although statistical difference was not observed, the addition of VA tended to increase CoQ levels in the Δpos5 strain"];
    PHB partially restores
-   [PMID:41926382 "Supplementation of 0.5 mM PHB partially increased CoQ levels in the Δpos5 strain compared to the untreated condition"].
+   [source: PMID:41926382 "Supplementation of 0.5 mM PHB partially increased CoQ levels in the Δpos5 strain compared to the untreated condition"].
    atd1 overexpression: slight, non-significant increase (S7 Fig).
 10. Authors' conclusion: the NADPH-dependent step is upstream, in quinone precursor
     synthesis, and remains unidentified
-    [PMID:41926382 "Our results suggest that the requirement for NADPH lies in the synthesis of the precursor of CoQ biosynthesis, although more detailed analysis is necessary to define the specific reaction(s) that depend on mitochondrial NADPH."].
+    [source: PMID:41926382 "Our results suggest that the requirement for NADPH lies in the synthesis of the precursor of CoQ biosynthesis, although more detailed analysis is necessary to define the specific reaction(s) that depend on mitochondrial NADPH."].
 
 [Sc] results in the same paper: ΔScpos5 CoQ6 is 0.2-fold of WT
-[PMID:41926382 "CoQ6 levels in ΔScpos5 were decreased to 0.2-fold of those in the wild-type strain"];
+[source: PMID:41926382 "CoQ6 levels in ΔScpos5 were decreased to 0.2-fold of those in the wild-type strain"];
 ΔScpos5 respiratory deficiency, H2O2 sensitivity and arginine auxotrophy confirmed (Fig 4A).
 
 Not done in the paper: no in vitro kinase assay of SpPos5, no sub-mitochondrial

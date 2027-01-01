@@ -6,10 +6,10 @@ Sources: UniProt Q9NDC9, cached GOA-cited publications (full text for PMID:17376
 abstract-only for 11685578, 15331665, 16996038, 17922003). Deep research (falcon) not yet available when written.
 
 ### Core biology
-- lis-1 null alleles phenocopy dhc-1 [PMID:15331665 "We identified apparent null alleles of lis-1, which result in defects identical to those observed after inactivation of the dynein heavy chain dhc-1, including defects in centrosome separation and spindle assembly."].
+- lis-1 null alleles phenocopy dhc-1 [source: PMID:15331665 "We identified apparent null alleles of lis-1, which result in defects identical to those observed after inactivation of the dynein heavy chain dhc-1, including defects in centrosome separation and spindle assembly."].
 - Localization: cytoplasm, cortex, asters, nuclear periphery, kinetochores; perinuclear targeting requires dhc-1/dnc-1/dnc-2 [PMID:15331665].
-- NUD-2/LIS-1 complex recruited to the nuclear envelope by the KASH protein UNC-83; hyp7 nuclear migration defects after lis-1(RNAi) [PMID:20005871 "One consists of the NudE homolog NUD-2 and the NudF/Lis1/Pac1 homolog LIS-1"].
-- Centrosome movement from the posterior cortex requires DHC-1 and LIS-1 [PMID:20599902 "When either dynein heavy chain (n=12) or lis-1 (n=4) was inactivated by RNAi, these movements failed and the centrosomes remained in the posterior"].
+- NUD-2/LIS-1 complex recruited to the nuclear envelope by the KASH protein UNC-83; hyp7 nuclear migration defects after lis-1(RNAi) [source: PMID:20005871 "One consists of the NudE homolog NUD-2 and the NudF/Lis1/Pac1 homolog LIS-1"].
+- Centrosome movement from the posterior cortex requires DHC-1 and LIS-1 [source: PMID:20599902 "When either dynein heavy chain (n=12) or lis-1 (n=4) was inactivated by RNAi, these movements failed and the centrosomes remained in the posterior"].
 - Germline: bipolar spindle defects, checkpoint-dependent arrest and apoptosis, slowed corpse engulfment, univalents [PMID:17376425].
 - Neurons: GABA synaptic vesicle trafficking defects and convulsion susceptibility [PMID:16996038].
 
@@ -24,4 +24,4 @@ abstract-only for 11685578, 15331665, 16996038, 17922003). Deep research (falcon
 
 ## 2026-11-30: re-review of REMOVE actions
 
-- ARBA signaling and cell communication are now TOO_GENERAL, not REMOVE. The review keeps synaptic transmission, GABAergic (IGI) as non-core, and GO places that term under both, so removing them contradicted the kept row [PMID:16996038 "We found that depletion of LIS1 pathway components resulted in defective GABA synaptic vesicle trafficking."]. This is not evidence of a wider signalling role.
+- ARBA signaling and cell communication are now TOO_GENERAL, not REMOVE. The review keeps synaptic transmission, GABAergic (IGI) as non-core, and GO places that term under both, so removing them contradicted the kept row [source: PMID:16996038 "We found that depletion of LIS1 pathway components resulted in defective GABA synaptic vesicle trafficking."]. This is not evidence of a wider signalling role.

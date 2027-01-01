@@ -6,10 +6,10 @@ No deep-research provider file; notes synthesized from the curated UniProt recor
 
 ## Core function
 - **Na+/Mg2+ exchanger; predominant cellular Mg2+ efflux system at the plasma membrane.**
-  [file:human/SLC41A1/SLC41A1-uniprot.txt "Na(+)/Mg(2+) ion exchanger that acts as a predominant Mg(2+)"]
+  [source: file:human/SLC41A1/SLC41A1-uniprot.txt "Na(+)/Mg(2+) ion exchanger that acts as a predominant Mg(2+)"]
   (CC:FUNCTION, ECO:0000269|PubMed:18367447, 22031603, 23661805, 23976986).
 - Transport is driven by the inward Na+ electrochemical gradient set by the Na+/K+ pump
-  [file:human/SLC41A1/SLC41A1-uniprot.txt "the inwardly directed electrochemical gradient for Na(+) ions"].
+  [source: file:human/SLC41A1/SLC41A1-uniprot.txt "the inwardly directed electrochemical gradient for Na(+) ions"].
   So the physiological direction is Mg2+ extrusion coupled to Na+ entry (antiport).
 - Magnesium:sodium antiporter activity (GO:0061768) is IMP-supported on the gene by three
   independent studies (PMID:22031603, 23661805, 23976986); Mg2+ transport / Mg2+ TM transport

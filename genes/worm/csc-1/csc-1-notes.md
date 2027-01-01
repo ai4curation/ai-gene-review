@@ -6,9 +6,7 @@
   PMID:12707312, 4 protein-binding IPI from the PDZ Y2H screen PMID:21110867, 3 IEA SubCell.
 - PMID:12707312 full text read. CSC-1 is a non-catalytic targeting subunit of the CPC
   (AIR-2/ICP-1/BIR-1/CSC-1). It binds BIR-1 directly; the CSC-1/BIR-1 dimer recruits ICP-1;
-  AIR-2 joins via ICP-1. CSC-1 does not stimulate AIR-2 kinase activity [PMID:12707312
-  "This activity is not stimulated by CSC-1/BIR-1, suggesting that these two subunits function
-  as targeting subunits for AIR-2 kinase."].
+  AIR-2 joins via ICP-1. CSC-1 does not stimulate AIR-2 kinase activity [source: PMID:12707312 "This activity is not stimulated by CSC-1/BIR-1, suggesting that these two subunits function as targeting subunits for AIR-2 kinase."].
 - Molecular function choice: no existing MF row besides protein binding. In core_functions I
   use GO:0030674 protein-macromolecule adaptor activity, because CSC-1 is needed for stable
   BIR-1/ICP-1 and BIR-1/AIR-2 association (bridging). No NEW MF annotation row is proposed:

@@ -5,10 +5,9 @@
 - 33 GOA rows. Cached extra papers: PMID:23599266 (Kono 2013 PIP-gated release), PMID:34563650
   (Arai & Kono 2021 review), PMID:9199513 (Hosomi 1997 ligand specificity). Only PMID:22147702 is
   full text; the rest are abstract-only.
-- Core: alpha-tocopherol binding [PMID:1569384 "indicating the specificity of the binding"] and
-  intermembrane transfer [PMID:8349655 "enhances its transfer between separate membranes"],
-  released at PI(4,5)P2-containing target membranes [PMID:23599266 "PIPs in the target membrane
-  promoted the intermembrane transfer of α-tocopherol by α-TTP"].
+- Core: alpha-tocopherol binding [source: PMID:1569384 "indicating the specificity of the binding"] and
+  intermembrane transfer [source: PMID:8349655 "enhances its transfer between separate membranes"],
+  released at PI(4,5)P2-containing target membranes [source: PMID:23599266 "PIPs in the target membrane promoted the intermembrane transfer of α-tocopherol by α-TTP"].
 - Decisions:
   - vitamin binding (IDA) MODIFY to vitamin E binding.
   - PI bisphosphate binding IBA MODIFY to PI(4,5)P2 / PI(3,4)P2 binding.

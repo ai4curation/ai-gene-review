@@ -9,17 +9,17 @@ MTHFD2 is a **bifunctional mitochondrial** enzyme of mitochondrial one-carbon (f
 
 1. **NAD-dependent methylenetetrahydrofolate dehydrogenase** (EC 1.5.1.15):
    Reaction=(6R)-5,10-methylene-5,6,7,8-tetrahydrofolate + NAD(+) = (6R)-5,10-methenyltetrahydrofolate + NADH
-   [file:human/MTHFD2/MTHFD2-uniprot.txt "NAD-dependent methylenetetrahydrofolate dehydrogenase"; EC=1.5.1.15]
+   [source: file:human/MTHFD2/MTHFD2-uniprot.txt "NAD-dependent methylenetetrahydrofolate dehydrogenase"] (EC=1.5.1.15)
 2. **Methenyltetrahydrofolate cyclohydrolase** (EC 3.5.4.9):
    Reaction=(6R)-5,10-methenyltetrahydrofolate + H2O = (6R)-10-formyltetrahydrofolate + H(+)
-   [file:human/MTHFD2/MTHFD2-uniprot.txt "Methenyltetrahydrofolate cyclohydrolase"; EC=3.5.4.9]
+   [source: file:human/MTHFD2/MTHFD2-uniprot.txt "Methenyltetrahydrofolate cyclohydrolase"] (EC=3.5.4.9)
 
 Together these convert 5,10-methylene-THF, via 5,10-methenyl-THF, to 10-formyl-THF, supplying one-carbon units (ultimately formate) from mitochondrial serine/glycine catabolism for cytosolic biosynthetic reactions (purine synthesis, formylmethionyl-tRNA for mitochondrial translation) [Reactome:R-HSA-6801328; Reactome:R-HSA-6801462].
 
 ### NAD+ vs NADP+ specificity (KEY)
-- The dehydrogenase is **NAD-specific** but "can also utilize NADP at a reduced efficiency" [file:human/MTHFD2/MTHFD2-uniprot.txt "Although its dehydrogenase activity is NAD-specific, it can"].
+- The dehydrogenase is **NAD-specific** but "can also utilize NADP at a reduced efficiency" [source: file:human/MTHFD2/MTHFD2-uniprot.txt "Although its dehydrogenase activity is NAD-specific, it can"].
 - Kinetics [file: uniprot]: KM=202 uM for NAD, KM=352 uM for NADP; Vmax=22.5 (NAD) vs 2.92 (NADP) umol/min/mg — i.e. NADP activity is ~8-fold lower Vmax and higher KM. So NAD+ activity (GO:0004487) is the physiological/core MF; NADP+ activity (GO:0004488) is a real but minor in-vitro capability → non-core.
-- Unique property: requires an enzyme-Mg2+ complex and inorganic phosphate to bind NAD [file:human/MTHFD2/MTHFD2-uniprot.txt "requires formation of an"; "enzyme-magnesium complex to allow binding of NAD"]. This is why Mg2+ (GO:0000287) and phosphate (GO:0042301) binding are annotated.
+- Unique property: requires an enzyme-Mg2+ complex and inorganic phosphate to bind NAD [source: file:human/MTHFD2/MTHFD2-uniprot.txt "requires formation of an"] [source: file:human/MTHFD2/MTHFD2-uniprot.txt "enzyme-magnesium complex to allow binding of NAD"]. This is why Mg2+ (GO:0000287) and phosphate (GO:0042301) binding are annotated.
 
 ### Distinction from MTHFD1 (cytosolic)
 "This NAD-dependent bifunctional enzyme has very different kinetic properties than the larger NADP-dependent trifunctional enzyme" [file:human/MTHFD2/MTHFD2-uniprot.txt]. MTHFD2 is bifunctional (DH + cyclohydrolase, no synthetase) and NAD-dependent; cytosolic MTHFD1 is trifunctional and NADP-dependent.

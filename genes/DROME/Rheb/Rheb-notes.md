@@ -8,21 +8,17 @@
   and entered by hand, the cache file was not kept (out of scope directory for this session).
 - No deep research provider available; literature summary in `Rheb-deep-research-manual.md`.
 - PMID:23028662 (Brown et al. 2012, mushroom body overexpression) read in full: overexpression
-  phenotypes only (Kenyon cell enlargement, 3 h memory deficit) [PMID:23028662 "Rheb
-  overexpression in the mushroom bodies causes a memory deficiency"]. Not used for NEW terms
+  phenotypes only (Kenyon cell enlargement, 3 h memory deficit) [source: PMID:23028662 "Rheb overexpression in the mushroom bodies causes a memory deficiency"]. Not used for NEW terms
   per the strict NEW bar (gain-of-function phenotype, not participation).
 
 ### Key decisions
 
 - Core MF: GTP-dependent activator of TORC1 kinase (GO:0043539 protein serine/threonine kinase
   activator activity, IBA) plus GTPase activity / GTP binding as the switch.
-- Core BP: positive regulation of TORC1 signaling (multiple IMP/IDA rows) [PMID:12766776
-  "Rheb functions in the insulin signalling pathway downstream of Tsc1-Tsc2 and upstream of
-  TOR"].
+- Core BP: positive regulation of TORC1 signaling (multiple IMP/IDA rows) [source: PMID:12766776 "Rheb functions in the insulin signalling pathway downstream of Tsc1-Tsc2 and upstream of TOR"].
 - `positive regulation of macroautophagy` (PMID:22952930) appears to be a sign error: the
   paper reports Rheb overexpression increases (non-significantly) p62 dots, which indicates
-  inhibition [PMID:22952930 "Enhancing TOR signaling by overexpression of its activator Rheb
-  or knockdown of the Rheb inhibitor Tsc2 also increased p62 dot number"]. MODIFY to negative
+  inhibition [source: PMID:22952930 "Enhancing TOR signaling by overexpression of its activator Rheb or knockdown of the Rheb inhibitor Tsc2 also increased p62 dot number"]. MODIFY to negative
   regulation of macroautophagy and recorded as a source defect (PROBABLE).
 - `positive regulation of axon guidance` (PMID:22319582): the only data are overexpression-
   induced misrouting; the direction does not follow. MARK_AS_OVER_ANNOTATED.
@@ -67,6 +63,6 @@ the positive TORC1 output.
 ## 2026-12-26 audit of REMOVE and over-annotated calls
 
 - Plasma membrane IBA stays over-annotated, but one of its 34 seeds is the one-to-one ortholog, yeast RHB1. Mammalian
-  Rheb lacks the targeting signals of Ras [PMID:16046393 "Rheb is confined to the endomembranes"].
-- Lipid homeostasis is now KEEP_AS_NON_CORE [PMID:28302666 "also accumulate large lipid droplets via a mechanism involving Rheb"].
+  Rheb lacks the targeting signals of Ras [source: PMID:16046393 "Rheb is confined to the endomembranes"].
+- Lipid homeostasis is now KEEP_AS_NON_CORE [source: PMID:28302666 "also accumulate large lipid droplets via a mechanism involving Rheb"].
 - Row for PMID:25977367 (aPKC in tracheal terminal cells) left unchanged. Its full text could not be retrieved in this audit.

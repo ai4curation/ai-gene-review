@@ -4,12 +4,12 @@ Review created 2026-10-03 for the ADAPTIVE_IMMUNITY project (T cell receptor are
 
 ## Biology summary
 
-- CD45 is a type I transmembrane receptor-type PTP on all nucleated hematopoietic cells; intrinsic PTPase activity shown biochemically [PMID:2853967 "The present study confirms that CD45 possesses intrinsic protein tyrosine phosphatase (PTPase) activity."].
-- Positive role: dephosphorylates the inhibitory C-terminal tyrosine of SFKs in T and B cells [PMID:9197241 "activates Src family kinases associated with B-cell and T-cell antigen receptor signaling by constitutive dephosphorylation of the inhibitory carboxy-terminal tyrosine phosphorylation site"].
-- Negative role: dephosphorylates activating tyrosines (HCK/LYN in macrophages; LCK Y394) [PMID:9197241 "CD45 decreases Src family kinase activity by dephosphorylating the tyrosine residue located within the kinase domain."]; [PMID:17719247 "a rheostat mechanism whereby CD45 differentially regulates the negatively acting pTyr-505 and positively acting pTyr-394 p56(lck) tyrosine kinase phosphorylation sites"].
+- CD45 is a type I transmembrane receptor-type PTP on all nucleated hematopoietic cells; intrinsic PTPase activity shown biochemically [source: PMID:2853967 "The present study confirms that CD45 possesses intrinsic protein tyrosine phosphatase (PTPase) activity."].
+- Positive role: dephosphorylates the inhibitory C-terminal tyrosine of SFKs in T and B cells [source: PMID:9197241 "activates Src family kinases associated with B-cell and T-cell antigen receptor signaling by constitutive dephosphorylation of the inhibitory carboxy-terminal tyrosine phosphorylation site"].
+- Negative role: dephosphorylates activating tyrosines (HCK/LYN in macrophages; LCK Y394) [source: PMID:9197241 "CD45 decreases Src family kinase activity by dephosphorylating the tyrosine residue located within the kinase domain."]; [source: PMID:17719247 "a rheostat mechanism whereby CD45 differentially regulates the negatively acting pTyr-505 and positively acting pTyr-394 p56(lck) tyrosine kinase phosphorylation sites"].
 - Substrate recognition: D1 binds LCK kinase, SH2 and unique domains; D2 binds kinase subdomain X [PMID:14625311].
-- Beyond T cells: CD45 with CD148 required for BCR and macrophage Fc receptor signaling [PMID:18249142]; JAK phosphatase dampening cytokine signaling [PMID:11201744 "In vitro, CD45 directly dephosphorylates and binds to JAKs."]; human anti-CD45 suppresses IL-4/JAK/STAT6 [PMID:12574355].
-- Human CD45 deficiency causes SCID [PMID:10700239 "Thus, CD45 deficiency in humans results in T- and B-lymphocyte dysfunction."].
+- Beyond T cells: CD45 with CD148 required for BCR and macrophage Fc receptor signaling [PMID:18249142]; JAK phosphatase dampening cytokine signaling [source: PMID:11201744 "In vitro, CD45 directly dephosphorylates and binds to JAKs."]; human anti-CD45 suppresses IL-4/JAK/STAT6 [PMID:12574355].
+- Human CD45 deficiency causes SCID [source: PMID:10700239 "Thus, CD45 deficiency in humans results in T- and B-lymphocyte dysfunction."].
 
 ## Curation decisions
 
@@ -30,10 +30,10 @@ Review created 2026-10-03 for the ADAPTIVE_IMMUNITY project (T cell receptor are
 Report: `PTPRC-deep-research-falcon.md` (Edison/falcon, completed in ~20 min). Used as leads only; every adopted claim was traced to a cached primary paper.
 
 Adopted (verified and cached):
-- CD45 as a "gatekeeper": maintains a regulatable pool of active LCK while suppressing zeta-chain phosphorylation [PMID:31641081 "Acute inhibition of Csk revealed that CD45 suppressed ζ-chain phosphorylation and was necessary for a regulatable pool of active Lck"]. Added to core function 1 and to the regulation of TCR signaling rows.
-- Size-based ectodomain segregation (kinetic segregation) [PMID:23580664 "the large ectodomains of CD45 and CD148 modulate their inhibitory effect by enabling their passive, size-based segregation from ligated TCR"]. Added to core function 1 and the description.
-- No known ligand, but extracellular dimerizing ligands inhibit CD45 [PMID:39454026 "despite a lack of a known ligand, CD45 activity can be modulated by extracellular dimerizing ligands"]. Used in the GO:0005001 rows, description, suggested question and a suggested experiment.
-- Second human SCID case [PMID:11145714 "provides direct evidence for the importance of CD45 in immune function in humans"].
+- CD45 as a "gatekeeper": maintains a regulatable pool of active LCK while suppressing zeta-chain phosphorylation [source: PMID:31641081 "Acute inhibition of Csk revealed that CD45 suppressed ζ-chain phosphorylation and was necessary for a regulatable pool of active Lck"]. Added to core function 1 and to the regulation of TCR signaling rows.
+- Size-based ectodomain segregation (kinetic segregation) [source: PMID:23580664 "the large ectodomains of CD45 and CD148 modulate their inhibitory effect by enabling their passive, size-based segregation from ligated TCR"]. Added to core function 1 and the description.
+- No known ligand, but extracellular dimerizing ligands inhibit CD45 [source: PMID:39454026 "despite a lack of a known ligand, CD45 activity can be modulated by extracellular dimerizing ligands"]. Used in the GO:0005001 rows, description, suggested question and a suggested experiment.
+- Second human SCID case [source: PMID:11145714 "provides direct evidence for the importance of CD45 in immune function in humans"].
 
 Rejected / not used:
 - JAK phosphatase role described by the report as "less securely established". Kept as a separate core function because the primary mouse paper shows direct in vitro dephosphorylation and binding of JAKs (PMID:11201744) and human anti-CD45 data agree (PMID:12574355); recorded as moderate confidence.

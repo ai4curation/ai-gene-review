@@ -7,8 +7,8 @@ for a sub-worker.
 
 UniProt names B7QDG3 as the reviewed Ixodes scapularis NAD(P)HX epimerase and
 cross-references HAMAP MF_01966, PANTHER PTHR13232 and PTHR13232:SF10
-[file:IXOSC/B7QDG3/B7QDG3-uniprot.txt, "DR   HAMAP; MF_01966; NADHX_epimerase; 1."],
-[file:IXOSC/B7QDG3/B7QDG3-uniprot.txt, "DR   PANTHER; PTHR13232:SF10; NAD(P)H-HYDRATE EPIMERASE; 1."].
+[source: file:IXOSC/B7QDG3/B7QDG3-uniprot.txt "HAMAP; MF_01966; NADHX_epimerase; 1."],
+[source: file:IXOSC/B7QDG3/B7QDG3-uniprot.txt "PANTHER; PTHR13232:SF10; NAD(P)H-HYDRATE EPIMERASE; 1."].
 The functional CC lines are HAMAP MF_03159 consequents that identify the
 protein as the enzyme interconverting (6R)- and (6S)-NADHX or NADPHX.
 

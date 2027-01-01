@@ -28,28 +28,18 @@ in vivo defence and for collateral ssDNA cleavage.
 ## 2. Structure and the single-vs-two-active-site question
 
 The 2.8 Å ternary structure is of this very protein:
-[PMID:27114038 "The structure revealed that AsCpf1 adopts a bilobed architecture consisting of an
-α-helical recognition (REC) lobe and a nuclease (NUC) lobe, with the crRNA–target DNA heteroduplex
-bound to the positively charged, central channel between the two lobes"] and
-[PMID:27114038 "AsCpf1 recognizes the crRNA scaffold and the 5′-TTTN-3′ PAM in structure- and
-sequence-dependent manners."], with PAM readout by both base and shape:
-[PMID:27114038 "AsCpf1 recognizes the 5'-TTTN-3' protospacer adjacent motif by base and shape
-readout mechanisms."].
+[source: PMID:27114038 "The structure revealed that AsCpf1 adopts a bilobed architecture consisting of an α-helical recognition (REC) lobe and a nuclease (NUC) lobe, with the crRNA–target DNA heteroduplex bound to the positively charged, central channel between the two lobes"] and
+[source: PMID:27114038 "AsCpf1 recognizes the crRNA scaffold and the 5′-TTTN-3′ PAM in structure- and sequence-dependent manners."], with PAM readout by both base and shape:
+[source: PMID:27114038 "AsCpf1 recognizes the 5'-TTTN-3' protospacer adjacent motif by base and shape readout mechanisms."].
 
 Yamano et al. proposed that RuvC and a second "Nuc" domain cut the two strands separately:
-[PMID:27114038 "AsCpf1 contains the RuvC domain and a putative novel nuclease domain, which are
-responsible for cleaving the non-target and target strands, respectively, and for jointly generating
-staggered DNA double-strand breaks."]. UniProt's DOMAIN block for U2UMQ6 still follows that reading
+[source: PMID:27114038 "AsCpf1 contains the RuvC domain and a putative novel nuclease domain, which are responsible for cleaving the non-target and target strands, respectively, and for jointly generating staggered DNA double-strand breaks."]. UniProt's DOMAIN block for U2UMQ6 still follows that reading
 ("One nuclease site is found in the discontinuous RuvC domain ... the other in the NUC domain").
 
 The field has since converged on a single RuvC site that cuts both strands sequentially, on the
-basis of FnCas12a mutagenesis [PMID:28431230 "we hypothesized that Cas12a also cleaves both the
-target and non-target DNA strands using a single active site."] and the E1006Q result
-[PMID:28431230 "The complete loss of target strand DNA cleavage observed for the E1006Q mutant
-(Figure 5B) suggests that the RuvC domain is not simply required for proper coordination of target
-strand, but that instead it directly catalyzes target strand cleavage."], and this is how reviews
-now state it [PMID:30936531 "Cas12a possesses a single nuclease domain (RuvC) that is activated upon
-a crRNA targeting sequence (or spacer) binding to a complementary single-stranded DNA (ssDNA) or"].
+basis of FnCas12a mutagenesis [source: PMID:28431230 "we hypothesized that Cas12a also cleaves both the target and non-target DNA strands using a single active site."] and the E1006Q result
+[source: PMID:28431230 "The complete loss of target strand DNA cleavage observed for the E1006Q mutant (Figure 5B) suggests that the RuvC domain is not simply required for proper coordination of target strand, but that instead it directly catalyzes target strand cleavage."], and this is how reviews
+now state it [source: PMID:30936531 "Cas12a possesses a single nuclease domain (RuvC) that is activated upon a crRNA targeting sequence (or spacer) binding to a complementary single-stranded DNA (ssDNA) or"].
 
 **Curation consequence: one DNase molecular function, not two.** The cis dsDNA break and the trans
 ssDNA cleavage come from the same site and are distinguished by substrate and by activation state,
@@ -63,23 +53,17 @@ rather than two independent active sites.
 UniProt FUNCTION (ECO:0000269|PubMed:26422227): "Has dsDNA endonuclease activity, results in
 staggered 4-base 5' overhangs 19 and 22 bases downstream of the PAM on the non-targeted and targeted
 strand respectively." This ortholog is one of the two of sixteen screened that worked:
-[PMID:26422227 "However, when tested in human embryonic kidney 293FT (HEK 293FT) cells, only 2 out of
-the 8 Cpf1-family proteins (7 – AsCpf1 and 13 – LbCpf1) exhibited detectable levels of
-nuclease-induced indels"] — a biotechnology result, recorded here only as the reason this ortholog
+[source: PMID:26422227 "However, when tested in human embryonic kidney 293FT (HEK 293FT) cells, only 2 out of the 8 Cpf1-family proteins (7 – AsCpf1 and 13 – LbCpf1) exhibited detectable levels of nuclease-induced indels"] — a biotechnology result, recorded here only as the reason this ortholog
 is so well studied, and deliberately kept out of the review's `description` and `core_functions`.
 
 ### 3b. trans (collateral) ssDNase, same RuvC site
 
 This is the one activity better documented for As than for Fn. The general phenomenon:
-[PMID:29449511 "Here we show that RNA-guided DNA binding unleashes indiscriminate single-stranded DNA
-(ssDNA) cleavage activity by Cas12a that completely degrades ssDNA molecules."] (abstract-only
+[source: PMID:29449511 "Here we show that RNA-guided DNA binding unleashes indiscriminate single-stranded DNA (ssDNA) cleavage activity by Cas12a that completely degrades ssDNA molecules."] (abstract-only
 cache). The As-specific evidence is in the AcrVA1 paper, which assayed Mb, Lb and AsCas12a side by
 side on both substrates:
-[PMID:30936531 "AcrVA1 blocked dsDNA cleavage by all three Cas12a orthologs, whereas AcrVA4 and
-AcrVA5 were effective against Moraxella bovoculi (Mb) Cas12a and LbCas12a but not Acidaminococcus
-sp. (As) Cas12a"] and
-[PMID:30936531 "The pattern of inhibition was generally the same for Cas12a-mediated ssDNA cleavage
-but activity was not completely abolished by any inhibitor"]. The second sentence presupposes
+[source: PMID:30936531 "AcrVA1 blocked dsDNA cleavage by all three Cas12a orthologs, whereas AcrVA4 and AcrVA5 were effective against Moraxella bovoculi (Mb) Cas12a and LbCas12a but not Acidaminococcus sp. (As) Cas12a"] and
+[source: PMID:30936531 "The pattern of inhibition was generally the same for Cas12a-mediated ssDNA cleavage but activity was not completely abolished by any inhibitor"]. The second sentence presupposes
 measurable AsCas12a ssDNA cleavage, and the framing sentence of the same paper states that the RuvC
 site is activated on ssDNA or dsDNA targets. Asserted as `NEW` with `GO:0000014 single-stranded DNA
 endonuclease activity`.
@@ -92,11 +76,9 @@ and its descendants are reagent uses, not functions of the gene in *Acidaminococ
 For this entry UniProt says "In this CRISPR system correct processing of pre-crRNA requires only this
 protein and the CRISPR locus (By similarity)", and both ECs carry `ECO:0000250|UniProtKB:A0Q7Q2`.
 The activity is a family-level property of Cas12a — stated generally in
-[PMID:30936531 "After expression of the CRISPR array and Cas proteins, Cas12a catalyzes precursor
-CRISPR-RNA (pre-crRNA) processing to form a Cas12a-crRNA complex (or ribonucleoprotein, RNP)"] — and
+[source: PMID:30936531 "After expression of the CRISPR array and Cas proteins, Cas12a catalyzes precursor CRISPR-RNA (pre-crRNA) processing to form a Cas12a-crRNA complex (or ribonucleoprotein, RNP)"] — and
 directly measured on the Francisella ortholog
-[PMID:27096362 "We show that type V-A Cpf1 from Francisella novicida is a dual-nuclease that is
-specific to crRNA biogenesis and target DNA interference."]. Asserted as `NEW` with evidence code
+[source: PMID:27096362 "We show that type V-A Cpf1 from Francisella novicida is a dual-nuclease that is specific to crRNA biogenesis and target DNA interference."]. Asserted as `NEW` with evidence code
 **ISS** and a WITH entry of UniProtKB:A0Q7Q2, matching the basis UniProt itself used, rather than
 claiming direct evidence this entry does not have.
 
@@ -104,11 +86,8 @@ claiming direct evidence this entry does not have.
 
 Unlike the Francisella entry, this one has phage-challenge data, from a Cas12m paper that used
 AsCas12a as its positive control:
-[PMID:38261981 "the AsCas12a effector provided a reduction in plaque formation with variable
-efficiency for almost all phages tested except T4 (WT)"], with the T4 exception explained by DNA
-modification [PMID:38261981 "The limited AsCas12a immunity against T4 (WT) is most likely due to the
-naturally occurring glycosylation of cytosines, as the T4 phage variants containing hydroxymethyl or
-unmodified cytosines were efficiently targeted."]. UniProt records the same: "Protects E.coli against
+[source: PMID:38261981 "the AsCas12a effector provided a reduction in plaque formation with variable efficiency for almost all phages tested except T4 (WT)"], with the T4 exception explained by DNA
+modification [source: PMID:38261981 "The limited AsCas12a immunity against T4 (WT) is most likely due to the naturally occurring glycosylation of cytosines, as the T4 phage variants containing hydroxymethyl or unmodified cytosines were efficiently targeted."]. UniProt records the same: "Protects E.coli against
 plasmids and bacteriophage M13mp18, phage T4 with hydroxymethyl or unmodified (but not glycosylated)
 cytosines and to a lesser extent against lambda and VpaE1 phage".
 
@@ -142,9 +121,7 @@ EC **4.6.1.22** has again produced no GOA row, so the crRNA-processing activity 
 added as `NEW` with `GO:0004521 RNA endonuclease activity`. Rationale for that term rather than
 `GO:0016891`/`GO:0016892`: those two stipulate a hydrolytic mechanism and this reaction is a
 metal-independent transesterification leaving a 2',3'-cyclic phosphate
-[PMID:28431230 "Combined, these results demonstrate that pre-crRNA processing by FnCas12a proceeds
-through a metal-independent catalytic mechanism involving a nucleophilic attack on the scissile
-phosphate by the 2’-hydroxyl of the upstream ribonucleotide."]. `GO:0004521` is mechanism-agnostic
+[source: PMID:28431230 "Combined, these results demonstrate that pre-crRNA processing by FnCas12a proceeds through a metal-independent catalytic mechanism involving a nucleophilic attack on the scissile phosphate by the 2’-hydroxyl of the upstream ribonucleotide."]. `GO:0004521` is mechanism-agnostic
 and sits under `GO:0004519`/`GO:0004540`, not under a hydrolase parent.
 
 ## 6. What is deliberately NOT asserted

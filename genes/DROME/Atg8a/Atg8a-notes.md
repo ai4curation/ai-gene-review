@@ -44,15 +44,11 @@
   Atg8a and Atg8b come from a Diptera-level duplication inside the GABARAP clade
   (PTN000861087), not the LC3 clade. Atg8a is 88% identical to human GABARAP and about 31% to
   LC3A/LC3B (`Atg8a-bioinformatics/RESULTS.md`). Atg8b is testis-restricted and dispensable for
-  autophagy [PMID:33249988 "expression of Atg8b is restricted to the male germline and its loss
-  causes male sterility without affecting autophagy"].
+  autophagy [source: PMID:33249988 "expression of Atg8b is restricted to the male germline and its loss causes male sterility without affecting autophagy"].
 - Ubiquitin-like protein with Gly116 followed by five residues (MAKIN) that Atg4 removes.
   Conjugated to phosphatidylethanolamine by the Atg7/Atg3/Atg12-Atg5-Atg16 system
-  [PMID:37248218 "we replaced the codon coding for the glycine near the C-terminus (Gly116, to be
-  conjugated to PE) with a stop codon in the endogenous Atg8a locus (Atg8aG116*)"; PMID:23873149
-  "Small amounts of lipidated Atg8a (Atg8a-II) were detected in wild-type midgut extracts, but not
-  in either Atg7 or Atg8a mutant midguts"]. In vitro, Atg7 forms a thioester with Atg8a
-  [PMID:23873149 "As expected, Uba1 and Atg7 were charged with ubiquitin and Atg8a, respectively"].
+  [source: PMID:37248218 "we replaced the codon coding for the glycine near the C-terminus (Gly116, to be conjugated to PE) with a stop codon in the endogenous Atg8a locus (Atg8aG116*)"] [source: PMID:23873149 "Small amounts of lipidated Atg8a (Atg8a-II) were detected in wild-type midgut extracts, but not in either Atg7 or Atg8a mutant midguts"]. In vitro, Atg7 forms a thioester with Atg8a
+  [source: PMID:23873149 "As expected, Uba1 and Atg7 were charged with ubiquitin and Atg8a, respectively"].
 - The PE bond is covalent (amide to the ethanolamine head group). GO defines binding as
   "The selective, non-covalent, often stoichiometric, interaction of a molecule with one or more
   specific sites on another molecule" (GO:0005488, QuickGO 2026-11-17), and GO:0008429 is a child
@@ -62,11 +58,8 @@
 
 ## Function in the fly (experimental)
 
-- Autophagosome formation: Atg8a mutant enterocytes have fewer autophagosomes [PMID:37633267
-  "By contrast, Atg8aΔ mutant intestine enterocytes exhibit decreased autophagosome structures"];
-  lipidated Atg8a is required for autophagy [PMID:33249988 "lipidated Atg8a is required for
-  autophagy, while its non-lipidated form is essential for developmentally programmed larval midgut
-  elimination and viability"].
+- Autophagosome formation: Atg8a mutant enterocytes have fewer autophagosomes [source: PMID:37633267 "By contrast, Atg8aΔ mutant intestine enterocytes exhibit decreased autophagosome structures"];
+  lipidated Atg8a is required for autophagy [source: PMID:33249988 "lipidated Atg8a is required for autophagy, while its non-lipidated form is essential for developmentally programmed larval midgut elimination and viability"].
 - Location: mCherry-Atg8a marks "all autophagic structures: phagophores, autophagosomes and
   autolysosomes" [PMID:25481477]; Atg8a-II is the "membrane-associated, faster migrating active
   form" [PMID:25481477]. Also seen in amphisomes (PMID:22863314) and autolysosomes (PMID:20713604)
@@ -75,26 +68,19 @@
   Kenny and ubiquitinated proteins and have a reduced lifespan, like Atg8a nulls [PMID:35649355].
   LIR partners in the fly include Atg1 (PMID:23043107), DOR/TP53INP (Y2H, PMID:14605208,
   PMID:37061542), Sequoia, YL-1 and Sir2 (PMID:32460019), GMAP (Golgi turnover, PMID:35649355),
-  the ER-phagy receptors Atl and Trp1 [PMID:37633267 "Atl and Trp1 interact with Atg8a through
-  putative LC3-interacting region (LIR) motifs"], and, by Y2H, Nedd4 (PMID:35226578).
+  the ER-phagy receptors Atl and Trp1 [source: PMID:37633267 "Atl and Trp1 interact with Atg8a through putative LC3-interacting region (LIR) motifs"], and, by Y2H, Nedd4 (PMID:35226578).
 - Mitophagy: in vps13d and pink1 mutant midgut cells Atg8a accumulates around mitochondria that
-  fail to be cleared [PMID:34459871 "Atg8a puncta in these mutant cells were enlarged and seemed
-  to localize around ATP5a-labeled mitochondria that failed to be degraded"]. BNIP3 carries a LIR
+  fail to be cleared [source: PMID:34459871 "Atg8a puncta in these mutant cells were enlarged and seemed to localize around ATP5a-labeled mitochondria that failed to be degraded"]. BNIP3 carries a LIR
   and an Atg18a-binding MER motif that together are needed for mitophagy in remodelling muscle
   (PMID:40801807). No study found that measured mitochondrial retention in Atg8a mutant cells.
 - Maturation and fusion: Klp98A, needed for autophagosome-lysosome fusion, associates with Atg8
-  [PMID:27142690 "This function correlates with the association of Klp98A with the autophagosomal
-  protein Atg8 and with the endolysosomal protein Rab14"]. In glial LC3-associated phagocytosis,
+  [source: PMID:27142690 "This function correlates with the association of Klp98A with the autophagosomal protein Atg8 and with the endolysosomal protein Rab14"]. In glial LC3-associated phagocytosis,
   Atg8a conjugation to phagosomes promotes their fusion with lysosomes (PMID:37248218).
 - Lipidation-independent roles: non-lipidated Atg8a is needed for midgut elimination and viability
   (PMID:33249988); midgut removal needs Atg8a but not Atg7/Atg3 (PMID:23873149, PMID:25882046).
 - Organismal: loss of Atg8a reduces lifespan and climbing and causes neuronal degeneration
-  [PMID:38701988 "the loss of Atg8a affected autophagy and resulted in partial lethality, abnormal
-  wings, decreased lifespan, and decreased climbing ability in flies"; PMID:18059160 "Mutations in
-  the Atg8a gene (autophagy-related 8a) result in reduced lifespan, IUP accumulation and increased
-  sensitivity to oxidative stress"].
-- Starvation in fly experiments is a move to a sugar-only diet [PMID:25481477 "feeding larvae are
-  usually transferred from a rich culture medium to 20% sucrose"], i.e. amino-acid deprivation.
+  [source: PMID:38701988 "the loss of Atg8a affected autophagy and resulted in partial lethality, abnormal wings, decreased lifespan, and decreased climbing ability in flies"] [source: PMID:18059160 "Mutations in the Atg8a gene (autophagy-related 8a) result in reduced lifespan, IUP accumulation and increased sensitivity to oxidative stress"].
+- Starvation in fly experiments is a move to a sugar-only diet [source: PMID:25481477 "feeding larvae are usually transferred from a rich culture medium to 20% sucrose"], i.e. amino-acid deprivation.
 
 ## IBA rows (PANTHER PTHR10969)
 
@@ -116,10 +102,8 @@
   seeded by human Atg8-family proteins. Fly: Nedd4 by Y2H only. KEEP_AS_NON_CORE (one class of LIR
   partner), as in the human reviews.
 - PTN000861087 (Eumetazoa GABARAP clade): GABA receptor binding, seeded by rat and human GABARAP,
-  whose partner is the GABA-A receptor gamma2 subunit [PMID:9892355 "GABARAP, which can interact
-  with the gamma2 subunit of GABA(A) receptors"]. Insects have RDL, LCCH3 and GRD subunits rather
-  than vertebrate gamma subunits [PMID:20924418 "including three RDL, one LCCH3, and one GRD
-  subunit"]. No fly binding data (searches above). Atg8a keeps the GABARAP sequence (88% identity),
+  whose partner is the GABA-A receptor gamma2 subunit [source: PMID:9892355 "GABARAP, which can interact with the gamma2 subunit of GABA(A) receptors"]. Insects have RDL, LCCH3 and GRD subunits rather
+  than vertebrate gamma subunits [source: PMID:20924418 "including three RDL, one LCCH3, and one GRD subunit"]. No fly binding data (searches above). Atg8a keeps the GABARAP sequence (88% identity),
   so a binding capacity is not excluded, but nothing shows a fly partner. MARK_AS_OVER_ANNOTATED.
 
 ## Other decisions

@@ -25,8 +25,7 @@ cloned, expressed, assayed and knocked out twice, under two other names.
 ## 2. The protein IS the characterised V. cholerae lecithinase (Lec)
 
 Fiore et al. 1997 cloned a *V. cholerae* phospholipase they called `lec`
-[PMID:9234762 "Sequence analysis revealed a 1,254-bp open reading frame (lec) encoding a
-418-amino-acid protein with a predicted molecular weight of 47,600"]. Q9KMV0 is also 418 aa
+[source: PMID:9234762 "Sequence analysis revealed a 1,254-bp open reading frame (lec) encoding a 418-amino-acid protein with a predicted molecular weight of 47,600"]. Q9KMV0 is also 418 aa
 with 47,703 MW. I checked this properly rather than by arithmetic: the Fiore protein is
 GenBank AAA92960.1 (U50074, strain E7946 El Tor), and a full-length global alignment to
 Q9KMV0 is gap-free with **exactly two mismatches** (M230/R231 vs I230/A231) —
@@ -34,26 +33,18 @@ Q9KMV0 is gap-free with **exactly two mismatches** (M230/R231 vs I230/A231) —
 [file:VIBCH/VC_A0218/VC_A0218-bioinformatics/RESULTS.md].
 
 Genomic context corroborates it independently. Fiore et al. mapped `lec` next to the
-haemolysin and lipase genes [PMID:9234762 "revealed that lec, hlyA (hemolysin), and hlyC
-(lipase) are adjacent on the V. cholerae chromosome"], and in N16961 `hlyA` is VCA0219 —
+haemolysin and lipase genes [source: PMID:9234762 "revealed that lec, hlyA (hemolysin), and hlyC (lipase) are adjacent on the V. cholerae chromosome"], and in N16961 `hlyA` is VCA0219 —
 the immediate neighbour of VCA0218. Syed et al. state the arrangement in N16961 locus-tag
-terms [PMID:19717600 "the tlh gene is adjacent to and divergently transcribed from the hlyA
-gene"].
+terms [source: PMID:19717600 "the tlh gene is adjacent to and divergently transcribed from the hlyA gene"].
 
 What Fiore et al. actually showed, for this protein:
 
-- Secreted/diffusible lecithinase activity: [PMID:9234762 "with enzyme production
-  visualized as a zone of clearing around colonies plated on egg yolk agar"].
+- Secreted/diffusible lecithinase activity: [source: PMID:9234762 "with enzyme production visualized as a zone of clearing around colonies plated on egg yolk agar"].
 - Phospholipase activity of the gene product itself, in two hosts:
-  [PMID:9234762 "Polyacrylamide gel electrophoresis combined with an egg yolk agarose
-  overlay demonstrated phospholipase activity migrating at a relative molecular weight of
-  45,000 in preparations of V. cholerae and the Escherichia coli clone"].
-- Loss-of-function: [PMID:9234762 "The resulting mutant lacked lecithinase activity on egg
-  yolk agar but had undiminished reactivity in rabbit ligated ileal loop assays"].
+  [source: PMID:9234762 "Polyacrylamide gel electrophoresis combined with an egg yolk agarose overlay demonstrated phospholipase activity migrating at a relative molecular weight of 45,000 in preparations of V. cholerae and the Escherichia coli clone"].
+- Loss-of-function: [source: PMID:9234762 "The resulting mutant lacked lecithinase activity on egg yolk agar but had undiminished reactivity in rabbit ligated ileal loop assays"].
 - A predicted signal sequence and lipid-binding motif
-  [PMID:9234762 "A potential signal sequence exists in the predicted amino acid sequence,
-  as does a lipid binding motif found in prokaryotic and eukaryotic phospholipases and
-  lipases"].
+  [source: PMID:9234762 "A potential signal sequence exists in the predicted amino acid sequence, as does a lipid binding motif found in prokaryotic and eukaryotic phospholipases and lipases"].
 
 Only the abstract of PMID:9234762 is cached (`full_text_available: false`), so the
 substrate class (A1 / A2 / B) was not determined here as far as I can see, and I have not
@@ -66,37 +57,21 @@ UniProt uncurated, but it is not merely inherited from *V. parahaemolyticus*: Sy
 2009 identify VCA0218 as *V. cholerae*'s thermolabile haemolysin and demonstrate the
 phenotype genetically.
 
-- The identification: [PMID:19717600 "VCA0218 encodes a thermolabile hemolysin, Tlh, which
-  has phospholipase and lecithinase activity"] — their citation 14 for the activity is
+- The identification: [source: PMID:19717600 "VCA0218 encodes a thermolabile hemolysin, Tlh, which has phospholipase and lecithinase activity"] — their citation 14 for the activity is
   Fiore et al., which the later remark about "a previous study with rabbits ( 14 )" (the
   ileal loop assay) confirms.
-- They built the mutant themselves: [PMID:19717600 "Splicing-by-overlap-extension (SOE) PCR
-  ( 26 ) was used to generate the deletion mutations in tlh , cdgD , and frhC"].
-- The genetic test: [PMID:19717600 "Importantly, the hemolytic activity of the fliA strain
-  is abrogated when tlh is inactivated, demonstrating that the flagellum-regulated
-  hemolysin is the thermolabile hemolysin Tlh"], restated in the Discussion
-  [PMID:19717600 "inactivation of tlh in these mutants renders them nonhemolytic, thus
-  identifying thermolabile hemolysin as the flagellum-regulated hemolysin"].
-- Target cell: human type O erythrocytes [PMID:19717600 "The rpoN , flrA , flrC , and fliA
-  flagellar regulatory mutants also demonstrate increased hemolysis of human type O
-  erythrocytes"]. They were able to attribute the lysis to Tlh partly because the classical
-  strain they used is HlyA-negative [PMID:19717600 "VCA0219 encodes the “El Tor” hemolysin
-  HlyA, and the O395 strain used in these studies contains a deletion in hlyA that renders
-  this strain HlyA − ( 19 ); thus, HlyA cannot be the flagellum-regulated hemolysin"], and
-  the third candidate does not lyse human cells [PMID:19717600 "VCA0594 encodes a
-  hemolysin, Hlx, which was determined to lyse sheep but not human erythrocytes ( 45 )"].
+- They built the mutant themselves: [source: PMID:19717600 "Splicing-by-overlap-extension (SOE) PCR ( 26 ) was used to generate the deletion mutations in tlh , cdgD , and frhC"].
+- The genetic test: [source: PMID:19717600 "Importantly, the hemolytic activity of the fliA strain is abrogated when tlh is inactivated, demonstrating that the flagellum-regulated hemolysin is the thermolabile hemolysin Tlh"], restated in the Discussion
+  [source: PMID:19717600 "inactivation of tlh in these mutants renders them nonhemolytic, thus identifying thermolabile hemolysin as the flagellum-regulated hemolysin"].
+- Target cell: human type O erythrocytes [source: PMID:19717600 "The rpoN , flrA , flrC , and fliA flagellar regulatory mutants also demonstrate increased hemolysis of human type O erythrocytes"]. They were able to attribute the lysis to Tlh partly because the classical
+  strain they used is HlyA-negative [source: PMID:19717600 "VCA0219 encodes the ... El Tor ... hemolysin HlyA, and the O395 strain used in these studies contains a deletion in hlyA that renders this strain HlyA − ( 19 ); thus, HlyA cannot be the flagellum-regulated hemolysin"], and
+  the third candidate does not lyse human cells [source: PMID:19717600 "VCA0594 encodes a hemolysin, Hlx, which was determined to lyse sheep but not human erythrocytes ( 45 )"].
 - Regulation: `tlh` is repressed by the flagellar hierarchy
-  [PMID:19717600 "we can conclude that the flagellar regulatory hierarchy represses the
-  transcription of tlh"], with the qRT-PCR fold changes reported only as a range across
-  seven genes [PMID:19717600 "ranging from approximately twofold for tcpA to approximately
-  eightfold for hlyA"] — so no specific number for `tlh`.
+  [source: PMID:19717600 "we can conclude that the flagellar regulatory hierarchy represses the transcription of tlh"], with the qRT-PCR fold changes reported only as a range across
+  seven genes [source: PMID:19717600 "ranging from approximately twofold for tcpA to approximately eightfold for hlyA"] — so no specific number for `tlh`.
 - Not a dominant colonisation factor, and the paper is internally inconsistent about how
-  small the defect was: Results say [PMID:19717600 "the tlh V. cholerae strain colonized
-  only slightly worse than the wild-type parent (competitive index, 0.67; P = 0.029)"]
-  while the Discussion says [PMID:19717600 "The tlh mutant colonized infant mice similarly
-  to the wild-type strain"]. Either way: [PMID:19717600 "This indicates that thermolabile
-  hemolysin does not play a critical role in colonization of the intestine, at least in
-  this particular animal model"]. Consistent with Fiore's undiminished ileal loop response.
+  small the defect was: Results say [source: PMID:19717600 "the tlh V. cholerae strain colonized only slightly worse than the wild-type parent (competitive index, 0.67; P = 0.029)"]
+  while the Discussion says [source: PMID:19717600 "The tlh mutant colonized infant mice similarly to the wild-type strain"]. Either way: [source: PMID:19717600 "This indicates that thermolabile hemolysin does not play a critical role in colonization of the intestine, at least in this particular animal model"]. Consistent with Fiore's undiminished ileal loop response.
 
 Caveat worth keeping: Syed et al. worked in the classical biotype strain O395 while using
 N16961 locus tags; Fiore worked in El Tor E7946. Q9KMV0 is El Tor N16961. Given 99.5%
@@ -112,54 +87,33 @@ Q9KMV0 is 63.2% identical over all 418 residues to Q68CM4, the *V. parahaemolyti
 
 What is established for that orthologue is a specific and unusual enzymology. Shinoda et
 al. purified LDH from an *E. coli* transformant and showed it hydrolyses both acyl esters
-of phosphatidylcholine [PMID:1791426 "The LDH was a phospholipase hydrolysing both fatty
-acid esters of phospholipid, i.e. it hydrolysed phosphatidylcholine (PC) to
-lysophosphatidylcholine (LPC) and then LPC to glycerophosphorylcholine (GPC)"], and
+of phosphatidylcholine [source: PMID:1791426 "The LDH was a phospholipase hydrolysing both fatty acid esters of phospholipid, i.e. it hydrolysed phosphatidylcholine (PC) to lysophosphatidylcholine (LPC) and then LPC to glycerophosphorylcholine (GPC)"], and
 explained the haemolysis mechanistically — the haemolytic agent is the lysophospholipid
 intermediate, which accumulates because the two steps run at similar rates
-[PMID:1791426 "Phospholipase B, however, does not usually show haemolytic activity, because
-the intermediate (LPC), which is the actual haemolytic agent, is immediately hydrolysed to
-the final product (GPC)"]. Their conclusion [PMID:1791426 "LDH of V. parahaemolyticus is an
-atypical phospholipase to be designated as phospholipase A2/lysophospholipase"].
+[source: PMID:1791426 "Phospholipase B, however, does not usually show haemolytic activity, because the intermediate (LPC), which is the actual haemolytic agent, is immediately hydrolysed to the final product (GPC)"]. Their conclusion [source: PMID:1791426 "LDH of V. parahaemolyticus is an atypical phospholipase to be designated as phospholipase A2/lysophospholipase"].
 
 The same two activities travel together across the family, which is what makes the transfer
 to *V. cholerae* reasonable rather than speculative:
 
 - *V. alginolyticus* TLH, 94% identical to *V. parahaemolyticus* LDH/TLH, purified
-  recombinant: [PMID:20662368 "TLH purified by the nickel-nitrilotriacetic acid (Ni-NTA)
-  His-Bind Resin method showed phospholipase activity on an egg yolk emulsion plate and
-  hemolytic activity against flounder erythrocytes"], and it carries the same fold
-  [PMID:20662368 "The sequence analysis also indicated that it contained a GDSL lipase
-  domain like VHH"].
+  recombinant: [source: PMID:20662368 "TLH purified by the nickel-nitrilotriacetic acid (Ni-NTA) His-Bind Resin method showed phospholipase activity on an egg yolk emulsion plate and hemolytic activity against flounder erythrocytes"], and it carries the same fold
+  [source: PMID:20662368 "The sequence analysis also indicated that it contained a GDSL lipase domain like VHH"].
 - *Photobacterium damselae* PPP, 53–55% identical to the Vibrio proteins, with a knockout:
-  [PMID:17958612 "The culture supernatant of wild-type P. damselae ssp. piscicida showed
-  phospholipase activity, while that of a PPP gene knockout mutant did not"] and
-  [PMID:17958612 "The rPPP also showed lecithin-dependent haemolytic activity against
-  mammalian erythrocytes and direct haemolytic activity against fish erythrocytes"].
-  Note that paper also puts GCAT at arm's length: [PMID:17958612 "while it showed low
-  identities (23-26%) with glycerophospholipid cholesterol acyltransferase of Aeromonas
-  spp."].
-- *Vibrio* sp. MA3 Vhe1: [PMID:37458864 "A BLAST homology search indicated that Vhe1 belongs
-  the lecithin-dependent hemolysin/thermolabile hemolysin (LDH/TLH) family"], and both
-  activities reside in the one protein [PMID:37458864 "the optimal temperature for both the
-  hemolytic and phospholipase activities of Vhe1 was 50 °C"].
+  [source: PMID:17958612 "The culture supernatant of wild-type P. damselae ssp. piscicida showed phospholipase activity, while that of a PPP gene knockout mutant did not"] and
+  [source: PMID:17958612 "The rPPP also showed lecithin-dependent haemolytic activity against mammalian erythrocytes and direct haemolytic activity against fish erythrocytes"].
+  Note that paper also puts GCAT at arm's length: [source: PMID:17958612 "while it showed low identities (23-26%) with glycerophospholipid cholesterol acyltransferase of Aeromonas spp."].
+- *Vibrio* sp. MA3 Vhe1: [source: PMID:37458864 "A BLAST homology search indicated that Vhe1 belongs the lecithin-dependent hemolysin/thermolabile hemolysin (LDH/TLH) family"], and both
+  activities reside in the one protein [source: PMID:37458864 "the optimal temperature for both the hemolytic and phospholipase activities of Vhe1 was 50 °C"].
 - The catalytic machinery is the SGNH triad, not anything exotic:
-  [PMID:36136547 "Multiple sequence alignment of LDH of V. parahaemolyticus against other
-  Vibrio species showed that LDH has well-conserved GDSL and SGNH motifs, characteristic of
-  the hydrolase/esterase superfamily"] and [PMID:36136547 "the homology model showed that
-  the conserved catalytic triad His-Ser-Asp was in the LDH active site"]. Q9KMV0 has the
+  [source: PMID:36136547 "Multiple sequence alignment of LDH of V. parahaemolyticus against other Vibrio species showed that LDH has well-conserved GDSL and SGNH motifs, characteristic of the hydrolase/esterase superfamily"] and [source: PMID:36136547 "the homology model showed that the conserved catalytic triad His-Ser-Asp was in the LDH active site"]. Q9KMV0 has the
   motif at residues 153–156, catalytic Ser155
   [file:VIBCH/VC_A0218/VC_A0218-bioinformatics/RESULTS.md].
 - The V. harveyi/V. mimicus members were recognised as the same thing as the cholerae
-  lecithinase from the start [PMID:11425736 "The VHH protein shows homology to the
-  lecithinase of V. mimicus and V. cholerae"]; the *V. mimicus* phl is 74.4% identical to
-  `lec` [PMID:9767128 "the deduced amino acids sequence showed 74.4% identity with
-  phospholipase gene (lec) from V. cholerae El Tor"].
+  lecithinase from the start [source: PMID:11425736 "The VHH protein shows homology to the lecithinase of V. mimicus and V. cholerae"]; the *V. mimicus* phl is 74.4% identical to
+  `lec` [source: PMID:9767128 "the deduced amino acids sequence showed 74.4% identity with phospholipase gene (lec) from V. cholerae El Tor"].
 
 One historical claim needs flagging as superseded: Taniguchi et al. reported
-[PMID:3886626 "No homologous DNA sequences to TSD and thermolabile hemolysin genes were
-detected in the chromosomes of Vibrio cholerae, Vibrio vulnificus, non-O1 V. cholerae, and
-Vibrio anguillarum"]. At 63% amino-acid identity that is a Southern-blot stringency
+[source: PMID:3886626 "No homologous DNA sequences to TSD and thermolabile hemolysin genes were detected in the chromosomes of Vibrio cholerae, Vibrio vulnificus, non-O1 V. cholerae, and Vibrio anguillarum"]. At 63% amino-acid identity that is a Southern-blot stringency
 artefact, superseded by the cloning of `lec` itself.
 
 What does NOT transfer: the precise phospholipase class. Shinoda's A2/lysophospholipase

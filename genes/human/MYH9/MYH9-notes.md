@@ -7,14 +7,14 @@ Falcon deep research was not available when the review was finalized.
 
 Core biology
 - Heavy chain of non-muscle myosin IIA; actin-activated Mg-ATPase that translocates actin
-  [PMID:12237319 "The R702C mutant displays 25% of the maximal MgATPase activity of wild type heavy meromyosin and moves actin filaments at half the wild type rate"].
-- Forms bipolar filaments after RLC phosphorylation [PMID:24072716 "Phosphorylation of the regulatory light chain leads to assembly into filaments, which bind to actin in the presence of ATP"].
-- Contractile ring / cleavage furrow [PMID:11029059 "GFP-tagged full-length NMHC II-A or II-B, but not delta N592, were localized to the cytokinetic ring during mitosis"].
-- Only class II myosin in T cells; uropod and motility [PMID:15064761 "MyH9 function is required for maintenance of the uropod and for T cell motility but is dispensable for synapse formation"].
+  [source: PMID:12237319 "The R702C mutant displays 25% of the maximal MgATPase activity of wild type heavy meromyosin and moves actin filaments at half the wild type rate"].
+- Forms bipolar filaments after RLC phosphorylation [source: PMID:24072716 "Phosphorylation of the regulatory light chain leads to assembly into filaments, which bind to actin in the presence of ATP"].
+- Contractile ring / cleavage furrow [source: PMID:11029059 "GFP-tagged full-length NMHC II-A or II-B, but not delta N592, were localized to the cytokinetic ring during mitosis"].
+- Only class II myosin in T cells; uropod and motility [source: PMID:15064761 "MyH9 function is required for maintenance of the uropod and for T cell motility but is dispensable for synapse formation"].
 
 Nucleokinesis (module context)
 - MYH9-GFP accumulates behind the nucleus during amoeboid (dendritic cell) nucleokinesis; myosin II forces drive it
-  [PMID:37987147 "Amoeboid nucleokinesis comprises a two-step polarity switch and is driven by myosin-II forces that readjust the nuclear to the cellular path"].
+  [source: PMID:37987147 "Amoeboid nucleokinesis comprises a two-step polarity switch and is driven by myosin-II forces that readjust the nuclear to the cellular path"].
 - The neuronal nucleokinesis papers used by the module are either paralog-agnostic (blebbistatin) or MYH10-specific
   (PMID:19607793 studies Myosin IIB in cerebellar granule neurons). No MYH9-specific neuronal evidence found in cache,
   so no NEW nuclear migration annotation was added.

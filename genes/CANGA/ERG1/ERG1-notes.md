@@ -22,9 +22,7 @@ that the Cgerg1 transposon mutant decreases ergosterol by 50%, accumulates the
 squalene precursor, increases susceptibility to fluconazole, itraconazole and
 terbinafine, increases amphotericin resistance, increases rhodamine 6G and
 fluconazole uptake, blocks low-oxygen growth, and is restored to wild-type drug
-susceptibility by complementation [PMID:15215098, "Interruption following codon
-475 of CgErg1p decreased the ergosterol content by 50%; caused accumulation of
-the squalene precursor"].
+susceptibility by complementation [source: PMID:15215098 "Interruption following codon 475 of CgErg1p decreased the ergosterol content by 50%; caused accumulation of the squalene precursor"].
 
 I searched PubMed for `(Candida glabrata OR Nakaseomyces glabratus) AND (ERG1
 OR squalene epoxidase OR squalene monooxygenase)`. The 2025 hits were

@@ -4,9 +4,9 @@ UniProt A0A0B4KHF1 (TrEMBL, isoform D); PANTHER PTHR12294:SF13.
 
 ## Literature journal
 
-- Not a major gatekeeper [PMID:31042479 "These results are consistent with MICU3 not being a major uniporter gatekeeper in vivo."]; cannot replace MICU1 [PMID:31042479 "indicating that MICU3 is not functionally equivalent to MICU1 in vivo"].
-- Neuronal role [PMID:31042479 "These results indicate a function for MICU3 in proper maintenance of neuronal function, consistent with its neuronally restricted expression."]
-- Enhancer [PMID:31042479 "The enhanced phenotype of MCU:MICU3 co-expression is consistent with a report that MICU3 enhances MCU-mediated Ca2+ uptake"].
+- Not a major gatekeeper [source: PMID:31042479 "These results are consistent with MICU3 not being a major uniporter gatekeeper in vivo."]; cannot replace MICU1 [source: PMID:31042479 "indicating that MICU3 is not functionally equivalent to MICU1 in vivo"].
+- Neuronal role [source: PMID:31042479 "These results indicate a function for MICU3 in proper maintenance of neuronal function, consistent with its neuronally restricted expression."]
+- Enhancer [source: PMID:31042479 "The enhanced phenotype of MCU:MICU3 co-expression is consistent with a report that MICU3 enhances MCU-mediated Ca2+ uptake"].
 
 ## Curation decisions
 

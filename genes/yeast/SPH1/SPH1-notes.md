@@ -6,25 +6,18 @@ Identity: Q06160, YLR313C, "Spa2 homolog". Same PANTHER subfamily as SPA2 (PTHR2
 It has one Pfam GIT_SHD (Spa2 homology domain) and the Spa2-box localization domain.
 
 ### Localization
-- [PMID:9214378 "These experiments demonstrate that Sph1p also localizes to sites of polarized
-  growth: at the site where the bud will form, the bud tip, and the mother–daughter bud neck."]
-- [PMID:9443897 "Sph1p concentrates as a cortical patch at the presumptive bud site in unbudded
-  cells, at the tip of small, medium and large buds, and at the bud neck prior to cytokinesis."]
-- Shmoo tip: [PMID:9443897 "In pheromone-treated cells, Sph1p localizes to the tip of the
-  mating projection."]
+- [source: PMID:9214378 "These experiments demonstrate that Sph1p also localizes to sites of polarized growth: at the site where the bud will form, the bud tip, and the mother–daughter bud neck."]
+- [source: PMID:9443897 "Sph1p concentrates as a cortical patch at the presumptive bud site in unbudded cells, at the tip of small, medium and large buds, and at the bud neck prior to cytokinesis."]
+- Shmoo tip: [source: PMID:9443897 "In pheromone-treated cells, Sph1p localizes to the tip of the mating projection."]
 - The two papers disagree on whether Sph1 localization needs Spa2:
-  [PMID:9443897 "Proper localization of Sph1p to sites of active growth during budding and mating
-  requires Spa2p."] vs. PMID:9214378, where Sph1-GFP localized in spa2 deletion cells (full text).
+  [source: PMID:9443897 "Proper localization of Sph1p to sites of active growth during budding and mating requires Spa2p."] vs. PMID:9214378, where Sph1-GFP localized in spa2 deletion cells (full text).
   Recorded as a suggested question.
-- Hub1 conjugate; Sph1 localization is disrupted in hub1 deletion cells [PMID:11923536 "In the
-  hub1Delta mutant, the subcellular localization of both Hbt1 and Sph1 was disrupted"].
+- Hub1 conjugate; Sph1 localization is disrupted in hub1 deletion cells [source: PMID:11923536 "In the hub1Delta mutant, the subcellular localization of both Hbt1 and Sph1 was disrupted"].
 - The "cytoskeleton" location (UniProt SubCell, no evidence tag) has no Sph1 data behind it, so
   it is marked over-annotated.
 
 ### Phenotypes
-- Bipolar budding: [PMID:9214378 "Together these results demonstrate that SPH1 is required for
-  bipolar budding after the positioning of the first bud and, together with shmoo formation and
-  mating experiments, show that SPH1 and SPA2 have overlapping functions."]
+- Bipolar budding: [source: PMID:9214378 "Together these results demonstrate that SPH1 is required for bipolar budding after the positioning of the first bud and, together with shmoo formation and mating experiments, show that SPH1 and SPA2 have overlapping functions."]
 - Shmoo formation is reduced (about halfway between wild type and spa2); there is no detectable
   quantitative mating defect (PMID:9214378 full text). SPA2-GFP rescues sph1, but SPH1-GFP does
   not rescue spa2.
@@ -35,8 +28,7 @@ It has one Pfam GIT_SHD (Spa2 homology domain) and the Spa2-box localization dom
   choice we do not override.
 
 ### MAPK
-- [PMID:9443897 "Sph1p interacts in the two-hybrid system with three mitogen-activated protein
-  (MAP) kinase kinases (MAPKKs): Mkk1p and Mkk2p ... and Ste7p"]. Ste11 interacts weakly, and
+- [source: PMID:9443897 "Sph1p interacts in the two-hybrid system with three mitogen-activated protein (MAP) kinase kinases (MAPKKs): Mkk1p and Mkk2p ... and Ste7p"]. Ste11 interacts weakly, and
   the interactions are Ste5-independent. The only role proposed is speculative tethering.
 - The GO:0005078 IBA was accepted: Sph1 has the SHD1 module and target-specific binding to
   several kinases of the module. Its core function is recorded with an explicit
@@ -64,16 +56,11 @@ Li et al. 2013 (Mol Biol Cell 24:3145-3154, doi:10.1091/mbc.e13-05-0268) was fou
 PubMed esearch on the DOI, which returns PMID:23924898. It is cached with full text. It is the
 only in vivo test of whether Sph1 tethers the MAPK module, and the answer was no:
 
-- Slt2-GFP: [PMID:23924898 "In contrast, the deletion of other polarisome component genes did not
-  significantly affect Slt2p-GFP localization at bud tips"]. sph1 deletion is among the "other"
+- Slt2-GFP: [source: PMID:23924898 "In contrast, the deletion of other polarisome component genes did not significantly affect Slt2p-GFP localization at bud tips"]. sph1 deletion is among the "other"
   genes (Figure 2 and Supplemental Figure S3); pea2 and spa2 deletion do reduce it.
-- Mkk1-GFP: [PMID:23924898 "The deletion of polarisome gene BUD6, BNI1, or SPH1 did not affect
-  Mkk1p-GFP localization at bud tips or bud necks (Supplemental Figure S4), whereas pea2∆ decreased
-  Mkk1p localization, as shown for spa2∆"].
-- Slt2 activation: [PMID:23924898 "The bni1∆ptc1∆, bud6∆ptc1∆, and sph1∆ptc1∆ double mutants had
-  significantly decreased pools of active Slt2p relative to the ptc1∆ single mutant"], and the
-  summary [PMID:23924898 "Pea2p and Spa2p are needed to recruit Slt2p to bud tips, and Bni1p,
-  Bud6p, and Sph1p affect the level of Slt2p activation."]
+- Mkk1-GFP: [source: PMID:23924898 "The deletion of polarisome gene BUD6, BNI1, or SPH1 did not affect Mkk1p-GFP localization at bud tips or bud necks (Supplemental Figure S4), whereas pea2∆ decreased Mkk1p localization, as shown for spa2∆"].
+- Slt2 activation: [source: PMID:23924898 "The bni1∆ptc1∆, bud6∆ptc1∆, and sph1∆ptc1∆ double mutants had significantly decreased pools of active Slt2p relative to the ptc1∆ single mutant"], and the
+  summary [source: PMID:23924898 "Pea2p and Spa2p are needed to recruit Slt2p to bud tips, and Bni1p, Bud6p, and Sph1p affect the level of Slt2p activation."]
 
 Decisions changed:
 - GO:0005078 IBA: ACCEPT -> MARK_AS_OVER_ANNOTATED. The binding part of the definition has

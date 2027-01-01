@@ -12,10 +12,10 @@ No deep-research provider was available. Sources checked:
 
 ## Findings
 
-- bZIP activator binding ATGA(C/G)TCAT as a homodimer [PMID:3678204 "demonstrating that GCN4 binds DNA as a dimer"; PMID:1473154 crystal structure; PMID:3532321; PMID:2204805].
+- bZIP activator binding ATGA(C/G)TCAT as a homodimer [source: PMID:3678204 "demonstrating that GCN4 binds DNA as a dimer"] (PMID:1473154 crystal structure; PMID:3532321; PMID:2204805).
 - Activates amino acid and purine biosynthetic genes under starvation [PMID:3907851; PMID:1939099 ADE4; PMID:8336737].
 - Activation domains recruit Mediator via Gal11/Med15 (fuzzy complex) and also SAGA, TFIID (Taf12), SWI/SNF [PMID:22195967; PMID:19940160; PMID:20308326; PMID:15121833].
-- Represses ribosomal protein genes via direct Rap1 binding [PMID:21183953 "Gcn4p bound directly to Rap1p, which in turn inhibited Esa1p-Rap1p binding"]; negative effects on AQR1 and PHM8 [PMID:15590823; PMID:26979516].
+- Represses ribosomal protein genes via direct Rap1 binding [source: PMID:21183953 "Gcn4p bound directly to Rap1p, which in turn inhibited Esa1p-Rap1p binding"]; negative effects on AQR1 and PHM8 [PMID:15590823; PMID:26979516].
 - Nuclear; NLS2 imported by Srp1/Kap95; degraded in nucleus after Pho85 phosphorylation [PMID:12455686; PMID:14648200].
 - Gcn4 binds within coding sequences and activates internal promoters [PMID:29628310].
 - Positioning domain tethers target loci to the NPC [PMID:31211995].

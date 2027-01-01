@@ -15,25 +15,25 @@ PDGF-CC is a **selective PDGFR-alpha agonist** (also activates alpha/beta hetero
 PDGF-AA/BB which are made as prodomain dimers cleaved intracellularly by furin.
 
 - Two-domain latent structure and extracellular CUB removal:
-  [PMID:15911618 "PDGF-C has a unique two-domain structure consisting of an N-terminal CUB and a conserved C-terminal growth factor domain that are separated by a hinge region"]
-  [PMID:15911618 "PDGF-C is secreted as a latent dimeric factor (PDGF-CC), which undergoes extracellular removal of the CUB domains to become a PDGF receptor alpha agonist"]
+  [source: PMID:15911618 "PDGF-C has a unique two-domain structure consisting of an N-terminal CUB and a conserved C-terminal growth factor domain that are separated by a hinge region"]
+  [source: PMID:15911618 "PDGF-C is secreted as a latent dimeric factor (PDGF-CC), which undergoes extracellular removal of the CUB domains to become a PDGF receptor alpha agonist"]
 - Cleavage between the two domains releases the GFD:
-  [PMID:11297552 "A serum-sensitive cleavage site between the two domains allows release of the GFD from the CUB domain"]
-- UniProt: [file:human/PDGFC/PDGFC-uniprot.txt "Proteolytic removal of the N-terminal CUB domain releasing the core domain is necessary for unmasking the receptor-binding epitopes of the core domain"]
+  [source: PMID:11297552 "A serum-sensitive cleavage site between the two domains allows release of the GFD from the CUB domain"]
+- UniProt: [source: file:human/PDGFC/PDGFC-uniprot.txt "Proteolytic removal of the N-terminal CUB domain releasing the core domain is necessary for unmasking the receptor-binding epitopes of the core domain"]
 
 ## Core molecular function: secreted growth factor / PDGFR-alpha ligand
 
 - Binds and activates PDGFR-alpha:
-  [PMID:10806482 "we identify a new PDGF, PDGF-C, which binds to and activates the PDGF alpha-receptor"]
-  [PMID:10806482 "PDGF-C is activated by proteolysis and induces proliferation of fibroblasts when overexpressed in transgenic mice"]
+  [source: PMID:10806482 "we identify a new PDGF, PDGF-C, which binds to and activates the PDGF alpha-receptor"]
+  [source: PMID:10806482 "PDGF-C is activated by proteolysis and induces proliferation of fibroblasts when overexpressed in transgenic mice"]
 - High-affinity receptor binding to PDGFR-alpha homodimers and alpha/beta heterodimers:
-  [PMID:11297552 "high affinity binding of recombinant GFD (PDGF-CC) to PDGF receptor-alpha homodimers and PDGF receptor-alpha/beta heterodimers"]
+  [source: PMID:11297552 "high affinity binding of recombinant GFD (PDGF-CC) to PDGF receptor-alpha homodimers and PDGF receptor-alpha/beta heterodimers"]
 - Selective alpha-receptor agonist:
-  [PMID:15061151 "PDGF C growth factor domain (GFD) was shown to preferentially bind and activate alpha PDGFR and activate beta PDGFR when it is co-expressed with alpha PDGFR through heterodimer formation"]
+  [source: PMID:15061151 "PDGF C growth factor domain (GFD) was shown to preferentially bind and activate alpha PDGFR and activate beta PDGFR when it is co-expressed with alpha PDGFR through heterodimer formation"]
 - Potent mitogen for mesenchymal cells:
-  [PMID:11297552 "PDGF-CC exhibits greater mitogenic potency than PDGF-AA and comparable or greater mitogenic activity than PDGF-AB and PDGF-BB on several mesenchymal cell types"]
+  [source: PMID:11297552 "PDGF-CC exhibits greater mitogenic potency than PDGF-AA and comparable or greater mitogenic activity than PDGF-AB and PDGF-BB on several mesenchymal cell types"]
 - UniProt SUBUNIT confirms receptor interaction and homodimer:
-  [file:human/PDGFC/PDGFC-uniprot.txt "Homodimer; disulfide-linked. Interacts with PDGFRA homodimers,"]
+  [source: file:human/PDGFC/PDGFC-uniprot.txt "Homodimer; disulfide-linked. Interacts with PDGFRA homodimers,"]
   (continues: "and with heterodimers formed by PDGFRA and PDGFRB")
 - Receptor partner in the IPI rows is PDGFRA (UniProtKB:P16234), the signaling receptor, so by
   LIGANDS_IN_SIGNALING decision 4 the receptor-specific binding (GO:0005161) and the receptor
@@ -43,8 +43,8 @@ PDGF-AA/BB which are made as prodomain dimers cleaved intracellularly by furin.
 ## Activation by tPA / plasmin
 
 - tPA (PLAT) is a specific activator; interaction via CUB/kringle-2:
-  [PMID:15372073 "The newly identified PDGF-C is secreted as a latent dimeric factor (PDGF-CC) that upon proteolytic removal of the N-terminal CUB domains becomes a PDGF receptor alpha agonist"]
-  [PMID:15372073 "The CUB domains in PDGF-CC directly interact with tPA, and fibroblasts from tPA-deficient mice fail to activate latent PDGF-CC"]
+  [source: PMID:15372073 "The newly identified PDGF-C is secreted as a latent dimeric factor (PDGF-CC) that upon proteolytic removal of the N-terminal CUB domains becomes a PDGF receptor alpha agonist"]
+  [source: PMID:15372073 "The CUB domains in PDGF-CC directly interact with tPA, and fibroblasts from tPA-deficient mice fail to activate latent PDGF-CC"]
 - Arg231 required for tPA cleavage (MUTAGEN R231A); plasmin (PLG) also processes PDGF-C in
   vitreous (PMID:18172073, UniProt PTM).
 
@@ -55,13 +55,13 @@ PDGF-AA/BB which are made as prodomain dimers cleaved intracellularly by furin.
 - Fibroblast proliferation [PMID:10806482], wound healing [PMID:11297552], liver fibrosis/HCC
   (PMID:15728360), dermal fibrosis (PMID:15389578).
 - CNS/spinal cord development context (SCDGF discovery):
-  [PMID:10858496 "human SCDGF secreted from the cells showed a mitogenic activity for 10T1/2 cells in vitro"]
-  [PMID:10858496 "These results led us to speculate that SCDGF plays an important role in the development of the spinal cord"]
+  [source: PMID:10858496 "human SCDGF secreted from the cells showed a mitogenic activity for 10T1/2 cells in vitro"]
+  [source: PMID:10858496 "These results led us to speculate that SCDGF plays an important role in the development of the spinal cord"]
   — non-core developmental context.
 - Cold-induced thermogenesis / WAT browning is a mouse endothelial-PDGF-CC paracrine role
   (knockout evidence), non-core:
-  [PMID:27492130 "endothelial production of PDGF-CC during white adipose tissue (WAT) angiogenesis regulates WAT browning"]
-  [PMID:27492130 "knockout of the Pdgf-c gene or pharmacological blockade of PDGFR-α impair the WAT-beige transition"]
+  [source: PMID:27492130 "endothelial production of PDGF-CC during white adipose tissue (WAT) angiogenesis regulates WAT browning"]
+  [source: PMID:27492130 "knockout of the Pdgf-c gene or pharmacological blockade of PDGFR-α impair the WAT-beige transition"]
 
 ## Localization
 
@@ -69,8 +69,8 @@ PDGF-AA/BB which are made as prodomain dimers cleaved intracellularly by furin.
 - Cell surface consistent with a secreted ligand engaging cell-surface receptors (PMID:10806482). ACCEPT.
 - Nucleus: endogenous SUMO-1-modified full-length PDGF-C is nuclear (EXP), a real but
   non-core moonlighting location:
-  [PMID:16443219 "Our data provide novel evidence for nuclear localisation of PDGF-C, post-translational modification by SUMOylation"]
-  [PMID:16443219 "two forms of full-length PDGF-C, approximately 39 and approximately 55 kDa, in cell membrane and cytosol, while the approximately 55 kDa form dominated in the nucleus where it was partly chromatin-associated"]
+  [source: PMID:16443219 "Our data provide novel evidence for nuclear localisation of PDGF-C, post-translational modification by SUMOylation"]
+  [source: PMID:16443219 "two forms of full-length PDGF-C, approximately 39 and approximately 55 kDa, in cell membrane and cytosol, while the approximately 55 kDa form dominated in the nucleus where it was partly chromatin-associated"]
   → nucleus, cytosol, plasma membrane kept as non-core (experimental / subcellular-keyword rows).
 - Golgi membrane and ER lumen rows are Reactome TAS models of ER→Golgi translocation and
   secretion (transit, not residence) → MARK_AS_OVER_ANNOTATED per project rule for secreted ligands.

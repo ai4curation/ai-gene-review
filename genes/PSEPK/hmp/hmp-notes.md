@@ -10,23 +10,23 @@ catalytic function is **nitric oxide dioxygenase (NOD)** activity: using O2 and
 NAD(P)H it converts nitric oxide (NO) to nitrate, detoxifying NO and protecting
 the cell against nitrosative stress.
 
-- [UniProt "Is involved in NO detoxification in an aerobic process, termed nitric oxide dioxygenase (NOD) reaction that utilizes O(2) and NAD(P)H to convert NO to nitrate, which protects the bacterium from various noxious nitrogen compounds. Therefore, plays a central role in the inducible response to nitrosative stress."]
+- [source: file:PSEPK/hmp/hmp-uniprot.txt "Is involved in NO detoxification in an aerobic process, termed nitric oxide dioxygenase (NOD) reaction that utilizes O(2) and NAD(P)H to convert NO to nitrate, which protects the bacterium from various noxious nitrogen compounds. Therefore, plays a central role in the inducible response to nitrosative stress."] (UniProt)
 
 ## Catalytic activity
 
-- [UniProt "Reaction=2 nitric oxide + NADPH + 2 O2 = 2 nitrate + NADP(+) + H(+);"]
-- [UniProt "Reaction=2 nitric oxide + NADH + 2 O2 = 2 nitrate + NAD(+) + H(+);"]
-- EC: [UniProt "EC=1.14.12.17"]
+- [source: file:PSEPK/hmp/hmp-uniprot.txt "Reaction=2 nitric oxide + NADPH + 2 O2 = 2 nitrate + NADP(+) + H(+);"] (UniProt)
+- [source: file:PSEPK/hmp/hmp-uniprot.txt "Reaction=2 nitric oxide + NADH + 2 O2 = 2 nitrate + NAD(+) + H(+);"] (UniProt)
+- EC: [source: file:PSEPK/hmp/hmp-uniprot.txt "EC=1.14.12.17"] (UniProt)
 
 ## Cofactors / domains
 
 Two distinct domains: an N-terminal heme (oxygen-binding) globin domain and a
 C-terminal FAD/NAD(P)H reductase domain.
 
-- Heme b: [UniProt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per subunit."]
-- FAD: [UniProt "Binds 1 FAD per subunit."]
-- [UniProt "Consists of two distinct domains; an N-terminal heme-containing oxygen-binding domain and a C-terminal reductase domain with binding sites for FAD and NAD(P)H."]
-- [UniProt "Belongs to the globin family. Two-domain flavohemoproteins subfamily."]
+- Heme b: [source: file:PSEPK/hmp/hmp-uniprot.txt "Binds 1 heme b (iron(II)-protoporphyrin IX) group per subunit."] (UniProt)
+- FAD: [source: file:PSEPK/hmp/hmp-uniprot.txt "Binds 1 FAD per subunit."] (UniProt)
+- [source: file:PSEPK/hmp/hmp-uniprot.txt "Consists of two distinct domains; an N-terminal heme-containing oxygen-binding domain and a C-terminal reductase domain with binding sites for FAD and NAD(P)H."] (UniProt)
+- [source: file:PSEPK/hmp/hmp-uniprot.txt "Belongs to the globin family. Two-domain flavohemoproteins subfamily."] (UniProt)
 
 ## Notes on annotation quality
 
