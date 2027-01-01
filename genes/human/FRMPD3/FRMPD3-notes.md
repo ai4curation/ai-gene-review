@@ -12,12 +12,12 @@ and `just deep-research-claude-code human FRMPD3` both failed in this environmen
 
 - 1777 aa, X-linked (Xp11.22; `DR   Proteomes; UP000005640; Chromosome X.`), reviewed,
   protein existence level 1. Synonym KIAA1817.
-- Domain architecture, from the cached record
-  [file:human/FRMPD3/FRMPD3-uniprot.txt `FT   DOMAIN          21..98` / `/note="PDZ"`;
-  `FT   DOMAIN          147..461` / `/note="FERM"`]: a single N-terminal PDZ domain
-  followed by a FERM domain, then ~1300 residues of largely disordered/low-complexity
-  sequence (seven MobiDB-lite `REGION ... Disordered` blocks, a 27-residue polyglutamine
-  stretch near the C-terminus).
+- Domain architecture, from the cached record: a single N-terminal PDZ domain (`/note="PDZ"`)
+  [source: file:human/FRMPD3/FRMPD3-uniprot.txt "FT   DOMAIN          21..98"]
+  followed by a FERM domain (`/note="FERM"`)
+  [source: file:human/FRMPD3/FRMPD3-uniprot.txt "FT   DOMAIN          147..461"],
+  then ~1300 residues of largely disordered/low-complexity sequence (seven MobiDB-lite
+  `REGION ... Disordered` blocks, a 27-residue polyglutamine stretch near the C-terminus).
 - **No transmembrane segment and no signal peptide** are annotated anywhere in the record
   (no `FT   TRANSMEM` or `FT   SIGNAL` lines at all). The protein is a soluble,
   cytosolically made scaffold. This matters for the Reactome granule-membrane rows below.
@@ -50,19 +50,10 @@ abstract only (no PMC record)"). What the abstract states:
 
 - Rare X-linked *FRMPD3* variants in 1073 sporadic males with cerebral palsy; three
   prioritised: p.Arg53Ter, p.His835Gln, p.Gly1340Trp.
-  [PMID:43097235 "Three rare variants in X-linked FRMPD3, namely, c.157C > T
-  (p.Arg53Ter), c.2505C > A (p.His835Gln), and c.4018G > T (p.Gly1340Trp), were
-  prioritized for functional characterization."]
-- [PMID:43097235 "Knockdown of Frmpd3 via in utero electroporation altered the cortical
-  distribution of GFP+ cells at E17.5, with reduced localization in the cortical plate, a
-  finding that was also observed in Frmpd3 knockout mice generated using CRISPR/Cas9."]
-- [PMID:43097235 "Moreover, Frmpd3 knockout mice displayed motor deficits and
-  morphological abnormalities of the corpus callosum. Meanwhile, cultured primary neurons
-  from Frmpd3 knockout mice exhibited reduced dendritic length and altered dendritic
-  complexity."]
-- [PMID:43097235 "Notably, Frmpd3 interacts with key synaptic proteins (including HOMER1,
-  β-pix, PSD-95, GluN1, and GluN2B), and patient-derived variants H835Q and G1340W showed
-  reduced interaction with PSD-95."]
+  [source: PMID:43097235 "Three rare variants in X-linked FRMPD3, namely, c.157C > T (p.Arg53Ter), c.2505C > A (p.His835Gln), and c.4018G > T (p.Gly1340Trp), were prioritized for functional characterization."]
+- [source: PMID:43097235 "Knockdown of Frmpd3 via in utero electroporation altered the cortical distribution of GFP+ cells at E17.5, with reduced localization in the cortical plate, a finding that was also observed in Frmpd3 knockout mice generated using CRISPR/Cas9."]
+- [source: PMID:43097235 "Moreover, Frmpd3 knockout mice displayed motor deficits and morphological abnormalities of the corpus callosum. Meanwhile, cultured primary neurons from Frmpd3 knockout mice exhibited reduced dendritic length and altered dendritic complexity."]
+- [source: PMID:43097235 "Notably, Frmpd3 interacts with key synaptic proteins (including HOMER1, β-pix, PSD-95, GluN1, and GluN2B), and patient-derived variants H835Q and G1340W showed reduced interaction with PSD-95."]
 
 Notes on reading it:
 
@@ -85,24 +76,15 @@ references and was not mentioned in the handoff; it is the strongest mechanistic
 the gene product so far.
 
 - Localisation, by immunofluorescence on mouse brain:
-  [PMID:40699624 "Immunofluorescence staining of the hippocampal CA1 area revealed that
-  Frmpd3 merged with NeuN (neuronal marker), as shown in Figure 1D, and did not merge with
-  GFAP (astrocyte marker), as shown in Figure 1E. Frmpd3 merged with GAD67 (inhibitory
-  neuron marker) or PSD95 (excitatory postsynaptic membrane marker) (Figure 1F,G)."]
+  [source: PMID:40699624 "Immunofluorescence staining of the hippocampal CA1 area revealed that Frmpd3 merged with NeuN (neuronal marker), as shown in Figure 1D, and did not merge with GFAP (astrocyte marker), as shown in Figure 1E. Frmpd3 merged with GAD67 (inhibitory neuron marker) or PSD95 (excitatory postsynaptic membrane marker) (Figure 1F,G)."]
   So the postsynaptic-density call is co-staining with a PSD-95 marker, not a PSD
   biochemical fraction.
 - Interactions, by immunoprecipitation from mouse hippocampus (anti-Frmpd3, anti-GluA2,
   anti-GRIP1, anti-GluN2B antibodies; Methods 2.6):
-  [PMID:40699624 "The results suggested that Frmpd3 interacts with the AMPAR subunit GluA2
-  (Figure 4A), but not with the NMDAR subunit N2B (Figure 4B) in the hippocampi of
-  PTZ-induced mice."]
-  [PMID:40699624 "By immunoprecipitation in the hippocampus of PTZ-induced mice, we found
-  that Frmpd3 bound to GRIP and that GRIP bound to GluA2 (Figure 4C,D), further indicating
-  that Frmpd3 may be involved in GluA2 transport by binding to GluA2 and GRIP."]
+  [source: PMID:40699624 "The results suggested that Frmpd3 interacts with the AMPAR subunit GluA2 (Figure 4A), but not with the NMDAR subunit N2B (Figure 4B) in the hippocampi of PTZ-induced mice."]
+  [source: PMID:40699624 "By immunoprecipitation in the hippocampus of PTZ-induced mice, we found that Frmpd3 bound to GRIP and that GRIP bound to GluA2 (Figure 4C,D), further indicating that Frmpd3 may be involved in GluA2 transport by binding to GluA2 and GRIP."]
 - Functional consequence of knockdown (AAV9-siRNA into CA1):
-  [PMID:40699624 "The results indicated that the total GluA2 protein level did not
-  obviously change and that the GluA2 membrane protein level significantly decreased in the
-  Si-Frmpd3 group compared with the Si-ctrl group (Figure 5)."]
+  [source: PMID:40699624 "The results indicated that the total GluA2 protein level did not obviously change and that the GluA2 membrane protein level significantly decreased in the Si-Frmpd3 group compared with the Si-ctrl group (Figure 5)."]
   i.e. Frmpd3 is needed for GluA2 surface delivery, not for GluA2 stability.
 - Phenotype: knockdown reduced seizure progression, lengthened kindling latency and
   lowered the incidence of fully kindled seizures in the PTZ model; hippocampal Frmpd3
@@ -117,9 +99,8 @@ the gene product so far.
    `finding_status: DISPUTED` on the PMID:43097235 finding. I did **not** propose an
    NMDA-receptor binding term.
 2. **A misattributed citation inside PMID:40699624.** Its introduction says
-   [PMID:40699624 "Hu et al. demonstrated via co-immunoprecipitation that Frmpd3 interacts
-   with the scaffolding protein Homer1 in excitatory synapses in vitro [13]."] Its
-   reference 13, read off the PMC reference list, is Hu J.H. et al., "Preso1 dynamically
+   [source: PMID:40699624 "Hu et al. demonstrated via co-immunoprecipitation that Frmpd3 interacts with the scaffolding protein Homer1 in excitatory synapses in vitro [13]."]
+   Its reference 13, read off the PMC reference list, is Hu J.H. et al., "Preso1 dynamically
    regulates group I metabotropic glutamate receptors", *Nat Neurosci* 15:836–844 (2012) —
    a paper about **Preso1 = FRMPD4**, the paralog, not FRMPD3. So that sentence transfers a
    FRMPD4 result onto FRMPD3. Nothing in GOA rests on it, so it is not a `source_defects`
@@ -137,15 +118,12 @@ Only six, from three sources.
 PMID:36115835 is Gogl et al. 2022, "Quantitative fragmentomics allow affinity mapping of
 interactomes". The assay is the holdup: the PDZome v2 library of all 266 human PDZ domains
 as His6-MBP fusions, against synthetic biotinylated C-terminal peptides.
-[PMID:36115835 "The PDZome v2 library, consisting of all 266 human PDZ domains as
-His6-MBP-PDZ constructs, was prepared as previously described"] and
-[PMID:36115835 "Streptavidin (GE Healthcare, Uppsala, Sweden) resin is saturated with
-either biotin (\"control resin\"), or a biotinylated peptide."]
+[source: PMID:36115835 "The PDZome v2 library, consisting of all 266 human PDZ domains as His6-MBP-PDZ constructs, was prepared as previously described"] and
+[source: PMID:36115835 "Streptavidin (GE Healthcare, Uppsala, Sweden) resin is saturated with either biotin ... or a biotinylated peptide."]
 
 So the two IntAct rows record that **FRMPD3's isolated PDZ domain binds the C-terminal
 peptides of PTEN (P60484) and RPS6KA1/RSK1 (Q15418)** in vitro. The RSK1 peptide used is
-named in the paper: [PMID:36115835 "Fluorescent peptides f16E6: fluorescein-RTRRETQL;
-fRSK1: fluorescein-KLPSTTL and fpRSK1: fluorescein-KLPpSTTL"].
+named in the paper: [source: PMID:36115835 "Fluorescent peptides f16E6: fluorescein-RTRRETQL; fRSK1: fluorescein-KLPSTTL and fpRSK1: fluorescein-KLPpSTTL"].
 
 This is good evidence that the PDZ domain is folded and ligand-competent, and it is the
 only direct biochemical measurement on the **human** protein. It is not evidence that
@@ -167,9 +145,7 @@ reference is **PMID:23650620** (Rørvig et al. 2013), the proteome profiling of 
 neutrophil granule subsets and cell membrane. So all four rows trace to one subcellular
 fractionation of neutrophils, and Reactome models the proteins in these events as granule
 *membrane* proteins that exocytosis relocates to the plasma membrane:
-[Reactome:R-HSA-6798747 "Tertiary granules are primarily a reservoir of extracellular
-matrix degrading enzymes and membrane receptors that are required for neutrophil
-extravasation and diapedesis (Faurschou & Borregaard 2003)."]
+[source: Reactome:R-HSA-6798747 "Tertiary granules are primarily a reservoir of extracellular matrix degrading enzymes and membrane receptors that are required for neutrophil extravasation and diapedesis (Faurschou & Borregaard 2003)."]
 
 Against that for FRMPD3: no TM segment or signal peptide in the whole 1777 aa, HPA puts
 expression in brain/ovary/thyroid rather than myeloid cells, and both functional studies
