@@ -43,3 +43,9 @@ In the reference-wide QuickGO lookup for PMID:21187406, mouse Chrna1 (P04756) ha
 Checked QuickGO on 2027-01-01. The GO:0038024 term record lists both GO:7770094 (ER membrane protein retrieval receptor activity) and GO:0046923 (ER lumen protein retrieval receptor activity) in its children array, each with relation is_a. Both child records return isObsolete false. The GO:7770094 definition above matches the live record.
 
 https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0038024
+
+## Complex assembly comparators
+
+QuickGO exact-term annotation search, 2027-01-01. The five accessions were human KDELR1 (P24390), KDELR3 (O43731), CLU (P10909), CRYAB (P02511) and yeast Rer1p (P25560). All four returned records were for CLU or CRYAB. The records for PMID:23106396 name an amyloid peptide as input and CPX-1180 as output. The CLU records for PMID:22179788 and PMID:16113678 also use has_output. These entries establish precedent for the process term. The RER1 assay independently determines which participant to encode on its row.
+
+https://www.ebi.ac.uk/QuickGO/services/annotation/search?goId=GO:0031333&goUsage=exact&geneProductId=P24390,O43731,P25560,P10909,P02511&limit=100
