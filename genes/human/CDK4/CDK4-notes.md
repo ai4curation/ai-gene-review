@@ -90,3 +90,63 @@ GO:0000082 (G1/S transition).
 Familial/cutaneous melanoma (CMM3; e.g. R24C variant abrogating p16 binding) and
 autosomal-recessive primary microcephaly 31 (MCPH31). CDK4/6 inhibitors (palbociclib,
 ribociclib, abemaciclib) are established in HR+/HER2- breast cancer.
+
+## 2027-01-01 ClinGen Mendelian reassessment
+
+### Melanoma and loss of inhibition
+
+The ClinGen inventory lists autosomal dominant cutaneous melanoma susceptibility
+as definitive for CDK4. The somatic Arg24Cys study (PMID:7652577, abstract)
+found loss of p16 binding while p21 and p27 binding persisted. In a separate
+survey of 48 French families (PMID:9425228, abstract), the germline CDK4
+variant was Arg24His. The earlier familial report (PMID:8528263) is indexed
+here with title information only. The recessive microcephaly entry in UniProt
+P11802 is separate from this ClinGen association.
+
+### Cell-cycle specificity
+
+PMID:24876129 reports early G1 RB monophosphorylation with selective E2F
+binding in synchronized cells. PMID:36207346 uses live-cell sensors and
+inhibitor timing to argue that CDK4/6 initiates RB inactivation before high
+CDK2 activity stabilizes commitment. Both support an early G1 contribution.
+Neither isolates CDK4 from CDK6 in every assay. The description therefore
+does not equate one phosphorylation event with complete release of E2F.
+
+GO-CAM 61e0e55600000624 assigns GO:0004693 to P11802. Reactome R-HSA-3215385
+also assigns WDR77 phosphorylation to CDK4 and describes cyclin D1 as the
+regulator. This supports correcting the regulator-activity projection.
+The two substrate-specific events R-HSA-9008412 and R-HSA-9929482 concern
+RUNX2 and SPOP respectively.
+
+The G2/M IBA at PTN000623979 spans duplications between the ancestral
+CDK and the human D-cyclin kinase. The resolved yeast seeds cluster at
+PTN000624033. Catalytic conservation alone does not establish retention of
+mitotic control. PMID:19124461 describes disruption of cyclin D1 binding
+and release of a cell-cycle block. Progression to G2/M after rescue is
+insufficient to locate the direct action of CDK4 there.
+
+### Localization and source access
+
+QuickGO for mouse P30285 links GO:0005923 to IDA PMID:21411630. Figure 1B
+shows Cdk4 at intestinal crypt tight junctions, supporting a context-specific
+ortholog projection. GO:0005667 traces to IDA PMID:10082561. The cached
+abstract discusses CDK2 in an E2F complex and does not settle Cdk4 membership.
+A request for the primary complex data remains open. Cytosol presence makes
+the two located_in cytoplasm rows redundant. The is_active_in cytoplasm
+inference makes a separate activity claim and is retained outside the core.
+
+### Partner-specific evidence
+
+This supersedes the earlier blanket removal of non-cyclin binding records.
+Of 167 generic IPI contexts, 44 support cyclin binding, 96 support non-core
+association and 27 remain unresolved. The [IntAct evidence table and method](CDK4-bioinformatics/RESULTS.md)
+cover 126 contexts. Missing matches were checked against the available
+literature. PMID:17517622 Fig. 2e includes CDK4 as a p16 control. PMID:38890443
+Fig. 2m reports RNF26 co-immunoprecipitation. PMID:27339980 resolves CDK4
+as a CDC37–HSP90 client by cryo-EM. For PMID:23543736 the abstract establishes
+UCH-L1 binding but does not resolve each other partner attributed to the study.
+
+Inherited quotations are preserved. The repeated PMID:11896535 passage concerns
+D2 and D3. For D1, PMID:19237565 provides independent structural evidence.
+Where the specific survey result is unavailable, evidence from another paper
+does not settle the original interaction.
