@@ -14,11 +14,9 @@ similarity to *ermK* and *ermD* of *B. licheniformis*. The symbol is left as the
 
 This is the only one of the three whose product was actually produced and purified:
 
-[PMID:8473865 "Expression of ermJ was achieved in a B. subtilis minicell system, and the rRNA
-methyltransferase product of ermJ was purified."]
+[source: PMID:8473865 "Expression of ermJ was achieved in a B. subtilis minicell system, and the rRNA methyltransferase product of ermJ was purified."]
 
-[PMID:8473865 "The molecular mass of the enzyme was 58 kDa, and it was concluded to be a homodimer.
-Its biochemical characteristics were different from those of ermC methyltransferase."]
+[source: PMID:8473865 "The molecular mass of the enzyme was 58 kDa, and it was concluded to be a homodimer. Its biochemical characteristics were different from those of ermC methyltransferase."]
 
 So the molecular-function evidence here is **observed, not inferred** — which is why the MODIFY row's
 supporting quote is this purification result rather than a homology statement, and why the

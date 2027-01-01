@@ -8,9 +8,7 @@ mechanism `ARO:0001004` **antibiotic inactivation**.
 
 FosA3 was named in CTX-M-β-lactamase-producing *E. coli* from Japanese clinical isolates, and the
 paper attributes the mechanism directly
-[PMID:20404116 "some of the resistant isolates were confirmed to harbor the novel transferable
-fosfomycin resistance determinants named FosA3 and FosC2, which efficaciously inactivate fosfomycin
-through glutathione S-transferase activity."].
+[source: PMID:20404116 "some of the resistant isolates were confirmed to harbor the novel transferable fosfomycin resistance determinants named FosA3 and FosC2, which efficaciously inactivate fosfomycin through glutathione S-transferase activity."].
 
 Those isolates were *E. coli*; this accession is a *fosA3* allele from *Providencia rettgeri*, so the
 claim is recorded as transferred rather than measured on this protein — hence `ISS`.
@@ -36,9 +34,7 @@ this review states positively which thiol the protein uses rather than leaving i
 `GO:0004364` glutathione transferase activity is defined as "RX + glutathione = an S-substituted
 glutathione + a halide anion + H+" — displacement of a **halide**. FosA opens an epoxide and releases
 no leaving group at all
-[PMID:10360943 "The dimeric enzyme, with the aid of a single mononuclear Mn2+ site in each subunit,
-catalyzes the addition of glutathione (GSH) to the oxirane ring of the antibiotic, rendering it
-inactive."]. The term is nevertheless used, because GO applies it as the general
+[source: PMID:10360943 "The dimeric enzyme, with the aid of a single mononuclear Mn2+ site in each subunit, catalyzes the addition of glutathione (GSH) to the oxirane ring of the antibiotic, rendering it inactive."]. The term is nevertheless used, because GO applies it as the general
 glutathione-conjugation term and this protein is a glutathione transferase by fold, family and
 chemistry. The mismatch is raised as a question rather than glossed, and a fosfomycin-specific child is
 requested.

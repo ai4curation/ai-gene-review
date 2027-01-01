@@ -13,16 +13,9 @@ The HAMAP-curated FUNCTION comment reads
 
 The 2013 kinetic study of this very enzyme superseded that:
 
-- [PMID:23256780 "In the present paper, we describe detailed kinetic studies of FosB from
-  Staphylococcus aureus (SaFosB) that confirm that bacillithiol (BSH) is its preferred physiological
-  thiol substrate."]
-- [PMID:23256780 "SaFosB is the first to be characterized among a new class of enzyme
-  (bacillithiol-S-transferases), which, unlike glutathione transferases, are distributed among many
-  low-G+C Gram-positive bacteria that use BSH instead of glutathione as their major low-molecular-mass
-  thiol."]
-- [PMID:23256780 "The K(m) values for BSH and fosfomycin are 4.2 and 17.8 mM respectively. Substrate
-  specificity assays revealed that the thiol and amino groups of BSH are essential for activity,
-  whereas malate is important for SaFosB recognition and catalytic efficiency."]
+- [source: PMID:23256780 "In the present paper, we describe detailed kinetic studies of FosB from Staphylococcus aureus (SaFosB) that confirm that bacillithiol (BSH) is its preferred physiological thiol substrate."]
+- [source: PMID:23256780 "SaFosB is the first to be characterized among a new class of enzyme (bacillithiol-S-transferases), which, unlike glutathione transferases, are distributed among many low-G+C Gram-positive bacteria that use BSH instead of glutathione as their major low-molecular-mass thiol."]
+- [source: PMID:23256780 "The K(m) values for BSH and fosfomycin are 4.2 and 17.8 mM respectively. Substrate specificity assays revealed that the thiol and amino groups of BSH are essential for activity, whereas malate is important for SaFosB recognition and catalytic efficiency."]
 
 Recorded as a **`source_defects`** entry: `OUTDATED_STATEMENT` / `UNIPROT` / `REPOINT`, asserted
 `L-cysteine` → corrected `CHEBI:145012` bacillithiol, cause `PRACTICE_CHANGE`, confidence

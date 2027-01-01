@@ -7,19 +7,16 @@ antibiotic target alteration.
 ## Identity and the authors' own hedge
 
 ermF is the MLS resistance determinant of the *B. fragilis* R plasmid pBF4
-[PMID:3023281 "DNA sequence analysis of a portion of an EcoRI fragment of the Bacteroides fragilis R
-plasmid pBF4 has allowed us to identify the macrolide-lincosamide-streptogramin B resistance (MLSr)
-gene, ermF."].
+[source: PMID:3023281 "DNA sequence analysis of a portion of an EcoRI fragment of the Bacteroides fragilis R plasmid pBF4 has allowed us to identify the macrolide-lincosamide-streptogramin B resistance (MLSr) gene, ermF."].
 
 The molecular function rests on the original authors' **inference**, in their own words:
-[PMID:3023281 "Based on these and other data, we believe that ermF codes for an rRNA methylase."] —
+[source: PMID:3023281 "Based on these and other data, we believe that ermF codes for an rRNA methylase."] —
 drawn from homology to six other erm genes, with no assay and no methylation site reported. The
 `GO:0000179` → `GO:0008988` MODIFY and the `GO:0046677` NEW row are written to reflect that.
 
 The gene is flanked by two copies of IS4351, one of which supplies its transcriptional start, and its
 upstream regulatory region resembles those of the staphylococcal ermC and ermA
-[PMID:3023281 "These results suggested that ermF was not of Bacteroides origin and are discussed in
-terms of the evolution of ermF and the expression of drug resistance in heterologous hosts."].
+[source: PMID:3023281 "These results suggested that ermF was not of Bacteroides origin and are discussed in terms of the evolution of ermF and the expression of drug resistance in heterologous hosts."].
 
 ## A reference adjudicated rather than dropped
 

@@ -8,14 +8,14 @@ CARD/ARO: `ARO:3003689` MCR-1.1 (and `ARO:3007280` MCR-1.26); mechanism `ARO:000
 
 MCR-1, the first plasmid-borne transferable colistin-resistance determinant. UniProt curates the
 FUNCTION comment with `ECO:0000269` evidence from two papers
-[file:genes/ECOLX/mcr-1/mcr-1-uniprot.txt "CC   -!- FUNCTION: Probably catalyzes the addition of a phosphoethanolamine"]
+[source: file:genes/ECOLX/mcr-1/mcr-1-uniprot.txt "CC   -!- FUNCTION: Probably catalyzes the addition of a phosphoethanolamine"]
 and the reaction as RHEA:46900 / EC 2.7.8.43.
 
 Mechanism and chemistry:
-[PMID:27655155 "Specifically, resistance occurs due to modification of the 1’ and 4’ phosphate groups of lipid A to neutralize the negative charge and reduce binding of the positively charged colistin [3, 4]."];
-[PMID:29079699 "The inner-membrane protein MCR-1 can catalyze the transfer of phosphoethanolamine (PEA) to lipid A, resulting in colistin resistance."];
+[source: PMID:27655155 "Specifically, resistance occurs due to modification of the 1’ and 4’ phosphate groups of lipid A to neutralize the negative charge and reduce binding of the positively charged colistin [3, 4]."];
+[source: PMID:29079699 "The inner-membrane protein MCR-1 can catalyze the transfer of phosphoethanolamine (PEA) to lipid A, resulting in colistin resistance."];
 mono-zinc catalytic domain with two substrate pockets
-[PMID:29079699 "We present crystal structures revealing the MCR-1 catalytic domain (cMCR-1) as a monozinc metalloprotein with ethanolamine (ETA) and d-glucose, respectively"].
+[source: PMID:29079699 "We present crystal structures revealing the MCR-1 catalytic domain (cMCR-1) as a monozinc metalloprotein with ethanolamine (ETA) and d-glucose, respectively"].
 
 ## Rows added
 

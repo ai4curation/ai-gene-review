@@ -8,16 +8,14 @@ CARD/ARO: `ARO:3003918` apmA; mechanism `ARO:0001004` antibiotic inactivation.
 
 ApmA is an **aminoglycoside N-acetyltransferase**, discovered as a novel apramycin-resistance gene on
 the ~40 kb plasmid pAFS11 of bovine MRSA ST398
-[PMID:20876371 "The apmA gene coded for a protein of 274 amino acids that was related only distantly
-to acetyltransferases involved in chloramphenicol or streptogramin A resistance."], with the
+[source: PMID:20876371 "The apmA gene coded for a protein of 274 amino acids that was related only distantly to acetyltransferases involved in chloramphenicol or streptogramin A resistance."], with the
 phenotype tied to the gene by deletion
-[PMID:20876371 "NsiI deletion of apmA resulted in a 16- to 32-fold decrease in the apramycin MICs."].
+[source: PMID:20876371 "NsiI deletion of apmA resulted in a 16- to 32-fold decrease in the apramycin MICs."].
 
 The mechanism is unusual for an AAC
-[PMID:37973888 "ApmA is the first reported AAC belonging to the left-handed β-helix superfamily."],
+[source: PMID:37973888 "ApmA is the first reported AAC belonging to the left-handed β-helix superfamily."],
 and the enzyme is deliberately promiscuous
-[PMID:37973888 "We find that the active site histidine plays different functions depending on the
-acetyl-accepting aminoglycoside substrate."]. Structures with acetyl-CoA, CoA and apramycin bound
+[source: PMID:37973888 "We find that the active site histidine plays different functions depending on the acetyl-accepting aminoglycoside substrate."]. Structures with acetyl-CoA, CoA and apramycin bound
 are recorded as UniProt BINDING features with `ECO:0007829` PDB evidence.
 
 ## Curation decisions (2026-12-24)

@@ -7,17 +7,17 @@ Source organism: *Salmonella* sp. CARD/ARO: `ARO:3004325` MCR-4.1; mechanism `AR
 ## Identity — the paper is about *this* protein
 
 The entry derives from
-[file:genes/SALSP/mcr-4/mcr-4-uniprot.txt "DR   EMBL; MF543359; ASR73329.1; -; Genomic_DNA."],
+[source: file:genes/SALSP/mcr-4/mcr-4-uniprot.txt "DR   EMBL; MF543359; ASR73329.1; -; Genomic_DNA."],
 and the discovery paper names that exact GenBank accession for MCR-4
-[PMID:28797329 "The phosphoethanolamine transferase identified on pMCR has been named MCR-4 (GenBank accession number: MF543359)."].
+[source: PMID:28797329 "The phosphoethanolamine transferase identified on pMCR has been named MCR-4 (GenBank accession number: MF543359)."].
 So, unlike the mcr-3 entry, the functional evidence here is **direct** and `GO:0046677` is recorded as
 **IMP**:
-[PMID:28797329 "eightfold higher than the empty DH5-alpha recipient"].
+[source: PMID:28797329 "eightfold higher than the empty DH5-alpha recipient"].
 
 The UniProt record cites the paper only as its sequence-submission title with no PubMed id, so
 PMID:28797329 was resolved against PubMed for this review rather than guessed. MCR-4's closest
 relatives are *Shewanella frigidimarina* transferases rather than MCR-1 or MCR-2
-[PMID:28797329 "A novel mcr-gene in Salmonella with origins from Shewanella frigidimarina"].
+[source: PMID:28797329 "A novel mcr-gene in Salmonella with origins from Shewanella frigidimarina"].
 
 ## ARBA evidence deliberately not cited
 

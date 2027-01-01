@@ -22,16 +22,12 @@ entry carries.
 
 ## What the one reference establishes — and what it does not
 
-[PMID:4043733 "A gene (ermA) coding for a presumed erythromycin-resistance (ErR) determinant from an
-Er-producing Arthrobacter sp. strain (NRRLB3381) was isolated from a gene bank in phage vector lambda
-2001 by probing with a Streptomyces ErR gene."]
+[source: PMID:4043733 "A gene (ermA) coding for a presumed erythromycin-resistance (ErR) determinant from an Er-producing Arthrobacter sp. strain (NRRLB3381) was isolated from a gene bank in phage vector lambda 2001 by probing with a Streptomyces ErR gene."]
 
 The identity anchor is solid: 340 aa, Mr 37454
-[PMID:4043733 "The ermA gene is 76 mol% G + C in content and specifies a protein of 340 aa with an Mr
-of 37454."], matching this entry's length exactly. The enzymology is not: the gene is called a
+[source: PMID:4043733 "The ermA gene is 76 mol% G + C in content and specifies a protein of 340 aa with an Mr of 37454."], matching this entry's length exactly. The enzymology is not: the gene is called a
 **"presumed"** determinant, assigned on homology
-[PMID:4043733 "Substantial homology is observed between the predicted aa sequences of the ermA-coded
-protein and the products of three other ErR determinants, from organisms that do not produce Er."],
+[source: PMID:4043733 "Substantial homology is observed between the predicted aa sequences of the ermA-coded protein and the products of three other ErR determinants, from organisms that do not produce Er."],
 with no methyltransferase assay and no methylation site. The `GO:0046677` row is therefore **ISS**,
 not IMP.
 

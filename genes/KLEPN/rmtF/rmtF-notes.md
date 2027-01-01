@@ -8,9 +8,8 @@ Source organism: *Klebsiella pneumoniae*. CARD/ARO: `ARO:3002666` rmtF; mechanis
 
 This is the best-grounded of the three rmt entries. The naming paper attributes the resistance
 phenotype to the gene directly
-[PMID:22547620 "Resistance was due to the presence, on the 40-kb non-self-transferable plasmid
-pIP849, of the rmtF gene which was cotranscribed with the upstream aac(6')-Ib gene."], in a clinical
-isolate "highly resistant to 4,6-disubstituted 2-deoxystreptamines and to fortimicin", and assigns
+[source: PMID:22547620 "Resistance was due to the presence, on the 40-kb non-self-transferable plasmid pIP849, of the rmtF gene which was cotranscribed with the upstream aac(6')-Ib gene."], in a clinical
+isolate [source: PMID:22547620 "highly resistant to 4,6-disubstituted 2-deoxystreptamines and to fortimicin"], and assigns
 RmtF to the N7 G1405 family on 25–46 % identity to its members.
 
 Worth noting for the project: *rmtF* is **cotranscribed with aac(6')-Ib**, so one transcript supplies
@@ -21,9 +20,7 @@ two unrelated aminoglycoside-resistance mechanisms — target modification and d
 
 As for rmtD, GOA carries three Reactome TAS rows and the cached event summary states the G1405
 regiochemistry explicitly
-[Reactome:R-HSA-9911509 "The enzymes methylate the 16S rRNA part of the prokaryotic small (30S)
-ribosomal subunit at the 1405-guanosine position, using up one S-adenosylmethionine (SAM) molecule,
-thereby preventing the binding of 4,6-disubstituted aminoglycosides like gentamicin."], which lets
+[source: Reactome:R-HSA-9911509 "The enzymes methylate the 16S rRNA part of the prokaryotic small (30S) ribosomal subunit at the 1405-guanosine position, using up one S-adenosylmethionine (SAM) molecule, thereby preventing the binding of 4,6-disubstituted aminoglycosides like gentamicin."], which lets
 the `GO:0008649` TAS row be refined on its own evidence. Reactome's filing of this bacterial enzyme
 under *Homo sapiens* is its infectious-disease convention, not a species error, so no source defect
 is raised.

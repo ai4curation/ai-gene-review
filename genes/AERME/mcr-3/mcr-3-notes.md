@@ -12,13 +12,13 @@ functional paper, PMID:28655818, is about the *E. coli* MCR-3 and was resolved a
 review rather than taken from the entry.
 
 That distinction governs the evidence codes. The functional result
-[PMID:28655818 "an 8-fold increase in the MIC of colistin (from 0.5"] was measured on *E. coli* MCR-3
+[source: PMID:28655818 "an 8-fold increase in the MIC of colistin (from 0.5"] was measured on *E. coli* MCR-3
 cloned into pUC19, not on this protein, so `GO:0046677` is recorded as **ISS**, not IMP. Identity rests
 on two curated NCBIfam models
-[file:genes/AERME/mcr-3/mcr-3-uniprot.txt "DR   NCBIfam; NF033408; polymyxin_MCR3; 1."]
+[source: file:genes/AERME/mcr-3/mcr-3-uniprot.txt "DR   NCBIfam; NF033408; polymyxin_MCR3; 1."]
 and CARD's MCR-3.7 call. The *Aeromonas* origin of enterobacterial mcr-3 is itself a finding of the
 same paper
-[PMID:28655818 "These results suggested that the mcr-3 gene in Enterobacteriaceae might have originated from Aeromonas species"].
+[source: PMID:28655818 "These results suggested that the mcr-3 gene in Enterobacteriaceae might have originated from Aeromonas species"].
 
 ## ARBA evidence deliberately not cited
 
@@ -27,7 +27,7 @@ The entry's **only** CC comment is its subcellular location, whose sole evidence
 prediction. It is **not** quoted as support anywhere in this review. The membrane claim is supported
 instead by the Phobius transmembrane features (`ECO:0000256|SAM:Phobius`, a valid sequence-analysis
 signal) and by the discovery paper's domain analysis
-[PMID:28655818 "Domain 1 was predicted to be a transmembrane domain, while domain 2 was predicted to be phosphoethanolamine transferase."].
+[source: PMID:28655818 "Domain 1 was predicted to be a transmembrane domain, while domain 2 was predicted to be phosphoethanolamine transferase."].
 
 A `knowledge_gaps` entry (BIOLOGY) records what is genuinely unknown: whether this *Aeromonas* variant
 is itself an active transferase and confers resistance in its native host. That bears on the reservoir

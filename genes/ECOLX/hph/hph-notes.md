@@ -2,7 +2,7 @@
 
 UniProt accession: P00557 (reviewed, Swiss-Prot). Source organism: *Escherichia coli*.
 CARD/ARO: `ARO:3002655` APH(4)-Ia; mechanism `ARO:0001004` antibiotic inactivation
-[file:genes/ECOLX/hph/hph-uniprot.txt "DR   CARD; ARO:3002655; APH(4)-Ia; ARO:0001004; antibiotic inactivation."].
+[source: file:genes/ECOLX/hph/hph-uniprot.txt "DR   CARD; ARO:3002655; APH(4)-Ia; ARO:0001004; antibiotic inactivation."].
 
 ## Identity and function
 
@@ -12,13 +12,10 @@ Hph is **hygromycin-B 4-O-kinase**, EC 2.7.1.163. UniProt curates the reaction
 keyword-derived prediction.
 
 The primary characterisation establishes both the chemistry and the regiochemistry
-[PMID:6318654 "Resistance to hygromycin B is determined by an aminocyclitol phosphotransferase that
-modifies hygromycin B and structurally related antibiotics. The specific modification of hygromycin B
-is a phosphorylation of the hydroxyl on the 4 position of the cyclitol ring (hyosamine)."], and ties
+[source: PMID:6318654 "Resistance to hygromycin B is determined by an aminocyclitol phosphotransferase that modifies hygromycin B and structurally related antibiotics. The specific modification of hygromycin B is a phosphorylation of the hydroxyl on the 4 position of the cyclitol ring (hyosamine)."], and ties
 the enzyme to the phenotype through reduced drug uptake
-[PMID:6318654 "The presence of the phosphotransferase in E. coli correlates with reduced accumulation
-of [14C]hygromycin B."]. Substrate scope is narrow
-[file:genes/ECOLX/hph/hph-uniprot.txt "of their antibiotic substrates by phosphorylation. Only phosphorylates"].
+[source: PMID:6318654 "The presence of the phosphotransferase in E. coli correlates with reduced accumulation of [14C]hygromycin B."]. Substrate scope is narrow
+[source: file:genes/ECOLX/hph/hph-uniprot.txt "of their antibiotic substrates by phosphorylation. Only phosphorylates"].
 
 ## Curation decisions (2026-12-24)
 

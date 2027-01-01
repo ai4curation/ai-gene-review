@@ -9,8 +9,8 @@ CARD/ARO: `ARO:3002660` APH(6)-Id; mechanism `ARO:0001004` antibiotic inactivati
 The accession's only literature reference is the OXA-20 β-lactamase paper [PMID:9687410], in which
 *strB* appears merely as a co-resident gene of the sequenced integron — it is not characterised
 there. Identity therefore rests on two independent curated assignments: the NCBIfam model
-[file:genes/PSEAI/strB/strB-uniprot.txt "DR   NCBIfam; NF012171; APH_6; 1."] and CARD
-[file:genes/PSEAI/strB/strB-uniprot.txt "DR   CARD; ARO:3002660; APH(6)-Id; ARO:0001004; antibiotic inactivation."],
+[source: file:genes/PSEAI/strB/strB-uniprot.txt "DR   NCBIfam; NF012171; APH_6; 1."] and CARD
+[source: file:genes/PSEAI/strB/strB-uniprot.txt "DR   CARD; ARO:3002660; APH(6)-Id; ARO:0001004; antibiotic inactivation."],
 plus the submitted protein name "Streptomycin resistance protein B". APH(6) enzymes phosphorylate
 streptomycin at the 6-OH of the streptidine ring; in the classical *strA-strB* cassette the partner
 *strA* is APH(3'')-Ib, which phosphorylates a different hydroxyl of the same drug.

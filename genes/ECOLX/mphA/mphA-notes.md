@@ -89,10 +89,8 @@ molecular-function row's `additional_reference_ids`.
 It is recorded as **corroboration**, not as a primary source — its identity check and its account of
 the mechanism and substrate spectrum agree with the primary literature this review already cited.
 
-**One claim is disputed and deliberately not adopted.** The report states that MPH(2′)-I is *"unusual in
-using GTP exclusively"* as the phosphate donor. The primary characterisation reports that **GTP, ITP and
-ATP are all effective** cofactors [PMID:2478074 "Purine nucleotides, such as GTP, ITP, and ATP, were
-effective as cofactors in the inactivation of macrolides."], so GTP is **preferred, not exclusive**. The
+**One claim is disputed and deliberately not adopted.** The report states that MPH(2′)-I is [source: file:genes/ECOLX/mphA/mphA-deep-research-falcon.md "unusual in using GTP exclusively"] as the phosphate donor. The primary characterisation reports that **GTP, ITP and
+ATP are all effective** cofactors [source: PMID:2478074 "Purine nucleotides, such as GTP, ITP, and ATP, were effective as cofactors in the inactivation of macrolides."], so GTP is **preferred, not exclusive**. The
 review's description and core function say preferred, following the primary source, and the reference is
 marked `correctness: DISPUTED` with the reason stated. Flagged in `reference_review` rather than as a
 `source_defects` entry because the error is in a generated report, not in a curated database record.

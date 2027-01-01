@@ -7,17 +7,13 @@ transposon Tn554. CARD/ARO: `ARO:3002630` ANT(9)-Ia; mechanism `ARO:0001004` ant
 
 AAD(9)/**ANT(9)-Ia**, a spectinomycin 9-adenylyltransferase. The determinant paper gives the
 specificity, the protein length and the relationship to AadA
-[PMID:2993813 "This gene encodes a spectinomycin adenyltransferase, AAD(9), that mediates resistance
-to spectinomycin but not to streptomycin. The sequence predicts a 260 amino acid protein of molecular
-weight 28,943."], and a point mutant ties the phenotype to the coding sequence
-[PMID:2993813 "A spectinomycin-sensitive mutant (spc-1) contains a G----A transition resulting in
-substitution of threonine (ACA) for alanine (GCA) at residue 165."].
+[source: PMID:2993813 "This gene encodes a spectinomycin adenyltransferase, AAD(9), that mediates resistance to spectinomycin but not to streptomycin. The sequence predicts a 260 amino acid protein of molecular weight 28,943."], and a point mutant ties the phenotype to the coding sequence
+[source: PMID:2993813 "A spectinomycin-sensitive mutant (spc-1) contains a G----A transition resulting in substitution of threonine (ACA) for alanine (GCA) at residue 165."].
 
 UniProt curates `spectinomycin + ATP = 9-O-adenylylspectinomycin + diphosphate` (RHEA:63228), but with
 `ECO:0000305|PubMed:2993813` — a curator *inference* from the 1985 paper, not a reported assay. The
 regiochemistry and the Mg2+ dependence are therefore also cited from the AadA structural study
-[PMID:29871922 "catalyzes the magnesium-dependent O-adenylation of streptomycin and spectinomycin at
-positions 3″ and 9, respectively"], whose own protein is Salmonella AadA rather than this one.
+[source: PMID:29871922 "catalyzes the magnesium-dependent O-adenylation of streptomycin and spectinomycin at positions 3″ and 9, respectively"], whose own protein is Salmonella AadA rather than this one.
 
 ## Curation decisions (2026-12-24)
 

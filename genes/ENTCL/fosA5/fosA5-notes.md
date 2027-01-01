@@ -9,9 +9,7 @@ Source organism: *Enterobacter cloacae*, plasmid pIMP26. CARD/ARO: `ARO:3003209`
 The naming paper characterised *fosA5* in an ESBL-producing *E. coli* with a fosfomycin MIC of
 512 µg/ml, transferred resistance by conjugation, cloned the determinant (transconjugant and
 transformant MICs 512 and 1024 µg/ml), and reports
-[PMID:25441705 "The fosA5 gene was 420 bp in length and encoded a 139-amino-acid protein that shared
-69 to 80% identity with FosA, FosA2, FosA3 and FosA4, and 31, 14 and 25% identity with FosB, FosC and
-FosX, respectively."].
+[source: PMID:25441705 "The fosA5 gene was 420 bp in length and encoded a 139-amino-acid protein that shared 69 to 80% identity with FosA, FosA2, FosA3 and FosA4, and 31, 14 and 25% identity with FosB, FosC and FosX, respectively."].
 
 Two things follow. The **139-residue length matches this entry exactly**, which is a good identity
 anchor. And the identity figures put the protein firmly in the glutathione-using FosA group and only
@@ -46,9 +44,7 @@ this review states positively which thiol the protein uses rather than leaving i
 `GO:0004364` glutathione transferase activity is defined as "RX + glutathione = an S-substituted
 glutathione + a halide anion + H+" — displacement of a **halide**. FosA opens an epoxide and releases
 no leaving group at all
-[PMID:10360943 "The dimeric enzyme, with the aid of a single mononuclear Mn2+ site in each subunit,
-catalyzes the addition of glutathione (GSH) to the oxirane ring of the antibiotic, rendering it
-inactive."]. The term is nevertheless used, because GO applies it as the general
+[source: PMID:10360943 "The dimeric enzyme, with the aid of a single mononuclear Mn2+ site in each subunit, catalyzes the addition of glutathione (GSH) to the oxirane ring of the antibiotic, rendering it inactive."]. The term is nevertheless used, because GO applies it as the general
 glutathione-conjugation term and this protein is a glutathione transferase by fold, family and
 chemistry. The mismatch is raised as a question rather than glossed, and a fosfomycin-specific child is
 requested.

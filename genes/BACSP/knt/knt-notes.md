@@ -7,9 +7,9 @@ bacilli plasmid). CARD/ARO: `ARO:3002623` ANT(4')-Ia; mechanism `ARO:0001004` an
 
 Kanamycin nucleotidyltransferase (KNTase), **ANT(4')**. The curated FUNCTION comment states both the
 mechanism and the regiochemistry
-[file:genes/BACSP/knt/knt-uniprot.txt "CC   -!- FUNCTION: Inactivates aminoglycoside antibiotics such as kanamycin by"],
+[source: file:genes/BACSP/knt/knt-uniprot.txt "CC   -!- FUNCTION: Inactivates aminoglycoside antibiotics such as kanamycin by"],
 carrying `ECO:0000269|PubMed:6090428`, as does the kanamycin A reaction
-[file:genes/BACSP/knt/knt-uniprot.txt "Reaction=kanamycin A + ATP = 4'-adenylylkanamycin A + diphosphate;"].
+[source: file:genes/BACSP/knt/knt-uniprot.txt "Reaction=kanamycin A + ATP = 4'-adenylylkanamycin A + diphosphate;"].
 
 UniProt curates **twenty** Rhea reactions on this entry (RHEA:83667–RHEA:83743): six aminoglycoside
 acceptors (kanamycin A, amikacin, tobramycin, neomycin B, paromomycin, ribostamycin) × eleven

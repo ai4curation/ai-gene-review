@@ -8,11 +8,9 @@ Source organism: *Klebsiella pneumoniae*. CARD/ARO: `ARO:3002667` rmtD; mechanis
 
 Both references on the UniProt entry are about plasmids rather than about the enzyme:
 
-- [PMID:18391044 "rmtD was flanked by a novel ISCR motif located downstream of class I integron
-  In163 in the original Pseudomonas aeruginosa strain."] — the genetic *environment* of rmtD and its
+- [source: PMID:18391044 "rmtD was flanked by a novel ISCR motif located downstream of class I integron In163 in the original Pseudomonas aeruginosa strain."] — the genetic *environment* of rmtD and its
   IS26-mediated move from *P. aeruginosa* into *K. pneumoniae*.
-- [PMID:26729503 "The rmtD-containing regions shared a conserved motif, suggesting a common origin
-  for the two rmtD alleles."] — complete sequences of the rmtD1- and rmtD2-bearing plasmids.
+- [source: PMID:26729503 "The rmtD-containing regions shared a conserved motif, suggesting a common origin for the two rmtD alleles."] — complete sequences of the rmtD1- and rmtD2-bearing plasmids.
 
 Neither carries any enzymology, and both are recorded with `relevance: LOW` and explicitly not used
 as support for a functional claim. The molecular function therefore rests on the curated UniProt
@@ -22,9 +20,7 @@ PIRNR statement and on the Reactome author statement below.
 
 GOA carries three TAS rows from Reactome. The cached event summary is an explicit author statement
 of the regiochemistry
-[Reactome:R-HSA-9911509 "The enzymes methylate the 16S rRNA part of the prokaryotic small (30S)
-ribosomal subunit at the 1405-guanosine position, using up one S-adenosylmethionine (SAM) molecule,
-thereby preventing the binding of 4,6-disubstituted aminoglycosides like gentamicin."], which is
+[source: Reactome:R-HSA-9911509 "The enzymes methylate the 16S rRNA part of the prokaryotic small (30S) ribosomal subunit at the 1405-guanosine position, using up one S-adenosylmethionine (SAM) molecule, thereby preventing the binding of 4,6-disubstituted aminoglycosides like gentamicin."], which is
 what lets the `GO:0008649` TAS row be refined on *its own* evidence rather than on the other rows'.
 
 Reactome files this bacterial enzyme under *Homo sapiens*. That is its convention for

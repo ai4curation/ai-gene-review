@@ -7,10 +7,10 @@ CARD/ARO: `ARO:3004110` MCR-2.1; mechanism `ARO:0001001` **antibiotic target alt
 
 MCR-2, the second mobilised colistin-resistance determinant, on an IncX4 plasmid in Belgian porcine
 and bovine *E. coli* lacking mcr-1
-[PMID:27416987 "We identified a novel plasmid-mediated colistin-resistance gene in porcine and bovine colistin-resistant Escherichia coli that did not contain mcr-1. The gene, termed mcr-2, a 1,617 bp phosphoethanolamine transferase harboured on an IncX4 plasmid, has 76.7% nucleotide identity to mcr-1."].
+[source: PMID:27416987 "We identified a novel plasmid-mediated colistin-resistance gene in porcine and bovine colistin-resistant Escherichia coli that did not contain mcr-1. The gene, termed mcr-2, a 1,617 bp phosphoethanolamine transferase harboured on an IncX4 plasmid, has 76.7% nucleotide identity to mcr-1."].
 UniProt curates FUNCTION with `ECO:0000269|PubMed:30194678` and the reaction as RHEA:46900 /
 EC 2.7.8.43; Thr-283 is phosphorylated as the catalytic intermediate
-[file:genes/ECOLX/mcr2/mcr2-uniprot.txt "CC   -!- PTM: Phosphorylated at Thr-283; may represent an intermediate in the"].
+[source: file:genes/ECOLX/mcr2/mcr2-uniprot.txt "CC   -!- PTM: Phosphorylated at Thr-283; may represent an intermediate in the"].
 
 **Identifier resolution.** The UniProt entry cites the discovery paper only as the EMBL submission's
 title line, with no PubMed id attached. PMID:27416987 was resolved against PubMed for this review

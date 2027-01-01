@@ -7,10 +7,10 @@ Source organism: *Escherichia coli*. CARD/ARO: `ARO:3004679` rmtE2; mechanism `A
 ## Identity
 
 RmtE, the rmtE2 allele, on a conjugative IncI1/ST898 plasmid in *E. coli*
-[PMID:26392485 "Conjugative Plasmid Carrying rmtE2 16S rRNA"]. That reference is a two-page report
+[source: PMID:26392485 "Conjugative Plasmid Carrying rmtE2 16S rRNA"]. That reference is a two-page report
 whose cached abstract is metadata only, so it anchors the determinant's identity and mobility and
 contributes nothing on the enzymology. Identity is also carried by the determinant-specific NCBIfam
-model [file:genes/ECOLX/rmtE/rmtE-uniprot.txt "DR   NCBIfam; NF000069; 16S_rRNA_Rmt_E; 1."] and the
+model [source: file:genes/ECOLX/rmtE/rmtE-uniprot.txt "DR   NCBIfam; NF000069; 16S_rRNA_Rmt_E; 1."] and the
 general `16S_rRNA_Rmt_gen` model.
 
 This is the accession the project's own spot review called a "correct refinement" case — the review
