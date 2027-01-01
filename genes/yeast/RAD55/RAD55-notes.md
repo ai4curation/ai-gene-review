@@ -17,109 +17,96 @@ not provider output.
 
 Rad55 is one of the two budding-yeast Rad51 paralogues. It shares the RecA/Rad51
 ATPase core but not Rad51's N- and C-terminal extensions, and the sequence paper
-noted the similarity was "strongest in the region of RecA that interacts with ATP
-cofactor" [PMID:8181742 "Similarity was strongest in the region of RecA that
-interacts with ATP cofactor"].
+put the closest resemblance in the ATP-binding part of the core
+[source: PMID:8181742 "Similarity was strongest in the region of RecA that interacts with ATP cofactor"].
 
-Rad55 and Rad57 form an obligate, very tight heterodimer: "RAD55- and
-RAD57-encoded products are shown here to exist as a stable heterodimer, with a
-dissociation constant of <2 x 10(-10) M" [PMID:9159392]. Complex Portal holds it
-as CPX-3139 (RAD55-RAD57 complex). GO's `GO:0033065` carries "Rad55-Rad57
-complex" as an exact synonym and its definition reads "contains the Rad51
-paralogs RAD51C and XRCC3, or orthologs thereof", so that term *is* the
-Rad55-Rad57 complex, not a human-only class — this matters, because the
+Rad55 and Rad57 form an obligate, very tight heterodimer
+[source: PMID:9159392 "RAD55- and RAD57-encoded products are shown here to exist as a stable heterodimer, with a dissociation constant of <2 x 10(-10) M"].
+Complex Portal holds it as CPX-3139 (RAD55-RAD57 complex). GO's `GO:0033065`
+carries Rad55-Rad57 complex as an exact synonym, and its definition covers a
+complex of the Rad51 paralogs RAD51C and XRCC3 or orthologs thereof, so that term
+*is* the Rad55-Rad57 complex, not a human-only class — this matters, because the
 superficially similar `GO:0033063` (BCDX2) is a four-subunit human complex and is
 not.
 
-Budding yeast has only two paralogues: "the budding yeast Saccharomyces
-cerevisiae contains two clearly identifiable paralogs, Rad55 and Rad57"
-[PMID:22020281].
+Budding yeast has only two paralogues
+[source: PMID:22020281 "the budding yeast Saccharomyces cerevisiae contains two clearly identifiable paralogs, Rad55 and Rad57"].
 
 ## What it does
 
-**It is not a recombinase and not a nuclease.** "Although Rad55 and Rad57 contain
-the RecA/Rad51 ATPase core domain, they do not form filaments on ssDNA or carry
-out strand exchange them-selves and display only weak ATPase activity that,
-unlike Rad51, is not stimulated by DNA cofactors (Sung, 1997)"
-[PMID:33421364]. No nuclease activity has ever been reported for Rad55-Rad57, and
+**It is not a recombinase and not a nuclease.** The shared ATPase core does not
+come with Rad51's activities
+[source: PMID:33421364 "Although Rad55 and Rad57 contain the RecA/Rad51 ATPase core domain, they do not form filaments on ssDNA or carry out strand exchange them-selves and display only weak ATPase activity that, unlike Rad51, is not stimulated by DNA cofactors (Sung, 1997)"].
+No nuclease activity has ever been reported for Rad55-Rad57, and
 Holliday-junction resolution in *S. cerevisiae* is carried out by Mus81-Mms4,
 Yen1 and Sgs1-Top3-Rmi1.
 
 **It is a recombinase mediator / activator.** Purified Rad55-Rad57 lets Rad51
-perform strand exchange on RPA-coated ssDNA, which Rad51 alone cannot do:
-"Inclusion of the Rad55-Rad57 heterodimer with Rad51 and RPA results in a marked
-stimulation of strand exchange, providing evidence for a role of the Rad55-Rad57
-heterodimer in overcoming the inhibitory effect of RPA" [PMID:9159392].
-Single-molecule work puts a number on it: "Rad55-Rad57 strongly stimulates the
-rate of Rad51 filament assembly at physiological ratios of Rad51 to Rad55-Rad57
-and also leads to more extensive coverage of ssDNA by Rad51" [PMID:33421364], and
-bulk reconstitution gives "Addition of the Rad51 paralog Rad55-Rad57 enhances
-Rad51 binding by ~60%" [PMID:40691144].
+perform strand exchange on RPA-coated ssDNA, which Rad51 alone cannot do
+[source: PMID:9159392 "Inclusion of the Rad55-Rad57 heterodimer with Rad51 and RPA results in a marked stimulation of strand exchange, providing evidence for a role of the Rad55-Rad57 heterodimer in overcoming the inhibitory effect of RPA"].
+Single-molecule work puts a number on it
+[source: PMID:33421364 "Rad55-Rad57 strongly stimulates the rate of Rad51 filament assembly at physiological ratios of Rad51 to Rad55-Rad57 and also leads to more extensive coverage of ssDNA by Rad51"],
+and so does bulk reconstitution
+[source: PMID:40691144 "Addition of the Rad51 paralog Rad55-Rad57 enhances Rad51 binding by ~60%"].
 
-**In vivo it is needed for Rad51 filament assembly.** In meiosis: "DSBs are not
-sufficient for the appearance of Rad51 foci; Rad52, Rad55, and Rad57 are also
-required" [PMID:9679065]. In mitosis the requirement is partially redundant with
-Rad52 and temperature-dependent: "In meiosis, both Rad52 and Rad55/57 are
-required, whereas either Rad52 or Rad55/57 is sufficient to promote assembly of
-Rad51 in irradiated mitotic cells. Rad52 promotes normal amounts of Rad51
-assembly in the absence of Rad55 at 30 degrees C but not 20 degrees C, accounting
-for the cold sensitivity of rad55 null mutants" [PMID:11459983]. At an
-HO-induced break: "The absence of Rad55p delays Rad51p binding to ssDNA and
-prevents strand invasion and localization of Rad51p to HML alpha"
-[PMID:12887906].
+**In vivo it is needed for Rad51 filament assembly.** In meiosis the breaks alone
+are not enough
+[source: PMID:9679065 "DSBs are not sufficient for the appearance of Rad51 foci; Rad52, Rad55, and Rad57 are also required"].
+In mitosis the requirement is partially redundant with Rad52 and
+temperature-dependent
+[source: PMID:11459983 "In meiosis, both Rad52 and Rad55/57 are required, whereas either Rad52 or Rad55/57 is sufficient to promote assembly of Rad51 in irradiated mitotic cells. Rad52 promotes normal amounts of Rad51 assembly in the absence of Rad55 at 30 degrees C but not 20 degrees C, accounting for the cold sensitivity of rad55 null mutants"].
+At an HO-induced break the defect is in loading and strand invasion
+[source: PMID:12887906 "The absence of Rad55p delays Rad51p binding to ssDNA and prevents strand invasion and localization of Rad51p to HML alpha"].
 
-**It binds the filament, not naked or RPA-coated ssDNA.** "Interestingly,
-Rad55-Rad57 did not bind the RPA-ssDNA complexes, as shown in the wide-field
-images (Figure 1E) and kymographs of individual RPA-ssDNA molecules (Figure 1F)"
-[PMID:33421364]. Immunogold EM localised Rad55 on the Rad51 filament itself
-[PMID:22020281].
+**It binds the filament, not naked or RPA-coated ssDNA.** Single-molecule imaging
+saw no binding to the RPA-ssDNA complex
+[source: PMID:33421364 "Interestingly, Rad55-Rad57 did not bind the RPA-ssDNA complexes, as shown in the wide-field images (Figure 1E) and kymographs of individual RPA-ssDNA molecules (Figure 1F)"].
+Immunogold EM localised Rad55 on the Rad51 filament itself [PMID:22020281].
 
-**Mechanism: the "block Srs2" model was corrected.** Liu et al. proposed a
-roadblock: "The Rad51-Rad55-Rad57 co-filament resists disruption by the Srs2
-antirecombinase by blocking Srs2 translocation, involving a direct protein
-interaction between Rad55-Rad57 and Srs2" [PMID:22020281]. Single-molecule
-imaging refuted the roadblock and replaced it with a chaperone/re-assembly model:
-"Contrary to the current model, we find that Rad55-Rad57 does not physically
-block the movement of Srs2. Instead, Rad55-Rad57 promotes rapid re-assembly of
-Rad51 filaments after their disruption by Srs2" [PMID:33421364], with
-"Rad55-Rad57 binds to Rad51 filaments in a transient burst coinciding with the
-earliest stages of filament assembly, and the vast majority then quickly
-dissociates" [PMID:33421364]. The *genetic* antagonism with Srs2 is not in
+**Mechanism: the roadblock model was corrected.** Liu et al. proposed that the
+co-filament stops Srs2 moving
+[source: PMID:22020281 "The Rad51-Rad55-Rad57 co-filament resists disruption by the Srs2 antirecombinase by blocking Srs2 translocation, involving a direct protein interaction between Rad55-Rad57 and Srs2"].
+Single-molecule imaging refuted the roadblock and replaced it with a
+chaperone/re-assembly model
+[source: PMID:33421364 "Contrary to the current model, we find that Rad55-Rad57 does not physically block the movement of Srs2. Instead, Rad55-Rad57 promotes rapid re-assembly of Rad51 filaments after their disruption by Srs2"],
+with the binding itself transient
+[source: PMID:33421364 "Rad55-Rad57 binds to Rad51 filaments in a transient burst coinciding with the earliest stages of filament assembly, and the vast majority then quickly dissociates"].
+The *genetic* antagonism with Srs2 is not in
 dispute — `srs2Δ` fully suppresses `rad55Δ` IR sensitivity [PMID:22020281] — only
 the physical roadblock is. Recorded in the review as a `finding_review` with
 `finding_status: OVERTURNED` on the Liu roadblock finding.
 
-**ATP.** Rad55's Walker A lysine matters in vivo: "cells expressing the ATP
-hydrolysis-deficient mutants Rad55-K49R or -K49A are sensitized to IR, whereas
-cells that express the equivalent ATP hydrolysis-deficient rad57 mutants are not"
-[PMID:33421364]. K49 is the lysine of the `GPPGIGKT` P-loop at 43–50 in
+**ATP.** Rad55's Walker A lysine matters in vivo, and Rad57's does not
+[source: PMID:33421364 "cells expressing the ATP hydrolysis-deficient mutants Rad55-K49R or -K49A are sensitized to IR, whereas cells that express the equivalent ATP hydrolysis-deficient rad57 mutants are not"].
+K49 is the lysine of the `GPPGIGKT` P-loop at 43–50 in
 `RAD55-uniprot.txt`. So ATP binding/hydrolysis is real and regulatory (it
 controls release from the filament), but it is *not* a DNA-modifying ATPase.
 
-**Phosphorylation.** "the phosphorylation on serines 2, 8, and 14 (S2,8,14) of
-the Rad55 protein is specifically required for survival as well as for normal
-growth under genome-wide genotoxic stress", with `rad55-S2,8,14A` showing "a very
-slow traversal of S phase under DNA-damaging conditions" [PMID:16966380]. This is
-the checkpoint-to-HR link and the strongest evidence that Rad55 acts at stalled
-forks.
+**Phosphorylation.** Three N-terminal serines are needed under genotoxic stress
+[source: PMID:16966380 "the phosphorylation on serines 2, 8, and 14 (S2,8,14) of the Rad55 protein is specifically required for survival as well as for normal growth under genome-wide genotoxic stress"],
+with `rad55-S2,8,14A` slow through S phase when damaged
+[source: PMID:16966380 "a very slow traversal of S phase under DNA-damaging conditions"].
+This is the checkpoint-to-HR link and the strongest evidence that Rad55 acts at
+stalled forks.
 
 **Replication-associated roles.** The Shu complex recruits it for error-free
-damage tolerance: "we conclude that like the Shu complex, the Rad55–Rad57 complex
-is also a component of error-free DDT and the two complexes function in the same
-pathway", via "only Csm2 has a physical interaction with Rad55 as well as Rad51"
-[PMID:24339919]. On UV-induced gaps: "the Rad55-Rad57 complex is essential to
-promote Rad51 filament stability on single-strand DNA gaps, notably to counteract
-the error-prone TLS polymerases and mutagenesis" [PMID:36749784]. Rtt107/Esc4
-binds it too: "We show that Esc4 interacts with several proteins involved in the
-repair and processing of stalled or collapsed replication forks, including the
-recombination protein Rad55" [PMID:16569515], and a 2026 paper takes that
-further [PMID:42139978].
+damage tolerance
+[source: PMID:24339919 "we conclude that like the Shu complex, the Rad55–Rad57 complex is also a component of error-free DDT and the two complexes function in the same pathway"],
+through one subunit
+[source: PMID:24339919 "only Csm2 has a physical interaction with Rad55 as well as Rad51"].
+On UV-induced gaps it keeps the Rad51 filament stable against the translesion
+polymerases
+[source: PMID:36749784 "the Rad55-Rad57 complex is essential to promote Rad51 filament stability on single-strand DNA gaps, notably to counteract the error-prone TLS polymerases and mutagenesis"].
+Rtt107/Esc4 binds it too
+[source: PMID:16569515 "We show that Esc4 interacts with several proteins involved in the repair and processing of stalled or collapsed replication forks, including the recombination protein Rad55"],
+and a 2026 paper takes that further [PMID:42139978].
 
-**Localisation.** Nuclear DNA-repair foci: "GFP-tagged Rad55-Rad57 forms DNA
-repair foci in vivo in response to IR" and "Companion cell biological analysis
-has verified that Rad55-Rad57 behaves as a highly dynamic component of DSB repair
-foci in vivo" [PMID:33421364]. UniProt records `SUBCELLULAR LOCATION: Nucleus
-{ECO:0000305}`.
+**Localisation.** Nuclear DNA-repair foci
+[source: PMID:33421364 "GFP-tagged Rad55-Rad57 forms DNA repair foci in vivo in response to IR"],
+and they are dynamic
+[source: PMID:33421364 "Companion cell biological analysis has verified that Rad55-Rad57 behaves as a highly dynamic component of DSB repair foci in vivo"].
+UniProt records the nucleus, by similarity
+[source: file:yeast/RAD55/RAD55-uniprot.txt "SUBCELLULAR LOCATION: Nucleus {ECO:0000305}"].
 
 ## Reading the IBA rows (`RAD55-phylo.yaml`)
 
