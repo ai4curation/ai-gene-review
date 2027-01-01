@@ -16,9 +16,9 @@ P0AFK9: 116/388 identical
 Q9KU25: 102/400 identical
 ```
 
-The immediate neighbors of PP_3845 encode a putative D-aminopeptidase (PP_3844) and an amidase (PP_3846). The three loci lie on the reverse strand. No immediately flanking locus specifies a transporter permease or an experimentally established signaling partner. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_3844+ppu:PP_3845+ppu:PP_3846)
+The immediate neighbors of PP_3845 encode a putative D-aminopeptidase (PP_3844) and an amidase (PP_3846). The three loci lie on the reverse strand. These neighboring genes leave the receptor’s partner unidentified. [KT2440 locus records](https://rest.kegg.jp/get/ppu:PP_3844+ppu:PP_3845+ppu:PP_3846)
 
-The KT2440 iJN1463 putrescine uptake rule includes PotF-I (PP_0873), PotF-II (PP_3147) and PotF-IV (PP_5341) among its alternatives. It omits PotF-III (PP_3845). The gene rule provides a check on the proposed assignment to a particular importer. Omission leaves transport possible. [BiGG iJN1463 PTRCabcpp reaction](https://biggdata.ucsd.edu/api/v2/models/iJN1463/reactions/PTRCabcpp)
+The KT2440 iJN1463 putrescine uptake rule includes PotF-I (PP_0873), PotF-II (PP_3147) and PotF-IV (PP_5341) among its alternatives. It omits PotF-III (PP_3845). The iJN1463 reaction pairs each of PP_0873, PP_3147 and PP_5341 with the distal PP_5177–PP_5179 transporter components. Other alternatives in the same rule place receptors next to these components. Both arrangements are compatible with uptake in this model. PP_3845’s omission leaves its physiological role open. [BiGG iJN1463 PTRCabcpp reaction](https://biggdata.ucsd.edu/api/v2/models/iJN1463/reactions/PTRCabcpp)
 
 ```text
 (PP_0411 and PP_0413 and PP_0414 and PP_0412) or (PP_5180 and PP_5179 and PP_5178 and PP_5177) or (PP_5181 and PP_5179 and PP_5178 and PP_5177) or (PP_3147 and PP_5179 and PP_5178 and PP_5177) or (PP_5341 and PP_5179 and PP_5178 and PP_5177) or (PP_0873 and PP_5179 and PP_5178 and PP_5177)

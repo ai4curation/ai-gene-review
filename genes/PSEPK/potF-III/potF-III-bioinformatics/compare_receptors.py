@@ -30,7 +30,11 @@ def main():
         alignment = aligner.align(reference, target)[0]
         print(f"{accession}: {alignment.counts().identities}/{alignment.length} identical")
         if accession == "P31133":
-            sites = {37, 85, 185, 244, 247, 278}
+            # PMID:9651355 reports these sites in E. coli precursor numbering.
+            sites = {37: "W", 85: "S", 185: "E", 244: "W", 247: "D", 278: "D"}
+            for position, expected in sites.items():
+                if position > len(reference) or reference[position - 1] != expected:
+                    raise ValueError(f"P31133 precursor should carry {expected}{position}")
             for i, j in alignment.indices.T:
                 if i + 1 in sites:
                     match = f"{target[j]}{j + 1}" if j >= 0 else "gap"
