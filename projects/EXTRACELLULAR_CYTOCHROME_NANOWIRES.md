@@ -86,9 +86,9 @@ the giant extrachromosomal Borg elements, and closes on what that suggests:
 
 Wang et al. reached the same conclusion from the bacterial side when they solved
 OmcE: it and OmcS have no overall sequence or structural similarity, yet both polymerise into
-filaments sharing one feature, which they state directly:
+filaments that, in the authors' words,
 
-[source: PMID:35798889 "that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
+[source: PMID:35798889 "share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
 
 They go on to propose a broad class of conductive bacterial appendages with conserved haem
 packing rather than sequence homology.
@@ -519,8 +519,9 @@ Where the two genuinely part is one step earlier, and the authors are explicit a
 
 That is reading activity off packing, which is the inference this project has measured and
 rejects. The geometry places these proteins in the class structurally while establishing
-nothing about their activity -- this project's conclusion, not theirs -- and both reviews
-record the conductivity as a `knowledge_gaps` entry with a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
+nothing about their activity — this project's conclusion, not theirs — and both
+reviews record the conductivity as a `knowledge_gaps` entry with a suggested experiment
+instead. Neither proposes a cellular-component row either: the Sec
 signal peptide shows export, but nothing separates a surface-anchored appendage from a
 released filament, and the Geobacter reviews could use `GO:0009986` only because shearing
 intact cells recovered the protein.

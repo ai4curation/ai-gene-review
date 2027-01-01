@@ -152,7 +152,7 @@ depositions, measuring rotation angle against minimum edge-to-edge distance. Thi
 a **parallel** result for a different quantity, median nearest-neighbour Fe-Fe, from `1OAH`, `2J7A`
 and `3L1T`, all three at 9.7 Angstrom in the table above. The paper draws
 the same line the table above draws: pair geometry clusters with everything else, while the
-inter-subunit coordination "seems to be unique".
+inter-subunit coordination does not, which the survey above states in its own words.
 
 **Corroboration, not the refutation itself.** The survey never measured median nearest-neighbour
 Fe-Fe and never reported a non-filament inside the 8.7-10.4 Angstrom band, so it does not refute
