@@ -67,11 +67,17 @@ of non-filament multiheme cytochromes. All chains pooled:
 
 Two findings, and they point opposite ways.
 
-**The counterexample the literature offers is not one.** PMID:36732469 states that "c3
-cytochromes from *Desulfovibrio* species also have similar haem structures (PDB IDs:
-1gyo, 2bq4 and 2e84) … All four structures have consecutive histidines causing tight
-haem T-junction with similar haem–haem distances. However, none of the c3 cytochromes
-is known to form nanowires." At the Fe–Fe level that is not what the coordinates say:
+**The counterexample the literature offers is not one.** PMID:36732469 names the *Desulfovibrio*
+c3 cytochromes (PDB 1gyo, 2bq4 and 2e84) as structurally similar, and says so in three separate
+sentences:
+
+[source: PMID:36732469 "c3 cytochromes from Desulfovibrio species also have similar haem structures"]
+
+[source: PMID:36732469 "All four structures have consecutive histidines causing tight haem T-junction with similar haem–haem distances"]
+
+[source: PMID:36732469 "However, none of the c3 cytochromes is known to form nanowires"]
+
+At the Fe–Fe level that is not what the coordinates say:
 all three sit 1.0–1.3 Å *above* the filament band and separate cleanly from it (11.4, 11.6 and
 11.7 Å against the band's upper edge of 10.4 Å; an earlier revision said 1.0–3.0, taking its
 maximum from the band's *lower* edge, which is not a distance above the band). The

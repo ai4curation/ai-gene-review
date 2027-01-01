@@ -69,8 +69,12 @@ No conductivity, no acceptor, no mutant. The discovering authors say so themselv
 The argument offered in its place is the near-identity of heme packing to the *Geobacter* filaments —
 and that argument is weaker than it appears. This project measured the deposited coordinates and found
 the same nearest-neighbour Fe–Fe spacing in pentaheme nitrite reductases, which are not wires. The
-authors reach the same conclusion from their own data
-[source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes"].
+authors make the same observation, though they read it as showing the arrangement is efficient
+rather than as a limit on what it can distinguish
+[source: PMID:37290436 "Similar four-heme arrays can also be identified in multi-heme enzymes, implying that this arrangement is an optimal path for efficient electron transfer"].
+They are explicit that packing is what they infer activity from
+[source: PMID:37290436 "given the quaternary structure of the ECNs and the highly conserved heme packing, it is very likely that the two archaeal ECNs function in long-distance electron transfer"],
+which is the inference this project measured and rejects.
 
 ## Annotation decisions
 
