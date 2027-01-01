@@ -15,7 +15,9 @@ edits only that row's review block:
 - ``STALE``: the earlier REMOVE/MODIFY stays, or ``action`` replaces an
   earlier UNDECIDED; ``nd_case: STALE`` is added, ``note`` is appended to the
   reason, ``quotes`` to the support, and ``summary``, when given, replaces it.
-  On either path, ``reason`` replaces the generated or earlier reason.
+  On either path, ``reason`` replaces the generated or earlier reason (and then
+  ``note`` is not used), and ``source_defects`` is written to the review.
+  Decisions for rows of one review must pin the same ``restore_from``.
 - ``ACCEPT``: action becomes ACCEPT and the reason is rewritten; ``quotes``,
   when given, become its ``supported_by`` (the record of the literature search). The summary
   is rewritten when the earlier action was MODIFY (it argued for the
@@ -282,11 +284,16 @@ def core_function_report(decisions: list[dict], aspect_of) -> list[str]:
     return out
 
 
+def dump_section(name: str, value: list, child: str, rt: YAML) -> list[str]:
+    """A ``name`` section holding ``value``, indented for a review block."""
+    buf = io.StringIO()
+    rt.dump({name: value}, buf)
+    return [f"{child}{ln.rstrip()}\n" for ln in buf.getvalue().splitlines()]
+
+
 def dump_quotes(quotes: list, child: str, rt: YAML) -> list[str]:
     """A ``supported_by`` section for ``quotes``, indented for a review block."""
-    buf = io.StringIO()
-    rt.dump({"supported_by": quotes}, buf)
-    return [f"{child}{ln.rstrip()}\n" for ln in buf.getvalue().splitlines()]
+    return dump_section("supported_by", quotes, child, rt)
 
 
 def main(only: list[str]) -> None:
@@ -320,6 +327,10 @@ def main(only: list[str]) -> None:
         # row; it is tried before ORIGINAL_COMMITS, whose first match can be an
         # older wording of a row that was edited before it was swept.
         pinned = sorted({d["restore_from"] for d in terms.values() if d.get("restore_from")})
+        if len(pinned) > 1:
+            # The restore reads one version of the file, so its rows must share a pin.
+            problems.append(f"{rel}: decisions pin different restore_from commits {pinned}")
+            continue
         for commit in [*pinned, *ORIGINAL_COMMITS]:
             shown = subprocess.run(["git", "show", f"{commit}:{rel}"], capture_output=True,
                                    text=True, cwd=ROOT)
@@ -379,6 +390,8 @@ def main(only: list[str]) -> None:
                 if d.get("quotes"):
                     quotes = list(o_review.get("supported_by") or []) + d["quotes"]
                     replace["supported_by"] = dump_quotes(quotes, child, rt)
+                if d.get("source_defects"):
+                    replace["source_defects"] = dump_section("source_defects", d["source_defects"], child, rt)
                 out.append("".join(rewrite_review(block, set(), replace, "STALE")))
                 continue
             aspect = d["aspect"]
@@ -440,6 +453,8 @@ def main(only: list[str]) -> None:
             if d.get("quotes"):
                 # The record of the literature search that the ACCEPT rests on.
                 replace["supported_by"] = dump_quotes(d["quotes"], child, rt)
+            if d.get("source_defects"):
+                replace["source_defects"] = dump_section("source_defects", d["source_defects"], child, rt)
             out.append("".join(rewrite_review(block, drop, replace, nd_case)))
             additions.extend(new_rows)
         if additions:
