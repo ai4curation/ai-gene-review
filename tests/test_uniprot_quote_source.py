@@ -729,3 +729,20 @@ def test_consistent_with_is_never_evidence(action):
     data = _review([])
     data["existing_annotations"] = [_row([SERA_NAME, _role(PAPER, "CONSISTENT_WITH")], action=action)]
     assert _label_only(data) == ["existing_annotations[0].review.supported_by"]
+
+
+@pytest.mark.parametrize("action,negated,expected", [
+    # a NOT row asserts the opposite of its term: the paper against the term is its evidence
+    ("ACCEPT", True, []),
+    ("KEEP_AS_NON_CORE", True, []),
+    # removing a NOT row reinstates the term, so a quote against the term is no evidence for it
+    ("REMOVE", True, ["existing_annotations[0].review.supported_by"]),
+    ("ACCEPT", False, ["existing_annotations[0].review.supported_by"]),
+])
+def test_contradicting_paper_on_a_negated_row(action, negated, expected):
+    data = _review([])
+    row = _row([SERA_NAME, _role(PAPER, "CONTRADICTS")], action=action)
+    if negated:
+        row["negated"] = True
+    data["existing_annotations"] = [row]
+    assert _label_only(data) == expected

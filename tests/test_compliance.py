@@ -425,3 +425,19 @@ def test_literature_quote_respects_support_role(tmp_path, role, action, counted)
         item["support_role"] = role
     report = analyze(tmp_path, [annotation("IDA", action, supported_by=[item])])
     assert metric(report, "literature_support").populated == counted
+
+
+@pytest.mark.parametrize("role,action,counted", [
+    ("CONTRADICTS", "ACCEPT", 1),
+    ("CONTRADICTS", "REMOVE", 0),
+    (None, "ACCEPT", 1),
+    ("CONSISTENT_WITH", "ACCEPT", 0),
+])
+def test_literature_quote_on_a_negated_row(tmp_path, role, action, counted):
+    """A NOT row asserts the opposite of its term; roles stay relative to the term."""
+    item = {"reference_id": "PMID:1", "supporting_text": "A quote"}
+    if role:
+        item["support_role"] = role
+    row = annotation("IDA", action, supported_by=[item])
+    row["negated"] = True
+    assert metric(analyze(tmp_path, [row]), "literature_support").populated == counted

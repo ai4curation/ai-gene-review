@@ -1076,7 +1076,9 @@ per-quote label warnings but is still a label, so it never clears
 compliance score's literature quote, is a `SUPPORTS` item (the default), or a
 `CONTRADICTS` item on a `REMOVE`, `MARK_AS_OVER_ANNOTATED` or `MODIFY` row (a
 sign correction such as positive to negative regulation included);
-`CONSISTENT_WITH` never is. A `DR   GO;` quote stays an error whatever its role.
+`CONSISTENT_WITH` never is. On a `negated: true` (NOT) row the role is still
+relative to the term, so the paper showing the gene lacks the function is
+`CONTRADICTS`, and it counts while the NOT row is kept (not when it is removed). A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the

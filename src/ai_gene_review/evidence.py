@@ -47,26 +47,29 @@ NON_EVIDENCE_ROLES = frozenset({"CONSISTENT_WITH", "CONTRADICTS"})
 REJECTING_ACTIONS = frozenset({"REMOVE", "MARK_AS_OVER_ANNOTATED", "MODIFY"})
 
 
-def support_role(item: object) -> str:
+def declared_support_role(item: object) -> str:
     """The declared ``support_role`` of a quote item; ``SUPPORTS`` when absent.
 
-    >>> support_role({"support_role": "CONTRADICTS"})
+    >>> declared_support_role({"support_role": "CONTRADICTS"})
     'CONTRADICTS'
-    >>> support_role({"supporting_text": "q"})
+    >>> declared_support_role({"supporting_text": "q"})
     'SUPPORTS'
-    >>> support_role("PMID:1")
+    >>> declared_support_role("PMID:1")
     'SUPPORTS'
     """
     return (item.get("support_role") if isinstance(item, dict) else None) or "SUPPORTS"
 
 
-def counts_as_evidence(item: object, action: str | None) -> bool:
+def counts_as_evidence(item: object, action: str | None, negated: bool = False) -> bool:
     """Whether a quote item is evidence for the review's verdict on its row.
 
-    ``support_role`` is relative to the annotated term. A ``SUPPORTS`` item is
-    evidence; a ``CONTRADICTS`` item is evidence only where the action rejects
-    the term as written (``REJECTING_ACTIONS``); ``CONSISTENT_WITH`` never is.
-    *action* is None for a core function, which asserts its activity.
+    ``support_role`` is relative to the annotated term, never to the verdict. A
+    ``SUPPORTS`` item is evidence (the default, so undeclared quotes always
+    count); ``CONSISTENT_WITH`` never is. A ``CONTRADICTS`` item is evidence
+    where the row's verdict stands against the term: the action rejects it
+    (``REJECTING_ACTIONS``), or the row is a NOT annotation (*negated*) that
+    the action keeps. Both together cancel out: removing a NOT row reinstates
+    the term. *action* is None for a core function, which asserts its activity.
 
     >>> counts_as_evidence({}, "ACCEPT")
     True
@@ -78,6 +81,12 @@ def counts_as_evidence(item: object, action: str | None) -> bool:
     True
     >>> counts_as_evidence({"support_role": "CONSISTENT_WITH"}, "REMOVE")
     False
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "ACCEPT", negated=True)
+    True
+    >>> counts_as_evidence({"support_role": "CONTRADICTS"}, "REMOVE", negated=True)
+    False
     """
-    role = support_role(item)
-    return role == "SUPPORTS" or (role == "CONTRADICTS" and action in REJECTING_ACTIONS)
+    role = declared_support_role(item)
+    if role == "SUPPORTS":
+        return True
+    return role == "CONTRADICTS" and (action in REJECTING_ACTIONS) != bool(negated)

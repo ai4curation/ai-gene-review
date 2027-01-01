@@ -91,7 +91,7 @@ import yaml
 from ai_gene_review.evidence import (
     NON_EVIDENCE_ROLES,
     counts_as_evidence,
-    support_role,
+    declared_support_role,
 )
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
@@ -839,7 +839,7 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
     """Flagged UniProt quotes in a review document."""
     findings: List[QuoteFinding] = []
     for item_path, reference_id, item in iter_local_quote_items(data):
-        path, quote, role = f"{item_path}.supporting_text", item["supporting_text"], support_role(item)
+        path, quote, role = f"{item_path}.supporting_text", item["supporting_text"], declared_support_role(item)
         source = resolve_local_source(reference_id, project_root)
         if source is None or not is_uniprot_source(source):
             continue
@@ -894,19 +894,19 @@ def _supported_by_items(data: Any) -> Dict[str, Set[int]]:
     ...     "core_functions": [{"supported_by": [{"support_role": "CONSISTENT_WITH"}]}, {}]})
     {'existing_annotations[0].review.supported_by': {0, 2}, 'existing_annotations[1].review.supported_by': {0}, 'core_functions[0].supported_by': set()}
     """
-    claims: Dict[str, Tuple[List[Any], Optional[str]]] = {}
+    claims: Dict[str, Tuple[List[Any], Optional[str], bool]] = {}
     for i, row in enumerate((data or {}).get("existing_annotations") or []):
         row = row or {}
         if row.get("evidence_type") == "ND":
             continue
         review = row.get("review") or {}
         claims[f"existing_annotations[{i}].review.supported_by"] = (
-            review.get("supported_by") or [], review.get("action"))
+            review.get("supported_by") or [], review.get("action"), bool(row.get("negated")))
     for i, cf in enumerate((data or {}).get("core_functions") or []):
-        claims[f"core_functions[{i}].supported_by"] = ((cf or {}).get("supported_by") or [], None)
+        claims[f"core_functions[{i}].supported_by"] = ((cf or {}).get("supported_by") or [], None, False)
     return {
-        claim: {j for j, item in enumerate(items) if counts_as_evidence(item, action)}
-        for claim, (items, action) in claims.items() if items
+        claim: {j for j, item in enumerate(items) if counts_as_evidence(item, action, negated)}
+        for claim, (items, action, negated) in claims.items() if items
     }
 
 
