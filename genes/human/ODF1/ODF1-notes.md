@@ -33,3 +33,7 @@ GO:0120316 sperm flagellum assembly. ODF1 is incorporated into the accessory fib
 The production GO-CAM gene-product index and the available cached model source files had no match for Q14990, HGNC:8113 or ODF1. No model assigns human ODF1 a competing role. The human head–tail evidence supports mechanical integrity, but the level of resolution does not warrant a separate assertion that ODF1 builds the coupling apparatus or resides within a particular head–tail plate. The flagellar motility and fertility phenotypes are consequences of loss of structural integrity. [GO-CAM index](../../../gocams/index.tsv) · [PMID:27770032](https://pubmed.ncbi.nlm.nih.gov/27770032/) · [PMID:36142191](https://pubmed.ncbi.nlm.nih.gov/36142191/)
 
 Literature was reviewed directly. The automated Falcon and Perplexity research runs were unavailable. The nuclear-fraction annotation retains the QuickGO extension part_of CL:0000019 (sperm).
+
+## Nuclear annotation extension checked on 2027-01-01
+
+QuickGO annotation UniProtKB:Q14990!297801650 records UniProtKB:Q14990, located_in GO:0005634, HDA, PMID:21630459, assigned by UniProt on 2014-03-20. Its extension is part_of(CL:0000019), sperm. The cached GOA TSV omits the extension column. The extension identifies the cell type sampled. It does not resolve where ODF1 lies relative to the sperm nuclear envelope. [QuickGO annotation lookup](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=UniProtKB%3AQ14990&goId=GO%3A0005634&goUsage=exact)
