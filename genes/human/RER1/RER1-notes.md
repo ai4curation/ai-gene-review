@@ -19,3 +19,15 @@ The human review was checked against primary papers, the HPA entry, the human Un
 ## Ontology version
 
 GO:0038024 cargo receptor activity. The repository validator rejects the active QuickGO child GO:7770094 both as an ontology term and in its molecular-activity enum. Use the parent until the ontology refresh permits the exact term. Yeast Rer1p physically couples Sec12p to the coatomer route (PMID:11238450), whereas KDELR1 and KDELR3 recognize the soluble-client signals. The human phenotype, rescue and interaction evidence support a membrane-cargo receptor independently of the comparator annotations.
+
+## Gamma-secretase assembly and retrieval
+
+GO:0031333 negative regulation of protein-containing complex assembly. QuickGO places it under GO:0043254 and defines regulation in terms of the frequency, rate or extent of assembly. The HeLa experiment measured assembly intermediates and mature gamma-secretase. Endogenous immature nicastrin is the shared binding partner for RER1 and APH-1. The process extension names nicastrin as input and gamma-secretase as the complex whose assembly is regulated. [source: PMID:17325205 "The simplest interpretation of our data is that the Rer1p–NCT interaction titrates the amount of NCT available for binding to APH-1."]
+
+RER1 dosage changed the mature complex in opposite directions in the HeLa system. [source: PMID:17325205 "When Rer1p is down-regulated, the relative amount of mature γ-secretase complex is clearly increased both in HeLa cells and in WT MEFs, in line with the cell surface biotinylation data discussed in the previous paragraph."] [source: PMID:17325205 "This was confirmed in an overexpression experiment showing that high expression of Rer1p in HeLa cells resulted in relatively lower levels of mature complexes and an increase of subcomplexes (Fig. 7 B)."]
+
+Chronic knockout in HAP1 cells instead reduces complex stability. [source: PMID:30260951 "Notably, the reduction in γ-secretase complex was recovered upon addition of BafA1, which inhibits lysosomal function, suggesting that γ-secretase subunits are largely targeted to and degraded in lysosomes in the absence of Rer1."]
+
+Comparator check, QuickGO 2027-01-01. The retrieval proteins KDELR1 and KDELR3 and budding yeast Rer1p lack GO:0031333. Other proteins that sequester client proteins during assembly, including CLU and CRYAB, carry GO:0031333 with cargo or complex extensions. The RER1 decision rests on the competition and native-gel experiments. Neither the existing retrieval rows nor the production GO-CAM index describes this RER1 regulatory step.
+
+The Golgi and ERGIC evidence includes endogenous HeLa imaging. [source: PMID:17325205 "Fixed HeLa cells were processed for indirect double immunofluorescence labeling using antibodies against hRer1p and GM130 (A) or ERGIC-53 (B)."] For the Sec12p cargo class, the yeast study identifies its topology. [source: PMID:8707815 "Yeast Sec12p is a type II transmembrane protein in the ER, which is essential for the formation of transport vesicles."]

@@ -37,3 +37,9 @@ Mouse Q9CQU3, QuickGO annotation search, 2027-01-01. MGI assigns GO:0033130 (IPI
 https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q9CQU3
 
 In the reference-wide QuickGO lookup for PMID:21187406, mouse Chrna1 (P04756) has an IPI to PR:Q9CQU3 dated 2013-10-08. The reciprocal Rer1 IPI under PMID:20956802 carries the same date. This helps identify the likely citation error.
+
+## Cargo receptor parentage
+
+Checked QuickGO on 2027-01-01. The GO:0038024 term record lists both GO:7770094 (ER membrane protein retrieval receptor activity) and GO:0046923 (ER lumen protein retrieval receptor activity) in its children array, each with relation is_a. Both child records return isObsolete false. The GO:7770094 definition above matches the live record.
+
+https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0038024
