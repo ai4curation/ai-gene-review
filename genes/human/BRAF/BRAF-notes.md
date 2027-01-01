@@ -97,3 +97,12 @@ abstracts, selected sections and indexed figure text from complete articles.
 The retained Falcon report supplies background. Its coverage cannot settle
 individual assay assignments. Generic associations retained as non-core
 produce best-practice warnings under the repository-wide rule.
+
+### Follow-up to PR 11651
+
+The [IntAct extract and regeneration procedure](BRAF-bioinformatics/RESULTS.md)
+document the assay checks. OLS lists GO:0017016 under the alternative IDs of
+GO:0031267 and QuickGO resolves both queries to small GTPase binding. The
+negative DIRAS1 assay remains informative, but the broad NOT would conflict
+with HRAS and NRAS binding. Flagged this scope issue for UniProt review.
+Figure checks remain open for PMID:12194967 and PMID:19667065.
