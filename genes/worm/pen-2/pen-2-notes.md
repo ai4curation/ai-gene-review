@@ -11,3 +11,5 @@ Core call: Essential non-catalytic gamma-secretase subunit in ER/Golgi membranes
 Boundary/deferrals: reviewed family members on main (lag-1, lag-2, apx-1, sel-8/lag-3,
 sel-12, sup-17, lin-12, glp-1) were not re-curated; peripheral DSL ligands
 (arg-1, dsl-1..dsl-7) are module annotons without individual reviews in this batch.
+
+Claude-review fix (PR #11561): five non-core rows whose IMP/IGI evidence is in the uncached Francis et al. full text no longer quote decorative abstract sentences; each carries a full_text_request (FIND_SUPPORT) with the claim to check. Fly-cell cleavage evidence framed as such.
