@@ -83,7 +83,7 @@ of that lookup is mostly negative, and the negative is the useful part.
 | Entity | Gene model | UniProt | Status |
 |--------|-----------|---------|--------|
 | PtLecRLK1, G-type lecRLK mediating *Laccaria bicolor* symbiosis | Potri.T022200 (*P. trichocarpa* v3.1) | none found | blocked |
-| PP2C-domain cGMP-dependent protein kinase, the one reported PtLecRLK1 interactor | POPTR_018G084900 | A0A2K1WXY2 (unreviewed, 1082 aa) | reviewable |
+| PP2C-domain cGMP-dependent protein kinase, the one reported PtLecRLK1 interactor | `Potri.018G084900` in the paper = `POPTR_018G084900` in UniProtKB | A0A2K1WXY2 (unreviewed, 1082 aa) | reviewable |
 
 PtLecRLK1's gene model is given as `Potri.T022200` (v3.1) by Shrestha et al. 2023
 (PMID:37048154, doi:10.3390/cells12071082), which also reports the PP2C-domain PKG
@@ -94,7 +94,10 @@ cross-reference, and the *P. trichocarpa* proteome carries no `POPTR_T*` gene at
 scaffold models are absent from it. NCBI Protein and Nucleotide have no `PtLecRLK1` deposit, and
 Ensembl Plants no longer resolves the v3.1 identifier (searches run 2026-12-30). The same query
 shape resolves `POPTR_018G084900` to A0A2K1WXY2 immediately, so the PtLecRLK1 miss is a real
-absence rather than a malformed query.
+absence rather than a malformed query. The two spellings of the interactor are the same v3.1
+locus: `Potri.018G084900` is the Phytozome form the paper uses, `POPTR_018G084900` the form that
+resolves in UniProtKB. That convention is exactly why it is worth noting that no spelling of
+`T022200` resolves anywhere — the miss is not a naming artefact.
 
 Consequence: no POPTR symbol or accession can be asserted for PtLecRLK1 on the evidence to hand,
 and none is asserted here. Opening a `genes/POPTR/` review for it needs the current (v4.1) gene
