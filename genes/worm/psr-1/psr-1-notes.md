@@ -14,5 +14,8 @@
   open, worm activity unassayed, and capability is distinct from mechanism necessity (Fe site dispensable for
   engulfment). Phylo: PTHR12480 SF32; phagocytosis IBD node PTN000967831 (Eumetazoa, self-seeded), enzymatic/
   nuclear rows at deep Eukaryota node PTN000280518 seeded by human/fly/mouse JMJD6.
-- Bare GO:0005515 IPI rows removed per protein-binding policy; partners CED-5/CED-12 named in review/module.
+- Bare GO:0005515 IPI rows removed per protein-binding policy; each row names its own partner
+  (CED-5, CED-12, CED-5/CED-12, CED-2).
+- UniProt Q9GYI4 CAUTION and by-similarity nucleus location are recorded as source_defects on the
+  UniProt reference so they reach UniProt upstream, not only in prose.
 - Module: added as annoton to phagocytic_engulfment (PR #11456), parallel receptor feeding CED-2/5/12/10.
