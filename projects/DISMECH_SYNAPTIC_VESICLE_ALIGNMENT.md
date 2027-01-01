@@ -73,7 +73,7 @@ The script was run twice, before any change and after the last one. Both tables 
 generated from the committed reports (`report-baseline.yaml`, `report-final.yaml`) by
 `make_table.py` in the project directory, and each names the revisions it read. The second run
 read the two review branches after each had been merged with its `main`. The ai-gene-review
-commits made after that run changed family reviews, one notes file and this page, none of which
+commits made after that run changed family reviews, gene notes files and this page, none of which
 the script reads.
 
 ## After the review
