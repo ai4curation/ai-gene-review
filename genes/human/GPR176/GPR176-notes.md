@@ -11,25 +11,17 @@ subfamily PTHR22752:SF1.
 GPR176 (originally HB-954) is an orphan class A (rhodopsin-like) G
 protein-coupled receptor. It was cloned from a human fetal brain cDNA library by
 degenerate PCR against conserved GPCR motifs, using a rat brain clone (RBU-15) as
-probe [PMID:7893747 "Next, we
-isolated a full-length cDNA clone, designated as HB-954, from a human fetal
-brain library, using RBU-15 as a probe."]. That paper established only the
+probe [source: PMID:7893747 "Next, we isolated a full-length cDNA clone, designated as HB-954, from a human fetal brain library, using RBU-15 as a probe."]. That paper established only the
 sequence and a two-tissue northern blot
-[PMID:7893747 "Northern blot analysis revealed that the gene was expressed in the
-brain and spleen."], and explicitly noted that no close relative existed
-[PMID:7893747 "The protein products of RBU-15 and HB-954 likely belong to a
-distinctive subfamily, because no receptors in the superfamily were found to be
-closely related to them."]. It predicted the features the UniProt entry still
+[source: PMID:7893747 "Northern blot analysis revealed that the gene was expressed in the brain and spleen."], and explicitly noted that no close relative existed
+[source: PMID:7893747 "The protein products of RBU-15 and HB-954 likely belong to a distinctive subfamily, because no receptors in the superfamily were found to be closely related to them."]. It predicted the features the UniProt entry still
 carries: four N-terminal glycosylation sequons, seven transmembrane helices and a
 large (~195-residue) cytoplasmic C-terminal tail
-[PMID:7893747 "The deduced amino acid sequence of HB-954 contained four putative
-glycosylation sites in the N-terminal part, seven transmembrane domains, and a
-large cytosolic domain in the C-terminal part."].
+[source: PMID:7893747 "The deduced amino acid sequence of HB-954 contained four putative glycosylation sites in the N-terminal part, seven transmembrane domains, and a large cytosolic domain in the C-terminal part."].
 
 The receptor is still formally an orphan. The 2026 IUPHAR review of class A
 orphan GPCRs lists it with no agonist and summarises its coupling as contested
-[PMID:42269381 "Reported to couple constitutively to Gi,80 to Gz in the
-suprachiasmatic nucleus207 and to Gs in colorectal cancer cells208"].
+[source: PMID:42269381 "Reported to couple constitutively to Gi,80 to Gz in the suprachiasmatic nucleus207 and to Gs in colorectal cancer cells208"].
 
 ## 2. The core mechanism (Doi et al. 2016, PMID:26882873) — all mouse
 
@@ -44,45 +36,34 @@ What it shows:
 
 - Gpr176 is the most SCN-enriched of 23 orphan GPCRs screened; knockouts of
   Gpr176, Gpr19 and Calcr were made and only Gpr176 changed the period
-  [PMID:26882873 "Gpr176-deficient mice exhibited a significantly shorter
-  circadian period compared with wild-type littermate mice"].
+  [source: PMID:26882873 "Gpr176-deficient mice exhibited a significantly shorter circadian period compared with wild-type littermate mice"].
 - The phenotype is in the SCN oscillator itself, not only in behaviour: Per1-luc
   SCN slices from knockouts run short while lung slices do not
-  [PMID:26882873 "the short-period phenotype of behaviour is thus ascribable to
-  the SCN"].
+  [source: PMID:26882873 "the short-period phenotype of behaviour is thus ascribable to the SCN"].
 - Agonist-independent constitutive repression of cAMP: induction of Gpr176 blunts
   both Vip-stimulated and forskolin-stimulated cAMP, and does so without Vipr2
-  [PMID:26882873 "Gpr176 exhibited similar basal activity when expressed alone in
-  Flp-In TREx293 cells without concomitant expression of Vipr2"]. No effect on
-  IP1 [PMID:26882873 "induction of Gpr176 did not bring about any significant
-  change in inositol phosphate IP1 formation"], so the output is cAMP-specific.
+  [source: PMID:26882873 "Gpr176 exhibited similar basal activity when expressed alone in Flp-In TREx293 cells without concomitant expression of Vipr2"]. No effect on
+  IP1 [source: PMID:26882873 "induction of Gpr176 did not bring about any significant change in inositol phosphate IP1 formation"], so the output is cAMP-specific.
 - The transducer is Gz, not canonical Gi. Pertussis toxin does not block it
-  [PMID:26882873 "Gpr176 still had an essentially unimpaired capacity to reduce
-  cAMP accumulation even after PTX treatment"]; two independent Gz siRNA pools
-  abolish it [PMID:26882873 "both siRNAs against Gz abrogated Gpr176 activity,
-  while negative control (NC) siRNA did not"]; RGSZ1 and dominant-negative Gz
+  [source: PMID:26882873 "Gpr176 still had an essentially unimpaired capacity to reduce cAMP accumulation even after PTX treatment"]; two independent Gz siRNA pools
+  abolish it [source: PMID:26882873 "both siRNAs against Gz abrogated Gpr176 activity, while negative control (NC) siRNA did not"]; RGSZ1 and dominant-negative Gz
   abolish it; and in Gz-free NIH3T3 cells the activity appears only when Gz is
   reintroduced.
 - The DRYxxV motif is required: mouse V145R expresses normally but is inactive
-  [PMID:26882873 "mutant Gpr176 did not yield any noticeable reduction of cAMP"].
+  [source: PMID:26882873 "mutant Gpr176 did not yield any noticeable reduction of cAMP"].
   **Numbering**: mouse Q80WT4 is D140-R141-Y142-Y143-S144-**V145**; the same
   valine in human Q14439 is **V146** (D141-R142-Y143-Y144-S145-V146), checked
   against both SQ sequences. Both proteins are 515 residues but the motif sits one
   position apart. Recorded as a structured `residue_mappings` entry on the finding.
 - In vivo confirmation: SCN cAMP content rises in the knockout
-  [PMID:26882873 "we observed that the deletion of Gpr176 leads to increased cAMP
-  content in the SCN"].
-- Localisation (mouse protein in human cells): [PMID:26882873 "Confocal microscopy
-  revealed markedly increased plasma membrane-localized immunofluorescence of
-  Gpr176 in induced cells."]
+  [source: PMID:26882873 "we observed that the deletion of Gpr176 leads to increased cAMP content in the SCN"].
+- Localisation (mouse protein in human cells): [source: PMID:26882873 "Confocal microscopy revealed markedly increased plasma membrane-localized immunofluorescence of Gpr176 in induced cells."]
 - The Discussion ties the mouse work back to the human clone
-  [PMID:26882873 "Gpr176 is an evolutionally conserved, vertebrate class A orphan
-  GPCR, initially cloned by Hata et al.37 from a human brain cDNA library."]
+  [source: PMID:26882873 "Gpr176 is an evolutionally conserved, vertebrate class A orphan GPCR, initially cloned by Hata et al.37 from a human brain cDNA library."]
 
 Gpr176 is **not** a light-input receptor: phase resetting is normal in the
 knockout (Supplementary Fig. 1), which the follow-up paper restates
-[PMID:35908898 "Gpr176-/- animals display a shortened circadian period in constant
-darkness but their phase-resetting responses to light are normal"]. A triple
+[source: PMID:35908898 "Gpr176-/- animals display a shortened circadian period in constant darkness but their phase-resetting responses to light are normal"]. A triple
 Nmu/Nms/Gpr176 knockout does show enhanced light resetting, so the receptor sits
 in a circuit with those neuropeptides, but the effect needs all three genes gone.
 
@@ -93,24 +74,17 @@ GPR176, and nothing in GOA records it. Its main body is mouse (N4, N11, N17, N26
 mapped individually; non-glycosylated mutants retained in the ER; PNGase F
 treatment of intact cells leaves activity intact, so glycosylation is needed for
 expression, not for the intrinsic activity
-[PMID:32157140 "deglycosylated Gpr176 still had an essentially unimpaired ability
-to reduce cAMP accumulation"]). Figure 6 then repeats the key experiments on
+[source: PMID:32157140 "deglycosylated Gpr176 still had an essentially unimpaired ability to reduce cAMP accumulation"]). Figure 6 then repeats the key experiments on
 hGPR176:
 
 - Human GPR176 is N-glycosylated
-  [PMID:32157140 "recombinant hGPR176 protein expressed in Flp-In T-REx 293 cells
-  displayed an apparent molecular mass of ~75 kDa and was downshifted to ~50 kDa
-  after PNGase F treatment"].
+  [source: PMID:32157140 "recombinant hGPR176 protein expressed in Flp-In T-REx 293 cells displayed an apparent molecular mass of ~75 kDa and was downshifted to ~50 kDa after PNGase F treatment"].
 - Human sequons are N4, N11, N17, **N27** (not N26, which is the mouse position),
   and there is no ECL3 sequon in human
-  [PMID:32157140 "Human GPR176 (hGPR176) has four conserved triplet sequences
-  (N-X-S, X ≠ P) at its N-terminal extracellular region, but not in ECL3"]. This
+  [source: PMID:32157140 "Human GPR176 (hGPR176) has four conserved triplet sequences (N-X-S, X ≠ P) at its N-terminal extracellular region, but not in ECL3"]. This
   matches the four CARBOHYD features at 4, 11, 17 and 27 in `GPR176-uniprot.txt`.
 - **Human GPR176 has constitutive cAMP-repressive activity in cells**
-  [PMID:32157140 "simultaneous mutation of the four conserved asparagine residues
-  (N4Q;N11Q;N17Q;N27Q), i.e., the human version of N-ter mut, led to an attenuation
-  of protein expression (Fig. 6C,E) as well as reduced total cAMP-repressive
-  activity in the cells"]. Figure 6D/F are GloSensor traces of doxycycline-induced
+  [source: PMID:32157140 "simultaneous mutation of the four conserved asparagine residues (N4Q;N11Q;N17Q;N27Q), i.e., the human version of N-ter mut, led to an attenuation of protein expression (Fig. 6C,E) as well as reduced total cAMP-repressive activity in the cells"]. Figure 6D/F are GloSensor traces of doxycycline-induced
   versus uninduced WT hGPR176 cells, i.e. the human receptor lowers
   forskolin-stimulated cAMP.
 - Five rare non-synonymous SNPs at the sequons (N4D, N4S, S13G, N17T, N17K) were
@@ -126,14 +100,11 @@ residence).
 
 Two human cancer papers report the **opposite** sign.
 
-- [PMID:36905238 "cAMP levels were significantly decreased by GPR176 depletion but
-  increased by GPR176 upregulation"] in colorectal cancer cells, with GNAS (Gs
-  alpha) as the transducer [PMID:36905238 "A Co‐IP assay confirmed the interaction
-  between GPR176 and GNAS in CRC cells"], plus tagged co-IP in 293T and a homology
+- [source: PMID:36905238 "cAMP levels were significantly decreased by GPR176 depletion but increased by GPR176 upregulation"] in colorectal cancer cells, with GNAS (Gs
+  alpha) as the transducer [source: PMID:36905238 "A Co‐IP assay confirmed the interaction between GPR176 and GNAS in CRC cells"], plus tagged co-IP in 293T and a homology
   model placing the contact in TM3–ICL2. The paper's own Introduction states the
   opposite direction as established background
-  [PMID:36905238 "GPR176 has agonist‐independent constitutive activity, which
-  allows it to reduce the synthesis of cAMP without ligand involvement."], and it
+  [source: PMID:36905238 "GPR176 has agonist‐independent constitutive activity, which allows it to reduce the synthesis of cAMP without ligand involvement."], and it
   never reconciles the two.
 - PMID:40578589 (abstract only) extends the same GPR176/GNAS axis to
   pre-metastatic niche formation in CRC liver metastasis.
@@ -143,8 +114,7 @@ siRNA pools, RGSZ1, dominant-negative Gz, a Gz-null cell line reconstituted with
 Gz, in vivo SCN cAMP), and the human-protein assay in PMID:32157140 also gives
 cAMP **repression**. IUPHAR records the conflict without resolving it (quoted in
 §1). The localisation reported in the CRC paper is not a surface pool either
-[PMID:36905238 "Immunofluorescence (IF) colocalization analysis indicated a fair
-uniformity of protein distribution in CRC cells"].
+[source: PMID:36905238 "Immunofluorescence (IF) colocalization analysis indicated a fair uniformity of protein distribution in CRC cells"].
 
 Curation consequence: GO:0007193 (adenylate cyclase-inhibiting) is kept and
 GO:0007189 (adenylate cyclase-activating) is **not** proposed. PAINT has already
@@ -164,12 +134,8 @@ conflict above as a curated fact. Raised as a `suggested_questions` entry instea
 The receptor remains an orphan, but an activating activity now exists. The
 published GzESTY paper (PMID:40374633, which supersedes the bioRxiv preprint the
 Affinage record cites) detects receptor-dependent activation from mouse brain
-extract [PMID:40374633 "we detected a consistent activation of orphan receptors
-GPR37 and GPR176 suggesting a significant presence of their endogenous ligands in
-the mouse brain"], and states the coupling framing
-[PMID:40374633 "Both these orphan GPCRs are expressed in the brain, and they are
-reported to couple to heterotrimeric G proteins of the Gi/o/z family, but their
-endogenous ligands have not been identified or agreed upon"]. The species of the
+extract [source: PMID:40374633 "we detected a consistent activation of orphan receptors GPR37 and GPR176 suggesting a significant presence of their endogenous ligands in the mouse brain"], and states the coupling framing
+[source: PMID:40374633 "Both these orphan GPCRs are expressed in the brain, and they are reported to couple to heterotrimeric G proteins of the Gi/o/z family, but their endogenous ligands have not been identified or agreed upon"]. The species of the
 GPR176 construct is **not stated** in that paper's DNA-constructs section (GPR176
 is not in its listed plasmid provenance), so I have not attributed it to either
 species. The signal needed a microwaved supernatant fraction, which suggests a
@@ -216,8 +182,7 @@ northern blot. The cached record has `full_text_available: false`, so a
 `full_text_request` is attached rather than asserting that no author statement
 exists anywhere in the five pages.
 
-Corroborating, in mouse: [PMID:41188983 "We found knockdown of Gpr176 change
-neither excitatory"] nor inhibitory spontaneous synaptic currents in PV+
+Corroborating, in mouse: [source: PMID:41188983 "We found knockdown of Gpr176 change neither excitatory"] nor inhibitory spontaneous synaptic currents in PV+
 interneurons, and the E/I ratio was unchanged; the phenotype was purely in
 intrinsic membrane properties. No synaptic localisation of GPR176 has been
 reported in any species.
@@ -295,9 +260,7 @@ Three plasma-membrane TAS rows cite R-HSA-379044, R-HSA-744886 and R-HSA-744887.
 All three cached entries were read. Each is an event of the Gs branch:
 "Liganded Gs-activating GPCR acts as a GEF for Gs", "The Ligand:GPCR:Gs complex
 dissociates" and "Liganded Gs-activating GPCRs bind inactive heterotrimeric Gs",
-the last of which says [Reactome:R-HSA-744887 "The role of the guanine
-nucleotide-binding protein G alpha-s subunit (G alpha-s) (Kozasa T et al, 1988)
-is to activate adenylate cyclase"]. The UniProt entry's cross-reference confirms
+the last of which says [source: Reactome:R-HSA-744887 "The role of the guanine nucleotide-binding protein G alpha-s subunit (G alpha-s) (Kozasa T et al, 1988) is to activate adenylate cyclase"]. The UniProt entry's cross-reference confirms
 the placement: `DR Reactome; R-HSA-418555; G alpha (s) signalling events.`
 
 The plasma-membrane claim these rows carry is right, so the rows stand. The

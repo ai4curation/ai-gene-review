@@ -28,7 +28,7 @@ no `GENE-phylo.yaml` could be generated (`just phylo` needs the PANTHER release)
   coordinates:** 221..257 wholly contains `TRANSMEM 230..250`, so isoform 2 has
   no transmembrane segment and is predicted soluble. That matches the transcript
   biology reported for the locus
-  [PMID:35083872 "HLA-DQB2 is a gene of limited polymorphism, with unknown function that presents at least two transcript variants: v1, which encodes the full-length beta-chain, and v2, which lacks exon 4 and could give rise to a soluble protein."].
+  [source: PMID:35083872 "HLA-DQB2 is a gene of limited polymorphism, with unknown function that presents at least two transcript variants: v1, which encodes the full-length beta-chain, and v2, which lacks exon 4 and could give rise to a soluble protein."].
   Isoform 2's `VAR_SEQ` evidence is `ECO:0000303|PubMed:15489334` (the MGC
   full-length cDNA project). Note that P05538-2 is the isoform carried by the
   entry's CCDS and RefSeq cross-references, not the displayed sequence.
@@ -171,7 +171,7 @@ not assert one.
 - Kidney transplantation: donor-biopsy HLA-DQB2 expression and serum soluble
   DQB2 associate with graft function [PMID:29800590, PMID:35083872]. These are
   biomarker associations, not function, and the 2022 paper itself still calls the
-  function unknown [PMID:35083872 "with unknown function"].
+  function unknown [source: PMID:35083872 "with unknown function"].
 
 So the protein's expression is real but narrow (UniProt: "Restricted to skin
 Langerhans cells (at protein level)."), and it widens, on weaker evidence, to
