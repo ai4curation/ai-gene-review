@@ -145,6 +145,8 @@ Falcon and its Perplexity fallback were unavailable for this session. The eviden
 
 ## Growth hormone signaling in human neutrophils
 
-Ryu et al. identify the FAK-associated kinase in Figure 5. “Jak2 associates with p125FAK via STAT3 in vivo in human neutrophils.” The reciprocal immunoprecipitations support membership in a complex and leave direct contact unresolved. The BHF-UCL IDA uses GO:0008432, which specifies binding to JUN kinase. This paper assayed Janus kinase 2. [Ryu et al., Figure 5](https://pubmed.ncbi.nlm.nih.gov/10925297/)
+[source: PMID:10925297 "Jak2 associates with p125FAK via STAT3 in vivo in human neutrophils."] (Figure 5)
+
+The reciprocal immunoprecipitations support membership in a complex and leave direct contact unresolved. The BHF-UCL IDA uses GO:0008432, which specifies binding to JUN kinase. This paper assayed Janus kinase 2. [Ryu et al., Figure 5](https://pubmed.ncbi.nlm.nih.gov/10925297/)
 
 The growth hormone receptor signaling row from the same paper has independent experimental support. FAK recovered from hormone-treated neutrophils had increased autophosphorylation activity. This places FAK downstream of the stimulus in these cells and supports retaining GO:0060396 as non-core. [Ryu et al.](https://pubmed.ncbi.nlm.nih.gov/10925297/)
