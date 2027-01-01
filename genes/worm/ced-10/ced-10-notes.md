@@ -6,9 +6,8 @@ ced-4 and ced-9 (the originally assigned apoptosis pair) are already reviewed
 on main, as are ced-1, ced-2, ced-5, ced-6, ced-7 and ced-12, and both
 `modules/c_elegans_core_apoptosis.yaml` and `modules/phagocytic_engulfment.yaml`
 already exist. ced-10 was the missing engulfment-pathway member: the Rac
-GTPase on which both engulfment routes converge [source: PMID:15744306 "the
-CED-10(Rac) GTPase acts genetically downstream of these proteins to mediate
-corpse removal"]. ced-8 (dying-cell scramblase) is the paired review in the
+GTPase on which both engulfment routes converge
+[source: PMID:15744306 "the CED-10(Rac) GTPase acts genetically downstream of these proteins to mediate corpse removal"]. ced-8 (dying-cell scramblase) is the paired review in the
 same PR, completing the signal (CED-8 phosphatidylserine) and response
 (CED-10 actin) sides of corpse clearance.
 
@@ -16,8 +15,8 @@ same PR, completing the signal (CED-8 phosphatidylserine) and response
 
 - Activation: CED-2/CrkII-CED-5/DOCK180-CED-12/ELMO in engulfing cells
   [source: PMID:15744306 "function to activate CED-10 (Rac1)"]; UNC-73/Trio in
-  P-neuroblast/axon contexts [source: PMID:12297102 "acts as a direct activator of
-  ced-10 and mig-2"]. Wnt/MOM-5 signals to CED-10 for engulfment, distal tip
+  P-neuroblast/axon contexts
+  [source: PMID:12297102 "acts as a direct activator of ced-10 and mig-2"]. Wnt/MOM-5 signals to CED-10 for engulfment, distal tip
   cell migration and spindle orientation, but the spindle role does not use
   CED-2/5/12 [PMID:20126385].
 - Restraint: SRGP-1 is a GAP binding GTP-bound CED-10 [PMID:21170032];
@@ -32,8 +31,8 @@ same PR, completing the signal (CED-8 phosphatidylserine) and response
   [PMID:30045855]. Netrin terms are kept sign-free: CED-10 acts in both
   attractive and inhibitory UNC-6 signalling depending on receptor context.
 - Redundancy: MIG-2 and RAC-2 share axon/migration roles; ced-10 is uniquely
-  required for corpse phagocytosis [source: PMID:11714673 "ced-10 is uniquely
-  required for cell-corpse phagocytosis"]. Most developmental rows are
+  required for corpse phagocytosis
+  [source: PMID:11714673 "ced-10 is uniquely required for cell-corpse phagocytosis"]. Most developmental rows are
   therefore KEEP_AS_NON_CORE rather than core.
 
 ## Curation decisions
