@@ -4,9 +4,11 @@
 The literature claim this tests is that extracellular cytochrome nanowires form a
 class defined by heme packing rather than by sequence or fold: Wang et al. report
 that OmcE and OmcS have "no overall sequence or structural similarities" yet share
-a heme arrangement (PMID:35798889), and Baquero et al. say the same across domains,
-that "the ECN protein subunits lack similarities in their folds; however, they share
-a common heme arrangement" (PMID:37290436).
+a heme arrangement (PMID:35798889), and Baquero et al. say the same across domains:
+"The ECN protein subunits lack similarities in their folds; however, they share a
+common heme arrangement, suggesting an evolutionarily optimized heme packing for
+efficient electron transfer" (PMID:37290436). That closing clause is the inference
+this project disputes; the fold-versus-packing half ahead of it is not in dispute.
 
 That is checkable from coordinates. For each deposited structure this reads the
 heme-c iron positions and reports the nearest-neighbour Fe-Fe distance distribution.

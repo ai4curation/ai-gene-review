@@ -96,14 +96,13 @@ it.**
 
 ## What does separate them: continuity through the subunit interface
 
-The papers name the actual signature and it is not a distance. Wang et al. describe
-haems as the authors put it:
+The papers name the actual signature and it is not a distance. Wang et al. put it in one
+phrase:
 
 [source: PMID:35798889 "coordinated by histidines in adjacent subunits"]
 
-and
-PMID:36732469 distinguishes c3's `CXXCHH` (one proximal, one distal histidine) from
-OmcZ's two distal histidines. The geometric consequence is testable: in a wire the
+PMID:36732469 separates the same feature by motif, distinguishing c3's `CXXCHH` (one proximal,
+one distal histidine) from OmcZ's two distal histidines. The geometric consequence is testable: in a wire the
 heme chain runs *through* the subunit interface, so the spacing does not change there.
 In a globular enzyme the hemes stay inside one protomer.
 

@@ -85,8 +85,8 @@ the giant extrachromosomal Borg elements, and closes on what that suggests:
 [source: PMID:37290436 "may be a common and widespread mechanism for long-range electron transfer in both prokaryotic domains of life"]
 
 Wang et al. reached the same conclusion from the bacterial side when they solved
-OmcE: it and OmcS have no overall sequence or structural similarity yet both polymerise into
-filaments the authors describe in one phrase:
+OmcE: it and OmcS have no overall sequence or structural similarity, yet both polymerise into
+filaments sharing one feature, which they state directly:
 
 [source: PMID:35798889 "that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
 
@@ -515,11 +515,9 @@ Where the two genuinely part is one step earlier, and the authors are explicit a
 [source: PMID:37290436 "given the quaternary structure of the ECNs and the highly conserved heme packing, it is very likely that the two archaeal ECNs function in long-distance electron transfer"]
 
 That is reading activity off packing, which is the inference this project has measured and
-rejects. That the geometry places these proteins in the class structurally while establishing
-nothing about their activity is this project's conclusion, not theirs.
-So the geometry places these proteins in the class structurally while establishing nothing
-about the activity, and both reviews record the conductivity as a `knowledge_gaps` entry with
-a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
+rejects. The geometry places these proteins in the class structurally while establishing
+nothing about their activity -- this project's conclusion, not theirs -- and both reviews
+record the conductivity as a `knowledge_gaps` entry with a suggested experiment instead. Neither proposes a cellular-component row either: the Sec
 signal peptide shows export, but nothing separates a surface-anchored appendage from a
 released filament, and the Geobacter reviews could use `GO:0009986` only because shearing
 intact cells recovered the protein.
