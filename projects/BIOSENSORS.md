@@ -29,10 +29,11 @@ reconstitutes fluorescence. This page collects notes on that work and lists abou
 signalling and NLR genes worth curating, because an engineered sensor is only as reliable as
 our understanding of the receptors and pathway it borrows. All twenty listed Arabidopsis genes
 now have reviews in `genes/ARATH/`, covering 828 reviewed annotation rows and 21 proposed new
-ones; the chitin-perception arm the flagship sensor borrows (CERK1, LYK5, LYK4, PBL27, MPK3,
-MPK6, WRKY33) is complete. The Populus side is not: the symbiosis receptor PtLecRLK1 has no
-UniProtKB accession to review against, so no `genes/POPTR/` entry can be opened for it yet
-(see [Populus identifier mapping](#populus-identifier-mapping)).
+ones; every gene of the chitin-perception arm the flagship sensor borrows (CERK1, LYK5, LYK4,
+PBL27, MPK3, MPK6, WRKY33) is reviewed, though only six of the twenty reviews are signed off as
+`COMPLETE` and CERK1's is not among them. The Populus side is not reviewed at all: the symbiosis
+receptor PtLecRLK1 has no UniProtKB accession to review against, so no `genes/POPTR/` entry can
+be opened for it yet (see [Populus identifier mapping](#populus-identifier-mapping)).
 
 Notes from SEED SFA (Secure Ecosystem Engineering and Design) at ORNL.
 
@@ -45,32 +46,34 @@ Notes from SEED SFA (Secure Ecosystem Engineering and Design) at ORNL.
 
 Every Arabidopsis gene listed on this page is reviewed. Accessions and loci below are read from
 each review's own `id` and from its cached UniProt record, not from memory; reviewed rows are the
-`existing_annotations` entries excluding proposed `NEW` rows.
+`existing_annotations` entries excluding proposed `NEW` rows. `Maturity` is each review's own
+top-level `status`: existence and sign-off are different things, and 14 of the 20 are still
+`DRAFT`.
 
-| Gene | UniProt | TAIR locus | Role here | Reviewed rows | Proposed |
-|------|---------|-----------|-----------|--------------:|---------:|
-| FLS2 | Q9FL28 | AT5G46330 | flg22 PRR | 51 | 0 |
-| EFR | C0LGT6 | AT5G20480 | elf18 PRR | 23 | 0 |
-| CERK1 | A8R7E6 | AT3G21630 | chitin receptor, kinase-active | 50 | 0 |
-| LYK5 | O22808 | AT2G33580 | high-affinity chitin co-receptor | 17 | 2 |
-| LYK4 | O64825 | AT2G23770 | chitin co-receptor | 19 | 2 |
-| PEPR1 | Q9SSL9 | AT1G73080 | AtPep damage-signal receptor | 26 | 2 |
-| PEPR2 | Q9FZ59 | AT1G17750 | AtPep damage-signal receptor | 26 | 3 |
-| BAK1 | Q94F62 | AT4G33430 | shared LRR-RLK co-receptor | 61 | 1 |
-| BIK1 | O48814 | AT2G39660 | RLCK to RBOHD | 54 | 0 |
-| PBL27 | Q1PDV6 | AT5G18610 | RLCK to the MAPK cascade | 25 | 1 |
-| RBOHD | Q9FIJ0 | AT5G47910 | ROS burst | 28 | 2 |
-| MPK3 | Q39023 | AT3G45640 | MAPK | 65 | 0 |
-| MPK6 | Q39026 | AT2G43790 | MAPK | 76 | 0 |
-| WRKY33 | Q8S8P5 | AT2G38470 | defence TF | 40 | 0 |
-| NPR1 | P93002 | AT1G64280 | SA receptor/coactivator | 107 | 0 |
-| EDS1 | Q9SU72 | AT3G48090 | TNL signalling | 51 | 1 |
-| PAD4 | Q9S745 | AT3G52430 | TNL signalling | 51 | 1 |
-| RPS2 | Q42484 | AT4G26090 | CNL, AvrRpt2 | 17 | 2 |
-| RPM1 | Q39214 | AT3G07040 | CNL, AvrRpm1/AvrB | 17 | 2 |
-| RPS4 | Q9XGM3 | AT5G45250 | TNL, AvrRps4 | 24 | 2 |
+| Gene | UniProt | TAIR locus | Role here | Reviewed rows | Proposed | Maturity |
+|------|---------|-----------|-----------|--------------:|---------:|----------|
+| FLS2 | Q9FL28 | AT5G46330 | flg22 PRR | 51 | 0 | DRAFT |
+| EFR | C0LGT6 | AT5G20480 | elf18 PRR | 23 | 0 | DRAFT |
+| CERK1 | A8R7E6 | AT3G21630 | chitin receptor, kinase-active | 50 | 0 | DRAFT |
+| LYK5 | O22808 | AT2G33580 | high-affinity chitin co-receptor | 17 | 2 | COMPLETE |
+| LYK4 | O64825 | AT2G23770 | chitin co-receptor | 19 | 2 | COMPLETE |
+| PEPR1 | Q9SSL9 | AT1G73080 | AtPep damage-signal receptor | 26 | 2 | DRAFT |
+| PEPR2 | Q9FZ59 | AT1G17750 | AtPep damage-signal receptor | 26 | 3 | DRAFT |
+| BAK1 | Q94F62 | AT4G33430 | shared LRR-RLK co-receptor | 61 | 1 | DRAFT |
+| BIK1 | O48814 | AT2G39660 | RLCK to RBOHD | 54 | 0 | DRAFT |
+| PBL27 | Q1PDV6 | AT5G18610 | RLCK to the MAPK cascade | 25 | 1 | COMPLETE |
+| RBOHD | Q9FIJ0 | AT5G47910 | ROS burst | 28 | 2 | DRAFT |
+| MPK3 | Q39023 | AT3G45640 | MAPK | 65 | 0 | COMPLETE |
+| MPK6 | Q39026 | AT2G43790 | MAPK | 76 | 0 | COMPLETE |
+| WRKY33 | Q8S8P5 | AT2G38470 | defence TF | 40 | 0 | COMPLETE |
+| NPR1 | P93002 | AT1G64280 | SA receptor/coactivator | 107 | 0 | DRAFT |
+| EDS1 | Q9SU72 | AT3G48090 | TNL signalling | 51 | 1 | DRAFT |
+| PAD4 | Q9S745 | AT3G52430 | TNL signalling | 51 | 1 | DRAFT |
+| RPS2 | Q42484 | AT4G26090 | CNL, AvrRpt2 | 17 | 2 | DRAFT |
+| RPM1 | Q39214 | AT3G07040 | CNL, AvrRpm1/AvrB | 17 | 2 | DRAFT |
+| RPS4 | Q9XGM3 | AT5G45250 | TNL, AvrRps4 | 24 | 2 | DRAFT |
 
-Totals: 828 reviewed annotation rows, 21 proposed new ones.
+Totals: 828 reviewed annotation rows, 21 proposed new ones; 6 reviews `COMPLETE`, 14 `DRAFT`.
 
 ### Populus identifier mapping
 
@@ -506,7 +509,10 @@ RNA biosensors detect stress ~100-200 hours earlier than visible phenotypes (sto
 - [x] Review the GO annotations of the pathway components — 828 existing rows adjudicated and 21
   new terms proposed across the twenty reviews (proposals are not yet submitted upstream)
 - [x] Cross-reference with Arabidopsis defense pathway annotations — covered by the per-gene
-  reviews; the chitin arm (CERK1, LYK5, LYK4, PBL27, MPK3, MPK6, WRKY33) is complete
+  reviews; every gene of the chitin arm (CERK1, LYK5, LYK4, PBL27, MPK3, MPK6, WRKY33) is
+  reviewed
+- [ ] Sign off the 14 reviews still at `status: DRAFT` — CERK1 among them, so the chitin arm is
+  reviewed but not yet signed off end to end
 - [ ] Identify orthologs in Populus trichocarpa — blocked for PtLecRLK1 (no UniProt accession for
   `Potri.T022200`); needs the v4.1 gene model resolved. The PKG interactor A0A2K1WXY2 is
   reviewable now
