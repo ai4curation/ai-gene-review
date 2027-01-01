@@ -46,6 +46,12 @@ module memberships and weights have been checked against pinned exports. Fifteen
 of twenty calibration cases have merged full GO reviews, with 26 supported
 relationships recorded separately from module membership (status: 2026-12-17).
 
+The [disease alignment](TRANSCRIPTION_FACTORS/dismech-disease-alignment.md) compares
+these reviews with the dismech disease entries caused by transcription factors,
+coregulators and chromatin regulators (baseline 2027-01-01). Of 506 germline
+disease-gene pairs, 189 have no core function here to compare with, covering 149
+genes. That page lists the genes to review next and four core functions to check.
+
 ## Objective
 
 Use AI/ML tools as a **second-pass review** to validate, challenge, and enhance existing GO annotations for transcription factors and transcriptional regulators. This addresses the gap between traditional homology-based annotation and modern deep learning approaches.
@@ -354,6 +360,11 @@ From Lovering et al. (2021) "A GO catalogue of human DNA-binding transcription f
 - Todo: trace whether the netrin PTN000180816 mismatch originated in tree placement, identifier mapping, or export assembly
 
 Tracked in [ai-gene-review#4021](https://github.com/ai4curation/ai-gene-review/issues/4021).
+
+### Disease alignment with dismech (In Progress)
+- Done: compare core functions with dismech's causal regulator genes ([baseline](TRANSCRIPTION_FACTORS/dismech-disease-alignment.md))
+- Todo: settle the TP53 core function; review SKI
+- Todo: review the ten prioritised genes, starting with HOXD13, NR5A1 and PAX3
 
 ### Phase 2: ML Validation (Planned)
 - Todo: extract 945 IEA-only proteins (dbTF annotation without experimental evidence)
