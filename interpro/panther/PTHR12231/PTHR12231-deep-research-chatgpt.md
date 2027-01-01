@@ -1,8 +1,10 @@
+> This report covers only the NCAM subset of PTHR12231, not the whole family. It came from ChatGPT deep research.
+
 # The NCAM gene family
 
-[Report PDF with gene tree](NCAM-gene-family.pdf) · [PTHR12231 family metadata](PTHR12231-metadata.yaml) · [PAINT annotations](PTHR12231-paint.tsv)
+[PTHR12231 family metadata](PTHR12231-metadata.yaml) · [PAINT annotations](PTHR12231-paint.tsv)
 
-This literature synthesis covers the NCAM branch of the broader PANTHER family PTHR12231. Page references refer to the PDF.
+This literature synthesis covers the NCAM branch of the broader PANTHER family PTHR12231. Page references refer to the numbered sections: page 1 is section 01, and so on.
 
 ## 01 / Evolution, structure and functional divergence
 
@@ -45,6 +47,20 @@ This is a critical literature synthesis with linked primary studies, sequence re
 The two fish NCAM1 groups are consistent with retention following the teleost genome duplication. The study reports strong support for the fish NCAM1 grouping (99/99/97 across the three methods), but some internal relationships vary. Its synteny discussion is qualitative and the underlying comparison is not shown. The tree alone cannot identify a specific whole-genome duplication as the cause of D1, or establish that one fish copy retained the ancestral function.
 
 The [wiring receptor review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10084454/) favors an early vertebrate origin for the mammalian pair. Dating D1 more narrowly requires broader sampling around the vertebrate stem. The 2012 figure includes only one NCAM2 per sampled teleost. It cannot date the split between the two currently recognized zebrafish NCAM2 genes. Additional loci are considered separately on page 3.
+
+```text
+D1
+├── S1
+│   ├── D2
+│   │   ├── Teleost ncam1a
+│   │   └── Teleost ncam1b
+│   └── Tetrapod NCAM1
+└── S1
+    ├── Teleost NCAM2 sampled in 2012
+    └── Tetrapod NCAM2
+
+D = Duplication, S = Speciation. Schematic only. Lengths arbitrary.
+```
 
 ## 03 / Zebrafish nomenclature and missing branches
 
