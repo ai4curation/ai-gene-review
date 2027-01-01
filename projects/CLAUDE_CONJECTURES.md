@@ -136,8 +136,9 @@ than annotated wrongly. YgjK's two trehalase rows are marked over-annotated and
 its trehalose pathway rows removed: the IBD sits at the `PTHR23403` root, a
 horizontal-transfer node, and *E. coli*'s own dedicated GH37 trehalases TreA
 (`P13482`) and TreF (`P62601`) are both **seeds of that row** and paralogs of
-YgjK at 19% identity over 47% of it. Rather than overrule the family's
-FAMILY_WIDE scope, a `member_exceptions` entry for `P42592` was added to
+YgjK by the tree — TreA at 19% identity over 47% of YgjK, TreF at 17% over 46%.
+Rather than overrule the family's FAMILY_WIDE scope, a `member_exceptions` entry
+for `P42592` was added to
 `PTHR23403` on both terms. On `ebgA`, `GO:0004565` is accepted on the gene's own
 active-site labelling of the **wild-type** enzyme [PMID:6411710] rather than on
 the LacZ propagation, and `GO:0005990` lactose catabolic process is marked
@@ -150,12 +151,15 @@ Ebg cleaves galactosyl-hydroxylysine at a physiologically meaningful rate is
 untested here and, as far as the literature shows, untested anywhere: the only
 reported experiment is a single TLC run of purified EbgAC at 10 mM with no
 time-zero control, cited to a 2026 technical paper given without venue or DOI,
-which could not be read. No published work describes cleavage of this substrate
-by any bacterial beta-galactosidase. The conjecture's **own** genomic test ran
+which could not be read. A PubMed search recorded in the gene's notes found no
+published work describing cleavage of this substrate by any bacterial
+beta-galactosidase. The conjecture's **own** genomic test ran
 against it, finding a known hydroxylysine degradation route in 0.9% of Ebg-clade
 genomes against 5.9% of controls. YgjI's substrate is uncharacterised; UniProt
 annotates `P42590` as an inner-membrane transporter, but the paper the
-conjecture credits with predicting this does not mention it. The physiological
+conjecture credits with predicting this does not mention it in the cached
+abstract, which is as far as this was checked — the full text was not read, so
+that is a query against the attribution rather than a finding. The physiological
 beta-galactoside of wild-type Ebg therefore remains unknown, recorded as a
 BIOLOGY knowledge gap (`BP_DARK`) with three discriminating experiments in
 `suggested_experiments`. Nothing in either review rests on the conjecture, and
