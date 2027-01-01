@@ -1845,7 +1845,7 @@ def test_pruning_the_baseline_preserves_the_file_as_committed(tmp_path):
     ``just residue-control-baseline --prune-control-baseline`` -- the command the
     file itself points at, three lines below its explanation. Comparing entries
     cannot see that; only comparing bytes can. The header carries the distinction
-    between "three disagreements exist" and "three were judged credible", which is
+    between "these disagreements exist" and "these were judged credible", which is
     the whole point of the list, so losing it is not a cosmetic loss.
     """
     from ai_gene_review.validation.family_residue_validator import (

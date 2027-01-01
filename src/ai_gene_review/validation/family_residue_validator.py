@@ -2168,7 +2168,7 @@ def apply_control_baseline(
 ) -> list[ResidueCheck]:
     """Downgrade the control failures the baseline lists to UNRESOLVED.
 
-    The check is new, and three controls in the corpus still fail it. Each needs a
+    The check is new, and the controls listed here already failed it. Each needs a
     curator to decide what the control should say, so they are listed rather than
     rewritten to whatever one pairwise alignment suggests -- deciding a residue from a
     single alignment is the error this whole check exists to catch. Listing them keeps
