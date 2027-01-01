@@ -9,8 +9,8 @@ It is also one of the two proteins shown to have lost most ancestral transport a
 
 ## Evidence read
 
-- The identifying paper: [PMID:10821263 "Voltage-induced shape changes can be elicited in cultured human kidney cells that express prestin"].
-- Loss of transport in gerbil and platypus prestin: [PMID:21047933 "The platypus and gerbil prestins retained little transporter function compared with robust anion transport capacities in the zebrafish and chicken orthologs"].
+- The identifying paper: [source: PMID:10821263 "Voltage-induced shape changes can be elicited in cultured human kidney cells that express prestin"].
+- Loss of transport in gerbil and platypus prestin: [source: PMID:21047933 "The platypus and gerbil prestins retained little transporter function compared with robust anion transport capacities in the zebrafish and chicken orthologs"].
 - The gerbil cryo-EM structure (PMID:35022426) and the knockout evidence from mouse (PMID:12239568).
 
 ## Decisions on existing annotations

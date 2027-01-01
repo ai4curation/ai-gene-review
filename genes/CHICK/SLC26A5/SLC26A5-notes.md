@@ -5,11 +5,11 @@ Curated 2026-12-25 as part of a review of prestin across species and of PANTHER 
 ## What the protein does
 
 Chicken prestin is a coupled anion exchanger: it moves sulfate or oxalate in strict 1:1 exchange for chloride, and the currents follow the ion gradients
-[PMID:17442754 "the prestin orthologs are electrogenic antiporters, exchanging sulfate or oxalate for chloride in a strictly coupled manner with a 1:1 stoichiometry"].
+[source: PMID:17442754 "the prestin orthologs are electrogenic antiporters, exchanging sulfate or oxalate for chloride in a strictly coupled manner with a 1:1 stoichiometry"].
 
 Whether it is also a motor in chicken hair cells is disputed. Hair cell recordings reported a prestin-like force generator
-[PMID:23746629 "Our results imply that the first use of prestin as a motor protein occurred early in amniote evolution and was not a mammalian invention as is usually supposed"],
-while the protein expressed in cell lines shows little or no nonlinear capacitance [PMID:34294052 "an ancient frog species showed that chick and zebrafish prestin lacked NLC"].
+[source: PMID:23746629 "Our results imply that the first use of prestin as a motor protein occurred early in amniote evolution and was not a mammalian invention as is usually supposed"],
+while the protein expressed in cell lines shows little or no nonlinear capacitance [source: PMID:34294052 "an ancient frog species showed that chick and zebrafish prestin lacked NLC"].
 The review annotates only the transport, which is directly measured, and records the motor question as a knowledge gap.
 
 ## Evidence read

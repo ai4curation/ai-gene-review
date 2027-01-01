@@ -9,12 +9,12 @@ stimulation shifts its voltage dependence. Most of the mammalian transport measu
 
 ## Evidence read
 
-- Knockout and knock-in mice: [PMID:12239568 "targeted deletion of prestin in mice results in loss of outer hair cell electromotility in vitro and a 40-60 dB loss of cochlear sensitivity in vivo"],
-  and a knock-in with normal cell mechanics but diminished prestin function [PMID:18466744 "prestin-based electromotility is required for cochlear amplification"].
-- Transport, tested directly across species: [PMID:17442754 "these prestin orthologs, but not mammalian prestin, generate robust transport currents in the presence of the divalent anions sulfate or oxalate"]
-  and [PMID:21047933 "The platypus and gerbil prestins retained little transporter function compared with robust anion transport capacities in the zebrafish and chicken orthologs"].
-- Against that, radiolabel uptake found residual transport: [PMID:19383462 "The prestin-dependent uptake of both these anions was twofold that of cells transfected with vector alone"],
-  and weak exchange was measured directly: [PMID:22890707 "prestin can act as a weak Cl(-)/HCO(3)(-) antiporter"]. The review treats the ancestral cargoes as lost or vestigial, not as functions.
+- Knockout and knock-in mice: [source: PMID:12239568 "targeted deletion of prestin in mice results in loss of outer hair cell electromotility in vitro and a 40-60 dB loss of cochlear sensitivity in vivo"],
+  and a knock-in with normal cell mechanics but diminished prestin function [source: PMID:18466744 "prestin-based electromotility is required for cochlear amplification"].
+- Transport, tested directly across species: [source: PMID:17442754 "these prestin orthologs, but not mammalian prestin, generate robust transport currents in the presence of the divalent anions sulfate or oxalate"]
+  and [source: PMID:21047933 "The platypus and gerbil prestins retained little transporter function compared with robust anion transport capacities in the zebrafish and chicken orthologs"].
+- Against that, radiolabel uptake found residual transport: [source: PMID:19383462 "The prestin-dependent uptake of both these anions was twofold that of cells transfected with vector alone"],
+  and weak exchange was measured directly: [source: PMID:22890707 "prestin can act as a weak Cl(-)/HCO(3)(-) antiporter"]. The review treats the ancestral cargoes as lost or vestigial, not as functions.
 - Structures: human [PMID:34390643], dolphin in six states [PMID:34695838], gerbil [PMID:35022426], and membrane-thickness dependence [PMID:43231551].
 - Rat-specific: PMID:11274441 (force to 20 kHz), PMID:11423665 (anions as voltage sensor), PMID:22890707 (weak chloride/bicarbonate exchange), PMID:22063625 (thiocyanate currents),
   PMID:12938672 (fructose uptake), PMID:15660259 (KCNQ4 co-expression), PMID:20525072 (immunogold along the basolateral wall), and the expression studies behind the IEP rows.

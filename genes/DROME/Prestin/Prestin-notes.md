@@ -6,11 +6,11 @@ Curated 2026-12-25 as part of a review of prestin across species and of PANTHER 
 
 Fly Prestin is an SLC26 anion exchanger of the gut and the Malpighian (renal) tubules, where it carries oxalate across the apical membrane into the lumen and its knockdown reduces
 calcium oxalate crystal formation. Functionally it is the counterpart of mammalian SLC26A6, not of the mammalian motor whose name it carries: flies lacking it hear normally
-[PMID:25412730 "However, dpres mutant flies show normal auditory nerve responses, and intact non-linear amplification"].
+[source: PMID:25412730 "However, dpres mutant flies show normal auditory nerve responses, and intact non-linear amplification"].
 
 ## Evidence read
 
-- Exchange modes in oocytes: [PMID:22321763 "dPrestin and AgPrestinB show electrogenic anion exchange (Cl(-)/nHCO(3)(-), Cl(-)/SO(4)(2-) and Cl(-)/oxalate(2-)) in an oocyte expression system"].
+- Exchange modes in oocytes: [source: PMID:22321763 "dPrestin and AgPrestinB show electrogenic anion exchange (Cl(-)/nHCO(3)(-), Cl(-)/SO(4)(2-) and Cl(-)/oxalate(2-)) in an oocyte expression system"].
 - Patch-clamp confirmation and the hearing test: PMID:25412730. Renal role: PMID:22993075 (knockdown reduces microliths) and PMID:40356774 (apical localization, basolateral partner Neat).
 - The FlyBase curated gene description was fetched and checked; its claims on exchange modes, midgut pH and oxalate excretion are consistent with these papers.
 

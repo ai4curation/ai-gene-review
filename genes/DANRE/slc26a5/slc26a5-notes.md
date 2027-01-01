@@ -5,9 +5,9 @@ Curated 2026-12-25 as part of a review of prestin across species and of PANTHER 
 ## What the protein does
 
 Zebrafish prestin is a coupled sulfate- or oxalate-for-chloride exchanger. It produces a weak, slow voltage-dependent charge movement but no electromotility
-[PMID:17272340 "are not associated with electromotile responses"], and zebrafish hair cells themselves show none
-[PMID:39484049 "However, zHCs have only weak expression of slc26a5, and subsequently showed no voltage-dependent electromotility when measured"].
-Structurally it performs the full elevator movement of a transporter [PMID:43231551 "In contrast, nanodisc structures of nonmotor prestin from zebrafish show lipid-independent elevator motions characteristic of transporters"].
+[source: PMID:17272340 "are not associated with electromotile responses"], and zebrafish hair cells themselves show none
+[source: PMID:39484049 "However, zHCs have only weak expression of slc26a5, and subsequently showed no voltage-dependent electromotility when measured"].
+Structurally it performs the full elevator movement of a transporter [source: PMID:43231551 "In contrast, nanodisc structures of nonmotor prestin from zebrafish show lipid-independent elevator motions characteristic of transporters"].
 
 ## Evidence read
 

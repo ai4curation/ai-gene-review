@@ -5,12 +5,12 @@ Curated 2026-12-25 as part of a review of prestin across species and of PANTHER 
 ## What the protein does
 
 Dolphin prestin is the structural workhorse: six cryo-EM states captured compact and expanded conformations and linked movement of the voltage sensor to expansion at the membrane.
-Its sequence carries substitutions convergent with echolocating bats [PMID:20129036 "Here we report that this gene has also undergone convergent amino acid substitutions in echolocating dolphins, which group with echolocating bats in a phylogenetic tree of Prestin"].
+Its sequence carries substitutions convergent with echolocating bats [source: PMID:20129036 "Here we report that this gene has also undergone convergent amino acid substitutions in echolocating dolphins, which group with echolocating bats in a phylogenetic tree of Prestin"].
 
 ## Evidence read
 
 - Structures: [PMID:34695838] in six states, [PMID:43231551] on membrane thickness, and the hydrogen-deuterium exchange comparison with SLC26A9
-  [PMID:38054956 "These folding events upon anion binding are absent in SLC26A9, a non-electromotile transporter closely related to prestin"].
+  [source: PMID:38054956 "These folding events upon anion binding are absent in SLC26A9, a non-electromotile transporter closely related to prestin"].
 - Function in outer hair cells comes from mouse genetics (PMID:12239568); dolphin prestin itself has been studied in cell lines, detergent and nanodiscs.
 
 ## Decisions on existing annotations
