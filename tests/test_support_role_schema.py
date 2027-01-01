@@ -11,7 +11,7 @@ from ai_gene_review.datamodel.gene_review_model import SupportingTextInReference
 SCHEMA = Path(__file__).resolve().parents[1] / "src/ai_gene_review/schema/gene_review.yaml"
 
 
-@pytest.mark.parametrize("class_name", ["SupportingText", "SupportingTextInReference", "QuotedText"])
+@pytest.mark.parametrize("class_name", ["SupportingText", "SupportingTextInReference", "QuotedText", "Finding"])
 def test_quote_classes_carry_support_role(class_name):
     sv = SchemaView(str(SCHEMA))
     slot = sv.induced_slot("support_role", class_name)

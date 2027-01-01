@@ -799,8 +799,10 @@ def _support_role(item: Any) -> str:
     'CONTRADICTS'
     >>> _support_role({"supporting_text": "q"})
     'SUPPORTS'
+    >>> _support_role("PMID:1")
+    'SUPPORTS'
     """
-    return (item or {}).get("support_role") or "SUPPORTS"
+    return (item if isinstance(item, dict) else {}).get("support_role") or "SUPPORTS"
 
 
 _ELEMENT = re.compile(r"^(existing_annotations|core_functions)\[(\d+)\]")
@@ -1068,14 +1070,16 @@ def validate_uniprot_quote_sources(
     for claim in label_only_support_findings(data, findings):
         report.add_issue(
             ValidationSeverity.ERROR,
-            "Every supporting_text for this claim quotes a UniProt label (name, keyword, "
-            "DR GO line, sequence), protein existence, or an unvetted prediction (ARBA, "
-            "submitter import, machine-generated name); the claim has no evidence behind it",
+            "This claim cites a UniProt label (name, keyword, DR GO line, sequence), protein "
+            "existence, or an unvetted prediction (ARBA, submitter import, machine-generated "
+            "name), and none of its supported_by items that counts as evidence (support_role "
+            "SUPPORTS, the default) is anything else; the claim has no evidence behind it",
             path=claim,
             suggestion=(
                 "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
                 "evidence, family or domain signatures, sequence features, the publication "
                 "behind the record (its RP lines and evidence tags name it), or deep research. "
+                "Items declared CONSISTENT_WITH or CONTRADICTS never count as evidence. "
                 "If nothing supports the claim, remove the label quotes from supported_by "
                 "(changing the action alone does not clear this) and say in review.reason "
                 "that no evidence was found"

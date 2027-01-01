@@ -673,3 +673,34 @@ def test_declared_dr_go_quote_is_still_an_error(role):
     validate_uniprot_quote_sources(data, report)
     assert [(i.check_type, i.severity) for i in report.issues] == [
         (DR_GO_CHECK, ValidationSeverity.ERROR.value)]
+
+
+def test_finding_quote_can_declare_a_role(tmp_path):
+    """A reference finding's label quote can be declared too, and then stops warning."""
+    data = _review([])
+    finding = {"statement": "x", "supporting_text": SERA_NAME["supporting_text"]}
+    data["references"] = [{"id": SERA_PSEPK, "title": "x", "findings": [finding]}]
+    assert {f.support_role for f in quote_source_findings(data)} == {"SUPPORTS"}
+    finding["support_role"] = "CONSISTENT_WITH"
+    assert {f.support_role for f in quote_source_findings(data)} == {"CONSISTENT_WITH"}
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert report.issues == []
+
+
+def test_label_only_message_covers_declared_items(tmp_path):
+    """With a label plus a paper quoted against the claim, not every quote is a label."""
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME, _role(PAPER, "CONTRADICTS")])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    [issue] = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
+    assert not issue.message.startswith("Every supporting_text")
+    assert "support_role" in issue.message
+    assert "CONTRADICTS never count as evidence" in issue.suggestion
+
+
+def test_malformed_supported_by_item_does_not_crash():
+    data = _review([])
+    data["existing_annotations"] = [_row(["PMID:1", SERA_NAME])]
+    assert _label_only(data) == []

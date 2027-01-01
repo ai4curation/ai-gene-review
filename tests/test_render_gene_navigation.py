@@ -162,3 +162,29 @@ def test_gene_model_issue_source_without_quote_renders_no_empty_quotes() -> None
     quotes = section.select("ul")[1].select("li")
     assert [li.get_text(" ", strip=True) for li in quotes] == ["file:TEST/TEST/RESULTS.md"]
     assert '""' not in section.get_text()
+
+
+@pytest.mark.parametrize("role,shown", [
+    ("CONTRADICTS", "contradicts"),
+    ("CONSISTENT_WITH", "consistent with"),
+    ("SUPPORTS", None),
+    (None, None),
+])
+def test_declared_support_role_is_shown_beside_the_quote(role: object, shown: object) -> None:
+    """A quote cited against a claim must not read as support on the page."""
+    item = {"reference_id": "PMID:1", "supporting_text": "a quote"}
+    if role:
+        item["support_role"] = role
+    data = enrich_gene_data({
+        "id": "P00001",
+        "gene_symbol": "TEST",
+        "taxon": {"id": "NCBITaxon:9606", "label": "Homo sapiens"},
+        "existing_annotations": [{
+            "term": {"id": "GO:0003674", "label": "molecular_function"},
+            "evidence_type": "IEA",
+            "review": {"summary": "x", "action": "ACCEPT", "reason": "x", "supported_by": [item]},
+        }],
+    })
+    soup = BeautifulSoup(render_html(data, TEMPLATE), "html.parser")
+    badges = [b.get_text(strip=True) for b in soup.select(".support-role")]
+    assert badges == ([shown] if shown else [])
