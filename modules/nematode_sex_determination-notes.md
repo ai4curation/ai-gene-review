@@ -143,10 +143,10 @@ line; no reviews yet), alongside the already-named sex-1/ceh-39/sea-1 X-signal
 inputs. No new curation: the remaining unmodeled genes are inputs/modulators,
 not cascade steps.
 
-## 2026-12-31 sea-2 completion (last cloned signal element)
+## 2027-01-01 sea-2 completion (last cloned signal element)
 
 sea-2, previously named-but-not-modeled pending a gene review, is now curated
-(17 GOA rows: 12 ACCEPT, 1 KEEP_AS_NON_CORE, 2 TOO_GENERAL, 1
+(17 GOA rows: 12 ACCEPT, 2 TOO_GENERAL, 2
 MARK_AS_OVER_ANNOTATED, 1 REMOVE, plus 2 NEW) and modeled as the SEA-2
 annoton in part 1, bringing the module to 27 annotons (including active units
 and the two variant-state annotons) in 8 parts. Every cloned X:A signal
