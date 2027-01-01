@@ -66,7 +66,7 @@ evidence (the human paper shows positive regulation, which is a different assay 
 
 The initial action plan above was superseded on four points when aligning `human/AZI2` with its curated `PANTHER:PTHR14432` orthologs (`human/TBKBP1`, `mouse/Tbkbp1`, `mouse/Azi2`, `rat/Tbkbp1`, `rat/Azi2`, `DANRE/tbkbp1`):
 - `GO:0060337` (`type I interferon-mediated signaling pathway`, NAS) -> `MODIFY` to `GO:0032481` (`positive regulation of type I interferon production`), since `AZI2`/`NAP1` acts upstream in TLR3/RIG-I-TBK1/IKBKE interferon induction rather than downstream of IFNAR/JAK-STAT signaling.
-- `GO:0043124` (`negative regulation of canonical NF-kappaB signal transduction`, Ensembl Compara `IEA` from mouse `Q9QYP6`) -> `MARK_AS_OVER_ANNOTATED` (matching the donor mouse `Azi2` `PMID:19481056` GM-CSF precursor row and `rat/Azi2` `ISO` row, with structured `propagation_review` and `source_defects`).
+- `GO:0043124` (`negative regulation of canonical NF-kappaB signal transduction`, Ensembl Compara `IEA` from mouse `Q9QYP6`) -> `MARK_AS_OVER_ANNOTATED` (matching the donor mouse `Azi2` `IDA` row on `PMID:10580148`, which measured transient overexpression squelching of a TNF-alpha NF-kappaB reporter, and the `rat/Azi2` `ISO` row, with structured `propagation_review` and `source_defects`).
 - `GO:0005737` (`cytoplasm`, EXP/IBA/IEA) -> `KEEP_AS_NON_CORE` across all rows per the eukaryotic `cytoplasm` policy (`AZI2` has no `is_active_in` `GO:0005829` `cytosol` row asserted from its own evidence, and `cytoplasm` is omitted from `core_functions.locations`).
-- Bare `GO:0005515` (`protein binding`) rows with cached sources -> `REMOVE` per the repository protein-binding policy (converting `TBK1`/`IKBKE` kinase-partner `IPI` rows where warranted or retaining specific `GO:0019901` `protein kinase binding`).
+- All six bare `GO:0005515` (`protein binding`, `IPI`) rows -> `REMOVE` per the repository protein-binding policy.
 
