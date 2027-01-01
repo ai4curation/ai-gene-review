@@ -26,3 +26,11 @@ The IMP annotation rests on the single ROCK2 knockdown across matrix conditions 
 QuickGO exact-term queries for human GO:0071260 (2026-12-31) returned GAB1 (Q13480, TAS) and PTPN11 (Q06124, IMP) from the endothelial shear study. Both are precedents for participation by downstream signaling proteins. [source: PMID:26706435 "As shown in Figure 3A–3D, SHP2 siRNA almost abrogated both flow- and HGF-induced Gab1 Y627 phosphorylation."]
 
 Human ROCK1 (Q13464) and ROCK2 (O75116) have no imported exact hit. MAPK3 (P27361) has an IEP hit, but its cited prostate cancer paper uses total ERK as the loading control. That experiment does not establish a mechanical response. [source: PMID:19593445 "Expression of total ERK was used as loading control."]
+
+## ROCK2 in cytoplasmic Staufen RNA granules
+
+Villacé et al. identified ROCK2 in their affinity-purified preparation from human HEK293T cells. The affinity tag was on hStaufen. [source: PMID:15121898 "As a first step for this information-driven strategy we chose to express a TAP-tagged hStaufen protein in HEK293T human cells and use the tag as a handle to purify intracellular hStaufen complexes."]
+
+Table 1 lists the identification by mass spectrometry and gives the ROCK2 accession and score. The last two columns are western blot and confocal immunofluorescence, respectively. Both are marked NT for ROCK2. [source: PMID:15121898 "ρ-Associated protein kinase II | gi|4759044 | + (74) | NT | NT"] (Table 1)
+
+The IDA supports a non-core granule location. Co-purification leaves open how ROCK2 associates with the complex and whether it acts there. The neuroblast imaging of other granule components does not localize ROCK2 in dendrites.
