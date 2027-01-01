@@ -12,7 +12,7 @@ The two tick uL5 records have different lengths and match human RPL11 at 153 of 
 
 ## Literature search
 
-Europe PMC returned the following counts on 2027-01-01. PMID 39139404, an *I. scapularis* ISE6-cell study, was among the 29 positive-control results. The broader query searches the cargo and import terms in titles and abstracts. A zero applies only to that search. [Control paper](https://pubmed.ncbi.nlm.nih.gov/39139404/)
+Europe PMC returned the following counts on 2027-01-01. The broader query searches the cargo and import terms in titles and abstracts. A zero applies only to that search.
 
 | Query | Hits |
 | --- | ---: |
