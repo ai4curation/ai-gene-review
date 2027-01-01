@@ -1404,6 +1404,74 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - PROC is the first review with direct ER and Golgi rows on a secreted protein's transit
   pool; the split it uses is recorded in [`ORGANELLES.md`](ORGANELLES.md).
 
+### Twentieth set: the HIF oxygen-sensing module genes
+
+- Gene reviews for HIF1AN (FIH-1, the asparaginyl hydroxylase that blocks the HIF
+  C-terminal transactivation domain), EGLN2 (PHD1), CUL2 (the scaffold of the VHL
+  cullin-RING ligase), OS9 and SAT2.
+- The heaviest pruning of any set so far: 161 of 381 rows removed, concentrated in
+  HIF1AN (65 of 115) and CUL2 (58 of 131), where propagated rows had accumulated far
+  past what the gene's own evidence reaches. Four `NEW` rows and one term request.
+
+### Twenty-first set: cytoplasmic maturation of the ribosomal subunits
+
+- Gene reviews for EIF6 (the anti-association factor evicted by the SBDS/EFL1 step),
+  SBDS, RIOK1, RIOK2 and RIOK3.
+- 183 rows, of which 30 removed and 14 marked `TOO_GENERAL`. One `NEW` row. Two source
+  defects, one of them an Ensembl Compara propagation onto EIF6's filament rows.
+
+### Twenty-second set: the fibrinolysis core
+
+- Gene reviews for PLG (plasminogen), PLAT (tPA), PLAU (uPA), SERPINE1 (PAI-1) and
+  SERPINF2 (alpha-2-antiplasmin).
+- 438 rows, the largest of the blood sets, with 87 removed and 167 kept as non-core —
+  the proportion a secreted protease family accumulates through process-level
+  propagation. Ten source defects, the most of any set here.
+
+### Twenty-third set: the fibrinolysis surfaces
+
+- Gene reviews for PLAUR (uPAR), ANXA2, CPB2 (TAFI), SERPINA5 (protein C inhibitor)
+  and KLKB1 (prekallikrein).
+- 370 rows, 55 removed. The set turns on where plasminogen activation is *localised*
+  rather than on the proteases themselves: PLAUR's GPI anchor, and the annexin A2
+  tetramer's kringle binding, which this set corrected to the p11 subunit after the
+  cited paper was read properly — its own abstract credits p11 with 46-fold
+  stimulation against 2-fold for annexin A2. The comparison is fluid-phase, so the
+  tetramer's membrane anchoring is a separate claim from the fold difference.
+
+### Twenty-fourth set: the natural anticoagulants
+
+- Gene reviews for TFPI, SERPIND1 (heparin cofactor II), PROZ (protein Z),
+  SERPINA10 (ZPI) and PROCR (EPCR).
+- The smallest set by rows (91) and the densest by argument. Two `NEW` rows
+  (`GO:0030674` on PROZ, `GO:0008201` on SERPIND1) and two term requests, both for
+  the same shape of function — holding a substrate where another protein can act on
+  it — but of different kinds: protein Z's activity has an existing term and lacks
+  only a more specific child, while EPCR's has no existing term at all, because no
+  contact between EPCR and the thrombin-thrombomodulin complex has been shown and the
+  adaptor branch requires contact with both partners.
+- PROZ is a pseudoprotease: no `ACT_SITE` features at all, against three in F10, and
+  the catalytic triad positions are substituted. Its function is to carry ZPI to the
+  membrane through its own Gla domain, not to present factor Xa to the serpin.
+
+### Twenty-fifth set: the protease-activated receptors
+
+- Gene reviews for the whole family: F2R (PAR1), F2RL1 (PAR2), F2RL2 (PAR3) and
+  F2RL3 (PAR4).
+- 304 rows, 29 removed. Reviewing the four together is what the family needs: the
+  tethered-ligand mechanism is shared, PAR3 is a cofactor for PAR4 rather than a
+  signalling receptor in its own right in human platelets, and the distinction shows
+  up only when the paralogs are read against each other.
+
+### Twenty-sixth set: the platelet adhesion receptors
+
+- Gene reviews for the GPIb-IX-V complex (GP1BA, GP1BB, GP9, GP5) and the integrin
+  GPIIb/IIIa (ITGA2B, ITGB3).
+- The largest set by rows (536), dominated by ITGB3 alone at 287, of which 146 are
+  kept as non-core — an integrin beta subunit partners with several alpha chains, so
+  most of its process annotations are real but peripheral to the platelet function
+  this set is about. Three `NEW` rows.
+
 ## Next steps
 
 - Send RGD the 45 obsolete GO citation sites (44 in definitions, 1 on a
@@ -1420,7 +1488,10 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - Once a calcium channel activator activity term exists, sweep the three
   "opens a calcium channel" functions onto it: STIM1/2 (`GO:0005246`),
   EMRE (`GO:0099103`) and CACNA1S (`GO:0005245`).
-- Review the remaining blood-set member genes; F3, F5, F8, PROS1, THBD, PROC and SERPINC1 are done.
+- Review the remaining blood-set member genes. Done so far: F3, F5, F8, PROS1, THBD, PROC
+  and SERPINC1, plus the 25 added in the twenty-second to twenty-sixth sets (fibrinolysis
+  core and surfaces, the natural anticoagulants, the protease-activated receptors and the
+  platelet adhesion receptors).
 - Model the remaining pathways. The broad ones (RNA polymerase II, translation,
   ribosome biogenesis, the spliceosome and histone modification, plus RNA
   polymerase transcription and calcium-mediated signaling, which match only by
@@ -1463,6 +1534,13 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - [x] Triage reads structured module ids and follows node-level `module_ref`; PTHR10625 IRD request (seventeenth set)
 - [x] Promote definition citations; F3 and PROS1 gene reviews (eighteenth set)
 - [x] GO-CAM completeness against mouse and rat GO-CAMs; THBD, PROC and SERPINC1 gene reviews (nineteenth set)
+- [x] HIF oxygen-sensing module gene reviews: HIF1AN, EGLN2, CUL2, OS9, SAT2 (twentieth set)
+- [x] Ribosomal subunit maturation gene reviews: EIF6, SBDS, RIOK1, RIOK2, RIOK3 (twenty-first set)
+- [x] Fibrinolysis core gene reviews: PLG, PLAT, PLAU, SERPINE1, SERPINF2 (twenty-second set)
+- [x] Fibrinolysis surface gene reviews: PLAUR, ANXA2, CPB2, SERPINA5, KLKB1 (twenty-third set)
+- [x] Natural anticoagulant gene reviews: TFPI, SERPIND1, PROZ, SERPINA10, PROCR (twenty-fourth set)
+- [x] Protease-activated receptor family gene reviews: F2R, F2RL1, F2RL2, F2RL3 (twenty-fifth set)
+- [x] Platelet adhesion receptor gene reviews: GP1BA, GP1BB, GP9, GP5, ITGA2B, ITGB3 (twenty-sixth set)
 
 ## Notes
 
@@ -1580,3 +1658,27 @@ Nineteenth set (ai4curation/ai-gene-review#7075): GO-CAM completeness against mo
 models, and the THBD, PROC and SERPINC1 gene reviews. Tiers are unchanged (136
 `has_module`); `modules_compared` is 888. This update also carries four wording fixes from
 the review of ai4curation/ai-gene-review#6873.
+
+### 2026-12-28
+
+Sets twenty to twenty-six: 35 human gene reviews across 2,303 annotation rows. The HIF
+oxygen-sensing module genes (ai4curation/ai-gene-review#9532) and cytoplasmic maturation of
+the ribosomal subunits (ai4curation/ai-gene-review#9540), then five connected blood sets —
+the fibrinolysis core (ai4curation/ai-gene-review#9649), the fibrinolysis surfaces
+(ai4curation/ai-gene-review#10105), the natural anticoagulants
+(ai4curation/ai-gene-review#10142), the protease-activated receptor family
+(ai4curation/ai-gene-review#10166) and the platelet adhesion receptors
+(ai4curation/ai-gene-review#10229). 11 `NEW` rows, 3 term requests and 25 source defects.
+No modules were added or changed, so the tiers are unchanged (136 `has_module`).
+
+Two results worth carrying forward rather than leaving in the gene files. The annexin A2
+kringle-binding claim was corrected to the p11 subunit, which is what the cited paper
+credits it to; the fold figures behind it are fluid-phase, so the tetramer's membrane
+anchoring is a separate claim from the difference between them. And the two term requests in
+the twenty-fourth set are for the same shape of function, holding a substrate where another
+protein can act on it, but are different kinds of gap: protein Z's activity has an existing
+term (`GO:0030674`) and lacks only a more specific child, while EPCR's has no existing term
+at all. Recording the distinction here because the next blood set will meet it again.
+
+The `enables` qualifier missing from the two `NEW` rows of the twenty-fourth set is fixed
+separately, in a follow-up content PR, rather than in this status update.
