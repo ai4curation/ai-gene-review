@@ -2,7 +2,7 @@
 
 Accession G5EFD2. 18 rows reviewed. Tallies: {'ACCEPT': 5, 'KEEP_AS_NON_CORE': 8, 'NEW': 1, 'REMOVE': 4}.
 
-Core: MAP kinase scaffold activity that assembles Raf/MEK/ERK signaling complexes and positively regulates LET-60/Ras signaling; phosphotransfer by KSR-1 itself is not required.
+Core: MAP-kinase scaffold activity that assembles Raf/MEK/ERK signaling complexes and positively regulates LET-60/Ras signaling; phosphotransfer by KSR-1 itself is not required.
 
 Key provenance (verbatim, checked against the cached source in this PR or on main; abstract-only where the cache is abstract-only):
 - [source: PMID:10409742 "both of the kinase-dead transgenes, KSR-1 K503M and KSR-1 D618A, retained complementing activity comparable to that of wild-type KSR-1"]
