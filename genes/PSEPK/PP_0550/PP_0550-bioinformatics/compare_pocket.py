@@ -17,9 +17,10 @@ def compare(target, donor, structure):
     correspondence = {j + 1: i + 1 for i, j in alignment.indices.T if i >= 0 and j >= 0}
     print(f"{target.id}: {alignment.counts().identities} identical / {alignment.length} alignment columns")
     features = [f for f in donor.features if f.type == "BINDING" and f.qualifiers.get("ligand") == "NADPH"]
+    positions = {i for feature in features for i in feature.location}
     identical = sum(donor.seq[i] == target.seq[correspondence[i + 1] - 1]
-                    for f in features for i in f.location if i + 1 in correspondence)
-    print(f"{identical} identical among {len(features)} donor NADPH-binding positions")
+                    for i in positions if i + 1 in correspondence)
+    print(f"{identical} identical among {len(positions)} donor NADPH-binding positions")
     chain = structure[0]["A"]
     ligand, = [r for r in chain if r.resname == "NDP"]
     phosphate_oxygens = [ligand[key] for key in ("O1X", "O2X", "O3X")]

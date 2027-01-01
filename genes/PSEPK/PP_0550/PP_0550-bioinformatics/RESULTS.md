@@ -25,4 +25,4 @@ R52 NH2 to O3X: 2.78 A -> gap
 R53 NH2 to O1X: 2.88 A -> gap
 ```
 
-RS-counts.csv retains the header and the PP_0550 row of the glucose-grown KT2440 ribosome profiling matrix associated with PMID:40413180. Column values measure gene expression. [Published count matrix](https://raw.githubusercontent.com/jdtibochab/pputidame/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv)
+RS-counts.csv retains the header and the PP_0550 row of the glucose-grown KT2440 ribosome profiling matrix associated with PMID:40413180. The authors' OmicsOverview notebook reads RS-counts.csv into the ribo dataset and RNA-counts.csv into the rna dataset, selecting PPutida_1, PPutida_2 and PPutida_4 from each. These three columns correspond to the three biological replicates reported for the paired assays. The PP_0550 row contains 3940, 4453 and 2418 counts, respectively. [Analysis notebook at the matrix revision](https://github.com/jdtibochab/pputidame/blob/8a02709511296499fee154285661ac27ad8c9c62/1.1.OmicsOverview.ipynb) [Published count matrix](https://raw.githubusercontent.com/jdtibochab/pputidame/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv)
