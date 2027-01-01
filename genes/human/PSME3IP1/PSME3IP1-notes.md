@@ -21,3 +21,9 @@ The GO-CAM gene-product index on main contains no target by Q9GZU8 or HGNC:29856
 ## Family scope
 
 Mouse GFP-tagged Nip30 and the human nuclear experiments support the nuclear IBA on the human leaf. The full reach of the eukaryotic root assertion remains unresolved. Budding yeast Fyv6 influences exon ligation and 3′ splice-site choice, and the 2024 work resolves it in the yeast product complex. Its accession P53913 is absent from the 94-leaf release tree. The proteasome paper documents loss of PA28γ in Ascomycota despite retention of PIP30. The two Brassica SF2 leaves carry the N-terminal domain-family label and have no demonstrated PA28γ-regulatory activity. [PMID:26497270] [PMID:37625852] [PMID:39688371] [PMID:29934401]
+
+## Spliceosome nomenclature and functional comparison, 2027-01-01
+
+Complex Portal lists GO:0071006 on both CPX-26465 and CPX-26467. By substrate state, both human particles fit GO:0071007 after branching. The human C-complex paper calls the product of branching a step I spliceosome. The major spliceosome cycle module documents both readings. Each cross-reference warrants a convention check. [PMID:35705093] [PMID:29301961]
+
+For PSME3IP1 the human structures resolve an RNA contact specifically during preparation for exon ligation. Loss of yeast Fyv6 impairs exon ligation in extract. The human FAM32A review uses a broader process term on its own depletion and rescue evidence. QuickGO lists GO:0000398 among the is_a/part_of ancestors of GO:0000350. [PMID:35705093] [PMID:37625852]

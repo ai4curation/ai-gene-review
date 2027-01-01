@@ -81,3 +81,13 @@ PTHR13495 release tree, compared with the separate reviewed UniProtKB record for
 PTN007615852 | A0A078FAH3 | Brassica napus | PTHR13495:SF2
 
 PTN004423102 | M4CTX0 | Brassica campestris | PTHR13495:SF2
+
+## Complex Portal GO cross-references checked 2027-01-01
+
+CPX-26465 | Major Spliceosomal Pre-C*-I complex | GO:0071006 | U2-type catalytic step 1 spliceosome
+
+[Complex Portal record](https://www.ebi.ac.uk/intact/complex-ws/complex/CPX-26465)
+
+CPX-26467 | Major Spliceosomal Pre-C*-II complex | GO:0071006 | U2-type catalytic step 1 spliceosome
+
+[Complex Portal record](https://www.ebi.ac.uk/intact/complex-ws/complex/CPX-26467)

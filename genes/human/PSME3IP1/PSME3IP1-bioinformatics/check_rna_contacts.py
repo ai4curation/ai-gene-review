@@ -30,6 +30,12 @@ def report(path):
         j = indices[i]
         print(f"{path.name.split('.')[0].upper()} | X {protein[i][0]} {protein[i][1]}"
               f" | {chain} {rna[j][0]} {rna[j][1]} | {distances[i]:.2f} Å")
+        neighbors = tree.query_ball_point([atom[2] for atom in protein], r=4.0)
+        protein_residues = sorted({int(atom[0]) for atom, hits in zip(protein, neighbors) if hits})
+        rna_residues = sorted({int(rna[j][0]) for hits in neighbors for j in hits})
+        pairs = sum(len(hits) for hits in neighbors)
+        print(f"{path.name.split('.')[0].upper()} | X–{chain} | {pairs} heavy-atom pairs within 4.0 Å"
+              f" | protein residues {protein_residues} | RNA residues {rna_residues}")
 
 
 if __name__ == "__main__":
