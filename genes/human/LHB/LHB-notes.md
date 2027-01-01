@@ -237,8 +237,10 @@ file is created.
 ### Orthology transfers (ISO / ISS / IEA)
 
 Checked, and there are none to worry about. `LHB-goa.tsv` carries **no ISO and no ISS row at all**. Its
-four IEA rows are InterPro2GO (IPR001545, IPR018245 → `GO:0005179`, `GO:0005576`), a
-UniProtKB-SubCell mapping and two ARBA associations (`GO:0007154`, `GO:0023052`). None is an orthology
+four IEA rows are an InterPro2GO mapping to `GO:0005179` (IPR001545, IPR018245), a `GO:0005576` row
+whose WITH/FROM combines those same two signatures with the UniProtKB-SubCell mapping SL-0243, and two
+ARBA associations (`GO:0007154`, `GO:0023052`). That is four rows, not five: the SubCell mapping rides
+in the `GO:0005576` row rather than forming one of its own. None is an orthology
 transfer, so no donor set can span a clade that may lack the gene. The remaining rows are IPI, NAS and
 Reactome TAS on the human gene itself.
 
@@ -286,16 +288,19 @@ depends on.
 
 ### Is a natural teleost LHB loss biologically plausible? (context only, no annotation follows)
 
-Worth recording because it bears on how surprising the lead is, not on any human annotation. Targeted
-disruption in zebrafish shows LH is dispensable for gonadal growth and gametogenesis: `lhb`-null
-females develop normal ovaries but fail to spawn, and only the *fshb* mutant delays puberty onset
-[PMID:25396299 "Genetic analysis of zebrafish gonadotropin (FSH and LH) functions by TALEN-mediated
-gene disruption"]. So in a teleost the fitness cost of losing *lhb* falls mainly on ovulation and
+Worth recording because it bears on how surprising the lead is, not on any human annotation. TALEN
+disruption of the zebrafish gonadotropin beta-genes (PMID:25396299; our copy is abstract-only) shows LH
+is dispensable for gonadal growth but not for spawning
+[source: PMID:25396299 "LH-deficient zebrafish (lhb(-/-)) showed normal gonadal growth, but the females failed to spawn and were therefore infertile"],
+while puberty onset is delayed in the FSH mutant only
+[source: PMID:25396299 "we observed a significant delay of puberty onset in the fshb mutant but not the lhb mutant females"].
+So in a teleost the fitness cost of losing *lhb* falls mainly on ovulation and
 spawning, not on gamete production — a narrower target for relaxed selection than the mammalian
 phenotype would suggest, where biallelic LHB loss causes hypogonadotropic hypogonadism 23. Independent
-large-scale gene loss is documented in a lanternfish genome, which lost classical MHC class I and II
-function [PMID:42340168 "Loss of Major Histocompatibility Complex I and II Function in the Genome of
-Glacier Lanternfish Provides Insight Into Evolution of Vertebrate Immune Systems"], so the clade is one
+large-scale gene loss is documented in myctophid genomes, including that of the glacier lanternfish
+*Benthosema glaciale* (PMID:42340168), which have lost classical MHC class I and II function
+[source: PMID:42340168 "Our findings show loss of classical major histocompatibility complex (MHC) class I and class II function in Benthosema, Protomyctophum, and Electrona, but not in Nannobrachium and Gymnoscopelus"],
+so the clade is one
 where gene loss has been found before. Neither point is evidence for or against the *LHB* claim, and
 neither changes a row in this review; they are recorded so a later reader does not have to rediscover
 them.

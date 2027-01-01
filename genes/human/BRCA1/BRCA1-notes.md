@@ -143,8 +143,13 @@ no anuran outside Pipidae.
 Two consequences follow, and the second is sharper than the audit brief anticipated:
 
 1. **No IBA row on human BRCA1 is affected.** An IBA propagates a node's assertion to the descendant
-   *leaves of that tree*. A clade that lost the gene contributes no leaf, so a lineage-specific loss
-   cannot produce a spurious IBA anywhere, on this gene or on any other. The human rows are reached by
+   *leaves of that tree*. A clade whose copy is gone outright contributes no leaf, so a clean
+   lineage-specific loss produces no spurious IBA in this family. That is narrower than saying a loss
+   can never produce one: a retained pseudogene, or a diverged paralog that still matches the family
+   HMM, does contribute a leaf and can go on inheriting an assertion the organism no longer supports.
+   That is precisely why PAINT carries IRD/IKR and why this repo has a `kept_under_paint_loss` check,
+   and the case is conceded in "What would change the verdict" below. The claim made here is only the
+   narrow one: PTHR13763 has no leaf from any of the affected clades. The human rows are reached by
    the path Eukaryota → Unikonts → Metazoa-Choanoflagellida → Eumetazoa → Bilateria → Deuterostomia →
    Chordata → Euteleostomi → Tetrapoda → Amniota → Mammalia → …, which never enters Amphibia at all.
    `paint_losses_on_path: []` is therefore correct and complete for every row: there is no missing loss
@@ -173,7 +178,7 @@ UniPathway/EC mapping, none of which is an orthology transfer with a donor clade
 All seven IBA rows carry `ACCEPT` or `KEEP_AS_NON_CORE`, so the tree-evidence requirement
 (`missing_tree_evidence`, which fires on `REMOVE` and `MARK_AS_OVER_ANNOTATED`) does not apply, and no
 `file:human/BRCA1/BRCA1-phylo.yaml` quotation is owed. The two conservation phrasings in the review —
-"the conserved core function" and "the conserved and central function" on the `GO:0000724` IBA row —
+"this conserved core function" and "the conserved and central function" on the `GO:0000724` IBA row —
 are not disputed by the lead. A derived loss in three anuran lineages is entirely compatible with
 ancestral conservation; the IBD node for that row is seeded by human BRCA1 itself together with
 Arabidopsis AtBRCA1 (TAIR:locus:2133109, Q8RXD4, 17% identity over 815 aligned columns), and the lead
