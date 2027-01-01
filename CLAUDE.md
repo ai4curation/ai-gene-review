@@ -773,7 +773,7 @@ situation and not an error. A disagreement is only judged real where the alignme
 the anchor residue is good enough to be trusted (`MIN_WINDOW_IDENTITY`, 0.5): below that
 it reads UNRESOLVED, because a pairwise alignment slips between the repeats of a
 repeat-rich protein, and that is how a sound kelch control was first reported as a
-failure. The three controls that still fail are listed in
+failure. The controls that still fail are listed in
 `conf/residue_control_baseline.yaml`, which only shrinks
 (`just residue-control-baseline --prune-control-baseline`); never add to it. If a new
 control fails, fix the control: the list is for what predates the check, and a position

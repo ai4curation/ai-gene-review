@@ -2082,8 +2082,7 @@ def check_control_correspondence(
     the site in this protein at all -- a real situation for a short C-terminal motif or a
     SOCS box, not a curation error -- or it places it somewhere else but the window around
     the anchor residue is too poorly aligned to vouch for that (``MIN_WINDOW_IDENTITY``).
-    The second is the commoner one, and it is why the five controls named below read
-    UNRESOLVED rather than FAIL.
+    The second is why the five controls named above read UNRESOLVED rather than FAIL.
 
     Both forms a control can use are checked, and ``site_residues`` is checked the more
     precisely of the two: each entry names the anchor position it answers for, so it is
@@ -2209,7 +2208,7 @@ def write_control_baseline(
         "# Keyed by <family_id>#<site_id>, then <accession>:<declared position>.\n"
         "# Listed controls are reported UNRESOLVED; any other such control is a FAIL.\n"
         "# Only a disagreement the alignment can vouch for is a failure at all, so this\n"
-        "# list holds the three that survive that test, not every disagreement.\n"
+        "# list holds the disagreements that survive that test, not every disagreement.\n"
         "# Each needs a curator to decide what the control should say, which is why they\n"
         "# are listed rather than renumbered to whatever one alignment suggests.\n"
         "# This file only ever shrinks:\n"
