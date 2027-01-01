@@ -38,3 +38,7 @@ The Golgi and ERGIC evidence includes endogenous HeLa imaging. [source: PMID:173
 
 
 The request mirrored at `issues/go-annotation/6719` names PTN000078466 and proposes GO:0046923 for soluble ER lumen cargo. The determinants tested on nicastrin, PEN-2 and yeast Sec12p lie in membrane spans, supporting the membrane-cargo child GO:7770094. The closing comment reports that annotations were made, without identifying their final term. [Nicastrin](https://pubmed.ncbi.nlm.nih.gov/17325205/) · [PEN-2](https://pubmed.ncbi.nlm.nih.gov/17668005/) · [Sec12p](https://pubmed.ncbi.nlm.nih.gov/11238450/)
+
+## Cargo receptor term after the ontology refresh
+
+When the repository ontology and molecular-function enum include GO:7770094, change GO:0038024 to GO:7770094 on the NEW molecular-function row and in `core_functions.molecular_function`. The HeLa coimmunoprecipitation establishes cargo recognition. Coat engagement is inferred from yeast Rer1p tail binding, alpha-COP-dependent Sec12p reporter recycling and complementation by myc-tagged human RER1. [HeLa assay](https://pubmed.ncbi.nlm.nih.gov/17325205/) · [Coatomer binding](https://pubmed.ncbi.nlm.nih.gov/11238450/) · [Yeast recycling](https://pubmed.ncbi.nlm.nih.gov/9152025/) · [Human complementation](https://pubmed.ncbi.nlm.nih.gov/9309388/)
