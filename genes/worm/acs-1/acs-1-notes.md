@@ -16,7 +16,7 @@
 
 - The activity class (fatty acid-CoA ligase) is well supported by family (ANL superfamily, ACSF2
   subfamily, AMP-binding signature) and by genetic data showing ACS-1 is needed to make and use
-  C15ISO/C17ISO [PMID:18676815 "plays an essential role in mmBCFA biosynthesis and activation"].
+  C15ISO/C17ISO [source: PMID:18676815 "plays an essential role in mmBCFA biosynthesis and activation"].
 - The medium-chain specificity is only inherited from the ARBA name/EC of the ACSF2 subfamily. The
   worm genetic data point instead to C13-C17 iso-branched (long-chain) substrates, and the
   original authors called it a very-long-chain ACS homolog [PMID:15340492]. No assay of substrate

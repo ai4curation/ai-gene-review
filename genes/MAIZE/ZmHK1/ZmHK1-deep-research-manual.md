@@ -10,25 +10,22 @@ from cached publications (publications/PMID_*.md) and PubMed searches
 - Domain architecture (UniProt FT, PROSITE): CHASE input domain 86-298, histidine kinase
   domain 366-655 (phospho-His369), receiver domain 830-966 (phospho-Asp880).
 - PANTHER PTHR43719:SF51 "HISTIDINE KINASE 4" - i.e. the CRE1/AHK4 subfamily.
-- Ortholog of Arabidopsis CRE1/AHK4/WOL [PMID:15064375 "Homology analyses revealed that ZmHK1,
-  ZmHK2, and ZmHK3a/b were closely related to AHK4, AHK3, and AHK2, respectively"].
+- Ortholog of Arabidopsis CRE1/AHK4/WOL [source: PMID:15064375 "Homology analyses revealed that ZmHK1, ZmHK2, and ZmHK3a/b were closely related to AHK4, AHK3, and AHK2, respectively"].
 
 ## Receptor activity
 
 - Cloned from maize leaf cDNA; expressed in E. coli delta-rcsC cps::lacZ it conferred
   cytokinin-inducible reporter expression, i.e. it replaced the RcsC sensor kinase in a His-Asp
-  phosphorelay in a ligand-dependent way [PMID:15064375 "at least three ZmHKs functioned as
-  cytokinin-responsive HKs in E. coli"].
+  phosphorelay in a ligand-dependent way [source: PMID:15064375 "at least three ZmHKs functioned as cytokinin-responsive HKs in E. coli"].
 - Ligand preference in that assay: iP most effective; free bases much stronger than ribosides;
   unlike AHK4 it responds to cis-zeatin as well as trans-zeatin
-  [PMID:15064375 "These results demonstrate that ZmHK1 recognizes cZ as a ligand."].
+  [source: PMID:15064375 "These results demonstrate that ZmHK1 recognizes cZ as a ligand."].
 - Direct radioligand binding ([3H]tZ, live bacterial spheroplasts): nM apparent KD; ZmHK1
   binds iP best, tZ and cZ nearly equally, DZ poorly, adenine not at all
-  [PMID:21778179 "ZmHK1 bound tZ and cZ almost equally well with moderate affinity"].
+  [source: PMID:21778179 "ZmHK1 bound tZ and cZ almost equally well with moderate affinity"].
 - Plant membrane assay (transient expression in N. benthamiana): free bases are the active
-  ligands, ribosides bind weakly; ZmHK1 binding is strongly pH-dependent, maximal at pH 9
-  [PMID:25609827 "Thus ZmHK1 has a unique property: unlike the other receptors, it binds with
-  equal affinity the trans- and cis-isomer of zeatin."].
+  ligands, ribosides bind weakly; ZmHK1 binding is strongly pH-dependent, maximal at pH 9.5
+  [source: PMID:25609827 "Thus ZmHK1 has a unique property: unlike the other receptors, it binds with equal affinity the trans- and cis-isomer of zeatin."].
 - Additional ligand-profiling studies with ZmHK1 in the bacterial assay: topolins
   [PMID:15728338], N9-substituted iP derivatives [PMID:22019467], C2-substituted aromatic
   cytokinin ribosides [PMID:26706318] (abstracts only consulted for the latter two).
@@ -38,9 +35,7 @@ from cached publications (publications/PMID_*.md) and PubMed searches
 - Lomin et al. 2011: ZmHK1-GFP and ZmHK1TM-GFP co-localise with the ER network and nuclear
   envelope in maize protoplasts; endogenous ZmHK1 (monoclonal antibody) co-fractionates with BiP
   and shows the Mg2+-dependent density shift diagnostic of rough ER; a small plasma-membrane
-  pool is not excluded [PMID:21778179 "ZmHK1 co-fractionated with the ER marker BiP and
-  demonstrated a diagnostic Mg2+-dependent density shift characteristic for the ER in density
-  gradients."].
+  pool is not excluded [source: PMID:21778179 "ZmHK1 co-fractionated with the ER marker BiP and demonstrated a diagnostic Mg2+-dependent density shift characteristic for the ER in density gradients."].
 
 ## Genetics / physiology
 

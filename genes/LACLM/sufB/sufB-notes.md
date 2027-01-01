@@ -27,14 +27,11 @@ come from the SufC ATPase partner, and the desulfurase labels belong to SufS.
   E=1.6e-224 by local hmmsearch (dashboard InterProScan: 15-461, E=1.1e-216);
   SufBD N-terminal (PF19295) and core (PF01458) domains (UniProt A2RMK5).
 - E. coli SufB residues conserved: C254→C236 (sulfur acceptor), C405→C380 and
-  E434→E409 (cluster site) [PMID:28839209 "Cys254 of SufB (SufBC254) is essential
-  for sulfur-transfer from SufE"]; see `sufB-bioinformatics/RESULTS.md`.
+  E434→E409 (cluster site) [source: PMID:28839209 "Cys254 of SufB (SufBC254) is essential for sulfur-transfer from SufE"]; see `sufB-bioinformatics/RESULTS.md`.
 - Operon llmg_1974-1969 = sufC, sufD, sufS, (llmg_1971 unknown), sufU, sufB
   (KEGG), the Firmicute arrangement in which SufU replaces SufE
-  [PMID:24321018 "the Suf system includes SufB, SufC, and SufD ortholog proteins in
-  addition to SufU, a sulfur acceptor substrate of SufS"].
-- E. coli SufB is the site of cluster assembly [PMID:17350958 "SufB can act as a
-  site for Fe-S cluster assembly in the Suf system"].
+  [source: PMID:24321018 "the Suf system includes SufB, SufC, and SufD ortholog proteins in addition to SufU, a sulfur acceptor substrate of SufS"].
+- E. coli SufB is the site of cluster assembly [source: PMID:17350958 "SufB can act as a site for Fe-S cluster assembly in the Suf system"].
 - Only L. lactis literature: sufB used as a prophage-integration landmark
   [PMID:24009606]. Close homolog data: E. faecalis EF2390 operon induced by H2O2
   (PMID:24936909) and important for growth in Tn-seq (PMID:33234689).
@@ -46,8 +43,6 @@ come from the SufC ATPase partner, and the desulfurase labels belong to SufS.
   donor E. coli SufB is not settled: E. coli SufB has IDA rows for both
   [4Fe-4S] (PMID:17350958) and [2Fe-2S] (PMID:25485887) binding, and the
   anaerobically isolated SufBCD cluster differs spectroscopically from the
-  in vitro [4Fe-4S] one [PMID:28839209 "anaerobically isolated SufBCD complex
-  from E. coli was demonstrated to possess Fe-S cluster with distinct
-  spectroscopic features from that of [4Fe-4S] cluster reconstituted in vitro"].
+  in vitro [4Fe-4S] one [source: PMID:28839209 "anaerobically isolated SufBCD complex from E. coli was demonstrated to possess Fe-S cluster with distinct spectroscopic features from that of [4Fe-4S] cluster reconstituted in vitro"].
 - The dashboard's fitness homologs (37-39% identity, Enterobacterales) are too
   distant to add anything specific.

@@ -22,8 +22,7 @@ publications listed below (all abstract-only except PMID:30995488 and PMID:25291
   su(Hw), yeast MSN2/MSN4, PRDM16 and MECOM (`PTHR16515-entries.csv`). SF66 membership
   therefore does not by itself support transfer of any subfamily-specific function.
 - Closest relatives: rotund (rn) and dati. PMID:25291190 groups dati with Rotund/Squeeze and
-  vertebrate ZNF384 [PMID:25291190 "dati encodes a zinc finger transcription factor closely
-  related to rotund (rn) and squeeze (sqz) with homologs in several species, including humans"].
+  vertebrate ZNF384 [source: PMID:25291190 "dati encodes a zinc finger transcription factor closely related to rotund (rn) and squeeze (sqz) with homologs in several species, including humans"].
 
 ### PAINT/IBA
 
@@ -39,8 +38,7 @@ publications listed below (all abstract-only except PMID:30995488 and PMID:25291
 
 - PMID:12679036 (Allan 2003): sqz acts in Tv neurons for axon pathfinding and, with ap and
   retrograde BMP (Gbb/Wit), activates FMRFa; ap+sqz misexpression with BMP activation induces
-  ectopic FMRFa ["This signal acts together with apterous and squeeze to activate FMRFamide
-  expression."]. Genetic evidence of transcriptional control of a target gene.
+  ectopic FMRFa [source: PMID:12679036 "This signal acts together with apterous and squeeze to activate FMRFamide expression."]. Genetic evidence of transcriptional control of a target gene.
 - PMID:14568107 (McGovern 2003): pan-neural misexpression of sqz perturbs CNS axon pathways
   (gain-of-function screen).
 - PMID:15748845 (Allan 2005): ap, sqz, dimm and BMP interact "genetically and biochemically"

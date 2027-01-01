@@ -1,0 +1,22 @@
+# Curation Notes for *Drosophila melanogaster* `p120ctn` (`UniProtKB:Q7PLI0`, `PANTHER:PTHR10372:SF27`)
+
+## Summary & Phylogenetic Context
+- `p120ctn` (`FB:FBgn0260799`, `UniProtKB:Q7PLI0`, 781 aa, sequence version 1) is the sole *Drosophila melanogaster* ortholog of the `PANTHER:PTHR10372` p120-catenin / plakophilin family, placed in the ancestral invertebrate grade `PANTHER:PTHR10372:SF27` (*ADHERENS JUNCTION PROTEIN P120*).
+- Sequence verification against `.cache/uniprot_seq/Q7PLI0.seq` confirms full conservation of classical cadherin juxtamembrane domain (JMD)-binding groove residues corresponding to human `CTNND1` (`O60716`, `PDB:3L6X`): ARM1 polar groove Asn244 (`241-IKANAAA-247`), ARM1 salt-bridge Lys260 (`257-DPNKQRT-263`), and ARM3 peptide-cradle Asn338 (`335-VLWNMSS-341`). Unlike vertebrate `ARVCF`/`CTNND2`/`PKP4` and *C. elegans* `JAC-1`, *Drosophila* `p120ctn` ends in `777-VRKQL-781` (Gln780 at P-1) and lacks a C-terminal `-DSWV` class I PDZ-binding motif.
+
+## Key Literature Synthesis
+1. **Myster et al. 2003 ([PMID:12551951])** — *"Drosophila p120catenin plays a supporting role in cell adhesion but is not an essential adherens junction component."*
+   - Demonstrates direct binding of `p120ctn` to the cytoplasmic JMD of DE-cadherin (`shotgun`, `FB:FBgn0003391`) and assembly into the adherens-junction complex with Armadillo (`arm`, `FB:FBgn0000117`).
+   - Homozygous null `p120ctn^308` mutants are viable and fertile, but strongly enhance hypomorphic mutations in `shg` (DE-cadherin) and `arm` (beta-catenin), demonstrating a positive modulatory role in cadherin-mediated cell-cell adhesion (`GO:0044331`).
+   - Comprehensive embryonic localization shows cortical adherens-junction and cytoplasmic pools plus transient centrosomal localization during syncytial/early cellularization stages (`GO:0005813`), and explicitly refutes physiological steady-state nuclear accumulation (`"In most cases, we saw no strong nuclear accumulation and in fact sometimes saw apparent nuclear exclusion"`).
+2. **Li, Li & Gao 2005 ([PMID:16003769])** — *"Abelson, enabled, and p120 catenin exert distinct effects on dendritic morphogenesis in Drosophila."*
+   - In peripheral nervous system (PNS) dendritic arborization (DA) sensory neurons, `p120ctn` promotes formation of non-synaptic `"actin-rich spine-like protrusions"` on sensory dendrites. Curated in GOA as `GO:0060997` (`dendritic spine morphogenesis`), which strictly denotes postsynaptic dendritic spines; refined via `MODIFY` to `GO:0048813` (`dendrite morphogenesis`).
+3. **Larson, Liberman & Cagan 2008 ([PMID:18166433])** — *"Cellular behavior in the developing Drosophila pupal retina."*
+   - Live imaging of `p120ctn^308` pupal retinas reveals transient interommatidial precursor cell (IPC) separation with loss of junctional alpha-catenin-GFP and discontinuous membrane DE-cadherin, establishing an in vivo requirement for `GO:0034334` (`adherens junction maintenance`) and `GO:0001745` (`compound eye morphogenesis`), strongly enhanced by `shg` (`FB:FBgn0003391`) and `Rho1` (`FB:FBgn0014020`) heterozygosity.
+
+## External Provider Audit (`p120ctn-deep-research-flybase.md`)
+- FlyBase hand-written gene summary (`FB:FBgn0260799`) accurately summarizes DE-cadherin stabilization and genetic enhancement of `shg`, but contains a `WRONG_STATEMENT`: `"Unlike its mammalian homologs, it is non-essential"`, which overgeneralizes embryonic lethality of mouse `Ctnnd1` (`p120-catenin`) and `Pkp2` to all mammalian homologs — mouse `Arvcf-/-` ([PMID:35874813]) and `Ctnnd2-/-` are viable and fertile. Recorded in `references[].reference_review.source_defects`.
+
+## Key Curation & PAINT Decisions
+- **`GO:0005634` (`nucleus`, `IBA` from `PANTHER:PTN000822184`)**: **`REMOVE`**, paired with `source_defects` (`GO_CENTRAL`, `OVER_PROPAGATION`) and `propagation_review` matching `PTHR10372-review.yaml` (`PTN000822184` `TOO_DEEP` -> `MOVE_IBD` to `PTN000741887`), since the sole non-vertebrate seed (`WB:WBGene00002175` `jac-1`) came from non-specific antiserum nuclear staining ([PMID:25938815]) and [PMID:12551951] shows no nuclear accumulation in *Drosophila*.
+- **`GO:0045296` (`cadherin binding`, `IBA`)**: **`ACCEPT`**, corroborated experimentally by direct DE-cadherin (`shg`) JMD interaction in *Drosophila* ([PMID:12551951]), while refining the two genetic-enhancement `GO:0007155` (`cell adhesion`, `IGI` [PMID:12551951]) rows via **`MODIFY`** to `GO:0044331` (`cell-cell adhesion mediated by cadherin`).

@@ -41,7 +41,7 @@ Scope: re-examined all 76 GOA rows, the description and core functions. No ProtN
 Q96QG7 is the canonical reviewed UniProt entry for human MTMR9 (549 aa), not a fragment or alternative gene model. Isoform 2 (Q96QG7-2, VSP_056209) lacks residues 1-85, most of the PH-GRAM domain (4-99). No annotation in GOA is isoform-specific.
 
 ### Catalytic status (new analysis)
-`MTMR9-bioinformatics/catalytic_motif_rereview.py` → `RESULTS-rereview.md`: the HCX5R loop at 332-340 reads HGTEGTDST in human and mouse MTMR9, where the active partners MTMR6/7/8 have HCSDGWDRT. Both the catalytic Cys (G333) and Arg (S339) are lost [file:human/MTMR9/MTMR9-bioinformatics/RESULTS-rereview.md "MTMR9 lacks both the catalytic cysteine and the catalytic arginine"]. UniProt states the same thing [UniProt CAUTION "lacks the conserved active site cysteine residue at position 333"].
+`MTMR9-bioinformatics/catalytic_motif_rereview.py` → `RESULTS-rereview.md`: the HCX5R loop at 332-340 reads HGTEGTDST in human and mouse MTMR9, where the active partners MTMR6/7/8 have HCSDGWDRT. Both the catalytic Cys (G333) and Arg (S339) are lost [source: file:human/MTMR9/MTMR9-bioinformatics/RESULTS-rereview.md "MTMR9 lacks both the catalytic cysteine and the catalytic arginine"]. UniProt states the same thing [source: file:human/MTMR9/MTMR9-uniprot.txt "lacks the conserved active site cysteine residue at position 333"] (UniProt CAUTION).
 
 ### Evolutionary grounding (PAINT, PTHR10807)
 - MTMR9 is in subfamily PTHR10807:SF56 (MYOTUBULARIN-RELATED PROTEIN 9) together with mouse Mtmr9 (Q9Z2D0).
@@ -49,10 +49,10 @@ Q96QG7 is the canonical reviewed UniProt entry for human MTMR9 (549 aa), not a f
 - PTN002246859 (Eumetazoa) carries GO:0019903 and GO:0010507, seeded only by MTMR9 itself. This is expected, not circular.
 
 ### Key evidence (abstract-level; the cached papers are abstract-only)
-- MTMR6-MTMR9 [PMID:19038970 "MTMR9 increased the 3-phosphatase activity of MTMR6 up to 6-fold"; "the formation of this heteromer in cells resulted in increased protein levels of both MTMR6 and MTMR9"].
-- MTMR8 vs MTMR6 specificity [PMID:22647598 "Complex formation between the active myotubularins and MTMR9 increases their catalytic activity and alters their substrate specificity"; "the MTMR8/R9 complex inhibits autophagy"].
-- MTMR7 (mouse) [PMID:12890864 "The binding of MTMR9 increased the Ins(1,3)P2 phosphatase activity of MTMR7"].
-- Macropinocytosis [PMID:24591580 "its binding partner MTMR9, are required for macropinocytosis"]. This is necessity evidence from siRNA, so no NEW process term was added.
+- MTMR6-MTMR9 [source: PMID:19038970 "MTMR9 increased the 3-phosphatase activity of MTMR6 up to 6-fold"] [source: PMID:19038970 "the formation of this heteromer in cells resulted in increased protein levels of both MTMR6 and MTMR9"].
+- MTMR8 vs MTMR6 specificity [source: PMID:22647598 "Complex formation between the active myotubularins and MTMR9 increases their catalytic activity and alters their substrate specificity"] [source: PMID:22647598 "the MTMR8/R9 complex inhibits autophagy"].
+- MTMR7 (mouse) [source: PMID:12890864 "The binding of MTMR9 increased the Ins(1,3)P2 phosphatase activity of MTMR7"].
+- Macropinocytosis [source: PMID:24591580 "its binding partner MTMR9, are required for macropinocytosis"]. This is necessity evidence from siRNA, so no NEW process term was added.
 
 ### Decisions (counts: ACCEPT 16, MODIFY 27, REMOVE 27, KEEP_AS_NON_CORE 6)
 - GO:0005515 (49 rows): applied the protein-binding policy. Rows whose partner is MTMR6, MTMR7 or MTMR8 → MODIFY to GO:0019902 phosphatase binding (22 rows). All other high-throughput partners (EMILIN1, MOS, NMI, LNX1, VAC14, DEPDC5, GRAMD4 and others) → REMOVE as uninformative (26 rows). The PMID:12890864 row → REMOVE: its GOA partner Q59HJ6 currently resolves to bovine LONP1, which the abstract does not mention. This is probably a stale or remapped accession; I have not read the full text.

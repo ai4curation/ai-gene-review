@@ -13,14 +13,12 @@
 ### Key judgements
 
 - Core: SMN complex (SMN-Gemin2 core) assembles Sm cores on snRNAs
-  [PMID:18621711 "An affinity chromatography strategy has permitted us the purification
-  of an assembly-active complex composed of SMN and Gemin2 only."]. Accepted
+  [source: PMID:18621711 "An affinity chromatography strategy has permitted us the purification of an assembly-active complex composed of SMN and Gemin2 only."]. Accepted
   spliceosomal snRNP assembly, SMN complex, SMN-Gemin2 complex, SmD-containing SMN-Sm
   protein complex, cytoplasm and U body.
 - mRNA splicing (IMP): kept as non-core. Note PMID:22813737 is cited for this term,
   but its full text reports no appreciable minor-intron splicing defects
-  [PMID:22813737 "Despite these reductions, we found no appreciable defects in the
-  splicing of mRNAs containing minor-class introns."]. The term is still supported by
+  [source: PMID:22813737 "Despite these reductions, we found no appreciable defects in the splicing of mRNAs containing minor-class introns."]. The term is still supported by
   PMID:23063131 (U12 intron retention in smn73Ao larvae). Flag the 22813737 row to
   FlyBase as a possible misreading.
 - Protein binding (GO:0005515) rows: REMOVE per policy (Gem2/Gem3 partnership is
@@ -54,3 +52,10 @@
 ## 2026-10-28 review fixes
 
 Removed the restating manual-file quote from the NEW GO:0140597 row (PMID:18621711 covers it); cited the manual's synthesis of the conflicting minor-intron splicing reports on the PMID:22813737 splicing row instead.
+
+## 2026-12-26 audit of REMOVE and over-annotated calls
+
+- RNA binding is now KEEP_AS_NON_CORE. Human, zebrafish and C. elegans SMN bind RNA directly (PMID:9668169,
+  PMID:10196366, abstracts). No assay of the fly protein was found.
+- Cholinergic transmission rows stay over-annotated because cholinergic transmission was never recorded.
+- Receptor clustering is reduced by neuronal or by muscle Smn knockdown (PMID:18791638), so it is not only non-autonomous.

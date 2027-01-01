@@ -30,7 +30,7 @@ UniProt FUNCTION: "Phosphorylase b kinase catalyzes the phosphorylation of serin
 
 Deficiency causes **Glycogen storage disease type IXa / GSD9A (X-linked liver phosphorylase kinase deficiency)** — MIM:306000, Orphanet 264580. Most common form of PhK deficiency. Hepatomegaly, growth retardation, usually mild and improving with age (often asymptomatic in adults). Two subtypes: type 1/classic (no PhK activity in liver AND erythrocytes) and type 2/variant (deficient in liver, normal in erythrocytes). Extensive allelic series of GSD9A missense/indel variants in UniProt.
 
-[PMID:7549948 "X-linked liver glycogenosis (XLG) due to liver phosphorylase kinase (PHK)" ... "deficiency is the most frequent liver glycogen storage disease."; "We isolated and determined the structure of human liver alpha subunit of PHK (PHKA2) cDNA."; "a valine substitution for glycine at amino acid 193, in the PHKA2 gene of a family with XLG."]
+[source: PMID:7549948 "X-linked liver glycogenosis (XLG) due to liver phosphorylase kinase (PHK)"] [source: PMID:7549948 "deficiency is the most frequent liver glycogen storage disease."] [source: PMID:7549948 "We isolated and determined the structure of human liver alpha subunit of PHK (PHKA2) cDNA."] [source: PMID:7549948 "a valine substitution for glycine at amino acid 193, in the PHKA2 gene of a family with XLG."]
 
 ## GOA annotation assessment summary
 

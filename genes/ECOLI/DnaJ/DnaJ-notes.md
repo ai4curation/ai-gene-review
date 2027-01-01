@@ -16,21 +16,14 @@ clients, presents them to ATP-bound DnaK, and its HPD-containing J domain stimul
 DnaK ATP hydrolysis. The reviewed UniProt record states that "Unfolded proteins bind
 initially to DnaJ" and describes multiple rounds of the DnaJ-DnaK-GrpE cycle as
 necessary for efficient folding. The cached literature directly supports DnaJ-DnaK
-binding [PMID:9860950, "DnaJ binds to at least two sites on the Escherichia coli Hsp70
-family member DnaK"], refolding/unfolding by the complete system [PMID:20953191,
-"one Hsp70 molecule consumed five ATPs to effectively unfold a single misfolded protein
-into an intermediate that, upon chaperone dissociation, spontaneously refolded to the
-native state"], and sigma32 antagonism [PMID:8599944, "DnaK and DnaJ cooperatively
-inhibit sigma32 activity in heat shock gene transcription and GrpE partially reverses
-this inhibition."]. GO:0001671 *ATPase activator activity* is current and defined as
+binding [source: PMID:9860950 "DnaJ binds to at least two sites on the Escherichia coli Hsp70 family member DnaK"], refolding/unfolding by the complete system [source: PMID:20953191 "one Hsp70 molecule consumed five ATPs to effectively unfold a single misfolded protein into an intermediate that, upon chaperone dissociation, spontaneously refolded to the native state"], and sigma32 antagonism [source: PMID:8599944 "DnaK and DnaJ cooperatively inhibit sigma32 activity in heat shock gene transcription and GrpE partially reverses this inhibition."]. GO:0001671 *ATPase activator activity* is current and defined as
 binding to and increasing an ATP hydrolysis activity; PMID:1826368 directly shows that
 DnaJ accelerates hydrolysis of DnaK-bound ATP. The three synthesized core functions
 are therefore protein-folding chaperone activity, DnaK ATPase activator activity, and
 the specialized sigma-factor antagonist output in heat-shock feedback.
 
 The experimentally reported thiol-disulfide reductase activity is retained as
-non-core [PMID:11732919, "DnaJ shows reductase activity and oxidase activity but little,
-if any, isomerase activity."]. The older protein-disulfide isomerase row is MODIFY to
+non-core [source: PMID:11732919 "DnaJ shows reductase activity and oxidase activity but little, if any, isomerase activity."]. The older protein-disulfide isomerase row is MODIFY to
 the reductase term because the later mechanistic abstract explicitly limits isomerase
 activity. Homodimerization, lambda/plasmid replication, viral process, and historical
 membrane association are retained as supported non-core properties or contexts.

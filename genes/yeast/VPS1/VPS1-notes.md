@@ -24,20 +24,20 @@
   domain and no proline-rich domain (PRD).
 - "it does not contain a pleckstrin homology domain (PH domain)" [PMID:31009484]. In
   place of the PH domain it has "Insert B", which binds lipids directly
-  [PMID:31009484 "the region Insert B, located in a position equivalent to the dynamin PH domain, is able to bind directly to lipids"].
+  [source: PMID:31009484 "the region Insert B, located in a position equivalent to the dynamin PH domain, is able to bind directly to lipids"].
 - "Unlike classical dynamins, Vps1 does not have a proline-arginine domain that could
   interact with SH3 domain-containing proteins" [PMID:22082017]; it instead has a
   single type I SH3-binding motif that binds the Rvs167 SH3 domain [PMID:22082017].
 - One of three yeast DRPs (Vps1, Dnm1, Mgm1); the only one acting in membrane
-  trafficking [PMID:25772449 "Vps1 is one of three dynamin-like proteins in yeast but is the only one of these dynamins that functions in membrane trafficking pathways."].
+  trafficking [source: PMID:25772449 "Vps1 is one of three dynamin-like proteins in yeast but is the only one of these dynamins that functions in membrane trafficking pathways."].
 - Structure: "The Vps1 helix is more open and flexible than that of dynamin"; a novel
   GTPase-GTPase interface replaces dynamin's BSE-stalk contacts, and disrupting it
   abolishes function in vivo [PMID:30087125].
 
 ## Molecular function: a membrane-scission GTPase
 
-- Binds and hydrolyses GTP [PMID:8299420 "As predicted from the sequence, Vps1p binds and hydrolyses GTP."].
-- Cell-free reconstitution [PMID:42477131 "Vps1 assembles into scaffolds on membrane tubules, and uses GTP hydrolysis to force tubule constriction and fission"]:
+- Binds and hydrolyses GTP [source: PMID:8299420 "As predicted from the sequence, Vps1p binds and hydrolyses GTP."].
+- Cell-free reconstitution [source: PMID:42477131 "Vps1 assembles into scaffolds on membrane tubules, and uses GTP hydrolysis to force tubule constriction and fission"]:
   - basal turnover ~0.6 min-1; ~30-fold stimulation by PC:PS:PI(3)P vesicles;
   - no fission with GDP, GppNHp or no nucleotide;
   - K42A (no hydrolysis) and G436D (self-assembly) mutants bind membranes normally,
@@ -86,7 +86,7 @@
    - Scission needs the actin interaction [PMID:25772449], Insert B PI(4,5)P2 binding
      [PMID:31009484] and Pho85-dependent S599 phosphorylation [PMID:26711254]. Each of
      these mutants is defective only in endocytosis, which argues for a direct role.
-   - The role was long debated [PMID:26478779 "While its function in endocytosis has previously been controversial this is likely due to some redundancy in its fission function with the amphiphysins (Rvs161/Rvs167)"].
+   - The role was long debated [source: PMID:26478779 "While its function in endocytosis has previously been controversial this is likely due to some redundancy in its fission function with the amphiphysins (Rvs161/Rvs167)"].
 3. **Peroxisome fission.**
    - vps1Δ cells have one or two giant peroxisomes [PMID:11733545].
    - Vps1 and Dnm1 are independent, partly redundant fission machineries; Vps1-dependent
@@ -221,4 +221,8 @@ without checking. Findings:
 
 ## Session 2026-11-21: consistency with the retromer-pathway batch
 
-The PEP8/VPS29 and MVP1 reviews cite Suzuki et al. 2021 [PMID:34524084 "the SNX-BAR protein, Mvp1, mediates an endosomal recycling pathway that is mechanistically distinct from the retromer and Snx4 pathways" ... "Subsequently, Mvp1 recruits the dynamin-like GTPase Vps1 to catalyze membrane scission and release of the recycling tubule."]. The VPS1 description had followed Chi et al. 2014 (PMID:24567361) in placing Vps1 "with retromer and the SNX-BAR protein Mvp1" on the same tubules. It now names two routes, retromer and a separate Mvp1 route on which Mvp1 recruits Vps1. The open question on Vps1 recruitment now records that Mvp1 recruits Vps1 on its own route (with conflicting reports on direct binding) and asks only about the retromer route. The annotation actions are unchanged. The two Chi 2014 summaries describing "retromer/Mvp1-decorated" tubules are kept, because they report that paper accurately.
+The PEP8/VPS29 and MVP1 reviews cite Suzuki et al. 2021 [source: PMID:34524084 "the SNX-BAR protein, Mvp1, mediates an endosomal recycling pathway that is mechanistically distinct from the retromer and Snx4 pathways"] [source: PMID:34524084 "Subsequently, Mvp1 recruits the dynamin-like GTPase Vps1 to catalyze membrane scission and release of the recycling tubule."]. The VPS1 description had followed Chi et al. 2014 (PMID:24567361) in placing Vps1 "with retromer and the SNX-BAR protein Mvp1" on the same tubules. It now names two routes, retromer and a separate Mvp1 route on which Mvp1 recruits Vps1. The open question on Vps1 recruitment now records that Mvp1 recruits Vps1 on its own route (with conflicting reports on direct binding) and asks only about the retromer route. The annotation actions are unchanged. The two Chi 2014 summaries describing "retromer/Mvp1-decorated" tubules are kept, because they report that paper accurately.
+
+## GO-CAM pointer removed (2026-11-25)
+
+The GO:0099051 decomposition no longer points at the S. pombe clathrin-dependent endocytosis GO-CAM (gomodel:6918f23700004722). Its vps1 part_of edge is an ISO from S. cerevisiae Vps1, so it repeats this review's claim instead of supporting it. The endocytosis context is recorded in core_functions, on the endocytosis-specific mutant papers (PMID:25772449, PMID:26711254, PMID:31009484).

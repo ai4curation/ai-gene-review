@@ -10,9 +10,9 @@ only a PDF, which could not be retrieved. QuickGO was queried for GO term status
 ## Activity
 
 - Purified E. coli Dxs makes DXP from pyruvate and glyceraldehyde 3-phosphate in a ThDP-dependent acyloin
-  condensation [PMID:9371765 "catalyzes a thiamin diphosphate-dependent acyloin condensation reaction between C atoms 2 and 3 of pyruvate and glyceraldehyde 3-phosphate to yield DXP"].
-- Independently cloned as ORF2 of the ispA operon [PMID:9482846 "The dxs gene was identified as part of an operon that also contains ispA"].
-- Structure with ThDP; active site within one monomer, unlike transketolase [PMID:17135236 "the active site of DXS is located at the interface of domains I and II in the same monomer"].
+  condensation [source: PMID:9371765 "catalyzes a thiamin diphosphate-dependent acyloin condensation reaction between C atoms 2 and 3 of pyruvate and glyceraldehyde 3-phosphate to yield DXP"].
+- Independently cloned as ORF2 of the ispA operon [source: PMID:9482846 "The dxs gene was identified as part of an operon that also contains ispA"].
+- Structure with ThDP; active site within one monomer, unlike transketolase [source: PMID:17135236 "the active site of DXS is located at the interface of domains I and II in the same monomer"].
 
 ## Oligomeric state (full text of PMID:10648511, PMC94361)
 

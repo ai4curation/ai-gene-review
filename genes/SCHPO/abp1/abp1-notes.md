@@ -18,9 +18,9 @@ of Abp1 in its own right. No ProtNLM2 output was consulted.
 ### Evolutionary grounding
 - Abp1, Cbh1 and Cbh2 are S. pombe CENP-B-like proteins from a single pogo-transposase
   domestication in the fission-yeast lineage, independent of mammalian CENP-B
-  [PMID:17940212 "These data are consistent with a scenario whereby Abp1 , Cbh1 and Cbh2 arose from a single domestication event of a pogo -like transposase in the lineage of S."].
+  [source: PMID:17940212 "These data are consistent with a scenario whereby Abp1 , Cbh1 and Cbh2 arose from a single domestication event of a pogo -like transposase in the lineage of S."].
   No fungal orthologs outside Schizosaccharomyces
-  [PMID:17940212 "Similarly, no ortholog of the fission yeast centromeric proteins was identified in any of the various fungal genomes currently available."].
+  [source: PMID:17940212 "Similarly, no ortholog of the fission yeast centromeric proteins was identified in any of the various fungal genomes currently available."].
 - Consequence: nothing subfamily-specific should be transferred to Abp1 from human CENP-B,
   TIGD/POGK, or S. cerevisiae Pdc2 (which the IBA node also spans). Only family-generic
   properties (DNA binding, nucleus) are inherited at PTN002712198. All specific Abp1 functions
@@ -28,8 +28,8 @@ of Abp1 in its own right. No ProtNLM2 output was consulted.
 
 ### Experimentally established in S. pombe (Abp1 itself)
 - Sequence-specific dsDNA binding: purified as ARS3002/Maundrell-consensus binding protein,
-  binds poly[d(A.T)] [PMID:8552670 "Abp1 preferentially binds to multiple sites in ARS 3002 and to the DNA polymer poly[d(A.T)]."].
-- Centromeric DNA binding: cc2 central core sites [PMID:9024682 "Abp1p binds in vitro specifically to at least three sites in centromeric central core DNA of S. pombe chromosome II (cc2)."],
+  binds poly[d(A.T)] [source: PMID:8552670 "Abp1 preferentially binds to multiple sites in ARS 3002 and to the DNA polymer poly[d(A.T)]."].
+- Centromeric DNA binding: cc2 central core sites [source: PMID:9024682 "Abp1p binds in vitro specifically to at least three sites in centromeric central core DNA of S. pombe chromosome II (cc2)."],
   Ks = 7e9 M-1 [PMID:10733588]. NMR structure of the N-terminal two DNA-binding domains (aa 1-141, PDB 1IUF)
   bound to a 21-bp recognition site [PMID:12018481].
 - LTR motif: 10-bp AT-rich motif in LTRs [PMID:22907751].

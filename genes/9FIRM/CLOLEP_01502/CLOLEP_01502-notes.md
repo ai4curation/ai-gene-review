@@ -36,9 +36,7 @@ route; it does not supply isolated-enzyme agmatine kcat/Km or native-cell flux.
 
 Decision: REMOVE the wrong saccharopine EC-based IEA. In the direct control
 assays, all Cl enzyme measurements were at the detection limit; the lone
-weak saccharopine positive was BfCASDH, not ClCASDH [PMID:37437886, "In all
-experiments except one, turnover was within error of the limit of detection
-of our assay (<0.008 VO/[E] s−1)"]. Use a supported CAPADH proposed activity
+weak saccharopine positive was BfCASDH, not ClCASDH [source: PMID:37437886 "In all experiments except one, turnover was within error of the limit of detection of our assay"]. Use a supported CAPADH proposed activity
 in the core, retaining PUT/DAP turnover as measured alternate catalytic
 capacity in findings and this notebook. It is not assigned as a separate
 native biological function without evidence that it serves one. The CAPADH

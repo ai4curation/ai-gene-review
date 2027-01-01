@@ -14,9 +14,7 @@ used by ALG6, ALG8 and ALG10 to add the three terminal glucoses to the dolichol-
 oligosaccharide (LLO) during N-glycosylation, producing Glc(3)Man(9)GlcNAc(2)-PP-Dol.
 
 Sources:
-- UniProt FUNCTION [file:human/ALG5/ALG5-uniprot.txt "Dolichyl-phosphate beta-glucosyltransferase
-  produces dolichyl beta-D-glucosyl phosphate/Dol-P-Glc, the glucose donor substrate used
-  sequentially by ALG6, ALG8 and ALG10 to add glucose residues on top of the Man(9)GlcNAc(2)-PP-Dol structure"]
+- UniProt FUNCTION [source: file:human/ALG5/ALG5-uniprot.txt "Dolichyl-phosphate beta-glucosyltransferase produces dolichyl beta-D-glucosyl phosphate/Dol-P-Glc, the glucose donor substrate used sequentially by ALG6, ALG8 and ALG10 to add glucose residues on top of the Man(9)GlcNAc(2)-PP-Dol structure"]
 - CATALYTIC ACTIVITY: RHEA:15401, EC=2.4.1.117 [file:human/ALG5/ALG5-uniprot.txt]
 - Reactome R-HSA-446214 "Synthesis of dolichyl-phosphate-glucose": ALG5 "catalyzes the reaction
   of cytosolic UDP-glucose with dolichyl phosphate exposed on the cytosolic face of the ER membrane
@@ -97,10 +95,8 @@ pass and was not used).
   residues 95-124 (QKRDPAFTYEVIVVDDGSKDQTSKVAFKYC), a segment inside the GT2 catalytic
   domain containing the conserved VVDDGSKD stretch (108-115); its activity is untested.
 - The horse model A0A5F5PM72 (294 aa) lacks the same 95-124 segment, i.e. it matches the
-  isoform-2 splice pattern rather than the canonical product [file:human/ALG5/ALG5-uniprot.txt
-  "VAR_SEQ         95..124"].
-- PMID:10359825 reports its 1999 human cDNA as encoding 242 aa [PMID:10359825 "encoding a
-  polypeptide of 242 amino acids"], shorter than the canonical 324 aa; the yeast
+  isoform-2 splice pattern rather than the canonical product [source: file:human/ALG5/ALG5-uniprot.txt "VAR_SEQ 95..124"].
+- PMID:10359825 reports its 1999 human cDNA as encoding 242 aa [source: PMID:10359825 "encoding a polypeptide of 242 amino acids"], shorter than the canonical 324 aa; the yeast
   complementation was done with that clone.
 
 ### Evolutionary grounding
@@ -117,12 +113,9 @@ pass and was not used).
 ### Literature re-check
 - PMID:10359825 full text is now cached (the earlier note said abstract-only). It contains
   cloning, Northern blots, patient sequencing and yeast alg5 complementation (CPY
-  glycosylation) [PMID:10359825 "Expression of the humanALG5andALG6cDNA partially
-  complemented the respective yeast mutations, as shown by the improved glycosylation of
-  CPY"]. It contains no ALG5 localization or topology experiment, so the EXP ER-membrane and
+  glycosylation) [source: PMID:10359825 "Expression of the humanALG5andALG6cDNA partially complemented the respective yeast mutations, as shown by the improved glycosylation of CPY"]. It contains no ALG5 localization or topology experiment, so the EXP ER-membrane and
   IGI cytoplasmic-side rows rest on other grounds (UniProt topology, Reactome, PMID:35896117).
-- PMID:35896117 (abstract): [PMID:35896117 "ALG5 haploinsufficiency is sufficient to alter
-  the synthesis of the N-glycan chain in renal epithelial cells"]; PC1 maturation defect is
+- PMID:35896117 (abstract): [source: PMID:35896117 "ALG5 haploinsufficiency is sufficient to alter the synthesis of the N-glycan chain in renal epithelial cells"]; PC1 maturation defect is
   downstream, not annotated as an ALG5 process.
 
 ### Changes vs previous version

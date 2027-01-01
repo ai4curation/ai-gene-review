@@ -8,7 +8,7 @@ PMC full text unavailable for PMC4626592).
 
 ### Literature
 
-- [PMID:26223882 "In this study, we were able to show that each gene identified is responsible for site-specific modification of lipid A."]
+- [source: PMID:26223882 "In this study, we were able to show that each gene identified is responsible for site-specific modification of lipid A."]
   PA0011 = htrB1, PA3242 = htrB2. Deletions alter antibiotic and peptide resistance and increase
   membrane permeability.
 - UniProt: HAMAP MF_01942, LpxL/LpxM/LpxP family, cell inner membrane.

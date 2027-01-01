@@ -1,0 +1,25 @@
+# MSGN1 evidence and annotation decisions
+
+- **Human binding specificity.** A human HT-SELEX screen measured sequence preferences. JASPAR profile MA1524.1 identifies A6NI15 as the factor. [PMID:28473536](https://pubmed.ncbi.nlm.nih.gov/28473536/) “To globally characterize the effect of cytosine methylation on TF binding, we performed a HT-SELEX [high-throughput systematic evolution of ligands by exponential enrichment (21, 22)] analysis of ~1000 human TF extended DNA binding domains (eDBDs; details are given in table S1 and the methods) and ~550 full-length TFs.”
+
+- **Human nuclear localization.** The cell comparison used tagged wild-type and patient-derived proteins; this was a transfection experiment. [PMID:38448978](https://pubmed.ncbi.nlm.nih.gov/38448978/) “HEK 293T cells were transfected with CMV-promoter driven expression plasmids at different concentrations incorporating either wild-type or c.374G > T, p.(Arg125Leu) MSGN1-FLAG-tag variants.”
+
+- **Localization result.** The variant retained a nuclear pool. Nuclear transactivation in the developmental context is supported independently by the ortholog studies. [PMID:38448978](https://pubmed.ncbi.nlm.nih.gov/38448978/) “Initial in vitro experiments show protein stability and correct intracellular localization of the novel variant in the nucleus and imply retained transcription factor function.”
+
+- **Human protein in zebrafish.** Ectopic expression tests activity of human MSGN1 in an embryonic vertebrate context. [PMID:38448978](https://pubmed.ncbi.nlm.nih.gov/38448978/) “General overexpression either of human MSGN1 (WT) or MSGN1 p.(Arg125Leu) variants in zebrafish embryos resulted in similar developmental consequences during early developmental stages as gain of zebrafish msgn1 in mosaic embryos, e.g. notochord bending and disruption of PSM cells (used plasmids: CMV:MSGN1-Flag-tag (WT) and CMV:MSGN1-Flag-tag p.(Arg125Leu), Additional file 6: Fig. S5 and Additional file 1: Excel file S1).”
+
+- **Human phenotype.** The skeletal finding in one individual is not evidence that MSGN1 directly patterns each affected element. [PMID:38448978](https://pubmed.ncbi.nlm.nih.gov/38448978/) “In contrast to loss of function phenotypes in MSGN1 animal models (short tail, prenatal lethal, absent notochord), we did not observe prominent vertebral segmentation or axial skeleton defects in our patient.”
+
+- **Mouse transcriptional program.** Mouse Msgn1 promotes differentiation of presomitic mesoderm and induces its transcriptional program. [PMID:25371364](https://pubmed.ncbi.nlm.nih.gov/25371364/) “We show here that, in mice, Msgn1 alone controls PSM differentiation by directly activating the transcriptional programs that define PSM identity, epithelial-mesenchymal transition, motility and segmentation.”
+
+- **Mouse pathway.** The stem-cell study implicates Msgn1 in activation of the Notch program. [PMID:21750544](https://pubmed.ncbi.nlm.nih.gov/21750544/) “We show that Msgn1 is a major transcriptional activator of a Notch signalling program and synergizes with Notch to trigger clock gene expression.”
+
+- **Mouse and frog mesoderm.** The two orthologs induce paraxial mesoderm features upon ectopic expression. [PMID:10837126](https://pubmed.ncbi.nlm.nih.gov/10837126/) “In functional assays, we show that pMesogenin1 from either mouse or frog can efficiently drive nonmesodermal cells to assume a phenotype with molecular and cellular characteristics of early paraxial mesoderm.”
+
+- **Zebrafish donor.** Loss, induction and expression analysis resolve a transition from tailbud progenitor to presomitic mesoderm. [PMID:23172917](https://pubmed.ncbi.nlm.nih.gov/23172917/) “Msgn1 allows progression of the PSM differentiation program by switching off the progenitor maintenance genes ntl, wnt3a, wnt8 and fgf8 in the future PSM cells as they exit from the tailbud, and subsequently induces expression of PSM markers such as tbx24.”
+
+- **Human interactions.** HuRI provides binary associations. TCF4 and TCF12 appear in the human MSGN1 UniProt interaction record; the data do not assign an endogenous dimer to an occupied enhancer. [PMID:32296183](https://pubmed.ncbi.nlm.nih.gov/32296183/) “Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'.”
+
+The GSE55263 submitters deposited 4,087 FLAG-Msgn1 versus input peaks from differentiating mouse embryonic stem cells. JASPAR links the separate human in vitro profile to PMID:28473536. [Source records](MSGN1-bioinformatics/records.tsv) · [GSE55263](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55263) · [MA1524.1](https://jaspar.elixir.no/matrix/MA1524.1/)
+
+All five IBA rows descend from PTN000468430. Human MSGN1 lies in SF4, alongside the mouse and zebrafish Msgn1 orthologs. The MESP localization and cis-regulatory DNA-binding seeds lie on another branch; independent MSGN1 experiments support retention. The zebrafish Msgn1 donor has direct evidence of paraxial differentiation and distinguishes the human-specific refinement from the family-wide mesoderm claim. [PANTHER extract](MSGN1-phylo.yaml)

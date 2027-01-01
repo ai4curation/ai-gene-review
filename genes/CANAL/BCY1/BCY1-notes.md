@@ -37,13 +37,11 @@
   and protein kinase A catalytic subunit binding at root node
   `PANTHER:PTN004280545`. These are all correct for Candida Bcy1: native C.
   albicans PKA was purified as a tetramer with two regulatory subunits
-  [PMID:9523695, "two regulatory (R) subunits of 64 kDa"], and Bcy1
-  coimmunoprecipitates with Tpk1-GFP in cells [PMID:14871949,
-  "Coimmunoprecipitation of Tpk1-GFP with Bcy1p in ASM1 and ASM2 strongly
-  suggests interaction of the two proteins inside the cell."].
+  [source: PMID:9523695 "two regulatory (R) subunits of 64 kDa"], and Bcy1
+  coimmunoprecipitates with Tpk1-GFP in cells [source: PMID:14871949 "Coimmunoprecipitation of Tpk1-GFP with Bcy1p in ASM1 and ASM2 strongly suggests interaction of the two proteins inside the cell."].
 - The cytosol IBA from `PANTHER:PTN000180782` is also sound. Functional
   Bcy1-GFP imaging reports that the holoenzyme is mainly cytosolic
-  [PMID:39998251, "the PKA holoenzyme is mainly cytosolic"].
+  [source: PMID:39998251 "the PKA holoenzyme is mainly cytosolic"].
 - The adenylate cyclase-activating GPCR pathway IBA from
   `PANTHER:PTN000180782` is appropriate for BCY1. Bcy1 is the cAMP-responsive
   PKA regulatory subunit in the GPCR-to-cAMP cassette, so the row was accepted
@@ -51,10 +49,9 @@
   the `GO:0046580` Ras-signaling replacement terms.
 - The fungi-level nuclear-localization IBA from `PANTHER:PTN000908765` is left
   unresolved. The 2006 abstract supports the older C. albicans Bcy1-GFP nuclear
-  model [PMID:16473139, "nuclear localization of the regulatory subunit"], but
+  model [source: PMID:16473139 "nuclear localization of the regulatory subunit"], but
   a 2025 full-text paper with a functional Bcy1-GFP allele reports that Bcy1 is
-  largely excluded from the nucleus [PMID:39998251, "Bcy1 is largely excluded
-  from the nucleus under both conditions"].
+  largely excluded from the nucleus [source: PMID:39998251 "Bcy1 is largely excluded from the nucleus under both conditions"].
 
 ### Main curation calls
 

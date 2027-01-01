@@ -15,7 +15,7 @@ is `NR_001448` — an `NR_` prefix, i.e. a non-coding RNA reference sequence, no
 **UniProt Q6NVV9.** Swiss-Prot reviewed, but `PE 5: Uncertain` — the protein-existence
 level reserved for entries whose existence is doubtful — and an explicit caution:
 
-> [file:human/ADAM5/ADAM5-uniprot.txt "CAUTION: Could be the product of a pseudogene. Not expected to have"]
+> [source: file:human/ADAM5/ADAM5-uniprot.txt "CAUTION: Could be the product of a pseudogene. Not expected to have"]
 
 All eleven `DR EMBL` cross-references on the entry are `NOT_ANNOTATED_CDS`: no EMBL record
 annotates a coding sequence for this locus. The 412-residue sequence in the entry is a
@@ -27,10 +27,10 @@ directions in which the naive inference from "pseudogene" could go wrong.
 ## 2. The primary literature: a measured protein-level negative
 
 The gene's own primary reference states the conclusion in its title
-[PMID:10417343 "Transcripts encoding the sperm surface protein tMDC II are non-functional in the human."].
+"Transcripts encoding the sperm surface protein tMDC II are non-functional in the human." (PMID:10417343).
 The abstract gives both the sequence-level and the protein-level evidence:
 
-> [PMID:10417343 "Here we report the existence of multiple isoforms of human tMDC II transcripts in the human, all of which are also non-functional owing to the presence of deletions and in-frame termination codons, when compared with the macaque orthologue, a finding which is further supported by the lack of immunoreactivity on Western blots of human testis and sperm extracts probed with a macaque anti-tMDC II polyclonal antiserum."]
+> [source: PMID:10417343 "Here we report the existence of multiple isoforms of human tMDC II transcripts in the human, all of which are also non-functional owing to the presence of deletions and in-frame termination codons, when compared with the macaque orthologue, a finding which is further supported by the lack of immunoreactivity on Western blots of human testis and sperm extracts probed with a macaque anti-tMDC II polyclonal antiserum."]
 
 Two things worth separating. The *transcripts exist* — this is a transcribed pseudogene,
 not a silent one; the same paper reports multiple alternatively spliced human tMDC II
@@ -42,7 +42,7 @@ a dark gene.
 
 The context is a lineage-wide loss. The same group had already shown fertilin alpha and
 tMDC I to be non-functional in humans
-[PMID:10417343 "Of these, two (fertilin alpha and tMDC I) have recently been shown to be non-functional in the human."],
+[source: PMID:10417343 "Of these, two (fertilin alpha and tMDC I) have recently been shown to be non-functional in the human."],
 and an HGNC census of the testis/epididymis-expressed ADAMs confirms the group is
 unusually pseudogene-rich: **ADAM1A, ADAM1B, ADAM3A, ADAM3B, ADAM5 and ADAM6 are all
 HGNC-typed pseudogenes**, while ADAM2, ADAM7, ADAM18, ADAM20, ADAM21, ADAM29 and ADAM30
@@ -57,13 +57,13 @@ pseudogenised neighbours do not.
 ## 3. What the orthologue does — and why that is not this gene's function
 
 The decisive functional paper appeared in 2026 and is a mouse knockout
-[PMID:41263505 "ADAM5 is required for sperm-zona pellucida binding and sperm oviduct migration"]:
+"ADAM5 is required for sperm-zona pellucida binding and sperm oviduct migration" (PMID:41263505):
 
-> [PMID:41263505 "Adam5 knockout (KO) male mice are severely subfertile, despite exhibiting normal testicular morphology, sperm structure, and motility. Adam5 KO sperm failed to transit the uterotubal junction (UTJ) and displayed severe defects in zona pellucida (ZP) binding, phenotypes that resemble those observed in Adam2 and Adam3 knockout mice."]
+> [source: PMID:41263505 "Adam5 knockout (KO) male mice are severely subfertile, despite exhibiting normal testicular morphology, sperm structure, and motility. Adam5 KO sperm failed to transit the uterotubal junction (UTJ) and displayed severe defects in zona pellucida (ZP) binding, phenotypes that resemble those observed in Adam2 and Adam3 knockout mice."]
 
 and the authors themselves draw the human boundary:
 
-> [PMID:41263505 "While ADAM5 is a pseudogene in humans, our results provide valuable insights into the function of ADAM family proteins in mammalian reproduction."]
+> [source: PMID:41263505 "While ADAM5 is a pseudogene in humans, our results provide valuable insights into the function of ADAM family proteins in mammalian reproduction."]
 
 That is a fourth independent statement of the pseudogene status, from primary literature
 published this year, and it is the cleanest one to cite because it comes from authors who
@@ -71,14 +71,14 @@ had every incentive to claim human relevance.
 
 The orthologue's mechanism is complex membership rather than catalysis — mouse ADAM5 loss
 reduces ADAM2 and ADAM3 levels on sperm
-[PMID:41263505 "Western blot analysis revealed a significant reduction in the levels of ADAM2 and ADAM3 in Adam5 KO spermatozoa, supporting the previous finding that ADAM5 interacts with these proteins to form a complex."],
+[source: PMID:41263505 "Western blot analysis revealed a significant reduction in the levels of ADAM2 and ADAM3 in Adam5 KO spermatozoa, supporting the previous finding that ADAM5 interacts with these proteins to form a complex."],
 consistent with the earlier review describing an ADAM2–ADAM3–ADAM5 complex
-[PMID:22926424 "Some of these sperm ADAMs are assembled into potentially functional complexes, including ADAM1B-ADAM2, ADAM2-ADAM3-ADAM4, ADAM2-ADAM3-ADAM5, and ADAM2-ADAM3-ADAM6."].
+[source: PMID:22926424 "Some of these sperm ADAMs are assembled into potentially functional complexes, including ADAM1B-ADAM2, ADAM2-ADAM3-ADAM4, ADAM2-ADAM3-ADAM5, and ADAM2-ADAM3-ADAM6."].
 In macaque the protein is on the sperm surface and is proteolytically processed during
 epididymal transit
-[PMID:10645274 "we have localized a number of these MDC proteins (fertilin alpha, fertilin beta, tMDC I, tMDC II and tMDC III) to spermatogenic cells and demonstrated that they are processed as spermatozoa pass through the epididymis"].
+[source: PMID:10645274 "we have localized a number of these MDC proteins (fertilin alpha, fertilin beta, tMDC I, tMDC II and tMDC III) to spermatogenic cells and demonstrated that they are processed as spermatozoa pass through the epididymis"].
 Porcine ADAM5 has been identified by LC-MS/MS as a sulfated-Lewis-X-binding sperm protein
-[PMID:28296340 "Following bottom-up LC-MS/MS analysis, among the two bands that bound sulfated Lewis X, ADAM5, which spermatozoa, was confidently identified."].
+[source: PMID:28296340 "Following bottom-up LC-MS/MS analysis, among the two bands that bound sulfated Lewis X, ADAM5, which spermatozoa, was confidently identified."].
 
 None of this transfers. Every one of these results is in a species whose ADAM5 gene is
 intact; transferring them to the human locus is exactly the inference the review must not
@@ -208,7 +208,7 @@ clones from testis [PMID:15489334], RefSeq `NR_001448`, 16 exons. This is a *tra
 unitary pseudogene, not a decayed relic. There is even a proposed regulatory role for the
 transcript itself: inherited copy-number variation at the ADAM3A/ADAM5 pseudogene pair
 associates with oropharyngeal cancer risk, with a suggested ceRNA mechanism
-[PMID:36553675 "ADAM5 shared a highly homologous sequence with the ADAM9 3'-UTR, predicted to be a binding site for miR-122b-5p."].
+[source: PMID:36553675 "ADAM5 shared a highly homologous sequence with the ADAM9 3'-UTR, predicted to be a binding site for miR-122b-5p."].
 That is an association plus a *predicted* binding site, not a demonstrated activity — it is
 recorded as a knowledge gap, not as a function, and it would be an RNA-level function in any
 case.

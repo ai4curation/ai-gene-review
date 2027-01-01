@@ -11,15 +11,15 @@ UniProt: Q13501 (SQSTM_HUMAN), 440 aa. HGNC:11280. Synonyms: ORCA, OSIL, A170, Z
 - **UBA domain** (aa 389–434): binds (preferentially K63-linked) polyubiquitin; auto-inhibited as a dimer, relieved by phosphorylation (S403/S407), ubiquitination (K420), or acetylation (K420/K435) [PMID:12857745; PMID:15340068; PMID:28322253; PMID:31857589].
 
 ## Core biology (synthesized)
-p62/SQSTM1 is the prototypical **selective autophagy receptor**. It bridges polyubiquitinated cargo (via UBA) to the nascent autophagosome (via LIR–ATG8 binding), while its PB1 domain drives oligomerization/polymerization that, together with multivalent ubiquitin binding, drives **liquid–liquid phase separation into "p62 bodies"** — membraneless condensates that concentrate ubiquitinated cargo for engulfment [PMID:29343546 "p62 filaments capture and present ubiquitinated cargos for autophagy"; PMID:29507397 "Polyubiquitin chain-induced p62 phase separation drives autophagic cargo segregation"; PMID:31857589].
+p62/SQSTM1 is the prototypical **selective autophagy receptor**. It bridges polyubiquitinated cargo (via UBA) to the nascent autophagosome (via LIR–ATG8 binding), while its PB1 domain drives oligomerization/polymerization that, together with multivalent ubiquitin binding, drives **liquid–liquid phase separation into "p62 bodies"** — membraneless condensates that concentrate ubiquitinated cargo for engulfment "p62 filaments capture and present ubiquitinated cargos for autophagy" (PMID:29343546) "Polyubiquitin chain-induced p62 phase separation drives autophagic cargo segregation" (PMID:29507397) (PMID:31857589).
 
-Substrate breadth: aggrephagy (ubiquitinated protein aggregates) [PMID:17580304; PMID:16286508; PMID:22017874], plus more specialized selective autophagy: pexophagy (ROS-induced, via ubiquitinated PEX5) [PMID:26344566], xenophagy/antibacterial autophagy [PMID:36221902; PMID:27880896], inflammasome/RIPosome control [PMID:30612879; PMID:27498865], and a supporting (non-essential) role in PINK1/Parkin mitophagy — p62 is recruited to depolarized mitochondria and required for their perinuclear **clustering**, but is **dispensable for mitochondrial clearance itself** [PMID:20890124 "required for Parkin-induced mitochondrial clustering but not mitophagy"; PMID:20457763].
+Substrate breadth: aggrephagy (ubiquitinated protein aggregates) [PMID:17580304; PMID:16286508; PMID:22017874], plus more specialized selective autophagy: pexophagy (ROS-induced, via ubiquitinated PEX5) [PMID:26344566], xenophagy/antibacterial autophagy [PMID:36221902; PMID:27880896], inflammasome/RIPosome control [PMID:30612879; PMID:27498865], and a supporting (non-essential) role in PINK1/Parkin mitophagy — p62 is recruited to depolarized mitochondria and required for their perinuclear **clustering**, but is **dispensable for mitochondrial clearance itself** [source: PMID:20890124 "required for Parkin-induced mitochondrial clustering but not mitophagy"] (PMID:20457763).
 
 Signaling scaffold (PB1/ZZ/TB-dependent): NF-kB activation downstream of IL-1/TRAF6, NGF/TrkA, and TNF/RIPK1; binds atypical PKCs (PRKCZ/PRKCI). Also negatively regulates TLR4 signaling by acting on the TRAF6–ECSIT complex [PMID:31281713].
 
-KEAP1–NRF2 antioxidant axis: phospho-S349 p62 sequesters KEAP1 into p62 bodies, derepressing NRF2 (NFE2L2) and inducing the antioxidant/phase-II response; SQSTM1 is itself an NRF2 target gene (positive feedback) [PMID:20452972 "p62/SQSTM1 is a target gene for transcription factor NRF2 and creates a positive feedback loop"; PMID:23274085; PMID:37306101]. This axis underlies cytoprotection including protection against ferroptosis in HCC cells [PMID:26403645].
+KEAP1–NRF2 antioxidant axis: phospho-S349 p62 sequesters KEAP1 into p62 bodies, derepressing NRF2 (NFE2L2) and inducing the antioxidant/phase-II response; SQSTM1 is itself an NRF2 target gene (positive feedback) "p62/SQSTM1 is a target gene for transcription factor NRF2 and creates a positive feedback loop" (PMID:20452972) (PMID:23274085; PMID:37306101). This axis underlies cytoprotection including protection against ferroptosis in HCC cells [PMID:26403645].
 
-Endosome organization: ubiquitinated p62 (RNF26/UBE2J1, K435) acts as a perinuclear molecular bridge retaining endosomal vesicles for organized cargo transport [PMID:27368102 "An ER-Associated Pathway Defines Endosomal Architecture"].
+Endosome organization: ubiquitinated p62 (RNF26/UBE2J1, K435) acts as a perinuclear molecular bridge retaining endosomal vesicles for organized cargo transport "An ER-Associated Pathway Defines Endosomal Architecture" (PMID:27368102).
 
 Disease: dominant gain/loss SQSTM1 variants cause Paget disease of bone (PDB3), FTD/ALS (FTDALS3), distal myopathy with rimmed vacuoles; recessive loss causes childhood neurodegeneration with ataxia/dystonia/gaze palsy (NADGP). SQSTM1-NUP214 fusion in T-ALL.
 
@@ -33,7 +33,7 @@ Disease: dominant gain/loss SQSTM1 variants cause Paget disease of bone (PDB3), 
 - **Reactome cytosol TAS (many duplicates)**: correct localization, generic pathway context → ACCEPT a representative / KEEP_AS_NON_CORE the redundant ones.
 - **Ensembl GO_REF:0000107 ortholog-transfer IEA** (temperature homeostasis, response to ischemia, brown fat cell proliferation, energy homeostasis, synapse/glutamatergic synapse, sperm midpiece, LTP, ionotropic glutamate receptor binding): pleiotropic mouse-derived; biologically plausible but peripheral → KEEP_AS_NON_CORE (not REMOVE; experimentally grounded in mouse orthologs).
 - **GO:0035255 ionotropic glutamate receptor binding / synapse terms**: ortholog-transfer; keep non-core.
-- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: early RASA1/Lck-binding paper; weak/historical → KEEP_AS_NON_CORE.
+- **GO:0046578 regulation of Ras protein signal transduction (NAS, PMID:8618896)**: abstract-only RASA1/Lck-binding lead that does not identify a concrete Ras-controlled downstream process for p62/SQSTM1 → UNDECIDED under the small-GTPase policy.
 - **GO:0045944 positive regulation of transcription by Pol II (TAS Reactome NRIF)**: indirect; KEEP_AS_NON_CORE.
 - **GO:0043065 positive regulation of apoptotic process (TAS Reactome NRIF cell death)**: indirect/context-specific → KEEP_AS_NON_CORE.
 
@@ -65,7 +65,7 @@ Action policy applied:
 ## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
 
 - Rows: GO:0005739 IEA (GO_REF:0000107, Ensembl projection from mouse Q64337), located_in. No sub-compartment rows. Action stays KEEP_AS_NON_CORE; reason extended to record the check.
-- Projection source: mouse Sqstm1 has one mitochondrion row, a UniProt IDA from PMID:32047033 (QuickGO, 2026-11-03), not circular, no NOT row dropped. In that paper p62 is recruited to depolarised mitochondria [PMID:32047033 "over 80% of VDAC1 WT or K274R-expressing cells showed colocalization of p62/SQSTM1 with the mitochondria when treated with CCCP"]; human data agree [PMID:20098416 "the autophagic adaptor p62/SQSTM1 is recruited to mitochondrial clusters"].
+- Projection source: mouse Sqstm1 has one mitochondrion row, a UniProt IDA from PMID:32047033 (QuickGO, 2026-11-03), not circular, no NOT row dropped. In that paper p62 is recruited to depolarised mitochondria [source: PMID:32047033 "over 80% of VDAC1 WT or K274R-expressing cells showed colocalization of p62/SQSTM1 with the mitochondria when treated with CCCP"]; human data agree [source: PMID:20098416 "the autophagic adaptor p62/SQSTM1 is recruited to mitochondrial clusters"].
 - UniProt gives no mitochondrial location for human SQSTM1 (autophagosome, cytosol, PML body, late endosome, lysosome...).
 - Outcome: root only. Recruited cargo-receptor pool on ubiquitinated outer-membrane proteins (TRAF3/BRAF precedent); no anchor or transit peptide, so GO:0005741 not added.
 
@@ -74,3 +74,24 @@ Action policy applied:
 - Rows: GO:0005783 IEA (GO_REF:0000044, SL-0095) and EXP (PMID:22178386). Mitochondrion rows from batch 4 untouched.
 - UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:22178386}". PMID:22178386 is abstract-only; it is about the ER-resident E3 ligase TRIM13, which interacts with p62 in ER-stress autophagy; the p62 location assay is not stated in the abstract.
 - Outcome: both stay KEEP_AS_NON_CORE on curator deference; p62 is soluble, so the ER pool is recruited on the cytosolic face (consistent with the recruited mitochondrial pool call); root only, no membrane/lumen row.
+
+## 2026-12-07 SMALL_GTPASE row rework
+
+- Row: `GO:0046578 regulation of Ras protein signal transduction` NAS
+  from PMID:8618896.
+- Outcome: changed from `KEEP_AS_NON_CORE` to `UNDECIDED` under the
+  go-ontology#20864 small-GTPase policy. The cached PMID:8618896 record is
+  abstract-only and supports a historical p62/SQSTM1 binding lead to
+  RASA1/RasGAP and the p56lck SH2 domain, but it does not identify a concrete
+  Ras-controlled downstream process for p62. The row stays unresolved pending
+  the PMC40352 full text or direct Ras-output evidence, and should not be
+  mapped to the endosome organization or selective-autophagy biology that rests
+  on separate SQSTM1 evidence.
+
+## Follow-up on the Ras-regulation annotation
+
+- Park et al. identify RasGAP as a p62 partner. The description of a negative regulator refers to RasGAP. PMID:8618896 — “Moreover, p62 is associated with a serine/threonine kinase activity and also binds to ras GTPase-activating protein, a negative regulator of the ras signaling pathway.”
+- Joung et al. tested the Lck interaction in HeLa cells. PMID:8650207 — “Using T7-epitope tagged p62 expression in HeLa cells, the expressed protein was shown to bind to the lck SH2 domain.”
+- Durán et al. tested a downstream response to Ras. PMID:18394557, Figure 5C — “(C) kB-transcriptional activity was determined in HeLa cells transfected with a kB-dependent luciferase reporter plasmid along with a plasmid control or a Ras expression vector, with or without p62 antisense.” The corresponding Results report the direction of the effect. PMID:18394557 — “Transfection of the p62 antisense construct severely impaired NF-kB activation by Ras (Figure 5C).”
+
+These experiments resolve the earlier open row. The binding observations remain in the signaling-adaptor function. The HeLa experiment supports a separate positive regulation of canonical NF-kappaB signaling annotation (GO:0043123). Whether the p62–RasGAP interaction contributes to that reporter response remains open.

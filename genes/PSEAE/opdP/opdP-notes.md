@@ -5,10 +5,9 @@ No deep-research provider was available. Literature: Europe PMC search "OpdP AND
 
 ## Function
 
-- OccD-subfamily channel [PMID:28440622 "OccD3 (OpdP or PA4501) is an OprD-like arginine"].
-- Single-channel and uptake data [PMID:22272184 "Remarkably, the conductance of the dominant state of OccD3 is the largest of all channels analyzed";
-  "The efficient arginine uptake mediated by OccD3 is noteworthy since this protein was shown, like OccD1, to mediate arginine uptake in P. aeruginosa in vivo"].
-- Operon partner of dppA4 [PMID:25338022 "co-transcribed in an operon with PA14_58410 encoding the porin OpdP"].
+- OccD-subfamily channel [source: PMID:28440622 "OccD3 (OpdP or PA4501) is an OprD-like arginine"].
+- Single-channel and uptake data [source: PMID:22272184 "Remarkably, the conductance of the dominant state of OccD3 is the largest of all channels analyzed"] [source: PMID:22272184 "The efficient arginine uptake mediated by OccD3 is noteworthy since this protein was shown, like OccD1, to mediate arginine uptake in P. aeruginosa in vivo"].
+- Operon partner of dppA4 [source: PMID:25338022 "co-transcribed in an operon with PA14_58410 encoding the porin OpdP"].
 
 ## PseudoCAP IBA-seed assessment
 

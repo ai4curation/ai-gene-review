@@ -3,33 +3,33 @@
 ## Identity
 - UniProt: Q9NR45, `SIAS_HUMAN`, 359 aa, gene symbol **NANS** (HGNC:19237), synonym **SAS**.
 - RecName: **N-acetylneuraminate-9-phosphate synthase** (EC 2.5.1.57); AltName **3-deoxy-D-glycero-D-galacto-nononate 9-phosphate synthase** (EC 2.5.1.132); AltName **Sialic acid synthase / Sialic acid phosphate synthase**.
-  - [file:human/NANS/NANS-uniprot.txt "RecName: Full=N-acetylneuraminate-9-phosphate synthase"]
-  - [file:human/NANS/NANS-uniprot.txt "EC=2.5.1.57"] and [file:human/NANS/NANS-uniprot.txt "EC=2.5.1.132"]
+  - [source: file:human/NANS/NANS-uniprot.txt "RecName: Full=N-acetylneuraminate-9-phosphate synthase"]
+  - [source: file:human/NANS/NANS-uniprot.txt "EC=2.5.1.57"] and [source: file:human/NANS/NANS-uniprot.txt "EC=2.5.1.132"]
 
 ## Core molecular function
 NANS catalyzes the committed condensation step of de novo sialic acid (Neu5Ac) biosynthesis:
 condensation of **phosphoenolpyruvate (PEP)** with **N-acetylmannosamine 6-phosphate (ManNAc-6-P)** to
 form **N-acetylneuraminate 9-phosphate (Neu5Ac-9-P)**.
-- UniProt FUNCTION: [file:human/NANS/NANS-uniprot.txt "Catalyzes the condensation of phosphoenolpyruvate (PEP) and"] / [file:human/NANS/NANS-uniprot.txt "acetylneuraminate-9-phosphate (Neu5Ac-9-P) (PubMed:10749855)."]
+- UniProt FUNCTION: [source: file:human/NANS/NANS-uniprot.txt "Catalyzes the condensation of phosphoenolpyruvate (PEP) and"] / [source: file:human/NANS/NANS-uniprot.txt "acetylneuraminate-9-phosphate (Neu5Ac-9-P) (PubMed:10749855)."]
 - It also condenses PEP with **D-mannose 6-phosphate (Man-6-P)** to make **KDN-9-P** (deaminoneuraminic acid 9-phosphate), but with much lower activity toward the non-acetyl product.
-  - [file:human/NANS/NANS-uniprot.txt "catalyzes the condensation of PEP and D-mannose 6-phosphate (Man-6-P)"]
-  - Primary characterization: [PMID:10749855 "In vitro the human enzyme uses N-acetylmannosamine 6-phosphate and mannose 6-phosphate as substrates to generate phosphorylated forms of Neu5Ac and KDN, respectively, but exhibits much higher activity toward the Neu5Ac phosphate product."]
+  - [source: file:human/NANS/NANS-uniprot.txt "catalyzes the condensation of PEP and D-mannose 6-phosphate (Man-6-P)"]
+  - Primary characterization: [source: PMID:10749855 "In vitro the human enzyme uses N-acetylmannosamine 6-phosphate and mannose 6-phosphate as substrates to generate phosphorylated forms of Neu5Ac and KDN, respectively, but exhibits much higher activity toward the Neu5Ac phosphate product."]
 - The enzyme complements a *neuB*-negative *E. coli* mutant (homolog of bacterial sialic acid synthase NeuB).
-  - [PMID:10749855 "The gene partially restores sialic acid synthase activity in a neuB-negative mutant of E. coli"]
+  - [source: PMID:10749855 "The gene partially restores sialic acid synthase activity in a neuB-negative mutant of E. coli"]
 
 ### Important CAUTION (do not over-annotate)
 UniProt explicitly notes NANS does **NOT** have "sialic acid synthase activity" acting on the
 non-phosphorylated substrates ManNAc / mannose (i.e. it is a *phosphate* synthase, not the
 ManNAc→Neu5Ac reaction, EC of GO:0050462).
-- [file:human/NANS/NANS-uniprot.txt "Does not exhibit sialic acid synthase activity, which"] / [file:human/NANS/NANS-uniprot.txt "acetylmannosamine (ManNAc) and mannose, respectively."]
+- [source: file:human/NANS/NANS-uniprot.txt "Does not exhibit sialic acid synthase activity, which"] / [source: file:human/NANS/NANS-uniprot.txt "acetylmannosamine (ManNAc) and mannose, respectively."]
 - Therefore the correct MF term is **GO:0047444 N-acylneuraminate-9-phosphate synthase activity** (EC 2.5.1.57, reaction: PEP + ManNAc-6-P + H2O = Neu5Ac-9-P + phosphate), NOT **GO:0050462 N-acetylneuraminate synthase activity** (the ManNAc→Neu5Ac reaction). GO:0047444 def (go.db): "Catalysis of the reaction: H2O + phosphoenolpyruvate + N-acyl-D-mannosamine 6-phosphate = phosphate + N-acylneuraminate 9-phosphate." N-acyl generalizes over N-acetyl, and also accommodates the KDN-9-P (EC 2.5.1.132) side activity.
 
 ## Biological process
 De novo sialic acid biosynthesis (5 steps: GNE → NANS → NANP → CMAS → …). NANS is the sialic-acid-synthase step.
 - NANS KO in human cell lines reduces cell-surface sialylation and dramatically reduces CMP-sialic acid.
-  - [PMID:31121216 "Sialylation of cell surface glycans was reduced by KO of GNE (UDP-N-acetylglucosamine 2-epimerase/N-acetylmannosamine kinase), NANS (sialic acid synthase) and CMAS (N-acylneuraminate cytidylyltransferase) genes"]
-  - [PMID:31121216 "CMP-sialic acid was dramatically reduced in GNE and NANS KO cells and undetectable in CMAS KO."]
-- Pathway context: [PMID:31121216 "Biosynthesis of CMP-sialic acid, the essential substrate, comprises five enzymatic steps, involving ManNAc and sialic acid and their phosphorylated forms as intermediates."]
+  - [source: PMID:31121216 "Sialylation of cell surface glycans was reduced by KO of GNE (UDP-N-acetylglucosamine 2-epimerase/N-acetylmannosamine kinase), NANS (sialic acid synthase) and CMAS (N-acylneuraminate cytidylyltransferase) genes"]
+  - [source: PMID:31121216 "CMP-sialic acid was dramatically reduced in GNE and NANS KO cells and undetectable in CMAS KO."]
+- Pathway context: [source: PMID:31121216 "Biosynthesis of CMP-sialic acid, the essential substrate, comprises five enzymatic steps, involving ManNAc and sialic acid and their phosphorylated forms as intermediates."]
 - Core BP term: **GO:0046380 N-acetylneuraminate biosynthetic process** (direct product path). GO:0006054 (N-acetylneuraminate metabolic process) is the more general parent (metabolic ⊃ biosynthetic; confirmed via go.db entailed_edge: GO:0046380 is-a GO:0006054).
 - CMP-N-acetylneuraminate biosynthetic process (GO:0006055): NANS acts upstream of the cytidylyltransferase (CMAS) step; its loss abolishes CMP-Neu5Ac, so involvement is defensible but is the *pathway product* rather than NANS's own catalytic step. Kept as non-core.
 
@@ -42,8 +42,8 @@ De novo sialic acid biosynthesis (5 steps: GNE → NANS → NANP → CMAS → �
 
 ## Disease
 - **NANS-CDG / Spondyloepimetaphyseal dysplasia, Genevieve type (SEMDG, MIM:610442)**: autosomal recessive, infantile-onset global developmental delay, intellectual disability, skeletal dysplasia, short stature.
-  - [file:human/NANS/NANS-uniprot.txt "An autosomal recessive disorder characterized by global"] / [file:human/NANS/NANS-uniprot.txt "developmental delay with infantile onset, intellectual disability,"]
-  - [file:human/NANS/NANS-uniprot.txt "Required for brain and skeletal development (PubMed:27213289)."]
+  - [source: file:human/NANS/NANS-uniprot.txt "An autosomal recessive disorder characterized by global"] / [source: file:human/NANS/NANS-uniprot.txt "developmental delay with infantile onset, intellectual disability,"]
+  - [source: file:human/NANS/NANS-uniprot.txt "Required for brain and skeletal development (PubMed:27213289)."]
 - Biallelic loss-of-function/missense variants (e.g. p.His29Asn, p.Gly133Val, p.Arg151His, p.Tyr188His, p.Pro189Leu, p.Arg237Cys) documented in UniProt VARIANT lines (PubMed:27213289). Patients accumulate N-acetylmannosamine (upstream substrate).
 
 ## Structure / domains

@@ -19,22 +19,22 @@ PMID:24561554 (full text), PMID:19516334 (full text), PMID:19458048, PMID:277183
 - UvrB is the damage-verification subunit of UvrABC. UvrA2B2 scans DNA; DNA wraps around one
   UvrB, the beta-hairpin inserts between the strands and UvrB probes one strand; on finding a
   lesion UvrA leaves and the UvrB-DNA preincision complex recruits UvrC
-  [PMID:12145219 "the damage recognition complex consists of two UvrA and two UvrB subunits, with the DNA wrapped around one of the UvrB monomers"].
+  [source: PMID:12145219 "the damage recognition complex consists of two UvrA and two UvrB subunits, with the DNA wrapped around one of the UvrB monomers"].
 - ATPase: purified UvrB alone has no detectable NTPase, but the UvrB* proteolytic fragment has
   ssDNA-dependent ATPase, and the UvrAB-associated ATPase is the activated UvrB ATPase, essential
-  for incision [PMID:2974538 "the stimulation in DNA dependent ATPase activity following formation of the UvrAB complex results from the activation of the normally sequestered UvrB associated ATPase"].
+  for incision [source: PMID:2974538 "the stimulation in DNA dependent ATPase activity following formation of the UvrAB complex results from the activation of the normally sequestered UvrB associated ATPase"].
 - ATP hydrolysis by UvrB is needed to form an incision-competent UvrBC-DNA complex; ATP binding
   (not hydrolysis) is needed for 3' incision
-  [PMID:10713125 "To initiate the formation of an active UvrBC-DNA incision complex, however, UvrB first needs to hydrolyze ATP, and subsequently a new ATP molecule must be bound."].
+  [source: PMID:10713125 "To initiate the formation of an active UvrBC-DNA incision complex, however, UvrB first needs to hydrolyze ATP, and subsequently a new ATP molecule must be bound."].
 - Helicase motifs V and VI are needed for damaged-DNA-induced ATP hydrolysis and strand
   displacement by UvrA2B [PMID:8035457].
 - Structure: two helicase-like domains plus repair-specific domains; ATP-bound structure
-  [PMID:10601012 "The structure contains all elements of an intact helicase, and is evidence that UvrB utilizes ATP hydrolysis to move along the DNA to probe for damage."].
+  [source: PMID:10601012 "The structure contains all elements of an intact helicase, and is evidence that UvrB utilizes ATP hydrolysis to move along the DNA to probe for damage."].
 - Damaged DNA binding / recognition: beta-hairpin residues Y95/Y96 contact the lesion; Y92/Y93
   prevent binding to undamaged DNA [PMID:11689453]; UvrB-DNA structure shows the flipped
   nucleotide in a conserved pocket [PMID:16532007].
-- Incision chemistry is in UvrC, not UvrB [PMID:10671556 "Here we show that the catalytic site for incision on the 3' side is in this protein as well"] (the 5' site was already known to be in UvrC).
-- Regulation: uvrB belongs to the LexA/SOS regulon in E. coli [PMID:29967594 "The uvrB gene belongs to the SOS network, encoding a key component of the nucleotide excision repair."].
+- Incision chemistry is in UvrC, not UvrB [source: PMID:10671556 "Here we show that the catalytic site for incision on the 3' side is in this protein as well"] (the 5' site was already known to be in UvrC).
+- Regulation: uvrB belongs to the LexA/SOS regulon in E. coli [source: PMID:29967594 "The uvrB gene belongs to the SOS network, encoding a key component of the nucleotide excision repair."].
 
 ## Annotation notes
 
@@ -46,3 +46,13 @@ PMID:24561554 (full text), PMID:19516334 (full text), PMID:19458048, PMID:277183
 - GO:0009381 excinuclease ABC activity with `enables` overstates UvrB: the hydrolysis of DNA
   ester bonds is catalysed by UvrC; UvrB contributes. Marked over-annotated.
 - Core MF: GO:0016887 ATP hydrolysis activity (module function) and GO:0003684 damaged DNA binding.
+
+
+## 2026-12-18 NER module audit
+
+Rewrote the GO:0009381 rationale around recognition/loading, lesion positioning, and UvrC incision chemistry; the imported `enables` qualifier is not evidence. The core contribution to the assembled excinuclease remains explicit. Machine-derived annotation fields and family placements are unchanged.
+
+
+## 2026-12-19 PR #8913 review follow-up
+
+Removed the contradictory qualifier disclaimer from the GO:0009381 rationale; the biochemical division of labor and retained core contribution remain unchanged.

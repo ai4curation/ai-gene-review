@@ -6,7 +6,7 @@
 - No deep-research provider available; manual literature summary in
   `bckd-1A-deep-research-manual.md`.
 - Key paper PMID:15340492 (full text) shows only RNAi + GC fatty-acid evidence for
-  Y39E4A.3 ["RNAi of Y39E4A.3 led to a significant decrease in C15ISO and C17ISO production"];
+  Y39E4A.3 [source: PMID:15340492 "RNAi of Y39E4A.3 led to a significant decrease in C15ISO and C17ISO production"];
   there is no enzyme assay. The EXP row for GO:0003863 (UniProt) therefore rests on a
   knockdown phenotype plus homology; the activity is nonetheless clearly correct for a
   BCKDHA ortholog. Accepted, with a PROBABLE WRONG_EVIDENCE_CODE source defect.

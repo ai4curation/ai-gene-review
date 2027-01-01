@@ -2,8 +2,7 @@
 
 Moss comparator for the IRX10 family (PTHR11062 family review, xylan module).
 
-- Single IRX10 homolog in the moss genome [PMID:23286876 "A single putative IRX10
-  homolog is present in Physcomitrella encoded by Pp1s7_455V6 (PpGT47A)"]; the
+- Single IRX10 homolog in the moss genome [source: PMID:23286876 "A single putative IRX10 homolog is present in Physcomitrella encoded by Pp1s7_455V6 (PpGT47A)"]; the
   repository analysis (genes/ARATH/IRX10/IRX10-bioinformatics/RESULTS.md) agrees:
   A9RGD8 is the only Physcomitrium GT47 in the IRX10 range.
 - Hence the "IRX10 homolog from the moss" that Jensen et al. 2014 (PMID:25139408)

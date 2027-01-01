@@ -8,14 +8,14 @@ PurB is the adenylosuccinate lyase of Escherichia coli, a homotetrameric cytosol
 
 No provider deep-research report was generated for this gene. These notes were written by the reviewer from: the fetched UniProt record (file:ECOLI/purB/purB-uniprot.txt), the cached primary publications cited below (most abstract-only; full_text_available is recorded in each publications/PMID_*.md file), the PANTHER family reviews under interpro/panther/, and the P. putida, yeast and human orthologue reviews used as precedents.
 
-- During infection by phages that make 2-aminoadenine (Z) DNA, PurB converts the phage-made 2-amino-2'-deoxyadenylosuccinate to dZMP and fumarate (UniProt, citing PMID:33926954). [file:ECOLI/purB/purB-uniprot.txt "deoxyadenylo-succinate to dZMP and fumarate, when the bacterium is"]
+- During infection by phages that make 2-aminoadenine (Z) DNA, PurB converts the phage-made 2-amino-2'-deoxyadenylosuccinate to dZMP and fumarate (UniProt, citing PMID:33926954). [source: file:ECOLI/purB/purB-uniprot.txt "deoxyadenylo-succinate to dZMP and fumarate, when the bacterium is"]
 
 ### Core function evidence
 
 - (S)-2-(5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido) succinate lyase (fumarate-forming) activity (GO:0070626):
-  [PMID:17531264 "Adenylosuccinate lyase (ADL) catalyzes the breakdown of 5-aminoimidazole- (N-succinylocarboxamide) ribotide (SAICAR) to 5-aminoimidazole-4-carboxamide ribotide (AICAR) and fumarate, and of adenylosuccinate (ADS) to adenosine monophosphate (AMP) and fumarate in the de novo purine biosynthetic pathway."]
+  [source: PMID:17531264 "Adenylosuccinate lyase (ADL) catalyzes the breakdown of 5-aminoimidazole- (N-succinylocarboxamide) ribotide (SAICAR) to 5-aminoimidazole-4-carboxamide ribotide (AICAR) and fumarate, and of adenylosuccinate (ADS) to adenosine monophosphate (AMP) and fumarate in the de novo purine biosynthetic pathway."]
 - N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming) activity (GO:0004018):
-  [PMID:17531264 "Adenylosuccinate lyase (ADL) catalyzes the breakdown of 5-aminoimidazole- (N-succinylocarboxamide) ribotide (SAICAR) to 5-aminoimidazole-4-carboxamide ribotide (AICAR) and fumarate, and of adenylosuccinate (ADS) to adenosine monophosphate (AMP) and fumarate in the de novo purine biosynthetic pathway."]
+  [source: PMID:17531264 "Adenylosuccinate lyase (ADL) catalyzes the breakdown of 5-aminoimidazole- (N-succinylocarboxamide) ribotide (SAICAR) to 5-aminoimidazole-4-carboxamide ribotide (AICAR) and fumarate, and of adenylosuccinate (ADS) to adenosine monophosphate (AMP) and fumarate in the de novo purine biosynthetic pathway."]
 
 ### Decisions other than ACCEPT
 

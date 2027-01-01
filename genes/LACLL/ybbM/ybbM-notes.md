@@ -20,12 +20,11 @@
   identical to E. coli FetA. Both cassettes on p275A sit among IS-element transposases.
 - Experimental evidence for the family:
   - E. coli FetAB (59% identical): deletion of fetA or fetB increases H2O2 sensitivity;
-    overexpression lowers intracellular iron by 37% in a Δfur strain [PMID:24038693, "intracellular
-    iron levels in the Δfur strain are decreased by 37% by fetA and fetB overexpression"]. Nickel
+    overexpression lowers intracellular iron by 37% in a Δfur strain [source: PMID:24038693 "intracellular iron levels in the Δfur strain are decreased by 37% by fetA and fetB overexpression"]. Nickel
     was among the metals tested, and iron was identified as the likely substrate. No direct
     transport assay was done.
   - Rice STAR2 (34% identical) with STAR1 is a UDP-glucose efflux transporter needed for aluminium
-    tolerance [PMID:19244140, "STAR1/2 shows efflux transport activity specific for UDP-glucose"].
+    tolerance [source: PMID:19244140 "STAR1/2 shows efflux transport activity specific for UDP-glucose"].
     The family therefore does not have one substrate.
   - Streptococcal homologs: expression changes only (S. agalactiae fetB down 16-fold after NO
     exposure, PMID:36297171; S. thermophilus stu1665 down at 50 °C, cited by the dashboard as

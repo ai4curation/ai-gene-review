@@ -9,27 +9,27 @@ transit peptide. EC 2.3.1.1.
   (RHEA:24292, EC 2.3.1.1). This is the exact GO term GO:0004042
   "L-glutamate N-acetyltransferase activity, acting on acetyl-CoA as donor"
   (synonym: "N-acetylglutamate synthase activity").
-  [PMID:12459178 "N-acetylglutamate synthase (NAGS, E.C. 2.3.1.1) is a mitochondrial enzyme catalyzing the formation of N-acetylglutamate (NAG), an essential allosteric activator of carbamylphosphate synthase I (CPSI), the first enzyme of the urea cycle."]
+  [source: PMID:12459178 "N-acetylglutamate synthase (NAGS, E.C. 2.3.1.1) is a mitochondrial enzyme catalyzing the formation of N-acetylglutamate (NAG), an essential allosteric activator of carbamylphosphate synthase I (CPSI), the first enzyme of the urea cycle."]
 - NAG is the OBLIGATE allosteric activator of CPS1 (the first, rate-limiting enzyme of
   the urea cycle). Without NAG, CPS1 is inactive → hyperammonemia.
-  [PMID:12459178 "Patients with NAGS deficiency develop hyperammonemia because CPSI is inactive without NAG."]
-  [PMID:23894642 "an obligate cofactor for carbamyl phosphate synthetase I (CPSI) in the urea cycle"]
+  [source: PMID:12459178 "Patients with NAGS deficiency develop hyperammonemia because CPSI is inactive without NAG."]
+  [source: PMID:23894642 "an obligate cofactor for carbamyl phosphate synthetase I (CPSI) in the urea cycle"]
 - Thus NAGS is the REGULATORY GATE of the urea cycle: not stoichiometrically part of the
   cycle, but the cycle cannot run without its product. In mammals NAG's role is entirely
   urea-cycle-related, NOT ongoing arginine biosynthesis (unlike bacteria/plants where NAG
   is the committed step of de novo arginine biosynthesis).
-  [PMID:23894642 "In microorganisms and plants, NAG is further converted to NAG phosphate by NAG kinase (NAGK, EC 2.7.2.8) to continue the L-arginine biosynthetic pathway ... However, in mammals, NAG has an entirely different role as the essential cofactor for carbamyl phosphate synthetase I (CPSI) in the urea cycle"]
+  [source: PMID:23894642 "In microorganisms and plants, NAG is further converted to NAG phosphate by NAG kinase (NAGK, EC 2.7.2.8) to continue the L-arginine biosynthetic pathway ... However, in mammals, NAG has an entirely different role as the essential cofactor for carbamyl phosphate synthetase I (CPSI) in the urea cycle"]
 - Localization: mitochondrial matrix (of hepatocytes and enterocytes). Enzyme purified
   from human liver mitochondria.
-  [PMID:7126172 "Acetyl-CoA:L-glutamate N-acetyltransferase (amino acid acetyltransferase, EC 2.3.1.1) was isolated from human liver mitochondria"]
+  [source: PMID:7126172 "Acetyl-CoA:L-glutamate N-acetyltransferase (amino acid acetyltransferase, EC 2.3.1.1) was isolated from human liver mitochondria"]
 - Regulation: activity INCREASED by L-arginine in mammals (opposite of bacterial NAGS,
   which is arginine-inhibited). L-arginine binds the AAK (amino-acid kinase) domain.
-  [PMID:23894642 "in mammals, L-arginine enhances the NAGS activity"]
+  [source: PMID:23894642 "in mammals, L-arginine enhances the NAGS activity"]
 - Architecture: two domains — N-terminal AAK (amino-acid kinase-like, arginine binding /
   regulatory) and C-terminal NAT (GCN5-related N-acetyltransferase, catalytic). The NAT
   domain alone retains catalytic activity.
-  [PMID:23894642 "the hNAT domain retains catalytic activity in the absence of the amino acid kinase (AAK) domain. Instead, the major functions of the AAK domain appear to be providing a binding site for the allosteric activator, L-arginine, and an N-terminal proline-rich motif that is likely to function in signal transduction to CPS1."]
-- Quaternary structure: homodimer / homotetramer. [PMID:23894642 "native NAGS from human and mouse exists in tetrameric form"]
+  [source: PMID:23894642 "the hNAT domain retains catalytic activity in the absence of the amino acid kinase (AAK) domain. Instead, the major functions of the AAK domain appear to be providing a binding site for the allosteric activator, L-arginine, and an N-terminal proline-rich motif that is likely to function in signal transduction to CPS1."]
+- Quaternary structure: homodimer / homotetramer. [source: PMID:23894642 "native NAGS from human and mouse exists in tetrameric form"]
 - Tissue: highly expressed in adult liver, kidney, small intestine. [UniProt TISSUE SPECIFICITY]
 
 ## Disease

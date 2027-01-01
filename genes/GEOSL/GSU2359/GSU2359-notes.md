@@ -28,14 +28,11 @@ undetermined." (tier B). GO:0016798 (high), GO:0016052 (medium).
   aligned UniProtKB DUF3536 proteins, so DUF3536 proteins are not a catalytically dead
   "like" group (cf. PMID:29998051, PMID:32096055). No branching-enzyme CSR-4 fingerprint.
 - Subfamily (run `gh57-cazy`): CAZy GH57_6, the "non-specified amylase" subfamily
-  [PMID:40187459 "GH57_6, non-specified amylases"]. The characterized GH57_6 members are
+  [source: PMID:40187459 "GH57_6, non-specified amylases"]. The characterized GH57_6 members are
   alpha-amylases Pcal_0672, Amo45 (PMID:24829536) and Amy_GH57 (PMID:21455739), and PoGH57.
 - Closest characterized relative (run `gh57-identity`): Pontibacter sp. SGAir0037 PoGH57,
-  49.4% identity over 806 residues, same DUF3536 domain [PMID:38930854 "The GH57 enzyme
-  (further referred to as PoGH57) is predicted to be a DUF3536 (domain of unknown
-  function)-containing protein when using BLAST."]. It is active on amylose and MD18, mainly
-  hydrolytic, with possible 4-alpha-glucanotransferase activity [PMID:38930854 "The combined
-  action of both enzymes indicated that PoGH57 predominantly played a hydrolytic role"].
+  49.4% identity over 806 residues, same DUF3536 domain [source: PMID:38930854 "The GH57 enzyme (further referred to as PoGH57) is predicted to be a DUF3536 (domain of unknown function)-containing protein when using BLAST."]. It is active on amylose and MD18, mainly
+  hydrolytic, with possible 4-alpha-glucanotransferase activity [source: PMID:38930854 "The combined action of both enzymes indicated that PoGH57 predominantly played a hydrolytic role"].
   Its locus also holds TreS, GlgE, TreZ (GH13_10), TreY (GH13_26) and a GH77. The dashboard
   model saw the 50.7%-identical P. actiniarum homolog but not this characterization.
 - Neighbourhood (run `gh57-synteny`, BERDL kbase.ke_pangenome, 1369 DUF3536 clusters, one
@@ -51,9 +48,7 @@ undetermined." (tier B). GO:0016798 (high), GO:0016052 (medium).
 - Alpha-mannosidase question: no characterized GH57 enzyme (41 in CAZy) has an
   alpha-mannosidase EC; the ECs are 3.2.1.1, 3.2.1.41, 2.4.1.25, 2.4.1.18, 3.2.1.133,
   3.2.1.54, 3.2.1.22. The COG1449 "alpha-mannosidase" and the Gene3D "GH38 N-terminal" hit
-  come from fold similarity [PMID:12618437 "domain I of TLGT shares some structural features
-  with the catalytic domain of Golgi alpha-mannosidase from Drosophila melanogaster, which
-  belongs to glucoside hydrolase family 38"].
+  come from fold similarity [source: PMID:12618437 "domain I of TLGT shares some structural features with the catalytic domain of Golgi alpha-mannosidase from Drosophila melanogaster, which belongs to glucoside hydrolase family 38"].
 - DUF3536: still annotated "functionally uncharacterised" by Pfam/InterPro; in practice it
   marks GH57_6 proteins. Its role (substrate binding, specificity) is unknown.
 

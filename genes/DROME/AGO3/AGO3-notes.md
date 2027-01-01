@@ -6,4 +6,4 @@
 - Reviewed as an exemplar for a generalized animal piRNA silencing module.
 
 ## Key points
-- Sense-piRNA partner slicer of ping-pong; slicer essential for amplification [PMID:25049272 "We show that AGO3 Slicer activity is essential for piRNA amplification and that AGO3 inhibits the homotypic Aub:Aub Ping-Pong process in a Slicer-independent manner."].
+- Sense-piRNA partner slicer of ping-pong; slicer essential for amplification [source: PMID:25049272 "We show that AGO3 Slicer activity is essential for piRNA amplification and that AGO3 inhibits the homotypic Aub:Aub Ping-Pong process in a Slicer-independent manner."].

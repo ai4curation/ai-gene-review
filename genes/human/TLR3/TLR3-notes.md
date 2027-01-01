@@ -16,26 +16,26 @@ LRR ectodomain (horseshoe), single TM helix (705-725), cytoplasmic TIR domain
 - Direct dsRNA binding to the ectodomain, saturable/specific/reversible, affinity
   rising with acidic pH and ligand length; 40-50 bp dsRNA is the smallest that
   forms a stable complex and activates the receptor
-  [PMID:18172197 "dsRNA binds saturably, specifically, and reversibly to a defined ligand-binding site (or sites) on the TLR3 ectodomain"].
+  [source: PMID:18172197 "dsRNA binds saturably, specifically, and reversibly to a defined ligand-binding site (or sites) on the TLR3 ectodomain"].
 - Ligand-induced dimerisation is the minimal signalling unit
-  [PMID:18172197 "the minimal signaling unit is one TLR3 dimer"].
+  [source: PMID:18172197 "the minimal signaling unit is one TLR3 dimer"].
 - Binding site mapped to H539/N541 on the glycan-free lateral surface
-  [PMID:16720699 "only two, H539E and N541A, resulted in the loss of TLR3 activation and ligand binding functions"].
+  [source: PMID:16720699 "only two, H539E and N541A, resulted in the loss of TLR3 activation and ligand binding functions"].
 - Specificity: dsRNA yes; ssRNA and dsDNA no
-  [PMID:12054664 "TLR3 signaling was not elicited by either single-stranded RNA (ssRNA) or dsDNA"].
+  [source: PMID:12054664 "TLR3 signaling was not elicited by either single-stranded RNA (ssRNA) or dsDNA"].
 
 ## Trafficking / location
 
 - Resting TLR3 in ER; moves to dsRNA-containing endosomes on stimulation
-  [PMID:16858407 "TLR3 is localized in the endoplasmic reticulum of unstimulated cells, moves to dsRNA-containing endosomes in response to dsRNA"].
+  [source: PMID:16858407 "TLR3 is localized in the endoplasmic reticulum of unstimulated cells, moves to dsRNA-containing endosomes in response to dsRNA"].
 - ER -> Golgi -> endosome, chaperoned by UNC93B1; cathepsin B/H cleavage (aa 252-346)
   yields the signalling-competent, predominant endosomal form
-  [PMID:22611194 "newly synthesized endogenous TLR3 is transported through the ER and Golgi apparatus to endosomes, where it is rapidly cleaved"; "TLR3 proteolytic processing is essential for its function"].
+  [source: PMID:22611194 "newly synthesized endogenous TLR3 is transported through the ER and Golgi apparatus to endosomes, where it is rapidly cleaved"] [source: PMID:22611194 "TLR3 proteolytic processing is essential for its function"].
 - Ligand interaction requires acidic pH
-  [PMID:16144834 "TLR3 interacted with its ligand in acidic subcellular compartments"].
+  [source: PMID:16144834 "TLR3 interacted with its ligand in acidic subcellular compartments"].
 - Surface expression is cell-type dependent: endosomal only in myeloid DCs, but both
   surface and endosomal in fibroblasts, macrophages, epithelial cells
-  [PMID:21266579 "it localizes to both the cell surface and endosomes of fibroblasts, macrophages, and epithelial cells"].
+  [source: PMID:21266579 "it localizes to both the cell surface and endosomes of fibroblasts, macrophages, and epithelial cells"].
   This is why I split the plasma-membrane rows: `located_in` (TAS) kept as non-core,
   but `is_active_in` (IBA/IDA/IEA) marked over-annotated because signalling needs
   endosomal acidification.
@@ -45,17 +45,17 @@ LRR ectodomain (horseshoe), single TM helix (705-725), cytoplasmic TIR domain
 ## Signalling
 
 - MyD88-independent; uses TRIF/TICAM1 via the TIR domain
-  [PMID:12471095 "Dominant-negative TRIF inhibited TLR3-dependent activation of both the NF-kappaB-dependent and IFN-beta promoters."; "TRIF associated with TLR3 and IFN regulatory factor 3."].
+  [source: PMID:12471095 "Dominant-negative TRIF inhibited TLR3-dependent activation of both the NF-kappaB-dependent and IFN-beta promoters."] [source: PMID:12471095 "TRIF associated with TLR3 and IFN regulatory factor 3."].
 - Outputs: type I/III IFN (IRF3), canonical NF-kappaB, MAPK/JNK2, and (when
   cIAPs/caspase-8 blocked) RIPK3 necroptosis [PMID:21737330].
 - Human fibroblasts express only TLR3 and respond to poly(I:C) with IFN-beta,
-  IRAK4-independently [PMID:16286015 "Human fibroblasts express a single TLR, TLR-3, respond to only one known TLR agonist, poly(I:C), and secrete IFN-β and IFN-λ (this report)."].
+  IRAK4-independently [source: PMID:16286015 "Human fibroblasts express a single TLR, TLR-3, respond to only one known TLR agonist, poly(I:C), and secrete IFN-β and IFN-λ (this report)."].
 
 ## Disease / physiology
 
 - Inherited TLR3 deficiency -> herpes simplex encephalitis; TLR3 largely redundant
   for most microbes, vital for anti-HSV-1 immunity in CNS
-  [PMID:17872438 "Human TLR3 appears to be redundant in host defense to most microbes but is vital for natural immunity to HSV-1 in the CNS"].
+  [source: PMID:17872438 "Human TLR3 appears to be redundant in host defense to most microbes but is vital for natural immunity to HSV-1 in the CNS"].
 - Also sensor of endogenous dsRNA in sterile skin-wound inflammation via JNK2
   [PMID:27830702].
 

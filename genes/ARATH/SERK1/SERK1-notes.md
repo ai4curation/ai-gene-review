@@ -11,7 +11,7 @@
 - Decisions:
   - Core MF GO:0004675; generic kinase IEA rows MODIFY to it.
   - Golgi organization IGI (20230490): suppressor genetics only; serk1 alone has normal Golgi
-    ["As in wild-type, only flat stacks of Golgi cisternae were present in serk1 cells"]; marked
+    [source: PMID:20230490 "As in wild-type, only flat stacks of Golgi cisternae were present in serk1 cells"]; marked
     over-annotated, flagged upstream.
   - embryo development (11706164 IMP): abstract reports overexpression in culture only; UNDECIDED.
   - Chloroplast ISM removed (signal peptide, type I PM receptor); mitochondrion HDA marked

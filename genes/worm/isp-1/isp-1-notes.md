@@ -17,9 +17,9 @@ passes them to cytochrome c1, as part of the protonmotive Q-cycle.
   (`interpro/panther/PTHR10134/`).
 - Independent literature confirmation of identity: "The Caenorhabditis elegans isp-1 gene
   encodes the Rieske iron-sulfur protein subunit of cytochrome c oxidoreductase (complex III of
-  the electron transport chain)." [PMID:26504246 "encodes the Rieske iron-sulfur protein subunit of cytochrome c oxidoreductase (complex III of the electron transport chain)"]
+  the electron transport chain)." [source: PMID:26504246 "encodes the Rieske iron-sulfur protein subunit of cytochrome c oxidoreductase (complex III of the electron transport chain)"]
 - "The nuo-6 and isp-1 genes of C. elegans encode, respectively, subunits of complex I and III
-  of the mitochondrial respiratory chain." [PMID:21151885 "subunits of complex I and III of the mitochondrial respiratory chain"]
+  of the mitochondrial respiratory chain." [source: PMID:21151885 "subunits of complex I and III of the mitochondrial respiratory chain"]
 
 ## KNOWN (well established)
 
@@ -38,24 +38,24 @@ passes them to cytochrome c1, as part of the protonmotive Q-cycle.
 - The complex III mutant `isp-1(qm150)` reduces mitochondrial respiration: it shows impaired
   complex I-dependent (malate) and diminished complex II-dependent (succinate) oxidative
   phosphorylation capacity — expected because complex III is the common downstream acceptor.
-  [PMID:16920626 "in isp-1 (complex III mutant)"] and
-  [PMID:16920626 "somewhat diminished in the complex III ( isp-1 ) mutant"]. This is the basis of
+  [source: PMID:16920626 "in isp-1 (complex III mutant)"] and
+  [source: PMID:16920626 "somewhat diminished in the complex III ( isp-1 ) mutant"]. This is the basis of
   the WormBase IMP annotation to GO:0006122.
 
 ### The isp-1(qm150) longevity mutant (downstream phenotype, NOT the core MF)
 - `isp-1(qm150)` is a partial (hypomorphic) loss-of-function missense allele. Phenotypes:
   "low oxygen consumption, decreased sensitivity to ROS, and increased life span."
-  [PMID:11709184 "low oxygen consumption, decreased sensitivity to ROS, and increased life span"]
+  [source: PMID:11709184 "low oxygen consumption, decreased sensitivity to ROS, and increased life span"]
 - It is one of the classic *Mit* longevity mutants: "longevity is increased by a partial
   loss-of-function mutation in the mitochondrial complex III subunit gene isp-1."
-  [PMID:20346072 "longevity is increased by a partial loss-of-function mutation in the mitochondrial complex III subunit gene isp-1"]
+  [source: PMID:20346072 "longevity is increased by a partial loss-of-function mutation in the mitochondrial complex III subunit gene isp-1"]
 - Additional pleiotropic phenotypes of qm150 (developmental rate, pharyngeal pumping, brood
-  size, movement, constitutive UPR-mt reporter, CO2 production, OXPHOS, lifespan). [PMID:26504246 "developmental rate, pharyngeal pumping rate, brood size, body movement, activation of the mitochondrial unfolded protein response reporter, CO2 production, mitochondrial oxidative phosphorylation, and lifespan extension"]
+  size, movement, constitutive UPR-mt reporter, CO2 production, OXPHOS, lifespan). [source: PMID:26504246 "developmental rate, pharyngeal pumping rate, brood size, body movement, activation of the mitochondrial unfolded protein response reporter, CO2 production, mitochondrial oxidative phosphorylation, and lifespan extension"]
 - Mechanism of longevity is a **mitohormetic superoxide signal**, not reduced oxidative damage:
   "the generation of superoxide is elevated in the nuo-6 and isp-1 mitochondrial mutants ...
-  this elevation is necessary and sufficient to increase longevity." [PMID:21151885 "the generation of superoxide is elevated in the nuo-6 and isp-1 mitochondrial mutants, although overall ROS levels are not, and oxidative stress is low"] and [PMID:21151885 "this elevation is necessary and sufficient to increase longevity"]
+  this elevation is necessary and sufficient to increase longevity." [source: PMID:21151885 "the generation of superoxide is elevated in the nuo-6 and isp-1 mitochondrial mutants, although overall ROS levels are not, and oxidative stress is low"] and [source: PMID:21151885 "this elevation is necessary and sufficient to increase longevity"]
 - qm150 mutation and isp-1(RNAi) act via **distinct, separable mechanisms** (additive lifespan
-  effects). [PMID:20346072 "the increase induced by isp-1(RNAi) is fully additive to that induced by nuo-6(qm200)"]
+  effects). [source: PMID:20346072 "the increase induced by isp-1(RNAi) is fully additive to that induced by nuo-6(qm200)"]
 
 ## NOT KNOWN / knowledge gaps
 
@@ -66,7 +66,7 @@ passes them to cytochrome c1, as part of the protonmotive Q-cycle.
   proposed a "spring-loaded" gating model, but this is a hypothesis: "The focus on a single
   subunit as causal both in generation and in suppression of diverse pleiotropic phenotypes
   points to a common underlying molecular mechanism, for which we propose a 'spring-loaded'
-  model." [PMID:26504246 "for which we propose a"]. The causal chain from tether-region dynamics
+  model." [source: PMID:26504246 "for which we propose a"]. The causal chain from tether-region dynamics
   → altered Qo-site electron transfer/superoxide → downstream gene expression remains open
   (BIOLOGY gap, RESIDUAL_SUBGAP; the textbook complex III function itself is solid).
 - Whether ISP-1 has any function beyond complex III electron transfer (moonlighting) is not

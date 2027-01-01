@@ -4,8 +4,7 @@
   WBGene00018635, GeneID 177532) as requested; GOA has 6 rows (5 IBA, 1 ARBA IEA).
   No deep-research API keys; manual survey in `nprl-2-deep-research-manual.md`.
 - Key worm paper PMID:23705068 (full text): nprl-2 RNAi suppresses elo-5 L1 arrest
-  [PMID:23705068 "nprl-2 dsRNA injection also rescued 42.4% of elo-5(−) animals to or
-  beyond L3 stage (n = 128)."]. TORC1 epistasis was done with nprl-3, not nprl-2.
+  [source: PMID:23705068 "nprl-2 dsRNA injection also rescued 42.4% of elo-5(−) animals to or beyond L3 stage (n = 128)."]. TORC1 epistasis was done with nprl-3, not nprl-2.
 - Molecular function and location are ortholog-derived (human GATOR1:
   PMID:23723238, PMID:29590090, PMID:28199306; fly PMID:24786828).
 - Decisions:

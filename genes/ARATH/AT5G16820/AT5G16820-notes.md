@@ -141,3 +141,11 @@
 - UniProt: Q9FJA6
 - Deep research: AT5G16820-deep-research-perplexity.md (42 citations)
 - Key distinction: Co-master regulator with HSFA1A, functional redundancy but distinct target subset
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `AT5G16820-phylo.yaml` (`PTHR10015`, `AT5G16820` / `HSFA1B` leaf `PTN000001211` in `PTHR10015:SF458`, UniProt `O81821`, 22 steps and 6 duplications below Eukaryota root `PTN007416549` and 17 steps below Embryophyta node `PTN000797409`; restored `supporting_entities` from `AT5G16820-goa.tsv` across all 4 `IBA` rows).
+- `GO:0003700` (`DNA-binding transcription factor activity`, `ACCEPT`, `NO_FAILURE_CORE`): 17/17 seeds resolved across both branches of `PTN007416549` (`target_in_seed_clade: true`), including self-seed `TAIR:locus:2149050` (`AT5G16820`) and paralog `TAIR:locus:2057371` (`HSFA2`, 60% identity over 185 DBD/HR-A/B columns).
+- `GO:0000978` (`RNA polymerase II cis-regulatory region sequence-specific DNA binding`, `ACCEPT`, `NO_FAILURE_CORE`): 10/10 seeds sit in Opisthokonts (`PTN000000905`, `target_in_seed_clade: false`, 31–42% identity over aligned DBD columns); winged-HTH recognition of `nGAAn` heat-shock elements in Pol II promoters is ancestral across eukaryotes and directly demonstrated for `HSFA1B` by EMSA and ChIP-seq.
+- `GO:0005634` (`nucleus`, `ACCEPT`, `NO_FAILURE_CORE`): 35/35 seeds resolved across both branches of `PTN007416549` (`target_in_seed_clade: true`), including self-seed `TAIR:locus:2149050` and class A1 paralogs `HSFA1E` (`TAIR:locus:2075447`, 85% identity) and `HSFA1A` (`TAIR:locus:2005495`, 74% identity).
+- `GO:0034605` (`cellular response to heat`, `ACCEPT`, `NO_FAILURE_CORE`): single plant paralog seed `TAIR:locus:2057371` (`HSFA2`, `PTN000001159`, `target_in_seed_clade: false`, 60% identity over 185 columns across `PTN007416562`); transfer holds because class A1 HSFs sit at the apex of the land-plant heat-stress cascade (`PMID:21931939`, `PMID:9645433`).

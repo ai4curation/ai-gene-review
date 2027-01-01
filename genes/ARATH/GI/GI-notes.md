@@ -5,8 +5,7 @@
 - GO:0009908 flower development (TAS, PMID:10202817): the cached abstract is about auxin polar transport
   in pin mutants and does not mention GI; full text unavailable. Changed UNDECIDED -> MARK_AS_OVER_ANNOTATED
   (not REMOVE): GI controls flowering time through CO/FT induction
-  [PMID:17872410 "The FLAVIN-BINDING, KELCH REPEAT, F-BOX 1 (FKF1), and GIGANTEA (GI) proteins regulate CO
-  transcription in Arabidopsis."], not floral organ development.
+  [source: PMID:17872410 "The FLAVIN-BINDING, KELCH REPEAT, F-BOX 1 (FKF1), and GIGANTEA (GI) proteins regulate CO transcription in Arabidopsis."], not floral organ development.
 - GO:0005515 GI-SPY (PMID:15155885): MARK_AS_OVER_ANNOTATED -> REMOVE (term only), per the
   protein-binding policy enforced by the validator; the interaction itself is not disputed.
 - Left UNDECIDED (genuinely unverifiable from cached abstracts/supplements): DNA binding IDA

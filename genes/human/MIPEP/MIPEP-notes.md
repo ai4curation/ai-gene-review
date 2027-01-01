@@ -1,0 +1,3 @@
+# MIPEP literature notes
+
+Human MIPEP takes part in the second cleavage of a subset of mitochondrial precursors. The cloning study compared the human protein with known intermediate peptidases and surveyed candidate substrates. Patient-derived cells and human cells carrying hypomorphic alleles subsequently showed defective maturation of imported respiratory-chain proteins. Enzyme activity and downstream loss of assembled complexes should be evaluated separately. [Human cloning study](https://pubmed.ncbi.nlm.nih.gov/9073519/) · [Human cellular processing study](https://pubmed.ncbi.nlm.nih.gov/34620555/)

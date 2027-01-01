@@ -14,10 +14,10 @@ common congenital disorder of glycosylation.
 ## Core molecular function and pathway
 
 - EC 5.4.2.8, Rhea RHEA:11140: `alpha-D-mannose 1-phosphate = D-mannose 6-phosphate`
-  [file:human/PMM2/PMM2-uniprot.txt "Reaction=alpha-D-mannose 1-phosphate = D-mannose 6-phosphate"].
+  [source: file:human/PMM2/PMM2-uniprot.txt "Reaction=alpha-D-mannose 1-phosphate = D-mannose 6-phosphate"].
 - Catalytic activity and kinetics directly measured: KM=16 uM for alpha-D-mannose
   1-phosphate; KM=13.5 uM for alpha-D-glucose 1-phosphate
-  [file:human/PMM2/PMM2-uniprot.txt "KM=16 uM for alpha-D-mannose 1-phosphate"].
+  [source: file:human/PMM2/PMM2-uniprot.txt "KM=16 uM for alpha-D-mannose 1-phosphate"].
   Note PMM also acts on glucose-1,6-bisphosphate-type substrates; the physiologically
   relevant reaction is the mannose phosphomutase reaction supplying GDP-mannose.
 - Pathway placement: "Nucleotide-sugar biosynthesis; GDP-alpha-D-mannose biosynthesis;
@@ -25,13 +25,11 @@ common congenital disorder of glycosylation.
   [file:human/PMM2/PMM2-uniprot.txt].
 - HAD (haloacid dehalogenase) superfamily / eukaryotic PMM family; two-domain cap+core
   architecture; Asp nucleophile (Asp12 in mature human numbering / Asp19 in PMM1) and
-  Mg2+ cofactor [PMID:16540464 "the core domain phosphoryl-transfer site defined by the
-  Asp(19) nucleophile and Mg(2+) cofactor"]. UniProt: ACT_SITE 12 (nucleophile), ACT_SITE
+  Mg2+ cofactor [source: PMID:16540464 "the core domain phosphoryl-transfer site defined by the Asp(19) nucleophile and Mg(2+) cofactor"]. UniProt: ACT_SITE 12 (nucleophile), ACT_SITE
   14 (proton donor/acceptor), multiple Mg2+ binding residues, requires metal ion (KW
   Magnesium, Metal-binding; GO:0046872 metal ion binding IEA-UniProtKB-KW).
-- Homodimer [file:human/PMM2/PMM2-uniprot.txt "SUBUNIT: Homodimer"].
-- Cytoplasmic/cytosolic localization [file:human/PMM2/PMM2-uniprot.txt
-  "SUBCELLULAR LOCATION: Cytoplasm"]; HPA IDA localizes to cytosol (GO_REF:0000052).
+- Homodimer [source: file:human/PMM2/PMM2-uniprot.txt "SUBUNIT: Homodimer"].
+- Cytoplasmic/cytosolic localization [source: file:human/PMM2/PMM2-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]; HPA IDA localizes to cytosol (GO_REF:0000052).
 
 ## Structural / mechanistic literature
 
@@ -50,8 +48,7 @@ common congenital disorder of glycosylation.
   conclusive support to the biochemical finding that the phosphomannomutase deficiency is
   the basis for CDG1." Establishes PMM2 = enzyme, role in GDP-mannose synthesis and
   glycoprotein biosynthesis. This is the TAS source for GO:0004615, GO:0009298,
-  GO:0009101 [PMID:9140401 "phosphomannomutase (PMM)8, an enzyme necessary for the
-  synthesis of GDP-mannose"].
+  GO:0009101 [source: PMID:9140401 "phosphomannomutase (PMM)8, an enzyme necessary for the synthesis of GDP-mannose"].
 - PMM2-CDG (CDG-Ia, MIM:212065): autosomal recessive multisystem disorder; severe
   encephalopathy, axial hypotonia, abnormal eye movements, psychomotor retardation,
   peripheral neuropathy, cerebellar hypoplasia, retinitis pigmentosa, inverted nipples,
@@ -59,9 +56,7 @@ common congenital disorder of glycosylation.
   Underglycosylation of serum glycoproteins (hypoglycosylated transferrin) is the
   diagnostic hallmark.
 - R141H is the most common allele, never homozygous (homozygosity lethal) — supports a
-  hypomorphic/balanced-genotype model [reactome/R-HSA-3781926.md "The R141H mutation is
-  never observed in the homozygous state"; file:human/PMM2/PMM2-uniprot.txt VARIANT 141
-  "homozygosis of this mutation is incompatible with life"].
+  hypomorphic/balanced-genotype model [source: file:reactome/R-HSA-3781926.md "The R141H mutation is never observed in the homozygous state"] [source: file:human/PMM2/PMM2-uniprot.txt "homozygosis of this mutation is incompatible with life"] (VARIANT 141).
 - Reactome R-HSA-446201 ("PMM1,2 isomerise Man6P to Man1P"), R-HSA-3781926 ("Defective
   PMM2 does not isomerise Man6P to Man1P"), R-HSA-446205 ("Synthesis of GDP-mannose"),
   R-HSA-4043911 ("Defective PMM2 causes PMM2-CDG").
@@ -71,9 +66,7 @@ common congenital disorder of glycosylation.
 - The FlyBase IMP annotation of GDP-mannose biosynthetic process (GO:0009298) to PMM2
   cites PMID:9525984. But that paper is about phosphomannose ISOMERASE (PMI/MPI) deficiency
   causing CDG type Ib and mannose therapy — a DIFFERENT enzyme and a different gene
-  [PMID:9525984 "Phosphomannose isomerase (PMI) deficiency is the cause of a new type of
-  carbohydrate-deficient glycoprotein syndrome ... The disorder is caused by mutations in
-  the PMI1 gene"]. The cached publication is full-text-available (abstract+full text both
+  [source: PMID:9525984 "Phosphomannose isomerase (PMI) deficiency is the cause of a new type of carbohydrate-deficient glycoprotein syndrome ... The disorder is caused by mutations in the PMI1 gene"]. The cached publication is full-text-available (abstract+full text both
   present and concordant — they describe PMI, not PMM2). PMM2 catalyzes the Man6P<->Man1P
   mutase step, whereas PMI catalyzes F6P<->Man6P (the isomerase step). The IMP evidence in
   this paper does not concern PMM2's catalytic step. The GO TERM (GDP-mannose biosynthetic
@@ -149,16 +142,15 @@ the already-complete review. Conservative enrichment only — no `action` values
 - **PMID:36214454** — Vignogna et al. 2022, eLife, "Evolutionary rescue of phosphomannomutase
   deficiency in yeast models of human disease." Yeast SEC53/PMM2 model; corroborates that PMM2
   loss-of-function impairs N-linked glycosylation and that p.Phe119Leu/F126L acts via a
-  dimer/stability defect [PMID:36214454 "mutations in the phosphomannomutase gene PMM2, which
-  affect protein N-linked"]. relevance HIGH→set MEDIUM (model organism), correctness VERIFIED.
+  dimer/stability defect [source: PMID:36214454 "mutations in the phosphomannomutase gene PMM2, which affect protein N-linked"]. relevance HIGH→set MEDIUM (model organism), correctness VERIFIED.
 - **PMID:40572562** — Hay Mele et al. 2025, Molecules, "In Silico Analysis of Phosphomannomutase-2
   Dimer Interface Stability and Heterodimerization with Phosphomannomutase-1." Supports the obligate
   homodimer quaternary structure and the catalytic (R141H) vs interface (F119L) defect distinction
-  [PMID:40572562 "Structurally, PMM2 functions as an obligate homodimer"]; Man-1-P pivotal for
+  [source: PMID:40572562 "Structurally, PMM2 functions as an obligate homodimer"]; Man-1-P pivotal for
   GDP-mannose/Dol-P-Man synthesis. relevance HIGH, correctness VERIFIED.
 - **PMID:37257447** — Radenkovic et al. 2023, Cell Reports Medicine, "Tracer metabolomics reveals
   the role of aldose reductase in glycosylation." Confirms PMM2 deficiency depletes GDP-mannose
-  [PMID:37257447 "caused by PMM2 deficiency, presents with depleted GDP-mannose and abnormal"] and
+  [source: PMID:37257447 "caused by PMM2 deficiency, presents with depleted GDP-mannose and abnormal"] and
   explicitly states PMM2 is not directly involved in polyol metabolism. relevance MEDIUM,
   correctness VERIFIED.
 

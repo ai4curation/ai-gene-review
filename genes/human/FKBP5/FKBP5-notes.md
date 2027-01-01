@@ -4,18 +4,15 @@ UniProt: Q13451. EC 5.2.1.8 (peptidyl-prolyl cis-trans isomerase). Two FKBP-type
 domains + three TPR repeats. Two isoforms (Q13451-1 displayed; -2 = VSP_044820/VSP_044821).
 
 ## Core biology (well-established)
-- Immunophilin with PPIase + co-chaperone activities [PMID:11350175; uniprot "Immunophilin
-  protein with PPIase and co-chaperone activities"]. PPIase directly demonstrated (IDA PMID:11350175);
+- Immunophilin with PPIase + co-chaperone activities [source: file:human/FKBP5/FKBP5-uniprot.txt "Immunophilin protein with PPIase and co-chaperone activities"] (uniprot) (PMID:11350175). PPIase directly demonstrated (IDA PMID:11350175);
   EC 5.2.1.8; inhibited by FK506 and rapamycin.
 - Component of unligated steroid receptor heterocomplexes via HSP90; maintains complex in
-  cytoplasm when unliganded [uniprot "Component of unligated steroid receptors heterocomplexes...
-  maintaining the complex into the cytoplasm when unliganded"]. NEGATIVE regulator of GR/PR
+  cytoplasm when unliganded [source: file:human/FKBP5/FKBP5-uniprot.txt "Component of unligated steroid receptors heterocomplexes... maintaining the complex into the cytoplasm when unliganded"] (uniprot). NEGATIVE regulator of GR/PR
   (contrast FKBP4/FKBP52 positive). Upon ligand binding FKBP5 dissociates and FKBP4 takes its
-  place [uniprot "Upon ligand binding dissociates from the complex and FKBP4 takes its place"].
+  place [source: file:human/FKBP5/FKBP5-uniprot.txt "Upon ligand binding dissociates from the complex and FKBP4 takes its place"] (uniprot).
 - Part of heteromultimeric cytoplasmic complex with HSP90AA1, HSPA1A/B and steroid receptors.
 - Regulator of Akt/AKT1: scaffolds AKT1-PHLPP1 to enhance AKT1 dephosphorylation -> negative
-  regulation of PI3K/AKT signaling [PMID:28147277, PMID:28363942; uniprot "Acts as a regulator
-  of Akt/AKT1 activity by promoting the interaction between Akt/AKT1 and PHLPP1"]. This is the
+  regulation of PI3K/AKT signaling [source: file:human/FKBP5/FKBP5-uniprot.txt "Acts as a regulator of Akt/AKT1 activity by promoting the interaction between Akt/AKT1 and PHLPP1"] (uniprot) (PMID:28147277) (PMID:28363942). This is the
   basis for GO:0030674 adaptor activity (IDA) and GO:0051898 neg reg PI3K/AKT (IDA).
 - IKK assembly: interacts with IKBKE/IKBKB, facilitates IKK complex assembly, NF-kB activation,
   IFN production [PMID:26101251, PMID:31434731].

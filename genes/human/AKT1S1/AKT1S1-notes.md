@@ -3,9 +3,9 @@
 ## 2026-10-04: PAINT/affinage review
 
 PRAS40 is a well-characterized substrate-competitive inhibitor of mTORC1.
-- **Mechanism:** [PMID:17510057 "We, therefore, propose that PRAS40 regulates mTORC1 kinase activity by functioning as a direct inhibitor of substrate binding."]
-- **Structure:** [PMID:29236692 "reveals PRAS40 inhibits both substrate-recruitment sites"]
-- **Release by insulin:** [PMID:17386266 "Insulin stimulates Akt/PKB-mediated phosphorylation of PRAS40, which prevents its inhibition of mTORC1 in cells and in vitro."]
+- **Mechanism:** [source: PMID:17510057 "We, therefore, propose that PRAS40 regulates mTORC1 kinase activity by functioning as a direct inhibitor of substrate binding."]
+- **Structure:** [source: PMID:29236692 "reveals PRAS40 inhibits both substrate-recruitment sites"]
+- **Release by insulin:** [source: PMID:17386266 "Insulin stimulates Akt/PKB-mediated phosphorylation of PRAS40, which prevents its inhibition of mTORC1 in cells and in vitro."]
 - **Affinage:** an accurate summary.
 - **Stale record:** PMID:17386266 was in the old record format and was re-fetched.
 

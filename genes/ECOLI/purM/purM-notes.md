@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylformylglycinamidine cyclo-ligase activity (GO:0004641):
-  [PMID:3530323 "AIR synthetase has been shown to catalyze the transfer of the formyl oxygen of [18O]formylglycinamide ribonucleotide to Pi."]
+  [source: PMID:3530323 "AIR synthetase has been shown to catalyze the transfer of the formyl oxygen of [18O]formylglycinamide ribonucleotide to Pi."]
 
 ### Decisions other than ACCEPT
 

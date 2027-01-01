@@ -25,3 +25,13 @@ All 13 original rows and their non-review payloads were compared against the pre
 ## 2026-10-26 — source-specific PR #5569 follow-up
 
 Corrected three authored NCBI Gene:838046 identifier spacings. No source quotations, protein identity, activity inference or annotation actions changed.
+
+
+## 2026-12-13 — High-Phylogenetic-Distance IBA Audit (Batch N)
+
+- Generated `At1g14810-phylo.yaml` (`PTHR46278`, LUCA root `PTN000019341`, 99 leaves across 3 subfamilies).
+- `At1g14810` (`Q8VYI4`, `PTN008198098`, `PTHR46278:SF2`) sits 19 steps below `PTN000019341` across endosymbiotic horizontal-transfer node `PTN008706295` (path length 1.485), outside the bacterial seed branch `PTN008706303`.
+- Added `propagation_review` (`NO_FAILURE_CORE`) and verbatim `PMID:22303247` / `At1g14810-phylo.yaml` quotes on all 3 `IBA` rows:
+  - `GO:0004073` (`aspartate-semialdehyde dehydrogenase (NADP+) activity`): 5 bacterial seeds across `SF2` (*M. tuberculosis* `P9WNX5` at 44.2% identity, *V. cholerae* `asd2`/`VC_2107` `P23247` at 44.7% identity) and `SF4` (*E. coli* `P0A9Q9` at 26.9% identity), directly confirmed on recombinant `At1g14810` (`PMID:11812229`, `PMID:22303247`).
+  - `GO:0009085` (`L-lysine biosynthetic process`): single bacterial seed `UniProtKB:P9WNX5` (*M. tuberculosis* Asd, 44.2% identity); holds because land plants synthesize L-lysine via the plastid diaminopimelate pathway.
+  - `GO:0009090` (`L-homoserine biosynthetic process`): single cross-subfamily bacterial seed `UniProtKB:P0A9Q9` (*E. coli* Asd, 26.9% identity); holds because plastid aspartate 4-semialdehyde directly feeds homoserine dehydrogenases `AK-HSDH1`/`AK-HSDH2`.

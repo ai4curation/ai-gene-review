@@ -3,15 +3,14 @@
 UniProt Q9UHD2, 729 aa. Non-canonical IKK-related serine/threonine kinase. Domain architecture:
 N-terminal protein kinase domain, a ubiquitin-like domain (ULD), a scaffold/dimerization domain,
 and a C-terminal coiled-coil region mediating homodimerization
-[file:human/TBK1/TBK1-uniprot.txt "and a C-terminal coiled-coil region mediating homodimerization"].
-Cytoplasmic [file:human/TBK1/TBK1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Activated by
+[source: file:human/TBK1/TBK1-uniprot.txt "and a C-terminal coiled-coil region mediating homodimerization"].
+Cytoplasmic [source: file:human/TBK1/TBK1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"]. Activated by
 trans-autophosphorylation at Ser172. Ubiquitous, higher in testis.
 
 ## Core molecular function: protein Ser/Thr kinase
 
 Extensively documented IDA/EXP protein serine/threonine kinase activity (GO:0004674, GO:0106310,
-GO:0004672). [file:human/TBK1/TBK1-uniprot.txt "Serine/threonine kinase that plays an essential
-role in regulating inflammatory responses to foreign agents"]. ATP binding (GO:0005524) is part of
+GO:0004672). [source: file:human/TBK1/TBK1-uniprot.txt "Serine/threonine kinase that plays an essential role in regulating inflammatory responses to foreign agents"]. ATP binding (GO:0005524) is part of
 the catalytic mechanism. This is the unambiguous core MF — ACCEPT all kinase-activity and ATP-binding
 annotations (collapse redundant evidence; the EXP/IDA ones are the strongest).
 
@@ -19,10 +18,7 @@ annotations (collapse redundant evidence; the EXP/IDA ones are the strongest).
 
 TBK1 phosphorylates the innate adaptor proteins MAVS, STING1 (TMEM173), and TICAM1/TRIF on their
 pLxIS motif, recruiting and then phosphorylating IRF3 (and IRF7), driving IFN-alpha/IFN-beta
-[file:human/TBK1/TBK1-uniprot.txt "acts by first phosphorylating innate adapter proteins MAVS, STING1
-and TICAM1 on their pLxIS motif, leading to recruitment of IRF3, thereby licensing IRF3 for
-phosphorylation by TBK1"]. [PMID:25636800 "Phosphorylation of innate immune adaptor proteins MAVS,
-STING, and TRIF induces IRF3 activation"]. [PMID:14703513] Ser-386 of IRF3 (IDA kinase activity +
+[source: file:human/TBK1/TBK1-uniprot.txt "acts by first phosphorylating innate adapter proteins MAVS, STING1 and TICAM1 on their pLxIS motif, leading to recruitment of IRF3, thereby licensing IRF3 for phosphorylation by TBK1"]. "Phosphorylation of innate immune adaptor proteins MAVS, STING, and TRIF induces IRF3 activation" (PMID:25636800). [PMID:14703513] Ser-386 of IRF3 (IDA kinase activity +
 antiviral innate immune response + positive regulation of type I IFN production). [PMID:22394562]
 STING specifies IRF3 phosphorylation by TBK1 in the cytosolic DNA pathway. cGAS/STING signaling
 (GO:0140896, TAS). Core: ACCEPT antiviral innate immune response (GO:0140374), positive regulation
@@ -32,13 +28,10 @@ of type I IFN production (GO:0032481), positive regulation of IFN-alpha/IFN-beta
 ## Core BP 2: selective autophagy / mitophagy / xenophagy via autophagy-receptor phosphorylation
 
 TBK1 phosphorylates OPTN/optineurin on Ser177, enhancing LC3 binding and antibacterial autophagy
-[PMID:21617041 "The protein kinase TANK binding kinase 1 (TBK1) phosphorylated optineurin on
-serine-177, enhancing LC3 binding affinity and autophagic clearance of cytosolic Salmonella"].
-[PMID:27035970 "Phosphorylation of OPTN by TBK1 enhances its binding to Ub chains and promotes
-selective autophagy of damaged mitochondria"] — mitophagy via OPTN/NDP52/TAX1BP1/SQSTM1.
+[source: PMID:21617041 "The protein kinase TANK binding kinase 1 (TBK1) phosphorylated optineurin on serine-177, enhancing LC3 binding affinity and autophagic clearance of cytosolic Salmonella"].
+"Phosphorylation of OPTN by TBK1 enhances its binding to Ub chains and promotes selective autophagy of damaged mitochondria" (PMID:27035970) — mitophagy via OPTN/NDP52/TAX1BP1/SQSTM1.
 TBK1 phosphorylates SMCR8 (C9orf72-SMCR8 complex) promoting autophagosome maturation
-[file:human/TBK1/TBK1-uniprot.txt "Phosphorylates SMCR8 component of the C9orf72-SMCR8 complex,
-promoting autophagosome maturation"]. Phosphorylates ATG8s MAP1LC3C and GABARAPL2 to prevent
+[source: file:human/TBK1/TBK1-uniprot.txt "Phosphorylates SMCR8 component of the C9orf72-SMCR8 complex, promoting autophagosome maturation"]. Phosphorylates ATG8s MAP1LC3C and GABARAPL2 to prevent
 delipidation [PMID:31709703]. [PMID:22921120] autophagy-mediated antimicrobial defense / autophagosome
 maturation. [PMID:28871090] TRIM23-mediated virus-induced autophagy via TBK1. Core: ACCEPT
 positive regulation of macroautophagy (GO:0016239), positive regulation of autophagy (GO:0010508),
@@ -47,8 +40,7 @@ positive regulation of xenophagy (GO:1904417), macroautophagy (GO:0016236).
 ## Core BP 3: NF-kappaB activation (the original "TANK-binding kinase")
 
 Original identification as IKK-related kinase activating NF-kappaB via a TRAF2-TANK-TBK1 complex
-[PMID:10581243 "NF-kappaB activation by a signaling complex containing TRAF2, TANK and TBK1, a novel
-IKK-related kinase"]. [PMID:10783893 "NAK is an IkappaB kinase-activating kinase"]. Under particular
+"NF-kappaB activation by a signaling complex containing TRAF2, TANK and TBK1, a novel IKK-related kinase" (PMID:10581243). "NAK is an IkappaB kinase-activating kinase" (PMID:10783893). Under particular
 conditions TBK1 phosphorylates NFKBIA, IKBKB, or RELA. [PMID:12761501] IEP positive regulation of
 canonical NF-kappaB. canonical NF-kappaB signal transduction (GO:0007249, TAS). These are real
 but more context-specific than the dominant IRF3/IFN and autophagy axes; treat NF-kappaB BP terms as

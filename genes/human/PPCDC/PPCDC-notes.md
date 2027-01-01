@@ -25,7 +25,7 @@ Source of record: `genes/human/PPCDC/PPCDC-uniprot.txt` (authoritative).
   "phosphopantothenoylcysteine decarboxylase complex" (GO:0071513) in human is the homotrimer; in
   *Saccharomyces* it is a heterotrimer (Cab3/Hal3/Vhs3) — see GO:0071513 definition and PMID:26514574.
 - **Active site.** Cys-173 is the proton donor / active-site acid [ACT_SITE 173,
-  ECO:0000305|PubMed:15581364]; C173S abolishes activity [MUTAGEN 173: "C->S: Loss of activity."].
+  ECO:0000305|PubMed:15581364]; C173S abolishes activity [source: file:human/PPCDC/PPCDC-uniprot.txt "C->S: Loss of activity."] (MUTAGEN 173).
 - **Location.** Cytosolic (Reactome R-HSA-196840: "PPCDC is cytosolic and exists as a homotrimer,
   binding one FMN cofactor per subunit"). No signal peptide / TM in the UniProt feature table despite
   historical annotation as a "secreted/transmembrane" candidate in the SPDI cDNA screen (PubMed:12975309).

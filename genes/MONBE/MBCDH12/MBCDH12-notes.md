@@ -15,9 +15,9 @@ together with the S. rosetta cadherins PTSG_05882, PTSG_06458 and PTSG_11235.
   residue(s)" caution.
 - No PF01049 (Cadherin_C).
 - *M. brevicollis* is strictly unicellular
-  [PMID:18273011 "Although M. brevicollis is strictly unicellular, other choanoflagellates facultatively form colonies"].
+  [source: PMID:18273011 "Although M. brevicollis is strictly unicellular, other choanoflagellates facultatively form colonies"].
   It has at least 23 cadherin genes
-  [PMID:18273011 "At least 23 M. brevicollis genes encode one or more cadherin domains"].
+  [source: PMID:18273011 "At least 23 M. brevicollis genes encode one or more cadherin domains"].
 - The MBCDH names come from Abedin & King 2008 (PMID:18276888). Only the abstract is cached,
   so the paper's description of MBCDH12 could not be read.
 

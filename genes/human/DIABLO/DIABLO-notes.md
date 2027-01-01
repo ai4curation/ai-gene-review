@@ -9,13 +9,10 @@
   ubiquitin-ligase enzyme. The founding SMAC and DIABLO papers identify a
   mitochondrial protein that is released to the cytosol during apoptosis and
   promotes caspase activation by binding IAPs and removing their inhibitory
-  activity [PMID:10929711, "Smac promotes caspase-9 activation by binding to
-  inhibitor of apoptosis proteins"; PMID:10929712, "DIABLO may promote
-  apoptosis by binding to IAPs and preventing them from inhibiting caspases"].
+  activity [source: PMID:10929711 "Smac promotes caspase-9 activation by binding to inhibitor of apoptosis proteins"] [source: PMID:10929712 "DIABLO may promote apoptosis by binding to IAPs and preventing them from inhibiting caspases"].
 - The molecular surface is the processed N terminus. Structural work showed
   that the SMAC AVPI motif engages IAP BIR grooves and that SMAC dimerization is
-  required for strong apoptotic activity [PMID:10972280, "the amino-terminal
-  four residues of Smac/DIABLO are indispensable for its function"]. PARL
+  required for strong apoptotic activity [source: PMID:10972280 "the amino-terminal amino acids of Smac/DIABLO are indispensable for its function"]. PARL
   cleavage in mitochondria generates the mature N-terminal IAP-binding motif;
   loss of PARL maturation leaves SMAC unable to bind XIAP, while cytosolic
   cleaved SMAC rescues apoptosis in PARL-deficient cells [PMID:28288130].

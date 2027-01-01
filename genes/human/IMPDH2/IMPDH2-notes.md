@@ -20,8 +20,7 @@ is a validated drug target.
   pathway; XMP from IMP: step 1/1" [file:human/IMPDH2/IMPDH2-uniprot.txt].
 - Kinetics and isozyme comparison. Type II Km(IMP)=9.3 uM, Km(NAD)=32 uM; both type I and
   II are tetramers; product-inhibited by XMP and NADH; MPA inhibits type II with ~4.8-fold
-  lower Ki than type I [PMID:7903306 "with Km values of 18 and / 9.3 microM, respectively,
-  for IMP, and 46 and 32 microM"; "Both recombinant isoforms were / tetramers"].
+  lower Ki than type I [source: PMID:7903306 "with Km values of 18 and / 9.3 microM, respectively, for IMP, and 46 and 32 microM"] [source: PMID:7903306 "Both recombinant isoforms were / tetramers"].
 - Inhibitor binding. Recombinant type I/II purified from E. coli; MPA is a potent
   tight-binding uncompetitive inhibitor (Ki 11 and 6 nM); mizoribine-5'-monophosphate a
   competitive inhibitor [PMID:7763314].

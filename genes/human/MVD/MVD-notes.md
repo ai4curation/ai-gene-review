@@ -8,26 +8,26 @@ MVD catalyses the final step of the mevalonate (MVA) pathway: the ATP-dependent
 decarboxylation of (R)-5-diphosphomevalonate (mevalonate-5-diphosphate) to isopentenyl
 diphosphate (IPP) + CO2 (+ ADP + Pi). EC 4.1.1.33; RHEA:23732.
 
-- [file:human/MVD/MVD-uniprot.txt "Catalyzes the ATP dependent decarboxylation of (R)-5-diphosphomevalonate to form isopentenyl diphosphate (IPP)"]
-- [PMID:18823933 "Mevalonate diphosphate decarboxyase (MDD1; EC 4.1.1.33) catalyzes the ATP dependent decarboxylation of mevalonate 5-diphosphate (MVAPP) to form isopentenyl 5-diphosphate"]
+- [source: file:human/MVD/MVD-uniprot.txt "Catalyzes the ATP dependent decarboxylation of (R)-5-diphosphomevalonate to form isopentenyl diphosphate (IPP)"]
+- [source: PMID:18823933 "Mevalonate diphosphate decarboxyase (MDD1; EC 4.1.1.33) catalyzes the ATP dependent decarboxylation of mevalonate 5-diphosphate (MVAPP) to form isopentenyl 5-diphosphate"]
 - Reaction (UniProt): (R)-5-diphosphomevalonate + ATP = isopentenyl diphosphate + ADP + CO2 + phosphate.
 
 IPP is the fundamental C5 isoprenoid building block; this reaction feeds sterol
 (cholesterol) and non-sterol isoprenoid biosynthesis (dolichol, ubiquinone, prenyl
 groups for protein prenylation).
-- [PMID:18823933 "The reaction is required for production of polyisoprenoids and sterols from acetyl-CoA."]
+- [source: PMID:18823933 "The reaction is required for production of polyisoprenoids and sterols from acetyl-CoA."]
 
 ## Structure / family
 
-- GHMP kinase superfamily member. [PMID:18823933 "MDD is a member of the GHMP kinase (galactokinase, homoserine kinase, mevalonate kinase, phosphomevalonate kinase) family of proteins."]
-- Homodimer of ~43-kDa subunits. [PMID:8626466 "The recombinant human enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg."] Also UniProt SUBUNIT: Homodimer.
-- Crystal structure 3D4J (2.4 Å); R161 and N17 are active-site residues important for binding/orientation of mevalonate diphosphate. R161Q ~1000-fold loss of activity. [PMID:18823933 "R161Q exhibits a approximately 1000-fold diminution in specific activity"]
-- ATP-binding (KW: ATP-binding; Nucleotide-binding). [file:human/MVD/MVD-uniprot.txt "F:ATP binding; IEA:UniProtKB-KW"]
+- GHMP kinase superfamily member. [source: PMID:18823933 "MDD is a member of the GHMP kinase (galactokinase, homoserine kinase, mevalonate kinase, phosphomevalonate kinase) family of proteins."]
+- Homodimer of ~43-kDa subunits. [source: PMID:8626466 "The recombinant human enzyme is a homodimer of 43-kDa subunits with a specific activity of 2.4 units/mg."] Also UniProt SUBUNIT: Homodimer.
+- Crystal structure 3D4J (2.4 Å); R161 and N17 are active-site residues important for binding/orientation of mevalonate diphosphate. R161Q ~1000-fold loss of activity. [source: PMID:18823933 "R161Q exhibits a approximately 1000-fold diminution in specific activity"]
+- ATP-binding (KW: ATP-binding; Nucleotide-binding). [file:human/MVD/MVD-uniprot.txt: F:ATP binding; IEA:UniProtKB-KW]
 
 ## Localization
 
 - Cytosolic. Earlier claims of peroxisomal targeting were refuted.
-- [PMID:14972328 "We found a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase ... but no indication for a peroxisomal localization."]
+- [source: PMID:14972328 "We found a cytosolic localization for both endogenous human mevalonate pyrophosphate decarboxylase ... but no indication for a peroxisomal localization."]
 - UniProt CAUTION: "Was originally thought to be located in the peroxisome (PubMed:11108725). However, was later shown to be cytosolic (PubMed:14972328)."
 - GOA carries a NOT located_in peroxisome (IDA, PMID:14972328) — consistent.
 
@@ -36,7 +36,7 @@ groups for protein prenylation).
 - Porokeratosis 7, multiple types (POROK7; MIM:614714), a disorder of faulty
   keratinization (cornoid lamella). MVD and MVK are the principal porokeratosis genes.
   Many POROK7 missense variants; R161Q abolishes decarboxylase activity.
-  [PMID:26202976 — "Genomic variations of the mevalonate pathway in porokeratosis"]
+  "Genomic variations of the mevalonate pathway in porokeratosis" (PMID:26202976)
   (variant paper; also UniProt DISEASE + VARIANT annotations)
 
 ## Notes on specific annotations

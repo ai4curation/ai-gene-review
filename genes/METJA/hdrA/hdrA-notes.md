@@ -28,26 +28,14 @@ PMID:20534465 (full text), PMID:28818947 (abstract only).
 
 - In hydrogenotrophic methanogens the cytoplasmic MvhADG/HdrABC complex couples the
   endergonic reduction of ferredoxin with H2 to the exergonic reduction of CoM-S-S-CoB
-  [PMID:21262829 "the purified complex from Methanothermobacter marburgensis catalyzes the
-  CoM-S-S-CoB-dependent reduction of ferredoxin with H 2"; "Per mole CoM-S-S-CoB added, 1 mol
-  of ferredoxin (Fd) was reduced, indicating an electron bifurcation coupling mechanism"].
-- FAD is required and HdrA is the proposed bifurcation site [PMID:21262829 "Purification was
-  performed in the presence of FAD, which was essential for activity recovery."; "it is
-  reasonable to assume that electron bifurcation is flavin based and that therefore the FAD
-  harboring subunit HdrA is the site of electron bifurcation in the MvhADG/HdrABC complex"].
-- The disulfide is cleaved at HdrB, not HdrA [PMID:28818947 "the heterodisulfide is clamped
-  between the two noncubane [4Fe-4S] clusters and homolytically cleaved"; HdrB carries
-  these clusters]. PMID:20534465: "The β subunits were used for purification as this subunit
+  [source: PMID:21262829 "the purified complex from Methanothermobacter marburgensis catalyzes the CoM-S-S-CoB-dependent reduction of ferredoxin with H 2"] [source: PMID:21262829 "Per mole CoM-S-S-CoB added, 1 mol of ferredoxin (Fd) was reduced, indicating an electron bifurcation coupling mechanism"].
+- FAD is required and HdrA is the proposed bifurcation site [source: PMID:21262829 "Purification was performed in the presence of FAD, which was essential for activity recovery."] [source: PMID:21262829 "It is thus reasonable to assume that electron bifurcation is flavin based and that therefore the FAD harboring subunit HdrA is the site of electron bifurcation in the MvhADG/HdrABC complex."].
+- The disulfide is cleaved at HdrB, not HdrA [source: PMID:28818947 "the heterodisulfide is clamped between the two noncubane [4Fe-4S] clusters and homolytically cleaved"] (HdrB carries these clusters). PMID:20534465: "The β subunits were used for purification as this subunit
   has been demonstrated to contain the active site for heterodisulfide reduction".
 - Methanococcales: Hdr forms a supercomplex with Vhu hydrogenase, Fdh and Fwd
-  [PMID:20534465 "We identify a protein complex from the hydrogenotrophic methanogen,
-  Methanococcus maripaludis , that contains heterodisulfide reductase, formylmethanofuran
-  dehydrogenase, F 420 -nonreducing hydrogenase, and formate dehydrogenase."]. Selenocysteine
-  (HdrAu) and cysteine (HdrAc) forms of HdrA exist in M. maripaludis [PMID:20534465 "In the
-  case of the F 420 -nonreducing hydrogenase and HdrA, the two forms of the enzyme contain
-  selenocysteine (Vhu and HdrA u ) or cysteine (Vhc and HdrA c )."].
-- Hydrogenotrophs lack methanophenazine [PMID:20534465 "all other methanogens (the
-  hydrogenotrophic methanogens) lack methanophenazine and cytochromes, have a cytoplasmic Hdr"].
+  [source: PMID:20534465 "We identify a protein complex from the hydrogenotrophic methanogen, Methanococcus maripaludis , that contains heterodisulfide reductase, formylmethanofuran dehydrogenase, F 420 -nonreducing hydrogenase, and formate dehydrogenase."]. Selenocysteine
+  (HdrAu) and cysteine (HdrAc) forms of HdrA exist in M. maripaludis [source: PMID:20534465 "In the case of the F 420 -nonreducing hydrogenase and HdrA, the two forms of the enzyme contain selenocysteine (Vhu and HdrA u ) or cysteine (Vhc and HdrA c )."].
+- Hydrogenotrophs lack methanophenazine [source: PMID:20534465 "all other methanogens (the hydrogenotrophic methanogens) lack methanophenazine and cytochromes, have a cytoplasmic Hdr"].
 
 ## GO term findings (OLS)
 

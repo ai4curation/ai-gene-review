@@ -15,8 +15,7 @@ grounded in UniProt (`CYP11A1-uniprot.txt`), seeded GOA, and cached publications
 - Receives electrons from NADPH via the mitochondrial ferredoxin system: adrenodoxin
   reductase (FDXR) + adrenodoxin/ferredoxin (FDX1/FDX2). Crystal structure of the
   CYP11A1–Adx complex resolves the electron-transfer geometry (2Fe-2S cluster 17.4 Å
-  from heme iron). [PMID:21636783 "the [2Fe-2S] cluster of Adx is positioned 17.4 Å away
-  from the heme iron of CYP11A1"]
+  from heme iron). [source: PMID:21636783 "the [2Fe-2S] cluster of Adx is positioned 17.4 Å away from the heme iron of CYP11A1"]
 - Cofactor: heme (axial Cys462 thiolate ligand, per UniProt BINDING feature and PDB
   3N9Y/3N9Z/3NA0/3NA1). Iron-ion binding = heme iron.
 - Localization: mitochondrion inner membrane, matrix-facing (peripheral membrane

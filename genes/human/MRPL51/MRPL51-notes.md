@@ -1,0 +1,29 @@
+# MRPL51 annotation decisions
+
+## From intact particle to large subunit
+
+Suzuki et al. identified bMRP-64 in the intact bovine particle and used the sequence to identify the human and mouse cDNAs. They explicitly left the subunit open. “We have not yet determined to which subunits these three new proteins belong.” [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/)
+
+Koc et al. subsequently identified this protein in a purified 39S preparation. Table I lists “MRP-L51 New MRP64 11.4 15.1 This study”; Table II assigns three peptides to MRP-L51. The mouse and bovine rows citing the earlier 55S study have a shared experimental source. [PMID:11551941](https://pubmed.ncbi.nlm.nih.gov/11551941/) · [PMID:11402041](https://pubmed.ncbi.nlm.nih.gov/11402041/)
+
+The human large-subunit and intact-ribosome structures both map Q4U2R6 to chain i. In 7QI4, Arg75 contacts the phosphate of 16S rRNA U1766 (polymer position 96), while Asn65 contacts uL4m Lys272. “We present a 2.2 Å resolution structure of human mitoribosome together with validated mitoribosomal RNA (rRNA) modifications, including aminoacylated CP-tRNAVal.” [PMID:38769321](https://pubmed.ncbi.nlm.nih.gov/38769321/) · [Measured contacts](MRPL51-bioinformatics/structure.tsv) · [Accession-to-entity assignments](MRPL51-bioinformatics/records.tsv)
+
+The independent mouse 9HCG coordinates contain 97 ordered residues of Q9CPY1. Mouse mL51 makes 71 residue–nucleotide pairs with 16S rRNA and 60 residue pairs with uL4m within 4 Å. “Structural analysis by cryo-electron microscopy demonstrated that SAM-dependent methylation is required for peptidyl transferase centre formation during mitoribosome assembly.” [PMID:40562754](https://pubmed.ncbi.nlm.nih.gov/40562754/) · [Mouse structure measurements](MRPL51-bioinformatics/structure.tsv)
+
+## Species and location
+
+Haque et al. used recombinant human OXA1L with bovine mitochondrial ribosomes. “Bovine mitochondria, mitochondrial 55 S ribosomes and ribosomal subunits (28 S and 39 S) were prepared as described previously (18).” [PMID:20601428](https://pubmed.ncbi.nlm.nih.gov/20601428/) Table 1 gives “MRPL51 MFIDDLHNLNKR 51 758.0 1514.0”. The measured peptide carries bovine Ile104; human mL51 has Ala104. [Accession-specific sequences](MRPL51-bioinformatics/orthologs.tsv) · [PMID:20601428](https://pubmed.ncbi.nlm.nih.gov/20601428/)
+
+MitoCarta3.0 assigns canonical Q4U2R6 to the matrix. “We now include manually curated annotations of sub-mitochondrial localization (matrix, inner membrane, intermembrane space, outer membrane) as well as assignment to 149 hierarchical 'MitoPathways' spanning seven broad functional categories relevant to mitochondria.” [PMID:33174596](https://pubmed.ncbi.nlm.nih.gov/33174596/) The accepted 39S term entails matrix localization through the mitochondrial ribosome. Reactome carries the complex’s inner-membrane compartment onto the mL51 participant. MitoCoP gives the canonical group an ambiguous membrane classification. [Inventory rows](MRPL51-bioinformatics/inventories.tsv) · [QuickGO relations](MRPL51-bioinformatics/matrix_location.tsv) · [Reactome participant paths](MRPL51-bioinformatics/participants.tsv)
+
+Morgenstern et al. distinguish group-level measurements from a gene-level mitochondrial inventory. “We classified >8,000 proteins in mitochondrial preparations of human cells and defined a mitochondrial high-confidence proteome of >1,100 proteins (MitoCoP).” [PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/). Two shorter human products share MitoCoP group 44. They begin at residue 53 of canonical mL51, downstream of the known rRNA and uL4m contacts at residues 32–52. Their incorporation into the 39S subunit remains unresolved. [Product alignments](MRPL51-bioinformatics/records.tsv) · [MitoCoP Table S1 rows 674–675](MRPL51-bioinformatics/inventories.tsv) · [Human N-terminal contacts](MRPL51-bioinformatics/structure.tsv)
+
+## Cell perturbations
+
+The oxygen-glucose deprivation study used a human neuroblastoma model. “Therefore, in the research, we subjected SK-N-BE(2) cells to oxygen-glucose deprivation/reperfusion (OGDR) insult and performed a pooled genome-wide CRISPR (clustered regularly interspaced short palindromic repeats)/Cas9 (CRISPR-associated protein 9) knockout screen to discover new potential therapeutic targets for cerebral ischaemia-reperfusion injury.” [PMID:32618081](https://pubmed.ncbi.nlm.nih.gov/32618081/) “We observed a significant increase in cell viability and a significant decrease in apoptosis during OGDR insult following knockdown of MRPL19, MRPL32, MRPL52 and MRPL51, but the effect of knockdown of MRPL55, MRPL22 and MRPS21 was not significant (Figure 4).” [PMID:32618081](https://pubmed.ncbi.nlm.nih.gov/32618081/)
+
+The lung adenocarcinoma studies measured cell phenotypes after changing MRPL51 expression. “Compared to the negative control, MRPL51 knockdown decreased N-cadherin and vimentin expression but increased E-cadherin expression in A549 and Calu-3 cells.” [PMID:37323822](https://pubmed.ncbi.nlm.nih.gov/37323822/) “The A549 LUAD cell line was selected, and MRPL51 expression was modulate, with overexpression and CRISPR/Cas9 lentiviral vectors being used for interference.” [PMID:41158381](https://pubmed.ncbi.nlm.nih.gov/41158381/) “Conversely, overexpression of MRPL51 modestly enhanced the proliferative capacity of LUAD cells.” [PMID:41158381](https://pubmed.ncbi.nlm.nih.gov/41158381/)
+
+## Nomenclature
+
+Human mL51 (Q4U2R6) and mL64 (GADD45GIP1) are different proteins in 7QI4. In budding yeast, the symbol MRPL51 denotes mL43 in 3J6B. “We have solved the structure of the yeast mitoribosomal large subunit using single-particle cryo-electron microscopy.” [PMID:24675956](https://pubmed.ncbi.nlm.nih.gov/24675956/) · [Protein and chain assignments](MRPL51-bioinformatics/records.tsv)

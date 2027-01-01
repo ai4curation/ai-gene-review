@@ -99,7 +99,7 @@ ESA1 is the catalytic subunit of the NuA4 (Nucleosome Acetyltransferase of H4) h
 
 **Supporting Evidence:**
 - PMID:10487762: "essential transcription adaptor/histone H4 acetyltransferase complex"
-- PMID:10835360: "Activation domain-specific and general transcription stimulation by native histone acetyltransferase complexes"
+- PMID:9858608: "Activation domain-specific and general transcription stimulation by native histone acetyltransferase complexes"
 - PMID:19822662: "NuA4 lysine acetyltransferase Esa1 is targeted to coding regions and stimulates transcription elongation with Gcn5"
 
 ---
@@ -130,7 +130,7 @@ The PMID:17274630 result describing nucleosome recognition would be better captu
 
 **Supporting Evidence:**
 - PMID:10487762: "transcription adaptor/histone H4 acetyltransferase complex"
-- PMID:10835360: "Activation domain-specific and general transcription stimulation"
+- PMID:9858608: "Activation domain-specific and general transcription stimulation"
 - PMID:15175650: "Recruitment of the NuA4 complex poises the PHO5 promoter for chromatin remodeling and activation"
 
 ---
@@ -249,7 +249,7 @@ The current annotation suggests ESA1 directly performs transcription, which is i
 **Summary:** ESA1/NuA4 is predominantly a transcriptional ACTIVATOR and POSITIVE regulator. This annotation is misleading and contradicted by most literature.
 
 **Rationale:** The literature overwhelmingly documents NuA4 as a positive regulator of transcription:
-- PMID:10835360: "Activation domain-specific and general transcription stimulation"
+- PMID:9858608: "Activation domain-specific and general transcription stimulation"
 - PMID:15175650: "Recruitment of the NuA4 complex poises the PHO5 promoter for chromatin remodeling and activation"
 - PMID:19822662: "stimulates transcription elongation"
 

@@ -6,7 +6,7 @@
   ABC transmembrane type-1 domain (PS50928). NCBIfam TIGR03416
   (ABC_choXWV_perm), InterPro IPR017784 (ABC_transptr_choline_permease),
   PANTHER PTHR47737:SF1 (ProW-like glycine betaine/proline betaine permease).
-  [file:PSEAE/PA5377/PA5377-uniprot.txt "ABC_transptr_choline_permease"]
+  [source: file:PSEAE/PA5377/PA5377-uniprot.txt "ABC_transptr_choline_permease"]
 - The operon is PA5378 (CbcX, SBP, Q9HTI6), PA5377 (CbcW, permease, this entry)
   and PA5376 (CbcV, ATPase, Q9HTI8, "Probable ATP-binding component of ABC
   transporter"; UniProt REST, 2026-10-28). The task brief called PA5377
@@ -19,32 +19,32 @@
 (choline/betaine/carnitine) in P. syringae and P. aeruginosa.
 - PA14 transposon mutants in each cbc gene, including PA5377, fail to grow on
   choline, betaine and carnitine as sole carbon sources:
-  [PMID:19919675 "The PA5376::tn, PA5377::tn and PA5378::tn mutants all failed to grow on choline (Fig. 3A) and betaine (Fig. S2) as sole C sources"]
-  [PMID:19919675 "These transposon mutants also failed to grow on L-carnitine (Fig. S2), suggesting that carnitine is an additional substrate for this transporter."]
+  [source: PMID:19919675 "The PA5376::tn, PA5377::tn and PA5378::tn mutants all failed to grow on choline (Fig. 3A) and betaine (Fig. S2) as sole C sources"]
+  [source: PMID:19919675 "These transposon mutants also failed to grow on L-carnitine (Fig. S2), suggesting that carnitine is an additional substrate for this transporter."]
 - Choline uptake by the PA14 cbc mutants is complemented by PAO1 cbcXWV:
-  [PMID:19919675 "the deficiencies in choline uptake by PA14 mutants with insertions in individual cbc loci were complemented by cbcXWV from either PAO1 or B728a"]
+  [source: PMID:19919675 "the deficiencies in choline uptake by PA14 mutants with insertions in individual cbc loci were complemented by cbcXWV from either PAO1 or B728a"]
 - PAO1 CbcXWV in E. coli MKH13 takes up choline and betaine but not carnitine:
-  [PMID:19919675 "Interestingly, cells of MKH13 transformed with pME6041 expressing cbcXWV from PAO1, pCbcPAO1, accumulated choline and betaine but little to no carnitine."]
+  [source: PMID:19919675 "Interestingly, cells of MKH13 transformed with pME6041 expressing cbcXWV from PAO1, pCbcPAO1, accumulated choline and betaine but little to no carnitine."]
 - Carnitine needs the separately encoded SBP CaiX (PA5388). The PAO1 core
   CbcWV alone restored carnitine uptake in a P. syringae host that has CaiX:
-  [PMID:19919675 "A plasmid expressing only the core transporter, pNcbcWV, was constructed by deleting cbcX from pNcb-cXWV; it restored carnitine uptake to BT (Fig. 5), consistent with an association between the native CaiX SBP and the core transporter."]
-  [PMID:19919675 "These findings provide compelling evidence that Psyr_2916 and PA5388, hereafter referred to as CaiX, enable Cbc-mediated carnitine uptake in P. syringae and P. aeruginosa respectively."]
+  [source: PMID:19919675 "A plasmid expressing only the core transporter, pNcbcWV, was constructed by deleting cbcX from pNcb-cXWV; it restored carnitine uptake to BT (Fig. 5), consistent with an association between the native CaiX SBP and the core transporter."]
+  [source: PMID:19919675 "These findings provide compelling evidence that Psyr_2916 and PA5388, hereafter referred to as CaiX, enable Cbc-mediated carnitine uptake in P. syringae and P. aeruginosa respectively."]
 - Substrate specificity sits in the SBPs (CbcX choline > betaine; BetX
   betaine; CaiX carnitine), not in the core CbcWV. P. syringae DC3000 has a
   98-100% identical Cbc core but no caiX, and does not take up carnitine:
-  [PMID:19919675 "yet B728a transports carnitine and DC3000 does not"]
+  [source: PMID:19919675 "yet B728a transports carnitine and DC3000 does not"]
 
 **Malek et al. 2011, PMID:21478341 (abstract only; PMC3133218 returned no
 body text).** CbcXWV is one of three choline transporters (with BetT1 and
 BetT3) supporting growth on choline. cbcXWV is induced by GbdR and glycine
-betaine. [PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."]
+betaine. [source: PMID:21478341 "BetT3 and CbcXWV, but not BetT1, were sufficient to support growth on choline."]
 The abstract does not mention carnitine or betaine uptake. The PseudoCAP rows
 citing it for carnitine transmembrane transport and glycine betaine transport
 cannot be checked against the text I can read.
 
 **Meadows et al. 2018, PMID:29517479 (abstract only, fetched).** CaiX-CbcWV
 imports carnitine and short-chain acylcarnitines:
-[PMID:29517479 "Short-chain acylcarnitines are imported by the ABC transporter CaiX-CbcWV."]
+[source: PMID:29517479 "Short-chain acylcarnitines are imported by the ABC transporter CaiX-CbcWV."]
 
 **Chen et al. 2013, PMID:23763788 (abstract only).** P. syringae
 QAC bioreporters and plant choline. The abstract does not mention sulfur
@@ -106,3 +106,28 @@ PMID:21478341.
   these compounds but does not catabolise them.
 - UNDECIDED: sulfur compound transmembrane transporter activity (PMID:23763788,
   abstract only, basis unknown).
+
+
+## 2026-11-07: conditional sulfur-cargo follow-up
+
+PA5377 is CbcW (Q9HTI7), the same 279-aa PAO1 permease reviewed under cbcW;
+CbcX is PA5378. The identical-accession duplicate has not been renamed, merged
+or deleted. The PMID23763788/GO1901682 source row is retained verbatim, with its
+review now KEEP_AS_NON_CORE. The recovered Results/Figure 5 record supports
+CosX-dependent choline-O-sulfate entry with PAO1 CbcWV in a B728a reporter host;
+PMID19919675 establishes the PAO1 construct and cbcX-deleted core provenance.
+This is conditional organic sulfur-cargo participation, not isolated CbcW
+binding, inorganic sulfate transport, purified flux or native PAO1 physiology.
+
+Full-source access is recorded at
+[file:analysis/module_audits/bacterial_l_carnitine_catabolism/round1/pseae-consultation/primary-evidence.md].
+The normal PMID23763788 cache remains abstract-only and unchanged. The old
+question about the sulfur compound and construct is answered; the remaining
+experiment concerns direct flux and native partner availability. All original
+row payloads/order/qualifiers and NEW lifecycle, other annotation judgments and
+core functions are preserved.
+
+
+## 2026-11-08 — canonical review moved to cbcW
+
+The active review for Q9HTI7 is now [cbcW](../cbcW/cbcW-ai-review.yaml). The prior review is retained under analysis/module_audits/bacterial_l_carnitine_catabolism/cbcw-consolidation-20261108/PA5377-before.yaml.txt. Raw PA5377 source records and earlier notes remain unchanged. Source-defect judgments have been incorporated into the canonical review.

@@ -12,12 +12,12 @@ abstract-only (no PMC copy).
 
 - Flavodoxin_2 fold (PF02525), PTHR10204:SF34 (NQO1-like subfamily name).
 - Quinone reductase activity of the purified P. aeruginosa orthologs
-  [PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."];
+  [source: PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."];
   overexpression gave no H2O2 protection except for WrbA and MdaB in a katA mutant
-  [PMID:25085734 "in a katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB orthologs grew significantly better than the empty plasmid control"].
-- PA4975 is named as an NQO [PMID:24915188 "Recent data have shown that PA0949, PA1204, PA2580 and PA4975, have NAD(P)H quinone oxidoreductase activities [75]."]
-  and is NQO2-like [PMID:24915188 "PA4975 is unusual in bacteria in that it shows significant sequence similarity to the human enzyme NQO2 (61% similarity)."].
-- Genomic context [PMID:17416670 "As shown in Table 2 , the contiguous PA4981-to-PA4975 genes were coordinately induced to a high level by l -arginine in the argR mutant."].
+  [source: PMID:25085734 "in a katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB orthologs grew significantly better than the empty plasmid control"].
+- PA4975 is named as an NQO [source: PMID:24915188 "Recent data have shown that PA0949, PA1204, PA2580 and PA4975, have NAD(P)H quinone oxidoreductase activities [75]."]
+  and is NQO2-like [source: PMID:24915188 "PA4975 is unusual in bacteria in that it shows significant sequence similarity to the human enzyme NQO2 (61% similarity)."].
+- Genomic context [source: PMID:17416670 "As shown in Table 2 , the contiguous PA4981-to-PA4975 genes were coordinately induced to a high level by l -arginine in the argR mutant."].
 
 ### Decisions
 
@@ -37,3 +37,9 @@ caveat, not filed: the same node carries a cytosol IBD seeded by human NQO2
 (P16083), so NQO2 orthologs, which prefer dihydronicotinamide riboside over
 NAD(P)H, sit below the NAD(P)H quinone dehydrogenase IBD. The term still holds for
 the clade as a quinone reductase, and PA4975 itself has the measured activity.
+
+
+## 2026-12-14 PANTHER 19.0 IBA phylogenetic audit
+
+- Generated `PA4975-phylo.yaml` against PANTHER 19.0 (`PTHR10204`, 71 leaves in 30 species and 3 subfamilies; `Q9HUJ0` leaf `PTN002230241` in `PTHR10204:SF34` lies 4 steps below LUCA root `PTN000024521` across bacterial duplication `PTN004133574`, path length `1.943`).
+- Audited both GOA `IBA` rows (`GO:0003955`, `GO:0005829`), recording `propagation_review` (`NO_FAILURE_CORE`, aligned with `PTHR10204-review.yaml` `SOUND` / `FAMILY_WIDE` assessments): `UniProtKB:Q9HUJ0` is an expected self-seed (`SUPPORTS_TRANSFER`) on `GO:0003955` alongside mammalian `NQO1` seeds (`P15559`, `MGI:MGI:103187`, `RGD:2503`; 41.4–42.3% identity over 222 columns), and `GO:0005829` (`P15559` and `P16083`; 41.4–43.0% identity) holds for water-soluble leaderless `PA4975` ([PMID:25085734]).

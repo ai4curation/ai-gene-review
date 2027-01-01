@@ -31,9 +31,7 @@ report confirmed cases to SynGO in one batch.
 Many SynGO rows on human genes carry IDA or IMP evidence from rat or mouse experiments.
 That is SynGO's stated method:
 
-> "For any given study, annotations were made for the species used and these were
-> subsequently mapped to the consensus human ortholog using HUGO Gene Nomenclature
-> Committee (HGNC) data resource" (PMID:31171447)
+> [source: PMID:31171447 "For any given study, annotations were made for the species used and these were subsequently mapped to the consensus human ortholog using HUGO Gene Nomenclature Committee (HGNC) data resource"]
 
 Whether experimental codes should carry over to the human ortholog, or the transfer be
 coded ISO (inferred from sequence orthology; see the
@@ -77,8 +75,7 @@ queries the QuickGO annotation API for every SynGO row citing a paper and writes
 query URL, retrieval date and a sorted table to `SYNGO_PROVENANCE/data/reference_level/`.
 
 1. **GRIN2B, PMID:19666514 — confirmed wrong subunit.** The cached abstract already names
-   the subunit ("the kinetics of the NR2A subunits expressed by parallel fibers implement
-   a high-pass filter plasticity rule"). The full text, read from a PDF supplied by the
+   the subunit ([source: PMID:19666514 "the kinetics of the NR2A subunits expressed by parallel fibers implement a high-pass filter plasticity rule"]). The full text, read from a PDF supplied by the
    project owner, adds that an NR2B-selective antagonist did not prevent the LTD. The cache
    is abstract-only, so the GRIN2B review (PR #6368) records those full-text quotes in
    `supporting_text_fulltext`, which the verbatim check does not test. The reference-level
@@ -160,8 +157,8 @@ all in oocytes.
 
 One reference is simply mis-keyed. PMID:8137830 is the 1994 erratum notice for the 1993
 EMBO J glycine receptor paper, PMID:8404844, found by PubMed search. The two cached records
-confirm each other: PMID:8137830 says "Erratum for EMBO J. 1993 Oct;12(10):3729-37" and
-PMID:8404844 says "Erratum in EMBO J. 1994 Mar 15;13(6):1493". That paper, read in full
+confirm each other: PMID:8137830 says [source: PMID:8137830 "Erratum for EMBO J. 1993 Oct;12(10):3729-37"] and
+PMID:8404844 says [source: PMID:8404844 "Erratum in EMBO J. 1994 Mar 15;13(6):1493"]. That paper, read in full
 from a copy supplied by the project owner, is itself a HEK-293 study of glycine receptor
 chloride conductance with no presynaptic content, so correcting the PMID would not make
 the citation support the term.
@@ -247,7 +244,8 @@ PMID:15174078 was also read in full; its receptor antibodies target GABA(B1) and
 other rat Gabrb1 paper, PMID:16469775 (also read in full), is a genuine GABA-A beta1 study
 of fast IPSCs and is correctly attributed.
 
-The swapped seeds did reach PAINT, through three IBA terms. PAINT lists its donors by MGI
+The swapped seeds reached PAINT: they are donors to three IBA terms whose term is the swapped
+term or an ancestor of it, so they could have fed those IBAs. PAINT lists its donors by MGI
 or RGD identifier, so [`swap_iba_donors.py`](SYNGO_PROVENANCE/swap_iba_donors.py) takes
 each swapped gene's identifier, lists every IBA that names it, and keeps those whose term
 is a swapped term or an ancestor of one (output
@@ -260,10 +258,15 @@ QuickGO and UniProt, 2026-11-17):
 | `GO:0045211` postsynaptic membrane (PTN008360792, 39 rows) | rat Gabrb1 (its swapped postsynaptic specialization membrane row is a descendant) | rat Gabrb1 |
 | `GO:0005886` plasma membrane (PTN001054635, 1,751 rows) | rat Gabrb1, rat Gabrb2 | none |
 
-Each node keeps independent support. For GABA-ergic synapse, eight of the nine other
-donors have their own experimental rows for the term (mouse Gabrr3 was not resolved to a
-reviewed UniProt entry, so it was not checked); for postsynaptic membrane, all three other donors do
-(rat Gabrb3, human GABRB3 and bovine GABRB1); plasma membrane has dozens. So correcting
+Each node keeps independent support. Below, "other donors" means the donors left once those whose
+only support is the swap (the table's last column) are set aside. For GABA-ergic synapse, eight of the
+nine other donors have their own experimental rows for the term (the remaining donor, MGI:3588203, which
+the Alliance gene record names mouse Gabrr3, matched no reviewed UniProt entry by cross-reference
+or by free text, so its support was not checked); for postsynaptic membrane, all three other donors do
+(rat Gabrb3, human GABRB3 and bovine GABRB1); plasma membrane has dozens (56 of the 58
+resolvable donors, including both swapped rat genes, whose support for the term does not rest on
+the swap; the eight that did not resolve, five FlyBase and three ZFIN genes, match no
+reviewed UniProt entry by cross-reference or by free text). So correcting
 the seeds removes donors without changing any node. Mouse Gabrb1 is a donor to no other IBA, and no
 IBA anywhere uses the G protein-coupled neurotransmitter receptor activity row. The
 script records each donor's support, so the roster can be re-checked. An earlier version
@@ -391,7 +394,7 @@ channel evidence, `PRACTICE_CHANGE` would describe the cohort for a bulk fix.
   contradicted; five lack direct functional evidence and one (GABRA5) has it on axons.
 - [x] Check every SynGO annotation on a GABA receptor gene for GABA-A/GABA-B swaps
   (`gaba_receptor_swaps.py`): two confirmed (PMID:11498050, PMID:15174078).
-- [x] Check whether the swapped seeds are PAINT donors (`swap_iba_donors.py`): they feed
+- [x] Check whether the swapped seeds are PAINT donors (`swap_iba_donors.py`): they could feed
   three IBA terms (GABA-ergic synapse, postsynaptic membrane, plasma membrane); every node
   keeps independent support.
 - [ ] Raise with the GO editors that GABA-A receptor activity is disconnected from the

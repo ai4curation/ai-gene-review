@@ -35,15 +35,12 @@ literature listed below, which I retrieved by PubMed search and cached with
 
 Experimental in mouse (mouse protein or mouse genetics):
 - Mouse TCL cDNA: GTP-dependent binding to the CRIB domains of Pak1 and WASP, and
-  morphogenic F-actin ruffles in REF-52 fibroblasts [PMID:10967094 "GTP-bound but not
-  GDP-bound TCL protein directly interacts with Cdc42/Rac interacting binding domains,
-  such as those found in PAK and WASP"]. In vitro kinetics were reported in the same
+  morphogenic F-actin ruffles in REF-52 fibroblasts [source: PMID:10967094 "GTP-bound but not GDP-bound TCL protein directly interacts with Cdc42/Rac interacting binding domains, such as those found in PAK and WASP"]. In vitro kinetics were reported in the same
   paper. MGI coded GTPase activity as ISS, which may mean that the kinetic assay used
   the human construct. The abstract alone does not settle this.
 - Rhoj KO / inducible KO / EC-specific KO mice: reduced forward EC migration in aortic
   rings, reduced tip-cell positioning, delayed retinal vascular development, and reduced
-  OIR neovascular tufts [PMID:32347571 "These results indicate that RhoJ is required for
-  VEGF‐dependent forward EC migration in sprouting vessels."]. Delayed retinal
+  OIR neovascular tufts [source: PMID:32347571 "These results indicate that RhoJ is required for VEGF‐dependent forward EC migration in sprouting vessels."]. Delayed retinal
   vascularization was also reported in [PMID:22535667].
 - Rhoj-null mice show perivascular fibronectin deregulation [PMID:32302585].
 - Rhoj blockade or deletion suppresses tumor angiogenesis [PMID:24434213].
@@ -76,7 +73,11 @@ Shown with human RHOJ/TCL in human cells (transferred to mouse by orthology):
 - BP: Rho protein signal transduction, actin cytoskeleton/filament organization,
   regulation of EC migration, positive regulation of cell migration involved in
   sprouting angiogenesis, and regulation of sprouting angiogenesis are ACCEPTED.
-  Signal transduction is TOO_GENERAL. Endocytosis, establishment of cell polarity,
+  The general signal transduction IBA is KEEP_AS_NON_CORE. Endocytosis, establishment of cell polarity,
   regulation of cell shape and retina vasculature morphogenesis are KEEP_AS_NON_CORE.
 - No NEW annotations are proposed. Early/sorting endosome and focal adhesion have only
   human-cell evidence, so they are raised as questions instead.
+
+## 2026-12-20 · Mouse TCL and dorsal actin ruffles
+
+The decision drops the family-level Rho process. G protein activity and the two same-study actin cytoskeleton organization IDAs retain the switch and its measured output. The first IDA records both dorsal ruffling and its dependence on Rac1 and Cdc42. The general PAINT signaling assignment is retained as non-core. [Mouse TCL study](https://pubmed.ncbi.nlm.nih.gov/10967094/)

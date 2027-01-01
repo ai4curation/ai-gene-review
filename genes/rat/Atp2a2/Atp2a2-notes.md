@@ -10,8 +10,7 @@
 ### Key judgements
 
 - Core: P-type Ca2+ pump (GO:0005388) moving Ca2+ from cytosol into ER/SR lumen
-  (GO:1903515, GO:1990036) in ER/SR membrane [PMID:21300842 "its ability to
-  hydrolyze ATP and transport Ca(2+) was significantly reduced"]. SERCA2a drives
+  (GO:1903515, GO:1990036) in ER/SR membrane [source: PMID:21300842 "its ability to hydrolyze ATP and transport Ca(2+) was significantly reduced"]. SERCA2a drives
   cardiac relaxation [PMID:9851937].
 - GO:0031234 extrinsic component of cytoplasmic side of plasma membrane (RGD IDA,
   PMID:20177054) is a wrong term: the paper places SERCA2b in subplasmalemmal SR

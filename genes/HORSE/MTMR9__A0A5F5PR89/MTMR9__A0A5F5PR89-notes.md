@@ -43,10 +43,9 @@ study of MTMR9 (only reagent and database pages). I used the cached primary pape
 ### Experimental evidence (all non-horse)
 
 - Human: MTMR6-MTMR9 heteromer; MTMR9 raises MTMR6 3-phosphatase activity up to 6-fold and stabilizes it
-  [PMID:19038970 "MTMR9 increased the 3-phosphatase activity of MTMR6 up to 6-fold"].
+  [source: PMID:19038970 "MTMR9 increased the 3-phosphatase activity of MTMR6 up to 6-fold"].
 - Human: MTMR9 sets MTMR6 versus MTMR8 substrate preference; MTMR8-MTMR9 lowers PI3P and inhibits autophagy
-  [PMID:22647598 "Complex formation between the active myotubularins and MTMR9 increases their catalytic
-  activity and alters their substrate specificity"].
+  [source: PMID:22647598 "Complex formation between the active myotubularins and MTMR9 increases their catalytic activity and alters their substrate specificity"].
 - Human: MTMR8-MTMR9 heteromer and cytoplasmic/perinuclear localization [PMID:16787938].
 - Mouse: Mtmr9 binds Mtmr7 via its coiled coil and raises its Ins(1,3)P2 phosphatase activity
   [PMID:12890864].

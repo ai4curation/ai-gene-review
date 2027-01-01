@@ -15,9 +15,7 @@ Ortholog of human HADHA (mitochondrial trifunctional protein alpha subunit).
   electronic) [uniprot lines 9-10].
 - Two catalytic domains, matching the human alpha subunit: an N-terminal enoyl-CoA
   hydratase/crotonase domain and a central + C-terminal 3-hydroxyacyl-CoA dehydrogenase
-  (NAD-binding) domain [uniprot DOMAIN 336..514 "3-hydroxyacyl-CoA dehydrogenase NAD
-  binding" and 517..611 "3-hydroxyacyl-CoA dehydrogenase C-terminal"; Pfam PF00378 ECH_1,
-  PF02737 3HCDH_N, PF00725 3HCDH].
+  (NAD-binding) domain [source: file:DROME/Mtpalpha/Mtpalpha-uniprot.txt "3-hydroxyacyl-CoA dehydrogenase NAD binding"] (uniprot DOMAIN 336..514) [source: file:DROME/Mtpalpha/Mtpalpha-uniprot.txt "3-hydroxyacyl-CoA dehydrogenase C-terminal"] (and 517..611) (Pfam PF00378 ECH_1, PF02737 3HCDH_N, PF00725 3HCDH).
 - ACT_SITE 483 "For hydroxyacyl-coenzyme A dehydrogenase activity"; SITE 123 & 145
   "Important for long-chain enoyl-CoA hydratase activity"; SITE 471 for dehydrogenase.
 - SUBUNIT (ARBA): "Heterotetramer of 2 alpha/HADHA and 2 beta/HADHB subunits; forms the

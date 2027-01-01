@@ -81,13 +81,8 @@ tumor-suppressor esterase; OVCA2 is the source of the phylogenetic (IBA) inferen
 this family is DYR-SCHPO / SPAC22A12.06c.
 
 Provenance for the family framing:
-- [PMID:14645503 "Three of the previously uncharacterized proteins are members of a eukaryotic
-  serine hydrolase family, designated as Fsh (family of serine hydrolase), identified here for
-  the first time. OVCA2, a potential human tumor suppressor, and DYR-SCHPO, a dihydrofolate
-  reductase from Schizosaccharomyces pombe, are members of this family."]
-- [PMID:30776074 "Family of Serine Hydrolases (FSH) members FSH1, FSH2 and FSH3 in
-  Saccharomyces cerevisiae share conserved sequences with the human candidate tumor suppressor
-  OVCA2."]
+- [source: PMID:14645503 "Three of the previously uncharacterized proteins are members of a eukaryotic serine hydrolase family, designated as Fsh (family of serine hydrolase), identified here for the first time. OVCA2, a potential human tumor suppressor, and DYR-SCHPO, a dihydrofolate reductase from Schizosaccharomyces pombe, are members of this family."]
+- [source: PMID:30776074 "Family of Serine Hydrolases (FSH) members FSH1, FSH2 and FSH3 in Saccharomyces cerevisiae share conserved sequences with the human candidate tumor suppressor OVCA2."]
 
 CAUTION: The DYR-SCHPO/DHFR association in [PMID:14645503] and the speculation in
 [PMID:15494396] that "FSH3p ... may be involved in folate metabolism ... by carrying serine
@@ -107,28 +102,20 @@ UniProt for FUNCTION "Serine hydrolase of unknown specificity" (ECO:0000269|PubM
 
 ### PMID:15494396 (Zaim et al. 2005, J Biol Chem) — INDUCTION (Crt1/RFX1)
 FSH3 is a confirmed transcriptional target of Crt1p (RFX1), the DNA-damage-checkpoint effector.
-- [PMID:15494396 "Our results indicated that FSH3, YLR345W, and NTH2 are indeed under the
-  regulation of Crt1p."]
+- [source: PMID:15494396 "Our results indicated that FSH3, YLR345W, and NTH2 are indeed under the regulation of Crt1p."]
 - The DHFR/folate idea here is speculative (see CAUTION above).
 - Source of UniProt INDUCTION "Regulated by RFX1/CRT1".
 
 ### PMID:36164978 (Yifrach et al. 2022, EMBO J-family) — peroxisome IDA + lipidome
 Systematic multi-level analysis of the peroxisome proteome. FSH3 is a newly identified
 peroxisomal protein (basis of the SGD IDA C:peroxisome annotation).
-- [PMID:36164978 "Lipidomic analysis on mutants of 10 newly identified peroxisomal proteins
-  whose molecular function in the yeast cell is putative or unknown shows that cells
-  overexpressing FSH3 had the most significant change in all conditions compared to the control
-  strain, with a reduction of PC (raw data is in Dataset EV7)."]
+- [source: PMID:36164978 "Lipidomic analysis on mutants of 10 newly identified peroxisomal proteins whose molecular function in the yeast cell is putative or unknown shows that cells overexpressing FSH3 had the most significant change in all conditions compared to the control strain, with a reduction of PC (raw data is in Dataset EV7)."]
 - Supports: C:peroxisome (IDA); a lipid-metabolism-linked phenotype on overexpression
   (reduction of phosphatidylcholine). Note this is an overexpression lipidome effect, not
   proof of a direct PC-hydrolase activity.
 - IMPORTANT (deletion-based phenotype, from full text): a peroxisomal β-oxidation activity
   assay of single and double deletions shows Δfsh3 contributes to β-oxidation:
-  [PMID:36164978 "A β‐oxidation activity assay of Δlpx1, Δfsh3, and Δlpx1Δfsh3 strains
-  supplemented with labeled 8 carbon‐ or 18 carbon‐free fatty acids in media supplemented
-  with 0.5% glucose shows a significant reduction in β‐oxidation activity compared to the
-  control strain and the two single mutants, suggesting an overlapping role for Fsh3 with
-  Lpx1."]. Lpx1 is the peroxisomal lipase; the double mutant Δlpx1Δfsh3 (but not either
+  [source: PMID:36164978 "A β‐oxidation activity assay of Δlpx1, Δfsh3, and Δlpx1Δfsh3 strains supplemented with labeled 8 carbon‐ or 18 carbon‐free fatty acids in media supplemented with 0.5% glucose shows a significant reduction in β‐oxidation activity compared to the control strain and the two single mutants, suggesting an overlapping role for Fsh3 with Lpx1."]. Lpx1 is the peroxisomal lipase; the double mutant Δlpx1Δfsh3 (but not either
   single mutant) has reduced β-oxidation. This is a concrete deletion (loss-of-function)
   clue that FSH3 has a redundant/overlapping role in peroxisomal fatty-acid β-oxidation —
   consistent with the peroxisomal localization and the PC-reduction lipidome result. It
@@ -139,24 +126,18 @@ peroxisomal protein (basis of the SGD IDA C:peroxisome annotation).
   FSH3 in that pathway (which acyl-ester substrate it hydrolyzes) is still unassigned.
 
 ### PMID:30776074 (Gowsalya et al. 2019, FEMS Yeast Res) — overexpression apoptosis, NUC1
-- [PMID:30776074 "hydrogen peroxide (H2O2) exposure increased the expression of both mRNA and
-  protein levels of FSH3"] — H2O2/oxidative-stress induction.
-- [PMID:30776074 "The overexpression of FSH3 in WT yeast cells caused an apoptotic phenotype,
-  including accumulation of reaction oxygen species, decreased cell viability and cell death."]
-- [PMID:30776074 "Our results suggest that FSH3 induced apoptosis of yeast in a NUC1 dependent
-  manner."]
-- [PMID:30776074 "The deletion of FSH3 improved the yeast growth rate under H2O2-induction as
-  compared to WT control cells."] — deletion is not required for viability; gives a growth
+- [source: PMID:30776074 "hydrogen peroxide (H2O2) exposure increased the expression of both mRNA and protein levels of FSH3"] — H2O2/oxidative-stress induction.
+- [source: PMID:30776074 "The overexpression of FSH3 in WT yeast cells caused an apoptotic phenotype, including accumulation of reaction oxygen species, decreased cell viability and cell death."]
+- [source: PMID:30776074 "Our results suggest that FSH3 induced apoptosis of yeast in a NUC1 dependent manner."]
+- [source: PMID:30776074 "The deletion of FSH3 improved the yeast growth rate under H2O2-induction as compared to WT control cells."] — deletion is not required for viability; gives a growth
   benefit under H2O2.
-- [PMID:30776074 "The double deletions fsh1Δ fsh2Δ, fsh1Δ fsh3Δ and fsh2Δ fsh3Δ displayed
-  increased growth compared to WT cells."] — partial redundancy / shared pathway among paralogs.
+- [source: PMID:30776074 "The double deletions fsh1Δ fsh2Δ, fsh1Δ fsh3Δ and fsh2Δ fsh3Δ displayed increased growth compared to WT cells."] — partial redundancy / shared pathway among paralogs.
 
 ### PMID:24187129 (Ploier et al. 2013, J Biol Chem) — background on yeast peroxisomal/LD hydrolases
 Screen for hydrolytic enzymes in yeast peroxisomes and lipid droplets using GXSXG-motif serine
 hydrolases; identifies Ayr1p as a TG lipase and confirms Lpx1p. Provides context for the class
 of GXSXG serine hydrolases acting in peroxisomal/lipid metabolism (not a FSH3-specific paper).
-- [PMID:24187129 "All of these proteins contain the consensus sequence for a classical lipase
-  (G X S X G motif) with a classical catalytic triad containing a nucleophile serine."]
+- [source: PMID:24187129 "All of these proteins contain the consensus sequence for a classical lipase (G X S X G motif) with a classical catalytic triad containing a nucleophile serine."]
 - Relevance: contextual (LOW/MEDIUM) — supports plausibility of a peroxisomal lipid-related
   serine-hydrolase role, does not assign FSH3 a substrate.
 
@@ -233,8 +214,8 @@ Refreshed the UniProt/QuickGO seed from the 2026-10-01 current GOA:
 
 - `existing_annotations[5]` GO:0008150 biological_process (ND) not cited, flagged as possibly
   stale. These notes cite S. cerevisiae data that tie FSH3 to specific processes: the
-  double-deletion beta-oxidation assay [PMID:36164978 "A β‐oxidation activity assay of Δlpx1,
-  Δfsh3, and Δlpx1Δfsh3 strains"] (reduced fatty-acid beta-oxidation, overlapping with Lpx1) and
-  the H2O2/apoptosis study [PMID:30776074 "Our results suggest that FSH3 induced apoptosis of
-  yeast in a NUC1 dependent manner."]. The BP ND may be stale (a GO:0006635 fatty acid
+  double-deletion beta-oxidation assay [source: PMID:36164978 "A β‐oxidation activity assay of Δlpx1, Δfsh3, and Δlpx1Δfsh3 strains"] (reduced fatty-acid beta-oxidation, overlapping with Lpx1) and
+  the H2O2/apoptosis study [source: PMID:30776074 "Our results suggest that FSH3 induced apoptosis of yeast in a NUC1 dependent manner."]. The BP ND may be stale (a GO:0006635 fatty acid
   beta-oxidation IGI is a candidate); a curator should judge whether these meet the bar.
+
+- Resolution (2026-12-13): BP ND kept as ACCEPT (nd_case TRUE_GAP); not stale. In PMID:36164978 only the lpx1 fsh3 double mutant reduces beta-oxidation [source: PMID:36164978 "the double mutant Δlpx1Δfsh3 showed a significant reduction in β‐oxidation activity compared to the control strain and the two single mutants"], with Fsh3 proposed (no assay) to supply fatty acids upstream of beta-oxidation; SGD took only peroxisome IDA from it. PMID:30776074 is an overexpression death phenotype.

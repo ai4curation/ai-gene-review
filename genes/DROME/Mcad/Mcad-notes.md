@@ -6,9 +6,9 @@
 ## Identity / function (from UniProt Q9VSA3 record)
 
 UniProt names the protein "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial"
-[UniProt Q9VSA3, "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial"], and assigns
+[source: file:DROME/Mcad/Mcad-uniprot.txt "Medium-chain specific acyl-CoA dehydrogenase, mitochondrial"] (UniProt Q9VSA3), and assigns
 EC 1.3.8.7 with experimental evidence from the fly paper
-[UniProt Q9VSA3, "EC=1.3.8.7 {ECO:0000269|PubMed:29563254}"].
+[source: file:DROME/Mcad/Mcad-uniprot.txt "EC=1.3.8.7 {ECO:0000269|PubMed:29563254}"] (UniProt Q9VSA3).
 
 FUNCTION line: "Medium-chain specific acyl-CoA dehydrogenase that catalyzes the first step of
 mitochondrial fatty acid beta-oxidation, an aerobic process that breaks down fatty acids into

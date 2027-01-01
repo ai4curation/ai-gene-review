@@ -32,8 +32,7 @@ literature listed below, which I read directly.
 
 - DNA-dependent metalloendopeptidase. In vitro, Top1 and other substrates are cleaved
   directly and DNA-dependently; the E116Q mutant loses function; EDTA inactivates the enzyme
-  [PMID:24998930 "in vitro assays indicate that substrates such as topoisomerase 1 are
-  processed by the metalloprotease directly and in a DNA-dependent manner"]. ssDNA, thiol
+  [source: PMID:24998930 "in vitro assays indicate that substrates such as topoisomerase 1 are processed by the metalloprotease directly and in a DNA-dependent manner"]. ssDNA, thiol
   reagents and SUMO chains induce self-cleavage; o-phenanthroline inhibits it (PMID:26349035).
 - DPC repair. wss1 deletion mutants accumulate DPCs and gross chromosomal rearrangements, and
   are sensitive to formaldehyde and to Top1-dependent damage (PMID:24998930). Wss1 acts in

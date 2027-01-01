@@ -23,9 +23,9 @@ API, QuickGO). No `-deep-research-*.md` file exists for this gene.
 - Protein kinase 24-275, ATP-binding K53; CDD cd06612 STKc_MST1_2; SARAH 406-453,
   CDD cd21884 SARAH_MST_Hpo; disordered 297-322.
 - Hpo homologs are defined by this architecture
-  [PMID:22832104 "Our searches further identified homologues of Hpo, defined by the presence of a Ste20-like kinase domain and a SARAH domain"].
+  [source: PMID:22832104 "Our searches further identified homologues of Hpo, defined by the presence of a Ste20-like kinase domain and a SARAH domain"].
 - The M. brevicollis Hippo gene is predicted to be truncated
-  [PMID:38729842 "Further, the M. brevicollis Hippo gene contains an insertion that is predicted to truncate the protein at the beginning of the kinase domain [65]."]
+  [source: PMID:38729842 "Further, the M. brevicollis Hippo gene contains an insertion that is predicted to truncate the protein at the beginning of the kinase domain [65]."]
   F2UQC7 has an intact kinase domain.
 
 ## PANTHER placement
@@ -39,25 +39,25 @@ API, QuickGO). No `-deep-research-*.md` file exists for this gene.
 
 ## Experimental findings (Combredet & Brunet preprint, full text cached)
 
-- Two KO clones per gene [DOI:10.1101/2024.07.13.603360 "isolated two knockout clones for each gene by insertion"].
+- Two KO clones per gene [source: DOI:10.1101/2024.07.13.603360 "isolated two knockout clones for each gene by insertion"].
 - hippo and warts KO proliferate more slowly
-  [DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
+  [source: DOI:10.1101/2024.07.13.603360 "On the other hand, hippopac1 and warts pac1 KO clones proliferated markedly slower"]
   (doubling time about 11.7 h for hippo versus about 8.1 h for wild type, per the same paragraph).
 - hippo KO rosettes are normal in size
-  [DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
+  [source: DOI:10.1101/2024.07.13.603360 "The size of hippopac1 and yorkiepac1 rosettes did not significantly differ from wild type (11.6 ± 1.7 cells and 9.8 ± 3.1 cells"].
 - All KO clones form rosettes
-  [DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
+  [source: DOI:10.1101/2024.07.13.603360 "all six KO clones reliably developed into rosettes, as did wild-type cells"].
 - Authors' framing: slower growth is the opposite of the animal loss-of-function phenotype
-  [DOI:10.1101/2024.07.13.603360 "down proliferation in S. rosetta, which is the opposite of their animal loss-of-function phenotype"].
+  [source: DOI:10.1101/2024.07.13.603360 "down proliferation in S. rosetta, which is the opposite of their animal loss-of-function phenotype"].
 - The published version (PMID:41037400, abstract only cached) mentions only warts and
   yorkie knockouts in the abstract.
 
 ## Capsaspora context
 
 - Co-Hpo activates the fly cascade
-  [PMID:22832104 "Interestingly, Co-Hpo also stimulated the phosphorylation of Dm-Wts and Dm-Yki, as revealed by phospho-specific antibodies against P-Dm-Wts-T1077 and P-Dm-Yki-S168, respectively (Figure 4D)."]
+  [source: PMID:22832104 "Interestingly, Co-Hpo also stimulated the phosphorylation of Dm-Wts and Dm-Yki, as revealed by phospho-specific antibodies against P-Dm-Wts-T1077 and P-Dm-Yki-S168, respectively (Figure 4D)."]
 - coWts loss has the stronger Yki-localization phenotype than coHpo loss
-  [PMID:38517944 "Interestingly, we found that coWts-/- cells were significantly more likely to show nuclear mScarlet-coYki localization than coHpo-/- cells (Figure 1D)"].
+  [source: PMID:38517944 "Interestingly, we found that coWts-/- cells were significantly more likely to show nuclear mScarlet-coYki localization than coHpo-/- cells (Figure 1D)"].
 
 ## Review decisions (summary)
 

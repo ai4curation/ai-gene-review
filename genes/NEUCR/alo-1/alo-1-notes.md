@@ -18,28 +18,19 @@
   most recent relevant primary paper found was the 2022 M. oryzae MoAlo1
   paper, which includes the N. crassa protein in the conserved fungal ALO
   comparison and experimentally localizes the M. oryzae ortholog to
-  mitochondria [PMID:35050012, "Sequence analysis using SMART showed that
-  the ALO domain and FAD_binding_4 domains are also present in
-  S. cerevisiae [15], C. albicans [16], Schizosaccharomyces pombe,
-  Neurospora crassa, Fusarium oxysporum, Colletotrichum gloeosporioides,
-  Ustilaginoidea virens, Brassica oleracea [25], Rattus norvegicus [26],
-  and Mus musculus (Figure 1A)."].
+  mitochondria [source: PMID:35050012 "Sequence analysis using SMART showed that the ALO domain and FAD_binding_4 domains are also present in S. cerevisiae [15], C. albicans [16], Schizosaccharomyces pombe, Neurospora crassa, Fusarium oxysporum, Colletotrichum gloeosporioides, Ustilaginoidea virens, Brassica oleracea [25], Rattus norvegicus [26], and Mus musculus (Figure 1A)."].
 - The direct N. crassa literature is at the metabolite level rather than at
   alo-1. Dumbrava and Pall identified erythroascorbic acid in N. crassa
-  extracts [PMID:2825802, "UDPglucuronic acid and erythroascorbic acid
-  were identified in extracts of the fungus Neurospora crassa."], supporting
+  extracts [source: PMID:2825802 "UDPglucuronic acid and erythroascorbic acid were identified in extracts of the fungus Neurospora crassa."], supporting
   the plausibility of the fungal D-arabinono-1,4-lactone oxidase pathway in
   this organism but not a direct assay of Q7SGY1.
 - The exact catalytic IBA is well grounded by direct S. cerevisiae and
   Candida ALO1 work: the S. cerevisiae paper purified the enzyme from the
   mitochondrial fraction, matched it to YML086C/ALO1, and showed that alo1
   mutants lose the enzyme activity and D-erythroascorbic acid
-  [PMID:10094636, "In the alo1 mutants, D-erythroascorbic acid and the
-  activity of D-arabinono-1,4-lactone oxidase could not be detected."];
+  [source: PMID:10094636 "In the alo1 mutants, D-erythroascorbic acid and the activity of D-arabinono-1,4-lactone oxidase could not be detected."];
   the C. albicans paper cloned ALO1 and reached the same null-mutant
-  conclusion [PMID:11349062, "In the alo1/alo1 null mutants, the activity
-  of D-arabinono-1,4-lactone oxidase was completely lost and
-  D-erythroascorbic acid could not be detected."].
+  conclusion [source: PMID:11349062 "In the alo1/alo1 null mutants, the activity of D-arabinono-1,4-lactone oxidase was completely lost and D-erythroascorbic acid could not be detected."].
 - UniProt's membrane placement for Q7SGY1 is only "mitochondrion
   membrane" by homology. The Ensembl Compara transfer of the cytoplasmic
   face of the mitochondrial outer membrane is an over-specific S. cerevisiae

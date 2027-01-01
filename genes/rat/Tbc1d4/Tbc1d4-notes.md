@@ -7,12 +7,10 @@
   stimulus (IDA, IEA, ISO x2).
 - Cached and read PMID:21454690 (full text). Also cached PMID:15971998 (full text),
   PMID:21041651 (full text), PMID:12637568 and PMID:15616009 (abstract only).
-- Key rat findings [PMID:21454690 "we found that, in rat adipocytes, there was an
-  insulin-dependent increase in the level of AS160 associated with GLUT4 vesicles"];
-  [PMID:21454690 "AS160 remains in its GAP-active form, the associated Rab remains in the
-  GDP form, and fusion activity is therefore low"].
+- Key rat findings [source: PMID:21454690 "we found that, in rat adipocytes, there was an insulin-dependent increase in the level of AS160 associated with GLUT4 vesicles"];
+  [source: PMID:21454690 "AS160 remains in its GAP-active form, the associated Rab remains in the GDP form, and fusion activity is therefore low"].
 - Rat lacks any MF row. GTPase activator activity is well established for the human
-  ortholog [PMID:15971998 "The GAP domain was active against Rabs 2A, 8A, 10 and 14."] and
+  ortholog [source: PMID:15971998 "The GAP domain was active against Rabs 2A, 8A, 10 and 14."] and
   the catalytic fingers are conserved in rat (bioinformatics/RESULTS.md); proposed as NEW
   ISS. Rat L6 data support Rab8A/Rab13 as AS160 targets [PMID:21041651].
 - The IDA "vesicle" row is GLUT4 vesicles immunoisolated from rat adipocytes; refined

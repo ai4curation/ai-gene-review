@@ -31,29 +31,22 @@ For the FAMILY / paralogs (NOT necessarily THI22):
 - Two of the three family members (THI20 = YOL055c and THI21 = YPL258c) are isofunctional
   and encode an HMP-P kinase (EC 2.7.4.7), an activity required for the final steps of
   thiamine biosynthesis in yeast.
-  [PMID:10383756 abstract, "we demonstrate that two members are isofunctional and encode a
-  hydroxymethylpyrimidine phosphate (HMP-P) kinase (EC 2.7.4.7), an activity required for
-  the final steps of thiamine biosynthesis, whose genes were not previously known in yeast"]
+  [source: PMID:10383756 "we demonstrate that two members are isofunctional and encode a hydroxymethylpyrimidine phosphate (HMP-P) kinase (EC 2.7.4.7), an activity required for the final steps of thiamine biosynthesis, whose genes were not previously known in yeast"] (abstract)
 - THI20 is a trifunctional enzyme: HMP kinase (EC 2.7.1.49) + HMP-P kinase (EC 2.7.4.7) +
   thiaminase II (EC 3.5.99.2), the last activity degrading thiamine to HMP for salvage.
   [UniProt Q08224, CATALYTIC ACTIVITY / FUNCTION; ECO:0000269|PubMed:15967475]
 - The C-terminal domain of the family proteins is NOT required for HMP-P kinase activity;
   its function was unresolved at the time of the 1999 paper.
-  [PMID:10383756 abstract, "The function of the carboxy-terminal part of the proteins is
-  not yet understood, but it is not required for HMP-P kinase activity"]
+  [source: PMID:10383756 "The function of the carboxy-terminal part of the proteins is not yet understood, but it is not required for HMP-P kinase activity"] (abstract)
 - All three genes are co-regulated and induced by thiamine absence.
-  [PMID:10383756 abstract, "Expression of all three genes is regulated in the same way";
-  UniProt Q06490 INDUCTION "By absence of thiamine", ECO:0000269|PubMed:10383756]
+  [source: PMID:10383756 "Expression of all three genes is regulated in the same way"] (abstract) [source: file:yeast/THI22/THI22-uniprot.txt "By absence of thiamine"] (UniProt Q06490 INDUCTION) (PMID:10383756) (ECO:0000269|PubMed:10383756)
 
 Specifically for THI22 (what the primary literature actually says):
 - THI22 is NOT required for thiamine biosynthesis (dispensable; single deletion has no
   thiamine-auxotrophy phenotype in the redundant family context).
-  [UniProt Q06490 FUNCTION "Is not required for thiamine biosynthesis",
-  ECO:0000269|PubMed:10383756]
+  [source: file:yeast/THI22/THI22-uniprot.txt "Is not required for thiamine biosynthesis"] (UniProt Q06490 FUNCTION) (ECO:0000269|PubMed:10383756)
 - No HMP-P kinase activity could be demonstrated for THI22, in contrast to THI20/THI21.
-  [UniProt Q06490 CAUTION "Although highly homologous to the 2 other thiaminase-2 family
-  members THI20 and THI21 in yeast, no hydroxymethylpyrimidine phosphate kinase activity
-  could be demonstrated for this protein", ECO:0000305]
+  [source: file:yeast/THI22/THI22-uniprot.txt "Although highly homologous to the 2 other thiaminase-2 family members THI20 and THI21 in yeast, no hydroxymethylpyrimidine phosphate kinase activity could be demonstrated for this protein"] (UniProt Q06490 CAUTION) (ECO:0000305)
 - THI22 expression is induced by absence of thiamine (like the paralogs).
   [UniProt Q06490 INDUCTION, ECO:0000269|PubMed:10383756]
 
@@ -284,3 +277,15 @@ falcon-derived note that "Huh et al. 2003 GFP screen did not give a clear THI22 
 ## ND literature-search citations (2026-11-06)
 
 - existing_annotations[10], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. These notes record SGD's statement that "SWAT-GFP and mCherry fusion proteins localize to the endoplasmic reticulum and vacuole respectively". Those are genome-wide localization screens identifying locations for this gene product in S. cerevisiae. The primary screen papers are not cached, so a curator should check them before adding an ER or vacuole annotation. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+The screen behind the SGD sentence is Weill et al. 2018 [PMID:29988094]. Its Supplementary
+table 1 (Europe PMC supplementary files for PMC6076999), row for YPR121W: tagging type SWAT-SP
+(GFP behind an added Kar2 signal peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `ER,vacuole`,
+NATIVEpr-GFP `ambiguous`, known C' localization `missing`. Huh et al. 2003 [PMID:14562095],
+yeastgfp dataset, row for YPR121W: `tagged / not visualized / not TAP visualized`. SGD has no CC
+annotation from either paper.
+Deciding sentence: THI22 was not visualized in Huh 2003 and its native-promoter call in Weill 2018
+is ambiguous; the ER and vacuole calls come only from overexpressed fusions carrying an imposed
+Kar2 signal peptide. The CC ND stays ACCEPT (not stale), nd_case TRUE_GAP.

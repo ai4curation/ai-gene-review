@@ -22,10 +22,10 @@ surfaces and, via associated MASP serine proteases, initiates the LECTIN PATHWAY
 
 ## Core molecular function — Ca2+-dependent carbohydrate (mannose) binding
 
-- Serum lectin specific for mannose and N-acetylglucosamine; Ca2+-dependent, saturable, Kd ~2.3e-9 M; distinct from CRP/SAP [PMID:6643429 "A serum lectin specific for mannose and N-acetylglucosamine residues was isolated from human serum", "Binding of the isolated lectin to 125I-labeled mannan was dependent upon the presence of Ca2+"].
-- MBP is "a calcium-dependent plasma lectin"; binding to bacteria inhibited by mannose and N-acetyl-D-glucosamine [PMID:8082295 "Mannan-binding protein (MBP), a calcium-dependent plasma lectin", "The binding was inhibited by unlabelled MBP, by mannose and by N-acetyl-D-glucosamine"].
+- Serum lectin specific for mannose and N-acetylglucosamine; Ca2+-dependent, saturable, Kd ~2.3e-9 M; distinct from CRP/SAP [source: PMID:6643429 "A serum lectin specific for mannose and N-acetylglucosamine residues was isolated from human serum"] [source: PMID:6643429 "Binding of the isolated lectin to 125I-labeled mannan was dependent upon the presence of Ca2+"].
+- MBP is "a calcium-dependent plasma lectin"; binding to bacteria inhibited by mannose and N-acetyl-D-glucosamine [source: PMID:8082295 "Mannan-binding protein (MBP), a calcium-dependent plasma lectin"] [source: PMID:8082295 "The binding was inhibited by unlabelled MBP, by mannose and by N-acetyl-D-glucosamine"].
 - Binds repetitive carbohydrate on viruses/bacteria/fungi/protozoa (Reactome R-HSA-166721).
-- SARS-CoV-2 spike binding is glycan-dependent and calcium-dependent [PMID:35102342 "MBL bound trimeric spike protein, including that of variants of concern (VoC), in a glycan-dependent manner"; UniProt: "the interaction is calcium-dependent"].
+- SARS-CoV-2 spike binding is glycan-dependent and calcium-dependent [source: PMID:35102342 "MBL bound trimeric spike protein, including that of variants of concern (VoC), in a glycan-dependent manner"] [source: file:human/MBL2/MBL2-uniprot.txt "the interaction is calcium-dependent"] (UniProt) (PMID:35102342).
 
 GO mapping: GO:0005537 D-mannose binding (MF, verified active), GO:0030246 carbohydrate
 binding (MF parent, verified), GO:0120153 calcium-dependent carbohydrate binding (MF,
@@ -36,10 +36,10 @@ conserved core MF; this should be the apex of core_functions rather than "protei
 ## Pattern-recognition receptor activity + complement lectin pathway
 
 - MBL is "a prototypic pattern recognition molecule that is able to recognize the molecular patterns that decorate a wide range of microorganisms" [PMID:15148336 full text].
-- MBL binds carbohydrates and activates complement through associated serine proteases (MASP-1/p100 and MASP-2), similar to C1r/C1s of the classical pathway; structurally related to C1q [PMID:9087411 "MBL is structurally related to the complement C1 subcomponent, C1q", "complement activation through MBL, like the classical pathway, involves two serine proteases"].
-- In normal human serum MASP-1 is the exclusive activator of MASP-2; both MBL-MASP and ficolin-MASP complexes contain MASP-1 [PMID:22691502 "In normal human serum, MASP-2 activation strictly depends on MASP-1"].
-- MASP-1 crucial for LP activation; MASP-1 and MASP-2 co-complex on MBL [PMID:22966085 "MASP-1 dramatically increases lectin pathway activity ... through direct activation of MASP-2", "MASP-1 and MASP-2 can associate in the same MBL complex"].
-- Architecture of the 450 kDa MBL/MASP-1 initiating complex [PMID:25579818 "the complex of mannan-binding lectin (MBL) and MBL-associated serine protease-1 (MASP-1) initiates the pathway by activating a second protease, MASP-2"].
+- MBL binds carbohydrates and activates complement through associated serine proteases (MASP-1/p100 and MASP-2), similar to C1r/C1s of the classical pathway; structurally related to C1q [source: PMID:9087411 "MBL is structurally related to the complement C1 subcomponent, C1q"] [source: PMID:9087411 "complement activation through MBL, like the classical pathway, involves two serine proteases"].
+- In normal human serum MASP-1 is the exclusive activator of MASP-2; both MBL-MASP and ficolin-MASP complexes contain MASP-1 [source: PMID:22691502 "In normal human serum, MASP-2 activation strictly depends on MASP-1"].
+- MASP-1 crucial for LP activation; MASP-1 and MASP-2 co-complex on MBL [source: PMID:22966085 "MASP-1 dramatically increases lectin pathway activity ... through direct activation of MASP-2"] [source: PMID:22966085 "MASP-1 and MASP-2 can associate in the same MBL complex"].
+- Architecture of the 450 kDa MBL/MASP-1 initiating complex [source: PMID:25579818 "the complex of mannan-binding lectin (MBL) and MBL-associated serine protease-1 (MASP-1) initiates the pathway by activating a second protease, MASP-2"].
 - 9-aa sequence at start of collagen-like domain required for complement activation; only S-MBP (18 subunits) not L-MBP (9 subunits) activates complement [PMID:7982896].
 
 GO mapping: GO:0038187 pattern recognition receptor activity (MF, IDA); GO:0001867 complement
@@ -48,7 +48,7 @@ GO:0042742 defense response to bacterium. These are core.
 
 ## Opsonization / phagocytosis / defense (downstream effector roles)
 
-- Low serum MBP correlates with a common opsonic defect (~5-7% of population); purified MBP corrects the defect dose-dependently [PMID:2573758 "the presence of the defect was linked with low levels of mannan-binding protein (MBP), a calcium-dependent serum lectin", "Purified MBP corrected the defect in a dose-dependent way"].
+- Low serum MBP correlates with a common opsonic defect (~5-7% of population); purified MBP corrects the defect dose-dependently [source: PMID:2573758 "the presence of the defect was linked with low levels of mannan-binding protein (MBP), a calcium-dependent serum lectin"] [source: PMID:2573758 "Purified MBP corrected the defect in a dose-dependent way"].
 - MBL-null mice (Mbl1/Mbl2 double KO) highly susceptible to S. aureus (100% mortality vs 45%) — direct in vivo evidence for defense role [PMID:15148336]. NOTE: this is the rodent ortholog system (mouse MBL-A/MBL-C); annotation transferred to human MBL2 is a defensible functional assertion but cross-species.
 - Opsonization / positive regulation of opsonization (GO:0008228, GO:1903028); positive regulation of phagocytosis (GO:0050766, IBA). Core process roles but the most downstream effector consequences (phagocytosis, opsonization) are arguably KEEP_AS_NON_CORE as they are mediated by complement deposition rather than a direct MBL activity.
 
@@ -204,3 +204,60 @@ warnings cleared; status DRAFT -> COMPLETE (validation clean, no warnings).
 - Family review written: interpro/panther/PTHR24024/PTHR24024-review.yaml
   (C-type lectin domain family; see that file for why MBL2 receives no IBA
   and which of its experimental terms would be safe to propagate).
+
+## Weekly compliance pass — 2026-12-04
+
+Evidence completeness, not re-adjudication. No existing action was changed and no
+annotation was added. Forty-one rows that carried only a `summary` now carry a
+`reason`; thirty-eight rows gained a verbatim literature quote; eighteen
+references gained `findings`.
+
+Two validator warnings were closed by citing the PANTHER tree the review was
+already arguing with. `MBL2-phylo.yaml` supports both IBA removals, and the two
+rows differ in a way worth recording. For `GO:0043129` surfactant homeostasis
+the seeds (UniProtKB:P35247 SP-D and RGD:3667) sit in a Euarchontoglires clade
+that MBL2 is *outside* of, so the tree is unambiguous. For `GO:0005771`
+multivesicular body the extract says MBL2 *is* inside the clade the two seeds
+span, which argues against the removal; that sentence is quoted rather than
+omitted, and the answer is that both seeds are paralogs of MBL2 by the tree
+(nearest, RGD:3667, joins only at the Amniota/Mammalia duplication at 41%
+identity), so the shared clade is the collectin family rather than a
+lamellar-body-trafficking lineage, and nothing places liver-secreted serum MBL
+in a multivesicular body.
+
+### PMID:2477488 is an LBP paper, not an MBL paper
+
+Five MBL2 GAF rows — cell surface, defense response to bacterium, D-mannose
+binding, acute-phase response and opsonization, all TAS, all assigned by
+UniProtKB — cite PMID:2477488, Wright et al. 1989 J Exp Med, which is about
+lipopolysaccharide-binding protein (gene LBP) [source: PMID:2477488 "Lipopolysaccharide binding protein (LBP) is an acute-phase reactant that binds bacterial LPS."] [source: PMID:2477488 "The results of our studies define LBP as an opsonin."]. The
+review had already noted this in `reference_review`; it is now recorded as five
+`WRONG_REFERENCE` source defects so `just export-source-defects` carries it to
+UniProt.
+
+The D-mannose binding row is the clearest case: mannose, mannan and lectin
+activity appear nowhere in the paper. The other four terms are genuinely true of
+LBP as well as of MBL, which is itself the tell — one mis-keyed citation reused
+across five rows rather than five independent errors.
+
+Confidence is `PROBABLE` and `requested_change` is `CHECK`, not `REPOINT`. The
+cached record is abstract-only, so the full text was not read, and the candidate
+intended paper was inferred rather than read: the obvious one for the
+acute-phase row is Ezekowitz et al., "A human mannose-binding protein is an
+acute-phase reactant that shares sequence homology with other vertebrate
+lectins", J Exp Med 1988 — PMID:2450948, verified against PubMed, same journal
+and era. It is named as a candidate only. (A first guess of PMID:2894396 turned
+out to be an unrelated lymphocyte-virus paper, which is why the id was checked
+before being written down.)
+
+### What is still missing
+
+Thirty-one rows have no literature quote. Twenty-two are the bare
+`GO:0005515` protein-binding rows this review removes under the
+protein-binding policy: the removal is a policy judgement about an uninformative
+term, not a claim that the interactions are false, so a quote establishing each
+interaction would not support the action. Five are the PMID:2477488 rows above,
+where quoting the cited paper would be quoting the wrong paper. Thirty-three
+references still lack `findings`: the GO_REF stubs, the seven Reactome events,
+and the interaction-screen papers (PMID:21106539, PMID:22607836 and others)
+that contain no self-association or function statement about MBL to quote.

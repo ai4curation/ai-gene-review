@@ -27,6 +27,7 @@ prefixes:
 
 imports:
   - linkml:types
+  - evidence
 
 default_prefix: gene_review
 default_range: string
@@ -89,25 +90,6 @@ slots:
     range: string
     description: Summary of the review
     recommended: true
-  supporting_text:
-    range: string
-    description: Supporting text from the publication.
-      This should be exact substrings. Different substrings can be broken up by '...'s. These substrings will be checked against the actual
-      text of the paper. The value must contain verbatim source text, not an empty string or editorial commentary alone.
-      Square brackets may interpolate editorial clarification inside a real quote; bracketed scientific notation from the source remains literal.
-      Omit this optional field when no source quotation is being asserted. For example, you can say
-      '...[CFAP300 shows] transport within cilia is IFT dependent...'
-    implements:
-      - oa:exact
-    recommended: true
-  supporting_text_fulltext:
-    range: string
-    description: Supporting text from the full-text PDF when the full text cannot be committed to the repository.
-      This is an interim solution for cases where we have access to full text but cannot share it publicly.
-      Unlike supporting_text, this field is not validated against cached publication text.
-  full_text_unavailable:
-    range: boolean
-    description: Whether the full text is unavailable
   evidence_type:
     range: EvidenceType
     description: Source GO evidence code (e.g., IDA, IBA, ISS, TAS), or an explicitly supported ECO identifier when the source supplies no GO shorthand.
@@ -220,12 +202,6 @@ slots:
   negated:
     range: boolean
     description: Whether the term is negated
-  reference_id:
-    range: Reference
-    inlined: false
-    implements:
-      - dcterms:references
-    required: true
   original_reference_id:
     range: Reference
     inlined: false
@@ -311,30 +287,6 @@ slots:
       hand; for non-PMID references (GO_REF, Reactome, file:) it is inferred from the
       identifier. Lets analyses ask, e.g., whether review articles or abstracts alone are
       sufficient to support a given annotation action.
-  reference_section_type:
-    range: ManuscriptSection
-    description: Type of section in the reference (e.g., 'ABSTRACT', 'METHODS', 'RESULTS', 'DISCUSSION')
-    recommended: true
-  record_section:
-    range: string
-    multivalued: true
-    pattern: "^(?:REF|[A-Z]{2}(?::[A-Za-z0-9][A-Za-z0-9 ,/_.()-]*)?)$"
-    description: >-
-      For a quote from a database record (currently a cached UniProt record: a flat
-      file, `file:...-uniprot.txt`, or a UniSave snapshot, `file:...-record-evidence.yaml`),
-      the section(s) of the record the quote comes from,
-      as the line code followed, where the line code has one, by its topic: the
-      comment topic for `CC` (e.g. `CC:CAUTION`, `CC:FUNCTION`, `CC:SUBCELLULAR LOCATION`),
-      the feature key for `FT` (e.g. `FT:BINDING`), the database for `DR`
-      (e.g. `DR:Pfam`), and `REF` for a citation block. Plain line codes are used
-      otherwise (e.g. `DE`, `KW`). A quote whose `...`-separated parts come from
-      different sections lists each once, in order. A quote whose text occurs in
-      several sections (a short phrase found in both a keyword and a comment) has
-      no established section and is left without a value. This is the database-record
-      counterpart of `reference_section_type`, which describes manuscript sections.
-      The value is derived from the cited file, so fill it with
-      `just backfill-record-sections` rather than by hand; validation warns when a
-      stated value disagrees with the cited file.
   proposed_new_terms:
     range: ProposedOntologyTerm
     multivalued: true
@@ -761,7 +713,6 @@ classes:
       - findings
       - is_invalid
       - publication_type
-      - full_text_unavailable
       - reference_review
     slot_usage:
       id:
@@ -795,6 +746,9 @@ classes:
     slots:
       - reference_id
       - review_notes
+    slot_usage:
+      reference_id:
+        description: The identifier that replaces the original one.
     attributes:
       reason:
         range: ReferenceReplacementReasonEnum
@@ -1054,8 +1008,11 @@ classes:
         description: >-
           Identifier of the defective record where one exists, e.g. a GO-CAM
           activity id (gomodel:.../...), a UniProt accession, or an
-          IntAct interaction id. For a GOA row, which is identified by the
-          enclosing annotation, leave unset.
+          IntAct interaction id. Leave unset when the defective record is the
+          enclosing annotation itself, as it is for most GOA rows. Set it when
+          the defective record is a different one, most often the donor of a
+          propagated row: then requested_change describes what should happen to
+          that record, not to the enclosing row, which follows from it.
       slot:
         range: string
         description: >-
@@ -1118,7 +1075,6 @@ classes:
     slots:
       - statement
       - supporting_text
-      - full_text_unavailable
       - reference_section_type
       - record_section
       - finding_review
@@ -1141,50 +1097,12 @@ classes:
           that contradict, overturn, or corroborate the original finding. Each snippet is
           attributed to its explicit reference_id, not the parent finding's publication.
 
-  SupportingTextInReference:
-    description: A supporting text in a reference.
-    slots:
-      - reference_id
-      - supporting_text
-      - supporting_text_fulltext
-      - full_text_unavailable
-      - reference_section_type
-      - record_section
-
   # ============== Module KB Classes ==============
   #
   # Modules are reusable, recursively decomposable biological sketches. They
   # intentionally do not try to be GO-CAMs or exports of gene reviews. They
   # provide a place to bag together functions, processes, locations, variants,
   # and causal/temporal connections with lightweight provenance.
-
-  EvidenceItem:
-    description: >-
-      A lightweight citable source for module-level assertions. The source may
-      be a PMID, DOI, database record, local file, pathway record, issue, or any
-      other citable artifact. When a literature source_id (PMID/DOI) is paired
-      with a supporting_text, that quote is validated verbatim (normalized
-      substring) against the cached publication by the project's module
-      supporting-text check (ai_gene_review.validation.module_validator), using
-      the same matcher as gene reviews; non-literature source_ids (GO, file:,
-      Reactome, PANTHER, ...) carry no supporting_text quote and are not fetched.
-    attributes:
-      source_id:
-        range: string
-        required: true
-        description: Identifier for the evidence source, e.g. PMID:123456, DOI:..., Reactome:R-HSA-..., MetaCyc:..., file:...
-      title:
-        range: string
-      statement:
-        range: string
-        description: The assertion this evidence supports in this module.
-      supporting_text:
-        range: string
-        description: Optional quote or excerpt from the evidence source.
-      url:
-        range: string
-      notes:
-        range: string
 
   Descriptor:
     description: >-
@@ -1251,6 +1169,36 @@ classes:
           examples, an ancestral node makes a clade-level evolutionary claim:
           extant descendants are inferred to retain the function unless there is
           evidence of divergence, neofunctionalization, or loss of key residues.
+      clade_nodes:
+        range: CladeNodeDescriptor
+        multivalued: true
+        inlined_as_list: true
+        description: >-
+          PANTHER tree node(s) whose descendants are among the proteins this
+          descriptor means. A clade node adds members: the descriptor selects
+          the union of the proteins below its clade nodes and the proteins
+          matched by its term and family_terms. It never narrows those other
+          groundings, so a node may cover only part of the intended group (one
+          phylum's clade, say) beside family_terms that cover the rest. Use
+          this when no single subfamily covers the intended ortholog group
+          (PANTHER may split one group between subfamilies of the same name)
+          or when part of the group has a clean node and part does not. A
+          clade node states membership only: it makes no claim that a function
+          arose at the node, and needs no PAINT IBD. The descriptor must also
+          name the PANTHER family (in term or family_terms) whose tree the node
+          belongs to. Representative members that are leaves of that tree must
+          sit below one of the nodes.
+
+  CladeNodeDescriptor:
+    is_a: Descriptor
+    description: >-
+      A PANTHER tree node (a PTN identifier, e.g. PANTHER:PTN001252392) used
+      to delimit a clade: the extant proteins below the node. It states
+      membership only. Unlike an AncestralNodeDescriptor it does not say that
+      a function arose at, or was present in, the ancestor the node
+      represents. PTN identifiers are designed to carry forward between
+      PANTHER releases, which subfamily identifiers do not. Use the
+      description to say what the clade covers and what it leaves out.
 
   AncestralNodeDescriptor:
     is_a: Descriptor
@@ -2027,10 +1975,10 @@ classes:
         description: >-
           Reference to the gene review compared against, e.g.
           file:human/TP53/TP53-ai-review.yaml.
-      supporting_text:
-        range: string
-        description: Verbatim supporting text from a cited reference, where applicable.
       evidence:
+        description: >-
+          Sources for the verdict. Quotes go here, each beside the source_id it was
+          copied from.
         range: EvidenceItem
         multivalued: true
         inlined_as_list: true
@@ -2549,7 +2497,9 @@ classes:
         inlined_as_list: true
         description: >-
           Cellular anatomical entities (e.g. membranes, nucleus, cytosol, organelle
-          parts) where the gene product functions. Do NOT use this for protein-containing
+          parts) or virion components (e.g. virion membrane, for a viral protein)
+          where the gene product functions: descendants of GO:0110165 or GO:0044423,
+          per GORULE:0000061. Do NOT use this for protein-containing
           complexes (GO:0032991 and its descendants) — record complex membership in
           in_complex instead.
         bindings:
@@ -4302,6 +4252,21 @@ enums:
           annotated from a protein expressed in heterologous cells, which can
           support X but cannot reach Y. The correction is usually the plain
           activity term.
+      BACKGROUND_CLAIM_CURATED:
+        description: >-
+          The annotation rests on a statement the cited paper makes about earlier
+          work (typically in its abstract or introduction, with a citation), not
+          on any result the paper itself reports. The paper can be sound; it
+          contains no experiment on this gene for this term. Pair with
+          defect_type WRONG_REFERENCE; corrected_value is the primary paper the
+          statement cites, when it can be identified.
+      OVERINTERPRETED_RESULT:
+        description: >-
+          The paper does report an experiment on this gene, but the annotation
+          claims more than the result shows, e.g. a NOT drawn from a weak
+          single-knockdown phenotype that a redundant paralog or homeolog masks,
+          or a process term drawn from a marker change alone. Distinct from
+          SPECULATION_AS_ASSERTION, where the source itself hedges.
       OTHER: {}
       UNKNOWN: {}
 
@@ -4668,6 +4633,14 @@ enums:
         description: combinatorial computational and experimental evidence used in manual assertion
         meaning: ECO:0007744
 
+      "ECO:0000312":
+        description: >-
+          imported information used in manual assertion. Like ECO:0007744, this has no
+          GAF letter code, so QuickGO serves such a row with a null goEvidence and a
+          resource submitting GPAD can place it in a GOA file with the evidence-code
+          column empty. See docs/goa-evidence.md.
+        meaning: ECO:0000312
+
   PaintLossEvidenceEnum:
     description: PAINT evidence codes that record a loss of function on a tree node.
     permissible_values:
@@ -4934,10 +4907,16 @@ enums:
         - rdfs:subClassOf
 
   GOCellularLocationEnum:
-    description: A cellular location term in the GO ontology (excludes protein-containing complexes)
+    description: >-
+      A cellular location term in the GO ontology: a descendant of GO:0110165
+      cellular anatomical entity or of GO:0044423 virion component, the two
+      branches GORULE:0000061 allows with located_in / is_active_in /
+      colocalizes_with. Excludes protein-containing complexes (GO:0032991),
+      which take part_of.
     reachable_from:
       source_nodes:
         - GO:0110165
+        - GO:0044423
       is_direct: false
       relationship_types:
         - rdfs:subClassOf
@@ -5007,98 +4986,6 @@ enums:
         description: No PENDING annotations, but may have validation warnings - review is complete but needs refinement
       COMPLETE:
         description: No PENDING annotations and no validation warnings - review is fully complete and validated
-
-  ManuscriptSection:
-    description: |-
-      Sections of a scientific manuscript or publication
-    permissible_values:
-
-      TITLE:
-        description: Title section
-        meaning: IAO:0000305  # document title
-        annotations:
-          order: 1
-
-      ABSTRACT:
-        description: Abstract
-        meaning: IAO:0000315  # abstract
-        annotations:
-          order: 3
-          typical_length: 150-300 words
-
-      KEYWORDS:
-        description: Keywords
-        meaning: IAO:0000630  # keywords section
-        annotations:
-          order: 4
-
-      # Main Text
-      INTRODUCTION:
-        description: Introduction/Background
-        meaning: IAO:0000316  # introduction to a publication about an investigation
-        annotations:
-          order: 5
-          aliases: Background
-
-      LITERATURE_REVIEW:
-        description: Literature review
-        meaning: IAO:0000639  # related work section
-        annotations:
-          order: 6
-          optional: true
-
-      METHODS:
-        description: Methods/Materials and Methods
-        meaning: IAO:0000317  # methods section
-        annotations:
-          order: 7
-          aliases: Materials and Methods, Methodology, Experimental
-
-      RESULTS:
-        description: Results
-        meaning: IAO:0000318  # results section
-        annotations:
-          order: 8
-          aliases: Findings
-
-      DISCUSSION:
-        description: Discussion
-        meaning: IAO:0000319  # discussion section of a publication about an investigation
-        annotations:
-          order: 9
-
-      CONCLUSIONS:
-        description: Conclusions
-        meaning: IAO:0000615  # conclusion section
-        annotations:
-          order: 10
-          aliases: Conclusion
-
-      APPENDICES:
-        description: Appendices
-        meaning: IAO:0000326  # supplementary material to a document
-        annotations:
-          order: 13
-          aliases: Appendix
-
-      SUPPLEMENTARY_MATERIAL:
-        description: Supplementary material
-        meaning: IAO:0000326  # supplementary material to a document
-        annotations:
-          order: 14
-          aliases: Supporting Information, Supplemental Data
-          location: often online-only
-
-      DATABASE_ENTRY:
-        description: Database entry
-        annotations:
-          order: 15
-
-      OTHER:
-        description: Other main text section
-        annotations:
-          catch_all: true
-
 
   # ============== Rule Review Enums ==============
 
@@ -5753,7 +5640,7 @@ enums:
       correctness (does the identifier point to the intended paper that supports its use) and
       scientific soundness (is that paper's claim reliable). Single-valued: record the most salient
       issue and elaborate in review_notes. Complements is_invalid (retracted/replaced) and
-      full_text_unavailable.
+      full_text_request.
     permissible_values:
       VERIFIED:
         description: Identifier resolves to the intended paper, which supports how it is used, with no soundness concerns
@@ -5949,7 +5836,9 @@ enums:
       WRONG:
         description: >-
           The activity contradicts the evidence or violates a hard best-practice
-          rule (e.g. binding-as-function, wrong causal directionality).
+          rule (e.g. wrong causal directionality, a function on the wrong gene
+          product). A binding-only activity whose binding is supported is
+          UNCERTAIN, not WRONG.
 
   GoCamConsistencyEnum:
     description: >-

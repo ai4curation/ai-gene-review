@@ -11,11 +11,11 @@ P. syringae, P. putida, PA14 genomics and expression papers).
 ### Literature
 
 - Two NRPS modules (C-A-PCP x2), PTHR45527:SF1; adjacent to pvdD (PA2399).
-- PAO1 pyoverdine NRPSs [PMID:15271355 "Analysis of other IRCPs and the P. aeruginosa genome enabled the remaining pyoverdine NRPSs to be identified."]
+- PAO1 pyoverdine NRPSs [source: PMID:15271355 "Analysis of other IRCPs and the P. aeruginosa genome enabled the remaining pyoverdine NRPSs to be identified."]
   (abstract only; PvdJ is not named in the abstract).
 - The PseudoCAP seed paper is about another species, read in full:
-  [PMID:19854904 "To investigate the role of iron uptake mediated by the siderophore pyoverdine in the virulence of the plant pathogen Pseudomonas syringae pv. tabaci 6605, three predicted pyoverdine synthesis-related genes, pvdJ, pvdL, and fpvA, were mutated."];
-  its pvdJ is described as a [PMID:19854904 "pyoverdine side chain peptide synthetase III"] (an L-Thr-L-Ser component).
+  [source: PMID:19854904 "To investigate the role of iron uptake mediated by the siderophore pyoverdine in the virulence of the plant pathogen Pseudomonas syringae pv. tabaci 6605, three predicted pyoverdine synthesis-related genes, pvdJ, pvdL, and fpvA, were mutated."];
+  its pvdJ is described as a [source: PMID:19854904 "pyoverdine side chain peptide synthetase III"] (an L-Thr-L-Ser component).
 
 ### Decisions
 

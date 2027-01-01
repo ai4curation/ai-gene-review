@@ -5,9 +5,7 @@
 PSEPK Q88FD7 is assigned to the KdpA family by UniProt and retains the role of
 the potassium-selective, channel-like subunit. The E. coli KdpFABC crystal
 structure directly places potassium in the KdpA selectivity filter and separates
-the KdpA ion pathway from the KdpB ATPase machinery [PMID:28636601, "one
-channel-like subunit (KdpA) belonging to the superfamily of potassium
-transporters"]. The completed OpenScientist report independently identifies the
+the KdpA ion pathway from the KdpB ATPase machinery [source: PMID:28636601 "one channel-like subunit (KdpA) belonging to the superfamily of potassium transporters"]. The completed OpenScientist report independently identifies the
 same architecture and explicitly notes that direct P. putida biochemical data
 were not found [file:PSEPK/kdpA/kdpA-deep-research-openscientist.md].
 

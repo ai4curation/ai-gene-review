@@ -12,43 +12,43 @@ UniProt REST. All PMIDs below were verified by E-utilities esummary and cached w
 ## Identity and activity
 
 - Partially purified from M. sedula; gene identified through the S. tokodaii ortholog.
-  [PMID:17041055 "Extracts of Metallosphaera sedula contained NADPH-specific malonyl-CoA reductase activity that was 10-fold up-regulated under autotrophic growth conditions."]
-- Reaction: [PMID:17041055 "The enzyme catalyzes the following reaction: malonyl-CoA + NADPH + H+ --> malonate-semialdehyde + CoA + NADP+."]
-- Cofactor specificity: [PMID:17041055 "The enzyme was specific for NADPH (Km = 25 microM) and malonyl-CoA (Km = 40 microM)."]
+  [source: PMID:17041055 "Extracts of Metallosphaera sedula contained NADPH-specific malonyl-CoA reductase activity that was 10-fold up-regulated under autotrophic growth conditions."]
+- Reaction: [source: PMID:17041055 "The enzyme catalyzes the following reaction: malonyl-CoA + NADPH + H+ --> malonate-semialdehyde + CoA + NADP+."]
+- Cofactor specificity: [source: PMID:17041055 "The enzyme was specific for NADPH (Km = 25 microM) and malonyl-CoA (Km = 40 microM)."]
   (These kinetics are for the recombinant S. tokodaii enzyme.) No NAD binding/use is reported.
-- Thiol/cysteine mechanism: [PMID:17041055 "Its activity was stimulated by Mg2+ and thiols and inactivated by thiol-blocking agents, suggesting the existence of a cysteine adduct in the course of the catalytic cycle."]
+- Thiol/cysteine mechanism: [source: PMID:17041055 "Its activity was stimulated by Mg2+ and thiols and inactivated by thiol-blocking agents, suggesting the existence of a cysteine adduct in the course of the catalytic cycle."]
 - The enzyme is also the succinyl-CoA reductase of the cycle (promiscuous):
-  [PMID:19684143 "Interestingly, succinyl-CoA reductase turned out to be identical to malonyl-CoA reductase."]
+  [source: PMID:19684143 "Interestingly, succinyl-CoA reductase turned out to be identical to malonyl-CoA reductase."]
   The succinyl-CoA reductase partially purified from autotrophic M. sedula was identified
   by peptide mass fingerprinting as Msed_0709:
-  [PMID:19684143 "The enzyme preparation catalyzed malonyl-CoA and succinyl-CoA reduction with NADPH at the same rate"]
-  [PMID:19684143 "These data showed that malonyl-CoA reductase is a promiscuous enzyme and acts nearly equally well with malonyl-CoA and succinyl-CoA."]
-  [PMID:19684143 "In our previous study of malonyl-CoA reductase ( 1 ), the ability to reduce succinyl-CoA efficiently was erroneously overlooked."]
+  [source: PMID:19684143 "The enzyme preparation catalyzed malonyl-CoA and succinyl-CoA reduction with NADPH at the same rate"]
+  [source: PMID:19684143 "These data showed that malonyl-CoA reductase is a promiscuous enzyme and acts nearly equally well with malonyl-CoA and succinyl-CoA."]
+  [source: PMID:19684143 "In our previous study of malonyl-CoA reductase ( 1 ), the ability to reduce succinyl-CoA efficiently was erroneously overlooked."]
 - Structure (S. tokodaii ortholog): homotetramer; NADP+ and CoA occupy the same bispecific
-  site in succession. [PMID:23325803 "MCR is a homotetramer."]
-  [PMID:23325803 "Structural analysis revealed an unexpected reaction cycle in which NADP + and CoA successively occupy identical binding sites."]
+  site in succession. [source: PMID:23325803 "MCR is a homotetramer."]
+  [source: PMID:23325803 "Structural analysis revealed an unexpected reaction cycle in which NADP + and CoA successively occupy identical binding sites."]
   Covalent acyl-cysteine (thioester) intermediate by analogy with the ASD Cys-aspartyl adduct.
 
 ## Pathway
 
 - 3-hydroxypropionate/4-hydroxybutyrate (3HP/4HB) CO2-fixation cycle of autotrophic
-  Sulfolobales. [PMID:18079405 "We discovered that an autotrophic member of the archaeal order Sulfolobales, Metallosphaera sedula, fixed CO2 with acetyl-coenzyme A (acetyl-CoA)/propionyl-CoA carboxylase as the key carboxylating enzyme."]
+  Sulfolobales. [source: PMID:18079405 "We discovered that an autotrophic member of the archaeal order Sulfolobales, Metallosphaera sedula, fixed CO2 with acetyl-coenzyme A (acetyl-CoA)/propionyl-CoA carboxylase as the key carboxylating enzyme."]
 - MCR catalyses two reductive steps: malonyl-CoA -> malonate semialdehyde (first half) and
   succinyl-CoA -> succinate semialdehyde (second half, regenerating acetyl-CoA).
-  [PMID:23325803 "Yet, the archaeal enzyme catalyzes also the reduction of succinyl-CoA onwards in the autotrophic cycle ( 10 ), which is required for regeneration of the starting molecule acetyl-CoA"]
+  [source: PMID:23325803 "Yet, the archaeal enzyme catalyzes also the reduction of succinyl-CoA onwards in the autotrophic cycle ( 10 ), which is required for regeneration of the starting molecule acetyl-CoA"]
 - Heterologous use: Msed_0709 ("E2") was one of five M. sedula genes expressed in
   Pyrococcus furiosus to make 3-hydroxypropionate from CO2 + H2.
-  [PMID:23530213 "E2 (malonyl/succinyl-CoA reductase, Msed_0709)"]
+  [source: PMID:23530213 "E2 (malonyl/succinyl-CoA reductase, Msed_0709)"]
 - MCR is unrelated to the bifunctional Chloroflexus MCR (convergent evolution).
-  [PMID:17041055 "It does not exhibit any significant similarity with malonyl-CoA reductase from Chloroflexus aurantiacus."]
+  [source: PMID:17041055 "It does not exhibit any significant similarity with malonyl-CoA reductase from Chloroflexus aurantiacus."]
 
 ## Evolution: ASD paralog, not ASD
 
-- [PMID:17041055 "Malonyl-CoA reductase has 38% amino acid sequence identity to aspartate-semialdehyde dehydrogenase, suggesting a common ancestor for both proteins."]
-- [PMID:23325803 "The two paralogous MCR and ASD enzymes show ∼40% amino acid sequence identity in the same organism, and their genes mcr and asd have different chromosomal locations."]
-- [PMID:23325803 "The mcr gene occurs only in autotrophic Sulfolobales underlining its role in the carbon fixation cycle and its neighbor genes are generally not conserved among different species."]
-- [PMID:23325803 "The asd gene clusters together with threonine synthase, aspartokinase, and ornithine carbamoyltransferase, among other genes, which is in line with its role in the biosynthesis of amino acids of the aspartate family."]
-- [PMID:19684143 "The gene for malonyl-CoA/succinyl-CoA reductase (Msed_0709) is located between genes encoding hypothetical proteins; no known gene of the 3-hydroxypropionate/4-hydroxybutyrate cycle is located nearby."]
+- [source: PMID:17041055 "Malonyl-CoA reductase has 38% amino acid sequence identity to aspartate-semialdehyde dehydrogenase, suggesting a common ancestor for both proteins."]
+- [source: PMID:23325803 "The two paralogous MCR and ASD enzymes show ∼40% amino acid sequence identity in the same organism, and their genes mcr and asd have different chromosomal locations."]
+- [source: PMID:23325803 "The mcr gene occurs only in autotrophic Sulfolobales underlining its role in the carbon fixation cycle and its neighbor genes are generally not conserved among different species."]
+- [source: PMID:23325803 "The asd gene clusters together with threonine synthase, aspartokinase, and ornithine carbamoyltransferase, among other genes, which is in line with its role in the biosynthesis of amino acids of the aspartate family."]
+- [source: PMID:19684143 "The gene for malonyl-CoA/succinyl-CoA reductase (Msed_0709) is located between genes encoding hypothetical proteins; no known gene of the 3-hydroxypropionate/4-hydroxybutyrate cycle is located nearby."]
 
 ### Own check of the M. sedula ASD paralog (UniProt REST, 2026-10-15)
 

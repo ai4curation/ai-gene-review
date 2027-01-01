@@ -12,7 +12,7 @@ HHAT (Hedgehog acyltransferase, UniProt Q5VTY9, HGNC:18023, 493 aa, chromosome
 O-acyltransferase (MBOAT) superfamily. UniProt's recommended name is
 **Protein-cysteine N-palmitoyltransferase HHAT**, and UniProt assigns it to the
 "membrane-bound acyltransferase family, HHAT subfamily"
-[file:human/HHAT/HHAT-uniprot.txt "Belongs to the membrane-bound acyltransferase family. HHAT"].
+[source: file:human/HHAT/HHAT-uniprot.txt "Belongs to the membrane-bound acyltransferase family. HHAT"].
 PANTHER places it in family PTHR13285 (official name `ACYLTRANSFERASE`),
 subfamily PTHR13285:SF20 `PROTEIN-CYSTEINE N-PALMITOYLTRANSFERASE HHAT`
 (`interpro/panther/panther.obo`,
@@ -22,15 +22,10 @@ SF19), the yeast MBOATs GUP1/GUP2, and the bacterial DltB/AlgI acyltransferases.
 
 Topology: ten transmembrane domains plus two reentrant loops, with the catalytic
 His and Asp on opposite faces of the ER membrane
-[PMID:25505265 "We show that HHAT is comprised of ten transmembrane domains and
-two reentrant loops with the critical His and Asp residues on opposite sides of
-the endoplasmic reticulum membrane."], and the protein is itself palmitoylated on
+[source: PMID:25505265 "We show that HHAT is comprised of ten transmembrane domains and two reentrant loops with the critical His and Asp residues on opposite sides of the endoplasmic reticulum membrane."], and the protein is itself palmitoylated on
 several cytosolic cysteines. Mutating the conserved catalytic His abolishes
-activity [PMID:25505265 "mutation of the conserved His residue in the
-hypothesized catalytic domain results in a complete loss of HHAT
-palmitoylation"]. A bound heme b is required for function
-[PMID:34890564 "revealing a heme group bound to HHAT that is essential for HHAT
-function"].
+activity [source: PMID:25505265 "mutation of the conserved His residue in the hypothesized catalytic domain results in a complete loss of HHAT palmitoylation"]. A bound heme b is required for function
+[source: PMID:34890564 "revealing a heme group bound to HHAT that is essential for HHAT function"].
 
 Seven isoforms are annotated (Q5VTY9-1 … Q5VTY9-7); no GOA row is
 isoform-specific, so no `isoform` field is set.
@@ -40,12 +35,8 @@ isoform-specific, so no `isoform` field is set.
 HHAT transfers palmitate from palmitoyl-CoA onto the **alpha-amino group** of the
 N-terminal cysteine of Hedgehog proteins, forming an **amide (N-linked)** bond -
 not a thioester on the cysteine sulfur. This was established biochemically
-[PMID:18534984 "We provide direct biochemical evidence that Hhat is a PAT with
-specificity for attaching palmitate via amide linkage to the N-terminal cysteine
-of Shh."] and then visualised directly in the product complex
-[PMID:34112694 "including density for the amide linkage to the N-terminal
-cysteine (C24) of Hedgehog, indicates that the palmitoylation reaction has
-occurred"]. UniProt encodes it as RHEA:59528,
+[source: PMID:18534984 "We provide direct biochemical evidence that Hhat is a PAT with specificity for attaching palmitate via amide linkage to the N-terminal cysteine of Shh."] and then visualised directly in the product complex
+[source: PMID:34112694 "including density for the amide linkage to the N-terminal cysteine (C24) of Hedgehog, indicates that the palmitoylation reaction has occurred"]. UniProt encodes it as RHEA:59528,
 `N-terminal L-cysteinyl-[protein] + hexadecanoyl-CoA = N-terminal
 N-hexadecanoyl-L-cysteinyl-[protein] + CoA + H(+)`, and a second reaction
 (RHEA:59580) for the cholesterylated substrate.
@@ -79,25 +70,16 @@ residue to form N-palmitoyl-L-cysteine") sits beside
 
 The ER membrane is the site of catalysis. Every structural and biochemical study
 agrees:
-[PMID:34112694 "HHAT is an endoplasmic reticulum (ER) membrane protein that
-catalyzes the transfer of a palmitoyl lipid from palmitoyl-CoA to the N-terminal
-cysteine of Hedgehog precursor proteins"];
-[PMID:31875564 "Shh palmitoylation is catalyzed on the luminal side of the
-endoplasmic reticulum (ER) by Hedgehog acyltransferase (Hhat), an ER-resident
-enzyme."];
-[PMID:25505265 "Hedgehog acyltransferase (HHAT) is the enzyme in the endoplasmic
-reticulum that palmitoylates Hedgehog proteins"].
+[source: PMID:34112694 "HHAT is an endoplasmic reticulum (ER) membrane protein that catalyzes the transfer of a palmitoyl lipid from palmitoyl-CoA to the N-terminal cysteine of Hedgehog precursor proteins"];
+[source: PMID:31875564 "Shh palmitoylation is catalyzed on the luminal side of the endoplasmic reticulum (ER) by Hedgehog acyltransferase (Hhat), an ER-resident enzyme."];
+[source: PMID:25505265 "Hedgehog acyltransferase (HHAT) is the enzyme in the endoplasmic reticulum that palmitoylates Hedgehog proteins"].
 The active site is membrane-embedded, reached by palmitoyl-CoA from the cytosolic
 leaflet and by the Hedgehog peptide from the lumen
-[PMID:34890564 "Our multidisciplinary analysis provides a detailed view of the
-mechanism by which HHAT adapts the membrane environment to transfer an acyl chain
-across the endoplasmic reticulum membrane."].
+[source: PMID:34890564 "Our multidisciplinary analysis provides a detailed view of the mechanism by which HHAT adapts the membrane environment to transfer an acyl chain across the endoplasmic reticulum membrane."].
 
 Golgi localisation is a weaker, secondary claim. The abstract of the primary
 paper says only that the modification happens en route through the secretory
-system [PMID:18534984 "Both the Shh precursor and mature protein are
-N-palmitoylated by Hhat, and the reaction occurs during passage through the
-secretory pathway."], and UniProt records the Golgi assignment as a **curator
+system [source: PMID:18534984 "Both the Shh precursor and mature protein are N-palmitoylated by Hhat, and the reaction occurs during passage through the secretory pathway."], and UniProt records the Golgi assignment as a **curator
 inference** rather than a direct observation
 (`Golgi apparatus membrane {ECO:0000305|PubMed:18534984}`, and
 `Note=Co-localizes with SHH in the ER and Golgi membrane.
@@ -110,11 +92,8 @@ membrane is where all the characterised chemistry happens.
 
 Asciolla and Resh reported that HHAT also moves its own acyl donor across the ER
 membrane, and that this is separable from catalysis:
-[PMID:31875564 "Reconstitution of purified Hhat into liposomes provided further
-evidence that palmitoyl-CoA uptake activity is an intrinsic property of Hhat."]
-and [PMID:31875564 "implying that Hhat serves a dual function as a palmitoyl
-acyltransferase and a conduit to supply palmitoyl-CoA to the luminal side of the
-ER."] UniProt states it as a FUNCTION with ECO:0000269 from three papers:
+[source: PMID:31875564 "Reconstitution of purified Hhat into liposomes provided further evidence that palmitoyl-CoA uptake activity is an intrinsic property of Hhat."]
+and [source: PMID:31875564 "implying that Hhat serves a dual function as a palmitoyl acyltransferase and a conduit to supply palmitoyl-CoA to the luminal side of the ER."] UniProt states it as a FUNCTION with ECO:0000269 from three papers:
 `Promotes the transfer of palmitoyl-CoA from the cytoplasmic to the luminal side
 of the endoplasmic reticulum membrane, where hedgehog palmitoylation occurs
 (PubMed:31875564, PubMed:34112694, PubMed:34890564)`.
@@ -131,12 +110,9 @@ grounds.
    show palmitoyl-CoA entering an "archway" and a membrane-embedded reaction
    chamber within the enzyme, i.e. substrate access to the active site rather
    than net transport of a cargo released on the far side
-   [PMID:34112694 "The attached lipid is required for downstream signaling and is
-   structurally recognized by the Hedgehog receptor Patched1"] is the ligand-side
+   [source: PMID:34112694 "The attached lipid is required for downstream signaling and is structurally recognized by the Hedgehog receptor Patched1"] is the ligand-side
    claim; the mechanism claim is
-   [PMID:34890564 "Our multidisciplinary analysis provides a detailed view of the
-   mechanism by which HHAT adapts the membrane environment to transfer an acyl
-   chain across the endoplasmic reticulum membrane."]
+   [source: PMID:34890564 "Our multidisciplinary analysis provides a detailed view of the mechanism by which HHAT adapts the membrane environment to transfer an acyl chain across the endoplasmic reticulum membrane."]
 
 Also, the only GO MF term close to the claim, `GO:0015607 ABC-type
 fatty-acyl-CoA transporter activity`, is wrong by construction (HHAT is not an
@@ -184,16 +160,11 @@ additional references.
 
 HHAT's product is what licenses Hedgehog reception. The palmitate is not
 decoration: it is structurally read by Patched
-[PMID:34112694 "The attached lipid is required for downstream signaling and is
-structurally recognized by the Hedgehog receptor Patched1"], and palmitoylation
+[source: PMID:34112694 "The attached lipid is required for downstream signaling and is structurally recognized by the Hedgehog receptor Patched1"], and palmitoylation
 is required for signalling at both ranges
-[PMID:18534984 "Palmitoylation of Sonic Hedgehog (Shh) is critical for effective
-long- and short-range signaling."] and
-[PMID:31875564 "Attachment of palmitate to the N terminus of Sonic hedgehog
-(Shh) is essential for Shh signaling."]. Reactome makes the loss-of-function
-side of the same point [Reactome:R-HSA-5358343 "Mutation or depletion of the HHAT
-enzyme and mutation of the palmitoyl acceptor cysteine in Hh itself abrogates
-palmitoylation of the ligand and reduces Hh signaling"].
+[source: PMID:18534984 "Palmitoylation of Sonic Hedgehog (Shh) is critical for effective long- and short-range signaling."] and
+[source: PMID:31875564 "Attachment of palmitate to the N terminus of Sonic hedgehog (Shh) is essential for Shh signaling."]. Reactome makes the loss-of-function
+side of the same point [source: Reactome:R-HSA-5358343 "Mutation or depletion of the HHAT enzyme and mutation of the palmitoyl acceptor cysteine in Hh itself abrogates palmitoylation of the ligand and reduces Hh signaling"].
 
 GOA expresses this as **GO:0045880 positive regulation of smoothened signaling
 pathway** (three human IDA rows plus an Ensembl-Compara IEA; mouse Hhat has two
@@ -268,20 +239,16 @@ of the two, which is one more reason to accept rather than deepen it.
 groups` is three levels above GO:0019706 (GO:0019706 -> GO:0016409 -> GO:0016747)
 and says nothing specific about HHAT. Both rows come from cached Reactome
 reactions whose own text is far more specific than the term they export:
-[Reactome:R-HSA-5358343 "the N-terminal fragment of Hh (Hh-Np) is also
-palmitoylated by the O-acyltransferase HHAT"] and the disease-mutant reaction
-[Reactome:R-HSA-5483229 "the mutant protein is unable to palmitoylate SHH or DHH
-in an in vitro assay"]. Both are modified to GO:0016409 palmitoyltransferase
+[source: Reactome:R-HSA-5358343 "the N-terminal fragment of Hh (Hh-Np) is also palmitoylated by the O-acyltransferase HHAT"] and the disease-mutant reaction
+[source: Reactome:R-HSA-5483229 "the mutant protein is unable to palmitoylate SHH or DHH in an in vitro assay"]. Both are modified to GO:0016409 palmitoyltransferase
 activity - the most specific existing term that is chemically correct for HHAT.
 
 ## 9. The one GO:0005515 row
 
 A single IPI row from HuRI with partner SDCBP (O00560, syntenin-1). HuRI is a
 systematic yeast two-hybrid screen
-[PMID:32296183 "We screened this search space a total of nine times with a panel
-of three Y2H assay versions"] whose authors state that
-[PMID:32296183 "the cellular function of most individual PPIs remains to be
-elucidated"]. Syntenin-1 is a PDZ-domain adaptor of the syndecan/exosome axis and
+[source: PMID:32296183 "We screened this search space a total of nine times with a panel of three Y2H assay versions"] whose authors state that
+[source: PMID:32296183 "the cellular function of most individual PPIs remains to be elucidated"]. Syntenin-1 is a PDZ-domain adaptor of the syndecan/exosome axis and
 appears in no described HHAT mechanism; there is no follow-up and no more
 informative molecular function to modify to. Removed as uninformative, which is
 not a claim that the interaction is false.
@@ -296,22 +263,15 @@ chondrodysplasia and micromelia, and 46,XY gonadal dysgenesis
 PubMed:30912300, PubMed:34890564, PubMed:35045414, PubMed:36303863,
 PubMed:40326711 - only PMID:34890564 is cached). The G287V allele is the one
 Reactome models
-[Reactome:R-HSA-5483229 "A G287V loss-of-function mutation in HHAT was
-identified in a rare case of Syndromic 46, XY Disorder of Sex Development, which
-results in testis dysgenesis."]. HHAT is also a cancer drug target; the inhibitor
+[source: Reactome:R-HSA-5483229 "A G287V loss-of-function mutation in HHAT was identified in a rare case of Syndromic 46, XY Disorder of Sex Development, which results in testis dysgenesis."]. HHAT is also a cancer drug target; the inhibitor
 IMP-1575 occludes the active site
-[PMID:34890564 "A structure of HHAT bound to potent small-molecule inhibitor
-IMP-1575 revealed conformational changes in the active site that occlude
-substrate binding."]. Disease terms are not GO annotations and no action follows.
+[source: PMID:34890564 "A structure of HHAT bound to potent small-molecule inhibitor IMP-1575 revealed conformational changes in the active site that occlude substrate binding."]. Disease terms are not GO annotations and no action follows.
 
 ## 11. Substrate specificity
 
 Worth recording because it bounds the annotation: HHAT acylates Hedgehog proteins
 and apparently nothing else.
-[PMID:18534984 "Other palmitoylated proteins (e.g. PSD95 and Wnt) are not
-substrates for Hhat, and Porcupine, a putative Wnt PAT, does not palmitoylate
-Shh."] and
-[PMID:34112694 "The enzyme displays exquisite selectivity for Hedgehog proteins,
-which are thought to be its only substrates"]. The acceptor consensus is the
+[source: PMID:18534984 "Other palmitoylated proteins (e.g. PSD95 and Wnt) are not substrates for Hhat, and Porcupine, a putative Wnt PAT, does not palmitoylate Shh."] and
+[source: PMID:34112694 "The enzyme displays exquisite selectivity for Hedgehog proteins, which are thought to be its only substrates"]. The acceptor consensus is the
 Hedgehog N-terminal `CGPGR` motif. This is why the MF and BP terms can be tied
 to the Hedgehog pathway without the enzyme being a pathway component.

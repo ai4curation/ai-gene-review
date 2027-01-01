@@ -1,0 +1,7 @@
+# Chitin synthesis by cryptococcal Chs2
+
+Banks et al. compared the conserved catalytic regions of the cryptococcal synthases. Their analysis groups Chs2 and Chs7 in class III and places Chs3 in class IV. Lenardon et al. reproduce those assignments in Table 1. Banks et al. report a chitosan defect for Chs3. This supports the donor on the H99 Chs2 sequence-similarity annotations, while the H99 Chs2 substrate assignment also draws on its own catalytic domain. [Banks et al.](https://doi.org/10.1128/EC.4.11.1902-1912.2005) · [Lenardon et al.](https://doi.org/10.1016/j.mib.2010.05.002)
+
+Rodrigues et al. observed altered surface-fiber distribution in the H99 chs2 mutant. Their capsule and polysaccharide measurements address cell-wall architecture. Neither measures UDP-GlcNAc transfer by isolated Chs2. [Rodrigues et al.](https://doi.org/10.1016/j.tcsw.2018.05.002)
+
+Weber et al. examined the full set of eight U. maydis synthases by fluorescent fusion. Their abstract reports that “fusions to all CHSs localize to septa”. This includes the SF44 Chs2 homolog P30599. The H99 protein has a predicted multipass topology. A literature search with CHS2, CNAG_03326 and the cryptococcal species name found no imaging study that resolves the endogenous H99 protein at a septum. [Weber et al.](https://doi.org/10.1105/tpc.105.037341) · [H99 UniProt record](CHS2-uniprot.txt) · [Reference-tree comparison](CHS2-bioinformatics/RESULTS.md)

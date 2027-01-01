@@ -23,19 +23,13 @@ the vectorial (ratchet/motor) inward movement of the incoming polypeptide.
 - **Worm identity + import-machinery membership + co-regulation (direct worm data).**
   Xin et al. 2022 (worm, full text) explicitly identify tin-44 as the C. elegans homolog of
   mammalian tim44 and place it in the matrix-pulling step of import:
-  [PMID:35608535 "After passing through the inner membrane pore formed by TIM17 and TIM23, the
-  precursor proteins are pulled into the matrix by TIM44 and mtHSP70 (HSP-6)"] and
-  [PMID:35608535 "We found that hsp-6 and tin-44, as well as mppa-1 and mppb-1, which are
-  C. elegans homologs of mammalian mtHsp70, tim44, and Mpp, respectively, were also upregulated
-  by cco-1 RNAi"]. i.e. tin-44 is transcriptionally co-induced with the rest of the TIM/TOM
+  [source: PMID:35608535 "After passing through the inner membrane pore formed by TIM17 and TIM23, the precursor proteins are pulled into the matrix by TIM44 and mtHSP70 (HSP-6)"] and
+  [source: PMID:35608535 "We found that hsp-6 and tin-44, as well as mppa-1 and mppb-1, which are C. elegans homologs of mammalian mtHsp70, tim44, and Mpp, respectively, were also upregulated by cco-1 RNAi"]. i.e. tin-44 is transcriptionally co-induced with the rest of the TIM/TOM
   import machinery upon activation of the mitochondrial UPR (UPRmt).
 - **Conserved PAM/import-motor mechanism (by-similarity basis).** In yeast/human, matrix import
   requires Tim23/Tim17/Tim44 acting with mtHsp70:
-  [PMID:10339406 "translocation of preproteins into the matrix requires the membrane proteins
-  Tim23, Tim17 and Tim44, which drive translocation in cooperation with mtHsp70 and its
-  co-chaperone Mge1p"]. Human Tim44 topology differs from yeast:
-  [PMID:10339406 "hTim44 is localized in the matrix and, in contrast to yeast, only loosely
-  associated with the inner membrane"].
+  [source: PMID:10339406 "translocation of preproteins into the matrix requires the membrane proteins Tim23, Tim17 and Tim44, which drive translocation in cooperation with mtHsp70 and its co-chaperone Mge1p"]. Human Tim44 topology differs from yeast:
+  [source: PMID:10339406 "hTim44 is localized in the matrix and, in contrast to yeast, only loosely associated with the inner membrane"].
 - **UniProt curated FUNCTION/SUBUNIT (by similarity to human Q07914).**
   FUNCTION: "Essential component of the PAM complex ... Recruits mitochondrial HSP70 to drive
   protein translocation into the matrix using ATP as an energy source." SUBUNIT: "Probable
@@ -56,8 +50,11 @@ the vectorial (ratchet/motor) inward movement of the incoming polypeptide.
   mitochondrial *inner membrane*, but the human ortholog is matrix-localized and only *loosely*
   membrane-associated (PMID:10339406); whether worm TIN-44 is peripheral on the matrix face or
   more tightly membrane-anchored is untested.
-- **Loss-of-function phenotype / essentiality in C. elegans not characterized** in the cached
-  literature. (Mammalian TIMM44 is essential; worm phenotype not established here.)
+- **Essentiality established; import activity not characterized.** A homozygous-lethal deletion
+  allele exists (`T09B4.9(ok1792)`, CGC strain VC1344, balanced over hT2; non-GFP homozygotes
+  arrest as early larvae; https://cgc.umn.edu/strain/VC1344), consistent with the essential
+  mammalian TIMM44. What remains uncharacterised in the cached literature is TIN-44's direct
+  mitochondrial-import activity and its preprotein client classes (no biochemical worm assay).
 
 ## Existing GOA annotations (6) — review plan
 
@@ -83,10 +80,7 @@ Tim44 family assignment and the conserved PAM function; none contradicted by wor
   TIMM44 Q07914) and inner-membrane location.
 - **PMID:24662282** — Bennett et al. 2014, "Activation of the mitochondrial unfolded protein
   response does not predict longevity in C. elegans" (worm, full text). Direct worm RNAi data:
-  [PMID:24662282 "E04A4.5 (TIM17), T09B4.9 (TIM44), F45G2.8 (TIM16), F15D3.7 (TIM23), and
-  dnj-21 (TIM14), which function in the TIM23 complex that transports proteins into the inner
-  membrane and the matrix"] and [PMID:24662282 "a subset of RNAi clones related to
-  mitochondrial protein import (tomm-22, E04A4.5, T09B4.9, F45G2.8, F15D3.7, and dnj-21)"].
+  [source: PMID:24662282 "E04A4.5 (TIM17), T09B4.9 (TIM44), F45G2.8 (TIM16), F15D3.7 (TIM23), and dnj-21 (TIM14), which function in the TIM23 complex that transports proteins into the inner membrane and the matrix"] and [source: PMID:24662282 "a subset of RNAi clones related to mitochondrial protein import (tomm-22, E04A4.5, T09B4.9, F45G2.8, F15D3.7, and dnj-21)"].
   tin-44 (T09B4.9) was an hsp-6p::gfp UPRmt-inducing clone and is grouped with the
   lifespan-SHORTENING import knockdowns. HIGH relevance.
 

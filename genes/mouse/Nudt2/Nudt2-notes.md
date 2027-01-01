@@ -6,17 +6,17 @@
   at 43-64, Tetra_PHTase signature (IPR003565). Orthologue of human NUDT2 and worm ndx-4.
 - No direct Ap4A assay on the mouse protein; the activity is transferred from pig P50584
   and worm Q9U2M7. Worm ndx-4 kinetics:
-  [PMID:11738085 "It hydrolyses Ap4A with a K(m) of 7 microM and k(cat) of 27 s(-1) producing AMP and ATP as products."]
+  [source: PMID:11738085 "It hydrolyses Ap4A with a K(m) of 7 microM and k(cat) of 27 s(-1) producing AMP and ATP as products."]
 - In cells, the mammalian Nudt2 product turns over Ap4A in activated mast cells, affecting
   MITF/USF2 target genes (abstract does not state species/cell lines):
-  [PMID:18644867 "The knockdown of Ap(4)A hydrolase modulated Ap(4)A accumulation, resulting in changes in the expression of MITF and USF2 target genes."]
+  [source: PMID:18644867 "The knockdown of Ap(4)A hydrolase modulated Ap(4)A accumulation, resulting in changes in the expression of MITF and USF2 target genes."]
 - Recombinant mouse Nudt2 decaps dpCoA- and FAD-capped RNA in vitro (catalytic EE-QQ
   mutant inactive), no deNADding; loss of Nudt2 in cells did not alter FAD-capped RNA:
-  [PMID:32432673 "Additionally, we identify seven Nudix proteins (Nudt2, Nudt7, Nudt8, Nudt15, Nudt16 and Nudt19) that possess dpCoA cap decapping (deCoAping) activity in vitro, and two Nudix proteins (Nudt2 and Nudt16) possessing FAD cap decapping (deFADding) activity."]
-  [PMID:32432673 "while a similar function cannot be attributed to Nudt2 at least under the growth conditions and the cells employed"]
+  [source: PMID:32432673 "Additionally, we identify seven Nudix proteins (Nudt2, Nudt7, Nudt8, Nudt15, Nudt16 and Nudt19) that possess dpCoA cap decapping (deCoAping) activity in vitro, and two Nudix proteins (Nudt2 and Nudt16) possessing FAD cap decapping (deFADding) activity."]
+  [source: PMID:32432673 "while a similar function cannot be attributed to Nudt2 at least under the growth conditions and the cells employed"]
   (Note the abstract lists six names for "seven" proteins; Figure 3C text adds Nudt12.)
 - Mitochondrion HDA from MitoCarta proteomics; Nudt2 not discussed in the text
-  [PMID:18614015 "we performed mass spectrometry, GFP tagging, and machine learning to create a mitochondrial compendium of 1098 genes and their protein expression across 14 mouse tissues."]
+  [source: PMID:18614015 "we performed mass spectrometry, GFP tagging, and machine learning to create a mitochondrial compendium of 1098 genes and their protein expression across 14 mouse tissues."]
 - Family-wide in vitro PRPP pyrophosphatase activity, minor for Ap4A hydrolases (human
   enzyme kcat 0.057 s-1) [PMID:12370170]; mouse has no PRPP annotation, so not used.
 
@@ -47,13 +47,13 @@ appropriate node-level process would be GO:0015967.
 ## Additional literature (found via deep research, verified against cached abstracts)
 
 - Mouse Nudt2 decaps m7G- and G-capped RNA in vitro, producing m7GMP and m7GDP:
-  [PMID:23353937 "Here we demonstrate that six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity in vitro on both monomethylated and unmethylated capped RNAs."]
+  [source: PMID:23353937 "Here we demonstrate that six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity in vitro on both monomethylated and unmethylated capped RNAs."]
 - Human NUDT2 knockout raises Ap4A 175-fold:
-  [PMID:27144453 "KBM-7 cells in which the NUDT2 Ap4A hydrolase gene had been disrupted (NuKO cells), causing a 175-fold increase in intracellular Ap4A"]
+  [source: PMID:27144453 "KBM-7 cells in which the NUDT2 Ap4A hydrolase gene had been disrupted (NuKO cells), causing a 175-fold increase in intracellular Ap4A"]
 - Ap4A is a 5' RNA cap; NUDT2 and DXO cleave Ap4A-RNA in vitro:
-  [PMID:37934413 "A decapping enzyme screen identifies two enzymes cleaving Ap4 A-RNA,NUDT2 and DXO, both of which also cleave other substrate RNAs in vitro."]
+  [source: PMID:37934413 "A decapping enzyme screen identifies two enzymes cleaving Ap4 A-RNA,NUDT2 and DXO, both of which also cleave other substrate RNAs in vitro."]
 - Human biallelic NUDT2 variants cause a neurodevelopmental disorder; decapping implicated:
-  [PMID:38141063 "Importantly, add-back experiments using an Ap4A hydrolase defective in mRNA decapping highlighted loss of NUDT2 decapping as the activity implicated in altered mRNA homeostasis."]
+  [source: PMID:38141063 "Importantly, add-back experiments using an Ap4A hydrolase defective in mRNA decapping highlighted loss of NUDT2 decapping as the activity implicated in altered mRNA homeostasis."]
   The deep research report reads this as a NUDT2 separation-of-function variant; the
   abstract does not say which Ap4A hydrolase was used, so that interpretation is not adopted.
 
@@ -74,8 +74,8 @@ change the curation decisions. It confirms no Nudt2 knockout mouse phenotype was
 GOA refetched (no new rows). Audited against human NUDT2 (COMPLETE) and worm ndx-4; PANTHER family PTHR21340:SF0 (node PTN000482012) confirmed from UniProt.
 
 Family/ortholog consistency gap found and fixed. The mouse review carried only the Ap4A-hydrolase function, but human NUDT2 also carries RNA decapping (GO:0110154) and mRNA 5'-triphosphate monophosphatase activity (GO:0140818) as core, and the mouse protein has been assayed directly for these:
-- [PMID:32432673 "two Nudix proteins (Nudt2 and Nudt16) possessing FAD cap decapping (deFADding) activity"] — recombinant mouse Nudt2, dpCoA/FAD/m7G caps; EE-QQ mutant inactive.
-- [PMID:23353937 "six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity"] — mouse m7G decapping (mixed m7GMP/m7GDP products).
+- [source: PMID:32432673 "two Nudix proteins (Nudt2 and Nudt16) possessing FAD cap decapping (deFADding) activity"] — recombinant mouse Nudt2, dpCoA/FAD/m7G caps; EE-QQ mutant inactive.
+- [source: PMID:23353937 "six additional mouse Nudix proteins--Nudt2, Nudt3, Nudt12, Nudt15, Nudt17, and Nudt19--have varying degrees of decapping activity"] — mouse m7G decapping (mixed m7GMP/m7GDP products).
 - [PMID:34824277] — previously MISSED by this review and by the OpenScientist deep-research report. This is a Nudt2-KNOCKOUT MOUSE paper: "Homozygous knockout mice were viable, bred with expected Mendelian ratios"; bone-marrow cells show 10-30x more growth of 5'-PPP-RNA viruses. Enzymology shows "NUDT2 sequentially releases two phosphates" from 5'-PPP RNA to a monophosphate end for XRN1.
 
 Changes: added GO:0110154 (NEW, IDA, non-core relative to Ap4A) and GO:0140818 (NEW, ISS — enzymology species unstated but knockout is mouse), added a second core_function (mRNA 5'-triphosphate monophosphatase / RNA decapping), added PMID:34824277 reference, expanded description, flipped the openscientist "no knockout mouse" finding to finding_status OVERTURNED superseded_by PMID:34824277, and added suggested_questions on virus-defence process and GO:0140818 mRNA-restriction. Ap4A core unchanged.

@@ -23,8 +23,7 @@ paper fetched for this review (PMID:9307964, Wojtas et al. 1997).
 - Active-site proton acceptor K206 and NAD-binding GxGxxG loop (11..16) annotated by similarity (ECO:0000250).
 - Three isoforms differ only at the C-terminus: B (DTSIMPSPKL), C (ends QNL; the flight-muscle
   GPDH-1 isozyme), A (truncated at 350). These correspond to the classical larval/adult isozymes
-  that Bewley & Lucchesi showed derive from one structural gene [PMID:405967 "all alpha-GPDH
-  isozymes are the product of a single structural gene"].
+  that Bewley & Lucchesi showed derive from one structural gene [source: PMID:405967 "all alpha-GPDH isozymes are the product of a single structural gene"].
 
 ### Phylogenetic grounding
 
@@ -40,9 +39,9 @@ A NOT (IRD) is placed on PTN001712215 (taxon 7227), which is not the Gpdh1 leaf.
 
 - Activity: enzyme purified to homogeneity from flies [PMID:109448]; larval vs adult isozyme
   kinetics [PMID:4204332, abstract not available in cache]; null alleles abolish all isozymes
-  [PMID:405967 "\"null\" mutations at the Gpdh locus obliterate all isozymatic species"].
+  [source: PMID:405967 "null ... mutations at the Gpdh locus obliterate all isozymatic species"].
 - G3P production: Gpdh1 CRISPR null (A10) larvae have decreased G3P
-  [PMID:35536221 "G3P levels were significantly decreased in relative to the control strain"].
+  [source: PMID:35536221 "G3P levels were significantly decreased in relative to the control strain"].
   Ldh mutants overproduce G3P, and Ldh; Gpdh1 double mutants show growth defects, synthetic
   lethality and decreased glycolytic flux [PMID:31399469].
 - G3P shuttle: classical work (O'Brien & MacIntyre) plus [PMID:405967] on the

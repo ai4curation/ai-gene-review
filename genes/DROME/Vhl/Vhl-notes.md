@@ -4,9 +4,9 @@ Accession: Q9V3C1. Planned FlyBase gene-group module (not yet committed to modul
 
 ## Literature journal
 
-- [PMID:11006129 "Biochemical studies have shown that Drosophila VHL protein binds to Elongins B and C directly, and via this Elongin BC complex, associates with Cul-2 and Rbx1."]; HIF-1alpha is the target.
-- Sima export: [PMID:19587118 "CRM1-dependent nuclear export requires both oxygen-dependent hydroxylation of a specific prolyl residue (Pro850) in the ODDD, and the activity of the von Hippel Lindau tumor suppressor factor."]
-- Trachea: [PMID:10851083], [PMID:19285057], [PMID:20516215 "dVHL regulates branch migration and lumen formation via its endocytic function"].
+- [source: PMID:11006129 "Biochemical studies have shown that Drosophila VHL protein binds to Elongins B and C directly, and via this Elongin BC complex, associates with Cul-2 and Rbx1."]; HIF-1alpha is the target.
+- Sima export: [source: PMID:19587118 "CRM1-dependent nuclear export requires both oxygen-dependent hydroxylation of a specific prolyl residue (Pro850) in the ODDD, and the activity of the von Hippel Lindau tumor suppressor factor."]
+- Trachea: [PMID:10851083], [PMID:19285057], [source: PMID:20516215 "dVHL regulates branch migration and lumen formation via its endocytic function"].
 - Epithelial polarity via microtubules [PMID:20388653]; Mgr/prefoldin tubulin [PMID:22451918]; Trc8 interaction [PMID:12032852].
 
 ## Decisions

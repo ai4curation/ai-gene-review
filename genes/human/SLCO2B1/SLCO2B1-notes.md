@@ -20,48 +20,28 @@ capillary endothelium (blood–brain barrier), retina, breast and other tissues.
 
 ## Mechanism / molecular function
 
-- Na(+)-independent organic anion transport. [UniProt O94956 CC:FUNCTION, "Mediates
-  the Na(+)-independent transport of steroid sulfate conjugates and other specific organic
-  anions"]; [PMID:18501590 "uptake of DHEA-S by OATP2B1 was Na(+)-independent"].
-- Anion exchange / counter-anion efflux (secondary active, electroneutral). [UniProt
-  O94956 CC:FUNCTION, "most likely involves an anion exchange, coupling the cellular uptake
-  of organic substrate with the efflux of an anionic compound"; "Hydrogencarbonate/HCO3(-)
-  acts as a probable counteranion that exchanges for organic anions"]; [PMID:19129463
-  "OATP/Oatp-mediated substrate transport is paralleled by bicarbonate efflux"].
-- pH dependence (stimulated at acidic pH). [PMID:14610227 "we observed an increase in V(max)
-  with decrease of pH from 7.4 to 5.0"]; [PMID:19129463 "a low extracellular pH stimulated
-  transport activity"]. A conserved His in TM3 (His-136) is implicated in pH sensitivity
+- Na(+)-independent organic anion transport. [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "Mediates the Na(+)-independent transport of steroid sulfate conjugates and other specific organic anions"] (UniProt O94956 CC:FUNCTION); [source: PMID:18501590 "uptake of DHEA-S by OATP2B1 was Na(+)-independent"].
+- Anion exchange / counter-anion efflux (secondary active, electroneutral). [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "most likely involves an anion exchange, coupling the cellular uptake of organic substrate with the efflux of an anionic compound"] (UniProt O94956 CC:FUNCTION) [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "Hydrogencarbonate/HCO3(-) acts as a probable counteranion that exchanges for organic anions"]; [source: PMID:19129463 "OATP/Oatp-mediated substrate transport is paralleled by bicarbonate efflux"].
+- pH dependence (stimulated at acidic pH). [source: PMID:14610227 "we observed an increase in V(max) with decrease of pH from 7.4 to 5.0"]; [source: PMID:19129463 "a low extracellular pH stimulated transport activity"]. A conserved His in TM3 (His-136) is implicated in pH sensitivity
   (UniProt DOMAIN; PMID:19129463). Note: transport is NOT a classic proton-coupled symport
-  in the MCT sense and is Na(+)-, Cl(-)- and glutathione-independent [PMID:14610227
-  "OATP-B-mediated uptake of estrone-3-sulfate was independent of sodium, chloride,
-  bicarbonate, or glutathione"].
-- Multiple binding sites / biphasic (high- and low-affinity) E1S kinetics. [PMID:22201122
-  "OATP2B1-mediated uptake of estrone-3-sulfate apparently exhibited biphasic saturation
-  kinetics"; "the presence of multiple binding sites on OATP2B1"].
-- Structure–function: TM1 and residue W611 (TM11) are critical for transport. [PMID:29871943
-  "substitution of L58 with alanine dramatically altered the Km value"]; [PMID:27576593
-  "W611 is critical for the function of OATP2B1"].
+  in the MCT sense and is Na(+)-, Cl(-)- and glutathione-independent [source: PMID:14610227 "OATP-B-mediated uptake of estrone-3-sulfate was independent of sodium, chloride, bicarbonate, or glutathione"].
+- Multiple binding sites / biphasic (high- and low-affinity) E1S kinetics. [source: PMID:22201122 "OATP2B1-mediated uptake of estrone-3-sulfate apparently exhibited biphasic saturation kinetics"] [source: PMID:22201122 "the presence of multiple binding sites on OATP2B1"].
+- Structure–function: TM1 and residue W611 (TM11) are critical for transport. [source: PMID:29871943 "substitution of L58 with alanine dramatically altered the Km value"]; [source: PMID:27576593 "W611 is critical for the function of OATP2B1"].
 
 ## Substrates (with ChEBI where used)
 
 - Estrone 3-sulfate (E1S/E3S) — defining, high-affinity substrate; CHEBI:60050.
-  [PMID:10873595 "exhibited transport activity for [(3)H]estrone-3-sulfate as a common
-  substrate"]; [PMID:11159893 "OATP-B also transported estrone-3-sulfate but not bile salts"].
-- DHEA 3-sulfate (DHEA-S) — CHEBI:57905; low affinity (Km>200 µM). [PMID:18501590
-  "DHEA-S uptake was... only weakly enhanced in OATP2B1 cells"].
-- Pregnenolone sulfate (PregS) — CHEBI:133000. [PMID:16908597 "progesterone enhances the
-  OATP2B1-dependent pregnenolone sulfate transport"].
-- Taurocholate — CHEBI:36257; transported only at acidic pH. [PMID:14610227 "Transport of
-  taurocholic acid and pravastatin by OATP-B was observed only at acidic pH"].
+  [source: PMID:10873595 "exhibited transport activity for [(3)H]estrone-3-sulfate as a common substrate"]; [source: PMID:11159893 "OATP-B also transported estrone-3-sulfate but not bile salts"].
+- DHEA 3-sulfate (DHEA-S) — CHEBI:57905; low affinity (Km>200 µM). [source: PMID:18501590 "DHEA-S uptake was... only weakly enhanced in OATP2B1 cells"].
+- Pregnenolone sulfate (PregS) — CHEBI:133000. [source: PMID:16908597 "progesterone enhances the OATP2B1-dependent pregnenolone sulfate transport"].
+- Taurocholate — CHEBI:36257; transported only at acidic pH. [source: PMID:14610227 "Transport of taurocholic acid and pravastatin by OATP-B was observed only at acidic pH"].
 - Prostaglandins PGE1/PGE2/PGD2, L-thyroxine, leukotriene C4, thromboxane B2. [UniProt
   O94956 CC:FUNCTION].
-- Coproporphyrin III (OATP biomarker) — CHEBI:131725. [PMID:26383540 "OATP2B1 demonstrated
-  meaningful transport of coproporphyrin III (Km = 0.31 µM)"].
-- Neuropeptides substance P/TAC1 and VIP (retina/brain). [PMID:25132355 "Substance P and
-  vasoactive intestinal peptide were identified as substrates for OATP1A2 and OATP2B1"].
+- Coproporphyrin III (OATP biomarker) — CHEBI:131725. [source: PMID:26383540 "OATP2B1 demonstrated meaningful transport of coproporphyrin III (Km = 0.31 µM)"].
+- Neuropeptides substance P/TAC1 and VIP (retina/brain). [source: PMID:25132355 "Substance P and vasoactive intestinal peptide were identified as substrates for OATP1A2 and OATP2B1"].
 - Drugs: statins (pravastatin, atorvastatin, rosuvastatin, fluvastatin), fexofenadine,
   antifolates (pemetrexed/raltitrexed), aspirin/salicylate, sulfasalazine, glibenclamide,
-  etc. [PMID:22021325 "OATP2B1 represents a low-affinity transport route for antifolates"];
+  etc. [source: PMID:22021325 "OATP2B1 represents a low-affinity transport route for antifolates"];
   (UniProt DrugBank cross-references).
 - Heme / heme analog (newly described). According to PubMed, Unlu et al. 2022 identified
   SLCO2B1 as a plasma-membrane heme importer that enhances cellular iron availability via
@@ -74,19 +54,13 @@ capillary endothelium (blood–brain barrier), retina, breast and other tissues.
 ## Localization (tissue-dependent; apical vs basolateral debated)
 
 - Plasma / cell membrane, multi-pass. [UniProt CC:SUBCELLULAR LOCATION].
-- Hepatocyte basal/sinusoidal membrane. [PMID:11159893 "it is localized at the basolateral
-  membrane of hepatocytes"].
-- Placental syncytiotrophoblast basal membrane. [PMID:11932330 "at the basal surface of the
-  syncytiotrophoblast"].
+- Hepatocyte basal/sinusoidal membrane. [source: PMID:11159893 "it is localized at the basolateral membrane of hepatocytes"].
+- Placental syncytiotrophoblast basal membrane. [source: PMID:11932330 "at the basal surface of the syncytiotrophoblast"].
 - Sertoli cell basal membrane (blood–testis barrier). [PMID:35307651].
 - Intestinal enterocyte: UniProt flags the apical vs basolateral localization as uncertain.
-  Kobayashi et al. report apical [PMID:12724351 "OATP-B was immunohistochemically localized
-  at the apical membrane of intestinal epithelial cells in humans"]; Keiser et al. report
-  basolateral [PMID:28408210 "Our data provide evidence for a basolateral localization of
-  OATP2B1"]. [UniProt CC:CAUTION "The enterocyte localization of SLCO2B1/OATP2B1 remains
-  uncertain"]. Both apical and basolateral GO rows are therefore retained.
-- Brain capillary endothelium (BBB). [PMID:25132355 "OATP2B1 is expressed in endothelial
-  cells of brain capillaries"].
+  Kobayashi et al. report apical [source: PMID:12724351 "OATP-B was immunohistochemically localized at the apical membrane of intestinal epithelial cells in humans"]; Keiser et al. report
+  basolateral [source: PMID:28408210 "Our data provide evidence for a basolateral localization of OATP2B1"]. [source: file:human/SLCO2B1/SLCO2B1-uniprot.txt "The enterocyte localization of SLCO2B1/OATP2B1 remains uncertain"] (UniProt CC:CAUTION). Both apical and basolateral GO rows are therefore retained.
+- Brain capillary endothelium (BBB). [source: PMID:25132355 "OATP2B1 is expressed in endothelial cells of brain capillaries"].
 
 ## Protein–protein interactions (C-terminal PDZ motif)
 
@@ -96,8 +70,7 @@ interactions with PDZ-domain scaffold proteins (PDZK1, DLG3/4, MPDZ, SCRIB, TJP1
 MAGI1/2, GRIP1/2, PATJ, LNX1/2, APBA1/2, NHERF4, FRMPD2, WHRN, GRID2IP, IL16). These
 are bare, uninformative "protein binding" and are removed per the protein-binding policy
 (the interactions are not asserted to be false). The functionally characterized one is
-PDZK1: [PMID:29752999 "we report an interaction of PDZK1 with OATP2B1, which influences
-localization and function of the transporter"]. A more specific MF/mechanism (PDZ-motif–
+PDZK1: [source: PMID:29752999 "we report an interaction of PDZK1 with OATP2B1, which influences localization and function of the transporter"]. A more specific MF/mechanism (PDZ-motif–
 dependent membrane scaffolding) would be a better annotation than bare protein binding.
 
 ## GO ontology note (important for core_functions)

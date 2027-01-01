@@ -4,8 +4,7 @@
 
 The exact HAMAP record assigns Q88D59 to the LigB subfamily and describes
 NAD-dependent phosphodiester-bond formation between 5'-phosphate and 3'-hydroxyl
-DNA ends [file:PSEPK/ligB/ligB-uniprot.txt, "Catalyzes the formation of
-phosphodiester linkages between"]. This supports GO:0003911.
+DNA ends [source: file:PSEPK/ligB/ligB-uniprot.txt "Catalyzes the formation of phosphodiester linkages between"]. This supports GO:0003911.
 
 The record does not establish a replication-specific role or a required NER
 role for this secondary ligase. Canonical LigA provides the required NER nick

@@ -15,10 +15,10 @@ publications or the UniProt record.
   (UniProt COFACTOR, ECO:0000250|UniProtKB:O66962).
 - With GTPBP3 (MnmE homolog) it forms the GTPBP3-MTO1 complex that installs 5-taurinomethyluridine
   (taum5U) at U34 of mt-tRNAs Leu(UUR), Trp, Lys, Glu, Gln.
-  [PMID:29390138 "Here, we elucidated τm5U biogenesis by confirming that 5,10-methylene-tetrahydrofolate and taurine are metabolic substrates for τm5U formation catalyzed by MTO1 and GTPBP3."]
-  [PMID:29390138 "We here clearly demonstrated that τm5(s2)U34 was absent from mt-tRNAs isolated from GTPBP3 KO cells, Mto1 KO cells, as well as fibroblasts of a patient with pathogenic mutations in GTPBP3."]
+  [source: PMID:29390138 "Here, we elucidated τm5U biogenesis by confirming that 5,10-methylene-tetrahydrofolate and taurine are metabolic substrates for τm5U formation catalyzed by MTO1 and GTPBP3."]
+  [source: PMID:29390138 "We here clearly demonstrated that τm5(s2)U34 was absent from mt-tRNAs isolated from GTPBP3 KO cells, Mto1 KO cells, as well as fibroblasts of a patient with pathogenic mutations in GTPBP3."]
 - In vitro reconstitution used the GTPBP3-MTO1-FLAG complex with taurine, 5,10-CH2-THF, GTP, FAD and K+.
-- Endogenous MTO1 co-immunoprecipitates with endogenous GTPBP3 [PMID:33619562 "Using an anti-hGTPBP3 antibody in Co-IP, we confirmed that endogenous hMTO1 was indeed coprecipitated (Figure 1E)."]
+- Endogenous MTO1 co-immunoprecipitates with endogenous GTPBP3 [source: PMID:33619562 "Using an anti-hGTPBP3 antibody in Co-IP, we confirmed that endogenous hMTO1 was indeed coprecipitated (Figure 1E)."]
 - Human MTO1 cDNA complements yeast mto1 [PMID:12011058].
 
 ## Disease

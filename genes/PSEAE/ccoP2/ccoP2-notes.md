@@ -19,10 +19,7 @@ was used; PubMed searches returned API errors on 2026-11-05.
 ### Literature
 
 - Comolli and Donohue 2004 (PMID:14763990; abstract only):
-  [PMID:14763990 "Cbb3-2 appeared to play a more significant role under oxygen
-  limitation by nature of its increased abundance and expression compared to
-  highly aerated cultures, and the regulation of the cbb3-2 operon by the
-  putative iron-sulphur protein Anr."] Abstract frames the work as loss of
+  [source: PMID:14763990 "Cbb3-2 appeared to play a more significant role under oxygen limitation by nature of its increased abundance and expression compared to highly aerated cultures, and the regulation of the cbb3-2 operon by the putative iron-sulphur protein Anr."] Abstract frames the work as loss of
   whole isoforms; the same GO:0004129 IMP (20190311) is on all eight cbb3
   subunits in the cached PseudoCAP file.
 

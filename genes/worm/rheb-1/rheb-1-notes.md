@@ -11,9 +11,9 @@
 
 ### Key evidence
 - Endogenous CRISPR-tagged RHEB-1 colocalizes with CTNS-1 (lysosomal membrane) and
-  DAF-15/Raptor [PMID:32041790 "mK2::RHEB-1 also colocalized with CTNS-1::GFP"].
-- GTP-locked rheb-1(Q71L Q72D) activates TORC1 in vivo [PMID:23705068 "a third TORC1-activating transgene, rheb-1Q71LQ72D"].
-- Null = L3 arrest like TORC1 [PMID:32041790 "deletion of RHEB-1 similarly conferred L3 arrest"].
+  DAF-15/Raptor [source: PMID:32041790 "mK2::RHEB-1 also colocalized with CTNS-1::GFP"].
+- GTP-locked rheb-1(Q71L Q72D) activates TORC1 in vivo [source: PMID:23705068 "a third TORC1-activating transgene, rheb-1Q71LQ72D"].
+- Null = L3 arrest like TORC1 [source: PMID:32041790 "deletion of RHEB-1 similarly conferred L3 arrest"].
 
 ### Decisions
 - GTPase activity / GTP binding: ACCEPT (family + nucleotide-state allele).
@@ -27,3 +27,11 @@
   colocalization with a lysosomal-membrane marker.
 - No NEW developmental / lifespan process terms: these are TORC1 downstream outcomes
   (necessity evidence, not participation).
+
+## 2026-12-10 small-GTPase branch follow-up
+
+- The GO:0007165 signal transduction InterPro row now modifies directly to GO:1904263
+  positive regulation of TORC1 signaling rather than to the interim small-GTPase branch term.
+- The GO:0007264 small GTPase-mediated signal transduction IBA row was changed from `ACCEPT`
+  to `MODIFY` with the same GO:1904263 replacement under the project-local go-ontology 20864
+  option-C cleanup.

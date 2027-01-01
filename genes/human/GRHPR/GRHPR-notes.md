@@ -13,8 +13,7 @@ the seeded GOA, and cached `publications/PMID_*.md` (mostly abstract-only).
   (EC 1.1.1.81); also oxidizes D-glycerate -> hydroxypyruvate. Prefers glyoxylate and
   hydroxypyruvate, not pyruvate [PMID:16756993].
 - Function is to remove the metabolic by-product glyoxylate in the liver, keeping it
-  from being oxidised to oxalate [PMID:16756993 "plays a critical role in the removal
-  of the metabolic by-product glyoxylate from within the liver"].
+  from being oxidised to oxalate [source: PMID:16756993 "plays a critical role in the removal of the metabolic by-product glyoxylate from within the liver"].
 - Deficiency causes primary hyperoxaluria type 2 (PH2): elevated urinary oxalate and
   L-glycerate, calcium-oxalate nephrolithiasis, nephrocalcinosis, renal failure
   [PMID:10484776; UniProt DISEASE].

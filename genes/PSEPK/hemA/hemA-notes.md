@@ -6,11 +6,11 @@ Q88PW6 (PP_0732) is a glutamyl-tRNA reductase-family protein assigned EC
 1.2.1.70 and RHEA:12344. The UniProt record supports NADPH-dependent reduction
 of glutamyl-tRNA(Glu) to glutamate 1-semialdehyde, the first committed reaction
 that diverts a translation substrate into tetrapyrrole precursor synthesis
-[file:PSEPK/hemA/hemA-uniprot.txt "Catalyzes the NADPH-dependent reduction of glutamyl-tRNA(Glu)"].
+[source: file:PSEPK/hemA/hemA-uniprot.txt "Catalyzes the NADPH-dependent reduction of glutamyl-tRNA(Glu)"].
 
 The abstract of PMID:7883699 directly lists *Pseudomonas putida* among species
 shown to use the tRNA-dependent HemA/HemL route to ALA
-[PMID:7883699 "be used by Pseudomonas aeruginosa, Pseudomonas putida, Pseudomonas stutzeri,"].
+[source: PMID:7883699 "be used by Pseudomonas aeruginosa, Pseudomonas putida, Pseudomonas stutzeri,"].
 This is species-level pathway evidence, not purified KT2440 Q88PW6 enzymology.
 
 ## OpenScientist assessment

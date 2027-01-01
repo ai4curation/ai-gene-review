@@ -11,7 +11,7 @@
 
 - Uroporphyrinogen III synthase (co-synthase) purified from an overproducing strain; monomer
   of Mr 28,000 with Km 5 microM for pre-uroporphyrinogen (hydroxymethylbilane)
-  [PMID:2557837 "the Km for the substrate, pre-uroporphyrinogen, is 5 microM"].
+  [source: PMID:2557837 "the Km for the substrate, pre-uroporphyrinogen, is 5 microM"].
 - hemD is adjacent to hemC (b3804/b3805).
 - Mutant evidence in PMID:387909 groups uroporphyrinogen III cosynthase with decarboxylase
   defects, so it does not specifically implicate hemD; no NEW heme biosynthetic process row

@@ -19,9 +19,9 @@ class GO:0016616. Consequences visible in GOA:
 
 - B. cereus YueD: found by expression screen; NADPH-dependent stereospecific benzil ->
   (S)-benzoin; broad aromatic carbonyl specificity (diketones, 1,4-naphthoquinone,
-  p-nitrobenzaldehyde); GFP shows cytoplasm [PMID:11796169 "Recombinant B. cereus benzil reductase produced optically pure"].
+  p-nitrobenzaldehyde); GFP shows cytoplasm [source: PMID:11796169 "Recombinant B. cereus benzil reductase produced optically pure"].
 - Yeast Irc24 (YIR036C) and its tandem paralog Nre1 (YIR035C, 52% identical) both reduce benzil and
-  prefer NADPH 2:1 over NADH [PMID:37602278 "Both enzymes were active with both coenzymes but showed a two-fold preference for NADPH"].
+  prefer NADPH 2:1 over NADH [source: PMID:37602278 "Both enzymes were active with both coenzymes but showed a two-fold preference for NADPH"].
 - All substrates are xenobiotic; no physiological substrate is known for any member.
 - Sister reaction RHEA:31891 (1-phenyl-1,2-propanedione, also EC 1.1.1.320) is
   already narrowMatch to GO:0004090 carbonyl reductase (NADPH) activity, which yields the
@@ -53,7 +53,7 @@ specific to this one:
 
 - **It is the founding yeast member.** Maruyama et al. isolated the gene and
   showed the recombinant protein reduces benzil
-  [PMID:11796169 "both recombinant proteins also reduced benzil to (S)-benzoin in"],
+  [source: PMID:11796169 "both recombinant proteins also reduced benzil to (S)-benzoin in"],
   which is also the quote now used for the GO:0004090 and GO:0016616 rows. An
   earlier draft of this review supported those rows with the paper's *B. cereus*
   sentence; that was a cross-organism citation and was corrected after PR review.

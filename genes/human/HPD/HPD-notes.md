@@ -6,7 +6,7 @@ UniProtKB:P32754 (HPPD_HUMAN), gene HGNC:5147, HGNC symbol HPD. 393 aa, homodime
 - HPD/HPPD catalyzes the **second step of tyrosine catabolism**: 3-(4-hydroxyphenyl)pyruvate + O2 → homogentisate + CO2 (Rhea:16189, EC 1.13.11.27). Unusual reaction: oxidative decarboxylation + aromatic ring hydroxylation + side-chain migration in a single active site. [UniProt CATALYTIC ACTIVITY; PMID:1339442; PMID:34047349; PMID:37794595]
 - Non-heme **Fe(2+)-dependent dioxygenase** (VOC/glyoxalase-like double domain). Binds 1 Fe(2+) per subunit via His183, His266, Glu349 (2-His-1-carboxylate facial triad). [UniProt COFACTOR + BINDING; PMID:37794595]
 - **Homodimer** of identical subunits. [PMID:1339442]
-- Liver-enriched (HPA "Tissue enriched (liver)"). Reaction is cytosolic. [Reactome R-HSA-71163; PMID:41317403 "The tyrosine metabolic process is usually thought to occur in the cytoplasm"]
+- Liver-enriched (HPA "Tissue enriched (liver)"). Reaction is cytosolic. [source: PMID:41317403 "The tyrosine metabolic process is usually thought to occur in the cytoplasm"] (Reactome R-HSA-71163)
 - Pathway: L-phenylalanine degradation → acetoacetate + fumarate, step 3/6 (UniPathway UPA00139). HPD is upstream of HGD (homogentisate 1,2-dioxygenase, alkaptonuria) in the same tyrosine-degradation pathway. [dismech Alkaptonuria.yaml]
 
 ## Drug target

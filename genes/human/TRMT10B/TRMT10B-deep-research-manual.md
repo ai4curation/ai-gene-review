@@ -1,0 +1,5 @@
+# TRMT10B substrate specificity
+
+The choice of tRNA changes the interpretation of the biochemical assay. The 2012 comparison found G9 methylation of tRNA-Arg by recombinant TRMT10B and tested A9 on mitochondrial substrates and a modified tRNA-Arg. Later studies identified A9 of human nuclear-encoded tRNA-Asp as the physiological substrate. Purified TRMT10B methylated A9, while filter binding to several tRNAs did not predict which tRNA would be modified. Human knockout cells separated the contributions of the paralogs: TRMT10B was required for m1A9 on tRNA-Asp and TRMT10A for m1G9. [Initial assay](https://pubmed.ncbi.nlm.nih.gov/23042678/) · [Substrate comparison](https://pubmed.ncbi.nlm.nih.gov/31292261/) · [Cellular modification mapping](https://pubmed.ncbi.nlm.nih.gov/32392304/)
+
+The Human Protein Atlas lists Nucleoplasm as the main location and Plasma membrane as an additional location of TRMT10B. The imaging record supports nuclear localization; the knockout study measured modification of nuclear-encoded tRNA without assigning the reaction to a compartment. [HPA subcellular record](https://www.proteinatlas.org/ENSG00000165275-TRMT10B/subcellular)

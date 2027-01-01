@@ -20,8 +20,7 @@ isoforms. Every claim carries its source.
   (SQRD), which we have named sqrd-1 to reflect this homology" [PMID:21840852]. It is a group II SQR
   ("The C. elegans gene sqrd-1 encodes a member of the group II SQRD enzymes, which also includes human,
   mouse, and Drosophila homologs") [PMID:21840852].
-- Paralog: sqrd-2 (Y9C9A.16). Both have about 45% identity to human SQOR [PMID:39178951 "C. elegans
-  possesses two SQRD/SQOR genes, both with approximately 45% identity to human SQOR"].
+- Paralog: sqrd-2 (Y9C9A.16). Both have about 45% identity to human SQOR [source: PMID:39178951 "C. elegans possesses two SQRD/SQOR genes, both with approximately 45% identity to human SQOR"].
 
 ## Isoforms (sequence comparison done in this session, UniProt FASTA)
 

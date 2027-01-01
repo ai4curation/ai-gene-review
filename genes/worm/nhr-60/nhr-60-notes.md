@@ -10,8 +10,7 @@
 - PMID:17579999 is abstract-only in the cache. The nuclear-envelope IDA row is left to the
   curator (KEEP_AS_NON_CORE); the abstract says "localization on the nuclear periphery".
 - PMID:23484030 (full text) shows GST-NHR-60 pulls down the GEI-8 (NCoR/SMRT homologue)
-  NR1-box-containing C-terminal domain [PMID:23484030 "the C-terminal region I of GEI-8 that
-  includes the predicted NR1 binding site showed affinity to GST-NHR-60"]. Proposed as NEW
+  NR1-box-containing C-terminal domain [source: PMID:23484030 "the C-terminal region I of GEI-8 that includes the predicted NR1 binding site showed affinity to GST-NHR-60"]. Proposed as NEW
   MF GO:0001222 transcription corepressor binding (IPI). Not core: in vitro only.
 - General IEA terms (DNA-binding TF activity, sequence-specific DNA binding, regulation of
   DNA-templated transcription) MODIFY to the specific terms the gene already carries

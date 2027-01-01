@@ -20,19 +20,19 @@ Literature found with a PubMed search (`(PUDP[tiab] OR HDHD1[tiab]) AND
 - PMID:20722631 (Preumont et al. 2010, Biochem J). The founding biochemical paper,
   abstract only in the cache.
   - Human erythrocytes contain a Mg2+-dependent pseudouridine-5'-phosphatase,
-    inhibited by Ca2+ and vanadate, with a Km of 1 uM or less [PMID:20722631 "We show that human erythrocytes contain a pseudouridine-5'-phosphatase displaying a Km ≤ 1 μM for its substrate."].
+    inhibited by Ca2+ and vanadate, with a Km of 1 uM or less [source: PMID:20722631 "We show that human erythrocytes contain a pseudouridine-5'-phosphatase displaying a Km ≤ 1 μM for its substrate."].
   - Recombinant HDHD1 has kcat 1.6 s-1, Km 0.3 uM, and catalytic efficiency on
     psi-UMP at least 1000-fold higher than on other phosphate esters, including
-    5'-UMP [PMID:20722631 "a catalytic efficiency at least 1000-fold higher than"].
+    5'-UMP [source: PMID:20722631 "a catalytic efficiency at least 1000-fold higher than"].
   - Genetic confirmation: activity falls below 10% of controls in extracts of
     lymphoblasts and erythrocytes from X-linked ichthyosis patients whose deletion
-    removes both STS and HDHD1 [PMID:20722631 "its activity was negligible (<10% of controls) in extracts of B-cell"].
+    removes both STS and HDHD1 [source: PMID:20722631 "its activity was negligible (<10% of controls) in extracts of B-cell"].
   - Activity in women's erythrocytes is 1.5-fold higher than in men's, consistent
-    with partial escape from X inactivation [PMID:20722631 "erythrocytes from women compared with men, in agreement with the HDHD1 gene"].
+    with partial escape from X inactivation [source: PMID:20722631 "erythrocytes from women compared with men, in agreement with the HDHD1 gene"].
 - PMID:31481524 (Defenouillere et al. 2019, Sci Signal), abstract only. Yeast Dog1
   and Dog2 dephosphorylate 2-deoxyglucose-6-phosphate. The human Dog2 homolog HDHD1
   dephosphorylates 2DG-6-P in vitro, and overexpressing it makes HeLa cells
-  resistant to 2DG [PMID:31481524 "homolog HDHD1 displayed phosphatase activity toward 2DG-6-phosphate in vitro"].
+  resistant to 2DG [source: PMID:31481524 "homolog HDHD1 displayed phosphatase activity toward 2DG-6-phosphate in vitro"].
   This is promiscuous activity toward a xenobiotic sugar phosphate. Overexpression
   shows what the enzyme can do, not what it does at endogenous levels, and no
   kinetic constants are given in the abstract. It is not added as a GO MF. PAINT

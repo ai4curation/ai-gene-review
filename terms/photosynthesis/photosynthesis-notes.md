@@ -4,7 +4,7 @@
 > authored notes that complement the automated `term-deep-research` report in
 > `photosynthesis-deep-research-falcon.md` (see provenance log — the first run failed on a
 > template bug; after fixing it the falcon provider returned a full report).
-> Provenance is recorded inline as `[PMID:xxxx "supporting text"]`. Identifiers are
+> Provenance is recorded inline as `[source: PMID:xxxx "supporting text"]`. Identifiers are
 > verified against the local GO term cache (`cache/go/terms.csv`), GOlr, UniProt, and
 > PubMed; gene accessions that are not yet verified are explicitly marked.
 
@@ -80,9 +80,7 @@ repository; otherwise they should be resolved with `just fetch-gene` when a revi
 PSII is a water:plastoquinone oxidoreductase. The D1/D2 (PsbA/PsbD) heterodimer binds the
 chlorophyll special pair P680 and the Mn4CaO5 oxygen-evolving cluster; CP47/CP43
 (PsbB/PsbC) are the core chlorophyll antennae; the extrinsic PsbO/PsbP/PsbQ proteins
-stabilize the oxygen-evolving complex. [PMID:21499260 "Crystal structure of oxygen-evolving
-photosystem II at a resolution of 1.9 Å" — defines the D1/D2 reaction center, CP43/CP47
-antenna, and the Mn4CaO5 water-oxidation cluster].
+stabilize the oxygen-evolving complex. "Crystal structure of oxygen-evolving photosystem II at a resolution of 1.9 Å" (PMID:21499260) — defines the D1/D2 reaction center, CP43/CP47 antenna, and the Mn4CaO5 water-oxidation cluster.
 
 | Gene | Role | Notes |
 |------|------|-------|
@@ -94,9 +92,7 @@ antenna, and the Mn4CaO5 water-oxidation cluster].
 ### B. Photosystem I — plastocyanin:ferredoxin oxidoreductase
 PSI completes the electron path, reducing ferredoxin (and thence NADP+). The PsaA/PsaB
 heterodimer carries P700 and the early acceptors; PsaC binds the terminal FA/FB
-iron-sulfur clusters. [PMID:11418848 "Three-dimensional structure of cyanobacterial
-photosystem I at 2.5 A resolution" — 12 subunits and 127 cofactors incl. 96 chlorophylls
-and 3 Fe4S4 clusters; basis for PSI light capture and electron transfer].
+iron-sulfur clusters. "Three-dimensional structure of cyanobacterial photosystem I at 2.5 A resolution" (PMID:11418848) — 12 subunits and 127 cofactors incl. 96 chlorophylls and 3 Fe4S4 clusters; basis for PSI light capture and electron transfer.
 
 | Gene | Role | Notes |
 |------|------|-------|
@@ -121,9 +117,7 @@ and 3 Fe4S4 clusters; basis for PSI light capture and electron transfer].
 ### E. Carbon fixation — Calvin–Benson–Bassham cycle
 Rubisco fixes CO2 onto ribulose-1,5-bisphosphate; it is famously inefficient and competes
 with an oxygenase side-reaction, making it a focal point for crop-improvement research.
-[PMID:18294858 "Structure and function of Rubisco" — "the major enzyme assimilating CO2
-into the biosphere ... an extremely inefficient catalyst ... carboxylase activity is
-compromised by an opposing oxygenase activity involving atmospheric O2"].
+"Structure and function of Rubisco" (PMID:18294858) [PMID:18294858; quoted from the paper, not in our copy: the major enzyme assimilating CO2 into the biosphere ... an extremely inefficient catalyst ... carboxylase activity is compromised by an opposing oxygenase activity involving atmospheric O2].
 
 | Gene | Role | Notes |
 |------|------|-------|
@@ -135,10 +129,7 @@ compromised by an opposing oxygenase activity involving atmospheric O2"].
 | **CP12** | redox switch; forms PRK–GAPDH–CP12 ternary complex that shuts the CBB cycle in the dark | **already seeded: CHLRE A6Q0K5** |
 
 CP12 is a small, intrinsically disordered chloroplast protein and a node of redox
-signalling on the CBB cycle. [PMID:33761918 "CP12 ... is an actor of the redox signaling
-pathway involved in the regulation of the Calvin Benson Bassham (CBB) cycle ... regulating
-phosphoribulokinase (PRK) and glyceraldehyde-3-phosphate dehydrogenase (GAPDH) through the
-formation of a ternary complex"].
+signalling on the CBB cycle. [source: PMID:33761918 "CP12 ... is an actor of the redox signaling pathway involved in the regulation of the Calvin Benson Bassham (CBB) cycle ... regulating phosphoribulokinase (PRK) and glyceraldehyde-3-phosphate dehydrogenase (GAPDH) through the formation of a ternary complex"].
 
 ### F. Carbon-concentrating mechanism (algae / cyanobacteria)
 | Gene | Role | Notes |

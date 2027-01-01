@@ -59,8 +59,7 @@ as non-core.
 - Loss-of-function → **3-phosphoglycerate dehydrogenase deficiency (PHGDHD; MIM 601815)**,
   an autosomal recessive inborn error of serine biosynthesis: congenital microcephaly,
   psychomotor retardation, seizures [file:human/PHGDH/PHGDH-uniprot.txt CC DISEASE].
-  Original description Jaeken et al. 1996 [PMID:8758134 "a decreased activity was
-  demonstrated of 3-phosphoglycerate dehydrogenase, the first step of serine biosynthesis"].
+  Original description Jaeken et al. 1996 [source: PMID:8758134 "a decreased activity was demonstrated of 3-phosphoglycerate dehydrogenase, the first step of serine biosynthesis"].
 - More severe biallelic LOF → **Neu-Laxova syndrome 1 (NLS1; MIM 256520)**, a lethal
   multiple-malformation syndrome (Shaheen et al. 2014, PubMed:24836451, cited by UniProt).
 - PHGDH is amplified/overexpressed in a subset of cancers (melanoma, breast) where de novo
@@ -126,52 +125,43 @@ no coverage of the non-canonical PHGDH claims. **Nothing in `existing_annotation
 
 ### Claim 1 — nuclear transcriptional regulator (Cell 2025)
 
-Chen et al., Cell 2025 [PMID:40273909 "Transcriptional regulation by PHGDH drives amyloid
-pathology in Alzheimer's disease"] report that astrocytic PHGDH drives amyloid pathology
-[PMID:40273909 "modulates AD pathology in mice and human brain organoids independent of its
-enzymatic activity"], via what they call a new activity
-[PMID:40273909 "PHGDH has an uncharacterized role in transcriptional regulation"] promoting
+Chen et al., Cell 2025 "Transcriptional regulation by PHGDH drives amyloid pathology in Alzheimer's disease" (PMID:40273909) report that astrocytic PHGDH drives amyloid pathology
+[source: PMID:40273909 "modulates AD pathology in mice and human brain organoids independent of its enzymatic activity"], via what they call a new activity
+[source: PMID:40273909 "PHGDH has an uncharacterized role in transcriptional regulation"] promoting
 IKKa and HMGB1 transcription.
 
 Two points worth recording about the evidence:
 - Catalysis was excluded with an active-site R236Q "enzymatic-dead" mutant
-  [PMID:40273909 "does not ameliorate the pathological changes induced by PHGDH
-  overexpression"].
+  [source: PMID:40273909 "does not ameliorate the pathological changes induced by PHGDH overexpression"].
 - The DNA-binding element is **predicted, not solved**: an AlphaFold-derived
   helix-helix-turn-helix subdomain (aa 103-165) sitting *inside* the nucleotide-binding
-  domain [PMID:40273909 "we observed a helix-helix-turn-helix (HHTH) subdomain within the
-  nucleotide binding domain"], called DNA-binding on the basis of structural similarity
-  [PMID:40273909 "which exhibits structural similarity to the three amino acid loop
-  extension (TALE) homeodomain, a DNA-binding structural motif"]. That it lies within the
+  domain [source: PMID:40273909 "we observed a helix-helix-turn-helix (HHTH) subdomain within the nucleotide binding domain"], called DNA-binding on the basis of structural similarity
+  [source: PMID:40273909 "which exhibits structural similarity to the three amino acid loop extension (TALE) homeodomain, a DNA-binding structural motif"]. That it lies within the
   Rossmann NAD(H)-binding fold is the obvious confound: the HHTH deletion
-  [PMID:40273909 "we deleted this domain from PHGDH to create a variant named PHGDH-dHHTH"]
+  [source: PMID:40273909 "we deleted this domain from PHGDH to create a variant named PHGDH-dHHTH"]
   could plausibly perturb cofactor binding or tetramer assembly rather than DNA binding
   specifically.
 - Nuclear localization is reported only in astrocytes
-  [PMID:40273909 "PHGDH exhibited both cytosolic and nuclear localization in astrocytes"],
+  [source: PMID:40273909 "PHGDH exhibited both cytosolic and nuclear localization in astrocytes"],
   not in hESCs or HEK293T.
 
 ### Claim 2 — RNA-binding protein (PNAS 2026)
 
 The **same senior author** published a second, different enzyme-independent mechanism within
-a year [PMID:41701839 "PHGDH binds the 3'UTR of EIF2AK1 mRNA, enabling the physical
-interaction between PHGDH and the EIF2AK1 protein"], promoting BACE1 translation via
+a year [source: PMID:41701839 "PHGDH binds the 3'UTR of EIF2AK1 mRNA, enabling the physical interaction between PHGDH and the EIF2AK1 protein"], promoting BACE1 translation via
 EIF2alpha phosphorylation, and explicitly
-[PMID:41701839 "independent of its canonical enzymatic or transcriptional roles"] — i.e. it
+[source: PMID:41701839 "independent of its canonical enzymatic or transcriptional roles"] — i.e. it
 does not subsume or refine Claim 1, it sits beside it. A distinct RNA-binding surface is
-asserted [PMID:41701839 "this process requires a specific RNA-binding surface within PHGDH
-and the EIF2AK1 3'UTR"].
+asserted [source: PMID:41701839 "this process requires a specific RNA-binding surface within PHGDH and the EIF2AK1 3'UTR"].
 
 ### The correction (PMID:41838922) — checked, and it is minor
 
 I fetched it specifically because a correction on a single-source moonlighting claim would
-matter. It does not: [PMID:41838922 "The authors note that the reviewer name Andrew Piper
-should instead appear as Andrew Pieper."] No data, figure, or conclusion was corrected. So
+matter. It does not: [source: PMID:41838922 "The authors note that the reviewer name Andrew Piper should instead appear as Andrew Pieper."] No data, figure, or conclusion was corrected. So
 the correction is **not** a reason for extra scepticism.
 
 The correction notice does incidentally document the submission route:
-[PMID:41838922 "Contributed by Shu Chien; received November 11, 2025; accepted January 18,
-2026; reviewed by Lana Garmire and Andrew Pieper"] — a PNAS Contributed-track paper where
+[source: PMID:41838922 "Contributed by Shu Chien; received November 11, 2025; accepted January 18, 2026; reviewed by Lana Garmire and Andrew Pieper"] — a PNAS Contributed-track paper where
 Shu Chien is also a co-author, so editorial handling was not fully arms-length. Recorded as
 a fact, not as a judgement on the science.
 

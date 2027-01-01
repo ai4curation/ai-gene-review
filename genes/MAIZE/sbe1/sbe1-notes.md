@@ -7,7 +7,7 @@
 
 ## Annotation decisions (summary)
 - GO:0003844 branching enzyme activity (IBA, IEA): ACCEPT - direct biochemistry on native and recombinant maize BEI
-  [PMID:12231902 "BEI had the highest activity in branching amylose"].
+  [source: PMID:12231902 "BEI had the highest activity in branching amylose"].
 - GO:0003824 catalytic activity: MODIFY -> GO:0003844.
 - GO:0004553 hydrolase activity, hydrolyzing O-glycosyl compounds (InterPro2GO from IPR004193, CBM48 N-terminal domain): REMOVE;
   BE is a transglycosylase (EC 2.4.1.18), no hydrolytic activity reported for maize BEI. Source defect recorded.

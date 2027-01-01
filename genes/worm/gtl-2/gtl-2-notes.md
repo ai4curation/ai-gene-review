@@ -18,7 +18,7 @@
 
 - MF: keep at monoatomic cation channel activity (IBA ACCEPT; IEA ion channel -> MODIFY to cation channel).
   Not refined to calcium or magnesium channel because GTL-2 selectivity was never measured
-  [PMID:20221407 "we were not able to determine the relative permeability of GTL-2 to different cations"].
+  [source: PMID:20221407 "we were not able to determine the relative permeability of GTL-2 to different cations"].
 - BP: metal ion transport IBA -> MODIFY to magnesium ion transmembrane transport (GTL-2-dependent
   current + basal localization + Mg2+-specific excretion defect + tissue-specific rescue). Ca2+
   transport left as a question (epidermal Ca2+ influx data are genetic only).

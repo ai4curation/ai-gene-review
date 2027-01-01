@@ -32,9 +32,7 @@ PMID:41448502 and its bioRxiv preprint PMID:40777432).
 
 - NijA protein responds to septic injury: whole-adult levels rise about two-fold; in
   larvae it is redistributed to the cell surface of fat body and hemocytes and is
-  upregulated by constitutively active Toll (Tl10b) [PMID:23028562 "NijA protein is
-  redistributed to the cell surface in larval immune tissues after septic injury and is
-  upregulated by the Toll pathway"].
+  upregulated by constitutively active Toll (Tl10b) [source: PMID:23028562 "NijA protein is redistributed to the cell surface in larval immune tissues after septic injury and is upregulated by the Toll pathway"].
 - Null allele NijA-D3: "NijAD3 homozygous mutants were viable and fertile with no obvious
   developmental abnormalities" [PMID:23028562]; no defects in survival after infection,
   antimicrobial peptide induction, melanization or phagocytosis.
@@ -74,9 +72,7 @@ PMID:41448502 and its bioRxiv preprint PMID:40777432).
 ## Glial response to nerve injury (Brashaw et al. 2026)
 
 - NijA is transcriptionally induced in ensheathing glia after olfactory nerve
-  transection, dependent on Draper but not Stat92E, AP-1 or Mmp1 [PMID:41448502 "We show
-  that injury-induced transcription of NijA in responding glia requires the Draper
-  receptor"].
+  transection, dependent on Draper but not Stat92E, AP-1 or Mmp1 [source: PMID:41448502 "We show that injury-induced transcription of NijA in responding glia requires the Draper receptor"].
 - "In NijA mutants, glia fail to properly infiltrate areas that contain severed olfactory
   nerves, and degenerating axonal debris is not cleared from the CNS." [PMID:41448502]
 - This is a loss-of-function phenotype; the molecular role of NijA in glial

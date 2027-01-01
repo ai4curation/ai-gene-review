@@ -12,6 +12,8 @@ import yaml
 
 from ai_gene_review.validation.family_residue_validator import (
     InactiveEntryError,
+    blocking_failures,
+    load_clade_node_baseline,
     Outcome,
     SequenceCache,
     check_anchor_residues,
@@ -19,6 +21,7 @@ from ai_gene_review.validation.family_residue_validator import (
     summarize,
     validate_family_review,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 
 class StubCache:
@@ -312,10 +315,11 @@ def test_inactive_anchor_is_reported_as_a_failure_not_a_crash():
 
 @pytest.mark.integration
 def test_real_pgrp_family_review_validates():
-    """The committed PGRP family review checks out against real UniProt sequences."""
-    path = Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+    """The PGRP family review checks out against real UniProt sequences."""
+    path = FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml"
     results = validate_family_review(path, Path(".cache/uniprot_seq"))
-    failures = [r for r in results if r.outcome is Outcome.FAIL]
+    # Clade-node failures merged before that check are baselined, not blocking.
+    failures = blocking_failures(results, load_clade_node_baseline())
     assert not failures, f"unexpected failures: {[str(f) for f in failures]}"
     assert summarize(results)["PASS"] >= 4
 
@@ -330,13 +334,15 @@ def test_real_pgrp_family_review_validates():
 )
 def test_validator_catches_a_deliberately_wrong_claim(tmp_path, field, value):
     """Corrupting a curated claim makes the validator fail -- the property that matters."""
-    src = Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+    src = FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml"
     review = yaml.safe_load(src.read_text())
     review["residue_sites"][0]["residues"][0][field] = value
     bad = tmp_path / "bad-review.yaml"
     bad.write_text(yaml.safe_dump(review))
     results = validate_family_review(bad, Path(".cache/uniprot_seq"))
-    assert any(r.outcome is Outcome.FAIL for r in results)
+    # Only the residue check is under test: a clade-node FAIL on the same file must not
+    # let this pass whether or not the corruption is caught.
+    assert any(r.outcome is Outcome.FAIL and r.kind == "RESIDUE" for r in results)
 
 
 def test_tandem_residues_hide_off_by_one_errors():
@@ -506,9 +512,9 @@ def test_gain_rows_reject_loss_declarations(verdict, declared, outcome):
 
 @pytest.mark.integration
 def test_real_pgrp_node_assessments_check_out():
-    """The committed PGRP node assessments match the cached PAINT slice."""
+    """The PGRP node assessments match the PAINT slice."""
     results = validate_family_review(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml"),
+        FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml",
         Path(".cache/uniprot_seq"),
     )
     node_results = [
@@ -569,10 +575,10 @@ def test_non_residue_determined_assessments_are_ignored():
 def test_real_sephs_family_review_validates():
     """The SEPHS family review, including its RESIDUE_DETERMINED scoping."""
     results = validate_family_review(
-        Path("interpro/panther/PTHR10256/PTHR10256-review.yaml"),
+        FROZEN_REPO / "interpro/panther/PTHR10256/PTHR10256-review.yaml",
         Path(".cache/uniprot_seq"),
     )
-    failures = [r for r in results if r.outcome is Outcome.FAIL]
+    failures = blocking_failures(results, load_clade_node_baseline())
     assert not failures, [str(f) for f in failures]
 
 
@@ -1149,3 +1155,61 @@ def test_load_previous_release_is_offline_and_off_when_not_cached(tmp_path, caps
     assert "mouse" in listed and "human" not in listed
     assert previous.labels == {"PANTHER:PTHR00001:SF7": "OLD SUBFAMILY"}
     assert previous.members == {"P00002": "PTHR00001:SF7"}
+
+
+@pytest.mark.parametrize(
+    "verdict,expected",
+    [
+        ("TOO_DEEP", "UNRESOLVED"),
+        ("WRONG_NODE", "UNRESOLVED"),
+        ("NEEDS_PRUNING", "UNRESOLVED"),
+        ("LOSS_CONTRADICTED", "UNRESOLVED"),
+        ("LOSS_TOO_BROAD", "UNRESOLVED"),
+        ("SOUND", None),
+        ("LOSS_SUPPORTED", None),
+        ("LOSS_STALE", None),
+        ("UNRESOLVED", None),
+    ],
+)
+def test_verdicts_that_dispute_a_placement_are_asked_for_the_tree(verdict, expected):
+    """Only a verdict that says PAINT's placement is wrong has to show the tree was read."""
+    from ai_gene_review.validation.family_residue_validator import check_node_tree_evidence
+
+    review = {
+        "family_id": "PANTHER:PTHR11801",
+        "node_assessments": [
+            {"node_id": "PANTHER:PTN000927860", "asserted_term": {"id": "GO:0007259"}, "assessment": verdict,
+             "supported_by": [{"reference_id": "file:interpro/panther/PTHR11801/PTHR11801-paint.tsv", "supporting_text": "x"}]}
+        ],
+    }
+    results = check_node_tree_evidence(review)
+    if expected is None:
+        assert results == []
+        return
+    (result,) = results
+    assert result.outcome.value == expected
+    assert result.kind == "NODE_TREE_EVIDENCE"
+    assert "just phylo-family PTHR11801" in result.message
+    assert (result.site_id, result.accession) == ("PANTHER:PTN000927860", "GO:0007259")
+
+
+@pytest.mark.parametrize(
+    "reference",
+    [
+        "file:interpro/panther/PTHR11801/PTHR11801-tree-nodes.yaml",
+        "file:interpro/panther/PTHR48073/PTHR48073-tree-check.txt",
+        "file:worm/sta-1/sta-1-phylo.yaml",
+    ],
+)
+def test_any_tree_listing_satisfies_the_request(reference):
+    from ai_gene_review.validation.family_residue_validator import check_node_tree_evidence
+
+    review = {
+        "family_id": "PANTHER:PTHR11801",
+        "node_assessments": [
+            {"node_id": "PANTHER:PTN000927860", "asserted_term": {"id": "GO:0007259"}, "assessment": "TOO_DEEP",
+             "supported_by": [{"reference_id": reference, "supporting_text": "x"}]}
+        ],
+    }
+    (result,) = check_node_tree_evidence(review)
+    assert result.outcome.value == "PASS"

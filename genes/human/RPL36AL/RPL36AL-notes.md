@@ -17,7 +17,7 @@ RPL36AL-deep-research-manual.md.
 
 RPL36AL is an autosomal, expressed retrocopy of the X-linked RPL36A gene. The
 gene-discovery study found that RPL36AL is ubiquitously expressed
-[PMID:12490704 "RPL36AL is ubiquitously expressed."]. The fetched reviewed
+[source: PMID:12490704 "RPL36AL is ubiquitously expressed."]. The fetched reviewed
 UniProt sequences are each 106 residues long and differ only at residue 38:
 RPL36A has lysine and RPL36AL has arginine. The proteins are therefore much
 harder to distinguish than the genes, especially in untargeted proteomics.
@@ -32,15 +32,12 @@ are used only as context.
 
 The 2012 crosslinking study explicitly identified RPL36AL as the mammalian
 large-subunit protein contacting P/E-state tRNA. It mapped the contact to the
-CCA-end and RPL36AL Lys53 [PMID:22865768 "the crosslink was formed most
-efficiently with C74 and C75 of P/E-tRNA, but could also connect the ultimate A
-of this tRNA with Lys53 of protein RPL36AL"].
+CCA-end and RPL36AL Lys53 [source: PMID:22865768 "the crosslink was formed most efficiently with C74 and C75 of P/E-tRNA, but could also connect the ultimate A of this tRNA with Lys53 of protein RPL36AL"].
 
 The 2014 follow-up used purified recombinant human RPL36AL and human 80S
 ribosomes. Surface-plasmon-resonance measurements gave nanomolar affinities for
 full-length and truncated tRNAs, while poly(A) and poly(U) controls did not bind
-[PMID:25191528 "The KD values in the nanomolar range reflect high tRNA-binding
-affinities with full length and truncated tRNA species."]. The same paper
+[source: PMID:25191528 "The KD values in the nanomolar range reflect high tRNA-binding affinities with full length and truncated tRNA species."]. The same paper
 recovered RPL36AL-tRNA contacts in assembled ribosomes. This directly supports a
 NEW tRNA binding annotation (GO:0000049) in addition to the established
 structural constituent of ribosome function.

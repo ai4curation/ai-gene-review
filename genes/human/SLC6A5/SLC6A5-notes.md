@@ -8,7 +8,7 @@ Batch 9 canonical-surfaceome backfill. Research journal for the GO annotation re
   Synonyms GLYT2, NET1. Protein existence: evidence at protein level (multiple cryo-EM structures,
   e.g. PDB 9HUE/9WBR).
 - Belongs to the **sodium:neurotransmitter symporter (SNF / NSS) family, TC 2.A.22, SLC6A5 subfamily**
-  [file:human/SLC6A5/SLC6A5-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A5 subfamily."].
+  [source: file:human/SLC6A5/SLC6A5-uniprot.txt "Belongs to the sodium:neurotransmitter symporter (SNF) (TC 2.A.22) family. SLC6A5 subfamily."].
   PANTHER PTHR11616 (SODIUM/CHLORIDE DEPENDENT TRANSPORTER), subfamily PTHR11616:SF241
   (SODIUM- AND CHLORIDE-DEPENDENT GLYCINE TRANSPORTER 2). InterPro IPR000175 (Na/neurotransmitter
   symport), Pfam PF00209 (SNF). 12 TM helices (TM1 ~200–220 … TM12 ~717–735), large disordered
@@ -20,20 +20,20 @@ Batch 9 canonical-surfaceome backfill. Research journal for the GO annotation re
   glycine reuptake** at inhibitory glycinergic synapses in spinal cord, brainstem and cerebellum.
   It transports glycine from the synaptic cleft into the presynaptic terminal cytosol, recycling
   glycine for refilling of synaptic vesicles.
-  [PMID:9845349 "transports glycine in a Na+/Cl--dependent manner"]
-  [file:human/SLC6A5/SLC6A5-uniprot.txt "Terminates the action of glycine by its high affinity ... sodium-dependent reuptake into presynaptic terminals"]
-  [PMID:40725001 "transporter GlyT2, which supplies glycine to presynaptic terminals to maintain"]
+  [source: PMID:9845349 "transports glycine in a Na+/Cl--dependent manner"]
+  [source: file:human/SLC6A5/SLC6A5-uniprot.txt "Terminates the action of glycine by its high affinity ... sodium-dependent reuptake into presynaptic terminals"]
+  [source: PMID:40725001 "transporter GlyT2, which supplies glycine to presynaptic terminals to maintain"]
 - **Stoichiometry 3 Na+ : 1 Cl- : 1 glycine** (electrogenic). The UniProt/Rhea catalytic reaction is
   glycine(out) + chloride(out) + 3 Na(+)(out) = glycine(in) + chloride(in) + 3 Na(+)(in)
   (Rhea:70695; ChEBI:57305 glycine, ChEBI:29101 Na+, ChEBI:17996 chloride)
-  [file:human/SLC6A5/SLC6A5-uniprot.txt "glycine(out) + chloride(out) + 3 Na(+)(out) = glycine(in) + chloride(in) + 3 Na(+)(in)"].
+  [source: file:human/SLC6A5/SLC6A5-uniprot.txt "glycine(out) + chloride(out) + 3 Na(+)(out) = glycine(in) + chloride(in) + 3 Na(+)(in)"].
   The higher Na+ coupling (3:1 vs GlyT1's 2:1:1) makes GlyT2 concentrative in the inward direction,
   which is why it (not GlyT1) refills presynaptic terminals. It is a **symporter**, not an antiporter
   or uniporter, and is **monomeric** (no heavy chain, no obligate heteromeric partner).
 - Substrate specificity: glycine-selective; uptake is **not inhibited by sarcosine** (the GlyT1-type
   substrate), distinguishing GlyT2 from GlyT1 (SLC6A9)
-  [PMID:9845349 "This uptake is not affected by sarcosine"]. Km for glycine in the 10–240 uM range
-  across studies (108 uM in the original human clone) [PMID:9845349 "Km of 108 microM"].
+  [source: PMID:9845349 "This uptake is not affected by sarcosine"]. Km for glycine in the 10–240 uM range
+  across studies (108 uM in the original human clone) [source: PMID:9845349 "Km of 108 microM"].
 - Na+ binding sites mapped on the structure (residues 206, 208, 209, 213, 477, 509, 574, 577; by
   similarity to Drosophila dDAT Q7K4Y6). N-glycosylated on the large extracellular loop (TM3–TM4);
   disulfide 311–320.
@@ -42,12 +42,12 @@ Batch 9 canonical-surfaceome backfill. Research journal for the GO annotation re
 
 - **Plasma (cell) membrane**, multi-pass; this is where the reuptake activity acts, on the
   presynaptic terminal surface.
-  [file:human/SLC6A5/SLC6A5-uniprot.txt SUBCELLULAR LOCATION "Cell membrane"]
-  [PMID:16751771 "encoding the presynaptic glycine transporter 2 (GlyT2)"]
-  [PMID:31370103 "through various intracellular compartments to the cellular surface"]
+  [source: file:human/SLC6A5/SLC6A5-uniprot.txt "Cell membrane"] (SUBCELLULAR LOCATION)
+  [source: PMID:16751771 "encoding the presynaptic glycine transporter 2 (GlyT2)"]
+  [source: PMID:31370103 "through various intracellular compartments to the cellular surface"]
 - **Presynaptic** compartment of glycinergic synapses (the disease is "presynaptic" precisely because
   GlyT2 is presynaptic, in contrast to the postsynaptic GlyR/gephyrin genes)
-  [PMID:16751771 "presynaptic glycine transporter 2 (GlyT2)"].
+  [source: PMID:16751771 "presynaptic glycine transporter 2 (GlyT2)"].
 - Endosomal localization: GlyT2 undergoes constitutive endocytosis/recycling; an ISS endosome
   annotation is transferred from rat GlyT2 (UniProtKB:P58295). Plausible for a recycling surface
   transporter; kept as non-core. Rat source (P58295) also carries a **dense core granule** ISS
@@ -58,9 +58,9 @@ Batch 9 canonical-surfaceome backfill. Research journal for the GO annotation re
 - Loss-of-function mutations in SLC6A5 cause **hyperekplexia 3 (HKPX3 / startle disease)**, MIM 614618:
   neonatal hypertonia, exaggerated startle, life-threatening neonatal apnea. SLC6A5 is the major
   **presynaptic** component of hereditary hyperekplexia (postsynaptic components are GLRA1, GLRB, GPHN,
-  ARHGEF9) [PMID:16751771 "subcellular GlyT2 localization, decreased glycine uptake or both"].
+  ARHGEF9) [source: PMID:16751771 "subcellular GlyT2 localization, decreased glycine uptake or both"].
   Disease mechanism = "blockade of glycinergic neurotransmission"
-  [PMID:40725001 "disease is caused by a blockade of glycinergic neurotransmission"]. Pathogenic
+  [source: PMID:40725001 "disease is caused by a blockade of glycinergic neurotransmission"]. Pathogenic
   variants (e.g. T425M, W482C, Y491C, N509S, S510R, P429L, G449E) impair glycine transport and/or
   surface trafficking.
 
@@ -114,12 +114,10 @@ Batch 9 canonical-surfaceome backfill. Research journal for the GO annotation re
 - ISS endosome row from rat GlyT2 P58295 (looked up; no Endosome item in UniProt). Donor's
   endosome row is an ARUK-UCL IDA from PMID:12091465 (Geerlings et al. 2002, DOI
   10.1046/j.1471-4159.2002.00930.x, abstract-only): GFP-GLYT2 stably overexpressed in PC12 cells
-  ["whereas most of GFP-GLYT2 was present on large dense-core vesicles and endosomes"], an
+  [source: PMID:12091465 "whereas most of GFP-GLYT2 was present on large dense-core vesicles and endosomes"], an
   overexpressed fusion in a heterologous host.
 - Readable rescue in the donor species: PMID:19374720 (Nunez et al. 2009, Traffic, DOI
   10.1111/j.1600-0854.2009.00911.x, abstract-only): endogenous GLYT2 in rat brainstem in
-  Rab11-positive (Rab5A-negative) vesicles by confocal and immunogold ["Therefore, the
-  intracellular GLYT2 resides in a subset of endosomal membranes and may traffic around several
-  compartments, mainly Rab11-positive endosomes."]. KEEP_AS_NON_CORE; recycling endosome is one
+  Rab11-positive (Rab5A-negative) vesicles by confocal and immunogold [source: PMID:19374720 "Therefore, the intracellular GLYT2 resides in a subset of endosomal membranes and may traffic around several compartments, mainly Rab11-positive endosomes."]. KEEP_AS_NON_CORE; recycling endosome is one
   line (one study; the Rab11 DN experiment is a perturbation), so no stage row. Same call as
   SLC6A9.

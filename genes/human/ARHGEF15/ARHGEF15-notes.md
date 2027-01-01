@@ -263,3 +263,19 @@ was imported from it.
   positive-regulation-of-Cdc42 term. The Cdc42 evidence is mouse brain and mouse retina plus
   one human knockdown; that is a knowledge gap and a `suggested_questions` item, not an
   assertion.
+
+## 2026-12-05 small-GTPase BP rework
+
+The option-C small-GTPase decision supersedes the older note that the BP branch
+should carry ARHGEF15 substrate identity. RHOA and CDC42 now stay on the
+accepted `GO:0005085` rows as `has_input` extensions. The human PMID:36929019
+`GO:0035025` row is remapped to the concrete actin-cytoskeleton term already
+supported by the same paper, and the Reactome `GO:0051056` row is treated as a
+whole-cycle bucket because its useful content is the RHOA/CDC42 GEF activity
+captured on the Reactome MF rows.
+
+## 2026-12-17 Reactome cycle membership and vascular actin organization
+
+The GO:0051056 TAS is marked as over-annotated under the small-GTPase policy. Reactome groups regulators by GTPase. Its two exchange reactions preserve ARHGEF15's membership in the cycle and identify RHOA and CDC42 as inputs to the accepted GEF activity. The parent catalogue leaves the cellular output open. [RHO cycle](https://reactome.org/content/detail/R-HSA-9012999) · [RHOA exchange](https://reactome.org/content/detail/R-HSA-8980691) · [CDC42 exchange](https://reactome.org/content/detail/R-HSA-9013159)
+
+Ding et al. observed RhoA/ROCK2 inactivation and disorganized F-actin in vascular smooth muscle and endothelial cells carrying ARHGEF15 variants. The experimental GEF annotation pairs RHOA with regulation of actin cytoskeleton organization (GO:0032956). The same study already supplies a direct process annotation. The CDC42 substrate assignment rests on separate evidence. [Ding et al.](https://pubmed.ncbi.nlm.nih.gov/36929019/)

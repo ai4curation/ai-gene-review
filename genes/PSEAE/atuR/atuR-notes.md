@@ -2,8 +2,8 @@
 
 ## Literature
 
-- atuR lies upstream of atuABCDEFGH and negatively regulates it [PMID:16820476 "A regulatory gene, atuR, was identified upstream of atuABCDEFGH and negatively regulated expression of the atu gene cluster"].
-- AtuR is a TetR-family repressor; Atu proteins are constitutive in the atuR mutant, and purified AtuR homodimers bind two 13-bp inverted repeats in the atuA operator [PMID:20487029 "Two 13 bp inverted repeat sequences separated by 40 bp in the atuA operator/promoter region were identified to represent two sites of AtuR binding by EMSA"].
+- atuR lies upstream of atuABCDEFGH and negatively regulates it [source: PMID:16820476 "A regulatory gene, atuR, was identified upstream of atuABCDEFGH and negatively regulated expression of the atu gene cluster"].
+- AtuR is a TetR-family repressor; Atu proteins are constitutive in the atuR mutant, and purified AtuR homodimers bind two 13-bp inverted repeats in the atuA operator [source: PMID:20487029 "Two 13 bp inverted repeat sequences separated by 40 bp in the atuA operator/promoter region were identified to represent two sites of AtuR binding by EMSA"].
 
 Search: PubMed metadata/abstracts for GOA-cited PMIDs (abstract-only caches).
 

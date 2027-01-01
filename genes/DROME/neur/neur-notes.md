@@ -7,28 +7,19 @@ Drosophila melanogaster, FBgn0002932, CG11988. 754 aa (isoform 1). Domains: two 
 
 ## Role in Notch signalling: ligand E3 ubiquitin ligase (signal-sending cell)
 
-- RING-type E3 ligase: [PMID:11740940 "In this report, we present genetic and biochemical
-  evidence that Neur is a RING-type, E3 ubiquitin ligase."]; [PMID:11696324 "its RING finger
-  domain acts as an E3 ubiquitin ligase"].
-- Substrate Delta; promotes its endocytosis/degradation: [PMID:11740940 "Collectively, our
-  data indicate that Neur is a ubiquitin ligase that positively regulates the N pathway by
-  promoting the endocytosis and degradation of Dl."]
-- Also Serrate: [PMID:16093323 "Neuralized physically associates with Serrate and stimulates
-  its endocytosis and signaling activity."]
-- Redundancy with Mib1: [PMID:16093323 "Simultaneous absence of neuralized and mib1 completely
-  abolishes Notch signaling in both aforementioned contexts"]; Neur and Mib1 are
+- RING-type E3 ligase: [source: PMID:11740940 "In this report, we present genetic and biochemical evidence that Neur is a RING-type, E3 ubiquitin ligase."]; [source: PMID:11696324 "its RING finger domain acts as an E3 ubiquitin ligase"].
+- Substrate Delta; promotes its endocytosis/degradation: [source: PMID:11740940 "Collectively, our data indicate that Neur is a ubiquitin ligase that positively regulates the N pathway by promoting the endocytosis and degradation of Dl."]
+- Also Serrate: [source: PMID:16093323 "Neuralized physically associates with Serrate and stimulates its endocytosis and signaling activity."]
+- Redundancy with Mib1: [source: PMID:16093323 "Simultaneous absence of neuralized and mib1 completely abolishes Notch signaling in both aforementioned contexts"]; Neur and Mib1 are
   structurally unrelated with similar activities but distinct developmental domains
-  [PMID:15760269 "D-mib and Neur are two structurally distinct proteins that have similar
-  molecular activities but distinct developmental functions in Drosophila."]
-- Docking: NHR1 binds Dl [PMID:17065551 "the NHR1 domain of Neuralized is both necessary and
-  sufficient to bind Delta"]; the Dl ICD NXXN motif mediates binding and endocytosis
-  [PMID:19580805 "Neur-dependent endocytosis of Dl requires the integrity of its NXXN motif"].
+  [source: PMID:15760269 "D-mib and Neur are two structurally distinct proteins that have similar molecular activities but distinct developmental functions in Drosophila."]
+- Docking: NHR1 binds Dl [source: PMID:17065551 "the NHR1 domain of Neuralized is both necessary and sufficient to bind Delta"]; the Dl ICD NXXN motif mediates binding and endocytosis
+  [source: PMID:19580805 "Neur-dependent endocytosis of Dl requires the integrity of its NXXN motif"].
 - Distinct docking/lysine preferences from Mib1; ubiquitylation of the Dl ICD correlates with
-  signalling [PMID:22162135 "The two enzymes use distinct docking sites and displayed
-  different acceptor lysine preferences on the Dl ICD."]; product is multi/poly-ubiquitylated
-  [PMID:22162135 "these E3 ligases catalyze preferentially the multi- or polyubiquitylation of Dl"].
+  signalling [source: PMID:22162135 "The two enzymes use distinct docking sites and displayed different acceptor lysine preferences on the Dl ICD."]; product is multi/poly-ubiquitylated
+  [source: PMID:22162135 "these E3 ligases catalyze preferentially the multi- or polyubiquitylation of Dl"].
 - Ubiquitylation-independent Dl activation by Neur in some lateral inhibition contexts
-  [PMID:28960177 "Neur ... was shown to be able to activate Dl in an ubi-independent manner."]
+  [source: PMID:28960177 "Neur ... was shown to be able to activate Dl in an ubi-independent manner."]
 - Membrane targeting via phosphoinositide-binding motif, required downstream of
   ubiquitination for Dl endocytosis [PMID:18061562].
 
@@ -46,8 +37,7 @@ Drosophila melanogaster, FBgn0002932, CG11988. 754 aa (isoform 1). Domains: two 
 - Neur is restricted largely to neural precursors (SOPs) and a few other contexts;
   Mib1 is the broadly-used ligand E3. Two structurally unrelated ligand E3s is a conserved
   metazoan feature (vertebrates have NEURL1/1B and MIB1/2). Neur-specific
-  antagonism by Bearded-family proteins is an insect/crustacean feature [PMID:19580805
-  "conserved between insects and crustaceans"].
+  antagonism by Bearded-family proteins is an insect/crustacean feature [source: PMID:19580805 "conserved between insects and crustaceans"].
 
 ## Annotation decisions
 - REMOVE: GO:0005634 nucleus (IEA from UniProt ECO:0000305 location, contradicted by

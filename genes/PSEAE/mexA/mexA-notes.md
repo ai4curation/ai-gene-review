@@ -13,15 +13,15 @@ The PubMed MCP search returned API errors.
 
 - MexA is the inner-membrane-anchored periplasmic adaptor of MexAB-OprM; six MexA
   molecules join the MexB trimer to the OprM trimer
-  [PMID:30944318 "MexB does not directly contact OprM; instead, MexA joins MexB and OprM by forming a funnel-like hexamer."].
+  [source: PMID:30944318 "MexB does not directly contact OprM; instead, MexA joins MexB and OprM by forming a funnel-like hexamer."].
 - MexA is required for MexB proton-coupled transport in proteoliposomes
-  [PMID:33009415 "in the absence of MexA almost no proton transport is measured for MexB-solo despite the presence of substrate"],
+  [source: PMID:33009415 "in the absence of MexA almost no proton transport is measured for MexB-solo despite the presence of substrate"],
   and the reconstituted pump transports substrate
-  [PMID:25901994 "By combining proteoliposomes containing the MexAB and OprM portions of the complex, we are able to assay energy-dependent substrate translocation in a system that mimics the dual-membrane architecture of Gram-negative bacteria."].
+  [source: PMID:25901994 "By combining proteoliposomes containing the MexAB and OprM portions of the complex, we are able to assay energy-dependent substrate translocation in a system that mimics the dual-membrane architecture of Gram-negative bacteria."].
 - Seed paper: null mutants accumulate more drug and are more susceptible
-  [PMID:8540696 "Thus, the steady-state accumulation levels of tetracycline and norfloxacin were increased in mexA and oprM null mutants."].
+  [source: PMID:8540696 "Thus, the steady-state accumulation levels of tetracycline and norfloxacin were increased in mexA and oprM null mutants."].
 - Efflux of the quorum-sensing signal 3OC12-HSL
-  [PMID:9973347 "Instead, the mexA-mexB-oprM-encoded efflux pump is involved in active efflux of 3OC12-HSL."].
+  [source: PMID:9973347 "Instead, the mexA-mexB-oprM-encoded efflux pump is involved in active efflux of 3OC12-HSL."].
 
 ### Decisions
 

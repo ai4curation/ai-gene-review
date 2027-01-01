@@ -74,6 +74,19 @@ assessments. The rubric behind the schema's enums (verdicts, QC flags, and
 consistency-with-gene-review categories) is the **`gocam-curation` skill**
 (`.claude/skills/gocam-curation/`); `BEST_PRACTICE.md` is a short pointer to it.
 
+To see which reviewed models need the most work, rank them worst to best:
+
+```bash
+just rank-gocams --min-activities 3 --limit 20
+just rank-gocams -o reports/gocam-ranking.tsv
+```
+
+The score is the mean over a model's activities of OK = 1, UNCERTAIN = 0.5 and
+WRONG = 0. Ties go to more WRONG activities, then more conflicts with gene
+reviews, then more QC flags. It is computed on each run and not stored in the
+reviews. Unreviewed models are not listed. Only activities with a verdict count,
+so check the `unassessed` column before reading a high score as a good model.
+
 ## Referencing GO-CAMs from modules
 
 Module documents (`modules/`) curate more general, often non-grounded biological

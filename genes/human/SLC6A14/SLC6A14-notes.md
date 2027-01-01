@@ -3,10 +3,10 @@
 - SLC6A14 is the molecular basis of system B0+: concentrative, Na+- and Cl--coupled symport
   (2 Na+ + 1 Cl- per amino acid) of a broad range of neutral and cationic L-amino acids
   (exception: proline) at the apical/brush-border membrane
-  [PMID:10446133 "hATB(0+) was found to transport both neutral and cationic amino acids, with the highest affinity for hydrophobic amino acids and the lowest affinity for proline"].
+  [source: PMID:10446133 "hATB(0+) was found to transport both neutral and cationic amino acids, with the highest affinity for hydrophobic amino acids and the lowest affinity for proline"].
 - Also transports carnitine/acylcarnitines (low-affinity, high-capacity) coupled to the same
-  gradients [PMID:17855766 "L-carnitine is absorbed in the intestinal tract via the carnitine transporter OCTN2 and the amino acid transporter ATB(0,+)"], a genuine secondary activity.
-- It is the beta-alanine carrier [PMID:18599538 "can transport non-alpha-amino acids such as beta-alanine with low affinity, and has a higher affinity for dipolar and cationic amino acids such as leucine and lysine"].
+  gradients [source: PMID:17855766 "L-carnitine is absorbed in the intestinal tract via the carnitine transporter OCTN2 and the amino acid transporter ATB(0,+)"], a genuine secondary activity.
+- It is the beta-alanine carrier [source: PMID:18599538 "can transport non-alpha-amino acids such as beta-alanine with low affinity, and has a higher affinity for dipolar and cationic amino acids such as leucine and lysine"].
 
 ## Neurotransmitter-exclusion argument
 - SLC6A14 is grouped by Reactome under "SLC-mediated transport of neurotransmitters" by SLC6

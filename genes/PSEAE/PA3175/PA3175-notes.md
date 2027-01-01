@@ -6,9 +6,9 @@
   exists. The review rests on the reviewed UniProt record and the cached
   abstracts of PMID:16475788 and PMID:22225844.
 - Function: formimidoylglutamase (FIGLU to L-glutamate + formamide), measured
-  on the purified protein [PMID:16475788 "The protein Pa3175 is dislocated from the hut operon and was shown to catalyze the hydrolysis of N-formimino-L-glutamate to formamide and L-glutamate."].
+  on the purified protein [source: PMID:16475788 "The protein Pa3175 is dislocated from the hut operon and was shown to catalyze the hydrolysis of N-formimino-L-glutamate to formamide and L-glutamate."].
 - Genetics: the HutE (four-step) and HutFG (five-step) branches are each
-  sufficient [PMID:22225844 "Genetic analysis revealed that the four-step route is dispensable as long as the five-step route is present (and vice versa)."].
+  sufficient [source: PMID:22225844 "Genetic analysis revealed that the four-step route is dispensable as long as the five-step route is present (and vice versa)."].
 - Family PTHR11358:SF35 (FORMIMIDOYLGLUTAMASE). The agmatinase and putrescine
   IBAs from PTN000144486 are over-propagations into this diverged subfamily
   and are removed, as for B. subtilis HutG.

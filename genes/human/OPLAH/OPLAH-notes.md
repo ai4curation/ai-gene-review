@@ -8,9 +8,9 @@ OPLAH is **5-oxoprolinase**, EC 3.5.2.9 (aliases: 5-oxo-L-prolinase, 5-OPase, py
 
 - Catalytic reaction (UniProt, from ortholog Q75WB5 bovine):
   `5-oxo-L-proline + ATP + 2 H2O = L-glutamate + ADP + phosphate + H(+)`
-  [file:human/OPLAH/OPLAH-uniprot.txt "Reaction=5-oxo-L-proline + ATP + 2 H2O = L-glutamate + ADP + phosphate"]
-- FUNCTION: [file:human/OPLAH/OPLAH-uniprot.txt "Catalyzes the cleavage of 5-oxo-L-proline to form L-glutamate coupled to the hydrolysis of ATP to ADP and inorganic phosphate."]
-- Rhea:RHEA:10348; EC=3.5.2.9 [file:human/OPLAH/OPLAH-uniprot.txt "Xref=Rhea:RHEA:10348"].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "Reaction=5-oxo-L-proline + ATP + 2 H2O = L-glutamate + ADP + phosphate"]
+- FUNCTION: [source: file:human/OPLAH/OPLAH-uniprot.txt "Catalyzes the cleavage of 5-oxo-L-proline to form L-glutamate coupled to the hydrolysis of ATP to ADP and inorganic phosphate."]
+- Rhea:RHEA:10348; EC=3.5.2.9 [source: file:human/OPLAH/OPLAH-uniprot.txt "Xref=Rhea:RHEA:10348"].
 
 This is the ATP-dependent ring-opening step that closes the **γ-glutamyl cycle** of glutathione
 turnover: it converts 5-oxo-L-proline (pyroglutamate), produced by γ-glutamylcyclotransferase
@@ -19,26 +19,26 @@ resynthesis.
 
 ## Domain architecture / family
 
-- SIMILARITY: [file:human/OPLAH/OPLAH-uniprot.txt "Belongs to the oxoprolinase family."]
+- SIMILARITY: [source: file:human/OPLAH/OPLAH-uniprot.txt "Belongs to the oxoprolinase family."]
 - 1288 aa, MW ~137 kDa. Multi-domain hydantoinase-A/B architecture (Pfam Hydantoinase_A/B,
   Hydant_A_N/C) — InterPro IPR002821 Hydantoinase_A, IPR003692 Hydantoinase_B, IPR045079
   Oxoprolinase-like, IPR008040 Hydant_A_N, IPR049517 ACX-like_C
-  [file:human/OPLAH/OPLAH-uniprot.txt "InterPro; IPR045079; Oxoprolinase-like."].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "InterPro; IPR045079; Oxoprolinase-like."].
 - PANTHER PTHR11365:SF2 "5-OXOPROLINASE"
-  [file:human/OPLAH/OPLAH-uniprot.txt "PANTHER; PTHR11365:SF2; 5-OXOPROLINASE; 1."].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "PANTHER; PTHR11365:SF2; 5-OXOPROLINASE; 1."].
 
 ## Subcellular location
 
-- Cytoplasm, cytosol [file:human/OPLAH/OPLAH-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"].
+- Cytoplasm, cytosol [source: file:human/OPLAH/OPLAH-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytosol"].
 - Identified by MS in central proteome (PMID:21269460) and liver (PMID:24275569). Tissue enhanced
   in testis; broadly expressed (Bgee: apex of heart + 140 other tissues)
-  [file:human/OPLAH/OPLAH-uniprot.txt "HPA; ENSG00000178814; Tissue enhanced (testis)."].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "HPA; ENSG00000178814; Tissue enhanced (testis)."].
 
 ## Quaternary structure / interactions
 
-- SUBUNIT: Homodimer [file:human/OPLAH/OPLAH-uniprot.txt "SUBUNIT: Homodimer."].
+- SUBUNIT: Homodimer [source: file:human/OPLAH/OPLAH-uniprot.txt "SUBUNIT: Homodimer."].
 - HuRI binary interactome (Y2H) reports OPLAH self-interaction plus POU6F2 and TPK1
-  [file:human/OPLAH/OPLAH-uniprot.txt "O14841; O14841: OPLAH; NbExp=3"].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "O14841; O14841: OPLAH; NbExp=3"].
   Source: PMID:32296183 (A reference map of the human binary protein interactome, "HuRI").
   This is a high-throughput binary-interactome screen; the self-interaction is consistent with the
   documented homodimer, but POU6F2 (a POU-domain transcription factor) and TPK1 (thiamine
@@ -49,7 +49,7 @@ resynthesis.
 
 - **5-oxoprolinase deficiency (OPLAHD)**, MIM:260005: calcium oxalate/carbonate urolithiasis and
   excessive urinary 5-oxo-L-proline; recurrent vomiting, diarrhea, abdominal pain
-  [file:human/OPLAH/OPLAH-uniprot.txt "5-oxoprolinase deficiency (OPLAHD) [MIM:260005]"].
+  [source: file:human/OPLAH/OPLAH-uniprot.txt "5-oxoprolinase deficiency (OPLAHD) [MIM:260005]"].
   First human OPLAH mutation reported by Almaghlouth et al. (PMID:21651516). Missense variants
   (S323R, V1089I) in Calpena et al. (PMID:23430506, JIMD Rep). Notably this OPLAH-deficiency form of
   5-oxoprolinuria is generally a **benign biochemical phenotype**, distinct from the severe

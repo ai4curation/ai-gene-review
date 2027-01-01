@@ -91,7 +91,8 @@ root organelle terms, and asks whether the same review also has a more specific
 part of that organelle (an `is_a`/`part_of` descendant, from GO via OAK). The
 descendant can be another kept annotation, a proposed replacement or a
 `core_functions` location. Run of 2026-10-18 (after merging main; the
-generated files are authoritative):
+generated files are authoritative; later batch entries in NOTES cite their own
+regenerated runs, human only, so their counts differ from this all-organism table):
 
 | organelle | rows | genes | genes also given a sub-compartment | rows with only the root |
 |---|---|---|---|---|
@@ -137,8 +138,11 @@ not findings.
 
 Decided 2026-10-16, revised 2026-10-18 (add the sub-compartment alongside the
 root rather than substituting it). It applies to the first-pass organelles (mitochondrion, ER,
-Golgi apparatus, peroxisome, lysosome); the nucleus, the series organelles and
-plastids come later.
+Golgi apparatus, peroxisome, lysosome) and, from 2026-11-23, the endosome (rule 11); the
+nucleus, the other series organelles and plastids come later. Reviews merged before an
+organelle joined the policy are not retroactively defective: a root row `MODIFY`ed to a
+sub-compartment or marked `TOO_GENERAL` under the generic rule changes only when its
+review is revisited.
 
 1. **The root organelle term is informative. Never use `TOO_GENERAL` for it.**
    Knowing that a protein is in the mitochondrion is a real claim even when a
@@ -196,7 +200,8 @@ plastids come later.
      `KEEP_AS_NON_CORE` when there is direct evidence on the gene itself or
      the endogenous protein is seen in its native cell; a synthesis row whose
      source shows only transit, or retention of an overexpressed or mutant
-     protein, is `MARK_AS_OVER_ANNOTATED`.
+     protein, is `MARK_AS_OVER_ANNOTATED`. For direct rows whose assay used
+     overexpressed protein, see the 2026-11-26 PROC note.
    - **Topology does not force a sub-compartment on a transit pool.** A
      membrane protein that only passes through the ER gets no ER membrane row.
    - **Membrane and lumen lines.** A tail anchor or TM without a signal
@@ -348,18 +353,19 @@ plastids come later.
     - **Degradation is not a lysosome location unless the pool exists in an unperturbed
       cell.** A pool present without blocking the protein's own destruction, reached under
       its physiological trigger (the endogenous receptor after its own agonist), is the
-      ligand-driven pool of rule 8: real and non-core (CXCR4). A pool seen only when
-      lysosomal degradation is inhibited, with a mutant, after depleting a deubiquitinase,
-      with overexpression in a foreign cell, or that the source itself frames as the place of
-      degradation, is `MARK_AS_OVER_ANNOTATED` on every row of the term (BACE1, GRIN2B,
-      NBR1, SOD1). This sits beside rule 2 rather than against it: rule 2 says a
-      direct-evidence row that cannot resolve the sub-compartment keeps the organelle;
-      here the row is over-annotated because the organelle claim itself does not hold in an
-      unperturbed cell, as with rule 8's perturbation-only evidence. The same holds for a
-      receptor whose cargo, not itself, is degraded (SORL1). Degradation cargo never enters
-      `core_functions` and gets no sub-compartment row, even with its own TM. A function is
-      not part of the test (`located_in` needs none); it decides only whether a kept pool
-      could be core.
+      ligand-driven pool of rule 8: real and non-core (CXCR4; for endocytosed surface
+      proteins at the endosome, rule 11 narrows the endogenous-receptor and foreign-cell
+      clauses). A pool seen only when lysosomal degradation is inhibited, with a mutant,
+      after depleting a deubiquitinase, with overexpression in a foreign cell, or that the
+      source itself frames as the place of degradation, is `MARK_AS_OVER_ANNOTATED` on
+      every row of the term (BACE1, GRIN2B, NBR1, SOD1). This sits beside rule 2 rather
+      than against it: rule 2 says a direct-evidence row that cannot resolve the
+      sub-compartment keeps the organelle; here the row is over-annotated because the
+      organelle claim itself does not hold in an unperturbed cell, as with rule 8's
+      perturbation-only evidence. The same holds for a receptor whose cargo, not itself, is
+      degraded (SORL1). Degradation cargo never enters `core_functions` and gets no
+      sub-compartment row, even with its own TM. A function is not part of the test
+      (`located_in` needs none); it decides only whether a kept pool could be core.
     - **A function at the organelle makes a pool more than cargo**, and can make it core:
       an activity measured in purified lysosomes (ADA, PLD4), a transport activity in a
       lysosome fraction (SLCO2A1, non-core because its core activity is at the plasma
@@ -384,13 +390,13 @@ plastids come later.
       but compartment identity is still the weak link (LAMP1 does not separate late
       endosome from lysosome), so no `GO:0005765` on that evidence.
     - **Sub-compartments.** None of the 33 genes gained one (34 organelle lists; SOD1
-      was on both). `GO:0005765` needs the
-      protein's own TM plus a lysosome-specific assay on the endogenous protein; a lysosomal
-      pool shown only for overexpressed protein in a non-expressing cell does not count,
-      even for a resident type II enzyme (PLD4). `GO:0043202` needs a signal-peptide
-      protein with a sorting route and a lysosome assay. For the peroxisome, `GO:0005782`
-      needs a PTS plus an import or matrix assay, and `GO:0005778` the protein's own TM or
-      tail anchor plus the endogenous protein at the peroxisome (MFF).
+      was on both). `GO:0005765` needs the protein's own TM plus a lysosome-specific
+      assay on the endogenous protein; a lysosomal pool shown only for overexpressed
+      protein in a non-expressing cell does not count, even for a resident type II enzyme
+      (PLD4). `GO:0043202` needs a signal-peptide protein with a sorting route and a
+      lysosome assay. For the peroxisome, `GO:0005782` needs a PTS plus an import or
+      matrix assay, and `GO:0005778` the protein's own TM or tail anchor plus the
+      endogenous protein at the peroxisome (MFF).
     - **Peroxisome lines.** Read the PTS1 off the sequence: a UniProt "Microbody targeting
       signal" MOTIF on a non-canonical tripeptide (IDI1 YRM, IDI2 HRV) is one line at most,
       and a regex PTS2 match without import data is weak (TKT). Enzyme activity
@@ -411,6 +417,138 @@ plastids come later.
       `WRONG_EVIDENCE_CODE` or `WRONG_REFERENCE` `CHECK` defect (RAB9A). Readable evidence
       in the donor species can rescue an unreadable donor for the root (UNC93B1), as human
       evidence does (MYH9).
+11. **Endosome rows** (settled in endosome batch 1, 2026-11-23: all 28 human genes whose
+    endosome rows are root-only with a synthesis row). This is the first series organelle
+    (case 4 above). The maintainer extended CLAUDE.md's root-organelle exception to the
+    endosome for this series on 2026-11-23: the root `GO:0005768` is informative and is
+    never `TOO_GENERAL` or `MODIFY`ed to a stage, and a maturation stage (early, late,
+    recycling or sorting endosome, multivesicular body) or a membrane or lumen term is
+    added beside it as a `NEW` row only on two independent unperturbed lines. Rules 7-10
+    apply; these points are specific to the endosome.
+    - **Markers.** Stage lines are EEA1, RAB5 or APPL1 (early); RAB7, LBPA, CD63, RAB9 or
+      M6PR (late or multivesicular); RAB11 or internalised transferrin at a stated
+      recycling chase (recycling); RAB4 alone chooses no stage (see below). LAMP1 and LAMP2 do not separate late endosome from
+      lysosome (rule 10). An internalised tracer (transferrin, EGF, BSA-gold, dextran) is an
+      endosome marker here, unlike for the lysosome where it traces the cargo, but a stage
+      line only with a chase time and a stage marker. A broad marker such as GFP-RhoB that
+      spans early and late endosomes supports the root and no stage. A clathrin marker
+      shows coated pits and vesicles, not endosomes: read what a section heading claims
+      against the marker actually used (ASTN1). Biochemical endosome fractions with no
+      stated marker or controls get deference at most (ATP1A2, CDK2).
+    - **Independent lines.** Two lines are independent when they come from different
+      studies, or from different methods with different reagents. Two preparations in one
+      paper with one antibody and one marker are one line (SLC6A9), and so are four papers
+      from one group on one ectopic system (FGFR4). Lines that disagree by cell type or
+      condition keep the gene at the root (C9orf72: early endosomes in iPSC motor neurons,
+      not in HEK293FT; ABCA1: early in one cell line, late in another). An endogenous GPCR
+      antibody checked only against its blocking peptide was counted, beside a wild-type
+      tagged receptor from another lab (LPAR1 `GO:0005769`).
+    - **Endocytosed surface proteins are the typical pool.** A wild-type receptor or
+      transporter that reaches marked endosomes under its own ligand or by constitutive
+      internalisation is a real, ligand-driven or recycling pool, `KEEP_AS_NON_CORE` when
+      the core activity is at the plasma membrane (CXCR4 precedent), even when the cells
+      are transfected (FGFR4, LPAR1). This narrows rule 10's "endogenous receptor" and
+      "overexpression in a foreign cell" clauses for endocytosed surface proteins: a
+      wild-type receptor, untagged or with a small epitope tag, moved by its own ligand
+      along a route traced with endosome markers counts even in a non-expressing host,
+      because what is observed is the route the ligand drives, not a pool the expression
+      level creates. A large fusion (GFP), a mutant, constitutive overexpression with no
+      ligand trigger, or a compartment seen only beside an overexpressed partner stays
+      under rule 10's clauses. For FGFR4, whose every line is ectopic, MARK_AS_OVER_ANNOTATED
+      was weighed and not taken. Recruited cytosolic proteins get the stricter test:
+      a pool that exists only beside an overexpressed partner is perturbed (GRAP2), and an
+      adaptor or kinase needs a line on the protein itself (GRB2 and JAK1 have one, JAK3 an
+      abstract-level one, JAK2 none). Overexpression of a partner that enlarges endosomes
+      is a perturbed line even for the endogenous protein (BIN1 on RIN3-enlarged vesicles,
+      the RUBCN case applied to a partner).
+    - **Degradation route.** The unperturbed-pool test of rule 10 applies unchanged; what
+      does not carry over is its clause that a pool the source itself frames as the place
+      of degradation is over-annotated. An endosome pool on the normal route to lysosomal
+      degradation is a real pool when seen in unperturbed cells, because passage through
+      endosomes is normal and the early endosome is a sorting station (SLC34A1 after PTH,
+      CDKN1B). Seen only with degradation blocked, it does not count.
+    - **When the endosome is core.** An endocytic receptor whose activity includes ligand
+      release or recycling in the endosome (FOLR1, CUBN), a delivery chaperone that
+      releases its client there (UNC93B1), and the subunit of an endosome-acting complex
+      (ANKRD50 in retromer-WASH, ATP6V1E1 in the V-ATPase) can be core. Membership plus a
+      function at the endosome carries the root without a direct location line, but never
+      a stage or membrane row. An adaptor that sorts cargo to endosomes is not thereby an
+      endosome protein: the endosome may be the cargo's destination, and a marker negative
+      settles it (AP4E1 at the TGN). A cargo phenotype on loss of function (BACE1 trapped
+      in early-endosome tubules without BIN1) shows a site of activity, not a marker for
+      the gene product. The endosome and lysosome rows of one gene can differ in action
+      when the activity is shown in the endosome and only the lysosome's identity is
+      unresolved (UNC93B1).
+    - **Sub-compartments.** Two rows in 28 genes. `GO:0005769` on two independent EEA1
+      lines (LPAR1). `GO:0010008` on the protein's own GPI anchor, an endogenous endosome
+      assay with a tracer, and demonstrated recycling (FOLR1): a GPI anchor sits on the
+      exoplasmic leaflet and sorts to intraluminal vesicles, so anchor plus endosome assay
+      alone would not reach the limiting membrane, and recycling is what places the pool
+      there. This anchor-plus-recycling route is its own route, not the TM or tail-anchor
+      route of rules 7 and 10. A recruited protein needs rule 7's tethering route for
+      `GO:0010009` cytoplasmic side of endosome membrane (or `GO:0098559` cytoplasmic side
+      of early endosome membrane; both checked against GO with OAK, 2026-11-23); none met
+      it.
+    - **Source tracing.** Trace by-similarity and ISS chains to the donor's own row: four
+      of five ended at one experimental row on a rodent ortholog, and paralogs can share
+      one donor study (SLC6A5 and SLC6A9, PMID:12091465), which then needs one shared call.
+      Readable donor-species endogenous evidence rescues a weak donor for the root (OPRM1,
+      SLC6A5, SLC6A9), as rule 9 allows. A stale donor, whose record no longer carries the
+      term, is a different case from an unreadable one (ATP6V1E1). UniProt Endosome items
+      are often untagged; do not read a neighbouring item's tag onto them (BACE2, CDK2,
+      FGFR4). ARBA rules (`ARBA00028568`) and Reactome complex-level endosome events do not
+      put a cytosolic subunit in the endosome. Reactome places such subunits in the
+      endosome lumen (AP4E1, JAK2): those rows are `REMOVE`, and a `WRONG_TERM` `CHECK`
+      records the fix (JAK2).
+    - **Reagents.** An antibody that fails a readable knockout test removes that line but
+      is not a location negative; a later knockdown-checked reagent restores the claim on
+      every row of the term, with a `WRONG_REFERENCE` `CHECK` naming the better paper as a
+      candidate (C9orf72, the RAB9A pattern).
+    - **Existing stage rows** (endosome batch 2). Rule 11's two-line bar is for rows we
+      add. An existing experimental stage row holds on one line of its own: that stage's
+      marker in an unperturbed setting, or a mutant measured against wild type at a named
+      marker, which implies the wild-type pool. A readable abstract is enough for either,
+      and holds the row on deference (BACE1 early endosome; UVRAG, "Rab9-positive
+      endosomes"). A stage row whose evidence cannot resolve the stage (LAMP1, LAMP2 or
+      "late endosome/lysosome" wording, perturbation-only data) is
+      `MARK_AS_OVER_ANNOTATED` when the gene keeps an endosome claim elsewhere, and is
+      `MODIFY` to `GO:0005768` when it is the gene's only endosome claim and the root
+      holds; if the root fails on the same line it is `MARK_AS_OVER_ANNOTATED` too
+      (GRIN2B; `UNDECIDED` is the alternative when the root is expected but unshown).
+      Where the papers behind a lysosome row cannot resolve the stage, late-endosome rows
+      from those papers take the lysosome row's action, and a multivesicular body row
+      (is_a late endosome) follows the late-endosome row (BACE1); a stage marker in the
+      same papers takes precedence (UVRAG). A YFP fusion in a native cell can corroborate
+      an unreadable curated line but not carry it (BACE1 recycling endosome).
+    - **A gene that is itself a stage marker** (RAB9A for the late endosome) cannot be
+      staged by co-staining with itself. Judge the row on the papers that made it a
+      marker, especially those that measure its activity on isolated stage membranes.
+      Binding a stage-defining GTPase (RUBCN with Rab7) explains recruitment but is not a
+      location line: Rab7 is also on autophagosomes and lysosomes.
+    - **Rab4 does not choose a stage on its own**: it marks early and recycling
+      compartments (LRBA, GIGYF2).
+    - **Cargo, ligands and partners.** A ligand carried through endosomes by its own
+      receptor's recycling is cargo, non-core even when the recycling serves its signalling
+      (IL15 with IL15RA). Rule 11's ligand-driven exemption needs the ligand to act on the
+      annotated protein itself: a non-receptor co-internalised beside an overexpressed
+      receptor after that receptor's agonist falls under the overexpressed-partner clause
+      (ACE with B2). Exogenously added purified protein tracked as cargo does not place the
+      cell's own copy in endosomes (ACE). A constitutively active GTPase seen only on
+      compartments a co-expressed pathogen effector induces, with the wild-type protein
+      negative, is `MARK_AS_OVER_ANNOTATED` (RHOA with SseJ). A Reactome summary that
+      paraphrases one abstract is one line with that paper, not two (IL15).
+    - **Morphology-only immunogold** on the endogenous protein, together with an activity
+      read out at endosomes after depletion, carries the root, and can make it core, but
+      never a stage, because the stage markers label the cargo (EZR). This is the
+      recruited-protein counterpart of membership plus function. Cells whose own membrane
+      systems resemble endosomes (parietal-cell tubulovesicles) need care before "endocytic
+      membranes" is read as the endosome (CBLIF).
+    - **`core_functions` with no root row.** Naming `GO:0005768` in `core_functions` warns
+      unless an accepted row, a `NEW` row or a `MODIFY` replacement carries it, and is an
+      error if the core function also lacks `supported_by`; a non-core root row does not
+      silence it. A `NEW` root row would be an ancestor of kept stage rows, so a gene whose
+      stage rows are all non-core is left with no endosome location there (RUBCN). Whether
+      to name the root in that case, and how, is open.
 
 ## Survey under this policy
 
@@ -541,27 +679,146 @@ From the 2026-10-18 run, mitochondrion only, leaving out REMOVEd rows:
   - [x] Peroxisome and lysosome rule written as rule 10 (2026-11-23), from both
         batches; it says how the degradation test sits beside rule 2 (the earlier
         status item named rule 3 by mistake)
-  - [ ] Endosome series follow-ups: late and early endosome rows that rest on the
-        same evidence as a lysosome row changed in the batches. GRIN2B (SEP-NR2B
-        figure), BACE1 (LAMP2 imaging that cannot separate late endosome from
-        lysosome), RUBCN (overexpressed GFP-Rubicon), RAB9A (late endosome IDA on the
-        same background sentence as its lysosome IDA), UNC93B1 (endosome rows on the
-        same mouse donor chain), UVRAG (late and early endosome rows on the same unread
-        papers)
-  - [ ] UVRAG's GO:0000323 lytic vacuole MODIFY lists lysosome as a replacement while
-        the lysosome row is KEEP_AS_NON_CORE, the shape CLAUDE.md's "replacement must be
-        a claim you would ACCEPT" rule targets; fix ahead of the rest of the vacuole
-        series (likely KEEP_AS_NON_CORE on GO:0000323, or drop lysosome from the
-        replacement list)
+  - [x] Endosome batch 1 (2026-11-23, #6756): all 28 human genes whose endosome rows
+        are root-only with a synthesis row (survey regenerated 2026-11-23; 110 human
+        genes have an endosome row, 74 already with a stage or sub-compartment); the
+        maintainer extended CLAUDE.md's root-organelle exception to the endosome first
+  - [x] Endosome rule written as rule 11 (2026-11-23)
+  - [x] Propose CLAUDE.md wording that adds the endosome to the root-organelle
+        exception (the maintainer decision is recorded in rule 11; CLAUDE.md still
+        lists the endosome as not covered, so a reviewer reading CLAUDE.md alone would
+        MODIFY an endosome root row). Endosome batch 2 went ahead on the brief, which
+        carried the decision. Done 2026-12-22: CLAUDE.md now lists `GO:0005768` with the
+        five roots and summarises rule 11 in one bullet
+  - [x] Add GO:0005768 to FIRST_PASS in `ORGANELLES/scripts/root_organelle_usage.py` so
+        the red-flags page lists endosome rows, ahead of the 74-gene sweep. Done
+        2026-12-22: the regenerated page lists 202 endosome rows from synthesis
+        evidence; 73 of those rows are on genes the review gives no stage, membrane or
+        lumen row
+  - [x] Endosome batch 2 (2026-11-28, #7268; review follow-ups in #7306): the 5
+        stage-row genes (BACE1, GRIN2B, RUBCN, RAB9A, UVRAG) and the 8 root-only
+        direct-evidence genes (ACE, AVPR1A, CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA); no NEW
+        rows; existing-stage-row lessons added to rule 11
+  - [ ] RHOA's GO:0031982 vesicle row rests on the same SseJ-induced compartments as its
+        endosome row (now MARK_AS_OVER_ANNOTATED); review it in a vesicle pass
+  - [ ] GRIN2B: look for a readable unperturbed line on wild-type NR2B in endosomes
+        (PMID:15306643 and PMID:20427279 use chimeras or motif mutants); with one, its
+        late-endosome rows could become MODIFY to GO:0005768
+  - [ ] Decide whether a gene whose stage rows are all non-core should carry the
+        endosome root in core_functions (RUBCN; see rule 11)
+  - [ ] Check the 74 human genes that already carry an endosome stage row for stage
+        rows resting on a single line, or on perturbed or LAMP-only evidence
+  - [ ] OPRM1: GOA has two ISS GO:0005768 rows from P97266 (2017 and 2025), the review
+        one; pick up at the next fetch-gene refresh
+  - [x] UVRAG's GO:0000323 lytic vacuole MODIFY, which listed the non-core lysosome as a
+        replacement: now KEEP_AS_NON_CORE with no replacements (#7268)
   - [ ] SORL1's GO:1905146 lysosomal protein catabolic process row needs the
         participation test (sorLA sorts the cargo; it does not degrade it)
-  - [ ] At the next `just local-quote-baseline --prune`, check the RAB7B and RAB9A
-        keys (quotes rewritten in #6695)
+  - [x] RAB7B and RAB9A quotes rewritten in #6695: every quote in both reviews now
+        verifies, and the list of known failures they were on is deleted (#10737)
   - [ ] MFF's two mitochondrion rows are MODIFY to GO:0005741 from an earlier
         non-ORGANELLES pass, against rule 1; fix in a mitochondrion follow-up
-- [ ] Separate sections for nucleus, endosome and autophagy series, and plastids
+- [ ] Separate sections for nucleus, autophagy series and plastids (endosome: rule 11)
 
 # NOTES
+
+## 2026-11-28 (endosome batch 2: stage rows and direct-evidence roots, 13 human genes)
+
+Endosome batch 2 (#7268, with review follow-ups in #7306) took two groups. The first is
+the 5 genes whose early, late or recycling endosome rows rest on the same evidence as a
+lysosome row changed in the lysosome batches. The second is the 8 genes whose endosome
+rows are root-only with direct or TAS evidence, which batch 1 left out of scope. No gene
+gained a NEW row. Rows changed action on 7 genes (ACE, BACE1, GRIN2B, IL15, RHOA, RUBCN,
+UVRAG); RAB9A gained a source-defect CHECK. The brief added a rule for existing
+stage rows, now folded into rule 11 with the other lessons.
+
+| gene | outcome | evidence |
+|---|---|---|
+| BACE1 | root and endosome membrane stay ACCEPT (core); early endosome (7 rows) and recycling endosome (4) ACCEPT to KEEP_AS_NON_CORE; late endosome (6) and multivesicular body to MARK_AS_OVER_ANNOTATED; stages out of core_functions | endogenous and exogenous BACE1 in endosomes (PMID:11466313); a motif mutant against wild type in EEA1 compartments (PMID:23109336); BBS-BACE1-YFP in TfR/Rab11b recycling endosomes in neurons (PMID:24386896); the late-endosome papers are the lysosome rows' LAMP2, perturbation-only papers; all abstract-level except PMID:24386896 |
+| GRIN2B | late endosome (IEA, ISS) KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED; WRONG_STATEMENT CHECK on the mouse UniProt item | full text of the donor (PMID:31424425): overexpressed SEP-NR2B beside TMEM25 with LAMP2 in HEK293; the late-endosome markers were on TMEM25; GRIN2B's only endosome rows, so not MODIFY to the root |
+| RUBCN | early and late endosome (IBA, IEA, EXP, IDA) ACCEPT to KEEP_AS_NON_CORE; WRONG_QUALIFIER CHECKs on both IBAs; no locations left in core_functions | deference to abstract-only curated papers (PMID:20974968, PMID:19270696); the readable line is overexpressed Rubicon on vacuoles it enlarges (PMID:19270693) |
+| RAB9A | late endosome stays ACCEPT (core); WRONG_EVIDENCE_CODE CHECK on the MGI IDA | Rab9 is itself the marker; PMID:8440258 places most rab9 on late endosomes and measures transport there |
+| UVRAG | late endosome stays ACCEPT (core); early endosome ACCEPT to KEEP_AS_NON_CORE; GO:0000323 lytic vacuole MODIFY to KEEP_AS_NON_CORE with a WRONG_QUALIFIER CHECK; GO:0031410 replacements drop early endosome | [source: PMID:18843052 "UVRAG primarily associates with Rab9-positive endosomes"]; fusion activity at late endosomes (PMID:18552835); no early-endosome marker named |
+| ACE | IDA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | ACE-GFP enters endosomes only beside overexpressed B2 after the B2 agonist (PMID:17077303, full text); PMID:20022959 tracks exogenous ACE as cargo |
+| AVPR1A | IDA and TAS stay KEEP_AS_NON_CORE | wild-type HA-V1aR internalised by its own agonist and recycled in HEK293T (PMID:14757828, full text) |
+| CBLIF | IDA stays KEEP_AS_NON_CORE | deference: immunoEM on "endocytic and apical membranes" of parietal cells (PMID:8886952, abstract) |
+| EZR | IDA stays ACCEPT (core) | endogenous immunogold on morphology-defined endosomes, with the HOPS/Rab7 role read out at endosomes after ERM depletion (PMID:21148287, full text); KEEP_AS_NON_CORE is the alternative |
+| GIGYF2 | IDA stays KEEP_AS_NON_CORE | deference: [source: PMID:20670374 "present in endosomes immunopositive for Rab4"] (abstract) |
+| IL15 | two TAS ACCEPT to KEEP_AS_NON_CORE | cargo of IL15RA trans-endosomal recycling (PMID:12433361; the Reactome summary repeats that abstract); early endosomes of CD34+ cells (PMID:10851076) |
+| LRBA | the review's own NEW IDA row stands | endogenous LRBA on Rab4+ endosomes in HeLa (PMID:39325073, full text) and in early and late endosomes of phagocytes (PMID:31883622); the stages disagree |
+| RHOA | IMP KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | constitutively active RhoA G14V only on compartments induced by co-expressed SseJ; wild-type RhoA negative (PMID:19887681, full text) |
+
+The agents stopped on the weekly usage limit on 2026-11-24 and resumed on 2026-11-28, so
+the dated sentences in the reviews say 2026-11-24. The review bot's session limit also
+blocked the first review of #7268 until someone re-ran it.
+
+Lessons are folded into rule 11.
+
+## 2026-11-26 (PROC: direct rows on a secretory transit pool)
+
+Recorded from the review of ai4curation/ai-gene-review#7075. PROC (protein C) is the first
+review in the corpus with *direct* ER and Golgi rows (EXP and IDA) on a secreted protein's
+biosynthetic pool. Wild-type as well as mutant protein C co-localises with PDI and GM130 in
+transfected HEK293T cells (PMID:25748729); PMID:22531345 (HEK293T and COS-7 cells) reports
+only the retained mutant. Rule 7's first clause covers them, so they are `KEEP_AS_NON_CORE`. The UniProt-keyword IEA rows (GO_REF:0000044), which
+restate the same two transfection papers, and every ER-lumen and Golgi-lumen row (ARBA and
+Reactome biosynthesis events) are synthesis rows resting on transit, so they stay
+`MARK_AS_OVER_ANNOTATED`. The split is by evidence type, not by term: a direct row on a
+transit pool is kept as non-core even when its assay used overexpressed protein, as long as
+the wild-type protein was observed in the same pool somewhere in the review's evidence, not
+necessarily in that row's own reference.
+
+## 2026-11-23 (endosome batch 1: 28 human genes)
+
+The first endosome (GO:0005768) batch and the first for a series organelle (#6756). The
+survey regenerated on 2026-11-23 found 110 human genes with an endosome row; 74 already
+carry a stage or sub-compartment somewhere in the review, and 28 are root-only with a
+synthesis row. The other 8 are root-only with direct or TAS evidence only (ACE, AVPR1A,
+CBLIF, EZR, GIGYF2, IL15, LRBA, RHOA) and were not in scope. All 28 were checked.
+Before the batch the maintainer extended CLAUDE.md's root-organelle exception to the
+endosome (keep the root; add a stage only on two independent lines). Two genes gained a
+sub-compartment row, and endosome rows changed action on 9 genes. The lessons are folded
+into rule 11.
+
+| gene | outcome | evidence |
+|---|---|---|
+| ABCA1 | root; IDA and IEA ACCEPT to KEEP_AS_NON_CORE; endosome out of core_functions | all lines are tagged or overexpressed protein (PMID:24097981, PMID:20025763, PMID:14747463), early in one cell line and late in another; the floppase activity is at the plasma membrane |
+| ANKRD50 | root; IEA stays ACCEPT (core) | the UniProt item is a curator inference; no source images ANKRD50 itself, so the root rests on SNX27-retromer-WASH membership and its recycling function (PMID:25278552) |
+| AP4E1 | root; IEA (ARBA) UNDECIDED to MARK_AS_OVER_ANNOTATED; Reactome endosome lumen REMOVE kept | readable marker negative: AP-4 beta4 with mannosidase II and TGN38, not the transferrin receptor (PMID:10436028); the endosome is where APP goes, not where AP-4 sits |
+| ARRDC5 | root; IBA stays UNDECIDED; WRONG_QUALIFIER CHECK | IBD seeded only by the paralog ARRDC3; no ARRDC5 localisation data (PMID:37069147) |
+| ASTN1 | root; IBA and IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED; conditional WRONG_QUALIFIER CHECK | only co-transfection with GFP-RhoB in HEK293T; the "endogenous" neuron experiment used a clathrin marker (PMID:20573900) |
+| ATP1A2 | root; IEA stays KEEP_AS_NON_CORE | rat donor RGD IDA: endogenous alpha2 in an endosome fraction moving to the surface on stretch (PMID:16893515, abstract); UNDECIDED is the alternative |
+| ATP6V1E1 | root; ISS stays ACCEPT (core) | the bovine donor no longer carries the term; V-ATPase membership and endosome acidification carry it (PMID:28065471, PMID:33065002) |
+| BACE2 | root; IBA and IEA stay ACCEPT (core) | PMEL cleavage in endosomal melanosome precursors (PMID:23754390); the UniProt Endosome item is untagged |
+| BIN1 | root; IEA and ISS ACCEPT to KEEP_AS_NON_CORE; isoform CHECK | mouse donor (PMID:12668730); a recruited BAR adaptor; the RIN3 data are on overexpression-enlarged vesicles (PMID:32552912) |
+| BIRC6 | root; IEA and IDA ACCEPT to KEEP_AS_NON_CORE | curator deference to an abstract that says only [source: PMID:18329369 "vesicular system"] |
+| C9orf72 | root; IBA, IDA and IEA UNDECIDED to KEEP_AS_NON_CORE; WRONG_QUALIFIER and WRONG_REFERENCE CHECKs | endogenous C9ORF72 with a knockdown-checked antibody in RAB5/EEA1 endosomes of iPSC motor neurons (PMID:29400714); the cited antibody failed a knockout test (PMID:30075745); no stage row, because HEK293FT data disagree |
+| CDK2 | root; IEA and IDA stay KEEP_AS_NON_CORE | hepatic endosome fractions with no stated controls (PMID:21262353, abstract); deference |
+| CDKN1B | root; IEA stays KEEP_AS_NON_CORE | mouse donor: purified endosomal fractions and EEA1 colocalisation (PMID:20228253, abstract); a degradation-route pool seen unperturbed |
+| CUBN | root; IEA and EXP stay ACCEPT (core) | an endocytic receptor at the surface and in endosomes (PMID:14576052) |
+| FGFR4 | root; IEA ACCEPT to KEEP_AS_NON_CORE | a ligand-driven recycling pool in four abstracts from one group, all transfected (PMID:10564275, PMID:16091423, PMID:24589086, PMID:27615514); no recycling row |
+| FOLR1 | root; EXP and IEA stay ACCEPT (core); NEW IC GO:0010008 endosome membrane | GPI anchor (PMID:2527252), endogenous immunogold in endosomes and recycling to the surface (PMID:8567728, full text PMC2120708) |
+| FSHR | root; IEA stays KEEP_AS_NON_CORE | rat donor RGD IDA (PMID:12907758, abstract); the earlier "APPL1 endosome" reading withdrawn, since PMID:24375413 assigns FSHR endosomes by size only |
+| GRAP2 | root; IDA and IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the only line is Myc-GrpL beside overexpressed HD-PTP, which defines the "large endosomes" itself (PMID:21179510) |
+| GRB2 | root; IDA and IEA stay KEEP_AS_NON_CORE | the cited paper is the GRAP2 line; the claim holds on GRB2-YFP replacing endogenous GRB2 entering endosomes after EGF (PMID:24259669) |
+| JAK1 | root; IEA and TAS stay KEEP_AS_NON_CORE | endogenous phospho-JAK1 in EEA1-immunoisolated endosomes (PMID:20028207); ARBA and the Reactome event supply no line |
+| JAK2 | root; IEA (ARBA) KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED; Reactome lumen REMOVE kept with a WRONG_TERM CHECK | no source places JAK2 itself in endosomes; the cited paper localises TpoR (PMID:15899890) |
+| JAK3 | root; IEA and TAS stay KEEP_AS_NON_CORE | abstract deference: JAK3 with gamma-c in endosomes, probably in COS and HeLa cells (PMID:15143194); the weakest JAK line |
+| LPAR1 | root; IEA and IDA stay KEEP_AS_NON_CORE; NEW IC GO:0005769 early endosome | endogenous LPAR1 with EEA1 in PC3 cells (PMID:24657741); FLAG-LPA1 to APPL1 then EEA1 endosomes after LPA (PMID:23145131) |
+| OPRM1 | root; IEA and ISS stay KEEP_AS_NON_CORE | guinea-pig donor: endogenous myenteric MOR in endosomes after etorphine (PMID:8799185); GOA has a second ISS row the review lacks |
+| SLC34A1 | root; IEA stays KEEP_AS_NON_CORE | rat donor: endogenous NaPi-IIa through EEA1 endosomes after PTH (PMID:16514432); a degradation-route pool seen unperturbed |
+| SLC6A5 | root; ISS stays KEEP_AS_NON_CORE | rat donor is GFP in PC12 (PMID:12091465); rescued by endogenous GLYT2 in Rab11 endosomes in brainstem (PMID:19374720) |
+| SLC6A9 | root; IEA and ISS stay KEEP_AS_NON_CORE | same donor study; rescued by endogenous GlyT1 with EEA1 in retina (PMID:26418248); one study, so no stage row |
+| UNC93B1 | root; IBA, IDA, IEA and ISS stay ACCEPT (core); endosome added to core_functions | mouse full text: TLR9 released from Unc93b1 in Lamp1+ endosomal fractions with internalised CpG (PMID:31546247); its lysosome rows stay non-core |
+
+Review follow-ups in the same PR: FOLR1's membrane row cites the recycling and says why
+the anchor alone is not enough; ASTN1's qualifier query is conditional; an unsourced
+claim about GADS expression in HeLa was dropped from GRAP2; FSHR's notes no longer state
+the withdrawn APPL1 reading; FGFR4's endosome row no longer quotes the deep-research
+report; FOLR1's immunogold quote now has the source's colon in all five rows (double
+quoted, since a bare ": " breaks YAML, which is probably how the comma reached main).
+
+Lessons are folded into rule 11.
 
 ## 2026-11-22 (lysosome batch 2: the last 13 human genes)
 
@@ -605,7 +862,7 @@ Peroxisome:
 | IDI2 | root; three rows ACCEPT to KEEP_AS_NON_CORE; peroxisome out of core_functions; WRONG_QUALIFIER CHECK on the IBA (after review) | one abstract-only localization paper (PMID:17202134); C-terminus HRV; same counter-evidence as IDI1 |
 | MFF | root; four rows stay ACCEPT (core) | endogenous MFF knockdown elongates catalase- or PMP70-stained peroxisomes (PMID:18353969, PMID:21149567); the peroxisomal pool itself is shown only for tagged overexpressed Mff, so no GO:0005778 row despite the tail anchor |
 | PIK3C3 | root; IBA UNDECIDED to KEEP_AS_NON_CORE | the single PAINT seed, yeast Vps34, has a readable positive abstract (PtdIns3P synthesis at peroxisomes, PMID:21121900); no human loss and no readable negative |
-| SOD1 | root; four rows MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE; WRONG_QUALIFIER CHECK on the IBA | the earlier call misread PMID:1332049, whose immuno-EM shows peroxisome labelling "slightly less than that of cytoplasm"; rat liver peroxisome proteomics and piggyback import on PTS1-bearing CCS (PMID:19686298); no matrix row, the import assay is co-overexpression |
+| SOD1 | root; four rows MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE; WRONG_QUALIFIER CHECK on the IBA | the earlier call misread PMID:1332049, whose immuno-EM shows peroxisome labelling [source: PMID:1332049 "slightly less than that of cytoplasm"]; rat liver peroxisome proteomics and piggyback import on PTS1-bearing CCS (PMID:19686298); no matrix row, the import assay is co-overexpression |
 | STING1 | root; IEA MARK_AS_OVER_ANNOTATED to UNDECIDED | Ensembl projection of a mouse IDA from PMID:22745163, abstract-only, which states the location only in a clause |
 | TKT | root; ISS MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE | the donor is rat (not yeast, as the review said): an RGD IDA from enzyme histochemistry in rat liver (PMID:16116031, readable positive abstract); C-terminus TKA, a PTS2-like match without import data; MARK_AS_OVER_ANNOTATED is the close alternative |
 | XDH | root; IEA stays MARK_AS_OVER_ANNOTATED; UniProt CHECK defect | the rat line rests on an activity stain (PMID:11993848); immunogold with anti-XO found no label over peroxisomes (PMID:1619276) |
@@ -690,7 +947,7 @@ about SFT2D3 itself.
 | SYNE1 | root; IDA and IEA stay KEEP_AS_NON_CORE | endogenous Syne-1 with p58 and beta-COP, dispersed by brefeldin A (PMID:12808039, full text); recruited pool, core at the nuclear envelope; SUSPECTED isoform source defect (CHECK) because UniProt limits the item to GSRP-56 |
 | TBC1D14 | root; IDA and IEA stay ACCEPT | endogenous TBC1D14 with GM130 and TGN46 (PMID:22613832); it works with TRAPPII and RAB1B at the Golgi (PMID:26711178); markers span compartments, so no sub-compartment row |
 | TCP1 | root; IEA MARK_AS_OVER_ANNOTATED to UNDECIDED | Ensembl projection of a mouse IDA from PMID:2655925 (abstract-only, claims the cytoplasmic face of the TGN); a later same-lab abstract calls native TCP1 cytosolic without addressing the Golgi (PMID:1630492) |
-| TLR1 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: ligand-recruited TLR2 clusters "are targeted to the Golgi apparatus" (PMID:16880211); curator deference; same paper and call as CD14 (batch 1) and TLR6 |
+| TLR1 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: ligand-recruited TLR2 clusters [source: PMID:16880211 "are targeted to the Golgi apparatus"]; curator deference; same paper and call as CD14 (batch 1) and TLR6 |
 | TLR6 | root; IDA and IEA stay KEEP_AS_NON_CORE | as TLR1 |
 | UBA5 | root; IEA and EXP stay KEEP_AS_NON_CORE | endogenous UBA5 with GM130 beside a mainly cytoplasmic signal (PMID:26872069, full text); no UFMylation step shown at the Golgi; consistent with UFL1, UFSP2 and DDRGK1 |
 | VEGFA | root; IEA stays KEEP_AS_NON_CORE | curated L-VEGF189 item from an abstract-only paper (PMID:11731620, deference); tagged VEGF165 shows "clear Golgi localization" with no named marker (PMID:24501421); biosynthetic transit; matches its ER row |
@@ -739,19 +996,19 @@ could not be read.
 | LDLR | root; IDA and IEA stay KEEP_AS_NON_CORE | PMID:17461796 (abstract-only): PCSK9 sorts to the Golgi in hepatocytes and colocalizes with LDLR; biosynthetic and PCSK9-routing pool |
 | LRP2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | the only donor is the unreadable cubilin paper (PMID:15616221) behind the LRP2 ER row, already UNDECIDED |
 | LYN | root; three IDA and one IEA ACCEPT to KEEP_AS_NON_CORE | endogenous LYN with GalT, dispersed by brefeldin A; cycloheximide and FRAP show newly made LYN in transit to the plasma membrane (PMID:15173188) |
-| MAPK1 | root; IEA and TAS stay MARK_AS_OVER_ANNOTATED, reasons rewritten | the marker study says ERK1/2 "were not found to be associated with the fragmented Golgi" (PMID:16533948); phosphorylating GRASP55 is a Golgi substrate, not a location |
+| MAPK1 | root; IEA and TAS stay MARK_AS_OVER_ANNOTATED, reasons rewritten | the marker study says ERK1/2 [source: PMID:16533948 "were not found to be associated with the fragmented Golgi"]; phosphorylating GRASP55 is a Golgi substrate, not a location |
 | MAPK3 | root; IEA and TAS MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE | endogenous ERK1c, an ERK1 splice form, sits with GM130 and p58 in mitotic HeLa cells (isoform-specific antibody, lost on siRNA; PMID:16533948); canonical ERK1 is absent; isoform source defect (CHECK) |
-| MS4A4A | root; IBA and IDA ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi and ER out of core_functions and description; the ER IDA from the same paper also moved | the cited paper says TREM2 partly colocalizes with KDEL and giantin, "In contrast, MS4A4A did not colocalize with these intracellular markers" (PMID:31413141); WRONG_GENE_PRODUCT query (CHECK, candidate TREM2); the IBD's only seed is this row |
+| MS4A4A | root; IBA and IDA ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi and ER out of core_functions and description; the ER IDA from the same paper also moved | the cited paper says TREM2 partly colocalizes with KDEL and giantin, [source: PMID:31413141 "In contrast, MS4A4A did not colocalize with these intracellular markers"]; WRONG_GENE_PRODUCT query (CHECK, candidate TREM2); the IBD's only seed is this row |
 | MSLN | root; IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | untagged UniProt item; no Golgi marker or brefeldin A data for mesothelin; transit only, matching its ER lumen row |
 | MYH9 | root; IEA stays KEEP_AS_NON_CORE | the mouse donor (PMID:14617807, TGN) is unreadable, but a readable human paper puts endogenous NMIIA at giantin-marked stacks and needs it for Golgi-to-ER return (PMID:22525330); recruited motor |
 | NEDD9 | root; EXP and IEA stay KEEP_AS_NON_CORE | curated item from PMID:8668148 (abstract-only, mentions only periphery and nucleus); curator deference |
 | NTN3 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | Ensembl projection of a mouse IDA from PMID:10381568, unreadable and silent on the Golgi; no UniProt Golgi item |
-| P3H2 | root; two IDA and one IEA stay KEEP_AS_NON_CORE | curated item from an abstract-only paper titled "ER and Golgi resident" (PMID:15063763), plus HPA endogenous staining (pattern-based, no Golgi marker) |
+| P3H2 | root; two IDA and one IEA stay KEEP_AS_NON_CORE | curated item from an abstract-only paper titled [source: PMID:15063763 "ER and Golgi resident"], plus HPA endogenous staining (pattern-based, no Golgi marker) |
 | PCSK9 | root; IDA and IEA ACCEPT to KEEP_AS_NON_CORE | immunogold EM of endogenous PCSK9 in human hepatocyte Golgi and golgin-97 colocalization in HepG2 (PMID:27280970); a biosynthetic and sorting pool of a secreted protein; no TGN row (one laboratory, one paper) |
-| PICALM | root; IEA and EXP ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi out of core_functions and description | full text: only highly overexpressed GFP-CALM appears in a clathrin-defined "Golgi area", and the authors write "Endogenous CALM is located only in endocytic-coated pits" (PMID:10436022) |
+| PICALM | root; IEA and EXP ACCEPT to MARK_AS_OVER_ANNOTATED; Golgi out of core_functions and description | full text: only highly overexpressed GFP-CALM appears in a clathrin-defined "Golgi area", and the authors write [source: PMID:10436022 "Endogenous CALM is located only in endocytic-coated pits"] |
 | PRAME | root; EXP and IEA stay KEEP_AS_NON_CORE | endogenous PRAME with the 58K Golgi marker in HL60 cells only after LPS or PGN with IFN-gamma (PMID:23460923); regulated recruited pool |
 | PRNP | root; IEA and ISS stay KEEP_AS_NON_CORE | by similarity to mouse (donor PMID:11756421 unreadable); copper and zinc move surface PrPC to early endosomes and Golgi compartments (PMID:14511113, abstract); a ligand-driven retrograde pool |
-| RP2 | root; IEA stays KEEP_AS_NON_CORE | mouse IDA from an abstract that says RP2 "also localized to the Golgi" (PMID:20106869); a lipidated soluble protein cannot be in transit; curator deference |
+| RP2 | root; IEA stays KEEP_AS_NON_CORE | mouse IDA from an abstract that says RP2 [source: PMID:20106869 "also localized to the Golgi"]; a lipidated soluble protein cannot be in transit; curator deference |
 | RSAD2 | root; three EXP and one IEA stay KEEP_AS_NON_CORE | EGFP-viperin alone is not with a Golgi marker and reaches the Golgi only with HSV-1 gD (PMID:31921110); HCMV moves endogenous viperin from ER to Golgi (PMID:11752458); kept as an infection-induced pool of an antiviral effector |
 
 Lessons, adding to batches 1 and 2:
@@ -849,13 +1106,13 @@ to UNDECIDED, because the donor or source paper could not be read.
 | gene | outcome | evidence |
 |---|---|---|
 | CERKL | root; IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the UniProt item is untagged and isoform-2 only; overexpressed CERKL overlaps GM130 (PMID:19158957), but a later marker-controlled overexpression study finds it absent from cis and trans Golgi (PMID:24498393); endogenous CERKL shows no Golgi marker (PMID:21151604) |
-| CHIC2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | Ensembl projection of a mouse IDA from an abstract-only paper (PMID:11257495) that says "vesicular structures and the plasma membrane"; the UniProt "Golgi-like" note is untagged |
+| CHIC2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | Ensembl projection of a mouse IDA from an abstract-only paper (PMID:11257495) that says [source: PMID:11257495 "vesicular structures and the plasma membrane"]; the UniProt "Golgi-like" note is untagged |
 | CHRNA3 | root; IEA and ISS ACCEPT to UNDECIDED | by similarity to rat, whose EXP row is from PMID:19474315 (unreadable); its abstract puts the partner UBXD4, not alpha3, in ER and cis-Golgi; the channel acts at the plasma membrane either way |
 | CLU | root; ISS ACCEPT to UNDECIDED | the dog donor IDA (PMID:10837345, abstract-only) does not mention the Golgi; the "probably within the Golgi lumen" cleavage note cites a plasma purification |
 | COQ6 | root; IEA MARK_AS_OVER_ANNOTATED kept, reason rewritten | a HAMAP rule spreads one rat podocyte staining (PMID:21540551) to every COQ6; COQ6 has a transit peptide and sits in the inner membrane with the CoQ complex (PMID:27499296) |
-| CSNK1D | root; IEA and IDA stay ACCEPT | abstract-only IDA: CK1delta "specifically interacts with the trans Golgi network" (PMID:10826492); CK1delta and its AKAP450 binding site are needed for Golgi microtubule nucleation and Golgi integrity (PMID:24648492); one line for the TGN, so no TGN row |
+| CSNK1D | root; IEA and IDA stay ACCEPT | abstract-only IDA: CK1delta [source: PMID:10826492 "specifically interacts with the trans Golgi network"]; CK1delta and its AKAP450 binding site are needed for Golgi microtubule nucleation and Golgi integrity (PMID:24648492); one line for the TGN, so no TGN row |
 | CUL3 | root; IEA and IDA stay KEEP_AS_NON_CORE | FLAG-CUL3 reaches the Golgi with GCC185 only when RhoBTB3 is co-transfected (PMID:24145166); the UniProt item cites an abstract-only paper (PMID:10500095); an adaptor-recruited pool |
-| DNM1L | root; EXP UNDECIDED to KEEP_AS_NON_CORE, three rows stay | the Golgi claim rests on PMID:20688057 ("in some but not all cell lines") and PMID:9570752, both abstract-only and kept on deference; PMID:9348079's abstract says tagged DVLP was not on Golgi markers, recorded as a SUSPECTED WRONG_REFERENCE defect (CHECK) |
+| DNM1L | root; EXP UNDECIDED to KEEP_AS_NON_CORE, three rows stay | the Golgi claim rests on PMID:20688057 ([source: PMID:20688057 "in some but not all cell lines"]) and PMID:9570752, both abstract-only and kept on deference; PMID:9348079's abstract says tagged DVLP was not on Golgi markers, recorded as a SUSPECTED WRONG_REFERENCE defect (CHECK) |
 | DPAGT1 | root; IEA UNDECIDED to MARK_AS_OVER_ANNOTATED | the Ensembl projection traces to an MGI IPI with Lyset from PMID:36074821, a paper about GNPTAB that never names Dpagt1; the shared old symbol Gnpta suggests a mix-up, recorded as a PROBABLE WRONG_GENE_PRODUCT defect for MGI (candidate Q69ZN6); DPAGT1 acts on the ER membrane |
 | DRC4 | root; EXP, IBA, IDA and IEA stay KEEP_AS_NON_CORE | endogenous GAS11 is dispersed by brefeldin A and binds Golgi membranes (PMID:16643277); the PAINT IBD is seeded by orthologs; core activity in the axonemal dynein regulatory complex |
 | DYNC2LI1 | root; EXP and IEA stay KEEP_AS_NON_CORE | endogenous D2LIC co-stains with p58 and leaves the Golgi on brefeldin A (PMID:11907264); p58 cannot separate ERGIC from cis-Golgi, so no sub-compartment |
@@ -923,10 +1180,10 @@ ten Golgi rows on seven genes changed action.
 | ANGPTL3 | root; IEA stays KEEP_AS_NON_CORE | the mouse IDA rests on transient ANGPTL3-V5 with GM130, data not shown (PMID:23918928); tagged human ANGPTL3 sits with YFP-GalT (PMID:37634084) |
 | AP3B1 | root; IEA and TAS ACCEPT to KEEP_AS_NON_CORE; Golgi out of core_functions | endogenous AP-3 in the Golgi region, brefeldin A-sensitive but distinct from TGN markers (PMID:9151686); neuronal AP-3 on TGN buds by immuno-EM (PMID:8666661); no AP-3 on the TGN in HepG2, where it acts on early-endosome tubules (PMID:15051738) |
 | AP3B2 | root; IEA ACCEPT to KEEP_AS_NON_CORE | by similarity; the neuronal TGN immuno-EM (PMID:8666661) is contradicted by the marker and HepG2 EM data, so no TGN row |
-| AP3S1 | root; KEEP_AS_NON_CORE confirmed | same sources as AP3B1, plus "in the area of the TGN" (PMID:9118953) |
+| AP3S1 | root; KEEP_AS_NON_CORE confirmed | same sources as AP3B1, plus [source: PMID:9118953 "in the area of the TGN"] |
 | AP3S2 | root; IEA ACCEPT to KEEP_AS_NON_CORE; Golgi out of core_functions | the old reason read the vesicle items' ECO:0000250 tag as the Golgi item's; same sources as AP3S1 |
-| APC2 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: endogenous APC2 "colocalizes with both the Golgi apparatus" (PMID:11691822); curator deference |
-| APLP1 | root; IBA and IEA stay KEEP_AS_NON_CORE | both rows rest on a 1992 mouse IDA describing "a pattern reminiscent of Golgi staining" without a marker (PMID:1279693); live imaging puts APLP1 mainly at the surface (PMID:19126676) |
+| APC2 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: endogenous APC2 [source: PMID:11691822 "colocalizes with both the Golgi apparatus"]; curator deference |
+| APLP1 | root; IBA and IEA stay KEEP_AS_NON_CORE | both rows rest on a 1992 mouse IDA describing [source: PMID:1279693 "a pattern reminiscent of Golgi staining"] without a marker (PMID:1279693); live imaging puts APLP1 mainly at the surface (PMID:19126676) |
 | ATP1A1 | root; ISS KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the same rat source as the ER row measures ER-to-Golgi transit with reporters; alpha1 is never shown in a marker-defined Golgi compartment (PMID:18768923); matches the ER batch 1 call |
 | BICD2 | root; all five rows stay ACCEPT | endogenous BICD2 enriched at the Golgi with p230 and MG160 in fibroblasts (PMID:23664116); stabilises RAB6-GTP on Golgi membranes (PMID:25962623); Rab-dependent docking, so no sub-compartment |
 | BST2 | root; rows ACCEPT to KEEP_AS_NON_CORE | AP1 returns internalised CD317 to the TGN (PMID:17940069, abstract only); the TGN46 co-stain (PMID:19244337) was in cells carrying a Vpu-encoding provirus, which traps tetherin in the TGN, and the UniProt shuttling note is untagged, so no TGN row (one unperturbed line); tethering acts at the plasma membrane |
@@ -934,7 +1191,7 @@ ten Golgi rows on seven genes changed action.
 | CBL | root; IDA and IEA stay KEEP_AS_NON_CORE | GFP-c-Cbl and endogenous c-Cbl with GM130 in NIH3T3 cells (PMID:29237719); soluble recruited E3 ligase, no activity shown at the Golgi |
 | CD14 | root; IDA and IEA stay KEEP_AS_NON_CORE | abstract-only: CD14-containing TLR2 clusters are targeted to the Golgi after ligand (PMID:16880211); curator deference; GPI-anchored, so a trafficking destination |
 | CD247 | root; IEA stays UNDECIDED | the mouse donor paper is abstract-only (PMID:24638062): newly synthesised CD3 zeta and a Golgi-localising mutant suggest transit, but LAPTM5 targeting zeta in the Golgi is a sorting step there; rule 7's unreadable-donor line applies |
-| CEP83 | root; IBA and IDA stay KEEP_AS_NON_CORE | abstract-only: "a pool of CCDC41 colocalizes with ... IFT20 ... at the Golgi complex" (PMID:23530209); activity at the mother centriole |
+| CEP83 | root; IBA and IDA stay KEEP_AS_NON_CORE | abstract-only: [source: PMID:23530209 "a pool of CCDC41 colocalizes with ... IFT20 ... at the Golgi complex"]; activity at the mother centriole |
 | CEPT1 | root; IBA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | the PAINT Golgi IBD is seeded only by the CHPT1 lineage; brefeldin A moves CPT1 but not CEPT1, which sits in the ER and nuclear membranes (PMID:12221122); the ZDHHC23 pattern |
 
 Lessons for a Golgi rule (to write up after more batches):
@@ -1029,7 +1286,7 @@ claim on three non-ER rows.
 | SRP68 | root; rows stay ACCEPT | tagged SRP68 co-stains with an ER marker and a point mutant loses it (PMID:28369529); core because SRP hands over at the ER |
 | SRP72 | root; rows stay ACCEPT | GFP-SRP72 co-localises with ER-Tracker (PMID:28369529); soluble SRP subunit on the cytosolic face |
 | STAU2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | by similarity only; mouse donor's abstract calls wild-type Stau2 mostly cytosolic (PMID:15166236) |
-| TMF1 | root; rows stay MARK_AS_OVER_ANNOTATED | the sole mouse source calls TMF/ARA160 "a Golgi-associated protein" (PMID:23000399); human TMF1 at Golgi cisternal tips (PMID:17698061) |
+| TMF1 | root; rows stay MARK_AS_OVER_ANNOTATED | the sole mouse source calls TMF/ARA160 [source: PMID:23000399 "a Golgi-associated protein"]; human TMF1 at Golgi cisternal tips (PMID:17698061) |
 | TP53 | root; IEA ACCEPT to KEEP_AS_NON_CORE | Synoviolin sequesters p53 at the ER (PMID:17170702); wild-type p53 at ER and MAM binding SERCA (PMID:25624484); recruited pool of a nuclear factor |
 | TRAPPC1 | root; row stays ACCEPT | TRAPP acts at ER exit sites or ERGIC (PMID:21525244); support is at complex level |
 | TRAPPC3 | root; NEW GO:0070971 ER exit site (IC) | endogenous mammalian Bet3 on Sec31-marked transitional ER, 7.6-22-fold enriched there by immuno-EM (PMID:16880271); binds SEC23 |
@@ -1038,7 +1295,7 @@ claim on three non-ER rows.
 | UFM1 | root; IEA and ISS KEEP_AS_NON_CORE to ACCEPT | endogenous UFM1 partly in the BiP-marked ER fraction with UFBP1 (PMID:21494687); UFMylated RPL26 on ER-bound ribosomes (PMID:30626644) |
 | UFSP2 | root | ER localization depends on the TM protein ODR4, and ODR4 loss phenocopies UFSP2 loss for RPL26 deUFMylation (PMID:35926457) |
 | USO1 | root | fly p115 on tERs, Golgi and ER cisternae (PMID:12876273); soluble peripheral protein |
-| UVRAG | root | "depends on PtdIns(3)P for its ER localization" in the RINT-1 tether (PMID:24056303); recruited C2-domain protein |
+| UVRAG | root | [source: PMID:24056303 "depends on PtdIns(3)P for its ER localization"] in the RINT-1 tether (PMID:24056303); recruited C2-domain protein |
 | VEGFA | root | ER line is for the L-VEGF189 isoform (PMID:11731620), curator deference; secreted, no retention signal |
 | human/ZDHHC23 | root; IBA stays MARK_AS_OVER_ANNOTATED | ZDHHC23 itself is at the Golgi and TGN (PMID:22399288); the ER evidence comes from paralogs |
 
@@ -1070,7 +1327,7 @@ and the ER calls were kept consistent with them.
 | LRP2 | root; IEA KEEP_AS_NON_CORE to UNDECIDED | sole mouse donor is a cubilin paper, abstract-only, with no ER result (PMID:15616221) |
 | LRP5 | root | curated from an abstract-only variant paper (PMID:25920554); MESD is its ER chaperone (PMID:12581525); receptor in transit |
 | LRP6 | root | GRP94-dependent ER exit (PMID:23572575) and MESD chaperoning show a wild-type transit pool; the curated line comes from a variant paper (PMID:26387593) |
-| human/MTMR9 | root | "Partially localizes to the endoplasmic reticulum" (PMID:19038970), curator deference; soluble pseudophosphatase |
+| human/MTMR9 | root | UniProt, citing PMID:19038970: [source: file:human/MTMR9/MTMR9-uniprot.txt "Partially localizes to the endoplasmic reticulum"], curator deference; soluble pseudophosphatase |
 | NENF | root; IBA, IEA and IDA ACCEPT to KEEP_AS_NON_CORE | endogenous protein in a marker-controlled ER fraction (PMID:31536960); secreted, no retention motif, so a transit pool |
 | NLRP3 | root | mouse NLRP3 on the ER with ASC brought from mitochondria (PMID:23502856); soluble NLR bound to membranes by a polybasic linker (PMID:34861190) |
 | NPHS2 | root; isoform `source_defects` | ER location is for the Pod-short isoform retained in the ER (PMID:23648087); canonical podocin is at the plasma membrane |
@@ -1080,7 +1337,7 @@ and the ER calls were kept consistent with them.
 | human/PCK1 | root | AKT-phosphorylated PCK1 moves to the ER (PMID:32322062); recruited cytosolic enzyme |
 | PGRMC2 | root; NEW GO:0005789 ER membrane (IC) | single predicted TM and no signal peptide; endogenous staining of central ER and nuclear envelope in three cell types (PMID:27754849), no named ER marker |
 | PINK1 | root | endogenous PINK1 in marker-controlled ER fractions (PMID:31536960); the IEA's ARBA source is no longer in UniProt |
-| POFUT1 | root; NEW GO:0005788 ER lumen (IC) | signal peptide, no TM, C-terminal RDEF retention motif; "soluble protein ... retained in the ER by a KDEL-like sequence" (PMID:15653671) |
+| POFUT1 | root; NEW GO:0005788 ER lumen (IC) | signal peptide, no TM, C-terminal RDEF retention motif; [source: PMID:15653671 "soluble protein ... retained in the ER by a KDEL-like sequence"] |
 | PRDX4 | root; NEW GO:0005788 ER lumen (IC) | cleaved signal peptide; protease-protected like calnexin's lumenal domain and retained without a motif (PMID:18052930); removes Ero1-derived H2O2 (PMID:20627953) |
 | PYCARD | root | activation-induced move to perinuclear ER/mitochondria clusters (PMID:21124315); recruited adaptor |
 | RIPK2 | root; EXP and IEA ACCEPT to KEEP_AS_NON_CORE | endogenous RIPK2 in a PDI-positive ER fraction where ZNRF4 degrades it (PMID:28656966); a regulatory recruited pool |
@@ -1196,7 +1453,7 @@ constructs can be retained artefactually.
 | AHSA1 | root | curated from an abstract that calls the transient ER association "preliminary" (PMID:11554768) |
 | AIMP1 | root | HeLa staining with calnexin and GM130 markers (PMID:17525271); route to luminal gp96 unresolved |
 | AMBRA1 | root; rows stay ACCEPT | moves from dynein to calnexin-positive ER on starvation, where it nucleates autophagosomes (PMID:20921139); recruited, so no membrane term |
-| APEX1 | root | SET complex "associated with the endoplasmic reticulum" (PMID:12524539); minor pool of a nuclear enzyme |
+| APEX1 | root | SET complex [source: PMID:12524539 "associated with the endoplasmic reticulum"]; minor pool of a nuclear enzyme |
 | ASB11 | root; rows stay ACCEPT | ER-associated E3 whose substrates (ribophorin 1, BIK) are ER membrane proteins (PMID:24337577, abstract only) |
 | ATP1A1 | root; ISS KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | rat source paper shows assembly in transit and retention only when export is blocked (PMID:18768923) |
 | ATP1A2 | root; IEA KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED | mouse source: overexpressed wild-type "slightly" ER, FHM2 mutant retained and degraded (PMID:21731499) |
@@ -1257,7 +1514,7 @@ peptides and for signalling genes recruited to the surface.
 | <gene species="human" symbol="MT-RNR2__Q8IVG9">MT-RNR2 (humanin)</gene> | root; 3 IDA and IEA ACCEPT to KEEP_AS_NON_CORE | organelle-level co-staining and uptake; activities are as an extracellular ligand and BAX sequestration in the cytosol |
 | MYL10 | root | IBA rests on a LIFEdb GFP fusion; mouse MitoCarta HDA is independent |
 | NENF | root; IEA and IDA ACCEPT to KEEP_AS_NON_CORE | fractionation with mito, ER and MAM markers (PMID:31536960); soluble secreted protein, so no MAM membrane term |
-| NLRP3 | root | recruited via MAVS on activation; the authors call it a "mitochondrial/MAM fraction" (PMID:23582325) |
+| NLRP3 | root | recruited via MAVS on activation; the authors call it a [source: PMID:23582325 "mitochondrial/MAM fraction"] |
 | PFDN2 | root | UniProt curation from an abstract-only paper that names only URI; deferred; HPA is a second line |
 | PFDN4 | root | same URI paper (PMID:17936702) as PFDN2; deferred to the curator |
 | PNPO | root; IBA and HTP MARK_AS_OVER_ANNOTATED to KEEP_AS_NON_CORE | MitoCoP (human, PMID:34800366) and MitoCarta3.0; PAINT seeds are plant and yeast mitochondrial orthologues; matrix vs IMS disagree |

@@ -103,10 +103,7 @@ mutation in LRP5L (c.107C > G, p.P36R)”**, absent from **“300 normal con
 and 300 age-related cataract patients”** [PMID:32789677, Abstract; full text
 unavailable]. It also states that wild-type and mutant LRP5L plasmids were
 transfected into HLE B-3 cells and human anterior lens capsules, and that
-LRP5L/laminin gamma-1 were knocked down with siRNA [PMID:32789677, Abstract,
-**“Wild-type and mutant low-density lipoprotein receptor-related protein 5-like
-(LRP5L) plasmids were constructed and transfected into human lens epithelial
-cells (HLE B-3) and human anterior lens capsules.”**].
+LRP5L/laminin gamma-1 were knocked down with siRNA [source: PMID:32789677 "Wild-type and mutant low-density lipoprotein receptor-related protein 5-like (LRP5L) plasmids were constructed and transfected into human lens epithelial cells (HLE B-3) and human anterior lens capsules."] (Abstract, **) (**).
 
 The reported result is that **“LRP5L upregulated laminin γ1 expression”** and
 **“LRP5L upregulated c-MAF expression”**, with P36R inhibiting those effects

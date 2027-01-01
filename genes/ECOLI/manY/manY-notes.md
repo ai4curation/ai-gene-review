@@ -7,9 +7,9 @@ ManY is the EIIC component of the mannose-specific phosphotransferase system (Ma
 ## Key Literature Findings
 
 ### Core Function: PTS EIIC Channel Component
-- ManY (formerly II-PMan) is a very hydrophobic integral membrane protein (28 kDa) that forms the transmembrane channel together with ManZ (II-MMan) [PMID:2951378 "II-PMan (28 kDa) is very hydrophobic...Both are integral membrane proteins and most likely form the transmembrane channel"]
-- The ManXYZ complex is the mannose-specific PTS permease consisting of three subunits encoded by the ptsLPM (manXYZ) operon [PMID:2951378 "The permease consists of three different subunits, IIIMan, II-PMan, and II-MMan, which are encoded in a single transcriptional unit ptsLPM"]
-- All three subunits are required for sugar transport and phosphorylation [PMID:2951378 "All three subunits are required for sugar transport and phosphorylation"]
+- ManY (formerly II-PMan) is a very hydrophobic integral membrane protein (28 kDa) that forms the transmembrane channel together with ManZ (II-MMan) [source: PMID:2951378 "II-PMan (28 kDa) is very hydrophobic...Both are integral membrane proteins and most likely form the transmembrane channel"]
+- The ManXYZ complex is the mannose-specific PTS permease consisting of three subunits encoded by the ptsLPM (manXYZ) operon [source: PMID:2951378 "The permease consists of three different subunits, IIIMan, II-PMan, and II-MMan, which are encoded in a single transcriptional unit ptsLPM"]
+- All three subunits are required for sugar transport and phosphorylation [source: PMID:2951378 "All three subunits are required for sugar transport and phosphorylation"]
 - ManY contains the specific substrate-binding site within its PTS EIIC type-4 domain [UniProt]
 
 ### Structural Information
@@ -22,10 +22,10 @@ ManY is the EIIC component of the mannose-specific phosphotransferase system (Ma
 - Secondary substrates: glucose, fructose, N-acetylglucosamine [PMID:5545083, PMID:4153999, PMID:6252281]
 - Glucose is primarily transported by PtsG; Man-PTS is a secondary glucose uptake system
 - Fructose is primarily transported by FruAB; Man-PTS is a secondary fructose uptake system
-- GlcNAc has two PTS systems: PtsM (Man-PTS) and another encoded near nagA,B [PMID:6252281 "N-Acetylglucosamine enters E. coli by two distinct phosphotransferase systems...One of these is the PtsM system"]
+- GlcNAc has two PTS systems: PtsM (Man-PTS) and another encoded near nagA,B [source: PMID:6252281 "N-Acetylglucosamine enters E. coli by two distinct phosphotransferase systems...One of these is the PtsM system"]
 
 ### Non-Transport Functions
-- Bacteriophage lambda receptor: ManY and ManZ alone are sufficient for lambda DNA penetration [PMID:2951378 "II-PMan and II-MMan alone are sufficient for penetration of lambda DNA"]. Originally identified as "pel" mutations [PMID:353494]
+- Bacteriophage lambda receptor: ManY and ManZ alone are sufficient for lambda DNA penetration [source: PMID:2951378 "II-PMan and II-MMan alone are sufficient for penetration of lambda DNA"]. Originally identified as "pel" mutations [PMID:353494]
 - Chemoreceptor: PTS enzymes serve as chemoreceptors for sugars [PMID:4604906]
 
 ## Annotation Review Summary

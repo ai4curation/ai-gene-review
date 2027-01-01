@@ -10,19 +10,19 @@
 ## Key facts with provenance
 
 - Naming: pax6a = old pax6.1 / pax[zf-a]
-  [PMID:18282108 "Overlapping divergent expression patterns have been reported for pax6a and pax6b (previously named pax6.1 and pax6.2 respectively) [43,49]."]
+  [source: PMID:18282108 "Overlapping divergent expression patterns have been reported for pax6a and pax6b (previously named pax6.1 and pax6.2 respectively) [43,49]."]
 - Protein function equal to pax6b:
-  [PMID:18282108 "Activation by the two wild type co-orthologues through the P3 homeodomain target [45] (Figure 1D), or the CD19 paired domain target [46] (Figure 1E), was not significantly different, in contrast to the original observations by Nornes et al [43]."]
+  [source: PMID:18282108 "Activation by the two wild type co-orthologues through the P3 homeodomain target [45] (Figure 1D), or the CD19 paired domain target [46] (Figure 1E), was not significantly different, in contrast to the original observations by Nornes et al [43]."]
 - Expression: broad neural, not pancreas
-  [PMID:18282108 "pax6a is expressed in the lens and retina, as well as more widely in the developing telencephalon, diencephalon, hind brain, and spinal cord, although not in developing pancreas [49]."]
-  [PMID:18485195 "In constrast, regions A and C of the zebrafish pax6a gene are not active in the pancreas, this difference being attributable to sequence divergences within two cis-elements binding the pancreatic homeoprotein PDX1."]
+  [source: PMID:18282108 "pax6a is expressed in the lens and retina, as well as more widely in the developing telencephalon, diencephalon, hind brain, and spinal cord, although not in developing pancreas [49]."]
+  [source: PMID:18485195 "In constrast, regions A and C of the zebrafish pax6a gene are not active in the pancreas, this difference being attributable to sequence divergences within two cis-elements binding the pancreatic homeoprotein PDX1."]
 - Copy-specific habenula role:
-  [PMID:27387288 "Somewhat surprisingly, on the other hand, morpholino knock-down of pax6a alone abrogated the expression of both markers (Fig 2C and 2G); pax6a morphant/pax6bsa86 mutant embryos behaved the same as pax6a morphants alone with respect to these markers (Fig 2D and 2H)."]
+  [source: PMID:27387288 "Somewhat surprisingly, on the other hand, morpholino knock-down of pax6a alone abrogated the expression of both markers (Fig 2C and 2G); pax6a morphant/pax6bsa86 mutant embryos behaved the same as pax6a morphants alone with respect to these markers (Fig 2D and 2H)."]
 - CRISPR allele (exons 8-12 deleted, PTC) and dose-dependent anterior segment / neural crest phenotypes:
-  [PMID:32555736 "In contrast to the pax6b/sunrise allele used here, the pax6a mutant allele harbours a premature termination codon, lacking the homeobox DNA binding domain and the PST-rich transactivation domain."]
-  [PMID:32555736 "Taken together, our data are consistent with a gene number dependent effect of pax6a/b on the migration of the two distinct waves of NC cells."]
-- Retinal regeneration: [PMID:20152834 "In contrast, the paralogous Pax6a protein was required for later neuronal progenitor cell divisions, which maximized the number of neuronal progenitors."]
-  Rods not affected: [PMID:20152834 "The reduced number of INL neuronal progenitor cells in both Pax6 knockdown retinas resulted in a corresponding loss of regenerated cones, but not rods."]
+  [source: PMID:32555736 "In contrast to the pax6b/sunrise allele used here, the pax6a mutant allele harbours a premature termination codon, lacking the homeobox DNA binding domain and the PST-rich transactivation domain."]
+  [source: PMID:32555736 "Taken together, our data are consistent with a gene number dependent effect of pax6a/b on the migration of the two distinct waves of NC cells."]
+- Retinal regeneration: [source: PMID:20152834 "In contrast, the paralogous Pax6a protein was required for later neuronal progenitor cell divisions, which maximized the number of neuronal progenitors."]
+  Rods not affected: [source: PMID:20152834 "The reduced number of INL neuronal progenitor cells in both Pax6 knockdown retinas resulted in a corresponding loss of regenerated cones, but not rods."]
 
 ## GOA accession artefact (important)
 

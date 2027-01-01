@@ -34,16 +34,16 @@ BLOC-1. Localisation is Golgi apparatus and cytoplasmic vesicle membrane, periph
 the cytoplasmic side.
 
 sigma3A and sigma3B were identified together in the paper that named AP-3
-[PMID:9118953 "We have identified two closely related human proteins (sigma3A and sigma3B) that are homologous to the small chains, sigma1 and sigma2, of clathrin-associated adaptor complexes."],
+[source: PMID:9118953 "We have identified two closely related human proteins (sigma3A and sigma3B) that are homologous to the small chains, sigma1 and sigma2, of clathrin-associated adaptor complexes."],
 and independently as subunits of the same complex in
-[PMID:9151686 "Antibodies raised against recombinant delta and sigma3 show that they are the other two subunits of the adaptor-like complex."].
+[source: PMID:9151686 "Antibodies raised against recombinant delta and sigma3 show that they are the other two subunits of the adaptor-like complex."].
 
 Where the complex acts has moved since 1997. Simpson's immunofluorescence put AP-3 "in the
 Golgi region of the cell as well as with more peripheral structures"; the compartment that
 survived is endosomal
-[PMID:15051738 "we propose that AP-3 defines a novel pathway by which lysosomal membrane proteins are transported from tubular sorting endosomes to lysosomes."]
+[source: PMID:15051738 "we propose that AP-3 defines a novel pathway by which lysosomal membrane proteins are transported from tubular sorting endosomes to lysosomes."]
 and, in pigment cells,
-[PMID:16162817 "The results indicate that tyrosinase traffics through the early endocytic system and that mammalian AP-3 functions on early endosomes to divert tyrosinase away from a pathway leading to multivesicular endosomes and toward one leading to melanosomes."].
+[source: PMID:16162817 "The results indicate that tyrosinase traffics through the early endocytic system and that mammalian AP-3 functions on early endosomes to divert tyrosinase away from a pathway leading to multivesicular endosomes and toward one leading to melanosomes."].
 This matters for the `Golgi to vacuole transport` row in §6.
 
 **A stale locus in the citation trail.** The `AP-type membrane coat adaptor complex` TAS
@@ -65,9 +65,9 @@ Cargo signals come in two flavours and bind different parts of an AP complex. Ty
 YXXØ motifs bind the mu subunit. Acidic dileucine motifs bind **no single subunit** — they
 bind the large-subunit/sigma hemicomplex:
 
-- [PMID:14691137 "signals from the human immunodeficiency virus negative factor protein and the lysosomal integral membrane protein II interact with combinations of the gamma and sigma1 subunits of AP-1 and the delta and sigma3 subunits of AP-3, but not the analogous combinations of AP-2 and AP-4 subunits"]
-- [PMID:21097499 "signals, on the other hand, do not bind to any single AP subunit but to combinations of γ-σ1, α-σ2, and δ-σ3 subunits, as demonstrated by the use of yeast three-hybrid (Y3H) and in vitro binding assays"]
-- [PMID:21097499 "The requirement of residues in two subunits of each complex (γ and σ1 for AP-1, α and σ2 for AP-2, and δ and σ3 for AP-3) explains why it was necessary to use Y3H assays to detect interactions"]
+- [source: PMID:14691137 "signals from the human immunodeficiency virus negative factor protein and the lysosomal integral membrane protein II interact with combinations of the gamma and sigma1 subunits of AP-1 and the delta and sigma3 subunits of AP-3, but not the analogous combinations of AP-2 and AP-4 subunits"]
+- [source: PMID:21097499 "signals, on the other hand, do not bind to any single AP subunit but to combinations of γ-σ1, α-σ2, and δ-σ3 subunits, as demonstrated by the use of yeast three-hybrid (Y3H) and in vitro binding assays"]
+- [source: PMID:21097499 "The requirement of residues in two subunits of each complex (γ and σ1 for AP-1, α and σ2 for AP-2, and δ and σ3 for AP-3) explains why it was necessary to use Y3H assays to detect interactions"]
 
 The "not any single subunit" clause is what the `contributes_to` qualifier exists for, and
 it is why the core function below uses `contributes_to_molecular_function`.
@@ -77,21 +77,21 @@ it is why the core function below uses `contributes_to_molecular_function`.
 This is the distinction a subunit review is supposed to draw, and for AP-3 it is unusually
 clean, because the 2011 mutagenesis paper mutated sigma3A itself:
 
-- [PMID:21097499 "This is evidenced by the loss of signal binding by the σ2 V88D or L103S substitutions and the homologous σ1A V88D and I103S and σ3A V94D and L109S substitutions."]
-- [PMID:21097499 "In contrast, substitution of the corresponding residues in σ3A (Arg 15 and Leu 107 ) decreased the interaction of (D/E) XXX L(L/I) signals with δ-σ3A (especially in the case of tyrosinase)."]
-- [PMID:21097499 "We found that interaction with γ1-σ1A depends mainly on γ1 Arg 15 , whereas interactions with the other hemicomplexes involve basic residues on both subunits, namely α Arg 21 and σ2 Arg 15 in α-σ2 and δ Arg 26 and σ3A Arg 15 in δ-σ3A"]
+- [source: PMID:21097499 "This is evidenced by the loss of signal binding by the σ2 V88D or L103S substitutions and the homologous σ1A V88D and I103S and σ3A V94D and L109S substitutions."]
+- [source: PMID:21097499 "In contrast, substitution of the corresponding residues in σ3A (Arg 15 and Leu 107 ) decreased the interaction of (D/E) XXX L(L/I) signals with δ-σ3A (especially in the case of tyrosinase)."]
+- [source: PMID:21097499 "We found that interaction with γ1-σ1A depends mainly on γ1 Arg 15 , whereas interactions with the other hemicomplexes involve basic residues on both subunits, namely α Arg 21 and σ2 Arg 15 in α-σ2 and δ Arg 26 and σ3A Arg 15 in δ-σ3A"]
 
 So for AP-3 the acidic-residue contact is genuinely shared between delta and sigma3A,
 whereas in AP-1 it sits mainly on gamma1. Four distinct signals were tested against
 delta-sigma3A and bound
-[PMID:21097499 "we found that all of these signals interact with the AP-1 γ1-σ1A, AP-2 αC-σ2, and AP-3 δ-σ3A hemicomplexes but not with the homologous AP-4 ϵ-σ4 hemicomplex"],
+[source: PMID:21097499 "we found that all of these signals interact with the AP-1 γ1-σ1A, AP-2 αC-σ2, and AP-3 δ-σ3A hemicomplexes but not with the homologous AP-4 ϵ-σ4 hemicomplex"],
 and the original demonstration was
-[PMID:14691137 "Thus, the ability of Nef to interact with AP-1 and AP-3 appears to be a function of the γ1–σ1A and δ–σ3A hemicomplexes."].
+[source: PMID:14691137 "Thus, the ability of Nef to interact with AP-1 and AP-3 appears to be a function of the γ1–σ1A and δ–σ3A hemicomplexes."].
 
 The specific cargo that GOA already records as an AP3S1 interactor — tyrosinase, the
 `protein binding` IPI partner — is a dileucine cargo of exactly this site
-[PMID:16162817 "Using this assay, the tyrosinase cytoplasmic domain interacts with hemicomplexes from AP-1 and AP-3 but not with those of AP-2 and AP-4"] and
-[PMID:16162817 "we show for the first time that the cytoplasmic dileucine-based sorting signal of tyrosinase binds not only to the δ-σ3 hemicomplexes of AP-3, confirming an AP-3 interaction ( Honing et al ., 1998 ) but also to the γ1-σ1A hemicomplex of AP-1."].
+[source: PMID:16162817 "Using this assay, the tyrosinase cytoplasmic domain interacts with hemicomplexes from AP-1 and AP-3 but not with those of AP-2 and AP-4"] and
+[source: PMID:16162817 "we show for the first time that the cytoplasmic dileucine-based sorting signal of tyrosinase binds not only to the δ-σ3 hemicomplexes of AP-3, confirming an AP-3 interaction ( Honing et al ., 1998 ) but also to the γ1-σ1A hemicomplex of AP-1."].
 That is the functional content the bare `GO:0005515 protein binding` row throws away.
 
 ### 2.3 Where the AP-1 reasoning does **not** transfer
@@ -106,7 +106,7 @@ Three places:
    [PMID:15051738], and AP-3's clathrin association is itself conditional (the GO:0030123
    definition says AP-3 "does not appear to associate with clathrin in all organisms", and
    a beta3A point mutant with a dead clathrin box gives full functional rescue
-   [PMID:11807095 "a beta3A point mutant lacking a functional clathrin binding site. All six constructs assembled into complexes and were recruited onto membranes. However, only beta3A, beta3B, and the point mutant gave full functional rescue, as assayed by LAMP-1 sorting."]).
+   [source: PMID:11807095 "a beta3A point mutant lacking a functional clathrin binding site. All six constructs assembled into complexes and were recruited onto membranes. However, only beta3A, beta3B, and the point mutant gave full functional rescue, as assayed by LAMP-1 sorting."]).
    So this review uses the parent, GO:0140312 `cargo adaptor activity`, instead. I checked
    that GO:0035615 is GO:0140312's **only** child via the QuickGO children endpoint, so
    the parent is not a lazy generalisation — it is the most specific term in that lineage
@@ -116,7 +116,7 @@ Three places:
    more of the AP-3 site than of the AP-1 site.
 3. **A structure of the assembled complex exists for AP-3 too, and it says something the
    AP-1 structure did not.** In the human AP-3 cryo-EM structures the pocket is not empty
-   and not occupied by cargo: [PMID:39705307 "Surprisingly, the dileucine cargo-binding site on σ3 is occupied by the N-terminal extension of β3"],
+   and not occupied by cargo: [source: PMID:39705307 "Surprisingly, the dileucine cargo-binding site on σ3 is occupied by the N-terminal extension of β3"],
    with the authors proposing that "full activation requires ejection on the β3 tail,
    potentially by engagement of a dileucine cargo motif". The AP-1 structure
    (PDB 4P6Z) had a dileucine mimic bound in the sigma1 pocket; the AP-3 structure has an
@@ -136,7 +136,7 @@ serve both genes and their large-subunit partners.
 ## 3. A sigma3A-specific regulatory mechanism GOA does not record
 
 AP-3 membrane recruitment is controlled by an interaction that targets sigma3 directly:
-[PMID:15469849 "Here, we report an interdomain interaction involving the ear domain of the delta subunit and the sigma3 subunit of AP-3. This interaction interferes with the binding of AP-3 to Arf but not to dileucine-based sorting signals."],
+[source: PMID:15469849 "Here, we report an interdomain interaction involving the ear domain of the delta subunit and the sigma3 subunit of AP-3. This interaction interferes with the binding of AP-3 to Arf but not to dileucine-based sorting signals."],
 with the consequence that "the delta-ear inhibits the recruitment of AP-3 to membranes both
 in vitro and in vivo and impairs the sorting of lysosomal membrane proteins". This is a
 regulatory interaction *on* sigma3, not an activity *of* sigma3, so it does not become an
@@ -152,15 +152,15 @@ complex together — is annotated nowhere.
 The evidence is direct and in human protein:
 
 - The human complex was reconstituted from its four subunits including sigma3A and solved
-  by cryo-EM [PMID:39705307 "To understand the mechanism of AP-3 membrane recruitment and activation, we reconstituted human AP-3 and determined multiple structures in the soluble and membrane-bound states using electron cryo-microscopy."].
+  by cryo-EM [source: PMID:39705307 "To understand the mechanism of AP-3 membrane recruitment and activation, we reconstituted human AP-3 and determined multiple structures in the soluble and membrane-bound states using electron cryo-microscopy."].
   UniProt maps four of those entries to this protein — `DR   PDB; 9C59; EM; 4.30 A; S/s=1-193.`
   and three others — so chain S of the solved AP-3 core **is** AP3S1, full length.
 - sigma3 is one half of a stable hemicomplex with delta, and the pairing survives loss of
-  the other half: [PMID:39705307 "Comparing the binding of AP-3 hemicomplexes, it is apparent that the δ-σ3 complex binds nearly as well as the full complex, with binding of the β3-μ3 hemicomplex barely above background levels in the Arf1GTP state."]
+  the other half: [source: PMID:39705307 "Comparing the binding of AP-3 hemicomplexes, it is apparent that the δ-σ3 complex binds nearly as well as the full complex, with binding of the β3-μ3 hemicomplex barely above background levels in the Arf1GTP state."]
   (the Arf1 site itself is on delta, not sigma3 — this is not a claim that sigma3A binds
   Arf1).
 - Genetically, in mouse cells lacking one or the other large subunit, sigma3's partner
-  dependence is explicit: [PMID:11807095 "In mocha cells, the beta3 and mu3 subunits coassemble into a heterodimer, whereas the sigma3 subunit remains monomeric. In pearl cells, the delta and sigma3 subunits coassemble into a heterodimer, whereas mu3 gets destroyed."]
+  dependence is explicit: [source: PMID:11807095 "In mocha cells, the beta3 and mu3 subunits coassemble into a heterodimer, whereas the sigma3 subunit remains monomeric. In pearl cells, the delta and sigma3 subunits coassemble into a heterodimer, whereas mu3 gets destroyed."]
 
 Coded IDA on PMID:39705307, because the reconstitution and the structures are direct assays
 of the human protein's contribution to the assembled complex; the mouse hemicomplex
@@ -246,7 +246,7 @@ GO:0090160 `Golgi to lysosome transport` is its child and lysosome is_a vacuole,
 excludes mammals a priori — but the donor compartment it names is the fungal ALP pathway,
 where the seed evidence sits (yeast and *C. albicans* Aps3, both IMP, §5). Human AP-3's
 demonstrated route starts at the endosome, not the Golgi: [PMID:15051738] again, and
-[PMID:16162817 "These data show that tyrosinase is concentrated in AP-3-coated membranes essentially of endosomal origin."].
+[source: PMID:16162817 "These data show that tyrosinase is concentrated in AP-3-coated membranes essentially of endosomal origin."].
 So the row is compartment-shifted rather than wrong, and the review MODIFYs it to
 GO:0008333 `endosome to lysosome transport` (verified: BP, not obsolete, is_a GO:0007041 /
 GO:0016192).
@@ -281,7 +281,7 @@ alongside its binding partners.
 The proximate source is the mouse Ap3s1 row, GO:0035651 IDA PMID:19010779 (QuickGO). That
 paper is an AP-3 cross-linking/mass-spectrometry study in which AP-3 was the bait and
 BLOC-1, BLOC-2, HOPS, clathrin and PI4KIIalpha were the associated proteins
-[PMID:19010779 "AP-3 was co-isolated with BLOC-1, BLOC-2, and homotypic fusion and vacuole protein sorting complex subunits; clathrin; and phosphatidylinositol-4-kinase type II alpha (PI4KIIalpha)."] —
+[source: PMID:19010779 "AP-3 was co-isolated with BLOC-1, BLOC-2, and homotypic fusion and vacuole protein sorting complex subunits; clathrin; and phosphatidylinositol-4-kinase type II alpha (PI4KIIalpha)."] —
 i.e. the subunits are the complex, not its ligands. The cache is abstract-only for that
 paper, so I am not second-guessing an assay I cannot see; the argument does not need the
 assay. It is that no experiment can make a constitutive subunit a ligand of the complex it
@@ -309,14 +309,14 @@ inherits. Answer, from a QuickGO diff of Q92572 (30 rows) against P59780 (25 row
   (UniProtKB:A0A0G2K302).
 
 That is not curation laziness. The biochemistry says the two are interchangeable at the
-tested site: [PMID:14691137 "yeast three-hybrid analyses showed that the cytosolic tail of LIMP-II interacted with γ1–σ1A, δ–σ3A, and δ–σ3B (σ3A and σ3B are two isoforms of σ3), but not with αC–σ2, ɛ–σ4, μ3A, or the VHS domain of GGA1"]
-and [PMID:14691137 "Together, these experiments demonstrate that the LIMP-II cytosolic tail binds to the AP-1 and AP-3 complexes through γ1–σ1A and δ–σ3 (A or B isoforms)."].
+tested site: [source: PMID:14691137 "yeast three-hybrid analyses showed that the cytosolic tail of LIMP-II interacted with γ1–σ1A, δ–σ3A, and δ–σ3B (σ3A and σ3B are two isoforms of σ3), but not with αC–σ2, ɛ–σ4, μ3A, or the VHS domain of GGA1"]
+and [source: PMID:14691137 "Together, these experiments demonstrate that the LIMP-II cytosolic tail binds to the AP-1 and AP-3 complexes through γ1–σ1A and δ–σ3 (A or B isoforms)."].
 The bioinformatics in §9 adds the sequence-level counterpart: the two proteins differ at 31
 of 193 positions but are identical at every pocket residue the literature names.
 
 Worth flagging for the sibling AP3S2 review: the Nef result *does* separate the two large
 subunits, but not the sigmas — only two of five Nef variants bound delta-sigma3A
-[PMID:14691137 "All five Nefs bound to γ1–σ1A, whereas only the NLA4-3 and 248 Nefs bound to δ–σ3A"] —
+[source: PMID:14691137 "All five Nefs bound to γ1–σ1A, whereas only the NLA4-3 and 248 Nefs bound to δ–σ3A"] —
 and sigma3B was not tested against Nef at all.
 
 ## 9. Bioinformatics: the site is retained; retention is not the evidence
@@ -365,7 +365,7 @@ The mouse sources, from QuickGO:
 **The perturbation in PMID:21998198 is not an Ap3s1 mutant.** The paper's genetics is the
 mocha allele, `Ap3d1mh/mh` — a delta-subunit null that removes the whole complex — and
 sigma3 appears as an assay readout rather than as the perturbed gene
-[PMID:21998198 "Synaptosome fractions from control brains (lanes 1–8) and AP-3–deficient mocha (Ap3d1mh/mh) brains (lanes 1′–8′) were resolved on SDS–PAGE, and the contents were analyzed by immunoblot with antibodies against synaptic vesicle markers (SV2, synaptophysin), AP-3–dependent synaptic vesicle cargoes (PI4KIIα, VAMP7, ZnT3), and AP-3 σ3 subunit."].
+[source: PMID:21998198 "Synaptosome fractions from control brains (lanes 1–8) and AP-3–deficient mocha (Ap3d1mh/mh) brains (lanes 1′–8′) were resolved on SDS–PAGE, and the contents were analyzed by immunoblot with antibodies against synaptic vesicle markers (SV2, synaptophysin), AP-3–dependent synaptic vesicle cargoes (PI4KIIα, VAMP7, ZnT3), and AP-3 σ3 subunit."].
 Annotating an obligate-complex subunit from a complex-null phenotype is standard GO
 practice and I am not calling it a defect. It does determine the grade: the claim is
 complex-level and neuronal-context, so the axonal/synaptic-transport rows and the
@@ -396,10 +396,10 @@ statement about AP-3 projected across every subunit, and they are graded
 `KEEP_AS_NON_CORE` accordingly — real biology, cell-type-restricted, not evidence about
 sigma3A. The underlying claims do hold for AP-3: pigment and platelet phenotypes are the
 defining consequence of AP-3 loss
-[PMID:9697856 "Our results demonstrate that the AP-3 complex is responsible for cargo selection to lysosome-related organelles such as melanosomes and platelet dense granules as well as to neurotransmitter vesicles."]
-and [PMID:10024875 "Our results suggest that AP-3 functions in protein sorting to lysosomes"],
+[source: PMID:9697856 "Our results demonstrate that the AP-3 complex is responsible for cargo selection to lysosome-related organelles such as melanosomes and platelet dense granules as well as to neurotransmitter vesicles."]
+and [source: PMID:10024875 "Our results suggest that AP-3 functions in protein sorting to lysosomes"],
 and there is a gene-level in-vivo perturbation of the *ap3s1* orthologue itself
-[PMID:20713646 "partial knockdown of the analogous Ap3s1 and Ap1s1 trafficking components in zebrafish sensitized developing melanocytes to hypopigmentation in low-copper environmental conditions"].
+[source: PMID:20713646 "partial knockdown of the analogous Ap3s1 and Ap1s1 trafficking components in zebrafish sensitized developing melanocytes to hypopigmentation in low-copper environmental conditions"].
 
 `GO:0035654 clathrin-coated vesicle cargo loading, AP-3-mediated` is the exception among
 the NAS rows: its definition is "Formation of a macromolecular complex between proteins of
@@ -418,7 +418,7 @@ constitutive recycling vesicles from early endosomes". MODIFY. The sibling row
 as non-core on its own merits: sigma3A is a subunit of the neuronal AP-3 variant as well as
 the ubiquitous one (UniProt lists `ComplexPortal; CPX-5055; Neuronal AP-3 Adaptor complex,
 sigma3a variant`), and the neuronal complex is targeted to processes
-[PMID:15537701 "beta3B-containing AP-3 complexes were preferentially targeted to neuronal processes."].
+[source: PMID:15537701 "beta3B-containing AP-3 complexes were preferentially targeted to neuronal processes."].
 
 ## 12. Insulin receptor signalling
 
@@ -509,9 +509,9 @@ search here went through NCBI E-utilities and RCSB instead.
 Row: GO:0005794 IEA (GO_REF:0000044), `located_in`; existing KEEP_AS_NON_CORE confirmed, dated sentence added with the BFA/TGN-marker detail and the HepG2 EM quote. UniProt Golgi item carries no ECO tag. Core functions had no Golgi location; unchanged.
 
 Shared AP-3 evidence (same claim for AP3B1, AP3B2, AP3S1, AP3S2; siblings AP3D1, AP3M1, AP3M2 already KEEP_AS_NON_CORE):
-- [PMID:9151686 "Immunofluorescence using anti-delta antibodies reveals that the AP-3 complex is associated with the Golgi region of the cell as well as with more peripheral structures."] Full text: endogenous AP-3 is BFA-sensitive [PMID:9151686 "We have shown that the complex is brefeldin A–sensitive in vivo as well as in vitro"], but double labelling with the TGN markers p200 and gamma-adaptin gives distinct patterns in the same perinuclear region.
-- [PMID:8666661 "Endogenous complex in primary cultures of neuronal cells is also localized to the TGN"] (abstract only; immuno-EM of the neuronal p47/beta-NAP complex).
-- [PMID:9118953 "Immunofluorescence microscopy analyses show that the sigma3-containing complex is present both in the area of the TGN and in peripheral structures, some of which contain the transferrin receptor."]
-- [PMID:15051738 "No significant AP-3 labeling was found in these TGN profiles"] and [PMID:15051738 "Our results provide evidence for the function of the AP-3 complex in the trafficking of lysosomal membrane proteins from endosomes, whereas no support for a role at the TGN was found."] (quantitative immuno-EM, HepG2).
+- [source: PMID:9151686 "Immunofluorescence using anti-delta antibodies reveals that the AP-3 complex is associated with the Golgi region of the cell as well as with more peripheral structures."] Full text: endogenous AP-3 is BFA-sensitive [source: PMID:9151686 "We have shown that the complex is brefeldin A–sensitive in vivo as well as in vitro"], but double labelling with the TGN markers p200 and gamma-adaptin gives distinct patterns in the same perinuclear region.
+- [source: PMID:8666661 "Endogenous complex in primary cultures of neuronal cells is also localized to the TGN"] (abstract only; immuno-EM of the neuronal p47/beta-NAP complex).
+- [source: PMID:9118953 "Immunofluorescence microscopy analyses show that the sigma3-containing complex is present both in the area of the TGN and in peripheral structures, some of which contain the transferrin receptor."]
+- [source: PMID:15051738 "No significant AP-3 labeling was found in these TGN profiles"] and [source: PMID:15051738 "Our results provide evidence for the function of the AP-3 complex in the trafficking of lysosomal membrane proteins from endosomes, whereas no support for a role at the TGN was found."] (quantitative immuno-EM, HepG2).
 - AP-3 is a cytosolic coat recruited by ARF1: complex membership supports the root at most, never a sub-compartment; the tethering route does not apply (cycling coat).
 - Outcome: Golgi rows KEEP_AS_NON_CORE (recruited pool reported, activity shown at endosomes, not Golgi). MARK_AS_OVER_ANNOTATED is the close alternative if the HepG2 EM is taken as decisive for nonneuronal AP-3. No TGN (GO:0005802) row: the sub-compartment lines disagree. No is_active_in rows.

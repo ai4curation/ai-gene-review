@@ -48,10 +48,10 @@ All 7 GOA rows are IBA (GO_REF:0000033):
   SF25 subfamily orthology to human SLC27A5.
 
 ### Biology (human ortholog, same subfamily)
-- Cholate:CoA ligase [PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"].
-- C24 bile acid recycling [PMID:11980911 "We hypothesize that the primary function of homolog 2 is in the reactivation and recycling of C24 bile acids"].
-- LC/VLC acyl-CoA synthetase, ER [PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"; "the protein was associated with the endoplasmic reticulum but not with"].
-- Hepatic LCFA uptake, by similarity to mouse [file:human/SLC27A5/SLC27A5-uniprot.txt "Plays an important role in hepatic fatty acid uptake and bile acid"].
+- Cholate:CoA ligase [source: PMID:10749848 "exhibited cholate:CoA ligase (choloyl-CoA synthetase) activity with both"].
+- C24 bile acid recycling [source: PMID:11980911 "We hypothesize that the primary function of homolog 2 is in the reactivation and recycling of C24 bile acids"].
+- LC/VLC acyl-CoA synthetase, ER [source: PMID:10479480 "For all substrates tested (C18:0, C20:0, C24:0, C26:0)"] [source: PMID:10479480 "the protein was associated with the endoplasmic reticulum but not with"].
+- Hepatic LCFA uptake, by similarity to mouse [source: file:human/SLC27A5/SLC27A5-uniprot.txt "Plays an important role in hepatic fatty acid uptake and bile acid"].
 
 ### Decisions
 - ACCEPT: LCFA-CoA ligase activity, LCFA metabolic process, ER membrane, bile acid metabolic process.

@@ -22,19 +22,19 @@
 ## Complex and localization
 
 - LCIB-LCIC interaction by Y2H/IP-MS; the two co-localize near the pyrenoid as a ~350 kDa hexamer
-  [PMID:20660228 "LCIB interacts with the LCIB homologous protein LCIC in yeast and in vivo"]
-  [PMID:20660228 "LCIB and LCIC are co-localized in the vicinity of the pyrenoid under LC conditions in the light, forming a hexamer complex of approximately 350 kDa"].
+  [source: PMID:20660228 "LCIB interacts with the LCIB homologous protein LCIC in yeast and in vivo"]
+  [source: PMID:20660228 "LCIB and LCIC are co-localized in the vicinity of the pyrenoid under LC conditions in the light, forming a hexamer complex of approximately 350 kDa"].
 - LCIC-mCherry forms puncta at the pyrenoid periphery, outside the starch-sheath plates
-  [PMID:28938113 "1) LCIB and LCIC localize to puncta around the periphery"]
-  [PMID:28938113 "STA2 was localized within the perimeter described by LCIC"]
-  [PMID:28938113 "Our data confirm that LCIB and LCIC, known stromal soluble proteins, are in a tight complex"].
+  [source: PMID:28938113 "1) LCIB and LCIC localize to puncta around the periphery"]
+  [source: PMID:28938113 "STA2 was localized within the perimeter described by LCIC"]
+  [source: PMID:28938113 "Our data confirm that LCIB and LCIC, known stromal soluble proteins, are in a tight complex"].
   Location is therefore chloroplast stroma at the pyrenoid periphery, not the pyrenoid matrix (I did not
   propose GO:1990732).
 - LCIC interacts with the bestrophin-like proteins LCI11 and Cre16.g662600
-  [PMID:28938113 "Both LCIB and LCIC interact with LCI11 (Cre16.g663450), and LCIC also interacts with Cre16.g662600"].
+  [source: PMID:28938113 "Both LCIB and LCIC interact with LCI11 (Cre16.g663450), and LCIC also interacts with Cre16.g662600"].
 - LCIC is needed for LCIB to move to the pyrenoid, and LCIC is absent in lcib mutants
-  [PMID:34791500 "LCIB migration to around the pyrenoid required the accumulation of LCIC in the Chlamydomonas chloroplast"]
-  [PMID:34791500 "This is consistent with the results that the accumulation of LCIC was also missing in the lcib mutant"].
+  [source: PMID:34791500 "LCIB migration to around the pyrenoid required the accumulation of LCIC in the Chlamydomonas chloroplast"]
+  [source: PMID:34791500 "This is consistent with the results that the accumulation of LCIC was also missing in the lcib mutant"].
 - Recombinant co-expression gives a ~440 kDa 1:1 complex. Isolated LCIC is a dimer, and mixing
   separately purified LCIB and LCIC does not reconstitute the complex (full text, not cached, PMC5187666).
 
@@ -45,10 +45,10 @@
   were active. The inactivity is attributed to disordering of His161 and Arg193 in LCIC. A Ser160
   phosphosite lies next to His161.
 - The cached full-text secondary sources restate this:
-  [PMID:28938113 "However, recombinant LCIB/C had no carbonic anhydrase function"]
-  [PMID:34791500 "Recombinant LCIB, LCIC, LCIB-LCIC complex, and native LCIB-LCIC complex do not have CA activity (Jin et al., 2016)"].
+  [source: PMID:28938113 "However, recombinant LCIB/C had no carbonic anhydrase function"]
+  [source: PMID:34791500 "Recombinant LCIB, LCIC, LCIB-LCIC complex, and native LCIB-LCIC complex do not have CA activity (Jin et al., 2016)"].
 - Kasili et al. 2023 shows LCIB alone complements CA-deficient yeast (nce103) and Arabidopsis (beta-ca5)
-  [PMID:36856938 "We provide evidence that LCIB is an active CA using a Saccharomyces cerevisiae CA knockout mutant"].
+  [source: PMID:36856938 "We provide evidence that LCIB is an active CA using a Saccharomyces cerevisiae CA knockout mutant"].
   The abstract does not test LCIC.
 - Conclusion: there is no direct evidence that LCIC has carbonate dehydratase activity (GO:0004089), and
   in vitro assays of LCIC and the native complex were negative. I therefore did not assert GO:0004089 for

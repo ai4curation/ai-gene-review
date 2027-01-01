@@ -49,7 +49,7 @@ These are distinct reactions. The PgsA activity and cardiolipin process are not 
 - Retain the seeded cytosol annotation, but record plasma membrane as the core
   catalytic location because the type-I enzyme is active at the inner
   membrane surface and inactive in its cytosolic state
-  [PMID:39693441, "the active state of PssA is associated with the inner membrane surface, contributing to PS synthesis, while the cytosolic form is inactive in this synthesis process"].
+  [source: PMID:39693441 "the active state of PssA is associated with the inner membrane surface, contributing to PS synthesis, while the cytosolic form is inactive in this synthesis process"].
 - Remove GO:0008444 and GO:0032049.
 
 ## OpenScientist reconciliation
@@ -60,7 +60,7 @@ architecture "type II." Bacterial PssA literature uses the opposite
 architecture labels: PLD-superfamily peripheral-membrane PssA is type I,
 whereas integral-membrane CDP-alcohol phosphatidyltransferase PssA is type II.
 The module follows the primary-literature nomenclature
-[PMID:39693441, "Type I PssA belongs to the phospholipase D (PLD) superfamily"].
+[source: PMID:39693441 "Type I PssA belongs to the phospholipase D (PLD) superfamily"].
 
 UniProt's statement that Q88GQ4 belongs to the CDP-alcohol
 phosphatidyltransferase "class-II family" uses a separate family-classification

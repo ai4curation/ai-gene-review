@@ -26,11 +26,8 @@ ortholog annotations, which I fetched by hand: PMID:9422794, 16908724, 10409661,
     muscle cell fate specification.
   - PTN001495767 is a deep node that carries cytoplasm.
 - I checked the mouse Myl2 (P51667) GOA rows in QuickGO. The relevant experimental
-  donors are: KO with defective ventricular sarcomere assembly [PMID:9422794
-  "ultrastructural analysis revealed defects in sarcomeric assembly"]; RLC
-  phosphorylation increasing calcium sensitivity and force [PMID:16908724 "MLCK
-  increased RLC phosphorylation, increased the Ca(2+) sensitivity of isometric
-  force"]; nonphosphorylatable MLC2v transgenic mice [PMID:10409661]. The muscle
+  donors are: KO with defective ventricular sarcomere assembly [source: PMID:9422794 "ultrastructural analysis revealed defects in sarcomeric assembly"]; RLC
+  phosphorylation increasing calcium sensitivity and force [source: PMID:16908724 "MLCK increased RLC phosphorylation, increased the Ca(2+) sensitivity of isometric force"]; nonphosphorylatable MLC2v transgenic mice [PMID:10409661]. The muscle
   cell fate specification donor is PMID:1379240, a promoter-luciferase study of
   MLC-2 expression and not a fate experiment. I therefore REMOVED that IBA.
 - Mouse and rat Myl2 are one-to-one orthologs in SF9, so transferring the mouse
@@ -40,13 +37,12 @@ ortholog annotations, which I fetched by hand: PMID:9422794, 16908724, 10409661,
 
 The following come from experiments on the human protein or from human genetics:
 - Ca2+ binding by recombinant human RLC, altered by HCM mutations and by
-  phosphorylation [PMID:11102452 "the R58Q mutant did not bind Ca(2+)"].
+  phosphorylation [source: PMID:11102452 "the R58Q mutant did not bind Ca(2+)"].
 - Binding of recombinant human MLC2 to the myosin heavy chain, S1 and myofibrils
-  [PMID:8287067 "binds with specificity to MHC and to intact myofibrils"].
+  [source: PMID:8287067 "binds with specificity to MHC and to intact myofibrils"].
 - Recessive loss of function causes lethal infantile myopathy with cardiomyopathy
   [PMID:23365102, PMID:32453731]. Wild-type human MYL2 partially rescues
-  Drosophila Mlc2-knockdown heart function [PMID:32453731 "was partially rescued
-  by the wildtype human MYL2 overexpression"].
+  Drosophila Mlc2-knockdown heart function [source: PMID:32453731 "was partially rescued by the wildtype human MYL2 overexpression"].
 - GFP-MYL2 localizes along the cytoskeleton of H9c2 cells [PMID:32453731]. MYL2
   is quantified as a myofilament protein in human cardiac tissue [PMID:25771144].
 - Cardiac-MLCK (MYLK3) phosphorylates MLC2v [PMID:17885681].

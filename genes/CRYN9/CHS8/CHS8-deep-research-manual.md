@@ -1,0 +1,9 @@
+# Evidence for H99 chitin synthase 8
+
+Banks et al. examined the cryptococcal synthase family. The cached abstract does not resolve the Chs8 subclass. Lenardon et al. list the same pair in both columns of Table 1. The class-I alternative name in UniProt refers to H99 CNAG_07499. The evidence for the chitin synthase family is stronger than the assignment to a single class. [Banks et al., 2005](https://doi.org/10.1128/EC.4.11.1902-1912.2005) · [Lenardon et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20561815/)
+
+Two Chs3 proteins supply the similarity evidence for the H99 Chs8 molecular function. Cos et al. tested yeast Chs3 and measured chitin synthase III activity. Banks et al. linked the separate cryptococcal Chs3 to production of chitin used for chitosan. The donor proteins belong to SF16 and Chs8 belongs to SF9. Chs8 carries both InterPro signatures for the polymerase and conserves the motif examined in the yeast study. These findings support the shared chain-extension step. Neither donor study measures purified H99 Chs8 activity. [Cos et al., 1998](https://pubmed.ncbi.nlm.nih.gov/9760183/) · [Banks et al., 2005](https://pubmed.ncbi.nlm.nih.gov/16278457/)
+
+Rodrigues et al. examined the H99 synthase-mutant panel. They recorded lower capsule fiber density for chs8 cells and reduced capsule dimensions across the panel. Both are direct observations on cells. Neither identifies the subcellular location of the enzyme or measures its catalytic rate. [Rodrigues et al., 2018](https://pubmed.ncbi.nlm.nih.gov/32743128/)
+
+Searches using CHS8, J9VGT6 or CNAG_07499 with Cryptococcus H99, septum, microscopy and localization did not identify direct septal imaging of H99 Chs8. Weber et al. localized the Ustilago maydis chitin synthases to septa, including the SF9 family member Chs4. That study supports a comparative localization inference. [Weber et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16314447/)

@@ -5,8 +5,7 @@
 Fetched with `just fetch-gene PSEAE ccoN2`. No deep-research provider file was generated.
 
 Subunit I of the cbb3-2 oxidase, and the same decisions as ccoN1 on all ten rows, from the same
-kinds of record evidence: [file:PSEAE/ccoN2/ccoN2-uniprot.txt "Binds 1 copper ion per subunit,
-denoted as copper B."] and [file:PSEAE/ccoN2/ccoN2-uniprot.txt "PROSITE; PS00077; COX1_CUB; 1."].
+kinds of record evidence: [source: file:PSEAE/ccoN2/ccoN2-uniprot.txt "Binds 1 copper ion per subunit, denoted as copper B."] and [source: file:PSEAE/ccoN2/ccoN2-uniprot.txt "PROSITE; PS00077; COX1_CUB; 1."].
 The isoform difference is noted in the IMP reason: the abstract reports that losing cbb3-2 alone
 did not affect growth in aerated cultures, so the phenotype behind the row is about the other
 isoform, which weakens the row's evidence without making the term wrong.
@@ -27,8 +26,7 @@ pattern: PseudoCAP entered the identical IMP row on 20190311 for all eight subun
 cbb3 operons, so a whole-operon deletion phenotype was transferred to each subunit.
 
 The paper is abstract-only in our cache. What the abstract actually reports is isoform-level:
-[PMID:14763990 "In highly aerated cultures, cbb3-1 abundance and expression were greater than
-that of cbb3-2, and only loss of cbb3-1 influenced growth."] There is no ccoN-, ccoO- or
+[source: PMID:14763990 "In highly aerated cultures, cbb3-1 abundance and expression were greater than that of cbb3-2, and only loss of cbb3-1 influenced growth."] There is no ccoN-, ccoO- or
 ccoQ-specific experiment described, so the per-subunit granularity of the GO rows is not
 supported by what we can read.
 
