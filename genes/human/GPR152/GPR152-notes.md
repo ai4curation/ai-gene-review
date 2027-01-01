@@ -1,0 +1,15 @@
+# Human GPR152
+
+Human Q8TDT2 has seven predicted membrane spans and an unassigned endogenous ligand. Gloriam and colleagues identified the rhodopsin-like receptor by sequence analysis. [source: PMID:15777626 "BLAST searches and phylogenetic analyses showed that only four of the receptors are closely related to previously characterised GPCRs, GPR150 and GPR154 to oxytocin/vasopressin receptors, GPR152 to CRTH2/FPRs and GPR165 to GPR72/NPYR."]
+
+## Human receptor trafficking and signaling
+
+Lu and colleagues studied a C-terminal luciferase fusion. Addgene 66328 identifies the human GPR152 insert in the source PRESTO collection. The S1 workbook reports a mean PM signal of 0.04375 and an ER signal of 0.09653, giving PM/ER = 0.45324. All five G protein measurements fell short of the paper’s constitutive coupling threshold. Partial trafficking and the lack of an added ligand both limit interpretation. [source: PMID:33886554 "For trafficking experiments HEK 293 cells were transfected with a GPCR-Rluc8 and either Venus-Kras or Venus-PTP1b in a 1:10 ratio for a total of 1.1 μg of plasmid DNA."] [source: PMID:33886554 "However, 8 receptors (GPR31, GPR37L1, GPR142, GPR146, GPR148, GPR152, GPR160 and MRGPRG) showed BRET to the ER marker that exceeded BRET to the PM marker, indicating inefficient trafficking to the PM (S1 File)."]
+
+The rhodopsin chimera in Supplementary Table 7 of PMID:29769519 contains human GPR152 signaling elements. Its dark and light reporter values are tabulated in the accompanying extract. The light response of an engineered receptor cannot establish wild-type selectivity. [source: PMID:29769519 "Here, we engineer a library of 63 chimeric receptors that contain the signaling domains of human orphan and understudied GPCRs functionally linked to the light-sensing domain of rhodopsin."]
+
+## Interactions and family transfer
+
+The gene has 190 individual generic protein-binding annotations and one self-binding annotation from HuRI. The IntAct extract identifies the validated two-hybrid accession for each pair. Self-association is a non-core observation. Screen hits with secreted proteins, other GPCRs or ion channels do not establish receptor ligands, native heteromers or regulation of channel activity. [source: PMID:32296183 "Here we present a human 'all-by-all' reference interactome map of human binary protein interactions, or 'HuRI'."]
+
+All three PAINT gains reaching human SF1 have only paralogous seeds. The fold supports the general activity and pathway. The positive surface-marker signal supports some plasma-membrane localization, and the experiment does not determine a site of receptor activity. Mouse Mas angiotensin data and MRGPRD beta-alanine data bear on their own lineages. [source: PMID:12829792 "We demonstrate that genetic deletion of the G protein-coupled receptor encoded by the Mas protooncogene abolishes the binding of Ang-(1-7) to mouse kidneys."] [source: PMID:15037633 "Through this screening, we found that beta-alanine at micromolar doses specifically evoked Ca2+ influx in cells expressing human, rat, or mouse TGR7."]
