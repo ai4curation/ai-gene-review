@@ -304,15 +304,17 @@ below, which is InterPro's classification moving, not this screen changing):
 *D. soudanensis* row was added last, after a third solved filament turned up during the
 geometry work — the bundled antiparallel ECN of PDB
 [`9YUQ`](https://www.rcsb.org/structure/9YUQ) (`A0A0M4DKA8`, which UniProt names `omcE`),
-deposited as "A Bundled Antiparallel Cytochrome Nanowire Produced by *Desulfuromonas
+deposited under the title (read from the PDB entry, not cached here) A Bundled
+Antiparallel Cytochrome Nanowire Produced by *Desulfuromonas
 soudanensis* WTL", 64 hemes over 16 chains by electron microscopy. That gene name is not evidence of family, and the checkable signature is
 better: `A0A0M4DKA8` carries `IPR036280`, the same multiheme cytochrome homologous superfamily
 as all five other solved subunits — read from UniProt online on 2026-12-30, not from a cached
 record, since this accession has no gene folder here and so, unlike the other five, is not
 checkable in the tree. Neither the rules nor the thresholds were
 touched for it, so it is a clean out-of-sample test, and its candidate set is the
-cleanest of the six: all seven survivors are annotated "putative multiheme cytochrome
-c", with the named-family rule removing five others. The two
+cleanest of the six: all seven survivors carry a putative multiheme cytochrome c
+annotation (read from the proteome at screening time; not cached here, so the wording
+is described rather than quoted), with the named-family rule removing five others. The two
 *G. sulfurreducens* rules derived from four bacterial positives were never tuned on an
 archaeon, and both survive it: all seven proteins the paper considered carry **only**
 `IPR036280` (multiheme cytochrome, a homologous superfamily) and no named family, so the
@@ -495,7 +497,8 @@ not a constant.
   (`PF02335`, `PTHR30633`, `cd00548`) — the NrfA catalytic family, carried by our own
   `DESPS/nrfA` control alongside `EC=1.7.2.2`. The paper's c552 is the *T. tepidum*
   reaction-centre cytochrome, whose N-terminal domain it names as Pfam-13435; a live InterPro
-  lookup on 2026-12-30 resolves `PF13435` as "Cytochrome c554 and c-prime", integrated into
+  lookup on 2026-12-30 resolved `PF13435` as Cytochrome c554 and c-prime (read from Pfam
+  that day; not cached here), integrated into
   `IPR023155`, not `IPR003321`. The screen therefore does not discard the family AvECN is argued
   to descend from, and the objection as written was false. **A weaker form of it does survive,
   though**, and is not the same point from the other side: the paper's conclusion is that at least

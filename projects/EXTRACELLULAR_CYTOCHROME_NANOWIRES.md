@@ -333,7 +333,8 @@ the screen discards a family a true positive descends from. Those are two famili
 trivial name. The screen removes `IPR003321` Cytochrome c552 (`PF02335`), the NrfA catalytic
 family carried by our own nitrite-reductase control; the paper's c552 is the *T. tepidum*
 reaction-centre cytochrome, whose N-terminal domain is Pfam-13435, which InterPro resolves as
-"Cytochrome c554 and c-prime" under `IPR023155`. `BASELINE.md` records the lookup.
+Cytochrome c554 and c-prime under `IPR023155` (read from Pfam, not cached here).
+`BASELINE.md` records the lookup and its date.
 
 A weaker form of the objection does survive, and it is not the same point from the other side: the
 paper's conclusion is that at least some nanowires evolved from non-filamentous multiheme
