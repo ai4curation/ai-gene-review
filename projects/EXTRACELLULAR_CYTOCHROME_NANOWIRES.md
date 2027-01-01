@@ -73,20 +73,25 @@ had to use.
 ## What the class is
 
 The defining feature is **heme packing, not sequence**. Baquero et al. 2023
-solved two archaeal extracellular cytochrome nanowires (ECNs) and found that
-"the ECN protein subunits lack similarities in their folds; however, they share a
-common heme arrangement" (PMID:37290436). The same paper reports homologs across
+solved two archaeal extracellular cytochrome nanowires (ECNs) and found:
+
+[source: PMID:37290436 "The ECN protein subunits lack similarities in their folds; however, they share a common heme arrangement, suggesting an evolutionarily optimized heme packing for efficient electron transfer"]
+
+Their closing clause is the inference this project disputes; the fold-versus-packing
+observation ahead of it is not in dispute. The same paper reports homologs across
 methane-oxidising Methanoperedenaceae, alkane-degrading Syntrophoarchaeales and
-the giant extrachromosomal Borg elements, concluding that such filaments "may be
-a common and widespread mechanism for long-range electron transfer in both
-prokaryotic domains of life".
+the giant extrachromosomal Borg elements, and closes on what that suggests:
+
+[source: PMID:37290436 "may be a common and widespread mechanism for long-range electron transfer in both prokaryotic domains of life"]
 
 Wang et al. reached the same conclusion from the bacterial side when they solved
-OmcE: it and OmcS have "no overall sequence or structural similarities" yet both
-polymerise into filaments "that share a conserved haem packing arrangement in
-which haems are coordinated by histidines in adjacent subunits" (PMID:35798889),
-and they proposed "a broad class of conductive bacterial appendages with
-conserved haem packing (rather than sequence homology)".
+OmcE: it and OmcS have no overall sequence or structural similarity yet both polymerise into
+filaments the authors describe in one phrase:
+
+[source: PMID:35798889 "that share a conserved haem packing arrangement in which haems are coordinated by histidines in adjacent subunits"]
+
+They go on to propose a broad class of conductive bacterial appendages with conserved haem
+packing rather than sequence homology.
 
 That cross-subunit heme-histidine ligation — a heme in one subunit coordinated by
 a histidine from the next — recurs in OmcS, OmcE and the archaeal filaments, and
@@ -509,7 +514,8 @@ Where the two genuinely part is one step earlier, and the authors are explicit a
 [source: PMID:37290436 "given the quaternary structure of the ECNs and the highly conserved heme packing, it is very likely that the two archaeal ECNs function in long-distance electron transfer"]
 
 That is reading activity off packing, which is the inference this project has measured and
-rejects. The conclusion below is this project's, not theirs.
+rejects. That the geometry places these proteins in the class structurally while establishing
+nothing about their activity is this project's conclusion, not theirs.
 So the geometry places these proteins in the class structurally while establishing nothing
 about the activity, and both reviews record the conductivity as a `knowledge_gaps` entry with
 a suggested experiment instead. Neither proposes a cellular-component row either: the Sec

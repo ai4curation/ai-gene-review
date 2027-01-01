@@ -96,7 +96,11 @@ it.**
 ## What does separate them: continuity through the subunit interface
 
 The papers name the actual signature and it is not a distance. Wang et al. describe
-haems "coordinated by histidines in adjacent subunits" (PMID:35798889), and
+haems as the authors put it:
+
+[source: PMID:35798889 "coordinated by histidines in adjacent subunits"]
+
+and
 PMID:36732469 distinguishes c3's `CXXCHH` (one proximal, one distal histidine) from
 OmcZ's two distal histidines. The geometric consequence is testable: in a wire the
 heme chain runs *through* the subunit interface, so the spacing does not change there.
