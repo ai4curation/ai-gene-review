@@ -11,3 +11,5 @@ Core call: Catalytic presenilin subunit of gamma-secretase: intramembrane aspart
 Boundary/deferrals: reviewed family members on main (lag-1, lag-2, apx-1, sel-8/lag-3,
 sel-12, sup-17, lin-12, glp-1) were not re-curated; peripheral DSL ligands
 (arg-1, dsl-1..dsl-7) are module annotons without individual reviews in this batch.
+
+Claude-review fix (PR #11561): GO:0006509 reason mirrors sel-12 (S3 intramembrane cut, not S2 shedding; GO:0031293 added to core directly_involved_in); amyloid REMOVE now quotes PMID:8265668; GO:0004175 reworded so the row's own catalytic evidence supports the term.
