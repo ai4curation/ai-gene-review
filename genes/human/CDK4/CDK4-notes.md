@@ -77,7 +77,7 @@ GO:0000082 (G1/S transition).
   transcription initiation by Pol II (GO:0060260, Reactome generic pathway) and response
   to xenobiotic stimulus (GO:0009410, IEP: cdk4 mRNA merely falls after sulindac) →
   MARK_AS_OVER_ANNOTATED.
-- **GO:0005515 protein binding (167 IPI rows)**: per repository policy, bare protein
+- **Superseded by the 2027-01-01 assessment.** **GO:0005515 protein binding (167 IPI rows)**: per repository policy, bare protein
   binding is uninformative. D-cyclin partners (CCND1/P24385, CCND2/P30279, CCND3/P30281)
   → MODIFY to cyclin binding (GO:0030332), the evidence-backed informative MF. All other
   partners (INK4/CIP-KIP inhibitors, HSP90AB1, CDC37, RBL1/2, MYC, CEBPA, APOBEC3B,
@@ -150,3 +150,20 @@ Inherited quotations are preserved. The repeated PMID:11896535 passage concerns
 D2 and D3. For D1, PMID:19237565 provides independent structural evidence.
 Where the specific survey result is unavailable, evidence from another paper
 does not settle the original interaction.
+
+### PR 11688 follow-up
+
+The final binding tally supersedes the initial breakdown above. Eight CDC37
+and five HSP90AB1 interactions have specific client-side terms. The two
+unverified screen pairs remain undecided. PMID:27339980 describes how CDC37
+stabilizes the open kinase and HSP90 clamps an unfolded strand. The final
+167 generic contexts comprise 57 refinements, 83 non-core associations and
+27 unresolved assays with requests for the original pair data.
+
+The UniProt P11802 subcellular location note names nucleoli and heterochromatin.
+Indexed primary text for PMID:18827403, Fig. 4e, describes chromatin localization
+after nuclear entry. The abstract by itself establishes neither specific site.
+Requests remain open for inspection of the microscopy panels. The HPA and
+Reactome cytosol records describe a non-core pool before nuclear import.
+The CDK6 snippet from PMID:8114739 is retained as paralog context. CDK4 kinase
+activity is supported by the CDK4 complexes in PMID:11896535.
