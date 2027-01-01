@@ -306,7 +306,7 @@ geometry work — the bundled antiparallel ECN of PDB
 [`9YUQ`](https://www.rcsb.org/structure/9YUQ) (`A0A0M4DKA8`, which UniProt names `omcE`),
 deposited under the title (read from the PDB entry, not cached here) A Bundled
 Antiparallel Cytochrome Nanowire Produced by *Desulfuromonas
-soudanensis* WTL", 64 hemes over 16 chains by electron microscopy. That gene name is not evidence of family, and the checkable signature is
+soudanensis* WTL, 64 hemes over 16 chains by electron microscopy. That gene name is not evidence of family, and the checkable signature is
 better: `A0A0M4DKA8` carries `IPR036280`, the same multiheme cytochrome homologous superfamily
 as all five other solved subunits — read from UniProt online on 2026-12-30, not from a cached
 record, since this accession has no gene folder here and so, unlike the other five, is not

@@ -55,7 +55,6 @@ resources cannot classify this class.
     respires sulfite: a reader could take the label as a functional assignment that happens to match
     the organism's physiology.
   - InterPro's own name for the same family, cached in this repository, is
-    
     [source: file:interpro/panther/PTHR35038/PTHR35038-metadata.yaml "Multiheme Cytochrome Electron Transporters"],
     which describes it well. So the better name already exists upstream; the UniProt cross-reference
     shows a stale one.

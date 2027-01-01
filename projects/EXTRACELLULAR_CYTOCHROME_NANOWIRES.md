@@ -160,11 +160,11 @@ Reviews: [omcS](https://github.com/ai4curation/ai-gene-review/blob/main/genes/GE
 
 This is the part with consequences beyond these three genes. Checked 2026-11-09/10:
 
-Names in this table are transcribed rather than quoted from prose, and they come from three places: each gene's `-uniprot.txt`, `interpro/panther/panther.obo` for the PANTHER family and subfamily names, and `interpro/panther/PTHR35038/PTHR35038-metadata.yaml` for that family's InterPro name. An elision inside one, such as OmcS's subfamily name, is marked with an ellipsis. The CDD cell is the exception and is not a transcription: CDD's own name for `cd21555` is `OmcS-like`, and the longer description is this project's, written in `rules/curated/CR-0007.yaml`.
+The two PANTHER subfamily names are transcribed from `interpro/panther/panther.obo`; the ellipsis marks an elision. The CDD short name `OmcS-like` is the one on the cross-reference in `genes/GEOSL/omcS/omcS-uniprot.txt`, and the longer CDD description was read from the NCBI CDD record for `cd21555` on 2027-01-01 (not cached here). Accessions aside, the remaining cell text is descriptive and quotes no source.
 
 | | PANTHER | InterPro family | CDD | TCDB |
 |---|---|---|---|---|
-| OmcS | `PTHR30333:SF1` "…NAPC" — wrong | `IPR051174`, the same PANTHER family | **`cd21555`**, CDD name `OmcS-like` (our description in `CR-0007`) | **`5.B.3.1.1`** G-NET |
+| OmcS | `PTHR30333:SF1` "…NAPC" — wrong | `IPR051174`, the same PANTHER family | **`cd21555`**, `OmcS-like`: C-type cytochrome OmcS and similar proteins | **`5.B.3.1.1`** G-NET |
 | OmcE | `PTHR35038` : `SF6` "SURFACE LOCALIZED DECAHEME CYTOCHROME C LIPOPROTEIN" — the subfamily name is wrong on heme count and lipid anchor; on the family itself see below | `IPR010177`, a paired-CXXCH domain, not a family | none | none |
 | OmcZ | none | Ig-like and multiheme superfamily, both on the C-terminus that maturation cleaves off | none | none |
 | PcECN (`A3MW92`) | none | `IPR036280` superfamily only | none | none |
@@ -201,10 +201,10 @@ activity, seeded by NrfB. The third does not. The string UniProt's `DR PANTHER` 
 reproduces
 [source: file:ARCVS/Arcve_0081/Arcve_0081-uniprot.txt "DISSIMILATORY SULFITE REDUCTASE SIRA"]
 is a poor and in one case hazardous label — *A. veneficus* respires sulfite, so a reader could mistake the family name for a
-functional assignment that matches the organism — but **InterPro's own name for the same
+functional assignment that matches the organism — but InterPro's own name for the same
 family is
-[source: file:interpro/panther/PTHR35038/PTHR35038-metadata.yaml "Multiheme Cytochrome Electron Transporters"]**
-(`interpro/panther/PTHR35038/PTHR35038-metadata.yaml`), which describes it accurately. So
+[source: file:interpro/panther/PTHR35038/PTHR35038-metadata.yaml "Multiheme Cytochrome Electron Transporters"],
+which describes it accurately. So
 the grouping is not what is wrong; a stale name on one cross-reference is.
 
 That matters more than a naming quibble, because **`PTHR35038` now holds both four-heme ECN
