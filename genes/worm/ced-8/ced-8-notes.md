@@ -59,6 +59,7 @@ paired review in the same PR.
   the PANTHER 19.0 release cache is absent in this checkout
   (.cache/panther_release/PANTHER19.0.sqlite not found). Phylo is a
   follow-up, not a blocker, since no verdict disputes a transfer.
-- WormBase description ("homolog of the human putative membrane transporter
-  XK; required for apoptosis to occur with normal speed") is correct but
-  pre-scramblase; assessed in the reference_review and descriptions file.
+- The WormBase description
+  [source: file:worm/ced-8/ced-8-deep-research-wormbase.md "a homolog of the human putative membrane transporter XK; ced-8 is required for apoptosis to occur with normal speed"]
+  is correct but pre-scramblase; assessed in the reference_review and
+  descriptions file.
