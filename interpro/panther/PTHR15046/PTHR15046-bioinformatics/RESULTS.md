@@ -47,8 +47,10 @@ Across all 44 Euteleostomi members descending from `PANTHER:PTN000385999` (`SF1`
 | Active-site pocket His | `H483` | `H483` | `H483` | `H482` | `H520` | `H464` | `21/21` `H` / `23/23` `H` |
 | Membrane-insertion loop Trp | `W491` | `W491` | `W491` | `W492` | `D528` (polar) | `K474` (polar) | `21/21` `W` / `0/23` `W` |
 | Active-site pocket Tyr | `Y501` | `Y501` | `Y501` | `Y501` | `Y538` | `Y482` | `19/21` `Y` / `23/23` `Y` |
-| Active-site pocket Arg | `R505` | `R505` | `R505` | `R505` | `R542` | `R486` | `6/6` reviewed (`Y+4`) |
+| Active-site pocket Arg | `R505` | `R505` | `R505` | `R505` | `R542` | `R486` | `6/6` reviewed (`Y+4`)* |
 | Catalytic-domain Cys pair | `C429-C476` | `C429-C476` | `C429-C476` | `C428-C475` | `C466-C513` | `C410-C457` | `21/21` `CC` / `23/23` `CC` |
+
+*\*`R505` (`Y501+4`) lies in a lowercase C-terminal insert state outside the core PANTHER HMM match columns and is therefore verified directly on the 6 reviewed full-length sequences rather than across HMM match-column counts.*
 
 ## 4. Structural Basis of `SF1` Ganglioside vs `SF2` Glycoprotein/Mucin Acceptor Divergence
 
