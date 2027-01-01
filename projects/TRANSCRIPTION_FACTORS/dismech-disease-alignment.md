@@ -51,9 +51,18 @@ like this:
 **Modules.** 7 of 71 coregulator annotons name a target. Five name the transcription
 factor, as in `hif_oxygen_sensing`. Two name DNA and should be checked:
 `beta_catenin_coactivator` in `wnt_signaling` ("TCF/LEF-bound Wnt target promoters") and
-`fri_coactivator` in `vernalization_flc_silencing` ("FLC promoter (via SUF4)"). No module
-covers RFX and CIITA at class II promoters, which `mhc_class_ii_antigen_presentation`
-leaves out on purpose, or TWIST1 and its partners.
+`fri_coactivator` in `vernalization_flc_silencing` ("FLC promoter (via SUF4)").
+
+**The RFX-CIITA step now has a module.** `modules/rfx_ciita_mhc_class_ii_transcription.yaml`
+models what `mhc_class_ii_antigen_presentation` leaves out on purpose: the RFX complex binding
+the X box (RFX5 as the DNA-binding subunit, RFXAP and RFXANK as the partners it needs), NF-Y and
+the X2-box factor binding cooperatively beside it, and CIITA recruited by contacts with those
+bound factors. CIITA's annoton records RFX5 in `function.targets`, the module counterpart of the
+`substrates` entry in its gene review, so the same partner is stated in both places and in the
+dismech entry. TWIST1 and its partners still have no module.
+
+RFX5 had no gene review, so `just fetch-gene human RFX5` was run for the record and the module
+validator reports its function as unreviewed. That is the gap, not a defect in the module.
 
 ## Why the two should agree
 
@@ -115,9 +124,10 @@ The full list is `aigr_leads.tsv` in the
 ## Plan
 
 - Done: partner rule agreed and applied to the six pilot coactivators
+- Done: module for the RFX-CIITA step at MHC class II promoters
+- Todo: review RFX5, now fetched and seeded but not reviewed
 - Todo: add partners to the other 146 human coregulator core functions, starting with those dismech uses
 - Todo: name the transcription factor in the 64 module annotons that have no target, and check the two that name DNA
-- Todo: consider a module for RFX and CIITA at class II promoters
 - Todo: settle the TP53 and TWIST1 core functions and review SKI
 - Todo: review the ten genes in the table, checking each dismech entry against the result
 - Todo: re-run the dismech audit and update the counts above
