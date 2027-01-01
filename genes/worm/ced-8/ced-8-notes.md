@@ -13,17 +13,16 @@ paired review in the same PR.
 
 ## Mechanism
 
-- CED-8 is the sole worm XK/Xkr-family protein [source: PMID:23845944 "CED-8, the
-  only Caenorhabditis elegans Xk-family homolog, also promoted apoptotic
-  PtdSer exposure and cell-corpse engulfment"].
+- CED-8 is the sole worm XK/Xkr-family protein
+  [source: PMID:23845944 "CED-8, the only Caenorhabditis elegans Xk-family homolog, also promoted apoptotic PtdSer exposure and cell-corpse engulfment"].
 - It acts in the dying cell, downstream of CED-9/CED-3. CED-3 cleavage after
-  the N-terminal segment activates it [source: PMID:24225442 "Cleavage of CED-8 by
-  CED-3 activates its proapoptotic function"]. Deleting residues 1-22 causes
+  the N-terminal segment activates it
+  [source: PMID:24225442 "Cleavage of CED-8 by CED-3 activates its proapoptotic function"]. Deleting residues 1-22 causes
   constitutive surface phosphatidylserine (UniProt mutagenesis), so the
   N terminus is autoinhibitory in cells.
 - Direct activity: purified full-length CED-8 and the processed construct
-  scramble lipids in proteoliposomes at similar rates [PMID:40781244
-  "Unexpectedly, we found that full-length hXkr4 and CED-8 scramble lipids"].
+  scramble lipids in proteoliposomes at similar rates
+  [source: PMID:40781244 "Unexpectedly, we found that full-length hXkr4 and CED-8 scramble lipids"].
   So cleavage is not required for intrinsic in vitro activity; in vivo it
   presumably relieves autoinhibition / membrane-composition gating. This is
   the main open mechanistic question and is recorded as a suggested
