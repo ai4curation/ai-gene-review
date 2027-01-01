@@ -167,9 +167,13 @@ determination). The remaining open items are not ontology gaps and stay where th
     function as written is strand transfer and `GO:0004520` was held there only as the partial statement the
     mistaken parentage argument forced. The review's own `GO:0008821`/`GO:0017108` adjudication and its
     active-site-mutant experiment still set the terms on which the rows would later be consolidated, and
-    nothing here pre-empts that. **Left open:** the Cas1 annoton in
+    nothing here pre-empts that. ~~**Left open:** the Cas1 annoton in
     `modules/crispr_cas_adaptive_immunity.yaml` still types the activity as `GO:0004520`, which is a
-    module-slice change.
+    module-slice change.~~ **Done 2027-01-01**: the `cas1_integrase` annoton's realised `function` is now
+    `GO:0008907`, with the cleave-and-join reasoning carried on the annoton and the two PMID:25707795
+    active-site quotes added. `GO:0004520` stays as the participant's `required_function`, since that is
+    the annotation Cas1-family members carry today and a selector has to be satisfiable; the two slots are
+    allowed to differ and routinely do elsewhere in `modules/`.
   - The recognition/endonuclease pair's modifier should be made consistent across `genes/STRP1/cas9`,
     `genes/NEIM8/cas9`, both `cas12a` and both `cas13a` reviews once GO settles the label.
   - This page is not yet linked from `projects/CRISPR_ANTI_CRISPR.md` or `projects/ANTI_CRISPR.md`; both are

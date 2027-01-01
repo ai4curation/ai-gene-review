@@ -76,8 +76,30 @@ justification no longer claims the term is superfamily-scoped. Two further thing
 points at the new row; and `core_functions.molecular_function` moved from `GO:0004520` to `GO:0008907`,
 because the core function as written is strand transfer and `GO:0004520` was being held there only as the
 "true but partial statement" the mistaken parentage argument forced. The existing nuclease rows were not
-touched. **Outstanding:** the Cas1 annoton in `modules/crispr_cas_adaptive_immunity.yaml` still types the
-activity as `GO:0004520`; that is a module-slice change, not a gene-review one.
+touched.
+
+**Done 2027-01-01.** The module slice followed. The `cas1_integrase` annoton in
+`modules/crispr_cas_adaptive_immunity.yaml` now types its realised `function` as `GO:0008907`, with the
+reasoning carried on the annoton: integration is one concerted cleave-and-join transesterification, and
+the joining half is what separates it from degradation. `GO:0004520` stays as the participant's
+`required_function`, because that is the annotation Cas1-family members actually carry today and the
+selector has to be satisfiable — the two slots are allowed to differ, and elsewhere in `modules/` they
+routinely do. The annoton's evidence gained the two active-site quotes from PMID:25707795 that assign the
+chemistry to Cas1 and not to Cas2, and its `file:` citation of the gene review was rewritten, since it
+still described the superseded reading. The Cas2 annoton was not touched: its adaptor typing
+(`GO:0030674`) was never in question.
+
+The change surfaces one thing worth stating rather than smoothing over. `just validate-modules` now warns
+`FUNCTION_UNREVIEWED` for the second exemplar, `UniProtKB:Q02ML7` (PA14 *cas1*): nothing supports
+`GO:0008907` for it, because `genes/PSEAB/cas1` keeps `GO:0004520` as its core molecular function even
+though that review's own core-function description already describes the joining of a captured protospacer
+into the array. The asymmetry is real and not a typing error here. The *E. coli* case rests on a direct
+integration assay with an active-site mutant series; the PA14 case rests on PMID:26586803 showing that
+substituting a conserved metal-coordinating residue abolishes adaptation *in vivo*, which is necessity
+rather than a demonstrated strand transfer. **Outstanding:** whether `genes/PSEAB/cas1` should carry
+`GO:0008907` — as a `NEW` row with its own evidence, or by inference from the *E. coli* work — is a
+gene-review question for that review, and it needs the PA14 papers read rather than the *E. coli* verdict
+copied across.
 
 The earlier wording here — that the Cas1 review "should be revisited to use `GO:0008907` rather than resting
 on `GO:0004520`" — was wrong in two ways, and both matter for whoever picks it up.
