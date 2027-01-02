@@ -1,15 +1,14 @@
 # HOXA13 evidence notes
 
-Core: DNA-binding transcription factor activity, RNA polymerase II-specific (GO:0000981); nucleus; anterior/posterior pattern specification, skeletal system development.
+HOXA13 is the most posterior HOX transcription factor, specifying autopod and genitourinary development; human variants cause hand-foot-genital and Guttmacher syndromes. In mouse limb it directly reduces Gli3 transcription to initiate digit 1 formation while other targets are activated, so its sign is context-dependent and the core is unsigned.
 
-Activator transfer from mouse and direct Gli3 repression in mouse limb coexist; the core is unsigned and both signs are recorded as context.
+Tallies: ACCEPT 17, KEEP_AS_NON_CORE 5, TOO_GENERAL 3, NEW 1 of 26 rows.
 
-Tallies: ACCEPT 15, KEEP_AS_NON_CORE 3, MARK_AS_OVER_ANNOTATED 2, NEW 1, TOO_GENERAL 5 of 26 rows.
+Judgement calls: regulatory sign is per member and never transferred across the cluster. Bare protein-binding rows are removed under the protein-binding policy, with the partner accession named in each row summary and reason. Steroid and urogenital transfers, where present, are kept as non-core context consistent with posterior HOXA urogenital patterning rather than marked over-annotated for evidence code alone. PBX/MEIS/PREP TALE cofactors are boundary context for the cluster module, not parts of this gene review core unless a specific binding row is retained.
 
-[source: PMID:9020844 "We report the identification of a HOXA13 nonsense mutation in a family with hand-foot-genital syndrome."]
-
-[source: PMID:31896583 "Our results indicate that Hoxa13 acts hierarchically to initiate the formation of digit 1 by reducing Gli3 transcription and by enabling expansion of the 5'Hoxd second expression phase, thereby establishing anterior-posterior asymmetry in the handplate."]
+Deep research: no provider deep-research file was generated for this batch; this note is the manual research record, with source markers below, and no provider file has been fabricated.
 
 [source: PMID:23332764 "We have analyzed the sequence-specific binding of human TFs using high-throughput SELEX and ChIP sequencing."]
 
-Generic protein binding rows are removed under the protein-binding policy, with partners named in each row summary/reason. PBX/MEIS cofactors are boundary context for this cluster module, not parts of the gene review core unless a specific binding row is retained.
+[source: PMID:9020844 "We report the identification of a HOXA13 nonsense mutation in a family with hand-foot-genital syndrome."]
+
