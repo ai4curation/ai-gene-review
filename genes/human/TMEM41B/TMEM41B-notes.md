@@ -152,7 +152,7 @@ that `NEW` is the one action that manufactures an assertion.
 ## Interactions
 
 UniProt records VMP1, COPA, COPB1, VDAC1, ERLIN2, ATG2A and SURF4, plus Zika NS4A and
-yellow-fever NS4B under microbial infection. All five `GO:0005515 protein binding` rows are
+yellow-fever NS4B under microbial infection. All six `GO:0005515 protein binding` rows are
 removed under the repository protein-binding policy; the informative content (the TMEM41B–
 VMP1 ER complex, the ATG2A partnership, the SURF4 link to lipoprotein export) is carried in
 `description` and `core_functions` instead.
@@ -167,6 +167,17 @@ repeats the `endoplasmic reticulum membrane phospholipid scrambling` request alr
 the VMP1 review rather than inventing a second name for the same gap, and files a source
 defect against the GOC inter-ontology inference that produces a plasma-membrane process term
 for every GO:0017128 holder regardless of where it sits.
+
+## Divergence with the VMP1 review, for the VMP1 re-review to reconcile
+
+`genes/human/VMP1/VMP1-ai-review.yaml` gives VMP1 `directly_involved_in: GO:0042953
+lipoprotein transport`, while this review rejects `GO:0042953` for TMEM41B on the ground
+that it describes movement of the finished particle rather than its construction, and
+proposes `GO:0034377 plasma lipoprotein particle assembly` instead. The two sibling VTT
+scramblases therefore now disagree about which lipoprotein term applies. Whichever way it
+is settled it should be settled for both: either VMP1's row moves to the assembly term, or
+the argument against transport for TMEM41B does not hold. Flagged here so the VMP1
+re-review reconciles the two rather than rediscovering the conflict.
 
 ## Open items for the DedA issue (not done here)
 
