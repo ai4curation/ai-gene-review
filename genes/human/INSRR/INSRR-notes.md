@@ -107,3 +107,24 @@ provenance, and the PubMed queries run. No file in this folder is provider outpu
   sorting-nexin cargo screen; INSRR is not named in the cached text (screen data are in
   the supplement). The term is true (INSRR is a receptor heterotetramer) but entailed by
   GO:0005899.
+
+## 2027-01-02: GO:0004672 aligned with the sibling reviews, and a stale node reference fixed
+
+Two corrections, both raised in review of the family batch:
+
+- **`GO:0004672` protein kinase activity is now `MODIFY` → `GO:0004713`, not `TOO_GENERAL`.**
+  The row's earlier `reason` said "the InterPro evidence of this row stops at a generic
+  kinase domain". That is not what the row carries: its supporting entities are
+  IPR001245 *and* IPR008266, and IPR008266 is the tyrosine-protein kinase active site
+  [source: file:human/INSRR/INSRR-uniprot.txt "IPR008266; Tyr_kinase_AS."]. So the row's own
+  evidence does resolve tyrosine specificity, which is the bar the 2026-11-14 ruling
+  sets for `MODIFY`. The same signature pair is MODIFYed to `GO:0004713` in the human
+  INSR, human IGF1R, mouse Insr and DROME InR reviews; INSRR was the only one reading it
+  the other way, and the inconsistency was within a single PR.
+- **The `GO:0005009` reason cited the wrong PAINT node.** It said the family review
+  proposes an IRD for `GO:0005009` at the INSRR node PTN008618303. The final assessment
+  in `interpro/panther/PTHR24416/PTHR24416-review.yaml` instead requests `ADD_IRD` at
+  PTN002814784, the Euteleostomi node holding IGF1R as well as INSRR and no INSR,
+  "because the loss covers both subfamilies". The first-draft INSRR-only proposal was
+  superseded there. The `GO:0008286` reference to PTN008618303 elsewhere in this review
+  is correct and is unchanged — that IRD really does sit on the INSRR branch only.

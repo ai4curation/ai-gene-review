@@ -174,3 +174,19 @@ Shared terms were aligned with the final human INSR review, applying the 2026-11
 ## 2026-12-07: core functions consolidated
 
 The separate kinase core function (GO:0004713) was removed because it is entailed by GO:0005009 insulin receptor activity, which is_a GO:0004714 transmembrane receptor protein tyrosine kinase activity (itself is_a GO:0004713). Its protein autophosphorylation process and its supporting quotes were moved into the receptor-activity core function.
+
+## 2027-01-02: propagation_review source comments made row-specific
+
+`source_entities[].comment` is a machine-readable, upstream-facing provenance field, and
+20 rows carried one identical boilerplate sentence ("the donor annotation rests on a
+disease-model, cell-line or expression observation"). That was inaccurate on several of
+them: `GO:0031405` lipoic acid binding rests on computer modelling of a pharmacological
+compound, `GO:0060417` yolk on receptor mRNA abundance in yolk-sac tissue (a `SOURCE_BAD`
+mapping error, not a weak observation), and `GO:0042327` positive regulation of
+phosphorylation on a sound donor behind an over-general term (`TERM_SCOPING_PROBLEM`,
+`GRANULARITY_MISMATCH`).
+
+Each comment now states what that donor row actually rests on, taken from the row's own
+`reason` and its quotes. No `action`, `root_cause`, `failure_modes`, term, evidence code,
+qualifier or `supporting_text` was changed, and no new claim was introduced — only the
+comment slot.

@@ -86,3 +86,31 @@ abstract-only, the full-text exceptions are noted).
 ## 2026-12-07: core functions consolidated
 
 The separate kinase core function (GO:0004714) was removed because it is entailed by GO:0005010 insulin-like growth factor receptor activity, which is_a GO:0004714 transmembrane receptor protein tyrosine kinase activity (itself is_a GO:0004713). Its protein autophosphorylation process and its supporting quotes were moved into the receptor-activity core function.
+
+## 2027-01-02: GO:0043235 split, and the resulting validation warning
+
+The two `GO:0043235` signaling receptor complex rows now take different actions, and
+`just validate` reports one warning as a result:
+
+```
+⚠ Inconsistent review actions for term GO:0043235 (signaling receptor complex): MODIFY (IDA); TOO_GENERAL (IDA)
+```
+
+This is the documented `inconsistent_review_actions` limitation — the check compares
+action names only — and the split is deliberate. Both rows agree the term is imprecise
+and that `GO:0140308` insulin-like growth factor binding receptor complex is the right
+term for IGF1R; they differ on whether each row's *own* evidence reaches it, which is
+what the 2026-11-14 maintainer ruling turns on:
+
+- **PMID:8452530 row — `MODIFY`.** Its evidence is a purified IGF-I-binding receptor
+  tetramer (type I and hybrid), which does characterise the complex.
+- **PMID:23382219 row — `TOO_GENERAL`.** Its evidence is a screen of cytoplasmic NPxY
+  motifs binding PX-FERM sorting nexins, i.e. cargo recognition. It does not itself
+  characterise the receptor complex, so under the ruling it is not a `MODIFY`; the
+  deeper term is asserted on the other row instead. This matches the same PMID:23382219
+  row in the human INSR, human INSRR and mouse Insr reviews, all of which are
+  `TOO_GENERAL`.
+
+`GO:0140308` was also re-checked against a live service (OLS, 2027-01-02): it is
+current, not obsolete, and its label is exactly "insulin-like growth factor binding
+receptor complex", which the offline caches could not confirm.
