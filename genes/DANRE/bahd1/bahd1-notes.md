@@ -1,0 +1,16 @@
+# Research Notes: Zebrafish bahd1 (`UniProtKB:A0A8M9PPC4`)
+
+## 1. Phylogenetic Context and Teleost Duplication
+
+Zebrafish `bahd1` (`UniProtKB:A0A8M9PPC4`, `ZFIN:ZDB-GENE-120411-42`, `GeneID:564712`; 861 aa in live UniProt sequence version 2, 848 aa in PANTHER 19.0 sequence version 1) sits in the `Euteleostomi` clade (`PANTHER:PTN002926950`) of `PTHR46576:SF1` (`38%` overall identity to human `BAHD1` across `674` aligned columns) alongside a teleost duplicate paralog `E7FG09` (`ENSDARG00000102965.2`, `PTN002287883`, 841 aa) [source: file:genes/DANRE/bahd1/bahd1-phylo.yaml "The nearest, UniProtKB:Q8TBE0 (HUMAN), joins bahd1 at PTN002926950, a speciation node at Euteleostomi, at tree distance 2.446; 38% identity over 674 aligned columns, which span 80% of bahd1 and 86% of the seed."].
+
+The C-terminal `BAH` domain (`FT DOMAIN 709..860` in sequence version 2) strictly conserves all three `H3K27me3`-reading aromatic-cage residues: `Tyr730`, `Trp752`, and `Tyr754` in live 861-aa `A0A8M9PPC4.2` (`...PYVAKVSAFWDDPESGELMMSLFWYYRPE...`), corresponding to `Tyr717`, `Trp739`, and `Tyr741` in 848-aa PANTHER 19.0 sequence version 1 and `Tyr645`, `Trp667`, and `Tyr669` in human `BAHD1` [source: file:interpro/panther/PTHR46576/PTHR46576-bioinformatics/RESULTS.md "| `A0A8M9PPC4` | `bahd1` | DANRE | Euteleostomi | `848` | `661` | `Y717` | `W739` | `Y741` | `D726` | `R742` | `E744` | `D837` | `yes` |"].
+
+## 2. Suspected N-Terminal Start-Site Extension and Spurious Signal Peptide (`FT SIGNAL 1..23`)
+
+Inspection of `bahd1-uniprot.txt` (`A0A8M9PPC4`, derived from `RefSeq:XP_021328883.2`) reveals an upstream 49-aa hydrophobic-containing N-terminal extension (`MSITAQVFFLAVVNTASHSSVAASGVSSLTVLQPRYLLVRTFGFAWQSV`) preceding `Met50` (`MTHARQRNSL...`), where `Met50` aligns directly with the canonical `Met1` (`MTHTRRKSLP...`) start site of mammalian `BAHD1` (`Q8TBE0`, `Q497V6`, `D3ZHT3`) [source: file:genes/DANRE/bahd1/bahd1-uniprot.txt "MSITAQVFFL AVVNTASHSS VAASGVSSLT VLQPRYLLVR TFGFAWQSVM THARQRNSLC"] [source: file:genes/mouse/Bahd1/Bahd1-uniprot.txt "MTHTRRKSLP MLSSGPTGRG EPLQMEDSNM EQGTEDVEPG MPESPGHLTG RRKNYPLRKR"]. Because of this 49-aa upstream extension, `SAM:SignalP` annotates a spurious secretory signal peptide `FT SIGNAL 1..23` (`KW Signal`) on `A0A8M9PPC4` [source: file:genes/DANRE/bahd1/bahd1-uniprot.txt "FT   SIGNAL          1..23"]. As `bahd1` is an intracellular nuclear chromatin-silencing scaffold, `1-49` is recorded under `gene_model_issues` (`WRONG_START_SITE`, `SUSPECTED`, `reviewed_segment: 50-861`) and `FT SIGNAL 1..23` is flagged as an automated UniProt feature defect.
+
+## 3. Annotation Review Summary
+
+- **`ACCEPT`**: `GO:0003682` (`chromatin binding`, IBA, IEA), `GO:0005677` (`chromatin silencing complex`, IBA), `GO:0031507` (`heterochromatin formation`, IBA), and `GO:0045892` (`negative regulation of DNA-templated transcription`, IBA), supported by placement within `Euteleostomi` (`PTN002926950`) and complete conservation of the `BAH` `H3K27me3` aromatic cage (`Tyr730`, `Trp752`, `Tyr754`).
+- **`REMOVE`**: `GO:0000976` (`transcription cis-regulatory region binding`, IBA from `FB:FBgn0052529` at `PANTHER:PTN000281764`), as `bahd1` lacks a sequence-specific DNA-binding domain.
