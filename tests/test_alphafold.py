@@ -32,15 +32,18 @@ from ai_gene_review.alphafold.models import (
     AlphafoldEntry,
     ConfidenceBand,
     DisulfideVerdict,
+    MembraneContext,
     RegionVerdict,
     StructureConfidence,
 )
 from ai_gene_review.alphafold.review import (
     REVIEW_FEATURE_TYPES,
+    _membrane_dict,
     build_report,
     classify_region,
     disulfide_placement,
     feature_confidence,
+    membrane_placement,
     report_for_accession,
     report_for_gene,
     report_to_dict,
@@ -659,6 +662,220 @@ def test_report_to_dict_emits_the_pairings():
     assert interchain["nearest_cysteine"] == 2
     assert "sg_distance" not in interchain
     json.dumps(data)
+
+
+# -- Membrane segments: where the confidence decomposition puts them ------------
+
+
+def membrane_model(
+    length: int,
+    ordered: list[tuple[int, int]],
+    *,
+    high: float = 95.0,
+    low: float = 40.0,
+) -> StructureConfidence:
+    """A model of `length` residues confident only over the given 1-based blocks."""
+    plddt = [low] * length
+    for start, end in ordered:
+        for position in range(start, end + 1):
+            plddt[position - 1] = high
+    return StructureConfidence("P00001", tuple(plddt), "M" * length)
+
+
+def test_a_segment_in_its_own_terminal_block_is_read_as_separate():
+    """The Mtr anchored case: a C-terminal helix behind a low-confidence linker.
+
+    O27227 is the worked example -- `TRANSMEM` 219-237 of 238, in an ordered block
+    204-238 that a 43.8-pLDDT linker separates from the folded body.
+    """
+    conf = membrane_model(238, [(1, 168), (184, 238)])
+    rec = record("M" * 238, [Feature("TRANSMEM", 219, 237, note="Helical")])
+    (row,) = membrane_placement(rec, conf)
+    assert row.context is MembraneContext.OWN_ORDERED_BLOCK
+    assert (row.block_start, row.block_end) == (184, 238)
+    assert (row.ordered_before, row.ordered_after) == (35, 1)
+    assert row.segments_in_block == 1
+    assert row.linker_before is True and row.linker_after is False
+
+
+def test_a_segment_inside_a_folded_block_is_read_as_inside_it():
+    """The Mtr soluble case: the rule's own prediction, inside the cobamide domain.
+
+    O27134 carries `TRANSMEM` 102-118 inside the single ordered block 4-170, and
+    scores *higher* there (97.1) than the real anchor does -- which is why
+    confidence alone cannot separate the two and the block decomposition must.
+    """
+    conf = membrane_model(183, [(4, 170)])
+    rec = record("M" * 183, [Feature("TRANSMEM", 102, 118, note="Helical")])
+    (row,) = membrane_placement(rec, conf)
+    assert row.context is MembraneContext.WITHIN_LARGER_BLOCK
+    assert (row.ordered_before, row.ordered_after) == (98, 52)
+    assert "inside" in row.comment
+
+
+def test_the_longer_ordered_flank_decides_not_the_shorter():
+    """D9PXT1's helix sits 17 residues in, and is still inside the folded block.
+
+    A 17-residue N-terminal flank is too short to fold on its own, so a rule keyed
+    on the near side would call this an N-terminal anchor; the 133 ordered residues
+    on the far side are what say the model packed the helix into a domain.
+    """
+    conf = membrane_model(185, [(5, 171)])
+    rec = record("M" * 185, [Feature("TRANSMEM", 22, 38, note="Helical")])
+    (row,) = membrane_placement(rec, conf)
+    assert (row.ordered_before, row.ordered_after) == (17, 133)
+    assert row.context is MembraneContext.WITHIN_LARGER_BLOCK
+
+
+def test_several_segments_in_one_block_read_as_one_membrane_domain():
+    """A polytopic transporter: the helices share a block, so neither is 'inside' it."""
+    conf = membrane_model(200, [(10, 190)])
+    rec = record(
+        "M" * 200,
+        [
+            Feature("TRANSMEM", 20, 40, note="Helical"),
+            Feature("TRANSMEM", 60, 80, note="Helical"),
+            Feature("INTRAMEM", 100, 115, note="Helical"),
+        ],
+    )
+    rows = membrane_placement(rec, conf)
+    assert [row.context for row in rows] == [MembraneContext.SHARED_ORDERED_BLOCK] * 3
+    assert {row.segments_in_block for row in rows} == {3}
+
+
+def test_a_segment_that_only_edges_into_the_block_does_not_share_it():
+    """`segments_in_block` is what the block holds, not what touches it.
+
+    A helix whose own block is the next one along can overlap this one by a
+    residue or two, and counting that would read a single anchor as polytopic.
+    """
+    conf = membrane_model(200, [(1, 100), (104, 200)])
+    rec = record(
+        "M" * 200,
+        [Feature("TRANSMEM", 95, 105), Feature("TRANSMEM", 150, 170)],
+    )
+    first, second = membrane_placement(rec, conf)
+    assert (first.block_start, first.block_end) == (1, 100)
+    assert (second.block_start, second.block_end) == (104, 200)
+    assert (first.segments_in_block, second.segments_in_block) == (1, 1)
+    assert first.segments_in_entry == 2
+    assert second.context is MembraneContext.WITHIN_LARGER_BLOCK
+
+
+def test_a_clipped_segment_declares_the_part_the_model_covers():
+    """As `feature_confidence` does: AFDB fragments, and records drift."""
+    conf = membrane_model(60, [(1, 60)])
+    rec = record("M" * 80, [Feature("TRANSMEM", 50, 75)])
+    (row,) = membrane_placement(rec, conf)
+    assert row.clipped is True
+    assert (row.assessed_start, row.assessed_end) == (50, 60)
+    assert row.ordered_after == 0
+    emitted = _membrane_dict(row)
+    assert emitted["clipped"] is True
+    assert (emitted["assessed_start"], emitted["assessed_end"]) == (50, 60)
+    # The comment is the field a reviewer quotes, so it says so too: the flanks it
+    # reports are measured over the covered part alone.
+    assert "covers only 50..60 of the segment" in row.comment
+    # A segment the model covers entirely says nothing about clipping.
+    (whole,) = membrane_placement(record("M" * 60, [Feature("TRANSMEM", 50, 60)]), conf)
+    assert whole.clipped is False
+    assert "clipped" not in _membrane_dict(whole)
+    assert "covers only" not in whole.comment
+
+
+def test_a_segment_the_model_is_unsure_of_has_no_block():
+    conf = membrane_model(60, [(1, 20)])
+    rec = record("M" * 60, [Feature("TRANSMEM", 30, 50)])
+    (row,) = membrane_placement(rec, conf)
+    assert row.context is MembraneContext.NOT_IN_ORDERED_BLOCK
+    assert row.block_start is None and row.ordered_before is None
+
+
+def test_a_segment_beyond_the_model_is_out_of_range():
+    conf = membrane_model(40, [(1, 40)])
+    rec = record("M" * 40, [Feature("TRANSMEM", 60, 80)])
+    (row,) = membrane_placement(rec, conf)
+    assert row.context is MembraneContext.OUT_OF_RANGE
+    assert row.block_start is None
+
+
+def test_only_membrane_features_are_placed_this_way():
+    conf = membrane_model(120, [(1, 120)])
+    rec = record(
+        "M" * 120,
+        [
+            Feature("TRANSMEM", 50, 70),
+            Feature("DOMAIN", 1, 40),
+            Feature("SIGNAL", 1, 20),
+        ],
+    )
+    assert [row.feature_type for row in membrane_placement(rec, conf)] == ["TRANSMEM"]
+
+
+def test_build_report_carries_the_rows_and_caveats_an_interior_segment():
+    conf = membrane_model(183, [(4, 170)])
+    report = build_report(
+        record("M" * 183, [Feature("TRANSMEM", 102, 118, note="Helical")]),
+        conf,
+        gene="X",
+    )
+    assert [row.context.value for row in report.membrane_placement] == [
+        "within_larger_block"
+    ]
+    caveat = [c for c in report.caveats if "102..118" in c]
+    assert len(caveat) == 1
+    assert "membrane anchor" in caveat[0]
+
+
+def test_build_report_does_not_caveat_a_segment_in_its_own_block():
+    conf = membrane_model(238, [(1, 168), (184, 238)])
+    report = build_report(
+        record("M" * 238, [Feature("TRANSMEM", 219, 237)]), conf, gene="X"
+    )
+    marker = "membrane anchor"
+    assert not any(marker in caveat for caveat in report.caveats)
+    # The negative only means something if an interior segment does emit it.
+    interior = build_report(
+        record("M" * 238, [Feature("TRANSMEM", 80, 100)]), conf, gene="X"
+    )
+    assert any(marker in caveat for caveat in interior.caveats)
+
+
+def test_report_to_dict_emits_the_membrane_rows():
+    conf = membrane_model(238, [(1, 168), (184, 238)])
+    data = report_to_dict(
+        build_report(
+            record(
+                "M" * 238,
+                [
+                    Feature(
+                        "TRANSMEM",
+                        219,
+                        237,
+                        note="Helical",
+                        evidence="ECO:0000255|HAMAP-Rule:MF_01093",
+                    )
+                ],
+            ),
+            conf,
+            gene="X",
+        )
+    )
+    (row,) = data["membrane_placement"]
+    assert row["feature_type"] == "TRANSMEM"
+    assert (row["start"], row["end"]) == (219, 237)
+    assert row["context"] == "own_ordered_block"
+    assert (row["block_start"], row["block_end"]) == (184, 238)
+    assert row["linker_before"] is True
+    assert row["evidence"] == "ECO:0000255|HAMAP-Rule:MF_01093"
+    yaml.safe_dump(data)
+    json.dumps(data)
+
+
+def test_a_report_with_no_membrane_feature_emits_an_empty_list():
+    conf = membrane_model(40, [(1, 40)])
+    data = report_to_dict(build_report(record("M" * 40, []), conf))
+    assert data["membrane_placement"] == []
 
 
 PAYLOAD = [

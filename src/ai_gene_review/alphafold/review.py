@@ -10,7 +10,7 @@ The report is written so a reviewer can quote a span and say which it is.
 
 from __future__ import annotations
 
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from pathlib import Path
 from typing import Any
 
@@ -33,11 +33,14 @@ from ai_gene_review.alphafold.models import (
     CA_COMPATIBLE_MAX_ANGSTROM,
     CONFIDENT_CUTOFF,
     LOW_CUTOFF,
+    MIN_FOLDED_FLANK,
     AlphafoldEntry,
     ConfidenceSpan,
     DisulfidePlacement,
     DisulfideVerdict,
     FeatureConfidence,
+    MembraneContext,
+    MembranePlacement,
     ModelGeometry,
     RegionPlacement,
     RegionVerdict,
@@ -68,6 +71,12 @@ REVIEW_FEATURE_TYPES: tuple[str, ...] = (
     "REGION",
 )
 
+#: The feature types whose placement in the model's ordered blocks is read as well
+#: as their confidence, because confidence alone cannot tell an anchor from a
+#: helix packed into a domain. ``INTRAMEM`` counts: it is membrane-embedded, so it
+#: shares a membrane domain's block with the segments around it.
+MEMBRANE_FEATURE_TYPES: tuple[str, ...] = ("TRANSMEM", "INTRAMEM")
+
 #: UniProt's ``PE`` levels, so a caveat can name the one the entry carries.
 PROTEIN_EXISTENCE = {
     1: "evidence at protein level",
@@ -81,6 +90,15 @@ STANDING_CAVEAT = (
     "pLDDT is the model's confidence in its own coordinates, not evidence for or "
     "against a function: a confident region corroborates no annotation on its own, "
     "and a low-confidence region is a prompt to re-read the claim's own evidence."
+)
+
+MEMBRANE_CAVEAT = (
+    "The model places {segments} inside an ordered block that keeps foldable "
+    "sequence on both sides. Confidence on the segment says nothing here: a "
+    "membrane anchor and a helix packed into a folded domain both model as "
+    "well-ordered, and only where the segment sits in the block decomposition "
+    "separates them. Read the segment's own evidence, and check whether the "
+    "feature was asserted by the rule or signature now being assessed."
 )
 
 DISULFIDE_CAVEAT = (
@@ -160,6 +178,243 @@ def feature_confidence(
         if not (feature.start <= 1 and feature.end >= confidence.length)
     ]
     return sorted(rows, key=lambda row: (row.start, row.end, row.feature_type))
+
+
+def _containing_block(
+    ordered: list[ConfidenceSpan], start: int, end: int
+) -> ConfidenceSpan | None:
+    """The ordered span overlapping ``start..end`` most, or ``None`` if none does.
+
+    A segment straddling the edge of a block belongs to the block holding most of
+    it; ties go to the earlier span, which is the order ``ordered_spans`` returns.
+    """
+    best: tuple[int, ConfidenceSpan] | None = None
+    for span in ordered:
+        overlap = min(span.end, end) - max(span.start, start) + 1
+        if overlap > 0 and (best is None or overlap > best[0]):
+            best = (overlap, span)
+    return best[1] if best else None
+
+
+def _separated_by_linker(
+    ordered: list[ConfidenceSpan],
+    linkers: list[ConfidenceSpan],
+    block: ConfidenceSpan,
+    *,
+    before: bool,
+) -> bool:
+    """Whether a low-confidence span separates ``block`` from the sequence on one side.
+
+    Not simple adjacency. Both span lists need a run of five residues, so a
+    stretch that crosses the cutoff every few residues yields neither an ordered
+    nor a low-confidence span, and a block can sit next to such a stretch with the
+    real linker further out: O27227's C-terminal block starts at 204 behind a
+    seven-residue blip at pLDDT 74, with the 43.8 linker at 169-183 beyond it. So
+    the question asked is whether, moving outwards from the block, a
+    low-confidence span comes before any ordered block long enough to fold.
+
+    >>> from ai_gene_review.alphafold.models import ConfidenceBand
+    >>> body = ConfidenceSpan(1, 168, ConfidenceBand.VERY_HIGH, 96.6)
+    >>> blip = ConfidenceSpan(196, 202, ConfidenceBand.CONFIDENT, 74.25)
+    >>> anchor = ConfidenceSpan(204, 238, ConfidenceBand.CONFIDENT, 87.7)
+    >>> linker = ConfidenceSpan(169, 183, ConfidenceBand.VERY_LOW, 43.81)
+    >>> _separated_by_linker([body, blip, anchor], [linker], anchor, before=True)
+    True
+    >>> _separated_by_linker([body, blip, anchor], [linker], body, before=True)
+    False
+
+    A span long enough to fold *is* what stops the search, which is the whole
+    point of not testing adjacency: put the body between the linker and the
+    anchor and the two are no longer separated.
+
+    >>> moved = ConfidenceSpan(190, 300, ConfidenceBand.VERY_HIGH, 95.0)
+    >>> far = ConfidenceSpan(320, 360, ConfidenceBand.CONFIDENT, 87.7)
+    >>> _separated_by_linker([blip, moved, far], [linker], far, before=True)
+    False
+    """
+    outward = [
+        span.end if before else span.start
+        for span in linkers
+        if (span.end < block.start if before else span.start > block.end)
+    ]
+    if not outward:
+        return False
+    nearest = max(outward) if before else min(outward)
+    intervening = (
+        range(nearest + 1, block.start) if before else range(block.end + 1, nearest)
+    )
+    return not any(
+        span.length >= MIN_FOLDED_FLANK
+        and span.start in intervening
+        and span.end in intervening
+        for span in ordered
+    )
+
+
+def _membrane_comment(row: MembranePlacement) -> str:
+    """One sentence saying what the block decomposition shows for this segment."""
+    if row.context is MembraneContext.OUT_OF_RANGE:
+        return "The model does not reach this segment, so it places it nowhere."
+    if row.context is MembraneContext.NOT_IN_ORDERED_BLOCK:
+        return (
+            "No ordered block covers this segment: the model is not confident "
+            "enough here to say where the segment sits, which is a prompt to read "
+            "the segment's own evidence rather than a reading against it."
+        )
+    block = f"{row.block_start}..{row.block_end}"
+    clipped = (
+        f" The model covers only {row.assessed_start}..{row.assessed_end} of the "
+        "segment, so the confidence and the ordered flanks are measured over that "
+        "part alone."
+        if row.clipped
+        else ""
+    )
+    if row.context is MembraneContext.SHARED_ORDERED_BLOCK:
+        return (
+            f"Ordered block {block} carries {row.segments_in_block} annotated "
+            "membrane segments, so the model places them together, as it would a "
+            f"polytopic membrane domain.{clipped}"
+        )
+    if row.context is MembraneContext.OWN_ORDERED_BLOCK:
+        linker = (
+            " A low-confidence span separates the block from the rest of the protein."
+            if row.linker_before or row.linker_after
+            else ""
+        )
+        others = (
+            f" The entry carries {row.segments_in_entry} membrane segments in all, "
+            "so read this row with the rest: a polytopic protein's confidence dips "
+            "between helices, which puts some of them in blocks of their own."
+            if row.segments_in_entry > 1
+            else ""
+        )
+        return (
+            f"The segment accounts for ordered block {block}, which keeps only "
+            f"{row.ordered_before} ordered residue(s) before it and "
+            f"{row.ordered_after} after: the model places it apart from any "
+            f"folded body, which is what an anchor looks like.{linker}{others}"
+            f"{clipped}"
+        )
+    return (
+        f"The segment sits inside ordered block {block}, which keeps "
+        f"{row.ordered_before} ordered residue(s) before it and "
+        f"{row.ordered_after} after -- enough on both sides to fold. The model "
+        "places the segment within a folded block rather than apart from one; "
+        f"confidence on the segment itself does not distinguish the two.{clipped}"
+    )
+
+
+def membrane_placement(
+    record: ProteinRecord,
+    confidence: StructureConfidence,
+    *,
+    ordered: list[ConfidenceSpan] | None = None,
+    low_confidence: list[ConfidenceSpan] | None = None,
+) -> list[MembranePlacement]:
+    """Each curated membrane segment, read against the model's ordered blocks.
+
+    ``feature_confidence`` already reports how confidently the model places a
+    ``TRANSMEM`` row, and that figure is the one thing a membrane claim cannot be
+    read from: an anchor and a helix buried in a folded domain both come out
+    well-ordered. This says where the segment sits instead -- which ordered block
+    holds it, how much ordered sequence the block keeps on each side, how many
+    membrane segments share it, and whether a low-confidence linker separates it.
+
+    Unconditional: unlike ``feature_confidence`` this takes no ``feature_types``,
+    because these rows answer a different question and a caller narrowing the
+    confidence table is not asking for the membrane one to go away.
+
+    >>> rec = ProteinRecord(accession="P1", sequence="M" * 30, crc64="",
+    ...                     sequence_version=1,
+    ...                     features=[Feature("TRANSMEM", 21, 30)])
+    >>> conf = StructureConfidence("P1", (30.0,) * 20 + (95.0,) * 10, "M" * 30)
+    >>> row, = membrane_placement(rec, conf)
+    >>> row.context.value, row.block_start, row.linker_before
+    ('own_ordered_block', 21, True)
+    """
+    spans = ordered_spans(confidence) if ordered is None else ordered
+    linkers = (
+        low_confidence_spans(confidence) if low_confidence is None else low_confidence
+    )
+    features = sorted(
+        record.of_type(*MEMBRANE_FEATURE_TYPES), key=lambda f: (f.start, f.end)
+    )
+    # Resolve every segment's block once. A block's segments are the ones it holds
+    # -- those overlapping it more than any other block -- so the count below is by
+    # identity against this mapping, not by overlap: a segment whose own block is
+    # the next one along can edge a residue or two into this one, and counting that
+    # would flip the reading to polytopic.
+    held_by = {
+        id(feature): _containing_block(
+            spans, max(1, feature.start), min(confidence.length, feature.end)
+        )
+        for feature in features
+    }
+    rows: list[MembranePlacement] = []
+    for feature in features:
+        if feature.end < 1 or feature.start > confidence.length:
+            rows.append(
+                MembranePlacement(
+                    feature_type=feature.type,
+                    start=feature.start,
+                    end=feature.end,
+                    context=MembraneContext.OUT_OF_RANGE,
+                    segments_in_entry=len(features),
+                    note=feature.note,
+                    evidence=feature.evidence,
+                )
+            )
+            continue
+        lo, hi = max(1, feature.start), min(confidence.length, feature.end)
+        mean = round(confidence.mean_over(lo, hi), 2)
+        block = held_by[id(feature)]
+        if block is None:
+            rows.append(
+                MembranePlacement(
+                    feature_type=feature.type,
+                    start=feature.start,
+                    end=feature.end,
+                    context=MembraneContext.NOT_IN_ORDERED_BLOCK,
+                    segments_in_entry=len(features),
+                    mean_plddt=mean,
+                    assessed_start=lo,
+                    assessed_end=hi,
+                    note=feature.note,
+                    evidence=feature.evidence,
+                )
+            )
+            continue
+        before = max(0, lo - block.start)
+        after = max(0, block.end - hi)
+        sharing = sum(1 for other in features if held_by[id(other)] is block)
+        if sharing > 1:
+            context = MembraneContext.SHARED_ORDERED_BLOCK
+        elif max(before, after) < MIN_FOLDED_FLANK:
+            context = MembraneContext.OWN_ORDERED_BLOCK
+        else:
+            context = MembraneContext.WITHIN_LARGER_BLOCK
+        rows.append(
+            MembranePlacement(
+                feature_type=feature.type,
+                start=feature.start,
+                end=feature.end,
+                context=context,
+                block_start=block.start,
+                block_end=block.end,
+                ordered_before=before,
+                ordered_after=after,
+                segments_in_block=sharing,
+                segments_in_entry=len(features),
+                linker_before=_separated_by_linker(spans, linkers, block, before=True),
+                linker_after=_separated_by_linker(spans, linkers, block, before=False),
+                mean_plddt=mean,
+                assessed_start=lo,
+                assessed_end=hi,
+                note=feature.note,
+                evidence=feature.evidence,
+            )
+        )
+    return [replace(row, comment=_membrane_comment(row)) for row in rows]
 
 
 def _plddt_at(confidence: StructureConfidence, *positions: int) -> float | None:
@@ -406,6 +661,18 @@ def build_report(
     (True, 56.5)
     """
     caveats = [STANDING_CAVEAT]
+    ordered = ordered_spans(confidence)
+    linkers = low_confidence_spans(confidence)
+    membranes = membrane_placement(
+        record, confidence, ordered=ordered, low_confidence=linkers
+    )
+    interior = [
+        row for row in membranes if row.context is MembraneContext.WITHIN_LARGER_BLOCK
+    ]
+    if interior:
+        segments = ", ".join(f"{row.start}..{row.end}" for row in interior)
+        plural = "segment" if len(interior) == 1 else "segments"
+        caveats.append(MEMBRANE_CAVEAT.format(segments=f"{plural} {segments}"))
     disulfides = (
         disulfide_placement(record, geometry, confidence)
         if geometry is not None
@@ -484,9 +751,10 @@ def build_report(
             for band, fraction in band_fractions(confidence).items()
         },
         sequence_matches_uniprot=matches,
-        low_confidence_spans=low_confidence_spans(confidence),
-        ordered_spans=ordered_spans(confidence),
+        low_confidence_spans=linkers,
+        ordered_spans=ordered,
         feature_confidence=feature_confidence(record, confidence, feature_types),
+        membrane_placement=membranes,
         disulfide_placement=disulfides,
         caveats=caveats,
     )
@@ -614,6 +882,47 @@ def _feature_dict(row: FeatureConfidence) -> dict[str, Any]:
     }
 
 
+def _membrane_dict(row: MembranePlacement) -> dict[str, Any]:
+    """A placed membrane segment as plain data.
+
+    The block fields are emitted only when a block holds the segment: a segment
+    the model is unsure of, or does not reach, has none to report.
+    """
+    return {
+        "feature_type": row.feature_type,
+        "start": row.start,
+        "end": row.end,
+        "context": row.context.value,
+        **(
+            {
+                "assessed_start": row.assessed_start,
+                "assessed_end": row.assessed_end,
+                "clipped": True,
+            }
+            if row.clipped
+            else {}
+        ),
+        **(
+            {
+                "block_start": row.block_start,
+                "block_end": row.block_end,
+                "ordered_before": row.ordered_before,
+                "ordered_after": row.ordered_after,
+                "segments_in_block": row.segments_in_block,
+                "linker_before": row.linker_before,
+                "linker_after": row.linker_after,
+            }
+            if row.block_start is not None
+            else {}
+        ),
+        "segments_in_entry": row.segments_in_entry,
+        **({"mean_plddt": row.mean_plddt} if row.mean_plddt is not None else {}),
+        "comment": row.comment,
+        **({"note": row.note} if row.note else {}),
+        **({"evidence": row.evidence} if row.evidence else {}),
+    }
+
+
 def _disulfide_dict(row: DisulfidePlacement) -> dict[str, Any]:
     """A placed disulfide pairing as plain data.
 
@@ -651,6 +960,9 @@ def report_to_dict(report: StructuralEvidenceReport) -> dict[str, Any]:
     data["ordered_spans"] = [_span_dict(span) for span in report.ordered_spans]
     data["feature_confidence"] = [
         _feature_dict(row) for row in report.feature_confidence
+    ]
+    data["membrane_placement"] = [
+        _membrane_dict(row) for row in report.membrane_placement
     ]
     data["disulfide_placement"] = [
         _disulfide_dict(row) for row in report.disulfide_placement
