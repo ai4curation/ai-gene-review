@@ -235,7 +235,7 @@ the upstream EXP list (IDA, PMID:27322061) and is the subject of a cached GO-CAM
 ### Tier 3 — a row that never made it into the review
 
 `genes/human/ALDH7A1/ALDH7A1-ai-review.yaml` does **not** mention GO:1905750,
-because `ALDH7A1-goa.tsv` (fetched 2025-10-27) does not contain it — the
+because `ALDH7A1-goa.tsv` does not contain it — the
 QuickGO gap documented above — even though `ALDH7A1-uniprot.txt:631` in the same
 folder does. The GO release does carry
 `ALDH7A1 · GO:1905750 · IDA · PMID:31492851`, and the review already discusses
@@ -246,6 +246,19 @@ being obsoleted, and the review's existing reasoning about PMID:31492851 is the
 right place to decide whether `GO:2001136` belongs. Eight ortholog ISS/ISO rows
 (zebrafish, rat, mouse, bovine, *Xenopus*, …) hang off this one human
 annotation.
+
+**The gap is in the fetch path, not in the file's age.** `ALDH7A1-goa.tsv` is
+not stale: its own rows exclude that reading, since `:2` carries the GOA `DATE`
+`20260706`, so the file was fetched on or after 2026-07-06. The rows that settle
+it are the internal control. `:19` (`GO:0000139` Golgi membrane) and `:23`
+(`GO:0005886` plasma membrane) are both `UniProt` `EXP` from PMID:31492851, and
+both are **present**; the `GO:1905750` IDA from the same paper, asserted by the
+same group, is **absent**. Same paper, same asserting group, same aspect of the
+same fetch — so what distinguishes the missing row is the term, not the date.
+The `*-uniprot.txt` vs `*-goa.tsv` comparison alone would not license that
+conclusion: on its own it is equally consistent with the two files having been
+fetched at different times. The control is what localises the loss to the
+QuickGO fetch path specifically.
 
 **How the row gets added matters.** It cannot simply be hand-written into
 `existing_annotations`: `validation/validator.py` raises a blocking
@@ -404,9 +417,11 @@ Confirm accessions with `just fetch-gene <organism> <gene>` before starting.
    `DR   GO;` sweep described above to size the gap, then report the
    QuickGO-invisible rows (mouse `Mfsd8`, human ALDH7A1) upstream and fix the
    fetch path so `ALDH7A1-goa.tsv` carries its GO:1905750 IDA. The review row
-   follows from the GOA file, not ahead of it. That gap is a data-freshness
-   problem in this repo's own fetch path and is worth fixing whichever way the
-   ticket goes.
+   follows from the GOA file, not ahead of it. Note that re-fetching is a check,
+   not the remedy: the ALDH7A1 control rows above show the loss is term-specific
+   within a single fetch, so a fresh fetch that still drops `GO:1905750` is the
+   expected outcome and the fetch path itself is what needs fixing. Worth doing
+   whichever way the ticket goes.
 5. **Consider commenting on go-ontology#31237** with the LMTK-family observation
    above — three paralogs, one biology, three terms, two of which are already on
    the surviving side of the merge. If posting it, say plainly that LMTK1's
