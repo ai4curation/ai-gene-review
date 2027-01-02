@@ -97,3 +97,45 @@ annotation, because the row it replaces is no longer in the snapshot, so the
 chaperone activity would otherwise have no live molecular-function route on
 EGD1. A future re-review should not "fix" either gene toward the other without
 deciding that question for both.
+
+## 2027-01-02 PR #3747 review follow-up: cytoplasm rows and missing supporting text
+
+Addresses the first two bullets of the 2026-12-14 pre-review on head `bce478`.
+
+**Cytosol excerpt.** The `GO:0005829` row's only quote was the PMID:10219998 result that
+NAC binds ribosomes via its beta subunits, which establishes the association but never
+names the compartment. The row now leads with the Falcon report's explicit statement
+[source: file:yeast/EGD1/EGD1-deep-research-falcon.md "**NAC is present on cytosolic ribosomes and on ribosomes associated with mitochondria**"]
+and keeps the PMID:10219998 result for the ribosome-binding half, with the division
+spelled out in the `reason`.
+
+**Cytoplasm rows.** Both `GO:0005737` rows were `ACCEPT` alongside that accepted cytosol
+row. Since GO places cytosol under cytoplasm, the broader term adds nothing once cytosol
+is asserted, so both are now `KEEP_AS_NON_CORE`. Neither is refined: the electronic row
+maps from the UniProt subcellular-location vocabulary and stops at cytoplasm by
+construction, and the direct row rests on PMID:10219998, which does not name the
+compartment. The direct row also gains that paper's quote, which it previously lacked.
+
+The reviewer asked for `TOO_GENERAL`, which is the correct action. It cannot be written
+on this branch: the merge base predates that value and the `ActionEnum` here is `ACCEPT`,
+`KEEP_AS_NON_CORE`, `REMOVE`, `MODIFY`, `MARK_AS_OVER_ANNOTATED`, `UNDECIDED`, `PENDING`,
+`NEW`. Each `reason` records `TOO_GENERAL` as intended so the rows can be relabelled in
+one pass.
+
+**All five unsupported rows now carry quotes.**
+
+- The ARBA `GO:0005854` row and the IDA `GO:0005854` row are both anchored on the
+  primary characterization naming EGD1 as a subunit gene
+  [source: PMID:10219998 "The three subunits of the nascent polypeptide-associated complex (alpha, beta1, beta3) in Saccharomyces cerevisiae are encoded by three genes (EGD2, EGD1, BTT1)"].
+  The ARBA `reason` now says the membership comes from that paper and not from the rule,
+  which is an unvetted prediction.
+- Both `GO:0006613` IGI rows cite the targeting result in their own PMID:10518932,
+  together with the sentence recording that the lysates used were depleted of the beta
+  subunits, EGD1 among them.
+- The `GO:0051082` MODIFY row now separates the two kinds of evidence, as asked.
+  PMID:9482879 is a targeting experiment and is quoted as such; the chaperone claim that
+  motivates `GO:0044183` rests on the independent PMID:26618777 result that beta-NAC
+  reduces aggregation and is the only single subunit restoring growth of nacΔssbΔ cells.
+
+**Not done here.** The batch-wide `projects/IBA_REVIEW/rereview-2026-09-20/` report
+changes are outside the shepherd's edit scope.
