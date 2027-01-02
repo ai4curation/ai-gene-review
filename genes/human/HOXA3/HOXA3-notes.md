@@ -10,3 +10,5 @@ Deep research: no provider deep-research file was generated for this batch; this
 
 [source: PMID:25249461 "Hoxa3 was the first Hox gene to be mutated by gene targeting in mice and is required for the development of multiple endoderm and neural crest cell (NCC)-derived structures in the pharyngeal region."]
 
+
+Round-2 review fix: generic UniProt FUNCTION and HPA tissue quotes were stripped from supported_by on rows whose claim they do not address; where no claim-specific quote exists the GO_REF citation stands without supporting_text and the reason carries the argument.
