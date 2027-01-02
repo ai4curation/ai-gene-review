@@ -106,3 +106,12 @@ GO:0031267 and QuickGO resolves both queries to small GTPase binding. The
 negative DIRAS1 assay remains informative, but the broad NOT would conflict
 with HRAS and NRAS binding. Flagged this scope issue for UniProt review.
 Figure checks remain open for PMID:12194967 and PMID:19667065.
+
+## FNIP evidence update
+
+The full text added in #11584 resolves two previously undecided associations.
+In HEK293 cells the authors recovered B-Raf with endogenous FNIP1 (Q8TF40)
+and FNIP2 (Q9P278) and repeated the experiment with tagged FNIPs
+[PMID:27353360, Fig. 2a and Supplementary Fig. 2a](https://pmc.ncbi.nlm.nih.gov/articles/PMC4931344/).
+Hsp90 was present in these complexes, leaving direct BRAF–FNIP contact
+unresolved. Both associations are retained as non-core.
