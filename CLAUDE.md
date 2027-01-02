@@ -1067,6 +1067,24 @@ clears it, and the flagged quotes beside it stay warnings. Follow the record to 
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
 
+**Say why you quote a label, or drop it.** A UniProt label beside real evidence
+is usually noise: drop it when it repeats evidence already cited. When you quote
+one on purpose, say so with `support_role` on the `supported_by` item. The role
+is relative to the annotated term, not to your verdict: `CONSISTENT_WITH` (the
+record agrees with the term, but this is not evidence) or `CONTRADICTS` (the
+quote stands against the term). On a `REMOVE` row, the ARBA line the annotation
+rests on is `CONTRADICTS`, and so is a paper that refutes the term; the paper
+is the evidence for the removal. A declared label quote does not raise the
+per-quote label warnings but is still a label, so it never clears
+`uniprot_quote_label_only_support`. What counts as evidence there, and for the
+compliance score's literature quote, is a `SUPPORTS` item (the default), or a
+`CONTRADICTS` item on a `REMOVE`, `MARK_AS_OVER_ANNOTATED` or `MODIFY` row (a
+sign correction such as positive to negative regulation included);
+`CONSISTENT_WITH` never is. On a `negated: true` (NOT) row the role is still
+relative to the term, so the paper showing the gene lacks the function is
+`CONTRADICTS`, and it counts unless the verdict withdraws the negation (`REMOVE`,
+`MARK_AS_OVER_ANNOTATED`); refining a NOT term with `MODIFY` keeps it. A `DR   GO;` quote stays an error whatever its role.
+
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
 InterPro2GO or PANTHER/PAINT line that produced the row, but does not have to.
