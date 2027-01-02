@@ -3257,6 +3257,32 @@ rules-export *args:
 rules-validate *args:
     uv run ai-gene-review rules-validate "$@"
 
+# Check every module against one organism's whole proteome. DIR holds config.yaml (ProteomeConfig,
+# schema/proteome_check.yaml); results.yaml, module-table.md, curation-leads.yaml and
+# absence_check.yaml are written beside it. Downloads go to .cache/proteome_check/ once.
+# Examples:
+#   just proteome-check projects/PATHWAY_SATISFIABILITY/arath_proteome
+#   just proteome-check projects/PATHWAY_SATISFIABILITY/poptr_proteome --no-search
+[positional-arguments]
+proteome-check dir *args:
+    uv run python -m ai_gene_review.proteome_check evaluate "$@"
+
+# Compare two organisms' proteome checks; writes comparison.yaml in the second folder.
+[positional-arguments]
+proteome-compare first second:
+    uv run python -m ai_gene_review.proteome_check compare "$1" "$2"
+
+# Validate the hand-written inputs of every proteome check.
+validate-proteome-checks:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    schema=src/ai_gene_review/schema/proteome_check.yaml
+    for dir in projects/PATHWAY_SATISFIABILITY/*_proteome; do
+        uv run linkml-validate -s "$schema" -C ProteomeConfig "$dir/config.yaml"
+        [ ! -f "$dir/scope.yaml" ] || uv run linkml-validate -s "$schema" -C ScopeFile "$dir/scope.yaml"
+        [ ! -f "$dir/adjudications.yaml" ] || uv run linkml-validate -s "$schema" -C AdjudicationFile "$dir/adjudications.yaml"
+    done
+
 # Validate curated rules (rules/curated/CR-*.yaml): schema, then semantic checks
 # (anchored condition sets, exclusion-only module conditions, known modules).
 validate-curated-rules:

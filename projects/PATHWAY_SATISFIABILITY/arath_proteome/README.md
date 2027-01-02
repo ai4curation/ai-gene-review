@@ -8,12 +8,14 @@ autolink_gene_symbols: false
 
 [parent project ← Pathway satisfiability](../../PATHWAY_SATISFIABILITY.md)
 
-We evaluated 229 plant-relevant modules against the complete *Arabidopsis thaliana* Col-0 proteome
-(27,636 genes, chloroplast and mitochondrial genomes included), and 820 other modules as controls.
+We evaluated 230 plant-relevant modules against the complete *Arabidopsis thaliana* Col-0 proteome
+(27,636 genes, chloroplast and mitochondrial genomes included), and 888 other modules as controls. The same check now
+runs on [poplar](../poptr_proteome/README.md) from a config file of its own, and
+[comparison.yaml](../poptr_proteome/comparison.yaml) sets the two runs side by side.
 
 ## Result
 
-- **162 of 229 modules pass**: 99 with full support, 63 with weaker support.
+- **163 of 230 modules pass**: 100 with full support, 63 with weaker support.
 - **58 fail.** In 16 the process really is missing from Arabidopsis. In the other 42 the failure does not show
   that a pathway is missing. Mostly the module leaves out the plant version of a step or cannot find the plant protein.
 - **9 cannot be tested**, among them photosynthesis and oxidative phosphorylation, because key steps name no
@@ -21,19 +23,19 @@ We evaluated 229 plant-relevant modules against the complete *Arabidopsis thalia
 - **A failure is a reason to look at the module first.** Of the 83 modules that the
   [Arabidopsis pathway map](../../ARATH/ARATH-pathway-map.yaml) lists as running in Arabidopsis, 6 fail, and none
   of the 6 is evidence that Arabidopsis lacks the pathway.
-- **A pass on a plant module often tells us little.** Of the 51 modules scoped to plants, 48 pass. Only 22 pass when
+- **A pass on a plant module often tells us little.** Of the 51 modules scoped to plants, 48 pass. Only 23 pass when
   the Arabidopsis proteins they name are ignored.
 
-| Scope | Modules | Full support | Unconfirmed | By function only | Not testable | Fail |
+| Scope (group in `results.yaml`) | Modules | Full support | Unconfirmed | By function only | Not testable | Fail |
 |---|--:|--:|--:|--:|--:|--:|
-| Declared for plants | 51 | 42 | 2 | 4 | 2 | 1 |
-| Declared for eukaryotes | 71 | 23 | 19 | 5 | 1 | 23 |
-| No taxon, names plants or Arabidopsis | 38 | 18 | 2 | 11 | 3 | 4 |
-| No taxon, conserved process | 61 | 16 | 8 | 12 | 1 | 24 |
-| Declared for another taxon, but on the Arabidopsis map | 3 | 0 | 0 | 0 | 0 | 3 |
-| Plant outgroups (tobacco, rice, C4, CAM, *Chlamydomonas*) | 5 | 0 | 0 | 0 | 2 | 3 |
-| **Plant run** | **229** | **99** | **31** | **32** | **9** | **58** |
-| Controls (all other modules) | 820 | 63 | 49 | 62 | 42 | 604 |
+| Declared for plants (`LINEAGE_SCOPED`) | 51 | 42 | 2 | 4 | 2 | 1 |
+| Declared for eukaryotes (`EUKARYOTE_SCOPED`) | 72 | 23 | 20 | 5 | 1 | 23 |
+| No taxon, names plants or Arabidopsis (`UNSCOPED_LINEAGE_EVIDENCE`) | 38 | 19 | 2 | 10 | 3 | 4 |
+| No taxon, conserved process (`UNSCOPED_CONSERVED`) | 61 | 16 | 8 | 12 | 1 | 24 |
+| Declared for another taxon, but on the Arabidopsis map (`MAPPED_OTHER_TAXON`) | 3 | 0 | 0 | 0 | 0 | 3 |
+| Plant outgroups, tobacco, rice, C4, CAM, *Chlamydomonas* (`OUTGROUP`) | 5 | 0 | 0 | 0 | 2 | 3 |
+| **Plant run** | **230** | **100** | **32** | **31** | **9** | **58** |
+| Controls (all other modules) | 888 | 73 | 53 | 73 | 47 | 642 |
 
 [module-table.md](module-table.md) lists every module. [adjudications.yaml](adjudications.yaml) gives the reading and
 evidence for every module that fails or cannot be tested.
@@ -44,11 +46,11 @@ evidence for every module that fails or cannot be tested.
 |---|--:|---|
 | Arabidopsis does not run the process | 16 | cilium (4 modules), phagocytosis (4), carnitine shuttle, animal GPCR signalling, 3 outgroups |
 | The Arabidopsis protein exists, the module cannot find it | 13 | ISD11, securin, CDK inhibitor, ND6, SDH4 |
-| The plant uses another route that is not modelled | 9 | thiamine, phosphatidylserine, ubiquinone, nucleoside breakdown |
-| A step from another lineage is required | 9 | antizyme, GCLM, Polo kinase |
-| No Arabidopsis protein is known for the step | 5 | siroheme (precorrin-2 dehydrogenase), dolichol (DHRSX steps) |
-| Nothing found, but the protein is too short to rule out | 5 | human complex I and IV accessory subunits |
-| Col-0 carries an inactive allele | 1 | FRI in vernalization |
+| The plant uses another route that is not modelled (`LINEAGE_ROUTE_NOT_MODELLED`) | 9 | thiamine, phosphatidylserine, ubiquinone, nucleoside breakdown |
+| A step from another lineage is required (`STEP_NOT_UNIVERSAL`) | 9 | antizyme, GCLM, Polo kinase |
+| No Arabidopsis protein is known for the step (`CARRIER_UNKNOWN`) | 5 | siroheme (precorrin-2 dehydrogenase), dolichol (DHRSX steps) |
+| Nothing found, but the protein is too short to rule out (`ABSENCE_UNRESOLVED`) | 5 | human complex I and IV accessory subunits |
+| The reference accession carries an inactive allele (`REFERENCE_NULL_ALLELE`) | 1 | FRI in vernalization |
 
 If the three module-side causes were fixed, 22 of the 42 modules would pass, 2 would become untestable and 18
 would still fail.
@@ -103,9 +105,14 @@ These five were found by reading the weaker passes. The 99 fully supported passe
 - **Gene content does not show use.** C4 and CAM photosynthesis are not blocked by any missing gene. Only untestable
   steps stop them from passing, although Arabidopsis is a C3 plant.
 - **"No family member" is weak evidence of absence.** We searched the proteome again with phmmer for 161 failed steps.
-  Of the 77 in modules whose process Arabidopsis does have, 12 had a reciprocal best hit. UniProt or the literature
-  supplied more, such as securin and GET2, which sequence search cannot find. Not every reciprocal hit is a real
-  carrier, so each one was read.
+  14 had a reciprocal best hit, and counting those as carriers would close 7 of the 58 failures
+  (`closed_by_reciprocal_hits` in [absence_check.yaml](absence_check.yaml)). UniProt or the literature supplied more,
+  such as securin and GET2, which sequence search cannot find. Not every reciprocal hit is a real carrier, so each one
+  was read.
+- **PANTHER keeps accessions UniProt has retired.** 1,977 Arabidopsis genes are classified in PANTHER 19 under an
+  accession that is no longer in the proteome, and another 103 cannot be matched at all. Until this was fixed by
+  looking the genes up by name, those proteins silently lost their families and ortholog rows. The same fault costs
+  poplar 1,926 genes.
 - **The reference proteome needed a repair.** UniProt's `UP000006548` now holds nuclear genes only, although it still
   reports 100% BUSCO. We added the 194 organelle proteins from `UP001984100`. Without them photosynthesis lacks PsaC.
 - **The cut-off for "by function" matters little.** The plant run has 58, 58 and 57 failures at limits of 25, 100
@@ -116,9 +123,17 @@ These five were found by reading the weaker passes. The 99 fully supported passe
 - **Unknown enzymes:** precorrin-2 dehydrogenase (siroheme), and the polyprenol dehydrogenase and dolichal
   reductase steps of dolichol synthesis. These may be real knowledge gaps. One literature search was done for the
   first and none for the others.
-- **At5g61220** is the reciprocal best hit of human ISD11, but GOA has only a "no data" function row for it.
-- **31 modules** pass only through a protein that GOA does not annotate to the step's function. Examples are RID2
-  (the BUD23 methyltransferase), CBF5, TUN (ALG1), MCCA, MCCB, SDH3-1 and SDH3-2. `results.yaml` lists the steps.
+- **31 modules** pass only through a protein that GOA does not annotate to the step's function. Examples are CBF5,
+  MCCA, MCCB, SDH3-1 and SDH3-2. [curation-leads.yaml](curation-leads.yaml) turns these into a queue, one row per
+  step, saying which gene carries it, what GOA says instead, and whether the gene already has a review; 37 of the 43
+  single-gene leads had none.
+- **Five leads have been curated** so far, three of them from this queue:
+  [At5g18200](../../../genes/ARATH/AT5G18200/AT5G18200-ai-review.yaml) (the Leloir false pass below),
+  [At5g61220](../../../genes/ARATH/AT5G61220/AT5G61220-ai-review.yaml) (ISD11, which had only a "no data" function row
+  although the Arabidopsis protein has been assayed), [RID2](../../../genes/ARATH/RID2/RID2-ai-review.yaml) (the BUD23
+  methyltransferase), [TUN](../../../genes/ARATH/TUN/TUN-ai-review.yaml) (ALG1) and, from the poplar run,
+  [GT43B](../../../genes/POPTR/GT43B/GT43B-ai-review.yaml). Between them they remove four wrong InterPro2GO rows,
+  refine six propagated terms, retire one stale "no data" row and add five annotations.
 
 ## Method
 
@@ -129,7 +144,7 @@ an Arabidopsis protein meets one of these tests:
 |---|---|
 | Named | the module names the Arabidopsis protein |
 | Family | the protein is in the step's PANTHER, InterPro, Pfam or NCBIfam family, with any required domain |
-| Ortholog | PANTHER 19 calls it an ortholog of a protein the module names |
+| Ortholog | PANTHER 19 calls it an ortholog of a protein the module names, following renamed accessions |
 | Subfamily | it shares a PANTHER subfamily with a named protein that has no ortholog row |
 | Function | GOA gives it the step's catalytic or transporter activity, and at most 100 genes have that activity |
 
@@ -153,22 +168,23 @@ reason. The 61 conserved ones are a judgement call: most were modelled on human 
 background knowledge that was not checked against a source here, and the ones about cilia, phagocytosis and the
 outgroups have no step-level evidence beyond the missing proteins.
 
-**Snapshot.** GOA of 2026-12-02, PANTHER 19.0, modules at commit `9b5366e151` plus the three fixes above. The first run
-used `4d80d88947` and 787 controls. It counted 404 animal modules from a short list of taxa; the count above uses the
-full lineage.
+**Snapshot.** GOA of 2026-12-02, PANTHER 19.0, modules as of this branch. The first run used `4d80d88947` and 787
+controls. It counted 404 animal modules from a short list of taxa; the counts above use the full lineage. The rise from
+229 to 230 modules and from 820 to 888 controls is new modules on `main`, not a change of method; the verdicts did not
+move when the organism-specific scripts were replaced by the shared package.
 
 ## Reproduce
 
 ```bash
-uv run python projects/PATHWAY_SATISFIABILITY/arath_proteome/proteome_check.py
-uv run --script projects/PATHWAY_SATISFIABILITY/arath_proteome/absence_check.py
+just proteome-check projects/PATHWAY_SATISFIABILITY/arath_proteome
 ```
 
-Each takes under a minute once the source files are in `.cache/arath_proteome/`. The first writes `results.yaml` and
-`module-table.md`, the second `absence_check.yaml`. The curated files are checked with:
+The run takes a few minutes once the source files are in `.cache/proteome_check/`, most of it the phmmer searches for
+the absent steps (`--no-search` skips them). It writes `results.yaml`, `module-table.md`, `curation-leads.yaml` and
+`absence_check.yaml` beside [config.yaml](config.yaml), which names the proteome, the annotation source, the PANTHER
+slug and the curated files. The code is `src/ai_gene_review/proteome_check/`; the hand-written inputs are described by
+`src/ai_gene_review/schema/proteome_check.yaml` and checked with:
 
 ```bash
-S=projects/PATHWAY_SATISFIABILITY/arath_proteome
-uv run linkml-validate -s $S/arath_proteome.schema.yaml -C AdjudicationFile $S/adjudications.yaml
-uv run linkml-validate -s $S/arath_proteome.schema.yaml -C ScopeFile $S/scope.yaml
+just validate-proteome-checks
 ```

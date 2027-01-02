@@ -1,0 +1,197 @@
+id: https://ai4curation.io/ai-gene-review/schema/proteome_check
+name: proteome_check
+title: Whole-proteome module check, curated inputs
+description: >-
+  The hand-written files that steer a whole-proteome check of the modules (ai_gene_review.proteome_check):
+  config.yaml, scope.yaml and adjudications.yaml. Computed output (results.yaml, curation-leads.yaml,
+  absence_check.yaml, comparison.yaml) is not described here.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  pc: https://ai4curation.io/ai-gene-review/proteome_check/
+imports:
+  - linkml:types
+default_prefix: pc
+default_range: string
+
+classes:
+  ProteomeConfig:
+    description: Contents of config.yaml, which names one organism's data sources and curated files.
+    attributes:
+      code:
+        description: UniProt organism mnemonic, also the folder under genes/.
+        required: true
+      taxon:
+        range: TaxonRef
+        inlined: true
+        required: true
+      components:
+        description: UniProt queries whose proteins together make up the proteome.
+        range: ProteomeComponent
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      expected_organelles:
+        description: Organelles whose genomes should be present. The run warns when one contributes no protein.
+        multivalued: true
+      gaf_url:
+        description: GOA annotation file. QuickGO is asked for the whole taxon when this is absent.
+        range: uri
+      panther_slug:
+        description: Organism part of the PANTHER classification file name.
+      orthologs:
+        range: OrthologArchiveEnum
+      locus_pattern:
+        description: >-
+          Regular expression for a gene id among UniProt's gene names. Entries with the same id count as one
+          gene. A capture group selects the part of the id that is kept.
+      locus_prefix:
+        description: Text put in front of the captured part.
+      broad_taxa:
+        description: Lineage taxa too wide to say anything about this organism. Cellular organisms and Eukaryota by default.
+        range: uriorcurie
+        multivalued: true
+      scope_files:
+        description: ScopeFile documents, relative to the repository root. scope.yaml beside the config by default.
+        multivalued: true
+      pathway_map:
+        description: Pathway map that lists modules for this organism, relative to the repository root.
+  TaxonRef:
+    attributes:
+      id:
+        range: uriorcurie
+        required: true
+      label:
+        required: true
+  ProteomeComponent:
+    attributes:
+      proteome:
+        description: UniProt proteome id.
+        pattern: "^UP\\d{9}$"
+        required: true
+      query:
+        description: UniProtKB query that narrows the proteome.
+      name:
+        description: Short name for the cache file, needed when a query is given.
+      organellar:
+        description: True when the proteins are encoded by an organelle genome.
+        range: boolean
+  ScopeFile:
+    description: Contents of scope.yaml.
+    attributes:
+      modules:
+        range: ScopeEntry
+        multivalued: true
+        inlined_as_list: true
+        required: true
+  ScopeEntry:
+    description: One module placed in an organism's run by hand.
+    attributes:
+      module:
+        description: File stem under modules/.
+        required: true
+      group:
+        range: ScopeGroupEnum
+        required: true
+      reason:
+        required: true
+  AdjudicationFile:
+    description: Contents of adjudications.yaml.
+    attributes:
+      adjudications:
+        range: Adjudication
+        multivalued: true
+        inlined_as_list: true
+        required: true
+  Adjudication:
+    description: Why one module got the verdict it did and what would change it.
+    attributes:
+      module:
+        description: File stem under modules/.
+        required: true
+      cause:
+        description: The reading that best explains the module's verdict. Steps can differ.
+        range: CauseEnum
+        required: true
+      summary:
+        required: true
+      steps:
+        description: Readings of single failed steps.
+        range: StepReading
+        multivalued: true
+        inlined_as_list: true
+      suggested_fix:
+        description: A change to the module, or to an annotation, that the evidence supports.
+  StepReading:
+    description: Reading of one failed step.
+    attributes:
+      step:
+        description: Annoton id as reported in results.yaml, without any module prefix.
+        required: true
+      cause:
+        range: CauseEnum
+        required: true
+      carriers:
+        description: Proteins of the organism that do this step or replace it.
+        range: uriorcurie
+        multivalued: true
+      basis:
+        range: BasisEnum
+        multivalued: true
+        required: true
+      sources:
+        description: Publications behind a LITERATURE basis.
+        range: uriorcurie
+        multivalued: true
+      note: {}
+
+enums:
+  OrthologArchiveEnum:
+    permissible_values:
+      RefGenomeOrthologs:
+        description: PANTHER's twelve reference genomes.
+      AllOrthologs:
+        description: Every genome in PANTHER. About 1 GB, streamed once.
+  ScopeGroupEnum:
+    permissible_values:
+      UNSCOPED_LINEAGE_EVIDENCE:
+        description: No declared taxon, but the module text says the pathway runs in the organism's lineage.
+      UNSCOPED_CONSERVED:
+        description: No declared taxon and no mention of the lineage, but the organism has the process.
+      OUTGROUP:
+        description: Biology of related organisms that this one does not run, a specific negative control.
+  CauseEnum:
+    permissible_values:
+      PROCESS_ABSENT:
+        description: The organism does not run the process. The check is right.
+      LINEAGE_ROUTE_NOT_MODELLED:
+        description: The organism runs the process with a different enzyme or route that the module does not model.
+      STEP_NOT_UNIVERSAL:
+        description: >-
+          The module requires a step that belongs to other lineages. The organism has the process without it.
+      CARRIER_MISSED:
+        description: The organism has the protein, but the step's family or exemplar does not reach it.
+      CARRIER_UNKNOWN:
+        description: The process runs in the organism, but the protein that does this step was not found.
+      ABSENCE_UNRESOLVED:
+        description: >-
+          Nothing was found, but the protein is short or fast-evolving, so the search cannot show absence.
+      NO_USABLE_SELECTOR:
+        description: The step names no protein or family, only a function too general to identify a carrier.
+      REFERENCE_NULL_ALLELE:
+        description: The module names the functional allele of another strain or accession. The reference genome carries a null.
+      FALSE_PASS:
+        description: The module passed on support that does not hold.
+  BasisEnum:
+    permissible_values:
+      SEQUENCE_SEARCH:
+        description: absence_check.yaml.
+      UNIPROT:
+        description: Curated text of the UniProt record of a listed carrier.
+      GOA:
+        description: The GO annotation of the organism.
+      LITERATURE:
+        description: The publications listed in sources (abstract read).
+      MODULE_TEXT:
+        description: The module's own notes.
+      BACKGROUND_KNOWLEDGE:
+        description: The adjudicator's general knowledge. Not checked against a source in this pass.
