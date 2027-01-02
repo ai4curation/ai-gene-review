@@ -167,3 +167,16 @@ Requests remain open for inspection of the microscopy panels. The HPA and
 Reactome cytosol records describe a non-core pool before nuclear import.
 The CDK6 snippet from PMID:8114739 is retained as paralog context. CDK4 kinase
 activity is supported by the CDK4 complexes in PMID:11896535.
+
+## 2027-01-02 — FNIP evidence update
+
+The full text of [PMID:27353360](https://pmc.ncbi.nlm.nih.gov/articles/PMC4931344/)
+identifies CDK4 in immunoprecipitates of endogenous FNIP1 (Q8TF40) and FNIP2
+(Q9P278) from HEK293 cells (Fig. 2a). The authors repeated the experiment
+with tagged FNIPs (Supplementary Fig. 2a). CDK4 is a client of Hsp90 in
+these complexes. The experiments do not distinguish direct FNIP binding
+from an association mediated by Hsp90.
+
+This resolves two figure requests and supersedes the earlier tally.
+The 167 generic binding contexts now comprise 57 refinements, 85 non-core
+associations and 25 unresolved interactions.
