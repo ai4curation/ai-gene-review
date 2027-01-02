@@ -1401,8 +1401,8 @@ routine event in the repo into a red X.</p>
   enumerate <code>--allowedTools</code> instead, so the precedent for tightening the other
   five is already in the repo.
 - <strong><code>.github/actions/claude-code-action</code> is a partly-unmanaged agent path.</strong> It
-  is an older composite — <code>npm install -g</code> plus a CBORG endpoint — sitting behind
-  both steps of <code>claude-issue-triage</code>. The manifest and checkout
+  is an older composite (<code>npm install -g</code>) sitting behind the triage and summarize
+  steps of <code>claude-issue-triage</code>. The manifest and checkout
   tests do reach it, but the pinned-SHA, input-vocabulary and central-model
   guards do not: it never calls <code>anthropics/claude-code-action</code>, and it is not in
   <code>agent-config.yaml</code>, so its model and its agent version are uncontrolled.
@@ -1633,6 +1633,12 @@ failed Actions check still needs recovery. GitHub's
 restrict this lane to runs less than 30 days old and below the attempt limit.
 Missing/cancelled reviews, successful runs without a verdict, and expired or
 exhausted failures still need a new dispatch from the tending agent.</p>
+<p>The same job then reruns failed <code>claude-issue-triage</code> runs of open issues, with
+its own budget of the same size: the <code>issues</code> event cannot fire again for an open
+issue. Runs are matched to issues by the workflow's <code>run-name</code>
+(<code>Triage issue #N</code>), so failures from before that name was added are counted
+but not retried; dispatch the workflow with their <code>issue_number</code> instead. A sweep
+narrowed by <code>pr_number</code> leaves issues alone.</p>
 <p>A live dry run exposed an additional global stall in the copied recovery logic:
 <a href="https://github.com/ai4curation/ai-gene-review/actions/runs/32212423440">run 32212423440</a>
 had been marked queued since August 19, with no jobs and no API PR association.
