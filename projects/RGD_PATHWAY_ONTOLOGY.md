@@ -15,30 +15,29 @@ index_group: CROSS_CUTTING
 
 # RGD Pathway Ontology: GO Mappings, GO-CAM Completeness and Module Seeds
 
-**Bottom line:** The Pathway Ontology (PW) from the Rat Genome Database (RGD)
-has 2,703 live terms. It is curated against human, rat and mouse genes, and RGD
-draws 200 of its pathways as interactive diagrams. We are using it three ways.
-First, as a source of PW→GO mappings: 635 PW terms now have at least one
-GO biological-process mapping used for matching, 19 of them from hand curation. Where PW's own definition cites a GO
-term and our lexical match also finds one (397 terms), the two agree on 388.
-Separately, 44 GO ids cited in PW definitions are obsolete and one no longer resolves. Second, as a
-yardstick for GO-CAM completeness. Across the 144 diagram pathways that
-describe normal biology, the median pathway has only 29% of its RGD-curated
-human genes in any human GO-CAM (46% with mouse and rat models included). The
-best single GO-CAM covers a median of 2 genes of a pathway, and only 56 of the 144
-have any human GO-CAM model whose process falls under the mapped GO term. Third, as a source of module seeds. We parsed
-all 200 RGD diagram pages into structured records (3,209 interaction edges,
-1,715 gene links, 651 chemicals, 580 links to other pathways). These were
-triaged against the 888 modules on `main` when the triage last ran (2026-11-26;
-modules merged since are not yet counted). 136 now have a matching module, none
-is left to model, 1 (titanium dioxide nanoparticle response) is left without a module
-by decision, 7 have too few curated genes, and 56 are disease or drug pathways and out
-of scope. The modules derived from RGD diagrams, starting with the pilot
-`srebp_signaling` and continuing through fifteen modelling sets (below; the sixteenth to
-twenty-sixth sets are follow-ups, triage changes and gene reviews, and add no modules),
-cite
-their PW pathways as evidence. 86 modules now cite a PW id as evidence (a count over
-all modules, not only those built from RGD diagrams), and each passes schema and module validation.
+**Bottom line:** The Pathway Ontology (PW) from the Rat Genome Database (RGD) has 2,703
+live terms. It is curated against human, rat and mouse genes, and RGD draws 200 of its
+pathways as interactive diagrams. We are using it three ways. First, as a source of
+PW→GO mappings: 635 PW terms now have at least one GO biological-process mapping used
+for matching, 19 of them from hand curation. Where PW's own definition cites a GO term
+and our lexical match also finds one (397 terms), the two agree on 388. Separately, 44
+GO ids cited in PW definitions are obsolete and one no longer resolves. Second, as a
+yardstick for GO-CAM completeness. Across the 144 diagram pathways that describe normal
+biology, the median pathway has only 29% of its RGD-curated human genes in any human
+GO-CAM (46% with mouse and rat models included). The best single GO-CAM covers a median
+of 2 genes of a pathway, and only 56 of the 144 have any human GO-CAM model whose
+process falls under the mapped GO term. Third, as a source of module seeds. We parsed
+all 200 RGD diagram pages into structured records (3,209 interaction edges, 1,715 gene
+links, 651 chemicals, 580 links to other pathways). These were triaged against the 888
+modules on `main` when the triage last ran (2026-11-26; modules merged since are not yet
+counted). 136 now have a matching module, none is left to model, 1 (titanium dioxide
+nanoparticle response) is left without a module by decision, 7 have too few curated
+genes, and 56 are disease or drug pathways and out of scope. The modules derived from
+RGD diagrams, starting with the pilot `srebp_signaling` and continuing through fifteen
+modelling sets (below; the sixteenth to twenty-sixth sets are follow-ups, triage changes
+and gene reviews, and add no modules), cite their PW pathways as evidence. 86 modules
+now cite a PW id as evidence (a count over all modules, not only those built from RGD
+diagrams), and each passes schema and module validation.
 
 ## Why this source
 
@@ -1421,8 +1420,7 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
 - 183 rows, of which 30 removed and 14 marked `TOO_GENERAL`. One `NEW` row. Two source
   defects: a `WRONG_TERM` against UniProt on EIF6, where the HAMAP rule MF_03132 carries
   `GO:0003743` (`GO:0043023` proposed, filed as a CHECK at PROBABLE confidence), and a
-  `WRONG_STATEMENT` against GOA_EBI on
-  RIOK3 for `GO:0007059`.
+  `WRONG_STATEMENT` against GOA_EBI on RIOK3 for `GO:0007059`.
 
 ### Twenty-second set: the fibrinolysis core
 
