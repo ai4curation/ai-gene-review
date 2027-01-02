@@ -160,3 +160,20 @@ Chirasani et al. tested a chicken tail fragment and found that the double mutant
 The same study measured load at focal adhesions with a tension sensor in vinculin-null mouse embryonic fibroblasts. The wild-type sensor carried about 2.5 pN, compared with 1.3 pN for the double-mutant sensor. This assay measured force across the sensor. The inference about the lifetime of the mutant bond comes from the model. [source: PMID:38097542 "Constructs encoding single and double DAFS Vcn variants tagged with the FP mVenus (VcnVenus) were created and transiently expressed in Vcn−/− mouse embryonic fibroblasts (MEFs)."] (Results and Figure 6) [source: PMID:38097542 "To determine whether DAFS variants affect the loads experienced by Vcn, Vcn tension sensors (VcnTSs) harboring none, one or both DAFS variants were created and transiently expressed in Vcn−/− MEFs."] [source: PMID:38097542 "VcnTS supports significant tension (~2.5 pN), indicated by the reduced FRET efficiency (~20%), as expected."] [source: PMID:38097542 "Remarkably, with the successive inclusion of DAFS variants, FRET efficiency increases, indicating that Vcn load was reduced at FAs, with a minimal load of 1.3 pN for VcnTS E1015A-E1021A (Fig. 6c–o)."]
 
 GO:0051015 already captures the filament-binding activity. The force measurements refine its mechanism. In an exact-term QuickGO comparison, human ACTN1 carries GO:0051015 by IDA and human TLN1 carries it by IEA. The talin–vinculin module already describes recruitment of vinculin to stretched talin and reinforcement of actin anchoring.
+
+## Does platelet vinculin bind β-dystroglycan directly?
+
+UniProt curated reciprocal binding annotations for human VCL and DAG1 from the
+same paper. Those records identify the intended pair. The abstract of Cerecedo
+et al. describes immunoprecipitation, energy transfer and microscopy in adherent
+human platelets, but does not say which assay tested that pair. The public
+full-text fetch did not recover the figures [PMID:18341635].
+
+Thompson et al. identified vinexin as a dystroglycan partner in an SH3-domain
+screen and reported that it can link dystroglycan to vinculin in myoblasts
+[PMID:20016072]. The vinculin–vinexin interaction itself was mapped to the
+proline-rich region of vinculin and two SH3 domains of vinexin [PMID:9885244].
+A shared complex could therefore explain a platelet pull-down if the two
+proteins were recovered together. Whether the platelet data independently
+support direct contact remains open. The GO:0002162 row requests the original
+panel, the protein pair tested and the relevant controls.

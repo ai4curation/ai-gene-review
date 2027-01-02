@@ -1,0 +1,5 @@
+# Endomucin annotation records
+
+On 1 January 2027, an exact gene-product search for human Q9ULC0 in QuickGO returned three located_in IEA rows from GO_REF:0000044, for GO:0005576, GO:0005886 and GO:0016020. The tracked EMCN-goa.tsv contains the same three rows. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q9ULC0)
+
+The PANTHER snapshot dated 31 July 2026 names MGI:MGI:1891716 as its seed for GO:0009986, GO:0120239 and GO:1904995. An independent comparison on 1 January 2027 found no row to any of those exact terms among the 14 MGI GAF records with column 2 equal to MGI:1891716, or among the QuickGO records for mouse UniProtKB:Q9R0H2. The GAF includes a GO:0016020 TAS citing PMID:9864158. The experimental citation behind each exact PAINT seed could not be recovered from those two exports. [GO Consortium MGI GAF](https://current.geneontology.org/annotations/mgi.gaf.gz) · [Mouse QuickGO annotations](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=Q9R0H2)
