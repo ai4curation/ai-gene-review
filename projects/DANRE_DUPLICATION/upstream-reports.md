@@ -48,8 +48,10 @@ line this page draws, and it is why only the second kind is exportable.
 ## 1. PTHR21292 classifies the zebrafish EXOC3L2 co-orthologs with TNFAIP2
 
 **Records.** Subfamily assignments `PTHR21292:SF18` for exoc3l2a (A0A8N7TEH3) and
-`PTHR21292:SF17` for exoc3l2b (A0A8M9QG43), both named after tumor necrosis factor
-alpha-induced protein 2; human EXOC3L2 is in `PTHR21292:SF7`. Our reviews:
+`PTHR21292:SF17` for exoc3l2b (A0A8M9Q5H9, the current UniProt entry for the gene; the
+accession in the PANTHER tree, A0A8M3B147, has since been deleted from UniProt), both named
+after tumor necrosis factor alpha-induced protein 2; human EXOC3L2 is in `PTHR21292:SF7`.
+Our reviews:
 [`exoc3l2a`](../../genes/DANRE/exoc3l2a/exoc3l2a-ai-review.yaml),
 [`exoc3l2b`](../../genes/DANRE/exoc3l2b/exoc3l2b-ai-review.yaml); pair page
 [exoc3l2a / exoc3l2b](pairs/exoc3l2a_exoc3l2b/exoc3l2a_exoc3l2b.md).
@@ -81,7 +83,7 @@ ortholog call and the node that the SNARE-binding IBA descends from.
 
 **Records.** Subfamily assignment `PTHR14167:SF68` ("DREBRIN-LIKE PROTEIN-RELATED") for every
 *sh3glb2a* UniProt entry, including the reviewed A0A8M1N8K5, against `PTHR14167:SF106`
-("ENDOPHILIN-B2 ISOFORM X1") for *sh3glb2b* (A0A8M3AWU3). Our reviews:
+("ENDOPHILIN-B2 ISOFORM X1") for *sh3glb2b* (A0A8M9Q303). Our reviews:
 [`sh3glb2a`](../../genes/DANRE/sh3glb2a/sh3glb2a-ai-review.yaml),
 [`sh3glb2b`](../../genes/DANRE/sh3glb2b/sh3glb2b-ai-review.yaml); pair page
 [sh3glb2a / sh3glb2b](pairs/sh3glb2a_sh3glb2b/sh3glb2a_sh3glb2b.md).
@@ -131,8 +133,12 @@ needs changing on this account.
 ## 4. `AllParalogs` places the myh10-myh14 duplication on the teleost branch
 
 **Record.** Zebrafish *myh10* (A0A8M3BA62) - *myh14* (A0A8M3AQG4) paralogy, family PTHR45615
-(MYOSIN HEAVY CHAIN, NON-MUSCLE), on branch `Neopterygii|Teleostei`. Sample 13 in
-[`random_sample.tsv`](random_sample.tsv).
+(MYOSIN HEAVY CHAIN, NON-MUSCLE), on branch `Neopterygii|Teleostei`. Transcribed into
+[`panther_tgd_pairs.tsv`](panther_tgd_pairs.tsv) and drawn as sample 13 in
+[`random_sample.tsv`](random_sample.tsv). The branch and both accessions above are PANTHER's
+own, from the pairs file; the sample row instead lists A0A8M2B482 for *myh14*, which is the
+sibling UniProt entry that `scripts/sample_pairs.py` selects as the gene's best-annotated
+accession, and it is the sample row that carries the Compara level below.
 
 **Problem.** As for item 3: MYH10 and MYH14 are separate non-muscle myosin heavy-chain genes
 that both exist in human, so the zebrafish pair is not an ohnolog pair. PANTHER lists both
