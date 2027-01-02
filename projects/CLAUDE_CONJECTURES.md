@@ -1,9 +1,10 @@
 ---
 title: "Claude Conjectures as Curation Leads"
-description: Machine-generated conjectures taken up as curation leads, and a register of what the annotation record could and could not settle about each
+description: "Machine-generated conjectures taken up as curation leads: a triage of the catalog, and a register of what the annotation record could and could not settle about each"
 index_group: CROSS_CUTTING
 maturity: SCOPING
-tags: [EVALUATION]
+tags: [EVALUATION, PIPELINE]
+autolink_exclude: [dnaE]
 ---
 
 # Claude Conjectures as Curation Leads
@@ -21,6 +22,39 @@ PANTHER placements, pathway modules. Those two layers answer different
 questions, and the annotation layer very often cannot settle the conjecture
 itself. Saying so explicitly, in the review and in this register, is the point
 of the exercise.
+
+This catalog was taken up because it is the first large external source of
+*candidate* gene functions aimed squarely at the gap AIGR already tracks -
+orphan enzymes, pseudoenzymes, dark molecular function, propagated annotations
+that overstate what is known. Several conjectures are, in AIGR terms, already
+written as a `knowledge_gaps` entry plus a proposed resolution.
+
+## What the catalog is, and how far it can be trusted
+
+Per the site's own description, conjectures are "made by Anthropic's molecular
+biology team and teams of Claude agents searching public scientific data", and
+each "is well supported by evidence and has been refined by our scientists, but
+hasn't been peer reviewed or confirmed by experiment. Some will undoubtedly
+prove false; others may already be known to scientists." The lifecycle is
+**Lead** → **Conjecture** (at least one Anthropic scientist thinks it worth
+testing) → **Finding** (direct experimental support; refuting results also
+count). Page text and figures are AI-generated and revised by scientists.
+Anthropic offers grants per conjecture to groups that take one up.
+
+**Therefore, a conjecture page is not literature.** The same rule that applies
+to our own deep-research files applies here: cite the paper or database record a
+conjecture points to, never the conjecture page, in any `supported_by`
+`supporting_text`. A conjecture may motivate a `suggested_experiments` entry, a
+`knowledge_gaps` entry, or a `suggested_questions` entry; it may not by itself
+support an `ACCEPT`, a `NEW` row, or a core function. Where a conjecture is
+useful as a *record of what a source says*, the right place for it is a
+`reference_review` note or the gene's notes file, with the URL and the catalog
+id.
+
+A second caution, specific to the `NEW` action: many conjectures are exactly the
+shape that our own rules warn about — "every other participant has this term and
+my gene does not". The comparator check in the repo-level instructions still
+governs, and a conjecture's confidence is not a substitute for it.
 
 ## What a conjecture is good for
 
@@ -204,6 +238,378 @@ inside the commit fixing the previous instance. It is recorded in the gene's
 append-only history records rather than here, where the next curator on GPR139
 will meet it.
 
+### 3. The *E. coli* `ebg` locus and its orphan substrate
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/32](https://conjectures.claude.com/genome-gazing/32) |
+| **Claim** | The natural substrate of Ebg, the second beta-galactosidase of *E. coli*, may be galactosyl-hydroxylysine released from collagen: YgjK strips the glucose in the periplasm, YgjI imports the remainder, EbgAC cleaves it in the cytoplasm |
+| **Taken up** | 2026-12 |
+| **Maturity** | `ebgA` and `ygjK` merged; `ebgC` and `ygjI` in review. Substrate claim untested |
+
+**Adjudicated.** The annotation record of the locus, which no one had re-read.
+`ebgA` and `ygjK` were reviewed in #8870; `ebgC` and `ygjI` follow in a separate
+PR. The substantive finding is on `ebgA`: `GO:0005990` lactose catabolic process,
+an IBA propagated from LacZ at the family root, contradicts the literature the
+gene is famous for. The wild-type enzyme is a feeble lactase, and lactose
+utilisation by *ebg* requires two substitutions in the enzyme plus an `ebgR`
+inducer-specificity mutation, so the row was marked as an over-annotation while
+the beta-galactosidase chemistry from the same node was kept. On `ygjK` the
+trehalase rows were marked over-annotated and the trehalose process rows removed:
+the measured preference is for the alpha-1,3 linkage of nigerose, and trehalase
+is a different reaction. `ebgC` carries a `NEW` `part_of` row for `GO:0009341`,
+the alpha4beta4 complex the gene exists to form, which was unannotated.
+
+**Left open.** Everything the conjecture is about. Whether
+galactosyl-hydroxylysine is Ebg's natural substrate; whether YgjK acts on the
+collagen glycan; what YgjI transports. The substrate of wild-type Ebg has been
+unknown since 1973 and no annotation asserts one now: the proposal is recorded as
+a `knowledge_gaps` entry and a `suggested_experiments` entry, and **no module was
+created**, because a module asserts a mechanism and this one rests on a single
+unreplicated run that the catalog itself says does not establish the substrate.
+
+**Side effects.** A PDB assembly survey of P42592, written for the `ygjK` review,
+bears on the one row the merged review left open. `GO:1902687` glucosidase
+complex rests on Complex Portal CPX-2947, which records a homodimer; the merged
+review accepted it with an **open `full_text_request`** asking for the oligomeric
+state. Of the eight X-ray entries of full-length YgjK, seven have a **monomeric**
+biological assembly, six with author and software in agreement; the only dimer is
+3D3I, the structure CPX-2947 cites, whose author-defined assembly is dimeric while
+PISA returns two separate monomers. That is a lead, not a verdict, and is listed
+under [In flight](#in-flight) rather than applied here. A second finding, also not
+yet filed: the definition of `GO:0009341` states that in *E. coli* the complex is
+a homotetramer, which is true of LacZ and false of the Ebg heterooctamer.
+
+### 4. ERFAD / FOXRED2 selective tryptophan bromination
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/292](https://conjectures.claude.com/genome-gazing/292) |
+| **Claim** | Human ERFAD / FOXRED2 (Q8IWF2), a flavoprotein known for ER-associated degradation, may selectively brominate tryptophan |
+| **Taken up** | 2026-12 |
+| **Maturity** | Reviews merged (#8862, #9076); halogenase claim neither supported nor annotated |
+
+**Adjudicated.** The sixteen GOA rows on Q8IWF2. Eight bare `GO:0005515`
+protein-binding rows removed under the protein-binding policy; `GO:0004497`
+monooxygenase activity marked over-annotated; the FAD-binding, ER-lumen and ERAD
+rows accepted. **No halogenase term was proposed and no `proposed_new_terms`
+entry written**: a conjecture is not evidence for a `NEW` row, and the activity
+here is dark rather than merely unnamed. `genes/AMPQE/A0A1X7V7N8`, the
+*Amphimedon queenslandica* member of the same PANTHER subfamily, was reviewed as
+an audit of one TreeGrafter graft.
+
+**Left open.** Whether FOXRED2 halogenates anything. There is no enzymology on
+the human protein, and no characterised relative acts on tryptophan.
+
+**Correction, and it runs the other way.** The first review argued *against*
+halogenase activity from a motif scan: FOXRED2 lacks the `WxWxIP` box that RebH
+and PrnA carry. That argument was withdrawn in #9076. [PMID:41506867]
+characterises OroF, from the sponge *Axinella corrugata*, as an FAD-dependent
+pyrrole dibrominase, places it in "the endoplasmic reticulum flavoprotein
+associated with degradation- (ERFAD)-like family" at 43% identity to human ERFAD,
+and records that it "lacks the conserved halide-binding motifs characteristic of
+this enzyme class". A demonstrated halogenase in FOXRED2's own family fails the
+same test FOXRED2 fails, so the test cannot detect this family's halogenases and
+the negative result is uninformative rather than contrary evidence. The homology
+line is **stronger** than the first review recorded, and the conjecture's specific
+claim is still unsupported, because OroF brominates pyrroles. The `PF13738` claim
+was separately adjudicated as true but vacuous: that family spans 35,881 proteins
+across 20,587 taxa, and flavin reductases, monooxygenases and halogenases all
+carry it.
+
+### 5. Cnidarian iGluR relatives as ligand-gated potassium channels
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/271](https://conjectures.claude.com/genome-gazing/271) |
+| **Claim** | Cnidarian relatives of ionotropic glutamate receptors may be ligand-gated potassium channels, most retaining the K+ selectivity filter |
+| **Taken up** | 2026-12 |
+| **Maturity** | Tested and **refuted** (#8929); no wrong-branch molecular function found |
+
+**Adjudicated.** The headline claim, and cleanly. Every cnidarian UniProtKB entry
+cross-referenced to `PTHR18966` was aligned to the Pfam `Lig_chan` profile and
+the filter read from HMM match-state coordinates, with the anchor column
+discovered at run time from four independent references that agree. Of 338
+cnidarian entries from 13 species, 303 have pore coverage, and the complete
+`[ST]xG[YF]G` filter is present in **one** of them (0.3%); the modal pore motif
+is the AMPA/kainate-like `QQGx`. The "dozens of genes per genome" part of the
+claim is correct; "most of which carry the filter" is not. Both real hits are
+*Clytia hemisphaerica*. There is therefore no wrong-branch molecular function to
+correct in this family.
+
+**Left open.** What the two *Clytia* proteins actually do. Neither has been
+assayed, and an iGluR ligand-binding architecture fused to a K+-channel pore is
+worth an experiment whatever the family-level answer.
+
+**The methodological finding is the transferable part.** Scanning whole proteins
+instead of the aligned pore position inflates the count to 26-32% and is not
+merely noisier but wrong: rat and human GluA2 and mouse GluA1 each match
+`[ST].G[YF]G` through an `SKGYG` about 140 residues from the pore, inside the S2
+ligand-binding lobe, whose own motif is `QQGC`. A whole-protein scan scores a
+mammalian AMPA receptor as having a potassium selectivity filter. Any count of a
+functional motif has to be made at the aligned position.
+
+### 6. Vertebrate gene losses: `BRCA1` in spadefoots, `LHB` in lanternfishes
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/229](https://conjectures.claude.com/genome-gazing/229) and [/289](https://conjectures.claude.com/genome-gazing/289) |
+| **Claim** | Spadefoots and mustache toads may have lost `BRCA1`; lanternfishes and three other fish lineages may lack `LHB` |
+| **Taken up** | 2026-12 |
+| **Maturity** | Audited; **no annotation change warranted**, neither review edited |
+
+**Adjudicated.** Both genes were already reviewed here, so the question was
+whether a lineage-specific loss leaves a spurious propagated annotation behind.
+It does not, and the decisive point is the PANTHER family's **leaf set**, not node
+depth: `PTHR13763` has no pelobatoid leaf, and `PTHR11515` has no myctophid,
+muraenolepidid, regalecid, bathysaurid or ipnopid leaf. A clade that lost the gene
+contributes no leaf, so there is no IBA to overturn - and PAINT has no node for
+those clades on which to record an IRD or IKR, so this is not even a PAINT change
+request. That is a sharper answer than the triage anticipated, and it generalises
+across the whole gene-loss tier.
+
+**Left open.** Whether either loss is real. The `LHB` claim is moreover not
+testable this way: Myctophidae has 180,902 annotated genes but no `lhb`, `fshb`,
+`tshb` or `lhcgr` symbol, while the conjecture reports *TSHB* reads present - so
+the query measures annotation coverage, not gene loss.
+
+**Noted, not acted on.** `GO:0070531` BRCA1-A complex is asserted at a Eukaryota
+node spanning both the BRCA1 and BARD1 subfamilies. That is a separate propagation
+question from the one the conjecture raised, and was left for a family review.
+
+## In flight
+
+Work written against a conjecture but not yet merged, so not yet part of a
+register entry. The rule under [Adding an entry](#adding-an-entry) is that a
+register section follows the content it summarises; this is the holding area, and
+each item folds into its entry when the content lands.
+
+- **32 - `ebgC` and `ygjI`.** The two genes of the locus that #8870 did not cover.
+  Reviewed, validating, PR open.
+- **32 - the `ygjK` PDB assembly survey.** Answers the open `full_text_request`
+  on `GO:1902687` in the merged `ygjK` review, and argues the row should be
+  `UNDECIDED` with a `CHECK` query against Complex Portal rather than `ACCEPT`.
+  Also the `GO:0009341` definition correction. Neither is filed yet; both are
+  changes to a merged review and belong in their own PR.
+- **281 - `SRL`.** Reviewed with `functional_isoforms` and one `gene_model_issues`
+  entry, plus two findings beyond the conjecture: UniProt's long isoform sits on
+  the non-reference haplotype, and the GRCh38 homopolymer length is the derived
+  state across primates. Not merged.
+
+## Triage of the catalog
+
+Catalog I ("Genome Gazing", published 2026-12-17) holds 270 entries, of which 4
+had been promoted to *findings* when it was read. Roughly 40 make claims about
+**what a gene product does** and are therefore reviewable with AIGR's existing
+machinery; a further ~60 claim that reference **gene models are wrong** (recoded
+genetic codes, unspliced inserts, read-through stops), which matters as a
+systematic over-annotation risk rather than as per-gene work. The rest concern DNA
+chemistry, genome rearrangement, and physical measurements that AIGR has no
+mechanism for.
+
+The tiers below sort the catalog by the AIGR artifact each lead would produce.
+They were written before any of the register's work was done, and the register is
+where the outcomes live; where the two disagree, the register is right. The
+sorting itself has a known defect, recorded under [What this triage got
+wrong](#what-this-triage-got-wrong).
+
+### Tier 1 — a gene review (or a small gene set) each
+
+These name a specific protein and a specific activity. None of the human or
+*E. coli* genes below is currently in `genes/`.
+
+| # | Conjecture | AIGR artifact |
+|---|---|---|
+| **32** (finding) | The natural substrate of *E. coli* Ebg may be galactosyl-hydroxylysine (Gal-Hyl) from collagen; YgjK strips the glucose periplasmically, YgjI imports Gal-Hyl, Ebg releases galactose | 4 gene reviews - register entry 3. Neither the module nor the `proposed_new_terms` entry anticipated here was created; the entry says why |
+| **292** | Human ERFAD / **FOXRED2** (Q8IWF2), a flavoprotein known for ER-associated degradation, may selectively brominate tryptophan | **Done** - register entry 4 |
+| **281** | A common human frameshift allele reduces and shortens long-form **sarcalumenin** (`SRL`) | Gene review + `functional_isoforms` + a `gene_model_issues` entry. Written, not merged - see [In flight](#in-flight) |
+| **322** | **MITD1**, an ESCRT-III-binding cytokinesis protein, may promote motif-specific mRNA excision | Gene review; the catalog itself rests this on a single knockdown, so `UNDECIDED` plus `suggested_experiments` is the honest action |
+| **25** | The "noncoding" RNA **LINC03112** may encode a 42-residue peptide unchanged from fish to human, upstream of `DHRSX` | `projects/MICROPROTEINS.md` (currently SCOPING; this locus is not in its gene list) — needs the accession-folder convention |
+| **220** | **cXnorep39**, an 89-codon ORF in an X-linked provirus, open in 158/160 primates and translated by human ribosomes | MICROPROTEINS + `projects/TRANSPOSON_DERIVED_ANNOTATIONS.md` |
+
+Conjecture 32 was triaged as the strongest single target: an orphan enzyme
+acquiring a substrate, a three-step pathway that would make a natural module, and
+a repo carrying 606 *E. coli* reviews but none of this locus. It sits at the
+intersection of `ORPHAN_CURATED`, `ENZYME_SPECIFICITY`, `GLYCOBIOLOGY` and
+`VALIDATING_ECOLI_PREDICTIONS`. Reviewing it bore that out in one respect and not
+in the one the conjecture cared about - register entry 3.
+
+### Tier 2 — family reviews and propagation audits
+
+AIGR's distinctive tooling is `just phylo` / `just phylo-family` plus family
+reviews that can say a PAINT node is `TOO_DEEP` or on the `WRONG_NODE`. These
+conjectures are node-placement and wrong-branch-term arguments:
+
+- **271** — Cnidarian relatives of ionotropic glutamate receptors may be
+  **ligand-gated potassium channels** (most retain the K⁺ selectivity filter;
+  47/50 assignable genes map to neurons or mature nematocytes). If so, the
+  molecular-function term propagated across this family is in the wrong branch —
+  a cation-channel term where a potassium-channel term belongs. A clean test of
+  whether our IBA review catches wrong-branch propagation. **Tested and refuted**
+  - register entry 5. There is no wrong-branch molecular function here.
+- **279** — Animal immunity-related GTPases (IRGs) may descend from a family in
+  ≥15 bacterial phyla (≥317 proteins). A direct question about how deep the IBD
+  node should sit; pairs with human `IRGM`/`IRGQ` reviews.
+- **22** — Most shark olfactory receptors may be GPR139-like rather than
+  classical ORs (*being tested by the University of Chicago*) →
+  `projects/GPCR.md`, receptor-family assignment. **Taken up** - register entry 2.
+- **317** — Some bacterial HET domains may cleave NAD⁺ for Thoeris antiphage
+  defense, retaining the TIR catalytic glutamate → family review + an NAD⁺
+  hydrolase MF.
+- **278** — Zorya defense proteins may use ADAR1-like Zα domains to sense viral
+  Z-DNA → left-handed-DNA-binding MF on a bacterial family.
+- **223** — An oomycete/diatom deaminase may contain a relative of the CRISPR
+  sensor CARF, in organisms without CRISPR.
+- **208** — Bacterial membrane proteins and **Orai** are reciprocal best
+  profile-profile matches → does the channel function transfer, or not?
+- **315** — Some bacteria may encode a homolog of **p52**/`GTF2H4`, the TFIIH
+  subunit that anchors XPB.
+- **103** — Algae, protists, ferns and conifers may have **SMC7 and SMC8** plus a
+  kleisin that closes the pair into a ring → new families and a complex;
+  `contributes_to_molecular_function` and `projects/PROTEIN_COMPLEX_FUNCTIONS.md`.
+- **76 / 137 / 145 / 188** — repeat proteins that recognise peptides, RNA or each
+  other through a per-repeat code → family reviews carrying `residue_claims`.
+
+### Tier 3 — gene loss, taxon constraints, and the ortholog conjecture
+
+This is the most AIGR-native cluster, because each conjecture predicts either a
+**PAINT loss** that may not be recorded, or a **GO taxon constraint** that may be
+wrong. The phylo extract already reports `paint_losses_on_path`, and validation
+already warns `kept_under_paint_loss`, so several of these are checkable without
+fetching anything new. Links to `projects/ORTHOLOG_CONJECTURE.md`,
+`projects/PAINT.md`, `projects/IRD_EVIDENCE.md`,
+`projects/HOMOLOGY_PROPAGATION.md`.
+
+Pathway retained where GO says the clade cannot have it:
+
+- **35** — The common ancestor of sponges and cnidarians may have kept the
+  **histidine biosynthesis** pathway (all seven genes in some sponges, corals and
+  jellyfish). *Being tested by Anthropic.* Animals are assumed to have lost this
+  once, at their origin; if the conjecture holds, the taxon constraint on
+  histidine biosynthesis in Metazoa needs revisiting — a feedback-to-resources
+  item, not just a gene review.
+- **36** — Some bdelloid rotifers may make chorismate through a complete
+  **shikimate** pathway encoded in their own genomes (reads linked to flanking
+  rotifer DNA).
+
+Gene absent where orthology would propagate an annotation:
+
+- **273** — Five mouse inner-ear hair-cell genes humans lack (including the
+  kinesin `KIF28`) may have been lost *together*, repeatedly, in porcupines,
+  quolls and two bat lineages — a co-lost set rather than five single losses.
+- **252** — `PDCD1` (PD-1) disrupted in all 124 genotyped Sunda pangolins and in
+  three jerboa species.
+- **14** — Jerboas may lack γδ T cells through loss of the receptor genes.
+- **38** — Hummingbirds may have lost MHC class I presentation *and* CD8 T cells.
+- **229** — Spadefoots and mustache toads may have lost **`BRCA1`**. **Audited;
+  no change warranted** - register entry 6.
+- **289** — Lanternfishes and three other fish lineages may lack **`LHB`**.
+  **Audited; no change warranted, and not testable this way** - register entry 6.
+- **235** — Acariform mites may replicate without **`POLE1`** (absent from 96
+  genomes).
+- **151** — Some Patescibacteria may replicate with a family A polymerase instead
+  of DnaE.
+- **146** — The sole *Conidiobolus coronatus* `POL3` may sit on extrachromosomal
+  DNA.
+
+229 and 289 were taken first, because both genes were already in the corpus with
+GOA in place. The result reshaped the rest of this tier: register entry 6 argues
+that a lineage-specific loss cannot produce a spurious IBA at all, because a clade
+that lost the gene contributes no leaf to the family. Read the rest of this tier
+against that before spending effort on it.
+
+### Tier 4 — recoded genomes as an over-annotation risk register
+
+The `genetic-codes` (44 entries) and much of the `splicing` (43 entries) section
+predict that reference gene models are wrong: stop codons read through, apparent
+frameshifts that are not, quadruplet and quintuplet codons, inserts bypassed by
+the ribosome. Where a lineage has reassigned a codon — **291** (gut Clostridia,
+UAG→Glu, with release factor 1 lost), **193** (*Bacteroidota*, UGA→Gly),
+**199** (small-genome archaea, CAG→Glu), **132** (lake DNA elements, AUA→Leu),
+**86** (*Amoebophrya*-like protists, UAG→Ala) — *every* protein translated from
+that genome under the standard code is wrong, so any GO annotation derived from
+it, and anything propagated out of it, is suspect.
+
+AIGR has the right slots for this (`gene_model_issues` with
+`SUSPECTED`/`CONFIRMED`, and `source_defects` for errors that live in the source
+record), but the useful product here is a **risk register**, not 60 gene reviews:
+a list of taxa whose reference proteomes may be systematically mistranslated,
+cross-referenced against which of our reviews draw IBA/IEA support from them.
+See `projects/GENE_MODEL_ERRORS.md` and `projects/OVER_ANNOTATION_PATTERNS.md`.
+
+Individual cases worth a review each: **20** (amphipod testes, 18 genes spanning
+internal stops), **74** (Symbiodiniaceae retrotransposon, 105 internal stops),
+**222**/**224** (ribosome bypass of unspliced inserts, including translation
+initiation factor IF-1), **2** (*Cladophora* chloroplast photosynthesis genes).
+
+### Also mapped, lower priority
+
+- **13** — Bacteria may *import* the [FeFe]-hydrogenase di-iron cofactor rather
+  than build it (enzyme kept, maturases absent, a putative importer present) →
+  `projects/IRON_SULFUR_CLUSTER_BIOGENESIS.md`; a transporter MF plus a pathway
+  hole.
+- **275** — A U32-family protein may replace an O₂-requiring step of sterol
+  synthesis → `projects/PATHWAY_SATISFIABILITY.md`,
+  `projects/REACTOME_GAP_FILLING.md`.
+- **219** — The nitroplast may import the algal rRNA methyltransferase RlmH,
+  whose gene is missing from all 47 organelle genomes → `projects/ORGANELLES.md`,
+  protein targeting.
+- **166** — Most mosses and some hornworts may have an inflammasome-like module,
+  an NLR-fused caspase cleaving gasdermin → `projects/APOPTOSIS.md`,
+  `projects/INNATE_IMMUNITY.md`; `MARPO` is in `genes/`.
+- **217** — Microbe-induced land-plant proteins may be related to bacterial SLATT
+  antiphage proteins → `ARATH`.
+- **136** — Some bacteria may iodinate specific Trp and Phe residues; pairs with
+  **292** as a second selective-halogenase MF proposal, and is more interesting
+  than when it was triaged: see the correction in register entry 4.
+- **163** — YgiC/YjfC-type spermidine ligases may also modify neighbouring
+  proteins with Gly-Gly-aromatic-Gly tails → two more *E. coli* reviews.
+- **139** — Xylose-extended O-glucosylation of EGF repeats, described only in
+  animals, may occur in acidobacteria → `projects/GLYCOBIOLOGY.md` and the
+  `cazy2go` mappings.
+- **293 / 294 / 295** — Bacterial eukaryote-like tubulin folding without CCT;
+  copepod disulfide-ladder β-hairpins; SRP-independent membrane proteins needing
+  SRP when expressed heterologously. All *being tested by Johns Hopkins
+  University*; closer to protein folding than to GO function, so
+  `projects/STRUCTURE_FUNCTION.md` at most.
+
+### Out of scope
+
+Conjectures about DNA chemistry and modified bases, genome rearrangement and
+programmed DNA elimination, helical periodicity and GC skew, mutation spectra
+(**152**), cell-line provenance (**290**) and physical measurement (**233**) make
+no claim about what a gene product does, and AIGR has no artifact for them.
+
+## What this triage got wrong
+
+Tier 1 was assembled from the catalog without first checking which genes the
+corpus already holds. `FOXRED2` and `TXNDC16` were already reviewed, and `BRCA1`
+and `LHB` were caught only because the conjectures named them. Any future tier
+must be filtered against `genes/*/<SYMBOL>/` before it is written down.
+
+This is the same failure as [the novelty trap](#the-novelty-trap), one level up:
+there the risk is calling a *protein* unannotated without looking; here it was
+calling a *gene* unreviewed without looking. Both are cheap checks skipped
+because the conjecture's framing made the answer feel known.
+
+A second, milder version showed up later: two sessions reviewed `ebgA` and `ygjK`
+from the same conjecture independently, converging on 20 of 21 identical verdicts.
+Duplicated effort, but the convergence is itself informative about how
+reproducible these verdicts are.
+
+## Plan
+
+1. Land the items under [In flight](#in-flight), then fold each into its register
+   entry in a separate status PR.
+2. Review the remaining Tier 1 genes - `MITD1`, `LINC03112` and `cXnorep39`.
+   None was in the corpus when this was written; check again before starting.
+3. Decide whether Tier 3 warrants its own page under
+   `projects/CLAUDE_CONJECTURES/` as a loss/taxon-constraint worklist feeding
+   `ORTHOLOG_CONJECTURE` and `PAINT` - reading it first against register entry 6,
+   which may empty most of the tier.
+4. Build the Tier 4 risk register as a YAML sidecar listing recoded taxa against
+   our reviews that draw support from them.
+
 ## Adding an entry
 
 1. Review the genes the conjecture implicates in the ordinary way. The
@@ -223,3 +629,23 @@ will meet it.
 - `projects/MICROPROTEINS.md` — the folder convention for an entry that is not a
   conventional gene product.
 - `docs/source_defects.md` — how a lost or wrong upstream statement is filed.
+- `projects/ORTHOLOG_CONJECTURE.md`, `projects/PAINT.md` and
+  `projects/HOMOLOGY_PROPAGATION.md` — where the Tier 3 loss questions belong.
+- `projects/OVER_ANNOTATION_PATTERNS.md` — the frame for the Tier 4 register.
+
+## Provenance
+
+Catalog read 2026-12-18 from `https://conjectures.claude.com/` via its
+`data/index.json` (270 conjectures, 1 collection, revision 1797526935) and the
+per-conjecture `data/c/<id>/v<n>/page.json`. Conjecture ids in this page are the
+catalog's own ids; each resolves as
+`https://conjectures.claude.com/genome-gazing/<id>` (the shorter
+`https://conjectures.claude.com/c/<id>` redirects there). `FOXRED2` (Q8IWF2) was confirmed against UniProt
+rather than taken from the conjecture text, as were the accessions of every gene
+in the register. The remaining gene symbols in the tiers are as the catalog states
+them and have **not** been resolved against UniProt or HGNC.
+
+This page merges two independently written drafts: the register and its framing,
+and a triage of the whole catalog. Where they overlapped, the register's account
+was kept. Register entries 3 to 6 summarise work merged in other PRs, written
+from the merged reviews rather than from their authors' own words.
