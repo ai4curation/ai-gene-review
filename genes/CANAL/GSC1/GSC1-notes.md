@@ -32,34 +32,34 @@ not installed. No provider-authored deep-research file was created.
   helices in each product, detected `GSC1` and `GSL1` mRNA in growing yeast-phase
   cells, and connected GSC1 to beta-1,3-glucan synthase biochemically: peptides from
   the purified 210-kDa enzyme mapped to Gsc1 and partial disruption reduced cell-wall
-  beta-glucan [PMID:9209021, "GSC1 is the gene for a subunit of beta-1,3-glucan synthase"].
+  beta-glucan [source: PMID:9209021 "GSC1 is the gene for a subunit of beta-1,3-glucan synthase"].
 - Kurtz et al. isolated spontaneous pneumocandin-resistant C. albicans mutants with
   resistant in vitro glucan synthase activity; the paper predates cloning of
   CaFKS1/GSC1 and is interpreted via Douglas et al.'s subsequent mapping of those
-  semidominant resistant alleles to CaFKS1 [PMID:8757860, "in vitro glucan synthase activity that is more resistant to pneumocandins"; PMID:9371352, "CaFks1p is a target of the echinocandins"].
+  semidominant resistant alleles to CaFKS1 [source: PMID:8757860 "in vitro glucan synthase activity that is more resistant to pneumocandins"] [source: PMID:9371352 "CaFks1p is a target of the echinocandins"].
 - Douglas et al. disrupted CaFKS1 alleles in the spontaneous resistant strains and
   showed that strains CAI4R1, NR2, and NR4 were heterozygous for dominant or
   semidominant resistance mutations at CaFKS1; they also could not inactivate both
-  CaFKS1 alleles [PMID:9371352, "unable to inactivate both alleles at CaFKS1"].
+  CaFKS1 alleles [source: PMID:9371352 "unable to inactivate both alleles at CaFKS1"].
 - Park et al. showed that FKS1 substitutions are necessary and sufficient for reduced
   echinocandin susceptibility in C. albicans and S. cerevisiae, and Garcia-Effron et
   al. tied MICs to kinetic inhibition of mutant C. albicans Fks1 enzymes
-  [PMID:16048935, "substitutions in the Fks1p subunit of GS are sufficient"; PMID:18955538, "mutant 1,3-beta-d-glucan synthase enzymes"].
+  [source: PMID:16048935 "substitutions in the Fks1p subunit of GS are sufficient"] [source: PMID:18955538 "mutant 1,3-beta-d-glucan synthase enzymes"].
 - Xu et al. used the C. albicans fitness test to identify the glucan synthase
   catalytic and regulatory subunits, FKS1 and RHO1, with their cognate inhibitors,
-  caspofungin and ergokonin A [PMID:17604452, "the catalytic subunit (FKS1) and the regulatory subunit (RHO1)"].
+  caspofungin and ergokonin A [source: PMID:17604452 "the catalytic subunit (FKS1) and the regulatory subunit (RHO1)"].
 - Angiolella et al. selected a micafungin-resistant strain with a homozygous
   FKS1/`FSK1` mutation and broader wall/pathogenicity phenotypes; these data are
   mutant drug-resistance phenotypes rather than the wild-type Gsc1 function
-  [PMID:18180350, "CO23 RFK had a homozygous mutation in the FSK1 gene"].
+  [source: PMID:18180350 "CO23 RFK had a homozygous mutation in the FSK1 gene"].
 - Nett et al. showed that Smi1, Rlm1, and Fks1 help produce drug-sequestering biofilm
-  beta-glucan [PMID:21666076, "Smi1p functions in conjunction with Rlm1p and Fks1p"].
+  beta-glucan [source: PMID:21666076 "Smi1p functions in conjunction with Rlm1p and Fks1p"].
 - Cabezón et al. performed C. albicans plasma-membrane proteomics; the cached record
   is abstract-only, but the direct CGD row agrees with Gsc1's predicted topology and
-  the PAINT FKS plasma-membrane node [PMID:19824013, "global picture of the protein composition of the C. albicans plasma membrane"].
+  the PAINT FKS plasma-membrane node [source: PMID:19824013 "global picture of the protein composition of the C. albicans plasma membrane"].
 - Dawson et al. found Gsc1 among proteins enriched in C. albicans extracellular
   vesicles, making EV residence a supported but non-core location for this
-  plasma-membrane synthase [PMID:32363014, "marker candidates with numerous transmembrane domains such as GSC1"].
+  plasma-membrane synthase [source: PMID:32363014 "marker candidates with numerous transmembrane domains such as GSC1"].
 
 ## Review decisions
 

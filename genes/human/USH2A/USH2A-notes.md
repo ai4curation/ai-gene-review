@@ -10,14 +10,14 @@
   isoform 1, displayed). The long isoform carries a huge ectodomain (laminin
   N-terminal, laminin EGF-like, laminin G-like and ~35 fibronectin III repeats), a
   single TM segment, and a short cytoplasmic tail ending in a class-I PDZ-binding
-  motif (DTHL) [PMID:36964137 "both USH2A and ADGRV1 are transmembrane adhesion proteins that form extracellular linkages"].
+  motif (DTHL) [source: PMID:36964137 "both USH2A and ADGRV1 are transmembrane adhesion proteins that form extracellular linkages"].
 - Core function 1 (inner ear): component of the transient ankle links that connect
   the basal regions of stereocilia in DEVELOPING cochlear hair bundles; part of the
   ankle-link/USH2 complex with ADGRV1, WHRN and PDZD7. Ankle links exist only
-  transiently during bundle development in mouse (~P2–P12) [PMID:36964137 "Temporally, they only exist during the P2 to P12 stages during stereociliary development"]
-  and the four proteins form the ankle link complex [PMID:36964137 "WHRN, PDZD7, ADGRV1 and USH2A have been identified to form the so-called ankle link complex (ALC)"].
+  transiently during bundle development in mouse (~P2–P12) [source: PMID:36964137 "Temporally, they only exist during the P2 to P12 stages during stereociliary development"]
+  and the four proteins form the ankle link complex [source: PMID:36964137 "WHRN, PDZD7, ADGRV1 and USH2A have been identified to form the so-called ankle link complex (ALC)"].
   Assembly is driven by PDZ/PBM multivalent interactions and liquid–liquid phase
-  separation [PMID:36964137 "WHRN and PDZD7 orchestrate ADGRV1 and USH2A to assemble the ALC through liquid-liquid phase separation (LLPS)"].
+  separation [source: PMID:36964137 "WHRN and PDZD7 orchestrate ADGRV1 and USH2A to assemble the ALC through liquid-liquid phase separation (LLPS)"].
 - Core function 2 (retina): the long isoform localizes to the periciliary membrane
   compartment of the photoreceptor apical inner segment, surrounding the connecting
   cilium, as part of the same USH2 complex; loss causes retinitis pigmentosa, i.e.
@@ -25,19 +25,19 @@
   human IMP from USH2A patients, e.g. 2314delG [PMID:10090909 title]).
 - USH2 quaternary complex biochemistry: WHRN and PDZD7 are both required to
   assemble USH2A and GPR98/ADGRV1 into a quaternary complex; WHRN preferentially
-  binds USH2A [PMID:25406310 "both WHRN and PDZD7 are required for the complex formation with USH2A and GPR98. In this USH2 quaternary complex, WHRN prefers to bind to USH2A"].
+  binds USH2A [source: PMID:25406310 "both WHRN and PDZD7 are required for the complex formation with USH2A and GPR98. In this USH2 quaternary complex, WHRN prefers to bind to USH2A"].
 - PDZ-scaffold binding by the cytoplasmic tail: whirlin directly associates with
-  USH2A isoform b [PMID:16434480 "whirlin directly associates with USH2A isoform b and VLGR1b"];
+  USH2A isoform b [source: PMID:16434480 "whirlin directly associates with USH2A isoform b and VLGR1b"];
   PDZD7 PDZ1/PDZ2 co-immunoprecipitate with USH2A and the interaction requires the
-  C-terminal PDZ-binding motif [PMID:20440071 "the first and second PDZ domains of PDZD7 interact with USH2A by coimmunoprecipitation studies"; "A truncated version of USH2A without the C-terminal PDZ-binding motif showed reduced interaction"].
+  C-terminal PDZ-binding motif [source: PMID:20440071 "the first and second PDZ domains of PDZD7 interact with USH2A by coimmunoprecipitation studies"] [source: PMID:20440071 "A truncated version of USH2A without the C-terminal PDZ-binding motif showed reduced interaction"].
   These IPI "protein binding" annotations are better captured as GO:0030165 PDZ
   domain binding.
 - Basement membrane pool (largely the short secreted isoform A): usherin was
   originally described as a basement membrane protein of many epithelia and of
-  Bruch's membrane [PMID:12433396 "Usherin is a basement membrane protein encoded by the USH2A gene"],
+  Bruch's membrane [source: PMID:12433396 "Usherin is a basement membrane protein encoded by the USH2A gene"],
   and its laminin EGF (LE) domain binds the 7S domain of collagen IV with 1:1
   stoichiometry; USH2A missense mutations in LE loop b abolish binding
-  [PMID:14676276 "binding occurs between the LE domain of usherin and the 7S domain of type IV collagen"].
+  [source: PMID:14676276 "binding occurs between the LE domain of usherin and the 7S domain of type IV collagen"].
   The matrisome proteomics resource lists usherin among ECM/basement-membrane
   glycoproteins (HDA, PMID:22159717; USH2A itself is only in the supplementary
   matrisome lists, not the cached body text). I treat the basement-membrane /
@@ -94,7 +94,7 @@
   "cytoplasm" carries no functional information for this protein.
 - GO:0043025 neuronal cell body, GO:0043195 terminal bouton (ISS colocalizes_with)
   → KEEP_AS_NON_CORE: derived from van Wijk 2006-era synaptic colocalization
-  [PMID:16434480 "These proteins co-localize with whirlin at the synaptic regions of both photoreceptor cells and outer hair cells in the cochlea"];
+  [source: PMID:16434480 "These proteins co-localize with whirlin at the synaptic regions of both photoreceptor cells and outer hair cells in the cochlea"];
   later KO-validated localization studies of the mouse USH2 complex concentrate on
   ankle links and the periciliary membrane, so the synaptic pool is kept but not
   treated as core.

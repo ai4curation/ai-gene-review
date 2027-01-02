@@ -9,7 +9,7 @@
   transcription-regulation rows were refined to the specific AP-1/Pol II terms.
 - **MEN1/MAPK10 regulation.** The structural menin paper shows that JunD residues 27-47 form the
   menin-binding motif and that menin binds JunD and blocks JNK-induced phosphorylation
-  [PMID:22327296, "Menin also interacts with JunD by directly binding to its N-terminus"]. MEN1 protein
+  [source: PMID:22327296 "Menin also interacts with JunD by directly binding to its N-terminus"]. MEN1 protein
   binding was therefore refined to `GO:0001221` transcription coregulator binding, MAPK10 binding was
   refined to `GO:0051019`, and the row asserting JUND itself has RNA polymerase II repressor activity
   was removed.
@@ -21,7 +21,7 @@
   transcription-factor activity child `GO:0000981`, while rodent stress-response transfers no longer
   cite the generic JUND AP-1-site sentence as positive support. The core-function prose now
   distinguishes JunD from JUN/JUNB by explicitly including MEN1-dependent restraint of JunD-mediated
-  transcription [PMID:9989505, "Menin repressed transcriptional activation mediated by JunD"] while
+  transcription [source: PMID:9989505 "Menin repressed transcriptional activation mediated by JunD"] while
   keeping direct AP-1 DNA binding and Pol II transcriptional regulation as its molecular core.
 - **Chromatin support.** The legacy PMID:1903194 chromatin TAS row is retained as part of JunD's direct
   AP-1 DNA-regulatory mechanism, but its reason now states that the cached abstract supports AP-1-site

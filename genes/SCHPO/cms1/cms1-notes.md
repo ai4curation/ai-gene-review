@@ -60,20 +60,15 @@ about *S. cerevisiae* Cms1 (no *S. pombe* data — grep found 0 "pombe" mentions
 
 Key verbatim-supported facts about *S. cerevisiae* Cms1:
 - It is a bona fide **90S pre-ribosome (small subunit processome) assembly factor**:
-  [PMID:36417864 "CMS1 encodes a poorly characterized but conserved protein (human homolog CMSS1; Figure S2A)
-  that was initially found as a high-copy suppressor of MCM10 (Wang and Wu, 2001). However, based on other
-  analyses, it was implicated in 90S ribosome biogenesis"].
+  [source: PMID:36417864 "CMS1 encodes a poorly characterized but conserved protein (human homolog CMSS1; Figure S2A) that was initially found as a high-copy suppressor of MCM10 (Wang and Wu, 2001). However, based on other analyses, it was implicated in 90S ribosome biogenesis"].
 - It is **conserved** with a human homolog CMSS1:
-  [PMID:36417864 "Notably, both a human Cms1 (CMSS1; Figure S2A) and an snR83 homolog (called ACA4) exist"].
+  [source: PMID:36417864 "Notably, both a human Cms1 (CMSS1; Figure S2A) and an snR83 homolog (called ACA4) exist"].
 - It is **nonessential**:
-  [PMID:36417864 "... vulnerable mutations in Noc4 module subunits or in the Bms1-Rcl1 heterodimer can be
-  suppressed by disrupting CMS1 or NOP6, which both are nonessential factors implicated in the early 90S
-  assembly pathway"].
+  [source: PMID:36417864 "... vulnerable mutations in Noc4 module subunits or in the Bms1-Rcl1 heterodimer can be suppressed by disrupting CMS1 or NOP6, which both are nonessential factors implicated in the early 90S assembly pathway"].
 - It localizes to the 18S rRNA 3' major domain of an early 90S carrying the H/ACA snoRNA snR83 and
   coordinates local assembly with timely snR83 release (abstract).
 - Proposed molecular activity is speculative/inactive-helicase-based RNA binding, NOT demonstrated:
-  [PMID:36417864 "Via its inactive helicase domain, Cms1 might exert a specific RNA-binding activity toward
-  the H32-34 region of the 3′-major domain, thereby competing with Enp1-Rrp12 binding at a related site"].
+  [source: PMID:36417864 "Via its inactive helicase domain, Cms1 might exert a specific RNA-binding activity toward the H32-34 region of the 3′-major domain, thereby competing with Enp1-Rrp12 binding at a related site"].
   Note the hedging ("inactive helicase domain", "might exert") — no catalytic activity; MF remains open.
 
 ## KNOWN vs NOT-known for *S. pombe* cms1

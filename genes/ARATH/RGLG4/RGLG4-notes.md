@@ -17,11 +17,10 @@ record and the PANTHER/PAINT family files.
 ### Literature directly on RGLG4
 
 - PMID:22898498 (Zhang et al. 2012, abstract only in cache). In vitro E3 activity for
-  both RGLG3 and RGLG4 ["Both RGLG3 and RGLG4 possessed ubiquitin ligase activities"];
+  both RGLG3 and RGLG4 [source: PMID:22898498 "Both RGLG3 and RGLG4 possessed ubiquitin ligase activities"];
   rglg3 rglg4 double mutant attenuates MeJA/coronatine root inhibition, JA-responsive
   gene expression, wound responses and wound-induced JA biosynthesis; the double mutant
-  is resistant to coronatine-producing Pst DC3000 ["rglg3 rglg4 was resistant to the
-  coronatine-secreting pathogen Pseudomonas syringae pv tomato DC3000"]. Authors'
+  is resistant to coronatine-producing Pst DC3000 [source: PMID:22898498 "rglg3 rglg4 was resistant to the coronatine-secreting pathogen Pseudomonas syringae pv tomato DC3000"]. Authors'
   conclusion: "essential upstream modulators of JA signaling". Single mutants have no
   phenotype (UniProt), so the genetic evidence is redundant RGLG3/RGLG4 function.
 - PMID:23073017 (addendum, full text). RGLG3/4 do not interact in Y2H with COI1, AXR1,

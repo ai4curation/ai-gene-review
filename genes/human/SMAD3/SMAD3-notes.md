@@ -13,7 +13,7 @@ The activin receptor evidence is PMID:9892009: “Smad2 and Smad3 are released i
 - Ortholog transfers were traced to rat/mouse primary publications rather than dismissed for lacking human assays. Collagen binding is an actual two-hybrid/GST result [PMID:14559231], and beta-catenin binding/protection from degradation is experimentally reported [PMID:20097766]. These are non-core contexts, not canonical extracellular collagen sensing or a universal Wnt role.
 - Restored specific secondary outputs: IL-1beta and TGFB3 production, chemotaxis, stress fibers, focal adhesions, cocaine-associated neuronal plasticity, and pulmonary-cell calcium regulation. Model species and assay scope are explicit in each review. Calcium regulation does not mean SMAD3 is a calcium channel.
 - The full text of PMID:25605017 explicitly calls the MIR29C promoter site a sterol regulatory element. Its result is SMAD3-dependent repression of miR29c and downstream Wnt activation, not transcriptional activation at that locus. The activator annotation remains true on independent evidence, with the citation mismatch documented. No cholesterol-homeostasis process was inferred.
-- PMID:12874272 concerns HIPK2/SKI, not CDK8/CDK9. Kinase binding is refined on independent receptor, CK1gamma2 and PDPK1 evidence. Being phosphorylated does not establish kinase catalysis.
+- PMID:12874272 concerns HIPK2/SKI, not CDK8/CDK9. The HIPK2 row retains protein kinase binding. PMID:28220029 reports HIPK2 association with SMAD3. Being phosphorylated does not establish kinase catalysis.
 - Bare protein binding remains unaccepted. Where the original paper resolves the interaction class, 14 rows now propose a supported specific binding function. Other bare binding rows remain removed as uninformative, not because the experiments were considered false.
 - General transcription/DNA-binding/metal/enzyme terms are refined to supported terms already present or specific binding descendants. Broad multi-context cellular locations and differentiation remain legitimate when a narrower replacement would erase scope.
 
@@ -21,7 +21,7 @@ The activin receptor evidence is PMID:9892009: “Smad2 and Smad3 are released i
 
 Most caches contain abstracts, not full text. No experimental annotation was rejected because a title foregrounded another gene. Sixteen claims remain UNDECIDED: MAPK cascade, JNK cascade, ureteric bud development, cytochrome-c release, gamma-radiation response, adrenal development, osteoblast proliferation, PDGF response, mitochondrial membrane-potential regulation, glucose response, alcohol response, reduced TGF-beta production, positive regulation of SMAD signaling, mineralocorticoid-receptor binding, ubiquitin binding and homodimerization. Specific stoichiometry cannot be inferred from generic homomeric association; covalent ubiquitination cannot establish noncovalent ubiquitin binding.
 
-Targeted full-text retrieval was attempted for the uncertain receptor/ubiquitin interactions; Europe PMC returned HTTP 500 for some full-text endpoints, and publisher access was unavailable for others. The manuscript of PMID:25605017 was read online for the SRE/repression result; its local cache remains abstract-only and was not edited. No invented supporting quotation was added for that uncached passage.
+Targeted full-text retrieval was attempted for the uncertain receptor/ubiquitin interactions; Europe PMC returned HTTP 500 for some full-text endpoints, and publisher access was unavailable for others. The publication cache now contains the MIR29C promoter ChIP and expression results of PMID:25605017.
 
 PMID:16751101 has PubMed-linked 2016 editorial concern/update notices [PMID:27058669; PMID:27610577]. Their full publisher text could not be accessed. The reference is marked DISPUTED without claiming a retraction or a specific invalidated figure. Independent MTMR4 coimmunoprecipitation/dephosphorylation evidence [PMID:20061380] supports the protein-phosphatase-binding class; no new catalytic activity was assigned to SMAD3.
 
@@ -354,8 +354,8 @@ Row numbers are one-based YAML order. The ledger makes the review coverage and s
 | 309 | GO:0005515 protein binding | REMOVE | Protein-binding policy; original study retained |
 | 310 | GO:0005515 protein binding | REMOVE | Protein-binding policy; original study retained |
 | 311 | GO:0005637 nuclear inner membrane | KEEP_AS_NON_CORE | PMID:15647271 |
-| 312 | GO:0005515 protein binding | MODIFY | PMID:19049980 |
-| 313 | GO:0019901 protein kinase binding | MODIFY | PMID:9311995, PMID:18794808, PMID:17327236 |
+| 312 | GO:0005515 protein binding (MEL1 record) | REMOVE | PMID:19049980, PMID:17467076 |
+| 313 | GO:0019901 protein kinase binding | KEEP_AS_NON_CORE | PMID:12874272, PMID:28220029 |
 | 314 | GO:0010718 positive regulation of epithelial to mesenchymal transition | KEEP_AS_NON_CORE | PMID:18505915 |
 | 315 | GO:0045216 cell-cell junction organization | KEEP_AS_NON_CORE | PMID:18505915 |
 | 316 | GO:0005515 protein binding | REMOVE | Protein-binding policy; original study retained |
@@ -394,3 +394,17 @@ Row numbers are one-based YAML order. The ledger makes the review coverage and s
 | 349 | GO:0043565 sequence-specific DNA binding | MODIFY | PMID:9732876, PMID:10823886 |
 
 Final checks: `just backfill-record-sections genes/human/SMAD3` made no changes; `just validate human SMAD3` passed without warnings. All 349 seeded non-review row objects match HEAD exactly. History schema validation also passed for the new audit record.
+
+## Compression of scar fibroblasts
+
+Huang et al. cultured primary fibroblasts from patients' hypertrophic scars and nearby normal skin. In three-dimensional culture, compression increased MMP9 mRNA in scar fibroblasts. SMAD3 knockdown reduced MMP9 expression in compressed primary cells. This identifies a downstream transcriptional response to compression. Direct SMAD3 occupancy at the MMP9 locus and the response to changing substrate stiffness remain open. [source: PMID:25166894 "SiRNA-mediated knockdown of SMAD3 in the primary fibroblasts exposed to mechanical stress resulted in a decrease in the expression of MMP9 compared to control cells."]
+
+QuickGO exact-term queries for GO:0071260 found human NFKB1 (P19838, IEP) and SOX9 (P48436, ISS and IEA), both transcriptional regulators. Human SMAD3 (P84022) and SMAD2 (Q15796) returned zero. The seven SMAD3 activities in the repository GO-CAM index describe transcription in growth-factor signaling models. Huang et al. provide separate experimental support for the response to compression. Their apparatus applied a mechanical load to a culture; the abstract does not identify a hydrostatic-pressure stimulus.
+
+The imported review now represents all 425 GOA records individually. Multiple records from a paper can identify different binding partners, miRNA targets or annotation sources. For the miR-17-92 study, QuickGO distinguishes the BHF-UCL rows by RNAcentral target and carotid smooth muscle cell context. The PMID:18832382 GO_Central rows differ by the presence of the SNAI1 target extension. The compression experiment contributes one additional IMP proposal.
+
+## Partner-specific evidence, 2026-12-31
+
+O75593 is FOXH1 in both PMID:21828274 records. The human stem-cell study places FOXH1 and SMADs at the same regulatory motif. In mouse mesendoderm precursors FOXH1 recruits SMAD3 to target promoters before Nodal stimulation (PMID:31582430). A gel shift assay independently resolves FAST-2-dependent SMAD3 association with the Mix.2 activin response element (PMID:10531318). Q99081 is HEB/TCF12, the bHLH factor in the separate record.
+
+In MKN28 cells, MEL1 binds SKI and stabilizes a promoter-associated SMAD3–SKI complex (PMID:19049980). A murine orofacial study resolves the MEL1–Smad3 pair by pulldown (PMID:17467076). The latter experiment does not establish how MEL1 contacts the human promoter complex. For HIPK2 the original abstract names c-Ski and Smad1 (PMID:12874272). The separate BT173 study reports inhibition of HIPK2–SMAD3 association with preservation of HIPK2 catalytic activity (PMID:28220029).

@@ -16,19 +16,14 @@ literature synthesis instead, as CLAUDE.md directs.
 ## What the protein is
 
 - 157 aa precursor with an 18-residue signal peptide; mature chain 19–157
-  [file:ALTAL/ALTA1/ALTA1-uniprot.txt, "FT   SIGNAL          1..18"].
+  [source: file:ALTAL/ALTA1/ALTA1-uniprot.txt "SIGNAL 1..18"].
 - Disulfide-linked homodimer. The 1.9 Å crystal structure (PDB 3V0R) shows an
   **eleven-stranded β-barrel** forming a "butterfly-like" dimer across a single
   interchain disulfide (Cys30–Cys30'), with a 1345 Å² interface
-  [PMID:22664167, "Alt a 1 is a unique β-barrel comprising 11 β-strands and forms a
-  \"butterfly-like\" dimer linked by a single disulfide bond with a large (1345
-  Å(2)) dimer interface."].
+  [source: PMID:22664167 "Alt a 1 is a unique β-barrel comprising 11 β-strands and forms a ... butterfly-like ... dimer linked by a single disulfide bond with a large (1345 Å(2)) dimer interface."].
 - The fold has **no equivalent in the PDB** and the sequence family is restricted to
   Dothideomycetes and Sordariomycetes (Pezizomycotina)
-  [PMID:22664167, "Bioinformatics analyses suggest that the structure is found
-  exclusively in fungi."; "Results obtained from the exhaustive sequence database
-  searches contained only 123 fungal proteins from the Dothideomycetes (where
-  Alternaria alternata belongs) and from the Sordariomycetes classes"].
+  [source: PMID:22664167 "Bioinformatics analyses suggest that the structure is found exclusively in fungi."] [source: PMID:22664167 "Results obtained from the exhaustive sequence database searches contained only 123 fungal proteins from the Dothideomycetes (where Alternaria alternata belongs) and from the Sordariomycetes classes"].
   Consistent with that, UniProt assigns no PANTHER family and `just fetch-gene`
   found none, so there is no `-phylo.yaml` for this gene and no IBA rows to read.
 - InterPro IPR032382 / Pfam PF16541 (AltA1) / PROSITE PS51895 (AA1) are the only
@@ -40,30 +35,18 @@ literature synthesis instead, as CLAUDE.md directs.
 Two independent structural groups state the gap explicitly, which is the kind of
 evidence `projects/FUNCTION_KNOWLEDGE_GAPS.md` asks for:
 
-- [PMID:22664167, "Alt a 1 has a unique, dimeric β-barrel structure that appears to
-  define a new protein family with unknown function found exclusively in fungi."]
-- [PMID:23715812, "Despite the elucidation of its structure, its biological
-  function remains unknown."]
+- [source: PMID:22664167 "Alt a 1 has a unique, dimeric β-barrel structure that appears to define a new protein family with unknown function found exclusively in fungi."]
+- [source: PMID:23715812 "Despite the elucidation of its structure, its biological function remains unknown."]
 
 Importantly, the structure paper ran the obvious computational function searches and
 they came back empty, which rules out the cheap explanations:
 
-- [PMID:22664167, "A search for three-dimensional functional fragments with PROFUNC
-  56 did not show any functional relatedness to enzyme active sites, ligand-binding
-  sites, or DNA-binding templates."]
-- The barrel is **not** a lipocalin-style carrier: [PMID:22664167, "The center of the
-  barrel was filled by side chains of hydrophobic residues and there was no inner
-  cavity."] and [PMID:22664167, "the Alt a 1 crystal structure does not have a
-  binding cavity characteristic of lipocalins, streptavidin and other proteins with
-  a β-barrel fold."]. The small molecules seen in the crystal came from the
-  crystallisation cocktail: [PMID:22664167, "small molecular compounds, which were
-  present in the crystal structure of Alt a 1, originated from the crystallization
-  solution and it is unlikely that their binding is physiological"].
+- [source: PMID:22664167 "A search for three-dimensional functional fragments with PROFUNC 56 did not show any functional relatedness to enzyme active sites, ligand-binding sites, or DNA-binding templates."]
+- The barrel is **not** a lipocalin-style carrier: [source: PMID:22664167 "The center of the barrel was filled by side chains of hydrophobic residues and there was no inner cavity."] and [source: PMID:22664167 "the Alt a 1 crystal structure does not have a binding cavity characteristic of lipocalins, streptavidin and other proteins with a β-barrel fold."]. The small molecules seen in the crystal came from the
+  crystallisation cocktail: [source: PMID:22664167 "small molecular compounds, which were present in the crystal structure of Alt a 1, originated from the crystallization solution and it is unlikely that their binding is physiological"].
 
 So "transporter of small ligands" is an explicitly flagged *speculation*
-[PMID:23715812, "Although its biological function is still unknown, it has been
-hypothesized to be a transporter of small molecules due to its structure and/or to
-be important for spore germination."], and should not be annotated. No GO molecular
+[source: PMID:23715812 "Although its biological function is still unknown, it has been hypothesized to be a transporter of small molecules due to its structure and/or to be important for spore germination."], and should not be annotated. No GO molecular
 function or biological process row exists for this protein, and that absence is
 correct rather than a curation backlog.
 
@@ -74,12 +57,9 @@ Gómez-Casado et al. 2014 inoculated *Alternaria* spores onto kiwifruit, found
 (thaumatin-like protein, UniProtKB:P81370), and showed interaction plus enzyme
 inhibition:
 
-- [PMID:24642375, "Pull-down assays demonstrated experimentally that the two
-  proteins interact in such a way that Alt a 1 inhibits the enzymatic activity of
-  PR5."]
+- [source: PMID:24642375 "Pull-down assays demonstrated experimentally that the two proteins interact in such a way that Alt a 1 inhibits the enzymatic activity of PR5."]
 - UniProt records this as the entry's only FUNCTION line, and hedges it:
-  [file:ALTAL/ALTA1/ALTA1-uniprot.txt, "May bind and inhibit the beta-glucanase
-  activity of host plant thaumatin-like proteins."]
+  [source: file:ALTAL/ALTA1/ALTA1-uniprot.txt "May bind and inhibit the beta-glucanase activity of host plant thaumatin-like proteins."]
 
 This is the evidence behind the GOA `GO:0005515` IPI row (IntAct, with
 UniProtKB:P81370). Bare protein binding carries no functional information, and the
@@ -117,11 +97,9 @@ likely how it was picked.
 asexual state, and its airborne spores are **conidia** (mitospores). The two papers
 behind these rows examined exactly those spores:
 
-- [PMID:22078468, "Predominant localization of the major Alternaria allergen Alt a 1
-  in the cell wall of airborne spores."] (the paper's title, which is the only
+- "Predominant localization of the major Alternaria allergen Alt a 1 in the cell wall of airborne spores." (PMID:22078468) (the paper's title, which is the only
   cached text — it is a one-page Letter and no full text is available)
-- [PMID:24642375, "We found that spores of Alternaria inoculated on the outer
-  surface of kiwifruits did not develop hyphae."] — inoculum conidia.
+- [source: PMID:24642375 "We found that spores of Alternaria inoculated on the outer surface of kiwifruits did not develop hyphae."] — inoculum conidia.
 
 GO has the right sibling term: **`GO:0097515` asexual spore wall** ("A specialized
 envelope lying outside the cell membrane of a spore derived from an asexual
@@ -140,20 +118,13 @@ cannot resolve sexual from asexual by construction, so it stays as it is.
 ## Allergen context (triage layer only — never a GO annotation)
 
 - IgE to Alt a 1 in the large majority of *Alternaria*-sensitised patients:
-  [PMID:8957113, "IgE antibodies to this protein are present in the sera of >90% of
-  A. alternata-sensitive individuals."]; [PMID:22664167, "The major allergen produced
-  by Alternaria alternata, Alt a 1, elicits IgE antibody responses in ~80% of
-  Alternaria-allergic patients."]
+  [source: PMID:8957113 "IgE antibodies to this protein are present in the sera of >90% of A. alternata-sensitive individuals."]; [source: PMID:22664167 "The major allergen produced by Alternaria alternata, Alt a 1, elicits IgE antibody responses in ~80% of Alternaria-allergic patients."]
 - It is the material basis of recombinant diagnostics and immunotherapy
-  [PMID:22640235, "Our results show that Y. lipolytica is able to produce a
-  recombinant Alt a 1 which is immunochemically equivalent to the natural
-  counterpart and could be used for immunotherapy and diagnostics."] — this is the
+  [source: PMID:22640235 "Our results show that Y. lipolytica is able to produce a recombinant Alt a 1 which is immunochemically equivalent to the natural counterpart and could be used for immunotherapy and diagnostics."] — this is the
   "intervention pressure" axis, and it is high while function uncertainty is maximal,
   which is exactly the project's highest-priority quadrant.
 - Four linear IgE epitopes map to the barrel surface
-  [PMID:22664167, "Two of these epitopes, which showed consistent reactivity with
-  sera of Alternaria-allergic individuals, were associated with the K41-P50 and
-  Y54-K63 peptides."]. None of this is GO-annotatable; it is recorded here as triage
+  [source: PMID:22664167 "Two of these epitopes, which showed consistent reactivity with sera of Alternaria-allergic individuals, were associated with the K41-P50 and Y54-K63 peptides."]. None of this is GO-annotatable; it is recorded here as triage
   context.
 
 ## Follow-ups owned by other PRs

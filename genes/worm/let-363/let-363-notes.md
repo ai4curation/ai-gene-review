@@ -11,9 +11,9 @@
 ### Key judgments
 
 - Core MF: protein serine/threonine kinase activity. Direct support is the native
-  TORC1 IP kinase assay [PMID:35479415 "Among the eighteen candidates tested, four peptides were identified as direct TORC1 targets by this strategy"]. LET-363 is the only kinase in the IP.
+  TORC1 IP kinase assay [source: PMID:35479415 "Among the eighteen candidates tested, four peptides were identified as direct TORC1 targets by this strategy"]. LET-363 is the only kinase in the IP.
 - Complex membership TORC1/TORC2 is well supported by reciprocal co-IP
-  [PMID:21952218 "the LET-363 IP contained both DAF-15 and RICT-1"].
+  [source: PMID:21952218 "the LET-363 IP contained both DAF-15 and RICT-1"].
 - `box C/D snoRNP assembly` (IMP, PMID:18804378): the data are FIB-1 mislocalization
   after let-363 RNAi. TOR is an upstream regulator, not a participant in snoRNP
   assembly; marked over-annotated. No "regulation of box C/D snoRNP assembly" term exists (OLS search returned nothing).
@@ -28,4 +28,4 @@
 - `animal gross anatomical part developmental process` (ARBA): unvetted, vague; over-annotated.
 - No NEW rows proposed. Autophagy is already covered by the IBA row on negative
   regulation of macroautophagy, which is consistent with worm data
-  [PMID:18282106 "we observed a significant increase in the number of autophagic vesicles in their L3 progeny"].
+  [source: PMID:18282106 "we observed a significant increase in the number of autophagic vesicles in their L3 progeny"].

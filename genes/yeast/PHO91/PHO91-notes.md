@@ -22,13 +22,13 @@ the cached literature below, the UniProt record and the PANTHER/PAINT files.
 ### Experimental evidence (S. cerevisiae)
 - Phosphate transporter, genetic: Wykoff & O'Shea identified PHO90 and PHO91 as phosphate
   transporters; quintuple transporter inactivation is synthetic lethal
-  [PMID:11779791 "identifying two new phosphate transporters, PHO90 and PHO91"].
+  [source: PMID:11779791 "identifying two new phosphate transporters, PHO90 and PHO91"].
 - Constitutive expression of Pho91 sustained high Pi transport in starved cells but no PKA
-  signalling [PMID:12581367 "Pho90 and Pho91 sustained highest phosphate transport but did not sustain trehalase activation"].
+  signalling [source: PMID:12581367 "Pho90 and Pho91 sustained highest phosphate transport but did not sustain trehalase activation"].
 - Vacuolar membrane localisation, and pho91 deletion raises polyP in pho85 background;
-  hypothesis of vacuolar export [PMID:17804816 "the unexpected localization of Pho91 in the vacuolar membrane"].
+  hypothesis of vacuolar export [source: PMID:17804816 "the unexpected localization of Pho91 in the vacuolar membrane"].
 - Electrophysiology: IP7-stimulated outward Na+/Pi currents in giant vacuoles depend on Pho91
-  and its SPX domain [PMID:30315104 "TbPho91 and Pho91p are responsible for vacuolar Pi and Na+ efflux"].
+  and its SPX domain [source: PMID:30315104 "TbPho91 and Pho91p are responsible for vacuolar Pi and Na+ efflux"].
 - Bru et al. 2025 (full text): endogenous, untagged Pho91 co-enriches 39-fold with vacuolar
   markers in purified vacuoles; tagged versions mis-sort. Pho91 as sole transporter does
   NOT support growth (contradicting earlier sole-transporter claims). pho91Δ vacuoles

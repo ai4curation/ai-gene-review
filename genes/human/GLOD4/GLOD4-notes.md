@@ -24,79 +24,58 @@ secretions in urine, Proteomics 2013.
 ## The claim, and how strong it is
 
 Headline:
-[PMID:41628334 "Here, we showed that glyoxalase domain-containing protein 4 (GLOD4), a
-previously uncharacterized protein, is an enzyme that catalyzes selective protein nitration."]
-[PMID:41628334 "A primary in vivo target for GLOD4-mediated nitration is alpha-synuclein
-(α-syn), which is central to the pathogenesis of Parkinson's disease (PD) and related
-disorders."]
+[source: PMID:41628334 "Here, we showed that glyoxalase domain-containing protein 4 (GLOD4), a previously uncharacterized protein, is an enzyme that catalyzes selective protein nitration."]
+[source: PMID:41628334 "A primary in vivo target for GLOD4-mediated nitration is alpha-synuclein (α-syn), which is central to the pathogenesis of Parkinson's disease (PD) and related disorders."]
 
 What is actually shown, layer by layer:
 
 *Biochemistry.* Recombinant and RBC-purified GLOD4 nitrates an α-synuclein peptide and
 full-length α-syn in the presence of peroxynitrite; MS localises the modification
-[PMID:41628334 "confirmed that GLOD4 catalyzed the nitration of the tyrosine residues Y39 and
-Y125 of α-syn"]. Kinetics follow Michaelis-Menten
-[PMID:41628334 "The estimated catalytic efficiency kcat/Km was 1.6 × 107 M−1 s−1, indicating
-that GLOD4 is an efficient enzyme for nitrating α-synuclein."] and stopped-flow shows GLOD4
-consumes the cosubstrate [PMID:41628334 "The data indicated that GLOD4 accelerated the
-decomposition of peroxynitrite"].
+[source: PMID:41628334 "confirmed that GLOD4 catalyzed the nitration of the tyrosine residues Y39 and Y125 of α-syn"]. Kinetics follow Michaelis-Menten
+[source: PMID:41628334 "The estimated catalytic efficiency kcat/Km was 1.6 × 107 M−1 s−1, indicating that GLOD4 is an efficient enzyme for nitrating α-synuclein."] and stopped-flow shows GLOD4
+consumes the cosubstrate [source: PMID:41628334 "The data indicated that GLOD4 accelerated the decomposition of peroxynitrite"].
 
 *Cosubstrate specificity (a real strength).* The paper rules out the obvious alternatives:
-[PMID:41628334 "The data illustrate that GLOD4 selectively uses peroxynitrite as a cosubstrate,
-and not nitric oxide or nitric oxide-derived oxidants, or H2O2 combined with nitrite, to nitrate
-α-syn."] and [PMID:41628334 "Moreover, GLOD4 does not function as an oxidase or peroxidase."]
+[source: PMID:41628334 "The data illustrate that GLOD4 selectively uses peroxynitrite as a cosubstrate, and not nitric oxide or nitric oxide-derived oxidants, or H2O2 combined with nitrite, to nitrate α-syn."] and [source: PMID:41628334 "Moreover, GLOD4 does not function as an oxidase or peroxidase."]
 
-*Active site.* [PMID:41628334 "However, inductively coupled plasma-mass spectrometry (ICP-MS)
-analysis revealed that Zn2+ was present in purified GLOD4"] and
-[PMID:41628334 "Mutation of GLOD4 at the putative metal-binding residues H8A and E70A and its
-active site C254A reduced or eliminated its ability to catalyze α-syn nitration."]
+*Active site.* [source: PMID:41628334 "However, inductively coupled plasma-mass spectrometry (ICP-MS) analysis revealed that Zn2+ was present in purified GLOD4"] and
+[source: PMID:41628334 "Mutation of GLOD4 at the putative metal-binding residues H8A and E70A and its active site C254A reduced or eliminated its ability to catalyze α-syn nitration."]
 This is the single most important control: a structure-guided catalytic-residue mutant that
 loses activity is what separates an enzyme from a protein that merely accelerates a chemical
 reaction non-specifically.
 
 *Substrate selectivity.* A 23,000-protein HuProt array gave a very short hit list
-[PMID:41628334 "GLOD4 catalyzed the nitration of α-syn and β-syn, PPM1B and PQBP1."], and
+[source: PMID:41628334 "GLOD4 catalyzed the nitration of α-syn and β-syn, PPM1B and PQBP1."], and
 γ-synuclein, which lacks the C-terminal tyrosines, was not nitrated. Selectivity is the core
 argument of the paper, since spontaneous peroxynitrite chemistry is not selective.
 
-*Cells and animals.* [PMID:41628334 "In the GLOD4-KO line, tyrosine nitration of α-syn was
-reduced by 86% upon adding peroxynitrite under the same experimental conditions, indicating
-that GLOD4 mediates α-syn nitration in cells."] and in mice
-[PMID:41628334 "The GLOD4-KO mice showed a gene-dependent reduction in the basal levels of
-nitrated α-syn in RBCs and in the striatum"], with the gene-dose dependence being the
+*Cells and animals.* [source: PMID:41628334 "In the GLOD4-KO line, tyrosine nitration of α-syn was reduced by 86% upon adding peroxynitrite under the same experimental conditions, indicating that GLOD4 mediates α-syn nitration in cells."] and in mice
+[source: PMID:41628334 "The GLOD4-KO mice showed a gene-dependent reduction in the basal levels of nitrated α-syn in RBCs and in the striatum"], with the gene-dose dependence being the
 persuasive part.
 
-*Localization.* [PMID:41628334 "GLOD4 is present in both mitochondria and cytosol, with
-relatively higher levels in the cytosol"] - which qualifies UniProt's mitochondrion-only
+*Localization.* [source: PMID:41628334 "GLOD4 is present in both mitochondria and cytosol, with relatively higher levels in the cytosol"] - which qualifies UniProt's mitochondrion-only
 subcellular location, itself inferred (ECO:0000305) from a 2003 interaction paper.
 
 ## Limitations to state honestly
 
 1. **One paper, one laboratory, commercial interest.** Almost all authors are at Nitrase
    Therapeutics, and the paper itself declares
-   [PMID:41628334 "Patent application, US63/733,953, filed on GLOD4 activity."] That is not a
+   [source: PMID:41628334 "Patent application, US63/733,953, filed on GLOD4 activity."] That is not a
    reason to disbelieve the data, but it is a reason to record the claim as single-sourced and
    awaiting independent replication.
 2. **The category is unusual.** "Enzymatically catalysed protein tyrosine nitration" is a new
    enzyme class; the authors are explicit that it is a proposal
-   [PMID:41628334 "Thus, we propose that GLOD4 is a putative member of a discovered enzyme
-   family, which we tentatively refer to as nitrases based on their ability to catalyze self- or
-   targeted protein tyrosine nitration."] and hedge again in the discussion
-   [PMID:41628334 "Here, we report that GLOD4 is potentially a member of a class of enzymes that
-   use peroxynitrite to catalyze the tyrosine nitration of specific proteins."]
+   [source: PMID:41628334 "Thus, we propose that GLOD4 is a putative member of a discovered enzyme family, which we tentatively refer to as nitrases based on their ability to catalyze self- or targeted protein tyrosine nitration."] and hedge again in the discussion
+   [source: PMID:41628334 "Here, we report that GLOD4 is potentially a member of a class of enzymes that use peroxynitrite to catalyze the tyrosine nitration of specific proteins."]
 3. **Mechanism is not established.** The paper states that work to dissect the catalytic
    mechanism is ongoing and that it is not yet known whether zinc is the catalytic metal.
-4. **No organismal phenotype.** [PMID:41628334 "We also observed that GLOD4-KO mice were viable,
-   follow Mendelian genetics in terms of birth rates, and show no phenotypic defects through 18
-   mo of age."] So the physiological importance of the activity is undetermined, even though the
+4. **No organismal phenotype.** [source: PMID:41628334 "We also observed that GLOD4-KO mice were viable, follow Mendelian genetics in terms of birth rates, and show no phenotypic defects through 18 mo of age."] So the physiological importance of the activity is undetermined, even though the
    biochemical contribution to α-syn nitration is large.
 5. **Two of the four substrates are in vitro only** (PPM1B, PQBP1), as the authors note.
 6. **The glyoxalase assignment is untouched.** No glyoxalase/lactoylglutathione lyase activity
    has ever been demonstrated for GLOD4, and the paper reframes the family relationship
    structurally rather than functionally
-   [PMID:41628334 "Although GLOD4 has no known sequence-based homologs, it is a member of a
-   structurally related family of metalloenzymes known as the vicinal oxygen chelate (VOC)
-   superfamily"]. The "glyoxalase domain" in the gene name remains a fold description, not an
+   [source: PMID:41628334 "Although GLOD4 has no known sequence-based homologs, it is a member of a structurally related family of metalloenzymes known as the vicinal oxygen chelate (VOC) superfamily"]. The "glyoxalase domain" in the gene name remains a fold description, not an
    activity, and no EC number is assigned.
 
 ## The GO term problem
@@ -128,8 +107,7 @@ are specific and independently supported.
   mitochondria, though with more in cytosol.
 - `GO:0045296 cadherin binding` (HDA) -> **MARK_AS_OVER_ANNOTATED**. The source is BioID
   proximity labelling of the E-cadherin cytoplasmic tail, which reported
-  [PMID:25468996 "We used proximity biotinylation and quantitative proteomics to identify 561
-  proteins in the vicinity of the cytoplasmic tail of E-cadherin."] Proximity within a labelling
+  [source: PMID:25468996 "We used proximity biotinylation and quantitative proteomics to identify 561 proteins in the vicinity of the cytoplasmic tail of E-cadherin."] Proximity within a labelling
   radius is not binding; a 561-protein list from an abundant-cytosolic-protein-rich compartment
   is the classic source of spurious `cadherin binding` annotations, and nothing else connects
   GLOD4 to adherens junctions.
@@ -160,8 +138,8 @@ are specific and independently supported.
 
 - Two mitochondrion rows, both kept ACCEPT: HTP MitoCoP (PMID:34800366, organelle-level) and IEA
   GO_REF:0000044 (SL-0173). The UniProt location line is ECO:0000305 from a GFP-fusion study
-  [PMID:12897971 "Fusion expression of C17orf25 and GFP and computer analysis showed that C17orf25 was probably located in mitochondria."],
-  corroborated by fractionation [PMID:41628334 "GLOD4 is present in both mitochondria and cytosol, with relatively higher levels in the cytosol"].
+  [source: PMID:12897971 "Fusion expression of C17orf25 and GFP and computer analysis showed that C17orf25 was probably located in mitochondria."],
+  corroborated by fractionation [source: PMID:41628334 "GLOD4 is present in both mitochondria and cytosol, with relatively higher levels in the cytosol"].
 - Stayed at the root (no sub-compartment): UniProt has no transit peptide and no TM segment, the 2026
   fractionation only separates mitochondria from cytosol, and no matrix- or membrane-side activity or
   partner is known (the NUDT9 two-hybrid interaction does not fix a side). Fewer than two lines.

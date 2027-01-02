@@ -27,7 +27,7 @@ What BioReason misses:
 - The role in transcriptional regulation (positive and negative regulation of transcription by RNA polymerase II)
 - The protein-disulfide reductase activity (GO:0015035)
 - The chaperone activity (GO:0051082/GO:0044183) -- tpx1 also has holdase-type chaperone function (PMID:20356456), similar to but stronger than pmp20
-- The fact that tpx1 is described as "essential as a H2O2 scavenger during aerobic growth" (PMID:17409354), not just during oxidative stress
+- The fact that tpx1 is described as [source: PMID:17409354 "essential as a H2O2 scavenger during aerobic growth"], not just during oxidative stress
 
 Comparison with interpro2go:
 

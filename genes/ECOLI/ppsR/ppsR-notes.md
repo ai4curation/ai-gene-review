@@ -15,12 +15,8 @@
 ## Findings
 
 - E. coli DUF299 (PpsR/PSRP) catalyses ADP-dependent inactivation and Pi-dependent
-  activation of PEP synthase (PEPS) [PMID:20044937 "establishes that E. coli DUF299
-  catalyzes both the ADP-dependent inactivation and the Pi-dependent activation of
-  PEPS."].
-- Bifunctional ADP-dependent kinase / Pi-dependent pyrophosphorylase [PMID:20044937
-  "first report of a bifunctional regulatory enzyme catalysing an ADP-dependent
-  phosphorylation and a Pi-dependent pyrophosphorylation reaction in bacteria"].
+  activation of PEP synthase (PEPS) [source: PMID:20044937 "establishes that E. coli DUF299 catalyzes both the ADP-dependent inactivation and the Pi-dependent activation of PEPS."].
+- Bifunctional ADP-dependent kinase / Pi-dependent pyrophosphorylase [source: PMID:20044937 "first report of a bifunctional regulatory enzyme catalysing an ADP-dependent phosphorylation and a Pi-dependent pyrophosphorylation reaction in bacteria"].
 - Native PSRP is a tetramer (gel filtration). Inactivation needs the catalytic His of
   PEPS to be phosphorylated (pyruvate inhibits inactivation); the regulatory residue is
   a Thr next to the catalytic His (scheme, by analogy with PPDK/PDRP).

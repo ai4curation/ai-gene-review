@@ -15,32 +15,32 @@ enzyme. The reviewed human protein has six PDZ domains, two WW domains, and a
 guanylate-kinase-like domain. Its modular architecture supports simultaneous
 recruitment of transmembrane proteins, signaling regulators, and cytoskeletal
 proteins at specialized membrane contacts
-[file:human/MAGI1/MAGI1-uniprot.txt, "Interacts through its WW 2 domain with SYNPO and through its PDZ 5 domain with ACTN4"].
+[source: file:human/MAGI1/MAGI1-uniprot.txt "Interacts through its WW 2 domain with SYNPO and through its PDZ 5 domain with ACTN4"].
 
 The best-supported core role is organization of cell-cell junction complexes.
 Human MAGI1 is localized to epithelial tight junctions and the cell membrane
-[file:human/MAGI1/MAGI1-uniprot.txt, "Localizes to epithelial cells tight junctions"].
+[source: file:human/MAGI1/MAGI1-uniprot.txt "Localizes to epithelial cells tight junctions"].
 The original BAI1 study identified PDZ-dependent association and colocalization
 at the cytoplasmic membrane, especially cell-cell junctions
-[PMID:9647739, "both products were co-localized at the cytoplasmic membrane, especially at cell-cell junctions"].
+[source: PMID:9647739 "both products were co-localized at the cytoplasmic membrane, especially at cell-cell junctions"].
 MAGI1 also scaffolds RAPGEF2/Rap GEP at tight junctions
-[PMID:11168587, "MAGI-1/BAP1 serves as a scaffolding molecule for Rap GEP at tight junctions in epithelial cells"].
+[source: PMID:11168587 "MAGI-1/BAP1 serves as a scaffolding molecule for Rap GEP at tight junctions in epithelial cells"].
 
 Junctional scaffolding has direct functional consequences. ESAM recruits MAGI1
 to endothelial cell contacts; ESAM-MAGI1 colocalization activates RhoA, promotes
 actin polymerization, and strengthens cell-cell adhesion
-[PMID:20298433, "ESAM-mediated MAGI-1 recruitment to the cell membrane and mature cell adhesion were inhibited by a RhoA inhibitor"].
+[source: PMID:20298433 "ESAM-mediated MAGI-1 recruitment to the cell membrane and mature cell adhesion were inhibited by a RhoA inhibitor"].
 MAGI1 binds the actin-associated proteins synaptopodin and alpha-actinin-4,
 supporting a physical route from junctional complexes to the actin cytoskeleton
-[PMID:12042308, "The interaction and colocalization of MAGI-1 with two actin-bundling proteins suggest that MAGI-1 may play a role in actin cytoskeleton dynamics within polarized epithelial cells"].
+[source: PMID:12042308 "The interaction and colocalization of MAGI-1 with two actin-bundling proteins suggest that MAGI-1 may play a role in actin cytoskeleton dynamics within polarized epithelial cells"].
 
 MAGI1 is also required for tight-junction integrity in human epithelial cells.
 High-risk HPV E6-mediated MAGI1 degradation disrupts ZO-1 localization, whereas
 E6 ablation restores junctions in a MAGI1-dependent manner
-[PMID:21123374, "Ablation of E6 expression restores tight junctions, and this restoration is dependent on the presence of MAGI-1"].
+[source: PMID:21123374 "Ablation of E6 expression restores tight junctions, and this restoration is dependent on the presence of MAGI-1"].
 In colorectal cancer cells, MAGI1 gain and loss reciprocally affect E-cadherin
 and beta-catenin localization, actin organization, adhesion, and Wnt signaling
-[PMID:21666716, "MAGI1 silencing decreased E-cadherin and beta-catenin localization at cell-cell junctions"].
+[source: PMID:21666716 "MAGI1 silencing decreased E-cadherin and beta-catenin localization at cell-cell junctions"].
 
 MAGI1 has context-specific roles outside canonical epithelial tight junctions.
 Interaction studies place it in the podocyte slit-diaphragm neighborhood and in

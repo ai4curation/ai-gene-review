@@ -14,20 +14,11 @@ record, PMID:31337720 (full text cached) and PMID:38235908 (abstract only).
 
 ### Biology
 
-- [PMID:31337720 "We purified the recombinant TK1697 protein, a standalone member
-  of arCOG04076 from T. kodakarensis, and demonstrated its GTP-dependent DPCK
-  activity."]
-- [PMID:31337720 "Disruption of the TK1697 resulted in CoA auxotrophy, indicating
-  that TK1697 encodes a DPCK that contributes to CoA biosynthesis in T.
-  kodakarensis"]
-- Donor preference: [PMID:31337720 "When other nucleotides (UTP, GTP, or CTP)
-  were used as the phosphate donor instead of ATP, the TK1697 protein showed the
-  highest activity with GTP"].
-- The classical DPCK homologues are inactive: [PMID:31337720 "We purified the
-  recombinant TK1334 and TK2192 proteins and found that they lacked DPCK
-  activity."]
-- Structure: [PMID:38235908 "The crystal structure demonstrates why GTP is the
-  preferred substrate of this kinase."]
+- [source: PMID:31337720 "We purified the recombinant TK1697 protein, a standalone member of arCOG04076 from T. kodakarensis, and demonstrated its GTP-dependent DPCK activity."]
+- [source: PMID:31337720 "Disruption of the TK1697 resulted in CoA auxotrophy, indicating that TK1697 encodes a DPCK that contributes to CoA biosynthesis in T. kodakarensis"]
+- Donor preference: [source: PMID:31337720 "When other nucleotides (UTP, GTP, or CTP) were used as the phosphate donor instead of ATP, the TK1697 protein showed the highest activity with GTP"].
+- The classical DPCK homologues are inactive: [source: PMID:31337720 "We purified the recombinant TK1334 and TK2192 proteins and found that they lacked DPCK activity."]
+- Structure: [source: PMID:38235908 "The crystal structure demonstrates why GTP is the preferred substrate of this kinase."]
 - UniProt RHEA:61156, EC 2.7.1.237 (HAMAP + ECO:0000269 both papers), kinetics,
   monomer; no PhysiologicalDirection.
 

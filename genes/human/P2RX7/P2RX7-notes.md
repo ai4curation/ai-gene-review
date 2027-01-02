@@ -7,19 +7,15 @@ contested, because the GOA exposure follows from it.
 
 **Not contested:** the molecular function. P2X7 is a homotrimeric, ATP-gated non-selective cation
 channel. This was established at the cloning of the human receptor
-[PMID:9038151 "Brief applications (1-3 s) of ATP and 2', 3'-(4-benzoyl)-benzoyl-ATP elicited
-cation-selective currents."], confirmed by single-channel analysis, and shown structurally
-[PMID:31587896 "P2X receptors are trimeric, non-selective cation channels activated by extracellular
-ATP."]. Even the 2026 review that catalogues the controversy opens by taking the receptor's identity
+[source: PMID:9038151 "Brief applications (1-3 s) of ATP and 2', 3'-(4-benzoyl)-benzoyl-ATP elicited cation-selective currents."], confirmed by single-channel analysis, and shown structurally
+[source: PMID:31587896 "P2X receptors are trimeric, non-selective cation channels activated by extracellular ATP."]. Even the 2026 review that catalogues the controversy opens by taking the receptor's identity
 for granted and disputes only where it is found.
 
 **Contested:** which cells express it.
-[PMID:41672132 "Its expression has been clearly demonstrated in microglia, where it regulates numerous
-cellular processes, including cell activation, cytokine release, and calcium signaling."] but
-[PMID:41672132 "The most controversial, however, is the presence and role of P2X7R in neurons."] The
+[source: PMID:41672132 "Its expression has been clearly demonstrated in microglia, where it regulates numerous cellular processes, including cell activation, cytokine release, and calcium signaling."] but
+[source: PMID:41672132 "The most controversial, however, is the presence and role of P2X7R in neurons."] The
 review frames the problem as methodological:
-[PMID:41672132 "We revisit the pharmacological regimen required to confirm the functional expression of
-the receptor and the mouse models that have aided in the investigation of neuronal P2X7R."]
+[source: PMID:41672132 "We revisit the pharmacological regimen required to confirm the functional expression of the receptor and the mouse models that have aided in the investigation of neuronal P2X7R."]
 
 So **the curation exposure is in CC and BP, not MF.** No MF controversy was manufactured; every
 molecular-function row was reviewed on its own merits and the ATP-gated cation channel term is core.
@@ -27,21 +23,13 @@ molecular-function row was reviewed on its own merits and the ATP-gated cation c
 ## The other side of the neuronal argument
 
 The 2026 literature is not uniform. Two 2026 papers proceed as if neuronal P2rx7 were settled:
-[PMID:41935187 "Mechanistically, we identify the purinergic receptor gene P2rx7 as a direct target of
-SETDB1."] and [PMID:41935187 "We characterize a novel enhancer in the P2rx7 first intron that is
-epigenetically silenced by SETDB1; loss of SETDB1 results in increased chromatin accessibility and
-aberrant P2rx7 overexpression."] - with the conditional Setdb1 deletion restricted to excitatory
-neurons; and [PMID:41881298 "In line with these findings, we found that selective genetic P2X7R
-depletion or, unexpectedly, TNAP heterozygosity prevented the reduction of neuronal CTCF expression in
-P301S mice."]
+[source: PMID:41935187 "Mechanistically, we identify the purinergic receptor gene P2rx7 as a direct target of SETDB1."] and [source: PMID:41935187 "We characterize a novel enhancer in the P2rx7 first intron that is epigenetically silenced by SETDB1; loss of SETDB1 results in increased chromatin accessibility and aberrant P2rx7 overexpression."] - with the conditional Setdb1 deletion restricted to excitatory
+neurons; and [source: PMID:41881298 "In line with these findings, we found that selective genetic P2X7R depletion or, unexpectedly, TNAP heterozygosity prevented the reduction of neuronal CTCF expression in P301S mice."]
 
 The strongest positive evidence is the cell-type-specific seizure study:
-[PMID:38777288 "Mice with deleted P2rx7 in microglia displayed less severe acute seizures and developed
-a milder form of epilepsy, and microglia displayed an anti-inflammatory molecular profile."] versus
-[PMID:38777288 "In contrast, mice lacking P2rx7 in neurons showed a more severe seizure phenotype when
-compared to epileptic wild-type mice."] with human data
-[PMID:38777288 "Analysis of single-cell expression data revealed that human P2RX7 expression is elevated
-in the hippocampus of patients with temporal lobe epilepsy in excitatory and inhibitory neurons."]
+[source: PMID:38777288 "Mice with deleted P2rx7 in microglia displayed less severe acute seizures and developed a milder form of epilepsy, and microglia displayed an anti-inflammatory molecular profile."] versus
+[source: PMID:38777288 "In contrast, mice lacking P2rx7 in neurons showed a more severe seizure phenotype when compared to epileptic wild-type mice."] with human data
+[source: PMID:38777288 "Analysis of single-cell expression data revealed that human P2RX7 expression is elevated in the hippocampus of patients with temporal lobe epilepsy in excitatory and inhibitory neurons."]
 
 **Opposite-direction phenotypes from two cell-type-restricted deletions are hard to explain by
 antibody artefact**, which is why the neuronal annotations are kept rather than removed.
@@ -103,19 +91,13 @@ question rather than outside it.
 
 **Does the P2X7 pore dilate?** GOA carries `GO:0046931` pore complex assembly three times (ARBA IEA,
 IMP PMID:25651887, IDA PMID:9038151). The permeabilisation is real:
-[PMID:9038151 "Longer applications of agonists permeabilized the cells, as evidenced by uptake of the
-propidium dye YO-PRO1, but this was less marked than for cells expressing the rat P2X7 receptor."]
+[source: PMID:9038151 "Longer applications of agonists permeabilized the cells, as evidenced by uptake of the propidium dye YO-PRO1, but this was less marked than for cells expressing the rat P2X7 receptor."]
 
 But single-channel analysis of the human receptor argues against dilation of the P2X7 pore itself:
-[PMID:17483156 "Single-channel kinetics and permeation properties remained unchanged during receptor
-activation by up to 1 mM ATP(4-) for >1 min, arguing against a molecular correlate of pore dilation at
-the single P2X(7) channel level."]
+[source: PMID:17483156 "Single-channel kinetics and permeation properties remained unchanged during receptor activation by up to 1 mM ATP(4-) for >1 min, arguing against a molecular correlate of pore dilation at the single P2X(7) channel level."]
 
 and the dye-uptake pathway was assigned to a different protein:
-[PMID:17036048 "Here, we identify pannexin-1, a recently described mammalian protein that functions as a
-hemichannel when ectopically expressed, as this dye-uptake pathway and show that signalling through
-pannexin-1 is required for processing of caspase-1 and release of mature IL-1beta induced by P2X(7)
-receptor activation."]
+[source: PMID:17036048 "Here, we identify pannexin-1, a recently described mammalian protein that functions as a hemichannel when ectopically expressed, as this dye-uptake pathway and show that signalling through pannexin-1 is required for processing of caspase-1 and release of mature IL-1beta induced by P2X(7) receptor activation."]
 
 So the phenotype is P2X7-dependent while the pore may not be P2X7. `KEEP_AS_NON_CORE`, with both sides
 cited in `supported_by` on the annotation itself - the same treatment TMEM175's proton-channel terms got
@@ -125,11 +107,8 @@ over-annotated: it reads a transport activity off the ligand.
 ## Scrambling: P2X7 is the trigger, ANO6 is the scramblase
 
 `GO:0017121` plasma membrane phospholipid scrambling is IDA on P2X7 from
-[PMID:25651887 "Here we demonstrate that the stimulation of P2X7 receptors activates anoctamin 6 (ANO6,
-TMEM16F), a protein that functions as Ca(2+) dependent phospholipid scramblase and Ca(2+)-activated
-Cl(-) channel."] with the decisive control
-[PMID:25651887 "Inhibition or knockdown of ANO6 attenuates ATP-induced cell shrinkage, cell migration
-and phospholipid scrambling."]
+[source: PMID:25651887 "Here we demonstrate that the stimulation of P2X7 receptors activates anoctamin 6 (ANO6, TMEM16F), a protein that functions as Ca(2+) dependent phospholipid scramblase and Ca(2+)-activated Cl(-) channel."] with the decisive control
+[source: PMID:25651887 "Inhibition or knockdown of ANO6 attenuates ATP-induced cell shrinkage, cell migration and phospholipid scrambling."]
 
 P2X7 supplies the calcium; ANO6 flips the lipids. `KEEP_AS_NON_CORE`, and
 **`positive regulation of plasma membrane phospholipid scrambling` is proposed as a new term**, because
@@ -150,14 +129,11 @@ approached from the opposite direction.
 - **`GO:0005524` ATP binding**: kept non-core, not removed. Literally true, but the site is
   extracellular and the protein neither hydrolyses nor uses ATP, so on a surface receptor the term
   invites the wrong reading. Complicated by the structures, which found a genuine cytoplasmic
-  *guanosine* nucleotide site [PMID:31587896 "They show a second cytoplasmic element with a unique fold,
-  the cytoplasmic ballast, which unexpectedly contains a zinc ion complex and a guanosine nucleotide
-  binding site."].
+  *guanosine* nucleotide site [source: PMID:31587896 "They show a second cytoplasmic element with a unique fold, the cytoplasmic ballast, which unexpectedly contains a zinc ion complex and a guanosine nucleotide binding site."].
 - **`GO:0042802` identical protein binding** was `ACCEPT`ed, not swept up with bare protein binding:
   for an obligate homotrimer, self-association is a real and mechanistically loaded statement.
 - **`GO:0002931` response to ischemia** (NAS, PMID:12849743): the weakest evidence code in the set, and
-  the cited abstract is about P2X2 and P2X4 [PMID:12849743 "In particular, P2X2 and P2X4 proteins became
-  significantly up-regulated, although to different extent and in different cellular phenotypes."].
+  the cited abstract is about P2X2 and P2X4 [source: PMID:12849743 "In particular, P2X2 and P2X4 proteins became significantly up-regulated, although to different extent and in different cellular phenotypes."].
   Flagged `MARK_AS_OVER_ANNOTATED` and `MISCITED` rather than removed, because the full text was not
   available.
 - **`Reactome:R-HSA-139855`** is titled "P2X1-mediated entry of Ca++ from plasma" and is used as a TAS

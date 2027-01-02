@@ -17,18 +17,11 @@ A new (2026) *Sci Rep* paper on the *S. pombe* ortholog Sap34 corroborates the s
 
 - **Pre-mRNA splicing regulator via the G-patch / DEAH-helicase axis.** GPATCH11 belongs
   to the GPATCH family, whose hallmark glycine-rich G-patch motif activates DEAH-box RNA
-  helicases on spliceosomal/RNP substrates [PMID:39572588 "Through their protein-protein
-  and protein-nucleic acid interactions, they contribute significantly to RNA metabolism
-  by regulating the remodeling of RNAs and ribonucleoprotein complexes by the DEAH-box
-  RNA helicases with which they associate"]. The fission yeast ortholog Sap34 binds U2
+  helicases on spliceosomal/RNP substrates [source: PMID:39572588 "Through their protein-protein and protein-nucleic acid interactions, they contribute significantly to RNA metabolism by regulating the remodeling of RNAs and ribonucleoprotein complexes by the DEAH-box RNA helicases with which they associate"]. The fission yeast ortholog Sap34 binds U2
   snRNP and U4/U6·U5 tri-snRNP components and activates Prp43 via its G-patch domain;
   `sap34Δ` causes a global splicing defect with increased intron retention
-  [PMID:42260140 "Sap34 forms a complex with components of the U2 small nuclear
-  ribonucleoprotein (snRNP) and the U4/U6 × U5 tri-snRNP", "deletion of sap34 leads to a
-  global reduction in splicing efficiency, predominantly associated with increased intron
-  retention"]. Human GPATCH11 patient retina shows dysregulated splicing in proteomics
-  and transcriptomics [PMID:39572588 "Proteomic analysis of mouse retina confirms the
-  roles GPATCH11 plays in RNA processing, splicing, and transcription regulation"].
+  [source: PMID:42260140 "Sap34 forms a complex with components of the U2 small nuclear ribonucleoprotein (snRNP) and the U4/U6 × U5 tri-snRNP"] [source: PMID:42260140 "deletion of sap34 leads to a global reduction in splicing efficiency, predominantly associated with increased intron retention"]. Human GPATCH11 patient retina shows dysregulated splicing in proteomics
+  and transcriptomics [source: PMID:39572588 "Proteomic analysis of mouse retina confirms the roles GPATCH11 plays in RNA processing, splicing, and transcription regulation"].
 
 - **Subcellular localization: nucleoplasm + centrosome.** The 2024 patient study reports
   "a diffuse presence in the nucleoplasm, as well as centrosomal localization, suggesting
@@ -115,13 +108,10 @@ Changes made:
 
 - **Fixed a non-verbatim quote** for PMID:25416956 (Rolland 2014 interactome): the draft
   quoted an invented sentence ("GPATCH11 (Q8N954) is included in the IntAct-curated
-  interactions..."); replaced with the verbatim abstract text [PMID:25416956 "we describe a
-  systematic map of ?14,000 high-quality human binary protein-protein interactions"] and
+  interactions..."); replaced with the verbatim abstract text [source: PMID:25416956 "we describe a systematic map of ?14,000 high-quality human binary protein-protein interactions"] and
   noted that GPATCH11 appears only in the supplementary interaction data.
 - **Softened the Prp43 claim.** The Sap34 abstract does not demonstrate activation; it shows
-  a G-patch-dependent interaction [PMID:42260140 "of its G-patch domain for interaction with
-  ATP-dependent RNA helicase Prp43, suggesting that G-patch domain of Sap34 may contribute
-  to the regulation of Prp43 activity in early spliceosomes"]. Description and core_functions
+  a G-patch-dependent interaction [source: PMID:42260140 "of its G-patch domain for interaction with ATP-dependent RNA helicase Prp43, suggesting that G-patch domain of Sap34 may contribute to the regulation of Prp43 activity in early spliceosomes"]. Description and core_functions
   now say "interacts with ... suggesting regulation of Prp43 activity" rather than "activates".
 - **IEA GO:0003676 nucleic acid binding: KEEP_AS_NON_CORE → MODIFY**, proposed replacement
   GO:0003723 RNA binding. The G-patch module's ligand is RNA; GPATCH proteins carry

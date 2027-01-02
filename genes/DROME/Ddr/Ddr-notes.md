@@ -26,38 +26,19 @@ publication for either. They are not used in the review.
 
 ### Glial Ddr in axon ensheathment (Corty et al. 2022, PMID:36355066, full text cached)
 
-- In vivo RNAi screen in peripheral wrapping glia identified Ddr [PMID:36355066 "In an in
-  vivo RNA interference screen to identify glial genes required for axon ensheathment, we
-  identified the conserved receptor tyrosine kinase Discoidin domain receptor (Ddr)."]
-- CRISPR null alleles (frameshifts giving ~150-aa peptides) are viable [PMID:36355066 "Both
-  mutant alleles were homozygous viable and viable when placed in trans to large
-  deficiencies that uncover the Ddr locus."]
+- In vivo RNAi screen in peripheral wrapping glia identified Ddr [source: PMID:36355066 "In an in vivo RNA interference screen to identify glial genes required for axon ensheathment, we identified the conserved receptor tyrosine kinase Discoidin domain receptor (Ddr)."]
+- CRISPR null alleles (frameshifts giving ~150-aa peptides) are viable [source: PMID:36355066 "Both mutant alleles were homozygous viable and viable when placed in trans to large deficiencies that uncover the Ddr locus."]
 - Two isoforms: a short secreted-like 380-aa form and the 1054-aa full-length receptor
-  [PMID:36355066 "Ddr encodes two potential isoforms: a short isoform (380 amino acids) that
-  lacks transmembrane and kinase domains, and a full-length isoform that encodes a 1054
-  amino acid protein."] Q59DZ7 is the 1054-aa form.
-- Loss reduces larval axon ensheathment, rescued by Ddr in wrapping glia [PMID:36355066
-  "Similar phenotypes were observed in Ddr loss-of-function animals and could be rescued by
-  resupplying Ddr specifically in wrapping glia, confirming the specificity of our RNAi
-  results."]
+  [source: PMID:36355066 "Ddr encodes two potential isoforms: a short isoform (380 amino acids) that lacks transmembrane and kinase domains, and a full-length isoform that encodes a 1054 amino acid protein."] Q59DZ7 is the 1054-aa form.
+- Loss reduces larval axon ensheathment, rescued by Ddr in wrapping glia [source: PMID:36355066 "Similar phenotypes were observed in Ddr loss-of-function animals and could be rescued by resupplying Ddr specifically in wrapping glia, confirming the specificity of our RNAi results."]
 - Adult wing nerve: ensheathment normal, but axon caliber reduced and long-term neuron
-  survival reduced [PMID:36355066 "In adult nerves, loss of Ddr decreased long-term
-  survival of sensory neurons and significantly reduced axon caliber without overtly
-  affecting ensheathment."]; caliber reduction in both mutant and glial RNAi
-  [PMID:36355066 "We found that in both glial-specific Ddr knockdown and Ddr whole animal
-  mutant nerves the caliber of the dTSM axon was significantly reduced compared with
-  controls"]
+  survival reduced [source: PMID:36355066 "In adult nerves, loss of Ddr decreased long-term survival of sensory neurons and significantly reduced axon caliber without overtly affecting ensheathment."]; caliber reduction in both mutant and glial RNAi
+  [source: PMID:36355066 "We found that in both glial-specific Ddr knockdown and Ddr whole animal mutant nerves the caliber of the dTSM axon was significantly reduced compared with controls"]
 - Genetic interaction with Multiplexin (type XV/XVIII collagen): dominant, double
-  heterozygotes [PMID:36355066 "Although animals that were heterozygous for either gene
-  alone did not show defects in wrapping glia morphology, we found that the
-  double-heterozygous animals exhibited moderate to severe defects in glial morphology"].
-  Authors interpret Mp as a candidate ligand only [PMID:36355066 "the strong genetic
-  interaction we observed between Ddr and Mp is consistent with a model in which Mp acts as
-  a collagen ligand for Ddr during axonal ensheathment."] No binding or activation assay
+  heterozygotes [source: PMID:36355066 "Although animals that were heterozygous for either gene alone did not show defects in wrapping glia morphology, we found that the double-heterozygous animals exhibited moderate to severe defects in glial morphology"].
+  Authors interpret Mp as a candidate ligand only [source: PMID:36355066 "the strong genetic interaction we observed between Ddr and Mp is consistent with a model in which Mp acts as a collagen ligand for Ddr during axonal ensheathment."] No binding or activation assay
   was done; kinase activity of fly Ddr was not tested.
-- Ddr acts alongside EGFR and FGFR (Heartless) in ensheathment [PMID:36355066 "Ddr joins
-  two other receptor tyrosine kinases – EGFR and FGFR – as important and conserved
-  regulators of axon ensheathment"].
+- Ddr acts alongside EGFR and FGFR (Heartless) in ensheathment [source: PMID:36355066 "Ddr joins two other receptor tyrosine kinases – EGFR and FGFR – as important and conserved regulators of axon ensheathment"].
 
 ### Tau modifier screen (PMID:37919278, full text cached)
 

@@ -7,13 +7,13 @@ deep-research provider was used. Both SprP papers are cached with full text (PMC
 
 ### Literature
 
-- [PMID:24376018 "SprP variant S499A which had the catalytic serine replaced by alanine also did not show protease activity"]
+- [source: PMID:24376018 "SprP variant S499A which had the catalytic serine replaced by alanine also did not show protease activity"]
   Catalytic triad E262, H299, S499 (Glu in place of the usual Asp, which explains the UniProt CAUTION
   on missing conserved residues).
-- [PMID:26175208 "Our results confirm the classification of SprP as a serine protease"]; purified
+- [source: PMID:26175208 "Our results confirm the classification of SprP as a serine protease"]; purified
   SprP hydrolyses resorufin-casein, inhibited by AEBSF and TPCK, not by E-64, pepstatin A or EDTA;
-  [PMID:26175208 "SprP is autocatalytically activated by proteolysis"].
-- Deletion mutant: [PMID:24376018 "Examination of P. aeruginosa ΔsprP for its swimming, swarming, and twitching motility revealed that all three types of motility were virtually abolished"];
+  [source: PMID:26175208 "SprP is autocatalytically activated by proteolysis"].
+- Deletion mutant: [source: PMID:24376018 "Examination of P. aeruginosa ΔsprP for its swimming, swarming, and twitching motility revealed that all three types of motility were virtually abolished"];
   biofilm sixfold up, pyoverdine fivefold up, both complemented; 218 genes changed in the transcriptome.
 
 ### Annotation decisions

@@ -477,11 +477,11 @@ instead: an experimental evidence code, a cited PMID whose cache is
 gene it studies**. That took the class from the 25 the phrase list found to 42.
 
 The class is actually **48 rows across 17 genes**. The last six were routed into the *keep*
-bucket because their shared reason cited biology — and it took reading each row's qualifier
-to get them out. So the residual error does not live in the sweep; it lives in the triage of
+bucket because their shared reason cited biology — and it took reading each row's own
+term to get them out. So the residual error does not live in the sweep; it lives in the triage of
 what the sweep keeps, which is what the table below is for.
 
-**Then ask whether the cited biology contradicts *this* annotation, given its qualifier and
+**Then ask whether the cited biology contradicts *this* annotation, given its term and
 aspect.** This is the step that separates a sound `REMOVE` from one that only sounds sound:
 
 | Keep the `REMOVE` | Convert to `UNDECIDED` |
@@ -492,9 +492,10 @@ aspect.** This is the step that separates a sound `REMOVE` from one that only so
 
 The last row is the trap. Six Bcl2 rows carried "…or describes an enzymatic/molecular
 activity not enabled by Bcl2" — true of Bcl2, and irrelevant to every row it was applied to.
-Four were qualified `acts_upstream_of_or_within`, which asserts **regulation**, not
-catalysis; two were `located_in` cellular-component calls, which assert neither. **Read the
-qualifier and the aspect before accepting that a biological argument bites.**
+Four were biological-process rows, which assert a part in a process, not catalysis; two were
+cellular-component calls, which assert neither. **Read the term and its aspect before
+accepting that a biological argument bites.** Ignore any `acts_upstream_of*` qualifier: judge
+the term in its own right (CLAUDE.md).
 
 **A shared reason is suspicious only under a corrective action.** Reuse alone is not a
 signal: a reason string whose rows span ≥3 distinct terms occurs in **201 groups** across
@@ -552,7 +553,7 @@ over 19 terms on *"this term is too indirect, broad, or mechanistically ambiguou
 three-way disjunction that never says which disjunct applies, which is the shape dismantled
 under `REMOVE` in that same file.
 
-Apply this section's own qualifier-and-aspect test and the disjunction visibly breaks. Those
+Apply this section's own term-and-aspect test and the disjunction visibly breaks. Those
 19 terms span **all three aspects and five qualifiers** in `Bcl2-goa.tsv`: 3 `enables` MF, 21
 `involved_in` and 8 `acts_upstream_of_or_within` BP, 2 `located_in` and 2 `part_of` CC (36
 GOA rows for 35 review rows — one term carries a duplicate). So *"mechanistically ambiguous"*
@@ -949,7 +950,8 @@ Before a strong `REMOVE` on an IBA row, record that these checks were done:
   clade the seeds span, how each seed is related to it (one-to-one ortholog, ortholog
   across later duplications, paralog) and how similar they are in the family alignment.
   Validation warns when an overruled IBA row lacks it. See [docs/phylo.md](../docs/phylo.md).
-- The GO term definition, aspect, qualifier, and taxon constraints were checked.
+- The GO term definition, aspect, and taxon constraints were checked, and any `NOT` or
+  `contributes_to` flag was respected.
 - The GOA `WITH/FROM` field was read and the PANTHER `PTN...` node and seed
   proteins were recorded.
 - The target and seed proteins were placed in their PANTHER family/subfamily
@@ -1082,9 +1084,9 @@ as a secondary function.
 **The Problem**: Distinct from full pseudo-enzymes — the protein **retains part of the ancestral activity but lost a specific sub-activity**, and IBA transfers the lost sub-activity.
 
 **Examples (REMOVE — verified)**:
-- **CAPG (human)** — `GO:0051014` (actin filament **severing**): CAPG caps but does **not** sever. The original characterization (cached PMID:1322908) states verbatim that CAPG *"reversibly blocks the barbed ends of actin filaments but does not sever preformed actin"*. The severing term over-extends from the gelsolin/villin family; CAPG retains capping only.
+- **CAPG (human)** — `GO:0051014` (actin filament **severing**): CAPG caps but does **not** sever. The original characterization (cached PMID:1322908) states verbatim that CAPG *[source: PMID:1322908 "reversibly blocks the barbed ends of actin filaments but does not sever preformed actin"]*. The severing term over-extends from the gelsolin/villin family; CAPG retains capping only.
 - **human/CRYAA** — `GO:0042026` (protein **refolding**): αA-crystallin is an ATP-independent **holdase** that prevents aggregation but cannot refold clients. This one is corroborated **inside GOA itself**: there is an explicit curated `NOT|involved_in` (ISS) annotation to GO:0042026, which the IBA directly contradicts. UniProt describes only aggregation-prevention chaperone activity, no refolding.
-- **Worm small heat-shock proteins** — `GO:0042026` (protein refolding): a stronger version of the CRYAA case. hsp-16.2 is a holdase, not a foldase; and **hsp-12.3 / hsp-12.6 have *no* chaperone activity at all** — the title of PMID:9744800 is literally *"…Hsp12.2 and Hsp12.3 form tetramers and have no chaperone-like activity."* They are pseudo-sHSPs (tetramers/monomers rather than the large oligomers holdase function needs), so the family-level refolding IBA is fully refuted.
+- **Worm small heat-shock proteins** — `GO:0042026` (protein refolding): a stronger version of the CRYAA case. hsp-16.2 is a holdase, not a foldase; and **hsp-12.3 / hsp-12.6 have *no* chaperone activity at all** — the title of PMID:9744800 is literally *"…Hsp12.2 and Hsp12.3 form tetramers and have no chaperone-like activity." (PMID:9744800)* They are pseudo-sHSPs (tetramers/monomers rather than the large oligomers holdase function needs), so the family-level refolding IBA is fully refuted.
 - **sta-2 (worm, PTHR11801 STAT)** — `GO:0000978` (Pol II cis-regulatory region **sequence-specific DNA binding**) from the STAT root node **PTN000210448**. STA-2 keeps the STAT DNA-binding-domain *fold* but not its sequence-reading features: its UniProt entry has only the fold-level superfamilies (IPR008967, IPR012345) and lacks the STAT DNA-binding-domain signatures (Pfam PF02864, IPR013801, cd14801) that its DNA-binding paralog STA-1 carries; an OpenScientist analysis found none of the three base-contacting residues of DNA-bound STAT1 conserved, and Wang & Levy 2012 (PMID:24058748) saw no binding to a STAT motif. Marked over-annotated rather than removed, because STA-2 does regulate transcription; the DNA-binding transcription factor terms (`GO:0000981`, `GO:0003700`) are generalised to `GO:0140110` transcription regulator activity. The same family node is sound for STA-1, so this is a paralog-level sub-activity loss, not a node error. Unlike CAPG, absence of the activity is not demonstrated, only unsupported.
 - **Lesson**: capping≠severing and holdase≠foldase are sub-activity distinctions that family-level IBA flattens. The CRYAA and hsp-12.3 cases are especially clean because a curator negated the term (CRYAA) or a paper demonstrated zero activity (hsp-12.3).
 
@@ -1119,8 +1121,8 @@ as a secondary function.
 **Example - AGK (human)** — `GO:0001729` (ceramide kinase), `GO:0046513`/`GO:0046512` (ceramide/sphingosine biosynthesis):
 - AGK sits in PANTHER **PTHR12358**, which lumps "ACYLGLYCEROL KINASE" with "SPHINGOSINE KINASE." The ceramide-kinase IBA is propagated from a family node (Drosophila + mouse + node PTN008994514); the IEA/ISS variants both trace to one rodent ortholog (Q9ESW4).
 - **Three independent lines refute the activity in human AGK**, outweighing the family inference:
-  1. The direct human enzymology paper (the one UniProt itself cites): *"Significant phosphorylated products were only detected with monoacylglycerols and diacylglycerols as substrates, but not with any other lipid tested, including ceramide and sphingosine"* (PMID:15939762).
-  2. A second study: *"No evidence for phosphorylation of ceramide by the recently described multiple lipid kinase was found"* (PMID:16269826).
+  1. The direct human enzymology paper (the one UniProt itself cites): *[source: PMID:15939762 "Significant phosphorylated products were only detected with monoacylglycerols and diacylglycerols as substrates, but not with any other lipid tested, including ceramide and sphingosine"]*.
+  2. A second study: *[source: PMID:16269826 "No evidence for phosphorylation of ceramide by the recently described multiple lipid kinase was found"]*.
   3. UniProt's own FUNCTION line states *"Does not phosphorylate sphingosine (PubMed:15939762)"*; its sole ceramide claim is a weak **"By similarity"** tag (propagated from Q9ESW4), not direct evidence.
 - The dedicated ceramide kinase is the **separate** enzyme CERK. AGK's verified activity is MAG/DAG kinase (plus a kinase-independent TIM22 structural role).
 
@@ -1764,7 +1766,7 @@ The row is `GO_REF:0000033` with `WITH/FROM` `PANTHER:PTN001247822|UniProtKB:Q9I
 | sta-1 | worm | Lineage gap: JAK-STAT from STAT node PTN000927860 (no JAK); same node gives a sign inversion on defense response (MODIFY to negative regulation) | MEDIUM | DRAFT |
 | gei-17 | worm | Lineage gap: neg. reg. of JAK-STAT inherited from PIAS node PTN000845825; no JAK in nematodes (IRD needed) | MEDIUM | DRAFT |
 | opa1, eat-3 | DANRE, worm | Mis-grouping: peroxisome fission on mito-fusion OPA1 | MEDIUM | COMPLETE |
-| hsp-12.3/hsp-12.6 | worm | Pseudo-sHSP: refolding, but "no chaperone-like activity" (PMID:9744800) | HIGH | COMPLETE |
+| hsp-12.3/hsp-12.6 | worm | Pseudo-sHSP: refolding, but [source: PMID:9744800 "no chaperone-like activity"] | HIGH | COMPLETE |
 | YAR1, ACL4 | yeast | Family over-transfer (Rps3 biogenesis factor; Rpl4 chaperone) | LOW | COMPLETE |
 | SIR3, lys-7, UBP3 | yeast, worm | Regulator/effector & downstream conflation | LOW | COMPLETE |
 | CASP12 | human | Pseudo-enzyme (UniProt "Inactive caspase-12") | MEDIUM | COMPLETE |

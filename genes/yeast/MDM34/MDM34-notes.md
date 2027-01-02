@@ -1,11 +1,11 @@
 # MDM34 notes (S. cerevisiae, P53083, YGL219C; alias MMM2)
 
 ## Gene-specific findings
-- OM protein: [PMID:14981098 "Mmm2p is located in the outer membrane."]; [PMID:19556461 "As expected from its assignment as an OMM protein, Mdm34-GFP relocalized uniformly to mitochondria in the absence of Mdm10, Mdm12, and Mmm1"]
-- Original paper phenotype: [PMID:14981098 "Lack of Mmm2p causes a defect in mitochondrial shape and loss of mitochondrial DNA (mtDNA) nucleoids."]
-- Gem1 recruitment: [PMID:38267654 "Mutating Mdm34-L248 to alanine in the endogenous locus caused a complete dissociation of Gem1 from ERMES"]
-- SMP domain lipid binding is inferred only: [PMID:29279306 "Mdm34 also contains an SMP domain and may thus be another possible lipid-binding component on the mitochondrial surface like Mmm1 in the ER membrane."]
-- MAD substrate (mitochondrion IDA row): [PMID:27044889 "Mitochondria-associated degradation (MAD) mediated by the Cdc48 complex and proteasome degrades ubiquitinated mitochondrial outer-membrane proteins."]
+- OM protein: [source: PMID:14981098 "Mmm2p is located in the outer membrane."]; [source: PMID:19556461 "As expected from its assignment as an OMM protein, Mdm34-GFP relocalized uniformly to mitochondria in the absence of Mdm10, Mdm12, and Mmm1"]
+- Original paper phenotype: [source: PMID:14981098 "Lack of Mmm2p causes a defect in mitochondrial shape and loss of mitochondrial DNA (mtDNA) nucleoids."]
+- Gem1 recruitment: [source: PMID:38267654 "Mutating Mdm34-L248 to alanine in the endogenous locus caused a complete dissociation of Gem1 from ERMES"]
+- SMP domain lipid binding is inferred only: [source: PMID:29279306 "Mdm34 also contains an SMP domain and may thus be another possible lipid-binding component on the mitochondrial surface like Mmm1 in the ER membrane."]
+- MAD substrate (mitochondrion IDA row): [source: PMID:27044889 "Mitochondria-associated degradation (MAD) mediated by the Cdc48 complex and proteasome degrades ubiquitinated mitochondrial outer-membrane proteins."]
 - No GOA row asserts lipid transfer activity for Mdm34; none proposed (no direct assay).
 
 ## Deep research status (2026-10-09)
@@ -24,17 +24,17 @@ against `publications/PMID_*.md`.
 
 ## ERMES complex (shared context for MMM1, MDM10, MDM12, MDM34)
 
-- ERMES is an ER-mitochondria tether: [PMID:19556461 "Thus, one core molecular function of the Mmm1/Mdm10/Mdm12/Mdm34 complex is to connect ER and mitochondria, which can be bypassed by expressing a synthetic tether."]
-- Composition and topology: [PMID:37366411 "Mmm1 is an ER-resident membrane protein, Mdm10 and Mdm34 are mitochondrial outer membrane (MOM) proteins, and Mdm12 is a soluble subunit"]; Gem1 is a fifth, regulatory subunit [PMID:21945531 "We identified the calcium-binding GTPase Gem1 as a new ERMES subunit, revealing that ERMES is composed of five genuine subunits."]
-- Mmm1 is an ER protein, not an outer membrane protein: [PMID:19556461 "indicating that Mmm1 is N-glycosylated and therefore is an integral ER membrane protein that was misannotated as a mitochondrial protein"]
-- SMP domains of Mmm1/Mdm12 bind phospholipids and Mdm12 bridges Mmm1 to Mdm34: [PMID:26056272 "Last, we show that the three SMP-containing ERMES subunits form a ternary complex in which Mdm12 bridges Mmm1 to Mdm34."]
-- In situ architecture: [PMID:37165187 "Each bridge consists of three synaptotagmin-like mitochondrial lipid binding protein domains oriented in a zig-zag arrangement."]
-- Lipid transfer by the Mmm1-Mdm12 unit in vitro: [PMID:29279306 "In contrast, Mdm12 in a complex with Mmm1 mediated efficient lipid transfer between liposomes."]; [PMID:29279306 "This indicates that the lipid transfer activity of the Mmm1s–Mdm12 complex between membranes arises from the cooperation of Mmm1s and Mdm12."]
-- PS transport ER-to-mitochondria needs Mmm1, Mdm12, Mdm34: [PMID:27469264 "In the absence of Mmm1, Mdm12 or Mdm34 the PS transport from the ER to mitochondria was significantly impaired"]; PE export does not: [PMID:27469264 "It is thus likely that the PE transport is primarily mediated by uncharacterized factors other than ERMES."]
-- In vivo lipid flux: [PMID:35654841 "we show that the ERMES and Vps13-Mcp1 complexes have transport activity in vivo"]
-- Native ER-anchored Mmm1 can be the sole transporter (with an artificial tether) if Mdm10 is present; mitochondria-anchored Mmm1 even complements the quadruple deletion [PMID:42095818 "Indeed, Mmm1-mNG-Fis1C could functionally complement the quadruple ERMES deletion mutant"]: [PMID:42095818 "our results suggest that Mmm1 can act as the sole lipid transporter at the ER-mitochondrial contact sites, provided that Mdm10 is present, even in the absence of the other two subunits"]
-- Many ERMES phenotypes are secondary: [PMID:26370498 "The fact that it suppresses ERMES mtDNA defects indicates that these are secondary to the loss of a primary ERMES function."]; morphology rescued by synthetic tether [PMID:19556461 "ChiMERA expression also restored the mitochondrial morphology of mdm12Δ and mdm34Δ strains"]
-- Evolution (context only, computational): [PMID:42822426 "the endoplasmic reticulum (ER)-mitochondria encounter structure (ERMES) complex from LOCA mitochondria, but human mitochondria lost these pathways"]
+- ERMES is an ER-mitochondria tether: [source: PMID:19556461 "Thus, one core molecular function of the Mmm1/Mdm10/Mdm12/Mdm34 complex is to connect ER and mitochondria, which can be bypassed by expressing a synthetic tether."]
+- Composition and topology: [source: PMID:37366411 "Mmm1 is an ER-resident membrane protein, Mdm10 and Mdm34 are mitochondrial outer membrane (MOM) proteins, and Mdm12 is a soluble subunit"]; Gem1 is a fifth, regulatory subunit [source: PMID:21945531 "We identified the calcium-binding GTPase Gem1 as a new ERMES subunit, revealing that ERMES is composed of five genuine subunits."]
+- Mmm1 is an ER protein, not an outer membrane protein: [source: PMID:19556461 "indicating that Mmm1 is N-glycosylated and therefore is an integral ER membrane protein that was misannotated as a mitochondrial protein"]
+- SMP domains of Mmm1/Mdm12 bind phospholipids and Mdm12 bridges Mmm1 to Mdm34: [source: PMID:26056272 "Last, we show that the three SMP-containing ERMES subunits form a ternary complex in which Mdm12 bridges Mmm1 to Mdm34."]
+- In situ architecture: [source: PMID:37165187 "Each bridge consists of three synaptotagmin-like mitochondrial lipid binding protein domains oriented in a zig-zag arrangement."]
+- Lipid transfer by the Mmm1-Mdm12 unit in vitro: [source: PMID:29279306 "In contrast, Mdm12 in a complex with Mmm1 mediated efficient lipid transfer between liposomes."]; [source: PMID:29279306 "This indicates that the lipid transfer activity of the Mmm1s–Mdm12 complex between membranes arises from the cooperation of Mmm1s and Mdm12."]
+- PS transport ER-to-mitochondria needs Mmm1, Mdm12, Mdm34: [source: PMID:27469264 "In the absence of Mmm1, Mdm12 or Mdm34 the PS transport from the ER to mitochondria was significantly impaired"]; PE export does not: [source: PMID:27469264 "It is thus likely that the PE transport is primarily mediated by uncharacterized factors other than ERMES."]
+- In vivo lipid flux: [source: PMID:35654841 "we show that the ERMES and Vps13-Mcp1 complexes have transport activity in vivo"]
+- Native ER-anchored Mmm1 can be the sole transporter (with an artificial tether) if Mdm10 is present; mitochondria-anchored Mmm1 even complements the quadruple deletion [source: PMID:42095818 "Indeed, Mmm1-mNG-Fis1C could functionally complement the quadruple ERMES deletion mutant"]: [source: PMID:42095818 "our results suggest that Mmm1 can act as the sole lipid transporter at the ER-mitochondrial contact sites, provided that Mdm10 is present, even in the absence of the other two subunits"]
+- Many ERMES phenotypes are secondary: [source: PMID:26370498 "The fact that it suppresses ERMES mtDNA defects indicates that these are secondary to the loss of a primary ERMES function."]; morphology rescued by synthetic tether [source: PMID:19556461 "ChiMERA expression also restored the mitochondrial morphology of mdm12Δ and mdm34Δ strains"]
+- Evolution (context only, computational): [source: PMID:42822426 "the endoplasmic reticulum (ER)-mitochondria encounter structure (ERMES) complex from LOCA mitochondria, but human mitochondria lost these pathways"]
 
 ## Complex-level curation calls applied consistently
 
@@ -56,5 +56,5 @@ against `publications/PMID_*.md`.
   the genes already carry.
 
 ## Description follow-up (SGD text)
-- SGD says ERMES "may" coordinate mtDNA replication and growth. Mdm34 loss causes nucleoid loss [PMID:14981098 "Lack of Mmm2p causes a defect in mitochondrial shape and loss of mitochondrial DNA (mtDNA) nucleoids."], but ERMES mtDNA defects are suppressed by VPS13 gain-of-function alleles and look secondary [PMID:26370498 "The fact that it suppresses ERMES mtDNA defects indicates that these are secondary to the loss of a primary ERMES function."]. No replication-coordination role is added.
-- SGD says ERMES co-localizes with peroxisomes and with concentrated areas of pyruvate dehydrogenase. Cohen et al. 2014 found peroxisomes at specific mitochondrial subdomains [PMID:24722918 "peroxisomes are not randomly distributed in cells but are rather localized to specific mitochondrial subdomains such as mitochondria-ER junctions and sites of acetyl-CoA synthesis."]. This is spatial context for peroxisome positioning, peripheral to Mdm34 function.
+- SGD says ERMES "may" coordinate mtDNA replication and growth. Mdm34 loss causes nucleoid loss [source: PMID:14981098 "Lack of Mmm2p causes a defect in mitochondrial shape and loss of mitochondrial DNA (mtDNA) nucleoids."], but ERMES mtDNA defects are suppressed by VPS13 gain-of-function alleles and look secondary [source: PMID:26370498 "The fact that it suppresses ERMES mtDNA defects indicates that these are secondary to the loss of a primary ERMES function."]. No replication-coordination role is added.
+- SGD says ERMES co-localizes with peroxisomes and with concentrated areas of pyruvate dehydrogenase. Cohen et al. 2014 found peroxisomes at specific mitochondrial subdomains [source: PMID:24722918 "peroxisomes are not randomly distributed in cells but are rather localized to specific mitochondrial subdomains such as mitochondria-ER junctions and sites of acetyl-CoA synthesis."]. This is spatial context for peroxisome positioning, peripheral to Mdm34 function.

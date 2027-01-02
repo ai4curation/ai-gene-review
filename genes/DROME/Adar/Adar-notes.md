@@ -34,22 +34,14 @@ NMR structure (PDB 2LJH).
 ## Identity and evolution
 
 - dADAR is the fly ortholog of vertebrate ADAR2 (ADARB1); insects lost ADAR1
-  [PMID:21622951 "The strong functional similarity of human ADAR2 and Drosophila Adar
-  suggests rather that these are true orthologs."]; [PMID:21622951 "The ADAR1 gene has been
-  lost several times, including during the evolution of insects and crustacea."].
-- Earliest characterisation [PMID:10917596 "dADAR is most homologous to the mammalian RNA
-  editing enzyme ADAR2, the enzyme that specifically edits the Q/R site in the pre-mRNA
-  encoding the glutamate receptor subunit GluR-B."].
+  [source: PMID:21622951 "The strong functional similarity of human ADAR2 and Drosophila Adar suggests rather that these are true orthologs."]; [source: PMID:21622951 "The ADAR1 gene has been lost several times, including during the evolution of insects and crustacea."].
+- Earliest characterisation [source: PMID:10917596 "dADAR is most homologous to the mammalian RNA editing enzyme ADAR2, the enzyme that specifically edits the Q/R site in the pre-mRNA encoding the glutamate receptor subunit GluR-B."].
 - tRNA A37 inosine in flies is made by a separate enzyme, dADAT1 (Adat1, FBgn0028658),
-  which has no dsRNA activity [PMID:10629039 "The enzyme has no activity on dsRNA
-  substrates but is a tRNA deaminase with specificity for adenosine 37 of insect alanine
-  tRNA."]. The ADAT1 enzymes are the functional homologues of yeast Tad1p
-  [PMID:10430867 "It represents the functional homologue of the recently identified yeast
-  protein Tad1p"], and human ADAT1 "does not modify adenosines residing in double-stranded
+  which has no dsRNA activity [source: PMID:10629039 "The enzyme has no activity on dsRNA substrates but is a tRNA deaminase with specificity for adenosine 37 of insect alanine tRNA."]. The ADAT1 enzymes are the functional homologues of yeast Tad1p
+  [source: PMID:10430867 "It represents the functional homologue of the recently identified yeast protein Tad1p"], and human ADAT1 "does not modify adenosines residing in double-stranded
   RNA or in pre-mRNAs that serve as substrates for ADAR1 or ADAR2" (PMID:10430867). The
   two enzyme classes share a deaminase domain and probably an ancestor
-  [PMID:10629039 "dADAT1 shows greater similarity to vertebrate ADARs than to yeast Tad1p,
-  supporting the hypothesis of a common evolutionary origin for ADARs and ADATs."].
+  [source: PMID:10629039 "dADAT1 shows greater similarity to vertebrate ADARs than to yeast Tad1p, supporting the hypothesis of a common evolutionary origin for ADARs and ADATs."].
 - No paper found that assays fly Adar (or any animal ADAR) on tRNA (PubMed "Drosophila Adar
   tRNA", 3 hits, none an assay; see Sources).
 
@@ -70,52 +62,31 @@ NMR structure (PDB 2LJH).
 
 ## Activity
 
-- In vitro deaminase activity on dsRNA [PMID:10917596 "Partially purified dADAR expressed
-  in Pichia pastoris has robust nonspecific A-to-I deaminase activity on synthetic dsRNA
-  substrates."]. Site-specific in vitro editing of fly and mammalian substrates compared
+- In vitro deaminase activity on dsRNA [source: PMID:10917596 "Partially purified dADAR expressed in Pichia pastoris has robust nonspecific A-to-I deaminase activity on synthetic dsRNA substrates."]. Site-specific in vitro editing of fly and mammalian substrates compared
   with human ADARs in PMID:21622951 (Figure 1) and PMID:22210494 (GluR-2 R/G site).
-- Catalytic-dead knock-in AdarE374A [PMID:32221286 "We demonstrate that Adar adenosine
-  deamination activity is necessary for normal locomotion and prevents age-dependent
-  neurodegeneration."].
-- In vivo: deletion abolishes all known site-specific editing [PMID:10966106 "Correspondingly,
-  all known Drosophila site-specific RNA editing (25 sites in three ion channel transcripts)
-  is abolished."]; editing is largely cotranscriptional [PMID:22658416 "We conclude that
-  ADAR-mediated editing is more widespread than previously indicated and largely occurs
-  cotranscriptionally."].
-- dsRNA binding: dsRBD1 NMR structure and RNA titration [PMID:22210494 "Here, we report the
-  solution structure of the N-terminal dsRNA binding domain (dsRBD) of dADAR and use NMR
-  chemical shift perturbations to identify the protein surface involved in RNA binding."].
+- Catalytic-dead knock-in AdarE374A [source: PMID:32221286 "We demonstrate that Adar adenosine deamination activity is necessary for normal locomotion and prevents age-dependent neurodegeneration."].
+- In vivo: deletion abolishes all known site-specific editing [source: PMID:10966106 "Correspondingly, all known Drosophila site-specific RNA editing (25 sites in three ion channel transcripts) is abolished."]; editing is largely cotranscriptional [source: PMID:22658416 "We conclude that ADAR-mediated editing is more widespread than previously indicated and largely occurs cotranscriptionally."].
+- dsRNA binding: dsRBD1 NMR structure and RNA titration [source: PMID:22210494 "Here, we report the solution structure of the N-terminal dsRNA binding domain (dsRBD) of dADAR and use NMR chemical shift perturbations to identify the protein surface involved in RNA binding."].
 - Auto-editing: Adar edits its own transcript (S/G site near the active site; residue 430
-  of the displayed isoform), and the edited isoform is less active [PMID:15920480 "We show
-  that editing restricts ADAR function since the edited isoform of ADAR is less active in
-  vitro and in vivo than the genome-encoded, unedited isoform."].
-- pri-miRNA editing: let-7-Complex [PMID:24561617 "Here we show that RNA editing by
-  Drosophila ADAR modulates the expression of three co-transcribed miRNAs encoded by the
-  evolutionarily conserved let-7-Complex (let-7-C) locus."].
+  of the displayed isoform), and the edited isoform is less active [source: PMID:15920480 "We show that editing restricts ADAR function since the edited isoform of ADAR is less active in vitro and in vivo than the genome-encoded, unedited isoform."].
+- pri-miRNA editing: let-7-Complex [source: PMID:24561617 "Here we show that RNA editing by Drosophila ADAR modulates the expression of three co-transcribed miRNAs encoded by the evolutionarily conserved let-7-Complex (let-7-C) locus."].
 - Editing-independent roles: high-level catalytically inactive Adar rescues
   neurodegeneration and Adar loss induces Dicer-2-dependent innate immune gene expression
   (PMID:32221286); catalytically inactive Adar suppresses R-loops and genome instability
-  [PMID:40660165 "Strikingly, a catalytically inactive Adar mutant (E374A), which lacks
-  A-to-I editing activity, retained its ability to suppress R-loop accumulation and
-  preserve genome integrity."].
+  [source: PMID:40660165 "Strikingly, a catalytically inactive Adar mutant (E374A), which lacks A-to-I editing activity, retained its ability to suppress R-loop accumulation and preserve genome integrity."].
 
 ## Localization
 
-- Nuclear, with nucleolar enrichment and extra-nucleolar nuclear punctae [PMID:22531175
-  "All endogenous HA-tagged dADARs co-localized with the nucleolus to a degree that was
-  independent of auto-editing status"]; [PMID:22037499 "Whereas dADAR primarily resides in
-  the nucleus where A-to-I deamination normally occurs, FMRP is mostly observed in the
-  cytoplasm despite containing nuclear localization and export signals"].
+- Nuclear, with nucleolar enrichment and extra-nucleolar nuclear punctae [source: PMID:22531175 "All endogenous HA-tagged dADARs co-localized with the nucleolus to a degree that was independent of auto-editing status"]; [source: PMID:22037499 "Whereas dADAR primarily resides in the nucleus where A-to-I deamination normally occurs, FMRP is mostly observed in the cytoplasm despite containing nuclear localization and export signals"].
 - Human ADAR1 isoforms tested in flies: the nuclear p110 form, not the cytoplasmic p150,
-  suppresses neurodegeneration [PMID:21622951 "suggesting that suppression of
-  neurodegeneration is associated with nuclear localization of the ADAR proteins"].
+  suppresses neurodegeneration [source: PMID:21622951 "suggesting that suppression of neurodegeneration is associated with nuclear localization of the ADAR proteins"].
 - No fly paper reports cytoplasmic Adar (PubMed "Drosophila Adar cytoplasmic", 10 hits;
   "Drosophila ADAR subcellular localization", 2 hits; checked 2026-11-17). The isoforms
   differ at the N-terminus (two promoters) and in the dsRBD1-dsRBD2 spacer (exon 3a,
   residues 147-184); no isoform has been reported to be cytoplasmic.
 - The worm cytoplasm seeds are mainly nuclear too; ADR-2 is cytoplasmic only when ADBP-1 is
-  lost [PMID:39036970 "Additionally, both ADARs are mainly in the nucleus."];
-  [PMID:39036970 "In adbp-1 mutant worms, ADR-2 is mislocalized, while ADR-1 is not"].
+  lost [source: PMID:39036970 "Additionally, both ADARs are mainly in the nucleus."];
+  [source: PMID:39036970 "In adbp-1 mutant worms, ADR-2 is mislocalized, while ADR-1 is not"].
 
 ## Physiology (phenotypes; necessity, mostly downstream of editing of neuronal transcripts)
 
@@ -123,13 +94,9 @@ NMR structure (PDB 2LJH).
   age-dependent neurodegeneration in nulls (PMID:10966106); circadian motor patterns and
   male courtship in hypomorphs (PMID:21078670); auto-editing alters behaviour
   (PMID:22531175).
-- Hypoxia and heat: hypnos-2 mutants [PMID:11254668 "dADAR, for which there are mammalian
-  homologues, is essential for adaptation to altered environmental stresses such as O2
-  deprivation and for the prevention of premature neuronal degeneration"].
+- Hypoxia and heat: hypnos-2 mutants [source: PMID:11254668 "dADAR, for which there are mammalian homologues, is essential for adaptation to altered environmental stresses such as O2 deprivation and for the prevention of premature neuronal degeneration"].
 - Oxidative stress: Adar mutants resist paraquat (PMID:15530657, Chen et al. 2004).
-- Neuronal excitability [PMID:24137011 "Adar-overexpressing larval motor neurons show reduced
-  excitability whereas Adar(5G1) null mutant or targeted Adar knockdown motor neurons
-  exhibit increased excitability."].
+- Neuronal excitability [source: PMID:24137011 "Adar-overexpressing larval motor neurons show reduced excitability whereas Adar(5G1) null mutant or targeted Adar knockdown motor neurons exhibit increased excitability."].
 - Male germline: endogenous Adar in GSCs and spermatocytes; loss expands the
   transit-amplifying region via BMP signalling (PMID:38891830).
 

@@ -10,10 +10,8 @@ kept consistent with those notes and summarised at the end of this file.
   rest.genenames.org, 2026-10-04). GRCh37 position chr4:117220016-117221478 [PMID:31753007].
   UniProt S4R3P1 is **PE3, "Inferred from homology"** - like L11 and L12, and unlike L1-L8, there is
   no recorded transcript-level evidence. Bodzioch et al. reported expression for ten of the thirteen
-  loci [PMID:19477263 "At least ten of these nuclear genes are expressed in human tissues, and respond
-  to staurosporine (STS) and beta-carotene."], and the later lookup gives the range explicitly
-  [PMID:31753007 "The study showed that MTRNR2L1–MTRNR2L10 were expressed variably in most human
-  tissues"], leaving L11-L13 out. (Ensembl ENSG00000270394 exists and the Bgee cross-reference in the
+  loci [source: PMID:19477263 "At least ten of these nuclear genes are expressed in human tissues, and respond to staurosporine (STS) and beta-carotene."], and the later lookup gives the range explicitly
+  [source: PMID:31753007 "The study showed that MTRNR2L1–MTRNR2L10 were expressed variably in most human tissues"], leaving L11-L13 out. (Ensembl ENSG00000270394 exists and the Bgee cross-reference in the
   UniProt entry reports testis-biased expression, so the locus is not silent in every dataset; what is
   missing is a published, locus-resolved measurement.)
 - 24 aa `MDTQGFSCLLLLISEIDLSVKRRI`; 18/24 vs humanin `MAPRGFSCLLLLTSEIDLPVKRRA`
@@ -22,17 +20,13 @@ kept consistent with those notes and summarised at the end of this file.
   far to keep it) and Ser14. Residues lost that humanin needs: Pro3 (humanin P3A abolishes activity),
   Thr13, Pro19.
 - The two decisive changes are the same pair the defining paper singled out
-  [PMID:19477263 "Proline vs serine in position 19 may determine whether the peptide is secreted or
-  not, while threonine in position 13 may be important for cell surface receptor binding."]:
+  [source: PMID:19477263 "Proline vs serine in position 19 may determine whether the peptide is secreted or not, while threonine in position 13 may be important for cell surface receptor binding."]:
   - **Pro19->Ser** damages one of the two humanin secretion segments
-    [PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid
-    structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"],
+    [source: PMID:35372353 "HN was found to be an extracellularly secreted factor whereby two amino acid structures, Leu9-Leu11, and Pro19-Va120, appear to be essential for the secretion of HN peptide"],
     so the extracellular rows, which exist only by transfer from humanin, are contradicted by the
     source paper's own criterion -> REMOVE (both IEA and ISS). Same decision as L3, L4, L7 and L11.
   - **Thr13->Ile** is precisely the natural HN5 polymorphism whose effect was measured
-    [PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5
-    variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the
-    wild type HN5 peptide."].
+    [source: PMID:19477263 "Cytoprotection against the STS-induced apoptosis conferred by the polymorphic HN5 variant, in which threonine in position 13 is replaced with isoleucine, is reduced compared to the wild type HN5 peptide."].
     Reduced, not abolished - so the two IBA rows are MARK_AS_OVER_ANNOTATED, not REMOVE. This is the
     same reading as for L11, and it is the reason L13 is treated less harshly than L7, whose Ser14->Arg
     is on the list of humanin substitutions that abolish activity outright.
@@ -48,8 +42,7 @@ kept consistent with those notes and summarised at the end of this file.
   So there is **no locus-specific publication** for MTRNR2L13.
 - Genetics: the CAD lookup found the L13 region variant rs78083998 to be the top within-gene variant
   of all thirteen loci (meta-analysis P = 0.042), and rs10020248 at P = 0.013, but
-  [PMID:31753007 "None of the found associations were statistically significant after correction for
-  multiple testing."]
+  [source: PMID:31753007 "None of the found associations were statistically significant after correction for multiple testing."]
   That is the only genetics-scale evidence touching this locus, and it is negative.
 - Actions: 2 REMOVE (extracellular, IEA + ISS), 4 MARK_AS_OVER_ANNOTATED (cytoplasm IEA + ISS, the
   two PANTHER IBA rows). `core_functions: []`, no NEW terms.
@@ -62,15 +55,12 @@ cytoprotection, BAX/BID/BIM binding, FPRL1/FPR2 engagement, the CNTFR-alpha/WSX-
 complex. Bodzioch et al. 2009 (PMID:19477263, PubMed-verified, Genomics 94:247-256) found thirteen
 MT-RNR2-like sequences in the nuclear genome whose reading frames would encode humanin-like peptides
 HN1-HN13
-[PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13
-MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct full-length
-HN-like peptides."].
+[source: PMID:19477263 "We provide bioinformatic and expression data suggesting the existence of 13 MT-RNR2-like nuclear loci predicted to maintain the open reading frames of 15 distinct full-length HN-like peptides."].
 That paper is the single primary source behind every UniProt MTRNR2L entry, and its own title calls
 the functionality *potential*. UniProt says the same in a CAUTION line on each entry: the active
 peptide is the product of the mitochondrial gene, and whether any nuclear locus makes a
 physiologically active peptide is open. A 2022 review restates the position
-[PMID:35372353 "It is predicted that these various isoforms might contribute to differential
-neuroprotective effects and receptor binding, but their individual roles remain to be investigated."].
+[source: PMID:35372353 "It is predicted that these various isoforms might contribute to differential neuroprotective effects and receptor binding, but their individual roles remain to be investigated."].
 HGNC classes all thirteen as pseudogenes.
 
 ### What the GOA rows on MTRNR2L13 assert

@@ -18,7 +18,7 @@ background only) the completed human KRIT1 review.
 
 - PANTHER: Q6S5J6 is in PTHR13283:SF11 (KREV INTERACTION TRAPPED PROTEIN 1), the same
   subfamily as human KRIT1 O00522 and zebrafish krit1 (F1REV3)
-  [file:mouse/Krit1/Krit1-uniprot.txt "PANTHER; PTHR13283:SF11; KREV INTERACTION TRAPPED PROTEIN 1; 1."].
+  [source: file:mouse/Krit1/Krit1-uniprot.txt "PANTHER; PTHR13283:SF11; KREV INTERACTION TRAPPED PROTEIN 1; 1."].
   The FRMD8 subfamilies of PTHR13283 have a different function (iRhom/ADAM17 stabilization),
   so nothing is transferred between KRIT1 and FRMD8.
 - PAINT (interpro/panther/PTHR13283/PTHR13283-paint.tsv): mouse Krit1 (MGI:1930618) is an IBD
@@ -35,17 +35,17 @@ background only) the completed human KRIT1 review.
 - Embryonic vascular requirement: Krit1-null embryos die mid-gestation with primary vascular
   defects (dilated cranial vessels from E8.5, enlarged caudal dorsal aorta with increased EC
   proliferation, narrowed branchial arch arteries) and loss of arterial Efnb2/Notch markers
-  [PMID:14993192 "Homozygous mutant embryos die in mid-gestation and the first detectable defects are exclusively vascular in nature"].
+  [source: PMID:14993192 "Homozygous mutant embryos die in mid-gestation and the first detectable defects are exclusively vascular in nature"].
 - Endothelial barrier / RhoA-ROCK: Krit1+/- mouse ECs have twofold higher monolayer
   permeability and raised pMLC; Krit1+/- mice show increased brain and lung leak reversed
-  by fasudil [PMID:20308363 "Krit1+/− endothelial monolayers were twofold more permeable than WT."].
+  by fasudil [source: PMID:20308363 "Krit1+/− endothelial monolayers were twofold more permeable than WT."].
 - ROS homeostasis: Krit1-/- MEFs have elevated ROS, lower SOD2/FoxO1, and ROS falls on
-  re-expression [PMID:20668652 "ROS levels in KRIT1(-/-) cells are significantly and dose-dependently reduced after restoration of KRIT1 expression"].
+  re-expression [source: PMID:20668652 "ROS levels in KRIT1(-/-) cells are significantly and dose-dependently reduced after restoration of KRIT1 expression"].
 - Autophagy: Krit1-KO MEFs show suppressed autophagy via mTOR up-regulation [PMID:26417067].
   Indirect; not annotated.
 - HEG1-KRIT1-CCM2: mouse KRIT1 expressed in HEK293 is pulled down by the HEG1 tail and
   greatly enhances CCM2 recruitment to it
-  [PMID:19151727 "demonstrating that KRIT1 significantly facilitates CCM2 interaction with the HEG1 receptor tail"].
+  [source: PMID:19151727 "demonstrating that KRIT1 significantly facilitates CCM2 interaction with the HEG1 receptor tail"].
 - CCM2/CCM2L competition for CCM1 binding [PMID:22898778]; Nd1-L (Ivns1abp) binding
   needing an intact FERM domain (isoform KRIT1A but not KRIT1B) [PMID:22970292].
 - Endocardial Krit1 deletion (Nfatc1Cre;Krit1fl/fl) causes MEKK3-dependent Klf2/Klf4 and

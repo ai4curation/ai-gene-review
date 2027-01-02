@@ -66,6 +66,7 @@ def test_review_recovery_has_an_independent_runner_budget_and_credential():
         "contents": "read",
         "actions": "read",
         "pull-requests": "read",
+        "issues": "read",
     }
     assert retry["env"]["RETRY_LIMIT"] == "${{ inputs.max_review_retries || '5' }}"
     checkout = _step(retry, "Checkout trusted default branch")

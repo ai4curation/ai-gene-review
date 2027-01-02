@@ -29,16 +29,10 @@ No notes file existed before this session; this is the first entry. ProtNLM2 fil
   is just downstream; it is unknown which SBP(s) the permease uses.
 - The two Ngo0372 pocket residues tested by mutagenesis (Tyr59, crucial for L-cystine
   binding, and Trp97 in the paper's numbering) align to D3VIU4 Tyr49 and Trp87.
-- Literature: B. subtilis TcyABC (YckKJI) mediates L-cystine uptake [PMID:15262924
-  "The symporter YhcL and two ATP binding cassette transporters, YtmJKLMN and YckKJI, were
-  shown to mediate L-cystine uptake in Bacillus subtilis."]; Ngo0372 binds L-cystine with
-  Kd 21 nM [PMID:22138345 "Dissociation constants of 21 and 33 nM for L-cystine and
-  L-selenocystine, respectively, were determined by isothermal titration calorimetry."];
-  E. coli FliY [PMID:26350134 "The FliY periplasmic protein binds cystine and had been
-  proposed to be the periplasmic binding component of an import system"]. The same paper
-  cautions that similarity alone is approximate [PMID:26350134 "periplasmic binding proteins
-  and secondary transporters may exhibit significant similarity to FliY and YdjN without
-  employing cystine as a substrate."].
+- Literature: B. subtilis TcyABC (YckKJI) mediates L-cystine uptake [source: PMID:15262924 "The symporter YhcL and two ATP binding cassette transporters, YtmJKLMN and YckKJI, were shown to mediate L-cystine uptake in Bacillus subtilis."]; Ngo0372 binds L-cystine with
+  Kd 21 nM [source: PMID:22138345 "Dissociation constants of 21 and 33 nM for L-cystine and L-selenocystine, respectively, were determined by isothermal titration calorimetry."];
+  E. coli FliY [source: PMID:26350134 "The FliY periplasmic protein binds cystine and had been proposed to be the periplasmic binding component of an import system"]. The same paper
+  cautions that similarity alone is approximate [source: PMID:26350134 "periplasmic binding proteins and secondary transporters may exhibit significant similarity to FliY and YdjN without employing cystine as a substrate."].
 - PAINT: PTN000438641 (taxon:2) carries IBD GO:0030288 and GO:0016597 in PTHR35936, but
   D3VIU4 has no IBA rows in GOA, so its descent from that node is not established here.
 

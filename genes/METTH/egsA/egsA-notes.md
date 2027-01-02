@@ -12,13 +12,10 @@ native organism and N-terminally sequenced. It is *the* archaeal
 *sn*-glycerol-1-phosphate dehydrogenase: the enzyme that makes the G1P
 enantiomer used as the glycerophosphate backbone of archaeal ether lipids, and
 the enzyme on which the "lipid divide" argument was originally built
-[PMID:9419225 "The enzyme responsible to the formation of Archaea-specific
-glycerophosphate was found to be NAD(P)-linked sn-glycerol-1-phosphate (G-1-P)
-dehydrogenase"].
+[source: PMID:9419225 "The enzyme responsible to the formation of Archaea-specific glycerophosphate was found to be NAD(P)-linked sn-glycerol-1-phosphate (G-1-P) dehydrogenase"].
 
 Quaternary structure differs from the bacterial enzyme: a homooctamer here
-[PMID:9348086 "molecular mass of 302 kDa on gel-filtration chromatography,
-indicating it is present as a homooctamer"], against a homodimer for *B.
+[source: PMID:9348086 "molecular mass of 302 kDa on gel-filtration chromatography, indicating it is present as a homooctamer"], against a homodimer for *B.
 subtilis* AraM. Thermophilic optimum, 75 °C, near-neutral pH, potassium-stimulated
 [PMID:9348086].
 
@@ -35,8 +32,7 @@ There are no IBA rows (checked the REFERENCE column of `egsA-goa.tsv`: four
 METTH is a prokaryote, so CLAUDE.md's cytoplasm policy puts this under the
 "Prokaryotes" clause: cytoplasm is the main localisation contrast and is
 informative. Never `TOO_GENERAL` here. The protein was purified from a cell-free
-extract as a soluble, highly oligomeric species [PMID:9348086 "was purified
-7,600-fold from a cell free extract by ammonium sulfate fractionation"], its
+extract as a soluble, highly oligomeric species [source: PMID:9348086 "was purified 7,600-fold from a cell free extract by ammonium sulfate fractionation"], its
 cofactors are soluble nicotinamides and its substrate is a glycolytic
 intermediate. UniProt's own line is a curator inference (`ECO:0000305`), which is
 as precise as the evidence allows; no sub-cellular fractionation of the native
@@ -55,19 +51,13 @@ change in an archaeon:
    made by this enzyme *is* the glycerophosphate backbone of the membrane
    phospholipids; the whole point of the enantiomer is that there is no other
    backbone. UniProt states it as curated function on this entry
-   [file:METTH/egsA/egsA-uniprot.txt "The G1P thus generated is used as the
-   glycerophosphate backbone of phospholipids in the cellular membranes of
-   Archaea"], and the primary literature states it of this protein
-   [PMID:12913312 "sn-Glycerol-1-phosphate dehydrogenase is responsible for the
-   formation of the sn-glycerol-1-phosphate backbone of archaeal lipids"].
+   [source: file:METTH/egsA/egsA-uniprot.txt "The G1P thus generated is used as the glycerophosphate backbone of phospholipids in the cellular membranes of Archaea"], and the primary literature states it of this protein
+   [source: PMID:12913312 "sn-Glycerol-1-phosphate dehydrogenase is responsible for the formation of the sn-glycerol-1-phosphate backbone of archaeal lipids"].
    Unlike *B. subtilis*, where G1P lipids are a minor component and an
    alternative G1P route is suspected, no alternative route to G1P is known in
    Archaea.
 2. **The direction is measured, in this protein, and the authors drew the in
-   vivo conclusion themselves.** [PMID:9348086 "The Km for dihydroxyacetone
-   phosphate was 7.5 times smaller than that for sn-glycerol-1-phosphate,
-   suggesting that the formation of sn-glycerol-1-phosphate is the natural
-   direction in the cell"]. The curated kinetics agree and go further: Vmax for
+   vivo conclusion themselves.** [source: PMID:9348086 "The Km for dihydroxyacetone phosphate was 7.5 times smaller than that for sn-glycerol-1-phosphate, suggesting that the formation of sn-glycerol-1-phosphate is the natural direction in the cell"]. The curated kinetics agree and go further: Vmax for
    DHAP reduction is 610 (NADH) / 303 (NADPH) µmol/min/mg against 39.8 / 23.9
    for G1P oxidation, a ~13–15-fold bias, with K<sub>M</sub> for DHAP (2.17 /
    0.58 mM) well below that for G1P (16.3 / 4.8 mM). A direction-neutral
@@ -130,16 +120,12 @@ PMID:12913312, plus three `FT BINDING` Zn(2+) sites annotated catalytic (168,
 *inhibitor*: `CC ACTIVITY REGULATION` "Partially inhibited by divalent metal
 cations such as Co(2+), Cu(2+) and Ni(2+)" [PMID:9348086].
 
-The Zn identity on this entry traces to a homology model [PMID:12601138 "(1) the
-enzyme requires a Zn(2+) ion for its activity"], which is weak on its own — and
+The Zn identity on this entry traces to a homology model [source: PMID:12601138 "(1) the enzyme requires a Zn(2+) ion for its activity"], which is weak on its own — and
 is made weaker by the fact that the family's metal is not uniform: the *B.
-subtilis* ortholog was shown experimentally to use Ni(2+) [PMID:18558723, as
-quoted in the BACSU review: "on the presence of Ni (2+) instead of Zn (2+)"]. So
+subtilis* ortholog was shown experimentally to use Ni(2+) [source: PMID:18558723 "on the presence of Ni (2+) instead of Zn (2+)"] (as quoted in the BACSU review). So
 I went looking for structural evidence before refining, and found it: Carbone et
 al. 2015 solved the first archaeal G1PDH structures, from *Methanocaldococcus
-jannaschii*, **with the Zn(2+) in them** [PMID:26175150 "with bound substrate
-dihydroxyacetone phosphate, product G1P, NADPH, and Zn(2+) cofactor" … "the
-coordination of the Zn(2+) cofactor during catalysis"]. An archaeal G1PDH crystal
+jannaschii*, **with the Zn(2+) in them** [source: PMID:26175150 "with bound substrate dihydroxyacetone phosphate, product G1P, NADPH, and Zn(2+) cofactor"] [source: PMID:26175150 "the coordination of the Zn(2+) cofactor during catalysis"]. An archaeal G1PDH crystal
 structure containing Zn, plus cation-specificity measurements, converts the
 METTH model prediction into a well-supported family-level assignment on the
 archaeal side specifically. That is what justifies refining here while BACSU's

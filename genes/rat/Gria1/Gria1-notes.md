@@ -10,7 +10,7 @@
 - Template: the sibling review `genes/rat/Gria2` was used for consistency of actions on
   shared AMPA-receptor terms. Key difference from GluA2: GluA1 is not Q/R edited, so
   GluA1-containing GluA2-lacking receptors are Ca2+-permeable
-  [PMID:1709304 "At physiological resting potentials, KA and AMPA elicited inward calcium currents in oocytes expressing GluR1, GluR3, and GluR1 plus GluR3."].
+  [source: PMID:1709304 "At physiological resting potentials, KA and AMPA elicited inward calcium currents in oocytes expressing GluR1, GluR3, and GluR1 plus GluR3."].
   GO:0022849 glutamate-gated calcium ion channel activity is therefore accepted here,
   whereas it was flagged for Gria2.
 

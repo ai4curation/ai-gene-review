@@ -11,14 +11,14 @@ mature chain 55-423.
   protoheme (heme b). UniProt FUNCTION: "Catalyzes the ferrous insertion into
   protoporphyrin IX and participates in the terminal step in the heme biosynthetic
   pathway." Catalytic activity RHEA:22584; EC=4.98.1.1
-  [PMID:8276824 "catalyzes the terminal step in the heme"; "the insertion of ferrous iron into protoporphyrin IX"].
+  [source: PMID:8276824 "catalyzes the terminal step in the heme"] [source: PMID:8276824 "the insertion of ferrous iron into protoporphyrin IX"].
 - **Cofactor.** Binds one [2Fe-2S] cluster (ChEBI:190135). Ligated by C196, C403,
   C406, C411 (four cysteine ligands per PDB 1HRK/2HRC). Cluster required for
   activity/stability; may act as an NO sensor
-  [PMID:8973195 "in ligating the [2Fe-2S] cluster"].
+  [source: PMID:8973195 "in ligating the [2Fe-2S] cluster"].
 - **Structure/subunit.** Homodimer on the matrix side of the inner mitochondrial
   membrane; peripheral membrane protein. Crystal structures 1HRK, 2HRC, etc.
-  [PMID:17261801 "homodimeric, inner mitochondrial membrane-associated enzyme"; "possesses an essential [2Fe-2S] cluster"].
+  [source: PMID:17261801 "homodimeric, inner mitochondrial membrane-associated enzyme"] [source: PMID:17261801 "possesses an essential [2Fe-2S] cluster"].
 - **Localization.** Mitochondrion inner membrane; peripheral membrane protein; matrix
   side (UniProt SUBCELLULAR LOCATION, by similarity to rat P22315). GOA carries
   GO:0005743 (mito inner membrane) and GO:0005739 (mitochondrion).
@@ -27,20 +27,20 @@ mature chain 55-423.
 
 - Forms the mitochondrial heme biosynthesis metabolon. Dimeric FECH bridges ABCB7
   and ABCB10 homodimers (complex required for heme biosynthesis / cellular iron
-  homeostasis) [PMID:30765471 "A dimeric ferrochelatase physically bridged ABCB7 and ABCB10"; "characterized a complex formed of"; "complex required for heme biosynthesis"].
+  homeostasis) [source: PMID:30765471 "A dimeric ferrochelatase physically bridged ABCB7 and ABCB10"] [source: PMID:30765471 "characterized a complex formed of"] [source: PMID:30765471 "complex required for heme biosynthesis"].
 - Interacts with PGRMC1 (and PGRMC2); PGRMC1 binding decreases FECH activity in vitro
   in a dose-dependent manner (proposed heme chaperone/sensor, regulator of product
-  release) [PMID:27599036 "In the presence of PGRMC1 in vitro measured FECH activity decreased in a dose dependent manner"].
+  release) [source: PMID:27599036 "In the presence of PGRMC1 in vitro measured FECH activity decreased in a dose dependent manner"].
 - Frataxin (FXN) delivers iron to FECH for the terminal step (iron donor at the
-  matrix-side site of the homodimer) [PMID:15123683 "iron binding partner for Hs ferrochelatase that is capable of both delivering"; "a potential binding site for an iron donor protein on the matrix side"].
+  matrix-side site of the homodimer) [source: PMID:15123683 "iron binding partner for Hs ferrochelatase that is capable of both delivering"] [source: PMID:15123683 "a potential binding site for an iron donor protein on the matrix side"].
 - Forms oligomeric complex with mitoferrin-1 (SLC25A37/MFRN1) and ABCB10 to channel
-  iron to heme synthesis [PMID:36836934 "FECH forms an oligomeric complex with mitoferrin-1 (MFRN1), a mitochondrial iron transporter, and ATP-binding cassette sub-family B member 10 (ABCB10)"].
+  iron to heme synthesis [source: PMID:36836934 "FECH forms an oligomeric complex with mitoferrin-1 (MFRN1), a mitochondrial iron transporter, and ATP-binding cassette sub-family B member 10 (ABCB10)"].
 
 ## Disease
 
 - Erythropoietic protoporphyria (EPP1, MIM:177000). Many EPP1 loss-of-function
   variants (UniProt VARIANT block). Photosensitivity from protoporphyrin IX
-  accumulation. F417S has <2% normal activity [PMID:8276824 "The F417S mutant has less than 2% of the"; PMID:1376018 "which catalyzes the last step in the heme"; "elevated protoporphyrin levels"].
+  accumulation. F417S has <2% normal activity [source: PMID:8276824 "The F417S mutant has less than 2% of the"] [source: PMID:1376018 "which catalyzes the last step in the heme"] [source: PMID:1376018 "elevated protoporphyrin levels"].
 
 ## GOA notes
 

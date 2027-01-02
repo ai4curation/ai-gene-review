@@ -30,14 +30,12 @@ PMID:17079729 read via web fetch (not cached locally).
 
 1. Polyphosphate polymerase (polyP kinase, EC 2.7.4.1) catalytic subunit. Crystal structures of the
    central TTM/VTC domain (aa 189-480) with ATP show polyP winding through a tunnel; metal-assisted
-   gamma-phosphate transfer to an acceptor phosphate [PMID:19390046 "Nucleotide- and phosphate-bound
-   structures suggest that the enzyme functions by metal-assisted cleavage of the ATP gamma-phosphate,
-   which is then in-line transferred to an acceptor phosphate to form polyP chains."]. Mutagenesis
+   gamma-phosphate transfer to an acceptor phosphate [source: PMID:19390046 "Nucleotide- and phosphate-bound structures suggest that the enzyme functions by metal-assisted cleavage of the ATP gamma-phosphate, which is then in-line transferred to an acceptor phosphate to form polyP chains."]. Mutagenesis
    R264A/R266A abolishes activity; active-site K458; Mn2+ dependence (UniProt, ECO:0000269).
    VTC2/VTC3 carry I/L at the active-site lysine position, so VTC4 is the only catalytic subunit.
 2. Required for polyP accumulation in vivo: phm3 (= vtc4) deletion lacks detectable polyP
-   [PMID:11102525 "Both the phm3 Δ and phm4 Δ mutants lacked detectable polyP."]; confirmed by in-cell
-   31P-NMR [PMID:36759618 "We found that vtc1 and vtc4 are essential for the generation of the vacuolar polyP"].
+   [source: PMID:11102525 "Both the phm3 Δ and phm4 Δ mutants lacked detectable polyP."]; confirmed by in-cell
+   31P-NMR [source: PMID:36759618 "We found that vtc1 and vtc4 are essential for the generation of the vacuolar polyP"].
 3. Coupled synthesis and translocation into the vacuole lumen. Reconstituted VTC imports polyP it
    synthesises; cytosolic polyP is not imported; TM mutations block both synthesis and import
    [PMID:25315834]. Cryo-EM (Vtc1:Vtc3:Vtc4 = 3:1:1) shows a 15-TM channel to which each subunit

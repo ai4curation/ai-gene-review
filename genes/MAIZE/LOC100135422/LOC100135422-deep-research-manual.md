@@ -16,7 +16,7 @@ publications and PubMed/NCBI queries (2026-10-28).
 ## Mapping to ZmPMP3-1 of Fu et al. 2012 (PMID:22348040)
 
 Fu et al. 2012 list ZmPMP3-1 as a 58-aa protein, accession "EU364580", chromosome bin 10.03,
-predicted Mr 6390.71, pI 5.54 (Table 1) [PMID:22348040 "a full-length sequence of ZmPMP3-1 (EU364580) encoding a putative hydrophobic protein of 58 amino acids was obtained"].
+predicted Mr 6390.71, pI 5.54 (Table 1) [source: PMID:22348040 "a full-length sequence of ZmPMP3-1 (EU364580) encoding a putative hydrophobic protein of 58 amino acids was obtained"].
 
 - GenBank EU364580 resolves to a COX1 (cytochrome oxidase subunit I) fragment, not a PMP3 cDNA.
 - GenBank EU364508 ("Zea mays early drought induced protein mRNA", submitted Dec 2007 by
@@ -31,18 +31,18 @@ predicted Mr 6390.71, pI 5.54 (Table 1) [PMID:22348040 "a full-length sequence o
 
 - Localization: ZmPMP3-1-GFP in onion epidermal cells is at the cell periphery and remains with
   the retracted plasma membrane after plasmolysis in 30% sucrose
-  [PMID:22348040 "In these cells, the fluorescence was still detected in regions corresponding to the distorted plasma membrane"].
+  [source: PMID:22348040 "In these cells, the fluorescence was still detected in regions corresponding to the distorted plasma membrane"].
 - Expression: induced by NaCl in shoot and root
-  [PMID:22348040 "Under salt treatment, ZmPMP3-1 and ZmPMP3-5 were up-regulated in shoot and root"]; also responsive to drought, cold, ABA (family-level statement in abstract).
+  [source: PMID:22348040 "Under salt treatment, ZmPMP3-1 and ZmPMP3-5 were up-regulated in shoot and root"]; also responsive to drought, cold, ABA (family-level statement in abstract).
 - Yeast complementation: ZmPMP3-1 (and six of the other seven paralogs) suppressed Na+ and
   hygromycin B sensitivity of a pmp3 deletion strain (YR93-31, Δnha1 Δpmr2 Δpmp3)
-  [PMID:22348040 "the expression of the ZmPMP3 genes could suppress the sensitivity of mutant strains to the Na+ and hygromycin B"].
+  [source: PMID:22348040 "the expression of the ZmPMP3 genes could suppress the sensitivity of mutant strains to the Na+ and hygromycin B"].
   Membrane potential was not measured directly; it is inferred from hygromycin B sensitivity
-  [PMID:22348040 "Hygromycin B is a lipophilic toxic cation, which is taken up according to the membrane potential"].
+  [source: PMID:22348040 "Hygromycin B is a lipophilic toxic cation, which is taken up according to the membrane potential"].
 - Overexpression (35S::ZmPMP3-1 in Arabidopsis Col-0) enhanced growth under salt and increased
   transcripts of ion transporter (NHX1, AVP1, AHA2) and antioxidant genes — indirect, heterologous.
 - Authors acknowledge mechanism unknown; PMP3 proteins are probably not transporters
-  [PMID:22348040 "due to the small size of these polypeptides, they are likely not ion transporters"].
+  [source: PMID:22348040 "due to the small size of these polypeptides, they are likely not ion transporters"].
 
 ## Other literature checked
 

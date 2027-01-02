@@ -11,11 +11,11 @@ Deep research: `just deep-research-falcon human KHDRBS1 --fallback perplexity-li
 review is built from the cached publications (several have full text), the UniProt record and the PAINT/IBA rows.
 
 ### Experimentally established in human (usable as a transfer reference)
-- mRNA/pre-mRNA binding: Bcl-x mRNA [PMID:17371836 "We demonstrate that Sam68 binds the mRNA for Bcl-x and affects its alternative splicing."];
-  SMN2 exon 7 [PMID:20186123 "RNA pull-down assays and UV-crosslink experiments showed that Sam68 binds to this sequence."].
+- mRNA/pre-mRNA binding: Bcl-x mRNA [source: PMID:17371836 "We demonstrate that Sam68 binds the mRNA for Bcl-x and affects its alternative splicing."];
+  SMN2 exon 7 [source: PMID:20186123 "RNA pull-down assays and UV-crosslink experiments showed that Sam68 binds to this sequence."].
 - Regulation of alternative splicing: Bcl-xS, CD44 v5, SMN2 exon 7 [PMID:24514149, PMID:36537190, PMID:26080397].
 - SH3 binding via proline-rich motifs and SH2 binding when tyrosine-phosphorylated [PMID:7537265, PMID:9045636, PMID:10913193].
-- Nuclear, with Sam68/SLM nuclear bodies [PMID:10913193 "endogenous BRK and Sam68 colocalize in Sam68-SLM nuclear bodies (SNBs)"].
+- Nuclear, with Sam68/SLM nuclear bodies [source: PMID:10913193 "endogenous BRK and Sam68 colocalize in Sam68-SLM nuclear bodies (SNBs)"].
   Added as a NEW annotation, GO:0016604 nuclear body.
 
 ### PAINT propagation decisions (for transfer)

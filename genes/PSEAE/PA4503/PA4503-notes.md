@@ -12,21 +12,15 @@ deep-research provider was used; this file is my own literature research.
 
 - PA4503 is DppB, the first of the two integral-membrane permease subunits of the
   DppBCDF dipeptide ABC importer. Its PA14 ortholog PA14_58440 was renamed DppB
-  by Pletzer et al. [PMID:25338022 "Since the protein sequence of PA14_58440 shows
-  a high degree of homology to other dipeptide ABC transporters, we suggest
-  renaming this protein as DppB and refer to the operon as the dppBCDF operon."]
+  by Pletzer et al. [source: PMID:25338022 "Since the protein sequence of PA14_58440 shows a high degree of homology to other dipeptide ABC transporters, we suggest renaming this protein as DppB and refer to the operon as the dppBCDF operon."]
 - Operon: PAO1 PA4503-PA4506 = dppB, dppC (PA4504), dppD, dppF; the PA14 operon
-  is [PMID:25338022 "two encoding the hydrophobic permeases PA14_58440 and
-  PA14_58450 (dppC), and two encoding the hydrophilic nucleotide- and ATP-binding
-  proteins PA14_58470 (dppD) and PA14_58490 (dppF)"]. The PAO1/PA14 locus
+  is [source: PMID:25338022 "two encoding the hydrophobic permeases PA14_58440 and PA14_58450 (dppC), and two encoding the hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and PA14_58490 (dppF)"]. The PAO1/PA14 locus
   correspondence is from the operon order and the PseudoCAP curator's choice; it
   is not stated with PAO1 locus tags in the paper.
 - Domains: Pfam PF00528 BPD_transp_1 and PF19300 BPD_transp_1_N; PROSITE PS50928
   ABC_TM1; six predicted TM helices; PANTHER PTHR43163 (DppB-related), subfamily
   SF6; "OppBC subfamily" of binding protein-dependent permeases. Topology was also
-  predicted by the authors [PMID:25338022 "Topology analysis of the two ABC-type
-  permeases DppB and DppC using the TOPCONS prediction software [33] revealed the
-  typical six α-helical transmembrane spanning domains"].
+  predicted by the authors [source: PMID:25338022 "Topology analysis of the two ABC-type permeases DppB and DppC using the TOPCONS prediction software [33] revealed the typical six α-helical transmembrane spanning domains"].
 
 ### Literature
 
@@ -37,15 +31,11 @@ does not test DppB.
 
 What PMID:25338022 did:
 - Constructed a 3.95-kb deletion of the whole dppBCDF operon in PA14
-  [PMID:25338022 "In order to investigate the substrate profile of the ABC
-  transporter DppBCDF, a deletion mutant of the dppBCDF operon was constructed"].
+  [source: PMID:25338022 "In order to investigate the substrate profile of the ABC transporter DppBCDF, a deletion mutant of the dppBCDF operon was constructed"].
 - Biolog phenotype microarrays (respiration on di/tripeptides as sole N source)
-  [PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant
-  lacking the DppBCDF transporter system"], covering 107 of the 162 dipeptides
+  [source: PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant lacking the DppBCDF transporter system"], covering 107 of the 162 dipeptides
   used by the wild type.
-- Phaseolotoxin (a tripeptide toxin) sensitivity [PMID:25338022 "Our results
-  demonstrate that PA14 is sensitive to phaseolotoxin and that it is specifically
-  taken up by the dipeptide ABC transporter DppBCDF."]
+- Phaseolotoxin (a tripeptide toxin) sensitivity [source: PMID:25338022 "Our results demonstrate that PA14 is sensitive to phaseolotoxin and that it is specifically taken up by the dipeptide ABC transporter DppBCDF."]
 - An SBP penta mutant (dppA1-A5) phenocopies the operon deletion, showing that
   the system is binding protein-dependent.
 

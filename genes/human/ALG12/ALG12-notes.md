@@ -9,9 +9,9 @@ family GT22; CAZy GT22, Pfam PF03901 Glyco_transf_22) of the dolichol-linked oli
 to give Man8GlcNAc2-PP-dolichol (EC 2.4.1.260; RHEA:29535). The lumenal mannose additions of LLO
 assembly use Dol-P-Man as donor, not GDP-Man.
 
-- [UniProt Q9BV10 FUNCTION, "In the lumen of the endoplasmic reticulum, adds the eighth mannose residue in an alpha-1,6 linkage onto Man(7)GlcNAc(2)-PP-dolichol to produce Man(8)GlcNAc(2)-PP-dolichol."]
-- [UniProt Q9BV10 SUBCELLULAR LOCATION "Endoplasmic reticulum membrane"; "Multi-pass membrane protein" — 12 predicted TM helices]
-- [UniProt Q9BV10 SIMILARITY "Belongs to the glycosyltransferase 22 family."]
+- [source: file:human/ALG12/ALG12-uniprot.txt "In the lumen of the endoplasmic reticulum, adds the eighth mannose residue in an alpha-1,6 linkage onto Man(7)GlcNAc(2)-PP-dolichol to produce Man(8)GlcNAc(2)-PP-dolichol."] (UniProt Q9BV10 FUNCTION)
+- [source: file:human/ALG12/ALG12-uniprot.txt "Endoplasmic reticulum membrane"] (UniProt Q9BV10 SUBCELLULAR LOCATION) [source: file:human/ALG12/ALG12-uniprot.txt "Multi-pass membrane protein"] (— 12 predicted TM helices)
+- [source: file:human/ALG12/ALG12-uniprot.txt "Belongs to the glycosyltransferase 22 family."] (UniProt Q9BV10 SIMILARITY)
 
 ## Disease
 

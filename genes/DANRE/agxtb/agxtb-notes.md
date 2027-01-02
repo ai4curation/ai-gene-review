@@ -12,12 +12,12 @@
 ## What is known about the zebrafish gene
 
 - No experimental study of the protein. Predicted MTS and no PTS1 in a bioinformatic survey
-  [PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
+  [source: PMID:35295584 "Interestingly, zebrafish encode another putative AGT (agxtb, Q6PHK4_DANRE) which lacks a PTS1 but possesses an N-terminal MTS."]
   with the survey's explanation of what a mitochondrial AGT does
-  [PMID:35295584 "Mitochondrial AGT can transaminate alanine and serine to pyruvate and hydroxypyruvate for gluconeogenesis."].
+  [source: PMID:35295584 "Mitochondrial AGT can transaminate alanine and serine to pyruvate and hydroxypyruvate for gluconeogenesis."].
 - The only experimental GOA row is an estrogen-response IDA from a whole-adult microarray study: an AGT probe was
   down-regulated in tissues of fish exposed to estrogenic compounds
-  [PMID:18618001 "Alanine-glyoxylate aminotransferase−1.47NS−0.80−0.85−1.82NSNS−1.014#"]. This is a transcript change,
+  [source: PMID:18618001 "Alanine-glyoxylate aminotransferase−1.47NS−0.80−0.85−1.82NSNS−1.014#"]. This is a transcript change,
   not a function; marked over-annotated.
 - ZFIN curated expression: RT-PCR only (whole larva at long-pec; adult male kidney).
 
@@ -25,9 +25,9 @@
 
 See `../agxta/agxta-notes.md` for AGT biochemistry and the evolution of its targeting. Key points for this copy:
 the mitochondrial form of mammalian AGT comes from an upstream start that adds a cleavable MTS
-[PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."],
+[source: PMID:21558762 "Transcription from the upstream start site generates the 1900-nucleotide mRNA for a 45-kDa precursor for SPTm containing a cleavable N-terminal mitochondrial targeting signal of 22 amino acids."],
 and mitochondrial AGT handles glyoxylate from hydroxyproline
-[PMID:21558762 "In carnivores, its mitochondrial localization appears to be needed to metabolize glyoxylate formed from L-hydroxyproline in mitochondria."].
+[source: PMID:21558762 "In carnivores, its mitochondrial localization appears to be needed to metabolize glyoxylate formed from L-hydroxyproline in mitochondria."].
 
 ## My analysis (../agxta/agxta-bioinformatics/RESULTS.md)
 

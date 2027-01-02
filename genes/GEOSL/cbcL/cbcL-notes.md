@@ -48,42 +48,21 @@ review (PubMed eutils search for "cbcL AND Geobacter" and "Zacharoff Bond Geobac
 ## Literature
 
 - Zacharoff et al. 2016 (abstract only in cache): deletion and complementation study.
-  [PMID:26407054 "deletion of cbcL, encoding an inner membrane protein consisting of
-  b-type and multiheme c-type cytochrome domains, severely affected reduction of low
-  potential electron acceptors such as Fe(III)-oxides and electrodes poised at -0.1 V vs.
-  SHE"]; [PMID:26407054 "Expression of cbcL in trans increased growth at low redox
-  potential and restored features to cyclic voltammetry"]; model:
-  [PMID:26407054 "CbcL is a component of a second electron transfer pathway out of the G.
-  sulfurreducens inner membrane that dominates when redox potential is at or below -0.1 V
-  vs. SHE"].
+  [source: PMID:26407054 "deletion of cbcL, encoding an inner membrane protein consisting of b-type and multiheme c-type cytochrome domains, severely affected reduction of low potential electron acceptors such as Fe(III)-oxides and electrodes poised at -0.1 V vs. SHE"]; [source: PMID:26407054 "Expression of cbcL in trans increased growth at low redox potential and restored features to cyclic voltammetry"]; model:
+  [source: PMID:26407054 "CbcL is a component of a second electron transfer pathway out of the G. sulfurreducens inner membrane that dominates when redox potential is at or below -0.1 V vs. SHE"].
 - Levar et al. 2017 (full text): the CbcL- and ImcH-dependent pathways are both needed
-  for complete reduction of Fe and Mn minerals [PMID:28045456 "G. sulfurreducens requires
-  both the CbcL- and the ImcH-dependent electron transfer pathways for complete reduction
-  of a variety of Fe and Mn minerals"]. With Fe(III)-citrate, [PMID:28045456 "the ΔcbcL
-  mutant strain (lacking the low-potential system) was unable to reduce all Fe(III), and
-  the redox potential only lowered to –0.15 V"]. Loss of CbcL raises yield:
-  [PMID:28045456 "Mutants lacking the low-potential, CbcL-dependent pathway had higher
-  growth yields with both soluble and insoluble Fe(III)."]. Important caveat stated by
-  the authors: [PMID:28045456 "direct roles for ImcH and CbcL in the movement of electrons
-  out of the quinone pool have not been demonstrated"]. Expression: [PMID:28045456 "The
-  genes for ImcH and CbcL are constitutively expressed"].
+  for complete reduction of Fe and Mn minerals [source: PMID:28045456 "G. sulfurreducens requires both the CbcL- and the ImcH-dependent electron transfer pathways for complete reduction of a variety of Fe and Mn minerals"]. With Fe(III)-citrate, [source: PMID:28045456 "the ΔcbcL mutant strain (lacking the low-potential system) was unable to reduce all Fe(III), and the redox potential only lowered to –0.15 V"]. Loss of CbcL raises yield:
+  [source: PMID:28045456 "Mutants lacking the low-potential, CbcL-dependent pathway had higher growth yields with both soluble and insoluble Fe(III)."]. Important caveat stated by
+  the authors: [source: PMID:28045456 "direct roles for ImcH and CbcL in the movement of electrons out of the quinone pool have not been demonstrated"]. Expression: [source: PMID:28045456 "The genes for ImcH and CbcL are constitutively expressed"].
 - Antunes et al. 2022 (full text): first biochemistry. The periplasmic domain (residues
-  30-279) was expressed in E. coli. [PMID:35620088 "CbcL has a transmembranar di-heme
-  b-type cytochrome domain with six helices, linked to a periplasmic cytochrome domain
-  with nine c-type heme groups"]; [PMID:35620088 "its nine hemes are low-spin and all
-  coordinated by two histidine residues"]; [PMID:35620088 "Compared to the one of the
-  periplasmic cytochrome PpcA (−138 mV), the reduction potential value of CbcL (−194 mV)
-  is more negative."]; [PMID:35620088 "direct electron transfer from reduced CbcL to
-  oxidized PpcA was observed in 1D 1H NMR titrations"]; complex is weak
-  [PMID:35620088 "The solid line represents the fitting for a Kd of 57 ± 9 μM."].
-  The authors call CbcL a quinone oxidoreductase [PMID:35620088 "Cytochrome CbcL is one
-  of the inner membrane quinone oxidoreductases identified in G. sulfurreducens"], but
+  30-279) was expressed in E. coli. [source: PMID:35620088 "CbcL has a transmembranar di-heme b-type cytochrome domain with six helices, linked to a periplasmic cytochrome domain with nine c-type heme groups"]; [source: PMID:35620088 "its nine hemes are low-spin and all coordinated by two histidine residues"]; [source: PMID:35620088 "Compared to the one of the periplasmic cytochrome PpcA (−138 mV), the reduction potential value of CbcL (−194 mV) is more negative."]; [source: PMID:35620088 "direct electron transfer from reduced CbcL to oxidized PpcA was observed in 1D 1H NMR titrations"]; complex is weak
+  [source: PMID:35620088 "The solid line represents the fitting for a Kd of 57 ± 9 μM."].
+  The authors call CbcL a quinone oxidoreductase [source: PMID:35620088 "Cytochrome CbcL is one of the inner membrane quinone oxidoreductases identified in G. sulfurreducens"], but
   quinol oxidation was not assayed (only the soluble c-heme domain was studied).
 - Joshi et al. 2021 (abstract): CbcBA is a third, unrelated inner-membrane
-  cytochrome; [PMID:34423503 "deletion of cbcL (an unrelated bc-cytochrome essential
-  near -0.15 V) in ΔcbcBA increased yield to 220%"].
+  cytochrome; [source: PMID:34423503 "deletion of cbcL (an unrelated bc-cytochrome essential near -0.15 V) in ΔcbcBA increased yield to 220%"].
 - Howley et al. 2023 (abstract): transcript-level association of cbcL with the
-  medium-potential pathway [PMID:37459687 "inner membrane (Medium: cbcL)"].
+  medium-potential pathway [source: PMID:37459687 "inner membrane (Medium: cbcL)"].
 
 ## Synthesis
 

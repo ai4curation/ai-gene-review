@@ -17,25 +17,15 @@
 - Single-pass type I membrane glycoprotein: signal 1-32, extracellular 33-251,
   TM 252-274, short cytoplasmic tail 275-295 (UniProt P13726). The cDNA paper notes no
   homology to the serine proteases or coagulation cofactors
-  [PMID:3037536 "The amino acid sequence of tissue factor shows no significant homology
-  with the vitamin K-dependent serine proteases, coagulation cofactors, or any other
-  protein"]. It is a class II cytokine-receptor-fold protein (PANTHER PTHR20859
+  [source: PMID:3037536 "The amino acid sequence of tissue factor shows no significant homology with the vitamin K-dependent serine proteases, coagulation cofactors, or any other protein"]. It is a class II cytokine-receptor-fold protein (PANTHER PTHR20859
   "Type II Cytokine and Tissue Factor Receptors"), but its ligand is the protease FVII/FVIIa.
 - It is not a protease. It is the membrane cofactor and allosteric activator of FVIIa
-  [Reactome:R-HSA-140748 "FVIIa is allosterically activated by TF, which increases the
-  amidolytic activity of FVIIa by restructuring the active site region"]
-  [PMID:12652293 "Tissue factor (TF) is an essential enzyme activator that forms a catalytic
-  complex with FVII(a) and initiates coagulation by activating FIX and FX"].
-- Binding to FVII/FVIIa is Ca2+-dependent and species-specific [PMID:3455766 "These
-  interactions required calcium ions"]; crystal structure of FVIIa:sTF
-  [PMID:8598903 "Blood coagulation is initiated when tissue factor binds to coagulation
-  factor VIIa to give an enzymatically active complex which then activates factors IX and
-  X"].
-- Reconstitution: [PMID:3455766 "A system consisting of tissue factor, factor VIIa, calcium
-  ions, and coagulation factor X generated activated factor X at an appreciable rate."]
-- FIX activation by FVIIa-TF needs an intact FIX Gla domain [PMID:8632006 "its
-  phospholipid-dependent activation by the factor VIIa-tissue factor complex is
-  diminished"].
+  [source: Reactome:R-HSA-140748 "FVIIa is allosterically activated by TF, which increases the amidolytic activity of FVIIa by restructuring the active site region"]
+  [source: PMID:12652293 "Tissue factor (TF) is an essential enzyme activator that forms a catalytic complex with FVII(a) and initiates coagulation by activating FIX and FX"].
+- Binding to FVII/FVIIa is Ca2+-dependent and species-specific [source: PMID:3455766 "These interactions required calcium ions"]; crystal structure of FVIIa:sTF
+  [source: PMID:8598903 "Blood coagulation is initiated when tissue factor binds to coagulation factor VIIa to give an enzymatically active complex which then activates factors IX and X"].
+- Reconstitution: [source: PMID:3455766 "A system consisting of tissue factor, factor VIIa, calcium ions, and coagulation factor X generated activated factor X at an appreciable rate."]
+- FIX activation by FVIIa-TF needs an intact FIX Gla domain [source: PMID:8632006 "its phospholipid-dependent activation by the factor VIIa-tissue factor complex is diminished"].
 - FXa product inhibition of TF-VIIa on phospholipid surfaces [PMID:17469850]. The
   phospholipid-binding measurements in that abstract are of fX and fXa, not of TF
   ("we found the dissociation constants of fX and fXa for 100 nm diameter phospholipid
@@ -45,16 +35,13 @@
 ### Location
 - Cell surface / plasma membrane of subendothelial cells, cryptic vs decrypted pools
   [Reactome:R-HSA-140761]. Absent from normal endothelium; in adventitia, media and in
-  plaque matrix [PMID:2704749 "Significant TF protein staining was found deposited in the
-  extracellular matrix surrounding mRNA-positive cells"].
+  plaque matrix [source: PMID:2704749 "Significant TF protein staining was found deposited in the extracellular matrix surrounding mRNA-positive cells"].
 - Alternatively spliced soluble isoform asHTF (isoform 2) lacks TM and circulates
-  [PMID:12652293 "asHTF is soluble, circulates in blood, exhibits pro-coagulant activity
-  when exposed to phospholipids"]. Plasma TF measured in pregnancy [PMID:19065458].
+  [source: PMID:12652293 "asHTF is soluble, circulates in blood, exhibits pro-coagulant activity when exposed to phospholipids"]. Plasma TF measured in pregnancy [PMID:19065458].
 
 ### Signalling (non-core)
 - TF:FVIIa and TF:FVIIa:FXa signal through PAR2/PAR1; a distinct, cryptic TF pool forms
-  TF.PAR2 complexes [PMID:16959886 "This antibody inhibits formation of the TF.PAR2 complex
-  and TF.VIIa signaling"]. TF/FVIIa transactivates PDGFRbeta [PMID:17991872], drives mTOR
+  TF.PAR2 complexes [source: PMID:16959886 "This antibody inhibits formation of the TF.PAR2 complex and TF.VIIa signaling"]. TF/FVIIa transactivates PDGFRbeta [PMID:17991872], drives mTOR
   activation and migration of breast-cancer cells [PMID:18612547], and F3 knockdown
   reduces IL8/CTGF/PAI-1 expression [PMID:22556343]. Exogenous TF modulates endothelial
   proliferation/apoptosis in a concentration-dependent way [PMID:17898544]. These are

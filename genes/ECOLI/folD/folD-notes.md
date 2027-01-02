@@ -12,25 +12,18 @@ provider output.
 
 - D'Ari & Rabinowitz 1991 (abstract only). Enzyme purified ~2,000-fold from
   E. coli; NADP-specific dehydrogenase that also carries cyclohydrolase activity;
-  homodimer [PMID:1748668 "The purified enzyme is specific for NADP. The
-  protein also contains 5,10-methenyltetrahydrofolate cyclohydrolase (EC
-  3.5.4.9) activity."] [PMID:1748668 "suggest that the enzyme is a dimer of
-  identical subunits"].
+  homodimer [source: PMID:1748668 "The purified enzyme is specific for NADP. The protein also contains 5,10-methenyltetrahydrofolate cyclohydrolase (EC 3.5.4.9) activity."] [source: PMID:1748668 "suggest that the enzyme is a dimer of identical subunits"].
 - Donaldson, Scott & Scott 1965 (no abstract in cache). Early purification of
   E. coli 5,10-methylene-THF dehydrogenase; title only
-  [PMID:4378935 "Purification and properties of 5,10-methylenetetrahydrofolate
-  dehydrogenase from Escherichia coli."]. Deferred to the EcoCyc curator for the
+  "Purification and properties of 5,10-methylenetetrahydrofolate dehydrogenase from Escherichia coli." (PMID:4378935). Deferred to the EcoCyc curator for the
   IDA.
 - Shen et al. 1999 (abstract only). 2.5 A crystal structure of E. coli FolD,
   conserved basic cluster for the polyglutamate tail, modelled NADP/CH2-THF in
-  the dehydrogenase site [PMID:10386884 "this binding site would allow
-  interaction of the nicotinamide and pterin rings in the dehydrogenase active
-  site"].
+  the dehydrogenase site [source: PMID:10386884 "this binding site would allow interaction of the nicotinamide and pterin rings in the dehydrogenase active site"].
 - Sah & Varshney 2015 (abstract only). Purified wild-type and point mutants
   from a folD-deleted host carrying C. perfringens fhs; both activities
   measured; K54S separates cyclohydrolase from dehydrogenase, R191E the reverse
-  [PMID:25988590 "the K54S mutant lacked the cyclohydrolase activity but
-  possessed high dehydrogenase activity"]. The abstract also states that the
+  [source: PMID:25988590 "the K54S mutant lacked the cyclohydrolase activity but possessed high dehydrogenase activity"]. The abstract also states that the
   essential 10-formyl-THF requirement can alternatively be fulfilled by Fhs, which
   E. coli itself lacks.
 - Ishihama et al. 2008: FolD among 1,103 proteins identified in the cytosolic

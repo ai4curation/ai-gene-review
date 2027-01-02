@@ -6,18 +6,18 @@
 - PMIDs verified via PubMed MCP search "OsRLCK185" (16 hits).
 
 ## Identity
-- RLCK subfamily VII Ser/Thr kinase; Arabidopsis counterpart PBL27 [PMID:24750441 "PBL27, an Arabidopsis ortholog of OsRLCK185, is an immediate downstream component of the chitin receptor CERK1"].
+- RLCK subfamily VII Ser/Thr kinase; Arabidopsis counterpart PBL27 [source: PMID:24750441 "PBL27, an Arabidopsis ortholog of OsRLCK185, is an immediate downstream component of the chitin receptor CERK1"].
 
 ## Receptor step
-- Identified as interactor of the Xoo effector Xoo1488 [PMID:23498959 "In response to chitin, OsRLCK185 associates with, and is directly phosphorylated by, OsCERK1 at the plasma membrane."].
-- Silencing: [PMID:23498959 "Silencing OsRLCK185 suppressed peptidoglycan- and chitin-induced immune responses, including MAP kinase activation and defense-gene expression."]
+- Identified as interactor of the Xoo effector Xoo1488 [source: PMID:23498959 "In response to chitin, OsRLCK185 associates with, and is directly phosphorylated by, OsCERK1 at the plasma membrane."].
+- Silencing: [source: PMID:23498959 "Silencing OsRLCK185 suppressed peptidoglycan- and chitin-induced immune responses, including MAP kinase activation and defense-gene expression."]
 - UniProt PTM: Ser-240/Thr-241/Thr-246 phosphorylated by CERK1 (deep research: triple mutant abolishes phosphorylation collectively).
-- Also phosphorylated by OsSERK2 in the OsFLS2 complex [PMID:38158656 "Genetic evidence suggests that OsRLCK176 and OsRLCK185 may function downstream of the OsFLS2-mediated signaling pathway."].
+- Also phosphorylated by OsSERK2 in the OsFLS2 complex [source: PMID:38158656 "Genetic evidence suggests that OsRLCK176 and OsRLCK185 may function downstream of the OsFLS2-mediated signaling pathway."].
 
 ## Substrates / MAPK link (rice, two independent groups)
-- OsMAPKKKepsilon (OsMAPKKK24): [PMID:28111288 "OsRLCK185 interacts with and phosphorylates the C-terminal regulatory domain of OsMAPKKKε."]; [PMID:28111288 "Coexpression of phosphomimetic OsRLCK185 and OsMAPKKKε activates MAPK3/6 phosphorylation in Nicotiana benthamiana leaves."]
-- OsMAPKKK18 (and Y2H with OsMAPKKK11): [PMID:28371870 "In vitro phosphorylation experiments showed that OsRLCK185 directly phosphorylates OsMAPKKK18."]
-- OsDRE2a: [PMID:30418086 "OsDRE2a was phosphorylated by OsRLCK185."]
+- OsMAPKKKepsilon (OsMAPKKK24): [source: PMID:28111288 "OsRLCK185 interacts with and phosphorylates the C-terminal regulatory domain of OsMAPKKKε."]; [source: PMID:28111288 "Coexpression of phosphomimetic OsRLCK185 and OsMAPKKKε activates MAPK3/6 phosphorylation in Nicotiana benthamiana leaves."]
+- OsMAPKKK18 (and Y2H with OsMAPKKK11): [source: PMID:28371870 "In vitro phosphorylation experiments showed that OsRLCK185 directly phosphorylates OsMAPKKK18."]
+- OsDRE2a: [source: PMID:30418086 "OsDRE2a was phosphorylated by OsRLCK185."]
 - OsRLK902-1/2 stabilise OsRLCK185 [PMID:37976240 abstract].
 - Contrast with Arabidopsis: the PBL27-MAPKKK5 step is disputed (RLCK VII-4 redundancy); in rice the MAP3K link is supported by two independent labs with different MAP3K substrates.
 

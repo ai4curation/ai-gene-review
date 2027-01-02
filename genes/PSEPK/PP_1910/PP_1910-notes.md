@@ -1,0 +1,13 @@
+# PP_1910 / YceD
+
+The KT2440 product Q88LM0 belongs to the same bacterial orthogroup as E. coli P0AB28. Its neighbor PP_1911 encodes bL32. UniProt’s KT2440 function text is an ARBA prediction. The fetched GOA contains one TreeGrafter cytosol annotation. [Sequence, PAINT and proteomics records](PP_1910-bioinformatics/RESULTS.md).
+
+## Evidence for ribosome biogenesis
+
+“Consistent with that study, we found that on rich media, growth of the E. coli Duf177 knockout strain ΔyceD was similar to that of BW25113 (wild-type) at 37 °C and 25 °C (Fig. 5B, C).” [PMID:27574185](https://pubmed.ncbi.nlm.nih.gov/27574185/) “However, qRT-PCR quantification of the rpmF transcript and 5S, 23S, and 16S rRNAs in ΔyceD cultures showed that 23S rRNA content was decreased in ΔyceD compared with the wild-type, whereas the effects on 5S and 16S rRNAs and rpmF (L32) RNA levels were not statistically significant (Fig. 5D).” [PMID:27574185](https://pubmed.ncbi.nlm.nih.gov/27574185/) These measurements link the E. coli ortholog to 23S rRNA accumulation under conditions with comparable growth. They do not resolve which RNA-processing step is affected. The authors give the alternatives explicitly. “Our qRT-PCR results are consistent with a specific role for DUF177 in synthesis, processing, and/or stability of 23S rRNA in bacteria.” [PMID:27574185](https://pubmed.ncbi.nlm.nih.gov/27574185/) The bacterial result supports the proposed KT2440 inference independently of any plant plastid phenotype.
+
+## Expression and inferred location
+
+“Using a combination of LC-MS/MS approaches with protein and peptide fractionation steps we identified 1103 proteins from the cytosolic fraction of the Escherichia coli strain MC4100.” [PMID:18304323](https://pubmed.ncbi.nlm.nih.gov/18304323/) The [E. coli Table S2 row](PP_1910-bioinformatics/Ishihama-Table-S2.tsv) names YCED_ECOLI and P14189. “This work delivers the first comprehensive systems biology insight into the electrogenic phenotype of P. putida KT2440 through carefully conducted transcriptomic, proteomic, and metabolomic analyses.” [PMID:39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/) The [KT2440 Table S1 row](PP_1910-bioinformatics/Weimer-Table-S1.tsv) identifies PP_1910 in the three control samples. Only the E. coli material establishes a fraction.
+
+A Europe PMC search combining PP_1910, PP_RS09840, Q88LM0, YceD or DUF177 with KT2440 and the P. putida species names identified no native functional assay. Searching YceD and DUF177 without the strain restriction identified the knockout study above. The provider research and FEBA fetches returned no gene-specific result.

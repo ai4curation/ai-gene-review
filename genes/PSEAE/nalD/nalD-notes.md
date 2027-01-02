@@ -2,9 +2,9 @@
 
 ## Literature
 
-- nalD (PA3574) mutations cause MexAB-OprM overexpression in a transposon mutant and clinical isolates, reversed by the cloned gene [PMID:15855496 "the cloned nalD gene reduced the multidrug resistance and MexAB-OprM expression of the transposon mutant and clinical isolates"].
-- NalD binds an operator overlapping a second mexAB-oprM promoter, whose activity rises in a nalD mutant [PMID:17028276 "increased expression from this promoter was seen in a nalD mutant, consistent with NalD directly controlling mexAB-oprM expression from a second promoter"].
-- Pyocyanin binds NalD and MexR and releases them from the mexA promoter [PMID:40794867 "Electrophoretic mobility shift assays show that PYO binding to MexR and NalD induces their dissociation from the mexA promoter"].
+- nalD (PA3574) mutations cause MexAB-OprM overexpression in a transposon mutant and clinical isolates, reversed by the cloned gene [source: PMID:15855496 "the cloned nalD gene reduced the multidrug resistance and MexAB-OprM expression of the transposon mutant and clinical isolates"].
+- NalD binds an operator overlapping a second mexAB-oprM promoter, whose activity rises in a nalD mutant [source: PMID:17028276 "increased expression from this promoter was seen in a nalD mutant, consistent with NalD directly controlling mexAB-oprM expression from a second promoter"].
+- Pyocyanin binds NalD and MexR and releases them from the mexA promoter [source: PMID:40794867 "Electrophoretic mobility shift assays show that PYO binding to MexR and NalD induces their dissociation from the mexA promoter"].
 
 Search: PubMed metadata for GOA-cited PMIDs; PMID:15855496 and PMID:40794867 full text cached.
 

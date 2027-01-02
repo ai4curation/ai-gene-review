@@ -12,15 +12,12 @@ nucleus rows and ACCEPTs the same PMID:35857590 evidence for p38alpha.
 UniProt says outright that "MAPK11 functions are mostly redundant with those of MAPK14", and most pharmacology
 cannot tell them apart, so the review leans on the few isoform-resolved results:
 
-- **MKK6 preference and ATF2.** [PMID:8663524, "most notably in the preferred activation of p38beta by MAP kinase
-  kinase 6 (MKK6)"]; ATF2-dependent gene expression is enhanced ~20-fold more by p38beta than by p38alpha.
+- **MKK6 preference and ATF2.** [source: PMID:8663524 "most notably in the preferred activation of p38beta by MAP kinase kinase 6 (MKK6)"]; ATF2-dependent gene expression is enhanced ~20-fold more by p38beta than by p38alpha.
 - **MEF2A/MEF2C.** Preferentially phosphorylated by p38alpha and p38beta2 among MAP kinases [PMID:10330143].
-- **NLRP1.** [PMID:35857590, "Both p38α and p38β could phosphorylate recombinant NLRP1DR, including residues within
-  the ZAKα motifs"]; the p38alpha+beta double knockout gives a significant but incomplete drop in IL-1beta after UVB
+- **NLRP1.** [source: PMID:35857590 "Both p38α and p38β could phosphorylate recombinant NLRP1DR, including residues within the ZAKα motifs"]; the p38alpha+beta double knockout gives a significant but incomplete drop in IL-1beta after UVB
   and anisomycin, and p38 inhibitors only modestly affect NLRP1DR hyperphosphorylation - ZAKalpha initiates, p38
   amplifies.
-- **Erythroid differentiation (the NOT row).** [PMID:23483889, "p38α, promoted erythroid differentiation, whereas
-  p38β did not play a role"] - ACCEPTed as a negation, and no positive row proposed.
+- **Erythroid differentiation (the NOT row).** [source: PMID:23483889 "p38α, promoted erythroid differentiation, whereas p38β did not play a role"] - ACCEPTed as a negation, and no positive row proposed.
 - **Dengue/galectin-9 rows** (GO:0010628, GO:0032735, GO:0098586) rest on a pan-p38 blockade, so they are
   KEEP_AS_NON_CORE and the reference is marked DISPUTED for the isoform assignment, not for the biology.
 

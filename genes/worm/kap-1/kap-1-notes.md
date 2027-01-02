@@ -10,11 +10,11 @@
 - Deep research: falcon timed out and the perplexity-lite fallback is unavailable. No deep-research file was written.
 
 ## Key findings
-- Heterotrimer [PMID:17000880 "the KLP-11, KAP-1, and KLP-20 subunits elute as a monodisperse heterotrimeric complex"].
-- Structure [PMID:40707480 "The two motor tails fold together and are co-recognized by the central groove of KAP-1."]; interface mutants "disrupt the heterotrimeric kinesin-2 complex and impair kinesin-2-mediated intraflagellar transport".
-- Binds only the heterodimer [PMID:20498083 "heterodimerization is necessary to bind KAP1, the in vivo link between motor and cargo"].
-- Localization and IFT [PMID:10545497 "concentrate at the base of the transition zones"].
-- Motor handover [PMID:26523365 "kinesin-II transports IFT trains through the ciliary base and transition zone to a 'handover zone' on the proximal axoneme"].
+- Heterotrimer [source: PMID:17000880 "the KLP-11, KAP-1, and KLP-20 subunits elute as a monodisperse heterotrimeric complex"].
+- Structure [source: PMID:40707480 "The two motor tails fold together and are co-recognized by the central groove of KAP-1."]; interface mutants "disrupt the heterotrimeric kinesin-2 complex and impair kinesin-2-mediated intraflagellar transport".
+- Binds only the heterodimer [source: PMID:20498083 "heterodimerization is necessary to bind KAP1, the in vivo link between motor and cargo"].
+- Localization and IFT [source: PMID:10545497 "concentrate at the base of the transition zones"].
+- Motor handover [source: PMID:26523365 "kinesin-II transports IFT trains through the ciliary base and transition zone to a 'handover zone' on the proximal axoneme"].
 
 ## Curation decisions
 - 16 GOA rows: 15 ACCEPT, 1 REMOVE (nucleus, ARBA IEA).

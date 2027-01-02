@@ -13,15 +13,11 @@ PTHR43802:SF1) of the fly paralog CG5611. ProtNLM2 output was not opened or used
 - Cached PMID:30931935 (full text), the only paper studying Srlp directly.
 
 ### Literature
-- Mitochondrial matrix: matrix-targeted APEX labelling in fly muscle [PMID:26362788 "we demonstrate
-  that this approach can be used effectively in vivo to analyze the Drosophila mitochondrial matrix
-  proteome"]. Srlp-specific hit is in the supplement (not cached).
-- Hypoxia: S2 RNAi screen [PMID:18653470 "We carried out a genome-wide RNA interference (RNAi) screen
-  in Drosophila S2 cells for functions required to down-regulate translation during hypoxia"].
+- Mitochondrial matrix: matrix-targeted APEX labelling in fly muscle [source: PMID:26362788 "we demonstrate that this approach can be used effectively in vivo to analyze the Drosophila mitochondrial matrix proteome"]. Srlp-specific hit is in the supplement (not cached).
+- Hypoxia: S2 RNAi screen [source: PMID:18653470 "We carried out a genome-wide RNA interference (RNAi) screen in Drosophila S2 cells for functions required to down-regulate translation during hypoxia"].
   Abstract-only; CG5844 not named in the abstract.
-- Yu et al. 2019 [PMID:30931935 "The homozygous Srlp mutation was lethal"]; testis GSC defects by
-  nos-Gal4/tj-Gal4 RNAi; HA-Srlp pull-down/LC-MS and co-IP with RpL6 [PMID:30931935 "Results of the
-  co-immunoprecipitation assay confirmed that the Srlp protein could combine with the RpL6 protein"].
+- Yu et al. 2019 [source: PMID:30931935 "The homozygous Srlp mutation was lethal"]; testis GSC defects by
+  nos-Gal4/tj-Gal4 RNAi; HA-Srlp pull-down/LC-MS and co-IP with RpL6 [source: PMID:30931935 "Results of the co-immunoprecipitation assay confirmed that the Srlp protein could combine with the RpL6 protein"].
   Name "Spliceosome-Ribosome Linker Protein" comes from this. Mechanism weak: overexpressed tagged
   protein, post-lysis association, mRNA-level readouts, no localisation; inconsistent with matrix
   residence. FlyBase made no GO annotations from it; I add none (phenotype/necessity, not

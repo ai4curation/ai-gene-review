@@ -1,6 +1,6 @@
 """Tests for checks on what kind of UniProt statement a supporting_text quotes.
 
-Run against real UniProt flat files in the repository: P. putida serA (an
+Run against frozen copies of real UniProt flat files: P. putida serA (an
 unreviewed entry whose name, function, pathway and keywords are ARBA-assigned),
 M. extorquens serA (GO cross-references from ARBA and InterPro), P. putida gyrA
 (function from a curated HAMAP rule, which is not flagged), mouse Abi2 (curated by-similarity and
@@ -15,9 +15,8 @@ from pathlib import Path
 import pytest
 import yaml
 
-from ai_gene_review.validation import ValidationSeverity, uniprot_quote_source, validate_gene_review
+from ai_gene_review.validation import ValidationSeverity, validate_gene_review
 from ai_gene_review.validation.validation_report import ValidationReport
-from ai_gene_review.validation.local_source_text import load_local_quote_baseline, quote_digest
 from ai_gene_review.validation.uniprot_quote_source import (
     UNVETTED_CHECK,
     _part_variants,
@@ -29,12 +28,14 @@ from ai_gene_review.validation.uniprot_quote_source import (
     FIELD_CHECK,
     LABEL_ONLY_CHECK,
     label_only_support_findings,
-    PROJECT_ROOT,
     locate_quote,
     parse_uniprot_statements,
     quote_source_findings,
     validate_uniprot_quote_sources,
 )
+from tests.frozen_repo import FROZEN_REPO
+
+pytestmark = pytest.mark.usefixtures("frozen_local_sources")
 
 SERA_PSEPK = "file:PSEPK/serA/serA-uniprot.txt"
 SERA_METEA = "file:METEA/serA/serA-uniprot.txt"
@@ -51,7 +52,7 @@ STK36 = "file:human/STK36/STK36-uniprot.txt"
 
 
 def _path(reference_id: str) -> Path:
-    return PROJECT_ROOT / "genes" / reference_id.split(":", 1)[1]
+    return FROZEN_REPO / "genes" / reference_id.split(":", 1)[1]
 
 
 @pytest.mark.parametrize(
@@ -127,6 +128,28 @@ def test_ambiguous_quote_is_flagged_only_if_every_occurrence_is():
     assert not restating
 
     assert locate_quote("text that is not in the record at all", _path(TP53)) == []
+
+
+@pytest.mark.parametrize("quote,expected", [
+    # the EC number is also in the CATALYTIC ACTIVITY comments, where it says no more
+    ("EC=1.1.1.95", [FIELD_CHECK]),
+    ("EC=1.1.1.95;", [FIELD_CHECK]),
+    ("1.1.1.95", [FIELD_CHECK]),
+    ("RecName: Full=D-3-phosphoglycerate dehydrogenase ... EC=1.1.1.95", [FIELD_CHECK]),
+    # the reaction with that EC number is a curated statement, not a name
+    ("Reaction=(2R)-3-phosphoglycerate + NAD(+) = 3-phosphooxypyruvate + NADH + H(+)", []),
+    # words from a name that are not the whole name are judged by where they occur
+    ("dehydrogenase", []),
+])
+def test_name_or_ec_number_is_a_label_wherever_else_it_occurs(quote, expected):
+    found = quote_source_findings(_review([{"reference_id": SERA_METEA, "supporting_text": quote}]))
+    assert [f.check_type for f in found if f.check_type == FIELD_CHECK] == expected
+
+
+def test_ec_number_also_in_a_comment_does_not_support_a_claim_alone():
+    ec = {"reference_id": SERA_METEA, "supporting_text": "EC=1.1.1.95"}
+    assert _label_only(_review([ec])) == ["core_functions[0].supported_by"]
+    assert _label_only(_review([ec, PAPER])) == []
 
 
 def test_feature_evidence_is_read_from_evidence_qualifier():
@@ -466,7 +489,7 @@ def _row(supported_by: list, evidence_type: str = "IEA", action: str = "ACCEPT")
 
 
 @pytest.fixture
-def baselined_dr_go_report(tmp_path, monkeypatch):
+def dr_go_report(tmp_path):
     gene_dir = tmp_path / "genes" / "human" / "TEST"
     gene_dir.mkdir(parents=True)
     reference = "file:human/TEST/TEST-uniprot.txt"
@@ -478,25 +501,16 @@ def baselined_dr_go_report(tmp_path, monkeypatch):
     data["existing_annotations"] = [_row([{"reference_id": reference, "supporting_text": quote}])]
     review.write_text(yaml.safe_dump(data))
 
-    baseline = tmp_path / "conf" / "local_quote_baseline.yaml"
-    baseline.parent.mkdir()
-    baseline.write_text(yaml.safe_dump({
-        "entries": {review.relative_to(tmp_path).as_posix(): [quote_digest(reference, quote)]}
-    }))
-    monkeypatch.setattr(uniprot_quote_source, "_baseline", lambda: load_local_quote_baseline(baseline))
-
     report = ValidationReport(file_path=review, is_valid=True)
     validate_uniprot_quote_sources(
-        yaml.safe_load(review.read_text()), report, project_root=tmp_path, yaml_file=review
+        yaml.safe_load(review.read_text()), report, project_root=tmp_path
     )
     return report
 
 
-def test_baselined_dr_go_quote_is_a_warning(baselined_dr_go_report):
-    issues = [i for i in baselined_dr_go_report.issues if i.check_type == DR_GO_CHECK]
-    assert len(issues) == 1
-    assert issues[0].severity == ValidationSeverity.WARNING.value
-    assert "known failure" in issues[0].message
+def test_dr_go_quote_is_an_error(dr_go_report):
+    issues = [i for i in dr_go_report.issues if i.check_type == DR_GO_CHECK]
+    assert [i.severity for i in issues] == [ValidationSeverity.ERROR.value]
 
 
 def _label_only(data: dict) -> list:
@@ -588,10 +602,163 @@ def test_label_only_ignores_source_defect_support():
     assert _label_only(data) == []
 
 
-def test_label_only_is_an_error_even_when_the_quote_is_baselined(baselined_dr_go_report):
-    """The baseline applies to the quote. A claim supported only by that label still errors."""
-    by_check = {i.check_type: i for i in baselined_dr_go_report.issues}
-    assert by_check[DR_GO_CHECK].severity == ValidationSeverity.WARNING.value
+def test_claim_with_only_a_label_is_an_error(dr_go_report):
+    by_check = {i.check_type: i for i in dr_go_report.issues}
     assert by_check[LABEL_ONLY_CHECK].severity == ValidationSeverity.ERROR.value
     assert by_check[LABEL_ONLY_CHECK].path == "existing_annotations[0].review.supported_by"
-    assert not baselined_dr_go_report.is_valid
+    assert not dr_go_report.is_valid
+
+
+# --- support_role: why a quote is cited ---
+
+def _role(item: dict, role: str) -> dict:
+    return {**item, "support_role": role}
+
+
+@pytest.mark.parametrize("role", ["CONSISTENT_WITH", "CONTRADICTS"])
+def test_declared_label_quote_is_not_a_per_quote_warning(tmp_path, role):
+    """A label quoted on purpose, and said so, no longer warns as if it were evidence."""
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, role), PAPER])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert [i.check_type for i in report.issues] == []
+
+
+def test_label_quote_left_as_supports_still_warns(tmp_path):
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "SUPPORTS"), PAPER])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert sorted(i.check_type for i in report.issues) == [FIELD_CHECK, UNVETTED_CHECK]
+    assert {i.severity for i in report.issues} == {ValidationSeverity.WARNING.value}
+
+
+def test_findings_record_the_declared_role():
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "CONTRADICTS"), SERA_NAME])]
+    roles = {(f.path, f.support_role) for f in quote_source_findings(data)}
+    assert roles == {
+        ("existing_annotations[0].review.supported_by[0].supporting_text", "CONTRADICTS"),
+        ("existing_annotations[0].review.supported_by[1].supporting_text", "SUPPORTS"),
+    }
+
+
+@pytest.mark.parametrize("supported_by,expected", [
+    # a declared label is still no evidence: the claim has nothing behind it
+    ([_role(SERA_NAME, "CONSISTENT_WITH")], ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONTRADICTS")], ["existing_annotations[0].review.supported_by"]),
+    # only a SUPPORTS item clears the claim: a paper quoted against it does not
+    ([SERA_NAME, _role(PAPER, "CONTRADICTS")], ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), _role(PAPER, "CONSISTENT_WITH")],
+     ["existing_annotations[0].review.supported_by"]),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), PAPER], []),
+    ([_role(SERA_NAME, "CONSISTENT_WITH"), _role(PAPER, "SUPPORTS")], []),
+    # no label anywhere: whatever the roles, this check has nothing to say
+    ([_role(PAPER, "CONTRADICTS")], []),
+])
+def test_label_only_counts_only_supporting_items(supported_by, expected):
+    data = _review([])
+    data["existing_annotations"] = [_row(supported_by)]
+    assert _label_only(data) == expected
+
+
+@pytest.mark.parametrize("role", ["CONSISTENT_WITH", "CONTRADICTS"])
+def test_declared_dr_go_quote_is_still_an_error(role):
+    """A DR GO line's evidence code is an argument for review.reason, not a quote."""
+    data = _review([])
+    data["existing_annotations"] = [_row([
+        _role({"reference_id": TP53, "supporting_text": TP53_DR_GO_SUBCELL}, role), PAPER])]
+    report = ValidationReport(file_path=Path("TEST-ai-review.yaml"), is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert [(i.check_type, i.severity) for i in report.issues] == [
+        (DR_GO_CHECK, ValidationSeverity.ERROR.value)]
+
+
+def test_finding_quote_can_declare_a_role(tmp_path):
+    """A reference finding's label quote can be declared too, and then stops warning."""
+    data = _review([])
+    finding = {"statement": "x", "supporting_text": SERA_NAME["supporting_text"]}
+    data["references"] = [{"id": SERA_PSEPK, "title": "x", "findings": [finding]}]
+    assert {f.support_role for f in quote_source_findings(data)} == {"SUPPORTS"}
+    finding["support_role"] = "CONSISTENT_WITH"
+    assert {f.support_role for f in quote_source_findings(data)} == {"CONSISTENT_WITH"}
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    assert report.issues == []
+
+
+def test_label_only_message_covers_declared_items(tmp_path):
+    """With a label plus a paper quoted against the claim, not every quote is a label."""
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME, _role(PAPER, "CONTRADICTS")])]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    [issue] = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
+    assert not issue.message.startswith("Every supporting_text")
+    assert "support_role" in issue.message
+    assert "CONSISTENT_WITH never count as evidence" in issue.suggestion
+
+
+def test_malformed_supported_by_item_does_not_crash():
+    data = _review([])
+    data["existing_annotations"] = [_row(["PMID:1", SERA_NAME])]
+    assert _label_only(data) == []
+
+
+@pytest.mark.parametrize("action,expected", [
+    # a paper quoted against the term is the evidence for rejecting it
+    ("REMOVE", []),
+    ("MARK_AS_OVER_ANNOTATED", []),
+    # a sign or lateral correction (MODIFY) also rejects the annotated term
+    ("MODIFY", []),
+    # but it is no evidence for keeping the term
+    ("ACCEPT", ["existing_annotations[0].review.supported_by"]),
+    ("KEEP_AS_NON_CORE", ["existing_annotations[0].review.supported_by"]),
+    ("UNDECIDED", ["existing_annotations[0].review.supported_by"]),
+])
+def test_contradicting_paper_is_evidence_only_for_rejecting_the_term(action, expected):
+    data = _review([])
+    data["existing_annotations"] = [_row([_role(SERA_NAME, "CONTRADICTS"), _role(PAPER, "CONTRADICTS")],
+                                         action=action)]
+    assert _label_only(data) == expected
+
+
+@pytest.mark.parametrize("action", ["REMOVE", "ACCEPT"])
+def test_consistent_with_is_never_evidence(action):
+    data = _review([])
+    data["existing_annotations"] = [_row([SERA_NAME, _role(PAPER, "CONSISTENT_WITH")], action=action)]
+    assert _label_only(data) == ["existing_annotations[0].review.supported_by"]
+
+
+@pytest.mark.parametrize("action,negated,expected", [
+    # a NOT row asserts the opposite of its term: the paper against the term is its evidence
+    ("ACCEPT", True, []),
+    ("KEEP_AS_NON_CORE", True, []),
+    # refining a NOT term keeps the negation (LYPLAL1 GO:0016298 -> GO:0008970)
+    ("MODIFY", True, []),
+    ("MARK_AS_OVER_ANNOTATED", True, ["existing_annotations[0].review.supported_by"]),
+    # removing a NOT row reinstates the term, so a quote against the term is no evidence for it
+    ("REMOVE", True, ["existing_annotations[0].review.supported_by"]),
+    ("ACCEPT", False, ["existing_annotations[0].review.supported_by"]),
+])
+def test_contradicting_paper_on_a_negated_row(action, negated, expected):
+    data = _review([])
+    row = _row([SERA_NAME, _role(PAPER, "CONTRADICTS")], action=action)
+    if negated:
+        row["negated"] = True
+    data["existing_annotations"] = [row]
+    assert _label_only(data) == expected
+
+
+def test_label_only_suggestion_does_not_misdirect_on_a_kept_not_row(tmp_path):
+    """On a kept NOT row, declaring the refuting paper CONTRADICTS is the fix; say so."""
+    data = _review([])
+    row = _row([SERA_NAME, _role(PAPER, "CONSISTENT_WITH")], action="ACCEPT")
+    row["negated"] = True
+    data["existing_annotations"] = [row]
+    report = ValidationReport(file_path=tmp_path / "TEST-ai-review.yaml", is_valid=True)
+    validate_uniprot_quote_sources(data, report)
+    [issue] = [i for i in report.issues if i.check_type == LABEL_ONLY_CHECK]
+    assert "negated" in issue.suggestion
+    assert "nor CONTRADICTS items on a row that keeps the term" not in issue.suggestion

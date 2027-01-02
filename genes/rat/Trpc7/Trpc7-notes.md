@@ -10,11 +10,9 @@
 - No deep research API; manual synthesis in `Trpc7-deep-research-manual.md`.
 - Key points:
   - Core: receptor-operated, DAG-activated Ca2+-permeable nonselective cation channel at the
-    plasma membrane [PMID:10488066 "the TRP7 channel is a new member of diacylglycerol-activated
-    cation channels"]; [PMID:16741513 "opens Ca(2+)-permeable TRPC7 channels"].
+    plasma membrane [source: PMID:10488066 "the TRP7 channel is a new member of diacylglycerol-activated cation channels"]; [source: PMID:16741513 "opens Ca(2+)-permeable TRPC7 channels"].
   - Store-operated gating only in stable HEK expression [PMID:15342342]; not seen for mouse TRPC7
-    [PMID:10488066 "TRP7 expression did not affect capacitative Ca(2+) entry induced by
-    thapsigargin"]. IBA store-operated row marked over-annotated.
+    [source: PMID:10488066 "TRP7 expression did not affect capacitative Ca(2+) entry induced by thapsigargin"]. IBA store-operated row marked over-annotated.
   - IP3 binding IBA: no direct binding evidence for TRPC7; IP3 effect is IP3R-independent
     modulation [PMID:18158870]. Over-annotated.
   - Single fertilization IBA: seeded from mouse Trpc2 and a worm TRP gene; no TRPC7 evidence.

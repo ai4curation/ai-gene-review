@@ -71,7 +71,7 @@ memory.
 
 *C. elegans* has two STAT paralogs and no JAK.
 
-> "There is no conserved homolog of the JAK kinases in C. elegans" — PMID:28874466
+> [source: PMID:28874466 "There is no conserved homolog of the JAK kinases in C. elegans"] — PMID:28874466
 
 Both worm STATs act in JAK-independent pathways, captured in the module
 [c_elegans_jak_independent_stat_signaling](../modules/c_elegans_jak_independent_stat_signaling.yaml):
@@ -123,7 +123,7 @@ exceptions.
 *Dictyostelium* has four STATs (dstA–D) and no JAK; STATc is tyrosine phosphorylated
 by the TKL kinase Pyk2 instead.
 
-> "There are no orthologs of the animal tyrosine kinases" — PMID:22699506
+> [source: PMID:22699506 "There are no orthologs of the animal tyrosine kinases"] — PMID:22699506
 
 The statA and statC reviews already MODIFY the inherited `GO:0007259` IBA to
 `GO:0097696` cell surface receptor signaling pathway via STAT, which presupposes no

@@ -60,14 +60,14 @@ It is also supported by double-conserved synteny with six flanking ohnolog pairs
 - **Domains.** The SH3 domain is 82.3% (samsn1a) and 77.4% (samsn1b) identical to the human SH3 domain; the gar value
   is 83.9%. The SAM domain is 52-60% identical. Both copies keep the N-terminal 14-3-3 motif region (5 of 6 residues).
   In human SAMSN1 the SH3 domain is the part that binds the inhibitory receptor PIRB:
-  [PMID:33188360 "Here, we describe the interaction between the HACS1 SH3 domain and a sequence near the third immunoreceptor tyrosine-based inhibition motif (ITIM3) of the paired immunoglobulin receptor B (PIRB)."]
+  [source: PMID:33188360 "Here, we describe the interaction between the HACS1 SH3 domain and a sequence near the third immunoreceptor tyrosine-based inhibition motif (ITIM3) of the paired immunoglobulin receptor B (PIRB)."]
 - **Rates.** With gar as the outgroup, 96 changes are unique to samsn1a and 93 to samsn1b (chi2 = 0.05). Neither copy
   is evolving faster.
 - **Biochemistry.** No zebrafish protein has been studied.
 
 **Does each copy keep the ancestral molecular function?** Probably, because the SH3 domain is conserved in both copies.
 However, the mammalian molecular function is itself only defined by binding partners
-[PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."].
+[source: PMID:15381729 "HACS1 associates with tyrosine-phosphorylated proteins after B cell activation and binds in vitro to the inhibitory molecule paired Ig-like receptor B."].
 With such low overall identity, divergence in the disordered regions cannot be ruled out.
 
 ## 3. Expression
@@ -84,18 +84,18 @@ All numbers below are from my script
   - samsn1b is in the epiphysis (pineal) from 14-19 somites to high-pec, and in the retinal photoreceptor layer at
     day 5 (Thisse et al. 2004 direct submission).
 - **Single-cell retina.** samsn1a marks bipolar cells:
-  [PMID:37988404 "UMAP plots of vsx1 and samsn1a, known and novel markers of bipolar cells, respectively, showed high counts in cluster 15 (Figure 8E and F)."]
-  [PMID:36047082 "samsn1a , vsx1 , neurod4 (BPs)"]
+  [source: PMID:37988404 "UMAP plots of vsx1 and samsn1a, known and novel markers of bipolar cells, respectively, showed high counts in cluster 15 (Figure 8E and F)."]
+  [source: PMID:36047082 "samsn1a , vsx1 , neurod4 (BPs)"]
   So in the retina, the in situ and single-cell data put samsn1a in bipolar cells and samsn1b in photoreceptors.
 - **Bulk RNA-seq (Bgee).**
   - samsn1a scores highest in granulocytes, spleen and head kidney (90-95).
   - samsn1b scores highest in retina (89) and granulocytes (88), and lower in spleen and head kidney (61-64).
   - Both have RNA-seq calls in 11 shared tissues, including all three hematopoietic entities.
 - **Another teleost.** In channel catfish spleen, the samsn1a orthologue marks a myeloid cluster:
-  [PMID:39325796 "Cluster 11 was defined by upregulated expression of myeloid-related genes such as dbn1 (drebrin 1), foxp4 (forkhead box P4), samsn1a (SAM domain, SH3 domain and nuclear localization signals 1), csf1rb (colony stimulating factor 1 receptor), mafba (MAF bZIP transcription factor B) and csf3r (colony stimulating factor 3 receptor)."]
+  [source: PMID:39325796 "Cluster 11 was defined by upregulated expression of myeloid-related genes such as dbn1 (drebrin 1), foxp4 (forkhead box P4), samsn1a (SAM domain, SH3 domain and nuclear localization signals 1), csf1rb (colony stimulating factor 1 receptor), mafba (MAF bZIP transcription factor B) and csf3r (colony stimulating factor 3 receptor)."]
 - **Pre-duplication state.**
   - Mammalian SAMSN1 is a hematopoietic gene that is also expressed in brain:
-    [PMID:11536050 "Polyclonal antibodies against HACS1 recognized a 49.5 kDa protein whose mRNA is expressed in human immune tissues, bone marrow, heart, lung, placenta and brain."]
+    [source: PMID:11536050 "Polyclonal antibodies against HACS1 recognized a 49.5 kDa protein whose mRNA is expressed in human immune tissues, bone marrow, heart, lung, placenta and brain."]
   - Gar SAMSN1 has Bgee calls in eye (91.6), bone, gill, intestine, kidney, heart, liver and brain. Bgee returns no gar
     spleen or blood call, which may just reflect which gar samples exist.
   - Gar eye expression means retinal expression was probably present before the duplication. Whether the ancestral
@@ -111,9 +111,9 @@ domain is shared at the bulk level, with samsn1a dominant.
   only marker-gene mentions.
 - **Mammals (context).**
   - The mouse knockout is the experimental seed of the B-cell IBA that both copies carry:
-    [PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
+    [source: PMID:19923443 "Purified splenic B cells from Hacs1(-/-) mice showed increased cell proliferation on BCR (B-cell receptor) stimulation."]
   - The mouse knockout mice were otherwise healthy:
-    [PMID:19923443 "Hacs1(-/-) mice were viable and fertile and had normal bone marrow B-cell development and normal splenic T- and B-cell populations."]
+    [source: PMID:19923443 "Hacs1(-/-) mice were viable and fertile and had normal bone marrow B-cell development and normal splenic T- and B-cell populations."]
 
 ## 5. Fate classification
 

@@ -23,11 +23,11 @@
 ### Experimental findings in human
 - Nucleolar localization with separable nucleolar (aa 342-371) and nuclear (aa 372-401)
   targeting segments, GFP-fusion deletion mapping in COS-7 cells
-  [PMID:9813152 "a region of 30 amino acids (position 342-371), which overlaps the first and second NLS, is sufficient for nucleolar localization"].
-- Expression: brain and testis [PMID:9813152 "Tissue distribution analysis demonstrated a predominant expression in brain and testis."].
+  [source: PMID:9813152 "a region of 30 amino acids (position 342-371), which overlaps the first and second NLS, is sufficient for nucleolar localization"].
+- Expression: brain and testis [source: PMID:9813152 "Tissue distribution analysis demonstrated a predominant expression in brain and testis."].
 - Nuclear immunostaining in SCLC and neuroendocrine neoplasms; cancer/testis antigen
-  [PMID:34065612 "brown nucleus staining of NOL4 is visible in tumor cells"];
-  [PMID:36282054 "NOL4 retains its nuclear immunoreactivity in areas of crush artifact or necrosis"].
+  [source: PMID:34065612 "brown nucleus staining of NOL4 is visible in tumor cells"];
+  [source: PMID:36282054 "NOL4 retains its nuclear immunoreactivity in areas of crush artifact or necrosis"].
 - Promoter hypermethylation in HNSCC and PTC (biomarker, not function) [PMID:24337411; PMID:33613681].
 - Human isoform 2 has Y2H interactions with CTBP1/CTBP2 and others (IntAct, UniProt CC INTERACTION);
   no GO annotation derived.

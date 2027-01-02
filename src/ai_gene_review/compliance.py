@@ -13,7 +13,7 @@ import re
 from typing import Any, Literal, Protocol
 
 import yaml
-from ai_gene_review.evidence import evidence_matches
+from ai_gene_review.evidence import counts_as_evidence, evidence_matches
 from ai_gene_review.validation.nd_policy import cites_search, review_gene_dir
 from pydantic import BaseModel, ConfigDict, Field
 from linkml_runtime.utils.schemaview import SchemaView
@@ -97,7 +97,8 @@ class AnnotationSupportPlugin:
                     continue
                 if rule.support == "literature_quote":
                     passed = any(
-                        has_text(s.get("reference_id"))
+                        counts_as_evidence(s, review.get("action"), negated=bool(annotation.get("negated")))
+                        and has_text(s.get("reference_id"))
                         and s["reference_id"].startswith(("PMID:", "DOI:"))
                         and (
                             has_text(s.get("supporting_text"))

@@ -8,17 +8,11 @@ utilization) together with its paralog SpuE (57% identical).
 ## Literature (no deep-research provider available; own reading)
 
 - Lu et al. 2002 (full text cached, PMC135167): spuD and spuE mutants are both
-  defective in spermidine uptake [PMID:12081945 "Second, spermidine uptake is
-  inducible in spermidine-grown cells and is greatly reduced in either spuD or
-  spuE mutant (Fig."]; the authors concluded that spermidine rather than
-  putrescine is the preferred ligand [PMID:12081945 "Contrary to such sequence
-  similarities, SpuD and SpuE prefer spermidine rather than putrescine as the
-  transport ligand as determined empirically in this report."]. This is the
+  defective in spermidine uptake [source: PMID:12081945 "Second, spermidine uptake is inducible in spermidine-grown cells and is greatly reduced in either spuD or spuE mutant (Fig."]; the authors concluded that spermidine rather than
+  putrescine is the preferred ligand [source: PMID:12081945 "Contrary to such sequence similarities, SpuD and SpuE prefer spermidine rather than putrescine as the transport ligand as determined empirically in this report."]. This is the
   PseudoCAP IMP source for polyamine transport.
 - Wu et al. 2012 (abstract only; UniProt curated text from this paper): ITC and
-  crystal structures show SpuD is putrescine-preferential [PMID:22300763 "we
-  found that SpuD is a putrescine-preferential binding protein, while SpuE binds
-  to spermidine exclusively."]. UniProt: "Binds putrescine with high affinity
+  crystal structures show SpuD is putrescine-preferential [source: PMID:22300763 "we found that SpuD is a putrescine-preferential binding protein, while SpuE binds to spermidine exclusively."]. UniProt: "Binds putrescine with high affinity
   (KD=3 nM), spermidine with relatively low affinity (KD=6.8 uM)." This is the
   PseudoCAP IDA source for putrescine binding.
 - The two papers differ on SpuD's preferred ligand (uptake competition versus

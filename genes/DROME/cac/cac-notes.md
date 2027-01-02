@@ -8,7 +8,7 @@
 - PMID:22952921 (Astorga et al. 2012) read in full: cac^TS2 at restrictive temperature
   reduces FM4-64 bouton labelling in lamina photoreceptor terminals by ~85%, and PLTX-II
   reduces depolarization-evoked G-CaMP signals. Supports synaptic vesicle exocytosis in
-  photoreceptor terminals [PMID:22952921 "vesicle exocytosis depends on cacophony, TRP and TRPL"].
+  photoreceptor terminals [source: PMID:22952921 "vesicle exocytosis depends on cacophony, TRP and TRPL"].
   Caveat: immunostaining used an N-type alpha1 antibody, as "no specific antibody for
   cacophony is available".
 
@@ -17,7 +17,7 @@
 - NOT|involved_in neurotransmitter secretion (IMP, PMID:25811491, FlyBase): the paper
   states that cac is required for neurotransmitter release and that cac clones lack ERG
   on-transients; the negative statement in the paper is that the *autophagy* defect is
-  not caused by loss of release [PMID:25811491 "It indicates that loss of neurotransmitter release in cac and stj mutants is not causing autophagy defects per se."].
+  not caused by loss of release [source: PMID:25811491 "It indicates that loss of neurotransmitter release in cac and stj mutants is not causing autophagy defects per se."].
   The NOT row appears to encode that conclusion as a negation of the process itself.
   REMOVE + source defect (FlyBase).
 - Epithelial fluid transport (PMID:11208535, IDA/IEP + ARBA IEA): evidence is L-type

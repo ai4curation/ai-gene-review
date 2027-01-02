@@ -8,9 +8,7 @@ PTCH1 is a 1447-residue polytopic membrane protein with **12 transmembrane helic
 large extracellular domains (ECD1, ECD2)**, plus a long cytoplasmic C-terminal tail. The
 UniProt feature table lists TM1 at 100..117 and a second cluster of eleven helices from 438
 onward, with the sterol-sensing domain annotated at 438..598. The cryo-EM work says the same
-thing independently: [PMID:29954986 "Ptch1 comprises two interacting extracellular domains,
-ECD1 and ECD2, and 12 transmembrane segments (TMs), with TMs 2 to 6 constituting the
-sterol-sensing domain (SSD)."]
+thing independently: [source: PMID:29954986 "Ptch1 comprises two interacting extracellular domains, ECD1 and ECD2, and 12 transmembrane segments (TMs), with TMs 2 to 6 constituting the sterol-sensing domain (SSD)."]
 
 It belongs to the RND-permease superfamily (patched family; UniProt `SIMILARITY: Belongs to
 the patched family`) and is the vertebrate orthologue of *Drosophila* `ptc`. Human has a
@@ -28,23 +26,17 @@ functions are isoform-specific, so no `isoform:` fields were added.
 
 PTCH1 is the high-affinity receptor for all three mammalian Hedgehog ligands. The original
 biochemistry is unambiguous and covers the whole ligand family at once:
-[PMID:9811851 "Biochemical analysis of PTCH and PTCH2 shows that they both bind to all
-hedgehog family members with similar affinity and that they can form a complex with SMO."]
+[source: PMID:9811851 "Biochemical analysis of PTCH and PTCH2 shows that they both bind to all hedgehog family members with similar affinity and that they can form a complex with SMO."]
 That single sentence is the evidential basis for three of the GOA rows (the three
 `GO:0097108 hedgehog family protein binding` IPIs against mouse Shh/Ihh/Dhh) and for the two
 `GO:0005119 smoothened binding` IPIs.
 
 The structures then explain *how*. The dominant contact is not protein–protein at all but
-lipid-in-pocket: [PMID:29995851 "The palmitoylated N terminus of SHH-N inserts into a cavity
-between the extracellular domains of PTCH1 and dominates the PTCH1-SHH-N interface"]. The
-second lipid does the same on the other end — [PMID:31548691 "Shh inactivates PTCH1 by
-grasping its extracellular domain with two lipidic pincers, the N-terminal palmitate and the
-C-terminal cholesterol, which are both inserted into the PTCH1 protein core."]
+lipid-in-pocket: [source: PMID:29995851 "The palmitoylated N terminus of SHH-N inserts into a cavity between the extracellular domains of PTCH1 and dominates the PTCH1-SHH-N interface"]. The
+second lipid does the same on the other end — [source: PMID:31548691 "Shh inactivates PTCH1 by grasping its extracellular domain with two lipidic pincers, the N-terminal palmitate and the C-terminal cholesterol, which are both inserted into the PTCH1 protein core."]
 
 Stoichiometry is **two receptors per ligand**, through two chemically distinct epitopes:
-[PMID:30139912 "one SHH-N molecule engages both epitopes to bind two PTCH1 receptors in an
-asymmetric manner"], and at higher order [PMID:31127104 "The structure shows that four Ptch1
-protomers are organized as a loose dimer of dimers."] This matters for the review because it
+[source: PMID:30139912 "one SHH-N molecule engages both epitopes to bind two PTCH1 receptors in an asymmetric manner"], and at higher order [source: PMID:31127104 "The structure shows that four Ptch1 protomers are organized as a loose dimer of dimers."] This matters for the review because it
 is the one defensible reading of the orthology-transferred `GO:0005113 patched binding` row
 (see §5.1): PTCH1 genuinely engages another PTCH1.
 
@@ -59,28 +51,16 @@ line `Reaction=cholesterol(in) = cholesterol(out)`.
 Evidence chain:
 
 - Direct sterol binding and transport-like behaviour in a heterologous system:
-  [PMID:21931618 "we demonstrate that purified Patched binds to cholesterol, and that the
-  interaction of Shh with Patched inhibits the binding of Patched to cholesterol."] and
-  [PMID:21931618 "We also show that over-expression of human Patched in the yeast S.
-  cerevisiae results in a significant boost of BODIPY-cholesterol efflux."] Note the authors
-  themselves hedge the cellular interpretation — [PMID:21931618 "Our results suggest that
-  Patched may contribute to cholesterol efflux from cells, and to modulation of the
-  intracellular cholesterol concentration."]
+  [source: PMID:21931618 "we demonstrate that purified Patched binds to cholesterol, and that the interaction of Shh with Patched inhibits the binding of Patched to cholesterol."] and
+  [source: PMID:21931618 "We also show that over-expression of human Patched in the yeast S. cerevisiae results in a significant boost of BODIPY-cholesterol efflux."] Note the authors
+  themselves hedge the cellular interpretation — [source: PMID:21931618 "Our results suggest that Patched may contribute to cholesterol efflux from cells, and to modulation of the intracellular cholesterol concentration."]
 - Sterols are resolved all around the transmembrane domain and a translocation route is
-  visible: [PMID:31555730 "The membrane-embedded part of PTCH1 is surrounded by 10 sterol
-  molecules at the inner and outer lipid bilayer portion of the protein."] and
-  [PMID:31555730 "The structure reveals a possible route for sterol translocation across the
-  lipid bilayer by PTCH1 and homologous transporters."]
-- Ligand binding closes the conduit: [PMID:31548691 "Molecular dynamics simulations show that
-  this interaction leads to the closure of a tunnel through PTCH1 that serves as the putative
-  conduit for sterol transport."]
-- Energetics and ion coupling: [PMID:37611095 "we find an energetic barrier of ~15 to 20
-  kilojoule per mole for cholesterol export"], with the framing
-  [PMID:37611095 "PTCH1 inhibits the G protein-coupled receptor Smoothened (SMO) via a debated
-  mechanism involving modulating ciliary cholesterol accessibility."]
-- Independent restatement in a 2025 paper: [PMID:40128518 "Several studies showed that PTCH1
-  functions as a cholesterol transporter to maintain the low concentration of cholesterol in
-  cilia"].
+  visible: [source: PMID:31555730 "The membrane-embedded part of PTCH1 is surrounded by 10 sterol molecules at the inner and outer lipid bilayer portion of the protein."] and
+  [source: PMID:31555730 "The structure reveals a possible route for sterol translocation across the lipid bilayer by PTCH1 and homologous transporters."]
+- Ligand binding closes the conduit: [source: PMID:31548691 "Molecular dynamics simulations show that this interaction leads to the closure of a tunnel through PTCH1 that serves as the putative conduit for sterol transport."]
+- Energetics and ion coupling: [source: PMID:37611095 "we find an energetic barrier of ~15 to 20 kilojoule per mole for cholesterol export"], with the framing
+  [source: PMID:37611095 "PTCH1 inhibits the G protein-coupled receptor Smoothened (SMO) via a debated mechanism involving modulating ciliary cholesterol accessibility."]
+- Independent restatement in a 2025 paper: [source: PMID:40128518 "Several studies showed that PTCH1 functions as a cholesterol transporter to maintain the low concentration of cholesterol in cilia"].
 
 This is exactly what `modules/hedgehog_signaling.yaml` encodes for the `patched_receptor`
 annoton (MF `GO:0140303 intramembrane lipid carrier activity`, process
@@ -104,8 +84,7 @@ Plasma membrane and, functionally, the **membrane of the non-motile primary cili
 `Cell membrane ... Multi-pass membrane protein` and `Cell projection, cilium membrane`, with
 the note that PTCH1 localises to the primary cilium and prevents SMO from getting there. The
 caveolar/raft subpool is real but came from one 2001 study:
-[PMID:11278759 "In this study, we demonstrate that both Smoothened and Patched are in
-caveolin-1-enriched/raft microdomains."]
+[source: PMID:11278759 "In this study, we demonstrate that both Smoothened and Patched are in caveolin-1-enriched/raft microdomains."]
 
 Ligand binding triggers internalisation and degradation — UniProt `PTM` records ITCH
 ubiquitination at Lys-1426 in the unliganded state and SMURF1/2 ubiquitination in response to
@@ -117,14 +96,9 @@ degradation rather than a site of function, hence non-core.
 ## 4. Disease and organismal roles
 
 Germline loss of function causes nevoid basal cell carcinoma (Gorlin) syndrome
-[PMID:8681379 "We propose that a reduction in expression of the patched gene can lead to the
-developmental abnormalities observed in the syndrome and that complete loss of patched
-function contributes to transformation of certain cell types."], with truncating mutations
-predominating [PMID:8981943 "The preponderance of truncation mutants in the germ line of NBCCS
-patients suggests that the developmental defects associated with the disorder are most likely
-due to haploinsufficiency."] A nice period detail that anticipates the transport model:
-[PMID:8981943 "Two missense mutations have been identified, and their location within
-transmembrane domains supports the notion that PTCH may have a transport function."]
+[source: PMID:8681379 "We propose that a reduction in expression of the patched gene can lead to the developmental abnormalities observed in the syndrome and that complete loss of patched function contributes to transformation of certain cell types."], with truncating mutations
+predominating [source: PMID:8981943 "The preponderance of truncation mutants in the germ line of NBCCS patients suggests that the developmental defects associated with the disorder are most likely due to haploinsufficiency."] A nice period detail that anticipates the transport model:
+[source: PMID:8981943 "Two missense mutations have been identified, and their location within transmembrane domains supports the notion that PTCH may have a transport function."]
 
 UniProt also lists basal cell carcinoma (MIM:605462) and holoprosencephaly 7 (MIM:610828).
 The human-genetics IMPs in GOA (neural tube patterning, limb morphogenesis, pharyngeal system
@@ -178,10 +152,8 @@ guidance IMP rest on real perturbation/imaging experiments and were kept as non-
 ### 5.3 PMID:16229683 (Rahnama et al.) — the SMO-independent arm
 
 Two human IMPs come from this paper. The abstract carries the transcription claim
-[PMID:16229683 "We show that gene activation by GLI1, the transcriptional effector of the
-pathway, can be down-regulated by PTCH1 without involvement of the canonical cascade of HH
-signalling events."] and the full text carries the differentiation assay — figure legend
-[PMID:16229683 "Inhibition of GLI1-induced osteogenic differentiation by PTCH1."] with the
+[source: PMID:16229683 "We show that gene activation by GLI1, the transcriptional effector of the pathway, can be down-regulated by PTCH1 without involvement of the canonical cascade of HH signalling events."] and the full text carries the differentiation assay — figure legend
+[source: PMID:16229683 "Inhibition of GLI1-induced osteogenic differentiation by PTCH1."] with the
 text stating that PTCH1 significantly inhibited GLI1-induced AP staining in C3H10T1/2 cells.
 Both rows are supported, but both are transfection/overexpression readouts of a non-canonical
 arm, and PTCH1 is not itself a transcriptional regulator, so both are non-core.
@@ -190,12 +162,8 @@ arm, and PTCH1 is not itself a transcriptional regulator, so both are non-core.
 
 Source of one IDA (`GO:0045177 apical part of cell`) and two IEPs (`GO:0048745 smooth muscle
 tissue development`, `GO:0072205 metanephric collecting duct development`). The IDA is direct
-and quotable [PMID:17850284 "Exploiting the polar distribution of PTCH at the apical surface
-of collecting duct cells"]. The two IEPs are expression correlations in fixed human tissue,
-and the authors say so themselves [PMID:17850284 "Collectively, these descriptive results
-generate new hypotheses regarding SHH signal transduction in human urinary tract development
-and help to explain the varied urinary tract malformation phenotypes noted in individuals with
-mutations in the SHH pathway."] — hypothesis-generating, hence over-annotated.
+and quotable [source: PMID:17850284 "Exploiting the polar distribution of PTCH at the apical surface of collecting duct cells"]. The two IEPs are expression correlations in fixed human tissue,
+and the authors say so themselves [source: PMID:17850284 "Collectively, these descriptive results generate new hypotheses regarding SHH signal transduction in human urinary tract development and help to explain the varied urinary tract malformation phenotypes noted in individuals with mutations in the SHH pathway."] — hypothesis-generating, hence over-annotated.
 
 ### 5.5 Generic `GO:0005515 protein binding` (7 rows)
 
@@ -203,21 +171,14 @@ Per CLAUDE.md, only MODIFY / REMOVE / UNDECIDED are available. Partner identitie
 from the UniProt `INTERACTION` block and each accession checked against UniProt:
 
 - P14635 = CCNB1 (human) via PMID:19502428 → modified to `GO:0030332 cyclin binding`, which
-  the same paper supports [PMID:19502428 "Interaction of GRK2, K220R, and BP with PTCH1
-  reduces the association of PTCH1 with cyclin B1 and disrupts PTCH1-mediated inhibition of
-  cyclin B1 nuclear translocation, whereas the PTCH1-binding deficient GRK2 mutant
-  (Delta312-379) does not."]
+  the same paper supports [source: PMID:19502428 "Interaction of GRK2, K220R, and BP with PTCH1 reduces the association of PTCH1 with cyclin B1 and disrupts PTCH1-mediated inhibition of cyclin B1 nuclear translocation, whereas the PTCH1-binding deficient GRK2 mutant (Delta312-379) does not."]
 - P25098 = GRK2 (human) and P21146 = GRK2 (bovine), same paper → modified to
   `GO:0019901 protein kinase binding`; GRK2 is a kinase and the interaction is the paper's
-  central claim [PMID:19502428 "A physical interaction between GRK2 and cyclin B1 regulator
-  patched homolog 1 (PTCH1), stimulated by Hedgehog (Hh), rather than GRK2-mediated
-  phosphorylation of downstream targets, appears as the underlying mechanism."]
+  central claim [source: PMID:19502428 "A physical interaction between GRK2 and cyclin B1 regulator patched homolog 1 (PTCH1), stimulated by Hedgehog (Hh), rather than GRK2-mediated phosphorylation of downstream targets, appears as the underlying mechanism."]
 - Q15465 = SHH (human) via PMID:19561609 → modified to
   `GO:0097108 hedgehog family protein binding`.
 - Q4KMG0 = CDON (human) and O35158 = Cdon (rat) via PMID:21802063 → removed. The interaction
-  is real [PMID:21802063 "In contrast, wild-type CDON associates with PTCH1 and GAS1, but the
-  variants do so inefficiently, in a manner that parallels their activity in cell-based
-  assays."] but no GO molecular function describes receptor–co-receptor association any more
+  is real [source: PMID:21802063 "In contrast, wild-type CDON associates with PTCH1 and GAS1, but the variants do so inefficiently, in a manner that parallels their activity in cell-based assays."] but no GO molecular function describes receptor–co-receptor association any more
   informatively than the bare term does; the functional consequence already sits on CDON as
   `GO:0140597 protein carrier activity` in GO-CAM 696022cd00000908.
 - P46937 = YAP1 via PMID:25283809 → removed; a WW-domain/PPxY biophysics study with no
@@ -245,9 +206,7 @@ which GOA already carries here as an inter-ontology IEA from `GO:0140303`.
 
 ### 5.8 `GO:0072659 protein localization to plasma membrane` (IDA, PMID:11278759)
 
-The supporting observation is [PMID:11278759 "Immunocytochemistry data and fractionation
-studies also show that Patched seems to be required for transport of Smoothened to the
-membrane."] — note the authors' own "seems to be". The direction of PTCH1's effect on SMO
+The supporting observation is [source: PMID:11278759 "Immunocytochemistry data and fractionation studies also show that Patched seems to be required for transport of Smoothened to the membrane."] — note the authors' own "seems to be". The direction of PTCH1's effect on SMO
 localisation is now understood the other way round (PTCH1 restricts SMO accumulation at the
 ciliary membrane; UniProt: `prevents cilium localization of SMO`). Marked over-annotated
 rather than removed, since PTCH1 does control SMO's membrane distribution — just not by
@@ -294,9 +253,7 @@ only); PTCH2, fly ptc and mouse Npc1 (by similarity). PTCH1 is chosen: its
 cholesterol movement is the activity that defines it, it carries it alone, and
 GO curators already annotate it by IDA to GO:0140303 intramembrane lipid
 carrier activity (two papers), the term the hedgehog module and the human
-GO-CAM models use [file:human/PTCH1/PTCH1-uniprot.txt "Reaction=cholesterol(in)
-= cholesterol(out); Xref=Rhea:RHEA:39747"; PMID:37611095 "we find an energetic
-barrier of ~15 to 20 kilojoule per mole for cholesterol export"].
+GO-CAM models use [source: file:human/PTCH1/PTCH1-uniprot.txt "Reaction=cholesterol(in) = cholesterol(out); Xref=Rhea:RHEA:39747"] [source: PMID:37611095 "we find an energetic barrier of ~15 to 20 kilojoule per mole for cholesterol export"].
 
 **Design decision.** Substance and mechanism are kept apart, as for ammonium
 (CHRNA7) and thiocyanate (SLC1A4). The substance is cholesterol (CHEBI:16113,
@@ -315,9 +272,7 @@ mechanism child beneath it.
 
 Caveat: PTCH1's topology is not settled. UniProt describes outer-leaflet
 depletion and possible outer-to-inner leaflet movement coupled to K+/Na+
-export [file:human/PTCH1/PTCH1-uniprot.txt "may move cholesterol from the outer
-to the inner leaflet of the membrane in exchange for potassium or sodium ion
-export in the opposite direction"], while the free-energy study also models
+export [source: file:human/PTCH1/PTCH1-uniprot.txt "may move cholesterol from the outer to the inner leaflet of the membrane in exchange for potassium or sodium ion export in the opposite direction"], while the free-energy study also models
 export from the transmembrane site to an extracellular acceptor. If GO reads
 RHEA:39747 as cross-membrane transport, the fallback is "cholesterol
 transmembrane transporter activity" under GO:0170055 lipid transmembrane

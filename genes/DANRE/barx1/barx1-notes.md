@@ -44,41 +44,23 @@ Full text could not be obtained for PMID:18590717 (PMC2669285; Europe PMC fullTe
 NCBI says the publisher does not allow XML download) or PMID:23698351 (PMC3678344; not open
 access). Both caches are abstract-only; quotes below come from the abstracts.
 
-- Sperber & Dawid 2008 (morpholinos) [PMID:18590717 "We show that Barx1 is necessary for
-  proliferation of the arch osteochondrogenic progenitors"]; [PMID:18590717 "morphants exhibit
-  diminished and dysmorphic arch cartilage elements due to reductions in chondrocyte
-  differentiation and condensation"]; loss of barx1 is said to have positively influenced joint markers (abstract wording; the extent is
-  not given) [PMID:18590717 "loss of
-  barx1 positively influenced gdf5 and chordin, markers of jaw joint patterning"]. Expression:
-  [PMID:18590717 "Barx1 is expressed in the rhombencephalic neural crest, the pharyngeal arches,
-  the pectoral fin buds and the gut"]. Upstream: [PMID:18590717 "FGF signaling is required for
-  maintaining barx1 expression"].
-- Nichols et al. 2013 (barx1 mutants and overexpression) [PMID:23698351 "functional loss, or
-  gain, of the homeobox-containing gene barx1 produces gain, or loss, of joints, respectively"];
-  [PMID:23698351 "Ectopic joints in barx1 mutant animals are present in every pharyngeal
-  segment"]; [PMID:23698351 "We find that ectopic joints develop at the expense of cartilage."];
-  barx1 acts on a precursor fate choice and regulates hand2 [PMID:23698351 "barx1 functions in
-  this choice, in part, by regulating the transcription factor hand2"], and hand2 feeds back
-  negatively [PMID:23698351 "hand2 feeds back to negatively regulate barx1 expression"].
+- Sperber & Dawid 2008 (morpholinos) [source: PMID:18590717 "We show that Barx1 is necessary for proliferation of the arch osteochondrogenic progenitors"]; [source: PMID:18590717 "morphants exhibit diminished and dysmorphic arch cartilage elements due to reductions in chondrocyte differentiation and condensation"]; loss of barx1 is said to have positively influenced joint markers (abstract wording; the extent is
+  not given) [source: PMID:18590717 "loss of barx1 positively influenced gdf5 and chordin, markers of jaw joint patterning"]. Expression:
+  [source: PMID:18590717 "Barx1 is expressed in the rhombencephalic neural crest, the pharyngeal arches, the pectoral fin buds and the gut"]. Upstream: [source: PMID:18590717 "FGF signaling is required for maintaining barx1 expression"].
+- Nichols et al. 2013 (barx1 mutants and overexpression) [source: PMID:23698351 "functional loss, or gain, of the homeobox-containing gene barx1 produces gain, or loss, of joints, respectively"];
+  [source: PMID:23698351 "Ectopic joints in barx1 mutant animals are present in every pharyngeal segment"]; [source: PMID:23698351 "We find that ectopic joints develop at the expense of cartilage."];
+  barx1 acts on a precursor fate choice and regulates hand2 [source: PMID:23698351 "barx1 functions in this choice, in part, by regulating the transcription factor hand2"], and hand2 feeds back
+  negatively [source: PMID:23698351 "hand2 feeds back to negatively regulate barx1 expression"].
 - Barske et al. 2016 (full text cached): mutant corroboration of the cartilage phenotype
-  [PMID:27058748 "In barx1 mutants, the dorsal cartilages are largely unaffected, with there
-  instead being conspicuous reductions of the ventral M and Ch cartilages (Fig 4C) [32]."];
-  barx1 is downstream of Jag1b-Notch (repressed) and Edn1 (activated) [PMID:27058748 "Conversely,
-  jag1b expression is unaltered in barx1 mutants (S1 Fig), indicating that Jagged-Notch
-  signaling functions largely upstream of barx1 and not vice versa."]; partial genetic
-  suppression of jag1b defects by barx1 loss [PMID:27058748 "In jag1b; barx1 mutants, we observed
-  an incompletely penetrant rescue of posterior Pq"]. Note the authors' speculation about
-  proliferation runs the other way from Sperber's morphant result [PMID:27058748 "which could be
-  due to persistent barx1 expression restricting the proliferation of chondrogenic cells."].
+  [source: PMID:27058748 "In barx1 mutants, the dorsal cartilages are largely unaffected, with there instead being conspicuous reductions of the ventral M and Ch cartilages (Fig 4C) [32]."];
+  barx1 is downstream of Jag1b-Notch (repressed) and Edn1 (activated) [source: PMID:27058748 "Conversely, jag1b expression is unaltered in barx1 mutants (S1 Fig), indicating that Jagged-Notch signaling functions largely upstream of barx1 and not vice versa."]; partial genetic
+  suppression of jag1b defects by barx1 loss [source: PMID:27058748 "In jag1b; barx1 mutants, we observed an incompletely penetrant rescue of posterior Pq"]. Note the authors' speculation about
+  proliferation runs the other way from Sperber's morphant result [source: PMID:27058748 "which could be due to persistent barx1 expression restricting the proliferation of chondrogenic cells."].
 - Choe et al. 2026 (abstract only): barx1 marks a single prechondrogenic condensation in the
-  posterior arches [PMID:41765215 "a single barx1-expressing prechondrogenic condensation occurs
-  in the posterior arches"]. Expression only.
-- Xu et al. 2018 (Fox paper, full text): barx1 initiation does not need foxc1/foxf [PMID:29777011
-  "In foxc1a ; foxc1b and foxf1 ; foxf2a ; foxf2b mutants, the initiation of barx1 and sox9a
-  expression in the developing arches was largely unaffected"]. Context only.
+  posterior arches [source: PMID:41765215 "a single barx1-expressing prechondrogenic condensation occurs in the posterior arches"]. Expression only.
+- Xu et al. 2018 (Fox paper, full text): barx1 initiation does not need foxc1/foxf [source: PMID:29777011 "In foxc1a ; foxc1b and foxf1 ; foxf2a ; foxf2b mutants, the initiation of barx1 and sox9a expression in the developing arches was largely unaffected"]. Context only.
 - Gata4 paper (2018, full text): barx1 mRNA partly rescues gata4 morphant jaw defects
-  [PMID:29523871 "Notably, administration of barx1 mRNA could partially rescue the defects caused
-  by gata4 deficiency"]. Gain-of-function rescue; context only, not used for a row.
+  [source: PMID:29523871 "Notably, administration of barx1 mRNA could partially rescue the defects caused by gata4 deficiency"]. Gain-of-function rescue; context only, not used for a row.
 - Also cached but only mention barx1 as a marker in passing: PMID:29358039, PMID:22031543,
   PMID:28705894. Not cited in the review.
 

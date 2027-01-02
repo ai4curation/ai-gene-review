@@ -16,38 +16,21 @@
 ### Literature summary
 
 - Pos5 was found in a hyperoxia-sensitivity screen and shown to be a matrix NADH
-  kinase [PMID:12727869 "We show here that in Saccharomyces cerevisiae, mitochondrial
-  NADPH is largely provided by the product of the POS5 gene."; "recombinant Pos5p has
-  NADH kinase activity. Pos5p is localized to the mitochondrial matrix of yeast"].
-- Independent biochemistry found activity on both NADH and NAD+ [PMID:12912900 "the
-  POS5 gene product utilizes ATP to phosphorylate both NADH and NAD(+), with a twofold
-  preference for NADH."]. The same paper links pos5 loss to mtDNA instability and
+  kinase [source: PMID:12727869 "We show here that in Saccharomyces cerevisiae, mitochondrial NADPH is largely provided by the product of the POS5 gene."] [source: PMID:12727869 "recombinant Pos5p has NADH kinase activity. Pos5p is localized to the mitochondrial matrix of yeast"].
+- Independent biochemistry found activity on both NADH and NAD+ [source: PMID:12912900 "the POS5 gene product utilizes ATP to phosphorylate both NADH and NAD(+), with a twofold preference for NADH."]. The same paper links pos5 loss to mtDNA instability and
   oxidative damage of mitochondrial proteins.
-- Crystal structure and kinetics explain the NADH preference [PMID:21730068 "The
-  mitochondrial protein Pos5 of Saccharomyces cerevisiae shows much higher NADH kinase
-  than NAD kinase activity and is therefore referred to as NADH kinase."; "conversion of
-  the Arg-293 into a His residue reduced the ratio of NADH kinase activity to NAD kinase
-  activity from 8.6 to 2.1."].
+- Crystal structure and kinetics explain the NADH preference [source: PMID:21730068 "The mitochondrial protein Pos5 of Saccharomyces cerevisiae shows much higher NADH kinase than NAD kinase activity and is therefore referred to as NADH kinase."] [source: PMID:21730068 "conversion of the Arg-293 into a His residue reduced the ratio of NADH kinase activity to NAD kinase activity from 8.6 to 2.1."].
 - Pos5 is the only known matrix NADH kinase and the main matrix NADPH source; it is
-  needed for efficient Fe-S cluster biogenesis [PMID:20889970 "Pos5p is the only known
-  NADH kinase in the mitochondrial matrix. The enzyme phosphorylates NADH to NADPH and is
-  the major source of NADPH in the matrix."].
-- Division of labour among the three yeast NAD(H) kinases [PMID:16760478 "Utr1 and
-  Pos5 are responsible for essentially all NAD/NADH kinase activity in vivo"; "a
-  quantitative growth phenotype of pos5 and its arginine auxotrophy were repaired by
-  plasmid-borne POS5 but not UTR1 or ADH1-driven YEF1."]. Shi et al. classed all three
-  as ATP-NADH kinases [PMID:15978040 "the three NAD kinase homologues were biochemically
-  identified as ATP-NADH kinases."].
+  needed for efficient Fe-S cluster biogenesis [source: PMID:20889970 "Pos5p is the only known NADH kinase in the mitochondrial matrix. The enzyme phosphorylates NADH to NADPH and is the major source of NADPH in the matrix."].
+- Division of labour among the three yeast NAD(H) kinases [source: PMID:16760478 "Utr1 and Pos5 are responsible for essentially all NAD/NADH kinase activity in vivo"] [source: PMID:16760478 "a quantitative growth phenotype of pos5 and its arginine auxotrophy were repaired by plasmid-borne POS5 but not UTR1 or ADH1-driven YEF1."]. Shi et al. classed all three
+  as ATP-NADH kinases [source: PMID:15978040 "the three NAD kinase homologues were biochemically identified as ATP-NADH kinases."].
 - Pre-cloning biochemistry: mitochondrial NADH kinase was NADH-specific and NAD+ kinase
-  was extra-mitochondrial [PMID:2547755 "NADH-specific kinase was localized exclusively
-  in the mitochondria, and NAD+-specific kinase was distributed in the microsomal and
-  cytosol fractions but not in the mitochondria."]. UniProt's Km values for Q06892
+  was extra-mitochondrial [source: PMID:2547755 "NADH-specific kinase was localized exclusively in the mitochondria, and NAD+-specific kinase was distributed in the microsomal and cytosol fractions but not in the mitochondria."]. UniProt's Km values for Q06892
   (105 uM NADH, 2.1 mM ATP) come from this 1989 purification of the native
   mitochondrial enzyme, which predates the cloning of POS5; the attribution to Pos5 is
   reasonable (Pos5 is the only matrix NADH kinase) but is an inference.
 - Downstream roles (non-core, NADPH-dependent): respiratory chain activity
-  [PMID:22011405], CoQ biosynthesis [PMID:41926382 "CoQ6 level in ΔScpos5 was decreased
-  to 0.2-fold of that in the wild-type strain."].
+  [PMID:22011405], CoQ biosynthesis [source: PMID:41926382 "CoQ6 level in ΔScpos5 was decreased to 0.2-fold of that in the wild-type strain."].
 
 ### SGD description check
 
@@ -72,10 +55,8 @@ model; the alignment reports RHEA:12260 as NOT_IN_MODEL.
 **What the literature supports.**
 
 1. The physiological reaction of Pos5 is NADH kinase in the mitochondrial matrix.
-   - [PMID:12727869 "recombinant Pos5p has NADH kinase activity. Pos5p is localized to
-     the mitochondrial matrix of yeast"]
-   - [PMID:20889970 "The enzyme phosphorylates NADH to NADPH and is the major source of
-     NADPH in the matrix."]
+   - [source: PMID:12727869 "recombinant Pos5p has NADH kinase activity. Pos5p is localized to the mitochondrial matrix of yeast"]
+   - [source: PMID:20889970 "The enzyme phosphorylates NADH to NADPH and is the major source of NADPH in the matrix."]
    - Full text of PMID:12727869 (PMC156083, read on pmc.ncbi.nlm.nih.gov; not in the
      local cache): "The recombinant enzyme also exhibits weak NAD+ kinase activity;
      however, this activity is ∼50-fold lower than the NADH kinase activity." and
@@ -83,33 +64,21 @@ model; the alignment reports RHEA:12260 as NOT_IN_MODEL.
      NAD+ kinase activity was largely unaffected."
 2. Pos5 does phosphorylate NAD+ in vitro, but weakly, and the size of the preference
    differs between studies:
-   - about twofold [PMID:12912900 "the POS5 gene product utilizes ATP to phosphorylate
-     both NADH and NAD(+), with a twofold preference for NADH."];
+   - about twofold [source: PMID:12912900 "the POS5 gene product utilizes ATP to phosphorylate both NADH and NAD(+), with a twofold preference for NADH."];
    - about 50-fold in activity (PMID:12727869 full text, above);
-   - an NADH:NAD kinase activity ratio of 8.6 [PMID:21730068 "reduced the ratio of NADH
-     kinase activity to NAD kinase activity from 8.6 to 2.1."]. The full text of
+   - an NADH:NAD kinase activity ratio of 8.6 [source: PMID:21730068 "reduced the ratio of NADH kinase activity to NAD kinase activity from 8.6 to 2.1."]. The full text of
      PMID:21730068 (PMC3191039, Table 4; not in the local cache) gives Km 0.19 mM for
      NADH and 4.5 mM for NAD+, and kcat/Km of 85 versus 1.6 (mM-1 s-1), about a 50-fold
      difference in catalytic efficiency. Its text reads: "Catalytic activities of Pos5
      were characterized by high NADHK activity, i.e. by high kcat and low Km for NADH,
      and also by low NADK activity, i.e. low kcat and high Km for NAD+".
    - The structural basis (Arg-293) is a dedicated NADH-selectivity determinant
-     conserved in Pos5 homologs [PMID:21730068 "Arg-293 and Ser-272 were highly
-     conserved in Pos5 homologs (putative NADH kinases), but not in putative NAD
-     kinases."].
+     conserved in Pos5 homologs [source: PMID:21730068 "Arg-293 and Ser-272 were highly conserved in Pos5 homologs (putative NADH kinases), but not in putative NAD kinases."].
 
 3. Miyagi et al. (2009) argue that the NAD+ kinase activity of Pos5 is physiologically
    relevant, as one of two routes to matrix NADPH:
-   - [PMID:19158096 "This study demonstrates that the mitochondrial NADH kinase
-     reaction is dispensable as a source of mitochondrial NADPH and emphasizes the
-     importance of the NAD kinase reaction, followed by the mitochondrial
-     NADP(+)-dependent dehydrogenase reaction."]
-   - [PMID:19158096 "In addition, Pos5p is confirmed to have a considerably higher NADH
-     kinase activity than NAD kinase activity. Taking these results together, it is
-     proposed that there are two sources of mitochondrial NADPH in yeast: one is the
-     mitochondrial Pos5p-NADH kinase reaction and the other is the mitochondrial
-     Pos5p-NAD kinase reaction followed by the mitochondrial NADP(+)-dependent
-     acetaldehyde dehydrogenase reaction."]
+   - [source: PMID:19158096 "This study demonstrates that the mitochondrial NADH kinase reaction is dispensable as a source of mitochondrial NADPH and emphasizes the importance of the NAD kinase reaction, followed by the mitochondrial NADP(+)-dependent dehydrogenase reaction."]
+   - [source: PMID:19158096 "In addition, Pos5p is confirmed to have a considerably higher NADH kinase activity than NAD kinase activity. Taking these results together, it is proposed that there are two sources of mitochondrial NADPH in yeast: one is the mitochondrial Pos5p-NADH kinase reaction and the other is the mitochondrial Pos5p-NAD kinase reaction followed by the mitochondrial NADP(+)-dependent acetaldehyde dehydrogenase reaction."]
    - How strong this is: the "dispensable" result comes from replacing Pos5 with
      mitochondrially targeted NAD+-preferring kinases (Utr1, E. coli YfjB), not from
      measuring Pos5's own NAD+ kinase flux. For Pos5 itself the authors write
@@ -134,11 +103,9 @@ model; the alignment reports RHEA:12260 as NOT_IN_MODEL.
   Pos5 reaction: the model's main error is the missing NADH kinase reaction, not the
   presence of this one.
 - `NADKm` with UTR1 (YJR049C) or YEF1 (YEL041W): **not supported** by this review.
-  Both are described as cytosolic [PMID:16760478 "UTR1, cytosolic NAD kinase, and
-  YEF1, a UTR1-homologous gene we characterized as encoding a low specific activity
-  cytosolic NAD kinase"]. (Full adjudication belongs in UTR1 and YEF1 reviews.)
+  Both are described as cytosolic [source: PMID:16760478 "UTR1, cytosolic NAD kinase, and YEF1, a UTR1-homologous gene we characterized as encoding a low specific activity cytosolic NAD kinase"]. (Full adjudication belongs in UTR1 and YEF1 reviews.)
 - `NADK` (cytosolic) with POS5: **not supported.** Pos5 is a matrix enzyme
-  [PMID:12727869 "Pos5p is localized to the mitochondrial matrix of yeast"]. Bieganowski
+  [source: PMID:12727869 "Pos5p is localized to the mitochondrial matrix of yeast"]. Bieganowski
   et al. allow only that the cytoplasm is "exposed to mitochondrial NAD/NADH kinase
   during the transit of the molecule" [PMID:16760478], which is not a cytosolic
   activity a model should carry.

@@ -9,15 +9,15 @@ N-glycosylated). Belongs to the eukaryotic cobalamin transport protein family
 
 - Secreted broad-specificity cobalamin (vitamin B12)-binding glycoprotein, aka
   haptocorrin (HC), transcobalamin I, protein R / R-binder.
-  [file:human/TCN1/TCN1-uniprot.txt "SUBCELLULAR LOCATION: Secreted."]
+  [source: file:human/TCN1/TCN1-uniprot.txt "SUBCELLULAR LOCATION: Secreted."]
 - Binds B12 with femtomolar affinity, protecting it from the acidic stomach.
-  [file:human/TCN1/TCN1-uniprot.txt "Binds vitamin B12 with femtomolar affinity and protects it"]
-  [file:human/TCN1/TCN1-uniprot.txt "from the acidic environment of the stomach."]
+  [source: file:human/TCN1/TCN1-uniprot.txt "Binds vitamin B12 with femtomolar affinity and protects it"]
+  [source: file:human/TCN1/TCN1-uniprot.txt "from the acidic environment of the stomach."]
 - Produced by salivary glands (food-induced) and is a major constituent of the
   secondary (specific) granules of neutrophils.
-  [file:human/TCN1/TCN1-uniprot.txt "Produced by the salivary glands of the oral cavity,"]
-  [file:human/TCN1/TCN1-uniprot.txt "in response to ingestion of food. Major constituent of secondary"]
-  [PMID:2777761 "It is a major protein constituent of secondary granules in"]
+  [source: file:human/TCN1/TCN1-uniprot.txt "Produced by the salivary glands of the oral cavity,"]
+  [source: file:human/TCN1/TCN1-uniprot.txt "in response to ingestion of food. Major constituent of secondary"]
+  [source: PMID:2777761 "It is a major protein constituent of secondary granules in"]
 - "R binder family of vitamin B12 binding proteins." [PMID:2777761]
 
 ## Binding specificity / structure
@@ -26,12 +26,12 @@ N-glycosylated). Belongs to the eukaryotic cobalamin transport protein family
   PDB 4KKI/4KKJ). Three transport proteins (TC, IF, HC) share overall structure but
   differ in corrinoid selectivity; HC has the broadest specificity (binds cobalamin
   AND inactive corrinoid analogues).
-  [PMID:23846701 "a similar overall structure but a different selectivity for corrinoids."]
+  [source: PMID:23846701 "a similar overall structure but a different selectivity for corrinoids."]
   Reactome R-HSA-3245898: "broad correnoid specificity of TCN1 ... a role for the
   latter in scavenging and mediating the hepatobiliary excretion of corrinoids."
 - HC is NOT the cellular-delivery carrier: unlike TC (TCN2), haptocorrin is not
   recognized by the cellular uptake receptor CD320.
-  [PMID:27411955 "haptocorrin (HC), a high affinity Cbl-binding protein that shares significant sequence and structural similarities with TC and is also circulating in the plasma, is not recognized by CD320."]
+  [source: PMID:27411955 "haptocorrin (HC), a high affinity Cbl-binding protein that shares significant sequence and structural similarities with TC and is also circulating in the plasma, is not recognized by CD320."]
 
 ## Localization
 

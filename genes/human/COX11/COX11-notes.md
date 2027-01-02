@@ -19,16 +19,16 @@ and directly **delivers/inserts copper into the CuB site of the catalytic subuni
 (COX1)** during CcO assembly. Stable copper binding requires COX11 dimerization, which is
 supported by COX19.
 
-- [PMID:35750769 "In the current model, the soluble IMS Cu-chaperone COX17, which has a twin CX9C structural motif and a CHCH Cu(I) binding motif, transfers Cu(I) to the IMS-exposed Cu-binding domains of IM-anchored COX11 and two SCO proteins (SCO1 and SCO2)."]
-- [PMID:35750769 "COX11 and SCO1/SCO2 specifically and directly transfer Cu to the CuB and CuA sites, respectively."]
-- [PMID:35750769 "the C217 and C219 residues in the human CcO, forming the conserved copper-binding CFCF motif"]
-- [PMID:35750769 "the data suggest that COX19 is necessary to support COX11 dimerization"]
+- [source: PMID:35750769 "In the current model, the soluble IMS Cu-chaperone COX17, which has a twin CX9C structural motif and a CHCH Cu(I) binding motif, transfers Cu(I) to the IMS-exposed Cu-binding domains of IM-anchored COX11 and two SCO proteins (SCO1 and SCO2)."]
+- [source: PMID:35750769 "COX11 and SCO1/SCO2 specifically and directly transfer Cu to the CuB and CuA sites, respectively."]
+- [source: PMID:35750769 "the C217 and C219 residues in the human CcO, forming the conserved copper-binding CFCF motif"]
+- [source: PMID:35750769 "the data suggest that COX19 is necessary to support COX11 dimerization"]
 
 Human COX11 knockout is not fully lethal to CcO assembly (unlike yeast): COX11-KO retains
 ~15% holo-CIV, hinting at a partial alternative CuB metalation route in metazoans, but Cu
 supplementation cannot substitute for COX11.
-- [PMID:35750769 "the COX11-KO line retained 50% of COX1 and 15% of COX2 steady-state levels and 15% of residual fully assembled CcO"]
-- [PMID:35750769 "These data functionally link COX11—as well as COX19 and PET191—to COX2 biogenesis."]
+- [source: PMID:35750769 "the COX11-KO line retained 50% of COX1 and 15% of COX2 steady-state levels and 15% of residual fully assembled CcO"]
+- [source: PMID:35750769 "These data functionally link COX11—as well as COX19 and PET191—to COX2 biogenesis."]
 
 ## Localization
 Mitochondrion inner membrane; single-pass; intermembrane side. UniProt SUBCELLULAR
@@ -39,9 +39,9 @@ LOCATION supported by PubMed:15229189, PubMed:9878253, PubMed:35750769.
 Biallelic COX11 variants cause mitochondrial complex IV deficiency nuclear type 23
 (MC4DN23; MIM:620275), infantile-onset encephalopathy. COX11 knockdown lowers
 respiration-derived ATP, rescuable by CoQ10.
-- [PMID:36030551 "COX11 also participates in COX assembly by mediating copper delivery into to the complex"]
-- [PMID:36030551 "COX11 is required to maintain mitochondrial‐derived ATP levels"]
-- [PMID:36030551 "biallelic pathogenic variants in COX11 associated with infantile-onset mitochondrial encephalopathies"]
+- [source: PMID:36030551 "COX11 also participates in COX assembly by mediating copper delivery into to the complex"]
+- [source: PMID:36030551 "COX11 is required to maintain mitochondrial‐derived ATP levels"]
+- [source: PMID:36030551 "biallelic pathogenic variants in COX11 associated with infantile-onset mitochondrial encephalopathies"]
 
 ## Interactions (mostly non-core / context)
 - COX2 and COX19 — during CcO assembly / dimerization support (PMID:35750769).

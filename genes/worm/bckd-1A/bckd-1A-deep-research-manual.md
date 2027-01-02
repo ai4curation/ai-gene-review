@@ -19,20 +19,20 @@ UniProt record. It is not the output of an automated deep-research provider.
 
 1. Kniazeva et al. 2004, PLoS Biol (PMID:15340492; full text cached).
    - Identified Y39E4A.3 as the C. elegans E1 alpha subunit by sequence similarity:
-     [PMID:15340492 "We identified a predicted C. elegans protein, Y39E4A.3, with significant sequence homology to the E1 alpha subunit of BCKAD"]
+     [source: PMID:15340492 "We identified a predicted C. elegans protein, Y39E4A.3, with significant sequence homology to the E1 alpha subunit of BCKAD"]
    - RNAi knockdown reduced the monomethyl branched-chain fatty acids C15ISO and C17ISO:
-     [PMID:15340492 "RNAi of Y39E4A.3 led to a significant decrease in C15ISO and C17ISO production"]
+     [source: PMID:15340492 "RNAi of Y39E4A.3 led to a significant decrease in C15ISO and C17ISO production"]
    - Pathway context: BCKAD provides the branched acyl-CoA primers that are then elongated:
-     [PMID:15340492 "Key enzymes engaged in synthesizing the mmBCFA acyl-CoA primers are branched-chain aminotransferase (BCAT) and the branched-chain α-keto-acid dehydrogenase (BCKAD) complex"]
+     [source: PMID:15340492 "Key enzymes engaged in synthesizing the mmBCFA acyl-CoA primers are branched-chain aminotransferase (BCAT) and the branched-chain α-keto-acid dehydrogenase (BCKAD) complex"]
    - No enzyme assay of the worm protein was performed; the evidence is RNAi + GC
      fatty-acid profiling, plus homology.
 
 2. Jia et al. 2016, J Biol Chem (PMID:26683372; full text cached).
    - Studies the E2 subunit dbt-1 (ZK669.4) mutant; confirms that E1beta (F27D4.5) and
      E1alpha (Y39E4A.3) RNAi also reduce mmBCFAs.
-   - [PMID:26683372 "Here we show that disrupting BCKDH in Caenorhabditis elegans causes mmBCFA deficiency, in addition to BCAA accumulation."]
-   - [PMID:26683372 "Worms with deficiency in BCKDH function manifest larval arrest and embryonic lethal phenotypes, and mmBCFA supplementation suppressed both without correcting BCAA levels."]
-   - Complex composition: [PMID:26683372 "BCKDH is composed of three subunits, E1, E2 and E3, of which E1 and E2 are unique to this complex."]
+   - [source: PMID:26683372 "Here we show that disrupting BCKDH in Caenorhabditis elegans causes mmBCFA deficiency, in addition to BCAA accumulation."]
+   - [source: PMID:26683372 "Worms with deficiency in BCKDH function manifest larval arrest and embryonic lethal phenotypes, and mmBCFA supplementation suppressed both without correcting BCAA levels."]
+   - Complex composition: [source: PMID:26683372 "BCKDH is composed of three subunits, E1, E2 and E3, of which E1 and E2 are unique to this complex."]
 
 3. Zdraljevic et al. 2019, eLife (PMID:30958264; cached). Natural variation in dbt-1
    (E2) explains arsenic responses via iso-branched-chain fatty acids. Concerns the E2

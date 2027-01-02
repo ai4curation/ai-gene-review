@@ -11,7 +11,7 @@
     not a child of mRNA binding (checked with OAK), and every known FOX-1 target is intronic. Same
     call as the paralog review genes/worm/asd-1.
   - mRNA alternative trans-splicing (IDA, PMID:33372658): the trans-spliced xol-1 cDNAs were cloned only
-    from high-FOX-1 (transgenic yIs44) embryos [PMID:33372658 "Clones of cDNAs from high FOX-1 conditions revealed both expected and unexpected transcripts (Figure 3C)."];
+    from high-FOX-1 (transgenic yIs44) embryos [source: PMID:33372658 "Clones of cDNAs from high FOX-1 conditions revealed both expected and unexpected transcripts (Figure 3C)."];
     FOX-1 is a regulator, not splicing machinery -> MARK_AS_OVER_ANNOTATED.
   - Dosage compensation rows: FOX-1 acts upstream via xol-1 -> sdc-2; the regulation terms
     (GO:1900095 etc.) are obsolete, so the process term is kept as non-core.

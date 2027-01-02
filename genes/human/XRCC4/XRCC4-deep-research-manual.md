@@ -9,17 +9,9 @@ records, and cached primary papers.
 XRCC4 is the non-catalytic partner of DNA ligase IV in canonical NHEJ. The first
 LIG4/XRCC4 biochemical papers established that XRCC4 and LIG4 physically bind
 and that XRCC4 stimulates ligation of double-strand break substrates:
-[PMID:9242410, "Ligation of DNA double-strand breaks in a cell-free system by
-DNA ligase IV is increased fivefold by purified XRCC4 and seven- to eightfold
-when XRCC4 is co-expressed with DNA ligase IV."] and [PMID:9259561, "XRCC4 and
-DNA ligase IV copurified exclusively and virtually quantitatively over a variety
-of chromatographic steps."]. Crystal and BRCT-domain structures then resolved
+[source: PMID:9242410 "Ligation of DNA double-strand breaks in a cell-free system by DNA ligase IV is increased fivefold by purified XRCC4 and seven- to eightfold when XRCC4 is co-expressed with DNA ligase IV."] and [source: PMID:9259561 "XRCC4 and DNA ligase IV copurified exclusively and virtually quantitatively over a variety of chromatographic steps."]. Crystal and BRCT-domain structures then resolved
 the direct LIG4-binding interface on the XRCC4 coiled coil
-[PMID:11702069, "In the complex, a single ligase chain binds asymmetrically to
-an Xrcc4 dimer."] [PMID:19332554, "The structure differs from the homologous
-Saccharomyces cerevisiae complex and reveals an extensive DNA ligase IV binding
-interface formed by a helix-loop-helix structure within the inter-BRCT linker
-region"].
+[source: PMID:11702069 "In the complex, a single ligase chain binds asymmetrically to an Xrcc4 dimer."] [source: PMID:19332554 "The structure differs from the homologous Saccharomyces cerevisiae complex and reveals an extensive DNA ligase IV binding interface formed by a helix-loop-helix structure within the inter-BRCT linker region"].
 
 XRCC4 has no ligase active site; its core molecular function is as an adaptor
 within the LIG4-containing NHEJ apparatus. The cached UniProt record summarizes
@@ -32,25 +24,15 @@ DNA ligase IV (LIG4)" [file:human/XRCC4/XRCC4-uniprot.txt].
 
 XRCC4 links end processing to the LIG4 ligase. PNKP binds the CK2-phosphorylated
 XRCC4 C-terminal tail through its FHA domain; disrupting the interaction
-slowed cellular DSB repair and impaired in vitro end joining [PMID:15385968,
-"Disruption of the Xrcc4-PNK interaction in vivo is associated with increased
-radiosensitivity and slower repair kinetics of DSBs, in conjunction with a
-diminished efficiency of DNA end joining in vitro."]. A later reconstituted
+slowed cellular DSB repair and impaired in vitro end joining [source: PMID:15385968 "Disruption of the Xrcc4-PNK interaction in vivo is associated with increased radiosensitivity and slower repair kinetics of DSBs, in conjunction with a diminished efficiency of DNA end joining in vitro."]. A later reconstituted
 PNKP-XRCC4-LigIV study showed that "the stable binding of PNKP in this complex
 requires XRCC4 phosphorylation and that only one PNKP protomer binds per XRCC4
 dimer" [PMID:28453785].
 
 XLF/NHEJ1 directly binds the XRCC4-LIG4 complex and is a core NHEJ factor:
-[PMID:16439205, "We show that XLF directly interacts with the XRCC4-Ligase IV
-complex in vitro and in vivo and that siRNA-mediated downregulation of XLF in
-human cell lines leads to radiosensitivity and impaired NHEJ."]. Structural
-work showed alternating XRCC4-XLF filaments [PMID:21768349, "The X-ray
-structure reveals a filament arrangement for X4(1-157) and
-Cernunnos(1-224) homodimers mediated by repeated interactions through their
-N-terminal head domains."] and single-molecule DNA-bridging by mobile
-XRCC4-XLF assemblies [PMID:27437582, "XRCC4-XLF complexes robustly bridge two
-independent DNA molecules and that these bridges are able to slide along the
-DNA."].
+[source: PMID:16439205 "We show that XLF directly interacts with the XRCC4-Ligase IV complex in vitro and in vivo and that siRNA-mediated downregulation of XLF in human cell lines leads to radiosensitivity and impaired NHEJ."]. Structural
+work showed alternating XRCC4-XLF filaments [source: PMID:21768349 "The X-ray structure reveals a filament arrangement for X4(1-157) and Cernunnos(1-224) homodimers mediated by repeated interactions through their N-terminal head domains."] and single-molecule DNA-bridging by mobile
+XRCC4-XLF assemblies [source: PMID:27437582 "XRCC4-XLF complexes robustly bridge two independent DNA molecules and that these bridges are able to slide along the DNA."].
 
 APTX and APLF are additional phospho-XRCC4 FHA-domain partners. The direct APLF
 paper says "APLF interacts with XRCC1 in vivo and in vitro in a manner that is
@@ -83,8 +65,7 @@ XRCC4 and uses it to immobilize broken DNA; the cached abstract reports that
 increases in both the mobility of broken ends and the frequency of chromosome
 translocation" [PMID:31548606]. Caspase-cleaved XRCC4/C leaves the nucleus and
 directly activates XKR4-dependent phospholipid scrambling in apoptotic cells
-[PMID:33725486, "Protein interaction screening showed that the fragment
-interacts directly with the Xkr4 dimer to activate it."].
+[source: PMID:33725486 "Protein interaction screening showed that the fragment interacts directly with the Xkr4 dimer to activate it."].
 
 The newest row on `GO:0003677 DNA binding` rests on 2024 work on intrinsically
 disordered regions of XRCC4 and XLF. That paper reported that the XRCC4

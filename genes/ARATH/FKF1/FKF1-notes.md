@@ -12,7 +12,7 @@ Domain architecture (UniProt Q9C9W9):
 - F-box 211-257
 - Kelch repeats 1-5 spanning ~304-571 (beta-propeller, substrate recognition)
 - FMN chromophore covalently binds Cys-91 after blue light (S-4a-FMN cysteine); reversed in dark
-  [UniProt PTM: "FMN binds covalently to cysteine after exposure to blue light and is reversed in the dark"]
+  [source: file:ARATH/FKF1/FKF1-uniprot.txt "FMN binds covalently to cysteine after exposure to blue light and is reversed in the dark"] (UniProt PTM)
 
 ## Core biology (synthesized)
 

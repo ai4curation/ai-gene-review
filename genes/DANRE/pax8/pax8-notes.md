@@ -31,54 +31,54 @@ transcriptional activation of target promoters are experimentally established.
 
 Expression
 - pax8 is the earliest marker of the otic placode and pronephric anlage, from gastrulation
-  [PMID:9671580 "Pax8 is also expressed in the same domains as Pax2.1, but its transcription is already initiated during gastrulation in the primordia of the otic placode and pronephric anlage, thus identifying Pax8 as the earliest developmental marker of these structures."]
+  [source: PMID:9671580 "Pax8 is also expressed in the same domains as Pax2.1, but its transcription is already initiated during gastrulation in the primordia of the otic placode and pronephric anlage, thus identifying Pax8 as the earliest developmental marker of these structures."]
 - Pax2.1 (pax2a) domains, which pax8 shares, include MHB, optic stalk, otic, pronephros and hindbrain
-  and spinal interneurons [PMID:9671580 "it is transcribed first in the midbrain-hindbrain boundary region, then in the optic stalk, otic system, pronephros and nephric ducts, and lastly in specific interneurons of the hindbrain and spinal cord"]. pax8 expression depends on pax2a (noi) in some domains
-  [PMID:9671580 "The expression of Pax5 and Pax8 is either not initiated at the midbrain-hindbrain boundary or is later not maintained in other expression domains."]
-- Thyroid primordium [PMID:12117823 "We show that pax2.1 and pax8, members of the zebrafish pax2/5/8 paralogue group, are expressed in the thyroid primordium."]
+  and spinal interneurons [source: PMID:9671580 "it is transcribed first in the midbrain-hindbrain boundary region, then in the optic stalk, otic system, pronephros and nephric ducts, and lastly in specific interneurons of the hindbrain and spinal cord"]. pax8 expression depends on pax2a (noi) in some domains
+  [source: PMID:9671580 "The expression of Pax5 and Pax8 is either not initiated at the midbrain-hindbrain boundary or is later not maintained in other expression domains."]
+- Thyroid primordium [source: PMID:12117823 "We show that pax2.1 and pax8, members of the zebrafish pax2/5/8 paralogue group, are expressed in the thyroid primordium."]
   No zebrafish pax8 loss-of-function thyroid data were found; in zebrafish the follicle role is shown for pax2a.
 
 Otic placode (core)
 - pax8 morphants: otic induction impaired, small otic vesicles, fewer hair cells; enhanced by fgf3,
   fgf8 or dlx3b loss but not foxi1 loss; pax8+pax2a+pax2b loss gives progressive loss of otic tissue
-  [PMID:15604103 "These data show that pax8 is initially required for normal otic induction, and subsequently pax8, pax2a and pax2b act redundantly to maintain otic fate."]
+  [source: PMID:15604103 "These data show that pax8 is initially required for normal otic induction, and subsequently pax8, pax2a and pax2b act redundantly to maintain otic fate."]
 - pax8+pax2a combined loss blocks ear development; pax8 lies downstream of Foxi1, pax2a downstream
-  of Dlx3b [PMID:15459102 "We show that compromising the functions of both Pax2a and Pax8 together blocks zebrafish ear development, leaving only a few residual otic cells."]
+  of Dlx3b [source: PMID:15459102 "We show that compromising the functions of both Pax2a and Pax8 together blocks zebrafish ear development, leaving only a few residual otic cells."]
 - pax8 + sox3 synergise in otic induction; pax2/8 repress foxi1 and activate fgf24 in the otic
-  placode [PMID:21215261 "Thus sox3 and pax8 both regulate otic placode induction."]
-  [PMID:21215261 "These data show that Pax2/8 proteins directly or indirectly repress foxi1 transcription in the otic placode."]
-  [PMID:21215261 "Thus, one of the functions of Pax2/8 during otic induction is to activate expression of fgf24."]
+  placode [source: PMID:21215261 "Thus sox3 and pax8 both regulate otic placode induction."]
+  [source: PMID:21215261 "These data show that Pax2/8 proteins directly or indirectly repress foxi1 transcription in the otic placode."]
+  [source: PMID:21215261 "Thus, one of the functions of Pax2/8 during otic induction is to activate expression of fgf24."]
 - A gene-trap pax8 mutant (RFP insertion) has small otic vesicles and is adult viable
-  [PMID:21452218 "The size of otic vesicles in pax8m/m fish was slightly reduced at 1 dpf"]
-  [PMID:21452218 "Pax2a/pax8 double mutant embryos displayed a severely reduced otic vesicle size compared to single mutants of either pax8 or pax2a"]
+  [source: PMID:21452218 "The size of otic vesicles in pax8m/m fish was slightly reduced at 1 dpf"]
+  [source: PMID:21452218 "Pax2a/pax8 double mutant embryos displayed a severely reduced otic vesicle size compared to single mutants of either pax8 or pax2a"]
 - Gain of function: heat-shock pax8 expands otic domains but needs Fgf and Foxi1; with Fgf it gives
-  ectopic otic vesicles [PMID:22327005 "Misexpression of hs:pax2a or hs:pax8 also expanded endogenous otic domains but was not sufficient to bypass the requirement for Fgf or Foxi1."]
-  [PMID:22327005 "Co-misexpression of Fgf with pax2a or pax8 led to production of ectopic otic tissue in a broad range of cranial ectoderm rostral to somites."]
+  ectopic otic vesicles [source: PMID:22327005 "Misexpression of hs:pax2a or hs:pax8 also expanded endogenous otic domains but was not sufficient to bypass the requirement for Fgf or Foxi1."]
+  [source: PMID:22327005 "Co-misexpression of Fgf with pax2a or pax8 led to production of ectopic otic tissue in a broad range of cranial ectoderm rostral to somites."]
 - Sensory epithelia and statoacoustic neurons are reduced only in proportion to otic size
-  [PMID:21215261 "These data suggest that pax8 and sox3 are not directly required for development of sensory epithelia or SAG neurons in zebrafish."]
+  [source: PMID:21215261 "These data suggest that pax8 and sox3 are not directly required for development of sensory epithelia or SAG neurons in zebrafish."]
 
 Epibranchial placodes / ganglia (non-core, partly non-autonomous)
 - pax8 MO alone: slight reduction; pax8+sox3 double: complete loss; pax2a/2b/8 triple: severe loss
-  [PMID:21215261 "Thus, pax8 and sox3 are together indispensable for development of epibranchial ganglia."]
+  [source: PMID:21215261 "Thus, pax8 and sox3 are together indispensable for development of epibranchial ganglia."]
   The mechanism is in part through otic fgf24, which induces epibranchial sox3.
 - Graded Pax2a/Pax8 levels bias cells between otic and epibranchial fates
-  [PMID:22745314 "high levels of Pax favor otic differentiation whereas low levels increase cell numbers in epibranchial ganglia"]
+  [source: PMID:22745314 "high levels of Pax favor otic differentiation whereas low levels increase cell numbers in epibranchial ganglia"]
 
 Pronephros (non-core)
 - pax2a and pax8 needed to initiate hnf1ba/b in the pronephros, upstream of segmentation
-  [PMID:23160512 "Initiating hnf1ba/b expression required Pax2a and Pax8"]. Abstract only (PMC3537220
+  [source: PMID:23160512 "Initiating hnf1ba/b expression required Pax2a and Pax8"]. Abstract only (PMC3537220
   full text could not be fetched from Europe PMC here).
 
 Spinal interneurons (curation gap)
 - pax2a, pax2b and pax8 redundantly specify glycinergic and GABAergic fates of spinal interneurons
-  [PMID:18761336 "these transcription factors are redundantly required for the neurotransmitter fates of many of these cells"];
-  pax8 MO alone has minor effects [PMID:18761336 "In contrast, wild-type embryos injected with pax8 MOs had only minor reductions in the number of glycinergic and GABAergic cells"].
-- pax2a/pax8 double mutants lose CoBL interneurons [PMID:21452218 "CoBLs were not observed."]
+  [source: PMID:18761336 "these transcription factors are redundantly required for the neurotransmitter fates of many of these cells"];
+  pax8 MO alone has minor effects [source: PMID:18761336 "In contrast, wild-type embryos injected with pax8 MOs had only minor reductions in the number of glycinergic and GABAergic cells"].
+- pax2a/pax8 double mutants lose CoBL interneurons [source: PMID:21452218 "CoBLs were not observed."]
 - QuickGO has no annotations for any gene from PMID:18761336 or PMID:21452218 (checked 2026-12-13),
   so the absence on pax8 is an uncurated paper, not a decline.
 
 Human ortholog biochemistry (for the MF inference)
-- human PAX8 binds and activates the WT1 promoter [PMID:9388203 "we demonstrated that either endogenous or exogenously added PAX 8 activated the WT1 promoter and that this promoter up-regulation depended upon the presence of an intact PAX 8-binding site"].
+- human PAX8 binds and activates the WT1 promoter [source: PMID:9388203 "we demonstrated that either endogenous or exogenously added PAX 8 activated the WT1 promoter and that this promoter up-regulation depended upon the presence of an intact PAX 8-binding site"].
 
 ## Searches
 

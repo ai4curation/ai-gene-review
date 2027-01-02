@@ -44,24 +44,24 @@ family: both the literature phylogeny and the synteny place the pair with COL1A1
 
 - *Phylogeny.* The cloned zebrafish alpha3(I) groups with alpha1(I), consistent with
   a duplication in the ray-finned fish genome duplication
-  [PMID:14738308 "Results obtained with the newly isolated sequences of the zebrafish showed that the alpha3(I) chain is phylogenetically close to the alpha1(I) chain and support the hypothesis that the alpha3(I) chain arose from a duplication of the alpha1(I) gene."]
-  [PMID:14738308 "The duplication might occur during the duplication of the actinopterygian genome, soon after the divergence of actinopterygians and sarcopterygians"].
+  [source: PMID:14738308 "Results obtained with the newly isolated sequences of the zebrafish showed that the alpha3(I) chain is phylogenetically close to the alpha1(I) chain and support the hypothesis that the alpha3(I) chain arose from a duplication of the alpha1(I) gene."]
+  [source: PMID:14738308 "The duplication might occur during the duplication of the actinopterygian genome, soon after the divergence of actinopterygians and sarcopterygians"].
   Trout sequences give the same answer
-  [PMID:11358497 "Finally, phylogenetic analyses revealed that proalpha3(I) had diverged from proalpha1(I)."].
+  [source: PMID:11358497 "Finally, phylogenetic analyses revealed that proalpha3(I) had diverged from proalpha1(I)."].
 - *Synteny.* Both loci share synteny with human and mouse COL1A1, but only a few
   flanking genes are shared, and the two zebrafish regions are arranged differently
-  [PMID:26876635 "Alignment of the genomic regions surrounding the zebrafish col1a1a and col1a1b genes with the regions flanking the human/murine COL1A1 locus revealed a shared synteny"]
-  [PMID:26876635 "However, the number of the syntenic genes flanking human/mouse COL1A1 and zebrafish col1a1a and col1a1b is limited and also their location and arrangement are different."].
+  [source: PMID:26876635 "Alignment of the genomic regions surrounding the zebrafish col1a1a and col1a1b genes with the regions flanking the human/murine COL1A1 locus revealed a shared synteny"]
+  [source: PMID:26876635 "However, the number of the syntenic genes flanking human/mouse COL1A1 and zebrafish col1a1a and col1a1b is limited and also their location and arrangement are different."].
   The authors attribute the duplication to the TGD
-  [PMID:26876635 "The similarity between α1(I) and α3(I) suggested that the genes for both proteins probably originated from the duplication of an ancestor α(I) coding gene during the whole genome duplication event that occurred ~320 mya at the basis of teleost evolution"].
+  [source: PMID:26876635 "The similarity between α1(I) and α3(I) suggested that the genes for both proteins probably originated from the duplication of an ancestor α(I) coding gene during the whole genome duplication event that occurred ~320 mya at the basis of teleost evolution"].
 - *A dissenting data point.* Protein chemistry detected an alpha3(I) chain in white
   sturgeon, a non-teleost
-  [PMID:1617936 "The present study, however, has revealed the occurrence of alpha 3(I) in a chondrostean fish, white sturgeon."],
+  [source: PMID:1617936 "The present study, however, has revealed the occurrence of alpha 3(I) in a chondrostean fish, white sturgeon."],
   and Kimura dated the duplication
-  [PMID:1617936 "near the time of the adaptive radiation of bony fish"].
+  [source: PMID:1617936 "near the time of the adaptive radiation of bony fish"].
   That identification was chromatographic. A later sequence survey could not find an
   alpha3(I) sequence in another sturgeon
-  [PMID:34430038 "Of interest, Kimura [31] found it to be present in the sturgeon Acipenser transmontanus, whereas we were unable to find such a sequence for Acipenser schrenckii using the online protein search tools."].
+  [source: PMID:34430038 "Of interest, Kimura [31] found it to be present in the sturgeon Acipenser transmontanus, whereas we were unable to find such a sequence for Acipenser schrenckii using the online protein search tools."].
 
 **What is established:** alpha3(I) is an alpha1(I) paralog, and the PANTHER tree places
 the duplication on the teleost stem with a single gar gene. **Not established:** no
@@ -74,41 +74,41 @@ inference, not a published test.
 
 - **Identity.** A global alignment gives 76.3% identity and 82.7% similarity
   (annotation-comparison.md). The paper reports 78% for the procollagens
-  [PMID:26876635 "Amino acid (AA) sequence alignments revealed that zebrafish proα1(I) and proα3(I) chains share 78% of AA identity and the same theoretical molecular weight (137 kDa) and isoelectric point (5.4) (Table 1)."].
+  [source: PMID:26876635 "Amino acid (AA) sequence alignments revealed that zebrafish proα1(I) and proα3(I) chains share 78% of AA identity and the same theoretical molecular weight (137 kDa) and isoelectric point (5.4) (Table 1)."].
   col1a1a is slightly closer to human COL1A1 than col1a1b is
-  [PMID:26876635 "Moreover, zebrafish proα1(I) shows 77% and 76% conserved AA with human and murine proα1(I) chains respectively, while proα3(I) has 75% identity with both of them."].
+  [source: PMID:26876635 "Moreover, zebrafish proα1(I) shows 77% and 76% conserved AA with human and murine proα1(I) chains respectively, while proα3(I) has 75% identity with both of them."].
   Across ray-finned fishes, alpha3(I) is the fastest-evolving type I chain
-  [PMID:34430038 "with the α3 (I) sequence evolving the fastest, followed by the α2 (I) chain"].
+  [source: PMID:34430038 "with the α3 (I) sequence evolving the fastest, followed by the α2 (I) chain"].
 - **Domain architecture.** Both have the complete fibrillar procollagen layout (signal
   peptide, VWFC domain in the N-propeptide, uninterrupted Gly-X-Y helix, NC1
   C-propeptide; UniProt features), with nearly the same length. The cross-linking
   lysines are conserved in zebrafish
-  [PMID:26876635 "All the Lys/Hyl residues involved in human/mouse collagen type I cross-links are conserved in zebrafish with the exception of the α2(I) Lys/Hyl 933 that is substituted by an arginine."].
+  [source: PMID:26876635 "All the Lys/Hyl residues involved in human/mouse collagen type I cross-links are conserved in zebrafish with the exception of the α2(I) Lys/Hyl 933 that is substituted by an arginine."].
 - **Differences that could matter for chain assembly.**
   - alpha3(I) lacks one inter-chain cysteine of the C-propeptide
-    [PMID:26876635 "Interestingly, in proα3 this latter domain, crucial for chain association in the trimer, lacks one of the 4 conserved cysteine residues involved in inter-chain bonds (Cys63 of the proα1(I) C-propeptide)"].
+    [source: PMID:26876635 "Interestingly, in proα3 this latter domain, crucial for chain association in the trimer, lacks one of the 4 conserved cysteine residues involved in inter-chain bonds (Cys63 of the proα1(I) C-propeptide)"].
     This is confirmed on the UniProt sequences: col1a1a C1265 corresponds to col1a1b
     S1267 ([bioinformatics check](../../../../genes/DANRE/col1a1b/col1a1b-bioinformatics/RESULTS.md)).
     The same Cys/Ser difference separates alpha1(I) from alpha3(I) across fishes
-    [PMID:34430038 "We observed the residue at the 1264th position to be Cys (C) in α1 (I) and Ser (S) in α3 (I)"].
+    [source: PMID:34430038 "We observed the residue at the 1264th position to be Cys (C) in α1 (I) and Ser (S) in α3 (I)"].
   - Its chain recognition region is more divergent
-    [PMID:26876635 "Also, the chain recognition region is more divergent in proα3 than in proα1 when compared to mammalian proα1"].
+    [source: PMID:26876635 "Also, the chain recognition region is more divergent in proα3 than in proα1 when compared to mammalian proα1"].
     The authors suggest these changes may affect stoichiometry
-    [PMID:26876635 "The lack of zebrafish α3 chain Cys63, that is known to participate in inter chain bounds, may have implication for chain stoichiometry."].
+    [source: PMID:26876635 "The lack of zebrafish α3 chain Cys63, that is known to participate in inter chain bounds, may have implication for chain stoichiometry."].
   - The helix is richer in Gly-Gly
-    [PMID:26876635 "In zebrafish α3(I) the number of GG + GGG repeats is about two-fold higher than in zebrafish α1(I)"].
+    [source: PMID:26876635 "In zebrafish α3(I) the number of GG + GGG repeats is about two-fold higher than in zebrafish α1(I)"].
     In trout this was proposed to loosen the helix of skin collagen
-    [PMID:11358497 "The small number of Gly-Pro-Pro and the large number of Gly-Gly in proalpha3(I) was assumed to partially loosen the triple-helical structure of skin collagen"].
+    [source: PMID:11358497 "The small number of Gly-Pro-Pro and the large number of Gly-Gly in proalpha3(I) was assumed to partially loosen the triple-helical structure of skin collagen"].
 - **Biochemical comparison.** There is no cross-rescue and no purified-chain assay. In
   zebrafish, collagen from bone, skin and scales, which contain different alpha3(I)
   shares, has the same melting temperature
-  [PMID:26876635 "For the first time we were able to determine the temperature stability of zebrafish collagen type I that was characterized by apparent Tm ~35 °C in all three analyzed tissues."].
+  [source: PMID:26876635 "For the first time we were able to determine the temperature stability of zebrafish collagen type I that was characterized by apparent Tm ~35 °C in all three analyzed tissues."].
   So no alpha3-dependent change in stability has been detected in zebrafish.
 
 **Does each copy keep the ancestral molecular function?** Yes. Both are structural type
 I collagen chains built into the same trimer, and dominant glycine substitutions in
 either gene damage bone collagen
-[PMID:30082390 "The functional similarity between α1(I) and α3(I) is further illustrated by the fact that glycine substitutions in both genes can cause severe skeletal phenotypes, arguing for a dominant-negative effect on type I bone collagen and thus incorporation of a substantial amount of both α1(I) and α3(I) into the type I collagen triple helix."].
+[source: PMID:30082390 "The functional similarity between α1(I) and α3(I) is further illustrated by the fact that glycine substitutions in both genes can cause severe skeletal phenotypes, arguing for a dominant-negative effect on type I bone collagen and thus incorporation of a substantial amount of both α1(I) and α3(I) into the type I collagen triple helix."].
 The protein-level change is in *how* alpha3(I) takes part in the complex: it has
 changed assembly signals and fills one of the two "alpha1" positions. It does not do
 a different kind of thing.
@@ -118,34 +118,34 @@ a different kind of thing.
 - **Ancestral state.** No gar or other non-teleost expression data were found. In
   tetrapods, the single COL1A1 supplies both alpha1 chains of the (alpha1)2alpha2
   trimer
-  [PMID:26876635 "In tetrapods collagen type I is a trimer mainly composed of two α1 chains and one α2 chain, encoded by COL1A1 and COL1A2 genes, respectively."].
+  [source: PMID:26876635 "In tetrapods collagen type I is a trimer mainly composed of two α1 chains and one α2 chain, encoded by COL1A1 and COL1A2 genes, respectively."].
 - **Zebrafish: shared domains.** The three type I collagen genes have the same time
   course, peaking at the onset of bone formation
-  [PMID:26876635 "The expression profiles of all three type I collagen genes were highly similar, with a peak in relative expression between 3 and 4 dpf (Fig. 3a,b), corresponding with the onset of bone formation in zebrafish embryos28."].
+  [source: PMID:26876635 "The expression profiles of all three type I collagen genes were highly similar, with a peak in relative expression between 3 and 4 dpf (Fig. 3a,b), corresponding with the onset of bone formation in zebrafish embryos28."].
   They share the same tissues: osteoblasts, tendon and ligament fibroblasts,
   myosepta and epidermis
-  [PMID:26876635 "All three type I collagen genes are expressed in mesenchymal cells that have entered final differentiation."]
-  [PMID:26876635 "At every time point, expression of all three genes could be detected in the epidermis."].
+  [source: PMID:26876635 "All three type I collagen genes are expressed in mesenchymal cells that have entered final differentiation."]
+  [source: PMID:26876635 "At every time point, expression of all three genes could be detected in the epidermis."].
   The authors conclude the genes are co-regulated
-  [PMID:26876635 "Our data demonstrated a co-regulation and interdependence of the three collagen type I genes during embryonic and larval zebrafish development."].
+  [source: PMID:26876635 "Our data demonstrated a co-regulation and interdependence of the three collagen type I genes during embryonic and larval zebrafish development."].
 - **Zebrafish: copy-specific domain.** Only col1a1a is expressed in the fin fold and
   pectoral fin margin
-  [PMID:26876635 "Interestingly, only col1a1a was shown to be expressed in the median fin fold and in the apical ectodermal ridge of the pectoral fin at 48, 72 and 96 hpf (Fig. 4a,b)."],
+  [source: PMID:26876635 "Interestingly, only col1a1a was shown to be expressed in the median fin fold and in the apical ectodermal ridge of the pectoral fin at 48, 72 and 96 hpf (Fig. 4a,b)."],
   which the authors link to actinotrichia made of alpha1(I) homotrimers
-  [PMID:26876635 "Given the absence of col1a1b and col1a2 expression, our findings also support the presence of α1(I) homotrimers in actinotrichia."].
+  [source: PMID:26876635 "Given the absence of col1a1b and col1a2 expression, our findings also support the presence of α1(I) homotrimers in actinotrichia."].
 - **Protein level, by tissue.** At the protein level all three chains are present at
   roughly 1:1:1 in adult tissues
-  [PMID:26876635 "Even though in adult bone, skin and scales equal amounts of α1(I), α3(I) and α2(I) chains are present"].
+  [source: PMID:26876635 "Even though in adult bone, skin and scales equal amounts of α1(I), α3(I) and α2(I) chains are present"].
   The alpha3/alpha1 ratio is higher in skin and scales than in bone
-  [PMID:26876635 "SRM and spectral counting mass spectrometry data shows a statistically significant higher α3(I)/α1(I) ratio in external (skin and scales) versus internal (bone) tissues pointing out to a tissue-specific collagen composition."].
+  [source: PMID:26876635 "SRM and spectral counting mass spectrometry data shows a statistically significant higher α3(I)/α1(I) ratio in external (skin and scales) versus internal (bone) tissues pointing out to a tissue-specific collagen composition."].
   In trout, alpha3(I) is in skin collagen but not in muscle collagen
-  [PMID:11358497 "The subunit compositions of skin and muscle type I collagens from rainbow trout were found to be alpha1(I)alpha2(I)alpha3(I) and [alpha1(I)](2)alpha2(I), respectively."].
+  [source: PMID:11358497 "The subunit compositions of skin and muscle type I collagens from rainbow trout were found to be alpha1(I)alpha2(I)alpha3(I) and [alpha1(I)](2)alpha2(I), respectively."].
 - **Other teleosts.** alpha3 is common but not universal. Kimura's survey found
-  [PMID:3677606 "The skin collagen seems to exist as an alpha 1 alpha 2 alpha 3 heterotrimer in many teleosts and as an (alpha 1)2 alpha 2 heterotrimer in some teleosts."],
+  [source: PMID:3677606 "The skin collagen seems to exist as an alpha 1 alpha 2 alpha 3 heterotrimer in many teleosts and as an (alpha 1)2 alpha 2 heterotrimer in some teleosts."],
   including species that lack it altogether
-  [PMID:26876635 "A first teleost group, including ayu, flying fish and saury, missed this chain"].
+  [source: PMID:26876635 "A first teleost group, including ayu, flying fish and saury, missed this chain"].
   Sequence searches also miss it in some cyprinids and in herring
-  [PMID:34430038 "This chain is, however, apparently absent from two of the five genera of cyprinids (Cypriniformes: Cyprinidae), and from herring, Clupea harengus (Clupeiformes: Clupeidae)."].
+  [source: PMID:34430038 "This chain is, however, apparently absent from two of the five genera of cyprinids (Cypriniformes: Cyprinidae), and from herring, Clupea harengus (Clupeiformes: Clupeidae)."].
 
 **Shared vs copy-specific.** Almost everything is shared. col1a1a has one extra domain
 (fin fold and actinotrichia). col1a1b has no domain of its own; its only distinctive
@@ -157,48 +157,48 @@ plausible but untested.
 ## 4. Experimental evidence of function
 
 All germline data come from one study that crossed the two paralogs
-[PMID:30082390 "We systematically analyzed skeletal phenotypes in a large set of zebrafish models carrying different mutations in the zebrafish type I collagen-encoding genes col1a1a, col1a1b, and col1a2 (Table 1)."].
+[source: PMID:30082390 "We systematically analyzed skeletal phenotypes in a large set of zebrafish models carrying different mutations in the zebrafish type I collagen-encoding genes col1a1a, col1a1b, and col1a2 (Table 1)."].
 The null alleles are ENU nonsense alleles from the Zebrafish Mutation Project
-[PMID:30082390 "The col1a1asa1748, col1a1bsa12931, col1a2sa17981, bmp1asa2416, and plod2sa1768 mutant zebrafish were generated by the zebrafish mutation project"],
+[source: PMID:30082390 "The col1a1asa1748, col1a1bsa12931, col1a2sa17981, bmp1asa2416, and plod2sa1768 mutant zebrafish were generated by the zebrafish mutation project"],
 i.e. PTC/NMD-type alleles. Each removes its chain from bone collagen
-[PMID:30082390 "Two zebrafish knockout mutants with a premature stop-codon mutation in either col1a1a or col1a1b show absence of α1(I) and α3(I), respectively, in the vertebral bone"]
-[PMID:30082390 "Accordingly, in col1a1b−/− mutants, no tryptic peptides of α3(I) could be detected, confirming decay of mutant col1a1b mRNA transcripts."].
+[source: PMID:30082390 "Two zebrafish knockout mutants with a premature stop-codon mutation in either col1a1a or col1a1b show absence of α1(I) and α3(I), respectively, in the vertebral bone"]
+[source: PMID:30082390 "Accordingly, in col1a1b−/− mutants, no tryptic peptides of α3(I) could be detected, confirming decay of mutant col1a1b mRNA transcripts."].
 
 **col1a1a**
 
 - *Null (sa1748), homozygous:* lethal
-  [PMID:30082390 "Eventually, all genotypes containing a homozygous knockout of col1a1a [loss of α1(I)] were found to be lethal by the age of 3 mo."].
+  [source: PMID:30082390 "Eventually, all genotypes containing a homozygous knockout of col1a1a [loss of α1(I)] were found to be lethal by the age of 3 mo."].
   Larvae lack actinotrichia
-  [PMID:30082390 "Upon detailed examination of the finfold, these actinotrichia were found to be absent in col1a1a−/− mutant larvae (Fig. 5D)."]
+  [source: PMID:30082390 "Upon detailed examination of the finfold, these actinotrichia were found to be absent in col1a1a−/− mutant larvae (Fig. 5D)."]
   and do not inflate the swim bladder
-  [PMID:30082390 "These larvae lacked the presence of an inflated swim bladder"].
+  [source: PMID:30082390 "These larvae lacked the presence of an inflated swim bladder"].
 - *Morphants* disrupt actinotrichia
-  [PMID:21420398 "Morpholino knockdown in zebrafish embryos demonstrated that the two collagens and lh1 are essential for actinotrichia and fin fold morphogenesis."].
+  [source: PMID:21420398 "Morpholino knockdown in zebrafish embryos demonstrated that the two collagens and lh1 are essential for actinotrichia and fin fold morphogenesis."].
 - *Dominant helix glycine alleles* (chihuahua, dmh13, dmh14) cause osteogenesis
   imperfecta-like skeletal disease
-  [PMID:14623232 "Heterozygous chihuahua fish have phenotypic similarities to human osteogenesis imperfecta"]
-  [PMID:28835471 "Both the dmh13 and dmh14 mutants carry mutations in the col1a1a gene (G1093R; G1144E)"].
+  [source: PMID:14623232 "Heterozygous chihuahua fish have phenotypic similarities to human osteogenesis imperfecta"]
+  [source: PMID:28835471 "Both the dmh13 and dmh14 mutants carry mutations in the col1a1a gene (G1093R; G1144E)"].
 
 **col1a1b**
 
 - *Null (sa12931), homozygous:* viable, with mild bone changes
-  [PMID:30082390 "Fish with a complete loss of α3(I), but intact α1(I) did not show significant alterations of bone morphology (SI Appendix, Fig. S7), although some fish showed evidence of fractures (Fig. 1 and Table 2) and increased TMD throughout the vertebral column, indicating an impaired bone quality."].
+  [source: PMID:30082390 "Fish with a complete loss of α3(I), but intact α1(I) did not show significant alterations of bone morphology (SI Appendix, Fig. S7), although some fish showed evidence of fractures (Fig. 1 and Table 2) and increased TMD throughout the vertebral column, indicating an impaired bone quality."].
 - *Dominant helix glycine allele* dmh29 has the most severe phenotype among the helix
   alleles tested in these paralogs
-  [PMID:30082390 "with col1a1bdmh29/+ fish displaying the most severe skeletal phenotype with kyphoscoliosis and shorter, thicker, and overmineralized vertebral bodies and frequent rib fractures"].
+  [source: PMID:30082390 "with col1a1bdmh29/+ fish displaying the most severe skeletal phenotype with kyphoscoliosis and shorter, thicker, and overmineralized vertebral bodies and frequent rib fractures"].
   So alpha3(I) is not a minor or optional component of the bone collagen that is
   actually made.
 
 **Both copies together**
 
 - *Single heterozygotes are normal, the double heterozygote is not:*
-  [PMID:30082390 "However, both qualitative and quantitative assessment of µCT scans of the vertebral column of heterozygous col1a1a+/− or col1a1b+/− zebrafish mutants revealed no skeletal abnormalities"]
-  [PMID:30082390 "Hence, we generated a double-heterozygous knockout mutant (col1a1a+/−;col1a1b+/−), which displays a mild skeletal phenotype, with a low frequency of spontaneous fractures (calluses in the ribs), scoliosis and localized compression, fusions, and mild malformation of the vertebral bodies in some of the mutant fish"].
+  [source: PMID:30082390 "However, both qualitative and quantitative assessment of µCT scans of the vertebral column of heterozygous col1a1a+/− or col1a1b+/− zebrafish mutants revealed no skeletal abnormalities"]
+  [source: PMID:30082390 "Hence, we generated a double-heterozygous knockout mutant (col1a1a+/−;col1a1b+/−), which displays a mild skeletal phenotype, with a low frequency of spontaneous fractures (calluses in the ribs), scoliosis and localized compression, fusions, and mild malformation of the vertebral bodies in some of the mutant fish"].
 - *The col1a1b null worsens the col1a1a heterozygote:*
-  [PMID:30082390 "Homozygous mutant col1a1b−/− mutants [loss of α3(I)] were present by the age of 3 mo, however at reduced numbers if combined with heterozygous loss of col1a1a (col1a1a+/−;col1a1b−/−)."]
+  [source: PMID:30082390 "Homozygous mutant col1a1b−/− mutants [loss of α3(I)] were present by the age of 3 mo, however at reduced numbers if combined with heterozygous loss of col1a1a (col1a1a+/−;col1a1b−/−)."]
 - *Authors' interpretation:* redundancy plus a dosage asymmetry
-  [PMID:30082390 "arguing for interchangeability and functional redundancy between α1(I) and the homologous α3(I)"]
-  [PMID:30082390 "This suggests a gene/protein dosage effect, where α1(I) is more abundant than α3(I), as hypothesized in our previous work (19)."].
+  [source: PMID:30082390 "arguing for interchangeability and functional redundancy between α1(I) and the homologous α3(I)"]
+  [source: PMID:30082390 "This suggests a gene/protein dosage effect, where α1(I) is more abundant than α3(I), as hypothesized in our previous work (19)."].
 
 **Not done:** there is no cross-rescue or allele swap, no RNA-less allele, and no test
 of transcriptional adaptation (for example, col1a1a up in col1a1b PTC mutants). The
@@ -298,7 +298,7 @@ From `annotation-comparison.md`:
 
 - What trimers actually exist in each tissue: alpha1alpha2alpha3 only, or a mix with
   (alpha1)2alpha2 and (alpha3)2alpha2? The authors could not exclude a mix
-  [PMID:26876635 "Due to the co-migration of α1(I) either with α1(II) or α3(I) chains it was impossible to determine exact ratios between these chains and hence make assumptions about the stoichiometry of chain association of embryonic collagen type I."].
+  [source: PMID:26876635 "Due to the co-migration of α1(I) either with α1(II) or α3(I) chains it was impossible to determine exact ratios between these chains and hence make assumptions about the stoichiometry of chain association of embryonic collagen type I."].
 - Does alpha3(I) change skin or scale collagen properties? Compare thermal stability,
   cross-links and fibril diameter in col1a1b-/- versus wild-type skin and scales.
 - Is there transcriptional adaptation? Is col1a1a upregulated in col1a1b PTC mutants,

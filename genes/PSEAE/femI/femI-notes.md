@@ -34,12 +34,12 @@ by removing femI's copy.
 
 168 residues, and nothing but a sigma factor:
 
-- `[file:PSEAE/femI/femI-uniprot.txt "DR   Pfam; PF04542; Sigma70_r2; 1."]` and
-  `[file:PSEAE/femI/femI-uniprot.txt "DR   Pfam; PF08281; Sigma70_r4_2; 1."]` — sigma-70
+- [source: file:PSEAE/femI/femI-uniprot.txt "Pfam; PF04542; Sigma70_r2; 1."] and
+  [source: file:PSEAE/femI/femI-uniprot.txt "Pfam; PF08281; Sigma70_r4_2; 1."] — sigma-70
   regions 2 and 4, the promoter-recognition and −35-binding modules.
-- `[file:PSEAE/femI/femI-uniprot.txt "DR   InterPro; IPR036388; WH-like_DNA-bd_sf."]` — the
+- [source: file:PSEAE/femI/femI-uniprot.txt "InterPro; IPR036388; WH-like_DNA-bd_sf."] — the
   winged-helix DNA-binding fold.
-- `[file:PSEAE/femI/femI-uniprot.txt "DR   PANTHER; PTHR43133:SF63; RNA POLYMERASE SIGMA FACTOR FECI-RELATED; 1."]`
+- [source: file:PSEAE/femI/femI-uniprot.txt "PANTHER; PTHR43133:SF63; RNA POLYMERASE SIGMA FACTOR FECI-RELATED; 1."]
   — and FecI is the *E. coli* ferric-citrate ECF sigma, the paradigm for precisely this kind
   of iron-responsive cell-surface signalling system.
 - `PE   3: Inferred from homology`, no transmembrane segment, no signal peptide, no barrel or

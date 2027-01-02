@@ -97,16 +97,14 @@ annotated on this gene with IDA and IMP evidence.
 - `action: NEW` **GO:0030955 potassium ion binding** (IDA, PMID:10745006). Six structural
   K+ BINDING sites on P21953 (178 G, 180 L, 181 T, 228 C, 231 D, 233 N — all verified
   against the sequence), and the structure paper places the second of the two located K+
-  ions in this subunit [PMID:10745006 "The second is located in the beta subunit near the
-  interface with the small C-terminal domain of the alpha subunit."]. Kept non-core:
+  ions in this subunit [source: PMID:10745006 "The second is located in the beta subunit near the interface with the small C-terminal domain of the alpha subunit."]. Kept non-core:
   structural, not catalytic.
 - `suggested_questions` and `suggested_experiments` sections, which were absent.
 - The deep-research file now carries a `findings` entry and a `reference_review`
   (`relevance: MEDIUM`, `correctness: UNVERIFIED` — LLM synthesis, used only where
   UniProt or PMID:10745006 corroborate). It is also now cited as `supported_by` on the
   `response to nutrient` IBA, where it genuinely does support the claim
-  [file "BCKDK is upregulated under nutrient-excess conditions and suppressed during
-  nutrient scarcity or catabolic stress"].
+  [source: file:human/BCKDHB/BCKDHB-deep-research-falcon.md "BCKDK is upregulated under nutrient-excess conditions and suppressed during nutrient scarcity or catabolic stress"].
 
 **GO:0007584 response to nutrient (IBA)** — kept `KEEP_AS_NON_CORE`, but the reasoning is
 now grounded in the PAINT data rather than assertion: the IBD sits at

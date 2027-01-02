@@ -11,9 +11,9 @@
 ### Key decisions
 
 - Core function: carbonate dehydratase activity in the cytosol (low turnover but genuine;
-  [PMID:10845711 "The purified recombinant had the same specific activity as the carbonic anhydrase purified from rat liver"]).
+  [source: PMID:10845711 "The purified recombinant had the same specific activity as the carbonic anhydrase purified from rat liver"]).
 - GO:0016791 phosphatase activity (IDA, PMID:8633035) is refuted by the same laboratory
-  [PMID:10845711 "We conclude that the phosphatase activity previously considered to be intrinsic to carbonic anhydrase III is actually extrinsic."].
+  [source: PMID:10845711 "We conclude that the phosphatase activity previously considered to be intrinsic to carbonic anhydrase III is actually extrinsic."].
   REMOVE with a source_defects entry and a finding_review on PMID:8633035. Flag for expert because it
   is an experimental row whose full text was not read.
 - Sarcomere IDA (PMID:3133407): the abstract concludes CA III is randomly distributed in the cytoplasm

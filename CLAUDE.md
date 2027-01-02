@@ -126,10 +126,15 @@ GO-CAM review, or project page), add a matching record — scaffold it with
 `just new-history` (never hand-write the filename/session id), edit the
 emitted `details`, then check it with `just validate-history <path>`. An AI
 agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
-level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under Claude
-Code the effort defaults from `CLAUDE_EFFORT`, under Codex from
-`model_reasoning_effort` in `~/.codex/config.toml`; pass it explicitly when you
-were launched with a different effort, and `unknown` only when you cannot tell. Records
+level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under
+Codex, omit `--model` and `--reasoning-effort`: both are filled in from the running
+session's own log, and a value that disagrees with it is an error. Under Claude Code
+pass `--model`; the effort defaults from `CLAUDE_EFFORT`. Under Claude Code on the web
+(`CLAUDE_CODE_REMOTE=true`), omit `--model`: that environment forbids writing a model
+identifier into committed files, so its records carry `agent_tool: claude-code` and no
+`model`. Reviewers must not flag the missing `model` on such a record; the PR body carries
+the session link instead (see "Pull request descriptions" below). Pass the effort explicitly
+only when it cannot be read, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
 and `just backfill-history` for retrospectively generating records from PRs.
@@ -207,7 +212,7 @@ When creating a new review, always make sure files are in place:
 
 This creates the uniprot, goa files, and a stub for the gene review.
 
-The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g [PMID:12345 title, "<supporting text>"]). In some cases this will have been done ahead of time for you.
+The next thing is for you to do deep research on that gene and make a GENE-notes.md file, with citations inline (e.g. `[source: PMID:12345 "<supporting text>"]`). In some cases this will have been done ahead of time for you.
 
 ## Reviewing existing annotations
 
@@ -334,6 +339,51 @@ not tissue or developmental contexts: do not create a module per Y. GO's `consid
 `replaced_by` is an automated mapping, so if it is wrong for your gene, record the correct term and flag the
 `replaced_by` upstream.
 See `projects/INVOLVED_IN_PRECOMPOSITION.md`.
+
+### Ignore the `acts_upstream_of*` qualifiers: judge the term
+
+When reviewing a row, ignore `acts_upstream_of`, `acts_upstream_of_or_within` and their
+`_positive_effect`/`_negative_effect` forms. Judge the GO term in its own right: does the gene
+product take part in this process?
+
+- The qualifier never decides an action. Do not keep a row, or make it non-core, because it
+  "only claims an upstream role", and do not demote a row because of it.
+- It is never a reason for two rows with the same term to get different actions.
+- Argue from the biology instead. "The knockout phenotype is an indirect consequence of X" is a
+  reason; "the qualifier records an indirect role" is not.
+
+**The participation test.** Ask whether the gene product itself does part of the work of the
+process. Apply it to every process row, whatever its evidence code or current action:
+
+- **It performs a step, or forms a structure a step needs: keep the row** (`ACCEPT` if core,
+  otherwise `KEEP_AS_NON_CORE`).
+- **It supplies a cofactor or carrier that the process recycles: keep the row**, normally
+  `KEEP_AS_NON_CORE`. *E. coli* GalU makes the UDP-glucose that GalT uses and the Leloir pathway
+  (`GO:0033499`) regenerates each turn. This goes further than "Do not add what curators
+  deliberately declined to add", below, where the gene product *is* the cofactor. It applies to
+  existing rows and is not grounds for a `NEW` one.
+- **It supplies a precursor or nutrient that the process uses up: `MARK_AS_OVER_ANNOTATED`.**
+  *Arabidopsis* GLCAK1 makes a sugar precursor and assembles no wall polymer, so `GO:0042546`
+  cell wall biogenesis overstates it.
+- **It only regulates the process: `MODIFY` to the "regulation of" term**, where GO has one.
+  *Arabidopsis* MAX2 limits auxin transport and moves no auxin, so `GO:0009926` auxin polar
+  transport becomes `GO:2000012`. This is a lateral correction, so the replacement need not be a
+  descendant. If GO has no suitable term, use `MARK_AS_OVER_ANNOTATED` and say which is missing.
+  A signal, receptor or transcription factor does part of the work of the signalling, response
+  or developmental process that the row's term names, and that row is kept; a downstream process
+  it only regulates is not.
+
+A phenotype that is only a distant consequence of losing the gene, or a screen hit with no
+known mechanism, shows necessity and not participation: `MARK_AS_OVER_ANNOTATED`. A direct
+defect in the process itself can support the row while the gene's exact step is still unknown;
+say in `reason` that the step is unknown. "Do not add what curators deliberately declined to
+add" works through the cases where the gene product is itself a scaffold, cofactor or substrate.
+
+`negated: true` and `qualifier: contributes_to` still change what a row claims and must be
+respected. A wrong qualifier can still be filed as a `WRONG_QUALIFIER` source defect; it just
+does not drive the action. This is a maintainer ruling (2026-12-28; participation test added
+2026-12-30). Reviews merged before it are not retroactively defective; fix such reasoning when
+a review is revisited.
 
 ### ND annotations: reward adherence to the evidence-code guideline
 
@@ -700,6 +750,14 @@ PAINT losses on the path, and the family's curated residue sites read off the al
 
 See `docs/phylo.md` for the file format.
 
+A family review's `subfamilies[].clade_node_id` must be the PTN at the root of that
+subfamily in the PANTHER release tree (`family_residue_validator`, kind `CLADE_NODE`;
+checked only where `just fetch-panther-release` has been run, UNRESOLVED otherwise).
+The FAIL message names the expected root PTN: use it. Wrong nodes merged before the
+check are listed in the shrink-only `conf/clade_node_baseline.yaml`; never add to it.
+Fix an entry, then run `uv run python -m ai_gene_review.validation.family_residue_validator
+--prune-baseline`.
+
 **PANTHER 20 transition (#9360).** Until `just check-panther-release` reports a PAINT 20.0 snapshot with `IBD.gaf`, do not bulk-refresh `GENE-goa.tsv` files (single-gene `just fetch-gene` for a review is fine): the committed IBA rows at tag `panther19-baseline` are the baseline for `just panther-iba-eval`.
 
 See `projects/IBA_REVIEW.md` for the full propagation taxonomy and catalogued failure
@@ -873,6 +931,13 @@ from the cached `publications/PMID_xxxx.md`); `reference_review` is reviewer-sup
 especially to flag citation problems that format validation cannot catch (e.g. a well-formed PMID that
 points to the wrong paper).
 
+**Every `supporting_text` is copied word for word from a cached source that can be fetched
+again. If it is not, it is not evidence.** Never paraphrase, shorten or tidy a quote to make it
+fit a claim. If no cached source says it, leave `supporting_text` out, and put your own words in
+`reason`, `statement` or the notes. The header of a
+deep-research report (`model:`, `provider:`, ...) is not part of the report and cannot be quoted. Cite a cached UniProt record as
+`file:<ORG>/<GENE>/<GENE>-uniprot.txt`, not as `UniProtKB:<ACC>`, so that the quote is checked.
+
 The reference validator already catches the *mechanical* citation failures automatically: it
 verifies each cited reference's `title` matches the fetched record (a transposed/wrong PMID whose
 title no longer matches fails) and that every `supporting_text` is a **verbatim substring** of the
@@ -888,33 +953,62 @@ is literal text, not editorial commentary.
 Quotes citing `file:` or `Reactome:` sources are checked the same way, against
 the local file (resolved under `genes/`, then the repository root) or the cached
 `reactome/R-*.md` entry; a UniProt flat-file quote may run across the file's line
-wraps. Failures that predate this check are listed in `conf/local_quote_baseline.yaml`
-and only warn; fix them and run `just local-quote-baseline --prune`, never add to it.
-If `just fetch-gene` or a re-run deep-research file changes a source so that a quote
-no longer matches, re-quote the new text in the same change; if a review file is
-renamed, move its key in the baseline unchanged.
+wraps. If `just fetch-gene` or a re-run deep-research file changes a source so that a quote
+no longer matches, re-quote the new text in the same change.
+
+**A quote nothing can check is an error**, in every kind of file, and so is a quote that
+names no source. A `supported_by` entry without a quote must still name its source, and a
+`file:` or `Reactome:` source must exist. There is no list of
+known failures and no prefix that is skipped. A term definition (`GO:`), a database page
+(`HPA:`, `PDB:`, `PROSITE:`), a `PMC:` id or a bare accession has no cached text here:
+quote the paper or record behind it, or leave `supporting_text` out and keep the
+citation. A paper must be cached in `publications/` for its quotes and its title to be
+checked; a reference PubMed has deleted needs a `reference_review.replacement`, and its
+title is then checked against the replacement.
 
 The same checks apply to every other YAML kind that carries quotes: modules,
-family reviews, GO-CAM reviews, rules and projects. `just validate-quotes`
+family reviews, GO-CAM reviews, rules, projects, and the evidence files kept beside a
+gene or family review. A quote always goes in `supporting_text` with its `reference_id`
+(`schema/evidence.yaml`), never under a key of its own such as `quote`, which
+nothing checks. (Review checklists in `rubrics/` use `excerpt`, which is checked wherever it appears, so changing
+a review or its notes can break a checklist that quotes it: see `docs/gene_review_checklists.md`.) The one exception is a database row or a set of fields that you joined
+yourself, which is not a run of text in any source: put it under a key that starts with
+`transcribed_` (`transcribed_record`). It is not evidence for a claim, and a sentence copied
+from a record is never one: cache the record and quote it. `just validate-quotes`
 (`src/ai_gene_review/validation/quote_check.py`) finds every `supporting_text`,
 whether its source is named by `source_id`, `reference_id`, `reference` or the
 enclosing `references[].id`. It runs on every PR, not only when the quoting file
 changes, because a quote breaks when its *source* changes: editing a gene review
 can break a family review or module that quotes it, so re-run it after rewriting
-any file that others cite. A quote whose source has no readable text (`url`, `GO:`,
-`PMCID:`, no reference id) is reported as unchecked, never as verified. Failures
-that predate the check are in `conf/quote_check_baseline.yaml`, which only shrinks
-(`just validate-quotes --prune-baseline`).
+any file that others cite. It also checks that each recorded reference `title` is the
+cited paper's own title: copy it from `publications/`, never write it from memory.
+Quotes from a web page (`url:`) are checked against the copy in `publications/`; commit
+that copy with the quote.
 
-**Signed excerpts and the 0.9 upgrade baseline.** A literature quote missing
+**Quotes in markdown.** To have a quote in a project page checked, write it as
+`[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt (leave out a
+passage with `...`). This is the marker linkml-reference-validator uses for markdown reports.
+The marker is optional: a plain citation such as `[PMID:12345]`, with or without a quotation,
+is never an error. `just validate-quotes` checks only the markers, in the markdown we write
+under `projects/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`, `issues/` and `genes/`
+(not gene notes or provider research). A marker must be verbatim and readable,
+so a quote that is not in its source, or a marker split over two lines, is an error. A marker
+formatted as code is an example and is not checked. The check cannot see two mistakes: your own
+emphasis inside the quote (keep it outside), and a title that matches only because the cited
+paper lists it in its references. When our copy of a source does not hold the words, do not
+present them as a checked quote: say `[PMID:12345; quoted from the paper, not in our copy: words]`.
+
+**Gene notes are not checked.** `GENE-notes.md` and its variants (`GENE-pn-notes.md`) are
+working notes: still cite a source for each claim, but do not spend time repairing the quotes
+or citation format in them, and do not block a PR on them. A curated YAML file that quotes a
+notes file is still checked against it, but that shows only that the notes say so. In
+`supporting_text`, quote the paper or record behind a claim, not the notes (an accepted ND may
+still quote notes as the record of a literature search).
+
+**Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
 `signed_excerpts/<STEM>.yaml`, which is synced from a private full-text store by
 `just sync-signed-excerpts` and never written by hand (`docs/signed_excerpts.md`).
-Quotes that linkml-reference-validator 0.9 newly rejects (whole-word matching,
-newly checked findings and titles) are listed by cause in the shrink-only
-`conf/lrv_upgrade_baseline.yaml` and only warn. Never add to it: fix the quote
-(or the welded publication), then `just lrv-upgrade-baseline prune`
-(`docs/lrv_upgrade_baseline.md`).
 
 **Never cite a GOA file as support.** `GENE-goa.tsv` lists the annotations
 under review: it says what is annotated, never why it is true, so a
@@ -949,7 +1043,9 @@ apply to every UniProt quote, whatever it supports.
   ProtNLM (`ECO:0008006`), or an electronic GO line (`IEA:`). Citing one repeats a
   prediction; citing ARBA text for an ARBA annotation is circular.
 - **Not support, labels:** protein names and EC numbers (`DE`), keywords, and the
-  record's own `DR GO` lines restate an annotation rather than support it.
+  record's own `DR GO` lines restate an annotation rather than support it. A quote that is
+  only a name or EC number is a label even where the record repeats it (a paper title,
+  the `EC=` of a reaction): quote the reaction itself, not its number.
 - **Protein existence (`PE`) is not evidence of function.** Quote it to argue that an
   annotation rests on prediction (e.g. `MARK_AS_OVER_ANNOTATED`, `KEEP_AS_NON_CORE`,
   `MODIFY`, `UNDECIDED`), never to support an `ACCEPT`, a `NEW` or a core function.
@@ -971,10 +1067,28 @@ they remain fair support for family membership.
 other than ND, or a core function) is an **error**
 (`uniprot_quote_label_only_support`), whatever the row's action: it has no
 evidence behind it. A `PE` quote counts here when it supports an ACCEPT, a NEW
-or a core function, and a baselined quote counts like any other. One real item
+or a core function. One real item
 clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
+
+**Say why you quote a label, or drop it.** A UniProt label beside real evidence
+is usually noise: drop it when it repeats evidence already cited. When you quote
+one on purpose, say so with `support_role` on the `supported_by` item. The role
+is relative to the annotated term, not to your verdict: `CONSISTENT_WITH` (the
+record agrees with the term, but this is not evidence) or `CONTRADICTS` (the
+quote stands against the term). On a `REMOVE` row, the ARBA line the annotation
+rests on is `CONTRADICTS`, and so is a paper that refutes the term; the paper
+is the evidence for the removal. A declared label quote does not raise the
+per-quote label warnings but is still a label, so it never clears
+`uniprot_quote_label_only_support`. What counts as evidence there, and for the
+compliance score's literature quote, is a `SUPPORTS` item (the default), or a
+`CONTRADICTS` item on a `REMOVE`, `MARK_AS_OVER_ANNOTATED` or `MODIFY` row (a
+sign correction such as positive to negative regulation included);
+`CONSISTENT_WITH` never is. On a `negated: true` (NOT) row the role is still
+relative to the term, so the paper showing the gene lacks the function is
+`CONTRADICTS`, and it counts unless the verdict withdraws the negation (`REMOVE`,
+`MARK_AS_OVER_ANNOTATED`); refining a NOT term with `MODIFY` keeps it. A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the
@@ -1050,8 +1164,9 @@ supported_by:
       status: OPEN                       # or UNOBTAINABLE; never "resolved"
 ```
 
-The quote is always checked. Not found, and the cache holds no full text: a warning. Not
-found, and the cache holds full text: an error, so quote the full text verbatim. A request is
+The quote is always checked, and one that is not in the cached record is an error, with or
+without a request. To ask about something the cache does not say, leave `supporting_text` out
+and put it in `claims_to_check`. A request is
 resolved (reported as info; remove it) when the quote is exactly a signed excerpt, which
 resolves any request, or, for `VERIFY_SNIPPET_IN_CONTEXT` only, when it validates against cached
 full text. A `FIND_SUPPORT` or `CHECK_FIGURES_TABLES` request stays open on cached full text
@@ -1475,6 +1590,20 @@ allows larger deployments below the 10 GB absolute artifact cutoff; that is not
 a hosting-capacity guarantee. A completed upload can be redeployed without
 rendering via `deploy-existing-pages.yaml`, while the artifact is retained.
 
+## Pull request descriptions
+
+An agent that opens a PR says in the PR description which harness produced it, so a
+reviewer can trace the work without reading the history records. Put it under an
+`## Agent` heading (the PR template has one):
+
+- the harness: the agent tool and how it ran, e.g. Claude Code CLI, Claude Code on the
+  web, Codex CLI, or a named GitHub Actions workflow;
+- the model and reasoning effort, where the harness allows them in PR text;
+- for Claude Code on the web, the session link (`https://claude.ai/code/session_...`)
+  in place of the model, which that environment does not allow in PR text.
+
+If the description cannot be edited, post the same details as the PR's first comment.
+
 ## Upstream issue trackers: never notify curators
 
 `issues/<tracker>/` mirrors upstream trackers (first geneontology/go-annotation)
@@ -1493,9 +1622,21 @@ body file first.
 
 * NEVER guess identifiers for terms, genes, publications. Always use the relevant tools or MCPS, or look them up in derived files.
 * Use YAML, not TSV, for any structured data file you author (project tables, proposal lists, curated records). TSVs produced by deterministic pipelines (e.g. `GENE-goa.tsv`, PAINT `*-paint.tsv`) are inputs and stay as they are.
-* For files `<GENE>-notes.md`, use literature deep search, and always record provenance for assertions, e.g `[PMID:12345 "<supporting text>"]`
+* For files `<GENE>-notes.md`, use literature deep search, and always record provenance for assertions, e.g. `[source: PMID:12345 "<exact words>"]`
 
 ## Support code
 
 There is also support code in `src/ai_gene_review`, see the CLAUDE.md file in that directory for more details
 on best practices for working with the code.
+
+### Tests must not depend on curated data
+
+Never write a test whose outcome depends on what a curated or fetched file currently
+says (`genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `projects/`,
+`publications/`, ...): a given record having or lacking a term, gap, action or count,
+or a committed report matching the live reviews. A correct curation edit then fails
+CI and blocks the merge queue. Test the code on a small inline document or `tmp_path`,
+or on a frozen copy in `tests/data/frozen_repo/` (`from tests.frozen_repo import
+FROZEN_REPO`). Tests over all live files are fine when every correct file must pass
+them (schema validity, for example) and they name no particular record or count.
+A check that a generated project file is current goes in `just check-project-drift`, not CI.

@@ -2,15 +2,11 @@
 
 Q88E49/PP_4619 is annotated as maleylacetoacetate isomerase (EC 5.2.1.2) and
 belongs to the GST zeta family
-[UniProtKB:Q88E49, "SubName: Full=Maleylacetoacetate isomerase";
-"Belongs to the GST superfamily. Zeta family."].
+[source: file:PSEPK/hmgC/hmgC-uniprot.txt "SubName: Full=Maleylacetoacetate isomerase"] [source: file:PSEPK/hmgC/hmgC-uniprot.txt "Belongs to the GST superfamily. Zeta family."].
 
 The organism-specific pathway paper identifies HmgC as the middle enzyme of the
 three-step homogentisate pathway
-[PMID:15262943, "Homogentisate is then catabolized by a central catabolic
-pathway that involves three enzymes, homogentisate dioxygenase (HmgA),
-fumarylacetoacetate hydrolase (HmgB), and maleylacetoacetate isomerase (HmgC),
-finally yielding fumarate and acetoacetate."].
+[source: PMID:15262943 "Homogentisate is then catabolized by a central catabolic pathway that involves three enzymes, homogentisate dioxygenase (HmgA), fumarylacetoacetate hydrolase (HmgB), and maleylacetoacetate isomerase (HmgC), finally yielding fumarate and acetoacetate."].
 
 The GST-family molecular-function annotation is retained as non-core, but its
 propagated `glutathione metabolic process` annotation is over-annotated:
@@ -27,7 +23,7 @@ homeostasis or turnover.
 - GST activity and glutathione metabolic process stay MARK_AS_OVER_ANNOTATED. They
   descend from the family-root IBD PTN001344486. The NagL structure paper says that in
   these bacterial isomerases glutathione is a regenerated cofactor
-  [PMID:18824004, "glutathione is a true cofactor rather than a substrate in the reaction"].
+  [source: PMID:18824004 "glutathione is a true cofactor rather than a substrate in the reaction"].
   Family-level reasoning is in interpro/panther/PTHR42673/PTHR42673-review.yaml.
 
 ## 2026-11-01 review follow-up (PR 5356)

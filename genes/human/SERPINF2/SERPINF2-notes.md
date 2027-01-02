@@ -12,8 +12,7 @@ prompt text (20 citations to generic annotation tooling, two mentions of "antipl
 
 ## Core function, and the step that distinguishes it from PAI-1
 
-Alpha-2-antiplasmin inhibits **plasmin**: [UniProtKB:P08697 "Serine protease inhibitor. The
-major targets of this inhibitor are plasmin and trypsin"] It is the fastest inhibitor in plasma, and the
+Alpha-2-antiplasmin inhibits **plasmin**: [source: file:human/SERPINF2/SERPINF2-uniprot.txt "Serine protease inhibitor. The major targets of this inhibitor are plasmin and trypsin"] It is the fastest inhibitor in plasma, and the
 batch's two serpins act at adjacent steps — PAI-1 on the plasminogen activators, α2AP on
 the product they make.
 
@@ -25,9 +24,7 @@ It protects a clot in three ways, only the first of which is plain inhibition:
    *not* the way to say that, which was an error in the first version of this review. That
    term is defined as "a highly soluble, elongated protein complex found in blood plasma …
    converted into fibrin monomer by the action of thrombin" — fibrinogen, not fibrin — while
-   the row's reference reports the other side of that conversion: [PMID:17317851
-   "Met-alpha(2)AP is cleaved by antiplasmin-cleaving enzyme (APCE), yielding Asn-alpha(2)AP,
-   which is crosslinked into fibrin approximately 13 times faster than Met-alpha(2)AP"].
+   the row's reference reports the other side of that conversion: [source: PMID:17317851 "Met-alpha(2)AP is cleaved by antiplasmin-cleaving enzyme (APCE), yielding Asn-alpha(2)AP, which is crosslinked into fibrin approximately 13 times faster than Met-alpha(2)AP"].
    Being cross-linked into the polymer does not make a protein a constituent of the soluble
    precursor. `genes/human/FN1` adjudicated this same distinction on this same term and
    declined the assertion, so the row is marked over-annotated and the promotion to
@@ -41,9 +38,7 @@ It protects a clot in three ways, only the first of which is plain inhibition:
 `GO:0010757` negative regulation of plasminogen activation is **core for SERPINE1** and
 wrong for this gene: α2AP acts on plasmin, not on plasminogen's activation. The row's IDA
 reference is the 1976 isolation paper, which is unusually useful here because it measured
-both activities and reports the contrast: [PMID:134998 "Inhibition of plasmin by the
-inhibitor is almost instantaneous even at 0 degrees, in contrast to the slow inhibition of
-urokinase"].
+both activities and reports the contrast: [source: PMID:134998 "Inhibition of plasmin by the inhibitor is almost instantaneous even at 0 degrees, in contrast to the slow inhibition of urokinase"].
 
 The likely origin of the error is the paper's own subtitle, "A novel proteinase inhibitor
 which inhibits activator-induced clot lysis" — but inhibiting the lysis an activator

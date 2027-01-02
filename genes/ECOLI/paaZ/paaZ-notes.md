@@ -6,7 +6,7 @@
 ## Function
 - Fusion protein: N-terminal NADP+-dependent ALDH domain + C-terminal MaoC-like (R)-specific hydratase (hotdog) domain.
   The hydratase domain hydrolytically opens the oxepin-CoA ring to a reactive semialdehyde; the ALDH domain oxidizes it
-  to 3-oxo-5,6-dehydrosuberyl-CoA [PMID:21296885 abstract; PMID:20660314 "PaaZ thus functioned as an oxepin-CoA hydrolase/ 3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase"].
+  to 3-oxo-5,6-dehydrosuberyl-CoA [source: PMID:20660314 "PaaZ thus functioned as an oxepin-CoA hydrolase/ 3-oxo-5,6-dehydrosuberyl-CoA semialdehyde dehydrogenase"] (abstract) (PMID:21296885).
 - Without ALDH activity (mutant or no NADP+), the semialdehyde cyclizes to a dead-end product, so the intermediate is
   channelled [PMID:31511507].
 - CryoEM (PDB 6JQL-6JQO): three domain-swapped dimers forming a trilobed hexamer; CoA electrostatic pivoting

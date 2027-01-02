@@ -8,7 +8,7 @@
 - No deep-research API keys; literature synthesis is in `EcR-deep-research-manual.md`.
 - Key paper PMID:22912598 read in full: CRC (ATF4) binds the 17-residue AF1 of EcR-B2 directly
   (E9K abolishes binding; CRC-R361E restores binding to E9K) and EcR-B2 drives ETH transcription in Inka cells
-  [PMID:22912598 "Thus, ETH expression was strongly stimulated by ecdysone and required EcR expression in the Inka cells."].
+  [source: PMID:22912598 "Thus, ETH expression was strongly stimulated by ecdysone and required EcR expression in the Inka cells."].
 
 ## Decisions worth expert attention
 

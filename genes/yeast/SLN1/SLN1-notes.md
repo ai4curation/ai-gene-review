@@ -5,39 +5,29 @@
 - 1220 aa hybrid sensor histidine kinase; two predicted TM helices (23-46, 334-354) flanking an
   extracellular (periplasmic) domain (47-333); cytoplasmic HAMP, HisKA/HATPase transmitter
   (573-928, phospho-His576) and C-terminal CheY-like receiver (1089-1210, phospho-Asp1144)
-  [file:yeast/SLN1/SLN1-uniprot.txt "Histidine kinase that acts as an osmosensor at the plasma membrane."].
+  [source: file:yeast/SLN1/SLN1-uniprot.txt "Histidine kinase that acts as an osmosensor at the plasma membrane."].
 - PANTHER PTHR43047:SF72 (two-component histidine protein kinase family); no HPt domain.
 
 ## Biochemistry: phosphorelay
 
-- Posas et al. 1996 (abstract only in cache): [PMID:8808622 "This phosphorelay system is initiated
-  by the autophosphorylation of Sln1p at His576. This phosphate is then sequentially transferred to
-  Sln1p-Asp-1144, then to Ypd1p-His64, and finally to Ssk1p-Asp554."] and
-  [PMID:8808622 "Ypd1p binds to both Sln1p and Ssk1p and mediates the multistep phosphotransfer reaction (phosphorelay)."]
+- Posas et al. 1996 (abstract only in cache): [source: PMID:8808622 "This phosphorelay system is initiated by the autophosphorylation of Sln1p at His576. This phosphate is then sequentially transferred to Sln1p-Asp-1144, then to Ypd1p-His64, and finally to Ssk1p-Asp554."] and
+  [source: PMID:8808622 "Ypd1p binds to both Sln1p and Ssk1p and mediates the multistep phosphotransfer reaction (phosphorelay)."]
 - Ault et al. 2002 (full text): Sln1 receiver is an obligate intermediate between kinase and Ypd1
-  [PMID:12455952 "Sln1R is an obligate intermediate in the phosphorelay reaction between Sln1p and Ypd1p"];
+  [source: PMID:12455952 "Sln1R is an obligate intermediate in the phosphorelay reaction between Sln1p and Ypd1p"];
   activated allele sln1-22 (P1148S) shifts the phosphotransfer equilibrium toward Ypd1
-  [PMID:12455952 "arises from a shift in the phosphotransfer equilibrium from Sln1p to Ypd1p"].
+  [source: PMID:12455952 "arises from a shift in the phosphotransfer equilibrium from Sln1p to Ypd1p"].
 - Ostrander & Gorman 1999 (full text): ECD acts as a dimerization/activation domain; TMD1 required for
-  osmotic regulation [PMID:10198019 "These experiments are consistent with
-  the hypothesis that the ECD of Sln1p functions as a dimerization and activation
-  domain but that osmotic regulation of activity requires the presence of the
-  first TMD."].
+  osmotic regulation [source: PMID:10198019 "These experiments are consistent with the hypothesis that the ECD of Sln1p functions as a dimerization and activation domain but that osmotic regulation of activity requires the presence of the first TMD."].
 - Structure of Ypd1 in complex with the Sln1 receiver domain (1OXB/1OXK/2R25)
-  [PMID:14656441 "Here we report the first crystal
-  structure of a prototypical monomeric histidine-containing phosphotransfer (HPt)
-  protein YPD1 in complex with its upstream phosphodonor, the response regulator
-  domain associated with SLN1."].
+  [source: PMID:14656441 "Here we report the first crystal structure of a prototypical monomeric histidine-containing phosphotransfer (HPt) protein YPD1 in complex with its upstream phosphodonor, the response regulator domain associated with SLN1."].
 
 ## Signalling logic
 
 - Active (phosphorylated) under low osmolarity; hyperosmotic stress / loss of turgor inactivates
   Sln1, Ssk1 becomes unphosphorylated and activates Ssk2/Ssk22 -> Pbs2 -> Hog1
-  [PMID:12821642 "Loss of turgor inactivates the Sln1 histidine kinase activity, leading to subsequent phosphorylation and activation of the HOG MAPK pathway."].
+  [source: PMID:12821642 "Loss of turgor inactivates the Sln1 histidine kinase activity, leading to subsequent phosphorylation and activation of the HOG MAPK pathway."].
 - Second branch: Ypd1 -> Skn7 Asp427 (nuclear TF; OCH1, TRX2 targets)
-  [PMID:9843501 "the Sln1 kinase and Ypd1
-  phosphorelay intermediate regulate the activity of two distinct response
-  regulators, Ssk1p and Skn7p."].
+  [source: PMID:9843501 "the Sln1 kinase and Ypd1 phosphorelay intermediate regulate the activity of two distinct response regulators, Ssk1p and Skn7p."].
 - sln1 null lethality is due to HOG hyperactivation (suppressed by ssk1, ssk2, pbs2, hog1 deletion)
   [file:yeast/SLN1/SLN1-deep-research-falcon.md, section 4.1].
 
@@ -48,8 +38,8 @@
 
 ## Localization
 
-- Plasma membrane: fractionation [PMID:10198019 "Wild-type cells and strains expressing the truncation constructs from low-copy-number vectors show a higher percentage (∼80%) of Sln1p in the plasma membrane fraction"];
-  Sln1-GFP at cell rim [PMID:14665464 "Sln1p-GFP localized to the rim of the cell, consistent with the expected plasma membrane localization of the sensor kinase"].
+- Plasma membrane: fractionation [source: PMID:10198019 "Wild-type cells and strains expressing the truncation constructs from low-copy-number vectors show a higher percentage (∼80%) of Sln1p in the plasma membrane fraction"];
+  Sln1-GFP at cell rim [source: PMID:14665464 "Sln1p-GFP localized to the rim of the cell, consistent with the expected plasma membrane localization of the sensor kinase"].
 
 ## Annotation issues noted
 

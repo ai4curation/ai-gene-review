@@ -3,15 +3,15 @@
 Reviewed for `modules/type_ii_fatty_acid_synthesis.yaml` as the E. coli
 representative of the FabG ketoreduction step. FabG reduces beta-ketoacyl-ACP with
 NADPH
-[PMID:14996818 "FabG, beta-ketoacyl-acyl carrier protein (ACP) reductase, performs the NADPH-dependent reduction of beta-ketoacyl-ACP substrates to beta-hydroxyacyl-ACP products, the first reductive step in the elongation cycle of fatty acid biosynthesis."]
+[source: PMID:14996818 "FabG, beta-ketoacyl-acyl carrier protein (ACP) reductase, performs the NADPH-dependent reduction of beta-ketoacyl-ACP substrates to beta-hydroxyacyl-ACP products, the first reductive step in the elongation cycle of fatty acid biosynthesis."]
 and is essential and non-redundant: conditional mutants stop making acyl-ACP
 intermediates at the non-permissive temperature
-[PMID:14996818 "Moreover, synthesis of the acyl-ACP intermediates of the pathway was inhibited upon shift of mutant cultures to the nonpermissive temperature, indicating blockage of the synthetic cycle."].
+[source: PMID:14996818 "Moreover, synthesis of the acyl-ACP intermediates of the pathway was inhibited upon shift of mutant cultures to the nonpermissive temperature, indicating blockage of the synthetic cycle."].
 
 Two decisions worth recording. The `GO:0051287` NAD-binding row is MODIFYed to
 `GO:0050661` NADP binding: the enzyme is NADPH-specific and NADP(H) binding is shown
 structurally
-[PMID:15016358 "Biochemical data confirm that FabG[Y151F] is defective in NADPH binding."],
+[source: PMID:15016358 "Biochemical data confirm that FabG[Y151F] is defective in NADPH binding."],
 so the InterPro mapping names the wrong nucleotide — recorded as a `WRONG_TERM`
 source defect against InterPro, the same correction made for the NADH row of
 B. subtilis fabL in this batch. The `GO:0016616` IBA is TOO_GENERAL rather than

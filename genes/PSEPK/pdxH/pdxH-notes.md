@@ -7,8 +7,7 @@
   `pdxH-hypotheses/`, and E. coli ortholog literature (PMID:11786019).
 - No direct study of PP_1129 exists; no IBA rows (PAINT IBAs are shown only on
   PANTHER reference proteomes; E. coli P0AFI7 carries them).
-- Orthology: [file:PSEPK/pdxH/pdxH-hypotheses/function-hypothesis-go-0042823/openscientist.md
-  "41.5% id to *E. coli* PdxH (and 49.3% to human PNPO)"] (provider alignment).
+- Orthology: [source: file:PSEPK/pdxH/pdxH-hypotheses/function-hypothesis-go-0042823/openscientist.md "41.5% id to *E. coli* PdxH (and 49.3% to human PNPO)"] (provider alignment).
 
 ## Curation decisions (2026-11 completion)
 

@@ -11,30 +11,15 @@ First falcon run (600 s timeout; perplexity fallback unavailable) did not comple
 
 ### Biology
 
-- Rab8-specific GEF [PMID:12221131 "stimulated nucleotide exchange on Rab8 but not on Rab3A and Rab5"; PMID:20937701
-  "Sec2 domain proteins Rabin3/Rabin8 and Rabin3-like/GRAB are specific GEFs for Rab8A and Rab8B and have no activity
-  toward Rab10"].
-- Rab11 effector; Rab11-GTP stimulates GEF activity [PMID:20308558 "Rab11, in its GTP-bound form, interacts with Rabin8
-  and kinetically stimulates the guanine nucleotide-exchange activity of Rabin8 toward Rab8"; PMID:26258637 "the
-  C-terminal domain of Rabin8 adopts a previously undescribed fold that interacts with Rab11 at an unusual
-  effector-binding site"].
-- Preciliary trafficking to the centrosome [PMID:21273506 "Rab8-dependent ciliary assembly is initiated by the
-  relocalization of Rabin8 to Rab11-positive vesicles that are transported to the centrosome"; "the transport protein
-  particle (TRAPP) II complex associates with the Rabin8 NH(2)-terminal domain"; PMID:31467083 "We find that C7orf43
-  directly binds to Rabin8 and that C7orf43 knockdown diminishes Rabin8 preciliary centrosome accumulation"].
-- NDR2 phosphorylation switch [PMID:23435566 "NDR2 phosphorylates Rabin8 at Ser-272 and defects in this phosphorylation
-  impair preciliary membrane assembly and ciliogenesis"; "Rabin8 binds to and colocalizes with GTP-bound Rab11 and
-  phosphatidylserine (PS) on pericentrosomal vesicles"].
-- BBSome contact [PMID:17574030 "This ciliogenic function is mediated in part by the Rab8 GDP/GTP exchange factor, which
-  localizes to the basal body and contacts the BBSome"].
-- GEF activity determines Rab8 membrane targeting [PMID:23382462 "Specific mistargeting of Rabex-5/DrrA/Rabin8 to
-  mitochondria led to catalytic recruitment of Rab5A/Rab1A/Rab8A in a time-dependent manner that required the catalytic
-  activity of the GEF"].
-- Timing relative to ciliary vesicle (CV) formation [PMID:25686250 "only after ciliary vesicle assembly is Rab8
-  activated for ciliary growth"].
+- Rab8-specific GEF [source: PMID:12221131 "stimulated nucleotide exchange on Rab8 but not on Rab3A and Rab5"] [source: PMID:20937701 "Sec2 domain proteins Rabin3/Rabin8 and Rabin3-like/GRAB are specific GEFs for Rab8A and Rab8B and have no activity toward Rab10"].
+- Rab11 effector; Rab11-GTP stimulates GEF activity [source: PMID:20308558 "Rab11, in its GTP-bound form, interacts with Rabin8 and kinetically stimulates the guanine nucleotide-exchange activity of Rabin8 toward Rab8"] [source: PMID:26258637 "the C-terminal domain of Rabin8 adopts a previously undescribed fold that interacts with Rab11 at an unusual effector-binding site"].
+- Preciliary trafficking to the centrosome [source: PMID:21273506 "Rab8-dependent ciliary assembly is initiated by the relocalization of Rabin8 to Rab11-positive vesicles that are transported to the centrosome"] [source: PMID:21273506 "the transport protein particle (TRAPP) II complex associates with the Rabin8 NH(2)-terminal domain"] [source: PMID:31467083 "We find that C7orf43 directly binds to Rabin8 and that C7orf43 knockdown diminishes Rabin8 preciliary centrosome accumulation"].
+- NDR2 phosphorylation switch [source: PMID:23435566 "NDR2 phosphorylates Rabin8 at Ser-272 and defects in this phosphorylation impair preciliary membrane assembly and ciliogenesis"] [source: PMID:23435566 "Rabin8 binds to and colocalizes with GTP-bound Rab11 and phosphatidylserine (PS) on pericentrosomal vesicles"].
+- BBSome contact [source: PMID:17574030 "This ciliogenic function is mediated in part by the Rab8 GDP/GTP exchange factor, which localizes to the basal body and contacts the BBSome"].
+- GEF activity determines Rab8 membrane targeting [source: PMID:23382462 "Specific mistargeting of Rabex-5/DrrA/Rabin8 to mitochondria led to catalytic recruitment of Rab5A/Rab1A/Rab8A in a time-dependent manner that required the catalytic activity of the GEF"].
+- Timing relative to ciliary vesicle (CV) formation [source: PMID:25686250 "only after ciliary vesicle assembly is Rab8 activated for ciliary growth"].
 - Non-ciliary: cortical actin, lamellipodia, polarized traffic [PMID:12221131].
-- Nuclear only on SSX2 co-expression [PMID:12007189 "the RAB3IP protein is normally localized in the cytoplasm";
-  "coexpression of both RAB3IP and SSX2 led to colocalization of both proteins in the nucleus"].
+- Nuclear only on SSX2 co-expression [source: PMID:12007189 "the RAB3IP protein is normally localized in the cytoplasm"] [source: PMID:12007189 "coexpression of both RAB3IP and SSX2 led to colocalization of both proteins in the nucleus"].
 
 ### Key decisions
 

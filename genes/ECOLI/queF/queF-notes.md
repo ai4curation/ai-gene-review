@@ -17,19 +17,13 @@ which needed reviewed exemplars outside *Pseudomonas*.
 ## Function
 
 - QueF reduces the nitrile of preQ0 to the primary amine of preQ1, consuming
-  two NADPH. [file:ECOLI/queF/queF-uniprot.txt "Catalyzes the NADPH-dependent
-  reduction of 7-cyano-7-deazaguanine (preQ0) to 7-aminomethyl-7-deazaguanine
-  (preQ1), a late step in the queuosine pathway."]
+  two NADPH. [source: file:ECOLI/queF/queF-uniprot.txt "Catalyzes the NADPH-dependent reduction of 7-cyano-7-deazaguanine (preQ0) to 7-aminomethyl-7-deazaguanine (preQ1), a late step in the queuosine pathway."]
 - The recombinant E. coli and B. subtilis enzymes were cloned and assayed,
-  which is how the activity was discovered. [PMID:15767583 "We have cloned the
-  queF genes from B. subtilis and Escherichia coli and characterized the
-  recombinant enzymes."]
+  which is how the activity was discovered. [source: PMID:15767583 "We have cloned the queF genes from B. subtilis and Escherichia coli and characterized the recombinant enzymes."]
 - Specificity is high: a panel of aliphatic, aromatic, benzylic and
-  heterocyclic nitriles is not used. [file:ECOLI/queF/queF-uniprot.txt "Is
-  highly specific for its natural substrate preQ0, since it cannot use various
-  aliphatic, aromatic, benzylic and heterocyclic nitriles"]
+  heterocyclic nitriles is not used. [source: file:ECOLI/queF/queF-uniprot.txt "Is highly specific for its natural substrate preQ0, since it cannot use various aliphatic, aromatic, benzylic and heterocyclic nitriles"]
 - Type 2 (unimodular) QueF subfamily, by HAMAP.
-  [file:ECOLI/queF/queF-uniprot.txt "HAMAP; MF_00817; QueF_type2; 1."]
+  [source: file:ECOLI/queF/queF-uniprot.txt "HAMAP; MF_00817; QueF_type2; 1."]
 
 ## Curation decisions
 

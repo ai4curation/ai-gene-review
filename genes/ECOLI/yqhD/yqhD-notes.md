@@ -18,16 +18,11 @@
 ## Function
 
 YqhD is an NADPH-dependent aldehyde reductase
-[PMID:18211903 "Purified YqhD catalyzes the in vitro reduction of acetaldehyde,
-malondialdehyde, propanaldehyde, butanaldehyde, and acrolein in a NADPH-dependent
-reaction."]. The structural study first called it an alcohol dehydrogenase
-[PMID:15327949 "The current interpretation of our findings is that YqhD is an alcohol
-dehydrogenase (ADH) with preference for alcohols longer than C(3)."]. Its zinc site:
-[PMID:15327949 "The active site contains a Zn atom, as verified by EXAFS on the crystals."].
-Glyoxal: [PMID:20543070 "YqhD is an aldehyde reductase converting GO to ethandiol using
-NADPH."]. Methylglyoxal is reduced to hydroxyacetone, but this activity does not affect
-methylglyoxal sensitivity in vivo [PMID:20543070 "yqhD mutants showed greater sensitivity
-to GO but no difference in MG sensitivity"].
+[source: PMID:18211903 "Purified YqhD catalyzes the in vitro reduction of acetaldehyde, malondialdehyde, propanaldehyde, butanaldehyde, and acrolein in a NADPH-dependent reaction."]. The structural study first called it an alcohol dehydrogenase
+[source: PMID:15327949 "The current interpretation of our findings is that YqhD is an alcohol dehydrogenase (ADH) with preference for alcohols longer than C(3)."]. Its zinc site:
+[source: PMID:15327949 "The active site contains a Zn atom, as verified by EXAFS on the crystals."].
+Glyoxal: [source: PMID:20543070 "YqhD is an aldehyde reductase converting GO to ethandiol using NADPH."]. Methylglyoxal is reduced to hydroxyacetone, but this activity does not affect
+methylglyoxal sensitivity in vivo [source: PMID:20543070 "yqhD mutants showed greater sensitivity to GO but no difference in MG sensitivity"].
 
 ## Metabolic model (iML1515) assignment
 
@@ -48,29 +43,18 @@ reaction is correct.
 - ALDD2y and ALDD3y oxidise an aldehyde to a carboxylic acid (acetate, propionate), which
   is aldehyde dehydrogenase chemistry. Every activity measured for YqhD reduces aldehydes
   to alcohols with NADPH. It reduces acetaldehyde and propanal, the substrates of these
-  two reactions, to ethanol and 1-propanol [PMID:18211903 "Purified YqhD catalyzes the in
-  vitro reduction of acetaldehyde, malondialdehyde, propanaldehyde, butanaldehyde, and
-  acrolein in a NADPH-dependent reaction."]. The review literature describes it the same
-  way [PMID:20924577 "YqhD has reductase activity for a broad range of short-chain
-  aldehydes"]. I found no report of YqhD oxidising an aldehyde to an acid.
+  two reactions, to ethanol and 1-propanol [source: PMID:18211903 "Purified YqhD catalyzes the in vitro reduction of acetaldehyde, malondialdehyde, propanaldehyde, butanaldehyde, and acrolein in a NADPH-dependent reaction."]. The review literature describes it the same
+  way [source: PMID:20924577 "YqhD has reductase activity for a broad range of short-chain aldehydes"]. I found no report of YqhD oxidising an aldehyde to an acid.
 - The only oxidative activity ever reported is alcohol to aldehyde, the reverse of its
   reductase reaction, and it is weak or absent. Sulzenbacher et al. measured
-  NADP+-dependent alcohol oxidation [PMID:15327949 "a result confirmed by activity
-  measurements with several alcohols"]. UniProt's curated note records the low affinity
-  [file:ECOLI/yqhD/yqhD-uniprot.txt "but the affinity for the substrates is poor,
-  suggesting that these compounds are not the physiological substrates"]. Perez et al.
-  found none [file:ECOLI/yqhD/yqhD-uniprot.txt "Perez et al. did not detect dehydrogenase
-  activity with short and medium chain alcohols such as methanol, ethanol, propanol,
-  butanol or isopropanol"]. This weak alcohol-oxidising activity still does not support
+  NADP+-dependent alcohol oxidation [source: PMID:15327949 "a result confirmed by activity measurements with several alcohols"]. UniProt's curated note records the low affinity
+  [source: file:ECOLI/yqhD/yqhD-uniprot.txt "but the affinity for the substrates is poor, suggesting that these compounds are not the physiological substrates"]. Perez et al.
+  found none [source: file:ECOLI/yqhD/yqhD-uniprot.txt "Perez et al. did not detect dehydrogenase activity with short and medium chain alcohols such as methanol, ethanol, propanol, butanol or isopropanol"]. This weak alcohol-oxidising activity still does not support
   ALDD2y or ALDD3y, which oxidise an aldehyde to an acid.
 - Acetaldehyde is a poor substrate even in the reductive direction (UniProt records
   KM = 28.47 mM for acetaldehyde from PMID:18211903, compared with 0.67 mM for butanal).
 - 13PPDH2 (3-hydroxypropanal + NADPH -> 1,3-propanediol) is supported. YqhD is the standard
-  3-HPA reductase in engineered 1,3-propanediol production [PMID:19139229 "encodes the
-  1,3-propanediol oxidoreductase isoenzyme YqhD"]; [PMID:20499228 "NADPH participation in
-  transforming 3-HPA to 1,3-PD"]; [PMID:33430436 "Later studies characterized this enzyme
-  as a NADPH-dependent aldehyde reductase with a broad range of substrates, such as
-  3-hydroxypropionaldehyde"]. This evidence comes from engineering studies and reviews.
+  3-HPA reductase in engineered 1,3-propanediol production [source: PMID:19139229 "encodes the 1,3-propanediol oxidoreductase isoenzyme YqhD"]; [source: PMID:20499228 "NADPH participation in transforming 3-HPA to 1,3-PD"]; [source: PMID:33430436 "Later studies characterized this enzyme as a NADPH-dependent aldehyde reductase with a broad range of substrates, such as 3-hydroxypropionaldehyde"]. This evidence comes from engineering studies and reviews.
   The primary kinetic paper on 3-HPA cited by PMID:34248896 ("Li et al., 2008") was not
   located in PubMed or cached. Native E. coli K-12 does not make 3-HPA from glycerol, since
   it lacks glycerol dehydratase, so the reaction is correct but likely not physiological

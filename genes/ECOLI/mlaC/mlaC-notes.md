@@ -6,10 +6,10 @@
   generated; review based on cached primary literature and UniProt.
 
 ## Literature summary
-- Founding Mla paper (mlaC mutants accumulate outer-leaflet PL) [PMID:19383799 "We propose that the Mla pathway constitutes a bacterial intermembrane PL trafficking system."]
-- 1.5 Å crystal structure with diacyl lipid in hydrophobic pocket; binds MlaFEDB, MlaD, MlaA-OmpF [PMID:28388411 "The two acyl chains of the lipid insert snugly into the protein core where they are protected from solvent"].
-- MlaD spontaneously transfers PLs to MlaC (higher affinity in MlaC) [PMID:30284446 "we demonstrated using purified proteins that MlaD spontaneously transfers PLs to MlaC"].
-- Point-to-point [14C]-PL transfer between MlaC and MlaFEDB nanodiscs; ATP drives net retrograde transfer [PMID:34873038 "Therefore, we have shown that PLs equilibrate between MlaC and MlaFEDB, and ATP hydrolysis drives overall transport in the retrograde direction."]
+- Founding Mla paper (mlaC mutants accumulate outer-leaflet PL) [source: PMID:19383799 "We propose that the Mla pathway constitutes a bacterial intermembrane PL trafficking system."]
+- 1.5 Å crystal structure with diacyl lipid in hydrophobic pocket; binds MlaFEDB, MlaD, MlaA-OmpF [source: PMID:28388411 "The two acyl chains of the lipid insert snugly into the protein core where they are protected from solvent"].
+- MlaD spontaneously transfers PLs to MlaC (higher affinity in MlaC) [source: PMID:30284446 "we demonstrated using purified proteins that MlaD spontaneously transfers PLs to MlaC"].
+- Point-to-point [14C]-PL transfer between MlaC and MlaFEDB nanodiscs; ATP drives net retrograde transfer [source: PMID:34873038 "Therefore, we have shown that PLs equilibrate between MlaC and MlaFEDB, and ATP hydrolysis drives overall transport in the retrograde direction."]
 - Apo-MlaC structure, pivoting beta-sheet; authors argued for anterograde export (disputed) [PMID:31235958].
 - MlaC-MlaD cryo-EM at 1:6 and 2:6 stoichiometry [PMID:39080293].
 - MlaC docks at MlaA periplasmic base [PMID:38092770].

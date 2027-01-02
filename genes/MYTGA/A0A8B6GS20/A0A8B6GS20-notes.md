@@ -8,7 +8,7 @@ ProtNLM2 output was not consulted.
 - 607 aa TrEMBL entry, PE 3, from a WGS assembly (EMBL VDI68180.1). Only residues 362-588
   align to human MTMR9 Q96QG7 (residues 313-542; 41% of MTMR9, 60.4% identity). The PH-GRAM
   domain and the N-terminal half of the phosphatase-like domain are missing.
-  [file:MYTGA/A0A8B6GS20/A0A8B6GS20-bioinformatics/RESULTS-rereview.md "A0A8B6GS20 (ORF MGAL_10B089004) is a partial MTMR9 gene model."]
+  [source: file:MYTGA/A0A8B6GS20/A0A8B6GS20-bioinformatics/RESULTS-rereview.md "A0A8B6GS20 (ORF MGAL_10B089004) is a partial MTMR9 gene model."]
 - Residues 1-361 are three D8C_UMOD-type repeats (starting at 2, 174 and 272; Pfam
   PF23283 x2), an extracellular-protein module unrelated to myotubularins. This looks like a
   gene-model fusion.
@@ -33,13 +33,8 @@ ProtNLM2 output was not consulted.
 
 ### Literature
 - Human: MTMR9 dimerises with MTMR6/7/8, increases their activity and sets substrate
-  preference; the MTMR8/R9 complex inhibits autophagy [PMID:22647598 "Complex formation between the
-  active myotubularins and MTMR9 increases their catalytic activity and alters
-  their substrate specificity"]. MTMR9 also stabilises MTMR6 [PMID:19038970].
-- Worm: [PMID:14565969 "We demonstrate that MTM-6 and MTM-9 function as part of a complex to
-  regulate an endocytic pathway that involves the Arf6 GTPase"]; [PMID:21076391 "MTM-6 and MTM-9
-  are myotubularin lipid phosphatases that function as a complex to
-  dephosphorylate phosphatidylinositol-3-phosphate"].
+  preference; the MTMR8/R9 complex inhibits autophagy [source: PMID:22647598 "Complex formation between the active myotubularins and MTMR9 increases their catalytic activity and alters their substrate specificity"]. MTMR9 also stabilises MTMR6 [PMID:19038970].
+- Worm: [source: PMID:14565969 "We demonstrate that MTM-6 and MTM-9 function as part of a complex to regulate an endocytic pathway that involves the Arf6 GTPase"]; [source: PMID:21076391 "MTM-6 and MTM-9 are myotubularin lipid phosphatases that function as a complex to dephosphorylate phosphatidylinositol-3-phosphate"].
 
 ### Decisions (changes from the earlier draft)
 - cytoplasm: ACCEPT (unchanged), with a gene-model caveat.

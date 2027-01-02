@@ -19,20 +19,20 @@ quota). No deep-research file was produced; this review uses the cached primary 
 
 - Identification; dual membership of SAGA and Sac3-Thp1 (TREX-2); concentrated at nuclear
   pores; required for transcription regulation and mRNA export
-  [PMID:14718168 "Sus1 is a nuclear protein with a concentration at the nuclear pores."]
-  [PMID:14718168 "mRNA export is impaired in sus1 mutants"].
+  [source: PMID:14718168 "Sus1 is a nuclear protein with a concentration at the nuclear pores."]
+  [source: PMID:14718168 "mRNA export is impaired in sus1 mutants"].
 - TREX-2: the Sac3 CID helix recruits Sus1 and Cdc31 [PMID:15311284]; crystal structure of
   Sac3CID:Sus1(x2):Cdc31; Sus1 required for NPC targeting of the CID
-  [PMID:19328066 "Moreover, the CID motif is targeted to NPCs, and Sus1 is necessary for this targeting."].
+  [source: PMID:19328066 "Moreover, the CID motif is targeted to NPCs, and Sus1 is necessary for this targeting."].
 - Gene gating: Sus1, Ada2 and Sac3 confine activated GAL genes to the nuclear envelope
   [PMID:16760982]; Sus1-Sac3-Thp1 needed for post-transcriptional tethering of genes and
   mRNA dots [PMID:18003937].
 - DUB module: Sus1 binds SAGA via Ubp8/Sgf11 and is required for H2B deubiquitination
-  [PMID:16855026 "We demonstrate that Sus1 is involved in the SAGA-dependent histone H2B deubiquitinylation and maintenance of normal H3 methylation levels."];
+  [source: PMID:16855026 "We demonstrate that Sus1 is involved in the SAGA-dependent histone H2B deubiquitinylation and maintenance of normal H3 methylation levels."];
   Ubp8 activation needs Sgf73-ZnF and Sgf11-Sus1 [PMID:18488019]; crystal structures show
   Sus1 clamping the Sgf11 N-terminal helix onto the Ubp8 ZnF-UBP domain [PMID:20434206,
   PMID:20395473, PMID:20007317]; all four subunits required for active complex
-  [PMID:20395473 "active complex formation requires the presence of all four DUBm subunits"].
+  [source: PMID:20395473 "active complex formation requires the presence of all four DUBm subunits"].
   Sus1 is noncatalytic: it is an activating/assembly subunit, not the DUB itself.
 - Separation-of-function alleles sus1-10/-12 (lose TREX-2, keep SAGA) and sus1-11 (lose both)
   [PMID:19269973].

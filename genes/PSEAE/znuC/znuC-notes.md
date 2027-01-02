@@ -29,25 +29,16 @@ search and from the cached publications.
 ### What PMID:24086521 (the seed reference) shows
 
 - The paper's subject is the regulator: Np20/PA5499 is the *P. aeruginosa* Zur
-  [PMID:24086521 "ZurPA is zinc responsive and represses transcription of both
-  znuA and the zur-znuC-znuB operon in a zinc dependent manner"], shown by
+  [source: PMID:24086521 "ZurPA is zinc responsive and represses transcription of both znuA and the zur-znuC-znuB operon in a zinc dependent manner"], shown by
   promoter fusions, real-time RT-PCR and EMSA with the zinc chelator TPEN.
-- znuC is in that operon [PMID:24086521 "Using reverse transcription-PCR, we
-  found that primers designed to span the intergenic regions between zur and the
-  znuC homolog, as well as znuC and znuB homolog each generated a PCR product"].
+- znuC is in that operon [source: PMID:24086521 "Using reverse transcription-PCR, we found that primers designed to span the intergenic regions between zur and the znuC homolog, as well as znuC and znuB homolog each generated a PCR product"].
 - The evidence that touches znuC itself is a growth phenotype
-  [PMID:24086521 "Putative znuA, znuB, and znuC genes are required for wild-type
-  level growth in low zinc conditions"], obtained in chelated medium
-  [PMID:24086521 "the inability to express the putative znuA, znuB, or znuC
-  genes resulted in decreased growth at 18 hours as compared wild-type strain
-  PAO1 when the strains were grown in LB media supplemented with 0.5 mM EDTA"],
+  [source: PMID:24086521 "Putative znuA, znuB, and znuC genes are required for wild-type level growth in low zinc conditions"], obtained in chelated medium
+  [source: PMID:24086521 "the inability to express the putative znuA, znuB, or znuC genes resulted in decreased growth at 18 hours as compared wild-type strain PAO1 when the strains were grown in LB media supplemented with 0.5 mM EDTA"],
   with the deletions not causing a general growth defect in plain LB.
 - The identification rests on sequence identity with the characterized E. coli
-  system [PMID:24086521 "coli znuC (61% identity) and znuB (60% identity)"] and
-  on the known architecture [PMID:24086521 "First identified in Escherichia
-  coli, this ABC-type transport system is comprised of a zinc-binding
-  periplasmic protein (ZnuA), an inner membrane permease (ZnuB), and an ATPase
-  (ZnuC)"].
+  system [source: PMID:24086521 "coli znuC (61% identity) and znuB (60% identity)"] and
+  on the known architecture [source: PMID:24086521 "First identified in Escherichia coli, this ABC-type transport system is comprised of a zinc-binding periplasmic protein (ZnuA), an inner membrane permease (ZnuB), and an ATPase (ZnuC)"].
 - So the paper supports znuC being required for growth under metal limitation,
   i.e. for zinc import. It does not show that ZnuC *responds* to zinc: the
   zinc-sensing step in this very paper is Zur's, and ZnuC is the thing Zur

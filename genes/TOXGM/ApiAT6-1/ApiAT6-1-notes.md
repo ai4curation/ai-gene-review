@@ -9,30 +9,18 @@ available through the local deep-research wrapper. The target is UniProt
 - Parker et al. 2019 placed TgApiAT6-1 in the newly renamed Apicomplexan Amino
   acid Transporter family, detected HA-tagged TgApiAT6-1 in tachyzoites, and
   reported TgApiAT6-1 at the parasite periphery with the plasma-membrane marker
-  P30 [PMID:30742695 The tyrosine transporter of Toxoplasma gondii is a member
-  of the newly defined apicomplexan amino acid transporter (ApiAT) family,
-  "IFAs demonstrated that TgApiAT2, TgApiAT3-1, TgApiAT3-2, TgApiAT3-3,
-  TgApiAT5-3, TgApiAT6-1 (as reported previously; [23]), and TgApiAT6-3
-  localized to parasite periphery, overlapping with the plasma membrane marker
-  P30"].
+  P30 [source: PMID:30742695 "IFAs demonstrated that TgApiAT2, TgApiAT3-1, TgApiAT3-2, TgApiAT3-3, TgApiAT5-3, TgApiAT6-1 (as reported previously; [23]), and TgApiAT6-3 localized to parasite periphery, overlapping with the plasma membrane marker P30"] (The tyrosine transporter of Toxoplasma gondii is a member of the newly defined apicomplexan amino acid transporter (ApiAT) family).
 - The same 2019 family paper could not recover TgApiAT6-1 frameshift
   disruptions despite guide activity at the locus, suggesting an essential
   tachyzoite-growth role later confirmed by conditional depletion
-  [PMID:30742695 "We were unable to generate frameshift mutations in
-  TgApiAT6-1 after screening 12 clones from three separate transfections of a
-  guide RNA targeting the TgApiAT6-1 locus"].
+  [source: PMID:30742695 "We were unable to generate frameshift mutations in TgApiAT6-1 after screening 12 clones from three separate transfections of a guide RNA targeting the TgApiAT6-1 locus"].
 - Fairweather et al. 2021 identified TgApiAT6-1 as the general cationic
   amino-acid transporter that explains ApiAT1-independent uptake, with
   high-affinity L-lysine uptake and lower-affinity L-arginine uptake in
-  Xenopus oocytes [PMID:34432856 Coordinated action of multiple transporters in
-  the acquisition of essential cationic amino acids by the intracellular
-  parasite Toxoplasma gondii, "TgApiAT6-1 is a general cationic amino acid
-  transporter that mediates both the high-affinity uptake of lysine and the
-  low-affinity uptake of arginine"].
+  Xenopus oocytes [source: PMID:34432856 "TgApiAT6-1 is a general cationic amino acid transporter that mediates both the high-affinity uptake of lysine and the low-affinity uptake of arginine"] (Coordinated action of multiple transporters in the acquisition of essential cationic amino acids by the intracellular parasite Toxoplasma gondii).
 - In parasite uptake assays, conditional TgApiAT6-1 knockdown reduced
   L-lysine and L-arginine uptake without impairing 2-deoxyglucose uptake or
-  ATc-treated wild-type controls [PMID:34432856 "These data are consistent
-  with TgApiAT6-1 mediating the uptake of both Lys and Arg into the parasite"].
+  ATc-treated wild-type controls [source: PMID:34432856 "These data are consistent with TgApiAT6-1 mediating the uptake of both Lys and Arg into the parasite"].
 - Fairweather et al. also detected transport of methionine, leucine and other
   neutral amino acids in TgApiAT6-1-expressing oocytes at high concentration,
   but knockdown in parasites specifically reduced lysine among the 17 amino
@@ -41,9 +29,7 @@ available through the local deep-research wrapper. The target is UniProt
 - Rajendran et al. 2021 used the rTgApiAT6-1 strain to show that
   TgApiAT6-1-dependent arginine uptake modulates TgApiAT1 expression, while
   TgApiAT6-1 abundance itself does not change across the Arg/Lys concentrations
-  tested [PMID:34352043 Substrate-mediated regulation of the arginine
-  transporter of Toxoplasma gondii, "TgApiAT6-1-HA3 did not differ in any of
-  the Arg or Lys concentrations tested"].
+  tested [source: PMID:34352043 "TgApiAT6-1-HA3 did not differ in any of the Arg or Lys concentrations tested"] (Substrate-mediated regulation of the arginine transporter of Toxoplasma gondii).
 
 ## Annotation decisions
 

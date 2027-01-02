@@ -14,7 +14,7 @@ Session: initial review of fath-1 (C25A1.5, Q9XVS0, unreviewed TrEMBL).
 ## Decisions
 - GO:0080132 fatty acid 2-hydroxylase activity (IBA, IEA): ACCEPT. Family (PIRSF005149/IPR014430),
   conserved His di-metal centre and cyt b5 domain; worm in vivo complementation by (R)- but not (S)-2-OH
-  fatty acid [PMID:30184537 "The results showed that (R)-2-OH FA supplement nicely rescued the growth defect caused by fath-1 RNAi, while (S)-2-OH FA did not"].
+  fatty acid [source: PMID:30184537 "The results showed that (R)-2-OH FA supplement nicely rescued the growth defect caused by fath-1 RNAi, while (S)-2-OH FA did not"].
   Not refined to GO:0120520 free fatty acid 2-hydroxylase activity: substrate form not tested in worm (raised as a question).
 - GO:0046513 ceramide biosynthetic process (IBA): ACCEPT. FATH-1 performs the 2-hydroxylation step that generates
   the 2-hydroxy acyl chain of ceramides; worm GlcCer is invariably hydroxylated [PMID:21926990].

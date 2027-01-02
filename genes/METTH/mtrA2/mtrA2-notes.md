@@ -27,8 +27,7 @@
   segments".
 - The M. fervidus cytoplasmic homologue binds cobalamin tightly after refolding
   and its crystal structure shows base-off/His-on binding through His84
-  [PMID:27324530 "The tight binding of cobalamin to the MtrA homologue was
-  verified by gel filtration"]. Wagner et al. used the homologue only as a
+  [source: PMID:27324530 "The tight binding of cobalamin to the MtrA homologue was verified by gel filtration"]. Wagner et al. used the homologue only as a
   crystallisation model of MtrA; they report no physiological role,
   expression data or partner for any cytoplasmic homologue.
 

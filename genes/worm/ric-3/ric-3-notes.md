@@ -15,15 +15,10 @@
   slice.
 - RIC-3 is an ER-membrane nicotinic acetylcholine receptor maturation factor.
   Halevi et al. showed that RIC-3 is "specifically required for the maturation
-  of acetylcholine receptors" [PMID:11867529, "Together, these data suggest
-  that RIC-3 is specifically required for the maturation of acetylcholine
-  receptors"]. Ben-Ami et al. then localized the key DEG-3/DES-2 determinant
-  to RIC-3's transmembrane domains [PMID:15932871, "the effects of RIC-3 on
-  functional expression and on receptor properties are mediated by the
-  transmembrane domains"], and Cohen Ben-Ami et al. mapped conserved
+  of acetylcholine receptors" [source: PMID:11867529 "Together, these data suggest that RIC-3 is specifically required for the maturation of acetylcholine receptors"]. Ben-Ami et al. then localized the key DEG-3/DES-2 determinant
+  to RIC-3's transmembrane domains [source: PMID:15932871 "the effects of RIC-3 on functional expression and on receptor properties are mediated by the transmembrane domains"], and Cohen Ben-Ami et al. mapped conserved
   second-transmembrane residues needed for interactions with DEG-3/DES-2 and
-  ACR-16 [PMID:19899809, "conserved residues in the second RIC-3
-  transmembrane domain are needed for its interactions"].
+  ACR-16 [source: PMID:19899809 "conserved residues in the second RIC-3 transmembrane domain are needed for its interactions"].
 - The positive cholinergic-transmission and protein-localization rows are
   both treated as core outputs of the same ER activity: ric-3 mutants retain
   DEG-3 in cell bodies rather than processes, and a separate live-labeling
@@ -33,9 +28,7 @@
   reconstitution paper showed that ric-3; acr-2(n2420gf) double mutants have a
   dramatically lower convulsion frequency, and that adding `acr-3` to the
   `acr-2`, `acr-12`, `unc-38`, `unc-63`, `unc-50`, `unc-74`, `ric-3` oocyte
-  injection mix gave robust acetylcholine-gated current [PMID:20027209, "When
-  the acr-3 cRNA was added to the previous injection mix, robust expression of
-  an acetylcholine-gated ion channel was observed"].
+  injection mix gave robust acetylcholine-gated current [source: PMID:20027209 "When the acr-3 cRNA was added to the previous injection mix, robust expression of an acetylcholine-gated ion channel was observed"].
 - The direct `GO:0043005 neuron projection` row was kept as non-core after
   refreshing Halevi et al. to full text: functional RIC-3::GFP is strongest in
   neuronal somata, but weak signal is also visible in the ventral cord and

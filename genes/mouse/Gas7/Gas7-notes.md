@@ -38,19 +38,19 @@ UniProt record and the PANTHER/PAINT files.
 
 - Neurite outgrowth: antisense knockdown in embryonic mouse cerebellar cultures
   reduces neurite formation by Purkinje cells; overexpression in Neuro-2a promotes
-  neurite-like outgrowth [PMID:9736752 "Interference with GAS7 production in cultured embryonic cerebellar cells by gas7 -specific antisense oligonucleotides inhibits the neurite formation normally observed during development of these neurons."].
+  neurite-like outgrowth [source: PMID:9736752 "Interference with GAS7 production in cultured embryonic cerebellar cells by gas7 -specific antisense oligonucleotides inhibits the neurite formation normally observed during development of these neurons."].
 - Actin: Gas7 binds F-actin directly (C-terminal region), promotes actin assembly and
   cross-links filaments; localizes with microfilaments in ruffles of NIH3T3
-  [PMID:11795944 "direct binding of purified His-Gas7 to actin also was demonstrated and shown to be mediated by the Gas7 C-terminal domain"]. Abstract only.
+  [source: PMID:11795944 "direct binding of purified His-Gas7 to actin also was demonstrated and shown to be mediated by the Gas7 C-terminal domain"]. Abstract only.
 - N-WASP/Arp2/3: Gas7 WW domain binds N-WASP proline-rich region; Gas7 stimulates
   N-WASP/Arp2/3 actin polymerization in pyrene assays; co-localizes with N-WASP in
   growth-cone filopodia of mouse hippocampal neurons; interaction required for
-  neurite outgrowth [PMID:20150425 "The in vitro actin polymerization assay showed clearly that Gas7 induces actin polymerization, and therefore, the subsequent extension of membrane protrusions through an N-WASP-Arp2/3-mediated pathway."].
+  neurite outgrowth [source: PMID:20150425 "The in vitro actin polymerization assay showed clearly that Gas7 induces actin polymerization, and therefore, the subsequent extension of membrane protrusions through an N-WASP-Arp2/3-mediated pathway."].
 - Phagocytosis: endogenous GAS7b in mouse RAW264.7 macrophages localizes to
   phagocytic cups with actin; knockout reduces zymosan and IgG-bead uptake and
   lamellipodia; rescue requires the membrane-binding loops, oligomerisation and
   WW domain. Crystal structure of the mouse F-BAR (PDB 6IKN/6IKO) shows a flat
-  sheet-forming assembly; binds PS-containing liposomes [PMID:31628328 "the two-dimensional sheet-like assembly of Growth Arrest-Specific 7 (GAS7) plays a critical role in phagocytic cup formation in macrophages"].
+  sheet-forming assembly; binds PS-containing liposomes [source: PMID:31628328 "the two-dimensional sheet-like assembly of Growth Arrest-Specific 7 (GAS7) plays a critical role in phagocytic cup formation in macrophages"].
 - PC12 differentiation: overexpression potentiates NGF-induced differentiation of rat
   PC12 cells; not neuroprotective [PMID:15725398]. Abstract only; acts-upstream
   phenotype, kept as non-core.

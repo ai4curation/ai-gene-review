@@ -3,10 +3,10 @@
 LipA/Q88DM5 is the 338-amino-acid radical-SAM lipoate synthase. UniProt records
 the direct reaction as insertion of sulfur atoms into an octanoyl group already
 attached to a lipoyl domain
-[file:PSEPK/lipA/lipA-uniprot.txt, "CC   -!- FUNCTION: Catalyzes the radical-mediated insertion of two sulfur atoms"].
+[source: file:PSEPK/lipA/lipA-uniprot.txt "FUNCTION: Catalyzes the radical-mediated insertion of two sulfur atoms"].
 The record contains the LipA-specific and radical-SAM domains
-[file:PSEPK/lipA/lipA-uniprot.txt, "DR   InterPro; IPR003698; Lipoyl_synth."]
-[file:PSEPK/lipA/lipA-uniprot.txt, "DR   InterPro; IPR007197; rSAM."].
+[source: file:PSEPK/lipA/lipA-uniprot.txt "InterPro; IPR003698; Lipoyl_synth."]
+[source: file:PSEPK/lipA/lipA-uniprot.txt "InterPro; IPR007197; rSAM."].
 
 For module boundaries, LipA is the second endogenous protein-lipoylation step:
 LipB first transfers octanoyl from octanoyl-ACP to the target lipoyl-domain

@@ -31,11 +31,8 @@ broader term GO:0022857 transmembrane transporter activity). Rhea gives no EC
 number for it.
 
 **Backer choice.** The CHRNA7 UniProt entry carries the reaction with
-experimental evidence [file:human/CHRNA7/CHRNA7-uniprot.txt
-"Reaction=NH4(+)(in) = NH4(+)(out); Xref=Rhea:RHEA:28747"; ECO:0000269,
-PubMed:33735609]. The paper measured reversal potentials for a size series of
-organic cations [PMID:33735609 "we measured IV relationships for both WT and
-the E97A mutant for a series of organic cations that varied in size"]; the
+experimental evidence [source: file:human/CHRNA7/CHRNA7-uniprot.txt "Reaction=NH4(+)(in) = NH4(+)(out); Xref=Rhea:RHEA:28747"] (ECO:0000269, PubMed:33735609). The paper measured reversal potentials for a size series of
+organic cations [source: PMID:33735609 "we measured IV relationships for both WT and the E97A mutant for a series of organic cations that varied in size"]; the
 cached main text does not name NH4+, so the NH4+ value rests on UniProt's
 reading of Figure S7. Other candidates: CNGA3 carries the line only by
 similarity (ECO:0000250); CNGB3 carries it by ECO:0000269 (PubMed:12815043,
@@ -52,7 +49,7 @@ Q9H310 (ECO:0000269, PubMed:15284342), RHAG Q02094 (ECO:0000269,
 PubMed:15856280). No review exists for any of them in this repository, and a
 term-backing batch is not the place to write a full new review, so the
 Rh paper is cited in the proposal as evidence that the term is needed
-[PMID:11062476 "RhAG and RhGK also promote ammonium export"]. RHCG is the
+[source: PMID:11062476 "RhAG and RhGK also promote ammonium export"]. RHCG is the
 natural future backer and annotation target.
 
 **Design decision (shared with SLC1A4 thiocyanate and PTCH1 cholesterol).**
@@ -87,6 +84,7 @@ reactions differ, so it is not an exact match.
 | MF names matching `ammoni.*(transport\|channel)` | GO:0008519 ammonium channel activity, GO:0015200 / GO:0015264 methylammonium, GO:0036081 ammonia-gated channel, quaternary ammonium terms, obsolete secondary-active terms |
 | Positive control `^name: methylammonium transmembrane transporter activity$` | 1 hit (GO:0015200), so the query form works |
 | Positive control `RHEA:29463` | 3 hits (GO:0005267, GO:0015079, GO:0022819) |
+| `^id: GO:0008519$` stanza | `alt_id: GO:0015251` and `alt_id: GO:0051739`, the two secondary ids named in the ammonium term request as candidates to revive |
 
 Parent GO:0022857 checked in the snapshot: is_a chain GO:0005215 transporter
 activity, GO:0003674 molecular_function; part_of GO:0055085 transmembrane

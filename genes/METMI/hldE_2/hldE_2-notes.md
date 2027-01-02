@@ -29,8 +29,7 @@ for the molecular function this review already argued.
 - **Basis**: InterPro IPR011913 RfaE domain I, together with the strongest grounding of the four: the 306-residue sequence is identical over its whole length to the translation of GenBank PP708527.1, the deposited HldA_MM construct from DSM 2067 cited to PMID:39116220. Genome context corroborates the step, since the four DSM2067
   loci MMJJ_17670, 17680, 17690 and 17700 are consecutive and their GmhB, RfaE domain
   I, RfaE domain II and GmhA classifications make a complete four-step ensemble
-  [file:METMI/hldE_2/hldE_2-bioinformatics/RESULTS.md, "Their GmhB, RfaE domain I,
-  RfaE domain II and GmhA classifications identify a complete four-step ensemble."].
+  [source: file:METMI/hldE_2/hldE_2-bioinformatics/RESULTS.md "Their GmhB, RfaE domain I, RfaE domain II and GmhA classifications identify a complete four-step ensemble."].
 
 Three restraints were kept deliberately. No experimental code is claimed, because the
 published reconstitution in PMID:39116220 was ensemble-level in an engineered host and

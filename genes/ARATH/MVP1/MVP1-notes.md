@@ -5,7 +5,7 @@
 - Full text read: PMID:23155454 (Nakano 2012), PMID:19880612 (Agee 2010). Abstract only: PMID:20626647, PMID:24330158, PMID:35147444.
 
 ## Decisions
-- Lipase/esterase: experimentally absent [PMID:19880612 "MVP1 does not act as a lipase or esterase"]; NOT lipase IBA accepted; InterPro2GO hydrolase-on-ester-bonds IEA removed (pseudoenzyme over-propagation) with source defect.
+- Lipase/esterase: experimentally absent [source: PMID:19880612 "MVP1 does not act as a lipase or esterase"]; NOT lipase IBA accepted; InterPro2GO hydrolase-on-ester-bonds IEA removed (pseudoenzyme over-propagation) with source defect.
 - UniProt MUTAGEN G59S says "Restored lipase activity", but PMID:23155454 only introduced the catalytic residue and tested complementation ("regardless of whether it has enzymatic activity"); no activity assay is reported. Recorded as a CHECK source defect against UniProt.
 - Chloroplast ISM (AtSubP): contradicted by signal peptide and experimental ER/vacuole localization; removed.
 - Tonoplast IDA (Agee, transvacuolar strand GFP): Nakano shows lumen; no TM segment. Marked over-annotated.

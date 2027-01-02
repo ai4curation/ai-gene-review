@@ -10,19 +10,13 @@ other seeds.
 
 - P. aeruginosa has two alanine racemases, biosynthetic Alr (PA4930) and
   catabolic DadX (PA5302). Both were cloned, shown to complement E. coli
-  D-alanine auxotrophs, purified and characterised [PMID:10977898 "The dadX(PA)
-  and alr(PA) genes have been sequenced, overexpressed, and their activity was
-  demonstrated by complementing d-alanine auxotrophs of Escherichia coli."].
+  D-alanine auxotrophs, purified and characterised [source: PMID:10977898 "The dadX(PA) and alr(PA) genes have been sequenced, overexpressed, and their activity was demonstrated by complementing d-alanine auxotrophs of Escherichia coli."].
   UniProt records Km 1.1 mM for both enantiomers and Vmax 40-44 umol/min/mg from
   this paper.
 - Crystal structure of Alr (PDB 6A2F): conserved homodimer, guest D-lysine in the
-  active site [PMID:29964014 "Here we report the crystal structure of
-  biosynthetic alanine racemase (Alr) from a pathogenic bacteria Pseudomonas
-  aeruginosa PAO1."]. (PMID:14674749 is the DadX structure, not Alr.)
+  active site [source: PMID:29964014 "Here we report the crystal structure of biosynthetic alanine racemase (Alr) from a pathogenic bacteria Pseudomonas aeruginosa PAO1."]. (PMID:14674749 is the DadX structure, not Alr.)
 - Monomer-dimer equilibrium and Vmax were compared for seven bacterial alanine
-  racemases including P. aeruginosa enzymes [PMID:20971724 "In both biosynthetic
-  and catabolic alanine racemases, association constants for dimerization were
-  high for the enzymes with high V(max) values."].
+  racemases including P. aeruginosa enzymes [source: PMID:20971724 "In both biosynthetic and catabolic alanine racemases, association constants for dimerization were high for the enzymes with high V(max) values."].
 
 ## PseudoCAP IBA-seed assessment
 

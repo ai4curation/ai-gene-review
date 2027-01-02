@@ -5,10 +5,8 @@ publications and the UniProt record.
 
 - pyrH encodes UMP kinase; it is identical to smbA and belongs to the aspartokinase
   (amino-acid kinase) family, not to the adenylate-kinase-fold NMP kinases
-  [PMID:7711027 "The bacterial UMP-kinase did not display significant sequence similarity to known
-  nucleoside monophosphate kinases"].
-- Homohexamer; GTP is an allosteric activator and UTP an inhibitor [PMID:7711027 "The protein consists
-  of six identical subunits"].
+  [source: PMID:7711027 "The bacterial UMP-kinase did not display significant sequence similarity to known nucleoside monophosphate kinases"].
+- Homohexamer; GTP is an allosteric activator and UTP an inhibitor [source: PMID:7711027 "The protein consists of six identical subunits"].
 - In Gram-negative UMP kinases GTP mainly reverses inhibition by excess UMP, and UTP binds a site
   overlapping the catalytic centre (PMID:17210578).
 - Localization: diffuse cytoplasmic plus membrane-proximal foci (PMID:17272300); cytosol in

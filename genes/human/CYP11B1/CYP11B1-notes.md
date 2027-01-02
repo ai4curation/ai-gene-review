@@ -9,7 +9,7 @@
 ## Core catalytic function
 - Catalyses the FINAL step of cortisol (glucocorticoid) synthesis: 11beta-hydroxylation of
   11-deoxycortisol -> cortisol, and 11-deoxycorticosterone (21-hydroxyprogesterone) ->
-  corticosterone. [file:human/CYP11B1/CYP11B1-uniprot.txt "11beta position, yielding cortisol or corticosterone, respectively"]
+  corticosterone. [source: file:human/CYP11B1/CYP11B1-uniprot.txt "11beta position, yielding cortisol or corticosterone, respectively"]
 - Uses the mitochondrial adrenodoxin electron-transfer system: NADPH -> FDXR
   (adrenodoxin/ferredoxin reductase, FAD) -> FDX1/FDX2 ([2Fe-2S] adrenodoxin/ferredoxin)
   -> CYP11B1. [PMID:18215163 abstract; UniProt FUNCTION]
@@ -21,24 +21,23 @@
   testosterone -> 11beta,17beta-diOH-androstenedione) — secondary androgen-pathway role.
 
 ## Relationship to CYP11B2 (aldosterone synthase)
-- CYP11B1 and CYP11B2 are >93% identical at the protein level. [PMID:15026188 "their primary structure is 93% identical"; PMID:2256920 "93% identical"]
+- CYP11B1 and CYP11B2 are >93% identical at the protein level. [source: PMID:15026188 "their primary structure is 93% identical"] [source: PMID:2256920 "93% identical"]
 - CYP11B1 is the GLUCOCORTICOID-branch enzyme; CYP11B2 is the MINERALOCORTICOID/aldosterone-branch enzyme.
 - CYP11B1 has only weak 18-hydroxylase and NO 18-oxidase activity, so it CANNOT make aldosterone.
-  [file quote "Due to its lack of 18-oxidation activity, it is incapable of generating" aldosterone;
-   PMID:2256920 "P-450(11)beta substantially fails to catalyze the reaction to form aldosterone"]
+  [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Due to its lack of 18-oxidation activity, it is incapable of generating"] (aldosterone) [source: PMID:2256920 "P-450(11)beta substantially fails to catalyze the reaction to form aldosterone"]
 - Consequence for review: "aldosterone biosynthetic process" annotations on CYP11B1 are
   over-annotations (belongs to CYP11B2 / bovine CYP11B1 which is bifunctional). The IBA MF
   term "corticosterone 18-monooxygenase activity" reflects a weak residual activity; keep
   non-core.
 
 ## Localization
-- Mitochondrion inner membrane, peripheral membrane protein. [file "Mitochondrion inner membrane"]
+- Mitochondrion inner membrane, peripheral membrane protein. [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Mitochondrion inner membrane"]
 - HTP mitochondrial proteome (PMID:34800366) supports mitochondrial localization.
 - IC (PMID:8506298) and TAS (PMID:15026188, Reactome) support inner-membrane.
 
 ## Tissue / regulation
 - Expressed in zona fasciculata/reticularis of the adrenal cortex.
-  [file "Expressed in the zona fasciculata/reticularis of"]
+  [source: file:human/CYP11B1/CYP11B1-uniprot.txt "Expressed in the zona fasciculata/reticularis of"]
 - ACTH (peptide hormone) is the primary trophic/transcriptional stimulus -> supports
   "cellular response to peptide hormone stimulus".
 - NRSF/NRSE regulates CYP11B1 and CYP11B2 transcription; K+ and angiotensin II augment
@@ -49,7 +48,7 @@
 - 11beta-hydroxylase deficiency congenital adrenal hyperplasia = Adrenal hyperplasia 4
   (AH4, MIM:202010); second commonest form of CAH; hypertensive form from
   11-deoxycorticosterone (DOC) excess plus androgen excess/virilization.
-  [PMID:8506298 "second most common cause of congenital adrenal hyperplasia and results in a hypertensive form"]
+  [source: PMID:8506298 "second most common cause of congenital adrenal hyperplasia and results in a hypertensive form"]
 - Common CAH mutations cluster in exons 6-8 (e.g. R448H). [PMID:8506298; PMID:2022736]
 - Hyperaldosteronism familial type 1 (HALD1, glucocorticoid-remediable) arises from a
   CYP11B1/CYP11B2 chimeric gene (ACTH-driven CYP11B1 promoter + CYP11B2 coding).

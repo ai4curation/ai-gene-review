@@ -4,7 +4,7 @@
 
 - UniProt Q9DEN3 `FXD3B_XENLA`, gene symbol `foxd3-b`, *Xenopus laevis* (NCBITaxon:8355), 371 aa.
 - Xenbase cross-reference in the UniProt record:
-  [file:XENLA/foxd3-b/foxd3-b-uniprot.txt "DR   Xenbase; XB-GENE-6252892; foxd3.S."] — so this entry is the
+  [source: file:XENLA/foxd3-b/foxd3-b-uniprot.txt "Xenbase; XB-GENE-6252892; foxd3.S."] — so this entry is the
   **S-subgenome** homeolog.
 - The other homeolog is **foxd3-a** (Q9DEN4, `XB-GENE-865691`, `foxd3.L`), reviewed in `genes/XENLA/foxd3-a/`.
 - Note the suffix trap again: for foxd3 the `-b` entry is `.S`, while for pax3 and hes4 the `-b` entry is
@@ -49,32 +49,24 @@ a gene-level entity, is raised in `suggested_questions` and belongs in the list 
 
 - **GO:0014034 neural crest cell fate commitment (ISS) → ACCEPT.** Core. FoxD3 is expressed in presumptive
   crest from the late gastrula, is sufficient to induce crest markers
-  [PMID:11493569 "When overexpressed in the embryo and in ectodermal explants, FoxD3 induces expression of
-  neural crest markers."], and is required for crest determination
-  [PMID:11493569 "These data demonstrate that FoxD3 (or its closely related factor) is an essential upstream
-  regulator of neural crest determination."].
+  [source: PMID:11493569 "When overexpressed in the embryo and in ectodermal explants, FoxD3 induces expression of neural crest markers."], and is required for crest determination
+  [source: PMID:11493569 "These data demonstrate that FoxD3 (or its closely related factor) is an essential upstream regulator of neural crest determination."].
 - **GO:0045892 IDA → MODIFY** to GO:0000122. FoxD3 is a repressor
-  [PMID:11335115 "By injections of VP16 and engrailed fusions we can demonstrate that FoxD3 acts as a
-  negative transcriptional regulator"] of Pol II genes, including its own
-  [PMID:11335115 "FoxD3 also inhibits its own expression, thereby acting in a negative autoregulatory
-  loop."]; Pol II reporter repression is shown directly
-  [PMID:17138566 "The results indicate that FoxD3 recruitment of Groucho corepressors is essential for the
-  transcriptional repression"]. Same MODIFY as the three GO:0045892 rows on foxd3-a.
+  [source: PMID:11335115 "By injections of VP16 and engrailed fusions we can demonstrate that FoxD3 acts as a negative transcriptional regulator"] of Pol II genes, including its own
+  [source: PMID:11335115 "FoxD3 also inhibits its own expression, thereby acting in a negative autoregulatory loop."]; Pol II reporter repression is shown directly
+  [source: PMID:17138566 "The results indicate that FoxD3 recruitment of Groucho corepressors is essential for the transcriptional repression"]. Same MODIFY as the three GO:0045892 rows on foxd3-a.
 - **GO:0050768 negative regulation of neurogenesis (IMP) → MARK_AS_OVER_ANNOTATED.** A high-dose
-  gain-of-function phenotype [PMID:11335115 "Ectopic overexpression of FoxD3 leads to an enlargement of the
-  neural plate concomitant with a failure in neural crest formation"], indirect to FoxD3's actual work, and
+  gain-of-function phenotype [source: PMID:11335115 "Ectopic overexpression of FoxD3 leads to an enlargement of the neural plate concomitant with a failure in neural crest formation"], indirect to FoxD3's actual work, and
   contradicted in sign by GO:0050769 on the same entry. Not removed: the phenotype is real and the full text
   was not available. Same verdict as foxd3-a.
 - **GO:0050769 positive regulation of neurogenesis (ISS) → MARK_AS_OVER_ANNOTATED**, following the donor row.
 - **GO:0009653 and GO:0030154 (IBA + IEA) → KEEP_AS_NON_CORE.** True but family-generic; `cell
   differentiation` is a particularly weak descriptor for a factor that maintains progenitors and restrains
-  differentiation [PMID:21228004 "Foxd3 mediates a fate restriction choice for multipotent NC progenitors"].
+  differentiation [source: PMID:21228004 "Foxd3 mediates a fate restriction choice for multipotent NC progenitors"].
 - **The remaining IBA/IEA molecular-function and nucleus rows → ACCEPT.**
 - **NEW GO:0001227** (DNA-binding transcription repressor activity, Pol II-specific), IDA from
   PMID:17138566: Gal4-UAS reporter repression via the eh1/GEH Groucho-recruiting motif, with
-  [PMID:17138566 "No domains of FoxD3 were identified that were capable of activating reporter
-  transcription"], corroborated by [PMID:17092955 "Engrailed-FoxD3, but not VP16-FoxD3, was identical to
-  native FoxD3 in mesoderm-inducing activity"] and by the Gal4 assays of PMID:24252777. The same NEW row sits
+  [source: PMID:17138566 "No domains of FoxD3 were identified that were capable of activating reporter transcription"], corroborated by [source: PMID:17092955 "Engrailed-FoxD3, but not VP16-FoxD3, was identical to native FoxD3 in mesoderm-inducing activity"] and by the Gal4 assays of PMID:24252777. The same NEW row sits
   on foxd3-a. GO:0000981 is kept rather than replaced because zebrafish work suggests an earlier
   pioneer/activator phase.
 

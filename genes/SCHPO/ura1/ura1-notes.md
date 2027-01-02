@@ -3,9 +3,9 @@
 Naming trap: S. pombe ura1 = CAD-like GLNase/CPSase-ATCase (ortholog of S. cerevisiae URA2), NOT budding-yeast URA1 (DHODH). Accession Q09794 (PYR1_SCHPO) fetched correctly.
 
 ## Evidence
-- Bifunctional GLNase/CPSase-ATCase, steps 1-2 [PMID:8590465 "The URA1 gene encodes the bifunctional protein GLNase/CPSase-ATCase which catalyses the first two steps of the pyrimidine biosynthesis pathway."]; both activities on one polypeptide and UTP-inhibited (same abstract); cryptic DHOase domain [PMID:8590465 "one cryptic DHOase (dihydroorotase) domain"].
-- ura1 is the ATCase structural gene [PMID:6961452 "thereby demonstrating that ural is the structural gene for aspartate transcarbamylase of S. pombe"].
-- UniProt: DHOase domain defective; DHOase supplied by ura2 [file:SCHPO/ura1/ura1-uniprot.txt "The DHOase domain is defective. The third step of the de novo"]; cytoplasmic CPSase P vs mitochondrial arginine CPSase A (arg5/arg4), separate carbamoyl-phosphate pools.
+- Bifunctional GLNase/CPSase-ATCase, steps 1-2 [source: PMID:8590465 "The URA1 gene encodes the bifunctional protein GLNase/CPSase-ATCase which catalyses the first two steps of the pyrimidine biosynthesis pathway."]; both activities on one polypeptide and UTP-inhibited (same abstract); cryptic DHOase domain [source: PMID:8590465 "one cryptic DHOase (dihydroorotase) domain"].
+- ura1 is the ATCase structural gene [source: PMID:6961452 "thereby demonstrating that ural is the structural gene for aspartate transcarbamylase of S. pombe"].
+- UniProt: DHOase domain defective; DHOase supplied by ura2 [source: file:SCHPO/ura1/ura1-uniprot.txt "The DHOase domain is defective. The third step of the de novo"]; cytoplasmic CPSase P vs mitochondrial arginine CPSase A (arg5/arg4), separate carbamoyl-phosphate pools.
 - Cytosol [PMID:16823372].
 
 ## Decisions

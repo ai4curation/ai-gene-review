@@ -3,12 +3,10 @@
 ## First-pass synthesis
 
 - Q88MD5 (PP_1638) is a type-1 FAD-dependent ferredoxin--NADP reductase with
-  EC 1.18.1.2 [UniProtKB:Q88MD5, "Belongs to the ferredoxin--NADP reductase type
-  1 family"].
+  EC 1.18.1.2 [source: file:PSEPK/fpr-I/fpr-I-uniprot.txt "Belongs to the ferredoxin--NADP reductase type 1 family"].
 - Pseudomonas fprA loss or reduced expression compromises sulfate assimilation,
   while expression of fprA or E. coli cysJI complements the phenotype
-  [PMID:23794620, "The Pdt phenotype of finR mutants could be complemented by
-  the known target of FinR regulation, fprA"]. The experiments used P. putida
+  [source: PMID:23794620 "The Pdt phenotype of finR mutants could be complemented by the known target of FinR regulation, fprA"]. The experiments used P. putida
   DSM 3601, so the KT2440 sulfate-assimilation proposal is an orthology transfer
   to Q88MD5 rather than direct mutant-phenotype evidence.
 - The exact carrier between Fpr-I and CysI remains unresolved. The gene review
@@ -38,8 +36,7 @@ All original annotation payloads and row order are preserved. Focused validation
 
 Resolved the last UNDECIDED row (GO:0042167 heme catabolic process, TreeGrafter IEA) as KEEP_AS_NON_CORE.
 Basis: the PAINT IBD at PTHR47878 PTN002500048 is seeded by P. aeruginosa FprA (Q9HYK7), whose
-NADPH-to-heme-oxygenase electron transfer is cited in [PMID:23794620 "It has been shown that P.
-aeruginosa FprA efficiently transfers electrons from NADPH to heme oxygenase"]. A UniProt REST query
+NADPH-to-heme-oxygenase electron transfer is cited in [source: PMID:23794620 "It has been shown that P. aeruginosa FprA efficiently transfers electrons from NADPH to heme oxygenase"]. A UniProt REST query
 (organism_id:160488, protein name "heme oxygenase", run 2026-11-03) returned Q88P48 (hemO, PP_1005),
 Q88JR7 (PP_2582) and Q88JD9 (PP_2710), so KT2440 has the partner enzyme. No KT2440 coupling assay
 exists; the role is inherited and peripheral.

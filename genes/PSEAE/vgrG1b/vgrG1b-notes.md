@@ -13,18 +13,18 @@ decisive facts.
 - 741 aa VgrG-family protein, encoded in HSI-I near vgrG1a and closely related
   to it (64% identity, PMID:21325275 Fig. 2).
 - Its own release is independent of all three T6SSs
-  [PMID:21325275 "Thus, VgrG1b secretion is independent of the three known T6SS clusters."],
+  [source: PMID:21325275 "Thus, VgrG1b secretion is independent of the three known T6SS clusters."],
   and it is dispensable for the H1-T6SS
-  [PMID:21325275 "Overall, these results indicate that although vgrG1b is co-expressed with H1-T6SS genes, VgrG1b neither impacts secretion of components of the H1-T6SS nor requires H1-T6SS components for its own secretion."].
+  [source: PMID:21325275 "Overall, these results indicate that although vgrG1b is co-expressed with H1-T6SS genes, VgrG1b neither impacts secretion of components of the H1-T6SS nor requires H1-T6SS components for its own secretion."].
   The authors excluded lysis and periplasmic leakage as the cause of its
   appearance in supernatants.
 - It nevertheless carries its own cargo: reintroducing vgrG1b alone into a
   triple vgrG1abc mutant restores activity
-  [PMID:24794869 "Finally, VgrG1b-dependent killing is detectable upon complementation of a triple vgrG1abc mutant."],
+  [source: PMID:24794869 "Finally, VgrG1b-dependent killing is detectable upon complementation of a triple vgrG1abc mutant."],
   with the partner protein encoded in its own cluster
-  [PMID:24794869 "We identified three specific VgrG/toxin couples, namely VgrG1a/PA0093, VgrG1b/PA0099, and VgrG1c/RhsP1"].
+  [source: PMID:24794869 "We identified three specific VgrG/toxin couples, namely VgrG1a/PA0093, VgrG1b/PA0099, and VgrG1c/RhsP1"].
 - The 2018 work establishes the spike role and the H1-T6SS dependence of that
-  delivery [PMID:30455305 "Tse7 sits on the tip of the VgrG1b spike"]; the same
+  delivery [source: PMID:30455305 "Tse7 sits on the tip of the VgrG1b spike"]; the same
   abstract states that the delivery of Tse7 is dependent on the H1-T6SS cluster.
 
 ## PseudoCAP IBA-seed assessment

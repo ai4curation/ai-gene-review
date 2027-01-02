@@ -8,14 +8,14 @@
   ATP-binding site 39..46) followed by tandem CBS domains (259..315, 316..372).
   NCBIfam TIGR01186 (proV), InterPro IPR005892 (Gly-betaine_transp_ATP-bd),
   PANTHER PTHR43117:SF4 (osmoprotectant import ATP-binding protein OsmV).
-  [file:PSEAE/PA3891/PA3891-uniprot.txt "FT   DOMAIN          259..315"]
+  [source: file:PSEAE/PA3891/PA3891-uniprot.txt "DOMAIN 259..315"]
 - Operon context (UniProt REST lookup, 2026-10-28): PA3888 (Q9HXC5, permease),
   PA3889 (Q9HXC4, glycine-betaine-binding protein), PA3890 (Q9HXC3, permease),
   PA3891 (ATPase). This is the OpuC-type arrangement with two distinct permeases
   (OpuCB/OpuCD-like), unlike E. coli ProU.
 - PA3891 is a soluble NBD subunit (no TM segment). UniRule places it as a
   peripheral protein on the cytoplasmic face of the inner membrane:
-  [file:PSEAE/PA3891/PA3891-uniprot.txt "Cell inner membrane"]
+  [source: file:PSEAE/PA3891/PA3891-uniprot.txt "Cell inner membrane"]
 
 ## Literature
 
@@ -25,18 +25,18 @@ Only one paper is cited for PA3891, and it is about the P. syringae transporter.
 (PSPTO_4575-4578; the ATPase OpuCA is Q87WH5 = PSPTO_4575) of P. syringae pv.
 tomato DC3000 by knockouts, [14C] uptake and competition assays.
 - OpuC is the main glycine betaine transporter and one of several choline
-  transporters: [PMID:17660277 "one, designated OpuC, functioned as the primary or sole transporter for glycine betaine and as one of multiple transporters for choline under high osmolarity"]
-- Specificity of the DC3000 transporter: [PMID:17660277 "The P. syringae pv. tomato OpuC transporter had a high affinity for glycine betaine, a low affinity for choline, and a broad substrate specificity that included acetylcholine, carnitine, and proline betaine."]
+  transporters: [source: PMID:17660277 "one, designated OpuC, functioned as the primary or sole transporter for glycine betaine and as one of multiple transporters for choline under high osmolarity"]
+- Specificity of the DC3000 transporter: [source: PMID:17660277 "The P. syringae pv. tomato OpuC transporter had a high affinity for glycine betaine, a low affinity for choline, and a broad substrate specificity that included acetylcholine, carnitine, and proline betaine."]
   Carnitine, proline betaine and acetylcholine come from competition of
   [14C]betaine/choline uptake, not direct uptake of those compounds.
 - CBS domains of the ATPase are needed for function and predict osmoregulatory
   transporters in other pseudomonads; PA3891 was named as the predicted PAO1
-  component: [PMID:17660277 "PA3891 in P. aeruginosa PAO1"]
+  component: [source: PMID:17660277 "PA3891 in P. aeruginosa PAO1"]
 - **The only PA3891 experiment** is a heterologous screen: a PAO1 genomic
   library was put into a DC3000 triple mutant (Delta opuCA, Delta PSPTO_5269,
   Delta PSPTO_0462) and clones restoring growth on 0.5 M NaCl were selected:
-  [PMID:17660277 "the transformants were plated on MinA media containing 0.5 M NaCl and either glycine betaine or choline (2 mM)"]
-  [PMID:17660277 "The sequence of the complementing clones indicated that transporters involving Psyr4249 from P. syringae pv. syringae strain B728a and PA3891 from P. aeruginosa PAO1 were functional, as predicted."]
+  [source: PMID:17660277 "the transformants were plated on MinA media containing 0.5 M NaCl and either glycine betaine or choline (2 mM)"]
+  [source: PMID:17660277 "The sequence of the complementing clones indicated that transporters involving Psyr4249 from P. syringae pv. syringae strain B728a and PA3891 from P. aeruginosa PAO1 were functional, as predicted."]
   No uptake assay, substrate specificity, ATPase assay, localisation or complex
   assay was done with PA3891 or its PAO1 partners. Which osmoprotectant
   (betaine or choline) the PAO1 clone rescued on is not stated in the text.

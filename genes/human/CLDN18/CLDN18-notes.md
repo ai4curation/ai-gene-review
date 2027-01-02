@@ -19,8 +19,7 @@ sparse: almost all GOA process terms are ISS/IEA from mouse P56857.
 
 ## Functions (mostly By similarity from mouse)
 - Tight-junction strand component controlling alveolar and gastric paracellular barrier
-  [UniProt "Involved in alveolar fluid homeostasis via regulation of alveolar epithelial tight junction
-  composition", "Required for the formation of the gastric paracellular barrier"].
+  [source: file:human/CLDN18/CLDN18-uniprot.txt "Involved in alveolar fluid homeostasis via regulation of alveolar epithelial tight junction composition"] (UniProt) [source: file:human/CLDN18/CLDN18-uniprot.txt "Required for the formation of the gastric paracellular barrier"].
 - Scaffold: binds ZO-1/ZO-2 and phosphorylated YAP1, sequestering YAP1 from the nucleus.
 
 ## Curation decisions

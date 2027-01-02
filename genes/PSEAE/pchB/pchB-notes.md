@@ -15,31 +15,15 @@ cached papers. Only PMID:21751784 has full text in the cache; PMID:7500944, 1193
 
 ## Literature
 
-- Genetics: *pchBA* are necessary for salicylate formation [PMID:7500944 "two adjacent genes, designated
-  pchB and pchA, which are necessary for salicylate formation"]. pchB alone converts isochorismate to
-  salicylate in an *E. coli entB* background [PMID:7500944 "an entB mutant of E. coli blocked in the
-  conversion of isochorismate to 2,3-dihydro-2,3-dihydroxybenzoate formed salicylate when transformed with a
-  pchB expression construct"]. Crude-extract reconstitution [PMID:7500944 "Salicylate formation could also be
-  demonstrated in vitro when chorismate was incubated with a crude extract of P. aeruginosa containing
-  overproduced PchA and PchB proteins"]. Pathway conclusion [PMID:7500944 "Our results are consistent with a
-  pathway leading from chorismate to isochorismate and then to salicylate plus pyruvate, catalyzed
-  consecutively by the iron-repressible PchA and PchB proteins in P. aeruginosa."]. Salicylate is a pyochelin
-  precursor [PMID:7500944 "Salicylate is a precursor of pyochelin in Pseudomonas aeruginosa"].
-- Purified enzyme: IPL, no cofactors [PMID:11937513 "In the reaction catalyzed by this enzyme, isochorismate
-  --> salicylate + pyruvate, no cofactors appear to be required."]; "second enzyme of pyochelin
-  biosynthesis" [PMID:11937513 "Isochorismate pyruvate-lyase (IPL), the second enzyme of pyochelin
-  biosynthesis and the product of the pchB gene, was purified to homogeneity from Pseudomonas aeruginosa."].
-  Secondary CM activity [PMID:11937513 "Chorismate was shown to be converted to prephenate by purified PchB in
-  vitro"] and complementation of an *E. coli* CM-deficient mutant [PMID:11937513 "a CM-deficient Escherichia
-  coli mutant, which is auxotrophic for phenylalanine and tyrosine, was functionally complemented by the
-  cloned P. aeruginosa pchB gene"].
-- Mechanism: pericyclic hydrogen transfer [PMID:16248620 "the label is quantitatively transferred from C2 to
-  C9"]; the two activities are not covariant [PMID:19432488 "the mutational effects on k(cat) provide evidence
-  that the two activities of PchB are not covariant"].
-- The CM activity is non-physiological [PMID:21751784 "has non-physiological chorismate mutase activity,
-  albeit with considerably lower catalytic efficiency than for the lyase activity"]; the physiological role
-  is salicylate for pyochelin [PMID:21751784 "The physiological function of the isochorismate-pyruvate lyase
-  (PchB) from Pseudomonas aeruginosa is to convert isochorismate to salicylate and pyruvate"].
+- Genetics: *pchBA* are necessary for salicylate formation [source: PMID:7500944 "two adjacent genes, designated pchB and pchA, which are necessary for salicylate formation"]. pchB alone converts isochorismate to
+  salicylate in an *E. coli entB* background [source: PMID:7500944 "an entB mutant of E. coli blocked in the conversion of isochorismate to 2,3-dihydro-2,3-dihydroxybenzoate formed salicylate when transformed with a pchB expression construct"]. Crude-extract reconstitution [source: PMID:7500944 "Salicylate formation could also be demonstrated in vitro when chorismate was incubated with a crude extract of P. aeruginosa containing overproduced PchA and PchB proteins"]. Pathway conclusion [source: PMID:7500944 "Our results are consistent with a pathway leading from chorismate to isochorismate and then to salicylate plus pyruvate, catalyzed consecutively by the iron-repressible PchA and PchB proteins in P. aeruginosa."]. Salicylate is a pyochelin
+  precursor [source: PMID:7500944 "Salicylate is a precursor of pyochelin in Pseudomonas aeruginosa"].
+- Purified enzyme: IPL, no cofactors [source: PMID:11937513 "In the reaction catalyzed by this enzyme, isochorismate --> salicylate + pyruvate, no cofactors appear to be required."]; "second enzyme of pyochelin
+  biosynthesis" [source: PMID:11937513 "Isochorismate pyruvate-lyase (IPL), the second enzyme of pyochelin biosynthesis and the product of the pchB gene, was purified to homogeneity from Pseudomonas aeruginosa."].
+  Secondary CM activity [source: PMID:11937513 "Chorismate was shown to be converted to prephenate by purified PchB in vitro"] and complementation of an *E. coli* CM-deficient mutant [source: PMID:11937513 "a CM-deficient Escherichia coli mutant, which is auxotrophic for phenylalanine and tyrosine, was functionally complemented by the cloned P. aeruginosa pchB gene"].
+- Mechanism: pericyclic hydrogen transfer [source: PMID:16248620 "the label is quantitatively transferred from C2 to C9"]; the two activities are not covariant [source: PMID:19432488 "the mutational effects on k(cat) provide evidence that the two activities of PchB are not covariant"].
+- The CM activity is non-physiological [source: PMID:21751784 "has non-physiological chorismate mutase activity, albeit with considerably lower catalytic efficiency than for the lyase activity"]; the physiological role
+  is salicylate for pyochelin [source: PMID:21751784 "The physiological function of the isochorismate-pyruvate lyase (PchB) from Pseudomonas aeruginosa is to convert isochorismate to salicylate and pyruvate"].
 
 ## Annotation decisions
 

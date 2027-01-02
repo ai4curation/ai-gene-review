@@ -20,21 +20,16 @@ abstract-only CACAO rows have to be judged under curator deference for good.
 
 A 166-residue early protein encoded by the first gene of phi29's right-side early
 operon (the C2-promoter operon, which also contains gene 16.7), expressed very early
-after infection and repressed later by p6 [PMID:17526715 "This operon contains genes
-17 and 16.7 and four additional open reading frames"]. It is a homodimer with a
+after infection and repressed later by p6 [source: PMID:17526715 "This operon contains genes 17 and 16.7 and four additional open reading frames"]. It is a homodimer with a
 putative coiled-coil region and interacts with the viral architectural/origin-binding
-protein p6 [PMID:12480935 "one hand, on the study of protein p17 dimerization and the
-role of a putative"]. It is conserved across all phi29-like phages and was used as a
+protein p6 [source: PMID:12480935 "one hand, on the study of protein p17 dimerization and the role of a putative"]. It is conserved across all phi29-like phages and was used as a
 phylogenetic marker, described there as "an accessory component of bacteriophage DNA
-replicating machinery" [PMID:9929388 "terminal proteins and of the gene 17 protein
-product, an accessory component of"].
+replicating machinery" [source: PMID:9929388 "terminal proteins and of the gene 17 protein product, an accessory component of"].
 
 **p17 is not itself a membrane protein.** Within the right-side early operon only
-gene 16.7 encodes one [PMID:17526715 "Interestingly, 16.7 appears to be the only gene
-present in the right-side operon to encode a membrane protein"], and the
+gene 16.7 encodes one [source: PMID:17526715 "Interestingly, 16.7 appears to be the only gene present in the right-side operon to encode a membrane protein"], and the
 membrane-associated early replication protein of phi29 is p1, not p17
-[PMID:15576790 "Protein p1 is a membrane-associated viral protein, proposed to attach
-the viral genome to the cell membrane"]. p17 participates in processes that are
+[source: PMID:15576790 "Protein p1 is a membrane-associated viral protein, proposed to attach the viral genome to the cell membrane"]. p17 participates in processes that are
 membrane-associated (in vivo phi29 replication, the pull step of ejection) without
 being a membrane component itself, and UniProt P03686 carries no membrane keyword,
 transmembrane feature or subcellular-location block. Phrasings that call p17
@@ -43,58 +38,43 @@ transmembrane feature or subcellular-location block. Phrasings that call p17
 ## Role 1: viral DNA genome replication
 
 The oldest evidence is the 1976 survey of phi29 gene products and functions, a bulk
-nonsense-mutant screen: [PMID:820555 "Mutants in six genes do not synthesize phage
-DNA."]. The abstract does not name the six, but the same laboratory named them seven
-years later while describing the mutant extracts it used: [PMID:6402761 "extracts from
-B. subtilis infected with phi29 mutants in genes 2, 3, 5, 6 and 17, involved in DNA
-synthesis, have been used"]. With gene 1, which also carries a DNA-replication
+nonsense-mutant screen: [source: PMID:820555 "Mutants in six genes do not synthesize phage DNA."]. The abstract does not name the six, but the same laboratory named them seven
+years later while describing the mutant extracts it used: [source: PMID:6402761 "extracts from B. subtilis infected with phi29 mutants in genes 2, 3, 5, 6 and 17, involved in DNA synthesis, have been used"]. With gene 1, which also carries a DNA-replication
 annotation from the 1976 paper, that is the set of six. Gene 17 is therefore genuinely
 one of the DNA-synthesis cistrons of PMID:820555, and the attribution is independent of
-anything in the abstract. Later work restates it as settled: [PMID:10650217 "Gene 17 of
-Bacillus subtilis bacteriophage Phi29 is an early gene playing a role"] in DNA
-replication; and [PMID:9858710 "The gene 17 of the Bacillus subtilis phage phi29 is
-known to be involved in the"] viral DNA replication in vivo.
+anything in the abstract. Later work restates it as settled: [source: PMID:10650217 "Gene 17 of Bacillus subtilis bacteriophage Phi29 is an early gene playing a role"] in DNA
+replication; and [source: PMID:9858710 "The gene 17 of the Bacillus subtilis phage phi29 is known to be involved in the"] viral DNA replication in vivo.
 
 The same 1983 in vitro work shows the role is *not* in the initiation reaction itself:
-the p3-dAMP initiation complex forms without p17 [PMID:6402761 "The products of genes
-5, 6 and 17 do not seem to be needed in the formation of the initiation complex"].
+the p3-dAMP initiation complex forms without p17 [source: PMID:6402761 "The products of genes 5, 6 and 17 do not seem to be needed in the formation of the initiation complex"].
 
 The direct evidence is Crucitti et al. 1998, which cloned gene 17, purified p17 and
-showed a stimulatory effect in vitro: [PMID:9858710 "A stimulatory effect of protein p17
-was demonstrated under in vitro conditions required to amplify phi29 DNA"], specifically
+showed a stimulatory effect in vitro: [source: PMID:9858710 "A stimulatory effect of protein p17 was demonstrated under in vitro conditions required to amplify phi29 DNA"], specifically
 "starting with a low amount of input DNA". In vivo the requirement is conditional on
-multiplicity of infection — [PMID:9858710 "protein p17 is required when phage infection
-occurs at a low multiplicity of infection (moi), which is probably the natural condition
-for infection, but is"] dispensable at high moi — with the proposal that p17 recruits
+multiplicity of infection — [source: PMID:9858710 "protein p17 is required when phage infection occurs at a low multiplicity of infection (moi), which is probably the natural condition for infection, but is"] dispensable at high moi — with the proposal that p17 recruits
 limiting initiation factors at the origins early in infection and becomes dispensable
 once the other replication proteins reach optimal concentration.
 
 The mechanism proposed from the 2003 interaction study is that p17 acts through p6:
-[PMID:12480935 "p17 function is to optimize binding of protein p6 at the viral DNA ends,
-thus"] favouring initiation of replication and negatively modulating its own
+[source: PMID:12480935 "p17 function is to optimize binding of protein p6 at the viral DNA ends, thus"] favouring initiation of replication and negatively modulating its own
 transcription. In vivo this is supported by chromatin immunoprecipitation in
 sus17-infected cells, where p6 binding is reduced along the whole genome; the authors'
-own reading is topological and therefore indirect [PMID:15576790 "proteins p1 and p17
-could be required to restrain the proper topology of phi29 DNA"].
+own reading is topological and therefore indirect [source: PMID:15576790 "proteins p1 and p17 could be required to restrain the proper topology of phi29 DNA"].
 
 Importantly, the replication role survives controlling for the ejection defect below:
-[PMID:17526715 "the absence of p17 was also shown to drastically affect the level of φ29
-DNA replication once the entire sus17 genome was internalized"].
+[source: PMID:17526715 "the absence of p17 was also shown to drastically affect the level of φ29 DNA replication once the entire sus17 genome was internalized"].
 
 ## Role 2: the pull step of phi29 genome ejection into the host
 
 Not represented in GOA at all, and the better-documented of p17's two roles. phi29
 injects its linear genome right-to-left in two steps; the first ~65% is pushed in by
 capsid pressure, and the remainder is actively pulled in by machinery that includes p17:
-[PMID:15066038 "second step at least one of the viral early proteins, p17, participates
-in the"] molecular machinery that pulls the remaining DNA inside the cell. The pull step
+[source: PMID:15066038 "second step at least one of the viral early proteins, p17, participates in the"] molecular machinery that pulls the remaining DNA inside the cell. The pull step
 needs an electrochemical proton gradient, and p17 is where the energy enters:
-[PMID:16517096 "p17 suggests that this protein is essential for energy transduction"],
+[source: PMID:16517096 "p17 suggests that this protein is essential for energy transduction"],
 in a motor "that comprises at least viral protein p17, encoded by the right early
 operon". X-ChIP measurements of left-end internalisation in non-p6-producing cells
-confirm it and rank it against p16.7: [PMID:17526715 "These results corroborate earlier
-findings that protein p17 is required for efficient ejection of the left half of the φ29
-genome"], and the absence of p16.7 "affects the pull step less drastically than the
+confirm it and rank it against p16.7: [source: PMID:17526715 "These results corroborate earlier findings that protein p17 is required for efficient ejection of the left half of the φ29 genome"], and the absence of p16.7 "affects the pull step less drastically than the
 absence of protein p17".
 
 This is participation, not mere necessity: p17 is a component of the pulling machinery

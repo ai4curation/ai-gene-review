@@ -14,32 +14,19 @@ these are my own notes.
 ## What is established
 
 **An ER-luminal flavoprotein that acts in ERAD.** The gene was characterised in
-one primary paper [PMID:19706418 "In this study, we characterize ERFAD (ER
-flavoprotein associated with degradation), an ER luminal flavoprotein that
-functions in ERAD."]. Knockdown delays degradation of a model substrate
-[PMID:19706418 "Upon knockdown of ERFAD, the degradation of the ERAD model
-substrate ribophorin 332 is delayed, and the overall level of polyubiquitinated
-cellular proteins is decreased."]. The effect is substrate-selective: it applies
+one primary paper [source: PMID:19706418 "In this study, we characterize ERFAD (ER flavoprotein associated with degradation), an ER luminal flavoprotein that functions in ERAD."]. Knockdown delays degradation of a model substrate
+[source: PMID:19706418 "Upon knockdown of ERFAD, the degradation of the ERAD model substrate ribophorin 332 is delayed, and the overall level of polyubiquitinated cellular proteins is decreased."]. The effect is substrate-selective: it applies
 to the SEL1L/Hrd1-dependent substrate RI332 but not to the Hrd1-independent
-substrate TCRα [PMID:19706418 "Conversely, we observed no effect of ERFAD
-knockdown on the degradation of the Hrd1-independent ERAD substrate TCRα"].
+substrate TCRα [source: PMID:19706418 "Conversely, we observed no effect of ERFAD knockdown on the degradation of the Hrd1-independent ERAD substrate TCRα"].
 
-**FAD is bound.** [PMID:19706418 "Our studies show that ERFAD is a
-flavoprotein."] UniProt records the cofactor with experimental evidence
+**FAD is bound.** [source: PMID:19706418 "Our studies show that ERFAD is a flavoprotein."] UniProt records the cofactor with experimental evidence
 (`COFACTOR: Name=FAD` with `ECO:0000269|PubMed:19706418`).
 
-**Partners.** SEL1L, OS-9 and ERdj5/DNAJC10 [PMID:19706418 "We also identify the
-ERAD components SEL1L, OS-9 and ERdj5, a known reductase of ERAD substrates, as
-interaction partners of ERFAD."], and the PDI-family protein ERp90/TXNDC16
-[PMID:21359175 "Importantly, we show that ERp90 co-immunoprecipitates with
-ERFAD, a flavoprotein involved in ER-associated degradation (ERAD), through what
-is most likely a direct interaction."]. SEL1L recurs in three large-scale
+**Partners.** SEL1L, OS-9 and ERdj5/DNAJC10 [source: PMID:19706418 "We also identify the ERAD components SEL1L, OS-9 and ERdj5, a known reductase of ERAD substrates, as interaction partners of ERFAD."], and the PDI-family protein ERp90/TXNDC16
+[source: PMID:21359175 "Importantly, we show that ERp90 co-immunoprecipitates with ERFAD, a flavoprotein involved in ER-associated degradation (ERAD), through what is most likely a direct interaction."]. SEL1L recurs in three large-scale
 interactome studies (PMID:22119785, PMID:28514442, PMID:33961781), so the
 interaction is well replicated. The first of those also replicates the ERp90
-interaction, in the same cluster [PMID:22119785 "In addition to confirming the
-ERFAD-SEL1L interaction30, cluster 5D validated the recently reported
-interaction of ERFAD with TXD16/ERp9024, reinforcing the connection between ERAD
-and oxidative protein folding/unfolding."], so two of the four recorded partners
+interaction, in the same cluster [source: PMID:22119785 "In addition to confirming the ERFAD-SEL1L interaction30, cluster 5D validated the recently reported interaction of ERFAD with TXD16/ERp9024, reinforcing the connection between ERAD and oxidative protein folding/unfolding."], so two of the four recorded partners
 rest on more than one study.
 
 **Isoform 2 is unlikely to be the functional form.** UniProt records two
@@ -57,12 +44,8 @@ translated at all is unknown.
 ## What is not established: the catalytic activity
 
 This is the central gap. The authors who characterised the protein could not
-determine its redox chemistry [PMID:19706418 "Despite considerable effort, we
-were unable to purify sufficient amounts of the protein to reliably determine
-whether it is capable of using NADPH."] and were explicit that the reductase
-role is a hypothesis, not a result [PMID:19706418 "Although we do not have
-direct evidence that ERFAD is a reductase for ERdj5, this will be an obvious
-working hypothesis to guide future experiments."]. UniProt's FUNCTION line is
+determine its redox chemistry [source: PMID:19706418 "Despite considerable effort, we were unable to purify sufficient amounts of the protein to reliably determine whether it is capable of using NADPH."] and were explicit that the reductase
+role is a hypothesis, not a result [source: PMID:19706418 "Although we do not have direct evidence that ERFAD is a reductase for ERdj5, this will be an obvious working hypothesis to guide future experiments."]. UniProt's FUNCTION line is
 correspondingly hedged ("Probable flavoprotein which may function in endoplasmic
 reticulum associated degradation (ERAD)"). Pharos classes the protein Tdark.
 
@@ -97,16 +80,11 @@ Monooxygenase activity has never been assayed for ERFAD.
 ### Reported activities that are not the core function
 
 - **Xenobiotic prodrug reduction.** Forced FOXRED2 expression increases reductive
-  activation of hypoxia-targeted nitro prodrugs in cells [PMID:24632291 "Forced
-  expression of FOXRED2 increased SN29428 activation and cytotoxicity in hypoxic
-  HEK293 cells"]. The authors note this was a new role for the protein
-  [PMID:24632291 "one of which (FOXRED2) has not previously been implicated in
-  xenobiotic metabolism"]. This shows the protein can act as a one-electron
+  activation of hypoxia-targeted nitro prodrugs in cells [source: PMID:24632291 "Forced expression of FOXRED2 increased SN29428 activation and cytotoxicity in hypoxic HEK293 cells"]. The authors note this was a new role for the protein
+  [source: PMID:24632291 "one of which (FOXRED2) has not previously been implicated in xenobiotic metabolism"]. This shows the protein can act as a one-electron
   flavoreductase, but on synthetic compounds in an overexpression assay — not a
   physiological substrate.
-- **Proteasome inhibition on overexpression.** [PMID:20972601 "Over-expression of
-  FOXRED2 inhibits proteasome activity in the microsomal fractions containing ER
-  and interferes with proteasome assembly"]. An overexpression phenotype in an
+- **Proteasome inhibition on overexpression.** [source: PMID:20972601 "Over-expression of FOXRED2 inhibits proteasome activity in the microsomal fractions containing ER and interferes with proteasome assembly"]. An overexpression phenotype in an
   Aβ-toxicity model; it does not establish a normal cellular role.
 - **Melanoma cell proliferation.** Knockdown reduces proliferation, invasion and
   migration of melanoma lines (PMID:38076169). A cancer-cell dependency, not a
@@ -126,10 +104,7 @@ supplies electrons or peroxide to a separate halogenating enzyme.
 
 The premise behind it is real and predates the conjecture by two decades: a
 bovine hypothalamic neuropeptide was purified and found to carry a bromine
-[PMID:12118011 "we found that the purified endogenous ligand was a peptide with
-29 amino acid residues and that it was uniquely modified with bromine. We
-subsequently determined that the C-6 position of the indole moiety in the
-N-terminal Trp was brominated."], and no mammalian enzyme has ever been shown to
+[source: PMID:12118011 "we found that the purified endogenous ligand was a peptide with 29 amino acid residues and that it was uniquely modified with bromine. We subsequently determined that the C-6 position of the indole moiety in the N-terminal Trp was brominated."], and no mammalian enzyme has ever been shown to
 install it. The position matters: the brominated residue in neuropeptide B is a
 tryptophan brominated on C-6 of the indole, which is the same regiochemistry as
 the 6-bromotryptophan the conjecture builds on. So the question the conjecture
@@ -176,23 +151,14 @@ more than the original point did.
 
 [PMID:41506867] characterises **OroF** (GenBank `YHI42577.1`, cluster
 `PX316405`) from the sponge *Axinella corrugata* as an FAD-dependent pyrrole
-dibrominase [PMID:41506867 "when OroF was incubated with pyrrole-2-carboxylic
-acid, FAD, NADPH, and KBr, with or without E. coli flavin reductase SsuE, both
-mono- and dibromopyrrole-2-carboxylic acid were detected"]. OroF is not a
+dibrominase [source: PMID:41506867 "when OroF was incubated with pyrrole-2-carboxylic acid, FAD, NADPH, and KBr, with or without E. coli flavin reductase SsuE, both mono- and dibromopyrrole-2-carboxylic acid were detected"]. OroF is not a
 distant relative. The authors place it in this protein's own family
-[PMID:41506867 "Instead, OroF belongs to the endoplasmic reticulum flavoprotein
-associated with degradation- (ERFAD)-like family of FMO proteins, distributed
-throughout the animal kingdom."] at [PMID:41506867 "OroF shares 43% amino acid
-sequence identity with human ERFAD (NP_001095841.1)"] and an AlphaFold3 TM-score
+[source: PMID:41506867 "Instead, OroF belongs to the endoplasmic reticulum flavoprotein associated with degradation- (ERFAD)-like family of FMO proteins, distributed throughout the animal kingdom."] at [source: PMID:41506867 "OroF shares 43% amino acid sequence identity with human ERFAD (NP_001095841.1)"] and an AlphaFold3 TM-score
 of 0.85 against it. Both OroF and its paralog `YHI42576.1` carry `PTHR43539` and
 `PF13738`, read directly off the GenBank deposit.
 
 **The `WxWxIP` argument is withdrawn.** It tested the group-A (PrnA/RebH)
-architecture, and OroF is explicitly not of that type [PMID:41506867 "In
-contrast, OroF shows no structural similarity with known FAD-dependent
-halogenases and lacks the conserved halide-binding motifs characteristic of this
-enzyme class, suggesting a novel catalytic mechanism that remains to be
-elucidated."]. Scanning OroF itself settles it: a demonstrated FAD-dependent
+architecture, and OroF is explicitly not of that type [source: PMID:41506867 "In contrast, OroF shows no structural similarity with known FAD-dependent halogenases and lacks the conserved halide-binding motifs characteristic of this enzyme class, suggesting a novel catalytic mechanism that remains to be elucidated."]. Scanning OroF itself settles it: a demonstrated FAD-dependent
 halogenase carries no `WxWxIP` and no `WxW` anywhere, failing the same test
 FOXRED2 fails (see `genes/AMPQE/A0A1X7V7N8/A0A1X7V7N8-bioinformatics/RESULTS.md`
 for the four-way comparison). So the absence of that motif in FOXRED2 is not
@@ -203,9 +169,7 @@ Two things cut the other way, and neither was weakened. OroF brominates
 **pyrroles**; tryptophan and 6-bromotryptophan appear nowhere in the paper, so
 the conjecture's specific claim is still unsupported by any enzymology. And OroF
 lacks the C-terminal retention motif that holds FOXRED2 in the ER
-[PMID:41506867 "However, OroF lacks the canonical KEEL/KDEL motif required for
-endoplasmic reticulum retention, suggesting possible secretion or divergent
-subcellular localization."], so the two proteins differ in where they act.
+[source: PMID:41506867 "However, OroF lacks the canonical KEEL/KDEL motif required for endoplasmic reticulum retention, suggesting possible secretion or divergent subcellular localization."], so the two proteins differ in where they act.
 
 The revised honest summary: the conjecture's homology line is considerably
 stronger than this file first recorded, because a 43%-identical relative in the

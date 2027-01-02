@@ -11,19 +11,14 @@ SNAT1 is a **System A** Na+-coupled neutral amino acid transporter (symporter).
 Key defining features (all consistent with "System A"):
 - **Na+:amino acid cotransport, electrogenic, pH-dependent**, driven by the Na+
   electrochemical gradient; **Na+:AA stoichiometry 1:1**.
-  [PMID:10891391 "the cloned transporter mediates Na(+)-coupled transport of the
-  system A-specific model substrate alpha-(methylamino)isobutyric acid. The transport
-  process is saturable with a Michaelis-Menten constant of 0. 89 +/- 0.12 mM. The
-  Na(+):amino acid stoichiometry is 1:1"]
+  [source: PMID:10891391 "the cloned transporter mediates Na(+)-coupled transport of the system A-specific model substrate alpha-(methylamino)isobutyric acid. The transport process is saturable with a Michaelis-Menten constant of 0. 89 +/- 0.12 mM. The Na(+):amino acid stoichiometry is 1:1"]
 - **Substrate: small short-chain neutral amino acids** (alanine, glutamine,
   asparagine, serine, glycine, proline, histidine, methionine, cysteine, threonine).
-  [PMID:10891391 "The transporter is specific for small short-chain neutral amino
-  acids."] UniProt lists Rhea catalytic-activity reactions (by similarity to rat
+  [source: PMID:10891391 "The transporter is specific for small short-chain neutral amino acids."] UniProt lists Rhea catalytic-activity reactions (by similarity to rat
   Q9JM15) for Gln, Ala, Asn, His, Ser, Cys, Met, Gly, Thr, Pro each cotransported
   with Na+.
 - **MeAIB-sensitive** (the System A diagnostic): KM = 890 uM for MeAIB.
-  [UniProt BIOPHYSICOCHEMICAL PROPERTIES; ACTIVITY REGULATION "Inhibited by
-  alpha-(methylamino)isobutyric acid (MeAIB)"]
+  [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Inhibited by alpha-(methylamino)isobutyric acid (MeAIB)"] (UniProt BIOPHYSICOCHEMICAL PROPERTIES; ACTIVITY REGULATION)
 - UniProt FUNCTION: "Symporter that cotransports short-chain neutral amino acids and
   sodium ions from the extracellular to the intracellular side of the cell membrane
   ... The transport is elctrogenic, pH dependent and driven by the Na(+)
@@ -36,12 +31,9 @@ sensitivity settles it as System A.
 
 ## Localization
 
-- **Plasma membrane** (cell membrane), multi-pass. [UniProt SUBCELLULAR LOCATION
-  "Cell membrane {ECO:0000269|PubMed:15054072}"]
+- **Plasma membrane** (cell membrane), multi-pass. [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Cell membrane {ECO:0000269|PubMed:15054072}"] (UniProt SUBCELLULAR LOCATION)
 - In neurons restricted to the **somatodendritic compartment** (perikarya +
-  dendrites), NOT axonal. [UniProt Note "Restricted to the somatodendritic compartment
-  of neurons"; PMID:15054072 "neuronal SNAT1 ir was almost exclusively observed in
-  perikarya and dendritic profiles"]. => axon (GO:0030424, IEA) is over-annotated.
+  dendrites), NOT axonal. [source: file:human/SLC38A1/SLC38A1-uniprot.txt "Restricted to the somatodendritic compartment of neurons"] (UniProt Note) [source: PMID:15054072 "neuronal SNAT1 ir was almost exclusively observed in perikarya and dendritic profiles"]. => axon (GO:0030424, IEA) is over-annotated.
 - Expressed by pyramidal and GABAergic neurons, astrocytes; also placenta, heart,
   lung, muscle, spleen, stomach, testis. [PMID:15054072; PMID:10891391]
 - Detected at the blood-brain barrier endothelium: "ATA1 were found only in hCMEC/D3
@@ -55,9 +47,7 @@ sensitivity settles it as System A.
 SNAT1 mediates glutamine influx into neurons; proposed to replenish glutamate/GABA
 transmitter pools, and (by similarity) supplies astroglia-derived glutamine to
 GABAergic interneurons for de novo GABA synthesis.
-[PMID:15054072 "SNAT1 mediates glutamine (Gln) influx into neurons and is believed to
-replenish the transmitters pools of glutamate (Glu) and gamma-aminobutyric acid
-(GABA)."]
+[source: PMID:15054072 "SNAT1 mediates glutamine (Gln) influx into neurons and is believed to replenish the transmitters pools of glutamate (Glu) and gamma-aminobutyric acid (GABA)."]
 Caveat: the Melone 2004 EM/localization study concluded "These findings suggest that
 the major function of SNAT1 is not to replenish the transmitter pools of Glu and GABA"
 [PMID:15054072] — so the neurotransmitter-replenishment / GABAergic-transmission roles
@@ -68,9 +58,7 @@ neurotransmitters themselves.
 ## Placenta / pregnancy
 
 System A activity in placental trophoblast; SNAT1 contributes to that activity and is
-down-regulated by hypoxia. [PMID:20599747 (cited in UniProt) "contribution of SNAT1 to
-system A amino acid transporter activity in human placental trophoblast"; PMID:12388062
-hypoxia reduces System A]. "female pregnancy" (GO:0007565, IEA from rat) is a
+down-regulated by hypoxia. [source: PMID:20599747 "contribution of SNAT1 to system A amino acid transporter activity in human placental trophoblast"] (cited in UniProt) (PMID:12388062 hypoxia reduces System A). "female pregnancy" (GO:0007565, IEA from rat) is a
 whole-organism physiological context downstream of the transport function — SNAT1
 supplies amino acids but does not itself execute "pregnancy" => over-annotated.
 

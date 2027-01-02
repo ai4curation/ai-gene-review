@@ -14,13 +14,8 @@ P0AA99 as descendant evidence.
 
 Two independent studies directly establish the activity of the E. coli
 exemplar. LdtF/YafK is described as a murein hydrolase that cleaves Lpp from the
-peptidoglycan sacculus [PMID:33941679, "Here, using genetic and biochemical
-approaches, we show that LdtF (formerly yafK), a newly identified paralog of
-l,d-transpeptidases in E. coli, is a murein hydrolytic enzyme that catalyzes
-cleavage of Lpp from the PG sacculus."]. The independent DpaA study reports the
-same hydrolysis reaction [PMID:33947763, "We now show that LdtF hydrolyzes the
-Lpp-peptidoglycan linkage, detaching Lpp from peptidoglycan, and have renamed
-LdtF to peptidoglycan meso-diaminopimelic acid protein amidase A (DpaA)."].
+peptidoglycan sacculus [source: PMID:33941679 "Here, using genetic and biochemical approaches, we show that LdtF (formerly yafK), a newly identified paralog of l,d-transpeptidases in E. coli, is a murein hydrolytic enzyme that catalyzes cleavage of Lpp from the PG sacculus."]. The independent DpaA study reports the
+same hydrolysis reaction [source: PMID:33947763 "We now show that LdtF hydrolyzes the Lpp-peptidoglycan linkage, detaching Lpp from peptidoglycan, and have renamed LdtF to peptidoglycan meso-diaminopimelic acid protein amidase A (DpaA)."].
 
 This establishes the hydrolase family and supports GO:0004175 as PP_1451's
 first-pass molecular function. The exact OprI-like substrate and activity of
@@ -28,9 +23,5 @@ PP_1451 itself remain untested in Pseudomonas putida KT2440.
 
 The Pseudomonas paper does not directly demonstrate LdtPae3 hydrolysis. Its
 full-text discussion states that the function was tentative and based on the
-absence of amide-bond-forming activity plus similarity to YafK [PMID:37255442,
-"The function of LdtPae3 was tentatively assigned to the release of OprI based
-on both the absence of detectable amide bond-forming activity (formation of
-3→3 and tripeptide→ OprI bonds) and the close similarity between LdtPae3 and
-E. coli hydrolase YafK."]. This is retained as supporting orthology evidence,
+absence of amide-bond-forming activity plus similarity to YafK [source: PMID:37255442 "The function of LdtPae3 was tentatively assigned to the release of OprI based on both the absence of detectable amide bond-forming activity (formation of 3→3 and tripeptide→ OprI bonds) and the close similarity between LdtPae3 and E. coli hydrolase YafK."]. This is retained as supporting orthology evidence,
 not treated as a direct biochemical assay.

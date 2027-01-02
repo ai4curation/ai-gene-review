@@ -37,16 +37,16 @@ The RHEA-to-GO gap-fill set (`projects/RHEA/rhea2go.sssom.yaml`) lists RHEA:7119
 (Zn(2+)(out) + H(+)(out) = Zn(2+)(in) + H(+)(in)) as NoTermFound, with best broader
 term GO:0005385 and a suggested name 'zinc:proton symporter activity'. SLC11A2 carries
 the reaction in UniProt, for isoforms 2 and 3 only:
-[file:human/SLC11A2/SLC11A2-uniprot.txt "Reaction=Zn(2+)(out) + H(+)(out) = Zn(2+)(in) + H(+)(in);"],
+[source: file:human/SLC11A2/SLC11A2-uniprot.txt "Reaction=Zn(2+)(out) + H(+)(out) = Zn(2+)(in) + H(+)(in);"],
 with ECO:0000269 evidence from PubMed:17109629 and PubMed:22736759.
 
 The DMT1 zinc evidence is weak and partly contradictory:
 
 - Illing et al. measured transport with radiotracer and PhenGreen SK fluorescence and
-  ranked zinc far below iron [PMID:22736759 "Cd(2+) > Fe(2+) > Co(2+), Mn(2+) ≫ Zn(2+), Ni(2+), VO(2+)"],
-  and concluded [PMID:22736759 "we predict that DMT1 should contribute little if at all to the absorption or uptake of zinc"].
+  ranked zinc far below iron [source: PMID:22736759 "Cd(2+) > Fe(2+) > Co(2+), Mn(2+) ≫ Zn(2+), Ni(2+), VO(2+)"],
+  and concluded [source: PMID:22736759 "we predict that DMT1 should contribute little if at all to the absorption or uptake of zinc"].
 - The earlier oocyte study of the same isoforms did not see zinc transport
-  [PMID:17109629 "Zn2+ also evoked large currents; however, the zinc-evoked current was accounted for by H+ and Cl- conductances and was not associated with significant Zn2+ transport."].
+  [source: PMID:17109629 "Zn2+ also evoked large currents; however, the zinc-evoked current was accounted for by H+ and Cl- conductances and was not associated with significant Zn2+ transport."].
 
 Decision: the term is proposed in `proposed_new_terms` (parent GO:0015295 solute:proton
 symporter activity; exactMatch RHEA:71195), because the reaction class is real (ZntB-type

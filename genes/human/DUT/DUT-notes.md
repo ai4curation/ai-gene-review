@@ -24,15 +24,9 @@ Cofactor Mg2+ (PubMed:8805593). Enzyme is a homotrimer; active sites are formed 
 subunit interfaces, with residues from all three subunits contributing to catalysis
 (PubMed:8805593, PubMed:17880943).
 
-- [PMID:8805593 "dUTPase hydrolyzes dUTP to dUMP and pyrophosphate, simultaneously
-  reducing dUTP levels and providing the dUMP for dTTP biosynthesis. A high cellular
-  dTTP: dUTP ratio is essential to avoid uracil incorporation into DNA, which would
-  lead to strand breaks and cell death."]
-- [PMID:8805593 "the first detailed atomic-resolution structure of a eukaryotic
-  dUTPase, human dUTPase" — X-ray structure, Mg2+, homotrimer, uracil recognition]
-- [PMID:17880943 "Human dUTPase, essential for DNA integrity, is an important survival
-  factor for cancer cells. We determined the crystal structure of the
-  enzyme:alpha,beta-imino-dUTP:Mg complex" — catalytic mechanism, C-terminus role]
+- [source: PMID:8805593 "dUTPase hydrolyzes dUTP to dUMP and pyrophosphate, simultaneously reducing dUTP levels and providing the dUMP for dTTP biosynthesis. A high cellular dTTP: dUTP ratio is essential to avoid uracil incorporation into DNA, which would lead to strand breaks and cell death."]
+- [source: PMID:8805593 "the first detailed atomic-resolution structure of a eukaryotic dUTPase, human dUTPase"] (— X-ray structure, Mg2+, homotrimer, uracil recognition)
+- [source: PMID:17880943 "Human dUTPase, essential for DNA integrity, is an important survival factor for cancer cells. We determined the crystal structure of the enzyme:alpha,beta-imino-dUTP:Mg complex"] (— catalytic mechanism, C-terminus role)
 - Reactome R-HSA-73666: "Deoxyuridine triphosphatase (DUT) catalyzes the hydrolysis
   of dUTP to form dUMP and pyrophosphate ... this reaction depletes the supply of
   dUTP, preventing its incorporation into DNA, while generating dUMP, the immediate
@@ -45,9 +39,7 @@ Two isoforms from alternative splicing of the N-terminus (UniProt):
   DNA replication); phosphorylated on Ser-11 by CDK.
 - Isoform 3 (DUT-M, P33316-3, displayed sequence): mitochondrial (N-terminal transit
   peptide 1-69); constitutively expressed.
-- [PMID:8631816 "the lower molecular weight form of dUTPase (DUT-N) is associated
-  with the nucleus, while the higher molecular weight species (DUT-M) fractionates
-  with the mitochondria."] Both forms have identical dUTP binding (KM ~2.5 uM).
+- [source: PMID:8631816 "the lower molecular weight form of dUTPase (DUT-N) is associated with the nucleus, while the higher molecular weight species (DUT-M) fractionates with the mitochondria."] Both forms have identical dUTP binding (KM ~2.5 uM).
 - [PMID:9070952] — DUT gene assigned to 15q15-q21.1; abstract-only cache, but UniProt
   cites it for subcellular location (nucleus + mitochondrion) of the two isoforms.
 
@@ -57,14 +49,10 @@ enzyme; nuclear + mitochondrial localization is well established for the two iso
 
 ## dTMP-biosynthesis / TYMS-inhibitor context (dUMP supply + uracil-avoidance)
 
-- [PMID:10952785 "dUTPase catalyses the hydrolysis of dUTP to dUMP, thereby
-  maintaining low intracellular dUTP." Relates dUTPase expression to sensitivity to
-  the TS inhibitor ZD9331 in human lung tumour cell lines.] (acts_upstream_of_or_within
+- [source: PMID:10952785 "dUTPase catalyses the hydrolysis of dUTP to dUMP, thereby maintaining low intracellular dUTP."] (Relates dUTPase expression to sensitivity to the TS inhibitor ZD9331 in human lung tumour cell lines.) (acts_upstream_of_or_within
   / involved_in dTMP biosynthetic process — dUTPase is upstream of TYMS by supplying
   dUMP and by preventing uracil misincorporation when dTTP is low.)
-- [PMID:15322254 "dUTPase, which eliminates dUTP from the DNA biosynthetic pathway,
-  opposes uracil misincorporation" — siRNA knockdown of dUTPase sensitizes cancer
-  cells to the TS inhibitor FUdR (IMP).]
+- [source: PMID:15322254 "dUTPase, which eliminates dUTP from the DNA biosynthetic pathway, opposes uracil misincorporation"] (— siRNA knockdown of dUTPase sensitizes cancer cells to the TS inhibitor FUdR (IMP).)
 
 ## Non-core / moonlighting / high-throughput annotations
 
@@ -110,8 +98,8 @@ Scope: GO:0005739 rows plus a sub-compartment check (projects/ORGANELLES.md poli
   (traces to the paper's own fractionation), both kept ACCEPT after the check.
 - NEW GO:0005759 mitochondrial matrix (IC, isoform P33316-3). Lines of evidence:
   1. Cleavable presequence, processed on import:
-     [PMID:9228092 "The amino-terminal region of the protein contains an arginine-rich, 69-residue mitochondrial targeting presequence that is absent in the mature protein."]
-     [PMID:9228092 "Mitochondrial import and processing studies demonstrate that the DUT-M precursor is processed into a 23-kDa protein and imported into mitochondria in vitro."]
+     [source: PMID:9228092 "The amino-terminal region of the protein contains an arginine-rich, 69-residue mitochondrial targeting presequence that is absent in the mature protein."]
+     [source: PMID:9228092 "Mitochondrial import and processing studies demonstrate that the DUT-M precursor is processed into a 23-kDa protein and imported into mitochondria in vitro."]
      UniProt TRANSIT 1..69, and the N-terminome study PMID:25944712 maps cleavage after Gly-69.
   2. No transmembrane/intramembrane segment; the mature chain (70-252) is the same soluble trimer as DUT-N.
   3. Function: dUTP-pool sanitation for DNA synthesis; in mitochondria that is mtDNA replication (matrix).

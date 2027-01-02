@@ -405,3 +405,58 @@ def test_source_resource_enum_names_syngo() -> None:
     values = set(_schema_enum_values("SourceResourceEnum"))
     assert "SYNGO" in values, "SourceResourceEnum lost SYNGO"
     assert "GO_CENTRAL" in values
+
+
+DONOR_ROUTED_REVIEW = """
+id: Q9UJF2
+gene_symbol: ALPLX
+taxon:
+  id: NCBITaxon:9606
+  label: Homo sapiens
+description: Test entry for a donor-routed annotation defect.
+existing_annotations:
+- term:
+    id: GO:0140928
+    label: inhibition of non-templated nucleotide addition
+  evidence_type: ISO
+  original_reference_id: PMID:21631432
+  review:
+    summary: Transferred from a mouse row that does not hold.
+    action: REMOVE
+    source_defects:
+    - defect_type: WRONG_TERM
+      resource: MGI
+      record: MGI:MGI:87983
+      requested_change: DELETE_ROW
+      asserted_value: GO:0140928
+      confidence: PROBABLE
+      explanation: The mouse donor row should be deleted; this transfer follows.
+"""
+
+
+def test_annotation_defect_can_name_a_donor_record(tmp_path: Path) -> None:
+    """An annotation defect may name a record other than its enclosing row.
+
+    This is the propagated-donor shape documented in docs/source_defects.md: the
+    defect sits on the recipient's annotation but is filed against the donor's
+    holder, so `record` carries the donor and `requested_change` describes what
+    should happen to *that* record.
+    """
+    gene = tmp_path / "genes" / "human" / "ALPLX"
+    gene.mkdir(parents=True)
+    (gene / "ALPLX-ai-review.yaml").write_text(DONOR_ROUTED_REVIEW, encoding="utf-8")
+
+    rows = collect(tmp_path)
+    assert len(rows) == 1
+    (row,) = rows
+    assert row["resource"] == "MGI"
+    assert row["record"] == "MGI:MGI:87983"
+    # The enclosing row is still identified, so a reader can see both the donor
+    # that should be fixed and the recipient that inherited the problem.
+    assert row["subject_id"] == "UniProtKB:Q9UJF2"
+    assert row["term_id"] == "GO:0140928"
+
+    md = render_report("MGI", rows)
+    assert "- **Record:** MGI:MGI:87983" in md
+    assert "- **Subject:** UniProtKB:Q9UJF2" in md
+    assert "delete the record asserting GO:0140928" in md

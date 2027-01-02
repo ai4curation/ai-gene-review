@@ -14,7 +14,7 @@ subunit of the Zincore transcription-coregulator complex.
 
 Key sequence distinction from SEPHS2: SPS1 has an **arginine** at the position
 corresponding to the catalytic **selenocysteine** in SPS2
-[PMID:20471958 "One of the major differences between SPS1 and SPS2 is that SPS1 has an arginine at the position corresponding to Sec in SPS2"].
+[source: PMID:20471958 "One of the major differences between SPS1 and SPS2 is that SPS1 has an arginine at the position corresponding to Sec in SPS2"].
 
 ## Catalytic activity — uncertain / likely not the in vivo core function
 
@@ -22,22 +22,22 @@ UniProt lists EC 2.7.9.3 (selenide, water dikinase; RHEA:18737) but the catalyti
 evidence code is by-similarity (ECO:0000250|UniProtKB:P97364, mouse), NOT direct
 experimental demonstration of catalysis for human SEPHS1. UniProt explicitly
 qualifies the role:
-[file:human/SEPHS1/SEPHS1-uniprot.txt "May also be involved in selenocysteine biosynthesis"]
-... [file:human/SEPHS1/SEPHS1-uniprot.txt "Its role in selenocysteine biosynthesis is however"]
-[file:human/SEPHS1/SEPHS1-uniprot.txt "unclear and several studies suggest that it does not act as a"]
-[file:human/SEPHS1/SEPHS1-uniprot.txt "selenophosphate synthase in vivo or plays an non-essential role"].
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "May also be involved in selenocysteine biosynthesis"]
+... [source: file:human/SEPHS1/SEPHS1-uniprot.txt "Its role in selenocysteine biosynthesis is however"]
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "unclear and several studies suggest that it does not act as a"]
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "selenophosphate synthase in vivo or plays an non-essential role"].
 
 Direct biochemical work supports the "not a bona fide selenophosphate synthase"
 view: in vitro, SPS2 (not SPS1) synthesizes selenophosphate from selenide + ATP
-[PMID:20471958 "In in vitro experiments, SPS2 synthesized SeP from selenide and ATP, but SPS1 did not have this activity"];
+[source: PMID:20471958 "In in vitro experiments, SPS2 synthesized SeP from selenide and ATP, but SPS1 did not have this activity"];
 and knockdown of SPS1 (unlike SPS2) does not impair selenoprotein biosynthesis
-[PMID:20471958 "the inhibition of SPS1 expression did not affect the biosynthesis of selenoprotein"].
+[source: PMID:20471958 "the inhibition of SPS1 expression did not affect the biosynthesis of selenoprotein"].
 
 Complementation of an E. coli selD mutant by human Sps1 was only weak and required
 added L-selenocysteine, leading the authors to propose SPS1 works in a
 **selenium/selenocysteine salvage (recycling)** system rather than de novo
 selenite assimilation
-[PMID:15534230 "the Sps1-encoded enzyme depends on a selenium salvage system that recycles l-selenocysteine, whereas the Sps2 enzyme can function with a selenite assimilation system"].
+[source: PMID:15534230 "the Sps1-encoded enzyme depends on a selenium salvage system that recycles l-selenocysteine, whereas the Sps2 enzyme can function with a selenite assimilation system"].
 The original cloning paper (PMID:7665581) reported that human selD transfection
 increased Se labeling of type-1 deiodinase and weakly complemented bacterial selD;
 this is the basis of the historical IDA "L-selenocysteine biosynthetic process"
@@ -54,17 +54,17 @@ non-core / over-annotated with a note; retain the NOT annotation.
 
 2025 Science paper (PMID:40608935): SEPHS1 + QRICH1 form the **Zincore** complex, a
 ZNF-specific transcription coregulator essential for embryonic development.
-[PMID:40608935 "we identified Zincore, a protein complex consisting of QRICH1 and SEPHS1, as a ZNF-specific coregulator essential for embryonic development in mice and associated with developmental syndromes in humans"].
+[source: PMID:40608935 "we identified Zincore, a protein complex consisting of QRICH1 and SEPHS1, as a ZNF-specific coregulator essential for embryonic development in mice and associated with developmental syndromes in humans"].
 Mechanism: a **SEPHS1 arginine clamp** recognizes DNA-bound zinc-finger domains and
 locks ZNFs onto their cognate DNA motif (CTTTAAR), stabilizing them and enhancing
 transcription
-[PMID:40608935 "Cryo-electron microscopy of a Zincore-ZFP91-DNA complex revealed a SEPHS1 arginine clamp to recognize the DNA-bound zinc finger domains"]
-[PMID:40608935 "This mode of binding explains recognition of different ZNFs and stabilizes ZFP91 onto its cognate DNA motif"].
+[source: PMID:40608935 "Cryo-electron microscopy of a Zincore-ZFP91-DNA complex revealed a SEPHS1 arginine clamp to recognize the DNA-bound zinc finger domains"]
+[source: PMID:40608935 "This mode of binding explains recognition of different ZNFs and stabilizes ZFP91 onto its cognate DNA motif"].
 
 UniProt captures this as the primary FUNCTION:
-[file:human/SEPHS1/SEPHS1-uniprot.txt "acts as a molecular 'grip' to stabilize transcription factors at DNA-"]
-[file:human/SEPHS1/SEPHS1-uniprot.txt "finger transcription factors, such as ZFP91, ZNF652, ZNF526 and PRDM15,"]
-[file:human/SEPHS1/SEPHS1-uniprot.txt "its arginine clamp, enhancing their DNA-binding stability"].
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "acts as a molecular 'grip' to stabilize transcription factors at DNA-"]
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "finger transcription factors, such as ZFP91, ZNF652, ZNF526 and PRDM15,"]
+[source: file:human/SEPHS1/SEPHS1-uniprot.txt "its arginine clamp, enhancing their DNA-binding stability"].
 The arginine clamp is a defined DOMAIN (Arg330, Arg371) and disease variants at
 R371 reduce DNA-binding and transcriptional activity of ZFP91 (VERBRAS2).
 
@@ -76,13 +76,13 @@ Localization consistent with this role: Nucleus, Chromosome (PMID:40608935).
 
 ## Redox / oxidative-stress homeostasis, proliferation
 
-[PMID:31607477 "hSEPHS1 is a regulator of selenium-mediated redox-signaling in human pluripotent stem cells and plays a role in their survival"];
+[source: PMID:31607477 "hSEPHS1 is a regulator of selenium-mediated redox-signaling in human pluripotent stem cells and plays a role in their survival"];
 SEPHS1 knockdown reduced reprogramming efficiency and altered ROS-pathway/apoptosis
-gene sets [PMID:31607477 "Transcriptome analysis revealed altered expression of the gene set related to the ROS pathway and apoptosis in SEPHS1-knockdown cells"].
+gene sets [source: PMID:31607477 "Transcriptome analysis revealed altered expression of the gene set related to the ROS pathway and apoptosis in SEPHS1-knockdown cells"].
 Drosophila SPS1 (patufet) loss is embryonic-lethal and raises ROS; SPS1 modulates
 oxidative stress and cell growth
-[PMID:20471958 "knockout of SPS1 caused an increase in reactive oxygen species (ROS)"]
-[PMID:20471958 "SPS1 participates in the regulation of oxidative stress and cell growth"].
+[source: PMID:20471958 "knockout of SPS1 caused an increase in reactive oxygen species (ROS)"]
+[source: PMID:20471958 "SPS1 participates in the regulation of oxidative stress and cell growth"].
 Supports GO:0045454 cell redox homeostasis (IMP, PMID:31607477) as a genuine
 biological role.
 
@@ -93,14 +93,14 @@ biological role.
   TRNAU1AP (PMID:16508009; PMID:28414460, BRET/co-IP).
 - Component of the Zincore heterotetramer (QRICH1 dimer + SEPHS1 dimer; PMID:40608935).
 - Isoform 1 (major type) localized to plasma + nuclear membrane; ΔE2/ΔE8/+E9
-  cytoplasmic [PMID:20471958 "MT was localized on both plasma and the nuclear membrane, but the other three types were localized in the cytoplasm homogeneously"].
+  cytoplasmic [source: PMID:20471958 "MT was localized on both plasma and the nuclear membrane, but the other three types were localized in the cytoplasm homogeneously"].
 - Cytoplasm IDA: PMID:28414460. Nucleus/Chromosome EXP: PMID:40608935.
 
 ## ATP / nucleotide binding
 
 Well documented: crystal structures with ADP/Mg2+/phosphate (PMID:19477186);
 ATP-binding mutagenesis of the P-loop-like region (G273, H274) abolishes/reduces
-ATP binding [PMID:7665581 "reduced selenium labeling was due to altered ATP binding properties of the mutant selenophosphate synthetases"].
+ATP binding [source: PMID:7665581 "reduced selenium labeling was due to altered ATP binding properties of the mutant selenophosphate synthetases"].
 GO:0005524 ATP binding is solid. The old TAS GO:0005525 "GTP binding" derives from
 the 1995 paper describing a "consensus ATP/GTP binding domain"; GTP binding per se
 was not demonstrated — treat as over-annotation, not core.

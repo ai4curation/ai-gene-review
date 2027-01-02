@@ -1,0 +1,11 @@
+# Agm1 annotation notes
+
+The annotated protein is the Af293 record Q4WJF0 (AFUA_1G06210). Fang et al. studied *A. fumigatus* Agm1 enzymology and cell-wall composition, and Raimi et al. studied the enzyme-substrate complex. The specific activity is phosphoacetylglucosamine mutase (EC 5.4.2.3). The measurements on glucose phosphates are retained in the [manual evidence record](agm1-deep-research-manual.md) with the direction of each assay. [Fang et al.](https://pubmed.ncbi.nlm.nih.gov/23844980/) · [Raimi et al.](https://pubmed.ncbi.nlm.nih.gov/29967067/)
+
+PANTHER places the Af293 protein in PTHR45955:SF1. Q4WJF0 contributes experimental evidence for the ancestral mutase and fungal chitin rows. The UDP-GlcNAc process seeds are confined to Bilateria. Its transfer to the fungal leaf has independent support from the coupled mutase/Uap1 assay. [Gene phylogeny](agm1-phylo.yaml) · [Family PAINT slice](../../../interpro/panther/PTHR45955/PTHR45955-paint.tsv)
+
+GO:0004610 is an is_a descendant of GO:0016868. In contrast, neither UDP-GlcNAc biosynthesis nor chitin biosynthesis entails GO:0005975 in the is_a/part_of ancestry. Both fall under carbohydrate **derivative** metabolism (GO:1901135). The generic domain mapping to GO:0005975 cannot be dismissed merely as a redundant ancestor. [Mutase ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0004610/ancestors?relations=is_a,part_of) · [UDP-GlcNAc ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0006048/ancestors?relations=is_a,part_of) · [Chitin ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0006031/ancestors?relations=is_a,part_of)
+
+The same 549-residue enzyme sequence is deposited for 4BJU and 5OAW. Of these residues, 545 match the 566-residue Af293 Q4WJF0 reference. Neither of the two SIFTS-mapped accessions matches the deposited protein exactly. The reference locus is identified, while the strain of the cDNA donor remains unresolved. [Sequence comparison](../../../modules/hexosamine_biosynthesis-source-analysis/agm1-structures.tsv)
+
+The second paper reused the wild-type constants. [source: PMID:29967067 "The values for the wild-type enzyme have been reported earlier but are shown here for comparison purposes with AfAGM1_S69A and AfAGM1_S507A mutants [12]."]

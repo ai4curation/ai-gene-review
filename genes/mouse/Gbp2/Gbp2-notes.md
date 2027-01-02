@@ -9,15 +9,11 @@ behind half of this gene's rows.
 
 ## Mechanism (what the verdicts are built on)
 
-1. **Vacuole lysis.** [PMID:24739961, "guanylate-binding proteins are recruited to intracellular bacterial pathogens
-   and are necessary to induce the lysis of the pathogen-containing vacuole"]; for Toxoplasma this was seen directly
-   [PMID:31964735, "mGBP2 mediates disruption of the parasitophorous vacuole membrane (PVM) and directly assaults the
-   plasma membrane of the parasite"].
-2. **Coating cytosolic bacteria and recruiting Irgb10.** [PMID:27693356, "IRGB10 directly targeted Gram-negative
-   bacteria decorated by GBPs"]; UniProt names Gm12250/Irgb10 explicitly.
-3. **Ligand liberation -> sensors.** [PMID:25774716, "GBPs promote bacteriolysis in the cytosol and the exposure of
-   bacterial DNA to cytosolic innate immune sensors"]; caspase-11 side: [PMID:24715728]. Gene-specific AIM2 evidence:
-   [PMID:25774715, "GBP2 and GBP5 play a non-redundant role in the activation of the AIM2 inflammasome"].
+1. **Vacuole lysis.** [source: PMID:24739961 "guanylate-binding proteins are recruited to intracellular bacterial pathogens and are necessary to induce the lysis of the pathogen-containing vacuole"]; for Toxoplasma this was seen directly
+   [source: PMID:31964735 "mGBP2 mediates disruption of the parasitophorous vacuole membrane (PVM) and directly assaults the plasma membrane of the parasite"].
+2. **Coating cytosolic bacteria and recruiting Irgb10.** [source: PMID:27693356 "IRGB10 directly targeted Gram-negative bacteria decorated by GBPs"]; UniProt names Gm12250/Irgb10 explicitly.
+3. **Ligand liberation -> sensors.** [source: PMID:25774716 "GBPs promote bacteriolysis in the cytosol and the exposure of bacterial DNA to cytosolic innate immune sensors"]; caspase-11 side: [PMID:24715728]. Gene-specific AIM2 evidence:
+   [source: PMID:25774715 "GBP2 and GBP5 play a non-redundant role in the activation of the AIM2 inflammasome"].
 4. **Pseudomonas:** Gbp2-/- BMDMs show reduced caspase-1 cleavage and IL-1beta/IL-18 release [PMID:30062052].
 
 ## The orthology-transfer problem (half the rows)
@@ -32,7 +28,7 @@ needed one, rather than as source defects (MGI is unreachable here, so donor row
   GBP1 review marks three of them over-annotated and keeps three non-core; this review mirrors that.
 
 **GO:0004382 GDP phosphatase activity** is the clearest case: transferred from human GBP1, but hGBP2 - the closer
-relative - makes GDP, not GMP [PMID:8706832, "although GDP rather than GMP was the major reaction product"], and
+relative - makes GDP, not GMP [source: PMID:8706832 "although GDP rather than GMP was the major reaction product"], and
 "Both hGBP1 and hGBP2 failed to hydrolyze GDP"; the mouse record itself says "the major reaction product is GDP".
 MARK_AS_OVER_ANNOTATED, not REMOVE - the donor biochemistry is real.
 

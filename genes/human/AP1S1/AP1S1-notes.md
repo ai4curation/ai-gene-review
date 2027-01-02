@@ -28,9 +28,7 @@ membrane; Peripheral membrane protein; Cytoplasmic side` and `Membrane, clathrin
 pit`, all `ECO:0000269|PubMed:9733768`.
 
 The three sigma1 paralogs are not interchangeable in expression but are in biochemistry:
-[PMID:20203623 "The ubiquitously expressed AP-1-sigma1A complex mediates protein sorting
-between the trans-Golgi network and early endosomes."] and [PMID:27411398 "Tissues express
-σ1A and one of the σ1B and σ1C isoforms."]. sigma1A is the ubiquitous one; sigma1B is the
+[source: PMID:20203623 "The ubiquitously expressed AP-1-sigma1A complex mediates protein sorting between the trans-Golgi network and early endosomes."] and [source: PMID:27411398 "Tissues express σ1A and one of the σ1B and σ1C isoforms."]. sigma1A is the ubiquitous one; sigma1B is the
 neuron-enriched one whose loss causes X-linked intellectual disability.
 
 There is a solved structure containing this exact protein: PDB 4P6Z, 3.0 A, with
@@ -45,17 +43,9 @@ Cargo sorting signals come in two flavours and they bind different parts of AP-1
 Tyrosine-based YXXØ motifs bind mu1. Dileucine-based `[DE]XXXL[LI]` motifs bind
 **neither subunit alone** — they bind the gamma-sigma1 hemicomplex:
 
-- [PMID:14691137 "We have used a yeast three-hybrid assay to demonstrate that
-  [DE]XXXL[LI]-type signals from the human immunodeficiency virus negative factor protein
-  and the lysosomal integral membrane protein II interact with combinations of the gamma
-  and sigma1 subunits of AP-1 and the delta and sigma3 subunits of AP-3, but not the
-  analogous combinations of AP-2 and AP-4 subunits."]
-- [PMID:17360967 "the gamma/sigma1 or alpha/sigma2 hemicomplexes bound the dileucine-based
-  motifs of several proteins quite strongly, whereas binding by the beta1/mu1 and beta2/mu2
-  hemicomplexes, and the individual beta or mu subunits, was extremely weak or undetectable."]
-- [PMID:21097499 "(D/E) XXX L(L/I) signals, on the other hand, do not bind to any single AP
-  subunit but to combinations of γ-σ1, α-σ2, and δ-σ3 subunits, as demonstrated by the use
-  of yeast three-hybrid (Y3H) and in vitro binding assays"]
+- [source: PMID:14691137 "We have used a yeast three-hybrid assay to demonstrate that [DE]XXXL[LI]-type signals from the human immunodeficiency virus negative factor protein and the lysosomal integral membrane protein II interact with combinations of the gamma and sigma1 subunits of AP-1 and the delta and sigma3 subunits of AP-3, but not the analogous combinations of AP-2 and AP-4 subunits."]
+- [source: PMID:17360967 "the gamma/sigma1 or alpha/sigma2 hemicomplexes bound the dileucine-based motifs of several proteins quite strongly, whereas binding by the beta1/mu1 and beta2/mu2 hemicomplexes, and the individual beta or mu subunits, was extremely weak or undetectable."]
+- [source: PMID:21097499 "(D/E) XXX L(L/I) signals, on the other hand, do not bind to any single AP subunit but to combinations of γ-σ1, α-σ2, and δ-σ3 subunits, as demonstrated by the use of yeast three-hybrid (Y3H) and in vitro binding assays"]
 
 The "not any single subunit" clause is exactly what the `contributes_to` qualifier is for,
 and it is why the core function below uses `contributes_to_molecular_function` rather than
@@ -64,21 +54,12 @@ and it is why the core function below uses `contributes_to_molecular_function` r
 Crucially the evidence is on **sigma1A specifically**, not on AP-1 generically — which is
 the distinction the review is supposed to draw:
 
-- Point mutants of sigma1A itself kill the binding: [PMID:21097499 "This is evidenced by
-  the loss of signal binding by the σ2 V88D or L103S substitutions and the homologous σ1A
-  V88D and I103S and σ3A V94D and L109S substitutions."]
-- Mismatched hemicomplexes do not bind: [PMID:39269494 "These experiments showed that
-  σ1AWT, in combination with γ1 but not with the homologous AP-2 αC and AP-3 δ subunits,
-  interacted with the cytosolic tail of LIMP-II and tyrosinase"].
-- The structure puts the cargo mimic on sigma1 directly: [PMID:24843023 "E62 forms a salt
-  bridge with R15 of AP1 γ subunit, fulfilling the role of the 'acidic residue' within the
-  sorting motif, while L66 and V67 embed into the hydrophobic pocket on AP1 σ1 that
-  accommodates the canonical dileucine residues"]. That is the 4P6Z structure, whose
+- Point mutants of sigma1A itself kill the binding: [source: PMID:21097499 "This is evidenced by the loss of signal binding by the σ2 V88D or L103S substitutions and the homologous σ1A V88D and I103S and σ3A V94D and L109S substitutions."]
+- Mismatched hemicomplexes do not bind: [source: PMID:39269494 "These experiments showed that σ1AWT, in combination with γ1 but not with the homologous AP-2 αC and AP-3 δ subunits, interacted with the cytosolic tail of LIMP-II and tyrosinase"].
+- The structure puts the cargo mimic on sigma1 directly: [source: PMID:24843023 "E62 forms a salt bridge with R15 of AP1 γ subunit, fulfilling the role of the 'acidic residue' within the sorting motif, while L66 and V67 embed into the hydrophobic pocket on AP1 σ1 that accommodates the canonical dileucine residues"]. That is the 4P6Z structure, whose
   chain S is this protein.
 
-All three sigma1 paralogs bind these signals — [PMID:21097499 "we show that the AP-1
-γ1-σ1A, γ1-σ1B, and γ1-σ1C hemicomplexes recognize all (D/E) XXX L(L/I) signals tested,
-whereas γ2-σ1A and γ2-σ1B have a more restricted specificity."] — so this is a shared
+All three sigma1 paralogs bind these signals — [source: PMID:21097499 "we show that the AP-1 γ1-σ1A, γ1-σ1B, and γ1-σ1C hemicomplexes recognize all (D/E) XXX L(L/I) signals tested, whereas γ2-σ1A and γ2-σ1B have a more restricted specificity."] — so this is a shared
 sigma1 function, not an AP1S1-private one. It is still a function of AP1S1.
 
 **There is no GO term for it.** GO has GO:0089710 `endocytic targeting sequence binding`
@@ -229,14 +210,8 @@ surface binds tightly to the extracellular macromolecule (the ligand) that it re
 the plasma-membrane region containing the receptor-ligand complex then undergoes
 endocytosis". This is a plasma-membrane process, and AP-1 is not a plasma-membrane
 adaptor — AP-2 is. AP-1 recruitment is Arf1-GTP- and PI4P-dependent at the TGN
-[PMID:15377783 "TGN localization of AP-1 depends on the small GTPase, Arf1, and the
-phosphoinositide, PI-4-P."] and [PMID:23415225 "AP-1 is a clathrin adaptor complex that
-sorts cargo between the trans-Golgi network and endosomes. AP-1 recruitment to these
-compartments requires Arf1-GTP."]. The current statement of AP-1's scope is the same
-[PMID:39269494 "AP-1 is a clathrin-associated complex that mediates sorting of
-transmembrane proteins between the trans-Golgi network (TGN) and endosomes in all cells,
-as well as polarized sorting to the basolateral surface of epithelial cells and the
-somatodendritic domain of neurons"].
+[source: PMID:15377783 "TGN localization of AP-1 depends on the small GTPase, Arf1, and the phosphoinositide, PI-4-P."] and [source: PMID:23415225 "AP-1 is a clathrin adaptor complex that sorts cargo between the trans-Golgi network and endosomes. AP-1 recruitment to these compartments requires Arf1-GTP."]. The current statement of AP-1's scope is the same
+[source: PMID:39269494 "AP-1 is a clathrin-associated complex that mediates sorting of transmembrane proteins between the trans-Golgi network (TGN) and endosomes in all cells, as well as polarized sorting to the basolateral surface of epithelial cells and the somatodendritic domain of neurons"].
 
 And the cited paper contains no endocytosis experiment: it is a gamma2-adaptin
 identification paper whose sigma1A content is a yeast two-hybrid interaction and whose
@@ -254,21 +229,15 @@ network, and on some endosomes**." Decided from the definition, not the label: A
 ## 7. Disease and cargo biology
 
 MEDNIK / IDEDNIK syndrome (MIM 609313), autosomal recessive. Originally a founder splice
-mutation [PMID:19057675 "Here, we describe the first mutation in the human AP1S1 gene,
-encoding the small subunit sigma1A of the AP-1 complex. This founder splice mutation,
-which leads to a premature stop codon, was found in four families"], with zebrafish
+mutation [source: PMID:19057675 "Here, we describe the first mutation in the human AP1S1 gene, encoding the small subunit sigma1A of the AP-1 complex. This founder splice mutation, which leads to a premature stop codon, was found in four families"], with zebrafish
 knockdown rescued by WT but not truncated human AP1S1 mRNA — a clean loss-of-function
 demonstration in vivo, in both perturbation directions.
 
 The 2024 paper is the mechanistically decisive one and reframes the disease: the L90P
 missense allele, previously thought to cause a distinct non-syndromic enteropathy, causes
 full MEDNIK, and it does so by failing at exactly the two sigma1A jobs identified above
-[PMID:39269494 "The σ1A L90P variant is largely unable to assemble into the AP-1
-complex."] and [PMID:39269494 "Importantly, we observed that the L90P substitution
-completely abolished the interaction of the γ1-σ1A hemicomplex with the LIMP-II and
-tyrosinase tails in the Y3H assay"]. It also shows sigma1A is required to get AP-1 onto
-membranes at all: [PMID:39269494 "Expression of myc-tagged σ1AWT rescued TGN/endosomal γ1
-staining, whereas expression of myc-tagged σ1AL90P did not"] in triple sigma1-KO cells.
+[source: PMID:39269494 "The σ1A L90P variant is largely unable to assemble into the AP-1 complex."] and [source: PMID:39269494 "Importantly, we observed that the L90P substitution completely abolished the interaction of the γ1-σ1A hemicomplex with the LIMP-II and tyrosinase tails in the Y3H assay"]. It also shows sigma1A is required to get AP-1 onto
+membranes at all: [source: PMID:39269494 "Expression of myc-tagged σ1AWT rescued TGN/endosomal γ1 staining, whereas expression of myc-tagged σ1AL90P did not"] in triple sigma1-KO cells.
 
 Cargo: copper pumps ATP7A/ATP7B [PMID:24754424], tight-junction ZO-1 and claudin-3 in
 intestinal epithelium [PMID:32306098], EGFR recycling versus lysosomal degradation
@@ -278,8 +247,7 @@ ComplexPortal NAS `melanosome assembly` row defensible rather than a bare comple
 projection.
 
 sigma1A also has a non-coat role in endosome maturation, but the evidence is mouse
-synaptosomes: [PMID:27411398 "AP-1/σ1A-ArfGAP1-Rabex-5 complex formation leads to more
-endosomal Rabex-5 and enhanced, Rab5(GTP)-stimulated Vps34 PI3-kinase activity"]. Note a
+synaptosomes: [source: PMID:27411398 "AP-1/σ1A-ArfGAP1-Rabex-5 complex formation leads to more endosomal Rabex-5 and enhanced, Rab5(GTP)-stimulated Vps34 PI3-kinase activity"]. Note a
 nuance affinage flattened: Rabex-5 binds sigma1B, not sigma1A, directly — "Unexpectedly,
 Rabex-5 binds σ1B, not σ1A" — the sigma1A link is indirect via ArfGAP1. Because this is
 mouse-only I have not created a human NEW row for it; it is a knowledge gap instead.
@@ -350,3 +318,34 @@ RCSB API rather than by searching the gene symbol.
 - 53 references, every one with a `reference_review`. 175 `supporting_text` quotes, all
   verbatim per `checkquotes.py`.
 - 4 residue claims, all resolving against the live sequences.
+
+## 2026-12-29 source-specific campaign review
+
+Native retrieval preserved all 53 GOA contexts. The inherited structural-molecule NEW is assessed separately. Both splice products retain UniProt's primary/secondary identifier strings; the native parser does not split IsoId aliases. Sigma1A/B/C are paralogs, not these splice products.
+
+Sigma1A contributes to AP-1 assembly and gamma/sigma1 acidic-dileucine recognition (PMID:17360967, PMID:21097499, PMID:24843023). Direct beta1 clathrin binding and complex-level lipid recruitment do not establish those activities for sigma1A. One integrated core combines its structural contribution with contributes_to cargo adaptor activity (GO:0140312); GO:0035615's endocytic-vesicle restriction is inappropriate for the principal TGN/endosome route.
+
+Variant recognition and assembly differ: gamma2 assembles with sigma1A/B but not sigma1C in the tested experiments (PMID:21097499). L90P affects assembly/abundance and cargo recognition; wild-type rescue was tested in triple-sigma-paralog knockout cells (PMID:39269494). These results do not prove universal sigma1A-specific necessity or one mechanism for every allele.
+
+Newly fetched PMID:23423674 reports patient-fibroblast ATP7A trafficking rescued by wild-type AP1S1, not intrinsic sigma1A copper transport. Its publisher erratum corrects MDI and an aminotransferase abbreviation, not the rescue result. Full text was not accessed. PMID:32306098 supplies epithelial perturbation/rescue evidence, whose downstream phenotype does not by itself establish direct cargo binding.
+
+The provider account already describes sigma1A–ArfGAP1–Rabex-5 indirectly; the earlier preparation's direct-binding accusation was incorrect. PMID:27411398 distinguishes that route from direct sigma1B–Rabex-5 binding. PMID:20203623 is full-text cached and uses gamma1 imaging after tagged-sigma imaging was inconclusive. The 2016 sigma1B-null synaptosome work supplies additional sigma1A corroboration. These are qualified ortholog/complex observations, not direct human sigma1A imaging.
+
+GO:0009615 includes expression responses. Primary HTML Tables 1–3 of PMID:16548883 identify AP1S1 and qRT-PCR follow-up for two EV71 strains, correcting the old unvalidated-screen-hit rationale. Native retrieval left the cache abstract-only after XML/HTML/PDF access failures. An OPEN table-check request records the target evidence; no cached table quotation or PDF inspection is invented. Expression response does not imply antiviral activity.
+
+The abstract-only PMID:9733768 cannot justify asserting that the full paper contains no sigma1A endocytosis evidence. The native receptor-mediated-endocytosis context remains UNDECIDED.
+
+Reactome assessments distinguish donor membrane, carrier, cargo destination and soluble coat pool. Six events support correction to TGN membrane from their own context, without claiming a GO is_a/part_of relationship to Golgi membrane. Root Golgi apparatus annotations retain their resolution. R-HSA-432688 explicitly mentions lysosomal cargo and a VAMP-containing carrier proceeding to its destination; R-HSA-432707 describes scission. Their participant compartment/timing remains unresolved. Transient peripheral lysosomal association could qualify. Inaccessible ContentService graphs and UniProt omission are not negative localization evidence.
+
+Broad transport and coat terms remain meaningful. Thin PTHR11753/PAINT data do not constitute a full phylogeny; donor counts and self-seeding are not weaknesses. No target match in the pinned GO-CAM index is not a live absence claim or reason for NEW processes. No new process is proposed. Existing bioinformatics and provider files remain unchanged and were not rerun. Unsupported LOW_QUALITY flags are replaced by verification/relevance limits. The new synthesis is manual; DRAFT delivery does not settle every biological question.
+
+
+## 2026-12-29 scientific feedback correction
+
+PR #10852 review 6543632994 prompted restoration of the cargo-recognition core, four residue claims and thirteen propagation assessments. The prior interim commit collapsed two cores, removed the motif-binding proposal and most propagation details, and narrowed the biological questions; this correction restores supported detail while qualifying historical claims. The original history record remains unchanged and a new native history records the correction.
+
+The cargo-recognition core again contributes to GO:0035615; structure is a separate core. Current QuickGO explicitly places GO:0035615 under GO:0140312, so the reviewer's lateral-sibling argument reflects an older ancestor snapshot. Nonetheless the clathrin-specific claim is supported for AP-1 and should be retained. The endocytic-only definition remains an ontology question. The dileucine-signal proposal is restored after bounded live searches, with no assertion that every possible synonym was exhaustively searched. The former ontology-only knowledge gap is represented by that proposal and question, as required by the current knowledge-gap policy. Biological gaps are retained with narrower evidence boundaries.
+
+All three lysosomal-membrane contexts are UNDECIDED: endosomal sorting and lysosome-bound cargo do not establish limiting-membrane residence, but do not rule out transient association. Membrane is TOO_GENERAL at the claim level; the HDA fractionation result itself is not rejected. Three TGN refinements now include companion-event body text. Receptor-mediated endocytosis remains UNDECIDED: the AP-1/AP-2 compartment distinction argues against a direct uptake role, but does not substitute for reading the specific original assay. These three lysosomal rows and the endocytosis row need source resolution; UNDECIDED alone does not define the computed status. The exact native warning/status result is recorded after validation, without padding evidence merely to obtain COMPLETE.
+
+Prior reference audits and donor resolution are preserved with dated scope; they are not relabelled as a newly inspected complete PAINT phylogeny. Small live API checks and the sequence-pinned residue checks are recorded separately. Repeated Reactome process disclaimers were removed; cached event narratives still do not establish every subunit's physical localization. The ATP7A rescue/erratum, EV71 table findings and ArfGAP1-mediated sigma1A route remain unchanged.

@@ -24,18 +24,12 @@
 ## What the papers show
 
 - Recombinant PMK, MVK and DMD of S. solfataricus are all active, and cell-free extracts convert
-  only the classical-pathway intermediates [PMID:23378249 "Biochemical characterization using
-  recombinant proteins showed that the orthologues of the enzymes catalyzing the late steps of the
-  classical pathway, i.e. MVA kinase, PMK and DMD, are all active."; PMID:23378249 "in vitro
-  conversion of the intermediates in the classical and modified pathways by cell-free extract from
-  S. solfataricus indicated that only the classical pathway likely works in the organism."].
+  only the classical-pathway intermediates [source: PMID:23378249 "Biochemical characterization using recombinant proteins showed that the orthologues of the enzymes catalyzing the late steps of the classical pathway, i.e. MVA kinase, PMK and DMD, are all active."] [source: PMID:23378249 "in vitro conversion of the intermediates in the classical and modified pathways by cell-free extract from S. solfataricus indicated that only the classical pathway likely works in the organism."].
   UniProt records Km 77 uM for (R,S)-5-phosphomevalonate and Vmax 5.1 umol/min/mg at 37 C from
   this paper. Abstract only in the cache.
-- Independent kinetic characterisation of the same protein [PMID:24327557 "In our experiments, S.
-  solfataricus PMK and MDD activities were detected in steady-state kinetic experiments and GC-MS
-  assays, respectively"]; Table 3 gives Km(MVAP) 23.1 uM and kcat 1.98 s-1 for gi 15899698.
+- Independent kinetic characterisation of the same protein [source: PMID:24327557 "In our experiments, S. solfataricus PMK and MDD activities were detected in steady-state kinetic experiments and GC-MS assays, respectively"]; Table 3 gives Km(MVAP) 23.1 uM and kcat 1.98 s-1 for gi 15899698.
 - SsPmvk is essentially inactive at 22 C, as expected for a hyperthermophile enzyme
-  [PMID:40842514 "Given that SsPmvk was essentially inactive at 22 °C"].
+  [source: PMID:40842514 "Given that SsPmvk was essentially inactive at 22 °C"].
 
 ## Does it perform the classical reaction?
 

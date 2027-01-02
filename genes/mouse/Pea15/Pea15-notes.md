@@ -15,15 +15,15 @@ with human PEA15 (Q15121). No ProtNLM2 files or prediction-evidence folders were
 ### Evolutionary grounding
 - PANTHER PTHR48169 (DED domain-containing protein) is heterogeneous: SF1 = PEA15, SF3 = CFLAR,
   SF7 = caspase-8/10 and viral DED proteins. Only SF1-specific functions are considered for PEA15.
-- Mouse and human PEA-15 are 96% identical [PMID:8662970 "PEA-15-deduced protein sequence (130 amino acids) shared no similarity with known proteins but is 96% identical to its human counterpart"].
+- Mouse and human PEA-15 are 96% identical [source: PMID:8662970 "PEA-15-deduced protein sequence (130 amino acids) shared no similarity with known proteins but is 96% identical to its human counterpart"].
 - IBA GO:1902042 at PTN008298780 has mouse Pea15 itself as an experimental donor.
 
 ### Mouse-specific experimental evidence (what is established in this species)
-- Cytosolic localization [PMID:7861130 "PEA-15 was found mainly in the cytosol"].
+- Cytosolic localization [source: PMID:7861130 "PEA-15 was found mainly in the cytosol"].
 - Phosphosites Ser104 (PKC) and Ser116 (CaMKII) in astrocytes [PMID:9721757].
-- Fas inhibition (overexpression, phosphosite mutants) [PMID:10588860 "the differential effect is evident at the level of caspase-8 activity which is inhibited via Fas activation"]; the same paper reports increased TNFR1 apoptosis, contradicted by knockout data.
-- Pea15-null astrocytes are sensitised to TNF; re-expression rescues [PMID:10493725 "our results demonstrate that PEA-15 expression increases astrocyte survival after exposure to TNF"]. In vitro GST pull-down with FADD and caspase-8.
-- ERK cytoplasmic sequestration: genetic deletion increases ERK nuclear localization [PMID:11702783 "Genetic deletion of PEA-15 results in increased ERK nuclear localization"]; T cells [PMID:20354143]; testis [PMID:17504918]; endogenous co-IP in SCN, light-induced dissociation [PMID:29383758].
+- Fas inhibition (overexpression, phosphosite mutants) [source: PMID:10588860 "the differential effect is evident at the level of caspase-8 activity which is inhibited via Fas activation"]; the same paper reports increased TNFR1 apoptosis, contradicted by knockout data.
+- Pea15-null astrocytes are sensitised to TNF; re-expression rescues [source: PMID:10493725 "our results demonstrate that PEA-15 expression increases astrocyte survival after exposure to TNF"]. In vitro GST pull-down with FADD and caspase-8.
+- ERK cytoplasmic sequestration: genetic deletion increases ERK nuclear localization [source: PMID:11702783 "Genetic deletion of PEA-15 results in increased ERK nuclear localization"]; T cells [PMID:20354143]; testis [PMID:17504918]; endogenous co-IP in SCN, light-induced dissociation [PMID:29383758].
 - ERK-to-RSK2 scaffolding; PEA-15-null lymphocytes show impaired RSK2 activation [PMID:18077417].
 - Organismal phenotypes (not annotated as process participation): spatial learning [PMID:19917132], T-cell cytokine phenotypes (conflicting directions: PMID:20354143 vs PMID:26317969), spermatocyte apoptosis [PMID:17504918], adipose expansion/insulin sensitivity [PMID:33772049].
 

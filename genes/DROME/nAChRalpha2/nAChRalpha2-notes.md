@@ -39,15 +39,11 @@ TMX3-enabled expression papers).
 
 1. **Gene / expression.** Ligand-binding-type alpha subunit (vicinal Cys pair in
    loop C), gene at 96A next to ALS (nAChRalpha1) and SBD (nAChRbeta2)
-   [PMID:2117557 "The deduced D alpha 2 protein shows the structural features
-   of ligand-binding nAChR alpha-subunits"]. Transcripts and protein only in CNS;
-   protein in synaptic neuropil [PMID:7861114 "Transcripts and protein from the
-   D alpha 2 gene were detected exclusively in the central nervous system"].
+   [source: PMID:2117557 "The deduced D alpha 2 protein shows the structural features of ligand-binding nAChR alpha-subunits"]. Transcripts and protein only in CNS;
+   protein in synaptic neuropil [source: PMID:7861114 "Transcripts and protein from the D alpha 2 gene were detected exclusively in the central nervous system"].
 2. **Native complex.** Co-immunoprecipitates with ALS from fly heads
-   [PMID:10820216 "ALS-specific antibodies coprecipitate Dalpha2, and vice
-   versa"]; ALS, Dalpha2 and SBD are integral components of one native complex
-   [PMID:11796753 "revealed the existence of nAChR complexes that include ALS,
-   D(alpha)2 and SBD as integral components"].
+   [source: PMID:10820216 "ALS-specific antibodies coprecipitate Dalpha2, and vice versa"]; ALS, Dalpha2 and SBD are integral components of one native complex
+   [source: PMID:11796753 "revealed the existence of nAChR complexes that include ALS, D(alpha)2 and SBD as integral components"].
 3. **Channel function only as a heteromer subunit.**
    - Early report: SAD cRNA alone gave nicotine-gated cation channels in oocytes
      [PMID:1697262]. Not reproduced later.

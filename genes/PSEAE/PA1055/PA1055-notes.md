@@ -15,9 +15,7 @@ scanned PDF with no text, and the PDF could not be retrieved.
   PANTHER PTHR34583:SF2 [file:PSEAE/PA1055/PA1055-uniprot.txt].
 - Second gene of the six-gene sha cluster PA1054-PA1059. The authors name the
   cluster shaABCDEFG for six genes, as in other Gram-negative Mrp operons,
-  where mrpA and mrpB are fused [PMID:29218041 "This group belongs to bacteria
-  such as Pseudomonas aeruginosa and Vibrio cholerae, in which it appears that
-  the mrpA gene is fused with the mrpB gene encoding a fusion protein"]. So
+  where mrpA and mrpB are fused [source: PMID:29218041 "This group belongs to bacteria such as Pseudomonas aeruginosa and Vibrio cholerae, in which it appears that the mrpA gene is fused with the mrpB gene encoding a fusion protein"]. So
   PA1054 = ShaAB and, by gene order and family, PA1055 = ShaC (MrpC). The
   abstract names only PA1054 (shaA) explicitly; the PA1055 = ShaC mapping is
   an inference.
@@ -26,13 +24,8 @@ scanned PDF with no text, and the PDF could not be retrieved.
 
 - The whole cluster PA1054-PA1059, but not the cluster with PA1054 deleted,
   complemented Na+ sensitivity and the antiport defect of E. coli TO114
-  [PMID:16030218 "The gene cluster PA1054 to PA1059, but not the cluster with
-  a deletion of PA1054, complemented a growth defect in the presence of 0.2 M
-  NaCl and a defect in Na+/H+ antiport activity of the Escherichia coli TO114
-  mutant lacking the three major Na+/H+ antiporters"].
-- The abstract reports disruption of PA1054 only in P. aeruginosa [PMID:16030218 "We disrupted
-  PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance
-  during growth, Na+ efflux, and pathogenicity in mice."].
+  [source: PMID:16030218 "The gene cluster PA1054 to PA1059, but not the cluster with a deletion of PA1054, complemented a growth defect in the presence of 0.2 M NaCl and a defect in Na+/H+ antiport activity of the Escherichia coli TO114 mutant lacking the three major Na+/H+ antiporters"].
+- The abstract reports disruption of PA1054 only in P. aeruginosa [source: PMID:16030218 "We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice."].
 - So the abstract describes no PA1055 mutant (full text not read). The IMP rows on PA1055 rest on a PA1054
   mutant plus whole-cluster complementation. The cluster data do show that
   the six gene products together make a Na+/H+ antiporter that is largely
@@ -41,20 +34,13 @@ scanned PDF with no text, and the PDF could not be retrieved.
 ### Mrp/Sha complex biology (family)
 
 - Activity needs the hetero-oligomeric complex of all subunits
-  [PMID:20624916 "Antiport activity requires hetero-oligomeric complexes of
-  all six or seven hydrophobic Mrp proteins (MrpA-MrpG)."], [PMID:29218041
-  "Generally, all Mrp subunits, mrpA-G, are required for enzymatic activity."].
-- MrpC is the NuoK/ND4L homologue [PMID:29218041 "the small subunit MrpC has
-  homology with NuoK"]. In the 2.2 A B. pseudofirmus structure, MrpC sits at a
-  hydrated region proposed to carry Na+ [PMID:36241630 "the pronounced
-  hydration in the vicinity of MrpC suggests a role in sodium transfer"]. The
+  [source: PMID:20624916 "Antiport activity requires hetero-oligomeric complexes of all six or seven hydrophobic Mrp proteins (MrpA-MrpG)."], [source: PMID:29218041 "Generally, all Mrp subunits, mrpA-G, are required for enzymatic activity."].
+- MrpC is the NuoK/ND4L homologue [source: PMID:29218041 "the small subunit MrpC has homology with NuoK"]. In the 2.2 A B. pseudofirmus structure, MrpC sits at a
+  hydrated region proposed to carry Na+ [source: PMID:36241630 "the pronounced hydration in the vicinity of MrpC suggests a role in sodium transfer"]. The
   MrpC-Q70A mutant keeps antiport activity but loses the monomeric complex
-  [PMID:20624916 "Two mutants, MrpB-P37G and MrpC-Q70A, showed a normal
-  phenotype but lacked the MrpA-MrpG monomeric complex while retaining the
-  dimeric hetero-oligomeric complex."].
+  [source: PMID:20624916 "Two mutants, MrpB-P37G and MrpC-Q70A, showed a normal phenotype but lacked the MrpA-MrpG monomeric complex while retaining the dimeric hetero-oligomeric complex."].
 - Archaeal membrane-bound hydrogenase (MBH) contains an Mrp-like
-  Na+-translocating module [PMID:29754813 "The Na+-translocating unit, absent
-  in complex I, resembles that found in the Mrp H+/Na+ antiporter"].
+  Na+-translocating module [source: PMID:29754813 "The Na+-translocating unit, absent in complex I, resembles that found in the Mrp H+/Na+ antiporter"].
 
 ### Annotation decisions (summary)
 

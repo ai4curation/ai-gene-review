@@ -6,9 +6,9 @@
 - Domains: C-terminal tetrapyrrole methylase (Pfam PF00590; InterPro IPR000878/IPR006366 CobA/CysG_C), plus fungal-specific Met1 family signature IPR012066; PANTHER PTHR45790:SF6 [UniProt:P36150].
 
 ## Evidence
-- MET1 cloned and shown identical to MET20; Met1p and Met8p both required for siroheme synthesis [PMID:9003798 "Sequence similitudes as well as complementation studies indicate that Met1p and Met8p are both involved in siroheme biosynthesis."].
-- Siroheme is the sulfite reductase prosthetic group [PMID:9003798 "Siroheme is a uroporphyrinogen III-derivative used by sulfite reductase as a prosthetic group."].
-- Complementation of bacterial cysG mutants defines MET1 as the SAM-dependent methyltransferase [PMID:10051442 "The conclusion drawn from these experiments is that MET1 encodes the S-adenosyl-l-methionine uroporphyrinogen III transmethylase activity, and MET8 encodes the dehydrogenase and chelatase activities"].
+- MET1 cloned and shown identical to MET20; Met1p and Met8p both required for siroheme synthesis [source: PMID:9003798 "Sequence similitudes as well as complementation studies indicate that Met1p and Met8p are both involved in siroheme biosynthesis."].
+- Siroheme is the sulfite reductase prosthetic group [source: PMID:9003798 "Siroheme is a uroporphyrinogen III-derivative used by sulfite reductase as a prosthetic group."].
+- Complementation of bacterial cysG mutants defines MET1 as the SAM-dependent methyltransferase [source: PMID:10051442 "The conclusion drawn from these experiments is that MET1 encodes the S-adenosyl-l-methionine uroporphyrinogen III transmethylase activity, and MET8 encodes the dehydrogenase and chelatase activities"].
 - Nucleus HDA from SWAT-tag library screen (PMID:26928762); MET1 not named in cached text (supplementary data).
 
 ## Pathway context

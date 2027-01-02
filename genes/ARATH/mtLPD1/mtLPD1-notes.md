@@ -15,9 +15,9 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   mitochondrial At1g48030 protein.
 - Mitochondrial paralog: mtLPD2, At3g17240 (UniProt Q9M5K2); reviewed in
   `genes/ARATH/mtLPD2/`. The two share 94% identity
-  [PMID:11743115 "These predicted proteins are identical in length (507 amino acids) and share 94% identity at the amino acid level."].
+  [source: PMID:11743115 "These predicted proteins are identical in length (507 amino acids) and share 94% identity at the amino acid level."].
 - In the Rostock (Bauwe/Timm) nomenclature, mtLPD1 is GDC-L1
-  [PMID:31413204 "GDC-L1 (mtLPD1; At1g48030), GDC-L2 (AT3G17240)"]. The
+  [source: PMID:31413204 "GDC-L1 (mtLPD1; At1g48030), GDC-L2 (AT3G17240)"]. The
   "GCS-L1" of the Wittmiss et al. 2020 stoichiometry paper (same group) is taken
   to be the same protein; the cached abstract does not give the locus.
 - Mitochondrial transit peptide 1..36 (cleavage after Phe-36 determined
@@ -29,11 +29,11 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
 
 - Dihydrolipoyl dehydrogenase (E3, L protein): reoxidizes protein-bound
   dihydrolipoamide using NAD+ via FAD (UniProt CATALYTIC ACTIVITY, RHEA:15045)
-  [PMID:22303256 "This reaction is catalyzed by L-protein, a homodimeric dihydrolipoamide dehydrogenase (EC 1.8.1.4). Electrons are first transferred to the co-factor FAD that is re-oxidized by NAD + resulting in the formation of NADH"].
+  [source: PMID:22303256 "This reaction is catalyzed by L-protein, a homodimeric dihydrolipoamide dehydrogenase (EC 1.8.1.4). Electrons are first transferred to the co-factor FAD that is re-oxidized by NAD + resulting in the formation of NADH"].
 - Direct biochemistry on the Arabidopsis protein: recombinant mtLPD1 was
   characterized and is inhibited by NADH and redox-regulated by thioredoxins
   (abstract only)
-  [PMID:38518065 "biochemical analysis of recombinant mtLPD1 supported this. It also revealed mtLPD1 inhibition by NADH"].
+  [source: PMID:38518065 "biochemical analysis of recombinant mtLPD1 supported this. It also revealed mtLPD1 inhibition by NADH"].
   A methods chapter describes expression, purification, activity and redox
   regulation of plant mtLPD1 (abstract only) [PMID:38861078].
 - Note: the recombinant L protein in the TRXo1 paper (PMID:31413204) was the pea
@@ -43,26 +43,26 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
 
 - Mitochondrial E3 is shared by four complexes: GDC, pyruvate dehydrogenase,
   2-oxoglutarate dehydrogenase and branched-chain 2-oxoacid dehydrogenase
-  [PMID:38861078 "its function is required to drive four multienzymes involved in photorespiration, the tricarboxylic acid (TCA) cycle, and the degradation of branched-chain amino acids"].
+  [source: PMID:38861078 "its function is required to drive four multienzymes involved in photorespiration, the tricarboxylic acid (TCA) cycle, and the degradation of branched-chain amino acids"].
 - Leaf GDC stoichiometry by MS (abstract only): the Arabidopsis leaf complex
   contains four times more L1 than L2
-  [PMID:32311173 "The Arabidopsis GDC contains four times more of the isoforms GCS-P1 and GCS-L1 in comparison with GCS-P2 and GCS-L2"].
+  [source: PMID:32311173 "The Arabidopsis GDC contains four times more of the isoforms GCS-P1 and GCS-L1 in comparison with GCS-P2 and GCS-L2"].
   This is the most direct protein-level evidence that mtLPD1 is the main leaf GDC
   L protein.
 - In non-photosynthetic cell-culture mitochondria, both proteins were identified
   but mtLPD2 was more abundant (AAF34795 is the mtLPD1 cDNA, EMBL AF228639)
-  [PMID:11743115 "Further, it appears there is significantly more Q9 M 5K2 than AAF34795 protein in our mitochondrial samples"].
+  [source: PMID:11743115 "Further, it appears there is significantly more Q9 M 5K2 than AAF34795 protein in our mitochondrial samples"].
 
 ## Expression
 
 - mtLPD1 mRNA is high in green leaves and low in roots, and strongly
   light-induced; mtLPD2 shows the inverse organ pattern (abstract only)
-  [PMID:11598235 "mtLPD1 had higher RNA levels in green leaves compared with the much lower level in roots"]
-  [PMID:11598235 "Analysis of etiolated seedlings transferred to light showed a strong induction of RNA expression for mtLPD1 but only a moderate induction of mtLPD2"].
+  [source: PMID:11598235 "mtLPD1 had higher RNA levels in green leaves compared with the much lower level in roots"]
+  [source: PMID:11598235 "Analysis of etiolated seedlings transferred to light showed a strong induction of RNA expression for mtLPD1 but only a moderate induction of mtLPD2"].
 - From this the authors hypothesized the division of labour, while assuming
   interchangeability in the matrix
-  [PMID:11598235 "we hypothesize that mtLPD1 encodes the protein most often associated with the Gly decarboxylase complex, and mtLPD2 encodes the protein incorporated into alpha-ketoacid dehydrogenase complexes"]
-  [PMID:11598235 "we assume that the proteins, once in the mitochondrial matrix, are interchangeable among the different multienzyme complexes"].
+  [source: PMID:11598235 "we hypothesize that mtLPD1 encodes the protein most often associated with the Gly decarboxylase complex, and mtLPD2 encodes the protein incorporated into alpha-ketoacid dehydrogenase complexes"]
+  [source: PMID:11598235 "we assume that the proteins, once in the mitochondrial matrix, are interchangeable among the different multienzyme complexes"].
   The 2001 paper characterized only an mtlpd2 knockout, not an mtlpd1 mutant.
 
 ## Genetic evidence for photorespiration
@@ -71,17 +71,17 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   mutants for both mtLPDs: mtLPD1 has the predominant role in photorespiration,
   the two are largely redundant for BCAA degradation in carbon starvation, and
   both act dose-dependently in gametophyte development
-  [PMID:41990722 "While the two mtLPDs both contribute to photorespiration, mtLPD1 plays a more predominant role, especially under high-light stress."]
-  [PMID:41990722 "the two mtLPDs are largely functionally redundant in BCAA degradation during carbon starvation"]
-  [PMID:41990722 "we uncovered a critical and dose-dependent role for both mtLPDs in male and female gametophytic development"].
+  [source: PMID:41990722 "While the two mtLPDs both contribute to photorespiration, mtLPD1 plays a more predominant role, especially under high-light stress."]
+  [source: PMID:41990722 "the two mtLPDs are largely functionally redundant in BCAA degradation during carbon starvation"]
+  [source: PMID:41990722 "we uncovered a critical and dose-dependent role for both mtLPDs in male and female gametophytic development"].
   Allele identities, the high-light assay and whether gametophyte defects require
   combined loss cannot be checked from the abstract.
 - Overexpression of the GDC L protein (Timm et al. 2015; abstract only) increased
   CO2 assimilation, photorespiration and growth
-  [PMID:26116608 "Additionally, increased rates of CO2 assimilation, photorespiration, and plant growth were observed."].
+  [source: PMID:26116608 "Additionally, increased rates of CO2 assimilation, photorespiration, and plant growth were observed."].
   The 2015 abstract does not name the transgene. The 2025 follow-up calls the lines
   mtLPD1 overexpressors, but designates them "PsL-L2 and PsL-L3"
-  [PMID:40032651 "two previously characterized glycine decarboxylase (GDC) L‐protein (mtLPD1; EC:1.8.1.4.) overexpression lines (designated as PsL‐L2 and PsL‐L3)"],
+  [source: PMID:40032651 "two previously characterized glycine decarboxylase (GDC) L‐protein (mtLPD1; EC:1.8.1.4.) overexpression lines (designated as PsL‐L2 and PsL‐L3)"],
   which suggests (not verified here) a pea L-protein transgene. Gain-of-function
   data therefore show that L-protein activity limits photorespiratory flux, but
   are not evidence about the endogenous At1g48030 gene specifically.
@@ -95,7 +95,7 @@ PubMed searches. No `-deep-research-*.md` file exists for this gene.
   25293756).
 - Complex I (IDA, PMID:20197505): the authors list lipoamide dehydrogenase among
   contaminants of their complex I preparation
-  [PMID:20197505 "a few contaminating proteins like prohibitin, the β-subunit of ATP synthase (complex V), Ser hydroxymethyltransferase, and lipoamide dehydrogenase"].
+  [source: PMID:20197505 "a few contaminating proteins like prohibitin, the β-subunit of ATP synthase (complex V), Ser hydroxymethyltransferase, and lipoamide dehydrogenase"].
 - NOT Golgi (RCA, PMID:22430844): consistent with matrix location.
 - Nucleus (HDA, PMID:28887381) and apoplast (HDA, PMID:18538804): single
   high-throughput hits for a matrix protein; treated as over-annotations per

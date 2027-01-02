@@ -39,9 +39,7 @@ domain split in two by circular permutation** (C-terminal part 763–890, N-term
 coiled coil at 1588–1629. Heme-iron ligands are annotated at **Q792 (distal)** and
 **H824 (proximal)**.
 
-[PMID:22115833 "The calpain-like region is homologous to the catalytic domain II of the large
-subunit of human calpain-7."] and [PMID:22115833 "The globin domain satisfies the criteria of
-a myoglobin-like fold but is rearranged and split into two parts."]
+[source: PMID:22115833 "The calpain-like region is homologous to the catalytic domain II of the large subunit of human calpain-7."] and [source: PMID:22115833 "The globin domain satisfies the criteria of a myoglobin-like fold but is rearranged and split into two parts."]
 
 This is the setup for two opposite errors, and I tested both rather than assuming either.
 They came out **asymmetric**: the calpain half fails, the globin half survives.
@@ -61,12 +59,12 @@ model's triad count is an alignment artefact at these identities (18–29%).
   **always the same residue, C132**. Which references reach it varies by model; the ADGB
   position does not.
 - **General-base His: lost.**
-  [file:human/ADGB/ADGB-bioinformatics/RESULTS.md "| general base His | 22 | [267, 320, 321, 326, 332, 334, 352] | 1/22 ['H267'] |"]
+  [source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "| general base His | 22 | [267, 320, 321, 326, 332, 334, 352] | 1/22 ['H267'] |"]
   The single hit appears under one model only, at a position no other model selects.
 - **Asn: lost.**
-  [file:human/ADGB/ADGB-bioinformatics/RESULTS.md "| Asn | 22 | [319, 343, 344, 346, 353, 357] | 0/22 (none) |"]
+  [source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "| Asn | 22 | [319, 343, 344, 346, 353, 357] | 0/22 (none) |"]
 
-[file:human/ADGB/ADGB-bioinformatics/RESULTS.md "A papain-fold cysteine protease cannot catalyse without the general-base histidine that deprotonates the nucleophile. A retained Cys with no His and no Asn is a fold, not an active site."]
+[source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "A papain-fold cysteine protease cannot catalyse without the general-base histidine that deprotonates the nucleophile. A retained Cys with no His and no Asn is a fold, not an active site."]
 
 **Caveat I must state rather than hide:** ADGB carries **zero** UniProt `Active site`
 features, so the `lands_on_subject_annotated_site` condition (the load-bearing second
@@ -78,11 +76,11 @@ reference calpains carry three each. The condition *is* live in Test 2.
 **Two independent lines agree, neither of which depends on my alignment:**
 
 1. UniProt's own `CAUTION`:
-   [file:human/ADGB/ADGB-uniprot.txt "The calpain domain lacks the conserved active site residues."]
+   [source: file:human/ADGB/ADGB-uniprot.txt "The calpain domain lacks the conserved active site residues."]
    (`ECO:0000305|PubMed:22115833`), while the `SIMILARITY` line still places it
-   [file:human/ADGB/ADGB-uniprot.txt "In the N-terminal section; belongs to the peptidase C2"] family.
+   [source: file:human/ADGB/ADGB-uniprot.txt "In the N-terminal section; belongs to the peptidase C2"] family.
 2. **MEROPS classifies ADGB as a non-peptidase homologue, with ADGB as the holotype.**
-   [file:human/ADGB/ADGB-bioinformatics/RESULTS.md "All 6 reference calpains: Cysteine. ADGB: **Non-peptidase homologue**, and ADGB is the *holotype* of that entry."]
+   [source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "All 6 reference calpains: Cysteine. ADGB: **Non-peptidase homologue**, and ADGB is the *holotype* of that entry."]
    The identifier block corroborates it: reference calpains are `C02.001/.002/.004/.018/.029/.031`,
    ADGB is `C02.972`. I did not assume the MEROPS numbering convention — the suffixes are
    derived in the script and the catalytic type is read from the MEROPS record itself.
@@ -93,13 +91,13 @@ has been earned rather than asserted.
 
 ### But the mirror error is also live here — ADGB *is* implicated in proteolysis
 
-[PMID:35700329 "Finally, in vitro data suggest that Adgb contributes to Sept10 proteolysis in a CaM-dependent manner."]
+[source: PMID:35700329 "Finally, in vitro data suggest that Adgb contributes to Sept10 proteolysis in a CaM-dependent manner."]
 and UniProt records
-[file:human/ADGB/ADGB-uniprot.txt "Interacts with septin SEPT10; contributes to in vitro"]
-[file:human/ADGB/ADGB-uniprot.txt "proteolytic cleavage of SEPT10 in a calmodulin-dependent manner."]
+[source: file:human/ADGB/ADGB-uniprot.txt "Interacts with septin SEPT10; contributes to in vitro"]
+[source: file:human/ADGB/ADGB-uniprot.txt "proteolytic cleavage of SEPT10 in a calmodulin-dependent manner."]
 
 Read past the abstract, though, and the authors are careful about exactly what was shown:
-[PMID:35700329 "Collectively, these in vitro data suggest a scenario in which overexpressed ADGB proteolytically contributes to cleavage of overexpressed SEPT10 in an O2-independent but CaM-dependent manner."]
+[source: PMID:35700329 "Collectively, these in vitro data suggest a scenario in which overexpressed ADGB proteolytically contributes to cleavage of overexpressed SEPT10 in an O2-independent but CaM-dependent manner."]
 
 The assay is **co-overexpression of both proteins in HEK293 cells**. The perturbations were a
 whole-IQ deletion and a whole-protease-domain deletion — **not a catalytic-residue point
@@ -117,11 +115,10 @@ different protease, for instance.
 Here ADGB *does* have its own annotated sites, so the annotated-site condition discriminates.
 
 - **Proximal (ADGB H824): retained.**
-  [file:human/ADGB/ADGB-bioinformatics/RESULTS.md "**Proximal position (ADGB H824).** 3 reference columns land on it and 3 of 3 match: ADGB retains the proximal histidine."]
+  [source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "**Proximal position (ADGB H824).** 3 reference columns land on it and 3 of 3 match: ADGB retains the proximal histidine."]
   (myoglobin H94, neuroglobin H96, cytoglobin H113.)
 - **Distal (ADGB Q792): it is a glutamine.**
-  [file:human/ADGB/ADGB-bioinformatics/RESULTS.md "5 reference columns land on it, from 4 distinct globins, and the reference
-  residue is H in every one. ADGB has **Q**."]
+  [source: file:human/ADGB/ADGB-bioinformatics/RESULTS.md "5 reference columns land on it, from 4 distinct globins, and the reference residue is H in every one. ADGB has **Q**."]
 
 Sequence identity does not predict alignment register here — CYGB at 18.0% is on-register for
 both sites while HBB at 20.3% is on-register for neither, and HBB's apparent "distal His
@@ -137,11 +134,11 @@ UniProt **763** — which is exactly the start of UniProt's annotated `Globin; C
 domain — and their Cys3/Cys25 disulfide maps to real cysteines C765/C787. The mapping is
 independently consistent at four positions.
 
-- [PMID:38725499 "X = His for Cygb and Gln for Adgb"], and their alignment key labels the
-  position [PMID:38725499 "the distal histidine/glutamine"].
-- [PMID:39719941 "the proximal His62, the distal Gln30"] (Fig. 1B legend), concluding
-  [PMID:39719941 "These observations suggest that Gln30 in the heme distal site may coordinate to the heme iron in the ferrous state."]
-- [PMID:42372363 "investigated the role of its heme distal residue Gln12 through the generation of Q12H and Q12Y mutants"]
+- [source: PMID:38725499 "X = His for Cygb and Gln for Adgb"], and their alignment key labels the
+  position [source: PMID:38725499 "the distal histidine/glutamine"].
+- [source: PMID:39719941 "the proximal His62, the distal Gln30"] (Fig. 1B legend), concluding
+  [source: PMID:39719941 "These observations suggest that Gln30 in the heme distal site may coordinate to the heme iron in the ferrous state."]
+- [source: PMID:42372363 "investigated the role of its heme distal residue Gln12 through the generation of Q12H and Q12Y mutants"]
   — the distal Gln is in this paper's title and is mutated experimentally.
 
 **Note a trap inside PMID:39719941:** its Results body text says "**Asn**30 in helix E is
@@ -153,7 +150,7 @@ alone would have propagated a typo.
 ### The UniProt entry contradicts itself, and this is worth reporting upstream
 
 The FUNCTION line says ADGB is a
-[file:human/ADGB/ADGB-uniprot.txt "Probable chimeric globin with a bis-histidyl six-coordinate"]
+[source: file:human/ADGB/ADGB-uniprot.txt "Probable chimeric globin with a bis-histidyl six-coordinate"]
 heme-iron protein — but **bis-histidyl requires two histidines**, and UniProt's own feature
 table annotates the distal ligand as Gln792. Three independent primary papers say Gln. The
 FUNCTION prose predates the 2024–2026 biochemistry; the feature table is right.
@@ -162,7 +159,7 @@ FUNCTION prose predates the 2024–2026 biochemistry; the feature table is right
 
 The tempting move is to knock the oxygen term down: ADGB is a hexacoordinate globin whose
 distal site is occupied, autoxidation is extreme, and the primary paper says so outright:
-[PMID:38725499 "This remarkable autoxidation rate strongly suggests that O2 binding is not a physiological function of the protein except for the possibility of oxygen sensing."]
+[source: PMID:38725499 "This remarkable autoxidation rate strongly suggests that O2 binding is not a physiological function of the protein except for the possibility of oxygen sensing."]
 
 But **read the term's definition, not its label**. `GO:0019825` is defined as, in full,
 "Binding to oxygen (O2)." It asserts nothing about transport, delivery or physiological role.
@@ -178,16 +175,16 @@ annotated, neither should be, and the "except for the possibility of oxygen sens
 an authors' hedge, not evidence for the second.
 
 The measured chemistry points elsewhere:
-[PMID:38725499 "With rapid autoxidation and high nitrite reductase activity, the globin appears to be more tailored toward nitric oxide homeostasis or buffering."]
-[PMID:38725499 "Adgb binds NO as a five-coordinate heme iron"] — unusual in the globin
+[source: PMID:38725499 "With rapid autoxidation and high nitrite reductase activity, the globin appears to be more tailored toward nitric oxide homeostasis or buffering."]
+[source: PMID:38725499 "Adgb binds NO as a five-coordinate heme iron"] — unusual in the globin
 superfamily and characteristic of NO-storage hemoproteins — and
-[PMID:38725499 "Exceptional for eukaryotic globins is that a tyrosine takes the place of the highly conserved phenylalanine in the CD1 position, a critical point in stabilizing the heme."]
+[source: PMID:38725499 "Exceptional for eukaryotic globins is that a tyrosine takes the place of the highly conserved phenylalanine in the CD1 position, a critical point in stabilizing the heme."]
 
 Nitrite reductase activity is replicated by a second, independent laboratory:
-[PMID:39719941 "the binding of CaM enhanced the nitrite reductase activity of Adgb"]
+[source: PMID:39719941 "the binding of CaM enhanced the nitrite reductase activity of Adgb"]
 (kcat/KM 0.046 → 0.102 mM⁻¹ s⁻¹ on CaM binding), and a third paper mutates the distal Gln and
 finds Q12Y further enhances it [PMID:42372363]. Honest caveat, from the authors themselves:
-[PMID:39719941 "it remains unclear whether this is a natural function of Adgb"] — every
+[source: PMID:39719941 "it remains unclear whether this is a natural function of Adgb"] — every
 measurement is on the **isolated recombinant globin domain**, not the full-length protein.
 
 ## IBA propagation: checked, and clean in both directions
@@ -235,18 +232,18 @@ counting independent support for this gene should know the effective N.
 `Pharos: Tdark`, and human ADGB has zero experimental GO annotations — yet:
 
 - the **human** recombinant globin domain binds heme
-  [PMID:22115833 "The recombinantly expressed human globin domain exhibits an absorption spectrum characteristic of hexacoordination of the heme iron atom."];
+  [source: PMID:22115833 "The recombinantly expressed human globin domain exhibits an absorption spectrum characteristic of hexacoordination of the heme iron atom."];
 - the **human** globin domain binds NO and has nitrite reductase activity [PMID:38725499],
   replicated [PMID:39719941, PMID:42372363];
 - **human** patient variants disrupt CaM binding
-  [PMID:36995441 "The variants disrupted the binding of ADGB to calmodulin."]
+  [source: PMID:36995441 "The variants disrupted the binding of ADGB to calmodulin."]
   and a globin+IQ construct binds CaM directly
-  [PMID:35700329 "a truncated construct covering the globin and IQ domains displayed robust ADGB-CaM interaction"];
+  [source: PMID:35700329 "a truncated construct covering the globin and IQ domains displayed robust ADGB-CaM interaction"];
 - **human** partners were validated by co-IP
-  [PMID:36995441 "In particular, CFAP69 and SPEF2 were confirmed to bind to ADGB."]
-  and [PMID:41834962 "Co-immunoprecipitation experiments confirmed TTC29 and CFAP47 as interacting proteins of ADGB."];
+  [source: PMID:36995441 "In particular, CFAP69 and SPEF2 were confirmed to bind to ADGB."]
+  and [source: PMID:41834962 "Co-immunoprecipitation experiments confirmed TTC29 and CFAP47 as interacting proteins of ADGB."];
 - **human** sperm phenotypes
-  [PMID:38385883 "the spermatozoa from patients harboring ADGB variants showed multiple acrosome and flagellum malformations under light and electron microscopy"].
+  [source: PMID:38385883 "the spermatozoa from patients harboring ADGB variants showed multiple acrosome and flagellum malformations under light and electron microscopy"].
 
 Three MF terms are therefore proposed as `NEW`: `GO:0005516 calmodulin binding`,
 `GO:0070026 nitric oxide binding`, `GO:0098809 nitrite reductase activity`. GOA carries no
@@ -261,11 +258,11 @@ correct level. Read the definition, not the label.
 
 The `GO:0031514 motile cilium` IEA comes from `UniProtKB-SubCell:SL-0117` ("Flagellum"), whose
 own GO mapping is `GO:0031514`. It is independently well supported, and not only in sperm:
-[PMID:33453283 "specifically being associated with cell types forming motile cilia"] and
-[PMID:33453283 "cell culture studies indicated an ADGB-dependent increase in the number of ciliated cells upon overexpression of the full-length protein, confirming a ciliogenesis-associated role of ADGB in mammals"];
+[source: PMID:33453283 "specifically being associated with cell types forming motile cilia"] and
+[source: PMID:33453283 "cell culture studies indicated an ADGB-dependent increase in the number of ciliated cells upon overexpression of the full-length protein, confirming a ciliogenesis-associated role of ADGB in mammals"];
 in *Tetrahymena* ADGB is a central-apparatus subunit
-[PMID:34083607 "C1b/C1f contains several evolutionarily conserved proteins: Spef2A, Cfap69, Cfap246/LRGUK, Adgb/androglobin"],
-though notably [PMID:34083607 "Loss of either Cfap246 or Adgb caused only minor alterations in ciliary motility."] — a
+[source: PMID:34083607 "C1b/C1f contains several evolutionarily conserved proteins: Spef2A, Cfap69, Cfap246/LRGUK, Adgb/androglobin"],
+though notably [source: PMID:34083607 "Loss of either Cfap246 or Adgb caused only minor alterations in ciliary motility."] — a
 useful negative that argues ADGB is not a core motility component of the projection.
 
 ## Provider assessment (affinage)

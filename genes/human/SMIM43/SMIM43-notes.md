@@ -7,7 +7,7 @@
   TMEM155, a 130-residue ORF now considered the wrong CDS; an upstream ORF encodes the
   63-aa product. Mouse ortholog: Gm11549 / Nemep (A0A286YD83).
 - The human 63-aa product was experimentally shown to be translated
-  [PMID:35810171 "TMEM155 likewise encodes a 63 aa peptide (“hNEMEP”, sharing 93.6% identity with mNEMEP)"].
+  [source: PMID:35810171 "TMEM155 likewise encodes a 63 aa peptide ( ... hNEMEP ... , sharing 93.6% identity with mNEMEP)"].
 
 ### Literature search
 - PubMed E-utilities query `NEMEP OR SMIM43 OR TMEM155 OR Gm11549` -> 4 hits. Only
@@ -20,19 +20,19 @@
 ### Key findings (Fu et al. 2022, PMID:35810171; full text cached)
 Mostly MOUSE (mESC / embryoid body) data:
 - Nodal target, required for mesendoderm differentiation of mESCs
-  [PMID:35810171 "The absence of NEMEP in EBs dramatically impaired the expression of well-known mesendoderm LDTFs including Gsc, Mixl1, T, Eomes, Foxa2, and Sox17"].
+  [source: PMID:35810171 "The absence of NEMEP in EBs dramatically impaired the expression of well-known mesendoderm LDTFs including Gsc, Mixl1, T, Eomes, Foxa2, and Sox17"].
 - Plasma membrane (mouse, tagged overexpression)
-  [PMID:35810171 "Immunostaining of ectopically expressed, FLAG-tagged NEMEP in mouse ES cells revealed that NEMEP was localized at the plasma membrane"].
+  [source: PMID:35810171 "Immunostaining of ectopically expressed, FLAG-tagged NEMEP in mouse ES cells revealed that NEMEP was localized at the plasma membrane"].
 - Binds GLUT1/GLUT3; HUMAN proteins tested in HEK293T co-IP (basis of human IPI rows)
-  [PMID:35810171 "Then, we confirmed that the homologous human NEMEP protein also interacts with the human GLUT1 and GLUT3 proteins"].
+  [source: PMID:35810171 "Then, we confirmed that the homologous human NEMEP protein also interacts with the human GLUT1 and GLUT3 proteins"].
 - TMD and H51-F57 required for binding
-  [PMID:35810171 "These results demonstrate that the TMD domain and NEMEP residues H51-F57 are essential for NEMEP-GLUT1 and -GLUT3 interactions."].
+  [source: PMID:35810171 "These results demonstrate that the TMD domain and NEMEP residues H51-F57 are essential for NEMEP-GLUT1 and -GLUT3 interactions."].
 - KO reduces glucose uptake, rescued by NEMEP
-  [PMID:35810171 "Compared to WT EBs, the Nemep KO EBs displayed significant reductions in glucose uptake, glycolytic function, and mitochondrial respiration"].
+  [source: PMID:35810171 "Compared to WT EBs, the Nemep KO EBs displayed significant reductions in glucose uptake, glycolytic function, and mitochondrial respiration"].
 - Binding-deficient mutants fail to boost uptake in GLUT1/3-overexpressing cells; authors hedge
-  [PMID:35810171 "Therefore, NEMEP’s boosting glucose uptake likely through interactions with the known glucose transporters GLUT1 and GLUT3."].
+  [source: PMID:35810171 "Therefore, NEMEP’s boosting glucose uptake likely through interactions with the known glucose transporters GLUT1 and GLUT3."].
 - HUMAN functional data: only overexpression of hNEMEP in HepG2
-  [PMID:35810171 "the overexpression of human NEMEP in HepG2 cells (Supplementary Fig. 7d) also significantly increased glucose consumption, lactate excretion, glycolysis activity"].
+  [source: PMID:35810171 "the overexpression of human NEMEP in HepG2 cells (Supplementary Fig. 7d) also significantly increased glucose consumption, lactate excretion, glycolysis activity"].
 
 ### Mouse GOA (A0A286YD83) for comparison
 IDA plasma membrane, IMP GO:0010828 and GO:0048382, IPI GLUT binding — all PMID:35810171.

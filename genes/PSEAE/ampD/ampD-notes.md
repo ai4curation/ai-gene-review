@@ -10,14 +10,9 @@ and NCBI eutils were returning errors during the session).
 ### Literature
 
 - Seed paper PMID:9835532 (Langaee et al. 1998), abstract only; PMC106040 is a scanned
-  article and no text could be retrieved. [PMID:9835532 "The ampD product transcomplemented
-  Escherichia coli ampD mutants to wild-type beta-lactamase expression."]
+  article and no text could be retrieved. [source: PMID:9835532 "The ampD product transcomplemented Escherichia coli ampD mutants to wild-type beta-lactamase expression."]
 - PMID:23510438 (Zhang et al. 2013, full text cached): purified AmpD hydrolyses only
-  1,6-anhydromuramyl peptides [PMID:23510438 "AmpD is the true protease for the recycling
-  process in P. aeruginosa, as its function is exclusive for turnover of 1,6-anhydromuramyl
-  variants 4–6"]; it is the cytoplasmic paralogue [PMID:23510438 "This analysis identifies
-  AmpD of P. aeruginosa as the cytoplasmic protease for commitment to the cell-wall
-  recycling events"]. The same paper notes "AmpD is believed to be cytoplasmic and the
+  1,6-anhydromuramyl peptides [source: PMID:23510438 "AmpD is the true protease for the recycling process in P. aeruginosa, as its function is exclusive for turnover of 1,6-anhydromuramyl variants 4–6"]; it is the cytoplasmic paralogue [source: PMID:23510438 "This analysis identifies AmpD of P. aeruginosa as the cytoplasmic protease for commitment to the cell-wall recycling events"]. The same paper notes "AmpD is believed to be cytoplasmic and the
   cellular location of AmpDh3 is currently unknown".
 - Comparators fetched by `ampD-bioinformatics/fetch_comparators.sh`: E. coli AmpD P13016
   is cytoplasmic; E. coli AmiD P75820 is an outer-membrane lipoprotein.
@@ -68,3 +63,13 @@ ampD IBA row), because ampD is the gene for which the propagation is directly wr
 and ampDh3 cross-reference it. The ampD PseudoCAP cell-wall row gets a `resource: PSEUDOCAP`
 WRONG_TERM defect. Both PROBABLE: the 1998 full text was not read and the tree topology
 under the node was not inspected.
+
+## 2026-12-12 family review
+
+The PANTHER 19.0 tree was read. PTN002019137 has two children. PTN002825391 is the
+AmpD clade (8 leaves, SF4). PTN001252283 is the other child (10 leaves) and holds
+AmpDh2, AmpDh3 and E. coli AmiD. The PTHR30417 family review moves the GO:0009276
+IBD to PTN001252283. G3XCW9 is cytoplasmic AmpD, not a periplasmic seed. In this
+protein's own numbering the zinc site is His36, Glu118, His157, Lys165, Asp167
+(+2 then +3 from E. coli AmpD). The PseudoCAP cell-wall row stays PROBABLE because
+PMID:9835532 is still abstract-only.

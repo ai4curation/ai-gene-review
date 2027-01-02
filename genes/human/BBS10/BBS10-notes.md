@@ -18,11 +18,7 @@ BBSome** — it is NOT a stable structural subunit of the mature BBSome (GO:0034
 
 ## BBS-chaperonin complex / BBSome assembly
 
-[PMID:20080638 "a novel complex composed of three chaperonin-like BBS proteins (BBS6, BBS10,
-and BBS12) and CCT/TRiC family chaperonins mediates BBSome assembly... Chaperonin-like BBS
-proteins interact with a subset of BBSome subunits and promote their association with CCT
-chaperonins. CCT activity is essential for BBSome assembly... BBS6, BBS10, and BBS12 are
-necessary for BBSome assembly"].
+[source: PMID:20080638 "a novel complex composed of three chaperonin-like BBS proteins (BBS6, BBS10, and BBS12) and CCT/TRiC family chaperonins mediates BBSome assembly... Chaperonin-like BBS proteins interact with a subset of BBSome subunits and promote their association with CCT chaperonins. CCT activity is essential for BBSome assembly... BBS6, BBS10, and BBS12 are necessary for BBSome assembly"].
 - UniProt SUBUNIT: "Component of a complex composed at least of MKKS, BBS10, BBS12, TCP1,
   CCT2, CCT3, CCT4, CCT5 and CCT8" [ECO:0000269|PubMed:20080638].
 - UniProt INTERACTION: BBS10 binds BBS12 (Q6ZW61), BBS7 (Q8IWZ6), BBS9 (Q3SYG4).
@@ -31,10 +27,7 @@ necessary for BBSome assembly"].
 - D81N mutagenesis "Greatly decreases all interactions with BBS7, BBS9 and BBS12 indicating
   that this residue may be required for overall protein conformation" (UniProt FT MUTAGEN).
 
-[PMID:22500027 "Three additional BBS genes (BBS6, BBS10, and BBS12) have homology to type II
-chaperonins and interact with CCT/TRiC proteins and BBS7 to form a complex termed the
-BBS-chaperonin complex. This complex is required for BBSome assembly... we show that the
-BBS-chaperonin complex plays a role in BBS7 stability."] — full text available. This paper
+[source: PMID:22500027 "Three additional BBS genes (BBS6, BBS10, and BBS12) have homology to type II chaperonins and interact with CCT/TRiC proteins and BBS7 to form a complex termed the BBS-chaperonin complex. This complex is required for BBSome assembly... we show that the BBS-chaperonin complex plays a role in BBS7 stability."] — full text available. This paper
 characterizes the ordered, chaperonin-assisted assembly of the BBSome core
 (BBS7-BBS2-BBS9), supporting the IMP annotation to regulation of protein-containing complex
 assembly (GO:0043254) and chaperone-mediated protein complex assembly (GO:0051131).

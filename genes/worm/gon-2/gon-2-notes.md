@@ -8,10 +8,10 @@
   channel papers PMID:16054081, PMID:18299395 and PMID:19923421.
 - Core function: a Ca2+-selective, Mg2+-permeable TRPM cation channel in the intestinal plasma membrane, and
   presumably in the gonadal precursors. The direct evidence is the patch clamp of intestinal cells from mutants
-  [PMID:18299395 "GON-2, GTL-1, and the ORCa channels exhibit a >60-fold selectivity for Ca2+ over Na+"].
+  [source: PMID:18299395 "GON-2, GTL-1, and the ORCa channels exhibit a >60-fold selectivity for Ca2+ over Na+"].
 - Generic transport and channel rows (IEA/IBA/ISS) were MODIFIED to calcium channel activity and to calcium / magnesium
   ion transmembrane transport. The Mg2+ claim is weaker than the Ca2+ claim. Permeability is measured
-  [PMID:18299395 "clearly have measurable Mg2+ permeabilities under bi-ionic conditions"], but whether
+  [source: PMID:18299395 "clearly have measurable Mg2+ permeabilities under bi-ionic conditions"], but whether
   the channel carries much Mg2+ in vivo is debated [PMID:20221407].
 - The phenotype rows (mitotic cell cycle, gonad development, defecation) come from IMP/IGI evidence on abstract-only
   or full-text papers. All are kept as non-core. The channel most likely supports gonadal divisions by supplying

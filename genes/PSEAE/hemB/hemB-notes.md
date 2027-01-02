@@ -3,8 +3,8 @@
 No deep-research provider was available; notes compiled from the UniProt entry and cached abstracts.
 
 - ALAD / porphobilinogen synthase, EC 4.2.1.24, homooctamer (UniProt, PMID:10356331, PMID:12079382, PMID:19822707).
-- [PMID:16819823 "Porphobilinogen synthase catalyzes the first committed step of the tetrapyrrole biosynthesis pathway"]; [PMID:16819823 "one of the determined protein structures provides for the first time structural evidence of a magnesium ion in the active site"].
-- [PMID:9529530 "The hemB gene was cloned from Pseudomonas aeruginosa by functional complementation of an E. coli hemB mutant"]; [PMID:9529530 "P. aeruginosa hemB was overexpressed in an E. coli hemB mutant using the phage T7 RNA polymerase system and its Mg(2+)-dependent activity was directly demonstrated"].
+- [source: PMID:16819823 "Porphobilinogen synthase catalyzes the first committed step of the tetrapyrrole biosynthesis pathway"]; [source: PMID:16819823 "one of the determined protein structures provides for the first time structural evidence of a magnesium ion in the active site"].
+- [source: PMID:9529530 "The hemB gene was cloned from Pseudomonas aeruginosa by functional complementation of an E. coli hemB mutant"]; [source: PMID:9529530 "P. aeruginosa hemB was overexpressed in an E. coli hemB mutant using the phage T7 RNA polymerase system and its Mg(2+)-dependent activity was directly demonstrated"].
 - Both papers abstract-only (no PMCID).
 
 ## PseudoCAP IBA-seed assessment

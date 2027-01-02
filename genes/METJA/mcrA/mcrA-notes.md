@@ -12,11 +12,9 @@ reductase and physiology papers. No purification or assay of M. jannaschii MCR w
 
 ## Evidence
 
-- Autotrophic methanogen [PMID:8688087 "an autotrophic archaeon, Methanococcus
-  jannaschii"]; converts H2/CO2 to methane at high rates [PMID:33674723 "Methanocaldococcoccus
-  jannaschii are high-pressure CH4 cell factories"] (source spelling).
+- Autotrophic methanogen [source: PMID:8688087 "an autotrophic archaeon, Methanococcus jannaschii"]; converts H2/CO2 to methane at high rates [source: PMID:33674723 "Methanocaldococcoccus jannaschii are high-pressure CH4 cell factories"] (source spelling).
 - Methanococcales MCR structures (other species) have virtually identical active sites
-  [PMID:28559298 "virtually identical active site architectures"].
+  [source: PMID:28559298 "virtually identical active site architectures"].
 - Residue comparison (`projects/ARCHAEA/mcrA-across-clades/RESULTS.md`): all 13 reference
   positions of P11558 conserved; F430 axial ligand is Gln150.
 

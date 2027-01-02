@@ -38,17 +38,13 @@ No ProtNLM2 file or prediction-evidence folder was opened for this review.
 
 ### Literature (mammalian NUMB, SF5)
 
-- Santolini et al. 2000 [PMID:11121447 "Here, we demonstrate that Numb is an
-  endocytic protein."]; immuno-EM places Numb on "endosomes, clathrin-coated pits,
+- Santolini et al. 2000 [source: PMID:11121447 "Here, we demonstrate that Numb is an endocytic protein."]; immuno-EM places Numb on "endosomes, clathrin-coated pits,
   and vesicles" and it "associates with the appendage domain of alpha adaptin".
-- Li et al. 2014 [PMID:24336247 "Numb, a clathrin adaptor, specifically recognized
-  this motif and recruited clathrin for internalization."] — NUMB PTB binds the
+- Li et al. 2014 [source: PMID:24336247 "Numb, a clathrin adaptor, specifically recognized this motif and recruited clathrin for internalization."] — NUMB PTB binds the
   NPC1L1 YVNXXF motif; this is direct clathrin-cargo adaptor activity.
 - Sorensen & Conner 2008 [PMID:18657069] — AAK1 phosphorylates Numb (T102);
   Numb at plasma membrane / coated pits, required for transferrin and LDL uptake.
-- Rasin et al. 2007 [PMID:17589506 "Numb accumulates in the apical end-feet, where
-  it localizes to adherens junction-associated vesicles and interacts with
-  cadherins."] — source of cadherin/alpha-/beta-catenin binding, apical part of
+- Rasin et al. 2007 [source: PMID:17589506 "Numb accumulates in the apical end-feet, where it localizes to adherens junction-associated vesicles and interacts with cadherins."] — source of cadherin/alpha-/beta-catenin binding, apical part of
   cell, basolateral membrane annotations (mouse IPI/IDA).
 - Kuo et al. 2006 [PMID:17174898] — source of lateral ventricle development and
   "neuroblast division in SVZ" (mouse IMP). Full text: the phenotype is SVZ

@@ -12,9 +12,9 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylaminoimidazolecarboxamide formyltransferase activity (GO:0004643):
-  [PMID:2687276 "The E. coli purH gene, therefore, specifies bifunctional 5'-phosphoribosyl 5-aminoimidazole-4-carboxamide transformylase-IMP cyclohydrolase."]
+  [source: PMID:2687276 "The E. coli purH gene, therefore, specifies bifunctional 5'-phosphoribosyl 5-aminoimidazole-4-carboxamide transformylase-IMP cyclohydrolase."]
 - IMP cyclohydrolase activity (GO:0003937):
-  [PMID:2687276 "The E. coli purH gene, therefore, specifies bifunctional 5'-phosphoribosyl 5-aminoimidazole-4-carboxamide transformylase-IMP cyclohydrolase."]
+  [source: PMID:2687276 "The E. coli purH gene, therefore, specifies bifunctional 5'-phosphoribosyl 5-aminoimidazole-4-carboxamide transformylase-IMP cyclohydrolase."]
 
 ### Decisions other than ACCEPT
 

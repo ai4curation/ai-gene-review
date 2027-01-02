@@ -56,8 +56,7 @@ evidence.
   GO:0017116 (IBA+IEA) and GO:0043138 -> GO:1990518 (GO:1990518 is_a both, checked with QuickGO ancestors).
   GO:0006260 -> GO:0033260.
 - MARK_AS_OVER_ANNOTATED: GO:0003727 ssRNA binding and GO:0033679 DNA/RNA helicase, both in vitro side
-  properties from PMID:16829518 ["they could translocate only along DNA and only DNA stimulates the ATPase
-  activity of the enzymes"]. GO:0009378 four-way junction helicase, an in vitro Mcm4,6,7 subcomplex effect
+  properties from PMID:16829518 [source: PMID:16829518 "they could translocate only along DNA and only DNA stimulates the ATPase activity of the enzymes"]. GO:0009378 four-way junction helicase, an in vitro Mcm4,6,7 subcomplex effect
   (PMID:13679365). GO:0030875 rDNA protrusion, a fission-yeast-specific nuclear structure.
 - KEEP_AS_NON_CORE (previously ACCEPT): GO:0003682 chromatin binding, GO:0003688 origin binding (ORC selects
   origins; loaded MCM slides along dsDNA, PMID:19896182), and GO:0097373 MCM core complex.

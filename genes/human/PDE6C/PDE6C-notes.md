@@ -5,7 +5,7 @@ Session 2026-11-16, review of 18 GOA rows (vision-disorder alignment campaign), 
 ## Function
 
 - Catalytic subunit (alpha') of cone PDE6, a homodimer of PDE6C with two PDE6H (Pgamma-c)
-  subunits [PMID:39739818 "cone holoPDE6 is a catalytic homodimer of PDE6C"; PMID:28583373].
+  subunits [source: PMID:39739818 "cone holoPDE6 is a catalytic homodimer of PDE6C"] (PMID:28583373).
   Human PDE6C has been expressed and assayed directly: with AIPL1 and Pgamma in HEK293T and insect
   cells [PMID:28583373], and as purified human holoenzyme for cryo-EM [PMID:39739818]. Because the
   enzyme is a homodimer and each subunit carries an active site, the activity is the subunit's own:

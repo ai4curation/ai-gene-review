@@ -19,9 +19,7 @@ cysteines (BINDING sites 111/114/117/121 for cluster 1; 150/153/156/160 for clus
 UniProt COFACTOR: "Binds 2 [4Fe-4S] cluster." These clusters (N6a and N6b in Complex I
 nomenclature) form part of the electron-transfer wire from NADH (via FMN and the other
 Fe-S clusters) to ubiquinone. Historically the TYKY subunit's ferredoxin patterns were
-thought to bind cluster N-2 [PMID:9837812, "contains two 4Fe4S ferredoxin consensus
-patterns, which have long been thought to provide the binding site for the iron-sulfur
-cluster N-2"].
+thought to bind cluster N-2 [source: PMID:9837812 "contains two 4Fe4S ferredoxin consensus patterns, which have long been thought to provide the binding site for the iron-sulfur cluster N-2"].
 
 InterPro: IPR010226 (NADH_quinone_OxRdtase_chainI); Pfam PF12838 (Fer4_7); belongs to
 the complex I 23 kDa subunit family; part of the iron-sulfur (IP) fragment of Complex I.

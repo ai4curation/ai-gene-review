@@ -53,68 +53,34 @@ It is the ligand of ICOS, the CD28-family costimulatory receptor induced on acti
 cells.
 
 - Cloned in mouse as B7h, a TNF-induced B7 homolog that costimulates T cells through a
-  receptor other than CD28 or CTLA-4 [PMID:10549624 "B7h can costimulate proliferation of
-  purified T cells through a receptor on T cells distinct from CD28 or CTLA-4."], and as
-  B7RP-1, the ligand of ICOS [PMID:10617205 "ICOS and B7RP-1 define a new and distinct
-  receptor-ligand pair that is structurally related to CD28-B7 and is involved in the
-  adaptive immune response."]. Human clones: GL50 [PMID:10657606 "These results indicate
-  that GL50 is a specific ligand for the ICOS receptor and suggest that the GL50-ICOS
-  interaction functions in lymphocyte costimulation."], B7-H2 [PMID:11023515 "The results
-  indicate that B7-H2 is a putative ligand for the ICOS T-cell molecule."] and B7RP-1
-  [PMID:11007762 "Here, we report the co-stimulation of human T cells through the human
-  B7RP-1 and ICOS interaction."].
+  receptor other than CD28 or CTLA-4 [source: PMID:10549624 "B7h can costimulate proliferation of purified T cells through a receptor on T cells distinct from CD28 or CTLA-4."], and as
+  B7RP-1, the ligand of ICOS [source: PMID:10617205 "ICOS and B7RP-1 define a new and distinct receptor-ligand pair that is structurally related to CD28-B7 and is involved in the adaptive immune response."]. Human clones: GL50 [source: PMID:10657606 "These results indicate that GL50 is a specific ligand for the ICOS receptor and suggest that the GL50-ICOS interaction functions in lymphocyte costimulation."], B7-H2 [source: PMID:11023515 "The results indicate that B7-H2 is a putative ligand for the ICOS T-cell molecule."] and B7RP-1
+  [source: PMID:11007762 "Here, we report the co-stimulation of human T cells through the human B7RP-1 and ICOS interaction."].
 - The human protein is a functional costimulator, as a soluble Fc fusion and on cells
-  [PMID:11007762 "The human B7RP-1-Fc protein or cells that express membrane-bound B7RP-1
-  co-stimulate T cell proliferation in vitro."], and induces cytokines in the T cell
-  [PMID:11007762 "Specific cytokines, such as IFN-gamma and IL-10, are induced by B7RP-1
-  co-stimulation."; PMID:11023515 "costimulation of T-cell proliferation by B7-H2Ig is
-  dose-dependent and correlates with secretion of interleukin (IL)-2, whereas optimal CD3
-  ligation preferentially stimulates IL-10 production"].
-- Binding site: IgV domain only; the IgC domain is structural [PMID:16951355 "receptor
-  binding is mediated solely by the IgV domain but requires the IgC domain for maintaining
-  the structural integrity of the protein"]. The 6X4G crystal structure puts the ICOS FG
-  loop onto strands C, C' and the CC', C'D loops of ICOS-L [PMID:33033255 "The main binding
-  interface is formed by the FDPPPFK motif (amino acids 114–120) located in the ICOS FG
-  loop, which interacts with residues from strands C and C’ and loops CC’ and C’D of
-  ICOS-L."]. The interaction is weak as a monomer and strong by avidity [PMID:33033255
-  "Binding of the ICOS-L ectodomain monomer to the ICOS ectodomain immobilized as an array
-  on the biosensors showed a relatively low binding affinity (KD = 722 nM)"].
-- ICOSL oligomerises on the cell surface [PMID:16951355 "ICOSL displays a marked
-  oligomerization potential, resembling more like B7-1 than B7-2"].
+  [source: PMID:11007762 "The human B7RP-1-Fc protein or cells that express membrane-bound B7RP-1 co-stimulate T cell proliferation in vitro."], and induces cytokines in the T cell
+  [source: PMID:11007762 "Specific cytokines, such as IFN-gamma and IL-10, are induced by B7RP-1 co-stimulation."] [source: PMID:11023515 "costimulation of T-cell proliferation by B7-H2Ig is dose-dependent and correlates with secretion of interleukin (IL)-2, whereas optimal CD3 ligation preferentially stimulates IL-10 production"].
+- Binding site: IgV domain only; the IgC domain is structural [source: PMID:16951355 "receptor binding is mediated solely by the IgV domain but requires the IgC domain for maintaining the structural integrity of the protein"]. The 6X4G crystal structure puts the ICOS FG
+  loop onto strands C, C' and the CC', C'D loops of ICOS-L [source: PMID:33033255 "The main binding interface is formed by the FDPPPFK motif (amino acids 114–120) located in the ICOS FG loop, which interacts with residues from strands C and C’ and loops CC’ and C’D of ICOS-L."]. The interaction is weak as a monomer and strong by avidity [source: PMID:33033255 "Binding of the ICOS-L ectodomain monomer to the ICOS ectodomain immobilized as an array on the biosensors showed a relatively low binding affinity (KD = 722 nM)"].
+- ICOSL oligomerises on the cell surface [source: PMID:16951355 "ICOSL displays a marked oligomerization potential, resembling more like B7-1 than B7-2"].
 
 ## Where it acts
 
 Cell surface. Constitutive on B cells, monocytes and dendritic cells, inducible elsewhere
-[PMID:11007762 "TNF-alpha enhances B7RP-1 expression on B cells and monocytes, while it
-inhibits it on DC."; PMID:11023515 "Cell surface expression of B7-H2 protein is detected in
-monocyte-derived immature dendritic cells."]. On human endothelium in vivo, raised by TNF
-and IL-1 beta [PMID:11983910 "human inducible costimulator-ligand (ICOS-L), a molecule
-related to CD80/CD86, is constitutively expressed on human EC in vivo"], where it
-costimulates memory CD4 T cells [PMID:11983910 "indicating that ICOS-L is a major
-costimulator in EC-mediated T cell activation"]. On plasmacytoid DCs it drives IL-10
-producing T cells [PMID:17200410 "High ICOS-L expression endows maturing pDCs with the
-ability to induce the differentiation of naive CD4 T cells to produce interleukin-10
-(IL-10)"]. On salivary gland epithelial cells it contributes to Tfh differentiation
-[PMID:24411167 "IL-6 and ICOSL expression by SGECs contributes to naïve CD4(+) T
-differentiation into Tfh cells"].
+[source: PMID:11007762 "TNF-alpha enhances B7RP-1 expression on B cells and monocytes, while it inhibits it on DC."] [source: PMID:11023515 "Cell surface expression of B7-H2 protein is detected in monocyte-derived immature dendritic cells."]. On human endothelium in vivo, raised by TNF
+and IL-1 beta [source: PMID:11983910 "human inducible costimulator-ligand (ICOS-L), a molecule related to CD80/CD86, is constitutively expressed on human EC in vivo"], where it
+costimulates memory CD4 T cells [source: PMID:11983910 "indicating that ICOS-L is a major costimulator in EC-mediated T cell activation"]. On plasmacytoid DCs it drives IL-10
+producing T cells [source: PMID:17200410 "High ICOS-L expression endows maturing pDCs with the ability to induce the differentiation of naive CD4 T cells to produce interleukin-10 (IL-10)"]. On salivary gland epithelial cells it contributes to Tfh differentiation
+[source: PMID:24411167 "IL-6 and ICOSL expression by SGECs contributes to naïve CD4(+) T differentiation into Tfh cells"].
 
-The B-cell gene is a target of non-canonical NF-kappaB downstream of BAFF-R [PMID:21768353
-"NIK and its upstream BAFF receptor regulate B-cell expression of inducible costimulator
-ligand (ICOSL), a molecule required for Tfh cell generation."].
+The B-cell gene is a target of non-canonical NF-kappaB downstream of BAFF-R [source: PMID:21768353 "NIK and its upstream BAFF receptor regulate B-cell expression of inducible costimulator ligand (ICOSL), a molecule required for Tfh cell generation."].
 
 ## What the ligand is for (mouse genetics; ortholog evidence, not annotated to the human gene)
 
-- Icosl-deficient mice copy Icos-deficient mice [PMID:12833154 "Icosl(-/-) and Icos(-/-)
-  mice had similar phenotypes and that ICOS-ICOSL costimulation modulated the early but not
-  late phases of IgG1 affinity maturation."].
+- Icosl-deficient mice copy Icos-deficient mice [source: PMID:12833154 "Icosl(-/-) and Icos(-/-) mice had similar phenotypes and that ICOS-ICOSL costimulation modulated the early but not late phases of IgG1 affinity maturation."].
 - ICOSL on bystander B cells drives T cell entry into the follicle (PMID:23619696, see the
   reconciliation section), and ICOSL on germinal centre B cells shapes Tfh-B cell contacts
-  and selection [PMID:25317561 "ICOSL promotes an 'entangled' mode of TFH-B-cell interactions,
-  characterized by brief but extensive surface engagement, productive T-cell calcium
-  spikes, and B-cell acquisition of CD40 signals."].
-- ICOS engagement triggers ADAM10 shedding of ICOSL from the B cell [PMID:28814605 "We
-  demonstrate that a disintegrin and metalloproteinase (ADAM)10 is the primary
-  physiological sheddase of ICOSL in mice and humans."]. ICOSL is the substrate; this is
+  and selection [source: PMID:25317561 "ICOSL promotes an 'entangled' mode of TFH-B-cell interactions, characterized by brief but extensive surface engagement, productive T-cell calcium spikes, and B-cell acquisition of CD40 signals."].
+- ICOS engagement triggers ADAM10 shedding of ICOSL from the B cell [source: PMID:28814605 "We demonstrate that a disintegrin and metalloproteinase (ADAM)10 is the primary physiological sheddase of ICOSL in mice and humans."]. ICOSL is the substrate; this is
   regulation of ICOSL, not a function of it.
 
 Germinal centre formation, class switching and antibody production fail without ICOSL, but
@@ -125,29 +91,20 @@ helps. I do not annotate them to ICOSLG (participation test in CLAUDE.md).
 
 One patient, homozygous p.N219K, in the IgC2 domain.
 
-- mRNA normal, protein reduced, surface protein absent [PMID:30498080 "Flow cytometric
-  analysis, using two different antibodies recognizing distinct epitopes of ICOSL, showed
-  that its cell-surface expression was absent in P1"].
-- The mutant protein is made and held inside the cell [PMID:30498080 "Collectively, these
-  data indicate that the mutant ICOSL is produced but fails to be properly expressed at the
-  cell surface due to intracellular retention."]. The compartment shown is the Golgi
-  [PMID:30498080 "with accumulation of ICOSL in the juxtanuclear position of P1’s LCL,
-  predominantly in the Golgi complex by organelle staining"]. UniProt's variant line says
+- mRNA normal, protein reduced, surface protein absent [source: PMID:30498080 "Flow cytometric analysis, using two different antibodies recognizing distinct epitopes of ICOSL, showed that its cell-surface expression was absent in P1"].
+- The mutant protein is made and held inside the cell [source: PMID:30498080 "Collectively, these data indicate that the mutant ICOSL is produced but fails to be properly expressed at the cell surface due to intracellular retention."]. The compartment shown is the Golgi
+  [source: PMID:30498080 "with accumulation of ICOSL in the juxtanuclear position of P1’s LCL, predominantly in the Golgi complex by organelle staining"]. UniProt's variant line says
   "retained within the endoplasmic reticulum/Golgi apparatus"; the paper's own marker is
   RCAS1 (Golgi), and I found no ER marker in the text.
-- Functional consequence: the patient's B cells cannot costimulate [PMID:30498080 "Hence,
-  expression of ICOSLN219K in B cells results in compromised ability to provide T cell
-  costimulation."], measured as IL2, IL4 and IL21 induction in ICOS-expressing T cells, and
+- Functional consequence: the patient's B cells cannot costimulate [source: PMID:30498080 "Hence, expression of ICOSLN219K in B cells results in compromised ability to provide T cell costimulation."], measured as IL2, IL4 and IL21 induction in ICOS-expressing T cells, and
   rescued by wild-type ICOSLG.
 - Endothelial arm: HMEC-1 cells with endogenous ICOSLG silenced and N219K re-expressed
   support less T-cell and neutrophil transmigration; wild-type ICOSL raises surface
-  E-selectin and ICAM-1 without changing their mRNA [PMID:30498080 "These results implicate
-  ICOSL on endothelial cells in the transmigration of neutrophils."]. Neutrophils do not
+  E-selectin and ICAM-1 without changing their mRNA [source: PMID:30498080 "These results implicate ICOSL on endothelial cells in the transmigration of neutrophils."]. Neutrophils do not
   express ICOS, so this is not the ICOS axis. One study, one cell line, overexpression; I
   treat it as a hypothesis.
 
-A second report exists [PMID:34694545, "Late-Onset Combined Immunodeficiency with
-Refractory CMV Disease due to ICOSL Deficiency"]; it has no abstract and I could not read
+A second report exists "Late-Onset Combined Immunodeficiency with Refractory CMV Disease due to ICOSL Deficiency" (PMID:34694545); it has no abstract and I could not read
 the text, so I record only that it exists. The clinical side is the dismech entry's.
 
 Structure-based reading of N219 (my inference, from `ICOSLG-bioinformatics/RESULTS.md`):
@@ -159,24 +116,15 @@ secondary-structure prediction on a CD276-based homology model.
 
 ## Other reported partners and activities (not core; not annotated)
 
-- CD28 and CTLA-4, human only [PMID:21530327 "B7-H2, best known as the ligand of inducible
-  costimulator, was a ligand for CD28 and CTLA-4 in human, whereas these interactions were
-  not conserved in mouse."]; UniProt records the CTLA-4 interaction as in vitro
+- CD28 and CTLA-4, human only [source: PMID:21530327 "B7-H2, best known as the ligand of inducible costimulator, was a ligand for CD28 and CTLA-4 in human, whereas these interactions were not conserved in mouse."]; UniProt records the CTLA-4 interaction as in vitro
   (PMID:28484017). One group's functional claim; later structural work treats ICOS as the
   specific partner. Status: open.
-- Reverse signalling through the tail in monocyte-derived DCs [PMID:24837102 "This
-  amplification required arginine residues in the ICOSL cytoplasmic tail that recruited the
-  adaptor protein RACK1 and the kinases PKC and JNK leading to PKC, MAPK, and NF-κB
-  activation."], with the tail arginines at 278 and 280 [PMID:24837102 "two highly conserved
-  arginine residues (R278 and R280)"]. Mouse DC: p38 and IL-6 (PMID:19603141). ICOS-Fc
+- Reverse signalling through the tail in monocyte-derived DCs [source: PMID:24837102 "This amplification required arginine residues in the ICOSL cytoplasmic tail that recruited the adaptor protein RACK1 and the kinases PKC and JNK leading to PKC, MAPK, and NF-κB activation."], with the tail arginines at 278 and 280 [source: PMID:24837102 "two highly conserved arginine residues (R278 and R280)"]. Mouse DC: p38 and IL-6 (PMID:19603141). ICOS-Fc
   "triggering" of ICOSL on endothelial cells, DCs and osteoclasts (PMID:20817864,
   23275603, 27798154) comes from one group. Cell-type specific and not independently
   replicated per cell type.
-- Osteopontin [PMID:33106594 "Here, we show that OPN binds ICOSL at a different domain than
-  the one used by ICOS."].
-- Integrin alpha-v/beta-3 on podocytes through the RGD at 93-95 [PMID:30747722 "ICOSL
-  contains the arginine-glycine-aspartate (RGD) motif, which allowed for a high-affinity
-  and selective binding to αvβ3 and modulation of podocyte adhesion."]. Abstract only.
+- Osteopontin [source: PMID:33106594 "Here, we show that OPN binds ICOSL at a different domain than the one used by ICOS."].
+- Integrin alpha-v/beta-3 on podocytes through the RGD at 93-95 [source: PMID:30747722 "ICOSL contains the arginine-glycine-aspartate (RGD) motif, which allowed for a high-affinity and selective binding to αvβ3 and modulation of podocyte adhesion."]. Abstract only.
 
 These are candidates for `suggested_questions`, not for `NEW` rows: each rests on one
 group, two of them on abstracts I could not read past.
@@ -204,8 +152,7 @@ group, two of them on abstracts I could not read past.
   A source defect (WRONG_TERM, PROBABLE, CHECK) and a full-text request are recorded.
 - GO:0050852 T cell receptor signaling pathway (IBA): one seed, BTN3A1, a paralog 14 steps
   below a near-root duplication node covering 436 leaves. BTN3A1's own IDA is about
-  CD277 (BTN3) on the T cell itself [PMID:21918970 "CD277 triggering considerably
-  enhances TCR-induced cytokine production and cell proliferation"]; I first assumed it
+  CD277 (BTN3) on the T cell itself [source: PMID:21918970 "CD277 triggering considerably enhances TCR-induced cytokine production and cell proliferation"]; I first assumed it
   was the gamma-delta phosphoantigen work and corrected that after reading the abstract.
   ICOSL acts in trans from the antigen-presenting cell and gives the second signal, which
   GO separates from the TCR pathway. REMOVE; recorded in the PTHR24100 family review
@@ -237,19 +184,14 @@ interface all IgV, see the review-round note below for how I briefly got this wr
 What the exchange changed in this review:
 
 - I had not read far enough into the methods of PMID:30498080. Rescue attempts are
-  reported as unsuccessful, data not shown [PMID:30498080 "stimulating cells with various
-  cytokines (e.g., GM-CSF; TNFα), or treating cells with inhibitors of protein degradation"]
+  reported as unsuccessful, data not shown [source: PMID:30498080 "stimulating cells with various cytokines (e.g., GM-CSF; TNFα), or treating cells with inhibitors of protein degradation"]
   (temperature shifts and proteasome, lysosome and aggresome inhibitors), so my suggested experiment, which proposed low temperature and chaperones as
   if untested, was rewritten, and the question now says the data do not look like classical
   ER retention.
-- Patient Tfh: [PMID:30498080 "Circulating total T follicular helper (Tfh) precursor cells
-  (CD4+ CXCR5+) were similar to healthy controls (HCs); however, the Tfh subtypes were
-  vastly different"]. The GO:0061470 row now says that human deficiency shows altered Tfh
+- Patient Tfh: [source: PMID:30498080 "Circulating total T follicular helper (Tfh) precursor cells (CD4+ CXCR5+) were similar to healthy controls (HCs); however, the Tfh subtypes were vastly different"]. The GO:0061470 row now says that human deficiency shows altered Tfh
   help, not absence of Tfh cells. The disease side models the process as abnormal, not
   decreased; I agree.
-- Missing paper: Xu et al. 2013 [PMID:23619696 "it requires ICOSL expression by follicular
-  bystander B cells, which do not present cognate antigen to T-helper cells but
-  collectively form an ICOS-engaging field"]. ICOSL on bystander B cells drives ICOS-
+- Missing paper: Xu et al. 2013 [source: PMID:23619696 "it requires ICOSL expression by follicular bystander B cells, which do not present cognate antigen to T-helper cells but collectively form an ICOS-engaging field"]. ICOSL on bystander B cells drives ICOS-
   dependent T cell motility into the follicle, a role the authors separate from
   costimulation. Added as a reference and as support for the Tfh row. It is mouse, so it
   adds no human annotation.

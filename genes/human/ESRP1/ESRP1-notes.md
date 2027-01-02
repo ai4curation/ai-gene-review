@@ -43,7 +43,7 @@ PMID:29107558.
   IIIb regulators found Rbm35a/b (ESRP1/2). UV crosslinking in 293T nuclear extract
   with FLAG-mouse Esrp1 binds WT ISE/ISS-3 but not GU→AC mutant; endogenous human
   ESRP1 pulled down from KATO III nuclear extract by WT but not mutant ISE/ISS-3 RNA
-  [PMID:19285943 "Immunoreactive bands of the expected size for ESRP1 and ESRP2 were identified in pulldowns from the wild-type, but not the mutant 3X ISE/ISS-3 sequence"].
+  [source: PMID:19285943 "Immunoreactive bands of the expected size for ESRP1 and ESRP2 were identified in pulldowns from the wild-type, but not the mutant 3X ISE/ISS-3 sequence"].
   siRNA of ESRP1+ESRP2 in human PNT2 cells switches FGFR2 IIIb→IIIc; rescue with
   RNAi-resistant mouse Esrp1. Also regulates CD44, CTNND1, ENAH splicing.
   Note: much of the binding/overexpression work used mouse cDNA in human cells; the
@@ -51,7 +51,7 @@ PMID:29107558.
 - PMID:19829082, PMID:20711167: genome-wide ESRP-regulated splicing in human
   epithelial lines; UGG/GGU-rich binding motif and position-dependent RNA map
   (downstream intronic binding → inclusion; exonic/upstream → skipping)
-  [PMID:20711167 "binding sites in the downstream intron promote exon inclusion and binding within or upstream of an exon promote exon skipping"].
+  [source: PMID:20711167 "binding sites in the downstream intron promote exon inclusion and binding within or upstream of an exon promote exon skipping"].
 - PMID:22354987 (abstract only): ESRP regulates splicing and alternative
   polyadenylation; SELEX-Seq for ESRP1 motifs.
 - PMID:29107558: biallelic ESRP1 mutations cause SNHL (DFNB109); patient iPSCs show

@@ -21,51 +21,32 @@
 
 Igo1 = "Initiation of G zero 1", endosulfine family (PF04667, PTHR10358:SF6),
 168 aa, paralog Igo2 (YHR132W-A). Rim15 phosphorylates Ser64 in the conserved
-YFDSGDY motif [PMID:20471941 "Rim15 coordinates transcription with
-posttranscriptional mRNA protection by phosphorylating the paralogous Igo1 and
-Igo2 proteins"]; UniProt: "Phosphorylated at Ser-64 by RIM15." Do not confuse
+YFDSGDY motif [source: PMID:20471941 "Rim15 coordinates transcription with posttranscriptional mRNA protection by phosphorylating the paralogous Igo1 and Igo2 proteins"]; UniProt: "Phosphorylated at Ser-64 by RIM15." Do not confuse
 with S. pombe igo1 (SPAC10F6.16 / mug134), which is the subject of the 2024
 Nature Communications translation/tRNA-modification paper (Falcon flags this).
 
 ### Holistic picture
 
 1. **Core molecular function: phosphorylation-gated PP2A-Cdc55 inhibitor.**
-   [PMID:23273919 "Rim15, analogous to the greatwall kinase in Xenopus,
-   phosphorylates endosulfines to directly inhibit the Cdc55-protein phosphatase
-   2A (PP2A(Cdc55))"]; independently [PMID:23861665 "addition of phosphorylated
-   Igo1 to PP2ACdc55 complexes inhibited their activity in vitro in a
-   dose-dependent manner"; "efficient interaction between Igo1 and PP2A requires
-   Rim15-dependent phosphorylation of Igo1 on Ser64"; Pph21 and Cdc55 but not
-   Rts1 co-IP with Igo1-Pk3]. Specificity for the Cdc55 holoenzyme is also
+   [source: PMID:23273919 "Rim15, analogous to the greatwall kinase in Xenopus, phosphorylates endosulfines to directly inhibit the Cdc55-protein phosphatase 2A (PP2A(Cdc55))"]; independently [source: PMID:23861665 "addition of phosphorylated Igo1 to PP2ACdc55 complexes inhibited their activity in vitro in a dose-dependent manner"] [source: PMID:23861665 "efficient interaction between Igo1 and PP2A requires Rim15-dependent phosphorylation of Igo1 on Ser64"] (Pph21 and Cdc55 but not Rts1 co-IP with Igo1-Pk3). Specificity for the Cdc55 holoenzyme is also
    genetic: cdc55 and pph21 deletion suppress igo1 igo2 / rim15 quiescence
    defects, rts1 deletion does not (Falcon report, from Bontron 2013).
 2. **Core process: initiation of the G0 programme / quiescence entry**
    (GO:1903452). Downstream readouts: Gis1 kept phosphorylated and
-   promoter-bound [PMID:23273919 "Inhibition of PP2A(Cdc55) preserves Gis1 in a
-   phosphorylated state and consequently promotes its recruitment to and
-   activation of transcription from promoters of specific nutrient-regulated
-   genes"], Msn2/4- and Gis1-dependent gene expression, glycogen accumulation,
+   promoter-bound [source: PMID:23273919 "Inhibition of PP2A(Cdc55) preserves Gis1 in a phosphorylated state and consequently promotes its recruitment to and activation of transcription from promoters of specific nutrient-regulated genes"], Msn2/4- and Gis1-dependent gene expression, glycogen accumulation,
    chronological life span.
 3. **mRNA protection branch** (GO:0048255, GO:1900152): Rim15-phosphorylated
    Igo proteins associate with Dhh1 and shelter newly made G0 transcripts from
-   5'-3' decay [PMID:20471941 "This event, which stimulates Igo proteins to
-   associate with the mRNA decapping activator Dhh1, shelters newly expressed
-   mRNAs from degradation via the 5'-3' mRNA decay pathway"]. UniProt records
+   5'-3' decay [source: PMID:20471941 "This event, which stimulates Igo proteins to associate with the mRNA decapping activator Dhh1, shelters newly expressed mRNAs from degradation via the 5'-3' mRNA decay pathway"]. UniProt records
    interactions with RIM15, DHH1, PBP1, PBP4, LSM12. Caveats: (a) the 2013 PP2A
    mechanism could account for the effect indirectly; (b) Sarkar 2014 did not
-   reproduce dhh1/ccr4 suppression in the SK1 background [PMID:24968058 "We
-   also found that dhh1Δ and ccr4Δ did not suppress the G0 entry defect of
-   igo1Δ igo2Δ cells"]. Kept as ACCEPT with caveats recorded;
+   reproduce dhh1/ccr4 suppression in the SK1 background [source: PMID:24968058 "We also found that dhh1Δ and ccr4Δ did not suppress the G0 entry defect of igo1Δ igo2Δ cells"]. Kept as ACCEPT with caveats recorded;
    the curator read the full text and the finding is the paper's central claim.
 4. **Mitotic role (Juanes 2013, full text).** Paradoxical: phospho-Igo1 is an
    inhibitor in vitro, but in vivo igo1 igo2 cells have LOWER PP2A-Cdc55
    activity, nuclear-retained Cdc55, elevated Swe1-dependent Cdk1-Y19
    phosphorylation and delayed mitotic entry/progression at 16 C and 38 C
-   (not at 25 C); swe1 deletion or Cdc28-Y19F rescues [PMID:23861665
-   "Surprisingly, deletion of IGO1 and IGO2 in yeast cells leads to a decrease
-   in PP2A phosphatase activity, suggesting that endosulfines act also as
-   positive regulators of PP2A in yeast"; "RIM15 and IGO1/2 promote, like
-   PP2A(Cdc55), timely entry into mitosis under temperature-stress"]. Igo1-Cdc55
+   (not at 25 C); swe1 deletion or Cdc28-Y19F rescues [source: PMID:23861665 "Surprisingly, deletion of IGO1 and IGO2 in yeast cells leads to a decrease in PP2A phosphatase activity, suggesting that endosulfines act also as positive regulators of PP2A in yeast"] [source: PMID:23861665 "RIM15 and IGO1/2 promote, like PP2A(Cdc55), timely entry into mitosis under temperature-stress"]. Igo1-Cdc55
    binding peaks in late S/G2 while Ser64 phosphorylation is constant across
    the cycle. So in budding yeast, where PP2A-Cdc55 is pro-mitotic, the
    endosulfines support rather than oppose mitotic entry. NOTE: the task brief

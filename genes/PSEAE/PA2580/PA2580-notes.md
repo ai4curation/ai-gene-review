@@ -14,29 +14,17 @@
 - Green et al. 2014 (PMID:25085734; abstract only, J Microbiol, not in PMC):
   the P. aeruginosa MdaB orthologue (PA2580), purified with four other
   quinone reductases, reduces quinones by two-electron transfer
-  [PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone
-  substrates with only minimal semiquinone formation."]. Overexpression gave
-  no H2O2 protection in wild type [PMID:25085734 "However, when each was
-  individually over-expressed in P. aeruginosa no overt H2O2-protective
-  phenotype was observed."], but did in a katA mutant [PMID:25085734 "in a
-  katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB
-  orthologs grew significantly better than the empty plasmid control."]. No
+  [source: PMID:25085734 "In in vitro assays, each enzyme was shown to reduce quinone substrates with only minimal semiquinone formation."]. Overexpression gave
+  no H2O2 protection in wild type [source: PMID:25085734 "However, when each was individually over-expressed in P. aeruginosa no overt H2O2-protective phenotype was observed."], but did in a katA mutant [source: PMID:25085734 "in a katA mutant, H2O2 challenged strains over-expressing the WrbA and MdaB orthologs grew significantly better than the empty plasmid control."]. No
   PA2580 loss-of-function mutant is reported in the abstract.
 - Helicobacter pylori MdaB (HP_0630, a PTN002922793 leaf): knockout is
   sensitive to O2, H2O2, organic hydroperoxides and paraquat and colonises
   mice poorly; the purified enzyme is an NADPH-preferring two-electron quinone
-  reductase [PMID:14977943 "The mdaB mutant is also more sensitive to H(2)O(2),
-  organic hydroperoxides, and the superoxide-generating agent paraquat.";
-  "preferably uses NADPH as an electron donor"]. H. hepaticus MdaB mutant is
-  likewise oxidative-stress sensitive [PMID:17923370 "The mdaB mutant was also
-  more sensitive to oxidative stress reagents such as H(2)O(2), cumene
-  hydroperoxide, t-butyl hydroperoxide, and paraquat."].
+  reductase [source: PMID:14977943 "The mdaB mutant is also more sensitive to H(2)O(2), organic hydroperoxides, and the superoxide-generating agent paraquat."] [source: PMID:14977943 "preferably uses NADPH as an electron donor"]. H. hepaticus MdaB mutant is
+  likewise oxidative-stress sensitive [source: PMID:17923370 "The mdaB mutant was also more sensitive to oxidative stress reagents such as H(2)O(2), cumene hydroperoxide, t-butyl hydroperoxide, and paraquat."].
 - E. coli MdaB (P0AEY5, the other MF seed): FAD flavoprotein of the
   DT-diaphorase type; a null mutant is not menadione-sensitive, and the
-  authors favour protection against polyketides [PMID:16630630 "This work
-  suggests that the redox cycle formed by these proteins protects E. coli from
-  the toxic effects of polyketide compounds rather than the oxidative stress of
-  menadione alone."].
+  authors favour protection against polyketides [source: PMID:16630630 "This work suggests that the redox cycle formed by these proteins protects E. coli from the toxic effects of polyketide compounds rather than the oxidative stress of menadione alone."].
 
 ## Participation test
 

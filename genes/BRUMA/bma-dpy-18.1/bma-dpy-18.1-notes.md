@@ -19,15 +19,12 @@
 - PMID:23223450 directly cloned Bma-phy-2/Q68VC1, reported conservation of
   Bma-PHY-2 residues needed for protein structure, complex formation, and
   enzyme activity, and detected Bma-PHY-2 in native Bma-PDI-2-containing adult
-  worm complexes [PMID:23223450 Prolyl 4-hydroxlase activity is essential for
-  development and cuticle formation in the human infective parasitic nematode
-  Brugia malayi., "Our co-IP analysis showed that in vivo Bma-PHY-1 and -2"].
+  worm complexes [source: PMID:23223450 "Our co-IP analysis showed that in vivo Bma-PHY-1 and -2"] (Prolyl 4-hydroxlase activity is essential for development and cuticle formation in the human infective parasitic nematode Brugia malayi).
 - The parasite RNAi experiment supports Bma-PHY-2 in larval development and
   collagenous cuticle formation, but only in the combined alpha-subunit
   knockdown: single bma-phy-1 or bma-phy-2 RNAi had no visible effect, while
   simultaneous bma-phy-1/bma-phy-2 RNAi produced stunted, lumpy immotile
-  first-stage larvae [PMID:23223450, "when Bma-phy-1 and Bma-phy-2 were
-  disrupted simultaneously, but not singly"].
+  first-stage larvae [source: PMID:23223450 "when Bma-phy-1 and Bma-phy-2 were disrupted simultaneously, but not singly"].
 - The broad embryonic and growth process rows come from EnsemblMetazoa transfer
   from *C. elegans* DPY-18/Q10576. They are not outright impossible for Brugia
   P4H alpha subunits, but they overreach the direct B. malayi experiment, which

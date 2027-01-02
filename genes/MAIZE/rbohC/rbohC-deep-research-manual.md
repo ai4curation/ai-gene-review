@@ -12,10 +12,8 @@ No deep-research API was available; this file records a manual literature search
   GRMZM2G043435, rbohC; chromosome 6 (NCBI Gene esummary, retrieved 2026-10-28).
 - PeroxiBase/RedoxiBase 5489 = ZmRboh07 (Zm00001d038762 / GRMZM2G043435 / ZmRbohC),
   the same PeroxiBase id that the UniProt record cross-references.
-- Cloning paper: Lin et al. 2009 [PMID:19592501 "The ZmrbohC cDNA sequence (3317 bp) had
-  an ORF of 2847 nucleotides, encoding a protein of 948 amino acids."] This matches the
-  948-aa A5H238 sequence. ZmrbohC is closest to rice OsrbohC [PMID:19592501 "ZmrbohC and
-  ZmrbohD had maximal sequence identity to OsrbohC (89.6% identity)"].
+- Cloning paper: Lin et al. 2009 [source: PMID:19592501 "The ZmrbohC cDNA sequence (3317 bp) had an ORF of 2847 nucleotides, encoding a protein of 948 amino acids."] This matches the
+  948-aa A5H238 sequence. ZmrbohC is closest to rice OsrbohC [source: PMID:19592501 "ZmrbohC and ZmrbohD had maximal sequence identity to OsrbohC (89.6% identity)"].
 
 ## Domain architecture (UniProt A5H238)
 
@@ -25,19 +23,15 @@ No deep-research API was available; this file records a manual literature search
 - Phobius transmembrane helices; PIRSR heme-iron axial ligand histidines at 468, 482, 570, 583.
 - PANTHER PTHR11972 (NADPH oxidase), subfamily SF202.
 - Lin et al. describe the Zmrboh family as having the six gp91phox transmembrane helices,
-  heme-binding histidine pairs and an N-terminal regulatory extension [PMID:19592501 "Moreover,
-  the N-terminal regions of these proteins were hydrophilic and contained two Ca2+-binding
-  EF-hand motifs"].
+  heme-binding histidine pairs and an N-terminal regulatory extension [source: PMID:19592501 "Moreover, the N-terminal regions of these proteins were hydrophilic and contained two Ca2+-binding EF-hand motifs"].
 
 ## Expression and signalling studies naming ZmrbohC (DQ897930)
 
 - ABA and H2O2 induce ZmrbohA-D transcripts in maize leaves in two phases, the later phase
   depending on a MAPK (ZmMPK5) cascade; plasma membrane NADPH oxidase activity rises in
-  parallel [PMID:19592501]. ZmrbohC induction by ABA was weak in phase II [PMID:19592501
-  "The expression of ZmrbohA in phase I and ZmrbohC in phase II induced by ABA was slight"].
+  parallel [PMID:19592501]. ZmrbohC induction by ABA was weak in phase II [source: PMID:19592501 "The expression of ZmrbohA in phase I and ZmrbohC in phase II induced by ABA was slight"].
 - Brassinosteroid induces ZmrbohA-D transcripts; late induction requires apoplastic H2O2
-  and ZmMPK5 [PMID:20693409 "BR treatment significantly elevated the expression of
-  ZmrbohA–ZmrbohD in leaves of maize plants."]. The ZmrbohC primers in this paper cite
+  and ZmMPK5 [source: PMID:20693409 "BR treatment significantly elevated the expression of ZmrbohA–ZmrbohD in leaves of maize plants."]. The ZmrbohC primers in this paper cite
   GenBank DQ897930, the A5H238 source. Expression only; no protein assay.
 
 ## Genetic studies of ZmRBOHC
@@ -56,7 +50,7 @@ No deep-research API was available; this file records a manual literature search
 ## Orthology-based function (Arabidopsis)
 
 - Plant RBOHs are plasma membrane gp91phox homologues that produce superoxide
-  [PMID:11756663 "putative plant plasma membrane NADPH oxidase can produce superoxide"].
+  [source: PMID:11756663 "putative plant plasma membrane NADPH oxidase can produce superoxide"].
 - EF-hand Ca2+ binding and phosphorylation activate AtrbohD [PMID:18218618].
 
 ## Annotation-relevant conclusions

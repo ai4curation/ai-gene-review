@@ -2,7 +2,7 @@
 
 No deep-research provider was available; notes compiled from UniProt (unreviewed), the cached abstract of PMID:29684343 (full text behind subscription), a Europe PMC search, and a sequence analysis in PA4088-bioinformatics/.
 
-- Structure: [PMID:29684343 "we crystallized the expression product of the uncharacterized pa4088 gene from the opportunistic pathogen Pseudomonas aeruginosa PAO1"]; [PMID:29684343 "The resulting high-resolution structure confirms it to be a member of the GSAM family"]; [PMID:29684343 "Continuous electron density indicates the presence of a PLP cofactor with a Schiff base linkage between the PLP cofactor and the ε-amino group of Lys286"]. No activity assay in the abstract.
+- Structure: [source: PMID:29684343 "we crystallized the expression product of the uncharacterized pa4088 gene from the opportunistic pathogen Pseudomonas aeruginosa PAO1"]; [source: PMID:29684343 "The resulting high-resolution structure confirms it to be a member of the GSAM family"]; [source: PMID:29684343 "Continuous electron density indicates the presence of a PLP cofactor with a Schiff base linkage between the PLP cofactor and the ε-amino group of Lys286"]. No activity assay in the abstract.
 - Europe PMC search "(PA4088 OR glutamate-1-semialdehyde) AND aeruginosa" (2026-11-05) found no paper reporting an activity for PA4088.
 - PAO1 has a reviewed canonical HemL, PA3977 (P48247, 427 aa).
 - PANTHER node PTN000241400 (15 leaves) contains canonical HemLs plus PA4088, PA5523 and B. japonicum blr6632 and blr3552.

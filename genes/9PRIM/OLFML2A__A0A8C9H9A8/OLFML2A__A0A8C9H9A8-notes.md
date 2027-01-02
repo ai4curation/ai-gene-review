@@ -34,12 +34,8 @@
 
 ### Experimental findings on the mouse ortholog (photomedin-1)
 
-- [PMID:15836428 "These proteins, named photomedin-1 and photomedin-2,
-were secreted as disulphide-bonded dimers (photomedin-1) or oligomers/multimers
-(photomedin-2) with O-linked carbohydrate chains"]
-- [PMID:15836428 "Among
-a panel of ECM components, including glycosaminoglycans, photomedins
-preferentially bound to chondroitin sulphate-E and heparin."]
+- [source: PMID:15836428 "These proteins, named photomedin-1 and photomedin-2, were secreted as disulphide-bonded dimers (photomedin-1) or oligomers/multimers (photomedin-2) with O-linked carbohydrate chains"]
+- [source: PMID:15836428 "Among a panel of ECM components, including glycosaminoglycans, photomedins preferentially bound to chondroitin sulphate-E and heparin."]
 - Photomedin-1 is expressed in photoreceptor outer segments in mouse retina [PMID:15836428].
 - Mouse GO (QuickGO, checked 2026-10-21): MGI IDA extracellular matrix binding (PMID:15836428), IPI
   identical protein binding (PMID:15836428), IDA located_in extracellular matrix (PMID:15836428,

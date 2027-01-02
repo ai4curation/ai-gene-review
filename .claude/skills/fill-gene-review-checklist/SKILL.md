@@ -19,7 +19,7 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
 ## Steps
 
 1. Finish the review first: `just validate <org> <GENE>` passes and the
-   history record exists (`just new-history ... --agent-tool <tool> --model <model-id> --reasoning-effort <effort>`).
+   history record exists (`just new-history ... --agent-tool <tool> --model <model-id> --reasoning-effort <effort>`; under Codex omit the last two, which are read from the session log; under Claude Code on the web omit `--model`, which that environment does not allow in committed files).
    Checklist keys follow the review's annotations, including WITH/FROM, so if you
    edit or refetch the review afterwards, regenerate or re-check.
 2. Write the skeleton under `rubrics/checklists/`, named by the history record's session id
@@ -65,7 +65,10 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
   command and the real closing line of its output.
 - `history_record_names_model`: the record's `actors[]` name the agent tool and
   the model that actually did the work. Cite the record's path and the line of
-  the `model:` entry.
+  the `model:` entry. Under Claude Code on the web the record has no `model`:
+  record `verdict: pass`, with the `agent_tool` line as evidence and the session
+  link in the PR description as the trace, and no remediation. Earlier checklists
+  that recorded `fail` for this case are superseded by this rule, not defective.
 - `goa_empty_explained`: only applies when `<GENE>-goa.tsv` is empty or header-only.
 - `curated_lines_weighed`: you read the UniProt FUNCTION / CATALYTIC ACTIVITY /
   SUBUNIT / SUBCELLULAR LOCATION lines and the experimental GOA rows, and no
@@ -101,9 +104,9 @@ uv tool install 'linkml-checklist-validator>=0.1.0,<0.2'   # PyPI release; provi
 - `reference_id` + `excerpt`: copy the excerpt verbatim from the source. Do not
   paraphrase, tidy or join sentences, and never use a title as the excerpt.
 - `file_path` + `line` + `excerpt`: a real path, line number and the line's text, so
-  the receipt still checks if a refetch moves the line. Nothing in the repo checks
-  excerpts for you (`just validate-quotes` reads only `supporting_text`): copy tabs
-  as tabs.
+  the receipt still checks if a refetch moves the line. `just validate-quotes FILE`
+  checks every excerpt against its source, but not the line number; copy tabs as tabs.
+  Do not quote code under `src/`: a refactor would break the checklist.
 - `command` + `output_digest`: a command you actually ran and part of its real output.
 - `entity_id` + `entity_label`: the label as the source gives it.
 

@@ -13,7 +13,7 @@
 
 **GOA changes.** One new row: GO:0005576 extracellular region (IBA, GO_REF:0000033, is_active_in; kallikrein PAINT node PTN008611740). No retired rows; the other 7 rows are unchanged.
 
-**PENDING resolved.** GO:0005576 extracellular region -> ACCEPT. KLK9/SEV has a signal peptide (FT SIGNAL 1..18) and propeptide, was purified from submandibular gland, and acts on extracellular targets [PMID:1900513 "At pH 6.5, it released angiotensin II when incubated with sheep angiotensinogen"; "It directly contracts vascular smooth muscle, acting via a mechanism that requires intact enzymatic activity."].
+**PENDING resolved.** GO:0005576 extracellular region -> ACCEPT. KLK9/SEV has a signal peptide (FT SIGNAL 1..18) and propeptide, was purified from submandibular gland, and acts on extracellular targets [source: PMID:1900513 "At pH 6.5, it released angiotensin II when incubated with sheep angiotensinogen"] [source: PMID:1900513 "It directly contracts vascular smooth muscle, acting via a mechanism that requires intact enzymatic activity."].
 
 **Row audit.** No other action changed. The zymogen activation IBA stays KEEP_AS_NON_CORE; its reason now says that no zymogen substrate of rat KLK9 is known and that KLK9's own zymogen processing is not what the term asserts, but there is no target-specific divergence evidence to challenge the PAINT node.
 

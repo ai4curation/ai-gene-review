@@ -120,8 +120,7 @@ limited to what the abstract says, and experimental rows were not removed on tha
   says nothing about calcium, and beta1 ligand binding uses Ca2+ sites (ADMIDAS/SyMBS).
   `protein-containing complex binding` IPI (25336636, CDH17 RGD ligand) -> `cadherin binding`.
 - **UNDECIDED.** `actin binding` IDA (16803572, platelet dystrophin/utrophin co-IP; abstract
-  does not show direct actin binding by beta1); `maintenance of blood-brain barrier` NAS
-  (30280653: the cached abstract of the review does not mention integrins).
+  does not show direct actin binding by beta1).
 - **NOT rows** (24036928): beta1 knockdown did not reduce TGF-beta-induced ventral stress
   fibres ("Knockdown of integrin-β1 by siRNA did not reduce TGF-β1-induced VSFs"). Both NOT
   annotations accepted.
@@ -161,3 +160,29 @@ So, on current evidence:
   adhesion via counter-receptors (VCAM1, ADAMs), coreceptor roles in chemokine/growth factor
   signalling, angiogenesis, leukocyte trafficking, myogenesis, osteoclast and neural
   functions. These are tissue-level roles of the beta1 paralog in a multicellular body.
+
+## Beta1 senses flow direction in vascular endothelial cells, 2026-12-30
+
+Xanthis et al. distinguish the force applied to the receptor from the flow applied to the whole cell. The cells in the flow experiment were human [source: PMID:31076511 "To investigate whether β1 integrin responds to a specific flow direction, we exposed cultured human umbilical vein ECs (HUVECs) to shear stress (15 dyn/cm2) that was either unidirectional or bidirectional (1 Hz)."] (Results). In the magnetic-tweezer assay, the investigators could load a defined domain [source: PMID:31076511 "4B4-coated magnetic beads (targeting the βI domain of inactive β1 integrin) were incubated with HUVECs prior to the application of unidirectional or 1 Hz bidirectional force (∼16 pN) for 3 min."] (Fig. 1F). The conformation reporter and the calcium signal are separate readouts [source: PMID:31076511 "We found that the application of unidirectional force enhanced 9EG7 binding, indicating that mechanical activation of β1 integrin is induced by unidirectional force, whereas bidirectional force had no effect (Fig. 1F)."] (Results) [source: PMID:31076511 "The application of unidirectional force to the βI domain of the inactive form (via mab13 or 4B4 antibodies) or to the active extended form (via TS2/16 or 12G10 antibodies) induced Ca2+ accumulation (Fig. 2B,C), whereas force application to the hybrid (HUTS4), PSI (8E3), EGF-like (9EG7) domains or membrane-proximal region (K20) had no effect (Fig. 2B)."].
+
+The P5D2 assay tests whether beta1 participates in the response to flow [source: PMID:31076511 "HUVECs were loaded with Cal-520 and then incubated with P5D2 (β1 integrin-blocking antibody) or with total isotype-matched mouse IgG as a control. They were then exposed to unidirectional or 1 Hz bidirectional flow or static conditions and Ca2+ responses were recorded for 3 min."] (Fig. 4B) [source: PMID:31076511 "Pre-treatment with inhibitory P5D2 antibodies reduced Ca2+ accumulation in response to unidirectional flow but not bidirectional flow or static conditions (Fig. 4B)."]. The longer exposure tested alignment [source: PMID:31076511 "HUVECs pre-treated under static conditions with P5D2 (β1 integrin-blocking antibody) or control IgG were exposed to unidirectional or 1 Hz bidirectional flow for 24 h and then stained with FITC–phalloidin (green; actin fibres) or DAPI (blue; nuclei)."] (Fig. 5A) [source: PMID:31076511 "ECs aligned specifically in response to unidirectional flow and this was blocked by P5D2, demonstrating an essential role for β1 integrin activation in this process (Fig. 5A)."]. The bidirectional calcium control limits the inference to the one-way flow response measured here. YAP and the identity of the alpha partner remain separate questions.
+
+QuickGO exact-term comparison, 2026-12-30. For GO:0140897 (mechanoreceptor activity), ITGA5, ITGB3 and PECAM1 had zero human hits. APLNR had an IDA. Direct loading through beta1 addresses a molecular function that the mouse-to-human Ensembl signaling receptor transfer leaves unspecified. For GO:0097700, the same receptors also had zero hits. CAPN2 and AKT1 were positive human TAS controls. Reactome R-HSA-9856530 describes laminar shear sensing through PIEZO1 and the PECAM1–CDH5–KDR complex. The PIEZO1 endothelial shear module also covers calcium-dependent alignment. The two indexed human ITGB1 GO-CAM activities concern angiogenesis (666b894f00000196) and ephrin-dependent regulation of integrin adhesion (689e7a5d00003515). The beta1-directed force experiment addresses a distinct receptor step. Neither this tissue-specific process nor the identities of its downstream channels are attributed to the ancestral integrin beta subunit.
+
+## Endothelial β1 and blood–brain barrier maintenance, 2027-01-01
+
+ARUK-UCL attributes the human GO:0035633 NAS to Sweeney et al. [PMID:30280653].
+Two mouse perturbations distinguish maintaining a barrier from building one.
+Osada et al. exposed confluent primary mouse brain endothelial cells to Ha2/5,
+a β1 function-blocking antibody. Junctional claudin-5 and monolayer resistance
+fell, and 40- and 150-kDa dextrans crossed more readily. Injection of Ha2/5
+into mouse striatum also increased IgG leakage compared with control injections.
+These functional readouts support a continuing requirement for β1-mediated
+matrix adhesion [PMID:21772312].
+
+Yamamoto et al. used inducible endothelial gene targeting in the postnatal
+mouse retina and found that VE-cadherin localization depended on β1 in maturing
+vessels [PMID:25752958]. That developmental result alone would leave open
+whether an established brain barrier requires β1. The blockade experiments
+address that question. Keep the human NAS as non-core because it describes
+one tissue-specific consequence of endothelial matrix adhesion.

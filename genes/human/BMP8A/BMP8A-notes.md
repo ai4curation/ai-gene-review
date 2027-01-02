@@ -3,7 +3,7 @@
 ## Identity and structure
 - Human BMP8A, bone morphogenetic protein 8A; HGNC:21650; UniProt Q7Z5Y6; 402 aa precursor on chromosome 1.
 - Secreted TGF-beta superfamily ligand (BMP subfamily). Domain architecture: N-terminal signal peptide (1-19), TGF-beta propeptide (PROPEP 20-263), and the mature C-terminal TGF-beta/cystine-knot cytokine domain (CHAIN 264-402). InterPro: IPR029034 cystine-knot cytokine, IPR001839 TGF-b_C, IPR001111 TGF-b propeptide, IPR015615 TGF-beta-like. PANTHER PTHR11848:SF293.
-- Functions as a disulfide-linked homodimer; interchain disulfide at Cys366 [file:human/BMP8A/BMP8A-uniprot.txt FT DISULFID 366 "Interchain"]. Secreted glycoprotein (N-glycosylation at Asn158, Asn343).
+- Functions as a disulfide-linked homodimer; interchain disulfide at Cys366 [source: file:human/BMP8A/BMP8A-uniprot.txt "Interchain"] (FT DISULFID 366). Secreted glycoprotein (N-glycosylation at Asn158, Asn343).
 - Close tandem-duplication paralog of BMP8B (P34820): the two human mature TGF-beta domains are near-identical.
 
 ## Core molecular function

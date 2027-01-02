@@ -20,37 +20,24 @@ mch gene and the enzyme was purified from M. thermoautotrophicum cells.
 
 - Purified from M. thermoautotrophicum (Wolfe lab; abstract names no strain):
   41 kDa subunit, apparent dimer, Mg2+-stimulated, equilibrium favours
-  methenyl-H4MPT, folates are not substrates [PMID:3782039 "The
-  5,10-methenyltetrahydromethanopterin cyclohydrolase of Methanobacterium
-  thermoautotrophicum was purified 128-fold to homogeneity."; "Folate derivatives
-  did not serve as substrates for this enzyme."].
+  methenyl-H4MPT, folates are not substrates [source: PMID:3782039 "The 5,10-methenyltetrahydromethanopterin cyclohydrolase of Methanobacterium thermoautotrophicum was purified 128-fold to homogeneity."] [source: PMID:3782039 "Folate derivatives did not serve as substrates for this enzyme."].
 - mch gene cloned from strain Marburg (now Methanothermobacter marburgensis);
   963 bp (320 aa, the same length as O26867); recombinant enzyme active in E. coli
-  [PMID:8617278 "The mch gene was overexpressed in Escherichia coli yielding an
-  active enzyme of 37 kDa with a specific activity of 30 U/mg cell extract
-  protein."].
+  [source: PMID:8617278 "The mch gene was overexpressed in Escherichia coli yielding an active enzyme of 37 kDa with a specific activity of 30 U/mg cell extract protein."].
 - Purified Mch with purified Ftr reconstituted methenyl-H4MPT formation from
-  formyl-MFR and H4MPT [PMID:3097011 "Reconstitution of a portion of the
-  methanogenic C1 cycle was effected by combining purified formyltransferase,
-  methenyl-H4MPT cyclohydrolase, formylmethanofuran, and H4MPT to give
-  methenyl-H4MPT."].
+  formyl-MFR and H4MPT [source: PMID:3097011 "Reconstitution of a portion of the methanogenic C1 cycle was effected by combining purified formyltransferase, methenyl-H4MPT cyclohydrolase, formylmethanofuran, and H4MPT to give methenyl-H4MPT."].
 
 ## Orthologues and structure
 
 - M. kandleri Mch overproduced in E. coli [PMID:9676239] and crystallised
   (Grabarse et al. 1999): homotrimer, new alpha/beta fold, active-site pocket
-  between two domains [PMID:10545331 "In the third step of this reaction sequence,
-  N(5)-formyl-H(4)MPT is converted to methenyl-H(4)MPT(+) by the enzyme
-  methenyltetrahydromethanopterin cyclohydrolase."]. Fold unlike the
+  between two domains [source: PMID:10545331 "In the third step of this reaction sequence, N(5)-formyl-H(4)MPT is converted to methenyl-H(4)MPT(+) by the enzyme methenyltetrahydromethanopterin cyclohydrolase."]. Fold unlike the
   tetrahydrofolate cyclohydrolase/dehydrogenase (FolD), so not a FolD homologue.
 - A. fulgidus Mch (Upadhyay et al. 2012): substrate complexes; Arg183 and Glu186
   catalytic; Glu186 sets N5- rather than N10-formyl product [PMID:23013430].
-- A. fulgidus and M. kandleri Mch are cytoplasmic [PMID:8481088 "The two
-  cytoplasmic enzymes were found to have very similar molecular and catalytic
-  properties."].
+- A. fulgidus and M. kandleri Mch are cytoplasmic [source: PMID:8481088 "The two cytoplasmic enzymes were found to have very similar molecular and catalytic properties."].
 - In Methanosarcina barkeri, an mch deletion blocks methanogenesis from H2/CO2
-  [PMID:15752192 "Cell suspension experiments showed that methanogenesis from
-  methanol or from H(2)/CO(2) is blocked in the mutant"]. Orthologue genetics.
+  [source: PMID:15752192 "Cell suspension experiments showed that methanogenesis from methanol or from H(2)/CO(2) is blocked in the mutant"]. Orthologue genetics.
 
 ## Annotation assessment
 

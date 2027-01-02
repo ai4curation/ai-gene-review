@@ -7,13 +7,10 @@ PMID:23874889 full text; PMID:20931591 abstract only; QuickGO for the E. coli se
 ## Literature
 
 - Leščić Ašler et al. 2010 (PMID:20931591, abstract only): of 34 substrates, TesA acts mainly as
-  an esterase ["TesA, EstA and EstP were shown to function as esterases with different
-  affinities and catalytic efficacies towards p-nitrophenyl butyrate."].
+  an esterase [source: PMID:20931591 "TesA, EstA and EstP were shown to function as esterases with different affinities and catalytic efficacies towards p-nitrophenyl butyrate."].
 - Kovačić et al. 2013 (PMID:23874889, full text read): purified TesA hydrolyses 1-acyl
   glycerophosphocholines (C6, C12, C16) with kcat/Km 10^5-10^6 per M per s, far above
-  p-nitrophenyl butyrate (1.2 x 10^4), ["strongly suggest that lysophospholipase A activity may
-  represent at least one of the physiological functions of TesA"]; fractionation in PAO1 ["These
-  results indicate that TesA is primarily localized in the periplasm."]; crystal structure,
+  p-nitrophenyl butyrate (1.2 x 10^4), [source: PMID:23874889 "strongly suggest that lysophospholipase A activity may represent at least one of the physiological functions of TesA"]; fractionation in PAO1 [source: PMID:23874889 "These results indicate that TesA is primarily localized in the periplasm."]; crystal structure,
   SGNH fold.
 - E. coli TesA (P0ADA1): IDA GO:0004622 (PMID:1864840, EcoCyc), IDA GO:0030288 (QuickGO).
 
