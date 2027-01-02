@@ -25,9 +25,10 @@ applies it (``docs/term_validation_severity.md`` gives the reasons):
    for the term in one of the corpus's ``genes/**/*-goa.tsv`` files. That is
    release lag between GO, GOA and the committed label cache LTV compares
    against, not a wrong label. Any other label mismatch blocks.
-3. Anything this module cannot account for blocks (fail closed): a nonzero exit
-   with no finding to explain it, a ``Traceback``, or a header announcing more
-   findings than were recognised (LTV changed its output format).
+3. Anything this module cannot account for blocks (fail closed): an exit status
+   other than 0 or 1 (after the outage codes below), a nonzero exit with no
+   finding to explain it, a ``Traceback``, or a header announcing more findings
+   than were recognised (LTV changed its output format).
 
 An ontology-service outage is not a finding. ``scripts/term_validate.sh`` turns
 it into exit ``97`` (skipped) or ``96`` (strict: blocks), and ``judge`` maps those
@@ -173,6 +174,8 @@ class TermSeverityPolicy:
     """Reviewed current labels per CURIE, normalised (``term_label_aliases``)."""
     goa_root: Optional[Path] = field(default=None)
     """Repository whose ``genes/**/*-goa.tsv`` files say which labels GOA carries."""
+    config_name: str = "conf/oak_config.yaml"
+    """The file the policy was read from, as messages name it."""
 
     @classmethod
     def from_config(
@@ -225,6 +228,7 @@ class TermSeverityPolicy:
                 }
             ),
             goa_root=goa_root,
+            config_name=_display_path(path),
         )
 
     def current_label_source(self, curie: str, label: str) -> Optional[str]:
@@ -235,10 +239,22 @@ class TermSeverityPolicy:
         """
         wanted = normalize_label(label)
         if wanted in self.label_aliases.get(curie, frozenset()):
-            return "term_label_aliases in conf/oak_config.yaml"
+            return f"term_label_aliases in {self.config_name}"
         if self.goa_root is None:
             return None
         return goa_labels(self.goa_root).get(curie, {}).get(wanted)
+
+
+def _display_path(path: Path) -> str:
+    """Name a config file relative to the repository when it is inside it.
+
+    >>> _display_path(DEFAULT_CONFIG)
+    'conf/oak_config.yaml'
+    """
+    resolved = path.resolve()
+    if resolved.is_relative_to(PROJECT_ROOT):
+        return resolved.relative_to(PROJECT_ROOT).as_posix()
+    return str(path)
 
 
 @lru_cache(maxsize=1)
@@ -294,7 +310,7 @@ class TermFinding:
             )
         text = f"{where}{self.effective}: {self.message}"
         if self.rule == "declared_severity" and self.blocking:
-            text += " (declared in conf/oak_config.yaml severity_overrides)"
+            text += " (declared in severity_overrides)"
         return text
 
 
@@ -416,6 +432,15 @@ def judge(
     unexplained = None
     if TRACEBACK.search(output):
         unexplained = "validator crashed (Traceback in output)"
+    elif returncode not in (0, 1):
+        # LTV exits 0 or 1 when it finishes. Anything else (a usage or setup
+        # error, a killed process) means it did not, and scripts/in_shards.sh
+        # reports the worst part's status beside the other parts' findings, so
+        # the findings present cannot vouch for the run.
+        unexplained = (
+            f"validator exited {returncode}, so it did not finish; "
+            "the findings shown may not be all of them"
+        )
     elif announced > len(findings):
         unexplained = (
             f"validator announced {announced} finding(s) but only "

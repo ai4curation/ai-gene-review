@@ -259,11 +259,13 @@ def test_cli_term_validator_wrong_go_label_blocks():
     assert report.error_count == 1
 
 
-def test_cli_term_validator_declared_current_go_label_is_advisory():
-    """A GO label listed in term_label_aliases is release lag: it warns only.
+def test_cli_term_validator_advisory_finding_is_a_warning():
+    """A finding the policy does not block is recorded as a warning, not an error.
 
-    GO:0008883's alias is declared in ``conf/oak_config.yaml`` because the label
-    is newer than the ontology snapshot, so a mismatch on it must not block.
+    A ``WARN`` nothing in ``conf/oak_config.yaml`` declares keeps LTV's own
+    severity and does not invalidate the report. (Release-lag labels, the other
+    advisory case, are exercised in tests/test_term_severity.py against a fixture
+    config, because the live ``term_label_aliases`` list is pruned over time.)
     """
     report = ValidationReport(file_path=Path("test.yaml"), is_valid=True)
 
@@ -275,8 +277,7 @@ def test_cli_term_validator_declared_current_go_label_is_advisory():
             "-c",
             "printf '%s\\n%s\\n' "
             "'❌ Validation failed with 1 issue(s):' "
-            "\"  ⚠️  WARN: Label mismatch for 'GO:0008883': expected 'glutamyl-tRNA "
-            "reductase activity', got 'glutamyl-tRNA reductase (NADP+) activity'\"; exit 1",
+            "'  ⚠️  WARN: some future advisory check'; exit 1",
         ],
         "TermValidator",
         "linkml_term_validator",
@@ -477,8 +478,8 @@ def test_cli_term_validator_taxon_label_mismatch_is_blocking():
     assert "NCBITaxon:3055" in report.issues[0].message
 
 
-def test_cli_term_validator_go_label_lag_stays_advisory_beside_taxon_error():
-    """Declared GO label lag stays a warning even when a taxon label mismatch blocks."""
+def test_cli_term_validator_advisory_finding_stays_a_warning_beside_taxon_error():
+    """An advisory finding stays a warning even when a taxon label mismatch blocks."""
     report = ValidationReport(file_path=Path("test.yaml"), is_valid=True)
 
     _run_validation_command(
@@ -490,8 +491,7 @@ def test_cli_term_validator_go_label_lag_stays_advisory_beside_taxon_error():
             "printf '%s\\n%s\\n%s\\n' "
             "'❌ x-ai-review.yaml - 2 issue(s):' "
             "\"  ⚠️  WARN: Label mismatch for 'NCBITaxon:9606': expected 'Homo sapiens', got 'HUMAN'\" "
-            "\"  ⚠️  WARN: Label mismatch for 'GO:0008883': expected 'a', "
-            "got 'glutamyl-tRNA reductase (NADP+) activity'\"; exit 1",
+            "'  ⚠️  WARN: some future advisory check'; exit 1",
         ],
         "TermValidator",
         "linkml_term_validator",

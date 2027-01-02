@@ -77,9 +77,25 @@ def corpus(tmp_path: Path) -> Path:
 
 
 @pytest.fixture
-def policy(corpus: Path) -> TermSeverityPolicy:
-    """The declared policy, reading GOA labels from the fixture corpus."""
-    return TermSeverityPolicy.from_config(OAK_CONFIG, goa_root=corpus)
+def policy(corpus: Path, tmp_path: Path) -> TermSeverityPolicy:
+    """The policy as conf/oak_config.yaml declares it, with its own alias list.
+
+    The live ``term_label_aliases`` is pruned as the label cache catches up, so
+    the tests declare the alias they rely on here rather than read that list.
+    GOA labels come from the fixture corpus.
+    """
+    config = tmp_path / "oak_config.yaml"
+    config.write_text(
+        "severity_overrides:\n"
+        "  binding_label_mismatch: ERROR\n"
+        "  binding_label_invalid: ERROR\n"
+        "label_lag_prefixes:\n"
+        "  - GO\n"
+        "term_label_aliases:\n"
+        "  GO:0008883:\n"
+        "    - glutamyl-tRNA reductase (NADP+) activity\n"
+    )
+    return TermSeverityPolicy.from_config(config, goa_root=corpus)
 
 
 # ---------------------------------------------------------------------------
@@ -179,7 +195,7 @@ def test_goa_labels_skip_obsolete_labels(corpus: Path) -> None:
             False,
             "label_lag",
         ),
-        # ... or the label is a reviewed alias in conf/oak_config.yaml.
+        # ... or the label is a reviewed alias in term_label_aliases.
         (
             "WARN",
             mismatch(
@@ -302,6 +318,18 @@ def test_findings_are_attributed_to_the_file_ltv_names(
             1,
             "announced 2",
         ),
+        # scripts/in_shards.sh returns the worst part's status: one part killed
+        # (137) beside another that only found advisory lag must still block,
+        # although the combined output does contain findings.
+        (
+            "--- part 1 of 2 (exit 1)\n❌ a-ai-review.yaml - 1 issue(s):\n"
+            "  ⚠️  WARN: Label mismatch for 'GO:0042162': expected 'telomeric DNA "
+            "binding', got 'telomeric repeat DNA binding'\n--- part 2 of 2 (exit 137)\n",
+            137,
+            "exited 137",
+        ),
+        # LTV exits 3 for a setup error (a missing or broken ontology database).
+        ("❌ File not found: conf/oak_config.yaml", 3, "exited 3"),
     ],
 )
 def test_unexplained_failures_block(
