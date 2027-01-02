@@ -75,3 +75,16 @@ including their limitations, rather than an automatic authority for changing an
 annotation.
 
 Recovery PRs and remaining work are tracked in [recovery-prs.md](recovery-prs.md).
+
+## Outstanding non-empty `missing_source_assertions` in the committed snapshot
+
+The committed `source-preservation-check.json` is the honest output of a real
+run, and as of the POB3 batch that run exits 1: four gene entries carry non-empty
+`missing_source_assertions` — `genes/mouse/Bcl2` (4 signatures), `genes/yeast/SPA2`
+(3), `genes/yeast/GPM3` (2) and `genes/yeast/SBP1` (1). None of them is the gene
+whose batch regenerated the snapshot. This is pre-existing main-side drift that
+the regeneration surfaced rather than caused, so the snapshot is kept as
+regenerated rather than hand-assembled from an older run, and these four are
+tracked here for adjudication. Until they are adjudicated or registered as
+signature-level exceptions in `verify_sources.py`, a batch that regenerates this
+artifact should not describe `verify_sources.py` as a passing validation step.

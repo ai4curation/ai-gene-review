@@ -110,3 +110,26 @@ associations with epigenetic, transcription, and repair factors [PMID:39855624].
 - Updated the IBA sidecar totals and action-change ledger after the PR follow-up
   so the audit records all 43 rows and the final `NEW`, `MODIFY`, and
   `KEEP_AS_NON_CORE` calls.
+
+## 2027-01-02 PR review follow-up (PR Shepherd)
+
+- Moved the retired `GO:0006351 DNA-templated transcription` row from `ACCEPT`
+  to `MODIFY` with `GO:0140673` as the replacement. `ACCEPT` means retaining a
+  row as representing a core function, and this review deliberately anchors the
+  transcription core function on `GO:0140673` instead, so `ACCEPT` contradicted
+  the file. `MODIFY` rather than `KEEP_AS_NON_CORE` because the row's own quotes
+  reach the deeper term (FACT travelling with elongating Pol II; FACT-nucleosome
+  interaction dependent on transcription) and because `GO:0140673` really is an
+  `is_a`/`part_of` descendant of `GO:0006351`, through `GO:0006354
+  DNA-templated transcription elongation` - checked against the GO snapshot
+  rather than assumed. The initiation half of that row's evidence stays on the
+  `GO:0045899` row.
+- Added `PMID:10924459` as positive support on the `GO:0006261` ComplexPortal
+  NAS row. Its only previous quote was the in vitro nucleosome-reorganization
+  result from `PMID:12952948`, which carries no replication content; the
+  ComplexPortal assertion itself is not disputed.
+- Harmonised three `reason` fields that still asserted a flat DNA-repair role
+  (the `GO:0005634` nucleus row, the chromosome row, and the `GO:0034728`
+  nucleosome-organization row) with the `GO:0006281 KEEP_AS_NON_CORE` framing.
+- Moved the argument for why the `NEW GO:0140673` row is not redundant with the
+  live `GO:0006325` rows into that row's own `reason`.
