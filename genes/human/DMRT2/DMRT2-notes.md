@@ -2,10 +2,17 @@
 
 ## 2027-01-01 — human DMRT family review
 
-DMRT2 (HGNC:2935, UniProt Q9Y5R5) lies in the 9p24.3 DMRT1-DMRT2-DMRT3 cluster. Cluster membership and 46,XY deletion candidacy were not treated as gene-specific sex-differentiation evidence: early sequencing found no DMRT2 mutations in the sampled 46,XY female patients [source: PMID:10729224 "We failed to detect mutations by sequencing of DMRT2"], while mouse and human loss establish somite, rib and vertebral roles.
+DMRT2 is a DM-domain transcription factor in the 9p24.3 DMRT1-DMRT2-DMRT3 cluster. In mouse dermomyotome it binds the Myf5 early epaxial enhancer and activates Myf5, linking Pax3 input to somite maturation and onset of myogenesis. Human biallelic loss is associated with severe rib and vertebral malformations. The canonical 561-residue product contains the DM DNA-binding region at residues 123-170; shorter products predicted from potentially bicistronic transcripts have no established equivalent activity.
 
-The 17 fetched rows plus 1 NEW row give 18 decisions: 8 ACCEPT, 5 MODIFY, 3 REMOVE, 1 KEEP_AS_NON_CORE and 1 NEW. Two REMOVE rows are bare protein binding; the third removes sex differentiation. The core is signed activator activity, positive Pol II regulation and somitogenesis, based on direct Myf5 enhancer binding/transactivation in mouse and human skeletal genetics.
+Core: Binds cis-regulatory DNA through the DM domain and activates Myf5 in epaxial dermomyotome, promoting somite maturation and myogenesis. Direct enhancer binding, site mutation, in-vitro transactivation and conditional overexpression establish activator sign in this context; no sex-differentiation function is asserted.
 
-Isoform caution: canonical DMRT2 is 561 residues. Isoforms 2 and 3 are predicted from potentially bicistronic transcripts and a non-overlapping reading frame; equivalent DNA binding or Myf5 activation is not established. Early 226- and 328-residue products are therefore not silently equated with the canonical protein.
+Tallies: ACCEPT 8, KEEP_AS_NON_CORE 1, MODIFY 5, REMOVE 3, NEW 1 of 18 rows. Bare protein-binding rows, where present, are removed under the protein-binding policy with partners named in each row.
 
-Judgement call: sex differentiation is REMOVE rather than MARK_AS_OVER_ANNOTATED because the IBA seeds are all paralogs and direct mouse evidence explicitly separates Dmrt2 somite function from sex determination/differentiation. Identical protein binding is kept non-core on ortholog transfer only.
+Evidence discipline: NEW process rows from mouse or horse ortholog evidence are coded ISO, not IDA; IDA is reserved for direct human assays such as the DMRT3 DMA-domain work. Deep research: no provider deep-research file was generated for this batch; this note is the manual research record and no provider file has been fabricated.
+
+[source: PMID:20368965 "Transactivation of this site by Dmrt2 is demonstrated in vitro"]
+
+[source: PMID:16387292 "essential function for Dmrt2 in somite development"]
+
+
+DMRT2 grain: somite development (GO:0061053), not somitogenesis, because the evidence is somite patterning and maturation after segmentation.
