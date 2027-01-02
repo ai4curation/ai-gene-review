@@ -205,3 +205,134 @@ term for a different cofactor / stereochemistry / substrate, verified by compari
 | RHEA:18721 | ent-13-epi-manoyl oxide synthase activity | 4.2.3.186 | Ent-13-epi-manoyl oxide synthase KSL2, chloroplastic (H6VLG5) | 1 | GO:0062206 |
 | RHEA:30683 | UDP-N-acetylglucosamine 2-epimerase (hydrolysing) activity | 3.2.1.183 | Bifunctional UDP-N-acetylglucosamine 2-epimerase/N-acetylmannosamine kinase (Q9Y223) | 1 | GO:0008761 |
 | RHEA:31343 | glucosyl-3-phosphoglycerate phosphatase activity | 3.1.3.85 | Glucosyl-3-phosphoglycerate/mannosyl-3-phosphoglycerate phosphatase (C0QRP9) | 1 | GO:0050531 |
+
+## Batch 7: EC-bridge exactMatch re-check (2027-01-02)
+
+The EC-bridge rule used for the exactMatch rows needs the EC to map only this one reaction. That
+was not checked for every row: 80 staged exactMatch rows point at a GO term that GO's own
+`rhea2go` (current release) already maps to a different reaction through the same EC. Each was
+re-checked against the GO definition (`go-basic`, releases/2026-11-30), with directional Rhea
+ids folded to their master reaction. The comparison started from the FN3KRP review
+(`genes/human/FN3KRP`), which found RHEA:61392 (the psicosyl reaction) mapped exactly to
+GO:0102193, a term defined for the ribulosyl reaction only.
+
+| Outcome | Rows |
+|---|---:|
+| exactMatch (stands) | 5 |
+| broadMatch | 19 |
+| exactMatch, re-pointed | 2 |
+| narrowMatch | 1 |
+| closeMatch | 1 |
+| exactMatch sssom:NoTermFound | 52 (50 after triage; see below) |
+
+GO's RELATED synonyms copied from EC (for example "sphingosine-1-phosphate lyase" on
+GO:0008117) were not read as widening a definition. Where the definition names only one substrate,
+the reaction on another substrate has no exact term, even though the enzyme often carries both.
+Many of these 52 are better served by GO broadening an existing definition than by a new term.
+The 52 new `sssom:NoTermFound` rows have no backing request yet; only RHEA:61392 is backed
+(by the FN3KRP review).
+
+| Reaction | Was exactMatch | Now | Reason |
+|---|---|---|---|
+| RHEA:33751 | GO:0008962 phosphatidylglycerophosphatase activity | exactMatch (stands) | The GO definition names phosphatidylglycerophosphate as a class; this is the diacyl form of that class. |
+| RHEA:28106 | GO:0008868 galactitol-1-phosphate 5-dehydrogenase activity | exactMatch (stands) | The GO definition names D-tagatose 6-phosphate, the product of this reaction. |
+| RHEA:37599 | GO:0102988 acyl-CoA 15-desaturase activity | exactMatch (stands) | The GO definition names a generic reduced electron acceptor, as this reaction does. |
+| RHEA:49072 | GO:0018640 dibenzothiophene monooxygenase activity | exactMatch (stands) | The GO definition is this two-step reaction to dibenzothiophene 5,5-dioxide. |
+| RHEA:67008 | GO:0004482 mRNA 5'-cap (guanine-N7-)-methyltransferase activity | exactMatch (stands) | The GO definition names any 5'-end ribonucleoside, as this reaction does. |
+| RHEA:15333 | GO:0009040 ureidoglycolate dehydrogenase activity | broadMatch | the GO definition names NAD(P)+, which covers this NADP+ reaction |
+| RHEA:13733 | GO:0032440 2-alkenal reductase [NAD(P)H] activity | broadMatch | the GO definition names NAD(P)+, which covers this NAD+ reaction |
+| RHEA:11608 | GO:0050208 polysialic-acid O-acetyltransferase activity | broadMatch | the GO definition covers acetylation at O-7 or O-9 |
+| RHEA:18021 | GO:0047288 beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminide alpha-2,3- sialyltransferase activity | broadMatch | the GO definition names a galactosyl-N-acetylgalactosaminyl derivative, which covers ganglioside GM1 |
+| RHEA:20465 | GO:0050501 hyaluronan synthase activity | broadMatch | this is one of the two half-reactions of the GO definition's overall hyaluronan synthesis |
+| RHEA:23260 | GO:0047034 15-hydroxyicosatetraenoate dehydrogenase activity | broadMatch | the GO definition names NAD(P)+, which covers this NAD+ reaction |
+| RHEA:28062 | GO:0043842 Kdo transferase activity | broadMatch | the GO definition is the union of the first and second Kdo transfers; this is the second |
+| RHEA:28418 | GO:0008735 L-carnitine CoA-transferase activity | broadMatch | the GO definition includes this 4-trimethylammoniobutanoyl-CoA reaction |
+| RHEA:31599 | GO:0052614 uracil oxygenase activity | broadMatch | the GO definition says the enzyme can also use thymine |
+| RHEA:85243 | GO:0003960 quinone reductase (NADPH) activity | broadMatch | the GO definition names a quinone, which covers 1,2-naphthoquinone |
+| RHEA:44880 | GO:0004675 transmembrane receptor protein serine/threonine kinase activity | broadMatch | the GO definition covers threonine phosphorylation |
+| RHEA:34287 | GO:0004503 tyrosinase activity | broadMatch | the GO definition says catechols are also substrates, which covers L-dopa |
+| RHEA:36231 | GO:0004623 A2-type glycerophospholipase activity | broadMatch | the GO definition covers sn-2 cleavage of any glycerophospholipid, including ether lipids |
+| RHEA:50496 | GO:0004596 protein-N-terminal amino-acid acetyltransferase activity | broadMatch | the GO definition names any N-terminal L-alpha-aminoacyl residue, which covers glycine |
+| RHEA:33099 | GO:0004145 diamine N-acetyltransferase activity | broadMatch | the GO definition names alkane-alpha,omega-diamines, and GO's own rhea2go maps polyamine reactions to it |
+| RHEA:56552 | GO:0050254 rhodopsin kinase activity | broadMatch | the GO definition names rhodopsin phosphorylation without a residue, which covers threonine |
+| RHEA:53900 | GO:0004687 myosin light chain kinase activity | broadMatch | the GO definition names myosin light chain phosphorylation without a residue, which covers threonine |
+| RHEA:65152 | GO:0047243 flavanone 7-O-beta-glucosyltransferase activity | broadMatch | the GO definition names a flavanone, which covers naringenin |
+| RHEA:16457 | GO:0009027 tartrate dehydrogenase activity | broadMatch | the GO definition names tartrate without stereochemistry, which covers the meso form |
+| RHEA:24670 | GO:0004854 xanthine dehydrogenase activity | GO:0070674 hypoxanthine dehydrogenase activity | GO:0070674 is defined as hypoxanthine + NAD+ + H2O = xanthine + NADH + H+, this reaction |
+| RHEA:77639 | GO:0008441 3'(2'),5'-bisphosphate nucleotidase activity | GO:7770125 3'-phosphoadenosine 5'-phosphosulfate phosphatase activity | GO:7770125 is defined as this PAPS to APS reaction and cites RHEA:77639 |
+| RHEA:67012 | GO:0004484 mRNA guanylyltransferase activity | narrowMatch | the GO definition restricts the acceptor to purine-terminated mRNA; this reaction names any ribonucleoside |
+| RHEA:65896 | GO:0047315 L-kynurenine:glyoxylate transaminase activity | closeMatch | this reaction adds the spontaneous cyclisation of the 2,4-dioxobutanoate product to kynurenate; the transamination is the same |
+| RHEA:13493 | GO:0004455 ketol-acid reductoisomerase activity | exactMatch sssom:NoTermFound | the definition names the valine-branch substrate (2R)-2,3-dihydroxy-3-methylbutanoate, not this isoleucine-branch pentanoate |
+| RHEA:11536 | GO:0033713 choline:oxygen 1-oxidoreductase activity | exactMatch sssom:NoTermFound | the definition names only the first step, choline to betaine aldehyde, not the overall oxidation to glycine betaine |
+| RHEA:43620 | GO:0031132 serine 3-dehydrogenase activity | closeMatch (after triage) | the reaction adds only the spontaneous decarboxylation of the definition's 2-aminomalonate semialdehyde product |
+| RHEA:76995 | GO:0004324 ferredoxin-NADP+ reductase activity | exactMatch sssom:NoTermFound | the definition names [2Fe-2S] ferredoxin, not [4Fe-4S] ferredoxin |
+| RHEA:77171 | GO:0047708 biotinidase activity | exactMatch sssom:NoTermFound | the definition names biotin amide, not biocytin |
+| RHEA:10908 | GO:0047704 bile-salt sulfotransferase activity | exactMatch sssom:NoTermFound | the definition names taurolithocholate, not glycolithocholate |
+| RHEA:11440 | GO:0018677 pentachlorophenol monooxygenase activity | exactMatch sssom:NoTermFound | the definition names pentachlorophenol, not 2,3,5,6-tetrachlorophenol |
+| RHEA:13817 | GO:0047057 vitamin-K-epoxide reductase (warfarin-sensitive) activity | exactMatch sssom:NoTermFound | the definition names the quinone reductase step (phylloquinol), not epoxide reduction |
+| RHEA:14105 | GO:0004735 pyrroline-5-carboxylate reductase activity | exactMatch sssom:NoTermFound | the definition names NADP+, not NAD+ |
+| RHEA:16905 | GO:0047408 alkenylglycerophosphocholine hydrolase activity | exactMatch sssom:NoTermFound | the definition names the phosphocholine plasmalogen, not the phosphoethanolamine one |
+| RHEA:18225 | GO:0019875 6-aminohexanoate-dimer hydrolase activity | exactMatch sssom:NoTermFound | the definition names the 6-aminohexanoate dimer, not the oligomer |
+| RHEA:23240 | GO:0030409 glutamate formimidoyltransferase activity | exactMatch sssom:NoTermFound | the definition names 5-formimidoyltetrahydrofolate, not the 5-formyl (formyltransferase) reaction |
+| RHEA:24869 | GO:0017061 S-methyl-5-thioadenosine phosphorylase activity | exactMatch sssom:NoTermFound | the definition names 5'-methylthioadenosine, not 5'-deoxyadenosine |
+| RHEA:25054 | GO:0047070 3-carboxyethylcatechol 2,3-dioxygenase activity | exactMatch sssom:NoTermFound | the definition names 3-(2,3-dihydroxyphenyl)propanoate, not the prop-2-enoate |
+| RHEA:25058 | GO:0008695 3-phenylpropionate dioxygenase activity | exactMatch sssom:NoTermFound | the definition names 3-phenylpropanoate, not (E)-cinnamate |
+| RHEA:25173 | GO:0016403 dimethylargininase activity | exactMatch sssom:NoTermFound | the definition names N(G),N(G)-dimethyl-L-arginine, not N(omega)-methyl-L-arginine |
+| RHEA:25193 | GO:0018504 cis-1,2-dihydrobenzene-1,2-diol dehydrogenase activity | exactMatch sssom:NoTermFound | the definition names cis-1,2-dihydrobenzene-1,2-diol, not the 3-methyl derivative |
+| RHEA:25269 | GO:0004603 phenylethanolamine N-methyltransferase activity | exactMatch sssom:NoTermFound | the definition names phenylethanolamine, not noradrenaline |
+| RHEA:26269 | GO:0016852 sirohydrochlorin cobaltochelatase activity | exactMatch sssom:NoTermFound | the definition names sirohydrochlorin, not precorrin-2 |
+| RHEA:27846 | GO:0008688 3-(3-hydroxyphenyl)propionate hydroxylase activity | exactMatch sssom:NoTermFound | the definition names 3-(3-hydroxyphenyl)propionate, not the prop-2-enoate |
+| RHEA:28178 | GO:0102895 colneleate synthase activity | exactMatch sssom:NoTermFound | the definition names 9(S)-HPODE to colneleate, not the trienoate to colnelenate |
+| RHEA:28406 | GO:0103023 ITPase activity | exactMatch sssom:NoTermFound | the definition names ITP, not XTP |
+| RHEA:29859 | GO:0008782 adenosylhomocysteine nucleosidase activity | exactMatch sssom:NoTermFound | the definition names S-adenosyl-L-homocysteine, not 5'-deoxyadenosine |
+| RHEA:30367 | GO:0043755 alpha-ribazole phosphatase activity | exactMatch sssom:NoTermFound | the definition names alpha-ribazole 5'-phosphate, not adenosylcobalamin 5'-phosphate |
+| RHEA:31799 | GO:0050334 thiaminase activity | exactMatch sssom:NoTermFound | the definition names thiamine, not 4-amino-5-aminomethyl-2-methylpyrimidine |
+| RHEA:32951 | GO:0050006 isomaltulose synthase activity | exactMatch sssom:NoTermFound | the definition names isomaltulose as the product, not trehalulose |
+| RHEA:33507 | GO:0008117 sphinganine-1-phosphate aldolase activity | exactMatch sssom:NoTermFound | the definition names sphinganine 1-phosphate, not sphing-4-enine (sphingosine) 1-phosphate |
+| RHEA:33955 | GO:0047254 2,4-dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-D-glucosyltransferase activity | exactMatch sssom:NoTermFound | the definition names DIMBOA, not DIBOA |
+| RHEA:33979 | GO:0102726 DIMBOA glucoside beta-D-glucosidase activity | exactMatch sssom:NoTermFound | the definition names DIMBOA glucoside, not DIBOA glucoside |
+| RHEA:13969 | GO:0003963 RNA-3'-phosphate cyclase activity | exactMatch sssom:NoTermFound | the definition names ATP (EC 6.5.1.4), not GTP (EC 6.5.1.5) |
+| RHEA:48564 | GO:0102682 cytokinin riboside 5'-monophosphate phosphoribohydrolase activity | exactMatch sssom:NoTermFound | the definition names N(6)-dimethylallyladenosine 5'-phosphate, not the trans-zeatin riboside |
+| RHEA:59468 | GO:0036374 glutathione gamma-glutamate hydrolase | exactMatch sssom:NoTermFound | the definition names glutathione, not an S-substituted glutathione |
+| RHEA:53428 | GO:0003908 methylated-DNA-[protein]-cysteine S-methyltransferase activity | exactMatch sssom:NoTermFound | the definition names 6-O-methylguanine, not 4-O-methylthymine |
+| RHEA:47844 | GO:0004789 thiamine-phosphate diphosphorylase activity | exactMatch sssom:NoTermFound | the definition names 4-methyl-5-(2-phosphoethyl)thiazole, not the 2-carboxy thiazole intermediate |
+| RHEA:42288 | GO:0008710 8-amino-7-oxononanoate synthase activity | exactMatch sssom:NoTermFound | the definition names pimelyl-CoA, not pimeloyl-[ACP] |
+| RHEA:85579 | GO:0004347 glucose-6-phosphate isomerase activity | exactMatch sssom:NoTermFound | the definition names glucose 6-phosphate to fructose 6-phosphate, not fructose 6-phosphate anomerisation |
+| RHEA:27738 | GO:0004731 purine-nucleoside phosphorylase activity | exactMatch sssom:NoTermFound | the definition names ribonucleosides giving alpha-D-ribose 1-phosphate, not 2'-deoxyguanosine |
+| RHEA:37339 | GO:0003837 beta-ureidopropionase activity | exactMatch sssom:NoTermFound | the definition names N-carbamoyl-beta-alanine, not the 2-methyl derivative |
+| RHEA:25104 | GO:0008478 pyridoxal kinase activity | exactMatch sssom:NoTermFound | the definition names pyridoxal, not pyridoxamine |
+| RHEA:51904 | GO:0004326 tetrahydrofolylpolyglutamate synthase activity | exactMatch sssom:NoTermFound | the definition names tetrahydrofolyl polyglutamate, not the 10-formyl derivative |
+| RHEA:64648 | GO:0016621 cinnamoyl-CoA reductase activity | exactMatch sssom:NoTermFound | the definition names (E)-cinnamaldehyde, not (E)-coniferaldehyde |
+| RHEA:25112 | GO:0033883 pyridoxal phosphatase activity | exactMatch sssom:NoTermFound | the definition names pyridoxal 5'-phosphate, not pyridoxine 5'-phosphate |
+| RHEA:61392 | GO:0102193 protein-ribulosamine 3-kinase activity | exactMatch sssom:NoTermFound | the definition names the ribulosyl adduct, not the psicosyl adduct (request backed by human FN3KRP) |
+| RHEA:75931 | GO:0047972 guanidinopropionase activity | exactMatch sssom:NoTermFound | the definition names 3-guanidinopropanoate, not taurocyamine |
+| RHEA:43632 | GO:0008914 leucyl-tRNA--protein transferase activity | exactMatch sssom:NoTermFound | the definition names L-leucyl-tRNA(Leu), not L-phenylalanyl-tRNA(Phe) |
+| RHEA:34495 | GO:0016165 linoleate 13S-lipoxygenase activity | exactMatch sssom:NoTermFound | the definition names linoleate, not alpha-linolenate |
+| RHEA:58284 | GO:0017113 dihydropyrimidine dehydrogenase (NADP+) activity | exactMatch sssom:NoTermFound | the definition names 5,6-dihydrouracil, not 5,6-dihydrothymine |
+| RHEA:36179 | GO:0004142 diacylglycerol cholinephosphotransferase activity | exactMatch sssom:NoTermFound | the definition names 1,2-diacylglycerol, not 1-O-alkyl-2-acylglycerol |
+| RHEA:62556 | GO:0043722 4-hydroxyphenylacetate decarboxylase activity | exactMatch sssom:NoTermFound | the definition names (4-hydroxyphenyl)acetate, not 3,4-dihydroxyphenylacetate |
+| RHEA:59760 | GO:0047891 flavone 7-O-beta-glucosyltransferase activity | exactMatch sssom:NoTermFound | the definition names luteolin (5,7,3',4'-tetrahydroxyflavone), not apigenin |
+| RHEA:59980 | GO:0008413 8-oxo-7,8-dihydroguanosine triphosphate pyrophosphatase activity | exactMatch sssom:NoTermFound | the definition names 8-oxo-GTP, not 8-oxo-dGTP |
+| RHEA:68796 | GO:0004575 sucrose alpha-glucosidase activity | broadMatch GO:0004558 alpha-1,4-glucosidase activity (after triage) | the definition names sucrose, not maltose; GO obsoleted its maltose terms into GO:0004558 |
+
+### Batch 7 triage
+
+Two of the 52 moved on triage: RHEA:43620 to `closeMatch GO:0031132`, because it differs only by a
+spontaneous decarboxylation, as RHEA:65896 does, and RHEA:68796 to `broadMatch GO:0004558`, the
+term GO replaced its maltose-specific terms with. The other 50 are recorded, one entry per
+reaction with a note, in [`ec_bridge_triage.yaml`](ec_bridge_triage.yaml):
+
+| Triage | Reactions | What backs it |
+|---|---:|---|
+| `BROADEN_DEFINITION` | 45 | a request to GO to widen the existing definition, not a new term |
+| `NEW_TERM` | 3 | a new-term request (RHEA:61392 is backed by `genes/human/FN3KRP`; RHEA:13969 and RHEA:85579 are not yet) |
+| `DEFINITION_MISMATCH` | 1 | RHEA:13817: GO:0047057 is labelled "vitamin-K-epoxide reductase" but defined as the quinone-reduction step |
+| `COMPOSITE` | 1 | RHEA:11536 is choline to glycine betaine overall; annotate the two step terms |
+
+Eight of the 45 are reactions where the GO definition names a model or minor substrate and this
+reaction is the enzyme's main physiological one (`physiological: true`): biotinidase on biocytin,
+PNMT on noradrenaline, sphingosine-1-phosphate lyase, thiaminase II on amino-HMP, thiamine-phosphate
+synthase on the carboxythiazole, 8-amino-7-oxononanoate synthase on pimeloyl-ACP, cinnamoyl-CoA
+reductase on feruloyl-CoA, and VKOR's epoxide reduction (the mismatch above). These are the ones to
+raise with GO first. Nothing has been sent to GO.
+
