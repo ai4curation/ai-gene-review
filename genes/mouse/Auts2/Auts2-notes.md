@@ -1,0 +1,25 @@
+# Auts2 curation notes (mouse, UniProtKB:A0A087WPF7, PANTHER:PTHR14429:SF5)
+
+## Identity and sequence conservation
+
+- **UniProtKB**: `A0A087WPF7` (`AUTS2_MOUSE`, reviewed Swiss-Prot, 1,261 aa, sequence version 2; isoforms `A0A087WPF7-1`, `-2`, `-3`), MGI gene symbol `Auts2` (`NCBITaxon:10090`).
+- **PANTHER 19.0 classification**: `PANTHER:PTHR14429:SF5` (*AUTISM SUSCEPTIBILITY GENE 2 PROTEIN*, clade `PTN002683531`).
+- **Conserved functional residues (`PTHR14429-review.yaml`)**:
+  - `hx_ht_p300_motif`: Retains `Thr533` and `Thr537` (`positive_controls` in `PTHR14429-review.yaml`, aligned to human `Q8WXX7` `Thr534` and `Thr538` within `HQHQHQHQHTHQHTHQHT`); knock-in mESCs carrying the HX-repeat mutations lose `P300` (`Ep300`) recruitment and motor neuron differentiation gene activation while retaining `ncPRC1.3` incorporation ([source: PMID:34637754 "Consistent with our observations in 293T cells, both mutations of the HX repeat domain of AUTS2 disrupted its interaction with P300, but not its incorporation into the ncPRC1 complex (Figures 3F and 3G)."]).
+  - `auts2_exon14_wc_dyad`: Retains `Trp648-Cys649` (aligned to human `Trp649-Cys650`).
+
+## Dual-compartment biology in mouse neurodevelopment
+
+1. **Nuclear chromatin coactivation (`ncPRC1.3/1.5` + `Ep300` + `Nrf1`) and contextual `PRC2` repression**:
+   - In developing mouse CNS, `Auts2` assembles with `Pcgf3`/`Pcgf5`, `Rnf2` (`Ring1B`), and `Csnk2a1`/`Csnk2b` (`CK2`) into `ncPRC1.3/1.5`, recruits `Ep300` (`P300`) to deposit `H3K27ac`, and activates neurodevelopmental target genes ([source: PMID:25519132 "Biochemical studies demonstrate that the CK2 component of PRC1-AUTS2 neutralizes PRC1 repressive activity, whereas AUTS2-mediated recruitment of P300 leads to gene activation."]).
+   - Sequence-specific transcription factor **Nuclear respiratory factor 1** (`Nrf1`, `UniProtKB:Q9WU00`) physically associates with `Auts2` and is required for `Auts2-ncPRC1.3` chromatin recruitment in mouse brain and differentiating motor neurons ([source: PMID:34637754 "To identify the factor(s) involved in the key process by which AUTS2 accesses chromatin, we first determined the motifs of transcription factors (TFs) enriched in AUTS2-bound sites in the mouse brain and identified an overrepresentation for that of Nuclear Respiratory Factor 1 (NRF1) (Figure 4A)."]).
+   - Conversely, in mouse cortical intermediate progenitor cells (IPCs), `Auts2` cooperates with `PRC2` to maintain `H3K27me3` and repress `Robo1`, promoting IPC division and upper-layer cortical neuron production ([PMID:39815005]).
+2. **Cytoplasmic growth-cone actin remodeling (`Rac1` activation)**:
+   - Full-length mouse `Auts2` localizes to both nuclei and cytoplasmic growth cones/actin-rich lamellipodia in embryonic cortical neurons, where its proline-rich `PR1` region activates `Rac1` (via `P-Rex1` and the `Elmo2-Dock180` GEF complex) to induce lamellipodia and drive radial cortical neuronal migration and neurite extension while downregulating `Cdc42` filopodia ([source: PMID:25533347 "Immunohistochemistry and fractionation studies show that AUTS2 localizes not only in nuclei, but also in the cytoplasm, including in the growth cones in the developing brain. AUTS2 activates Rac1 to induce lamellipodia but downregulates Cdc42 to suppress filopodia."]).
+
+## Critical source defect discovered in IntAct / GOA (`SYMBOL_COLLISION` on `NRF1` vs `Nfe2l1`)
+
+- In `Auts2-goa.tsv`, IntAct annotated `A0A087WPF7` to `GO:0005515` (`IPI`, `PMID:34637754`) with `WITH/FROM = UniProtKB:Q61985`.
+- Inspection of `Auts2-uniprot.txt` (`CC A0A087WPF7; Q61985: Nfe2l1; NbExp=3; IntAct=EBI-27122375, EBI-30865042;`) reveals that `UniProtKB:Q61985` is **`Nfe2l1`** (*Nuclear factor erythroid 2-related factor 1*, bZIP factor whose legacy alias is `Nrf1`), whereas [PMID:34637754] explicitly studied **Nuclear respiratory factor 1** (`Nrf1`, `UniProtKB:Q9WU00`)!
+- We therefore `REMOVE` that defective `GO:0005515` row with a `CONFIRMED` `source_defects` record (`defect_type: WRONG_WITH_FROM`, `resource: INTACT`, `cause: SYMBOL_COLLISION`, `asserted_value: UniProtKB:Q61985`, `corrected_value: UniProtKB:Q9WU00`), `MODIFY` the `Ep300` (`UniProtKB:B2RWS6`) `GO:0005515` row to `GO:0035035` (`histone acetyltransferase binding`), `REMOVE` the remaining three bare `GO:0005515` rows (`Nono` `Q99K48` and `Rnf2` `Q9CQJ4`) under `protein_binding_policy.py`, and propose `NEW` annotations for `GO:0035102` (`PRC1 complex`, `IDA`, `PMID:25519132`) and `GO:0140297` (`DNA-binding transcription factor binding`, `IPI`, `PMID:34637754`, `with: UniProtKB:Q9WU00`).
+- Behavioral organismal phenotype rows `GO:0060013` (`righting reflex`) and `GO:0098582` (`innate vocalization behavior`) (`IMP`, `PMID:25519132`) are marked `MARK_AS_OVER_ANNOTATED` under the participation test (downstream circuit consequences of broad CNS neurodevelopmental defects), and `GO:0035022` (`positive regulation of Rac protein signal transduction`) is marked `MARK_AS_OVER_ANNOTATED` consistently with `human/AUTS2` under the small-GTPase bucket policy while retaining `GO:0010592`, `GO:0030036`, `GO:0001764`, `GO:0048675`, and `GO:0097484`.

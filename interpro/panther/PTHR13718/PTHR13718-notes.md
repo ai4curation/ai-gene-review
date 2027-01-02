@@ -1,0 +1,5 @@
+# uS5 compartment assignments
+
+The release-19 human classification file places MRPS5 in SF90 and RPS2 in SF93. The global tree places the yeast, bovine, bacterial and Arabidopsis chloroplast examples in SF61. These memberships explain why a change to a mitochondrial component gain must be placed on an identified branch.
+
+At the plant duplication PTN000749988, Arabidopsis Q6GKU7 serves as the deposited reference model for chain Bd of the cauliflower mitoribosome. P93014 on the other daughter is the At2g33800 product. Its chloroplast localization was tested with a GFP fusion in tobacco and supported by Arabidopsis chloroplast 16S rRNA phenotypes. The requested IRD targets the P93014 leaf. Extending that block to the whole 39-leaf daughter would require evidence from other species. [source: PMID:32251374 "Here, we present a cryo-electron microscopy study of the plant 78S mitoribosome from cauliflower at near-atomic resolution."] [source: PMID:27006483 "Taken together, these data revealed that RPS5 mutations mainly caused the impairment of chloroplast 16S rRNA processing."]

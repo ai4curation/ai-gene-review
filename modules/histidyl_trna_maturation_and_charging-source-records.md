@@ -128,3 +128,61 @@ a 5'-end ribonucleotide-tRNA(His) + GTP + ATP + H2O = a 5'-end phospho-guanosine
 ```text
 RHEA:54564 > GO:tRNA guanylyltransferase activity ; GO:0008193
 ```
+
+## Nakaseomyces glabratus CBS 138 Thg1
+
+Retrieved 1 January 2027. Each block preserves consecutive lines of the cited record.
+
+**Q6FPX3, identity, activity and enzyme profiles** · [UniProtKB entry version 106](https://rest.uniprot.org/unisave/Q6FPX3?format=txt&versions=106)
+
+```text
+ID   THG1_CANGA              Reviewed;         237 AA.
+AC   Q6FPX3;
+DT   01-MAY-2007, integrated into UniProtKB/Swiss-Prot.
+DT   19-JUL-2004, sequence version 1.
+DT   04-NOV-2026, entry version 106.
+DE   RecName: Full=tRNA(His) guanylyltransferase;
+DE            EC=2.7.7.79 {ECO:0000250|UniProtKB:P53215};
+DE   AltName: Full=tRNA-histidine guanylyltransferase;
+GN   Name=THG1; OrderedLocusNames=CAGL0J00209g;
+OS   Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 /
+OS   NRRL Y-65 / CBS 138) (Yeast) (Nakaseomyces glabratus).
+OC   Eukaryota; Fungi; Dikarya; Ascomycota; Saccharomycotina; Saccharomycetes;
+OC   Saccharomycetales; Saccharomycetaceae; Nakaseomyces.
+OX   NCBI_TaxID=284593;
+```
+
+```text
+CC   -!- FUNCTION: Adds a GMP to the 5'-end of tRNA(His) after transcription and
+CC       RNase P cleavage. {ECO:0000250|UniProtKB:P53215}.
+CC   -!- CATALYTIC ACTIVITY:
+CC       Reaction=a 5'-end ribonucleotide-tRNA(His) + GTP + ATP + H2O = a 5'-end
+CC         phospho-guanosine-ribonucleotide-tRNA(His) + AMP + 2 diphosphate +
+CC         H(+); Xref=Rhea:RHEA:54564, Rhea:RHEA-COMP:14193, Rhea:RHEA-
+CC         COMP:14917, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616,
+CC         ChEBI:CHEBI:33019, ChEBI:CHEBI:37565, ChEBI:CHEBI:138282,
+CC         ChEBI:CHEBI:141847, ChEBI:CHEBI:456215; EC=2.7.7.79;
+CC         Evidence={ECO:0000250|UniProtKB:P53215};
+```
+
+```text
+DR   PANTHER; PTHR12729; TRNA(HIS) GUANYLYLTRANSFERASE-RELATED; 1.
+DR   PANTHER; PTHR12729:SF6; TRNA(HIS) GUANYLYLTRANSFERASE-RELATED; 1.
+DR   Pfam; PF04446; Thg1; 1.
+DR   Pfam; PF14413; Thg1C; 1.
+DR   PIRSF; PIRSF028980; tRNAHis_guanylyltransferase; 1.
+PE   3: Inferred from homology;
+```
+
+**CGD, CBS 138 orthologs in S. cerevisiae** · [CGOB ortholog table](https://www.candidagenome.org/download/homology/orthologs/C_glabrata_CBS138_S_cerevisiae_by_CGOB/C_glabrata_CBS138_S_cerevisiae_orthologs.txt)
+
+```text
+# File name: C_glabrata_CBS138_S_cerevisiae_orthologs.txt
+# Organism: Candida glabrata CBS138
+# Genome version: s05-m03-r42
+# Date created: Tue Oct 14 10:57:02 2025
+```
+
+```text
+CAGL0J00209g		CAL0133224	YGR024C	THG1	S000003256
+```

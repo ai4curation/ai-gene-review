@@ -142,3 +142,27 @@ independently verified against full text, so not marked VERIFIED):
 - **Clinical nuance:** BBS3/ARL6 genotypes show lower penetrance of renal anomalies and a lower
   syndromic score than other BBS genes (Dollfus et al. 2024 ERN consensus; Melluso et al. 2023).
   Background only; does not affect GO annotations.
+
+## 2026-12-31 | Reassessment of ARL6 and BBS3L
+
+These findings supersede the earlier interpretation of the negative screen, IFT27 nucleotide state and pigment transport.
+
+### Recruitment and turnover
+
+ARL6 recruits the BBSome as a membrane-associated switch. The interaction maps to BBS1 [source: PMID:20603001 "mapping the interaction domain to the N-terminus of BBS1"]. Figures 4E–F distinguish initial targeting from subsequent turnover. The GTP-biased Q73L mutant supports targeting. In PMID:25402481, the co-crystal uses algal proteins. The human binding experiment separately reports [source: PMID:25402481 "HsBBS1N bound HsARL6ΔN–GTP with a Kd of 0.54μM"]. Mutating human ARL6 R77, L100 or E108 disrupted BBSome recovery from retinal extracts. This interface supports domain-specific binding for both BBS1 interactions. PMID:22139371 independently links Bbs3 loss to receptor trafficking defects in mice.
+
+The nucleotide-free partner is ARL6 [source: PMID:25443296 "IFT27 directly interacts with the nucleotide-free form of ARL6."]. Figure 3A shows at most a twofold effect on GDP release. Stabilization and a role in ciliary exit are supported, while autonomous exchange activity remains uncertain. Human nucleotide binding is supported by structural work and the Thr31Arg defect (PMID:20207729, PMID:19236846). The hydrolysis assignment draws on conservation and algal biochemistry, without assigning a human catalytic rate.
+
+### Localization and comparative evidence
+
+[Figure S2A](https://pmc-oa-opendata.s3.amazonaws.com/PMC2064854.1/jcellbiol_jcb.200703047_JCB_200703047_FS2.jpg) of PMID:17646400 includes Arl6 in the rightmost EGFP-Arl series, third row. The screen also detected Rabl5 and Arl13b. The negative result concerns tagged Arl6 under those conditions. Preserve the NOT qualifier but limit its interpretation given later endogenous localization [source: PMID:20603001 "punctae flanking the microtubule axoneme"]. This pattern does not establish axonemal incorporation.
+
+The PTHR11711 PAINT table places cytoplasmic activity and GTP binding at PTN000917851, vesicle-mediated and intracellular protein transport at PTN000918181, and ciliary functions at PTN000196179. The two additional IBA rows describe broad inherited roles. QuickGO donor Q0IIM2 links coat and targeting terms to PMID:20603001. O88848 traces adipogenesis to expression during differentiation (PMID:17379567), insufficient for direct participation.
+
+Q5M9P8 links zebrafish transport and Kupffer's vesicle phenotypes to PMID:18381349. Human complementation strengthens the specific transport inference [source: PMID:21282186 "human BBS3 RNA is sufficient to suppress the melanosome transport delays"]. The long form supports vision (PMID:20333246). A89V retained pigment transport rescue but impaired visual rescue in the long form (PMID:19956407, PMID:21282186). The genetic reports (PMID:15258860, PMID:15314642, PMID:23219996) establish disease context separately from molecular mechanism.
+
+### Follow-up after PR review
+
+The quotation about human BBS3 RNA above is background in PMID:21282186. The original result is in PMID:20333246, Table S1 and accompanying text [source: PMID:20333246 "was sufficient to suppress the melanosome transport delay"]. In the later Table 1 the wild-type human RNA arm remained significantly delayed (1.94 min versus 1.45 min in controls). Cross-species complementation does not demonstrate direct participation in human melanosome movement. Similarly, the reconstitution shows coat recruitment without establishing membership [source: PMID:20603001 "Arl6 which is not part of the BBSome"].
+
+QuickGO places GO:0097499 under GO:0061512. The non-motile destination warrants the specific term. Among the descendants of GO:0019904, GO:0071987 requires a WD40 repeat domain. The algal structure has a WD40-like fold (PMID:25402481), while human [BBS1](https://www.uniprot.org/uniprotkb/Q8NFJ9/entry) identifies BBS1_N (IPR032728) without a WD repeat assignment. Retain domain-specific binding. The co-IP alone resolves association with the complex, and the human fragment assays identify BBS1 as the direct partner.

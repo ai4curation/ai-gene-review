@@ -129,7 +129,11 @@ agent records its `--agent-tool`, `--model` and `--reasoning-effort` (the effort
 level it runs with: `low`, `medium`, `high`, `xhigh`, `max`, ...). Under
 Codex, omit `--model` and `--reasoning-effort`: both are filled in from the running
 session's own log, and a value that disagrees with it is an error. Under Claude Code
-pass `--model`; the effort defaults from `CLAUDE_EFFORT`. Pass the effort explicitly
+pass `--model`; the effort defaults from `CLAUDE_EFFORT`. Under Claude Code on the web
+(`CLAUDE_CODE_REMOTE=true`), omit `--model`: that environment forbids writing a model
+identifier into committed files, so its records carry `agent_tool: claude-code` and no
+`model`. Reviewers must not flag the missing `model` on such a record; the PR body carries
+the session link instead (see "Pull request descriptions" below). Pass the effort explicitly
 only when it cannot be read, and `unknown` only when you cannot tell. Records
 are append-only: never rewrite an existing record's `target.slug`/`target.path`;
 use `target.superseded_by` for renames. See `docs/history.md` for the format
@@ -1562,6 +1566,20 @@ GitHub Pages officially supports a 1 GB site. Our existing temporary policy
 allows larger deployments below the 10 GB absolute artifact cutoff; that is not
 a hosting-capacity guarantee. A completed upload can be redeployed without
 rendering via `deploy-existing-pages.yaml`, while the artifact is retained.
+
+## Pull request descriptions
+
+An agent that opens a PR says in the PR description which harness produced it, so a
+reviewer can trace the work without reading the history records. Put it under an
+`## Agent` heading (the PR template has one):
+
+- the harness: the agent tool and how it ran, e.g. Claude Code CLI, Claude Code on the
+  web, Codex CLI, or a named GitHub Actions workflow;
+- the model and reasoning effort, where the harness allows them in PR text;
+- for Claude Code on the web, the session link (`https://claude.ai/code/session_...`)
+  in place of the model, which that environment does not allow in PR text.
+
+If the description cannot be edited, post the same details as the PR's first comment.
 
 ## Upstream issue trackers: never notify curators
 
