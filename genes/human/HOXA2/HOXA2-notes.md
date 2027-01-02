@@ -12,3 +12,5 @@ Deep research: no provider deep-research file was generated for this batch; this
 
 [source: PMID:16221728 "In Hoxa2 mouse mutants, the hyoid skeleton is replaced by a duplicated set of mandibular and middle ear structures."]
 
+
+Round-2 review fix: generic UniProt FUNCTION and HPA tissue quotes were stripped from supported_by on rows whose claim they do not address; where no claim-specific quote exists the GO_REF citation stands without supporting_text and the reason carries the argument.
