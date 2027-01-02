@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**802 of 2,876 genes are complete, with 2,074 remaining.**
-This checkpoint adds the merged ARF1, ARFGEF1 and ARFGEF2 reviews. Completion tracks delivery of the reviews. Individual annotation decisions can remain open.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-802-2027-01-01-142641-utc) records the evidence and retained uncertainties.
+**804 of 2,876 genes are complete, with 2,072 remaining.**
+This checkpoint adds the merged ARL6 and ARL6IP1 reviews. Completion tracks delivery of the reviews. Individual annotation decisions can remain open.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-804-2027-01-02-104420-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3226,8 +3226,8 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **ARID2** — HGNC:18037; [Coffin-Siris syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ae1a697f-8dcd-4edf-a25b-e5e0593e7e61-2022-12-06T230000.000Z) (MONDO:0015452; AD; Definitive).
 - [x] **ARL13B** — HGNC:25419; [Joubert syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f6c474c9-4035-498c-a902-03be50d36205-2020-06-03T210114.719Z) (MONDO:0018772; AR; Definitive).
 - [x] **ARL2BP** — HGNC:17146; [ciliopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_afe2baae-73d8-4f77-a106-a9163dbde4ce-2025-01-02T170000.000Z) (MONDO:0005308; AR; Definitive).
-- [ ] **ARL6** — HGNC:13210; [ciliopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9289028a-10d0-4d9a-aa17-13d13d91c732-2025-07-14T160000.000Z) (MONDO:0005308; AR; Definitive).
-- [ ] **ARL6IP1** — HGNC:697; [hereditary spastic paraplegia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_58275699-f116-4243-83da-72f751753837-2022-10-17T180000.000Z) (MONDO:0019064; AR; Definitive).
+- [x] **ARL6** — HGNC:13210; [ciliopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9289028a-10d0-4d9a-aa17-13d13d91c732-2025-07-14T160000.000Z) (MONDO:0005308; AR; Definitive).
+- [x] **ARL6IP1** — HGNC:697; [hereditary spastic paraplegia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_58275699-f116-4243-83da-72f751753837-2022-10-17T180000.000Z) (MONDO:0019064; AR; Definitive).
 - [x] **ARMC2** — HGNC:23045; [spermatogenic failure 38](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_aef0ad23-4568-4ef7-94e9-557981bfbe6c-2023-05-10T160000.000Z) (MONDO:0032748; AR; Definitive).
 - [x] **ARMC9** — HGNC:20730; [Joubert syndrome 30](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_77d8b454-195d-463c-b043-fc068392a23b-2023-06-28T160000.000Z) (MONDO:0033308; AR; Definitive).
 - [x] **ARPC1B** — HGNC:704; [platelet abnormalities with eosinophilia and immune-mediated inflammatory disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_13909f11-a592-41cc-ade9-c77a5b49b253-2020-07-22T160000.000Z) (MONDO:0060583; AR; Definitive).
