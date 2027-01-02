@@ -326,7 +326,9 @@ would only duplicate it. See `genes/SACEN/eryCIII/`.
    especially when a family for a different reaction passes, is the overprediction
    pattern of Schnoes et al. 2009 [PMID:20011109]. Add `--library` to see the protein's
    closest families from the whole NCBIfam library. See the
-   [trusted-cutoff check](ENZYME_SPECIFICITY/cutoff-check/RESULTS.md).
+   [trusted-cutoff check](ENZYME_SPECIFICITY/cutoff-check/RESULTS.md). Treat the score
+   as a screen: never use it alone to remove a row, or to overrule an experimental
+   annotation.
 6. **Check a specificity fingerprint where one is curated**: In superfamilies where
    close paralogs catalyse different reactions, family membership does not fix the
    substrate. `just enzyme-fingerprint-check ACC` reads the residues at positions an
@@ -405,9 +407,11 @@ Last updated: 2026-12-28
 **Recorded a verdict on the trusted-cutoff check and closed the TIGR01879 lead.**
 
 The Schnoes trusted-cutoff check should be adopted as a screen, not as evidence, and not as
-a validation gate. Run it on IEA and IBA enzyme rows to decide which a reviewer looks at
-first: below-cutoff and wrong-family calls lead cheaply to the paralog and wrong-reaction
-errors reviewers remove, and the competing family that passes often names the right term.
+a validation gate. Run it on electronic enzyme rows to decide which a reviewer looks at
+first. The useful lead is a below-cutoff or wrong-family call together with a competing
+family that passes: it points cheaply to the paralog and wrong-reaction errors reviewers
+remove, and the competing family often names the right term. A bare below-cutoff score with
+no competitor is a weak lead, usually a divergent member of the expected family.
 A pass shows family membership, not catalysis (pyrC′); overlapping families can both pass
 (metXS); experiment outranks the model (PP_2325); cutoffs calibrated on prokaryotes reject
 correct eukaryotic orthologs (human HADH); and NCBIfam's own GO metadata needs checking. As
