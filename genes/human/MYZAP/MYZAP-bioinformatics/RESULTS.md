@@ -1,0 +1,13 @@
+# MYZAP and POLR2M in PTHR23171
+
+The PANTHER 19.0 tree places human MYZAP (P0CAP1) and POLR2M (P0CAP2) on separate branches after duplication PTN008592586. PTN009063951 contains all 12 SF2 leaves and no other subfamily. PTN001504815 contains the 15 SF5 leaves. The human TUFT1 and CCDC68 leaves belong to SF4 and SF3, respectively.
+
+The human Gdown1 study mapped Pol II binding region I to residues 227–298 and region II to 315–340 of POLR2M (PMID:30190596). Of these positions, 60 and 26 respectively map unambiguously to PANTHER alignment columns. Human MYZAP occupies 12 of the 60 region I columns and none of the 26 region II columns. Across the 12 SF2 sequences the corresponding ranges are 0–17 and 0. Every SF5 leaf occupies all 60 region I columns and at least 22 region II columns. Both SF13 leaves occupy at least 56 and all 26 respectively. Occupancy measures alignment coverage. It does not measure affinity, and some SF3 and SF4 sequences also cover substantial portions of these regions.
+
+In the human MYZAP sequence, the DYNLL1-binding peptide REIGVGCDL occupies residues 424–432. The exact sequence occurs in nine of 12 SF2 proteins and two of 15 SF5 proteins. The two SF5 matches are in 850- and 983-residue sequences (F7GTM9 and A0A8I3Q358). The 368-residue human POLR2M sequence lacks that peptide. A sequence match alone does not identify a binding partner or distinguish the upstream protein from all longer products of the locus.
+
+Run `python genes/human/MYZAP/MYZAP-bioinformatics/family.py` from the repository root after installing the PANTHER 19.0 database. The script writes one row per release sequence to `family.tsv` and the composition of each internal node to `clades.tsv`. Motif coordinates use the full-length release sequence, with 1 as the first residue. To regenerate the PAINT slice, add `--ibd-gaf` followed by the release-matched IBD.gaf path, then run `just phylo-family PTHR23171` and `just phylo human MYZAP`.
+
+## Human readthrough isoform
+
+The last 115 residues of human Gcom1 (P0CAP1-11 residues 436–550) are identical to POLR2M residues 254–368. This includes residues 254–298 of Gdown1 binding region I and all of region II (315–340). The two UniProt FASTA records in this directory preserve the sequences compared. The VSP_037397 replacement begins at canonical residue 435. Its first residue differs from the aligned POLR2M residue. The PANTHER occupancy counts above use displayed P0CAP1 (466 residues). The longer F7GTM9 and A0A8I3Q358 sequences also carry the DYNLL1 motif and cover both binding regions. This combination is compatible with a fusion and does not establish protein-complex membership.

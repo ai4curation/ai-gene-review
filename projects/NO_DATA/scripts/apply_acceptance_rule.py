@@ -12,7 +12,12 @@ For each decision the script restores the ND row as it was before the pass
 (``ORIGINAL_COMMITS``), drops any NEW row an earlier run generated, and then
 edits only that row's review block:
 
-- ``STALE``: the earlier REMOVE/MODIFY stays; ``nd_case: STALE`` is added.
+- ``STALE``: the earlier REMOVE/MODIFY stays, or ``action`` replaces an
+  earlier UNDECIDED; ``nd_case: STALE`` is added, ``note`` is appended to the
+  reason, ``quotes`` to the support, and ``summary``, when given, replaces it.
+  On either path, ``reason`` replaces the generated or earlier reason (and then
+  ``note`` is not used), and ``source_defects`` is written to the review.
+  Decisions for rows of one review must pin the same ``restore_from``.
 - ``ACCEPT``: action becomes ACCEPT and the reason is rewritten; ``quotes``,
   when given, become its ``supported_by`` (the record of the literature search). The summary
   is rewritten when the earlier action was MODIFY (it argued for the
@@ -30,7 +35,9 @@ squash-merged into ``main`` (PR 5416), so they are reachable only from the
 history of the ``claude/happy-cray-yngr26`` branch; fetch it before
 re-running for genes from the first passes. ``1593c9d31e`` is on ``main``: it
 holds the pre-pass rows of the reviews merged after the pass and swept on
-2026-11-15.
+2026-11-15. A decision may name its own commit in ``restore_from``, which is
+tried first: rows swept on 2026-12-31 pin main's ``1596bee52e``, because the
+older commits hold an earlier wording of some of them.
 
 Pass gene prefixes to apply only those decisions. Run from the repository
 root, then ``just backfill-record-sections`` on the changed reviews to restore
@@ -277,11 +284,16 @@ def core_function_report(decisions: list[dict], aspect_of) -> list[str]:
     return out
 
 
+def dump_section(name: str, value: list, child: str, rt: YAML) -> list[str]:
+    """A ``name`` section holding ``value``, indented for a review block."""
+    buf = io.StringIO()
+    rt.dump({name: value}, buf)
+    return [f"{child}{ln.rstrip()}\n" for ln in buf.getvalue().splitlines()]
+
+
 def dump_quotes(quotes: list, child: str, rt: YAML) -> list[str]:
     """A ``supported_by`` section for ``quotes``, indented for a review block."""
-    buf = io.StringIO()
-    rt.dump({"supported_by": quotes}, buf)
-    return [f"{child}{ln.rstrip()}\n" for ln in buf.getvalue().splitlines()]
+    return dump_section("supported_by", quotes, child, rt)
 
 
 def main(only: list[str]) -> None:
@@ -311,7 +323,15 @@ def main(only: list[str]) -> None:
     for rel, terms in sorted(by_file.items()):
         path = ROOT / rel
         original = None
-        for commit in ORIGINAL_COMMITS:
+        # A decision's ``restore_from`` names the commit that holds its pre-pass
+        # row; it is tried before ORIGINAL_COMMITS, whose first match can be an
+        # older wording of a row that was edited before it was swept.
+        pinned = sorted({d["restore_from"] for d in terms.values() if d.get("restore_from")})
+        if len(pinned) > 1:
+            # The restore reads one version of the file, so its rows must share a pin.
+            problems.append(f"{rel}: decisions pin different restore_from commits {pinned}")
+            continue
+        for commit in [*pinned, *ORIGINAL_COMMITS]:
             shown = subprocess.run(["git", "show", f"{commit}:{rel}"], capture_output=True,
                                    text=True, cwd=ROOT)
             doc = yaml.safe_load(shown.stdout) if shown.returncode == 0 else None
@@ -360,12 +380,18 @@ def main(only: list[str]) -> None:
                 replace: dict[str, list[str]] = {}
                 if d.get("action"):
                     replace["action"] = [f"{child}action: {d['action']}\n"]
-                if d.get("note"):
+                if d.get("summary"):
+                    replace["summary"] = folded("summary", d["summary"], child)
+                if d.get("reason"):
+                    replace["reason"] = folded("reason", d["reason"], child)
+                elif d.get("note"):
                     earlier = " ".join(str(o_review.get("reason") or "").split())
                     replace["reason"] = folded("reason", f"{earlier} NO_DATA re-check: {d['note']}".strip(), child)
                 if d.get("quotes"):
                     quotes = list(o_review.get("supported_by") or []) + d["quotes"]
                     replace["supported_by"] = dump_quotes(quotes, child, rt)
+                if d.get("source_defects"):
+                    replace["source_defects"] = dump_section("source_defects", d["source_defects"], child, rt)
                 out.append("".join(rewrite_review(block, set(), replace, "STALE")))
                 continue
             aspect = d["aspect"]
@@ -417,15 +443,18 @@ def main(only: list[str]) -> None:
                 SUMMARY_CONFLICT.search(str(o_review.get("summary") or ""))))
             replace = {
                 "action": [f"{child}action: ACCEPT\n"],
-                "reason": folded("reason", reason_text(aspect, d["earlier_action"],
-                                                       d.get("note"), labels,
-                                                       d.get("searched")), child),
+                # ``reason`` replaces the generated text where its premise (all the
+                # evidence is inferred or from other species) does not hold.
+                "reason": folded("reason", d.get("reason") or reason_text(
+                    aspect, d["earlier_action"], d.get("note"), labels, d.get("searched")), child),
             }
             if rewrite:
                 replace["summary"] = folded("summary", summary_text(aspect), child)
             if d.get("quotes"):
                 # The record of the literature search that the ACCEPT rests on.
                 replace["supported_by"] = dump_quotes(d["quotes"], child, rt)
+            if d.get("source_defects"):
+                replace["source_defects"] = dump_section("source_defects", d["source_defects"], child, rt)
             out.append("".join(rewrite_review(block, drop, replace, nd_case)))
             additions.extend(new_rows)
         if additions:

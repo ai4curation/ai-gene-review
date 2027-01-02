@@ -50,6 +50,20 @@ run, which GitHub still lists as cancelled. Revisit this if the queue is turned 
 Integration, scheduled and manual runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
 the failing entry.
 
+## Merge-queue builds go ahead of pull-request jobs
+
+GitHub Actions has no job priority. To keep runners free for the merge queue, as in
+dismech, all `pull_request` builds (`main.yaml`) and automatic Claude reviews
+(`claude-code-review.yml`) share ten slots, so together they hold at most ten of our
+20 runners. Each slot is a job-level concurrency group picked by the last digit of the
+PR number, with `queue: max` so waiting jobs line up instead of cancelling each other.
+
+A PR check shown as pending may therefore be waiting for a slot, not for a runner.
+Merge-queue builds, builds of `main`, scheduled and manual builds, `/review` comments
+and dispatched reviews take no slot. GitHub keeps up to 100 jobs waiting per slot and
+cancels any beyond that. To change the cap, edit the slot names in both workflows;
+`tests/test_merge_group_ci.py` checks that they agree.
+
 ## Shepherd admission
 
 The deterministic controller discovers queue configuration and all entries before

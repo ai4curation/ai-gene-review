@@ -54,3 +54,19 @@
 ## 2026-10-03 — reference-title parser correction
 
 The earlier validator-workaround entry records the behavior of the old delimiter parser. The corrected parser recognizes standalone frontmatter delimiters, so the PMID:3099851 reference title now preserves the complete title from the unchanged publication cache. The obsolete workaround explanation has been removed from the current reference assessment. Annotation decisions, source identifiers, supporting quotations and biological interpretation are unchanged.
+
+
+## 2027-01-01 — Batch 97 (`PANTHER:PTHR19300`) Upgrade to `COMPLETE`
+
+- **Family & Active-Site Context (`PANTHER:PTHR19300`, `SF47`)**:
+  - In `PANTHER 19.0`, human `B4GALT6` (`UniProtKB:Q9UBX8`, SV 1, 382 aa, `PTN002499583`) sits in subfamily `PTHR19300:SF47`, sister to the `B4GALT5` clade (`PTHR19300:SF45`) below deuterostome lactosylceramide synthase node `PTN000446820` [source: file:human/B4GALT6/B4GALT6-phylo.yaml "PAINT node PTN000446820 is a speciation node at Deuterostomia, with 63 leaves in 23 species and 3 subfamilies."].
+  - Non-circular alignment audit (`PTHR19300-bioinformatics/survey.tsv`) confirms intact GT7 catalytic machinery: luminal `C108-C152` and `C223-C242` disulfides, `D228-V229-D230` DXD motif, `W290`/`E293`/`D294`/`D295` catalytic loop, `H323` Mn2+-coordinating histidine, and **`Phe265`** at the donor-sugar pocket gatekeeper (`B4GALT1` `Tyr285` / `B4GALT5` `Tyr268` equivalent). Across all 18 `SF47` orthologs in `PTHR19300`, `Phe` is conserved (`18/18`), preserving the bulky aromatic side chain that sterically excludes the C2 *N*-acetyl group of `UDP-GalNAc` while restricting donor specificity to `UDP-Gal`.
+- **In Vivo Genetic Synthesis (`PMID:23882130`, `PMID:30114188`, `PMID:25216636`)**:
+  - Single *B4galt6*-KO mice are viable with reduced CNS LacCer synthase activity (`PMID:23882130`), whereas conditional CNS *B4galt5*/*B4galt6* double-knockout mice completely lack CNS LacCer synthase activity and gangliosides (`PMID:30114188` [source: PMID:30114188 "Our results indicate that LacCer synthase is encoded by B4galt5 and 6 genes in the CNS, and that gangliosides are indispensable for neuronal maturation, PNN formation, and axonal and myelin formation."]), proving both that `B4GALT5` and `B4GALT6` together account for 100% of physiological CNS LacCer synthesis and that downstream neurodevelopmental terms (`GO:0021955`, `GO:0022010`, `GO:0042551`) and `GO:0001574` (`ganglioside biosynthetic process`) reflect downstream ganglioside depletion (`KEEP_AS_NON_CORE`).
+  - Similarly, astrocytic `B4GALT6` upregulation in chronic EAE/MS (`PMID:25216636`) drives CNS inflammation via its enzymatic product LacCer rather than direct receptor/transcriptional signaling.
+- **Annotation Upgrades & Policy Alignment**:
+  - Upgraded `GO:0005794` (`Golgi apparatus`, `IBA` `[0]`) from `KEEP_AS_NON_CORE` to `ACCEPT` for consistency with `PTHR19300-review.yaml` (`FAMILY_WIDE`) and paralog `B4GALT5`.
+  - Updated coarse electronic/family-survey rows (`GO:0005975` `IEA` `GO_REF:0000002`, `GO:0016757` `IEA` `GO_REF:0000002`, `GO:1901137` `IEA` `GO_REF:0000117`, and `GO:0008378` `TAS` `PMID:9597550`) to `TOO_GENERAL` under the 2026-11-14 maintainer ruling, while keeping `GO:0008378` `IDA` `PMID:10320813` as `MODIFY -> GO:0008489` because `PMID:10320813` directly assays UDP-Gal -> GlcCer transfer.
+  - Changed bare `GO:0005515` (`protein binding`, `IPI` `PMID:33961781` with `MAN2A2`) from `MARK_AS_OVER_ANNOTATED` to `REMOVE` per `protein_binding_policy.py`.
+- **Affinage Deep-Research Audit (`B4GALT6-deep-research-affinage.md`)**:
+  - Verified all 5 cited PMIDs (`100%` faithfulness); filed `AFFINAGE` `source_defects` for coarse `GO:0016740` grounding on `molecular_activity` (`REPOINT -> GO:0008489`) and missing `GO:0000139` on `localization` (`ADD`), and noted that `partners` lists paralog `B4GALT5` despite genetic rather than physical interaction.

@@ -414,3 +414,14 @@ def test_no_action_manifest_field_contains_a_github_expression():
         "GitHub expression in an action manifest field; it is evaluated at load "
         "time and will break the action:\n" + "\n".join(offenders)
     )
+
+
+def test_duplicate_search_tool_allowlists_stay_in_sync():
+    command = (REPO_ROOT / ".claude/commands/dedupe.md").read_text()
+    workflow = (WORKFLOW_DIR / "claude-issue-triage.yml").read_text()
+    command_tools = re.search(r"^allowed-tools: (.+)$", command, re.MULTILINE)
+    workflow_tools = re.search(r'--allowedTools "([^"]+)"', workflow)
+    assert command_tools and workflow_tools
+    assert {tool.strip() for tool in command_tools[1].split(",")} == {
+        tool.strip() for tool in workflow_tools[1].split(",")
+    }

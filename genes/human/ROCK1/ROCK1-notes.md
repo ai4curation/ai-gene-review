@@ -45,3 +45,23 @@ GO:0035556 intracellular signal transduction directly entails GO:0007165 by is_a
 Both generic signaling rows are therefore TOO_GENERAL. The Maekawa paper already
 has a separate accepted GO:0030036 row for the actin output.
 [source: PMID:10436159 "These results indicate that phosphorylation of LIM-kinase by ROCK and consequently increased phosphorylation of cofilin by LIM-kinase contribute to Rho-induced reorganization of the actin cytoskeleton."]
+
+## Angiotensin II and cardiac fibroblasts
+
+Shimizu et al. used the amino-terminal domain of human ROCK1 in the fibroblast gain-of-function experiment. The paired conditional deletion targeted mouse Rock2. The transgene increased hypertrophy and interstitial collagen deposition during angiotensin II infusion. The p38 and ERK measurements in Supplemental Figure 4 came from heart tissue. These comparisons establish what increased fibroblast ROCK activity can drive. The endogenous isoforms can be distinguished for some readouts. In neonatal rat cardiac fibroblasts, depletion of either isoform reduced TGF-β1-induced α-SMA expression.
+[source: PMID:28679962 "The caROCK construct containing the amino-terminal kinase domain of human ROCK1 under the control of ubiquitin-C (UbiC) promoter, which was deactivated by loxP-Stop-loxP cassettes, was inserted into the murine ubiquitous Rosa-26 locus (47)."]
+[source: PMID:28679962 "Overexpression of the ROCK1 kinase domain would be expected to activate downstream effects of both ROCK1 and ROCK2, thus termed caROCK."]
+[source: PMID:28679962 "Furthermore, increase in heart weight, cardiomyocyte hypertrophy, and interstitial fibrosis were greater in caROCKPostn–/– compared with caROCKflox/flox mice following Ang II infusion (Figure 3, A–G)."]
+[source: PMID:28679962 "To confirm the role of ROCKs in CFs, we also examined rat neonatal cardiac fibroblasts (RNCFs) treated with Y27632 and those transfected with ROCK1 or ROCK2 siRNA, showing efficient knockdown of ROCK1 or ROCK2 (Supplemental Figure 5, A–C, and Figure 8, G–I)."]
+[source: PMID:28679962 "Transfection with either ROCK1 or ROCK2 siRNA also markedly reduced TGF-β1–induced increase in α-SMA expression in RNCFs, similar to those treated with Y27632 (Figure 8, C, F, K, and N)."]
+
+Rikitake et al. found less fibrosis around vessels in Rock1-haploinsufficient mice even after myocardial infarction. This supports a role in fibrosis after injury. Measuring collagen around vessels does not identify how much lost myocardium was replaced by scar. In contrast, the hypertrophy comparison found similar cardiomyocyte enlargement in the two genotypes.
+[source: PMID:16260635 "In addition, perivascular fibrosis induced by transaortic constriction or myocardial infarction was decreased in ROCK1(+/-) mice compared with WT littermates."]
+
+Figure 7F plots Acta2 mRNA after 24 hours in mouse embryonic fibroblasts. Squares denote angiotensin II and circles denote vehicle. The treated wild-type group lies above the vehicle wild-type group. The treated Rock1-null group lies below the treated wild-type group, and the Rock1-null baseline is also lower. The figure marks comparisons with wild type under the same stimulus. It does not report a genotype-by-treatment interaction. The Results sentence cites both the protein analysis in Figure 6 and the RNA analysis in Figure 7. Figure 8 separately measures α-SMA protein after siRNA depletion in neonatal rat cardiac fibroblasts.
+[source: PMID:28679962 "(D–F) Quantitative PCR analysis of Fgf2, Ctgf, and Acta2 mRNA expression stimulated by 1 μM Ang II or 10 ng/ml TGF-β1 for 24 hours in MEFs isolated from WT, global Rock1-KO (ROCK1–/–), and global Rock2-KO (ROCK2–/–) mice (n = 3–4 each)."] [source: PMID:28679962 "α-SMA expression was reduced to a similar extent in ROCK1–/– and ROCK2–/–MEFs compared with WT MEFs"]
+
+Hu et al. measured Beclin1 protein abundance and co-immunoprecipitation in a human cell model. These results leave the rate of Beclin1 production unresolved.
+[source: PMID:27853422 "When ROCK1 was depleted, the expression of Beclin1 was decreased, and when ROCK1 CA was over-expressed by plasmid transfection, the level of Beclin1 was also increased."]
+
+The outstanding ontology question is how to represent positive regulation of reactive cardiac fibrosis. The histology distinguishes perivascular and interstitial deposition. It does not establish replacement of lost myocardium. GO:1904598 concerns inflammatory wound healing, and the broader GO:1903055 does not specify excess deposition.
