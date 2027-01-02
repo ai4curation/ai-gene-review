@@ -26,7 +26,7 @@ style: |
 
 # Plant-encoded biosensors
 
-Borrowing plant immune receptors to sense microbes (scoping notes)
+Borrowing plant immune receptors to sense microbes (curation status)
 
 <span class="small">AI Gene Review · projects/BIOSENSORS · 2026</span>
 
@@ -38,7 +38,8 @@ Borrowing plant immune receptors to sense microbes (scoping notes)
 
 - ORNL's **SEED SFA** builds plant biosensors that sense microbes through **immune receptors** and report or respond.
 - Flagship: a **chitin sensor** that splits GFP across **LYK5** and kinase-dead **CERK1**; chitin pairing rebuilds fluorescence.
-- **Scoped, not started** as curation: 12 of the 20 listed Arabidopsis genes already have reviews from other work; none of the TODOs is done.
+- **Arabidopsis cohort done:** all 20 listed genes are reviewed — **828** annotation rows adjudicated, **21** new terms proposed. 6 reviews are `COMPLETE`, 14 still `DRAFT`.
+- **Populus side blocked:** PtLecRLK1 has no UniProtKB accession to review against.
 
 ---
 
@@ -57,7 +58,7 @@ Borrowing plant immune receptors to sense microbes (scoping notes)
 
 ---
 
-## Which parts have reviews
+## How far the parts have been reviewed
 
 ![h:490](sense-response-coverage.svg)
 
@@ -65,9 +66,10 @@ Borrowing plant immune receptors to sense microbes (scoping notes)
 
 ## Status and next steps
 
-- ⬜ Map genes to UniProt/TAIR IDs.
-- ⬜ Review the missing receptors first: **LYK5, LYK4** (the chitin sensor's own parts), PEPR1/2.
-- ⬜ Cross-reference Arabidopsis defense pathway annotations; move EFR and BIK1 off `INITIALIZED`.
-- ⬜ Identify orthologs in *Populus trichocarpa*.
+- ✅ Map genes to UniProt/TAIR IDs — all twenty, in the page's Curation Status table.
+- ✅ Review the receptors the sensor borrows: **LYK5, LYK4**, PEPR1/2 and CERK1 all have reviews.
+- ✅ Cross-reference Arabidopsis defense pathway annotations — EFR and BIK1 are off `INITIALIZED`.
+- ⬜ Sign off the 14 reviews still `DRAFT`, CERK1 among them.
+- ⬜ Identify orthologs in *Populus trichocarpa* — blocked: `Potri.T022200` (PtLecRLK1) resolves to no UniProtKB accession. Its one reported interactor, the PP2C-domain PKG **A0A2K1WXY2**, is reviewable today.
 
 **Read more:** `projects/BIOSENSORS.md` · `genes/ARATH/CERK1/`
