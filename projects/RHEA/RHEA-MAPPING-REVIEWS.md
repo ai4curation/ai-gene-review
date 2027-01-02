@@ -223,7 +223,7 @@ GO:0102193, a term defined for the ribulosyl reaction only.
 | exactMatch, re-pointed | 2 |
 | narrowMatch | 1 |
 | closeMatch | 1 |
-| exactMatch sssom:NoTermFound | 52 |
+| exactMatch sssom:NoTermFound | 52 (50 after triage; see below) |
 
 GO's RELATED synonyms copied from EC (for example "sphingosine-1-phosphate lyase" on
 GO:0008117) were not read as widening a definition. Where the definition names only one substrate,
@@ -264,7 +264,7 @@ The 52 new `sssom:NoTermFound` rows have no backing request yet; only RHEA:61392
 | RHEA:65896 | GO:0047315 L-kynurenine:glyoxylate transaminase activity | closeMatch | this reaction adds the spontaneous cyclisation of the 2,4-dioxobutanoate product to kynurenate; the transamination is the same |
 | RHEA:13493 | GO:0004455 ketol-acid reductoisomerase activity | exactMatch sssom:NoTermFound | the definition names the valine-branch substrate (2R)-2,3-dihydroxy-3-methylbutanoate, not this isoleucine-branch pentanoate |
 | RHEA:11536 | GO:0033713 choline:oxygen 1-oxidoreductase activity | exactMatch sssom:NoTermFound | the definition names only the first step, choline to betaine aldehyde, not the overall oxidation to glycine betaine |
-| RHEA:43620 | GO:0031132 serine 3-dehydrogenase activity | exactMatch sssom:NoTermFound | the definition names L-serine to 2-aminomalonate semialdehyde, not the decarboxylating reaction to aminoacetaldehyde |
+| RHEA:43620 | GO:0031132 serine 3-dehydrogenase activity | closeMatch (after triage) | the reaction adds only the spontaneous decarboxylation of the definition's 2-aminomalonate semialdehyde product |
 | RHEA:76995 | GO:0004324 ferredoxin-NADP+ reductase activity | exactMatch sssom:NoTermFound | the definition names [2Fe-2S] ferredoxin, not [4Fe-4S] ferredoxin |
 | RHEA:77171 | GO:0047708 biotinidase activity | exactMatch sssom:NoTermFound | the definition names biotin amide, not biocytin |
 | RHEA:10908 | GO:0047704 bile-salt sulfotransferase activity | exactMatch sssom:NoTermFound | the definition names taurolithocholate, not glycolithocholate |
@@ -313,4 +313,26 @@ The 52 new `sssom:NoTermFound` rows have no backing request yet; only RHEA:61392
 | RHEA:62556 | GO:0043722 4-hydroxyphenylacetate decarboxylase activity | exactMatch sssom:NoTermFound | the definition names (4-hydroxyphenyl)acetate, not 3,4-dihydroxyphenylacetate |
 | RHEA:59760 | GO:0047891 flavone 7-O-beta-glucosyltransferase activity | exactMatch sssom:NoTermFound | the definition names luteolin (5,7,3',4'-tetrahydroxyflavone), not apigenin |
 | RHEA:59980 | GO:0008413 8-oxo-7,8-dihydroguanosine triphosphate pyrophosphatase activity | exactMatch sssom:NoTermFound | the definition names 8-oxo-GTP, not 8-oxo-dGTP |
-| RHEA:68796 | GO:0004575 sucrose alpha-glucosidase activity | exactMatch sssom:NoTermFound | the definition names sucrose, not maltose |
+| RHEA:68796 | GO:0004575 sucrose alpha-glucosidase activity | broadMatch GO:0004558 alpha-1,4-glucosidase activity (after triage) | the definition names sucrose, not maltose; GO obsoleted its maltose terms into GO:0004558 |
+
+### Batch 7 triage
+
+Two of the 52 moved on triage: RHEA:43620 to `closeMatch GO:0031132`, because it differs only by a
+spontaneous decarboxylation, as RHEA:65896 does, and RHEA:68796 to `broadMatch GO:0004558`, the
+term GO replaced its maltose-specific terms with. The other 50 are recorded, one entry per
+reaction with a note, in [`ec_bridge_triage.yaml`](ec_bridge_triage.yaml):
+
+| Triage | Reactions | What backs it |
+|---|---:|---|
+| `BROADEN_DEFINITION` | 45 | a request to GO to widen the existing definition, not a new term |
+| `NEW_TERM` | 3 | a new-term request (RHEA:61392 is backed by `genes/human/FN3KRP`; RHEA:13969 and RHEA:85579 are not yet) |
+| `DEFINITION_MISMATCH` | 1 | RHEA:13817: GO:0047057 is labelled "vitamin-K-epoxide reductase" but defined as the quinone-reduction step |
+| `COMPOSITE` | 1 | RHEA:11536 is choline to glycine betaine overall; annotate the two step terms |
+
+Eight of the 45 are reactions where the GO definition names a model or minor substrate and this
+reaction is the enzyme's main physiological one (`physiological: true`): biotinidase on biocytin,
+PNMT on noradrenaline, sphingosine-1-phosphate lyase, thiaminase II on amino-HMP, thiamine-phosphate
+synthase on the carboxythiazole, 8-amino-7-oxononanoate synthase on pimeloyl-ACP, cinnamoyl-CoA
+reductase on feruloyl-CoA, and VKOR's epoxide reduction (the mismatch above). These are the ones to
+raise with GO first. Nothing has been sent to GO.
+
