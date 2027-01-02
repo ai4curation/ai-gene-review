@@ -137,7 +137,7 @@ The sign correction for GO:0043547 is GO:0034260, negative regulation of GTPase 
 
 ## Human ectoderm commitment — Qu et al., bioRxiv v1 (2026-12-30)
 
-After EZH2 depletion, Fig. 3a shows 27.5% NANOG-positive cells on challenge versus 8.51% in controls and 73.8% after JARID2 depletion. These flow profiles suggest partial reactivation. The panel alone does not establish recovery of pluripotency. [source: DOI:10.64898/2026.12.24.776660 "Intracellular flow cytometry of H1 CRISPRi hPSCs depleted of individual PRC2.1, PRC2.2 or core PRC2 subunits by CRISPRi"]
+After EZH2 depletion, Fig. 3a shows partial NANOG reactivation on challenge, weaker than after JARID2 depletion. The panel alone does not establish recovery of pluripotency. [source: DOI:10.64898/2026.12.24.776660 "Intracellular flow cytometry of H1 CRISPRi hPSCs depleted of individual PRC2.1, PRC2.2 or core PRC2 subunits by CRISPRi"]
 
 EZH2 co-purified with BRG1 in H1 cells (Fig. 6b). The assay does not identify the contacting subunit. [source: DOI:10.64898/2026.12.24.776660 "PRC2.2 (JARID2) and PRC2 core complex (EZH2, SUZ12, EED) subunits co-purified with BRG1, while PRC2.1 subunits were largely absent"]
 
@@ -146,3 +146,5 @@ EZH2 accumulated at NANOG regulatory elements between 12 and 24 hours of human e
 JARID2 depletion impaired that recruitment and the accompanying histone modification. [source: DOI:10.64898/2026.12.24.776660 "JARID2 CRISPRi knockdown largely reduced the accumulation of EZH2 and H3K27me3 at the NANOG locus in 24-hour ectoderm cells"]
 
 The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]
+
+[Flow profiles from Fig. 3a](../EZH1/Qu-2026-Fig3a.png), cropped from page 16 of [Qu, Smolyar et al., bioRxiv v1](https://doi.org/10.64898/2026.12.24.776660), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The right column shows the challenge endpoint. The percentages printed on individual profiles are not replicate means.
