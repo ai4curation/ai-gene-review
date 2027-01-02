@@ -18,3 +18,8 @@
 - `GO:0000407` (*phagophore assembly site*, `IBA` from `PTN000305307`): `KEEP_AS_NON_CORE` (consistent with `PTHR14957-review.yaml` `NOT_CORE` at `PTN000305307`).
 - `GO:0005737` (*cytoplasm*, `IEA` `GO_REF:0000044`): `KEEP_AS_NON_CORE` (soluble cytoplasmic enzyme lacking any transmembrane helix or signal peptide; no `GO:0005829` row is present on `Q55EL2`).
 - `GO:0044804` (*nucleophagy*, `IBA` from `PTN000305307` seeded solely by *S. cerevisiae* `Atg3` `SGD:S000005290`) & `GO:0061723` (*glycophagy*, `IBA` from `PTN000305307` seeded solely by *D. melanogaster* `Atg3` `FB:FBgn0036813`): `REMOVE` (`root_cause: PROPAGATION_BAD`, `failure_modes: [WRONG_ORTHOLOG_OR_PARALOG, LINEAGE_OR_TAXON_MISMATCH]`, citing `file:DICDI/atg10/atg10-phylo.yaml` and `file:interpro/panther/PTHR14957/PTHR14957-review.yaml`).
+
+## Re-check, 2026-12-31
+
+- `GO:0044804` nucleophagy and `GO:0061723` glycophagy (IBA): changed from `REMOVE` to `KEEP_AS_NON_CORE`. The seeds are ATG3 paralogs, but yeast ATG10 itself is needed for nucleophagy [PMID:22768199 "Together, these results indicate that functional ATG gene products from Class II including ATG8 and ATG10 are essential for efficient LN."] and for piecemeal microautophagy of the nucleus (PMID:18701704). For glycophagy the support is indirect: fly Atg5 and Atg12, which Atg10 joins, are needed (PMID:24265594); Atg10 was not tested. Neither process has been studied in Dictyostelium.
+- The family reviews of PTHR12866 and PTHR14957 still ask PAINT to move both assertions to the ATG3 clade, on the ground that no ATG10 is a seed. They do not mention the yeast ATG10 mutants.

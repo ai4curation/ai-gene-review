@@ -18,3 +18,7 @@
 
 ## Deep research
 - `just deep-research-falcon DICDI drkA --fallback perplexity-lite` was run (2026-10-05) but produced no output file (falcon and perplexity-lite fallback both yielded nothing; log not retained). Review is based on cached publications (PMID:31002205 abstract, PMID:16596165 full text), UniProt and web search.
+
+## Re-check, 2026-12-31
+
+- Cytoplasm IBA: changed from over-annotated to KEEP_AS_NON_CORE under projects/CYTOPLASM.md. The kinase domain is predicted to face the cytoplasm, so the row is uninformative but not wrong.

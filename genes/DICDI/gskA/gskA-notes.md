@@ -73,3 +73,8 @@ Full text available: 11032815, 20534815, 21205787, 22020250, 23135995, 23787121,
   differentiation / negative regulation of sorocarp stalk cell differentiation.
 - regulation of cell adhesion (TAS, review 15366765, abstract-only, does not mention GSK3):
   UNDECIDED.
+
+## Re-check, 2026-12-31
+
+- GTPase regulator activity (IDA, PMID:23135995): changed from REMOVE to MARK_AS_OVER_ANNOTATED. The paper over-reads a mutant phenotype but does not contradict the row.
+- tau-protein kinase activity: verdict unchanged. Dictyostelium has no tau [PMID:34552934 "there are no homologues of tau in D. discoideum"]. UniProt cites PMID:9169052, PMID:11162580 and PMID:9784196 for the reaction; the substrate used is not given in the abstracts.
