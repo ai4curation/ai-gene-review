@@ -153,9 +153,33 @@ All accessions were checked against UniProt REST, and every entry is reviewed
 | Code | Gene | UniProt | Protein |
 |---|---|---|---|
 | METTH | egsA | P72010 | Glycerol-1-phosphate dehydrogenase (archaeal comparator) |
-| AERPE | egsA | Q9YER2 | Glycerol-1-phosphate dehydrogenase (structural work, Carbone et al. 2015 lineage) |
+| AERPE | egsA | Q9YER2 | Glycerol-1-phosphate dehydrogenase (mechanistic and kinetic lineage: Han 2002, Han & Ishikawa 2005) |
 | ECOLI | gpsA | P0A6S7 | Glycerol-3-phosphate dehydrogenase (G3P comparator) |
 | METJA | carS | Q58995 | CDP-archaeol synthase (also listed in ARCHAEA A6) |
+
+**Part C is done** (PR #10494). All four are reviewed, 47 rows adjudicated,
+nothing left `UNDECIDED`. Two results matter beyond the genes themselves.
+
+**The metal differs across the divide, and the difference is chemistry not
+degree.** Both archaeal G1PDHs are zinc enzymes, refined to `GO:0008270` on
+evidence from each protein, while *B. subtilis* AraM is experimentally
+nickel-dependent. Do not propagate the metal in either direction.
+
+**The "GpsA convention" is narrower than this page relied on.** GpsA does carry
+`GO:0046474`, but all three of its experimental rows are
+`acts_upstream_of_or_within`, from two independent resources, and the only
+`involved_in` row is an IBA whose PAINT node `PTN000198151` has gpsA as its
+sole seed (`genes/ECOLI/gpsA/gpsA-phylo.yaml`: `seeds_resolved: 1`,
+`self_seed: true`). That participation claim therefore propagates the same three
+necessity rows rather than adding an independent line, and the papers describe
+supply: PMID:4914567 says the enzyme functions "to provide" G3P for lipid
+synthesis. This is about *independence*, not strength — a single-seed node is
+not weak evidence and a self-seed is expected, per `CLAUDE.md`. What the
+comparator licenses is that a backbone dehydrogenase may carry `GO:0046474` at
+all; it does not show that GO treats such an enzyme as performing a step of
+lipid assembly. The archaeal `MODIFY`s rest on their own participation and
+direction arguments and stand; none of them makes the refined row core. The
+shape is the same as the UppS case in item 3 of the handoff below.
 
 MJ1250 (GGGPS) and MJ0279 (DGGGPS) stay under ARCHAEA A6 and are not
 repeated here.
@@ -192,15 +216,22 @@ Two modules have been built for this project:
 ## Plan
 
 1. **Scoping (this page).** Done.
-2. **Part A: done.** egsA and pcrB are reviewed and complete. Two reviewer
-   critiques of the earlier draft plans were settled rather than carried over:
-   egsA's `MODIFY` of `GO:0006650` is now grounded on the enzyme's ~170-fold
-   kinetic bias toward DHAP reduction and on the GO convention shown by *E.
-   coli* GpsA, not on the undemonstrated claim that EgsA supplies PcrB; and the
-   planned `GO:0042158` row on pcrB was dropped, because PcrB contributes no
-   atom to the modified lipoprotein and a comparator sweep over donor-making
-   enzymes (FDPS, GGPS1, MAT2A, ACLY, bioB) shows none carries the term for the
+2. **Part A: done.** egsA and pcrB are reviewed and complete. On pcrB, the
+   planned `GO:0042158` row was dropped, because PcrB contributes no atom to
+   the modified lipoprotein and a comparator sweep over donor-making enzymes
+   (FDPS, GGPS1, MAT2A, ACLY, bioB) shows none carries the term for the
    modification that consumes its product.
+
+   On egsA, **`GO:0006650` is `UNDECIDED` in the merged review**, not modified.
+   An earlier statement of this step described a `MODIFY` to `GO:0046474`
+   grounded on the enzyme's ~170-fold kinetic bias toward DHAP reduction and on
+   a GO convention shown by *E. coli* GpsA. That was the 2026-11-06 pass, which
+   `genes/BACSU/egsA/egsA-notes.md` records; a 2026-11-07 pass reversed it,
+   holding that native flux cannot be inferred from KM asymmetry or from
+   precursor-fed mutants. The page had continued to describe the superseded
+   pass. The GpsA half of that argument is also weaker than it was stated to be
+   (see the note under Part C below), which points the same way as the
+   reversal.
 3. **Part B acyltransferases: done.** plsY and plsC are reviewed and complete.
    G1P use was recorded as a proposed term plus knowledge gaps, not as a
    function: the near-equal in vitro result is from detergent, PlsY prefers G3P
@@ -255,15 +286,17 @@ Two modules have been built for this project:
 
 ## Handoff: threads left open
 
-Recorded 2026-12-23, when Parts A and B were complete and the project paused.
-Nothing here is blocked; each item is a decision or a piece of work not yet
-done. Listed roughly in the order that would unblock the most.
+Recorded 2026-12-23, when Parts A and B were complete and the project paused;
+updated 2027-01-02 after Part C merged. Nothing here is blocked; each item is a
+decision or a piece of work not yet done. Listed roughly in the order that would
+unblock the most.
 
-1. **The archaeal comparators in Part C are unreviewed.** METTH `P72010` and
-   AERPE `Q9YER2` (archaeal G1P dehydrogenases), ECOLI gpsA `P0A6S7` (the G3P
-   comparator), METJA carS `Q58995`. Until these are done the project has
-   audited one side of the divide while using the other side's annotation
-   conventions as an unexamined reference. This is the main gap.
+1. ~~**The archaeal comparators in Part C are unreviewed.**~~ **Done** (PR
+   #10494). METTH `P72010`, AERPE `Q9YER2`, ECOLI gpsA `P0A6S7` and METJA carS
+   `Q58995` are reviewed. Doing them is what surfaced the GpsA qualifier finding
+   recorded under Part C above, which is the concrete form of the worry this
+   item was written about: the project had been reading the archaeal side
+   through a convention on the bacterial side that nobody had checked.
 2. **The four ontology questions are drafted but not filed with GO.** They are
    listed under Plan step 5 above. Filing them is independent of any further
    gene review.
@@ -283,6 +316,14 @@ done. Listed roughly in the order that would unblock the most.
    What remains genuinely open is the narrower question the pcrB notes left:
    whether GO's exclusion of carrier-*backbone* synthases is deliberate
    practice. Do not re-run a comparator sweep against human/DPM1.
+
+   **Part C strengthened this.** GpsA is a second instance of the same shape,
+   found independently: experimental rows upstream-qualified, the sole
+   `involved_in` row a propagation of those same rows, and our review keeping
+   the term non-core because the process the enzyme performs is precursor
+   synthesis. Two same-shaped cases in unrelated pathways make "deliberate
+   practice" the better reading of the absence, though still not a settled one.
+   A third would be worth more than more argument about these two.
 4. **A G1P/G3P backbone-choice module is still unbuilt.** It is the piece that
    would connect the two existing modules, and it needs the Part C reviews
    first.
