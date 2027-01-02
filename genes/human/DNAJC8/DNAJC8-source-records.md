@@ -5,6 +5,8 @@ Among modeled protein heavy atoms, the minimum distance from DNAJC8 to SF1 is 2.
 
 The deposit includes spliceostatin A (component SJT). The coordinates are the 3.0 Å electron microscopy model deposited for PMID:38196034. Select ATOM records in the deposited mmCIF by author chain, exclude hydrogen and deuterium, and minimize the Cartesian distance over each pair of chains. The mapped UniProt chain span includes residues without coordinates. [7VPX coordinates](https://files.rcsb.org/download/7VPX.cif.gz) · [PDBe chain mapping](https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7vpx)
 
+The PDBe publication record for 7VPX lists Structural insights into branch site proofreading by human spliceosome. (PMID 38196034, DOI 10.1038/s41594-023-01188-0). [PDBe citation record](https://www.ebi.ac.uk/pdbe/api/pdb/entry/publications/7vpx)
+
 ## Human Protein Atlas
 
 HPA026275 showed nucleoplasmic staining in A-431 (75.1 nTPM), HeLa (67.0 nTPM) and U2OS (49.6 nTPM). In HeLa the same antibody also stained cytosol and the cytokinetic bridge.

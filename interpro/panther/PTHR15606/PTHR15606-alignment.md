@@ -58,3 +58,17 @@ SF7 begins at PTN002695173 and assigns 6 leaves. 6 of 6 have HPD at the three al
 | SF7 | PTN001811894 | PANTR | H2PYG8 | HPD | 68 | GKKEKKNRTFLRPPKVKMEQ |
 | SF7 | PTN001037489 | PANTR | H2RI68 | HPD | 68 | GKKEKKNRTFLRPPKVKMEQ |
 | SF7 | PTN002496322 | HUMAN | O75937 | HPD | 68 | GKKEKKNRTFLRPPKVKMEQ |
+
+## Great-ape gene models
+
+The release has four gorilla accessions across SF5 and SF7. They have distinct Ensembl gene models and cover 41, 58, 62 or 68 of the 68 aligned human J-domain columns. The accessions are unreviewed. Their gene identifiers are from the Ensembl cross-references in UniProtKB on 2027-01-02. Partial gene models could contribute to the split. Distinct gene identifiers alone do not establish a duplication.
+
+| Subfamily | Species | UniProtKB | Ensembl gene | J-domain columns |
+|---|---|---|---|---:|
+| SF7 | GORGO | A0A2I2YJM7 | ENSGGOG00000039181.1 | 62 |
+| SF7 | GORGO | A0A2I2Z3V4 | ENSGGOG00000042067.1 | 41 |
+| SF5 | GORGO | A0A2I2ZPX9 | ENSGGOG00000022934.2 | 58 |
+| SF5 | PANTR | A0A2I3RNU1 | ENSPTRG00000044065.1 | 58 |
+| SF7 | GORGO | G3QEV7 | ENSGGOG00000000821.3 | 68 |
+| SF7 | PANTR | H2PYG8 | ENSPTRG00000000426.7 | 68 |
+| SF7 | PANTR | H2RI68 | ENSPTRG00000041063.2 | 68 |
