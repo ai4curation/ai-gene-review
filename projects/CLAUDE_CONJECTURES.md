@@ -204,6 +204,72 @@ inside the commit fixing the previous instance. It is recorded in the gene's
 append-only history records rather than here, where the next curator on GPR139
 will meet it.
 
+### 3. Ebg and collagen galactosyl-hydroxylysine
+
+| | |
+|---|---|
+| **Source** | [conjectures.claude.com/genome-gazing/32](https://conjectures.claude.com/genome-gazing/32) |
+| **Claim** | The natural substrate of Ebg, *E. coli*'s orphan second beta-galactosidase, is galactosyl-hydroxylysine released from collagen, reached by YgjK stripping the glucose and YgjI importing the product |
+| **Taken up** | 2026-12 |
+| **Maturity** | Reviews merged; substrate claim untested |
+
+**Adjudicated.** `ECOLI/ebgA` (`P06864`) and `ECOLI/ygjK` (`P42592`) were reviewed
+de novo, 21 rows between them. The conjecture's **first** step is the only one
+with published support, and it is about YgjK rather than Ebg: a glycosynthase
+mutant and enzyme-product crystallography converge on
+2-*O*-alpha-D-glucopyranosyl-alpha-D-galactopyranose, the collagen linkage, as
+its likely natural substrate [PMID:23826932, PMID:27688023]. `GO:0015926`
+glucosidase activity and `GO:0009313` oligosaccharide catabolic process are
+accepted on that evidence. The molecular function was deliberately **not**
+refined to `GO:0090599` alpha-glucosidase activity, whose definition specifies
+release of alpha-D-glucose, because GH63 enzymes are inverting and release the
+beta anomer — an ontology gap raised as a `suggested_questions` entry rather
+than annotated wrongly. YgjK's two trehalase rows are marked over-annotated and
+its trehalose pathway rows removed: the IBD sits at the `PTHR23403` root, a
+horizontal-transfer node, and *E. coli*'s own dedicated GH37 trehalases TreA
+(`P13482`) and TreF (`P62601`) are both **seeds of that row** and paralogs of
+YgjK by the tree — TreA at 19% identity over 47% of YgjK, TreF at 17% over 46%.
+Rather than overrule the family's FAMILY_WIDE scope, a `member_exceptions` entry
+for `P42592` was added to
+`PTHR23403` on both terms. On `ebgA`, `GO:0004565` is accepted on the gene's own
+active-site labelling of the **wild-type** enzyme [PMID:6411710] rather than on
+the LacZ propagation, and `GO:0005990` lactose catabolic process is marked
+over-annotated: the wild-type enzyme needs two substitutions plus an *ebgR*
+inducer mutation before the operon supports growth on lactose at all
+[PMID:10234816, PMID:6816666].
+
+**Left open.** The conjecture itself — that is, the Ebg step. Whether wild-type
+Ebg cleaves galactosyl-hydroxylysine at a physiologically meaningful rate is
+untested here and, as far as the literature shows, untested anywhere: the only
+reported experiment is a single TLC run of purified EbgAC at 10 mM with no
+time-zero control, cited to a 2026 technical paper given without venue or DOI,
+which could not be read. A PubMed search recorded in the gene's notes found no
+published work describing cleavage of this substrate by any bacterial
+beta-galactosidase. The conjecture's **own** genomic test ran
+against it, finding a known hydroxylysine degradation route in 0.9% of Ebg-clade
+genomes against 5.9% of controls. YgjI's substrate is uncharacterised; UniProt
+annotates `P42590` as an inner-membrane transporter, but the paper the
+conjecture credits with predicting this does not mention it in the cached
+abstract, which is as far as this was checked — the full text was not read, so
+that is a query against the attribution rather than a finding. The physiological
+beta-galactoside of wild-type Ebg therefore remains unknown, recorded as a
+BIOLOGY knowledge gap (`BP_DARK`) with three discriminating experiments in
+`suggested_experiments`. Nothing in either review rests on the conjecture, and
+it appears in no `supported_by`.
+
+**Side effects.** Two things surfaced that outlive the conjecture. GO has **no
+live term for hydroxylysine catabolism** — `GO:0046946`, `GO:0046947` and
+`GO:0046948` are all obsolete — so the downstream biology could not be annotated
+even if the pathway were proven; and `GO:0047402`, which looks like the term for
+the YgjK step, is defined on the *protein-bound* disaccharide and must not be
+applied to YgjK on present evidence. Separately, the *ebg* literature numbers the
+lactose-enabling substitutions Asp-97 and Trp-977 [PMID:1540130] where `P06864`
+numbers them Asp92 and Trp976; the review states the mapping rather than mixing
+the two conventions. EcoCyc curated YgjK's glucosidase annotation in 2008 and
+holds the authoritative view on *E. coli* orphan function, but both gene pages
+return HTTP 403 from this environment, so whether its curators have already
+weighed this route is the cheapest unanswered question on the list.
+
 ## Adding an entry
 
 1. Review the genes the conjecture implicates in the ordinary way. The
