@@ -160,6 +160,10 @@ agree and where they do not
 > Tree and alignment evidence behind the verdicts, what it corrected in this page's own
 > examples, and the rows to re-review: [IBA_REVIEW/tree-evidence.md](IBA_REVIEW/tree-evidence.md).
 >
+> How far each IBD reaches past the evidence that placed it (68 single-seed compartment claims
+> reaching 100+ leaves), and whether the seed's own annotation still stands (305 rows, 30 of them
+> propagating a claim we removed at its source): [IBA_REVIEW/ibd-reach.md](IBA_REVIEW/ibd-reach.md).
+>
 > External check: [RAR_MISANNOTATION](RAR_MISANNOTATION.md) re-examines Wei *et al.* 2020
 > (PMID:32470107), which reported IBA as the leading non-IEA source of taxon-inconsistent
 > annotations. Most of its 290 flagged pairs are now gone from GOA; its plant lipid A flags
@@ -1358,7 +1362,11 @@ target's own ortholog.
   chain binding is seeded only in the cytoplasmic dynein 1 clade and asserted above the
   split, so DNAH5, DNAH8, DNAH9, DNAH11 and DNAH17 inherit it.
 - **HMG-CoA reductases (PTHR10572)**: peroxisomal membrane is seeded by the animal enzyme and
-  reaches seven fungal reductases.
+  reaches seven fungal reductases. *This entry understated the case.* The node (PTN000060347) is
+  not one step above its seeds but a speciation node at Eukaryota, 19 steps above its **single**
+  seed, covering 232 leaves in 93 species, placed on the oldest PAINT snapshot in the corpus. It
+  is the tail of this pattern rather than an instance of it; see
+  [how far an IBD reaches past its evidence](IBA_REVIEW/ibd-reach.md).
 - **RSAD1 and HemW (PTHR13932)**: porphyrin biosynthesis is asserted at the family root. The
   only placement that takes it off both the animal RSAD1 clade and the bacterial HemW clade
   is the HemN node, two levels down.
