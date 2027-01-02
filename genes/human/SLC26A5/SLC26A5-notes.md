@@ -339,3 +339,46 @@ contraction.
 - Agreed: one molecular function (voltage-driven motor); GO:0099129 then GO:0007605;
   lateral wall of the outer hair cell; recessive loss of function with a steep dose
   threshold; anion transport not part of the disease mechanism.
+
+## 2026-12-31 — merged with the cross-species pass (PR #10080)
+
+The human review in this folder is the one from PR #9653, kept as it merged. A separate
+pass, opened before #9653 merged and reconciled here, added reviews of the seven other
+prestin orthologs and reassessed the family around them:
+
+| Species | Review |
+|---|---|
+| mouse | `genes/mouse/Slc26a5/Slc26a5-ai-review.yaml` |
+| rat | `genes/rat/Slc26a5/Slc26a5-ai-review.yaml` |
+| gerbil (*Meriones unguiculatus*) | `genes/MERUN/SLC26A5/SLC26A5-ai-review.yaml` |
+| bottlenose dolphin | `genes/TURTR/SLC26A5/SLC26A5-ai-review.yaml` |
+| chicken | `genes/CHICK/SLC26A5/SLC26A5-ai-review.yaml` |
+| zebrafish | `genes/DANRE/slc26a5/slc26a5-ai-review.yaml` |
+| *Drosophila melanogaster* | `genes/DROME/Prestin/Prestin-ai-review.yaml` |
+
+The two passes agree where they overlap, which is worth recording because they were
+independent: both read mammalian prestin as a motor that has lost the ancestral sulfate
+cargo, both reached GO:0170085 and the same release-lag problem with its id, and both
+asked PAINT for an IRD at PTN000212082 (Mammalia) on the sulfate nodes. The 2026-12-25
+QuickGO receipt above was re-checked on 2026-12-29 and returned the same fields; the
+ortholog notes cite that re-check.
+
+Two things the cross-species pass added:
+
+- **The mammalian sulfate exception now covers five members, not one.** Mouse, rat, gerbil
+  and dolphin prestin carry the same removal as human, so the family review's member
+  exceptions name all five.
+- **PANTHER's placement of SLC26A7 is wrong.** Node PTN002624492 joins the prestin
+  subfamily to the SLC26A7-type subfamily and leaves teleost prestin outside. With 10
+  tetrapod prestins, 5 teleost prestins and 6 SLC26A7 sequences that grouping scores 76.9
+  log-likelihood units worse than the maximum-likelihood topology, in which all prestins
+  form one clade with SLC26A6 as its sister. The oxalate assertion at that node therefore
+  descends to a set that is not a clade; #9653 had read the node as SOUND. The family
+  review now records it as WRONG_NODE, and says that the tree grouping is a PANTHER
+  matter rather than a PAINT one.
+
+The second analysis in `SLC26A5-bioinformatics/` (scripts/, results/, second half of
+`RESULTS.md`) belongs to that pass: dimer geometry and membrane footprint across 22 SLC26
+structures, a cross-clade residue scan over 196 prestin orthologs, and the likelihood
+comparison above. The mouse and rat reviews quote it. The feature map from #9653 is
+unchanged and is still the first half of `RESULTS.md`.
