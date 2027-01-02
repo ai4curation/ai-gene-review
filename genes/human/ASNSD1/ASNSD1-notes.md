@@ -6,3 +6,8 @@
 - The MF ND row is removed (superseded by PDZ domain binding); the CC and BP ND rows are accepted. The core function is the PBM/PDZ binding, with the catalytic question kept in a WHOLLY_DARK gap.
 - The liver-fibrosis NS3TP1 studies (PMID:37274069, PMID:36983568) are not cached and not used.
 - ASDURF has its own review at genes/human/ASDURF/.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (ASNSD1), All Fields: 16 hits; the gene-specific ones are the mouse myopathy phenotype (PMID:32638637), the upstream-ORF product ASDURF (PMID:31738558, PMID:40058972) and association studies. The Affinage record for this gene is cached beside this file as the literature narrative.
+- No paper identifies a cellular component or biological process of the ASNSD1 protein itself. The CC and BP ND rows stay ACCEPT, now with nd_case TRUE_GAP, matching the WHOLLY_DARK knowledge gap.

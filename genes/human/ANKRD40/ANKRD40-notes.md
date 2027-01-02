@@ -16,3 +16,8 @@
   - AHCY in OpenCell is cytoplasmic and nucleoplasmic (grade 3), not Golgi. Where the two proteins meet is a question.
 - The boundary now states the actual criterion, cross-method reproducibility. PIN1 recurs in two Y2H maps, and LTA, RCBTB1 and ULK4 in two BioPlex releases, but none spans methods.
 - The REMOVE reasons now state the removal rationale, not just the deposited interaction. The BP reason cites the PTHR24192 metadata (go_terms: null). The six AHCY-source papers are now relevance MEDIUM.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (ANKRD40), All Fields: 4 hits; the only one naming the protein is PMID:39954358, the MZF1 nuclear-body interactome. The Affinage record for this gene is cached beside this file as the literature narrative.
+- No paper identifies a biological process for ANKRD40: the interactome listing is a grouping of co-purifying proteins, not a process the protein takes part in. The BP ND row stays ACCEPT, now with nd_case TRUE_GAP and a BP_DARK knowledge gap.

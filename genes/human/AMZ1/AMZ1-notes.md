@@ -13,3 +13,8 @@
   - Peptidase, metallopeptidase and proteolysis IEAs are UNDECIDED. The activity is neither established nor refuted; REMOVE would over-read one residue substitution.
   - The CC ND row is accepted.
   - No core function; WHOLLY_DARK knowledge gap.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (AMZ1), All Fields: 11 hits. The only characterisation paper, PMID:15972818, is retracted (J Biol Chem 2019;294:1434); the rest are GWAS, bioinformatics and unrelated (a bla(AMZ-1) beta-lactamase). The Affinage record for this gene is cached beside this file as the literature narrative.
+- No paper localizes AMZ1. The CC ND row stays ACCEPT, now with nd_case TRUE_GAP, matching the WHOLLY_DARK knowledge gap.

@@ -12,3 +12,8 @@
 - My first draft wrongly said the paper measured no proliferation defect. A regex hit on the Methods section stood in for reading the Results, which contain CCK-8, G0/G1 accumulation, BrdU/TUNEL and time-lapse division defects. The reason, description and gap boundary now quote those results.
 - The gap now centres on the mismatch between midbody-ring localization and a G0/G1 delay.
 - Why the midbody IBA is NO_FAILURE_CORE while core_functions is empty: the localization is ANKRD45's best-established property and the IBA transfers it correctly, but core_functions requires a molecular function or process the gene performs, and none is established.
+
+## ND re-check (2027-01-01)
+
+- PubMed searched 2027-01-01 through E-utilities: (ANKRD45), All Fields: 6 hits; only PMID:31208154 studies the protein, reporting that it is required for cell proliferation. The Affinage record for this gene is cached beside this file as the literature narrative.
+- No paper measures an activity or identifies a binding partner. The MF ND row stays ACCEPT, now with nd_case TRUE_GAP, matching the MF_DARK knowledge gap.
