@@ -23,6 +23,13 @@ def main() -> None:
             if node:
                 print(family_id, accession, tree.ptn_of[node], tree.subfamily_of[node])
         if family_id == "PTHR10075":
+            mouse = tree.find_leaf("UniProtKB:Q9JIF9")
+            rat = tree.find_leaf("UniProtKB:M0RCF7")
+            if mouse is None or rat is None:
+                raise ValueError("The release tree lacks one of the two rodent Myot orthologs")
+            ancestor = tree.mrca(mouse, rat)
+            members = [tree.leaf(leaf).accession for leaf in tree.leaves_below(ancestor)]
+            print("Mouse and rat Myot common ancestor:", tree.ptn_of[ancestor], members)
             branch = tree.an_of["PTN004123273"]
             print("Leaves at PTN004123273:", dict(Counter(
                 tree.subfamily_of[leaf] for leaf in tree.leaves_below(branch)
