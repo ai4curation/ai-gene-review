@@ -2,10 +2,15 @@
 
 ## 2027-01-01 — human DMRT family review
 
-DMRT3 (HGNC:13909, UniProt Q9NQL9; previous symbol DMRTA3) lies in the 9p24.3 DMRT1-DMRT2-DMRT3 cluster. Deletion-region candidacy and testis expression were not treated as proof of sex differentiation. Direct evidence instead establishes dI6 spinal interneuron specification, locomotor-circuit development and, with DMRTA2, repression of ventral/lateral homeobox programs in cortical progenitors.
+DMRT3 is a DM-domain transcription factor in the 9p24.3 DMRT1-DMRT2-DMRT3 cluster, with a C-terminal DMA domain. It specifies dI6 spinal interneurons that configure coordinated locomotor circuits and, with DMRTA2, represses ventral and lateral homeobox programs in dorsal telencephalic progenitors. The isolated human DMA domain binds monoubiquitin and can homodimerize in vitro. Human testis expression is documented, but a direct gonadal sex-differentiation mechanism is not established.
 
-The 103 fetched rows plus 4 NEW rows give 107 decisions: 4 ACCEPT, 7 MODIFY, 89 REMOVE, 1 KEEP_AS_NON_CORE, 2 MARK_AS_OVER_ANNOTATED and 4 NEW. All 89 REMOVE rows are bare GO:0005515 protein-binding interactions; the count reflects interactome rows, not 89 disputed functions. NEW rows propose spinal cord development, cerebral cortex development, ubiquitin binding and identical protein binding.
+Core: Binds cis-regulatory DNA and represses Gsx2 and Pax6 enhancer programs in dorsal telencephalic progenitors; in spinal cord it participates in dI6 interneuron specification and locomotor-circuit development. Repressor sign is directly supported in telencephalon and is not assumed for every spinal target.
 
-Sign judgement: core molecular function is repressor activity because enhancer binding with suppression is direct in telencephalon. That sign is not assumed for spinal targets. Adult locomotory behavior is kept non-core as the organismal readout of developmental circuit specification.
+Tallies: ACCEPT 4, KEEP_AS_NON_CORE 1, MODIFY 7, MARK_AS_OVER_ANNOTATED 2, REMOVE 89, NEW 4 of 107 rows. Bare protein-binding rows, where present, are removed under the protein-binding policy with partners named in each row.
 
-Sex-differentiation judgement: both IBA and NAS rows are MARK_AS_OVER_ANNOTATED, not REMOVE. The mouse ortholog seed is acknowledged in the YAML; the objection is that candidate-region/expression evidence does not establish a cell-autonomous gonadal mechanism. DMA-domain ubiquitin binding and homodimerization are in-vitro domain results, retained as secondary activities.
+Evidence discipline: NEW process rows from mouse or horse ortholog evidence are coded ISO, not IDA; IDA is reserved for direct human assays such as the DMRT3 DMA-domain work. Deep research: no provider deep-research file was generated for this batch; this note is the manual research record and no provider file has been fabricated.
+
+[source: PMID:31371378 "Dmrt factors bind to Gsx2 and Pax6 enhancers to suppress their expression"]
+
+[source: PMID:22932389 "takes part in neuronal specification within this subdivision"]
+
