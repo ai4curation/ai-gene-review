@@ -1,11 +1,12 @@
 # HOXA11 evidence notes
 
-Core: DNA-binding transcription factor activity, RNA polymerase II-specific (GO:0000981); nucleus; embryonic limb morphogenesis, anterior/posterior pattern specification.
+HOXA11 is a posterior HOX transcription factor required, redundantly with HOXD11, for zeugopod formation and kidney development; human variants cause radioulnar synostosis with amegakaryocytic thrombocytopenia. No single regulatory sign is established for the human protein, so the core is unsigned limb and axial patterning.
 
-Positive-regulation transfer from mouse is kept non-core; the core is unsigned.
+Tallies: ACCEPT 9, KEEP_AS_NON_CORE 18, TOO_GENERAL 5, MARK_AS_OVER_ANNOTATED 1, NEW 1 of 34 rows.
 
-Tallies: ACCEPT 9, KEEP_AS_NON_CORE 15, MARK_AS_OVER_ANNOTATED 5, NEW 1, TOO_GENERAL 4 of 34 rows.
+Judgement calls: regulatory sign is per member and never transferred across the cluster. Bare protein-binding rows are removed under the protein-binding policy, with the partner accession named in each row summary and reason. Steroid and urogenital transfers, where present, are kept as non-core context consistent with posterior HOXA urogenital patterning rather than marked over-annotated for evidence code alone. PBX/MEIS/PREP TALE cofactors are boundary context for the cluster module, not parts of this gene review core unless a specific binding row is retained.
+
+Deep research: no provider deep-research file was generated for this batch; this note is the manual research record, with source markers below, and no provider file has been fabricated.
 
 [source: PMID:7596412 "The radius and the ulna of the forelimb are almost entirely eliminated, the axial skeleton shows homeotic transformations, and there are severe kidney defects not present in either single mutant."]
 
-Generic protein binding rows are removed under the protein-binding policy, with partners named in each row summary/reason. PBX/MEIS cofactors are boundary context for this cluster module, not parts of the gene review core unless a specific binding row is retained.
