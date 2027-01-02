@@ -29,6 +29,7 @@ from ai_gene_review.validation.term_severity import (
     TermSeverityPolicy,
     classify_finding,
     goa_labels,
+    infer_check,
     judge,
     main,
     normalize_label,
@@ -48,14 +49,20 @@ def mismatch(curie: str, expected: str, found: str) -> str:
     return f"Label mismatch for '{curie}': expected '{expected}', got '{found}'"
 
 
-def write_goa(root: Path, gene: str, rows: list[tuple[str, str]]) -> Path:
-    """Write a minimal ``GENE-goa.tsv`` under ``root/genes/test/GENE``."""
+def write_goa(
+    root: Path, gene: str, rows: list[tuple[str, str]], date: str = "20260727"
+) -> Path:
+    """Write a minimal ``GENE-goa.tsv`` under ``root/genes/test/GENE``.
+
+    Every row carries ``date``: GOA re-dates its electronic rows each release,
+    so a file's newest row date stands for when it was fetched.
+    """
     path = root / "genes" / "test" / gene / f"{gene}-goa.tsv"
     path.parent.mkdir(parents=True, exist_ok=True)
     body = "".join(
         f"UniProtKB\tP00000\t{gene}\tenables\t{curie}\t{label}\t"
         "molecular_function\tECO:0000256\tIEA\tGO_REF:0000002\t\t9606\t"
-        "Homo sapiens\tInterPro\t\t20260727\n"
+        f"Homo sapiens\tInterPro\t\t{date}\n"
         for curie, label in rows
     )
     path.write_text(GOA_HEADER + body)
@@ -64,7 +71,13 @@ def write_goa(root: Path, gene: str, rows: list[tuple[str, str]]) -> Path:
 
 @pytest.fixture
 def corpus(tmp_path: Path) -> Path:
-    """A GOA corpus where GO:0042162 carries its current name."""
+    """A GOA corpus where the newest fetch carries GO:0042162's current name.
+
+    An older fetch (TERT) still carries the retired name, as the real corpus does.
+    """
+    write_goa(
+        tmp_path, "TERT", [("GO:0042162", "telomeric DNA binding")], date="20251201"
+    )
     write_goa(
         tmp_path,
         "TERF1",
@@ -117,6 +130,9 @@ def test_policy_is_declared_in_oak_config() -> None:
         ("severity_overrides: [binding_label_mismatch]\n", "mapping"),
         ("label_lag_prefixes: GO\n", "list"),
         ("label_lag_prefixes: [GO]\n", "severity_overrides"),
+        # A check LTV 0.4.5's console text never names would be a silent no-op.
+        ("severity_overrides:\n  permissible_value_obsolete: ERROR\n", "0.4.5"),
+        ("severity_overrides:\n  no_such_check: ERROR\n", "unknown check"),
     ],
 )
 def test_a_malformed_declaration_fails_fast(
@@ -145,6 +161,27 @@ def test_goa_labels_skip_obsolete_labels(corpus: Path) -> None:
     labels = goa_labels(corpus)
     assert "telomeric repeat dna binding" in labels["GO:0042162"]
     assert "GO:0008379" not in labels
+
+
+def test_goa_labels_keep_only_the_newest_fetch(corpus: Path) -> None:
+    """After a rename, older GOA files still carry the old name; it must not count.
+
+    Otherwise, once the label cache is refreshed to the new name, a stale
+    author-written label would be excused as release lag.
+    """
+    assert set(goa_labels(corpus)["GO:0042162"]) == {"telomeric repeat dna binding"}
+
+
+def test_goa_labels_accept_a_file_with_no_dates(tmp_path: Path) -> None:
+    """A file whose rows carry no DATE still contributes its labels."""
+    write_goa(tmp_path, "A", [("GO:0000001", "one name")], date="")
+    assert set(goa_labels(tmp_path)["GO:0000001"]) == {"one name"}
+
+
+def test_goa_labels_keep_both_names_from_equally_new_fetches(tmp_path: Path) -> None:
+    write_goa(tmp_path, "A", [("GO:0000001", "one name")], date="20260727")
+    write_goa(tmp_path, "B", [("GO:0000001", "another name")], date="20260727")
+    assert set(goa_labels(tmp_path)["GO:0000001"]) == {"one name", "another name"}
 
 
 # ---------------------------------------------------------------------------
@@ -242,6 +279,37 @@ def test_classify_finding(
 ) -> None:
     finding = classify_finding(severity, message, policy=policy)
     assert (finding.blocking, finding.rule) == (blocking, rule)
+
+
+@pytest.mark.parametrize(
+    ("message", "curie", "found"),
+    [
+        (mismatch("GO:0042162", "a", "b"), "GO:0042162", "b"),
+        (
+            mismatch("NCBITaxon:9606", "Homo sapiens", "HUMAN"),
+            "NCBITaxon:9606",
+            "HUMAN",
+        ),
+        # Three-part CURIEs: a PANTHER subfamily.
+        (mismatch("PANTHER:PTHR12604:SF3", "a", "b"), "PANTHER:PTHR12604:SF3", "b"),
+        # Labels that contain quotes, colons or commas.
+        (
+            mismatch("GO:0045337", "trans, trans-x", "5' end: x"),
+            "GO:0045337",
+            "5' end: x",
+        ),
+        ("Label mismatch for GO:0140597", "GO:0140597", None),
+    ],
+)
+def test_every_label_mismatch_is_attributed(
+    message: str, curie: str, found: str | None
+) -> None:
+    """A label mismatch the parser missed would keep LTV's advisory WARN silently."""
+    check, match = infer_check(message)
+    assert check == "binding_label_mismatch"
+    assert match is not None
+    assert (match.group("quoted") or match.group("bare")) == curie
+    assert match.group("found") == found
 
 
 def test_lag_says_where_the_current_label_came_from(policy: TermSeverityPolicy) -> None:
@@ -637,7 +705,12 @@ def test_every_term_validation_recipe_uses_the_shared_policy() -> None:
         name for name, body in recipes.items() if "scripts/term_validate.sh" in body
     }
     # The family path is the one that diverged; make sure the parser sees it.
-    assert {"validate-all", "validate-families", "validate-prediction-terms"} <= callers
+    assert {
+        "validate-all",
+        "validate-families",
+        "validate-prediction-terms",
+        "test-examples",
+    } <= callers
     unruled = {
         name
         for name in callers - POLICY_EXEMPT

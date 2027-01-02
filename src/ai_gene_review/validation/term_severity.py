@@ -68,8 +68,8 @@ DEFAULT_CONFIG = PROJECT_ROOT / "conf" / "oak_config.yaml"
 EXIT_OUTAGE_STRICT = 96
 EXIT_OUTAGE_SKIP = 97
 
-#: LTV's check names (``ErrorMode`` on LTV main), the keys ``severity_overrides``
-#: may use. A key outside this set is a typo and fails fast.
+#: LTV's check names (``ErrorMode`` on LTV main). A ``severity_overrides`` key
+#: outside this set is a typo and fails fast.
 KNOWN_CHECKS = frozenset(
     {
         "binding_validation",
@@ -87,12 +87,18 @@ KNOWN_CHECKS = frozenset(
 )
 SEVERITIES = ("ERROR", "WARN", "INFO")
 LABEL_MISMATCH_CHECK = "binding_label_mismatch"
+#: The checks ``infer_check`` can name from LTV 0.4.5's console text. Declaring
+#: any other check would validate and then silently do nothing, so it fails
+#: fast until LTV reports findings as data (linkml/linkml-term-validator#87).
+INFERABLE_CHECKS = frozenset({LABEL_MISMATCH_CHECK, "binding_label_invalid"})
 
 FINDING_LINE = re.compile(
     r"^\s*(?:❌\s+(?P<error>ERROR)|⚠️\s+(?P<warn>WARN)): (?P<message>.+)$"
 )
+# LTV quotes the CURIE, which may have more than one colon (a PANTHER
+# subfamily, PANTHER:PTHR12604:SF3); older output left it bare.
 LABEL_MISMATCH = re.compile(
-    r"^Label mismatch for '?(?P<curie>(?P<prefix>[A-Za-z][\w.-]*):[^'\s:]+)'?"
+    r"^Label mismatch for (?:'(?P<quoted>[^']+)'|(?P<bare>[^'\s]+))"
     r"(?:: expected '(?P<expected>.*)', got '(?P<found>.*)')?$"
 )
 LABEL_INVALID = re.compile(r"^Label field '[^']*' for '[^']+' must be ")
@@ -133,30 +139,46 @@ def is_obsolete_label(label: str) -> bool:
 
 
 def goa_labels(root: Path) -> Mapping[str, Mapping[str, str]]:
-    """Map each GO id to the labels GOA carries for it in ``root``'s corpus.
+    """Map each GO id to the label its newest GOA fetch carries in ``root``'s corpus.
 
-    Returns ``{curie: {normalised label: first GOA file carrying it}}`` over every
-    ``genes/**/*-goa.tsv`` under ``root``. Each file is a separate GOA fetch, so
-    together they say which labels GO has actually published for a term. A label
-    GOA marks ``obsolete`` is left out: it names a retired term, not a current
-    one. Memoised per resolved root, so a batch run reads the corpus once.
+    Returns ``{curie: {normalised label: GOA file carrying it}}`` over every
+    ``genes/**/*-goa.tsv`` under ``root``. Each file is a separate GOA fetch, made
+    at a different time, so after GO renames a term the corpus holds both names:
+    older fetches keep the retired one. Only the label carried by the most
+    recently fetched files for that id is kept, so a rename is excused forwards
+    and never backwards. A file's fetch is dated by its newest row: GOA re-dates
+    its electronic rows every release. Files dated the same keep all their
+    labels. A file with no recent rows looks older than it is, which can only
+    drop a current label (the mismatch then blocks, and a reviewed
+    ``term_label_aliases`` entry excuses it), never excuse a stale one. A label
+    GOA marks ``obsolete`` is left out. Memoised per resolved root, so a batch
+    run reads the corpus once.
     """
     return _goa_labels(root.resolve())
 
 
 @lru_cache(maxsize=4)
 def _goa_labels(root: Path) -> Mapping[str, Mapping[str, str]]:
+    newest: dict[str, str] = {}  # curie -> fetch date of the labels kept
     found: dict[str, dict[str, str]] = {}
     for goa in sorted((root / "genes").rglob("*-goa.tsv")):
         source = goa.relative_to(root).as_posix()
+        fetched = ""
+        labels: dict[str, set[str]] = {}
         with goa.open(newline="", encoding="utf-8") as handle:
             for row in csv.DictReader(handle, delimiter="\t"):
+                fetched = max(fetched, (row.get("DATE") or "").strip())
                 curie = (row.get("GO TERM") or "").strip()
                 label = (row.get("GO NAME") or "").strip()
                 if curie and label and not is_obsolete_label(label):
-                    found.setdefault(curie, {}).setdefault(
-                        normalize_label(label), source
-                    )
+                    labels.setdefault(curie, set()).add(normalize_label(label))
+        for curie, names in labels.items():
+            if curie not in newest or fetched > newest[curie]:
+                newest[curie] = fetched
+                found[curie] = {}
+            if fetched == newest[curie]:
+                for name in names:
+                    found[curie].setdefault(name, source)
     return MappingProxyType(
         {curie: MappingProxyType(labels) for curie, labels in found.items()}
     )
@@ -200,6 +222,13 @@ class TermSeverityPolicy:
                 raise ValueError(
                     f"{path}: severity_overrides names an unknown check {check!r}"
                 )
+            if check not in INFERABLE_CHECKS:
+                raise ValueError(
+                    f"{path}: severity_overrides declares {check}, which LTV 0.4.5's "
+                    "console output never names, so the declaration would do nothing; "
+                    f"only {', '.join(sorted(INFERABLE_CHECKS))} can be declared until "
+                    "LTV reports findings as data"
+                )
             if severity not in SEVERITIES:
                 raise ValueError(
                     f"{path}: severity_overrides gives {check} severity {severity!r}; "
@@ -234,8 +263,9 @@ class TermSeverityPolicy:
     def current_label_source(self, curie: str, label: str) -> Optional[str]:
         """Say where ``label`` is known to be current for ``curie``, or None.
 
-        The reviewed aliases are checked first; the GOA corpus is read only when
-        they do not settle it.
+        Current means a reviewed alias, or the label the newest GOA fetch for
+        ``curie`` carries (``goa_labels``). The aliases are checked first; the
+        GOA corpus is read only when they do not settle it.
         """
         wanted = normalize_label(label)
         if wanted in self.label_aliases.get(curie, frozenset()):
@@ -278,6 +308,24 @@ def infer_check(message: str) -> tuple[Optional[str], Optional[re.Match[str]]]:
     return None, None
 
 
+def mismatch_curie(match: re.Match[str]) -> str:
+    """The CURIE a ``LABEL_MISMATCH`` match names, quoted or bare.
+
+    >>> mismatch_curie(LABEL_MISMATCH.match("Label mismatch for 'PANTHER:PTHR1:SF3': expected 'a', got 'b'"))
+    'PANTHER:PTHR1:SF3'
+    """
+    return match.group("quoted") or match.group("bare")
+
+
+def curie_prefix(match: re.Match[str]) -> str:
+    """The prefix of the CURIE a ``LABEL_MISMATCH`` match names.
+
+    >>> curie_prefix(LABEL_MISMATCH.match("Label mismatch for GO:0140597"))
+    'GO'
+    """
+    return mismatch_curie(match).split(":", 1)[0]
+
+
 @dataclass(frozen=True)
 class TermFinding:
     """One LTV finding and the policy's verdict on it."""
@@ -293,7 +341,8 @@ class TermFinding:
     file: Optional[str] = None
     """The file name LTV printed above the finding, when it named one."""
     current_label_source: Optional[str] = None
-    """For release lag, where the label is known to be current."""
+    """For release lag, where the label is known to be current: the reviewed
+    alias list, or the newest GOA file carrying it."""
 
     def describe(self) -> str:
         """Return the finding as one line, prefixed by its file when known.
@@ -305,8 +354,8 @@ class TermFinding:
         if self.rule == "label_lag":
             return (
                 f"{where}WARN, release lag: {self.message} "
-                f"(the label is current per {self.current_label_source}; "
-                "refresh the cache row to clear this)"
+                f"(the label GOA's newest fetch or a reviewed alias carries: "
+                f"{self.current_label_source}; refresh the cache row to clear this)"
             )
         text = f"{where}{self.effective}: {self.message}"
         if self.rule == "declared_severity" and self.blocking:
@@ -336,10 +385,12 @@ def classify_finding(
         check == LABEL_MISMATCH_CHECK
         and effective == "ERROR"
         and match is not None
-        and match.group("prefix") in policy.label_lag_prefixes
+        and curie_prefix(match) in policy.label_lag_prefixes
         and match.group("found") is not None
     ):
-        source = policy.current_label_source(match.group("curie"), match.group("found"))
+        source = policy.current_label_source(
+            mismatch_curie(match), match.group("found")
+        )
         if source is not None:
             return TermFinding(
                 severity, "WARN", message, False, "label_lag", file, source

@@ -31,9 +31,13 @@ label_lag_prefixes:
 ```
 
 A label is **known to be current** when `term_label_aliases` in the same file
-lists it for that id (reviewed labels newer than the ontology build), or when GOA
-carries it for that id in one of the corpus's `genes/**/*-goa.tsv` files. A label
-GOA marks `obsolete` does not count. Labels are compared the way LTV compares them
+lists it for that id (reviewed labels newer than the ontology build), or when it is
+the label the **newest** GOA fetch carries for that id among the corpus's
+`genes/**/*-goa.tsv` files. GOA files are fetched at different times, so after GO
+renames a term the corpus holds both names; only the newest counts, so a rename is
+excused forwards and never backwards, and a stale name blocks. A file is dated by
+its newest row, since GOA re-dates its electronic rows every release. A label GOA
+marks `obsolete` does not count. Labels are compared the way LTV compares them
 (case and punctuation ignored).
 
 An ontology-service outage is not a finding. `scripts/term_validate.sh` turns it
@@ -64,8 +68,13 @@ you checked it. A synonym is not the primary label and blocks.
 
 **Why the lag test reads GOA files.** LTV 0.4.5 compares only against the one
 label it resolves. Each corpus GOA file is a separate fetch of GO's published
-labels, so together they say which names GO has actually used for an id; the
-scan takes a few seconds and runs only when a GO label mismatches. Until LTV can
+labels, so together they say which name GO currently uses for an id. The scan
+reads all of them (about 17,000 files): about 7 s with a warm disk cache and over a
+minute cold on the machine it was measured on. It runs only when a GO label
+mismatches and is memoised per process, but each parallel worker that meets one
+pays it once. A file fetched recently but holding no recent rows looks older than
+it is; that can only drop a current label (the mismatch then blocks until a
+`term_label_aliases` entry excuses it), never excuse a stale one. Until LTV can
 tell a stale label from a wrong one itself
 ([linkml/linkml-term-validator#90](https://github.com/linkml/linkml-term-validator/issues/90)),
 this is the project's approximation.
