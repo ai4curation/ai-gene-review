@@ -6,16 +6,16 @@
   a.k.a. N-acetylglucosamine-phosphate mutase, a.k.a. Phosphoglucomutase-3. 542 aa, isoform 1
   (O95394-1) is displayed; two additional splice isoforms (O95394-3, O95394-4).
 - EC 5.4.2.3. Catalyzes the reversible interconversion GlcNAc-6-P <-> GlcNAc-1-P.
-  [file:human/PGM3/PGM3-uniprot.txt "Catalyzes the conversion of GlcNAc-6-P into GlcNAc-1-P during"]
-  [file:human/PGM3/PGM3-uniprot.txt Rhea:RHEA:23804; "N-acetyl-alpha-D-glucosamine 1-phosphate = N-acetyl-D-glucosamine 6-phosphate ... EC=5.4.2.3"]
+  [source: file:human/PGM3/PGM3-uniprot.txt "Catalyzes the conversion of GlcNAc-6-P into GlcNAc-1-P during"]
+  [source: file:human/PGM3/PGM3-uniprot.txt "N-acetyl-alpha-D-glucosamine 1-phosphate = N-acetyl-D-glucosamine 6-phosphate ... EC=5.4.2.3"] (Rhea:RHEA:23804)
 - Mg2+-dependent; "Binds 1 Mg(2+) ion per subunit." [file:human/PGM3/PGM3-uniprot.txt]
   Mg2+-coordinating residues curated at 64 (via phosphate), 276, 278, 280; substrate-binding at
   370-372, 496-500, 505.
 - Mechanism: alpha-D-phosphohexomutase superfamily; active site Ser64 forms a phospho-serine
   intermediate. Mio et al. showed Ser64Ala, His65Ala, Asp278Ala/Glu, Arg281Ala/Lys abolish
   activity; Arg496Ala raises Km for GlcNAc-6-P (substrate-binding role).
-  [PMID:11004509 "demonstrating that Arg(496) serves as a binding" (site for N-acetylglucosamine-6-phosphate)]
-- Belongs to the phosphohexose mutase family. [file:human/PGM3/PGM3-uniprot.txt "Belongs to the phosphohexose mutase family."]
+  [source: PMID:11004509 "demonstrating that Arg(496) serves as a binding site for N-acetylglucosamine-6-phosphate"]
+- Belongs to the phosphohexose mutase family. [source: file:human/PGM3/PGM3-uniprot.txt "Belongs to the phosphohexose mutase family."]
 - PATHWAY (UniProt): Nucleotide-sugar biosynthesis; UDP-N-acetyl-alpha-D-glucosamine biosynthesis;
   GlcNAc-1-P from alpha-D-glucosamine 6-phosphate (route I): step 2/2. (UniPathway UPA00113/UER00530.)
   So PGM3 is the second of two steps in "route I" and the penultimate step overall before UAP1 makes UDP-GlcNAc.
@@ -25,14 +25,14 @@
 Fru-6-P -> (GFPT1/2, GFAT) GlcN-6-P -> (GNPNAT1) GlcNAc-6-P -> (PGM3/AGM1) GlcNAc-1-P ->
 (UAP1) UDP-GlcNAc. UDP-GlcNAc is the donor for N-/O-glycosylation, proteoglycans, GPI anchors,
 glycolipids, and nucleocytoplasmic O-GlcNAcylation.
-[PMID:24589341 "PGM3 is a member of the hexose phosphate mutase family and catalyzes the reversible conversion of GlcNAc-6-phosphate (GlcNAc-6-P) to GlcNAc-1-P"]
-[PMID:24589341 "This is a key step in the synthesis of UDP-GlcNAc, which is critical for multiple glycosylation pathways including N- and O-linked"]
+[source: PMID:24589341 "PGM3 is a member of the hexose phosphate mutase family and catalyzes the reversible conversion of GlcNAc-6-phosphate (GlcNAc-6-P) to GlcNAc-1-P"]
+[source: PMID:24589341 "This is a key step in the synthesis of UDP-GlcNAc, which is critical for multiple glycosylation pathways including N- and O-linked"]
 
 ## Experimental support for function
 
 - IDA (PMID:11004509): human AGM1 cloned, GST-fusion in E. coli displayed
   phosphoacetylglucosamine mutase activity; rescued yeast agm1-delta null.
-  [PMID:11004509 "both HsAgm1 and CaAgm1 proteins displayed" (phosphoacetylglucosamine mutase activities)]
+  [source: PMID:11004509 "both HsAgm1 and CaAgm1 proteins displayed phosphoacetylglucosamine mutase activities"]
 - IMP (PMID:24589341, full text): novel enzymatic assay of GlcNAc1-P formation from GlcNAc6-P;
   patient fibroblasts "All patients had substantially decreased PGM3 activity compared to control cells";
   "PGM3-deficient cells showed significant reduction of UDP-GlcNAc"; GlcNAc supplementation restored it.

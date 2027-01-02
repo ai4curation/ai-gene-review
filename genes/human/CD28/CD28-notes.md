@@ -11,9 +11,7 @@ Findings and decisions confirmed:
   (GO:0005515) rows are correctly marked MODIFY, split between `coreceptor activity`
   for the CD80/CD86 ligand interactions and `protein kinase binding` (GO:0019901) for
   the cytoplasmic signaling recruits (PI3K p85/PIK3R1, GRB2, Lck, ITK via the
-  YMNM/PRRP/PYAP motifs) [PMID:7568038 "p56Lck and p59Fyn regulate CD28 binding to
-  phosphatidylinositol 3-kinase, growth factor receptor-bound protein GRB-2, and T
-  cell-specific protein-tyrosine kinase ITK"].
+  YMNM/PRRP/PYAP motifs) "p56Lck and p59Fyn regulate CD28 binding to phosphatidylinositol 3-kinase, growth factor receptor-bound protein GRB-2, and T cell-specific protein-tyrosine kinase ITK" (PMID:7568038).
 - `positive regulation of mitotic nuclear division` (GO:0045840, IDA, PMID:3159820)
   is correctly MARK_AS_OVER_ANNOTATED — CD28 is a signaling receptor, not a direct
   regulator of mitotic machinery; the proliferative effect is downstream of

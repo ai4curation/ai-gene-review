@@ -28,15 +28,12 @@ UniProt record.
 ### Experimental evidence in human (what is established in this species)
 
 - Complex membership: ORC5 co-precipitates with ORC2 and ORC4
-  [PMID:9765232 "HsORC5p is precipitated from cell extracts with HsORC2p and HsORC4p,
-  indicating that it is part of the putative human ORC"]; recombinant human ORC
+  [source: PMID:9765232 "HsORC5p is precipitated from cell extracts with HsORC2p and HsORC4p, indicating that it is part of the putative human ORC"]; recombinant human ORC
   assembly requires ATP binding by ORC4 and ORC5
-  [PMID:17716973 "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex
-  assembly, whereas Orc1 ATP binding is not required."].
+  [source: PMID:17716973 "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex assembly, whereas Orc1 ATP binding is not required."].
 - Structure: cryoEM of human ORC1-5 places ATP sites at the ORC1·4, ORC4·5 and
   ORC5·3 interfaces; the ORC5 β-hairpin (H398) lies close to DNA
-  [PMID:32808929 "The β-hairpin loop in ORC5 of HsORC also consists of a
-  positively-charged residue H398 in close proximity to DNA"]. ORC4·5 and ORC5·3
+  [source: PMID:32808929 "The β-hairpin loop in ORC5 of HsORC also consists of a positively-charged residue H398 in close proximity to DNA"]. ORC4·5 and ORC5·3
   sites are not thought to hydrolyse ATP; ATP there is structural.
 - Localisation: nuclear, largely in an insoluble (chromatin/matrix) fraction
   [PMID:9765232]; chromatin-bound ORC5 is the OBI1 substrate [PMID:31160578].

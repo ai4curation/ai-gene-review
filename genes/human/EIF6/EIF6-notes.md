@@ -11,16 +11,14 @@ annotations through UniProt's HAMAP rule MF_03132, which assigns both the RecNam
 initiation. Both are marked over-annotated in this review.
 
 The decisive statement is the title of the 2003 Nature paper from the lab that
-discovered the protein: [PMID:14654845 "Release of eIF6 (p27BBP) from the 60S
-subunit allows 80S ribosome assembly."]. Release, not action.
+discovered the protein: "Release of eIF6 (p27BBP) from the 60S subunit allows 80S ribosome assembly." (PMID:14654845). Release, not action.
 
 Even the paper that is the sole basis of the contested miRNA annotations describes
-it the same way: [PMID:17507929 "the anti-association factor eIF6"], and in the same
-sentence [PMID:17507929 "a ribosome inhibitory protein known to prevent productive
-assembly of the 80S ribosome"].
+it the same way: [source: PMID:17507929 "the anti-association factor eIF6"], and in the same
+sentence [source: PMID:17507929 "a ribosome inhibitory protein known to prevent productive assembly of the 80S ribosome"].
 
 UniProt's own FUNCTION text, which the HAMAP rule also writes, says the same thing
-first: [file:human/EIF6/EIF6-uniprot.txt "Binds to the 60S ribosomal subunit and prevents its association with the 40S ribosomal subunit to form the 80S initiation complex in the cytoplasm"].
+first: [source: file:human/EIF6/EIF6-uniprot.txt "Binds to the 60S ribosomal subunit and prevents its association with the 40S ribosomal subunit to form the 80S initiation complex in the cytoplasm"].
 
 ## Two jobs, one protein
 
@@ -28,38 +26,33 @@ first: [file:human/EIF6/EIF6-uniprot.txt "Binds to the 60S ribosomal subunit and
 mature 60S subunit. SBDS together with the GTPase EFL1 evicts it, and that eviction
 is the last step of cytoplasmic maturation; uncoupling the GTP hydrolysis from the
 release causes Shwachman-Diamond syndrome
-[PMID:21536732 "Removal of the assembly factor eukaryotic initiation factor 6
-(eIF6) is critical for late cytoplasmic maturation of 60S ribosomal subunits."].
+[source: PMID:21536732 "Removal of the assembly factor eukaryotic initiation factor 6 (eIF6) is critical for late cytoplasmic maturation of 60S ribosomal subunits."].
 SBDS is reviewed in the same batch as this gene, from the other side of the same
 reaction.
 
 **Assembly and export in the nucleus.** eIF6 loads onto pre-60S particles in the
 nucleolus and travels with them
-[file:human/EIF6/EIF6-uniprot.txt "Is also involved in ribosome biogenesis. Associates with pre-60S subunits in the nucleus and is involved in its nuclear export."]. It was originally characterised in this
-role: [PMID:10085284 "The beta4 integrin interactor p27(BBP/eIF6) is an essential
-nuclear matrix protein involved in 60S ribosomal subunit assembly."].
+[source: file:human/EIF6/EIF6-uniprot.txt "Is also involved in ribosome biogenesis. Associates with pre-60S subunits in the nucleus and is involved in its nuclear export."]. It was originally characterised in this
+role: "The beta4 integrin interactor p27(BBP/eIF6) is an essential nuclear matrix protein involved in 60S ribosomal subunit assembly." (PMID:10085284).
 
 A second route out of the cytoplasm is phosphorylation-driven: Ser174 and Ser175 by
 casein kinase 1 promote nuclear export
-[file:human/EIF6/EIF6-uniprot.txt "Phosphorylation at Ser-174 and Ser-175 by CSNK1D/CK1 promotes nuclear export."].
+[source: file:human/EIF6/EIF6-uniprot.txt "Phosphorylation at Ser-174 and Ser-175 by CSNK1D/CK1 promotes nuclear export."].
 
 ## The activity is ancient
 
 The archaeal orthologue does the same thing to the 50S subunit, which rules out any
 reading of the activity as a eukaryote-specific initiation step
-[PMID:19036786 "aIF6 binds specifically to the 50S ribosomal subunits, hindering the
-formation of 70S ribosomes and strongly inhibiting translation"]. The same review
-states the consensus description plainly: [PMID:19036786 "eIF6 behaves as a
-ribosome-anti-association factor"].
+[source: PMID:19036786 "aIF6 binds specifically to the 50S ribosomal subunits, hindering the formation of 70S ribosomes and strongly inhibiting translation"]. The same review
+states the consensus description plainly: [source: PMID:19036786 "eIF6 behaves as a ribosome-anti-association factor"].
 
 ## The miRNA claim is disputed
 
 `GO:0035195` and `GO:0035278` rest on one IMP from PMID:17507929, which reported
 that RISC recruits eIF6 to block ribosome assembly on target mRNAs. The following
 year a paper set out to test that model and reached the opposite conclusion
-[PMID:18345015 "Recent studies suggested silencing is achieved through either
-recruitment of eIF6, which prevents ribosome assembly"] →
-[PMID:18345015 "we show that eIF6 is not required for silencing"].
+[source: PMID:18345015 "Recent studies suggested silencing is achieved through either recruitment of eIF6, which prevents ribosome assembly"] →
+[source: PMID:18345015 "we show that eIF6 is not required for silencing"].
 
 That is a Drosophila result against a human IMP, so it is a dispute rather than a
 refutation, and this review does not use REMOVE on an experimental row whose full
@@ -72,7 +65,7 @@ text it has not read. Both rows are `MARK_AS_OVER_ANNOTATED`; PMID:17507929 carr
 Compara transfer and are almost certainly an over-reading of "nuclear matrix" in the
 1999 title quoted above — an operational term of that period meaning resistant to
 extraction, not a claim about filaments. UniProt's own subcellular location has no
-filament in it: [file:human/EIF6/EIF6-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus, nucleolus. Note=Shuttles between cytoplasm and nucleus/nucleolus."]. Both are marked over-annotated, as is
+filament in it: [source: file:human/EIF6/EIF6-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus, nucleolus. Note=Shuttles between cytoplasm and nucleus/nucleolus."]. Both are marked over-annotated, as is
 the Compara `GO:0045202` synapse row, which asserts `is_active_in` on a transfer
 alone.
 
@@ -81,8 +74,8 @@ alone.
 The ISS/Compara cluster — regulation of glycolysis, fatty acid biosynthesis,
 response to insulin, ROS metabolism, megakaryocyte differentiation — comes from mouse
 work and is documented by UniProt
-[file:human/EIF6/EIF6-uniprot.txt "In tissues responsive to insulin, controls fatty acid synthesis and glycolysis by exerting translational control of adipogenic transcription factors such as CEBPB, CEBPD and ATF4"] and
-[file:human/EIF6/EIF6-uniprot.txt "Required for ROS-dependent megakaryocyte maturation and platelets formation"]. These are consequences of
+[source: file:human/EIF6/EIF6-uniprot.txt "In tissues responsive to insulin, controls fatty acid synthesis and glycolysis by exerting translational control of adipogenic transcription factors such as CEBPB, CEBPD and ATF4"] and
+[source: file:human/EIF6/EIF6-uniprot.txt "Required for ROS-dependent megakaryocyte maturation and platelets formation"]. These are consequences of
 changing how much joining-competent 60S is available, so all are
 `KEEP_AS_NON_CORE` and none is in `core_functions`.
 

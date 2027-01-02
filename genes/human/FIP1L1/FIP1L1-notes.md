@@ -1,0 +1,15 @@
+# Human FIP1L1
+
+The long hFip1 protein recruits poly(A) polymerase to U-rich pre-mRNA. Antisera detected endogenous protein in CPSF purified from HeLa nuclear extract. Isolated hFip1 stimulated PAP on suitable RNA substrates. The C-terminal truncation lost this activity. In the later structural study, a fragment of isoform 4 bound the fourth and fifth zinc fingers of CPSF30. That isoform lacks the long protein’s RNA-binding extension. [Kaufmann et al.](https://pubmed.ncbi.nlm.nih.gov/14749727/) · [Muckenfuss et al.](https://pubmed.ncbi.nlm.nih.gov/36073787/)
+
+The two interactome-capture experiments resolve an mRNA substrate class. The gene-specific recombinant experiments resolve sequence-dependent recruitment. Other human IDAs for the exact GO:0160134 adaptor term include SRSF3 (PMID:32440474), ZFP36 (PMID:12748283) and RC3H1 (PMID:28165457). The GO-CAM index contained no Q6UN15 activity. [QuickGO annotations](https://www.ebi.ac.uk/QuickGO/annotations?goId=GO%3A0160134&taxonId=9606)
+
+For histone transcripts, the biochemical distinction is between association and participation. FlyBase ties its IMP to a fly RNAi reporter. Mammalian U7 cleaves a histone substrate without mPSF. Substoichiometric native association leaves a possible regulatory role in vivo. [Wagner et al.](https://pubmed.ncbi.nlm.nih.gov/18042462/) · [Yang et al.](https://pubmed.ncbi.nlm.nih.gov/32554553/)
+
+Both cytosolic Reactome events refer to fusion proteins. Their input sets are traced in the source records. Oxidative stress can redistribute endogenous Fip1 to the cytoplasm, a different observation from the subcellular location of the fusion kinases. HPA grades nucleoplasmic localization Enhanced. [Cools et al.](https://pubmed.ncbi.nlm.nih.gov/12660384/) · [Kiefer et al.](https://pubmed.ncbi.nlm.nih.gov/19224921/)
+
+Primary literature searches used FIP1L1, hFip1, Fip1p, CPSF, PAP, stem-loop processing and the fusion name. The Perplexity provider was unavailable.
+
+QuickGO lists GO:0180010 as a direct is_a child of GO:0031124. Fission yeast Pta1 carries the child by inference from CPF membership, and human XRN2 carries it from Reactome. The human FIP1L1 IDA measures 3′ cleavage by reconstituted CPSF. Testing the narrower claim would require a readout that links processing to RNA polymerase II termination. [QuickGO parentage](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0180010/paths/GO:0031124?relations=is_a) · [Boreikaitė et al.](https://pubmed.ncbi.nlm.nih.gov/35177536/)
+
+A literature search for FIP1L1 and alternative polyadenylation (GO:0110104) found direct human perturbation evidence. In acute myeloid leukemia, FIP1L1 knockdown reversed the overall shift in poly(A)-site use and lengthened the AML1-ETO 3′ UTR in t(8;21) cells. This establishes a role in site choice at the gene level. The knockdown does not distinguish the long RNA-binding isoform from the shorter forms. The CFIm study mapped Fip1 contacts with CFIm68 and CFIm59 and cited earlier Fip1 depletion experiments for the shift toward distal sites. [Davis et al.](https://pubmed.ncbi.nlm.nih.gov/34482400/) · [Zhu et al.](https://pubmed.ncbi.nlm.nih.gov/29276085/)

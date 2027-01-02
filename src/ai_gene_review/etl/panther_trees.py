@@ -21,6 +21,7 @@ from typing import Any
 
 import requests
 
+from ai_gene_review.atomic_write import replace_file
 from ai_gene_review.etl.panther_families import PANTHER_API_ROOT, PANTHER_RELEASE, same_release
 
 TREE_URL = f"{PANTHER_API_ROOT}/treeinfo"
@@ -144,8 +145,7 @@ def load_family(family: str, cache_dir: Path = DEFAULT_CACHE) -> dict[str, Any] 
                     )
                     return None
                 data = compact_tree(payload)
-                with gzip.open(path, "wt") as fh:
-                    json.dump(data, fh)
+                replace_file(path, gzip.compress(json.dumps(data).encode("utf-8")))
                 return data
         except (requests.RequestException, ValueError, KeyError) as e:
             print(f"{family}: {e}", file=sys.stderr)

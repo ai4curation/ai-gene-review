@@ -12,9 +12,9 @@ and the cached publications in `publications/`, most of which are abstract-only.
 ## Function
 
 - MoaD2-MoaE2 heterotetramer with a central MoaE dimer
-  [PMID:15709772 "consists of two MoaE subunits and two MoaD subunits in a heterotetrameric structure with the two MoaE subunits forming a central dimer"].
+  [source: PMID:15709772 "consists of two MoaE subunits and two MoaD subunits in a heterotetrameric structure with the two MoaE subunits forming a central dimer"].
 - Precursor Z binds at the MoaE dimer interface next to the MoaD C terminus
-  [PMID:18092812 "precursor Z is bound by strictly conserved residues in a pocket at the MoaE dimer interface"].
+  [source: PMID:18092812 "precursor Z is bound by strictly conserved residues in a pocket at the MoaE dimer interface"].
 - UniProt CATALYTIC ACTIVITY is tied to PubMed:12571226 (not cached); K119A abolishes activity.
 
 ## Curation decisions

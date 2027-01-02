@@ -5,9 +5,8 @@ directional helicase assignment. A direct P. putida deletion study found
 elevated mutation frequencies but also reported that "NER or MMR pathways are
 not completely abolished in UvrD-deficient P. putida" [PMID:30292721].
 The positive mutant evidence is the elevated-mutation and DNA-damage-survival
-phenotype [PMID:30292721 "UvrD helicase is essential to prevent the emergence
-of mutations"]; a P. aeruginosa uvrD allele independently showed defective
-mismatch repair [PMID:11952911 "showing defective mismatch repair activity."].
+phenotype [source: PMID:30292721 "UvrD helicase is essential to prevent the emergence of mutations"]; a P. aeruginosa uvrD allele independently showed defective
+mismatch repair [source: PMID:11952911 "showing defective mismatch repair activity."].
 
 Mismatch repair and nucleotide-excision repair were therefore added as direct
 IMP-supported processes, with wording that preserves the observed redundancy.
@@ -36,12 +35,9 @@ with the E. coli UvrD review (P03018):
 - Recombinational repair (TreeGrafter, from PTN000116141) changed from
   KEEP_AS_NON_CORE to MARK_AS_OVER_ANNOTATED: the PAINT node is seeded by RecB,
   Srs2 and Fbh1, while UvrD-subfamily helicases act mainly as anti-recombinases
-  [PMID:16135232 "UvrD acts by removing RecA or a RecA-made structure, allowing
-  replication fork reversal."].
+  [source: PMID:16135232 "UvrD acts by removing RecA or a RecA-made structure, allowing replication fork reversal."].
 - Identical protein binding (ARBA) modified to protein homodimerization activity
-  [PMID:12527299 "two UvrD monomers must bind the DNA substrate in order to form
-  a complex that is able to unwind short DNA substrates in vitro."].
+  [source: PMID:12527299 "two UvrD monomers must bind the DNA substrate in order to form a complex that is able to unwind short DNA substrates in vitro."].
 - P. aeruginosa evidence refined: the ATP-site uvrD allele is MMR-defective but
-  NER-proficient [PMID:11952911 "Interestingly, cells carrying this mutant allele
-  exhibited a fully active UvrABC-mediated excision repair."], so it supports
+  NER-proficient [source: PMID:11952911 "Interestingly, cells carrying this mutant allele exhibited a fully active UvrABC-mediated excision repair."], so it supports
   only the MMR row.

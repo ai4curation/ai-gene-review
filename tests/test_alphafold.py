@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 
 import pytest
+import requests
 import yaml
 from typer.testing import CliRunner
 
@@ -25,21 +26,33 @@ from ai_gene_review.alphafold.features import (
     mean_plddt,
     ordered_spans,
     parse_pdb_confidence,
+    parse_pdb_geometry,
 )
 from ai_gene_review.alphafold.models import (
     AlphafoldEntry,
     ConfidenceBand,
+    DisulfideVerdict,
     RegionVerdict,
     StructureConfidence,
 )
 from ai_gene_review.alphafold.review import (
+    REVIEW_FEATURE_TYPES,
     build_report,
     classify_region,
+    disulfide_placement,
     feature_confidence,
+    report_for_accession,
     report_for_gene,
     report_to_dict,
 )
+from ai_gene_review.alphafold.targets import (
+    ReviewTarget,
+    is_accession,
+    resolve_target,
+)
+from ai_gene_review import uniprot_http
 from ai_gene_review.sequence_read.core import Feature, ProteinRecord, read_uniprot
+from tests.frozen_repo import FROZEN_REPO
 
 THREE_LETTER = {
     "M": "MET",
@@ -74,6 +87,34 @@ def pdb_text(sequence: str, plddt: list[float], chain: str = "A") -> str:
     return "\n".join(lines) + "\n"
 
 
+Coordinate = tuple[float, float, float]
+
+
+def pdb_coords(
+    residues: list[tuple[str, float, Coordinate, Coordinate | None]],
+    chain: str = "A",
+) -> str:
+    """An AFDB-shaped PDB with explicit coordinates: one Cα, plus Sγ for a cysteine.
+
+    `pdb_text` puts every Cα on a line 1 Å apart and writes no side chains, which
+    is what the confidence checks need and the disulfide checks cannot use.
+    """
+    lines = []
+    serial = 1
+    for index, (residue, score, ca, sg) in enumerate(residues, start=1):
+        atoms = [("CA", ca)] + ([("SG", sg)] if sg is not None else [])
+        for name, (x, y, z) in atoms:
+            lines.append(
+                f"ATOM  {serial:>5}  {name:<3}"
+                f" {THREE_LETTER[residue]:>3} {chain}{index:>4} "
+                f"   {x:>8.3f}{y:>8.3f}{z:>8.3f}"
+                f"{1.0:>6.2f}{score:>6.2f}"
+                f"          {name[0]:>2}"
+            )
+            serial += 1
+    return "\n".join(lines) + "\nTER\nEND\n"
+
+
 def test_parse_pdb_confidence_reads_plddt_and_sequence():
     conf = parse_pdb_confidence(pdb_text("MKTA", [95.0, 93.5, 20.0, 18.25]), "P00001")
     assert conf.sequence == "MKTA"
@@ -91,7 +132,11 @@ def test_parse_pdb_confidence_ignores_other_chains():
 def test_parse_pdb_confidence_rejects_a_gap_in_numbering():
     text = pdb_text("MKTA", [90.0] * 4)
     # Drop residue 2 entirely, leaving 1, 3, 4.
-    kept = [line for line in text.splitlines() if not line.startswith("ATOM") or line[22:26].strip() != "2"]
+    kept = [
+        line
+        for line in text.splitlines()
+        if not line.startswith("ATOM") or line[22:26].strip() != "2"
+    ]
     with pytest.raises(ValueError, match="not contiguous"):
         parse_pdb_confidence("\n".join(kept), "P00001")
 
@@ -254,16 +299,78 @@ def test_a_longer_record_that_is_not_a_prefix_is_a_version_mismatch():
     assert not any("fragments long proteins" in caveat for caveat in report.caveats)
 
 
-def test_report_warns_about_cleaved_segments():
+@pytest.mark.parametrize("feature_type", ["SIGNAL", "TRANSIT", "PROPEP"])
+def test_report_warns_about_cleaved_segments(feature_type):
+    """Including a C-terminal propeptide: ART3's GPI-anchor signal is one."""
     conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
-    report = build_report(record("MKTA", [Feature("SIGNAL", 1, 2)]), conf, gene="X")
-    assert any("Cleaved N-terminal segments" in caveat for caveat in report.caveats)
+    report = build_report(record("MKTA", [Feature(feature_type, 3, 4)]), conf, gene="X")
+    assert any("Cleaved segments" in caveat for caveat in report.caveats)
 
 
 def test_report_always_carries_the_standing_caveat():
     conf = StructureConfidence("P00001", (90.0,) * 4, "MKTA")
     report = build_report(record("MKTA", []), conf)
     assert "pLDDT is the model's confidence" in report.caveats[0]
+
+
+def test_a_feature_spanning_the_whole_model_is_not_placed():
+    """Its mean pLDDT is the report's own, so the row would only repeat it.
+
+    UniProt annotates whole-protein features freely -- `CHAIN 1..N` on every
+    single-chain entry, and interaction `REGION`s that cover most of a scaffold --
+    and averaging pLDDT over all of them says nothing about any part.
+    """
+    conf = StructureConfidence("P00001", (95.0, 93.0, 20.0, 18.0), "MKTA")
+    rec = record(
+        "MKTA",
+        [
+            Feature("CHAIN", 1, 4, note="Whole product"),
+            Feature("REGION", 1, 2, note="Interaction with X"),
+        ],
+    )
+    rows = feature_confidence(rec, conf)
+    assert [(r.feature_type, r.start, r.end) for r in rows] == [("REGION", 1, 2)]
+
+
+def test_a_propeptide_and_its_mature_chain_are_placed_separately():
+    """A cleaved pro-region models poorly while the mature chain need not.
+
+    Reporting only the model-wide mean for a secreted pro-protein hides that
+    split, which is why both feature types are placed.
+    """
+    conf = StructureConfidence("P00001", (20.0, 18.0, 95.0, 93.0), "MKTA")
+    rec = record("MKTA", [Feature("PROPEP", 1, 2), Feature("CHAIN", 3, 4)])
+    rows = feature_confidence(rec, conf)
+    assert [(r.feature_type, r.verdict.value) for r in rows] == [
+        ("PROPEP", "likely_disordered"),
+        ("CHAIN", "well_ordered"),
+    ]
+
+
+def test_report_warns_when_the_entry_is_not_evidence_at_protein_level():
+    """AFDB models conceptual ORFs too, and a confident one is not a protein.
+
+    The case this came from is ATP6AP1L, a transcribed unitary pseudogene whose
+    224-residue conceptual sequence carries a pLDDT-95 transmembrane helix.
+    """
+    conf = StructureConfidence("P00001", (95.0,) * 4, "MKTA")
+    rec = record("MKTA", [])
+    rec.protein_existence = 2
+    report = build_report(rec, conf, gene="X")
+    assert any("evidence at transcript level" in caveat for caveat in report.caveats)
+
+
+def test_report_does_not_warn_about_existence_for_a_protein_level_entry():
+    conf = StructureConfidence("P00001", (95.0,) * 4, "MKTA")
+    rec = record("MKTA", [])
+    rec.protein_existence = 1
+    report = build_report(rec, conf, gene="X")
+    marker = "records this entry as PE"
+    assert not any(marker in caveat for caveat in report.caveats)
+    # The negative above is only meaningful if the marker is the wording a
+    # non-protein-level entry actually emits.
+    rec.protein_existence = 3
+    assert any(marker in caveat for caveat in build_report(rec, conf, gene="X").caveats)
 
 
 def test_report_to_dict_is_yaml_friendly():
@@ -292,6 +399,265 @@ def test_report_to_dict_is_yaml_friendly():
         "note": "Phosphatase",
     }
     # json round-trips only plain data, so this fails on a stray dataclass or enum.
+    json.dumps(data)
+
+
+# -- Disulfide pairings: the one check read from coordinates, not confidence -----
+
+
+def cys_pair_model(
+    sg_gap: float | None, plddt: float = 95.0, ca_gap: float = 5.5
+) -> str:
+    """A five-residue model with cysteines at 2 and 5, their Sγ `sg_gap` Å apart.
+
+    Sγ is left off both cysteines when `sg_gap` is None, which is the model file
+    the Cα-Cα fallback has to cope with.
+    """
+    return pdb_coords(
+        [
+            ("M", plddt, (0.0, 0.0, 0.0), None),
+            (
+                "C",
+                plddt,
+                (10.0, 0.0, 0.0),
+                None if sg_gap is None else (11.0, 0.0, 0.0),
+            ),
+            ("K", plddt, (0.0, 10.0, 0.0), None),
+            ("K", plddt, (0.0, 20.0, 0.0), None),
+            (
+                "C",
+                plddt,
+                (10.0 + ca_gap, 0.0, 0.0),
+                None if sg_gap is None else (11.0 + sg_gap, 0.0, 0.0),
+            ),
+        ]
+    )
+
+
+def placed(
+    sg_gap: float | None,
+    *,
+    plddt: float = 95.0,
+    ca_gap: float = 5.5,
+    features: list[Feature] | None = None,
+    sequence: str = "MCKKC",
+    model: str | None = None,
+):
+    """Every DISULFID row for a model built to order."""
+    text = model if model is not None else cys_pair_model(sg_gap, plddt, ca_gap)
+    return disulfide_placement(
+        record(
+            sequence, features if features is not None else [Feature("DISULFID", 2, 5)]
+        ),
+        parse_pdb_geometry(text, "P00001"),
+        parse_pdb_confidence(text, "P00001"),
+    )
+
+
+def test_parse_pdb_geometry_keeps_ca_for_all_and_sg_for_cysteines():
+    geometry = parse_pdb_geometry(cys_pair_model(2.04), "P00001")
+    assert geometry.length == 5
+    assert geometry.cysteines() == [2, 5]
+    assert geometry.at(1).sg is None
+    assert geometry.at(3).residue == "K"
+    assert geometry.at(99) is None
+
+
+def test_parse_pdb_geometry_rejects_a_residue_with_no_ca():
+    text = cys_pair_model(2.04)
+    kept = [
+        line
+        for line in text.splitlines()
+        if not (line.startswith("ATOM") and line[22:26].strip() == "3")
+    ]
+    with pytest.raises(ValueError, match="not contiguous"):
+        parse_pdb_geometry("\n".join(kept), "P00001")
+
+
+def test_a_pairing_the_model_forms_is_bonded():
+    row = placed(2.04)[0]
+    assert (row.first, row.second) == (2, 5)
+    assert row.verdict is DisulfideVerdict.BONDED
+    assert row.sg_distance == 2.04
+    assert row.ca_distance == 5.5
+    assert row.min_plddt == 95.0
+    assert "forms this bond" in row.comment
+
+
+def test_sulfurs_short_of_bonding_distance_are_adjacent():
+    """A reduced pair: facing each other, bond not drawn."""
+    row = placed(3.6)[0]
+    assert row.verdict is DisulfideVerdict.ADJACENT
+    assert "not at bonding distance" in row.comment
+
+
+def test_a_pairing_the_model_does_not_form_is_separated():
+    row = placed(12.0, ca_gap=14.0)[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert row.sg_distance == 12.0
+    assert "confidently modelled" in row.comment
+
+
+def test_a_separated_pairing_in_a_low_confidence_region_is_not_pressed():
+    """The same geometry says nothing where the model is unsure of it."""
+    row = placed(12.0, plddt=30.0, ca_gap=14.0)[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert "says little" in row.comment
+
+
+def test_an_alternate_connectivity_is_not_pressed_when_the_model_picks_another():
+    """UniProt's `/note="Alternate"` rows are mutually exclusive by construction.
+
+    ENDOU is the case: six of its fourteen pairings are alternates, and all six
+    read `separated` against whichever connectivity the model actually formed.
+    """
+    row = placed(
+        12.0, ca_gap=14.0, features=[Feature("DISULFID", 2, 5, note="Alternate")]
+    )[0]
+    assert row.verdict is DisulfideVerdict.SEPARATED
+    assert row.alternate is True
+    assert "is not a discrepancy" in row.comment
+    assert "worth reading" not in row.comment
+
+
+def test_an_alternate_pairing_is_left_out_of_the_unformed_caveat():
+    text = cys_pair_model(12.0, ca_gap=14.0)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5, note="Alternate")]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    assert report.disulfide_placement[0].verdict is DisulfideVerdict.SEPARATED
+    assert not any("does not form" in c for c in report.caveats)
+
+
+def test_an_interchain_annotation_reports_whether_the_model_leaves_it_free():
+    """UniProt writes an interchain bond as one position; a monomer has no partner."""
+    row = placed(2.04, features=[Feature("DISULFID", 2, 2, note="Interchain")])[0]
+    assert row.verdict is DisulfideVerdict.UNPAIRED
+    assert row.interchain and row.second is None
+    assert (row.nearest_cysteine, row.nearest_sg_distance) == (5, 2.04)
+    assert row.note == "Interchain"
+    # Here the nearest cysteine is at bonding distance, so the monomer pairs it.
+    assert "bonds it to Cys5" in row.comment
+
+
+def test_an_interchain_cysteine_the_model_leaves_free_says_so():
+    row = placed(9.0, ca_gap=11.0, features=[Feature("DISULFID", 2, 2)])[0]
+    assert row.nearest_sg_distance == 9.0
+    assert "leaves this one free" in row.comment
+
+
+def test_a_pairing_outside_the_model_is_out_of_range():
+    row = placed(2.04, features=[Feature("DISULFID", 2, 99)])[0]
+    assert row.verdict is DisulfideVerdict.OUT_OF_RANGE
+    assert row.sg_distance is None and row.ca_distance is None
+
+
+def test_a_pairing_whose_positions_are_not_cysteines_is_not_placed():
+    """The model is built on another sequence version, so nothing lines up."""
+    model = pdb_coords(
+        [
+            (residue, 95.0, (float(i), 0.0, 0.0), None)
+            for i, residue in enumerate("MKKKA", start=1)
+        ]
+    )
+    row = placed(None, model=model, sequence="MCKKC")[0]
+    assert row.verdict is DisulfideVerdict.NOT_A_CYSTEINE
+    assert "K2" in row.comment and "A5" in row.comment
+
+
+@pytest.mark.parametrize(
+    "ca_gap,verdict",
+    [(5.5, DisulfideVerdict.ADJACENT), (14.0, DisulfideVerdict.SEPARATED)],
+)
+def test_without_sg_atoms_the_call_falls_back_to_ca_distance(ca_gap, verdict):
+    """And never claims a bond: the bond itself is not in the file."""
+    row = placed(None, ca_gap=ca_gap)[0]
+    assert row.verdict is verdict
+    assert row.sg_distance is None
+    assert row.ca_distance == ca_gap
+    assert "no Sγ atom" in row.comment
+
+
+def test_disulfid_is_not_placed_as_a_confidence_feature():
+    """Its span is the loop between the cysteines, whose mean pLDDT says nothing."""
+    assert "DISULFID" not in REVIEW_FEATURE_TYPES
+    text = cys_pair_model(2.04)
+    rows = feature_confidence(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+    )
+    assert rows == []
+
+
+def test_build_report_carries_the_pairings_and_the_disulfide_caveat():
+    text = cys_pair_model(2.04)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    assert [row.verdict for row in report.disulfide_placement] == [
+        DisulfideVerdict.BONDED
+    ]
+    assert any("weakest kind of corroboration" in c for c in report.caveats)
+    assert not any("does not form" in c for c in report.caveats)
+
+
+def test_build_report_without_geometry_reports_no_pairings():
+    """Confidence alone cannot judge a pairing, so the section stays empty."""
+    text = cys_pair_model(2.04)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        gene="X",
+    )
+    assert report.disulfide_placement == []
+    assert not any("weakest kind of corroboration" in c for c in report.caveats)
+
+
+def test_build_report_caveats_an_unformed_pairing_the_model_is_sure_of():
+    text = cys_pair_model(12.0, ca_gap=14.0)
+    report = build_report(
+        record("MCKKC", [Feature("DISULFID", 2, 5)]),
+        parse_pdb_confidence(text, "P00001"),
+        geometry=parse_pdb_geometry(text, "P00001"),
+        gene="X",
+    )
+    caveat = [c for c in report.caveats if "does not form" in c]
+    assert len(caveat) == 1
+    assert "2..5" in caveat[0]
+
+
+def test_report_to_dict_emits_the_pairings():
+    text = cys_pair_model(2.04)
+    data = report_to_dict(
+        build_report(
+            record(
+                "MCKKC",
+                [
+                    Feature("DISULFID", 2, 5, evidence="ECO:0000269|PubMed:1"),
+                    Feature("DISULFID", 5, 5, note="Interchain"),
+                ],
+            ),
+            parse_pdb_confidence(text, "P00001"),
+            geometry=parse_pdb_geometry(text, "P00001"),
+        )
+    )
+    bonded, interchain = data["disulfide_placement"]
+    assert bonded["first"] == 2 and bonded["second"] == 5
+    assert bonded["verdict"] == "bonded"
+    assert bonded["sg_distance"] == 2.04
+    assert bonded["evidence"] == "ECO:0000269|PubMed:1"
+    assert "interchain" not in bonded
+    # The one-sided row carries no pair distance, and says what it has instead.
+    assert interchain["interchain"] is True and "second" not in interchain
+    assert interchain["verdict"] == "unpaired"
+    assert interchain["nearest_cysteine"] == 2
+    assert "sg_distance" not in interchain
     json.dumps(data)
 
 
@@ -417,6 +783,27 @@ SQ   SEQUENCE   6 AA;  600 MW;  0000000000000000 CRC64;
 """
 
 
+def fake_uniprot_response(text: str, calls: list[str] | None = None, status: int = 200):
+    """A stand-in for ``uniprot_http.requests_get`` returning fixed flat-file text."""
+
+    class _Response:
+        status_code = status
+
+        def __init__(self, body: str) -> None:
+            self.text = body
+
+        def raise_for_status(self) -> None:
+            if status >= 400:
+                raise AssertionError(f"unexpected raise_for_status on {status}")
+
+    def _get(url: str, **_: object) -> _Response:
+        if calls is not None:
+            calls.append(url)
+        return _Response(text)
+
+    return _get
+
+
 @pytest.fixture
 def gene_folder(tmp_path) -> tuple[Path, Path]:
     """A genes root holding one gene's UniProt record, plus a warm AFDB cache."""
@@ -448,7 +835,9 @@ def test_report_for_gene_reads_the_gene_folder(gene_folder):
         "human",
     )
     assert report.modelled_length == 6
-    assert [(row.feature_type, row.verdict.value) for row in report.feature_confidence] == [
+    assert [
+        (row.feature_type, row.verdict.value) for row in report.feature_confidence
+    ] == [
         ("ACT_SITE", "well_ordered"),
         ("DOMAIN", "well_ordered"),
     ]
@@ -541,6 +930,206 @@ def test_fetch_command_caches_the_model(gene_folder, tmp_path, monkeypatch):
     assert afdb.model_path("P00001", cache_dir).is_file()
 
 
+# -- A bare accession: the rule-review form, with no folder under `genes/` -------
+
+
+@pytest.mark.parametrize(
+    "value,expected",
+    [
+        ("P60484", True),  # the classic [OPQ] form
+        ("Q09666", True),
+        ("A0A0B4J2F0", True),  # the 10-character form
+        ("A2BC19", True),
+        ("PTEN", False),  # a gene symbol
+        ("human", False),  # an organism folder
+        ("P60484-2", False),  # an isoform
+        ("p60484", False),  # UniProt accessions are upper case
+        ("", False),
+    ],
+)
+def test_is_accession_follows_the_uniprot_pattern(value, expected):
+    assert is_accession(value) is expected
+
+
+def test_resolve_target_reads_a_gene_folder_or_a_bare_accession(gene_folder):
+    genes_root, _ = gene_folder
+    assert resolve_target("P00001") == ReviewTarget(accession="P00001")
+    assert resolve_target("human", "TEST", genes_root) == ReviewTarget(
+        accession="P00001", gene="TEST", organism="human"
+    )
+
+
+def test_resolve_target_rejects_one_argument_that_is_not_an_accession():
+    with pytest.raises(ValueError, match="neither a UniProt accession"):
+        resolve_target("human")
+
+
+def test_resolve_target_names_the_canonical_accession_for_an_isoform():
+    # AFDB keys on the canonical accession; an isoform suffix is a different
+    # mistake from forgetting the gene, so it gets its own message.
+    with pytest.raises(ValueError, match="pass 'P60484' rather than the isoform"):
+        resolve_target("P60484-2")
+
+
+def test_resolve_target_names_the_fetch_recipe_for_a_missing_folder(tmp_path):
+    with pytest.raises(FileNotFoundError, match="just fetch-gene human NOPE"):
+        resolve_target("human", "NOPE", tmp_path)
+
+
+@pytest.fixture
+def accession_cache(tmp_path) -> Path:
+    """An AFDB cache warm for P00001 with no gene folder anywhere."""
+    cache_dir = tmp_path / "afdb"
+    model = afdb.model_path("P00001", cache_dir)
+    model.parent.mkdir(parents=True, exist_ok=True)
+    model.write_text(
+        pdb_text("MKTACG", [95.0, 93.0, 92.0, 91.0, 20.0, 18.0]), encoding="utf-8"
+    )
+    afdb.prediction_path("P00001", cache_dir).write_text(
+        json.dumps(PAYLOAD), encoding="utf-8"
+    )
+    afdb.cached_uniprot_path("P00001", cache_dir).write_text(
+        UNIPROT_RECORD, encoding="utf-8"
+    )
+    return cache_dir
+
+
+def test_report_for_accession_places_features_without_a_gene_folder(accession_cache):
+    report = report_for_accession("P00001", cache_dir=accession_cache)
+    assert (report.accession, report.gene, report.organism) == ("P00001", None, None)
+    assert report.modelled_length == 6
+    assert [
+        (row.feature_type, row.verdict.value) for row in report.feature_confidence
+    ] == [("ACT_SITE", "well_ordered"), ("DOMAIN", "well_ordered")]
+    assert any("pLDDT is the model's confidence" in c for c in report.caveats)
+
+
+def test_report_for_accession_needs_the_cached_uniprot_record(accession_cache):
+    afdb.cached_uniprot_path("P00001", accession_cache).unlink()
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no cached UniProt record"):
+        report_for_accession("P00001", cache_dir=accession_cache)
+
+
+def test_report_for_accession_names_the_primary_accession_of_a_secondary_one(tmp_path):
+    # An older rule's member list can name an accession UniProt has since made
+    # secondary: the record caches under the name asked for, while the model is
+    # keyed on the entry's primary accession. Say which to use rather than
+    # reporting the model as uncached.
+    cache_dir = tmp_path / "afdb"
+    record = afdb.cached_uniprot_path("P99999", cache_dir)
+    record.parent.mkdir(parents=True, exist_ok=True)
+    record.write_text(UNIPROT_RECORD, encoding="utf-8")
+    with pytest.raises(afdb.AlphafoldUnavailable, match="P99999 is a secondary"):
+        report_for_accession("P99999", cache_dir=cache_dir)
+
+
+def test_report_command_accepts_a_bare_accession(accession_cache, tmp_path):
+    out = tmp_path / "P00001-afdb.yaml"
+    result = CliRunner().invoke(
+        alphafold_app,
+        [
+            "report",
+            "P00001",
+            "--cache-dir",
+            str(accession_cache),
+            "--output",
+            str(out),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    data = yaml.safe_load(out.read_text(encoding="utf-8"))
+    assert data["accession"] == "P00001"
+    assert data["gene"] is None
+    assert data["feature_confidence"][0]["feature_type"] == "ACT_SITE"
+
+
+def test_report_command_rejects_a_single_non_accession_argument(tmp_path):
+    result = CliRunner().invoke(
+        alphafold_app, ["report", "PTEN", "--cache-dir", str(tmp_path)]
+    )
+    assert result.exit_code != 0
+    assert "neither a UniProt accession" in result.output
+
+
+def test_fetch_command_caches_the_uniprot_record_for_an_accession(
+    tmp_path, monkeypatch
+):
+    cache_dir = tmp_path / "fresh"
+
+    def fake_get(url: str) -> str:
+        if url.startswith(afdb.PREDICTION_API.format(accession="")[:40]):
+            return json.dumps(PAYLOAD)
+        return pdb_text("MKTACG", [95.0] * 6)
+
+    monkeypatch.setattr(afdb, "_get", fake_get)
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response(UNIPROT_RECORD)
+    )
+    result = CliRunner().invoke(
+        alphafold_app, ["fetch", "P00001", "--cache-dir", str(cache_dir)]
+    )
+    assert result.exit_code == 0, result.output
+    assert afdb.model_path("P00001", cache_dir).is_file()
+    # Without the record there is nothing to place the features against, so the
+    # accession form has to cache it where the gene form reads the gene folder.
+    assert afdb.cached_uniprot_path("P00001", cache_dir).is_file()
+    report = report_for_accession("P00001", cache_dir=cache_dir)
+    assert report.accession == "P00001"
+
+
+def test_fetch_uniprot_record_reads_the_cache_on_the_second_call(tmp_path, monkeypatch):
+    calls: list[str] = []
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response(UNIPROT_RECORD, calls)
+    )
+    first = afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+    second = afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+    assert first == second
+    assert len(calls) == 1
+    assert read_uniprot(first).accession == "P00001"
+
+
+def test_fetch_uniprot_record_reports_an_unknown_accession(tmp_path, monkeypatch):
+    monkeypatch.setattr(
+        uniprot_http, "requests_get", fake_uniprot_response("", status=404)
+    )
+    with pytest.raises(afdb.AlphafoldUnavailable, match="no entry for P00001"):
+        afdb.fetch_uniprot_record("P00001", cache_dir=tmp_path)
+
+
+def test_fetch_command_reports_a_failed_request_as_a_one_liner(tmp_path, monkeypatch):
+    # Not a 404 but an exhausted retry: the accession form is looped over a
+    # rule's members, so this has to read as a message rather than a traceback.
+    def boom(url: str, **_: object):
+        raise requests.ConnectionError("connection reset")
+
+    monkeypatch.setattr(uniprot_http, "requests_get", boom)
+    result = CliRunner().invoke(
+        alphafold_app, ["fetch", "P00001", "--cache-dir", str(tmp_path / "cold")]
+    )
+    assert result.exit_code == 1
+    assert "P00001: request failed: connection reset" in result.output
+    assert "Traceback" not in result.output
+
+
+def test_cache_status_command_reports_the_record_for_an_accession(
+    accession_cache, tmp_path
+):
+    warm = CliRunner().invoke(
+        alphafold_app, ["cache-status", "P00001", "--cache-dir", str(accession_cache)]
+    )
+    assert warm.exit_code == 0
+    assert "model cached" in warm.output
+    assert "UniProt record cached" in warm.output
+
+    cold = CliRunner().invoke(
+        alphafold_app, ["cache-status", "P00001", "--cache-dir", str(tmp_path / "cold")]
+    )
+    assert cold.exit_code == 0
+    assert "model not cached" in cold.output
+    assert "UniProt record not cached" in cold.output
+
+
 @pytest.mark.integration
 def test_afdb_round_trip_for_pten(tmp_path):
     """The real AFDB contract: prediction payload, PDB columns, documented numbers.
@@ -554,7 +1143,7 @@ def test_afdb_round_trip_for_pten(tmp_path):
     assert entry.model_version is not None
 
     afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
-    record = read_uniprot(Path("genes/human/PTEN/PTEN-uniprot.txt"))
+    record = read_uniprot(FROZEN_REPO / "genes/human/PTEN/PTEN-uniprot.txt")
     confidence = afdb.load_confidence(accession, tmp_path)
     assert confidence.length == 403
     assert confidence.sequence == record.sequence
@@ -581,6 +1170,48 @@ def test_afdb_round_trip_for_pten(tmp_path):
 
 
 @pytest.mark.integration
+def test_disulfide_pairings_of_the_artn_cystine_knot(tmp_path):
+    """The real pairing case: a cystine knot plus an interchain bond.
+
+    ARTN (artemin) is the gene the pLDDT pilot named as the one a confidence-only
+    report could say nothing about. Asserts the numbers quoted in
+    `docs/alphafold.md`, so a change in how Sγ is read fails here rather than
+    against a synthetic file.
+    """
+    accession = "Q5T4W7"
+    entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
+    afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
+    record = read_uniprot(FROZEN_REPO / "genes/human/ARTN/ARTN-uniprot.txt")
+    report = build_report(
+        record,
+        afdb.load_confidence(accession, tmp_path),
+        geometry=afdb.load_geometry(accession, tmp_path),
+        entry=entry,
+        gene="ARTN",
+    )
+
+    rows = {(row.first, row.second): row for row in report.disulfide_placement}
+    # The three intrachain knot bonds, all formed at canonical geometry in a
+    # very-high-confidence region.
+    for pair in [(123, 188), (150, 216), (154, 218)]:
+        row = rows[pair]
+        assert row.verdict is DisulfideVerdict.BONDED
+        assert row.sg_distance == pytest.approx(2.04, abs=0.1)
+        assert row.ca_distance == pytest.approx(5.6, abs=0.5)
+        assert row.min_plddt > 90.0
+
+    # Cys187 is annotated as interchain, so a monomer model cannot form it; what
+    # it can show is that no intrachain partner takes its place.
+    interchain = rows[(187, None)]
+    assert interchain.verdict is DisulfideVerdict.UNPAIRED
+    assert interchain.nearest_sg_distance > 4.5
+    assert "leaves this one free" in interchain.comment
+
+    assert any("weakest kind of corroboration" in c for c in report.caveats)
+    assert not any("does not form" in c for c in report.caveats)
+
+
+@pytest.mark.integration
 def test_a_model_of_another_isoform_is_not_called_a_fragment(tmp_path):
     """AFDB serves Q09666 (AHNAK) as isoform 2, 149 aa against a 5,890 aa record.
 
@@ -591,7 +1222,7 @@ def test_a_model_of_another_isoform_is_not_called_a_fragment(tmp_path):
     accession = "Q09666"
     entry = afdb.fetch_prediction(accession, cache_dir=tmp_path)
     afdb.fetch_model(accession, cache_dir=tmp_path, entry=entry)
-    record = read_uniprot(Path("genes/human/AHNAK/AHNAK-uniprot.txt"))
+    record = read_uniprot(FROZEN_REPO / "genes/human/AHNAK/AHNAK-uniprot.txt")
     confidence = afdb.load_confidence(accession, tmp_path)
     assert confidence.length < len(record.sequence)
     assert not record.sequence.startswith(confidence.sequence)

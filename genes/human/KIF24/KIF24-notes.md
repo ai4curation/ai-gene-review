@@ -4,12 +4,12 @@
 - `just deep-research-falcon human KIF24` was run (first with the unavailable perplexity-lite fallback, then `--timeout 2400`). See the end of this file for the outcome. The review was written from cached primary literature.
 
 ## Key findings (with provenance)
-- Kinesin-13-like protein that binds CP110/CEP97 and localizes to mother centrioles [PMID:21620453 "Kif24 preferentially localizes to mother centrioles."]
-- Loss causes CP110 loss from mother centrioles and aberrant ciliation in cycling cells [PMID:21620453 "We found that loss of Kif24 leads to the disappearance of CP110 from mother centrioles, specifically in cycling cells able to form cilia."]
-- Binds and depolymerizes microtubules; remodels centriolar MTs specifically [PMID:21620453 "Kif24 is able to bind and depolymerize microtubules in vitro."]
-- NEK2 phosphorylation stimulates KIF24 and prevents cilium outgrowth in proliferating cells [PMID:26290419 "We show that Kif24, a microtubule depolymerizing kinesin, is phosphorylated by Nek2, which stimulates its activity and prevents the outgrowth of cilia in proliferating cells, independent of Aurora A and HDAC6."]
-- Intramolecular N/C-terminal interaction (autoinhibition) relieved by NEK2 [PMID:26290419 "Taken together with our observation that the amino- and carboxy-terminal regions of Kif24 can interact"]
-- Recruits MPHOSPH9, which recruits CP110-CEP97 [PMID:30375385 "Here we show that M-Phase Phosphoprotein 9 (MPP9) is recruited by Kinesin Family Member 24 (KIF24) to the distal end of mother centriole where it forms a ring-like structure and recruits CP110-CEP97 by directly binding CEP97."]
+- Kinesin-13-like protein that binds CP110/CEP97 and localizes to mother centrioles [source: PMID:21620453 "Kif24 preferentially localizes to mother centrioles."]
+- Loss causes CP110 loss from mother centrioles and aberrant ciliation in cycling cells [source: PMID:21620453 "We found that loss of Kif24 leads to the disappearance of CP110 from mother centrioles, specifically in cycling cells able to form cilia."]
+- Binds and depolymerizes microtubules; remodels centriolar MTs specifically [source: PMID:21620453 "Kif24 is able to bind and depolymerize microtubules in vitro."]
+- NEK2 phosphorylation stimulates KIF24 and prevents cilium outgrowth in proliferating cells [source: PMID:26290419 "We show that Kif24, a microtubule depolymerizing kinesin, is phosphorylated by Nek2, which stimulates its activity and prevents the outgrowth of cilia in proliferating cells, independent of Aurora A and HDAC6."]
+- Intramolecular N/C-terminal interaction (autoinhibition) relieved by NEK2 [source: PMID:26290419 "Taken together with our observation that the amino- and carboxy-terminal regions of Kif24 can interact"]
+- Recruits MPHOSPH9, which recruits CP110-CEP97 [source: PMID:30375385 "Here we show that M-Phase Phosphoprotein 9 (MPP9) is recruited by Kinesin Family Member 24 (KIF24) to the distal end of mother centriole where it forms a ring-like structure and recruits CP110-CEP97 by directly binding CEP97."]
 - UniProt notes KIF24 does not disassemble fully formed axonemes; so I did not propose a NEW cilium disassembly annotation (raised as a question instead).
 
 ## Curation decisions (summary)

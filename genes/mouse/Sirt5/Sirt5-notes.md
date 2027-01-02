@@ -30,23 +30,17 @@ human SIRT5 review's references.
 
 Mouse-experimental:
 - Desuccinylation in vivo: Sirt5 KO mice show CPS1 K1291 hypersuccinylation
-  without change in K1291 acetylation [PMID:22076378 "For Lys1291, succinylation
-  level increased dramatically in Sirt5 KO mice compared with the level in wt mice"];
+  without change in K1291 acetylation [source: PMID:22076378 "For Lys1291, succinylation level increased dramatically in Sirt5 KO mice compared with the level in wt mice"];
   global hypersuccinylation in KO MEFs and liver [PMID:23806337]; liver mitochondrial
   succinylome, HMGCS2 hypersuccinylation and decreased beta-hydroxybutyrate
   [PMID:24315375]; cardiac mitochondrial hypersuccinylation [PMID:26388266].
 - Deglutarylation in vivo: KO liver hyperglutarylation, CPS1 hyperglutarylation and
-  reduced CPS1 activity [PMID:24703693 "Hyperglutarylation was associated with reduced
-  hepatic CPS1 enzymatic activity in SIRT5KO mouse liver"].
+  reduced CPS1 activity [source: PMID:24703693 "Hyperglutarylation was associated with reduced hepatic CPS1 enzymatic activity in SIRT5KO mouse liver"].
 - Demalonylation: Peng et al. report demalonylation in vitro and in vivo
   [PMID:21908771, abstract-only in cache].
-- No effect on global acetylation: [PMID:23806337 "SIRT5 deficiency does not
-  significantly impact global Lys acetylation"]; [PMID:17923681 "no mitochondrial
-  hyperacetylation was detectable in mice lacking the two other mitochondrial
-  sirtuins, SIRT4 and SIRT5"].
+- No effect on global acetylation: [source: PMID:23806337 "SIRT5 deficiency does not significantly impact global Lys acetylation"]; [source: PMID:17923681 "no mitochondrial hyperacetylation was detectable in mice lacking the two other mitochondrial sirtuins, SIRT4 and SIRT5"].
 - Localization: mitochondrial matrix by mouse liver mitochondrial fractionation
-  [PMID:19410549 "These results all indicate that SIRT5 is a mitochondrial matrix
-  protein."]; substantial cytosolic and a very small nuclear pool in mouse liver
+  [source: PMID:19410549 "These results all indicate that SIRT5 is a mitochondrial matrix protein."]; substantial cytosolic and a very small nuclear pool in mouse liver
   [PMID:23806337].
 - Endogenous interaction with CPS1 in mouse liver mitochondrial matrix [PMID:19410549].
   The original deacetylation-of-CPS1 interpretation was superseded by Du et al. 2011.

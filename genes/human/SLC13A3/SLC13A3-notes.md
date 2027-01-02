@@ -12,54 +12,54 @@ citrate-preferring, liver/brain), and the sulfate transporters SLC13A1/SLC13A4; 
 is related to the *Drosophila* longevity gene *Indy* (I'm Not Dead Yet). NaDC3 is the
 *high-affinity* member for di- and tricarboxylates.
 
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:SIMILARITY "Belongs to the SLC13A/DASS transporter (TC 2.A.47) family"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Belongs to the SLC13A/DASS transporter (TC 2.A.47) family"] (CC:SIMILARITY)
 
 ## Molecular function: high-affinity Na+-coupled di/tricarboxylate symport
 
 Electrogenic Na+-coupled symporter: imports 4–6-carbon di- and tricarboxylates with a
 probable stoichiometry of 3 Na+ : 1 divalent dicarboxylate.
 
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:FUNCTION "High-affinity sodium-dicarboxylate cotransporter that accepts a range of substrates with 4-6 carbon atoms, such as the citric acid cycle intermediates succinate and alpha-ketoglutarate (2-oxoglutarate), as well as other compounds including N-acetyl-L-aspartate"]
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:FUNCTION "Transports the dicarboxylate into the cell with a probable stoichiometry of 3 Na(+) for 1 divalent dicarboxylate, rendering the process electrogenic"]
-[Reactome:R-HSA-433101 "Kinetic studies in human retinal pigment epithelial (HRPE) cells suggest three sodium ions co-transported with every divalent succinate"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "High-affinity sodium-dicarboxylate cotransporter that accepts a range of substrates with 4-6 carbon atoms, such as the citric acid cycle intermediates succinate and alpha-ketoglutarate (2-oxoglutarate), as well as other compounds including N-acetyl-L-aspartate"] (CC:FUNCTION)
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Transports the dicarboxylate into the cell with a probable stoichiometry of 3 Na(+) for 1 divalent dicarboxylate, rendering the process electrogenic"] (CC:FUNCTION)
+[source: Reactome:R-HSA-433101 "Kinetic studies in human retinal pigment epithelial (HRPE) cells suggest three sodium ions co-transported with every divalent succinate"]
 
 Substrates (UniProt catalytic-activity + kinetics): succinate (KM 25–112 uM), 2-oxoglutarate/
 alpha-ketoglutarate (KM 45–149 uM), N-acetyl-L-aspartate (KM 220 uM), glutarate (KM 40 uM),
 fumarate, malate, dimethylsuccinates, itaconate, and the low-affinity substrate glutathione
 (KM 1.65 mM). Citrate is transported in its divalent form only.
 
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:FUNCTION "Can transport citrate in a Na(+)-dependent manner, recognizing the divalent form of citrate rather than the trivalent form which is normally found in blood"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Can transport citrate in a Na(+)-dependent manner, recognizing the divalent form of citrate rather than the trivalent form which is normally found in blood"] (CC:FUNCTION)
 
 Cryo-EM structures (PDB 8UVC–8UVI) show a homodimer using an elevator-type mechanism; SNT
 motifs and a TXP motif form the substrate site.
 
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:SUBUNIT "Homodimer; the dimer shifts between outward and inward conformations to generate an elevator-type movement for substrate transport"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Homodimer; the dimer shifts between outward and inward conformations to generate an elevator-type movement for substrate transport"] (CC:SUBUNIT)
 
 Glutathione is a genuine but *low-affinity* substrate (secondary activity, not core):
-[PMID:24247155 "At -60 mV, GSH currents showed saturation kinetics with a KM of 1.65 mM"]
-[PMID:24247155 "The kinetic data show that NaDC3 is a low-affinity GSH transporter"]
+[source: PMID:24247155 "At -60 mV, GSH currents showed saturation kinetics with a KM of 1.65 mM"]
+[source: PMID:24247155 "The kinetic data show that NaDC3 is a low-affinity GSH transporter"]
 
 D-/L-2-hydroxyglutarate are NaDC3 substrates (relevant to organic acidurias), distinguishing
 NaDC3 from the citrate-preferring neuronal NaCT/SLC13A5:
-[PMID:21264516 "D- and L-2OHGA, but not 3OHGA, showed affinities to NaDC3, indicating that D- and L-2OHGA impair the uptake of dicarboxylates into astrocytes thereby possibly interfering with their feeding of tricarboxylic acid cycle intermediates to neurons"]
+[source: PMID:21264516 "D- and L-2OHGA, but not 3OHGA, showed affinities to NaDC3, indicating that D- and L-2OHGA impair the uptake of dicarboxylates into astrocytes thereby possibly interfering with their feeding of tricarboxylic acid cycle intermediates to neurons"]
 
 ## Localization: basolateral plasma membrane
 
 Multi-pass plasma-membrane protein; in kidney it is on the *basolateral* membrane of
 proximal tubule cells (step 1 of renal organic-anion secretion, upstream of OAT1-3).
 
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:SUBCELLULAR_LOCATION "Cell membrane"]
-[PMID:27053689 "NaDC3-related immunostaining was detected in the BLM of proximal tubules"]
-[Reactome:R-HSA-433101 "NaDC3 is expressed in the basolateral membrane of renal proximal tubular epithelial cells, sinusoidal membrane of hepatocytes, and brain synaptosomes"]
-[PMID:24247155 "hNaDC3 present at the basolateral membrane of proximal tubule cells mediates sodium-dependent GSH uptake"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Cell membrane"] (CC:SUBCELLULAR_LOCATION)
+[source: PMID:27053689 "NaDC3-related immunostaining was detected in the BLM of proximal tubules"]
+[source: Reactome:R-HSA-433101 "NaDC3 is expressed in the basolateral membrane of renal proximal tubular epithelial cells, sinusoidal membrane of hepatocytes, and brain synaptosomes"]
+[source: PMID:24247155 "hNaDC3 present at the basolateral membrane of proximal tubule cells mediates sodium-dependent GSH uptake"]
 
 Detected in urinary exosomes (shed membrane vesicles) by proteomics [PMID:19056867].
 
 ## Tissue expression and physiology
 
 Highest in kidney; also placenta, brain (astrocytes, choroid plexus), liver, pancreas.
-[file:human/SLC13A3/SLC13A3-uniprot.txt CC:TISSUE_SPECIFICITY "Expression is highest in kidney"]
-[PMID:30635937 "SLC13A3 is mainly expressed in kidney, in astrocytes, and in the choroid plexus"]
+[source: file:human/SLC13A3/SLC13A3-uniprot.txt "Expression is highest in kidney"] (CC:TISSUE_SPECIFICITY)
+[source: PMID:30635937 "SLC13A3 is mainly expressed in kidney, in astrocytes, and in the choroid plexus"]
 
 Supplies TCA-cycle intermediates (succinate, αKG) to cells; in brain, clears/handles NAA and
 dicarboxylates. In hepatocytes, imports itaconate to drive TFEB-dependent lysosomal biogenesis
@@ -70,7 +70,7 @@ in antibacterial innate immunity [PMID:39116875, from UniProt].
 Biallelic SLC13A3 variants cause ARLIAK (acute reversible leukoencephalopathy with increased
 urinary alpha-ketoglutarate; MIM:618384). Variants A254D and G548S abolish/severely reduce
 transport.
-[PMID:30635937 "the missense mutations caused a marked reduction in the capacity to transport αKG, succinate, and NAA"]
+[source: PMID:30635937 "the missense mutations caused a marked reduction in the capacity to transport αKG, succinate, and NAA"]
 
 ## Curation decisions summary
 

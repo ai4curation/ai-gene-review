@@ -15,25 +15,18 @@ HCO3- cotransporters. Its actual transported substrate(s) have been reported
 differently by different groups:
 
 1. **Na+-coupled borate cotransporter** (original model, Park/Muallem 2004).
-   [PMID:15525507 "in the presence of borate, NaBC1 functions as an electrogenic,
-   voltage-regulated, Na(+)-coupled B(OH)(4)(-) transporter"; "In the absence of
-   borate, NaBC1 conducts Na(+) and OH(-) (H(+))"]. This is the basis for the
+   [source: PMID:15525507 "in the presence of borate, NaBC1 functions as an electrogenic, voltage-regulated, Na(+)-coupled B(OH)(4)(-) transporter"] [source: PMID:15525507 "In the absence of borate, NaBC1 conducts Na(+) and OH(-) (H(+))"]. This is the basis for the
    gene name NaBC1 and the Rhea catalytic-activity line in UniProt
    (tetrahydroxoborate + 2 Na+). The human borate activity has since been
    **disputed** by other groups.
-   [PMID:31273259 "Although plant SLC4A11 orthologs can transport borate, the
-   report that human SLC4A11 can, has been disputed"].
+   [source: PMID:31273259 "Although plant SLC4A11 orthologs can transport borate27, the report that human SLC4A11 can28, has been disputed21,22."].
 
 2. **Electrogenic water-flux permease** (Casey group, 2013). SLC4A11 facilitates
    osmotic water movement at ~half the unitary rate of AQP1, uncoupled from
    solute flux, Na+-independent, stilbene-disulfonate (DNDS/H2DIDS)-inhibitable,
    and abolished by the CHED mutant R109H (R125H in v2-M1 numbering).
-   [PMID:23813972 "SLC4A11-mediated water movement was: (i) similar to some AQPs
-   in rate; (ii) uncoupled from solute-flux; (iii) inhibited by stilbene
-   disulfonates (classical SLC4 inhibitors); (iv) inactivated in one CHED2 mutant
-   (R125H)"; "the function of SLC4A11 is to facilitate the movement of water
-   across the basolateral corneal endothelium"]. Reproduced in
-   [PMID:31273259] and [PMID:25007886 "rate of osmotically driven water flux"].
+   [source: PMID:23813972 "SLC4A11-mediated water movement was: (i) similar to some AQPs in rate; (ii) uncoupled from solute-flux; (iii) inhibited by stilbene disulfonates (classical SLC4 inhibitors); (iv) inactivated in one CHED2 mutant (R125H)"] [source: PMID:23813972 "the function of SLC4A11 is to facilitate the movement of water across the basolateral corneal endothelium"]. Reproduced in
+   [PMID:31273259] and [source: PMID:25007886 "rate of osmotically driven water flux"].
    Note: some authors argue the apparent "water flux" assay partly reflects
    H+/OH- flux; the two models are not fully independent.
 
@@ -41,14 +34,9 @@ differently by different groups:
    transporter** (Kurtz group, 2016). SLC4A11-B and -C move H+ equivalents both
    Na+-independently and Na+-coupled; in the presence of ammonia they run as an
    electrogenic NH3/H+ (NH3-Hn+) cotransporter.
-   [PMID:27581649 "SLC4A11-B and SLC4A11-C were shown to be multifunctional ion
-   transporters capable of transporting H+ equivalents in both a Na+-independent
-   and Na+-coupled mode"; "In the presence of ammonia, SLC4A11-B and SLC4A11-C
-   generated inward currents that were comparable in magnitude"].
+   [source: PMID:27581649 "SLC4A11-B and SLC4A11-C were shown to be multifunctional ion transporters capable of transporting H+ equivalents in both a Na+-independent and Na+-coupled mode"] [source: PMID:27581649 "In the presence of ammonia, SLC4A11-B and SLC4A11-C generated inward currents that were comparable in magnitude"].
    UniProt FUNCTION captures all of these modes
-   [file:human/SLC4A11/SLC4A11-uniprot.txt CC FUNCTION: "In the absence of
-   B(OH)4(-), acts as a Na(+)-coupled OH(-) or H(+) permeable channel"; "In the
-   presence of ammonia, acts as an electrogenic NH3/H(+) cotransporter"].
+   [source: file:human/SLC4A11/SLC4A11-uniprot.txt "In the absence of B(OH)4(-), acts as a Na(+)-coupled OH(-) or H(+) permeable channel"] (CC FUNCTION) [source: file:human/SLC4A11/SLC4A11-uniprot.txt "In the presence of ammonia, acts as an electrogenic NH3/H(+) cotransporter"].
 
 **It is NOT a classic bicarbonate/Cl- exchanger.** UniProt's FUNCTION field,
 despite family membership, lists borate, OH-/H+, water and NH3 — but NOT
@@ -113,9 +101,7 @@ bicarbonate transport as over-annotated for this divergent member.
   A2AJN7 (osteogenic commitment via integrin/BMPR1A synergy); By-similarity, non-core.
 
 ## Dimerization
-- Homodimer: cross-linking + nondenaturing gels [PMID:22072594 "Chemical
-  cross-linking and migration in nondenaturing gels showed that SLC4A11 exists as
-  a dimer"]. GO:0046983 protein dimerization activity — keep (non-core, structural).
+- Homodimer: cross-linking + nondenaturing gels [source: PMID:22072594 "Chemical cross-linking and migration in nondenaturing gels showed that SLC4A11 exists as a dimer"]. GO:0046983 protein dimerization activity — keep (non-core, structural).
 
 ## Structure
 - Cryo-EM structures 7X1G–7X1J (2.84–2.96 A), homodimer, 14 TM. AlphaFoldDB Q8NBS3.

@@ -22,14 +22,12 @@ No deep-research file was available; the search was done directly in PubMed.
 ## Key findings
 
 - E. coli genetics: queC (ybaX) restores Q to the Q-deficient strain B105 and is needed for a
-  step leading to preQ0 [PMID:16199558 "provided the first genetic evidence for the
-  involvement of QueC at a step leading to production of preQ0"].
+  step leading to preQ0 [source: PMID:16199558 "provided the first genetic evidence for the involvement of QueC at a step leading to production of preQ0"].
 - In vitro (B. subtilis QueC): ATP-dependent conversion of CDG to preQ0 with ammonia as the
-  nitrile nitrogen [PMID:19354300 "One can envision that QueC and ToyM catalyze an ATP-dependent
-  conversion of CDG to preQ0, with externally derived nitrogen to yield the nitrile group."];
+  nitrile nitrogen [source: PMID:19354300 "One can envision that QueC and ToyM catalyze an ATP-dependent conversion of CDG to preQ0, with externally derived nitrogen to yield the nitrile group."];
   "ATP (2 mM) was required for the QueC and ToyM."; QueC carries a structural zinc.
 - Geobacillus QueC: strict specificity for CDG; AMP and pyrophosphate are co-products
-  [PMID:26391327 "determined AMP and pyrophosphate as co-products of preQ0"].
+  [source: PMID:26391327 "determined AMP and pyrophosphate as co-products of preQ0"].
 - Step chemistry (RHEA:85175/85179/85183/85187: CDG adenylation, amide formation with NH4+,
   second adenylation, AMP elimination to nitrile): PMID:41993369 summarises the mechanism as
   "two consecutive ATP-dependent reactions via a 7-amido-7-deazaguanine (ADG) intermediate,

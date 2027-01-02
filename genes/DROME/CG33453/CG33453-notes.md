@@ -24,7 +24,7 @@ ProtNLM2 output was not opened or used. Sources: UniProt A0A0B4LFV5 and A1ZBI2 r
 
 - PANTHER PTHR20898 ("DAEDALUS ON 3-RELATED-RELATED"), subfamily SF0. UniProt 2026_03: 3090 entries, 2997 in Diptera, 1812 in Drosophilidae, 102 in D. melanogaster, 0 reviewed; 3086 are insects, plus four Aspergillus entries not examined. This is an insect-restricted family with a large dipteran expansion, and there is no vertebrate ortholog.
 - No IBA rows exist for CG33453, and there is no PAINT-curated function anywhere in the family.
-- The only experimentally studied member of SF0 is daedalus/CG33690 (Q4ABJ0). Wilson et al. 2020 [PMID:32502405 "No biological function has been suggested for dls, and the protein it encodes contains a conserved domain of unknown function (InterPro DUF1091)."]. Its diet-dependent climbing and activity phenotypes are organismal phenotypes of a distinct paralog and are not transferred. decima/CG34351 is in a different family (PTHR21029).
+- The only experimentally studied member of SF0 is daedalus/CG33690 (Q4ABJ0). Wilson et al. 2020 [source: PMID:32502405 "No biological function has been suggested for dls, and the protein it encodes contains a conserved domain of unknown function (InterPro DUF1091)."]. Its diet-dependent climbing and activity phenotypes are organismal phenotypes of a distinct paralog and are not transferred. decima/CG34351 is in a different family (PTHR21029).
 - The deep research's CheA/CheB chemosensory hypothesis rests on family-level expression of other CheA members and a weak, remote profile link to CheB (Torres-Oliva et al. 2016, GBE, doi:10.1093/gbe/evw108; no PMID in Europe PMC, not cached). It is recorded only as a hypothesis in suggested_questions and suggested_experiments.
 
 ### Annotation decisions

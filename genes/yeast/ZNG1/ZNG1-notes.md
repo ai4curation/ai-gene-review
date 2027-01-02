@@ -11,9 +11,7 @@ file for a record of uncited/incorrect material that was removed.
 ### Family placement
 - ZNG1 is a member of the **COG0523 / G3E subfamily of P-loop GTPases**, whose
   members couple nucleotide hydrolysis to metal delivery
-  [`ZNG1-deep-research-falcon.md`, "ZNG1-family proteins belong to the **G3E
-  subfamily of P-loop GTPases** (COG0523 family) whose members use nucleotide
-  hydrolysis to power metal delivery/insertions"].
+  [source: file:yeast/ZNG1/ZNG1-deep-research-falcon.md "ZNG1-family proteins belong to the **G3E subfamily of P-loop GTPases** (COG0523 family) whose members use nucleotide hydrolysis to power metal delivery/insertions"].
 - InterPro domain assignments for P53729 are CobW-like C-terminal
   (IPR036627/IPR011629), CobW/HypB/UreG nucleotide-binding (IPR003495), P-loop
   NTPase (IPR027417) and Zinc-regulated GTPase activator (IPR051316)
@@ -64,8 +62,7 @@ entries after folding duplicate `protein binding` WITH-entries into
 ## Experimental Evidence
 - The core experimental evidence for yeast Zng1p (GTP-dependent zinc transfer to
   apo-Map1p, GTP-hydrolysis dependence, Zn-deficiency growth/genetic-interaction
-  phenotypes) is PMID:35584675 [Pasquini et al., "Zng1 is a GTP-dependent zinc
-  transferase needed for activation of methionine aminopeptidase"], already cited
+  phenotypes) is PMID:35584675 [source: PMID:35584675 "Zng1 is a GTP-dependent zinc transferase needed for activation of methionine aminopeptidase"] (Pasquini et al), already cited
   throughout `ZNG1-ai-review.yaml`.
 - See Update 2026-09-02 below: four previously listed PMIDs in this section
   (31992591, 29695862, 23595998, 26369868) were checked against PubMed and found

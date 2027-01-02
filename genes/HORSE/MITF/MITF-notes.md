@@ -17,9 +17,9 @@ below and the curated human UniProt record (saved to `MITF-bioinformatics/human-
   human canonical O75030 (526 aa). K4FCY0 (419 aa) is the horse MITF-M(+) form; longer models carry the A/H/C-type N termini.
 - The horse cDNA fragment Q95MD1 used for the horse EMSA (PMID:22511888) is identical in the overlapping region and also lacks ACIFPT.
 - Consequence: bHLH-Zip, dimerization and C-terminal transactivation regions are intact; the Rag-binding N terminus is absent.
-  [PMID:9647758 "MITF-M mRNA is exclusively expressed in melanocytes and melanoma cells"]
-  [PMID:23401004 "MITF isoform 4 (also known as MITF-M) is expressed exclusively in melanocytes and melanoma cells"]
-  [PMID:23401004 "In contrast, no homology was observed between the N terminus of TFEB and MITF isoforms 4, 5, and 6 or TFEC."]
+  [source: PMID:9647758 "MITF-M mRNA is exclusively expressed in melanocytes and melanoma cells"]
+  [source: PMID:23401004 "MITF isoform 4 (also known as MITF-M) is expressed exclusively in melanocytes and melanoma cells"]
+  [source: PMID:23401004 "In contrast, no homology was observed between the N terminus of TFEB and MITF isoforms 4, 5, and 6 or TFEC."]
   So lysosomal-membrane recruitment by Rag GTPases (PMID:23401004) and the isoform-A Ser-5 mTORC1 phospho-degron (PMID:36608670) are not transferred to this product.
 
 ### Evolutionary grounding
@@ -32,10 +32,10 @@ below and the curated human UniProt record (saved to `MITF-bioinformatics/human-
 - PAINT did not propagate lysosome, osteoclast, mast-cell or RPE terms from the MITF/TFE members; treated as deliberate.
 
 ### Horse-specific evidence
-- [PMID:22511888 "We therefore sequenced the MITF gene and found a 10 bp insertion in the melanocyte-specific promoter."]
+- [source: PMID:22511888 "We therefore sequenced the MITF gene and found a 10 bp insertion in the melanocyte-specific promoter."]
   Splashed white (SW1) is a MITF-M promoter variant; SW3 is a frameshift (p.C280Sfs*20); macchiato is p.N310S in the basic region.
 - EMSA with recombinant horse MITF bHLH-Zip (Q95MD1 residues 112-207) on an M-box oligonucleotide: wild type binds, N310S reduced ~80%.
-  [PMID:22511888 "We analyzed the DNA binding properties of the mutant MITF in an electrophoretic mobility shift assay and found that DNA binding activity was reduced by about 80%"]
+  [source: PMID:22511888 "We analyzed the DNA binding properties of the mutant MITF in an electrophoretic mobility shift assay and found that DNA binding activity was reduced by about 80%"]
   This is direct horse evidence for sequence-specific DNA binding of the bHLH-Zip domain shared by F6ZKQ4.
 - The white-spotting phenotypes are organismal outcomes; they are consistent with, but not used as, evidence of process participation.
 

@@ -15,41 +15,22 @@ No deep-research provider was available; this is my own literature review
 ## Function
 
 - Bifunctional: cleaves the short basic leader peptide of type IV prepilin
-  and then N-methylates the new N-terminal Phe using SAM [PMID:8096341 "Here
-  we demonstrate that PilD, in addition to cleaving the amino-terminal leader
-  sequences of prepilin, also catalyzes N-methylation of the amino-terminal
-  phenylalanine of the mature pilin, using S-adenosyl-L-methionine as a methyl
-  donor"].
+  and then N-methylates the new N-terminal Phe using SAM [source: PMID:8096341 "Here we demonstrate that PilD, in addition to cleaving the amino-terminal leader sequences of prepilin, also catalyzes N-methylation of the amino-terminal phenylalanine of the mature pilin, using S-adenosyl-L-methionine as a methyl donor"].
 - The four conserved cytoplasmic Cys are needed for full peptidase and
-  methylase activity [PMID:8340405 "the 4 conserved cysteines in the
-  cytoplasmic domain are required for full peptidase activity in vivo and for
-  complete peptidase and methyltransferase activities in vitro"].
+  methylase activity [source: PMID:8340405 "the 4 conserved cysteines in the cytoplasmic domain are required for full peptidase activity in vivo and for complete peptidase and methyltransferase activities in vitro"].
 - Gly95/Lys96 substitutions separate methylation from cleavage; loss of
-  methylation does not prevent pilus assembly [PMID:9668097 "Absence of
-  N-methyltransferase activity did not appear to interfere with the ability of
-  P. aeruginosa to assemble functional pili"].
+  methylation does not prevent pilus assembly [source: PMID:9668097 "Absence of N-methyltransferase activity did not appear to interfere with the ability of P. aeruginosa to assemble functional pili"].
 - Purified PilD, made cell-free into liposomes, cleaves PilA and methylates
   mature pilin; it binds zinc, which is needed for methylation but not
-  cleavage [PMID:23255525 "Zinc is required for the N-terminal methylation of
-  the mature pilin, but not for signal peptide cleavage"].
+  cleavage [source: PMID:23255525 "Zinc is required for the N-terminal methylation of the mature pilin, but not for signal peptide cleavage"].
 - Type 4 prepilin peptidases are aspartic proteases with an invariant Asp
-  pair [PMID:10625704 "In this report we show that the TFPPs represent a
-  novel family of bilobed aspartate proteases that is unlike any other
-  protease"; "Corresponding aspartate residues are completely conserved
-  throughout this extensive peptidase family"]. (Shown for V. cholerae TcpJ
+  pair [source: PMID:10625704 "In this report we show that the TFPPs represent a novel family of bilobed aspartate proteases that is unlike any other protease"] [source: PMID:10625704 "Corresponding aspartate residues are completely conserved throughout this extensive peptidase family"]. (Shown for V. cholerae TcpJ
   and VcpD; for PilD the aspartic assignment is by family conservation.)
 - Also processes the T2SS pseudopilins XcpT-W, and pilD mutants fail to
-  secrete exoproteins (accumulate them in the periplasm) [PMID:1671384
-  "pilD mutants accumulate these proteins in the periplasmic space"];
-  [PMID:8331069 "This bifunctional enzyme, acting in the inner membrane,
-  cleaves the leader peptides from precursors of pilins and XcpT-W"];
-  [PMID:1588814 "The N-termini of four of the encoded Xcp proteins display
-  similarity to the N-termini of type IV pili, suggesting that XcpA is
-  involved in the processing of these Xcp proteins. This could indeed be
-  demonstrated in vivo."].
-- Inner (cytoplasmic) membrane location [PMID:1898929 "This is consistent with
-  a localization in the cytoplasmic membrane in P. aeruginosa, determined
-  after specific expression of the xcpA gene"].
+  secrete exoproteins (accumulate them in the periplasm) [source: PMID:1671384 "pilD mutants accumulate these proteins in the periplasmic space"];
+  [source: PMID:8331069 "This bifunctional enzyme, acting in the inner membrane, cleaves the leader peptides from precursors of pilins and XcpT-W"];
+  [source: PMID:1588814 "The N-termini of four of the encoded Xcp proteins display similarity to the N-termini of type IV pili, suggesting that XcpA is involved in the processing of these Xcp proteins. This could indeed be demonstrated in vivo."].
+- Inner (cytoplasmic) membrane location [source: PMID:1898929 "This is consistent with a localization in the cytoplasmic membrane in P. aeruginosa, determined after specific expression of the xcpA gene"].
 
 ## GO term checks
 

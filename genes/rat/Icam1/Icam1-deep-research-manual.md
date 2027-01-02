@@ -8,7 +8,7 @@ It was written by hand and is not output from a deep-research provider.
 
 - Rat ICAM-1 (CD54, RICAM-I), 545 aa precursor, gene Icam1 (RGD:2857, GeneID 25464).
   Immunoglobulin superfamily, ICAM family; single-pass type I membrane protein
-  [UniProt Q00238 "Belongs to the immunoglobulin superfamily. ICAM family."].
+  [source: file:rat/Icam1/Icam1-uniprot.txt "Belongs to the immunoglobulin superfamily. ICAM family."] (UniProt Q00238).
 - Human ICAM-1 primary structure: "The amino acid sequence specifies an integral membrane
   protein with an extracellular domain of 453 residues containing five immunoglobulin-like
   domains." [PMID:3349522]
@@ -45,12 +45,9 @@ It was written by hand and is not output from a deep-research provider.
 - In rat brain endothelial RBE4 cells, "ICAM-1 cross-linking induced the formation of
   numerous actin stress fibers across RBE4 cells" [PMID:17662049]; the pathway runs through
   Src-mediated cortactin phosphorylation and RhoA, requires SHP-2, and is counteracted by
-  PECAM-1 engagement [PMID:17662049 "SHP-2 is positively involved in ICAM-1 signaling,
-  upstream of the tyrosine phosphorylation of cortactin by Src and of RhoA-mediated actin
-  cytoskeleton rearrangements"].
+  PECAM-1 engagement [source: PMID:17662049 "SHP-2 is positively involved in ICAM-1 signaling, upstream of the tyrosine phosphorylation of cortactin by Src and of RhoA-mediated actin cytoskeleton rearrangements"].
 - Note: SHP-2 co-immunoprecipitation with ICAM-1 was weak and ICAM-1 itself was not
-  tyrosine phosphorylated [PMID:17662049 "this result suggested a non-conventional or
-  indirect interaction between ICAM-1 and SHP-2"].
+  tyrosine phosphorylated [source: PMID:17662049 "this result suggested a non-conventional or indirect interaction between ICAM-1 and SHP-2"].
 
 ## Other contexts
 

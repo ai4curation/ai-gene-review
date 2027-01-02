@@ -27,7 +27,7 @@ same migration in a third repo — the things that were different here.
 | **Reviewer identity** | `claude-code-review` used the same `AI4C_AGENT` app as the writers | separate `ai4c-reviewer` App |
 | **Model config** | 28 model IDs pinned across workflows, several stale | `.github/agent-config.yaml` + `resolve-agent-config`; Opus 5 / Sonnet 5; a test forbids re-pinning |
 | **Cron cadence** | hand-edited `schedule:` per workflow | `.github/cron-profiles.yaml` + `just cron-profile <name>`, with an `off` kill switch |
-| **Fork-PR injection** | nothing | `close-fork-prs.yml` closes fork PRs at the door |
+| **Fork-PR injection** | nothing | `close-fork-prs.yml` closes fork PRs in a scheduled sweep (originally on the PR event; GitHub has blocked `pull_request_target` by default since 2026-12-02) |
 | **Untrusted comments** | nothing | `untrusted-comment-guard.yml` + a deterministic trust gate |
 | **Mention dispatch** | `ai.yml` and `dragon-ai.yml`, byte-identical, both firing | one `ai.yml`, keyword `@ai4c-agent please` (legacy alias kept) |
 | **Run reports** | `echo "${{ ... }}"` — an injection sink | `env:` + `printf`, tilde-fenced |
@@ -312,8 +312,8 @@ routine event in the repo into a red X.
   enumerate `--allowedTools` instead, so the precedent for tightening the other
   five is already in the repo.
 - **`.github/actions/claude-code-action` is a partly-unmanaged agent path.** It
-  is an older composite — `npm install -g` plus a CBORG endpoint — sitting behind
-  both steps of `claude-issue-triage`. The manifest and checkout
+  is an older composite (`npm install -g`) sitting behind the triage and summarize
+  steps of `claude-issue-triage`. The manifest and checkout
   tests do reach it, but the pinned-SHA, input-vocabulary and central-model
   guards do not: it never calls `anthropics/claude-code-action`, and it is not in
   `agent-config.yaml`, so its model and its agent version are uncontrolled.
@@ -571,6 +571,13 @@ failed Actions check still needs recovery. GitHub's
 restrict this lane to runs less than 30 days old and below the attempt limit.
 Missing/cancelled reviews, successful runs without a verdict, and expired or
 exhausted failures still need a new dispatch from the tending agent.
+
+The same job then reruns failed `claude-issue-triage` runs of open issues, with
+its own budget of the same size: the `issues` event cannot fire again for an open
+issue. Runs are matched to issues by the workflow's `run-name`
+(`Triage issue #N`), so failures from before that name was added are counted
+but not retried; dispatch the workflow with their `issue_number` instead. A sweep
+narrowed by `pr_number` leaves issues alone.
 
 A live dry run exposed an additional global stall in the copied recovery logic:
 [run 32212423440](https://github.com/ai4curation/ai-gene-review/actions/runs/32212423440)

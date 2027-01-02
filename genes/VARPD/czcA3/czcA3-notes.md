@@ -4,7 +4,7 @@
 - **UniProt Accession:** `A0A0H2MBF7` (`A0A0H2MBF7_VARPD`)
 - **Ordered Locus Name:** `VPARA_44890`
 - **Gene Symbol:** `czcA3`
-- **Organism:** *Variovorax paradoxus* (`NCBITaxon:34073`, strain TBEA6; for species-level context in the sequenced strain S110 genome announcement, see [PMID:21183664 "Variovorax paradoxus is a microorganism of special interest due to its diverse metabolic capabilities, including the biodegradation of both biogenic compounds and anthropogenic contaminants."])
+- **Organism:** *Variovorax paradoxus* (`NCBITaxon:34073`, strain TBEA6; for species-level context in the sequenced strain S110 genome announcement, see [source: PMID:21183664 "Variovorax paradoxus is a microorganism of special interest due to its diverse metabolic capabilities, including the biodegradation of both biogenic compounds and anthropogenic contaminants."])
 - **Protein Function:** Predicted inner-membrane proton/cation antiporter subunit (`CzcA3`, 1,067 aa) of a heavy-metal efflux resistance-nodulation-division (HME-RND) tripartite efflux pump (`CzcCBA`), which couples the proton-motive force across the cytoplasmic membrane to the active extrusion of monoatomic divalent metal cations.
 - **Prospective Hypothesis on Substrate Specificity:** While `NCBIfam:TIGR00914` (`heavy metal efflux pump, CzcA family`) and `InterPro:IPR004763` (`CusA/CzcA subfamily`) strongly support inorganic divalent metal cation efflux ($\text{Co}^{2+}$, $\text{Zn}^{2+}$, $\text{Cd}^{2+}$) by homology to *Cupriavidus metallidurans* CzcA, the exact metal substrate profile of `VPARA_44890` (`czcA3`) among the multiple CzcA paralogs in *V. paradoxus* remains a prospective hypothesis awaiting $\Delta czcA3$ mutant metal-MIC profiling.
 

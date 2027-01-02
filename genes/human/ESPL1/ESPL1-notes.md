@@ -5,10 +5,9 @@
 - Human ESPL1 encodes separase/separin, a 2,120-aa clan-CD (caspase-like) cysteine
   endopeptidase (EC 3.4.22.49). The catalytic domain is C-terminal (Peptidase_C50,
   IPR005314) with the active-site Cys2029 (UniProt FT ACT_SITE 2029); the large
-  N-terminal region is a HEAT/TPR-like superhelical scaffold. [file:human/ESPL1/ESPL1-uniprot.txt
-  "Caspase-like protease, which plays a central role in the chromosome segregation by cleaving the SCC1/RAD21 subunit of the cohesin complex at the onset of anaphase."]
+  N-terminal region is a HEAT/TPR-like superhelical scaffold. [source: file:human/ESPL1/ESPL1-uniprot.txt "Caspase-like protease, which plays a central role in the chromosome segregation by cleaving the SCC1/RAD21 subunit of the cohesin complex at the onset of anaphase."]
 - Catalytic cysteine is essential: the C2029A mutant is neither autoprocessed nor active
-  [PMID:12672959 "The cysteine at the position 2029 of separase is essential for proteolytic activity and is conserved among all cysteine proteases"].
+  [source: PMID:12672959 "The cysteine at the position 2029 of separase is essential for proteolytic activity and is conserved among all cysteine proteases"].
 
 ## Core biology
 
@@ -16,42 +15,42 @@
 
 - Separase cleaves RAD21/SCC1 after Arg172 and Arg450 (ExxR consensus); efficient cleavage
   at the second site is promoted by PLK1 phosphorylation of S454
-  [PMID:15737063 "separase cleaves Scc1 at the same sites that are cleaved at anaphase onset in vivo, Arg172 and Arg450"].
+  [source: PMID:15737063 "separase cleaves Scc1 at the same sites that are cleaved at anaphase onset in vivo, Arg172 and Arg450"].
 - Non-cleavable SCC1 blocks anaphase and cytokinesis completion in HeLa cells
-  [PMID:11509732 "cohesin cleavage by separase is essential for sister chromatid separation and for the completion of cytokinesis"].
+  [source: PMID:11509732 "cohesin cleavage by separase is essential for sister chromatid separation and for the completion of cytokinesis"].
 - Antisense depletion of separase produces lagging chromosomes
-  [PMID:12672959 "Antisense oligonucleotide-mediated depletion of separase results in a >4-fold increase in the mitotic cells with lagging chromosomes"];
+  [source: PMID:12672959 "Antisense oligonucleotide-mediated depletion of separase results in a >4-fold increase in the mitotic cells with lagging chromosomes"];
   RNAi depletion produces polyploid cells with unseparated sisters
-  [PMID:12194817 "Inhibition of separase expression in human cells by RNA interference causes the formation of polyploid cells with large lobed nuclei."].
-- Reactome models the reaction explicitly [Reactome:R-HSA-2467809 "ESPL1 (separin i.e. separase) cleaves RAD21 (SCC1) subunit of centromeric cohesin at two sites"].
+  [source: PMID:12194817 "Inhibition of separase expression in human cells by RNA interference causes the formation of polyploid cells with large lobed nuclei."].
+- Reactome models the reaction explicitly [source: Reactome:R-HSA-2467809 "ESPL1 (separin i.e. separase) cleaves RAD21 (SCC1) subunit of centromeric cohesin at two sites"].
 - Substrate recognition needs an exosite: the RAD21 LPE docking motif and linkers, not only the
-  cleavage-site consensus [PMID:34290405 "Deletion of these linkers, or replacement with a random sequence, abolished Scc1 cleavage in vitro"].
+  cleavage-site consensus [source: PMID:34290405 "Deletion of these linkers, or replacement with a random sequence, abolished Scc1 cleavage in vitro"].
 
 ### 2. Regulation: separase-securin complex, CDK1-cyclin B1, PP2A, autocleavage
 
 - Before anaphase separase is bound by securin (PTTG1), which is both a folding chaperone
   and a pseudosubstrate inhibitor occupying the catalytic and docking sites
-  [PMID:34290405 "Consistent with previous studies, we find that securin acts as an extended pseudosubstrate that blocks substrate binding at the catalytic site and at nearby docking sites."];
-  [PMID:12194817 "securin prevents the access of substrate analogs to the active site of separase"].
+  [source: PMID:34290405 "Consistent with previous studies, we find that securin acts as an extended pseudosubstrate that blocks substrate binding at the catalytic site and at nearby docking sites."];
+  [source: PMID:12194817 "securin prevents the access of substrate analogs to the active site of separase"].
 - CDK1-cyclin B1-CKS1 binding (phospho-Ser1126 dependent) is mutually exclusive with securin and
   inhibits separase by structuring separase's own autoinhibitory loops
-  [PMID:34290405 "Unexpectedly, Cdk1-cyclin B1-Cks1 suppresses separase activity by activating autoinhibitory sequences in loops of separase itself"].
+  [source: PMID:34290405 "Unexpectedly, Cdk1-cyclin B1-Cks1 suppresses separase activity by activating autoinhibitory sequences in loops of separase itself"].
 - PP2A (B'56) bound to separase stabilises separase-associated securin, preventing precocious
-  activation during checkpoint arrests [PMID:24781523 "PP2A keeps separase-associated securin in a dephosphorylated state, thereby selectively stabilizing this protease-bound pool of the anaphase inhibitor."].
+  activation during checkpoint arrests [source: PMID:24781523 "PP2A keeps separase-associated securin in a dephosphorylated state, thereby selectively stabilizing this protease-bound pool of the anaphase inhibitor."].
 - On release, separase autocleaves at R1486/R1506/R1535; fragments stay associated; autocleavage
   is not required for cohesin cleavage but is abolished by C2029A
-  [PMID:12672959 "no cleavage products were detected even on prolonged induction up to 72 h"];
-  [PMID:12194817 "allowing rapid autocatalytic cleavage of separase at one of three sites"];
-  [Reactome:R-HSA-2467775 "is rapidly autocatalytically cleaved after arginine residues at positions 1506 and 1535"].
+  [source: PMID:12672959 "no cleavage products were detected even on prolonged induction up to 72 h"];
+  [source: PMID:12194817 "allowing rapid autocatalytic cleavage of separase at one of three sites"];
+  [source: Reactome:R-HSA-2467775 "is rapidly autocatalytically cleaved after arginine residues at positions 1506 and 1535"].
 
 ### 3. Centrosome: centriole disengagement (secondary, direct)
 
 - Separase localises to centrosomes (gamma-tubulin co-staining) in prometaphase/metaphase and the
-  signal disappears at anaphase onset [PMID:12672959 "revealed colocalization of separase and γ-tubulin in centrosomes during the early stages of mitosis"];
-  no staining along spindle microtubules [PMID:12672959 "We have not observed separase staining along spindle microtubules"].
+  signal disappears at anaphase onset [source: PMID:12672959 "revealed colocalization of separase and γ-tubulin in centrosomes during the early stages of mitosis"];
+  no staining along spindle microtubules [source: PMID:12672959 "We have not observed separase staining along spindle microtubules"].
 - Separase cleaves centrosomal cohesin and pericentrin-B/kendrin to promote centriole
   disengagement, licensing the next centrosome duplication
-  [PMID:24781523 "Separase also cleaves centrosomal cohesin and pericentrin-B (kendrin), which promotes centriole disengagement and licensing of subsequent centrosome duplication"];
+  [source: PMID:24781523 "Separase also cleaves centrosomal cohesin and pericentrin-B (kendrin), which promotes centriole disengagement and licensing of subsequent centrosome duplication"];
   the same paper shows securin-4D-driven premature separase activation causes premature centriole disengagement in G2-arrested cells.
 - There is no GO term for centriole disengagement; the closest BP is GO:0007098 centrosome cycle
   (checked via QuickGO search "disengagement": no hits). Used in core_functions only.
@@ -59,16 +58,16 @@
 ### 4. Meiosis (conserved, mammalian evidence from mouse)
 
 - Separase cleaves REC8 in mammalian meiosis; direct evidence is from mouse oocytes, not human
-  germ cells [file:human/ESPL1/ESPL1-deep-research-falcon.md "In mammalian meiosis, separase cleaves the meiosis-specific kleisin REC8."].
+  germ cells [source: file:human/ESPL1/ESPL1-deep-research-falcon.md "In mammalian meiosis, separase cleaves the meiosis-specific kleisin REC8."].
 - The IBA for GO:0051307 (node PTN000300670; donors A. thaliana, S. pombe, C. elegans) is a sound
   node placement; human ESPL1 is inside the clade and there is no evidence of loss.
 
 ### 5. Localisation
 
 - Interphase: predominantly cytoplasmic, nuclear export sequence; excluded from the nucleus
-  [PMID:24781523 "Because separase is excluded from the nucleus"];
-  [file:human/ESPL1/ESPL1-deep-research-falcon.md "predominantly cytoplasmic in HeLa cells, partly because of a nuclear-export sequence"].
-- UniProt: [file:human/ESPL1/ESPL1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."]. HPA IF: nucleoplasm (GO_REF:0000052).
+  [source: PMID:24781523 "Because separase is excluded from the nucleus"];
+  [source: file:human/ESPL1/ESPL1-deep-research-falcon.md "predominantly cytoplasmic in HeLa cells, partly because of a nuclear-export sequence"].
+- UniProt: [source: file:human/ESPL1/ESPL1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus."]. HPA IF: nucleoplasm (GO_REF:0000052).
 - Nuclear accumulation after DNA damage has been reported (deep research, secondary role in
   cohesin removal at DSBs) - not annotated here.
 

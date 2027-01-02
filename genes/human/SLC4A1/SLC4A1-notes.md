@@ -31,30 +31,30 @@ and autosomal dominant/recessive distal renal tubular acidosis (DRTA1/DRTA4).
 ## Key evidence (provenance)
 
 - Dual transporter + structural role:
-  [file:human/SLC4A1/SLC4A1-uniprot.txt CC:FUNCTION "Functions both as a transporter that mediates electroneutral anion exchange across the cell membrane and as a structural protein"]
+  [source: file:human/SLC4A1/SLC4A1-uniprot.txt "Functions both as a transporter that mediates electroneutral anion exchange across the cell membrane and as a structural protein"] (CC:FUNCTION)
 - Cl⁻/HCO₃⁻ exchange reaction:
-  [file:human/SLC4A1/SLC4A1-uniprot.txt CC:CATALYTIC ACTIVITY "Reaction=hydrogencarbonate(in) + chloride(out) = hydrogencarbonate(out) + chloride(in)"]
+  [source: file:human/SLC4A1/SLC4A1-uniprot.txt "Reaction=hydrogencarbonate(in) + chloride(out) = hydrogencarbonate(out) + chloride(in)"] (CC:CATALYTIC ACTIVITY)
 - Erythroid/kidney transport role:
-  [PMID:28387307 "Erythroid and kidney AE1 play a major role in HCO3- and Cl- exchange"]
+  [source: PMID:28387307 "Erythroid and kidney AE1 play a major role in HCO3- and Cl- exchange"]
 - Membrane domain carries transport; cytosolic domain for protein interactions:
-  [PMID:24121512 "These membrane proteins consist of an amino-terminal cytosolic domain involved in protein interactions and a carboxyl-terminal membrane domain that carries out the transport function"]
-  and functional anion exchange measured [PMID:24121512 "the membrane domain of AE1 (mdAE1) efficiently mediated anion transport"]
+  [source: PMID:24121512 "These membrane proteins consist of an amino-terminal cytosolic domain involved in protein interactions and a carboxyl-terminal membrane domain that carries out the transport function"]
+  and functional anion exchange measured [source: PMID:24121512 "the membrane domain of AE1 (mdAE1) efficiently mediated anion transport"]
 - Kidney isoform, basolateral in α-intercalated cells:
-  [PMID:7506871 "AE1 in the human kidney is an amino-terminally truncated form of erythroid AE1 that is restricted to the basolateral membrane domain of the acid-secreting intercalated cells of the collecting duct"]
-  [PMID:12539048 "the polytopic chloride-bicarbonate exchanger AE1 that is normally expressed at the basolateral surface of alpha-intercalated cells in the distal nephron"]
+  [source: PMID:7506871 "AE1 in the human kidney is an amino-terminally truncated form of erythroid AE1 that is restricted to the basolateral membrane domain of the acid-secreting intercalated cells of the collecting duct"]
+  [source: PMID:12539048 "the polytopic chloride-bicarbonate exchanger AE1 that is normally expressed at the basolateral surface of alpha-intercalated cells in the distal nephron"]
 - Ankyrin anchoring of membrane skeleton:
-  [PMID:379653 "a fraction of band 3 is attached to the erythrocyte cytoskeleton through association with ankyrin, which in turn is bound to spectrin"]
+  [source: PMID:379653 "a fraction of band 3 is attached to the erythrocyte cytoskeleton through association with ankyrin, which in turn is bound to spectrin"]
 - Ankyrin-1 complex architecture (cryo-EM):
-  [PMID:35835865 "a core complex of ankyrin-1, the Rhesus proteins RhAG and RhCE, the band 3 anion exchanger, protein 4.2, glycophorin A and glycophorin B"]
-  [file:human/SLC4A1/SLC4A1-uniprot.txt CC:SUBUNIT "Component of the ankyrin-1 complex in the erythrocyte, composed of ANK1, RHCE, RHAG, SLC4A1, EPB42, GYPA, GYPB and AQP1"]
+  [source: PMID:35835865 "a core complex of ankyrin-1, the Rhesus proteins RhAG and RhCE, the band 3 anion exchanger, protein 4.2, glycophorin A and glycophorin B"]
+  [source: file:human/SLC4A1/SLC4A1-uniprot.txt "Component of the ankyrin-1 complex in the erythrocyte, composed of ANK1, RHCE, RHAG, SLC4A1, EPB42, GYPA, GYPB and AQP1"] (CC:SUBUNIT)
 - Stomatin positively regulates AE1 transport:
-  [PMID:28387307 "stomatin modulates the transport activity of AE1 through a direct protein-protein interaction"]
+  [source: PMID:28387307 "stomatin modulates the transport activity of AE1 through a direct protein-protein interaction"]
 - Kidney AE1 basolateral residency requires GAPDH:
-  [PMID:20980406 "in the kidney, GAPDH is required for kidney AE1 to achieve stable basolateral residency"]
+  [source: PMID:20980406 "in the kidney, GAPDH is required for kidney AE1 to achieve stable basolateral residency"]
 - Mutant transport loss (SAO/dRTA):
-  [PMID:10926824 "Red cells with A858D/SAO had only 3% of the SO(4)(2-) efflux of normal cells, the lowest anion transport activity so far reported for human red cells"]
+  [source: PMID:10926824 "Red cells with A858D/SAO had only 3% ofthe SO(4)(2-) efflux of normal cells, thelowest anion transport activity so far reported for human red cells."]
 - Subunit (dimer/tetramer):
-  [file:human/SLC4A1/SLC4A1-uniprot.txt CC:SUBUNIT "A dimer in solution, but in its membrane environment, it exists primarily as a mixture of dimers and tetramers"]
+  [source: file:human/SLC4A1/SLC4A1-uniprot.txt "A dimer in solution, but in its membrane environment, it exists primarily as a mixture of dimers and tetramers"] (CC:SUBUNIT)
 
 ## Curation decisions (by term group)
 

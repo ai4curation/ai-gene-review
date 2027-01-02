@@ -10,16 +10,12 @@ together with ampD and ampDh2 (shared PAINT nodes).
 ### Literature
 
 - Seed paper PMID:23510438 (full text read): kinetics with six substrates; sacculus digestion
-  [PMID:23510438 "The reaction with AmpDh3 also produced products (20), but its quantity was
-  three times less than that with AmpDh2."]. Location not assayed [PMID:23510438 "the cellular
-  location of AmpDh3 is currently unknown"]; a periplasmic role is proposed from substrate
+  [source: PMID:23510438 "The reaction with AmpDh3 also produced products (20), but its quantity was three times less than that with AmpDh2."]. Location not assayed [source: PMID:23510438 "the cellular location of AmpDh3 is currently unknown"]; a periplasmic role is proposed from substrate
   preference. No beta-lactamase assay.
-- PMID:23931161 (full text): tetramer, processive on polymeric sacculus [PMID:23931161 "This
-  enzyme is soluble, it has higher specific activity and it does not leave behind partially
-  hydrolyzed peptidoglycan."]; the abstract calls it "a periplasmic zinc protease".
+- PMID:23931161 (full text): tetramer, processive on polymeric sacculus [source: PMID:23931161 "This enzyme is soluble, it has higher specific activity and it does not leave behind partially hydrolyzed peptidoglycan."]; the abstract calls it "a periplasmic zinc protease".
 - PMID:36577706 (Colautti et al. 2023, abstract): found no export of AmpDh3, did not reproduce
   the proposed T6SS effector-immunity pair with PA0808, and calls AmpDh3 a cytosolic enzyme
-  [PMID:36577706 "we found no evidence that AmpDh3 is exported from cells"].
+  [source: PMID:36577706 "we found no evidence that AmpDh3 is exported from cells"].
 - UniProt Q9I5D1 has no signal peptide feature; the N-terminus (MLTIDYNSYR...) is not a
   Sec signal. Structures 4BXD, 4BXE, 4BXJ with Zn ligands.
 
@@ -40,3 +36,11 @@ Node assessments are recorded once in `genes/PSEAE/ampD/ampD-notes.md`; summary 
 |---|---|---|---|---|---|---|---|---|
 | PTN001252273 | GO:0008745 N-acetylmuramoyl-L-alanine amidase activity | 5 | 37 (19 taxa) | GO:0008745, IDA, PMID:23510438 | SOUND | Kinetics with purified enzyme and sacculus digestion (full text). | E. coli AmpD P13016, AmiD P75820, ampD, ampDh2 | Yes |
 | PTN002019137 | GO:0009276 Gram-negative-bacterium-type cell wall | 3 | 18 (11 taxa) | GO:0009276, IDA, PMID:23510438 | INDIRECT-PHENOTYPE | Location inferred from in vitro substrate preference; the paper states the location is unknown, and later work disagrees on it. | ampD (WRONG), ampDh2 (SOUND) | No: the node term does not suit the clade. GO_CENTRAL defect recorded once, on the ampD review |
+
+## 2026-12-12 family review
+
+The PTHR30417 family review moves the GO:0009276 IBD to PTN001252283, which includes
+AmpDh3. The gene-level location stays undecided: PMID:23931161 calls AmpDh3 a
+periplasmic zinc protease, and PMID:36577706 found no export. Zinc ligands in
+Q9I5D1 numbering are His25, His146 and Asp156 (UniProt, PDB). Glu99 is the general
+base and Lys154 the stabilizer.

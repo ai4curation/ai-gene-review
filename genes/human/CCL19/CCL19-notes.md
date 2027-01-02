@@ -13,30 +13,19 @@
 ## Ligand and receptor
 
 - Cloned as EBI1-ligand chemokine; binds specifically to EBI1, which the authors named CCR7
-  [PMID:9153236 "ELC-SEAP was found to bind specifically to an orphan receptor EBI1"]; induces calcium flux
-  and chemotaxis of CCR7-transfected cells [PMID:9153236 "ELC-Flag-induced transient calcium mobilization
-  and chemotactic responses in EBI1-transfected cells"].
-- Chemoattractant for T and B cells only [PMID:9498785 "showed potent chemotactic activity for T cells and
-  B cells but not for granulocytes and monocytes"]; Gi-coupled [PMID:9498785 "chemotaxis was completely
-  blocked by pertussis toxin"].
-- Shares CCR7 with CCL21 [PMID:9507024 "SLC and ELC were essentially equivalent in terms of cross
-  desensitization in calcium mobilization via CCR7"].
-- Biased agonism: equal G protein activation [PMID:15054093 "Both CCL19 and CCL21 induce G protein
-  activation and calcium mobilization with equal potency"], but only CCL19 desensitises CCR7 and recruits
-  beta-arrestin [PMID:15054093 "only activation by CCL19, not CCL21, promotes robust desensitization of
-  endogenous CCR7"]; ERK activation is beta-arrestin-dependent [PMID:15054093 "The mechanism by which CCL19
-  activates ERK1/2 was determined to be beta-arrestin-dependent"]; arrestin 3 is required for CCR7
-  internalization after CCL19 only [PMID:18802075 "following depletion of arrestin 3, CCR7/CCL19 failed to
-  internalize"].
-- Atypical receptors: ACKR4/CCX-CKR [PMID:23341447 "recruitment of β-arrestins to CCX-CKR in response to
-  CCL19, CCL21, and CCL25"] (first reported as "CCR10", PMID:10706668) and CCRL2/CRAM [PMID:20002784 "CRAM
-  stimulation by CCL19 did not result in typical chemokine-receptor-dependent cellular activation"].
+  [source: PMID:9153236 "ELC-SEAP was found to bind specifically to an orphan receptor EBI1"]; induces calcium flux
+  and chemotaxis of CCR7-transfected cells [source: PMID:9153236 "ELC-Flag-induced transient calcium mobilization and chemotactic responses in EBI1-transfected cells"].
+- Chemoattractant for T and B cells only [source: PMID:9498785 "showed potent chemotactic activity for T cells and B cells but not for granulocytes and monocytes"]; Gi-coupled [source: PMID:9498785 "chemotaxis was completely blocked by pertussis toxin"].
+- Shares CCR7 with CCL21 [source: PMID:9507024 "SLC and ELC were essentially equivalent in terms of cross desensitization in calcium mobilization via CCR7"].
+- Biased agonism: equal G protein activation [source: PMID:15054093 "Both CCL19 and CCL21 induce G protein activation and calcium mobilization with equal potency"], but only CCL19 desensitises CCR7 and recruits
+  beta-arrestin [source: PMID:15054093 "only activation by CCL19, not CCL21, promotes robust desensitization of endogenous CCR7"]; ERK activation is beta-arrestin-dependent [source: PMID:15054093 "The mechanism by which CCL19 activates ERK1/2 was determined to be beta-arrestin-dependent"]; arrestin 3 is required for CCR7
+  internalization after CCL19 only [source: PMID:18802075 "following depletion of arrestin 3, CCR7/CCL19 failed to internalize"].
+- Atypical receptors: ACKR4/CCX-CKR [source: PMID:23341447 "recruitment of β-arrestins to CCX-CKR in response to CCL19, CCL21, and CCL25"] (first reported as "CCR10", PMID:10706668) and CCRL2/CRAM [source: PMID:20002784 "CRAM stimulation by CCL19 did not result in typical chemokine-receptor-dependent cellular activation"].
 
 ## Expression and in vivo role
 
 - Expressed by T-zone stromal cells together with CCL21; deleted along with Ccl21 in plt/plt mice
-  [PMID:11070085 "we show in wild-type mice that ELC is expressed by T zone stromal cells that also make
-  SLC"].
+  [source: PMID:11070085 "we show in wild-type mice that ELC is expressed by T zone stromal cells that also make SLC"].
 - Thymic medullary epithelium; attracts mature thymocytes [PMID:10861057].
 
 ## Downstream signaling in target cells (non-core readouts)

@@ -24,19 +24,15 @@ bacterial-type PEPC (BTPC). PE level 2 (evidence at transcript level).
 
 The single primary reference cited by UniProt is the cDNA cloning paper:
 
-[PMID:1450389 "A full-length cDNA encoding a subunit of phosphoenolpyruvate carboxylase
-(PEPC) was isolated from a developing seed expression library of the C3 plant Glycine
-max."]
+[source: PMID:1450389 "A full-length cDNA encoding a subunit of phosphoenolpyruvate carboxylase (PEPC) was isolated from a developing seed expression library of the C3 plant Glycine max."]
 
 This paper directly settles two of the central biological questions:
 
 - **Soybean is a C3 plant** — stated explicitly: "the C3 plant Glycine max".
 - **This isozyme is a C3-type / housekeeping PEPC, NOT a photosynthetic C4 PEPC:**
-  [PMID:1450389 "The soybean encoded protein tends to resemble other 'C3-type' PEPC
-  proteins more closely than those implicated in C4 or crassulacean acid metabolism."]
+  [source: PMID:1450389 "The soybean encoded protein tends to resemble other 'C3-type' PEPC proteins more closely than those implicated in C4 or crassulacean acid metabolism."]
 - **Ubiquitous, non-photosynthesis-specific expression:**
-  [PMID:1450389 "The corresponding mRNA is present at similar levels in leaf, stem, root
-  and developing seed."] — a housekeeping expression pattern, not the mesophyll-specific,
+  [source: PMID:1450389 "The corresponding mRNA is present at similar levels in leaf, stem, root and developing seed."] — a housekeeping expression pattern, not the mesophyll-specific,
   light-induced pattern of a C4 photosynthetic PEPC.
 - The paper also notes two potential start codons and that the protein could be subject
   to regulation by protein kinase (consistent with the UniProt phosphoserine site).
@@ -47,23 +43,15 @@ The authoritative review is O'Leary, Park & Plaxton 2011 [PMID:21524275]:
 
 - Plant genomes encode a small multigene family: several **plant-type PEPCs (PTPCs)** and
   one distantly related **bacterial-type PEPC (BTPC)**.
-  [PMID:21524275 "PEPC belongs to a small multigene family encoding several closely
-  related PTPCs (plant-type PEPCs), along with a distantly related BTPC (bacterial-type
-  PEPC)."]
+  [source: PMID:21524275 "PEPC belongs to a small multigene family encoding several closely related PTPCs (plant-type PEPCs), along with a distantly related BTPC (bacterial-type PEPC)."]
 - PTPCs are ~110 kDa, carry the conserved N-terminal seryl-phosphorylation site, and form
   homotetrameric Class-1 PEPCs. Q02909 is 967 aa / ~110 kDa with the Ser-11 phosphosite —
   a textbook PTPC.
-  [PMID:21524275 "PTPC genes encode ~110-kDa polypeptides containing conserved
-  serine-phosphorylation and lysine-mono-ubiquitination sites, and typically exist as
-  homotetrameric Class-1 PEPCs."]
+  [source: PMID:21524275 "PTPC genes encode ~110-kDa polypeptides containing conserved serine-phosphorylation and lysine-mono-ubiquitination sites, and typically exist as homotetrameric Class-1 PEPCs."]
 - The well-studied role of PEPC in photosynthesis is restricted to the dedicated C4/CAM
   isoforms; PEPC ALSO does a broad set of NON-photosynthetic jobs, dominated by
   anaplerosis:
-  [PMID:21524275 "The critical role of PEPC in assimilating atmospheric CO2 during C4 and
-  Crassulacean acid metabolism photosynthesis has been studied extensively. PEPC also
-  fulfils a broad spectrum of non-photosynthetic functions, particularly the anaplerotic
-  replenishment of tricarboxylic acid cycle intermediates consumed during biosynthesis
-  and nitrogen assimilation."]
+  [source: PMID:21524275 "The critical role of PEPC in assimilating atmospheric CO(2) during C(4) and Crassulacean acid metabolism photosynthesis has been studied extensively. PEPC also fulfils a broad spectrum of non-photosynthetic functions, particularly the anaplerotic replenishment of tricarboxylic acid cycle intermediates consumed during biosynthesis and nitrogen assimilation."]
 
 C4/CAM photosynthetic PEPC isoforms evolved repeatedly and independently from
 non-photosynthetic C3 progenitor genes by gene duplication and acquisition of
@@ -78,8 +66,7 @@ The "housekeeping" PEPC (= anaplerotic PEPC) in C3 plants performs:
 
 - **Anaplerosis**: refilling TCA-cycle C4 intermediates (oxaloacetate, malate) drained for
   biosynthesis. PEPC is not a TCA-cycle enzyme; it feeds OAA into the cycle from outside.
-  [PMID:21524275 "anaplerotic replenishment of tricarboxylic acid cycle intermediates
-  consumed during biosynthesis and nitrogen assimilation."]
+  [source: PMID:21524275 "anaplerotic replenishment of tricarboxylic acid cycle intermediates consumed during biosynthesis and nitrogen assimilation."]
 - **Nitrogen assimilation / amino-acid biosynthesis**: OAA → aspartate and glutamate-family
   amino acids; provides carbon skeletons for NH4+ assimilation.
 - **Cellular pH regulation / charge balance**, osmotic regulation (e.g. guard-cell malate
@@ -88,18 +75,11 @@ The "housekeeping" PEPC (= anaplerotic PEPC) in C3 plants performs:
 Singh et al. 2022 [PMID:36309625] reviews how, in C3 plants, the non-photosynthetic
 isoforms of "C4 enzymes" (including PEPC) serve general metabolism rather than
 photosynthesis:
-[PMID:36309625 "all the genes of the C4 photosynthetic pathway are present in C3 plants,
-although they are involved in diverse non-photosynthetic functions. Non-photosynthetic
-isoforms of carbonic anhydrase (CA), phosphoenolpyruvate carboxylase (PEPC) ... catalyze
-reactions that are essential for major plant metabolism pathways, such as the
-tricarboxylic acid (TCA) cycle, maintenance of cellular pH, uptake of nutrients and their
-assimilation."]
+[source: PMID:36309625 "all the genes of the C4 photosynthetic pathway are present in C3 plants, although they are involved in diverse non-photosynthetic functions. Non-photosynthetic isoforms of carbonic anhydrase (CA), phosphoenolpyruvate carboxylase (PEPC) ... catalyze reactions that are essential for major plant metabolism pathways, such as the tricarboxylic acid (TCA) cycle, maintenance of cellular pH, uptake of nutrients and their assimilation."]
 
 Ting, She & Plaxton 2017 [PMID:29240945] similarly frames PTPC function as anaplerotic in
 biosynthetically active sink tissues:
-[PMID:29240945 "Class-2 PEPCs simultaneously maintain rapid anaplerotic PEP carboxylation
-and respiratory CO2 refixation in diverse, biosynthetically active sinks that accumulate
-high malate levels."] (PTPCs such as Q02909 are the catalytic backbone; note BTPC is a
+[source: PMID:29240945 "Class-2 PEPCs simultaneously maintain rapid anaplerotic PEP carboxylation and respiratory CO2 refixation in diverse, biosynthetically active sinks that accumulate high malate levels."] (PTPCs such as Q02909 are the catalytic backbone; note BTPC is a
 separate gene, not Q02909.)
 
 ## 5. PEPC in soybean nodules / N fixation
@@ -109,8 +89,7 @@ for the assimilation of fixed nitrogen and as a respiratory substrate for bacter
 anaplerotic, non-photosynthetic role. Importantly, the contribution of nodule
 PEPC-mediated CO2 fixation to whole-plant carbon is minor: a field 13C/15N study of
 nodulating vs non-nodulating soybean concluded
-[PMID:10938812 "the expected contribution by phosphopenolpyruvate carboxylase-mediated CO2
-fixation in the root nodules to plant C-incorporation could not have been significant."]
+[source: PMID:10938812 "the expected contribution by phosphopenolpyruvate carboxylase-mediated CO2 fixation in the root nodules to plant C-incorporation could not have been significant."]
 This reinforces that PEPC carboxylation in soybean is anaplerotic (replenishing organic
 acids), not net autotrophic "carbon fixation". PPC16/Q02909 is the ubiquitously expressed
 housekeeping isozyme (leaf/stem/root/seed) and is the kind of PTPC that operates in roots

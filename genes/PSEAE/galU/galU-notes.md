@@ -19,11 +19,8 @@ on 2026-11-05, so only the PseudoCAP-cited paper was read, abstract only).
 ### Literature
 
 - Dean and Goldberg 2002 (PMID:12044687; abstract only):
-  [PMID:12044687 "When the wild-type galU gene was introduced into strain PA103
-  wbpM-C containing the cloned wbpM gene, both LPS defects were corrected."]
-  [PMID:12044687 "Construction of galU mutants in P. aeruginosa serogroups O11,
-  O5, O6 and O17 strains led to truncation of the LPS core, indicating the
-  involvement of GalU in P. aeruginosa LPS core synthesis."]
+  [source: PMID:12044687 "When the wild-type galU gene was introduced into strain PA103 wbpM-C containing the cloned wbpM gene, both LPS defects were corrected."]
+  [source: PMID:12044687 "Construction of galU mutants in P. aeruginosa serogroups O11, O5, O6 and O17 strains led to truncation of the LPS core, indicating the involvement of GalU in P. aeruginosa LPS core synthesis."]
 - GalU supplies the UDP-glucose used by core glucosyltransferases; it makes the
   precursor rather than assembling the core. Kept as a non-core process.
 

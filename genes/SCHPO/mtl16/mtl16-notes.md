@@ -16,14 +16,14 @@ PMID:40841561) and the UniProt record.
 
 ### Experimentally established in S. pombe (use these for transfer)
 - **U6 snRNA m6A37 methyltransferase.** In the deletion mutant, m6A37 is completely
-  absent by LC-MS [PMID:34050143 "By contrast, m6A37 was completely absent in the U6 snRNA isolated from the mtl16Δ strain"].
-  U6 m6A-IP is lost while U2 m6A-IP is unaffected [PMID:28525753 "M6A-IP of U6 snRNA was lost on RNA from two independent ΔDuf890 colonies, but m6A-IP of the U2 snRNA control was unaltered"].
-  Recombinant enzyme methylates A37 in vitro with SAM [PMID:34050143 "m6A was efficiently introduced at position 37 of U6 snRNA in the presence of SAM"].
+  absent by LC-MS [source: PMID:34050143 "By contrast, m6A37 was completely absent in the U6 snRNA isolated from the mtl16Δ strain"].
+  U6 m6A-IP is lost while U2 m6A-IP is unaffected [source: PMID:28525753 "M6A-IP of U6 snRNA was lost on RNA from two independent ΔDuf890 colonies, but m6A-IP of the U2 snRNA control was unaltered"].
+  Recombinant enzyme methylates A37 in vitro with SAM [source: PMID:34050143 "m6A was efficiently introduced at position 37 of U6 snRNA in the presence of SAM"].
   Kinetics: kcat 0.38 per min and Km(U6) 0.182 uM for the full-length enzyme
   [PMID:40841561].
 - **KA-1 domain binds the U6 internal stem-loop.** The KA-1 domain recruits the substrate
   and raises kcat/Km about 50-fold. The MTD alone fails to rescue splicing in vivo
-  [PMID:40841561 "the KA-1 domain of spMETTL16 facilitates the m6A modification of spU6 snRNA, thereby promoting the efficient splicing of specific pre-mRNAs in vivo"].
+  [source: PMID:40841561 "the KA-1 domain of spMETTL16 facilitates the m6A modification of spU6 snRNA, thereby promoting the efficient splicing of specific pre-mRNAs in vivo"].
 - **Splicing of A4 introns depends on catalytic activity.** The P169A/P170A (NPPF)
   mutant does not rescue [PMID:34050143].
 - **Genetics.** Mtl16 is synthetically lethal with dim1-35 and strongly synthetic sick
@@ -33,7 +33,7 @@ PMID:40841561) and the UniProt record.
 ### Inferred only (PAINT / sequence), not established in S. pombe
 - mRNA m6A methyltransferase activity (IBA from human, mouse and worm donors). No S.
   pombe mRNA target is known, and sam1 is unaffected by the deletion
-  [PMID:34050143 "S. pombe sam1 mRNA, an ortholog of MAT2A, is not affected in the mtl16Δ strain"].
+  [source: PMID:34050143 "S. pombe sam1 mRNA, an ortholog of MAT2A, is not affected in the mtl16Δ strain"].
 - Post-transcriptional regulation of gene expression (IBA). The SAM-feedback circuit is
   vertebrate/nematode biology and was marked as over-annotated here.
 - 23S rRNA A1618 methyltransferase (ISO from E. coli RlmF). Removed: the substrate does

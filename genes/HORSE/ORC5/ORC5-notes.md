@@ -40,15 +40,11 @@ comparison.
 ### Literature (human ORC5, the closest characterised ortholog in the same subfamily)
 
 - ORC is a six-subunit complex (ORC1-6); ORCs 2-5 form a stable core present throughout the cell cycle
-  that associates with ORC1 in G1 [PMID:12909626 "ORCs 2-5 form a complex that is present throughout the
-  cell cycle and that associates with ORC1 when it accumulates in G1 nuclei"].
-- Human ORC assembly in vitro needs ATP binding by ORC4 and ORC5, not by ORC1 [PMID:17716973
-  "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex assembly, whereas Orc1 ATP binding is
-  not required"]. Abstract only in cache.
+  that associates with ORC1 in G1 [source: PMID:12909626 "ORCs 2-5 form a complex that is present throughout the cell cycle and that associates with ORC1 when it accumulates in G1 nuclei"].
+- Human ORC assembly in vitro needs ATP binding by ORC4 and ORC5, not by ORC1 [source: PMID:17716973 "Mutations in the ATP-binding sites of Orc4 or Orc5 impair complex assembly, whereas Orc1 ATP binding is not required"]. Abstract only in cache.
 - Structure of human ORC: ORC1/4/5 form the AAA+ motor module; ATP binds at the ORC1-ORC4 and ORC4-ORC5
   interfaces, and a third nucleotide binds the ORC5 Walker A/B site, whose Walker B is DKAE
-  [PMID:28112645 "The third nucleotide binds to Walker-A and -B motifs on ORC5 (Figure 3c), although the
-  Walker-B motif is somewhat different (DKAE, rather than DELD (ORC1) or DEFD (ORC4))."]. In budding yeast
+  [source: PMID:28112645 "The third nucleotide binds to Walker-A and -B motifs on ORC5 (Figure 3c), although the Walker-B motif is somewhat different (DKAE, rather than DELD (ORC1) or DEFD (ORC4))."]. In budding yeast
   the only active ATPase is Orc1 with an Orc4 arginine finger; ORC5's nucleotide site is structural.
 - OBI1 multi-mono-ubiquitylates chromatin-bound ORC3 and ORC5 in S phase; non-ubiquitylable mutants
   impair origin firing [PMID:31160578]. Human ORC5 localises to nucleus and chromatin (UniProt O43913,

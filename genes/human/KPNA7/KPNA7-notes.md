@@ -6,7 +6,7 @@ KPNA7 encodes importin subunit alpha-8 (karyopherin alpha 7), the seventh and mo
 recently described human importin alpha. It has the family architecture: an
 N-terminal importin-beta-binding (IBB) domain followed by armadillo repeats that
 form the NLS-binding groove
-[file:human/KPNA7/KPNA7-uniprot.txt "Belongs to the importin alpha family."].
+[source: file:human/KPNA7/KPNA7-uniprot.txt "Belongs to the importin alpha family."].
 PANTHER family PTHR23316 (subfamily SF11); closest human paralog is KPNA2
 (importin alpha-1).
 
@@ -16,30 +16,30 @@ KPNA7; "importin alpha1" is KPNA2.
 ## Molecular function: classical NLS import adaptor working with importin beta-1
 
 - IBB domain binds importin beta, more strongly than other family members
-  [PMID:20701745 "shows stronger binding to importin beta than the IBB domains from of other importin alpha family members"],
+  [source: PMID:20701745 "shows stronger binding to importin beta than the IBB domains from of other importin alpha family members"],
   and the complex is released by RanGTP as for other import complexes
-  [PMID:20701745 "We also found that preformed complexes of importin β with IBB domains of KPNA2 and KPNA7 were dissociated by addition of RanGTP"].
+  [source: PMID:20701745 "We also found that preformed complexes of importin β with IBB domains of KPNA2 and KPNA7 were dissociated by addition of RanGTP"].
 - Transport was shown directly with purified protein in permeabilised cells
-  [PMID:26220098 "purified recombinant importin α8 can transport SV40T antigen cNLS-containing cargo into the nucleus of HeLa cells, in conjunction with importin β1"],
+  [source: PMID:26220098 "purified recombinant importin α8 can transport SV40T antigen cNLS-containing cargo into the nucleus of HeLa cells, in conjunction with importin β1"],
   with DDB2 as one validated cargo
-  [PMID:26220098 "(DDB2) was actually transported into the nucleus via the importin α8/β1 pathway"].
+  [source: PMID:26220098 "(DDB2) was actually transported into the nucleus via the importin α8/β1 pathway"].
 - The disease paper repeated the reconstituted transport assay and showed that
   patient variants reduce it
-  [PMID:36647821 "in vitro nuclear transport assays showed that mutant KPNA7 showed significantly reduced SV40TNLS protein transport activity compared with WT"].
+  [source: PMID:36647821 "in vitro nuclear transport assays showed that mutant KPNA7 showed significantly reduced SV40TNLS protein transport activity compared with WT"].
 - Cargo in oocytes/embryos: RSL1D1 (candidate chosen by NLS similarity and
   oocyte expression, then tested)
-  [PMID:36647821 "GST pull-down assays and in vitro transport assays further supported the substrate property of RSL1D1 toward KPNA7"],
-  [PMID:36647821 "all missense variants significantly reduced the ability of KPNA7 to bind to RSL1D1"].
+  [source: PMID:36647821 "GST pull-down assays and in vitro transport assays further supported the substrate property of RSL1D1 toward KPNA7"],
+  [source: PMID:36647821 "all missense variants significantly reduced the ability of KPNA7 to bind to RSL1D1"].
 - Cargo candidates in cancer cell lines (affinity chromatography)
-  [PMID:27664836 "identified 377 putative KPNA7 cargo proteins"], two confirmed
-  [PMID:27664836 "transport to the nucleus was hindered by siRNA based KPNA7 silencing"].
+  [source: PMID:27664836 "identified 377 putative KPNA7 cargo proteins"], two confirmed
+  [source: PMID:27664836 "transport to the nucleus was hindered by siRNA based KPNA7 silencing"].
 - Importin alpha8 also heterodimerises with other importin alpha subtypes
-  [PMID:26220098 "indeed form heterodimers with importin α8"].
+  [source: PMID:26220098 "indeed form heterodimers with importin α8"].
 
 ### A discrepancy in NLS specificity between papers
 
 The first characterisation reported that KPNA7 does NOT bind the SV40 NLS
-[PMID:20701745 "KPNA7 binds to the retinoblastoma (RB) NLS to a similar degree as KPNA2, but it fails to bind the SV40-NLS and the human nucleoplasmin (NPM) NLS"].
+[source: PMID:20701745 "KPNA7 binds to the retinoblastoma (RB) NLS to a similar degree as KPNA2, but it fails to bind the SV40-NLS and the human nucleoplasmin (NPM) NLS"].
 That assay used in vitro translated protein in reticulocyte lysate. Two later
 studies with purified recombinant protein show binding and transport of SV40
 T-antigen NLS cargo (PMID:26220098 and PMID:36647821, quoted above). UniProt's
@@ -51,28 +51,28 @@ relative to other importin alphas is not well defined.
 ## Location
 
 Steady-state nuclear, unlike most importin alphas
-[PMID:20701745 "This revealed that KPNA7 is predominantly nuclear under conditions where KPNA2 is largely cytoplasmic"];
+[source: PMID:20701745 "This revealed that KPNA7 is predominantly nuclear under conditions where KPNA2 is largely cytoplasmic"];
 disease variants lower the protein level without relocalising it
-[PMID:36647821 "although the nuclear localization of KPNA7 was not affected in the mutant groups"].
+[source: PMID:36647821 "although the nuclear localization of KPNA7 was not affected in the mutant groups"].
 As an import adaptor it must load cargo in the cytosol and release it in the
 nucleoplasm; the cytosol and nucleoplasm rows in GOA (ComplexPortal NAS, Reactome
 TAS) rest on that general cycle, not on KPNA7 imaging. Mouse KPNA7 was reported at
 the nucleus or spindle of oocytes/zygotes
-[PMID:20699224 "which is predominantly expressed in mouse oocytes and zygotes and localizes to the nucleus or spindle"];
+[source: PMID:20699224 "which is predominantly expressed in mouse oocytes and zygotes and localizes to the nucleus or spindle"];
 no spindle localisation has been reported for the human protein.
 
 ## Expression and physiological role: maternal importin alpha of the human oocyte and early embryo
 
-- [PMID:36647821 "we found that KPNA7 was highly and specifically expressed in human oocytes and early embryos, but was nearly undetectable in most somatic tissues"]
-- [PMID:36647821 "In humans, KPNA7 showed the highest expressed karyopherin α, while in mice, Kpna2 showed the highest"]
+- [source: PMID:36647821 "we found that KPNA7 was highly and specifically expressed in human oocytes and early embryos, but was nearly undetectable in most somatic tissues"]
+- [source: PMID:36647821 "In humans, KPNA7 showed the highest expressed karyopherin α, while in mice, Kpna2 showed the highest"]
 - Biallelic variants cause preimplantation embryo arrest (OZEMA17, MIM 620319);
   mechanism in vitro is reduced protein level plus impaired cargo binding
-  [PMID:36647821 "impaired KPNA7 capacity for binding to its substrate ribosomal L1 domain-containing protein 1 (RSL1D1), and affected KPNA7 nuclear transport activity"].
+  [source: PMID:36647821 "impaired KPNA7 capacity for binding to its substrate ribosomal L1 domain-containing protein 1 (RSL1D1), and affected KPNA7 nuclear transport activity"].
 - The embryo-arrest mechanism (failed zygotic genome activation) was shown in
   mouse Kpna2 knockouts, NOT for KPNA7 itself
-  [PMID:36647821 "Kpna2-/- female mice showed embryo arrest due to zygotic genome activation defects"],
+  [source: PMID:36647821 "Kpna2-/- female mice showed embryo arrest due to zygotic genome activation defects"],
   linked to human KPNA7 by cross-species rescue
-  [PMID:36647821 "complementary RNA (cRNA) microinjection of human KPNA7, but not mouse Kpna7, was able to rescue the embryo arrest phenotype in Kpna2-/- mice"].
+  [source: PMID:36647821 "complementary RNA (cRNA) microinjection of human KPNA7, but not mouse Kpna7, was able to rescue the embryo arrest phenotype in Kpna2-/- mice"].
   So "KPNA7 is required for zygotic genome activation" is an inference from a
   paralog's knockout in another species plus rescue; no human-embryo ZGA
   measurement exists. I do not propose a ZGA process annotation: KPNA7 would be
@@ -80,8 +80,8 @@ no spindle localisation has been reported for the human protein.
 
 ### Species difference and a conflict about the mouse knockout
 
-- Wang et al. 2023: [PMID:36647821 "Unexpectedly, homozygous Kpna7–/– female mice with both C57BL/6 and ICR backgrounds were also healthy and fertile"].
-- Hu et al. 2010 (different allele): [PMID:20699224 "Mutation of Kpna7 gene caused reproductivity reduction and sex imbalance by inducing preferential fetal lethality in females"].
+- Wang et al. 2023: [source: PMID:36647821 "Unexpectedly, homozygous Kpna7–/– female mice with both C57BL/6 and ICR backgrounds were also healthy and fertile"].
+- Hu et al. 2010 (different allele): [source: PMID:20699224 "Mutation of Kpna7 gene caused reproductivity reduction and sex imbalance by inducing preferential fetal lethality in females"].
 
 The two mouse reports disagree on whether loss of Kpna7 reduces fertility. Either
 way mouse Kpna7 is not the functional counterpart of human KPNA7 in the embryo;
@@ -91,7 +91,7 @@ by the PANTHER tree mouse Kpna7 (MGI:2141165) is the one-to-one ortholog.
 
 A 2026 report attributes autosomal dominant otosclerosis to a heterozygous
 nonsense variant
-[PMID:42278511 "we identified a nonsense mutation in Karyopherin subunit α7 (KPNA7, c.49C>T, p.R17X)"];
+[source: PMID:42278511 "we identified a nonsense mutation in Karyopherin subunit α7 (KPNA7, c.49C>T, p.R17X)"];
 single family, mechanism speculative. The same abstract cites earlier claims of
 recessive KPNA7 variants in a neurodevelopmental/epilepsy phenotype. Heterozygous
 carriers of PREMBA alleles (parents of affected women) are not described as having

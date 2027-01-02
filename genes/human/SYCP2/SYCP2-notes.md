@@ -25,69 +25,40 @@ synaptonemal complex. It partners with SYCP3 through a short C-terminal coiled c
 carries a long N-terminal region with an ordered domain followed by a HORMAD-binding
 closure motif.
 
-- Lateral element location (rat): [PMID:9933407 "SCP2 and SCP3 are major protein
-  components of the lateral elements (LEs) of synaptonemal complexes (SCs) of the rat"].
-- SYCP3 binding and axis assembly (mouse): [PMID:16717126 "We find that SYCP2 forms
-  heterodimers with SYCP3 both in vitro and in vivo. An evolutionarily conserved coiled
-  coil domain in SYCP2 is required for binding to SYCP3."]; [PMID:16717126 "Sycp2 mutant
-  spermatocytes exhibit failure in the formation of AEs and chromosomal synapsis."];
-  [PMID:16717126 "demonstrating that SYCP2 is a primary determinant of AEs/LEs and, thus,
-  is required for the incorporation of SYCP3 into SCs."]
-- Filament core (mouse proteins in vitro): [PMID:30657449 "We next find that axis core
-  proteins form homotetrameric (Red1) or heterotetrameric (SYCP2:SYCP3 and ASY3:ASY4)
-  coiled-coil assemblies that further oligomerize into micron-length filaments."]
-- HORMAD recruitment: [PMID:30657449 "We identify HORMAD-binding closure motifs in both
-  mammalian SYCP2 and plant ASY3, supporting these proteins’ identification as Red1
-  homologs and strongly suggesting a role in meiotic HORMAD recruitment to meiotic
-  chromosomes."] The motif was mapped in the mouse protein (residues 395-414) and binds
-  HORMAD2; binding to HORMAD1 was not demonstrated: [PMID:30657449 "Finally, despite the
-  overall similarity between HORMAD1 and HORMAD2, we have so far been unable to
-  demonstrate an interaction between SYCP2 and HORMAD1."]
-- Architecture in situ: [PMID:31444302 "Our data show that SYCP3 and the SYCP2 C
-  terminus, which are known to form filaments in vitro, form a compact core around which
-  cohesin complexes, HORMADs, and the N terminus of SYCP2 are arrayed."]
-- Link to the transverse filament: [PMID:19034475 "Using the yeast two-hybrid system, we
-  were able to demonstrate that the C-terminus of SYCP1 directly interacts with SYCP2."]
-  and [PMID:19034475 "We propose that SYCP2 acts as a linker between SYCP1 and SYCP3 and
-  therefore would be the missing connecting link between LEs and TFs essential for proper
-  chromosome synapsis."]
-- Centromeres: [PMID:15870106 "it has been shown that SYCP3 and SYCP2 associate with the
-  centromere regions of male, but not female, metaphase-I chromosomes"]; the N-terminal
+- Lateral element location (rat): [source: PMID:9933407 "SCP2 and SCP3 are major protein components of the lateral elements (LEs) of synaptonemal complexes (SCs) of the rat"].
+- SYCP3 binding and axis assembly (mouse): [source: PMID:16717126 "We find that SYCP2 forms heterodimers with SYCP3 both in vitro and in vivo. An evolutionarily conserved coiled coil domain in SYCP2 is required for binding to SYCP3."]; [source: PMID:16717126 "Sycp2 mutant spermatocytes exhibit failure in the formation of AEs and chromosomal synapsis."];
+  [source: PMID:16717126 "demonstrating that SYCP2 is a primary determinant of AEs/LEs and, thus, is required for the incorporation of SYCP3 into SCs."]
+- Filament core (mouse proteins in vitro): [source: PMID:30657449 "We next find that axis core proteins form homotetrameric (Red1) or heterotetrameric (SYCP2:SYCP3 and ASY3:ASY4) coiled-coil assemblies that further oligomerize into micron-length filaments."]
+- HORMAD recruitment: [source: PMID:30657449 "We identify HORMAD-binding closure motifs in both mammalian SYCP2 and plant ASY3, supporting these proteins’ identification as Red1 homologs and strongly suggesting a role in meiotic HORMAD recruitment to meiotic chromosomes."] The motif was mapped in the mouse protein (residues 395-414) and binds
+  HORMAD2; binding to HORMAD1 was not demonstrated: [source: PMID:30657449 "Finally, despite the overall similarity between HORMAD1 and HORMAD2, we have so far been unable to demonstrate an interaction between SYCP2 and HORMAD1."]
+- Architecture in situ: [source: PMID:31444302 "Our data show that SYCP3 and the SYCP2 C terminus, which are known to form filaments in vitro, form a compact core around which cohesin complexes, HORMADs, and the N terminus of SYCP2 are arrayed."]
+- Link to the transverse filament: [source: PMID:19034475 "Using the yeast two-hybrid system, we were able to demonstrate that the C-terminus of SYCP1 directly interacts with SYCP2."]
+  and [source: PMID:19034475 "We propose that SYCP2 acts as a linker between SYCP1 and SYCP3 and therefore would be the missing connecting link between LEs and TFs essential for proper chromosome synapsis."]
+- Centromeres: [source: PMID:15870106 "it has been shown that SYCP3 and SYCP2 associate with the centromere regions of male, but not female, metaphase-I chromosomes"]; the N-terminal
   region of mouse SYCP2 binds centromere proteins CENP-J and CENP-F in yeast two-hybrid
-  and co-immunoprecipitation from COS-7 cells [PMID:28150150 "Taken together, our data
-  suggest that the mSYCP2 NTR interacts with the centromere during meiosis I."]
-- Zebrafish: [PMID:32092049 "Sycp2 is required for assembly of the synaptonemal complex
-  and early meiotic events in zebrafish spermatocytes."]
+  and co-immunoprecipitation from COS-7 cells [source: PMID:28150150 "Taken together, our data suggest that the mSYCP2 NTR interacts with the centromere during meiosis I."]
+- Zebrafish: [source: PMID:32092049 "Sycp2 is required for assembly of the synaptonemal complex and early meiotic events in zebrafish spermatocytes."]
 
 ## Is SYCP2 a DNA-binding protein?
 
 GOA carries DNA binding (NAS, PMID:10341103). That paper has no abstract and was not
 read. What the accessible literature says is that DNA binding is predicted from sequence
-motifs, not shown: [PMID:28150150 "SYCP2 has 1,500 amino acids and contains multiple
-potential DNA binding motifs."], and UniProt phrases it as "May be involved in the
+motifs, not shown: [source: PMID:28150150 "SYCP2 has 1,500 amino acids and contains multiple potential DNA binding motifs."], and UniProt phrases it as "May be involved in the
 organization of chromatin by temporarily binding to DNA scaffold attachment regions"
 (by similarity). No direct DNA-binding assay of SYCP2 was found. Row left `UNDECIDED`;
 recorded as a knowledge gap.
 
 ## Human disease: which inheritance?
 
-- [PMID:31866047 "Exome sequencing of infertile males revealed three heterozygous SYCP2
-  frameshift variants in additional subjects with cryptozoospermia and azoospermia."]
+- [source: PMID:31866047 "Exome sequencing of infertile males revealed three heterozygous SYCP2 frameshift variants in additional subjects with cryptozoospermia and azoospermia."]
   The index case had a balanced translocation with SYCP2 overexpression from the
   derivative chromosome, and the mechanism was modelled in budding yeast
-  [PMID:31866047 "Modeling the dysregulation in budding yeast resulted in disrupted
-  structural integrity of the synaptonemal complex"].
-- A later homozygous case argues for recessive inheritance: [PMID:37337432 "this variant
-  was inherited from heterozygous parental carriers by natural reproduction."] and
-  [PMID:37337432 "Thus, this study revealed that SYCP2 associated with NOA segregates in
-  an autosomal recessive inheritance pattern, rather than an autosomal dominant
-  pattern."] with [PMID:37337432 "spermatogenesis was arrested at the zygotene stage in
-  the proband with NOA."]
+  [source: PMID:31866047 "Modeling the dysregulation in budding yeast resulted in disrupted structural integrity of the synaptonemal complex"].
+- A later homozygous case argues for recessive inheritance: [source: PMID:37337432 "this variant was inherited from heterozygous parental carriers by natural reproduction."] and
+  [source: PMID:37337432 "Thus, this study revealed that SYCP2 associated with NOA segregates in an autosomal recessive inheritance pattern, rather than an autosomal dominant pattern."] with [source: PMID:37337432 "spermatogenesis was arrested at the zygotene stage in the proband with NOA."]
 - Mouse: heterozygotes for the coiled-coil deletion allele are fertile
-  [PMID:16717126 "both heterozygous (Sycp2 +/−) males and females are fertile, suggesting
-  the absence of dominant-negative effects by SYCP2t."]; homozygous males are sterile and
-  females subfertile [PMID:16717126 "males are sterile because of a block in meiosis,
-  whereas females are subfertile with sharply reduced litter size."]
+  [source: PMID:16717126 "both heterozygous (Sycp2 +/−) males and females are fertile, suggesting the absence of dominant-negative effects by SYCP2t."]; homozygous males are sterile and
+  females subfertile [source: PMID:16717126 "males are sterile because of a block in meiosis, whereas females are subfertile with sharply reduced litter size."]
 - For the dismech cross-check: the commonly stated "heterozygous loss of function causes
   male infertility" is the weaker reading. The mouse heterozygote and the fertile human
   carrier parents both point to a recessive loss-of-function mechanism; the heterozygous

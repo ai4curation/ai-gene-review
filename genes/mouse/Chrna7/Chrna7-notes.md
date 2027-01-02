@@ -190,5 +190,5 @@ No `NEW` rows were added. Candidates considered and rejected:
   `reference_review`; the amyloid rows are kept non-core or marked over-annotated rather than resolved here.
 - ~~The six rat-sourced rows listed above need someone with access to PMID:12748066, PMID:22593058,
   PMID:20505147, PMID:21762741 and PMID:11588172.~~ [Correction, PR review: these papers, and PMID:12244045,
-  are cached and were read; see "Rat ISO rows read from the cache" above. The four abstract-only
+  are cached and were read; see the section on rat ISO rows read from the cache, above. The four abstract-only
   sources (PMID:12748066, PMID:22593058, PMID:21762741, PMID:12244045) could still be read in full.]

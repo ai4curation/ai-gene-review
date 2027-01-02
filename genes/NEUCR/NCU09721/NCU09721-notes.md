@@ -40,7 +40,7 @@ The ProtNLM2 outputs (`*-protnlm-*` files) were not opened or used.
   or alternative gene model. The PANTHER PTHR11134 hit spans 18-604, which is the adaptin trunk. The
   length matches its Fusarium (V6RKE4, 747 aa) and Aspergillus (AN3029, 766 aa) orthologs. The protein
   lacks a beta-appendage domain, as expected for Dikarya beta1
-  [PMID:28220754 "clathrin binding domains are also missing from the AP-1 β subunit (β1) of all Dikarya"].
+  [source: PMID:28220754 "clathrin binding domains are also missing from the AP-1 β subunit (β1) of all Dikarya"].
 - UniProt gives only the family (PTHR11134) and no subfamily. The family review
   (interpro/panther/PTHR11134/PTHR11134-review.yaml) asserts no subfamily or PAINT node placement for
   the target, so there is no disagreement to report. Its comment that NCU09721 "needs AP-1 placement

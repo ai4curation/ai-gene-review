@@ -7,7 +7,7 @@
   no `GN` line for the symbol-based resolver. The resulting GOA seed has one
   UniProtKB-SubCell row for `GO:0005576` extracellular region, and UniProt does
   not assign this entry to a PANTHER family
-  [file:genes/IXOSC/ixonnexin/ixonnexin-uniprot.txt, "DR   InterPro; IPR011694; Ixonnexin-like."].
+  [source: file:IXOSC/ixonnexin/ixonnexin-uniprot.txt "InterPro; IPR011694; Ixonnexin-like."].
 
 - The Falcon/perplexity deep-research recipe did not emit a provider research
   file in this environment, so this pass used manual primary-literature review

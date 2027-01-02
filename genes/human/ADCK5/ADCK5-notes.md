@@ -37,11 +37,7 @@ receives it by no route at all.
 ## Family and structural basis (see `ADCK5-bioinformatics/`)
 
 ADCK5 is a UbiB-family atypical kinase. Stefely et al. defined the UbiB-specific features
-[PMID:25498144 "including a unique and invariant KxGQ motif"; "an atypical AAAS motif in an
-alanine-rich (A-rich) loop that replaces the canonical glycine-rich (G-rich)
-nucleotide-binding loop"], and argued they inhibit protein-kinase function — [PMID:25498144
-"the KxGQ domain is likely to be an autoinhibitory domain because it fills the space
-normally occupied by peptide or protein substrates in typical protein kinases"].
+[source: PMID:25498144 "including a unique and invariant KxGQ motif"] [source: PMID:25498144 "an atypical AAAS motif in an alanine-rich (A-rich) loop that replaces the canonical glycine-rich (G-rich) nucleotide-binding loop"], and argued they inhibit protein-kinase function — [source: PMID:25498144 "the KxGQ domain is likely to be an autoinhibitory domain because it fills the space normally occupied by peptide or protein substrates in typical protein kinases"].
 
 A MAFFT alignment of the five human UbiB proteins + yeast Coq8p + *E. coli* UbiB + PKA Cα
 (negative control), with every published reference residue asserted before use, shows
@@ -67,12 +63,8 @@ resolve to the same alignment column (391).
 ## The mirror error, avoided
 
 "UbiB proteins are not protein kinases" would be too strong. COQ8A/Coq8p indeed lack
-generic in-trans activity [PMID:27499294 "neither catalyzes canonical protein kinase
-activity"], but **COQ8B has a demonstrated protein substrate**: [PMID:38425362 "COQ3, but
-not COQ6, is phosphorylated by COQ8B at multiple sites"]. The same paper excludes
-small-molecule kinase activity for COQ8B [PMID:38425362 "GC/MS analyses did not detect any
-phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule
-kinase"]. (Caveat worth carrying: that study used ancestral-sequence-reconstructed COQ8
+generic in-trans activity [source: PMID:27499294 "neither catalyzes canonical protein kinase activity"], but **COQ8B has a demonstrated protein substrate**: [source: PMID:38425362 "COQ3, but not COQ6, is phosphorylated by COQ8B at multiple sites"]. The same paper excludes
+small-molecule kinase activity for COQ8B [source: PMID:38425362 "GC/MS analyses did not detect any phosphorylated CoQ intermediates, suggesting that the enzyme is not a small-molecule kinase"]. (Caveat worth carrying: that study used ancestral-sequence-reconstructed COQ8
 proteins, so it is a statement about the reconstructed tetrapod enzyme.)
 
 So the right reading for ADCK5 is: *generic* Ser/Thr kinase activity is unsupported and
@@ -86,8 +78,7 @@ need direct assay. GOA reflects this correctly today by carrying no MF term at a
   (`ECO:0000255`). That maps to SubCell `SL-0162` → the `GO:0016020 membrane` IEA row.
 
 - The mitochondrion is better supported: MitoCoP high-confidence mitochondrial proteome
-  (PMID:34800366, HTP); [PMID:25498144 "In eukaryotes, UbiB homologs are found exclusively
-  in mitochondria"]; and 17 of ADCK5's 25 distinct IntAct partners from the mitochondrial
+  (PMID:34800366, HTP); [source: PMID:25498144 "In eukaryotes, UbiB homologs are found exclusively in mitochondria"]; and 17 of ADCK5's 25 distinct IntAct partners from the mitochondrial
   interactome study (PMID:27499296) are UniProt-annotated to the mitochondrion.
 
 - **Asymmetry worth reporting, correctly attributed.** ADCK1 and ADCK2 receive
@@ -100,7 +91,7 @@ need direct assay. GOA reflects this correctly today by carrying no MF term at a
   paralogs have a dedicated experimental localisation that ADCK5 does not.
 
 - **But the reason ADCK5 lacks it is absence of testing, not a negative result** — that study
-  states plainly [PMID:33988507 "ADCK5 and OBSCN were absent from the library"]. QuickGO
+  states plainly [source: PMID:33988507 "ADCK5 and OBSCN were absent from the library"]. QuickGO
   returns 0 annotations for Q3MIX3 from that reference, consistent with never having been
   assayed. So the UniProt correction request stands, but on ADCK5's own evidence (MitoCoP HTP;
   17/25 mitochondrial interactome partners; family-wide mitochondrial distribution) rather
@@ -137,9 +128,7 @@ proliferation. Y2H places both proteins in the yeast nucleus and so removes the 
 constraint.
 
 **The compartment argument is an assumption, and is stated as one.** It holds if ADCK5's
-kinase-like domain faces the matrix, as COQ8A's C-terminus is measured to do [PMID:27499294
-"endogenous COQ8A is partially buried in the inner mitochondrial membrane with its C-terminus
-facing the matrix"] — but ADCK5's own sidedness has never been measured, and an outer-membrane
+kinase-like domain faces the matrix, as COQ8A's C-terminus is measured to do [source: PMID:27499294 "endogenous COQ8A is partially buried in the inner mitochondrial membrane with its C-terminus facing the matrix"] — but ADCK5's own sidedness has never been measured, and an outer-membrane
 anchor presenting the domain to the cytosol is not excluded. That is the same uncertainty that
 stops this review proposing `GO:0031966`, so leaning on the compartment argument while
 declining the localisation refinement would be inconsistent. The verdict does not need it: the

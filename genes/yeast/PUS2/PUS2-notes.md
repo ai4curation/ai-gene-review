@@ -17,21 +17,11 @@
 
 - Pus2 is a TruA-family (PUS1/PUS2-like) pseudouridine synthase that modifies
   positions 27 and 28 of mitochondrial tRNAs; the same positions in cytoplasmic tRNAs
-  are modified by its paralog Pus1 [PMID:17684231 "Our results demonstrate that Pus2p
-  is a mitochondrial-specific tRNA:Psi-synthase acting at positions 27 and 28 in
-  tRNAs."; "here we show the existence of an enzyme specifically dedicated to
-  mitochondrial tRNA modification (Pus2p), the corresponding modification in
-  cytoplasmic tRNAs being catalyzed by another protein (Pus1p)."].
-- Catalytic Asp56 was tested in vivo [PMID:17684231 "The importance of the Asp56
-  residue in the conserved ARTD motif of the Pus2p catalytic site is demonstrated in
-  vivo."].
-- Mitochondrial targeting without a classical presequence [PMID:17684231 "in spite of
-  the absence of a characteristic N-terminal targeting signal, our data strongly
-  suggest an efficient and rapid targeting of Pus2p in yeast mitochondria."]. The
+  are modified by its paralog Pus1 [source: PMID:17684231 "Our results demonstrate that Pus2p is a mitochondrial-specific tRNA:Psi-synthase acting at positions 27 and 28 in tRNAs."] [source: PMID:17684231 "here we show the existence of an enzyme specifically dedicated to mitochondrial tRNA modification (Pus2p), the corresponding modification in cytoplasmic tRNAs being catalyzed by another protein (Pus1p)."].
+- Catalytic Asp56 was tested in vivo [source: PMID:17684231 "The importance of the Asp56 residue in the conserved ARTD motif of the Pus2p catalytic site is demonstrated in vivo."].
+- Mitochondrial targeting without a classical presequence [source: PMID:17684231 "in spite of the absence of a characteristic N-terminal targeting signal, our data strongly suggest an efficient and rapid targeting of Pus2p in yeast mitochondria."]. The
   cached record is abstract-only, so the exact localization assay was not read here.
-- Pseudo-seq found a small set of Pus2-dependent mRNA sites [PMID:25192136 "Pus2, a
-  close paralog of Pus1, had 14 mRNA targets with a weak sequence consensus distinct
-  from Pus1"]. How a mitochondria-dedicated enzyme reaches nucleus-encoded mRNAs is
+- Pseudo-seq found a small set of Pus2-dependent mRNA sites [source: PMID:25192136 "Pus2, a close paralog of Pus1, had 14 mRNA targets with a weak sequence consensus distinct from Pus1"]. How a mitochondria-dedicated enzyme reaches nucleus-encoded mRNAs is
   not explained in the literature I checked.
 - PANTHER places PUS2 below a Saccharomycetaceae duplication node (PTN000124777) that
   separates it from Pus1 (SGD:S000006133); SGD describes PUS1/PUS2 as whole-genome
@@ -66,13 +56,9 @@ EC 4.2.1.70.
 within mitochondrial tRNAs. Substrate and product are nucleotides inside an RNA chain;
 free uracil, ribose 5-phosphate and pseudouridine 5'-phosphate are not involved.
 
-- [PMID:17684231 "Our results demonstrate that Pus2p is a mitochondrial-specific
-  tRNA:Psi-synthase acting at positions 27 and 28 in tRNAs."]
-- [PMID:42342388 "The isomerization of uridine (U) to pseudouridine (Ψ) is catalyzed
-  by members of the pseudouridine synthase (Pus) family throughout all domains of
-  life."]
-- [PMID:31907295 "This RNA modification is introduced on the RNA by site-specific
-  transglycosylation of uridine (U), a process mediated by pseudouridine synthases."]
+- [source: PMID:17684231 "Our results demonstrate that Pus2p is a mitochondrial-specific tRNA:Psi-synthase acting at positions 27 and 28 in tRNAs."]
+- [source: PMID:42342388 "The isomerization of uridine (U) to pseudouridine (Ψ) is catalyzed by members of the pseudouridine synthase (Pus) family throughout all domains of life."]
+- [source: PMID:31907295 "This RNA modification is introduced on the RNA by site-specific transglycosylation of uridine (U), a process mediated by pseudouridine synthases."]
 
 The model also puts YUMPS in the cytosol, whereas Pus2 is mitochondrial.
 
@@ -81,20 +67,10 @@ The model also puts YUMPS in the cytosol, whereas Pus2 is mitochondrial.
 glycosidase (E. coli YeiN/PsuG, Arabidopsis PUMY), and the characterized enzymes run
 it in the degradative direction:
 
-- [PMID:18591240 "catalyzes the conversion of pseudouridine 5'-phosphate to uracil and
-  ribose 5-phosphate in a divalent cation-dependent manner."; "Though this reaction is
-  easily reversible, the association of YeiN with pseudouridine kinase indicates that
-  it serves physiologically to metabolize pseudouridine 5'-phosphate rather than to form
-  it."]
-- [PMID:31907295 "pseudouridine is catabolized in the peroxisome by (1) a
-  pseudouridine kinase (PUKI) from the PfkB family that generates 5'-pseudouridine
-  monophosphate (5'-ΨMP) and (2) a ΨMP glycosylase (PUMY) that hydrolyzes ΨMP to
-  uracil and ribose-5-phosphate."]
-- [PMID:23066817 "In this pathway, Ψ is first converted to Ψ 5'-monophosphate (ΨMP) by
-  Ψ kinase and then ΨMP is degraded by ΨMP glycosidase to uracil and ribose
-  5-phosphate."]
-- [PMID:31907295 "some fungi and most animals (except mammals) possess a PUMY-PUKI
-  fusion protein, likely in mitochondria."]
+- [source: PMID:18591240 "catalyzes the conversion of pseudouridine 5'-phosphate to uracil and ribose 5-phosphate in a divalent cation-dependent manner."] [source: PMID:18591240 "Though this reaction is easily reversible, the association of YeiN with pseudouridine kinase indicates that it serves physiologically to metabolize pseudouridine 5'-phosphate rather than to form it."]
+- [source: PMID:31907295 "pseudouridine is catabolized in the peroxisome by (1) a pseudouridine kinase (PUKI) from the PfkB family that generates 5'-pseudouridine monophosphate (5'-ΨMP) and (2) a ΨMP glycosylase (PUMY) that hydrolyzes ΨMP to uracil and ribose-5-phosphate."]
+- [source: PMID:23066817 "In this pathway, Ψ is first converted to Ψ 5'-monophosphate (ΨMP) by Ψ kinase and then ΨMP is degraded by ΨMP glycosidase to uracil and ribose 5-phosphate."]
+- [source: PMID:31907295 "some fungi and most animals (except mammals) possess a PUMY-PUKI fusion protein, likely in mitochondria."]
 
 **Does S. cerevisiae have a pseudouridine-5'-phosphate glycosidase?** UniProt queries
 run 2026-12-09:
@@ -150,28 +126,21 @@ that no other yeast protein can catalyse the reaction.
 
 - The PMC full text of PMID:17684231 (PMC1986808) is now cached, which closes the three
   points left open above as "abstract-only":
-  - Position 72: [PMID:17684231 "The data presented demonstrate that Pus2p is a yeast
-    mitochondrial RNA:Ψ-synthase acting at positions 27 and 28, but not at position 72."]
+  - Position 72: [source: PMID:17684231 "The data presented demonstrate that Pus2p is a yeast mitochondrial RNA:Ψ-synthase acting at positions 27 and 28, but not at position 72."]
     The SGD description is now VERIFIED on that clause.
-  - Localization assay: [PMID:17684231 "we showed by Western Blot analysis that the S10
-    cell-free soluble extract is devoid of HA-tagged Pus2p"]. This is a soluble/insoluble
+  - Localization assay: [source: PMID:17684231 "we showed by Western Blot analysis that the S10 cell-free soluble extract is devoid of HA-tagged Pus2p"]. This is a soluble/insoluble
     fractionation, so it does not resolve a submitochondrial compartment.
-  - Compartment partition with Pus1: [PMID:17684231 "However, it has a strict
-    cytoplasmic/nuclear localization and therefore only modifies cytoplasmic tRNAs in vivo.
-    In contrast, Pus2p is very rapidly targeted to mitochondria and is not present in a
-    yeast soluble cell fraction."]
+  - Compartment partition with Pus1: [source: PMID:17684231 "However, it has a strict cytoplasmic/nuclear localization and therefore only modifies cytoplasmic tRNAs in vivo. In contrast, Pus2p is very rapidly targeted to mitochondria and is not present in a yeast soluble cell fraction."]
 - Nucleus IBA row: the failure mode is now COMPARTMENT_OR_COMPLEX_MISMATCH. By the tree
   four of the five seeds are SF4 orthologs of PUS2 and only Pus1 is a paralog; the
   objection is that the ancestral dual localization was partitioned after the
   Saccharomycetaceae duplication, not that the donors are the wrong kind of homolog.
 - Mitochondrial matrix (GO:0005759): not added. Only one positive line (the substrates,
-  mitochondrial tRNAs, are matrix species). Pus2 has no presequence [PMID:17684231 "no
-  clear mitochondrial signal peptide was found at the N-terminus of Pus2p"], the
+  mitochondrial tRNAs, are matrix species). Pus2 has no presequence [source: PMID:17684231 "no clear mitochondrial signal peptide was found at the N-terminus of Pus2p"], the
   fractionation does not resolve the sub-compartment, and the cyberian report says
   organellar proteomics placed Pus2 in an "ambiguous" submitochondrial class. That falls
   short of the two independent lines `projects/ORGANELLES.md` asks for.
 - Added a BIOLOGY knowledge gap for the unknown import route, which the paper itself
-  leaves open [PMID:17684231 "This indicates that Pus2p probably uses another mechanism
-  for efficient transport into mitochondria."].
+  leaves open [source: PMID:17684231 "This indicates that Pus2p probably uses another mechanism for efficient transport into mitochondria."].
 - The iMM904 citation above now names the BiGG model URL and file hash instead of a
   user-local cache path.

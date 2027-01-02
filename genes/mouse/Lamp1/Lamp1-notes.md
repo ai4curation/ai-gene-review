@@ -7,7 +7,7 @@
 - No deep-research API available; manual synthesis in `Lamp1-deep-research-manual.md`.
 - PMID:22147702 was flagged as "key" by the batch task, but it only uses an anti-rat
   LAMP-1 antibody as a lysosomal marker in rat hepatoma cells
-  [PMID:22147702 "Large vacuoles were stained by the antibody against LAMP-1, a major component of the lysosomal membrane"].
+  [source: PMID:22147702 "Large vacuoles were stained by the antibody against LAMP-1, a major component of the lysosomal membrane"].
   Cited as LOW relevance background.
 
 ### Decisions
@@ -18,9 +18,9 @@
   `cytoplasm`, `membrane`: correct but general for a type I membrane protein -> MODIFY to the
   membrane sub-term the gene already carries.
 - Core MF: ion channel inhibitor activity (TMEM175) in lysosomal lumen acidification
-  [PMID:37390818 "LAMP-1 and LAMP-2 directly interact with and inhibit the activity of the lysosomal cation channel TMEM175"].
+  [source: PMID:37390818 "LAMP-1 and LAMP-2 directly interact with and inhibit the activity of the lysosomal cation channel TMEM175"].
   This is human data; mouse carries it by ISS/ISO. Lamp1-/- mice have normal lysosomal pH
-  [PMID:10212251 "Lysosomal properties, such as enzyme activities, lysosomal pH, osmotic stability, density, shape, and subcellular distribution were not changed in comparison with controls"],
+  [source: PMID:10212251 "Lysosomal properties, such as enzyme activities, lysosomal pH, osmotic stability, density, shape, and subcellular distribution were not changed in comparison with controls"],
   consistent with LAMP-2 redundancy.
 - `lysosomal lumen pH elevation` ISO (GO:0035752): direction inverted relative to the
   TMEM175-inhibition biology; human source row no longer in GOA. MODIFY to lysosomal lumen

@@ -9,12 +9,9 @@
   `Pim1-deep-research-manual.md`.
 - PMID:20097747 (requested key paper) is a rat myocardial-infarction study of a
   hyaluronan butyric/retinoic ester (HBR); it shows only that HBR induces pim-1
-  transcription in rat cardiomyocytes and Stro-1 cells ["HBR enhanced the transcription
-  of vascular endothelial growth factor, hepatocyte growth factor, kdr, akt, and
-  pim-1."]. It is expression evidence and does not support any NEW process term.
+  transcription in rat cardiomyocytes and Stro-1 cells [source: PMID:20097747 "HBR enhanced the transcription of vascular endothelial growth factor, hepatocyte growth factor, kdr, akt, and pim-1."]. It is expression evidence and does not support any NEW process term.
 - Only rat-specific functional evidence for the kinase: PMID:10373478 (abstract only),
-  cited by UniProt P26794 for CDC25A phosphorylation/interaction ["Pim-1 physically
-  interacts with Cdc25A both in vitro and in vivo and phosphorylates Cdc25A."].
+  cited by UniProt P26794 for CDC25A phosphorylation/interaction [source: PMID:10373478 "Pim-1 physically interacts with Cdc25A both in vitro and in vivo and phosphorylates Cdc25A."].
 - No NEW annotations proposed. Candidate terms considered and rejected:
   - response to retinoic acid / butyrate (from PMID:20097747): expression only.
   - mitochondrion localization (PMID:20203306): mouse hearts + overexpressed GFP-Pim-1

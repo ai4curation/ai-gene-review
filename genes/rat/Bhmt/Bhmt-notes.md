@@ -4,8 +4,7 @@
   expected; 30 GOA rows.
 - Literature: see `Bhmt-deep-research-manual.md` (no provider keys; manual synthesis).
 - Core function: betaine-homocysteine S-methyltransferase activity (GO:0047150), zinc-dependent,
-  homotetramer; in cytosol (and a minor nuclear pool) [PMID:28288879 "Nuclear BHMT is an active
-  homotetramer in normal liver"]. Processes: L-methionine salvage (homocysteine remethylation) and
+  homotetramer; in cytosol (and a minor nuclear pool) [source: PMID:28288879 "Nuclear BHMT is an active homotetramer in normal liver"]. Processes: L-methionine salvage (homocysteine remethylation) and
   amino-acid betaine catabolic process.
 - methyltransferase activity rows -> MODIFY to GO:0047150.
 - GO:0006577 amino-acid betaine metabolic process -> MODIFY to child GO:0006579 (checked with OAK:

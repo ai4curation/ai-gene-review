@@ -1,0 +1,15 @@
+# B4GALT3 Curation Notes (`UniProtKB:O60512`, `PANTHER:PTHR19300:SF33`)
+
+## 2027-01-01 — Batch 97 (`PANTHER:PTHR19300`) Initial `COMPLETE` Review
+
+- **Identity & Phylogenetic / Structural Context**:
+  - Human `B4GALT3` (`UniProtKB:O60512`, SV 2, 393 aa, `HGNC:926`, `PTN002499587`) belongs to vertebrate subfamily `PTHR19300:SF33`, diverging at `PTN008569013` as the sister outgroup to the `B4GALT1`/`B4GALT2` pair (`57.4%` catalytic identity to `B4GALT1`) [source: file:human/B4GALT3/B4GALT3-phylo.yaml "PAINT node PTN001061236 is the family root, a speciation node at Metazoa-Choanoflagellida, with 270 leaves in 35 species and 17 subfamilies."].
+  - Non-circular alignment audit (`PTHR19300-bioinformatics/survey.tsv`) confirms 1-based canonical active-site residues on `O60512` (SV 2): luminal disulfides `Cys77-Cys119` and `Cys190-Cys209`, metal-binding `Asp195-Val196-Asp197` (`DXD`), donor-pocket gatekeeper **`Tyr233`** (`20/20` conserved as `Tyr` across high-coverage `SF33` leaves, sterically excluding `UDP-GalNAc`), catalytic loop `Trp258`/`Glu261`/`Asp262`/`Asp263`, and Mn2+ ligand `His291`. Unlike `B4GALT1`/`B4GALT2`, `B4GALT3` carries a unique C-terminal luminal extension (`~350-393`) and is insensitive to alpha-lactalbumin lactose-synthase switching.
+- **Core Functions & Localization**:
+  - Cloned and assayed in `PMID:9405390` (`GO:0003831`, `GO:0003945`, and neolacto-series glycolipid `Lc3Cer -> nLc4Cer`, `EC 2.4.1.275`) and profiled on branched N-glycans in `PMID:11588157`.
+  - Direct human immunofluorescence in HeLa cells (`PMID:33477664`) places endogenous `B4GALT3` in the trans-Golgi network alongside `TGN46` [source: PMID:33477664 "In the control HeLa cells, GM130 ( cis-Golgi marker), GORASP2 (medial-Golgi), B4GALT3 (TGN) and TGN46 (TGN), were present in structures near one pole of the nucleus, as expected for Golgi proteins."].
+- **Adjudication of `GO:0006678` (`glucosylceramide metabolic process`, `IDA` `PMID:9405390`)**:
+  - `BHF-UCL` (`ARUK_UCL`) annotated `GO:0006678` from `PMID:9405390` (`full_text_available: false`), corresponding to minor in vitro turnover on GlcCer (`RHEA:62552`) alongside `B4GALT3`'s robust neolacto-series activity on terminal beta-GlcNAc glycolipids (`Lc3Cer -> nLc4Cer`). Because `B4GALT5` and `B4GALT6` account for 100% of physiological GlcCer -> LacCer biosynthesis in cells and mice (`PMID:24498430`, `PMID:30114188`), `GO:0006678` is marked `MARK_AS_OVER_ANNOTATED` with a `PROBABLE` + `CHECK` `source_defects` record on `ARUK_UCL` (suggesting `GO:0006688` `glycosphingolipid biosynthetic process`) and a `full_text_request` on `PMID:9405390`.
+  - Added `NEW` process annotations `GO:0006487` (`protein N-linked glycosylation`, `IDA`, `PMID:11588157`), `GO:0006688` (`glycosphingolipid biosynthetic process`, `IDA`, `PMID:9405390`), and `GO:0009312` (`oligosaccharide biosynthetic process`, `IDA`, `PMID:9405390`).
+- **Affinage Audit (`B4GALT3-deep-research-affinage.md`)**:
+  - Audited in `references` (`correctness: DISPUTED`) with `AFFINAGE` `source_defects` for `GO:0140096` (`REPOINT -> GO:0003831`) and missing `GO:0000139` on `localization` (`ADD`).

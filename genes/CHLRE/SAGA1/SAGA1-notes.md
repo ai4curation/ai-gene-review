@@ -20,33 +20,33 @@ No `-deep-research-*.md` file exists for this gene.
 ## Literature summary
 
 ### Itakura et al. 2019 (PMID:31455733): discovery, phenotype, Rubisco binding
-- Named for the abnormal starch sheath plates in the mutant [PMID:31455733 "SAGA1 contains a starch binding motif, suggesting that it may directly regulate starch sheath morphology"].
-- CBM20 conserved residues are present, but starch binding was only predicted in 2019 [PMID:31455733 "All 5 highly conserved residues necessary for starch binding are present in SAGA1, suggesting that SAGA1 can bind starch"].
-- Rubisco binding by yeast two-hybrid, with no binding to EPYC1 [PMID:31455733 "We conclude that SAGA1 binds to Rubisco large and small subunits."].
-- saga1 has about 10 pyrenoids per cell, most of them without tubules. It is CCM-defective and grows poorly at low CO2 [PMID:31455733 "We conclude from these observations that SAGA1 is required for a functional CCM and for maximal CO2 uptake in cells acclimated to both low and high CO2."].
-- SAGA1-Venus localizes to puncta and streaks in the pyrenoid [PMID:31455733 "We conclude that SAGA1-Venus localizes to the pyrenoid."].
+- Named for the abnormal starch sheath plates in the mutant [source: PMID:31455733 "SAGA1 contains a starch binding motif, suggesting that it may directly regulate starch sheath morphology"].
+- CBM20 conserved residues are present, but starch binding was only predicted in 2019 [source: PMID:31455733 "All 5 highly conserved residues necessary for starch binding are present in SAGA1, suggesting that SAGA1 can bind starch"].
+- Rubisco binding by yeast two-hybrid, with no binding to EPYC1 [source: PMID:31455733 "We conclude that SAGA1 binds to Rubisco large and small subunits."].
+- saga1 has about 10 pyrenoids per cell, most of them without tubules. It is CCM-defective and grows poorly at low CO2 [source: PMID:31455733 "We conclude from these observations that SAGA1 is required for a functional CCM and for maximal CO2 uptake in cells acclimated to both low and high CO2."].
+- SAGA1-Venus localizes to puncta and streaks in the pyrenoid [source: PMID:31455733 "We conclude that SAGA1-Venus localizes to the pyrenoid."].
 
 ### Meyer et al. 2020 (PMID:33177094): the Rubisco-binding motif
 - SAGA1 carries the shared Rubisco-binding motif, and motif peptides bind Rubisco in vitro (SPR and peptide arrays).
-- In the authors' model, SAGA1 and SAGA2 tie the matrix to the starch sheath [PMID:33177094 "At the periphery of the matrix, the motif on starch-binding proteins SAGA1 and SAGA2 mediates interactions between the matrix and surrounding starch sheath."].
+- In the authors' model, SAGA1 and SAGA2 tie the matrix to the starch sheath [source: PMID:33177094 "At the periphery of the matrix, the motif on starch-binding proteins SAGA1 and SAGA2 mediates interactions between the matrix and surrounding starch sheath."].
 
 ### Photosynth Res 2023 (PMID:36656499; abstract only)
 - In saga1 mutants, CAS-dependent Ci-transporter genes (HLA3, LCIA) are not expressed and CAS is mislocalized. This is an indirect (retrograde signalling) consequence of a disrupted pyrenoid, not a SAGA1 activity. No GO term is proposed from it.
 
 ### Hennacy et al. 2024 (Nat Plants PMID:39548241; preprint PMID:39211136): tubule biogenesis
-- SAGA1 and MITH1 (homologues) together are necessary and sufficient for membranes to traverse the matrix. Neither protein alone does this in Arabidopsis, but the two together do [PMID:39548241 "These results demonstrate that SAGA1 and MITH1 together are sufficient to generate matrix-traversing thylakoid membranes in a heterologous system."].
-- SAGA1 localizes to the matrix-traversing membranes and is enriched at their periphery, where sheet-like thylakoids become tubules. It localizes normally in a starchless sta6 background, so its localization does not depend on the starch sheath [PMID:39548241 "indicating that SAGA1 does not require starch for its normal localization"].
-- SAGA1 co-pellets with membranes and binds MITH1 (IP-MS) and Rubisco [PMID:39548241 "SAGA1 was MITH1’s most-abundant specific interactor, and MITH1 was one of SAGA1’s most-specific interactors, indicating that the two proteins physically interact"].
-- Mechanistic model: SAGA1 makes the first adhesive contact between the thylakoid and the matrix, and MITH1 extends it [PMID:39548241 "SAGA1 is necessary for the initiation of matrix-traversing membranes as recognized by CYN7 (Fig. 3m–o) and CAH3 (Extended Data Fig. 8)."].
+- SAGA1 and MITH1 (homologues) together are necessary and sufficient for membranes to traverse the matrix. Neither protein alone does this in Arabidopsis, but the two together do [source: PMID:39548241 "These results demonstrate that SAGA1 and MITH1 together are sufficient to generate matrix-traversing thylakoid membranes in a heterologous system."].
+- SAGA1 localizes to the matrix-traversing membranes and is enriched at their periphery, where sheet-like thylakoids become tubules. It localizes normally in a starchless sta6 background, so its localization does not depend on the starch sheath [source: PMID:39548241 "indicating that SAGA1 does not require starch for its normal localization"].
+- SAGA1 co-pellets with membranes and binds MITH1 (IP-MS) and Rubisco [source: PMID:39548241 "SAGA1 was MITH1’s most-abundant specific interactor, and MITH1 was one of SAGA1’s most-specific interactors, indicating that the two proteins physically interact"].
+- Mechanistic model: SAGA1 makes the first adhesive contact between the thylakoid and the matrix, and MITH1 extends it [source: PMID:39548241 "SAGA1 is necessary for the initiation of matrix-traversing membranes as recognized by CYN7 (Fig. 3m–o) and CAH3 (Extended Data Fig. 8)."].
 
 ### Crans et al. 2026 (PNAS PMID:42090253; preprint PMID:41659582): direct starch binding
-- **Direct starch binding was measured.** A purified 10xHis-mVenus-2xSAGA1-CBM20 construct (a tandem copy of the SAGA1 CBM20) bound waxy maize starch granules, and the mVenus control did not. β-cyclodextrin and maltoheptaose competed with this binding [PMID:42090253 "We observed that both the 10×His-mVenus-2×SAGA1-CBM20 and the 10×His-mVenus-SAGA2-2×CBM20 proteins, but not a 10×His-mVenus control protein, bound to starch"].
+- **Direct starch binding was measured.** A purified 10xHis-mVenus-2xSAGA1-CBM20 construct (a tandem copy of the SAGA1 CBM20) bound waxy maize starch granules, and the mVenus control did not. β-cyclodextrin and maltoheptaose competed with this binding [source: PMID:42090253 "We observed that both the 10×His-mVenus-2×SAGA1-CBM20 and the 10×His-mVenus-SAGA2-2×CBM20 proteins, but not a 10×His-mVenus control protein, bound to starch"].
 - Caveat: the assay used an isolated, duplicated CBM20, not full-length SAGA1. This is ordinary domain-level IDA evidence for GO:2001070.
-- SAGA1 is enriched at starch-tubule-matrix junctions, and SAGA2 covers the rest of the interface. SAGA1 and SAGA2 redundantly localize the starch sheath to the pyrenoid. The saga1;saga2 double mutant has no pyrenoid starch sheath, although starch still forms in the stroma [PMID:42090253 "suggesting that SAGA1 and SAGA2 function redundantly to localize starch sheaths to the pyrenoid"].
+- SAGA1 is enriched at starch-tubule-matrix junctions, and SAGA2 covers the rest of the interface. SAGA1 and SAGA2 redundantly localize the starch sheath to the pyrenoid. The saga1;saga2 double mutant has no pyrenoid starch sheath, although starch still forms in the stroma [source: PMID:42090253 "suggesting that SAGA1 and SAGA2 function redundantly to localize starch sheaths to the pyrenoid"].
 - The authors suggest that SAGA1 and SAGA2 prime starch granule initiation at the pyrenoid surface. This is a hypothesis built on binding to maltoheptaose. It is not a demonstrated initiation activity, so GO:0062052 starch granule initiation is not proposed.
 
 ### Atkinson/Chan et al. 2024 (PNAS PMID:38241434): Arabidopsis proto-pyrenoid
-- SAGA1-mCherry rings the EPYC1-Rubisco condensate and recruits starch to it [PMID:38241434 "We found that SAGA1 did indeed recruit starch to the proto-pyrenoid condensate in Arabidopsis, including extended plate-like starch granules at the edge of the condensate."].
+- SAGA1-mCherry rings the EPYC1-Rubisco condensate and recruits starch to it [source: PMID:38241434 "We found that SAGA1 did indeed recruit starch to the proto-pyrenoid condensate in Arabidopsis, including extended plate-like starch granules at the edge of the condensate."].
 
 ### Expansion microscopy preprint 2026 (PMID:42465278)
 - SAGA1 forms narrow rings around the cylindrical tubules at their matrix entry sites, more peripheral than MITH1. This supports a pyrenoid tubule location.

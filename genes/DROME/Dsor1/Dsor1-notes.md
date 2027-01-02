@@ -22,7 +22,7 @@ than Dsor1 events.
 
 The four Reactome TAS cytosol rows are now ACCEPT. Reactome lists Dsor1 among the participants of all four
 events, as a member of the KSR-scaffolded complex that also holds Raf, CK2, PAR-1 and PP2A
-[Reactome:R-DME-209196 "UniProt:Q24324 Dsor1"], so the rows record the compartment Reactome gives Dsor1 in
+[source: Reactome:R-DME-209196 "UniProt:Q24324 Dsor1"], so the rows record the compartment Reactome gives Dsor1 in
 that complex and not a part in the PKA or CK2 reactions. The cytosol location agrees with the cytoplasmic MEK
 activity recorded in this review, and the same rows are accepted in the reviews of mts and Pp2A-29B. Participants
 were read from the Reactome ContentService on 2026-11-30; the cached entries R-DME-209196 and R-DME-209341 were

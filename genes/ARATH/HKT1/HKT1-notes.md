@@ -17,10 +17,7 @@ the wheat ortholog (TaHKT1), and does not reflect the Arabidopsis protein's sele
   At4g10310. 506 aa. Member of TrkH potassium transport family, HKT (TC 2.A.38.3)
   subfamily [UniProt Q84TI7].
 - Topology: four transmembrane-pore-transmembrane (4-TM-pore) repeats, i.e. a
-  K-channel-like architecture but as a single subunit [PMID:11344270 title
-  "Evidence in support of a four transmembrane-pore-transmembrane topology model for
-  the Arabidopsis thaliana Na+/K+ translocating AtHKT1 protein, a member of the
-  superfamily of K+ transporters"]. UniProt feature table lists 8 TM helices.
+  K-channel-like architecture but as a single subunit "Evidence in support of a four transmembrane-pore-transmembrane topology model for the Arabidopsis thaliana Na+/K+ translocating AtHKT1 protein, a member of the superfamily of K+ transporters" (PMID:11344270) (title). UniProt feature table lists 8 TM helices.
 - Cryo-EM structures available: PDB 8W9N, 8W9O (2.7-2.8 Å) [UniProt Q84TI7 DR PDB lines].
 - N-glycosylated at Asn-429; glycosylation not essential for function/targeting
   [PMID:11344270; UniProt PTM].
@@ -43,17 +40,14 @@ the wheat ortholog (TaHKT1), and does not reflect the Arabidopsis protein's sele
   expression systems." [PMID:10759522 abstract]. Note: a "less than 2-fold" K+
   stimulation in E. coli K+-uptake mutants is the only K+ activity seen, and only in
   heterologous systems — not in planta.
-- The Ser-68 → Gly mutation gives "some permeability to potassium" [UniProt MUTAGEN 68;
-  PMID:11959905 title "Glycine residues in potassium channel-like selectivity filters
-  determine potassium selectivity in four-loop-per-subunit HKT transporters from plants"],
+- The Ser-68 → Gly mutation gives "some permeability to potassium" "Glycine residues in potassium channel-like selectivity filters determine potassium selectivity in four-loop-per-subunit HKT transporters from plants" (PMID:11959905) (UniProt MUTAGEN 68),
   i.e. WT AtHKT1 is Na+-selective and a single residue governs the K+/Na+ distinction.
 
 ## Physiological function (in planta)
 
 - Salt-tolerance determinant controlling Na+ entry; loss-of-function hkt1 alleles
   suppress NaCl hypersensitivity of sos3-1 and reduce intracellular Na+
-  [PMID:11698666 "These results indicate that AtHKT1 is a salt tolerance determinant
-  that controls Na+ entry and high affinity K+ uptake"]. (Note: the "high affinity K+
+  [source: PMID:11698666 "These results indicate that AtHKT1 is a salt tolerance determinant that controls Na+ entry and high affinity K+ uptake"]. (Note: the "high affinity K+
   uptake" phrasing in this 2001 abstract reflects an indirect K+/Na+ ratio effect, not
   direct K+ transport; later structural/functional work clarified AtHKT1 does not
   transport K+ in planta.)

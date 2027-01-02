@@ -47,17 +47,18 @@ from ai_gene_review.module_fba import (
     simulate_fba,
 )
 from ai_gene_review.validation.module_validator import validate_executable_models
+from tests.frozen_repo import FROZEN_REPO
 
 ROOT = Path(__file__).resolve().parents[1]
-GLYCEROL = ROOT / "modules/glycerol_metabolism.yaml"
-FERMENTATION = ROOT / "modules/alcoholic_fermentation.yaml"
-PDH_BYPASS = ROOT / "modules/pdh_bypass_acetyl_coa_synthesis.yaml"
-CURATED = [GLYCEROL, FERMENTATION, PDH_BYPASS]
+GLYCEROL = FROZEN_REPO / "modules/glycerol_metabolism.yaml"
+FERMENTATION = FROZEN_REPO / "modules/alcoholic_fermentation.yaml"
+PDH_BYPASS = FROZEN_REPO / "modules/pdh_bypass_acetyl_coa_synthesis.yaml"
+FBA_MODULES = [GLYCEROL, FERMENTATION, PDH_BYPASS]
 FBA_SOLVER_JS = ROOT / "src/ai_gene_review/templates/fba_solver.js"
 
 
-@pytest.mark.parametrize("path", CURATED, ids=lambda p: p.stem)
-def test_curated_fba_modules_pass_all_scenarios(path: Path) -> None:
+@pytest.mark.parametrize("path", FBA_MODULES, ids=lambda p: p.stem)
+def test_fba_modules_pass_all_scenarios(path: Path) -> None:
     doc = yaml.safe_load(path.read_text())
     assert unchecked_scenario_models(doc) == []
     fba_results = run_declared_fba_scenarios(doc)
@@ -482,7 +483,7 @@ def test_competing_inhibition_applies_once() -> None:
 
 def test_losing_ehd1_stops_its_recycling_step() -> None:
     """The module cites PMID:15020713 for it, so the optional Rab11 part must not stand in for EHD1."""
-    path = ROOT / "modules/endosomal_trafficking_routing.yaml"
+    path = FROZEN_REPO / "modules/endosomal_trafficking_routing.yaml"
     model = module_to_fba(yaml.safe_load(path.read_text()))
     lost = simulate_fba(model, settings={"ehd1_membrane_fission": False})
     assert lost.gpr_capacities["ehd1_recycling_branch"] == 0.0
@@ -491,7 +492,7 @@ def test_losing_ehd1_stops_its_recycling_step() -> None:
 def _cases() -> list[tuple[str, FBAModel, dict[str, bool | float]]]:
     """Every curated scenario plus knockouts of each reaction and GPR element."""
     out: list[tuple[str, FBAModel, dict[str, bool | float]]] = []
-    for path in CURATED:
+    for path in FBA_MODULES:
         doc = yaml.safe_load(path.read_text())
         base = module_to_fba(doc)
         out.append((f"{path.stem}:baseline", base, {}))

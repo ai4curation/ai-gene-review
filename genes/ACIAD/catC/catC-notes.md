@@ -10,13 +10,10 @@
 
 ## Evidence summary
 
-- catC encodes muconolactone isomerase in the catBCDE cluster [PMID:3003031 "catC,
-  muconolactone isomerase (EC 5.3.3.4)"], and the cloned fragment complements a P.
-  putida catC mutant [PMID:3003031 "complemented P. putida mutants with lesions in catB,
-  catC, pcaD, and pcaE genes"].
+- catC encodes muconolactone isomerase in the catBCDE cluster [source: PMID:3003031 "catC, muconolactone isomerase (EC 5.3.3.4)"], and the cloned fragment complements a P.
+  putida catC mutant [source: PMID:3003031 "complemented P. putida mutants with lesions in catB, catC, pcaD, and pcaE genes"].
 - Muconolactone isomerase was purified from A. calcoaceticus and compared with the P.
-  putida enzyme [PMID:4215816 title "Muconolactone isomerase from Acinetobacter
-  calcoaceticus and Pseudomonas putida"]; the cache holds only the citation (no
+  putida enzyme [source: PMID:4215816 "Muconolactone isomerase from Acinetobacter calcoaceticus and Pseudomonas putida"] (title); the cache holds only the citation (no
   abstract), so it is used as corroboration only.
 - catC lies in the catBCIJFD operon [PMID:8125318].
 - Family: NCBIfam TIGR03221 (muconolactone delta-isomerase), Pfam PF02426. No PANTHER

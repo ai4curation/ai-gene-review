@@ -17,9 +17,9 @@ review uses the cached primary literature below and the reviewed UniProt records
 - PANTHER PTHR46078:SF3 (FORKHEAD BOX PROTEIN J3), same subfamily as human and mouse FOXJ3; FOXJ2 is SF1.
 
 ### Literature
-- [PMID:19914232 "Foxj3 transcriptionally activates the Mef2c gene in a dose dependent fashion and binds to the conserved FBS"]
+- [source: PMID:19914232 "Foxj3 transcriptionally activates the Mef2c gene in a dose dependent fashion and binds to the conserved FBS"]
   mouse; also fewer type I fibres and impaired regeneration in mutants.
-- [PMID:27739607 "survival of spermatogonia and participates in spermatocyte meiosis"] mouse conditional KOs
+- [source: PMID:27739607 "survival of spermatogonia and participates in spermatocyte meiosis"] mouse conditional KOs
   (Mvh-Cre, Stra8-Cre); reduced meiotic gene transcripts. Abstract only.
 - PMID:22740631 human U2OS siRNA screen: FOXJ3 knockdown disrupts cell-cycle reporter oscillation; source of the
   human IDA activator row but the evidence is indirect.

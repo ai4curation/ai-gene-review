@@ -45,57 +45,37 @@ Abstract-only in the cache: 11284701, 11767049, 12566452, 12754272, 1418997, 176
 32296183.
 
 - PMID:6140680 (Dartnall 1983). Human retinas, microspectrophotometry of rod and cone
-  outer segments. [PMID:6140680 "rods, 496.3 +/- 2.3 nm (n = 39)"]. Direct human
+  outer segments. [source: PMID:6140680 "rods, 496.3 +/- 2.3 nm (n = 39)"]. Direct human
   evidence that the rod pigment absorbs visible light in outer segments.
 - PMID:11284701 (Brueggemann 2001). Human rod opsin expressed in cells, early receptor
-  current. [PMID:11284701 "all-trans-retinal can form a visual pigment with opsin,
-  through both protonated and unprotonated Schiff base linkages and likely within the
-  native ligand binding pocket at lysine-296"]. Human protein, heterologous cells.
-- PMID:8107847 (Rao 1994). [PMID:8107847 "the mutation Gly 90-->Asp (G90D) in the second
-  transmembrane segment of rhodopsin, which causes congenital night blindness, also
-  constitutively activates opsin"]. In vitro transducin activation. The abstract does
+  current. [source: PMID:11284701 "all-trans-retinal can form a visual pigment with opsin, through both protonated and unprotonated Schiff base linkages and likely within the native ligand binding pocket at lysine-296"]. Human protein, heterologous cells.
+- PMID:8107847 (Rao 1994). [source: PMID:8107847 "the mutation Gly 90-->Asp (G90D) in the second transmembrane segment of rhodopsin, which causes congenital night blindness, also constitutively activates opsin"]. In vitro transducin activation. The abstract does
   not say whether the mutant was made in bovine or human opsin; the Oprian laboratory
   used a synthetic bovine opsin gene in this period, so the species is not verified
   from the cache.
-- PMID:2218504 (Franke 1990). [PMID:2218504 "Three mutant opsins with alterations in
-  their cytoplasmic loops bound 11-cis-retinal to yield pigments with native rhodopsin
-  absorption spectra, but they failed to stimulate the guanosine triphosphatase
-  activity of Gt"]. Khorana laboratory, synthetic bovine opsin gene (species not stated
+- PMID:2218504 (Franke 1990). [source: PMID:2218504 "Three mutant opsins with alterations in their cytoplasmic loops bound 11-cis-retinal to yield pigments with native rhodopsin absorption spectra, but they failed to stimulate the guanosine triphosphatase activity of Gt"]. Khorana laboratory, synthetic bovine opsin gene (species not stated
   in the abstract). Evidence that the second and third cytoplasmic loops are needed to
   activate transducin.
-- PMID:8253795 (Sung 1993). Human rhodopsin cDNA in 293S cells. [PMID:8253795 "Three of
-  the mutant proteins (G51V, V345M, and P347S) resemble the wild type in yield,
-  regenerability with 11-cis-retinal, and accumulation in the plasma membrane (class
-  I)"]. Human protein, heterologous cells: wild type reaches the plasma membrane and
+- PMID:8253795 (Sung 1993). Human rhodopsin cDNA in 293S cells. [source: PMID:8253795 "Three of the mutant proteins (G51V, V345M, and P347S) resemble the wild type in yield, regenerability with 11-cis-retinal, and accumulation in the plasma membrane (class I)"]. Human protein, heterologous cells: wild type reaches the plasma membrane and
   regenerates with 11-cis-retinal.
 - PMID:12566452 (Noorwez 2003). P23H opsin in cells; rescued protein
-  [PMID:12566452 "forms pigment, acquires mature glycosylation, and is transported to
-  the cell surface"].
+  [source: PMID:12566452 "forms pigment, acquires mature glycosylation, and is transported to the cell surface"].
 - PMID:1418997 (Olsson 1992). Human wild-type and P23H RHO transgenes in mice.
-  [PMID:1418997 "overexpression of wild-type human rod opsin leads to a remarkably
-  similar photoreceptor degeneration"]. A disease-model paper; it does not assay
+  [source: PMID:1418997 "overexpression of wild-type human rod opsin leads to a remarkably similar photoreceptor degeneration"]. A disease-model paper; it does not assay
   phototransduction by the human protein.
 - PMID:19934218 (Kosmaoglou 2009). EDEM1 and rod opsin. Cached text has no Results.
-  [PMID:19934218 "EDEM1 was detected in rod photoreceptor inner segments and
-  EndoH-sensitive rod opsin co-immunoprecipitated with EDEM1 from retina, suggesting
-  that rod opsin is a physiological EDEM1 client"].
+  [source: PMID:19934218 "EDEM1 was detected in rod photoreceptor inner segments and EndoH-sensitive rod opsin co-immunoprecipitated with EDEM1 from retina, suggesting that rod opsin is a physiological EDEM1 client"].
 - PMID:12754272 (Chapple 2003). HSJ1b (DNAJB2 isoform) and rhodopsin-GFP in SK-N-SH
-  cells. [PMID:12754272 "The expression of HSJ1b, but not HSJ1a, inhibited the normal
-  cellular processing of wild-type rhodopsin-GFP, which co-localized with HSJ1b at the
-  ER"]. The abstract reports co-localization and recruitment to inclusions; it does not
+  cells. [source: PMID:12754272 "The expression of HSJ1b, but not HSJ1a, inhibited the normal cellular processing of wild-type rhodopsin-GFP, which co-localized with HSJ1b at the ER"]. The abstract reports co-localization and recruitment to inclusions; it does not
   describe a binding assay.
 - PMID:17693260 (Chuang 2007). SARA (ZFYVE9) and rhodopsin vesicle targeting.
-  [PMID:17693260 "This membrane coupling is regulated by the FYVE domain-containing
-  protein, SARA, through its direct interaction with PI3P, rhodopsin, and SNARE protein
-  syntaxin 3"].
+  [source: PMID:17693260 "This membrane coupling is regulated by the FYVE domain-containing protein, SARA, through its direct interaction with PI3P, rhodopsin, and SNARE protein syntaxin 3"].
 - PMID:23704327 (Papal 2013). Spectrin betaV, mouse photoreceptors (abstract-only).
 - PMID:25664179 (Chuang 2015). Immuno-EM of endogenous rhodopsin in CD1 mouse rods and
   an HRP-rhodopsin-GFP-1D4 reporter electroporated into rat rods.
-  [PMID:25664179 "As predicted [44], the OS discs were heavily labeled by rhodopsin
-  immunogolds"]. The cached text does not state the species of the rhodopsin cDNA in
+  [source: PMID:25664179 "As predicted [44], the OS discs were heavily labeled by rhodopsin immunogolds"]. The cached text does not state the species of the rhodopsin cDNA in
   the reporter.
-- PMID:26200343 (Kang 2015). [PMID:26200343 "We used human rhodopsin and mouse visual
-  arrestin-1 in this study"]. Crystal structure of constitutively active human
+- PMID:26200343 (Kang 2015). [source: PMID:26200343 "We used human rhodopsin and mouse visual arrestin-1 in this study"]. Crystal structure of constitutively active human
   rhodopsin (E113Q/M257Y) fused to mouse arrestin; the G-alpha C-terminal peptide binds
   the same receptor.
 - PMID:28753425 (Zhou 2017). Phosphorylated human rhodopsin C-terminal tail bound to
@@ -116,8 +96,7 @@ Abstract-only in the cache: 11284701, 11767049, 12566452, 12754272, 1418997, 176
 ### 5.1 PMID:11767049 rows (photoreceptor outer segment, inner segment, Golgi apparatus; IDA; MGI)
 
 - The cached record for PMID:11767049 is abstract-only. The abstract is a kidney study:
-  [PMID:11767049 "Fibrotic degeneration was examined in the kidneys of ICR-derived
-  glomerulonephritis (ICGN) mice"]. It names laminin, collagens, tenascin and integrin
+  [source: PMID:11767049 "Fibrotic degeneration was examined in the kidneys of ICR-derived glomerulonephritis (ICGN) mice"]. It names laminin, collagens, tenascin and integrin
   subunits; it does not mention rhodopsin, the retina or photoreceptors.
 - QuickGO, queried 2026-11-16 for every annotation citing PMID:11767049, returns eight
   rows. Four are mouse Itga1, Itga2, Itga6 and Tnc (MGI, dated 20110204), which fit the
@@ -126,10 +105,7 @@ Abstract-only in the cache: 11284701, 11767049, 12566452, 12754272, 1418997, 176
 - On the same day (20110207) MGI made ISO annotations on mouse Rho (P15409) to
   photoreceptor outer segment and inner segment, with UniProtKB:P08100 in WITH/FROM,
   citing PMID:11773008. That paper is Liu et al. 2002, cached by me:
-  [PMID:11773008 "The subcellular location of RP1 in human and mouse retinas was
-  determined by immunostaining retinal sections"] and [PMID:11773008 "both the human RP1
-  and mouse Rp1 proteins are specifically localized in the connecting cilia of rod and
-  cone photoreceptors"]. This is exactly the human RP1 annotation that sits on
+  [source: PMID:11773008 "The subcellular location of RP1 in human and mouse retinas was determined by immunostaining retinal sections"] and [source: PMID:11773008 "both the human RP1 and mouse Rp1 proteins are specifically localized in the connecting cilia of rod and cone photoreceptors"]. This is exactly the human RP1 annotation that sits on
   PMID:11767049.
 - Conclusion: the three human RHO rows are keyed to the wrong reference. The intended
   paper is very probably PMID:11773008. Recorded as `source_defects` (WRONG_REFERENCE,
@@ -144,18 +120,14 @@ Abstract-only in the cache: 11284701, 11767049, 12566452, 12754272, 1418997, 176
 ### 5.2 Plasma membrane IDA rows citing the opsin 3 papers
 
 - PMID:31380578 (human dermal fibroblasts). Rhodopsin (OPN2) was stained with a
-  commercial antibody: [PMID:31380578 "Our results showed that OPN1, OPN2, OPN3, OPN4 and
-  OPN5 are expressed in NHDFs (Fig. 1a, b) and immunofluorescence results showed that
-  OPNs stained positively in NHDFs (Fig. 1c)"], and the legend says
-  [PMID:31380578 "The left panel represents the localization of opsins (green) at the
-  plasma membrane"]. So the row is not mis-keyed: the paper does report OPN2 staining at
+  commercial antibody: [source: PMID:31380578 "Our results showed that OPN1, OPN2, OPN3, OPN4 and OPN5 are expressed in NHDFs (Fig. 1a, b) and immunofluorescence results showed that OPNs stained positively in NHDFs (Fig. 1c)"], and the legend says
+  [source: PMID:31380578 "The left panel represents the localization of opsins (green) at the plasma membrane"]. So the row is not mis-keyed: the paper does report OPN2 staining at
   the plasma membrane of cultured skin fibroblasts. There is no knockdown or other
   specificity control for the OPN2 antibody, and the Discussion itself notes that another
   study did not detect OPN2 in cultured dermal fibroblasts.
 - PMID:31730232 (human epidermal melanocytes). The text reports immunofluorescence
-  [PMID:31730232 "with specific antibodies against OPNs (yellow)"] but states a membrane
-  location only for opsin 3: [PMID:31730232 "Melan-A–positive NHMs showed a strong
-  staining of OPN3 in the cell membrane (Fig. 1E)"]. I could not see the figure panels, so
+  [source: PMID:31730232 "with specific antibodies against OPNs (yellow)"] but states a membrane
+  location only for opsin 3: [source: PMID:31730232 "Melan-A–positive NHMs showed a strong staining of OPN3 in the cell membrane (Fig. 1E)"]. I could not see the figure panels, so
   I cannot say what the OPN2 panel shows.
 - Both rows are weak evidence for the claim, in a cell type where rhodopsin has no
   established role. The claim itself (rhodopsin in the plasma membrane) stands on human
@@ -169,16 +141,12 @@ QuickGO, queried 2026-11-16 for the mouse donor rows:
 
 - sperm midpiece (GO:0097225) and sperm head plasma membrane (GO:1990913): mouse IDA,
   PMID:31924821 (Roy 2020, cached by me, full text). Mouse sperm were stained with a
-  knockout control: [PMID:31924821 "A quantitative analysis revealed specific staining
-  with anti-rhodopsin antibody in the acrosome, equatorial ring, postnuclear cap and
-  midpiece (Fig. 3)"]. Human sperm were stained too, without a control:
-  [PMID:31924821 "While we cannot validate, in the absence of a similar negative control
-  for human sperm cells, the locations of these opsins in human cells"]. The paper never
+  knockout control: [source: PMID:31924821 "A quantitative analysis revealed specific staining with anti-rhodopsin antibody in the acrosome, equatorial ring, postnuclear cap and midpiece (Fig. 3)"]. Human sperm were stained too, without a control:
+  [source: PMID:31924821 "While we cannot validate, in the absence of a similar negative control for human sperm cells, the locations of these opsins in human cells"]. The paper never
   says "plasma membrane" for the sperm head; that term is the curator's reading of head
   staining. Midpiece: KEEP_AS_NON_CORE. Sperm head plasma membrane: MARK_AS_OVER_ANNOTATED.
 - cell-cell junction (GO:0005911): mouse IDA, PMID:23793062, a T cell paper:
-  [PMID:23793062 "Engagement of TCR-CD28 at the immunological synapse resulted in the
-  colocalization of CD28 with both wild-type and mutant Rltpr proteins"]. QuickGO lists 65
+  [source: PMID:23793062 "Engagement of TCR-CD28 at the immunological synapse resulted in the colocalization of CD28 with both wild-type and mutant Rltpr proteins"]. QuickGO lists 65
   annotations on this PMID; about 40 are `located_in cell-cell junction` rows (MGI,
   20140306-07) on T cell signalling proteins: Lat, Lck, Zap70, Itk, Vav1, Was, Cdc42,
   Cfl1, Coro1a, Actr3 and so on. "Rho" sits in that list beside Cdc42. This is a set of
@@ -202,42 +170,27 @@ All were confirmed by PubMed esummary before fetching. Abstract-only unless stat
   probable intended reference of the PMID:11767049 rows (section 5.1).
 - PMID:31924821 (Roy 2020, Sci Rep; full text): rhodopsin immunostaining in mouse and
   human sperm (section 5.3).
-- PMID:19153612 (Mazelova 2009, EMBO J): [PMID:19153612 "the newly identified ciliary
-  targeting VxPx motif present in rhodopsin binds the small GTPase Arf4 and regulates its
-  association with the trans-Golgi network (TGN), which is the site of assembly and
-  function of a ciliary targeting complex"]. Frog retina and transgenic Xenopus; the
+- PMID:19153612 (Mazelova 2009, EMBO J): [source: PMID:19153612 "the newly identified ciliary targeting VxPx motif present in rhodopsin binds the small GTPase Arf4 and regulates its association with the trans-Golgi network (TGN), which is the site of assembly and function of a ciliary targeting complex"]. Frog retina and transgenic Xenopus; the
   abstract does not name the species. This is the evidence behind the Reactome
   trafficking events.
-- PMID:9892703 (Lem 1999, PNAS; mouse knockout): [PMID:9892703 "Retinas in mice lacking
-  both opsin alleles initially developed normally, except that rod outer segments failed
-  to form"]. Rhodopsin is needed to build the outer segment; heterozygotes have
-  [PMID:9892703 "half the normal complement of rhodopsin"] and rods
-  [PMID:9892703 "approximately 50% less sensitive to light"].
+- PMID:9892703 (Lem 1999, PNAS; mouse knockout): [source: PMID:9892703 "Retinas in mice lacking both opsin alleles initially developed normally, except that rod outer segments failed to form"]. Rhodopsin is needed to build the outer segment; heterozygotes have
+  [source: PMID:9892703 "half the normal complement of rhodopsin"] and rods
+  [source: PMID:9892703 "approximately 50% less sensitive to light"].
 - PMID:30514708 (Scott 2019, Genetics): direct functional assay of the human protein:
-  [PMID:30514708 "we successfully engineered, for the first time, activation by human
-  rhodopsin of the yeast mating pathway, resulting in signaling via a fluorescent
-  reporter"]. Light-dependent G protein signalling by human rhodopsin in a heterologous
+  [source: PMID:30514708 "we successfully engineered, for the first time, activation by human rhodopsin of the yeast mating pathway, resulting in signaling via a fluorescent reporter"]. Light-dependent G protein signalling by human rhodopsin in a heterologous
   cell.
 - PMID:10926528 (Palczewski 2000, Science): bovine rhodopsin crystal structure.
-  [PMID:10926528 "The ground-state chromophore, 11-cis-retinal, holds the transmembrane
-  region of the protein in the inactive conformation"]. The abstract does not say
+  [source: PMID:10926528 "The ground-state chromophore, 11-cis-retinal, holds the transmembrane region of the protein in the inactive conformation"]. The abstract does not say
   "bovine"; the species is known from the paper and from PDB 1F88, not from the cache.
-- PMID:7846071 (Sieving 1995, PNAS): human G90D kindred. [PMID:7846071 "Absolute
-  threshold for visual perception was elevated nearly 3 logarithmic units in 7
-  individuals tested (ages 11-64), indicating greatly compromised rod threshold
-  signaling"]. Human in vivo evidence that the gene is needed for dim-light vision.
+- PMID:7846071 (Sieving 1995, PNAS): human G90D kindred. [source: PMID:7846071 "Absolute threshold for visual perception was elevated nearly 3 logarithmic units in 7 individuals tested (ages 11-64), indicating greatly compromised rod threshold signaling"]. Human in vivo evidence that the gene is needed for dim-light vision.
 - PMID:2447095 (Molday 1987, J Cell Biol): bovine rod outer segments.
-  [PMID:2447095 "In disk membranes rhodopsin appeared as the only major protein"] and
-  [PMID:2447095 "the ROS plasma membrane contained about half as much rhodopsin as disk
-  membranes"]. Direct evidence (bovine) for both the disc membrane and the outer segment
+  [source: PMID:2447095 "In disk membranes rhodopsin appeared as the only major protein"] and
+  [source: PMID:2447095 "the ROS plasma membrane contained about half as much rhodopsin as disk membranes"]. Direct evidence (bovine) for both the disc membrane and the outer segment
   plasma membrane.
 - PMID:28524165 (He 2017, Cell Res; full text; UniProt-cited): human rhodopsin and human
-  GRK1. [PMID:28524165 "GRK1 phosphorylates light-activated Rho and initiates a series
-  of events that lead to rapid quenching of the receptor signaling18"].
+  GRK1. [source: PMID:28524165 "GRK1 phosphorylates light-activated Rho and initiates a series of events that lead to rapid quenching of the receptor signaling18"].
 - PMID:31300275 (Gao 2019, Mol Cell; full text, already in the cache): bovine rhodopsin
-  in native ROS membranes with transducin. [PMID:31300275 "Rhodopsin (Rho), a
-  prototypical G-protein-coupled receptor (GPCR) in vertebrate vision, activates the
-  G-protein transducin (GT) by catalyzing GDP-GTP exchange on its α subunit (GαT)"].
+  in native ROS membranes with transducin. [source: PMID:31300275 "Rhodopsin (Rho), a prototypical G-protein-coupled receptor (GPCR) in vertebrate vision, activates the G-protein transducin (GT) by catalyzing GDP-GTP exchange on its α subunit (GαT)"].
 
 ## 7. Module and GO-CAM
 

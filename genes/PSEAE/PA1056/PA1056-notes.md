@@ -21,26 +21,15 @@ with the completed PA1055 (ShaC) and PA1057 (ShaE) reviews.
 ### What PMID:16030218 shows
 
 - Whole-cluster complementation of E. coli TO114, lost when PA1054 is
-  deleted; the abstract reports disruption of PA1054 only in P. aeruginosa [PMID:16030218 "We
-  disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+
-  tolerance during growth, Na+ efflux, and pathogenicity in mice."]. So the abstract describes no PA1056 mutant, and IMP looks wrong for PA1056 (full text not read).
+  deleted; the abstract reports disruption of PA1054 only in P. aeruginosa [source: PMID:16030218 "We disrupted PA1054 (a shaA homologue gene) and determined its effect on Na+ tolerance during growth, Na+ efflux, and pathogenicity in mice."]. So the abstract describes no PA1056 mutant, and IMP looks wrong for PA1056 (full text not read).
 
 ### MrpD biology (family)
 
-- B. subtilis mrpD deletion is Na+ and pH sensitive [PMID:21236240
-  "Deletion of either mrpA or mrpD from the Bacillus subtilis chromosome
-  resulted in a Na+ and pH sensitive growth phenotype."]; proposed H+
-  carrier [PMID:21236240 "Presumably, MrpA transports Na+ whereas MrpD
-  transports H+ in opposite directions, resulting in antiporter activity."].
-- MrpD needed for complex formation [PMID:29218041 "These results suggested
-  that the MrpD subunit is important in the formation of the Bp–Mrp
-  complex."]; no antiport with MrpD alone [PMID:29218041 "In previous
-  studies, none of the Mrp antiporters exhibited antiport activity with MrpA
-  or MrpD alone."].
-- Structural model [PMID:36241630 "Binding of the first proton to the
-  Lys/Glu pair of MrpD drives the transfer of sodium bound at SLS1"].
-- MrpD is homologous to complex I NuoM/NuoN [PMID:29218041 "MrpD has the
-  closest homology to complex I NuoM and NuoN subunits."], which explains the
+- B. subtilis mrpD deletion is Na+ and pH sensitive [source: PMID:21236240 "Deletion of either mrpA or mrpD from the Bacillus subtilis chromosome resulted in a Na+ and pH sensitive growth phenotype."]; proposed H+
+  carrier [source: PMID:21236240 "Presumably, MrpA transports Na+ whereas MrpD transports H+ in opposite directions, resulting in antiporter activity."].
+- MrpD needed for complex formation [source: PMID:29218041 "These results suggested that the MrpD subunit is important in the formation of the Bp–Mrp complex."]; no antiport with MrpD alone [source: PMID:29218041 "In previous studies, none of the Mrp antiporters exhibited antiport activity with MrpA or MrpD alone."].
+- Structural model [source: PMID:36241630 "Binding of the first proton to the Lys/Glu pair of MrpD drives the transfer of sodium bound at SLS1"].
+- MrpD is homologous to complex I NuoM/NuoN [source: PMID:29218041 "MrpD has the closest homology to complex I NuoM and NuoN subunits."], which explains the
   IPR003918 InterPro2GO rows (NADH dehydrogenase, respiratory electron
   transport). The sha cluster has no redox subunits, so those are wrong for
   PA1056.

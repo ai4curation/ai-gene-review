@@ -8,33 +8,23 @@ Reviewed 2026-10-07 (claude-code).
 - Q8JHC4 = Xenbase lin28a.S (UniProt DR line `Xenbase; XB-GENE-866059; lin28a.S`), 195 aa, cold-shock domain
   (CSD) + two CCHC zinc knuckles; PANTHER PTHR46109:SF2 (Protein lin-28 homolog A). Paralog in frog:
   lin28b (Q8AVK2). X. tropicalis ortholog Q5EB47.
-- Cloned by Moss & Tang 2003 [PMID:12798299 "These homologues are characterized by the LIN-28 protein's
-  unusual pairing of RNA-binding motifs: a cold shock domain (CSD) and a pair of retroviral-type CCHC zinc
-  knuckles"]. Frog expression: "Expressed from mid-gastrula to the tadpole stage" (UniProt, ECO:0000269 from
+- Cloned by Moss & Tang 2003 [source: PMID:12798299 "These homologues are characterized by the LIN-28 protein's unusual pairing of RNA-binding motifs: a cold shock domain (CSD) and a pair of retroviral-type CCHC zinc knuckles"]. Frog expression: "Expressed from mid-gastrula to the tadpole stage" (UniProt, ECO:0000269 from
   PMID:12798299).
 - All GO annotations on Q8JHC4 are electronic or ISS/IBA; there are no experimental frog annotations.
 
 ## Molecular activity (mostly mammalian, by homology)
 
 - Human/mouse LIN28A binds the terminal loop of pre-let-7 (GGAG motif) and recruits TUT4 for
-  oligouridylation, which blocks Dicer [PMID:19703396 "Lin28 recruits TUT4 to pre-let-7 by recognizing a
-  tetra-nucleotide sequence motif (GGAG) in the terminal loop"]; [PMID:18951094 "The uridylated pre-let-7
-  (up-let-7) fails Dicer processing and undergoes degradation"]. Lin28 "selectively blocks the processing of
+  oligouridylation, which blocks Dicer [source: PMID:19703396 "Lin28 recruits TUT4 to pre-let-7 by recognizing a tetra-nucleotide sequence motif (GGAG) in the terminal loop"]; [source: PMID:18951094 "The uridylated pre-let-7 (up-let-7) fails Dicer processing and undergoes degradation"]. Lin28 "selectively blocks the processing of
   pri-let-7 miRNAs in embryonic cells" [PMID:18292307].
 - So Lin28 is a *negative regulator* of let-7 biogenesis, not a component of the processing machinery:
   "Lin28 as a negative regulator of miRNA biogenesis" [PMID:18292307].
-- Translational enhancer of specific mRNAs via RNA helicase A [PMID:21247876 "Lin28 may stimulate
-  translation by actively recruiting RHA to polysomes"].
+- Translational enhancer of specific mRNAs via RNA helicase A [source: PMID:21247876 "Lin28 may stimulate translation by actively recruiting RHA to polysomes"].
 - Localisation: cytoplasmic, mRNPs, P-bodies, stress granules; nuclear accumulation when RNA binding is lost
-  [PMID:17617744 "Lin28 is a conserved cytoplasmic protein"; "When both RNA-binding domains are mutated,
-  Lin28 accumulates in the nucleus, suggesting that it normally shuttles from nucleus to cytoplasm bound to
-  RNA"].
+  [source: PMID:17617744 "Lin28 is a conserved cytoplasmic protein"] [source: PMID:17617744 "When both RNA-binding domains are mutated, Lin28 accumulates in the nucleus, suggesting that it normally shuttles from nucleus to cytoplasm bound to RNA"].
 - **Frog-protein biochemistry (X. tropicalis lin28a, ortholog of Q8JHC4):** recombinant Xenopus lin28a binds
-  the let-7g and pre-mir-363 terminal loops with similar affinity, GGAG-dependent [PMID:26447465
-  "We demonstrate that lin28a binds to the terminal loop of pre-mir-363 with an affinity similar to that of
-  let-7, and that this high affinity interaction requires to conserved a GGAG motif"]. Lin28 knockdown
-  *reduces* mir-17~92/mir-106~363 family miRNAs [PMID:26447465 "Our data suggest a novel function for
-  amphibian lin28 proteins as positive regulators of mir-17∼92 family miRNAs"]. So in frog the activity is
+  the let-7g and pre-mir-363 terminal loops with similar affinity, GGAG-dependent [source: PMID:26447465 "We demonstrate that lin28a binds to the terminal loop of pre-mir-363 with an affinity similar to that of let-7, and that this high affinity interaction requires to conserved a GGAG motif"]. Lin28 knockdown
+  *reduces* mir-17~92/mir-106~363 family miRNAs [source: PMID:26447465 "Our data suggest a novel function for amphibian lin28 proteins as positive regulators of mir-17∼92 family miRNAs"]. So in frog the activity is
   pre-miRNA binding with sign-dependent outcome; MF = GO:0070883 pre-miRNA binding (NEW, ISS).
 
 ## Developmental roles in Xenopus
@@ -62,20 +52,14 @@ Reviewed 2026-10-07 (claude-code).
   FoxD3, Snail1, with Oct60/Sox3/Vent. The project page's inclusion of Lin28 in the shared programme should
   be sourced to PMID:39060477 and PMID:36182685 instead (supplementary figures of 25931449 were not checked).
 - **Lamprey/Xenopus transcriptomes (PMID:39060477):** lin28 is in the list of pluripotency factors whose
-  relative expression is conserved, "particularly within lamprey animal pole cells" ["These included homologs
-  of id3, tfap2a, foxd3, pax3, zic1, lmo4, hif1a, dlx5, pbx1 (neural crest factors), myc, stat3, foxh1,
-  foxi2, soxB1 (sox2/3), sox11, fgfr4, klf2/4/17, ventx/nanog, brd4, wdr5, lin28, znf281, geminin, yy1, sall4
-  (pluripotency factors)"]. Expression only; blastula-weighted.
+  relative expression is conserved, "particularly within lamprey animal pole cells" [source: PMID:39060477 "These included homologs of id3, tfap2a, foxd3, pax3, zic1, lmo4, hif1a, dlx5, pbx1 (neural crest factors), myc, stat3, foxh1, foxi2, soxB1 (sox2/3), sox11, fgfr4, klf2/4/17, ventx/nanog, brd4, wdr5, lin28, znf281, geminin, yy1, sall4 (pluripotency factors)"]. Expression only; blastula-weighted.
 - **Chick (PMID:36182685):** "neural plate border cells have high expression of several canonical
   pluripotency genes like OCT4 (POU5F3 in chick), SOX2, LIN28A, and KLF5, which are lost at later
   developmental stages".
 - **Chick functional (PMID:30520734, Bhattacharya 2018, full text):** Wnt/Lef1 directly activate a Lin28a
   enhancer; Lin28a MO or CRISPR reduces FoxD3/Sox10; rescued by WT Lin28a and by a let-7 sponge but not by
   mCCHC Lin28a; Lin28b knockdown has no effect; sustained Lin28a keeps multipotency genes on and delays
-  differentiation. ["high levels of Lin28a during early development are necessary for neural crest
-  specification, while its subsequent downregulation is required for silencing of progenitor identity";
-  "the mCCHC Lin28a mutant protein could not restore FoxD3 or Sox10 expression"; "Lin28a, but not Lin28b, is
-  significantly enriched in neural crest cells"]. This is a genuine competence/multipotency role, through
+  differentiation. [source: PMID:30520734 "high levels of Lin28a during early development are necessary for neural crest specification, while its subsequent downregulation is required for silencing of progenitor identity"] [source: PMID:30520734 "the mCCHC Lin28a mutant protein could not restore FoxD3 or Sox10 expression"] [source: PMID:30520734 "Lin28a, but not Lin28b, is significantly enriched in neural crest cells"]. This is a genuine competence/multipotency role, through
   let-7 suppression of direct let-7 targets ("Direct let-7 targets (Pax7, FoxD3, Myc) have seed sequence
   complementarity").
 

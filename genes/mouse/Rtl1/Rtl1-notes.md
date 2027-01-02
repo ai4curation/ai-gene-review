@@ -1,6 +1,6 @@
 # Rtl1 / Peg11 (mouse, Q7M732) — review notes
 SIRH2; 1744 aa full gag-pol with retropepsin (D684 DSG), RT, RNaseH, C-term TM. Dlk1-Dio3 cluster.
-- Essential for fetal capillaries; loss and overproduction both lethal [PMID:18176565 "essential for maintenance of the fetal capillaries"].
+- Essential for fetal capillaries; loss and overproduction both lethal [source: PMID:18176565 "essential for maintenance of the fetal capillaries"].
 - miR-127/Rtl1as trans-homologue RNAi control; labyrinth defects [PMID:26138477].
 - KO fetal-capillary clogging; Tmem100/Meox2/Lyve1 down [PMID:28111885].
 - Major muscle-development gene; Temple vs Kagami-Ogata muscle phenocopy; Z-disc localization [PMID:32878913].

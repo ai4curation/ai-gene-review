@@ -33,86 +33,51 @@ tetratricopeptide repeats, a linker helix and the Fic (Fido) domain. It is the o
 protein in human.
 
 - Topology and location were established by a fluorescence protease protection assay and by
-  N-glycosylation [PMID:25601083 "we demonstrate that HYPE localizes to the lumen of the
-  endoplasmic reticulum via its hydrophobic N terminus"; "These data further confirm HYPE's
-  location in the ER lumen and show that HYPE is glycosylated predominantly at Asn-275."]
+  N-glycosylation [source: PMID:25601083 "we demonstrate that HYPE localizes to the lumen of the endoplasmic reticulum via its hydrophobic N terminus"] [source: PMID:25601083 "These data further confirm HYPE's location in the ER lumen and show that HYPE is glycosylated predominantly at Asn-275."]
 - The lumenal portion crystallises as a dimer through the Fic domains, with the TPR motifs free
-  [PMID:25435325 "We demonstrate that HYPE forms stable dimers with structurally and functionally
-  integrated FIC-domains and with TPR-motifs exposed for protein-protein interactions."]
+  [source: PMID:25435325 "We demonstrate that HYPE forms stable dimers with structurally and functionally integrated FIC-domains and with TPR-motifs exposed for protein-protein interactions."]
 - The dimer is very tight, and a single interface substitution makes a monomer
-  [PMID:31531998 "AUC yielded a 1.2 nM dimer dissociation constant (K d) of wild‐type FICD";
-  PMID:25435325 "mutations of residues at the dimerization surface identified a single residue
-  replacement, L258D, sufficient to generate a HYPE monomer"].
+  [source: PMID:31531998 "AUC yielded a 1.2 nM dimer dissociation constant (K d) of wild‐type FICD"] [source: PMID:25435325 "mutations of residues at the dimerization surface identified a single residue replacement, L258D, sufficient to generate a HYPE monomer"].
 
 ## The two reactions, one active site
 
 FICD both AMPylates and deAMPylates one substrate, the ER Hsp70 BiP (HSPA5), on Thr518.
 
-- AMPylation: [PMID:26673894 "In vitro, FICD AMPylated BiP to completion on a single residue,
-  Thr(518)."] and it is the only source of the modification in cells [PMID:26673894 "deletion of
-  FICD, a gene encoding an ER-localized AMPylating enzyme, abolished detectable modification of
-  endogenous BiP"].
-- AMPylation inactivates BiP [PMID:26673894 "In vitro, Thr(518) AMPylation enhanced peptide
-  dissociation from BiP 6-fold and abolished stimulation of ATP hydrolysis by J-domain
-  cofactor."]
-- DeAMPylation by the same domain: [PMID:27918543 "Here we show that the single catalytic domain
-  of FICD can also release the attached AMP, restoring functionality to BiP."]
-- Glu234 decides which reaction runs [PMID:27918543 "These opposing activities hinge on a
-  regulatory residue, E234, whose default state renders FICD a constitutive de-AMPylase in
-  vitro."]. Every Glu234 substitution tested lost deAMPylation [PMID:27918543 "however, all
-  lacked detectable de-AMPylating activity"].
-- The oligomeric state is the switch found so far: [PMID:31531998 "We report on the transition of
-  FICD from a dimeric enzyme, that deAMPylates BiP, to a monomer with potent AMPylation
-  activity."]. These experiments used the human protein [PMID:31531998 "Wild‐type and mutant
-  human FICD proteins (amino acid residues 104–445) were expressed as His6‐Smt3 fusion
-  constructs"]. This matters for GOA, where the deAMPylase rows on the human gene are ISS from the
+- AMPylation: [source: PMID:26673894 "In vitro, FICD AMPylated BiP to completion on a single residue, Thr(518)."] and it is the only source of the modification in cells [source: PMID:26673894 "deletion of FICD, a gene encoding an ER-localized AMPylating enzyme, abolished detectable modification of endogenous BiP"].
+- AMPylation inactivates BiP [source: PMID:26673894 "In vitro, Thr(518) AMPylation enhanced peptide dissociation from BiP 6-fold and abolished stimulation of ATP hydrolysis by J-domain cofactor."]
+- DeAMPylation by the same domain: [source: PMID:27918543 "Here we show that the single catalytic domain of FICD can also release the attached AMP, restoring functionality to BiP."]
+- Glu234 decides which reaction runs [source: PMID:27918543 "These opposing activities hinge on a regulatory residue, E234, whose default state renders FICD a constitutive de-AMPylase in vitro."]. Every Glu234 substitution tested lost deAMPylation [source: PMID:27918543 "however, all lacked detectable de-AMPylating activity"].
+- The oligomeric state is the switch found so far: [source: PMID:31531998 "We report on the transition of FICD from a dimeric enzyme, that deAMPylates BiP, to a monomer with potent AMPylation activity."]. These experiments used the human protein [source: PMID:31531998 "Wild‐type and mutant human FICD proteins (amino acid residues 104–445) were expressed as His6‐Smt3 fusion constructs"]. This matters for GOA, where the deAMPylase rows on the human gene are ISS from the
   hamster entry and IBA; the human enzyme was assayed directly.
 - Substrate recognition is through the TPR domain and is specific to ATP-state BiP for both
-  reactions [PMID:34408154 "The latter, via its tetratricopeptide repeat domain, binds a surface
-  that is specific to ATP-state Hsp70 chaperones, explaining the exquisite selectivity of FICD for
-  BiP's ATP-bound conformation both when AMPylating and deAMPylating Thr518."; PMID:33893288 "Our
-  findings demonstrate that FICD’s TPR motifs are essential for FICD-mediated BiP AMPylation and
-  confer specificity of FICD toward the ATP-bound state of BiP."]
+  reactions [source: PMID:34408154 "The latter, via its tetratricopeptide repeat domain, binds a surface that is specific to ATP-state Hsp70 chaperones, explaining the exquisite selectivity of FICD for BiP's ATP-bound conformation both when AMPylating and deAMPylating Thr518."] [source: PMID:33893288 "Our findings demonstrate that FICD’s TPR motifs are essential for FICD-mediated BiP AMPylation and confer specificity of FICD toward the ATP-bound state of BiP."]
 - ATP binding. Wild-type FICD binds ATP in a mode that is not competent for AMPylation, because
-  Glu234 occupies the gamma-phosphate position [PMID:25435325 "could preclude efficient and/or
-  enzymatically correct ATP binding to the wild-type protein"]. ATP also loosens the dimer
-  [PMID:31531998 "ATP, but not ADP, significantly increases the dimer dissociation rate"].
+  Glu234 occupies the gamma-phosphate position [source: PMID:25435325 "could preclude efficient and/or enzymatically correct ATP binding to the wild-type protein"]. ATP also loosens the dimer
+  [source: PMID:31531998 "ATP, but not ADP, significantly increases the dimer dissociation rate"].
 
 ## What flips the switch in cells is not known
 
-- Unfolded proteins do not act on the enzyme directly [PMID:33893288 "biochemical data suggest
-  that (de)AMPylation of BiP is not directly regulated by binding to folding substrates"].
+- Unfolded proteins do not act on the enzyme directly [source: PMID:33893288 "biochemical data suggest that (de)AMPylation of BiP is not directly regulated by binding to folding substrates"].
 - Candidates: the supply of ATP-state BiP (client binding removes it), the monomer-dimer
-  equilibrium, ER nucleotide status [PMID:31531998 "provides a mechanism for coupling the
-  oligomeric state and enzymatic activity of FICD to the energy status of the ER"] and calcium
-  [PMID:30850593 "Finally, we show that Ca2+ is an inhibitor of deAMPylation of BiP by human
-  FICD."]. Isoprenoid diphosphates inhibit both reactions in vitro (PMID:41779785).
+  equilibrium, ER nucleotide status [source: PMID:31531998 "provides a mechanism for coupling the oligomeric state and enzymatic activity of FICD to the energy status of the ER"] and calcium
+  [source: PMID:30850593 "Finally, we show that Ca2+ is an inhibitor of deAMPylation of BiP by human FICD."]. Isoprenoid diphosphates inhibit both reactions in vitro (PMID:41779785).
 - This is the main open biological question and is recorded as a knowledge gap.
 
 ## Process: matching active BiP to client load, not UPR signalling
 
 - AMPylated BiP rises when protein entry into the ER falls and is removed quickly when unfolded
-  proteins accumulate [PMID:26673894 "AMPylation increased, in a strictly FICD-dependent manner,
-  as the flux of proteins entering the ER was attenuated in vivo."].
-- FICD is not needed to turn the UPR on. [PMID:26673894 "FICD deletion had no measureable effect
-  on the kinetics of CHOP::GFP expression induced by treatment with tunicamycin"]. The same
+  proteins accumulate [source: PMID:26673894 "AMPylation increased, in a strictly FICD-dependent manner, as the flux of proteins entering the ER was attenuated in vivo."].
+- FICD is not needed to turn the UPR on. [source: PMID:26673894 "FICD deletion had no measureable effect on the kinetics of CHOP::GFP expression induced by treatment with tunicamycin"]. The same
   paper found only a transient delay in PERK and IRE1 activation when stress was imposed after
-  cycloheximide [PMID:26673894 "Note the delayed phosphorylation (activation) of PERK and IRE1α
-  in the two FICD-/- clones."], and says [PMID:26673894 "These observations are inconsistent with
-  the role proposed for FICD in signaling by the PERK branch of the UPR (Sanyal et al., 2015)"].
+  cycloheximide [source: PMID:26673894 "Note the delayed phosphorylation (activation) of PERK and IRE1α in the two FICD-/- clones."], and says [source: PMID:26673894 "These observations are inconsistent with the role proposed for FICD in signaling by the PERK branch of the UPR (Sanyal et al., 2015)"].
 - UPR activation follows from too much AMPylated BiP, as a compensation: constitutively active
   FICD(E234G) induces the UPR reporter, and Fic-/- mice show stronger UPR signalling under
-  physiological stress in the exocrine pancreas [PMID:35914137 "Fic-/- mice exhibit elevated
-  serum markers for pancreatic dysfunction and display enhanced UPR signaling in the exocrine
-  pancreas in response to physiological and pharmacological stress."].
-- Complete loss is well tolerated in mice [PMID:36704923 "complete loss of FICD function, which
-  has no effect on glycaemic control or gross neurological function in mice (McCaul et al, 2021;
-  Casey et al, 2022)"].
+  physiological stress in the exocrine pancreas [source: PMID:35914137 "Fic-/- mice exhibit elevated serum markers for pancreatic dysfunction and display enhanced UPR signaling in the exocrine pancreas in response to physiological and pharmacological stress."].
+- Complete loss is well tolerated in mice [source: PMID:36704923 "complete loss of FICD function, which has no effect on glycaemic control or gross neurological function in mice (McCaul et al, 2021; Casey et al, 2022)"].
 
 Consequence for the GO terms: `GO:1903894 regulation of IRE1-mediated unfolded protein response`
 singles out one branch without evidence that singles it out. The paper behind the human IDA row
-reports the IRE1 read-out unchanged [PMID:25601083 "levels of XBP1(s) compared with total XBP1
-remained unaltered between the control and HYPE siRNA samples"]. In knockout cells and mice IRE1
+reports the IRE1 read-out unchanged [source: PMID:25601083 "levels of XBP1(s) compared with total XBP1 remained unaltered between the control and HYPE siRNA samples"]. In knockout cells and mice IRE1
 and PERK move together. The general `GO:1900101 regulation of endoplasmic reticulum unfolded
 protein response` says what is supported; I treat it as a non-core, downstream effect. The best
 single process term for what the enzyme does is `GO:0060904 regulation of protein folding in
@@ -127,9 +92,7 @@ reactivates the folding chaperone.
 Sanyal et al. 2015 (PMID:25601083) is the source of six GOA rows. Its localisation, topology,
 glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its conclusions do not:
 
-1. The site and the direction. [PMID:25601083 "adenylylates the ER molecular chaperone, BiP, at
-   Ser-365 and Thr-366"] and [PMID:25601083 "We found that adenylylation enhances BiP's ATPase
-   activity"]. Later work found a single site, Thr518, and inactivation, and looked for and did
+1. The site and the direction. [source: PMID:25601083 "adenylylates the ER molecular chaperone, BiP, at Ser-365 and Thr-366"] and [source: PMID:25601083 "We found that adenylylation enhances BiP's ATPase activity"]. Later work found a single site, Thr518, and inactivation, and looked for and did
    not find modification of the earlier sites (PMID:26673894, figure supplement "Evidence for the
    absence of modification of Ser365 or Thr366 in mono-AMPylated BiP"). UniProt carries a CAUTION
    note saying the same.
@@ -139,10 +102,7 @@ glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its co
 
 ## Substrates other than BiP
 
-- Rho GTPases: in vitro only [PMID:19362538 "is also capable of adding AMP to RhoA, Rac, and Cdc42
-  in vitro"]; the authors of the later paper set them aside [PMID:25601083 "We ruled out
-  cytoplasmic Rho GTPases, which have been used as in vitro substrates for HYPE, as physiological
-  targets for HYPE"]. The catalytic domain is in the ER lumen and Rho GTPases are cytosolic. The
+- Rho GTPases: in vitro only [source: PMID:19362538 "is also capable of adding AMP to RhoA, Rac, and Cdc42 in vitro"]; the authors of the later paper set them aside [source: PMID:25601083 "We ruled out cytoplasmic Rho GTPases, which have been used as in vitro substrates for HYPE, as physiological targets for HYPE"]. The catalytic domain is in the ER lumen and Rho GTPases are cytosolic. The
   TAS row `GO:0034260 negative regulation of GTPase activity` is removed.
 - Huntingtin: the gene's old names (HYPE, HIP13) come from a yeast two-hybrid hit of a C-terminal
   fragment (PMID:9700202, not cached). IntAct holds a further interaction record from a large
@@ -159,10 +119,8 @@ glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its co
 ## Organism-level roles (context, not core annotation)
 
 - Fly: Fic-null and AMPylation-resistant BiP photoreceptors fail to adapt to constant light,
-  reversibly [PMID:30015618 "These findings show that Fic-mediated AMPylation of BiP is required
-  for neurons to adapt to transient stress demands."]; Fic-null flies have locomotor impairment
-  (PMID:38986817). Excess AMPylation is toxic and wild-type Fic rescues it [PMID:29089387
-  "Lethality and eye phenotypes are rescued by the deAMPylation activity of wild-type Fic."].
+  reversibly [source: PMID:30015618 "These findings show that Fic-mediated AMPylation of BiP is required for neurons to adapt to transient stress demands."]; Fic-null flies have locomotor impairment
+  (PMID:38986817). Excess AMPylation is toxic and wild-type Fic rescues it [source: PMID:29089387 "Lethality and eye phenotypes are rescued by the deAMPylation activity of wild-type Fic."].
 - Mouse: knockout is viable; altered UPR dynamics in exocrine pancreas (PMID:35914137), liver
   (PMID:38740171, not cached), cytokine secretion and a visual learning phenotype (PMID:34419450);
   knockout protects against pressure-overload heart failure (PMID:40820977). The R371S knock-in
@@ -172,25 +130,15 @@ glycosylation, BiP pull-down and in vitro AMPylation data stand. Three of its co
 ## Disease alleles (for the co-review; variants are the dismech side's concern)
 
 - Arg371Ser, homozygous: infancy-onset diabetes with severe neurodevelopmental delay. Measured in
-  vitro [PMID:36704923 "The FICDR371S mutation partially compromises BiP AMPylation in vitro but
-  eliminates all detectable deAMPylation activity."] and in cells [PMID:36704923 "results in
-  inappropriately elevated levels of AMPylated BiP and compromised secretion"].
-- Arg374His, homozygous: SPG92. Patient fibroblasts have more AMPylated BiP [PMID:36136088
-  "fibroblasts from patients with FICD variants have abnormally increased levels of AMPylated and
-  thus inactivated BiP"]. That paper did not assay the enzyme [PMID:36704923 "The p.(Arg374His)
-  mutant protein was not characterised in vitro but patient‐derived fibroblasts exhibited elevated
-  levels of BiP‐AMP, consistent with a defect that favours AMPylation over deAMPylation."]. I could
+  vitro [source: PMID:36704923 "The FICDR371S mutation partially compromises BiP AMPylation in vitro but eliminates all detectable deAMPylation activity."] and in cells [source: PMID:36704923 "results in inappropriately elevated levels of AMPylated BiP and compromised secretion"].
+- Arg374His, homozygous: SPG92. Patient fibroblasts have more AMPylated BiP [source: PMID:36136088 "fibroblasts from patients with FICD variants have abnormally increased levels of AMPylated and thus inactivated BiP"]. That paper did not assay the enzyme [source: PMID:36704923 "The p.(Arg374His) mutant protein was not characterised in vitro but patient‐derived fibroblasts exhibited elevated levels of BiP‐AMP, consistent with a defect that favours AMPylation over deAMPylation."]. I could
   read only its abstract; the paired session read the full text and reports no in vitro assay,
   normal FICD and BiP levels, BiP-AMP that does not clear on tunicamycin, ER co-localisation of
   tagged Arg374His with BiP, and co-immunoprecipitation of differently tagged Arg374His (dimer
   preserved in the mutant).
 - Later papers made the recombinant variant enzymes. My first draft said Arg374His had never been
   assayed; the paired session pointed out that this was out of date, and the cached text confirms
-  it: [PMID:41779785 "we generated recombinant proteins for the human FicD variants known to cause
-  human disease and observed FPP binding and inhibition for FicDR374H and FicDR374C variants, but
-  not for the FicDR371S variant"; "the recessive FicD variants have similar catalytic activity with
-  weakened AMPylation and no deAMPylation activity"] and [PMID:40036289 "showed auto-AMPylation
-  activity, yet substantially less than FICDE234G"]. The direction of change in AMPylation rate is
+  it: [source: PMID:41779785 "we generated recombinant proteins for the human FicD variants known to cause human disease and observed FPP binding and inhibition for FicDR374H and FicDR374C variants, but not for the FicDR371S variant"] [source: PMID:41779785 "the recessive FicD variants have similar catalytic activity with weakened AMPylation and no deAMPylation activity"] and [source: PMID:40036289 "showed auto-AMPylation activity, yet substantially less than FICDE234G"]. The direction of change in AMPylation rate is
   not agreed: PMID:40036289 also writes "slightly increasing or retaining AMPylation activity".
 - Arg374Cys is a second SPG92 allele, with diabetes in some Arg374 patients (PMID:40062579,
   abstract-only here; from the paired session).

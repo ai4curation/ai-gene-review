@@ -18,6 +18,6 @@ Module membership: `MODULE:bacterial_c_di_amp_signaling`, `gdpp_pde_activity`.
 
 ## 2026-11-05 — PR #5997 evidence follow-up
 
-The hydrolysis evidence supports the catalytic assignment: [PMID:19901023 "The DHH/DHHA1 domain hydrolyzes c-di-AMP and c-di-GMP to generate the linear dinucleotides 5'-pApA and 5'-pGpG."]
+The hydrolysis evidence supports the catalytic assignment: [source: PMID:19901023 "The DHH/DHHA1 domain hydrolyzes c-di-AMP and c-di-GMP to generate the linear dinucleotides 5'-pApA and 5'-pGpG."]
 
 Removed the hydrolysis quotation from the nucleic-acid-binding over-annotation judgment. The judgment assesses unsupported extension from DHHA1-domain membership; it is not a negative RNA-binding assay. The catalytic evidence remains on the catalytic assertion and core function.

@@ -17,26 +17,18 @@ phylogenetic", author searches for Mossink, Stephen AG and Kickhoefer.
 ## What MVP is
 
 - The structural shell of the vault. Two half-vaults, each made of 39 identical MVP
-  chains [PMID:19150846 "the cage structure consists of a dimer of half-vaults, with each
-  half-vault comprising 39 identical major vault protein (MVP) chains"]. MVP alone forms
-  vault-like particles [PMID:11349122 "the expression of the rat MVP alone can direct the
-  formation of particles that have biochemical characteristics similar to endogenous rat
-  vaults"].
+  chains [source: PMID:19150846 "the cage structure consists of a dimer of half-vaults, with each half-vault comprising 39 identical major vault protein (MVP) chains"]. MVP alone forms
+  vault-like particles [source: PMID:11349122 "the expression of the rat MVP alone can direct the formation of particles that have biochemical characteristics similar to endogenous rat vaults"].
 - Minor components: PARP4, TEP1 and vault RNAs [PMID:10551828; PMID:38612882]. PARP4 binds
-  MVP repeats 3-4, and the human cage has interior NAD+/ADP sites [PMID:40691181
-  "unexpected binding sites for NAD+ and related nucleotides within the interior of the
-  vault cage"].
+  MVP repeats 3-4, and the human cage has interior NAD+/ADP sites [source: PMID:40691181 "unexpected binding sites for NAD+ and related nucleotides within the interior of the vault cage"].
 - Ancestral in eukaryotes, lost in fungi, insects and probably plants [PMID:23887922].
 - LRP, the "lung resistance-related protein", is MVP [PMID:7585126].
 
 ## Function: still unknown
 
 - MVP-/- mice are viable and healthy, and are not sensitised to cytostatics
-  [PMID:12499273 "The MVP(-/-) mice are viable, healthy, and show no obvious
-  abnormalities"].
-- Nucleocytoplasmic transport is normal in MVP-/- MEFs [PMID:16310186 "indicated no
-  differences in nuclear import/export kinetics, suggesting no role for vaults in these
-  processes"].
+  [source: PMID:12499273 "The MVP(-/-) mice are viable, healthy, and show no obvious abnormalities"].
+- Nucleocytoplasmic transport is normal in MVP-/- MEFs [source: PMID:16310186 "indicated no differences in nuclear import/export kinetics, suggesting no role for vaults in these processes"].
 - Signalling modulation: SHP-2 substrate and scaffold in EGF signalling [PMID:15133037];
   binds the SRC SH2 domain and inhibits SRC [PMID:16441665]; IFN-gamma inducible and
   dampens STAT1 [PMID:16418217]; restrains TRAF6/NF-kappaB in macrophages (mouse KO)

@@ -11,12 +11,12 @@ abstract.
 - Prc is a periplasmic tail-specific (C-terminal processing) serine protease, peptidase S41A,
   with Sec signal peptide 1-23 and a PDZ domain (UniProt; Pfam PF03572, NCBIfam TIGR00225).
 - Prc degrades mutant MucA anti-sigma factor to promote mucoidy
-  [PMID:24082078 "Prc degrades mutant forms of the anti-sigma factor MucA to promote mucoidy in some cystic fibrosis lung isolates."].
+  [source: PMID:24082078 "Prc degrades mutant forms of the anti-sigma factor MucA to promote mucoidy in some cystic fibrosis lung isolates."].
 - In cell-surface signalling (CSS), Prc removes the periplasmic anti-sigma domain before RseP
   cleavage, releasing an active ECF sigma factor
-  [PMID:24373018 "Prc, which removes the periplasmic anti-sigma domain, and RseP, which subsequently removes the transmembrane domain and thereby generates the ECF active transcriptional form."];
+  [source: PMID:24373018 "Prc, which removes the periplasmic anti-sigma domain, and RseP, which subsequently removes the transmembrane domain and thereby generates the ECF active transcriptional form."];
   the Iut work is in P. putida, and the abstract extends the role to classical CSS systems
-  [PMID:24373018 "We furthermore demonstrate the role of these proteases in the regulation of classical CSS systems"].
+  [source: PMID:24373018 "We furthermore demonstrate the role of these proteases in the regulation of classical CSS systems"].
   The abstract does not name the organism of the classical-CSS experiments; the Llamas laboratory
   works on P. aeruginosa CSS, and PseudoCAP's IMP row implies a P. aeruginosa prc mutant was used.
 

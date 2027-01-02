@@ -15,8 +15,7 @@
 ## Localization restraint
 
 The Falcon report calls a cytosolic site "most consistent" with the reaction
-context [file:PSEPK/ssuD/ssuD-deep-research-falcon.md, "most consistent with a
-**cytosolic** site of reaction"], but the exact Q88R95 UniProt record has no
+context [source: file:PSEPK/ssuD/ssuD-deep-research-falcon.md "most consistent with a **cytosolic** site of reaction"], but the exact Q88R95 UniProt record has no
 subcellular-location assertion and no target-specific localization experiment
 was identified. No cellular-component annotation is proposed from this indirect
 context alone.

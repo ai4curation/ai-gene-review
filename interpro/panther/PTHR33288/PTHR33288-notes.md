@@ -124,8 +124,7 @@ snippet is how to check them.
 In both reviewed species the two genes are **plastome neighbours**, two loci apart with
 *cemA* between them: `Poptr_cp034` (ycf4) and `Poptr_cp036` (petA) in *Populus
 trichocarpa*, `MsiCp_p034` (ycf4) and `MsiCp_p036` (petA) in *Miscanthus sinensis*. The
-*Miscanthus* plastome has the canonical grass gene order [PMID:28125648, "The gene order
-was identical in E. arundinaceus, M. sinensis, and S. officinarum."], so the arrangement
+*Miscanthus* plastome has the canonical grass gene order [source: PMID:28125648 "The gene order was identical in E. arundinaceus, M. sinensis, and S. officinarum."], so the arrangement
 is general across the clade.
 
 That adjacency, together with the strict one-petA-plus-one-ycf4-per-plastome pattern in

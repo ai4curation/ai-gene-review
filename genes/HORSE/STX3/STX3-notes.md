@@ -22,7 +22,7 @@ the cached literature below, the UniProt records and the PANTHER/PAINT data.
   (C-terminal half of the SNARE motif) are 100% identical to the mouse 3B-specific segment
   (exon 9B, the retinal STX3B exon). Residues 263-289 (the membrane anchor) are the exon-10A
   (STX3A-type) anchor. Human retina RNA-seq describes STX3A as exons 9A/10A and STX3B as
-  9B/10B [PMID:33974130 "RNA-sequencing data sets from normal human retina samples were analyzed for the presence of matching reads corresponding to STX3A (exons 8/9A, 9A/10A) and STX3B (exons 8/9B, 9B/10B)"].
+  9B/10B [source: PMID:33974130 "RNA-sequencing data sets from normal human retina samples were analyzed for the presence of matching reads corresponding to STX3A (exons 8/9A, 9A/10A) and STX3B (exons 8/9B, 9B/10B)"].
   This model is therefore an unusual 9B/10A combination. It may be a minor transcript or an
   Ensembl gene-model artefact. It is full-length and keeps every functional
   module (N-peptide, Habc, Qa-SNARE motif with 0-layer Q, TMD), so gene-level function
@@ -30,11 +30,11 @@ the cached literature below, the UniProt records and the PANTHER/PAINT data.
 
 ### Literature (orthologs, same PANTHER subfamily SF34)
 
-- Apical exocytosis in epithelia (human): [PMID:26553929 "Apical exocytosis of NHE3, CFTR (cystic fibrosis transmembrane conductance regulator), and GLUT5 required an interaction cascade of Rab11, Myo5B, Slp4a, Munc18-2, and Vamp7 with Stx3"]. Loss-of-function variants cause variant MVID [PMID:24726755 "STX3 is an apical receptor involved in membrane fusion of apical vesicles in enterocytes."].
-- Postsynaptic AMPAR exocytosis during LTP (rodent): [PMID:23395379 "the Q-SNARE proteins syntaxin-3 and SNAP-47 are required for regulated AMPAR exocytosis during LTP but not for constitutive basal AMPAR exocytosis"].
-- Photoreceptor OS protein trafficking (mouse): [PMID:32778589 "STX3 is an essential part of the trafficking pathway for both disc (rhodopsin) and rim (PRPH2/ROM1) components of the OS."].
-- Retinal STX3B: [PMID:33974130 "STX3B is highly expressed in human retina and that the protein is enriched in the inner and outer segments of photoreceptors and in ribbon synapses of the human retina"].
-- Isoforms: [PMID:7598732 "Syntaxin 3B contained a different sequence in the carboxyl terminal region from that of syntaxin 3A."]. A soluble nuclear isoform (Stx3S) acts as a transcriptional regulator [PMID:29475951]. That isoform lacks the anchor, so it does not apply to this TMD-bearing model.
+- Apical exocytosis in epithelia (human): [source: PMID:26553929 "Apical exocytosis of NHE3, CFTR (cystic fibrosis transmembrane conductance regulator), and GLUT5 required an interaction cascade of Rab11, Myo5B, Slp4a, Munc18-2, and Vamp7 with Stx3"]. Loss-of-function variants cause variant MVID [source: PMID:24726755 "STX3 is an apical receptor involved in membrane fusion of apical vesicles in enterocytes."].
+- Postsynaptic AMPAR exocytosis during LTP (rodent): [source: PMID:23395379 "the Q-SNARE proteins syntaxin-3 and SNAP-47 are required for regulated AMPAR exocytosis during LTP but not for constitutive basal AMPAR exocytosis"].
+- Photoreceptor OS protein trafficking (mouse): [source: PMID:32778589 "STX3 is an essential part of the trafficking pathway for both disc (rhodopsin) and rim (PRPH2/ROM1) components of the OS."].
+- Retinal STX3B: [source: PMID:33974130 "STX3B is highly expressed in human retina and that the protein is enriched in the inner and outer segments of photoreceptors and in ribbon synapses of the human retina"].
+- Isoforms: [source: PMID:7598732 "Syntaxin 3B contained a different sequence in the carboxyl terminal region from that of syntaxin 3A."]. A soluble nuclear isoform (Stx3S) acts as a transcriptional regulator [PMID:29475951]. That isoform lacks the anchor, so it does not apply to this TMD-bearing model.
 
 ### PAINT
 

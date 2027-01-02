@@ -25,28 +25,28 @@ A secreted protein kinase with a preference for tyrosine.
 
 - Signal-peptide dependent entry into the secretory pathway, N-glycosylated, protease-protected in
   detergent-free lysates, secreted into medium; secretion blocked by brefeldin A
-  [PMID:25171405 "VLK was not degraded by PK alone, but was completely degraded with the addition of NP40 (Figure 2B), indicating that VLK localizes to a membrane protected subcellular compartment"]
-  [PMID:25171405 "Progressive and quantitative accumulation of endogenous VLK was detected in the CM of HepG2 cells"].
+  [source: PMID:25171405 "VLK was not degraded by PK alone, but was completely degraded with the addition of NP40 (Figure 2B), indicating that VLK localizes to a membrane protected subcellular compartment"]
+  [source: PMID:25171405 "Progressive and quantitative accumulation of endogenous VLK was detected in the CM of HepG2 cells"].
 - Purified enzyme is active, with a Lys166 ATP-site mutant as the dead control
-  [PMID:25171405 "These data establish that purified VLK has intrinsic kinase activity with a preference for tyrosine, and can phosphorylate ERP29 on the same tyrosines shown to be phosphorylated in VLK-expressing cells and in vivo."].
+  [source: PMID:25171405 "These data establish that purified VLK has intrinsic kinase activity with a preference for tyrosine, and can phosphorylate ERP29 on the same tyrosines shown to be phosphorylated in VLK-expressing cells and in vivo."].
   Specific activity is low
-  [PMID:25171405 "The specific activity of VLK purified from the baculoviral system, ~0.2 nmol/min/mg, was 10–100 fold lower than activities typically observed for cytoplasmic tyrosine kinases."]
+  [source: PMID:25171405 "The specific activity of VLK purified from the baculoviral system, ~0.2 nmol/min/mg, was 10–100 fold lower than activities typically observed for cytoplasmic tyrosine kinases."]
   and needs both divalent cations
-  [PMID:25171405 "Kinase activity was optimal in the presence of a combination of Mg2+ and Ca2+, and was only weakly supported by Mn2+"].
+  [source: PMID:25171405 "Kinase activity was optimal in the presence of a combination of Mg2+ and Ca2+, and was only weakly supported by Mn2+"].
 - Serine/threonine activity: weak on peptides
-  [PMID:25171405 "VLK phosphorylated peptides in which the tyrosine residue was replaced with serine (Speptide) or threonine (Tpeptide) with reduced efficiency"]
+  [source: PMID:25171405 "VLK phosphorylated peptides in which the tyrosine residue was replaced with serine (Speptide) or threonine (Tpeptide) with reduced efficiency"]
   and no change in cellular pSer/pThr
-  [PMID:25171405 "No changes in threonine or serine phosphorylations in K4 cell lysates were seen following VLK overexpression"].
+  [source: PMID:25171405 "No changes in threonine or serine phosphorylations in K4 cell lysates were seen following VLK overexpression"].
   The description of the product as a serine/threonine kinase
-  [PMID:21553379 "Adtk1 encodes for a serine/threonine kinase"] predates the enzyme work and is not supported.
+  [source: PMID:21553379 "Adtk1 encodes for a serine/threonine kinase"] predates the enzyme work and is not supported.
   UniProt's "May also have serine/threonine protein kinase activity" should stay a "may".
 - Human platelets store it in alpha granules and release it on stimulation; released VLK phosphorylates
   co-released proteins using ATP from dense granules
-  [PMID:25171405 "VLK is rapidly and quantitatively secreted from platelets in response to stimuli and can tyrosine phosphorylate coreleased proteins utilizing endogenous as well as exogenous ATP sources"].
+  [source: PMID:25171405 "VLK is rapidly and quantitatively secreted from platelets in response to stimuli and can tyrosine phosphorylate coreleased proteins utilizing endogenous as well as exogenous ATP sources"].
 - The Pro/Gly-rich N-terminal region is needed for activity towards substrates
-  [PMID:25171405 "Deletion of this conserved PG rich region (VLKΔPG) also eliminates the phosphorylation of co-expressed substrates"].
+  [source: PMID:25171405 "Deletion of this conserved PG rich region (VLKΔPG) also eliminates the phosphorylation of co-expressed substrates"].
 - Kinase-dead VLK reaches the ER/Golgi lumen but is poorly secreted
-  [PMID:25171405 "very little VLKKM is secreted into CM (Figure 4E), suggesting that VLK kinase activity is necessary for its secretion"].
+  [source: PMID:25171405 "very little VLKKM is secreted into CM (Figure 4E), suggesting that VLK kinase activity is necessary for its secretion"].
   Consequence for interpreting variants and mutants: a catalytic defect also removes the protein from
   the extracellular space, so "luminal" and "extracellular" roles cannot be separated with catalytic mutants.
 
@@ -66,13 +66,13 @@ Substrates, by strength of evidence:
 ### Where it acts
 
 - Secretory pathway lumen (ER and/or Golgi; the assays do not separate them)
-  [PMID:25171405 "The abundant phosphorylation of ER resident proteins we find in VLK expressing cells indicates that VLK is either present and active in the ER or that it phosphorylates these proteins in the Golgi during cycling between these compartments."].
+  [source: PMID:25171405 "The abundant phosphorylation of ER resident proteins we find in VLK expressing cells indicates that VLK is either present and active in the ER or that it phosphorylates these proteins in the Golgi during cycling between these compartments."].
   Golgi enrichment was seen for overexpressed mouse Vlk
-  [PMID:19465597 "Vlk is enriched in the Golgi apparatus and blocks VSVG transport from the Golgi to the plasma membrane"]
+  [source: PMID:19465597 "Vlk is enriched in the Golgi apparatus and blocks VSVG transport from the Golgi to the plasma membrane"]
   and endogenous VLK in human trabecular meshwork cells is perinuclear
-  [PMID:27591737 "VLK staining enrichment at the perinuclear and Golgi/endoplasmic reticulum regions"].
+  [source: PMID:27591737 "VLK staining enrichment at the perinuclear and Golgi/endoplasmic reticulum regions"].
 - Extracellular space, as a soluble protein
-  [PMID:25171405 "Secreted VLK is found in the supernatant of HepG2 condition medium centrifuged at 100,000 xG, indicating that it is not associated with microvesicular or exosome particles"].
+  [source: PMID:25171405 "Secreted VLK is found in the supernatant of HepG2 condition medium centrifuged at 100,000 xG, indicating that it is not associated with microvesicular or exosome particles"].
 - Not cytoplasmic. The gene name ("protein kinase domain containing, cytoplasmic") is a historical
   misnomer; there is no GOA cytoplasm row, so nothing to correct in GOA.
 
@@ -81,43 +81,43 @@ Substrates, by strength of evidence:
 Skeleton (the disease-relevant role):
 
 - Three independent mouse knockouts: short limbs, cleft palate, sternal dysraphia, short intestine,
-  neonatal death [PMID:19097194 "showed various morphological abnormalities at birth, including short limbs, cleft palate, sternal dysraphia, and shortened intestine"]
-  [PMID:19465597 "Vlk(-/-) mice display neonatal lethality due to respiratory failure, with a suckling defect arising from a cleft palate"]
-  [PMID:21553379 "Adtk1 null mutants are smaller and present short limbs due to decreased mineralization"].
+  neonatal death [source: PMID:19097194 "showed various morphological abnormalities at birth, including short limbs, cleft palate, sternal dysraphia, and shortened intestine"]
+  [source: PMID:19465597 "Vlk(-/-) mice display neonatal lethality due to respiratory failure, with a suckling defect arising from a cleft palate"]
+  [source: PMID:21553379 "Adtk1 null mutants are smaller and present short limbs due to decreased mineralization"].
 - The cellular defect is a delay in chondrocyte maturation, not in forming cartilage
-  [PMID:19097194 "In the long bones of the limbs, only the mineralized regions were shortened, and the cartilage length was normal"]
-  [PMID:19097194 "Pkdcc was strongly expressed in the early FPCs, and FPC and HC formation was delayed in Pkdcc-/- mutants"]
-  [PMID:23792766 "Whereas differentiation of limb mesenchymal progenitors into chondrocytes and the initial formation of the cartilage anlagen of the limb skeleton are not altered, Vlk and Gli3 are required for the temporally coordinated differentiation of periarticular into columnar and ultimately hypertrophic chondrocytes in long bones"].
+  [source: PMID:19097194 "In the long bones of the limbs, only the mineralized regions were shortened, and the cartilage length was normal"]
+  [source: PMID:19097194 "Pkdcc was strongly expressed in the early FPCs, and FPC and HC formation was delayed in Pkdcc-/- mutants"]
+  [source: PMID:23792766 "Whereas differentiation of limb mesenchymal progenitors into chondrocytes and the initial formation of the cartilage anlagen of the limb skeleton are not altered, Vlk and Gli3 are required for the temporally coordinated differentiation of periarticular into columnar and ultimately hypertrophic chondrocytes in long bones"].
 - The requirement is in limb mesenchyme
-  [PMID:35080046 "Deletion of Vlk with Prx1-Cre recapitulated the limb skeletal phenotype of the Vlk-/- mice"],
+  [source: PMID:35080046 "Deletion of Vlk with Prx1-Cre recapitulated the limb skeletal phenotype of the Vlk-/- mice"],
   and the adult conditional knockouts keep short limbs with less trabecular and cortical bone and heal
   fractures late.
 - Human: biallelic truncating, splice and one missense variant (p.Leu262Arg)
-  [PMID:30478137 "Biallelic gene disrupting variants in PKDCC in humans, just like in mice, cause dysmorphic features and rhizomelic shortening of limbs."]
-  [PMID:36896672 "this study strengthens the link between biallelic inactivation of PKDCC and rhizomelic limb-shortening"].
+  [source: PMID:30478137 "Biallelic gene disrupting variants in PKDCC in humans, just like in mice, cause dysmorphic features and rhizomelic shortening of limbs."]
+  [source: PMID:36896672 "this study strengthens the link between biallelic inactivation of PKDCC and rhizomelic limb-shortening"].
   Further case reports cached: PMID:37592254, PMID:38860479 (prenatal, compound heterozygous),
   PMID:41726362 (siblings, splice acceptor c.640-2A>T). Variants are the dismech side's concern.
 - A common enhancer variant (rs6740960) lowers PKDCC expression in human cranial chondrocytes and is
   associated with jaw shape and clefting risk
-  [PMID:38483448 "Three independent CRISPR-Cas9 heterozygous enhancer deletion hESC lines show a 40–60% decrease in PKDCC expression for the enhancer deletion allele selectively in cranial chondrocytes."].
+  [source: PMID:38483448 "Three independent CRISPR-Cas9 heterozygous enhancer deletion hESC lines show a 40–60% decrease in PKDCC expression for the enhancer deletion allele selectively in cranial chondrocytes."].
 
 Other tissues (kept as non-core, or not annotated in human):
 
-- Lung: [PMID:36920550 "Most of the homozygous mice died shortly after birth, most likely as a consequence of their lung abnormalities and consequent respiratory failure"] (mesenchyme-specific knockout).
-- Platelets: [PMID:34329392 "the secretory pathway tyrosine kinase VLK is critical for stimulus-dependent platelet activation and thrombus formation"]. Mouse megakaryocyte knockout; no GOA row in human and none proposed, because the human evidence is storage and release, not a platelet function test.
+- Lung: [source: PMID:36920550 "Most of the homozygous mice died shortly after birth, most likely as a consequence of their lung abnormalities and consequent respiratory failure"] (mesenchyme-specific knockout).
+- Platelets: [source: PMID:34329392 "the secretory pathway tyrosine kinase VLK is critical for stimulus-dependent platelet activation and thrombus formation"]. Mouse megakaryocyte knockout; no GOA row in human and none proposed, because the human evidence is storage and release, not a platelet function test.
 - Liver: hepatocyte knockout gives perivascular fibrosis with age (PMID:35293576).
 - Nervous system: RGMb phosphorylation and axon guidance (PMID:31451763); EphB2-NMDAR interaction and pain (PMID:41264708).
 
 ### Contested points and my verdicts
 
 1. **"PKDCC is a component of Hedgehog signalling"** (stated in the clinical literature, e.g.
-   [PMID:36896672 "PKDCC encodes a component of Hedgehog signalling required for normal chondrogenesis and skeletal development"]).
+   [source: PMID:36896672 "PKDCC encodes a component of Hedgehog signalling required for normal chondrogenesis and skeletal development"]).
    The evidence is narrower. Vlk transcription is repressed by Hedgehog signalling and Vlk interacts
-   genetically with Gli3 [PMID:23792766 "In the absence of Hh signalling, the expression of Vlk (vertebrate lonesome kinase, also called Pkdcc) is increased"];
+   genetically with Gli3 [source: PMID:23792766 "In the absence of Hh signalling, the expression of Vlk (vertebrate lonesome kinase, also called Pkdcc) is increased"];
    overexpressed Vlk promotes Smoothened degradation in cultured cells
-   [PMID:31845979 "Vlk can induce lysosomal degradation of Smoothened, a crucial transmembrane signal transducer of the Hedgehog pathway, through the interaction with the extracellular domain of Smoothened (Smo-ECD)"],
+   [source: PMID:31845979 "Vlk can induce lysosomal degradation of Smoothened, a crucial transmembrane signal transducer of the Hedgehog pathway, through the interaction with the extracellular domain of Smoothened (Smo-ECD)"],
    and the authors' own conclusion is hedged
-   [PMID:31845979 "these results suggest that Vlk may function as a signaling regulator in extracellular space to modulate the Hedgehog pathway"].
+   [source: PMID:31845979 "these results suggest that Vlk may function as a signaling regulator in extracellular space to modulate the Hedgehog pathway"].
    No in vivo measurement of Hedgehog output in Vlk-null growth plates was found. Verdict: hypothesis.
    No `GO:0045879` (negative regulation of smoothened signaling pathway) row is proposed; recorded as a
    knowledge gap and an experiment. PMID:36896672 also describes Smoothened as "an inhibitor of Notched",
@@ -143,7 +143,7 @@ Other tissues (kept as non-core, or not annotated in human):
 - GO:0001501 is placed too deep. The release tables do not resolve the zebrafish seed
   ZFIN:ZDB-GENE-130530-599; UniProt maps it to pkdccb (A0A8M6Z1S2), an SF2 leaf, so the seeds bracket
   the vertebrate duplication PTN005305477. Its evidence is morpholino knockdown
-  [PMID:23559552 "More severe pkdcc ATG morphants lacked all but a few fragments of the viscerocranial cartilages"].
+  [source: PMID:23559552 "More severe pkdcc ATG morphants lacked all but a few fragments of the viscerocranial cartilages"].
   The family review asks for MOVE_IBD to PTN005305477. The human row is unaffected.
 - Naming trap: Xenopus "Pkdcc2" is in the PKDCC group proper (SF3) and "Pkdcc1" in the paralog group
   (SF2); zebrafish pkdcca (vlk) is SF3 and pkdccb is SF2.
@@ -186,10 +186,10 @@ See the dated entries below.
   mouse-only so far.
 - Changed here because of the pathograph: (1) added type I collagen, MIA3 and MESD as candidate
   substrates, which I had omitted
-  [PMID:25171405 "The phosphorylation site in Type I collagen occurs 2 amino acids N-terminal to the C-propeptide maturation site (Kessler et al., 1996), pointing to a role for tyrosine phosphorylation in collagen maturation."];
+  [source: PMID:25171405 "The phosphorylation site in Type I collagen occurs 2 amino acids N-terminal to the C-propeptide maturation site (Kessler et al., 1996), pointing to a role for tyrosine phosphorylation in collagen maturation."];
   (2) added to the Hedgehog gap that the Smoothened result and the Vlk;Gli3 result predict opposite
   signs for a null
-  [PMID:23792766 "these morphological alterations are reflected by delayed activation and lowered expression of Ihh, Pth1r and Col10a1 in long bone rudiments of double mutant limbs"].
+  [source: PMID:23792766 "these morphological alterations are reflected by delayed activation and lowered expression of Ihh, Pth1r and Col10a1 in long bone rudiments of double mutant limbs"].
 - Asked of the dismech side: correct the attribution of PMID:19465597 (Kinoshita, not Imuta); give both
   bases for the Ser/Thr claim; do not locate the disease-relevant phosphorylation in the extracellular
   matrix (lumen versus extracellular is unresolved); tier the substrates by evidence; note the confident
@@ -201,7 +201,7 @@ See the dated entries below.
   a descendant of GO:0001501, which the gene already carries.
 - From the dismech session's red-team pass, verified in the full text: the VSVG export slowdown is
   kinase-independent
-  [PMID:25171405 "this effect was seen equally with expression of wt VLK and VLKKM, the latter of which we have found to be inactive as a protein kinase"],
+  [source: PMID:25171405 "this effect was seen equally with expression of wt VLK and VLKKM, the latter of which we have found to be inactive as a protein kinase"],
   now quoted on the GO:0042997 rows. Dismech also binds ER lumen (GO:0005788); no ER lumen row is added
   here because the protein is secreted, not retained, and no ER-specific assay exists (ORGANELLES rule 7).
   In PMID:38483448 reduced Pkdcc dosage elongates the mouse mandible, the opposite of patient

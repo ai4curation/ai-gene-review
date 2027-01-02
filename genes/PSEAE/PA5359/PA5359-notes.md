@@ -28,14 +28,8 @@ uses UNDECIDED accordingly.
 ### What PMID:14574114 is about
 
 - The abstract names the gene products that were characterised:
-  [PMID:14574114 "Heterologous expression showed that the two alkane hydroxylase
-  homologs of P. aeruginosa PAO1 (AlkB1 and AlkB2) oxidize C(12)-C(16)n-alkanes,
-  while two rubredoxin (RubA1 and RubA2) and a rubredoxin reductase (RubB)
-  homologs can replace their P. putida GPo1 counterparts in n-octane
-  oxidation."] and the distribution of the hydroxylase genes
-  [PMID:14574114 "The two long-chain alkane hydroxylase genes are present in all
-  environmental and clinical isolates of P. aeruginosa strains tested in this
-  study."].
+  [source: PMID:14574114 "Heterologous expression showed that the two alkane hydroxylase homologs of P. aeruginosa PAO1 (AlkB1 and AlkB2) oxidize C(12)-C(16)n-alkanes, while two rubredoxin (RubA1 and RubA2) and a rubredoxin reductase (RubB) homologs can replace their P. putida GPo1 counterparts in n-octane oxidation."] and the distribution of the hydroxylase genes
+  [source: PMID:14574114 "The two long-chain alkane hydroxylase genes are present in all environmental and clinical isolates of P. aeruginosa strains tested in this study."].
 - Those five genes have PAO1 loci and UniProt entries of their own: alkB1 =
   PA2574 (Q9I0R2), alkB2 = PA1525 (Q6H941), rubA1/alkG1 = PA5351 (Q9HTK7),
   rubA2/alkG2 = PA5350 (Q9HTK8), rubB/alkT = PA5349 (Q9HTK9) (UniProt query).

@@ -1,0 +1,33 @@
+history_version: 1
+target:
+  kind: project
+  slug: EXTRACELLULAR_CYTOCHROME_NANOWIRES
+  path: projects/EXTRACELLULAR_CYTOCHROME_NANOWIRES.md
+session:
+  id: 2026-12-30T205252Z-claude-code-581e37
+  timestamp: '2026-12-30T20:52:52Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: xhigh
+links:
+  issues: []
+  prs: []
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - results
+  summary: Fix the citation marker that broke CI, and record that local quote checking
+    is weaker than CI here
+  details: |
+    The quote added to RESULTS.md in the previous commit broke just validate-quotes in CI. Outside genes/, a markdown citation must be written as a one-line marker, [source: ID "exact words"], and I had used the gene-notes form, [PMID:12345 "..."], wrapped across four lines.
+
+    Two things made this worse than a typo. Passing the markdown file to quote_check explicitly makes it try to parse the file as YAML, report that it is not valid YAML, and exit zero, so the narrower invocation I used to check my work gave a false pass. And this branch is 353 commits behind main, where the markdown marker rule lives: this checkout's quote_check.py has no source marker handling at all, so the repository-wide local run cannot catch this class of error either. I proved that with a control arm rather than assuming it: I restored the bad syntax, re-ran the repository-wide check, and it reported the identical 85338 verified and exited zero, then restored the file from a copy.
+
+    Because the local checker cannot see the rule, I verified the fix against main's parser directly, reading MARKER and malformed_markers out of origin/main and running them over the real file. That exposed two further problems with my first attempt at the fix. A comma after the identifier is captured into the identifier, giving PMID:35798889 with a trailing comma, which would not resolve. And the marker regex forbids newlines inside the excerpt, so a wrapped quote matches nothing and is reported as malformed, which is how the first fix would have failed CI a second time with a different message.
+
+    The marker is now on one line with no comma. Against main's parser it yields the identifier PMID:35798889 and a 218-character excerpt which is a verbatim substring of the cached publication, with no malformed markers reported.

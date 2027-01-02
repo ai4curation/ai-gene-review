@@ -89,11 +89,12 @@ from one reference:
   `co_varying` gene products the design does not separate, and the `basis`
 - `perturbation_coverage`: `COMPLETE` when the methods for the design were
   read, `AS_STATED` when only what the source states is recorded
-- `unseen_arms_considered`: required for `AS_STATED` records; each kind of arm
-  the unread text could hold, whether it `could_change_verdict`, and the claim
-  ids it `affects_claims`
-- `claims`: what the design can and cannot support, each with a local `id`
-  and a verdict of `SUPPORTED`, `NOT_SUPPORTED` or `NOT_ASSESSABLE`
+- `unseen_arms_considered`: required and non-empty for `AS_STATED` records;
+  each kind of arm the unread text could hold, whether it
+  `could_change_verdict`, and the claim ids it `affects_claims`
+- `claims`: what the design can and cannot support, each a verdict of
+  `SUPPORTED`, `NOT_SUPPORTED` or `NOT_ASSESSABLE`; a claim carries an optional
+  `id`, unique within its record, when an unseen arm needs to name it
 - `evidence_depth`, ordered: `ABSTRACT_ONLY`, then `FULL_TEXT` (cached text
   including methods and figure legends), then `FIGURES_AND_SUPPLEMENT`
 - `errata` published for the reference, and verbatim `supported_by` quotes
@@ -118,8 +119,8 @@ the whole design (`perturbation_coverage: COMPLETE`, the methods were read) or
 only what the source states (`AS_STATED`). An `AS_STATED` record lists in
 `unseen_arms_considered` each kind of arm the unread text could hold, and
 whether it could change a verdict, scoped to the claims it could affect. The
-list is required on `AS_STATED` records, by a LinkML rule, so the guard cannot
-be met by leaving it out. A claim on such a record is `NOT_SUPPORTED` only when
+list is required and non-empty on `AS_STATED` records, by a LinkML rule and a
+minimum cardinality, so the guard cannot be met by leaving it out or empty. A claim on such a record is `NOT_SUPPORTED` only when
 no unseen arm that applies to that claim could change it; otherwise it is
 `NOT_ASSESSABLE`. An arm with no `affects_claims` applies to every claim. This
 follows the rule against overruling curators who read the full text, and a test
@@ -158,8 +159,10 @@ DEVD-class inhibitor blocks both, so it is scoped only to the claim that caspase
 activity is needed for PARP1 cleavage at all. An unseen knockdown or knockout
 arm in the same time course could separate them, and the abstract cannot rule
 one out. So the two "caspase cleaves PARP1" claims are `NOT_ASSESSABLE`, and
-both attributions are `UNRESOLVED` for the design as stated. Its PubMed erratum is recorded with
-`content_checked: false`.
+both attributions are `UNRESOLVED` for the design as stated. A further drug or
+dose arm is recorded with `could_change_verdict: false`, since it would still
+activate both caspases and would not test caspase dependence. The PubMed
+erratum is recorded with `content_checked: false`.
 
 ## Validation
 

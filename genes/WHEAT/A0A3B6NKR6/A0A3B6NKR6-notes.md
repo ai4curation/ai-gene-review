@@ -19,8 +19,7 @@ Evolutionary grounding (file:WHEAT/A0A3B6NKR6/A0A3B6NKR6-bioinformatics/RESULTS-
   the PTHR38710 tree. The same node carries mevalonate kinase activity and GO:0019287. PAINT did not
   propagate the mevalonate kinase activity term to this family; only cytosol reached it.
 
-Literature: Pieslinger et al. 2010 [PMID:19951951 "AtGlcAK is a novel plant sugar kinase able to
-phosphorylate d-GlcA to d-GlcA-1-phosphate in the presence of ATP."], which also reports strict
+Literature: Pieslinger et al. 2010 [source: PMID:19951951 "AtGlcAK is a novel plant sugar kinase able to phosphorylate d-GlcA to d-GlcA-1-phosphate in the presence of ATP."], which also reports strict
 D-GlcA specificity and a cytosolic prediction. Shrestha et al. 2022 [PMID:36464707] reports YFP-GLCAK2
 at the PM/ER/tonoplast and an AHL-priming role. That paper is paralog-specific and not transferred.
 The falcon deep-research file does not cite the primary paper and is kept only as background.

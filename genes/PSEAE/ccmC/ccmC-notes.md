@@ -13,12 +13,12 @@
 
 ## Mechanism (E. coli orthologue, P0ABM1)
 
-- [PMID:11384983 "CcmC is necessary and sufficient to incorporate heme into CcmE. Here, we report that the CcmC protein directly interacts with heme."]
-- [PMID:20599545 "For the first time, evidence that the external WWD domain of CcmC interacts directly with heme is presented."]
-- [PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE binds to CcmC in a stable dead-end complex, indicating high affinity binding of haem to CcmC."] (E. coli; MeSH terms list Escherichia coli and no Pseudomonas.)
-- [PMID:36307425 "We locate the ATP-binding site in CcmA and the heme-binding site in CcmC."]
-- [PMID:37626034 "Our data suggest that the complex flops a heme group from the inner to the outer leaflet at its CcmBC interfaces, driven by ATP hydrolysis at CcmA."]
-- [PMID:37626034 "A conserved heme-handling motif (WxWD) at the periplasmic side of CcmC rotates the heme by 90° for covalent attachment to the heme chaperone CcmE"]
+- [source: PMID:11384983 "CcmC is necessary and sufficient to incorporate heme into CcmE. Here, we report that the CcmC protein directly interacts with heme."]
+- [source: PMID:20599545 "For the first time, evidence that the external WWD domain of CcmC interacts directly with heme is presented."]
+- [source: PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE binds to CcmC in a stable dead-end complex, indicating high affinity binding of haem to CcmC."] (E. coli; MeSH terms list Escherichia coli and no Pseudomonas.)
+- [source: PMID:36307425 "We locate the ATP-binding site in CcmA and the heme-binding site in CcmC."]
+- [source: PMID:37626034 "Our data suggest that the complex flops a heme group from the inner to the outer leaflet at its CcmBC interfaces, driven by ATP hydrolysis at CcmA."]
+- [source: PMID:37626034 "A conserved heme-handling motif (WxWD) at the periplasmic side of CcmC rotates the heme by 90° for covalent attachment to the heme chaperone CcmE"]
 - Whether CcmABCD transports heme across the membrane or only ligates
   membrane heme to CcmE and releases holoCcmE is still debated; the 2023
   structure favours a flippase-like heme translocation.
@@ -26,19 +26,19 @@
 ## P. aeruginosa / Pseudomonas genetics
 
 - Baert et al. 2008 (PMID:18174132), the P. aeruginosa ccmC mutant paper:
-  [PMID:18174132 "Only in the case of the ccmC mutant was cytochrome c production totally abrogated."]
+  [source: PMID:18174132 "Only in the case of the ccmC mutant was cytochrome c production totally abrogated."]
   Pleiotropic phenotypes: low pyoverdine, increased pyochelin, reduced
   pyocyanin, swarming and twitching motility, rhamnolipid; porphyrin
-  accumulation; [PMID:18174132 "catalase production was undetectable, consistent with the increased sensitivity to hydrogen peroxide"]; reduced [Fe-S]
+  accumulation; [source: PMID:18174132 "catalase production was undetectable, consistent with the increased sensitivity to hydrogen peroxide"]; reduced [Fe-S]
   clusters; complemented by P. fluorescens ccmC.
 - P. fluorescens ATCC 17400: ccmC mutant is cytochrome c-deficient and
   pyoverdine-deficient; residue substitutions partly separate the two
-  phenotypes [PMID:9822820 "Simultaneous replacements of residues Trp-115 and Gly-116 in the second periplasmic loop substantially affected pyoverdine production/utilization but not cytochrome c production."]
+  phenotypes [source: PMID:9822820 "Simultaneous replacements of residues Trp-115 and Gly-116 in the second periplasmic loop substantially affected pyoverdine production/utilization but not cytochrome c production."]
 - Pyoverdine maturation defect attributed to periplasmic redox:
-  [PMID:12123798 "We suggest that the conversion of ferribactin to pyoverdine does not take place in the DeltaccmC mutant because of lack of oxidizing power in the periplasm."]
+  [source: PMID:12123798 "We suggest that the conversion of ferribactin to pyoverdine does not take place in the DeltaccmC mutant because of lack of oxidizing power in the periplasm."]
 - Catalase defect attributed to heme supply to heme catalases:
-  [PMID:14663086 "Significantly reduced resistance to oxidative stress mediated by haem-containing catalases was observed for the ccmC mutant."]
-  and [PMID:14663086 "It was concluded that CcmC, apart from its known function in cytochrome c biogenesis, plays a role in haem biosynthesis."]
+  [source: PMID:14663086 "Significantly reduced resistance to oxidative stress mediated by haem-containing catalases was observed for the ccmC mutant."]
+  and [source: PMID:14663086 "It was concluded that CcmC, apart from its known function in cytochrome c biogenesis, plays a role in haem biosynthesis."]
 
 ## Reference problem in PseudoCAP rows
 

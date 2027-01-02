@@ -6,10 +6,10 @@ Reviewed 2026-12-23. Status DRAFT. All 66 GOA rows reviewed; rows sharing a term
 
 Leukaemia inhibitory factor, a secreted gp130-family cytokine identical to HILDA, which assembles a
 heterotrimer with LIFR and gp130
-[file:human/LIF/LIF-uniprot.txt "Initiation of assembly proceeds with LIF binding through its site 3 interface to the Ig domain of LIFR"]
-[PMID:14527405 "We have determined the crystal structure of human leukemia inhibitory factor (LIF) bound to the cytokine binding region (CHR) of gp130 at 2.5 A resolution."].
+[source: file:human/LIF/LIF-uniprot.txt "Initiation of assembly proceeds with LIF binding through its site 3 interface to the Ig domain of LIFR"]
+[source: PMID:14527405 "We have determined the crystal structure of human leukemia inhibitory factor (LIF) bound to the cytokine binding region (CHR) of gp130 at 2.5 A resolution."].
 Its effects are target-cell-dependent
-[PMID:3143918 "The demonstration that the differentiation factor LIF will also serve as a growth factor for at least one myeloid leukaemic cell line provides further evidence that the distinction between growth-promoting and differentiation-inducing activities are largely determined by the target cell type."].
+[source: PMID:3143918 "The demonstration that the differentiation factor LIF will also serve as a growth factor for at least one myeloid leukaemic cell line provides further evidence that the distinction between growth-promoting and differentiation-inducing activities are largely determined by the target cell type."].
 
 ## Sources and limits
 

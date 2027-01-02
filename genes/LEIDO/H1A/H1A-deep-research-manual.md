@@ -6,17 +6,15 @@
 membrane proton ATPase in *Leishmania donovani*. Meade et al. 1987 cloned the
 first tandem cation-transporting ATPase gene from *L. donovani* and reported
 that the predicted protein has the domains expected of an aspartyl-phosphate
-P-type cation ATPase [PMID:2828921, "all the structural and functional domains
-expected to be present"]. Meade et al. 1989 sequenced the second tandem gene,
+P-type cation ATPase [source: PMID:2828921 "all the structural and functional domains expected to be present"]. Meade et al. 1989 sequenced the second tandem gene,
 ATPase 1b/H1B, and showed that the H1A and H1B coding sequences are extremely
-similar but have distinct transcripts [PMID:2469011, "The sequence of this gene
-was very similar to its upstream neighbor (ATPase 1a)."].
+similar but have distinct transcripts [source: PMID:2469011 "The sequence of this gene was very similar to its upstream neighbor (ATPase 1a)."].
 
 The strongest direct activity paper is Grigore and Meade 2006, which expressed
 LDH1A and LDH1B in a *Saccharomyces cerevisiae* strain deficient in endogenous
 H+-ATPase activity. Their abstract reports the isoform difference for both
 traits, demonstrating that LDH1A encodes a functional proton pump
-[PMID:16442543, "LDH1A, but not LDH1B, supports yeast growth at pH 3 and LDH1A shows a greater ability to acidify media."].
+[source: PMID:16442543 "LDH1A, but not LDH1B, supports yeast growth at pH 3 and LDH1A shows a greater ability to acidify media."].
 Swiss-Prot curates P11718 with EC 7.1.2.1/Rhea:20852, cell-membrane location,
 and Type IIIA P-type cation-transport ATPase family membership.
 

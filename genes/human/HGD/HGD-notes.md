@@ -65,8 +65,7 @@ UniProtKB: Q93099 (HGD_HUMAN); HGNC:4892; EC 1.13.11.5; 445 aa.
   policy (src/ai_gene_review/validation/protein_binding_policy.py). Neither screen supports a
   more informative MF; removal does not deny the interactions. Supersedes the earlier note above.
 - GO:0042802 identical protein binding (WITH/FROM Q93099 = self) kept as non-core; consistent
-  with the crystallographic homohexamer [PMID:10876237 "associates as a hexamer arranged as a
-  dimer of trimers"].
+  with the crystallographic homohexamer [source: PMID:10876237 "associates as a hexamer arranged as a dimer of trimers"].
 - IBA rows now cite the PAINT node PTN000114776 lines; the new family review
   interpro/panther/PTHR11056/PTHR11056-review.yaml assesses both node rows as SOUND.
 - Falcon deep research cited for cytosol and hexamer. It also reports a 2026 SCLC study of

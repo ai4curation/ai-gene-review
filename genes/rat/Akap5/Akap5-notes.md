@@ -14,9 +14,7 @@
   with PKA-RII binding, PP2B binding and adenylate cyclase binding as supporting MF rows.
   The three `molecular adaptor activity` rows are MODIFIED to GO:0035591.
 - AC8 (PMID:20410303): direct binding (GST pull-down) and endogenous co-IP; AKAP150 dampens
-  Ca2+-stimulated AC8 activity in MIN6 and rat hippocampal neurons [PMID:20410303
-  "AKAP79/150 dampens Ca2+-dependent AC8 activity as a consequence of its interaction with
-  the enzyme"]. The UniProt DR GO line also lists `positive regulation of adenylate cyclase
+  Ca2+-stimulated AC8 activity in MIN6 and rat hippocampal neurons [source: PMID:20410303 "AKAP79/150 dampens Ca2+-dependent AC8 activity as a consequence of its interaction with the enzyme"]. The UniProt DR GO line also lists `positive regulation of adenylate cyclase
   activity` (IDA:RGD), which is not in the GOA file under review; the HEK293 overexpression
   result that might underlie it is described by the authors as a non-native artefact.
   Recorded as a suggested question.

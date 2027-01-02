@@ -9,20 +9,20 @@ record is the genome sequencing paper.
 ## Identity and catalytic function
 
 - The protein is fructose-1,6-bisphosphatase class 1, EC 3.1.3.11.
-  [UniProt "RecName: Full=Fructose-1,6-bisphosphatase class 1 {ECO:0000255|HAMAP-Rule:MF_01855};"]
-  [UniProt "EC=3.1.3.11 {ECO:0000255|HAMAP-Rule:MF_01855};"]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "RecName: Full=Fructose-1,6-bisphosphatase class 1 {ECO:0000255|HAMAP-Rule:MF_01855};"] (UniProt)
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "EC=3.1.3.11 {ECO:0000255|HAMAP-Rule:MF_01855};"] (UniProt)
 - It is a phosphohydrolase: D-fructose-1,6-bisphosphate 1-phosphohydrolase.
-  [UniProt "AltName: Full=D-fructose-1,6-bisphosphate 1-phosphohydrolase class 1 {ECO:0000255|HAMAP-Rule:MF_01855};"]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "AltName: Full=D-fructose-1,6-bisphosphate 1-phosphohydrolase class 1 {ECO:0000255|HAMAP-Rule:MF_01855};"] (UniProt)
 - Catalytic activity: hydrolyzes the 1-phosphate of fructose 1,6-bisphosphate to
   give fructose 6-phosphate and inorganic phosphate.
-  [UniProt "Reaction=beta-D-fructose 1,6-bisphosphate + H2O = beta-D-fructose 6-"]
-  [UniProt "phosphate + phosphate; Xref=Rhea:RHEA:11064, ChEBI:CHEBI:15377,"]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "Reaction=beta-D-fructose 1,6-bisphosphate + H2O = beta-D-fructose 6-"] (UniProt)
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "phosphate + phosphate; Xref=Rhea:RHEA:11064, ChEBI:CHEBI:15377,"] (UniProt)
 
 ## Cofactor / metal
 
 - Magnesium-dependent; binds 2 Mg2+ ions per subunit.
-  [UniProt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420; Evidence={ECO:0000255|HAMAP-"]
-  [UniProt "Note=Binds 2 magnesium ions per subunit. {ECO:0000255|HAMAP-"]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420; Evidence={ECO:0000255|HAMAP-"] (UniProt)
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "Note=Binds 2 magnesium ions per subunit. {ECO:0000255|HAMAP-"] (UniProt)
 - Metal-binding residues are annotated (e.g. positions 90, 112, 114, 115, 283).
   This makes the GO:0000287 magnesium ion binding annotation a genuine molecular
   property, though it is non-core relative to the catalytic activity.
@@ -30,7 +30,7 @@ record is the genome sequencing paper.
 ## Pathway and biological role
 
 - Pathway: Carbohydrate biosynthesis; gluconeogenesis (UniPathway UPA00138).
-  [UniProt "PATHWAY: Carbohydrate biosynthesis; gluconeogenesis."]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "PATHWAY: Carbohydrate biosynthesis; gluconeogenesis."] (UniProt)
 - FBPase catalyzes a committed, essentially irreversible step of gluconeogenesis,
   converting fructose-1,6-bisphosphate to fructose-6-phosphate. This is the key
   control point that allows synthesis of hexose phosphates from
@@ -45,11 +45,11 @@ record is the genome sequencing paper.
 ## Localization and quaternary structure
 
 - Cytoplasmic / cytosolic enzyme.
-  [UniProt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000255|HAMAP-Rule:MF_01855}."]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm {ECO:0000255|HAMAP-Rule:MF_01855}."] (UniProt)
 - Homotetramer.
-  [UniProt "SUBUNIT: Homotetramer. {ECO:0000255|HAMAP-Rule:MF_01855}."]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "SUBUNIT: Homotetramer. {ECO:0000255|HAMAP-Rule:MF_01855}."] (UniProt)
 - Belongs to the FBPase class 1 family.
-  [UniProt "SIMILARITY: Belongs to the FBPase class 1 family. {ECO:0000255|HAMAP-"]
+  [source: file:PSEPK/fbp/fbp-uniprot.txt "SIMILARITY: Belongs to the FBPase class 1 family. {ECO:0000255|HAMAP-"] (UniProt)
 
 ## Annotation scrutiny notes
 

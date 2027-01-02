@@ -10,18 +10,14 @@
 
 ## Literature
 
-- [PMID:9218775 "led to the discovery of a protein of 36 kDa (p36) able to bind downstream from ihf2, to
-  the 3' region of palgD."] — work in mucoid strain CHA; the protein is 63% identical to E. coli /
+- [source: PMID:9218775 "led to the discovery of a protein of 36 kDa (p36) able to bind downstream from ihf2, to the 3' region of palgD."] — work in mucoid strain CHA; the protein is 63% identical to E. coli /
   S. typhimurium CysB.
-- [PMID:9218775 "A CysB-deficient mutant of CHA, constructed by insertional inactivation of cysB, was a
-  cysteine auxotroph and was unable to form a specific complex with palgD in vitro."] — this is the basis
+- [source: PMID:9218775 "A CysB-deficient mutant of CHA, constructed by insertional inactivation of cysB, was a cysteine auxotroph and was unable to form a specific complex with palgD in vitro."] — this is the basis
   of the PseudoCAP IMP to L-cysteine biosynthetic process: a mutant phenotype (auxotrophy).
-- [PMID:9218775 "Thus, P. aeruginosa CysB can act as an activator of algD expression."]
-- [PMID:20370820 "The CysB protein directly binds to the pvdS promoter in vitro and acts as a positive
-  regulator of PvdS expression in vivo."] — basis for the PseudoCAP IDA to positive regulation of
+- [source: PMID:9218775 "Thus, P. aeruginosa CysB can act as an activator of algD expression."]
+- [source: PMID:20370820 "The CysB protein directly binds to the pvdS promoter in vitro and acts as a positive regulator of PvdS expression in vivo."] — basis for the PseudoCAP IDA to positive regulation of
   DNA-templated transcription.
-- [PMID:20370820 "Given the role of CysB as master regulator of sulfur metabolism, our findings establish a
-  novel molecular link between the iron and sulfur regulons in P. aeruginosa."]
+- [source: PMID:20370820 "Given the role of CysB as master regulator of sulfur metabolism, our findings establish a novel molecular link between the iron and sulfur regulons in P. aeruginosa."]
 - Both cached papers are abstract-only.
 
 ## Regulator vs participant (CLAUDE.md "Do not add what curators deliberately declined to add")

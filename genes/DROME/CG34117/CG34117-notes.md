@@ -14,13 +14,13 @@ No ProtNLM2 file was opened or used in this re-review.
 ### Evolutionary grounding (the main correction)
 - CG34117 and human FMC1 are both in PANTHER PTHR31716:SF1. The PAINT node is PTN001271866.
 - Yeast Fmc1 (P40491) is in PANTHER **PTHR28015**, a different family. Human FMC1 was characterized
-  in [PMID:28719601 "these short human and yeast proteins have no sequence homology detectable via BLASTP"].
+  in [source: PMID:28719601 "these short human and yeast proteins have no sequence homology detectable via BLASTP"].
   The animal and yeast proteins share only the Pfam Complex1_LYR_2 assignment.
 - The previous version of this review used yeast Fmc1 as its main support. The re-review rebuilds the
   support on human FMC1:
-  - mitochondrion: [PMID:28719601 "First, we confirmed mitochondrial localization (Fig 6A) by immunostaining with antibodies to endogenous C7orf55"]
-  - complex V assembly by knockout and rescue: [PMID:28719601 "in the absence of C7orf55 we observed a specific destabilization of the mitochondrial complex V using three assays"]
-  - binding to ATPAF2: [PMID:28719601 "In two replicates, we observed only a single high-abundance endogenous binding partner: ATPAF2"]
+  - mitochondrion: [source: PMID:28719601 "First, we confirmed mitochondrial localization (Fig 6A) by immunostaining with antibodies to endogenous C7orf55"]
+  - complex V assembly by knockout and rescue: [source: PMID:28719601 "in the absence of C7orf55 we observed a specific destabilization of the mitochondrial complex V using three assays"]
+  - binding to ATPAF2: [source: PMID:28719601 "In two replicates, we observed only a single high-abundance endogenous binding partner: ATPAF2"]
 
 ### Annotation decisions
 - GO:0003674 ND: ACCEPT. There is no informative MF, and ATPAF2 binding would map only to bare

@@ -9,7 +9,8 @@ on, with its manuscript section, goes in supported_by.
 from pathlib import Path
 
 import pytest
-from linkml.validator import validate as linkml_validate
+from linkml.validator import Validator
+from linkml.validator.plugins import JsonschemaValidationPlugin
 
 from ai_gene_review.datamodel.gene_review_model import SourceDefect
 
@@ -69,7 +70,8 @@ def _review(defect: dict) -> dict:
 
 def _schema_errors(data: dict) -> list[str]:
     """Strict LinkML schema validation of a GeneReview; returns error messages."""
-    report = linkml_validate(data, str(SCHEMA), target_class="GeneReview", strict=True)
+    validator = Validator(str(SCHEMA), [JsonschemaValidationPlugin(closed=True)], strict=True)
+    report = validator.validate(data, "GeneReview")
     return [r.message for r in report.results]
 
 

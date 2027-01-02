@@ -21,15 +21,15 @@ reductase (SSR)**, which reduces succinate semialdehyde with NADPH to **4-hydrox
 (see genes/METS5/Msed_0709/). So the two genes do not conflict; UniProt has given Msed_1424
 the EC of the step just upstream of the one it catalyses.
 
-- [PMID:19684143 "Succinic semialdehyde is then reduced with NADPH to 4-hydroxybutyrate by succinic semialdehyde reductase, an enzyme belonging to the Zn-dependent alcohol dehydrogenase family."]
+- [source: PMID:19684143 "Succinic semialdehyde is then reduced with NADPH to 4-hydroxybutyrate by succinic semialdehyde reductase, an enzyme belonging to the Zn-dependent alcohol dehydrogenase family."]
 - Native enzyme purified from autotrophic cells, identified by peptide mass fingerprinting:
-  [PMID:19684143 "The best hit was with the gene gi|146304190 (100% identity, 65% coverage) annotated as a Zn-dependent alcohol dehydrogenase gene encoding a 37.9-kDa protein (Msed_1424; 360 amino acids)."]
-- Recombinant enzyme: [PMID:19684143 "The succinic semialdehyde reductase gene Msed_1424 was expressed in E. coli Rosetta 2(DE3)."]
-  [PMID:19684143 "The purified enzyme catalyzed the expected reaction at a rate of 700 μmol min −1 mg −1 protein at 65°C."]
-- Kinetics / cofactor: [PMID:19684143 "the apparent K m for succinic semialdehyde (determined with NADPH) was 52 ± 8 μM, the apparent K m for NADPH was 6 ± 2 μM, and the apparent K m for NADH was 180 ± 25 μM."]
-- Substrate specificity: [PMID:19684143 "Malonic semialdehyde, acetaldehyde, butyraldehyde, propionaldehyde, or glutaraldehyde did not serve as a substrate"]
-- Homodimer: [PMID:19684143 "The native molecular mass determined by gel filtration was 74 ± 7 kDa, suggesting a homodimeric subunit composition."]
-- The authors assign EC 1.1.1.2: [PMID:19684143 "Succinic semialdehyde reductase (EC 1.1.1.2) (Fig. 1 ) strongly prefers NADPH as the electron donor and does not act on malonic semialdehyde."]
+  [source: PMID:19684143 "The best hit was with the gene gi|146304190 (100% identity, 65% coverage) annotated as a Zn-dependent alcohol dehydrogenase gene encoding a 37.9-kDa protein (Msed_1424; 360 amino acids)."]
+- Recombinant enzyme: [source: PMID:19684143 "The succinic semialdehyde reductase gene Msed_1424 was expressed in E. coli Rosetta 2(DE3)."]
+  [source: PMID:19684143 "The purified enzyme catalyzed the expected reaction at a rate of 700 μmol min −1 mg −1 protein at 65°C."]
+- Kinetics / cofactor: [source: PMID:19684143 "the apparent K m for succinic semialdehyde (determined with NADPH) was 52 ± 8 μM, the apparent K m for NADPH was 6 ± 2 μM, and the apparent K m for NADH was 180 ± 25 μM."]
+- Substrate specificity: [source: PMID:19684143 "Malonic semialdehyde, acetaldehyde, butyraldehyde, propionaldehyde, or glutaraldehyde did not serve as a substrate"]
+- Homodimer: [source: PMID:19684143 "The native molecular mass determined by gel filtration was 74 ± 7 kDa, suggesting a homodimeric subunit composition."]
+- The authors assign EC 1.1.1.2: [source: PMID:19684143 "Succinic semialdehyde reductase (EC 1.1.1.2) (Fig. 1 ) strongly prefers NADPH as the electron donor and does not act on malonic semialdehyde."]
 - Rhea has the exact reaction (undirected master reaction, written oxidatively; the
   enzyme works in the reductive direction): RHEA:26381, 4-hydroxybutanoate + NADP(+) = succinate
   semialdehyde + NADPH + H(+) (EC 1.1.1.n11), with no GO cross-reference (Rhea REST query,
@@ -42,8 +42,8 @@ the EC of the step just upstream of the one it catalyses.
   ADH_Zn_CS (PROSITE PS00059), IPR013154/IPR013149 ADH N/C, PANTHER PTHR43350:SF2. It is not an
   aldehyde dehydrogenase (ALDH, PF00171) family protein, which is what a CoA-acylating
   EC 1.2.1.76 enzyme would usually be. The family is itself evidence against UniProt's name.
-- Zinc was measured: [PMID:19684143 "Metal analysis (27 elements) of succinic semialdehyde reductase using plasma emission spectroscopy revealed the presence of 1.9 mol of zinc per mol of enzyme monomer, whereas other metals could not be detected."]
-- Both sites: [PMID:19684143 "Apparently, both zinc binding sites are loaded with zinc since the enzyme contains 1.9 mol of zinc per mol of enzyme monomer."]
+- Zinc was measured: [source: PMID:19684143 "Metal analysis (27 elements) of succinic semialdehyde reductase using plasma emission spectroscopy revealed the presence of 1.9 mol of zinc per mol of enzyme monomer, whereas other metals could not be detected."]
+- Both sites: [source: PMID:19684143 "Apparently, both zinc binding sites are loaded with zinc since the enzyme contains 1.9 mol of zinc per mol of enzyme monomer."]
   Catalytic site GHE (58-60) with Cys38/Cys165; structural CXCXXCXXXXXXXC (Cys89, 92, 95, 103).
   These match the UniProt BINDING features (38, 59, 165 catalytic; 89, 92, 95, 103 structural).
 - EDTA did not inactivate; zinc is not EDTA-accessible, probably due to thermostability.
@@ -51,13 +51,13 @@ the EC of the step just upstream of the one it catalyses.
 ## Pathway
 
 - 3HP/4HB autotrophic CO2-fixation cycle, second half (succinyl-CoA -> 2 acetyl-CoA).
-  [PMID:18079405 "This intermediate was reduced to 4-hydroxybutyrate and converted into two acetyl-CoA molecules via 4-hydroxybutyryl-CoA dehydratase."]
-- Autotrophic induction: [PMID:19684143 "No (<0.01 μmol min −1 mg −1 of protein) succinic semialdehyde-dependent oxidation of NADPH or NADH was observed with heterotrophically grown cells."]
-- Gene neighbourhood: [PMID:19684143 "The succinic semialdehyde reductase gene is located two genes downstream of the acryloyl-CoA reductase gene (Msed_1426)"]
+  [source: PMID:18079405 "This intermediate was reduced to 4-hydroxybutyrate and converted into two acetyl-CoA molecules via 4-hydroxybutyryl-CoA dehydratase."]
+- Autotrophic induction: [source: PMID:19684143 "No (<0.01 μmol min −1 mg −1 of protein) succinic semialdehyde-dependent oxidation of NADPH or NADH was observed with heterotrophically grown cells."]
+- Gene neighbourhood: [source: PMID:19684143 "The succinic semialdehyde reductase gene is located two genes downstream of the acryloyl-CoA reductase gene (Msed_1426)"]
 - Homologs: T. neutrophilus Tneu_0419 (DC/4HB cycle) is the SSR there.
-  [PMID:21169482 "T. neutrophilus contains a gene in the autotrophy-related gene cluster that is similar (53 and 75% aa identity and similarity) to M. sedula succinic semialdehyde reductase (Msed_1424)"]
+  [source: PMID:21169482 "T. neutrophilus contains a gene in the autotrophy-related gene cluster that is similar (53 and 75% aa identity and similarity) to M. sedula succinic semialdehyde reductase (Msed_1424)"]
 - Used as "SSR" in the in vitro cycle reconstruction:
-  [PMID:27771364 "The genes hpcs (Msed_1456), hpcd (Msed_2001), acr (Msed_1426), mcr (Msed_0709), and ssr (Msed_1424) were amplified from genomic DNA using the primers listed in Supplementary Table S1."]
+  [source: PMID:27771364 "The genes hpcs (Msed_1456), hpcd (Msed_2001), acr (Msed_1426), mcr (Msed_0709), and ssr (Msed_1424) were amplified from genomic DNA using the primers listed in Supplementary Table S1."]
 
 ## Where did EC 1.2.1.76 come from?
 

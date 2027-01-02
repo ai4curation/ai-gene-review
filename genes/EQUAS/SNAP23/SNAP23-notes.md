@@ -11,15 +11,15 @@
 
 ## Sequence
 
-- The entry is a truncated SNAP23 product [file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "The donkey entry A0A8C4M285 is a 97-residue product."].
-- It keeps the first SNARE motif and the palmitoylated cysteine linker [RESULTS.md "all five linker cysteines (human C79, C80, C83, C85, C87) are conserved"].
-- It lacks the second SNARE motif [RESULTS.md "The product lacks the human region 90..211, which includes the C-terminal t-SNARE coiled-coil motif (Qc, human 146..208)."].
+- The entry is a truncated SNAP23 product [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "The donkey entry A0A8C4M285 is a 97-residue product."].
+- It keeps the first SNARE motif and the palmitoylated cysteine linker [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "all five linker cysteines (human C79, C80, C83, C85, C87) are conserved"] (RESULTS.md).
+- It lacks the second SNARE motif [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS.md "The product lacks the human region 90..211, which includes the C-terminal t-SNARE coiled-coil motif (Qc, human 146..208)."] (RESULTS.md).
 - Other donkey SNAP23 entries exist in UniProt (A0A8C4M333, 211 aa; A0A8C4M5X5, 222 aa; A0A9L0K6I4, 209 aa; A0A9L0J3X0, 158 aa), queried 2026-10-14.
 
 ## Function (human ortholog)
 
-- [human UniProt "SNAP23 is a t-SNARE (target-SNARE) that resides on"] target membranes and functions in fusion of transport vesicles with the plasma membrane; it supplies two of the four helices of the SNARE bundle.
-- Localization: [human UniProt "Lipid-anchor {ECO:0000269|PubMed:21044946}"]; donkey record [donkey UniProt "SUBCELLULAR LOCATION: Cell membrane"].
+- [source: file:human/SNAP23/SNAP23-uniprot.txt "SNAP23 is a t-SNARE (target-SNARE) that resides on"] (human UniProt) target membranes and functions in fusion of transport vesicles with the plasma membrane; it supplies two of the four helices of the SNARE bundle.
+- Localization: [source: file:human/SNAP23/SNAP23-uniprot.txt "Lipid-anchor {ECO:0000269|PubMed:21044946}"] (human UniProt); donkey record [source: file:EQUAS/SNAP23/SNAP23-uniprot.txt "SUBCELLULAR LOCATION: Cell membrane"].
 
 ## Review decisions (summary)
 
@@ -35,7 +35,7 @@ ProtNLM2 output was not opened or used.
 - `just deep-research-falcon EQUAS SNAP23 --fallback perplexity-lite` failed: falcon "Failed to authenticate" (Edison client), and the perplexity-lite fallback returned HTTP 401 insufficient_quota. No deep-research file was produced. Literature was gathered directly instead (cached with `just fetch-pmid`): PMID:8663154, PMID:12556468, PMID:30811271, PMID:12859899, PMID:17728451, PMID:21044946.
 
 ### Identity of the benchmark accession
-- A0A8C4M285 (97 aa, ENSEASP00005019168 / ENSEAST00005020804) is an **alternative-terminal-exon product of the single donkey SNAP23 gene** (ENSEASG00005013173) [file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS-rereview.md "The benchmark product is therefore an alternative-splice (alternative terminal exon) gene model, not a separate gene."]. It shares exons 1-4 with the full-length transcript and ends in a unique exon encoding FNIRSRAQ.
+- A0A8C4M285 (97 aa, ENSEASP00005019168 / ENSEAST00005020804) is an **alternative-terminal-exon product of the single donkey SNAP23 gene** (ENSEASG00005013173) [source: file:EQUAS/SNAP23/SNAP23-bioinformatics/RESULTS-rereview.md "The benchmark product is therefore an alternative-splice (alternative terminal exon) gene model, not a separate gene."]. It shares exons 1-4 with the full-length transcript and ends in a unique exon encoding FNIRSRAQ.
 - It is 97 aa vs 211 aa for the canonical product; it retains the Qb SNARE motif and all five palmitoylated linker cysteines but lacks human 90..211 including the Qc SNARE motif (RESULTS.md).
 - It is not the counterpart of human SNAP-23b (which lacks 90..142 but keeps the Qc motif; human UniProt VAR_SEQ VSP_006188).
 - UniProt gene-centric canonical for this gene in UP000694387 is **A0A8C4M333** (211 aa, same length as human SNAP-23a); Ensembl's own canonical is the 222-aa ENSEAST00005020800 (A0A8C4M5X5) with an 11-residue insertion (FSDVGCFYETR).
@@ -45,15 +45,15 @@ ProtNLM2 output was not opened or used.
 - Human SNAP23 IBA rows (QuickGO, queried 2026-10-21): fusogenic activity, SNARE complex, exocytosis via a broad node; synaptic vesicle priming and synaptic vesicle fusion to presynaptic active zone membrane come only from PTN000447754 with Drosophila Snap25 (FBgn0011288) as the donor. Human SNAP23 has IDA for fusogenic activity (PMID:28265073, PMID:30811271), vesicle fusion (PMID:28265073), SNARE complex and plasma membrane.
 
 ### Evidence for the synaptic terms
-- SNAP23 overexpressed in Snap25-null chromaffin cells: [PMID:12859899 "whereas SNAP-23 did not support a standing pool of primed vesicles"].
-- SNAP23 in Snap25-null neurons: [PMID:17728451 "SNAP-23 supported asynchronous release only"]; [PMID:17728451 "synchronous release required SNAP-25a/b in both glutamatergic and GABAergic neurons"].
-- So the PAINT node placement carries a SNAP25-type neuronal function above the SNAP23/SNAP25 duplication; SNAP23 is the ubiquitous paralog [PMID:8663154 "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."].
+- SNAP23 overexpressed in Snap25-null chromaffin cells: [source: PMID:12859899 "whereas SNAP-23 did not support a standing pool of primed vesicles"].
+- SNAP23 in Snap25-null neurons: [source: PMID:17728451 "SNAP-23 supported asynchronous release only"]; [source: PMID:17728451 "synchronous release required SNAP-25a/b in both glutamatergic and GABAergic neurons"].
+- So the PAINT node placement carries a SNAP25-type neuronal function above the SNAP23/SNAP25 duplication; SNAP23 is the ubiquitous paralog [source: PMID:8663154 "Unlike SNAP-25, SNAP-23 was expressed in all tissues examined."].
 
 ### N-terminal SNARE motif alone
-- [PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."] The truncated product could in principle enter SNARE assemblies only if a Qc helix is provided by another molecule; this keeps the SNARE complex / fusogenic rows UNDECIDED rather than REMOVE.
+- [source: PMID:12556468 "SNAP-23N can assemble spontaneously with the coiled-coil domains from SNAP-23C, syntaxin-4, and VAMP-3 to form a heterotetrameric complex."] The truncated product could in principle enter SNARE assemblies only if a Qc helix is provided by another molecule; this keeps the SNARE complex / fusogenic rows UNDECIDED rather than REMOVE.
 
 ### Decisions (unchanged actions, strengthened support)
-- plasma membrane: ACCEPT (palmitoylation linker in shared exons; [PMID:30811271 "a plasma membrane—localized Qbc-SNARE"]).
+- plasma membrane: ACCEPT (palmitoylation linker in shared exons; [source: PMID:30811271 "a plasma membrane—localized Qbc-SNARE"]).
 - fusogenic activity, exocytosis, vesicle fusion, SNARE complex: UNDECIDED (gene-level true; product lacks Qc and expression unverified).
 - synaptic vesicle priming, SV fusion to active zone, presynapse: MARK_AS_OVER_ANNOTATED, now with rescue-experiment evidence.
 - Replaced a reference finding that quoted the ARBA-only SIMILARITY line with the PANTHER SF4 cross-reference.

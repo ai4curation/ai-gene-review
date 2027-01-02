@@ -10,9 +10,7 @@ ACTIVITY with ECO:0000269 PubMed:23943617. No PhysiologicalDirection line.
 
 **The staged SSSOM comment's locus "BT_0458" is wrong.** The UniProt record
 gives `GN   OrderedLocusNames=BT_1033;` and the discovery paper names the
-enzyme BT1033: [PMID:23943617 "It was demonstrated that BT1033 catalyzed the
-reversible phosphorolysis of β-1,4-D-mannosyl-N-acetyl-D-glucosamine in a
-typical sequential Bi Bi mechanism."] The entry has no gene name, so the
+enzyme BT1033: [source: PMID:23943617 "It was demonstrated that BT1033 catalyzed the reversible phosphorolysis of β-1,4-D-mannosyl-N-acetyl-D-glucosamine in a typical sequential Bi Bi mechanism."] The entry has no gene name, so the
 folder and gene_symbol are BT_1033. The SSSOM file was not edited (per
 instructions); the discrepancy is reported in the PR.
 
@@ -32,16 +30,10 @@ process.
 
 ### Biology
 
-- Gene cluster: [PMID:23943617 "A gene cluster involved in N-glycan metabolism
-  was identified in the genome of Bacteroides thetaiotaomicron VPI-5482."]
+- Gene cluster: [source: PMID:23943617 "A gene cluster involved in N-glycan metabolism was identified in the genome of Bacteroides thetaiotaomicron VPI-5482."]
   It encodes an MFS transporter, a SusC/SusD-like system, four glycoside
   hydrolases and BT1033.
-- Pathway role and location: [PMID:23943617 "These results indicate that
-  BT1033 plays a crucial role as a key enzyme in the N-glycan catabolism where
-  β-1,4-D-mannosyl-N-acetyl-D-glucosamine is liberated from N-glycans by
-  sequential glycoside hydrolase-catalyzed reactions, transported into the
-  cell, and intracellularly converted into α-D-mannose 1-phosphate and
-  N-acetyl-D-glucosamine."]
+- Pathway role and location: [source: PMID:23943617 "These results indicate that BT1033 plays a crucial role as a key enzyme in the N-glycan catabolism where β-1,4-D-mannosyl-N-acetyl-D-glucosamine is liberated from N-glycans by sequential glycoside hydrolase-catalyzed reactions, transported into the cell, and intracellularly converted into α-D-mannose 1-phosphate and N-acetyl-D-glucosamine."]
 - UniProt (ECO:0000269): also uses ManGlcNAc2 and GlcNAc2; kcat 210 s-1 with
   ManGlcNAc; pH optimum 5.5; homotetramer. Family GH130 (SIMILARITY,
   ECO:0000305); PANTHER PTHR34106:SF1.

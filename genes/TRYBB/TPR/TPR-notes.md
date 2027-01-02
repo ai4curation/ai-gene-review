@@ -12,34 +12,34 @@ UniProt record, PubMed-verified primary papers cached in `publications/`, and we
   reductase superfamily); PANTHER PTHR42737 (GLUTATHIONE REDUCTASE) SF2; InterPro
   IPR001864 Trypnth_redctse; NCBIfam TIGR01423 trypano_reduc.
 - Gene cloned and sequenced from T. brucei and Crithidia
-  [PMID:1453951 "Trypanothione reductase belongs to the family of flavoprotein disulphide oxidoreductases that include glutathione reductases, dihydrolipoamide dehydrogenases and mercuric reductases."]
-  [PMID:1453951 "Trypanothione reductase and its substrate, trypanothione disulphide, are unique to parasitic trypanosomatids"]
+  [source: PMID:1453951 "Trypanothione reductase belongs to the family of flavoprotein disulphide oxidoreductases that include glutathione reductases, dihydrolipoamide dehydrogenases and mercuric reductases."]
+  [source: PMID:1453951 "Trypanothione reductase and its substrate, trypanothione disulphide, are unique to parasitic trypanosomatids"]
 
 ### Substrate: trypanothione is lineage-specific
 - Trypanothione (N1,N8-bis(glutathionyl)spermidine) discovered as the cofactor needed by the
   trypanosomatid "glutathione reductase" activity
-  [PMID:3883489 "Glutathione reductase from trypanosomes and leishmanias, unlike glutathione reductase from other organisms, requires an unusual low molecular weight cofactor for activity."]
-- Review: [PMID:1444271 "Together with the NADPH-dependent flavoprotein, trypanothione reductase, the dithiol form of trypanothione provides an intracellular reducing environment in these parasites, substituting for glutathione and glutathione reductase found in the mammalian host."]
-  and [PMID:1444271 "Trypanothione and its related enzymes are involved in defense against damage by oxidants, certain heavy metals, and possibly xenobiotics."]
+  [source: PMID:3883489 "Glutathione reductase from trypanosomes and leishmanias, unlike glutathione reductase from other organisms, requires an unusual low molecular weight cofactor for activity."]
+- Review: [source: PMID:1444271 "Together with the NADPH-dependent flavoprotein, trypanothione reductase, the dithiol form of trypanothione provides an intracellular reducing environment in these parasites, substituting for glutathione and glutathione reductase found in the mammalian host."]
+  and [source: PMID:1444271 "Trypanothione and its related enzymes are involved in defense against damage by oxidants, certain heavy metals, and possibly xenobiotics."]
 
 ### Biochemistry of the T. brucei enzyme (PMID:19747949, full text)
 - Recombinant TbTryR crystal structure 2.3 A (PDB 2WBA), nearly identical to T. cruzi.
 - Homodimer, 1 FAD per subunit:
-  [PMID:19747949 "TbTryR is a homodimer and each subunit of the final model comprises 489 amino acid residues, 1 FAD, 1 NADPH, 4 glycerol and 1 sulphate molecules."]
+  [source: PMID:19747949 "TbTryR is a homodimer and each subunit of the final model comprises 489 amino acid residues, 1 FAD, 1 NADPH, 4 glycerol and 1 sulphate molecules."]
 - Strict substrate specificity, NADPH over NADH and T(S)2 over GSSG:
-  [PMID:19747949 "TbTryR was highly specific for the electron donor (NADPH) and electron acceptor (T(S)2) in the 412 nm assay."]
-  [PMID:19747949 "the kinetic and physical properties of TbTryR are consistent with trypanothione reductases from other trypanosomatids such as T. cruzi and L. donovani, especially the striking preference for T(S)2 over glutathione disulphide"]
-  [PMID:19747949 "However, the enzymes trypanothione reductase and glutathione reductase are highly specific for their respective disulphide substrates [5]"]
+  [source: PMID:19747949 "TbTryR was highly specific for the electron donor (NADPH) and electron acceptor (T(S)2) in the 412 nm assay."]
+  [source: PMID:19747949 "the kinetic and physical properties of TbTryR are consistent with trypanothione reductases from other trypanosomatids such as T. cruzi and L. donovani, especially the striking preference for T(S)2 over glutathione disulphide"]
+  [source: PMID:19747949 "However, the enzymes trypanothione reductase and glutathione reductase are highly specific for their respective disulphide substrates [5]"]
 - Redox-active disulfide Cys52/Cys57; charge-transfer complex between FAD and Cys57.
 - Consequence for GO: the TreeGrafter IEA "glutathione-disulfide reductase (NADPH) activity"
   is a paralog/family-level over-annotation; TbTryR does not appreciably reduce GSSG.
 
 ### In vivo role (PMID:10672177, abstract only)
 - Tet-regulated single-allele line, Krieger et al. 2000:
-  [PMID:10672177 "In Kinetoplastida, trypanothione and trypanothione reductase (TRYR) provide an intracellular reducing environment, substituting for the glutathione-glutathione reductase system found in most other organisms."]
-  [PMID:10672177 "trypanosomes containing less than 10% of wild-type enzyme activity were unable to grow"]
-  [PMID:10672177 "hypersensitivity towards hydrogen peroxide (EC50 = 3.5 microM) was observed compared with the wild type (EC50 = 223 microM)"]
-  [PMID:10672177 "if the trypanosomes were injected into mice in the absence of tetracycline, no infection was detectable"]
+  [source: PMID:10672177 "In Kinetoplastida, trypanothione and trypanothione reductase (TRYR) provide an intracellular reducing environment, substituting for the glutathione-glutathione reductase system found in most other organisms."]
+  [source: PMID:10672177 "trypanosomes containing less than 10% of wild-type enzyme activity were unable to grow"]
+  [source: PMID:10672177 "hypersensitivity towards hydrogen peroxide (EC50 = 3.5 microM) was observed compared with the wild type (EC50 = 223 microM)"]
+  [source: PMID:10672177 "if the trypanosomes were injected into mice in the absence of tetracycline, no infection was detectable"]
 - So TR is essential, needed for H2O2 resistance and for virulence in mice. The virulence
   phenotype is a necessity readout, not a host-interaction function; no host-process term
   is warranted.
@@ -57,7 +57,7 @@ UniProt record, PubMed-verified primary papers cached in `publications/`, and we
   trypanothione is supplied from the cytosol, is an open question.
 
 ### Drug target context
-- [PMID:20735352 "most of the pathway enzymes involved in its synthesis, utilization and reduction have been proposed as drug targets for therapeutic intervention"]
+- [source: PMID:20735352 "most of the pathway enzymes involved in its synthesis, utilization and reduction have been proposed as drug targets for therapeutic intervention"]
 
 ### Annotation decisions summary
 - MF: trypanothione-disulfide reductase (NADPH) activity GO:0015042 = core (ACCEPT).

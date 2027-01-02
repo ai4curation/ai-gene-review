@@ -7,17 +7,14 @@
 - **Not Type I. Type V (SqrE)-like** (`file:ACIF2/AFE_1792/AFE_1792-bioinformatics/RESULTS.md`):
   - 26-28% identical to the acidophile Type I SQRs (B7JBP8, F9ZQD6, A0A060UVE9, A0A059XTE6).
   - 56.2% identical to Chlorobaculum tepidum CT0876 (Q8KE17), an SqrE homolog
-    [PMID:21833341 "tepidum has an SqrE homolog (CT0876/NP_661769), although no SQR activity
-    has been demonstrated for this protein"], and 32.0% to the characterized Type V SQR of
+    [source: PMID:21833341 "tepidum has an SqrE homolog (CT0876/NP_661769), although no SQR activity has been demonstrated for this protein"], and 32.0% to the characterized Type V SQR of
     Acidianus ambivalens (Q7ZAG8).
   - Tyr137 sits at the position of the Type I flavin-linked Cys128. C186/C361 align with the
     A. ambivalens active-site C178/C350.
-- CT0876 was assayed and had no SQR activity [PMID:19028893 "Recombinantly produced CT1087 and
-  CT0117 proteins had SQR activity, while CT0876 did not."]. Membership of the SqrE-like clade
+- CT0876 was assayed and had no SQR activity [source: PMID:19028893 "Recombinantly produced CT1087 and CT0117 proteins had SQR activity, while CT0876 did not."]. Membership of the SqrE-like clade
   is therefore not enough to assign GO:0070224, and GO:0016491 was kept as the precise-as-
   warranted MF.
-- Expression: in ATCC 19377 the gene designated sqr is [PMID:32231653 "medium to highly
-  expressed in all three conditions at comparable levels"]. The locus behind that "sqr" is
+- Expression: in ATCC 19377 the gene designated sqr is [source: PMID:32231653 "medium to highly expressed in all three conditions at comparable levels"]. The locus behind that "sqr" is
   presumed to be this one (the only SQR-family gene with that name in the strain's UniProt
   proteome) but was not confirmed.
 - UniProt lists three SQR-family proteins for ATCC 19377 (A0A5P9XLP4, 375 aa; A0A5P9XUB1,

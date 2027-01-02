@@ -13,21 +13,13 @@ cite the FimS paper (PMID:8790418), so they are on the right gene.
 ## Function
 
 - Membrane sensor of the AlgZR two-component system; four predicted N-terminal TM helices
-  [PMID:24999454 "the first 150 amino-terminal amino acids of AlgZ are predicted to fold as four
-  transmembrane helices."].
-- Required for twitching motility, together with AlgR [PMID:8790418 abstract: "Adjacent to algR
-  we have identified a sensor gene (fimS), which is also required for twitching motility."].
+  [source: PMID:24999454 "the first 150 amino-terminal amino acids of AlgZ are predicted to fold as four transmembrane helices."].
+- Required for twitching motility, together with AlgR [source: PMID:8790418 "Adjacent to algR we have identified a sensor gene (fimS), which is also required for twitching motility."] (abstract).
 - Atypical kinase. The H box (RPHFLFNSL) and a degenerate N box are present, but there is no
-  ATP lid [PMID:24999454 "The obvious similarities between AlgZ and canonical histidine
-  kinases are limited to these two boxes, as AlgZ lacks identifiable G1, F, and G2 boxes that
-  make up the ATP-coordinating flexible lid."]. In vitro autophosphorylation or phosphotransfer
+  ATP lid [source: PMID:24999454 "The obvious similarities between AlgZ and canonical histidine kinases are limited to these two boxes, as AlgZ lacks identifiable G1, F, and G2 boxes that make up the ATP-coordinating flexible lid."]. In vitro autophosphorylation or phosphotransfer
   to AlgR is not described in the review; the AlgZ-AlgR link rests on genetics and on AlgR
-  Asp54 phosphorylation being needed for fimU activation [PMID:24999454 "Together, these data
-  indicate that AlgR phosphorylation by AlgZ increased AlgR affinity to the fimU promoter and
-  activated its transcription."].
-- Its signal is unknown [PMID:24999454 "Though the signal for the AlgZ sensor kinase has not
-  been determined, the signal, via AlgR phosphorylation, activates twitching motility by
-  increasing the expression of these prepilins."].
+  Asp54 phosphorylation being needed for fimU activation [source: PMID:24999454 "Together, these data indicate that AlgR phosphorylation by AlgZ increased AlgR affinity to the fimU promoter and activated its transcription."].
+- Its signal is unknown [source: PMID:24999454 "Though the signal for the AlgZ sensor kinase has not been determined, the signal, via AlgR phosphorylation, activates twitching motility by increasing the expression of these prepilins."].
 
 ## PseudoCAP IBA-seed assessment
 

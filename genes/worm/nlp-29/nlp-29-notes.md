@@ -28,40 +28,30 @@ nlp-29 is an infection- and damage-inducible epidermal (hypodermal) AMP gene. It
 canonical transcriptional *readout* of the C. elegans epidermal antifungal immune pathway.
 
 - Identified as one of 32 C. elegans *nlp* neuropeptide-like genes; placed by sequence in the
-  YGGWamide family [PMID:11717458 "The nlp genes define at least 11 families of putative
-  neuropeptides with unique motifs"]. This paper is purely a bioinformatic
+  YGGWamide family [source: PMID:11717458 "The nlp genes define at least 11 families of putative neuropeptides with unique motifs"]. This paper is purely a bioinformatic
   family/preproprotein prediction; it is the ISM basis for the GOA "neuropeptide receptor
   binding" and "extracellular" annotations. Note that its general statement "Most C. elegans
   nlp gene expression is in neurons" does NOT apply to nlp-29, whose expression is epidermal.
 - Infection-inducible AMP whose expression is differentially regulated by fungal vs bacterial
   infection and depends in part on the TIR-domain adaptor tir-1/SARM
-  [PMID:15048112 "Expression of two of these peptides, NLP-29 and NLP-31, was differentially
-  regulated by fungal and bacterial infection and was controlled in part by tir-1"].
+  [source: PMID:15048112 "Expression of two of these peptides, NLP-29 and NLP-31, was differentially regulated by fungal and bacterial infection and was controlled in part by tir-1"].
 - Induced in the epidermis by both infection (fungus *Drechmeria coniospora*) AND sterile
   physical wounding; a conserved p38-MAPK (PMK-1) cascade is required in the epidermis for
-  both responses [PMID:18394898 "Injury induces a wound-healing response in C. elegans that
-  includes induction of nlp-29 in the epidermis"; "a conserved p38-MAP kinase cascade is
-  required in the epidermis for the response to both infection and wounding"].
+  both responses [source: PMID:18394898 "Injury induces a wound-healing response in C. elegans that includes induction of nlp-29 in the epidermis"] [source: PMID:18394898 "a conserved p38-MAP kinase cascade is required in the epidermis for the response to both infection and wounding"].
 - The tribbles-like kinase NIPI-3 is required for nlp-29 induction after infection but not
   after wounding — infection and wounding converge on the same p38 cassette via distinct
-  upstream inputs [PMID:18394898 "We find NIPI-3 is required only for nlp-29 induction after
-  infection and not after wounding"].
+  upstream inputs [source: PMID:18394898 "We find NIPI-3 is required only for nlp-29 induction after infection and not after wounding"].
 - Upstream of p38: G-protein signaling and PKCδ (tpa-1), with pkc-3 acting nonredundantly, and
   specific C-type phospholipases; identified in a forward screen for mutants failing to express
-  nlp-29 after fungal infection [PMID:19380113 "In a screen for mutants that fail to express
-  nlp-29 following fungal infection, we isolated alleles of tpa-1, homologous to the mammalian
-  protein kinase C (PKC) delta"; "C. elegans PKC acts through the p38 MAPK pathway to regulate
-  nlp-29"; "the tribbles-like kinase nipi-3 acts upstream of PKCdelta"].
+  nlp-29 after fungal infection [source: PMID:19380113 "In a screen for mutants that fail to express nlp-29 following fungal infection, we isolated alleles of tpa-1, homologous to the mammalian protein kinase C (PKC) delta"] [source: PMID:19380113 "C. elegans PKC acts through the p38 MAPK pathway to regulate nlp-29"] [source: PMID:19380113 "the tribbles-like kinase nipi-3 acts upstream of PKCdelta"].
 - Also induced by osmotic stress and physical injury, not only infection
-  [PMID:19380113 "Upon physical injury and osmotic stress" — INDUCTION, per UniProt CC].
+  [source: file:worm/nlp-29/nlp-29-uniprot.txt "Upon physical injury and osmotic stress"] (PMID:19380113) — INDUCTION, per UniProt CC.
 - Expression is transcriptionally driven by the STAT-like factor STA-2 (with the SLC6
   transporter SNF-12) during molting and after adult epidermal injury; nlp-29 is part of a
-  >dozen-AMP module [PMID:33259791 "STAT/STA-2 and SLC6 (solute carrier)/SNF-12-dependent
-  expression of antimicrobial peptide (AMP) genes"]. (UniProt records this as
+  >dozen-AMP module [source: PMID:33259791 "STAT/STA-2 and SLC6 (solute carrier)/SNF-12-dependent expression of antimicrobial peptide (AMP) genes"]. (UniProt records this as
   "Transcriptionally regulated by the transcription factor sta-2".)
 - Developmentally, nlp-29 oscillates with the molting cycle, peaking during lethargus
-  [UniProt DEVELOPMENTAL STAGE, ECO:0000269|PMID:33259791: "expressed in an oscillating
-  pattern with expression increasing during the lethargus phase"].
+  [source: file:worm/nlp-29/nlp-29-uniprot.txt "expressed in an oscillating pattern with expression increasing during the lethargus phase"] (UniProt DEVELOPMENTAL STAGE, ECO:0000269|PMID:33259791).
 - Tissue: weakly/not expressed without infection; upon *D. coniospora* infection expressed in
   hypoderm and in perivulval cells where spores adhere [UniProt TISSUE SPECIFICITY, PMIDs
   11717458/15048112/18394898/19380113]. The nlp-29 promoter (Pnlp-29::GFP, the "IFB" reporter)
@@ -74,9 +64,7 @@ function: after wounding/infection it promotes protective sleep.
 
 - NLP-29 acts through the neuropeptide receptor NPR-12 on locomotion-controlling neurons that
   are presynaptic to the sleep-active RIS neuron, depolarizing RIS to induce sleep
-  [PMID:33259791 "for one AMP, neuropeptide-like protein (NLP)-29, that it acts through the
-  neuropeptide receptor NPR-12 in locomotion-controlling neurons that are presynaptic to RIS
-  and that depolarize this neuron to induce sleep"].
+  [source: PMID:33259791 "for one AMP, neuropeptide-like protein (NLP)-29, that it acts through the neuropeptide receptor NPR-12 in locomotion-controlling neurons that are presynaptic to RIS and that depolarize this neuron to induce sleep"].
 - This is the strongest direct evidence that (a) NLP-29 engages a specific GPCR (NPR-12), and
   (b) it functions as a signaling ligand, not only as a putative microbicide. It retrospectively
   supports the family-predicted "neuropeptide receptor binding" annotation with a named receptor.
@@ -147,15 +135,11 @@ Front Immunol, open-questions review).
 
 - STRONGEST DIRECT MF EVIDENCE (upgrades the ISM neuropeptide-receptor-binding annotation):
   E 2018 shows synthetic NLP-29 activates the neuronal orphan GPCR NPR-12 in a heterologous cell
-  assay — [PMID:29301098 "induced a significant elevation of calcium, while the solvent-only control
-  did not cause any changes"] — with specificity vs the paralog NLP-31 and vs NPR-32/beta2-AR, plus
+  assay — [source: PMID:29301098 "induced a significant elevation of calcium, while the solvent-only control did not cause any changes"] — with specificity vs the paralog NLP-31 and vs NPR-32/beta2-AR, plus
   genetic epistasis (nlp-29;npr-12). This is why GO:0071855 is ACCEPTed as core rather than left as a
   bare family prediction.
 - DIRECT-MICROBICIDAL activity for NLP-29 itself remains UNPROVEN in the cached literature: the
-  in-vivo antifungal effect is shown only by whole-cluster overexpression — [PMID:18636113 "These
-  results indicate that the nlp genes can contribute in vivo to increased resistance to fungal
-  infection"] — and the nlp-29 single null is phenotypically silent — [PMID:18636113 "we saw no marked
-  change in its resistance to D. coniospora infection"]. Hence the MF_DARK + in-vivo-necessity
+  in-vivo antifungal effect is shown only by whole-cluster overexpression — [source: PMID:18636113 "These results indicate that the nlp genes can contribute in vivo to increased resistance to fungal infection"] — and the nlp-29 single null is phenotypically silent — [source: PMID:18636113 "we saw no marked change in its resistance to D. coniospora infection"]. Hence the MF_DARK + in-vivo-necessity
   knowledge gaps; no MF antimicrobial-activity term is asserted (proposed as an ONTOLOGY gap instead).
 - Annotation decisions (4 PENDING resolved + 2 NEW): GO:0005576 extracellular IEA -> ACCEPT;
   GO:0003674 ND root -> REMOVE (superseded placeholder); GO:0005576 extracellular ISM -> ACCEPT;

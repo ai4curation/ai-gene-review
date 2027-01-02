@@ -21,31 +21,23 @@ protein, not a membrane protein. Three N-glycosylation sites are experimentally 
 (Asn174, Asn286, Asn397; `ECO:0000269|PubMed:12754519`).
 
 Note the terminal residues of the SQ block are `...KHDEL`, i.e. the motif is **HDEL**, not
-KDEL. Two primary papers nonetheless call it KDEL (PMID:32111229 ["an FKBP9 mutant in which
-the C-terminal ER resident motif (KDEL) was deleted"], PMID:41281450 ["FKBP9, distinguished
-by its conserved PPIase domain and an endoplasmic reticulum (ER) retention motif (KDEL)"]).
-The Affinage record gets this right ["It is retained in the ER via a C-terminal HDEL motif"],
-as does the 1999 cloning paper ["an endoplasmic reticulum retention motif (HDEL) at the
-C-terminus"]. The error is in the literature, not in our sources, and it does not change any
+KDEL. Two primary papers nonetheless call it KDEL (PMID:32111229 [source: PMID:32111229 "an FKBP9 mutant in which the C-terminal ER resident motif (KDEL) was deleted"], PMID:41281450 [source: PMID:41281450 "FKBP9, distinguished by its conserved PPIase domain and an endoplasmic reticulum (ER) retention motif (KDEL)"]).
+The Affinage record gets this right [source: file:human/FKBP9/FKBP9-deep-research-affinage.md "It is retained in the ER via a C-terminal HDEL motif"],
+as does the 1999 cloning paper [source: PMID:10524204 "an endoplasmic reticulum retention motif (HDEL) at the C-terminus"]. The error is in the literature, not in our sources, and it does not change any
 verdict.
 
 FKBP9 is one of the small subfamily of EF-hand-containing ER FKBPs. PMID:24272907 states
-["Six members of this family localize to the mammalian endoplasmic reticulum (ER). Four of
-them, FKBP22 (encoded by the FKBP14 gene), FKBP23 (FKBP7), FKBP60 (FKBP9), and FKBP65
-(FKBP10), are unique among all FKBPs as they contain the EF-hand motifs."] The 2025 collagen
+[source: PMID:24272907 "Six members of this family localize to the mammalian endoplasmic reticulum (ER). Four of them, FKBP22 (encoded by the FKBP14 gene), FKBP23 (FKBP7), FKBP60 (FKBP9), and FKBP65 (FKBP10), are unique among all FKBPs as they contain the EF-hand motifs."] The 2025 collagen
 IV review gives the same roster and the gene/protein name mapping
 [`The gene names differ from the protein names and are shown in parentheses: FKBP13 (FKBP2),
 FKBP19 (FKBP11), FKBP22 (FKBP14), FKBP23 (FKBP7), FKBP60 (FKBP9), and FKBP65 (FKBP10)`,
 PMID:40618934]. Unlike its two closest relatives, FKBP9 has **no** Mendelian disease
-association: ["In humans, genetic variants in FKBP14, FKBP10, and PPIB (encoding FKBP22,
-FKBP65 and CYPB, respectively) can lead to heritable connective tissue disorders"]
+association: [source: PMID:40618934 "In humans, genetic variants in FKBP14, FKBP10, and PPIB (encoding FKBP22, FKBP65 and CYPB, respectively) can lead to heritable connective tissue disorders"]
 (PMID:40618934) — FKBP9 is absent from that list, and no collagen or other physiological
 substrate has been reported for it.
 
 Expression is broad: UniProt's HPA cross-reference reads [`HPA; ENSG00000122642; Low tissue
-specificity.`], and the 1999 paper's Northern blot on the mouse gene gives ["Northern blot
-analysis shows that FKBP60 is predominantly expressed in heart, skeletal muscle, lung, liver
-and kidney"].
+specificity.`], and the 1999 paper's Northern blot on the mouse gene gives [source: PMID:10524204 "Northern blot analysis shows that FKBP60 is predominantly expressed in heart, skeletal muscle, lung, liver and kidney"].
 
 ## GOA state (checked live 2026-12-23)
 
@@ -121,8 +113,7 @@ UniProt cross-references one Reactome event: [`Reactome; R-HSA-390471; Associati
 with target proteins during biosynthesis.`] (FKBP9 was among the TRiC/CCT substrates of Yam et
 al. 2008). **This is not a GOA row** — there is no Reactome TAS annotation on O95302 — so there
 is nothing to review against it. The cached `reactome/R-HSA-390471.md` summary does not name
-FKBP9 at all: ["TRiC has broad recognition specificities, but in the cell it interacts with
-only a defined set of substrates (Yam et al. 2008)."] It is recorded in `references:` with that
+FKBP9 at all: [source: Reactome:R-HSA-390471 "TRiC has broad recognition specificities, but in the cell it interacts with only a defined set of substrates (Yam et al. 2008)."] It is recorded in `references:` with that
 assessment and supports no verdict. R-HSA-390471 is the only Reactome id on the gene and it
 does have a cached file.
 
@@ -131,26 +122,20 @@ does have a cached file.
 ### PMID:10524204 — Shadidy et al. 1999, BBA (the foundational paper; **abstract only**, `full_text_available: false`)
 
 This is the paper behind every ISS row and behind the mouse orthologue's three IDA rows.
-It cloned both species: ["We have identified mouse and human FKBP60, a new member of the FKBP
-gene family."] UniProt's reference 4 for O95302 is this paper, for "NUCLEOTIDE SEQUENCE [MRNA]
+It cloned both species: [source: PMID:10524204 "We have identified mouse and human FKBP60, a new member of the FKBP gene family."] UniProt's reference 4 for O95302 is this paper, for "NUCLEOTIDE SEQUENCE [MRNA]
 OF 54-570 (ISOFORM 1)", i.e. the human cDNA came from here too.
 
 What it reports:
 
-- **Architecture** ["FKBP60 contains a hydrophobic signal peptide at the N-terminus, 4
-  peptidyl-prolyl cis/trans isomerase (PPIase) domains and an endoplasmic reticulum retention
-  motif (HDEL) at the C-terminus"].
-- **Localization** ["Immunodetection of HA-tagged FKBP60 in NIH-3T3 cells suggests that FKBP60
-  is segregated to the endoplasmic reticulum"] — a tagged construct in mouse fibroblasts. The
+- **Architecture** [source: PMID:10524204 "FKBP60 contains a hydrophobic signal peptide at the N-terminus, 4 peptidyl-prolyl cis/trans isomerase (PPIase) domains and an endoplasmic reticulum retention motif (HDEL) at the C-terminus"].
+- **Localization** [source: PMID:10524204 "Immunodetection of HA-tagged FKBP60 in NIH-3T3 cells suggests that FKBP60 is segregated to the endoplasmic reticulum"] — a tagged construct in mouse fibroblasts. The
   abstract does not state the construct's species; the title says "mouse FKBP60" and UniProt
   tags the mouse record's lumen statement `ECO:0000269|PubMed:10524204`, so the GO/UniProt
   reading is that the localization result is the mouse protein's.
-- **Catalysis** ["recombinant GST-FKBP60 is shown to accelerate effectively the isomerization
-  of the peptidyl-prolyl bond. This isomerization activity is inhibited by FK506"] — a
+- **Catalysis** [source: PMID:10524204 "recombinant GST-FKBP60 is shown to accelerate effectively the isomerization of the peptidyl-prolyl bond. This isomerization activity is inhibited by FK506"] — a
   synthetic tetrapeptide (N-succinyl-Ala-Ala-Pro-Phe-p-nitroanilide). **The abstract does not
   say which species' FKBP60 the GST fusion was**, and I do not assume one.
-- **Ca2+** ["mFKBP60 binds Ca2+ in vitro, presumably by its C-terminal EF-hand Ca2+ binding
-  motif, and is phosphorylated in vivo"] — note "presumably": the EF-hand attribution is the
+- **Ca2+** [source: PMID:10524204 "mFKBP60 binds Ca2+ in vitro, presumably by its C-terminal EF-hand Ca2+ binding motif, and is phosphorylated in vivo"] — note "presumably": the EF-hand attribution is the
   authors' inference, not a mapped result.
 
 **Curation gap worth reporting.** This paper demonstrates FK506-inhibitable PPIase activity,
@@ -164,31 +149,21 @@ gap, so it is recorded here and in `suggested_questions` rather than in `knowled
 The only paper with direct experimental data on the **human** protein in human cells, and the
 source of the human evidence cited on the existing ER and protein-folding rows.
 
-- **Endogenous human FKBP9 is in the ER** ["endogenous FKBP9 predominantly colocalized with the
-  ER marker Calnexin in LN-229, SF-539, T98G and U-87 MG cells"] — endogenous protein, four
+- **Endogenous human FKBP9 is in the ER** [source: PMID:32111229 "endogenous FKBP9 predominantly colocalized with the ER marker Calnexin in LN-229, SF-539, T98G and U-87 MG cells"] — endogenous protein, four
   independent human GBM lines, calnexin as the marker. This is as close to an IDA for
   `GO:0005783` on the human gene as the literature gets, and it is uncurated.
-- **The retention motif does the retaining** ["most of the ectopic V5-tagged FKBP9 resided in
-  the ER in T98G and U-87 MG cells, while an FKBP9 mutant in which the C-terminal ER resident
-  motif (KDEL) was deleted localized to much lower extent to the ER than did wild type FKBP9"].
+- **The retention motif does the retaining** [source: PMID:32111229 "most of the ectopic V5-tagged FKBP9 resided in the ER in T98G and U-87 MG cells, while an FKBP9 mutant in which the C-terminal ER resident motif (KDEL) was deleted localized to much lower extent to the ER than did wild type FKBP9"].
   (The paper writes KDEL; the sequence says HDEL.) Together with the signal peptide and the
   absence of any TM segment, this is the retained-soluble-protein line that ORGANELLES rule 7
   asks for before a `GO:0005788` row.
-- **Loss of FKBP9 causes protein misfolding** ["depletion of FKBP9 led to aggresome formation in
-  both SF-539 and T98G cells as indicated by cellular aggresome visualization using an
-  Aggresome Detection kit, but not in control cells"] and UPR activation ["stable knockdown of
-  FKBP9 in SF-539 and T98G GBM cells led to the activation of IRE1α and XBP1 splicing, which
-  was partially rescued by Ad-FKBP9"]. Knockdown + rescue in two lines: an IMP-grade line of
+- **Loss of FKBP9 causes protein misfolding** [source: PMID:32111229 "depletion of FKBP9 led to aggresome formation in both SF-539 and T98G cells as indicated by cellular aggresome visualization using an Aggresome Detection kit, but not in control cells"] and UPR activation [source: PMID:32111229 "stable knockdown of FKBP9 in SF-539 and T98G GBM cells led to the activation of IRE1α and XBP1 splicing, which was partially rescued by Ad-FKBP9"]. Knockdown + rescue in two lines: an IMP-grade line of
   evidence for `GO:0006457` on the human gene.
-- **FKBP9 is itself an ER-stress substrate** ["endogenous FKBP9 protein levels in both SF-539
-  and T98G cells were downregulated upon Tg treatment"], blocked by MG132 but not by lysosomal
+- **FKBP9 is itself an ER-stress substrate** [source: PMID:32111229 "endogenous FKBP9 protein levels in both SF-539 and T98G cells were downregulated upon Tg treatment"], blocked by MG132 but not by lysosomal
   inhibitors, with ubiquitination mapped to Lys265. For a lumenal protein that implies
   retrotranslocation/ERAD. Exactly the same behaviour is reported for its paralogue FKBP65
-  (PMID:21761186: ["we describe the rapid proteolysis of FKBP65 in response to ER stress
-  signals that activate the release of ER Ca(2+) stores"]), which is a family trait rather
+  (PMID:21761186: [source: PMID:21761186 "we describe the rapid proteolysis of FKBP65 in response to ER stress signals that activate the release of ER Ca(2+) stores"]), which is a family trait rather
   than a GBM peculiarity.
-- **p38/ASK1** ["stable FKBP9 knockdown led to a remarkable decrease in the phosphorylation
-  levels of p38MAPK"], attenuated by ASK1 knockdown. See the topology caveat below.
+- **p38/ASK1** [source: PMID:32111229 "stable FKBP9 knockdown led to a remarkable decrease in the phosphorylation levels of p38MAPK"], attenuated by ASK1 knockdown. See the topology caveat below.
 
 One internal inconsistency in the paper, for the record: its results section is headed "FKBP9
 activates the IRE1α-XBP1 pathway" while its own Fig. 6 legend reads "Knockdown FKBP9 activates
@@ -199,19 +174,16 @@ the slip is the paper's heading.
 ### PMID:39281835 — Li et al., Genes & Diseases (the BiP paper; **full text cached**)
 
 - **FKBP9 binds BiP/GRP78 (HSPA5) directly.** Endogenous-to-endogenous co-IP in two human
-  glioma lines ["co-immunoprecipitation also confirmed the interaction between endogenous
-  FKBP9 and endogenous BiP in T98G and U251 glioma cells"], plus purified-protein SPR
-  ["These results demonstrate that FKBP9 directly binds to BiP with high affinity"] with
-  ["the Kd value is 2.71E-07 M"] and β-actin as a negative control. BiP is the canonical
+  glioma lines [source: PMID:39281835 "co-immunoprecipitation also confirmed the interaction between endogenous FKBP9 and endogenous BiP in T98G and U251 glioma cells"], plus purified-protein SPR
+  [source: PMID:39281835 "These results demonstrate that FKBP9 directly binds to BiP with high affinity"] with
+  [source: PMID:39281835 "the Kd value is 2.71E-07 M"] and β-actin as a negative control. BiP is the canonical
   ER-lumen Hsp70 chaperone, so this is both the basis of the proposed `GO:0051087` row and a
   third, independent line placing FKBP9 in the ER lumen.
 - **Direction of the relationship:** BiP stabilises FKBP9, not the other way round — BiP
   prolongs FKBP9's half-life and BiP knockdown increases FKBP9 ubiquitination. FKBP9 is the
   client here, which is why the binding term is proposed as an annotation but **not** as a core
   function.
-- The discussion restates the folding role ["the down-regulation of FKBP9 leads to an
-  accumulation of misfolded proteins, thereby inducing ER stress and subsequently triggering
-  apoptosis mediated by CHOP"].
+- The discussion restates the folding role [source: PMID:39281835 "the down-regulation of FKBP9 leads to an accumulation of misfolded proteins, thereby inducing ER stress and subsequently triggering apoptosis mediated by CHOP"].
 - `Fkbp9` knockout in genetically engineered **mice** reduced intracranial GBM formation. That
   is rodent in vivo data and is not presented here as human evidence.
 
@@ -220,14 +192,10 @@ citation is *Genes Dis.* 2024;11(6):101123. Not filed as a defect.
 
 ### PMID:41281450 — Yang et al. 2025, JHEP Reports (IGF2BP1; **full text cached**) and PMID:42909909 — Zhang et al. 2026, Int J Biol Sci (SEPT6; **full text cached**, not in the Affinage record)
 
-Both report FKBP9 binding a **cytosolic** partner. PMID:41281450: ["The GST pull-down assay
-further verified a direct binding between FKBP9 and IGF2BP1"] and ["Immunofluorescence
-staining and fluorescence intensity profile analysis revealed cytoplasmic colocalization of
-the two proteins"]; the PPIase-domain/KH3-4 interface was **predicted** with AlphaFold 3 and
+Both report FKBP9 binding a **cytosolic** partner. PMID:41281450: [source: PMID:41281450 "The GST pull-down assay further verified a direct binding between FKBP9 and IGF2BP1"] and [source: PMID:41281450 "Immunofluorescence staining and fluorescence intensity profile analysis revealed cytoplasmic colocalization of the two proteins"]; the PPIase-domain/KH3-4 interface was **predicted** with AlphaFold 3 and
 PyMOL docking and then probed with truncation co-IPs, so the Affinage statement that FKBP9
-["interacts with the KH3-4 domains of IGF2BP1 through its peptidyl-prolyl isomerase (PPIase)
-domain"] rests on a model plus deletion mapping, not on a structure. PMID:42909909 reports that
-FKBP9 ["directly bound to SEPT6 protein to increase its stability"] — SEPT6 is a cytosolic
+[source: file:human/FKBP9/FKBP9-deep-research-affinage.md "interacts with the KH3-4 domains of IGF2BP1 through its peptidyl-prolyl isomerase (PPIase) domain"] rests on a model plus deletion mapping, not on a structure. PMID:42909909 reports that
+FKBP9 [source: PMID:42909909 "directly bound to SEPT6 protein to increase its stability"] — SEPT6 is a cytosolic
 septin.
 
 **This is a genuine, unresolved problem and the main reason to be conservative about new
@@ -241,25 +209,17 @@ or MAPK results is annotated here, and the question is recorded as a knowledge g
 ### Background and family context (cited but not load-bearing)
 
 - **PMID:7493967** (Coss et al. 1995) — the seed behind the `GO:0003755` IBA row. Mouse FKBP65
-  ["FKBP65 contains four predicted peptidylprolyl cistrans-isomerase (PPIase) signature
-  domains"] and ["recombinant FKBP65 is shown to accelerate the isomerization of the prolyl
-  peptide bond with a catalytic efficiency similar to other family members. This isomerization
-  activity is inhibited by FK506 and rapamycin, but is not sensitive to Cyclosporin A"].
+  [source: PMID:7493967 "FKBP65 contains four predicted peptidylprolyl cistrans-isomerase (PPIase) signature domains"] and [source: PMID:7493967 "recombinant FKBP65 is shown to accelerate the isomerization of the prolyl peptide bond with a catalytic efficiency similar to other family members. This isomerization activity is inhibited by FK506 and rapamycin, but is not sensitive to Cyclosporin A"].
   Abstract only.
 - **PMID:11710534** (Jo et al. 2001) — mouse Fkbp9 cloning and genetic mapping; confirms four
   PPIase signatures and two EF-hands. Uses pre-2003 nomenclature, calling FKBP65 "FKBP6/65";
   under current nomenclature that protein is FKBP10 (mouse MGI:104769), and mouse `Fkbp6`
   is a different gene (MGI:2137612, Q91XW8). See the Affinage defect below.
 - **PMID:24272907** (Boudko et al. 2014) — crystal structure of the *paralogue* FKBP22/FKBP14,
-  offered as a prototype for the EF-hand ER FKBPs; ["Little is known about the biological roles
-  of these proteins"]. Nothing in it is FKBP9 structural data.
-- **PMID:40618934** (2025 collagen IV review) — ["These PPIases can catalyze prolyl
-  isomerization, although their activity varies depending on the amino acid combinations in
-  the X-Pro bond and the presence or absence of proline hydroxylations"]. The clearest
+  offered as a prototype for the EF-hand ER FKBPs; [source: PMID:24272907 "Little is known about the biological roles of these proteins"]. Nothing in it is FKBP9 structural data.
+- **PMID:40618934** (2025 collagen IV review) — [source: PMID:40618934 "These PPIases can catalyze prolyl isomerization, although their activity varies depending on the amino acid combinations in the X-Pro bond and the presence or absence of proline hydroxylations"]. The clearest
   statement that substrate preference among the ER FKBPs is not interchangeable.
-- **PMID:21761186** — FKBP65 ERAD on ER stress or EF-hand mutation; ["FKBP65 is an endoplasmic
-  reticulum (ER)-localized chaperone and rotamase, with cargo proteins that include
-  tropoelastin and collagen"]. Family parallel for both the EF-hand and the stress-degradation
+- **PMID:21761186** — FKBP65 ERAD on ER stress or EF-hand mutation; [source: PMID:21761186 "FKBP65 is an endoplasmic reticulum (ER)-localized chaperone and rotamase, with cargo proteins that include tropoelastin and collagen"]. Family parallel for both the EF-hand and the stress-degradation
   behaviour.
 - **PMID:42204437** (colon cancer, GPX4/ferroptosis) and **PMID:37441553** (miR-3074-3p target
   in human dental pulp stem cells) were read. Both are downstream-phenotype studies in single
@@ -311,18 +271,16 @@ the activity itself there, not when it is inferred from the protein's location" 
    human **FKBP1B** (`P68106 = FKB1B_HUMAN`, EBI proteins API, 2026-12-23), not FKBP9
    (`O95302`). The body of the record is unambiguously about FKBP9, so only the metadata field
    is wrong. CONFIRMED; `REPOINT` to `UniProtKB:O95302`.
-2. **AFFINAGE, 2001 finding row.** ["the Fkbp9 gene maps to mouse chromosome 6 (distinct from
-   Fkbp6 on chromosome 11)"] — PMID:11710534 writes "FKBP6/65" for the 65 kDa protein it maps
+2. **AFFINAGE, 2001 finding row.** [source: file:human/FKBP9/FKBP9-deep-research-affinage.md "the Fkbp9 gene maps to mouse chromosome 6 (distinct from Fkbp6 on chromosome 11)"] — PMID:11710534 writes "FKBP6/65" for the 65 kDa protein it maps
    to chromosome 11, which under current nomenclature is FKBP65 = Fkbp10 (MGI:104769), a
    different gene from mouse `Fkbp6` (MGI:2137612). Affinage reproduced the paper's dated
    naming as a current gene symbol. PROBABLE; `CHECK`. No chromosome assignment is asserted
    here for either gene.
-3. **AFFINAGE, mechanism profile `molecular_activity`.** ["**molecular_activity:** GO:0016853
-   isomerase activity, GO:0140096 catalytic activity, acting on a protein"] — both terms are
+3. **AFFINAGE, mechanism profile `molecular_activity`.** [source: file:human/FKBP9/FKBP9-deep-research-affinage.md "**molecular_activity:** GO:0016853 isomerase activity, GO:0140096 catalytic activity, acting on a protein"] — both terms are
    true but sit well above `GO:0003755`, the term GOA, InterPro, PANTHER and the UniProt EC
    number all give FKBP9. SUSPECTED; `CHECK`.
 4. **UNIPROT, `UniProtKB:O95302`, `CC:SUBCELLULAR LOCATION`.** The human entry says
-   ["SUBCELLULAR LOCATION: Endoplasmic reticulum"] from `PROSITE-ProRule:PRU10138`, while the
+   [source: file:human/FKBP9/FKBP9-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum"] from `PROSITE-ProRule:PRU10138`, while the
    one-to-one mouse orthologue Q9Z247 says "Endoplasmic reticulum lumen" from the *same* rule
    plus `ECO:0000269|PubMed:10524204` (flat file fetched from the EBI proteins API,
    2026-12-23), and human FKBP10 carries `GO:0005788` by IEA from `UniProtKB-SubCell:SL-0096`.

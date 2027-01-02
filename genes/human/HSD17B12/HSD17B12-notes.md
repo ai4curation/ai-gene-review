@@ -4,7 +4,7 @@
 
 HSD17B12 / SDR12C1, historically "17-beta-hydroxysteroid dehydrogenase 12" and better known biochemically as **3-ketoacyl-CoA reductase (KAR)**, is an endoplasmic-reticulum membrane, NADPH-dependent short-chain dehydrogenase/reductase (SDR) that catalyzes the **second of the four reactions of the microsomal fatty-acid elongation cycle**: reduction of the 3-ketoacyl-CoA (3-oxoacyl-CoA) produced by the ELOVL condensing enzymes to (3R)-3-hydroxyacyl-CoA. It is the sole/main KAR of the long- and very-long-chain fatty-acid (VLCFA) elongation machinery.
 
-- UniProt RecName is **"Very-long-chain 3-oxoacyl-CoA reductase"** with EC 1.1.1.330 [file:human/HSD17B12/HSD17B12-uniprot.txt "RecName: Full=Very-long-chain 3-oxoacyl-CoA reductase"; "EC=1.1.1.330"].
+- UniProt RecName is **"Very-long-chain 3-oxoacyl-CoA reductase"** with EC 1.1.1.330 [source: file:human/HSD17B12/HSD17B12-uniprot.txt "RecName: Full=Very-long-chain 3-oxoacyl-CoA reductase"] [source: file:human/HSD17B12/HSD17B12-uniprot.txt "EC=1.1.1.330"].
 - FUNCTION: "Catalyzes the second of the four reactions of the long-chain fatty acids elongation cycle." and "This enzyme has a 3-ketoacyl-CoA reductase activity, reducing 3-ketoacyl-CoA to 3-hydroxyacyl-CoA, within each cycle of fatty acid elongation." [file:human/HSD17B12/HSD17B12-uniprot.txt].
 - Catalytic activity (canonical): "a very-long-chain (3R)-3-hydroxyacyl-CoA + NADP(+) = a very-long-chain 3-oxoacyl-CoA + NADPH + H(+)"; EC 1.1.1.330 [file:human/HSD17B12/HSD17B12-uniprot.txt]. UniProt additionally lists specific-substrate Rhea reactions for 3-oxooctadecanoyl-CoA and several polyunsaturated 3-oxoacyl-CoAs (docosatetraenoyl-, docosapentaenoyl-, eicosatrienoyl-CoA), supporting a role in supply of VLCFA/arachidonate-derived acyl chains.
 

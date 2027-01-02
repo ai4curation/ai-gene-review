@@ -6,13 +6,11 @@
   session (no API keys available); evidence comes from the Swiss-Prot entry and cached abstracts
   (PMID:9563845, PMID:7887617, PMID:8779579, PMID:11035956, PMID:9185627; all abstract-only).
 - Direct TE1826 evidence: sarcosine oxidase activity assayed in purified wild-type and mutant enzymes
-  [PMID:8779579 "Most of them showed inhibited or remarkably decreased sarcosine oxidase activity"];
-  covalent FAD at Cys318 [PMID:11035956 "The covalent flavin attachment site in the Arthrobacter sarcosine
-  oxidase (cysteine at position 318)"].
+  [source: PMID:8779579 "Most of them showed inhibited or remarkably decreased sarcosine oxidase activity"];
+  covalent FAD at Cys318 [source: PMID:11035956 "The covalent flavin attachment site in the Arthrobacter sarcosine oxidase (cysteine at position 318)"].
 - Numbering: PMID:8779579 numbers D-35 and the motif 12-17 from the mature N-terminus; UniProt features use
   Asp36 and 13-18. C265/C318 are the same in the papers and UniProt.
-- Folate: monomeric enzymes do not use THF [PMID:9185627 "only the heterotetrameric sarcosine oxidases can use
-  tetrahydrofolates as substrates"]; the abstract does not name which monomeric enzymes were tested, so this is
+- Folate: monomeric enzymes do not use THF [source: PMID:9185627 "only the heterotetrameric sarcosine oxidases can use tetrahydrofolates as substrates"]; the abstract does not name which monomeric enzymes were tested, so this is
   family-level support. GO:0008115 (formaldehyde-forming reaction) is therefore the correct MF, consistent with
   the module (modules/bacterial_dimethylglycine_sarcosine_catabolism.yaml).
 - Bacillus sp. B-0618 MSOX structural work (separate UniProt entry) was not transferred to this protein.

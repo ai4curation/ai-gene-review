@@ -29,19 +29,17 @@ central avr-15 evidence: `avr-15` is necessary postsynaptically for functional
 M3 synapses and for glutamate's hyperpolarizing effect on pharyngeal muscle,
 encodes two alternatively spliced GluCl channel subunits, and produces a
 homomeric ivermectin-sensitive, glutamate-gated channel
-[PMID:9312045, "avr-15, a gene that confers ivermectin sensitivity on worms";
-PMID:9312045, "An avr-15-encoded subunit forms a homomeric channel"]. The
+[source: PMID:9312045 "avr-15, a gene that confers ivermectin sensitivity on worms"] [source: PMID:9312045 "An avr-15-encoded subunit forms a homomeric channel"]. The
 Vassilatis et al. abstract independently supports the same channel assignment
 for GluClalpha2, later identified as AVR-15, and records both homomeric
 GluClalpha2 channels and heteromeric GluClalpha2/GluClbeta channels
-[PMID:9407104, "This subunit forms homomeric channels"].
+[source: PMID:9407104 "This subunit forms homomeric channels"].
 
 Dent et al. 2000 is full text locally and places AVR-15 in the three-pathway
-ivermectin-sensitivity system with AVR-14 and GLC-1 [PMID:10716995,
-"simultaneous mutation of three genes, avr-14, avr-15, and glc-1"]. Keane and
+ivermectin-sensitivity system with AVR-14 and GLC-1 [source: PMID:10716995 "simultaneous mutation of three genes, avr-14, avr-15, and glc-1"]. Keane and
 Avery is abstract-only but verifies that `avr-15` and `avr-14` participate in
 the glutamatergic pathway linking adult tail tap to inhibition of pharyngeal
-pumping [PMID:12750328, "Tail tap of adults inhibits pharyngeal pumping"].
+pumping [source: PMID:12750328 "Tail tap of adults inhibits pharyngeal pumping"].
 
 The Cook et al. abstract supports the locomotion rows at the level WormBase
 curated: four GluClalpha subunits regulate the pattern of C. elegans locomotor

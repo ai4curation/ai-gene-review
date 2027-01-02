@@ -13,16 +13,16 @@ is built from the UniProt record and cached publications only.
 - HemA is the 5-aminolevulinate synthase (ALAS) of R. capsulatus: PLP-dependent condensation of
   glycine and succinyl-CoA to 5-aminolevulinate (ALA), CO2 and CoA (the Shemin route used by
   alpha-proteobacteria and non-plant eukaryotes).
-  [PMID:16121195 "It catalyzes the synthesis of 5-aminolevulinic acid, the first common precursor of all tetrapyrroles, from glycine and succinyl-coenzyme A (sCoA) in a pyridoxal 5'-phosphate (PLP)-dependent manner."]
+  [source: PMID:16121195 "It catalyzes the synthesis of 5-aminolevulinic acid, the first common precursor of all tetrapyrroles, from glycine and succinyl-coenzyme A (sCoA) in a pyridoxal 5'-phosphate (PLP)-dependent manner."]
 - Purified recombinant enzyme is active (198.2 U/mg) with high catalytic efficiency for succinyl-CoA.
-  [PMID:24793767 "the specific activity of RC-ALAS reached 198.2 U/mg"]
+  [source: PMID:24793767 "the specific activity of RC-ALAS reached 198.2 U/mg"]
 - Single ALAS gene in R. capsulatus; insertion mutant is ALA auxotroph, rescued by the cloned gene.
-  [PMID:2381418 "restored ALA-independent growth of the mutant indicating that there is only one gene for ALA biosynthesis in R. capsulatus"]
+  [source: PMID:2381418 "restored ALA-independent growth of the mutant indicating that there is only one gene for ALA biosynthesis in R. capsulatus"]
   (R. sphaeroides instead has two isozymes, HemA and HemT.)
 - Crystal structure (PDB 2BWN/2BWO/2BWP): homodimer with PLP bound; complexes with glycine and
   succinyl-CoA. Active-site Lys248 forms the PLP Schiff base (UniProt MOD_RES 248). 49% identity to
   human ALAS2; it is the structural model for XLSA mutations.
-  [PMID:16121195 "We present the first crystal structure of homodimeric ALAS from Rhodobacter capsulatus (ALAS(Rc)) binding its cofactor PLP."]
+  [source: PMID:16121195 "We present the first crystal structure of homodimeric ALAS from Rhodobacter capsulatus (ALAS(Rc)) binding its cofactor PLP."]
 - ALA in R. capsulatus is the common precursor of heme, bacteriochlorophyll and other
   tetrapyrroles, so the tetrapyrrole-level process term is genuinely informative here, beside
   the heme term.

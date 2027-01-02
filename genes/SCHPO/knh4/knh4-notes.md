@@ -40,15 +40,12 @@ a single N-terminal Kre9/Knh1 fold and a long Ser-rich disordered stalk. This is
 ## KNOWN (knh4-specific evidence)
 
 1. **GPI-anchored cell-surface protein.** Identified as one of 33 predicted *S. pombe* GPI
-   proteins by a genome-wide GPI-consensus screen [PMID:12845604 "only 33 GPI candidates were
-   identified"]. UniProt: signal peptide + hydrophobic C-terminus + Glycoprotein keyword.
+   proteins by a genome-wide GPI-consensus screen [source: PMID:12845604 "only 33 GPI candidates were identified"]. UniProt: signal peptide + hydrophobic C-terminus + Glycoprotein keyword.
    PomBase CC: GO:0009986 cell surface (TAS, PMID:12845604).
 2. **Non-enzymatic support of cell-surface β-glucan.** In a genome-wide screen for suppressors
    of the growth defect of N-glycosylation-defective *och1Δ* cells, SPBC1E8.05 (with pwp1+) was
    identified as a high-copy suppressor; both encode GPI-anchored proteins. Deletion analysis:
-   [PMID:34738170 "neither gene was essential for cell viability; however, both mutants were
-   sensitive β-glucanase, suggesting that Pwp1p and the protein encoded by SPBC1E8.05
-   non-enzymatically support β-glucan on the cell-surface of S. pombe"]. This is the single
+   [source: PMID:34738170 "neither gene was essential for cell viability; however, both mutants were sensitive β-glucanase, suggesting that Pwp1p and the protein encoded by SPBC1E8.05 non-enzymatically support β-glucan on the cell-surface of S. pombe"]. This is the single
    most direct functional statement about knh4. → FYPO:0001190 "sensitive to cell wall-degrading
    enzymes" for knh4Δ (cell growth assay, PMID:34738170).
 3. **Non-essential.** knh4Δ is viable (Bioneer genome-wide deletion set, PMID:20473289; and

@@ -8,10 +8,7 @@ Batch: canonical-surfaceome backfill batch 4 (SLC12 family).
 - **Electroneutral K+:Cl- cotransport (efflux).** KCC2 mediates coupled K+ and Cl-
   cotransport out of mature neurons. Catalytic reaction (UniProt CATALYTIC ACTIVITY):
   "Reaction=K(+)(in) + chloride(in) = K(+)(out) + chloride(out)" with Rhea:RHEA:72427,
-  ECO:0000269|PubMed:12106695. Functional oocyte evidence: [PMID:12106695 "Expression of
-  hKCC2 cRNA in Xenopus laevis oocytes results in significant Cl(-)-dependent (86)Rb(+)
-  uptake under isotonic conditions; cell swelling under hypotonic conditions causes a
-  20-fold activation"], with KM for K+ 9.3 mM and Cl- 6.8 mM; "The K(m) for Cl(-) is close
+  ECO:0000269|PubMed:12106695. Functional oocyte evidence: [source: PMID:12106695 "Expression of hKCC2 cRNA in Xenopus laevis oocytes results in significant Cl(-)-dependent (86)Rb(+) uptake under isotonic conditions; cell swelling under hypotonic conditions causes a 20-fold activation"], with KM for K+ 9.3 mM and Cl- 6.8 mM; "The K(m) for Cl(-) is close
   to the intracellular Cl(-) activity of mature neurons, as befits a neuronal efflux
   mechanism." Core MF = GO:0015379 potassium:chloride symporter activity.
 - **Neuronal chloride homeostasis / inhibitory Cl- gradient.** As the major Cl- extruder,
@@ -19,18 +16,11 @@ Batch: canonical-surfaceome backfill batch 4 (SLC12 family).
   hyperpolarization. UniProt FUNCTION: "As major extruder of intracellular chloride, it
   establishes the low neuronal Cl(-) levels required for chloride influx after binding of
   GABA-A and glycine to their receptors, with subsequent hyperpolarization and neuronal
-  inhibition." [PMID:12106695 "The expression level of the neuronal-specific K-Cl
-  cotransporter KCC2 (SLC12A5) is a major determinant of whether neurons will respond to
-  GABA with a depolarizing, excitatory response or a hyperpolarizing, inhibitory
-  response."] Disease (DEE34/EIMFS): [PMID:26333769 "We demonstrate that the identified
-  mutants negatively impact KCC2 protein expression and glycosylation, with impaired
-  KCC2-mediated chloride extrusion."] Core BP = GO:0030644 intracellular chloride ion
+  inhibition." [source: PMID:12106695 "The expression level of the neuronal-specific K-Cl cotransporter KCC2 (SLC12A5) is a major determinant of whether neurons will respond to GABA with a depolarizing, excitatory response or a hyperpolarizing, inhibitory response."] Disease (DEE34/EIMFS): [source: PMID:26333769 "We demonstrate that the identified mutants negatively impact KCC2 protein expression and glycosylation, with impaired KCC2-mediated chloride extrusion."] Core BP = GO:0030644 intracellular chloride ion
   homeostasis, GO:1902476 chloride transmembrane transport, GO:0071805 potassium ion
   transmembrane transport.
 - **Transport-INDEPENDENT structural role in dendritic spines.** Documented as a genuine
-  second function. [PMID:24668262 "rodent KCC2 has (independently of its role as an ion
-  transporter) been shown to play an important role as a structural protein required for
-  the morphological and functional maturation of cortical dendritic spines"]; the human
+  second function. [source: PMID:24668262 "rodent KCC2 has (independently of its role as an ion transporter) been shown to play an important role as a structural protein required for the morphological and functional maturation of cortical dendritic spines"]; the human
   disease variant R952H "reduces neuronal Cl(-) extrusion and has a compromised ability to
   induce dendritic spines in vivo and in vitro" and shows "reduced surface expression".
   GO:0060996 dendritic spine development (IDA PMID:24668262). Treated as KEEP_AS_NON_CORE

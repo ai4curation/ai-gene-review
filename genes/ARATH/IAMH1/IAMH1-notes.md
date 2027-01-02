@@ -7,8 +7,8 @@
   reference proteome UP000006548) because it is the entry that carries TAIR's GO annotations; the other
   entries carry only the InterPro2GO IEA row (QuickGO, 2026-10-21).
 - Symbol IAMH1 (INDOLE-3-ACETAMIDE HYDROLASE 1) was assigned by Gao et al. 2020
-  [PMID:32327358 "We renamed #483 mutant iamh1–1 (IAM hydrolase 1) and At4g37550 gene IAMH1."].
-- Tandem paralog of IAMH2 (AT4G37560), 90% identical [PMID:32327358 "IAMH2 and IAMH1 share 90% amino acid sequence identity."].
+  [source: PMID:32327358 "We renamed #483 mutant iamh1–1 (IAM hydrolase 1) and At4g37550 gene IAMH1."].
+- Tandem paralog of IAMH2 (AT4G37560), 90% identical [source: PMID:32327358 "IAMH2 and IAMH1 share 90% amino acid sequence identity."].
   See `genes/ARATH/IAMH2/IAMH2-notes.md` for the shared family and domain analysis.
 
 ## Deep research
@@ -23,31 +23,31 @@ discusses IAMH1 as background.
 - Isolated from an EMS forward screen for IAM-insensitive mutants that keep normal auxin sensitivity. The
   allele iamh1-1 carries a premature stop codon; a T-DNA allele (iamh1-2) is also IAM-resistant.
 - Complementation with the genomic fragment and with IAMH1pro:IAMH1-GFP:
-  [PMID:32327358 "the IAMH1 genomic fragment fully restored the IAM sensitivity of the iamh1–1 mutant."]
-  [PMID:32327358 "Such an observation further supports the hypothesis that IAMH1 is involved in converting IAM to IAA in Arabidopsis."]
-- Expression: [PMID:32327358 "At seedling stage, the GUS expression was broadly distributed in cotyledons, true leaves, and root tips"]
+  [source: PMID:32327358 "the IAMH1 genomic fragment fully restored the IAM sensitivity of the iamh1–1 mutant."]
+  [source: PMID:32327358 "Such an observation further supports the hypothesis that IAMH1 is involved in converting IAM to IAA in Arabidopsis."]
+- Expression: [source: PMID:32327358 "At seedling stage, the GUS expression was broadly distributed in cotyledons, true leaves, and root tips"]
   At the reproductive stage, GUS was seen in young flowers, gynoecia and inflorescences.
-- Localization: [PMID:32327358 "Expression of IAMH1-GFP fusion driven by IAMH1 promoter showed that IAMH1 was clearly not expressed in the nucleus"]
+- Localization: [source: PMID:32327358 "Expression of IAMH1-GFP fusion driven by IAMH1 promoter showed that IAMH1 was clearly not expressed in the nucleus"]
   The cached text describes the signal only as non-nuclear and does not name another compartment.
 - Double mutants iamh1-1 iamh2-2 and iamh1-1 iamh2-3 suppress iaaM-driven auxin overproduction and the
   IAM-induced rise in IAA and IAA conjugates, but have no developmental defect under normal growth conditions.
   Steady-state IAA is similar to wild type.
 - I found no in vitro enzyme assay with purified IAMH1.
-- Orthologs: [PMID:32327358 "IAMH1-like genes have been identified in all of the plant genomes including Chlamydomonas reinhardtii and Physcomitrella patens."]
+- Orthologs: [source: PMID:32327358 "IAMH1-like genes have been identified in all of the plant genomes including Chlamydomonas reinhardtii and Physcomitrella patens."]
 
 ## Additional evidence from X. Gao et al. 2026 (PMID:42844995) and Moya-Cuevas et al. (PMID:41362017)
 
 Added after the automated PR review (2026-10-22).
 - IAMH1-specific data in the IAMH2 paper:
-  [PMID:42844995 "IAMH1 was upregulated in the iamh2 mutant under low light (Figure S8A), indicating partial compensation."]
-  [PMID:42844995 "However, only IAMH2 was light‐responsive in Col‐0 (Figure S8B), and this compensation did not restore hypocotyl elongation, suggesting that IAMH2 plays a non‐redundant role in this context."]
+  [source: PMID:42844995 "IAMH1 was upregulated in the iamh2 mutant under low light (Figure S8A), indicating partial compensation."]
+  [source: PMID:42844995 "However, only IAMH2 was light‐responsive in Col‐0 (Figure S8B), and this compensation did not restore hypocotyl elongation, suggesting that IAMH2 plays a non‐redundant role in this context."]
   Figure S3A of the same paper shows At4g37550 allelic variation between the Sichuan and Tibet ecotypes.
   So IAMH1 and IAMH2 are redundant for exogenous or iaaM-derived IAM, but not for low-light hypocotyl growth.
-- Pathway caveat: [PMID:42844995 "recent studies have questioned whether this pathway contributes to auxin biosynthesis under standard conditions"],
+- Pathway caveat: [source: PMID:42844995 "recent studies have questioned whether this pathway contributes to auxin biosynthesis under standard conditions"],
   citing Moya-Cuevas et al. 2026. I resolved that citation through PubMed to PMID:41362017 (New Phytol
   249:2452-2466; DOI 10.1111/nph.70819) and read the full text. It never mentions IAMH1 or IAMH2. It
   proposes that IAM acts as a signal through ABA:
-  [PMID:41362017 "These results imply that IAM may have a function beyond its role as an intermediate in a secondary pathway of auxin biosynthesis, potentially acting as an independent signaling molecule"]
+  [source: PMID:41362017 "These results imply that IAM may have a function beyond its role as an intermediate in a secondary pathway of auxin biosynthesis, potentially acting as an independent signaling molecule"]
   and describes the IAM pathway as contributing to IAA "under specific conditions". This qualifies but
   does not refute the IAM-to-IAA role of the IAMHs, so the NEW GO:0009684 annotation is kept with the
   caveat recorded in its reason.

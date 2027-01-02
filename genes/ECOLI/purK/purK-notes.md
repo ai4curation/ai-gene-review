@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - 5-(carboxyamino)imidazole ribonucleotide synthase activity (GO:0034028):
-  [PMID:8117684 "PurK is shown, by NMR spectroscopy, to catalyze the conversion of AIR in the presence of HCO3- and ATP to ADP, P(i), and the carbamate of AIR (designated N5-CAIR)."]
+  [source: PMID:8117684 "PurK is shown, by NMR spectroscopy, to catalyze the conversion of AIR in the presence of HCO3- and ATP to ADP, P(i), and the carbamate of AIR (designated N5-CAIR)."]
 
 ### Decisions other than ACCEPT
 

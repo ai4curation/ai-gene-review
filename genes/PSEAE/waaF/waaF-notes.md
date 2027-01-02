@@ -7,9 +7,9 @@ obtainable for PMC179135). PubMed MCP searches on 2026-11-05 returned no hits (s
 ## Function
 
 - Cloned by complementing a Salmonella waaF mutant with a PAO1 library
-  [PMID:9171387 "Similarly, plasmid pCOREf1 was able to complement the Salmonella waaF mutant."].
+  [source: PMID:9171387 "Similarly, plasmid pCOREf1 was able to complement the Salmonella waaF mutant."].
 - 49% identity to Salmonella WaaF; 38-kDa product by maxicell expression
-  [PMID:9171387 "The sequence of the predicted protein was 49% identical to the sequence of the Salmonella WaaF protein."].
+  [source: PMID:9171387 "The sequence of the predicted protein was 49% identical to the sequence of the Salmonella WaaF protein."].
 - Chromosomal knockouts could not be obtained (merodiploids only).
 - Family: GT9; NCBIfam TIGR02195 heptsyl_trn_II; InterPro IPR011910 (RfaF). GO:0008713 is defined as
   the heptosyltransferase II reaction (heptosyl-Kdo2-lipid A acceptor), which fits WaaF.

@@ -6,18 +6,18 @@
   domain (1-128, Nudix box 38-59; NCBIfam TIGR00586 mutt; IPR003561
   Mutator_MutT) fused to a C-terminal thiamine-phosphate synthase-like TenI
   domain (PF02581 TMP-TENI; NCBIfam NF006530 PRK08999).
-  [file:PSEAE/PA4400/PA4400-uniprot.txt "Mutator_MutT"]
+  [source: file:PSEAE/PA4400/PA4400-uniprot.txt "Mutator_MutT"]
 - This is the mutT characterised by Oliver et al. 2002, whose abstract
   describes the same two-part architecture:
-  [PMID:12445642 "the sequence of the P. aeruginosa mutT gene strongly suggested that the product of this gene has a bifunctional activity in P. aeruginosa, being the C-terminal part 40% identical to a consensus sequence of thiamine monophosphate synthases"]
+  [source: PMID:12445642 "the sequence of the P. aeruginosa mutT gene strongly suggested that the product of this gene has a bifunctional activity in P. aeruginosa, being the C-terminal part 40% identical to a consensus sequence of thiamine monophosphate synthases"]
 
 ## Literature
 
 **Oliver, Sanchez and Blazquez 2002, PMID:12445642 (abstract only; no PMC).**
 - Cloned PAO1 mutT, mutM and mutY complement the mutator phenotype of the
   corresponding E. coli mutants:
-  [PMID:12445642 "The three genes, when cloned in a plasmid, were able to complement the high mutation frequency of the corresponding Escherichia coli deficient strains."]
-  [PMID:12445642 "Our results also demonstrated that the N-terminal part of the protein is necessary and sufficient for the 8-oxodGTP hydrolase activity."]
+  [source: PMID:12445642 "The three genes, when cloned in a plasmid, were able to complement the high mutation frequency of the corresponding Escherichia coli deficient strains."]
+  [source: PMID:12445642 "Our results also demonstrated that the N-terminal part of the protein is necessary and sufficient for the 8-oxodGTP hydrolase activity."]
 - The abstract describes heterologous complementation of mutation frequency.
   Whether a direct 8-oxo-dGTPase assay was done cannot be seen. The "necessary
   and sufficient" statement may come from complementation with truncations.

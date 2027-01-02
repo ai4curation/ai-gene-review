@@ -18,9 +18,7 @@ phenotypes belong to *mouse Acadl*, not human ACADVL.
 LCAD catalyzes the first (FAD-dependent, α,β-dehydrogenation) step of each mitochondrial
 FAO cycle, forming (2E)-enoyl-CoA and passing electrons to ETF. Its long-chain specific
 activity **overlaps with ACADVL and ACAD9**, acting on saturated and unsaturated acyl-CoAs
-of ~C6–C24 [file:mouse/Acadl/Acadl-uniprot.txt "long-chain specific / acyl-CoA dehydrogenase
-activity overlaps with that of ACADV and ACAD9, acting on saturated and unsaturated acyl-CoAs
-with 6 to 24 carbons"]. Mature enzyme is a **homotetramer** in the **mitochondrial matrix**,
+of ~C6–C24 [source: file:mouse/Acadl/Acadl-uniprot.txt "long-chain specific / acyl-CoA dehydrogenase activity overlaps with that of ACADV and ACAD9, acting on saturated and unsaturated acyl-CoAs with 6 to 24 carbons"]. Mature enzyme is a **homotetramer** in the **mitochondrial matrix**,
 one FAD per subunit. LCAD is notably the principal dehydrogenase for **unsaturated and
 branched/methyl-branched** long-chain substrates and for some C22–C24 species.
 

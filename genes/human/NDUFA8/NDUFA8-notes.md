@@ -7,28 +7,28 @@ oxidoreductase 19 kDa subunit. UniProt P51970, 172 aa (mature 2-172; initiator M
 
 - **Accessory (supernumerary) subunit** of mitochondrial respiratory Complex I
   (NADH:ubiquinone oxidoreductase), **not involved in catalysis**.
-  [file:human/NDUFA8/NDUFA8-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"]
-  [file:human/NDUFA8/NDUFA8-uniprot.txt "that is believed not to be" / "involved in catalysis"]
+  [source: file:human/NDUFA8/NDUFA8-uniprot.txt "Accessory subunit of the mitochondrial membrane respiratory"]
+  [source: file:human/NDUFA8/NDUFA8-uniprot.txt "that is believed not to be"] [source: file:human/NDUFA8/NDUFA8-uniprot.txt "involved in catalysis"]
 - Complex I is composed of 45 different subunits; the 14 conserved core subunits carry
   out catalysis (electron transfer NADH -> ubiquinone, coupled to proton pumping); the
   ~31 accessory subunits (including NDUFA8) are structural/assembly/stability roles.
-  [file:human/NDUFA8/NDUFA8-uniprot.txt "Complex I is composed of 45 different subunits"]
+  [source: file:human/NDUFA8/NDUFA8-uniprot.txt "Complex I is composed of 45 different subunits"]
 - **Twin CX9C protein**: contains four C-X9-C motifs forming a helix-coil-helix (CHCH)
   fold with two pairs of intramolecular disulfide bonds (36-66, 46-56, 78-110, 88-100).
-  [file:human/NDUFA8/NDUFA8-uniprot.txt "Contains four C-X9-C motifs"]
+  [source: file:human/NDUFA8/NDUFA8-uniprot.txt "Contains four C-X9-C motifs"]
   This is the hallmark of the MIA40/CHCHD4 disulfide-relay import substrate class.
 - **Localization**: mitochondrial inner membrane (peripheral membrane protein), facing
   the **intermembrane space (IMS)**. NDUFB7 and NDUFA8 sit at the IMS surface of Complex I.
-  [file:human/NDUFA8/NDUFA8-uniprot.txt "Mitochondrion inner membrane" / "Mitochondrion intermembrane space"]
-  [PMID:21310150 "NDUFB7 and NDUFA8 are located at the intermembrane surface of complex I"]
-  [PMID:21310150 "the inter-membrane space localization of three Cx(9)C-containing subunits in human: NDUFS5, NDUFB7 and NDUFA8"]
-  [PMID:21310150 "We propose these subunits stabilize the membrane domain of complex I"]
+  [source: file:human/NDUFA8/NDUFA8-uniprot.txt "Mitochondrion inner membrane"] [source: file:human/NDUFA8/NDUFA8-uniprot.txt "Mitochondrion intermembrane space"]
+  "NDUFB7 and NDUFA8 are located at the intermembrane surface of complex I" (PMID:21310150)
+  [source: PMID:21310150 "the inter-membrane space localization of three Cx(9)C-containing subunits in human: NDUFS5, NDUFB7 and NDUFA8"]
+  [source: PMID:21310150 "We propose these subunits stabilize the membrane domain of complex I"]
 
 ## Key references (cached publications)
 
 - **PMID:9860297** (Triepels 1998, Hum Genet) — cDNA cloning of NDUFA8; 172 aa, ~20.1 kDa;
   maps to chr 9; highest mRNA in heart/skeletal muscle; conserved cysteine motif; bovine
-  ortholog = PGIV. Abstract-only in cache. [PMID:9860297 "Both human and bovine NDUFA8 contain a conserved cysteine motif"]
+  ortholog = PGIV. Abstract-only in cache. [source: PMID:9860297 "Both human and bovine NDUFA8 contain a conserved cysteine motif"]
 - **PMID:9878551** (Loeffen 1998, BBRC) — cDNAs of 8 nuclear-encoded Complex I subunits;
   general Complex I function statement. Abstract-only.
 - **PMID:12611891** (Murray 2003, JBC) — immunopurification + MS identification of human

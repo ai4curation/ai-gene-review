@@ -15,8 +15,7 @@ describe, both of which exist because their absence produced a published false r
   step by sitting at its own tiny maximum. Without it ``Fbp2`` -- the muscle isozyme,
   ~1000x below ``Fbp1`` and not expressed by liver -- satisfied the FBPase step.
 
-No network: ``holds_for`` and ``expressed`` are pure, and the committed caches are read
-from disk.
+No network: ``holds_for`` and ``expressed`` are pure, and frozen caches are read from disk.
 """
 
 from __future__ import annotations
@@ -28,6 +27,7 @@ from pathlib import Path
 from types import ModuleType
 
 import pytest
+from tests.frozen_repo import FROZEN_REPO
 
 ORACLE_DIR = (
     Path(__file__).resolve().parents[1]
@@ -35,6 +35,10 @@ ORACLE_DIR = (
     / "experimental"
     / "gluconeogenesis-context"
 )
+
+
+#: Frozen copies of the fetched caches, so a refresh cannot change a test result.
+FROZEN_CACHE = FROZEN_REPO / "modules/experimental/gluconeogenesis-context/cache"
 
 
 def _load(name: str) -> ModuleType:
@@ -56,12 +60,16 @@ class _Atom:
 
 @pytest.fixture(scope="module")
 def kegg_oracle() -> ModuleType:
-    return _load("kegg_oracle")
+    module = _load("kegg_oracle")
+    module.CACHE = FROZEN_CACHE / "kegg_presence.tsv"  # type: ignore[attr-defined]
+    return module
 
 
 @pytest.fixture(scope="module")
 def zonation_oracle() -> ModuleType:
-    return _load("zonation_oracle")
+    module = _load("zonation_oracle")
+    module.CACHE_TSV = FROZEN_CACHE / "halpern_zonation.tsv"  # type: ignore[attr-defined]
+    return module
 
 
 # --------------------------------------------------------------------------- #
@@ -97,15 +105,15 @@ def test_holds_for_raises_on_a_step_with_no_ko(kegg_oracle: ModuleType) -> None:
 def test_step_ko_covers_every_atom_of_the_methionine_module(
     kegg_oracle: ModuleType,
 ) -> None:
-    """The table and the module it is used with must not drift apart.
+    """The table names every step of the module, checked on a frozen copy.
 
     This is the pairing that failed: the module gained the aspartate-semialdehyde
-    route while the table still listed seven KOs. With ``holds_for`` raising, such a
-    drift is now loud, and this test makes it loud at the table rather than mid-run.
+    route while the table still listed seven KOs. If the live module gains another
+    step, ``holds_for`` raises when the oracle is run.
     """
     from ai_gene_review.module_logic import compile_module_file, iter_atoms
 
-    module = Path(__file__).resolve().parents[1] / "modules" / "methionine_biosynthesis.yaml"
+    module = FROZEN_REPO / "modules" / "methionine_biosynthesis.yaml"
     symbols = {a.gene_symbol for a in iter_atoms(compile_module_file(module)) if a.gene_symbol}
     assert symbols, "module compiled to no grounded atoms"
     assert symbols <= set(kegg_oracle.STEP_KO), (
@@ -113,7 +121,7 @@ def test_step_ko_covers_every_atom_of_the_methionine_module(
     )
 
 
-def test_committed_presence_cache_encodes_the_direct_route(
+def test_presence_cache_encodes_the_direct_route(
     kegg_oracle: ModuleType,
 ) -> None:
     """Synechocystis and M. jannaschii carry the two-subunit route, and only they do."""

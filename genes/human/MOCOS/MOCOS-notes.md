@@ -11,8 +11,8 @@ enzyme** that converts the molybdenum cofactor (MoCo) from its dioxo/oxo form to
 terminal-**sulfido** (thio) form. This sulfurated MoCo is required specifically by the
 molybdo-flavoenzymes **xanthine dehydrogenase/oxidase (XDH/XO)** and **aldehyde oxidase
 (AOX1/AO)** — but NOT by the third human molybdoenzyme, sulfite oxidase, which uses the
-non-sulfurated MoCo. [file:human/MOCOS/MOCOS-uniprot.txt "Sulfurates the molybdenum cofactor"];
-[Reactome:R-HSA-947499 "The exchange is catalyzed by the MOCOS cysteine desulfurase (Ichida et al, 2001)"].
+non-sulfurated MoCo. [source: file:human/MOCOS/MOCOS-uniprot.txt "Sulfurates the molybdenum cofactor"];
+[source: Reactome:R-HSA-947499 "The exchange is catalyzed by the MOCOS cysteine desulfurase (Ichida et al, 2001)"].
 
 ### Two-domain architecture
 - N-terminal **NifS-like** (class-V aminotransferase / cysteine-desulfurase) domain: binds
@@ -41,8 +41,8 @@ Cytosol (Reactome C:GO:0005829; MoCo biosynthesis / MoCo sulfuration is cytosoli
 deficiency (in contrast to type I, isolated XDH deficiency from XDH variants). Patients
 excrete large amounts of xanthine, form xanthine urolithiasis, have very low serum/urine
 uric acid, and cannot metabolize allopurinol to oxypurinol.
-[file:human/MOCOS/MOCOS-uniprot.txt "Xanthinuria 2 (XAN2)"];
-[PMID:11302742 "a functional defect of the HMCS gene is responsible for classical xanthinuria type II"].
+[source: file:human/MOCOS/MOCOS-uniprot.txt "Xanthinuria 2 (XAN2)"];
+[source: PMID:11302742 "a functional defect of the HMCS gene is responsible for classical xanthinuria type II"].
 
 ## Key references (verified against cached publications)
 
@@ -70,7 +70,7 @@ All six IPI annotations derive from high-throughput human-interactome mapping sc
 name only two interactors, both also listed in the UniProt INTERACTION block:
 - **PARVA** / parvin-alpha (Q9NVD7) — PMID:21516116, 25416956, 28514442, 33961781.
 - **ARL8A** / ADP-ribosylation-factor-like 8A (Q96BM9) — PMID:32296183, 33961781.
-[file:human/MOCOS/MOCOS-uniprot.txt "Q96EN8; Q9NVD7: PARVA" / "Q96EN8; Q96BM9: ARL8A"].
+[source: file:human/MOCOS/MOCOS-uniprot.txt "Q96EN8; Q9NVD7: PARVA"] [source: file:human/MOCOS/MOCOS-uniprot.txt "Q96EN8; Q96BM9: ARL8A"].
 These are systematic Y2H/AP-MS interactome data points with no functional characterization
 relating them to MoCo sulfuration; not part of the core evolved enzymatic function. Kept as
 bare "protein binding" over-annotations (MARK_AS_OVER_ANNOTATED — never REMOVE an IPI).

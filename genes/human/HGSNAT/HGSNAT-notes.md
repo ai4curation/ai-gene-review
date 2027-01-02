@@ -10,9 +10,7 @@ GOA (`HGSNAT-goa.tsv`), and cached publications.
 - Catalyzes the essential step of **heparan sulfate catabolism**: transfers an acetyl group from
   **cytosolic acetyl-CoA** onto the free amino group of the terminal non-reducing
   alpha-glucosamine of intralysosomal HS/heparin, producing N-acetyl-alpha-glucosamine so that
-  NAGLU (alpha-N-acetylglucosaminidase) can then remove it. [UniProt FUNCTION;
-  PMID:19823584 "which catalyses transmembrane / acetylation of the terminal glucosamine residues
-  of heparan sulfate prior to / their hydrolysis by alpha-N-acetylglucosaminidase"]
+  NAGLU (alpha-N-acetylglucosaminidase) can then remove it. [source: PMID:19823584 "which catalyses transmembrane acetylation of the terminal glucosamine residues of heparan sulfate prior to their hydrolysis by alpha-N-acetylglucosaminidase"] (UniProt FUNCTION)
 - Reaction: alpha-D-glucosaminyl-[heparan sulfate](n) + acetyl-CoA = N-acetyl-alpha-D-glucosaminyl-[heparan
   sulfate](n) + CoA + H+ (RHEA:15125; EC 2.3.1.78). GO:0015019 is the exact-match MF term.
 - Membrane topology: 11 TM helices (polytopic / multi-pass); N-terminal luminal domain,

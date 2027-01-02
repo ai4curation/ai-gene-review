@@ -32,22 +32,22 @@ right and does not use any ProtNLM2 output.
 ### Literature
 - Antonicka et al. 2017 (PMID:27974379, full text): TRUB2 is in mitochondrial RNA granules, in a
   BioID module with RPUSD3, RPUSD4, FASTKD2, MTERFD1, WBSCR16 (RCC1L), NGRN.
-  [PMID:27974379 "Using BioID, we reciprocally confirmed the specific interaction of TRUB2 with all these proteins"]
-  siRNA depletion: [PMID:27974379 "was decreased to 76, 20, and 53% of control in cells in which TRUB2, RPUSD4, and RPUSD3 were depleted"];
-  ATP8/ATP6 synthesis specifically reduced. Psi-seq: [PMID:27974379 "Depletion of both TRUB2 and RPUSD3 resulted in decreased pseudouridylation in the COXI"]
-  BUT the authors argue [PMID:27974379 "three lines of evidence suggest that RPUSD3 is the major modifying enzyme for COXI and COXIII mRNA and that the effect of TRUB2 is secondary"],
+  [source: PMID:27974379 "Using BioID, we reciprocally confirmed the specific interaction of TRUB2 with all these proteins"]
+  siRNA depletion: [source: PMID:27974379 "was decreased to 76, 20, and 53% of control in cells in which TRUB2, RPUSD4, and RPUSD3 were depleted"];
+  ATP8/ATP6 synthesis specifically reduced. Psi-seq: [source: PMID:27974379 "Depletion of both TRUB2 and RPUSD3 resulted in decreased pseudouridylation in the COXI"]
+  BUT the authors argue [source: PMID:27974379 "three lines of evidence suggest that RPUSD3 is the major modifying enzyme for COXI and COXIII mRNA and that the effect of TRUB2 is secondary"],
   including that TRUB2 knockdown halves RPUSD3 mRNA. So direct TRUB2 catalysis on mt-mRNA in vivo is
   not established. A putative mt-tRNA position-55 site was seen but not verified.
 - Mukhopadhyay et al. 2021 (PMID:33023933, full text): recombinant human TRUB2 (E. coli) has tRNA
   Psi55 synthase activity in vitro on tRNA transcripts (tRNATrp, tRNAAla), requiring U54-A58 and
   enhanced by m1A58; TRUB2 knockdown reduced Psi55 synthesis by mitochondrial extracts.
-  [PMID:33023933 "We show here that all three human recombinant proteins, TRUB1, PUS10, and TRUB2, have Ψ55 synthase activities, but differ slightly in their tRNA structural requirements."]
-  The in vivo mt-tRNA targets are only suggested: [PMID:33023933 "TRUB2 is present in the mitochondria and is suggested to produce Ψ55 in all four human mitochondrial tRNAs (out of 22 total) with this modification"].
+  [source: PMID:33023933 "We show here that all three human recombinant proteins, TRUB1, PUS10, and TRUB2, have Ψ55 synthase activities, but differ slightly in their tRNA structural requirements."]
+  The in vivo mt-tRNA targets are only suggested: [source: PMID:33023933 "TRUB2 is present in the mitochondria and is suggested to produce Ψ55 in all four human mitochondrial tRNAs (out of 22 total) with this modification"].
   This is the strongest direct biochemical evidence for TRUB2 catalysis.
 - Carlile et al. 2019 (PMID:31477916, full text): in vitro pseudouridylation of a human mRNA
   fragment pool by recombinant TRUB2 identified one site, in a cytosolic mRNA, which the authors
   think is probably not physiological.
-  [PMID:31477916 "The modification of a cytosolic mRNA by TRUB2 was unexpected given the predominantly mitochondrial localization of this enzyme"]
+  [source: PMID:31477916 "The modification of a cytosolic mRNA by TRUB2 was unexpected given the predominantly mitochondrial localization of this enzyme"]
   This supports mRNA-directed Psi synthase activity in vitro only.
 - Arroyo et al. 2016 (PMID:27667664): CRISPR death screen for OXPHOS genes; TRUB2 in an
   NGRN-centred module required for 16S rRNA abundance and mitochondrial translation.

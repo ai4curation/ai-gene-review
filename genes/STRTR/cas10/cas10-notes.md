@@ -22,19 +22,14 @@ differ by one letter.
 
 ### HD-domain single-stranded DNase (PMID:27105119)
 
-[PMID:27105119 "base-pairing between crRNA and target RNA activates single-stranded DNA
-(ssDNA) degradation by StCsm"]
+[source: PMID:27105119 "base-pairing between crRNA and target RNA activates single-stranded DNA (ssDNA) degradation by StCsm"]
 
-[PMID:27105119 "ssDNase activity is confined to the HD-domain of Cas10"]
+[source: PMID:27105119 "ssDNase activity is confined to the HD-domain of Cas10"]
 
 The activity is under two layers of control, both demonstrated in this organism. Temporal:
-[PMID:27105119 "target RNA cleavage by the Csm3 RNase suppresses Cas10 DNase activity,
-ensuring temporal control of DNA degradation"]. Self/non-self:
-[PMID:27105119 "base-pairing between crRNA 5'-handle and target RNA 3'-flanking sequence
-inhibits Cas10 ssDNase to prevent self-targeting"]. And spatial:
-[PMID:27105119 "crRNA-guided StCsm binding to the emerging transcript recruits Cas10 DNase
-to the actively transcribed phage DNA, resulting in degradation of both the transcript and
-phage DNA, but not the host DNA"].
+[source: PMID:27105119 "target RNA cleavage by the Csm3 RNase suppresses Cas10 DNase activity, ensuring temporal control of DNA degradation"]. Self/non-self:
+[source: PMID:27105119 "base-pairing between crRNA 5'-handle and target RNA 3'-flanking sequence inhibits Cas10 ssDNase to prevent self-targeting"]. And spatial:
+[source: PMID:27105119 "crRNA-guided StCsm binding to the emerging transcript recruits Cas10 DNase to the actively transcribed phage DNA, resulting in degradation of both the transcript and phage DNA, but not the host DNA"].
 
 UniProt adds, with experimental evidence from the same paper, that the activity requires
 Mn2+, Co2+ or Ni2+ and is not supported by Mg2+, Ca2+ or Zn2+, that it is inhibited by
@@ -45,11 +40,9 @@ exonuclease term applicable.
 
 ### Palm/GGDEF-domain cyclic oligoadenylate synthase (PMID:28663439)
 
-[PMID:28663439 "target RNA binding by the Csm effector complex of Streptococcus
-thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"]
+[source: PMID:28663439 "target RNA binding by the Csm effector complex of Streptococcus thermophilus triggers Cas10 to synthesize cyclic oligoadenylates"]
 
-[PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to
-activate its nonspecific RNA degradation."]
+[source: PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate its nonspecific RNA degradation."]
 
 UniProt records for this entry, with ECO:0000269|PubMed:28663439 throughout:
 
@@ -83,11 +76,9 @@ UniProt SUBUNIT, ECO:0000269 from all three papers: "Part of the Csm effector co
 includes at least Cas10(1), Csm2(3), Csm3(5), Csm4(1), Csm5(1) and mature crRNA", with
 Cas10 and Csm4 capping one end of the Csm3 filament.
 
-[PMID:25458845 "When expressed in Escherichia coli, two complexes of different
-stoichiometry copurified with 40 and 72 nt crRNA species, respectively."]
+[source: PMID:25458845 "When expressed in Escherichia coli, two complexes of different stoichiometry copurified with 40 and 72 nt crRNA species, respectively."]
 
-[PMID:25458845 "In the heterologous E. coli host, StCsm restricts MS2 RNA phage in a Csm3
-nuclease-dependent manner."]
+[source: PMID:25458845 "In the heterologous E. coli host, StCsm restricts MS2 RNA phage in a Csm3 nuclease-dependent manner."]
 
 Note what that last result does and does not show: it establishes that the *system*
 restricts phage, and it attributes the restriction in that assay to the Csm3 RNase. It is

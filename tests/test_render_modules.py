@@ -1,10 +1,14 @@
 """Tests for module HTML rendering."""
 
+import gc
 import re
 
 import pytest
+from linkml_runtime import SchemaView
 
+from ai_gene_review import render_modules as render_modules_module
 from ai_gene_review.module_process_conformance import OakGoProcessGraph
+from ai_gene_review.module_qc import collect_module_qc
 from ai_gene_review.render_modules import (
     collect_anchor_map,
     collect_module_stats,
@@ -290,3 +294,40 @@ def test_render_modules_index_collapses_long_descriptions(tmp_path):
     assert "module-desc-more" in html
     assert "[more...]" in html
     assert summary["description_preview"] in html
+
+
+def test_render_all_modules_builds_one_schema_view_and_one_qc_per_module(
+    tmp_path, monkeypatch
+):
+    """Memory must not grow with the module count (issue #10734).
+
+    ``SchemaView`` instances are never freed, so a new one per module exhausted
+    the runner that publishes the site.
+    """
+    modules_dir = tmp_path / "modules"
+    modules_dir.mkdir()
+    for number in range(4):
+        (modules_dir / f"m{number}.yaml").write_text(MODULE_YAML)
+
+    def live_schema_views() -> int:
+        gc.collect()
+        return sum(isinstance(obj, SchemaView) for obj in gc.get_objects())
+
+    qc_calls = []
+
+    def counted_qc(yaml_path, *args, **kwargs):
+        qc_calls.append(yaml_path.name)
+        return collect_module_qc(yaml_path, *args, **kwargs)
+
+    monkeypatch.setattr(render_modules_module, "collect_module_qc", counted_qc)
+    before = live_schema_views()
+
+    render_all_modules(
+        modules_dir=modules_dir,
+        output_dir=tmp_path / "pages" / "modules",
+        genes_dir=tmp_path / "genes",
+        go=OakGoProcessGraph(None),
+    )
+
+    assert live_schema_views() - before <= 1
+    assert qc_calls == ["m0.yaml", "m1.yaml", "m2.yaml", "m3.yaml"]

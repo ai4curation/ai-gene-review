@@ -8,12 +8,12 @@ Falcon deep research OUT OF CREDITS (HTTP 402) at time of review; grounded in Un
   It transfers ethanolamine phosphate (EtNP), donated from phosphatidylethanolamine (PE), onto the
   6-OH of the **second** mannose of the GPI intermediate (H7 -> H8 conversion). This is a side-branch
   EtNP that is normally shortly removed from the GPI-anchored protein after anchoring.
-  [PMID:15632136 "By attachment of an additional ethanolamine phosphate (EtNP) to the second mannose"]
-  [PMID:34113002 "PIGG is involved in transfer of EtNP to the second mannose before attachment of proteins"]
+  [source: PMID:15632136 "By attachment of an additional ethanolamine phosphate (EtNP) to the second mannose"]
+  [source: PMID:34113002 "PIGG is involved in transfer of EtNP to the second mannose before attachment of proteins"]
 - Works with the accessory/regulatory subunit **PIGF**, which stabilizes it; PIGG competes with PIGO
   (GPI-ETIII, EtNP on 3rd mannose) for the shared stabilizer PIGF.
-  [PMID:15632136 "associated with and stabilized by PIG-F"]
-  [PMID:32156170 "Both PIGO and PIGG are stabilized by association with PIGF"]
+  [source: PMID:15632136 "associated with and stabilized by PIG-F"]
+  [source: PMID:32156170 "Both PIGO and PIGG are stabilized by association with PIGF"]
 - Multi-pass ER membrane protein (12 predicted TM helices; large N-terminal lumenal domain harboring
   the alkaline-phosphatase-like catalytic core); acts in the ER during GPI-anchor biosynthesis
   (step 11 of the pathway). [UniProt SUBCELLULAR LOCATION / PATHWAY]

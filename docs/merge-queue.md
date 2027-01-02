@@ -44,9 +44,25 @@ explicitly, once per key, after validation and before the test suite, so fixture
 cannot publish modified data. A failing validation step skips the test suite of
 that run.
 
-Superseded PR and main-push runs are cancelled. Integration, scheduled and manual
-runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
+Superseded PR runs are cancelled. Main push runs finish: with the queue off, frequent
+merges otherwise cancel every main build. A newer merge replaces only the pending main
+run, which GitHub still lists as cancelled. Revisit this if the queue is turned on.
+Integration, scheduled and manual runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
 the failing entry.
+
+## Merge-queue builds go ahead of pull-request jobs
+
+GitHub Actions has no job priority. To keep runners free for the merge queue, as in
+dismech, all `pull_request` builds (`main.yaml`) and automatic Claude reviews
+(`claude-code-review.yml`) share ten slots, so together they hold at most ten of our
+20 runners. Each slot is a job-level concurrency group picked by the last digit of the
+PR number, with `queue: max` so waiting jobs line up instead of cancelling each other.
+
+A PR check shown as pending may therefore be waiting for a slot, not for a runner.
+Merge-queue builds, builds of `main`, scheduled and manual builds, `/review` comments
+and dispatched reviews take no slot. GitHub keeps up to 100 jobs waiting per slot and
+cancels any beyond that. To change the cap, edit the slot names in both workflows;
+`tests/test_merge_group_ci.py` checks that they agree.
 
 ## Shepherd admission
 

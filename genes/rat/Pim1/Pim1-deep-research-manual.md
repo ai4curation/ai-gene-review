@@ -18,9 +18,7 @@ UniProt records for rat (P26794), human (P11309) and mouse (P06803) PIM1.
   (HSP90 stabilization, ubiquitin-proteasome degradation).
 - The rat entry lists only the 313-aa (33 kDa, AUG-initiated) form. Mouse (P06803) and
   human (P11309) entries also carry a longer CUG-initiated isoform 2 (44 kDa) that is
-  membrane-associated; in mouse [UniProt P06803, citing PMID:1825810 "The pim-1 oncogene
-  encodes two related protein-serine/threonine kinases by alternative initiation at AUG
-  and CUG."]. Whether rat expresses the CUG isoform is not recorded in UniProt, although
+  membrane-associated; in mouse [source: PMID:1825810 "The pim-1 oncogene encodes two related protein-serine/threonine kinases by alternative initiation at AUG and CUG."] (UniProt P06803). Whether rat expresses the CUG isoform is not recorded in UniProt, although
   PMID:20203306 refers to "Endogenous Pim-1 (44 kDa)" in heart lysates (mouse hearts).
 
 ## Rat-specific literature

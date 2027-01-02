@@ -24,9 +24,7 @@ polar-amino-acid ABC importer form broader neighborhood context, but strand
 changes mean the report's description of the whole region as one same-strand
 operon is not retained. The immediate cluster supports a DoeC-like
 aspartate-4-semialdehyde dehydrogenase hypothesis, but does not establish the
-substrate directly. [file:PSEPK/gabD-II/gabD-II-deep-research-openscientist.md
-"No direct enzymatic assay of the KT2440 PP_4422 protein exists in the
-literature"]
+substrate directly. [source: file:PSEPK/gabD-II/gabD-II-deep-research-openscientist.md "No direct enzymatic assay of the KT2440 PP_4422 protein exists in the literature"]
 
 The report's identity percentages, motif interpretation, and literature links
 remain provider-generated leads. They are not used here to assert a new
@@ -40,8 +38,7 @@ that Q88EN2 lacks succinate-semialdehyde dehydrogenase side activity.
 ## 2026-10-15 — re-review after OpenScientist TreeGrafter control batch
 
 The blinded OpenScientist stress test of GO:0004777
-[file:PSEPK/gabD-II/gabD-II-hypotheses/function-hypothesis-go-0004777/openscientist.md
-"The recommended curation lead is to **retain the SSADH function but generalize or replace the cofactor**"]
+[source: file:PSEPK/gabD-II/gabD-II-hypotheses/function-hypothesis-go-0004777/openscientist.md "The recommended curation lead is to **retain the SSADH function but generalize or replace the cofactor**"]
 recommended MODIFY to GO:0009013 (SSADH, NAD(P)+). It was blinded to gene
 context and its panel held only GabD, ALDH5A1 and YneI.
 

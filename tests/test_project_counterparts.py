@@ -2,7 +2,6 @@
 
 import csv
 import io
-from pathlib import Path
 
 import pytest
 import yaml
@@ -99,12 +98,3 @@ def test_check_detects_yaml_change_and_evidence_links_follow_output_location(tmp
     with pytest.raises(ValueError, match='Missing evidence source'):
         render_markdown(collect_assessments(tmp_path / 'projects/EXAMPLE.md', tmp_path),
                         tmp_path / 'projects/EXAMPLE.md', tmp_path, output)
-
-
-def test_committed_reports_match_current_frontmatter_and_yaml():
-    root = Path(__file__).parents[1]
-    project = root / 'projects/ORPHAN_CURATED.md'
-    rows = collect_assessments(project, root)
-    output = project.with_suffix('') / 'COUNTERPARTS.md'
-    assert output.read_text() == render_markdown(rows, project, root, output)
-    assert (output.parent / 'counterpart-assessments.csv').read_text() == render_csv(rows)

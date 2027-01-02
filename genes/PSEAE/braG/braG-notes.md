@@ -11,15 +11,15 @@ used; literature is the bra-operon papers already reviewed for braF and braD
 
 - BraG is the LivF-type ATPase, last gene of braCDEFG; BraF and BraG carry
   ATP-binding sequences and are membrane-associated
-  [PMID:2120183 "both containing amino acid sequences typical of proteins with ATP-binding sites"];
-  [PMID:2120183 "These proteins were found among cell membrane proteins"].
-- Required for LIV-I [PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
-- Reconstitution [PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."];
-  [PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes"].
+  [source: PMID:2120183 "both containing amino acid sequences typical of proteins with ATP-binding sites"];
+  [source: PMID:2120183 "These proteins were found among cell membrane proteins"].
+- Required for LIV-I [source: PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
+- Reconstitution [source: PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."];
+  [source: PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes"].
 - Johnson et al. 2008 screen (PMID:18833300, full text): Table 2 lists PA1070
   with D-Alanine C +/- and L-Alanine C +/- (strain PAK, Mini-Tn5). braG is the
   last gene of the operon, so the insertion is not polar on the other bra genes.
-  [PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism"].
+  [source: PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism"].
 
 ### Decisions
 

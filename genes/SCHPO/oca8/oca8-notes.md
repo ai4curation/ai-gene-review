@@ -5,7 +5,7 @@ PomBase API (2026-10-06): name oca8, product "cytochrome b5", characterisation "
 
 ## Sequence-based evidence
 - Cyt-b5 heme-binding domain (PF00173, 3-79), heme-ligand binding sites 38 and 62, cytochrome b5 heme-binding-site signature (IPR018506), and a C-terminal TM segment (105-125): a tail-anchored microsomal-type cytochrome b5 [UniProt:Q9USM6].
-- UniProt function by similarity [UniProt:Q9USM6 "Membrane bound hemoprotein which function as an electron"].
+- UniProt function by similarity [source: file:SCHPO/oca8/oca8-uniprot.txt "Membrane bound hemoprotein which function as an electron"].
 - UniProt location: ER membrane and microsome membrane by similarity; "Mitochondrion" with ECO:0000269 from the ORFeome YFP screen (PMID:16823372) [UniProt:Q9USM6]. ORFeome tagged ORFs at the C terminus; for a tail-anchored protein this can mistarget the fusion (tail anchors must be C-terminal), so the mitochondrial call is uncertain. PomBase has not made an HDA mitochondrion annotation for oca8.
 - PANTHER PTHR19359:SF147 (CYTOCHROME B5 2-RELATED); paralog cyb502 (O94391) is SF150.
 

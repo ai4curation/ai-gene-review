@@ -16,9 +16,9 @@ Purification of the bifunctional PMI-GMP from P. aeruginosa; PMI and GMP
 co-purify through three chromatographic steps; kinetics for both reactions.
 UniProt (Swiss-Prot) cites the same paper for N-terminal sequence (1-10),
 catalytic activities, cofactor and kinetics, all ECO:0000269.
-[PMID:1846611 "The PMI and GMP activities co-eluted in the same protein peak through successive fractionation on hydrophobic interaction, ion exchange, and gel filtration chromatography."]
-[PMID:1846611 "For the GMP forward reaction, apparent Km values of 20.5 microM and 29.5 microM for D-mannose 1-phosphate and GTP, respectively, were obtained from double reciprocal plots."]
-[PMID:1846611 "DNA sequencing of a cloned mutant algA gene from P. aeruginosa revealed that a point mutation at nucleotide 961 greatly decreased the levels of both PMI and GMP in a crude extract."]
+[source: PMID:1846611 "The PMI and GMP activities co-eluted in the same protein peak through successive fractionation on hydrophobic interaction, ion exchange, and gel filtration chromatography."]
+[source: PMID:1846611 "For the GMP forward reaction, apparent Km values of 20.5 microM and 29.5 microM for D-mannose 1-phosphate and GTP, respectively, were obtained from double reciprocal plots."]
+[source: PMID:1846611 "DNA sequencing of a cloned mutant algA gene from P. aeruginosa revealed that a point mutation at nucleotide 961 greatly decreased the levels of both PMI and GMP in a crude extract."]
 
 The alginic acid biosynthetic process IMP from this paper rests on the algA
 point mutant; the abstract does not state the mutant's alginate phenotype,

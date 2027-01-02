@@ -79,7 +79,7 @@ case as well as the host enzymes.
 
 ## References
 
-- PMID:31942067 — "Both proteins possess a potent ring nuclease activity, rapidly degrading cA4 to generate linear di-adenylate (ApA>P) with a cyclic 2’,3’ phosphate"; "Both SIRV1 gp29 and YddF enzymes show a strong preference for cA4 over cA6"
+- PMID:31942067 — [source: PMID:31942067 "Both proteins possess a potent ring nuclease activity, rapidly degrading cA4 to generate linear di-adenylate (ApA>P) with a cyclic 2’,3’ phosphate"]; [source: PMID:31942067 "Both SIRV1 gp29 and YddF enzymes show a strong preference for cA4 over cA6"]
 - PMID:30232454 — named here only as the evidence attribution UniProt carries on Q97YD2 for RHEA:58012
   (`ECO:0000269|PubMed:30232454`). It is **not cached in `publications/`** and was not read for this draft;
   whoever files the request should read it, since it is the primary characterisation of the host enzyme

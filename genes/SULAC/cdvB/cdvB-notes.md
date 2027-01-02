@@ -14,7 +14,7 @@ for the comparator and archaeal-annotation checks (2026-10-15).
   entry, in the cdvA-cdvB-cdvC operon), CdvB1 (Saci_0451), CdvB2 (Saci_1416) and CdvB3
   (Saci_1601). Only CdvB carries the MIT-binding motif and the C-terminal winged-helix
   (wH/"broken winged helix") that binds CdvA.
-  [PMID:19008417 "Among the four Saci ESCRT-III-like subunits, only Saci1373 has this MIT-binding motif"]
+  [source: PMID:19008417 "Among the four Saci ESCRT-III-like subunits, only Saci1373 has this MIT-binding motif"]
 - Papers on *Saccharolobus islandicus* (PMID:39699168, "ESCRT-III", "-III-1", "-III-2")
   and *S. solfataricus* overexpression assays (PMID:19008417, PMID:21255729) are related
   organisms; claims below are tagged by organism where it matters.
@@ -24,15 +24,15 @@ for the comparator and archaeal-annotation checks (2026-10-15).
 - The cdv operon (cdvA-cdvB-cdvC) is induced at genome segregation/division and the Cdv
   proteins form a mid-cell structure between segregating nucleoids that shrinks during
   constriction.
-  [PMID:18987308 "the Cdv proteins then polymerize between segregating nucleoids and persist throughout cell division, forming a successively smaller structure during constriction"]
+  [source: PMID:18987308 "the Cdv proteins then polymerize between segregating nucleoids and persist throughout cell division, forming a successively smaller structure during constriction"]
   (abstract only in cache)
 - Immunostaining of Saci1373: band between the two separated nucleoids at the site of
   membrane ingression; protein levels peak in dividing populations.
-  [PMID:19008417 "a band or belt of Saci1373 (ESCRT-III) was detected between the two nucleoids, correlating with the site of membrane ingression"]
-  [PMID:19008417 "levels of Saci1373 (ESCRT-III) protein were highest in dividing cell populations"]
+  [source: PMID:19008417 "a band or belt of Saci1373 (ESCRT-III) was detected between the two nucleoids, correlating with the site of membrane ingression"]
+  [source: PMID:19008417 "levels of Saci1373 (ESCRT-III) protein were highest in dividing cell populations"]
 - Super-resolution: CdvB forms a single narrow ring at the cell centre, flanked by
   CdvB2 (proximal) and CdvB1 (distal) rings.
-  [PMID:36921039 "CdvB was found to localize into a single narrow ring positioned at the center of control cells"]
+  [source: PMID:36921039 "CdvB was found to localize into a single narrow ring positioned at the center of control cells"]
 
 **Implication for GOA:** the UniProt SubCell line "Cytoplasm, nucleoid" (mapped to
 GO:0009295 nucleoid by GO_REF:0000044) is a mis-encoding of "between segregating
@@ -41,34 +41,34 @@ nucleoids". The protein is at the mid-cell division plane, not in the nucleoid.
 ## Interactions
 
 - C-terminal MIT-interacting motif (183-193) binds the MIT domain of Vps4/CdvC
-  (crystal structure 2W2U). [PMID:19008417 "The minimal interaction sites comprised residues 183 to 193 of Saci1373 (ESCRT-III)"]
+  (crystal structure 2W2U). [source: PMID:19008417 "The minimal interaction sites comprised residues 183 to 193 of Saci1373 (ESCRT-III)"]
 - C-terminal wH domain binds CdvA; CdvA recruits CdvB to archaeal-lipid liposomes;
   CdvA + CdvB together tubulate liposomes in vitro (CdvB alone does not deform them).
-  [PMID:21255729 "although the archaeal ESCRT-III does not bind to liposomes on its own, in the presence of CdvA, it is recruited to liposomes"]
-  [PMID:21255729 "the combination of CdvA and ESCRT-III had the dramatic effect of inducing the formation of an extensive network of inter-connected tubular structures"]
+  [source: PMID:21255729 "although the archaeal ESCRT-III does not bind to liposomes on its own, in the presence of CdvA, it is recruited to liposomes"]
+  [source: PMID:21255729 "the combination of CdvA and ESCRT-III had the dramatic effect of inducing the formation of an extensive network of inter-connected tubular structures"]
 - Conflicting in vitro data on intrinsic membrane binding: the 2026 structural study
   finds CdvB pellets with archaeal liposomes via a short N-terminal amphipathic helix.
-  [PMID:41543908 "CdvB and CdvB2 efficiently pelleted with archaeal liposomes, while CdvB1 remained mainly in the soluble fraction"]
-  [PMID:41543908 "Short N-terminal amphipathic helices in all CdvB paralogues, B, B1, and B2, mediate membrane binding and are required for liposome recruitment in vitro"]
+  [source: PMID:41543908 "CdvB and CdvB2 efficiently pelleted with archaeal liposomes, while CdvB1 remained mainly in the soluble fraction"]
+  [source: PMID:41543908 "Short N-terminal amphipathic helices in all CdvB paralogues, B, B1, and B2, mediate membrane binding and are required for liposome recruitment in vitro"]
 - Structure: bona fide ESCRT-III fold, closed and "semiopen" conformations.
-  [PMID:41543908 "Monomeric CdvB adopts the canonical ESCRT-III fold in both a closed and a distinct"]
+  [source: PMID:41543908 "Monomeric CdvB adopts the canonical ESCRT-III fold in both a closed and a distinct"]
 
 ## Role in division: template ring, removed to trigger constriction
 
 - CdvB is essential in S. acidocaldarius and is a key proteasome target at division.
-  [PMID:32764038 "Previous studies have suggested that CdvB, an essential gene in S. acidocaldarius, is actively required for division"]
-  [PMID:32764038 "Proteomics analyses identified a single archaeal ESCRT-III homolog, CdvB (Saci_1373), as a key target for proteasome-mediated degradation during the final stages of the cell division cycle."]
+  [source: PMID:32764038 "Previous studies have suggested that CdvB, an essential gene in S. acidocaldarius, is actively required for division"]
+  [source: PMID:32764038 "Proteomics analyses identified a single archaeal ESCRT-III homolog, CdvB (Saci_1373), as a key target for proteasome-mediated degradation during the final stages of the cell division cycle."]
 - CdvB ring forms first (CdvA-dependent), templates the CdvB1:CdvB2 contractile ring,
   and holds it unconstricted; its removal (Vps4-dependent disassembly, then proteasomal
   degradation) triggers constriction.
-  [PMID:32764038 "CdvB both templates the assembly of a contractile ESCRT-III copolymer, composed of the paralogs CdvB1 (Saci_0451) and CdvB2 (Saci_1416), and prevents their constriction"]
-  [PMID:32764038 "The absence of large polymeric CdvB1:CdvB2 structures in these early G1 cells implies that CdvB1 and CdvB2 do not form de novo ESCRT-III filaments without a CdvB template."]
-  [PMID:36921039 "beginning with the removal of CdvB, followed by the disassembly of CdvB1, and then CdvB2"]
-  [PMID:36921039 "This is consistent with the notion that MIM2-dependent removal of CdvB from the ESCRT-III copolymer ring by Vps4 is a prerequisite for its subsequent proteasomal degradation"]
+  [source: PMID:32764038 "CdvB both templates the assembly of a contractile ESCRT-III copolymer, composed of the paralogs CdvB1 (Saci_0451) and CdvB2 (Saci_1416), and prevents their constriction"]
+  [source: PMID:32764038 "The absence of large polymeric CdvB1:CdvB2 structures in these early G1 cells implies that CdvB1 and CdvB2 do not form de novo ESCRT-III filaments without a CdvB template."]
+  [source: PMID:36921039 "beginning with the removal of CdvB, followed by the disassembly of CdvB1, and then CdvB2"]
+  [source: PMID:36921039 "This is consistent with the notion that MIM2-dependent removal of CdvB from the ESCRT-III copolymer ring by Vps4 is a prerequisite for its subsequent proteasomal degradation"]
 - Degradation mechanism: the C-terminal broken-winged helix is a cell-cycle-regulated
   instability determinant; PAN levels (repressed by CCTF1) rise in division.
-  [PMID:41514146 "the C-terminal broken-winged helix of CdvB, previously shown to bind CdvA, is sufficient to render a fusion protein unstable as cells progress through division"]
-  [PMID:41514146 "The loss of CdvB from the division ring frees CdvB1/B2 polymers to constrict and drive cytokinesis"]
+  [source: PMID:41514146 "the C-terminal broken-winged helix of CdvB, previously shown to bind CdvA, is sufficient to render a fusion protein unstable as cells progress through division"]
+  [source: PMID:41514146 "The loss of CdvB from the division ring frees CdvB1/B2 polymers to constrict and drive cytokinesis"]
 - Paralog roles for comparison: CdvB1 and CdvB2 are the constricting polymers
   (PMID:32502411); CdvB3 has an accessory role (PMID:24399085, abstract only).
 

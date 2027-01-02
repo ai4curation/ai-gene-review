@@ -8,20 +8,13 @@ domain (AGDEF) and an EAL domain.
 
 - Li et al. 2013 (PMID:23729646; cached abstract only, full text not read; the PMC
   page could not be retrieved). nbdA inactivation impairs NO-induced but not
-  glutamate-induced dispersion [PMID:23729646 "inactivation of nbdA only impaired
-  biofilm dispersion upon exposure to NO"]. NO raises PDE activity and lowers
+  glutamate-induced dispersion [source: PMID:23729646 "inactivation of nbdA only impaired biofilm dispersion upon exposure to NO"]. NO raises PDE activity and lowers
   c-di-GMP in nbdA-expressing biofilms, but not in the deletion strain
-  [PMID:23729646 "increased PDE activity, resulting in decreased c-di-GMP levels in
-  biofilms expressing nbdA upon exposure to NO, a response that was absent in the
-  ΔnbdA strain"]. This is mainly through transcriptional induction by NO. A
-  recombinant protein lacking the MHYT domain is an active PDE [PMID:23729646
-  "Biochemical analyses of recombinant protein variants lacking the
-  membrane-anchored MHYT domain support NbdA being an active PDE"]. UniProt adds
+  [source: PMID:23729646 "increased PDE activity, resulting in decreased c-di-GMP levels in biofilms expressing nbdA upon exposure to NO, a response that was absent in the ΔnbdA strain"]. This is mainly through transcriptional induction by NO. A
+  recombinant protein lacking the MHYT domain is an active PDE [source: PMID:23729646 "Biochemical analyses of recombinant protein variants lacking the membrane-anchored MHYT domain support NbdA being an active PDE"]. UniProt adds
   that the protein has no DGC activity and is stimulated by GTP.
 - NbdA, together with DipA and RbdA, inhibits flagellar motor switching through
-  MapZ [PMID:31350333 "three of them (DipA, NbdA, and RbdA) can significantly
-  inhibit flagellar motor switching and swimming directional reversal in a
-  MapZ-dependent manner"].
+  MapZ [source: PMID:31350333 "three of them (DipA, NbdA, and RbdA) can significantly inhibit flagellar motor switching and swimming directional reversal in a MapZ-dependent manner"].
 - Kulesekara et al. 2006 (PMID:16477007; full text read on PMC, see rocR-notes.md):
   a PA3311 insertion formed a pellicle (hyperbiofilm), and the lysate PDE assay gave
   no detectable activity for PA3311 ("PA3311 AGDEF EAL — —"). The authors note that

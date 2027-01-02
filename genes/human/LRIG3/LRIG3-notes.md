@@ -60,12 +60,12 @@ The GO:0005515 screen row moved from MARK_AS_OVER_ANNOTATED to REMOVE under the
 protein-binding policy; the targeted PMID:23723069 row keeps its MODIFY.
 
 BMP signalling added as a NEW row on GO:0030513: LRIG3 rescues the LRIG-null BMP defect
-[PMID:33469151 "expression of LRIG1 or LRIG3 but not by expression of LRIG2"] and, unlike
+[source: PMID:33469151 "expression of LRIG1 or LRIG3 but not by expression of LRIG2"] and, unlike
 LRIG1, enhances GDF7 signalling
-[PMID:37603563 "LRIG3 enhanced the Id1 response at both low and high GDF7 concentrations"],
+[source: PMID:37603563 "LRIG3 enhanced the Id1 response at both low and high GDF7 concentrations"],
 the clearest sign difference between the paralogs. PMID:42674110 added: conditional mouse
 genetics shows LRIG3 opposing LRIG1 on EGFR in intestinal epithelium
-[PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"], which is
+[source: PMID:42674110 "LRIG3 and LRIG1 oppose one another to balance EGFR signaling"], which is
 stronger support for the receptor-regulator core function than the abstract-only
 PMID:23723069 it previously rested on.
 

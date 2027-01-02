@@ -48,7 +48,7 @@
 Deep research providers were unavailable; the existing `mcrA-falcon-research.md`
 was left untouched. It contains an organism-level error: it says M. acetivorans
 uses hydrogenotrophic methanogenesis, but the species description says
-[PMID:16346552 "Sodium acetate, methanol, methylamine, dimethylamine, and trimethylamine were substrates for growth and methanogenesis; H(2)-CO(2) (80:20) and sodium formate were not."].
+[source: PMID:16346552 "Sodium acetate, methanol, methylamine, dimethylamine, and trimethylamine were substrates for growth and methanogenesis; H(2)-CO(2) (80:20) and sodium formate were not."].
 It is cited in the review only for the complex statement.
 
 ### GOA refresh
@@ -63,23 +63,23 @@ with `retired: true` (a source change, not a biological REMOVE), with corrected 
 
 ### Physiology
 - Methanogenic substrates: acetate, methanol, methylamines; not H2/CO2 (PMID:16346552 above).
-- CO: [PMID:15550538 "Methane formation surpassed acetate/formate formation only when the cultures entered stationary growth phase"];
+- CO: [source: PMID:15550538 "Methane formation surpassed acetate/formate formation only when the cultures entered stationary growth phase"];
   the abstract describes M. acetivorans as "a metabolically versatile methanogen devoid of significant hydrogen metabolism".
-- Lab growth substrates in the structural study: [PMID:37307484 "strains were routinely maintained in 10 mL of high salt (HS) media with either acetate (40 mM), methanol (125 mM), or trimethylamine (50 mM) as the sole carbon and energy source"].
+- Lab growth substrates in the structural study: [source: PMID:37307484 "strains were routinely maintained in 10 mL of high salt (HS) media with either acetate (40 mM), methanol (125 mM), or trimethylamine (50 mM) as the sole carbon and energy source"].
 - Hence GO:0015948 methanogenesis (generic) is kept. GO children exist only for CO2
   (GO:0019386), acetate (GO:0019385) and methanol (GO:0019387) routes (QuickGO children
   query); methylamine and CO routes have no term, so narrowing would drop routes. This
   differs deliberately from METTH mcrA, an obligate hydrogenotroph narrowed to GO:0019386.
 
 ### Structure / cofactor (M. acetivorans MCR, cryo-EM, PDB 8GF5/8GF6)
-- [PMID:37307484 "MCR is a C2-symmetric heterohexamer defined by α2β2γ2 subunit stoichiometry"]
-- [PMID:37307484 "Strong density is present throughout the entire active-site cavity, allowing for unambiguous identification of CoM, CoB, and F430 as well as the loop containing Glnα161."]
-- [PMID:37307484 "Notably, Glnα161 has shifted ~7 Å away from the active-site cavity, consistent with a lack of F430."]
+- [source: PMID:37307484 "MCR is a C2-symmetric heterohexamer defined by α2β2γ2 subunit stoichiometry"]
+- [source: PMID:37307484 "Strong density is present throughout the entire active-site cavity, allowing for unambiguous identification of CoM, CoB, and F430 as well as the loop containing Glnα161."]
+- [source: PMID:37307484 "Notably, Glnα161 has shifted ~7 Å away from the active-site cavity, consistent with a lack of F430."]
 - ChEBI: coenzyme F430 (CHEBI:28265) is_a nickel tetrapyrrole / tetrapyrrole (OLS ancestors).
   GO:0046906 tetrapyrrole binding has children heme, chlorophyll, cobalamin binding; no F430 term.
 
 ### PTM
-- [PMID:29743535 "In our study, the missing methylation of Arg285 in MCR of Mko4551 led to impaired growth at elevated temperatures and under oxidative stress, although neither the coenzyme F430 content nor the cellular MCR concentration were significantly affected by the missing methyl group."]
+- [source: PMID:29743535 "In our study, the missing methylation of Arg285 in MCR of Mko4551 led to impaired growth at elevated temperatures and under oxidative stress, although neither the coenzyme F430 content nor the cellular MCR concentration were significantly affected by the missing methyl group."]
   This paper is about the MA4551 methyltransferase; it does not assay MCR catalysis, so
   its earlier use as support for GO:0050524 was a miscitation.
 

@@ -16,12 +16,12 @@
 
 - Transfers galactose from UDP-alpha-D-galactose in beta(1->4) linkage to non-reducing
   terminal GlcNAc of complex N-glycans and glycolipids, forming Galbeta1-4GlcNAc
-  (type-2 N-acetyllactosamine, LacNAc). [UniProt P15291 FUNCTION; PMID:16157350 "beta-1,4-Galactosyltransferase-I (beta4Gal-T1) transfers galactose from UDP-galactose to N-acetylglucosamine (GlcNAc) residues of the branched N-linked oligosaccharide chains of glycoproteins"]
+  (type-2 N-acetyllactosamine, LacNAc). [source: PMID:16157350 "beta-1,4-Galactosyltransferase-I (beta4Gal-T1) transfers galactose from UDP-galactose to N-acetylglucosamine (GlcNAc) residues of the branched N-linked oligosaccharide chains of glycoproteins"] (UniProt P15291 FUNCTION)
 - Branch specificity: prefers the 1,2-1,6-arm GlcNAc of biantennary N-glycans
-  (~10-fold lower Km than the 1,3-arm). [PMID:16157350 "the K(m) of 1,2-1,6-arm is approximately tenfold lower than for 1,2-1,3-arm and 1,4-1,3-arm"]
+  (~10-fold lower Km than the 1,3-arm). [source: PMID:16157350 "the K(m) of 1,2-1,6-arm is approximately tenfold lower than for 1,2-1,3-arm and 1,4-1,3-arm"]
 - Mn2+ is a required cofactor (crystallized with Mn2+ and GlcNAc/UDP). [UniProt CC COFACTOR; PMID:16157350]
 - Catalytic/substrate-binding residues mapped by mutagenesis: Tyr284, Tyr309, Trp310
-  critical for GlcNAc binding; Tyr309 also in UDP-Gal binding. [PMID:2120039 "Tyr284, Tyr309 and Trp310 are critically involved in the N-acetyglucosamine binding and Tyr309 is involved in UDP-galactose binding as well"]
+  critical for GlcNAc binding; Tyr309 also in UDP-Gal binding. [source: PMID:2120039 "Tyr284, Tyr309 and Trp310 are critically involved in the N-acetyglucosamine binding and Tyr309 is involved in UDP-galactose binding as well"]
 - Galactosylates IgG Fc N-glycans (Asn297), a prerequisite for downstream sialylation;
   used widely as a glyco-engineering tool. [PMID:27872474; PMID:29133956; PMID:37632720; PMID:38321209 — all EXP/IDA for beta-1,4-GalT activity in GOA]
 
@@ -29,7 +29,7 @@
 
 - With LALBA/alpha-lactalbumin forms the lactose synthase complex (1:1). alpha-LA
   promotes glucose binding to beta4Gal-T1, switching acceptor specificity from GlcNAc
-  to glucose so the complex makes lactose (Galbeta1-4Glc). [PMID:11419947 "The lactose synthase (LS) enzyme is a 1:1 complex of a catalytic component, beta1,4-galactosyltransferse (beta4Gal-T1) and a regulatory component, alpha-lactalbumin (LA)... LA promotes the binding of glucose (Glc) to beta4Gal-T1, thereby altering its sugar acceptor specificity from N-acetylglucosamine (GlcNAc) to glucose, which enables LS to synthesize lactose"]
+  to glucose so the complex makes lactose (Galbeta1-4Glc). [source: PMID:11419947 "The lactose synthase (LS) enzyme is a 1:1 complex of a catalytic component, beta1,4-galactosyltransferse (beta4Gal-T1) and a regulatory component, alpha-lactalbumin (LA)... LA promotes the binding of glucose (Glc) to beta4Gal-T1, thereby altering its sugar acceptor specificity from N-acetylglucosamine (GlcNAc) to glucose, which enables LS to synthesize lactose"]
 - Conformational change (residues ~345-365, His347 metal coordination, hydrophobic
   N-acetyl pocket Arg359/Phe360/Ile363) underlies the acceptor switch. [PMID:11419947]
 - This is a CORE, evolutionarily selected function in lactating mammary gland — not a
@@ -38,9 +38,9 @@
 ## Localization
 
 - Resident enzyme of the trans-Golgi cisternae (codistributes with TPPase in trans
-  Golgi). [PMID:6121819 "Label by gold particles was limited to two to three trans cisternae of the Golgi apparatus"]
+  Golgi). [source: PMID:6121819 "Label by gold particles was limited to two to three trans cisternae of the Golgi apparatus"]
 - Golgi retention via the transmembrane domain; homodimerizes (Cys29/His32 dependent)
-  and associates with alpha/beta-tubulin. [PMID:7744867 "beta-1,4-galactosyltransferase (GT) forms homodimers and large oligomers in vivo... large aggregates of GT are associated with alpha- and beta-tubulins"]
+  and associates with alpha/beta-tubulin. [source: PMID:7744867 "beta-1,4-galactosyltransferase (GT) forms homodimers and large oligomers in vivo... large aggregates of GT are associated with alpha- and beta-tubulins"]
 - HPA IDA + Ensembl/Reactome all place it in Golgi/Golgi membrane. CORE location = Golgi
   apparatus / Golgi membrane / Golgi trans cisterna.
 
@@ -48,15 +48,15 @@
 
 - A long isoform with a 13-aa N-terminal cytoplasmic extension (alternative initiation)
   is preferentially targeted to the plasma membrane; the short isoform is the Golgi
-  form. [PMID:1714903 "the longer GalTase protein, containing this unique 13-amino acid peptide, is preferentially targeted to the plasma membrane, and the shorter GalTase protein resides primarily within the Golgi compartment"]
+  form. [source: PMID:1714903 "the longer GalTase protein, containing this unique 13-amino acid peptide, is preferentially targeted to the plasma membrane, and the shorter GalTase protein resides primarily within the Golgi compartment"]
 - Cell-surface GalT proposed as a cell-cell/cell-matrix recognition molecule and ZP3
   sperm receptor; this is the LONG isoform (P15291-1) and is a secondary/specialized
   role (UniProt FUNCTION [Isoform Long], By similarity to mouse P15535). Treat as
   non-core.
 - ecto-GalT on enterocyte brush border / basolateral membrane / desmosome / external
-  side of PM. [PMID:3917437 "Antigenic sites... were found at the plasma membrane of absorptive enterocytes with the most intense labeling appearing along the brush border membrane... a role in adhesion appears possible on the basolateral plasma membrane"] — surface pool, non-core; "desmosome" is incidental immuno-EM localization.
+  side of PM. [source: PMID:3917437 "Antigenic sites... were found at the plasma membrane of absorptive enterocytes with the most intense labeling appearing along the brush border membrane... a role in adhesion appears possible on the basolateral plasma membrane"] — surface pool, non-core; "desmosome" is incidental immuno-EM localization.
 - Soluble/secreted GalT in milk, amniotic fluid, ascites (proteolytic shedding of the
-  catalytic domain) retains activity. [PMID:33805 "UDP-galactose: N-acetylglucosamine galactosyltransferase was isolated from pooled human milk, pooled amniotic fluid and from two different individual samples of malignant ascites"] Explains extracellular-region/exosome CC annotations. The processed secreted form is catalytically active (UniProt) but the dominant physiological state is Golgi-resident — secreted/exosome locations are non-core.
+  catalytic domain) retains activity. [source: PMID:33805 "UDP-galactose: N-acetylglucosamine galactosyltransferase was isolated from pooled human milk, pooled amniotic fluid and from two different individual samples of malignant ascites"] Explains extracellular-region/exosome CC annotations. The processed secreted form is catalytically active (UniProt) but the dominant physiological state is Golgi-resident — secreted/exosome locations are non-core.
 
 ## Disease
 
@@ -65,7 +65,7 @@
   not in GOA annotation set]
 - Amish missense p.Asn352Ser reduces GalT activity ~50%, lowers LDL-C and fibrinogen,
   reduces coronary artery disease risk, via reduced galactosylation/sialylation of
-  ApoB100, fibrinogen, IgG, transferrin. [PMID:34855475 "The mutant protein had 50% lower galactosyltransferase activity compared with the wild-type protein. N-linked glycan profiling of human serum found serine 352 allele to be associated with decreased galactosylation and sialylation of apolipoprotein B100, fibrinogen, immunoglobulin G, and transferrin"] This is the basis for the IMP "positive regulation of circulating fibrinogen levels" and "lipid metabolic process" annotations — these are downstream physiological/disease consequences of the core galactosyltransferase activity, NOT direct dedicated B4GALT1 processes. Treat as non-core / over-annotation.
+  ApoB100, fibrinogen, IgG, transferrin. [source: PMID:34855475 "The mutant protein had 50% lower galactosyltransferase activity compared with the wild-type protein. N-linked glycan profiling of human serum found serine 352 allele to be associated with decreased galactosylation and sialylation of apolipoprotein B100, fibrinogen, immunoglobulin G, and transferrin"] This is the basis for the IMP "positive regulation of circulating fibrinogen levels" and "lipid metabolic process" annotations — these are downstream physiological/disease consequences of the core galactosyltransferase activity, NOT direct dedicated B4GALT1 processes. Treat as non-core / over-annotation.
 
 ## Annotation strategy summary
 
@@ -230,3 +230,16 @@ Row 71 now states the lateral-membrane/interdigitation localization directly sup
 For row 29, selected Results and Methods of the already cached full text of PMID 38321209 were read. The authors used a human GalT catalytic construct with an N-terminal deletion of 128 residues, expressed as an MBP/AviTag fusion and immobilized after biotinylation. The Results describe a free-GlcNAc activity reaction confirmed by MALDI-TOF MS/MS. The construct paragraph and the immobilized-enzyme activity method were also inspected. The latter repeats GlcNAc at two concentrations, so no concentration-specific inference is made. No supplementary sequences, raw spectra or images were inspected. This provides an additional experimental anchor for the accepted catalytic activity without claiming a new reading of the complete PMID 16157350 paper. Its original EXP attribution is retained, and its cached abstract remains bounded to the N-glycan acceptors it actually describes. PMID 33805 remains independent human-enzyme corroboration.
 
 Only the summaries of rows 29 and 71 and the additional support entry on row 29 change. Every prior excerpt, all 76 source annotation objects and actions, the three core functions, two alternative products, reference findings and the one proposed term are preserved. Quotation totals remain within the existing per-source limit; no other anchor is shortened or displaced. No source file was changed or newly fetched.
+
+
+## 2027-01-01 — Batch 97 (`PANTHER:PTHR19300`) Upgrade to `COMPLETE`
+
+- **Family & Active-Site Coordinates (`PANTHER:PTHR19300:SF5`)**:
+  - In `PANTHER 19.0`, human `B4GALT1` (`UniProtKB:P15291`, SV 5, 398 aa, `PTN002499590`) sits in subfamily `PTHR19300:SF5` and serves as a direct experimental PAINT seed at family root `PTN001061236` (`GO:0005794`) and vertebrate clade `PTN002712056` (`GO:0003831`, `GO:0006487`) [source: file:human/B4GALT1/B4GALT1-phylo.yaml "B4GALT1 is itself a seed: its own experimental annotation is among the evidence for the node."].
+  - Non-circular alignment verification (`PTHR19300-bioinformatics/survey.tsv`) confirms the 1-based canonical coordinates on `P15291` (SV 5): luminal disulfides `Cys130-Cys172` and `Cys243-Cys262`, metal-coordinating `Asp248-Val249-Asp250` (`DXD`), donor-sugar pocket gatekeeper **`Tyr285`** (orthologous to bovine `P08037` `Tyr289`, whose phenolic hydroxyl sterically excludes the C2 *N*-acetyl group of `UDP-GalNAc`), catalytic loop `Trp310`/`Glu313`/`Asp314`/`Asp315`, and Mn2+ ligand `His343`.
+  - Within `PTHR19300`, physiological lactose synthase activity (`GO:0004461` / `GO:0005989`) via 1:1 complexation with alpha-lactalbumin (`LALBA`) in lactating mammary gland is unique to mammalian `SF5` (`B4GALT1`); paralogous `B4GALT2` (`SF32`) and `B4GALT4` (`SF9`) show only weak in vitro alpha-lactalbumin-stimulated glucose transfer without mammary expression or physiological milk-lactose synthesis.
+- **Upgrade Changes for `status: COMPLETE`**:
+  - Added verbatim supporting quotes on the five `ACCEPT` rows previously lacking `supported_by` (`PMID:29133956`, `PMID:37632720`, `PMID:38321209`, `PMID:27872474`, `PMID:10900002`) and on the three `IBA` rows (`B4GALT1-phylo.yaml`, `B4GALT1-deep-research-affinage.md`, `B4GALT1-deep-research-falcon.md`).
+  - Updated the two `InterPro:IPR003859` `IEA` (`GO_REF:0000002`) rows (`GO:0005975` `# 10` and `GO:0016757` `# 12`) from `MODIFY` to `TOO_GENERAL` in accordance with the 2026-11-14 maintainer ruling (the GT7 family signature stops at generic glycosyltransferase/carbohydrate-metabolic scope while specific descendants are already accepted on `B4GALT1`).
+- **Affinage Deep-Research Audit (`B4GALT1-deep-research-affinage.md`)**:
+  - Preserved `B4GALT1-deep-research-falcon.md` and `B4GALT1-deep-research-affinage.md` verbatim. Audited `B4GALT1-deep-research-affinage.md` in `references` (`correctness: DISPUTED`) with `AFFINAGE` `source_defects` for `GO:0140096` (`catalytic activity, acting on a protein` -> `REPOINT` to `GO:0003831`) on `molecular_activity` and omission of `LALBA` (`HGNC:6494`) / the lactose synthase complex on `partners`.

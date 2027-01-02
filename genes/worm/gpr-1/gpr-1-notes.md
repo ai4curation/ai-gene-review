@@ -7,8 +7,7 @@
 - All functional data are for GPR-1/2 jointly (near-identical paralogs; RNAi/antibodies
   cross-react). I treat GPR-1/2 statements as applying to gpr-1, as WormBase curators do.
 - PMID:16247027 (Audhya 2005, CAR-1/CGH-1) only uses gpr-1/2(RNAi) as a tool to abolish
-  pulling forces [PMID:16247027 "GPR-1 and GPR-2, which are required for the production of
-  astral pulling forces"]. Low relevance; corroborates the pulling-force role.
+  pulling forces [source: PMID:16247027 "GPR-1 and GPR-2, which are required for the production of astral pulling forces"]. Low relevance; corroborates the pulling-force role.
 - Core: GoLoco GDI for GOA-1/GPA-16 (IDA x2 plus PMID:12814548), cortical Galpha-GPR-LIN-5
   force generator positioning the mitotic spindle.
 - Protein binding rows (LIN-5, GPA-16, KXD-1 Y2H) removed per policy; Galpha binding is

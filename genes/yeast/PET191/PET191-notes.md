@@ -24,11 +24,7 @@
   whose motif cysteines support function and disulfide-linked incorporation into
   a large inner-membrane-associated oligomeric complex. Its abstract also
   reported Mia40-independent import, but that import model is now disputed:
-  [PMID:22984289 "We tested the protein levels of Cox12 and Pet191 in wild-type
-  and mia40–3 mitochondria by immunoblotting and found a significant reduction
-  of both proteins in the mutant mitochondria relative to the wild-type (Fig.
-  5A). The levels of other mitochondrial proteins that are MIA-independent
-  remained unchanged (Fig. 5A)."]
+  [source: PMID:22984289 "We tested the protein levels of Cox12 and Pet191 in wild-type and mia40–3 mitochondria by immunoblotting and found a significant reduction of both proteins in the mutant mitochondria relative to the wild-type (Fig. 5A). The levels of other mitochondrial proteins that are MIA-independent remained unchanged (Fig. 5A)."]
 - PMID:22984289 supports the mitochondrial intermembrane-space localization by
   Bax-release IMS proteomics and Pet191-specific protease protection.
 - PMID:16823961 and PMID:24769239 are high-throughput mitochondrial proteome
@@ -39,8 +35,5 @@
 - The only recent PubMed hit for PET191/COA5 in the cytochrome c oxidase
   literature is the 2025 human COA5 complexome study, PMID:39779219. It supports
   an early complex IV assembly role for human COA5, especially around MTCO2
-  biogenesis and incorporation: [PMID:39779219 "Mitochondrial complexome
-  profiling pinpointed a role of COA5 in early CIV assembly, more specifically,
-  its involvement in the stage between MTCO1 maturation and the incorporation of
-  MTCO2"]. This is consistent with, rather than corrective of, the yeast PAINT
+  biogenesis and incorporation: [source: PMID:39779219 "Mitochondrial complexome profiling pinpointed a role of COA5 in early CIV assembly, more specifically, its involvement in the stage between MTCO1 maturation and the incorporation of MTCO2"]. This is consistent with, rather than corrective of, the yeast PAINT
   transfer.

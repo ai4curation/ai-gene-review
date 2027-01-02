@@ -20,39 +20,24 @@ and the thesis repository could not be fetched.
 ### Function in P. aeruginosa
 
 - Inner-membrane Mg2+ transporter and virulence modulator
-  [PMID:24722909 "We previously found that the inner-membrane protein MgtE can
-  function both as a magnesium transporter and a virulence modulator"].
+  [source: PMID:24722909 "We previously found that the inner-membrane protein MgtE can function both as a magnesium transporter and a virulence modulator"].
 - Transport and cytotoxicity regulation were both demonstrated, and
   Mg2+-binding sites in the connecting helix were required for coupling them
-  [PMID:24722909 "We demonstrated both magnesium transport and
-  cytotoxicity-regulating functions, and showed that magnesium-binding sites in
-  the connecting helix region of MgtE are vital in coupling these two
-  functions."]. The sites were identified from a homology model built on the
-  T. thermophilus crystal structure [PMID:24722909 "Our in silico analysis
-  demonstrated the structural similarity of P. aeruginosa MgtE to that of the
-  crystal structure of MgtE in Thermus thermophilus."]. As far as the abstract
+  [source: PMID:24722909 "We demonstrated both magnesium transport and cytotoxicity-regulating functions, and showed that magnesium-binding sites in the connecting helix region of MgtE are vital in coupling these two functions."]. The sites were identified from a homology model built on the
+  T. thermophilus crystal structure [source: PMID:24722909 "Our in silico analysis demonstrated the structural similarity of P. aeruginosa MgtE to that of the crystal structure of MgtE in Thermus thermophilus."]. As far as the abstract
   shows, no direct Mg2+-binding assay was done.
 - mgtE mutation raises T3SS transcription and cytotoxicity; transport-defective
-  variants still complement the cytotoxicity phenotype [PMID:20028803
-  "Furthermore, mgtE variants that were defective for magnesium transport could
-  still complement the cytotoxicity effect."].
+  variants still complement the cytotoxicity phenotype [source: PMID:20028803 "Furthermore, mgtE variants that were defective for magnesium transport could still complement the cytotoxicity effect."].
 - Mechanism of T3SS inhibition: mgtE expression acts through GacAS to raise
-  rsmY/rsmZ and inhibit exsA translation [PMID:28847924 "We now demonstrate
-  that mgtE expression acts through the GacAS two-component system to activate
-  rsmY and rsmZ transcription."]. This is regulatory output, probably indirect;
+  rsmY/rsmZ and inhibit exsA translation [source: PMID:28847924 "We now demonstrate that mgtE expression acts through the GacAS two-component system to activate rsmY and rsmZ transcription."]. This is regulatory output, probably indirect;
   no GO process for it is proposed here.
-- mgtE is not essential and is induced by low Mg2+ [PMID:24722909
-  "Furthermore, limiting magnesium environments stimulated mgtE transcriptional
-  responses."].
+- mgtE is not essential and is induced by low Mg2+ [source: PMID:24722909 "Furthermore, limiting magnesium environments stimulated mgtE transcriptional responses."].
 
 ### Family reference: T. thermophilus MgtE (Q5SMG8)
 
 - Homodimer; Mg2+ in the pore at Asp432 and at cytosolic sensor sites
-  [PMID:17700703 "A solvent-accessible pore nearly traverses the transmembrane
-  domains, with one potential Mg2+ bound to the conserved Asp 432 within the
-  pore."].
-- Mg2+-selective channel gated by cytosolic Mg2+ [PMID:19798051 "Here, we
-  showed that MgtE is a highly Mg(2+)-selective channel gated by Mg(2+)"].
+  [source: PMID:17700703 "A solvent-accessible pore nearly traverses the transmembrane domains, with one potential Mg2+ bound to the conserved Asp 432 within the pore."].
+- Mg2+-selective channel gated by cytosolic Mg2+ [source: PMID:19798051 "Here, we showed that MgtE is a highly Mg(2+)-selective channel gated by Mg(2+)"].
 - Mg2+-binding residues mapped onto PA0913: 8 of 15 positions identical
   (including pore Asp -> Asp466) and 2 conservative
   [file:PSEAE/mgtE/mgtE-bioinformatics/RESULTS.md].

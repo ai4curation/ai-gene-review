@@ -8,30 +8,21 @@ Locus PA2809; cognate sensor kinase CopS is PA2810.
 - CopR is the response regulator of the copper-responsive CopR-CopS
   two-component system, and it is a new negative regulator of the porin gene
   oprD, linking copper, zinc and imipenem resistance
-  [PMID:17449606 "This study shows that CopR is a new negative regulator of OprD
-  porin and that it links Zn, Cu, and imipenem resistances by interacting with the
-  CzcRS TCS."].
+  [source: PMID:17449606 "This study shows that CopR is a new negative regulator of OprD porin and that it links Zn, Cu, and imipenem resistances by interacting with the CzcRS TCS."].
 - Overproduction of CopR in PAO1-derived PT5 and in a czcRS deletion strain
   lowers oprD mRNA, abolishes OprD protein, and raises czcC and czcR-czcS
   transcription
-  [PMID:17449606 "Altogether these results show that the CopR regulator, like CzcR,
-  negatively regulates oprD and positively regulates the czcCBA operon (Fig. 5 )."].
+  [source: PMID:17449606 "Altogether these results show that the CopR regulator, like CzcR, negatively regulates oprD and positively regulates the czcCBA operon (Fig. 5 )."].
   So the same paper supports both a negative and a positive transcriptional role.
 - Direct promoter binding was not demonstrated in that work; it is inferred
   from the *P. syringae* CopR cop box
-  [PMID:17449606 "It is therefore very likely that the P. aeruginosa CopR regulator
-  binds to this cop box, thus activating the transcription of the czcR - czcS genes
-  which led to that of the czcCBA operon (Fig. 2A and 5 )."].
+  [source: PMID:17449606 "It is therefore very likely that the P. aeruginosa CopR regulator binds to this cop box, thus activating the transcription of the czcR - czcS genes which led to that of the czcCBA operon (Fig. 2A and 5 )."].
 - Later work confirms a CopRS regulon that is induced by external Cu2+ and that
   is constitutively on when CopS is absent, consistent with CopS controlling the
   phosphorylation state of CopR
-  [PMID:33361129 "In contrast, the ΔcopS mutant strain showed a constitutive
-  activation of all the genes of the CopRS regulon, even in the absence of the Cu2+
-  stimulus."], [PMID:33361129 "However, in the absence of Cu, CopS shuts down the
-  transcriptional response to Cu+, likely dephosphorylating CopR."].
+  [source: PMID:33361129 "In contrast, the ΔcopS mutant strain showed a constitutive activation of all the genes of the CopRS regulon, even in the absence of the Cu2+ stimulus."], [source: PMID:33361129 "However, in the absence of Cu, CopS shuts down the transcriptional response to Cu+, likely dephosphorylating CopR."].
 - CopR is 55% identical to CzcR, the zinc-responsive regulator
-  [PMID:17449606 "CopR was found to display 73% similarity and 55% identity with the
-  CzcR regulator, as determined by pairwise sequence alignment."].
+  [source: PMID:17449606 "CopR was found to display 73% similarity and 55% identity with the CzcR regulator, as determined by pairwise sequence alignment."].
 
 ## Literature search
 

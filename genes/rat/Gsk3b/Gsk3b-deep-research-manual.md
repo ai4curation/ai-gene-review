@@ -10,44 +10,33 @@ noted, because the GO curators read the full text.
 
 - Rat GSK-3beta was cloned from rat brain cDNA as one of two GSK-3 genes; the beta
   form encodes a ~47 kDa protein 85% identical to GSK-3alpha and both clones are
-  active kinases [PMID:2164470 "Both alpha and beta clones exhibit kinase activity
-  when expressed in COS-1 cells"; "the products of distinct genes"].
+  active kinases [source: PMID:2164470 "Both alpha and beta clones exhibit kinase activity when expressed in COS-1 cells"] [source: PMID:2164470 "the products of distinct genes"].
 - Recombinant rat GSK-3beta was expressed in insect cells via baculovirus and
   purified for characterisation, establishing it as the mammalian homologue of
-  Drosophila zw3/shaggy [PMID:1346104, abstract only, "we have expressed this
-  protein in insect cells using recombinant baculovirus"].
+  Drosophila zw3/shaggy [source: PMID:1346104 "we have expressed this protein in insect cells using recombinant baculovirus"] (abstract only).
 - UniProt: constitutively active Ser/Thr protein kinase, most substrates require
   priming phosphorylation; activated by Tyr-216 phosphorylation and inhibited by
-  Ser-9 phosphorylation [file:rat/Gsk3b/Gsk3b-uniprot.txt "Constitutively active
-  protein kinase"; "Requires primed phosphorylation of the majority of its
-  substrates"]. Kinase domain 56-340, proton acceptor Asp181, ATP-binding Lys85
+  Ser-9 phosphorylation [source: file:rat/Gsk3b/Gsk3b-uniprot.txt "Constitutively active protein kinase"] [source: file:rat/Gsk3b/Gsk3b-uniprot.txt "Requires primed phosphorylation of the majority of its substrates"]. Kinase domain 56-340, proton acceptor Asp181, ATP-binding Lys85
   (FT lines, PROSITE-ProRule PRU00159).
 
 ## Upstream inhibitory kinases (Ser-9)
 
-- PKB/Akt inactivates GSK3 downstream of insulin and PI3K [PMID:8524413, abstract
-  only, "it is the product of the proto-oncogene protein kinase B (PKB, also known
-  as Akt/RAC)"].
+- PKB/Akt inactivates GSK3 downstream of insulin and PI3K [source: PMID:8524413 "it is the product of the proto-oncogene protein kinase B (PKB, also known as Akt/RAC)"] (abstract only).
 - PKA phosphorylates Ser-9 of GSK-3beta and physically associates with it
-  [PMID:11035810, abstract only, "Protein kinase A physically associates with,
-  phosphorylates, and inactivates both isoforms of GSK-3"].
+  [source: PMID:11035810 "Protein kinase A physically associates with, phosphorylates, and inactivates both isoforms of GSK-3"] (abstract only).
 - In rat soleus muscle adrenaline (via PKA) and insulin (via PKB) increase Ser-9
   phosphorylation of GSK-3beta [PMID:16934435, abstract only].
 - CaMKII associates with and phosphorylates GSK-3alpha/beta during depolarisation
-  to promote neuronal survival [PMID:20841359, abstract only, "CaMKII associated
-  with and phosphorylated GSK-3alpha/beta"].
+  to promote neuronal survival [source: PMID:20841359 "CaMKII associated with and phosphorylated GSK-3alpha/beta"] (abstract only).
 - In osteoblastic UMR-106 cells and primary mouse osteoblasts, dynamic strain
   activates IGF-IR/PI3K/AKT, which inhibits GSK-3beta and activates beta-catenin
-  independently of Wnt/LRP5 [PMID:20042609, full text read, "AKT in turn generates
-  inhibitory phosphorylation of GSK-3β resulting in activation of β-catenin and
-  stimulation of Lef/TCF-mediated transcription"].
+  independently of Wnt/LRP5 [source: PMID:20042609 "AKT in turn generates inhibitory phosphorylation of GSK-3β resulting in activation of β-catenin and stimulation of Lef/TCF-mediated transcription"] (full text read).
 
 ## Wnt / beta-catenin destruction complex
 
 - Rat Axin was isolated as a GSK-3beta-interacting protein; it binds GSK-3beta and
   beta-catenin at distinct sites, forms a ternary complex and promotes
-  GSK-3beta-dependent phosphorylation of beta-catenin [PMID:9482734, abstract only,
-  "rAxin promoted GSK-3beta-dependent phosphorylation of beta-catenin"].
+  GSK-3beta-dependent phosphorylation of beta-catenin [source: PMID:9482734 "rAxin promoted GSK-3beta-dependent phosphorylation of beta-catenin"] (abstract only).
 - FWD1/beta-TrCP forms a complex with beta-catenin, Axin, GSK-3beta and APC and
   mediates ubiquitination after GSK-3beta/Axin phosphorylation [PMID:10228155,
   abstract only].
@@ -58,8 +47,7 @@ noted, because the GO curators read the full text.
 
 - Originally identified as tau protein kinase I; immunoelectron microscopy and
   fractionation of rat cerebellum place TPKI/GSK-3beta, but not GSK-3alpha, in
-  mitochondria [PMID:8576078, abstract only, "was present in mitochondria, but
-  GSK-3 alpha was not"]. Note that the GOA row citing this paper is to
+  mitochondria [source: PMID:8576078 "was present in mitochondria, but GSK-3 alpha was not"] (abstract only). Note that the GOA row citing this paper is to
   `microtubule`, not mitochondrion.
 - Apoptotic stimuli dephosphorylate Ser-9 and recruit GSK-3beta into neuronal
   lipid rafts, where inhibitors block tau phosphorylation [PMID:16735023, abstract
@@ -80,10 +68,9 @@ noted, because the GO curators read the full text.
   [PMID:17182785]; GSK-3/CRMP-2 couples activity to dendritic growth
   [PMID:23470087].
 - GSK3beta is required for NMDAR-dependent LTD and is inhibited after LTP
-  [PMID:17329210, abstract only, "GSK3beta inhibitors block the induction of LTD"].
+  [source: PMID:17329210 "GSK3beta inhibitors block the induction of LTD"] (abstract only).
 - GSK-3beta phosphorylates PSD-95 Thr-19, destabilising PSD-95 and enabling AMPA
-  receptor internalisation and LTD [PMID:23864697, full text, "PSD-95 ... is
-  phosphorylated on threonine-19 (T19) by GSK-3β"].
+  receptor internalisation and LTD [source: PMID:23864697 "PSD-95 ... is phosphorylated on threonine-19 (T19) by GSK-3β"] (full text).
 - In rat hippocampal cultures, GSK3 inhibition changes synapse density in an
   age-dependent way; the neuromuscular-junction experiments in the same paper are in
   Drosophila only [PMID:25764078, full text].

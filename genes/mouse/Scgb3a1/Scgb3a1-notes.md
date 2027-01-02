@@ -14,6 +14,5 @@ Paralog of Scgb3a2; secreted cytokine-like secretoglobin. Molecular activity sti
   only, no receptor/mechanism; ND remains honest).
 - GO:0005576 extracellular region (IBA, IEA, ISO, ISS) — ACCEPT all (secreted secretoglobin; UniProt Secreted).
 - GO:1901741 positive regulation of myoblast fusion (IBA + IMP PMID:23844157) — KEEP_AS_NON_CORE for both.
-  The IMP is a single C2C12 RNAi screen of 134 cytokines [PMID:23844157 "Our results have uncovered 29 cytokines
-  as strong candidates for novel myogenic regulators"]; the IBA is seeded by Scgb3a1's own IMP (MGI:1915912 in the
+  The IMP is a single C2C12 RNAi screen of 134 cytokines [source: PMID:23844157 "Our results have uncovered 29 cytokines as strong candidates for novel myogenic regulators"]; the IBA is seeded by Scgb3a1's own IMP (MGI:1915912 in the
   WITH list), so both are consistent and kept, but peripheral to the core airway/uterine secretory function.

@@ -10,9 +10,9 @@
 ## Synthesis
 WHY1 is a dual-located (chloroplast nucleoid + nucleus) Whirly ssDNA-binding tetramer.
 Plastid: binds ssDNA non-specifically and protects against microhomology-mediated
-rearrangements [PMID:20551348 "This pathway is negatively regulated by the single-stranded DNA (ssDNA) binding proteins from the Whirly family"].
+rearrangements [source: PMID:20551348 "This pathway is negatively regulated by the single-stranded DNA (ssDNA) binding proteins from the Whirly family"].
 Nucleus: telomeric ssDNA binding and negative regulation of telomerase
-[PMID:17217467 "AtWHY1 specifically binds the single-stranded plant telomeric DNA sequences, but not double-stranded telomeric DNA."];
+[source: PMID:17217467 "AtWHY1 specifically binds the single-stranded plant telomeric DNA sequences, but not double-stranded telomeric DNA."];
 promoter binding and repression (KP1, WRKY53, with HDA15).
 
 ## Decisions worth expert attention

@@ -5,12 +5,9 @@ Reviewer: claude-code, 2026-11-05. PseudoCAP tier-2 IBA-seed batch (ECF sigma fa
 ## Literature
 
 - PA4896 is one of five uncharacterised P. aeruginosa ECF sigma factors whose regulons
-  Llamas et al. defined by overexpression [PMID:18086184 "the ECF sigmas PA0149, PA1912,
-  PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have
-  been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"].
+  Llamas et al. defined by overexpression [source: PMID:18086184 "the ECF sigmas PA0149, PA1912, PA2050, PA2093 and PA4896 have been overexpressed and their target gene candidates have been identified using DNA microarray, proteomic analysis, and/or lacZ reporter construct"].
 - Each sigma drives one TonB-dependent transducer, and the regulated transport systems
-  are only putative [PMID:18086184 "although all these sigma factors seem to control
-  putative (metal) transport systems"]. A ligand is identified only for FemI (PA1912). No
+  are only putative [source: PMID:18086184 "although all these sigma factors seem to control putative (metal) transport systems"]. A ligand is identified only for FemI (PA1912). No
   ligand is reported for PA4896.
 - Abstract only: no PMC copy (PubMed ID conversion returned no PMCID). A Europe PMC search
   for "PA4896 AND aeruginosa" (2026-11-05, 15 hits) found only transcriptome and

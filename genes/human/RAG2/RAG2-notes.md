@@ -43,46 +43,46 @@ of human IDA/IMP rows below.
   which assays the **complex**, not a RAG2-specific activity:
   `GO:0003677` DNA binding / `GO:0004520` DNA endonuclease activity would be
   `contributes_to`-style assertions on the complex rather than on RAG2
-  [PMID:39560443 "We purified the first catalytically active recombinant human core RAG1-RAG2 complex and tested it in the presence of the co-factor human HMGB1 protein for the gel-based biochemical RAG DNA cleavage assay."].
+  [source: PMID:39560443 "We purified the first catalytically active recombinant human core RAG1-RAG2 complex and tested it in the presence of the co-factor human HMGB1 protein for the gel-based biochemical RAG DNA cleavage assay."].
   Curator note: RAG2 is not the catalytic subunit, so I would **not** add an
   endonuclease MF to RAG2 from this paper; it supports the complex (CC) instead.
 - `GO:0140002` histone H3K4me3 reader activity — **human evidence absent**.
   Structures and binding assays are mouse (see non-human section). The human
   link is indirect: patient mutations fall in the reading surface
-  [PMID:18033247 "a conserved tryptophan residue (W453) that constitutes a key structural component of the K4me3-binding surface and is essential for RAG2's recognition of H3K4me3 is mutated in patients with immunodeficiency syndromes."].
+  [source: PMID:18033247 "a conserved tryptophan residue (W453) that constitutes a key structural component of the K4me3-binding surface and is essential for RAG2's recognition of H3K4me3 is mutated in patients with immunodeficiency syndromes."].
 - `GO:0008270` zinc ion binding — no human experiment. A human SCID allele at a
   zinc-coordinating cysteine is reported, but the effect is **computational
   only**, so it is not IMP-grade evidence
-  [PMID:37573280 "the replacement of cysteine with serine at the zinc-binding domain diminished the domain's affinity to zinc ion, resulting in the loss of the mutant protein's ability to bind to the recombination signal sequence (RSS)"].
+  [source: PMID:37573280 "the replacement of cysteine with serine at the zinc-binding domain diminished the domain's affinity to zinc ion, resulting in the loss of the mutant protein's ability to bind to the recombination signal sequence (RSS)"].
 
 ### Biological process
 
 - `GO:0033151` V(D)J recombination — **strongest human claim; IMP (and IDA for
   the WT arm).** 41 naturally occurring human RAG2 variants plus wild type were
   scored in a cellular recombination assay
-  [PMID:29772310 "transduced with retroviruses encoding either wild-type or 41 naturally occurring RAG2 variants"],
-  [PMID:29772310 "The RAG2 variants showed a wide range of recombination activity."].
+  [source: PMID:29772310 "transduced with retroviruses encoding either wild-type or 41 naturally occurring RAG2 variants"],
+  [source: PMID:29772310 "The RAG2 variants showed a wide range of recombination activity."].
   Independently, patient compound-heterozygous RAG2 alleles were measured
-  directly: [PMID:18463379 "The mutations were associated with reduced function of RAG in vitro (3 to 30% of normal activity)."];
+  directly: [source: PMID:18463379 "The mutations were associated with reduced function of RAG in vitro (3 to 30% of normal activity)."];
   and the original human disease paper
-  [PMID:8810255 "This mutation resulted in a functional inability to form antigen receptors through genetic recombination and links a defect in one of the site-specific recombination systems to a human disease."].
+  [source: PMID:8810255 "This mutation resulted in a functional inability to form antigen receptors through genetic recombination and links a defect in one of the site-specific recombination systems to a human disease."].
   A further 182 clinically observed RAG missense alleles were functionally
   tested on a human RAG model
-  [PMID:37854700 "We functionally tested 182 clinically observed RAG missense mutations."].
+  [source: PMID:37854700 "We functionally tested 182 clinically observed RAG missense mutations."].
 - `GO:0033151` — **IDA, human protein, human-specific mechanism.** Human RAG2 is
   required to solubilise human RAG1 and activate recombination, and the
   requirement is species-matched
-  [PMID:34644584 "the human RAG1 aggregates in the nucleus in the absence of RAG2, exhibiting an extremely low V(D)J recombination activity"],
-  [PMID:34644584 "RAG2 from mouse and zebrafish could not disrupt the aggregation of human RAG1 as efficiently as human RAG2 did, indicating a species-specific regulatory mechanism for RAG1 by RAG2."].
+  [source: PMID:34644584 "the human RAG1 aggregates in the nucleus in the absence of RAG2, exhibiting an extremely low V(D)J recombination activity"],
+  [source: PMID:34644584 "RAG2 from mouse and zebrafish could not disrupt the aggregation of human RAG1 as efficiently as human RAG2 did, indicating a species-specific regulatory mechanism for RAG1 by RAG2."].
   This paper is also the best human `GO:0005515`-type interaction evidence
   (RAG1 binding with a functional readout) — IPI.
 - `GO:0033077` T cell differentiation in thymus — **IMP (human cells).** Repair
   of the endogenous *RAG2* locus in patient-derived cells restores human T-cell
-  development: [PMID:38096800 "V(D)J-recombinase activity was restored after gene correction of RAG2-SCID-derived HSPCs, resulting in the development of T-cell receptor (TCR) αβ and γδ CD3+ cells and single-positive CD4+ and CD8+ lymphocytes."];
+  development: [source: PMID:38096800 "V(D)J-recombinase activity was restored after gene correction of RAG2-SCID-derived HSPCs, resulting in the development of T-cell receptor (TCR) αβ and γδ CD3+ cells and single-positive CD4+ and CD8+ lymphocytes."];
   and in an artificial thymic organoid
-  [PMID:33650026 "gene editing rescues the progressive T cell differentiation potential of RAG2-deficient cells to normal levels, with generation of a diversified T cell repertoire"].
+  [source: PMID:33650026 "gene editing rescues the progressive T cell differentiation potential of RAG2-deficient cells to normal levels, with generation of a diversified T cell repertoire"].
 - `GO:0030183` B cell differentiation — **IMP (human cells).**
-  [PMID:38096800 "We confirmed the in vivo rescue of B-cell development with normal immunoglobulin M surface expression and a significant decrease in CD56bright natural killer cells."]
+  [source: PMID:38096800 "We confirmed the in vivo rescue of B-cell development with normal immunoglobulin M surface expression and a significant decrease in CD56bright natural killer cells."]
   Participation standard (CLAUDE.md): RAG2 itself performs a step of these
   processes (it is part of the nuclease that cuts the receptor loci), so
   `involved_in` is appropriate and these are not mere necessity annotations.
@@ -91,13 +91,13 @@ of human IDA/IMP rows below.
 
 - `GO:0097519` DNA recombinase complex — **part_of, IDA on human protein.** The
   human core RAG1–RAG2 complex has been purified and shown to be catalytically
-  active [PMID:39560443 "We purified the first catalytically active recombinant human core RAG1-RAG2 complex"].
+  active [source: PMID:39560443 "We purified the first catalytically active recombinant human core RAG1-RAG2 complex"].
 - `GO:0005634` nucleus — no dedicated human localisation paper found. Nuclear
   behaviour of human RAG1/RAG2 is shown incidentally in PMID:34644584 (human
   RAG1 aggregates "in the nucleus" and is dispersed by human RAG2) and a human
   RAG2 proximity-labelling interactome exists
-  [PMID:41601259 "we use TurboID-mediated proximity labelling to map the human RAG interactome"],
-  [PMID:41601259 "we identify 88 RAG1- and 146 RAG2-associated proteins, with only 23 shared proteins, indicating distinct sets of proximal proteins"].
+  [source: PMID:41601259 "we use TurboID-mediated proximity labelling to map the human RAG interactome"],
+  [source: PMID:41601259 "we identify 88 RAG1- and 146 RAG2-associated proteins, with only 23 shared proteins, indicating distinct sets of proximal proteins"].
   The TurboID list has no functional readout and should not be mined for GO
   interaction rows.
 
@@ -107,24 +107,24 @@ The ISS rows all project from mouse Rag2 (UniProtKB:P21784); rows 9 and 15
 project from rat (UniProtKB:G3V6K7).
 
 - `GO:0140002`, `GO:0003682` — mouse PHD structure and genome-wide binding:
-  [PMID:18033247 "The high-resolution crystal structure of the mouse RAG2 PHD finger bound to H3K4me3 reveals the molecular basis of H3K4me3-recognition by RAG2."];
-  [PMID:18025461 "We report here crystal structures of RAG2-PHD alone and complexed with five modified H3 peptides."];
-  [PMID:20398922 "RAG2 binds at thousands of sites in the genome containing histone 3 trimethylated at lysine 4."]
+  [source: PMID:18033247 "The high-resolution crystal structure of the mouse RAG2 PHD finger bound to H3K4me3 reveals the molecular basis of H3K4me3-recognition by RAG2."];
+  [source: PMID:18025461 "We report here crystal structures of RAG2-PHD alone and complexed with five modified H3 peptides."];
+  [source: PMID:20398922 "RAG2 binds at thousands of sites in the genome containing histone 3 trimethylated at lysine 4."]
 - Complex architecture (`GO:0097519`): mouse structures —
-  [PMID:25707801 "Here we report the crystal structure of the mouse RAG1-RAG2 complex at 3.2 Å resolution."];
-  [PMID:26548953 "We report cryo-electron microscopy structures of synaptic RAG complexes at up to 3.4 Å resolution, which reveal a closed conformation with base flipping and base-specific recognition of RSSs."]
+  [source: PMID:25707801 "Here we report the crystal structure of the mouse RAG1-RAG2 complex at 3.2 Å resolution."];
+  [source: PMID:26548953 "We report cryo-electron microscopy structures of synaptic RAG complexes at up to 3.4 Å resolution, which reveal a closed conformation with base flipping and base-specific recognition of RSSs."]
 - RAG2's own DNA-binding contribution (bears on row 2/4), mouse protein:
-  [PMID:11684024 "Five of these were deficient in binding of the RAG1-RAG2 complex to its cognate DNA target sequence while interacting normally with RAG1."]
+  [source: PMID:11684024 "Five of these were deficient in binding of the RAG1-RAG2 complex to its cognate DNA target sequence while interacting normally with RAG1."]
 - Zinc finger requirement, mouse knock-in:
-  [PMID:26692406 "Knock-in mice carrying a zinc finger mutation (C478Y) exhibit decreased V(D)J recombination efficiency and serious impairment in T/B-cell development due to RAG2 instability."]
+  [source: PMID:26692406 "Knock-in mice carrying a zinc finger mutation (C478Y) exhibit decreased V(D)J recombination efficiency and serious impairment in T/B-cell development due to RAG2 instability."]
 - Phosphoinositide binding: the only primary source traced is the NMR/PHD paper,
   and even there the lipid claim is a statement about the domain surface, not a
   quantified binding assay in the abstract
-  [PMID:15964836 "residues adjacent to an alpha-helix on the surface of the domain that participates in binding to the signaling molecules, phosphoinositides"].
+  [source: PMID:15964836 "residues adjacent to an alpha-helix on the surface of the domain that participates in binding to the signaling molecules, phosphoinositides"].
 - Genome-stability / post-cleavage-complex role of the C terminus (mouse):
-  [PMID:21368836 "Here we show that the RAG2 carboxy (C) terminus, although dispensable for recombination, is critical for maintaining genomic stability."]
+  [source: PMID:21368836 "Here we show that the RAG2 carboxy (C) terminus, although dispensable for recombination, is critical for maintaining genomic stability."]
 - Cell-cycle restriction (mouse/immature B line):
-  [PMID:8146183 "In an immature B-cell line and in normal thymocytes, RAG-2 protein accumulates preferentially in the G0/G1 phases of the cell cycle and declines by at least 20-fold before cells enter S phase."]
+  [source: PMID:8146183 "In an immature B-cell line and in normal thymocytes, RAG-2 protein accumulates preferentially in the G0/G1 phases of the cell cycle and declines by at least 20-fold before cells enter S phase."]
 
 ## Per-row quick verdicts (all 33 rows of `RAG2-goa.tsv`, in file order)
 

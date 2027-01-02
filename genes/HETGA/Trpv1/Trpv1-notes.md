@@ -2,7 +2,7 @@
 
 UniProt **G9DCX1** (TrEMBL, unreviewed), 840 aa, `PE 2: Evidence at transcript level`.
 Gene name from EMBL `AEV53346.1` / mRNA `JF912492`, submitted with
-[PMID:22174253 "The molecular basis of acid insensitivity in the African naked mole-rat."].
+"The molecular basis of acid insensitivity in the African naked mole-rat." (PMID:22174253).
 So this accession *is* the cDNA that Smith et al. cloned and characterised — the
 protein in this entry is the one the electrophysiology below was done on. That matters:
 unlike most naked-mole-rat GOA entries, the annotations here can be tied to a specific
@@ -24,29 +24,19 @@ where projections can only be left unchallenged.
 
 Park et al. set out expecting a broken channel and found the opposite:
 
-- [PMID:18232734 "We speculated that the reduced pain behavior in the naked mole-rat
-  could simply be explained by a lack of functional TRPV1 ion channels."]
-- [PMID:18232734 "In contrast, nociceptors do respond vigorously to capsaicin, and we
-  also show that sensory neurons express a transient receptor potential vanilloid
-  channel-1 ion channel that is capsaicin sensitive."]
+- [source: PMID:18232734 "We speculated that the reduced pain behavior in the naked mole-rat could simply be explained by a lack of functional TRPV1 ion channels."]
+- [source: PMID:18232734 "In contrast, nociceptors do respond vigorously to capsaicin, and we also show that sensory neurons express a transient receptor potential vanilloid channel-1 ion channel that is capsaicin sensitive."]
 - Fura-2 Ca²⁺ imaging on cultured naked-mole-rat DRG neurons
-  [PMID:18232734 "We thus used cultures of naked mole-rat DRG neurons and applied low
-  concentrations of capsaicin onto single cells and measured receptor activation using
-  fura-2"], with the result
-  [PMID:18232734 "The results of these experiments indicated that the incidence and
-  magnitude of the capsaicin responses to both low (10 nM) and high (2 μM) capsaicin
-  concentrations are equivalent to that found in the mouse"] and
-  [PMID:18232734 "No significant differences were observed in the proportion of
-  capsaicin-sensitive neurons between mouse and naked mole-rat."]
+  [source: PMID:18232734 "We thus used cultures of naked mole-rat DRG neurons and applied low concentrations of capsaicin onto single cells and measured receptor activation using fura-2"], with the result
+  [source: PMID:18232734 "The results of these experiments indicated that the incidence and magnitude of the capsaicin responses to both low (10 nM) and high (2 μM) capsaicin concentrations are equivalent to that found in the mouse"] and
+  [source: PMID:18232734 "No significant differences were observed in the proportion of capsaicin-sensitive neurons between mouse and naked mole-rat."]
 
 Independently reproduced in whole-cell voltage clamp fifteen years later:
-[PMID:40705105 "In the same recordings, TRPV1 function was assessed in voltage clamp
-configuration by applying 1 µM capsaicin"], and in Ca²⁺ imaging of NMR DRG neurons
-[PMID:20497578 "10% (n = 35/343) were activated by 1 μM capsaicin"].
+[source: PMID:40705105 "In the same recordings, TRPV1 function was assessed in voltage clamp configuration by applying 1 µM capsaicin"], and in Ca²⁺ imaging of NMR DRG neurons
+[source: PMID:20497578 "10% (n = 35/343) were activated by 1 μM capsaicin"].
 
 Skin-nerve recordings give the same answer at the fibre level
-[PMID:32206859 "Capsaicin robustly activates naked mole-rat polymodal C-fibers as
-determined by direct electrophysiological recordings"].
+[source: PMID:32206859 "Capsaicin robustly activates naked mole-rat polymodal C-fibers as determined by direct electrophysiological recordings"].
 
 ### 2. It is heat-gated, with a normal threshold (~44 °C)
 
@@ -54,34 +44,23 @@ The decisive experiment is heterologous expression of the cloned naked-mole-rat 
 in sensory neurons from *Trpv1*-null mice — i.e. the channel tested in isolation from
 naked-mole-rat cellular context:
 
-- [PMID:27732851 "Transfected Trpv1−/− sensory neurons had heat-gated currents with an
-  activation threshold of 44.4°C ± 0.7°C (n = 5) and pH-gated currents sensitive to
-  ruthenium red"]
-- [PMID:27732851 "the naked mole-rat TRPV1 protein can rescue capsaicin and heat
-  sensitivity in Trpv1−/− sensory neurons"]
+- [source: PMID:27732851 "Transfected Trpv1−/− sensory neurons had heat-gated currents with an activation threshold of 44.4°C ± 0.7°C (n = 5) and pH-gated currents sensitive to ruthenium red"]
+- [source: PMID:27732851 "the naked mole-rat TRPV1 protein can rescue capsaicin and heat sensitivity in Trpv1−/− sensory neurons"]
 
 Summarised by the same group as
-[PMID:27732851 "The cloned naked mole-rat TRPV1 receptor (nmrTrpv1) displays biophysical
-properties similar to its mouse counterpart with respect to proton, capsaicin, and heat
-gating"] and
-[PMID:32206859 "Indeed, subsequent analysis of naked mole-rat TRPV1 demonstrated that it
-has normal heat, pH, voltage and capsaicin sensitivity"].
+[source: PMID:27732851 "The cloned naked mole-rat TRPV1 receptor (nmrTrpv1) displays biophysical properties similar to its mouse counterpart with respect to proton, capsaicin, and heat gating"] and
+[source: PMID:32206859 "Indeed, subsequent analysis of naked mole-rat TRPV1 demonstrated that it has normal heat, pH, voltage and capsaicin sensitivity"].
 
 At the organism level the naked mole rat's *heat* nocifension is normal — this is
 explicitly one of the corrections in the "myths" paper:
-[PMID:34476892 "Normal nocifensive responses were reported for noxious heat and
-mechanical stimuli."] and
-[PMID:34476892 "Naked mole‐rats do respond to certain noxious stimuli (e.g. heat and
-mustard oil), but lack responses to others, such as acid and capsaicin."]
-Consistent with peripheral fibre physiology: [PMID:18232734 "We found that 57% of single
-C-fibers (17/30 fibers) responded to heat and these were classified as CMH."]
+[source: PMID:34476892 "Normal nocifensive responses were reported for noxious heat and mechanical stimuli."] and
+[source: PMID:34476892 "Naked mole‐rats do respond to certain noxious stimuli (e.g. heat and mustard oil), but lack responses to others, such as acid and capsaicin."]
+Consistent with peripheral fibre physiology: [source: PMID:18232734 "We found that 57% of single C-fibers (17/30 fibers) responded to heat and these were classified as CMH."]
 
 **Heat and cold are separate claims and separate answers.** Cold is where the naked mole
 rat genuinely differs, and that difference is not a TRPV1 matter: the cold paper reports
 TRPM8/TRPA1 mRNA differences while explicitly noting TRPV1 transcript levels are the same
-as mouse [PMID:32880221 "We also probed for TRPV1 mRNA transcripts as a further TRP
-channel comparison and found that the average number of punctae per cell was similar
-between the species"]. Nothing in the naked-mole-rat literature supports a cold-sensing
+as mouse [source: PMID:32880221 "We also probed for TRPV1 mRNA transcripts as a further TRP channel comparison and found that the average number of punctae per cell was similar between the species"]. Nothing in the naked-mole-rat literature supports a cold-sensing
 role for TRPV1, and I proposed no cold/cool term.
 
 ### 3. It is proton-gated, at normal proton sensitivity
@@ -89,73 +68,50 @@ role for TRPV1, and I proposed no cold/cool term.
 This one is a genuinely informative negative, because the species *is* acid-insensitive —
 just not through TRPV1:
 
-- [PMID:22174253 "acid sensors (acid-sensing ion channels and the transient receptor
-  potential vanilloid-1 ion channel) in naked mole-rat nociceptors are similar to those
-  in other vertebrates"] (abstract-only cache; the quote is from the abstract)
-- [PMID:32206859 "When examining the proton sensitivity of cloned acid-sensitive proteins,
-  naked mole-rat TRPV1, ASIC1a and ASIC1b have a similar proton sensitivity to their
-  mouse orthologues"]
-- [PMID:31992138 "NMR TRPV1 is also expressed in sensory afferents and shows similar
-  proton sensitivity to mouse TRPV1"]
+- [source: PMID:22174253 "acid sensors (acid-sensing ion channels and the transient receptor potential vanilloid-1 ion channel) in naked mole-rat nociceptors are similar to those in other vertebrates"] (abstract-only cache; the quote is from the abstract)
+- [source: PMID:32206859 "When examining the proton sensitivity of cloned acid-sensitive proteins, naked mole-rat TRPV1, ASIC1a and ASIC1b have a similar proton sensitivity to their mouse orthologues"]
+- [source: PMID:31992138 "NMR TRPV1 is also expressed in sensory afferents and shows similar proton sensitivity to mouse TRPV1"]
 
 Acid insensitivity is a Na_V1.7 story (a proton-block variant of *Scn9a*), not a TRPV1
 story.
 
 ### 4. Expression: normal levels, normal fraction of DRG neurons, peripheral and central terminals
 
-- [PMID:32880221 "the TRPV1 receptor is expressed at normal levels in DRG and functions
-  despite a lack of behavioral response to capsaicin"]
+- [source: PMID:32880221 "the TRPV1 receptor is expressed at normal levels in DRG and functions despite a lack of behavioral response to capsaicin"]
 - Quantified by immunohistochemistry: in NMR, 27.60 ± 2.29 % of DRG neurons express TRPV1
-  vs 26.00 ± 1.92 % in mouse [PMID:40705105 "In summary, employing in vitro methods, we
-  observed that artemin sensitizes both the intrinsic electrical properties of mouse and
-  NMR DRG sensory neurons as well as sensitivity to capsaicin"] (the percentages are in
+  vs 26.00 ± 1.92 % in mouse [source: PMID:40705105 "In summary, employing in vitro methods, we observed that artemin sensitizes both the intrinsic electrical properties of mouse and NMR DRG sensory neurons as well as sensitivity to capsaicin"] (the percentages are in
   the same paper's Fig. 1 legend/results text).
 - Central terminals: TRPV1-immunoreactive fibres and varicosities are present in the
   dorsal horn and are synaptically functional
-  [PMID:18232734 "Thus, TRPV1-responsive sensory fibers are synaptically connected to both
-  superficial and deep dorsal horn neurons in the naked mole-rat."]
+  [source: PMID:18232734 "Thus, TRPV1-responsive sensory fibers are synaptically connected to both superficial and deep dorsal horn neurons in the naked mole-rat."]
 
 ### 5. Why the animal does not feel capsaicin — and why that is *not* a TRPV1 defect
 
 Two downstream explanations, both well supported, neither implicating the channel:
 
 - Altered central wiring:
-  [PMID:32206859 "This altered connectivity of TRPV1-positive nociceptors potentially
-  explains why capsaicin elicits a robust nocifensive response in mice, but none in the
-  naked mole-rat."] and
-  [PMID:40705105 "capsaicin insensitivity occurs due to altered spinal cord sensory neuron
-  wiring, rather than an alteration in primary afferent neuron activity"]
+  [source: PMID:32206859 "This altered connectivity of TRPV1-positive nociceptors potentially explains why capsaicin elicits a robust nocifensive response in mice, but none in the naked mole-rat."] and
+  [source: PMID:40705105 "capsaicin insensitivity occurs due to altered spinal cord sensory neuron wiring, rather than an alteration in primary afferent neuron activity"]
 - Absent neuropeptides in cutaneous C-fibres:
-  [PMID:32478202 "Experiments involving immunohistochemistry and intrathecal administration
-  of SP showed that the behavioral insensitivity to capsaicin is attributable to a lack of
-  neuropeptides in C-fibers of the naked mole-rat"]
+  [source: PMID:32478202 "Experiments involving immunohistochemistry and intrathecal administration of SP showed that the behavioral insensitivity to capsaicin is attributable to a lack of neuropeptides in C-fibers of the naked mole-rat"]
 
 Similarly, the *absence of capsaicin- and NGF-induced thermal hyperalgesia*
-[PMID:21200438 "Capsaicin sensitizes heat-evoked foot withdrawal to heat in mice, but not
-naked mole-rats."] is a TrkA defect, not a TRPV1 defect:
-[PMID:27732851 "The sensitization of capsaicin-sensitive TRPV1 ion channels is necessary
-for NGF-induced hyperalgesia, but naked mole-rats have fully functional TRPV1 channels."],
-[PMID:27732851 "in naked mole-rat IB4-negative sensory neurons, NGF never sensitized TRPV1
-currents"], but
-[PMID:27732851 "they have sensory neurons that express a TRPV1 channel with ligand
-sensitivity and biophysical properties indistinguishable from that found in mice or
-humans"].
+[source: PMID:21200438 "Capsaicin sensitizes heat-evoked foot withdrawal to heat in mice, but not naked mole-rats."] is a TrkA defect, not a TRPV1 defect:
+[source: PMID:27732851 "The sensitization of capsaicin-sensitive TRPV1 ion channels is necessary for NGF-induced hyperalgesia, but naked mole-rats have fully functional TRPV1 channels."],
+[source: PMID:27732851 "in naked mole-rat IB4-negative sensory neurons, NGF never sensitized TRPV1 currents"], but
+[source: PMID:27732851 "they have sensory neurons that express a TRPV1 channel with ligand sensitivity and biophysical properties indistinguishable from that found in mice or humans"].
 
 Note that sensitisation of the naked-mole-rat channel is *not* globally lost — artemin
 (GFRα3 ligand) does sensitise it:
-[PMID:40705105 "In summary, employing in vitro methods, we observed that artemin sensitizes
-both the intrinsic electrical properties of mouse and NMR DRG sensory neurons as well as
-sensitivity to capsaicin"]. The deficit is specific to the NGF/TrkA arm.
+[source: PMID:40705105 "In summary, employing in vitro methods, we observed that artemin sensitizes both the intrinsic electrical properties of mouse and NMR DRG sensory neurons as well as sensitivity to capsaicin"]. The deficit is specific to the NGF/TrkA arm.
 
 ### 6. The one documented naked-mole-rat-specific substitution — and it is functionally silent
 
-[PMID:27732851 "was substituted by a threonine in the naked mole-rat protein"] — the full
+[source: PMID:27732851 "was substituted by a threonine in the naked mole-rat protein"] — the full
 sentence identifies the position as Ser502 in rat TRPV1 numbering, a PKCε phospho-acceptor.
 The same paper tests it and finds it makes no difference:
-[PMID:27732851 "To measure PKCε sensitization of nmrTRPV1, we used a new naked mole-rat
-fibroblast cell line"] and
-[PMID:27732851 "We also generated a naked mole-rat TRPV1T502S mutant that was also sensitized
-by PMA in naked mole-rat fibroblast cell lines"].
+[source: PMID:27732851 "To measure PKCε sensitization of nmrTRPV1, we used a new naked mole-rat fibroblast cell line"] and
+[source: PMID:27732851 "We also generated a naked mole-rat TRPV1T502S mutant that was also sensitized by PMA in naked mole-rat fibroblast cell lines"].
 
 I checked the position directly against the two sequences rather than trusting the numbering:
 
@@ -228,9 +184,7 @@ term, and I did not add one.
   activation demonstrably **does not** produce nocifensive behaviour, and while noxious-heat
   nocifension is normal in this species, nobody has shown that naked-mole-rat TRPV1 mediates
   it (in mice, C-fibre noxious-heat sensitivity survives *Trpv1* deletion —
-  [PMID:18232734 "Heat sensitivity is not necessarily inseparable from capsaicin sensitivity,
-  because C-fibers in TRPV1-null mutant mice apparently have normal noxious heat sensitivity
-  but are capsaicin insensitive [65]."]). I put this in `suggested_questions` and
+  [source: PMID:18232734 "Heat sensitivity is not necessarily inseparable from capsaicin sensitivity, because C-fibers in TRPV1-null mutant mice apparently have normal noxious heat sensitivity but are capsaicin insensitive [65]."]). I put this in `suggested_questions` and
   `suggested_experiments` instead of asserting it.
 
 ## New annotations proposed (all naked-mole-rat-grounded)
@@ -288,7 +242,6 @@ this review was grounded independently.
   annotations and I did not add them: they are keyword transfers with no naked-mole-rat
   evidence.
 - **Voltage sensitivity** is asserted normal in the review literature
-  [PMID:32206859 "Indeed, subsequent analysis of naked mole-rat TRPV1 demonstrated that it has
-  normal heat, pH, voltage and capsaicin sensitivity"], but the primary paper
+  [source: PMID:32206859 "Indeed, subsequent analysis of naked mole-rat TRPV1 demonstrated that it has normal heat, pH, voltage and capsaicin sensitivity"], but the primary paper
   (PMID:22174253) is abstract-only in the cache, so I could not read the voltage-clamp
   protocols myself; I did not annotate a voltage-gating term on that basis.

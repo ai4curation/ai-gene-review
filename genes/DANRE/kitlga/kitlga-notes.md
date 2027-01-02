@@ -12,17 +12,17 @@ following the teleost whole-genome duplication: **kitlga** (this gene, historica
 duplicated in parallel (kita, kitb).
 
 - Phylogeny places both zebrafish genes as co-orthologs of tetrapod Kitl, with the
-  duplication occurring in the teleost lineage: [PMID:17257055 "We conclude that zebrafish kitla and kitlb are co-orthologous to mammalian Kitl"] and [PMID:17257055 "it appears that the two zebrafish copies arose from a duplication event in the teleost lineage after the divergence from the tetrapod lineage but before the teleost radiation"].
+  duplication occurring in the teleost lineage: [source: PMID:17257055 "We conclude that zebrafish kitla and kitlb are co-orthologous to mammalian Kitl"] and [source: PMID:17257055 "it appears that the two zebrafish copies arose from a duplication event in the teleost lineage after the divergence from the tetrapod lineage but before the teleost radiation"].
 - The paralogs diverged strongly in sequence (kitla ~29% identical / 43% similar to
   mouse Kitl) and in splice-form structure: kitla retained exon 6 (nine exons matching
   the nine murine exons), whereas kitlb lost the exon-6-homologous sequence
-  [PMID:17257055 "kitla contains nine exons, each aligning with the nine murine exons ... kitlb has retained only eight exons ... suggesting that kitlb is missing sequence homologous to mouse exon 6"].
+  [source: PMID:17257055 "kitla contains nine exons, each aligning with the nine murine exons ... kitlb has retained only eight exons ... suggesting that kitlb is missing sequence homologous to mouse exon 6"].
 - **Subfunctionalization / pigmentation-role partitioning:** kitlga is the paralog that
   retains the ancestral melanocyte (pigment) role; kitlgb does NOT substitute for it.
   MO knockdown of kitla, but not kitlb, phenocopies the kita-null allele
-  [PMID:17257055 "kitla morphants, but not kitlb morphants, phenocopy the null allele of kita, with defects for both melanocyte migration and survival"], and only kitla interacts
-  genetically with a sensitized kita allele [PMID:17257055 "kitla morpholino, but not kitlb morpholino, interacts genetically with a sensitized allele of kita, confirming that kitla is the functional ligand to kita"]. kitlb is not required for embryonic
-  melanocyte migration or survival [PMID:17257055 "MO knockdowns of kitlb indicate that it is not required for either embryonic melanocyte migration or survival"].
+  [source: PMID:17257055 "kitla morphants, but not kitlb morphants, phenocopy the null allele of kita, with defects for both melanocyte migration and survival"], and only kitla interacts
+  genetically with a sensitized kita allele [source: PMID:17257055 "kitla morpholino, but not kitlb morpholino, interacts genetically with a sensitized allele of kita, confirming that kitla is the functional ligand to kita"]. kitlb is not required for embryonic
+  melanocyte migration or survival [source: PMID:17257055 "MO knockdowns of kitlb indicate that it is not required for either embryonic melanocyte migration or survival"].
 - The deep-research report adds (from non-cached primary literature) that the ligand
   systems are receptor-specialized (Kitlga→Kita, Kitlgb→Kitb) and that embryonic
   HSC-specification is instead assigned mainly to Kitlgb–Kitb, so mammalian-KITLG or
@@ -36,11 +36,11 @@ Its defining molecular function is to bind and activate the Kita receptor tyrosi
 kinase (the zebrafish KIT-a ortholog), i.e. stem cell factor receptor binding /
 cytokine/growth-factor activity.
 
-- Functional-ligand conclusion: [PMID:17257055 "we conclude that kitla is the functional kita ligand in zebrafish embryonic melanocyte development and that kitla promotes all of the kita-dependent functions in embryonic melanocyte development"].
+- Functional-ligand conclusion: [source: PMID:17257055 "we conclude that kitla is the functional kita ligand in zebrafish embryonic melanocyte development and that kitla promotes all of the kita-dependent functions in embryonic melanocyte development"].
 - Growth-factor (mitogenic) activity in vivo: kitla overexpression causes
   kita-dependent hyperpigmentation through increased melanocyte number and size
-  [PMID:17257055 "overexpression of kitla results in a hyperpigmented embryo with an increase in the number and size of melanocytes"] and this requires kita
-  [PMID:17257055 "This hyperpigmentation is dependent on kita function"].
+  [source: PMID:17257055 "overexpression of kitla results in a hyperpigmented embryo with an increase in the number and size of melanocytes"] and this requires kita
+  [source: PMID:17257055 "This hyperpigmentation is dependent on kita function"].
 - Domain/family support: UniProt assigns the SCF family and four-helix cytokine-like
   core (IPR009079, IPR003452/PF02404); RecName "Kit ligand", AltNames "Stem cell
   factor", "Mast cell growth factor", "c-Kit ligand" (kitlga-uniprot.txt).
@@ -64,10 +64,10 @@ a soluble extracellular form; operative compartments are the producing-cell surf
 
 - **Melanocyte / pigment-pattern development (GO:0030318):** the strongest and most
   specific experimental role. Expression along the medial melanocyte-migration route
-  (18–30 hpf) then in skin (4–5 dpf) [PMID:17257055 "kitla mRNA is expressed in the trunk adjacent to the notochord in the middle of each somite during stages of melanocyte migration and later expressed in the skin, when the receptor is required for melanocyte survival"]. Loss of function (morpholino) and gain of function
+  (18–30 hpf) then in skin (4–5 dpf) [source: PMID:17257055 "kitla mRNA is expressed in the trunk adjacent to the notochord in the middle of each somite during stages of melanocyte migration and later expressed in the skin, when the receptor is required for melanocyte survival"]. Loss of function (morpholino) and gain of function
   establish requirement for both migration and survival. A second, independent line:
   the *sparse like (slk)* mutant is kitlga, lacking larval and metamorphic melanophores
-  [PMID:23364329 "We show that the sparse like (slk) mutant lacks larval and metamorphic melanophores and identify kit ligand a (kitlga) as the underlying gene. Our data suggest that kitlga is required for the establishment or survival of embryonic MPs"]. The Kelsh 1996
+  [source: PMID:23364329 "We show that the sparse like (slk) mutant lacks larval and metamorphic melanophores and identify kit ligand a (kitlga) as the underlying gene. Our data suggest that kitlga is required for the establishment or survival of embryonic MPs"]. The Kelsh 1996
   mutagenesis screen [PMID:9007256] isolated the pigmentation mutant (the ZFIN genotype
   ZDB-GENO-120316-63 later mapped to kitlga) among chromatophore-number/differentiation
   genes; this abstract does not name kitlga (screen paper, abstract-only cache), so the
@@ -103,6 +103,6 @@ process term is proposed.
 
 ## Re-review 2026-09-29
 - Resolved the two core_functions/existing_annotations consistency warnings.
-- GO:0005125 cytokine activity (core function 2's molecular_function) was not in existing_annotations: added it as a NEW row (evidence_type ISS, action NEW). Justified by the participation test (kitlga IS the SCF-family cytokine ligand that activates Kita) and comparator check (human ortholog KITLG P21583 carries GO:0005125, QuickGO IEA). It is a distinct MF branch from the already-annotated GO:0005173 stem cell factor receptor binding (which sits under cytokine receptor binding), so not redundant [PMID:17257055 "kitla is the functional kita ligand in zebrafish"; "overexpression of kitla results in a hyperpigmented embryo with an increase in the number and size of melanocytes"].
+- GO:0005125 cytokine activity (core function 2's molecular_function) was not in existing_annotations: added it as a NEW row (evidence_type ISS, action NEW). Justified by the participation test (kitlga IS the SCF-family cytokine ligand that activates Kita) and comparator check (human ortholog KITLG P21583 carries GO:0005125, QuickGO IEA). It is a distinct MF branch from the already-annotated GO:0005173 stem cell factor receptor binding (which sits under cytokine receptor binding), so not redundant [source: PMID:17257055 "kitla is the functional kita ligand in zebrafish"] [source: PMID:17257055 "overexpression of kitla results in a hyperpigmented embryo with an increase in the number and size of melanocytes"].
 - GO:0030318 melanocyte differentiation: it IS present in existing_annotations (rows 10-14, all KEEP_AS_NON_CORE) as a downstream developmental output in which kitlga acts as the signaling ligand rather than the differentiating cell. Removed it from core_functions[0].directly_involved_in for consistency (a non-core process should not be a directly_involved_in of a core function); the core proliferation process GO:0008284 remains.
 - Existing reference_reviews on the 3 PMIDs retained. Validation: 0 errors.

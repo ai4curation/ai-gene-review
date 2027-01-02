@@ -16,16 +16,11 @@ mitochondrial transit peptide (1–8) cleaved to a mature 9–187 chain.
   (Pfam PF03232 COQ7; InterPro IPR011566; PANTHER PTHR11237 "COENZYME Q10 BIOSYNTHESIS
   PROTEIN 7"; HAMAP MF_01658/MF_03194).
 - Founding paper established structural + functional conservation of clk-1 as a "timing gene"
-  and did mutagenesis of the catalytic Glu148: [PMID:9020081 "Structural and functional
-  conservation of the Caenorhabditis elegans timing gene clk-1"] (Science 1997). (Not in GOA
+  and did mutagenesis of the catalytic Glu148: "Structural and functional conservation of the Caenorhabditis elegans timing gene clk-1" (PMID:9020081) (Science 1997). (Not in GOA
   annotation set but is the founding functional reference; cited in UniProt.)
 - Biochemical proof that CLK-1 is required for UQ biosynthesis in the worm:
-  [PMID:11244089 "clk-1 mutants mitochondria do not contain detectable levels of UQ(9).
-  Instead, the UQ(9) biosynthesis intermediate, demethoxyubiquinone (DMQ(9)), is present at
-  high levels. This result demonstrates that CLK-1 is absolutely required for the biosynthesis
-  of UQ(9) in C. elegans."] Also: DMQ9 can substitute as an electron carrier —
-  [PMID:11244089 "DMQ(2) can act as an electron acceptor for both complex I and complex II in
-  clk-1 mutant mitochondria"].
+  [source: PMID:11244089 "clk-1 mutants mitochondria do not contain detectable levels of UQ(9). Instead, the UQ(9) biosynthesis intermediate, demethoxyubiquinone (DMQ(9)), is present at high levels. This result demonstrates that CLK-1 is absolutely required for the biosynthesis of UQ(9) in C. elegans."] Also: DMQ9 can substitute as an electron carrier —
+  [source: PMID:11244089 "DMQ(2) can act as an electron acceptor for both complex I and complex II in clk-1 mutant mitochondria"].
 - clk-1 encodes "a hydroxylase involved in the biosynthesis of the redox-active lipid
   ubiquinone (co-enzyme Q), and in clk-1 mutants, ubiquinone is replaced by its biosynthetic
   precursor demethoxyubiquinone" [PMID:14517217].
@@ -35,64 +30,45 @@ mitochondrial transit peptide (1–8) cleaved to a mature 9–187 chain.
   Matrix side" (so a genuine "extrinsic component of mitochondrial inner membrane",
   GO:0031314, not an integral membrane protein).
 - CLK-1-GFP is fully active and localizes to mitochondria of all somatic cells:
-  [PMID:10202142 "CLK-1 is fully active when fused to green fluorescent protein and is found
-  in the mitochondria of all somatic cells."]
-- Mitochondrial localization independently observed: [PMID:25961505 "adult transgenic worms
-  expressing CLK-1 fused to green fluorescent protein (GFP) also display fluorescence in both
-  compartments"] (mitochondria and nucleus).
+  [source: PMID:10202142 "CLK-1 is fully active when fused to green fluorescent protein and is found in the mitochondria of all somatic cells."]
+- Mitochondrial localization independently observed: [source: PMID:25961505 "adult transgenic worms expressing CLK-1 fused to green fluorescent protein (GFP) also display fluorescence in both compartments"] (mitochondria and nucleus).
 
 ## Downstream / mutant-phenotype (NON-CORE) biology
 The mutant phenotypes are consequences of altered Q/DMQ, not the direct molecular activity.
 
 - Longevity ("Clk" clock phenotype): clk-1 mutations extend lifespan and slow developmental
-  and behavioral rates. [PMID:10202142 "Mutations in the clk-1 gene ... result in an average
-  slowing of a variety of developmental and physiological processes, including the cell cycle,
-  embryogenesis, post-embryonic growth, rhythmic behaviors and aging."] Overexpression shortens
-  lifespan and accelerates behavior [PMID:10202142 "Overexpression of CLK-1 activity in
-  wild-type worms can increase mitochondrial activity, accelerate behavioral rates during aging
-  and shorten life span"].
-- Lifespan extension by RNAi of UQ-biosynthesis genes incl. clk-1: [PMID:12709403 "We have
-  identified by RNA interference (RNAi) eight genes, including clk-1, involved in ubiquinone
-  biosynthesis in C. elegans ... and extended life span compared with non-interfered animals."]
-- Maternal rescue / developmental-timing: [PMID:14517217 "homozygous clk-1 mutants display a
-  wild-type phenotype when issued from a heterozygous mother ... increased adult longevity can
-  be uncoupled from the early mutant phenotypes"].
+  and behavioral rates. [source: PMID:10202142 "Mutations in the clk-1 gene ... result in an average slowing of a variety of developmental and physiological processes, including the cell cycle, embryogenesis, post-embryonic growth, rhythmic behaviors and aging."] Overexpression shortens
+  lifespan and accelerates behavior [source: PMID:10202142 "Overexpression of CLK-1 activity in wild-type worms can increase mitochondrial activity, accelerate behavioral rates during aging and shorten life span"].
+- Lifespan extension by RNAi of UQ-biosynthesis genes incl. clk-1: [source: PMID:12709403 "We have identified by RNA interference (RNAi) eight genes, including clk-1, involved in ubiquinone biosynthesis in C. elegans ... and extended life span compared with non-interfered animals."]
+- Maternal rescue / developmental-timing: [source: PMID:14517217 "homozygous clk-1 mutants display a wild-type phenotype when issued from a heterozygous mother ... increased adult longevity can be uncoupled from the early mutant phenotypes"].
 - Genetic-interaction lifespan modulation with translation / DR pathways (clk-1 used as a
-  long-lived ETC/"clk" mutant partner): [PMID:17277769 "lack of IFE-2 enhances the long-lived
-  phenotype of clk and dietary-restricted eat mutant animals."]; [PMID:19783783] (DR / NLP-7,
+  long-lived ETC/"clk" mutant partner): [source: PMID:17277769 "lack of IFE-2 enhances the long-lived phenotype of clk and dietary-restricted eat mutant animals."]; [PMID:19783783] (DR / NLP-7,
   clk-1 as ETC-mutant control; IGI/IMP determination of adult lifespan).
 - Oxidative phosphorylation / anesthetic (xenobiotic) sensitivity: complex I–dependent OXPHOS
   correlates with volatile-anesthetic sensitivity, tested across ETC/CoQ mutants including
-  clk-1: [PMID:16920626 "a clear correlation between complex I-dependent oxidative
-  phosphorylation capacity and volatile anesthetic sensitivity."]
+  clk-1: [source: PMID:16920626 "a clear correlation between complex I-dependent oxidative phosphorylation capacity and volatile anesthetic sensitivity."]
 - CLK-1 protein level tracks mitochondrial biogenesis; used as a mito marker reduced on hsp-6
-  knockdown: [PMID:17189267 "Knockdown of HSP-6 by RNA interference in young adult nematodes
-  caused a reduction in the levels of ATP-2, HSP-60 and CLK-1"].
+  knockdown: [source: PMID:17189267 "Knockdown of HSP-6 by RNA interference in young adult nematodes caused a reduction in the levels of ATP-2, HSP-60 and CLK-1"].
 
 ## DEBATED / secondary nuclear moonlighting role — treat cautiously
 - A distinct **nuclear** pool of CLK-1/COQ7 was reported to regulate mitochondrial stress
-  responses and longevity independently of UQ biosynthesis: [PMID:25961505 "We have uncovered a
-  distinct nuclear form of CLK-1 that independently regulates lifespan."]; the nuclear-only,
+  responses and longevity independently of UQ biosynthesis: [source: PMID:25961505 "We have uncovered a distinct nuclear form of CLK-1 that independently regulates lifespan."]; the nuclear-only,
   MTS-deleted CLK-1 "localised predominantly to the nucleus" and "CLK-1nuc(+) could not" rescue
-  UQ biosynthesis [PMID:25961505 "full length CLK-1 was able to rescue ubiquinone biosynthesis
-  in these worms, however, CLK-1nuc(+) could not"], yet partially rescued ROS, UPRmt, and
-  longevity phenotypes. Nuclear COQ7 associates with chromatin [PMID:25961505 "the uncleaved
-  form of COQ7, but not the R28A mutant, was enriched in the chromatin fraction"] and modulates
+  UQ biosynthesis [source: PMID:25961505 "full length CLK-1 was able to rescue ubiquinone biosynthesis in these worms, however, CLK-1nuc(+) could not"], yet partially rescued ROS, UPRmt, and
+  longevity phenotypes. Nuclear COQ7 associates with chromatin [source: PMID:25961505 "the uncleaved form of COQ7, but not the R28A mutant, was enriched in the chromatin fraction"] and modulates
   transcription of ROS/UPRmt genes (sod-2, skn-1, hsp-6, hsp-60, spg-7; human SOD2/NRF2/HMOX1,
   HSPA9/HSPD1/AFG3L2 etc.). This underlies the WormBase IMP annotations to
   negative/positive regulation of transcription by RNA Pol II, regulation of ROS metabolic
   process, and determination of adult lifespan on PMID:25961505.
 - An older, isolated in-vitro report: CLK-1 binds the O_L region of **mitochondrial** DNA:
-  [PMID:11959146 "C. elegans CLK-1 as well as its mouse homologue have DNA binding activity
-  that is specific to the O(L) region of mitochondrial DNA."] This is the basis of the IDA
+  [source: PMID:11959146 "C. elegans CLK-1 as well as its mouse homologue have DNA binding activity that is specific to the O(L) region of mitochondrial DNA."] This is the basis of the IDA
   "transcription cis-regulatory region binding" (GO:0000976) annotation. Note the binding is to
   mtDNA (a replication/transcription origin), a single in-vitro study, not widely replicated —
   a possible moonlighting activity, not the core enzymatic function.
 
 Caveat on the nuclear model: the nuclear localization/role is a genuine experimental report
 (Nat Cell Biol 2015) but remains debated in the field; CLK-1's N-terminus and human COQ7's NTS
-are not conserved ([PMID:25961505 "the N-terminal residues we identified as being critical for
-nuclear localisation of COQ7 do not appear to be conserved in CLK-1"]), and independent
+are not conserved ([source: PMID:25961505 "the N-terminal residues we identified as being critical for nuclear localisation of COQ7 do not appear to be conserved in CLK-1"]), and independent
 confirmation of an endogenous, functionally significant nuclear pool in the worm is limited.
 
 ## What is NOT known (knowledge gaps)

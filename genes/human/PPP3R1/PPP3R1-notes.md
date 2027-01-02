@@ -4,10 +4,10 @@ Reviewed for the ADAPTIVE_IMMUNITY project (TCR signaling; calcineurin-NFAT bran
 
 ## Biology summary
 
-- CnB is the obligate regulatory subunit of calcineurin [PMID:26794871 "a heterodimer composed of a catalytic subunit A and an essential regulatory subunit B"]; CnA and CnB are unstable alone [PMID:20639889 "CnB is the exclusive and obligate binding partner of the CnA catalytic subunit, and neither protein is appreciably stable without expression of the other"].
-- Four EF-hand Ca2+ sites [PMID:23468591 "CN is always composed of a catalytic A subunit (CNA), bound to a regulatory B subunit (CNB) that binds four Ca2+ ions"]. Low-affinity site occupancy drives CnA activation [PMID:11123943 "Ca(2+) binding to the low-affinity sites of calcineurin B affects the conformation of calcineurin B and induces a conformational change of the regulatory domain of calcineurin A"].
-- Immunophilin-drug complexes bind the CnA/CnB composite surface [PMID:12218175 "The CyPA-CsA complex binds to a composite surface formed by the catalytic and regulatory subunits of CN"]; LxVP pocket includes CnB residues [PMID:27974827].
-- Membrane tethering via myristoylation [PMID:22343722 "tethering of CNB to the cell membrane through its myristoyl modification"].
+- CnB is the obligate regulatory subunit of calcineurin [source: PMID:26794871 "a heterodimer composed of a catalytic subunit A and an essential regulatory subunit B"]; CnA and CnB are unstable alone [source: PMID:20639889 "CnB is the exclusive and obligate binding partner of the CnA catalytic subunit, and neither protein is appreciably stable without expression of the other"].
+- Four EF-hand Ca2+ sites [source: PMID:23468591 "CN is always composed of a catalytic A subunit (CNA), bound to a regulatory B subunit (CNB) that binds four Ca2+ ions"]. Low-affinity site occupancy drives CnA activation [source: PMID:11123943 "Ca(2+) binding to the low-affinity sites of calcineurin B affects the conformation of calcineurin B and induces a conformational change of the regulatory domain of calcineurin A"].
+- Immunophilin-drug complexes bind the CnA/CnB composite surface [source: PMID:12218175 "The CyPA-CsA complex binds to a composite surface formed by the catalytic and regulatory subunits of CN"]; LxVP pocket includes CnB residues [PMID:27974827].
+- Membrane tethering via myristoylation [source: PMID:22343722 "tethering of CNB to the cell membrane through its myristoyl modification"].
 - No catalytic domain; phosphatase activity belongs to CnA (PPP3CA/PPP3CB/PPP3CC).
 
 ## Curation decisions

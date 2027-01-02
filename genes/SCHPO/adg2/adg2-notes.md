@@ -34,7 +34,7 @@ and (iii) co-regulation with characterized cell-separation genes.
 ### GPI-anchored cell-surface prediction
 - adg2 (SPAC19G12.16c) is one of **33 predicted GPI-protein candidates** in the *S. pombe*
   genome identified by a genome-wide computational survey
-  [PMID:12845604 "Genome-wide identification of fungal GPI proteins." De Groot et al. 2003 Yeast].
+  "Genome-wide identification of fungal GPI proteins." (PMID:12845604) (De Groot et al. 2003 Yeast).
   The abstract states: *"In Sz. pombe … only 33 GPI candidates were identified"* and the method
   screens for a C-terminal GPI attachment consensus plus an N-terminal secretion signal and
   absence of internal TM domains — all of which adg2 satisfies. (Abstract-only in cache; the
@@ -44,8 +44,7 @@ and (iii) co-regulation with characterized cell-separation genes.
 
 ### Subcellular localization
 - **Endoplasmic reticulum** — experimental, high-throughput YFP-tagging ORFeome localization
-  screen [PMID:16823372 "ORFeome cloning and global analysis of protein localization in the fission
-  yeast Schizosaccharomyces pombe." Matsuyama et al. 2006 Nat Biotechnol]. This is the
+  screen "ORFeome cloning and global analysis of protein localization in the fission yeast Schizosaccharomyces pombe." (PMID:16823372) (Matsuyama et al. 2006 Nat Biotechnol). This is the
   ECO:0000269 experimental basis in the UniProt SUBCELLULAR LOCATION line ("Endoplasmic reticulum
   {ECO:0000269|PubMed:16823372}"). ER localization is fully consistent with a secretory-pathway
   glycoprotein transiting the ER en route to the surface/wall. Abstract-only in cache (the
@@ -56,8 +55,7 @@ and (iii) co-regulation with characterized cell-separation genes.
 ### Transcriptional regulation / process association (co-regulation inference)
 - adg2 is a member of the **"Eng1 cluster"**, a nine-gene, tightly cell-cycle-regulated,
   Ace2-controlled module "involved in cell separation"
-  [PMID:15966770 "The cell cycle-regulated genes of Schizosaccharomyces pombe." Oliva et al. 2005
-  PLoS Biol], verbatim (full text cached):
+  "The cell cycle-regulated genes of Schizosaccharomyces pombe." (PMID:15966770) (Oliva et al. 2005 PLoS Biol), verbatim (full text cached):
   *"The Eng1 cluster (Figure 8C) contains nine genes, and these are involved in cell separation.
   The genes are adg1 and adg2 (cell surface glycoproteins), adg3 (β-glucosidase), agn1 and eng1
   (glycosyl hydrolases), cfh4 (chitin synthase regulatory factor), mid2 (an anillin needed for
@@ -67,8 +65,7 @@ and (iii) co-regulation with characterized cell-separation genes.
   after the Cdc15/Cdc18 clusters (M/cytokinesis).
 - Flocculation network: adg2 is an Ace2 target whose transcript is down-regulated (1.5–3.4×) when
   the FLO8-like activators Adn2/Adn3 are overexpressed
-  [PMID:23236291 "Deciphering the transcriptional-regulatory network of flocculation in
-  Schizosaccharomyces pombe." Kwon et al. 2012 PLoS Genet]. (Regulatory placement only; does not
+  "Deciphering the transcriptional-regulatory network of flocculation in Schizosaccharomyces pombe." (PMID:23236291) (Kwon et al. 2012 PLoS Genet). (Regulatory placement only; does not
   assign a molecular function to Adg2.)
 - **mug46 = meiotically up-regulated gene 46**: adg2 was identified in the meiotic-upregulation
   gene set (Mata et al. 2002 transcriptome). Reflects transcriptional induction during sexual

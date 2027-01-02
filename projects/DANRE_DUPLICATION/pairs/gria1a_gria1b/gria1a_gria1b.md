@@ -39,7 +39,7 @@ ortholog for both copies. Medaka has a one-to-one ortholog of each copy, so both
 ([RESULTS.md](../../../../genes/DANRE/gria1a/gria1a-bioinformatics/RESULTS.md)).
 
 **Literature.** The survey of all zebrafish AMPA receptor genes treats the a/b pairs as duplicates:
-[PMID:18224707 "Whereas mammals have four subunit genes, Gria1-4, zebrafish has retained a duplicated set of eight genes named gria1-4a and b."]
+[source: PMID:18224707 "Whereas mammals have four subunit genes, Gria1-4, zebrafish has retained a duplicated set of eight genes named gria1-4a and b."]
 No gene tree or synteny study of the gria1 pair has been published.
 
 **My check.** No teleost-level paralogue pair lies within 1.5 Mb of both copies. At the chromosome level, 6
@@ -62,16 +62,16 @@ retention of both copies in medaka. Chromosome-level synteny is consistent with 
   medaka ortholog of gria1b is also strongly diverged from gar (71.6% identity), while medaka gria1a is not (87.4%). The
   faster evolution of the b copy therefore began before the zebrafish-medaka split, soon after the duplication.
 - **Cytoplasmic tail.** In mammals, two tail serines regulate the receptor:
-  [PMID:20716669 "Ser831 is a substrate for both CaMKII- and PKC-dependent phosphorylation, whereas Ser845 is a substrate for PKA phosphorylation"]
+  [source: PMID:20716669 "Ser831 is a substrate for both CaMKII- and PKC-dependent phosphorylation, whereas Ser845 is a substrate for PKA phosphorylation"]
   gria1a, gar and medaka gria1a keep both serines. gria1b has an isoleucine at the S831 position (medaka gria1b has a
   leucine) and no serine aligned to S845 (medaka gria1b keeps one). This holds in every Ensembl gria1b translation,
   so it is not an isoform artefact. The C-terminal PDZ-binding motif ends in -TGM or -SGM in all fish sequences,
   including gar, so the change from human -TGL predates the duplication. An early study had already noted
   incomplete motif conservation:
-  [PMID:16887104 "Many but not all of the known mammalian protein-protein interaction motifs are preserved in the C-terminal domains (CTD) of zebrafish AMPARs."]
+  [source: PMID:16887104 "Many but not all of the known mammalian protein-protein interaction motifs are preserved in the C-terminal domains (CTD) of zebrafish AMPARs."]
 - **Biochemistry.** Neither zebrafish subunit has been expressed or recorded. The mammalian ortholog forms
   AMPA-selective channels:
-  [PMID:2166337 "Functional expression of the cDNAs in cultured mammalian cells generated receptors displaying alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA)-selective binding pharmacology (AMPA = quisqualate greater than glutamate greater than kainate) as well as cation channels gated by glutamate, AMPA, and kainate and blocked by 6,7-dinitroquinoxaline-2,3-dione (CNQX)."]
+  [source: PMID:2166337 "Functional expression of the cDNAs in cultured mammalian cells generated receptors displaying alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA)-selective binding pharmacology (AMPA = quisqualate greater than glutamate greater than kainate) as well as cation channels gated by glutamate, AMPA, and kainate and blocked by 6,7-dinitroquinoxaline-2,3-dione (CNQX)."]
 
 **Does each copy keep the ancestral molecular function?** Channel function: probably yes for both, since all
 ligand-binding and pore residues are intact. Regulation: gria1b has lost at least the S831-type site in the teleost
@@ -80,7 +80,7 @@ b lineage, so its regulation may differ. This is an inference from sequence only
 ## 3. Expression
 
 - **In situ survey (24-72 hpf).** The authors conclude that each gria pair is differentially expressed:
-  [PMID:18224707 "As a general rule, each pair of duplicated gria genes is differentially expressed, indicating subfunctionalization of AMPA receptor subunit expression in the teleost lineage."]
+  [source: PMID:18224707 "As a general rule, each pair of duplicated gria genes is differentially expressed, indicating subfunctionalization of AMPA receptor subunit expression in the teleost lineage."]
   The cached paper is abstract-only. ZFIN's curation of it gives 17 in situ terms shared by the two copies (olfactory
   bulb, habenula, hypothalamus, preoptic area, thalamus, ventral thalamus, tegmentum, optic tectum, medulla, retinal
   ganglion cell and inner nuclear layers, motor and sensory neurons, spinal interneurons, and the early neuronal
@@ -89,11 +89,11 @@ b lineage, so its regulation may differ. This is an inference from sequence only
   ([RESULTS.md](../../../../genes/DANRE/gria1a/gria1a-bioinformatics/RESULTS.md)). ZFIN terms are coarse, and
   differences in level within a shared region would not show.
 - **Maternal and early transcripts** of all AMPA receptor genes (RT-PCR):
-  [PMID:16887104 "Transcripts of all AMPAR genes are detected at the time of fertilization, suggesting maternal transcriptions of zebrafish AMPAR genes."]
+  [source: PMID:16887104 "Transcripts of all AMPAR genes are detected at the time of fertilization, suggesting maternal transcriptions of zebrafish AMPAR genes."]
   In E-ERAD-475 both copies are near zero before segmentation.
 - **Level.** In whole larvae (E-ERAD-475), gria1a is at 12-14 TPM and gria1b at 5-6 TPM.
 - **Forebrain.** In a later screen, gria1a in situ signal was forebrain:
-  [PMID:30929901 "gria1a: forebrain showed in situ and activity signal."]
+  [source: PMID:30929901 "gria1a: forebrain showed in situ and activity signal."]
 - **Bgee RNA-seq.** Both copies have brain and retina calls. gria1b adds mature ovarian follicle (65.2), spleen (64.7)
   and gill (31.4), and a higher testis score (49.6 vs 22.4). Gar GRIA1 has calls in brain, eye, larva, ovary, bone and
   embryo. The ovary call is thus shared by gar and gria1b.
@@ -106,9 +106,9 @@ pattern fits a partial, uneven partition, but it rests on coarse curated terms a
 
 **Alleles.** The only loss-of-function data come from a large screen of schizophrenia-associated genes that mutated
 both copies of every duplicated gene:
-[PMID:30929901 "If the human gene of interest was duplicated in zebrafish, homozygous mutations were generated for both orthologs."]
+[source: PMID:30929901 "If the human gene of interest was duplicated in zebrafish, homozygous mutations were generated for both orthologs."]
 gria1 mutants were among those with a forebrain (pallium) activity phenotype:
-[PMID:30929901 "mutants with signals mainly in the pallium (label 2) were all unambiguously associated, including bcl11b, gria1, znf536, clcn3, and cacna1c."]
+[source: PMID:30929901 "mutants with signals mainly in the pallium (label 2) were all unambiguously associated, including bcl11b, gria1, znf536, clcn3, and cacna1c."]
 The main text does not say which copy, or whether only the double, produced it. The per-ortholog comparison is in a
 supplementary heatmap that I could not read. Allele lesions are given on an external site and were not checked.
 

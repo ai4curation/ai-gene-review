@@ -10,26 +10,26 @@ cross-check section at the end.
 ## Core biology
 - TLR5 recognizes bacterial flagellin (from Gram-positive and Gram-negative bacteria);
   ligand binding activates NF-kappaB and induces proinflammatory cytokines (TNF, IL-6, IL-8)
-  [PMID:11323673 "mammalian TLR5 recognizes bacterial flagellin from both Gram-positive and Gram-negative bacteria, and that activation of the receptor mobilizes the nuclear factor NF-kappaB and stimulates tumour necrosis factor-alpha production"].
+  [source: PMID:11323673 "mammalian TLR5 recognizes bacterial flagellin from both Gram-positive and Gram-negative bacteria, and that activation of the receptor mobilizes the nuclear factor NF-kappaB and stimulates tumour necrosis factor-alpha production"].
 - TLR5 recognizes a conserved buried site on flagellin required for protofilament formation
   and motility; monomeric (not filamentous) flagellin stimulates; flagellin coprecipitates with TLR5
-  [PMID:14625549 "flagellin coprecipitated with TLR5, indicating close physical interaction between the molecules"].
+  [source: PMID:14625549 "flagellin coprecipitated with TLR5, indicating close physical interaction between the molecules"].
 - Cell-surface receptor; the response needs the extracellular LRRs and the intracellular TIR
   domain plus MyD88; TLR5 is on the basolateral surface of intestinal epithelia
-  [PMID:11489966 "cell surface expression of Toll-like receptor 5 (TLR5) conferred NF-kappaB gene expression in response to flagellin. The response depended on both extracellular leucine-rich repeats and intracellular Toll/IL-1R homology region of TLR5 as well as the adaptor protein MyD88"; "TLR5 is expressed exclusively on the basolateral surface of intestinal epithelia"].
+  [source: PMID:11489966 "cell surface expression of Toll-like receptor 5 (TLR5) conferred NF-kappaB gene expression in response to flagellin. The response depended on both extracellular leucine-rich repeats and intracellular Toll/IL-1R homology region of TLR5 as well as the adaptor protein MyD88"] [source: PMID:11489966 "TLR5 is expressed exclusively on the basolateral surface of intestinal epithelia"].
 - TLR5 also engages TRIF (TICAM1), not only MyD88, in intestinal epithelial cells
-  [PMID:20855887 "TLR5 activation by flagellin permits the physical interaction between TLR5 and TRIF in human colonic epithelial cells (NCM460)"].
+  [source: PMID:20855887 "TLR5 activation by flagellin permits the physical interaction between TLR5 and TRIF in human colonic epithelial cells (NCM460)"].
 - TLR5 forms an asymmetric homodimer in the absence of flagellin (EM structure)
-  [PMID:22173220 "TLR5 forms an asymmetric homodimer via ectodomain interactions"].
+  [source: PMID:22173220 "TLR5 forms an asymmetric homodimer via ectodomain interactions"].
 - Phosphorylation of Ser805 in the TIR domain by PKD is required for inflammatory signalling
-  [PMID:17442957 "mutation of serine 805 to alanine abrogated responses of transfected HEK 293T cells to flagellin"].
+  [source: PMID:17442957 "mutation of serine 805 to alanine abrogated responses of transfected HEK 293T cells to flagellin"].
 - A common dominant stop-codon polymorphism (R392STOP / C1174T) abolishes flagellin signalling;
   associated with susceptibility to Legionnaires' disease and protection from SLE
-  [PMID:14623910 "a common stop codon polymorphism in the ligand-binding domain of TLR5 (TLR5392STOP) is unable to mediate flagellin signaling"; PMID:16027372 "the TLR5 stop codon polymorphism is associated with protection from the development of SLE"].
+  [source: PMID:14623910 "a common stop codon polymorphism in the ligand-binding domain of TLR5 (TLR5392STOP) is unable to mediate flagellin signaling"] [source: PMID:16027372 "the TLR5 stop codon polymorphism is associated with protection from the development of SLE"].
 
 ## UNC93B1 dependence (project-relevant)
 - Unexpectedly, TLR5 (a cell-surface TLR) requires UNC93B1 for plasma membrane localization and
-  signalling, unlike TLR1/2/4/6 [PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also requires UNC93B1 for plasma membrane localization and signaling"].
+  signalling, unlike TLR1/2/4/6 [source: PMID:24778236 "TLR5, a cell surface receptor for bacterial protein flagellin, also requires UNC93B1 for plasma membrane localization and signaling"].
 
 ## Specific annotation notes
 - GO:0005149 interleukin-1 receptor binding (IPI, PMID:12925853): partner SIGIRR/IL-1R8, a
@@ -39,7 +39,7 @@ cross-check section at the end.
   (PRO_0000000092/093): the paper (TLR5 decoy) shows soluble TLR5 ectodomain-Fc binds oligomeric/
   fibrillar Abeta with high affinity by ELISA and BLI. Informative MF is amyloid-beta binding
   (GO:0001540) -> MODIFY. Shown with engineered soluble ectodomain; not core.
-  [PMID:30158114 "sTLR5Fc binds to oligomeric and fibrillar Aβ with high affinity, forms complexes with Aβ, and blocks Aβ toxicity"].
+  [source: PMID:30158114 "sTLR5Fc binds to oligomeric and fibrillar Aβ with high affinity, forms complexes with Aβ, and blocks Aβ toxicity"].
 - GO:0038187 pattern recognition receptor activity (IDA x2, PMID:14625549 and PMID:17128265):
   core MF for TLR5 — recognizes the flagellin PAMP. ACCEPT.
 - GO:0034146 toll-like receptor 5 signaling pathway (IDA x2): core process. ACCEPT.
@@ -93,7 +93,6 @@ Additions not acted on:
 Conflict: the report states that TLR5 signals "exclusively" through MyD88, whereas the
 review's description and second core function also credit TRIF/TICAM1 in intestinal
 epithelium. The review's statement rests on a primary paper quoted verbatim
-[PMID:20855887 "TLR5 activation by flagellin permits the physical interaction between TLR5
-and TRIF in human colonic epithelial cells (NCM460)"], while the report's claim comes from
+[source: PMID:20855887 "TLR5 activation by flagellin permits the physical interaction between TLR5 and TRIF in human colonic epithelial cells (NCM460)"], while the report's claim comes from
 secondary reviews, so the review was left unchanged. The existing suggested question on the
 MyD88/TRIF balance already records the tension.

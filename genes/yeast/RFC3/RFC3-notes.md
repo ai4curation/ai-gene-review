@@ -31,12 +31,12 @@ papers plus PMID:14530260, PMID:15964801, PMID:15201901 fetched for this review)
 ### Experimentally established in S. cerevisiae (with Rfc3 itself, or its complexes)
 
 - Essential gene; purified Rfc3p alone has ssDNA-stimulated ATPase
-  [PMID:8302859 "Purified Rfc3p has an ATPase activity that is markedly stimulated by single-stranded DNA but not by double-stranded DNA or RNA."]
+  [source: PMID:8302859 "Purified Rfc3p has an ATPase activity that is markedly stimulated by single-stranded DNA but not by double-stranded DNA or RNA."]
 - Rfc3 supplies the arginine finger for the Rfc4 ATP site; strong PCNA contact
-  [PMID:14530260 "we use this activity to determine that RFC3 supplies a catalytic arginine to the ATP site of RFC4"]
-- Subunit of RFC [PMID:7651383], Rad24-RFC [PMID:10660302 "The 40 kDa species was found by mass spectrometry to contain Rfc2 and Rfc3"],
+  [source: PMID:14530260 "we use this activity to determine that RFC3 supplies a catalytic arginine to the ATP site of RFC4"]
+- Subunit of RFC [PMID:7651383], Rad24-RFC [source: PMID:10660302 "The 40 kDa species was found by mass spectrometry to contain Rfc2 and Rfc3"],
   Ctf18-RFC [PMID:11389843], Elg1-RFC [PMID:12912927; cryo-EM PMID:38427736].
-- Rad24-RFC loads the 9-1-1 checkpoint clamp [PMID:12604797 "the RFC-Rad24 clamp loader loads the Rad17/3/1 clamp around partial duplex DNA in an ATP-dependent process"].
+- Rad24-RFC loads the 9-1-1 checkpoint clamp [source: PMID:12604797 "the RFC-Rad24 clamp loader loads the Rad17/3/1 clamp around partial duplex DNA in an ATP-dependent process"].
 - Ctf18-RFC unloads PCNA [PMID:15964801].
 
 ### Complex-level / inferred (not dissected for Rfc3)

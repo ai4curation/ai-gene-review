@@ -18,36 +18,27 @@ PMIDs consulted: 1567896, 3512540, 9693004, 3007935, 3902503, 9756872,
 
 - Reconstituted PutP accumulates proline driven by a Na+ electrochemical
   gradient, not by proton motive force alone; ~1:1 Na+:proline
-  [PMID:3512540 "More than a 10-fold accumulation was seen with a sodium
-  electrochemical gradient while no accumulation was found with proton motive
-  force alone"; "The stoichiometry of the co-transport system was approximately
-  one Na+ for one proline"].
+  [source: PMID:3512540 "More than a 10-fold accumulation was seen with a sodium electrochemical gradient while no accumulation was found with proton motive force alone"] [source: PMID:3512540 "The stoichiometry of the co-transport system was approximately one Na+ for one proline"].
 - Purified His-tagged PutP reconstituted inside-out accumulates proline with
   Na+ or Li+ gradients; pH gradient does not drive transport
-  [PMID:9693004 "Reconstituted PutP is able to accumulate proline against a
-  concentration gradient in the presence of an inwardly directed
-  electrochemical Na+ or Li+ gradient, while a pH gradient does not affect
-  transport"].
+  [source: PMID:9693004 "Reconstituted PutP is able to accumulate proline against a concentration gradient in the presence of an inwardly directed electrochemical Na+ or Li+ gradient, while a pH gradient does not affect transport"].
 - Na+ binds the carrier even in the absence of proline; Cys-344 (TM VIII)
   implicated in high-affinity Na+/proline binding
-  [PMID:1567896 "Na+ alone, even in the absence of proline, partially protected
-  it from the NEM-inactivation"].
-- Cys residues are not essential for transport [PMID:3053687 "these cysteine
-  residues are not essential for proline transport"]; R257C alters cation
+  [source: PMID:1567896 "Na+ alone, even in the absence of proline, partially protected it from the NEM-inactivation"].
+- Cys residues are not essential for transport [source: PMID:3053687 "these cysteine residues are not essential for proline transport"]; R257C alters cation
   dependence of proline binding [PMID:3053649]; R376K abolishes activity
   [PMID:8119910].
 - Genetic: putP mutants lack high-affinity proline transport
-  [PMID:3007935 "They had no high affinity proline transport activity"]; putP
+  [source: PMID:3007935 "They had no high affinity proline transport activity"]; putP
   lies in the put cluster with putA (PutA is the autogenous repressor and
-  proline dehydrogenase) [PMID:28712849 "the Na+-proline transporter PutP"].
+  proline dehydrogenase) [source: PMID:28712849 "the Na+-proline transporter PutP"].
 
 ## Location: cytoplasmic (inner) membrane, 13 TM
 
 - 35 kDa (anomalous mobility) cytoplasmic membrane protein
-  [PMID:3902503 "was identified as a 35 kDa cytoplasmic membrane protein"].
+  [source: PMID:3902503 "was identified as a 35 kDa cytoplasmic membrane protein"].
 - Topology: 13 TMs, N-terminus periplasmic, C-terminus cytoplasmic
-  [PMID:9756872 "the protein consists of 13 TMs with the N terminus on the
-  outside and the C terminus facing the cytoplasm"].
+  [source: PMID:9756872 "the protein consists of 13 TMs with the N terminus on the outside and the C terminus facing the cytoplasm"].
 - Global topology (C-terminal PhoA/GFP tagging) [PMID:15919996] and inner
   membrane proteomics [PMID:17309111] corroborate.
 - Homodimer in inner membrane preparations [PMID:16079137 per UniProt].
@@ -59,8 +50,7 @@ PMIDs consulted: 1567896, 3512540, 9693004, 3007935, 3902503, 9756872,
   (Reed et al. 2006 PNAS, "Systems approach to refining genome annotation"),
   which UniProt cites for the propionate function: a transposition of two
   digits (459 vs 549). Recorded as a source defect (WRONG_REFERENCE, EcoCyc).
-- PMID:17088549 assigns putP a transport function [PMID:17088549 "leading to the
-  functional assignment of eight ORFs (yjjLMN, yeaTU, dctA, idnT, and putP)"].
+- PMID:17088549 assigns putP a transport function [source: PMID:17088549 "leading to the functional assignment of eight ORFs (yjjLMN, yeaTU, dctA, idnT, and putP)"].
   Full text (PMC) shows the evidence is a growth-rate defect of the deletion on
   propionate, increased putP expression on propionate, and homology to MctP; no
   uptake assay. So propionate transport by PutP is plausible but indirect; kept

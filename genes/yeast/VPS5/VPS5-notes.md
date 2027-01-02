@@ -28,22 +28,22 @@
 
 - 675 aa sorting nexin; synonyms GRD2, PEP10, VPT5. N-terminal disordered region (~1-278),
   PX domain 279-394 (PROSITE), Vps5 C-terminal BAR region (Pfam PF09325; CDD BAR_Vps5p).
-- Homologue of human SNX1 [PMID:9285823 "The VPS5 gene is predicted to encode a very hydrophilic protein of 675 amino acids that shows significant sequence homology with mammalian sorting nexin-1."].
-- Paralog Vin1 (YKR078W) from the whole-genome duplication [PMID:35938928 "Vin1 and Vps5 arose from a single ancestral gene during a whole-genome duplication (WGD) event"]. Vin1 pairs with Vrl1 to form the VINE complex, not retromer.
-- The VAM10 ORF lies inside VPS5 [PMID:40234461 "the VAM10 gene is embedded in VPS5 and deleted with it"]. vps5 deletion
+- Homologue of human SNX1 [source: PMID:9285823 "The VPS5 gene is predicted to encode a very hydrophilic protein of 675 amino acids that shows significant sequence homology with mammalian sorting nexin-1."].
+- Paralog Vin1 (YKR078W) from the whole-genome duplication [source: PMID:35938928 "Vin1 and Vps5 arose from a single ancestral gene during a whole-genome duplication (WGD) event"]. Vin1 pairs with Vrl1 to form the VINE complex, not retromer.
+- The VAM10 ORF lies inside VPS5 [source: PMID:40234461 "the VAM10 gene is embedded in VPS5 and deleted with it"]. vps5 deletion
   phenotypes on vacuole morphology therefore need a VAM10-complemented control, as Chen et
   al. 2025 used.
 
 ## Complex membership
 
-- Vps5 and Vps17 form a heterodimer [PMID:9285823 "Biochemical cross-linking studies demonstrated that Vps5p and Vps17p physically interact."]; the C-terminal halves (BAR) are necessary and sufficient [PMID:12181349 "the C-terminal halves of Vps5p and Vps17p, which contain the coiled-coils domains, are necessary and sufficient for their interaction"].
-- Retromer pentamer: Vps35-Vps29-Vps26 plus Vps5-Vps17 [PMID:9700157 "This complex, designated here as the retromer complex, assembles from two distinct subcomplexes comprising (a) Vps35p, Vps29p, and Vps26p; and (b) Vps5p and Vps17p."]. ComplexPortal CPX-1653.
-- Vps5 (not Vps17) carries the retromer assembly domain in its N-terminus [PMID:12181349 "We have also mapped the retromer assembly domain to the N-terminal half of Vps5p"]. Mapped later:
-  - a PL motif binding Vps29 plus [K/R]Φ and LF motifs contacting Vps29-Vps35 [PMID:40234461 "Here, we show that Vps5 binds both Vps29 and Vps35 subunits through its unstructured N-terminal domain."];
-  - S. cerevisiae Vps5 FTDPL (pocket) and PRILFDS (sheet) motifs at aa 155-198 [PMID:38598303 "these data suggest that Vps5 interacts with Vps29 through an N-terminal bipartite pocket- and sheet-binding motif that is critical for both retromer assembly and efficient sorting"].
-  - Vps17's N-terminus does not bind retromer [PMID:40234461 "Vps17 also has a long N-terminal unstructured domain but does not have a conserved PL motif"].
-- Vps26 promotes the CSC-SNX-BAR interaction [PMID:11598206 "Vps26p promotes the interactions between the cargo-selective component Vps35p and the structural components Vps5p/Vps17p."]; Vps29's hydrophobic pocket is needed for SNX assembly [PMID:15965486].
-- Alternative retromers: the PROPPINs Atg18 and Atg21 bind the CSC competitively with Vps5/Vps17 [PMID:35574911 "The binding of Atg18 to Vps35 is competitive with the sorting nexin dimer Vps5 and Vps17."; PMID:42135947]. Snx3 forms its own retromer coat and hybrid coats with Vps5-Vps17 [PMID:41699388].
+- Vps5 and Vps17 form a heterodimer [source: PMID:9285823 "Biochemical cross-linking studies demonstrated that Vps5p and Vps17p physically interact."]; the C-terminal halves (BAR) are necessary and sufficient [source: PMID:12181349 "the C-terminal halves of Vps5p and Vps17p, which contain the coiled-coils domains, are necessary and sufficient for their interaction"].
+- Retromer pentamer: Vps35-Vps29-Vps26 plus Vps5-Vps17 [source: PMID:9700157 "This complex, designated here as the retromer complex, assembles from two distinct subcomplexes comprising (a) Vps35p, Vps29p, and Vps26p; and (b) Vps5p and Vps17p."]. ComplexPortal CPX-1653.
+- Vps5 (not Vps17) carries the retromer assembly domain in its N-terminus [source: PMID:12181349 "We have also mapped the retromer assembly domain to the N-terminal half of Vps5p"]. Mapped later:
+  - a PL motif binding Vps29 plus [K/R]Φ and LF motifs contacting Vps29-Vps35 [source: PMID:40234461 "Here, we show that Vps5 binds both Vps29 and Vps35 subunits through its unstructured N-terminal domain."];
+  - S. cerevisiae Vps5 FTDPL (pocket) and PRILFDS (sheet) motifs at aa 155-198 [source: PMID:38598303 "these data suggest that Vps5 interacts with Vps29 through an N-terminal bipartite pocket- and sheet-binding motif that is critical for both retromer assembly and efficient sorting"].
+  - Vps17's N-terminus does not bind retromer [source: PMID:40234461 "Vps17 also has a long N-terminal unstructured domain but does not have a conserved PL motif"].
+- Vps26 promotes the CSC-SNX-BAR interaction [source: PMID:11598206 "Vps26p promotes the interactions between the cargo-selective component Vps35p and the structural components Vps5p/Vps17p."]; Vps29's hydrophobic pocket is needed for SNX assembly [PMID:15965486].
+- Alternative retromers: the PROPPINs Atg18 and Atg21 bind the CSC competitively with Vps5/Vps17 [source: PMID:35574911 "The binding of Atg18 to Vps35 is competitive with the sorting nexin dimer Vps5 and Vps17."] (PMID:42135947). Snx3 forms its own retromer coat and hybrid coats with Vps5-Vps17 [PMID:41699388].
 - High-throughput interaction rows (Uetz Y2H, Gavin and Michaelis AP-MS, Tarassov PCA,
   Vollert PX-domain Y2H) recover Vps17, Vps35 and Vps26 (Pep8). Vollert & Uetz also found
   Yip1-family partners [PMID:15263065].
@@ -52,17 +52,17 @@
 
 1. **PI3P binding by the PX domain.** Yu & Lemmon found all but one yeast PX domain bind
    PtdIns3P (low affinity for most) [PMID:11557775]; Burda et al. showed it specifically for
-   Vps5 and Vps17 [PMID:12244127 "We demonstrate that the PX domains of Vps5p and Vps17p specifically bind to PtdIns3P in vitro and in vivo."]. Vps5/Vps17 redistribute to the cytoplasm when PtdIns3P falls (vps30Δ, vps38Δ) [PMID:12244127].
+   Vps5 and Vps17 [source: PMID:12244127 "We demonstrate that the PX domains of Vps5p and Vps17p specifically bind to PtdIns3P in vitro and in vivo."]. Vps5/Vps17 redistribute to the cytoplasm when PtdIns3P falls (vps30Δ, vps38Δ) [PMID:12244127].
 2. **Membrane bending (SNX-BAR).** Purified full-length Vps5-Vps17 tubulates PI3P-containing
-   liposomes and GUVs; without PI3P there is no binding and no tubulation [PMID:28100638 "The SNX-BAR heterodimer thus requires PI-3-P binding for membrane recruitment and tubulation activity."].
-   At high concentration the SNX-BARs alone constrict supported tubes to a 19 nm radius [PMID:36644906 "High concentrations of sorting nexins alone constrict membrane tubes to an invariant radius of 19 nm."].
+   liposomes and GUVs; without PI3P there is no binding and no tubulation [source: PMID:28100638 "The SNX-BAR heterodimer thus requires PI-3-P binding for membrane recruitment and tubulation activity."].
+   At high concentration the SNX-BARs alone constrict supported tubes to a 19 nm radius [source: PMID:36644906 "High concentrations of sorting nexins alone constrict membrane tubes to an invariant radius of 19 nm."].
    Cryo-ET of C. thermophilum retromer on Vps5-coated tubules: "a membrane-associated Vps5 array, from which arches of retromer extend away from the membrane surface" [PMID:30224749].
    GO term: GO:0180020 membrane bending activity (checked in OLS). The PomBase GO-CAM
    gomodel:693b3c0900002174 uses exactly this term for the S. pombe retromer tubulation
    complex (vps5 + vps17).
 3. **Recruiting the CSC to membranes (protein-membrane adaptor).** The Vps5 PL motif is needed
-   for retromer recruitment to tubules and for Vps10 recycling [PMID:40234461 "A Pro-Leu (PL) motif in Vps5 binds Vps29 and is required for association with Retromer on membrane tubules in vitro, and for the proper recycling of the Vps10 cargo in Saccharomyces cerevisiae."].
-   In vivo the CSC needs Vps5-Vps17 for endosomal (not vacuolar) localisation [PMID:22593205 "the Vps5 and Vps17 sorting nexins are required for recruitment to endosomes, and the GTP-loaded form of Ypt7 is required for vacuole localization."].
+   for retromer recruitment to tubules and for Vps10 recycling [source: PMID:40234461 "A Pro-Leu (PL) motif in Vps5 binds Vps29 and is required for association with Retromer on membrane tubules in vitro, and for the proper recycling of the Vps10 cargo in Saccharomyces cerevisiae."].
+   In vivo the CSC needs Vps5-Vps17 for endosomal (not vacuolar) localisation [source: PMID:22593205 "the Vps5 and Vps17 sorting nexins are required for recruitment to endosomes, and the GTP-loaded form of Ypt7 is required for vacuole localization."].
    GO term: GO:0043495 protein-membrane adaptor activity (definition: brings a protein complex
    to a membrane via lipid binding). SGD has this term on VPS17 (contributes_to, IMP
    PMID:12181349); the S. pombe Snx3 activity in gomodel:693b3c0900002174 uses it too.
@@ -75,7 +75,7 @@
 
 ## Location
 
-- Cytosolic pool plus peripheral membrane pool [PMID:9175702 "Fractionation studies indicate that Vps5p is distributed between a free cytosolic pool and a particulate fraction containing Golgi, transport vesicles, and possibly endosomes, but lacking vacuolar membranes."]; ~40-60% soluble [PMID:9700157].
+- Cytosolic pool plus peripheral membrane pool [source: PMID:9175702 "Fractionation studies indicate that Vps5p is distributed between a free cytosolic pool and a particulate fraction containing Golgi, transport vesicles, and possibly endosomes, but lacking vacuolar membranes."]; ~40-60% soluble [PMID:9700157].
 - Endosome: IF of the membrane-associated pool on the class E compartment [PMID:9175702];
   immunogold at the rims of the prevacuolar endosome [PMID:9700157]; Vps5-GFP and Vps17-GFP
   endosomal puncta [PMID:22593205]; Vps17-coated tubules bud from endosomes and carry Vps10
@@ -93,7 +93,7 @@
 - Endosome-to-Golgi retrieval of Vps10 and late-Golgi membrane proteins (A-ALP, Kex2)
   [PMID:9175702; PMID:9285823; PMID:9700157]. In vps5Δ Vps10-mNeonGreen accumulates on
   fragmented vacuoles; a PX-BAR-only Vps5 (Δ1-280) does not rescue [PMID:40234461].
-- Snx3 cargo (Ear1, Ste13) also mislocalise in vps5Δ or vps17Δ [PMID:41699388 "showed significant mislocalization to vacuoles not only in snx3Δ, but also in vps5Δ or vps17Δ cells, suggesting that the Snx3 recycling pathway requires SNX-BARs for its function."].
+- Snx3 cargo (Ear1, Ste13) also mislocalise in vps5Δ or vps17Δ [source: PMID:41699388 "showed significant mislocalization to vacuoles not only in snx3Δ, but also in vps5Δ or vps17Δ cells, suggesting that the Snx3 recycling pathway requires SNX-BARs for its function."].
   Strubel et al. 2026 [PMID:42135947] instead state that Ear1 sorting is normal in vps17Δ
   (citing their ref. 43, reference list not cached). Conflict noted, not resolved.
 - Vacuole morphology: vps5Δ/vps17Δ give fragmented vacuoles [PMID:9285823] and

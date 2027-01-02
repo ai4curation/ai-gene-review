@@ -12,7 +12,7 @@ No provider deep-research report was generated for this gene. These notes were w
 ### Core function evidence
 
 - phosphoribosylformylglycinamidine synthase activity (GO:0004642):
-  [PMID:2659070 "The purL gene of Escherichia coli encoding the enzyme formylglycinamidine ribonucleotide (FGAM) synthetase which catalyzes the conversion of formylglycinamide ribonucleotide (FGAR), glutamine, and MgATP to FGAM, glutamate, ADP, and Pi has been cloned and sequenced."]
+  [source: PMID:2659070 "The purL gene of Escherichia coli encoding the enzyme formylglycinamidine ribonucleotide (FGAM) synthetase which catalyzes the conversion of formylglycinamide ribonucleotide (FGAR), glutamine, and MgATP to FGAM, glutamate, ADP, and Pi has been cloned and sequenced."]
 
 ### Decisions other than ACCEPT
 

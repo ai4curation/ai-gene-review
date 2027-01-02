@@ -33,8 +33,7 @@ cached publications, the UniProt entries and a sequence comparison
   proteoliposomes driven by "An inward-directed electrochemical sodium gradient"; ITC indicated
   "1:1:1 Na+:Si(OH)4:SIT stoichiometry" [PMID:27305972]. TpSIT3 (a T. pseudonana paralog, NOT SIT1)
   was reconstituted earlier: "silicon uptake was found to be dependent upon an applied sodium
-  gradient" [PMID:22530967; the T. pseudonana SIT in that paper is identified as TpSIT3 in
-  PMID:27305972, "similar to previous results with TpSIT3 (ref. 30)"].
+  gradient" [source: PMID:27305972 "similar to previous results with TpSIT3 (ref. 30)"] (the T. pseudonana SIT in that paper is identified as TpSIT3 in) (PMID:22530967).
 - AlphaFold modelling predicts a conserved SIT fold with a central polar binding site "consistent
   with an alternating access mechanism of transport" [PMID:36191629].
 - TpSIT1 itself has never been purified or assayed for transport in vitro. Knight et al. found
@@ -79,10 +78,10 @@ need not re-check them:
   "SIT3, silicic acid transporter-like protein".
 
 The two donors are not equal. The paralog identity of the TpSIT3 donor is stated in
-[PMID:27305972 "TpSIT3, NaSIT and PtSIT1 were reconstituted into proteoliposomes preloaded with 6 mM Zn acetate"],
+[source: PMID:27305972 "TpSIT3, NaSIT and PtSIT1 were reconstituted into proteoliposomes preloaded with 6 mM Zn acetate"],
 and the same paper qualifies it:
-[PMID:27305972 "PtSIT1 and NaSIT showed similar activity, but TpSIT3 gave a modest signal change that was only just discernible above background."]
-and [PMID:27305972 "Given the lower activity of TpSIT3 we chose to focus on characterizing the transport kinetics of PtSIT1 and NaSIT."].
+[source: PMID:27305972 "PtSIT1 and NaSIT showed similar activity, but TpSIT3 gave a modest signal change that was only just discernible above background."]
+and [source: PMID:27305972 "Given the lower activity of TpSIT3 we chose to focus on characterizing the transport kinetics of PtSIT1 and NaSIT."].
 So B7T1F4 carries the inference and B8C4N0 is a supporting conspecific donor. (The earlier
 PMID:22530967 citation for the paralog claim was wrong: that abstract names no paralog. It is
 retained only for the family-level sodium-dependence statement it does make.)

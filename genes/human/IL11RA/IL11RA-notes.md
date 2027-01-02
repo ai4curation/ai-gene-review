@@ -6,11 +6,11 @@ Reviewed 2026-12-23. Status DRAFT. All 22 GOA rows reviewed; rows sharing a term
 
 The ligand-binding alpha chain of the IL-11 receptor, a single-pass type I membrane protein of the
 type I cytokine receptor family. Alone it binds IL-11; with gp130 it forms high-affinity sites and
-signals [PMID:8637716 "Introduction of human gp130 into these cells resulted in high-affinity IL-11 binding sites and IL-11 dependent cellular proliferation."].
+signals [source: PMID:8637716 "Introduction of human gp130 into these cells resulted in high-affinity IL-11 binding sites and IL-11 dependent cellular proliferation."].
 A shed or spliced soluble form drives trans-signalling
-[PMID:26876177 "The resulting soluble IL-11R (sIL-11R) is biologically active and binds IL-11 to activate cells."].
+[source: PMID:26876177 "The resulting soluble IL-11R (sIL-11R) is biologically active and binds IL-11 to activate cells."].
 Loss of function causes craniosynostosis and dental anomalies
-[PMID:21741611 "IL11 signaling is essential for the normal development of craniofacial bones and teeth and that its function is to restrict suture fusion and tooth number"].
+[source: PMID:21741611 "IL11 signaling is essential for the normal development of craniofacial bones and teeth and that its function is to restrict suture fusion and tooth number"].
 
 ## Sources and limits
 

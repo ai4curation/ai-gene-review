@@ -122,21 +122,20 @@ The rule is enforced in code rather than by reading, over both scopes: for the
 29 genes this project reviewed from scratch
 (`treatment_rule_deviations`) and for the pre-existing reviews listed in
 [`data/phase3_scope.yaml`](RADICAL_SAM/data/phase3_scope.yaml)
-(`phase3_rule_conformance.deviations`). Both are asserted empty by
-`tests/test_radical_sam_synthesis.py`, so a later edit that breaks the rule
-reddens CI instead of going unnoticed. The rule's own second branch is recorded as
+(`phase3_rule_conformance.deviations`). Both were empty at
+the last run. The tests cover the script, not the reviews, so re-run it after
+editing one: a row that breaks the rule is then listed there. The rule's own second branch is recorded as
 `branch_uses` rather than silently allowed: 17 rows in Phase 4 and 6 in Phase 3,
 all on members whose catalysis is not established.
 
 Enforcing a rule written in prose needs one more thing: the `GO:0046872` line
 above ends "Keep only if the protein binds a separate metal ion", and the rule
 constant cannot express that, so a member with a genuine mononuclear metal site
-beside its cluster would score as a deviation and fail CI. Such a row goes in
+beside its cluster would score as a deviation. Such a row goes in
 [`data/rule_exceptions.yaml`](RADICAL_SAM/data/rule_exceptions.yaml) with the
 metal site and its evidence named, and is reported under
-`documented_rule_exceptions` — so honouring the documented branch never means
-editing a test. An entry that matches no row is reported as `stale` and fails the
-test, so the hatch cannot rot into an unchecked allowlist. It is empty today: no
+`documented_rule_exceptions` — so the documented branch is honoured in data,
+not in code. An entry that matches no row is reported as `stale`. It is empty today: no
 reviewed member has a separate metal site. Deliberately **not** the schema's
 `review.consistency_exception`, which is scoped to the `action_consistency.yaml`
 rules and whose validator warns when a row declares one but is in no
@@ -207,8 +206,8 @@ it still gained the SAM row and the cofactor core functions, like the rest.
 - [x] Apply it to BACSU/lipA, METEA/pqqE, POPTR/LIP1, POPTR/LIP1P-1,
       POPTR/LIP1P-2, PSEPK/PP_1969, PSEPK/PP_2482, PSEPK/bioB, PSEPK/hemN,
       PSEPK/lipA, PSEPK/moaA, PSEPK/pqqE, SACEN/eryCV, SCHPO/bio2, STAWA/cfr,
-      human/MOCS1 and yeast/BIO2. Both scopes now report zero deviations, and
-      the check runs in CI (see the rule table above)
+      human/MOCS1 and yeast/BIO2. Both scopes now report zero deviations
+      (see the rule table above)
 - [x] human/MOCS1 carried `status: INITIALIZED` although its 30 annotations were
       reviewed and it had 4 core functions. Corrected; `data_quality` is now empty
 - [x] Cross-check against the relevant modules — findings below
@@ -400,8 +399,7 @@ hardcoded; the project's own editorial choices are (the treatment rule itself,
 and which asserted values count as PflB-substrate pushes). Classifications are
 keyed on evidence codes rather than on lists of term ids wherever possible. Editing any of the 29
 reviews changes these figures, so re-run the script and commit the regenerated
-data in the same change — `tests/test_radical_sam_synthesis.py` fails until you
-do, and also checks that the totals quoted here actually partition.
+data; `rsam_synthesis.py --check` reports whether they are current.
 
 # Synthesis
 

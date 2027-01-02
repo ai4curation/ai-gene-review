@@ -8,10 +8,9 @@ alpha flavoprotein partner.
 ## Evidence journal
 
 - Activity: sulfite reductase (NADPH), sulfite + 3 NADPH -> H2S (EC 1.8.1.2, RHEA:13801), by
-  similarity to MET5 [UniProt:Q1K9C2 "FUNCTION: Catalyzes the reduction of sulfite to sulfide,
-  one of several"]; siroheme and [4Fe-4S] cofactors by similarity to E. coli CysI
-  [UniProt:Q1K9C2 "Note=Binds 1 siroheme per subunit."]; alpha2beta2 by similarity
-  [UniProt:Q1K9C2 "SUBUNIT: Alpha(2)-beta(2). The alpha component is a flavoprotein, the"].
+  similarity to MET5 [source: file:SCHPO/sir1/sir1-uniprot.txt "FUNCTION: Catalyzes the reduction of sulfite to sulfide, one of several"]; siroheme and [4Fe-4S] cofactors by similarity to E. coli CysI
+  [source: file:SCHPO/sir1/sir1-uniprot.txt "Note=Binds 1 siroheme per subunit."]; alpha2beta2 by similarity
+  [source: file:SCHPO/sir1/sir1-uniprot.txt "SUBUNIT: Alpha(2)-beta(2). The alpha component is a flavoprotein, the"].
 - Domains: flavodoxin-like FMN domain (Pfam PF00258, ~728-876), nitrite/sulfite reductase
   ferredoxin-like (PF03460 x2) and 4Fe-4S/siroheme (PF01077) domains; [4Fe-4S]/siroheme Cys
   ligands at 1328, 1334, 1373, 1377 [UniProt:Q1K9C2]. As for S. cerevisiae MET5, the FMN
@@ -21,9 +20,7 @@ alpha flavoprotein partner.
   paper; abstract-only cache does not mention sir1). Curator saw full text; the process is
   certainly correct for sulfite reductase. Deferred.
 - Indirect pombe evidence: sulfite reductase activity is a labile cytosolic Fe-S enzyme
-  activity that falls in gpx1 mutants [PMID:18162174 "Activity of sulfite reductase, a
-  labile Fe-S enzyme in the cytosol, was also dramatically lowered in the mutant in the
-  stationary phase."].
+  activity that falls in gpx1 mutants [source: PMID:18162174 "Activity of sulfite reductase, a labile Fe-S enzyme in the cytosol, was also dramatically lowered in the mutant in the stationary phase."].
 - PomBase GO-CAM gomodel:66a3e0bb00001342 activity 66a3e0bb00001438: sir1 enables GO:0004783
   in cytosol, part_of GO:0000103 (met10 is a separate GO:0004783 activity, 66a3e0bb00001449).
 - Module: aps_dependent_assimilatory_sulfate_reduction, sulfite reduction step, fungal

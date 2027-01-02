@@ -21,17 +21,15 @@ PubMed search and cached here (PMID:23273844).
   histidine-box motifs (142–146, 157–161, 238–244), and two N-glycosylation sites
   [file:mouse/Ch25h/Ch25h-uniprot.txt].
 - Not a cytochrome P450 — a non-haem diiron oxygenase
-  [PMID:9852097 "Unlike most other sterol hydroxylases, cholesterol 25-hydroxylase is not a cytochrome
-  P450, but rather it is a member of a small family of enzymes that utilize diiron
-  cofactors to catalyze the hydroxylation of hydrophobic substrates."].
+  [source: PMID:9852097 "Unlike most other sterol hydroxylases, cholesterol 25-hydroxylase is not a cytochrome P450, but rather it is a member of a small family of enzymes that utilize diiron cofactors to catalyze the hydroxylation of hydrophobic substrates."].
 - Catalysis requires the histidine clusters
-  [PMID:9852097 "clusters of histidine residues that are essential for catalytic activity"];
+  [source: PMID:9852097 "clusters of histidine residues that are essential for catalytic activity"];
   UniProt records the `HH->EE` mutation of His242-His243 as loss of function
   (`ECO:0000269|PubMed:9852097`).
 - UniProt gives two Rhea reactions (RHEA:21104, RHEA:46132) and EC 1.14.99.38, all with
   `ECO:0000269|PubMed:9852097`, and an Fe cation cofactor from the same paper.
 - Expression: low in many tissues, highest in lung
-  [PMID:9852097 "The murine gene is expressed at low levels in multiple"]; strongly induced in
+  [source: PMID:9852097 "The murine gene is expressed at low levels in multiple"]; strongly induced in
   activated macrophages and dendritic cells (below).
 
 ### Evolutionary grounding (this governs two REMOVEs)
@@ -78,23 +76,23 @@ Established **in this species**:
 - ER membrane localisation: PMID:9852097, recorded by UniProt with `ECO:0000269`.
 - Repression of sterol biosynthesis: Ch25h−/− BMDMs lose 25-HC and accumulate desmosterol,
   lanosterol and 7-dehydrocholesterol
-  [PMID:29033131 "indicating that Ch25h acts to repress cholesterol biosynthesis pathway activity"];
+  [source: PMID:29033131 "indicating that Ch25h acts to repress cholesterol biosynthesis pathway activity"];
   wild-type but not catalytically dead Ch25h represses Sqle
-  [PMID:29033131 "Overexpression of Ch25h could repress the sterol biosynthesis enzyme Sqle mRNA, whereas vector and Ch25hmut had no effect"].
+  [source: PMID:29033131 "Overexpression of Ch25h could repress the sterol biosynthesis enzyme Sqle mRNA, whereas vector and Ch25hmut had no effect"].
   The 1998 paper showed the same in transfected cells
-  [PMID:9852097 "the biosynthesis of cholesterol from acetate and suppresses the cleavage of"].
+  [source: PMID:9852097 "the biosynthesis of cholesterol from acetate and suppresses the cleavage of"].
 - Type I interferon induction
-  [PMID:23273844 "both types of IFNs induced expression of Ch25h within 3hrs"], and
+  [source: PMID:23273844 "both types of IFNs induced expression of Ch25h within 3hrs"], and
   IFNAR-dependence of TLR-driven induction
-  [PMID:23273844 "IFN receptor deficient (ifnar−/−) BMMs had abrogated Ch25h expression when treated with these agonists showing that Ch25h expression is IFN-dependent"].
+  [source: PMID:23273844 "IFN receptor deficient (ifnar−/−) BMMs had abrogated Ch25h expression when treated with these agonists showing that Ch25h expression is IFN-dependent"].
   GOA carries GO:0034340 only as ISS/ISO/IEA from human, so the mouse evidence is stronger
   than the evidence codes suggest; there is no way to express an evidence-code upgrade in
   this schema, so it is recorded here and in the row's `reason`.
 - Antiviral loss-of-function phenotypes
-  [PMID:23273844 "Ch25h−/− J2 BMMs displayed 5-fold increased susceptibility to VSV infection"] and
-  [PMID:23273844 "Ch25h-deficient mice were more susceptible to MHV68 lytic infection"].
+  [source: PMID:23273844 "Ch25h−/− J2 BMMs displayed 5-fold increased susceptibility to VSV infection"] and
+  [source: PMID:23273844 "Ch25h-deficient mice were more susceptible to MHV68 lytic infection"].
 - Lymphoid B-cell positioning
-  [PMID:22999953 "In Ch25h−/−, Cyp7b1−/−, and Hsd3b7−/− mice that had been reconstituted with wild-type BM cells, day 2-activated B cells failed to accumulate in outer follicles"].
+  [source: PMID:22999953 "In Ch25h−/−, Cyp7b1−/−, and Hsd3b7−/− mice that had been reconstituted with wild-type BM cells, day 2-activated B cells failed to accumulate in outer follicles"].
 
 **Inferred, not established in mouse:** the detailed mechanism by which 25-HC blocks
 virus–cell fusion (worked out with purified 25-HC and viral glycoprotein systems, and in

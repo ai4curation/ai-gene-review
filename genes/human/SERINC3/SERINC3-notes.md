@@ -19,9 +19,7 @@ incorporation into retroviral envelopes disrupts lipid asymmetry and restricts
 viral infectivity.
 
 The purified human protein flips PS, PE, and PC
-[PMID:37474505, "purified hSERINCs reconstituted into proteoliposomes induce
-flipping of phosphatidylserine (PS), phosphatidylethanolamine and
-phosphatidylcholine."]. This is the most direct molecular evidence and makes
+[source: PMID:37474505 "purified hSERINCs reconstituted into proteoliposomes induce flipping of phosphatidylserine (PS), phosphatidylethanolamine and phosphatidylcholine."]. This is the most direct molecular evidence and makes
 phospholipid scramblase activity the preferred term over the older generic
 molecular-carrier annotation.
 

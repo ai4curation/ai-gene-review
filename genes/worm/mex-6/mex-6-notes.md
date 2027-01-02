@@ -4,7 +4,7 @@ UniProt: Q09436 (MEX6_CAEEL) · WormBase: WBGene00003231 · ORF: AH6.5 · 467 aa
 Gene: mex-6 ("Muscle EXcess 6"). Paralog: mex-5 (Q9XUB2, WBGene00003230).
 
 These are a working research journal for the AI GO-annotation review. Provenance is
-recorded inline as `[PMID:xxxxx "verbatim quote"]`. **All cached publications for this
+recorded inline as `[source: PMID:xxxxx "verbatim quote"]`. **All cached publications for this
 gene are abstract-only** (`full_text_available: false` in each `publications/PMID_*.md`),
 so experimental IDA/IPI/IGI annotations are curated by WormBase from full text I cannot
 see — I defer to the curator on those per project guidelines and use UNDECIDED only where
@@ -12,13 +12,9 @@ neither the abstract nor UniProt can corroborate.
 
 ## Overriding caution: mex-5 is the dominant paralog
 
-mex-5 and mex-6 are "two nearly identical genes" [PMID:10882103 "We provide evidence that
-two nearly identical genes, mex-5 and mex-6, link PAR asymmetry to those subsequent protein
-asymmetries"]. Almost every mechanistic / biochemical study foregrounds **mex-5**:
+mex-5 and mex-6 are "two nearly identical genes" [source: PMID:10882103 "We provide evidence that two nearly identical genes, mex-5 and mex-6, link PAR asymmetry to those subsequent protein asymmetries"]. Almost every mechanistic / biochemical study foregrounds **mex-5**:
 - The RNA-recognition biochemistry (poly-U tract, low specificity, discriminator residue)
-  was done on **MEX-5** [PMID:17264081 "the TZF protein MEX-5, a primary anterior
-  determinant, is an RNA-binding protein that recognizes linear RNA sequences with high
-  affinity but low specificity"]. There is **no equivalent mex-6-specific biochemistry**.
+  was done on **MEX-5** [source: PMID:17264081 "the TZF protein MEX-5, a primary anterior determinant, is an RNA-binding protein that recognizes linear RNA sequences with high affinity but low specificity"]. There is **no equivalent mex-6-specific biochemistry**.
 - The P-granule/phase-separation mRNA-competition mechanism (PMID:27594427) was demonstrated
   for **MEX-5**, not mex-6.
 Therefore, for mex-6 I treat shared-family/paralog properties as inference and flag them,
@@ -28,23 +24,18 @@ and I rely on the sources that name **mex-6 explicitly** for the strongest calls
 
 1. **Redundant polarity/soma-germline function with mex-5.** mex-5 and mex-6 together link
    PAR cortical asymmetry to downstream cytoplasmic protein asymmetries; loss of both (not
-   either alone) produces the strong phenotype [PMID:10882103 "two nearly identical genes,
-   mex-5 and mex-6, link PAR asymmetry to those subsequent protein asymmetries"].
+   either alone) produces the strong phenotype [source: PMID:10882103 "two nearly identical genes, mex-5 and mex-6, link PAR asymmetry to those subsequent protein asymmetries"].
    UniProt summarizes: mex-6 "Functions with mex-5 to affect embryonic viability, establish
    soma germline asymmetry in embryos and establish plk-1, pie-1, mex-1, and pos-1 asymmetry
    in embryos ... Also affects formation of intestinal cells" (Q09436 CC FUNCTION, cites
    PubMed:10882103, PubMed:18199581).
 
 2. **MEX-6 is one of two cytoplasmic CCCH-finger proteins acting in the establishment phase
-   of zygote polarity.** [PMID:12588843 "The kinase PAR-1 and the CCCH finger proteins MEX-5
-   and MEX-6 also function during the establishment phase in a feedback loop to regulate
-   growth of the posterior domain"]. MEX-6 localization dynamics were imaged by GFP fusion
-   alongside MEX-5 [PMID:12588843 "we have analyzed the localization dynamics of PAR-2,
-   PAR-6, MEX-5, MEX-6 and PIE-1 in wild-type and mutant embryos"].
+   of zygote polarity.** [source: PMID:12588843 "The kinase PAR-1 and the CCCH finger proteins MEX-5 and MEX-6 also function during the establishment phase in a feedback loop to regulate growth of the posterior domain"]. MEX-6 localization dynamics were imaged by GFP fusion
+   alongside MEX-5 [source: PMID:12588843 "we have analyzed the localization dynamics of PAR-2, PAR-6, MEX-5, MEX-6 and PIE-1 in wild-type and mutant embryos"].
 
 3. **MEX-6 binds polo kinases PLK-1 and PLK-2 via their polo-box domains** (direct, mex-6
-   named). [PMID:18199581 "polo kinases, via their polo box domains, bind to and regulate
-   the activity of two key polarity proteins, MEX-5 and MEX-6"]. This underpins the IPI
+   named). [source: PMID:18199581 "polo kinases, via their polo box domains, bind to and regulate the activity of two key polarity proteins, MEX-5 and MEX-6"]. This underpins the IPI
    annotations GO:0019901 (protein kinase binding) and GO:0019904 (protein domain specific
    binding), curated by WormBase with `with` = plk-1 (WBGene00004042) and plk-2
    (WBGene00004043). UniProt: mex-6 "Interacts (probably when phosphorylated on Thr-190)
@@ -55,8 +46,7 @@ and I rely on the sources that name **mex-6 explicitly** for the strongest calls
    (UniProt MOD_RES 190 "Phosphothreonine", MUTAGEN T190A "Severe reduction in binding to
    plk-1 and plk-2"; MUTAGEN T190E phosphomimetic "severely abolishes interaction with plk-1
    and plk-2"), both citing PubMed:18199581. The paper's abstract describes the mechanism on
-   MEX-5's T186 [PMID:18199581 "MBK-2, a developmentally regulated DYRK2 kinase activated at
-   meiosis II, primes T(186) for subsequent polo kinase-dependent phosphorylation"], with
+   MEX-5's T186 [source: PMID:18199581 "MBK-2, a developmentally regulated DYRK2 kinase activated at meiosis II, primes T(186) for subsequent polo kinase-dependent phosphorylation"], with
    mex-6 assayed in the full text (UniProt MUTAGEN evidence is ECO:0000269|PubMed:18199581).
 
 5. **MEX-6 is required (redundantly with mex-5) for PLK-1 asymmetry.** UniProt DISRUPTION
@@ -93,9 +83,7 @@ and I rely on the sources that name **mex-6 explicitly** for the strongest calls
 MF (molecular function):
 - GO:0035925 mRNA 3'-UTR AU-rich region binding (IBA) — **MODIFY**. Ancestral TTP/ZFP36
   (AU-rich) specificity; nematode MEX proteins diverged (discriminator residue) and MEX-5
-  binds poly-U with low specificity, not AREs [PMID:17264081 "human TZF homologs
-  tristetraprolin and ERF-2 bind with high specificity to UUAUUUAUU elements ... mutation of
-  a single amino acid in each MEX-5 zinc finger confers tristetraprolin-like specificity"].
+  binds poly-U with low specificity, not AREs [source: PMID:17264081 "human TZF homologs tristetraprolin and ERF-2 bind with high specificity to UUAUUUAUU elements ... mutation of a single amino acid in each MEX-5 zinc finger confers tristetraprolin-like specificity"].
   Replace with the more accurate, already-curated GO:0003730 (mRNA 3'-UTR binding).
 - GO:0000289 nuclear-transcribed mRNA poly(A) tail shortening (IBA) — **MARK_AS_OVER_ANNOTATED**.
   Ancestral TTP deadenylation function (Reactome R-CEL-450513); no direct mex-6 deadenylation

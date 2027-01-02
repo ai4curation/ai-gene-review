@@ -12,19 +12,13 @@ isoform-specific function has been reported, so none of the annotations below ar
 isoform-scoped.
 
 Translation of the LINC00493 ORF and mitochondrial localisation of its product were
-established first: [PMID:33386847 "While proteomic analysis revealed that the LINC00493
-peptide interacts with many mitochondrial proteins, immunofluorescence assays showed that
-its peptide is mitochondrially localized."]
+established first: [source: PMID:33386847 "While proteomic analysis revealed that the LINC00493 peptide interacts with many mitochondrial proteins, immunofluorescence assays showed that its peptide is mitochondrially localized."]
 
 ## Three papers, three interactomes
 
 **2023, EMBO Rep (ccRCC).** SMIM26 binds AGK and SLC25A11:
-[PMID:37009826 "SMIM26, but not LINC00493, suppresses ccRCC growth and metastatic lung
-colonization by interacting with acylglycerol kinase (AGK) and glutathione transport
-regulator SLC25A11 via its N-terminus."] and
-[PMID:37009826 "Moreover, the formation of the SMIM26-AGK-SCL25A11 complex maintains
-mitochondrial glutathione import and respiratory efficiency, which is abrogated by AGK
-overexpression or SLC25A11 knockdown."]
+[source: PMID:37009826 "SMIM26, but not LINC00493, suppresses ccRCC growth and metastatic lung colonization by interacting with acylglycerol kinase (AGK) and glutathione transport regulator SLC25A11 via its N-terminus."] and
+[source: PMID:37009826 "Moreover, the formation of the SMIM26-AGK-SCL25A11 complex maintains mitochondrial glutathione import and respiratory efficiency, which is abrogated by AGK overexpression or SLC25A11 knockdown."]
 Both partners are inner-membrane-associated: SLC25A11 is the mitochondrial
 2-oxoglutarate/malate carrier of the inner membrane, and AGK (UniProt Q53H12) is a
 **lipid** kinase (EC 2.7.1.94/2.7.1.107) that is also a subunit of the TIM22 inner-membrane
@@ -33,25 +27,15 @@ AGK as the WITH/FROM partner, but AGK is not a protein kinase.
 
 **2025, Mol Cell (one-carbon metabolism).** A different interactome — sideroflexins and
 the mitoribosome:
-[PMID:40578345 "SMIM26 interacts with mitochondrial serine transporters SFXN1/2 and the
-mitoribosome, forming a functional triad that facilitates translation of the complex I
-subunit mt-ND5."] with the loss-of-function phenotype
-[PMID:40578345 "SMIM26 deletion is embryonic lethal in mice and impedes tumor growth in a
-xenograft model of folate-dependent acute myeloid leukemia."]
+[source: PMID:40578345 "SMIM26 interacts with mitochondrial serine transporters SFXN1/2 and the mitoribosome, forming a functional triad that facilitates translation of the complex I subunit mt-ND5."] with the loss-of-function phenotype
+[source: PMID:40578345 "SMIM26 deletion is embryonic lethal in mice and impedes tumor growth in a xenograft model of folate-dependent acute myeloid leukemia."]
 This is the paper behind GOA's `GO:0005743 mitochondrial inner membrane` (IDA) and
 `GO:0140978 mitochondrial large ribosomal subunit binding` (IDA).
 
 **2026, Genes Dev (respiratory chain).** A third interactome, and an explicit topology:
-[PMID:41991342 "In biochemical and single-molecule tracking studies, we found that SMIM26
-interacts with VDAC1/2 in the outer mitochondrial membrane and with SLC25A6 in the inner
-mitochondrial membrane."], [PMID:41991342 "It spans the intermembrane space and is
-phosphorylated at distinct residues."],
-[PMID:41991342 "Knockout cells are viable, but respiratory chain activity is strongly
-reduced."], [PMID:41991342 "Interestingly, knockout mice are not viable and die at early
-developmental stages."], and the summary claim
-[PMID:41991342 "Our work suggests that SMIM26 coordinates metabolite transport through the
-inner and outer mitochondrial membranes and is essential for respiratory chain function in
-vivo."]
+[source: PMID:41991342 "In biochemical and single-molecule tracking studies, we found that SMIM26 interacts with VDAC1/2 in the outer mitochondrial membrane and with SLC25A6 in the inner mitochondrial membrane."], [source: PMID:41991342 "It spans the intermembrane space and is phosphorylated at distinct residues."],
+[source: PMID:41991342 "Knockout cells are viable, but respiratory chain activity is strongly reduced."], [source: PMID:41991342 "Interestingly, knockout mice are not viable and die at early developmental stages."], and the summary claim
+[source: PMID:41991342 "Our work suggests that SMIM26 coordinates metabolite transport through the inner and outer mitochondrial membranes and is essential for respiratory chain function in vivo."]
 
 SLC25A6 is ADP/ATP translocase 3 (ANT3), the inner-membrane adenine nucleotide carrier —
 see this repository's `genes/human/SLC25A6` review, which describes it as an

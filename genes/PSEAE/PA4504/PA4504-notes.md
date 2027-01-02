@@ -12,28 +12,18 @@ was used. Reviewed together with PA4503 (DppB); see
 ### Identity
 
 - PA4504 is DppC, the second permease subunit of the DppBCDF dipeptide ABC
-  importer; PA14 ortholog PA14_58450 [PMID:25338022 "two encoding the
-  hydrophobic permeases PA14_58440 and PA14_58450 (dppC), and two encoding the
-  hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and
-  PA14_58490 (dppF)"]. The PAO1/PA14 mapping follows operon order (PA4503-PA4506).
+  importer; PA14 ortholog PA14_58450 [source: PMID:25338022 "two encoding the hydrophobic permeases PA14_58440 and PA14_58450 (dppC), and two encoding the hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and PA14_58490 (dppF)"]. The PAO1/PA14 mapping follows operon order (PA4503-PA4506).
 - Domains: Pfam PF00528 BPD_transp_1 and PF12911 OppC_N; PROSITE PS50928
   ABC_TM1; seven UniProt-predicted TM helices (the authors' TOPCONS analysis
-  gives six) [PMID:25338022 "Topology analysis of the two ABC-type permeases
-  DppB and DppC using the TOPCONS prediction software [33] revealed the typical
-  six α-helical transmembrane spanning domains"]; PANTHER PTHR43386 (official
+  gives six) [source: PMID:25338022 "Topology analysis of the two ABC-type permeases DppB and DppC using the TOPCONS prediction software [33] revealed the typical six α-helical transmembrane spanning domains"]; PANTHER PTHR43386 (official
   name "OLIGOPEPTIDE TRANSPORT SYSTEM PERMEASE PROTEIN APPC"), subfamily SF1.
 
 ### Literature and evidence type
 
 PMID:25338022 (Pletzer et al. 2014, full text cached) deleted the whole
-dppBCDF operon in PA14 [PMID:25338022 "In order to investigate the substrate
-profile of the ABC transporter DppBCDF, a deletion mutant of the dppBCDF operon
-was constructed"] and scored dipeptide use as N source by Biolog
-[PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant
-lacking the DppBCDF transporter system"] and phaseolotoxin sensitivity
-[PMID:25338022 "Our results demonstrate that PA14 is sensitive to phaseolotoxin
-and that it is specifically taken up by the dipeptide ABC transporter
-DppBCDF."]. There was no direct transport, binding or ATPase assay, no
+dppBCDF operon in PA14 [source: PMID:25338022 "In order to investigate the substrate profile of the ABC transporter DppBCDF, a deletion mutant of the dppBCDF operon was constructed"] and scored dipeptide use as N source by Biolog
+[source: PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant lacking the DppBCDF transporter system"] and phaseolotoxin sensitivity
+[source: PMID:25338022 "Our results demonstrate that PA14 is sensitive to phaseolotoxin and that it is specifically taken up by the dipeptide ABC transporter DppBCDF."]. There was no direct transport, binding or ATPase assay, no
 single-gene dppC mutant and no complementation of the operon deletion. The
 evidence is therefore IMP-type, not IDA. The claim that DppC is part of the
 dipeptide transporter is still sound: the two permeases form the translocation
@@ -54,9 +44,7 @@ and PA4504. Experimental MF annotations of these leaves in QuickGO:
 - GsiD (P75799): glutathione transmembrane transporter activity (EXP, EcoCyc).
 Nickel and glutathione (a tripeptide) are not dipeptides, so the node term is
 over-specific for this mixed-specificity clade, in which the binding protein
-sets the substrate [PMID:25338022 "The substrate specificity of ABC
-transporters is determined by its associated substrate-binding proteins
-(SBPs)."]. The parent PTN000765620 carries GO:0022857 transmembrane transporter
+sets the substrate [source: PMID:25338022 "The substrate specificity of ABC transporters is determined by its associated substrate-binding proteins (SBPs)."]. The parent PTN000765620 carries GO:0022857 transmembrane transporter
 activity (5 seeds: PA4504, E. coli GsiD, NikC and two others), which suits a
 clade of 96 leaves in 31 taxa.
 

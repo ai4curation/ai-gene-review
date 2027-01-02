@@ -6,12 +6,10 @@
 orthologues side by side, and its central result is that the *P. aeruginosa* mutant has no
 phenotype:
 
-[PMID:24989777 "Opposite to P. syringae NudC, the P. aeruginosa NudC deficiency as well as its
-overproduction had no visible impact on cells."]
+[source: PMID:24989777 "Opposite to P. syringae NudC, the P. aeruginosa NudC deficiency as well as its overproduction had no visible impact on cells."]
 
 An IMP is inferred from a *mutant phenotype*. Here the paper reports the absence of one, and says
-so as its headline conclusion: [PMID:24989777 "These results indicate that NudC from P. syringae,
-but not from P. aeruginosa is vital for bacteria."] So the evidence code is not merely weak, it
+so as its headline conclusion: [source: PMID:24989777 "These results indicate that NudC from P. syringae, but not from P. aeruginosa is vital for bacteria."] So the evidence code is not merely weak, it
 names the wrong kind of experiment — and the same paper does contain direct evidence of the right
 kind.
 
@@ -20,9 +18,7 @@ kind.
 It is not, as the title alone suggests, only about *P. syringae*. The *P. aeruginosa* enzyme was
 purified and assayed:
 
-[PMID:24989777 "We have investigated NudC Nudix proteins from the plant pathogen Pseudomonas
-syringae pv. tomato str. DC3000 and from the human pathogen Pseudomonas aeruginosa PAO1161. We
-found that these homologous enzymes are homodimeric and in vitro preferentially hydrolyse NADH."]
+[source: PMID:24989777 "We have investigated NudC Nudix proteins from the plant pathogen Pseudomonas syringae pv. tomato str. DC3000 and from the human pathogen Pseudomonas aeruginosa PAO1161. We found that these homologous enzymes are homodimeric and in vitro preferentially hydrolyse NADH."]
 
 That is in vitro enzymology on the annotated protein — **IDA**, and it reaches a specific activity,
 NADH hydrolysis, not the bare `hydrolase activity` the row carries. The strain, PAO1161, is a PAO1
@@ -101,6 +97,6 @@ finding and the redox half of the first knowledge gap were added as a result.
 ## PANTHER 19.0 IBA phylogenetic audit (2026-12-14)
 
 - **Tree placement (`nudC-phylo.yaml`)**: *P. aeruginosa* `nudC` (`UniProtKB:O86062`, `PA1823`) is leaf `PTN002451464` in `PTHR42904:SF6` (`NAD-CAPPED RNA HYDROLASE NUDT12`), 5 steps (`1` duplication `PTN008448240`, path length `1.801`) below the `LUCA` root `PTN000511346` (`154` leaves in `104` species across `5` subfamilies).
-- **`GO:0035529` (`NADH diphosphatase activity`, `ACCEPT`, `NO_FAILURE_CORE`)**: Supported by 5 `PTHR42904:SF6` seeds spanning both branches below `PTN000511346`, including 1:1 Gammaproteobacteria ortholog *E. coli* `nudC` (`UniProtKB:P32664`, `42%` identity over `182` aligned columns, tree distance `1.122`), and directly measured on purified *P. aeruginosa* NudC [PMID:24989777, "We found that these homologous enzymes are homodimeric and in vitro preferentially hydrolyse NADH."].
+- **`GO:0035529` (`NADH diphosphatase activity`, `ACCEPT`, `NO_FAILURE_CORE`)**: Supported by 5 `PTHR42904:SF6` seeds spanning both branches below `PTN000511346`, including 1:1 Gammaproteobacteria ortholog *E. coli* `nudC` (`UniProtKB:P32664`, `42%` identity over `182` aligned columns, tree distance `1.122`), and directly measured on purified *P. aeruginosa* NudC [source: PMID:24989777 "We found that these homologous enzymes are homodimeric and in vitro preferentially hydrolyse NADH."].
 - **`GO:0019677` (`NAD+ catabolic process`, `ACCEPT`, `NO_FAILURE_CORE`)**: Propagated from `PTN000511346` via Opisthokont `PTHR42904:SF6` seeds `UniProtKB:Q9BQG2` (`NUDT12`, `37%` identity over `183` aligned columns) and `SGD:S000003035` (`NPY1`, `30%` identity); conserved across bacterial `NudC` (`HAMAP-Rule:MF_00297`).
 - **`GO:0006742` (`NADP+ catabolic process`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`)**: Single-seed propagation from human `NUDT12` (`UniProtKB:Q9BQG2`, 23 steps below `PTN000511346`; alignment covers the `183`-column Nudix catalytic core while human `NUDT12` carries an additional N-terminal region `11-251`); retained as non-core dinucleotide pyrophosphatase promiscuity.

@@ -6,14 +6,14 @@ Reviewed 2026-12-23. Status DRAFT. All 34 GOA rows reviewed; rows sharing a term
 
 Type II transmembrane C-type lectin-like receptor, the earliest inducible surface antigen of activated
 lymphocytes, present as a disulfide-linked homodimer
-[PMID:11101293 "The protein, which exists as a disulfide-linked homodimer on the cell surface, crystallizes as a symmetrical dimer, similar to those formed by the related NK cell receptors Ly49A and CD94."]
-[PMID:8340758 "Protein sequence homology search revealed that CD69 is a new member of the Ca(2+)-dependent (C-type) lectin superfamily of type II transmembrane receptors"].
+[source: PMID:11101293 "The protein, which exists as a disulfide-linked homodimer on the cell surface, crystallizes as a symmetrical dimer, similar to those formed by the related NK cell receptors Ly49A and CD94."]
+[source: PMID:8340758 "Protein sequence homology search revealed that CD69 is a new member of the Ca(2+)-dependent (C-type) lectin superfamily of type II transmembrane receptors"].
 Two characterised ligand-driven roles: galectin-1 on dendritic cells suppressing Th17 commitment
-[PMID:24752896 "Functional assays with both human and mouse T cells demonstrated the role of CD69 in the negative effect of galectin-1 on Th17 differentiation."],
+[source: PMID:24752896 "Functional assays with both human and mouse T cells demonstrated the role of CD69 in the negative effect of galectin-1 on Th17 differentiation."],
 and oxidised LDL inducing PD-1 and NR4A receptors through NFAT
-[PMID:35930205 "CD69-mediated induction of PD-1 and NR4A3 was dependent on NFAT activation."].
+[source: PMID:35930205 "CD69-mediated induction of PD-1 and NR4A3 was dependent on NFAT activation."].
 A third, structural role is in cis on S1PR1
-[PMID:37039481 "Thus, our structural findings along with functional analyses demonstrate that CD69 acts in cis as a protein agonist of S1PR1, thereby promoting Gi-dependent S1PR1 internalization, loss of S1P gradient sensing, and inhibition of lymphocyte egress."].
+[source: PMID:37039481 "Thus, our structural findings along with functional analyses demonstrate that CD69 acts in cis as a protein agonist of S1PR1, thereby promoting Gi-dependent S1PR1 internalization, loss of S1P gradient sensing, and inhibition of lymphocyte egress."].
 
 ## Sources and limits
 

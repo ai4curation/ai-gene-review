@@ -17,8 +17,7 @@ papers instead.
 - Bauer et al. found that PEX13.1 is glycosomal in glucose-rich procyclic
   medium and shifts to an ER-associated pool under low glucose in endogenous
   Optiprep gradients that separate glycosome-rich fractions from lighter,
-  BiP-containing fractions [PMID:27339640, "Instead, the protein was found in
-  higher fractions (26–30), which also contained the ER resident protein BiP."].
+  BiP-containing fractions [source: PMID:27339640 "Instead, the protein was found in higher fractions (26–30), which also contained the ER resident protein BiP."].
   Both the endoplasmic reticulum and endoplasmic reticulum membrane rows are
   therefore kept as real but non-core locations. The low-glucose HA-tagged IFA
   line is treated as secondary because the transgenic low-glucose cells also
@@ -41,6 +40,6 @@ papers instead.
 
 ## TrypTag targeting warning and interpretation of ER fractionation
 
-The [TrypTag record for Tb927.10.14720](https://tryptag.org/database/Tb927.10.14720.json) identifies Q388D2 and sets `c.targetingWarning` to `y`. All 27 headers of the published TableS3 worksheet were checked. It contains the calls (N241 and Y241) but no targeting-warning column. Only N241 (C-terminal fusion) gives an above-background glycosome observation. Y241 is the N-terminal Golgi call with a weak glycosome signal. The paper defines weak separately from the whole-line faintness flags [PMID:36804636, “The ‘weak’ modifier was reserved for localizations with signal comparable to background auto-fluorescence (Supplementary Table 2).”].
+The [TrypTag record for Tb927.10.14720](https://tryptag.org/database/Tb927.10.14720.json) identifies Q388D2 and sets `c.targetingWarning` to `y`. All 27 headers of the published TableS3 worksheet were checked. It contains the calls (N241 and Y241) but no targeting-warning column. Only N241 (C-terminal fusion) gives an above-background glycosome observation. Y241 is the N-terminal Golgi call with a weak glycosome signal. The paper defines weak separately from the whole-line faintness flags [source: PMID:36804636 "The ‘weak’ modifier was reserved for localizations with signal comparable to background auto-fluorescence (Supplementary Table 2)."].
 
-Q388D2 ends in TKL, as does the protein described in the docking study [PMID:22809509, “the tripeptide TKL”]. The terminal signal matters for interpreting a C-terminal fusion [PMID:27339640, “This localization in low glucose was dependent on the presence of a C-terminal tripeptide sequence.”]. Endogenous fractionation demonstrates a conditional ER-associated pool but does not measure residence time. The authors consider transit during biogenesis [PMID:27339640, “TbPex13.1 may serve as a marker for following such trafficking in trypanosomes.”].
+Q388D2 ends in TKL, as does the protein described in the docking study [source: PMID:22809509 "the tripeptide TKL"]. The terminal signal matters for interpreting a C-terminal fusion [source: PMID:27339640 "This localization in low glucose was dependent on the presence of a C-terminal tripeptide sequence."]. Endogenous fractionation demonstrates a conditional ER-associated pool but does not measure residence time. The authors consider transit during biogenesis [source: PMID:27339640 "TbPex13.1 may serve as a marker for following such trafficking in trypanosomes."].

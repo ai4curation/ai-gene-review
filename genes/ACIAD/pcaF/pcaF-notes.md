@@ -18,8 +18,6 @@
 - pcaF is the third gene of the pcaIJFBDKCHG operon encoding the six
   protocatechuate-to-succinate/acetyl-CoA enzymes [PMID:8063101].
 - Orthologous CatF of Pseudomonas sp. B13 was shown to have 3-oxoadipyl-CoA
-  thiolase activity when expressed [PMID:11741863 "codes for a protein of 401
-  amino acid residues with a predicted mass of 41,678 Da with 3-oxoadipyl-CoA
-  thiolase activity"].
+  thiolase activity when expressed [source: PMID:11741863 "codes for a protein of 401 amino acid residues with a predicted mass of 41,678 Da with 3-oxoadipyl-CoA thiolase activity"].
 - Broad parents GO:0003988, GO:0016746, GO:0016747 are is_a ancestors of
   GO:0033812 (checked with runoak against go.db) and are reviewed TOO_GENERAL.

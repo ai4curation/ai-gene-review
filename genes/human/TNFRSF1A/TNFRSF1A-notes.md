@@ -12,28 +12,16 @@
 - The TRADD and RIPK1 rows can be folded into `GO:0005031 tumor necrosis factor
   receptor activity`, matching the existing treatment of the same mechanism.
   TRADD and RIPK1 recruitment to TNFR1 is the receptor's proximal death-domain
-  signaling function, not a separable generic binding activity [PMID:16611992
-  Competitive control of independent programs of tumor necrosis factor receptor-induced
-  cell death by TRADD and RIP1, "TRADD and RIP1 compete for recruitment to the
-  TNFR1 signaling complex"].
-- RFK has direct TNFR1-coupled signaling evidence [PMID:19641494 Riboflavin
-  kinase couples TNF receptor 1 to NADPH oxidase, "previously unrecognized
-  TNF-receptor-1 (TNFR1)-binding protein"], and SH3RF2 affects TNFR1 adaptor
-  recruitment [PMID:24130170 SH3RF2 functions as an oncogene by mediating PAK4
-  protein stability, "attenuates TRADD (TNFR-associated death domain) recruitment"].
+  signaling function, not a separable generic binding activity [source: PMID:16611992 "TRADD and RIP1 compete for recruitment to the TNFR1 signaling complex"] (Competitive control of independent programs of tumor necrosis factor receptor-induced cell death by TRADD and RIP1).
+- RFK has direct TNFR1-coupled signaling evidence [source: PMID:19641494 "previously unrecognized TNF-receptor-1 (TNFR1)-binding protein"] (Riboflavin kinase couples TNF receptor 1 to NADPH oxidase), and SH3RF2 affects TNFR1 adaptor
+  recruitment [source: PMID:24130170 "attenuates TRADD (TNFR-associated death domain) recruitment"] (SH3RF2 functions as an oncogene by mediating PAK4 protein stability).
   I kept both as `MODIFY` to the receptor activity rather than retaining bare
   `protein binding`.
-- GRN/progranulin binds the TNFR extracellular CRD2/CRD3 domains [PMID:24070898
-  Progranulin directly binds to the CRD2 and CRD3 of TNFR extracellular domains,
-  "CRD2 and CRD3 of TNFR are important for the interaction with PGRN"], but
+- GRN/progranulin binds the TNFR extracellular CRD2/CRD3 domains [source: PMID:24070898 "CRD2 and CRD3 of TNFR are important for the interaction with PGRN"] (Progranulin directly binds to the CRD2 and CRD3 of TNFR extracellular domains), but
   this is not `tumor necrosis factor binding`; with no precise TNFRSF1A-side
   molecular function term, the generic new IntAct row was removed.
-- UBB and MON2 from the 2004 pathway interactome [PMID:14743216 A physical and
-  functional map of the human TNF-alpha/NF-kappa B signal transduction pathway,
-  "tandem affinity purification, liquid-chromatography tandem mass spectrometry"]
-  and the three BioPlex 3.0 rows [PMID:33961781 Dual proteome-scale networks
-  reveal cell-specific remodeling of the human interactome, "proteome-scale,
-  cell-line-specific interaction networks"] are high-throughput AP-MS edges, so
+- UBB and MON2 from the 2004 pathway interactome [source: PMID:14743216 "tandem affinity purification, liquid-chromatography tandem mass spectrometry"] (A physical and functional map of the human TNF-alpha/NF-kappa B signal transduction pathway)
+  and the three BioPlex 3.0 rows [source: PMID:33961781 "proteome-scale, cell-line-specific interaction networks"] (Dual proteome-scale networks reveal cell-specific remodeling of the human interactome) are high-throughput AP-MS edges, so
   they were removed as uninformative TNFRSF1A functions.
 - The synthesized core-function section already had matching, reviewed process
   assertions in the body of the file. I changed `GO:0007249 canonical NF-kappaB

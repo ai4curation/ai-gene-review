@@ -9,19 +9,19 @@
   enzyme, unrelated to the GHMP-family ThrB of E. coli and B. subtilis.
 - Catalytic activity in the entry is the HAMAP reaction (L-homoserine + ATP =
   O-phospho-L-homoserine + ADP), step 4/5 of threonine synthesis from aspartate
-  [file:PSEAE/thrB/thrB-uniprot.txt "L-threonine biosynthesis; L-threonine from L-aspartate: step 4/5."].
+  [source: file:PSEAE/thrB/thrB-uniprot.txt "L-threonine biosynthesis; L-threonine from L-aspartate: step 4/5."].
 
 ## Biology (literature)
 
 - Cloning: hom, thrB and thrC cloned and sequenced; thrB lies apart from hom-thrC
   and its product resembles no known ThrB; insertional inactivation gave no
   phenotype, so an isozyme was postulated
-  [PMID:1333566 "No phenotype could be detected when the chromosomal thrB gene was inactivated by an insertion."].
+  [source: PMID:1333566 "No phenotype could be detected when the chromosomal thrB gene was inactivated by an insertion."].
 - Redundancy with ThrH: only the thrB thrH double mutant is a threonine
-  auxotroph [PMID:10220164 "In P. aeruginosa, threonine auxotrophy is observed only when both thrB and thrH are simultaneously inactivated."].
+  auxotroph [source: PMID:10220164 "In P. aeruginosa, threonine auxotrophy is observed only when both thrB and thrH are simultaneously inactivated."].
   ThrH is not an ATP-dependent kinase: it is a phosphoserine phosphatase with
   phosphoserine:homoserine phosphotransferase activity
-  [PMID:14699121 "ThrH has a novel phosphoserine:homoserine phosphotransferase activity"].
+  [source: PMID:14699121 "ThrH has a novel phosphoserine:homoserine phosphotransferase activity"].
   So ThrB is the ATP-dependent homoserine kinase of PAO1, inferred from family
   membership plus genetics.
 - No direct enzyme assay of purified PA5495 was found (PubMed search

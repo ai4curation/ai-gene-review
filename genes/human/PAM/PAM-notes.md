@@ -20,11 +20,8 @@ UniProt record, the GOA-cited papers, and additional papers cached with
 
 Experimental in human protein:
 - Bifunctional PHM + PAL activity of recombinant human PAM (CHO-expressed,
-  soluble truncation) [PMID:12699694 "The bifunctional PAM possesses two catalytic
-  domains in a single polypeptide, peptidylglycine alpha-hydroxylating
-  monooxygenase (PHM, EC 1.14.17.3) and peptidylamidoglycolate lyase (PAL, EC 4.3.2.5)"].
-- Metal content: Zn and Cu [PMID:12699694 "Inductively coupled plasma detected
-  0.62 mol of Zn(2+) and 1.25 mol of Cu(2+) per mol of bifunctional PAM"]; EDTA
+  soluble truncation) [source: PMID:12699694 "The bifunctional PAM possesses two catalytic domains in a single polypeptide, peptidylglycine alpha-hydroxylating monooxygenase (PHM, EC 1.14.17.3) and peptidylamidoglycolate lyase (PAL, EC 4.3.2.5)"].
+- Metal content: Zn and Cu [source: PMID:12699694 "Inductively coupled plasma detected 0.62 mol of Zn(2+) and 1.25 mol of Cu(2+) per mol of bifunctional PAM"]; EDTA
   reduces PAL activity, restored by Zn.
 - cDNA cloning and activity of truncated human PAM in COS cells [PMID:2357221].
 - Amidating activity of recombinant human luminal PAM measured by glyoxylate
