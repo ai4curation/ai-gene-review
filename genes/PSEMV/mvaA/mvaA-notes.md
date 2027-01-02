@@ -24,15 +24,15 @@ my own reading of the primary literature with inline provenance.
 
 The strain was isolated on mevalonate as sole carbon source and both mevalonate uptake and
 HMG-CoA reductase are mevalonate-inducible
-[PMID:6434521 "Pseudomonas sp. M, isolated from soil by elective culture on R,S-mevalonate as the sole source of carbon, possessed an inducible transport system for mevalonate."],
-[PMID:4019479 "Pseudomonas sp. M grown on mevalonate as the sole source of carbon has 200- to 800-fold induced levels of 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase."].
+[source: PMID:6434521 "Pseudomonas sp. M, isolated from soil by elective culture on R,S-mevalonate as the sole source of carbon, possessed an inducible transport system for mevalonate."],
+[source: PMID:4019479 "Pseudomonas sp. M grown on mevalonate as the sole source of carbon has 200- to 800-fold induced levels of 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase."].
 Induction is transcriptional, from the mva operon promoter
-[PMID:2477360 "Transcription in vivo was induced by mevalonate."].
+[source: PMID:2477360 "Transcription in vivo was induced by mevalonate."].
 So the physiological direction is **catabolic**: mevalonate is oxidised and acylated to
 HMG-CoA, the opposite of the biosynthetic direction used by class I enzymes.
-[PMID:2681185 "The enzyme catalyzes its normal catabolic reaction (mevalonate + 2 NAD+ + CoASH----HMG-CoA + 2NADH + 2H+)"].
+[source: PMID:2681185 "The enzyme catalyzes its normal catabolic reaction (mevalonate + 2 NAD+ + CoASH----HMG-CoA + 2NADH + 2H+)"].
 The purified enzyme converts (R)-mevalonate to (S)-HMG-CoA
-[PMID:4019479 "converted R-mevalonate (Km = 0.15 mM) to S-HMG-CoA"].
+[source: PMID:4019479 "converted R-mevalonate (Km = 0.15 mM) to S-HMG-CoA"].
 HMG-CoA is then cleaved by the mvaB HMG-CoA lyase (P13703) to acetyl-CoA + acetoacetate,
 completing mevalonate catabolism.
 
@@ -45,21 +45,21 @@ in a database record, so it is recorded here rather than as a `source_defect`.
 
 This is the single most important point for the GO review. The enzyme is NAD(H)-specific:
 
-- [PMID:8810898 "The 102-residue small domain of the 428-residue NAD(H)-dependent HMG-CoA reductase of Pseudomonas mevalonii (EC 1.1.1.88) binds NAD(H) at a distinctive, non-Rossmann dinucleotide binding fold."]
+- [source: PMID:8810898 "The 102-residue small domain of the 428-residue NAD(H)-dependent HMG-CoA reductase of Pseudomonas mevalonii (EC 1.1.1.88) binds NAD(H) at a distinctive, non-Rossmann dinucleotide binding fold."]
 - Asp146 hydrogen-bonds the NAD 2'-OH. Engineering it away raises relative NADP+ specificity by
   three to four orders of magnitude, which is the measure of how poor wild-type NADP+ use is:
-  [PMID:8810898 "Mutation of Asp146 to Ala or Gly increased the specificity for NADP+, expressed as the ratio of kcat/K(m) for NADP+ to kcat/K(m) for NAD+, 1200-fold (enzyme D146G) and 6700-fold (enzyme D146A)."].
+  [source: PMID:8810898 "Mutation of Asp146 to Ala or Gly increased the specificity for NADP+, expressed as the ratio of kcat/K(m) for NADP+ to kcat/K(m) for NAD+, 1200-fold (enzyme D146G) and 6700-fold (enzyme D146A)."].
   Even after those substitutions NADH remains the better cofactor
-  [PMID:29224355 "its mutation to alanine, glycine, asparagine, or serine did not switch cofactor preference"].
+  [source: PMID:29224355 "its mutation to alanine, glycine, asparagine, or serine did not switch cofactor preference"].
 - A later survey states the specificity flatly:
-  [PMID:29224355 "Some class II enzymes use only NADH, including the HMGRs from Pseudomonas mevalonii (PmHMGR)"].
+  [source: PMID:29224355 "Some class II enzymes use only NADH, including the HMGRs from Pseudomonas mevalonii (PmHMGR)"].
 
 Sequence basis (checked with `ai-gene-review sequence-read residues`, all matching
 UniProtKB:P13702 sequence version 1): Asp146, Gln147, Leu148, Leu149, Thr192 — the positions
 PMID:8810898 mutated. The same paper's companion analysis of SpHMGR identifies the
 NADPH-preferring signature at the equivalent positions
-[PMID:29224355 "this serine residue appears to be highly conserved among HMGRs that prefer NADPH, while HMGRs that prefer NADH have a hydrophobic residue in this position"],
-[PMID:29224355 "such as Leu148 in PmHMGR"].
+[source: PMID:29224355 "this serine residue appears to be highly conserved among HMGRs that prefer NADPH, while HMGRs that prefer NADH have a hydrophobic residue in this position"],
+[source: PMID:29224355 "such as Leu148 in PmHMGR"].
 
 A global pairwise alignment of P13702 against Q8DNS5 (BLOSUM62, 40.7% identity; catalytic
 Glu83→Glu81, Lys267→Lys263, His381→His378 all aligned) maps P13702 Leu148 onto
@@ -69,25 +69,25 @@ mvaE active-site histidine — and Leu148→Ser528.
 
 ## Catalysis and structure
 
-- Glu83 is the catalytic acid: [PMID:2123872 "only mutant enzyme Glu83----Gln was essentially inactive under all conditions studied"].
-- His381 is the catalytic base: [PMID:1634543 "We identify His381 of Pseudomonas mevalonii 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase as the basic residue functional in catalysis."].
+- Glu83 is the catalytic acid: [source: PMID:2123872 "only mutant enzyme Glu83----Gln was essentially inactive under all conditions studied"].
+- His381 is the catalytic base: [source: PMID:1634543 "We identify His381 of Pseudomonas mevalonii 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase as the basic residue functional in catalysis."].
 - Lys267 completes the charge-relay system; replacing it with aminoethylcysteine restores activity,
   showing a precisely positioned positive charge is required (PMID:10413460).
-- First class II HMGR structure: [PMID:7792601 "The crystal structure of HMG-CoA reductase from Pseudomonas mevalonii was determined at 3.0 angstrom resolution by multiple isomorphous replacement."]
+- First class II HMGR structure: [source: PMID:7792601 "The crystal structure of HMG-CoA reductase from Pseudomonas mevalonii was determined at 3.0 angstrom resolution by multiple isomorphous replacement."]
 - Ternary complexes show the flap domain closing over the site:
-  [PMID:10377386 "The structures of the ternary complexes reported here reveal a substrate-induced closing of the flap domain that completes the active site and aligns the catalytic histidine proximal to the thioester of HMG-CoA."]
+  [source: PMID:10377386 "The structures of the ternary complexes reported here reveal a substrate-induced closing of the flap domain that completes the active site and aligns the catalytic histidine proximal to the thioester of HMG-CoA."]
 - Oligomer: reported as a tetramer by gel filtration in 1985
-  [PMID:4019479 "The enzyme thus appears to be a tetramer."], revised to a hexamer
-  [PMID:9232206 "indicated that the active form of P. mevalonii HMG-CoA reductase was a hexamer and not a dimer as previously thought"].
+  [source: PMID:4019479 "The enzyme thus appears to be a tetramer."], revised to a hexamer
+  [source: PMID:9232206 "indicated that the active form of P. mevalonii HMG-CoA reductase was a hexamer and not a dimer as previously thought"].
   UniProt still says "Homotetramer"; the discrepancy is noted in that reference's `reference_review`.
 
 ## Statin insensitivity (class II)
 
-[PMID:15152097 "The statin drug Lovastatin inhibited both the conversion of HMG-CoA to mevalonate and the reverse of this reaction."],
-[PMID:15152097 "K(i) values were millimolar."],
-[PMID:15152097 "The over 10(4)-fold difference in statin K(i) values that distinguishes the two classes of HMG-CoA reductase"].
+[source: PMID:15152097 "The statin drug Lovastatin inhibited both the conversion of HMG-CoA to mevalonate and the reverse of this reaction."],
+[source: PMID:15152097 "K(i) values were millimolar."],
+[source: PMID:15152097 "The over 10(4)-fold difference in statin K(i) values that distinguishes the two classes of HMG-CoA reductase"].
 This enzyme is the defining class II sequence
-[PMID:10068515 "we propose the catalytic domain of the human enzyme and the enzyme from Pseudomonas mevalonii as the canonical sequences for Class I and Class II HMG-CoA reductases, respectively"].
+[source: PMID:10068515 "we propose the catalytic domain of the human enzyme and the enzyme from Pseudomonas mevalonii as the canonical sequences for Class I and Class II HMG-CoA reductases, respectively"].
 
 ## GO terms checked (QuickGO / OLS, 2026-12-19)
 

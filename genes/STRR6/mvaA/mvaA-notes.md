@@ -20,30 +20,30 @@ Q8DNS5 is the only Gram-positive class II HMG-CoA reductase with both measured c
 and crystal structures, and PDBe maps 5WPJ to it at 100% identity over the full length. The
 organism mnemonic is STRR6 (which already exists as a directory in this repository) and the gene
 symbol in UniProt is `mvaA`, with ordered locus name spr1570, so the folder is
-`genes/STRR6/mvaA`. Sequence source: [PMID:11544234 "Here we report the 2,038,615-bp genomic sequence of the gram-positive bacterium S. pneumoniae R6."]
+`genes/STRR6/mvaA`. Sequence source: [source: PMID:11544234 "Here we report the 2,038,615-bp genomic sequence of the gram-positive bacterium S. pneumoniae R6."]
 
 ## What the protein does
 
 Third step of the mevalonate pathway, in the biosynthetic direction: HMG-CoA + 2 NADPH →
 mevalonate + CoA. S. pneumoniae has no methylerythritol-phosphate route
-[PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"]
+[source: PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"]
 and the pathway is essential, HMG-CoA reductase included
-[PMID:10894743 "Genetic disruption experiments have shown that five genes encoding proteins involved in this pathway (HMG-CoA synthase, HMG-CoA reductase, mevalonate kinase, phosphomevalonate kinase, and mevalonate diphosphate decarboxylase) are essential for the in vitro growth of Streptococcus pneumoniae under standard conditions."],
-[PMID:10894743 "The mevalonate pathway thus represents a potential antibacterial target in the low-G+C gram-positive cocci."].
+[source: PMID:10894743 "Genetic disruption experiments have shown that five genes encoding proteins involved in this pathway (HMG-CoA synthase, HMG-CoA reductase, mevalonate kinase, phosphomevalonate kinase, and mevalonate diphosphate decarboxylase) are essential for the in vitro growth of Streptococcus pneumoniae under standard conditions."],
+[source: PMID:10894743 "The mevalonate pathway thus represents a potential antibacterial target in the low-G+C gram-positive cocci."].
 
 Cofactor. Measured directly on the purified enzyme:
-[PMID:29224355 "Here, we present crystal structures of HMGR from Streptococcus pneumoniae (SpHMGR) alongside kinetic data of the enzyme"],
-[PMID:29224355 "These data show that although SpHMGR can use either cofactor for HMG-CoA reduction, NADPH is the preferred cofactor by approximately 280-fold in terms of kcat/Km, with both a lower Km and a higher kcat for NADPH as compared with NADH."]
+[source: PMID:29224355 "Here, we present crystal structures of HMGR from Streptococcus pneumoniae (SpHMGR) alongside kinetic data of the enzyme"],
+[source: PMID:29224355 "These data show that although SpHMGR can use either cofactor for HMG-CoA reduction, NADPH is the preferred cofactor by approximately 280-fold in terms of kcat/Km, with both a lower Km and a higher kcat for NADPH as compared with NADH."]
 and a structure with NADPH bound
-[PMID:29224355 "The crystal structure of NADPH-bound SpHMGR is the first structure of a class II HMGR bound to NADPH"].
+[source: PMID:29224355 "The crystal structure of NADPH-bound SpHMGR is the first structure of a class II HMGR bound to NADPH"].
 So **both** cofactor reactions are real for this protein, but NADPH is the physiological one by a
 wide margin. The NADH activity is 280-fold worse by catalytic efficiency, which is the basis for
 marking the NAD-specific GO row over-annotated rather than removing it.
 
 Structural basis of the preference, and the family-wide signature:
-[PMID:29224355 "This shift allows the 2′-phosphate of NADPH to interact with both conserved Ser146 in the center of the cofactor-helix and conserved Arg150 at the end of the helix, which also stacks with the NADPH adenine ring."],
-[PMID:29224355 "this serine residue appears to be highly conserved among HMGRs that prefer NADPH, while HMGRs that prefer NADH have a hydrophobic residue in this position"],
-[PMID:29224355 "such as Leu148 in PmHMGR"].
+[source: PMID:29224355 "This shift allows the 2′-phosphate of NADPH to interact with both conserved Ser146 in the center of the cofactor-helix and conserved Arg150 at the end of the helix, which also stacks with the NADPH adenine ring."],
+[source: PMID:29224355 "this serine residue appears to be highly conserved among HMGRs that prefer NADPH, while HMGRs that prefer NADH have a hydrophobic residue in this position"],
+[source: PMID:29224355 "such as Leu148 in PmHMGR"].
 
 Residues checked with `ai-gene-review sequence-read residues` against Q8DNS5 sequence version 1:
 Tyr144, Ser146 (UniProt BINDING 146, ligand NADPH, from PDB:5WPJ), Arg150 (BINDING 150, ligand
@@ -133,7 +133,7 @@ Three consequences, all reported to the coordinator:
    subfamilies are class I HMG-CoA reductases", which the membership contradicts.
 3. **PANTHER reconstructs the Gram-positive enzymes as horizontally acquired**, through two
    HORIZONTAL_TRANSFER nodes, which matches
-   [PMID:10894743 "Phylogenetic and comparative genome analyses suggest that the genes for mevalonate biosynthesis in gram-positive cocci, which are highly divergent from those of mammals, were horizontally transferred from a primitive eukaryotic cell."].
+   [source: PMID:10894743 "Phylogenetic and comparative genome analyses suggest that the genes for mevalonate biosynthesis in gram-positive cocci, which are highly divergent from those of mammals, were horizontally transferred from a primitive eukaryotic cell."].
 
 `just phylo STRR6 mvaA` writes nothing ("no IBA rows"), and `just paint-losses` declines because
 the PANTHER API now serves release 20 while the repository is pinned to 19.0; the tree reading

@@ -18,36 +18,36 @@ so this is my own reading of the primary literature with inline provenance.
 
 Second enzyme of the mevalonate pathway in a Gram-positive coccus that has no
 methylerythritol-phosphate route
-[PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"].
+[source: PMID:10894743 "Genomic analysis revealed that the staphylococci, streptococci, and enterococci possess genes predicted to encode all of the enzymes of the mevalonate pathway and not the GAP-pyruvate pathway"].
 *mvaS* sits immediately upstream of *mvaE* in the same operon (EMBL AF290092 encodes
 AAG02438 = mvaS and AAG02439 = mvaE).
 
 Biochemistry, from the purified recombinant protein:
-[PMID:12107122 "We used the PCR and Enterococcus faecalis genomic DNA to isolate the mvaS gene that encodes 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) synthase, the second enzyme of the mevalonate pathway."],
-[PMID:12107122 "The expressed enzyme was purified by affinity chromatography on Ni(2+)-agarose to apparent homogeneity and a specific activity of 10 micromol/min/mg."],
-[PMID:12107122 "Analytical ultracentrifugation showed that the enzyme is a dimer (mass, 83.9 kDa; s(20,w), 5.3)."],
-[PMID:12107122 "The stoichiometry per monomer of acetyl-CoA binding was 1.2 +/- 0.2 and that of covalent acetylation was 0.60 +/- 0.02."].
+[source: PMID:12107122 "We used the PCR and Enterococcus faecalis genomic DNA to isolate the mvaS gene that encodes 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) synthase, the second enzyme of the mevalonate pathway."],
+[source: PMID:12107122 "The expressed enzyme was purified by affinity chromatography on Ni(2+)-agarose to apparent homogeneity and a specific activity of 10 micromol/min/mg."],
+[source: PMID:12107122 "Analytical ultracentrifugation showed that the enzyme is a dimer (mass, 83.9 kDa; s(20,w), 5.3)."],
+[source: PMID:12107122 "The stoichiometry per monomer of acetyl-CoA binding was 1.2 +/- 0.2 and that of covalent acetylation was 0.60 +/- 0.02."].
 The covalent acetyl-enzyme intermediate is the mechanistic signature of this family, and the
 same paper demonstrated the enzyme working inside the pathway:
-[PMID:12107122 "Coupled conversion of acetyl-CoA to mevalonate was demonstrated by using HMG-CoA synthase and acetoacetyl-CoA thiolase/HMG-CoA reductase from E. faecalis."].
+[source: PMID:12107122 "Coupled conversion of acetyl-CoA to mevalonate was demonstrated by using HMG-CoA synthase and acetoacetyl-CoA thiolase/HMG-CoA reductase from E. faecalis."].
 
 Active site. UniProt carries ACT_SITE 79 (proton donor/acceptor), 111 (acyl-thioester
 intermediate, `ECO:0000269|PubMed:16245942`) and 233 (proton donor/acceptor). All three were
 checked against the sequence with `ai-gene-review sequence-read residues` (Glu79, Cys111,
 His233 — all matching Q9FD71 sequence version 1). The hymeglusin cocrystal confirms Cys111 as
 the nucleophile and Glu79/His233 as the polar contacts:
-[PMID:22510038 "it was contiguous with the active site Cys111 side chain in all four copies; this was indicative of a covalent adduct that would be anticipated following hymeglusin modification of mvaS"],
-[PMID:22510038 "Previous kinetic and structural studies have consistently suggested that Glu79 functions as a general acid/base during catalysis"].
+[source: PMID:22510038 "it was contiguous with the active site Cys111 side chain in all four copies; this was indicative of a covalent adduct that would be anticipated following hymeglusin modification of mvaS"],
+[source: PMID:22510038 "Previous kinetic and structural studies have consistently suggested that Glu79 functions as a general acid/base during catalysis"].
 Note that PMID:12107122's abstract attributes the pKa 8.8 to "presumably Glu78"
-[PMID:12107122 "The pH activity profile, optimum activity at pH 9.8, yielded a pK(a) of 8.8 for a dissociating group, presumably Glu78."];
+[source: PMID:12107122 "The pH activity profile, optimum activity at pH 9.8, yielded a pK(a) of 8.8 for a dissociating group, presumably Glu78."];
 residue 78 of Q9FD71 is Thr and residue 79 is Glu, so the later structural work's Glu79 is the
 correct numbering. This is a residue-numbering slip in a paper, not a database defect.
 
 Inhibition and essentiality. Hymeglusin forms a thioester adduct with Cys111 and stops growth:
-[PMID:22510038 "Hymeglusin blocks growth of Enterococcus faecalis."],
-[PMID:22510038 "Cells maintained in the presence of inhibitor exhibited no growth over the 5 hour course of the experiment."].
+[source: PMID:22510038 "Hymeglusin blocks growth of Enterococcus faecalis."],
+[source: PMID:22510038 "Cells maintained in the presence of inhibitor exhibited no growth over the 5 hour course of the experiment."].
 In the closely related *S. pneumoniae* the gene is essential and its loss is rescued by mevalonate:
-[PMID:10894743 "Allelic replacement of the HMG-CoA synthase gene rendered the organism auxotrophic for mevalonate and severely attenuated in a murine respiratory tract infection model."].
+[source: PMID:10894743 "Allelic replacement of the HMG-CoA synthase gene rendered the organism auxotrophic for mevalonate and severely attenuated in a murine respiratory tract infection model."].
 The bacterial active-site tunnel is far more occluded than the eukaryotic funnel, which is why
 the adduct is more stable here than in human HMGCS (PMID:22510038).
 

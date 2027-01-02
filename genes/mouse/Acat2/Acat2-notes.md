@@ -16,9 +16,7 @@ Two of them, both serious for this gene.
 2. **Acat2 vs Acat3, and Tcp-1x.** Mouse has two tandem copies on chromosome 17, `Acat2`
    (MGI:87871) and `Acat3` (MGI:109182, Q80X81, also PTHR18919:SF107), 97.7% identical to each other
    (`Acat2-bioinformatics/RESULTS.md`). Acat2's older symbols include `Tcp-1x` and `Tcp1-rs1`,
-   from the t-complex cDNA work [PMID:2055458 "Northern blotting has revealed that the Tcp-1x
-   gene is expressed abundantly in liver where two transcripts are detectable and hybrid
-   selection shows that the gene codes for a 37 kDa protein."], which is why UniProt lists
+   from the t-complex cDNA work [source: PMID:2055458 "Northern blotting has revealed that the Tcp-1x gene is expressed abundantly in liver where two transcripts are detectable and hybrid selection shows that the gene codes for a 37 kDa protein."], which is why UniProt lists
    PMID:2055458 as a partial sequence source. MitoCarta's human-ortholog column assigns human
    ACAT2 (GeneID 39) to Acat3 rather than Acat2; the PANTHER 19.0 tree puts the two in one
    murine duplication node (PTN000432140) below Euarchontoglires, so both are co-orthologs of
@@ -43,33 +41,22 @@ Europe PMC queries:
 
 ## Mouse biology
 
-- Expression. Highest in brown adipose tissue, then liver and kidney [PMID:36378328 "Acat2 mRNA
-  levels were highest in brown adipose tissue (BAT), followed by lower expression levels in
-  liver and kidney (Fig. 1a)"], and reduced in liver after 10 weeks of high-fat feeding. The
+- Expression. Highest in brown adipose tissue, then liver and kidney [source: PMID:36378328 "Acat2 mRNA levels were highest in brown adipose tissue (BAT), followed by lower expression levels in liver and kidney (Fig. 1a)"], and reduced in liver after 10 weeks of high-fat feeding. The
   older Tcp-1x work also found abundant liver expression (PMID:2055458).
 - Hepatic overexpression. AAV9-delivered Acat2 (coding sequence from NM_009338, the Acat2 mRNA)
   under a liver-specific promoter lowered serum cholesterol, improved glucose tolerance, and
   raised the mRNA of downstream cholesterol-synthesis genes while lowering ketogenic ones
-  [PMID:36378328 "Cholesterol biosynthesis-related genes, such as Mvk, Idi1, Fdps, Fdft1,
-  Cyp51a1, Msmo1 and Dhcr7 were upregulated (Fig. 6a)"] [PMID:36378328 "These data indicate that
-  Acat2 overexpression improves glucose tolerance and decreases serum cholesterol levels in
-  mice."]. This is a gain-of-function transcriptional/metabolic study; it does not assay thiolase
+  [source: PMID:36378328 "Cholesterol biosynthesis-related genes, such as Mvk, Idi1, Fdps, Fdft1, Cyp51a1, Msmo1 and Dhcr7 were upregulated (Fig. 6a)"] [source: PMID:36378328 "These data indicate that Acat2 overexpression improves glucose tolerance and decreases serum cholesterol levels in mice."]. This is a gain-of-function transcriptional/metabolic study; it does not assay thiolase
   activity or localisation.
 - Liver regeneration. Hepatocyte proliferation after partial hepatectomy requires Acat2, and the
-  requirement is catalytic [PMID:41956420 "Supplementation with a wild type, but not a
-  catalytically inactive, Acat2 rescued the deficiency of proliferation in hepatocytes depleted
-  of GATA4"] [PMID:41956420 "liver specific Acat2 knockdown dampened liver regeneration and
-  exacerbated liver injury in mice"]. Abstract only, and the paper does not say which residue was
+  requirement is catalytic [source: PMID:41956420 "Supplementation with a wild type, but not a catalytically inactive, Acat2 rescued the deficiency of proliferation in hepatocytes depleted of GATA4"] [source: PMID:41956420 "liver specific Acat2 knockdown dampened liver regeneration and exacerbated liver injury in mice"]. Abstract only, and the paper does not say which residue was
   mutated; the catalytic-mutant rescue is nonetheless the best mouse evidence that the enzymatic
   activity is what matters. Treated as support for the activity being used in vivo, not as a
   separate molecular-function row (no activity assay is described in the abstract).
 - Rat ortholog. The cytosolic enzyme was purified from rat liver and its mechanism worked out
-  [PMID:4156910 "Cytoplasmic acetoacetyl-CoA thiolase was highly purified in good yield from rat
-  liver extracts."], with the thiolysis direction about twentyfold faster than condensation
-  [PMID:4156910 "When saturated with substrate the rate of acetoacetyl-CoA synthesis is 0.055
-  times the rate of acetoacetyl-CoA thiolysis."] and a role proposed in steroid biosynthesis
-  [PMID:4156910 "The kinetic mechanism of cytoplasmic thiolase is discussed in terms of its
-  proposed role in steroid biosynthesis."].
+  [source: PMID:4156910 "Cytoplasmic acetoacetyl-CoA thiolase was highly purified in good yield from rat liver extracts."], with the thiolysis direction about twentyfold faster than condensation
+  [source: PMID:4156910 "When saturated with substrate the rate of acetoacetyl-CoA synthesis is 0.055 times the rate of acetoacetyl-CoA thiolysis."] and a role proposed in steroid biosynthesis
+  [source: PMID:4156910 "The kinetic mechanism of cytoplasmic thiolase is discussed in terms of its proposed role in steroid biosynthesis."].
 
 ## The MGI GO-CAM-derived rows
 
@@ -99,9 +86,7 @@ overexpression plus transcript levels rather than a direct assay of the step.
 
 - All location rows are cytosol or cytoplasm by transfer from human ACAT2 or rat Acat2, plus one
   mitochondrion HDA from the MitoCarta discovery paper (PMID:18614015). That paper's own text is
-  explicit about the limitation of the crude-mitochondria approach [PMID:18614015 "MS-based
-  approaches struggle with distinguishing genuine mitochondrial proteins from co-purifying
-  contaminants, and published reports exhibit up to 41% false positive rates"], and the published
+  explicit about the limitation of the crude-mitochondria approach [source: PMID:18614015 "MS-based approaches struggle with distinguishing genuine mitochondrial proteins from co-purifying contaminants, and published reports exhibit up to 41% false positive rates"], and the published
   MitoCarta inventory it produced excludes Acat2: list value 0, MitoCarta2.0 FDR 0.224, no TargetP
   signal, no MS/MS tissue count, while Acat1 is included with FDR 0.003 and matrix sub-localisation
   (`Acat2-bioinformatics/RESULTS.md`). So the HDA row rests on a peptide detection the authors'

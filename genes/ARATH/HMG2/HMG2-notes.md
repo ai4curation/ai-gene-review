@@ -8,8 +8,8 @@
   ECO:0000250/PROSITE in UniProt; the catalytic machinery is intact, not degenerate).
 - Paralog of HMG1 (At1g76490) from a Brassicales-Malvales duplication (PANTHER node PTN008501413);
   74% identity over 500 aligned columns. The two differ chiefly in the N-terminal region and in
-  expression: [PMID:8302869 "HMG1 mRNA is detected in all tissues, whereas the presence of HMG2 mRNA is restricted to young seedlings, roots, and inflorescences."]
-  and [PMID:7780305 "HMG2 expression is restricted to meristematic (root tip and shoot apex) and floral (secretory zone of the stigma, mature pollen grains, gynoecium vascular tissue, and fertilized ovules) tissues."]
+  expression: [source: PMID:8302869 "HMG1 mRNA is detected in all tissues, whereas the presence of HMG2 mRNA is restricted to young seedlings, roots, and inflorescences."]
+  and [source: PMID:7780305 "HMG2 expression is restricted to meristematic (root tip and shoot apex) and floral (secretory zone of the stigma, mature pollen grains, gynoecium vascular tissue, and fertilized ovules) tissues."]
   Enjuto et al. called HMGR2 "a divergent form of the enzyme" on sequence grounds, but the later
   genetics show it is functionally equivalent to HMGR1.
 
@@ -25,28 +25,28 @@ localization of the HMGR2 protein in vivo.
 ## Activity
 
 - HMGR2 is a functional HMG-CoA reductase, shown two ways in Suzuki et al. 2009:
-  [PMID:19363204 "This result biochemically indicates that HMGR2 has HMGR activity, as does HMGR1."]
+  [source: PMID:19363204 "This result biochemically indicates that HMGR2 has HMGR activity, as does HMGR1."]
   (hmg1-1 microsomes retain about 20% of wild-type HMGR activity, which must come from HMGR2, while
   hmg2-1 microsomes are at wild-type level), and
-  [PMID:19363204 "The complementation of the hmg1 mutation by HMG2 indicates that the biochemical and cellular functions of HMGR2 are equal to those of HMGR1."]
+  [source: PMID:19363204 "The complementation of the hmg1 mutation by HMG2 indicates that the biochemical and cellular functions of HMGR2 are equal to those of HMGR1."]
 - NADPH-dependence is not measured for HMGR2 itself; it is inferred from the intact class I catalytic
   domain, the equivalence to HMGR1 (whose Km for NADPH is 71 uM, PMID:7588795) and the family. Plants
   have no class II (NAD-dependent, EC 1.1.1.88) reductase.
 
 ## Genetics
 
-- [PMID:14871314 "The hmg2 mutant showed no visible phenotype under normal growth conditions."]
+- [source: PMID:14871314 "The hmg2 mutant showed no visible phenotype under normal growth conditions."]
   (both hmg1 and hmg2 are more sensitive than wild type to lovastatin).
-- [PMID:17917299 "In contrast to hmg1, hmg2 showed a sterol content 15% lower than that of the wild type."]
-  and [PMID:17917299 "A precise triterpenoid quantification using synthesized deuterated compounds of beta-amyrin (1), alpha-amyrin (2), and lupeol (3) showed that the levels of triterpenoids in hmg1 and hmg2 were 65% and 25% lower than in the wild type (WT), respectively."]
+- [source: PMID:17917299 "In contrast to hmg1, hmg2 showed a sterol content 15% lower than that of the wild type."]
+  and [source: PMID:17917299 "A precise triterpenoid quantification using synthesized deuterated compounds of beta-amyrin (1), alpha-amyrin (2), and lupeol (3) showed that the levels of triterpenoids in hmg1 and hmg2 were 65% and 25% lower than in the wild type (WT), respectively."]
   So HMG2 contributes measurably to sterol and triterpenoid output despite the lack of a visible
   phenotype.
-- [PMID:19363204 "hmg1 hmg2 male gametophytes appeared to be lethal based on crossing experiments"];
+- [source: PMID:19363204 "hmg1 hmg2 male gametophytes appeared to be lethal based on crossing experiments"];
   plastid (MEP) isoprenoids cannot substitute.
 
 ## Localization
 
-- Direct, on this protein: [PMID:8302869 "By using a coupled in vitro transcription-translation assay, we show that both HMGR1 and HMGR2 are cotranslationally inserted into endoplasmic reticulum-derived microsomal membranes."]
+- Direct, on this protein: [source: PMID:8302869 "By using a coupled in vitro transcription-translation assay, we show that both HMGR1 and HMGR2 are cotranslationally inserted into endoplasmic reticulum-derived microsomal membranes."]
   UniProt records ER membrane, multi-pass, with ECO:0000269 from this paper.
 - No in vivo localization of HMGR2 exists; the HMGR vesicles and OSER structures were characterised
   with HMGR1 constructs and an antibody raised against the shared catalytic domain (PMID:15618432,

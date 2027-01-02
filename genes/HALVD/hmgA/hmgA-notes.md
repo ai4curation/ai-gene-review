@@ -31,25 +31,18 @@ Europe PMC queries and outcome:
 ## What the papers show
 
 - Gene and genetic evidence. Spontaneous mevinolin-resistant mutants amplify the gene or carry a
-  promoter point mutation, both raising enzyme level [PMID:1556098 "Sequence analysis shows that
-  this resistance determinant encodes an HMG-CoA reductase very like its eukaryotic homologs"].
-  The same abstract contrasts the domains [PMID:1556098 "Both eukaryotes and archaebacteria use
-  3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase to synthesize mevalonate, which
-  eukaryotes employ in the production of sterols and archaebacteria need for the isoprenoid side
-  chains of their unique and characteristic lipids."].
+  promoter point mutation, both raising enzyme level [source: PMID:1556098 "Sequence analysis shows that this resistance determinant encodes an HMG-CoA reductase very like its eukaryotic homologs"].
+  The same abstract contrasts the domains [source: PMID:1556098 "Both eukaryotes and archaebacteria use 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase to synthesize mevalonate, which eukaryotes employ in the production of sterols and archaebacteria need for the isoprenoid side chains of their unique and characteristic lipids."].
 - Biochemistry. Recombinant enzyme, activated by 3 M KCl, purified to homogeneity
-  [PMID:8550415 "Kms were 66 microM (NADPH) and 60 microM [(S)-HMG-CoA]."]; competitive
+  [source: PMID:8550415 "Kms were 66 microM (NADPH) and 60 microM [(S)-HMG-CoA]."]; competitive
   inhibition by (R)-HMG-CoA and lovastatin; it also catalyses mevaldehyde reduction and
   oxidative acylation of mevaldehyde, the partial reactions of class I HMGR
-  [PMID:8550415 "These properties are comparable to those of hamster and P. mevalonii HMG-CoA
-  reductases, suggesting a similar catalytic mechanism."]. UniProt: Km 46 uM (S)-HMG-CoA,
+  [source: PMID:8550415 "These properties are comparable to those of hamster and P. mevalonii HMG-CoA reductases, suggesting a similar catalytic mechanism."]. UniProt: Km 46 uM (S)-HMG-CoA,
   66 uM NADPH, pH optimum 7.3 (ECO:0000269 to PMID:8550415).
 - Active site. H398Q loses HMG-CoA reduction but keeps mevaldehyde reduction
-  [PMID:9007988 "By analogy to hamster HMG-CoA reductase, we conclude that His 398 is the active
-  site histidine."].
+  [source: PMID:9007988 "By analogy to hamster HMG-CoA reductase, we conclude that His 398 is the active site histidine."].
 - Regulation. More protein and transcript at high salinity
-  [PMID:16969709 "Enzymatic assays confirmed that HMGR activity is more abundant in cells grown
-  at high salinity."].
+  [source: PMID:16969709 "Enzymatic assays confirmed that HMGR activity is more abundant in cells grown at high salinity."].
 
 ## Class, cofactor, direction
 
@@ -61,7 +54,7 @@ Europe PMC queries and outcome:
   organism makes its isoprenoid lipids through the mevalonate pathway (PMD + IPK route,
   PMID:24375100), so this enzyme supplies mevalonate for isopentenyl diphosphate.
 - Localization: 403-residue catalytic domain only, no membrane anchor
-  [PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
+  [source: PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
   No CC row exists in GOA; I did not add one (soluble cytoplasmic enzyme by sequence, no
   direct localisation assay).
 

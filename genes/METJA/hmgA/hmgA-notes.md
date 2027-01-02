@@ -35,26 +35,23 @@ Europe PMC queries and outcome:
 ## What the papers show
 
 - Genetics in the organism itself. M. jannaschii is statin-sensitive
-  [PMID:31333590 "M. jannaschii was found to be sensitive to mevinolin and simvastatin."], the
+  [source: PMID:31333590 "M. jannaschii was found to be sensitive to mevinolin and simvastatin."], the
   genome has a single copy of this gene
-  [PMID:31333590 "M. jannaschii genome encodes a single hmgA gene (mj_0705)"], and putting that
+  [source: PMID:31333590 "M. jannaschii genome encodes a single hmgA gene (mj_0705)"], and putting that
   coding region under a strong constitutive promoter makes the organism mevinolin-resistant
-  [PMID:31333590 "M. jannaschii BM10, but not the wild-type strain, was resistant to mevinolin."].
+  [source: PMID:31333590 "M. jannaschii BM10, but not the wild-type strain, was resistant to mevinolin."].
   Statins are specific inhibitors of HMG-CoA reductase, and resistance by gene dosage is the same
   mechanism as in the H. volcanii mevinolin-resistant mutants (PMID:1556098), so this is in vivo
   evidence that MJ0705 encodes the statin-sensitive HMG-CoA reductase of the cell. The same cassette
   works in a related methanogen
-  [PMID:35107346 "The M. jannaschii hmgA (MJ0705) gene encoding HMG-CoA reductase was used to confer
-  simvastatin resistance."].
+  [source: PMID:35107346 "The M. jannaschii hmgA (MJ0705) gene encoding HMG-CoA reductase was used to confer simvastatin resistance."].
 - Closest characterised relative. The methanogen enzyme is class I and binds NADPH
-  [PMID:30702149 "The structures of the apoenzyme and the NADPH complex are highly similar to those
-  of human HMGR."]; my alignment puts MJ0705 at 79% identity to it over the full length
+  [source: PMID:30702149 "The structures of the apoenzyme and the NADPH complex are highly similar to those of human HMGR."]; my alignment puts MJ0705 at 79% identity to it over the full length
   (`hmgA-bioinformatics/RESULTS.md`).
 - Pathway. M. jannaschii uses the modified mevalonate pathway: it lacks recognisable
   phosphomevalonate kinase and diphosphomevalonate decarboxylase genes and makes isopentenyl
   diphosphate by phosphorylating isopentenyl phosphate
-  [PMID:16621811 "The MJ0044 gene product was found to phosphorylate isopentenyl phosphate,
-  generating isopentenyl diphosphate."]. Everything upstream of mevalonate 5-phosphate, including
+  [source: PMID:16621811 "The MJ0044 gene product was found to phosphorylate isopentenyl phosphate, generating isopentenyl diphosphate."]. Everything upstream of mevalonate 5-phosphate, including
   this reductase and the mevalonate kinase MJ1087 (reviewed as genes/METJA/mvk), is the classical
   chemistry. Which route converts mevalonate 5-phosphate onwards in this organism is unsettled
   (haloarchaeal phosphomevalonate decarboxylase, PMID:24375100, versus the A. pernix dehydratase
@@ -76,7 +73,7 @@ Europe PMC queries and outcome:
 - Direction: biosynthetic. The organism makes its isoprenoid lipids from mevalonate (PMID:16621811),
   and statin inhibition of this gene's product limits growth (PMID:31333590).
 - Localization: catalytic domain only, no membrane anchor, like archaeal HMGRs generally
-  [PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
+  [source: PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
   GOA has no CC row and none is proposed.
 
 ## IBA rows (PTHR10572, node PTN000060346)

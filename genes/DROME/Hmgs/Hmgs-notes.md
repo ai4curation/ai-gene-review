@@ -33,7 +33,7 @@ The protein has the full HMG-CoA synthase apparatus: Pfam PF01154 N-terminal dom
 5-178 and PF08540 C-terminal domain at 180-456, the catalytic cysteine as
 `ACT_SITE 121 Acyl-thioester intermediate` with the two flanking general acid/base
 residues at 87 and 255, and three CoA-binding residues
-[file:DROME/Hmgs/Hmgs-uniprot.txt "Reaction=acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-"].
+[source: file:DROME/Hmgs/Hmgs-uniprot.txt "Reaction=acetoacetyl-CoA + acetyl-CoA + H2O = (3S)-3-hydroxy-3-"].
 
 ## The compartment question, which is the substance of this review
 
@@ -41,9 +41,9 @@ FlyBase's three ISS rows all transfer from **UniProtKB:P22791, rat Hmgcs2** - th
 *mitochondrial, ketogenic* paralog. Two of them transfer its compartment: `is_active_in`
 GO:0005739 mitochondrion and `located_in` GO:0005759 mitochondrial matrix. Rat Hmgcs2 is
 mitochondrial because it carries a cleavable presequence
-[file:rat/Hmgcs2/Hmgcs2-uniprot.txt "TRANSIT         1..37"], and the fly protein has no
+[source: file:rat/Hmgcs2/Hmgcs2-uniprot.txt "TRANSIT 1..37"], and the fly protein has no
 such extension: its HMG-CoA synthase N-terminal domain begins at residue 5
-[file:DROME/Hmgs/Hmgs-uniprot.txt "DOMAIN          5..178"], and the N-terminus
+[source: file:DROME/Hmgs/Hmgs-uniprot.txt "DOMAIN 5..178"], and the N-terminus
 `MASHWPENVGIRAIEILFPSQYVDQTELE` aligns directly with the *mature* region of HMGCS2
 (`...TDTWPKDVGILALEVYFPAQYVDQTDLEK`, which begins at residue 41, after the 37-residue
 transit peptide) and with the N-terminus of cytosolic human HMGCS1
@@ -56,14 +56,14 @@ for it in two tissues:
 - Cortex glia make ketone bodies from their own lipid droplets during starvation and
   export them to mushroom-body neurons; two non-overlapping RNAi lines against HMGS in
   adult cortex glia block starvation-dependent memory
-  [PMID:35177854 "During starvation, downregulation of HMGS expression in adult cortex glia resulted in a strong K-AM impairment, whereas memory after massed training in fed flies was normal"],
+  [source: PMID:35177854 "During starvation, downregulation of HMGS expression in adult cortex glia resulted in a strong K-AM impairment, whereas memory after massed training in fed flies was normal"],
   and the authors place HMGS at the rate-limiting step
-  [PMID:35177854 "As the rate-limiting step of this ketogenesis pathway is catalysed by HMG-CoA synthase (HMGS)"],
+  [source: PMID:35177854 "As the rate-limiting step of this ketogenesis pathway is catalysed by HMG-CoA synthase (HMGS)"],
   with the route explicitly the classical two-step HMGS/HMG-lyase one
-  [PMID:35177854 "our results show that ketogenesis in Drosophila cortex glia depends on a two-step reaction from acetoacetyl-CoA to acetoacetate that relies on HMGS and HMG-lyase, as in the classical path described in the mammalian liver"].
+  [source: PMID:35177854 "our results show that ketogenesis in Drosophila cortex glia depends on a two-step reaction from acetoacetyl-CoA to acetoacetate that relies on HMGS and HMG-lyase, as in the classical path described in the mammalian liver"].
 - Infection raises ketogenesis in fat body and macrophages, and the ketone bodies feed
   brain neurons
-  [PMID:39824470 "We found that the immune response to severe bacterial infection is accompained by increased ketogenesis in the fat body and macrophages, leading to elevated levels of β-hydroxybutyrate in circulation."].
+  [source: PMID:39824470 "We found that the immune response to severe bacterial infection is accompained by increased ketogenesis in the fat body and macrophages, leading to elevated levels of β-hydroxybutyrate in circulation."].
 
 GOA's ketone-body rows come from the second paper (IMP) and the ketone-biosynthesis NAS
 from the first; FlyBase curators read both full texts. Neither paper localises the enzyme.
@@ -82,7 +82,7 @@ HMG-CoA synthase gene - a UniProt query for taxon 7227 cross-referenced to PTHR4
 returns only A4UZK1 and Q7K4Q9, the two duplicate entries for CG4311 - and the fly
 demonstrably runs a mevalonate pathway: Hmgcr presents its catalytic domain to the cytosol
 from the ER membrane, and Mvk, Pmvk and Mvd are soluble cytosolic enzymes
-[PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol biosynthesis"].
+[source: PMID:14960281 "we found that the fly genome lacks several enzymes required for cholesterol biosynthesis"].
 HMG-CoA is the substrate of that pathway's first committed reduction, so it must be made
 on the cytosolic side, and the only enzyme that can make it is this one. This is an
 inference, not an observation, and it is stated as such; it does not exclude a second,
@@ -91,10 +91,10 @@ mitochondrial pool.
 ## No sterol branch in insects
 
 As for the other genes in this batch, insects do not make sterols
-[PMID:20940226 "Drosophila cannot synthesize sterols, but do require them for development."],
+[source: PMID:20940226 "Drosophila cannot synthesize sterols, but do require them for development."],
 the fly genome lacks the sterol-branch enzymes [PMID:14960281], and the insect mevalonate
 pathway instead feeds juvenile hormone
-[PMID:15355237 "The mevalonate pathway in insects has two important peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
+[source: PMID:15355237 "The mevalonate pathway in insects has two important peculiarities, the absence of the sterol branch and the synthesis of juvenile hormone (JH)"].
 GOA carries no sterol row on Hmgs, so none had to be removed - but, as for *C. elegans*
 hmgs-1, the UniProt keyword block does assert `Steroid biosynthesis` and
 `Sterol biosynthesis`, here from the RuleBase rule RU364071 and from ARBA, which is

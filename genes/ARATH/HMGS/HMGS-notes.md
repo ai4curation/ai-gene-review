@@ -8,7 +8,7 @@
   PTHR43323:SF2. Catalytic Glu83, Cys117 (acyl-enzyme) and His247 by PROSITE rule.
 - Isoform 2 (P54873-2) lacks residues 1-55, the start of the N-terminal HMG-CoA synthase domain;
   its activity is unknown.
-- Single-copy gene [PMID:20484369 "FKP1 is a single-copy gene in the Arabidopsis genome and encodes 3-hydroxy-3-methylglutaryl-coenzyme A synthase (HMG-CoA synthase), an enzyme of the mevalonate (MVA) pathway involved in biosynthesis of isoprenoids such as sterols."].
+- Single-copy gene [source: PMID:20484369 "FKP1 is a single-copy gene in the Arabidopsis genome and encodes 3-hydroxy-3-methylglutaryl-coenzyme A synthase (HMG-CoA synthase), an enzyme of the mevalonate (MVA) pathway involved in biosynthesis of isoprenoids such as sterols."].
   Plants have no ketogenic (mitochondrial HMGCS2-type) synthase; the PANTHER mitochondrion node is on
   the vertebrate branch.
 
@@ -31,20 +31,20 @@ No direct localization study of the Arabidopsis protein was found.
 ## Activity
 
 - Montamat et al. 1995 cloned the cDNA by complementation of a yeast bap1 (amino acid uptake)
-  mutant, not an erg13 mutant [PMID:8566777 "The deduced aa sequence exhibited strong similarities with mammalian 3-hydroxy-3-methylglutaryl-coenzyme A synthase (HMGS) sequences."];
-  [PMID:8566777 "complementation studies and measurements of enzymatic activities clearly showed that the At HMGS is devoid of AACT activity."].
+  mutant, not an erg13 mutant [source: PMID:8566777 "The deduced aa sequence exhibited strong similarities with mammalian 3-hydroxy-3-methylglutaryl-coenzyme A synthase (HMGS) sequences."];
+  [source: PMID:8566777 "complementation studies and measurements of enzymatic activities clearly showed that the At HMGS is devoid of AACT activity."].
   UniProt records the HMGS reaction with ECO:0000269 from this paper. No kinetic parameters for the
   Arabidopsis enzyme are recorded.
-- Inhibitor F-244 (hymeglusin) binds the catalytic Cys117, conserved in AtHMGS [PMID:31557302 "As Cys117 is conserved between BjHMGS1 and Arabidopsis HMGS"];
-  F-244 reduces stigmasterol in Arabidopsis roots [PMID:31557302 "Our results revealed that the inhibition of primary root growth caused by F-244 was a consequence of reduced stigmasterol, auxin, and cytokinin levels."].
+- Inhibitor F-244 (hymeglusin) binds the catalytic Cys117, conserved in AtHMGS [source: PMID:31557302 "As Cys117 is conserved between BjHMGS1 and Arabidopsis HMGS"];
+  F-244 reduces stigmasterol in Arabidopsis roots [source: PMID:31557302 "Our results revealed that the inhibition of primary root growth caused by F-244 was a consequence of reduced stigmasterol, auxin, and cytokinin levels."].
   The inhibitor is not gene-specific evidence but fits HMGS being the only synthase.
 - Overexpression work in Arabidopsis used the Brassica juncea enzyme (BjHMGS1), not AtHMGS
   (PMID:21645203, PMID:31557302); it shows the HMGS step can raise sterol output.
 
 ## Genetics
 
-- fkp1-1 (promoter T-DNA, tapetum knock-down): [PMID:20484369 "Electron microscopy showed that the mutation affected the development of tapetum-specific lipid-containing organelles (elaioplast and tapetosome), causing the deficient formation of fkp1-1 pollen coats."]
-- [PMID:20484369 "Null alleles of fkp1 were male-gametophyte lethal upon pollen tube elongation, whereas female gametophytes were normal."]
+- fkp1-1 (promoter T-DNA, tapetum knock-down): [source: PMID:20484369 "Electron microscopy showed that the mutation affected the development of tapetum-specific lipid-containing organelles (elaioplast and tapetosome), causing the deficient formation of fkp1-1 pollen coats."]
+- [source: PMID:20484369 "Null alleles of fkp1 were male-gametophyte lethal upon pollen tube elongation, whereas female gametophytes were normal."]
 - These are downstream consequences of loss of mevalonate-pathway flux in tapetum and pollen; GOA has
   no process rows for them and I add none (participation test: the enzyme's work is HMG-CoA
   synthesis, not pollen coat assembly).
@@ -54,8 +54,8 @@ No direct localization study of the Arabidopsis protein was found.
 - GOA rows: mitochondrion (ISM, AtSubP) and plasmodesma (HDA, Fernandez-Calvino 2011 proteome).
 - No targeting sequence: the N-terminus MAKNVGILAMDIYFPPTC... is the start of the conserved synthase
   domain, as in the cytosolic yeast and animal HMGCS1 enzymes.
-- Ortholog: [PMID:15770484 "Further, subcellular fractionation of total proteins from transgenic plants expressing GFP-BjHMGS1 derived from Agrobacterium-mediated transformation confirmed that BjHMGS1 is a cytosolic enzyme."]
-- Plasmodesmal proteome explicitly contains cytoplasmic contaminants [PMID:21533090 "still has a significant number (35%) of putative cytoplasmic contaminants, probably reflecting the sensitivity of the proteomic detection system."].
+- Ortholog: [source: PMID:15770484 "Further, subcellular fractionation of total proteins from transgenic plants expressing GFP-BjHMGS1 derived from Agrobacterium-mediated transformation confirmed that BjHMGS1 is a cytosolic enzyme."]
+- Plasmodesmal proteome explicitly contains cytoplasmic contaminants [source: PMID:21533090 "still has a significant number (35%) of putative cytoplasmic contaminants, probably reflecting the sensitivity of the proteomic detection system."].
 - I do not add a NEW cytosol row: the evidence is on the B. juncea ortholog, not on this protein.
 
 ## Phylogeny (HMGS-phylo.yaml)

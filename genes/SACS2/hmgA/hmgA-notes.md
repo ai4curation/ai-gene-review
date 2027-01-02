@@ -35,27 +35,19 @@ Europe PMC queries and outcome:
 ## What the papers show
 
 - The gene encodes a biosynthetic, NADPH-specific class I enzyme
-  [PMID:9171410 "The S. solfataricus hmgA gene encodes a true biosynthetic HMG-CoA reductase."],
+  [source: PMID:9171410 "The S. solfataricus hmgA gene encodes a true biosynthetic HMG-CoA reductase."],
   with the cofactor and substrate stereochemistry settled directly
-  [PMID:9171410 "The substrate was (S)- not (R)-HMG-CoA; the reductant was NADPH not NADH."] and
+  [source: PMID:9171410 "The substrate was (S)- not (R)-HMG-CoA; the reductant was NADPH not NADH."] and
   Michaelis constants in the normal range
-  [PMID:9171410 "The Km values for HMG-CoA (17 microM) and NADPH (23 microM) were similar in
-  magnitude to those of other biosynthetic HMG-CoA reductases."]. The purified enzyme is
-  thermostable and thermoacidophilic [PMID:9171410 "Unlike other HMG-CoA reductases, the enzyme was
-  stable at 90 degrees C and was optimally active at pH 5.5 and 85 degrees C."].
-- It is 47% identical to the H. volcanii enzyme [PMID:9171410 "S. solfataricus HMG-CoA reductase
-  exhibited a high degree of sequence identity (47%) to the HMG-CoA reductase of the halophilic
-  archaeon Haloferax volcanii"], and the two archaeal genes are distant homologs of the eukaryotic
+  [source: PMID:9171410 "The Km values for HMG-CoA (17 microM) and NADPH (23 microM) were similar in magnitude to those of other biosynthetic HMG-CoA reductases."]. The purified enzyme is
+  thermostable and thermoacidophilic [source: PMID:9171410 "Unlike other HMG-CoA reductases, the enzyme was stable at 90 degrees C and was optimally active at pH 5.5 and 85 degrees C."].
+- It is 47% identical to the H. volcanii enzyme [source: PMID:9171410 "S. solfataricus HMG-CoA reductase exhibited a high degree of sequence identity (47%) to the HMG-CoA reductase of the halophilic archaeon Haloferax volcanii"], and the two archaeal genes are distant homologs of the eukaryotic
   ones while P. mevalonii's catabolic enzyme is far diverged.
 - Raising the tRNA(AGA,AGG) pool lifted the yield more than tenfold and allowed all four reactions
-  and the statin Ki to be measured [PMID:10600463 "facilitated determination of kinetic parameters
-  and of pH optima for all four catalyzed reactions"]; the paper calls it a class I enzyme
-  [PMID:10600463 "The thermostable class I HMG-CoA reductase of Sulfolobus solfataricus offers
-  potential for industrial applications"].
+  and the statin Ki to be measured [source: PMID:10600463 "facilitated determination of kinetic parameters and of pH optima for all four catalyzed reactions"]; the paper calls it a class I enzyme
+  [source: PMID:10600463 "The thermostable class I HMG-CoA reductase of Sulfolobus solfataricus offers potential for industrial applications"].
 - The wild-type enzyme is not regulated by phosphorylation, unlike animal class I HMGRs
-  [PMID:10694393 "The HMG-CoA reductase of the thermophilic archaeon Sulfolobus solfataricus, whose
-  stability recommends it for physical studies, lacks both a phosphoacceptor serine and a protein
-  kinase recognition motif."]; engineering Ser406 plus a kinase motif made it phosphorylation-
+  [source: PMID:10694393 "The HMG-CoA reductase of the thermophilic archaeon Sulfolobus solfataricus, whose stability recommends it for physical studies, lacks both a phosphoacceptor serine and a protein kinase recognition motif."]; engineering Ser406 plus a kinase motif made it phosphorylation-
   regulated, which also identifies Ala406 as the cognate of hamster Ser871, six residues from the
   catalytic His400.
 
@@ -75,7 +67,7 @@ Europe PMC queries and outcome:
   three components of the archaeal thiolase-DUF35-HMG-CoA synthase complex (PMID:29531083) plus
   this reductase. See `genes/HALVD/hmgB/hmgB-bioinformatics/RESULTS.md` for the query.
 - Localization: catalytic domain only, no membrane anchor, as for archaeal HMGRs generally
-  [PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
+  [source: PMID:15535874 "the HMGRs of archaea and of certain eubacteria lack a membrane-anchor domain"].
   GOA has no CC row for this protein and none is proposed.
 
 ## IBA rows (PTHR10572, node PTN000060346)
