@@ -130,8 +130,10 @@ junctions, not a direct molecular action — non-core, kept.
 
 ## PAINT propagation
 
-Three IBD nodes, from `interpro/panther/PTHR47440/PTHR47440-paint.tsv` and the GOA
-WITH/FROM fields, every token resolved against its own authority:
+Three IBD nodes, from `interpro/panther/PTHR13944/PTHR13944-paint.tsv` and the GOA
+WITH/FROM fields, every token resolved against its own authority (the rows were read from
+the `PTHR47440` slice when these notes were written; PAINT lists all three nodes under
+`PTHR13944`, which is the repoint the first bullet below predicts):
 
 - `PTN002677784` → `GO:0005085`, seeded by `FB:FBgn0032796` (Drosophila *cyst*/CG10188,
   = Dp114RhoGEF), `MGI:MGI:103264` (mouse *Arhgef2*), `UniProtKB:Q12802` (AKAP13),
