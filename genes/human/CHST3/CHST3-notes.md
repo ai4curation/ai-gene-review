@@ -93,3 +93,20 @@ GO:0005975 nor GO:0006790. Retain the carbohydrate and sulfur chemistry
 as independent classifications. The InterPro signatures alone do not
 select chondroitin as the acceptor. The generic sulfotransferase term is
 redundant with the existing substrate-specific activities.
+
+### Review follow-up
+
+Retain the carbohydrate and sulfur classifications as non-core context.
+The experiment behind the sulfur IDA measures the defining reaction, but
+the term itself describes a metabolic category. Proteoglycan sulfation
+identifies the acceptor class, while the generic sulfotransferase term
+does not. The synthesis uses the specific chondroitin reaction.
+
+The difference from the earlier CHST6 review follows the 2026-11-14
+maintainer ruling on MODIFY. A refinement needs support from the original
+row for a more specific descendant. The CHST6 decisions were not changed.
+
+For keratan, the current evidence cited in each row is the fetched UniProt
+FUNCTION section, which identifies Gal and cites PMID:9714738. The earlier
+reading of section 3.2 of PMID:9883891 is recorded for provenance only.
+The available abstract of that paper verifies the chondroitin result.
