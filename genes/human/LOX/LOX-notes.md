@@ -58,10 +58,12 @@ silently assigned to another.
 - The fibulin-4 mutation study further supports propeptide binding, but is primarily
   about EFEMP2 disease alleles and is corroborative rather than foundational for LOX:
   [source: PMID:27339457 "We show that fibulin-4 binds stronger than fibulin-3 and -5 to LTBP1s, 3, and 4s, and to the lysyl oxidases LOX and LOXL1; the binding of fibulin-4 to the LOX propeptide was strongly reduced by the mutation E57K."] (ABSTRACT)
-- PMID:26601954 does not report a direct LOX-MFAP4 interaction in its cached abstract;
-  it reports MFAP4 binding to tropoelastin, fibrillins, desmosine, collagen, and
-  elastin. Because the full text is unavailable, the curated LOX-MFAP4 IPI cannot be
-  verified here and must not be rejected on the abstract alone.
+- Pilecki et al. tested soluble wild-type recombinant human MFAP4 against immobilized full-length LOX.
+  Figure 7A establishes the pair and supports extracellular matrix protein binding (GO:1990430).
+  Figure 7B tests whether MFAP4 recruits LOX to tropoelastin. Adding MFAP4 did not increase
+  binding under those conditions. Neither panel mapped which part of LOX contacts MFAP4.
+  [source: PMID:26601954 "In solid phase binding experiments, WT rMFAP4 was able to bind immobilized LOX (Fig. 7A)."]
+  [source: PMID:26601954 "Thus, MFAP4 does not assist in tethering LOX to tropoelastin."]
 
 ## LOX propeptide and intracellular claims
 
