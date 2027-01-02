@@ -10,3 +10,5 @@ Deep research: no provider deep-research file was generated for this batch; this
 
 [source: PMID:7596412 "The radius and the ulna of the forelimb are almost entirely eliminated, the axial skeleton shows homeotic transformations, and there are severe kidney defects not present in either single mutant."]
 
+
+Round-2 review fix: generic UniProt FUNCTION and HPA tissue quotes were stripped from supported_by on rows whose claim they do not address; where no claim-specific quote exists the GO_REF citation stands without supporting_text and the reason carries the argument.
