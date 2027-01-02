@@ -192,11 +192,14 @@ pairs):**
     check that compares core-function prose with the slot would catch this.
   - **human EMC subunits** (EMC1, EMC4, EMC7, MMGT1): the reviews give `enables`
     membrane insertase activity to subunits outside the EMC3/EMC6 insertase
-    core. EMC1 is the clearest lead: its own core-function description says it
-    "contributes to the complex's energy-independent membrane insertase
-    activity ... though the catalytic vestibule is formed by EMC3 and EMC6",
-    yet the slot is `molecular_function`. EMC3 and EMC6 are the expected
-    enablers of the activity and are not leads, and EMC2 and EMC8 already use
+    core. EMC1 and EMC4 are the clearest leads, each contradicting its own slot
+    in the same way. EMC1's core-function description says it "contributes to
+    the complex's energy-independent membrane insertase activity ... though the
+    catalytic vestibule is formed by EMC3 and EMC6"; EMC4's says it "contributes
+    to its energy-independent membrane insertase activity, while the catalytic
+    vestibule is formed by EMC3 and EMC6". Both nevertheless use
+    `molecular_function`. EMC3 and EMC6 are the expected enablers of the
+    activity and are not leads, and EMC2 and EMC8 already use
     `contributes_to_molecular_function`.
 - **Homomers are the control.** For the 260 homomeric pairs, GOA never uses
   `contributes_to`, as expected. In three homomeric pairs the review's `core_functions`
