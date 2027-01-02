@@ -13,3 +13,5 @@ Deep research: no provider deep-research file was generated for this batch; this
 [source: PMID:22269951 "The homeobox transcription factor HOXA9 has an important regulatory role in cytokine induction of the EC-leukocyte adhesion molecules (ELAM) E-selectin and vascular cell adhesion molecule 1 (VCAM-1)."]
 
 [source: PMID:15657436 "We report here that the homeodomain protein, HOXA9, is a positive regulator of eIF4E."]
+
+Round-2 review fix: generic UniProt FUNCTION and HPA tissue quotes were stripped from supported_by on rows whose claim they do not address; where no claim-specific quote exists the GO_REF citation stands without supporting_text and the reason carries the argument.
