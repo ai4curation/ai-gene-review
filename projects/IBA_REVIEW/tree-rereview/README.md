@@ -455,7 +455,10 @@ is left for a curator, with the reason in the run record:
   yeast cts2, human AKTIP); main's own alignment of worm wago-4 with human AGO2 was not
   checked, and the record says so. Seven slips that do not bear on a verdict are noted
   in the records (zebrafish naa50, tbx5a and tbx5b, Dictyostelium gcA twice, fly NtR
-  twice).
+  twice). Twenty-seven gene reviews of `g015` to `g073` lost every row this work had
+  applied. They are main's files again, and the history records written for them were
+  dropped with the edits; in twenty of them that meant taking out the entry for the
+  extract under `references`, which main's own text quotes without listing it.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
