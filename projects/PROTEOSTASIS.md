@@ -31,6 +31,7 @@ manifest:
     - href: https://claude.ai/artifact/X5CfsBDy2fmRP57wscyizk
       title: Project brief
 index_group: MAMMAL
+autolink_exclude: [APC, Cul1]
 description: How the Proteostasis Consortium's map of human proteostasis genes relates to GO, and what reviewing GO annotations against it found
 ---
 
@@ -49,10 +50,10 @@ map alongside.
   taxonomy. It is a curated membership list, not a set of GO annotations, and
   it contains no GO identifiers.
 - We decided, for each of the 2,029 PN taxonomy nodes, whether it corresponds
-  to a GO term (481 do), is only context for one (91), or has no GO
-  equivalent (1,457).
+  to a GO term (477 do), is only context for one (96), or has no GO
+  equivalent (1,456).
 - Applying those mappings to every gene in each node and comparing the result
-  with current human GO annotations gives 1,012 gene–term pairs that GO does
+  with current human GO annotations gives 900 gene–term pairs that GO does
   not yet have.
 - Reviewing 371 PN genes against the literature showed that those
   candidates must be checked gene by gene: a family-level PN node often
@@ -63,10 +64,13 @@ map alongside.
   autophagy. That content fits GO-CAM models better than individual GO
   annotations. Existing GO-CAMs for autophagy initiation and ribosome quality
   control line up well with the PN, but core machines such as ER targeting,
-  ERAD and the chaperone cycles have no human GO-CAM.
+  ERAD and the chaperone cycles have no human GO-CAM. Most of these now have a
+  pathway module in this repository.
 
 The batch-by-batch review log is kept separately in
-[review history](PROTEOSTASIS/review-history.md).
+[review history](PROTEOSTASIS/review-history.md). The
+[completeness audit](PROTEOSTASIS/completeness-audit-2026-12.md) of December 2026
+records how much of the PN has been mapped, reviewed and modelled, and what to do next.
 
 ## 1. The Proteostasis Network resource
 
@@ -168,9 +172,9 @@ release, a curator recorded one of three outcomes:
 
 | Outcome | Nodes | Meaning |
 |---------|------:|---------|
-| Mapped | 481 | The node corresponds to a GO term that can be suggested for its genes |
-| Context only | 91 | Related to a GO term, but too broad to suggest that term for each gene |
-| No mapping | 1,457 | The node is a family, domain or systems label with no GO counterpart |
+| Mapped | 477 | The node corresponds to a GO term that can be suggested for its genes |
+| Context only | 96 | Related to a GO term, but too broad to suggest that term for each gene |
+| No mapping | 1,456 | The node is a family, domain or systems label with no GO counterpart |
 
 Most nodes have no mapping, by design: they carry information GO does not try
 to represent. The mappings are in the per-branch files linked under
@@ -182,15 +186,15 @@ with the current human GO annotations (GOA):
 
 | Comparison with GOA | Gene–term pairs |
 |---------------------|----------------:|
-| Already annotated with that exact term | 1,930 |
-| Already annotated with a more specific term | 511 |
-| More specific than the gene's current annotation | 300 |
-| GO has a related "regulation of" annotation | 35 |
-| Not in GO | 677 |
+| Already annotated with that exact term | 1,928 |
+| Already annotated with a more specific term | 551 |
+| More specific than the gene's current annotation | 282 |
+| GO has a related "regulation of" annotation | 30 |
+| Not in GO | 588 |
 | No GO annotations available for the gene | 33 |
 
-About 70% of the projected pairs are already in GO, which is a useful sign
-that the PN and GO broadly agree. The 1,012 pairs that are more specific than GO,
+About 73% of the projected pairs are already in GO, which is a useful sign
+that the PN and GO broadly agree. The 900 pairs that are more specific than GO,
 regulation-related or not in GO are *candidates* for review, not annotations.
 
 **Step 3: review genes against the literature, with the PN alongside.** For 371
@@ -221,18 +225,18 @@ reaches inactive, divergent or accessory proteins. The reviews usually made
 the right call for the individual gene; the fix belongs in how the node is
 mapped.
 
-| PN node | GO term mapped to the node | Members it should not reach | Exceptions already in the mapping |
+| PN node | GO term mapped to the node | Members it should not reach | How the mapping handles them |
 |---------|----------------------------|-----------------------------|-----------------------------------|
-| Protein disulfide isomerases (ER) | `GO:0003756` protein disulfide isomerase activity | non-catalytic ERP27 and ERP29 (both carry a curated NOT annotation); the reductases TXNDC11, TXNDC16 and DNAJC10; the oxidases ERO1A/B | ERP27, ERP29, ERO1A, ERO1B (and AGR3); not yet TXNDC11, TXNDC16, DNAJC10 |
-| small HSP (cytonuclear) | `GO:0044183` protein folding chaperone | HSPB3, HSPB7, HSPB8, HSPB9, which hold unfolded proteins but do not refold them | none yet |
-| J-domain containing HSP70 cochaperone | `GO:0030544` Hsp70 protein binding | DNAJB13 (radial spoke), DNAJC11 (MICOS), DNAJC14 and others with no HSP70 evidence | DNAJC11 (mitochondrial node), DNAJC27; not yet DNAJB13, DNAJC14 |
-| Peptidyl-prolyl isomerases (cytonuclear) | `GO:0003755` peptidyl-prolyl cis-trans isomerase activity | catalytically dead CWC27, AIP and AIPL1 | all three |
-| N-glycosylation system | `GO:0006487` protein N-linked glycosylation | glycan-trimming enzymes (MAN1B1, EDEM1–3) and glycan-reading lectins (CANX, CALR, LMAN1/2) | the lectins, by excluding the `Lectin chaperone` child node; not yet the trimming enzymes |
-| Cul1–Cul5 substrate receptor and adaptor nodes | `GO:1990756` ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 | the APC/C inhibitors, by excluding the ZBR-type ZnF F-box subtype on the Cul1 receptor node; also KCTD18 (Cul3 receptor node) and ELOB, ELOC and the Skp1 type (Cullin adaptor node); not yet the domain-only members |
-| Transmembrane protein import (ER) | `GO:0044743` protein transmembrane import into intracellular organelle | all EMC subunits, which insert membrane proteins rather than import soluble ones | none yet |
+| Protein disulfide isomerases (ER) | `GO:0003756` protein disulfide isomerase activity | non-catalytic ERP27 and ERP29 (both carry a curated NOT annotation); the reductases TXNDC11, TXNDC16 and DNAJC10; the oxidases ERO1A/B | all excluded, with AGR3, TXNDC12, CASQ1 and CASQ2 |
+| small HSP (cytonuclear) | `GO:0044183` protein folding chaperone | HSPB3, HSPB7, HSPB8, HSPB9, which hold unfolded proteins but do not refold them | the node is now context only, so it no longer projects to genes |
+| J-domain containing HSP70 cochaperone | `GO:0030544` Hsp70 protein binding | DNAJB13 (radial spoke), DNAJC11 (MICOS), DNAJC14 and others with no HSP70 evidence | DNAJB13, DNAJC14, DNAJC11 and DNAJC27 excluded, each on its own branch's node |
+| Peptidyl-prolyl isomerases (cytonuclear) | `GO:0003755` peptidyl-prolyl cis-trans isomerase activity | catalytically dead CWC27, AIP and AIPL1 | all three excluded |
+| N-glycosylation system | `GO:0006487` protein N-linked glycosylation | glycan-trimming enzymes (MAN1B1, EDEM1–3) and glycan-reading lectins (CANX, CALR, LMAN1/2) | both excluded, through the `Lectin chaperone` and `N-glycan processing` child nodes |
+| Cul1–Cul5 substrate receptor and adaptor nodes | `GO:1990756` ubiquitin-like ligase-substrate adaptor activity | domain-only members (ABTB3, AHR, ARNT, ANKFY1) and the APC/C inhibitors FBXO5/EMI1 and FBXO43/EMI2 | all excluded: the APC/C inhibitors through the ZBR-type ZnF F-box subtype, AHR and ARNT through their complex type, and ABTB3, ANKFY1 and KCTD18 by gene |
+| Transmembrane protein import (ER) | was `GO:0044743` protein transmembrane import into intracellular organelle | all EMC subunits, which insert membrane proteins rather than import soluble ones | the node now maps to `GO:0045048` protein insertion into ER membrane |
 
 Exceptions are recorded per node as `excluded_subjects` in the
-[mapping files](#resources); 31 nodes carry them. A related case is the
+[mapping files](#resources); 52 nodes carry them. A related case is the
 `Ribosome-associated QC` group, which would have projected `GO:0006515`
 protein quality control for misfolded or incompletely synthesized proteins
 onto negative regulators such as OTUD3 and USP21; it is now marked context
@@ -251,18 +255,19 @@ family function.
 
 ### 4.3 Problems found in existing GO annotations
 
-Across the 371 genes, 15,319 existing GO annotations were reviewed.
+Across the 371 genes, 15,366 existing GO annotations were reviewed (counted on
+2026-12-31).
 
-- 2,925 (19%) were the uninformative term *protein binding*. Of these, 999
-  were recommended for removal and 824 marked as over-annotations, in favour of
-  a specific function; 919 were kept as peripheral, 158 replaced with a
-  specific term, 17 left undecided and 8 accepted.
-- Of the other 12,394, 11,103 were confirmed (6,966 as core functions, 4,137
-  as valid but peripheral). About one in ten, 1,138, needed change: 614 were
-  judged over-annotations, 450 were replaced with a more accurate term, and 74
-  were recommended for removal. 140 were left undecided and 13 marked too
+- 2,961 (19%) were the uninformative term *protein binding*. Of these, 1,109
+  were recommended for removal and 791 marked as over-annotations, in favour of
+  a specific function; 879 were kept as peripheral, 165 replaced with a
+  specific term, 9 left undecided and 8 accepted.
+- Of the other 12,405, 11,037 were confirmed (6,933 as core functions, 4,104
+  as valid but peripheral). About one in ten, 1,187, needed change: 635 were
+  judged over-annotations, 467 were replaced with a more accurate term, and 85
+  were recommended for removal. 129 were left undecided and 52 marked too
   general.
-- 128 annotations were proposed as new.
+- 140 annotations were proposed as new.
 
 These counts come from
 the `actions` command of
@@ -417,20 +422,21 @@ breakdown.
 
 Several of the most central PN machines, each a well-ordered pathway, have no
 human GO-CAM at all. Where a gene appears in a human model, it is in one about
-other biology:
+other biology. Most of the machines do have a module in this repository, which
+lists the steps and their proteins and could serve as an outline for a model:
 
-| PN machinery | Human GO-CAM | Note |
-|--------------|--------------|------|
-| SRP targeting and SEC61 translocation (17 genes) | none | |
-| Signal peptidase (5) | none | |
-| Tail-anchored insertion by GET (7) and membrane insertion by EMC (7) | none | GET3 only in a viral MHC-I model |
-| N-glycosylation by OST (7) and the calnexin/calreticulin cycle (6) | none | CALR and PDIA3 only in MHC-I peptide loading; a fly model of ER N-glycan trimming exists |
-| ERAD: HRD1–SEL1L complex, derlins, mannose trimming (14) | none | SYVN1 and AMFR only in unrelated signalling models; UBE2J1 only in a model of RNF26 ubiquitinating SQSTM1 at the ER |
-| Proteasome assembly (8) | none | a fission yeast model exists |
-| CCT/TRiC chaperonin folding (8) | none | a fission yeast post-chaperonin tubulin folding model exists |
-| HSP70 and HSP90 chaperone cycles (15) | none | HSPA8, HSPA1A, HSPBP1 and STUB1 appear, but only in chaperone-mediated autophagy, immune-signalling or ubiquitination models |
-| Mitochondrial import through TOM/TIM23 (9) | none | fly and fission yeast models exist |
-| Autophagic lysosome reformation (7) | none | GO also lacks the process term (section 4.4) |
+| PN machinery | Human GO-CAM | Module here | Note |
+|--------------|--------------|-------------|------|
+| SRP targeting and SEC61 translocation (17 genes) | none | [er_cotranslational_translocation](../modules/er_cotranslational_translocation.html) | |
+| Signal peptidase (5) | none | fly only: [dmel_signal_peptidase_complex](../modules/dmel_signal_peptidase_complex.html) | |
+| Tail-anchored insertion by GET (7) and membrane insertion by EMC (7) | none | GET: [tail_anchored_protein_insertion](../modules/tail_anchored_protein_insertion.html); EMC: fly only, [dmel_er_membrane_protein_complex](../modules/dmel_er_membrane_protein_complex.html) | GET3 only in a viral MHC-I model |
+| N-glycosylation by OST (7) and the calnexin/calreticulin cycle (6) | none | [oligosaccharyltransferase_complex](../modules/oligosaccharyltransferase_complex.html), [er_oxidative_protein_folding](../modules/er_oxidative_protein_folding.html) | CALR and PDIA3 only in MHC-I peptide loading; a fly model of ER N-glycan trimming exists |
+| ERAD: HRD1–SEL1L complex, derlins, mannose trimming (14) | none | [er_associated_degradation](../modules/er_associated_degradation.html) | SYVN1 and AMFR only in unrelated signalling models; UBE2J1 only in a model of RNF26 ubiquitinating SQSTM1 at the ER |
+| Proteasome assembly (8) | none | [proteasome_26s](../modules/proteasome_26s.html) | a fission yeast model exists |
+| CCT/TRiC chaperonin folding (8) | none | [cct_chaperonin_folding](../modules/cct_chaperonin_folding.html) | a fission yeast post-chaperonin tubulin folding model exists |
+| HSP70 and HSP90 chaperone cycles (15) | none | [hsp70_chaperone_cycle](../modules/hsp70_chaperone_cycle.html), [hsp90_chaperone_cycle](../modules/hsp90_chaperone_cycle.html) | HSPA8, HSPA1A, HSPBP1 and STUB1 appear, but only in chaperone-mediated autophagy, immune-signalling or ubiquitination models |
+| Mitochondrial import through TOM/TIM23 (9) | none | [mitochondrial_protein_import](../modules/mitochondrial_protein_import.html) | fly and fission yeast models exist |
+| Autophagic lysosome reformation (7) | none | [autophagic_lysosome_reformation](../modules/autophagic_lysosome_reformation.html) | GO also lacks the process term (section 4.4) |
 
 The ER entries form one continuous pathway (targeting → translocation →
 signal-peptide cleavage → glycosylation → calnexin folding → ERAD), and the PN
@@ -475,18 +481,17 @@ PN authors. Applied as a policy:
 
 - Review the remaining candidate gene–term pairs, using the list of unusual
   propagations as a block list.
-- Add the exceptions in section 4.2 that the mapping files do not yet record
-  (TXNDC11, TXNDC16, DNAJC10; HSPB3/7/8/9; DNAJB13, DNAJC14; the
-  mannose-trimming enzymes; the domain-only cullin adaptors; the EMC
-  subunits), so that projections stop reaching inactive
-  and divergent members.
+- Exclude FBXL21P from the `Cul1 substrate receptor` node. The node still gives it
+  `GO:1990756`, which its own review marks as an over-annotation.
 - Submit the ontology proposals in section 4.4 and the workbook points in 4.5.
 - Build GO-CAM models for the ER pathway (targeting through ERAD), using the PN's
   ordered groups as an outline.
 - Ask the PN authors to separate the two meanings of "upstream" (earlier step
   versus regulator).
-- Review the large hub genes (HSPA5, HSP90AA1/AB1, HSP90B1, HUWE1, OGT, ERN1,
-  EIF2AK3) individually.
+- Review the genes that are central to their pathways and still have no review.
+  The [audit](PROTEOSTASIS/completeness-audit-2026-12.md) lists them.
+- Generalise the fly modules for EMC and signal peptidase to human.
+- Send the errors found while reviewing 26 GO-CAM models to the model owners.
 
 ## Resources
 

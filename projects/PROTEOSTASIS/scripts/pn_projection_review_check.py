@@ -39,7 +39,8 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     A NOT row contradicts the projection only if the review keeps it for the
     gene as a whole. One that names a single isoform or has a
     ``consistency_exception`` says nothing against the gene-level claim. One that
-    nobody has judged yet leaves a kept term contested.
+    nobody has judged yet leaves a kept term contested. A NOT row marked MODIFY
+    counts as kept, even if its replacement is a different term, so check it by hand.
 
     >>> verdict([])
     'absent'
@@ -50,6 +51,8 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     >>> verdict([{"review": {"action": "MODIFY"}}, {"review": {"action": "REMOVE"}}])
     'refined'
     >>> verdict([{"negated": True, "review": {"action": "ACCEPT"}}])
+    'rejected'
+    >>> verdict([{"negated": True, "review": {"action": "MODIFY"}}])
     'rejected'
     >>> verdict([{"negated": True, "review": {"action": "REMOVE"}}])
     'absent'
