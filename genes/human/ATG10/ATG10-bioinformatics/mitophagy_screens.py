@@ -21,6 +21,7 @@ URL = (
 SPECIES = {"human": ("homo_sapiens", "31723608"), "mouse": ("mus_musculus", "31618756")}
 OTHERS = ["ATG12", "ATG5", "ATG16L1", "ATG7", "ATG3", "PINK1", "PRKN"]
 ALIASES = {"PARK2": "PRKN"}
+CONTROL = "PINK1"  # positive control: the kinase that starts PINK1-PRKN mitophagy
 # Short names for the assays; the key is a phrase from the ORCS notes on the screen.
 READOUTS = {
     "altered fluorescence of matrix-targeted mKeima": "matrix mt-mKeima shift",
@@ -55,6 +56,19 @@ def rank(values: dict[str, float], gene: str, highest_first: bool) -> int:
     return 1 + sum(v > own if highest_first else v < own for v in values.values())
 
 
+def scores(row: dict[str, str], names: list[str]) -> str:
+    """Write out every score ORCS gives a gene in one screen, with its name.
+
+    >>> scores({"SCORE.1": "0.0961", "SCORE.2": "-2.0815"}, ["pos Z-score", "neg Z-score", "-"])
+    'pos Z-score 0.0961, neg Z-score -2.08'
+    """
+    return ", ".join(
+        f"{n} {float(row[f'SCORE.{i}']):.3g}"
+        for i, n in enumerate(names, 1)
+        if n != "-"
+    )
+
+
 def fetch(
     archive: str, pmid: str
 ) -> tuple[list[dict[str, str]], dict[str, list[dict[str, str]]]]:
@@ -62,7 +76,7 @@ def fetch(
     index: list[dict[str, str]] = []
     tables: dict[str, bytes] = {}
     request = urllib.request.Request(
-        URL.format(archive), headers={"User-Agent": "ai-gene-review"}
+        URL.format(archive), headers={"User-Agent": "mitophagy-screens/1.0"}
     )
     with urllib.request.urlopen(request, timeout=120) as response:
         with tarfile.open(fileobj=response, mode="r|gz") as tar:
@@ -86,7 +100,7 @@ def fetch(
 
 
 def table_row(screen: dict[str, str], rows: list[dict[str, str]]) -> str:
-    """One Markdown row: the assay, ATG10's result, and the ranks of its pathway partners."""
+    """One Markdown row: the assay, ATG10's result, the control's scores, and the partners' ranks."""
     genes = {
         ALIASES.get(r["OFFICIAL_SYMBOL"].upper(), r["OFFICIAL_SYMBOL"].upper()): r
         for r in rows
@@ -102,8 +116,9 @@ def table_row(screen: dict[str, str], rows: list[dict[str, str]]) -> str:
         screen["CONDITION_NAME"].split(" (")[0],
         readout,
     ]
+    control = scores(genes[CONTROL], names) if CONTROL in genes else "not in library"
     if "ATG10" not in genes:
-        return "| " + " | ".join(cells + ["not in library", "", "", ""]) + " |"
+        return "| " + " | ".join(cells + ["not in library", "", "", control, ""]) + " |"
     if (
         names[0].lower() == "mageck score"
     ):  # directional test: a small score is a strong hit
@@ -111,7 +126,7 @@ def table_row(screen: dict[str, str], rows: list[dict[str, str]]) -> str:
     else:  # two Z-scores per gene: rank by the one, and in the direction, where Pink1 stands out most
         options = [
             (
-                rank({g: float(r[f"SCORE.{c}"]) for g, r in genes.items()}, "PINK1", h),
+                rank({g: float(r[f"SCORE.{c}"]) for g, r in genes.items()}, CONTROL, h),
                 c,
                 h,
             )
@@ -120,28 +135,25 @@ def table_row(screen: dict[str, str], rows: list[dict[str, str]]) -> str:
         _, column, highest = min(options)
     values = {g: float(r[f"SCORE.{column}"]) for g, r in genes.items()}
     place = {g: rank(values, g, highest) for g in ["ATG10", *OTHERS] if g in genes}
-    scores = ", ".join(
-        f"{n} {float(genes['ATG10'][f'SCORE.{i}']):.3g}"
-        for i, n in enumerate(names, 1)
-        if n != "-"
-    )
     others = ", ".join(
         f"{g} {place[g]}{' (hit)' if genes[g]['HIT'] == 'YES' else ''}"
         for g in OTHERS
         if g in genes
     )
+    own = scores(genes["ATG10"], names)
     hit = "**hit**" if genes["ATG10"]["HIT"] == "YES" else "no hit"
     share = f"{place['ATG10']} (top {100 * place['ATG10'] / len(genes):.2g}%)"
-    return "| " + " | ".join(cells + [hit, share, scores, others]) + " |"
+    return "| " + " | ".join(cells + [hit, share, own, control, others]) + " |"
 
 
 def main() -> None:
     archive, pmid = SPECIES[sys.argv[1]]
     index, tables = fetch(archive, pmid)
     print(
-        "| ORCS screen | Library | Trigger | Readout | ATG10 | ATG10 rank | ATG10 scores | Ranks of other genes |"
+        "| ORCS screen | Library | Trigger | Readout | ATG10 | ATG10 rank | ATG10 scores "
+        "| PINK1 scores (control) | Ranks of other genes |"
     )
-    print("|---|---|---|---|---|---|---|---|")
+    print("|---|---|---|---|---|---|---|---|---|")
     for screen in sorted(index, key=lambda r: int(r["SCREEN_ID"])):
         print(table_row(screen, tables[screen["SCREEN_ID"]]))
 
