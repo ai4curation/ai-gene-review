@@ -1,9 +1,14 @@
-# DMRTC2 (DMRT7) curation notes
+# DMRTC2 curation notes
 
 ## 2027-01-01 — human DMRT family review
 
-DMRTC2 (HGNC:13911, UniProt Q8IXT2) is the current HGNC symbol for DMRT7. This is the family's sign/qualifier exception. PAINT records NOT cis-regulatory DNA binding and NOT Pol II transcription-factor activity at the eutherian node PTN000268760, with loss of transcription regulation and sex differentiation on the lineage. Those NOT assertions are ACCEPTed literally.
+DMRTC2, also called DMRT7, is a mammal-specific DM-domain protein expressed in germ cells. Mouse protein preferentially localizes to the XY body in pachytene spermatocytes and is required for male meiotic progression and normal sex-chromatin transformation between pachynema and diplonema. Human protein binds double-stranded DNA sequence-specifically in vitro, but PAINT records loss of RNA polymerase II cis-regulatory DNA binding and transcription-factor activity in the eutherian DMRTC2 clade. Isoform 2 is predicted to be produced at very low levels because of a premature stop codon and nonsense-mediated decay.
 
-The 13 fetched rows plus 2 NEW rows give 15 decisions: 7 ACCEPT, 2 MODIFY, 1 REMOVE, 3 MARK_AS_OVER_ANNOTATED and 2 NEW. The positive TFClass transcription-factor row is REMOVE because it conflicts with the accepted NOT assertion. Broad DNA-binding rows are MODIFY to sequence-specific double-stranded DNA binding, not to cis-regulatory binding. Transcription-regulation rows and identical protein binding are MARK_AS_OVER_ANNOTATED. NEW rows propose spermatogenesis and male meiotic nuclear division.
+Core: Binds DNA sequence-specifically and associates with XY-body sex chromatin during male meiotic prophase, supporting sex-chromatin transformation and progression beyond pachynema. This is not modeled as RNA polymerase II transcription-factor activity: the NOT assertions are accepted and initial XY-body silencing forms normally in mouse mutants.
 
-Biology retained: human in-vitro sequence-specific DNA binding, nucleus/chromatin/XY-body location, and mouse requirement for male meiotic progression and sex-chromatin transformation. Initial XY-body silencing forms normally in mutants, so DMRTC2 is not modeled as the silencing transcription factor. Isoform 2 is predicted at very low levels from a premature stop codon/NMD and carries no assigned XY-body function.
+Tallies: ACCEPT 7, MODIFY 2, MARK_AS_OVER_ANNOTATED 3, REMOVE 1, NEW 2 of 15 rows. Bare protein-binding rows, where present, are removed under the protein-binding policy with partners named in each row.
+
+Evidence discipline: NEW process rows from mouse or horse ortholog evidence are coded ISO, not IDA; IDA is reserved for direct human assays such as the DMRT3 DMA-domain work. Deep research: no provider deep-research file was generated for this batch; this note is the manual research record and no provider file has been fabricated.
+
+[source: PMID:17447844 "DMRT7 preferentially localizes to the XY body in the pachytene stage of meiotic prophase and is required for male meiosis"]
+
