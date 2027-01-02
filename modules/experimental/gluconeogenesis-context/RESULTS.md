@@ -217,10 +217,11 @@ GTEx data already in hand.
 The expression oracles answer "is this isozyme *expressed* in this context?". In a
 microbe the question reverts to GapMind's: "is this step's ortholog *encoded* in this
 genome?". The **same circuit engine** handles it — only the oracle changes. The
-template `modules/methionine_biosynthesis.yaml` defines L-methionine biosynthesis from
-homoserine with an alternative at every step (acylation metA|metX; sulfur incorporation
-trans-sulfuration metB+metC | direct sulfhydrylation metY; methylation metE|metH), so no
-enzyme is universal. `kegg_oracle.py` decides per-genome step presence via KEGG Orthology
+template `modules/methionine_biosynthesis.yaml` defines L-methionine biosynthesis with an
+alternative at every step: three routes to homocysteine (acylation metA|metX then
+trans-sulfuration metB+metC | direct sulfhydrylation metY|metZ; the plant route
+HSK+CGS1+metC through O-phosphohomoserine; the aspartate-semialdehyde route MJ0100+MJ0099)
+and methylation metE|metH. No enzyme is universal. `kegg_oracle.py` decides per-genome step presence via KEGG Orthology
 (the step→KO table is the oracle's "step definitions", exactly GapMind's split between a
 pathway and its candidate definitions), and `resolve_genomes.py` reconstructs the pathway:
 
@@ -250,6 +251,10 @@ Recovered automatically, matching known biology:
   sulfurtransferase K23975+K23976 (`syn:slr0689`/`slr2059`, `mja:MJ_0100`/`MJ_0099`;
   PMID:25938369), bypassing homoserine entirely. The module represents this as a variant of
   the whole homocysteine-formation step rather than of any single enzyme.
+* **A kinase is not a route.** Seven of the eight genomes have homoserine kinase (K00872),
+  which they use for threonine. None has the plant cystathionine gamma-synthase (K27857), so
+  none is given the plant route. Adding the kinase as a third way to activate homoserine would
+  have let a genome with no acyltransferase pass.
 * **Gap detection.** *Rickettsia prowazekii* encodes nothing in the pathway and is an obligate
   intracellular methionine auxotroph — the engine correctly predicts the auxotrophy.
   *Buchnera aphidicola* (a genome-reduced aphid endosymbiont) encodes only metE, and the
