@@ -2,7 +2,7 @@
 
 ## Identity
 - Protein jagged-2; Serrate/Jagged-class DSL ligand, single-pass type I membrane protein.
-- PANTHER classification disagreement: UniProt DR gives PTHR12916:SF12, while the PANTHER 19 tree/phylo placement and the PTHR24044 family review place JAG2 in PTHR24044:SF421, the Notch ligand family. The module therefore lists JAG2 under PTHR24044 with JAG1; the representative-member check may warn from the UniProt assignment.
+- PANTHER classification disagreement: UniProt DR gives PTHR12916:SF12, while the PANTHER 19 tree/phylo placement and the PTHR24044 family review place JAG2 in PTHR24044:SF421, the Notch ligand family. The module therefore lists JAG2 under PTHR24044 with JAG1, and `interpro/panther/panther-members-overrides.tsv` records Q9Y219 -> PTHR24044:SF421 (as for DLL1/DLL4) so the member index follows the tree; the UniProt value is rejected as an HMM best-hit.
 - IBA: Notch binding from PTN002371879; JAG2 is itself a seed (see JAG2-phylo.yaml).
 
 ## Key findings
@@ -16,4 +16,5 @@
 - Notch binding and growth factor activity MODIFY to receptor ligand activity, following JAG1/DLL4.
 - Bare protein binding (GFI1B, VASN x2) REMOVE as uninformative, not as false interactions.
 - Developmental contexts (auditory fate, spermatogenesis, T-cell, proliferation) KEEP_AS_NON_CORE; thymic T cell selection MARK_AS_OVER_ANNOTATED as a judgement call for full-text checking.
+- General terms membrane, cell communication and cell differentiation are TOO_GENERAL (true but uninformative beside the plasma membrane, Notch signaling pathway and specific fate rows), following DLL4 and the 2026-11-14 ruling rather than the pre-ruling JAG1 phrasing.
 - No deep-research file was generated for this review; calls rest on the fetched GOA set, UniProt record, phylo file and cached primary abstracts listed in the review references.
