@@ -134,7 +134,7 @@ The full list is `aigr_leads.tsv` in the
 - Done: partner rule agreed and applied to the six pilot coactivators
 - Done: module for the RFX-CIITA step at MHC class II promoters
 - Done: review RFX5, then reconcile the late OpenScientist report into it
-- Todo: decide whether the NLRC5/MHC class I arm is a sibling module or belongs in the RFX-CIITA one
+- Todo: decide whether the NLRC5/MHC class I arm is a sibling module or belongs in the RFX-CIITA one (#11806)
 - Todo: add partners to the other 146 human coregulator core functions, starting with those dismech uses
 - Todo: name the transcription factor in the 64 module annotons that have no target, and check the two that name DNA
 - Todo: settle the TP53 and TWIST1 core functions and review SKI
