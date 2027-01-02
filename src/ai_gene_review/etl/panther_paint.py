@@ -25,16 +25,17 @@ on a ``PTN`` node. All are legitimate in the current PANTHER data and are
 parsed/retained as-is (we do not filter by evidence code, only require a ``PTN``
 subject).
 
-``IBD.gaf`` is keyed by node and carries no ``PTHR`` family id, so to slice it
-per family we resolve which ``PTN`` nodes belong to a family by joining:
+``IBD.gaf`` is keyed by node and carries no ``PTHR`` family id. PANTHER publishes
+the missing link itself: ``PAINT_TreeGrafter_Annotations_TOTAL.txt.gz`` lists every
+node of every family tree, each under exactly one family. That table is the only
+source for which nodes belong to a family. We slice ``IBD.gaf`` to a family's
+nodes and write a per-family ``<FAM>-paint.tsv`` (parsed, one row per node
+annotation).
 
-1. the family's member UniProt ids (from the cached ``<FAM>-entries.csv``), and
-2. the leaf IBA GAF (``gene_association.paint_uniprot.gaf.gz``), which maps each
-   leaf UniProt to the ancestral ``PTN`` nodes it was annotated from.
-
-The union of ancestral nodes cited by a family's members is that family's node
-set. We then slice ``IBD.gaf`` to those nodes and write a per-family
-``<FAM>-paint.tsv`` (parsed, one row per node annotation).
+Do not work the node set out from a family's members instead. The member lists we
+cache (``<FAM>-entries.csv``) and UniProt's cross-references follow InterPro, which
+puts some proteins in a different family from the PANTHER tree they are a leaf of.
+Going through the members therefore pulled in other families' nodes (#11413).
 
 Both source files are cached (gitignored ``.cache/`` by default); only the
 small per-family slices are intended to be committed.
@@ -228,66 +229,6 @@ def iter_losses(
                 yield rec, parse_ptn_nodes("|".join(rec.seeds))
 
 
-def loss_nodes_by_ancestor(
-    ibd_index: Dict[str, List[IBDRecord]],
-) -> Dict[str, Set[str]]:
-    """Map each ancestral (gain) node to the loss nodes that name it in with/from.
-
-    >>> data = [
-    ...     "PANTHER\\tPTNa\\tPTNa\\tNOT\\tGO:1\\tGO_REF:0000033\\tIRD\\t"
-    ...     "PANTHER:PTNb\\tF\\t\\t\\tprotein\\ttaxon:1\\t20250101\\tGO_Central\\t\\t",
-    ... ]
-    >>> loss_nodes_by_ancestor(parse_ibd_gaf(data))
-    {'PTNb': {'PTNa'}}
-    """
-    by_ancestor: Dict[str, Set[str]] = {}
-    for rec, ancestors in iter_losses(ibd_index):
-        for anc in ancestors:
-            by_ancestor.setdefault(anc, set()).add(rec.node)
-    return by_ancestor
-
-
-def add_loss_nodes(
-    nodes: Set[str],
-    by_ancestor: Dict[str, Set[str]],
-    family: Optional[str] = None,
-    node_families: Optional[Dict[str, Set[str]]] = None,
-) -> Set[str]:
-    """Extend a family's node set with the loss nodes that override its gains.
-
-    Family nodes are discovered from leaf IBA with/from fields, but an IRD node
-    produces no leaf annotation at all (it only stops the ancestral IBD from
-    descending), so it never appears there. Without this step most IRD rows were
-    missing from the per-family slices. A loss node is added when its with/from
-    names a node already in the set; this repeats until nothing new is added, in
-    case a loss overrides a gain placed on another loss node.
-
-    PTN ids are not always family-unique, so an ancestor shared by two families
-    would otherwise pull family B's losses into family A's slice. Pass ``family``
-    and ``node_families`` (PTN -> families, from PANTHER's TreeGrafter table) to
-    reject a loss node that TreeGrafter assigns only to *other* families. A loss
-    node TreeGrafter does not list at all is still admitted, so the closure keeps
-    recovering IRDs if the table ever omits one.
-
-    >>> sorted(add_loss_nodes({"PTNb"}, {"PTNb": {"PTNa"}, "PTNa": {"PTNz"}}))
-    ['PTNa', 'PTNb', 'PTNz']
-    >>> sorted(add_loss_nodes({"PTNc"}, {"PTNb": {"PTNa"}}))
-    ['PTNc']
-    >>> fams = {"PTNother": {"PTHRY"}, "PTNa": {"PTHRX"}}
-    >>> sorted(add_loss_nodes({"PTNb"}, {"PTNb": {"PTNa", "PTNother", "PTNunlisted"}}, "PTHRX", fams))
-    ['PTNa', 'PTNb', 'PTNunlisted']
-    """
-    out = set(nodes)
-    frontier = set(nodes)
-    while frontier:
-        new = set().union(*(by_ancestor.get(n, set()) for n in frontier)) - out
-        if family is not None and node_families is not None:
-            new = {n for n in new if family in node_families.get(n, {family})}
-        out |= new
-        frontier = new
-    return out
-
-
 def invert_family_nodes(family_nodes: Dict[str, Set[str]]) -> Dict[str, Set[str]]:
     """Turn ``family -> {PTN}`` into ``PTN -> {families}``.
 
@@ -307,8 +248,9 @@ def treegrafter_family_nodes(
     """Parse PANTHER's TreeGrafter annotation table into ``family -> {PTN nodes}``.
 
     Each line starts with ``PTHRnnnnn:ANn`` and ends with the node's PTN id. This
-    is PANTHER's own node-to-family mapping, so it also covers nodes that no leaf
-    IBA cites: a gain whose whole clade is blocked by a loss, and the loss itself.
+    is PANTHER's own node-to-family mapping and lists every tree node, so it also
+    covers nodes that no leaf IBA cites: a gain whose whole clade is blocked by a
+    loss, and the loss itself (an IRD produces no leaf IBA at all).
     With ``family`` set, only that family's rows are kept.
 
     >>> tg = treegrafter_family_nodes(["PTHR1:AN0\\tPTHR1:SF8  GO:1;  PC1;\\tPTN000000084",
@@ -354,27 +296,6 @@ def iter_leaf_rows(
         )
 
 
-def leaf_nodes_for_members(lines: Iterable[str], members: Set[str]) -> Set[str]:
-    """Stream the leaf IBA GAF and collect ancestral ``PTN`` nodes for members.
-
-    For every leaf row whose object id is in ``members``, the ancestral ``PTN``
-    node(s) in the with/from field are collected. Streaming keeps memory flat
-    over the ~4.6M-line leaf GAF.
-
-    >>> leaf = [
-    ...     "UniProtKB\\tP14635\\tCCNB1\\tinvolved_in\\tGO:0016538\\tGO_REF:0000033\\tIBA\\t"
-    ...     "PANTHER:PTN1|UniProtKB:P2\\tF\\t\\t\\tprotein\\ttaxon:9606\\t20250101\\tGO_Central\\t\\t",
-    ... ]
-    >>> sorted(leaf_nodes_for_members(leaf, {"P14635"}))
-    ['PTN1']
-    """
-    nodes: Set[str] = set()
-    for obj_id, _go, anc_nodes in iter_leaf_rows(lines):
-        if obj_id in members:
-            nodes.update(anc_nodes)
-    return nodes
-
-
 def write_family_paint(
     family: str,
     nodes: Set[str],
@@ -399,6 +320,7 @@ def write_family_paint(
             tsv_path.unlink()
         return None
 
+    out_dir.mkdir(parents=True, exist_ok=True)
     with tsv_path.open("w", newline="") as fh:
         writer = csv.writer(fh, delimiter="\t", lineterminator="\n")
         writer.writerow(_TSV_HEADER)
@@ -446,55 +368,83 @@ def open_text(path: Path) -> IO[str]:
     return path.open()
 
 
+def load_node_tables(
+    cache_dir: Path, *, force_download: bool = False
+) -> Tuple[Dict[str, Set[str]], Dict[str, List[IBDRecord]]]:
+    """Load ``(family -> {PTN nodes}, node -> [IBDRecord, ...])`` for the pinned snapshot.
+
+    Raises:
+        ValueError: If a node is listed under more than one family. Every PTN
+            belongs to exactly one family, and slices, ``family_residue_validator``
+            and the foreign-node report all read that as a given, so a duplicate
+            would file a node under the wrong family rather than fail visibly.
+        ValueError: If ``IBD.gaf`` annotates a node the node table does not list.
+            Such a node has no family, so its rows would silently be left out of
+            every slice. Both files come from one snapshot, so this means that a
+            download is damaged or PANTHER's table is incomplete.
+    """
+    ibd_path = download_cached(IBD_GAF_URL, cache_dir, force=force_download)
+    tg_path = download_cached(TREEGRAFTER_URL, cache_dir, force=force_download)
+    with open_text(ibd_path) as fh:
+        ibd_index = parse_ibd_gaf(fh)
+    with open_text(tg_path) as fh:
+        family_nodes = treegrafter_family_nodes(fh)
+
+    # One pass gives both the invariant check and the set of listed nodes, without
+    # inverting into a set per node (3.56M of them in release 19.0).
+    home: Dict[str, str] = {}
+    shared: List[str] = []
+    for family in sorted(family_nodes):
+        for node in family_nodes[family]:
+            if home.setdefault(node, family) != family:
+                shared.append(node)
+    shared.sort()
+    if shared:
+        raise ValueError(
+            f"{len(shared)} node(s) of {tg_path} are listed under more than one "
+            f"family (e.g. {', '.join(shared[:3])}); each PTN belongs to exactly one "
+            "family, so re-download with --force-download, and if that does not help "
+            "report it to PANTHER"
+        )
+
+    unlisted = sorted(set(ibd_index) - home.keys())
+    if unlisted:
+        raise ValueError(
+            f"{len(unlisted)} node(s) annotated in {ibd_path} are in no family of "
+            f"{tg_path} (e.g. {', '.join(unlisted[:3])}); re-download both files with "
+            "--force-download, and if that does not help report it to PANTHER"
+        )
+    return family_nodes, ibd_index
+
+
 def fetch_family_paint(
     family: str,
     *,
-    entries_csv: Path,
     out_dir: Path,
     cache_dir: Path,
-    extra_uniprot: Optional[Iterable[str]] = None,
     force_download: bool = False,
 ) -> Tuple[Optional[Path], Set[str]]:
-    """Fetch + cache the PAINT GAFs and write a family's node-level slice.
+    """Fetch + cache PANTHER's node files and write a family's node-level slice.
 
     Args:
         family: PANTHER family id (e.g. ``PTHR10177``).
-        entries_csv: Path to the cached ``<FAM>-entries.csv`` (member list).
         out_dir: Directory to write the per-family slice into.
-        cache_dir: Directory to cache the downloaded source GAFs in.
-        extra_uniprot: Optional extra member UniProt ids (e.g. reviewed genes
-            not present as reviewed members in entries.csv).
-        force_download: Re-download source GAFs even if cached.
+        cache_dir: Directory to cache the downloaded source files in.
+        force_download: Re-download source files even if cached.
 
     Returns:
-        ``(tsv_path, nodes)`` where ``nodes`` is the resolved set of ``PTN``
-        nodes for the family. ``tsv_path`` is ``None`` when no node-level
-        annotations resolve; any obsolete prior slice is removed.
+        ``(tsv_path, nodes)`` where ``nodes`` is every ``PTN`` node of the family's
+        tree, annotated or not. ``tsv_path`` is ``None`` when none is annotated;
+        any obsolete prior slice is removed.
+
+    Raises:
+        ValueError: If PANTHER has no tree for ``family``.
     """
-    members = family_member_ids(entries_csv)
-    if extra_uniprot:
-        members.update(extra_uniprot)
-
-    leaf_path = download_cached(LEAF_GAF_URL, cache_dir, force=force_download)
-    ibd_path = download_cached(IBD_GAF_URL, cache_dir, force=force_download)
-
-    tg_path = download_cached(TREEGRAFTER_URL, cache_dir, force=force_download)
-
-    with open_text(leaf_path) as fh:
-        nodes = leaf_nodes_for_members(fh, members)
-    with open_text(tg_path) as fh:
-        tg_by_family = treegrafter_family_nodes(fh)
-    nodes |= tg_by_family.get(family, set())
-
-    with open_text(ibd_path) as fh:
-        ibd_index = parse_ibd_gaf(fh)
-    nodes = add_loss_nodes(
-        nodes, loss_nodes_by_ancestor(ibd_index), family, invert_family_nodes(tg_by_family)
-    )
-
-    out_dir.mkdir(parents=True, exist_ok=True)
-    tsv_path = write_family_paint(family, nodes, ibd_index, out_dir)
-    return tsv_path, nodes
+    family_nodes, ibd_index = load_node_tables(cache_dir, force_download=force_download)
+    if family not in family_nodes:
+        raise ValueError(f"{family} is not a family in PANTHER's node table")
+    nodes = family_nodes[family]
+    return write_family_paint(family, nodes, ibd_index, out_dir), nodes
 
 
 def load_all_family_members(
@@ -503,8 +453,8 @@ def load_all_family_members(
     """Scan ``panther_root`` for cached families with a ``<FAM>-entries.csv``.
 
     Returns ``(member_uniprot -> {families}, family -> family_dir)`` for every
-    family directory that has a member table. The inverted member map lets the
-    bulk path resolve nodes for all families in a single leaf-GAF pass.
+    family directory that has a member table. Membership here is InterPro's, so it
+    must not be used to decide which nodes a family owns.
     """
     member_to_families: Dict[str, Set[str]] = {}
     family_dirs: Dict[str, Path] = {}
@@ -516,81 +466,41 @@ def load_all_family_members(
     return member_to_families, family_dirs
 
 
-def family_nodes_from_leaf(
-    lines: Iterable[str], member_to_families: Dict[str, Set[str]]
-) -> Dict[str, Set[str]]:
-    """One streaming leaf-GAF pass -> ``family -> {PTN nodes}`` for all families.
-
-    >>> leaf = [
-    ...     "UniProtKB\\tP14635\\tCCNB1\\tinvolved_in\\tGO:1\\tGO_REF:0000033\\tIBA\\t"
-    ...     "PANTHER:PTN1|UniProtKB:P2\\tF\\t\\t\\tprotein\\ttaxon:9606\\t20250101\\tGO_Central\\t\\t",
-    ... ]
-    >>> family_nodes_from_leaf(leaf, {"P14635": {"PTHRX"}})
-    {'PTHRX': {'PTN1'}}
-    """
-    family_nodes: Dict[str, Set[str]] = {}
-    for obj_id, _go, nodes in iter_leaf_rows(lines):
-        families = member_to_families.get(obj_id)
-        if not families or not nodes:
-            continue
-        for family in families:
-            family_nodes.setdefault(family, set()).update(nodes)
-    return family_nodes
-
-
 def fetch_all_family_paint(
     panther_root: Path,
     *,
     cache_dir: Path,
     force_download: bool = False,
-    skip_empty: bool = True,
-) -> Tuple[Dict[str, int], List[str]]:
-    """Write per-family PAINT slices for every cached family in one pass.
+) -> Tuple[Dict[str, int], List[str], List[str]]:
+    """Write the PAINT slice of every cached family (every ``PTHR*`` directory).
 
-    Does a single streaming pass over the (large) leaf GAF and a single load of
-    ``IBD.gaf``, rather than re-reading them per family. Families whose members
-    resolve to no node-level annotations are skipped when ``skip_empty`` is True,
-    and any pre-existing slice for such a family is deleted.
+    Families with no annotated node get no slice, and any slice they have is deleted.
+    A family PANTHER's node table does not list at all is a different case — the
+    condition :func:`fetch_family_paint` raises ``ValueError`` for, usually a retired
+    or renamed family id — so it is reported instead, and its slice left alone rather
+    than deleted as stale.
 
-    Returns ``(counts, removed)``: ``counts`` maps each written family to its
-    number of node-level annotations, and ``removed`` lists families whose stale
-    slices were deleted. When ``skip_empty`` is false, header-only slices are
-    still not emitted, so annotation-free families are absent from ``counts``.
+    Returns ``(counts, removed, unlisted)``: ``counts`` maps each written family to
+    its number of node-level annotations, ``removed`` lists families whose stale
+    slices were deleted, and ``unlisted`` lists cached families absent from the node
+    table.
     """
-    member_to_families, family_dirs = load_all_family_members(panther_root)
-
-    leaf_path = download_cached(LEAF_GAF_URL, cache_dir, force=force_download)
-    ibd_path = download_cached(IBD_GAF_URL, cache_dir, force=force_download)
-
-    tg_path = download_cached(TREEGRAFTER_URL, cache_dir, force=force_download)
-
-    with open_text(leaf_path) as fh:
-        family_nodes = family_nodes_from_leaf(fh, member_to_families)
-    with open_text(tg_path) as fh:
-        tg_by_family = treegrafter_family_nodes(fh)
-    for family, tg_nodes in tg_by_family.items():
-        if family in family_dirs:
-            family_nodes.setdefault(family, set()).update(tg_nodes)
-    with open_text(ibd_path) as fh:
-        ibd_index = parse_ibd_gaf(fh)
-
-    by_ancestor = loss_nodes_by_ancestor(ibd_index)
-    node_families = invert_family_nodes(tg_by_family)
+    family_nodes, ibd_index = load_node_tables(cache_dir, force_download=force_download)
     counts: Dict[str, int] = {}
     removed: List[str] = []
-    for family, fdir in family_dirs.items():
-        nodes = add_loss_nodes(family_nodes.get(family, set()), by_ancestor, family, node_families)
-        n_annotations = sum(len(ibd_index.get(n, [])) for n in nodes)
-        if skip_empty and n_annotations == 0:
-            stale_slice = fdir / f"{family}-paint.tsv"
-            if stale_slice.exists():
-                stale_slice.unlink()
-                removed.append(family)
+    unlisted: List[str] = []
+    for fdir in sorted(d for d in panther_root.glob("PTHR*") if d.is_dir()):
+        family = fdir.name
+        if family not in family_nodes:
+            unlisted.append(family)
             continue
-        tsv_path = write_family_paint(family, nodes, ibd_index, fdir)
-        if tsv_path is not None:
-            counts[family] = n_annotations
-    return counts, removed
+        nodes = family_nodes[family]
+        had_slice = (fdir / f"{family}-paint.tsv").exists()
+        if write_family_paint(family, nodes, ibd_index, fdir) is not None:
+            counts[family] = sum(len(ibd_index.get(n, ())) for n in nodes)
+        elif had_slice:
+            removed.append(family)
+    return counts, removed, unlisted
 
 
 @dataclass

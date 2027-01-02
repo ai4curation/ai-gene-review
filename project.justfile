@@ -182,19 +182,17 @@ fetch-descriptions-bulk organism *args:
     uv run ai-gene-review fetch-descriptions-bulk "$1" --output-dir . "${@:2}"
 
 # Fetch PANTHER PAINT (PTN node-level) annotations for a family.
-# Resolves the family's PTN tree nodes and slices the node-level IBD.gaf
-# (IBD/IRD/IKR, plus any IBA-on-node) into interpro/panther/<FAMILY>/<FAMILY>-paint.tsv.
-# Requires the family's <FAMILY>-entries.csv (fetch a member gene first).
+# Takes the family's PTN tree nodes from PANTHER's own node table and slices the node-level
+# IBD.gaf (IBD/IRD/IKR, plus any IBA-on-node) into interpro/panther/<FAMILY>/<FAMILY>-paint.tsv.
 # Example: just fetch-panther-paint PTHR10177
-# Example: just fetch-panther-paint PTHR35730 --extra-uniprot Q67XT3
 [positional-arguments]
 fetch-panther-paint family *args:
     #!/usr/bin/env bash
     set -eu
     uv run ai-gene-review fetch-panther-paint "$1" --output-dir . "${@:2}"
 
-# Bulk-generate PANTHER PAINT slices for every cached family (single leaf-GAF pass).
-# Families whose members resolve to no node-level annotations are skipped.
+# Bulk-generate PANTHER PAINT slices for every cached family (interpro/panther/PTHR*/).
+# Families with no annotated node get no slice, and a stale slice is deleted.
 [positional-arguments]
 fetch-panther-paint-all *args:
     uv run ai-gene-review fetch-panther-paint --all --output-dir . "$@"

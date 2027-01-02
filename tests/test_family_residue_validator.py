@@ -415,7 +415,7 @@ def _node_review(node, term, family="PANTHER:PTHR00001"):
         ("PANTHER:PTN000001", "GO:0004672", Outcome.FAIL, "does not record"),
         # node absent entirely -- the invented-node case
         ("PANTHER:PTN123456", "GO:0008745", Outcome.FAIL, "not found in any cached"),
-        # node exists but under a different family -- PTNs are not family-unique
+        # node exists but under a different family
         ("PANTHER:PTN000999", "GO:0008168", Outcome.FAIL, "belongs to"),
     ],
 )

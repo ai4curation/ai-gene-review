@@ -41,7 +41,7 @@ CACHE = paint_cache_dir(ROOT / ".cache" / "paint")
 
 
 def node_families(path: Path) -> dict[str, set[str]]:
-    """PTN node -> PANTHER families (PTN ids are not always family-unique)."""
+    """PTN node -> PANTHER families (one family per node in PANTHER 19.0)."""
     fams: dict[str, set[str]] = defaultdict(set)
     with open_text(path) as fh:
         for family, nodes in treegrafter_family_nodes(fh).items():

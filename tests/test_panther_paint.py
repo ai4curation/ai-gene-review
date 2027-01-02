@@ -4,20 +4,24 @@ These tests exercise the pure parsing/joining logic with small in-memory
 fixtures. The network download is covered by an integration test.
 """
 
+import gzip
 from pathlib import Path
 
+import pytest
+
 from ai_gene_review.etl.panther_paint import (
+    IBD_GAF_URL,
+    TREEGRAFTER_URL,
     parse_ptn_nodes,
     parse_ibd_gaf,
     family_member_ids,
     family_member_subfamilies,
     iter_leaf_rows,
     iter_losses,
-    leaf_nodes_for_members,
     write_family_paint,
     load_all_family_members,
-    family_nodes_from_leaf,
     fetch_all_family_paint,
+    fetch_family_paint,
     assemble_loss_input,
 )
 
@@ -37,16 +41,6 @@ IBD_FIXTURE = "\n".join(
         "PANTHER:PTN001800605\tF\t\t\tprotein\ttaxon:117571\t20250903\tGO_Central\t\t",
     ]
 )
-
-
-def _seed_treegrafter(cache_dir: Path, text: str = "") -> None:
-    """Write a (by default empty) TreeGrafter node->family table into the cache."""
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import TREEGRAFTER_URL
-
-    with gzip.open(cache_dir / TREEGRAFTER_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(text)
 
 
 # A trimmed leaf gaf (UniProt-centric IBA). col2 = UniProt, col8 (idx 7) = with/from
@@ -150,18 +144,6 @@ def test_iter_losses_returns_only_losses_with_ancestor():
     assert ancestors == ["PTN001800605"]
 
 
-def test_leaf_nodes_for_members_streams_and_filters():
-    members = {"P14635"}
-    nodes = leaf_nodes_for_members(LEAF_FIXTURE.splitlines(), members)
-    assert nodes == {"PTN000019791"}
-
-
-def test_leaf_nodes_for_members_ignores_unrelated_leaves():
-    members = {"P14635", "P24864"}  # P24864 not in leaf fixture
-    nodes = leaf_nodes_for_members(LEAF_FIXTURE.splitlines(), members)
-    assert "PTN999999999" not in nodes
-
-
 def test_iter_leaf_rows_yields_object_go_and_nodes():
     rows = list(iter_leaf_rows(LEAF_FIXTURE.splitlines()))
     # header skipped; 3 data rows in the fixture
@@ -209,96 +191,6 @@ def test_write_family_paint_empty_nodes(tmp_path: Path):
     assert not stale_slice.exists()
 
 
-def test_fetch_family_paint_end_to_end_with_seeded_cache(tmp_path: Path):
-    """Exercise the full orchestration with a pre-seeded cache (no network).
-
-    ``fetch_family_paint`` reuses cached source GAFs when present, so writing
-    fixture GAFs into the cache dir lets us test member->node->slice resolution
-    deterministically and offline.
-    """
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import (
-        fetch_family_paint,
-        IBD_GAF_URL,
-        LEAF_GAF_URL,
-    )
-
-    cache_dir = tmp_path / ".cache"
-    cache_dir.mkdir()
-    # Cache files are keyed by URL basename.
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE)
-    _seed_treegrafter(cache_dir)
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-
-    entries_csv = tmp_path / "PTHRX-entries.csv"
-    entries_csv.write_text("id,name\nP14635,cyclin B1\n")
-
-    out_dir = tmp_path / "PTHRX"
-    out_dir.mkdir()
-    tsv_path, nodes = fetch_family_paint(
-        "PTHRX",
-        entries_csv=entries_csv,
-        out_dir=out_dir,
-        cache_dir=cache_dir,
-    )
-
-    # P14635's leaf rows cite PTN000019791, which has 2 IBD annotations.
-    assert nodes == {"PTN000019791"}
-    assert tsv_path is not None
-    assert not (out_dir / "PTHRX-paint.gaf").exists()
-    tsv_rows = tsv_path.read_text().strip().splitlines()
-    assert len(tsv_rows) == 3  # header + 2 annotations
-    assert all(r.startswith("PTHRX\tPTN000019791") for r in tsv_rows[1:])
-
-
-def test_fetch_family_paint_extra_uniprot_expands_nodes(tmp_path: Path):
-    """``extra_uniprot`` adds members not present in entries.csv."""
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import (
-        fetch_family_paint,
-        IBD_GAF_URL,
-        LEAF_GAF_URL,
-    )
-
-    cache_dir = tmp_path / ".cache"
-    cache_dir.mkdir()
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE)
-    _seed_treegrafter(cache_dir)
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-
-    # Empty member list; supply the member via extra_uniprot instead.
-    entries_csv = tmp_path / "PTHRX-entries.csv"
-    entries_csv.write_text("id,name\n")
-
-    out_dir = tmp_path / "PTHRX"
-    out_dir.mkdir()
-    _, nodes = fetch_family_paint(
-        "PTHRX",
-        entries_csv=entries_csv,
-        out_dir=out_dir,
-        cache_dir=cache_dir,
-        extra_uniprot=["P14635"],
-    )
-    assert nodes == {"PTN000019791"}
-
-
-def _seed_cache(cache_dir: Path) -> None:
-    """Write the IBD + (gzipped) leaf fixtures into a cache dir."""
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import IBD_GAF_URL, LEAF_GAF_URL
-
-    cache_dir.mkdir(parents=True, exist_ok=True)
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE)
-    _seed_treegrafter(cache_dir)
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-
-
 def test_load_all_family_members_inverts_membership(tmp_path: Path):
     panther = tmp_path / "panther"
     (panther / "PTHR1").mkdir(parents=True)
@@ -312,145 +204,140 @@ def test_load_all_family_members_inverts_membership(tmp_path: Path):
     assert set(family_dirs) == {"PTHR1", "PTHR2"}
 
 
-def test_family_nodes_from_leaf_multi_family():
-    member_to_families = {"P14635": {"PTHR1", "PTHR2"}}
-    nodes = family_nodes_from_leaf(LEAF_FIXTURE.splitlines(), member_to_families)
-    assert nodes == {"PTHR1": {"PTN000019791"}, "PTHR2": {"PTN000019791"}}
+# PANTHER's node table for the nodes of IBD_FIXTURE, plus one node nobody annotated.
+NODE_TABLE = (
+    "PTHR1:AN0\tPTHR1:SF1\tPTN000019791\n"
+    "PTHR1:AN1\tPTHR1:SF1\tPTN000019792\n"
+    "PTHR2:AN0\tPTHR2:SF1\tPTN002681965\n"
+    "PTHR3:AN0\tPTHR3:SF1\tPTN000000003\n"
+)
 
 
-def test_fetch_all_family_paint_bulk(tmp_path: Path):
+@pytest.fixture
+def cache_dir(tmp_path: Path) -> Path:
+    """A cache holding IBD_FIXTURE and NODE_TABLE, so nothing is downloaded."""
+    cache = tmp_path / ".cache"
+    _seed_cache(cache)
+    return cache
+
+
+def _seed_cache(cache: Path, ibd: str = IBD_FIXTURE, node_table: str = NODE_TABLE) -> None:
+    cache.mkdir(parents=True, exist_ok=True)
+    (cache / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(ibd)
+    with gzip.open(cache / TREEGRAFTER_URL.rsplit("/", 1)[1], "wt") as fh:
+        fh.write(node_table)
+
+
+def _slice_nodes(tsv_path: Path) -> list[str]:
+    return [line.split("\t")[1] for line in tsv_path.read_text().splitlines()[1:]]
+
+
+def test_fetch_family_paint_takes_nodes_from_panther(tmp_path: Path, cache_dir: Path):
+    """A family with no local files at all gets its slice from PANTHER's node table."""
+    out_dir = tmp_path / "PTHR1"
+    tsv_path, nodes = fetch_family_paint("PTHR1", out_dir=out_dir, cache_dir=cache_dir)
+    assert nodes == {"PTN000019791", "PTN000019792"}
+    assert tsv_path == out_dir / "PTHR1-paint.tsv"
+    assert _slice_nodes(tsv_path) == ["PTN000019791", "PTN000019791"]
+
+
+def test_fetch_family_paint_ignores_interpro_membership(tmp_path: Path, cache_dir: Path):
+    """Regression for #11413: a member InterPro files here must not bring its own tree's nodes.
+
+    P14635's IBAs come from PTHR1's node. InterPro listing it under PTHR2 used to put
+    PTHR1's rows in PTHR2's slice.
+    """
+    out_dir = tmp_path / "PTHR2"
+    out_dir.mkdir()
+    (out_dir / "PTHR2-entries.csv").write_text("id,name\nP14635,cyclin B1\n")
+    tsv_path, _ = fetch_family_paint("PTHR2", out_dir=out_dir, cache_dir=cache_dir)
+    assert tsv_path is not None
+    assert _slice_nodes(tsv_path) == ["PTN002681965"]
+
+
+def test_fetch_family_paint_includes_losses(tmp_path: Path, cache_dir: Path):
+    """An IRD produces no leaf IBA anywhere, so only the node table can place it."""
+    tsv_path, _ = fetch_family_paint("PTHR2", out_dir=tmp_path / "PTHR2", cache_dir=cache_dir)
+    assert tsv_path is not None
+    assert "\tIRD\ttrue\t" in tsv_path.read_text()
+
+
+def test_fetch_family_paint_without_annotations_writes_nothing(tmp_path: Path, cache_dir: Path):
+    out_dir = tmp_path / "PTHR3"
+    tsv_path, nodes = fetch_family_paint("PTHR3", out_dir=out_dir, cache_dir=cache_dir)
+    assert (tsv_path, nodes) == (None, {"PTN000000003"})
+    assert not out_dir.exists()
+
+
+def test_fetch_family_paint_rejects_unknown_family(tmp_path: Path, cache_dir: Path):
+    """A mistyped id is an error, and must not delete or create anything."""
+    out_dir = tmp_path / "PTHR9"
+    with pytest.raises(ValueError, match="PTHR9 is not a family"):
+        fetch_family_paint("PTHR9", out_dir=out_dir, cache_dir=cache_dir)
+    assert not out_dir.exists()
+
+
+def test_annotated_node_missing_from_node_table_is_an_error(tmp_path: Path):
+    """No family means the rows would vanish from every slice, so stop before writing."""
+    cache = tmp_path / ".cache"
+    _seed_cache(cache, node_table="PTHR1:AN0\tPTHR1:SF1\tPTN000019791\n")
+    panther = tmp_path / "panther"
+    existing = panther / "PTHR2" / "PTHR2-paint.tsv"
+    existing.parent.mkdir(parents=True)
+    existing.write_text("keep\n")
+    with pytest.raises(ValueError, match="PTN002681965"):
+        fetch_all_family_paint(panther, cache_dir=cache)
+    assert existing.read_text() == "keep\n"
+
+
+def test_fetch_all_family_paint_bulk(tmp_path: Path, cache_dir: Path):
+    panther = tmp_path / "panther"
+    for family in ("PTHR1", "PTHR3"):  # neither needs an entries.csv
+        (panther / family).mkdir(parents=True)
+    # A slice PANTHER no longer backs is removed.
+    stale_slice = panther / "PTHR3" / "PTHR3-paint.tsv"
+    stale_slice.write_text("obsolete\n")
+
+    counts, removed, unlisted = fetch_all_family_paint(panther, cache_dir=cache_dir)
+    assert counts == {"PTHR1": 2}
+    assert removed == ["PTHR3"]
+    assert unlisted == []
+    assert _slice_nodes(panther / "PTHR1" / "PTHR1-paint.tsv") == ["PTN000019791"] * 2
+    assert not stale_slice.exists()
+    assert not (panther / "PTHR2").exists()
+
+
+def test_family_absent_from_node_table_is_not_a_stale_slice(
+    tmp_path: Path, cache_dir: Path
+):
+    """A cached family PANTHER does not list is reported, not silently emptied.
+
+    ``fetch_family_paint`` raises ``ValueError`` for this condition, so the bulk
+    path must not read it as "a family with no annotated node" and delete the
+    committed slice — the usual cause is a retired or renamed family id.
+    """
     panther = tmp_path / "panther"
     (panther / "PTHR1").mkdir(parents=True)
-    (panther / "EMPTY").mkdir(parents=True)
-    (panther / "PTHR1" / "PTHR1-entries.csv").write_text("id,name\nP14635,a\n")
-    # A family whose member never appears in the leaf GAF -> no nodes -> skipped.
-    (panther / "EMPTY" / "EMPTY-entries.csv").write_text("id,name\nP00000,x\n")
-    # A prior refresh may have left a slice that is no longer backed upstream.
-    stale_slice = panther / "EMPTY" / "EMPTY-paint.tsv"
-    stale_slice.write_text(
-        "family\tnode\tgo_id\taspect\tevidence\tnegated\tseeds\ttaxon\tdate\n"
-        "EMPTY\tPTN_OLD\tGO:0000001\tP\tIBD\tfalse\tUniProtKB:P00000\t\t20200101\n"
-    )
+    retired = panther / "PTHR404" / "PTHR404-paint.tsv"
+    retired.parent.mkdir(parents=True)
+    retired.write_text("node-level rows nothing in the node table backs\n")
 
-    cache_dir = tmp_path / ".cache"
-    _seed_cache(cache_dir)
-
-    counts, removed = fetch_all_family_paint(panther, cache_dir=cache_dir)
+    counts, removed, unlisted = fetch_all_family_paint(panther, cache_dir=cache_dir)
+    assert unlisted == ["PTHR404"]
+    assert removed == []
     assert counts == {"PTHR1": 2}
-    assert removed == ["EMPTY"]
-    assert (panther / "PTHR1" / "PTHR1-paint.tsv").exists()
-    # Empty families are skipped and any obsolete prior slice is removed.
-    assert not stale_slice.exists()
+    assert retired.read_text() == "node-level rows nothing in the node table backs\n"
 
 
-def test_fetch_family_paint_includes_ird_nodes_without_leaves(tmp_path: Path):
-    """An IRD node has no leaf IBA, so it must be found via its ancestral node.
-
-    Regression: slices used to be built only from nodes cited by leaf IBAs, which
-    silently dropped most IRD rows (see projects/IRD_EVIDENCE.md).
-    """
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import (
-        IBD_GAF_URL,
-        LEAF_GAF_URL,
-        fetch_family_paint,
+def test_node_in_two_families_is_an_error(tmp_path: Path):
+    """Every PTN belongs to exactly one family; a duplicate misfiles it silently."""
+    cache = tmp_path / ".cache"
+    _seed_cache(
+        cache,
+        node_table=NODE_TABLE + "PTHR9:AN0\tPTHR9:SF1\tPTN000019791\n",
     )
-
-    ird_on_family = (
-        "PANTHER\tPTN000099999\tPTN000099999\tNOT\tGO:0016538\tGO_REF:0000033\tIRD\t"
-        "PANTHER:PTN000019791\tF\t\t\tprotein\ttaxon:4751\t20260101\tGO_Central\t\t"
-    )
-    cache_dir = tmp_path / ".cache"
-    cache_dir.mkdir()
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE + "\n" + ird_on_family)
-    # TreeGrafter does not list the IRD node: the with/from closure alone must find it
-    _seed_treegrafter(cache_dir)
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-    entries_csv = tmp_path / "PTHRX-entries.csv"
-    entries_csv.write_text("id,name\nP14635,cyclin B1\n")
-    out_dir = tmp_path / "PTHRX"
-
-    tsv_path, nodes = fetch_family_paint(
-        "PTHRX", entries_csv=entries_csv, out_dir=out_dir, cache_dir=cache_dir
-    )
-
-    # the family's own IRD is added; the fixture's unrelated IRD (whose ancestor
-    # PTN001800605 is not a family node) is not
-    assert nodes == {"PTN000019791", "PTN000099999"}
-    assert tsv_path is not None
-    rows = tsv_path.read_text().strip().splitlines()[1:]
-    assert len(rows) == 3
-    assert any("PTN000099999\tGO:0016538" in r and "\tIRD\t" in r for r in rows)
-
-
-def test_fetch_family_paint_uses_treegrafter_for_leafless_nodes(tmp_path: Path):
-    """A gain whose whole clade is blocked by a loss has no leaf IBA anywhere.
-
-    Neither the gain node nor its loss is reachable from leaf with/from fields, so
-    PANTHER's own node->family table is what puts them in the slice.
-    """
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import (
-        IBD_GAF_URL,
-        LEAF_GAF_URL,
-        fetch_family_paint,
-    )
-
-    orphan = "\n".join([
-        "PANTHER\tPTN000500000\tPTN000500000\t\tGO:0016175\tGO_REF:0000033\tIBD\t"
-        "SGD:S000003128\tF\t\t\tprotein\ttaxon:4751\t20230405\tGO_Central\t\t",
-        "PANTHER\tPTN000500001\tPTN000500001\tNOT\tGO:0016175\tGO_REF:0000033\tIRD\t"
-        "PANTHER:PTN000500000\tF\t\t\tprotein\ttaxon:4751\t20230405\tGO_Central\t\t",
-    ])
-    cache_dir = tmp_path / ".cache"
-    cache_dir.mkdir()
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE + "\n" + orphan)
-    _seed_treegrafter(
-        cache_dir, "PTHRX:AN7\tPTHRX:SF1\tPTN000500000\nPTHRX:AN8\tPTHRX:SF1\tPTN000500001\n"
-    )
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-    entries_csv = tmp_path / "PTHRX-entries.csv"
-    entries_csv.write_text("id,name\nP14635,cyclin B1\n")
-
-    _, nodes = fetch_family_paint(
-        "PTHRX", entries_csv=entries_csv, out_dir=tmp_path / "PTHRX", cache_dir=cache_dir
-    )
-    # the TreeGrafter-only gain node, and the IRD that names it, are both included
-    assert nodes == {"PTN000019791", "PTN000500000", "PTN000500001"}
-
-
-def test_fetch_family_paint_excludes_other_family_losses(tmp_path: Path):
-    """A loss naming a shared ancestor stays out unless TreeGrafter puts it in this family.
-
-    PTN ids are not always family-unique, so the with/from closure alone would pull a
-    neighbouring family's IRD into this family's slice.
-    """
-    import gzip
-
-    from ai_gene_review.etl.panther_paint import (
-        IBD_GAF_URL,
-        LEAF_GAF_URL,
-        fetch_family_paint,
-    )
-
-    other_ird = (
-        "PANTHER\tPTN000088888\tPTN000088888\tNOT\tGO:0016538\tGO_REF:0000033\tIRD\t"
-        "PANTHER:PTN000019791\tF\t\t\tprotein\ttaxon:4751\t20260101\tGO_Central\t\t"
-    )
-    cache_dir = tmp_path / ".cache"
-    cache_dir.mkdir()
-    (cache_dir / IBD_GAF_URL.rsplit("/", 1)[1]).write_text(IBD_FIXTURE + "\n" + other_ird)
-    _seed_treegrafter(cache_dir, "PTHRY:AN3\tPTHRY:SF1\tPTN000088888\n")
-    with gzip.open(cache_dir / LEAF_GAF_URL.rsplit("/", 1)[1], "wt") as fh:
-        fh.write(LEAF_FIXTURE)
-    entries_csv = tmp_path / "PTHRX-entries.csv"
-    entries_csv.write_text("id,name\nP14635,cyclin B1\n")
-
-    _, nodes = fetch_family_paint(
-        "PTHRX", entries_csv=entries_csv, out_dir=tmp_path / "PTHRX", cache_dir=cache_dir
-    )
-    assert nodes == {"PTN000019791"}
+    panther = tmp_path / "panther"
+    (panther / "PTHR1").mkdir(parents=True)
+    with pytest.raises(ValueError, match="PTN000019791"):
+        fetch_all_family_paint(panther, cache_dir=cache)
+    assert not (panther / "PTHR1" / "PTHR1-paint.tsv").exists()

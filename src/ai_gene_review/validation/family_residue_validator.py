@@ -1194,10 +1194,9 @@ def check_node_assessments(review: dict, paint_index: dict) -> list[ResidueCheck
     Three things are verified, and the second matters more than it looks:
 
     1. The node exists in the cached PAINT index at all.
-    2. The node belongs to **this** family. PTN ids are *not* family-unique -- 283 of the
-       6094 nodes in this repo's PAINT slices appear under more than one family (e.g.
-       PTN000010968 under PTHR43464, PTHR43591 and PTHR44068), so a family-agnostic lookup
-       would happily accept another family's node.
+    2. The node belongs to **this** family. Each PTN sits in exactly one PANTHER tree, and a
+       slice holds only its own family's nodes, so a family-agnostic lookup would happily
+       accept another family's node.
     3. The asserted term is actually recorded at that node, rather than merely being a term
        the family carries somewhere.
     """

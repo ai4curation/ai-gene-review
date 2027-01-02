@@ -39,9 +39,10 @@ PTHR43668 are:
 **Read the with/from column carefully — the direction is the opposite of what it looks like.**
 For an IRD or IKR row, the with/from field holds the **ancestral gain node**, not a descendant:
 `src/ai_gene_review/etl/panther_paint.py` documents `seeds` as "experimental seeds for IBD; the
-ancestral node for IRD/IKR", and `loss_nodes_by_ancestor` maps an IRD at `PTNa` naming `PTNb` to
-`{'PTNb': {'PTNa'}}`. So **PTN000909483 is the ancestor and PTN000182407 is a loss node beneath
-it**, not the other way round. The internal tell is that an IRD at an ancestor would be inert: a
+ancestral node for IRD/IKR", and `iter_losses` pairs an IRD at `PTNa` naming `PTNb` as
+`('PTNa', 'GO:1', ['PTNb'])` — the loss on `PTNa`, the gain it overrides on `PTNb`. So
+**PTN000909483 is the ancestor and PTN000182407 is a loss node beneath it**, not the other
+way round. The internal tell is that an IRD at an ancestor would be inert: a
 loss row only stops an ancestral IBD from descending, so it has to sit below the gain it
 overrides.
 
