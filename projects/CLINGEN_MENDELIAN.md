@@ -2993,9 +2993,9 @@ records that review’s scoped use of supported, non-core interaction annotation
 and its evidence limits. It is a gene-specific exception to the general
 generic-binding guidance.
 
-**795 of 2,876 genes are complete; 2,081 remain.**
-This checkpoint adds the merged human AP3B2 review. Four annotation decisions remain open.
-[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-795-2026-12-31-083932-utc) records the evidence and retained uncertainties.
+**802 of 2,876 genes are complete, with 2,074 remaining.**
+This checkpoint adds the merged ARF1, ARFGEF1 and ARFGEF2 reviews. Completion tracks delivery of the reviews. Individual annotation decisions can remain open.
+[Review progress](CLINGEN_MENDELIAN/review-progress.md#completion-checkpoint-802-2027-01-01-142641-utc) records the evidence and retained uncertainties.
 
 Completion records accepted merged work; it does not resolve every biological
 uncertainty or change the reviews' computed statuses. Catalogue identities,
@@ -3205,19 +3205,19 @@ MONDO ID, inheritance mode, and association-specific evidence classification.
 - [x] **AP2M1** — HGNC:564; [complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_800ffff6-7cf0-4131-aa96-e3bb4f0bde76-2024-10-01T040000.000Z) (MONDO:0100038; AD; Definitive).
 - [x] **AP3B1** — HGNC:566; [Hermansky-Pudlak syndrome 2](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_00ce813c-9493-48f9-9351-b70defb71d75-2020-02-26T050000.000Z) (MONDO:0011997; AR; Definitive).
 - [x] **AP3B2** — HGNC:567; [genetic developmental and epileptic encephalopathy](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d0721f5e-9bff-4add-9265-9e67ebf995f6-2025-09-16T160000.000Z) (MONDO:0100062; AR; Definitive).
-- [ ] **AP4B1** — HGNC:572; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4436344a-e0da-4c42-b06a-cdf8a2581ce5-2021-07-25T220000.000Z) (MONDO:0100176; AR; Definitive).
+- [x] **AP4B1** — HGNC:572; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4436344a-e0da-4c42-b06a-cdf8a2581ce5-2021-07-25T220000.000Z) (MONDO:0100176; AR; Definitive).
 - [x] **AP4E1** — HGNC:573; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_be93d2e7-f302-41a7-9675-032510e46ad2-2020-12-16T170000.000Z) (MONDO:0100176; AR; Definitive).
-- [ ] **AP4M1** — HGNC:574; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f49be3e4-4e1f-478b-b4e0-f41623e5b548-2021-04-06T220000.000Z) (MONDO:0100176; AR; Definitive).
-- [ ] **AP4S1** — HGNC:575; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_652e2cbe-22aa-4cd4-ba41-5bacca69af13-2023-04-25T160000.000Z) (MONDO:0100176; AR; Definitive).
+- [x] **AP4M1** — HGNC:574; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f49be3e4-4e1f-478b-b4e0-f41623e5b548-2021-04-06T220000.000Z) (MONDO:0100176; AR; Definitive).
+- [x] **AP4S1** — HGNC:575; [AP-4 deficiency syndrome](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_652e2cbe-22aa-4cd4-ba41-5bacca69af13-2023-04-25T160000.000Z) (MONDO:0100176; AR; Definitive).
 - [x] **AP5Z1** — HGNC:22197; [hereditary spastic paraplegia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_020a234e-180c-4d9f-8f04-bd79eac6046e-2022-09-19T160000.000Z) (MONDO:0019064; AR; Definitive).
 - [x] **APC** — HGNC:583; [classic or attenuated familial adenomatous polyposis](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_cdf062b6-6abf-49f6-a2dc-43b0e535f1b6-2022-06-20T170000.000Z) (MONDO:0021057; AD; Definitive); [gastric adenocarcinoma and proximal polyposis of the stomach](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_22036d0d-71a8-4824-894b-0de40c412e15-2022-06-20T170000.000Z) (MONDO:0017790; AD; Definitive).
 - [x] **APOB** — HGNC:603; [familial hypobetalipoproteinemia 1](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e7382aae-83d5-4a23-b1fe-e3d6acea8584-2020-02-26T170000.000Z) (MONDO:0014252; SD; Definitive); [hypercholesterolemia, autosomal dominant, type B](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1c26b83b-409e-47c7-9c53-6ca79472d6fc-2018-11-14T180000.000Z) (MONDO:0007751; AD; Definitive).
 - [x] **APOL1** — HGNC:618; [focal segmental glomerulosclerosis 4, susceptibility to](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_47d0f13d-5122-4762-82c9-08db3ba104d1-2021-09-28T023000.000Z) (MONDO:0012931; AR; Definitive).
-- [ ] **APP** — HGNC:620; [cerebral amyloid angiopathy, APP-related](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_546f4b6c-6728-44ce-aee5-c2edca4922c2-2025-10-22T160000.000Z) (MONDO:0011583; AD; Definitive).
+- [x] **APP** — HGNC:620; [cerebral amyloid angiopathy, APP-related](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_546f4b6c-6728-44ce-aee5-c2edca4922c2-2025-10-22T160000.000Z) (MONDO:0011583; AD; Definitive).
 - [x] **AR** — HGNC:644; [Kennedy disease](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a05eab29-c7e9-4b2a-9378-ac384962b69c-2023-08-08T190000.000Z) (MONDO:0010735; XL; Definitive).
-- [ ] **ARF1** — HGNC:652; [periventricular nodular heterotopia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5b42038d-6fb1-40be-96c3-1e97eacd9092-2024-06-28T160000.000Z) (MONDO:0020341; AD; Definitive).
-- [ ] **ARFGEF1** — HGNC:15772; [developmental delay, impaired speech, and behavioral abnormalities, with or without seizures](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_03ac7cfe-b728-4549-b2c4-d11b3cfad824-2025-11-21T170000.000Z) (MONDO:0859263; AD; Definitive).
-- [ ] **ARFGEF2** — HGNC:15853; [periventricular heterotopia with microcephaly, autosomal recessive](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_814507e0-e6cd-4bce-a4c6-4d1caa61cfc3-2023-09-12T170000.000Z) (MONDO:0011966; AR; Definitive).
+- [x] **ARF1** — HGNC:652; [periventricular nodular heterotopia](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5b42038d-6fb1-40be-96c3-1e97eacd9092-2024-06-28T160000.000Z) (MONDO:0020341; AD; Definitive).
+- [x] **ARFGEF1** — HGNC:15772; [developmental delay, impaired speech, and behavioral abnormalities, with or without seizures](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_03ac7cfe-b728-4549-b2c4-d11b3cfad824-2025-11-21T170000.000Z) (MONDO:0859263; AD; Definitive).
+- [x] **ARFGEF2** — HGNC:15853; [periventricular heterotopia with microcephaly, autosomal recessive](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_814507e0-e6cd-4bce-a4c6-4d1caa61cfc3-2023-09-12T170000.000Z) (MONDO:0011966; AR; Definitive).
 - [x] **ARG1** — HGNC:663; [arginase deficiency](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_0157f793-9232-4700-bbf0-dfb16270f688-2020-06-29T174101.533Z) (MONDO:0008814; AR; Definitive).
 - [x] **ARHGAP29** — HGNC:30207; [ARHGAP29-related non-syndromic orofacial cleft](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_48ab3875-5bae-4b9c-8744-8ff16e4903ee-2024-08-15T040000.000Z) (MONDO:1060132; AD; Definitive).
 - [x] **ARHGEF9** — HGNC:14561; [X-linked complex neurodevelopmental disorder](https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9305fb2c-6cdf-492d-9dd0-8b03dd4fab1c-2024-05-23T100000.000Z) (MONDO:0100148; XL; Definitive).

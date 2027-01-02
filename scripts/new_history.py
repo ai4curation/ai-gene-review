@@ -441,7 +441,8 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     p.add_argument("--actor-type", default="ai_agent", choices=ACTOR_TYPES, help="Actor category (default: ai_agent).")
     p.add_argument("--model", help=(
         "Model id for AI-assisted curation. Under Codex it is read from the running session's "
-        "log; a different value is an error."
+        "log; a different value is an error. Omit it under Claude Code on the web "
+        "(CLAUDE_CODE_REMOTE=true), which does not allow a model id in committed files."
     ))
     p.add_argument("--agent-tool", help="Agent tool/client (e.g. claude-code, codex).")
     p.add_argument("--agent-version", help="Agent tool/client version.")

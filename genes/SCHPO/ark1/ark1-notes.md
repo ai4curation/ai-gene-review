@@ -77,3 +77,8 @@ EC 2.7.11.1. Essential gene.
 - PMID:11950927 WITH SPBC336.15 = pic1 (INCENP).
 - PMID:28178520 WITH SPBC15D4.01c = klp9 (kinesin-6).
 - PMID:15525536 WITH SPAC1782.09c = clp1/flp1 (Cdc14-like phosphatase).
+
+## Batch 84 PANTHER PTHR24350 Completion Notes (2026-12-30)
+- Upgraded `ark1-ai-review.yaml` from `DRAFT` to `COMPLETE` and integrated `ark1-phylo.yaml` (`PTN001553235`, `PTHR24350:SF0`, `355` aa; intact `K118`, `D212`, `D230`, `T244` active-site residues [source: file:genes/SCHPO/ark1/ark1-phylo.yaml "PANTHER:PTHR24350#vaik_catalytic_lys (β3-strand VAIK ATP-orienting catalytic lysine (Lys72 in human AURKC)): in the PANTHER 19.0 family alignment ark1 has K118 at anchor UniProtKB:Q9UQB9 K72 (retained)."]; note `Ark1-K147R` in `PMID:11950927` reflects an older `+29` aa N-terminally extended ORF [source: PMID:11950927 "Overexpression of a kinase-defective version of Ark1, Ark1-K147R, inhibits cytokinesis, with cells exhibiting an elongated, multiseptate phenotype."]).
+- Replaced three cross-aspect `MODIFY` actions on bare `GO:0005515` (`protein binding` `IPI` with Pic1 `PMID:11950927`, Klp9 `PMID:28178520`, and Clp1 `PMID:15525536`) with `REMOVE` per GO protein-binding policy, explicitly noting that the physical interactions are genuine and already captured by `GO:0032133` (`chromosome passenger complex`), `GO:1990023` (`mitotic spindle midzone`), and biorientation terms.
+- Verified 100% consistency with `PTHR24350-review.yaml` across all 7 `IBA` rows (`GO:0032133`, `GO:0051233`, `GO:0000776` `ACCEPT`; `GO:0000922`, `GO:0005876`, `GO:0007052`, `GO:0032465` `KEEP_AS_NON_CORE`).

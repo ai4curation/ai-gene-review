@@ -1,0 +1,11 @@
+# DHRS12 source records
+
+QuickGO returned zero annotations for the reviewed human accession A0PJE2 on 1 January 2027. The tracked GOA export has its column header only. UniProt contains no GO cross-references for this accession. [QuickGO](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=A0PJE2)
+
+HPA057028 stained the nucleoplasm of SH-SY5Y, SK-MEL-30 and U2OS cells, whose DHRS12 RNA levels were 7.6, 8.4 and 3.3 nTPM, respectively. Golgi staining was reported only in SH-SY5Y. HPA058315 stained the nucleoplasm and vesicles in each of the same three cell lines. HPA grades both immunocytochemistry assays Approved. [HPA v25 cell-line assays](https://v25.proteinatlas.org/ENSG00000102796-DHRS12/subcellular)
+
+The complete HPA057028 immunogen matches residues 127–215 of displayed A0PJE2-1 and residues 78–166 of each alternative isoform. The complete HPA058315 immunogen matches residues 2–74 of isoforms 2, 3 and 4 and lacks a full match in A0PJE2-1. Matched the two complete PrEST sequences from the antibody page separately to the four UniProt protein sequences by exact substring search. The second reagent also contains a short shared segment downstream of the alternative N terminus. A polyclonal antibody can recognize part of its immunogen, so this analysis cannot assign the staining to an individual splice form. [HPA v25 immunogens](https://v25.proteinatlas.org/ENSG00000102796-DHRS12/summary/antibody) · [UniProt isoforms](https://www.uniprot.org/uniprotkb/A0PJE2/entry#sequences)
+
+The U2OS MuSIC assembly C5291 contains CENPO, CENPH, DHRS12, CENPN, CENPI, CENPQ, ITGB3BP and CENPT. Only CENPI and CENPO occur in its GO inner kinetochore overlap, and DHRS12 is absent from its CORUM overlap with the CENP-H-I complex. Read the node attributes for assembly ID C5291 in the U2OS MuSIC CX2 network released with the study. This is a computational membership prediction based on imaging and interactions. [NDEx model](https://www.ndexbio.org/v3/networks/f693137a-d2d7-11ef-8e41-005056ae3c32)
+
+ENA accession AK023701.1 identifies the human clone FLJ13639 (PLACE1011219). UniProt cross-references AK023701 and its translated sequence BAB14646.1 on DHRS12. [ENA clone](https://www.ebi.ac.uk/ena/browser/view/AK023701)
