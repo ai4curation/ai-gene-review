@@ -21,7 +21,27 @@ looks for the ones not yet found.
 A seed census of existing reviews finds **35 MODIFY rows on 25 genes** whose
 replacement is the same term with the opposite sign
 ([census](REGULATION_SIGN/sign_flip_census.yaml), produced by
-[sign_flip_census.py](REGULATION_SIGN/sign_flip_census.py)). Sign problems resolved by
+[sign_flip_census.py](REGULATION_SIGN/sign_flip_census.py)).
+One of those rows has since been withdrawn: `worm/ced-9` GO:0043065, the EXP
+row from PMID:10846174, is `KEEP_AS_NON_CORE` rather than a sign-flip MODIFY
+after the later worm re-check
+([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
+merged 29 December 2026). The cited paper does support the negative role on its
+own - a CED-9 mutant that cannot release CED-4 blocks death - but the positive
+term is true of the gene on other evidence: loss of `ced-9` enhances the cell
+death defect of weak `ced-3` and `ced-4` mutants, and mutations that break the
+CED-9/CED-4 interaction reduce apoptosis without affecting the protective
+function. CED-9 has both signs, the positive one secondary, so flipping the term
+would assert something false. The row is kept as non-core instead.
+
+That is a false-positive class worth naming for this census: a gene whose two
+signs are both real, where the paper behind one row argues the other way. The
+census keys on the replacement term, so it cannot tell such a row from a
+genuine sign error, and the screening it needs is exactly this question - is the
+original term false, or merely not what this row's paper shows? Counts below
+that use the census still include the withdrawn row.
+
+Sign problems resolved by
 REMOVE, UNDECIDED or a sign-neutral parent are not in that count; a keyword pass over
 review reasons ([sign_reason_census.yaml](REGULATION_SIGN/sign_reason_census.yaml)) gives
 152 candidate rows that still need screening by hand, since it also catches reasons

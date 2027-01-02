@@ -231,3 +231,57 @@ Rows outside this pass that it shows to need another look:
 
 A sweep for transfers of the changed rows found none that disagrees with its
 source.
+
+## Later re-check of ten worm reviews (2026-12-29)
+
+A later pass re-examined the ten worm reviews carrying the most REMOVE and
+MARK_AS_OVER_ANNOTATED rows against the original curator calls
+([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
+merged 29 December 2026): `ced-4`, `ced-9`, `ced-5`, `daf-11`, `nud-2`,
+`zyg-1`, `ced-3`, `ced-1`, `ndx-4` and `unc-26`. It read the 92
+non-`protein binding` rejections in those files and changed 18 rows. The
+numbers above are as of this pass's own date and commit and are not restated;
+what follows is only where the later pass departs from them.
+
+**Two REMOVE rows that this pass kept no longer say REMOVE.** Neither appears
+in the change list or the retained-with-note record above, so both were among
+the rows read and kept without an individual entry.
+
+| Review | Row | Term | Evidence | Change | Why |
+|---|---:|---|---|---|---|
+| worm/ndx-4 | 10 | apoptotic process (GO:0006915) | TAS | REMOVE to MARK_AS_OVER_ANNOTATED | A TAS needs only an author statement, and the crystal-structure paper makes one: that the Ap3A/Ap4A ratio may influence apoptosis. The claim is too indirect to keep as a process, but the row is not unsourced. |
+| worm/nud-2 | 20 | synapse (GO:0045202) | IEA | REMOVE to MARK_AS_OVER_ANNOTATED | The location is projected from the GABAergic synaptic transmission annotation, which the review keeps. A projection of a kept row is an over-annotation rather than a wrong row, the same reading this pass applied to worm/unc-26 index 18. |
+
+The other 16 changes are 14 MARK_AS_OVER_ANNOTATED rows softened to
+KEEP_AS_NON_CORE and the two `ced-9` GO:0043065 rows, all outside this pass's
+REMOVE-only scope.
+
+**Two findings of this pass gained a structured record.** Both rows stay
+REMOVE; the prose argument is unchanged and is now machine-readable.
+
+| Review | Rows | Defect | Resource | Confidence | Depth |
+|---|---:|---|---|---|---|
+| worm/ced-9 | 40, 41 | `WRONG_TERM`: CED-9 is the CED-3 substrate of the protease assay, not a protein-processing participant | UniProt | CONFIRMED on index 40, SUSPECTED on index 41 | Cached full text for index 40; index 41 does not assay CED-9 in the cached text |
+| worm/ced-3, worm/ced-4 | 1 each | `WRONG_TERM`: a Complex Portal annotation of the CED-3/CED-4/MAC-1 complexes given to each member, where MAC-1 is the inhibitor | Complex Portal | PROBABLE | Abstract and the annotation record |
+
+The `ced-9` entry is the one this pass had retained with a note making exactly
+the participation argument; the defect now carries it upstream. The `ced-3`
+and `ced-4` rows name Complex Portal, where every defect recorded by this pass
+named UniProt; they are not the first in the repo, which held 165 Complex
+Portal defects across 95 reviews immediately before the re-check PR, and 167
+across 97 just after it. The corpus has grown since; `COMPLEXPORTAL.md` carries
+the current count.
+
+Both Complex Portal defects carry `cause: OTHER`, as the three marker-allele
+defects above do, but for a weaker reason. The marker-allele case has no
+candidate value at all. The complex case has two partial ones:
+`OVER_PROPAGATION` is written for a clade, family or node rather than a
+complex, yet its fix clause describes this exactly, and across the corpus the
+same mechanism is recorded under four different causes, with about a
+third of the defects giving none at all. The breakdown is deliberately not
+restated here: it moves whenever a review lands, which is how the figures in
+this paragraph went stale once already. The companion section carries it,
+pinned to a commit. That is a vocabulary decision for
+[COMPLEXPORTAL](../COMPLEXPORTAL.md#rejected-rows-recorded-as-source-defects)
+to settle, not a per-row one, and these two rows should be repointed with the
+rest once it is.

@@ -221,6 +221,14 @@ These counts come from the `*-goa.tsv` files under `genes/`, filtered to `ASSIGN
 | ISS / EXP / ISO | 51 |
 | **Total** | **5,005** (2,814 BP, 2,191 CC) |
 
+These counts, and every percentage on this page, are pinned to that snapshot. The corpus has
+roughly doubled since: re-running step 1 of [Reproduce](#reproduce) on 31 December 2026 finds
+**10,687 CP rows in reviewed genes across 2,335 genes, of which 1,458 are rejected** (against 5,005
+and 502 here). The analysis has not been redone, so none of the figures below were recomputed, and
+the committed `data/cp_rejected_rows.yaml` is still the 2026-10-11 file. Refreshing the data and
+the analysis together is a separate pass; a refresh that changed the data alone would leave the
+page citing one snapshot and the data another.
+
 By species: human 3,820; *S. cerevisiae* 382; *D. melanogaster* 228; *C. elegans* 215;
 *S. pombe* 105; mouse 103; *E. coli* 100; *A. thaliana* 48; rat 4.
 
@@ -258,7 +266,7 @@ review's reason, are in [`data/cp_rejected_rows.yaml`](COMPLEXPORTAL/data/cp_rej
 |---|---|---|---|---|
 | Regulation in the wrong direction | human/BAK1 | negative regulation of release of cytochrome c from mitochondria (GO:0090201) | IDA PMID:15901672 | BAK is the restrained target, not the negative regulator, in the anti-apoptotic complex |
 | Regulation in the wrong direction | human/DFFB | negative regulation of apoptotic DNA fragmentation (GO:1902511) | IDA PMID:11371636 | DFFB is the nuclease being inhibited, not the inhibitor |
-| Regulation in the wrong direction | worm/ced-3 | negative regulation of execution phase of apoptosis (GO:1900118) | IMP PMID:10101135 | The inhibitor is MAC-1; CED-3 is the inhibited protease (ced-4 likewise) |
+| Regulation in the wrong direction | worm/ced-3 | negative regulation of execution phase of apoptosis (GO:1900118) | IMP PMID:10101135 | A complex row given to each member: MAC-1 is the inhibitor, CED-3 the inhibited protease (ced-4 likewise). Both now carry a structured defect, below |
 | Regulation in the wrong direction | human/PPP3CA | positive regulation of calcium ion import across plasma membrane (GO:1905665) | NAS PMID:17640527 | Anchored calcineurin suppresses PKA enhancement of CaV1.2 current |
 | Downstream or neighbouring process | human/SDHB | proton motive force-driven mitochondrial ATP synthesis (GO:0042776) | NAS PMID:30030361 | Complex II pumps no protons (SDHA and SDHC likewise; 20 rows of this term rejected) |
 | Downstream or neighbouring process | human/ESPL1 | maintenance of mitotic sister chromatid cohesion (GO:0034088) | NAS PMID:34290405 | Separase cleaves cohesin; cohesion is maintained by cohesin, shugoshin-PP2A and separase inhibitors |
@@ -283,6 +291,66 @@ review's reason, are in [`data/cp_rejected_rows.yaml`](COMPLEXPORTAL/data/cp_rej
 - Treat 88% as an upper bound on term correctness, and as saying nothing about evidence
   correctness. A manual audit of a random sample is the next step, scoring term and reference
   separately.
+
+### Rejected rows recorded as source defects
+
+The verdict on a CP row says it is wrong for the subunit; a `source_defects` entry says so in a
+form `just export-source-defects` can send to the resource. **173 such defects, in 102 reviews**,
+name `COMPLEX_PORTAL`, measured on 1 January 2027, at commit `294dd46470`. Two of them are the worm apoptosis
+complexes ([ai4curation/ai-gene-review#10440](https://github.com/ai4curation/ai-gene-review/pull/10440),
+merged 29 December 2026). The corpus held 165 in 95 reviews immediately before that PR, 167 in 97
+just after it, and has gained six more in five further reviews since:
+
+| Review | Row | Defect | Requested change | Confidence |
+|---|---|---|---|---|
+| worm/ced-3 | GO:1900118, IMP PMID:10101135 | `WRONG_TERM`: the CED-3/CED-4/MAC-1 complex's term given to each member, where MAC-1 is the inhibitor | `DELETE_ROW` | PROBABLE |
+| worm/ced-4 | GO:1900118, IMP PMID:10101135 | the same, for the CED-4/MAC-1 complexes | `DELETE_ROW` | PROBABLE |
+
+**The `cause` of a complex-to-subunit row is recorded inconsistently across the corpus**, which
+matters here because it is this project's central mechanism. Over those 173 defects:
+
+| `cause` | Defects |
+|---|---:|
+| (none given) | 57 |
+| `OVER_PROPAGATION` | 27 |
+| `SCOPE_OVER_REACH` | 22 |
+| `OTHER` | 21 |
+| `UNKNOWN` | 19 |
+| `SYMBOL_COLLISION` | 9 |
+| `CONTEXT_NOT_ASSAYED` | 7 |
+| `LABEL_WITHOUT_DEFINITION` | 7 |
+| `SPECULATION_AS_ASSERTION`, `IDENTIFIER_TRANSPOSITION` | 2 each |
+
+Not all 173 are propagation defects - `WRONG_REFERENCE` (77) and `WRONG_GENE_PRODUCT` (21) have
+causes of their own - but no reading of the vocabulary makes four different values correct for one
+mechanism. The candidates each fit partly.
+`OVER_PROPAGATION` is defined for an annotation "propagated beyond the clade, family or node where
+its evidence holds ... emitted to every descendant", and its fix clause describes the CP case
+exactly ("[t]he fix is at the seed or the node, not on the rows that inherit it"), but a complex is
+not a clade. `SCOPE_OVER_REACH` is scoped to a signature or family mapping, which this is not. The
+two rows above use `OTHER` on that reasoning, which is defensible but is not obviously better than
+`OVER_PROPAGATION`.
+
+This is a vocabulary decision, not a per-row one, and it should be settled before the audit in the
+plan below produces CP defects in bulk: either rule that `OVER_PROPAGATION` covers a complex's term
+emitted to each subunit, or add a value for it. Whichever way it goes, the two rows above and the
+19 other `OTHER` defects should be repointed to it in a content pass, together with any `explanation`
+that asserts the vocabulary has no value for this mechanism: that text is shipped to Complex Portal
+by the exporter, and the two rows above still carry it.
+
+**How these are counted, and why they move.** As declarations in the review YAML, on the commit
+named above. The corpus grows daily, so treat every figure in this section as a dated measurement
+like the snapshot table, not a standing fact; `cp_defect_causes.py` re-derives all of them.
+
+Five declarations are each shared by three annotation rows through a YAML anchor (`human/COPB1`,
+`COPZ1`, `COPZ2`, `GABBR1` and `BIRC2`), so the same 173 defects sit on 180 rows and make 183
+row-and-defect pairs, while a grep for the literal `resource: COMPLEX_PORTAL` line sees 173. The
+per-cause counts are per declaration, since the cause is written once per declaration.
+
+A first version of this section said 177 defects in 102 reviews when the corpus held 167 in 97: it
+double-counted those five anchored declarations, and reached its file count with a grep that also
+matched five `-notes.md` files (97 reviews + 5 notes files). That 102 was an artefact of the older
+measurement and is unrelated to the 102 reviews counted above, which the corpus reached later.
 
 ## Rules for flagging suspect rows
 
@@ -577,6 +645,11 @@ definition has to be read before the row is rejected, because the rule itself ca
       CP NAS rows. Options: `MODIFY` toward an ISO/IBA basis, or `ACCEPT` with a
       `reference_review` `MISCITED`.
 - [ ] Prepare feedback for CP and UniProt curators once there are several confirmed cases.
+- [ ] Settle the `cause` of a complex-to-subunit defect: rule that `OVER_PROPAGATION` covers it or
+      add a value, then repoint the rows that currently use `OTHER`, `SCOPE_OVER_REACH` or
+      `UNKNOWN` (62 of the 173 defects, with 57 more giving no cause at all).
+- [ ] Refresh the snapshot: the counts here are from 2026-10-11 and the corpus has since doubled
+      (10,687 CP rows, 1,458 rejected). Regenerate the data and redo the analysis in one pass.
 
 ## Reproduce
 
@@ -591,6 +664,7 @@ uv run python $D/scripts/cp_pmid_usage.py $D/data/cp_pmid_usage.yaml        # GO
 uv run python $D/scripts/cp_pmid_pubtypes.py $D/data/cp_pmid_usage.yaml     # add PubMed types
 uv run python $D/scripts/cp_flag_rules.py /tmp/cp_joined.json $D/data/cp_pmid_usage.yaml $D/data/cp_rule_eval.yaml
 uv run python $D/scripts/cp_taxon_check.py 83333 $D/data/cp_taxon_conflicts_83333.yaml       # case 2
+uv run python $D/scripts/cp_defect_causes.py                                  # defect cause/type census
 ```
 
 Step 1 also writes `data/cp_rejected_rows.yaml` (rows whose action is `MARK_AS_OVER_ANNOTATED`,
