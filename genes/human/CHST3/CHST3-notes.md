@@ -55,3 +55,41 @@ The keratan rows now cite the genuine fetched [UniProt Q7LGC8 record](https://re
 The description is biological prose, while source attribution and propagation limits remain here and in the relevant reviews. The compact JSON source record is retained; changing its serialization would not improve the evidence. Obsolete bookkeeping is removed, and the new live ontology locator is recorded. Existing broader-to-specific target recommendations still reflect the measured chondroitin chemistry without altering original IBD source assertions.
 
 All 29 machine assertions, the original 18 reference identities, the absence of product objects, the molecular core and every source cache are preserved. One fetched-source reference is added. Both previous histories and the complete earlier notes remain intact. As already corrected by the first follow-up, the historical claim that notes contained no quotations is superseded: aggregate source totals across all authored YAML, the complete notes and the artifact are PMID:15215498 = 23 words, PMID:9883891 = 10 words and fetched UniProt Q7LGC8 = 21 words. The artifact contains no repeated anchors.
+
+## 2027-01-02 — Clinical and substrate evidence
+
+The clinical series [PMID:18513679](https://pubmed.ncbi.nlm.nih.gov/18513679/)
+describes six unrelated people with congenital joint dislocations. Figure 3
+reports the biochemical comparison for skin fibroblasts from patients 1 and 2.
+In standard medium, the relative 6-sulfated disaccharide fraction fell four-
+to fivefold. Increased 4-O-sulfation reflects a change in chain composition.
+It does not show CHST3 catalyzing 4-O-sulfation. The recombinant enzyme
+results [PMID:9883891](https://pubmed.ncbi.nlm.nih.gov/9883891/) and the
+R304Q loss of activity [PMID:15215498](https://pubmed.ncbi.nlm.nih.gov/15215498/)
+identify the missing catalytic step.
+
+### Review of the five PAINT inferences
+
+I checked all five WITH/FROM sets against [the PANTHER 19.0 tree and
+alignment summary](CHST3-phylo.yaml). Human CHST3 is an experimental seed
+for both assignments at PTN002581850. The route to the human leaf crosses
+no duplication. The sulfate-transfer chemistry also supports the broader
+sulfur metabolism assignment at PTN002473209.
+
+The same root carries the GlcNAc activity. CHST3 falls inside the common
+ancestor of the seven seeds, but all seven are paralogs and the path from
+the root crosses two duplications. Neither those relationships nor the
+[Reactome catalyst set](https://reactome.org/content/detail/R-HSA-2046222)
+resolves GlcNAc specificity in human CHST3. Both activity rows remain
+undecided. The separate obsolete grouping GO:0006044 remains marked as
+over-annotated, superseding the October note recommending removal.
+
+### Scope of the metabolic annotations
+
+QuickGO returned all 29 cached records unchanged. UniProt Q7LGC8 version
+179 retains the same sequence. The is_a and part_of ancestors of
+[GO:0050650](https://www.ebi.ac.uk/QuickGO/term/GO:0050650) include neither
+GO:0005975 nor GO:0006790. Retain the carbohydrate and sulfur chemistry
+as independent classifications. The InterPro signatures alone do not
+select chondroitin as the acceptor. The generic sulfotransferase term is
+redundant with the existing substrate-specific activities.
